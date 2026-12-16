@@ -1,3 +1,11 @@
+### 【儲銀29年首次沽金】多國央行增持黃金 澳洲為何減持近半套現？
+
+*2026-12-16 22:12*
+
+近年不少央行增持黃金，RBA 卻在 29 年來首次沽金，賣出近半持金，套現約 72 億澳元。RBA 為何選擇此時減持？金價近來回落，這筆交易是否沽得其時？沽金所得又如何運用？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS晚間新聞 (2026 年 12 月 16 日)
 
 *2026-12-16 18:30*
@@ -787,11 +795,3 @@ Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬
 *2026-12-05 10:05*
 
 2026 年 12 月 5 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS 晚間新聞 (2026 年 12 月 4 日)
-
-*2026-12-04 19:00*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese

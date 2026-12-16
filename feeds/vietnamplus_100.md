@@ -1296,7 +1296,7 @@ Tasco Auto公司增长总监武世英指出，绿色交通不仅是以电动机�
 
 越南文化日中心展区介绍越南文化在各个历史时期的形成、保护与发展历程，共同勾勒出越南人民的坚韧品格、精神风貌和创造力。 特别是，该展区将介绍胡志明思想、越南共产党关于文化的观点和1943年《越南文化纲领》及1946年全国文化大会等重要历史里程碑、胡志明主席和历届党、国家领导人为越南文化建设与发展事业作出的贡献。展区还着眼于保护和弘扬文化遗产、营造健康文化环境、发展数字文化、推进创新创造以及让文化价值更加贴近公众等内容。 本届文化日的一大亮点是“各地方文化色彩”空间，吸引 34个省市参加，展示各地文化、历史、风土人情和独特文化之美。
 
-<div align="center"><img src="https://mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tArhTrzy-6z1rfV_IrQV3SFRivnfC5Mw0gw5Q58HJHcPh7tAi_NMKoFxMnS496uno6zlMnOX6gBbPNvTqjoBKvcgjZMVMFhW8A0S54j5zUQg1yiicpga5IW5tGmC1UXwrGKZKXWWQogX8beYXF057j8/vnanet_potal-ngay-van-hoa-cac-dan-toc-viet-nam-phat-trien-van-hoa-tien-tien-dam-da-ban-sac-8711483.jpg.avif" alt="vnanet_potal-ngay-van-hoa-cac-dan-toc-viet-nam-phat-trien-van-hoa-tien-tien-dam-da-ban-sac-8711483.jpg"></div><p align="center"><em>vnanet_potal-ngay-van-hoa-cac-dan-toc-viet-nam-phat-trien-van-hoa-tien-tien-dam-da-ban-sac-8711483.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tArhTrzy-6z1rfV_IrQV3SFRivnfC5Mw0gw5Q58HJHcPh7tAi_NMKoFxMnS496uno6zlMnOX6gBbPNvTqjoBKvcgjZMVMFhW8A0S54j5zUQg1yiicpga5IW5tGmC1UXwrGKZKXWWQogX8beYXF057j8/vnanet_potal-ngay-van-hoa-cac-dan-toc-viet-nam-phat-trien-van-hoa-tien-tien-dam-da-ban-sac-8711483.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-ngay-van-hoa-cac-dan-toc-viet-nam-phat-trien-van-hoa-tien-tien-dam-da-ban-sac-8711483.jpg"></div><p align="center"><em>vnanet_potal-ngay-van-hoa-cac-dan-toc-viet-nam-phat-trien-van-hoa-tien-tien-dam-da-ban-sac-8711483.jpg</em></p>
 
 西原地区大象竞赛。图自越通社
 
@@ -1532,7 +1532,7 @@ Tasco Auto公司增长总监武世英指出，绿色交通不仅是以电动机�
 
 越通社巴黎——民族独立渴望以及经济与社会平等愿望，是助力越南民主共和国政府在抗击法国殖民主义战争中凝聚人民力量的重要因素。早在1946年，越南就愿同法国作出让步以寻求和平解决途径，但决不以牺牲民族独立为代价。 值此全国抗战日（1946年12月19日—2026年12月19日）80周年之际，法国阿尔图瓦大学当代史名誉教授洛朗·塞萨里（Laurent Cesari）在接受越通社驻巴黎记者采访时表示，越南1946年的让步之所以未能换来和平解决，根本原因在于双方立场分歧太大。越南坚定捍卫独立，而当时法国当政者压根不愿考虑让殖民地独立。 “自由法国”运动及其继承者法兰西共和国临时政府均主张改革殖民制度，但不接受非殖民化。维持殖民帝国被视为法国巩固大国地位的手段，尤其在法国历经诸多曲折方才获得联合国安理会常任理事国席位的背景下。 这位法国历史学家指出，当时即便法国共产党，也只是在理论上支持殖民地独立。为换取《公务员总章程》获得通过，法共接受了1946年10月27日宪法的第八编，而这一编把法兰西联盟置于宗主国领导之下。 在此背景下，随着胡志明主席与法国政府代表让·圣特尼于1946年3月6日签署《初步协定》，法国仅承认越南民主共和国为一个自由国家，尚未承认越南独立。双方立场的分歧在1946年枫丹白露会议上继续显现，越方希望获得类似英联邦自治国家的地位，而法方则希望继续掌握法兰西联盟内的外交和军事主导权。
 
-<div align="center"><img src="https://mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVMvi5_8gFvUHMksCshISMhRPcRaAALi5-U7izyok5D1adc0NUnKGwYvjy15qe9Aiyy2AlvCzK4-fm13FVs1dQnsg0FnH97O_TWSSpVR3s_tXadOoHnsZN1vfiwh5Uu9Ciw/vnanet_potal-dang-lanh-dao-toan-dan-khang-chien-kien-quoc-1946-1960-8526658-2.jpg.avif" alt="vnanet_potal-dang-lanh-dao-toan-dan-khang-chien-kien-quoc-1946-1960-8526658-2.jpg"></div><p align="center"><em>vnanet_potal-dang-lanh-dao-toan-dan-khang-chien-kien-quoc-1946-1960-8526658-2.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVMvi5_8gFvUHMksCshISMhRPcRaAALi5-U7izyok5D1adc0NUnKGwYvjy15qe9Aiyy2AlvCzK4-fm13FVs1dQnsg0FnH97O_TWSSpVR3s_tXadOoHnsZN1vfiwh5Uu9Ciw/vnanet_potal-dang-lanh-dao-toan-dan-khang-chien-kien-quoc-1946-1960-8526658-2.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-dang-lanh-dao-toan-dan-khang-chien-kien-quoc-1946-1960-8526658-2.jpg"></div><p align="center"><em>vnanet_potal-dang-lanh-dao-toan-dan-khang-chien-kien-quoc-1946-1960-8526658-2.jpg</em></p>
 
 1946年全国抗战期间，卫国团战士英勇战斗，保卫首都的每一座房屋、每一寸土地。（越通社资料图）
 

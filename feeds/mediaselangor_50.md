@@ -1,3 +1,83 @@
+### 7菲籍男子被控持械非法入境 待传通译员认罪与否明揭晓
+
+*2026-12-16 11:43｜马新社*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b588c35317a0a5f5880e0d6d488f1692.jpg?w=800&ssl=1&quality=75" alt="7菲籍男子被控持械非法入境 待传通译员认罪与否明揭晓"></div><p align="center"><em>7菲籍男子被控持械非法入境 待传通译员认罪与否明揭晓</em></p>
+
+（拿笃16日讯）上周在丹绒巴都海岸落网的 7名持械菲律宾籍男子 ，今日在地庭和推事庭面对各项控罪。
+
+7名年龄介于23至64岁的被告分别是阿尔西、拉曼迪巴汉、莫哈末西丁、阿瓦吉、胡欣阿拉瓦丁、阿诺东及弗雷迪阿拉瓦丁。
+
+他们被控抵触3项法令，即1959/63年移民法令、军火法令（增刑）及1960年武器法令。
+
+控状指出，所有被告未持合法通行证入境大马，抵触移民法令第6（1）（c）条文，一旦罪成，可被判罚款最高1万令吉或监禁长达5年，或两者兼施，另加鞭笞至少6下。
+
+所有被告也在军火法令（增刑）第8条文下，面对5项非法拥有军火的控罪，一旦罪成，可被判监禁最高14年及鞭笞至少6下。
+
+他们被控持有一把Colt M1911手枪、一支Colt AR-15 Model 613枪械、一支Bush Master XM15-E2S枪械、一支IWI Galil Ace 22N枪械，以及一把Turus 24/7 PRO手枪。
+
+阿尔西在相同法令及条文下，单独面对一项非法持有一把Glock 17手枪的控罪。
+
+所有被告也在武器法令第8（a）条文下，面对5项 拥有枪械 的控罪，一旦罪成，可被判监禁最高7年或罚款至少1万令吉，或两者兼施。
+
+他们被控在没有合法执照或准证的情况下，拥有28个枪械弹匣、6个手枪弹匣、97发9毫米子弹、25发ACP .45 Auto子弹及716发5.56毫米子弹。
+
+所有被告被指于2026年12月8日晚上8时20分，在丹绒巴都海岸犯下上述罪行。
+
+移民法令及军火法令（增刑）下的控状，在法官苏海拉面前宣读，武器法令下的控状则在推事诺阿斯拉夫面前宣读。
+
+所有控状以巴瑶语宣读，6名被告点头表示明白，不过，其中一名被告阿诺东告知苏海拉，他较习惯使用苏禄语。
+
+有鉴于此，法庭今日并未记录所有被告认罪与否，并将庭讯展延至明日，以便传召通译员，从而让被告表明是否认罪。
+
+本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
+
+较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/171bc573bc2c3621ab2f7773e024980e.webp?w=800&ssl=1&quality=75" alt="棉兰老岛今午5.2级地震 大马不受海啸威胁"></div><p align="center"><em>棉兰老岛今午5.2级地震 大马不受海啸威胁</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/21d95a3b1272abf141837b73c208bc9c.jpg?w=800&ssl=1&quality=75" alt="7名菲籍持械分子闯拿笃被捕 武装部队加强海域巡逻"></div><p align="center"><em>7名菲籍持械分子闯拿笃被捕 武装部队加强海域巡逻</em></p>
+
+標籤：菲律宾、法庭、非法入境
+
+
+---
+### 黄金投资案：警接113宗投报 捕3名代理助查
+
+*2026-12-16 11:21｜马新社*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/06/99de90c831c4b886769140e2159a9bb3.jpg?w=800&ssl=1&quality=75" alt="黄金投资案：警接113宗投报 捕3名代理助查"></div><p align="center"><em>黄金投资案：警接113宗投报 捕3名代理助查</em></p>
+
+（吉隆坡16日讯）截至今天，警方一共接获113宗有关斯里士曼丹（Sri Semantan）金店 黄金投资计划 的投报，损失总额达193万6097令吉99仙。
+
+武吉阿曼商业罪案调查局总监拿督鲁斯迪说，警方援引刑事法典第420条文（欺诈）及第406条文（失信），开启23份调查档案。
+
+他今天发文告说，该局也逮捕3名充当代理的人士，以协助调查此案。
+
+他说：“该计划的运作方式涉及提供各种黄金储存、 投资及买卖配套 。
+
+“当中包括客户获献议在6个月内每月领取回酬，并获承诺归还原有黄金或交予客户同等重量的新黄金，胥视所选择的配套。
+
+“其他配套也包括以数码方式购买及储存黄金（e-gold），以及向客户献议出售黄金后可每月领取溢价（特别回购）。”
+
+鲁斯迪说，警方仍在进行深入调查，包括向证人录取口供，以及研究相关文件和交易记录。
+
+他指出，警方致力以独立、透明及专业的方式，依法展开每一项调查工作。
+
+“任何怀疑本身已受骗的人士，也受促报案以协助调查。”
+
+根据媒体上周四的报道，警方在对有关黄金投资计划 展开调查后 ，已逮捕12人及冻结总额超过318万令吉的34个银行户头。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/11483084c58c75478c8d168f691c40e1.jpg?w=800&ssl=1&quality=75" alt="黄金投资骗案再捕5人 累计21人落网包括网红"></div><p align="center"><em>黄金投资骗案再捕5人 累计21人落网包括网红</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/ea304c9cf26a9ebf2537257dbdbbaa3e.jpg?w=800&ssl=1&quality=75" alt="【斯里曼丹黄金投资骗局】警追查资金流向 31投报损失逾75万"></div><p align="center"><em>【斯里曼丹黄金投资骗局】警追查资金流向 31投报损失逾75万</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=800&ssl=1&quality=75" alt="【黄金投资案】警方将传召公司最高管理层助查"></div><p align="center"><em>【黄金投资案】警方将传召公司最高管理层助查</em></p>
+
+標籤：黄金投资、黄金、投资骗局、警方、斯里曼丹金店
+
+
+---
 ### 直落昂新建桥梁与衔接道路 料缓解当地交通拥堵
 
 *2026-12-16 11:00｜雪兰莪媒体团队*
@@ -406,7 +486,7 @@
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/06ade99c3b285017667233a69d23f28f.jpg?w=800&ssl=1&quality=30" alt="即日起开放申请佳节购物券 助金銮区选民“过好年”"></div><p align="center"><em>即日起开放申请佳节购物券 助金銮区选民“过好年”</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/905c4b28f460e74c7b17c1d205fe5506.jpg?w=800&ssl=1&quality=70" alt="农历新年购物券即日起开放申请 巴也加拉斯选民别错过！"></div><p align="center"><em>农历新年购物券即日起开放申请 巴也加拉斯选民别错过！</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/905c4b28f460e74c7b17c1d205fe5506.jpg?w=800&ssl=1&quality=65" alt="农历新年购物券即日起开放申请 巴也加拉斯选民别错过！"></div><p align="center"><em>农历新年购物券即日起开放申请 巴也加拉斯选民别错过！</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0bb7ca327893e959ec2246b2bc55f5df.jpg?w=800&ssl=1&quality=75" alt="今起开放农历新年购物券申请 王诗棋：直至额满为止"></div><p align="center"><em>今起开放农历新年购物券申请 王诗棋：直至额满为止</em></p>
 
@@ -492,7 +572,7 @@
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/94b0594b135c73a7d020b162576b3b84.jpg?w=800&ssl=1&quality=75" alt="PHB亏损逐年收窄至910万 安华：预计明年恢复盈利"></div><p align="center"><em>PHB亏损逐年收窄至910万 安华：预计明年恢复盈利</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/6c2794733bedbea61d0728042276e693.jpg?w=800&ssl=1&quality=65" alt="F1阔别近10年重返雪邦 安华：成2026年大马光荣时刻"></div><p align="center"><em>F1阔别近10年重返雪邦 安华：成2026年大马光荣时刻</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/6c2794733bedbea61d0728042276e693.jpg?w=800&ssl=1&quality=60" alt="F1阔别近10年重返雪邦 安华：成2026年大马光荣时刻"></div><p align="center"><em>F1阔别近10年重返雪邦 安华：成2026年大马光荣时刻</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/55136b977317ccda59e549e03b5aeaa3.png?w=800&ssl=1&quality=75" alt="安华：多元团结是国家优势 促新生代摒弃狭隘种族主义"></div><p align="center"><em>安华：多元团结是国家优势 促新生代摒弃狭隘种族主义</em></p>
 
@@ -748,54 +828,6 @@
 
 
 ---
-### 网民促地方政府主动处理投诉 勿等大臣亲自介入才行动
-
-*2026-12-16 06:22｜雪兰莪媒体团队*
-
-网民促地方政府主动处理民生投诉，勿等大臣介入，并呼吁恢复地方政府选举，推动市议会问责。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/72bb86c01c867629b5ebe34adef09046.jpg?w=800&ssl=1&quality=75" alt="网民促地方政府主动处理投诉 勿等大臣亲自介入才行动"></div><p align="center"><em>网民促地方政府主动处理投诉 勿等大臣亲自介入才行动</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f284fc65b9bfd68c8f51f6322c9de675.jpg?w=800&ssl=1&quality=75"></div>
-
-（莎阿南16日讯）网民纷纷在社交媒体上敦促地方政府（PBT）主动处理地方民生投诉，而非每次都等到雪州大臣阿米鲁丁亲自介入，才采取行动。
-
-Threads用户muf_qa更公开呼吁恢复地方政府选举，以推动市议会问责，为社区提供更高效的服务。
-
-该用户直言，在雪州担任地方政府官员实在太轻松，每逢地方出现问题，民众都在网上标记（tag）雪州大臣，地方政府却依然照常运作，对投诉无动于衷。
-
-他批评，巴生皇城市政厅（MBDK）的情况尤其严重，社媒账号甚至关闭了留言功能，并再次呼吁恢复地方政府选举。
-
-另一名用户arefabadi_也赞同这项主张，认为唯有恢复地方政府选举，相关人士才会明确自身职责，切实处理基础设施问题。
-
-他指出，如今官员安坐办公室，民众对州议员、国会议员及州务大臣的熟悉程度，甚至高于负责当地事务的市议员，然而基础设施问题原本就属于市议员的职责范围。
-
-他也感叹，每当有人提出恢复地方政府选举，总会招来一批人的抨击与无理争论。
-
-此外，用户fithriyahaya81建议，日后若有网民在社交媒体上标记阿米鲁丁反映地方问题，大臣除了回应，也应直接标记当地州议员及相关地方政府。这项建议获得阿米鲁丁亲自回复，并向该用户致谢。
-
-此前，多名网民陆续在Threads投诉道路破损、路洞、交通灯失灵及突发水灾等民生问题。由于担忧这些情况危及道路使用者安全，网民往往直接在帖文中标记阿米鲁丁，希望问题尽快获得解决。
-
-近期获阿米鲁丁亲自回应的个案，包括 绍嘉娜太子城 （Bandar Saujana Putra）高架天桥出现路洞及路灯失灵。他随即指示瓜拉冷岳市议会（MPKL）与维修单位赶赴现场，展开修复工作。
-
-另一方面，有网民指控武吉拉贡（Bukit Lagong）存在非法养猪场，并质疑当局毫无作为。阿米鲁丁随后亲自发文澄清，援引士拉央市议会（MPS）利用无人机航拍展开的初步调查结果，指出有关地点并未发现任何养猪活动。
-
-此外，实达阿南（Setia Alam）日前发生水灾，有车主将轿车停放在安全地点避水，却因此接获泊车罚单。
-
-事件经网民在Threads揭发后，阿米鲁丁迅速指示莎阿南市政厅（MBSA），全面撤销所有针对受水灾影响车辆开出的泊车罚单。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d82e4dc2cd47f05ebc8366d8f57bcfbf.jpg?w=800&ssl=1&quality=75" alt="地方政府改革不能只换人 阿米鲁丁：须涵盖整个行政生态系统"></div><p align="center"><em>地方政府改革不能只换人 阿米鲁丁：须涵盖整个行政生态系统</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/4c4aa4486ccf3703d76b2606fdab120a.jpg?w=800&ssl=1&quality=75" alt="近两年接1305宗教场所违建投报 房地部：私人地主不得自行拆除"></div><p align="center"><em>近两年接1305宗教场所违建投报 房地部：私人地主不得自行拆除</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4305656f5004cb74b1b8b1963d996698.jpg?w=800&ssl=1&quality=75" alt="理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度"></div><p align="center"><em>理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/05/afcd00b22364d55472fd170002e61c65.jpg?w=800&ssl=1&quality=75" alt="阿米鲁丁：乌鲁冷岳防洪见效 加快推进高风险区治水"></div><p align="center"><em>阿米鲁丁：乌鲁冷岳防洪见效 加快推进高风险区治水</em></p>
-
-標籤：阿米鲁丁、地方政府、网民、投诉
-
-
----
 ### SARA余额不能带入2027年 受惠者受促把握期限
 
 *2026-12-16 06:00｜雪兰莪媒体团队*
@@ -1026,83 +1058,51 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 
 ---
-### 17岁少年医院治疗期间身亡 警向5人录供包括实习医生
+### 网民促地方政府主动处理投诉 勿等大臣亲自介入才行动
 
-*2026-12-16 04:35｜雪兰莪媒体团队*
+*2026-12-16 06:22｜雪兰莪媒体团队*
 
-17岁少年在居林医院治疗期间身亡，警方已向5人录供包括一名实习医生，尚未逮捕任何人，援引疏忽致死条文调查。
+网民促地方政府主动处理民生投诉，勿等大臣介入，并呼吁恢复地方政府选举，推动市议会问责。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/420d949456963ebc4cf0cad59000cc21.webp?w=800&ssl=1&quality=75" alt="17岁少年医院治疗期间身亡 警向5人录供包括实习医生"></div><p align="center"><em>17岁少年医院治疗期间身亡 警向5人录供包括实习医生</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/72bb86c01c867629b5ebe34adef09046.jpg?w=800&ssl=1&quality=75" alt="网民促地方政府主动处理投诉 勿等大臣亲自介入才行动"></div><p align="center"><em>网民促地方政府主动处理投诉 勿等大臣亲自介入才行动</em></p>
 
-（居林16日讯）针对一名17岁少年在居林一家医院接受治疗期间不幸身亡的案件，警方证实已向5名人士录取口供，包括一名男性实习医生，以协助调查。
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f284fc65b9bfd68c8f51f6322c9de675.jpg?w=800&ssl=1&quality=75"></div>
 
-居林警区副主任东姑莫哈末费沙副警监指出，警方仍就这起案件展开进一步调查，并已向涉案的27岁男性实习医生录供，但截至目前尚未逮捕任何人。
+（莎阿南16日讯）网民纷纷在社交媒体上敦促地方政府（PBT）主动处理地方民生投诉，而非每次都等到雪州大臣阿米鲁丁亲自介入，才采取行动。
 
-“警方将尽快完成调查报告，并提呈给副检察司，以寻求进一步指示。”
+Threads用户muf_qa更公开呼吁恢复地方政府选举，以推动市议会问责，为社区提供更高效的服务。
 
-费沙今日发文告提出上述进展，同时也呼吁公众给予合作，切勿对此案诸多揣测而影响调查工作。
+该用户直言，在雪州担任地方政府官员实在太轻松，每逢地方出现问题，民众都在网上标记（tag）雪州大臣，地方政府却依然照常运作，对投诉无动于衷。
 
-据媒体昨日报道，一名17岁少年在医院接受治疗期间，疑因医护人员而不幸身亡。
+他批评，巴生皇城市政厅（MBDK）的情况尤其严重，社媒账号甚至关闭了留言功能，并再次呼吁恢复地方政府选举。
 
-警方目前正援引刑事法典第304A条文（疏忽致死），调查此案。
+另一名用户arefabadi_也赞同这项主张，认为唯有恢复地方政府选举，相关人士才会明确自身职责，切实处理基础设施问题。
 
-少年医院治疗期间身亡 母疑医护疏忽给药报警
+他指出，如今官员安坐办公室，民众对州议员、国会议员及州务大臣的熟悉程度，甚至高于负责当地事务的市议员，然而基础设施问题原本就属于市议员的职责范围。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/fd4518161acf7fd38690d2ee09ebb995.jpg?w=800&ssl=1&quality=75" alt="少年医院治疗期间身亡 母疑医护疏忽给药报警"></div>
+他也感叹，每当有人提出恢复地方政府选举，总会招来一批人的抨击与无理争论。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/924dd65f9376e09ac65a64869d724225.webp?w=800&ssl=1&quality=75" alt="19岁少年骑摩托坠河 不幸溺毙"></div><p align="center"><em>19岁少年骑摩托坠河 不幸溺毙</em></p>
+此外，用户fithriyahaya81建议，日后若有网民在社交媒体上标记阿米鲁丁反映地方问题，大臣除了回应，也应直接标记当地州议员及相关地方政府。这项建议获得阿米鲁丁亲自回复，并向该用户致谢。
 
-九皇爷出巡电击事故 16岁少年不敌死神今离世
+此前，多名网民陆续在Threads投诉道路破损、路洞、交通灯失灵及突发水灾等民生问题。由于担忧这些情况危及道路使用者安全，网民往往直接在帖文中标记阿米鲁丁，希望问题尽快获得解决。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/07012b7d833e7e62e59a86fe77aa41cd.png?w=800&ssl=1&quality=75" alt="九皇爷出巡电击事故 16岁少年不敌死神今离世"></div>
+近期获阿米鲁丁亲自回应的个案，包括 绍嘉娜太子城 （Bandar Saujana Putra）高架天桥出现路洞及路灯失灵。他随即指示瓜拉冷岳市议会（MPKL）与维修单位赶赴现场，展开修复工作。
 
-中四女生毙命礼堂案 16岁少年遭延扣6天
+另一方面，有网民指控武吉拉贡（Bukit Lagong）存在非法养猪场，并质疑当局毫无作为。阿米鲁丁随后亲自发文澄清，援引士拉央市议会（MPS）利用无人机航拍展开的初步调查结果，指出有关地点并未发现任何养猪活动。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/5385ac0de2dd3d4a281bc468e8405043.jpg?w=800&ssl=1&quality=75" alt="中四女生毙命礼堂案 16岁少年遭延扣6天"></div>
+此外，实达阿南（Setia Alam）日前发生水灾，有车主将轿车停放在安全地点避水，却因此接获泊车罚单。
 
-標籤：少年、身亡、居林警区
+事件经网民在Threads揭发后，阿米鲁丁迅速指示莎阿南市政厅（MBSA），全面撤销所有针对受水灾影响车辆开出的泊车罚单。
 
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d82e4dc2cd47f05ebc8366d8f57bcfbf.jpg?w=800&ssl=1&quality=75" alt="地方政府改革不能只换人 阿米鲁丁：须涵盖整个行政生态系统"></div><p align="center"><em>地方政府改革不能只换人 阿米鲁丁：须涵盖整个行政生态系统</em></p>
 
----
-### 卡立诺丁否认艘LCS不具作战能力 称配备多种武器系统
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/4c4aa4486ccf3703d76b2606fdab120a.jpg?w=800&ssl=1&quality=75" alt="近两年接1305宗教场所违建投报 房地部：私人地主不得自行拆除"></div><p align="center"><em>近两年接1305宗教场所违建投报 房地部：私人地主不得自行拆除</em></p>
 
-*2026-12-16 04:06｜雪兰莪媒体团队*
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4305656f5004cb74b1b8b1963d996698.jpg?w=800&ssl=1&quality=75" alt="理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度"></div><p align="center"><em>理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度</em></p>
 
-卡立诺丁否认首艘LCS不具作战能力，称仍配备多种武器系统，阿特马卡反舰导弹整合成本与时间表尚未敲定。
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/05/afcd00b22364d55472fd170002e61c65.jpg?w=800&ssl=1&quality=75" alt="阿米鲁丁：乌鲁冷岳防洪见效 加快推进高风险区治水"></div><p align="center"><em>阿米鲁丁：乌鲁冷岳防洪见效 加快推进高风险区治水</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/5b4fb97dc631e9a8ca63fc1856cdcde4.jpg?w=800&ssl=1&quality=75" alt="卡立诺丁否认艘LCS不具作战能力 称配备多种武器系统"></div><p align="center"><em>卡立诺丁否认艘LCS不具作战能力 称配备多种武器系统</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/10/9f661f899651047c248996ed2edc5335.jpg?w=800&ssl=1&quality=75"></div>
-
-（吉隆坡16日讯）国防部长拿督斯里卡立诺丁否认，预定于明年交付的首艘滨海战斗舰（LCS）将不具备作战能力。
-
-卡立在国会书面答复中指出，该舰仍将配备多种武器系统，支援海军执行各项作战任务。
-
-他说，相关武器系统包括用于反水面作战的57毫米主炮、用于防空作战的舰对空导弹、用于反潜作战的声纳和鱼雷，以及用于电子战的通讯情报系统和箔条干扰弹发射器。
-
-他强调，尽管首艘滨海战斗舰于2027年交付时尚未配备土耳其阿特马卡（Atmaca）反舰导弹系统，但指该舰完全不具备作战能力的说法并不准确。
-
-至于财务影响，卡立表示，采购及整合阿特马卡反舰导弹系统的总成本尚未敲定，因为相关技术需求仍在审查中，包括发射系统的供应，以及与舰艇作战管理系统（CMS）的整合工作。
-
-他说，该舰何时能具备完整作战能力，将取决于发射系统的供应情况，以及阿特马卡反舰导弹与舰艇作战管理系统的整合进度。
-
-卡立是针对上议员聂阿都询问，滨海战斗舰还需多久才能达到全面作战就绪状态，作出上述答复。
-
-聂阿都也询问，若该舰于2027年交付时仍未具备完整作战能力，国防部目前评估的替代武器系统能在多大程度上保障国家防卫能力，以及是否需要额外资金或新增拨款。
-
-本周较早前，国防分析员扎基沙烈促请国防部长公开首艘滨海战斗舰交付时所具备的作战能力、阿特马卡反舰导弹的采购成本、交付与整合时间表，以及其余4艘滨海战斗舰的最新竣工时间表。
-
-扎基指出，首艘滨海战斗舰可能在尚未配备原定反舰及防空导弹的情况下交付，因而无法达到原先规划的完整作战能力。
-
-他估计，将土耳其阿特马卡反舰导弹整合至舰艇作战管理系统，可能至少需要两年，因为发射装置、火控系统及电子系统的相容性，都必须经过测试与验证。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/21d95a3b1272abf141837b73c208bc9c.jpg?w=800&ssl=1&quality=75" alt="7名菲籍持械分子闯拿笃被捕 武装部队加强海域巡逻"></div><p align="center"><em>7名菲籍持械分子闯拿笃被捕 武装部队加强海域巡逻</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6ea2343de95b9ebfcf8bc12618cedfb4.jpg?w=800&ssl=1&quality=65" alt="携枪闯大马海域遭逮 7菲律宾人两穿菲警制服"></div><p align="center"><em>携枪闯大马海域遭逮 7菲律宾人两穿菲警制服</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/9d5a8872c9c4e8f51c1b41d407bca624.jpg?w=800&ssl=1&quality=75" alt="卡立诺丁：应对东北季候风 武装部队5234军人严阵以待"></div><p align="center"><em>卡立诺丁：应对东北季候风 武装部队5234军人严阵以待</em></p>
-
-標籤：战斗舰、卡立诺丁
+標籤：阿米鲁丁、地方政府、网民、投诉
 
 
 ---
@@ -1512,7 +1512,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7e55523a424761b372173a9f730ddd99.jpg?w=800&ssl=1&quality=75" alt="甲洞帝沙组屋斜坡侵蚀 MPS联手多机构商对策"></div><p align="center"><em>甲洞帝沙组屋斜坡侵蚀 MPS联手多机构商对策</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/661683bb6bb839aab56ea4ec00974560.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/661683bb6bb839aab56ea4ec00974560.jpg?w=800&ssl=1&quality=65"></div>
 
 （莎阿南16日讯）士拉央市议会（MPS）联合相关政府机构，实地评估甲洞帝沙第一期组屋（Pangsapuri Kos Rendah Desa Satu）的斜坡侵蚀情况，并商讨应对措施，以保障居民安全。
 
@@ -2184,11 +2184,11 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/fc62501b40817cd577e1e493c8c50917.png?w=800&ssl=1&quality=75" alt="🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈"></div><p align="center"><em>🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈</em></p>
 
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/afbf2922a85c3eb59e334ed0895df7b2.jpg?w=800&ssl=1&quality=75" alt="直落昂新建桥梁与衔接道路 料缓解当地交通拥堵"></div><p align="center"><em>直落昂新建桥梁与衔接道路 料缓解当地交通拥堵</em></p>
+
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/abfc56397044479baa293c857f87b2f4.jpg?w=800&ssl=1&quality=75" alt="警捣巴生港口贩毒集团 起5205万毒品捕10人"></div><p align="center"><em>警捣巴生港口贩毒集团 起5205万毒品捕10人</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/9013e8d6f96c39ce66837c96c9b14ca5.webp?w=800&ssl=1&quality=75" alt="巴生港及浮罗交怡港 1215起启用MyNIISe二维码通关"></div><p align="center"><em>巴生港及浮罗交怡港 1215起启用MyNIISe二维码通关</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/fec35b61f58177b0936527a230f3ca3d.png?w=800&ssl=1&quality=75" alt="巴生港口区明起迎大涨潮 最高水位料达5.3米"></div><p align="center"><em>巴生港口区明起迎大涨潮 最高水位料达5.3米</em></p>
 
 標籤：巴生港口、巴生港务局、港口、谢汉廷、蔡胜华、报关行、货运
 

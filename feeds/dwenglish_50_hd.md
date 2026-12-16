@@ -1,3 +1,23 @@
+### Ukraine: US hails record prisoner swap amid deadly strikes
+
+*2026-12-16 11:26*
+
+US envoys visiting Belarus hailed a record Russia-Ukraine prisoner swap as a breakthrough. Meanwhile, deadly missile strikes underscored how far the two sides remain from peace. Follow DW for the latest.
+
+標籤：News
+
+
+---
+### Kenya: Anthrax-infected hippo meat kills 5, infects dozens
+
+*2026-12-16 11:11*
+
+At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal was infected with anthrax bacteria.
+
+標籤：News
+
+
+---
 ### Pakistan: 10 dead in Balochistan militant attack, army says
 
 *2026-12-16 09:54*
@@ -475,23 +495,3 @@ Jews in Germany have reacted to the Alternative for Germany's rise to power in S
 Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally opens. It is part of the Emirates' push to change its conservative image.
 
 標籤：Culture
-
-
----
-### Women's football: Study finds 1 in 5 players unpaid for country
-
-*2026-12-10 12:23*
-
-As FIFA gears up for the draw for next year's Women's World Cup, a survey shows that the vast majority of players remain unhappy about their pay and conditions, particularly at international tournaments.
-
-標籤：Sports
-
-
----
-### How China's WTO membership changed global trade forever
-
-*2026-12-10 10:25*
-
-The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits outweighed the costs?
-
-標籤：Business

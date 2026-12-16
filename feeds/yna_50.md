@@ -750,7 +750,7 @@ lizhengyun@yna.co.kr
 
 当月失业人数60.7万人，同比减少5.4万人；失业率为2%，同比下降0.2个百分点。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F11%2FPYH2026111113540001300_P4.jpg&q=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/11/PYH2026111113540001300_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
 

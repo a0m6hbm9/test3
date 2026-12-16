@@ -968,27 +968,133 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 *2026-10-02 10:05*
 
-2026 年 9 月 15 — 18 日，第六届水文化国际研讨会在 新疆维吾尔自治区 吐鲁番市召开。本次会议由中国水利水电科学研究院、联合国教科文组织东亚地区办事处、新疆维吾尔自治区坎儿井研究会联合主办，新疆维吾尔自治区水利厅、吐鲁番市人民政府指导，流域水循环与水安全全国重点实验室、中国国家灌溉排水委员会、国际泥沙研究培训中心、吐鲁番市水利局、吐鲁番市水利科学研究所协办，以 “ 丝路水脉 惠泽古今 —— 干旱地区节水智慧传承与创新 ” 为主题，围绕干旱地区水文化、水智慧保护传承与利用等国际社会普遍关注的热点问题展开交流讨论。
+UNESCO
+
+<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg" alt="Image 1: 主页"></div><p align="center"><em>Image 1: 主页</em></p>
+
+<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg" alt="Image 2: 主页"></div><p align="center"><em>Image 2: 主页</em></p>
+
+* 会员国门户
+
+中文
+
+* 我们是谁
+
+* 我们的工作
+
+* 资源
+
+* 新闻
+
+搜索
+
+新闻
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-09/image001_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 22: Group Photo"></div><p align="center"><em>Image 22: Group Photo</em></p>
+
+Group Photo
+
+2 October 2026
+
+2026 年 9 月 15—18 日，第六届水文化国际研讨会在 新疆维吾尔自治区 吐鲁番市召开。本次会议由中国水利水电科学研究院、联合国教科文组织东亚地区办事处、新疆维吾尔自治区坎儿井研究会联合主办，新疆维吾尔自治区水利厅、吐鲁番市人民政府指导，流域水循环与水安全全国重点实验室、中国国家灌溉排水委员会、国际泥沙研究培训中心、吐鲁番市水利局、吐鲁番市水利科学研究所协办，以 “ 丝路水脉 惠泽古今 —— 干旱地区节水智慧传承与创新 ” 为主题，围绕干旱地区水文化、水智慧保护传承与利用等国际社会普遍关注的热点问题展开交流讨论。
 
 联合国教科文组织东亚地区办事处主任和代表夏泽翰，中国水利水电科学研究院院长王建华，中国水利部办公厅一级巡视员李晓琳，联合国粮农组织驻华助理代表徐明，新疆维吾尔自治区水利厅党组书记张强，新疆维吾尔自治区吐鲁番市委书记文天平致开幕辞，农村水利水电司司长倪文进，国际合作与科技司副司长徐静，水利部宣传教育中心副主任孟辉出席开幕式，中国水利水电科学研究院副院长蒋云钟主持开幕式。来自欧洲、美洲、大洋洲、非洲、亚洲近 30 个国家的政府部门、科研机构、高校及国际组织的学者代表参会。
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-09/image003.png.webp?w=800&ssl=1&quality=75" alt="Image 23: Prof Shahbaz Khan delivering his opening"></div><p align="center"><em>Image 23: Prof Shahbaz Khan delivering his opening</em></p>
+
+Prof Shahbaz Khan delivering his opening
+
 夏泽翰表示，吐鲁番独特的绿洲文明和绵延千年的水利实践，生动诠释了水工程、文化遗产与社区生活相互交融的历史智慧。未来，联合国教科文组织东亚地区办事处将进一步深化与中国水利领域科研机构及相关国际组织的交流合作，推动水科学、水文化与遗产保护协同发展，加强亚太区域水文化议题的国际交流与合作，共同探索更加可持续、更具韧性的水未来。
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-09/image005_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 24: Prof WANG Jianhua delivering his opening speech"></div><p align="center"><em>Image 24: Prof WANG Jianhua delivering his opening speech</em></p>
+
+Prof WANG Jianhua delivering his opening speech
 
 王建华表示，水文化作为中华优秀传统文化的重要组成部分，是水利高质量发展的精神动力。全球气候变化导致水安全风险加剧，国际社会比以往任何时候都更加需要携手合作，共同探寻干旱地区水资源可持续发展路径，提炼各具地域特色、值得全球共享共鉴的水文化成果。作为水文化国际研讨会的发起单位，中国水利水电科学研究院数十年深耕水利史与水文化研究，愿同国际社会一道促进水文化繁荣发展、水文明交流互鉴。
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-09/image007.png.webp?w=800&ssl=1&quality=75" alt="Image 25: Prof LI Xiaolin delivering her opening speech"></div><p align="center"><em>Image 25: Prof LI Xiaolin delivering her opening speech</em></p>
+
+Prof LI Xiaolin delivering her opening speech
+
 李晓琳表示，水利部坚持把水文化建设与水安全、水资源、水生态、水环境统筹谋划、一体推进，正在加快推进构建水文化保护、传承、弘扬三大体系。她倡议，既要守护好大运河、灵渠、都江堰等蜚声中外的水利瑰宝，也要高度重视坎儿井这类干旱地区特色水利遗产，完整保护其工程体系、传统技艺、民俗文化与绿洲生态，守护好弥足珍贵的治水历史记忆。
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-09/image009.png.webp?w=800&ssl=1&quality=75" alt="Image 26: Mr XU Ming delivering his opening speech"></div><p align="center"><em>Image 26: Mr XU Ming delivering his opening speech</em></p>
+
+Mr XU Ming delivering his opening speech
 
 徐明表示，近年来，联合国粮食及农业组织与中国水利、农业等部门及科研机构积极开展合作，在水资源可持续利用、生态保护和气候智慧型农业等领域取得积极进展。希望以本次研讨会为契机，进一步加强各方在水文化传承、水资源治理与创新实践方面的交流合作，推动传统水智慧与现代科学技术相融合，共同促进更加高效、包容、韧性和可持续的农业粮食系统发展。
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-09/image011_0.png.webp?w=800&ssl=1&quality=75" alt="Image 27: Mr ZHANG Qiang delivering his opening speech"></div><p align="center"><em>Image 27: Mr ZHANG Qiang delivering his opening speech</em></p>
+
+Mr ZHANG Qiang delivering his opening speech
+
 张强表示，新时代新疆治水，正是以习近平总书记十六字治水思路为根本遵循，把古人的智慧，转化为水资源集中统一管理、刚性约束、精准配置的现代治理实践，实现从千年水脉到现代水网的传承和跨越。坚守新疆水文化的根与魂，创新应用新时代坎儿井，奋力打造全国乃至世界一流农业节水增效新高地。期待与全球干旱地区开展交流合作，为全球干旱区可持续发展提供可复制的新疆方案，贡献中国智慧。
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-09/image013_0.png.webp?w=800&ssl=1&quality=75" alt="Image 28: Mr WEN Tianping delivering his opening speech"></div><p align="center"><em>Image 28: Mr WEN Tianping delivering his opening speech</em></p>
+
+Mr WEN Tianping delivering his opening speech
 
 文天平表示，吐鲁番作为中国的热极、旱极和内陆最低之极，极致独特的地理气候，造就了吐鲁番独树一帜、古今辉映的干旱治水智慧与文化底蕴。坎儿井就是中原井渠技术西传、中西亚水利经验东渐，并在吐鲁番融合再造的伟大工程。期待国际同行成为吐鲁番水文化的传播者、水治理的智囊团、水事业的同行者，共同书写全球水文化传承发展新篇章。
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-09/image016_2.jpg.webp?w=800&ssl=1&quality=75" alt="Image 29: Prof JIANG Yunzhong moderated the opening ceremony"></div><p align="center"><em>Image 29: Prof JIANG Yunzhong moderated the opening ceremony</em></p>
+
+Prof JIANG Yunzhong moderated the opening ceremony
+
 主旨报告由吐鲁番市人民政府副市长聂艳主持，新疆维吾尔自治区水利厅副厅长李江，联合国教科文组织前自然科学助理总干事、可持续发展大数据国际研究中心特别顾问柯瑞卿，国际灌溉排水委员会主席马可·阿西里，中国水科院减灾中心综合办公室主任张诚分别围绕干旱区水资源高效利用、水文化国际合作、灌溉用水管理，以及水利史研究回顾与展望等议题作了精彩报告，从本土实践到国际经验、从历史智慧到现代挑战，为与会者呈现了一场跨学科、跨领域的水文化思想盛宴。
 
-本次会议设置 5 个学术议题、组织 2 场专题特邀会议和 5 场议题分会，其中包括联合国教科文组织政府间水文计划亚太地区指导委员会（ IHP-RSCAP ）第 33 次会议，共汇聚了来自 20 多个 IHP 国家委员会、联合国教科文组织二类中心和联合国教科文组织教席的代表。会议共安排了 66 场高水平学术报告，并组织中外代表调研坎儿井博物馆、世界遗产地汉唐时期交河城水利历史遗存和农业智慧节水示范点。通过多维度的交流研讨和实地调研，进一步推动了干旱区水文化研究成果的共享，深化了各国对水文化在水资源治理、水安全保障中重要价值的共识，为全球干旱地区应对气候变化与水资源挑战、实现可持续发展汇聚了更多智慧与力量。
+* Prof LI Jiang delivering his keynote presentation * Prof Gretchen Kalonji delivering her keynote presentation * Dr Marco Arcieri delivering his keynote presentation * Prof ZHANG Cheng delivering his keynote presentation
 
-“水文化国际研讨会”是中国水利水电科学研究院倡议并与联合国教科文组织东亚地区办事处联合主办的水文化领域学术交流活动， 2021 年至今已连续举办六届，成为具有全球影响力的水文化学术交流品牌活动。会议的成功举办是贯彻落实习近平文化思想以及关于治水重要论述的具体实践，是积极推动构建人类命运共同体的务实举措。会议将进一步推动全球水文化交流与合作，展现新时代中国水利事业以文化塑魂、以文明立基的战略担当，为推进全球水文化共建共享、促进人水和谐共生注入新动能。
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-09/image017_2.png.webp?w=800&ssl=1&quality=75" alt="Image 30: Prof LI Jiang delivering his keynote presentation"></div><p align="center"><em>Image 30: Prof LI Jiang delivering his keynote presentation</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-09/image019_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 31: Prof Gretchen Kalonji delivering her keynote presentation"></div><p align="center"><em>Image 31: Prof Gretchen Kalonji delivering her keynote presentation</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-09/image021_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 32: Dr Marco Arcieri delivering his keynote presentation"></div><p align="center"><em>Image 32: Dr Marco Arcieri delivering his keynote presentation</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-09/image023_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 33: Prof ZHANG Cheng delivering his keynote presentation"></div><p align="center"><em>Image 33: Prof ZHANG Cheng delivering his keynote presentation</em></p>
+
+1/
+
+Previous _chevron\_left_ Next _chevron\_right_
+
+本次会议设置 5 个学术议题、组织 2 场专题特邀会议和 5 场议题分会，其中包括联合国教科文组织政府间水文计划亚太地区指导委员会（IHP-RSCAP）第 33 次会议，共汇聚了来自 20 多个 IHP 国家委员会、联合国教科文组织二类中心和联合国教科文组织教席的代表。会议共安排了 66 场高水平学术报告，并组织中外代表调研坎儿井博物馆、世界遗产地汉唐时期交河城水利历史遗存和农业智慧节水示范点。通过多维度的交流研讨和实地调研，进一步推动了干旱区水文化研究成果的共享，深化了各国对水文化在水资源治理、水安全保障中重要价值的共识，为全球干旱地区应对气候变化与水资源挑战、实现可持续发展汇聚了更多智慧与力量。
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-09/image025_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 34: Affix the official seal of the “International Seminar on Water Culture”"></div><p align="center"><em>Image 34: Affix the official seal of the “International Seminar on Water Culture”</em></p>
+
+Affix the official seal of the “International Seminar on Water Culture”
+
+“水文化国际研讨会”
+
+“水文化国际研讨会”是中国水利水电科学研究院倡议并与联合国教科文组织东亚地区办事处联合主办的水文化领域学术交流活动，2021 年至今已连续举办六届，成为具有全球影响力的水文化学术交流品牌活动。会议的成功举办是贯彻落实习近平文化思想以及关于治水重要论述的具体实践，是积极推动构建人类命运共同体的务实举措。会议将进一步推动全球水文化交流与合作，展现新时代中国水利事业以文化塑魂、以文明立基的战略担当，为推进全球水文化共建共享、促进人水和谐共生注入新动能。
+
+Copied to clipboard
+
+新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=800&ssl=1&quality=75" alt="Image 35: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 35: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
+新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=800&ssl=1&quality=75" alt="Image 36: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>Image 36: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+
+文章 2026IYF南京篇——青年主导的文化遗产与人工智能创新 6 December 2026
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 37: 2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>Image 37: 2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
+
+文章 2026IYF长沙篇——青年创作者运用人工智能重构遗产表达 6 December 2026
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC_8286-opq5214672346_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 38: 2026IYF长沙篇——青年创作者运用人工智能重构遗产表达"></div><p align="center"><em>Image 38: 2026IYF长沙篇——青年创作者运用人工智能重构遗产表达</em></p>
+
+新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 2 December 2026
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=800&ssl=1&quality=75" alt="Image 41: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 41: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
+新闻 推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办 19 November 2026
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 42: 推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>Image 42: 推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
+
+我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
+
+close
 
 
 ---
@@ -1082,21 +1188,67 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 *2026-09-09 13:11*
 
+UNESCO
+
+<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg" alt="Image 1: 主页"></div><p align="center"><em>Image 1: 主页</em></p>
+
+<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg" alt="Image 2: 主页"></div><p align="center"><em>Image 2: 主页</em></p>
+
+* 会员国门户
+
+中文
+
+* 我们是谁
+
+* 我们的工作
+
+* 资源
+
+* 新闻
+
+搜索
+
+新闻
+
+今天，超过25位来自世界各地、负责教育事务的部长及指定代表通过联合声明，呼吁在人工智能时代继续将教育作为一项人权和共同利益加以维护。
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-09/DLW%20ministerial%20meeting.jpg.webp?w=800&ssl=1&quality=75" alt="Image 22: DLW 2026 ministerial meeting"></div><p align="center"><em>Image 22: DLW 2026 ministerial meeting</em></p>
+
+© UNESCO/Saskia Maitrepierre
+
+9 September 2026
+
 这份部长级声明于 9 月 8 日在巴黎联合国教科文组织总部举行的 2026 年数字学习周 期间发布。声明阐明了共同优先事项，目的是确保人工智能融入教育的方式和条件能够通过协商治理、公共问责以及对师生权益的尊重来决定。
 
-今年数字学习周的主题是 “ 人工智能时代的教育：真相｜冲突｜前沿 ” ，吸引了 1500 多名现场参会者以及数千名线上参与者，其中包括教育部长、高级别专家、科技行业代表、教育工作者和学生。
+今年数字学习周的主题是“人工智能时代的教育：真相｜冲突｜前沿”，吸引了 1500 多名现场参会者以及数千名线上参与者，其中包括教育部长、高级别专家、科技行业代表、教育工作者和学生。
 
 部长级声明 指出，人工智能正在带来深刻变化，包括改变学习者的思维方式、教师行使专业判断的方式，以及学习评价方式。声明指出，尽管人工智能有潜力扩大教育机会、为学习者提供支持，但这些益处能否实现，取决于协商治理、人类支持以及充分准备。更为重要的是，声明确认：若人工智能取代人际关系和人类判断，这对学习毫无助益。
 
 这份部长级声明是维护公共利益、批判性理解、教师主体性以及团结协作的响亮号召。如何将人工智能融入教育，是一个需要由公众决断、并接受公共问责的问题。
 
+陈群 联合国教科文组织教育助理总干事
+
 部长级声明提出 8 项行动重点，分别是：
+
+* 恢复公共利益导向的条件 ，确保人工智能系统具备可审计性、数据可移植性，并接受公共监督，即使学习者是通过免费服务层级、捐赠或供应商协议接触到这些系统。 * 保护批判性理解能力的发展 ，开发和使用能够促使学习者进行推理和认知活动的人工智能，并依据联合国教科文组织的两套人工智能能力框架，加大对教师和学生人工智能能力的投入。 * 培养教师主体性 ，包括投资教师培养和专业发展，并确保教师参与决定哪些系统进入其课堂。声明强调，人工智能必须支持教师的专业贡献和判断，而非取代他们。 * 采取以儿童和青少年权利、不断发展的能力以及教育需求为基础的方法， 推动符合年龄和发展阶段的人工智能，并保护学习者 ；在必要情况下，应当能够暂停或终止人工智能的使用。 * 以公共利益为导向管理教育数据 ，承认学习者和教师，尤其是儿童，是其自身数据的权利主体，并让他们参与有关收集和处理其数据的系统相关决策。 * 从设计之初就融入公平与包容 ，包括采用包容性和多语言设计，并确保能够根据实际使用这些系统的学习者所处的语言、能力和情境，对人工智能系统进行评估。 * 在采用人工智能之前 核算其全部拥有成本 ，优先考虑互操作性、可移植性和开源系统，确保教育系统在必要时能够调整方向。 * 在国家和区域层面 建设并共享人工智能治理能力 ，确保任何教育系统都不必独自面对人工智能系统供应高度集中的局面。
 
 声明敦促人工智能系统提供商在部署系统之前提供其教育效益证据，使其系统具有可解释性和可审计性，并能够对所造成的伤害承担责任。声明同时呼吁国际社会支持那些相关能力最为薄弱的教育系统，并邀请联合国教科文组织继续召集全球对话，监测人工智能如何重塑教育的公共使命，报告相关进展并为政策制定提供信息。
 
-在数字学习周开幕首日，联合国教科文组织发布了第二次年度高等教育人工智能调查的结果。调查对象主要是 联合国教科文组织教席全球网络 。调查发现， 93% 的学术人员认为，学生正在使用生成式人工智能完成作业； 63% 则认为学生的认知能力有所下降。
+Ministerial Statement: Sustaining education as a common good in the age of AI
 
-大多数受访者预期学生在完成特定作业时会使用人工智能，或在使用人工智能时加以说明。不到 1% 的受访者支持完全禁用人工智能， 2% 建议不设限制。与此同时 2/3 的受访者认为，由其专业学会发布人工智能使用指南将会 “ 有用 ” 或 “ 非常有用 ” 。
+UNESCO
+
+2026
+
+Available in...
+
+* English
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/document_block_mobile/public/unesdoc_medias/0000399360.png.webp?w=800&ssl=1&quality=75" alt="Image 23: 0000399360"></div><p align="center"><em>Image 23: 0000399360</em></p>
+
+在数字学习周开幕首日，联合国教科文组织发布了第二次年度高等教育人工智能调查的结果。调查对象主要是 联合国教科文组织教席全球网络 。调查发现，93%的学术人员认为，学生正在使用生成式人工智能完成作业；63%则认为学生的认知能力有所下降。
+
+大多数受访者预期学生在完成特定作业时会使用人工智能，或在使用人工智能时加以说明。不到 1%的受访者支持完全禁用人工智能，2%建议不设限制。与此同时 2/3 的受访者认为，由其专业学会发布人工智能使用指南将会“有用”或“非常有用”。
 
 部长级声明建立在联合国教科文组织长期工作的基础之上。这些工作通过理念、规范、实践和伙伴关系，推动形成有关人工智能及教育未来的全球议程。
 
@@ -1106,9 +1258,41 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 这项教育领域的工作与教科文组织在人工智能伦理治理方面更广泛的工作相辅相成，其中包括其 194 个会员国于 2021 年通过的首份关于人工智能伦理的国际规范性框架。
 
-2026 年数字学习周在巴黎联合国教科文组织总部举行，汇聚全球关于人工智能与教育的 “ 真相、冲突与前沿 ” 的不同视角，议题包括人工智能安全与主权、人类学习、教师主体性、高等教育以及协商治理。
+2026 年数字学习周在巴黎联合国教科文组织总部举行，汇聚全球关于人工智能与教育的“真相、冲突与前沿”的不同视角，议题包括人工智能安全与主权、人类学习、教师主体性、高等教育以及协商治理。
 
-联合国教科文组织还发布了一份工作文件 —— 《在人工智能时代维护教育这一共同利益：协商治理的必要性》，以及由专家撰写的 6 份背景文件，主题涵盖人工智能安全、年龄适宜性、采购和主权等。这些文件将在数字学习周期间及其后公开，供公众评论和参与咨询。所收到的意见将汇总形成一系列政策简报，并计划于 2027 年 3 月举行的下一届数字学习周期间发布。
+联合国教科文组织还发布了一份工作文件——《在人工智能时代维护教育这一共同利益：协商治理的必要性》，以及由专家撰写的 6 份背景文件，主题涵盖人工智能安全、年龄适宜性、采购和主权等。这些文件将在数字学习周期间及其后公开，供公众评论和参与咨询。所收到的意见将汇总形成一系列政策简报，并计划于 2027 年 3 月举行的下一届数字学习周期间发布。
+
+Copied to clipboard
+
+SDG 4 - Ensure inclusive and equitable quality education and promote lifelong learning opportunities for all
+
+新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=800&ssl=1&quality=75" alt="Image 24: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 24: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
+新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=800&ssl=1&quality=75" alt="Image 25: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>Image 25: 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+
+文章 2026IYF南京篇——青年主导的文化遗产与人工智能创新 6 December 2026
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 26: 2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>Image 26: 2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
+
+文章 2026IYF长沙篇——青年创作者运用人工智能重构遗产表达 6 December 2026
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC_8286-opq5214672346_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 27: 2026IYF长沙篇——青年创作者运用人工智能重构遗产表达"></div><p align="center"><em>Image 27: 2026IYF长沙篇——青年创作者运用人工智能重构遗产表达</em></p>
+
+新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 2 December 2026
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=800&ssl=1&quality=75" alt="Image 30: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 30: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
+新闻 推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办 19 November 2026
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 31: 推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>Image 31: 推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
+
+我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
+
+close
 
 
 ---
@@ -1222,21 +1406,97 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 *2026-08-05 17:48*
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/banner_mobile/article/2026-07/HappyChandara-2025-J2-LR-54%20Antony%20Holvoet.jpg.webp?w=800&ssl=1&quality=75" alt="Image 1: Girls learning agroecological knowledge in the field"></div><p align="center"><em>Image 1: Girls learning agroecological knowledge in the field</em></p>
+
+© Antony Holvoet/Toutes à l'école
+
+故事
+
+联合国教科文组织项目致力让科学成果惠及世界每一个角落，而首届在巴黎举行的“科学促进可持续发展国际十年”全球大会，正是这一进程中的里程碑事件。
+
+5 August 2026
+
 7月15-17日，来自世界各地的千余名科学家、决策者、创新人才齐聚教科文组织巴黎总部，出席首届 科学促进可持续发展国际十年（2024—2033年） 全球大会 。经过3天的深入对话与伙伴关系建设，大会发布标志性报告 《处于转折点的科学》 ，对科学十年迄今成果进行首次全球评估。
 
 报告指出，强劲发展势头与不平衡共存。报告梳理了79个国家的397项科学倡议，这些倡议支持全部17项可持续发展目标，动员共5千万美元资源。然而，占全球人口的17.5%的非洲，倡议数量却不足总数的10%。报告呼吁会员国和合作伙伴携手弥合这一差距。
+
+* © UNESCO/Yujuan JING * © UNESCO/Saskia Maitrepierre * © UNESCO/Marie ETCHEGOYEN * © UNESCO/Marie ETCHEGOYEN * © UNESCO/Yujuan JING * © UNESCO/Yujuan JING * © UNESCO/Marie Etchegoyen * © UNESCO/Yujuan JING
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/55396968646_cb38e5055d_o.jpg.webp?w=800&ssl=1&quality=75" alt="Image 2: IDSSD Global Conference"></div><p align="center"><em>Image 2: IDSSD Global Conference</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/55394415452_3443dde4bd_o.jpg.webp?w=800&ssl=1&quality=75" alt="Image 3: UNESCO Director General at the global confernece"></div><p align="center"><em>Image 3: UNESCO Director General at the global confernece</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/55400543862_fed942b056_o.jpg.webp?w=800&ssl=1&quality=75" alt="Image 4: launch of the IDSSD Global Report"></div><p align="center"><em>Image 4: launch of the IDSSD Global Report</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/55400542302_e3ef558434_o.jpg.webp?w=800&ssl=1&quality=75" alt="Image 5: Panel"></div><p align="center"><em>Image 5: Panel</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/55397097368_6c2f14577b_o.jpg.webp?w=800&ssl=1&quality=75" alt="Image 6: Exhbition"></div><p align="center"><em>Image 6: Exhbition</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/55396030567_05455e5f9c_o.jpg.webp?w=800&ssl=1&quality=75" alt="Image 7: Exhbition"></div><p align="center"><em>Image 7: Exhbition</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/55395812822_f9209f2dc4_o.jpg.webp?w=800&ssl=1&quality=75" alt="Image 8: exhibitions"></div><p align="center"><em>Image 8: exhibitions</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/55397145499_7b5c601aa4_o.jpg.webp?w=800&ssl=1&quality=75" alt="Image 9: musicians"></div><p align="center"><em>Image 9: musicians</em></p>
+
+1/
 
 这正是教科文组织着手推进的工作。得益于 “远程访问实验室设备”（UNESRALE） 倡议，资源不足地区的科学家不必离开自己的国家，也不必中断职业发展，便可使用世界一流的先进仪器。该倡议连接研究人员与境外领先机构的尖端设备、计算资源、数字平台，并为他们提供实操培训。
 
 对于苏丹核科学研究员阿卜敦（Nessreen Abdoun）博士而言，这一倡议带来了关键转机。苏丹境内冲突导致其研究工作受阻，而 远程使用 法国洛林大学的单晶X射线衍射仪，为她继续开展晶体结构分析研究提供了重要帮助。正如她所说，这项倡议帮助非洲青年研究人员无须踏上远行的航班，便能获得发展所需的技术、培训、国际合作。
 
+* 2025 training cohort at the University of Lorraine, including Dr. Nessreen Abdoun (centre) and Dr. Donatien Ngendabanyikwa (second from right)
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-04/IMG_20250924_111949.jpg.webp?w=800&ssl=1&quality=75" alt="Image 10: UNESRALE crystallography trainings in Africa"></div><p align="center"><em>Image 10: UNESRALE crystallography trainings in Africa</em></p>
+
+© Emmanuel Wenger * © Emmanuel Wenger
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-04/IMG_20250917_154228.jpg.webp?w=800&ssl=1&quality=75" alt="Image 11: A group of people in a science laboratory"></div><p align="center"><em>Image 11: A group of people in a science laboratory</em></p>
+
 设备只是问题的其中一环，人才同样不可或缺。通过 “全球科学参与网络”（GENS） ，教科文组织将各地科学社群连接成全球学习共同体，并培训教师将实践型科学、技术、工程、数学（STEM）技术带入课堂。在 纳米比亚 ，来自9个国家、210个科学俱乐部的教育工作者参加了专题研修。一些此前从未接触过机器人技术或3D打印的教师，在培训结束后已能够将这些技术带进课堂教学。在 北京 ，来自亚太地区13个国家的57名教育工作者（多数为女性）共同探索从创客教育到人工智能等创新型STEM教学方法，并围绕共同面临的挑战设计解决方案。
 
 资金、基础设施和专业知识不足，大概是在我们地区推广STEM教育所面临的最大困难。但我相信，这一网络将赋予我们许多解决这些挑战的机会。
 
+穆罕默德（Gunawan Muhammad）印尼东南亚教育部长组织科学教师与科学教育工作者进修区域中心
+
+* © MINDSINACTION STEAM CENTRE * © MINDSINACTION STEAM CENTRE * © MINDSINACTION STEAM CENTRE * © MINDSINACTION STEAM CENTRE * © BOE * © China Science and Technology Museum * © China Science and Technology Museum * © China Science and Technology Museum * © China Science and Technology Museum * © China Science and Technology Museum * © China Science and Technology Museum
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-01/DSC09618_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 12: STEM training"></div><p align="center"><em>Image 12: STEM training</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-01/DSC09580.jpg.webp?w=800&ssl=1&quality=75" alt="Image 13: STEM training"></div><p align="center"><em>Image 13: STEM training</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-01/DSC09473.jpg.webp?w=800&ssl=1&quality=75" alt="Image 14: STEM training"></div><p align="center"><em>Image 14: STEM training</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-01/DSC09549_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 15: STEM training"></div><p align="center"><em>Image 15: STEM training</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/Image%20%282%29.jpg.webp?w=800&ssl=1&quality=75" alt="Image 16: Beijing STEM training"></div><p align="center"><em>Image 16: Beijing STEM training</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/DSC00988.JPG?w=800&ssl=1&quality=75" alt="Image 17: Workshop at a museum"></div><p align="center"><em>Image 17: Workshop at a museum</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/A7400836.JPG?w=800&ssl=1&quality=75" alt="Image 18: Workshop at a museum"></div><p align="center"><em>Image 18: Workshop at a museum</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/A7403226.JPG?w=800&ssl=1&quality=75" alt="Image 19: workshop"></div><p align="center"><em>Image 19: workshop</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/0K3A9021.JPG?w=800&ssl=1&quality=75" alt="Image 20: People in a workshop"></div><p align="center"><em>Image 20: People in a workshop</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/A7400621.JPG?w=800&ssl=1&quality=75" alt="Image 21: People in a workshop"></div><p align="center"><em>Image 21: People in a workshop</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/A7401358.JPG?w=800&ssl=1&quality=75" alt="Image 22: People in a workshop"></div><p align="center"><em>Image 22: People in a workshop</em></p>
+
 对于准备迈出下一步的青年创新者，教科文组织 “科学和工程创业训练营” （Science-Engineering Entrepreneurship Bootcamps）为其提供启动平台。安哥拉一支名为 HEXTECH 的非洲青年工程师团队便通过培训设计出一款智能适配器，用于应对非洲大陆能源获取这一重大挑战。
 
 训练营让我看到了我所说的“非洲英雄”——他们来自非洲，已经投身实践并成为企业家。这让我明白，只要有非洲人能够做到，我也一定能够做到。
+
+贡巴鲁梅（Wellington Gombarume）津巴布韦训练营学员、电子工程师
+
+* The winning team, HEXTECH, with UNESCO staff and jury members
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-05/image-20240913-140815-b19bde07.jpeg.webp?w=800&ssl=1&quality=75" alt="Image 23: A group picture of the winning team HEXTECH"></div><p align="center"><em>Image 23: A group picture of the winning team HEXTECH</em></p>
+
+© UNESCO * © UNESCO * © UNESCO
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-05/11.jpg.webp?w=800&ssl=1&quality=75" alt="Image 24: Group photo of the Entrepreneuship Bootcamp"></div><p align="center"><em>Image 24: Group photo of the Entrepreneuship Bootcamp</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-05/4_2.jpg.webp?w=800&ssl=1&quality=75" alt="Image 25: A group of young engineers discussing with each other"></div><p align="center"><em>Image 25: A group of young engineers discussing with each other</em></p>
 
 教科文组织也在量子科学等前沿领域开辟类似机遇。在这些领域，全球南方女性占比尤为不足。来自非洲15个国家的40名女性科学家参加了由 9场课程 组成的量子计算基础培训。她们提出的见解如今正在为教科文组织“ 全球量子倡议 ”的制定提供参考。
 
@@ -1244,19 +1504,35 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 除教科文组织自身实施的项目外，科学十年的另一项核心机制，是对世界各地的科学倡议给予正式认可。科学十年每年2次公开征集倡议，邀请会员国、机构、科学家、各类组织提交其计划、项目和活动。每项提案均须经过 严格审查 ：首先由秘书处审核，再根据其规模提交咨询委员会和执行委员会审议。通过审议后，倡议可获得正式认可，并以科学十年的名义开展活动。目前，已有70个国家的283项倡议获得认可，支持着全部17项可持续发展目标。科学十年开发了 在线平台 ，对这一日益壮大的社区进行可视化呈现，提高其关注度，并促进倡议之间及倡议与公众之间的交流合作。
 
+* Agroecology farm in Cambodia (NGO free schools for girls), an IDSSD-en-dorsed initiative led by Toutes à l'école and Happy Chandara Schools
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/HappyChandara-2025-J4-LR-38%20Antony%20Holvoet.jpg.webp?w=800&ssl=1&quality=75" alt="Image 26: Agroecology farm for girls in Cambodia"></div><p align="center"><em>Image 26: Agroecology farm for girls in Cambodia</em></p>
+
+© Antony Holvoet/Toutes à l'école * Women at the Core: Digital Community Centers for Inclusive Innovation, an IDSSD-endorsed initiative led by New Sun Road Guatemala
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/NewSunRoad-01060%20%281%29.jpg.webp?w=800&ssl=1&quality=75" alt="Image 27: Women at the Core: Digital Community Centers for Inclusive Innovation - New Sun Road Guatemala"></div><p align="center"><em>Image 27: Women at the Core: Digital Community Centers for Inclusive Innovation - New Sun Road Guatemala</em></p>
+
+© 2025 Ortiz Osejo, Arrechea and Alvarado, Frontiers in Research Metrics and Analytics. New Sun Road P.B.C., Road Guatemala, S.A. * Wings of Sustainable Development: STEAM Laboratory for Scientific Literacy, an IDSSD-endorsed initiative led by Institute of Gifted Child of the National Academy of Educational Sciences of Ukraine
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/photo_2026-06-05_12-18-33.jpg.webp?w=800&ssl=1&quality=75" alt="Image 28: Wings of Sustainable Development: STEAM Laboratory for Scientific Literacy"></div><p align="center"><em>Image 28: Wings of Sustainable Development: STEAM Laboratory for Scientific Literacy</em></p>
+
+© Maksym Halchenko, Institute of Gifted Child of the National Academy of Educational Sciences of Ukraine * Participants and instructors of the Flyway University Alliance (FUA) Summer School gather for a group photo during a study visit to the United Nations Development Programme (UNDP) China Office. Flyway University Alliance is an IDSSD-endorsed initiative led by Beijing Forestry University.
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/Figure3_Summer%20School.jpg.webp?w=800&ssl=1&quality=75" alt="Image 29: Flyway University Alliance (FUA)"></div><p align="center"><em>Image 29: Flyway University Alliance (FUA)</em></p>
+
+© Flyway University Alliance Secretariat * Research to Empower (ReTE): Bridging Research Access, an IDSSD-endorsed initiative led by Grace Chenxin Liu.
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/ReTE%20Masterclass%20hosted%20at%20Syosset%20Public%20Library%2C%20engaging%20students%20in%20research%20education%20and%20skill-building.%20Photo%20credit%20Grace%20C.%20Liu..jpg.webp?w=800&ssl=1&quality=75" alt="Image 30: Research to Empower (ReTE): Bridging Research Access"></div><p align="center"><em>Image 30: Research to Empower (ReTE): Bridging Research Access</em></p>
+
+© Grace C. Liu and Jessica C. Liu, Research to Empower (ReTE)
+
 正如首届全球大会所展现的那样，科学十年正在将共同愿景转化为集体行动，建立伙伴关系、促进对话，并推动各方作出切实承诺。从巴黎传递出的信息十分明确：推动科学进步，并确保科学成果惠及所有人，是迈向更可持续未来的必由之路。
 
 我们面临的挑战，是确保科学包容、开放、值得信赖，并转化为造福全人类和地球的切实行动。
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2023-08/Scene07.jpeg.webp?w=800&ssl=1&quality=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
+阿纳尼 联合国教科文组织总干事
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2025-05/Untitled%20design%284%29.png.webp?w=800&ssl=1&quality=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=800&ssl=1&quality=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/DSC09513.jpg.webp?w=800&ssl=1&quality=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
-
-標籤：科学、技术、工程、数学、年国际量子科技年 2025
+Copied to clipboard
 
 
 ---
@@ -1605,8 +1881,6 @@ Panel Discussion IV © UNESCO
 sliu@unfpa.org
 
 国际劳工组织中国和蒙古局 郑传琦，新闻传播官员 zhengg@ilo.org
-
-Copied to clipboard
 
 SDG 16 - Promote peaceful and inclusive societies for sustainable development, provide access to justice for all and build effective, accountable and inclusive institutions at all levels
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-16T18:30:00+11:00</updated>
+  <updated>2026-12-16T22:12:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-17122026/0onzy10nh</id>
+    <title>【儲銀29年首次沽金】多國央行增持黃金 澳洲為何減持近半套現？</title>
+    <updated>2026-12-16T22:12:00+11:00</updated>
+    <content type="html"><![CDATA[<p>近年不少央行增持黃金，RBA 卻在 29 年來首次沽金，賣出近半持金，套現約 72 億澳元。RBA 為何選擇此時減持？金價近來回落，這筆交易是否沽得其時？沽金所得又如何運用？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-17122026/0onzy10nh"/>
+    <summary><![CDATA[近年不少央行增持黃金，RBA 卻在 29 年來首次沽金，賣出近半持金，套現約 72 億澳元。RBA 為何選擇此時減持？金價近來回落，這筆交易是否沽得其時？沽金所得又如何運用？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-16T22:12:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261216-sbscantonese-nightly-news/qwmjl9sdg</id>
     <title>SBS晚間新聞 (2026 年 12 月 16 日)</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/industry-to-foot-the-170m-bill-after-major-fund-collapses-will-financial-advice-cost-more/ene5bc732"/>
     <summary><![CDATA[兩大投資基金 Shield Master Fund 與 First Guardian 先後清盤倒閉，觸發逾千宗索償，餘波持續發酵，導致個人財務資詢業共同承擔逾億賠償，澳洲人日後是否要付天價諮詢費？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-11T12:14:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-11122026/595n03blx</id>
-    <title>SBS廣東話新聞 (2026 年 12 月 11 日)</title>
-    <updated>2026-12-11T11:07:00+11:00</updated>
-    <content type="html"><![CDATA[<p>2026 年 12 月 11 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-11122026/595n03blx"/>
-    <summary><![CDATA[2026 年 12 月 11 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-11T11:07:00+11:00</published>
   </entry>
 </feed>

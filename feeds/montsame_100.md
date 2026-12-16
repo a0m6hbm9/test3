@@ -850,7 +850,7 @@
 
 副总理托·道尔吉汗达、副总理萨·阿玛尔赛汗及其他官员在座。
 
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/4022926067d526c2660a56f6627d7660.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/4022926067d526c2660a56f6627d7660.png?w=800&ssl=1&quality=70"></div>
 
 <div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/bf7778298cffe4976a649fb4ae569b35.png?w=800&ssl=1&quality=75"></div>
 
@@ -1596,7 +1596,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 此次座谈会为外国投资者提供了与政府官员及企业代表直接交流、提问的机会，使其能够更深入地了解在蒙古国运营的外资企业可享受的支持与机会，是一次富有成效的活动。
 
-<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/f7f944806040e0fa120a04f4af529002.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/pub-38c3182f197f4f78a0820a5b7e65c467.r2.dev/montsame-legacy/uploads/content/f7f944806040e0fa120a04f4af529002.png?w=800&ssl=1&quality=70"></div>
 
 
 ---

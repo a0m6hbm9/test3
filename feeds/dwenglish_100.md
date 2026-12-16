@@ -1,3 +1,23 @@
+### Ukraine: US hails record prisoner swap amid deadly strikes
+
+*2026-12-16 11:26*
+
+US envoys visiting Belarus hailed a record Russia-Ukraine prisoner swap as a breakthrough. Meanwhile, deadly missile strikes underscored how far the two sides remain from peace. Follow DW for the latest.
+
+標籤：News
+
+
+---
+### Kenya: Anthrax-infected hippo meat kills 5, infects dozens
+
+*2026-12-16 11:11*
+
+At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal was infected with anthrax bacteria.
+
+標籤：News
+
+
+---
 ### Pakistan: 10 dead in Balochistan militant attack, army says
 
 *2026-12-16 09:54*
@@ -785,26 +805,6 @@ Key German carmakers turned in losses in the third quarter, while international 
 People around the world are having less sex and fewer children. Researchers believe that such factors as smartphones, pornography and sex dolls may be partly to blame.
 
 標籤：Science
-
-
----
-### Germany is desperately seeking its fighter jet of the future
-
-*2026-12-06 06:10*
-
-Germany's military needs a new fighter jet. Since plans to develop one with France collapsed earlier this year, Germany has been looking for an alternative. But time is short and the price is high.
-
-標籤：Germany
-
-
----
-### Armenia's draft equality law leaves queer citizens skeptical
-
-*2026-12-05 14:44*
-
-Armenia’s draft equality law includes sexual orientation for the first time. While PM Pashinyan says it aims to curb EU asylum claims, queer Armenians warn that without enforcement, little will change.
-
-標籤：World
 
 
 ---

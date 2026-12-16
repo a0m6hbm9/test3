@@ -1,3 +1,87 @@
+### 瑞士网安事件连续两个月创新高 企业与关键基础设施受冲击
+
+*2026-12-16 19:27｜8world*
+
+瑞士企业和关键基础设施运营商通报的网络安全事件数量，连续两个月创下新高。《路透社》报道，瑞士联邦网络安全局表示，当局这个月至今已处理101起强制通报的网络安全事件，远高于去年同期的26起，也超过上个月创下的82起纪录。当局敦促各机构尽快落实安全措施，优先修补系统漏洞，并停用不再需要的系统和用户账户。当局也指出，越来越多网络攻击涉及人工智能代理，但目前还没有完全由人工智能自主发动的攻击。自上个月以来，当局确认了29起涉及人工智能代理的网络安全事件，资讯科技和金融业是主要攻击目标。公共行政、教育、能源和交通领域也受到影响。瑞士两大企业雀巢((Nestle))和制药巨头罗氏((Roche))这个月也通报疑似遭到网络攻击。
+
+摘要：瑞士企业和关键基础设施运营商通报的网络安全事件连续两个月创新高，本月至今已处理101起。
+
+当局敦促机构尽快修补系统漏洞，并停用不再需要的系统和用户账户。
+
+自上月以来，瑞士确认29起涉及AI代理的事件，资讯科技和金融业是主要目标；当局称尚无完全由AI自主发动的攻击。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/21/screenshot_2026-11-21_075107.png?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+瑞士企业和关键基础设施运营商通报的网络安全事件数量，连续两个月创下新高。
+
+《路透社》报道，瑞士联邦网络安全局表示，当局这个月至今已处理101起强制通报的网络安全事件，远高于去年同期的26起，也超过上个月创下的82起纪录。
+
+当局敦促各机构尽快落实安全措施，优先修补系统漏洞，并停用不再需要的系统和用户账户。
+
+当局也指出，越来越多网络攻击涉及人工智能代理，但目前还没有完全由人工智能自主发动的攻击。
+
+自上个月以来，当局确认了29起涉及人工智能代理的网络安全事件，资讯科技和金融业是主要攻击目标。公共行政、教育、能源和交通领域也受到影响。
+
+瑞士两大企业雀巢((Nestle))和制药巨头罗氏((Roche))这个月也通报疑似遭到网络攻击。
+
+標籤：网络安全、cybersecurity、网络安全事故、创新高、人工智能
+
+
+---
+### 我国警方提供情报助Meta 移除逾2万1700个诈骗账户
+
+*2026-12-16 18:22｜8world*
+
+摘要：新加坡警察部队提供的情报，协助Meta移除超过2万1700个涉及投资诈骗及恶意软件诈骗的账户。这也是一项由泰国皇家警察反网络诈骗中心主导，Meta和美国联邦调查局合作参与的国际联合行动的一部分。
+
+Meta在为期三天的行动中，从Facebook和Instagram移除超过24万5000个与犯罪诈骗中心有关的账户，并切断超过1万8000个IP地址的未经授权互联网连接。
+
+执法机构也在行动中，识别出422个与犯罪诈骗集团有关的数码钱包，并冻结总值约680万美元的数码资产。另外，还有50名与36起网络骗局相关的嫌犯被捕，进一步调查仍在进行中。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/gfx_spf_meta.jpeg?w=800&ssl=1&quality=75" alt="联合行动由泰国皇家警察反网络诈骗中心主导，Meta和美国联邦调查局合作展开。（图：泰国皇家警察）"></div>
+
+联合行动由泰国皇家警察反网络诈骗中心主导，Meta和美国联邦调查局合作展开。（图：泰国皇家警察）
+
+新加坡警察部队提供的情报，协助Meta移除超过2万1700个涉及投资诈骗及恶意软件诈骗的账户。这也是一项更大规模的国际联合行动的一部分。行动主要针对以缅甸为基地的犯罪诈骗网络，以及支持这些网络运作的基础设施。 Meta今天（16日）发文告表示，为期三天的联合行动从12月2日开始，由泰国皇家警察反网络诈骗中心主导，Meta和美国联邦调查局（FBI）合作展开。 Meta在这次联合行动中，从Facebook和Instagram移除超过24万5000个与犯罪诈骗中心有关的账户。行动也切断超过1万8000个IP地址的未经授权互联网连接，阻断泰国与缅甸边境地区的部分通信能力。 执法机构也识别出422个与犯罪诈骗集团有关的数码钱包，并冻结总值约2亿3100万泰铢（约680万美元）的数码资产。 另外，当局还共享了涉及40个诈骗中心的线索，并逮捕与36起网络骗局相关的50名嫌犯，进一步调查仍在进行中。 文告指出，联合行动期间共享的情报，不但为进一步深入调查创造新机会，还有助数码平台扩大识别犯罪网络的能力，并加强针对犯罪集团的执法及打击行动。 我国警察部队在这次联合行动中提供的情报，协助Meta调查人员识别与诈骗有关的内容，并采取相应行动。这项成果显示，与新加坡执法机构合作，能够让打击行动超越个别诈骗举报，进一步瓦解相互关联的犯罪网络。 新加坡警察部队网络指挥处副司令江雨阳副助理警察总监说：“执法机构与业界合作伙伴之间的有效合作，对于让诈骗集团承担违法后果至关重要。新加坡警察部队期待继续与业界合作，识别并瓦解诈骗集团的运作，同时将诈骗分子绳之以法。” Meta副总裁兼副总法律顾问Chris Sonderby则说：“过去一年，我们总共移除了超过1770万个与犯罪诈骗中心有关的账户。我们将继续与执法机构及业界合作，无论诈骗分子在哪里运作，都将持续追查和打击他们。” 这次的联合行动汇集了泰国网络服务供应商、国际执法机构，以及科技业合作伙伴，共同打击主要在缅甸运作的诈骗网络。这些诈骗网络以多个国家及地区的民众为目标，包括新加坡、美国、泰国、印度尼西亚等。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/10/screenshot_2026-07-10_223954.png?w=800&ssl=1&quality=75" alt="Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”"></div><p align="center"><em>Meta与警方加强情报共享 7月删除逾364万个涉诈“空壳页面”</em></p>
+
+標籤：新加坡警察部队、singapore police force、SPF、Meta、诈骗
+
+
+---
+### 载装甲车罗厘闯红灯惹议 武装部队证实承包商涉事
+
+*2026-12-16 17:14｜8world*
+
+摘要：一辆运载新加坡武装部队陆军装甲车的拖格罗厘被拍到涉嫌闯红灯。
+
+新加坡武装部队证实对事故知情，并表示涉事的是旗下一个承包商，要求所有的承包商遵循现行法律和交通规定。
+
+警方受询时也表示对事件知情，正在进一步了解情况。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/hock_lai_seng_saf_hunter_afv_runs_red_light_roadssg_20261212.jpg?w=800&ssl=1&quality=75" alt="行车记录器画面显示，十字路口的车辆正在右转，但拖格罗厘却继续前行。（图：ROADS.sg）"></div>
+
+行车记录器画面显示，十字路口的车辆正在右转，但拖格罗厘却继续前行。（图：ROADS.sg）
+
+一辆运载新加坡武装部队陆军装甲车的拖格罗厘被拍到涉嫌闯红灯，武装部队证实涉事的是其中一个承包商，警方正在进一步了解情况。 根据Facebook专页Roads.sg上传的行车记录器画面，一辆拖格罗厘上个星期六（12日）上午10点13分在西海岸大路（West Coast Highway）涉嫌闯红灯。 当时，十字路口的右转车辆正在转弯，但直行的拖格罗厘却没有停下，继续从西海岸大路往西海岸路的方向行驶。视频也显示，当时交通灯已转为红灯。 拖格罗厘当时运载着一辆装甲车。 这个视频也引起了不少民众的讨论，有网民标记国防部，希望引起当局的注意。 新加坡武装部队向《8视界新闻网》证实对事故知情，并表示涉事的是旗下一个承包商。 “新加坡武装部队要求所有的承包商遵循现行法律和交通规定。” 警方受询时也表示对事件知情，正在进一步了解情况。
+
+標籤：拖格罗厘、闯红灯、beat red light、新加坡武装部队、singapore armed forces、army、tank、陆军、装甲车
+
+
+---
 ### 单亲母亲卖淫逾20年供三女深造 因19新元收费纠纷遭勒毙
 
 *2026-12-16 18:37｜8world*
@@ -12,7 +96,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612china.jpg%3Fitok%3DOSiYvBkN&q=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612china.jpg?w=800&ssl=1&quality=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
 
 单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）
 
@@ -94,7 +178,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fwhatsapp_image_2026-12-16_at_6.09.12_pm.jpeg%3Fitok%3DsZF1y9Rj&q=75" alt="大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_6.09.12_pm.jpeg?w=800&ssl=1&quality=75" alt="大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）"></div>
 
 大士南发生一起涉及罗厘和迷你巴士等四辆交通工具的交通事故，造成11人送院。（图：Facebook/LeanGlow Studio）
 
@@ -128,7 +212,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_180447.png%3Fitok%3DiyS3DNYB&q=75" alt="英国广播公司。（图：路透社）"></div><p align="center"><em>英国广播公司。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_180447.png?w=800&ssl=1&quality=75" alt="英国广播公司。（图：路透社）"></div><p align="center"><em>英国广播公司。（图：路透社）</em></p>
 
 英国政府拟议向当地每一户家庭收费，以支付英国广播公司的运营成本，协助减轻这家公共媒体机构的严峻成本压力。
 
@@ -150,9 +234,9 @@
 
 *2026-12-16 15:49｜洪宝玲*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F20%2F000_47vk2kw.jpg%3Fitok%3DDFlV_MyJ&q=75" alt="黄循财总理。（图：法新社）"></div><p align="center"><em>黄循财总理。（图：法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/20/000_47vk2kw.jpg?w=800&ssl=1&quality=75" alt="黄循财总理。（图：法新社）"></div><p align="center"><em>黄循财总理。（图：法新社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F9d190554-6d9e-4948-ab15-b522008a70fc%2Fimage.jpg%3Fsize%3DMedium&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/9d190554-6d9e-4948-ab15-b522008a70fc/image.jpg?w=800&ssl=1&quality=75"></div>
 
 黄循财总理今明两天访问加拿大首都渥太华。这是我国在任总理时隔31年再次到加拿大进行双边访问。两国将建立经济伙伴关系框架，为下一阶段的双边合作制定方向。 总理公署发文告表示，总理兼财政部长黄循财的这次访问，重申了新加坡和加拿大长期友好的关系，也体现两国深化双边合作的承诺。
 
@@ -176,7 +260,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_150502.png%3Fitok%3DUOZgCoEz&q=75" alt="Healthhub应用程序。（图：保健卫生部）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_150502.png?w=800&ssl=1&quality=75" alt="Healthhub应用程序。（图：保健卫生部）"></div>
 
 Healthhub应用程序。（图：保健卫生部）
 
@@ -200,7 +284,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_173324.png%3Fitok%3DUsl-Aeg9&q=75" alt="天气炎热，咖啡店业者说喝冷饮的公众多了，多数公众也选择凉茶降温。（图：曾琬瑜）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_173324.png?w=800&ssl=1&quality=75" alt="天气炎热，咖啡店业者说喝冷饮的公众多了，多数公众也选择凉茶降温。（图：曾琬瑜）"></div>
 
 天气炎热，咖啡店业者说喝冷饮的公众多了，多数公众也选择凉茶降温。（图：曾琬瑜）
 
@@ -208,7 +292,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 冰淇淋摊贩苏友义则说，近期冰淇淋销量虽然有所增加，但增幅不大，生意主要还是取决于人潮。 “很热也是这样，要看有没有人潮，没有人潮哪里有生意。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fimage_-_2026-12-16t173433.363.jpeg%3Fitok%3DS-0MH3Im&q=75" alt="有冰淇淋摊贩说，销量增幅不大。（图：曾琬瑜）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/image_-_2026-12-16t173433.363.jpeg?w=800&ssl=1&quality=75" alt="有冰淇淋摊贩说，销量增幅不大。（图：曾琬瑜）"></div>
 
 有冰淇淋摊贩说，销量增幅不大。（图：曾琬瑜）
 
@@ -236,7 +320,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjb.jpg%3Fitok%3DH-Q73_0C&q=75" alt="我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jb.jpg?w=800&ssl=1&quality=75" alt="我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）"></div>
 
 我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）
 
@@ -270,7 +354,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F09%2Fscreenshot_2025-10-09_at_4.03.28_pm.png%3Fitok%3DXmb4KOLK&q=75" alt="国家法院。（图：CNA/Koh Wan Ting）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/09/screenshot_2025-10-09_at_4.03.28_pm.png?w=800&ssl=1&quality=75" alt="国家法院。（图：CNA/Koh Wan Ting）"></div>
 
 国家法院。（图：CNA/Koh Wan Ting）
 
@@ -302,9 +386,9 @@ Healthhub应用程序。（图：保健卫生部）
 
 根据我国法律，对他人使用刑事暴力一旦罪成，可被判坐牢最长三个月、罚款最高1500元，或两者兼施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2Fwhatsapp_image_2026-09-10_at_23.56.35.jpeg%3Fitok%3DFDmyEUaa&q=75" alt="三名男子服役期间霸凌室友 警方：将采取内部处分"></div><p align="center"><em>三名男子服役期间霸凌室友 警方：将采取内部处分</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/10/whatsapp_image_2026-09-10_at_23.56.35.jpeg?w=800&ssl=1&quality=75" alt="三名男子服役期间霸凌室友 警方：将采取内部处分"></div><p align="center"><em>三名男子服役期间霸凌室友 警方：将采取内部处分</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F05%2F26%2Fstate_courts.jpg%3Fitok%3DLsLSTzQS&q=75" alt="三名男子服役期间霸凌室友 将受害者按床上用下体碰触"></div><p align="center"><em>三名男子服役期间霸凌室友 将受害者按床上用下体碰触</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/05/26/state_courts.jpg?w=800&ssl=1&quality=75" alt="三名男子服役期间霸凌室友 将受害者按床上用下体碰触"></div><p align="center"><em>三名男子服役期间霸凌室友 将受害者按床上用下体碰触</em></p>
 
 標籤：国民服役、national service、National Service Men、霸凌、短期拘留
 
@@ -326,7 +410,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612g20a.jpg%3Fitok%3DtueWNtIQ&q=75" alt="12月14日，习近平和特朗普在佛罗里达州特朗普国家多拉尔度假村（Trump National Doral Resort）举行的二十国集团领导人峰会第一次全体会议上握手。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612g20a.jpg?w=800&ssl=1&quality=75" alt="12月14日，习近平和特朗普在佛罗里达州特朗普国家多拉尔度假村（Trump National Doral Resort）举行的二十国集团领导人峰会第一次全体会议上握手。（图：路透社）"></div>
 
 12月14日，习近平和特朗普在佛罗里达州特朗普国家多拉尔度假村（Trump National Doral Resort）举行的二十国集团领导人峰会第一次全体会议上握手。（图：路透社）
 
@@ -386,7 +470,7 @@ Healthhub应用程序。（图：保健卫生部）
 
 美国也已推出与之竞争的倡议。路透社今年8月曾报道，特朗普政府正准备告知各国，不得同时参与美中两国主导的倡议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612g20b.jpg%3Fitok%3D0kLa8eUt&q=75" alt="在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612g20b.jpg?w=800&ssl=1&quality=75" alt="在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）"></div>
 
 在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）
 
@@ -426,78 +510,6 @@ Healthhub应用程序。（图：保健卫生部）
 
 
 ---
-### 韩国军方：朝鲜向半岛西部海域 发射至少一枚不明飞行物
-
-*2026-12-16 16:50｜8world*
-
-韩国军方表示，朝鲜向朝鲜半岛西部海域发射了至少一枚不明飞行物。《韩国联合通讯社》引述韩国联合参谋本部的消息报道，朝鲜今天（16日）下午向西部海域发射不明飞行器。韩国军方正在分析有关飞行器的具体参数、飞行距离等数据。如果朝方所发射的飞行器为弹道导弹，这将是朝方时隔六天，再次发射弹道导弹。朝鲜上个星期四（10日），从平壤一带向东部海域发射多枚短程弹道导弹，飞行距离超过900公里。朝鲜昨天（15日）才表示，计划重新调整扩充核武器的目标，以应对美国、韩国和日本日益加剧的军事威胁。不过，朝鲜并没有公布具体调整措施。
-
-摘要：韩国军方表示，朝鲜16日下午向朝鲜半岛西部海域发射至少一枚不明飞行物。
-
-韩军正分析飞行器参数和飞行距离；若为弹道导弹，将是朝鲜6天内再次试射。
-
-朝鲜15日称将重新调整扩充核武目标，以应对美日韩军事威胁，但未公布具体措施。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_165044.png%3Fitok%3Dj5bGRJJo&q=75" alt="朝鲜发射不明飞行物的相关新闻。（图：法新社）"></div>
-
-朝鲜发射不明飞行物的相关新闻。（图：法新社）
-
-韩国军方表示，朝鲜向朝鲜半岛西部海域发射了至少一枚不明飞行物。
-
-《韩国联合通讯社》引述韩国联合参谋本部的消息报道，朝鲜今天（16日）下午向西部海域发射不明飞行器。
-
-韩国军方正在分析有关飞行器的具体参数、飞行距离等数据。如果朝方所发射的飞行器为弹道导弹，这将是朝方时隔六天，再次发射弹道导弹。
-
-朝鲜上个星期四（10日），从平壤一带向东部海域发射多枚短程弹道导弹，飞行距离超过900公里。
-
-朝鲜昨天（15日）才表示，计划重新调整扩充核武器的目标，以应对美国、韩国和日本日益加剧的军事威胁。不过，朝鲜并没有公布具体调整措施。
-
-標籤：韩国军方、不明飞行物
-
-
----
-### 涉通过新加坡公司掩饰陆资经营电商平台 台检起诉两人三公司
-
-*2026-12-16 15:55｜8world*
-
-摘要：台湾检方指中国大陆企业涉嫌借新加坡欢聚集团等海外架构，未经许可在台经营SHOPLINE电商平台。
-
-检方称广州华多利用VIE架构和海外空壳公司规避审查，并经JOYY辗转投资6家公司控制SHOPLINE。
-
-台北地检署起诉2人和3家公司，并通缉欢聚集团首席执行官李婷等4人；SHOPLINE称业务符合法规。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Ftaiwan.jpg%3Fitok%3D-_5QsNbH&q=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
-
-台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）
-
-中国大陆企业涉嫌通过总部设在新加坡的欢聚集团（ JOYY ），辗转投资六家公司，以外资名义掩饰陆资，在未经许可下，在台湾经营电商平台 SHOPLINE 。
-
-台湾检方起诉两人和三家公司，并通缉包括全球欢聚集团首席执行官李婷在内的四人。这是台湾检方首次揭发中国大陆企业，涉嫌利用可变利益实体 VIE 架构，以外资名义掩饰陆资在台经营的案件。
-
-台湾媒体《 ETtoday 新闻云》报道，台北地方检察署今天（ 16 日）公布调查结果，指实际操控欢聚集团、经营 SHOPLINE 并从中获利的，是由小米创办人雷军和李学凌创立的广州华多公司。
-
-报道说，台湾第三方支付业者绿界科技，于 2024 年宣布终止与 SHOPLINE 合作，理由是后者的新东家涉及未经当局批准的陆资。
-
-SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并在美国纳斯达克上市，核心运营和服务均由台湾团队负责，业务符合当地法律规定。
-
-台湾检方展开调查发现，广州华多公司涉嫌利用可变利益实体（ VIE ）架构，设立多家海外空壳公司，通过签署合作协议，在非持股方式下共享经营利润，借此规避投资审查。
-
-检方指，广州华多通过上述方式控制欢聚集团，再通过新加坡的 JOYY 公司辗转投资 6 家公司，最终由注册在英属维京群岛的 TF 公司入主 SHOPLINE 。
-
-检方今天以涉嫌违反《两岸人民关系条例》为由，起诉两名台湾籍总经理叶力维和徐向纬，以及商线科技、先科技和乔富三家公司，同时通缉李婷等四人。
-
-標籤：台湾、Taiwan、起诉、中国、china investor
-
-
----
 ### 经济韧性委员会探讨助马来回教社群拓展就业机会 料未来数月敲定建议
 
 *2026-12-16 15:07｜8world*
@@ -512,7 +524,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fzaqy.jpeg%3Fitok%3DSomznDpV&q=75" alt="主管回教事务代部长扎吉哈。"></div><p align="center"><em>主管回教事务代部长扎吉哈。</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/zaqy.jpeg?w=800&ssl=1&quality=75" alt="主管回教事务代部长扎吉哈。"></div><p align="center"><em>主管回教事务代部长扎吉哈。</em></p>
 
 由惹兰勿刹集选区议员文礼佳和碧山-大巴窑集选区议员安迪领导的经济韧性委员会正探讨如何协助本地马来回教社群进入增长型行业,提升技能，并取得职业晋升。主管回教事务代部长扎吉哈透露，委员会预计将在未来几个月敲定相关建议。接管回教事务近五个月的扎吉哈在接受媒体专访时表示，本地马来回教社群在教育和就业等领域已取得长足进步，但还有更多新机遇能够拓展。扎吉哈说：“议员安迪和文礼佳正着手推进这项工作，工会也积极参与其中。他们将根据相关建议调配资源，探讨如何协助年轻毕业生和较年长群体，以及如何让各个机构，无论是回教社会发展理事会，还是回教专业人士协会或其他机构，能提供更多帮助。”扎吉哈也指出，除了就业和提升技能，另一大工作要务是支持孩童。其中一个重点领域包括鼓励孩童尽早接受学前教育，并确保他们定期上学。
 
@@ -534,7 +546,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F01%2F17%2F2025-01-17_20h02_44.png%3Fitok%3D1tx1bVBe&q=75" alt="雨天。（图：CNA）"></div><p align="center"><em>雨天。（图：CNA）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=800&ssl=1&quality=75" alt="雨天。（图：CNA）"></div><p align="center"><em>雨天。（图：CNA）</em></p>
 
 我国12月下半月多数日子的午后预计会下雷阵雨，部分日子的降雨将持续到傍晚，最低气温可降至23摄氏度左右。 新加坡气象署今天（16日）发布文告说，东北季候风情况预计将在12月下半月持续，风向主要来自西北方或东北方。 今年剩余的日子里，有几天可能出现大范围强雷阵雨。全岛大部分地区在12月下半月的总降雨量预计接近长期平均水平。 气温方面，多数日子的最高气温预计介于32至34摄氏度之间，有几天可达35摄氏度左右。部分雨天的最低气温则可降至23摄氏度左右。
 
@@ -558,7 +570,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F12%2F08%2Fscreenshot_2023-12-08_at_7.33.28_am.png%3Fitok%3D4daYj7MV&q=75" alt="警察广东民大厦。（图：谷歌地图）"></div><p align="center"><em>警察广东民大厦。（图：谷歌地图）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/12/08/screenshot_2023-12-08_at_7.33.28_am.png?w=800&ssl=1&quality=75" alt="警察广东民大厦。（图：谷歌地图）"></div><p align="center"><em>警察广东民大厦。（图：谷歌地图）</em></p>
 
 一名前律师涉嫌挪用和骗取客户总额近17万元的款项，以及在被吊销律师资格后继续提供法律服务。他今天（16日）被控上法庭，面对12项控状。 警方今天(16日）发文告表示，被告库马尔（Udeh Kumar S/O Sethuraju，又名S K Kumar）是一名前律师。他因作出虚假陈述误导法庭，以及涉及其他专业失当行为，在2017年3月22日被吊销律师执业资格。 调查显示，被告涉嫌在2019年11月23日到2023年5月23日期间，挪用S K Kumar Law Practice LLP律师事务所七名客户委托他保管的款项，金额超过15万3800元。 调查也显示，被告涉嫌在2023年4月3日到5月18日期间，欺骗律师事务所的两名客户，诱使他们向他支付总额达1万5000元的款项。 针对上述行为，库马尔面对七项刑事失信罪名以及两项欺骗罪名。 此外，他也涉嫌在没有有效执业证书的情况下，为律师事务所的客户草拟法律文件和提供法律意见。库马尔因此也面对三项未经授权辩护律师或事务律师身份执业的罪名。 如果罪名成立，每项刑事失信罪名最高可被判七年监禁、罚款，或两者兼施；每项欺骗罪名最高可被判十年监禁，并须面对罚款；每项未经授权以律师身份执业的罪名则最高可被判六个月监禁、2万5000元罚款，或两者兼施。 警方提醒公众，只应向注册律师事务所和持有有效执业证书的律师寻求法律服务。若有疑问，公众可到 法律服务管制局 （Legal Services Regulatory Authority）网站查询，以确认律师或律师事务所是否已正式注册或获得执业授权。
 
@@ -580,7 +592,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_151420.png%3Fitok%3D0FQBghW0&q=75" alt="小熊猫Karma上星期因健康状况显著恶化，在兽医及动物护理团队评估后，以人道方式为它实施安乐死。（图：Instagram/mandaiwildlifereserve）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_151420.png?w=800&ssl=1&quality=75" alt="小熊猫Karma上星期因健康状况显著恶化，在兽医及动物护理团队评估后，以人道方式为它实施安乐死。（图：Instagram/mandaiwildlifereserve）"></div>
 
 小熊猫Karma上星期因健康状况显著恶化，在兽医及动物护理团队评估后，以人道方式为它实施安乐死。（图：Instagram/mandaiwildlifereserve）
 
@@ -618,7 +630,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fezgif.com-gif-maker_3.gif%3Fitok%3DwNyLFyAr&q=40" alt="防弹少年团官方粉丝村。（图：吕思娴、黄韵霓）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/ezgif.com-gif-maker_3.gif?w=800&ssl=1&quality=1" alt="防弹少年团官方粉丝村。（图：吕思娴、黄韵霓）"></div>
 
 防弹少年团官方粉丝村。（图：吕思娴、黄韵霓）
 
@@ -636,15 +648,15 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 他说，防弹少年团的粉丝遍布全球，主办方希望通过活动，让来自不同国家、使用不同语言的粉丝聚在一起交流，留下难忘回忆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fwhatsapp_image_2026-12-16_at_12.53.46_pm_8.jpeg%3Fitok%3D0cUElZ4X&q=75" alt="（图：黄韵霓）"></div><p align="center"><em>（图：黄韵霓）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_8.jpeg?w=800&ssl=1&quality=75" alt="（图：黄韵霓）"></div><p align="center"><em>（图：黄韵霓）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fwhatsapp_image_2026-12-16_at_1.10.09_pm_0.jpeg%3Fitok%3DhQDPrWiT&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_1.10.09_pm_0.jpeg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fwhatsapp_image_2026-12-16_at_12.53.46_pm_10.jpeg%3Fitok%3DoP5uQB7K&q=75" alt="互动游戏环节。（图：黄韵霓）"></div><p align="center"><em>互动游戏环节。（图：黄韵霓）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_10.jpeg?w=800&ssl=1&quality=75" alt="互动游戏环节。（图：黄韵霓）"></div><p align="center"><em>互动游戏环节。（图：黄韵霓）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhero_image_-_2026-12-16t130448.440.jpg%3Fitok%3D12nQ8pOr&q=75" alt="互动游戏环节。（图：吕思娴）"></div><p align="center"><em>互动游戏环节。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/hero_image_-_2026-12-16t130448.440.jpg?w=800&ssl=1&quality=75" alt="互动游戏环节。（图：吕思娴）"></div><p align="center"><em>互动游戏环节。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fwhatsapp_image_2026-12-16_at_12.53.46_pm_11.jpeg%3Fitok%3DRRrfhBbt&q=75" alt="互动游戏环节之默契大考验。（图：黄韵霓）"></div><p align="center"><em>互动游戏环节之默契大考验。（图：黄韵霓）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/whatsapp_image_2026-12-16_at_12.53.46_pm_11.jpeg?w=800&ssl=1&quality=75" alt="互动游戏环节之默契大考验。（图：黄韵霓）"></div><p align="center"><em>互动游戏环节之默契大考验。（图：黄韵霓）</em></p>
 
 粉丝村开放首日就吸引不少本地及海外粉丝到场。不少粉丝对整体体验表示满意，但也有人认为额外付费项目太多，花费不菲。 来自菲律宾的Jovelyn和母亲一同前来体验粉丝村。她表示，现场环境舒适，也方便粉丝集中选购官方周边商品。
 
@@ -655,86 +667,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 粉丝村的普通入场费为10元，通过官网购票可获得10元消费券。组队互动游戏的现场收费为每人35元。
 
 標籤：BTS、防弹少年团、粉丝村、Fan village
-
-
----
-### 曾兄弟旅游集团发生资料外泄事件 约8万名顾客受影响
-
-*2026-12-16 13:54｜8world*
-
-摘要：曾兄弟旅游集团发生网络安全事故，约8万名顾客个人资料遭窃取。
-
-可能外泄资料包括护照资料、电邮地址和联络号码，不涉及信用卡或银行户头资料。
-
-集团已通知受影响顾客并通报当局；个人数据保护委员会正在调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_140848.png%3Fitok%3Da0y3DXc6&q=75" alt="曾兄弟。（图：谷歌街景）"></div><p align="center"><em>曾兄弟。（图：谷歌街景）</em></p>
-
-曾兄弟旅游集团的第三方服务供应商发生网络安全事故，约8万名顾客的个人资料遭窃取，可能外泄的资料包括护照资料、电邮地址和联络号码。
-
-曾兄弟集团今天（16日）表示，集团在12月10日发现，支援旅游预订系统的一个服务器遭未经授权的访问，事故涉及一家第三方服务供应商。
-
-受影响的是曾兄弟旅行社（Chan Brothers Travel）和Chan’s World Holidays的顾客，其中约5%持有外国护照。
-
-每名顾客可能外泄的个人资料不尽相同，但不涉及信用卡或银行户头资料。
-
-集团已开始直接通知受影响的顾客，并向他们提供防范措施方面的建议。
-
-集团也呼吁顾客提高警惕，提防可疑电邮、短信或来电，尤其是声称来自这两家旅行社的通讯，并通过官方渠道核实真伪。
-
-集团已向有关当局通报这起事故，并聘请外部网络安全专家展开调查，评估资料外泄的范围。
-
-集团也就事件引起顾客担忧致歉，并表示旗下旅游服务不受影响。
-
-个人数据保护委员会答复《8视界新闻网》询问时表示，委员会已知晓这起网安事故，并且正在调查中。
-
-网络安全局也表示已知晓事件，并已联系曾兄弟就应对措施提出建议。
-
-標籤：曾兄弟旅行社、Chan Brothers Travel、网安事件、资料外泄、data breach
-
-
----
-### 新航集团11月载客量同比增加2% 载客率下滑
-
-*2026-12-16 11:44｜8world*
-
-摘要：新航集团11月份的载客量同比增加2%，达到约360万人次。不过，集团的载客率同比下滑了两个百分点，至85.3%。
-
-新航集团公布的最新营运数据显示，集团11月份的客运量同比增长0.5%，客运能力则增加2.9%。
-
-货运方面，集团的货运量同比下滑3.6%，货运能力则微增0.3%。受这些因素影响，载货率下滑2.4个百分点，至57.8%。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F01%2Fistock-458309911.jpg%3Fitok%3DdIihhnBn&q=75" alt="新加坡航空客机。（图：iStock）"></div><p align="center"><em>新加坡航空客机。（图：iStock）</em></p>
-
-新航集团11月份的载客量同比增加2%，达到约360万人次。不过，集团的载客率（passenger load factor）同比下滑了两个百分点，至85.3%。
-
-新航集团公布的最新营运数据显示，集团11月份的客运量（passenger traffic）同比增长0.5%，客运能力（passenger capacity）则增加2.9%。
-
-其中，新航的客运能力同比增加4.3%，主要来自东亚、欧洲和西南太平洋航线。载客量也同比增加1.4%，达到约236万人次，但载客率同比下滑2.8个百分点，至83.6%。
-
-集团指出，新航东亚、欧洲和西南太平洋航线的客运需求虽然取得良好增长，但增幅不及客运能力增幅，导致这些航线的客座率下滑。
-
-酷航则因调整西南太平洋和西亚航线的运力，客运能力同比减少2.2%。但载客量增加3.2%，达到约124万人次。载客率则上升1.1个百分点，至91.8%。
-
-货运方面，集团的货运量（cargo load）同比下滑3.6%，货运能力则微增0.3%。受这些因素影响，载货率（cargo load factor）下滑2.4个百分点，至57.8%。
-
-集团指出，欧盟自今年11月开始征收海关处理费，导致运往欧洲的电子商务货运需求减弱，是货运需求下滑的部分原因。其他主要货运领域的需求仍保持良好。
-
-新航上个月也开通每天飞往澳大利亚西悉尼国际机场的航班，进一步扩充悉尼航线服务。新航目前每天也有四趟航班飞往悉尼金斯福德史密斯国际机场。
-
-此外，新航也恢复飞往日本札幌新千岁机场的季节性航班服务。
-
-截至今年11月底，新航集团的客运网络已覆盖35个国家和地区的139个目的地，货运网络则涵盖36个国家和地区的142个目的地。
-
-標籤：新航、Singapore Airlines、营运数据
 
 
 ---
@@ -754,7 +686,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fmalaysia.jpg%3Fitok%3DutrncvDP&q=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/malaysia.jpg?w=800&ssl=1&quality=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
 
 马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）
 
@@ -820,7 +752,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgamble.jpg%3Fitok%3DTQ893PxW&q=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/gamble.jpg?w=800&ssl=1&quality=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
 
 印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)
 
@@ -868,7 +800,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjessica_lacini_eu_most_wanted_facebook.png%3Fitok%3D9sc5RXnl&q=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jessica_lacini_eu_most_wanted_facebook.png?w=800&ssl=1&quality=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
 
 44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）
 
@@ -912,7 +844,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fumno.jpg%3Fitok%3DAyj1n_hW&q=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/umno.jpg?w=800&ssl=1&quality=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
 
 巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）
 
@@ -948,7 +880,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Findonesia_police.jpg%3Fitok%3DQnIZN4-R&q=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/indonesia_police.jpg?w=800&ssl=1&quality=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
 
 前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）
 
@@ -980,7 +912,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_4.png%3Fitok%3DfO9BpJJe&q=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_4.png?w=800&ssl=1&quality=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
 
 马国茶餐室选择恢复现金交易。（图：星洲日报）
 
@@ -1016,7 +948,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-5bf7d386.jpg%3Fitok%3D3GKrHFkb&q=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-5bf7d386.jpg?w=800&ssl=1&quality=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
 
 峇淡中心国际渡轮码头。（图：安塔拉通讯社）
 
@@ -1054,7 +986,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp-image-2026-11-09-at-10.21.25-pm.jpeg%3Fitok%3Dn_WVtQht&q=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=800&ssl=1&quality=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
 
 万名在新加坡工作的马国人，通过自愿缴纳公积金的方式，持续累积退休储蓄。
 
@@ -1084,7 +1016,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F27%2F2025-10-27_15h21_25.png%3Fitok%3DWhLASisL&q=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/27/2025-10-27_15h21_25.png?w=800&ssl=1&quality=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
 
 泰国已故王太后诗丽吉的火葬典礼明天（16日）在曼谷举行，来自15个国家的王室成员和政府高官将出席，包括我国副总理颜金勇。
 
@@ -1118,7 +1050,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Ffdalybinbbnifn3tn5d25p2bpi.jpg%3Fitok%3DYLsScAWB&q=75" alt="泰国。（图：路透社）"></div><p align="center"><em>泰国。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/fdalybinbbnifn3tn5d25p2bpi.jpg?w=800&ssl=1&quality=75" alt="泰国。（图：路透社）"></div><p align="center"><em>泰国。（图：路透社）</em></p>
 
 泰国政府批准向外国游客征收450泰铢，约相等于17新元的入境费。
 
@@ -1131,6 +1063,40 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 预计，这项收费每年可为泰国带来149亿泰铢，约相等于4亿3900万美元的收入，用于改善旅游基础设施，并为外国游客提供保险保障，同时减轻政府的财政负担。
 
 標籤：入境费、entry fee、泰国、外国游客、foreign tourists、Thailand
+
+
+---
+### 韩国军方：朝鲜向半岛西部海域 发射至少一枚不明飞行物
+
+*2026-12-16 16:50｜8world*
+
+韩国军方表示，朝鲜向朝鲜半岛西部海域发射了至少一枚不明飞行物。《韩国联合通讯社》引述韩国联合参谋本部的消息报道，朝鲜今天（16日）下午向西部海域发射不明飞行器。韩国军方正在分析有关飞行器的具体参数、飞行距离等数据。如果朝方所发射的飞行器为弹道导弹，这将是朝方时隔六天，再次发射弹道导弹。朝鲜上个星期四（10日），从平壤一带向东部海域发射多枚短程弹道导弹，飞行距离超过900公里。朝鲜昨天（15日）才表示，计划重新调整扩充核武器的目标，以应对美国、韩国和日本日益加剧的军事威胁。不过，朝鲜并没有公布具体调整措施。
+
+摘要：韩国军方表示，朝鲜16日下午向朝鲜半岛西部海域发射至少一枚不明飞行物。
+
+韩军正分析飞行器参数和飞行距离；若为弹道导弹，将是朝鲜6天内再次试射。
+
+朝鲜15日称将重新调整扩充核武目标，以应对美日韩军事威胁，但未公布具体措施。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_165044.png?w=800&ssl=1&quality=75" alt="朝鲜发射不明飞行物的相关新闻。（图：法新社）"></div>
+
+朝鲜发射不明飞行物的相关新闻。（图：法新社）
+
+韩国军方表示，朝鲜向朝鲜半岛西部海域发射了至少一枚不明飞行物。
+
+《韩国联合通讯社》引述韩国联合参谋本部的消息报道，朝鲜今天（16日）下午向西部海域发射不明飞行器。
+
+韩国军方正在分析有关飞行器的具体参数、飞行距离等数据。如果朝方所发射的飞行器为弹道导弹，这将是朝方时隔六天，再次发射弹道导弹。
+
+朝鲜上个星期四（10日），从平壤一带向东部海域发射多枚短程弹道导弹，飞行距离超过900公里。
+
+朝鲜昨天（15日）才表示，计划重新调整扩充核武器的目标，以应对美国、韩国和日本日益加剧的军事威胁。不过，朝鲜并没有公布具体调整措施。
+
+標籤：韩国军方、不明飞行物
 
 
 ---
@@ -1396,31 +1362,41 @@ NIB、Origin、新南威尔士州TAFE NSW及两家零售商均披露资料外泄
 
 
 ---
-### 特朗普同习近平共进晚宴约两个半小时 今年第四次会晤
+### 涉通过新加坡公司掩饰陆资经营电商平台 台检起诉两人三公司
 
-*2026-12-16 11:15｜8world*
+*2026-12-16 15:55｜8world*
 
-美国总统特朗普同中国国家主席习近平的晚宴已结束，历时约两个小时半。两人在二十国集团峰会结束后，在当地时间星期二傍晚6点24分共进晚宴，直到晚上9点。这是两人在今年内的第四次会晤。
+摘要：台湾检方指中国大陆企业涉嫌借新加坡欢聚集团等海外架构，未经许可在台经营SHOPLINE电商平台。
 
-摘要：美国总统特朗普与中国国家主席习近平在二十国集团峰会后共进晚宴，历时约两个半小时。
+检方称广州华多利用VIE架构和海外空壳公司规避审查，并经JOYY辗转投资6家公司控制SHOPLINE。
 
-晚宴当地时间星期二傍晚6点24分开始，晚上9点结束。
-
-这是两人今年内第四次会晤。
+台北地检署起诉2人和3家公司，并通缉欢聚集团首席执行官李婷等4人；SHOPLINE称业务符合法规。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-15t193111z_5_lynxnpembe0iv_rtroptp_4_g20-summit.jpg%3Fitok%3DEGPxOOty&q=75" alt="2026年12月14日，美国总统特朗普在佛罗里达州海湖庄园举行的二十国集团（G20）峰会晚宴上，迎接中国国家主席习近平。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/taiwan.jpg?w=800&ssl=1&quality=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
 
-2026年12月14日，美国总统特朗普在佛罗里达州海湖庄园举行的二十国集团（G20）峰会晚宴上，迎接中国国家主席习近平。（图：路透社）
+台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）
 
-美国总统特朗普同中国国家主席习近平的晚宴已结束，历时约两个小时半。
+中国大陆企业涉嫌通过总部设在新加坡的欢聚集团（ JOYY ），辗转投资六家公司，以外资名义掩饰陆资，在未经许可下，在台湾经营电商平台 SHOPLINE 。
 
-两人在二十国集团峰会结束后，在当地时间星期二傍晚6点24分共进晚宴，直到晚上9点。
+台湾检方起诉两人和三家公司，并通缉包括全球欢聚集团首席执行官李婷在内的四人。这是台湾检方首次揭发中国大陆企业，涉嫌利用可变利益实体 VIE 架构，以外资名义掩饰陆资在台经营的案件。
 
-標籤：特朗普、Donald Trump、习近平、Xi Jinping
+台湾媒体《 ETtoday 新闻云》报道，台北地方检察署今天（ 16 日）公布调查结果，指实际操控欢聚集团、经营 SHOPLINE 并从中获利的，是由小米创办人雷军和李学凌创立的广州华多公司。
+
+报道说，台湾第三方支付业者绿界科技，于 2024 年宣布终止与 SHOPLINE 合作，理由是后者的新东家涉及未经当局批准的陆资。
+
+SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并在美国纳斯达克上市，核心运营和服务均由台湾团队负责，业务符合当地法律规定。
+
+台湾检方展开调查发现，广州华多公司涉嫌利用可变利益实体（ VIE ）架构，设立多家海外空壳公司，通过签署合作协议，在非持股方式下共享经营利润，借此规避投资审查。
+
+检方指，广州华多通过上述方式控制欢聚集团，再通过新加坡的 JOYY 公司辗转投资 6 家公司，最终由注册在英属维京群岛的 TF 公司入主 SHOPLINE 。
+
+检方今天以涉嫌违反《两岸人民关系条例》为由，起诉两名台湾籍总经理叶力维和徐向纬，以及商线科技、先科技和乔富三家公司，同时通缉李婷等四人。
+
+標籤：台湾、Taiwan、起诉、中国、china investor
 
 
 ---

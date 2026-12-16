@@ -14,7 +14,7 @@ The women accuse the billionaire businessman of sexual abuse and predatory behav
 
 
 ---
-### UK inflation rate remains at 3.6%
+### UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs
 
 *2026-12-16 09:11*
 
@@ -22,11 +22,11 @@ Lower prices for diesel and petrol have helped offset higher inflation in food a
 
 
 ---
-### No 10 launches inquiry after leak of UK ambassador's Trump memo
+### Burnham warns AI-led cyber attacks could target bank accounts
 
-*2026-12-15 22:17*
+*2026-12-16 10:58*
 
-The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.
+The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.
 
 
 ---
@@ -62,27 +62,19 @@ Critics have questioned if Marvel's multiverse crossover blockbuster is the wors
 
 
 ---
-### Burnham warns AI-led cyber attacks could target bank accounts
+### No 10 launches inquiry after leak of UK ambassador's Trump memo
 
-*2026-12-16 10:58*
+*2026-12-15 22:17*
 
-The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.
-
-
----
-### AI is advancing faster than humans can keep up, Anthropic says
-
-*2026-12-15 18:02*
-
-Co-founder Jack Clark says the so-called "singularity" - which has long been predicted by leading figures in AI - is under way.
+The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.
 
 
 ---
-### Tesco plans grocery deliveries by drone
+### The Range, Wilko and Homebase warn customer data accessed in latest cyber breach
 
-*2026-12-16 07:44*
+*2026-12-16 10:44*
 
-If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.
+The parent company of the High Street retailers said an unauthorised third party accessed its systems.
 
 
 ---
@@ -150,14 +142,6 @@ The BBC's Sarah Smith highlights key moments from the summit - and the disagreem
 
 
 ---
-### They built a $200m migrant bail empire - now they face disturbing allegations of abuse
-
-*2026-12-16 00:23*
-
-Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.
-
-
----
 ### Ballet helps children in Nairobi's biggest slum leap towards their dreams
 
 *2026-12-16 00:25*
@@ -166,27 +150,11 @@ Crime, teenage pregnancy and a lack of safe spaces for children are among the ch
 
 
 ---
-### Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely
+### AI is advancing faster than humans can keep up, Anthropic says
 
-*2026-12-15 19:11*
+*2026-12-15 18:02*
 
-King Charles says too many people will feel isolated and lonely at Christmas.
-
-
----
-### The Range, Wilko and Homebase warn customer data accessed in latest cyber breach
-
-*2026-12-16 10:44*
-
-The parent company of the High Street retailers said an unauthorised third party accessed its systems.
-
-
----
-### US immigration agent charged with murder over Alex Pretti shooting
-
-*2026-12-16 00:07*
-
-Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.
+Co-founder Jack Clark says the so-called "singularity" - which has long been predicted by leading figures in AI - is under way.
 
 
 ---
@@ -198,6 +166,22 @@ Lemme, co-founded by the reality star four years ago, produces wellness and diet
 
 
 ---
+### US immigration agent charged with murder over Alex Pretti shooting
+
+*2026-12-16 00:07*
+
+Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.
+
+
+---
+### Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely
+
+*2026-12-15 19:11*
+
+King Charles says too many people will feel isolated and lonely at Christmas.
+
+
+---
 ### Mother of Henry Nowak's killer to be deported on 9 January
 
 *2026-12-15 17:34*
@@ -206,11 +190,11 @@ Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9
 
 
 ---
-### 'Deepfake' among 100 new AI terms developed for BSL users
+### Tesco plans grocery deliveries by drone
 
-*2026-12-16 06:21*
+*2026-12-16 07:44*
 
-New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).
+If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.
 
 
 ---

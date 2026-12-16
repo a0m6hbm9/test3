@@ -1,3 +1,33 @@
+### 印尼警方移交主嫌 大马警方接手查案
+
+*2026-12-16 11:15｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-16T172303.536.png?w=1200&ssl=1&quality=75"></div>
+
+（雅加达16日讯）印尼警方今日将一名涉嫌参与跨国毒品走私活动的主要嫌犯德维乌丁，正式移交大马警方，以协助马方进一步打击跨境毒品犯罪活动。
+
+这名马来西亚籍男子于本月9日在印尼北加里曼丹省打拉根落网，并于今日在印尼警察总部完成移交程序，随后被押送回国，以面对进一步的法律行动。
+
+印尼警察总长苏尤迪表示，德维被认为是马来西亚一个毒品走私集团的关键人物之一。此次成功缉捕嫌犯，得益于两国警方密切合作及有效的情报共享机制。
+
+他透露，德维于11月19日从沙巴斗湖经塞巴迪（Sebatik）取道海路进入印尼，随后藏匿于打拉根，直至警方展开执法行动将其逮捕。
+
+“这起案件反映出毒品问题是两国共同面对的挑战，我们将采取严厉行动，坚决打击跨境毒品走私集团。”
+
+苏尤迪今日在新闻发布会上指出，马印在打击毒品走私方面面对着共同挑战，尤其是来自“金三角”地区的毒品流入问题，不仅影响两国，也对其他东南亚国家构成威胁。
+
+同时，武吉阿曼毒品罪案调查部总监拿督胡仙奥玛表示，随着德维乌丁落网，相信将有助于大马警方深入追查有关集团的犯罪网络，进一步缉捕更多涉案人士。
+
+他指出，该集团相信拥有国际犯罪网络，其活动范围也涉及印尼，尤其是加里曼丹地区。
+
+胡仙奥玛形容，此次成功缉捕及移交嫌犯，充分体现马印两国警方长期以来建立的紧密合作关系，也彰显双方通过情报共享与执法协调，在短时间内采取有效行动的能力。
+
+“我相信，随着双方进一步深化合作，我们将能瓦解更多贩毒网络，缉捕更多涉案人士，并逐步朝着建立无毒品东盟区域的共同目标迈进。”
+
+他也代表大马皇家警察及大马人民，向印尼警方致以谢意，感谢对方在追踪、缉捕及移交有关通缉嫌犯过程中给予充分配合与协助。
+
+
+---
 ### 心脏中心洋溢圣诞温情 沈桂贤：多元共融展砂特色
 
 *2026-12-16 09:53｜Dawson*
@@ -20,7 +50,7 @@
 
 圣心小堂的设立，也体现了砂对多元宗教信仰的尊重与包容，见证不同宗教和谐共存精神，为医疗环境增添一份人文关怀。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F928262553_1707731757375716_2338634745534365930_n.jpg&q=75" alt="30万令吉打造的圣心小堂，由砂政府通过砂其他宗教事务单位（UNIFOR）拨款兴建，并于2022年正式启用。（图：沈桂贤脸书）"></div><p align="center"><em>30万令吉打造的圣心小堂，由砂政府通过砂其他宗教事务单位（UNIFOR）拨款兴建，并于2022年正式启用。（图：沈桂贤脸书）</em></p>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/928262553_1707731757375716_2338634745534365930_n.jpg?w=1200&ssl=1&quality=75" alt="30万令吉打造的圣心小堂，由砂政府通过砂其他宗教事务单位（UNIFOR）拨款兴建，并于2022年正式启用。（图：沈桂贤脸书）"></div><p align="center"><em>30万令吉打造的圣心小堂，由砂政府通过砂其他宗教事务单位（UNIFOR）拨款兴建，并于2022年正式启用。（图：沈桂贤脸书）</em></p>
 
 除了注重人文关怀，砂心脏中心也致力于为民众提供可负担医疗服务。
 
@@ -38,7 +68,7 @@
 
 *2026-12-16 09:38｜Dawson*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWATERMARK-TVS-DO-NOT-DELETE-55.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/WATERMARK-TVS-DO-NOT-DELETE-55.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋16日讯）砂土保党及砂盟在培育新一代接班领袖过程中，必须进一步重视女性参与，为女性提供更多发展机会，让她们在各层级发挥领导才能及承担领导职责。
 
@@ -92,7 +122,7 @@
 
 他促请有关人士停止破坏公共设施行为，并呼吁民众携手爱护及维护社区设施，确保顺溪美禄大道恢复正常夜间照明，为道路使用者营造更安全的通行环境。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-16-at-2.56.08-PM-1.jpeg&q=75" alt="顺溪美禄地区的路灯电线被人蓄意破坏。"></div><p align="center"><em>顺溪美禄地区的路灯电线被人蓄意破坏。</em></p>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-2.56.08-PM-1.jpeg?w=1200&ssl=1&quality=75" alt="顺溪美禄地区的路灯电线被人蓄意破坏。"></div><p align="center"><em>顺溪美禄地区的路灯电线被人蓄意破坏。</em></p>
 
 
 ---
@@ -100,7 +130,7 @@
 
 *2026-12-16 09:23｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-16-171832.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-16-171832.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋16日讯）大马证券交易所主板上市公司德利航运有限公司（HUBLine Berhad），与国际塑料废弃物化学回收集团Corsair Group International正式建立战略合作伙伴关系，携手在我国开发废弃物资源化及化学回收设施，推动循环经济发展。
 
@@ -128,89 +158,11 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 
 ---
-### 东运会筹备稳步推进 砂加强交通运输协调
-
-*2026-12-16 08:50｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-16-at-3.00.47-PM.jpeg&q=75"></div>
-
-（古晋16日讯）第34届东南亚运动会（东运会）砂拉越赛区交通委员会正进一步细化车辆需求及协调运输工作，以确保明年赛事期间，运动员及官员的出行顺畅。
-
-砂交通部副常务秘书莫哈末罗菲指出，这是第34届东运会交通委员会行动计划制定及运作协调工作坊的重点之一。
-
-他说，此次会议旨在进一步完善约两个月前在砂高尔夫球俱乐部举行的工作坊上所讨论的职权范围，同时敲定运动员、体育官员及代表团团长所使用的车辆规格。
-
-“交通委员会的筹备工作自今年年中便已展开，从讨论委员会的成立、成员遴选，以及所需相关资料着手。”
-
-他指出，该委员会汇集多个相关机构，共同确保来临东运会的交通运输工作顺利进行。
-
-莫哈末罗菲周三主持有关会议后，接受TVS访问时，如是表示。
-
-他说，相关协调工作涉及多个机构，包括陆路交通局、警方、礼宾单位、关税局、移民局及卫生部。
-
-他强调，各机构之间的紧密合作至关重要，以确保各项交通运输安排符合赛事筹办需求。
-
-“政府一贯的做法是与相关各方展开沟通与交流，以找出需要解决的各项挑战。”
-
-莫哈末罗菲强调，委员会的首要任务是确保交通运输安排符合国际体育赛事标准，让运动员及技术官员在规定时间内抵达比赛场地，同时保障他们的乘车舒适度。
-
-他补充，交通协调工作将涵盖运动员及官员抵达古晋后的住宿接送安排，以及根据既定赛程往返比赛场地的交通服务，确保赛事期间的运输工作顺畅有序。
-
-
----
-### 安益有意会晤砂盟 阿邦佐持开放态度
-
-*2026-12-15 11:12｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-1.26.46-PM.jpeg&q=75"></div>
-
-（古晋15日讯）在本届砂选举中以独立候选人身份赢得牛麻议席的安益查纳，日前表达有意与砂盟会面的意愿，砂盟主席拿督巴丁宜丹斯里阿邦佐哈里表示，他对此持开放态度，也愿意听取对方想法。
-
-“我并不清楚。他想见面，那就见吧！我的大门始终敞开。至于他想说些什么，我也必须先了解。”
-
-阿邦佐哈里今日为国家人口及家庭发展局（LPPKN）家庭中心主持开幕仪式后，在记者会上这么表示。
-
-据了解，安益查纳原本是砂盟旗下砂人民党的牛麻区原任议员，但在本届砂选举中未获党内提名，随后宣布退出砂人民党，并以独立候选人身份上阵。
-
-他最终获得4796张选票，以610张多数票击败砂盟候选人亚历山大唐纳，以及砂达雅党候选人特德温，成功守住牛麻议席，也成为本届砂选举唯一胜出的独立候选人。
-
-安益查纳胜选后重申亲砂盟政治立场，并表达希望与砂盟最高领导层会面的意愿，以商讨未来政治方向及合作关系。
-
-
----
-### 《本草纲目》传世数百年 古方记载仍须科学审视
-
-*2026-12-15 10:52｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-5.40.35-PM.jpeg&q=75"></div>
-
-（古晋15日讯）明代医药学家李时珍耗时27年编纂的《本草纲目》，不仅是中国传统本草学的重要典籍，也在2011年被列入联合国教科文组织《世界记忆名录》，成为具有国际影响力的医学文献。
-
-不过，随着现代医学及科学研究不断发展，书中部分沿袭古代观念的药方，也引发研究者对其科学性及实际应用的讨论。
-
-砂中医研究者陈中兴与来自台湾的中华古传手法研究会会长张定国，日前在古晋交流时指出，研究《本草纲目》除了肯定其历史贡献，也应以现代科学角度审视部分古代药方，区分传统文献记载与经过科学验证的医学知识。
-
-两人指出，《本草纲目》原版所收录的药用物质，不仅包括植物，也涵盖动物、矿物及其他物品。其中，部分附方涉及以日常物件或动物组织入药，在现代科学认知下，相关用药方式已引起不少讨论。
-
-他们举例说，书中部分古代药方曾记载，将吊死者使用过的绳索烧成灰后让病人服用，以作为治疗癫狂方法；另外，也有以寡妇床前土治疗疮症，以及使用屋漏水、古冢中水、车辙中水和三家洗碗水等作为治病用水的记载。
-
-两人认为，这些内容反映了古代社会对疾病、药物及自然现象的认知，也夹杂当时传统观念与民间信仰。因此，阅读和研究这些记载时，有必要结合时代背景，并以现代科学标准加以辨析。
-
-他们指出，随着医学知识不断进步，部分传统药方在清代、民国时期及新中国成立后，陆续受到学界质疑。如何从古籍中保留有价值的医药知识，同时审视缺乏科学依据的内容，是现代中医药研究值得关注的课题。
-
-尽管如此，两人强调，《本草纲目》仍是李时珍毕生心血结晶，也是中国传统医药文化的重要传世著作。
-
-全书收录约1892种药用物质，涵盖植物、动物及矿物等，系统整理当时的药物知识与相关记载，对后世中医药研究及自然科学发展具有重要文献价值。
-
-他们认为，在传承传统中医药文化的同时，也应秉持科学与严谨态度，进一步整理和研究古籍，让传统医药知识在现代社会中获得更准确认识与发展。
-
-
----
 ### The Cats turun tanpa lapan tonggak, Aidil tetap optimis
 
 *2026-12-15 15:13｜Shafik Ahmad*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_2975.JPG.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_2975.JPG.jpeg?w=1200&ssl=1&quality=75"></div>
 
 HO CHI MINH, 15 Dis: Kuching City FC berdepan cabaran getir apabila terpaksa turun tanpa khidmat lapan pemain menjelang aksi menentang Ho Chi Minh City FC dalam saingan Kumpulan A ASEAN Shopee Cup di Vietnam.
 
@@ -240,7 +192,7 @@ Justeru, Kuching City perlu memanfaatkan sepenuhnya kekuatan pemain sedia ada ba
 
 *2026-12-15 13:35｜更新：2026-12-15 13:43｜Vivie Emirza*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-21.33.08.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-21.33.08.jpeg?w=1200&ssl=1&quality=75"></div>
 
 KUALA LUMPUR, 15 Dis: Dua gabungan utama yang membentuk Kerajaan Perpaduan iaitu Pakatan Harapan (PH) dan Barisan Nasional (BN) mengadakan mesyuarat secara berasingan malam ini.
 
@@ -257,144 +209,6 @@ Terdahulu, tular di media sosial dakwaan kononnya kakitangan pejabat menteri dar
 Pada masa sama, kepimpinan PH turut dilaporkan mengadakan mesyuarat secara berasingan di Putrajaya malam ini.
 
 BERITA LANJUT MENYUSUL.-TVS
-
-
----
-### 砂盟赢77席肩负更大责任 阿邦佐放眼2030后发展
-
-*2026-12-15 11:06｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-1.26.50-PM.jpeg&q=75"></div>
-
-（古晋15日讯）刚落幕的第13届砂选举，砂盟赢得82个议席中的77席，较上届增加一席，继续以绝对多数掌握砂议会主导权。
-
-砂总理兼砂盟主席拿督巴丁宜丹斯里阿邦佐哈里指出，人民给予砂盟强大执政委托，也意味着砂盟肩负更重大责任，必须着眼长远，为2030年及之后发展做好规划。
-
-阿邦佐哈里感谢砂人民对砂盟信任与支持，让砂盟再次获得人民委托，继续领导砂政府。
-
-他说，面对新一届执政任期，砂盟除了关注2030年发展目标，也必须提前规划更长远发展方向，同时兼顾年轻一代潜力，以及年长一代所累积的经验。
-
-阿邦佐哈里今日为国家人口及家庭发展局（LPPKN）家庭中心主持开幕仪式后，在记者会上这么表示。
-
-“感谢人民对砂盟信任，让我们赢得77个议席，比上届76席多了一席。因此，我们肩负的责任也更大。这就是为何我并不急于作出决定（组内阁），因为我们必须考虑2030年之后的发展方向。“
-
-“到了2030年，我们当然要看看年轻一代和年长一代各自能发挥什么作用，以及他们所具备的经验。只要有经验，就没有问题。”
-
-
----
-### 善用北市策略性地点 加强2027东运会宣传
-
-*2026-12-16 08:44｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F941147905_1192726659967316_3863050769010953180_n.jpg&q=75"></div>
-
-（古晋16日讯）砂将善用古晋北市市政局辖区内多个策略性地点，作为2027年东运会宣传据点，以扩大宣传覆盖范围，提升民众对这项区域性体育盛会的关注度。
-
-根据砂公关单位（UKAS）报道，砂副政府秘书（行动）兼东运会砂赛区秘书处主席拿督许赞麒周二率队前往古晋河滨公园一带进行实地考察，评估赛事宣传工作的落实方案。
-
-此次考察主要针对适合设置赛事宣传材料的策略性地点展开评估，确保相关赛事资讯能有效传达给更多市民及游客。
-
-古晋河滨公园作为古晋市的标志性旅游景点之一，也是当地民众休闲活动的热门场所，凭借其地理优势及人流量，被视为具有潜力的重点宣传地点之一。
-
-作为2027年东运会砂赛区宣传、公共广播、新闻及广播事务委员会的主导单位，砂公关单位也参与此次考察，以进一步规划及协调赛事宣传策略。
-
-有关举措是2027年东运会系列筹备工作一环，旨在提升赛事曝光度，营造浓厚的体育盛会氛围，并在赛事举行前进一步激发民众期待与参与热情。
-
-
----
-### 匿名专页涉嫌恶意诽谤 叶耀星报警捍卫名誉
-
-*2026-12-16 08:43｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FWhatsApp-Image-2026-11-25-at-1.10.42-PM-1.jpeg&q=75"></div>
-
-（古晋16日讯）哥打圣淘沙区候任议员叶耀星针对一个匿名脸书专页发布涉嫌恶意诽谤的帖文向警方报案，并要求警方援引刑事法典第500条文（刑事诽谤）展开调查。
-
-叶耀星今日发文告指出，有关帖文含有不实指控，意图损害其个人诚信、名誉，以及作为哥打圣淘沙区民选代议士的公信力。
-
-除了报警，他也已向大马通讯及多媒体委员会（MCMC）正式投诉，要求查明有关脸书专页的拥有人、管理员及幕后操作者的身份，以便对相关责任人采取法律行动。
-
-他强调，绝不容忍卑劣的政治手段、恶意抹黑，以及蓄意在社交媒体散播不实信息的行为。
-
-“言论自由并不意味着任何人有权不负责任地发布损害他人名誉且毫无根据的指控。躲在匿名账号背后的人，不应以为自己可以逃避法律责任。”
-
-他表示，将毫不犹豫地对任何发布或进一步传播有关诽谤性内容的人士采取法律行动。
-
-此外，叶耀星指出，第13届砂选举已经落幕，人民也已赋予代议士明确的服务委托，如今应放下政治攻击，专注于接下来的工作。
-
-他强调，其首要任务始终是推动哥打圣淘沙区的发展、改善民众福祉，以及促进砂持续进步。
-
-
----
-### 诗巫跨年倒数庆典 2000荧光棒点亮夜空
-
-*2026-12-16 08:37｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-41-1.png&q=75"></div>
-
-（诗巫16日讯）诗巫市议会将于本月31日举办2027年跨年倒数庆典，届时将派发2000支星形荧光棒予现场民众，为跨年活动增添欢乐气氛。
-
-今年庆典以“星空下的夜晚”为主题，旨在传达每个人都有独特的价值，并能为社会作出贡献的理念。
-
-筹委会主席兼市议员刘芳菱表示，派发星形荧光棒是今年跨年庆典的特色之一。
-
-“当我们团结一心，就能让诗巫绽放更加耀眼的光芒。”
-
-她指出，今年的入场礼品数量从去年的1000支增至2000支星形荧光棒，希望让庆典现场化作一片璀璨星海，为共同欢庆新年的民众带来美丽的视觉体验。
-
-跨年庆典将于当晚8时30分，在诗巫敦端姑布章广场第一期举行，免费开放予公众参与。届时，柏拉旺区候任议员拿督程明智将担任主宾。
-
-庆典的重头戏是午夜零时上演的音乐烟花秀，届时民众将伴随璀璨烟花与音乐，共同迎接2027年的到来。
-
-与此同时，刘芳菱指出，活动期间，布章苏东路将不会实施封路措施。她也呼吁民众提早抵达现场，以避开交通拥堵，并方便寻找停车位。
-
-
----
-### SARA援金月底到期 刘镇东：130万人未动用
-
-*2026-12-16 07:37｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-16T125710.650.png&q=75"></div>
-
-（吉隆坡16日讯）财政部副部长刘镇东指出，全国已有94%受惠者使用慈悯基本援助金（SARA），其余6%或约130万人仍未动用这笔援助金。
-
-他代表政府呼吁所有受惠者，务必在今年12月31日前使用这笔援助金。
-
-刘镇东今日在国会上议院回答上议员拉里阿萨的提问时，如是指出。
-
-有关提问涉及如何在全国216个由联邦农业销售局（FAMA）管理的农夫市集及传统市集落实SARA援助金支付机制，以惠及小贩和小商家。
-
-刘镇东早前指出，政府已同意从2027年起扩大SARA援助金使用范围，允许受惠者在上述216个市集购买湿货及新鲜食材，以满足家庭日常生活需求。
-
-他说，有关市集将采用无现金支付机制，受惠者可通过大马卡（MyKad）使用援助金进行消费。
-
-“在初步落实阶段，砂将有12个农夫市集或传统市集提供相关支付便利，让受惠者能使用SARA援助金购买湿货及新鲜食材。”
-
-他补充，政府将逐步增加参与计划的市集数量，让受惠者更便利地使用援助金，并将在近期与砂政府展开交流及协调，进一步扩大计划覆盖范围。
-
-
----
-### 疑因争执杀死父亲 男子获准延扣7天助查
-
-*2026-12-16 05:36｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-8-2.jpg&q=75"></div>
-
-（乔治市16日讯）一名30岁男子涉嫌与父亲发生争执后将其杀死，今日被警方押往推事庭申请延扣，并获准延扣7天，以协助调查。
-
-推事纳德拉顿今日批准警方的延扣申请，嫌犯将从即日起被扣留至本月22日。
-
-警方援引《刑事法典》第302条文（谋杀）调查此案。
-
-嫌犯于昨日事发后随即被警方逮捕。据悉，嫌犯拥有10项犯罪前科，其中5项涉及毒品罪案。
-
-这起命案于昨日发生在乔治市沓田仔街（Lebuh Carnarvon）一间住家，一名60岁男子疑与儿子发生争执后不幸身亡。
-
-东北县警区主任阿都罗扎助理总监指出，警方于昨晚约7时接获有关父子发生争执的投报，随即派员赶往现场。
-
-他说，警员抵达现场时，双方的争执已结束，并发现受害者身受伤势，倒卧在椅子附近。
-
-受害者经医护人员检查后，证实已当场身亡。警方目前仍在进一步调查案件，以厘清事发经过。
 
 
 ---
@@ -421,6 +235,196 @@ Menurut Abdul Rozak, ahli keluarga lain termasuk abang dan adik suspek yang bera
 Beliau berkata, suspek yang mempunyai 10 rekod jenayah lampau termasuk lima rekod berkaitan dadah berjaya diberkas sejurus selepas kejadian.
 
 Kes disiasat mengikut Seksyen 302 Kanun Keseksaan kerana membunuh. – TVS
+
+
+---
+### Polis kenal pasti dua lagi dalang sindiket dadah Devid Udin - JSJN
+
+*2026-12-15 14:34｜TVS*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_1189.jpg?w=1200&ssl=1&quality=75"></div>
+
+JAKARTA, 15 Dis: Polis Diraja Malaysia (PDRM) mengenal pasti dua lagi individu di Sabah yang dipercayai menjadi dalang utama sindiket penyeludupan dadah yang turut membabitkan suspek utama, Devid Udin.
+
+Pengarah Jabatan Siasatan Jenayah Narkotik (JSJN) Bukit Aman Datuk Hussein Omar Khan berkata, kedua-dua individu itu dipercayai merupakan dalang sebenar sindiket berkenaan, manakala Devid bukan individu utama yang mengendalikan operasi tersebut.
+
+Beliau berkata, maklumat lanjut mengenai identiti kedua-dua individu itu akan dikongsi pada sidang media selepas delegasi JSJN pulang ke Malaysia.
+
+“Memang ada ‘mastermind’ lain lagi yang telah kita kenal pasti, iaitu dua orang di Sabah sendiri. Perincian mengenai mereka akan kita kongsi pada sidang media apabila kita pulang nanti,” katanya selepas pertemuan dengan Badan Siasatan Jenayah Polis Indonesia (Bareskrim) di sini hari ini.
+
+Hussein berkata, siasatan turut mendapati sindiket dadah yang beroperasi di Sabah mempunyai kaitan dengan rangkaian sindiket dadah di Kalimantan Utara, Indonesia.
+
+Beliau berkata, perkongsian maklumat dan risikan antara PDRM dengan Polis Republik Indonesia (Polri) sedang dipergiat bagi mengenal pasti hubungan serta peranan individu yang terlibat dalam rangkaian penyeludupan dadah rentas sempadan itu.
+
+Katanya, siasatan lanjut diperlukan bagi mengukuhkan bukti berhubung hubungan antara sindiket di kedua-dua negara, termasuk mengenal pasti individu yang bertindak sebagai penghubung dalam rangkaian berkenaan.
+
+Hussein mengetuai delegasi JSJN Bukit Aman ke Jakarta bagi urusan penyerahan Devid oleh pihak Polis Indonesia yang dijadualkan berlangsung esok. -TVS
+
+
+---
+### ADUN Muara Tuang bertemu 47 Ketua Ranting PBB
+
+*2026-12-15 13:16｜TVS*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-6.37.44-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+KOTA SAMARAHAN, 15 Dis: Ahli Dewan Undangan Negeri (ADUN) Muara Tuang, Dr Dayang Nurfizawati Abang Abdul Karim mengadakan pertemuan bersama 47 Ketua Ranting Parti Pesaka Bumiputera Bersatu (PBB) DUN Muara Tuang di Dewan Suarah Kota Samarahan hari ini.
+
+Pertemuan itu turut melibatkan wakil Wanita dan Pemuda Ranting bagi membincangkan pelbagai perkara berkaitan kepentingan serta keperluan masyarakat di kawasan berkenaan.
+
+Dayang Nurfizawati berkata, pertemuan sedemikian memberi ruang kepada semua pihak untuk bertukar pandangan, mendengar suara akar umbi dan mengenal pasti perkara yang perlu diberi perhatian.
+
+“Saya merakamkan penghargaan kepada semua Ketua Ranting serta wakil Wanita dan Pemuda Ranting yang hadir dan meluangkan masa menjayakan pertemuan itu.
+
+“Komitmen serta sokongan semua pihak amat dihargai dalam memastikan hubungan dan kerjasama yang terjalin terus diperkukuh,” katanya.
+
+Beliau berharap pertemuan seumpama itu dapat diteruskan sebagai platform komunikasi dan perkongsian pandangan antara kepimpinan kawasan dengan barisan kepimpinan ranting demi kepentingan bersama.-TVS
+
+
+---
+### 东运会筹备稳步推进 砂加强交通运输协调
+
+*2026-12-16 08:50｜Siaw Yan*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-3.00.47-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+（古晋16日讯）第34届东南亚运动会（东运会）砂拉越赛区交通委员会正进一步细化车辆需求及协调运输工作，以确保明年赛事期间，运动员及官员的出行顺畅。
+
+砂交通部副常务秘书莫哈末罗菲指出，这是第34届东运会交通委员会行动计划制定及运作协调工作坊的重点之一。
+
+他说，此次会议旨在进一步完善约两个月前在砂高尔夫球俱乐部举行的工作坊上所讨论的职权范围，同时敲定运动员、体育官员及代表团团长所使用的车辆规格。
+
+“交通委员会的筹备工作自今年年中便已展开，从讨论委员会的成立、成员遴选，以及所需相关资料着手。”
+
+他指出，该委员会汇集多个相关机构，共同确保来临东运会的交通运输工作顺利进行。
+
+莫哈末罗菲周三主持有关会议后，接受TVS访问时，如是表示。
+
+他说，相关协调工作涉及多个机构，包括陆路交通局、警方、礼宾单位、关税局、移民局及卫生部。
+
+他强调，各机构之间的紧密合作至关重要，以确保各项交通运输安排符合赛事筹办需求。
+
+“政府一贯的做法是与相关各方展开沟通与交流，以找出需要解决的各项挑战。”
+
+莫哈末罗菲强调，委员会的首要任务是确保交通运输安排符合国际体育赛事标准，让运动员及技术官员在规定时间内抵达比赛场地，同时保障他们的乘车舒适度。
+
+他补充，交通协调工作将涵盖运动员及官员抵达古晋后的住宿接送安排，以及根据既定赛程往返比赛场地的交通服务，确保赛事期间的运输工作顺畅有序。
+
+
+---
+### 善用北市策略性地点 加强2027东运会宣传
+
+*2026-12-16 08:44｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/941147905_1192726659967316_3863050769010953180_n.jpg?w=1200&ssl=1&quality=75"></div>
+
+（古晋16日讯）砂将善用古晋北市市政局辖区内多个策略性地点，作为2027年东运会宣传据点，以扩大宣传覆盖范围，提升民众对这项区域性体育盛会的关注度。
+
+根据砂公关单位（UKAS）报道，砂副政府秘书（行动）兼东运会砂赛区秘书处主席拿督许赞麒周二率队前往古晋河滨公园一带进行实地考察，评估赛事宣传工作的落实方案。
+
+此次考察主要针对适合设置赛事宣传材料的策略性地点展开评估，确保相关赛事资讯能有效传达给更多市民及游客。
+
+古晋河滨公园作为古晋市的标志性旅游景点之一，也是当地民众休闲活动的热门场所，凭借其地理优势及人流量，被视为具有潜力的重点宣传地点之一。
+
+作为2027年东运会砂赛区宣传、公共广播、新闻及广播事务委员会的主导单位，砂公关单位也参与此次考察，以进一步规划及协调赛事宣传策略。
+
+有关举措是2027年东运会系列筹备工作一环，旨在提升赛事曝光度，营造浓厚的体育盛会氛围，并在赛事举行前进一步激发民众期待与参与热情。
+
+
+---
+### 匿名专页涉嫌恶意诽谤 叶耀星报警捍卫名誉
+
+*2026-12-16 08:43｜Siaw Yan*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-25-at-1.10.42-PM-1.jpeg?w=1200&ssl=1&quality=75"></div>
+
+（古晋16日讯）哥打圣淘沙区候任议员叶耀星针对一个匿名脸书专页发布涉嫌恶意诽谤的帖文向警方报案，并要求警方援引刑事法典第500条文（刑事诽谤）展开调查。
+
+叶耀星今日发文告指出，有关帖文含有不实指控，意图损害其个人诚信、名誉，以及作为哥打圣淘沙区民选代议士的公信力。
+
+除了报警，他也已向大马通讯及多媒体委员会（MCMC）正式投诉，要求查明有关脸书专页的拥有人、管理员及幕后操作者的身份，以便对相关责任人采取法律行动。
+
+他强调，绝不容忍卑劣的政治手段、恶意抹黑，以及蓄意在社交媒体散播不实信息的行为。
+
+“言论自由并不意味着任何人有权不负责任地发布损害他人名誉且毫无根据的指控。躲在匿名账号背后的人，不应以为自己可以逃避法律责任。”
+
+他表示，将毫不犹豫地对任何发布或进一步传播有关诽谤性内容的人士采取法律行动。
+
+此外，叶耀星指出，第13届砂选举已经落幕，人民也已赋予代议士明确的服务委托，如今应放下政治攻击，专注于接下来的工作。
+
+他强调，其首要任务始终是推动哥打圣淘沙区的发展、改善民众福祉，以及促进砂持续进步。
+
+
+---
+### 诗巫跨年倒数庆典 2000荧光棒点亮夜空
+
+*2026-12-16 08:37｜Siaw Yan*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-41-1.png?w=1200&ssl=1&quality=75"></div>
+
+（诗巫16日讯）诗巫市议会将于本月31日举办2027年跨年倒数庆典，届时将派发2000支星形荧光棒予现场民众，为跨年活动增添欢乐气氛。
+
+今年庆典以“星空下的夜晚”为主题，旨在传达每个人都有独特的价值，并能为社会作出贡献的理念。
+
+筹委会主席兼市议员刘芳菱表示，派发星形荧光棒是今年跨年庆典的特色之一。
+
+“当我们团结一心，就能让诗巫绽放更加耀眼的光芒。”
+
+她指出，今年的入场礼品数量从去年的1000支增至2000支星形荧光棒，希望让庆典现场化作一片璀璨星海，为共同欢庆新年的民众带来美丽的视觉体验。
+
+跨年庆典将于当晚8时30分，在诗巫敦端姑布章广场第一期举行，免费开放予公众参与。届时，柏拉旺区候任议员拿督程明智将担任主宾。
+
+庆典的重头戏是午夜零时上演的音乐烟花秀，届时民众将伴随璀璨烟花与音乐，共同迎接2027年的到来。
+
+与此同时，刘芳菱指出，活动期间，布章苏东路将不会实施封路措施。她也呼吁民众提早抵达现场，以避开交通拥堵，并方便寻找停车位。
+
+
+---
+### SARA援金月底到期 刘镇东：130万人未动用
+
+*2026-12-16 07:37｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-16T125710.650.png?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡16日讯）财政部副部长刘镇东指出，全国已有94%受惠者使用慈悯基本援助金（SARA），其余6%或约130万人仍未动用这笔援助金。
+
+他代表政府呼吁所有受惠者，务必在今年12月31日前使用这笔援助金。
+
+刘镇东今日在国会上议院回答上议员拉里阿萨的提问时，如是指出。
+
+有关提问涉及如何在全国216个由联邦农业销售局（FAMA）管理的农夫市集及传统市集落实SARA援助金支付机制，以惠及小贩和小商家。
+
+刘镇东早前指出，政府已同意从2027年起扩大SARA援助金使用范围，允许受惠者在上述216个市集购买湿货及新鲜食材，以满足家庭日常生活需求。
+
+他说，有关市集将采用无现金支付机制，受惠者可通过大马卡（MyKad）使用援助金进行消费。
+
+“在初步落实阶段，砂将有12个农夫市集或传统市集提供相关支付便利，让受惠者能使用SARA援助金购买湿货及新鲜食材。”
+
+他补充，政府将逐步增加参与计划的市集数量，让受惠者更便利地使用援助金，并将在近期与砂政府展开交流及协调，进一步扩大计划覆盖范围。
+
+
+---
+### 疑因争执杀死父亲 男子获准延扣7天助查
+
+*2026-12-16 05:36｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-8-2.jpg?w=1200&ssl=1&quality=75"></div>
+
+（乔治市16日讯）一名30岁男子涉嫌与父亲发生争执后将其杀死，今日被警方押往推事庭申请延扣，并获准延扣7天，以协助调查。
+
+推事纳德拉顿今日批准警方的延扣申请，嫌犯将从即日起被扣留至本月22日。
+
+警方援引《刑事法典》第302条文（谋杀）调查此案。
+
+嫌犯于昨日事发后随即被警方逮捕。据悉，嫌犯拥有10项犯罪前科，其中5项涉及毒品罪案。
+
+这起命案于昨日发生在乔治市沓田仔街（Lebuh Carnarvon）一间住家，一名60岁男子疑与儿子发生争执后不幸身亡。
+
+东北县警区主任阿都罗扎助理总监指出，警方于昨晚约7时接获有关父子发生争执的投报，随即派员赶往现场。
+
+他说，警员抵达现场时，双方的争执已结束，并发现受害者身受伤势，倒卧在椅子附近。
+
+受害者经医护人员检查后，证实已当场身亡。警方目前仍在进一步调查案件，以厘清事发经过。
 
 
 ---
@@ -519,29 +523,3 @@ Kes disiasat mengikut Seksyen 302 Kanun Keseksaan kerana membunuh. – TVS
 这项行动是在加拿大政府近期遭遇疑似利用人工智能技术辅助发动的网络攻击后推出。有关事件影响部分政府系统，也进一步凸显人工智能技术发展所带来的网络安全风险。
 
 加拿大总理马克卡尼也发出警告，过去几个月，全球网络攻击整体规模可能已扩大至原来10倍，并呼吁国际社会加强合作，共同应对日益严峻的网络安全挑战。
-
-
----
-### 空军涉运毒案再揭内幕 警锁定沙巴2疑似主脑
-
-*2026-12-16 04:18｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_4254.jpg&q=75"></div>
-
-（雅加达16日讯）利用大马皇家空军资产走私毒品案再有新进展！大马皇家警察已锁定另两名身在沙巴的疑似幕后主脑，并发现涉案贩毒集团与印尼加里曼丹贩毒网络有所关联。
-
-武吉阿曼毒品罪案调查部总监拿督胡仙奥玛指出，警方调查发现，德维乌丁并非这起案件唯一疑似幕后主脑，另有两名身在沙巴的人士，涉嫌参与操控有关贩毒活动。
-
-他证实，在沙巴活动的贩毒集团，与印尼北加里曼丹的贩毒网络有所关联。警方相信，流入加里曼丹的毒品是来自沙巴贩毒集团。
-
-胡仙奥玛说，警方目前正与印尼警方加强情报交流，以进一步查明跨境贩毒网络运作模式，以及各涉案人员之间的联系与分工。
-
-“确实还有其他幕后主脑，我们已锁定两名身在沙巴的人士。目前我可以透露的是，在沙巴活动的贩毒集团与加里曼丹贩毒集团有所关联。我们相信，流入加里曼丹的毒品来自沙巴贩毒集团。”
-
-另一方面，德维乌丁于本月9日在印尼北加里曼丹省打拉根落网，随后被押往雅加达。
-
-这名被列为案件主要嫌犯的人士，涉嫌利用大马皇家空军资产走私毒品，预计于今日（16日）由印尼全国警察总长苏尤迪正式移交给大马警方。
-
-至于将嫌犯押返马来西亚的具体安排，目前仍由马印双方警方协调处理。
-
-双方也将继续加强情报合作，深入追查其他涉案人员及其在跨境贩毒网络中所扮演的角色，以进一步瓦解有关贩毒集团。

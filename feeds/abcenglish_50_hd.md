@@ -28,7 +28,7 @@ Victoria Police says its Professional Standards division is investigating how a 
 
 
 ---
-### Horizon Power slammed for wrongfully disconnecting domestic violence victims
+### WA's state-run power provider slammed for wrongful disconnections
 
 *2026-12-16 10:11｜Kirsty Lichtenstein and Gabrielle Becerra Mellet*
 

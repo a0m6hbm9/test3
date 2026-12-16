@@ -34,7 +34,7 @@ Le président américain Donald Trump tient une conférence de presse aux côté
 
 许多人还批评特朗普对美国大多数贸易伙伴加征关税，扰乱了全球贸易。中国国家主席习近平在开幕致辞中表示： “保护主义既不能保护也不能促进新兴产业和就业的出现，更不能使我们任何一方更具竞争力。” 这与特朗普推崇的政策截然相反。“自由贸易对健康的全球经济至关重要。”
 
-此前特朗普对习近平毕恭毕敬，反观习近平在会晤中却一如既往地摆出一副漠不关心的表情。周二晚间，两人在海湖庄园的单独晚宴被认为是此次峰会最重要的环节之一，因为两国贸易战的休战协议将于1月10日到期。然而，特朗普对中国领导人的恭敬或许不足以让他做出让步。英伟达事件以及中国大规模走私美国先进芯片的丑闻，再次引发了人们对特朗普对北京绥靖政策的批评。国会共和党人也加入了民主党人的行列，呼吁对中国出口实施更严格的管制。
+此前特朗普对习近平毕恭毕敬，反观习近平在会晤中却一如既往地摆出一副漠不关心的表情。 周二晚间，两人在海湖庄园的单独晚宴被认为是此次峰会最重要的环节之一，因为两国贸易战的休战协议将于1月10日到期。然而，特朗普对中国领导人的恭敬或许不足以让他做出让步。英伟达事件以及中国大规模走私美国先进芯片的丑闻，再次引发了人们对特朗普对北京绥靖政策的批评。国会共和党人也加入了民主党人的行列，呼吁对中国出口实施更严格的管制。
 
 《费加罗报》总结道，就连哪些被特朗普视为国际经济关系精髓的著名“交易”，也因其政府的腐败指控而蒙上阴影。其中一项与越南达成的协议，是在河内批准建造价值9.2亿美元的特朗普大厦之后宣布的。特朗普告诉记者：“ 我没有参与其中 ”，并明确表示谈判是由他的儿子们代表特朗普集团进行的。他说：“我当总统的时候不插手商业事务。”
 
@@ -980,7 +980,7 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 欧盟27个成员国的外长12月14日在布鲁塞尔举行会议，欧盟对俄罗斯入侵俄罗斯的第22轮制裁方案达成协议，该方案首次纳入体育比赛。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/74eaaac2-df6a-11f1-8bfd-695cb59fade5/w:1024/p:16x9/PHOTO-KAJA-KALLAS.png?w=800&ssl=1&quality=75" alt="欧盟外交与安全政策高级代表卡娅·卡拉斯为这项措施辩护，称在俄乌战争仍在继续的情况下，欧洲不能让俄罗斯获得这种“荣耀”，"></div><p align="center"><em>欧盟外交与安全政策高级代表卡娅·卡拉斯为这项措施辩护，称在俄乌战争仍在继续的情况下，欧洲不能让俄罗斯获得这种“荣耀”，</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/74eaaac2-df6a-11f1-8bfd-695cb59fade5/w:1024/p:16x9/PHOTO-KAJA-KALLAS.png?w=800&ssl=1&quality=60" alt="欧盟外交与安全政策高级代表卡娅·卡拉斯为这项措施辩护，称在俄乌战争仍在继续的情况下，欧洲不能让俄罗斯获得这种“荣耀”，"></div><p align="center"><em>欧盟外交与安全政策高级代表卡娅·卡拉斯为这项措施辩护，称在俄乌战争仍在继续的情况下，欧洲不能让俄罗斯获得这种“荣耀”，</em></p>
 
 欧盟外交与安全政策高级代表卡娅·卡拉斯为这项措施辩护，称在俄乌战争仍在继续的情况下，欧洲不能让俄罗斯获得这种“荣耀”， © France 24
 
@@ -1130,7 +1130,7 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 *2026-12-14 14:32｜艾米*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=800&ssl=1&quality=75" alt="法国生活"></div><p align="center"><em>法国生活</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=800&ssl=1&quality=70" alt="法国生活"></div><p align="center"><em>法国生活</em></p>
 
 发表时间： 14/12/2026 - 15:32
 
@@ -1344,7 +1344,7 @@ Les États-Unis comptent environ 54 000 militaires stationnés au Japon, princip
 
 发表时间： 15/12/2026 - 11:30
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f057b4d8-d6d9-11f0-b73f-005056bfb2b6/w:1024/p:16x9/Une-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png?w=800&ssl=1&quality=75" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f057b4d8-d6d9-11f0-b73f-005056bfb2b6/w:1024/p:16x9/Une-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png?w=800&ssl=1&quality=70" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
 
 欧洲议会议员支持“欧洲制造”等相关规定 © REUTERS - POOL
 

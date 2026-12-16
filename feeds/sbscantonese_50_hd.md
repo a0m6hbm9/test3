@@ -1,3 +1,11 @@
+### 【儲銀29年首次沽金】多國央行增持黃金 澳洲為何減持近半套現？
+
+*2026-12-16 22:12*
+
+近年不少央行增持黃金，RBA 卻在 29 年來首次沽金，賣出近半持金，套現約 72 億澳元。RBA 為何選擇此時減持？金價近來回落，這筆交易是否沽得其時？沽金所得又如何運用？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS晚間新聞 (2026 年 12 月 16 日)
 
 *2026-12-16 18:30*
@@ -387,11 +395,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-11 12:14*
 
 兩大投資基金 Shield Master Fund 與 First Guardian 先後清盤倒閉，觸發逾千宗索償，餘波持續發酵，導致個人財務資詢業共同承擔逾億賠償，澳洲人日後是否要付天價諮詢費？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞 (2026 年 12 月 11 日)
-
-*2026-12-11 11:07*
-
-2026 年 12 月 11 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

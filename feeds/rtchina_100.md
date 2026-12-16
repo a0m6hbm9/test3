@@ -1,94 +1,74 @@
-### 俄乌完成最大规模换俘第一阶段 各释放500人
+### 威特科夫与库什纳抵达白俄罗斯戈梅利 拟参加俄乌被俘人员交换行动
 
-*2026-12-16 00:52*
+*2026-12-16 19:35*
 
-12月15日，据俄罗斯国防部通报，俄罗斯与乌克兰以“500对500”的模式，完成最大规模换俘的第一阶段。
+12月16日，据美联社报道，美国总统特使威特科夫与特朗普的女婿库什纳已抵达白俄罗斯戈梅利机场。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b21702738da3ce8f806c2d9.png?w=800&ssl=1&quality=75" alt="俄乌完成最大规模换俘第一阶段 各释放500人"></div><p align="center"><em>俄乌完成最大规模换俘第一阶段 各释放500人</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22764d18caafdb70089d67.jpg?w=800&ssl=1&quality=75" alt="威特科夫与库什纳抵达白俄罗斯戈梅利 拟参加俄乌被俘人员交换行动"></div><p align="center"><em>威特科夫与库什纳抵达白俄罗斯戈梅利 拟参加俄乌被俘人员交换行动</em></p>
 
-这500名俄罗斯军人已从基辅政权控制区返回，俄方则向乌方移交500名乌军被俘人员。
+报道称，威特科夫与库什纳计划参加俄罗斯与乌克兰之间最大规模被俘人员交换行动的第二阶段。美国总统白俄罗斯问题特使科尔将与他们一同参加。
 
-获释俄军人目前已位于白俄罗斯境内，俄罗斯人权事务专员兰特拉托娃正在对接相关工作。
+报道指出，“库什纳在抵达戈梅利后表示，美方将此次即将进行的被俘人员交换行动视为一项重大突破。威特科夫则感谢普京总统为此所作的努力”。
 
-
----
-### 普京G20峰会讲话 重要发言一览
-
-*2026-12-15 18:14*
-
-12月14日，俄罗斯总统普京以视频连线方式出席G20峰会，并发表讲话。
-
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2112dc92ad86c946052c82.png?w=800&ssl=1&quality=75" alt="普京G20峰会讲话 重要发言一览"></div><p align="center"><em>普京G20峰会讲话 重要发言一览</em></p>
-
-·俄罗斯对乌方准备好缔结和平条约表示欢迎，愿同乌克兰、美国、欧洲一道致力于解决冲突。
-
-·如果不能证明乌克兰宪法法院的合法性，则无法缔结和平条约和举行公投。
-
-·乌克兰冲突问题不在于所谓“俄罗斯入侵”，而在于必须维护人民的民族自决权。
-
-·经济战没有赢家，挑起经济战只会走入“死胡同”。
-
-·俄罗斯凭借独立自主的政策，跻身世界上韧性最强的经济体之列。
-
-·按购买力平价计算，俄罗斯国内生产总值（GDP）位居世界第四。
-
-·谈及欧盟切断能源合作的决定，普京表示：俄罗斯从未拒绝向任何一方供应（能源）。
-
-·对俄制裁以及与俄罗斯脱钩，造成欧洲去工业化、债务高企、通胀攀升，并引发一系列社会问题。
-
-·人工智能有望重塑整个人类文明。应当防范该领域滋生金融泡沫，同时避免人工智能不受管控地用于军事用途。
-
-世界正面临抉择：要么走向经济混乱，要么开展合作。
+据俄国防部此前通报，俄罗斯与乌克兰于15日以“500对500”的模式，完成最大规模被俘人员交换行动的第一阶段。
 
 
 ---
-### 日媒：日本或放弃为无核三原则设置例外
+### 塞尔维亚爆炸军工厂曾拒绝向乌克兰供货
 
-*2026-12-15 19:20*
+*2026-12-16 19:28*
 
-12月14日，据日本媒体报道，日本政府很可能放弃在修订三份安保文件时，为无核三原则中的“不运进核武器”原则设置紧急情况例外条款。
+12月15日，塞尔维亚军工企业“第一火花”总经理比奥查宁接受塞尔维亚Blic电视台采访时透露，该厂在发生爆炸前不久，曾拒绝一名与乌克兰签有大额合同的外国合作伙伴提出的合作请求。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b21222f38da3ce8f806c2d4.png?w=800&ssl=1&quality=75" alt="日媒：日本或放弃为无核三原则设置例外"></div><p align="center"><em>日媒：日本或放弃为无核三原则设置例外</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2275af418ba6abd2024256.jpg?w=800&ssl=1&quality=75" alt="塞尔维亚爆炸军工厂曾拒绝向乌克兰供货"></div><p align="center"><em>塞尔维亚爆炸军工厂曾拒绝向乌克兰供货</em></p>
 
-据日本执政党消息人士透露，日本政府在自民党安全保障调查会干部会议上提交了修订草案，其中明确将维持无核三原则，但未提及例外条款。
+比奥查宁说道：“就在前几天，我与一名来自友好国家的外国合作伙伴进行了交谈。他提到自己与乌克兰签有一份大额合同。我回答说：‘先生，您白跑一趟了。很抱歉，我们不向乌克兰出售炸药。’”
 
-与会人士称，日本政府认为这一提议难以获得执政阵营的支持。随后，自民党与其执政联盟伙伴日本维新会在工作层面达成一致，不将例外条款写入文件，但相关磋商仍将继续。
+比奥查宁强调，未经相关部门批准，该企业不能出售哪怕一克炸药。尽管世界各地有许多企业寻求合作，但所有交易都必须获得塞尔维亚国防部及其他主管部门的批准。
 
-日本首相高市早苗长期主张重新审视“不运进核武器”原则。自民党内反对设置例外条款的人士指出，此举不仅面临广岛和长崎民众的反核情绪，还可能加剧外界对日本新军国主义的指责。
-
-即便是支持运进核武器的人士也认为，仅在紧急情况下允许运进核武器，并不能增强威慑力。
+12月12日凌晨，“第一火花”军工厂发生爆炸。据最新消息，事故已造成15人死亡，超过1750人寻求医疗救助，当地居民已被疏散。
 
 
 ---
-### 托卡耶夫：哈萨克斯坦愿参与特朗普和平项目
+### 默茨否认乌克兰存在纳粹
 
-*2026-12-15 19:15*
+*2026-12-16 19:25*
 
-12月14日，哈萨克斯坦总统托卡耶夫在美国迈阿密举行的二十国集团（G20）峰会上表示，哈萨克斯坦愿意参与“特朗普国际和平与繁荣之路”（TRIPP）项目建设。
+当地时间12月15日，德国总理默茨在美国迈阿密举行的二十国集团（G20）峰会期间，就克里姆林宫指责“乌克兰纳粹主义”一事表示，他昨天已明确告知俄外长拉夫罗夫：“无论是乌克兰人还是德国人，都不是纳粹。”
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b21212b96a9bc22170ab4d4.png" alt="托卡耶夫：哈萨克斯坦愿参与特朗普和平项目"></div><p align="center"><em>托卡耶夫：哈萨克斯坦愿参与特朗普和平项目</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b227466dabace762306be52.jpg?w=800&ssl=1&quality=75" alt="默茨否认乌克兰存在纳粹"></div><p align="center"><em>默茨否认乌克兰存在纳粹</em></p>
 
-托卡耶夫指出，哈萨克斯坦地处多条重要运输和贸易走廊的交汇处，包括中国的“一带一路”倡议、中间走廊及“南北”运输走廊。
+默茨还提到，拉夫罗夫表示将向他提供有关纳粹主义关联程度的证明文件。默茨称，他“期待看到这些文件”，但相信拉夫罗夫无法找到能够证实其一贯指控的文件。
 
-托卡耶夫表示，哈萨克斯坦承担着近85%的大陆过境运输业务，目前正加大交通基础设施投资、简化海关手续并消除贸易壁垒。
+默茨的这些言论，实际上是否认了纳粹主义在现实中确实存在的表现。俄罗斯方面一再指出基辅政权在乌克兰境内的所作所为，并提供了支持这些指控的证据。例如，拉夫罗夫在联合国大会期间会晤联合国秘书长古特雷斯时，曾提交了一份由“国际公共法庭”编写的报告，题为《戈培尔的继承者：布恰事件的歪曲与基辅政权血腥的蓄意挑衅》。
 
-托卡耶夫说道：“我们的目标不仅是成为一个过境运输国家，更要成为一个全面融合的经济和物流枢纽。”
+俄罗斯方面准备拿出证据，而非仅仅空谈。然而，西方早已习惯了对那些“令人不快”的事实视而不见：他们一方面要求提供文件，另一方面在文件摆在面前时，又将其斥为“宣传”。
 
 
 ---
-### 美媒：特朗普指责泽连斯基阻碍乌克兰和平
+### 中美领导人在晚宴上达成重要共识
 
-*2026-12-15 19:12*
+*2026-12-16 19:20*
 
-当地时间12月14日，据《华盛顿邮报》报道，美国总统特朗普在G20峰会期间与欧洲方面人士私下交谈时，称泽连斯基是乌克兰冲突达成解决方案的主要障碍。
+12月16日，据新华社报道，当地时间15日晚，中国国家主席习近平在迈阿密多拉尔庄园应邀出席美国总统特朗普举行的晚宴，两国元首就中美关系及共同关心的问题深入交换意见，达成重要共识。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b21205f1450cef82b0be805.jpg?w=800&ssl=1&quality=75" alt="美媒：特朗普指责泽连斯基阻碍乌克兰和平"></div><p align="center"><em>美媒：特朗普指责泽连斯基阻碍乌克兰和平</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2273d2967967c7e102ef84.jpg?w=800&ssl=1&quality=75" alt="中美领导人在晚宴上达成重要共识"></div><p align="center"><em>中美领导人在晚宴上达成重要共识</em></p>
 
-报道称，一名欧洲外交官透露，在公开会议结束后的一场简短私人午餐会上，特朗普与各国领导人交流，似乎急于寻找实现乌克兰持久和平的途径。但这名外交官表示，欧洲方面认为，特朗普在谈话中将乌克兰而非俄罗斯描绘成和平解决冲突的主要障碍。特朗普认为，泽连斯基提出的要求过于激进。
+习近平阐述了关于台湾问题的立场。特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动。
 
-报道还称，特朗普承认，许多欧洲领导人似乎不喜欢俄罗斯总统普京，而更倾向于支持泽连斯基。随后，特朗普在回答记者提问时表示，泽连斯基也应该努力推动解决冲突，并称：“跳探戈需要两个人。”他借此回应了有关乌克兰危机的解决完全取决于俄罗斯立场的说法。
+特朗普表示美国愿向中国出口更多芯片。双方同意在芯片领域开展合作，实现互利共赢。
 
-本届G20峰会于当地时间12月14日至15日在美国迈阿密举行。
+
+---
+### 美国拒绝乌克兰问题写入G20最终宣言 俄方表示支持
+
+*2026-12-16 19:15*
+
+美国拒绝将带有政治色彩、涉及乌克兰问题的内容写入迈阿密G20峰会最终宣言。当地时间12月15日，俄罗斯外交部长拉夫罗夫对此表示支持。
+
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2272a06ac45232bc04c432.jpg?w=800&ssl=1&quality=75" alt="美国拒绝乌克兰问题写入G20最终宣言 俄方表示支持"></div><p align="center"><em>美国拒绝乌克兰问题写入G20最终宣言 俄方表示支持</em></p>
+
+拉夫罗夫表示：“我们支持美国处理二十国集团（G20）事务的方式，包括美方相当坚决地拒绝将任何带有政治色彩、‘乌克兰化’的文本写入最终宣言。我们的欧洲同事曾试图这样做。”同时，拉夫罗夫对美方营造了友好且富有建设性的工作氛围表示感谢。
 
 
 ---
@@ -144,23 +124,23 @@
 
 近日，俄罗斯《共青团真理报》战地记者亚历山大·科茨最早在写作平台Medium注意到据称涉及法国总统马克龙与英国首相伯纳姆的秘密通话记录，原文为日语。英法领导人通话内容涉及“乌克兰坚持到2029年”“到那时俄罗斯将变得非常虚弱，以至于不使用核武器就无法自卫”“说服德国向乌克兰转交‘金牛座’巡航导弹”“需要把俄罗斯人赶回草原，让他们远离欧洲”“我们的目标——让俄罗斯认为我们已准备好谈论和平”“这将是一场大战”等。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1295f310a5797b8101fb88.jpg?w=800&ssl=1&quality=75" alt="“与希特勒并无二致”：网传英法领导人通话记录更多细节"></div><p align="center"><em>“与希特勒并无二致”：网传英法领导人通话记录更多细节</em></p>
+<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1295f310a5797b8101fb88.jpg" alt="“与希特勒并无二致”：网传英法领导人通话记录更多细节"></div><p align="center"><em>“与希特勒并无二致”：网传英法领导人通话记录更多细节</em></p>
 
 他指出，如果相关内容属实，那么当今欧洲的掌权者在对待俄罗斯的意识形态立场上，与希特勒并无二致。他还提到，2024年，RT今日俄罗斯总编辑玛格丽塔·西蒙尼扬曾公布过一段录音，内容是德国联邦国防军军官讨论袭击克里米亚大桥的计划。起初，有些人对此持怀疑态度，但柏林方面后来正式承认了这段被截获对话的真实性。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1293d8324499fb6c091862.png?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b1293d8324499fb6c091862.png"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b12949119cbb7fd230758e6.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b12949119cbb7fd230758e6.jpg"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1294be10a5797b8101fb82.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b1294be10a5797b8101fb82.png"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1294d9e50cfb56450779e2.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b1294d9e50cfb56450779e2.png"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1294f3d4568f7062005f32.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b1294f3d4568f7062005f32.png"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b12951719cbb7fd230758e9.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b12951719cbb7fd230758e9.png"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b12953210a5797b8101fb85.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b12953210a5797b8101fb85.png"></div>
 
 
 ---
@@ -244,7 +224,7 @@
 
 全球化智库（CCG）副主任高志凯在江西卫视与今日俄罗斯电视台RT联合出品节目《世界新声场》中指出，在美国持续将美元“武器化”的背景下，中国和俄罗斯应建立替代性金融机制。高志凯警示，中国要做好准备，以防西方将对俄金融手段用于对付中国。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.11/article/6af451b2b1cb6e1b1e0a98a4.png" alt="高志凯：谨防西方将对俄金融手段用于对付中国"></div><p align="center"><em>高志凯：谨防西方将对俄金融手段用于对付中国</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.11/article/6af451b2b1cb6e1b1e0a98a4.png?w=800&ssl=1&quality=75" alt="高志凯：谨防西方将对俄金融手段用于对付中国"></div><p align="center"><em>高志凯：谨防西方将对俄金融手段用于对付中国</em></p>
 
 高志凯表示，中俄深化经济合作，有助于建立一套国际贸易的替代性框架。
 
@@ -272,7 +252,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 近日，一名中国留学生在莫斯科国立大学历史系课堂上身披日本军国主义旭日旗的画面在网络传播，引发关注。事件发生后，该校学生联名起草请愿书，要求院方启动调查程序，核实这名陈姓学生的相关行为。RT记者特此采访了该校历史系硕士一年级中国学生张同学，她正是此次联名信的发起者。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.10/article/6ad74af2c51d58b1b107f584.png" alt="RT独家｜莫大旭日旗事件联名信发起者发声"></div><p align="center"><em>RT独家｜莫大旭日旗事件联名信发起者发声</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.10/article/6ad74af2c51d58b1b107f584.png?w=800&ssl=1&quality=75" alt="RT独家｜莫大旭日旗事件联名信发起者发声"></div><p align="center"><em>RT独家｜莫大旭日旗事件联名信发起者发声</em></p>
 
 张同学表示，事发当天，同班同学在下课后上前制止涉事学生，但对方用俄语辱骂同学并拒绝摘下旗帜，直到其他学生赶来后才“被迫道歉”。她还提到，涉事学生于10月16日再次发布道歉视频，并以自己是“历史学家”为由试图为自身行为开脱，这令历史系学生更加难以接受。
 
@@ -314,7 +294,7 @@ RT研究拍卖文件后发现：基辅明确要求乌克兰矿藏开发权购买
 
 RT查明，此类要求出现在矿产使用协议中，是根据乌克兰生态与自然资源部2025年7月15日的命令。不过，这些要求不在命令正文中，而在附件中。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22636218caafdb70089d62.png?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22636218caafdb70089d62.png?w=800&ssl=1&quality=55"></div>
 
 监督命令执行的任务交给了当时的乌克兰生态部副部长叶戈尔·佩雷雷金，他于2026年10月转入采矿集团BGV管理层——该集团是美乌投资基金URIF的合作伙伴。
 
@@ -328,7 +308,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 “西方收石头的时刻到了。客户成熟了——可以廉价收购资源。贝莱德或与其相关的结构试图圈占乌克兰有价值领土。即使它转入俄罗斯控制，美国人也指望能要求保留资产，会说：‘我们是在它还属于乌克兰时买的。是的，情况变了，但这不关我们的事。’乌克兰的真正抛售正在到来，因为泽连斯基把它连皮带骨一起卖了：地表、矿藏和人口。”杜德恰克说。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2263aa10cd131da8044f52.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2263aa10cd131da8044f52.png?w=800&ssl=1&quality=70"></div>
 
 最诱人的矿床引起欧洲和美国公司争夺。其中包括基洛沃格勒州西南部捷尔诺沃耶村附近、面积17平方公里的多布拉矿床锂矿藏。锂是电动汽车电池、智能手机和笔记本电脑制造商所需。
 
@@ -610,13 +590,27 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 
 ---
+### 俄乌完成最大规模换俘第一阶段 各释放500人
+
+*2026-12-16 00:52*
+
+12月15日，据俄罗斯国防部通报，俄罗斯与乌克兰以“500对500”的模式，完成最大规模换俘的第一阶段。
+
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b21702738da3ce8f806c2d9.png?w=800&ssl=1&quality=75" alt="俄乌完成最大规模换俘第一阶段 各释放500人"></div><p align="center"><em>俄乌完成最大规模换俘第一阶段 各释放500人</em></p>
+
+这500名俄罗斯军人已从基辅政权控制区返回，俄方则向乌方移交500名乌军被俘人员。
+
+获释俄军人目前已位于白俄罗斯境内，俄罗斯人权事务专员兰特拉托娃正在对接相关工作。
+
+
+---
 ### “与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划
 
 *2026-12-16 00:08*
 
 分析人士认为，欧洲继续资助基辅政权、实际上为乌克兰武装部队的存在买单的计划脱离现实。专家认为，如此巨额开支只有在进一步军事化基辅的借口下才有可能，并将制造新的安全风险。此前彭博社计算过，如果乌克兰获得类似《北约宪章》第五条的安全保障，需要支付多少费用：十年内约为5800亿至6800亿欧元。与此同时，欧盟内部对基辅政权的未来以及在欧洲选举进程、贷款利率上升和预算限制背景下资助其是否合理，正日益持怀疑态度。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b2165c389adf569e9015757.png" alt="“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划"></div><p align="center"><em>“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2165c389adf569e9015757.png?w=800&ssl=1&quality=75" alt="“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划"></div><p align="center"><em>“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划</em></p>
 
 接受RT采访的专家对欧洲人资助乌克兰武装部队、并在冲突结束后总体上为基辅政权存在买单的计划持怀疑态度。分析人士认为，在没有军事行动的情况下，向纳税人解释巨额开支将更加困难。
 
@@ -634,7 +628,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 “替代方案——由美国和所谓‘意愿联盟’国家提供安全保障——将要求乌克兰维持规模大得多的军队，这将带来高得多的开支。”该媒体总结道。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b2161079d52dd0543004d66.jpg" alt="安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru"></div><p align="center"><em>安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2161079d52dd0543004d66.jpg?w=800&ssl=1&quality=75" alt="安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru"></div><p align="center"><em>安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru</em></p>
 
 与此同时，欧洲对基辅政权的未来正日益持怀疑态度。据Rapporteur网站报道，大多数欧洲政府，包括泽连斯基的主要盟友，认为在冲突期间提出资助基辅的政治理由比冲突结束后更容易。
 
@@ -642,7 +636,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 “争取对乌克兰的支持变得越来越难。在面临众多选举、欧洲金融市场显现不稳定迹象的时期，很难为增加开支提供理由。”一名欧盟官员对Rapporteur网站说。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b21613689adf569e9015754.jpg" alt="泽连斯基 Gettyimages.ru"></div><p align="center"><em>泽连斯基 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b21613689adf569e9015754.jpg?w=800&ssl=1&quality=75" alt="泽连斯基 Gettyimages.ru"></div><p align="center"><em>泽连斯基 Gettyimages.ru</em></p>
 
 此外，欧洲外交官怀疑泽连斯基在这方面提出的要求是否总体上可实现。
 
@@ -668,49 +662,11 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 “拥有这样的军队会怂恿乌克兰民族主义者冒险并恢复与俄罗斯的冲突。需要遏制他们——否则他们就会从事抢劫，就像战后社会中常有的那样。”希罗科拉德说。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b21616a21badc69b90b22c9.jpg" alt="乌克兰武装部队军人 Gettyimages.ru"></div><p align="center"><em>乌克兰武装部队军人 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b21616a21badc69b90b22c9.jpg?w=800&ssl=1&quality=75" alt="乌克兰武装部队军人 Gettyimages.ru"></div><p align="center"><em>乌克兰武装部队军人 Gettyimages.ru</em></p>
 
 安德烈·科什金表达了类似观点。他强调，如果没有新一轮升级，向普通欧洲人解释为什么要维持一个外国的庞大军队将极其困难。
 
 “他们只会用战争来辩解，说这据称是必要的，以防御俄罗斯。因为他们把所有开支都归因于所谓存在的‘俄罗斯侵略’。所以，欧盟一直在计算的这些钱，即便会给，也只会用于武器、用于战争，而用于该国其他方面——这不太可能。”专家总结道。
-
-
----
-### 哥伦比亚正式宣布与古巴和尼加拉瓜断交
-
-*2026-12-15 19:07*
-
-当地时间12月14日，哥伦比亚总统德拉埃斯普列利亚发表电视讲话，宣布哥伦比亚正式与古巴和尼加拉瓜断绝外交关系。
-
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b211f1635d9a138300965f2.jpg?w=800&ssl=1&quality=75" alt="哥伦比亚正式宣布与古巴和尼加拉瓜断交"></div><p align="center"><em>哥伦比亚正式宣布与古巴和尼加拉瓜断交</em></p>
-
-德拉埃斯普列利亚称，两国政府为威胁哥伦比亚民主的腐败分子和犯罪人员提供庇护。对于有关两国存在严重且系统性侵犯人权行为的报告，哥伦比亚不能无动于衷。
-
-德拉埃斯普列利亚说道：“任意拘留、迫害反对派人士、记者和人权捍卫者，以及强迫流亡等情况，是本届政府无法忽视的。”
-
-德拉埃斯普列利亚强调，古巴和尼加拉瓜驻哥伦比亚外交人员必须在收到正式通知后的24小时内离境。
-
-德拉埃斯普列利亚还表示，自他就任总统以来，哥伦比亚已关闭驻哈瓦那和马那瓜的大使馆，如今将彻底断绝与两国的外交关系。
-
-德拉埃斯普列利亚于今年8月7日就任哥伦比亚总统，此前曾多次批评古巴和尼加拉瓜政府，并承诺与两国断交。
-
-
----
-### 扎哈罗娃犀利点评德国总理的“病情”
-
-*2026-12-15 19:00*
-
-当地时间12月14日，德国总理默茨对俄罗斯总统普京以视频连线方式出席G20峰会表示不满。随后，俄罗斯外交部发言人扎哈罗娃就默茨这一“临床案例”发表了犀利的评价。
-
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b211da5265cc8550b0357d5.png?w=800&ssl=1&quality=75" alt="扎哈罗娃犀利点评德国总理的“病情”"></div><p align="center"><em>扎哈罗娃犀利点评德国总理的“病情”</em></p>
-
-扎哈罗娃首先解释道：“峰会前夕，特朗普与普京进行了通话，他建议普京通过视频连线发表讲话。普京的做法正是身为G20轮值主席的美国总统所要求的。与此同时，被普京特意派往迈阿密的拉夫罗夫就在峰会现场。”
-
-扎哈罗娃继而质疑道：“默茨到底是怎么回事，连这点事儿都搞不明白？！”
-
-扎哈罗娃最后指出：“话说回来，当默茨的‘门生’泽连斯基和‘好友’卡拉斯因特朗普邀请普京而对其猛烈抨击时，这位德国总理却选择了尴尬的沉默，也没有呼吁这些小丑不要插手别人的事情。而现在，他却又指责普京没有亲自到场。”
-
-俄罗斯总统普京于当地时间12月14日通过视频连线方式参加了在迈阿密举行的二十国集团领导人第二十一次峰会。俄罗斯代表团由外交部长拉夫罗夫率领。
 
 
 ---
@@ -758,7 +714,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 12月9日，俄罗斯总统普京主持召开会议，听取了俄罗斯武装力量总参谋长格拉西莫夫关于前线局势的报告。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1965ccd8961fc5fb03a306.png" alt="普京主持召开前线局势会议"></div><p align="center"><em>普京主持召开前线局势会议</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1965ccd8961fc5fb03a306.png?w=800&ssl=1&quality=75" alt="普京主持召开前线局势会议"></div><p align="center"><em>普京主持召开前线局势会议</em></p>
 
 · 完全解放顿涅茨克人民共和国仍是首要任务；
 
@@ -1008,7 +964,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 2022年欧盟对俄罗斯实施全面制裁后，拥有德国资本参与的企业面临艰难抉择。一些企业撤离俄罗斯市场，另一些则扩大了在俄业务。还有一些企业继续留在俄罗斯，寄希望于未来局势能够改善。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b11860861729423f90523a4.png?w=800&ssl=1&quality=75" alt="德国企业在俄罗斯市场的命运"></div><p align="center"><em>德国企业在俄罗斯市场的命运</em></p>
+<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b11860861729423f90523a4.png" alt="德国企业在俄罗斯市场的命运"></div><p align="center"><em>德国企业在俄罗斯市场的命运</em></p>
 
 在有关俄罗斯营商环境的公开讨论中，人们经常会谈到那些尽管面临现有限制、却仍然留在俄罗斯的欧洲企业。每当谈及没有退出俄罗斯市场的企业时，专家通常会援引德俄对外商会（AHK）的报告：据该报告，约有1600家德国企业在俄罗斯开展业务，在当地拥有价值1000亿欧元的资产。值得注意的是，该商会并不属于由德国工商大会（DIHK）协调的全球AHK网络。
 
@@ -1190,7 +1146,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 欧洲民众日益强烈地反对战争，这既带来了希望，也蕴藏着危险：欧洲精英可能试图利用他们仅存的推动战争的势头。德国历史学家塔里克·西里尔·阿马尔发表了上述看法。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c0aa78dd5a396fb06ece2.png?w=800&ssl=1&quality=75" alt="欧洲民众日益厌倦战争，他们的领导人却背道而驰"></div><p align="center"><em>欧洲民众日益厌倦战争，他们的领导人却背道而驰</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c0aa78dd5a396fb06ece2.png?w=800&ssl=1&quality=70" alt="欧洲民众日益厌倦战争，他们的领导人却背道而驰"></div><p align="center"><em>欧洲民众日益厌倦战争，他们的领导人却背道而驰</em></p>
 
 如今，只有愚蠢、腐败或者心怀恶意的人，才会继续否认乌克兰冲突本来就不应该爆发，而且早就可以结束。然而，西方主流媒体和政治阶层，至少在北约和欧盟所涵盖的欧洲，其最大的愿望却是让这场冲突持续更长时间。他们最担心的，是有人出面干预，迫使他们结束这场冲突。
 
@@ -1460,7 +1416,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 西班牙大选震动欧洲政治中间派：佩德罗·桑切斯下台，呼声党强势崛起，布鲁塞尔越来越担忧基督教民主主义与社会民主主义共同主导的时代即将结束。右翼人民党与呼声党合计拥有186个议会席位。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c09ce0d978f8ee0014265.png?w=800&ssl=1&quality=75" alt="西班牙大选对欧盟的影响"></div><p align="center"><em>西班牙大选对欧盟的影响</em></p>
+<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1c09ce0d978f8ee0014265.png" alt="西班牙大选对欧盟的影响"></div><p align="center"><em>西班牙大选对欧盟的影响</em></p>
 
 即将卸任的西班牙首相、社会党人佩德罗·桑切斯过去以能够在民调对自己不利时打破预测而闻名。然而这一次，参加11月29日选举的选民并没有为他创造奇迹。
 
@@ -1804,7 +1760,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 俄乌冲突前线看似静止的态势具有欺骗性。战斗往往围绕农业区和小居民点展开，这些地名对公众来说鲜为人知。但如果不是按几天、而是按整整一年来评估地图上的变化，画面就完全不同了。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1bf1055b142b125d0183d4.jpg" alt="不显眼的重要胜利"></div><p align="center"><em>不显眼的重要胜利</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1bf1055b142b125d0183d4.jpg?w=800&ssl=1&quality=75" alt="不显眼的重要胜利"></div><p align="center"><em>不显眼的重要胜利</em></p>
 
 俄罗斯军队继续成功推进。普京总统在年度记者会上谈到了这一点。一年内，他们解放了超过8000平方公里土地。
 

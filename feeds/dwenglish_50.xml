@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-16T09:54:00+00:00</updated>
+  <updated>2026-12-16T11:26:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-amid-deadly-strikes/live-80238867?maca=en-rss-en-all-1573-rdf</id>
+    <title>Ukraine: US hails record prisoner swap amid deadly strikes</title>
+    <updated>2026-12-16T11:26:00+00:00</updated>
+    <content type="html"><![CDATA[<p>US envoys visiting Belarus hailed a record Russia-Ukraine prisoner swap as a breakthrough. Meanwhile, deadly missile strikes underscored how far the two sides remain from peace. Follow DW for the latest.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-amid-deadly-strikes/live-80238867?maca=en-rss-en-all-1573-rdf"/>
+    <summary>US envoys visiting Belarus hailed a record Russia-Ukraine prisoner swap as a breakthrough. Meanwhile, deadly missile strikes underscored how far the two sides remain from peace. Follow DW for the latest.</summary>
+    <category term="News"/>
+    <published>2026-12-16T11:26:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf</id>
+    <title>Kenya: Anthrax-infected hippo meat kills 5, infects dozens</title>
+    <updated>2026-12-16T11:11:00+00:00</updated>
+    <content type="html"><![CDATA[<p>At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal was infected with anthrax bacteria.
+</p>]]></content>
+    <link href="https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf"/>
+    <summary>At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal was infected with anthrax bacteria.</summary>
+    <category term="News"/>
+    <published>2026-12-16T11:11:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/pakistan-10-dead-in-balochistan-militant-attack-army-says/a-80237540?maca=en-rss-en-all-1573-rdf</id>
     <title>Pakistan: 10 dead in Balochistan militant attack, army says</title>
@@ -537,27 +559,5 @@
     <summary>Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally opens. It is part of the Emirates' push to change its conservative image.</summary>
     <category term="Culture"/>
     <published>2026-12-10T13:41:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf</id>
-    <title>Women's football: Study finds 1 in 5 players unpaid for country</title>
-    <updated>2026-12-10T12:23:00+00:00</updated>
-    <content type="html"><![CDATA[<p>As FIFA gears up for the draw for next year's Women's World Cup, a survey shows that the vast majority of players remain unhappy about their pay and conditions, particularly at international tournaments.
-</p>]]></content>
-    <link href="https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf"/>
-    <summary>As FIFA gears up for the draw for next year's Women's World Cup, a survey shows that the vast majority of players remain unhappy about their pay and conditions, particularly at international tournaments.</summary>
-    <category term="Sports"/>
-    <published>2026-12-10T12:23:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf</id>
-    <title>How China's WTO membership changed global trade forever</title>
-    <updated>2026-12-10T10:25:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits outweighed the costs?
-</p>]]></content>
-    <link href="https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits outweighed the costs?</summary>
-    <category term="Business"/>
-    <published>2026-12-10T10:25:00+00:00</published>
   </entry>
 </feed>
