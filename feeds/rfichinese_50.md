@@ -1020,7 +1020,7 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 欧盟27个成员国的外长12月14日在布鲁塞尔举行会议，欧盟对俄罗斯入侵俄罗斯的第22轮制裁方案达成协议，该方案首次纳入体育比赛。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/74eaaac2-df6a-11f1-8bfd-695cb59fade5/w:1024/p:16x9/PHOTO-KAJA-KALLAS.png?w=800&ssl=1&quality=75" alt="欧盟外交与安全政策高级代表卡娅·卡拉斯为这项措施辩护，称在俄乌战争仍在继续的情况下，欧洲不能让俄罗斯获得这种“荣耀”，"></div><p align="center"><em>欧盟外交与安全政策高级代表卡娅·卡拉斯为这项措施辩护，称在俄乌战争仍在继续的情况下，欧洲不能让俄罗斯获得这种“荣耀”，</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/74eaaac2-df6a-11f1-8bfd-695cb59fade5/w:1024/p:16x9/PHOTO-KAJA-KALLAS.png?w=800&ssl=1&quality=60" alt="欧盟外交与安全政策高级代表卡娅·卡拉斯为这项措施辩护，称在俄乌战争仍在继续的情况下，欧洲不能让俄罗斯获得这种“荣耀”，"></div><p align="center"><em>欧盟外交与安全政策高级代表卡娅·卡拉斯为这项措施辩护，称在俄乌战争仍在继续的情况下，欧洲不能让俄罗斯获得这种“荣耀”，</em></p>
 
 欧盟外交与安全政策高级代表卡娅·卡拉斯为这项措施辩护，称在俄乌战争仍在继续的情况下，欧洲不能让俄罗斯获得这种“荣耀”， © France 24
 
@@ -1170,7 +1170,7 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 *2026-12-14 14:32｜艾米*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=800&ssl=1&quality=75" alt="法国生活"></div><p align="center"><em>法国生活</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=800&ssl=1&quality=70" alt="法国生活"></div><p align="center"><em>法国生活</em></p>
 
 发表时间： 14/12/2026 - 15:32
 
@@ -1370,7 +1370,7 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 发表时间： 15/12/2026 - 11:30
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f057b4d8-d6d9-11f0-b73f-005056bfb2b6/w:1024/p:16x9/Une-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png?w=800&ssl=1&quality=75" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f057b4d8-d6d9-11f0-b73f-005056bfb2b6/w:1024/p:16x9/Une-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png?w=800&ssl=1&quality=70" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
 
 欧洲议会议员支持“欧洲制造”等相关规定 © REUTERS - POOL
 

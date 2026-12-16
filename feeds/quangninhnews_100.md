@@ -1222,7 +1222,7 @@ Tết Đoan Ngọ ngày nay của Việt Nam đã được truyền lại qua m�
 
 广宁地处国际贸易通道，拥有250多公里海岸线、约6100平方公里海域和数千座岛屿，具有得天独厚的地缘经济优势。这片海域不仅将广宁与越南北部重点经济区紧密相连，也为广宁加强与区域及世界各地的联系创造了有利条件。海港、公路、内河航道、国际机场和口岸等基础设施，为构建大规模供应链、服务网络和贸易网络奠定了坚实基础。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o/boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif?w=800&ssl=1&quality=75" alt="boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg"></div><p align="center"><em>boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o/boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif?w=800&ssl=1&quality=70" alt="boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg"></div><p align="center"><em>boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg</em></p>
 
 钙麟国际集装箱码头一角。
 
@@ -2406,7 +2406,7 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 上午10时，游客仍排着长队等候乘坐索道。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8UTO8y6JqxHMbwkDXnkG7X/yt3.jpg.avif?w=800&ssl=1&quality=75" alt="yt3.jpg"></div><p align="center"><em>yt3.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8UTO8y6JqxHMbwkDXnkG7X/yt3.jpg.avif?w=800&ssl=1&quality=65" alt="yt3.jpg"></div><p align="center"><em>yt3.jpg</em></p>
 
 游客在安子山花安寺礼佛。
 

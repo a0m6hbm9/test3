@@ -126,7 +126,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 台灣官方表示，台灣與日本簽署多項「重要經濟協定」，以加強半導體、人工智慧等多個領域的合作，進一步深化經濟聯繫，並強調台北和東京作為「理念相近的友盟夥伴」互相珍重。目前正值中日關係因日本首相高市早苗「台灣有事」言論跌入谷底之際。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/74828863_605.jpg?w=800&ssl=1&quality=75" alt="圖為台灣總統賴清德2025年11月展示他的日料午餐"></div><p align="center"><em>圖為台灣總統賴清德2025年11月展示他的日料午餐</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74828863_605.jpg&q=75" alt="圖為台灣總統賴清德2025年11月展示他的日料午餐"></div><p align="center"><em>圖為台灣總統賴清德2025年11月展示他的日料午餐</em></p>
 
 日本在外交上承認中國而非台灣，但與台灣保持著非官方關係。2025年台日雙邊貿易總額為849億美元。圖為台灣總統賴清德2025年11月展示他的日料午餐 圖片來源： Taiwan Presidential Office/REUTERS
 
@@ -168,7 +168,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 極右翼政客、德國薩克森-安哈爾特州長西格蒙德表示，該州將很快設立一個「再移民」辦公室，加速驅逐無權留在德國的移民。「再移民」這一被極右翼勢力廣泛使用的概念引發爭議。在西格蒙德發表施政演說時，一名綠黨議員高喊「1933」。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80229440_605.jpg?w=800&ssl=1&quality=75" alt="「德國選擇黨」（AfD）政客西格蒙德（Ulrich Siegmund）在薩安州議會講話"></div><p align="center"><em>「德國選擇黨」（AfD）政客西格蒙德（Ulrich Siegmund）在薩安州議會講話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80229440_605.jpg&q=75" alt="「德國選擇黨」（AfD）政客西格蒙德（Ulrich Siegmund）在薩安州議會講話"></div><p align="center"><em>「德國選擇黨」（AfD）政客西格蒙德（Ulrich Siegmund）在薩安州議會講話</em></p>
 
 西格蒙德在12月8日當選薩安州州長。這是二戰結束以來，德國首次由極右翼政黨人士出任州長 圖片來源： Ronny Hartmann/AFP
 
@@ -216,7 +216,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 G20峰會第二天，日本首相高市早苗主動走向中國國家主席習近平，並與他進行了約90秒的面對面交談。這是高市早苗發表「台灣有事」言論一年多來，兩國領導人罕見的一次交流。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80229722_605.jpg?w=800&ssl=1&quality=75" alt="高市早苗與習近平握手"></div><p align="center"><em>高市早苗與習近平握手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80229722_605.jpg&q=75" alt="高市早苗與習近平握手"></div><p align="center"><em>高市早苗與習近平握手</em></p>
 
 12月14日的G20峰會首次全體會議開始前，高市早苗與習近平握手 圖片來源： Kaname Yoneyama/AP Photo/picture alliance
 
@@ -256,7 +256,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 韓國軍方表示，北韓周三發射了包括近距離彈道導彈在內的多枚飛行物。這是一周多來的第三次。就在前一天，平壤剛剛宣佈進一步加強核力量的計畫，並警告將日本的遠程武器部署點列為重點軍事目標。接連試射導彈，究竟在釋放什麼訊號？
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80188340_605.jpg?w=800&ssl=1&quality=75" alt="圖為韓國電視台針對北韓12月9日發射彈道導彈的報導"></div><p align="center"><em>圖為韓國電視台針對北韓12月9日發射彈道導彈的報導</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80188340_605.jpg&q=75" alt="圖為韓國電視台針對北韓12月9日發射彈道導彈的報導"></div><p align="center"><em>圖為韓國電視台針對北韓12月9日發射彈道導彈的報導</em></p>
 
 這是北韓短短一周多時間內，第三次進行彈道導彈發射活動。圖為韓國電視台針對北韓12月9日發射彈道導彈的報導 圖片來源： Ahn Young-joon/AP Photo/picture alliance
 
@@ -308,7 +308,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 知情人士稱，英偉達已通知中國客戶，暫停交付四款符合美國出口管制的人工智慧晶片，並取消原定12月小批量出貨的新款RTX Pro 5500。這標誌著英偉達對華戰略大逆轉。英偉達及黃仁勳正面臨美國兩黨的嚴格審查。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/73594974_605.jpg?w=800&ssl=1&quality=75" alt="圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。"></div><p align="center"><em>圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73594974_605.jpg&q=75" alt="圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。"></div><p align="center"><em>圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
 
 騰訊總裁劉熾平說，美國限制中國企業使用海外先進算力的新規「讓中國所有人都倒退了」。圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。 圖片來源： Imaginechina/Sipa USA/picture alliance
 
@@ -322,7 +322,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 知情人士還說，英偉達也已告知客戶，取消原定12月對新開發的RTX Pro 5500進行的小批量出貨。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/79933740_605.jpg?w=800&ssl=1&quality=75" alt="有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。"></div><p align="center"><em>有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79933740_605.jpg&q=75" alt="有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。"></div><p align="center"><em>有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。</em></p>
 
 有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。美國當局已就Megaspeed可能違反出口管制展開調查。 資料圖片 圖片來源： TVBS/dpa/picture alliance
 
@@ -362,7 +362,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 國際特赦組織周二發布報告，指控中國在新疆繼續犯下反人類罪：大規模拘禁雖已結束，維吾爾族、哈薩克族等以穆斯林為主的少數民族仍遭系統性迫害、任意拘押和酷刑，語言和宗教受到壓制。該組織呼籲開展獨立國際調查。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/52009808_605.jpg?w=800&ssl=1&quality=75" alt='2018年9月4日，新疆維吾爾自治區達阪城一處官方稱為"職業技能教育培訓中心"的設施，圍牆邊矗立著一座警衛瞭望塔。'></div><p align="center"><em>2018年9月4日，新疆維吾爾自治區達阪城一處官方稱為"職業技能教育培訓中心"的設施，圍牆邊矗立著一座警衛瞭望塔。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F52009808_605.jpg&q=75" alt='2018年9月4日，新疆維吾爾自治區達阪城一處官方稱為"職業技能教育培訓中心"的設施，圍牆邊矗立著一座警衛瞭望塔。'></div><p align="center"><em>2018年9月4日，新疆維吾爾自治區達阪城一處官方稱為"職業技能教育培訓中心"的設施，圍牆邊矗立著一座警衛瞭望塔。</em></p>
 
 國際特赦組織呼籲北京立即釋放所有被任意拘押者，停止壓制少數民族，落實聯合國人權機構的建議，並允許獨立國際觀察員不受限制地進入新疆。 資料圖片 圖片來源： Reuters/T. Peter
 
@@ -404,7 +404,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 上海市委書記陳吉寧落馬，官方未說明具體原因。《華爾街日報》援引知情人士稱，此案與上海人工智慧政策有關，調查人員已約談AI企業高管；也有分析人士認為這一說法牽強，外界難以確定真正原因。此案也凸顯習近平的用人難題。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80034136_605.jpg?w=800&ssl=1&quality=75" alt="陳吉寧"></div><p align="center"><em>陳吉寧</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80034136_605.jpg&q=75" alt="陳吉寧"></div><p align="center"><em>陳吉寧</em></p>
 
 陳吉寧為何落馬？《華爾街日報》指與上海AI路線有關，學者稱原因難以確定 圖片來源： Ng Han Guan/AP Photo/picture alliance
 
@@ -1252,7 +1252,7 @@ Kurt-Schumacher-Str. 3 53113 Bonn Germany T +49.228.429 - 0
 
 時隔17年，G20領袖峰會再度回到美國本土，這次是在川普的兩處私人地產舉行。峰會首日聚焦於俄烏戰爭，梅爾茨等人嚴詞批評普丁。習近平和川普的互動也受到關注；兩人第二天還將另行會談。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80225582_605.jpg?w=800&ssl=1&quality=75" alt="圖為12月14日，川普和夫人梅蘭妮亞在佛州海湖莊園迎接習近平。"></div><p align="center"><em>圖為12月14日，川普和夫人梅蘭妮亞在佛州海湖莊園迎接習近平。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80225582_605.jpg&q=75" alt="圖為12月14日，川普和夫人梅蘭妮亞在佛州海湖莊園迎接習近平。"></div><p align="center"><em>圖為12月14日，川普和夫人梅蘭妮亞在佛州海湖莊園迎接習近平。</em></p>
 
 12月14日的G20晚宴上，只有極少數的賓客獲川普親迎，其中包含習近平。 圖片來源： Julia Demaree Nikhinson/AP Photo/picture alliance
 
@@ -1280,7 +1280,7 @@ Kurt-Schumacher-Str. 3 53113 Bonn Germany T +49.228.429 - 0
 
 演說中，普丁引用《聯合國憲章》，聲稱俄羅斯並沒有「非法入侵」烏克蘭，而是在捍衛俄羅斯的「民族自決」權。這是俄國政府一貫的主張，但此論調存在巨大爭議，而且在演說剛結束，他就切斷了視訊，讓各國領袖更為不滿，輪番砲轟俄國。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80225457_605.jpg?w=800&ssl=1&quality=75" alt="圖為12月14日，普丁透過視訊在G20領袖峰會發表演說。"></div><p align="center"><em>圖為12月14日，普丁透過視訊在G20領袖峰會發表演說。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80225457_605.jpg&q=75" alt="圖為12月14日，普丁透過視訊在G20領袖峰會發表演說。"></div><p align="center"><em>圖為12月14日，普丁透過視訊在G20領袖峰會發表演說。</em></p>
 
 俄羅斯總統普丁聲稱並未「非法入侵」烏克蘭，並表示對俄烏和平協議持開放態度。這番言論引發西方各國質疑。 圖片來源： The Yomiuri Shimbun/AP Photo/picture alliance
 
@@ -1292,7 +1292,7 @@ Kurt-Schumacher-Str. 3 53113 Bonn Germany T +49.228.429 - 0
 
 「我們已經準備好跟你們溝通，但你們必須停手。」
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/80225895_605.jpg?w=800&ssl=1&quality=75" alt="圖為12月14日在G20峰會的梅爾茨和拉夫羅夫。"></div><p align="center"><em>圖為12月14日在G20峰會的梅爾茨和拉夫羅夫。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80225895_605.jpg&q=75" alt="圖為12月14日在G20峰會的梅爾茨和拉夫羅夫。"></div><p align="center"><em>圖為12月14日在G20峰會的梅爾茨和拉夫羅夫。</em></p>
 
 梅爾茨在G20重話批評俄國。晚宴上，川普對梅爾茨說：「德國的發言比其他國都強硬⋯⋯你今天真的狠狠罵了一些人，對不對？」 圖片來源： Kay Nietfeld/dpa/picture alliance
 
@@ -2174,7 +2174,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 騰訊總裁劉熾平說，美國限制中國企業使用海外先進算力的新規「讓中國所有人都倒退了」。知情人士透露，騰訊、阿里巴巴和字節跳動正把2027年部分英偉達預算轉向國產晶片，但國內產能跟不上需求，中國雲服務商的人工智慧投資預計將放緩。
 
-<div align="center"><img src="https://i3.wp.com/static.dw.com/image/73594974_605.jpg?w=800&ssl=1&quality=75" alt="2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。"></div><p align="center"><em>2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73594974_605.jpg&q=75" alt="2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。"></div><p align="center"><em>2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
 
 騰訊總裁劉熾平在談到美國新規時說：「這讓中國所有人都倒退了。」圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。 圖片來源： Imaginechina/Sipa USA/picture alliance
 

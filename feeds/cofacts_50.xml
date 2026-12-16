@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-16T14:15:22.045000+00:00</updated>
+  <updated>2026-12-16T14:37:25.834000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,70 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/sns72bv9gwhp</id>
+    <title>您好，我們偵測到您的 Apple ID 有一筆未成功的購買嘗試，看起來像是未經授權的行為。</title>
+    <updated>2026-12-16T14:37:25.834000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>您好，我們偵測到您的 Apple ID 有一筆未成功的購買嘗試，看起來像是未經授權的行為。
+</p>
+<p>具體訂單資訊是：
+</p>
+<p>2026/12/16 嘗試購買 30 張 Nintendo eShop 禮物卡 3000 元，總金額 NT$ 90,000。目前狀態為等待付款，交易已被系統攔截。
+</p>
+<p>因為這次交易跟您的消費習慣不符且登入裝置異常，為了帳號ID的安全並避免被鎖定，請在 2026/12/16 23:59 前聯絡 Apple 支援中心處理。
+</p>
+<p>⚠️ 如果這筆購買確實是您操作的，請不要再手動嘗試付款，系統會自動從綁定的信用卡／簽帳金融卡扣款並寄出禮物卡。
+</p>
+<p>⚠️ 如果並非您本人授權，您的 Apple ID 帳密可能已經外洩，請立即聯絡 Apple 支援中心Line。
+</p>
+<p>支援中心Line ID：@640kifeb
+</p>]]></content>
+    <link href="https://cofacts.tw/article/sns72bv9gwhp"/>
+    <summary>您好，我們偵測到您的 Apple ID 有一筆未成功的購買嘗試，看起來像是未經授權的行為。</summary>
+    <published>2026-12-16T14:37:25.834000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/1qdoruuxsp2wj</id>
+    <title>https://www.facebook.com/share/v/1FuyLutbns/?mibextid=wwXIfr</title>
+    <updated>2026-12-16T14:34:51.292000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1FuyLutbns/?mibextid=wwXIfr
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1qdoruuxsp2wj"/>
+    <summary>https://www.facebook.com/share/v/1FuyLutbns/?mibextid=wwXIfr</summary>
+    <published>2026-12-16T14:34:51.292000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/3sahgnnqfk840</id>
+    <title>https://www.youtube.com/shorts/Wx-5EfNWML4</title>
+    <updated>2026-12-16T14:29:38.473000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.youtube.com/shorts/Wx-5EfNWML4
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3sahgnnqfk840"/>
+    <summary>https://www.youtube.com/shorts/Wx-5EfNWML4</summary>
+    <published>2026-12-16T14:29:38.473000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/242h8ncs5aubu</id>
+    <title>https://youtu.be/MpIfBZPbNbg?si=16wL6Vb87HgrEMZy</title>
+    <updated>2026-12-16T14:24:46.292000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://youtu.be/MpIfBZPbNbg?si=16wL6Vb87HgrEMZy
+</p>]]></content>
+    <link href="https://cofacts.tw/article/242h8ncs5aubu"/>
+    <summary>https://youtu.be/MpIfBZPbNbg?si=16wL6Vb87HgrEMZy</summary>
+    <published>2026-12-16T14:24:46.292000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/aTk1f6IBEY7yIwhpML3f</id>
     <title>10:14 1</title>
@@ -1032,69 +1096,5 @@
     <link href="https://cofacts.tw/article/250trqattvqd7"/>
     <summary>https://line.me/ti/p/~tw32373</summary>
     <published>2026-12-15T15:43:29.510000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3l22390lssn99</id>
-    <title>您好，由於此筆交易涉及金流作業，為避免係統從綁定的「信用卡／簽帳金融卡」自動嘗試扣款，進而造成您不必要的財務損失，若非您本人操作，請問是否立即為您申請取消此筆扣…</title>
-    <updated>2026-12-15T15:43:29.508000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>您好，由於此筆交易涉及金流作業，為避免係統從綁定的「信用卡／簽帳金融卡」自動嘗試扣款，進而造成您不必要的財務損失，若非您本人操作，請問是否立即為您申請取消此筆扣款訂單？
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3l22390lssn99"/>
-    <summary>您好，由於此筆交易涉及金流作業，為避免係統從綁定的「信用卡／簽帳金融卡」自動嘗試扣款，進而造成您不必要的財務損失，若非您本人操作，請問是否立即為您申請取消此筆扣款訂單？</summary>
-    <published>2026-12-15T15:43:29.508000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3jb3h5kehsjyh</id>
-    <title>您好，這邊為您查詢到一筆繳款訂單，詳細資訊如下</title>
-    <updated>2026-12-15T15:43:29.507000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>您好，這邊為您查詢到一筆繳款訂單，詳細資訊如下：
-</p>
-<p>• 交易項目：Apple Gift Card NT$ 3,000（30 張）
-</p>
-<p>• 總計金額：NT$ 90,000
-</p>
-<p>• 訂單狀態：等待付款確認
-</p>
-<p>系統顯示這筆訂單有異常，懷疑是您的個資外洩、被別人在我們平台盜刷了。目前資料已經轉給金流處理，之後會由藍新金流直接從您的帳戶自動扣款。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3jb3h5kehsjyh"/>
-    <summary>您好，這邊為您查詢到一筆繳款訂單，詳細資訊如下：</summary>
-    <published>2026-12-15T15:43:29.507000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3kmdsw6i2o7q3</id>
-    <title>您好,請提供您的姓名/聯絡電話,以便我們為您快捷查詢</title>
-    <updated>2026-12-15T15:43:29.505000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>您好,請提供您的姓名/聯絡電話,以便我們為您快捷查詢
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3kmdsw6i2o7q3"/>
-    <summary>您好,請提供您的姓名/聯絡電話,以便我們為您快捷查詢</summary>
-    <published>2026-12-15T15:43:29.505000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/r4qk8kkur9h4</id>
-    <title>您好！</title>
-    <updated>2026-12-15T15:43:29.503000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>您好！
-</p>
-<p>歡迎加入Apple 支援客服有什麼可以幫到您
-</p>
-<p>我們會盡快回復您❤️
-</p>]]></content>
-    <link href="https://cofacts.tw/article/r4qk8kkur9h4"/>
-    <summary>您好！</summary>
-    <published>2026-12-15T15:43:29.503000+00:00</published>
   </entry>
 </feed>

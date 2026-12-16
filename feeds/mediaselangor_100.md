@@ -564,7 +564,7 @@ RON97及无补贴RON95降5仙 柴油降10仙
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/06ade99c3b285017667233a69d23f28f.jpg?w=800&ssl=1&quality=30" alt="即日起开放申请佳节购物券 助金銮区选民“过好年”"></div><p align="center"><em>即日起开放申请佳节购物券 助金銮区选民“过好年”</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/905c4b28f460e74c7b17c1d205fe5506.jpg?w=800&ssl=1&quality=70" alt="农历新年购物券即日起开放申请 巴也加拉斯选民别错过！"></div><p align="center"><em>农历新年购物券即日起开放申请 巴也加拉斯选民别错过！</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/905c4b28f460e74c7b17c1d205fe5506.jpg?w=800&ssl=1&quality=65" alt="农历新年购物券即日起开放申请 巴也加拉斯选民别错过！"></div><p align="center"><em>农历新年购物券即日起开放申请 巴也加拉斯选民别错过！</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0bb7ca327893e959ec2246b2bc55f5df.jpg?w=800&ssl=1&quality=75" alt="今起开放农历新年购物券申请 王诗棋：直至额满为止"></div><p align="center"><em>今起开放农历新年购物券申请 王诗棋：直至额满为止</em></p>
 
@@ -650,7 +650,7 @@ RON97及无补贴RON95降5仙 柴油降10仙
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/94b0594b135c73a7d020b162576b3b84.jpg?w=800&ssl=1&quality=75" alt="PHB亏损逐年收窄至910万 安华：预计明年恢复盈利"></div><p align="center"><em>PHB亏损逐年收窄至910万 安华：预计明年恢复盈利</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/6c2794733bedbea61d0728042276e693.jpg?w=800&ssl=1&quality=65" alt="F1阔别近10年重返雪邦 安华：成2026年大马光荣时刻"></div><p align="center"><em>F1阔别近10年重返雪邦 安华：成2026年大马光荣时刻</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/6c2794733bedbea61d0728042276e693.jpg?w=800&ssl=1&quality=60" alt="F1阔别近10年重返雪邦 安华：成2026年大马光荣时刻"></div><p align="center"><em>F1阔别近10年重返雪邦 安华：成2026年大马光荣时刻</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/55136b977317ccda59e549e03b5aeaa3.png?w=800&ssl=1&quality=75" alt="安华：多元团结是国家优势 促新生代摒弃狭隘种族主义"></div><p align="center"><em>安华：多元团结是国家优势 促新生代摒弃狭隘种族主义</em></p>
 
@@ -1550,7 +1550,7 @@ Threads用户muf_qa更公开呼吁恢复地方政府选举，以推动市议会�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7e55523a424761b372173a9f730ddd99.jpg?w=800&ssl=1&quality=75" alt="甲洞帝沙组屋斜坡侵蚀 MPS联手多机构商对策"></div><p align="center"><em>甲洞帝沙组屋斜坡侵蚀 MPS联手多机构商对策</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/661683bb6bb839aab56ea4ec00974560.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/661683bb6bb839aab56ea4ec00974560.jpg?w=800&ssl=1&quality=65"></div>
 
 （莎阿南16日讯）士拉央市议会（MPS）联合相关政府机构，实地评估甲洞帝沙第一期组屋（Pangsapuri Kos Rendah Desa Satu）的斜坡侵蚀情况，并商讨应对措施，以保障居民安全。
 
@@ -1762,7 +1762,7 @@ Threads用户muf_qa更公开呼吁恢复地方政府选举，以推动市议会�
 
 提交支持文件给服务中心，包括申请者身份证副本、医院预约信/出院信、收入表/收入证明信
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/f80003dd9b42907d060d469cba4a8953.png?w=800&ssl=1&quality=70" alt="雪州免费救护车服务扩至全州"></div><p align="center"><em>雪州免费救护车服务扩至全州</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/f80003dd9b42907d060d469cba4a8953.png?w=800&ssl=1&quality=75" alt="雪州免费救护车服务扩至全州"></div><p align="center"><em>雪州免费救护车服务扩至全州</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/338dc58c8bc9dc245d0ffaae384970b0.jpg?w=800&ssl=1&quality=75" alt="雪州免费救护车服务扩至全州 大臣：不能让人民因交通耽误治疗"></div><p align="center"><em>雪州免费救护车服务扩至全州 大臣：不能让人民因交通耽误治疗</em></p>
 

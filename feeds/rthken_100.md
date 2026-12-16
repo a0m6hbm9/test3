@@ -1,3 +1,23 @@
+### Russia, Ukraine continue largest prisoner swap yet
+
+*2026-12-16 22:26*
+
+added by RTHK
+
+Russia, Ukraine continue largest prisoner swap yet
+
+2026-12-16 HKT 22:26
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881800_1_20261216222609.jpg&q=75" alt="Ukrainian POWs return to their country after the prisoner exchange. Photo: Reuters"></div>
+
+Ukrainian POWs return to their country after the prisoner exchange. Photo: Reuters
+
+Russia and Ukraine exchanged 502 prisoners from each side on Wednesday in a deal overseen by US envoys, officials said, bringing the total released in two days to just over 2,000 – the biggest such swap of the nearly 5-year-old war. Russia’s ambassador to Belarus, Boris Gryzlov, said Moscow and Kyiv plan to conduct another exchange before the end of the year. US mediators Steve Witkoff and Jared Kushner went to a snowy Belarus border crossing for the exchange and depicted it as a sign of progress towards peace. Witkoff told reporters that he hoped that prisoner exchanges will help “build trust” between Russia and Ukraine. However, while this week’s exchanges are one of the few tangible achievements of the peace efforts, the agreement did little to remove major obstacles to a peace settlement as both sides remain far apart in their demands. Russia and Ukraine have been negotiating prisoner exchanges throughout the war, and the main significance of the latest operation is the number of captured soldiers involved. Exchanges are one of the few areas in which the two sides have been able to reach agreement. Unlike more contentious issues, such as territorial concessions, they have never required parties to bridge fundamentally opposing positions. It was the first publicly reported trip to Belarus by Witkoff and Kushner, who are mediating talks between Moscow and Kyiv on behalf of US President Donald Trump. Belarus borders Russia and Ukraine. The envoys disembarked from their plane hours after Russian drones and missiles killed 12 people in Ukraine from late Tuesday to early Wednesday. “President Trump wanted us to be here today to make sure everything went smoothly,” Kushner said at Homel airport in Belarus. Trump “really believes that this whole region has a very, very bright future if we’re able to end this war, which is why he’s been working so hard,” Kushner told reporters. Witkoff said he hoped the prisoner swap would “change some lives and people's perceptions”. Trump is “pushing relentlessly for peace”, he said. Ukrainian POWs arrived at Homel airport on three aircraft and were then taken in 11 buses and 16 ambulances to the Nova Huta border crossing between Belarus and Ukraine, according to Belarusian authorities. With little progress in the talks, Trump has increasingly soured on Ukrainian President Volodymyr Zelenskyy while recently calling Russian President Vladimir Putin a friend. Trump said on Tuesday that his “gut” tells him that Zelenskyy does not want a deal to end the war with Moscow while he believes Putin does. Zelenskyy, for his part, has complained that the Pentagon is not delivering to Ukraine paid-for Patriot missiles that could stop Russia’s ballistic missiles and that SpaceX’s military-grade version of the Starlink satellite internet service, which is the backbone of Ukraine’s drone operations and communication, isn’t working properly. Zelenskyy met on Wednesday in Paris with French President Emmanuel Macron, aiming to secure backing, financing and industrial know-how for a new missile-defence system to help defend Ukraine. (AP)
+
+Edited by Edmond Fong
+
+
+---
 ### Man jailed for smuggling endangered animals
 
 *2026-12-16 21:35*
@@ -1967,25 +1987,5 @@ Officials pay tribute to Nanjing Massacre victims
 2026-12-13 HKT 12:26
 
 Chief Executive John Lee attended a ceremony on Sunday to commemorate the Nanjing Massacre National Memorial Day at the Central Government Offices. The ceremony began at 10am with the playing of the national anthem, followed by two minutes of silence. During the ceremony, Lee laid a wreath, led participants in a bow of respect to the victims, and signed a memorial book. Those in attendance included the director of Beijing's liaison office in Hong Kong, Zhou Ji, former chief executives Donald Tsang and Carrie Lam, senior government officials, Executive Council members and lawmakers. In a social media post, Lee said the SAR government would continue to promote patriotic education so that the younger generation could remember history, carry forward national spirits and cherish the hard-won peace. On the mainland, a national memorial ceremony for the victims of the massacre was held at the Memorial Hall of the Victims in Nanjing Massacre by Japanese Invaders in Nanjing on Sunday morning. During the ceremony, the national flag was lowered to half-mast and wreaths were laid to pay tribute to the victims.
-
-Edited by Tony Sabine
-
-
----
-### HKIRC to launch real-time cyber threat alerts
-
-*2026-12-13 12:18*
-
-added by RTHK
-
-HKIRC to launch real-time cyber threat alerts
-
-2026-12-13 HKT 12:18
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881334_1_20261213113340.jpg&q=75" alt="Secretary for Innovation, Technology and Industry Sun Dong says the new initiative will immediately alert enterprises once an hack attack was spotted. File Photo: RTHK"></div>
-
-Secretary for Innovation, Technology and Industry Sun Dong says the new initiative will immediately alert enterprises once an hack attack was spotted. File Photo: RTHK
-
-Secretary for Innovation, Technology and Industry Sun Dong on Sunday said the Hong Kong Internet Registration Corporation (HKIRC) would launch a new initiative in the coming weeks to spot hackers in real time and warn targeted businesses early. Sun's comments came as a number of organisations and companies based in Hong Kong have revealed that they have been the target of hack attacks in recent weeks. Speaking on a Commercial Radio programme, Sun said the government had responded to the recent hack attacks promptly and rolled out more than 10 measures in response, with the Community AI Security Scanning Programme fully launched and already receiving applications from around 600 companies as of Saturday. He said that government systems currently remain safe and controllable, but artificial intelligence is developing rapidly and had breached many defensive thresholds over the past period, so authorities cannot let their guard down. He pointed out that the HKIRC manages Hong Kong regional domain names, and would launch a new initiative in the next one to two weeks. “As the organisation responsible for managing all traffic directed to Hong Kong domain names, it can detect hackers in real time; once a hacker locks onto a target, certain data will be displayed,” he said. “This enables our corporation to identify the intended targets early and promptly alert the relevant enterprises. This initiative is set to be launched within the next week or two.” As for the latest development at the Hong Kong-Shenzhen Innovation and Technology Park in the Loop, Sun said a new round of market sounding would be launched this month for commercial plots, covering office buildings, hotels and serviced apartments. Sun added the government aimed for the park to take basic shape within five years, noting that next year would be a critical period for land allocation.
 
 Edited by Tony Sabine

@@ -1,3 +1,23 @@
+### Iran: How war and poverty are militarizing classrooms
+
+*2026-12-16 14:31*
+
+As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.
+
+標籤：World
+
+
+---
+### India-US trade deal: What's at stake for the Indian economy?
+
+*2026-12-16 14:27*
+
+India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some remain wary of its potential impact.
+
+標籤：World
+
+
+---
 ### Cricket: Why IPL players are being poached by Pakistan
 
 *2026-12-16 14:03*
@@ -128,6 +148,16 @@ US President Donald Trump said Russia appeared more interested in a peace deal t
 
 
 ---
+### AfD control of eastern state tests postwar consensus in Germany
+
+*2026-12-15 22:06*
+
+Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.
+
+標籤：World
+
+
+---
 ### Israel's new PM Eisenkot stirs hopes, reservations across the region
 
 *2026-12-15 19:52*
@@ -185,16 +215,6 @@ Brussels is strengthening the link between preferential trade access and human r
 Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's defense industry and the challenges facing a country whose longtime rulers have been voted out but whose new leaders have yet to take power.
 
 標籤：World
-
-
----
-### EU greenlights assisted driving software for Musk's Tesla
-
-*2026-12-15 13:30*
-
-The technology takes over most driving functions but still requires a person to be behind the wheel. The EU decision comes despite repeated criticism from Tesla founder Elon Musk.
-
-標籤：News
 
 
 ---
@@ -475,23 +495,3 @@ Elon Musk wants a million people on Mars, and a permanent civilization there wou
 Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.
 
 標籤：News
-
-
----
-### Jewish voices sound alarm as far-right AfD takes power in German state
-
-*2026-12-10 15:11*
-
-Jews in Germany have reacted to the Alternative for Germany's rise to power in Saxony-Anhalt with mounting concern, dwindling confidence and cynicism.
-
-標籤：Germany
-
-
----
-### Guggenheim Abu Dhabi opens after two decades in the making
-
-*2026-12-10 13:41*
-
-Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally opens. It is part of the Emirates' push to change its conservative image.
-
-標籤：Culture

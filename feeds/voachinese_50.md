@@ -78,7 +78,7 @@
 
 2026年12月16日 07:16
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/2751c197-97c5-447e-ba0a-6d7ecbdad006_cx0_cy8_cw0_w1023_r1_s.jpg?w=800&ssl=1&quality=75" alt="Image 9: 二十国集团(G20)领导人峰会在美国佛罗里达州迈阿密特朗普多拉尔国家度假中心举行。(2026年12月15日）"></div><p align="center"><em>Image 9: 二十国集团(G20)领导人峰会在美国佛罗里达州迈阿密特朗普多拉尔国家度假中心举行。(2026年12月15日）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2751c197-97c5-447e-ba0a-6d7ecbdad006_cx0_cy8_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 二十国集团(G20)领导人峰会在美国佛罗里达州迈阿密特朗普多拉尔国家度假中心举行。(2026年12月15日）"></div><p align="center"><em>Image 9: 二十国集团(G20)领导人峰会在美国佛罗里达州迈阿密特朗普多拉尔国家度假中心举行。(2026年12月15日）</em></p>
 
 二十国集团(G20)领导人峰会在美国佛罗里达州迈阿密特朗普多拉尔国家度假中心举行。(2026年12月15日）
 
@@ -226,11 +226,63 @@ CECC的报告指出，此次针对雅阳教会的打击行动，是在当局多�
 
 
 ---
+### 美国对委内瑞拉宣布释放政治犯表示欢迎
+
+*2026-12-15 18:27*
+
+下一页
+
+关闭 上一页 下一页
+
+美国对委内瑞拉宣布释放政治犯表示欢迎
+
+* 美国之音
+
+2026年12月16日 02:27
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F65ed4f4d-6f95-4f55-9afd-a198af0b8e6c_w1023_r1_s.jpg&q=75" alt="Image 9: 在委内瑞拉加拉加斯，瓦凯里·迪亚斯(右)从一辆巴士的车窗向外做出手势。此前，委内瑞拉代理总统德尔西·罗德里格斯(Delcy Rodriguez)发布政令，赦免了1000多人，迪亚斯也因此获释。（2026年12月15日）"></div><p align="center"><em>Image 9: 在委内瑞拉加拉加斯，瓦凯里·迪亚斯(右)从一辆巴士的车窗向外做出手势。此前，委内瑞拉代理总统德尔西·罗德里格斯(Delcy Rodriguez)发布政令，赦免了1000多人，迪亚斯也因此获释。（2026年12月15日）</em></p>
+
+在委内瑞拉加拉加斯，瓦凯里·迪亚斯(右)从一辆巴士的车窗向外做出手势。此前，委内瑞拉代理总统德尔西·罗德里格斯(Delcy Rodriguez)发布政令，赦免了1000多人，迪亚斯也因此获释。（2026年12月15日）
+
+美国对委内瑞拉宣布赦免1000多名政治犯表示欢迎，称这一决定是“朝着实现全体委内瑞拉人民持久和平与和解迈出的重要一步”。
+
+美国国务卿马尔科·卢比奥(Marco Rubio)星期一(12月14日)在X上写道，“我们对罗德里格斯临时总统近日宣布释放委内瑞拉所有政治犯一事表示欢迎。”
+
+在向全国发表的电视讲话中，德尔西·罗德里格斯(Delcy Rodríguez)说，她已兑现承在年底前宣布给予总统特赦的承诺。罗德里格斯在时任总统尼古拉斯·马杜罗(Nicolás Maduro)1月3日被捕后出任临时总统。据罗德里格斯称，这项措施使1000多人受益，这些人此前因涉及暴力和政治颠覆行为而受到起诉或定罪。
+
+罗德里格斯说，“我欢迎所有获赦人员回归民主生活，受到尊重并拥抱多元。我们正在见证历史上规模最大的一次赦免，体现了委内瑞拉当今所应有的，也是所需要的和解与关爱。”
+
+在讲话中，这位临时总统还提到了2026年2月通过的《大赦法》，政府已于4月停止执行这部法律。这项法律允许委内瑞拉法院撤销针对相关人员的刑事案件；这些人员曾因2002年至2025年间发生的特定政治抗议、选举及动荡事件而受到指控。罗德里格斯说，有1500多人重获自由，另有9000多人的法律程序宣告终结。
+
+这项特赦法招致了人权组织的批评。委内瑞拉的“刑事论坛”(Foro Penal)和“人权观察”组织批评该法涵盖范围过于狭窄。非政府组织“刑事论坛”称，将被囚禁的军事人员排除在外是“歧视性且违宪的”。
+
+这部法律也未就归还被拘押者的资产，或解除出于政治动机而实施的担任公职禁令做出规定。大赦法将以下人员排除在外：因违反反腐败法、犯有杀人罪、贩毒、严重侵犯人权或参与军事叛乱而被定罪的人员。
+
+卢比奥还重申了华盛顿对其委内瑞拉战略中所述三个阶段的承诺。
+
+他在X上写道，“我们依然致力于委内瑞拉的稳定、经济复苏及民主过渡。”
+
+荷兰外交大臣汤姆·贝伦德森(Tom Berendsen)也对罗德里格斯的声明表示欢迎，称释放政治犯是迈向民主化与和解的重要一步。
+
+贝伦德森在X上写道，“这是迈向民主化与和解的重要一步，也是荷兰一直以来所推动的方向。我们始终致力于支持委内瑞拉的人权与民主。”
+
+12月14日晚获释的政治犯之一若斯纳尔斯·巴杜埃尔(Josnars Baduel)对美国表示感谢，既感谢美国抓获了马杜罗，也感谢美国为稳定委内瑞拉局势所作出的努力。
+
+巴杜埃尔说，“我知道，这些行动是在美国的推动和引导下进行的。因此，我也想借此机会感谢美国政府在1月份所做的一切--感谢他们逮捕了那些人。”
+
+巴杜埃尔2020年被捕，并因涉及“基甸行动”(Operation Gideon)案件被判处30年监禁。他是已故将军劳尔·巴杜埃尔(Raúl Baduel)之子；劳尔·巴杜埃尔在与委内瑞拉政府决裂后，于2021年在狱中去世。
+
+截至11月9日，“刑事论坛”在委内瑞拉记录到321名政治犯。
+
+星期二，论坛负责人、主席阿尔弗雷多·罗梅罗(Alfredo Romero)通报，在相关宣布后，该组织已核实有141人获释。不过，他在X上提醒说，仍有一些被拘押者尚未获释，并表示希望他们能在未来几个小时内获释。
+
+
+---
 ### G20峰会结束首日议程：聚焦贸易、战争与和平、超级智能
 
 *2026-12-15 14:20｜郑裕文*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261215150008im_/https:/gdb.voanews.com/5f85a232-3433-4865-9a17-08df3efe2be5_w250_r1_s.jpg?w=800&quality=75" alt="二十国集团领导人峰会结束首日议程后，美国总统唐纳德·特朗普、第一夫人梅拉尼娅·特朗普在佛罗里达州的海湖庄园宴请与会代表，并与中国国家主席习近平和其他领导人在晚宴前合影留念。(2026年12月14日)"></div><p align="center"><em>二十国集团领导人峰会结束首日议程后，美国总统唐纳德·特朗普、第一夫人梅拉尼娅·特朗普在佛罗里达州的海湖庄园宴请与会代表，并与中国国家主席习近平和其他领导人在晚宴前合影留念。(2026年12月14日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261215150008im_%2Fhttps%3A%2Fgdb.voanews.com%2F5f85a232-3433-4865-9a17-08df3efe2be5_w250_r1_s.jpg&q=75" alt="二十国集团领导人峰会结束首日议程后，美国总统唐纳德·特朗普、第一夫人梅拉尼娅·特朗普在佛罗里达州的海湖庄园宴请与会代表，并与中国国家主席习近平和其他领导人在晚宴前合影留念。(2026年12月14日)"></div><p align="center"><em>二十国集团领导人峰会结束首日议程后，美国总统唐纳德·特朗普、第一夫人梅拉尼娅·特朗普在佛罗里达州的海湖庄园宴请与会代表，并与中国国家主席习近平和其他领导人在晚宴前合影留念。(2026年12月14日)</em></p>
 
 二十国集团(G20)领袖峰会星期二(12月15日)继续第二天议程。星期一，各国领导人在峰会上就贸易、超级智能(通常称人工智能或AI)、乌克兰战争等议题进行公开全体讨论。东道主美国总统唐纳德·特朗普(Donald Trump)与越南和印度签署贸易协议，并就结束乌克兰战争表示，俄罗斯、乌克兰双边领导人都需要努力。
 
@@ -304,7 +356,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 11: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦"></div><p align="center"><em>Image 11: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 13: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 13: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75" alt="Image 13: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 13: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 15: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 15: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
 
@@ -320,7 +372,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 迈阿密特习会，AI与芯片角力僵局料难突破
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261215150501im_%2Fhttps%3A%2Fgdb.voanews.com%2Faa6527bc-1d63-4b96-f2d1-08df3efe22be_tv_b1_w250_r1.jpg&q=75" alt="迈阿密特习会，AI与芯片角力僵局料难突破"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261215150501im_/https:/gdb.voanews.com/aa6527bc-1d63-4b96-f2d1-08df3efe22be_tv_b1_w250_r1.jpg?w=800&quality=75" alt="迈阿密特习会，AI与芯片角力僵局料难突破"></div>
 
 美国总统特朗普与中国国家主席习近平星期二将在迈阿密共进晚餐，人工智能和芯片管制预计将是两人会谈焦点。美国风险咨询公司化险集团副主任丹尼尔·雷克沙芬认为，双方可能在人工智能事件通报机制上取得一些进展，但为人工智能发展设置护栏则几乎没有可能；他还表示，英伟达事件正在改变华盛顿的芯片政治格局，预计北京将对美方的新限制措施采取反制，给当前美中的“战略性休战”带来巨大压力。
 
@@ -390,7 +442,7 @@ WPLG地方10台当天的另一个报道拍到了法轮功学员在多拉尔举�
 
 *2026-12-14 23:03｜锺辰芳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261215150705im_%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0a00-0242-d1d5-08dc22589824_cx0_cy8_cw0_w250_r1_s.jpg&q=75" alt="资料照片: 台湾海军在农历春节前进行军演。（2024年1月30日）"></div><p align="center"><em>资料照片: 台湾海军在农历春节前进行军演。（2024年1月30日）</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261215150705im_/https:/gdb.voanews.com/01000000-0a00-0242-d1d5-08dc22589824_cx0_cy8_cw0_w250_r1_s.jpg?w=800&quality=75" alt="资料照片: 台湾海军在农历春节前进行军演。（2024年1月30日）"></div><p align="center"><em>资料照片: 台湾海军在农历春节前进行军演。（2024年1月30日）</em></p>
 
 美国国会参、众两院正在审议规模约1.15万亿美元的2027财年《国防授权法》(NDAA)草案。随着2027年所谓中国可能攻台的“戴维森窗口” (The Davidson Window)即将到来，草案也列入条文，要求美国国家情报总监(Director of National Intelligence)设立“中国-台湾预警策略”工作组，以因应中国对台湾可能发动的军事侵略行动。
 
@@ -488,6 +540,60 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 
 ---
+### 特朗普总统在迈阿密开启G20峰会，呼吁加强伙伴关系
+
+*2026-12-14 20:43*
+
+下一页
+
+关闭 上一页 下一页
+
+特朗普总统在迈阿密开启G20峰会，呼吁加强伙伴关系
+
+* 美国之音
+
+2026年12月15日 04:43
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6231406a-3c9e-4cd0-e6de-08df3f2283ee_w1023_r1_s.jpg&q=75" alt="Image 9: 美国总统唐纳德·特朗普出席在佛罗里达州多拉尔特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议。（2026年12月14日）"></div><p align="center"><em>Image 9: 美国总统唐纳德·特朗普出席在佛罗里达州多拉尔特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议。（2026年12月14日）</em></p>
+
+美国总统唐纳德·特朗普出席在佛罗里达州多拉尔特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议。（2026年12月14日）
+
+美国总统唐纳德·特朗普(Donald Trump)星期一(12月14日)在迈阿密为二十国集团(G20)峰会揭幕，并呼吁各国在这个对世界而言“充满非凡机遇与变革”的时代，建立更强大的伙伴关系。
+
+特朗普说，G20领导人及高级官员将在他位于迈阿密附近的多拉尔(Doral)高尔夫俱乐部举行会晤，讨论包括贸易、战争与和平在内的多项议题，--并希望和平能成为讨论的核心。
+
+特朗普在峰会上对G20领导人及其他国家代表说道，“凭借强有力的领导，我们能够取得非凡的成果，释放数以万亿美元计的经济增长，提高生活水平，并为我们所有人创造一个更美好的世界。”
+
+特朗普说，如果各国能支持多元化的能源生产并削减官僚机构，全球繁荣水平将会提升。
+
+特朗普为其经济政策的一项核心内容--关税--进行了辩护，称这正在“奖励”在美国经商。
+
+他说，“在美国进行生产，就没有关税。但如果不在美国生产，就像其他国家多年来的做法那样，就会面临惩罚，有时是相当沉重的惩罚。”
+
+中国国家主席习近平呼吁促进全球经济增长，并警惕保护主义。
+
+“保护主义保护不出新产业、新就业，也保护不出竞争力，”习近平说。“处理贸易不平衡的正确办法不是人为限制贸易往来，而是扩大互利合作，推动贸易向上平衡、向优发展。”
+
+习近平在讲话中虽未点名美国，但其言论似乎意指华盛顿方面的贸易政策。2025年4月，特朗普在推出“对等”关税措施时曾为自己的做法辩护。他说：“关税保护我国抵御那些会给我们造成经济损害的国家。”
+
+英国首相安迪·伯纳姆(Andy Burnham)敦促各国领导人结束乌克兰和中东地区的冲突，表示这些冲突正在推高物价。英国将于星期二接任G20轮值主席国。
+
+“明年我们所能采取的、且掌握在自己手中的最重要举措，就是缓解全球各地的紧张局势，并下定新决心去终结冲突，尤其是在乌克兰和中东。”
+
+伯纳姆说，“众所周知，这正在影响全球各地的物价，也影响着人们的生活水平。我们大家都在经历生活成本和经商成本的上涨。”
+
+伯纳姆谴责俄罗斯对乌克兰的“非法入侵”，并要求俄罗斯总统弗拉基米尔·普京（Vladmir Putin）结束入侵。
+
+“有个人现在就能结束这场杀戮，并实现永久停火，那就是普京总统，”他说，“在这场战争中，没有人是赢家……俄罗斯也不例外。”
+
+通过视频连线参加峰会的普京提出，若要达成和平协议，乌克兰当局“必须确认其合法性”。
+
+“若要达成和平协议，必须先确认乌克兰宪法法院的合法性。若无此前提，既无法举行全民公投，也无法达成和平协议。”
+
+特朗普在G20峰会上宣布，他已促成在圣诞假期期间在乌克兰 实施第三次停火 。他说，新的停火将涵盖12月24日至26日。特朗普星期五曾说，他已与普京达成一致，将在假日期间实施两次临时停火：第一次是从12月31日至1月2日，第二次是1月6日至1月8日。
+
+
+---
 ### 美国据报道警告北京可能调高针对中国的旅行警示，以争取遭非法拘押的美国公民获释
 
 *2026-12-14 19:21*
@@ -568,23 +674,35 @@ Global Reach组织的莱布森12月8日告诉美国之音，美国政府官员�
 ---
 ### 特朗普总统表示盼望与北京达成由中国炼油厂加工美国原油的协议
 
-*2026-12-14 18:20｜美国之音*
+*2026-12-14 18:20*
 
-唐纳德·特朗普总统星期一(12月14日)在20国集团峰会上说，他盼望着与中国达成协议，由美国把原油运往中国加工。
+下一页
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261215151414im_%2Fhttps%3A%2Fgdb.voanews.com%2F649e7a7e-bbc4-4d00-88a4-bc0712c0763c_w250_r1_s.jpg&q=75" alt="美国总统唐纳德·特朗普在位于佛罗里达州迈阿密近郊多拉尔的特朗普多拉尔国家度假村(Trump National Doral resort)出席二十国集团领导人峰会首次全体会议。(2026年12月14日)"></div><p align="center"><em>美国总统唐纳德·特朗普在位于佛罗里达州迈阿密近郊多拉尔的特朗普多拉尔国家度假村(Trump National Doral resort)出席二十国集团领导人峰会首次全体会议。(2026年12月14日)</em></p>
+关闭 上一页 下一页
+
+特朗普总统表示盼望与北京达成由中国炼油厂加工美国原油的协议
+
+* 美国之音
+
+2026年12月15日 02:20
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F649e7a7e-bbc4-4d00-88a4-bc0712c0763c_w1023_r1_s.jpg&q=75" alt="Image 9: 美国总统唐纳德·特朗普在位于佛罗里达州迈阿密近郊多拉尔的特朗普多拉尔国家度假村(Trump National Doral resort)出席二十国集团领导人峰会首次全体会议。(2026年12月14日)"></div><p align="center"><em>Image 9: 美国总统唐纳德·特朗普在位于佛罗里达州迈阿密近郊多拉尔的特朗普多拉尔国家度假村(Trump National Doral resort)出席二十国集团领导人峰会首次全体会议。(2026年12月14日)</em></p>
+
+美国总统唐纳德·特朗普在位于佛罗里达州迈阿密近郊多拉尔的特朗普多拉尔国家度假村(Trump National Doral resort)出席二十国集团领导人峰会首次全体会议。(2026年12月14日)
 
 唐纳德·特朗普(Donald Trump)总统星期一(12月14日)在20国(G20)集团峰会上说，他盼望着与中国达成协议，由美国把原油运往中国加工。
 
 在佛罗里达州迈阿密召开的20国集团峰会上，特朗普总统对包括中国国家主席习近平在内的各国领导人说：“我们盼望与中国就炼油厂进行合作。他们建立了一些令人称奇的炼油厂，我们希望能够与习主席达成协议，把石油送到中国提炼。我们盼望着把这件事作出。那对两国来说都将是重大协议。”
 
-上个月，特朗普总统、习近平主席与俄罗斯总统弗拉基米尔·普京()在中国深圳参加亚太经合会峰会期间曾发表《美中俄元首和平宣言》，表示“三国计划增加精炼石油产品的生产和供应，以造福世界各国”。 美国打击伊朗的战事爆发前，中国是伊朗原油的最大买家，由于冲突和美国的制裁，中国大幅减少了从伊朗进口的原油。在打击伊朗的经济行动中，美国制裁了一些被称为“茶壶炼油厂”或“地炼”的地方民营独立炼油厂，但是没有直接制裁中国大型国有炼油厂。
+> “我们期待在炼油设施方面与中国开展合作”，美国总统特朗普12月14日在出席二十国集团（G20）峰会时表示。特朗普总统说，这项协议达成后美国将向中国输送原油进行提炼。 更多：https://t.co/ECDAYEUrc8 https://t.co/khqRWg1Fwb > > — 美国之音中文网 (@VOAChinese) December 14, 2026
+
+上个月，特朗普总统、习近平主席与俄罗斯总统弗拉基米尔·普京()在中国深圳参加亚太经合会峰会期间曾发表《美中俄元首和平宣言》，表示“三国计划增加精炼石油产品的生产和供应，以造福世界各国”。
+
+美国打击伊朗的战事爆发前，中国是伊朗原油的最大买家，由于冲突和美国的制裁，中国大幅减少了从伊朗进口的原油。在打击伊朗的经济行动中，美国制裁了一些被称为“茶壶炼油厂”或“地炼”的地方民营独立炼油厂，但是没有直接制裁中国大型国有炼油厂。
 
 路透社星期一的一篇报道提到，由于来自中东的供应回升，11月份的中国原油进口量升至2月份以来的最高日均水平，但是瑞咨德能源(Rystad Energy)的分析师上星期说，11月份，虽然成品油出口限制有所放宽，但中国炼厂的每日加工量仍比去年同期低约150万桶。
 
 特朗普总统预计将于星期二与习近平主席共进晚餐，这将是两国领导人今年第四次面对面会晤。
-
-標籤：经济·金融·贸易、美中关系、G20峰会、美中经贸、美中峰会、每日要闻、2026 G20 Miami Summit
 
 
 ---
@@ -724,7 +842,7 @@ Global Reach组织的莱布森12月8日告诉美国之音，美国政府官员�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 9: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦"></div><p align="center"><em>Image 9: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 11: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 11: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75" alt="Image 11: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 11: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 13: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 13: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
 
@@ -750,7 +868,7 @@ Global Reach组织的莱布森12月8日告诉美国之音，美国政府官员�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75" alt="Image 9: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间"></div><p align="center"><em>Image 9: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 11: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 11: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg&q=75" alt="Image 11: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 11: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 13: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 13: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
 
@@ -758,7 +876,7 @@ Global Reach组织的莱布森12月8日告诉美国之音，美国政府官员�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F76b175e1-b7ef-4f94-1133-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 17: 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全"></div><p align="center"><em>Image 17: 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/317fce6c-8ada-433d-f2db-08df3efe22be_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 19: 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾"></div><p align="center"><em>Image 19: 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F317fce6c-8ada-433d-f2db-08df3efe22be_tv_b1_w33_r1.jpg&q=75" alt="Image 19: 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾"></div><p align="center"><em>Image 19: 迈阿密特习会——孔明尚谈美中贸易休战、SI安全与台湾</em></p>
 
 
 ---
@@ -770,23 +888,23 @@ Global Reach组织的莱布森12月8日告诉美国之音，美国政府官员�
 
 * 美国之音
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e203a7e2-70a9-441c-113e-08df3f223b28_w1023_r1.jpg?w=800&ssl=1&quality=75" alt="Image 7: G20特别报道：特朗普总统记者会与美中元首峰会"></div><p align="center"><em>Image 7: G20特别报道：特朗普总统记者会与美中元首峰会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe203a7e2-70a9-441c-113e-08df3f223b28_w1023_r1.jpg&q=75" alt="Image 7: G20特别报道：特朗普总统记者会与美中元首峰会"></div><p align="center"><em>Image 7: G20特别报道：特朗普总统记者会与美中元首峰会</em></p>
 
 由美国主办的第21届G20峰会在迈阿密闭幕，特朗普在记者会后与习近平共进晚餐，聚焦“贸易休战”，台湾、芯片、人权会否端上台面？美中关系面临哪些变数？美国之音G20峰会特别节目全程直播，有同声传译和记者在现场的第一手报道，并邀请哈德逊研究所资深研究员许毓仁、欧道明大学国际商业讲座教授李少民为您深入解析今年第四次美中元首峰会与美中关系接下来走向。美东时间12月15日下午3点55分至晚上7点，敬请锁定美国之音G20峰会特别报道！节目部分中文配音内容由人工智能（AI）生成
 
 * 2026年12月15日 G20峰会特别报道 * 2026年12月12日 VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤 * 2026年12月11日 VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战 * 2026年12月10日 VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的 * 2026年12月9日 VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人 * 2026年12月8日 VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/b55e2935-9cd9-4492-e6e4-08df3f2283ee_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: G20峰会特别报道"></div><p align="center"><em>Image 9: G20峰会特别报道</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb55e2935-9cd9-4492-e6e4-08df3f2283ee_w33_r1.jpg&q=75" alt="Image 9: G20峰会特别报道"></div><p align="center"><em>Image 9: G20峰会特别报道</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e9829ffa-e24e-4a92-f299-08df3efe22be_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 11: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤"></div><p align="center"><em>Image 11: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe9829ffa-e24e-4a92-f299-08df3efe22be_w33_r1.jpg&q=75" alt="Image 11: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤"></div><p align="center"><em>Image 11: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/81494a9a-9cc8-41d7-999b-08df3efe2be5_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 13: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战"></div><p align="center"><em>Image 13: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F81494a9a-9cc8-41d7-999b-08df3efe2be5_w33_r1.jpg&q=75" alt="Image 13: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战"></div><p align="center"><em>Image 13: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bdca06fb-66ac-4deb-0de4-08df3efe32e2_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 15: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的"></div><p align="center"><em>Image 15: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbdca06fb-66ac-4deb-0de4-08df3efe32e2_w33_r1.jpg&q=75" alt="Image 15: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的"></div><p align="center"><em>Image 15: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e5378728-ca0b-4f19-e63b-08df3f2283ee_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 17: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人"></div><p align="center"><em>Image 17: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe5378728-ca0b-4f19-e63b-08df3f2283ee_w33_r1.jpg&q=75" alt="Image 17: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人"></div><p align="center"><em>Image 17: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/84b6ee17-6975-4824-1063-08df3f223b28_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 19: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪"></div><p align="center"><em>Image 19: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F84b6ee17-6975-4824-1063-08df3f223b28_w33_r1.jpg&q=75" alt="Image 19: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪"></div><p align="center"><em>Image 19: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪</em></p>
 
 
 ---
@@ -798,23 +916,23 @@ Global Reach组织的莱布森12月8日告诉美国之音，美国政府官员�
 
 * 美国之音
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e203a7e2-70a9-441c-113e-08df3f223b28_w1023_r1.jpg?w=800&ssl=1&quality=75" alt="Image 7: G20特别报道：特朗普总统记者会与美中元首峰会"></div><p align="center"><em>Image 7: G20特别报道：特朗普总统记者会与美中元首峰会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe203a7e2-70a9-441c-113e-08df3f223b28_w1023_r1.jpg&q=75" alt="Image 7: G20特别报道：特朗普总统记者会与美中元首峰会"></div><p align="center"><em>Image 7: G20特别报道：特朗普总统记者会与美中元首峰会</em></p>
 
 由美国主办的第21届G20峰会在迈阿密闭幕，特朗普在记者会后与习近平共进晚餐，聚焦“贸易休战”，台湾、芯片、人权会否端上台面？美中关系面临哪些变数？美国之音G20峰会特别节目全程直播，有同声传译和记者在现场的第一手报道，并邀请哈德逊研究所资深研究员许毓仁、欧道明大学国际商业讲座教授李少民为您深入解析今年第四次美中元首峰会与美中关系接下来走向。美东时间12月15日下午3点55分至晚上7点，敬请锁定美国之音G20峰会特别报道！节目部分中文配音内容由人工智能（AI）生成
 
 * 2026年12月15日 G20峰会特别报道 * 2026年12月12日 VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤 * 2026年12月11日 VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战 * 2026年12月10日 VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的 * 2026年12月9日 VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人 * 2026年12月8日 VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/b55e2935-9cd9-4492-e6e4-08df3f2283ee_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 9: G20峰会特别报道"></div><p align="center"><em>Image 9: G20峰会特别报道</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb55e2935-9cd9-4492-e6e4-08df3f2283ee_w33_r1.jpg&q=75" alt="Image 9: G20峰会特别报道"></div><p align="center"><em>Image 9: G20峰会特别报道</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e9829ffa-e24e-4a92-f299-08df3efe22be_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 11: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤"></div><p align="center"><em>Image 11: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe9829ffa-e24e-4a92-f299-08df3efe22be_w33_r1.jpg&q=75" alt="Image 11: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤"></div><p align="center"><em>Image 11: VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/81494a9a-9cc8-41d7-999b-08df3efe2be5_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 13: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战"></div><p align="center"><em>Image 13: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F81494a9a-9cc8-41d7-999b-08df3efe2be5_w33_r1.jpg&q=75" alt="Image 13: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战"></div><p align="center"><em>Image 13: VOA今日焦点 (2026年12月10日) 特朗普总统：将延长美中贸易休战</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bdca06fb-66ac-4deb-0de4-08df3efe32e2_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 15: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的"></div><p align="center"><em>Image 15: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbdca06fb-66ac-4deb-0de4-08df3efe32e2_w33_r1.jpg&q=75" alt="Image 15: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的"></div><p align="center"><em>Image 15: VOA今日焦点 (2026年12月9日) 卢比奥：美中两国领导人的互动是积极的</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/e5378728-ca0b-4f19-e63b-08df3f2283ee_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 17: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人"></div><p align="center"><em>Image 17: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe5378728-ca0b-4f19-e63b-08df3f2283ee_w33_r1.jpg&q=75" alt="Image 17: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人"></div><p align="center"><em>Image 17: VOA今日焦点 (2026年12月8日) 特朗普总统呼吁加重惩罚 华人厨师遇袭身亡案嫌疑人</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/84b6ee17-6975-4824-1063-08df3f223b28_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 19: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪"></div><p align="center"><em>Image 19: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F84b6ee17-6975-4824-1063-08df3f223b28_w33_r1.jpg&q=75" alt="Image 19: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪"></div><p align="center"><em>Image 19: VOA今日焦点 (2026年12月7日) 中国厨师纽约地铁遇袭身亡 一名17岁少年被控谋杀罪</em></p>
 
 Brand%2F8.0.0.0%2CChromium%2F159.0.8154.107&tw_document_href=https%3A%2F%2Fwww.voachinese.com%2Fa%2Fg20-special-trump-20261215%2F8235607.html&tw_engaged_ms=2&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797429016427-375088568&tw_session_start=1&twpid=tw.1797429016427.524016907282758553&txn_id=o9g5u&type=javascript&version=2.4.14)Brand%2F8.0.0.0%2CChromium%2F159.0.8154.107&tw_document_href=https%3A%2F%2Fwww.voachinese.com%2Fa%2Fg20-special-trump-20261215%2F8235607.html&tw_engaged_ms=2&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797429016427-375088568&tw_session_start=1&twpid=tw.1797429016427.524016907282758553&txn_id=o9g5u&type=javascript&version=2.4.14)
 
@@ -824,11 +942,11 @@ Brand%2F8.0.0.0%2CChromium%2F159.0.8154.107&tw_document_href=https%3A%2F%2Fwww.v
 
 *2026-12-15 07:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261215090156%2Fhttps%3A%2Fgdb.voanews.com%2F56125c87-18b8-43f7-7dbc-08de3bec8ac7_w50_r5.jpg&q=75" alt="美国之音中文广播"></div><p align="center"><em>美国之音中文广播</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261215090156/https:/gdb.voanews.com/56125c87-18b8-43f7-7dbc-08de3bec8ac7_w50_r5.jpg?w=800&quality=1" alt="美国之音中文广播"></div><p align="center"><em>美国之音中文广播</em></p>
 
 美国之音中文广播 (2026年12月14日) 特朗普总统在迈阿密开启G20峰会，呼吁加强伙伴关系；美国官员告诉VOA：所有飞越科威特的伊朗无人机都被拦截
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261215090156im_%2Fhttps%3A%2Fgdb.voanews.com%2F645be5dc-5c63-4d5f-e6e7-08df3f2283ee_w250_r1.jpg&q=75" alt="美国之音中文广播 (2026年12月14日) 特朗普总统在迈阿密开启G20峰会，呼吁加强伙伴关系；美国官员告诉VOA：所有飞越科威特的伊朗无人机都被拦截"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261215090156im_/https:/gdb.voanews.com/645be5dc-5c63-4d5f-e6e7-08df3f2283ee_w250_r1.jpg?w=800&quality=75" alt="美国之音中文广播 (2026年12月14日) 特朗普总统在迈阿密开启G20峰会，呼吁加强伙伴关系；美国官员告诉VOA：所有飞越科威特的伊朗无人机都被拦截"></div>
 
 今天的重点新闻内容包括：1)一名美国官员对美国之音说，过去几个小时，所有针对驻科威特美军的伊朗无人机都被拦截 2)俄罗斯星期一说，将在12月25日圣诞节假日期间暂停对乌克兰的打击行动 3)以色列新政府经过投票，决定对围绕2023年10月7日哈马斯领导的恐怖袭击事件的安全失误展开独立调查 4)特朗普总统在二十国集团峰会开幕时说，此次峰会将聚焦贸易、战争与和平等议题。
 
@@ -910,7 +1028,7 @@ Brand%2F8.0.0.0%2CChromium%2F159.0.8154.107&tw_document_href=https%3A%2F%2Fwww.v
 
 *2026-12-11 21:18｜锺辰芳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261214030331im_%2Fhttps%3A%2Fgdb.voanews.com%2F1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w250_r1_s.jpg&q=75" alt="台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)"></div><p align="center"><em>台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261214030331im_%2Fhttps%3A%2Fgdb.voanews.com%2F1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w250_r1_s.jpg&q=75" alt="台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)"></div><p align="center"><em>台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
 
 由美国国务院组织的一个太空产业考察团本星期访问了台湾，与台湾政府和产业界领袖会晤，探讨如何强化美台商业太空领域的合作。台湾副总统萧美琴在会晤代表团时表示，太空领域对台湾安全至关重要，尤其是台湾对外连结的海底电缆经常遭到“蓄意破坏”，太空通讯对台湾强化韧性通讯与备援能力更是关键一环。
 
@@ -1538,15 +1656,27 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 ---
 ### 金正恩将对中国进行国事访问，专家：习近平或在G20峰会上向特朗普传话
 
-*2026-11-30 21:18｜林枫*
+*2026-11-30 21:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261209043836im_%2Fhttps%3A%2Fgdb.voanews.com%2Ffa071e90-8c64-4521-c24e-08df3efe370f_cx0_cy5_cw0_w250_r1_s.jpg&q=1" alt="资料照片：在结束对朝鲜平壤的国事访问后举行的送行仪式上，朝鲜领导人金正恩及其夫人李雪主与中国国家主席习近平及其夫人彭丽媛并肩而行。(2026年6月9日)"></div><p align="center"><em>资料照片：在结束对朝鲜平壤的国事访问后举行的送行仪式上，朝鲜领导人金正恩及其夫人李雪主与中国国家主席习近平及其夫人彭丽媛并肩而行。(2026年6月9日)</em></p>
+下一页
 
-朝鲜和中国星期一(11月30日)宣布，应中国国家主席习近平邀请，朝鲜领导人金正恩将首次对中国进行国事访问。此次访问距离美国迈阿密二十国集团(G20)峰会约两个星期。受访专家认为，习近平可能借此了解金正恩对重启美朝对话的态度，并向美国总统唐纳德·特朗普(Donald Trump)转达平壤的立场。
+关闭 上一页 下一页
+
+金正恩将对中国进行国事访问，专家：习近平或在G20峰会上向特朗普传话
+
+2026年12月1日 05:18
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ffa071e90-8c64-4521-c24e-08df3efe370f_cx0_cy5_cw0_w1023_r1_s.jpg&q=75" alt="Image 9: 资料照片：在结束对朝鲜平壤的国事访问后举行的送行仪式上，朝鲜领导人金正恩及其夫人李雪主与中国国家主席习近平及其夫人彭丽媛并肩而行。(2026年6月9日)"></div><p align="center"><em>Image 9: 资料照片：在结束对朝鲜平壤的国事访问后举行的送行仪式上，朝鲜领导人金正恩及其夫人李雪主与中国国家主席习近平及其夫人彭丽媛并肩而行。(2026年6月9日)</em></p>
+
+资料照片：在结束对朝鲜平壤的国事访问后举行的送行仪式上，朝鲜领导人金正恩及其夫人李雪主与中国国家主席习近平及其夫人彭丽媛并肩而行。(2026年6月9日)
+
+华盛顿 — 朝鲜和中国星期一(11月30日)宣布，应中国国家主席习近平邀请，朝鲜领导人金正恩将首次对中国进行国事访问。此次访问距离美国迈阿密二十国集团(G20)峰会约两个星期。受访专家认为，习近平可能借此了解金正恩对重启美朝对话的态度，并向美国总统唐纳德·特朗普(Donald Trump)转达平壤的立场。
 
 中国外交部发言人郭嘉昆说，习近平将为金正恩举行欢迎仪式和宴会，两人将就中朝关系及共同关心的问题交换意见。中朝双方均未公布具体日期。据韩国媒体报道，韩国国家情报院向国会议员通报，预计金正恩将乘火车于星期二(12月1日)抵达中国。
 
 这将是金正恩一个多月来第二次访华。今年10月，他经新开通的新鸭绿江大桥前往丹东，进行为期一天的访问，并会见了中国全国政协主席王沪宁。习近平与金正恩上一次会面是在今年6月，两人在平壤同意扩大合作、加强沟通。在朝鲜与俄罗斯的军事关系日益密切之际，中国仍是朝鲜最大的贸易伙伴。
+
+习近平会否为美朝传话？
 
 国事访问的安排意味着北京将以高于金正恩历次访华的礼宾规格接待他。曾在乔治城大学任教的美国中央情报局前中国问题分析员韦德宁(Dennis Wilder)说，习近平可以在12月14日至15日举行的G20峰会前摸清金正恩的想法。如果习近平能向特朗普转达金正恩愿意在什么条件下会面，北京在与华盛顿打交道时就可能多一项筹码。
 
@@ -1558,6 +1688,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 特朗普11月在深圳出席亚太经合组织(APEC)会议期间，再次公开表示愿意与金正恩会面。两人没有在深圳见面，金正恩也未公开回应。2019年，特朗普与金正恩在河内举行峰会，双方未能就放宽制裁和朝鲜核计划弥合分歧，会谈未达成协议。
 
+俄朝关系与朝核问题
+
 曾任美国国家情报委员会朝鲜事务国家情报官的悉尼·塞勒(Sydney Seiler)说，金正恩与习近平及俄罗斯总统弗拉基米尔·普京(Vladimir Putin)的关系日益密切，因此并不急于同特朗普会面。“有很多理由认为，金正恩仍然觉得与唐纳德·特朗普会面没有多大价值，”他说。
 
 塞勒表示，金正恩也可能怀疑，即使与特朗普达成协议，协议能否在特朗普卸任后继续有效。他还说，北京最关心的是地区稳定，也会关注俄罗斯的军事支持是否会让平壤在对韩国采取行动时更敢于冒险。
@@ -1567,8 +1699,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 塞勒说，平壤多年来一直试图让其他国家“逐渐承认朝鲜成为核武国家是无可回避、不可逆转的现实”。”中国曾在2005年六方会谈中支持朝鲜半岛无核化。此次会谈后，北京是否会在通报中重申这一目标，将是观察中方如何回应平壤这一诉求的一个信号。
 
 曹恩净是美国之音华盛顿特区总部韩语组主播兼记者。她是韩语组每周电视节目“华盛顿谈话”的第一位主持人。
-
-標籤：印太、中国、朝鲜半岛局势、每日要闻
 
 
 ---
@@ -1660,7 +1790,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 *2026-11-27 16:19｜斯洋*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261210034131im_%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0aff-0242-ab86-08dc91f24d87_w250_r1_s.jpg&q=75" alt="菲律宾武装部队2024年6月17日发布的视频截图照片显示，中国海岸警卫队成员在南中国海第二托马斯沙洲（中国称为仁爱礁）附近冲撞菲律宾海岸警卫队船只并发生暴力冲突。"></div><p align="center"><em>菲律宾武装部队2024年6月17日发布的视频截图照片显示，中国海岸警卫队成员在南中国海第二托马斯沙洲（中国称为仁爱礁）附近冲撞菲律宾海岸警卫队船只并发生暴力冲突。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261210034131im_%2Fhttps%3A%2Fgdb.voanews.com%2F01000000-0aff-0242-ab86-08dc91f24d87_w250_r1_s.jpg&q=75" alt="菲律宾武装部队2024年6月17日发布的视频截图照片显示，中国海岸警卫队成员在南中国海第二托马斯沙洲（中国称为仁爱礁）附近冲撞菲律宾海岸警卫队船只并发生暴力冲突。"></div><p align="center"><em>菲律宾武装部队2024年6月17日发布的视频截图照片显示，中国海岸警卫队成员在南中国海第二托马斯沙洲（中国称为仁爱礁）附近冲撞菲律宾海岸警卫队船只并发生暴力冲突。</em></p>
 
 菲律宾国防部星期五(11月27日)表示，中国“无权也无道德基础”指使菲律宾如何选择防务伙伴。在此之前，中国国防部谴责菲律宾与澳大利亚近日签署的防务协议，并称菲律宾的“个别政客”“妄图拉拢域外国家”插手南中国海问题。
 
@@ -1698,7 +1828,7 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 *2026-11-23 16:17｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261205171717im_%2Fhttps%3A%2Fgdb.voanews.com%2F236d7d86-351c-4ab5-e4be-08df3f2283ee_cx0_cy8_cw0_w250_r1_s.jpeg&q=75" alt="美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。"></div><p align="center"><em>美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261205171717im_/https:/gdb.voanews.com/236d7d86-351c-4ab5-e4be-08df3f2283ee_cx0_cy8_cw0_w250_r1_s.jpeg?w=800&quality=75" alt="美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。"></div><p align="center"><em>美国国土安全调查局在X平台公布的照片显示，该机构与台湾关务署2026年11月19日至20日共同主办第20届美台反走私情资交流研讨会。</em></p>
 
 美国国土安全调查局(HSI)证实与台湾关务署共同主办了一次反走私研讨会。国土安全调查局表示，美台正在共同努力打击跨国犯罪并加强地区安全。
 
@@ -2150,9 +2280,21 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 ---
 ### 联合国人权事务高级专员“人权日”警告：我们的权利正面临前所未有的挑战
 
-*2026-12-10 18:23｜美国之音*
+*2026-12-10 18:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211084947im_%2Fhttps%3A%2Fgdb.voanews.com%2F5c88f74b-2941-4478-0df3-08df3efe32e2_w250_r1_s.jpg&q=75" alt="菲律宾民众在菲律宾首都马尼拉举行集会，纪念“国际人权日”。(2026年12月10日)"></div><p align="center"><em>菲律宾民众在菲律宾首都马尼拉举行集会，纪念“国际人权日”。(2026年12月10日)</em></p>
+下一页
+
+关闭 上一页 下一页
+
+联合国人权事务高级专员“人权日”警告：我们的权利正面临前所未有的挑战
+
+* 美国之音
+
+2026年12月11日 02:23
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5c88f74b-2941-4478-0df3-08df3efe32e2_w1023_r1_s.jpg&q=75" alt="Image 9: 菲律宾民众在菲律宾首都马尼拉举行集会，纪念“国际人权日”。(2026年12月10日)"></div><p align="center"><em>Image 9: 菲律宾民众在菲律宾首都马尼拉举行集会，纪念“国际人权日”。(2026年12月10日)</em></p>
+
+菲律宾民众在菲律宾首都马尼拉举行集会，纪念“国际人权日”。(2026年12月10日)
 
 2026年12月10日是《世界人权宣言》发表78周年纪念日，也是“国际人权日”。联合国人权事务高级专员在“人权日”警告，人权正面临前所未有的挑战。其他国家政府也在这一天警告人权正面临各种严峻挑战，他们呼吁所有人都应该参与捍卫人权。
 
@@ -2178,6 +2320,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 赖清德强调“民主没有回头路，人权没有局外人”，他还誓言“不仅要守住台湾的民主，更要把对人权的关怀延伸到国界之外，支持所有在威权阴影下，努力为自由奋斗的人们。”
 
+13国警告中共新法恐加剧侵犯人权
+
 12月5日，在“国际人权日”前夕，美国及其它12个联合国成员国签署一份 联合声明 ，“对中国的人权侵犯以及跨国镇压手段日益恶化深感关切并持续关注”。
 
 签署国表示，他们担忧7月1日通过的《民族团结进步促进法》在全国范围内推广压制性措施，导致中国在新疆、内蒙古和西藏等地对维吾尔族、蒙古族、藏族及其他少数民族群体，实施了多项严重的人权侵犯和虐待行为。此外，其境外适用条款可能会加剧跨国镇压，恐吓海外侨民群体，并侵犯其他国家的主权。
@@ -2189,8 +2333,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 这13个国家是阿尔巴尼亚、澳大利亚、加拿大、爱沙尼亚、以色列、日本、拉脱维亚、立陶宛、马绍尔群岛、北马其顿、帕劳、英国和美国。
 
 中国常驻联合国代表团发言人当天称联合声明的发布“出于政治目的”，中国对此“强烈不满、坚决反对、严正拒绝”。
-
-標籤：人权、全球议题、每日要闻
 
 
 ---
@@ -2247,81 +2389,3 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 无国界记者的 2026年指数 对180个国家和地区作出评估，该报告将挪威列为新闻最自由的国家，这是挪威连续10年高居榜首。
 
 美国被该报告列在第64位。按照第一名为最佳、第180名为最差的排序，俄罗斯的排名为172，中国、朝鲜、厄立特里亚在该指数中垫底，排名分别是178、179和180。
-
-
----
-### 北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外
-
-*2026-12-02*
-
-2026年12月3日 10:00
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5dee22eb-2335-4e0b-c291-08df3efe370f_tv_w1023_r0.jpg&q=75" alt="Image 7: 北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外"></div><p align="center"><em>Image 7: 北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外</em></p>
-
-北约各国外长周三在布鲁塞尔开会，讨论如何应对俄罗斯日益加剧的威胁。美国国务卿卢比奥警告，乌克兰战争有蔓延到其它国家的风险，波兰则敦促盟友趁还来得及，摧毁俄罗斯的导弹和无人机。
-
-* 2026年12月16日 G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间 * 2026年12月16日 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦 * 2026年12月16日 G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目 * 2026年12月16日 G20峰会落幕 美中能源竞争，谁掌握未来？ * 2026年12月16日 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会 * 2026年12月15日 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4607200e-f1fa-4b5c-c3f3-08df3efe370f_tv_b1_w33_r1.jpg&q=75" alt="Image 17: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间"></div><p align="center"><em>Image 17: G20美中经贸：智库专家谈中国通缩与青年失业，北京以稀土出口管制争取谈判空间</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc708fab8-559d-4caa-114b-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 19: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦"></div><p align="center"><em>Image 19: 经济学者：美国关税常态化重塑供应链，G20美中休战延长难解结构摩擦</em></p>
-
-<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/8adaefff-1dde-4e74-9a35-08df3efe2be5_tv_b1_w33_r1.jpg?w=800&ssl=1&quality=75" alt="Image 21: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目"></div><p align="center"><em>Image 21: G20峰会观察：美方掌握三大议程，中国配合度与美国新国会牵制受瞩目</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4e501a05-7fd5-412a-114a-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 23: G20峰会落幕 美中能源竞争，谁掌握未来？"></div><p align="center"><em>Image 23: G20峰会落幕 美中能源竞争，谁掌握未来？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5af03629-6fb0-4711-1148-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 25: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会"></div><p align="center"><em>Image 25: 美国之音G20峰会专访美国务院发言人谈峰会成果与特习四会</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F76b175e1-b7ef-4f94-1133-08df3f223b28_tv_b1_w33_r1.jpg&q=75" alt="Image 27: 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全"></div><p align="center"><em>Image 27: 迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全</em></p>
-
-
----
-### COP31联合国气候峰会结束，未能达成协议
-
-*2026-11-23 22:07*
-
-下一页
-
-关闭 上一页 下一页
-
-COP31联合国气候峰会结束，未能达成协议
-
-* 美国之音
-
-2026年11月24日 06:07
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F07b770c2-6895-4e56-e4af-08df3f2283ee_w1023_r1_s.jpg&q=75" alt="Image 9: 在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）"></div><p align="center"><em>Image 9: 在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）</em></p>
-
-在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）
-
-在土耳其举行的联合国气候谈判星期日(11月22日)结束，历时两个多星期的磋商未能达成协议；各国在化石燃料和气候融资等问题上未能克服严重分歧。
-
-作为共同东道国的土耳其和澳大利亚提交了最终草案，但草案未明确提及化石燃料，遭到了欧盟及一些小岛国的拒绝。
-
-爱尔兰气候部长达拉·奥布莱恩(Darragh O’Brien)代表欧盟发言时说，这份拟议协议“甚至未提及化石燃料”，“根本无法应对我们所面临的气候紧急状况”。
-
-他说，“我们竟然会有一部完全未提及化石燃料的气候法案，这简直令人无法接受。”
-
-据接受路透社采访的谈判代表透露，沙特阿拉伯是反对在相关表述中加入减少对石油、天然气和煤炭的依赖这些措辞的国家之一。
-
-美国前副总统阿尔·戈尔(Al Gore)在他的气候现实项目(Climate Reality Project)组织星期日发布的一份声明中也谴责这一结果。
-
-戈尔在声明中说：“COP31(缔约方会议第31届会议)的失败令人愤慨——少数几个石油国家竟然拥有否决权，能够阻止在任何议题中提及化石燃料，这令人愤慨。”
-
-戈尔呼吁对联合国气候谈判进程进行重大改革，并指出大多数参与国都支持采取更有力的行动。
-
-在美国总统唐纳德·特朗普(Donald Trump)退出《巴黎气候协定》并着手退出联合国气候条约之后，美国未向COP31派出官方代表团。但由美国各州及地方领导人组成的一个联盟以非官方身份出席了会议。
-
-美国政府一直主张，国际气候协定给美国施加了不公平的财政和经济负担，同时却未能让其他主要排放方承担相应责任。特朗普总统将《巴黎气候协定》斥为“一项不公平、片面且坑人的协议”，并表示，“美国绝不会在自身工业遭受损害的同时，任由中国肆无忌惮地进行污染。”
-
-在题为《在国际环境协定中将美国置于首位》的第14162号行政命令中，特朗普写道，多边气候协定“将美国纳税人的资金输送给了那些并不需要、也不应获得财政援助的国家，这不符合美国人民的利益。” 行政令进一步指示，美国未来签署的任何能源或环境协议“不得给美国造成不当或不公平的负担”，也不得阻碍美国经济增长。
-
-近200个国家参加了此次会议；会议11月9日在安塔利亚(Antalya)开幕，持续时间超出了原定星期五结束的计划。
-
-拟议文本须在近200个国家达成共识后才能获得通过。
-
-此次失败标志着2009年哥本哈根峰会以来，各国首次未能在联合国年度气候大会上达成一项统领性的政治协议。
-
-尽管谈判破裂，此前做出的国际气候承诺依然有效。
-
-此次峰会11月9日在安塔利亚开幕，原定星期五结束，但谈判超出了预定时间，使其成为有记录以来持续时间最长的联合国气候峰会。

@@ -236,6 +236,22 @@
 
 
 ---
+### 國務院新聞辦舉行2027新年招待會
+
+*2026-12-16 22:52｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3a421df537fc12f5559926915c670efd.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 國務院新聞辦公室今日(16日)在中國國家博物館舉行2027年新年招待會。
+
+中外嘉賓認為，2026年，中國經濟穩健前行、向新向優，新質生產力加快發展，改革開放不斷深化，民生保障堅實有力，中國式現代化取得新的重大成就。中國不斷以自身新發展為世界提供新機遇，以開放合作惠及各國人民。
+
+中外嘉賓又表示，願意向世界講述鮮活生動的中國故事、分享中國的脈動與精彩，搭建中國與世界各國交流合作的橋樑。
+
+中外媒體界人士，中央和國家機關新聞發言人，部分外國駐華使節、國際組織代表，智庫專家學者等近 500人出席招待會。(黃彩嬋 林智文)
+
+
+---
 ### 中央宣講團到慕拉士政府服務中心調研
 
 *2026-12-16 22:16｜澳廣視 TDM（澳門廣播電視）*
@@ -614,17 +630,17 @@
 
 *2026-12-16 18:41｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5f325c86ea255a4424e774ae6b749fe0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5f325c86ea255a4424e774ae6b749fe0.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b7c0bf7274311f5f4082b103a5439582.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb7c0bf7274311f5f4082b103a5439582.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8fbc72b948a60c7a60bf7760b76d25a3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8fbc72b948a60c7a60bf7760b76d25a3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ab3fbc366e31941e851ecff980ce532a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fab3fbc366e31941e851ecff980ce532a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/496b68f0ed40e76d09c67ceeaae14f39.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F496b68f0ed40e76d09c67ceeaae14f39.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ab6008642d0bdb4f57b6a9dde2d090c4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fab6008642d0bdb4f57b6a9dde2d090c4.jpg&q=75"></div>
 
 (澳門電台消息) 第 2期“澳門青年醫生大灣區進修計劃”啟動，合作醫院由首期的 4間增加至 7間，衛生局期望藉計劃提升本澳青年醫生的專業技術能力與職業競爭力，擴闊發展空間。
 
@@ -642,7 +658,7 @@
 
 *2026-12-16 18:35｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9b99aeaf437c0a4c92697c608a3b2f33.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9b99aeaf437c0a4c92697c608a3b2f33.jpg&q=75"></div>
 
 (澳門電台消息) 外交部發言人郭嘉昆就中美關稅問題表示，中美雙方應當共同落實好兩國元首達成的重要共識，維護中美經貿關係穩定發展態勢。
 
@@ -654,17 +670,17 @@
 
 *2026-12-16 18:26｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9dc0989e612378bbd65dece9382b6d63.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9dc0989e612378bbd65dece9382b6d63.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7dd1fabd7df86516e3a689d7d655c118.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7dd1fabd7df86516e3a689d7d655c118.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f0d514757a16a01d0d7a7c88ab459d64.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff0d514757a16a01d0d7a7c88ab459d64.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7c6433f04032df37ccfdc69ad16187f9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7c6433f04032df37ccfdc69ad16187f9.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5fe9d450a587a8cdba32fbb20967c158.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5fe9d450a587a8cdba32fbb20967c158.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d9206b88bcef5f5889726ad124378272.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd9206b88bcef5f5889726ad124378272.jpg&q=75"></div>
 
 (澳門電台消息) 澳門產品設計協會舉行展覽，以可持續、在地文化材料為主題，期望發掘更多角度展示澳門元素。展期至明年 (2027年) 1月 10日。
 
@@ -678,19 +694,19 @@
 
 *2026-12-16 18:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f8446c9e45e4a274f35557b70087a7e7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff8446c9e45e4a274f35557b70087a7e7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4b49cab1ea8fa4b430e201ca45ae7b4c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4b49cab1ea8fa4b430e201ca45ae7b4c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3db09c4ed3166ecce8a3da408dd83561.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3db09c4ed3166ecce8a3da408dd83561.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c1793c3584b7e814997bcd63cb82a2dc.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc1793c3584b7e814997bcd63cb82a2dc.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c5c0fdc9d2e1d7f31c7a04b04783d0a0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc5c0fdc9d2e1d7f31c7a04b04783d0a0.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/28d7417d0c44cf89ad109b4a35d6ab66.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F28d7417d0c44cf89ad109b4a35d6ab66.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e0ac907a1ab99435247c00ef135292d3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe0ac907a1ab99435247c00ef135292d3.jpg&q=75"></div>
 
 (澳門電台消息) 聖誕及元旦長假期將至，司法警察局本月(12月)上旬開展為期 2週的防罪宣傳工作，透過在中、小學校門口設置防罪宣傳攤位，以及增設“精明防罪扭蛋機”互動遊戲，提醒青少年在歡度佳節時務必注意安全，遠離不法活動。
 
@@ -724,9 +740,9 @@
 
 *2026-12-16 18:06｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d10cf8e3af70b1716596693e3cfa86a2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd10cf8e3af70b1716596693e3cfa86a2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8b2f4bf7cb14f91d537efb3c61bec638.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8b2f4bf7cb14f91d537efb3c61bec638.jpg&q=75"></div>
 
 (澳門電台消息) 8個社團合辦教學設計獎勵計劃和中學生徵文比賽，希望透過“教材入校+教師專訓”方式，協助教師講好紅色故事，引導青年牢記革命歷史、厚植家國情懷。
 
@@ -738,7 +754,7 @@
 
 *2026-12-16 17:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d55a83816e6b2cec62114d4c122976be.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd55a83816e6b2cec62114d4c122976be.jpg&q=75"></div>
 
 (澳門電台消息) 中國紅十字會總會根據甘肅會寧地震災情和救援救助工作需求，今日 (16日)將應急響應級別提升至二級，統一部署向受災地區追加調撥救災物資，包括 250套折疊活動板房；賑濟家庭箱、應急燈、禦寒衣物等生活物資 1.33萬件套和 4萬盒自熱米飯，支持受災地區安置點建設及生活保障工作，保障受災群眾溫暖過冬。
 
@@ -750,7 +766,7 @@
 
 *2026-12-16 17:38｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6ad4a6ba601b2fe8674518fc76223e7b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6ad4a6ba601b2fe8674518fc76223e7b.jpg&q=75"></div>
 
 (澳門電台消息) 消費爭議調解及仲裁中心表示，1至 11月共立案 40宗，其中調解案件 12宗、仲裁案件 28宗。理事會主席邱潤華表示，中心 7月推出消費爭議調解及仲裁網上申請服務後，網上申請約佔總數 5成。中心未來會繼續加強宣傳，鼓勵更多市民使用網上服務，進一步提升服務效率和便民水平。
 
@@ -762,11 +778,11 @@
 
 *2026-12-16 17:26｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bbafb19922cb41c803e7cc0018b27396.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbbafb19922cb41c803e7cc0018b27396.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/93f7a2ddbe06f34923561cfc228b15e8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F93f7a2ddbe06f34923561cfc228b15e8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e5cc11907f5df5b2190498690e87ccd7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe5cc11907f5df5b2190498690e87ccd7.jpg&q=75"></div>
 
 (澳門電台消息) 校園綜合管理與電子學習平台“eClass”遭受惡意網絡攻擊，當局建議正使用相關系統的學校啟動應變機制。家長李小姐表示，已收到學校通知暫停使用“eClass”，改用班級群組發放通告及功課，但擔心個人資料外泄。另一名家長鄭小姐則表示，校方已暫時改用其他形式通知事項，她期望服務供應商加強網絡安全管理，保障小朋友個人私隱。
 
@@ -778,7 +794,7 @@
 
 *2026-12-16 17:08｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e477f738d85456a0e94b2223665fbe00.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe477f738d85456a0e94b2223665fbe00.jpg&q=75"></div>
 
 (澳門電台消息) 筷子基船澳街巴士站附近有貨車上貨物起火，司警調查後，拘捕涉案男外僱司機，他涉嫌吸煙後亂丟煙頭引致火警，司警並發現嫌疑人過職工作，交由相關部門跟進。
 
@@ -824,7 +840,7 @@
 
 *2026-12-16 16:48｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://cdn2.tdm.com.mo/uploads/attachment/2026-12/293c6b79ed99db31188430f909e29689.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F293c6b79ed99db31188430f909e29689.jpg&q=75"></div>
 
 (澳門電台消息) 治安警拘捕 2名內地男女，他們涉嫌在街上用假轉帳截圖詐騙途人 2,000元現金。
 
@@ -836,20 +852,8 @@
 
 *2026-12-16 16:42｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3097671a6f05cf1dbea54ba79f07aff5.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3097671a6f05cf1dbea54ba79f07aff5.jpeg&q=75"></div>
 
 (澳門電台消息) 在美國邁阿密舉行的 20國集團 (G20)領導人峰會上，俄羅斯外長拉夫羅夫強調，石油和天然氣管道同所有能源基礎設施一樣，必須得到可靠保護，免受制裁；其他非法干涉、恐怖襲擊和直接破壞行動，比如北溪管道事件不能再發生。
 
 在北京，外交部發言人郭嘉昆主持例行記者會，他在回應相關提問時表示，保護能源基礎設施是國際社會的共同責任，各方應該加強合作，保障國際能源通道安全暢通。(黃彩嬋 林智文)
-
-
----
-### 司警揭2內地漢涉誣告換錢黨搶劫
-
-*2026-12-16 16:24｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ea9e405bcd7711c72eef8ccb8b24be47.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 2名涉嫌詐騙換錢黨的內地男子，懷疑由於事敗而誣告對方搶劫，被司警調查後揭發。
-
-2名嫌疑人向司警報稱，週日 (13日)晚上在路氹城酒店客房被搶走 20多萬港元籌碼。司警調查後相信，嫌疑人與換錢黨相約到酒店房間不法匯兌，以 8.5萬元人民幣兌換 10萬港元籌碼，但嫌疑人收款後拒絕支付當中的 1.5萬港元籌碼，換錢黨隨後召來 5名內地人士到房內交涉，最終嫌疑人交出尾款，但事後心有不甘於是誣告對方。(蔡宛凌 林智文)

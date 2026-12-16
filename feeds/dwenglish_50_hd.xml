@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-16T14:03:00+00:00</updated>
+  <updated>2026-12-16T14:31:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-all-1573-rdf</id>
+    <title>Iran: How war and poverty are militarizing classrooms</title>
+    <updated>2026-12-16T14:31:00+00:00</updated>
+    <content type="html"><![CDATA[<p>As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.
+</p>]]></content>
+    <link href="https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-all-1573-rdf"/>
+    <summary>As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.</summary>
+    <category term="World"/>
+    <published>2026-12-16T14:31:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-all-1573-rdf</id>
+    <title>India-US trade deal: What's at stake for the Indian economy?</title>
+    <updated>2026-12-16T14:27:00+00:00</updated>
+    <content type="html"><![CDATA[<p>India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some remain wary of its potential impact.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-all-1573-rdf"/>
+    <summary>India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some remain wary of its potential impact.</summary>
+    <category term="World"/>
+    <published>2026-12-16T14:27:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-all-1573-rdf</id>
     <title>Cricket: Why IPL players are being poached by Pakistan</title>
@@ -154,6 +176,17 @@
     <published>2026-12-15T23:41:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.dw.com/en/afd-control-of-eastern-state-tests-postwar-consensus-in-germany/a-80229498?maca=en-rss-en-all-1573-rdf</id>
+    <title>AfD control of eastern state tests postwar consensus in Germany</title>
+    <updated>2026-12-15T22:06:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.
+</p>]]></content>
+    <link href="https://www.dw.com/en/afd-control-of-eastern-state-tests-postwar-consensus-in-germany/a-80229498?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.</summary>
+    <category term="World"/>
+    <published>2026-12-15T22:06:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-all-1573-rdf</id>
     <title>Israel's new PM Eisenkot stirs hopes, reservations across the region</title>
     <updated>2026-12-15T19:52:00+00:00</updated>
@@ -218,17 +251,6 @@
     <summary>Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's defense industry and the challenges facing a country whose longtime rulers have been voted out but whose new leaders have yet to take power.</summary>
     <category term="World"/>
     <published>2026-12-15T13:59:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/eu-greenlights-assisted-driving-software-for-musk-s-tesla/a-80229749?maca=en-rss-en-all-1573-rdf</id>
-    <title>EU greenlights assisted driving software for Musk's Tesla</title>
-    <updated>2026-12-15T13:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The technology takes over most driving functions but still requires a person to be behind the wheel. The EU decision comes despite repeated criticism from Tesla founder Elon Musk.
-</p>]]></content>
-    <link href="https://www.dw.com/en/eu-greenlights-assisted-driving-software-for-musk-s-tesla/a-80229749?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The technology takes over most driving functions but still requires a person to be behind the wheel. The EU decision comes despite repeated criticism from Tesla founder Elon Musk.</summary>
-    <category term="News"/>
-    <published>2026-12-15T13:30:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-all-1573-rdf</id>
@@ -537,27 +559,5 @@
     <summary>Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.</summary>
     <category term="News"/>
     <published>2026-12-11T04:01:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-all-1573-rdf</id>
-    <title>Jewish voices sound alarm as far-right AfD takes power in German state</title>
-    <updated>2026-12-10T15:11:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Jews in Germany have reacted to the Alternative for Germany's rise to power in Saxony-Anhalt with mounting concern, dwindling confidence and cynicism.
-</p>]]></content>
-    <link href="https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Jews in Germany have reacted to the Alternative for Germany's rise to power in Saxony-Anhalt with mounting concern, dwindling confidence and cynicism.</summary>
-    <category term="Germany"/>
-    <published>2026-12-10T15:11:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/guggenheim-abu-dhabi-opens-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf</id>
-    <title>Guggenheim Abu Dhabi opens after two decades in the making</title>
-    <updated>2026-12-10T13:41:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally opens. It is part of the Emirates' push to change its conservative image.
-</p>]]></content>
-    <link href="https://www.dw.com/en/guggenheim-abu-dhabi-opens-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally opens. It is part of the Emirates' push to change its conservative image.</summary>
-    <category term="Culture"/>
-    <published>2026-12-10T13:41:00+00:00</published>
   </entry>
 </feed>

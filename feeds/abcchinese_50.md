@@ -612,7 +612,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 墨尔本并非第一次被称为“小哥谭”或“犯罪之都”。每当发生严重暴力袭击，这类说法常常会在社交媒体上再度浮现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F040cf680915f75b3557ce8c676c13844&q=75" alt="A memorial covered with bouquets of flowers, candles and handwritten messages."></div><p align="center"><em>A memorial covered with bouquets of flowers, candles and handwritten messages.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F040cf680915f75b3557ce8c676c13844&q=70" alt="A memorial covered with bouquets of flowers, candles and handwritten messages."></div><p align="center"><em>A memorial covered with bouquets of flowers, candles and handwritten messages.</em></p>
 
 有的人将墨尔本称为“犯罪之都”。 ( ABC News: Jason Fang )
 
@@ -3090,7 +3090,7 @@ Winter Olympic Games
 
 就在同一个月，中国官媒称，澳大利亚国家情报机构人员在当年6月26日凌晨“突袭”搜查中国驻澳记者住所，并进行了长时间盘问，之后还带走了中国记者的工作电脑、手机、移动U盘和文字手稿等物品。新华社称，澳情报人员要求中方记者对此次行动对外“保密”。
 
-<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/bc3179b3c504d4fb85e431e3c70e7b4c?w=800&ssl=1&quality=75" alt="moody image of 50- and 100-dollar notes laid out over bank statements"></div><p align="center"><em>moody image of 50- and 100-dollar notes laid out over bank statements</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbc3179b3c504d4fb85e431e3c70e7b4c&q=75" alt="moody image of 50- and 100-dollar notes laid out over bank statements"></div><p align="center"><em>moody image of 50- and 100-dollar notes laid out over bank statements</em></p>
 
 澳大利亚的亿万富翁人数达到历史新高。 ( ABC News: Sharon Gordon )
 

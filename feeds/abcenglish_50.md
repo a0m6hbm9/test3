@@ -1,3 +1,13 @@
+### Militants launch deadly attack in Pakistan days after killing an Australian
+
+*2026-12-16 14:46*
+
+The same separatist militant group which struck the Barrick project site earlier this month has claimed responsibility for the latest attack which Pakistan's army says killed 10 civilians.
+
+標籤：Terrorist Attacks
+
+
+---
 ### Far-right British activist avoids jail for harassing journalists
 
 *2026-12-16 13:40*
@@ -235,13 +245,3 @@ A rare investigative report by a Shanghai state media platform has renewed conce
 The annual listing showing how much members money superannuation funds outlay to spruik their schemes.
 
 標籤：Superannuation、Advertising and Marketing Industry、Ethical Investment、Economic Trends and Indicators
-
-
----
-### Christmas Day weather forecast for each Australian city
-
-*2026-12-16 06:14｜Tom Saunders*
-
-A strong high pressure system this Christmas will control the weather across southern states, while a monsoon could arrive for the first time this wet season over the north.
-
-標籤：Weather Forecasts、Weather Phenomena、Christmas

@@ -30,7 +30,7 @@
 
 *2026-12-16 17:07｜更新：2026-12-16 17:52｜姜宜菁*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_0_C20261216000171.jpg?w=800&ssl=1&quality=75" alt="雲林縣斗六市長選舉驗票16日展開，法院派出14組共60名人力針對84個票匭、近6萬票逐一檢視。中央社記者姜宜菁攝 115年12月16日"></div><p align="center"><em>雲林縣斗六市長選舉驗票16日展開，法院派出14組共60名人力針對84個票匭、近6萬票逐一檢視。中央社記者姜宜菁攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_0_C20261216000171.jpg&q=75" alt="雲林縣斗六市長選舉驗票16日展開，法院派出14組共60名人力針對84個票匭、近6萬票逐一檢視。中央社記者姜宜菁攝 115年12月16日"></div><p align="center"><em>雲林縣斗六市長選舉驗票16日展開，法院派出14組共60名人力針對84個票匭、近6萬票逐一檢視。中央社記者姜宜菁攝 115年12月16日</em></p>
 
 （中央社記者 姜宜菁 雲林縣16日電）雲林縣斗六市長選舉驗票今天展開，法院派出14組人力針對84個投開票所、近6萬張選票逐一檢視，藍綠票數差距拉近。藍營稱未翻盤；綠營指出，待法院公布票數，再考慮是否要司法訴訟。
 
@@ -66,7 +66,9 @@
 ---
 ### 九合一落幕　賴清德：密切掌握境外勢力訊息操作
 
-*2026-12-16 16:20｜更新：2026-12-16 16:42｜陳俊華*
+*2026-12-16 16:20｜更新：2026-12-16 22:44｜陳俊華*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x877_wmky_484317304964_202611280257000000.jpg&q=75" alt="圖為身兼民進黨主席的總統賴清德。（中央社檔案照片）"></div><p align="center"><em>圖為身兼民進黨主席的總統賴清德。（中央社檔案照片）</em></p>
 
 （中央社記者 陳俊華 、謝怡璇台北16日電）兼任民進黨主席的總統賴清德今天表示，九合一選後境外訊息操弄並未停歇，仍透過假帳號反串，製造台灣內部矛盾；政府將密切掌握境外勢力的訊息操作情勢，盼所有黨公職保持高度警覺、關注情勢發展。
 
@@ -166,7 +168,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -292,7 +294,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -306,83 +308,11 @@
 
 
 ---
-### 中信金併安泰銀　金管會：非傳統架構收件後依法審查
-
-*2026-12-16 21:15｜更新：2026-12-16 22:19｜高華謙*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_743622979209_202504240159000000.jpg?w=800&ssl=1&quality=75" alt="對於中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員16日表示，目前還沒收到申請案，相關細節仍要待業者送件後再依相應法規審查。（中央社檔案照片）"></div><p align="center"><em>對於中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員16日表示，目前還沒收到申請案，相關細節仍要待業者送件後再依相應法規審查。（中央社檔案照片）</em></p>
-
-（中央社記者 高華謙 台北16日電）中信金控與安泰銀行今天共同宣布，中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員表示，私募股份買賣搭配現金股份轉換，並非傳統併購架構，目前還沒收到申請案，相關細節仍要待業者送件後，再依相應法規審查。
-
-中信金控與安泰銀行今天舉行記者會宣布，中信金決議以310億元取得安泰銀全數股權，交易包含兩部分，隆力集團將以每股現金8.43812元出售持有的39.2%私募股份給中信金控；另外，中信金控以每股現金20.6元取得安泰銀行剩餘所有股權。雙方將於明年3月12日召開股東會，審議通過本案，並待主管機關核准後生效。
-
-針對中信金併購安泰銀所涉法規與審查原則，金管會官員指出，目前還沒收到申請案，相關細節仍要待業者送件後，再依相應法規審查，但所有併購案都要符合4項原則，包括符合法規、具備併購綜效，以及兼顧員工權益保障與金融市場穩定。
-
-金管會官員表示，私募股份買賣搭配現金股份轉換，並非傳統併購架構，過去較少見，且兩者涉及法規也不同，目前還不清楚業者實際將如何執行。
-
-至於是否涉及同股不同價，金管會官員指出，因涉及私募普通股與一般普通股，兩者發行方式本來就不同，價格較難直接比較。（編輯：楊蘭軒）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：隆力集團、安泰銀行、金管會、中信金控
-
-
----
-### 韓國晶片工程師據報遭中國判刑　涉間諜罪判8年
-
-*2026-12-16 22:06｜洪培英*
-
-（中央社北京16日綜合外電報導）一名韓國晶片工程師的女兒告訴路透社，她父親今天遭中國法院以間諜罪判處8年徒刑。這名工程師曾任職三星電子，後來轉赴中國記憶體晶片製造商長鑫存儲工作。
-
-路透社報導，這名韓國工程師僅以姓氏南（Nam，音譯）對外公布，他於2023年底遭拘留。當年中國擴大的反間諜法生效後，他是已知首批遭中國拘留的外國人士之一。
-
-他的女兒在法院旁聽。她表示，法院指出，這名工程師涉嫌向韓國情報機構一名官員提供有關長鑫存儲的資訊，包括組織架構圖及部分員工姓名。
-
-她指出，父親在長鑫存儲擔任經理，但無法接觸關鍵資訊。
-
-2016年左右，有一批韓國工程師離開三星電子（Samsung Electronics）並加入長鑫存儲，他是其中之一。他先前已在三星電子任職約20年。
-
-他的女兒表示，安徽省合肥市法院也對他處以10萬人民幣（約新台幣50萬元）罰款。
-
-路透社無法獨立查證這項判決。間諜案件通常基於國家安全理由，以不公開方式審理。（編譯： 洪培英 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：長鑫存儲、三星電子、中國
-
-
----
 ### 中信金併安泰銀　銀行合併基礎資產規模躍國銀第一
 
-*2026-12-16 22:05｜更新：2026-12-16 22:17｜蘇思云*
+*2026-12-16 22:05｜更新：2026-12-16 22:23｜蘇思云*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250514%2F1200x800_wmky_788944550033_202408270055000000.jpg&q=75" alt="中信金控16日通過將以新台幣310億元取得安泰銀行所有股權，中信銀行與安泰銀行預計將合併，合併後，銀行若以合併基礎計算，中信金資產規模將躍業界第一。圖為台北市南港區中國信託金融園區外觀。（中央社檔案照片）"></div><p align="center"><em>中信金控16日通過將以新台幣310億元取得安泰銀行所有股權，中信銀行與安泰銀行預計將合併，合併後，銀行若以合併基礎計算，中信金資產規模將躍業界第一。圖為台北市南港區中國信託金融園區外觀。（中央社檔案照片）</em></p>
 
 （中央社記者 蘇思云 台北16日電）中信金控今天通過將以新台幣約310億元取得安泰銀行所有股權，中信銀行與安泰銀行預計2028年中合併，銀行若以合併基礎計算，資產規模將躍業界第一，超過台灣銀行。至於併購是否可能影響股利，中信金表示，現金增資與股利脫鉤，不會受到影響。
 
@@ -408,7 +338,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -422,59 +352,29 @@
 
 
 ---
-### 今彩539第115303期　頭獎1注中獎
+### 中信金併安泰銀　高麗雪：併購買到時間、快速擴張分行
 
-*2026-12-16 22:04*
+*2026-12-16 22:38｜蘇思云*
 
-今彩539第115303期 頭獎1注中獎
+（中央社記者 蘇思云 台北16日電）金融業併購案年底再添一樁，中信金今天宣布以約新台幣310億元併購安泰銀行。中信金總經理高麗雪表示，中信銀有迫切增加分行的需求，若循正常程序緩不濟急，此次併購案買到時間，讓中信銀短時間內可增加50家分行。
 
-（中央社台北16日電）今彩539第115303期開獎，中獎號碼38、30、27、34、39；派彩結果，頭獎1注中獎，可得獎金新台幣800萬元。
+中信金控今天晚間宣布以310億元取得安泰銀行所有股權，首創「同股不同價」交易模式，其中，安泰銀行大股東隆力集團以每股現金8.43812元出售39.2%私募股份，以及中信金以每股現金20.6元、溢價20%取得剩餘60.8%股權。
 
-3星彩中獎號碼821，壹獎129注中獎，每注獎金5000元。
+中信金今天晚間召開併購記者會，外界關注此次併購過程與策略。高麗雪表示，此次股份轉換案討論始於今年6月，中信金透過盡職調查、實地查核，最後出價，中間主要透過賣方的顧問高盛集團洽談，並未直接接觸安泰銀股東。
 
-4星彩中獎號碼8446，壹獎16注中獎，每注獎金5萬元。
+中信金近年積極併購，包括曾有意公開收購新光金，也曾投標保德信投信、三商美邦人壽但並未成功，外界關注，此次中信金以310億元併購安泰銀行，是否頗有「勢在必得的決心」。
 
-實際中獎獎號及派彩內容，以台彩公司公布為準。1151216
+高麗雪表示，並沒有「勢在必得」，皆有完整進行盡職調查，同時考量希望一次性取得安泰銀100%股權與50家分行的價值，最後出價310億元。
 
----
+高麗雪指出，過去國票金2021年擬以現金加上特別股方式，以約337億元併購安泰銀，這次中信金出價310億元，股價淨值比約0.86倍，考量未來分行創造的價值，「我們覺得（價格）還蠻合理」。
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+高麗雪進一步分享併購考量，她表示，中信銀行平均分行來客數與平均服務客戶數，都是同業1.5倍到1.6倍，中信有迫切需求，希望快速增加分行數目，如果循正常程序，1年可能最多增加2家分行，有些緩不濟急。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+她認為，此次併購案買到時間，讓中信銀短時間可增加50家分行，後續當然也會優化與調整部分據點。整體而言，對中信銀增加很大空間，提供客戶服務也有較大彈性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+她表示，此案相對成熟時有向金管會報告，盼得到祝福。中信金近期持續在市場上尋找併購對象，並非突然看到，長期策略就是以銀行為主，希望銀行與非銀行的獲利比重為7比3。
 
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台彩公司、今彩539、4星彩、3星彩
-
-
----
-### 跨入AI賽道　台鋼謝裕民：全力前進拚彎道超車
-
-*2026-12-16 21:51｜潘智義*
-
-（中央社記者 潘智義 台北16日電）台鋼集團會長謝裕民表示，集團雖然較慢跨入人工智慧（AI）領域，也不像有些企業集團採取併購模式，加速建構AI事業的速度，但既然進入賽道就一定全力前進，甚至彎道超車。
-
-台鋼集團今天舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，謝裕民會後受訪時指出，集團旗下友訊負責集團AI產品的整合、銷售，因已布局全球，不奢望接獲大型雲端服務供應商訂單，但很多新興市場國家的主權AI、企業AI都可成為客戶。
-
-謝裕民接受中央社記者採訪時表示，雖然台灣許多大型科技集團已出貨給國際知名雲端服務供應商（CSP），但台鋼集團鎖定相對小很多的企業AI客戶，尤其AI也像半導體摩爾定律逐年降價，未來AI可望PC化（人工智慧個人電腦化），一定會有商機。
-
-謝裕民說，AI資料中心需要800G以上高速網通產品，但一般企業根本不需要那些高階產品；企業只需要合適且閉環、能確保資訊安全的AI資料中心，不必像跨國大集團使用的AI資料中心規模。
-
-他以中華職棒的台鋼雄鷹隊為例，已使用企業AI，提供對戰、球員訓練及球探等3大系統，只需使用小型機櫃即可運作，AI晶片也是夠用就好，不需要GB200、GB300，成本太高了。
-
-謝裕民說，台鋼集團擁有職棒球隊、電商、餐飲等事業，最適合訓練AI，提供需要的企業。企業擁有「自己的AI」，有算力又閉環，等於有屬於自己的專家，天天訓練，「一定最了解我，也不會叛變」；反之，若用「公眾算力，等於把自家資料、研究送給大家使用。
-
-他指出，3年前大家談AI，並沒想到現在會這麼普遍使用，將來一定會更普及；畢竟AI不只先進國家使用，落後國家也必定會大量使用，就像當初發明電力，不限先進國家使用一般，AI將來的商機可期。在產業競爭下，AI將來必定遍地開花，
-
-他強調，不是找最貴的AI算力，而是找最有經濟價值的AI算力，最恰當的大型語言模型（Large Language Model，LLM）。台鋼集團跨域很大，正可滿足AI訓練所需，客戶向台鋼集團買硬體、AI算力、大型語言模型、人工智慧邊緣運算（AI Edge），便可直接透過對話互動，這將是一個便宜又好用的AI。（編輯：張良知）1151216
+中信金也提到併購安泰銀行的4大策略目的，第一，可提升分行價值，希望透過本次合併取得50家分行，合計國內據點將達210家分行，提升業務成長機會；第二為增加客戶基盤，擴大個人與中小企業客群；第三為維持市場領先地位，兩銀行合併後，合併總資產約8.1兆元，放款增加至4.97兆元，存款與匯款也增至6.76兆元；第四為擴充人力資本，也會保障既有安泰銀行員工的工作權益。（編輯：楊蘭軒）1151216
 
 ---
 
@@ -492,29 +392,29 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：光通訊、摩爾定律、友訊、人工智慧、台鋼雄鷹、謝裕民、台鋼集團、工研院
+標籤：隆力集團、安泰銀行、高麗雪、中信金控
 
 
 ---
-### 台鋼跨AI光通訊市場看好主權AI　新產線2028年放量
+### 國安基金：提高基金規模確有必要　建議增至1兆元
 
-*2026-12-16 21:51｜潘智義*
+*2026-12-16 22:33｜呂晏慈*
 
-（中央社記者 潘智義 台北16日電）台鋼集團啟動「台鋼3.0」策略，攜手工研院簽署產研合作案，台鋼集團會長謝裕民看好AI PC、主權AI商機，並整合旗下公司切入AI光通訊一條龍供應鏈。台鋼集團旗下友訊執行長張家瑞指出，AI光通訊新產線預計明年3月底完成試量產。
+（中央社記者 呂晏慈 台北16日電）立法院財政委員會明天將舉行「國家金融安定基金設置及管理條例修法」公聽會，國安基金管理委員會今天表示，提高基金規模確有必要，建議將可運用資金總額提高至新台幣1兆元。
 
-謝裕民表示，揮軍AI光通訊市場，恐怕近一兩季都沒有明顯營收貢獻，但他看好主權AI，且AI將來可望PC化，帶來龐大商機；張家瑞指出，集團跨入AI光通訊領域，新產線預計明年3月底完成試量產，第2季統一由友訊送樣，第3至第4季初小量出貨，2028年初放量。
+國安基金透過書面報告表示，台灣資本市場為淺碟市場，易受國際政經不確定因素衝擊而大幅波動。今年年11月底上市櫃公司市值達新台幣143.22兆元，為全球第7大，亦為民國89年成立時的15.57倍。
 
-台鋼集團今天舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，張家瑞說明，台鋼集團新設AI光通訊產線要到2028年才放量，儘管暫居領先的網通業者已推出800G、1.6T產品，但全球大型雲端服務供應商（CSP）的AI資料中心才用到100G，至多到200G，台鋼也不是非要出貨給大型雲端服務供應商，而是鎖定企業AI，或新興市場國家的主權AI及企業主權AI，例如友訊子公司已在印度掛牌上市，印度市場也需要AI資料中心。
+國安基金說明，截至今年11月底，上市櫃股票日均成交金額為1兆2162億元，較89年大幅增加1兆1025億元；且外資持股比率持續攀高，截至今年11月底高達47.05%，較89年底增加38.61個百分點，影響力日鉅。
 
-台鋼集團宣布與工研院合作，揮軍AI光通訊市場，整合旗下友訊、友勁科技、鑫永洋科技、聯合光纖通信，以及未來擬改名為台鋼量子科技的久陽精密等5家上市櫃公司，發表全台首個「AI光通訊一條龍生態系」，搶攻企業主權AI與非紅供應鏈商機。
+國安基金指出，國安基金現行操作規模欲發揮安定股市功能，極具挑戰，提高基金規模確有必要。
 
-友訊科技董事長郭金河強調，集團藉由與工研院合作加速技術商品化，再由友訊擔任產品整合及全球通路樞紐，透過D-Link品牌遍及45國、94個營運據點，從單一產品銷售、軟體服務到整體方案交付，擴大國際接單戰力。
+不過，國安基金也表示，目前尚在執行護盤任務，不宜主動提案修法，但就立法委員提案增加國安基金規模，反映國際政經情勢日趨複雜、台股整體現況及國安基金執行任務等現實考量，有助強化國安基金中長期因應市場波動及維護股市穩定的能力。
 
-在產業鏈布局上，久陽跨足半導體晶片設計，以單顆量子點梳狀雷射晶片提供多波長光源，降低系統功耗；聯光通從MPO多芯光纖連接器延伸至高密度FAU光纖陣列單元及光學插拔連接技術；鑫永洋專攻高速光模組研發與台灣製造，推進400G、800G、1.6T及採用薄膜鈮酸鋰等先進材料的光模組。
+國安基金說明，建議將國安基金可運用資金總額提高至1兆元，但仍尊重立法院審議結果，並配合辦理相關作業，以提升國安基金執行任務的量能。
 
-友勁以網通設備製造為基礎，提供100G至800G高速交換機及機櫃，並推進1.6T及近封裝光學交換機研發。久陽透過量子點雷射設計驗證與關鍵技術開發，建立高階雷射光源晶片研發與原型驗證能力。
+另針對立委提案刪除國安基金財源中，向金融機構及政府4大基金借款限額部分，國安基金說明，考量國安基金向政府四大基金借用金額若無額度限制，恐導致這類基金借用額度處於不確定狀態，影響其財務運作效能。
 
-聯光通進行光學插拔連接器開發與試產線建置評估，強化高階光互連開發能力；鑫永洋則透過高速光電元件量測與產業分析、200G光通訊測試與光模組技術導入兩項合作，提升高速光模組開發與驗證能力。（編輯：楊凱翔）1151216
+國安基金表示，因此建議維持現行最高額度3000億元的規定，並將提高的額度全數置於金融機構借款的最高限額。（編輯：楊凱翔）1151216
 
 ---
 
@@ -532,13 +432,195 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：張家瑞、友訊、謝裕民、台鋼集團、工研院
+標籤：國安基金、台股、立法院財政委員會
+
+
+---
+### 尼泊爾證實：8月洪災造成4627人死亡或失蹤
+
+*2026-12-16 22:27｜洪培英*
+
+尼泊爾證實：8月洪災造成4627人死亡或失蹤
+
+（中央社加德滿都16日綜合外電報導）尼泊爾國家災害管理當局今天表示，8月發生的嚴重洪災造成4627人死亡或失蹤，修正這起被列為尼泊爾最嚴重自然災害之一的傷亡數字。
+
+尼泊爾國家災害管理機關發言人今天告訴法新社：「目前確認的死亡人數總計為4027人。」
+
+這項數字包括112名遺體已確認身分的罹難者，以及先前列為失蹤、12月初正式宣告死亡的3915人，其中包括623名外籍人士。
+
+此外，當局正在辦理另外541人的死亡宣告程序，其中包括38名外籍人士。當局也正在蒐集另外59名被認為失蹤的外籍人士的相關資料。（編譯：）1151216
+
+尼泊爾8月冰河洪災 當局正式宣告3915名失蹤者罹難
+
+尼泊爾洪災已奪逾1400人命 當局擬宣告數千失蹤者死亡
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：洪災、尼泊爾
+
+
+---
+### 美國11月零售銷售基本持平　符合市場預期
+
+*2026-12-16 22:26｜陳彥鈞*
+
+美國11月零售銷售基本持平 符合市場預期
+
+（中央社華盛頓16日綜合外電報導）美國政府今天公布報告顯示，11月零售銷售數據與前一個月相比基本維持不變，並符合市場預期。
+
+美國商務部數據指出，11月零售銷售額跟前一個月相比基本持平，若剔除汽車經銷商和加油站的銷售額後，零售銷售成長0.7%。
+
+美國11月零售銷售之所以持平，是因為汽油價格下跌抑制加油站收入，抵銷了其他消費領域的強勁成長。
+
+美國商務部報告還寫道，10月零售銷售的月增幅從0.2%小幅上修至0.3%。（編譯：）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國商務部、加油站
+
+
+---
+### 中國甘肅規模5.8地震釀62死　港媒：折射發展中國家底色
+
+*2026-12-16 22:24｜更新：2026-12-16 22:35｜廖文綺*
+
+（中央社台北16日電）中國甘肅省白銀市會寧縣14日清晨發生規模5.8地震，至少造成62人死亡，147人受傷。港媒指出，這場地震的傷亡人數「很不正常」，小震大災主因在於當地還有許多不耐震的土坯房，卻無力改建，折射出中國發展中國家底色。
+
+香港01在15日刊出題為「傷亡數字折射出中國的發展中國家底色」的文章，其中指出，甘肅地震規模5.8，卻奪走62條命，「這個比例很不正常」。文章舉例，日本福島縣2024年3月15日發生規模5.8地震，最大震度5弱，傷4人，亡0人；台灣花蓮2024年4月3日發生規模7.1大地震，全台18人死亡、1155人受傷。
+
+文章說，雖然甘肅會寧是淺層地震，震源深度僅10公里，但日本同級別的地震，不少深度也僅10幾公里，傷亡依然是零到個位數。
+
+文章指出，甘肅地震造成這麼多傷亡，原因在於地震倒塌的多是不具備抗震等級的磚瓦房，有些甚至是土坯房。這種房屋沒有圈梁、構造柱，牆與牆之間沒有拉結，在地震搖晃下容易倒塌，掉落的土塊及屋頂極易造成死傷。
+
+而甘肅會寧至今還有成片不抗震的土坯房，主要是因當地經濟狀況落後。
+
+文章說，甘肅會寧直到2020年才脫貧，是中國最後一批脫貧「摘帽」的地方。當地農村居民人均可支配收入在2025年約人民幣1.3萬元（約新台幣6.4萬元），是中國全國居民平均水準的3成、全國農村平均的一半左右，「要拿出十幾萬、幾十萬蓋一棟帶圈梁構造柱的磚混房，並不是每個家庭都能承受」。
+
+據港媒明報報導，中國媒體「南方週末」15日早晨發布題為「5.8級地震與62人死亡：大雪、土坯房與沉睡的村莊」的報導，揭露震區普遍居住的土坯房年久失修、出現裂縫，卻無法獲批當局「危房改造」補助金。但這則報導昨天下午已被下架。
+
+據南方週末報導，有會寧縣村民表示家中土坯房建於20多年前，早已出現裂縫。幾年前他曾申請村裡「危房改造」計畫，若獲批准最高可獲1萬元補助，卻被指房屋「未達標」遭拒。他的兄長在這次地震中遭埋，房子也已住不了人。
+
+香港01的報導還指出，中國全國人大常委會2018年的執法檢查報告認為，農村「眾多農居還沒有達到抗震設防要求」，四川涼山等地「仍有超過50%的農村房屋未經抗震改造」，「極易造成小震大災」。
+
+文章觀察全球其他地方的地震死傷人數，認為民居結構、抗震改造覆蓋度，才是決定傷亡規模的關鍵，這與當地人民收入和經濟社會發展水準相關。文章指出，中國還有大量西部、中西部縣市農村，居民收入仍然很低，發展仍是中國最重要的任務之一。（編輯： 廖文綺 /馮昭）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：甘肅地震、香港01
+
+
+---
+### 96自由車聯賽台東站週末登場　李廷威力拚守住冠軍橘衫
+
+*2026-12-16 22:14｜陳容琛*
+
+（中央社記者 陳容琛 台北16日電）第6屆96自由車聯賽年度封關台東站將於19日、20日登場，其中，男子菁英組部分，目前身穿象徵年度總排名領先冠軍橘衫的李廷威，將力拚守住96聯賽年度冠軍寶座。
+
+115年全國自由車公路錦標賽暨國手選拔暨96聯賽台東站，將於19日、20日舉行，今年96聯賽與中華民國自由車協會持續深化合作，除了將國手選拔積分制度融入聯賽，而且把全國自由車公路錦標賽納入96聯賽年度總積分。
+
+根據自由車協會公布的競賽規程，全國自由車公路錦標賽已正式登錄為國際自由車總會（UCI）國家錦標賽（Class CN），符合資格的選手可依規定取得UCI積分，賽事成績也將作為2027年亞洲自由車公路錦標賽暨青年公路錦標賽、國際自由車環台公路大賽及其他國際公路賽國家代表隊的重要遴選依據。
+
+自由車協會副秘書長李莉加受訪時指出，透過與96聯賽深化合作，不僅使國手選拔機制更加完整，也能藉由不同地形與競賽型態，更全面地檢視選手的競技能力，同時讓教練團更能針對不同環境條件下達多元戰術。
+
+其中，今年在96聯賽武嶺站拿到男子菁英組亞軍的李廷威，積分重新計算後穿上冠軍橘衫，如今他將於年度封關的台東站亮相，目標守住年度冠軍頭銜。李廷威也肯定國手選拔積分制度改革，多站積分制度讓選手擁有更多展現實力的機會，透過高強度賽事磨練戰術與團隊合作能力。（編輯：管中維）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：李廷威、台東站
+
+
+---
+### 李四川小內閣確定19日公布　侯團隊多人可望留任
+
+*2026-12-16 22:10｜王鴻國*
+
+李四川小內閣確定19日公布 侯團隊多人可望留任
+
+（中央社記者新北16日電）新北市長當選人李四川將於12月25日正式宣誓就職，據了解，小內閣人事名單將於19日公布。在強調接棒推動市政下，市長侯友宜團隊中的副市長劉和然等多人可望留任。
+
+新北市府小內閣人事布局已進入最後拍板階段。人事名單確定將於19日透過書面新聞稿正式發布，當天不另行舉辦記者會，所有小內閣人選將於25日就職典禮當天公開亮相。
+
+市長侯友宜團隊「變動不大」，包括副市長劉和然等侯團隊多人可望留任。至於台灣民眾黨主席黃國昌及台北市副市長張溫德是否轉任新北市副市長，李四川團隊內部暫不回應。（編輯：蕭博文）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：侯友宜、李四川、劉和然、新北市、黃國昌、張溫德
 
 
 ---
 ### Erebor銀行與國合會簽合作協議　助引進美國民間資本
 
-*2026-12-16 21:46｜楊堯茹*
+*2026-12-16 21:46｜更新：2026-12-16 22:36｜楊堯茹*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1223x900_wmkn_0_C20261216000230.jpg&q=75" alt="Erebor銀行創辦人拉奇（Palmer Luckey，中）、共同創辦人暨董事長赫希曼（Jacob Hirshman，左）及國合會秘書長黃玉霖（右）於日前共同簽署策略夥伴合作協議。（國合會提供）中央社記者楊堯茹傳真 115年12月16日"></div><p align="center"><em>Erebor銀行創辦人拉奇（Palmer Luckey，中）、共同創辦人暨董事長赫希曼（Jacob Hirshman，左）及國合會秘書長黃玉霖（右）於日前共同簽署策略夥伴合作協議。（國合會提供）中央社記者楊堯茹傳真 115年12月16日</em></p>
 
 （中央社記者 楊堯茹 台北16日電）國合會表示，與美國Erebor銀行簽署策略夥伴合作協議，盼協助國合會就特定發展計畫規劃引進美國民間資本，此夥伴關係旨在為各國提供有別於中國支持的基礎建設投資之替代方案，以降低各國的戰略依賴。
 
@@ -576,7 +658,9 @@
 ---
 ### 黃國昌證實與盧秀燕見面　歡迎管中閔加入民眾黨
 
-*2026-12-16 21:20｜曾以寧*
+*2026-12-16 21:20｜更新：2026-12-16 22:39｜曾以寧*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x800_wmky_826863434753_202612060003000000.jpg&q=75" alt="圖為民眾黨主席黃國昌12月6日出席民主治理與青年政策倡議論壇。（中央社檔案照片）"></div><p align="center"><em>圖為民眾黨主席黃國昌12月6日出席民主治理與青年政策倡議論壇。（中央社檔案照片）</em></p>
 
 （中央社記者 曾以寧 、張璦台北16日電）民眾黨2028年選戰布局受關注，黨主席黃國昌今天說，他上週與台中市長盧秀燕會面，未來不排除跟國民黨合作，但目前兩黨聯繫窗口處於歇業狀態。他也表示，非常歡迎前台大校長管中閔加入民眾黨。
 
@@ -614,53 +698,11 @@
 
 
 ---
-### 藍黨團決議明年3月中旬前提總統參選人　最大誠意推藍白合
-
-*2026-12-16 20:12｜更新：2026-12-16 21:15｜黎婧*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1199x900_wmky_0_C20261216000215.jpg&q=75" alt="國民黨立法院黨團16日召開九合一選後首次黨團大會並發表共同聲明，主張國民黨必須在2027年3月中旬前完成2028年總統參選人提名，並以最大誠意與善意推動藍白合作，共同推出最有勝選機會的總統、副總統參選人。中央社記者黎婧攝 115年12月16日"></div><p align="center"><em>國民黨立法院黨團16日召開九合一選後首次黨團大會並發表共同聲明，主張國民黨必須在2027年3月中旬前完成2028年總統參選人提名，並以最大誠意與善意推動藍白合作，共同推出最有勝選機會的總統、副總統參選人。中央社記者黎婧攝 115年12月16日</em></p>
-
-（中央社記者 黎婧 台北16日電）國民黨立法院黨團今天發表決議聲明，國民黨必須在2027年3月中旬前完成2028年總統參選人提名，由其決定不分區立委提名名單及排序，並以最大誠意與善意推動藍白合作，共同推出最有勝選機會的總統、副總統參選人。
-
-國民黨團今天召開九合一選後首次黨團大會，黨團總召傅崐萁表示，這次九合一是近20年最艱困選戰，國民黨要深自檢討，立院黨團更要勇敢向前，盼贏回2028年大選，贏回兩岸和平及台灣的安定、幸福與發展。
-
-傅崐萁說，國民黨沒有原地踏步與憂傷的時間，必須即刻振作，盡快推動2028年藍白合並推出總統參選人。
-
-傅崐萁表示，黨團將邀請可能的總統參選人到立院座談，向黨籍立委清楚說明對國家、人民及黨的承擔，以及未來發展方向；黨團也願意提供平台，讓全國民眾了解這些人選，並全力支持。
-
-媒體詢問邀請名單，傅崐萁回應，不論是自願前來或受邀的人選，黨團都會集思廣益，「絕對不會有漏網之魚」。至於總統參選人是否一定要是黨主席，傅崐萁說，歡迎有意參選者，也盼勇於承擔的人盡快站出來。
-
-黨團書記長許宇甄宣讀以「台灣必須贏」為題的共同聲明表示，台灣民主沉淪、憲政失序、司法失信、兩岸兵凶戰危，面對民進黨的傲慢與專斷，2028年實現政黨輪替是所有在野黨的共同使命與責任；國民黨身為最大在野黨，更應承擔最大責任。
-
-聲明主張，在野必須合作、藍白必須合作。任何個人或政黨的利益都不能凌駕台灣利益。國民黨應以最大的誠意與善意，推動藍白合作，建立公平、公正、公開的合作機制，共同推出最有勝選機會的總統、副總統參選人，絕不能讓2024年在野分裂的遺憾再度重演。
-
-聲明提到，提名必須從速、整合必須從早。2028年總統選舉萬分艱難，參選人必須有充裕時間籌組團隊、深入基層及整合在野；時間是勝選最寶貴的資產，國民黨必須在2027年3月中旬前完成總統參選人提名，歡迎黨內菁英踴躍承擔。
-
-聲明主張，權責必須相符，總統參選人應有組隊權。國民黨總統參選人正式獲提名後，應由其決定不分區立委提名名單及排序，再依黨內程序完成提名。（編輯：林克倫、林興盟）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：許宇甄、國民黨、立法院黨團、傅崐萁
-
-
----
 ### 民眾黨團：沈伯洋校外任理事長　籲台北大學提供兼職等資料
 
-*2026-12-16 20:54｜曾以寧*
+*2026-12-16 20:54｜更新：2026-12-16 22:49｜曾以寧*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_946830003632_202010240120000000.jpg&q=75" alt="圖為時任台灣民主實驗室理事長沈伯洋於2020年10月24日發布年度報告。（中央社檔案照片）"></div><p align="center"><em>圖為時任台灣民主實驗室理事長沈伯洋於2020年10月24日發布年度報告。（中央社檔案照片）</em></p>
 
 （中央社記者 曾以寧 台北16日電）九合一選舉落幕，民眾黨立法院黨團主任陳智菡今天表示，民進黨立委沈伯洋曾任台灣民主實驗室理事長，並獲外國基金會研究補助，該期間仍在校任職，適用教師兼職等相關辦法，呼籲台北大學盡速提供沈伯洋兼職、研究計畫相關資料。
 
@@ -692,13 +734,57 @@
 
 
 ---
+### 藍黨團決議明年3月中旬前提總統參選人　最大誠意推藍白合
+
+*2026-12-16 20:12｜更新：2026-12-16 21:15｜黎婧*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1199x900_wmky_0_C20261216000215.jpg&q=75" alt="國民黨立法院黨團16日召開九合一選後首次黨團大會並發表共同聲明，主張國民黨必須在2027年3月中旬前完成2028年總統參選人提名，並以最大誠意與善意推動藍白合作，共同推出最有勝選機會的總統、副總統參選人。中央社記者黎婧攝 115年12月16日"></div><p align="center"><em>國民黨立法院黨團16日召開九合一選後首次黨團大會並發表共同聲明，主張國民黨必須在2027年3月中旬前完成2028年總統參選人提名，並以最大誠意與善意推動藍白合作，共同推出最有勝選機會的總統、副總統參選人。中央社記者黎婧攝 115年12月16日</em></p>
+
+（中央社記者 黎婧 台北16日電）國民黨立法院黨團今天發表決議聲明，國民黨必須在2027年3月中旬前完成2028年總統參選人提名，由其決定不分區立委提名名單及排序，並以最大誠意與善意推動藍白合作，共同推出最有勝選機會的總統、副總統參選人。
+
+國民黨團今天召開九合一選後首次黨團大會，黨團總召傅崐萁表示，這次九合一是近20年最艱困選戰，國民黨要深自檢討，立院黨團更要勇敢向前，盼贏回2028年大選，贏回兩岸和平及台灣的安定、幸福與發展。
+
+傅崐萁說，國民黨沒有原地踏步與憂傷的時間，必須即刻振作，盡快推動2028年藍白合並推出總統參選人。
+
+傅崐萁表示，黨團將邀請可能的總統參選人到立院座談，向黨籍立委清楚說明對國家、人民及黨的承擔，以及未來發展方向；黨團也願意提供平台，讓全國民眾了解這些人選，並全力支持。
+
+媒體詢問邀請名單，傅崐萁回應，不論是自願前來或受邀的人選，黨團都會集思廣益，「絕對不會有漏網之魚」。至於總統參選人是否一定要是黨主席，傅崐萁說，歡迎有意參選者，也盼勇於承擔的人盡快站出來。
+
+黨團書記長許宇甄宣讀以「台灣必須贏」為題的共同聲明表示，台灣民主沉淪、憲政失序、司法失信、兩岸兵凶戰危，面對民進黨的傲慢與專斷，2028年實現政黨輪替是所有在野黨的共同使命與責任；國民黨身為最大在野黨，更應承擔最大責任。
+
+聲明主張，在野必須合作、藍白必須合作。任何個人或政黨的利益都不能凌駕台灣利益。國民黨應以最大的誠意與善意，推動藍白合作，建立公平、公正、公開的合作機制，共同推出最有勝選機會的總統、副總統參選人，絕不能讓2024年在野分裂的遺憾再度重演。
+
+聲明提到，提名必須從速、整合必須從早。2028年總統選舉萬分艱難，參選人必須有充裕時間籌組團隊、深入基層及整合在野；時間是勝選最寶貴的資產，國民黨必須在2027年3月中旬前完成總統參選人提名，歡迎黨內菁英踴躍承擔。
+
+聲明主張，權責必須相符，總統參選人應有組隊權。國民黨總統參選人正式獲提名後，應由其決定不分區立委提名名單及排序，再依黨內程序完成提名。（編輯：林克倫、林興盟）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：許宇甄、國民黨、立法院黨團、傅崐萁
+
+
+---
 ### 鄭麗文赴台中會談　盧秀燕：相見愉快互相打氣
 
 *2026-12-16 19:44｜更新：2026-12-16 20:04｜郝雪卿*
 
 （中央社記者 郝雪卿 、蘇木春台中16日電）國民黨九合一選舉失利後，國民黨主席鄭麗文今天與台中市長盧秀燕進行閉門會談，相談將近1小時後，鄭麗文先離去。盧秀燕僅說，「同志相見很愉快」，大家互相打氣。
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1288x900_wmky_0_C20261216000209.jpg?w=800&ssl=1&quality=75" alt="國民黨主席鄭麗文（右）16日到國民黨台中市黨部與台中市長盧秀燕閉門會談，兩人會談近1小時後，鄭麗文先行下樓離去。中央社記者蘇木春攝 115年12月16日"></div><p align="center"><em>國民黨主席鄭麗文（右）16日到國民黨台中市黨部與台中市長盧秀燕閉門會談，兩人會談近1小時後，鄭麗文先行下樓離去。中央社記者蘇木春攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1288x900_wmky_0_C20261216000209.jpg&q=75" alt="國民黨主席鄭麗文（右）16日到國民黨台中市黨部與台中市長盧秀燕閉門會談，兩人會談近1小時後，鄭麗文先行下樓離去。中央社記者蘇木春攝 115年12月16日"></div><p align="center"><em>國民黨主席鄭麗文（右）16日到國民黨台中市黨部與台中市長盧秀燕閉門會談，兩人會談近1小時後，鄭麗文先行下樓離去。中央社記者蘇木春攝 115年12月16日</em></p>
 
 九合一選舉後，鄭麗文與盧秀燕在台中相會，鄭麗文由國民黨副主席蕭旭岑陪同於下午近5時抵達國民黨台中市黨部，盧秀燕稍後由台中市副市長鄭照新陪同到達，陸續上樓進行閉門會談，而台中市議長張清照則更早抵達出席會談。
 
@@ -710,9 +796,9 @@
 
 鄭照新指出，會談最後要離開時，兩人還牽著手加油打氣，並提到在這段期間有很多焦慮與紛紛擾擾，也出現一些流言蜚語，兩人一定要立定腳步、彼此支持，不會被外界「見縫插針」，會團結一致。（編輯：張雅淨）1151216
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1520x900_wmky_0_C20261216000210.jpg?w=800&ssl=1&quality=75" alt="國民黨主席鄭麗文16日到國民黨台中市黨部與台中市長盧秀燕（前）進行閉門會談，鄭麗文先離開後，盧秀燕才下樓搭車離去，透露兩人相見愉快，彼此加油打氣。中央社記者蘇木春攝 115年12月16日"></div><p align="center"><em>國民黨主席鄭麗文16日到國民黨台中市黨部與台中市長盧秀燕（前）進行閉門會談，鄭麗文先離開後，盧秀燕才下樓搭車離去，透露兩人相見愉快，彼此加油打氣。中央社記者蘇木春攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1520x900_wmky_0_C20261216000210.jpg&q=75" alt="國民黨主席鄭麗文16日到國民黨台中市黨部與台中市長盧秀燕（前）進行閉門會談，鄭麗文先離開後，盧秀燕才下樓搭車離去，透露兩人相見愉快，彼此加油打氣。中央社記者蘇木春攝 115年12月16日"></div><p align="center"><em>國民黨主席鄭麗文16日到國民黨台中市黨部與台中市長盧秀燕（前）進行閉門會談，鄭麗文先離開後，盧秀燕才下樓搭車離去，透露兩人相見愉快，彼此加油打氣。中央社記者蘇木春攝 115年12月16日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1486x900_wmky_0_C20261216000211.jpg?w=800&ssl=1&quality=75" alt="國民黨主席鄭麗文16日到國民黨台中市黨部與台中市長盧秀燕進行閉門會談，陪同赴會的台中市副市長鄭照新（中）會後轉述兩人會談過程。中央社記者蘇木春攝 115年12月16日"></div><p align="center"><em>國民黨主席鄭麗文16日到國民黨台中市黨部與台中市長盧秀燕進行閉門會談，陪同赴會的台中市副市長鄭照新（中）會後轉述兩人會談過程。中央社記者蘇木春攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1486x900_wmky_0_C20261216000211.jpg&q=75" alt="國民黨主席鄭麗文16日到國民黨台中市黨部與台中市長盧秀燕進行閉門會談，陪同赴會的台中市副市長鄭照新（中）會後轉述兩人會談過程。中央社記者蘇木春攝 115年12月16日"></div><p align="center"><em>國民黨主席鄭麗文16日到國民黨台中市黨部與台中市長盧秀燕進行閉門會談，陪同赴會的台中市副市長鄭照新（中）會後轉述兩人會談過程。中央社記者蘇木春攝 115年12月16日</em></p>
 
 ---
 
@@ -736,7 +822,9 @@
 ---
 ### 台日簽署經濟架構協議　知情人士揭3大戰略意義
 
-*2026-12-16 18:58｜葉素萍*
+*2026-12-16 18:58｜更新：2026-12-16 22:51｜葉素萍*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1256x900_wmky_0_C20261216000126.jpg&q=75" alt="台灣日本關係協會會長謝長廷（左2）與日本台灣交流協會會長隅修三（右2）16日下午在東京簽署台日經濟架構協議（EFA）。中央社記者戴雅真東京攝 115年12月16日"></div><p align="center"><em>台灣日本關係協會會長謝長廷（左2）與日本台灣交流協會會長隅修三（右2）16日下午在東京簽署台日經濟架構協議（EFA）。中央社記者戴雅真東京攝 115年12月16日</em></p>
 
 （中央社記者 葉素萍 、溫貴香台北16日電）台日簽署經濟架構協議，熟悉國際事務人士今天分析，此舉具有包括，台日經貿關係邁入全新階段、經貿與地緣穩定發展的戰略聯手，以及合作平台制度化等3大戰略意義，也再次印證台灣在全球經濟及供應鏈的關鍵地位。
 
@@ -780,7 +868,9 @@
 ---
 ### 立委關切廚餘送焚化爐　環境部：短暫權宜之計
 
-*2026-12-16 18:57｜曾以寧*
+*2026-12-16 18:57｜更新：2026-12-16 22:39｜曾以寧*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x718_wmky_850864563158_202512040217000000.jpg&q=70" alt="圖為圖為高雄某養豬場豬農以飼料餵養豬群。（中央社檔案照片）"></div><p align="center"><em>圖為圖為高雄某養豬場豬農以飼料餵養豬群。（中央社檔案照片）</em></p>
 
 （中央社記者 曾以寧 台北16日電）廚餘養豬將自明年起全面禁止，民進黨立委林淑芬今天指出，國內廚餘再利用設施量能充足，但仍有廚餘送焚化爐焚燒，環境部應採補貼增加再利用的誘因。環境部說明，送焚化爐為轉型過程的短暫權宜之計。
 
@@ -802,7 +892,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
@@ -810,7 +900,7 @@
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
@@ -820,7 +910,9 @@
 ---
 ### 台日簽署經濟架構協議　外交部盼建立更優化諮商機制
 
-*2026-12-16 18:14｜楊堯茹*
+*2026-12-16 18:14｜更新：2026-12-16 22:36｜楊堯茹*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1351x900_wmkn_0_C20261216000229.jpg&q=75" alt="台灣日本關係協會會長謝長廷（左）與日本台灣交流協會會長隅修三（右）16日下午在東京簽署「台日經濟架構協議」（EFA）。（外交部提供）中央社記者楊堯茹傳真 115年12月16日"></div><p align="center"><em>台灣日本關係協會會長謝長廷（左）與日本台灣交流協會會長隅修三（右）16日下午在東京簽署「台日經濟架構協議」（EFA）。（外交部提供）中央社記者楊堯茹傳真 115年12月16日</em></p>
 
 （中央社記者 楊堯茹 台北16日電）台灣與日本今天在東京正式簽署「台日經濟架構協議」，外交部表示，期盼建立更優化的經濟外交諮商機制，並儘速就半導體及人工智慧（AI）等領域展開實質合作，攜手建構安全、可信賴且具韌性的供應鏈。
 
@@ -838,7 +930,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -856,7 +948,7 @@
 
 *2026-12-16 17:56｜更新：2026-12-16 19:16｜黎婧*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1347x900_wmky_0_C20261216000196.jpg?w=800&ssl=1&quality=75" alt="國民黨立法院黨團16日召開黨團大會，黨團總召傅崐萁受訪表示，面對2028年總統大選，盼儘快推出最好、最強的候選人。中央社記者黎婧攝 115年12月16日"></div><p align="center"><em>國民黨立法院黨團16日召開黨團大會，黨團總召傅崐萁受訪表示，面對2028年總統大選，盼儘快推出最好、最強的候選人。中央社記者黎婧攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1347x900_wmky_0_C20261216000196.jpg&q=75" alt="國民黨立法院黨團16日召開黨團大會，黨團總召傅崐萁受訪表示，面對2028年總統大選，盼儘快推出最好、最強的候選人。中央社記者黎婧攝 115年12月16日"></div><p align="center"><em>國民黨立法院黨團16日召開黨團大會，黨團總召傅崐萁受訪表示，面對2028年總統大選，盼儘快推出最好、最強的候選人。中央社記者黎婧攝 115年12月16日</em></p>
 
 （中央社記者 黎婧 台北16日電）國民黨立法院黨團今天召開大會，黨團總召傅崐萁說，面對2028年總統大選，盼儘快推出最好、最強的候選人；黨團書記長許宇甄表示，台中市長盧秀燕有意承擔2028年選戰，希望盡快有結論。
 
@@ -880,7 +972,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -940,6 +1032,44 @@
 
 
 ---
+### 韓國晶片工程師據報遭中國判刑　涉間諜罪判8年
+
+*2026-12-16 22:06｜洪培英*
+
+（中央社北京16日綜合外電報導）一名韓國晶片工程師的女兒告訴路透社，她父親今天遭中國法院以間諜罪判處8年徒刑。這名工程師曾任職三星電子，後來轉赴中國記憶體晶片製造商長鑫存儲工作。
+
+路透社報導，這名韓國工程師僅以姓氏南（Nam，音譯）對外公布，他於2023年底遭拘留。當年中國擴大的反間諜法生效後，他是已知首批遭中國拘留的外國人士之一。
+
+他的女兒在法院旁聽。她表示，法院指出，這名工程師涉嫌向韓國情報機構一名官員提供有關長鑫存儲的資訊，包括組織架構圖及部分員工姓名。
+
+她指出，父親在長鑫存儲擔任經理，但無法接觸關鍵資訊。
+
+2016年左右，有一批韓國工程師離開三星電子（Samsung Electronics）並加入長鑫存儲，他是其中之一。他先前已在三星電子任職約20年。
+
+他的女兒表示，安徽省合肥市法院也對他處以10萬人民幣（約新台幣50萬元）罰款。
+
+路透社無法獨立查證這項判決。間諜案件通常基於國家安全理由，以不公開方式審理。（編譯： 洪培英 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：長鑫存儲、三星電子、中國
+
+
+---
 ### 澳洲超市巨頭伍爾沃斯遭駭　網購服務暫停至2027年
 
 *2026-12-16 21:14｜洪培英*
@@ -962,7 +1092,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
@@ -970,7 +1100,7 @@
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1002,7 +1132,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1020,7 +1150,7 @@
 
 *2026-12-16 19:24｜更新：2026-12-16 19:36｜陳韻聿*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmkn_0_C20261216000201.jpg?w=800&ssl=1&quality=75" alt="英國首相柏南美東時間15日示警，金融體系應防範遭遇重大AI網攻、導致民眾無法提領銀行存款。（英國首相府提供）中央社記者陳韻聿倫敦傳真 115年12月16日"></div><p align="center"><em>英國首相柏南美東時間15日示警，金融體系應防範遭遇重大AI網攻、導致民眾無法提領銀行存款。（英國首相府提供）中央社記者陳韻聿倫敦傳真 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1350x900_wmkn_0_C20261216000201.jpg&q=75" alt="英國首相柏南美東時間15日示警，金融體系應防範遭遇重大AI網攻、導致民眾無法提領銀行存款。（英國首相府提供）中央社記者陳韻聿倫敦傳真 115年12月16日"></div><p align="center"><em>英國首相柏南美東時間15日示警，金融體系應防範遭遇重大AI網攻、導致民眾無法提領銀行存款。（英國首相府提供）中央社記者陳韻聿倫敦傳真 115年12月16日</em></p>
 
 （中央社記者 陳韻聿 倫敦16日專電）英國推動在全球建立人工智慧（AI）安全共識，以利各國將共識轉化為國內法。首相柏南近日示警，未來幾個月、甚至幾週內，可能發生相當危險的AI事件。他進一步說明，可能發生的事件包括金融體系遭網路攻擊，導致民眾無法提領存款。
 
@@ -1046,15 +1176,15 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1082,7 +1212,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1104,7 +1234,7 @@
 
 2026/12/16 19:05 （12/16 19:46 更新）
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1218x900_wmky_0_C20261216000205.jpg?w=800&ssl=1&quality=75" alt="埃及中央銀行在2022年推出即時支付應用程式InstaPay，日益融入民眾生活。截至2026年9月底，註冊人數已突破2400萬，較2025年6月底增加約800萬人。中央社記者施婉清開羅攝 115年12月16日"></div><p align="center"><em>埃及中央銀行在2022年推出即時支付應用程式InstaPay，日益融入民眾生活。截至2026年9月底，註冊人數已突破2400萬，較2025年6月底增加約800萬人。中央社記者施婉清開羅攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1218x900_wmky_0_C20261216000205.jpg&q=75" alt="埃及中央銀行在2022年推出即時支付應用程式InstaPay，日益融入民眾生活。截至2026年9月底，註冊人數已突破2400萬，較2025年6月底增加約800萬人。中央社記者施婉清開羅攝 115年12月16日"></div><p align="center"><em>埃及中央銀行在2022年推出即時支付應用程式InstaPay，日益融入民眾生活。截至2026年9月底，註冊人數已突破2400萬，較2025年6月底增加約800萬人。中央社記者施婉清開羅攝 115年12月16日</em></p>
 
 這股潮流正在改寫埃及這個千年古國的日常消費模式。
 
@@ -1146,57 +1276,17 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 這場埃及的數位支付革命，正在尼羅河畔上演，並以最貼近人民生活的方式，改寫埃及人的現金交易邏輯。（編輯：張芷瑄）1151216
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1246x900_wmky_0_C20261216000203.jpg?w=800&ssl=1&quality=70" alt="埃及數位支付日益普及，顧客可使用手機掃描QR Code付款。圖為開羅一家連鎖超市收銀台前的多種數位支付標示。中央社記者施婉清開羅攝 115年12月16日"></div><p align="center"><em>埃及數位支付日益普及，顧客可使用手機掃描QR Code付款。圖為開羅一家連鎖超市收銀台前的多種數位支付標示。中央社記者施婉清開羅攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1246x900_wmky_0_C20261216000203.jpg&q=75" alt="埃及數位支付日益普及，顧客可使用手機掃描QR Code付款。圖為開羅一家連鎖超市收銀台前的多種數位支付標示。中央社記者施婉清開羅攝 115年12月16日"></div><p align="center"><em>埃及數位支付日益普及，顧客可使用手機掃描QR Code付款。圖為開羅一家連鎖超市收銀台前的多種數位支付標示。中央社記者施婉清開羅攝 115年12月16日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1257x900_wmky_0_C20261216000206.jpg?w=800&ssl=1&quality=65" alt="埃及中央銀行推出即時支付應用程式InstaPay，免除商家刷卡機和收銀機要求及成本，為埃及年輕小資創業者解決最關鍵的收款難題。圖為使用InstaPay與顧客進行交易的埃及小資創業手工藝展覽商家。中央社記者施婉清開羅攝 115年12月16日"></div><p align="center"><em>埃及中央銀行推出即時支付應用程式InstaPay，免除商家刷卡機和收銀機要求及成本，為埃及年輕小資創業者解決最關鍵的收款難題。圖為使用InstaPay與顧客進行交易的埃及小資創業手工藝展覽商家。中央社記者施婉清開羅攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1257x900_wmky_0_C20261216000206.jpg&q=75" alt="埃及中央銀行推出即時支付應用程式InstaPay，免除商家刷卡機和收銀機要求及成本，為埃及年輕小資創業者解決最關鍵的收款難題。圖為使用InstaPay與顧客進行交易的埃及小資創業手工藝展覽商家。中央社記者施婉清開羅攝 115年12月16日"></div><p align="center"><em>埃及中央銀行推出即時支付應用程式InstaPay，免除商家刷卡機和收銀機要求及成本，為埃及年輕小資創業者解決最關鍵的收款難題。圖為使用InstaPay與顧客進行交易的埃及小資創業手工藝展覽商家。中央社記者施婉清開羅攝 115年12月16日</em></p>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg" alt="支持CNA"></div><p align="center"><em>支持CNA</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75" alt="支持CNA"></div><p align="center"><em>支持CNA</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：特派專欄、埃及、手機
-
-
----
-### 日相高市宣布加快稀土商用生產進程　盼2031年啟動
-
-*2026-12-16 18:15｜陳彥鈞*
-
-日相高市宣布加快稀土商用生產進程 盼2031年啟動
-
-（中央社東京16日綜合外電報導）日本首相高市早苗今天就開發南鳥島近海的海底稀土一事在社群媒體X平台發文指出，力拚從2031年開始，以能夠商業利用之形式啟動生產。
-
-共同社報導，這是日本政府首次明確設定稀土商用生產的啟動時間。
-
-高市早苗今年6月曾就南鳥島近海海底稀土開發議題告訴相關閣員，希望迅速推進產業規模的開發驗證。
-
-彭博（Bloomberg News）報導，高市早苗還在貼文中表示，專家小組今天召開會議，討論示範項目與開發工作的優先事項。
-
-美國和日本正計劃開採海底礦產，以打破中國對於稀土資源的主導地位。（編輯：）1151216
-
-中日元首G20峰會場邊短暫交談 中國外交部未多說明
-
-逾2個月才獲報自衛隊員慘死 日相要求防衛省反省
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1206,51 +1296,7 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：南鳥島、美國、彭博、高市早苗、日本政府、中國
-
-
----
-### 菲律賓軍方：中國擴大在爭議海域活動　明年料持續
-
-*2026-12-16 18:05｜林行健*
-
-（中央社記者 林行健 馬尼拉16日專電）菲律賓軍方今天表示，中國今年在「菲律賓海域」的活動範圍擴大，船艦部署也從起先的重視數量進化到重視能力，預料明年會延續此種態勢，進一步影響區域和平。
-
-菲律賓軍方「西菲律賓海」發言人崔尼代（Roy Vincent Trinidad）在例行記者會上回顧今年南海形勢指出，與2025年相比，中國在「西菲律賓海」的船艦部署，已從過去的「以數量展現存在」轉向「以能力展現存在」。
-
-「西菲律賓海」是菲律賓對南海聲索海域的官方稱呼，範圍大致包括從領海基線向西延伸200海里專屬經濟海域。
-
-崔尼代表示，中國人民解放軍、海警、海上民兵以及科研船的活動範圍，已從「西菲律賓海」擴大至民主礁（中方稱黃岩島）、呂宋島北部，並一路延伸至東部的班哈姆高地（Benham Rise，又稱菲律賓高地Philippine Rise）。
-
-他說，在侵略性方面，菲方觀察到中國人民解放軍、海警之間的行動整合更加緊密，包括派遣軍機或轟炸機飛越民主礁上空，科研船也積極繪圖和研究海底地形。
-
-崔尼代表示，菲方採取多管齊下的方式因應安全挑戰，包括加強結盟、推動軍事現代化、強化組織架構、培養官兵現代化思維，以及其他有助提升軍隊的現代化程度與專業素養的措施。
-
-展望2027年，崔尼代預期，中國將進一步整合人民解放軍與海警的能力，在爭議海域採取更多行動。此外，中國間諜及網路活動料將增加，試圖持續透過「惡意影響行動」在菲律賓帶領輿論風向，削弱菲美同盟關係。
-
-他補充，菲律賓軍方近年已啟動「警覺」（Mulat）計畫、透明化倡議與「內部威脅計畫」（Insider Threat Program），防範訊息戰以及間諜行動。
-
-在國際安全合作方面，崔尼代表示，菲律賓持續與理念相近國家加強夥伴關係。他特別提到菲日之間的「相互准入協定」（RAA）以及菲越之間的相互後勤支援備忘錄，作為範例。
-
-他並提到，菲律賓明年將繼續與理念相近國家舉行雙邊及多邊海上聯合巡航，並擴大聯合軍事演習規模及複雜程度。（編輯：陳承功）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：民主礁、西菲律賓海、崔尼代、中國人民解放軍、中國
+標籤：特派專欄、埃及、手機
 
 
 ---
@@ -1278,7 +1324,7 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1312,15 +1358,15 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1350,15 +1396,15 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1390,15 +1436,15 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1424,15 +1470,15 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1464,13 +1510,13 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1502,7 +1548,7 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
@@ -1510,7 +1556,7 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1534,13 +1580,13 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1548,31 +1594,75 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 
 ---
-### 海基會人員赴陸屢遭拒 國台辦搬出「九二共識」舊調
+### 跨入AI賽道　台鋼謝裕民：全力前進拚彎道超車
 
-*2026-12-16 12:57｜更新：2026-12-16 13:11｜張淑伶*
+*2026-12-16 21:51｜更新：2026-12-16 22:31｜潘智義*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1350x900_wmky_0_C20261216000063.jpg&q=75" alt="中國大陸國台辦發言人陳斌華16日在例行記者會上，回應台灣海基會人員赴陸遭拒的問題，重彈「九二共識」舊調。中央社記者張淑伶北京攝 115年12月16日"></div><p align="center"><em>中國大陸國台辦發言人陳斌華16日在例行記者會上，回應台灣海基會人員赴陸遭拒的問題，重彈「九二共識」舊調。中央社記者張淑伶北京攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_0_C20261216000227.jpg&q=75" alt="台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，台鋼集團會長謝裕民（圖）表示，雖然較慢跨入AI產業領域，但進入賽道就一定全力前進，甚至彎道超車。中央社記者潘智義攝 115年12月16日"></div><p align="center"><em>台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，台鋼集團會長謝裕民（圖）表示，雖然較慢跨入AI產業領域，但進入賽道就一定全力前進，甚至彎道超車。中央社記者潘智義攝 115年12月16日</em></p>
 
-（中央社記者 張淑伶 北京16日電）海基會秘書長羅文嘉日前表示，台商協會多次邀海基會人員參加活動，對岸都未同意。中國大陸國台辦發言人陳斌華今天則重提陸方立場，聲稱承認「體現一個中國原則的九二共識」，兩岸兩會才能重啟對話。
+（中央社記者 潘智義 台北16日電）台鋼集團會長謝裕民表示，集團雖然較慢跨入人工智慧（AI）領域，也不像有些企業集團採取併購模式，加速建構AI事業的速度，但既然進入賽道就一定全力前進，甚至彎道超車。
 
-海基會秘書長羅文嘉11日在海基會背景說明會上表示，近2、3年海基會人員赴中國大陸僅3、4次，台商協會多次邀海基會人員參加活動，對岸都未同意，海基會曾申請派副秘書長、主任秘書赴陸也遭拒。
+台鋼集團今天舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，謝裕民會後受訪時指出，集團旗下友訊負責集團AI產品的整合、銷售，因已布局全球，不奢望接獲大型雲端服務供應商訂單，但很多新興市場國家的主權AI、企業AI都可成為客戶。
 
-羅文嘉說，如果強調兩岸交流是件正面的事情，就應該對等往來。
+謝裕民接受中央社記者採訪時表示，雖然台灣許多大型科技集團已出貨給國際知名雲端服務供應商（CSP），但台鋼集團鎖定相對小很多的企業AI客戶，尤其AI也像半導體摩爾定律逐年降價，未來AI可望PC化（人工智慧個人電腦化），一定會有商機。
 
-陳斌華今天在國台辦例行記者會上，回應上述情況時強調，「唯有承認體現一個中國原則的九二共識，兩岸兩會才能重啓對話協商機制」。他並說，大陸海協會與台灣海基會聯繫溝通機制早已停擺。
+謝裕民說，AI資料中心需要800G以上高速網通產品，但一般企業根本不需要那些高階產品；企業只需要合適且閉環、能確保資訊安全的AI資料中心，不必像跨國大集團使用的AI資料中心規模。
 
-不過，當前兩岸官方互動未完全停擺，除了進行中的雙城論壇，兩岸共同打擊犯罪機制的運作近期也有進展。
+他以中華職棒的台鋼雄鷹隊為例，已使用企業AI，提供對戰、球員訓練及球探等3大系統，只需使用小型機櫃即可運作，AI晶片也是夠用就好，不需要GB200、GB300，成本太高了。
 
-陸委會主委邱垂正近日受訪表示，兩岸共同打擊犯罪仍有在運作，仍持續辦理人犯遣返、協助取證及犯罪所得返還等，人犯接返也已找到比過去「空橋模式」更順暢的做法。
+謝裕民說，台鋼集團擁有職棒球隊、電商、餐飲等事業，最適合訓練AI，提供需要的企業。企業擁有「自己的AI」，有算力又閉環，等於有屬於自己的專家，天天訓練，「一定最了解我，也不會叛變」；反之，若用「公眾算力，等於把自家資料、研究送給大家使用。
 
-陳斌華被問到上述相關提問時說，依法嚴厲打擊犯罪，是維護兩岸交流交往秩序、保障民眾安全福祉、促進兩岸融合發展的必要之舉。但他接著聲稱，堅持「一個中國原則」和「九二共識」是兩岸展開對話協商的政治基礎。（編輯：邱國強）1151216
+他指出，3年前大家談AI，並沒想到現在會這麼普遍使用，將來一定會更普及；畢竟AI不只先進國家使用，落後國家也必定會大量使用，就像當初發明電力，不限先進國家使用一般，AI將來的商機可期。在產業競爭下，AI將來必定遍地開花，
+
+他強調，不是找最貴的AI算力，而是找最有經濟價值的AI算力，最恰當的大型語言模型（Large Language Model，LLM）。台鋼集團跨域很大，正可滿足AI訓練所需，客戶向台鋼集團買硬體、AI算力、大型語言模型、人工智慧邊緣運算（AI Edge），便可直接透過對話互動，這將是一個便宜又好用的AI。（編輯：張良知）1151216
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：光通訊、摩爾定律、友訊、人工智慧、台鋼雄鷹、謝裕民、台鋼集團、工研院
+
+
+---
+### 台鋼跨AI光通訊市場看好主權AI　新產線2028年放量
+
+*2026-12-16 21:51｜更新：2026-12-16 22:31｜潘智義*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_0_C20261216000228.jpg&q=75" alt="台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，揮軍AI光通訊市場，整合旗5家上市櫃公司，發表「AI光通訊一條龍生態系」，搶攻企業主權AI與非紅供應鏈商機。中央社記者潘智義攝 115年12月16日"></div><p align="center"><em>台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，揮軍AI光通訊市場，整合旗5家上市櫃公司，發表「AI光通訊一條龍生態系」，搶攻企業主權AI與非紅供應鏈商機。中央社記者潘智義攝 115年12月16日</em></p>
+
+（中央社記者 潘智義 台北16日電）台鋼集團啟動「台鋼3.0」策略，攜手工研院簽署產研合作案，台鋼集團會長謝裕民看好AI PC、主權AI商機，並整合旗下公司切入AI光通訊一條龍供應鏈。台鋼集團旗下友訊執行長張家瑞指出，AI光通訊新產線預計明年3月底完成試量產。
+
+謝裕民表示，揮軍AI光通訊市場，恐怕近一兩季都沒有明顯營收貢獻，但他看好主權AI，且AI將來可望PC化，帶來龐大商機；張家瑞指出，集團跨入AI光通訊領域，新產線預計明年3月底完成試量產，第2季統一由友訊送樣，第3至第4季初小量出貨，2028年初放量。
+
+台鋼集團今天舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，張家瑞說明，台鋼集團新設AI光通訊產線要到2028年才放量，儘管暫居領先的網通業者已推出800G、1.6T產品，但全球大型雲端服務供應商（CSP）的AI資料中心才用到100G，至多到200G，台鋼也不是非要出貨給大型雲端服務供應商，而是鎖定企業AI，或新興市場國家的主權AI及企業主權AI，例如友訊子公司已在印度掛牌上市，印度市場也需要AI資料中心。
+
+台鋼集團宣布與工研院合作，揮軍AI光通訊市場，整合旗下友訊、友勁科技、鑫永洋科技、聯合光纖通信，以及未來擬改名為台鋼量子科技的久陽精密等5家上市櫃公司，發表全台首個「AI光通訊一條龍生態系」，搶攻企業主權AI與非紅供應鏈商機。
+
+友訊科技董事長郭金河強調，集團藉由與工研院合作加速技術商品化，再由友訊擔任產品整合及全球通路樞紐，透過D-Link品牌遍及45國、94個營運據點，從單一產品銷售、軟體服務到整體方案交付，擴大國際接單戰力。
+
+在產業鏈布局上，久陽跨足半導體晶片設計，以單顆量子點梳狀雷射晶片提供多波長光源，降低系統功耗；聯光通從MPO多芯光纖連接器延伸至高密度FAU光纖陣列單元及光學插拔連接技術；鑫永洋專攻高速光模組研發與台灣製造，推進400G、800G、1.6T及採用薄膜鈮酸鋰等先進材料的光模組。
+
+友勁以網通設備製造為基礎，提供100G至800G高速交換機及機櫃，並推進1.6T及近封裝光學交換機研發。久陽透過量子點雷射設計驗證與關鍵技術開發，建立高階雷射光源晶片研發與原型驗證能力。
+
+聯光通進行光學插拔連接器開發與試產線建置評估，強化高階光互連開發能力；鑫永洋則透過高速光電元件量測與產業分析、200G光通訊測試與光模組技術導入兩項合作，提升高速光模組開發與驗證能力。（編輯：楊凱翔）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
@@ -1580,11 +1670,47 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：陳斌華、海基會、邱垂正、羅文嘉、國台辦、九二共識
+標籤：張家瑞、友訊、謝裕民、台鋼集團、工研院
+
+
+---
+### 中信金併安泰銀　金管會：非傳統架構收件後依法審查
+
+*2026-12-16 21:15｜更新：2026-12-16 22:19｜高華謙*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_743622979209_202504240159000000.jpg&q=75" alt="對於中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員16日表示，目前還沒收到申請案，相關細節仍要待業者送件後再依相應法規審查。（中央社檔案照片）"></div><p align="center"><em>對於中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員16日表示，目前還沒收到申請案，相關細節仍要待業者送件後再依相應法規審查。（中央社檔案照片）</em></p>
+
+（中央社記者 高華謙 台北16日電）中信金控與安泰銀行今天共同宣布，中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員表示，私募股份買賣搭配現金股份轉換，並非傳統併購架構，目前還沒收到申請案，相關細節仍要待業者送件後，再依相應法規審查。
+
+中信金控與安泰銀行今天舉行記者會宣布，中信金決議以310億元取得安泰銀全數股權，交易包含兩部分，隆力集團將以每股現金8.43812元出售持有的39.2%私募股份給中信金控；另外，中信金控以每股現金20.6元取得安泰銀行剩餘所有股權。雙方將於明年3月12日召開股東會，審議通過本案，並待主管機關核准後生效。
+
+針對中信金併購安泰銀所涉法規與審查原則，金管會官員指出，目前還沒收到申請案，相關細節仍要待業者送件後，再依相應法規審查，但所有併購案都要符合4項原則，包括符合法規、具備併購綜效，以及兼顧員工權益保障與金融市場穩定。
+
+金管會官員表示，私募股份買賣搭配現金股份轉換，並非傳統併購架構，過去較少見，且兩者涉及法規也不同，目前還不清楚業者實際將如何執行。
+
+至於是否涉及同股不同價，金管會官員指出，因涉及私募普通股與一般普通股，兩者發行方式本來就不同，價格較難直接比較。（編輯：楊蘭軒）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：隆力集團、安泰銀行、金管會、中信金控
 
 
 ---
@@ -1592,7 +1718,7 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 *2026-12-16 20:55｜更新：2026-12-16 22:20｜呂晏慈*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1333_wmky_38623396981485_202110140130000000.jpg?w=800&ssl=1&quality=75" alt="中信金控16日宣布以新台幣310億元取得安泰銀行所有股權後，安泰銀行工會發布「呼籲程序應公開透明，反對黑箱作業」；「未完成員工安置計畫協商前，不得向主管機關送件」等4點聲明。（中央社檔案照片）"></div><p align="center"><em>中信金控16日宣布以新台幣310億元取得安泰銀行所有股權後，安泰銀行工會發布「呼籲程序應公開透明，反對黑箱作業」；「未完成員工安置計畫協商前，不得向主管機關送件」等4點聲明。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1333_wmky_38623396981485_202110140130000000.jpg&q=75" alt="中信金控16日宣布以新台幣310億元取得安泰銀行所有股權後，安泰銀行工會發布「呼籲程序應公開透明，反對黑箱作業」；「未完成員工安置計畫協商前，不得向主管機關送件」等4點聲明。（中央社檔案照片）"></div><p align="center"><em>中信金控16日宣布以新台幣310億元取得安泰銀行所有股權後，安泰銀行工會發布「呼籲程序應公開透明，反對黑箱作業」；「未完成員工安置計畫協商前，不得向主管機關送件」等4點聲明。（中央社檔案照片）</em></p>
 
 （中央社記者 呂晏慈 台北16日電）中信金控今天晚間宣布以新台幣310億元取得安泰銀行所有股權。安泰銀行工會發布4點聲明，呼籲程序應公開透明，反對黑箱作業；未完成「員工安置計畫」協商前，不得向主管機關送件；全體員工留任，落實「同工同酬」與年資承認；以及提供優離優退方案。
 
@@ -1614,15 +1740,15 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1646,15 +1772,15 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1664,9 +1790,9 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 ---
 ### 中信金310億併安泰銀首創「同股不同價」　估明年6月交割
 
-*2026-12-16 20:42｜更新：2026-12-16 22:20｜呂晏慈*
+*2026-12-16 20:42｜更新：2026-12-16 22:31｜呂晏慈*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1333_wmky_57264497098463_202612160218000000.jpg?w=800&ssl=1&quality=75" alt="中信金控16日在君悅酒店舉行記者會，中信金總經理高麗雪（右）與安泰銀行總經理徐世偉（左）代表公司說明中信金控收購安泰銀行一事。中央社記者王騰毅攝 115年12月16日"></div><p align="center"><em>中信金控16日在君悅酒店舉行記者會，中信金總經理高麗雪（右）與安泰銀行總經理徐世偉（左）代表公司說明中信金控收購安泰銀行一事。中央社記者王騰毅攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1333_wmky_57264497098463_202612160218000000.jpg&q=75" alt="中信金控16日在君悅酒店舉行記者會，中信金總經理高麗雪（右）與安泰銀行總經理徐世偉（左）代表公司說明中信金控收購安泰銀行一事。中央社記者王騰毅攝 115年12月16日"></div><p align="center"><em>中信金控16日在君悅酒店舉行記者會，中信金總經理高麗雪（右）與安泰銀行總經理徐世偉（左）代表公司說明中信金控收購安泰銀行一事。中央社記者王騰毅攝 115年12月16日</em></p>
 
 （中央社記者 呂晏慈 台北16日電）中信金控今天晚間宣布以新台幣310億元取得安泰銀行所有股權，首創「同股不同價」交易模式，由隆力集團以每股現金8.43812元出售39.2%私募股分，以及中信金以每股現金20.6元、溢價20%取得剩餘60.8%股權。
 
@@ -1696,19 +1822,21 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 張人偉說明，雙方明年將舉行臨時股東會通過股分轉換案，待取得主管機關核准後，會再議定股分轉換基準日，安泰銀也會在股分轉換基準日當天終止上市。在股分轉換完成日之前，安泰銀會維持正常營運，所有金融服務都會照常進行，客戶與供應商與公司的契約與權益也不受影響。（編輯：張良知）1151216
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1350x900_wmky_0_C20261216000216.jpg&q=75" alt="中信金控16日在君悅酒店舉行記者會，說明收購安泰銀行一事。中信金總經理高麗雪（右）與安泰銀行總經理徐世偉（左）代表出席。中央社記者王騰毅攝 115年12月16日"></div><p align="center"><em>中信金控16日在君悅酒店舉行記者會，說明收購安泰銀行一事。中信金總經理高麗雪（右）與安泰銀行總經理徐世偉（左）代表出席。中央社記者王騰毅攝 115年12月16日</em></p>
+
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1720,7 +1848,7 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 *2026-12-16 19:59｜更新：2026-12-16 20:51｜梁家柔*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_0_C20261216000222.jpg?w=800&ssl=1&quality=75" alt="經濟部16日召開115年第3次電價費率審議會，經濟部次長賴建信（圖）在會後舉行記者會時表示，審議委員會考量預算撥補已使台電財務改善，決議115年下半年電價不調整。中央社記者曾筠庭攝 115年12月16日"></div><p align="center"><em>經濟部16日召開115年第3次電價費率審議會，經濟部次長賴建信（圖）在會後舉行記者會時表示，審議委員會考量預算撥補已使台電財務改善，決議115年下半年電價不調整。中央社記者曾筠庭攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_0_C20261216000222.jpg&q=75" alt="經濟部16日召開115年第3次電價費率審議會，經濟部次長賴建信（圖）在會後舉行記者會時表示，審議委員會考量預算撥補已使台電財務改善，決議115年下半年電價不調整。中央社記者曾筠庭攝 115年12月16日"></div><p align="center"><em>經濟部16日召開115年第3次電價費率審議會，經濟部次長賴建信（圖）在會後舉行記者會時表示，審議委員會考量預算撥補已使台電財務改善，決議115年下半年電價不調整。中央社記者曾筠庭攝 115年12月16日</em></p>
 
 （中央社記者 梁家柔 台北16日電）經濟部今天召開今年第3次電價費率審議會，考量立法院日前已通過台電撥補711億元，決議115年下半年電價不調整。針對立法院通過撥補的主決議，要求117年1月前，保障民生用電不漲價，經濟部表示已承諾支持，未來也將於明年2次的電價審議委員會中表達此立場。
 
@@ -1742,13 +1870,13 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 經濟部說明，依美國能源部12月最新預測，未來原油價格走勢將趨緩，預估從115年每桶96美元降為116年每桶85美元。賴建信表示，今年天然氣和石油生產國最新一期的報價，都有下跌的趨勢。依照目前趨勢，經濟部還是不能掉以輕心，仍會持續定期召開應變會議。（編輯：楊凱翔）1151216
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20250917/1200x800_wmky_746323825362_0.jpg?w=800&ssl=1&quality=75" alt="圖為台電電表。（中央社檔案照片）"></div><p align="center"><em>圖為台電電表。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20250917%2F1200x800_wmky_746323825362_0.jpg&q=75" alt="圖為台電電表。（中央社檔案照片）"></div><p align="center"><em>圖為台電電表。（中央社檔案照片）</em></p>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
@@ -1756,7 +1884,7 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1764,59 +1892,11 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 
 ---
-### 中信金宣布310億併購安泰銀　明年3/12召開股東會通過
-
-*2026-12-16 19:40｜更新：2026-12-16 22:19｜呂晏慈*
-
-中信金宣布310億併購安泰銀 明年3/12召開股東會通過
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261210/1200x800_wmky_84504262397_202408270057000000.jpg?w=800&ssl=1&quality=75" alt="圖為台北市南港區中國信託金融園區外觀。（中央社檔案照片）"></div><p align="center"><em>圖為台北市南港區中國信託金融園區外觀。（中央社檔案照片）</em></p>
-
-（中央社記者台北16日電）中信金控與安泰銀行今天於臨時董事會後共同舉行記者會宣布，中信金決議以新台幣310億元取得安泰銀全數股權。若以銀行今年第3季淨值計算，交易股價淨值比約為0.86倍。
-
-中信金310億併安泰銀首創「同股不同價」 估明年6月交割
-
-安泰銀行工會提4訴求 員工安置未協商完成不得送件
-
-中信金與安泰銀今天晚間共同舉行重大訊息記者會，由中信金資深副總經理徐旻傾、安泰銀資深副總經理張人偉等人，共同說明雙方臨時董事會決議結果。
-
-徐旻傾說明，中信金決議以310億元取得安泰銀全數股權。若以銀行今年第3季淨值計算，交易股價淨值比約為0.86倍；雙方將於明年3月12日召開股東會，審議通過本案，並待主管機關核准後生效。（編輯：張良知）1151216
-
-中信金併安泰銀 銀行合併基礎資產規模躍國銀第一
-
-中信金併安泰銀 金管會：非傳統架構收件後依法審查
-
-合庫金談合併若有合適對象不排斥 估台灣央行12月升息機率高
-
-營運與出口動能旺 國銀10月放款月增6316億創新高
-
-中信金併安泰銀？金管會：併購須有綜效、未收案不評論
-
-金融併購案再添一樁？中信金安泰銀：不予評論
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：安泰銀行、徐旻傾、中信金控
-
-
----
 ### 特力集團中欣實業18日登興櫃　看好營建整合服務商機
 
 *2026-12-16 20:08｜更新：2026-12-16 20:16｜江明晏*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmkn_0_C20261216000212.jpg?w=800&ssl=1&quality=75" alt="特力集團旗下中欣實業邁向興櫃。圖為中欣實業董事長何湯雄（左）、中欣實業總經理謝有全（右）。（中欣實業提供） 中央社記者江明晏傳真 115年12月16日"></div><p align="center"><em>特力集團旗下中欣實業邁向興櫃。圖為中欣實業董事長何湯雄（左）、中欣實業總經理謝有全（右）。（中欣實業提供） 中央社記者江明晏傳真 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1350x900_wmkn_0_C20261216000212.jpg&q=75" alt="特力集團旗下中欣實業邁向興櫃。圖為中欣實業董事長何湯雄（左）、中欣實業總經理謝有全（右）。（中欣實業提供） 中央社記者江明晏傳真 115年12月16日"></div><p align="center"><em>特力集團旗下中欣實業邁向興櫃。圖為中欣實業董事長何湯雄（左）、中欣實業總經理謝有全（右）。（中欣實業提供） 中央社記者江明晏傳真 115年12月16日</em></p>
 
 （中央社記者 江明晏 台北16日電）特力集團旗下中欣實業邁向興櫃，憑藉營建工程整合、多元通路經營與修繕維運3引擎，本業營收連年成長，未來將深耕廠辦、物流設施、社會住宅及大專院校宿舍整建，並衝刺連鎖通路企業修繕維運外包商機。
 
@@ -1834,7 +1914,7 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
@@ -1842,7 +1922,7 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1868,15 +1948,15 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
@@ -1904,7 +1984,7 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
@@ -1912,86 +1992,8 @@ InstaPay問世前若要跨行轉帳，就有如跑一場耐力賽一樣；受限
 
 下載中央社「一手新聞」APP，即時掌握最新消息
 
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美光科技、甲骨文、亞洲股市、人工智慧、輝達
-
-
----
-### 外資減碼主動ETF和金控股　台指期淨空單增至9.9萬口
-
-*2026-12-16 18:18｜更新：2026-12-16 21:24｜鍾榮峰*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x820_wmky_401311964293_202606040075000000.jpg?w=800&ssl=1&quality=75" alt="台股16日終場上漲764.46點，三大法人同步買超合計新台幣43.55億元，外資僅買超0.56億元。圖為台股示意圖。（中央社檔案照片）"></div><p align="center"><em>台股16日終場上漲764.46點，三大法人同步買超合計新台幣43.55億元，外資僅買超0.56億元。圖為台股示意圖。（中央社檔案照片）</em></p>
-
-（中央社記者 鍾榮峰 台北16日電）台股今天大幅震盪2099點，終場上漲764.46點收36866.52點，三大法人同步買超合計新台幣43.55億元，外資僅買超0.56億元。外資減碼主動ETF和金控股，加碼主動中信台灣收益（00406A）、面板和元大台灣50反1。
-
-在台指期淨部位，三大法人淨空單增加3836口至4625口，其中外資淨空單增加6142口至9萬9571口。
-
-根據台灣證券交易所統計，外資買超主動中信台灣收益（00406A）達6.12萬張居首，加碼友達近3.34萬張，敲進中信金、長榮航、元大台灣50反1（00632R）各超過2萬張，加碼群創、聯電、力積電、鴻海、遠東新、台塑化各超過萬張。
-
-相較之下，外資大舉減碼主動統一台股增長（00981A）達7.36萬張居首，減碼台新新光金和凱基金各超過3萬張，賣超永豐金與元大台灣50（0050）各逾2萬張，調節主動統一升級50（00403A）、大聯大、主動復華台灣新星（00418A）各超過萬張。外資賣超台積電3230張，連2賣。
-
-摩爾投顧分析師林漢偉指出，外資進入長假模式，逐步改採程式下單或少數人員監控等被動機制，成交量和買賣超規模相對減少，主要跟隨國際股市脈動操作，後續觀察美股半導體指數和美元指數動向。
-
-展望台股後市，期貨法人表示，台股今天買盤不再集中單一族群，反彈主要由中型主流族群帶動，後續關注帶量反彈走勢能否延續、主流股買盤可否持續擴散，關注美光（Micron）財報、央行理監事會、美國商務部長盧特尼克（Howard Lutnick）出席參議院重要聽證會進展。（編輯：林淑媛）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：主動中信台灣收益、主動統一台股增長、美光、台積電、台股、友達、外資
-
-
----
-### 凱基投信：AI去槓桿成產業成熟重要轉折
-
-*2026-12-16 17:49｜曾仁凱*
-
-（中央社記者 曾仁凱 台北16日電）AI產業近期利空頻傳，凱基投信投資長歐陽渭棠今天表示，AI市場短期雜音增加，但長期趨勢未改；凱基投信總經理張慈恩認為，現在AI產業去槓桿未必是壞事，可能成為產業邁向成熟的重要轉折。
-
-凱基投信今天宣布推出全新ETF主動凱基AI生態系（00430A），鎖定全球AI相關供應鏈廠商為投資標的，預計2027年1月4日展開募集，每單位發行價10元。
-
-張慈恩今天指出，最近AI股大回檔，很多朋友笑稱凱基在這個時間點推出AI主題ETF很勇敢；她強調，雖然AI族群短線面臨波動加大，投資需要防震，但長期而言，凱基還是相信AI發展趨勢。她認為，現在AI產業去槓桿未必是壞事，反而可能成為產業邁向成熟的重要轉折。
-
-歐陽渭棠坦承，只要和AI沾上邊就一路漲的時間已經過去了。隨著融資環境收緊，缺乏穩定現金流、獲利模式尚未成熟的企業，可能被迫縮減投資甚至退出市場；但資源有機會朝技術領先、財務健全的企業集中。這場產業汰弱留強，有助於降低過度投資風險，讓AI競爭從資本支出規模，轉向實質獲利與商業價值，開啟下一階段成長賽局。
-
-歐陽渭棠今天提出3點觀察，首先他提醒投資人不要太糾結AI硬體，要更關注AI應用。從過去不論是無線通訊或網際網路的發展歷史來看，最後收割者都是應用提供者，如最近META推出MUSE象徵AI代理應用正式落地，接下來各種AI應用才剛要開始，預計2028年、2029年有機會迎來一波AI應用的大爆發。
-
-其次，歐陽渭棠分析，許多AI雲端廠商現金流轉負，接下來確實有一些Neocloud（新型雲端業者）可能會出問題，但不會破產，因為現在市場算力還是奇缺，這些算力會被大型CSP（雲端服務供應商）接手，而且Neocloud占整體算力供應比例不到10%，不用過度放大影響性。
-
-歐陽渭棠談到輝達風波，他認為過去幾年，輝達執行長黃仁勳確實是拉著AI技術快速往前走的關鍵人物；但現在包括Google的TPU，以及Amazon等ASIC（特殊應用積體電路）業者技術快速跟上，AI規格的演進還是會繼續往前進。
-
-歐陽渭棠認為，黃仁勳風波只是冰山一角，背後牽涉美中算力之爭、美國兩黨的政治角力，以及AI封閉模型與開源模型的對決。但回過頭來看底層邏輯，為什麼美中會把AI之爭拉到這麼高的層次，因為AI算力已經成為戰略物資，如同50、60年代的石油，AI趨勢一定還會繼續發展下去。（編輯：張良知）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：輝達、黃仁勳、AI

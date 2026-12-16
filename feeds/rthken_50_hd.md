@@ -1,3 +1,23 @@
+### Russia, Ukraine continue largest prisoner swap yet
+
+*2026-12-16 22:26*
+
+added by RTHK
+
+Russia, Ukraine continue largest prisoner swap yet
+
+2026-12-16 HKT 22:26
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881800_1_20261216222609.jpg&q=75" alt="Ukrainian POWs return to their country after the prisoner exchange. Photo: Reuters"></div>
+
+Ukrainian POWs return to their country after the prisoner exchange. Photo: Reuters
+
+Russia and Ukraine exchanged 502 prisoners from each side on Wednesday in a deal overseen by US envoys, officials said, bringing the total released in two days to just over 2,000 – the biggest such swap of the nearly 5-year-old war. Russia’s ambassador to Belarus, Boris Gryzlov, said Moscow and Kyiv plan to conduct another exchange before the end of the year. US mediators Steve Witkoff and Jared Kushner went to a snowy Belarus border crossing for the exchange and depicted it as a sign of progress towards peace. Witkoff told reporters that he hoped that prisoner exchanges will help “build trust” between Russia and Ukraine. However, while this week’s exchanges are one of the few tangible achievements of the peace efforts, the agreement did little to remove major obstacles to a peace settlement as both sides remain far apart in their demands. Russia and Ukraine have been negotiating prisoner exchanges throughout the war, and the main significance of the latest operation is the number of captured soldiers involved. Exchanges are one of the few areas in which the two sides have been able to reach agreement. Unlike more contentious issues, such as territorial concessions, they have never required parties to bridge fundamentally opposing positions. It was the first publicly reported trip to Belarus by Witkoff and Kushner, who are mediating talks between Moscow and Kyiv on behalf of US President Donald Trump. Belarus borders Russia and Ukraine. The envoys disembarked from their plane hours after Russian drones and missiles killed 12 people in Ukraine from late Tuesday to early Wednesday. “President Trump wanted us to be here today to make sure everything went smoothly,” Kushner said at Homel airport in Belarus. Trump “really believes that this whole region has a very, very bright future if we’re able to end this war, which is why he’s been working so hard,” Kushner told reporters. Witkoff said he hoped the prisoner swap would “change some lives and people's perceptions”. Trump is “pushing relentlessly for peace”, he said. Ukrainian POWs arrived at Homel airport on three aircraft and were then taken in 11 buses and 16 ambulances to the Nova Huta border crossing between Belarus and Ukraine, according to Belarusian authorities. With little progress in the talks, Trump has increasingly soured on Ukrainian President Volodymyr Zelenskyy while recently calling Russian President Vladimir Putin a friend. Trump said on Tuesday that his “gut” tells him that Zelenskyy does not want a deal to end the war with Moscow while he believes Putin does. Zelenskyy, for his part, has complained that the Pentagon is not delivering to Ukraine paid-for Patriot missiles that could stop Russia’s ballistic missiles and that SpaceX’s military-grade version of the Starlink satellite internet service, which is the backbone of Ukraine’s drone operations and communication, isn’t working properly. Zelenskyy met on Wednesday in Paris with French President Emmanuel Macron, aiming to secure backing, financing and industrial know-how for a new missile-defence system to help defend Ukraine. (AP)
+
+Edited by Edmond Fong
+
+
+---
 ### Man jailed for smuggling endangered animals
 
 *2026-12-16 21:35*
@@ -967,25 +987,5 @@ HK and regional markets see red in Oracle reading
 The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters
 
 Asian shares slipped on Tuesday as Oracle's earnings failed to ease concerns about the sustainability of the AI boom, which knocked Nvidia and Wall Street overnight, while the dollar and US Treasuries gained as investors sought safety. In Hong Kong, the benchmark Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050. The tech index fell 52 points, or 1.44 percent, to 3,580 while the China enterprises index was 77 points, or 1.02 percent, lower at 7,510. On the mainland, the Shanghai Composite Index opened down 17 points, or 0.47 percent, at 3,615. The Shenzhen Component Index slipped 58 points, or 0.54 percent, to 10,690 while the ChiNext Index fell 14 points, or 0.64 percent, at 2,307. In Tokyo, the Nikkei opened 320 points, or 0.54 percent, at 58,363, with losses widening to 597 points at one stage before lunch as the 225 benchmark was weighed down by losses at chip-testing equipment maker Advantest, chip-making tool manufacturer Tokyo Electron and silicon-wafer maker Shin-Etsu Chemical. In Seoul, the Kospi slipped 26 points, or 0.5 percent, to open at 5,105 and plunged soon after that to be 176 points down at one stage before noon, with market heavyweight SK Hynix down nearly three percent. The slip in regional market openings came as AI jitters returned to Wall Street overnight with Nvidia shares falling 3.1 percent to drag the S&P 500 into the red, as worries over export violations grew ahead of US Commerce Secretary Howard Lutnick's senate testimony on Thursday about China's access to top AI chips. Meanwhile, cloud service provider Oracle reported second-quarter revenue that topped estimates, but said its contracted backlog fell after new US rules on remote access to advanced AI chips. "Oracle results beat but AI-trade bearishness may be hard to shake," said Kyle Rodda, senior financial market analyst at Capital.com. "Market participants remain anxious about the AI trade and the risk the boom could be turning into some sort of a bust that drags down the rest of the economy with it." The safe-haven dollar and US Treasuries continued to draw demand as stocks struggled. Investors will focus on producer price data for November, due to be released later on Tuesday, for more signs of whether price pressures are worsening. The greenback pushed to fresh peaks against major peers on Tuesday, with the yen hovering near its four-month trough of 161.915 per dollar. The two-year US Treasury note yield, which typically moves in step with Fed interest rate expectations, was on track for a fifth session of decline at 4.7274 percent. The yield on benchmark US 10-year notes dipped to 4.8552 percent. On the geopolitical front, President Xi Jinping said at the G20 summit in Florida that protectionism hurts jobs and competitiveness while his US counterpart, Donald Trump, extolled his tariff campaign as driving new investment and growth in the United States. (Agencies)
-
-Edited by Tony Sabine
-
-
----
-### Man dies in head-on crash and fire on Tai Po Road
-
-*2026-12-15 09:06*
-
-added by RTHK
-
-Man dies in head-on crash and fire on Tai Po Road
-
-2026-12-15 HKT 09:06
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881551_2_20261215123418.jpg&q=75" alt="The accident left one person dead, with the driver of the car being investigated for dangerous driving."></div>
-
-The accident left one person dead, with the driver of the car being investigated for dangerous driving.
-
-Police are investigating a fatal traffic accident in Cheung Sha Wan in which a man died. Officers received a report at about 10.10pm on Monday that a private car reportedly crossed into the opposite lane on Tai Po Road and collided with a light goods vehicle when approaching Kowloon Reservoir. Both vehicles subsequently caught fire. A 20-year-old male passenger in the private car was trapped inside the car compartment and was certified dead at the scene. The 20-year-old male private car driver sustained a pelvic injury and was sent to Princess Margaret Hospital in a semi-conscious state. The 66-year-old LGV driver sustained no injuries and required no hospital treatment. The private car driver was arrested on suspicion of dangerous driving causing grievous bodily harm and is being detained for further enquiries.
 
 Edited by Tony Sabine

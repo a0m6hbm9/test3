@@ -1036,7 +1036,7 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 胡志明市市委副书记、市越南祖国阵线委员会主席阮福禄在认真吸纳上级指示精神时肯定，市越南祖国阵线委员会系统将继续提高社会监督与建言献策质量，将发扬民主与履行代表职能、依法维护人民群众合法正当权益紧密结合起来。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/3-dong-chi-nguyen-phuoc-loc-trao-bang-khen-cua-uy-ban-trung-uong-mttq-viet-nam-den-tap-the-ca-nhan-7211-6534.jpg?w=800&ssl=1&quality=75" alt="3-Đồng chí Nguyễn Phước Lộc trao Bằng khen của Ủy ban Trung ương MTTQ Việt Nam đến tập thể, cá nhân.jpg"></div><p align="center"><em>3-Đồng chí Nguyễn Phước Lộc trao Bằng khen của Ủy ban Trung ương MTTQ Việt Nam đến tập thể, cá nhân.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/3-dong-chi-nguyen-phuoc-loc-trao-bang-khen-cua-uy-ban-trung-uong-mttq-viet-nam-den-tap-the-ca-nhan-7211-6534.jpg?w=800&ssl=1&quality=1" alt="3-Đồng chí Nguyễn Phước Lộc trao Bằng khen của Ủy ban Trung ương MTTQ Việt Nam đến tập thể, cá nhân.jpg"></div><p align="center"><em>3-Đồng chí Nguyễn Phước Lộc trao Bằng khen của Ủy ban Trung ương MTTQ Việt Nam đến tập thể, cá nhân.jpg</em></p>
 
 ﻿阮福禄同志向先进集体和个人颁发越南祖国阵线中央委员会奖状。图：越勇
 
@@ -1226,7 +1226,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 据新华社报道，尼日利亚疾病预防控制中心12月15日发布的报告显示，截至11月29日，该国今年已累计报告1266例拉沙热确诊病例，其中283人死亡，病死率达22.4%，高于去年同期的18.1%。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=800&ssl=1&quality=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75" alt="越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙
 

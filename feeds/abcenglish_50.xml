@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-16T13:40:23+00:00</updated>
+  <updated>2026-12-16T14:46:23+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/militants-kill-civilians-in-pakistan-military-says/107509552</id>
+    <title>Militants launch deadly attack in Pakistan days after killing an Australian</title>
+    <updated>2026-12-16T14:46:23+00:00</updated>
+    <content type="html"><![CDATA[<p>The same separatist militant group which struck the Barrick project site earlier this month has claimed responsibility for the latest attack which Pakistan's army says killed 10 civilians.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/militants-kill-civilians-in-pakistan-military-says/107509552"/>
+    <summary>The same separatist militant group which struck the Barrick project site earlier this month has claimed responsibility for the latest attack which Pakistan's army says killed 10 civilians.</summary>
+    <category term="Terrorist Attacks"/>
+    <published>2026-12-16T14:46:23+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/tommy-robinson-sentenced-harassing-journalists/107509304</id>
     <title>Far-right British activist avoids jail for harassing journalists</title>
@@ -371,21 +382,5 @@
     <category term="Ethical Investment"/>
     <category term="Economic Trends and Indicators"/>
     <published>2026-12-16T06:22:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/christmas-day-weather-forecast-predicts-monsoon-heatwave/107507856</id>
-    <title>Christmas Day weather forecast for each Australian city</title>
-    <updated>2026-12-16T06:14:37+00:00</updated>
-    <author>
-      <name>Tom Saunders</name>
-    </author>
-    <content type="html"><![CDATA[<p>A strong high pressure system this Christmas will control the weather across southern states, while a monsoon could arrive for the first time this wet season over the north.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/christmas-day-weather-forecast-predicts-monsoon-heatwave/107507856"/>
-    <summary>A strong high pressure system this Christmas will control the weather across southern states, while a monsoon could arrive for the first time this wet season over the north.</summary>
-    <category term="Weather Forecasts"/>
-    <category term="Weather Phenomena"/>
-    <category term="Christmas"/>
-    <published>2026-12-16T06:14:37+00:00</published>
   </entry>
 </feed>

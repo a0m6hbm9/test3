@@ -756,6 +756,8 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 此外，雙方仍有一連串尚未解決的分歧，涉及關稅、關鍵礦產，以至台灣問題。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp?w=1200&ssl=1&quality=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
+
 兩名領導人或許已找到融洽相處的方式，但兩國之間的關係卻是另一回事。
 
 在峰會上，二人已在關稅及貿易提出不同的看法。
@@ -1371,8 +1373,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 美國總統特朗普（Donald Trump；川普）將年紀較小的被告稱為「野獸」（animal），並表示他應該「付出更大的代價」。
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg.webp?w=1200&ssl=1&quality=75" alt="在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。"></div><p align="center"><em>在歐洲的一條高速公路上，一名司機雙手放在膝上，而她的特斯拉正在行駛。</em></p>
 
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 

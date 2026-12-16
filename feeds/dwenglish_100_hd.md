@@ -1,3 +1,23 @@
+### Iran: How war and poverty are militarizing classrooms
+
+*2026-12-16 14:31*
+
+As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.
+
+標籤：World
+
+
+---
+### India-US trade deal: What's at stake for the Indian economy?
+
+*2026-12-16 14:27*
+
+India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some remain wary of its potential impact.
+
+標籤：World
+
+
+---
 ### Cricket: Why IPL players are being poached by Pakistan
 
 *2026-12-16 14:03*
@@ -128,6 +148,16 @@ US President Donald Trump said Russia appeared more interested in a peace deal t
 
 
 ---
+### AfD control of eastern state tests postwar consensus in Germany
+
+*2026-12-15 22:06*
+
+Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.
+
+標籤：World
+
+
+---
 ### Israel's new PM Eisenkot stirs hopes, reservations across the region
 
 *2026-12-15 19:52*
@@ -185,16 +215,6 @@ Brussels is strengthening the link between preferential trade access and human r
 Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's defense industry and the challenges facing a country whose longtime rulers have been voted out but whose new leaders have yet to take power.
 
 標籤：World
-
-
----
-### EU greenlights assisted driving software for Musk's Tesla
-
-*2026-12-15 13:30*
-
-The technology takes over most driving functions but still requires a person to be behind the wheel. The EU decision comes despite repeated criticism from Tesla founder Elon Musk.
-
-標籤：News
 
 
 ---
@@ -708,16 +728,6 @@ Zelenskyy and Finnish PM Petteri Orpo hosted a civil defense summit in Helsinki 
 
 
 ---
-### UK youth social media ban set to start in May
-
-*2026-12-08 08:04*
-
-Under 16-year-olds in the UK will be banned from using several social media platforms, the government says. The move comes as many countries across the world have already enforced or are mulling similar bans.
-
-標籤：News
-
-
----
 ### Why Fields Medal winner Peter Scholze refuses to use AI
 
 *2026-12-08 07:40*
@@ -775,16 +785,6 @@ A German-Iranian man has been convicted of abusing children and young people onl
 A top conservative says members of his CDU who vote for a far-right candidate in Saxony-Anhalt will be expelled. A court has handed down a verdict in the trial of a man accused of sadistic online crimes.
 
 標籤：News
-
-
----
-### Some scientists have linked tear gas to reproduction issues
-
-*2026-12-06 16:03*
-
-Cramps, bleeding, even miscarriages: That is what respondents to a French survey described after being exposed to police tear gas. Is the harm caused by tear gas underestimated? And should it be banned?
-
-標籤：World
 
 
 ---

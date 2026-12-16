@@ -202,35 +202,11 @@ Kes disiasat mengikut Seksyen 302 Kanun Keseksaan kerana membunuh. – TVS
 
 
 ---
-### Polis kenal pasti dua lagi dalang sindiket dadah Devid Udin - JSJN
-
-*2026-12-15 14:34｜TVS*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_1189.jpg?w=1200&ssl=1&quality=75"></div>
-
-JAKARTA, 15 Dis: Polis Diraja Malaysia (PDRM) mengenal pasti dua lagi individu di Sabah yang dipercayai menjadi dalang utama sindiket penyeludupan dadah yang turut membabitkan suspek utama, Devid Udin.
-
-Pengarah Jabatan Siasatan Jenayah Narkotik (JSJN) Bukit Aman Datuk Hussein Omar Khan berkata, kedua-dua individu itu dipercayai merupakan dalang sebenar sindiket berkenaan, manakala Devid bukan individu utama yang mengendalikan operasi tersebut.
-
-Beliau berkata, maklumat lanjut mengenai identiti kedua-dua individu itu akan dikongsi pada sidang media selepas delegasi JSJN pulang ke Malaysia.
-
-“Memang ada ‘mastermind’ lain lagi yang telah kita kenal pasti, iaitu dua orang di Sabah sendiri. Perincian mengenai mereka akan kita kongsi pada sidang media apabila kita pulang nanti,” katanya selepas pertemuan dengan Badan Siasatan Jenayah Polis Indonesia (Bareskrim) di sini hari ini.
-
-Hussein berkata, siasatan turut mendapati sindiket dadah yang beroperasi di Sabah mempunyai kaitan dengan rangkaian sindiket dadah di Kalimantan Utara, Indonesia.
-
-Beliau berkata, perkongsian maklumat dan risikan antara PDRM dengan Polis Republik Indonesia (Polri) sedang dipergiat bagi mengenal pasti hubungan serta peranan individu yang terlibat dalam rangkaian penyeludupan dadah rentas sempadan itu.
-
-Katanya, siasatan lanjut diperlukan bagi mengukuhkan bukti berhubung hubungan antara sindiket di kedua-dua negara, termasuk mengenal pasti individu yang bertindak sebagai penghubung dalam rangkaian berkenaan.
-
-Hussein mengetuai delegasi JSJN Bukit Aman ke Jakarta bagi urusan penyerahan Devid oleh pihak Polis Indonesia yang dijadualkan berlangsung esok. -TVS
-
-
----
 ### Sharbini dilantik Pengerusi PETROS berkuat kuasa 1 Disember
 
 *2026-12-16 02:19｜Saibi Gi*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-16T101333.243.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-16T101333.243.png?w=1200&ssl=1&quality=75"></div>
 
 KUCHING, 16 Dis: Bekas Ketua Pegawai Eksekutif Kumpulan Sarawak Energy Berhad, Datuk Sharbini Suhaili dilantik sebagai Pengerusi Lembaga Pengarah Petroleum Sarawak Berhad (PETROS), berkuat kuasa 1 Disember 2026.
 
@@ -269,6 +245,24 @@ Menurut kenyataan itu, sebaik tiba di lokasi, anggota bertugas segera mengawal a
 Sementara itu, JPJ Sarawak menasihatkan penunggang motosikal supaya memastikan kenderaan masing-masing berada dalam keadaan baik dan selamat sebelum memulakan perjalanan.
 
 Pemeriksaan berkala terhadap komponen motosikal termasuk rantai, tayar, brek dan lampu penting bagi mengelakkan kerosakan, sekali gus mengurangkan risiko kemalangan jalan raya. – TVS
+
+
+---
+### FAM teliti insiden di Kuching selepas Kongres ke-62
+
+*2026-12-15 23:08｜Bernama*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-6-4.png?w=1200&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 16 Dis: Persatuan Bolasepak Malaysia (FAM) akan mengadakan mesyuarat Jawatankuasa Tatatertib bagi meneliti insiden kekecohan ketika aksi separuh akhir kedua Piala FA antara Kuching City FC dan Selangor FC di Stadium Taha Ariffin, Kuching, Sarawak pada 8 Nov lepas, sejurus selepas Kongres Tahunan FAM Ke-62 pada 29 Dis ini.
+
+FAM memaklumkan penetapan masa tersebut adalah selaras dengan proses pentadbiran serta peruntukan yang termaktub dalam Statut FAM, khususnya berkaitan pelantikan barisan keanggotaan jawatankuasa berkenaan.
+
+Untuk rekod, Mesyuarat Jawatankuasa Eksekutif FAM Keenam bagi baki Penggal 2025–2029 yang berlangsung pada Rabu, 30 Sept tahun ini telah mencadangkan pelantikan barisan ahli Jawatankuasa Tatatertib FAM yang baharu untuk dikemukakan bagi mendapatkan kelulusan kongres.
+
+Sehubungan dengan itu, notis mesyuarat telah dikeluarkan pada Rabu, 30 Sept tahun ini, iaitu 90 hari sebelum Kongres Tahunan FAM Ke-62 yang dijadualkan berlangsung pada 29 Dis ini.
+
+Justeru, sebaik sahaja pelantikan barisan ahli baharu Jawatankuasa Tatatertib FAM mendapat kelulusan kongres, jawatankuasa berkenaan akan mengadakan mesyuarat dalam kadar segera bagi meneliti laporan serta membincangkan insiden kekecohan yang berlaku di Kuching.-TVS
 
 
 ---
@@ -402,11 +396,35 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 
 ---
+### Polis kenal pasti dua lagi dalang sindiket dadah Devid Udin - JSJN
+
+*2026-12-15 14:34｜TVS*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_1189.jpg?w=1200&ssl=1&quality=75"></div>
+
+JAKARTA, 15 Dis: Polis Diraja Malaysia (PDRM) mengenal pasti dua lagi individu di Sabah yang dipercayai menjadi dalang utama sindiket penyeludupan dadah yang turut membabitkan suspek utama, Devid Udin.
+
+Pengarah Jabatan Siasatan Jenayah Narkotik (JSJN) Bukit Aman Datuk Hussein Omar Khan berkata, kedua-dua individu itu dipercayai merupakan dalang sebenar sindiket berkenaan, manakala Devid bukan individu utama yang mengendalikan operasi tersebut.
+
+Beliau berkata, maklumat lanjut mengenai identiti kedua-dua individu itu akan dikongsi pada sidang media selepas delegasi JSJN pulang ke Malaysia.
+
+“Memang ada ‘mastermind’ lain lagi yang telah kita kenal pasti, iaitu dua orang di Sabah sendiri. Perincian mengenai mereka akan kita kongsi pada sidang media apabila kita pulang nanti,” katanya selepas pertemuan dengan Badan Siasatan Jenayah Polis Indonesia (Bareskrim) di sini hari ini.
+
+Hussein berkata, siasatan turut mendapati sindiket dadah yang beroperasi di Sabah mempunyai kaitan dengan rangkaian sindiket dadah di Kalimantan Utara, Indonesia.
+
+Beliau berkata, perkongsian maklumat dan risikan antara PDRM dengan Polis Republik Indonesia (Polri) sedang dipergiat bagi mengenal pasti hubungan serta peranan individu yang terlibat dalam rangkaian penyeludupan dadah rentas sempadan itu.
+
+Katanya, siasatan lanjut diperlukan bagi mengukuhkan bukti berhubung hubungan antara sindiket di kedua-dua negara, termasuk mengenal pasti individu yang bertindak sebagai penghubung dalam rangkaian berkenaan.
+
+Hussein mengetuai delegasi JSJN Bukit Aman ke Jakarta bagi urusan penyerahan Devid oleh pihak Polis Indonesia yang dijadualkan berlangsung esok. -TVS
+
+
+---
 ### SARA援金月底到期 刘镇东：130万人未动用
 
 *2026-12-16 07:37｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-16T125710.650.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-16T125710.650.png?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡16日讯）财政部副部长刘镇东指出，全国已有94%受惠者使用慈悯基本援助金（SARA），其余6%或约130万人仍未动用这笔援助金。
 
@@ -430,7 +448,7 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 *2026-12-16 05:36｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-8-2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-8-2.jpg?w=1200&ssl=1&quality=75"></div>
 
 （乔治市16日讯）一名30岁男子涉嫌与父亲发生争执后将其杀死，今日被警方押往推事庭申请延扣，并获准延扣7天，以协助调查。
 
@@ -454,7 +472,7 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 *2026-12-16 05:20｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-16T101333.243.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-16T101333.243.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋16日讯）砂能源公司前集团首席执行员拿督沙比尼获委任为砂石油公司（PETROS）董事局主席，并于本月1日正式履新。
 
@@ -478,7 +496,7 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 *2026-12-16 05:14｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Face3ded4-6caf-4719-b1e4-6e18165f2fe6.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/ace3ded4-6caf-4719-b1e4-6e18165f2fe6.webp?w=1200&ssl=1&quality=75"></div>
 
 （哥打三马拉汉16日讯）砂大争取近30年的自设教学医院即将实现，预计有关设施将在2027年底或2028年初正式投入运作。
 
@@ -506,7 +524,7 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 *2026-12-16 04:50｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2023%2F12%2FPIXX-20231222-ENVATO-SCAM.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2023/12/PIXX-20231222-ENVATO-SCAM.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋16日讯）一名41岁男子坠入网上招标采购便携式储能电源的诈骗陷阱，先后进行6次银行转账，最终损失12万2000令吉。
 

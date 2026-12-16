@@ -120,7 +120,7 @@
 
 檢視《CGTN》的影片，影片中李雪主並沒有摔倒，金正恩也並沒有大聲吼叫。進一步查看網傳影片，可發現不合理之處，影片中的女子行走時紅地氈上憑空出現一隻鞋（見圖6），以及摔倒後女子的腳長出高跟鞋鞋跟（見圖7）。
 
-<div align="center"><img src="https://i3.wp.com/www-cdn.factchecklab.org/2026/12/---6.png?w=1200&ssl=1&quality=75" alt="圖6：網傳影片截圖。"></div><p align="center"><em>圖6：網傳影片截圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---6.png&q=75" alt="圖6：網傳影片截圖。"></div><p align="center"><em>圖6：網傳影片截圖。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---7.png&q=75" alt="圖7：網傳影片截圖，由Factcheck lab合併。"></div><p align="center"><em>圖7：網傳影片截圖，由Factcheck lab合併。</em></p>
 

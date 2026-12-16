@@ -38,7 +38,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fi.waa.tw%2FowBdefw.jpeg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fi.waa.tw%2F3rTVqqA.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.waa.tw/3rTVqqA.jpeg?w=1200&ssl=1&quality=75"></div>
 
 因為有各位的支持，我們才得以不停嘗試著合擊並進，2026 年沃草預計在三條軸線上繼續努力。議題性報導、刺蝟丘丘／民防內容、FIMI Watcher／境外操弄抵抗行動，未來草報將分別分享三條軸線的每月精選，精彩內容，直送到每一位會員手中！
 

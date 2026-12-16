@@ -4420,11 +4420,11 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 2025年是帶著感謝的一年。感謝讀者的支持與受訪者的信任，讓我們能堅守獨立精神走過10年。這一年，我們的多項報導在社會發揮關鍵影響力，在10歲之際，我們也舉辦一系列活動和讀者分享這項里程碑。這份影響力報告，記錄了我們與無數讀者、支持夥伴共同成就的旅程。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-w400.jpg?w=800&ssl=1&quality=75" alt="五個方法掌握報導者"></div><p align="center"><em>五個方法掌握報導者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-w400.jpg&q=75" alt="五個方法掌握報導者"></div><p align="center"><em>五個方法掌握報導者</em></p>
 
 想知道《報導者》今天發布了什麼報導嗎？總是因各式演算法而漏接《報導者》的最新消息嗎？別擔心，我們整理支持方案、Web App與Podcast等訂閱方法，讓你成為第一時間掌握《報導者》的人！
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20180813113921-290be71d8fc6e824646e5c9598c148ec-w400.png?w=800&ssl=1&quality=75" alt="常見問題"></div><p align="center"><em>常見問題</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180813113921-290be71d8fc6e824646e5c9598c148ec-w400.png&q=75" alt="常見問題"></div><p align="center"><em>常見問題</em></p>
 
 《報導者》是一個什麼樣的媒體？營運經費來自哪裡？未來目標又是什麼？
 
