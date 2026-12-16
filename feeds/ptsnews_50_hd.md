@@ -1,3 +1,45 @@
+### 台南發現40萬年前鹹水鱷化石 台大團隊有望改寫全球最古老紀錄
+
+*2026-12-16 11:22｜更新：2026-12-16 11:22｜姜筑*
+
+台大研究團隊近期在台南發現距今40萬至80萬年前、更新世時期的鹹水鱷下顎化石，除可能是全球已知最古老的鹹水鱷化石紀錄外，更是首次證實台灣曾有「鱷科」分布，相關研究成果已於今（16）日發表於國際期刊。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305044/conversions/f3KIEd4xuaDUItltWohMUtcD8yR9ECMxVK2c5EHX-cover_lg.webp?w=1200&ssl=1&quality=75" alt="台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）</em></p>
+
+國際期刊英國《皇家學會開放科學》（Royal Society Open Science）16日發表 台灣大學最新研究 ，團隊在台南發現距今40萬至80萬年前（更新世時期）的 鹹水鱷 下顎化石，可能是全球已知最古老的鹹水鱷化石，更首次證實台灣曾有「鱷科（Crocodylidae）」成員及分布。
+
+台大研究團隊指出，這件化石最初是由化石收藏家侯立仁在台南發現並採集，後續捐贈給台南左鎮化石園區典藏，編號為ZFP-HO-11。研究團隊透過3D掃描、骨骼量測等方式，並比較現生和已滅絕鱷類標本，發現這件化石樣本與現生鹹水鱷高度相似。
+
+研究團隊進一步解釋，若其物種歸屬最終獲得確認，除證明台灣史前曾有大型鱷類存在外，也將打破先前在澳洲發現、距今約4萬至4.7萬年前的全球最古老鹹水鱷化石紀錄，同時也是全球目前所知最北的分布紀錄。
+
+台灣科技媒體中心邀請台大生命科學系教授蔡政修說明，鹹水鱷是現存體型最大的爬蟲類，但目前台灣並無該物種分布；過去研究也僅發現台灣曾有長吻鱷科（Gavialidae）及短吻鱷科（Alligatoridae）存在紀錄，因此該研究也代表，台灣鱷類滅絕事件同時包含3個主要鱷魚支系。
+
+蔡政修與自然科學博物館研究員張鈞翔均指出，最古老化石的發現地，並不等同於物種起源地，未來仍須結合更多印太地區的化石證據及分子演化研究，才能進一步釐清鹹水鱷的起源與擴散路徑。不過此次發現已顯示，早期鹹水鱷的分布範圍可能比過去認知更廣。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305045/conversions/01M9YDZR4ZH87M1XYB741HC6S8-webp.webp?w=1200&ssl=1&quality=75" alt="A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）</em></p>
+
+
+---
+### 涉詐助理費近2千萬 北市資深議員汪志冰遭聲押
+
+*2026-12-16 10:59｜更新：2026-12-16 10:59｜洪詩宸*
+
+台南發現40萬年前鹹水鱷化石 台大團隊有望改寫全球最古老紀錄
+
+涉詐助理費近2千萬 北市資深議員汪志冰遭聲押
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305043/conversions/kd8rbZWSOQcjAuPu4TGmVf46nXDpP6iJcJONqfl7-cover_lg.webp?w=1200&ssl=1&quality=75" alt="北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）"></div><p align="center"><em>北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）</em></p>
+
+剛在此次選戰連任成功的國民黨台北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，昨（15）日遭檢調搜索約談。檢方在經過漏夜偵訊後，認定汪志冰與謝姓特助涉貪情節重大，且有串證滅證之虞，今（16）日凌晨向法院聲押兩人，汪志冰2名胞兄與其餘涉案者則分別以3至20萬元不等金額交保。
+
+剛在此次九合一大選拿下7連霸的國民黨籍台北市議員汪志冰，在就職前夕遭檢舉涉嫌以人頭詐領助理費近2000萬元，士林地檢署15日指揮調查局對汪志冰的議會研究室、服務處以及住家等10處發動搜索，並帶回汪志冰等9名被告與3名證人進行約談。
+
+在經過漏夜偵訊，檢方認定汪志冰與其謝姓特助涉貪情節重大，且有串證滅證之虞，今日凌晨向法院聲押兩人。
+
+至於同案被告中，汪志冰2名胞兄分別以新台幣10、15萬元交保，楊姓前助理、謝姓特助的丈夫及女兒均以20萬元交保，李姓前助理等其餘涉案者則分別以3至5萬元不等金額交保。
+
+
+---
 ### 俄烏開戰以來最大規模換俘 雙方首波各換回500人
 
 *2026-12-16 08:15｜更新：2026-12-16 09:25｜靳元慶*
@@ -60,7 +102,7 @@
 
 高為元續任清大校長再赴美覓職 調查：全校逾6成認校譽受損
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305040%2Fconversions%2Fm6I3PpHWjUTxBxufb6kE5hyDYUrjF4rUi37SjASl-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305040/conversions/m6I3PpHWjUTxBxufb6kE5hyDYUrjF4rUi37SjASl-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 清華大學校長高為元，在今（2026）年5月獲得續任校長後的第3天，就動身赴美、參加他校校長遴選，引發「騎驢找馬」爭議。一份針對全校教職員生的調查也在昨（15）日出爐，超過6成3的人認為，高為元這樣的舉動，對校譽造成傷害。
 
@@ -78,7 +120,7 @@
 
 多數歹徒會避免在犯罪時留下線索，更不要說被拍下影像，但是在暴力猖獗的墨西哥卻多次發生直播間謀殺案。這週又有一名網紅正在直播賣帽子的時候，被槍手在鏡頭前殺害。警方正在追查嫌犯是否跟黑幫有關。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305030%2Fconversions%2FZN6gVsvpK5LGDGZqltRmquYEaIeGj6P5kcspHJ4E-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305030/conversions/ZN6gVsvpK5LGDGZqltRmquYEaIeGj6P5kcspHJ4E-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 這是墨西哥網紅阿吉拉爾生前，為自家商店直播推銷棒球帽的最後身影，沒想到後來歹徒突然持槍闖入，他中了好幾槍倒下身亡，在他身旁有另一名男子也遭到波及受傷，
 
@@ -134,7 +176,7 @@
 
 從現金支付到近年的行動支付，現在各國有部分業者開始引進刷臉支付系統。日本有百貨公司和企業員工餐廳也正在計畫採用，但是多數民眾還是很不放心，擔憂自己的臉部資料會被盜用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305033%2Fconversions%2Fh5NQ8mwOJnpltPmuDXLsy73D41aZ07KFwi6oePP4-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305033/conversions/h5NQ8mwOJnpltPmuDXLsy73D41aZ07KFwi6oePP4-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 把臉靠近攝影機就出現綠色勾勾，代表支付成功，從頭到尾不需要錢包或手機，日本這家公司的員工餐廳，從今（2026）年開始進行刷臉試驗。
 
@@ -572,7 +614,7 @@ LEAD科技學院總裁劉哲涵博士質疑，「從商業模式本身來看的�
 
 日本熊害問題持續，據《讀賣新聞》等日媒報導，東京都今（2026）年累積已捕獲23頭熊，創下自2008年以來新高。學者指出，相關情形難以單以橡實的收成情形解釋，並示警熊的活動範圍正逐漸與人類生活圈重疊，提醒民眾妥善處理不需要的柿子樹及廚餘等，避免熊接近人類生活圈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304993%2Fconversions%2FXN0bYrnayFAP4PpDtVbUoJmPxqRi0b7UODWrtXNd-cover_lg.webp&q=75" alt="東京都今年度熊捕獲數創下2008年以來新高。（資料照／美聯社）"></div><p align="center"><em>東京都今年度熊捕獲數創下2008年以來新高。（資料照／美聯社）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304993/conversions/XN0bYrnayFAP4PpDtVbUoJmPxqRi0b7UODWrtXNd-cover_lg.webp?w=1200&ssl=1&quality=75" alt="東京都今年度熊捕獲數創下2008年以來新高。（資料照／美聯社）"></div><p align="center"><em>東京都今年度熊捕獲數創下2008年以來新高。（資料照／美聯社）</em></p>
 
 日本熊害問題持續，《讀賣新聞》報導， 東京都內今年已捕獲23頭熊，創下自2008年環境省公布統計以來的新高 ，且今年秋天東京都內的熊出沒情形也比去（2025）年增加。
 
@@ -598,7 +640,7 @@ LEAD科技學院總裁劉哲涵博士質疑，「從商業模式本身來看的�
 
 紐約華裔廚師梁傑財於搭地鐵時，遭3名未成年嫌犯攻擊導致傷重不治，3名兇嫌中年紀最大、17歲的加迪斯特（Naizaya Gaddist）週一出庭時，對二級謀殺與過失殺人兩項指控矢口否認，檢方則在庭上首次公開事發當時的監視器畫面，並指控加迪斯特是這起命案的主導者；承審法官則裁定，加迪斯特須以成人身分受審。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304992%2Fconversions%2FYkQZkhKePyA8qp3GOJWkbnS1SBA6TzssMsP1RAwU-cover_lg.webp&q=75" alt="梁傑財案中的17歲嫌犯加迪斯特，週一出庭時對二級謀殺與過失殺人兩項指控矢口否認。（圖／美聯社）"></div><p align="center"><em>梁傑財案中的17歲嫌犯加迪斯特，週一出庭時對二級謀殺與過失殺人兩項指控矢口否認。（圖／美聯社）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304992/conversions/YkQZkhKePyA8qp3GOJWkbnS1SBA6TzssMsP1RAwU-cover_lg.webp?w=1200&ssl=1&quality=75" alt="梁傑財案中的17歲嫌犯加迪斯特，週一出庭時對二級謀殺與過失殺人兩項指控矢口否認。（圖／美聯社）"></div><p align="center"><em>梁傑財案中的17歲嫌犯加迪斯特，週一出庭時對二級謀殺與過失殺人兩項指控矢口否認。（圖／美聯社）</em></p>
 
 紐約華裔廚師梁傑財於搭地鐵時，遭3名未成年挑釁攻擊後傷重不治，年紀最大的17歲兇嫌加迪斯特於14日出庭，他的律師雖然試圖讓案件移送到量刑較輕的家事法庭，但法官仍裁定，加迪斯特需以成人身分受審；至於另外兩名13歲與15歲的嫌犯，則因年齡關係皆被送往家事法庭受審，且未公開姓名。
 
@@ -646,7 +688,7 @@ Lực lượng cứu hỏa khuyến cáo, khi lắp khung sắt bảo vệ cho n
 
 Tối qua, một vụ tấn công ngẫu nhiên xảy ra ngay trên đường phố khu Fengshan, thành phố Cao Hùng. Một người đi xe máy đang dừng chờ đèn đỏ thì bất ngờ bị một người đàn ông cầm rìu và lưỡi liềm liên tiếp tấn công, khiến vùng mặt và tay bị thương, rất may nạn nhân không nguy hiểm đến tính mạng. Cảnh sát nhanh chóng bắt giữ nghi phạm, điều tra với cáo buộc giết người không thành.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304990%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304990/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Người đàn ông đi xe máy tắp vào lề đường dừng lại, sau đó cầm rìu tiến về phía giao lộ, tấn công một người đi xe máy đang dừng chờ đèn đỏ, người đi đường xung quanh hoảng sợ vội vàng né tránh.Vụ việc xảy ra vào hơn 10 giờ đêm ngày 14 tại khu Fengshan, thành phố Cao Hùng. Nghi phạm họ Trương sử dụng rìu và liềm liên tục tấn công cùng một nạn nhân, sau đó bỏ trốn. Nạn nhân bị thương ở mặt và tay, được đưa đến bệnh viện cấp cứu, rất may không nguy hiểm đến tính mạng.
 
@@ -660,7 +702,7 @@ Cảnh sát nhanh chóng bắt giữ nghi phạm họ Trương. Tại hiện tr�
 
 Cục Y tế huyện Chương Hóa vừa công bố kết quả kiểm tra các cửa hàng bán đồ uống pha chế, phát hiện gần 90% cửa hàng ghi nhãn hàm lượng đường không đúng với thực tế. Thậm chí một số loại đồ uống được ghi là 50% đường nhưng hàm lượng đường thực lên đến 95%, gần bằng với loại 100% đường. Chuyên gia dinh dưỡng cảnh báo, việc hấp tụ quá nhiều đường trong thời gian dài có thể làm tăng nguy cơ béo phì và mắc các bệnh mãn tính.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304989%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304989/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Thói quen gọi trà sữa với mức 50% đường để bảo vệ sức khỏe của nhiều tín đồ mê trà sữa hóa ra chỉ là sự "tự trấn an" về mặt tâm lý. Kết quả đợt kiểm tra ngẫu nhiên đầu tiên do Cục Y tế huyện Chương Hóa vừa công bố cho thấy, gần 90% sản phẩm được giới thiệu là "50% đường" đều có hàm lượng đường thực tế sai lệch so với công bố, thậm chí có mẫu đồ uống có độ ngọt thực tế lên tới 95% so với mức đường tiêu chuẩn 100%.
 
@@ -680,7 +722,7 @@ Chuyên gia khuyến cáo, việc hấp thụ quá nhiều đường trong thờ
 
 Trước thềm Tết Nguyên đán đang đến gần, nhiều kiều bào Việt tại Đài Loan chuẩn bị về nước sum họp gia đình, dịp này cũng khiến quy định tạm hoãn xuất cảnh do nợ thuế tại Việt Nam đang trở thành tâm điểm chú ý. Kể từ khi Nghị định 252 hướng dẫn Luật Quản lý thuế có hiệu lực, tính đến ngày 31/10, đã ghi nhận hơn 250.000 thông báo tạm hoãn xuất cảnh vì nợ thuế, đặc biệt là trường hợp của 52 công dân Singapore, càng khiến dư luận quan tâm hơn, nhất là khi đông đảo kiều bào đang lên kế hoạch về quê đón Tết.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304988%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304988/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Trong văn bản gửi Đại sứ quán Singapore tại Việt Nam ngày 8/12, Cục Thuế Việt Nam xác nhận có 52 công dân Singapore thuộc diện tạm hoãn xuất cảnh do liên quan đến nghĩa vụ thuế. Trước đó, vào tháng 11, Tổng Lãnh sự quán Singapore tại TP.HCM cũng đã đưa ra khuyến cáo cho công dân nước mình. Diễn biến này tiếp tục đưa vấn đề nghĩa vụ thuế trở thành tâm điểm chú ý của dư luận.
 
@@ -698,7 +740,7 @@ Trước tình trạng này, ngành thuế đang phối hợp với lực lượ
 
 Một vụ nổ mỏ than nghiêm trọng xảy ra hôm kia tại bang Tây Bengal, miền Đông Ấn Độ, khiến ít nhất 2 người thiệt mạng, trong khi còn hơn 50 công nhân vẫn mắc kẹt sâu dưới lòng đất. Đáng lo ngại, bên trong hầm mỏ sâu tương đương 32 tầng đang tồn tại nồng độ khí độc carbon monoxide và methane rất cao, khiến công tác cứu hộ gặp nhiều khó khăn.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304987%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304987/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Người thân lo lắng túc trực đợi bên ngoài khu mỏ mong sớm nhận được tin báo người của người nhà. Vào chiều tối ngày 13 giờ địa phương bang Tây Bengal miền Đông Ấn Độ, một vụ nổ mỏ than nghiêm trọng đã xảy ra tại khu vực, khi đó có ít nhất 58 công nhân đang làm việc dưới hầm mỏ. Theo điều tra ban đầu, khí methane tích tụ trong quá trình khai thác than được cho là nguyên nhân gây ra vụ nổ. Trong số 5 người được giải cứu, có 2 người không qua khỏi. Hiện vẫn còn hơn 50 công nhân mắc kẹt bên dưới mỏ than. Khu mỏ này từng xảy ra một vụ nổ lớn vào năm 1958, khiến ít nhất 175 người thiệt mạng, không ngờ đến nay thảm kịch một lần nữa tái diễn. Đương cục Ấn Độ cho biết sẽ điều tra toàn diện, làm rõ liệu có sai sót của con người hay không và truy cứu trách nhiệm liên quan.
 
@@ -732,7 +774,7 @@ Người thân lo lắng túc trực đợi bên ngoài khu mỏ mong sớm nh�
 
 เมื่อคืนที่ผ่านมา เกิดเหตุทำร้ายคนไม่เลือกหน้า ที่เขตเฟิ่งซาน นครเกาสง ขณะที่ผู้ขับขี่รถจักรยานยนต์รายหนึ่งกำลังจอดรอสัญญาณไฟแดงอยู่บริเวณสี่แยก ถูกชายรายหนึ่งใช้ขวานและเคียวทำร้ายหลายครั้ง จนได้รับบาดเจ็บที่ใบหน้าและมือ และถูกนำตัวส่งโรงพยาบาล เคราะห์ดีไม่เป็นอันตรายถึงชีวิต เจ้าหน้าที่ตำรวจตามจับกุมผู้ก่อเหตุที่หลบหนีไปได้ในเวลาต่อมา ขณะนี้ได้ส่งตัวให้อัยการดำเนินคดีในข้อหาพยายามฆ่าแล้ว
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304985%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304985/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 ชายรายหนึ่งขี่รถจักรยานยนต์มาจอดริมทาง ก่อนถือขวานเข้าฟันผู้ขับขี่รถจักรยานยนต์ที่กำลังจอดติดไฟแดงอยู่ ผู้ขับขี่คันอื่นต้องรีบขี่รถหนีกันจ้าละหวั่น เหตุการณ์ดังกล่าวเกิดขึ้นเมื่อวันที่ 14 ธันวาคม เวลาประมาณ 22.00 น. ที่เขตเฟิ่งซาน นครเกาสง นายจางผู้ก่อเหตุใช้ขวานและเคียวฟันเหยื่อรายเดิมซ้ำหลายครั้งก่อนซิ่งรถหลบหนีไป ด้านผู้บาดเจ็บถูกนำตัวส่งโรงพยาบาล เนื่องจากมีบาดแผลที่ใบหน้าและมือ เคราะห์ดีไม่เป็นอันตรายถึงชีวิต
 
@@ -746,7 +788,7 @@ Người thân lo lắng túc trực đợi bên ngoài khu mỏ mong sớm nh�
 
 สัปดาห์นี้มีมวลอากาศเย็นหลายระลอกเคลื่อนตัวลงมา ช่วงวันที่ 20–21 ธันวาคม อากาศจะเย็นลงอย่างชัดเจน กรมอุตุนิยมวิทยาไต้หวันคาดการณ์ว่าภาคกลาง ภาคเหนือ และอี๋หลาน อุณหภูมิต่ำสุดอาจลดแตะ 12–15 องศาเซลเซียส ขณะที่ยอดเขาสูงกว่า 3,500 เมตรมีโอกาสเกิดหิมะตกหรือน้ำค้างแข็ง
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304984%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304984/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 เช้าวันนี้ (15 ธ.ค. 69) ลมหนาวและฝนที่ตกโปรยปรายทำให้สัมผัสได้ถึงอุณหภูมิที่ลดลงอย่างชัดเจน อิทธิพลของมรสุมตะวันออกเฉียงเหนือส่งผลให้พื้นที่ตั้งแต่เถาหยวนขึ้นไปทางภาคเหนือและภาคตะวันออกมีฝนตกประปราย ส่วนพื้นที่อื่นๆมีเมฆมากถึงท้องฟ้าแจ่มใส สัปดาห์นี้มวลอากาศเย็นจะแผ่ลงมาอย่างต่อเนื่อง โดยวันพฤหัสบดีนี้ ลมมรสุมจะทวีกำลังแรงขึ้น ชายฝั่งตอนเหนือของจีหลงและอี๋หลานให้ระวังฝนตกหนักในบางพื้นที่ โดยอุณหภูมิจะลดลงอย่างชัดเจนในวันที่ 20 ธันวาคม หลังมวลอากาศเย็นกำลังแรงแผ่ลงมาปกคลุม
 
@@ -766,7 +808,7 @@ Người thân lo lắng túc trực đợi bên ngoài khu mỏ mong sớm nh�
 
 กองสาธารณสุขเมืองจางฮั่วเผยผลตรวจเครื่องดื่มชงสดชุดแรก พบเกือบ 90% ของร้านค้าแจ้งปริมาณน้ำตาลไม่ตรงตามจริง บางเมนูสั่งหวาน 50% แต่มีน้ำตาลจริงสูงถึง 95% แทบไม่ต่างจากหวานปกติ นักโภชนาการเตือนว่า หากบริโภคน้ำตาลมากเกินไปเป็นเวลานาน เสี่ยงโรคอ้วนและโรคเรื้อรังตามมาได้
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304983%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304983/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 หลายคนชอบดื่มเครื่องดื่มมือเขย่าหรือชงสด โดยเลือกสั่งหวาน 50% เพราะคิดว่าดีต่อสุขภาพ แต่ระวังจะเป็นเพียงแค่การปลอบใจตัวเองเท่านั้น เพราะล่าสุดกองอนามัยจางฮว่าเผยผลการสุ่มตรวจปริมาณน้ำตาลในเครื่องดื่มมือเขย่าลอตแรก พบว่าเกือบร้อยละ 90 ของเครื่องดื่มที่ระบุว่าหวาน 50% มีปริมาณน้ำตาลไม่ตรงตามที่ระบุไว้ บางแก้วมีน้ำตาลสูงถึง 95% ของสูตรหวานปกติ
 
@@ -786,7 +828,7 @@ Người thân lo lắng túc trực đợi bên ngoài khu mỏ mong sớm nh�
 
 เกิดเหตุระเบิดรุนแรงภายในเหมืองถ่านหินใต้ดิน ที่รัฐเบงกอลตะวันตก ทางตะวันออกของอินเดีย เบื้องต้นมีผู้เสียชีวิตแล้ว 2 ราย และยังมีคนงานอีกกว่า 50 คน ติดค้างอยู่บริเวณชั้นที่ 32 ของเหมือง ซึ่งเต็มไปด้วยก๊าซพิษ ทั้งคาร์บอนมอนอกไซด์และมีเทน โอกาสรอดชีวิตจึงริบหรี่
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304982%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304982/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 เมื่อช่วงเย็นวันที่ 13 ธันวาคม ตามเวลาท้องถิ่น เกิดเหตุแก๊สระเบิดในเหมืองถ่านหินใต้ดิน ทางตะวันออกของอินเดีย ครอบครัวของผู้ประสบภัยต่างรอคอยอย่างใจจดใจจ่อ หลายคนถึงกับกลั้นน้ำตาไว้ไม่อยู่ ขณะเกิดเหตุมีคนงานปฏิบัติงานอยู่ในเหมืองอย่างน้อย 58 คน เบื้องต้นคาดว่าเกิดจากการสะสมของก๊าซมีเทนระหว่างขุดถ่านหิน ล่าสุดเจ้าหน้าที่สามารถช่วยเหลือคนงานขึ้นมาได้แล้ว 5 คน ในจำนวนนี้เสียชีวิต 2 ราย ขณะที่อีกกว่า 50 คนยังคงติดค้างอยู่ ทั้งนี้ เหมืองดังกล่าวเคยเกิดเหตุระเบิดครั้งใหญ่มาแล้วเมื่อปี พ.ศ. 2501 คร่าชีวิตผู้คนอย่างน้อย 175 ศพ ก่อนเกิดโศกนาฏกรรมซ้ำรอยในครั้งนี้ ทางการอินเดียเตรียมสอบสวนว่าเข้าข่ายความประมาทเลินเล่อหรือไม่ เพื่อเอาผิดผู้เกี่ยวข้องต่อไป
 
@@ -820,7 +862,7 @@ Petugas damkar menyarankan warga yang hendak memasang teralis jendela untuk memi
 
 Serangan acak terjadi di Distrik Fengshan, Kaohsiung, Senin malam. Seorang pengendara motor yang menunggu lampu merah tiba-tiba diserang pria bersenjata kapak dan pisau sabit hingga melukai wajah dan tangannya. Polisi menangkap pelaku dan menyerahkannya ke kejaksaan atas dugaan percobaan pembunuhan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304980%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304980/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Berhenti di pinggir jalan, seorang pria mengambil kapak lalu menyerang salah satu pengendara motor yang menunggu lampu merah, membuat pengendara lain panik menghindar. Dalam insiden di Distrik Fengshan, Kaohsiung, Senin malam sekitar pukul 22.00 itu, pelaku bermarga Chang menyerang korban dengan kapak dan pisau sabit hingga melukai wajah serta tangannya, lalu kabur. Beruntung, kondisi korban tidak mengancam jiwa.
 
@@ -834,7 +876,7 @@ Polisi segera meringkus tersangka dari lokasi yang dipenuhi bercak darah. Korban
 
 Gelombang udara dingin pekan ini berpotensi mencapai massa udara dingin kontinental pertama tahun ini pada 20-21 Desember, menurunkan suhu Taiwan tengah-utara hingga Yilan ke 12 derajat Celcius dan memicu salju di pegunungan di atas 3.500 meter. Terutama di pagi dan malam hari, warga yang beraktivitas di luar ruangan diimbau menjaga kehangatan tubuh.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304979%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304979/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Angin sejuk disertai gerimis pada Selasa pagi membuat warga yang hendak beraktivitas merasakan penurunan suhu signifikan. Angin monsun timur laut tiba dan menurunkan hujan singkat sporadis di wilayah timur dan Taoyuan ke utara. Namun, cuaca minggu ini akan diselimuti oleh beberapa gelombang massa udara dingin. Angin monsun timur laut yang kembali menguat pada Kamis berpotensi menurunkan hujan agak lebat di pesisir utara Keelung dan Yilan. Penurunan suhu kentara akan terjadi pada tanggal 20 saat massa udara dingin yang jauh lebih kuat tiba.
 
@@ -854,7 +896,7 @@ Kadar uap air tanggal 20-21 berkurang, kondisi beralih menjadi pola cuaca kering
 
 Biro Kesehatan Umum Changhua mengumumkan hasil pemeriksaan sampel tahap pertama terhadap toko minuman kocok. mendapati hampir 90 persen gerai minuman salah mencantumkan kadar gula. bahkan varian setengah gula mencapai 95 persen gula penuh. Ahli gizi mengingatkan gula berlebihan memicu obesitas dan penyakit kronis.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304978%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304978/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Banyak orang yang membeli minuman kocok untuk melepas dahaga menganggap opsi "setengah gula" merupakan alternatif yang lebih sehat, namun ini mungkin hanya sekadar sugesti. Biro Kesehatan Umum Kabupaten Changhua merilis hasil inspeksi acak tahap pertama terhadap kadar gula minuman kocok, hampir 90% minuman yang diklaim "setengah gula" ternyata tidak sesuai fakta, bahkan ada yang mencapai 95%.
 
@@ -874,7 +916,7 @@ Pakar nutrisi memperingatkan, asupan gula berlebihan dalam jangka panjang dapat 
 
 Terjadi ledakan hebat di tambang batu bara Benggala Barat, India Timur kemarin, menewaskan sedikitnya dua orang dan mengakibatkan lebih dari 50 orang terjebak di lubang tambang dengan kedalaman 32 tingkat. Tingginya gas karbon monoksida dan metana dalam tambang membuat peluang selamat korban terjebak sangat kecil.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304977%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304977/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 Keluarga para penambang menunggu dengan cemas dan menangis histeris di luar lokasi tambang batu bara Benggala Barat, India timur, menyusul ledakan gas pada sore tanggal 13 waktu setempat. Dari sekitar 58 pekerja di dalam tambang saat insiden akibat dugaan penumpukan gas metana itu, lima orang berhasil dievakuasi, dua darinya kemudian meninggal, sementara lebih dari 50 lainnya masih terjebak. Tambang ini pernah meledak pada 1958 dan merenggut sedikitnya 175 nyawa. Kini, tragedi serupa terulang. Pemerintah India segera meluncurkan penyelidikan menyeluruh atas dugaan kelalaian serta menentukan pihak-pihak yang harus bertanggung jawab.
 
@@ -886,11 +928,11 @@ Keluarga para penambang menunggu dengan cemas dan menangis histeris di luar loka
 
 歐洲央行14日公布新版歐元紙鈔設計評選結果，最終由「河流與鳥類」主題中選。根據歐洲央行公布的設計圖，新版鈔券正面將以不同河流景觀及鳥類，呈現歐洲生態多樣性，背面則為歐盟機構建築。歐洲央行總裁拉加德表示，希望2030年就能看到新版紙鈔正式推出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304975%2Fconversions%2FbAfme8DgYgj2wrg3njkXJxDKfBGE5xU3PDWJ49Su-cover_lg.webp&q=75" alt="（圖／歐洲中央銀行ECB）"></div><p align="center"><em>（圖／歐洲中央銀行ECB）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304975/conversions/bAfme8DgYgj2wrg3njkXJxDKfBGE5xU3PDWJ49Su-cover_lg.webp?w=1200&ssl=1&quality=75" alt="（圖／歐洲中央銀行ECB）"></div><p align="center"><em>（圖／歐洲中央銀行ECB）</em></p>
 
 歐洲中央銀行 於歐洲中部時間14日下午5時半（台灣時間15日凌晨），公布新版歐元紙鈔設計評選結果，以及中選主題的設計圖，最終由「河流與鳥類」主題獲選。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304976%2Fconversions%2F01M9WE99ZMRT7VN7JXCZKCPKYT-webp.webp&q=75" alt="（圖／Ｘ@Europarl_EN）"></div><p align="center"><em>（圖／Ｘ@Europarl_EN）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304976/conversions/01M9WE99ZMRT7VN7JXCZKCPKYT-webp.webp?w=1200&ssl=1&quality=75" alt="（圖／Ｘ@Europarl_EN）"></div><p align="center"><em>（圖／Ｘ@Europarl_EN）</em></p>
 
 根據歐盟央行公布資訊，此次歐元新紙鈔設計發想共分為 兩大主題 ：「河流與鳥類」及「歐洲文化」，兩組合計共有10件設計案入圍最終評選階段。
 
@@ -914,7 +956,7 @@ Keluarga para penambang menunggu dengan cemas dan menangis histeris di luar loka
 
 美國與越南今（15）日在G20峰會期間簽署貿易協議，根據雙方聯合聲明，越南將取消絕大多數美國工業及農產品的進口關稅，並向美國採購20架全新波音飛機、總金額估逾190億美元（約台幣6290億元），以及約10億美元的國防裝備。美越貿易協定還有哪些重點內容？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304974%2Fconversions%2FqIQq33sSr7Z0aRLrrINxlOAxtv4UI3farVWvtFKA-cover_lg.webp&q=75" alt="美國總統川普與越南國家主席蘇林於G20峰會簽訂貿易協定。（圖／美聯社）"></div><p align="center"><em>美國總統川普與越南國家主席蘇林於G20峰會簽訂貿易協定。（圖／美聯社）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304974/conversions/qIQq33sSr7Z0aRLrrINxlOAxtv4UI3farVWvtFKA-cover_lg.webp?w=1200&ssl=1&quality=75" alt="美國總統川普與越南國家主席蘇林於G20峰會簽訂貿易協定。（圖／美聯社）"></div><p align="center"><em>美國總統川普與越南國家主席蘇林於G20峰會簽訂貿易協定。（圖／美聯社）</em></p>
 
 美國總統川普與越南國家主席蘇林於今（15）日G20峰會期間，簽訂一項貿易相關協定。協定內容包含越南將取消美國進口的大多數工、農產品關稅徵收、向美國購買及租賃波音飛機，以及採購約10億美元的國防裝備等。
 
@@ -940,7 +982,7 @@ Keluarga para penambang menunggu dengan cemas dan menangis histeris di luar loka
 
 國防部日前宣布自明（2027）年起實施教召新制，改為連續4年每年召訓1次、每次14天，並於今（15）日召開記者會，進一步說明相關細節。新制教召如何選出召集人員？教召訓練內容與過往有何不同？被教召者會有哪些補償措施？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304973%2Fconversions%2FevQP5Cf8UvFL8qiaDO3KSLTng3X5ZWkQH2Kmy5cl-cover_lg.webp&q=75" alt="國防部宣布於2027年起推動教召新制。"></div><p align="center"><em>國防部宣布於2027年起推動教召新制。</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304973/conversions/evQP5Cf8UvFL8qiaDO3KSLTng3X5ZWkQH2Kmy5cl-cover_lg.webp?w=1200&ssl=1&quality=75" alt="國防部宣布於2027年起推動教召新制。"></div><p align="center"><em>國防部宣布於2027年起推動教召新制。</em></p>
 
 國防部日前宣布，自明年起實施教召新制，改為連續4年每年召訓1次、每次14天，並於15日召開記者會說明教召新制細節。
 
@@ -988,7 +1030,7 @@ Keluarga para penambang menunggu dengan cemas dan menangis histeris di luar loka
 
 【島在現場】 航空城徵收期限將屆，仍有居民未安置｜2026.12.15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304960%2Fconversions%2FpM5zIlakhsh0OEXdW10mSo5UusQpDzZplLGi1Y3Q-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304960/conversions/pM5zIlakhsh0OEXdW10mSo5UusQpDzZplLGi1Y3Q-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 ?xml encoding="utf-8" ?​ ​ 參與說明會的拆遷戶表示，當初居民全力配合國家政策，但房屋完工期程不是居民能夠決定，希望能夠展延年底搬遷期限。民航局人員向居民表示，年底搬遷期限不變，補償費、獎勵金等也維持不變，至於許多居民向市府申請延期搬遷是否能延後，民航局人員表示要再詢問工程單位。 ​ ​
 
@@ -998,19 +1040,19 @@ Keluarga para penambang menunggu dengan cemas dan menangis histeris di luar loka
 
 想收到最新推播，加入我們的島line社群
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fourisland.pts.org.tw%2Fsites%2Fdefault%2Ffiles%2Fu795%2F364655_0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/ourisland.pts.org.tw/sites/default/files/u795/364655_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 對於無法在年底前搬遷的拆遷戶，民航局昨日(12/14)召開「包租代管」政策說明會，居民認為民航局原本答應安置，現在卻改口交由業者媒合租屋，租金也沒有補助，安置方案嚴重縮水。航空城地方促進會理事長陳錫達表示，在桃園市政府管轄範圍內的蛋白區，市府就提供A18安置住宅尚未配售的，提供拆遷戶入住，居民不須付租金只需負擔管理費，他建議民航局應該比照桃園市政府，不應一國兩制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fourisland.pts.org.tw%2Fsites%2Fdefault%2Ffiles%2Fu795%2F364651_0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/ourisland.pts.org.tw/sites/default/files/u795/364651_0.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304957%2Fconversions%2F01M9W6FRVTCHK4HG7AGS87ZG5P-webp.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304957/conversions/01M9W6FRVTCHK4HG7AGS87ZG5P-webp.webp?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fourisland.pts.org.tw%2Fsites%2Fdefault%2Ffiles%2Fupload%2Fnode%2Fproject%2Ffields%2Ffield_image%2F%25E5%25B3%25B6%25E7%2589%25B9%25E5%2588%25A5%25E4%25BC%2581%25E5%258A%2583%25E5%25B0%25BA%25E5%25AF%25B8.jpg&q=75" alt="航_空城｜史上最大徵收案啟動"></div><p align="center"><em>航_空城｜史上最大徵收案啟動</em></p>
+<div align="center"><img src="https://i3.wp.com/ourisland.pts.org.tw/sites/default/files/upload/node/project/fields/field_image/%E5%B3%B6%E7%89%B9%E5%88%A5%E4%BC%81%E5%8A%83%E5%B0%BA%E5%AF%B8.jpg?w=1200&ssl=1&quality=75" alt="航_空城｜史上最大徵收案啟動"></div><p align="center"><em>航_空城｜史上最大徵收案啟動</em></p>
 
 來到桃園市大園區竹圍里，風很大。這裡是桃園航空城計畫徵收的優先搬遷地區之一，空蕩的街道，寫著「封」字的噴漆、釘上木板的門窗，正宣告著這地區即將走入歷史。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fourisland.pts.org.tw%2Fsites%2Fdefault%2Ffiles%2Fourisland-favicon-2020-w100.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/ourisland.pts.org.tw/sites/default/files/ourisland-favicon-2020-w100.png?w=1200&ssl=1&quality=75"></div>
 
 ourisland.pts.org.tw
 
@@ -1048,9 +1090,9 @@ ourisland.pts.org.tw
 
 橋頭地院發言人毛妍懿庭長11日表示，「林宸佑涉嫌《反滲透法》等案件，從偵查中起已羈押近11個月，本院審酌現有證據及整體案情，於本月3日裁定林宸佑具保50萬元。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304629%2F56AFKtfYwEDTLe43lR4KQgvR7XZfqECBA1MnGkal.jpg&q=75" alt="「馬德」涉國安法獲50萬交保 檢方：仍有羈押必要已提抗告 ｜ 公視新聞 PNN"></div><p align="center"><em>「馬德」涉國安法獲50萬交保 檢方：仍有羈押必要已提抗告 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304629/56AFKtfYwEDTLe43lR4KQgvR7XZfqECBA1MnGkal.jpg?w=1200&ssl=1&quality=75" alt="「馬德」涉國安法獲50萬交保 檢方：仍有羈押必要已提抗告 ｜ 公視新聞 PNN"></div><p align="center"><em>「馬德」涉國安法獲50萬交保 檢方：仍有羈押必要已提抗告 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news.pts.org.tw/favicon-96.png?w=1200&ssl=1&quality=75"></div>
 
 政府也多次示警，宗教活動在中國長期被視為統戰工具，2019年起，至少14件國人因宗教信仰，在對岸受拘禁、限制人身自由的陳情案件，尤其以一貫道最多，15日上午參加宗教表揚大會的總統賴清德，除了再度提醒國人留意，也強調保護民主自由、宗教自由的決心。
 
@@ -1075,51 +1117,3 @@ ourisland.pts.org.tw
 雲報政經產業研究院副社長柴煥欣指出，「部分的資金從股市當中撤離，也是因為估值太高的因素，所以會對股價指數進行修正。只不過是說，對於先進製程的需求，從原本的產能利用率120%，可能只不過會縮到100%出頭，意思說產能還是滿載。」
 
 此外，美國商務部長盧特尼克17日將赴參議院銀行委員會作證，AI出口管制議題勢必受高度檢視，市場緊盯美方是否釋出加強監管訊號。本週也須關注美國11月的生產者物價指數等數據，觀察通膨與消費動能，但專家評估，即使美方再祭新措施，從長期來看，對台灣半導體產業的影響有限。
-
-
----
-### 全動署說明教召選員機制 部隊提需求、電腦依專長媒合
-
-*2026-12-15 13:34｜更新：2026-12-15 14:05｜方雋淮*
-
-國防部明（2027）年推動教召新制，但引發民怨，有些人擔心會影響工作、生活，因此行政院長卓榮泰要求國防部採公平機會、不要偏頗。全動署今（15）日對外說明教召選員機制，由部隊提出需求，再透過電腦系統，按照所需專長實施選員。
-
-後備部隊演練與共軍交火，過程中還要投入戰傷救護，國軍透過實戰化訓練提升後備戰力。明年起更實施教召新制，包括教召維持14天、連訓4年、固定編組，引來外界質疑教召選員公平性。
-
-行政院長卓榮泰要求國防部，應採取公平、隨機、勿偏頗的方式，國防部對此召開記者會回應。對於教召選員機制，全動署表示，部隊提出需求，再透過電腦系統，按照所需專長實施選員，具備一定的公平性。
-
-全動署副署長吳來益表示，「並不是所有的後備軍人，他就會在退伍的第一年就會接受到召集，並依照後備軍人的階級、軍職專長、退伍年限、召訓紀錄等條件，由電腦媒合適當的人員，並非隨機抽籤。」
-
-台灣維持最多4次教召，一共56天。國防部表示，參考以色列、新加坡、瑞士等國的後備軍人制度，又以新加坡退伍後10年完成7次高強度訓練為參考重點。國軍強調，教召新制有效縮短戰力恢復的時間，以及戰力銜接的間隔。
-
-對於教召新制引發民怨，像是教召到外離島，民眾要負擔交通費，全動署回應，只要能提供工作地證明，可以按交通費實支實銷，但沒有納入高鐵，引發關注。國防部強調，正研擬補償機制。
-
-吳來益說明，「也造成許多教召員的不便，這我們也坦承，就是從他的戰鬥部隊加給，或是從他各項津貼上，來實施這個補償措施。」
-
-另外，有後備軍人抱怨半年內被教召2次，國防部清查發現有454人受影響，後續會跟教召單位檢討演訓頻次；至於志願役女兵仍沒有納入教召，外界關切修法進度，國防部回應，女性後備軍人有納入編管名冊，現階段仍以志願教召為主。
-
-
----
-### Meta旗下社群平台無預警停權 受害者自救會籲數發部協助
-
-*2026-12-15 13:37｜更新：2026-12-15 18:12｜張梓嘉*
-
-Meta旗下社群平台近期再次發生大規模無預警停權災情，上萬名受害者組成自救會，向立委求助。立委今（15）日舉行記者會，要求數位發展部積極作為，不要讓受害者得自力救濟、打越洋官司討回帳號。數發部則回應，會與Meta聯繫了解，協助民眾。Meta回應，若有發生帳號遭誤刪情形，將會予以恢復。
-
-一個擁有5、6萬粉絲的知名寵物粉絲團，去（2025）年底無端遭到停權，團長向官方求助，也去函Meta，都沒有辦法解決，最後只好透過跨國司法訴訟才討回自己的帳號，結果現在還被列為警示戶。
-
-Meta停權自救會成員湯先生表示，「很多人不是這麼的、像我這麼幸運，可以經過一年之後，還可以奇蹟地把它要回來，所以我覺得這非常需要重視。」
-
-Meta旗下社群平台，今（2026）年中旬發生包括知名網紅、政治人物以及媒體，因為Meta技術錯誤，導致帳號被誤判為未滿13歲，引發一波討論。近期再次發生大規模的無預警停權災情，上萬民受害者組成自救會，向立委求助並向數發部陳情。
-
-Meta停權自救會成員TY Wang說：「拿回來之後，美國那邊法院也是判定Meta不需要做任何賠償，對台灣的用戶來說都沒有任何保障。」
-
-立委15日舉行記者會，要求數發部積極作為，不要讓受害者得自力救濟，也要求數發部和Meta討論，改善人為審查等問題。
-
-民眾黨立委洪毓祥質疑，「數發部是可以長期跟稽核，那請問你有多少民眾、商家、廣告主受到影響？受影響的損失你怎麼統計？金額更是多少？」
-
-數位發展部數位產業署副署長黃雅萍回應，「Meta他已經在我們的要求底下，在今年3月推出相關服務，所以至少要能夠讓我們的民眾，停權的情況的時候，事實上是可以有一個對口的單位。」
-
-民眾黨團強調，會推動《數位通訊傳播法》立法，要求Meta等跨國平台停權時要具體告知違規理由，並由官方設立外部爭端解決機制，如果平台不予理會，最重開罰5000萬元，可按次開罰。
-
-對此Meta發言人回應，理解無法使用帳號可能令人感到挫折，Meta會對違反政策的帳號採取措施，如果用戶認為判斷錯誤可以提出申訴，若發現帳號遭到誤刪，Meta將會予以恢復。

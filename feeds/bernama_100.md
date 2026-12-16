@@ -1,8 +1,68 @@
+### 阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
+
+*2026-12-16 12:12｜BERNAMA*
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/bc523815d26beab38cd1c625e6c278506b220e2a4a04f?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡16日马新社讯）明年被视为媒体业充满挑战的一年，通讯部长拿督斯里法米期望，拿督阿鲁拉祖出任马新社新任总执行长，能推动该社永续经营及巩固公信力。
+
+法米在其办公室移交委任状予阿鲁拉祖后对记者说，阿鲁拉祖丰富的新闻工作经验，尤其是此前担任马新社总编辑的经历，可谓是重要资产，以领导这家国家新闻社应对人工智能（AI）迅猛发展、年轻一代获取资讯的趋势转变，以及日益繁重的大型活动采访工作。
+
+出席者包括通讯部秘书长拿督罗芝雅、副秘书长（策略传播及创意产业）拿督巴利亚、马新社主席拿督斯里黄振威及前总执行长拿汀巴杜卡努鲁阿菲达。
+
+现年58岁的阿鲁拉祖接替合约于12月15日届满的努鲁阿菲达，出任上述要职。
+
+法米说：“随着各大社交媒体平台的涌现，加上年轻一代即Z世代获取资讯的方式，以及来自AI的挑战，如何维持永续经营是马新社乃至整个媒体业面对的最大挑战之一。
+
+“不过，我相信阿鲁拉祖能够很好的协助掌舵马新社。”
+
+他指出，尽管总执行长的职责有别于编采工作，更侧重于机构的整体管理，但他相信阿鲁拉祖的新闻工作背景，有助于有效协调马新社的运作。
+
+谈及我国明年将迎来多项盛事，包括大马独立70周年庆典及东南亚运动会，对于这方面的规划安排，法米说，马新社仍须优先注重新闻素质、报道的准确性及财务永续，以免运作受阻。
+
+“尤其是过去3、4个月，我们有时在获取及发布资讯后，才发现我们撰写的新闻可能不太准确。
+
+“在我看来，像马新社这样的机构，所面对的挑战是如何始终维护马新社的公信力及声誉。”
+
+他指出，马新社编采及营运团队明年的采访强度及工时压力，预计与大马此前担任东盟主席国期间相当，因此全体同仁须做好充分准备。
+
+另一方面，阿鲁拉祖在同一场合受访时，感谢法米、黄振威及马新社董事部给予他信任，让他领导马新社。
+
+他说，这项任命不仅是对他个人的肯定，也是对马新社全体同仁的认可，尤其是一直以来与他紧密合作的编采部同仁。
+
+谈及上任后的愿景，阿鲁拉祖决心进一步强化马新社作为政府官方传播机构的核心作用，向社会及利益相关方传达准确资讯。
+
+“首先，马新社是政府的传播机构，因此，我们将确保能更有效的履行这项职责，让政府的所有政策及资讯都能传达给利益相关方，包括人民和马新社的客户。”
+
+此外，法米向在马新社服务41年的努鲁阿菲达致以崇高谢意，包括她当中有3年是以总执行长的身分领导马新社。
+
+法米说，在努鲁阿菲达领导马新社的3年间，许多改革在幕后成功推行，包括在昌明政府执政初期，因应国家审计署的指正改善治理，以及通过扩大国家记者日关爱基金及加强社会保障，增进媒体从业员的福祉。
+
+“许多工作都在幕后进行，但对我而言，这是一项令人深感自豪的成就。因此，我祝愿努鲁阿菲达身体健康，能够过着活跃的生活。她曾透露，希望将生活重心放在家庭。”
+
+另一方面，黄振威感谢努鲁阿菲达多年来为马新社服务及付出，并形容她是一名非常敬业的同事。
+
+“我要感谢她为这家机构所作的一切贡献及服务。”
+
+黄振威也祝贺于1991年加入马新社的阿鲁拉祖受委为总执行长，并表示他是最有资格担任这项职务的人选。
+
+他提到，阿鲁拉祖的整个新闻生涯都在马新社度过，充分了解这项职务所需承担的工作及责任。
+
+阿鲁拉祖于1991年加入马新社担任见习记者，2024年2月受委为总编辑，并于今年11月获霹雳苏丹纳兹林沙殿下颁赐霹雳王冠拿督勋章（DPMP），受封拿督勋衔。
+
+努鲁阿菲达是已故资深记者AR卡马鲁丁的女儿，她于2023年10月缔造历史，成为马新社首名女总编辑，并从2024年2月起担任总执行长。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fcb41f3617c999f8a7a2698531e07310e6b2132ca152b6-medium&q=75"></div>
+
+標籤：阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力、news malaysia
+
+
+---
 ### 阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 *2026-12-16 11:10｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/377c3474e7c61507af8e3739f346ca926b21ff5a3d714?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡16日马新社讯）马新社总编辑拿督阿鲁拉祖受委为新任总执行长，即日起生效。
 
@@ -42,7 +102,7 @@
 
 诺韩琪拉现为电视组主任，曾在视听组（现为马新社电视）、财经新闻组及全国新闻组服务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fcb41f3617c999f8a7a2698531e07310e6b2132ca152b6-medium&q=75"></div>
 
 標籤：阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑、news malaysia
 
@@ -52,7 +112,7 @@
 
 *2026-12-15 20:30｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fcb41f3617c999f8a7a2698531e07310e6b2132ca152b6&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/cb41f3617c999f8a7a2698531e07310e6b2132ca152b6?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡15日马新社讯）在新闻界历经逾41年的峥嵘岁月后，马新社总执行长拿汀巴杜卡努鲁阿菲达今日荣休，她任职期间的经验、领导才能及专业贡献，为其深爱的这家国家新闻社留下宝贵传承。
 
@@ -90,7 +150,7 @@
 
 努鲁阿菲达于1993年取得玛拉工艺大学大众传播学士学位，并于2011年在国立大学修读传播管理硕士课程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
 
 標籤：结束41年新闻生涯·努鲁阿菲达今荣休、news malaysia
 
@@ -100,7 +160,7 @@
 
 *2026-12-16 10:11｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd2660a5cdc027738bfcb88ad15626b4f6b20e33b20dec&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2660a5cdc027738bfcb88ad15626b4f6b20e33b20dec?w=800&ssl=1&quality=75"></div>
 
 （布城15日马新社讯）政府放眼最迟在2027年第2次国会会议前，完成4项治理改革议程，包括将首相任期限制在10年，以及律政司与检控官职能分离。
 
@@ -126,43 +186,41 @@
 
 其他优先事项包括涉及高教机构的第二阶段反霸凌法令修正案、2027年验尸官法案、煽动法令相关的法律倡议，以及2027年法律改革委员会法案。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
+
 標籤：政府放眼明年完成4项治理改革·阿莎丽娜：成立特工队推进改革、news malaysia
 
 
 ---
-### 【黄金投资案】16人到反洗黑钱办公室录供助查
+### 内政部：NSRC归还1502万予网诈受害者
 
-*2026-12-16 10:10｜BERNAMA*
+*2026-12-16 12:17｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa286738aff223e8cd5e18e4efd32dedf6b20c32bd6b7d&q=75"></div>
+内政部：NSRC归还1502万予网诈受害者
 
-（吉隆坡15日马新社讯）16人包括6名女子今天在位于敦拉萨路的反洗黑钱办公室录供，以协助调查斯里士曼丹（Sri Semantan）黄金投资案。
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4aefce4c89a28bdf42cb4d85fb269d3b6316fbc5223de?w=800&ssl=1&quality=75"></div>
 
-上述人等身穿橙色扣留服乘坐大马皇家警察的客货车，在数名警员和警官的护送之下，于早上约9时30分抵达该办公室。
+（吉隆坡16日马新社讯）在2022年至今年11月期间，国家诈骗应对中心（NSRC）成功把1502万令吉归还给网络诈骗受害者。
 
-据了解，他们针对有关黄金投资活动录供，调查工作也着重于资金交易流向，以及与该投资计划相关的事务，以鉴定是否有违法行为。
+内政部副部长拿督斯里山苏安努亚说，在相同期间，多达3705万令吉遭扣押。
 
-然而，截至目前未有关于上述人等的身份、他们在投资计划中扮演的角色，以及执法单位调查结果的官方消息。
+“仅在今年1月至11月期间，NSRC接获25万3155通电话，成功拦截876万令吉，另有1180万令吉被扣押，以及成功把769万令吉归还给受害者。”
 
-另一方面，另有11人包括1名网红被延长扣留协助调查此案，以致迄今被捕人数达27人。
+他今天在国会上议院问答环节，针对拿督尼尔森上议员询问关于NSRC、警方及金融机构之间协调加速冻结网诈交易的成效，以及为提高归还给受害者的款额所采取的改善措施，如此答复。
 
-这4男7女在今早约11时30分被带到反洗黑钱办公室录供。
+山苏安努亚说，改善措施涉及分阶段把警方的报案系统与国家反诈骗平台（NFP）整合，以便更迅速地传递资料，并减少采取后续行动时的延误。
 
-所有嫌犯在吉隆坡增江扣留所遭延扣4天，直至12月18日。
+他指出，当局也加强使用NFP，以加快金融机构之间共享交易资料、追踪收款账户及协调拦截款项的行动。
 
-随着最新一轮逮捕行动，目前录供人数增至14名男子及13名女子，包括今早的16人。
+针对尼尔森提出关于加速归还款项的附加提问，山苏安努亚说，一个银行户头可能涉及多宗诈骗案及不同的受害者，因此，警方必须细查及追查，才能考虑归还款项。
 
-另外，武吉阿曼警察总长秘书处反洗黑钱罪案调查组主任拿督法兹利山说，警方相信仍有许多有关投资计划的受害者可能碍于面子，或尚未意识到本身已受骗，而未报案。
+“可归还的款项总额胥视调查结果、成功追踪到的款项去向及余额，以及法庭的裁决。”
 
-他指出，初步调查发现，该投资计划通过数名网红进行宣传，以吸引民众的兴趣。
+NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包括追踪及拦截受害者的资金流向，民众可通过24小时运作的997热线联络该中心。
 
-涉案网红相信是为该计划进行宣传而获得酬劳，惟警方仍在彻查，以鉴定他们所收取的数额。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fcb41f3617c999f8a7a2698531e07310e6b2132ca152b6-medium&q=75"></div>
 
-此前，武吉阿曼商业罪案调查局总监拿督鲁斯迪说，警方在今年1月至12月11日期间，一共接获31宗关于斯里士曼丹黄金投资计划的投报，涉及的损失总额达75万5369令吉，并已开启9份调查档案。
-
-根据媒体上周四的报道，警方在对有关黄金投资计划展开调查后，已逮捕12人及冻结总额超过318万令吉的34个银行户头。
-
-標籤：【黄金投资案】16人到反洗黑钱办公室录供助查、news malaysia
+標籤：内政部：NSRC归还1502万予网诈受害者、news malaysia
 
 
 ---
@@ -170,7 +228,7 @@
 
 *2026-12-15 17:03｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F7b9b23fef36c8638ee49e76fb65d965c66f524f439b87&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/7b9b23fef36c8638ee49e76fb65d965c66f524f439b87?w=800&ssl=1&quality=75"></div>
 
 （莎阿南15日马新社讯）雪兰莪苏丹沙拉弗丁殿下御准褫夺雪州王室理事会前秘书哈娜菲莎所获颁的3项勋衔，这项决定自12月3日起生效。
 
@@ -188,6 +246,8 @@
 
 她抵触2009年反贪污委员会法令第18条文，并可在相同法令第24（2）条文下被判刑。一旦罪成，可被判监禁不超过20年，以及罚款不少于贿金的5倍，或1万令吉，视何者为高。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
+
 標籤：涉嫌呈虚假文件申领婚礼款项·雪州王室前秘书3勋衔被褫夺、news malaysia
 
 
@@ -196,7 +256,7 @@
 
 *2026-12-15 16:48｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c8160cf74c453d954f4f1b98d5ad7d5f6b20fe86c626d?w=800&ssl=1&quality=75"></div>
 
 （乔治市15日马新社讯）槟州行政议员拿督拉希迪将于本月31日辞职，以示尊重党领导层的决定。
 
@@ -214,6 +274,8 @@
 
 在2023年槟州选举中，希盟与国阵竞逐40个州议席并赢得29席，随后组成团结政府。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
+
 標籤：拉希迪月底辞槟行政议员职、news malaysia
 
 
@@ -222,7 +284,7 @@
 
 *2026-12-15 15:36｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0448a25968c2bb44e28ee3c3a904b3a06b20ed766c16d&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/0448a25968c2bb44e28ee3c3a904b3a06b20ed766c16d?w=800&ssl=1&quality=75"></div>
 
 （古晋15日马新社讯）砂拉越总理丹斯里阿邦佐哈里指出，新内阁阵容仍在评估中，需要经过审慎考虑后才能作出最终决定。
 
@@ -244,6 +306,8 @@
 
 他在2027年跨年倒计时活动新闻发布会上说，阿邦佐哈里在州选举中获得新委托后，目前仍在筹组新内阁。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
+
 標籤：砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓、news malaysia
 
 
@@ -252,7 +316,7 @@
 
 *2026-12-15 17:01｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F793a19b2b7afbaff2995420d7a0a47106b20ece8508f7&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/793a19b2b7afbaff2995420d7a0a47106b20ece8508f7?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡15日马新社讯）警方将传召斯里士曼丹（Sri Semantan）黄金投资公司的最高管理层，包括被指身在国外的人士，以协助调查疑似无牌的投资计划。
 
@@ -286,7 +350,7 @@
 
 *2026-12-15 12:55｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/d2fbe98f4a961540d2e8e132777e667d6b20c7c0bbbc5?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡15日马新社讯）外交部长拿督斯里莫哈末哈山指出，马来西亚计划明年4月举办一场关于耶路撒冷的国际会议，以确保巴勒斯坦人民的斗争持续受到关注，不被国际社会遗忘。
 
@@ -312,6 +376,8 @@
 
 他说，政府此前通过战略合作机制，动用巴勒斯坦人民人道主义信托基金（AKRP）于2023年及2024年期间筹集的款项，已拨出9600万令吉用于相关援助工作，合作伙伴包括国际红十字会与红新月会联合会，以及善行行动（Ops Ihsan）旗下的非政府组织联盟。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
+
 標籤：大马明年4月办耶路撒冷国际会议·外长：避免巴勒斯坦课题被遗忘、news malaysia
 
 
@@ -320,7 +386,7 @@
 
 *2026-12-15 12:45｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc77b074fd313ca8d3f341c5caae8922f5f2670459b269&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c77b074fd313ca8d3f341c5caae8922f5f2670459b269?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡15日马新社讯）涉嫌利用大马皇家空军设施运毒的不法集团主谋大卫乌丁，预计明天从印尼押返我国。
 
@@ -340,9 +406,13 @@
 
 RelatedNews Recommended
 
-阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
+内政部：NSRC归还1502万予网诈受害者
 
-税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
+阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
+
+阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：空军基地运毒案：主谋料明天押返大马、news malaysia
 
@@ -356,7 +426,7 @@ RelatedNews Recommended
 
 尤斯尼受委第20任海军司令 · 任期于明年1月18日生效
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/836bb05cf233cd68dd6424b544b36ad86b20b733f3fc3?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡15日马新社讯）拿督尤斯尼海军中将获擢升为海军上将，并受委为第20任海军司令，任期于2027年1月18日生效。
 
@@ -368,9 +438,13 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
+内政部：NSRC归还1502万予网诈受害者
 
-税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
+阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
+
+阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：尤斯尼受委第20任海军司令 · 任期于明年1月18日生效、news malaysia
 
@@ -382,7 +456,7 @@ RelatedNews Recommended
 
 陆兆福：争取拨款购置列车 · 冀半年内改善电动火车服务
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9a17d85e07549976e7060c11f5b8fc4263edeb87b0e02&q=60"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/9a17d85e07549976e7060c11f5b8fc4263edeb87b0e02?w=800&ssl=1&quality=65"></div>
 
 （吉隆坡14日马新社讯）交通部将争取额外拨款解决电动火车服务问题，放眼乘客可在3至6个月内感受到服务获改善。
 
@@ -398,39 +472,13 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
+内政部：NSRC归还1502万予网诈受害者
 
-税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
+阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
+
+阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：陆兆福：争取拨款购置列车 · 冀半年内改善电动火车服务、news malaysia
-
-
----
-### 安华：基设老化用水需求增加 · 促联邦各州携手加强水务管理
-
-*2026-12-14 18:12｜BERNAMA*
-
-安华：基设老化用水需求增加 · 促联邦各州携手加强水务管理
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F40e7f2b0a2b2c8dfb325af429d800aa16b1fc0cf52f7e&q=75"></div>
-
-（吉隆坡14日马新社讯）首相拿督斯里安华敦促联邦政府与州政府同心协力克服水务管理挑战，不受繁文缛节或管辖权限的限制，从而确保尽快解决融资和执行方面的问题。
-
-他今天在面子书专页发文指出，我国水务管理亟待解决的挑战包括基础设施老化、极端天气风险，以及数据中心等新兴领域用水需求与日俱增。
-
-也是财政部长的安华说，上述课题是他今天主持国家水务理事会（MAN）第8次会议所讨论的事项之一。
-
-“我们也必须通过综合流域管理（IRBM），以及推动高用水需求领域采用替代水源，加强长期防范措施。”
-
-安华也强调，衡量成效的标准不应仅取决于拨款数额或计划数量，反之，人民从经济增长享有成果的同时，也有必要兼顾为了子孙后代着想而保护水资源的责任。
-
-RelatedNews Recommended
-
-阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
-
-税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
-
-標籤：安华：基设老化用水需求增加 · 促联邦各州携手加强水务管理、news malaysia
 
 
 ---
@@ -478,6 +526,8 @@ RelatedNews Recommended
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
+
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
 
@@ -502,9 +552,13 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
+内政部：NSRC归还1502万予网诈受害者
 
-税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
+阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
+
+阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -526,9 +580,13 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
-阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
+内政部：NSRC归还1502万予网诈受害者
 
-税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
+阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F377c3474e7c61507af8e3739f346ca926b21ff5a3d714-medium&q=75"></div>
+
+阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -561,8 +619,6 @@ RelatedNews Recommended
 “纳税人可在2027年6月30日前决定是否接受这项安排。若在期限内未采取任何行动，将自动视为拒绝。”
 
 它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78-medium&q=75"></div>
 
 標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
 
@@ -1136,9 +1192,11 @@ SOURCE: Dorsett Kai Tak, Hong Kong --BERNAMA
 
 RelatedNews Recommended
 
-阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
+内政部：NSRC归还1502万予网诈受害者
 
-税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
+阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
+
+阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：香港启德帝盛酒店荣获2025 香港环境卓越大奖铜奖、news malaysia
 
@@ -1176,9 +1234,11 @@ SOURCE: Space42 PLC --BERNAMA
 
 RelatedNews Recommended
 
-阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
+内政部：NSRC归还1502万予网诈受害者
 
-税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
+阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
+
+阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：Space42 与 Viasat 携手成立 Equatys、news malaysia
 
@@ -1222,9 +1282,11 @@ SOURCE: Denodo Technologies Inc. (“Denodo”)
 
 RelatedNews Recommended
 
-阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
+内政部：NSRC归还1502万予网诈受害者
 
-税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
+阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力
+
+阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑
 
 標籤：news malaysia
 

@@ -14,11 +14,11 @@ The Times has reported details of a memo sent to Prime Minister Andy Burnham by 
 
 
 ---
-### Trump closes G20 summit by defending relationship with Putin
+### Trump closes G20 summit saying Putin wants a deal, but Zelensky does not
 
 *2026-12-16 02:34*
 
-The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.
+The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.
 
 
 ---

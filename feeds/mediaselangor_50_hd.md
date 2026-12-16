@@ -1,3 +1,165 @@
+### 17岁少年医院治疗期间身亡 警向5人录供包括实习医生
+
+*2026-12-16 04:35｜雪兰莪媒体团队*
+
+17岁少年在居林医院治疗期间身亡，警方已向5人录供包括一名实习医生，尚未逮捕任何人，援引疏忽致死条文调查。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/420d949456963ebc4cf0cad59000cc21.webp?w=1200&ssl=1&quality=75" alt="17岁少年医院治疗期间身亡 警向5人录供包括实习医生"></div><p align="center"><em>17岁少年医院治疗期间身亡 警向5人录供包括实习医生</em></p>
+
+（居林16日讯）针对一名17岁少年在居林一家医院接受治疗期间不幸身亡的案件，警方证实已向5名人士录取口供，包括一名男性实习医生，以协助调查。
+
+居林警区副主任东姑莫哈末费沙副警监指出，警方仍就这起案件展开进一步调查，并已向涉案的27岁男性实习医生录供，但截至目前尚未逮捕任何人。
+
+“警方将尽快完成调查报告，并提呈给副检察司，以寻求进一步指示。”
+
+费沙今日发文告提出上述进展，同时也呼吁公众给予合作，切勿对此案诸多揣测而影响调查工作。
+
+据媒体昨日报道，一名17岁少年在医院接受治疗期间，疑因医护人员而不幸身亡。
+
+警方目前正援引刑事法典第304A条文（疏忽致死），调查此案。
+
+少年医院治疗期间身亡 母疑医护疏忽给药报警
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/fd4518161acf7fd38690d2ee09ebb995.jpg?w=1200&ssl=1&quality=75" alt="少年医院治疗期间身亡 母疑医护疏忽给药报警"></div>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/924dd65f9376e09ac65a64869d724225.webp?w=1200&ssl=1&quality=75" alt="19岁少年骑摩托坠河 不幸溺毙"></div><p align="center"><em>19岁少年骑摩托坠河 不幸溺毙</em></p>
+
+九皇爷出巡电击事故 16岁少年不敌死神今离世
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/07012b7d833e7e62e59a86fe77aa41cd.png?w=1200&ssl=1&quality=75" alt="九皇爷出巡电击事故 16岁少年不敌死神今离世"></div>
+
+中四女生毙命礼堂案 16岁少年遭延扣6天
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/5385ac0de2dd3d4a281bc468e8405043.jpg?w=1200&ssl=1&quality=75" alt="中四女生毙命礼堂案 16岁少年遭延扣6天"></div>
+
+標籤：少年、身亡、居林警区
+
+
+---
+### 绍嘉娜太子城道路下沉 市议会封锁受影响区域保安全
+
+*2026-12-16 04:27｜雪兰莪媒体团队*
+
+绍嘉娜太子城SP8/14路与SP8路出现道路下沉，瓜冷市议会封锁受影响区域，IWK确认公共污水管破裂并展开修复。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/24bdc7667feb91e21deedf84adffbccb.jpg?w=1200&ssl=1&quality=75" alt="绍嘉娜太子城道路下沉 市议会封锁受影响区域保安全"></div><p align="center"><em>绍嘉娜太子城道路下沉 市议会封锁受影响区域保安全</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9c9f2d679a569f2d503f058215888ac6.jpg?w=1200&ssl=1&quality=75"></div>
+
+（瓜拉冷岳16日讯）绍嘉娜太子城（Bandar Saujana Putra）SP8/14路入口处与SP8路，近日出现道路下沉事故，瓜拉冷岳市议会（MPKL）接获投诉后迅速采取应对措施，以保障道路使用者的安全。
+
+瓜冷市议会今日发文告指出，当局于本月13日晚上约7时，接获当地居民投诉后到场视察，确认现场出现地陷情况。
+
+“市议会接获投诉后，立即通过相关部门在现场采取安全措施，包括封锁受影响区域，并实施交通管理计划（TMP），旨在管制现场的交通流量，同时防止公众闯入高风险区域。”
+
+文告提及，英达丽水公司（IWK）于本月15日展开进一步调查，并通过闭路电视（CCTV）检测后发现，SP8/14路发生地陷是基于公共污水管破裂所致。
+
+“在确认事故原因后，IWK已委任承包商采用开放式开挖法（open cut），展开修复工程。”
+
+文告表示，承包商已将所需材料及机械设备运抵现场，以进行挖掘及修复工程。
+
+此外，市议会也强调，当局将在施工期间，持续且定期巡视受影响区域，确保道路使用者及公众的安全受到保障。
+
+同时，当局也呼吁民众，尤其是道路使用者提高警惕，遵守现场设置的安全告示牌及交通管制指示，避免进入施工区域。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ec7b894760435cfca24396ca5c75bd71.jpg?w=1200&ssl=1&quality=75" alt="绍佳娜布特拉高桥坑洞处处路灯失灵 雪大臣促当局速修复策安全"></div><p align="center"><em>绍佳娜布特拉高桥坑洞处处路灯失灵 雪大臣促当局速修复策安全</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/09/eaba40806deb0bdb3ca8ab08fb1c8735.jpg?w=1200&ssl=1&quality=75" alt="瓜冷市议会全面戒备暴雨 7船22人待命防灾"></div><p align="center"><em>瓜冷市议会全面戒备暴雨 7船22人待命防灾</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b1df53ccc9f280417965dcc449d753aa.jpg?w=1200&ssl=1&quality=75" alt="无照处理金属塑料回收 瓜冷市会充公4叉车助查"></div><p align="center"><em>无照处理金属塑料回收 瓜冷市会充公4叉车助查</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/746be570cfee5ed03152664dc255219d.jpg?w=1200&ssl=1&quality=75" alt="瓜冷市会各组热线年底起停用 民众受促改用官方投诉渠道"></div><p align="center"><em>瓜冷市会各组热线年底起停用 民众受促改用官方投诉渠道</em></p>
+
+標籤：MPKL、地陷、IWK
+
+
+---
+### 卡立诺丁否认艘LCS不具作战能力 称配备多种武器系统
+
+*2026-12-16 04:06｜雪兰莪媒体团队*
+
+卡立诺丁否认首艘LCS不具作战能力，称仍配备多种武器系统，阿特马卡反舰导弹整合成本与时间表尚未敲定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F5b4fb97dc631e9a8ca63fc1856cdcde4.jpg&q=75" alt="卡立诺丁否认艘LCS不具作战能力 称配备多种武器系统"></div><p align="center"><em>卡立诺丁否认艘LCS不具作战能力 称配备多种武器系统</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F10%2F9f661f899651047c248996ed2edc5335.jpg&q=75"></div>
+
+（吉隆坡16日讯）国防部长拿督斯里卡立诺丁否认，预定于明年交付的首艘滨海战斗舰（LCS）将不具备作战能力。
+
+卡立在国会书面答复中指出，该舰仍将配备多种武器系统，支援海军执行各项作战任务。
+
+他说，相关武器系统包括用于反水面作战的57毫米主炮、用于防空作战的舰对空导弹、用于反潜作战的声纳和鱼雷，以及用于电子战的通讯情报系统和箔条干扰弹发射器。
+
+他强调，尽管首艘滨海战斗舰于2027年交付时尚未配备土耳其阿特马卡（Atmaca）反舰导弹系统，但指该舰完全不具备作战能力的说法并不准确。
+
+至于财务影响，卡立表示，采购及整合阿特马卡反舰导弹系统的总成本尚未敲定，因为相关技术需求仍在审查中，包括发射系统的供应，以及与舰艇作战管理系统（CMS）的整合工作。
+
+他说，该舰何时能具备完整作战能力，将取决于发射系统的供应情况，以及阿特马卡反舰导弹与舰艇作战管理系统的整合进度。
+
+卡立是针对上议员聂阿都询问，滨海战斗舰还需多久才能达到全面作战就绪状态，作出上述答复。
+
+聂阿都也询问，若该舰于2027年交付时仍未具备完整作战能力，国防部目前评估的替代武器系统能在多大程度上保障国家防卫能力，以及是否需要额外资金或新增拨款。
+
+本周较早前，国防分析员扎基沙烈促请国防部长公开首艘滨海战斗舰交付时所具备的作战能力、阿特马卡反舰导弹的采购成本、交付与整合时间表，以及其余4艘滨海战斗舰的最新竣工时间表。
+
+扎基指出，首艘滨海战斗舰可能在尚未配备原定反舰及防空导弹的情况下交付，因而无法达到原先规划的完整作战能力。
+
+他估计，将土耳其阿特马卡反舰导弹整合至舰艇作战管理系统，可能至少需要两年，因为发射装置、火控系统及电子系统的相容性，都必须经过测试与验证。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/21d95a3b1272abf141837b73c208bc9c.jpg?w=1200&ssl=1&quality=75" alt="7名菲籍持械分子闯拿笃被捕 武装部队加强海域巡逻"></div><p align="center"><em>7名菲籍持械分子闯拿笃被捕 武装部队加强海域巡逻</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6ea2343de95b9ebfcf8bc12618cedfb4.jpg?w=1200&ssl=1&quality=75" alt="携枪闯大马海域遭逮 7菲律宾人两穿菲警制服"></div><p align="center"><em>携枪闯大马海域遭逮 7菲律宾人两穿菲警制服</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/9d5a8872c9c4e8f51c1b41d407bca624.jpg?w=1200&ssl=1&quality=75" alt="卡立诺丁：应对东北季候风 武装部队5234军人严阵以待"></div><p align="center"><em>卡立诺丁：应对东北季候风 武装部队5234军人严阵以待</em></p>
+
+標籤：战斗舰、卡立诺丁
+
+
+---
+### 移民局凌晨突击卡尤阿拉组屋 255外籍人士落网
+
+*2026-12-16 03:55｜雪兰莪媒体团队*
+
+移民局凌晨突击八打灵再也卡尤阿拉组屋，检查558单位查验835人，扣留255名外籍人士，印尼籍占180人。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6729482bf69725a0bccc6688ed044f8c.jpg?w=1200&ssl=1&quality=75" alt="移民局凌晨突击卡尤阿拉组屋 255外籍人士落网"></div><p align="center"><em>移民局凌晨突击卡尤阿拉组屋 255外籍人士落网</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1f9852a585febfddffebb44582e1d75e.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c9e5867ae1c9b0e27be237db62193df7.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/dab32b8ecd5839b2e3de155ddae364ef.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b750a3caf15417d45978f68f5c446d85.jpg?w=1200&ssl=1&quality=75"></div>
+
+（莎阿南16日讯）大马移民局今日凌晨在八打灵再也百乐镇（Damansara Utama）的卡尤阿拉组屋（Rumah Pangsa Kayu Ara）展开大规模联合取缔行动，共扣留255名外籍人士。
+
+据《每日新闻》报道，行动于凌晨1时40分开始，持续至清晨约5时。执法人员共检查当地558个住宅单位，并查验835人的身份。
+
+移民局执法组主任拿督巴斯里（Basri Othman）在现场受访时表示，当局接获民众投诉，指该组屋区已成为外籍人士，尤其是印尼籍人士的聚集地。情报组随后展开侦察，核实情况属实后，当局随即部署突击行动。
+
+被扣留的255人中，印尼籍人士占大多数，共180人；其余包括30名孟加拉籍、20名缅甸籍、10名尼泊尔籍、10名巴基斯坦籍及5名印度籍人士。
+
+此次行动共动员140名来自多个机构的官员及执法人员，参与单位包括国民登记局（JPN）和大马消拯局。
+
+国防科学与技术研究院（STRIDE）官员也出动墙后人体探测系统（MANDEX），配合移民局无人机进行室内及空中侦测，协助执法人员搜寻藏匿在单位内的人员。
+
+巴斯里补充，当局过去曾在该组屋区展开取缔，但由于周边就业机会较多，这里再次成为在附近工作的外籍人士首选落脚点。
+
+他指出，这些外籍人士绝大多数在周边地区工作，因此该组屋区因地利之便，成为他们理想的居住地点。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6b5d23506ba710c55fbc8fe9964d0df7.jpg?w=1200&ssl=1&quality=75" alt="雪州6地点展开联合取缔行动 移民局逮捕68名外籍人士"></div><p align="center"><em>雪州6地点展开联合取缔行动 移民局逮捕68名外籍人士</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b0656cf8f1a2ffebad28920e5357bde.webp?w=1200&ssl=1&quality=75" alt="龙溪外籍人士聚集地卷土重来 移民局严密监督"></div><p align="center"><em>龙溪外籍人士聚集地卷土重来 移民局严密监督</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/01/50e861866e2cfe3a2a18830c732a69cd.jpg?w=1200&ssl=1&quality=75" alt="移民局旧巴生路取缔 无人机追踪扣347外籍人士"></div><p align="center"><em>移民局旧巴生路取缔 无人机追踪扣347外籍人士</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9c7801f5b5145b9758063407f26b97f3.jpg?w=1200&ssl=1&quality=75" alt="大马次阶遣返行动 遣返1450缅被扣者"></div><p align="center"><em>大马次阶遣返行动 遣返1450缅被扣者</em></p>
+
+標籤：移民局、外籍人士
+
+
+---
 ### 蒲种城市7路发生路陷？ 市议员澄清是施工现场
 
 *2026-12-16 03:52｜雪兰莪媒体团队*
@@ -30,19 +192,19 @@
 
 
 ---
-### 购屋者苦等26年 沙阿南U5组屋计划仍未获准证
+### 购屋者苦等26年 莎阿南U5组屋计划仍未获准证
 
 *2026-12-16 03:28｜Siti Rohaizah Zainal*
 
-发展商财务困境导致沙阿南U5廉价组屋道路工程未达标，完工与落成准证审批受阻，购屋者苦等26年仍未领钥匙。
+发展商财务困境导致莎阿南U5廉价组屋道路工程未达标，完工与落成准证审批受阻，购屋者苦等26年仍未领钥匙。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/f89688bcb09a677e7e3d204474e6bdb6.png?w=1200&ssl=1&quality=75" alt="购屋者苦等26年 沙阿南U5组屋计划仍未获准证"></div><p align="center"><em>购屋者苦等26年 沙阿南U5组屋计划仍未获准证</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/f89688bcb09a677e7e3d204474e6bdb6.png?w=1200&ssl=1&quality=75" alt="购屋者苦等26年 莎阿南U5组屋计划仍未获准证"></div><p align="center"><em>购屋者苦等26年 莎阿南U5组屋计划仍未获准证</em></p>
 
-（莎阿南16日讯）由于发展商陷入财务困境，导致沙阿南U5区一项廉价组屋计划至今仍未符合道路技术审查要求，拖延了完工与落成准证（CCC）的审批。
+（莎阿南16日讯）由于发展商陷入财务困境，导致莎阿南U5区一项廉价组屋计划至今仍未符合道路技术审查要求，拖延了完工与落成准证（CCC）的审批。
 
 雪州房屋及地产局（LPHS）发展规划组建筑与项目监督单位建筑师聂拉希米指出，该项目迟迟未能取得准证，主要是发展商资金周转受限，尚未解决道路工程的合规问题。
 
-他接受《雪兰莪媒体》访问时表示，此前影响准证审批的事项，包括缴清水利灌溉局（JPS）的相关费用，以及符合沙阿南市政厅（MBSA）的道路技术审查标准。
+他接受《雪兰莪媒体》访问时表示，此前影响准证审批的事项，包括缴清水利灌溉局（JPS）的相关费用，以及符合莎阿南市政厅（MBSA）的道路技术审查标准。
 
 根据最新进展，发展商已缴清水利灌溉局的费用，但由于财务吃紧，道路工程仍未达到相关要求。
 
@@ -58,7 +220,7 @@
 
 此前，媒体报道，这项廉价组屋计划的购屋者已苦等26年，至今仍未能领取新居钥匙。
 
-该项目位于沙阿南Bandar Pinggiran U5区的Jalan Pluto U5/138，共有298个住宅单位，早在2002年便因工程受阻而被列为搁置项目。
+该项目位于莎阿南Bandar Pinggiran U5区的Jalan Pluto U5/138，共有298个住宅单位，早在2002年便因工程受阻而被列为搁置项目。
 
 尽管项目于2009年曾由白武士发展商接手拯救，最终仍于2022年再度被宣布搁置。
 
@@ -684,52 +846,6 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 
 ---
-### 雪州明召集12地方政府 商讨治水·优化治理对策
-
-*2026-12-15 11:30｜蔡琦淮*
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/719df6324937de6a4585f406582eab9a.jpg?w=1200&ssl=1&quality=75" alt="雪州明召集12地方政府 商讨治水·优化治理对策"></div><p align="center"><em>雪州明召集12地方政府 商讨治水·优化治理对策</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/8a03c56626c307185cec9bc197ba750f.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2016/02/ac5576ae524cb98cfe8fd858fc6f66a0.jpg?w=1200&ssl=1&quality=75"></div>
-
-（莎阿南15日讯）雪兰莪州地方政府及旅游行政议员拿督黄瑞林指出，为应对近期频繁发生的水灾问题，地方政府常务委员会将于明日（16日）召集12个地方政府，收集治水报告并制定2027年地方政府的整体动向与规划。
-
-他表示，地方政府常务委员会将于明日（16日）召开会议，召集所有市政厅与市议会，包括各部门官员、市长与市议会主席，以商讨各项治理事务，包括水灾课题。
-
-“在明日的会议中，所有地方政府都必须提交报告，汇报各自拨出多少资金、如何更针对性且全面地与各部门协调抗洪，以及日常维修工程的落实情况与进度。”
-
-他今日接受《雪兰莪媒体》访问时说，召开该会议也旨在确保各地方政府，如何对症下药地解决水灾，同时也将拟定2027年地方政府的整体动向与规划。
-
-此外，他提及，雪州政府将从明年1月起，推动为期6个月的 地方政府民众满意度调查 ，并希望透过上述会议，探讨如何纠正与改善治理弱点，积极提高民众对地方政府表现的满意度。
-
-“我们承认，必须继续努力做得更好且全面，雪州是全国最先进的州属之一和‘火车头’，因此必须纠正和改进弱点，包括提升数码与电子化治理和各方面，唯有 透过民调 ，才能掌握民众确实的满意度。”
-
-他说，明日的会议除了谈及水灾，也涉及公共设施的卫生、休闲公园的维护工作、铁路与人行道衔接性，以及流浪动物和宠物政策。
-
-“雪州政府计划从明年起，与非政府组织（NGO）合作推动长期的 “捕捉—绝育—放回”（TNR）项目，如安排每月至少在一个地方政府的辖区内，举办绝育项目。
-
-“我们放眼在10年内，逐步且有效地控制和减少流浪动物繁殖数量。”
-
-雪州苏丹沙拉夫丁殿下 于上周六（12日）提醒州政府，尤其是地方政府，切勿在处理影响民众日常生活的问题上推卸责任，必须持续关注垃圾收集、道路维修及公共设施提升等基本民生事务。
-
-殿下指出，垃圾收集工作必须有序进行，道路必须妥善维修，其他基本设施也应持续提升，地方政府市长、主席及高级官员不能对此袖手旁观。
-
-“若问题涉及多个机构，应协调各方采取行动，不要彼此推卸责任，而是共同承担责任，确保人民的投诉获得跟进，直至问题解决。”
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8395f5a7b1c81760f30e46f7a58924c8.jpg?w=1200&ssl=1&quality=75" alt="雪州定期检视地方政府表现 加强排水维护与防洪工作"></div><p align="center"><em>雪州定期检视地方政府表现 加强排水维护与防洪工作</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6513394c1cd31c9941c93e01af8e4239.jpg?w=1200&ssl=1&quality=75" alt="雪州加强监督防洪维护工作 违令单位或受对付"></div><p align="center"><em>雪州加强监督防洪维护工作 违令单位或受对付</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/fca1e7499d5897dc5575ebe88a03205c.jpg?w=1200&ssl=1&quality=75" alt="土地权属不清拖累治水 市议员促厘清传统甘榜地权"></div><p align="center"><em>土地权属不清拖累治水 市议员促厘清传统甘榜地权</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a69c57a53b4bd8225f3b78b0c370d287.jpg?w=1200&ssl=1&quality=75" alt="《黑潮》取景瓜雪渔村 黄瑞林包场邀逾600人观影"></div><p align="center"><em>《黑潮》取景瓜雪渔村 黄瑞林包场邀逾600人观影</em></p>
-
-標籤：黄瑞林、地方政府、水灾
-
-
----
 ### 税收局：停用纸本CP55表格 明年7月起MyTax委税务代理
 
 *2026-12-15 11:20｜马新社*
@@ -764,57 +880,11 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 
 ---
-### 抢劫加影金店两男子认罪 判监9年及鞭笞3下
-
-*2026-12-15 10:48｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/e5c4eb994a41b7826a841c6844ab3631.png?w=1200&ssl=1&quality=75" alt="抢劫加影金店两男子认罪 判监9年及鞭笞3下"></div><p align="center"><em>抢劫加影金店两男子认罪 判监9年及鞭笞3下</em></p>
-
-（莎阿南15日讯）两名男子上个月持巴冷刀及铁锤结伙 抢劫加影科技城一家金店 ，今日在地庭俯首认罪，各被判监禁9年及鞭笞3下。
-
-法官凯努艾丽莎宣判时指出，两名被告分别为43岁的莫哈末尤索及49岁的里扎曼莫哈末诺。
-
-法庭也谕令，两人的刑期分别从去年12月4日及5日被捕当天开始计算。
-
-根据控状，两名被告于11月27日下午2时20分，在加影科技城一家购物广场内的金店，持一把巴冷刀及一把铁锤，结伙抢劫一名40岁女子，夺走多种金饰。
-
-两人抵触刑事法典第395条文（结伙抢劫），并与同法典第397条文（持械抢劫）一并援引；一旦罪成，最高可被判监禁20年及鞭笞。
-
-较早前，副检察司努鲁依莎沙哈鲁丁要求法庭对两名被告判处较重刑罚，并强调公共利益应优先于被告个人利益。
-
-她指出，此案曾在社交媒体广泛流传，也受到媒体及公众关注，属于严重罪行。
-
-她也提及，警方充公的一辆日产轿车，是被告里扎曼以抢劫所得金饰变卖后购买。
-
-“身为父亲，被告理应成为孩子的榜样，而不是通过非法途径获取金钱或财物供养家人。”
-
-另一方面，没有律师代表的里扎曼求情时表示，他需要抚养3名仍在求学的孩子，平日担任罗厘跟车员，希望法庭轻判。
-
-莫哈末尤索则以没有固定收入为由求情，并表示自己还需照顾3名孩子及年迈父母。
-
-他说，自己在3年前因涉及与另外3人偷窃300令吉而离开警队，目前没有工作。
-
-同一案件中，43岁的另一名同伙阿兹鲁希山阿末努丁则否认相同控状。法庭批准他以1万2000令吉保释，附加条件包括定期到邻近警局报到，以及不得骚扰控方证人。
-
-此前，警方曾 逮捕3名本地男子 ，协助调查这起加影科技城金店抢劫案，案件估计损失达28万令吉。
-
-加影警区主任拿督纳兹隆阿都尤索当时指出，警方起获多件相信与案件有关的物品，包括两辆摩托车、一辆日产Teana轿车、13条金黄色项链，以及典当收据和购车收据。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=1200&ssl=1&quality=75" alt="持巴冷刀铁锤抢劫加影金店 警方追缉三匪下落"></div><p align="center"><em>持巴冷刀铁锤抢劫加影金店 警方追缉三匪下落</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=1200&ssl=1&quality=75" alt="金店劫案掠走28万财物 3嫌犯落网延扣5天"></div><p align="center"><em>金店劫案掠走28万财物 3嫌犯落网延扣5天</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=1200&ssl=1&quality=75" alt="芙蓉金店遭3蒙面匪持斧抢劫 匪徒两分钟内掠走珠宝"></div><p align="center"><em>芙蓉金店遭3蒙面匪持斧抢劫 匪徒两分钟内掠走珠宝</em></p>
-
-標籤：加影科技城、金店、持械抢劫
-
-
----
 ### 雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm
 
 *2026-12-15 10:39｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/f8591c8524946708169c80662411bc96.webp?w=1200&ssl=1&quality=75" alt="雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm"></div><p align="center"><em>雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ff8591c8524946708169c80662411bc96.webp&q=75" alt="雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm"></div><p align="center"><em>雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm</em></p>
 
 （莎阿南15日讯）气象局预测，我国多个州属包括雪兰莪，预计将继续迎来雷雨天气，直至晚上9时。
 
@@ -830,11 +900,11 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 气象局提醒民众，可浏览、关注社交媒体，或下载myCuaca应用程式，以获取最新及准确的天气资讯。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ab06fc34a67d31b29f4cc682a1f1f4f6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fab06fc34a67d31b29f4cc682a1f1f4f6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/d5a8bc8cd33a8a3fea09e7efcbf454c3.jpg?w=1200&ssl=1&quality=75" alt="雪州2区与6州属 料迎雷暴大雨至6pm"></div><p align="center"><em>雪州2区与6州属 料迎雷暴大雨至6pm</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fd5a8bc8cd33a8a3fea09e7efcbf454c3.jpg&q=75" alt="雪州2区与6州属 料迎雷暴大雨至6pm"></div><p align="center"><em>雪州2区与6州属 料迎雷暴大雨至6pm</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/b32a7b107748f7437b5fc3f545934867.webp?w=1200&ssl=1&quality=75" alt="雷雨持续 雪隆与多州续有雨至7pm"></div><p align="center"><em>雷雨持续 雪隆与多州续有雨至7pm</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2Fb32a7b107748f7437b5fc3f545934867.webp&q=75" alt="雷雨持续 雪隆与多州续有雨至7pm"></div><p align="center"><em>雷雨持续 雪隆与多州续有雨至7pm</em></p>
 
 標籤：雷雨、天气预报、气象局
 
@@ -846,7 +916,7 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 农粮部澄清稻农20%最低扣水率非固定标准，视稻谷实际品质而定。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/b9da156341e19eb7b93462dfebd62849.jpg?w=1200&ssl=1&quality=75" alt="稻农20%扣水率非固定标准 农粮部：视稻谷实际品质而定"></div><p align="center"><em>稻农20%扣水率非固定标准 农粮部：视稻谷实际品质而定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fb9da156341e19eb7b93462dfebd62849.jpg&q=75" alt="稻农20%扣水率非固定标准 农粮部：视稻谷实际品质而定"></div><p align="center"><em>稻农20%扣水率非固定标准 农粮部：视稻谷实际品质而定</em></p>
 
 （莎阿南15日讯）稻农出售稻谷时面对的20% 最低 扣水率并非固定标准，而是取决于送往收购中心或米厂的稻谷实际品质。农业及粮食安全部官员就此作出澄清，并强调稻谷品质受多项因素影响，农民在收割前务必留意稻作成熟度。
 
@@ -874,13 +944,13 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 国家稻米公司希望通过此类宣导活动，帮助农民深入了解稻谷品质评估机制，并在整个耕作周期中采取必要措施，全面提升收成品质。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/ebf2171e31b426d943b16385f87ce3ae.jpg?w=1200&ssl=1&quality=75" alt="丹绒加弄探索现代水产养殖 为稻农青年B40开拓替代收入"></div><p align="center"><em>丹绒加弄探索现代水产养殖 为稻农青年B40开拓替代收入</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Febf2171e31b426d943b16385f87ce3ae.jpg&q=75" alt="丹绒加弄探索现代水产养殖 为稻农青年B40开拓替代收入"></div><p align="center"><em>丹绒加弄探索现代水产养殖 为稻农青年B40开拓替代收入</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/51a8187162881112a99bfc617387ac5f.jpg?w=1200&ssl=1&quality=75" alt="开放雪州米仓计划申请 PKPS助稻农增量"></div><p align="center"><em>开放雪州米仓计划申请 PKPS助稻农增量</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F51a8187162881112a99bfc617387ac5f.jpg&q=75" alt="开放雪州米仓计划申请 PKPS助稻农增量"></div><p align="center"><em>开放雪州米仓计划申请 PKPS助稻农增量</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/2b6ff2481ce634be2a84382e01b5c9e4.png?w=1200&ssl=1&quality=75" alt="雪政府斥资10亿令吉 提升旧田区排水泵系统"></div><p align="center"><em>雪政府斥资10亿令吉 提升旧田区排水泵系统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F2b6ff2481ce634be2a84382e01b5c9e4.png&q=75" alt="雪政府斥资10亿令吉 提升旧田区排水泵系统"></div><p align="center"><em>雪政府斥资10亿令吉 提升旧田区排水泵系统</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/3ca34245f5c1acb400f25c090b2b3f2f.jpg?w=1200&ssl=1&quality=75" alt="【雪州议会】完善高产稻农奖励机制 每吨稻米奖100令吉"></div><p align="center"><em>【雪州议会】完善高产稻农奖励机制 每吨稻米奖100令吉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F3ca34245f5c1acb400f25c090b2b3f2f.jpg&q=75" alt="【雪州议会】完善高产稻农奖励机制 每吨稻米奖100令吉"></div><p align="center"><em>【雪州议会】完善高产稻农奖励机制 每吨稻米奖100令吉</em></p>
 
 標籤：稻谷、扣水率、稻农、农粮部
 
@@ -892,7 +962,7 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 KTMB放眼明年110趟特别列车及包车服务，跨境路线拟延伸至泰国素叻他尼。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/03/c868bb14e046bfe5cfe2f992e4b91138.webp?w=1200&ssl=1&quality=75" alt="KTMB明年放眼110趟专列包车 跨境路线拟延至泰国素叻他尼"></div><p align="center"><em>KTMB明年放眼110趟专列包车 跨境路线拟延至泰国素叻他尼</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F03%2Fc868bb14e046bfe5cfe2f992e4b91138.webp&q=75" alt="KTMB明年放眼110趟专列包车 跨境路线拟延至泰国素叻他尼"></div><p align="center"><em>KTMB明年放眼110趟专列包车 跨境路线拟延至泰国素叻他尼</em></p>
 
 （吉隆坡15日讯）马来亚铁道公司（KTMB）放眼明年提供110趟特别列车及包车服务，并计划将跨境路线延伸至泰国素叻他尼（Surat Thani）。
 
@@ -918,11 +988,11 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F15440b6243f33882b951c740b37fe016.jpg&q=75" alt="黄思汉：雪州每月30令吉交通补贴 即日起可搭KTM电动火车"></div><p align="center"><em>黄思汉：雪州每月30令吉交通补贴 即日起可搭KTM电动火车</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/01/235d568a8e8f1cc4fb075115248cdc9e.jpg?w=1200&ssl=1&quality=75" alt="搭KTM也有补贴！雪州RM30交通援助扩大"></div><p align="center"><em>搭KTM也有补贴！雪州RM30交通援助扩大</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F01%2F235d568a8e8f1cc4fb075115248cdc9e.jpg&q=75" alt="搭KTM也有补贴！雪州RM30交通援助扩大"></div><p align="center"><em>搭KTM也有补贴！雪州RM30交通援助扩大</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/7fdf900bd069dd8bbd883bc33690cf45.jpg?w=1200&ssl=1&quality=75" alt="疑动物触电扯断电缆 ETS与KTM服务受阻"></div><p align="center"><em>疑动物触电扯断电缆 ETS与KTM服务受阻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F7fdf900bd069dd8bbd883bc33690cf45.jpg&q=75" alt="疑动物触电扯断电缆 ETS与KTM服务受阻"></div><p align="center"><em>疑动物触电扯断电缆 ETS与KTM服务受阻</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/06/68c3a3a835f7e99369fb57951c6b57c0.jpg?w=1200&ssl=1&quality=75" alt="明年预计120万人次 乘搭往返柔佛双轨电动火车"></div><p align="center"><em>明年预计120万人次 乘搭往返柔佛双轨电动火车</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F06%2F68c3a3a835f7e99369fb57951c6b57c0.jpg&q=75" alt="明年预计120万人次 乘搭往返柔佛双轨电动火车"></div><p align="center"><em>明年预计120万人次 乘搭往返柔佛双轨电动火车</em></p>
 
 標籤：KTM、泰国、包车
 
@@ -956,7 +1026,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/9453b7df5fd3b708734ec55386c155cf.webp?w=1200&ssl=1&quality=75" alt="槟州警方与教育局加强合作 共同打击校园霸凌"></div><p align="center"><em>槟州警方与教育局加强合作 共同打击校园霸凌</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=1200&ssl=1&quality=75" alt="涉性骚扰男学生被捕 警延扣男教师助查"></div><p align="center"><em>涉性骚扰男学生被捕 警延扣男教师助查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75" alt="涉性骚扰男学生被捕 警延扣男教师助查"></div><p align="center"><em>涉性骚扰男学生被捕 警延扣男教师助查</em></p>
 
 標籤：槟城、行政议员、辞职
 
@@ -1000,7 +1070,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-15 08:23｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/b32a7b107748f7437b5fc3f545934867.webp?w=1200&ssl=1&quality=75" alt="雷雨持续 雪隆与多州续有雨至7pm"></div><p align="center"><em>雷雨持续 雪隆与多州续有雨至7pm</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2Fb32a7b107748f7437b5fc3f545934867.webp&q=75" alt="雷雨持续 雪隆与多州续有雨至7pm"></div><p align="center"><em>雷雨持续 雪隆与多州续有雨至7pm</em></p>
 
 （莎阿南15日讯）马来西亚气象局预测，我国多个州属包括雪兰莪、吉隆坡和布城，皆预计将持续迎来雷雨天气，直至晚上7时。
 
@@ -1016,11 +1086,11 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 雷雨持续至深夜！ 雪州与多州续有雨至10pm
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/f8591c8524946708169c80662411bc96.webp?w=1200&ssl=1&quality=75" alt="雷雨持续至深夜！ 雪州与多州续有雨至10pm"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ff8591c8524946708169c80662411bc96.webp&q=75" alt="雷雨持续至深夜！ 雪州与多州续有雨至10pm"></div>
 
 雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/d5a8bc8cd33a8a3fea09e7efcbf454c3.jpg?w=1200&ssl=1&quality=75" alt="雪州2区与6州属 料迎雷暴大雨至6pm"></div><p align="center"><em>雪州2区与6州属 料迎雷暴大雨至6pm</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fd5a8bc8cd33a8a3fea09e7efcbf454c3.jpg&q=75" alt="雪州2区与6州属 料迎雷暴大雨至6pm"></div><p align="center"><em>雪州2区与6州属 料迎雷暴大雨至6pm</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9ce14779c0e1a36a8eefc170e79bae27.png?w=1200&ssl=1&quality=75" alt="柔彭登料续迎雷雨至本周五"></div><p align="center"><em>柔彭登料续迎雷雨至本周五</em></p>
 
@@ -1156,7 +1226,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 *2026-12-15 07:35｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/d5a8bc8cd33a8a3fea09e7efcbf454c3.jpg?w=1200&ssl=1&quality=75" alt="雪州2区与6州属 料迎雷暴大雨至6pm"></div><p align="center"><em>雪州2区与6州属 料迎雷暴大雨至6pm</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fd5a8bc8cd33a8a3fea09e7efcbf454c3.jpg&q=75" alt="雪州2区与6州属 料迎雷暴大雨至6pm"></div><p align="center"><em>雪州2区与6州属 料迎雷暴大雨至6pm</em></p>
 
 （莎阿南15日讯）马来西亚气象局预测，我国6个州属包括雪兰莪，预计将迎来雷雨天气，直至傍晚6时。
 
@@ -1172,7 +1242,7 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/f8591c8524946708169c80662411bc96.webp?w=1200&ssl=1&quality=75" alt="雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ff8591c8524946708169c80662411bc96.webp&q=75" alt="雷暴·豪雨持续至入夜 雪2区与多州有雨至9pm"></div>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/06/a775ce483e6b1705c6279d9be86db411.jpg?w=1200&ssl=1&quality=75" alt="气象局发天气警报 8州多区料迎雷雨"></div><p align="center"><em>气象局发天气警报 8州多区料迎雷雨</em></p>
 
@@ -1224,7 +1294,7 @@ ECRL车票开卖掀抢购潮 官网拥堵用户排4小时等买票
 
 汝来男女大学生拒停逆行撞电召摩托车，双双被捕，骑士骨折送院。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=1200&ssl=1&quality=75" alt="担心与女友独处车内被捕 男大学生拒停逆行撞伤骑士"></div><p align="center"><em>担心与女友独处车内被捕 男大学生拒停逆行撞伤骑士</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75" alt="担心与女友独处车内被捕 男大学生拒停逆行撞伤骑士"></div><p align="center"><em>担心与女友独处车内被捕 男大学生拒停逆行撞伤骑士</em></p>
 
 （汝来15日讯）一对男女大学生昨日在汝来新镇驱车期间，因拒绝停车接受警方检查而逆向行驶，更撞上一辆电召摩托车，结果双双遭警方逮捕助查。
 
@@ -1288,141 +1358,101 @@ ECRL车票开卖掀抢购潮 官网拥堵用户排4小时等买票
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=1200&ssl=1&quality=75" alt="涉辱玻璃王室及州勋章 男子遭警逮捕"></div><p align="center"><em>涉辱玻璃王室及州勋章 男子遭警逮捕</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/18442fdf630aadaafb35722d4c77065a.jpg?w=1200&ssl=1&quality=75" alt="涉军机走私毒品案首脑 料明日从印尼押返大马"></div><p align="center"><em>涉军机走私毒品案首脑 料明日从印尼押返大马</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=1200&ssl=1&quality=75" alt="公路鲁莽驾驶霸凌女司机 警方追查涉案男子下落"></div><p align="center"><em>公路鲁莽驾驶霸凌女司机 警方追查涉案男子下落</em></p>
 
 標籤：警方、毒品、玻璃市
 
 
 ---
-### 大马明年4月办耶路撒冷国际会议 外长：避免巴勒斯坦课题被遗忘
+### 雪州明召集12地方政府 商讨治水·优化治理对策
 
-*2026-12-15 05:44｜马新社*
+*2026-12-15 11:30｜蔡琦淮*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/06/f4e7f9749a9e1ba07c4e1c373f46e997.jpg?w=1200&ssl=1&quality=75" alt="大马明年4月办耶路撒冷国际会议 外长：避免巴勒斯坦课题被遗忘"></div><p align="center"><em>大马明年4月办耶路撒冷国际会议 外长：避免巴勒斯坦课题被遗忘</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F719df6324937de6a4585f406582eab9a.jpg&q=75" alt="雪州明召集12地方政府 商讨治水·优化治理对策"></div><p align="center"><em>雪州明召集12地方政府 商讨治水·优化治理对策</em></p>
 
-（吉隆坡15日马新社讯）外交部长拿督斯里莫哈末哈山指出，马来西亚计划明年4月举办一场关于耶路撒冷的国际会议，以确保 巴勒斯坦人民的斗争持 续受到关注，不被国际社会遗忘。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F8a03c56626c307185cec9bc197ba750f.png&q=75"></div>
 
-他说，这场会议定于4月5日至11日在首都举行，预计汇聚非政府组织和积极为巴勒斯坦人民权益发声的国际领袖。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2016%2F02%2Fac5576ae524cb98cfe8fd858fc6f66a0.jpg&q=75"></div>
 
-“我们正在策划，他们希望由我们主办这场会议，因为他们相信马来西亚在国际舞台上能够发出坚定而有力的声音。因此，他们认为由马来西亚主办更为合适。
+（莎阿南15日讯）雪兰莪州地方政府及旅游行政议员拿督黄瑞林指出，为应对近期频繁发生的水灾问题，地方政府常务委员会将于明日（16日）召集12个地方政府，收集治水报告并制定2027年地方政府的整体动向与规划。
 
-“这些领袖及非政府组织自愿前来，与我们共同推动相关议程，让巴勒斯坦人民所承受的苦难与暴行得以终止。”
+他表示，地方政府常务委员会将于明日（16日）召开会议，召集所有市政厅与市议会，包括各部门官员、市长与市议会主席，以商讨各项治理事务，包括水灾课题。
 
-他今日在国会上议院回答上议员拿督莫哈末礼祖安教授建议将 巴勒斯坦声援集会 扩大至州及区域层面，以避免人民的支持热度减退，这么回答。
+“在明日的会议中，所有地方政府都必须提交报告，汇报各自拨出多少资金、如何更针对性且全面地与各部门协调抗洪，以及日常维修工程的落实情况与进度。”
 
-此外，莫哈末哈山提到，我国正考虑接受与南非共同担任海牙集团联合主席的邀请，以加强国际社会在外交及法律层面对以色列施压的力度。
+他今日接受《雪兰莪媒体》访问时说，召开该会议也旨在确保各地方政府，如何对症下药地解决水灾，同时也将拟定2027年地方政府的整体动向与规划。
 
-他说，政府对这项邀请保持开放态度，但希望确保马来西亚在有关委员会中发挥真正积极且有效的作用。
+此外，他提及，雪州政府将从明年1月起，推动为期6个月的 地方政府民众满意度调查 ，并希望透过上述会议，探讨如何纠正与改善治理弱点，积极提高民众对地方政府表现的满意度。
 
-“我们正在考虑。担任联合主席是可以的，但我们必须发挥积极作用。我们不希望只是坐在主席位子上，却什么也不做。”
+“我们承认，必须继续努力做得更好且全面，雪州是全国最先进的州属之一和‘火车头’，因此必须纠正和改进弱点，包括提升数码与电子化治理和各方面，唯有 透过民调 ，才能掌握民众确实的满意度。”
 
-他是在回答有关马来西亚对巴勒斯坦课题最新立场的提问时，这么说。
+他说，明日的会议除了谈及水灾，也涉及公共设施的卫生、休闲公园的维护工作、铁路与人行道衔接性，以及流浪动物和宠物政策。
 
-莫哈末哈山指出，凝聚全球声音的努力面对国际政治压力的挑战，但马来西亚对 支持巴勒斯坦人民 斗争的立场坚定不移。
+“雪州政府计划从明年起，与非政府组织（NGO）合作推动长期的 “捕捉—绝育—放回”（TNR）项目，如安排每月至少在一个地方政府的辖区内，举办绝育项目。
 
-另一方面，他说，政府今日将向联合国巴勒斯坦难民救济和工程处（UNRWA）及相关非政府组织提供总额1600万令吉的援助，以协助巴勒斯坦人民应对冬季及加沙严重水灾。
+“我们放眼在10年内，逐步且有效地控制和减少流浪动物繁殖数量。”
 
-他说，政府此前通过战略合作机制，动用巴勒斯坦人民人道主义信托基金（AKRP）于2023年及2024年期间筹集的款项，已拨出9600万令吉用于相关援助工作，合作伙伴包括国际红十字会与红新月会联合会，以及善行行动（Ops Ihsan）旗下的非政府组织联盟。
+雪州苏丹沙拉夫丁殿下 于上周六（12日）提醒州政府，尤其是地方政府，切勿在处理影响民众日常生活的问题上推卸责任，必须持续关注垃圾收集、道路维修及公共设施提升等基本民生事务。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/47d1af092b224aaedea0ae1a5e07e858.jpg?w=1200&ssl=1&quality=75" alt="海外求职骗局越出东盟 1798大马人获救返国"></div><p align="center"><em>海外求职骗局越出东盟 1798大马人获救返国</em></p>
+殿下指出，垃圾收集工作必须有序进行，道路必须妥善维修，其他基本设施也应持续提升，地方政府市长、主席及高级官员不能对此袖手旁观。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/08/075f09f2f52e81b0f10b20a43e4e3df6.webp?w=1200&ssl=1&quality=75" alt="马泰举行两场部长级会议 聚焦安全合作与边境发展"></div><p align="center"><em>马泰举行两场部长级会议 聚焦安全合作与边境发展</em></p>
+“若问题涉及多个机构，应协调各方采取行动，不要彼此推卸责任，而是共同承担责任，确保人民的投诉获得跟进，直至问题解决。”
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/0eac2ef95693ed94a33b21cafa03d947.png?w=1200&ssl=1&quality=75" alt="外长：沙地局势未缓和 大马公民暂安全"></div><p align="center"><em>外长：沙地局势未缓和 大马公民暂安全</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8395f5a7b1c81760f30e46f7a58924c8.jpg&q=75" alt="雪州定期检视地方政府表现 加强排水维护与防洪工作"></div><p align="center"><em>雪州定期检视地方政府表现 加强排水维护与防洪工作</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/04/380b86eeb3b3fb396ab054b0a1b57dd2.jpg?w=1200&ssl=1&quality=75" alt="寮副总理官访大马推动合作 两国外长签外交培训备忘录"></div><p align="center"><em>寮副总理官访大马推动合作 两国外长签外交培训备忘录</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6513394c1cd31c9941c93e01af8e4239.jpg&q=75" alt="雪州加强监督防洪维护工作 违令单位或受对付"></div><p align="center"><em>雪州加强监督防洪维护工作 违令单位或受对付</em></p>
 
-標籤：外交部、巴勒斯坦、耶路撒冷、莫哈末哈山
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Ffca1e7499d5897dc5575ebe88a03205c.jpg&q=75" alt="土地权属不清拖累治水 市议员促厘清传统甘榜地权"></div><p align="center"><em>土地权属不清拖累治水 市议员促厘清传统甘榜地权</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa69c57a53b4bd8225f3b78b0c370d287.jpg&q=75" alt="《黑潮》取景瓜雪渔村 黄瑞林包场邀逾600人观影"></div><p align="center"><em>《黑潮》取景瓜雪渔村 黄瑞林包场邀逾600人观影</em></p>
 
----
-### EAIC警告包庇违纪官员 恐动摇民众对公共服务信心
-
-*2026-12-15 05:41｜雪兰莪媒体团队*
-
-执法机构廉正委员会警告部分纪律当局疑包庇违纪官员，处分与行为严重程度不相称。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0df42b59a0b358c982c57511404a202b.png?w=1200&ssl=1&quality=75" alt="EAIC警告包庇违纪官员 恐动摇民众对公共服务信心"></div><p align="center"><em>EAIC警告包庇违纪官员 恐动摇民众对公共服务信心</em></p>
-
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/wp-content/uploads/2019/01/ismailbakar.jpg?w=1200&ssl=1&quality=75"></div>
-
-（莎阿南15日讯）执法机构廉正委员会（EAIC）警告，部分纪律组织似乎存在包庇违纪官员的情况。若对违反廉正原则的行为妥协，恐将动摇民众对公共服务的信心，并削弱政府加强公共治理的努力。
-
-据马新社报道，执法机构廉正委员会主席依斯迈巴卡今日发文告指出，该会在审视各机构对纪律处分建议的反馈后，发现了上述令人担忧的现象。
-
-他表示，在部分案件中，涉事官员仅受到口头或书面警告，令人质疑有关处分是否与违纪行为的严重程度相称。
-
-因此，依斯迈巴卡呼吁所有地方政府（PBT）以客观、透明及坚定的态度履行职责，确保认真看待委员会提出的每一项纪律处分建议。
-
-他补充，根据《2009年执法机构廉正委员会法令》（第700号法令），该会的法定职责是针对执法官员的违纪行为提出处分建议，再将案件转介相关纪律组织，以采取进一步行动。
-
-文告所表达的立场，也与雪兰莪苏丹沙拉夫丁殿下于12月12日发表的御词一致。殿下当时在阿南莎王宫出席配合81岁华诞举行的雪州勋衔册封典礼，并强调州行政体系维护廉正与严格执法的重要性。
-
-殿下谕令，行政团队必须秉持廉正操守、具备远见，并高效履行职责，以保障人民福祉。
-
-殿下指出，州行政的真正素质，取决于服务效率、执法力度，以及解决子民所面对问题的决心。
-
-苏丹沙拉夫丁也提醒地方政府高级官员，若发现行动延误已损害民众利益，必须鼓起勇气，向当地民意代表及政治人物提出劝谏。
-
-殿下进一步谕令，相关官员若接获任何违反条例或损害公众利益的指示，应勇于表达反对意见，切勿在捍卫人民权利与利益时表现软弱。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/c9abac182341e56ab3df5acc28e4cbf3.png?w=1200&ssl=1&quality=75" alt="聂莫哈末诺出任廉正委会秘书兼CEO"></div><p align="center"><em>聂莫哈末诺出任廉正委会秘书兼CEO</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/723785df58b6a1da13cd6dfac8ab59bc.jpg?w=1200&ssl=1&quality=75" alt="改革需具实际影响行动非仅政策 廉正委会：改变对贪污普遍看法"></div><p align="center"><em>改革需具实际影响行动非仅政策 廉正委会：改变对贪污普遍看法</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/cf0721d73f22640a492f3113547a4fb0.jpg?w=1200&ssl=1&quality=75" alt="移民官涉飞行护照 EAIC建议纪律处分"></div><p align="center"><em>移民官涉飞行护照 EAIC建议纪律处分</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2d849b12a39a7b14b6f79662004dc502.jpg?w=1200&ssl=1&quality=75" alt="公共信托公司强调廉正治理 确保每项委托透明负责任执行"></div><p align="center"><em>公共信托公司强调廉正治理 确保每项委托透明负责任执行</em></p>
-
-標籤：执法机构廉正委员会、廉正、纪律
+標籤：黄瑞林、地方政府、水灾
 
 
 ---
-### 防治校园霸凌须多管齐下 骆展丰：政府家长教师缺一不可
+### 抢劫加影金店两男子认罪 判监9年及鞭笞3下
 
-*2026-12-15 05:30｜刘淑美*
+*2026-12-15 10:48｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/e34c9491471e393fc0c8527e0f6ed607.png?w=1200&ssl=1&quality=75" alt="防治校园霸凌须多管齐下 骆展丰：政府家长教师缺一不可"></div><p align="center"><em>防治校园霸凌须多管齐下 骆展丰：政府家长教师缺一不可</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/e5c4eb994a41b7826a841c6844ab3631.png?w=1200&ssl=1&quality=75" alt="抢劫加影金店两男子认罪 判监9年及鞭笞3下"></div><p align="center"><em>抢劫加影金店两男子认罪 判监9年及鞭笞3下</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/3c5252fa7a847be220167d22c5032c72.webp?w=1200&ssl=1&quality=75"></div>
+（莎阿南15日讯）两名男子上个月持巴冷刀及铁锤结伙 抢劫加影科技城一家金店 ，今日在地庭俯首认罪，各被判监禁9年及鞭笞3下。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6f050f772f1ebb339e0f614a3bc99e27.png?w=1200&ssl=1&quality=75"></div>
+法官凯努艾丽莎宣判时指出，两名被告分别为43岁的莫哈末尤索及49岁的里扎曼莫哈末诺。
 
-（莎阿南15日讯）马来西亚华教家长协会总会长骆展丰指出，校园霸凌问题不能单靠校方解决，政府、家长及教师必须加强配合与沟通，从政策落实、家庭教育及校园监管三方面着手，才能有效防范霸凌事件发生。
+法庭也谕令，两人的刑期分别从去年12月4日及5日被捕当天开始计算。
 
-他指出，校园霸凌事件频频发生，已成为当今社会最令人担忧的问题之一，尤其是中学校园，而霸凌行为的发生往往涉及多重因素，不能单从单一层面看待。
+根据控状，两名被告于11月27日下午2时20分，在加影科技城一家购物广场内的金店，持一把巴冷刀及一把铁锤，结伙抢劫一名40岁女子，夺走多种金饰。
 
-“学生升上中学后，家长参与校务及关注孩子校园生活的程度可能相对减少，尤其是就读全日制学校或寄宿学校的学生，若缺乏教师适时监管，便可能出现霸凌事件。”
+两人抵触刑事法典第395条文（结伙抢劫），并与同法典第397条文（持械抢劫）一并援引；一旦罪成，最高可被判监禁20年及鞭笞。
 
-他接受《雪兰莪媒体》访问时认为，家长绝不能采取放任式的管教方式，否则不仅可能让问题恶化，也会导致孩子缺乏及早察觉和正视问题严重性的意识。
+较早前，副检察司努鲁依莎沙哈鲁丁要求法庭对两名被告判处较重刑罚，并强调公共利益应优先于被告个人利益。
 
-“无论是霸凌者还是受害者，都不应该被忽略。如果我们认为中学生已经成熟，便任由他们自由成长，往往可能导致不幸事件发生。”
+她指出，此案曾在社交媒体广泛流传，也受到媒体及公众关注，属于严重罪行。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/1354f51aa51db0f22fdf36b0fa42e595.webp?w=1200&ssl=1&quality=75"></div>
+她也提及，警方充公的一辆日产轿车，是被告里扎曼以抢劫所得金饰变卖后购买。
 
-他强调，家长必须主动关注孩子的日常行为，因为无论是霸凌他人或遭受霸凌的孩子，通常都会出现一些行为或情绪上的征兆，家长应及时察觉并介入。
+“身为父亲，被告理应成为孩子的榜样，而不是通过非法途径获取金钱或财物供养家人。”
 
-我国过去曾发生多宗校园霸凌及暴力事件，部分更酿成无法挽回的悲剧。其中，去年八打灵再也万达镇一所国中发生女学生 在厕所内遭刺杀 案，一名16岁女学生被一名14岁男学生持刀刺死，震惊全国。
+另一方面，没有律师代表的里扎曼求情时表示，他需要抚养3名仍在求学的孩子，平日担任罗厘跟车员，希望法庭轻判。
 
-今年，雪州万津一所中学也发生 持刀伤人事件 ，一名中三女学生遭另一名持刀女学生刺伤约16刀。此外，森美兰瓜拉庇劳一所寄宿学校中二生依德兰 疑遭霸凌致死 ，以及柔佛永平16岁女中学生艾琳苏菲雅 在校园内遭杀害 的案件，接连为社会敲响警钟，凸显青少年校园暴力问题不容忽视。
+莫哈末尤索则以没有固定收入为由求情，并表示自己还需照顾3名孩子及年迈父母。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/06/58103e67e325d1947a370c6425bc0f6f.webp?w=1200&ssl=1&quality=75"></div>
+他说，自己在3年前因涉及与另外3人偷窃300令吉而离开警队，目前没有工作。
 
-在政策层面，骆展丰希望政府以更公开、透明的方式处理校园霸凌事件，确保相关案件获得妥善调查与处理。
+同一案件中，43岁的另一名同伙阿兹鲁希山阿末努丁则否认相同控状。法庭批准他以1万2000令吉保释，附加条件包括定期到邻近警局报到，以及不得骚扰控方证人。
 
-他指出，执法单位不应一味网开一面，或以孩子年纪尚小为由而不采取严厉行动，未成年不应成为逃避责任的理由。
+此前，警方曾 逮捕3名本地男子 ，协助调查这起加影科技城金店抢劫案，案件估计损失达28万令吉。
 
-他强调，必须让学生清楚认识到霸凌行为的严重性，并通过适当的惩罚措施起到警惕作用。
+加影警区主任拿督纳兹隆阿都尤索当时指出，警方起获多件相信与案件有关的物品，包括两辆摩托车、一辆日产Teana轿车、13条金黄色项链，以及典当收据和购车收据。
 
-“我们必须认真看待这件事，尤其是未成年学生涉及严重罪行时，究竟应该如何惩处，值得社会深入探讨。单靠软性手段已不足以应对问题，必须制定更明确的方案，让施暴者引以为戒。”
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=1200&ssl=1&quality=75" alt="持巴冷刀铁锤抢劫加影金店 警方追缉三匪下落"></div><p align="center"><em>持巴冷刀铁锤抢劫加影金店 警方追缉三匪下落</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/75f81bd85fa791ad7b5be8409c522ac6.jpg?w=1200&ssl=1&quality=75" alt="家长忧接罚单！华协促政府明确交代 网络安全法落实细节"></div><p align="center"><em>家长忧接罚单！华协促政府明确交代 网络安全法落实细节</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=1200&ssl=1&quality=75" alt="金店劫案掠走28万财物 3嫌犯落网延扣5天"></div><p align="center"><em>金店劫案掠走28万财物 3嫌犯落网延扣5天</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/1e8d2f450a4b6dfbf78a9a90958a1a1e.png?w=1200&ssl=1&quality=75" alt="校园防霸凌须完善举报机制 保障吹哨者安全"></div><p align="center"><em>校园防霸凌须完善举报机制 保障吹哨者安全</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75" alt="芙蓉金店遭3蒙面匪持斧抢劫 匪徒两分钟内掠走珠宝"></div><p align="center"><em>芙蓉金店遭3蒙面匪持斧抢劫 匪徒两分钟内掠走珠宝</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/432bf3ef35e25370735f59c286fd7761.png?w=1200&ssl=1&quality=75" alt="严查校园霸凌防范刻不容缓 丹警：别等悲剧发生才行动"></div><p align="center"><em>严查校园霸凌防范刻不容缓 丹警：别等悲剧发生才行动</em></p>
-
-標籤：校园霸凌、骆展丰、家长、政府、校方
+標籤：加影科技城、金店、持械抢劫
 
 
 ---
@@ -1430,7 +1460,7 @@ ECRL车票开卖掀抢购潮 官网拥堵用户排4小时等买票
 
 *2026-12-15 09:30｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/1cecebc0d45667759daac8879de31168.jpg?w=1200&ssl=1&quality=75" alt="促销市集明到4地点开市 附近居民勿错过"></div><p align="center"><em>促销市集明到4地点开市 附近居民勿错过</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F1cecebc0d45667759daac8879de31168.jpg&q=75" alt="促销市集明到4地点开市 附近居民勿错过"></div><p align="center"><em>促销市集明到4地点开市 附近居民勿错过</em></p>
 
 （莎阿南15日讯）益山慈悯市集明日将到雪兰莪州4个地点进行大促销，附近居民切勿错过。
 
@@ -1440,7 +1470,7 @@ ECRL车票开卖掀抢购潮 官网拥堵用户排4小时等买票
 
 由雪州政府推出的“雪州人民市集”，如今与雪州国内贸易和生活成本局合作，易名为益山慈悯市集（Jualan Ehsan Rahmah）。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/88e9897c40a378b614a1faed615902f1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F88e9897c40a378b614a1faed615902f1.jpg&q=75"></div>
 
 市集商品新价格将从2026年1月起生效，其中小幅度调整的只有鱼，即从6令吉调至6令吉50仙，而纸尿片则是从10令吉降价至8令吉。
 
@@ -1448,19 +1478,19 @@ ECRL车票开卖掀抢购潮 官网拥堵用户排4小时等买票
 
 雪州4地点今日大平卖 12种超值商品待采购
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/132b7b44d8d0350a5007a51ba3c323ec.jpg?w=1200&ssl=1&quality=75" alt="雪州4地点今日大平卖 12种超值商品待采购"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F132b7b44d8d0350a5007a51ba3c323ec.jpg&q=75" alt="雪州4地点今日大平卖 12种超值商品待采购"></div>
 
 配合雪州苏丹诞辰 益山慈悯市集明起休市两天
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3e36afd54f077c8008dda4a130d08df1.jpg?w=1200&ssl=1&quality=75" alt="配合雪州苏丹诞辰 益山慈悯市集明起休市两天"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3e36afd54f077c8008dda4a130d08df1.jpg&q=75" alt="配合雪州苏丹诞辰 益山慈悯市集明起休市两天"></div>
 
 雪州促销市集又来咯！ 4地点售12种超值日用品
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/3d5973bbc5cf0a643f41e6dedaf8ed72.jpg?w=1200&ssl=1&quality=75" alt="雪州促销市集又来咯！ 4地点售12种超值日用品"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F3d5973bbc5cf0a643f41e6dedaf8ed72.jpg&q=75" alt="雪州促销市集又来咯！ 4地点售12种超值日用品"></div>
 
 PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1455f2beb18fe41edaec0d8d6b87e71c.webp?w=1200&ssl=1&quality=75" alt="PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1455f2beb18fe41edaec0d8d6b87e71c.webp&q=75" alt="PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖"></div>
 
 標籤：PKPS、益山慈悯市集
 
@@ -1564,9 +1594,9 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 雪州苏丹御准撤销前王室理事会秘书哈纳菲莎三项勋衔，追溯自12月3日起生效，她目前面对多宗刑事指控。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/04785f9772257537eb9d6e781b5b9837.jpg?w=1200&ssl=1&quality=75" alt="雪苏丹褫夺前王室秘书三勋衔 “拿汀巴杜卡”尊称同步撤销"></div><p align="center"><em>雪苏丹褫夺前王室秘书三勋衔 “拿汀巴杜卡”尊称同步撤销</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F04785f9772257537eb9d6e781b5b9837.jpg&q=75" alt="雪苏丹褫夺前王室秘书三勋衔 “拿汀巴杜卡”尊称同步撤销"></div><p align="center"><em>雪苏丹褫夺前王室秘书三勋衔 “拿汀巴杜卡”尊称同步撤销</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4bc2f927b78edeeaa925b139da479550.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4bc2f927b78edeeaa925b139da479550.jpg&q=75"></div>
 
 （莎阿南15日讯）雪州苏丹沙拉夫丁殿下在与雪州王室理事会商议后，御准撤销哈纳菲莎（Hanafisah binti Haji Jais）获颁的三项雪州勋衔及相关荣誉，追溯自2026年12月3日起生效。
 
@@ -1592,51 +1622,15 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 这五项失信罪行据指发生于2025年10月2日至31日期间，地点为苏丹沙拉夫丁阿都阿兹沙大厦内的雪州王室理事会秘书办公室。她被控抵触刑事法典第409条，一旦罪成，可面临最高20年监禁、鞭笞及罚款。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/1a01ba4bcfa99dc577c0f33d54565830.jpg?w=1200&ssl=1&quality=75" alt="雪州大臣率民祈愿 苏丹早日康复"></div><p align="center"><em>雪州大臣率民祈愿 苏丹早日康复</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F1a01ba4bcfa99dc577c0f33d54565830.jpg&q=75" alt="雪州大臣率民祈愿 苏丹早日康复"></div><p align="center"><em>雪州大臣率民祈愿 苏丹早日康复</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/3d3b7d75e0908babe6a6942223babb1e.jpg?w=1200&ssl=1&quality=75" alt="雪州苏丹感染甲流休养中 银禧庆典册封仪式展延"></div><p align="center"><em>雪州苏丹感染甲流休养中 银禧庆典册封仪式展延</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F3d3b7d75e0908babe6a6942223babb1e.jpg&q=75" alt="雪州苏丹感染甲流休养中 银禧庆典册封仪式展延"></div><p align="center"><em>雪州苏丹感染甲流休养中 银禧庆典册封仪式展延</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/036c0c29415fdcb84b12d321fd42ae2d.png?w=1200&ssl=1&quality=75" alt="雪州苏丹凝聚社会维护团结 黄振威：人民大小事都关心"></div><p align="center"><em>雪州苏丹凝聚社会维护团结 黄振威：人民大小事都关心</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/dc7cdb3a4f4e91fbfc40d0e55934430d.jpg?w=1200&ssl=1&quality=75" alt="法迪拉感谢雪苏丹赐勋 誓续为国家与人民服务"></div><p align="center"><em>法迪拉感谢雪苏丹赐勋 誓续为国家与人民服务</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fdc7cdb3a4f4e91fbfc40d0e55934430d.jpg&q=75" alt="法迪拉感谢雪苏丹赐勋 誓续为国家与人民服务"></div><p align="center"><em>法迪拉感谢雪苏丹赐勋 誓续为国家与人民服务</em></p>
 
 標籤：沙拉夫丁殿下、王室理事会、勋衔
-
-
----
-### 士拉央峇鲁约3000地主迎佳音 可集体申请延长地契至99年
-
-*2026-12-15 08:45｜雪兰莪媒体团队*
-
-甘榜士拉央峇鲁地主可集体申请以约8000令吉延长地契至99年，雪州将于明年1月协助办理。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f7a8f11d01b7d4ce3d1ae0a36da4a777.jpg?w=1200&ssl=1&quality=75" alt="士拉央峇鲁约3000地主迎佳音 可集体申请延长地契至99年"></div><p align="center"><em>士拉央峇鲁约3000地主迎佳音 可集体申请延长地契至99年</em></p>
-
-（莎阿南15日讯）鹅唛甘榜士拉央峇鲁（Kampung Selayang Baru）的地主现可通过集体申请，以每个地段约8000令吉的费用，将地契租赁期延长至99年。
-
-雪州妇女发展与社会福利事务行政议员安法尔表示，当局计划于明年1月30日举办特别活动，协助当地地主办理延长地契租赁期的申请手续。
-
-安法尔也是邓普勒公园州议员。她接受《雪兰莪媒体》访问时指出，地主申请延长租赁期，可选择按当前产业市价缴付费用，或通过集体申请，以名义比率（Kadar Nominal）缴费。
-
-她表示，团队正争取在1月30日前后举办活动，召集有意延长地契租赁期的地主。地主只需提交所需表格，团队将尽力提供便利与协助。
-
-她透露，甘榜士拉央峇鲁约有3000名地主，部分地段的剩余租赁期介于40至45年。
-
-其团队将与村长及乡长（penghulu mukim）合作，寻找有意申请的地主，并协助他们准备相关申请文件。
-
-安法尔强调，延长地契租赁期对地主有诸多好处，不仅有利于日后出售产业，一旦土地被政府征用，地主也可获得更合理的赔偿。
-
-近期，超过100名当地居民及屋主出席了在甘榜士拉央柏迈礼堂举行的地契延长说明会，由鹅唛县署及土地局代表讲解相关申请事宜。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/205f2e6ad882239606b7fca0be3958df.jpg?w=1200&ssl=1&quality=75" alt="华总肯定隆雪华堂续租99年决定 促朝野尊重历史事实理性看待"></div><p align="center"><em>华总肯定隆雪华堂续租99年决定 促朝野尊重历史事实理性看待</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/6af564cc8a7077300c0621001bf072e8.jpg?w=1200&ssl=1&quality=75" alt="隆雪华堂获批延长地契99年 杨巧双：更新费象征式收RM1000"></div><p align="center"><em>隆雪华堂获批延长地契99年 杨巧双：更新费象征式收RM1000</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/a2e344bdd8afc9f9a662253cbb44e03a.jpg?w=1200&ssl=1&quality=75" alt="解读侨民华小地契迷思 王俊伟：用途转换更保障"></div><p align="center"><em>解读侨民华小地契迷思 王俊伟：用途转换更保障</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5792875bd73eaab6a7aad5bbaf3fb2e5.jpg?w=1200&ssl=1&quality=75" alt="雪州精明巴士接驳TBG与LRT 黄思汉：鼓励民众乘搭"></div><p align="center"><em>雪州精明巴士接驳TBG与LRT 黄思汉：鼓励民众乘搭</em></p>
-
-標籤：地契、安法尔、鹅唛、士拉央峇鲁
 
 
 ---

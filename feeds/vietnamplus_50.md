@@ -1,10 +1,24 @@
+### 富国岛喜迎APEC 2027：领略“玉岛”的醉美夕阳
+
+*2026-12-16 08:00｜Vietnam+ (VietnamPlus)*
+
+当夕阳余晖将吻桥畔的天际线染成一片绯红，素有“玉岛”美誉的富国岛不仅展现出世界知名度假天堂的迷人魅力，更彰显其作为国际交流与融合重要平台的独特地位。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=800&ssl=1&quality=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+
+標籤：APEC 2027、富国岛
+
+
+---
 ### 2026年前11个月越南吸引外资注册总额达 581.1 亿美元
 
 *2026-12-16 07:30｜Vietnam+ (VietnamPlus)*
 
 2026年前11个月越南吸引外资注册总额达 581.1 亿美元，其中实际到位资金预计达268亿美元，同比增长13.6%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw/90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif?w=800&ssl=1&quality=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
 
 岘港入选全球十大圣诞与新年理想旅游目的地
 
@@ -30,11 +44,41 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 
 ---
-### 越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
+### 📝时评：文化——国家发展动力与软实力
 
-*2026-12-16 03:36｜更新：2026-12-16 03:40｜Vietnam+ (VietnamPlus)*
+*2026-12-16 10:32｜更新：2026-12-16 10:52｜Vietnam+ (VietnamPlus)*
 
-当地时间12月15日，越共中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
+弘扬遗产价值、推动文化产业发展、拓展创意空间以及加强国际交流，正为越南文化发展注入新的动力。近年来的一系列重大方针与亮眼活动体现了越南努力将文化转化为内生资源，使其为经济增长作出贡献，同时提升国家吸引力和地位的努力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+標籤：文化、发展动力、软实力、越南文化、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
+
+
+---
+### 为2027年文化产业与旅游业发展注入强劲动力
+
+*2026-12-10 09:25｜更新：2026-12-10 09:31｜Vietnam+ (VietnamPlus)*
+
+越南文化、体育与旅游部设定目标：到2027年，文化产业增加值增速达到12%及以上；旅游业接待国际游客2800万至2900万人次，其中国内游客1.55亿人次；旅游总收入突破1230万亿越盾。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk5aOhwcc-YxexEJHTLtYroEtnLqMlXOt3nCJxwap00DiW0yjEfWlS154b2-EO71sXCQpBn6zaaGqmxQXQlimiNrSHccrq6vRJ_28eT_fz6UkCwHRMxqqq5erfuIip9vZptD8MBYza-D4PtEr-LFxPY4%2Fvnanet_potal-quang-tri-tour-kham-pha-du-lich-mao-hiem-hang-son-doong-hut-khach-8468898.jpg.avif&q=75" alt="韩松洞内部广阔的空间。图：越通社"></div><p align="center"><em>韩松洞内部广阔的空间。图：越通社</em></p>
+
+12月4日，Oxalis Adventure探险旅游有限责任公司总经理阮洲亚透露，广治省人民委员会已批准该公司试运营“探索韩松洞奇观”旅游线路，行程为洞内2天1夜。新线路拟于2027年1月起全年运营，每年接待游客约1000人次，有望丰富当地旅游产品供给、稳定居民就业，并为2027年国家旅游年增添亮点。
+
+標籤：越南文化旅游目标、关键年、国际游客、文化产业增加值、范氏青茶副总理、2027年APEC契机、夜间经济与会奖旅游、CPTPP、NQ 59、HNNG 33_2
+
+
+---
+### 📝时评：真相——社交媒体用户的文化标尺
+
+*2026-12-10 11:07｜更新：2026-12-10 11:16｜Vietnam+ (VietnamPlus)*
+
+在社交媒体蓬勃发展的背景下，任何人只需在手机上进行简单操作，就能轻松分享信息。然而，这种便利却被部分人利用，通过编造、剪辑、拼接和传播虚假信息来博取流量、增加互动或谋取私利。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
 
@@ -42,7 +86,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
-標籤：苏林总书记、G20峰会、习近平总书记、越中命运共同体、APEC、东盟、供应链、越俄全面战略伙伴、ART谈判、荷兰首相罗布·耶滕
+標籤：社交媒体用户、网络安全、数字安全、第57号决议、法律、非传统安全、ANPTT
 
 
 ---
@@ -62,65 +106,19 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 
 ---
-### 全国抗战日80周年：从外交斡旋到救国号召
-
-*2026-12-15 15:52｜更新：2026-12-15 16:19｜Vietnam+ (VietnamPlus)*
-
-加拿大专门研究胡志明主席的学者阮台庄博士认为，回顾1946年越南在外交方面所付出的努力，有助于加拿大读者更清晰地理解越南为何最终作出全面抗战的抉择。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
-
-APEC 2027：汇聚知识、共创未来的机遇
-
-2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
-
-標籤：全国抗战日、胡志明主席、全国抗战号召书、和平谈判、捍卫民族独立、铭记历史与根脉、DLVN
-
-
----
-### 弘扬全国抗战精神 建设和平、独立、富强的国家
-
-*2026-12-15 16:39｜Vietnam+ (VietnamPlus)*
-
-12月15日上午，越共中央政治局委员、国会主席陈青敏在河内出席纪念全国抗战80周年的党和国家领导人与革命老干部、有功人员及历史见证人代表座谈会并发表讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiM3la0L1RO1fpxW9akzGdw5M27hkpBmMxV8KzIMenBAdg7WOxQNJIz01EYxyXQqSObX_gDfX8SnkxxzpBlYnpzjyKYvTFlcVlpxMi1JtvNebS%2Fvna-potal-can-tho-lung-linh-cho-noi-cai-rang-8679405.jpg.avif&q=75" alt="芹苴市挖掘本土文化价值 激发旅游发展新动能"></div>
-
-芹苴市挖掘本土文化价值 激发旅游发展新动能
-
-天刚破晓，丐冷水上集市便热闹起来。来自各地的满载各类商品的船只纷纷汇聚于此。马达声、此起彼伏的招呼声和讨价还价声交织在一起，勾勒出一幅独具特色的水乡生活图景。如今，水上集市不仅是商品交易场所，更成为深受游客青睐的旅游目的地。游客可以乘船品尝咖啡、享用早餐，亲身体验这一延续数代的独特水上贸易文化。
-
-標籤：国会主席、陈青敏、全国抗战、革命老干部、历史见证人
-
-
----
 ### 新税收政策为民营经济实现突破创造动力
 
 *2026-12-16 09:30｜更新：2026-12-16 09:41｜Vietnam+ (VietnamPlus)*
 
 专家们指出，越南近期修改、补充的税收优惠政策正朝着同步、务实的方向推进，为民营经济实现突破、推动完成既定经济增长目标创造动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif?w=800&ssl=1&quality=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
 
 岘港拓展发展空间、联通全球：整合资源提升国际竞争力
 
 《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
 
 標籤：税收政策、民营经济、私营部门、第68号决议、Kinh tế tư nhân、NQ 68
-
-
----
-### 富国岛喜迎APEC 2027：领略“玉岛”的醉美夕阳
-
-*2026-12-16 08:00｜Vietnam+ (VietnamPlus)*
-
-当夕阳余晖将吻桥畔的天际线染成一片绯红，素有“玉岛”美誉的富国岛不仅展现出世界知名度假天堂的迷人魅力，更彰显其作为国际交流与融合重要平台的独特地位。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
-
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
-
-標籤：APEC 2027、富国岛
 
 
 ---
@@ -288,11 +286,11 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越共中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg%2F170042-gear00000000.jpg.avif&q=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/qJNpX8zmUfo1R6S6HYqiM3la0L1RO1fpxW9akzGdw5M27hkpBmMxV8KzIMenBAdg7WOxQNJIz01EYxyXQqSObX_gDfX8SnkxxzpBlYnpzjyKYvTFlcVlpxMi1JtvNebS/vna-potal-can-tho-lung-linh-cho-noi-cai-rang-8679405.jpg.avif?w=800&ssl=1&quality=75" alt="芹苴市挖掘本土文化价值 激发旅游发展新动能"></div>
 
-从最细微之处实现自主：越南自研护具产品亮相防务展
+芹苴市挖掘本土文化价值 激发旅游发展新动能
 
-这些天，位于河内嘉林机场的2026年越南国际防务展体验区总是人头攒动，民众纷纷前来参观。人人都想通过试戴军队的装备来亲身体验一次当兵的感觉。其中，护膝、护肘套装吸引了不少人戴上、跪下、撑地，像战场上的士兵一样，感受一件虽小却伴随部队每一刻训练的装备。
+天刚破晓，丐冷水上集市便热闹起来。来自各地的满载各类商品的船只纷纷汇聚于此。马达声、此起彼伏的招呼声和讨价还价声交织在一起，勾勒出一幅独具特色的水乡生活图景。如今，水上集市不仅是商品交易场所，更成为深受游客青睐的旅游目的地。游客可以乘船品尝咖啡、享用早餐，亲身体验这一延续数代的独特水上贸易文化。
 
 標籤：美国、苏林、法国总统、二十国集团
 
@@ -368,7 +366,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 越南财政部长吴文俊在二十国集团领导人第二十一次峰会期间开展的双边活动框架下，于当地时间12月14日与花旗集团（Citigroup）和美国进出口银行（US Eximbank）领导代表举行工作会谈，就资本市场、信用评级和出口信贷领域的合作方向交换意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu3la0L1RO1fpxW9akzGdw5PSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW791BzebH1RMc-sRQZ7WlqLZaF0L3npgeL6i9dW3xLtJIbNXN1a3V4TNM6_LoMtOvU1EKlndd9f_7trxK_evBw4mk_vVt0zrfVyWPhppUXMS1B%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222744-1.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/2DvYxTaDeehLzgmpirKBu3la0L1RO1fpxW9akzGdw5PSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW791BzebH1RMc-sRQZ7WlqLZaF0L3npgeL6i9dW3xLtJIbNXN1a3V4TNM6_LoMtOvU1EKlndd9f_7trxK_evBw4mk_vVt0zrfVyWPhppUXMS1B/vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222744-1.jpg.avif?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社</em></p>
 
 越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
 
@@ -414,7 +412,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 2026年11月19日，越共中央总书记、国家主席苏林出席2026年亚太经合组织第33次领导人非正式会议并接任2027年东道主职责。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=800&ssl=1&quality=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
@@ -568,7 +566,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 同塔梅生态保护区保存着独具特色的湿地生态系统，栖息着数十种动植物，为保护生物多样性、推动可持续发展奠定了基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=800&ssl=1&quality=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
@@ -582,7 +580,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 当地时间2026年12月14日上午（河内时间当晚），第二十一届二十国集团（G20）领导人峰会在美国佛罗里达州迈阿密市开幕。越共中央总书记、国家主席苏林以受邀嘉宾身份出席峰会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=800&ssl=1&quality=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
@@ -596,7 +594,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 由LOALOA Show与升龙—河内遗产保护中心联合推出的创新旅游项目“舞宴升龙”（Vũ Yến Thăng Long），正受到越来越多游客的关注。该项目将传统艺术展演与美食、民族服饰体验有机结合，以丰富多元、富有感染力的形式，让游客近距离感受越南传统文化遗产的独特魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=800&ssl=1&quality=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
@@ -626,7 +624,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 2026年机队扩充竞赛、多条新航线密集开通以及航空港基础设施投资提速，正为越南航空业带来前所未有的发展机遇。高空经济有望为2027年国内生产总值（GDP）增长注入强劲动力，并在未来数十年间开辟全新的发展空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif?w=800&ssl=1&quality=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
 
 岘港拓展发展空间、联通全球：整合资源提升国际竞争力
 
@@ -744,7 +742,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 国际足联（FIFA）主席吉安尼·因凡蒂诺（Gianni Infantino）重申将继续陪伴并支持越南足球发展，同时同意研究关于在越南南部地区投资建设一座青少年足球学院的提议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk6ZuQtDC9Q657oTsbj7_iGAe6Sl7e4c0WfSE7OwK21JvRAQdtrbHnurakv7CYaJl9fEfr-jc2tr0_VEjhidRuR2tkEmT-WK66rqnYDthdp55eDHSMeDpXpsxW3-yYcx2_u6vNLBU-MNcK2mRjJTOO0I%2Fvnanet_potal-vo-co-truyen-viet-nam-nhip-cau-ket-noi-van-hoa-viet-nam-va-algeria-9124664-1.jpg.avif&q=75" alt="越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社"></div><p align="center"><em>越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk6ZuQtDC9Q657oTsbj7_iGAe6Sl7e4c0WfSE7OwK21JvRAQdtrbHnurakv7CYaJl9fEfr-jc2tr0_VEjhidRuR2tkEmT-WK66rqnYDthdp55eDHSMeDpXpsxW3-yYcx2_u6vNLBU-MNcK2mRjJTOO0I/vnanet_potal-vo-co-truyen-viet-nam-nhip-cau-ket-noi-van-hoa-viet-nam-va-algeria-9124664-1.jpg.avif?w=800&ssl=1&quality=75" alt="越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社"></div><p align="center"><em>越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社</em></p>
 
 10月30日至11月1日，在阿尔及利亚学习越南传统武术的学员参加了在布迈尔代斯省举行的比赛，角逐国家队入选资格。这不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力。在这个越南侨民人数不多的国家，越南文化价值依然受到当地民众的欢迎和珍视，并得到传承。
 

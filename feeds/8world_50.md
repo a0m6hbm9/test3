@@ -1,3 +1,51 @@
+### 连续完成25个俯卧撑 英国98岁翁创吉尼斯世界纪录
+
+*2026-12-16 11:28｜8world*
+
+摘要：英国98岁退休工程师比尔·科伯连续完成25个俯卧撑，获吉尼斯认证为全球最年长纪录保持者。
+
+科伯每天早晚各做20个俯卧撑；6月健身视频在社媒走红后受邀挑战纪录。
+
+他仍活跃于木片镶嵌义工制作，并笑言想在99岁打破自己的纪录。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/uk.jpg?w=800&ssl=1&quality=75" alt="98岁的科伯每天坚持做40个俯卧撑，成为全球连续完成25个俯卧撑的最年长者。（图：BBC）"></div>
+
+98岁的科伯每天坚持做40个俯卧撑，成为全球连续完成25个俯卧撑的最年长者。（图：BBC）
+
+英国一名98岁老翁，坚持每天做40个俯卧撑（press-ups），因健身视频在社交媒体上走红，如今更成为全球连续完成25个俯卧撑的最年长者，创下吉尼斯世界纪录。
+
+英国广播公司（BBC）报道，来自英国萨福克郡伍德布里奇（Woodbridge, Suffolk）的退休工程师比尔·科伯（Bill Kober），每天早晚他都会各做20个俯卧撑。
+
+今年6月，科伯邀请BBC到住家拍摄他日常锻炼的过程，相关视频随后在社交媒体上获得数百万次观看，也让他受邀挑战世界纪录。
+
+科伯上个月在马特勒舍姆休闲中心（Martlesham Leisure），在众人的加油打气声中，一口气完成25个俯卧撑，当时他已年届98岁又165天。
+
+除了热爱运动，科伯也钻研木片镶嵌工艺长达30年，至今仍为他担任义工的慈善机构制作木制国际象棋棋盘和书签。
+
+科伯坦言自己非常爱吃甜食，偶尔也会小酌一杯葡萄酒，并将自己的好体魄归功于良好的基因。
+
+尽管已获颁吉尼斯世界纪录证书，科伯仍有意挑战自我，甚至笑言要在99岁时打破自己创下的纪录。
+
+这名将在2028年6月迎来百岁生日的老翁，还有不少心愿有待实现。
+
+家人透露，他还想尝试在飞行中的飞机机翼上行走，以及挑战高空跳伞。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
+標籤：英国、United Kingdom、老翁、俯卧撑、世界纪录
+
+
+---
 ### 因丈夫沉迷网赌 不少印尼妇女赔上积蓄、房产和婚姻
 
 *2026-12-16 10:31｜8world*
@@ -12,7 +60,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fgamble.jpg%3Fitok%3DTQ893PxW&q=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/gamble.jpg?w=800&ssl=1&quality=75" alt="印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)"></div>
 
 印度尼西亚很多丈夫沉迷网络赌博。（图: CNA)
 
@@ -42,6 +90,16 @@
 
 印尼全国妇女反暴力委员会（Indonesia's National Commission on Violence Against Women ）委员松当（Sondang）警告，网贷和网络赌博不仅仅让家庭承受经济压力，还会助长其他形式的暴力，包括身体和心理虐待，甚至杀害女性，酿成命案。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
 標籤：Indonesia、印尼、丈夫、网上赌博、离婚
 
 
@@ -62,13 +120,21 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-15t193111z_5_lynxnpembe0iv_rtroptp_4_g20-summit.jpg%3Fitok%3DEGPxOOty&q=75" alt="2026年12月14日，美国总统特朗普在佛罗里达州海湖庄园举行的二十国集团（G20）峰会晚宴上，迎接中国国家主席习近平。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-15t193111z_5_lynxnpembe0iv_rtroptp_4_g20-summit.jpg?w=800&ssl=1&quality=75" alt="2026年12月14日，美国总统特朗普在佛罗里达州海湖庄园举行的二十国集团（G20）峰会晚宴上，迎接中国国家主席习近平。（图：路透社）"></div>
 
 2026年12月14日，美国总统特朗普在佛罗里达州海湖庄园举行的二十国集团（G20）峰会晚宴上，迎接中国国家主席习近平。（图：路透社）
 
 美国总统特朗普同中国国家主席习近平的晚宴已结束，历时约两个小时半。
 
 两人在二十国集团峰会结束后，在当地时间星期二傍晚6点24分共进晚宴，直到晚上9点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：特朗普、Donald Trump、习近平、Xi Jinping
 
@@ -88,11 +154,17 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_105603.png%3Fitok%3DkScYuAhU&q=75" alt="马国方向车辆回堵导致兀兰关卡出境交通今早一度出现拥堵。（图：Checkpoint.sg）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_105603.png?w=800&ssl=1&quality=75" alt="马国方向车辆回堵导致兀兰关卡出境交通今早一度出现拥堵。（图：Checkpoint.sg）"></div>
 
 马国方向车辆回堵导致兀兰关卡出境交通今早一度出现拥堵。（图：Checkpoint.sg）
 
 兀兰关卡今早出境交通拥堵，前往马来西亚新山的通关时间一度超过两个小时。移民与关卡局今早（16日）9点55分在Facebook发文说，由于马来西亚方面的车龙回堵，导致兀兰关卡出境交通繁忙，预计通关将出现延误。根据手机应用Checkpoint.sg，早上10点51分左右，通过兀兰关卡前往新山，通关时间约需85分钟到130分钟。若通过兀兰关卡从新山入境我国，也需55至80分钟。在大士关卡方面，出境预计需时50至75分钟，入境则需25至35分钟。移民与关卡局建议旅客在出发前先查看交通状况，并关注当局的Facebook专页，以获取最新消息。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：兀兰关卡、大士关卡、ica、移民与关卡局、陆交局
 
@@ -114,7 +186,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fwhatsapp_image_2026-12-15_at_11.03.43_pm.jpeg%3Fitok%3D1EpwjBRe&q=75" alt="资料画面。（图：CNA/Alyssa Tan）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/whatsapp_image_2026-12-15_at_11.03.43_pm.jpeg?w=800&ssl=1&quality=75" alt="资料画面。（图：CNA/Alyssa Tan）"></div>
 
 资料画面。（图：CNA/Alyssa Tan）
 
@@ -132,7 +204,7 @@
 
 55岁的林玉淮则从去年起就开始使用ActiveSG积分，近期退休后，有了更多时间运动，使用积分的次数也随之增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fwhatsapp_image_2026-12-15_at_11.07.49_pm.jpeg%3Fitok%3DcPNzZO8Q&q=75" alt="ActiveSG榜鹅体育中心游泳池。（图：CNA/Alyssa Tan）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/whatsapp_image_2026-12-15_at_11.07.49_pm.jpeg?w=800&ssl=1&quality=75" alt="ActiveSG榜鹅体育中心游泳池。（图：CNA/Alyssa Tan）"></div>
 
 ActiveSG榜鹅体育中心游泳池。（图：CNA/Alyssa Tan）
 
@@ -144,7 +216,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 在体育设施方面，羽毛球场和乒乓球台最受欢迎，两者合计占预订总次数的逾七成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhero_image_-_2026-12-16t010132.925.jpg%3Fitok%3DOO8aqEnd&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/hero_image_-_2026-12-16t010132.925.jpg?w=800&ssl=1&quality=75"></div>
 
 体育理事会提醒，会员无需赶在年底前用完所有积分，只须在今年12月31日前完成至少一笔符合条件的交易，即可将剩余积分的有效期延长至2027年12月31日。
 
@@ -153,6 +225,14 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 若会员今年内未完成任何符合条件的交易，剩余积分将在年底失效。
 
 会员可登录MyActiveSG+，查询积分余额、使用积分，以及查看可使用积分的体育活动和课程。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：SG60 ActiveSG积分、ActiveSG、新加坡体育理事会、SportSG
 
@@ -174,9 +254,9 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-16t015129z_4_lynxnpembf01u_rtroptp_4_nvidia-ceo.jpg%3Fitok%3DihGs6yjM&q=75" alt="2026年12月10日，英伟达首席执行官黄仁勋在美国华盛顿国会山出席众议院情报委员会闭门听证会后离开。（图：路透社）（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-16t015129z_4_lynxnpembf01u_rtroptp_4_nvidia-ceo.jpg?w=800&ssl=1&quality=75" alt="2026年12月10日，英伟达首席执行官黄仁勋在美国华盛顿国会山出席众议院情报委员会闭门听证会后离开。（图：路透社）"></div>
 
-2026年12月10日，英伟达首席执行官黄仁勋在美国华盛顿国会山出席众议院情报委员会闭门听证会后离开。（图：路透社）（图：路透社）
+2026年12月10日，英伟达首席执行官黄仁勋在美国华盛顿国会山出席众议院情报委员会闭门听证会后离开。（图：路透社）
 
 据报道，晶片巨头英伟达首席执行官黄仁勋承认，外遇对象比之前披露的还多。
 
@@ -187,6 +267,16 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 报道说，虽然目前没有迹象显示，除了中国女商人黄乐，其他女子同外国情报机构存在联系，但这些关系同样令人担忧，因为企业高管可能因此面临勒索或外部施压的风险。
 
 较早前，黄仁勋在参议院银行委员会的公开听证会上承认，曾同黄乐和公司一名下属，发生婚外情。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
 
@@ -206,7 +296,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fimage.png%3Fitok%3Diput5b4Q&q=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/image.png?w=800&ssl=1&quality=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
 
 中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）
 
@@ -228,6 +318,14 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 李祥兵目前已抵达泰国寻人，并准备向中国驻泰国大使馆寻求协助。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
+
 標籤：河北、中国、China、Hebei
 
 
@@ -246,7 +344,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-15T185957Z_611509301_RC2E8PA7RF1T_RTRMADP_3_USA-CRIME-NEW-YORK.JPG%3Fitok%3DyU_Yym0M&q=75" alt="2026年12月15日，美国纽约市一座地铁站安装了新型闸门系统。图为纽约州州长霍楚尔和大都会运输署主席兼首席执行官利伯宣布地铁安全措施前拍摄的画面。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-15T185957Z_611509301_RC2E8PA7RF1T_RTRMADP_3_USA-CRIME-NEW-YORK.JPG?w=800&ssl=1&quality=75" alt="2026年12月15日，美国纽约市一座地铁站安装了新型闸门系统。图为纽约州州长霍楚尔和大都会运输署主席兼首席执行官利伯宣布地铁安全措施前拍摄的画面。（图：路透社）"></div>
 
 2026年12月15日，美国纽约市一座地铁站安装了新型闸门系统。图为纽约州州长霍楚尔和大都会运输署主席兼首席执行官利伯宣布地铁安全措施前拍摄的画面。（图：路透社）
 
@@ -259,6 +357,12 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 梁杰财上个月25日遇袭，送院抢救九天后，在本月4日伤重不治。事件引发大规模示威，民众要求为死者讨回公道。
 
 较早前，霍楚尔宣布，增派国民警卫队人员在地铁系统巡逻；纽约市警方则每天额外增派100名警员执勤。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：New York、纽约、subway、纽约地铁、New York subway
 
@@ -278,7 +382,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_100608.png%3Fitok%3DBZmfFwCT&q=75" alt="一名46岁男驾驶员被指于9月17日在兀兰路行驶时失控，车冲上路缘，撞上道路中央的护栏，导致九段护栏脱落。（图：新加坡警察部队）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_100608.png?w=800&ssl=1&quality=75" alt="一名46岁男驾驶员被指于9月17日在兀兰路行驶时失控，车冲上路缘，撞上道路中央的护栏，导致九段护栏脱落。（图：新加坡警察部队）"></div>
 
 一名46岁男驾驶员被指于9月17日在兀兰路行驶时失控，车冲上路缘，撞上道路中央的护栏，导致九段护栏脱落。（图：新加坡警察部队）
 
@@ -310,6 +414,14 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 警方也提醒驾驶者，如果打算饮酒，就不应开车，而应选择乘搭德士、私召车或公共交通工具，另外也可使用代客驾驶服务，或安排没有饮酒的人开车送自己回家。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
 標籤：酒后驾驶、drink driving、疏忽驾驶
 
 
@@ -328,7 +440,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjessica_lacini_eu_most_wanted_facebook.png%3Fitok%3D9sc5RXnl&q=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/jessica_lacini_eu_most_wanted_facebook.png?w=800&ssl=1&quality=75" alt="44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）"></div>
 
 44岁的兰奇尼（Jessica Lancini）。（图：Facebook/EU Most Wanted）
 
@@ -354,6 +466,16 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 比利时警方目前正追查兰奇尼的下落，并已将她列入比利时及欧洲头号通缉犯名单。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
 標籤：泰国、Thailand、女囚犯、逃狱
 
 
@@ -372,7 +494,7 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F925804525_10238144033120588_4985701373793190213_n.jpg%3Fitok%3DL7zdOy88&q=75" alt="有网民在武吉巴督第138座组屋附近的垃圾桶中发现一个乌鸦巢和三只雏鸟。（图：Facebook/Singapore Wildlife Sightings）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/925804525_10238144033120588_4985701373793190213_n.jpg?w=800&ssl=1&quality=75" alt="有网民在武吉巴督第138座组屋附近的垃圾桶中发现一个乌鸦巢和三只雏鸟。（图：Facebook/Singapore Wildlife Sightings）"></div>
 
 有网民在武吉巴督第138座组屋附近的垃圾桶中发现一个乌鸦巢和三只雏鸟。（图：Facebook/Singapore Wildlife Sightings）
 
@@ -396,43 +518,15 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 国家公园局提醒公众，切勿自行处理受伤的野生动物。如发现需要紧急救援的野生动物，可拨打国家公园局24小时动物应对中心热线1800-476-1600求助。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
+
 標籤：新加坡、Singapore、乌鸦、国家公园局、市镇会、武吉巴督
-
-
----
-### 巫统最高理事会议结束 取消记者会无文告添政治揣测
-
-*2026-12-16 09:43｜8world*
-
-摘要：马来西亚巫统最高理事会15日晚开会后，临时取消记者会，也未发文告。
-
-会议此前盛传将讨论巫统和国阵是否继续留在团结政府，以及霹雳、彭亨州选建议。
-
-巫统领导层仍未回应传闻，是否作出重大政治决定仍不明朗。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fumno.jpg%3Fitok%3DAyj1n_hW&q=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
-
-巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）
-
-在外界盛传马来西亚巫统将讨论是否继续留在团结政府等议题之际，巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会，也未发表任何文告声明，令巫统和国民阵线接下来的政治动向更添悬念。
-
-马国媒体《东方日报》报道，巫统新闻秘书昨晚通知在场守候的媒体，会议结束后不会召开记者会，也不会发表任何媒体声明。
-
-此举进一步加深外界对巫统最高领导层的会议内容，以及是否达成重大政治决议的揣测。
-
-这场由巫统主席阿末扎希主持的会议，早前因盛传将讨论巫统和国阵是否继续留在团结政府，以及在霹雳和彭亨两州举行州选举的建议两大课题，而备受瞩目。
-
-身兼国阵主席的阿末扎希也邀请所有国阵国会议员出席会议，进一步引发外界揣测。
-
-不过，巫统领导层至今仍未就有关传闻作出正式回应，会议讨论的议题，以及是否作出任何重大政治决定，目前仍不得而知。
-
-马国团结政府主要由首相安华领导的希望联盟（希盟）、巫统主导的国民阵线（国阵）、砂拉越政党联盟（砂盟）和沙巴人民联盟（沙盟）组成。巫统主席兼国阵主席阿末扎希出任副首相。
-
-標籤：马来西亚、Umno、巫统、团结政府、开会
 
 
 ---
@@ -478,6 +572,10 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 
 “我期待同伯纳姆首相携手合作，推动新英关系迈向新高峰，也希望不久后能迎接他到访新加坡！”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
 標籤：黄循财、二十国集团峰会、G20、德国、默茨、英国、伯纳姆、双边关系
 
 
@@ -505,6 +603,14 @@ ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育
 出席二十国集团峰会的黄循财总理表示，各国除了关注人工智能失控的风险，也应该同样关注是否能及时把握人工智能带来的机遇，推动经济增长，改善人民生活。 他强调关键不只是研发最强大的人工智能系统和制定安全规范，而是如何善用人工智能技术让人民获益。
 
 出席二十国集团峰会的黄循财总理表示，各国除了关注人工智能失控的风险，也应该同样关注是否能及时把握人工智能带来的机遇，推动经济增长，改善人民生活。他强调关键不只是研发最强大的人工智能系统和制定安全规范，而是如何善用人工智能技术让人民获益。 黄总理当地时间星期二在主题为“能源充裕与创新”的会议上发表讲话时指出，目前我国不到一半的企业采用人工智能，当中大多数也只停留在聊天机器人等较表层的应用。 他认为，企业应该利用人工智能推动业务转型，不只是削减成本和人力，更要开拓新业务、增加营收。 总理指出，我国正按行业系统性地推动人工智能的应用，包括提高公共服务效率、加强网络安全，以及在金融领域更有效地侦测和防范诈骗。人工智能也能协助医疗领域提供更精准和个人化的治疗，提高机场和港口的运作效率，以及推动先进制造业采用机器人技术。 总理说，各国可通过二十国集团平台分享经验，包括如何应对人工智能对各行各业带来的冲击。 总理也表示：“ 在这个过程中，我相信我们难免会犯一些错误。有时最值得分享的不只是成功的经验，也包括我们从错误中汲取的教训。在这个过程中，我们也在学习如何应对各种担忧，包括不同工作岗位受到冲击、可能出现的新岗位，以及如何更好地为员工提供再培训，让他们掌握新技能，胜任新的工作岗位。” 总理强调，发展人工智能也是为了人民。 “最终我认为关键不只是研发最强大的人工智能系统，并为这些系统制定安全规范，也在于如何善用现有的人工智能技术，为人民创造薪酬更高的工作岗位，提高人民的生活水平。” 在能源方面，总理指出，我国正认真研究发展核能的可能性，包括小型模块化核反应堆，以及从长远探讨核聚变技术。 新加坡也欢迎美国、中国和其他二十国集团伙伴参与亚细安能源发展，推动区域电网建设。 二十国集团峰会是讨论如何加强经济领域合作的全球首要国际经济论坛。为期两天的二十国集团峰会今天结束。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：黄循财总理、二十国集团峰会
 
@@ -578,6 +684,16 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 “我们会将这次吸取的教训运用到所有由我们开发和营运的产品，而不仅仅是Parking.sg。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
+
 標籤：Parking.sg、停车、网络安全、data breach、车牌
 
 
@@ -588,7 +704,7 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 摘要：一名63岁妇女涉嫌在地铁责骂年轻女生穿着不当，并多次按下紧急按钮，正协助警方调查。
 
-警方指14日傍晚6点50分接获求助；女子涉嫌扰乱公共秩序及触犯《防止骚扰法令》。
+警方指14日傍晚6点50分接获求助；女子涉嫌扰乱公共秩序及蓄意骚扰。
 
 事件中无人受伤，警方调查仍在进行中。
 
@@ -600,13 +716,13 @@ Parking.sg应用程序。（图：通讯及新闻部）
 
 妇女伸手按下车厢内的紧急按钮。（图：Tiktok/djlkx）
 
-一名妇女日前在地铁上责骂年轻女生穿着不当，还多次按下列车内的紧急按钮。警方证实，这名63岁妇女涉嫌扰乱公共秩序，目前正协助警方调查。
+一名妇女日前在地铁上责骂年轻女生穿着不当，还多次按下列车内的紧急按钮。警方证实，这名63岁妇女涉嫌扰乱公共秩序及蓄意骚扰，目前正协助警方调查。
 
 《8视界新闻网》 早前报道 ，这名妇女星期一（14日）两度在地铁上情绪激动责骂素不相识的年轻女生，甚至声称她们的不当衣着会“招致强奸”。
 
 警方星期三（16日）凌晨答复《8视界新闻网》询问时证实，当局于星期一（14日）傍晚6点50分接获求助电话，指义顺2道301号发生一起事件。
 
-一名63岁妇女涉嫌扰乱公共秩序及触犯《2014年防止骚扰法令》，目前正协助警方调查。
+一名63岁妇女涉嫌扰乱公共秩序及蓄意骚扰，目前正协助警方调查。
 
 其中一名遭妇女责骂的女生Mei 早前告诉记者 ，她听说当天是涉事妇女报的警。
 
@@ -615,6 +731,14 @@ Parking.sg应用程序。（图：通讯及新闻部）
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Funtitled_design.jpg%3Fitok%3DkzZKkal_&q=75" alt="一名妇女一天内两度在地铁上责骂陌生年轻女生穿着不当。（左图：Tiktok/L，右图：Tiktok/djlkx）"></div>
 
 一名妇女一天内两度在地铁上责骂陌生年轻女生穿着不当。（左图：Tiktok/L，右图：Tiktok/djlkx）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-be-my-guest-banner-v2.png&q=75" alt="我董你"></div><p align="center"><em>我董你</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F13%2F251013-acwm-a_conversation_with_minister_800x275.png&q=75" alt="空中访民情"></div><p align="center"><em>空中访民情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww16.mediacorp.sg%2F8world%2Fstatic%2Ffifa-images%2F240510-know-it-more-banner.png&q=75"></div>
 
 標籤：扰乱公共秩序、public nuisance、MRT、Yishun、义顺、地铁、防止骚扰法令、POHA
 
@@ -669,6 +793,10 @@ Parking.sg应用程序。（图：通讯及新闻部）
 蓄意通过起底使他人害怕遭受非法暴力，罪成可被判监最长一年、罚款5000元，或两者兼施。
 
 蓄意造成骚扰、惊恐或困扰，罪成则可被判监最长六个月、罚款最多5000元，或两者兼施。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Ftwle-taiwan-local-elections-banner-800x275.png&q=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fstt_8world_thumbnail.jpg%3Fitok%3DIhannrd5&q=75" alt="走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？"></div><p align="center"><em>走着瞧 | 揭秘丹达乌他帕尼印度庙！神像背后竟藏着一支长矛？</em></p>
 
 標籤：网络霸凌、起底、人肉搜索、doxxing、harassment、防止骚扰法令
 
@@ -798,6 +926,42 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 
 ---
+### 巫统最高理事会议结束 取消记者会无文告添政治揣测
+
+*2026-12-16 09:43｜8world*
+
+摘要：马来西亚巫统最高理事会15日晚开会后，临时取消记者会，也未发文告。
+
+会议此前盛传将讨论巫统和国阵是否继续留在团结政府，以及霹雳、彭亨州选建议。
+
+巫统领导层仍未回应传闻，是否作出重大政治决定仍不明朗。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/umno.jpg?w=800&ssl=1&quality=75" alt="巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）"></div>
+
+巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会。（图：东方日报）
+
+在外界盛传马来西亚巫统将讨论是否继续留在团结政府等议题之际，巫统最高理事会昨晚（15日）召开会议后，临时取消原定举行的记者会，也未发表任何文告声明，令巫统和国民阵线接下来的政治动向更添悬念。
+
+马国媒体《东方日报》报道，巫统新闻秘书昨晚通知在场守候的媒体，会议结束后不会召开记者会，也不会发表任何媒体声明。
+
+此举进一步加深外界对巫统最高领导层的会议内容，以及是否达成重大政治决议的揣测。
+
+这场由巫统主席阿末扎希主持的会议，早前因盛传将讨论巫统和国阵是否继续留在团结政府，以及在霹雳和彭亨两州举行州选举的建议两大课题，而备受瞩目。
+
+身兼国阵主席的阿末扎希也邀请所有国阵国会议员出席会议，进一步引发外界揣测。
+
+不过，巫统领导层至今仍未就有关传闻作出正式回应，会议讨论的议题，以及是否作出任何重大政治决定，目前仍不得而知。
+
+马国团结政府主要由首相安华领导的希望联盟（希盟）、巫统主导的国民阵线（国阵）、砂拉越政党联盟（砂盟）和沙巴人民联盟（沙盟）组成。巫统主席兼国阵主席阿末扎希出任副首相。
+
+標籤：马来西亚、Umno、巫统、团结政府、开会
+
+
+---
 ### 印尼警方列九人涉叛国案 全是警界高官
 
 *2026-12-16 09:29｜8world*
@@ -812,7 +976,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Findonesia_police.jpg%3Fitok%3DQnIZN4-R&q=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/indonesia_police.jpg?w=800&ssl=1&quality=75" alt="前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）"></div>
 
 前国家警察总长里斯提约（Listyo）正坐在拘留设施内的牢房里。（图：雅加达环球报）
 
@@ -844,7 +1008,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_4.png%3Fitok%3DfO9BpJJe&q=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_4.png?w=800&ssl=1&quality=75" alt="马国茶餐室选择恢复现金交易。（图：星洲日报）"></div>
 
 马国茶餐室选择恢复现金交易。（图：星洲日报）
 
@@ -880,7 +1044,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-5bf7d386.jpg%3Fitok%3D3GKrHFkb&q=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-5bf7d386.jpg?w=800&ssl=1&quality=75" alt="峇淡中心国际渡轮码头。（图：安塔拉通讯社）"></div>
 
 峇淡中心国际渡轮码头。（图：安塔拉通讯社）
 
@@ -918,7 +1082,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp-image-2026-11-09-at-10.21.25-pm.jpeg%3Fitok%3Dn_WVtQht&q=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/09/whatsapp-image-2026-11-09-at-10.21.25-pm.jpeg?w=800&ssl=1&quality=75" alt="新柔长堤。（图：叶衍娴）"></div><p align="center"><em>新柔长堤。（图：叶衍娴）</em></p>
 
 万名在新加坡工作的马国人，通过自愿缴纳公积金的方式，持续累积退休储蓄。
 
@@ -948,7 +1112,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F27%2F2025-10-27_15h21_25.png%3Fitok%3DWhLASisL&q=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/27/2025-10-27_15h21_25.png?w=800&ssl=1&quality=75" alt="泰国王太后诗丽吉逝世。（图：法新社）"></div><p align="center"><em>泰国王太后诗丽吉逝世。（图：法新社）</em></p>
 
 泰国已故王太后诗丽吉的火葬典礼明天（16日）在曼谷举行，来自15个国家的王室成员和政府高官将出席，包括我国副总理颜金勇。
 
@@ -982,7 +1146,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Ffdalybinbbnifn3tn5d25p2bpi.jpg%3Fitok%3DYLsScAWB&q=75" alt="泰国。（图：路透社）"></div><p align="center"><em>泰国。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/fdalybinbbnifn3tn5d25p2bpi.jpg?w=800&ssl=1&quality=75" alt="泰国。（图：路透社）"></div><p align="center"><em>泰国。（图：路透社）</em></p>
 
 泰国政府批准向外国游客征收450泰铢，约相等于17新元的入境费。
 
@@ -1012,7 +1176,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fdcwp3bddnflv5pnno22fkq6mpa.jpg%3Fitok%3DDOBUmH7n&q=75" alt="泰国机场。（图：路透社）"></div><p align="center"><em>泰国机场。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/dcwp3bddnflv5pnno22fkq6mpa.jpg?w=800&ssl=1&quality=75" alt="泰国机场。（图：路透社）"></div><p align="center"><em>泰国机场。（图：路透社）</em></p>
 
 泰国交通部长披帕表示，泰国必须提升机场设施和服务水平，才能同新加坡竞争航空枢纽的地位。
 
@@ -1048,7 +1212,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_144958.png%3Fitok%3D9TJYhd9Q&q=75" alt="印尼警方瓦解涉嫌走私毒品的集团团伙。（图：CNA）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144958.png?w=800&ssl=1&quality=75" alt="印尼警方瓦解涉嫌走私毒品的集团团伙。（图：CNA）"></div>
 
 印尼警方瓦解涉嫌走私毒品的集团团伙。（图：CNA）
 
@@ -1082,7 +1246,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fpenang.jpg%3Fitok%3DZ02Sv5Rm&q=75" alt="母亲陈爱惜为爱儿擦拭棺木时，难掩丧子之痛，泣不成声。（图：中国报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/penang.jpg?w=800&ssl=1&quality=75" alt="母亲陈爱惜为爱儿擦拭棺木时，难掩丧子之痛，泣不成声。（图：中国报）"></div>
 
 母亲陈爱惜为爱儿擦拭棺木时，难掩丧子之痛，泣不成声。（图：中国报）
 
@@ -1122,7 +1286,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F15_bodies_found_in_idling_truck.jpg%3Fitok%3DWW45xyRk&q=75" alt="加州警方在一辆被盗的卡车后厢内发现了15具尸体。（图：法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/15_bodies_found_in_idling_truck.jpg?w=800&ssl=1&quality=75" alt="加州警方在一辆被盗的卡车后厢内发现了15具尸体。（图：法新社）"></div>
 
 加州警方在一辆被盗的卡车后厢内发现了15具尸体。（图：法新社）
 
@@ -1160,7 +1324,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-16t002811z_4_lynxnpembe1bf_rtroptp_4_sainsbury-s-outlook-holidayshopping.jpg%3Fitok%3D8tenOtBV&q=75" alt="2024年10月2日，英国科巴姆（Cobham），一位顾客从森宝利（Sainsbury's）超市内的自助扫描与打包手持设备旁走过。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-16t002811z_4_lynxnpembe1bf_rtroptp_4_sainsbury-s-outlook-holidayshopping.jpg?w=800&ssl=1&quality=75" alt="2024年10月2日，英国科巴姆（Cobham），一位顾客从森宝利（Sainsbury's）超市内的自助扫描与打包手持设备旁走过。（图：路透社）"></div>
 
 2024年10月2日，英国科巴姆（Cobham），一位顾客从森宝利（Sainsbury's）超市内的自助扫描与打包手持设备旁走过。（图：路透社）
 
@@ -1190,7 +1354,7 @@ ACRES野生动物救援与康复经理林倩俪（Karina Lim）表示，这只�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F25%2F1.png%3Fitok%3D_AY1KZhL&q=75" alt="乌克兰与俄罗斯交换战俘后，获释的叶夫亨和母亲拥抱。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/25/1.png?w=800&ssl=1&quality=75" alt="乌克兰与俄罗斯交换战俘后，获释的叶夫亨和母亲拥抱。（图：路透社）"></div>
 
 乌克兰与俄罗斯交换战俘后，获释的叶夫亨和母亲拥抱。（图：路透社）
 
@@ -1216,7 +1380,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fdownload-179737890610070144602091026928482310078634.jpg%3Fitok%3DdwsNQ_0i&q=75" alt="2026年12月15日，中国国家主席习近平与美国总统特朗普抵达位于佛罗里达州多拉尔（Doral）的特朗普多拉尔国家高尔夫俱乐部（Trump National Doral Miami），出席2026年二十国集团（G20）领导人峰会闭幕后的双边晚宴。（图：Anna Moneymaker/Getty Images/法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/download-179737890610070144602091026928482310078634.jpg?w=800&ssl=1&quality=75" alt="2026年12月15日，中国国家主席习近平与美国总统特朗普抵达位于佛罗里达州多拉尔（Doral）的特朗普多拉尔国家高尔夫俱乐部（Trump National Doral Miami），出席2026年二十国集团（G20）领导人峰会闭幕后的双边晚宴。（图：Anna Moneymaker/Getty Images/法新社）"></div>
 
 2026年12月15日，中国国家主席习近平与美国总统特朗普抵达位于佛罗里达州多拉尔（Doral）的特朗普多拉尔国家高尔夫俱乐部（Trump National Doral Miami），出席2026年二十国集团（G20）领导人峰会闭幕后的双边晚宴。（图：Anna Moneymaker/Getty Images/法新社）
 
@@ -1244,7 +1408,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fdownload-1797378346859171732676249297784402026-12-15t220714z_2004121093_rc2m8pazp76e_rtrmadp_5_g20-summit.jpg%3Fitok%3DFUKj4KHM&q=75" alt="2026年12月15日，美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/download-1797378346859171732676249297784402026-12-15t220714z_2004121093_rc2m8pazp76e_rtrmadp_5_g20-summit.jpg?w=800&ssl=1&quality=75" alt="2026年12月15日，美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）"></div>
 
 2026年12月15日，美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）
 
@@ -1278,7 +1442,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fdownload-1797378022743150202730561802986622026-12-15t224818z_1746057067_rc2f8pad3uu9_rtrmadp_5_g20-summit.jpg%3Fitok%3Dj7AOnx0_&q=75" alt="美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/download-1797378022743150202730561802986622026-12-15t224818z_1746057067_rc2f8pad3uu9_rtrmadp_5_g20-summit.jpg?w=800&ssl=1&quality=75" alt="美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）"></div>
 
 美国总统特朗普在佛罗里达州迈阿密多拉尔特朗普国家高尔夫俱乐部举行的二十国集团（G20）峰会期间召开记者会。（图：路透社）
 
@@ -1310,7 +1474,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-15t225038z_3_lynxnpembe1kf_rtroptp_4_g20-summit.jpg%3Fitok%3D5p7VoPTn&q=75" alt="2026年12月14日，墨西哥总统辛鲍姆和巴西总统卢拉在美国佛罗里达州举行的二十国集团（G20）峰会上出席全体会议。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-15t225038z_3_lynxnpembe1kf_rtroptp_4_g20-summit.jpg?w=800&ssl=1&quality=75" alt="2026年12月14日，墨西哥总统辛鲍姆和巴西总统卢拉在美国佛罗里达州举行的二十国集团（G20）峰会上出席全体会议。（图：路透社）"></div>
 
 2026年12月14日，墨西哥总统辛鲍姆和巴西总统卢拉在美国佛罗里达州举行的二十国集团（G20）峰会上出席全体会议。（图：路透社）
 
@@ -1334,7 +1498,7 @@ CNN报道，习近平已抵达会场。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F2026-12-15t142240z_2_lynxnpembe1c9_rtroptp_4_india-eu-investment-treaty.jpg%3Fitok%3DUHleXQA7&q=75" alt="比利时布鲁塞尔，欧洲理事会主席安东尼奥·科斯塔（Antonio Costa）办公室内的印度和欧盟旗帜。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/2026-12-15t142240z_2_lynxnpembe1c9_rtroptp_4_india-eu-investment-treaty.jpg?w=800&ssl=1&quality=75" alt="比利时布鲁塞尔，欧洲理事会主席安东尼奥·科斯塔（Antonio Costa）办公室内的印度和欧盟旗帜。（图：路透社）"></div>
 
 比利时布鲁塞尔，欧洲理事会主席安东尼奥·科斯塔（Antonio Costa）办公室内的印度和欧盟旗帜。（图：路透社）
 
@@ -1349,40 +1513,6 @@ CNN报道，习近平已抵达会场。
 根据欧盟委员会的数据，欧盟是印度最大投资来源方之一，直接投资总额从2019年的820亿欧元，增加到2024年的1330亿欧元。
 
 標籤：印度、欧洲联盟、India、European Union
-
-
----
-### 拉夫罗夫称泽连斯基领导“纳粹政权”
-
-*2026-12-16 07:06｜8world*
-
-俄罗斯指乌克兰总统泽连斯基领导的是“纳粹政权”。俄罗斯外交部长拉夫罗夫在二十国集团峰会上说，俄方将公布视频和照片，让欧洲领袖了解乌克兰的真实情况，以及泽连斯基领导的“纳粹政权”的真面目。这番言论被视为反击德国总理默茨早前对俄罗斯发动战争的批评。拉夫罗夫也说，美国理解俄方的立场。俄罗斯在峰会上受到孤立。俄总统普京早前通过视讯出席峰会时，为俄乌战争辩护，也引来多名欧洲领袖批评。不过，俄方并未让步，还发布多张照片，显示拉夫罗夫在晚宴上同美国副总统万斯、国务卿卢比奥和电动车制造商特斯拉首席执行官马斯克等人谈笑风生，作为反击。
-
-摘要：俄罗斯外长拉夫罗夫在二十国集团峰会上称泽连斯基领导“纳粹政权”，并称俄方将公布相关视频和照片。
-
-有关言论被视为回应德国总理默茨对俄罗斯发动战争的批评；拉夫罗夫还称美国理解俄方立场。
-
-俄罗斯在峰会上受到孤立，普京为俄乌战争辩护也遭欧洲领袖批评；俄方发布拉夫罗夫与美国官员等人互动照片反击。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fdownload-17973760504731339445949834339442026-12-15t093943z_1355356931_rc298pardu4g_rtrmadp_5_g20-summit-lavrov-us.jpg%3Fitok%3DueyPHKnH&q=75" alt="拉夫罗夫在晚宴上同美国国务卿卢比奥和电动车制造商特斯拉首席执行官马斯克等人谈笑风生。（图：路透社）"></div>
-
-拉夫罗夫在晚宴上同美国国务卿卢比奥和电动车制造商特斯拉首席执行官马斯克等人谈笑风生。（图：路透社）
-
-俄罗斯指乌克兰总统泽连斯基领导的是“纳粹政权”。
-
-俄罗斯外交部长拉夫罗夫在二十国集团峰会上说，俄方将公布视频和照片，让欧洲领袖了解乌克兰的真实情况，以及泽连斯基领导的“纳粹政权”的真面目。
-
-这番言论被视为反击德国总理默茨早前对俄罗斯发动战争的批评。拉夫罗夫也说，美国理解俄方的立场。
-
-俄罗斯在峰会上受到孤立。俄总统普京早前通过视讯出席峰会时，为俄乌战争辩护，也引来多名欧洲领袖批评。
-
-不过，俄方并未让步，还发布多张照片，显示拉夫罗夫在晚宴上同美国副总统万斯、国务卿卢比奥和电动车制造商特斯拉首席执行官马斯克等人谈笑风生，作为反击。
-
-標籤：俄罗斯、拉夫罗夫、泽连斯基
 
 
 ---

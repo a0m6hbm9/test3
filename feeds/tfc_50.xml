@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://tfc-taiwan.org.tw/</id>
   <title><![CDATA[台灣事實查核中心 TFC]]></title>
-  <updated>2026-12-16T03:19:27+00:00</updated>
+  <updated>2026-12-15T11:29:26+00:00</updated>
   <author>
     <name>台灣事實查核中心 TFC</name>
   </author>
@@ -10,29 +10,6 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/tfc-taiwan.org.tw.ico</icon>
   <subtitle>台灣事實查核中心 TFC 自動轉載 ─ 授權：非營利轉載授權（非標準 CC 條款）</subtitle>
-  <entry>
-    <id>https://tfc-taiwan.org.tw/bbc-ai-fake-doctors-taiwan-elderly/</id>
-    <title><![CDATA[【BBC中文】「我感到被騙了」：AI假醫師給台灣老人的震撼教育]]></title>
-    <updated>2026-12-16T03:19:27+00:00</updated>
-    <author>
-      <name>pauline</name>
-    </author>
-    <content type="html"><![CDATA[<p>【2026年8月26日／BBC中文】AI 生成影片在台灣長者社群間廣泛流傳，常由虛擬「醫師」或「專家」主持，內容虛實參半；長者上手機課學習用 AI 查核，有人直呼「感到被騙了」。
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2024%2F12%2Fyoast-seo-logo-setup.jpg&amp;q=75"/>
-</p>
-<p>近一年來，AI 生成影片在台灣長者社群與通訊軟體群組間廣泛流傳。最常見的形式是由一名自稱「醫師」或「專家」的虛擬人物主持，內容虛實參半。台北市一間老人日照中心為長者開手機應用課，要學員把常看的 AI 影片上傳，用 AI 助手查核真偽；81 歲的何一清上完課說：「我每天都發很多影片到群組，現在才發覺，原來有些不是真實。」
-</p>
-<p>事實查核中心總編輯陳偉婷向 BBC 中文指出，近來由內容農場經營的 YouTube 頻道大量出現，影片中的虛擬主播或人物自稱「醫師」、「退休台鐵員工」或「前空服人員」，除了健康資訊，也宣傳不實的「長者福利政策」——例如高鐵購票自動升等商務艙、陪同者免費搭乘、政府發紅包等，今年台鐵與高鐵已多次發布聲明澄清皆屬虛構。資通安全研究院研究員戴毓辰追蹤 200 多個 YouTube 頻道、逾 7 萬支影片，累計觀看 13.2 億次，相當於全台每人平均觀看約 60 次；他分析這些影片幾乎全由 AI 生成，20 秒就能做出一支。
-</p>
-<p>多位受訪者認為，許多 AI 健康影片是針對長者的「焦慮」而設計，讓長者覺得自己能做些什麼、找回掌控感；轉傳影片本身也是一種社交連結。83 歲的王富美發現自己轉傳的是 AI 假影片後說「受到欺騙」；FactLink 數位素養實驗室創辦人陳慧敏則提醒，即使沒有證據顯示惡意操作，這類影片仍屬「AI 餿水」（AI Slop），以極低門檻大量湧現，干擾人們的專注力。
-</p>
-<p>原文： 「我感到被騙了」：AI假醫師給台灣老人的震撼教育 （BBC 中文，記者蔣宜婷）
-</p>]]></content>
-    <link href="https://tfc-taiwan.org.tw/bbc-ai-fake-doctors-taiwan-elderly/"/>
-    <summary><![CDATA[【2026年8月26日／BBC中文】AI 生成影片在台灣長者社群間廣泛流傳，常由虛擬「醫師」或「專家」主持，內容虛實參半；長者上手機課學習用 AI 查核，有人直呼「感到被騙了」。]]></summary>
-    <published>2026-12-16T03:19:27+00:00</published>
-  </entry>
   <entry>
     <id>https://tfc-taiwan.org.tw/setnews-island-solution-text-disinformation-election/</id>
     <title><![CDATA[【三立新聞・島嶼解方】還在防 AI 深偽？看似平凡的幾行文字，為何更容易讓人卸下心防]]></title>
@@ -2301,5 +2278,64 @@
     <link href="https://tfc-taiwan.org.tw/taipei-urban-renewal-7599-zero-construction-claim/"/>
     <summary><![CDATA[公辦都更7599專案目前沒有動工案件，今年8月、9月有兩個計畫完成7599程序，向建商簽約。]]></summary>
     <published>2026-10-31T10:53:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://tfc-taiwan.org.tw/2026-taipei-mayoral-debate-fact-check-results/</id>
+    <title><![CDATA[2026台北市長首場辯論會查核結果說明]]></title>
+    <updated>2026-12-15T16:06:30.140669+00:00</updated>
+    <author>
+      <name>spring</name>
+    </author>
+    <content type="html"><![CDATA[<p>針對2026年台北市長首場辯論會，台灣事實查核中心將檢視候選人公共發言的事實依據，並以具體文字呈現查核結果，不以「正確」或「錯誤」二分。
+</p>
+<p>參選人的發言可能引用正確數據，但推論不一定成立；也可能只呈現部分事實，忽略影響判斷的重要資訊。查核結果因此區分為「資料相符類」及「沒有提出證據或資料不符類」，共7種情境。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F156004-demo-article2.jpg&amp;q=75"/>
+</p>
+<p>參選人提出的數據或事實主張，經查與可靠資料一致，且沒有影響判斷的重要資訊遭到忽略。
+</p>
+<p>2. 資料符合，但推論錯誤／推論過於簡化
+</p>
+<p>參選人引用的數據或事實與所查資料相符，但據此得出的結論不成立，或未充分考量其他重要因素，導致推論過於簡化。
+</p>
+<p>例如，參選人引用的交通事故統計數字正確，但僅憑事故數量下降，就認定某項交通政策已發揮成效，未考量其他可能影響事故數量的因素。
+</p>
+<p>3. 資料符合，但僅提供部分資訊，無法瞭解全貌
+</p>
+<p>參選人提出的數據或事實並無錯誤，但僅呈現部分資訊，忽略理解議題所需的重要背景、統計範圍或政策脈絡，可能使讀者對整體情況產生片面認識。
+</p>
+<p>例如，參選人引用的社會住宅數量正確，但未說明其他興建階段的住宅數量，或不同機關的建設成果，使讀者難以掌握政策執行全貌。 4. 部分資料相符，但尚待更多證據驗證
+</p>
+<p>候選人提出的說法查有實據，但仍有公開資料無法回應的問題，需要進一步追問。
+</p>
+<p>參選人提出具體事實指控或數據，卻未提供可供驗證的證據或資料來源；查核團隊經查找相關公開資料，仍無法找到足以支持主張的可靠依據。
+</p>
+<p>此類結果代表目前缺乏足夠證據支持，不等同於已證明該主張為假。
+</p>
+<p>6. 與所查資料不符／部分與所查資料不符
+</p>
+<p>參選人提出的數據或事實主張，經比對可靠資料後，發現與現有證據不一致。
+</p>
+<p>若主張包含多項資訊，其中部分符合、部分不符合，則使用「部分與所查資料不符」，並在報告中說明具體差異。
+</p>
+<p>參選人的發言省略足以影響讀者判斷的重要前提、背景或關鍵事實，導致原有論述產生誤導。
+</p>
+<p>例如，參選人引用某項政策支出增加的數據，卻未說明同期法定支出義務或政策執行範圍也有重大變化，使讀者難以正確理解支出增加的原因。
+</p>
+<p>上述分類用於說明參選人發言與查證資料的關係，不代表對參選人整體表現的評價。
+</p>
+<p>查核中心將依個別主張的內容及證據選擇最適切的結果說明，並在報告中呈現查核過程、資料來源及判斷依據。
+</p>
+<p>查核結果可能隨新證據出現而更新，相關修正將依查核中心更正原則辦理。
+</p>
+<p>延伸觀看「台灣九合一選舉事實查核與資訊專區」： https://tfc-taiwan.org.tw/election2026
+</p>
+<p align="center"><img alt="選舉專區網址： 台灣九合一選舉事實查核與資訊專區" loading="lazy" src="https://wsrv.nl/?n=-1&amp;we&amp;w=800&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F10%2F155869_1.jpg&amp;q=75"/>
+</p>
+<p align="center"><em>選舉專區網址： 台灣九合一選舉事實查核與資訊專區</em>
+</p>]]></content>
+    <link href="https://tfc-taiwan.org.tw/2026-taipei-mayoral-debate-fact-check-results/"/>
+    <summary><![CDATA[針對2026年台北市長首場辯論會，台灣事實查核中心將檢視候選人公共發言的事實依據，並以具體文字呈現查核結果，不以「正確」或「錯誤」二分。參選人的發言可能引用正確數據，但推論不一定成立；也可能只呈現部分事實，忽略影響判斷的重要資訊。查核結果因此區分為「資料相符類」及「沒有提出證據或資料不符類」，共六種情況。]]></summary>
+    <published>2026-10-30T12:30:00+00:00</published>
   </entry>
 </feed>

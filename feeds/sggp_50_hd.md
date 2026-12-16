@@ -82,6 +82,20 @@
 
 
 ---
+### 建议5类奖学金 扩大学习者受益机会
+
+*2026-12-16 10:54｜潘草*
+
+12月15日，越南教育与培训部公布了关于国家奖学金基金奖学金计划规定通知草案，以广泛征求各机关、组织和个人的意见。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75" alt="各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》"></div><p align="center"><em>各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》</em></p>
+
+2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
+
+標籤：国家奖学金基金、教育与培训部、奖学金、人才奖学金、出国留学奖学金、国际条约、职业教育、研究生、科学研究、发展机会奖学金
+
+
+---
 ### 确保2027年春节假期和年初节庆活动期间交通秩序与安全
 
 *2026-12-16 09:44｜林原*
@@ -107,20 +121,6 @@
 2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
 
 標籤：越美贸易协定、对等贸易协定、联合声明、越美双边贸易协定、全面战略伙伴关系、市场准入、知识产权、数字经济、药品市场、贸易技术壁垒
-
-
----
-### 12月16日天气：冷空气南下北部 河内阴雨寒冷 山区严寒
-
-*2026-12-16 08:40｜黎富*
-
-12月16日，冷空气继续向南扩散，导致北部东区和清化省出现降雨、寒冷天气，部分高山区气温降至12摄氏度以下。河内天气寒冷，时有降雨。海上东北风增强，海浪高5米。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fthoi-tiet-bb-5337-7786.jpeg&q=75" alt="预报12月15日河内有小雨，天气寒冷。图：福厚"></div><p align="center"><em>预报12月15日河内有小雨，天气寒冷。图：福厚</em></p>
-
-北部迎来本轮寒潮最冷时段，南部持续晴热，气温达35摄氏度
-
-標籤：冷空气、雷雨、寒冷天气、东北风、东北部地区、国家气象水文中心、北部湾、海浪、阵雨、气温
 
 
 ---
@@ -152,6 +152,20 @@
 
 
 ---
+### 12月16日天气：冷空气南下北部 河内阴雨寒冷 山区严寒
+
+*2026-12-16 08:40｜黎富*
+
+12月16日，冷空气继续向南扩散，导致北部东区和清化省出现降雨、寒冷天气，部分高山区气温降至12摄氏度以下。河内天气寒冷，时有降雨。海上东北风增强，海浪高5米。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_15/thoi-tiet-bb-5337-7786.jpeg?w=1200&ssl=1&quality=75" alt="预报12月15日河内有小雨，天气寒冷。图：福厚"></div><p align="center"><em>预报12月15日河内有小雨，天气寒冷。图：福厚</em></p>
+
+北部迎来本轮寒潮最冷时段，南部持续晴热，气温达35摄氏度
+
+標籤：冷空气、雷雨、寒冷天气、东北风、东北部地区、国家气象水文中心、北部湾、海浪、阵雨、气温
+
+
+---
 ### 线上购物：助力越南商品跨越地理空间阻隔
 
 *2026-12-16 08:15*
@@ -172,7 +186,7 @@
 
 马来西亚每年商品进口总额超过3000亿美元，而越南对该市场的出口额目前仅为50亿至60亿美元，预计2026年有望突破70亿美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fpotal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg&q=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_15/potal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg?w=1200&ssl=1&quality=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
 
 胡志明市信贷余额逼近6000万亿越盾 出口贷款增长近九成
 
@@ -222,20 +236,6 @@
 
 
 ---
-### 2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
-
-*2026-12-16 06:00*
-
-据越通社报道，2027年，越南将第三次举行亚太经合组织（APEC）会议，主题为“携手开创更具韧性、创新和共同繁荣的新时代”。在华越南青年知识分子期待发挥自身专长和优势，为APEC 2027年各项活动的顺利开展贡献力量。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-apec-2027-viet-nam-co-nhieu-loi-the-thuc-day-hop-tac-va-lien-ket-kinh-te-chau-a-thai-binh-duong-9220613-2348-625.jpg&q=75" alt="中国云南农业大学副教授、博士刘莹。图自越通社"></div><p align="center"><em>中国云南农业大学副教授、博士刘莹。图自越通社</em></p>
-
-2027 APEC “越南年”：越南具备推动亚太经济合作与区域联动的多重优势
-
-標籤：2027 APEC “越南年”、亚太经合组织、越南青年知识分子、在华越南青年知识分子网络、国际合作、经济生产率、区域贸易、投资、经济韧性、数字经济
-
-
----
 ### 黎明兴总理：岘港需集中落实三大战略转型
 
 *2026-12-15 15:42｜更新：2026-12-15 21:35*
@@ -270,7 +270,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月14日晚上，工商部在河内隆重举行2026年“越南工业、贸易与服务”奖表彰暨颁奖仪式，对在生产经营活动中取得突出成绩的126家模范企业予以表彰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fpotal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg&q=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_15/potal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg?w=1200&ssl=1&quality=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
 
 胡志明市信贷余额逼近6000万亿越盾 出口贷款增长近九成
 
@@ -334,6 +334,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 
 ---
+### 2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
+
+*2026-12-16 06:00*
+
+据越通社报道，2027年，越南将第三次举行亚太经合组织（APEC）会议，主题为“携手开创更具韧性、创新和共同繁荣的新时代”。在华越南青年知识分子期待发挥自身专长和优势，为APEC 2027年各项活动的顺利开展贡献力量。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-apec-2027-viet-nam-co-nhieu-loi-the-thuc-day-hop-tac-va-lien-ket-kinh-te-chau-a-thai-binh-duong-9220613-2348-625.jpg&q=75" alt="中国云南农业大学副教授、博士刘莹。图自越通社"></div><p align="center"><em>中国云南农业大学副教授、博士刘莹。图自越通社</em></p>
+
+2027 APEC “越南年”：越南具备推动亚太经济合作与区域联动的多重优势
+
+標籤：2027 APEC “越南年”、亚太经合组织、越南青年知识分子、在华越南青年知识分子网络、国际合作、经济生产率、区域贸易、投资、经济韧性、数字经济
+
+
+---
 ### 2027 APEC “越南年”：越南具备推动亚太经济合作与区域联动的多重优势
 
 *2026-12-15 23:00*
@@ -354,7 +368,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 12月14日，在美国迈阿密举行的二十国集团（G20）峰会系列活动框架内，推动签署《越美避免双重征税协定》，并使其尽早生效的问题继续受到美国企业界的高度关注，充分彰显了双边税收合作框架对于促进两国经贸和投资关系的重要意义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fpotal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg&q=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_15/potal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg?w=1200&ssl=1&quality=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
 
 胡志明市信贷余额逼近6000万亿越盾 出口贷款增长近九成
 
@@ -368,7 +382,7 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 2026年全年注册外资总额预计达220亿美元，为原定计划的两倍，胡志明市继续在全国吸引外商直接投资（FDI）方面保持领跑地位。外资流向主要集中在海港基础设施、半导体、数据中心及国际金融等关键领域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fpotal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg&q=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_15/potal-phuc-hoi-va-phat-trien-kinh-te-xa-hoi-tang-truong-tin-dung-quy-i-o-muc-tich-cuc-6041901-7864-1632.jpg?w=1200&ssl=1&quality=75" alt="图自越通社"></div><p align="center"><em>图自越通社</em></p>
 
 胡志明市信贷余额逼近6000万亿越盾 出口贷款增长近九成
 
@@ -424,25 +438,11 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 
 据新华社报道，泰国政府官网12月15日发布公告称，泰国内阁会议已批准向外国游客征收旅游入境费。泰国政府将向通过所有渠道入境泰国的外国游客收取每人450泰铢（1美元约合34泰铢）费用。游客30天内如多次出入境只需缴纳一次费用，同时可享受旅游保险。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_09_11%2Fkhach-du-lich-tham-hoi-an-4197-3216.jpeg&q=75" alt="国际游客参观会安古镇。"></div><p align="center"><em>国际游客参观会安古镇。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_09_11/khach-du-lich-tham-hoi-an-4197-3216.jpeg?w=1200&ssl=1&quality=75" alt="国际游客参观会安古镇。"></div><p align="center"><em>国际游客参观会安古镇。</em></p>
 
 越南瞄准吸引5000万人次国际游客、创汇900亿美元目标
 
 標籤：泰国政府、外国游客、旅游入境费、泰国内阁会议、旅游保险、出入境、王室公告、航空口岸、陆路口岸、水路口岸
-
-
----
-### 胡志明市公安厅侦破两毒品团伙 起诉65人
-
-*2026-12-15 20:52｜阮新*
-
-胡志明市公安厅调查警察机关12月15日表示，刚成功侦破两个非法贩卖、储藏及组织使用毒品的团伙，共起诉65名嫌犯。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_09_02%2Fhinh-1-6014-8580-5481-7084.jpg&q=75" alt="涉案4人被刑事拘留。图：芳宇"></div><p align="center"><em>涉案4人被刑事拘留。图：芳宇</em></p>
-
-广宁市计程车司机遭行凶案：4名涉事者被刑事拘留
-
-標籤：毒品团伙、违禁品、氯胺酮、甲基苯丙胺、MDMA、电子烟、依托咪酯、网约车司机、网络空间、货物配送服务
 
 
 ---
@@ -457,6 +457,20 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 12月16日天气：冷空气南下北部 河内阴雨寒冷 山区严寒
 
 標籤：保护环境、绿色、清洁、美丽、竞赛运动、越南祖国阵线、政治社会组织、环保措施、党领导、国家管理
+
+
+---
+### 胡志明市公安厅侦破两毒品团伙 起诉65人
+
+*2026-12-15 20:52｜阮新*
+
+胡志明市公安厅调查警察机关12月15日表示，刚成功侦破两个非法贩卖、储藏及组织使用毒品的团伙，共起诉65名嫌犯。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_09_02%2Fhinh-1-6014-8580-5481-7084.jpg&q=75" alt="涉案4人被刑事拘留。图：芳宇"></div><p align="center"><em>涉案4人被刑事拘留。图：芳宇</em></p>
+
+广宁市计程车司机遭行凶案：4名涉事者被刑事拘留
+
+標籤：毒品团伙、违禁品、氯胺酮、甲基苯丙胺、MDMA、电子烟、依托咪酯、网约车司机、网络空间、货物配送服务
 
 
 ---
@@ -597,20 +611,6 @@ AIC公司涉外语教学设备招标违规案：岘港公安对7名涉案人进�
 2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
 
 標籤：胡志明市、胡志明市国立大学、阮氏清梅、张明辉武、吴明海、共青团胡志明市市委、市科技厅、2026年第28届尤雷卡(Euréka)科研大学生奖
-
-
----
-### SIU大学第三届“东方之行”文化节精彩纷呈
-
-*2026-12-13 14:08｜更新：2026-12-13 14:51｜小宇*
-
-西贡国际大学（SIU）日前举行第三届“东方之行”文化节（Journey to the East），通过丰富多彩的文化体验与艺术展演，带领师生领略东方文化的独特魅力，感受不同文化的深厚底蕴。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_11_30%2Fhs-8835-9184.jpg&q=75" alt="各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》"></div><p align="center"><em>各参赛队根据年龄和水平分为5个组别展开角逐。图自《人民军队报》</em></p>
-
-2026年AIROC国际总决赛在富寿举行 6国200支队伍比拼AI与机器人
-
-標籤：西贡国际大学、SIU大学、东方之行文化节、第三届东方之行、胡志明市高校、东方传统文化、多元文化交流、京剧脸谱、中国书法、茶艺文化
 
 
 ---

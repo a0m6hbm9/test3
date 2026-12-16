@@ -3728,8 +3728,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
-
 ”我相信，亞裔與非裔社區有共同的目標，在反對暴力、維護治安、及反對族群撕裂上達成了共識，但如何達到這個目標，方式各有不同“
 
 巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
@@ -3826,8 +3824,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 Kate McKenna de CBC News, adaptation en chinois par Donna Chan.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
-
 ”我相信，亞裔與非裔社區有共同的目標，在反對暴力、維護治安、及反對族群撕裂上達成了共識，但如何達到這個目標，方式各有不同“
 
 巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
@@ -3887,8 +3883,6 @@ Kate McKenna de CBC News, adaptation en chinois par Donna Chan.
 她說： 前方仍有工作要做。關稅繼續威脅著加拿大各行業，現在必須為布蘭普頓落實新的愿景。
 
 Peter Zimonjic de CBC News, adaptation en chinois par Donna Chan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
 
 ”我相信，亞裔與非裔社區有共同的目標，在反對暴力、維護治安、及反對族群撕裂上達成了共識，但如何達到這個目標，方式各有不同“
 
@@ -3965,8 +3959,6 @@ Peter Zimonjic de CBC News, adaptation en chinois par Donna Chan.
 麥克拉倫呼吁民眾積極發聲。以免市議員們遺忘。
 
 Philip Drost de CBC News, adaptation en chinois par Donna Chan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
 
 ”我相信，亞裔與非裔社區有共同的目標，在反對暴力、維護治安、及反對族群撕裂上達成了共識，但如何達到這個目標，方式各有不同“
 
@@ -4125,8 +4117,6 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 讓蒂爾科爾補充說，移民計劃的完整細節將于2027年2月2日正式提交，表示 特別是在臨時移民方面，還需要多一點時間 。
 
 CBC News, adaptation en chinois par Donna Chan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
 
 ”我相信，亞裔與非裔社區有共同的目標，在反對暴力、維護治安、及反對族群撕裂上達成了共識，但如何達到這個目標，方式各有不同“
 

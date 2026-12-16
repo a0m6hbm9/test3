@@ -276,66 +276,6 @@ AIT官網上已經移除了武安妮的個人簡歷頁面；至截稿前AIT未�
 
 
 ---
-### G7促俄國接受停火協議 否則面臨進一步制裁
-
-*2025-03-15 12:48｜美國之音*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261009045505im_%2Fhttps%3A%2Fgdb.voanews.com%2Fb1f26314-3f69-4076-0962-08dd5c8b1668_w250_r1_s.jpg&q=75" alt="來自英國、加拿大、法國、德國、意大利、日本和美國的首席外交官在魁北克省夏洛瓦會面的合影。(照片來源：七國集團網站)"></div><p align="center"><em>來自英國、加拿大、法國、德國、意大利、日本和美國的首席外交官在魁北克省夏洛瓦會面的合影。(照片來源：七國集團網站)</em></p>
-
-七個主要民主國家的首席外交官星期五(3月14日)敦促莫斯科接受美國提出的俄烏戰爭停火建議，否則將可能面臨新的制裁。
-
-“我們呼籲俄羅斯作出回應，以平等條件同意停火並全面執行停火協議，” 外交官在加拿大會議現場發布的一份聯合聲明中說。“我們討論了如果不能達成停火協議，俄羅斯將承擔更多代價，包括通過進一步制裁、設定油價上限以及向烏克蘭提供額外支持等方式。”
-
-聲明稱，七國集團重申他們 “堅定支持烏克蘭捍衛其領土完整和生存權，以及其自由、主權和獨立”。
-
-與此同時，克里姆林宮表示，在烏克蘭停火協議問題上仍有許多工作要做，這表明其並不情願完全支持美國的提議。
-
-白宮說，美國總統唐納德·特朗普(Donald Trump)的特使史蒂夫·威特科夫(Steve Witkoff)星期四同俄羅斯總統弗拉基米爾·普京(Vladimir Putin)舉行了交談。
-
-美國國務卿馬爾科·盧比奧(Marco Rubio)星期五告訴記者，美國官員將在威特科夫返回華盛頓後於本周末召開會議，仔細審議俄羅斯的立場並確定下一步行動。
-
-“可以說，我認為有理由保持謹慎樂觀。但同樣，我們繼續認識到一個困難而複雜的局勢，” 盧比奧在與同行會晤後告訴記者。
-
-加拿大外交部長梅拉尼·喬利(Mélanie Joly)星期五說，“七國集團所有外長都同意美國提出的、烏克蘭人支持的停火建議，” 目前的關注點集中在俄羅斯將如何反應。
-
-她補充說，“在烏克蘭問題上，現在球在俄羅斯一邊。”
-
-英國外交大臣戴維·拉米(David Lammy)在接受媒體採訪時表達了相同的看法，他說，“有一致的意見認為，現在是無條件停火的時候了。烏克蘭已經明確表態。現在就看俄羅斯是否接受。”
-
-拉米還表示，一個“自願聯盟”正在形成，為烏克蘭提供必要的“安全架構”和監測機制，以支持停火。
-
-克里姆林宮發言人德米特裡·佩斯科夫(Dmitry Peskov)說，在提出了幾個有關落實停火的問題後，普京仍在等待回答。
-
-與此同時，烏克蘭總統弗拉基米爾·澤連斯基(Volodymyr Zelenskyy)駁斥了普京的反應，稱這是“故意”設置條件，使問題複雜化，“拖延進程”。
-
-“無條件的30天臨時停火是第一個關鍵步驟，可以使我們更接近公正和持久的和平，” 澤連斯基星期三在社交媒體平台X上的帖文中說。
-
-七國集團會議在加拿大魁北克省的夏洛瓦舉行，英國、加拿大、法國、德國、意大利、日本和美國的首席外交官參加這次會議。
-
-除了烏克蘭問題以外，七國集團外長還閉門討論了中國在全球安全中的作用，印太地區的穩定以及海上安全等。
-
-星期五，七國集團外長舉行會議，著重討論了中國、北韓、伊朗和俄羅斯構成的戰略挑戰。很多外交政策的分析人士和軍事官員將這四個國家稱為 “混亂軸心” (Axis of Upheaval)，以此來指他們越來越反西方的合作。
-
-七國集團的聯合聲明說，該集團仍然 “關切中國的軍力發展，以及持續和迅速增加的中國核武庫。他們呼籲中國參與減少戰略風險的磋商，通過透明促進穩定。”
-
-外長還重申他們對東中國海和南中國海局勢的嚴重關切，強烈反對任何單方面改變現狀的企圖，尤其是通過武力或脅迫。
-
-七國集團成員國還強調跨台灣海峽和平和平與穩定的重要性，重申他們反對任何單方面通過武力或脅迫改變現狀的企圖。
-
-盧比奧國務卿星期五在新聞發布會上對美國之音(VOA)表示，他相信美國和中國領導人將在某個時候會面。
-
-“無論他們是否就某些事情達成一致，他們都應該為了世界的安全和福祉進行溝通，” 盧比奧在結束與七國集團外長會議後說道。
-
-俄烏戰爭可能的停火將影響美國在印太地區的存在，正如官員和分析人士所說的，結束衝突能夠讓華盛頓將其資源轉向應對印太地區的挑戰。
-
-“我並不認為，歐洲或烏克蘭的無休止的、正在進行的衝突對印太地區有益。它分散了世界對威脅不斷增加的地區的大量注意力、時間和資源，” 盧比奧國務卿本星期早些時候在一架空軍飛機上對記者說。
-
-“在很多方面，如果我們能給歐洲大陸帶來和平，我們就能將甚至更多的時間投入印太地區，” 這位首席美國外交官說。
-
-標籤：國際、烏克蘭何去何從、編輯推薦、烏克蘭、七國集團、烏克蘭停火協議、G7促俄國接受停火協議、烏戰停火協議
-
-
----
 ### 克里姆林宮：有理由對停火協議感到樂觀
 
 *2025-03-15 13:00*
@@ -1564,9 +1504,9 @@ _(美國之音記者李逸華對本篇報導亦有貢獻。)_
 ---
 ### 美國企業接手巴拿馬運河的經營權對中國意味著什麼？
 
-*2025-03-13 15:55｜易林*
+*2025-03-13 15:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260120031559im_%2Fhttps%3A%2Fgdb.voanews.com%2Fe356a66b-5750-4d78-bcd8-18858d30b094_w250_r1_s.png&q=75" alt="巴拿馬運河。"></div><p align="center"><em>巴拿馬運河。</em></p>
+華盛頓 —
 
 上週，美國資產管理巨頭貝萊德集團(BlackRock)牽頭與香港首富李嘉誠旗下的長江和記實業達成交易，收購世界23個國家的43個港口，其中就包括巴拿馬運河兩端的巴爾博亞港(Balboa)和克里斯托瓦爾港(Cristóbal)。此項交易是在美國總統唐納德·特朗普(Donald Trump)多次稱中國在巴拿馬運河管理上的影響力讓人擔心之後進行的。
 
@@ -1592,15 +1532,25 @@ _(美國之音記者李逸華對本篇報導亦有貢獻。)_
 
 美國陸軍戰爭學院的艾利斯說，與中國撇清關係也為這些港口獲得更多注資鋪平了道路。 “人們認為這項協議意味著新股東將增加投資。其一，貝萊德擁有更多的資金，其二，這些港口撇去了中國因素的敏感性。”他告訴美國之音。
 
+美國的擔憂不能完全消除
+
 巴拿馬運河自1914年通航，作為連接大西洋與太平洋的重要水道，長期以來在全球經濟和軍事領域中佔據舉足輕重的地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260120031559im_%2Fhttps%3A%2Fgdb.voanews.com%2F3057ca31-7f18-47d2-bd51-aca9083e395d_w250_r0_s.jpg&q=75" alt="從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短"></div><p align="center"><em>從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/3057ca31-7f18-47d2-bd51-aca9083e395d_w250_r0_s.jpg?w=1200&ssl=1&quality=75" alt="Image 1: 從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短"></div><p align="center"><em>Image 1: 從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短</em></p>
+
+從紐約到舊金山(三藩市)的航線在巴拿馬運河建造後大大縮短
 
 透過運河，船隻不必經由南美洲最南端，節省了航程和時間，進而降低運輸成本。
 
-每年約有1.3萬艘船隻通過這條51英里長的運河，佔 了 全球貿易總量的5%至6%。 美國是巴拿馬運河的 最大用戶 ，美國商品出口和進口貨櫃總量約佔巴拿馬運河運輸量的73%。每年，美國40%的貨櫃運輸量通過巴拿馬運河，每年運輸的貨物總額高達2,700億美元。 2017年，巴拿馬與台灣斷絕外交關係，承認台灣是中國的一部分，這為中國在該地區的重大基礎設施項目投資和投標鋪平了道路。近40家中國公司已在巴拿馬開展業務，涉及採礦、金融、物流和電信等多個領域。巴拿馬也加入了中國的「一帶一路」倡議。
+每年約有1.3萬艘船隻通過這條51英里長的運河，佔 了 全球貿易總量的5%至6%。
 
-華盛頓智庫國際戰略研究中心(CSIS)在2021年的 報告 中稱，北京「在運河內外日益增強的存在，使這條水道成為中美爭奪勢力範圍的導火線」。 特朗普總統一直對於該運河對美國船隻的收費不滿，稱費用過高。同時，他認為中國能夠透過營運巴拿馬運河兩個港口的長江和記對該運河管理施加影響力，從而威脅美國在該地區的利益。
+美國是巴拿馬運河的 最大用戶 ，美國商品出口和進口貨櫃總量約佔巴拿馬運河運輸量的73%。每年，美國40%的貨櫃運輸量通過巴拿馬運河，每年運輸的貨物總額高達2,700億美元。
+
+2017年，巴拿馬與台灣斷絕外交關係，承認台灣是中國的一部分，這為中國在該地區的重大基礎設施項目投資和投標鋪平了道路。近40家中國公司已在巴拿馬開展業務，涉及採礦、金融、物流和電信等多個領域。巴拿馬也加入了中國的「一帶一路」倡議。
+
+華盛頓智庫國際戰略研究中心(CSIS)在2021年的 報告 中稱，北京「在運河內外日益增強的存在，使這條水道成為中美爭奪勢力範圍的導火線」。
+
+特朗普總統一直對於該運河對美國船隻的收費不滿，稱費用過高。同時，他認為中國能夠透過營運巴拿馬運河兩個港口的長江和記對該運河管理施加影響力，從而威脅美國在該地區的利益。
 
 佛羅里達國際大學公共政策研究所國家安全事務副主任勒蘭德·拉扎勒斯(Leland Lazarus)曾告訴美國之音，令人擔憂的是，如果中美在台灣海峽或南中國海爆發衝突，而美國海軍需要迅速將船隻從大西洋通過巴拿馬運河運往太平洋，中國公司可能會拖延這些行動。
 
@@ -1638,7 +1588,9 @@ RSIS的 分析 指出，關於企業對港口管理與國家權力的相關性�
 
 RSIS的分析說，貝萊德交易規模太大、太引人注目，對地緣經濟的影響太大，無法超越政治。
 
-在中國，已經有人擔心美國企業接管巴拿馬運河後，中國可能會在因為安檢拖延，保險以及錨地費用的提升以及海運航線的改變而增加航運成，另外，通行的中國貨輪可能也會有數據安全方面的隱患。他們建議中國政府找出長期的安全替代方案。 美國私企在地緣政治中的作用
+在中國，已經有人擔心美國企業接管巴拿馬運河後，中國可能會在因為安檢拖延，保險以及錨地費用的提升以及海運航線的改變而增加航運成，另外，通行的中國貨輪可能也會有數據安全方面的隱患。他們建議中國政府找出長期的安全替代方案。
+
+美國私企在地緣政治中的作用
 
 除了巴拿馬的兩個重要港口，此交易涉及全球除中國和香港以外的43個港口，他們不僅是物流和運輸樞紐，它們也是全球貿易流動中的關鍵節點。
 
@@ -1649,10 +1601,6 @@ RSIS的分析說，貝萊德交易規模太大、太引人注目，對地緣經�
 鑑於特朗普公開祝賀這家“大型美國公司”，並表示希望他們也能購買“其他幾條運河”，新加坡拉惹勒南國際研究學院的分析認為，他的政府正在培養這樣一種印象：他們促成了這筆交易，並將繼續引導私人資本進入關鍵基礎設施交易。
 
 目前，各國政府以及航運和貿易業將密切關注這一領域。該協議仍在敲定中，甚至也有可能失敗。交易將由巴拿馬政府批准。
-
-2023年是習近平提出的“一帶一路”倡議10週年。中國已投入萬億美元，在世界各地建設基礎設施項目。 自倡議首次提出以來，習近平進一步擴大“一帶一路”項目的範圍，以覆蓋醫療、教育和技術等領域。
-
-標籤：美國、編輯推薦、盧比奧、李嘉誠、巴拿馬運河、特朗普、美國優先
 
 
 ---
@@ -2438,13 +2386,53 @@ by 美國之音
 ---
 ### 北京抨擊台灣對美國“予取予求” 要將台積電變成“美積電”
 
-*2025-02-26 14:59｜美國之音*
+*2025-02-26 14:59*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260607143819im_%2Fhttps%3A%2Fgdb.voanews.com%2F93a93d71-b948-4a64-b53f-cbde5750bf45_cx0_cy9_cw0_w250_r1_s.jpg&q=75" alt="總部設在台灣新竹的台積電總部。 （2024年11月21日）"></div><p align="center"><em>總部設在台灣新竹的台積電總部。 （2024年11月21日）</em></p>
+This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
 
-中國當局週三（2月26日）抨擊台灣當局試圖將台灣的半導體產業作為“禮品”贈送給美國，並藉此尋求華盛頓的政治支持。 根美國傳媒報導，全球最大的芯片代工製造商台積電正在與美國主要供應商蘋果和英偉達等進行談判，就入股美國芯片製造商英特爾事宜進行談判。 台積電和英特爾都未證實這些說法。台灣政府表示尚未收到台積電任何有關進行海外投資申請的訊息。 美國總統特朗普（Donald Trump）曾批評台灣搶走了美國的半導體業務，並表示希望台積電等台灣芯片企業到美國建廠生產。 中國國台辦發言人朱鳳蓮週三在例行記者會上表示，台灣有人擔心台積電可能成為“美積電”，但朱鳳蓮並沒有為這種說法提供任何證據。 朱鳳蓮批評台灣民進黨當局“為了謀取私利，對外部勢力予取予求，把台灣的半導體產業和實力企業作為‘倚外謀獨’的敲門磚，甚至當成‘伴手禮’拱手奉送，一再出賣台灣民眾和企業的利益福祉。” 朱鳳蓮稱台灣的這種做法是為了“迎合美國”而作出的“無恥”賣台行為。 路透社說，儘管中國聲稱民主台灣是中國的領土，中國擁有台灣的主權，但北京在台灣企業的對外投資審批過程中並沒有發言權。 台灣管理兩岸事務的機構陸委會週三發表聲明對北京的指責作出回應。陸委會強調，台積電是台灣重要企業，面對特朗普新政，台灣政府將與產業界密切合作，維持台灣在先進科技領域的領先地位。 聲明還說，今年一月，台積電董事長魏哲家在台大演講的時候談到了外界對台積電未來可能會變成“美積電“的質疑，他表示“門都沒有”，台積電會持續擴大台灣投資。 魏哲家也說，如果沒有台積電，全世界經濟會有問題，包括汽車、手機和冰箱等消費性產品。 路透社說，台積電沒有回應置評請求。 儘管美國與台灣沒有正式的外交關係，但美國一直是台灣最重要的國際支持者和武器供應國。 特朗普上個月就職後多次抱怨台灣，說台灣“偷走”了美國的芯片產業，甚至表示要對台灣芯片加100%的關稅。 2月13日，特朗普再次點名批評台灣“搶走了美國的半導體生意”，並語帶威脅地表示，如果相關業務不回流美國，“我們會很不高興”。 同時，有消息傳出，特朗普可能要求台積電以合資方式，協助美商英特爾公司生產高階製程芯片。 近日，白宮又傳出特朗普準備對美國進口的汽車、半導體和醫藥產品加徵“25%或更高”的關稅。相關課稅細節最快會在四月二日宣佈。 台積電作為全球先進製程芯片的絕對領導者，市場佔比超過90%，其中六成以上的營收來自美國客戶，總產值約為500億美元。一旦特朗普的關稅威脅兌現，台灣芯片產業將會遭受嚴重的衝擊。
+北京抨擊台灣對美國“予取予求” 要將台積電變成“美積電”
 
-標籤：中國、國際、經貿、科技、美國、台灣、美中台關係、編輯推薦
+* 美國之音
+
+2025年2月26日
+
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/93a93d71-b948-4a64-b53f-cbde5750bf45_cx0_cy9_cw0_w1023_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）"></div><p align="center"><em>Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）</em></p>
+
+總部設在台灣新竹的台積電總部。 （2024年11月21日）
+
+中國當局週三（2月26日）抨擊台灣當局試圖將台灣的半導體產業作為“禮品”贈送給美國，並藉此尋求華盛頓的政治支持。
+
+根美國傳媒報導，全球最大的芯片代工製造商台積電正在與美國主要供應商蘋果和英偉達等進行談判，就入股美國芯片製造商英特爾事宜進行談判。
+
+台積電和英特爾都未證實這些說法。台灣政府表示尚未收到台積電任何有關進行海外投資申請的訊息。
+
+美國總統特朗普（Donald Trump）曾批評台灣搶走了美國的半導體業務，並表示希望台積電等台灣芯片企業到美國建廠生產。
+
+中國國台辦發言人朱鳳蓮週三在例行記者會上表示，台灣有人擔心台積電可能成為“美積電”，但朱鳳蓮並沒有為這種說法提供任何證據。
+
+朱鳳蓮批評台灣民進黨當局“為了謀取私利，對外部勢力予取予求，把台灣的半導體產業和實力企業作為‘倚外謀獨’的敲門磚，甚至當成‘伴手禮’拱手奉送，一再出賣台灣民眾和企業的利益福祉。”
+
+朱鳳蓮稱台灣的這種做法是為了“迎合美國”而作出的“無恥”賣台行為。
+
+路透社說，儘管中國聲稱民主台灣是中國的領土，中國擁有台灣的主權，但北京在台灣企業的對外投資審批過程中並沒有發言權。
+
+台灣管理兩岸事務的機構陸委會週三發表聲明對北京的指責作出回應。陸委會強調，台積電是台灣重要企業，面對特朗普新政，台灣政府將與產業界密切合作，維持台灣在先進科技領域的領先地位。
+
+聲明還說，今年一月，台積電董事長魏哲家在台大演講的時候談到了外界對台積電未來可能會變成“美積電“的質疑，他表示“門都沒有”，台積電會持續擴大台灣投資。
+
+魏哲家也說，如果沒有台積電，全世界經濟會有問題，包括汽車、手機和冰箱等消費性產品。
+
+路透社說，台積電沒有回應置評請求。
+
+儘管美國與台灣沒有正式的外交關係，但美國一直是台灣最重要的國際支持者和武器供應國。
+
+特朗普上個月就職後多次抱怨台灣，說台灣“偷走”了美國的芯片產業，甚至表示要對台灣芯片加100%的關稅。 2月13日，特朗普再次點名批評台灣“搶走了美國的半導體生意”，並語帶威脅地表示，如果相關業務不回流美國，“我們會很不高興”。
+
+同時，有消息傳出，特朗普可能要求台積電以合資方式，協助美商英特爾公司生產高階製程芯片。
+
+近日，白宮又傳出特朗普準備對美國進口的汽車、半導體和醫藥產品加徵“25%或更高”的關稅。相關課稅細節最快會在四月二日宣佈。
+
+台積電作為全球先進製程芯片的絕對領導者，市場佔比超過90%，其中六成以上的營收來自美國客戶，總產值約為500億美元。一旦特朗普的關稅威脅兌現，台灣芯片產業將會遭受嚴重的衝擊。
 
 
 ---
@@ -2538,13 +2526,11 @@ by 美國之音
 
 This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
 
-台灣國安會秘書長：特朗普政府對台灣的支持仍然“強勁有力”
-
 * 松仁
 
 2025年2月21日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ca01e17-767e-4492-fc98-08dd4a817620_w1023_r1_s.jpg&q=75" alt="Image 8: 2025年2月20日，台灣總統賴清德（左前）與台灣國家安全委員會主席吳鑷燮（右前）出席在台北舉行的哈利法克斯國際安全論壇會議。"></div><p align="center"><em>Image 8: 2025年2月20日，台灣總統賴清德（左前）與台灣國家安全委員會主席吳鑷燮（右前）出席在台北舉行的哈利法克斯國際安全論壇會議。</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/0ca01e17-767e-4492-fc98-08dd4a817620_w250_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 2025年2月20日，台灣總統賴清德（左前）與台灣國家安全委員會主席吳鑷燮（右前）出席在台北舉行的哈利法克斯國際安全論壇會議。"></div><p align="center"><em>Image 8: 2025年2月20日，台灣總統賴清德（左前）與台灣國家安全委員會主席吳鑷燮（右前）出席在台北舉行的哈利法克斯國際安全論壇會議。</em></p>
 
 2025年2月20日，台灣總統賴清德（左前）與台灣國家安全委員會主席吳鑷燮（右前）出席在台北舉行的哈利法克斯國際安全論壇會議。
 
@@ -2694,7 +2680,7 @@ _(本文依據了路透社的報導。)_
 
 *2025-02-26*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png?w=1200&ssl=1&quality=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
 
 2025年2月26日
 
@@ -2704,15 +2690,15 @@ _(本文依據了路透社的報導。)_
 
 * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
@@ -2778,7 +2764,7 @@ _(本文依據了路透社的報導。)_
 
 *2025-01-05*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png?w=1200&ssl=1&quality=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
 
 2025年1月5日
 
@@ -2788,15 +2774,15 @@ _(本文依據了路透社的報導。)_
 
 * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
@@ -2806,7 +2792,7 @@ _(本文依據了路透社的報導。)_
 
 *2025-01-05*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png?w=1200&ssl=1&quality=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
 
 2025年1月5日
 
@@ -2816,15 +2802,15 @@ _(本文依據了路透社的報導。)_
 
 * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第一集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-020c-08db64463592_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
@@ -2834,7 +2820,7 @@ _(本文依據了路透社的報導。)_
 
 *2025-01-05*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png&q=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-9ad8-08dbf7383e2c_w144_r5.png?w=1200&ssl=1&quality=75" alt="Image 7: 海外港人"></div><p align="center"><em>Image 7: 海外港人</em></p>
 
 2025年1月5日
 
@@ -2844,15 +2830,15 @@ _(本文依據了路透社的報導。)_
 
 * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第二集) * 2025年2月26日 海外港人：反擊"說好故事"謊言 年輕委國流亡人權者 旅遊等同做獨裁者幫兇 (第一集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第二集) * 2025年1月5日 海外港人： 英國港人老師使用粵語幫助新來學子打破隔膜 (第一集) * 2025年1月5日 海外港人：回港藝術家創作荒誕P圖 學習委內瑞拉人幽默感 (第二集) * 2024年11月28日 海外港人：移英港人推動粵語文化創新 (第二集)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-53ad-08db5ab31f4d_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w256_r1.jpg?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-a75c-08db603cd307_w256_r1.png&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0aff-0242-a75c-08db603cd307_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-c0d0-08db6b5222b4_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 

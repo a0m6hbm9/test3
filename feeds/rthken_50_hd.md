@@ -1,3 +1,23 @@
+### Thailand bids grand farewell to late queen mother
+
+*2026-12-16 11:52*
+
+added by RTHK
+
+Thailand bids grand farewell to late queen mother
+
+2026-12-16 HKT 11:52
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881736_1_20261216115213.jpg?w=1200&ssl=1&quality=75" alt="The Great Victory Chariot during the Royal Cremation Ceremony for Thailand’s Queen Sirikit, The Queen Mother, in Bangkok. Photo: Reuters"></div>
+
+The Great Victory Chariot during the Royal Cremation Ceremony for Thailand’s Queen Sirikit, The Queen Mother, in Bangkok. Photo: Reuters
+
+Thousands of Thais wearing black amassed in Bangkok on Wednesday for the late Queen Mother Sirikit's cremation, an elaborate, centuries-old ceremony in a country where the royals are widely revered. King Vajiralongkorn lit candles in a ritual with Buddhist monks at the Grand Palace, leading mourners for his mother — the wife of Thailand's longest-reigning monarch — who died in October 2025 at the age of 93. Near the palace, a sea of black-clad Thais lined streets along the procession route, many holding photographs of the former queen, while traditional music played and ceremonial cannons sounded. "I have to be here to send her to heaven," said Sureepich Krutniyom, a 66-year-old housewife from southern Yala province who uses a wheelchair. "I cannot miss it no matter how difficult, how hard it is to come here," she told AFP, adding that she had travelled for two days with more than 40 friends to pay their respects. Many gathered from Tuesday afternoon to secure a spot to witness the hours-long royal procession on Wednesday, a public holiday. It began around 9.30 am, with several dozen bearers in traditional costume carrying the 700-kilo gilded palanquin, which holds Sirikit's symbolic royal urn. The march will culminate with the cremation inside a shimmering, custom-made crematorium at Sanam Luang, the traditional royal cremation ground next to the palace, where the queen mother's body has lain in state for a year-long funeral. Members of the royal family are traditionally regarded as semi-divine figures in Thailand, with portraits of the monarchs found in government buildings, shops and homes. "Nation, religion and monarchy are the pillars of this country," retired sailor Anan Inhom, 65, told AFP on Tuesday. "As a citizen, I feel it is my duty to be here." Many more are watching the ceremony live across Thailand's television networks. Thousands of people are taking part in the procession, including soldiers, students, a military marching band and a senior Buddhist monk sitting atop a glimmering carriage. Throughout the ceremony, the royal urn will be transferred from the palanquin, to the "Great Victory Chariot" and then to the royal gun carriage. Upon the urn's arrival, a gun salute will fire every minute until the vessel is placed in the crematorium, with the cremation itself due to take place later Wednesday. Hundreds of workers spent months constructing the intricately carved crematorium, which is decorated with gold-crepe paper, and has tiered roofs and a central spire reaching more than 40 metres (131 feet) into the sky. Throughout her 66-year marriage to King Bhumibol Adulyadej, Sirikit carved a reputation as a glamorous fashionista and the nation's caring mother figure. Jirayu Khanklai, a 21-year-old university student, said the former queen had "dedicated herself tirelessly to the Thai people", travelling to remote, poor areas of the nation's northeast to promote local arts and handicrafts, and helping Thai silk gain global recognition. "Her kindness will stay in our hearts forever," said Janthima Boonpairoj, 60, who arrived in the capital before dawn. Thailand's last royal cremation, of King Bhumibol who reigned for seven decades, was a spectacular and emotional affair. The 2017 ceremony, the year after his death, cost US$90 million. The cost of Wednesday's cremation has not been officially disclosed. Sirikit's remains will be kept in the same final resting places as her husband — the Grand Palace and two royal temples. The king and queen of Bhutan and Japan's crown prince and princess are among dignitaries from 15 nations due to attend. Roads in the area were blocked to traffic and mourners had to pass through security checks before entering the procession zone. Authorities passed out free plastic tubs of noodles, water bottles and umbrellas, to protect against the Bangkok heat, to crowds seated on mats along the route. The meticulously planned ceremony also comes with a strict dress code for attendees in a country where all things related to the monarchy are tightly restricted. The royal family is shielded from criticism by a strict lese-majeste law, which critics say is used to muzzle dissent. Sirikit's crematorium will be reused for Princess Bajrakitiyabha — the current king's eldest daughter who died in June at age 47 — before being dismantled and some of it transferred to a museum. (AFP)
+
+Edited by Tony Sabine
+
+
+---
 ### Stocks open lower on renewed concerns about AI trade
 
 *2026-12-16 11:11*
@@ -8,7 +28,7 @@ Stocks open lower on renewed concerns about AI trade
 
 2026-12-16 HKT 11:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881731_1_20261216111210.jpg&q=75" alt="Hong Kong and mainland securities tracked opening losses in other Asian markets. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881731_1_20261216111210.jpg?w=1200&ssl=1&quality=75" alt="Hong Kong and mainland securities tracked opening losses in other Asian markets. File photo: RTHK"></div>
 
 Hong Kong and mainland securities tracked opening losses in other Asian markets. File photo: RTHK
 
@@ -28,7 +48,7 @@ eClass to resume services on Friday
 
 2026-12-16 HKT 10:57
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881730_1_20261216105738.jpg&q=75" alt="The cyberattack on eClass has affected home-school communication, with notices being issued on paper rather than over the platform. Image courtesy of eClass' website"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881730_1_20261216105738.jpg?w=1200&ssl=1&quality=75" alt="The cyberattack on eClass has affected home-school communication, with notices being issued on paper rather than over the platform. Image courtesy of eClass' website"></div>
 
 The cyberattack on eClass has affected home-school communication, with notices being issued on paper rather than over the platform. Image courtesy of eClass' website
 
@@ -46,7 +66,7 @@ Xi willing to deepen ties with Brazil on AI, minerals
 
 2026-12-16 HKT 10:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881722_1_20261216092045.jpg&q=75" alt="President Xi Jinping speaks at the G20 Leaders' Summit in Miami, Florida. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881722_1_20261216092045.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping speaks at the G20 Leaders' Summit in Miami, Florida. Photo: Reuters"></div>
 
 President Xi Jinping speaks at the G20 Leaders' Summit in Miami, Florida. Photo: Reuters
 
@@ -66,7 +86,7 @@ City thrash Bradford to reach English League Cup semis
 
 2026-12-16 HKT 07:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881707_1_20261216070735.jpg&q=75" alt="City now await Thursday's semi-final draw following the rest of the competition's quarter-final ties. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881707_1_20261216070735.jpg?w=1200&ssl=1&quality=75" alt="City now await Thursday's semi-final draw following the rest of the competition's quarter-final ties. Photo: Reuters"></div>
 
 City now await Thursday's semi-final draw following the rest of the competition's quarter-final ties. Photo: Reuters
 
@@ -88,7 +108,7 @@ Messi named MLS Most Valuable Player for third time
 
 2026-12-16 HKT 07:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881674_1_20261215233803.jpg&q=75" alt="Messi led Inter Miami to the Leagues Cup in 2023, the Supporters Shield title in 2024 and the club's first MLS Cup crown in 2025. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881674_1_20261215233803.jpg?w=1200&ssl=1&quality=75" alt="Messi led Inter Miami to the Leagues Cup in 2023, the Supporters Shield title in 2024 and the club's first MLS Cup crown in 2025. File photo: Reuters"></div>
 
 Messi led Inter Miami to the Leagues Cup in 2023, the Supporters Shield title in 2024 and the club's first MLS Cup crown in 2025. File photo: Reuters
 
@@ -108,11 +128,11 @@ Russia, Ukraine swap 500 POWs in major exchange
 
 2026-12-16 HKT 07:29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881673_2_20261216073220.jpg&q=75" alt="Ukraine's POW coordination centre described the agreed exchanges as the &quot;largest ever&quot;. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881673_2_20261216073220.jpg?w=1200&ssl=1&quality=75" alt="Ukraine's POW coordination centre described the agreed exchanges as the &quot;largest ever&quot;. Photo: Reuters"></div>
 
 Ukraine's POW coordination centre described the agreed exchanges as the "largest ever". Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881673_3_20261216073220.jpg&q=75" alt="Oleksandr Antonenko, a Ukrainian prisoner of war, kisses his daughter after he returned home. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881673_3_20261216073220.jpg?w=1200&ssl=1&quality=75" alt="Oleksandr Antonenko, a Ukrainian prisoner of war, kisses his daughter after he returned home. Photo: Reuters"></div>
 
 Oleksandr Antonenko, a Ukrainian prisoner of war, kisses his daughter after he returned home. Photo: Reuters
 
@@ -124,23 +144,25 @@ Edited by Cecil Wong
 
 
 ---
-### Rescuers find four bodies in Indian mine after blast
+### Death toll in Indian mine disaster rises to 18
 
 *2026-12-16 07:21*
 
 added by RTHK
 
-Rescuers find four bodies in Indian mine after blast
+Death toll in Indian mine disaster rises to 18
 
 2026-12-16 HKT 07:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881675_1_20261215235243.jpg&q=75" alt="Relatives of some 50 miners who remain trapped underground have been awaiting news of their loved ones as rescue work continues. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881675_1_20261215235243.jpg?w=1200&ssl=1&quality=75" alt="Relatives of some of the miners who remain trapped underground have been awaiting news of their loved ones as rescue work continues. Photo: Reuters"></div>
 
-Relatives of some 50 miners who remain trapped underground have been awaiting news of their loved ones as rescue work continues. Photo: Reuters
+Relatives of some of the miners who remain trapped underground have been awaiting news of their loved ones as rescue work continues. Photo: Reuters
 
-Rescuers have found four bodies in a coal mine in eastern India, where an explosion two days ago trapped at least 50 miners, an official said, taking the death toll to five in what could become one of the deadliest such incidents in recent years. Rescue efforts have been hampered by hazardous conditions underground, damaged ventilation infrastructure and difficulties clearing debris from the mine's roadways, the officials overseeing the operation said earlier on condition of anonymity. Some rescue workers have also fallen ill during the operation, adding to the difficulties faced by the teams trying to reach the trapped miners, they said. A team from the National Disaster Response Force found the four bodies inside the mine, Suvendu Adhikari, chief minister of the eastern Indian state of West Bengal, told reporters late on Tuesday. With the location of those bodies, the toll has gone up to five after Sunday's explosion, when one person was killed. The incident has renewed scrutiny of mine safety at a time when the industry is stepping up capacity. Mine deaths in India have almost doubled since 2022, prompting a union to call for an end to privately operated mines. An army team will join rescue operations at the coal mine in Asansol, while a team of mining experts from Australia was expected to arrive in Kathmandu, Nepal's capital, late on Tuesday before travelling to the site, Adhikari said. "The hazardous gas at the site makes the operation extremely dangerous," he said. The mine, Chinakuri No. 3, is in the Raniganj coalfield. India's east, where West Bengal state is situated, is known for its vast coal deposits. Earlier, Eastern Coalfields Ltd (ECL), a subsidiary of state-run Coal India Ltd, the world's biggest coal miner, said rescue teams had established ventilation down to the mine's 27th level out of 32, without disclosing the cause of the blast. Rescuers had advanced 1,190 metres along the mine's roadways, with the trapped miners likely to be about 3,000 metres from the entrance, the officials said earlier. The distance refers to the route inside the mine, not the depth. Outside, relatives gathered near the site, sitting in groups and making phone calls to update family members on the situation. "We have been sitting here for 36 hours, but nobody is telling us anything. We have had no news of him. I will sit here on a fast until death. I will not eat anything or drink water until we hear about him," said 47-year-old Harul Lal Das, whose 27-year-old son-in-law, Amit Kumar Das, is trapped in the mine. "He was our lifeline. If he dies, we will all die. We are lifeless now. Our only hope is that he comes back alive. Only then will we come back to life," Harul Lal Das said. "The reported carbon monoxide concentration exceeding 2,000 parts per million (in the mine), against the permissible limit of 50 ppm in mine roadways, indicates an extremely hazardous atmosphere," said Varun Adhikari, a principal geologist, who has provided technical assistance in tunnelling incidents. The Chinakuri mines have had deadlier accidents in the past. An explosion at Chinakuri No. 1 and No. 2 in 1958 killed 176 miners. "This (latest) disaster is not merely an accident, but the result of gross negligence of safety and practical neglect of appropriate monitoring systems," Colliery Mazdoor Sabha of India, a trade union representing coal mine workers, said in a statement. The union called for the government to remove private developers from coal mines and scrap the revenue-sharing model, and hand all mines that private companies run under these arrangements to Coal India and its subsidiaries. (Reuters)
+The death toll from an explosion in a coal mine that trapped at least 50 miners underground in eastern India has risen to 18, officials said on Wednesday. Rescuers earlier found four bodies in the mine in eastern India, where an explosion two days ago trapped at least 50 miners. Rescue efforts have been hampered by hazardous conditions underground, damaged ventilation infrastructure and difficulties clearing debris from the mine's roadways, the officials overseeing the operation said earlier on condition of anonymity. Some rescue workers have also fallen ill during the operation, adding to the difficulties faced by the teams trying to reach the trapped miners, they said. A team from the National Disaster Response Force found the four bodies inside the mine, Suvendu Adhikari, chief minister of the eastern Indian state of West Bengal, told reporters late on Tuesday. With the location of those bodies, the toll has gone up to five after Sunday's explosion, when one person was killed. The incident has renewed scrutiny of mine safety at a time when the industry is stepping up capacity. Mine deaths in India have almost doubled since 2022, prompting a union to call for an end to privately operated mines. An army team will join rescue operations at the coal mine in Asansol, while a team of mining experts from Australia was expected to arrive in Kathmandu, Nepal's capital, late on Tuesday before travelling to the site, Adhikari said. "The hazardous gas at the site makes the operation extremely dangerous," he said. The mine, Chinakuri No. 3, is in the Raniganj coalfield. India's east, where West Bengal state is situated, is known for its vast coal deposits. Earlier, Eastern Coalfields Ltd (ECL), a subsidiary of state-run Coal India Ltd, the world's biggest coal miner, said rescue teams had established ventilation down to the mine's 27th level out of 32, without disclosing the cause of the blast. Rescuers had advanced 1,190 metres along the mine's roadways, with the trapped miners likely to be about 3,000 metres from the entrance, the officials said earlier. The distance refers to the route inside the mine, not the depth. Outside, relatives gathered near the site, sitting in groups and making phone calls to update family members on the situation. "We have been sitting here for 36 hours, but nobody is telling us anything. We have had no news of him. I will sit here on a fast until death. I will not eat anything or drink water until we hear about him," said 47-year-old Harul Lal Das, whose 27-year-old son-in-law, Amit Kumar Das, is trapped in the mine. "He was our lifeline. If he dies, we will all die. We are lifeless now. Our only hope is that he comes back alive. Only then will we come back to life," Harul Lal Das said. "The reported carbon monoxide concentration exceeding 2,000 parts per million (in the mine), against the permissible limit of 50 ppm in mine roadways, indicates an extremely hazardous atmosphere," said Varun Adhikari, a principal geologist, who has provided technical assistance in tunnelling incidents. The Chinakuri mines have had deadlier accidents in the past. An explosion at Chinakuri No. 1 and No. 2 in 1958 killed 176 miners. "This (latest) disaster is not merely an accident, but the result of gross negligence of safety and practical neglect of appropriate monitoring systems," Colliery Mazdoor Sabha of India, a trade union representing coal mine workers, said in a statement. The union called for the government to remove private developers from coal mines and scrap the revenue-sharing model, and hand all mines that private companies run under these arrangements to Coal India and its subsidiaries. (Reuters) _____________________________
 
-Edited by Cecil Wong
+Last updated: 2026-12-16 HKT 11:34
+
+Edited by Tony Sabine
 
 
 ---
@@ -154,7 +176,7 @@ US Border Patrol agent charged over protester's death
 
 2026-12-16 HKT 07:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881691_1_20261216045625.jpg&q=75" alt="Intensive care nurse Alex Pretti was shot in January while protesting against the Trump administration's immigration crackdown. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881691_1_20261216045625.jpg?w=1200&ssl=1&quality=75" alt="Intensive care nurse Alex Pretti was shot in January while protesting against the Trump administration's immigration crackdown. File photo: Reuters"></div>
 
 Intensive care nurse Alex Pretti was shot in January while protesting against the Trump administration's immigration crackdown. File photo: Reuters
 
@@ -174,7 +196,7 @@ Canada, Brazil, Mexico to deepen trade ties after G20
 
 2026-12-16 HKT 07:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881685_2_20261216070346.jpg&q=75" alt="The three countries are to enhance cooperation on trade and critical minerals, though Mexican President Claudia Sheinbaum says the pact is not meant to oppose the US. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881685_2_20261216070346.jpg?w=1200&ssl=1&quality=75" alt="The three countries are to enhance cooperation on trade and critical minerals, though Mexican President Claudia Sheinbaum says the pact is not meant to oppose the US. File photo: Reuters"></div>
 
 The three countries are to enhance cooperation on trade and critical minerals, though Mexican President Claudia Sheinbaum says the pact is not meant to oppose the US. File photo: Reuters
 
@@ -194,7 +216,7 @@ Wall Street closes lower as rally fizzles out
 
 2026-12-16 HKT 06:46
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881694_1_20261216052118.jpg&q=75" alt="Oracle surged nearly 10 percent after reporting better-than-expected sales, but shares of Nvidia plunged 3.6 percent. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881694_1_20261216052118.jpg?w=1200&ssl=1&quality=75" alt="Oracle surged nearly 10 percent after reporting better-than-expected sales, but shares of Nvidia plunged 3.6 percent. File photo: Reuters"></div>
 
 Oracle surged nearly 10 percent after reporting better-than-expected sales, but shares of Nvidia plunged 3.6 percent. File photo: Reuters
 
@@ -214,7 +236,7 @@ Xi calls for people-centred AI development at G20
 
 2026-12-16 HKT 06:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881686_2_20261216063414.jpg&q=75" alt="President Xi Jinping called for a &quot;people-centred&quot; approach on AI development, saying the technology must be used for good. Photo: Xinhua"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881686_2_20261216063414.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping called for a &quot;people-centred&quot; approach on AI development, saying the technology must be used for good. Photo: Xinhua"></div>
 
 President Xi Jinping called for a "people-centred" approach on AI development, saying the technology must be used for good. Photo: Xinhua
 
@@ -236,7 +258,7 @@ added by RTHK
 
 2026-12-15 HKT 22:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881666_1_20261215223018.jpg&q=75" alt="The Everland Resort recently held a farewell ceremony for the giant panda twins Rui Bao and Hui Bao. Photo: Xinhua"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881666_1_20261215223018.jpg?w=1200&ssl=1&quality=75" alt="The Everland Resort recently held a farewell ceremony for the giant panda twins Rui Bao and Hui Bao. Photo: Xinhua"></div>
 
 The Everland Resort recently held a farewell ceremony for the giant panda twins Rui Bao and Hui Bao. Photo: Xinhua
 
@@ -272,7 +294,7 @@ US, India sign trade deal on G20 summit sidelines
 
 2026-12-15 HKT 21:04
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881655_1_20261215210420.jpg&q=75" alt="The agreement could help repair ties between the strategic partners following months of tensions over the US president's sweeping tariffs. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881655_1_20261215210420.jpg?w=1200&ssl=1&quality=75" alt="The agreement could help repair ties between the strategic partners following months of tensions over the US president's sweeping tariffs. Photo: Reuters"></div>
 
 The agreement could help repair ties between the strategic partners following months of tensions over the US president's sweeping tariffs. Photo: Reuters
 
@@ -290,7 +312,7 @@ Tsz Wan Shan gas leak prompts evacuation
 
 2026-12-15 HKT 18:46
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881639_1_20261215182446.jpg&q=75" alt="Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881639_1_20261215182446.jpg?w=1200&ssl=1&quality=75" alt="Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK"></div>
 
 Police say preliminary findings show there was no actual explosion, only a gas leak. File photo: RTHK
 
@@ -308,7 +330,7 @@ Regional media reps to get inside story on HK
 
 2026-12-15 HKT 18:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881634_1_20261215180123.jpg&q=75" alt="John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881634_1_20261215180123.jpg?w=1200&ssl=1&quality=75" alt="John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept"></div>
 
 John Tse, front centre, meets with the regional media representatives. Photo courtesy of Information Services Dept
 
@@ -328,7 +350,7 @@ HK, mainland slip amid soft domestic demand, AI fears
 
 2026-12-15 HKT 17:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881623_1_20261215164944.jpg&q=75" alt="The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881623_1_20261215164944.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK"></div>
 
 The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK
 
@@ -348,7 +370,7 @@ added by RTHK
 
 2026-12-15 HKT 16:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881618_1_20261215165846.jpg&q=75" alt="Employers have been urged to pay their workers more to match rising costs. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881618_1_20261215165846.jpg?w=1200&ssl=1&quality=75" alt="Employers have been urged to pay their workers more to match rising costs. Photo: RTHK"></div>
 
 Employers have been urged to pay their workers more to match rising costs. Photo: RTHK
 
@@ -370,7 +392,7 @@ Kwong Kau appeals against murder conviction
 
 2026-12-15 HKT 16:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881617_1_20261215162400.jpg&q=75" alt="The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881617_1_20261215162400.jpg?w=1200&ssl=1&quality=75" alt="The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK"></div>
 
 The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK
 
@@ -392,7 +414,7 @@ International commerce chamber set on HK finance hub
 
 2026-12-15 HKT 16:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881616_1_20261215163338.jpg&q=75" alt="Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881616_1_20261215163338.jpg?w=1200&ssl=1&quality=75" alt="Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK"></div>
 
 Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK
 
@@ -412,7 +434,7 @@ Warner Cheuk calls for better cybersecurity awareness
 
 2026-12-15 HKT 16:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881615_1_20261215161700.jpg&q=75" alt="Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881615_1_20261215161700.jpg?w=1200&ssl=1&quality=75" alt="Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK"></div>
 
 Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK
 
@@ -446,7 +468,7 @@ Hundreds of flights axed as winter bites in China
 
 2026-12-15 HKT 15:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881609_1_20261215153935.jpg&q=75" alt="A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881609_1_20261215153935.jpg?w=1200&ssl=1&quality=75" alt="A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters"></div>
 
 A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters
 
@@ -466,7 +488,7 @@ added by RTHK
 
 2026-12-15 HKT 15:24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881599_1_20261215152431.jpg&q=75" alt="John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881599_1_20261215152431.jpg?w=1200&ssl=1&quality=75" alt="John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK"></div>
 
 John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK
 
@@ -486,7 +508,7 @@ eClass system goes offline after 'malicious attack'
 
 2026-12-15 HKT 13:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881586_1_20261215121544.jpg&q=75" alt="An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable."></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881586_1_20261215121544.jpg?w=1200&ssl=1&quality=75" alt="An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable."></div>
 
 An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable.
 
@@ -506,7 +528,7 @@ Xi meets leaders of UK, France on G20 sidelines
 
 2026-12-15 HKT 13:27
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881594_1_20261215132725.jpg&q=75" alt="President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881594_1_20261215132725.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters"></div>
 
 President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters
 
@@ -526,7 +548,7 @@ Parents urged to set clear screen-time limits for kids
 
 2026-12-15 HKT 13:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881590_1_20261215124708.jpg&q=75" alt="Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881590_1_20261215124708.jpg?w=1200&ssl=1&quality=75" alt="Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK"></div>
 
 Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK
 
@@ -546,7 +568,7 @@ Cyberattack hits supply chain for Woolworths
 
 2026-12-15 HKT 13:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881591_1_20261215124958.jpg&q=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881591_1_20261215124958.jpg?w=1200&ssl=1&quality=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
 
 Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters
 
@@ -566,7 +588,7 @@ Trump hosts G20, tech leaders at Mar-a-Lago dinner
 
 2026-12-15 HKT 12:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881585_1_20261215121239.jpg&q=75" alt="Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881585_1_20261215121239.jpg?w=1200&ssl=1&quality=75" alt="Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters"></div>
 
 Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters
 
@@ -602,7 +624,7 @@ Psych help 'key to cutting inmates' reoffending rates'
 
 2026-12-15 HKT 12:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881575_1_20261215114634.jpg&q=75" alt="Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881575_1_20261215114634.jpg?w=1200&ssl=1&quality=75" alt="Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK"></div>
 
 Chris Tang says the recidivism rate has dropped from 37 percent for those discharged in 2003 to 22 percent in 2023. Photo: RTHK
 
@@ -658,7 +680,7 @@ HK and regional markets see red in Oracle reading
 
 2026-12-15 HKT 11:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881568_1_20261215104007.jpg&q=75" alt="The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881568_1_20261215104007.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters"></div>
 
 The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters
 
@@ -678,7 +700,7 @@ Man dies in head-on crash and fire on Tai Po Road
 
 2026-12-15 HKT 09:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881551_2_20261215123418.jpg&q=75" alt="The accident left one person dead, with the driver of the car being investigated for dangerous driving."></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881551_2_20261215123418.jpg?w=1200&ssl=1&quality=75" alt="The accident left one person dead, with the driver of the car being investigated for dangerous driving."></div>
 
 The accident left one person dead, with the driver of the car being investigated for dangerous driving.
 
@@ -698,7 +720,7 @@ Brazil mourns 'giant' Amazon activist Chief Raoni
 
 2026-12-15 HKT 08:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881548_1_20261215081325.jpg&q=75" alt="Raoni Metuktire was presented with France’s highest order of merit by French President Emmanuel Macron and Brazil's President Luiz Inacio Lula da Silva in 2024. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881548_1_20261215081325.jpg?w=1200&ssl=1&quality=75" alt="Raoni Metuktire was presented with France’s highest order of merit by French President Emmanuel Macron and Brazil's President Luiz Inacio Lula da Silva in 2024. File photo: Reuters"></div>
 
 Raoni Metuktire was presented with France’s highest order of merit by French President Emmanuel Macron and Brazil's President Luiz Inacio Lula da Silva in 2024. File photo: Reuters
 
@@ -718,7 +740,7 @@ Belgian police hunt partner of clothes-swap escapee
 
 2026-12-15 HKT 08:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881521_1_20261215011625.jpg&q=75" alt="Convicted murderer Jessica Lancini escaped during an unsupervised family visit, after swapping clothes with her eldest daughter. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881521_1_20261215011625.jpg?w=1200&ssl=1&quality=75" alt="Convicted murderer Jessica Lancini escaped during an unsupervised family visit, after swapping clothes with her eldest daughter. File photo: Reuters"></div>
 
 Convicted murderer Jessica Lancini escaped during an unsupervised family visit, after swapping clothes with her eldest daughter. File photo: Reuters
 
@@ -738,7 +760,7 @@ US judge dismisses case against James Comey
 
 2026-12-15 HKT 08:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881545_1_20261215080332.jpg&q=75" alt="A US federal judge dismissed the US Justice Department's case accusing former FBI director James Comey of leaking classified information in 2016. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881545_1_20261215080332.jpg?w=1200&ssl=1&quality=75" alt="A US federal judge dismissed the US Justice Department's case accusing former FBI director James Comey of leaking classified information in 2016. File photo: Reuters"></div>
 
 A US federal judge dismissed the US Justice Department's case accusing former FBI director James Comey of leaking classified information in 2016. File photo: Reuters
 
@@ -758,7 +780,7 @@ Manchester City lawyer 'confident' in financial appeal
 
 2026-12-15 HKT 07:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881541_1_20261215071118.jpg&q=75" alt="City deny wrongdoing and argue the commission's ruling contains material errors. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881541_1_20261215071118.jpg?w=1200&ssl=1&quality=75" alt="City deny wrongdoing and argue the commission's ruling contains material errors. File photo: Reuters"></div>
 
 City deny wrongdoing and argue the commission's ruling contains material errors. File photo: Reuters
 
@@ -778,7 +800,7 @@ Kinsky howler condemns Spurs to defeat at Hull
 
 2026-12-15 HKT 07:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881537_1_20261215062634.jpg&q=75" alt="An error from Tottenham Hotspur goalkeeper Antonin Kinsky gave Hull an early lead at the MKM Stadium. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881537_1_20261215062634.jpg?w=1200&ssl=1&quality=75" alt="An error from Tottenham Hotspur goalkeeper Antonin Kinsky gave Hull an early lead at the MKM Stadium. Photo: Reuters"></div>
 
 An error from Tottenham Hotspur goalkeeper Antonin Kinsky gave Hull an early lead at the MKM Stadium. Photo: Reuters
 
@@ -800,7 +822,7 @@ French PM survives new no-confidence votes over budget
 
 2026-12-15 HKT 07:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881525_2_20261215074115.jpg&q=75" alt="Sebastien Lecornu survived four no-confidence votes over his use of special constitutional powers to ram through the budget without a vote in parliament. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881525_2_20261215074115.jpg?w=1200&ssl=1&quality=75" alt="Sebastien Lecornu survived four no-confidence votes over his use of special constitutional powers to ram through the budget without a vote in parliament. Photo: Reuters"></div>
 
 Sebastien Lecornu survived four no-confidence votes over his use of special constitutional powers to ram through the budget without a vote in parliament. Photo: Reuters
 
@@ -822,7 +844,7 @@ DPRK to revise nuclear buildup plans amid 'threats'
 
 2026-12-15 HKT 07:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881544_1_20261215073359.jpg&q=75" alt="Pyongyang said it is resetting its nuclear defence posture in response to growing military threats from the US, South Korea and Japan. File photo: KCNA via Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881544_1_20261215073359.jpg?w=1200&ssl=1&quality=75" alt="Pyongyang said it is resetting its nuclear defence posture in response to growing military threats from the US, South Korea and Japan. File photo: KCNA via Reuters"></div>
 
 Pyongyang said it is resetting its nuclear defence posture in response to growing military threats from the US, South Korea and Japan. File photo: KCNA via Reuters
 
@@ -842,7 +864,7 @@ Teen in Jacky Liang murder to be tried as adult
 
 2026-12-15 HKT 07:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881529_1_20261215051003.jpg&q=75" alt="The case of chef Jacky Liang has prompted angry protests across the US. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881529_1_20261215051003.jpg?w=1200&ssl=1&quality=75" alt="The case of chef Jacky Liang has prompted angry protests across the US. Photo: Reuters"></div>
 
 The case of chef Jacky Liang has prompted angry protests across the US. Photo: Reuters
 
@@ -864,7 +886,7 @@ Western leaders slam Putin over Ukraine at G20
 
 2026-12-15 HKT 07:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881540_1_20261215070910.jpg&q=75" alt="Putin told the G20 summit via video link that Russia did not invade Ukraine, but was seeking to respect the rights of people to exercise their right of self-determination. Photo: AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881540_1_20261215070910.jpg?w=1200&ssl=1&quality=75" alt="Putin told the G20 summit via video link that Russia did not invade Ukraine, but was seeking to respect the rights of people to exercise their right of self-determination. Photo: AFP"></div>
 
 Putin told the G20 summit via video link that Russia did not invade Ukraine, but was seeking to respect the rights of people to exercise their right of self-determination. Photo: AFP
 
@@ -884,7 +906,7 @@ Xi calls for unfettered trade at G20 summit
 
 2026-12-15 HKT 06:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881528_2_20261215064848.jpg&q=75" alt="President Xi Jinping told world leaders at the G20 gathering in Miami that unfettered trade, not protectionism, is the key to a healthy global economy. Photo: Xinhua"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881528_2_20261215064848.jpg?w=1200&ssl=1&quality=75" alt="President Xi Jinping told world leaders at the G20 gathering in Miami that unfettered trade, not protectionism, is the key to a healthy global economy. Photo: Xinhua"></div>
 
 President Xi Jinping told world leaders at the G20 gathering in Miami that unfettered trade, not protectionism, is the key to a healthy global economy. Photo: Xinhua
 
@@ -906,7 +928,7 @@ Wall Street falls as AI worries persist
 
 2026-12-15 HKT 06:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881533_1_20261215055502.jpg&q=75" alt="The main indexes on Wall Street started the day well but ended down by more than one percent. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881533_1_20261215055502.jpg?w=1200&ssl=1&quality=75" alt="The main indexes on Wall Street started the day well but ended down by more than one percent. File photo: Reuters"></div>
 
 The main indexes on Wall Street started the day well but ended down by more than one percent. File photo: Reuters
 
@@ -926,7 +948,7 @@ Rescuers race to reach 57 trapped in India mine
 
 2026-12-14 HKT 22:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881505_1_20261214224235.jpg&q=75" alt="Relatives of trapped coal miners react as they wait for updates. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881505_1_20261214224235.jpg?w=1200&ssl=1&quality=75" alt="Relatives of trapped coal miners react as they wait for updates. Photo: Reuters"></div>
 
 Relatives of trapped coal miners react as they wait for updates. Photo: Reuters
 
@@ -944,7 +966,7 @@ LCSD vows accountability after venue death
 
 2026-12-14 HKT 21:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881496_1_20261214204650.jpg&q=75" alt="Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881496_1_20261214204650.jpg?w=1200&ssl=1&quality=75" alt="Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK"></div>
 
 Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK
 
@@ -962,26 +984,8 @@ EU sanctions Iran Guards over fridge hacks
 
 2026-12-14 HKT 20:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881497_1_20261214205300.jpg&q=75" alt="Hackers crippled refrigeration systems across Europe in October, with 700 supermarkets in France alone going offline. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881497_1_20261214205300.jpg?w=1200&ssl=1&quality=75" alt="Hackers crippled refrigeration systems across Europe in October, with 700 supermarkets in France alone going offline. File photo: Reuters"></div>
 
 Hackers crippled refrigeration systems across Europe in October, with 700 supermarkets in France alone going offline. File photo: Reuters
 
 The EU on Monday imposed sanctions on a cyber unit run by Iran's Revolutionary Guards and three commanders, after hacks of supermarket fridges that hit Europe. The EU said the Shahid Kaveh unit had conducted "large-scale campaigns against industrial control systems for sabotage purposes against France and other countries". "In France, its malicious cyber activities included the recent disruption of refrigeration systems at 700 supermarkets and attacks against small hydroelectric installations, resulting in substantial stock losses, financial damage and at least 15 fires," the EU said. In addition, the 27-nation bloc also imposed asset freezes and visa bans on the head of the Guards' Electronic and Cyber Centre Hamid Reza Lashgarian, and two other officers. Hundreds of French supermarkets were hit in the October 11 and 12 cyberattacks, which raised the temperatures in their refrigerators and freezers, leading to millions of euros worth of food being thrown away. Paris pointed the finger at Iran's Islamic Revolutionary Guard Corps, accusing it of being responsible for what was the first such large-scale cyber sabotage on French territory. Tehran has dismissed the accusation as "baseless". Similar incidents were reported in at least 11 other European countries in early November. Among them was Belgium, which later also suggested Iran might have been to blame. (AFP/Reuters)
-
-
----
-### Evening News on TV32 - Dec 14
-
-*2026-12-14 20:32*
-
-Top stories for Monday, Dec 14, 2026 &l...
-
-added by RTHK
-
-Evening News on TV32 - Dec 14
-
-2026-12-14 HKT 20:32
-
-- A powerful earthquake rocks Gansu province, killing 62 people and injuring over 120. - President Xi Jinping arrives in Miami and meets European leaders ahead of the G20 summit. - John Lee urges officials to think out of the box during a seminar to promote the spirit of the Fifth Plenary Session.
-
-Top stories for Monday, Dec 14, 2026

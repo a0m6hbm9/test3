@@ -334,11 +334,35 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 
 ---
+### BN dan PH bermesyuarat serentak malam ini di tengah-tengah spekulasi pergeseran kerajaan
+
+*2026-12-15 13:35｜更新：2026-12-15 13:43｜Vivie Emirza*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-21.33.08.jpeg?w=1200&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 15 Dis: Dua gabungan utama yang membentuk Kerajaan Perpaduan iaitu Pakatan Harapan (PH) dan Barisan Nasional (BN) mengadakan mesyuarat secara berasingan malam ini.
+
+Perkembangan itu berlaku susulan pergeseran politik yang membabitkan kedua-dua tonggak pentadbiran Kerajaan Persekutuan berkenaan sejak beberapa bulan lalu.
+
+Di Menara Dato’ Onn, Pusat Dagangan Dunia Kuala Lumpur (WTCKL) yang menempatkan ibu pejabat UMNO, tumpuan terarah kepada Mesyuarat Majlis Kerja Tertinggi (MKT) parti itu. Mesyuarat berkenaan dipengerusikan Presiden UMNO merangkap Pengerusi BN dan Timbalan Perdana Menteri, Datuk Seri Dr Ahmad Zahid Hamidi.
+
+Turut kelihatan tiba bagi menghadiri mesyuarat tersebut ialah Timbalan Presiden UMNO, Datuk Seri Mohamad Hasan; Naib Presiden UMNO, Datuk Seri Mohamed Khaled Nordin, Datuk Seri Johari Abdul Ghani dan Datuk Seri Wan Rosdy Wan Ismail; serta Setiausaha Agung UMNO, Datuk Dr Asyraf Wajdi Dusuki. Hadir sama Menteri di Jabatan Perdana Menteri (Undang-Undang dan Reformasi Institusi), Datuk Seri Azalina Othman Said; Pengerusi BN Melaka, Datuk Seri Ab Rauf Yusoh; serta Ahli MKT UMNO, Datuk Seri Dr Ahmad Maslan.
+
+Pemerhatian TVS di lokasi mendapati mesyuarat itu masih berlangsung setakat jam 9 malam ini, manakala pengamal media terus berkumpul di pekarangan bangunan bagi menantikan sebarang kenyataan rasmi.
+
+Terdahulu, tular di media sosial dakwaan kononnya kakitangan pejabat menteri daripada BN mula mengosongkan ruang kerja masing-masing sebagai persediaan melepaskan jawatan dalam Kabinet, namun kesahihan maklumat tersebut belum dapat dipastikan.
+
+Pada masa sama, kepimpinan PH turut dilaporkan mengadakan mesyuarat secara berasingan di Putrajaya malam ini.
+
+BERITA LANJUT MENYUSUL.-TVS
+
+
+---
 ### 砂新内阁料跨年前宣誓就职
 
 *2026-12-15 08:28｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-11-4.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-11-4.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋15日讯）随着砂总理目前正着手遴选新内阁成员，砂新内阁阵容预计将在本月31日前揭晓。
 
@@ -362,7 +386,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 08:17｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-14-2.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-14-2.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋15日讯）受中东冲突及旅游成本上涨影响，砂拉越今年截至年底的游客入境人次预计介于470万至480万，略低于去年。
 
@@ -392,7 +416,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 04:21｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-20.21.50.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-20.21.50.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （八打灵再也15日讯）首相拿督斯里安华呼吁人民秉持相互理解及尊重的精神，尊重不同种族与宗教之间的差异，共同维护社会和谐。
 
@@ -420,7 +444,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 04:11｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FAFP__20261210__E26W3NQ__v1__MidRes__UkraineRussiaConflictWarChristmas.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/AFP__20261210__E26W3NQ__v1__MidRes__UkraineRussiaConflictWarChristmas.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莫斯科15日讯）俄罗斯国防部周一宣布，俄军将在圣诞节、新年及东正教圣诞节期间，分三个阶段实施停火，每阶段为期48小时。
 
@@ -450,7 +474,7 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 
 *2026-12-15 04:04｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F07%2FPIXX-20240718-ENVATO-PEMANDU.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2024/07/PIXX-20240718-ENVATO-PEMANDU.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋15日讯）政府促请大马零工经济理事会（MyGig）在2027年4月前，敲定电召车及外送服务领域最低收费标准的落实方案，获得北马电召车司机协会（NeHDA）的欢迎。
 
@@ -469,27 +493,3 @@ Menurut Abdul Karim, penganjuran acara tahunan itu juga diharap dapat menarik le
 此前，副首相拿督斯里阿末扎希给予大马零工经济理事会期限，要求该理事会在2027年4月前审视零工工作者的福利诉求，并提出后续行动方案及相关决定。
 
 他说，此举旨在确保零工工作者的合理诉求能够尽快得到处理。
-
-
----
-### 审视零工福利诉求 明年4月前提方案
-
-*2026-12-15 03:55｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-6-2.jpg&q=75"></div>
-
-（吉隆坡15日讯）大马零工经济理事会（MyGig）受指示在2027年4月前，审视零工经济从业者的福利诉求，包括电召车司机和外送员，并提出后续行动方案。
-
-副首相拿督斯里阿末扎希表示，这项工作至关重要，旨在通过各相关方的共同参与，确保零工经济从业者的合理诉求能够尽快得到处理。
-
-“希望在这4个半月内，他们能够获得相关反馈，并了解已采取的行动及所作出的决定，以确保措施取得成效。”
-
-“有关措施不仅可由仲裁庭及协商理事会落实，人力资源部、社会保险机构、雇员公积金局及保险公司，也可参与处理他们所提出的各项问题。”
-
-阿末扎希周一在首都出席社区交流活动后，接受媒体采访时如是表示。
-
-与此同时，阿末扎希也建议，为参加技能提升课程的零工经济从业者提供每日不少于100令吉的津贴，以弥补他们在培训期间损失的部分收入。
-
-他说，这项津贴旨在保障零工经济从业者在参与培训或技能提升课程期间的日常收入，减轻他们的经济负担。
-
-阿末扎希强调，提升技能不仅有助于零工经济从业者掌握技术技能，也能为他们拓展更多职业发展机会，让未来的就业更有保障。

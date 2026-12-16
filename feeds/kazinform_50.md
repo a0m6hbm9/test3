@@ -138,7 +138,7 @@
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 21:25, 15 12月 2026
 
@@ -168,7 +168,7 @@
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 20:30, 15 12月 2026
 
@@ -472,7 +472,7 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 04:30, 16 12月 2026
 
@@ -510,7 +510,7 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 04:02, 16 12月 2026
 
@@ -533,8 +533,6 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 最后，双方还就区域和全球议程中的关键议题交换了意见。
 
 木合塔尔 哈力木拉 编译
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75" alt="Image 9: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 9: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -578,7 +576,7 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 03:22, 16 12月 2026
 
@@ -612,7 +610,7 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 02:55, 16 12月 2026
 
@@ -796,7 +794,7 @@ AWS Outposts是一套全托管解决方案，可将亚马逊云科技的基础�
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 10:50, 15 12月 2026
 
@@ -1440,7 +1438,7 @@ NASA的主要业务领域包括：
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
 
 17:21, 15 12月 2026
 
@@ -1460,7 +1458,7 @@ Photo credit: Akimat of Astana
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 10: 达娜 努尔巴克提"></div><p align="center"><em>Image 10: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 10: 达娜 努尔巴克提"></div><p align="center"><em>Image 10: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1472,7 +1470,7 @@ Photo credit: Akimat of Astana
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 11:32, 15 12月 2026
 
@@ -1546,7 +1544,7 @@ Photo credit: Akimat of Astana
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
 
 22:25, 15 12月 2026
 
@@ -1772,7 +1770,7 @@ G20峰会期间，托卡耶夫总统分别与亚美尼亚总理尼科尔·帕希
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 7: 35"></div><p align="center"><em>Image 7: 35</em></p>
 
 18:17, 15 12月 2026
 
@@ -1836,7 +1834,7 @@ G20峰会期间，托卡耶夫总统分别与亚美尼亚总理尼科尔·帕希
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 19:54, 15 12月 2026
 
@@ -1854,7 +1852,7 @@ G20峰会期间，托卡耶夫总统分别与亚美尼亚总理尼科尔·帕希
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 9: 达娜 努尔巴克提"></div><p align="center"><em>Image 9: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1866,7 +1864,7 @@ G20峰会期间，托卡耶夫总统分别与亚美尼亚总理尼科尔·帕希
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 16:50, 15 12月 2026
 
@@ -1902,7 +1900,7 @@ G20峰会期间，托卡耶夫总统分别与亚美尼亚总理尼科尔·帕希
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 16:39, 11 12月 2026
 
@@ -1968,7 +1966,7 @@ G20峰会期间，托卡耶夫总统分别与亚美尼亚总理尼科尔·帕希
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 07:26, 11 12月 2026
 
@@ -2294,6 +2292,76 @@ G20峰会期间，托卡耶夫总统分别与亚美尼亚总理尼科尔·帕希
 
 
 ---
+### 25岁哈萨克斯坦女海员担任油轮大副：下一目标是成为船长
+
+*2026-10-31 10:00*
+
+10:00, 31 10月 2026
+
+（哈萨克国际通讯社讯）年仅25岁的哈萨克斯坦女海员努赖·阿比尔卡诺娃（Нұрай Абилканова），目前已是一艘油轮的大副，负责组织船员工作、监督货物装卸及保障船舶安全。据 哈萨克斯坦El.kz网站报道 ，她是目前哈萨克斯坦船队中唯一担任船舶大副职务的女性。入行仅4年，她便从三副晋升至大副，并积累了国际航运工作经验。
+
+努赖出生并成长于哈萨克斯坦克孜勒奥尔达市。从小，她便对海上旅行、遥远国度和航海故事充满兴趣。2022年，她毕业于哈萨克斯坦—英国技术大学下属的哈萨克斯坦海事学院，主修船舶驾驶相关专业。
+
+毕业后，努赖在一艘油轮上担任三副，随后进入国际商船队，在包括集装箱船在内的多种船舶上担任二副，最终晋升为大副。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-30/6ba42934-d0a4-46ef-b8a4-0ac888dc99bb.webp?w=800&ssl=1&quality=75" alt="Image 1: ا"></div><p align="center"><em>Image 1: ا</em></p>
+
+Фото: Нұрай Абилканованың жеке мұрағатынан
+
+谈及最初的职业选择，她表示，起初并未完全意识到海员工作的艰辛，但希望挑战自己，尝试一个与众不同的领域。
+
+> “海洋教会了我遵守纪律，也让我学会为自己的决定承担责任。”努赖说。
+
+在男性占多数的航运行业，努赖的职业发展并非一帆风顺。
+
+她回忆，刚参加工作时，部分同事对她的专业能力缺乏信任，甚至有人拒绝执行她下达的工作指令。
+
+> “不能说所有分歧都是因为我是女性，但在以男性为主的航运行业，女性往往需要不断证明自己的能力。除了做好本职工作，还必须展现决策能力、责任意识和团队管理能力。我希望同事们认可我，是因为我是合格的专业人员，而不是因为我的性别。”
+
+面对这些情况，努赖选择通过专业知识、清晰的工作安排和公正的管理方式赢得同事的尊重。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-30/b2170d29-a4f3-46bd-80bc-66941edba41f.webp?w=800&ssl=1&quality=75" alt="Image 2: ا"></div><p align="center"><em>Image 2: ا</em></p>
+
+目前，她所在油轮共有12名船员。作为大副，她负责协调甲板人员及其他驾驶员的工作，监督货物装卸、压载水作业和设备运行，并确保各项操作符合安全要求。
+
+她表示，油轮运输尤其需要严格遵守安全规范，因为任何操作失误都可能危及船员生命、船舶安全及海洋环境。
+
+> “最困难的是同时监督多项工作，并准确判断优先顺序。遇到突发情况时，必须保持冷静，知道什么时候可以独立作出决定，什么时候需要立即向船长报告。”
+
+努赖也曾亲身经历海上险情。学生时期，她在大西洋一艘帆船上实习时遭遇强烈风暴。这段经历让她深刻认识到团队协作和应急准备的重要性。
+
+> “真正的专业能力并不意味着完全没有恐惧，而是在困难情况下能够控制情绪、正确判断形势，并及时采取必要措施。有时候，在海上无所作为与作出错误决定同样危险。”
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-30/3c17ab82-c302-4e33-881d-eea3746323a9.webp?w=800&ssl=1&quality=75" alt="Image 3: ا"></div><p align="center"><em>Image 3: ا</em></p>
+
+海员工作的另一大挑战是长期远离家人。
+
+努赖目前实行两个月出海、两个月休假的工作制度，此前也曾经历过持续半年以上的航行。
+
+她坦言，长时间在船上生活，不仅需要适应高强度工作，还需要学会与不同性格的同事相处。由于经常错过生日和家庭聚会，与亲人团聚的时光显得格外珍贵。
+
+谈及收入，她表示，海员薪酬因职务、经验、船舶类型和雇主而异。国际船队与哈萨克斯坦国内船队在薪酬待遇、劳动条件和社会保障方面也存在明显差异。
+
+她认为，哈萨克斯坦应进一步关注海员劳动权益保护，并参考国际标准完善相关法律制度。
+
+努赖的航海经历已带她到访葡萄牙、南非、阿联酋、伊朗、阿塞拜疆、荷兰、土耳其和俄罗斯等国家，以及大西洋和加勒比海部分岛屿。
+
+不过，她指出，海员的海外经历与普通旅游不同。即使船舶停靠港口，船员也未必有时间上岸游览。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-30/6df04345-c178-49b2-8f71-9b912b1e7b18.webp?w=800&ssl=1&quality=75" alt="Image 4: ا"></div><p align="center"><em>Image 4: ا</em></p>
+
+对于未来，努赖有着明确的职业目标——成为一名真正的船长。
+
+> “成为船长是我的主要目标。这不仅意味着职业上的进一步晋升，也意味着承担更大的责任。我希望不断学习、积累经验，在更高层次上运用自己的专业知识。”
+
+她还希望未来能够帮助更多年轻女性进入航运行业，打破社会对职业性别的传统认知。
+
+> “一个人的专业能力不取决于性别，真正重要的是知识、经验、责任感和团队合作能力。如果我的经历能够让其他女孩相信，她们也可以在这一领域取得成功，那么我的努力就是值得的。”
+
+努赖表示，希望未来继续提升专业能力，为哈萨克斯坦航运业的发展作出自己的贡献。
+
+
+---
 ### 冒严寒骑行160公里！阿斯塔纳骑手刷新冬季自行车马拉松历史纪录
 
 *2026-12-15 20:02*
@@ -2302,7 +2370,7 @@ G20峰会期间，托卡耶夫总统分别与亚美尼亚总理尼科尔·帕希
 
 * 分析
 
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
 
 20:02, 15 12月 2026
 
@@ -2420,13 +2488,19 @@ Global Best of Records驻哈萨克斯坦代表库安德克·库代别尔格诺�
 ---
 ### 联合国秘书长呼吁以色列尊重叙利亚主权和领土完整
 
-*2026-07-27 08:54｜更新：2026-07-27 09:00｜木合塔尔 木拉提*
+*2026-07-27 08:54*
 
-联合国秘书长呼吁以色列尊重叙利亚主权和领土完整
+中文
+
+* 分析
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.inform.kz%2Fstatic%2Fimg%2F35.jpeg&q=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
+
+08:54, 27 7月 2026
 
 （哈萨克国际通讯社讯）联合国秘书长安东尼奥·古特雷斯谴责以色列违反1974年《部队脱离接触协议》的行为，并呼吁以方停止相关行动，全面尊重叙利亚的主权、独立、统一和领土完整。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007154540im_/https:/img.inform.kz/kazinform-photobank/media/2024-09-03/0b308b9c-9a7b-41a3-bdff-4772369bf781.webp?w=800&quality=75" alt="Генеральный секретарь ООН Антониу Гутерриш"></div><p align="center"><em>Генеральный секретарь ООН Антониу Гутерриш</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-09-03/0b308b9c-9a7b-41a3-bdff-4772369bf781.webp?w=800&ssl=1&quality=75" alt="Image 8: Генеральный секретарь ООН Антониу Гутерриш"></div><p align="center"><em>Image 8: Генеральный секретарь ООН Антониу Гутерриш</em></p>
 
 Фото: ООН/Э. Шнайдер
 
@@ -2434,58 +2508,10 @@ Global Best of Records驻哈萨克斯坦代表库安德克·库代别尔格诺�
 
 古特雷斯表示，以色列违反1974年《部队脱离接触协议》的行为不可接受，并呼吁立即停止此类行动。
 
-他说：“必须充分尊重叙利亚的主权、独立、统一和领土完整。”
+> 他说：“必须充分尊重叙利亚的主权、独立、统一和领土完整。”
 
 此前有报道称，在巴沙尔·阿萨德政权倒台后，以色列军队违反1974年签署的《部队脱离接触协议》，并在叙利亚南部已被以色列控制的德拉省和库奈特拉省修建了10余处军事基地和设施。
 
-值得一提的是，联合国秘书长安东尼奥·古特雷斯日前对叙利亚进行了访问，。
-
-Legacy multi-author rendering via news.Authors removed
-
-
----
-### 古特雷斯在阿萨德政权倒台后首次访问叙利亚
-
-*2026-07-26 13:23*
-
-中文
-
-* 分析
-
-<div align="center"><img src="https://i3.wp.com/cn.inform.kz/static/img/35.jpeg?w=800&ssl=1&quality=75" alt="Image 6: 35"></div><p align="center"><em>Image 6: 35</em></p>
-
-13:23, 26 7月 2026
-
-（哈萨克国际通讯社讯）联合国秘书长安东尼奥·古特雷斯在阿萨德政权倒台后首次访问叙利亚时表示，叙利亚不仅有机会实现战后重建，更有望建设一个稳定、包容和繁荣的国家。据联合国新闻网站报道，古特雷斯是在访问期间作出上述表态的。
-
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-26/ce1d8a2d-7481-4c71-83f9-6dd12b74c216.webp?w=800&ssl=1&quality=75" alt="Image 8: Глава ООН находится с первым после падения режима Асада визитом в Сирии"></div><p align="center"><em>Image 8: Глава ООН находится с первым после падения режима Асада визитом в Сирии</em></p>
-
-Фото: служба новостей ООН
-
-古特雷斯在大马士革与叙利亚外交部长阿萨德·希巴尼共同举行的新闻发布会上表示，此次访问“意义重大”。他指出，自己曾担任联合国难民事务高级专员，之后又出任联合国秘书长，多年来一直与叙利亚人民保持密切联系。
-
-古特雷斯表示，自2011年叙利亚爆发针对民众的大规模镇压以来，直至阿萨德政权倒台前，他一直没有前往叙利亚。
-
-他说，尽管叙利亚人民多年来经历了苦难、悲痛和不确定性，但依然展现出坚韧不拔的精神和巨大的发展潜力。
-
-> 古特雷斯表示：“今天，叙利亚迎来了新的历史机遇。这不仅是克服战争创伤的机会，更是建设一个稳定、包容、繁荣未来的重要契机。”
-
-他指出，要实现国家重建，每一位叙利亚民众都应当感受到自己是国家未来的一部分。叙利亚的未来应由叙利亚人民自主决定，并建立服务于后代的国家治理体系。
-
-古特雷斯同时表示，经历十多年冲突后，叙利亚无法在缺乏国际社会支持的情况下完成重建。
-
-> 他说：“现在是国际社会支持叙利亚的时候了。帮助叙利亚重建不仅是一项人道主义责任，也是对和平、发展和地区稳定的重要投资。”
-
-古特雷斯呼吁国际金融机构和发展伙伴支持叙利亚恢复经济和基础设施建设，推动基本公共服务恢复运行，创造更多就业机会，并为难民返乡提供支持。
-
-古特雷斯重申，联合国坚定支持叙利亚的主权、独立和领土完整。
-
-> 他说：“任何侵犯叙利亚主权和领土完整的行为都是不可接受的，必须立即停止。”
-
-谈及戈兰高地问题时，古特雷斯强调，戈兰高地属于叙利亚领土，当前当地局势令人无法接受。
-
-根据访问安排，古特雷斯还将分别会见叙利亚总统艾哈迈德·沙拉、叙利亚政府高级官员、联合国驻戈兰高地观察员部队代表，以及妇女组织和民间社会代表。
-
-此外，古特雷斯还将于周一在叙利亚新一届人民议会发表讲话，随后启程前往塞浦路斯。
+值得一提的是，联合国秘书长安东尼奥·古特雷斯日前对叙利亚进行了访问， 这也是他在阿萨德政权倒台后首次访问该国 。
 
 木合塔尔 木拉提 编译

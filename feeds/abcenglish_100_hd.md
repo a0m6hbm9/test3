@@ -1,3 +1,43 @@
+### China sees its chance as Trump disrupts the world order
+
+*2026-12-16 04:03｜John Lyons*
+
+This week's G20 meeting reveals the stark differences between US President Donald Trump and Chinese President Xi Jinping's visions for the future, writes Americas editor John Lyons.
+
+標籤：World Politics
+
+
+---
+### Young doctor pleads not guilty to Fremantle manslaughter
+
+*2026-12-16 04:00｜Samantha Goerling*
+
+Christian Jack Joseph denies killing a 63-year-old man who he allegedly pinned to the ground and placed in a chokehold after a night out in Fremantle.
+
+標籤：Crime
+
+
+---
+### Award-winning Pitjantjatjara artist dies aged 82
+
+*2026-12-16 03:55｜Eva Blandis*
+
+Renowned Pitjantjatjara artist and traditional healer Kunmanara (Betty) Muffler (1944-2026), whose artwork was once featured in Vogue Australia, has died.
+
+標籤：Indigenous Peoples、Art
+
+
+---
+### Man pleads guilty to attempted terror act targeting NSW Labor MP
+
+*2026-12-16 03:41｜Giselle Wakatama*
+
+Jordan Patten pleads guilty to attempting to engage in a terrorist act after he walked into the office of Newcastle MP Tim Crakanthorp in 2024 carrying a hammer and a knife.
+
+標籤：Terrorism、Police
+
+
+---
 ### Police investigate broken glass door at One Nation NSW leader's home
 
 *2026-12-16 03:12｜Carly Cook*
@@ -8,7 +48,7 @@ One Nation NSW leader Mike Newman says he called police after being woken by the
 
 
 ---
-### Backpackers warned Sydney beach 'not the place to party' this Christmas
+### Sydney beach warning signs branded 'problematic' and 'draconian'
 
 *2026-12-16 03:06｜Isabella Ross*
 
@@ -205,43 +245,3 @@ US President Donald Trump says he is open to AI guardrails, provided Chinese Pre
 Two commercial cray fishermen had to "fight for their lives" after their boat suffered mechanical problems and was dashed against a cliff.
 
 標籤：Marine Incidents
-
-
----
-### Zelenskyy willing to step down if it would help end war
-
-*2026-12-15 23:58*
-
-Donald Trump says Volodymyr Zelenskyy should step down, adding: "Let him do it."
-
-標籤：Unrest, Conflict and War、World Politics、Government and Politics
-
-
----
-### Cummins to miss Adelaide Test with shoulder injury
-
-*2026-12-15 23:45*
-
-Australia's Test captain Pat Cummins will miss the second Test against New Zealand in Adelaide with a shoulder injury.
-
-標籤：Cricket、Sport
-
-
----
-### Victorian farmers on track to harvest their biggest crop on record
-
-*2026-12-15 23:40｜Petra Oates and Annie Brown*
-
-Victorian farmers are on track to achieve the state's biggest winter grain harvest on record this year, with one report predicting winter crop production could reach 14 million tonnes.
-
-標籤：Grain Growing、Agricultural Crops、Crop Harvesting
-
-
----
-### Qld great-grandmother may be oldest woman to reach Everest Base Camp
-
-*2026-12-15 23:38｜Sharnie Kim, Juanita Soper, and Rosanne Maloney*
-
-An 81-year-old great-grandmother has spent two years hiking the hills around Cairns to train for a gruelling two-week trek to Everest Base Camp.
-
-標籤：Hiking、Older People

@@ -1,8 +1,52 @@
+### 陳子勁：三維度貫徹總體國家安全觀
+
+*2026-12-16 10:09｜澳廣視 TDM（澳門廣播電視）*
+
+維護國家安全是確保澳門發展首要前提。保安司司長陳子勁表示，明年度保安範疇將從制度建設、執法能力加強和宣傳教育三個維度全面貫徹總體國家安全觀。
+
+維護國家安全作為特區政府“三五”規劃重要的組成部分，是確保澳門未來發展的首要前提。保安司司長陳子勁表示，明年度保安範疇施政方針將會以全面貫徹總體國家安全觀為工作重點，從制度建設、執法能力加強和宣傳教育三個維度推進有關工作。
+
+對於國家安全與保障居民基本權利和自由之間的關係，陳子勁認為，國家安全是特區長治久安、居民安居樂業的根本保障，會與社會各界保持良好溝通，主動釋除公眾疑慮。又提到，在推動國家安全配套立法工作期間，將廣泛公開諮詢。
+
+保安司司長陳子勁：“穩定的社會環境是有利於居民享有法定權利和充分行使相關的自由，這種表現亦都會在立法過程裡面反映，例如我們在未來新反恐法的制定上，將會廣泛地公開諮詢，充分聽取社會各界的公眾意見。而在執法和保障公眾權利之間，亦會取得適當的平衡。”
+
+隨著澳門與內地交往越趨頻繁，在追求通關便利方向和目標上，陳子勁表示會在硬體擴容和流程優化上多作考慮。
+
+保安司司長陳子勁：“2027年年底之前，我們亦會大力推進在車道方面‘人臉+虹膜’的新做法，務求讓司機可以免下車進行通關流程。這是一種非接觸式的做法，我相信亦會顯著地提高通關速度。此外，澳門加上橫琴，現在總數有6個口岸已經設有152條第二代虹膜自助通道，適用的對象不斷地擴展，現在已經發展到外地僱員以及學生都能夠使用。”
+
+對於如何防範新型犯罪和網絡安全等風險，陳子勁表示，紀律部隊會透過科技賦能、制度修訂和預防監管三方面提升能力，同時透過舉辦國家網絡安全宣傳周和實訓演練等，加強公眾的網安意識和應急處置水平。
+
+
+---
+### 陳子勁：科技賦能實現安全工作更大突破
+
+*2026-12-16 10:12｜澳廣視 TDM（澳門廣播電視）*
+
+保安司司長陳子勁表示，面對現時複雜多變的社會環境，希望透過科技賦能，讓公共安全工作有更大突破，同時他亦對過去一年保安範疇團隊工作表示高度肯定，寄語團隊時刻保持居安思危的底線思維。
+
+保安司司長陳子勁：“這不單只是儀式風格的改變，更象徵著我們特區執法力量與國家血脈的一個深刻交融。”
+
+保安司司長陳子勁由上任至今已有一年多時間，說到工作過程中最深刻或者最有印象的瞬間，他表示是今年國慶升旗儀式。
+
+保安司司長陳子勁：“因為在當日儀式上，保安部隊和保安部門人員首次在金蓮花廣場以中式隊列步操亮相，當時在場或我相信在電視機旁邊的觀眾，都會看到我們的隊伍邁著一個鏗鏘有力的步伐，展現出與國家標準接軌的新風貌。那一刻我相信除了我之外，在場的很多嘉賓心情都非常激動和自豪。”
+
+保安範疇工作很多時候必須走在風險的最前面，面對現時複雜多變的社會環境，陳子勁表示，無論是應對極端天氣的民防調度、防範電訊網絡詐騙，抑或是推進智慧通關，都希望能夠有更大突破，透過科技賦能作前瞻研判、精準預警，讓安全工作能夠“治未病”，將各類風險隱患消除在萌芽狀態。
+
+至於如何評價過去一年保安範疇的工作，陳子勁就對此高度肯定，而且充滿感恩。
+
+保安司司長陳子勁：“無論是日曬雨淋的口岸前線同事、風暴吹襲時救援的現場，還是無數個為了保障大型盛事以至通宵達旦的夜晚，我們各個保安部隊和部門同僚都是展現出極高的專業素養和執行力。如果要給我們團隊打分的話，對於他們盡忠職守的奉獻精神以及忠廉實幹的工作態度，我絕對會給滿分。”
+
+同時他亦寄語團隊時刻保持居安思危的底線思維。
+
+保安司司長陳子勁：“因為安全的工作是永遠不會停下來，這一刻的安全也不代表明天的安全。無論科技是如何進步，執法始終要以民為本，有溫度，有擔當的公僕鐵軍才是一支有擔當的隊伍。”
+
+
+---
 ### eClass遭網攻 司警促各校審視使用情況
 
 *2026-12-16 06:03｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe686f01db34926b7881959197487ae3e.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e686f01db34926b7881959197487ae3e.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 司法警察局發出緊急提示，指出廣泛應用於中小學及幼稚園的校園綜合管理與電子學習平台“eClass”證實遭受惡意網絡攻擊，建議本澳各校立即審視校內系統使用情況。如正使用“eClass”系統，應即時暫停使用，直至系統開發商完成全面修復並確認安全後，才可重新啟用。同時校方應密切留意系統異常狀況，加強日常網絡安全防護。
 
@@ -14,9 +58,9 @@
 
 *2026-12-16 10:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6551441bc0a4a53888354d4e7d01d378.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6551441bc0a4a53888354d4e7d01d378.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb39ada64ef17eeba3a6e49c2c2921069.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b39ada64ef17eeba3a6e49c2c2921069.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 保安司司長陳子勁表示，維護國家安全作為特區“三五”規劃的重要組成部分，是確保澳門未來發展的首要前提，明年 (2027年)保安範疇將從制度建設、執法能力加強和宣傳教育三個維度，全面貫徹總體國家安全觀。
 
@@ -32,7 +76,7 @@
 
 *2026-12-16 09:58｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F555b84b880a99a722a6d8195e39050e5.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/555b84b880a99a722a6d8195e39050e5.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 本台時事節目《澳門講場》探討澳門特色夜經濟。出席的旅遊企業協會副理事長胡玉沛稱，要延長旅客留澳時間，將“過客”變成過夜客，現時很多境外旅行社仍將澳門包裝成訪港期間一天遊自費選項，有需要建立澳門夜間項目印象，令旅客主動留澳過夜。他亦建議在不擾民的情況下，研究規劃夜遊東望洋燈塔，從而帶動周邊地區夜間經濟。
 
@@ -62,7 +106,7 @@
 
 *2026-12-16 08:24｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc4500ff63446553d5dc9da54efc8aedf.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c4500ff63446553d5dc9da54efc8aedf.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 氣象局預料受東北季風補充影響，本澳今日起至週五 (16至18日)以多雲為主及間中有雨，早晚天氣清涼，氣溫乎介 14°C至 20°C。展望一道冷鋒將於週末抵達華南沿岸，週六稍後雨勢漸轉頻密，氣溫下降，最低溫 12℃。
 
@@ -74,7 +118,7 @@
 
 *2026-12-16 07:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F04dee3c432d759e7f51f0807d3da3b61.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/04dee3c432d759e7f51f0807d3da3b61.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國家主席習近平在邁阿密同美國總統特朗普舉行會晤，是中美元首年內第 4次會晤。
 
@@ -126,7 +170,7 @@
 
 *2026-12-14 14:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F95c71bfb93f333d58f144f04458a8556.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/95c71bfb93f333d58f144f04458a8556.png?w=1200&ssl=1&quality=75"></div>
 
 係瞓唔好定情緒警號？打破標籤快求助！
 
@@ -138,25 +182,73 @@
 
 
 ---
+### 明年推全新國家安全教育學習之旅計劃
+
+*2026-12-16 12:12｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/aff142681bfdbd97d280949694ad8073.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f9496f51c5eb971133029feffcf7d3e4.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 教育及青年發展局局長龔志明受訪表示，明年 (2027年)將推出全新國家安全教育學習之旅計劃，結合愛國主義教育基地，推行更多適合澳門的愛國主義教育活動。
+
+港澳在內地設立的第 2個“港澳青少年愛國主義教育基地”於陝西延安揭牌，龔志明稱，教育基地未來會結合澳門重要愛國主義計劃，例如“認識祖國、愛我中華之旅”，當局可為學校提供資源，組織學生前往延安。明年亦會聯同香港在基地共同開展面向港澳青少年的活動；並組織教師前來培訓。他又提到，去年在北京中國人民抗日戰爭紀念館設立的港澳首個愛國主義教育基地，已結合學生學習團、教師培訓團、青年交流團 3類團組項目，認為成效非常好，未來延安基地將參照北京基地推出品牌項目，讓更多澳門青年到當地學習。 (陳彩新於陝西延安報道)
+
+
+---
+### 吉林省統戰部長邱江受查
+
+*2026-12-16 12:04｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/08256902e0c46edbedaa4df18f166624.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 吉林省委常委、統戰部部長邱江涉嫌嚴重違紀違法，正接受中央紀委國家監委紀律審查和監察調查。 (鄭婉英 梁舒婷)
+
+
+---
+### 健康加油站週六起維護保養暫停服務
+
+*2026-12-16 11:43｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/375abbe0cb3a455d1c342cfafc422d55.jpeg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 12個“健康加油站”週六 (19日)起暫停常規服務。
+
+文化體育局及衛生局共同推出的“健康加油站”須維護及保養，至明年(2027年) 1月4日起恢復正常運作。 (李芬艷 雷翠雲)
+
+
+---
+### 福隆新街片區活動帶動周邊消費增長逾7成
+
+*2026-12-16 11:36｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2d333d3e82263a8fda496b722e264873.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 本台時事節目《澳門講場》探討澳門特色夜經濟。街總片區發展中心副總監蔡志成表示，中心在每一片區舉辦的活動都有定調明晰主題，其中福隆新街片區的活動偏向夜經濟，希望能帶動周邊商戶受惠，而今年(2026年) 5月及 9月舉辦的微醺活動，帶動周邊消費增長超過 7成。他透露明年計劃以新中式包裝福隆新街片區一帶，除了舉辦活動，亦會投入硬件資源，希望令區內有不同的改造。蔡志成又稱，不同片區活動舉辦後，確實能帶動人員分流至周邊社區，顯示片區活動具有成效。
+
+旅遊企業協會副理事長胡玉沛認為，需重新檢視更新博物館設施，指出本澳部分博物館多年來幾乎沒有更新展品展示模式，希望政府考慮將位於大炮台的澳門博物館與未來的澳門國博文化館結合，再參考其他地區的光雕等模式，利用澳門博物館的空間，打造大三巴世遺核心區的沉浸式展演，相信能促進本澳夜經濟。 (鄭裕華 黃秀英 李芬艷)
+
+
+---
 ### 沙梨頭南街停車場啟用 駕駛者: 增車位流動性
 
 *2026-12-16 11:28｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbcaaa2ce86923eea310c8c7a29748fee.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bcaaa2ce86923eea310c8c7a29748fee.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F60985e4a484dd81530f642e4e84ff62e.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/60985e4a484dd81530f642e4e84ff62e.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F91edb2e7454a9c12bf3065776dbf38ab.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/91edb2e7454a9c12bf3065776dbf38ab.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8c510d1f7f662180b6d9b2eaae7a8dae.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8c510d1f7f662180b6d9b2eaae7a8dae.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fba21983b44abaef50966e460b5ab0c47.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ba21983b44abaef50966e460b5ab0c47.jpg?w=1200&ssl=1&quality=75"></div>
 
-(澳門電台消息) 沙梨頭南街公共停車場今日(16日)早上 10時啟用，提供 35個電單車泊位，實施“首15分鐘免費”及“半小時收費”。
+(澳門電台消息) 沙梨頭南街停車場啟用，由現有泊車區重整而成，提供 35個電單車泊位，實施“首15分鐘免費”及“半小時收費”。
 
-記者早上現場所見，停車場啟用約 1小時電單車陸續有停泊。電單車駕駛者鍾先生表示，附近電單車泊位常有“殭屍車”佔用，較難找到車位，現時新公共停車場啟用，有助紓緩沙梨頭一帶電單車車位緊張的情況，提高泊車流動性；另 1名電單車駕駛者張先生認同“首15分鐘免費”及“半小時收費”的措施，可方便居民在附近用膳及購買生活用品，亦滿足區內泊車需求。
+記者早上現場所見，停車場啟用約 1小時電單車陸續有停泊。電單車駕駛者鍾先生表示，原泊車區有時會出現“殭屍車”佔用，附近亦較難找到泊位，新公共停車場啟用，有助紓緩沙梨頭一帶電單車車位緊張的情況，提高泊車流動性；另 1名電單車駕駛者張先生認同“首15分鐘免費”及“半小時收費”的措施，可方便居民在附近用膳及購買生活用品，亦滿足區內泊車需求。
 
-沙梨頭南街停車場由現有泊車區重整而成，出入口均設於沙梨頭南街，採用電子收費模式，每半小時或不足半小時收費為日間 1元、夜間 0.5元。 (蔡鎮涵 葉永貞)
+沙梨頭南街停車場出入口均設於沙梨頭南街，採用電子收費模式，每半小時或不足半小時收費為日間 1元、夜間 0.5元。 (蔡鎮涵 葉永貞)
 
 
 ---
@@ -164,9 +256,9 @@
 
 *2026-12-16 11:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff970f3659c053345f6e936966c3bd19f.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f970f3659c053345f6e936966c3bd19f.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F254e652d882e746052985609add18f8c.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/254e652d882e746052985609add18f8c.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 俄羅斯與烏克蘭啟動衝突以來最大規模交換戰俘行動，首階段各自移交 500人。
 
@@ -200,9 +292,9 @@
 
 *2026-12-16 11:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbc0fa65a1dfdb1bc16a227ab27076fe3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bc0fa65a1dfdb1bc16a227ab27076fe3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F82a3fc6a2510e221bbfcd02a03bfa1e2.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/82a3fc6a2510e221bbfcd02a03bfa1e2.png?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 2027年度行車稅將在 2027年 1月 1日至 3月 31日期間徵收。市民可透過局方網頁或“一戶通”、“商社通”、“澳門出行”、身份證明局自助服務機、“澳政易”自助服務機，或親臨交通事務局、市政署或財政局轄下指定地點繳交。
 
@@ -214,11 +306,11 @@
 
 *2026-12-16 10:54｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1466cbec4bb9a85b4d04396abccda291.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1466cbec4bb9a85b4d04396abccda291.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5200ced443a9f751063c98e9160cc4f3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5200ced443a9f751063c98e9160cc4f3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F395e6fb7a739dcb7d49af65abeac8da2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/395e6fb7a739dcb7d49af65abeac8da2.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 澳門會展論壇舉行，探討會展與文化體育等產業協同發展，匯聚大灣區及澳門的行業代表及專家學者，共同圍繞“旅遊+盛事+會展”等議題深入探討。
 
@@ -232,7 +324,7 @@
 
 *2026-12-16 10:52｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa3215849f06298d2210484169fcd364e.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a3215849f06298d2210484169fcd364e.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 保安司司長陳子勁接受澳廣視專訪表示，面對複雜多變的社會環境，無論在應對極端天氣的民防調度、防範電訊網絡詐騙或推進智慧通關，均希望有更大突破，透過科技賦能作前瞻研判、精準預警讓安全工作能夠“治未病”，將各類風險隱患消除在萌芽狀態。
 
@@ -244,7 +336,7 @@
 
 *2026-12-16 10:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F505f57a4d7454084be499ca7a51f2836.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/505f57a4d7454084be499ca7a51f2836.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 江西省撫州市發生致命車禍，造成 6人死亡。
 
@@ -256,7 +348,7 @@
 
 *2026-12-16 10:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0a36a15ce4365e489a526371a0cae2ce.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0a36a15ce4365e489a526371a0cae2ce.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 在韓國出生的雌性雙胞胎大熊貓“睿寶”和“輝寶”平安回國，昨晚 (15日) 抵達成都天府國際機場，隨後轉運至中國大熊貓保護研究中心綿陽基地隔離檢疫至少 30天。
 
@@ -268,7 +360,7 @@
 
 *2026-12-16 10:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4c06a65c75c698146268a53d80ef4797.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4c06a65c75c698146268a53d80ef4797.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 校園綜合管理與電子學習平台eClass遭惡意網絡攻擊，教育及青年發展局建議正使用校本eClass系統的學校啟動應變機制，包括需採取預防性下線措施；採用其他途徑與家長保持聯繫和處理校務工作。
 
@@ -287,30 +379,6 @@
 房屋局局長任利凌回覆議員李良汪書面質詢稱，修改《經濟房屋法》法案已列為特區政府明年法律提案項目，待完成經濟房屋置換制度實施方案的公開諮詢後，將於明年草擬修法草案文本，啟動立法程序，透過建立規範有序的經濟房屋流轉機制，回應不同階段家團的住屋需要。又指新城A區4個社會房屋項目有序建成，提供4,088個社會房屋單位，其中東安樓及東康樓現正陸續安排合資格家團入住，預計可進一步縮短平均輪候時間。
 
 教育及青年發展局局長龔志明回覆議員何潤生書面質詢表示，教育基金於2026/2027學年“學校發展資助計劃”推出專項資助，支持學校建立人工智能實驗教室，同時推出適用於本澳中小學的人工智能教育補充教材，涵蓋人工智能應用、資訊安全及數字倫理等重要內容。又指PISA研究團隊亦會到訪各校講解PISA數據及分析校本報告，為學校及教學人員提供建議；當局亦將持續推廣以形成性評估為主的評核制度，提升學生的學習動機和自主學習發展。
-
-
----
-### 陳子勁：科技賦能實現安全工作更大突破
-
-*2026-12-16 10:12｜澳廣視 TDM（澳門廣播電視）*
-
-保安司司長陳子勁表示，面對現時複雜多變的社會環境，希望透過科技賦能，讓公共安全工作有更大突破，同時他亦對過去一年保安範疇團隊工作表示高度肯定，寄語團隊時刻保持居安思危的底線思維。
-
-保安司司長陳子勁：“這不單只是儀式風格的改變，更象徵著我們特區執法力量與國家血脈的一個深刻交融。”
-
-保安司司長陳子勁由上任至今已有一年多時間，說到工作過程中最深刻或者最有印象的瞬間，他表示是今年國慶升旗儀式。
-
-保安司司長陳子勁：“因為在當日儀式上，保安部隊和保安部門人員首次在金蓮花廣場以中式隊列步操亮相，當時在場或我相信在電視機旁邊的觀眾，都會看到我們的隊伍邁著一個鏗鏘有力的步伐，展現出與國家標準接軌的新風貌。那一刻我相信除了我之外，在場的很多嘉賓心情都非常激動和自豪。”
-
-保安範疇工作很多時候必須走在風險的最前面，面對現時複雜多變的社會環境，陳子勁表示，無論是應對極端天氣的民防調度、防範電訊網絡詐騙，抑或是推進智慧通關，都希望能夠有更大突破，透過科技賦能作前瞻研判、精準預警，讓安全工作能夠“治未病”，將各類風險隱患消除在萌芽狀態。
-
-至於如何評價過去一年保安範疇的工作，陳子勁就對此高度肯定，而且充滿感恩。
-
-保安司司長陳子勁：“無論是日曬雨淋的口岸前線同事、風暴吹襲時救援的現場，還是無數個為了保障大型盛事以至通宵達旦的夜晚，我們各個保安部隊和部門同僚都是展現出極高的專業素養和執行力。如果要給我們團隊打分的話，對於他們盡忠職守的奉獻精神以及忠廉實幹的工作態度，我絕對會給滿分。”
-
-同時他亦寄語團隊時刻保持居安思危的底線思維。
-
-保安司司長陳子勁：“因為安全的工作是永遠不會停下來，這一刻的安全也不代表明天的安全。無論科技是如何進步，執法始終要以民為本，有溫度，有擔當的公僕鐵軍才是一支有擔當的隊伍。”
 
 
 ---
@@ -355,26 +423,6 @@
 陝西省委常委、延安市委書記王海鵬致辭表示，將建好用好教育基地這個平台，不斷豐富研學內容，讓更多港澳青年走進延安、親近祖國，增進對中華民族、中國共產黨和社會主義制度的認同。
 
 中央港澳工作辦公室副主任、國務院港澳事務辦公室副主任章冬梅致辭稱，基地設立具有十分重要意義，希望港澳與陝西省及延安市共同做好組織參訪、宣傳教育等學生研學活動，讓廣大港澳青少年來有所獲、學有所悟。(陳彩新於陝西延安報道)
-
-
----
-### 陳子勁：三維度貫徹總體國家安全觀
-
-*2026-12-16 10:09｜澳廣視 TDM（澳門廣播電視）*
-
-維護國家安全是確保澳門發展首要前提。保安司司長陳子勁表示，明年度保安範疇將從制度建設、執法能力加強和宣傳教育三個維度全面貫徹總體國家安全觀。
-
-維護國家安全作為特區政府“三五”規劃重要的組成部分，是確保澳門未來發展的首要前提。保安司司長陳子勁表示，明年度保安範疇施政方針將會以全面貫徹總體國家安全觀為工作重點，從制度建設、執法能力加強和宣傳教育三個維度推進有關工作。
-
-對於國家安全與保障居民基本權利和自由之間的關係，陳子勁認為，國家安全是特區長治久安、居民安居樂業的根本保障，會與社會各界保持良好溝通，主動釋除公眾疑慮。又提到，在推動國家安全配套立法工作期間，將廣泛公開諮詢。
-
-保安司司長陳子勁：“穩定的社會環境是有利於居民享有法定權利和充分行使相關的自由，這種表現亦都會在立法過程裡面反映，例如我們在未來新反恐法的制定上，將會廣泛地公開諮詢，充分聽取社會各界的公眾意見。而在執法和保障公眾權利之間，亦會取得適當的平衡。”
-
-隨著澳門與內地交往越趨頻繁，在追求通關便利方向和目標上，陳子勁表示會在硬體擴容和流程優化上多作考慮。
-
-保安司司長陳子勁：“2027年年底之前，我們亦會大力推進在車道方面‘人臉+虹膜’的新做法，務求讓司機可以免下車進行通關流程。這是一種非接觸式的做法，我相信亦會顯著地提高通關速度。此外，澳門加上橫琴，現在總數有6個口岸已經設有152條第二代虹膜自助通道，適用的對象不斷地擴展，現在已經發展到外地僱員以及學生都能夠使用。”
-
-對於如何防範新型犯罪和網絡安全等風險，陳子勁表示，紀律部隊會透過科技賦能、制度修訂和預防監管三方面提升能力，同時透過舉辦國家網絡安全宣傳周和實訓演練等，加強公眾的網安意識和應急處置水平。
 
 
 ---
@@ -1437,59 +1485,3 @@ NBA，費城七十六人作客101比133不敵奧蘭多魔術，錄得四連敗�
 (澳門電台消息) 金融管理局公布，11月底本澳外匯儲備資產總額初步統計為 2,443億元，較 10月經修訂後的 2,502億元，下跌 2.3%。
 
 11月的貿易加權澳匯指數為 100.8，按月上升 0.5點，按年則跌 1.08點，顯示澳門元兌主要貿易夥伴的貨幣匯率按月上浮，按年下浮的情況。 (黃翠婷 雷翠雲)
-
-
----
-### 馬場海邊馬路增全向過路設施
-
-*2026-12-15 16:01｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F46fa7a3a2624a1d4c9093bf136f366dc.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa016ba9a36dc039ed71b45ee9674e6ba.jpg&q=75"></div>
-
-(澳門電台消息) 馬場海邊馬路與長壽大馬路交界今日(15日)起調整為全向行人過路設施，而與祐漢新村第二街交界路口則增設交通燈。
-
-交通事務局表示，相關全向行人過路設施可在不增加時相的情況下，讓行人綠燈時一次過前往各方向，縮短過路時間；而祐漢新村第二街增設的交通燈，則配合其上、下游 3個路口的交通燈，透過區域控制理順車流，改善人車通行。(何霆軒 李芬艷)
-
-
----
-### 近期現首宗長者墮假冒銀行低息貸款騙局失78萬
-
-*2026-12-15 15:56｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2b622412c6fb2a1cb7c540820fba0af0.jpg&q=75"></div>
-
-(澳門電台消息) 本澳男長者墮入假冒銀行低息貸款騙局，損失 78萬港元。
-
-司警稱，受害人上週一(7日)接獲自稱銀行貸款部高級經理來電，指銀行推出低息貸款服務，受害人有意申請，其後與另一名自稱銀行職員的男子聯絡，按對方要求登入網址、輸入個人資料和身份驗證等，以及操作手機銀行，受害人之後感到可疑，致電銀行查詢，得悉沒有低息貸款申請，其後發現銀行戶口款項被轉走。
-
-司警稱，相關騙案是近期接獲第 1宗舉報，呼籲市民提高警覺，慎防受騙。(黃偉昌 林智文)
-
-
----
-### 古特雷斯: 懷著沉重心情離開聯合國
-
-*2026-12-15 15:40｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F85985823fed7f8742c961d2261ac0a50.jpg&q=75"></div>
-
-(澳門電台消息) 即將卸任的聯合國秘書長古特雷斯發表告別演說，指自己懷著沉重的心情離開聯合國。
-
-聯合國大會週一(14日)舉行全會，通過一項向古特雷斯致敬的決議。古特雷斯隨後發表演說提到，離任之際，全球地緣政治分歧加深，導致武裝衝突多發、有罪不罰現象盛行；不公正根深蒂固、不公平擴大；各國不能共同面對氣候危機、人工智能無序發展等生存性威脅。古特雷斯敦促會員國展現決心，應對氣候危機、推進婦女和青年事業、捍衛《聯合國憲章》。
-
-古特雷斯的兩個 5年任期至本月(12月)31日屆滿。根據《聯合國憲章》，新一任聯合國秘書長經安理會推薦，由聯大會議任命，但經過 10輪意向性投票後，人選至今仍未產生。 (鄭婉英 黃彩嬋)
-
-
----
-### 鄭新聰提3希望: 將全會精神轉化提升特區治理效能
-
-*2026-12-15 15:39｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff2bc89fd53c3416daa20c5afdeb3010c.jpg&q=75"></div>
-
-(澳門電台消息) 特區政府舉行中共二十屆五中全會精神宣講會，來自社會各界約 620人出席。
-
-澳門中聯辦主任鄭新聰在會上致辭時稱，中共二十屆五中全會閉幕以來，澳門各界開展多樣宣傳活動，均認為全會精神對提升澳門特區治理效能有重要啟示意義。
-
-鄭新聰提出 3點希望，包括發揮釋放引領作用，帶領澳門社會各界進一步深入學習宣傳全會精神，深刻認識中國共產黨是中國特色社會主義事業的堅強領導核心，是“一國兩制”事業的創立者、領導者、踐行者和維護者；把全會精神轉化為推動提升特區治理效能的實際行動，全力支持行政長官和特區政府深化公共行政改革，建設敢於擔當、積極有為的管治隊伍，持續優化政府決策執行機制，更好實現良政善治；對標全會有關部署，助力完善特區廉政監督體系，為實現澳門“三五”規劃美好願景，營造良好社會氛圍。(何霆軒 李芬艷)

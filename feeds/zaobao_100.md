@@ -392,11 +392,35 @@
 
 
 ---
-### 特朗普警告不要将黄仁勋推向中国
+### 江西一面包车变道超车与对向重型半挂车相撞致六死
+
+*2026-12-16 11:53｜联合早报*
+
+江西一面包车变道超车与对向重型半挂车相撞致六死
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cea89601f396e41581d7b5b1f640799a346a0f81ca7d7a3769537c2c2d8f6e62?w=800&ssl=1&quality=75" alt="中国江西省抚州市一处国道发生交通事故，警方通报称，一名男子驾驶面包车变道超车时，与对向重型半挂牵引车相撞，造成面包车上六人死亡。 （江西抚州南城县公安局）"></div>
+
+中国江西省抚州市一处国道发生交通事故，警方通报称，一名男子驾驶面包车变道超车时，与对向重型半挂牵引车相撞，造成面包车上六人死亡。 （江西抚州南城县公安局）
+
+中国江西省抚州市一处国道发生交通事故，警方通报称，一名男子驾驶面包车变道超车时，与对向重型半挂牵引车相撞，造成面包车上六人死亡。
+
+新华社星期三（12月16日）引述江西省公安厅交通管理局报道，江西省抚州市南城县G206国道发生一起交通事故，致六人死亡。
+
+江西抚州南城县公安局同日发布警情通报称，星期二（12月15日）傍晚6时12分许，206国道南城县里塔镇都军村路段发生一起交通事故。经调查核实，44岁的吴姓男子驾驶一辆面包车在事发路段变道超车时，与对向的重型半挂牵引车发生碰撞，造成面包车上六人死亡。
+
+警方通报称，事故发生后，公安、消防、卫健、应急等部门赶赴现场，开展伤员救治、善后处置。目前，已排除吴姓男子与重型半挂车驾驶员肖姓男子的酒驾、毒驾嫌疑，事故调查等工作正在进行中。
+
+警方同时提示，当地目前正值冰冻雨雪天气，驾驶员要特别注意安全行车，严格遵守道路通行规定，确保交通出行安全。
+
+標籤：车祸、中国、江西
+
+
+---
+### 特朗普警告勿将黄仁勋推向中国
 
 *2026-12-16 11:33｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0dfaa075d2d67e6a85e314c30c0deb89aafcd43981586bb9ca123c9e37d151ff?w=800&ssl=1&quality=75" alt="美国总统特朗普当地时间星期二（12月15日）出席在佛罗里达州举行的二十国集团（G20）峰会闭幕新闻发布会。他身后是美国国务卿鲁比奥 （法新社）"></div><p align="center"><em>美国总统特朗普当地时间星期二（12月15日）出席在佛罗里达州举行的二十国集团（G20）峰会闭幕新闻发布会。他身后是美国国务卿鲁比奥 （法新社）</em></p>
 
 美国总统特朗普强调，在晶片研发方面，英伟达首席执行官黄仁勋领先任何竞争对手10年。他并警告称，如果不善待黄仁勋，就可能把他推向为中国工作。
 
@@ -408,7 +432,13 @@
 
 特朗普认为，中国非常希望得到像黄仁勋这样的人才，把他拉过去，给这位首席执行官提供数十亿美元资金（10亿美元相当于13亿新元），让他创办一家晶片制造竞争对手。特朗普此前曾将这场科技竞赛形容为美国必须胜出的一场较量。
 
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e7d0a48db4c546605ad727be0d97fbb9e1ec1f4137d563da7db0873722f31e3?w=800&ssl=1&quality=75" alt="特朗普称与习近平谈及黄仁勋一事"></div><p align="center"><em>特朗普称与习近平谈及黄仁勋一事</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/51d11d3271928a5cb82a491f76f8231e0b65769f6ae20bf100c77bdec97bd687?w=800&ssl=1&quality=75" alt="消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席"></div><p align="center"><em>消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席</em></p>
+
 特朗普说：“所以，你知道，这种事可能会发生。但如果能阻止这一切就太好了” ，“让他回去吧。我认为他已经吸取了一个非常深刻、非常惨痛的教训。让他回去继续做他的晶片，再创造5万亿美元的价值吧。”
+
+標籤：特朗普、英伟达、黄仁勋、晶片、中美科技战、二十国集团（G20）峰会
 
 
 ---
@@ -416,9 +446,9 @@
 
 *2026-12-16 11:15｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe1f54c06b53183a54b7d10a0b5f820b7135e5f191839683c8a7fd60e4911591b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国媒体澎湃新闻“影子调查队”曝光的黑龙江省会哈尔滨市宰销濒死猪肉丑闻震惊中国，江苏官媒《新华日报》星期二（12月15日）发布《四问“濒死病猪宰销”事件》文章，指官方通报远远堵不住公众疑问。 （互联网）"></div><p align="center"><em>中国媒体澎湃新闻“影子调查队”曝光的黑龙江省会哈尔滨市宰销濒死猪肉丑闻震惊中国，江苏官媒《新华日报》星期二（12月15日）发布《四问“濒死病猪宰销”事件》文章，指官方通报远远堵不住公众疑问。 （互联网）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e1f54c06b53183a54b7d10a0b5f820b7135e5f191839683c8a7fd60e4911591b?w=800&ssl=1&quality=75" alt="中国媒体澎湃新闻“影子调查队”曝光的黑龙江省会哈尔滨市宰销濒死猪肉丑闻震惊中国，江苏官媒《新华日报》星期二（12月15日）发布《四问“濒死病猪宰销”事件》文章，指官方通报远远堵不住公众疑问。 （互联网）"></div><p align="center"><em>中国媒体澎湃新闻“影子调查队”曝光的黑龙江省会哈尔滨市宰销濒死猪肉丑闻震惊中国，江苏官媒《新华日报》星期二（12月15日）发布《四问“濒死病猪宰销”事件》文章，指官方通报远远堵不住公众疑问。 （互联网）</em></p>
 
-黑龙江省会哈尔滨市发生的宰销濒死猪肉丑闻震惊中国，江苏官媒发布《四问“濒死病猪宰销”事件》文章，指官方通报远远堵不住公众疑问。中国媒体人胡锡进称，这起在中国产生全网冲击的恶性事件，事情影响面之大、全国公众关切之深。
+黑龙江哈尔滨发生的宰销濒死猪肉丑闻震惊中国，江苏官媒发布四问文章，指官方通报堵不住公众疑问。中国媒体人胡锡进称，这起在中国产生全网冲击的恶性事件影响面大、全国公众关切深，要有一个完整交代。
 
 中共江苏省委机关报《新华日报》星期二（12月15日）发布题为《四问“濒死病猪宰销”事件》的评论文章。这篇文章目前已被删除。
 
@@ -428,7 +458,7 @@
 
 但文章指出，一纸通报远远堵不住公众心头的疑问：“能一路走到消费者的餐桌，这可不是普通的产品质量问题，而是直接触碰食品安全底线的恶性事件。这条黑色链条上，每一道本该亮红灯的关口，为什么全部亮了绿灯？”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f928e07ea8dd107c6839cbe33860e02314245c7968c8f3884c80f8b8f4a423a&q=75" alt="下午察：中国食安问题连环爆"></div><p align="center"><em>下午察：中国食安问题连环爆</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4f928e07ea8dd107c6839cbe33860e02314245c7968c8f3884c80f8b8f4a423a?w=800&ssl=1&quality=75" alt="下午察：中国食安问题连环爆"></div><p align="center"><em>下午察：中国食安问题连环爆</em></p>
 
 据报道，仅2026年8月18日至12月1日期间，涉事的福润食品向临沂宏康、日照福之源、临沂宝利这三家公司累计发出917.4吨猪胴体。早在2023年，已经有媒体披露过临沂宏康收购处理病死猪的问题，当地官员曾表态“会派人去现场调查”。此外，早在2013年，湖南、广西、广东、河南等11个中国省区就曾被曝光存在病死猪肉供应链，中国中央级官媒当年在报道时用了“震惊”二字。
 
@@ -438,7 +468,7 @@
 
 中国官媒《环球时报》前总编辑胡锡进星期二晚在微信公众号发文称，哈尔滨定点屠宰企业屠宰、销售濒死病猪，是产生全网冲击的恶性事件。远在江苏的新华日报发表评论文章发出严厉的“四问”，“一家外地的省级党报如此发声并不多见，它折射了事情影响面之大、全国公众关切之深”。
 
-胡锡进说：“这篇评论代表了舆论的共同心声，也代表了广大公众的共同心声……这次哈尔滨事件的处理，必须能够对冲事件造成的负面影响和冲击，恢复老百姓对食品安全监管体系的信心。”
+胡锡进说：“这篇评论代表了舆论的共同心声，也代表了广大公众的共同心声……事情要有一个完整交代。这次哈尔滨事件的处理，必须能够对冲事件造成的负面影响和冲击，恢复老百姓对食品安全监管体系的信心。”
 
 標籤：中国、哈尔滨、猪肉、食品安全
 
@@ -448,7 +478,7 @@
 
 *2026-12-16 11:15｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5b9056a49a61c24e0039709ba7c259ef29e5e2b0bf70bd1788eb82a0bfef7c6c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="与台湾金门岸线距离仅约三公里的厦门翔安国际机场，将在明年1月21日零时起投入运营。图为无人机今年3月31日空拍的厦门翔安国际机场。 （新华网）"></div><p align="center"><em>与台湾金门岸线距离仅约三公里的厦门翔安国际机场，将在明年1月21日零时起投入运营。图为无人机今年3月31日空拍的厦门翔安国际机场。 （新华网）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5b9056a49a61c24e0039709ba7c259ef29e5e2b0bf70bd1788eb82a0bfef7c6c?w=800&ssl=1&quality=75" alt="与台湾金门岸线距离仅约三公里的厦门翔安国际机场，将在明年1月21日零时起投入运营。图为无人机今年3月31日空拍的厦门翔安国际机场。 （新华网）"></div><p align="center"><em>与台湾金门岸线距离仅约三公里的厦门翔安国际机场，将在明年1月21日零时起投入运营。图为无人机今年3月31日空拍的厦门翔安国际机场。 （新华网）</em></p>
 
 与台湾金门岸线距离仅约三公里的厦门翔安国际机场，将在明年1月21日零时起投入运营。中国大陆国台办表示支持金门共用翔安机场，新机场已预留金门专用航站楼用地，厦金大桥也预留了金门跨海通道接口。
 
@@ -460,11 +490,11 @@
 
 翔安机场与金门岸线距离仅约三公里。《厦门日报》称，独特的地理区位也使翔安机场被定位为“两岸交流门户机场”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c7ef3c18bce6a0a02e0d471ac2ffc4eaa25766220018ceeeddd89e2027f4a04&q=75" alt="张荣恭选后赴京会宋涛 宋涛重申统一张荣恭强调和平"></div><p align="center"><em>张荣恭选后赴京会宋涛 宋涛重申统一张荣恭强调和平</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9c7ef3c18bce6a0a02e0d471ac2ffc4eaa25766220018ceeeddd89e2027f4a04?w=800&ssl=1&quality=75" alt="张荣恭选后赴京会宋涛 宋涛重申统一张荣恭强调和平"></div><p align="center"><em>张荣恭选后赴京会宋涛 宋涛重申统一张荣恭强调和平</em></p>
 
 大陆国台办发言人陈斌华星期三（12月16日）在例行新闻发布会上称，翔安机场通航后将进一步造福厦门、金门两地，便利民众出行，促进地区发展，是增进金门民众利益福祉的好事。
 
-陈华斌表示，大陆支持金门共用翔安机场，为金门民众带来利好。翔安机场已预留金门专用航站楼用地，厦金大桥也预留了金门跨海通道接口。“一个机场、两地共用”的厦金合作共建共用基础设施新模式即将开启。
+陈斌华表示，大陆支持金门共用翔安机场，为金门民众带来利好。翔安机场已预留金门专用航站楼用地，厦金大桥也预留了金门跨海通道接口。“一个机场、两地共用”的厦金合作共建共用基础设施新模式即将开启。
 
 標籤：国台办、厦门、金门、机场
 
@@ -488,35 +518,39 @@
 
 厦航订购50架客机 波音获近10年来最大中国订单
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10429c57194a495b9442edfa3bb94938b457da464eec825b1e90069b79eb8cdd&q=75" alt="厦航订购50架客机 波音获近10年来最大中国订单"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/10429c57194a495b9442edfa3bb94938b457da464eec825b1e90069b79eb8cdd?w=800&ssl=1&quality=75" alt="厦航订购50架客机 波音获近10年来最大中国订单"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcdacdaff54ab846f663519471a21d6ea322909733da3591330997c43172b5cf4&q=75" alt="特朗普预计中国将添购250架波音飞机"></div><p align="center"><em>特朗普预计中国将添购250架波音飞机</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cdacdaff54ab846f663519471a21d6ea322909733da3591330997c43172b5cf4?w=800&ssl=1&quality=75" alt="特朗普预计中国将添购250架波音飞机"></div><p align="center"><em>特朗普预计中国将添购250架波音飞机</em></p>
 
 自2017年以来，受中美贸易紧张局势影响，波音几乎无法从全球第二大航空市场中国获得新订单，但仍在交付此前订单中的飞机。
 
 今年5月，特朗普与习近平在北京举行峰会期间，中国承诺购买200架波音客机。
 
+特朗普为习近平设私人晚宴 持续两个半小时后结束
+
 標籤：波音公司、中美关系
 
 
 ---
-### 特朗普为习近平设私人晚宴 持续近三小时
+### 特朗普为习近平设私人晚宴 持续两个半小时后结束
 
 *2026-12-16 10:29｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F80a9d7122526439f5b00f4cb118fb596e06e1fd815603d45b7790bf3924712df%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="在美国迈阿密举行的二十国集团（G20）峰会结束后，美国总统特朗普当地时间星期二（12月15日）晚设私人晚宴款待中国国家主席习近平。习近平抵达多拉尔度假村参加晚宴时，受到特朗普迎接。 （路透社）"></div><p align="center"><em>在美国迈阿密举行的二十国集团（G20）峰会结束后，美国总统特朗普当地时间星期二（12月15日）晚设私人晚宴款待中国国家主席习近平。习近平抵达多拉尔度假村参加晚宴时，受到特朗普迎接。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/80a9d7122526439f5b00f4cb118fb596e06e1fd815603d45b7790bf3924712df?w=800&ssl=1&quality=75" alt="在美国迈阿密举行的二十国集团（G20）峰会结束后，美国总统特朗普当地时间星期二（12月15日）晚设私人晚宴款待中国国家主席习近平。习近平（左）抵达多拉尔度假村参加晚宴时，受到特朗普迎接。 （路透社）"></div><p align="center"><em>在美国迈阿密举行的二十国集团（G20）峰会结束后，美国总统特朗普当地时间星期二（12月15日）晚设私人晚宴款待中国国家主席习近平。习近平（左）抵达多拉尔度假村参加晚宴时，受到特朗普迎接。 （路透社）</em></p>
 
-在美国迈阿密举行的二十国集团（G20）峰会结束后，美国总统特朗普当地时间星期二（12月15日）晚设私人晚宴款待中国国家主席习近平。晚宴持续近三个小时后结束。
+在美国迈阿密举行的二十国集团（G20）峰会结束后，美国总统特朗普当地时间星期二（12月15日）晚设私人晚宴款待中国国家主席习近平。晚宴持续两个半小时后结束。
 
 据彭博社报道，当习近平抵达多拉尔度假村参加晚宴时，特朗普热情迎接习近平，拍了拍他的后背，并称他为“我的朋友”。
+
+一名白宫官员透露，两人共进晚餐两个半小时多一点，之后特朗普冒雨离开。目前尚无关于他们谈话内容的任何消息。
 
 此次G20峰会是两人今年的第四次双边会晤，如此频繁的高层外交接触，凸显特朗普及其幕僚如何将美中关系置于优先地位，这一点在他的出访日程中也有所体现。特朗普此前在5月对中国进行国事访问，并于9月在白宫接待习近平夫妇 。上个月，两人又在中国深圳再次会面。预计此次G20将是他们今年的最后一次会晤。
 
 在G20峰会期间，习近平经常出现在特朗普身旁。星期一（12月14日）的集体合影中，习近平站在特朗普身侧；随后在峰会两天的全体会议上，他都坐在特朗普旁边。星期一的G20晚宴上，习近平也坐在特朗普身旁。
 
-尽管两人都试图展现出融洽，但美中关系仍高度紧张，包括在贸易、台湾和人工智能（AI）等问题上。
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb?w=800&ssl=1&quality=75" alt="G20领导人大合影暗藏玄机 特朗普让习近平成全场焦点"></div><p align="center"><em>G20领导人大合影暗藏玄机 特朗普让习近平成全场焦点</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb&q=75" alt="G20领导人大合影暗藏玄机 特朗普让习近平成全场焦点"></div><p align="center"><em>G20领导人大合影暗藏玄机 特朗普让习近平成全场焦点</em></p>
+尽管两人都试图展现出融洽，但美中关系仍高度紧张，包括在贸易、台湾和人工智能（AI）等问题上。
 
 美国晶片巨头英伟达首席执行官黄仁勋与一名据称是中国间谍的人士之间的关系，令外界更加关注美中两国之间的间谍活动，以及双方在AI和技术进步领域争夺主导地位的竞争。
 
@@ -540,7 +574,7 @@
 
 *2026-12-16 10:27｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c40dfeca99bd870b009ff974e3bd069c292807ba700511b5d2b1ae8a3da38a5%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席习近平（左）当地时间星期二（12月15日）在二十国集团（G20）领导人迈阿密峰会第三阶段会议发表讲话，聚焦创新议题。 （法新社）"></div><p align="center"><em>中国国家主席习近平（左）当地时间星期二（12月15日）在二十国集团（G20）领导人迈阿密峰会第三阶段会议发表讲话，聚焦创新议题。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c40dfeca99bd870b009ff974e3bd069c292807ba700511b5d2b1ae8a3da38a5?w=800&ssl=1&quality=75" alt="中国国家主席习近平（左）当地时间星期二（12月15日）在二十国集团（G20）领导人迈阿密峰会第三阶段会议发表讲话，聚焦创新议题。 （法新社）"></div><p align="center"><em>中国国家主席习近平（左）当地时间星期二（12月15日）在二十国集团（G20）领导人迈阿密峰会第三阶段会议发表讲话，聚焦创新议题。 （法新社）</em></p>
 
 中国国家主席习近平强调，不管是人工智能（AI）还是超级智能（SI），都应该秉持以人为本、向上向善理念，确保其始终成为人类的可控可信工具，始终有利于生产力发展和社会进步，始终有利于提高人民生活水平，始终有利于世界和平稳定。
 
@@ -552,9 +586,9 @@
 
 习近平并呼吁各国开展有利于支持创新的国际合作。秉持人类命运共同体理念，以平等开放、兼容并蓄的胸怀，构建科技创新伙伴关系，特别是帮助发展中国家提高创新能力，避免在创新领域出现强者愈强、弱者愈弱的马太效应（Matthew Effect）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffeb55ba9e1e4268e7877bcc601da0f4048c877e9b062d0ca2774b52f4bd413bf&q=75" alt="习特G20峰会关税立场相左 分析：双方仍有动力维持密切互动"></div><p align="center"><em>习特G20峰会关税立场相左 分析：双方仍有动力维持密切互动</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/feb55ba9e1e4268e7877bcc601da0f4048c877e9b062d0ca2774b52f4bd413bf?w=800&ssl=1&quality=75" alt="习特G20峰会关税立场相左 分析：双方仍有动力维持密切互动"></div><p align="center"><em>习特G20峰会关税立场相左 分析：双方仍有动力维持密切互动</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5796c9648de4c5e9c9a10e0328d1fad6a984d3c0908690559c2c6c32e7bb1fc3&q=75" alt="中美元首会晤在即 两国AI对话据报陷入停滞"></div><p align="center"><em>中美元首会晤在即 两国AI对话据报陷入停滞</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5796c9648de4c5e9c9a10e0328d1fad6a984d3c0908690559c2c6c32e7bb1fc3?w=800&ssl=1&quality=75" alt="中美元首会晤在即 两国AI对话据报陷入停滞"></div><p align="center"><em>中美元首会晤在即 两国AI对话据报陷入停滞</em></p>
 
 在2024年G20领导人里约热内卢峰会上，中国同巴西、南非、非洲联盟共同提出“开放科学国际合作倡议”。为此，中国牵头建立开放科学国际合作行动计划秘书处，并已经向全球开放共享“中国天眼”“奋斗者”号深潜器等系列重大科研基础设施。
 
@@ -564,7 +598,7 @@
 
 习近平并呼吁各国坚定合作信心，坚持互利共赢，让智能技术安全、可靠、普惠，更好造福全人类。
 
-习近平指出，自己在G20领导人里约热内卢峰会上说过，人工智能不能成为“富国和富人的游戏”，“我们是这么说的，也是这么做的”。今年，中国发起成立世界人工智能合作组织，还将建设“新兴技术治理联合研究中心”，欢迎G20成员积极参与。
+习近平指出，自己在G20领导人里约热内卢峰会上说过，人工智能不能成为“富国和富人的游戏”，“我们是这么说的，也是这么做的”。今年，中国发起成立世界人工智能合作组织（WAICO），还将建设“新兴技术治理联合研究中心”，欢迎G20成员积极参与。
 
 標籤：习近平、人工智能、二十国集团（G20）峰会
 
@@ -574,7 +608,7 @@
 
 *2026-12-16 09:44｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4ab3e73f6635687e1893110c4e9e21724da90b590dd75ec19573a60b9bbdbc1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="韩国总统李在明（右三）在美国迈阿密举行的二十国集团（G20）峰会期间，与中国国家主席习近平（左三）单独会面约16分钟。李在明会后称，韩中两国作为近邻，能够如此频繁会晤、坦诚交流，是两国关系全面恢复的重要成果。 （取自李在明X账号）"></div><p align="center"><em>韩国总统李在明（右三）在美国迈阿密举行的二十国集团（G20）峰会期间，与中国国家主席习近平（左三）单独会面约16分钟。李在明会后称，韩中两国作为近邻，能够如此频繁会晤、坦诚交流，是两国关系全面恢复的重要成果。 （取自李在明X账号）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d4ab3e73f6635687e1893110c4e9e21724da90b590dd75ec19573a60b9bbdbc1?w=800&ssl=1&quality=75" alt="韩国总统李在明（右三）在美国迈阿密举行的二十国集团（G20）峰会期间，与中国国家主席习近平（左三）单独会面约16分钟。李在明会后称，韩中两国作为近邻，能够如此频繁会晤、坦诚交流，是两国关系全面恢复的重要成果。 （取自李在明X账号）"></div><p align="center"><em>韩国总统李在明（右三）在美国迈阿密举行的二十国集团（G20）峰会期间，与中国国家主席习近平（左三）单独会面约16分钟。李在明会后称，韩中两国作为近邻，能够如此频繁会晤、坦诚交流，是两国关系全面恢复的重要成果。 （取自李在明X账号）</em></p>
 
 韩国总统李在明在美国迈阿密举行的二十国集团（G20）峰会期间，与中国国家主席习近平单独会面约16分钟。李在明会后称，韩中两国作为近邻，能够如此频繁会晤、坦诚交流，是两国关系全面恢复的重要成果。
 
@@ -585,6 +619,10 @@
 李在明称，维护朝鲜半岛及东北亚地区和平稳定对韩中关系持续发展至关重要，希望中国继续为实现半岛和平共处发挥建设性作用。
 
 报道称，双方一致同意以明年韩中建交35周年为契机，进一步加强各领域交流，推动双边关系迈上新台阶。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9212eb7c798157337e8477b65731168b9d6c764507dc507537e70428905738d9?w=800&ssl=1&quality=75" alt="下午察：“限韩令”十年，韩流归来还有多远？"></div><p align="center"><em>下午察：“限韩令”十年，韩流归来还有多远？</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c3944e39b2ee41a76b2ae3db11948b750d66c0a493b3e8e7218d46bede64fb40?w=800&ssl=1&quality=75" alt="习近平会李在明提文化交流 十年“限韩令”或松绑"></div><p align="center"><em>习近平会李在明提文化交流 十年“限韩令”或松绑</em></p>
 
 李在明会后在社媒X发文称，当前朝鲜半岛周边主要国家间对话日益活跃，正是推动半岛局势向好发展的良机。他还说，韩中两国作为近邻，能够如此频繁会晤、坦诚交流，是两国关系全面恢复的重要成果。
 
@@ -598,7 +636,7 @@
 
 *2026-12-16 09:31｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcdea5941466decc1f3e57cb1d4f3cd03e70314c71e566d5f296af65910f75a77%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席习近平（左）与今年2月上任的荷兰首相杰滕（Rob Jetten），在美国迈阿密举行的二十国集团（G20）峰会期间首次面对面交流，谈及贸易关系和半导体产业等议题。 （取自杰滕X账号）"></div><p align="center"><em>中国国家主席习近平（左）与今年2月上任的荷兰首相杰滕（Rob Jetten），在美国迈阿密举行的二十国集团（G20）峰会期间首次面对面交流，谈及贸易关系和半导体产业等议题。 （取自杰滕X账号）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cdea5941466decc1f3e57cb1d4f3cd03e70314c71e566d5f296af65910f75a77?w=800&ssl=1&quality=75" alt="中国国家主席习近平（左）与今年2月上任的荷兰首相杰滕（Rob Jetten），在美国迈阿密举行的二十国集团（G20）峰会期间首次面对面交流，谈及贸易关系和半导体产业等议题。 （取自杰滕X账号）"></div><p align="center"><em>中国国家主席习近平（左）与今年2月上任的荷兰首相杰滕（Rob Jetten），在美国迈阿密举行的二十国集团（G20）峰会期间首次面对面交流，谈及贸易关系和半导体产业等议题。 （取自杰滕X账号）</em></p>
 
 中国国家主席习近平与今年2月上任的荷兰首相杰滕（Rob Jetten），在美国迈阿密举行的二十国集团（G20）峰会期间首次面对面交流，谈及贸易关系和半导体产业等议题。
 
@@ -606,15 +644,19 @@
 
 杰滕没有透露双方交流了多长时间，但提到明年两国将迎来建交55周年，并感谢习近平邀请他明年访问中国。中国方面则暂未发布习近平与杰滕交流的相关消息。
 
-香港《南华早报》7月引述两名知情人士报道，杰滕预料明年春季访问中国，这将是杰滕上任后首次访问北京，也是自去年安世半导体事件导致中荷双边关系趋于紧张后，荷兰首相首次出访北京。
+香港《南华早报》7月引述两名知情人士报道，杰滕预料明年春季访问中国。这将是杰滕上任后首次访问北京，也是自去年安世半导体事件导致中荷双边关系趋于紧张后，荷兰首相首次出访北京。
 
 夹在中美之间的荷兰，正试图在维护对华经贸关系与回应美国安全诉求之间寻求平衡。
 
-去年9月，荷兰政府干预中国闻泰科技旗下安世半导体（Nexperia）的经营管理，引发中荷经贸摩擦，并波及全球汽车晶片供应链；今年7月，荷兰外贸大臣访华，释放希望结束双方经贸摩擦的信号。但今年11月12日，荷兰法院已下令采取额外措施，限制闻泰科技对安世半导体的干预。目前相关各方在中国和荷兰仍有多项诉讼。
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b123d6bc5f904e1fd43d8db7a3684c0222372ef3f7b05b35416a91ecb1a7953e?w=800&ssl=1&quality=75" alt="王毅：希望荷兰为中企提供公平透明可预期营商环境"></div><p align="center"><em>王毅：希望荷兰为中企提供公平透明可预期营商环境</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8830dc5dca2c11e6bf1b711d1c969778b33514b78ae05c69d8d58b7982116e1?w=800&ssl=1&quality=75" alt="港媒：荷兰首相杰滕料明年春季访问中国"></div><p align="center"><em>港媒：荷兰首相杰滕料明年春季访问中国</em></p>
+
+去年9月，荷兰政府干预中国闻泰科技旗下安世半导体（Nexperia）的经营管理，引发中荷经贸摩擦，并波及全球汽车晶片供应链。今年7月，荷兰外贸大臣访华，释放希望结束双方经贸摩擦的信号。但今年11月12日，荷兰法院已下令采取额外措施，限制闻泰科技对安世半导体的干预。目前相关各方在中国和荷兰仍有多项诉讼。
 
 此外，中荷之间也在台湾问题上出现摩擦。今年6月，解放军东部战区通报，5月27日以来，荷兰“德鲁伊特”号护卫舰舰载直升机非法侵闯西沙领空，接续过航台湾海峡。东部战区组织海空兵力对荷舰过航行动全程跟监警戒，有效应对处置。荷兰方面受询时坚持，军舰在国际水域且遵循国际法航行。
 
-中国外交部长王毅11月与荷兰外长贝伦德森会谈时指出，中国愿同荷兰以合作促进共赢，以对话增进理解，强调台湾问题是中国核心利益，希望并相信荷方将以实际行动恪守一个中国原则，维护好中荷关系政治基础。
+中国外交部长王毅11月与荷兰外长贝伦德森会谈时指出，中国愿同荷兰以合作促进共赢，以对话增进理解，强调台湾问题是中国核心利益，希望并相信荷方将以实际行动恪守“一个中国”原则，维护好中荷关系政治基础。
 
 標籤：习近平、荷兰、二十国集团（G20）、二十国集团（G20）峰会、中国
 
@@ -624,7 +666,7 @@
 
 *2026-12-16 09:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2ce8d803de865def8f51c0be29547d7491eeab533a911e1b2bef1fc4b3cfabd6%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席习近平（右一背对镜头者）和日本首相高市早苗（右二），当地时间星期二（12月15日）在二十国集团（G20）峰会间隙交谈了约90秒。这是去年11月高市发表“台湾有事论”、导致中日关系跌入低谷以来，两国领导人持续时间最长的一次公开交谈。右三是中国外长王毅。 （CNBC直播视频截图）"></div><p align="center"><em>中国国家主席习近平（右一背对镜头者）和日本首相高市早苗（右二），当地时间星期二（12月15日）在二十国集团（G20）峰会间隙交谈了约90秒。这是去年11月高市发表“台湾有事论”、导致中日关系跌入低谷以来，两国领导人持续时间最长的一次公开交谈。右三是中国外长王毅。 （CNBC直播视频截图）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2ce8d803de865def8f51c0be29547d7491eeab533a911e1b2bef1fc4b3cfabd6?w=800&ssl=1&quality=75" alt="中国国家主席习近平（右一背对镜头者）和日本首相高市早苗（右二），当地时间星期二（12月15日）在二十国集团（G20）峰会间隙交谈了约90秒。这是去年11月高市发表“台湾有事论”、导致中日关系跌入低谷以来，两国领导人持续时间最长的一次公开交谈。右三是中国外长王毅。 （CNBC直播视频截图）"></div><p align="center"><em>中国国家主席习近平（右一背对镜头者）和日本首相高市早苗（右二），当地时间星期二（12月15日）在二十国集团（G20）峰会间隙交谈了约90秒。这是去年11月高市发表“台湾有事论”、导致中日关系跌入低谷以来，两国领导人持续时间最长的一次公开交谈。右三是中国外长王毅。 （CNBC直播视频截图）</em></p>
 
 中国国家主席习近平和日本首相高市早苗，本周在二十国集团（G20）峰会间隙交谈了约90秒。这是去年11月高市发表“台湾有事论”、导致中日关系跌入低谷以来，两国领导人持续时间最长的一次公开交谈。
 
@@ -636,9 +678,9 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 中国甘肃省会宁县星期一（14日）清晨发生5.8级地震，造成62人遇难。高市早苗说：“今天上午在全体会议开始前，我询问了地震救援工作的进展和当前灾情，并询问中方是否需要日本提供援助。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa572d75cde0c95dd7ae21a98fe5b9abf68626394bfcce499cc333bd8f685e561&q=75" alt="高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满"></div><p align="center"><em>高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a572d75cde0c95dd7ae21a98fe5b9abf68626394bfcce499cc333bd8f685e561?w=800&ssl=1&quality=75" alt="高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满"></div><p align="center"><em>高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6cedd6776d7f26f11a79faeb893acfc71ada268fc283aa8f5dc1acdf62616314&q=75" alt="高市早苗G20峰会期间主动跟习近平握手"></div><p align="center"><em>高市早苗G20峰会期间主动跟习近平握手</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6cedd6776d7f26f11a79faeb893acfc71ada268fc283aa8f5dc1acdf62616314?w=800&ssl=1&quality=75" alt="高市早苗G20峰会期间主动跟习近平握手"></div><p align="center"><em>高市早苗G20峰会期间主动跟习近平握手</em></p>
 
 高市早苗没有说明习近平是否对日本的援助提议作出肯定答复。她说：“我们（日本）将继续致力于与中国建立建设性的稳定关系。”
 
@@ -658,43 +700,35 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 
 ---
-### 习近平会卢拉 全球前两大稀土储量国提深化关键矿产合作
+### 李在明星期五会特朗普 料聚焦核潜艇与对美投资
 
-*2026-12-16 08:52｜联合早报*
+*2026-12-16 11:39｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff89e59cc7a21373070119a529e9f533763a3cf7c74086911200786893b4d850b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="当地时间星期二（12月15日）下午，中国国家主席习近平（右中）在美国迈阿密出席二十国集团（G20）峰会期间，会见巴西总统卢拉（左中）。 （取自中国外交部网站）"></div><p align="center"><em>当地时间星期二（12月15日）下午，中国国家主席习近平（右中）在美国迈阿密出席二十国集团（G20）峰会期间，会见巴西总统卢拉（左中）。 （取自中国外交部网站）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ee1b931ccbb3663113e8dd63d16d200ea279cc3db3211b00796e528853318def?w=800&ssl=1&quality=75" alt="图为11月19日，在中国深圳举行的亚太经济合作组织（APEC）峰会期间，美国总统特朗普（前排左）与韩国总统李在明（前排右）握手。他们身后是加拿大总理卡尼（左）和澳大利亚总理阿尔巴尼斯。 （路透社档案照）"></div><p align="center"><em>图为11月19日，在中国深圳举行的亚太经济合作组织（APEC）峰会期间，美国总统特朗普（前排左）与韩国总统李在明（前排右）握手。他们身后是加拿大总理卡尼（左）和澳大利亚总理阿尔巴尼斯。 （路透社档案照）</em></p>
 
-中国国家主席习近平和巴西总统卢拉，在美国迈阿密出席二十国集团（G20）峰会期间举行会谈。作为全球前两大稀土储量国家，中巴领导人均提出深化双方在关键矿产等领域合作。
+正在出席二十国集团（G20）领导人峰会的韩国总统李在明，将在访问秘鲁后，星期五重返佛罗里达州迈阿密，与美国总统特朗普举行会谈。
 
-据中国外交部网站消息，习近平当地时间星期二（12月15日）下午与卢拉会面时，再次祝贺卢拉当选连任巴西总统。
+综合路透社和韩联社报道，韩国国家安保室长魏圣洛（Wi Sung-lac）星期二（12月15日）在美国迈阿密市区的新闻中心举行记者会宣布这项安排。
 
-习近平称，中巴关系近年来实现从全面战略伙伴到命运共同体的跨越式发展，双方政治互信更加牢固，互利合作成果更加丰硕，就事关世界和平稳定的重大问题紧密协作。“巩固好、发展好中巴关系，是两国人民所盼、各自发展所需、全球南方所愿。双方要推动中巴命运共同体建设百尺竿头、更进一步，为两国全方位战略合作开辟更广阔前景。”
+这将是李在明自2025年6月就任以来，与特朗普举行的第四次双边会谈。两人上一次举行双边会谈，是今年9月李在明赴美出席联合国大会期间。
 
-习近平提到，中国愿同巴西继续发挥中巴高层协调与合作委员会、两国发展战略对接机制作用，共同推动落实一批管长远、管方向的制度性安排，深化人工智能、关键矿产、卫星通信、金融等重点合作。
+魏圣洛说，两国领导人将以此前积累的合作成果为基础，推动韩美同盟朝着更加坚实、互惠的方向发展，并在经济、安全等各领域取得两国民众切实有感的成果。双方也将就维护朝鲜半岛和平稳定的合作方案交换意见。
 
-习近平说：“中巴关系具有全球性、战略性、长远性，双方要继续坚定站在历史正确一边，共同践行真正的多边主义，为维护广大发展中国家共同利益发挥更大作用，推动构建更加公正合理的全球治理体系。”
+首尔预计将在这次会晤中，敦促美国加快推进建造核动力潜艇的计划；2025年11月发布的联合情况说明书显示，华盛顿已批准韩国建造核动力潜艇的计划。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F52c3b55c118c560a8ba4b36dfa34ef38d1b99bb9d80b31d6874a3eaab3426ba2&q=75" alt="习近平祝贺卢拉当选连任巴西总统"></div><p align="center"><em>习近平祝贺卢拉当选连任巴西总统</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c9672a85dc00209599f6f796753177cfc3507f0736535d1adb7b6060cbc1ebd4?w=800&ssl=1&quality=75" alt="李在明提议停止核开发 朝鲜宣布加快扩核酝酿重大举措"></div><p align="center"><em>李在明提议停止核开发 朝鲜宣布加快扩核酝酿重大举措</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2eebba8f886f2cb486d70f17969e095acae99841fcf99d97573cc4e1a60e0037&q=75" alt="特朗普言行持续考验全球秩序 习近平与巴西总统通电话"></div><p align="center"><em>特朗普言行持续考验全球秩序 习近平与巴西总统通电话</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/013abd868acfc51c3fb80bc8fc752b7550d71423b4e374df3ba81f27b3fe246e?w=800&ssl=1&quality=75" alt="曾贬低新加坡韩俊镐任部长 争议人事任命与司法弹劾令李在明支持率创新低"></div><p align="center"><em>曾贬低新加坡韩俊镐任部长 争议人事任命与司法弹劾令李在明支持率创新低</em></p>
 
-卢拉也在社媒X发文称，2026年巴西与中国的双边贸易额将创下超1750亿美元（2276亿新元）的新高。“我强调了巴西希望在贸易、投资、关键矿产、人工智能、科技及卫生等领域深化与中国的关系。”
+魏圣洛上星期说，双方已同意重启关于潜艇以及铀浓缩和后处理的谈判。李在明在接受CNBC采访时也说，尽管谈判停滞了数月，但他预计会谈将“很快”得出结果。
 
-卢拉说，他还和习近平谈及11月在深圳举行的中美俄三方会晤，一致认为大国之间开展对话对于寻求解决当前世界冲突至关重要。
+双方也预计会谈论韩国希望从驻韩美军联合部队收回战时作战指挥权（OPCON）的议题。据韩国媒体报道，两国防长星期二已在华盛顿就这一问题进行了讨论。
 
-卢拉也表达了对今年早些时候在中国成立的“世界人工智能合作组织”（WAICO）的支持。WAICO总部位于上海，是北京方面为塑造全球人工智能发展与标准、抵御美国在人工智能领域影响所做努力的核心措施。
+此外，特朗普热衷于让韩日两国投资阿拉斯加的一个液化天然气项目，并在星期二的G20峰会上，当着李在明和日本首相高市早苗的面提及这个项目。首尔方面曾指出，仅同意评估这个项目，并强调任何投资都必须具备商业可行性。
 
-卢拉还确认将出席2027年在中国举行的金砖国家峰会，两国政府正探讨在峰会期间安排一次由商界代表团陪同的双边访问。
+在迈阿密G20峰会间隙，李在明也与英国首相伯纳姆举行了首次峰会。根据李在明在社交平台X上的贴文，双方同意加快推进升级版韩英自由贸易协定的生效，并扩大在人工智能和量子技术方面的合作。
 
-彭博社报道指出，对巴西而言，此次接触体现卢拉在与美国总统特朗普关系紧张的情况下，努力实现经济多元化，减少对美国的依赖。任何在关键矿产的重大发展都可能具有额外的地缘政治意义，因为巴西拥有仅次于中国的世界第二大稀土储量，而美国及伙伴国家正在竞相建立独立于北京的供应链。
-
-中国是巴西迄今为止最大的贸易伙伴，以及这个拉丁美洲最大经济体农产品出口的主要买家。
-
-去年，巴西供应了中国近四分之三的大豆进口，同时也是中国石油和铁矿石的主要来源国，这有助北京降低受中美贸易摩擦影响的风险。比亚迪等中国企业也向巴西制造业、能源等关键产业投入大量资金，每天都有大量中国制造的消费品进入巴西。
-
-自2023年卢拉重返执政以来，习近平一直与他保持着密切联系，在推动发展中国家拥有更大全球事务话语权的努力中找到了合作伙伴。两位领导人一直倡导“多极世界秩序”以及金砖国家的扩大。中巴都是金砖国家的创始成员，北京方面将这视为制衡西方主导机构的重要力量。
-
-標籤：习近平、巴西、中国、中国政治、稀土
+標籤：韩国、美国、韩美关系、李在明
 
 
 ---
@@ -702,7 +736,7 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 *2026-12-16 11:12｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a7b08a95bcbbf8ee70267de04bac58b6876413582efa12452fa05d404ffd44e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="图为12月15日，布宜诺斯艾利斯的阿根廷国会大厦前的行人。 （法新社）"></div><p align="center"><em>图为12月15日，布宜诺斯艾利斯的阿根廷国会大厦前的行人。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a7b08a95bcbbf8ee70267de04bac58b6876413582efa12452fa05d404ffd44e?w=800&ssl=1&quality=75" alt="图为12月15日，布宜诺斯艾利斯的阿根廷国会大厦前的行人。 （法新社）"></div><p align="center"><em>图为12月15日，布宜诺斯艾利斯的阿根廷国会大厦前的行人。 （法新社）</em></p>
 
 国际货币基金组织宣布，将根据现有融资协议，向阿根廷发放约9亿美元（约11.7亿新元）的贷款，并敦促阿根廷在条件允许时，尽快重返国际债券市场。
 
@@ -714,9 +748,9 @@ IMF将阿根廷恢复发行国际债务的预期时间从明年推迟至2028年�
 
 阿根廷明年面临300亿美元的外币债务偿还，其中约77亿美元须偿还给IMF，而IMF同期预计将向阿根廷提供17亿美元贷款。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff45b99bb1322f30ac51beb996d6b56c4efea6ab5c899a33d662a30e7f5e7478b&q=75" alt="国际特稿：特朗普掌舵G20 美国能否主导多边新秩序？"></div><p align="center"><em>国际特稿：特朗普掌舵G20 美国能否主导多边新秩序？</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f45b99bb1322f30ac51beb996d6b56c4efea6ab5c899a33d662a30e7f5e7478b?w=800&ssl=1&quality=75" alt="国际特稿：特朗普掌舵G20 美国能否主导多边新秩序？"></div><p align="center"><em>国际特稿：特朗普掌舵G20 美国能否主导多边新秩序？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff62ab4cec8ee3250469ada1b5f607f4884c16ac0820dac7eaf01b5a2116cc537&q=75" alt="打破惯例 特朗普G20峰会未邀IMF与世行掌门人"></div><p align="center"><em>打破惯例 特朗普G20峰会未邀IMF与世行掌门人</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f62ab4cec8ee3250469ada1b5f607f4884c16ac0820dac7eaf01b5a2116cc537?w=800&ssl=1&quality=75" alt="打破惯例 特朗普G20峰会未邀IMF与世行掌门人"></div><p align="center"><em>打破惯例 特朗普G20峰会未邀IMF与世行掌门人</em></p>
 
 IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项为期四年的中期贷款机制（Extended Fund Facility）累计拨款额增至约167亿美元。这个机制在2025年4月获批时总值约200亿美元，其中近60％资金已预先拨出。
 
@@ -734,7 +768,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 *2026-12-16 09:44｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fda73dd61d12f63aaae42a2cc59a5857ea15478423c3cb976e11b714e4968931a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄仁勋上星期四（12月10日）出席众议院情报委员会闭门听证会。 （路透社档案照片）"></div><p align="center"><em>黄仁勋上星期四（12月10日）出席众议院情报委员会闭门听证会。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/da73dd61d12f63aaae42a2cc59a5857ea15478423c3cb976e11b714e4968931a?w=800&ssl=1&quality=75" alt="黄仁勋上星期四（12月10日）出席众议院情报委员会闭门听证会。 （路透社档案照片）"></div><p align="center"><em>黄仁勋上星期四（12月10日）出席众议院情报委员会闭门听证会。 （路透社档案照片）</em></p>
 
 美国《纽约时报》报道，英伟达首席执行官黄仁勋在上星期的国会闭门听证会上承认，曾与除中国女商人黄乐之外的其他外国女性发生性关系，包括至少一名身在台湾的女性。这引发国会议员对国家安全风险，以及他是否向国会撒谎的担忧。
 
@@ -748,7 +782,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51d11d3271928a5cb82a491f76f8231e0b65769f6ae20bf100c77bdec97bd687&q=75" alt="消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席"></div><p align="center"><em>消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef3d4d9af617f46c22bb7b7137f5c30a9a4b1f5931c93abc3eaf923f4ecc6304&q=75" alt="黄仁勋承诺调整供货模式以防晶片流入中国 但被批为时已晚"></div><p align="center"><em>黄仁勋承诺调整供货模式以防晶片流入中国 但被批为时已晚</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef3d4d9af617f46c22bb7b7137f5c30a9a4b1f5931c93abc3eaf923f4ecc6304?w=800&ssl=1&quality=75" alt="黄仁勋承诺调整供货模式以防晶片流入中国 但被批为时已晚"></div><p align="center"><em>黄仁勋承诺调整供货模式以防晶片流入中国 但被批为时已晚</em></p>
 
 黄仁勋的发言人费舍尔（John Fisher）则辩称，他的证词前后一致，暗示其他关系发生在2023年之前。
 
@@ -764,7 +798,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 *2026-12-16 09:18｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6011d76c33737637420e1624a5ae169e77a36a7a2fe14fdedc9171c5f7c31f9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="纽约当局认为，与乘客能够钻过或跳过的现有旋转闸门相比，更现代化的检票闸门更难绕过。 （路透社）"></div><p align="center"><em>纽约当局认为，与乘客能够钻过或跳过的现有旋转闸门相比，更现代化的检票闸门更难绕过。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6011d76c33737637420e1624a5ae169e77a36a7a2fe14fdedc9171c5f7c31f9?w=800&ssl=1&quality=75" alt="纽约当局认为，与乘客能够钻过或跳过的现有旋转闸门相比，更现代化的检票闸门更难绕过。 （路透社）"></div><p align="center"><em>纽约当局认为，与乘客能够钻过或跳过的现有旋转闸门相比，更现代化的检票闸门更难绕过。 （路透社）</em></p>
 
 华裔厨师梁杰财在纽约地铁站内遭殴打致死，引发公众对公共交通系统安全的忧虑。纽约官员宣布，将在全市更多地铁站安装新式检票闸门，减少逃票的情况，改善地铁系统整体安全环境。
 
@@ -776,9 +810,9 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 当局长期以来将地铁逃票视为顽固问题，认为这在地铁系统内营造出一种“无法无天”的氛围。根据监控录像，梁杰财案的三名涉案青少年，最初在布鲁克林区乘车时就没有付费。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd8aaf2c47ec5a9feef66d5753419af558fa3dac5b72b580a7167d75c0c9fdb5d&q=75" alt="梁杰财遇袭案：17岁被告不认罪 律师称少年“闹着玩”"></div><p align="center"><em>梁杰财遇袭案：17岁被告不认罪 律师称少年“闹着玩”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d8aaf2c47ec5a9feef66d5753419af558fa3dac5b72b580a7167d75c0c9fdb5d?w=800&ssl=1&quality=75" alt="梁杰财遇袭案：17岁被告不认罪 律师称少年“闹着玩”"></div><p align="center"><em>梁杰财遇袭案：17岁被告不认罪 律师称少年“闹着玩”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F00bca343a0936ba8bc0f9537b4ae5cb9424d8d29c2e428f3a066c809bdbfac03&q=75" alt="全美举行逾百场集会 悼念遇害华裔厨师"></div><p align="center"><em>全美举行逾百场集会 悼念遇害华裔厨师</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/00bca343a0936ba8bc0f9537b4ae5cb9424d8d29c2e428f3a066c809bdbfac03?w=800&ssl=1&quality=75" alt="全美举行逾百场集会 悼念遇害华裔厨师"></div><p align="center"><em>全美举行逾百场集会 悼念遇害华裔厨师</em></p>
 
 尽管城市统计数据显示，自冠病疫情最严重的时期以来，犯罪率已有所下降，霍楚尔在梁杰财命案发生后，仍在地铁系统部署了更多国民警卫队士兵，纽约市警察局也每天增派100名警员在公交系统巡逻，以缓解民众忧虑。
 
@@ -792,7 +826,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 *2026-12-16 08:45｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5144e87d40cafeeaa8c14d8e68c36788ff53cebb11064607f0bf83979cba6210%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月15日，悉尼一家沃尔沃斯（Woolworths）超市的空货架上，贴着有关网络攻击影响超市供应的告示。 （法新社）"></div><p align="center"><em>12月15日，悉尼一家沃尔沃斯（Woolworths）超市的空货架上，贴着有关网络攻击影响超市供应的告示。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5144e87d40cafeeaa8c14d8e68c36788ff53cebb11064607f0bf83979cba6210?w=800&ssl=1&quality=75" alt="12月15日，悉尼一家沃尔沃斯（Woolworths）超市的空货架上，贴着有关网络攻击影响超市供应的告示。 （法新社）"></div><p align="center"><em>12月15日，悉尼一家沃尔沃斯（Woolworths）超市的空货架上，贴着有关网络攻击影响超市供应的告示。 （法新社）</em></p>
 
 澳大利亚总理阿尔巴尼斯说，澳洲正在调查近期针对大型企业的一系列网络攻击是否由犯罪集团所为，同时强调有必要为人工智能（AI）设立强有力的安全保障。
 
@@ -804,9 +838,9 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 此前有报道称，中国的开放权重人工智能模型可能被用于网络攻击。当被问及澳洲是否会向北京寻求安全保障时，阿尔巴尼斯说，区分中国政府与在中国开发的人工智能模型非常重要，“你必须区分已开发的系统以及谁在使用它们”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd34e9c0161e00afde5b4f183cc2a885b83b5789ebda92846b81142d0a3ba6a5&q=75" alt="AI技术加微软漏洞 美国至少80政府机构遭遇网攻"></div><p align="center"><em>AI技术加微软漏洞 美国至少80政府机构遭遇网攻</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd34e9c0161e00afde5b4f183cc2a885b83b5789ebda92846b81142d0a3ba6a5?w=800&ssl=1&quality=75" alt="AI技术加微软漏洞 美国至少80政府机构遭遇网攻"></div><p align="center"><em>AI技术加微软漏洞 美国至少80政府机构遭遇网攻</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5970ff66bd6e96bd41d36533b446785e4fadc25c53038cbd0fdcfedd9b6d72cb&q=75" alt="G20多国领袖吁监管AI 英国拟促中美达成安全协议"></div><p align="center"><em>G20多国领袖吁监管AI 英国拟促中美达成安全协议</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5970ff66bd6e96bd41d36533b446785e4fadc25c53038cbd0fdcfedd9b6d72cb?w=800&ssl=1&quality=75" alt="G20多国领袖吁监管AI 英国拟促中美达成安全协议"></div><p align="center"><em>G20多国领袖吁监管AI 英国拟促中美达成安全协议</em></p>
 
 阿尔巴尼斯上周末会见了美国人工智能公司的高管，并强调必须维持人类对这项快速发展技术的控制权。不过，他并未说明政府是否会与中国人工智能企业接触。
 
@@ -824,7 +858,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 *2026-12-16 08:27｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe04eacb1f5ec42984dac49b6e844fd4d13c9c46824fed40540f2f281399eeef9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国加州警方在一辆被弃置的U-Haul租赁搬家卡车中，找到15具放置在殓尸箱内的遗体。 （彭博社档案照片）"></div><p align="center"><em>美国加州警方在一辆被弃置的U-Haul租赁搬家卡车中，找到15具放置在殓尸箱内的遗体。 （彭博社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e04eacb1f5ec42984dac49b6e844fd4d13c9c46824fed40540f2f281399eeef9?w=800&ssl=1&quality=75" alt="美国加州警方在一辆被弃置的U-Haul租赁搬家卡车中，找到15具放置在殓尸箱内的遗体。 （彭博社档案照片）"></div><p align="center"><em>美国加州警方在一辆被弃置的U-Haul租赁搬家卡车中，找到15具放置在殓尸箱内的遗体。 （彭博社档案照片）</em></p>
 
 美国加利福尼亚州一辆失窃的租用卡车，在引擎未熄的情况下被弃置在小巷里，而车厢内竟发现15具遗体。警方正在调查这起离奇案件。
 
@@ -836,9 +870,9 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 托伦斯警察局星期一在脸书专页发表声明说，托伦斯警察局正继续与洛杉矶县法医部门密切合作，积极进行调查。声明指出，法医部门正在努力确认这15名死者的身份并与家属取得联络。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F45bb399b065d6d3ef6476df5faed341c95fa271e0594502c78d59ef31120b962&q=75" alt="女建筑师西班牙遇害案最终验尸报告：全身37处伤 死于低血容量性休克"></div><p align="center"><em>女建筑师西班牙遇害案最终验尸报告：全身37处伤 死于低血容量性休克</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/45bb399b065d6d3ef6476df5faed341c95fa271e0594502c78d59ef31120b962?w=800&ssl=1&quality=75" alt="女建筑师西班牙遇害案最终验尸报告：全身37处伤 死于低血容量性休克"></div><p align="center"><em>女建筑师西班牙遇害案最终验尸报告：全身37处伤 死于低血容量性休克</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc18c2aff5e7a1458887811c356cc5e41d693f51e2ea96920b8e161ad6529418e&q=75" alt="泰国芭堤雅少女遭杀害藏尸 父亲出庭求公道"></div><p align="center"><em>泰国芭堤雅少女遭杀害藏尸 父亲出庭求公道</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c18c2aff5e7a1458887811c356cc5e41d693f51e2ea96920b8e161ad6529418e?w=800&ssl=1&quality=75" alt="泰国芭堤雅少女遭杀害藏尸 父亲出庭求公道"></div><p align="center"><em>泰国芭堤雅少女遭杀害藏尸 父亲出庭求公道</em></p>
 
 警方表示，现阶段没有迹象显示这些死亡涉及他杀。
 
@@ -858,7 +892,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 *2026-12-16 08:06｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F052c614bb3f94af938b5e7861624269297e1ba0e4c26450c117214f8334db9f2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="图为12月14日，美国总统特朗普（左）与贸易代表格里尔（右）在二十国集团（G20）领导人峰会期间，出席一场与印度签署贸易协议的双边会谈。 （法新社）"></div><p align="center"><em>图为12月14日，美国总统特朗普（左）与贸易代表格里尔（右）在二十国集团（G20）领导人峰会期间，出席一场与印度签署贸易协议的双边会谈。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/052c614bb3f94af938b5e7861624269297e1ba0e4c26450c117214f8334db9f2?w=800&ssl=1&quality=75" alt="图为12月14日，美国总统特朗普（左）与贸易代表格里尔（右）在二十国集团（G20）领导人峰会期间，出席一场与印度签署贸易协议的双边会谈。 （法新社）"></div><p align="center"><em>图为12月14日，美国总统特朗普（左）与贸易代表格里尔（右）在二十国集团（G20）领导人峰会期间，出席一场与印度签署贸易协议的双边会谈。 （法新社）</em></p>
 
 加拿大、墨西哥和巴西在贸易和关键矿产领域达成了新战略协议。美国贸易代表格里尔说，他对此并不担心，并称这类协议不会改变华盛顿以美国利益为先的贸易方针。
 
@@ -870,9 +904,9 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 他补充说，美国对这三个国家都存在结构性贸易逆差，如果它们认为可以“互相消化商品”，华盛顿并不在意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F53223c023b031a9014ad3bf018c675dfd11a4b335f65ec244603df5f8d287ca8&q=75" alt="巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普"></div><p align="center"><em>巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/53223c023b031a9014ad3bf018c675dfd11a4b335f65ec244603df5f8d287ca8?w=800&ssl=1&quality=75" alt="巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普"></div><p align="center"><em>巴西加拿大墨西哥建立新伙伴关系 抗衡特朗普</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ac381a3ed9fb51b3cacf140d35d13ecf6a0891caaac00a97b9c6e776ee2620e&q=75" alt="美国与越南印度签署贸易相关协议 惟最终关税仍不明朗"></div><p align="center"><em>美国与越南印度签署贸易相关协议 惟最终关税仍不明朗</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ac381a3ed9fb51b3cacf140d35d13ecf6a0891caaac00a97b9c6e776ee2620e?w=800&ssl=1&quality=75" alt="美国与越南印度签署贸易相关协议 惟最终关税仍不明朗"></div><p align="center"><em>美国与越南印度签署贸易相关协议 惟最终关税仍不明朗</em></p>
 
 格里尔说：“当我们看到其他国家互相达成协议、互相销售商品时，这很好，国际贸易就是这样运作的。我完全不认为这对我们构成威胁，这也不会阻止我们与这些国家各自开展合作。”
 
@@ -890,7 +924,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 *2026-12-16 07:40｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F731c65c60225371a5a3980544e9c63a87b28295c28776f839bdb88dc34f6fe22%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="俄罗斯外交部发言人12月15日在Telegram账号发布的照片显示，俄罗斯外长拉夫罗夫与美国国务卿鲁比奥、美国科技富豪马斯克和他的长期伴侣、Neuralink高管齐利斯，以及美国和平使命特使维特科夫，在佛罗里达州棕榈滩海湖庄园举行的G20招待会上交流。 （法新社）"></div><p align="center"><em>俄罗斯外交部发言人12月15日在Telegram账号发布的照片显示，俄罗斯外长拉夫罗夫与美国国务卿鲁比奥、美国科技富豪马斯克和他的长期伴侣、Neuralink高管齐利斯，以及美国和平使命特使维特科夫，在佛罗里达州棕榈滩海湖庄园举行的G20招待会上交流。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/731c65c60225371a5a3980544e9c63a87b28295c28776f839bdb88dc34f6fe22?w=800&ssl=1&quality=75" alt="俄罗斯外交部发言人12月15日在Telegram账号发布的照片显示，俄罗斯外长拉夫罗夫与美国国务卿鲁比奥、美国科技富豪马斯克和他的长期伴侣、Neuralink高管齐利斯，以及美国和平使命特使维特科夫，在佛罗里达州棕榈滩海湖庄园举行的G20招待会上交流。 （法新社）"></div><p align="center"><em>俄罗斯外交部发言人12月15日在Telegram账号发布的照片显示，俄罗斯外长拉夫罗夫与美国国务卿鲁比奥、美国科技富豪马斯克和他的长期伴侣、Neuralink高管齐利斯，以及美国和平使命特使维特科夫，在佛罗里达州棕榈滩海湖庄园举行的G20招待会上交流。 （法新社）</em></p>
 
 围绕乌克兰和平进程的外交角力在美国迈阿密举行的二十国集团（G20）领导人峰会期间持续升温。美国国务卿鲁比奥被拍到在招待会上与俄外长拉夫罗夫交谈后，称这仅属随意社交，并捍卫美国与俄罗斯的接触。
 
@@ -902,9 +936,9 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 “我是美国国务卿，因此显然如果我们有机会与受邀前来的外国领导人互动，我们就会这么做。而且我显然不会分享任何此类对话的内容。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a3b4a62b82bfa1554512f480f501d561519eb99fa6ca59a143a1322550597c6&q=75" alt="泽连斯基：若能结束俄乌战争 愿随时下台不再参选"></div><p align="center"><em>泽连斯基：若能结束俄乌战争 愿随时下台不再参选</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a3b4a62b82bfa1554512f480f501d561519eb99fa6ca59a143a1322550597c6?w=800&ssl=1&quality=75" alt="泽连斯基：若能结束俄乌战争 愿随时下台不再参选"></div><p align="center"><em>泽连斯基：若能结束俄乌战争 愿随时下台不再参选</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F85ccfaaaeaa9141e182e8f0b2ab06d436ba1c9ac73b9765d3eee10e5694ea0a3&q=75" alt="克宫：欧洲领导人在G20峰会批评普京“在预料之中”"></div><p align="center"><em>克宫：欧洲领导人在G20峰会批评普京“在预料之中”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/85ccfaaaeaa9141e182e8f0b2ab06d436ba1c9ac73b9765d3eee10e5694ea0a3?w=800&ssl=1&quality=75" alt="克宫：欧洲领导人在G20峰会批评普京“在预料之中”"></div><p align="center"><em>克宫：欧洲领导人在G20峰会批评普京“在预料之中”</em></p>
 
 他也强调，为了结束俄乌战争，美国必须同时与俄乌双方接触。“你必须让双方都达成一致，而我们是世界上唯一一个与双方接触的国家，或者至少是在这个层面上……希望我们能取得进展。这一直很困难。”
 
@@ -932,7 +966,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 *2026-12-16 07:07｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F819d6025b594684101e895c6c45270f451e7f31e0c04e653bc4f9c24067c614f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="乌克兰总统泽连斯基星期二（12月15日）在基辅接受路透社专访。 （路透社）"></div><p align="center"><em>乌克兰总统泽连斯基星期二（12月15日）在基辅接受路透社专访。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/819d6025b594684101e895c6c45270f451e7f31e0c04e653bc4f9c24067c614f?w=800&ssl=1&quality=75" alt="乌克兰总统泽连斯基星期二（12月15日）在基辅接受路透社专访。 （路透社）"></div><p align="center"><em>乌克兰总统泽连斯基星期二（12月15日）在基辅接受路透社专访。 （路透社）</em></p>
 
 乌克兰总统泽连斯基说，如果有助于结束与俄罗斯的战争，他愿意下台且不寻求连任，但强调乌克兰需要美国支持的安全保障，以确保战火不会重燃。
 
@@ -944,9 +978,9 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 美国总统特朗普星期二被问及对泽连斯基上述发言的态度时说：“嗯，那他就应该这么做……就让他做吧，你知道的，他自己也谈到了这件事。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd36290c05a724f7d5b31f2d73831eebe5e08a30801be8ce4b8855f21a1380ac7&q=75" alt="泽连斯基促G20盟友施压美国 盼加快对乌交付拦截导弹"></div><p align="center"><em>泽连斯基促G20盟友施压美国 盼加快对乌交付拦截导弹</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d36290c05a724f7d5b31f2d73831eebe5e08a30801be8ce4b8855f21a1380ac7?w=800&ssl=1&quality=75" alt="泽连斯基促G20盟友施压美国 盼加快对乌交付拦截导弹"></div><p align="center"><em>泽连斯基促G20盟友施压美国 盼加快对乌交付拦截导弹</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe780c9025b5afe33a1ec132e6625bca5f9655b022a5e409ef334aa4f997c58b4&q=75" alt="普京视讯参与G20峰会商讨俄乌局势 特朗普促泽连斯基赴莫斯科直接谈判"></div><p align="center"><em>普京视讯参与G20峰会商讨俄乌局势 特朗普促泽连斯基赴莫斯科直接谈判</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e780c9025b5afe33a1ec132e6625bca5f9655b022a5e409ef334aa4f997c58b4?w=800&ssl=1&quality=75" alt="普京视讯参与G20峰会商讨俄乌局势 特朗普促泽连斯基赴莫斯科直接谈判"></div><p align="center"><em>普京视讯参与G20峰会商讨俄乌局势 特朗普促泽连斯基赴莫斯科直接谈判</em></p>
 
 普京星期一（14日）通过视频连线在迈阿密举行的二十国集团（G20）领导人峰会上发言时说，在签署任何和平协议以结束俄乌冲突之前，乌克兰需要一个合法政府。
 
@@ -972,7 +1006,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 *2026-12-15 23:59｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d8d3e0a3c1c68d4a4d2f6c359a1e88de138d7f7dd3879498f45e419e21bee3d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="澳大利亚最大连锁超市之一的伍尔沃斯遭遇网络袭击，公司随即关闭包括配送管理系统在内的多个系统，导致商品供应延误，门店也出现部分食品供应短缺的情况。 （路透社）"></div><p align="center"><em>澳大利亚最大连锁超市之一的伍尔沃斯遭遇网络袭击，公司随即关闭包括配送管理系统在内的多个系统，导致商品供应延误，门店也出现部分食品供应短缺的情况。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9d8d3e0a3c1c68d4a4d2f6c359a1e88de138d7f7dd3879498f45e419e21bee3d?w=800&ssl=1&quality=75" alt="澳大利亚最大连锁超市之一的伍尔沃斯遭遇网络袭击，公司随即关闭包括配送管理系统在内的多个系统，导致商品供应延误，门店也出现部分食品供应短缺的情况。 （路透社）"></div><p align="center"><em>澳大利亚最大连锁超市之一的伍尔沃斯遭遇网络袭击，公司随即关闭包括配送管理系统在内的多个系统，导致商品供应延误，门店也出现部分食品供应短缺的情况。 （路透社）</em></p>
 
 继欧洲多个国家的超市接连遭遇网络攻击后 ， 澳大利亚 大型连锁超市伍尔沃斯（Woolworths）也遭黑客攻击，导致顾客资料外泄，并连带造成肉类、水果、蔬菜和牛奶等商品供应受阻。
 
@@ -984,9 +1018,9 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 发言人说，昆士兰州和南部城市阿德莱德的门店受影响最严重。悉尼都会区和大墨尔本地区的水果、蔬菜和牛奶供应也出现短缺。“我们正努力将商品补上货架，但我们知道，未来几天顾客的购物体验可能会不稳定，部分商品供应也会时有时无。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F62d5251b89dad6ea241ca6be9b4c1623ed3250a0dfa8a13ac93de7abd2cf3bf9&q=75" alt="澳洲邮政遭黑客入侵 约500万客户资料外泄"></div><p align="center"><em>澳洲邮政遭黑客入侵 约500万客户资料外泄</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/62d5251b89dad6ea241ca6be9b4c1623ed3250a0dfa8a13ac93de7abd2cf3bf9?w=800&ssl=1&quality=75" alt="澳洲邮政遭黑客入侵 约500万客户资料外泄"></div><p align="center"><em>澳洲邮政遭黑客入侵 约500万客户资料外泄</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2131d74bdd4f95195ea21ed2ebfebba57a1d8961d47d7080c289bb5ef1770ea&q=75" alt="美国联邦调查局遭黑客入侵 逾10万人敏感资料外泄"></div><p align="center"><em>美国联邦调查局遭黑客入侵 逾10万人敏感资料外泄</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2131d74bdd4f95195ea21ed2ebfebba57a1d8961d47d7080c289bb5ef1770ea?w=800&ssl=1&quality=75" alt="美国联邦调查局遭黑客入侵 逾10万人敏感资料外泄"></div><p align="center"><em>美国联邦调查局遭黑客入侵 逾10万人敏感资料外泄</em></p>
 
 伍尔沃斯早前也说，肉类供应同样受到影响。
 
@@ -1012,45 +1046,39 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 
 ---
-### G20“全家福”暗藏玄机 “特朗普光环”辉映会场
+### 旗下波罗的海航运交易所赢得诉讼 新交所周三早盘微扬
 
-*2026-12-15 23:52｜联合早报*
+*2026-12-16 11:40｜罗美琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F64134bf751ff33a6741c8a631467c72fd3aec27a8700b6764960e23877733f69%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="二十国集团（G20）成员国与受邀国家的领导人，星期一（12月14日）在美国迈阿密的特朗普多拉尔国家高尔夫度假村拍摄“全家福”。东道主美国总统特朗普第一排居中，左右两侧分别是土耳其总统埃尔多安（右四）与中国国家主席习近平（左四）。下届轮值主席国英国首相伯纳姆（左二）和欧盟主席冯德莱恩（左一）与日本首相高市早苗（左三）站在最后一排。新加坡总理黄循财在冯德莱恩正前方（最后第二排左二）。 （法新社）"></div><p align="center"><em>二十国集团（G20）成员国与受邀国家的领导人，星期一（12月14日）在美国迈阿密的特朗普多拉尔国家高尔夫度假村拍摄“全家福”。东道主美国总统特朗普第一排居中，左右两侧分别是土耳其总统埃尔多安（右四）与中国国家主席习近平（左四）。下届轮值主席国英国首相伯纳姆（左二）和欧盟主席冯德莱恩（左一）与日本首相高市早苗（左三）站在最后一排。新加坡总理黄循财在冯德莱恩正前方（最后第二排左二）。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f5ab5e9f831485a3c1596bed25d2c5dc9dcde6e4d98b9989d4793781f117ff36?w=800&ssl=1&quality=75" alt="截至星期三早上11时25分，新交所的股价起0.10%，报19.94元。 （档案照片）"></div><p align="center"><em>截至星期三早上11时25分，新交所的股价起0.10%，报19.94元。 （档案照片）</em></p>
 
-（迈阿密综合电）由美国总统 特朗普 做东举办的 二十国集团（G20）领导人峰会 ，从打破传统的领导人“全家福”站位安排，到会场无处不在的“特朗普家族元素”，尽显主人家鲜明的个人喜好和风格，时刻提醒着与会各国嘉宾，这是谁的主场。
+新加坡交易所（SGX） 旗下的波罗的海航运交易所（The Baltic Exchange）与瑞士大宗商品贸易商摩科瑞能源贸易（Mercuria Energy Trading），就涉及油轮定价数据准确性的诉讼中，获法庭裁定胜诉。
 
-峰会星期一（12月14日）正式拉开帷幕，与会嘉宾大合照按惯例在峰会首日欢迎仪式过后、各国领导人步入会场开始第一场会议之前拍摄。据彭博社报道，G20大合影的站位并不固定，而以特朗普不按牌理出牌的行事作风，从嘉宾合照站位安排可一窥他“心之所向”。
+摩科瑞能源今年5月初向英格兰法庭提交指控，试图让法官裁决这家拥有数百年历史的伦敦机构，在直至7月中东冲突初期继续发布的油轮指数（业内称为TD3C）是错误的。摩科瑞能源的抗辩理由是，当时不可能评估通过霍尔木兹海峡的真正价值。
 
-全家福中，特朗普本人居中，左右两侧分别是土耳其总统埃尔多安和中国国家主席习近平，凸显东道主对这两位领导人的重视。让特朗普选上站在左右两侧的领导人都已在位多年，分别于2014年和2013年上台执政至今，论资历最深。
+这家总部位于日内瓦的大宗商品贸易商声称，在霍尔木兹海峡关闭的情况下，波罗的海航运交易所仍继续发布油轮指数，导致公司蒙受数百万美元的损失。
 
-按过去惯例，一般站在东道主两侧的，应该是大会上一届与下一届轮值主席国领导人。但这回，上届东道主南非总统拉马福萨未获邀出席；而明年轮值主席国英国的首相伯纳姆，却被安排到最后一排。
+新交所星期三（12月16日）在股市开盘前公布，英格兰和威尔士高等法院星期二（15日）下判，裁定波罗的海航运交易所胜诉。
 
-彭博社分析，伯纳姆到迈阿密与会，是为了要让国际社会听到他对俄罗斯发动俄乌战争的批评。
+根据彭博社报道，法官贝克（Andrew Baker）说，摩科瑞能源未能证明，它在审讯中提出的诉讼请求成立，因此驳回摩科瑞能源的诉讼请求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5970ff66bd6e96bd41d36533b446785e4fadc25c53038cbd0fdcfedd9b6d72cb&q=75" alt="G20多国领袖吁监管AI 英国拟促中美达成安全协议"></div><p align="center"><em>G20多国领袖吁监管AI 英国拟促中美达成安全协议</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d4bc7ab4681c9604da4e7b3b592f4613680f18190d8225488c96c90f1458c1db?w=800&ssl=1&quality=75" alt="新交所：摩科瑞对海航运交易所违反合约指控不属实"></div><p align="center"><em>新交所：摩科瑞对海航运交易所违反合约指控不属实</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac074e850146580b5c45b441af170f5f1454ef24f25e0c06c8e7503469bb19fd&q=75" alt="G20公报草案脚注藏玄机 采用特朗普偏好的“超级智能”"></div><p align="center"><em>G20公报草案脚注藏玄机 采用特朗普偏好的“超级智能”</em></p>
+判决结论认为，摩科瑞能源未能证明截至2026年7月3日，波罗的海航运交易所已超过采取行动的合理期限。
 
-伯纳姆一再阻挡特朗普和普京所支持的阿联酋外交官拉娜·努赛贝（Lana Nusseibeh）竞选下一任联合国秘书长，可能引起了特朗普不悦，于是在合照中被赶到最后排，与他并肩同排的还有欧盟主席冯德莱恩，和日本首相高市早苗。
+这起案件是伊朗战争爆发以来，大宗商品市场中最具影响力的法律诉讼，并可能为基准指数管理机构未来如何应对地缘政治冲击，树立先例。
 
-德国总理默茨站在倒数第二排的最右边角落、同排最左边角落的加拿大总理卡尼隔着远距离。意大利总理梅洛尼则独自一人站在前一排。唯一“跻身”第一排的欧洲领导人，是即将卸任的法国总统马克龙。
+不过，法官也指出，波罗的海航运交易所高管认为，基准指数背后的数据并不能代表市场的真实情况，就此对波罗的海交易所的高管提出严厉批评。
 
-亚洲领导人当中，印度总理莫迪与韩国总统李在明在第三排左边并肩站立，第三排偏右则是越南国家主席苏林（右五）与印度尼西亚总统普拉博沃（右四）。新加坡总理黄循财的站位则在冯德莱恩正前方。
+波罗的海航运交易所承认，它必须努力解决案中提出的问题。公司在随后发布的文告中称：“我们将认真考虑法官在裁决中提出的更广泛观点，并与相关合作伙伴和利益相关者合作，解决这些问题。”
 
-但要说这个排位只反映特朗普的喜好，却也不尽是事实，他们的站法似乎也有一定规律。前三排除了印度总理莫迪之外，大多是美洲、中东、亚洲、非洲、欧洲国家元首，而总理、首相等政府首脑大多站在后几排。
+摩科瑞能源获准上诉，而新交所说，若对方提出上诉，也将继续捍卫立场。新交所也预计，判决不会对2027财年的财政表现有重大影响。
 
-代表俄罗斯出席的外长拉夫罗夫则因不是领导人而未受邀合影。
+过去数十年，波罗的海航运交易所的中东至亚洲油轮基准价格，一直是最大运油船交易，以及大型衍生品市场的关键参考点。它每天在伦敦时间下午4时后，发布称为TD3C的基准指数。
 
-彭博社还指出，特朗普对习近平的重视，也不限于合影站位。在罕见全程直播的全体会议上，习近平就坐在特朗普身边；在海湖庄园举办的盛大晚宴上，两人也一同入场。两位元首星期二（15日）举行会晤和共进晚餐，也是本届峰会各界关注的重点。
+截至星期三早上11时25分，新交所的股价起0.10%，报19.94元。
 
-另一方面，由于这次峰会的两个主要场地都是特朗普家族的产业，外界也指责他持续模糊家族商业利益与美国总统职权之间的界限。
-
-不过，从多拉尔俱乐部红地毯旁矗立着的4.6米高、贴满金箔的特朗普铜像，到印有醒目特朗普字样与家族徽章的餐食、水瓶、餐巾纸，甚至是垃圾桶都随处可见特朗普家族纹章，这位美国总统显然乐在其中。
-
-特朗普曾表明，他不会从这些接待活动中牟利。他星期一在招待各国领导人时就说：“能在我深爱的地方接待各位，真是莫大的荣幸。”
-
-標籤：二十国集团（G20）、特朗普、习近平、特朗普集团
+標籤：新加坡交易所、起诉、中东冲突
 
 
 ---
@@ -1058,7 +1086,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 *2026-12-16 10:15｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff27dfecd75c498bbf6b3e1c154f1a1fd417e97bf77fab1e471044c39d8e9f0d9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="自2023年以来，东南亚数据中心获得约480亿美元（约624亿新元）的银团贷款，其中约三分之一由东南亚贷款机构提供。图为马来西亚吉隆坡的一座数据中心内部。 （彭博社）"></div><p align="center"><em>自2023年以来，东南亚数据中心获得约480亿美元（约624亿新元）的银团贷款，其中约三分之一由东南亚贷款机构提供。图为马来西亚吉隆坡的一座数据中心内部。 （彭博社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f27dfecd75c498bbf6b3e1c154f1a1fd417e97bf77fab1e471044c39d8e9f0d9?w=800&ssl=1&quality=75" alt="自2023年以来，东南亚数据中心获得约480亿美元（约624亿新元）的银团贷款，其中约三分之一由东南亚贷款机构提供。图为马来西亚吉隆坡的一座数据中心内部。 （彭博社）"></div><p align="center"><em>自2023年以来，东南亚数据中心获得约480亿美元（约624亿新元）的银团贷款，其中约三分之一由东南亚贷款机构提供。图为马来西亚吉隆坡的一座数据中心内部。 （彭博社）</em></p>
 
 美国收紧先进晶片出口限制，冲击东南亚数据中心发展热潮。新加坡银行业明年的贷款增长和手续费收入恐受影响，银行业者也开始担忧交易减少和花红缩水。
 
@@ -1070,9 +1098,9 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 多名银行业人士透露， 美国晶片出口限制 带来的不确定性，加上AI相关资产价格波动，预计加大明年争取融资交易和达到与花红挂钩的业绩目标的难度。不过，部分银行可能根据市场环境调整业绩目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ecd95afc2597a880f674f2c74c6558b56ba37e1a859574f4b7eb033a777f477&q=75" alt="算力电力与碳成本：新加坡数据中心布局的攻与守"></div><p align="center"><em>算力电力与碳成本：新加坡数据中心布局的攻与守</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ecd95afc2597a880f674f2c74c6558b56ba37e1a859574f4b7eb033a777f477?w=800&ssl=1&quality=75" alt="算力电力与碳成本：新加坡数据中心布局的攻与守"></div><p align="center"><em>算力电力与碳成本：新加坡数据中心布局的攻与守</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb950427ad566188081b460bc626976cbd67d7d2863b2d323ac6188a0e053ff29&q=75" alt="凯德投资启动日本大阪数据中心项目 2029年下半年竣工"></div><p align="center"><em>凯德投资启动日本大阪数据中心项目 2029年下半年竣工</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b950427ad566188081b460bc626976cbd67d7d2863b2d323ac6188a0e053ff29?w=800&ssl=1&quality=75" alt="凯德投资启动日本大阪数据中心项目 2029年下半年竣工"></div><p align="center"><em>凯德投资启动日本大阪数据中心项目 2029年下半年竣工</em></p>
 
 据知情人士透露，一家新加坡银行在年终业绩检讨中发现，相当大一部分贷款手续费收入来自数据中心融资交易，引发内部讨论这类交易减少会如何影响未来的花红。
 
@@ -1096,7 +1124,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 *2026-12-16 10:00｜李涛*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F519a5630f1b378086116d0ac465b88cfc275d1565d95c6b37d41f6833bf3b28d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="Radiant World创办人纳哈尔（Pinkesh Nahar，右）的代表律师星期二（12月15日）要求伦敦法院解除针对他的资产冻结令。 （彭博社）"></div><p align="center"><em>Radiant World创办人纳哈尔（Pinkesh Nahar，右）的代表律师星期二（12月15日）要求伦敦法院解除针对他的资产冻结令。 （彭博社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/519a5630f1b378086116d0ac465b88cfc275d1565d95c6b37d41f6833bf3b28d?w=800&ssl=1&quality=75" alt="Radiant World创办人纳哈尔（Pinkesh Nahar，右）的代表律师星期二（12月15日）要求伦敦法院解除针对他的资产冻结令。 （彭博社）"></div><p align="center"><em>Radiant World创办人纳哈尔（Pinkesh Nahar，右）的代表律师星期二（12月15日）要求伦敦法院解除针对他的资产冻结令。 （彭博社）</em></p>
 
 总部设在新加坡的铁矿石贸易商Radiant World，近期卷入的贸易融资欺诈案越滚越大。公司一名高管在提交给英国伦敦法院的证人陈述中承认，公司曾伪造贸易伙伴的电邮，并针对同一批货物制作两套交易文件。
 
@@ -1108,9 +1136,9 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 Radiant World和Sapphire被指利用涉嫌虚假的发票，取得超过10亿美元的融资。这起案件是近年来金属贸易领域规模最大的涉嫌欺诈案之一。 新加坡警方此前也证实 ，正在调查Radiant World。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a88c08f5b7e2c84340e3a2b1d0df1290c2827a448aa5c78c91c91985c594acf&q=75" alt="嘉能可首席执行官：对铁矿石贸易商Radiant World审查仍在进行中"></div><p align="center"><em>嘉能可首席执行官：对铁矿石贸易商Radiant World审查仍在进行中</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a88c08f5b7e2c84340e3a2b1d0df1290c2827a448aa5c78c91c91985c594acf?w=800&ssl=1&quality=75" alt="嘉能可首席执行官：对铁矿石贸易商Radiant World审查仍在进行中"></div><p align="center"><em>嘉能可首席执行官：对铁矿石贸易商Radiant World审查仍在进行中</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdcaa3ae18aaf9b77b72e1056c47fc5dea179dd567c5a4ddac7739c6ddee34eb0&q=75" alt="传Radiant World与合作方在新加坡起诉嘉能可 索20亿美元"></div><p align="center"><em>传Radiant World与合作方在新加坡起诉嘉能可 索20亿美元</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dcaa3ae18aaf9b77b72e1056c47fc5dea179dd567c5a4ddac7739c6ddee34eb0?w=800&ssl=1&quality=75" alt="传Radiant World与合作方在新加坡起诉嘉能可 索20亿美元"></div><p align="center"><em>传Radiant World与合作方在新加坡起诉嘉能可 索20亿美元</em></p>
 
 Radiant World旗下公司负责营运和文件管理的高管瓦尔马（Harinakshi Varma）在证人陈述中说，她按照两家公司高层的指示，针对同一批货物制作两套交易文件。
 
@@ -1136,7 +1164,7 @@ Radiant World否认存在不当行为，并已在新加坡起诉嘉能可，索�
 
 *2026-12-16 09:22｜罗美琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2524723bf9bcc244fb45f211e2290b68570c62967099d4af66b990b905c84174%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="截至星期三（12月16日）早上9时零5分，海峡时报指数跌0.98%或46.5点，报4713.02点。 （档案照片）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2524723bf9bcc244fb45f211e2290b68570c62967099d4af66b990b905c84174?w=800&ssl=1&quality=75" alt="截至星期三（12月16日）早上9时零5分，海峡时报指数跌0.98%或46.5点，报4713.02点。 （档案照片）"></div>
 
 截至星期三（12月16日）早上9时零5分，海峡时报指数跌0.98%或46.5点，报4713.02点。 （档案照片）
 
@@ -1148,7 +1176,7 @@ Radiant World否认存在不当行为，并已在新加坡起诉嘉能可，索�
 
 唯一的上升股是星狮地产信托（Frasers Centrepoint Trust），起0.48%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70ed42c16adcf70b6b7696b741d30ff64d5e926b9524c767b96c5b50497906c0&q=75" alt="星期三可关注股票"></div><p align="center"><em>星期三可关注股票</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/70ed42c16adcf70b6b7696b741d30ff64d5e926b9524c767b96c5b50497906c0?w=800&ssl=1&quality=75" alt="星期三可关注股票"></div><p align="center"><em>星期三可关注股票</em></p>
 
 AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点
 
@@ -1164,7 +1192,7 @@ AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点
 
 *2026-12-16 08:59｜罗美琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e6c5ac288d3f1d46cb3e3555f4ea26a46d91ad689a8afdc9d25e79b1d60cb99%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e6c5ac288d3f1d46cb3e3555f4ea26a46d91ad689a8afdc9d25e79b1d60cb99?w=800&ssl=1&quality=75"></div>
 
 美国隔夜股市在星期二（12月15日）回吐早盘的涨幅，三大股指都以跌盘收市。
 
@@ -1176,7 +1204,7 @@ AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点
 
 另一方面，美国上个月的生产者价格涨幅大，加强市场对美国联邦储备局再度加息的预期。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc4c61d61280cac76e5f4841148f289c110b425598ab77bb83b1e845608acb97&q=75" alt="AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点"></div><p align="center"><em>AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc4c61d61280cac76e5f4841148f289c110b425598ab77bb83b1e845608acb97?w=800&ssl=1&quality=75" alt="AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点"></div><p align="center"><em>AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点</em></p>
 
 市场对人工智能的持续性疑虑，拖累亚太股市下跌。海峡时报指数星期二闭市下跌1.29%或62.32点， 报4759.52点 。
 
@@ -1204,7 +1232,7 @@ AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点
 
 *2026-12-15 23:27｜李蕙心*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11aef9e222bf924b9e0303db41ccd1c4b5f69f1d066e04ac33a85c335ddb0768%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="诉方指辩方隐瞒了Ampersand7与拥有Chagee品牌的中国公司终止特许经营协议的事实，而它们当时受到租约和已投入的装修成本“挟持”，而签署了Ampstea特许经营协议。 （档案照片）"></div><p align="center"><em>诉方指辩方隐瞒了Ampersand7与拥有Chagee品牌的中国公司终止特许经营协议的事实，而它们当时受到租约和已投入的装修成本“挟持”，而签署了Ampstea特许经营协议。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/11aef9e222bf924b9e0303db41ccd1c4b5f69f1d066e04ac33a85c335ddb0768?w=800&ssl=1&quality=75" alt="诉方指辩方隐瞒了Ampersand7与拥有Chagee品牌的中国公司终止特许经营协议的事实，而它们当时受到租约和已投入的装修成本“挟持”，而签署了Ampstea特许经营协议。 （档案照片）"></div><p align="center"><em>诉方指辩方隐瞒了Ampersand7与拥有Chagee品牌的中国公司终止特许经营协议的事实，而它们当时受到租约和已投入的装修成本“挟持”，而签署了Ampstea特许经营协议。 （档案照片）</em></p>
 
 奶茶品牌霸王茶姬（Chagee）新加坡的前次级特许经营商起诉主要特许经营商Ampersand7，并指公司刻意隐瞒与中国品牌方终止合作的事，诱导它接受更换品牌的建议，以趁机推出自家品牌Ampstea。
 
@@ -1214,7 +1242,7 @@ AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点
 
 诉方指辩方隐瞒了Ampersand7与拥有Chagee品牌的中国公司终止许可协议的事实，而它们当时受到租约和已投入的装修成本“挟持”，而签署了Ampstea许可协议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4591f99b62881e51c1ff7aea4c93e0cfc462c2d31eb46536c2c3a027d61993c&q=75" alt="中国品牌为什么集体涌入新加坡？| 现在事"></div><p align="center"><em>中国品牌为什么集体涌入新加坡？| 现在事</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b4591f99b62881e51c1ff7aea4c93e0cfc462c2d31eb46536c2c3a027d61993c?w=800&ssl=1&quality=75" alt="中国品牌为什么集体涌入新加坡？| 现在事"></div><p align="center"><em>中国品牌为什么集体涌入新加坡？| 现在事</em></p>
 
 针对这起由高庭审理的诉讼，辩方代表律师玛穆贾纳维（Mahmood Gaznavi）和利扎贾纳维（Rezza Gaznavi）申请暂停诉讼程序，并获得批准。
 
@@ -1256,7 +1284,7 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 
 *2026-12-15 22:50｜李蕙心*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4964638efc323311e5260df2794cbca556860fded0d4c1b98eba6fbc47c6de4c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议仍在进行中，无法保证KKR一定会推进这项计划。 （路透社）"></div><p align="center"><em>KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议仍在进行中，无法保证KKR一定会推进这项计划。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4964638efc323311e5260df2794cbca556860fded0d4c1b98eba6fbc47c6de4c?w=800&ssl=1&quality=75" alt="KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议仍在进行中，无法保证KKR一定会推进这项计划。 （路透社）"></div><p align="center"><em>KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议仍在进行中，无法保证KKR一定会推进这项计划。 （路透社）</em></p>
 
 美国私募股权投资巨头KKR据传正考虑脱售马来西亚国际学校泰莱学校（Taylor’s Schools）的少数股权，估值大约10亿美元（约13亿新元）。
 
@@ -1268,7 +1296,7 @@ Taylor’s Schools隶属于总部设在雪兰莪州的泰莱教育集团（Taylo
 
 泰莱学校在9月签署协议收购四所学校，正式进军泰国市场。公司旗下的学校总数因此增加到10所，学生人数约1万名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67d57097f670a039692366ec96869550d443ce8b1d3b2e1b83f0031160536095&q=75" alt="竞标兴趣降温 TPG传倾向推动亚洲一医疗在马上市"></div><p align="center"><em>竞标兴趣降温 TPG传倾向推动亚洲一医疗在马上市</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/67d57097f670a039692366ec96869550d443ce8b1d3b2e1b83f0031160536095?w=800&ssl=1&quality=75" alt="竞标兴趣降温 TPG传倾向推动亚洲一医疗在马上市"></div><p align="center"><em>竞标兴趣降温 TPG传倾向推动亚洲一医疗在马上市</em></p>
 
 KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议仍在进行中，无法保证KKR一定会推进这项计划。
 
@@ -1280,7 +1308,7 @@ KKR于2021年收购了泰莱学校的少数股权。报道还说，相关商议�
 
 *2026-12-15 22:47｜王阳发*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F77d228f7b075ab09dd3228d54819760932e1bbd93d43f019ba2ef9c8e4394227%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万亿美元的大企业，如果交易成功，将是历史上规模最大的合并案。但估值和其他问题，使到交易无法谈成。 （路透社）"></div><p align="center"><em>SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万亿美元的大企业，如果交易成功，将是历史上规模最大的合并案。但估值和其他问题，使到交易无法谈成。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/77d228f7b075ab09dd3228d54819760932e1bbd93d43f019ba2ef9c8e4394227?w=800&ssl=1&quality=75" alt="SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万亿美元的大企业，如果交易成功，将是历史上规模最大的合并案。但估值和其他问题，使到交易无法谈成。 （路透社）"></div><p align="center"><em>SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万亿美元的大企业，如果交易成功，将是历史上规模最大的合并案。但估值和其他问题，使到交易无法谈成。 （路透社）</em></p>
 
 即便 SpaceX 和 特斯拉 （Tesla）的合并计划告吹，2026年全球收购与合并（下称 并购 ）市场仍有望迎来丰收，交易总额预计达到5.6万亿美元，有望写下历来最高纪录。截至11月15日，全球并购交易额同比增长16%。
 
@@ -1292,9 +1320,9 @@ SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万�
 
 首席执行官在寻求增长目标的过程中，对各类交易展现出更坚定的信心。2026年，“业务拓展型”并购（scope deal）目前在战略性并购中占比已达67%。企业正通过收购来获取新市场、新产品或新技术能力，以此寻求增长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2fdfd73a2d8dd8598002a179a9d5c457ad4c92cf5f5a3950eed76a2083c81c16&q=75" alt="特斯拉和SpaceX因估值僵局 突然终止巨额并购谈判"></div><p align="center"><em>特斯拉和SpaceX因估值僵局 突然终止巨额并购谈判</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2fdfd73a2d8dd8598002a179a9d5c457ad4c92cf5f5a3950eed76a2083c81c16?w=800&ssl=1&quality=75" alt="特斯拉和SpaceX因估值僵局 突然终止巨额并购谈判"></div><p align="center"><em>特斯拉和SpaceX因估值僵局 突然终止巨额并购谈判</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fce8aac584613d9ce959e8a49535ab3714700b619d5c16e48fe892a973e347fb4&q=75" alt="3万亿美元世纪合并梦碎 特斯拉与SpaceX“分手”的背后"></div><p align="center"><em>3万亿美元世纪合并梦碎 特斯拉与SpaceX“分手”的背后</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ce8aac584613d9ce959e8a49535ab3714700b619d5c16e48fe892a973e347fb4?w=800&ssl=1&quality=75" alt="3万亿美元世纪合并梦碎 特斯拉与SpaceX“分手”的背后"></div><p align="center"><em>3万亿美元世纪合并梦碎 特斯拉与SpaceX“分手”的背后</em></p>
 
 报告还指出，2026年，大量针对 人工智能 的资本投入涌入并购市场，这与20世纪90年代末互联网建设时期的交易潮遥相呼应。
 
@@ -1306,7 +1334,7 @@ SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万�
 
 此外，人工智能是各类规模战略并购交易的重要驱动力。2026年，人工智能相关并购交易在科技领域交易中占比超过22%，在整体交易中占比达5%。在许多情况下，企业正通过并购来增强自身产品或服务中的人工智能能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5034b1ae987aa4df59940f1236ce79894674d15ee6f931b7a2db962036e0a51c&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5034b1ae987aa4df59940f1236ce79894674d15ee6f931b7a2db962036e0a51c?w=800&ssl=1&quality=75"></div>
 
 標籤：并购、冠病疫情、人工智能
 
@@ -1316,7 +1344,7 @@ SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万�
 
 *2026-12-15 22:37｜王阳发*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd06c3aa3d374f3a8d03a2577ba4f68fb7473a7a08c7aa9e70f182727850d0cd1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="新航12月15日闭市后发布的营运数据显示，在11月份，新航本身的载客量同比上升1.4%至约236万人次，酷航的载客量同比增加3.2%至约134万人次。 （海峡时报）"></div><p align="center"><em>新航12月15日闭市后发布的营运数据显示，在11月份，新航本身的载客量同比上升1.4%至约236万人次，酷航的载客量同比增加3.2%至约134万人次。 （海峡时报）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d06c3aa3d374f3a8d03a2577ba4f68fb7473a7a08c7aa9e70f182727850d0cd1?w=800&ssl=1&quality=75" alt="新航12月15日闭市后发布的营运数据显示，在11月份，新航本身的载客量同比上升1.4%至约236万人次，酷航的载客量同比增加3.2%至约134万人次。 （海峡时报）"></div><p align="center"><em>新航12月15日闭市后发布的营运数据显示，在11月份，新航本身的载客量同比上升1.4%至约236万人次，酷航的载客量同比增加3.2%至约134万人次。 （海峡时报）</em></p>
 
 新加坡航空集团（SIA Group）11月份载客量（passengers carried）同比增加2.0%至接近360万人次，但少于10月份的约374万人次。
 
@@ -1328,9 +1356,9 @@ SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万�
 
 新航本身的客运能力同比增长4.3%，主要在东亚、欧洲和西南太平洋航线区域；酷航的运力同比下降2.2%，这是由于对西南太平洋和西亚地区的运力进行了调整。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9d8ad224a88f3611abc6018fef2af0f0e9c2943306a9b8d7af1853e87a39beed&q=75" alt="新航继续取消往返迪拜航班 至明年3月底"></div><p align="center"><em>新航继续取消往返迪拜航班 至明年3月底</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9d8ad224a88f3611abc6018fef2af0f0e9c2943306a9b8d7af1853e87a39beed?w=800&ssl=1&quality=75" alt="新航继续取消往返迪拜航班 至明年3月底"></div><p align="center"><em>新航继续取消往返迪拜航班 至明年3月底</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3dc3821515262796e7dbb091d84e156603014c1378eb9c7f35af020ab9847cd7&q=75" alt="摩根大通调高评级和目标价 新航股价星期四大涨6.5%"></div><p align="center"><em>摩根大通调高评级和目标价 新航股价星期四大涨6.5%</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3dc3821515262796e7dbb091d84e156603014c1378eb9c7f35af020ab9847cd7?w=800&ssl=1&quality=75" alt="摩根大通调高评级和目标价 新航股价星期四大涨6.5%"></div><p align="center"><em>摩根大通调高评级和目标价 新航股价星期四大涨6.5%</em></p>
 
 因此，集团11月份载客率（passenger load factor）同比下降2.0个百分点至85.3%。其中新航载客率同比下跌至83.6%，酷航则上升至91.8%。
 
@@ -1354,7 +1382,7 @@ SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万�
 
 后港坊翻新后客流量增加 投资回报率预计达8%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F76ec7fd2cd207a4020cabd75f6ecd65b4938cade4c08d88e67a3cdd50022bce6%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="后港坊新增并重新调配了超过1万3000平方英尺的净可出租面积，让商场店铺总数达到134家，其中49家为首次入驻商场的新概念店。 （星狮地产提供）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/76ec7fd2cd207a4020cabd75f6ecd65b4938cade4c08d88e67a3cdd50022bce6?w=800&ssl=1&quality=75" alt="后港坊新增并重新调配了超过1万3000平方英尺的净可出租面积，让商场店铺总数达到134家，其中49家为首次入驻商场的新概念店。 （星狮地产提供）"></div>
 
 后港坊新增并重新调配了超过1万3000平方英尺的净可出租面积，让商场店铺总数达到134家，其中49家为首次入驻商场的新概念店。 （星狮地产提供）
 
@@ -1370,61 +1398,13 @@ SpaceX和特斯拉在上星期终止合并谈判。两家公司都是市值万�
 
 星狮地产下半年净利倍增 拟派发每股5分股息
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd3f3cbf45fd5591dd58e61097330a1bd9fac350bd71569ee89571c5faee1dbeb&q=75" alt="星狮地产下半年净利倍增 拟派发每股5分股息"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d3f3cbf45fd5591dd58e61097330a1bd9fac350bd71569ee89571c5faee1dbeb?w=800&ssl=1&quality=75" alt="星狮地产下半年净利倍增 拟派发每股5分股息"></div>
 
 星狮地产股价星期二上升1.08%，报0.94元。
 
 创值科技旗下太空连接业务获约715万元新合同
 
 新航集团11月份载客量增加2% 达360万人次
-
-
----
-### 中国11月经济放缓 生产消费及投资均不及预期
-
-*2026-12-15 22:01｜孟丹丹*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F369fcf20d3e7c1f3abdd7af8994e84c4dbfa32e28303150662531dac7ccd2dd4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="11月中国社会消费品零售总额同比增长0.5%，较10月的0.4%略有改善。图为茶饮品牌霸王茶姬在北京环球度假区开设的全球首家“茶小象”IP主题店，吸引游客前去打卡。 （中新社）"></div><p align="center"><em>11月中国社会消费品零售总额同比增长0.5%，较10月的0.4%略有改善。图为茶饮品牌霸王茶姬在北京环球度假区开设的全球首家“茶小象”IP主题店，吸引游客前去打卡。 （中新社）</em></p>
-
-中国11月经济持续放缓，除出口保持强劲增长外，生产、消费及投资表现均不及预期。分析认为，北京明年是否会加码刺激措施，取决于外需的强弱。
-
-中国国家统计局星期二（12月15日）发布数据显示，11月规模以上工业增加值同比增长4.6%，增速较上个月放缓0.2个百分点，也低于彭博社调查预期的5%。
-
-作为衡量消费的重要指标，11月社会消费品零售总额同比增长0.5%，较10月的0.4%略有改善，但仍不及路透社调查预期的0.7%增幅。
-
-从更能体现趋势的环比来看，11月社零总额降幅较前月扩大0.1个百分点， 显示消费动能仍偏弱 。
-
-今年首11个月，固定资产投资同比降幅从前10个月的8.1%扩大至8.9%，逊于市场预期的8.3%；其中房地产投资同比下降22.1%，录得2022年该指标转负以来的最大降幅。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdfe203b75107dd4a3c154d1bece2d9efc6ebd934398460aa15d940873f681baf&q=75" alt="今年首11个月中国房地产开发投资跌22.1% 2022年来最大降幅"></div><p align="center"><em>今年首11个月中国房地产开发投资跌22.1% 2022年来最大降幅</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F508c922a0cad191ff2691554d89778bae520469f7caf06cce1643b48eee8e73b&q=70" alt="中国首11个月贸易顺差创历史新高 分析师：明年出口增速或将显著下行"></div><p align="center"><em>中国首11个月贸易顺差创历史新高 分析师：明年出口增速或将显著下行</em></p>
-
-国家统计局新闻发言人付凌晖星期二在记者会上指出，11月中国经济运行总体平稳，“但也要看到，国际环境依然复杂严峻，经济转型发展仍面临不少困难”。
-
-中共中央财经委员会办公室负责人星期一（14日）详解中央经济工作会议精神时指出，综合现有数据与机构观点，预计今年中国经济增长4.6%左右，落在官方设定的4.5%至5%的目标区间。
-
-今年来强劲增长的出口 对中国经济起到重要支撑作用。但随着全球人工智能（AI）投资热潮降温、中欧贸易摩擦加剧，以及中美在先进晶片、关键矿产以及汽车进出口等领域紧张关系持续，明年出口预计面对更多变数。
-
-经济学人智库高级经济学家徐天辰向《联合早报》分析，外贸是明年中国经济增长的主要不确定因素；虽然中国出口竞争力非常强，但也要关注美国AI投资周期和欧盟贸易政策的影响。
-
-他认为，如果2027年中国外贸面临下行风险，财政将发挥关键作用，“今年财政收入增速快于支出，可以通过结转以及预算稳定调节基金等形式使用，为明年留出‘余粮’”。
-
-中财办负责人在前述解读中强调，2027年中国财政支出规模将“只增不减”，政府将保持适度的财政赤字和债务水平，并加大对地方转移支付力度；同时连续第三年实施“适度宽松”的货币政策，保持市场流动性充裕。
-
-中国财政部上星期五（11日）召开中共党组会议，提出明年要实施更加积极有效的财政政策，并安排地方政府专项债券，用于项目建设、补充政府性基金财力、清理政府拖欠企业账款。
-
-财政部、税务总局等部门星期一又发布消费税改革措施，将汽车和奢侈品的消费税征收从生产环节后移至销售环节，以此增加地方政府收入。
-
-中财办负责人指出，明年将召开中共二十一大，要“保持合理的经济增速，防止经济出现惯性下滑”。
-
-东方金诚首席宏观分析师王青预计，2027年中国经济增速目标仍将设定在“4.5%至5%”。他说，设定与今年相同的增长目标，既能引导明年宏观经济平稳运行，也与当前经济增长潜力基本吻合。
-
-他也指出，考虑到明年外需对中国经济增长拉动力可能有所下降，而扩内需最大的挑战仍是 稳住房地产市场 ，明年央行有望实施全面降息。
-
-徐天辰认为，明年出口仍存在较大不确定性，如果表现仍然强势，实现4.5%增速挑战不大，出台大规模刺激政策的可能性也不高；反之，如果外需弱于预期，则有必要加码刺激。
-
-標籤：中国经济增长、中国经济、财经看点、投资、消费
 
 
 ---
@@ -2140,7 +2120,7 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 范布伦克霍斯特于2015年首次出任飞燕诺主教练，在四年任期内共赢得五座奖杯。他本赛季取代另一名荷兰名宿范佩西（van Persie）出任球队主帅，共执教了22场比赛，其中在前11场比赛中取得了八场胜利，但过后球队状况每况愈下。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F202725d3c6d7801d900c5fd005025a2ddab956136083a383a88bc59c13fe47a4&q=75" alt="曼联与球迷信任“彻底破裂” 新球场计划支持率下滑"></div><p align="center"><em>曼联与球迷信任“彻底破裂” 新球场计划支持率下滑</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/202725d3c6d7801d900c5fd005025a2ddab956136083a383a88bc59c13fe47a4?w=800&ssl=1&quality=75" alt="曼联与球迷信任“彻底破裂” 新球场计划支持率下滑"></div><p align="center"><em>曼联与球迷信任“彻底破裂” 新球场计划支持率下滑</em></p>
 
 球队技术总监里戈（Rigaux）表示，范布伦克霍斯特将俱乐部利益置于个人利益之上，这正是他一贯的作风。
 
@@ -2694,11 +2674,51 @@ Avant Fine Foods大约一个半月前参与，每周捐赠30公斤至50公斤的
 
 
 ---
+### 习近平会卢拉 全球前两大稀土储量国提深化关键矿产合作
+
+*2026-12-16 08:52｜联合早报*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f89e59cc7a21373070119a529e9f533763a3cf7c74086911200786893b4d850b?w=800&ssl=1&quality=75" alt="当地时间星期二（12月15日）下午，中国国家主席习近平（右中）在美国迈阿密出席二十国集团（G20）峰会期间，会见巴西总统卢拉（左中）。 （取自中国外交部网站）"></div><p align="center"><em>当地时间星期二（12月15日）下午，中国国家主席习近平（右中）在美国迈阿密出席二十国集团（G20）峰会期间，会见巴西总统卢拉（左中）。 （取自中国外交部网站）</em></p>
+
+中国国家主席习近平和巴西总统卢拉，在美国迈阿密出席二十国集团（G20）峰会期间举行会谈。作为全球前两大稀土储量国家，中巴领导人均提出深化双方在关键矿产等领域合作。
+
+据中国外交部网站消息，习近平当地时间星期二（12月15日）下午与卢拉会面时，再次祝贺卢拉当选连任巴西总统。
+
+习近平称，中国和巴西关系近年来实现跨越式发展，从全面战略伙伴到命运共同体，双方政治互信更加牢固，互利合作成果更加丰硕，就事关世界和平稳定的重大问题紧密协作。“巩固好、发展好中巴关系，是两国人民所盼、各自发展所需、全球南方所愿。双方要推动中巴命运共同体建设百尺竿头、更进一步，为两国全方位战略合作开辟更广阔前景。”
+
+习近平提到，中国愿同巴西继续发挥中巴高层协调与合作委员会、两国发展战略对接机制作用，共同推动落实一批管长远、管方向的制度性安排，深化人工智能（AI）、关键矿产、卫星通信、金融等重点合作。
+
+习近平说：“中巴关系具有全球性、战略性、长远性，双方要继续坚定站在历史正确一边，共同践行真正的多边主义，为维护广大发展中国家共同利益发挥更大作用，推动构建更加公正合理的全球治理体系。”
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/52c3b55c118c560a8ba4b36dfa34ef38d1b99bb9d80b31d6874a3eaab3426ba2?w=800&ssl=1&quality=75" alt="习近平祝贺卢拉当选连任巴西总统"></div><p align="center"><em>习近平祝贺卢拉当选连任巴西总统</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2eebba8f886f2cb486d70f17969e095acae99841fcf99d97573cc4e1a60e0037?w=800&ssl=1&quality=75" alt="特朗普言行持续考验全球秩序 习近平与巴西总统通电话"></div><p align="center"><em>特朗普言行持续考验全球秩序 习近平与巴西总统通电话</em></p>
+
+卢拉也在社媒X发文称，2026年巴西与中国的双边贸易额将创下超1750亿美元（2276亿新元）的新高。“我强调了巴西希望在贸易、投资、关键矿产、人工智能、科技及卫生等领域深化与中国的关系。”
+
+卢拉说，他还和习近平谈及11月在深圳举行的中美俄三方会晤，一致认为大国之间开展对话对于寻求解决当前世界冲突至关重要。
+
+卢拉也表达了对今年早些时候在中国成立的“世界人工智能合作组织”（WAICO）的支持。WAICO总部位于上海，是北京方面为塑造全球人工智能发展与标准、抵御美国在人工智能领域影响所做努力的核心措施。
+
+卢拉还确认将出席2027年在中国举行的金砖国家峰会，两国政府正探讨在峰会期间安排一次由商界代表团陪同的双边访问。
+
+彭博社报道指出，对巴西而言，此次接触体现卢拉在与美国总统特朗普关系紧张的情况下，努力实现经济多元化，减少对美国的依赖。任何在关键矿产的重大发展都可能具有额外的地缘政治意义，因为巴西拥有仅次于中国的世界第二大稀土储量，而美国及伙伴国家正在竞相建立独立于北京的供应链。
+
+中国是巴西迄今为止最大的贸易伙伴，以及这个拉丁美洲最大经济体农产品出口的主要买家。
+
+去年，巴西供应了中国近四分之三的大豆进口，同时也是中国石油和铁矿石的主要来源国，这有助北京降低受中美贸易摩擦影响的风险。比亚迪等中国企业也向巴西制造业、能源等关键产业投入大量资金，每天都有大量中国制造的消费品进入巴西。
+
+自2023年卢拉重返执政以来，习近平一直与他保持着密切联系，在推动发展中国家拥有更大全球事务话语权的努力中找到了合作伙伴。两位领导人一直倡导“多极世界秩序”以及金砖国家的扩大。中国和巴西都是金砖国家的创始成员，北京方面将这视为制衡西方主导机构的重要力量。
+
+標籤：习近平、巴西、中国、中国政治、稀土
+
+
+---
 ### 习近平吁G20维护全球能源市场稳定
 
 *2026-12-16 08:38｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F39bd49f94cc0919e30a7f98f4fbd5172942ee43f108988b94abfeeaad3435275%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席习近平（左）当地时间星期二（12月15日）在二十国集团（G20）领导人迈阿密峰会第二阶段会议发表讲话，聚焦“能源富足”议题。右为美国总统特朗普。 （路透社）"></div><p align="center"><em>中国国家主席习近平（左）当地时间星期二（12月15日）在二十国集团（G20）领导人迈阿密峰会第二阶段会议发表讲话，聚焦“能源富足”议题。右为美国总统特朗普。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/39bd49f94cc0919e30a7f98f4fbd5172942ee43f108988b94abfeeaad3435275?w=800&ssl=1&quality=75" alt="中国国家主席习近平（左）当地时间星期二（12月15日）在二十国集团（G20）领导人迈阿密峰会第二阶段会议发表讲话，聚焦“能源富足”议题。右为美国总统特朗普。 （路透社）"></div><p align="center"><em>中国国家主席习近平（左）当地时间星期二（12月15日）在二十国集团（G20）领导人迈阿密峰会第二阶段会议发表讲话，聚焦“能源富足”议题。右为美国总统特朗普。 （路透社）</em></p>
 
 中国国家主席习近平呼吁二十国集团（G20）维护能源安全，加强政策沟通和协调，维护全球能源市场稳定；保障能源通道畅通，提升能源产业链供应链韧性；加强能源市场监测，维护能源价格稳定。
 
@@ -2710,9 +2730,9 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 第二，切实维护能源安全。习近平呼吁加强政策沟通和协调，维护全球能源市场稳定。保障能源通道畅通，提升能源产业链供应链韧性。加强能源市场监测，维护能源价格稳定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff14b0aa1ec86e9d24d8016c8ff42cffbc825d948737f4addb058bfebcb75aa02&q=75" alt="马杜罗下台后 首批委内瑞拉原油预计下周运抵中国"></div><p align="center"><em>马杜罗下台后 首批委内瑞拉原油预计下周运抵中国</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f14b0aa1ec86e9d24d8016c8ff42cffbc825d948737f4addb058bfebcb75aa02?w=800&ssl=1&quality=75" alt="马杜罗下台后 首批委内瑞拉原油预计下周运抵中国"></div><p align="center"><em>马杜罗下台后 首批委内瑞拉原油预计下周运抵中国</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa032d4f9d020fb467699722770a6edd772a1734a3e4826fc9d969a6217dc01e8&q=75" alt="中国借清洁能源技术优势深化与全球南方国家合作"></div><p align="center"><em>中国借清洁能源技术优势深化与全球南方国家合作</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a032d4f9d020fb467699722770a6edd772a1734a3e4826fc9d969a6217dc01e8?w=800&ssl=1&quality=75" alt="中国借清洁能源技术优势深化与全球南方国家合作"></div><p align="center"><em>中国借清洁能源技术优势深化与全球南方国家合作</em></p>
 
 第三，稳步推进能源转型。习近平表示，支持各国基于本国国情和发展阶段自主选择能源转型路径，并呼吁持续推动能源技术变革，拓展“绿色能源”合作，带动产业升级和优质技术普及。他认为，发达国家应履行承诺，为发展中国家提供资金、技术、能力建设支持。
 
@@ -2728,7 +2748,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-16 07:39｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8463ec5d1fe05f608baa7a07c864c08fa7ddc76137956e53a056da0b276efd85%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普（右）和中国国家主席习近平当地时间星期二（12月15日）在美国佛罗里达州多拉尔出席二十国集团（G20）领导人峰会期间共进晚餐。图为两人在晚餐前交谈。 （法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8463ec5d1fe05f608baa7a07c864c08fa7ddc76137956e53a056da0b276efd85?w=800&ssl=1&quality=75" alt="美国总统特朗普（右）和中国国家主席习近平当地时间星期二（12月15日）在美国佛罗里达州多拉尔出席二十国集团（G20）领导人峰会期间共进晚餐。图为两人在晚餐前交谈。 （法新社）"></div>
 
 美国总统特朗普（右）和中国国家主席习近平当地时间星期二（12月15日）在美国佛罗里达州多拉尔出席二十国集团（G20）领导人峰会期间共进晚餐。图为两人在晚餐前交谈。 （法新社）
 
@@ -2738,11 +2758,11 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 美国贸易代表格里尔接受路透社采访时称，中美双方正考虑短期延长贸易休战安排，特朗普与习近平会晤时，将就如何确保稀土及关键矿产供应更加畅通的问题，向中方表达关切。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbcde3af2014f688316cbc2b56f63e2eab3b6324f4517fec6307a40e0e40fa5f3&q=75" alt="美贸易代表寻求短期延长中美贸易休战期"></div><p align="center"><em>美贸易代表寻求短期延长中美贸易休战期</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bcde3af2014f688316cbc2b56f63e2eab3b6324f4517fec6307a40e0e40fa5f3?w=800&ssl=1&quality=75" alt="美贸易代表寻求短期延长中美贸易休战期"></div><p align="center"><em>美贸易代表寻求短期延长中美贸易休战期</em></p>
 
 习特G20峰会关税立场相左 分析：双方仍有动力维持密切互动
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffeb55ba9e1e4268e7877bcc601da0f4048c877e9b062d0ca2774b52f4bd413bf&q=75" alt="习特G20峰会关税立场相左 分析：双方仍有动力维持密切互动"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/feb55ba9e1e4268e7877bcc601da0f4048c877e9b062d0ca2774b52f4bd413bf?w=800&ssl=1&quality=75" alt="习特G20峰会关税立场相左 分析：双方仍有动力维持密切互动"></div>
 
 標籤：习特会、中美关系、中美贸易
 
@@ -2752,7 +2772,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-16 07:35｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a7a781d5dd106c6d0ae35511e4b92119604252008d7ea83682ba7be1192b286%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="2024年6月2日，英伟达首席执行官黄仁勋在台北国际电脑展开幕前的一场活动上，介绍英伟达Blackwell平台。 （路透社档案照）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a7a781d5dd106c6d0ae35511e4b92119604252008d7ea83682ba7be1192b286?w=800&ssl=1&quality=75" alt="2024年6月2日，英伟达首席执行官黄仁勋在台北国际电脑展开幕前的一场活动上，介绍英伟达Blackwell平台。 （路透社档案照）"></div>
 
 2024年6月2日，英伟达首席执行官黄仁勋在台北国际电脑展开幕前的一场活动上，介绍英伟达Blackwell平台。 （路透社档案照）
 
@@ -2766,11 +2786,11 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51d11d3271928a5cb82a491f76f8231e0b65769f6ae20bf100c77bdec97bd687&q=75" alt="消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/51d11d3271928a5cb82a491f76f8231e0b65769f6ae20bf100c77bdec97bd687?w=800&ssl=1&quality=75" alt="消息：黄仁勋受邀参加G20峰会晚宴 因在公司办公缺席"></div>
 
 英伟达晶片流向中国 卢特尼克将面对哪五大质问？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1cce8727240df09da9f18222e8748c2eeb06969886e9ac8f60b1d3a051351579&q=75" alt="英伟达晶片流向中国 卢特尼克将面对哪五大质问？"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1cce8727240df09da9f18222e8748c2eeb06969886e9ac8f60b1d3a051351579?w=800&ssl=1&quality=75" alt="英伟达晶片流向中国 卢特尼克将面对哪五大质问？"></div>
 
 標籤：黄仁勋、特朗普、习近平
 
@@ -2780,7 +2800,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-16 07:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b42a3413d97999110695f6ec5e9214b15d789236a55d8204dec95c856de8942%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="二十国集团（G20）领导人峰会星期二（12月15日）在美国佛罗里达州多拉尔举行第二场全体会议。图为美国总统特朗普（右）在会上发言，坐在他身旁的是中国国家主席习近平。 （法新社）"></div><p align="center"><em>二十国集团（G20）领导人峰会星期二（12月15日）在美国佛罗里达州多拉尔举行第二场全体会议。图为美国总统特朗普（右）在会上发言，坐在他身旁的是中国国家主席习近平。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b42a3413d97999110695f6ec5e9214b15d789236a55d8204dec95c856de8942?w=800&ssl=1&quality=75" alt="二十国集团（G20）领导人峰会星期二（12月15日）在美国佛罗里达州多拉尔举行第二场全体会议。图为美国总统特朗普（右）在会上发言，坐在他身旁的是中国国家主席习近平。 （法新社）"></div><p align="center"><em>二十国集团（G20）领导人峰会星期二（12月15日）在美国佛罗里达州多拉尔举行第二场全体会议。图为美国总统特朗普（右）在会上发言，坐在他身旁的是中国国家主席习近平。 （法新社）</em></p>
 
 美国贸易代表格里尔接受路透社采访时称，中美双方正考虑短期延长贸易休战安排，美国总统特朗普星期二（12月15日）与中国国家主席习近平会晤时，将就如何确保稀土及关键矿产供应更加畅通的问题，向中方表达关切。
 
@@ -2792,9 +2812,9 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 中国采取的反制措施，也使美国高科技产业所需的稀土、磁体及其他关键矿产供应几近中断，相关产品的出口也受到严格的许可限制。作为回应，美国暂停向仍处于发展阶段的中国航空产业提供航空发动机及零部件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffeb55ba9e1e4268e7877bcc601da0f4048c877e9b062d0ca2774b52f4bd413bf&q=75" alt="习特G20峰会关税立场相左 分析：双方仍有动力维持密切互动"></div><p align="center"><em>习特G20峰会关税立场相左 分析：双方仍有动力维持密切互动</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/feb55ba9e1e4268e7877bcc601da0f4048c877e9b062d0ca2774b52f4bd413bf?w=800&ssl=1&quality=75" alt="习特G20峰会关税立场相左 分析：双方仍有动力维持密切互动"></div><p align="center"><em>习特G20峰会关税立场相左 分析：双方仍有动力维持密切互动</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42273a4e9269847efe2ee895f38f80bdb3d1a852d26d0af25a7198b808de88db&q=75" alt="杨丹旭：中美G20峰会同场不同调"></div><p align="center"><em>杨丹旭：中美G20峰会同场不同调</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/42273a4e9269847efe2ee895f38f80bdb3d1a852d26d0af25a7198b808de88db?w=800&ssl=1&quality=75" alt="杨丹旭：中美G20峰会同场不同调"></div><p align="center"><em>杨丹旭：中美G20峰会同场不同调</em></p>
 
 格里尔说，中美在韩国釜山达成的贸易休战协议，旨在将稀土供应恢复至限制措施实施前的水平。尽管美国企业反映，获取稀土的情况已有所改善，但仍需取得进一步进展。
 
@@ -2818,7 +2838,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-16 05:00｜杨丹旭*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F62e80bd0fb89eabcda4ee334047aff130ea7640c76180b97a69ec1c03ea69f82%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普（右）当地时间星期一（12月14日）在佛罗里达州棕榈滩海湖庄园举行的G20峰会领导人晚宴上迎接宾客时，与中国国家主席习近平站在一起。 （法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/62e80bd0fb89eabcda4ee334047aff130ea7640c76180b97a69ec1c03ea69f82?w=800&ssl=1&quality=75" alt="美国总统特朗普（右）当地时间星期一（12月14日）在佛罗里达州棕榈滩海湖庄园举行的G20峰会领导人晚宴上迎接宾客时，与中国国家主席习近平站在一起。 （法新社）"></div>
 
 美国总统特朗普（右）当地时间星期一（12月14日）在佛罗里达州棕榈滩海湖庄园举行的G20峰会领导人晚宴上迎接宾客时，与中国国家主席习近平站在一起。 （法新社）
 
@@ -2838,7 +2858,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-15 23:32｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F34345fad52bbab6e717c75a1abe57f4c7f5a3d6ec701e0db8cbfdd0697ca9c95%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="台北上海双城论坛将在星期三（12月16日）上午登场，据报台湾知名艺人陶晶莹将担任主论坛主持人。陶晶莹身兼歌手及节目主持人，曾多次主持金马奖、金曲奖等大型颁奖典礼。 （陶晶莹脸书）"></div><p align="center"><em>台北上海双城论坛将在星期三（12月16日）上午登场，据报台湾知名艺人陶晶莹将担任主论坛主持人。陶晶莹身兼歌手及节目主持人，曾多次主持金马奖、金曲奖等大型颁奖典礼。 （陶晶莹脸书）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/34345fad52bbab6e717c75a1abe57f4c7f5a3d6ec701e0db8cbfdd0697ca9c95?w=800&ssl=1&quality=75" alt="台北上海双城论坛将在星期三（12月16日）上午登场，据报台湾知名艺人陶晶莹将担任主论坛主持人。陶晶莹身兼歌手及节目主持人，曾多次主持金马奖、金曲奖等大型颁奖典礼。 （陶晶莹脸书）"></div><p align="center"><em>台北上海双城论坛将在星期三（12月16日）上午登场，据报台湾知名艺人陶晶莹将担任主论坛主持人。陶晶莹身兼歌手及节目主持人，曾多次主持金马奖、金曲奖等大型颁奖典礼。 （陶晶莹脸书）</em></p>
 
 台北上海双城论坛将在星期三（12月16日）上午登场，据报台湾知名艺人陶晶莹将担任主论坛主持人。根据历届论坛的公开纪录，这将是双城论坛首次由艺人担任主论坛主持人。
 
@@ -2850,9 +2870,9 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 本届主论坛以“城市的未来：前瞻创新、永续发展”为主题，双方预计签署两项有关时尚产业及交通经验交流的合作备忘录。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec363f472de9bf85d806b8638af077a599082b8b51f69bc55a86ad5f34f46de3&q=75" alt="双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”"></div><p align="center"><em>双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec363f472de9bf85d806b8638af077a599082b8b51f69bc55a86ad5f34f46de3?w=800&ssl=1&quality=75" alt="双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”"></div><p align="center"><em>双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e7c40676417c6d2083c335e66cbf7c3e678b973989285696ac16a54be3d429a&q=75" alt="台湾首禁上海台办主任赴台参加双城论坛"></div><p align="center"><em>台湾首禁上海台办主任赴台参加双城论坛</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2e7c40676417c6d2083c335e66cbf7c3e678b973989285696ac16a54be3d429a?w=800&ssl=1&quality=75" alt="台湾首禁上海台办主任赴台参加双城论坛"></div><p align="center"><em>台湾首禁上海台办主任赴台参加双城论坛</em></p>
 
 台北与上海自2010年起每年轮流举办双城论坛，这是目前两岸层级最高的官方交流平台。上海此次派出百人代表团赴台，但上海市台办主任及副主任的赴台申请都未获得台湾方面批准，这是双城论坛历来首次没有上海市台办领导层参与。
 
@@ -2866,7 +2886,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-15 22:42｜吕爱丽*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9def54ac6bbd96ad95ae9499449db1f1f941b7e2a40fb28180038c813f0cfd06%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="台北市长蒋万安（右）与上海市副市长卢山（左）星期二（12月15日）在台北圆山大饭店举行的双城论坛欢迎晚宴上互相举杯祝酒致意。 （路透社）"></div><p align="center"><em>台北市长蒋万安（右）与上海市副市长卢山（左）星期二（12月15日）在台北圆山大饭店举行的双城论坛欢迎晚宴上互相举杯祝酒致意。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9def54ac6bbd96ad95ae9499449db1f1f941b7e2a40fb28180038c813f0cfd06?w=800&ssl=1&quality=75" alt="台北市长蒋万安（右）与上海市副市长卢山（左）星期二（12月15日）在台北圆山大饭店举行的双城论坛欢迎晚宴上互相举杯祝酒致意。 （路透社）"></div><p align="center"><em>台北市长蒋万安（右）与上海市副市长卢山（左）星期二（12月15日）在台北圆山大饭店举行的双城论坛欢迎晚宴上互相举杯祝酒致意。 （路透社）</em></p>
 
 刚赢得连任的台北市长蒋万安 在台北上海双城论坛欢迎晚宴上，将双方得以再次相聚归功于市府团队过去四年的施政成绩及市民的支持，并称自己坚信“双城好、两岸好”。上海副市长卢山则以“亲近、亲切、亲情”三个“亲”，阐述两岸同根同源的历史文化联系，强调“两岸一家亲”。
 
@@ -2878,9 +2898,9 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 他感谢17年来两市历届市府团队开启这条对话之路，并承诺自己一定会坚定地走下去，也特别向“这一次没有办法前来，但一直始终做出贡献的朋友”致谢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e7c40676417c6d2083c335e66cbf7c3e678b973989285696ac16a54be3d429a&q=75" alt="台湾首禁上海台办主任赴台参加双城论坛"></div><p align="center"><em>台湾首禁上海台办主任赴台参加双城论坛</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2e7c40676417c6d2083c335e66cbf7c3e678b973989285696ac16a54be3d429a?w=800&ssl=1&quality=75" alt="台湾首禁上海台办主任赴台参加双城论坛"></div><p align="center"><em>台湾首禁上海台办主任赴台参加双城论坛</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1fd45674bdcc6a2d1dc253832848820aa86497acbae42e506c8375c725a51159&q=75" alt="台湾政府同意上海团访台参加双城论坛"></div><p align="center"><em>台湾政府同意上海团访台参加双城论坛</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1fd45674bdcc6a2d1dc253832848820aa86497acbae42e506c8375c725a51159?w=800&ssl=1&quality=75" alt="台湾政府同意上海团访台参加双城论坛"></div><p align="center"><em>台湾政府同意上海团访台参加双城论坛</em></p>
 
 卢山则以三个“亲”阐述上海与台北的紧密联系。他说，两座城市不仅距离近，还有不少相同的街道名称，在上海可以吃到台湾卤肉饭，在台北夜市则能找到上海大馄饨。双方早已把对方写在自己的地名和菜单上，印刻在各自的城市记忆中。这并非巧合，而是两岸同根同源的历史和文化联系。
 
@@ -2890,9 +2910,9 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 双方随后互赠礼品、举杯致意，并合影留念。蒋万安送上以台湾蓝鹊及蝴蝶兰为主题的法蓝瓷摆饰，卢山则回赠名为“上海之门”的手绘珐琅釉面砖拼贴画，象征两座城市持续敞开交流大门。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05d9a4dbf4251ae8d80e7df363984a6f07be64f17134cead562fed752f5be311&q=75" alt="台北市长蒋万安（右）与上海副市长卢山星期二（12月15日）在台北上海双城论坛欢迎晚宴上举杯致意。（台北市政府提供）"></div><p align="center"><em>台北市长蒋万安（右）与上海副市长卢山星期二（12月15日）在台北上海双城论坛欢迎晚宴上举杯致意。（台北市政府提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/05d9a4dbf4251ae8d80e7df363984a6f07be64f17134cead562fed752f5be311?w=800&ssl=1&quality=75" alt="台北市长蒋万安（右）与上海副市长卢山星期二（12月15日）在台北上海双城论坛欢迎晚宴上举杯致意。（台北市政府提供）"></div><p align="center"><em>台北市长蒋万安（右）与上海副市长卢山星期二（12月15日）在台北上海双城论坛欢迎晚宴上举杯致意。（台北市政府提供）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a840316fd7ee702715e38765abe2ef84dbe09a672792b5a144b3516c4286cda&q=75" alt="台北市长蒋万安在双城论坛欢迎晚宴上，向上海副市长卢山赠送以台湾蓝鹊及蝴蝶兰为主题的法蓝瓷摆饰。（台北市政府提供）"></div><p align="center"><em>台北市长蒋万安在双城论坛欢迎晚宴上，向上海副市长卢山赠送以台湾蓝鹊及蝴蝶兰为主题的法蓝瓷摆饰。（台北市政府提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a840316fd7ee702715e38765abe2ef84dbe09a672792b5a144b3516c4286cda?w=800&ssl=1&quality=75" alt="台北市长蒋万安在双城论坛欢迎晚宴上，向上海副市长卢山赠送以台湾蓝鹊及蝴蝶兰为主题的法蓝瓷摆饰。（台北市政府提供）"></div><p align="center"><em>台北市长蒋万安在双城论坛欢迎晚宴上，向上海副市长卢山赠送以台湾蓝鹊及蝴蝶兰为主题的法蓝瓷摆饰。（台北市政府提供）</em></p>
 
 记者在现场看到，晚宴菜单上的10道菜肴大量选用台湾各地食材，包括屏东东港乌鱼子、澎湖大明虾、宜兰三星葱及金门高粱酒等。餐后甜点则是蒋介石夫人宋美龄生前喜爱的圆山大饭店招牌红豆松糕。
 
@@ -3052,8 +3072,6 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 中国外交部官网的信息显示，外交部翻译司的主要职责包括负责国家重要外事活动、外交文件和文书的英、法、西、葡文翻译工作；统筹协调各语种翻译人员的专业培训和业务指导工作。
 
-今年首11个月中国房地产开发投资跌22.1% 2022年来最大降幅
-
 李家超：驻港公司达1万1810家 连续三年创新高
 
 標籤：中国外交部
@@ -3064,7 +3082,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-15 18:44｜江华*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F176a5f41590d7167aeda80dd114d0f169c8bfc0c1d06833a91bdd806e6d49642%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国甘肃会宁星期一（12月14日）发生地震后，中共政治局委员、国务院副总理刘国中率国务院工作组到甘肃、宁夏地震灾区指导抗震救灾工作。图为刘国中（右二）在宁夏西吉县震湖乡了解受灾情况。 （新华社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/176a5f41590d7167aeda80dd114d0f169c8bfc0c1d06833a91bdd806e6d49642?w=800&ssl=1&quality=75" alt="中国甘肃会宁星期一（12月14日）发生地震后，中共政治局委员、国务院副总理刘国中率国务院工作组到甘肃、宁夏地震灾区指导抗震救灾工作。图为刘国中（右二）在宁夏西吉县震湖乡了解受灾情况。 （新华社）"></div>
 
 中国甘肃会宁星期一（12月14日）发生地震后，中共政治局委员、国务院副总理刘国中率国务院工作组到甘肃、宁夏地震灾区指导抗震救灾工作。图为刘国中（右二）在宁夏西吉县震湖乡了解受灾情况。 （新华社）
 
@@ -3074,33 +3092,49 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 这次全会将审议关于“推进全面从严治党”，以及关于召开上海市第十三次党代会的两份重要文件，均事关清除陈吉宁“余毒”影响、整饬官场吏治生态。
 
-今年首11个月中国房地产开发投资跌22.1% 2022年来最大降幅
-
 標籤：中国政治、中国、国务院、中国政坛人事
 
 
 ---
-### 王菲时隔23年再发专辑 话题登微博热搜
+### G20“全家福”暗藏玄机 “特朗普光环”辉映会场
 
-*2026-12-15 18:36｜联合早报*
+*2026-12-15 23:52｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F164e3b14e261416d91e47f3d453c62e9db844a28a5a5bcd6f6c064d4c322f4e3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国知名歌手王菲星期二（12月15日）时隔23年推出全新专辑。图为她去年在央视春晚舞台上献唱歌曲《世界赠予我的》。 （互联网）"></div><p align="center"><em>中国知名歌手王菲星期二（12月15日）时隔23年推出全新专辑。图为她去年在央视春晚舞台上献唱歌曲《世界赠予我的》。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F64134bf751ff33a6741c8a631467c72fd3aec27a8700b6764960e23877733f69%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="二十国集团（G20）成员国与受邀国家的领导人，星期一（12月14日）在美国迈阿密的特朗普多拉尔国家高尔夫度假村拍摄“全家福”。东道主美国总统特朗普第一排居中，左右两侧分别是土耳其总统埃尔多安（右四）与中国国家主席习近平（左四）。下届轮值主席国英国首相伯纳姆（左二）和欧盟主席冯德莱恩（左一）与日本首相高市早苗（左三）站在最后一排。新加坡总理黄循财在冯德莱恩正前方（最后第二排左二）。 （法新社）"></div><p align="center"><em>二十国集团（G20）成员国与受邀国家的领导人，星期一（12月14日）在美国迈阿密的特朗普多拉尔国家高尔夫度假村拍摄“全家福”。东道主美国总统特朗普第一排居中，左右两侧分别是土耳其总统埃尔多安（右四）与中国国家主席习近平（左四）。下届轮值主席国英国首相伯纳姆（左二）和欧盟主席冯德莱恩（左一）与日本首相高市早苗（左三）站在最后一排。新加坡总理黄循财在冯德莱恩正前方（最后第二排左二）。 （法新社）</em></p>
 
-中国知名歌手王菲时隔23年推出全新专辑，相关话题一度登上微博热搜榜。
+（迈阿密综合电）由美国总统 特朗普 做东举办的 二十国集团（G20）领导人峰会 ，从打破传统的领导人“全家福”站位安排，到会场无处不在的“特朗普家族元素”，尽显主人家鲜明的个人喜好和风格，时刻提醒着与会各国嘉宾，这是谁的主场。
 
-综合澎湃新闻和《新京报》报道，王菲星期二（12月15日）上午10时，在毫无预告的情况下，在各大音乐平台推出全新迷你专辑（EP）《是名王菲》。这张专辑收录六首歌曲，以及两段纯器乐间奏，其中两首歌由王菲亲自作词。
+峰会星期一（12月14日）正式拉开帷幕，与会嘉宾大合照按惯例在峰会首日欢迎仪式过后、各国领导人步入会场开始第一场会议之前拍摄。据彭博社报道，G20大合影的站位并不固定，而以特朗普不按牌理出牌的行事作风，从嘉宾合照站位安排可一窥他“心之所向”。
 
-王菲无预警发布新专辑的消息迅速引爆中国社交媒体。截至星期二下午2时05分，微博话题“王菲发布新专辑”的阅读量已接近4000万次，一度登上微博热搜榜第六位。
+全家福中，特朗普本人居中，左右两侧分别是土耳其总统埃尔多安和中国国家主席习近平，凸显东道主对这两位领导人的重视。让特朗普选上站在左右两侧的领导人都已在位多年，分别于2014年和2013年上台执政至今，论资历最深。
 
-在微博有超过1400万名粉丝的中国音乐博主“耳帝”也发文表达惊讶，称王菲在没有走漏半点风声的情况下推出新专辑，“OMG（我的天），不是玩笑，不是AI编造的假新闻”。
+按过去惯例，一般站在东道主两侧的，应该是大会上一届与下一届轮值主席国领导人。但这回，上届东道主南非总统拉马福萨未获邀出席；而明年轮值主席国英国的首相伯纳姆，却被安排到最后一排。
 
-王菲出生于北京，1989年在香港出道，1990年代迅速走红，成为华语乐坛最具代表性的女歌手之一，代表作包括《我愿意》《天空》《红豆》等。
+彭博社分析，伯纳姆到迈阿密与会，是为了要让国际社会听到他对俄罗斯发动俄乌战争的批评。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F28db4f1cda294ba47527c0d8748e34e2b76573638beed18f33c939ad87ac5b75&q=75" alt="王菲睽违23年无预警发新EP 预告元旦北京办光影展"></div><p align="center"><em>王菲睽违23年无预警发新EP 预告元旦北京办光影展</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5970ff66bd6e96bd41d36533b446785e4fadc25c53038cbd0fdcfedd9b6d72cb?w=800&ssl=1&quality=75" alt="G20多国领袖吁监管AI 英国拟促中美达成安全协议"></div><p align="center"><em>G20多国领袖吁监管AI 英国拟促中美达成安全协议</em></p>
 
-王菲自2003年推出专辑《将爱》后，逐渐淡出歌坛，但仍不时推出单曲及影视主题曲，并多次登上中国央视春节联欢晚会舞台，包括去年和今年分别献唱《世界赠予我的》和《你我经历的一刻》。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac074e850146580b5c45b441af170f5f1454ef24f25e0c06c8e7503469bb19fd&q=75" alt="G20公报草案脚注藏玄机 采用特朗普偏好的“超级智能”"></div><p align="center"><em>G20公报草案脚注藏玄机 采用特朗普偏好的“超级智能”</em></p>
 
-標籤：王菲、微博
+伯纳姆一再阻挡特朗普和普京所支持的阿联酋外交官拉娜·努赛贝（Lana Nusseibeh）竞选下一任联合国秘书长，可能引起了特朗普不悦，于是在合照中被赶到最后排，与他并肩同排的还有欧盟主席冯德莱恩，和日本首相高市早苗。
+
+德国总理默茨站在倒数第二排的最右边角落、同排最左边角落的加拿大总理卡尼隔着远距离。意大利总理梅洛尼则独自一人站在前一排。唯一“跻身”第一排的欧洲领导人，是即将卸任的法国总统马克龙。
+
+亚洲领导人当中，印度总理莫迪与韩国总统李在明在第三排左边并肩站立，第三排偏右则是越南国家主席苏林（右五）与印度尼西亚总统普拉博沃（右四）。新加坡总理黄循财的站位则在冯德莱恩正前方。
+
+但要说这个排位只反映特朗普的喜好，却也不尽是事实，他们的站法似乎也有一定规律。前三排除了印度总理莫迪之外，大多是美洲、中东、亚洲、非洲、欧洲国家元首，而总理、首相等政府首脑大多站在后几排。
+
+代表俄罗斯出席的外长拉夫罗夫则因不是领导人而未受邀合影。
+
+彭博社还指出，特朗普对习近平的重视，也不限于合影站位。在罕见全程直播的全体会议上，习近平就坐在特朗普身边；在海湖庄园举办的盛大晚宴上，两人也一同入场。两位元首星期二（15日）举行会晤和共进晚餐，也是本届峰会各界关注的重点。
+
+另一方面，由于这次峰会的两个主要场地都是特朗普家族的产业，外界也指责他持续模糊家族商业利益与美国总统职权之间的界限。
+
+不过，从多拉尔俱乐部红地毯旁矗立着的4.6米高、贴满金箔的特朗普铜像，到印有醒目特朗普字样与家族徽章的餐食、水瓶、餐巾纸，甚至是垃圾桶都随处可见特朗普家族纹章，这位美国总统显然乐在其中。
+
+特朗普曾表明，他不会从这些接待活动中牟利。他星期一在招待各国领导人时就说：“能在我深爱的地方接待各位，真是莫大的荣幸。”
+
+標籤：二十国集团（G20）、特朗普、习近平、特朗普集团
 
 
 ---
@@ -3122,7 +3156,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef6a9a972eda273e5ea6fd7052900d791dff4473ea21d5d58d359b4694712632&q=75" alt="高市早苗与习近平深圳短暂交谈 未举行正式会谈"></div><p align="center"><em>高市早苗与习近平深圳短暂交谈 未举行正式会谈</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6cedd6776d7f26f11a79faeb893acfc71ada268fc283aa8f5dc1acdf62616314&q=75" alt="高市早苗G20峰会期间主动跟习近平握手"></div><p align="center"><em>高市早苗G20峰会期间主动跟习近平握手</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6cedd6776d7f26f11a79faeb893acfc71ada268fc283aa8f5dc1acdf62616314?w=800&ssl=1&quality=75" alt="高市早苗G20峰会期间主动跟习近平握手"></div><p align="center"><em>高市早苗G20峰会期间主动跟习近平握手</em></p>
 
 她还说，非市场政策和做法如不透明和过度补贴等，造成产能过剩，这加剧了全球失衡，国际社会必须相互协调以应对。
 
@@ -3146,7 +3180,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-15 23:12｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01dc7466cdb0d10f9b2c36e08a2cf678051437f372818701eae3f4173e664818%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普此前提议将“人工智能”改称为“超级智能”。 （路透社）"></div><p align="center"><em>美国总统特朗普此前提议将“人工智能”改称为“超级智能”。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/01dc7466cdb0d10f9b2c36e08a2cf678051437f372818701eae3f4173e664818?w=800&ssl=1&quality=75" alt="美国总统特朗普此前提议将“人工智能”改称为“超级智能”。 （路透社）"></div><p align="center"><em>美国总统特朗普此前提议将“人工智能”改称为“超级智能”。 （路透社）</em></p>
 
 二十国集团（G20） 公报中最引人注目的内容，藏在一则脚注里。脚注指出，出于“尊重美国担任主席国”，各国领导人同意采用美国总统 特朗普 偏好的说法，将人工智能（AI）称为“超级智能（Super Intelligence，简称SI）”。
 
@@ -3156,9 +3190,9 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 另外，草案对美国所倡导的“回归基础”（back-to-basics）方针表示欢迎，并强调减少繁文缛节、确保供应链正常运作，对于促进经济增长至关重要，尤其是在能源、粮食、化肥和关键矿产等领域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d6457eb8567ac8c9d6afa1c3b0c47e686f11d4f21e8cf1a64d2c0f1d5b07616&q=75" alt="特朗普：美国政府将正式把人工智能更名“超级智能”"></div><p align="center"><em>特朗普：美国政府将正式把人工智能更名“超级智能”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d6457eb8567ac8c9d6afa1c3b0c47e686f11d4f21e8cf1a64d2c0f1d5b07616?w=800&ssl=1&quality=75" alt="特朗普：美国政府将正式把人工智能更名“超级智能”"></div><p align="center"><em>特朗普：美国政府将正式把人工智能更名“超级智能”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5970ff66bd6e96bd41d36533b446785e4fadc25c53038cbd0fdcfedd9b6d72cb&q=75" alt="G20多国领袖吁监管AI 英国拟促中美达成安全协议"></div><p align="center"><em>G20多国领袖吁监管AI 英国拟促中美达成安全协议</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5970ff66bd6e96bd41d36533b446785e4fadc25c53038cbd0fdcfedd9b6d72cb?w=800&ssl=1&quality=75" alt="G20多国领袖吁监管AI 英国拟促中美达成安全协议"></div><p align="center"><em>G20多国领袖吁监管AI 英国拟促中美达成安全协议</em></p>
 
 標籤：二十国集团（G20）峰会、特朗普
 
@@ -3168,7 +3202,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-15 22:57｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6695ff2fbe6e434e23ef9542460e22e83d9c5f8d492638da314008a3427da888%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="《纽约时报》与谷歌扩大内容授权协议，并指出只有在相关合作符合报社的战略方向，并能体现新闻报道价值的情况下，公司才会参与。 （路透社档案照片）"></div><p align="center"><em>《纽约时报》与谷歌扩大内容授权协议，并指出只有在相关合作符合报社的战略方向，并能体现新闻报道价值的情况下，公司才会参与。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6695ff2fbe6e434e23ef9542460e22e83d9c5f8d492638da314008a3427da888?w=800&ssl=1&quality=75" alt="《纽约时报》与谷歌扩大内容授权协议，并指出只有在相关合作符合报社的战略方向，并能体现新闻报道价值的情况下，公司才会参与。 （路透社档案照片）"></div><p align="center"><em>《纽约时报》与谷歌扩大内容授权协议，并指出只有在相关合作符合报社的战略方向，并能体现新闻报道价值的情况下，公司才会参与。 （路透社档案照片）</em></p>
 
 《纽约时报》与 谷歌 扩大内容授权协议，将允许谷歌在 人工智能 （AI） 产品与服务中使用报社内容。这是AI开发商与新闻出版商近期达成的一系列协议之一，这些出版商正寻求就新闻内容的使用获得报酬。
 
@@ -3180,9 +3214,9 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 本月较早前，《纽约时报》起诉太空探索科技公司（SpaceX）子公司SpaceXSI，指控这家公司未经许可，擅自使用《纽约时报》数百万篇文章训练AI聊天机器人Grok。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8d7a029cc4e076425395db8cdf4623d4ea83899d44fb1a78b522a80ae579c36&q=75" alt="马斯克：谷歌有意向SpaceX租用更多算力"></div><p align="center"><em>马斯克：谷歌有意向SpaceX租用更多算力</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8d7a029cc4e076425395db8cdf4623d4ea83899d44fb1a78b522a80ae579c36?w=800&ssl=1&quality=75" alt="马斯克：谷歌有意向SpaceX租用更多算力"></div><p align="center"><em>马斯克：谷歌有意向SpaceX租用更多算力</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ce58312eb18bf199b7499faa7bd12c3665f4a0f04b2955d7187b550456c4dea&q=75" alt="谷歌推出Gemini AI代理 可处理电邮与代办事务"></div><p align="center"><em>谷歌推出Gemini AI代理 可处理电邮与代办事务</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ce58312eb18bf199b7499faa7bd12c3665f4a0f04b2955d7187b550456c4dea?w=800&ssl=1&quality=75" alt="谷歌推出Gemini AI代理 可处理电邮与代办事务"></div><p align="center"><em>谷歌推出Gemini AI代理 可处理电邮与代办事务</em></p>
 
 《纽约时报》也宣布，将关闭应用程序编程接口（API），以保护知识产权免遭未经授权的使用。
 
@@ -3196,7 +3230,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-15 22:34｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82a062a5daa80b88e57ceea38abb3ad913be02a219d34127f6cb2a483ea4aab3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普星期一（12月14日）晚间在自己的海湖庄园设宴款待G20领导人，他期间与美国国务卿鲁比奥（左）及谷歌首席执行官皮查伊（右）交谈。 （法新社）"></div><p align="center"><em>美国总统特朗普星期一（12月14日）晚间在自己的海湖庄园设宴款待G20领导人，他期间与美国国务卿鲁比奥（左）及谷歌首席执行官皮查伊（右）交谈。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/82a062a5daa80b88e57ceea38abb3ad913be02a219d34127f6cb2a483ea4aab3?w=800&ssl=1&quality=75" alt="美国总统特朗普星期一（12月14日）晚间在自己的海湖庄园设宴款待G20领导人，他期间与美国国务卿鲁比奥（左）及谷歌首席执行官皮查伊（右）交谈。 （法新社）"></div><p align="center"><em>美国总统特朗普星期一（12月14日）晚间在自己的海湖庄园设宴款待G20领导人，他期间与美国国务卿鲁比奥（左）及谷歌首席执行官皮查伊（右）交谈。 （法新社）</em></p>
 
 美国总统 特朗普 在招待二十国集团（G20）领导人的晚宴上说，他对在场的一些人没有丝毫尊重。
 
@@ -3208,9 +3242,9 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 特朗普开玩笑时，特别提到德国总理 默茨 。默茨早前在G20峰会上发表讲话时，严厉批评普京。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F501737d6342cedbe883cd5406b2a72692af977f79f59e359716308a132162f5e&q=75" alt="俄乌领导人均未到场 G20峰会推动和谈难有突破"></div><p align="center"><em>俄乌领导人均未到场 G20峰会推动和谈难有突破</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/501737d6342cedbe883cd5406b2a72692af977f79f59e359716308a132162f5e?w=800&ssl=1&quality=75" alt="俄乌领导人均未到场 G20峰会推动和谈难有突破"></div><p align="center"><em>俄乌领导人均未到场 G20峰会推动和谈难有突破</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd84b1209093ccd6033e88970f2cdefed099506a108f590c66f989b7192c24ca5&q=75" alt="特朗普盼G20领袖尊重视频参会的普京"></div><p align="center"><em>特朗普盼G20领袖尊重视频参会的普京</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d84b1209093ccd6033e88970f2cdefed099506a108f590c66f989b7192c24ca5?w=800&ssl=1&quality=75" alt="特朗普盼G20领袖尊重视频参会的普京"></div><p align="center"><em>特朗普盼G20领袖尊重视频参会的普京</em></p>
 
 特朗普对默茨说：“德国的发言比其他任何国家都更强硬……哎呀，你今天可真是狠狠地批评了某个人，不是吗？”
 
@@ -3228,7 +3262,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-15 22:13｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5347d8f7dea5a23dda013aa2ac1719763e4b6a7f4823d799a33739d4da884a1e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="欧盟原本希望双方在星期三（12月16日）于布鲁塞尔签署贸易协定时，一并宣布完成投资保护协定的谈判，但谈判代表未能及时解决分歧。 （路透社档案照片）"></div><p align="center"><em>欧盟原本希望双方在星期三（12月16日）于布鲁塞尔签署贸易协定时，一并宣布完成投资保护协定的谈判，但谈判代表未能及时解决分歧。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5347d8f7dea5a23dda013aa2ac1719763e4b6a7f4823d799a33739d4da884a1e?w=800&ssl=1&quality=75" alt="欧盟原本希望双方在星期三（12月16日）于布鲁塞尔签署贸易协定时，一并宣布完成投资保护协定的谈判，但谈判代表未能及时解决分歧。 （路透社档案照片）"></div><p align="center"><em>欧盟原本希望双方在星期三（12月16日）于布鲁塞尔签署贸易协定时，一并宣布完成投资保护协定的谈判，但谈判代表未能及时解决分歧。 （路透社档案照片）</em></p>
 
 三名知情者透露，印度与欧盟未能就一项投资保护协定的关键条款达成一致，导致原计划于本周敲定的协议被迫推迟。
 
@@ -3240,9 +3274,9 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 其中两名知情者说，印度在税收和国际仲裁问题上不愿改变立场。此前，印度与英国之间的投资条约谈判也因印度类似的保留意见而陷入停滞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb44f1c74951d64f0c6cc8810c99c6076670b2e4888093fb9f2e31ab492e33da6&q=75" alt="加拿大印度达成贸易协议 逾95%双边贸易将减免关税"></div><p align="center"><em>加拿大印度达成贸易协议 逾95%双边贸易将减免关税</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b44f1c74951d64f0c6cc8810c99c6076670b2e4888093fb9f2e31ab492e33da6?w=800&ssl=1&quality=75" alt="加拿大印度达成贸易协议 逾95%双边贸易将减免关税"></div><p align="center"><em>加拿大印度达成贸易协议 逾95%双边贸易将减免关税</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ac381a3ed9fb51b3cacf140d35d13ecf6a0891caaac00a97b9c6e776ee2620e&q=75" alt="美国与越南印度签署贸易相关协议 惟最终关税仍不明朗"></div><p align="center"><em>美国与越南印度签署贸易相关协议 惟最终关税仍不明朗</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ac381a3ed9fb51b3cacf140d35d13ecf6a0891caaac00a97b9c6e776ee2620e?w=800&ssl=1&quality=75" alt="美国与越南印度签署贸易相关协议 惟最终关税仍不明朗"></div><p align="center"><em>美国与越南印度签署贸易相关协议 惟最终关税仍不明朗</em></p>
 
 负责欧盟27个成员国贸易政策的欧盟委员会拒绝就敲定这项协定的时间表置评，仅称双方目前正进行“密切磋商”。负责牵头谈判的印度财政部未对此作出回应。
 
@@ -3266,7 +3300,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-15 22:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdcf283dc501c957a12c83ead4d92b90e9086061503758f3865ce45f9c4f11ccf%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="巴西、加拿大和墨西哥领导人都出席星期一和星期二（12月14日和15日）在美国佛罗里达州迈阿密举行的二十国集团（G20）峰会。 （林明顺摄）"></div><p align="center"><em>巴西、加拿大和墨西哥领导人都出席星期一和星期二（12月14日和15日）在美国佛罗里达州迈阿密举行的二十国集团（G20）峰会。 （林明顺摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dcf283dc501c957a12c83ead4d92b90e9086061503758f3865ce45f9c4f11ccf?w=800&ssl=1&quality=75" alt="巴西、加拿大和墨西哥领导人都出席星期一和星期二（12月14日和15日）在美国佛罗里达州迈阿密举行的二十国集团（G20）峰会。 （林明顺摄）"></div><p align="center"><em>巴西、加拿大和墨西哥领导人都出席星期一和星期二（12月14日和15日）在美国佛罗里达州迈阿密举行的二十国集团（G20）峰会。 （林明顺摄）</em></p>
 
 巴西、加拿大和墨西哥宣布建立新的合作伙伴关系，联手加强在贸易、关键矿产和气候领域的合作。
 
@@ -3278,9 +3312,9 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 另外，卡尼也说，他不会与美国签署一项只有利于美国汽车行业的协议。“我们不会为了避免美国汽车业面临更糟糕的局面，就签署一项不利的协议。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86423cc0e659047d92aacaf102ba0784b42529b422f405f696f80ec5bfc466d2&q=75" alt="分析：中期选举失利仍加码关税 特朗普图维持经济政策主导权"></div><p align="center"><em>分析：中期选举失利仍加码关税 特朗普图维持经济政策主导权</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/86423cc0e659047d92aacaf102ba0784b42529b422f405f696f80ec5bfc466d2?w=800&ssl=1&quality=75" alt="分析：中期选举失利仍加码关税 特朗普图维持经济政策主导权"></div><p align="center"><em>分析：中期选举失利仍加码关税 特朗普图维持经济政策主导权</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa87327c487d6a22835c18baafa2c56a73ef2091678b8d3fa254cbb73a5729edf&q=75" alt="共和党中期选举失利 各国或更有底气抗衡特朗普贸易政策"></div><p align="center"><em>共和党中期选举失利 各国或更有底气抗衡特朗普贸易政策</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a87327c487d6a22835c18baafa2c56a73ef2091678b8d3fa254cbb73a5729edf?w=800&ssl=1&quality=75" alt="共和党中期选举失利 各国或更有底气抗衡特朗普贸易政策"></div><p align="center"><em>共和党中期选举失利 各国或更有底气抗衡特朗普贸易政策</em></p>
 
 1991年，巴西与阿根廷、巴拉圭和乌拉圭共同创立南方共同市场，这是一个基本实现零关税的南美贸易区。此后，玻利维亚也加入这个组织。加拿大此前一直在与该组织整体进行贸易协定谈判，但谈判过程进展缓慢，久拖未决。
 
@@ -3306,7 +3340,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 *2026-12-15 21:50｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F63ce25a86270c1073a2d75837f8f3ffe17a9a9bca80e5ac171c9688f8c09a4f5%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="英国竞争与市场管理局（CMA）星期一（12月14日）发布临时指令，要求Meta允许竞争对手的人工智能代理继续在WhatsApp上运行。 （路透社档案照片）"></div><p align="center"><em>英国竞争与市场管理局（CMA）星期一（12月14日）发布临时指令，要求Meta允许竞争对手的人工智能代理继续在WhatsApp上运行。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/63ce25a86270c1073a2d75837f8f3ffe17a9a9bca80e5ac171c9688f8c09a4f5?w=800&ssl=1&quality=75" alt="英国竞争与市场管理局（CMA）星期一（12月14日）发布临时指令，要求Meta允许竞争对手的人工智能代理继续在WhatsApp上运行。 （路透社档案照片）"></div><p align="center"><em>英国竞争与市场管理局（CMA）星期一（12月14日）发布临时指令，要求Meta允许竞争对手的人工智能代理继续在WhatsApp上运行。 （路透社档案照片）</em></p>
 
 英国 竞争监管机构已发布一项临时指令，要求 Meta 允许竞争对手的人工智能（AI）代理继续在 WhatsApp 上运行。
 
@@ -3318,9 +3352,9 @@ CMA指出，Meta上个月在英国推出自有的AI代理“Muse”，能够直�
 
 CMA说，在调查期间，这些临时措施将持续有效，但并不代表监管机构已经认定Meta违反规定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82b674be55818f2adf6dbb59adf42d7c450a1335645e873678df04722514b791&q=75" alt="DeepSeek扩大AI代理团队招聘 加速布局自动化办公"></div><p align="center"><em>DeepSeek扩大AI代理团队招聘 加速布局自动化办公</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/82b674be55818f2adf6dbb59adf42d7c450a1335645e873678df04722514b791?w=800&ssl=1&quality=75" alt="DeepSeek扩大AI代理团队招聘 加速布局自动化办公"></div><p align="center"><em>DeepSeek扩大AI代理团队招聘 加速布局自动化办公</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ce58312eb18bf199b7499faa7bd12c3665f4a0f04b2955d7187b550456c4dea&q=75" alt="谷歌推出Gemini AI代理 可处理电邮与代办事务"></div><p align="center"><em>谷歌推出Gemini AI代理 可处理电邮与代办事务</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ce58312eb18bf199b7499faa7bd12c3665f4a0f04b2955d7187b550456c4dea?w=800&ssl=1&quality=75" alt="谷歌推出Gemini AI代理 可处理电邮与代办事务"></div><p align="center"><em>谷歌推出Gemini AI代理 可处理电邮与代办事务</em></p>
 
 Meta则重申，CMA没有理由干预“WhatsApp商业API”（WhatsApp Business API）。这项接口让外部服务能够与WhatsApp连接和互动。
 
@@ -3344,7 +3378,7 @@ Meta认为，即使限制其他AI代理接入WhatsApp，也不代表用户无法
 
 *2026-12-15 21:36｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F778a2df6409e1abfc1bc28aa28ea4c5bec2134ed9d7efbdab2d4653f797751fe%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="英国首相伯纳姆指出，英国能源领域今年6月遭遇网络攻击，他将这次攻击归咎于俄罗斯联邦安全局第16中心。 （路透社档案照片）"></div><p align="center"><em>英国首相伯纳姆指出，英国能源领域今年6月遭遇网络攻击，他将这次攻击归咎于俄罗斯联邦安全局第16中心。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/778a2df6409e1abfc1bc28aa28ea4c5bec2134ed9d7efbdab2d4653f797751fe?w=800&ssl=1&quality=75" alt="英国首相伯纳姆指出，英国能源领域今年6月遭遇网络攻击，他将这次攻击归咎于俄罗斯联邦安全局第16中心。 （路透社档案照片）"></div><p align="center"><em>英国首相伯纳姆指出，英国能源领域今年6月遭遇网络攻击，他将这次攻击归咎于俄罗斯联邦安全局第16中心。 （路透社档案照片）</em></p>
 
 英国 首相伯纳姆说，俄罗斯联邦安全局今年较早时对英国能源领域发动 网络攻击 。这是英国首次将这类攻击归咎于克里姆林宫。
 
@@ -3356,9 +3390,9 @@ Meta认为，即使限制其他AI代理接入WhatsApp，也不代表用户无法
 
 英国政府星期一上午宣布，对俄罗斯联邦安全局第16中心实施制裁，但没有公布具体制裁细节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5452ed23a3e58cb010ffc449c1a56bb9c6b0db608971008941d653852d28401a&q=75" alt="英国原子能管理局遇网络安全事件 员工多日无法使用微软电邮等服务"></div><p align="center"><em>英国原子能管理局遇网络安全事件 员工多日无法使用微软电邮等服务</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5452ed23a3e58cb010ffc449c1a56bb9c6b0db608971008941d653852d28401a?w=800&ssl=1&quality=75" alt="英国原子能管理局遇网络安全事件 员工多日无法使用微软电邮等服务"></div><p align="center"><em>英国原子能管理局遇网络安全事件 员工多日无法使用微软电邮等服务</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F704d2167962cb5f24ba12ee0e52edc0cfe55372defe40b54a07d7171e2701b96&q=75" alt="英国指伊朗或为全球工业设备遭网攻的幕后黑手"></div><p align="center"><em>英国指伊朗或为全球工业设备遭网攻的幕后黑手</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/704d2167962cb5f24ba12ee0e52edc0cfe55372defe40b54a07d7171e2701b96?w=800&ssl=1&quality=75" alt="英国指伊朗或为全球工业设备遭网攻的幕后黑手"></div><p align="center"><em>英国指伊朗或为全球工业设备遭网攻的幕后黑手</em></p>
 
 唐宁街在声明中说，英国政府的网络制裁机制一般通过旅行禁令、冻结资产等措施施加压力。
 
@@ -3398,7 +3432,7 @@ Meta认为，即使限制其他AI代理接入WhatsApp，也不代表用户无法
 
 *2026-12-15 21:13｜廖慧婷*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba68208d115521d896f3375fcdbd1659380dc2692a14940a2590cc3b9cec0cb7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普（右）星期一（12月14日）与越南国家主席苏林（左）在佛罗里达州G20领导人峰会期间，共同签署双边贸易协议联合声明。越南对几乎所有美国进口商品取消关税，承诺192亿美元商业协议与历来最大笔10亿美元军购订单，争取美国将关税上限下调至20%。 （法新社）"></div><p align="center"><em>美国总统特朗普（右）星期一（12月14日）与越南国家主席苏林（左）在佛罗里达州G20领导人峰会期间，共同签署双边贸易协议联合声明。越南对几乎所有美国进口商品取消关税，承诺192亿美元商业协议与历来最大笔10亿美元军购订单，争取美国将关税上限下调至20%。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ba68208d115521d896f3375fcdbd1659380dc2692a14940a2590cc3b9cec0cb7?w=800&ssl=1&quality=75" alt="美国总统特朗普（右）星期一（12月14日）与越南国家主席苏林（左）在佛罗里达州G20领导人峰会期间，共同签署双边贸易协议联合声明。越南对几乎所有美国进口商品取消关税，承诺192亿美元商业协议与历来最大笔10亿美元军购订单，争取美国将关税上限下调至20%。 （法新社）"></div><p align="center"><em>美国总统特朗普（右）星期一（12月14日）与越南国家主席苏林（左）在佛罗里达州G20领导人峰会期间，共同签署双边贸易协议联合声明。越南对几乎所有美国进口商品取消关税，承诺192亿美元商业协议与历来最大笔10亿美元军购订单，争取美国将关税上限下调至20%。 （法新社）</em></p>
 
 （多拉尔综合电）美国总统 特朗普 宣布与越南和印度签署贸易相关协议，两国同意降低或取消对美国商品的关税，扩大采购美国商品和军备；至于美国对越印征收的最终关税税率，则仍未明朗。
 
@@ -3410,9 +3444,9 @@ Meta认为，即使限制其他AI代理接入WhatsApp，也不代表用户无法
 
 白宫也透露，美越双方达成总值192亿美元（约250亿新元）的商业协议，包括越南太阳富国航空斥资132亿美元购买多达20架波音客机，以及价值26亿美元的美国农产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff065cad0b60584030a37bfcc9ea14455a38e852b2bd29f0a7f03be7039cf6223&q=75" alt="特朗普：美印贸易协议谈判接近达成"></div><p align="center"><em>特朗普：美印贸易协议谈判接近达成</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f065cad0b60584030a37bfcc9ea14455a38e852b2bd29f0a7f03be7039cf6223?w=800&ssl=1&quality=75" alt="特朗普：美印贸易协议谈判接近达成"></div><p align="center"><em>特朗普：美印贸易协议谈判接近达成</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa33c55dcae063aef272abe3d548286f21d5b1d2ee458b94df79e8fa6665fc5ff&q=75" alt="美贸易代表：越南将对美工农产品实行零关税"></div><p align="center"><em>美贸易代表：越南将对美工农产品实行零关税</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a33c55dcae063aef272abe3d548286f21d5b1d2ee458b94df79e8fa6665fc5ff?w=800&ssl=1&quality=75" alt="美贸易代表：越南将对美工农产品实行零关税"></div><p align="center"><em>美贸易代表：越南将对美工农产品实行零关税</em></p>
 
 军购方面，越南同意购入价值约10亿美元的美国国防装备，包括总值6亿5000万美元的三架洛克希德·马丁C-130J“超级大力神”运输机，以及总值逾2亿6000万美元的三架西科斯基 S-92 直升机。这是越南历来最大一笔美国武器系统采购订单。
 
@@ -3426,7 +3460,7 @@ Meta认为，即使限制其他AI代理接入WhatsApp，也不代表用户无法
 
 美越推进贸易谈判之际，特朗普家族企业在越南的业务也日益扩大。越南上周批准在首都河内兴建价值约9亿2000万美元、楼高86层的“特朗普大厦”，建成后将是河内最高大楼。特朗普否认存在利益冲突，称自己没参与这个项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6401cd6b9688f0351369b60353e6fc17c13a95b0bf91f9ddf4183a2ee7ba98d8&q=75" alt="美国总统特朗普（右）星期一（12月14日）与印度总理莫迪（左）也在佛罗里达州G20领导人峰会场边举行双边会谈后签署临时贸易协议，两人共同宣布，这是美印历时近两年的贸易谈判取得的一次重大突破。（法新社）"></div><p align="center"><em>美国总统特朗普（右）星期一（12月14日）与印度总理莫迪（左）也在佛罗里达州G20领导人峰会场边举行双边会谈后签署临时贸易协议，两人共同宣布，这是美印历时近两年的贸易谈判取得的一次重大突破。（法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6401cd6b9688f0351369b60353e6fc17c13a95b0bf91f9ddf4183a2ee7ba98d8?w=800&ssl=1&quality=75" alt="美国总统特朗普（右）星期一（12月14日）与印度总理莫迪（左）也在佛罗里达州G20领导人峰会场边举行双边会谈后签署临时贸易协议，两人共同宣布，这是美印历时近两年的贸易谈判取得的一次重大突破。（法新社）"></div><p align="center"><em>美国总统特朗普（右）星期一（12月14日）与印度总理莫迪（左）也在佛罗里达州G20领导人峰会场边举行双边会谈后签署临时贸易协议，两人共同宣布，这是美印历时近两年的贸易谈判取得的一次重大突破。（法新社）</em></p>
 
 特朗普星期一也与印度总理 莫迪 共同宣布，美印临时贸易协议谈判已实质性完成，历时近两年的谈判已取得重大突破。
 
@@ -3454,7 +3488,7 @@ Meta认为，即使限制其他AI代理接入WhatsApp，也不代表用户无法
 
 *2026-12-15 21:05｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6a679db067a2fda582e44d1867865f2870861054fcbef7c6602edd190f9a955%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="欧盟外交与安全政策高级代表卡拉斯（左）星期二（12月15日）访问耶路撒冷，获得以色列新外交部长拉皮德（右）的欢迎。 （路透社）"></div><p align="center"><em>欧盟外交与安全政策高级代表卡拉斯（左）星期二（12月15日）访问耶路撒冷，获得以色列新外交部长拉皮德（右）的欢迎。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6a679db067a2fda582e44d1867865f2870861054fcbef7c6602edd190f9a955?w=800&ssl=1&quality=75" alt="欧盟外交与安全政策高级代表卡拉斯（左）星期二（12月15日）访问耶路撒冷，获得以色列新外交部长拉皮德（右）的欢迎。 （路透社）"></div><p align="center"><em>欧盟外交与安全政策高级代表卡拉斯（左）星期二（12月15日）访问耶路撒冷，获得以色列新外交部长拉皮德（右）的欢迎。 （路透社）</em></p>
 
 在以色列新政府成立几天后 ，欧盟外交与安全政策高级代表卡拉斯访问耶路撒冷，并称双方有机会改善双边关系。
 
@@ -3466,9 +3500,9 @@ Meta认为，即使限制其他AI代理接入WhatsApp，也不代表用户无法
 
 与此同时，欧盟也重申以色列拥有自卫的权利。卡拉斯指出，她希望拉皮德能在明年1月访问布鲁塞尔，参加欧盟外交部长与来自中东和北非地区伙伴的会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F31b3d457fa29823ffc729f5904677de819885399b4305d7590bdfbe9fed9c85b&q=75" alt="多国祝贺艾森科特出任以色列总理 盼推动加沙和平"></div><p align="center"><em>多国祝贺艾森科特出任以色列总理 盼推动加沙和平</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/31b3d457fa29823ffc729f5904677de819885399b4305d7590bdfbe9fed9c85b?w=800&ssl=1&quality=75" alt="多国祝贺艾森科特出任以色列总理 盼推动加沙和平"></div><p align="center"><em>多国祝贺艾森科特出任以色列总理 盼推动加沙和平</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc6fab51f87aba46e56261813cc606343daa0e262c5ecd29efae6eca4bdbf525&q=75" alt="以色列新政府加强遏制定居者暴力 欧盟期待改善关系"></div><p align="center"><em>以色列新政府加强遏制定居者暴力 欧盟期待改善关系</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc6fab51f87aba46e56261813cc606343daa0e262c5ecd29efae6eca4bdbf525?w=800&ssl=1&quality=75" alt="以色列新政府加强遏制定居者暴力 欧盟期待改善关系"></div><p align="center"><em>以色列新政府加强遏制定居者暴力 欧盟期待改善关系</em></p>
 
 她指出，欧盟各国外长普遍支持就多项优先议题与以色列进行接触，这些议题包括落实加沙和平计划、应对定居者暴力行为，以及向巴勒斯坦移交税收收入。她也说，许多外长都强调让各类人道主义援助进入加沙的迫切需求。
 
@@ -3496,7 +3530,7 @@ Meta认为，即使限制其他AI代理接入WhatsApp，也不代表用户无法
 
 *2026-12-15 20:55｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F507ed0e17d33a7fc0647e85fb329245f23bcbdc0f35811a884bfea5edc068a32%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="即将在本月底卸任的联合国秘书长古特雷斯周一（12月14日）说，他怀着沉重的心情离开，警告全球冲突正不断增加。 （法新社）"></div><p align="center"><em>即将在本月底卸任的联合国秘书长古特雷斯周一（12月14日）说，他怀着沉重的心情离开，警告全球冲突正不断增加。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/507ed0e17d33a7fc0647e85fb329245f23bcbdc0f35811a884bfea5edc068a32?w=800&ssl=1&quality=75" alt="即将在本月底卸任的联合国秘书长古特雷斯周一（12月14日）说，他怀着沉重的心情离开，警告全球冲突正不断增加。 （法新社）"></div><p align="center"><em>即将在本月底卸任的联合国秘书长古特雷斯周一（12月14日）说，他怀着沉重的心情离开，警告全球冲突正不断增加。 （法新社）</em></p>
 
 （纽约综合电） 美国 常驻联合国副代表内格里亚周一（12月14日）在联合国大会的一场会议上，严厉指责即将卸任的联合国秘书长 古特雷斯 领导不力，损害了联合国与美国的关系。
 
@@ -3508,9 +3542,9 @@ Meta认为，即使限制其他AI代理接入WhatsApp，也不代表用户无法
 
 内格里亚似乎是针对古特雷斯最近的谈话作出这样的指责。古特雷斯日前接受德国《时代周报》（Die Zeit）采访时说，他并没有与美国总统特朗普或国务卿鲁比奥通话，并解释说：“面对霸凌者时，最好避免任何接触。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4bea3a83552d8961eea6cb6053dd6d82e0f4da287003a359fcff5751b696f6cd&q=75" alt="吴俊刚：大国相斗，小国何以相安？"></div><p align="center"><em>吴俊刚：大国相斗，小国何以相安？</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4bea3a83552d8961eea6cb6053dd6d82e0f4da287003a359fcff5751b696f6cd?w=800&ssl=1&quality=75" alt="吴俊刚：大国相斗，小国何以相安？"></div><p align="center"><em>吴俊刚：大国相斗，小国何以相安？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1337f25eb383375ae954039583162665735c7e5f28c64d08caa2586806028158&q=75" alt="古特雷斯：美国袭击伊朗是明显误判"></div><p align="center"><em>古特雷斯：美国袭击伊朗是明显误判</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1337f25eb383375ae954039583162665735c7e5f28c64d08caa2586806028158?w=800&ssl=1&quality=75" alt="古特雷斯：美国袭击伊朗是明显误判"></div><p align="center"><em>古特雷斯：美国袭击伊朗是明显误判</em></p>
 
 古特雷斯周一致辞时说，他怀着沉重的心情离开，并警告全球冲突正不断增加。
 
@@ -3519,33 +3553,3 @@ Meta认为，即使限制其他AI代理接入WhatsApp，也不代表用户无法
 除了美国，会上其他发言者大多高度评价古特雷斯。联合国五大区域组之一的亚太国家组称赞古特雷斯的领导展现了诚信和同理心，拉丁美洲和加勒比国家组赞扬他致力于人道主义行动并捍卫《联合国宪章》。
 
 標籤：联合国、古特雷斯、美国
-
-
----
-### 克宫：欧洲领导人在G20峰会批评普京“在预料之中”
-
-*2026-12-15 20:43｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd044f1a56cc766da7e71de63080742424fb33306b344bd4d40511e459f6a17a0%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="俄罗斯总统普京星期一（12月14日）在G20峰会上通过视讯发言，他否认俄乌战争是一场“非法入侵”，结果他的言论遭到在场多国领导人批评。 （路透社）"></div><p align="center"><em>俄罗斯总统普京星期一（12月14日）在G20峰会上通过视讯发言，他否认俄乌战争是一场“非法入侵”，结果他的言论遭到在场多国领导人批评。 （路透社）</em></p>
-
-克里姆林宫 指出，欧洲领导人在 二十国集团（G20）峰会 上对俄罗斯总统普京的批评都“在预料之中”，这反映出他们无意尝试缩小与莫斯科在乌克兰问题上的分歧。
-
-路透社报道，普京星期一（12月14日）在G20峰会上通过视讯发言，他否认 俄乌战争 是一场“非法入侵”，并重申莫斯科的一贯立场，即俄方行动旨在维护乌克兰境内俄罗斯人及俄语使用者的权利。
-
-不过，普京的言论遭到在场多国领导人的尖锐批评，包括英国首相伯纳姆、德国总理默茨、法国总统马克龙、意大利总理梅洛尼和加拿大总理卡尼等。
-
-克里姆林宫星期二（15日）说，感谢美国总统特朗普促成普京在峰会上的发言，但同时指出，欧洲领导人对普京的批评进一步表明，他们的行为无助于达成乌克兰和平协议。
-
-克里姆林宫发言人佩斯科夫告诉记者，这些批评都在预料之中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51b5488cae5998619fa65a2c16ed41d922cfd44f28113b425bdd5c3fdd94c75b&q=75" alt="各国领袖齐聚迈阿密 G20峰会安保空前严密"></div><p align="center"><em>各国领袖齐聚迈阿密 G20峰会安保空前严密</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd84b1209093ccd6033e88970f2cdefed099506a108f590c66f989b7192c24ca5&q=75" alt="特朗普盼G20领袖尊重视频参会的普京"></div><p align="center"><em>特朗普盼G20领袖尊重视频参会的普京</em></p>
-
-他也说：“目前，欧洲采取一种完全排斥俄罗斯的立场，彻底拒绝努力去理解俄罗斯的立场，也不愿弥合双方之间的分歧。他们正试图进一步向俄罗斯施压。尽管他们口头上声称有意开启谈判，但实际上却在持续提供武器等。很难说这样的氛围有利于达成和平解决方案。”
-
-此外，俄罗斯外交部发言人扎哈罗娃在社媒Telegram上发布几张照片，显示俄罗斯外交部长拉夫罗夫在G20的一场社交活动中，与美国国务卿鲁比奥进行一对一的非正式交谈，也与美国副总统万斯进行交谈。照片中与拉夫罗夫同框的其他人，包括美国亿万富翁马斯克和美国特使威特科夫。
-
-欧洲领导人指责俄罗斯在战争目标上不愿作出妥协。乌克兰方面则指出，莫斯科提出的和平条件无异于要求乌克兰投降。
-
-標籤：俄罗斯、乌克兰、俄乌战争、普京、二十国集团（G20）峰会
