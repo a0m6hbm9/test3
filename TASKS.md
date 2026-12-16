@@ -359,3 +359,9 @@
 - 短正文掃描揪到 VOA 14 篇「此頁已不存在」／「此页没有内容。」刪除頁混入 feeds（Wayback 快照到站方已刪通知，正文只有「網頁地址不存在 Please use Search...」）：`_looks_like_block_page` 加 VOA 已刪頁標題＋「网页地址不存在／網頁地址不存在」偵測，直連／Jina／Wayback 三路一致。
 - alt 覆蓋審計：akp／bacninhnews／bernama／deutschland／fhbs／kabar／kinmennews／nhkenglish／tdm／titv 係 0%——抽查證實來源本身冇 alt（bacninhnews 提取 13 篇圖全部 bare src；tdm API 圖冇 alt 欄位；其餘為站徽／播放器圖），提取忠實、唔 invent，唔係 bug。
 - 199 測試 OK（新增 VoaGonePageTests 2 個）。
+
+### 第九輪（2026-12-16）：同文重複 alt 文字
+
+- 用戶追加要求：同一篇文章入面唔好重複 alt 文字。全樹審計（5195 篇）：277 篇有重複 alt 值（factchecklab 99、mediaselangor 57——每張圖都攞標題做 alt、twreporter 34、hkcitycreation 26 等），另 3 篇有重複可見 `<em>` 圖說。
+- 修復：`feed_clean._dedupe_alt_and_captions()` 喺 `clean_article_html` 出口統一處理——相同 alt 只留首次（其後剔 alt 屬性、圖保留），完全由 `<em>` 組成嘅圖說段重複只留首次；`clean_feeds._clean_article_lines` MD 路徑同步（重複 alt 行改無 alt 置中格式、獨立圖說行去重）。
+- 模擬驗證：全樹去重後 dup-alt 277→0、dup-caption 3→0。202 測試 OK（新增 DuplicateAltTests 3 個）。

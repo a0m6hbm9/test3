@@ -152,12 +152,15 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
     ads = []
     _pending_tags = None
     seen_img_ids = set()
+    seen_alts = set()        # 同一篇文章唔重複 alt 文字（2026-12-16 用戶要求）
+    seen_caption_texts = set()
     for line in body:
         if not line.strip():
             out.append(line)
             continue
         if line.startswith(IMAGE_LINE_PREFIX) or "<img" in line:
             _caption = None
+            _kept_alt_key = ""
             _hm = _HTML_IMG_RE.search(line)
             if _hm:
                 # HTML 圖片行（build_markdown 新格式：有 alt 先出 div/img＋圖說同行；舊分行圖說另外原樣保留）
@@ -166,6 +169,10 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                 _alt = " ".join(html_mod.unescape(_hm.group(2) or "").split())
                 if _alt == "圖片":
                     _alt = ""
+                if _alt and _alt.casefold() in seen_alts:
+                    _alt = ""  # 同文重複 alt：淨第一次保留，其後剔 alt＋圖說
+                elif _alt:
+                    _kept_alt_key = _alt.casefold()
                 _enc = md_url_encode(repair_malformed_url(_src_raw))
                 if _alt:
                     line = ('<div align="center"><img src="' + _enc + '" alt="'
@@ -192,6 +199,10 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                 m = IMG_LINE_RE.match(line)
                 if m:
                     _alt = "" if m.group(1) == "圖片" else " ".join(m.group(1).split())
+                    if _alt and _alt.casefold() in seen_alts:
+                        _alt = ""
+                    elif _alt:
+                        _kept_alt_key = _alt.casefold()
                     _enc = md_url_encode(repair_malformed_url(m.group(2).strip()))
                     if _alt:
                         # 舊 ![alt](url) 遷移做 HTML＋可見圖說（一行），同 build_markdown 新格式一致
@@ -213,6 +224,8 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                         if line not in ads:
                             ads.append(line)
                         continue
+            if _kept_alt_key:
+                seen_alts.add(_kept_alt_key)
             out.append(line)
         else:
             stripped = line.strip()
@@ -221,6 +234,12 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                 out.append("### " + _clean_t(slug, _tt))
                 continue
             if stripped.startswith(_CAPTION_PREFIX):
+                _capm = re.search(r"<em>([^<]*)</em>", stripped)
+                _capkey = " ".join(_capm.group(1).split()).casefold() if _capm else ""
+                if _capkey and _capkey in seen_caption_texts:
+                    continue  # 同一圖說喺同文重複出現，只留首次
+                if _capkey:
+                    seen_caption_texts.add(_capkey)
                 out.append(line)  # 圖片圖說行（HTML）原樣保留，唔好俾 clean_text_line 剝走標籤變裸文字
                 continue
             if META_LINE_RE.match(stripped):

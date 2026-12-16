@@ -3557,3 +3557,59 @@ class VoaGonePageTests(unittest.TestCase):
                           license="x", log_fn=lambda i, m: None)
         item = _engine._parse_article_soup(ctx, BeautifulSoup(html, "lxml"), "https://e.com/a")
         self.assertEqual(item["content_html"], "")
+
+
+class DuplicateAltTests(unittest.TestCase):
+    def test_duplicate_alt_stripped_after_first(self):
+        # 同文重複 alt 只留第一次（用戶 2026-12-16 要求；mediaselangor 每圖攞標題做 alt 實證）
+        from feed_clean import clean_article_html
+        html = ('<p><img src="https://e.com/1.jpg" alt="雪州明召集12地方政府"></p>'
+                '<p><img src="https://e.com/2.jpg" alt="雪州明召集12地方政府"></p>'
+                '<p><img src="https://e.com/3.jpg" alt="另一張圖嘅圖說"></p>'
+                "<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>")
+        out = clean_article_html("mediaselangor", html)
+        self.assertEqual(out.count('alt="雪州明召集12地方政府"'), 1)
+        self.assertIn('src="https://e.com/2.jpg"', out)  # 圖保留，只剔重複 alt
+        self.assertIn('alt="另一張圖嘅圖說"', out)
+
+    def test_duplicate_caption_paras_dropped(self):
+        from feed_clean import clean_article_html
+        html = ('<p align="center"><em>何韻詩社交媒體圖片</em></p>'
+                '<p align="center"><em>何韻詩社交媒體圖片</em></p>'
+                "<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>")
+        out = clean_article_html("inmediahk", html)
+        self.assertEqual(out.count("何韻詩社交媒體圖片"), 1)
+
+    def test_clean_feeds_md_duplicate_alt_deduped(self):
+        try:
+            import clean_feeds
+        except Exception:
+            self.skipTest("clean_feeds import failed")
+        lines = ["### 標題", "",
+                 '<div align="center"><img src="https://e.com/1.jpg" alt="圖1-3截圖"></div><p align="center"><em>圖1-3截圖</em></p>', "",
+                 '<div align="center"><img src="https://e.com/2.jpg" alt="圖1-3截圖"></div><p align="center"><em>圖1-3截圖</em></p>', "",
+                 "正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。"]
+        out = "\n".join(clean_feeds._clean_article_lines("factchecklab", lines, frozenset()))
+        self.assertEqual(out.count('alt="圖1-3截圖"'), 1)
+        self.assertEqual(out.count("<em>圖1-3截圖</em>"), 1)
+        self.assertIn('src="https://e.com/2.jpg"', out)
+
+
+class InlineCaptionDupTests(unittest.TestCase):
+    def test_flickr_style_duplicate_caption_removed(self):
+        # inmediahk 實證：<img><br/><em>圖說</em> 同段重複兩次，只留首次圖說
+        from feed_clean import clean_article_html
+        html = ('<p><img src="https://e.com/1.jpg"><br/><em>何韻詩社交媒體圖片</em></p>'
+                '<p><img src="https://e.com/2.jpg"><br/><em>何韻詩社交媒體圖片</em></p>'
+                "<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>")
+        out = clean_article_html("inmediahk", html)
+        self.assertEqual(out.count("何韻詩社交媒體圖片"), 1)
+        self.assertIn('src="https://e.com/2.jpg"', out)
+
+    def test_emphasis_em_in_text_paras_untouched(self):
+        # 純文字段嘅 <em> 強調唔可以被當圖說剔走
+        from feed_clean import clean_article_html
+        html = ("<p>佢話<em>好重要</em>，之後又再講<em>好重要</em>嘅事。</p>"
+                "<p>正文內容，講述今日發生嘅新聞事件，長度足夠二十個字以上。</p>")
+        out = clean_article_html("demo", html)
+        self.assertEqual(out.count("<em>好重要</em>"), 2)

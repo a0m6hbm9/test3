@@ -960,6 +960,71 @@ def _trim_trailing_headlines(body):
     return body[:cut].rstrip(), removed
 
 
+_ALT_ATTR_RE = re.compile(r"\s+alt\s*=\s*(\"[^\"]*\"|'[^']*'|[^\s>]+)", re.I)
+_IMG_TAG_RE = re.compile(r"<img\b[^>]*/?>", re.I)
+_CAPTION_PARA_RE = re.compile(r"<p\b[^>]*>\s*<em>([^<]+)</em>\s*</p\s*>", re.I)
+
+
+def _alt_key(v):
+    return " ".join(html_mod.unescape(v or "").split()).casefold()
+
+
+def _dedupe_alt_and_captions(body):
+    """同一篇文章入面唔重複 alt 文字（用戶 2026-12-16 要求）：相同 alt 只留第一次，
+    其後嘅圖剔走 alt 屬性（圖本身保留）；完全由 <em> 圖說組成嘅段落重複出現都只留首次。
+    實證：factchecklab 99 篇/mediaselangor 57 篇（每圖都攞標題做 alt）同文重複。"""
+    seen_alts = set()
+
+    def _img_repl(mm):
+        tag = mm.group(0)
+        am = _ALT_ATTR_RE.search(tag)
+        if not am:
+            return tag
+        raw = am.group(1)
+        val = raw[1:-1] if raw[:1] in ("\"", "'") else raw
+        key = _alt_key(val)
+        if not key:
+            return tag
+        if key in seen_alts:
+            return tag[:am.start()] + tag[am.end():]
+        seen_alts.add(key)
+        return tag
+
+    body = _IMG_TAG_RE.sub(_img_repl, body)
+    seen_caps = set()
+    # 段內圖說（Flickr 式 <img><br/><em>圖說</em> 同段）重複都剔：只處理含圖嘅段落，
+    # 純文字段嘅 <em> 強調唔郁（inmediahk 實證）
+    _EM_IN_PARA_RE = re.compile(r"(?:<br\s*/?>\s*)?<em>([^<]+)</em>", re.I)
+
+    def _para_cap_repl(mm):
+        block = mm.group(0)
+        if "<img" not in block:
+            return block
+
+        def _em_repl(em):
+            key = _alt_key(em.group(1))
+            if key and key in seen_caps:
+                return ""
+            if key:
+                seen_caps.add(key)
+            return em.group(0)
+
+        return _EM_IN_PARA_RE.sub(_em_repl, block)
+
+    body = re.sub(r"<p\b[^>]*>.*?</p\s*>", _para_cap_repl, body, flags=re.S | re.I)
+
+    def _cap_repl(mm):
+        key = _alt_key(mm.group(1))
+        if key and key in seen_caps:
+            return ""
+        if key:
+            seen_caps.add(key)
+        return mm.group(0)
+
+    body = _CAPTION_PARA_RE.sub(_cap_repl, body)
+    return body
+
+
 def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozenset()):
     """清理單篇文章 HTML：<p>／<img> 逐塊分類；廣告搬文末；雜訊剔除。"""
     if not html_text:
@@ -1117,7 +1182,7 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
         body = body.rstrip() + "\n" + divider + "\n".join(ads) + "\n"
     # 唔好把 <html><body> wrapper 帶入 feed：Atom content 應該係 HTML fragment，
     # 全文件 wrapper 有啲閱讀器會渲染怪（2026-12-15 全樹審計 4591 篇受影響）
-    return body + footer
+    return _dedupe_alt_and_captions(body) + footer
 
 
 def _iter_item_srcs(items):
