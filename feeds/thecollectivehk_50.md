@@ -30,8 +30,6 @@
 
 《集誌社》另就事件向警方查詢，截稿前未有回覆。
 
-<div align="center"><img src="http://web.archive.org/web/20261216160627im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS06680-1024x683.jpeg"></div>
-
 翻查資料， 勞聯立法會議員周小松 2023 年問運輸及物流局 ，海事工業安全相關罪行的罰則過輕，會否修例提高違反海事工業安全相關法例的罰則，從而加強阻嚇力。
 
 局方回應指由於海事工程在規模、人數、操作環境、覆蓋範圍和施工技術等均與工廠及地盤工地等工程項目大不相同，加上來自內地和澳門的內河貿易船隻在香港進行貨物作業時，同樣受到相關的海事法例的規管，因此規管海事工程的法例條文和罰則不可與《工廠及工業經營條例》和《職業安全及健康條例》作直接比較。局方當時又指，海事法例下的罰則對海上業界而言已具有相當阻嚇作用。
@@ -51,8 +49,6 @@
 *2026-12-16 19:44｜集誌社記者*
 
 政府投入逾 1.6 億元營運的「一邦國際網上仲調中心」， KPI 不達標、收入不如預期 ，《集誌社》訪問其名冊上的調解員，拆解「死因」。 6 名受訪調解員中，有 4 人加入名冊近兩年仍「零接案」；曾接案的調解員則批評，一邦沒開拓商業市場，依靠調解員「義務」處理街坊滲水糾紛，質疑其定位「高不成、低不就」難自負盈虧，「唔知會唔會成為第二個郵局？」 有知情人士指業界流傳律政司或許「一邦」開刀，內部亦擔心用盡資助後就要結業。專門研究爭議解決的英國學者易知恩表示，從有限的業績數據來看，一邦營運似乎不太成功，看來「工作不夠積極」，建議管理層加強宣傳免浪費公帑。一邦則指，新冠疫情令平台發展受影響，而線上爭議解決在港屬「嶄新服務」，培養用家習慣需時，形容近年「發展軌跡持續向上」。
-
-<div align="center"><img src="http://web.archive.org/web/20261216115925im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00151-1024x683.jpeg"></div>
 
 港府近年大力推動香港成「調解之都」，如撥款逾 4.6 億元將舊灣仔警署改建為國際調解院。較鮮為人認知的是，政府亦撥款逾 1.6 億元支持調解平台「一邦」的營運。
 
@@ -75,8 +71,6 @@
 至於一邦的仲裁平台，X 女士稱即使仲裁員受過訓練，亦未必能讓客戶信任，因仲裁庭裁決具司法管轄權，若裁決錯誤會被「踢契」（註：業界術語，指推翻裁決），客戶自然想尋找更具公信力的仲裁機構，如擁有 40 年歷史的香港國際仲裁中心（HKIAC），而非一邦。她自稱曾在內地經手數十宗仲裁案，「一邦我暫時接到零單，我諗我做多 5 年都係零單」。
 
 X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁庭競爭，另一方面未開拓小市民和中小企的調解市場，「眼見依間機構浪費納稅人錢咁長時間，我實在擔心又無奈」。記者曾以電話及電郵向一邦主席蘇紹聰查詢，截稿前未獲回覆。
-
-<div align="center"><img src="http://web.archive.org/web/20261216115925im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20260327%E4%BC%81%E6%A5%AD%E5%87%BA%E6%B5%B7-1024x683.jpeg"></div>
 
 一邦名冊上的調解員批評公司定位高不成低不就，引主席蘇紹聰（右二）曾批評郵局連年虧損，質疑一邦會否成「第二個郵局」，強調管理層要改善經營策略。（一邦相片）
 
@@ -282,7 +276,7 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261215192612im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261215192612im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：國際特赦組織、新疆報告
 
@@ -362,15 +356,15 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 
 社工註冊局擬修訂社工守則，刪「維護人權」字眼，局方回覆社會工作者總工會指，是精準扣緊社會工作者專業核心。社總對註冊局回覆極度失望，指未有回應延長諮詢期等訴求，令人質疑諮詢流於形式，專業水平欠奉 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261214192455im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F10%2FDSC06604.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261214192455im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F10%2FDSC06604.jpeg&q=75"></div>
 
 社工註冊局用一個月諮詢期，計劃修訂《註冊社會工作者工作守則》和《註冊社會工作者工作守則實務指引》。現時守則內，「社工價值觀」有關「社工有責任維護人權及促進社會公義」，「社工相信任何社會都應為其公民謀取最大的福祉」等字眼將會被刪。新增守則要求社工在奉公守法，肩負倡導及維護守法責任前提下，致力促進社會公平正義，維護弱勢社群的平等權利和機會。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261214192455im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDSC05562.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261214192455im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDSC05562.jpeg&q=75"></div>
 
 社總認為，修訂影響深遠，指諮詢期不足一個月，且跨越聖誕假期，難充分討論，要求註冊局將諮詢期延長至不少於三個月、召開公開諮詢會，讓社工、服務使用者及團體發言，及由局方代表即場回應，確保有實質交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261214192455im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F09%2F%E7%A4%BE%E5%B7%A5%E8%A8%BB%E5%86%8A%E5%B1%80.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261214192455im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F09%2F%E7%A4%BE%E5%B7%A5%E8%A8%BB%E5%86%8A%E5%B1%80.jpeg&q=75"></div>
 
 社工註冊局回覆社總時重申，《工作守則》修訂稿，將維護人權的概念，精準扣緊社會工作者專業核心，聚焦具體化在維護弱勢社群的平等權利和機會。局方也重覆，奉公守法前提下，社工們致力促進社會公平正義，可透過合法合規途徑，就制度不足反映意見及促進政策改善。
 
@@ -382,7 +376,7 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261214192455im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261214192455im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：社工註冊局
 

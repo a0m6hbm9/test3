@@ -700,7 +700,7 @@ by 美國之音
 
 *2025-03-14 16:56｜林柏宏*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260521193150im_/https:/gdb.voanews.com/754c5d5f-dd23-444a-8ef3-04e3557bbfa6_w250_r1_s.jpg?w=1200&quality=75" alt="2024年10月9日，老撾萬象第44屆東盟高峰會開幕式。"></div><p align="center"><em>2024年10月9日，老撾萬象第44屆東盟高峰會開幕式。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260521193150im_%2Fhttps%3A%2Fgdb.voanews.com%2F754c5d5f-dd23-444a-8ef3-04e3557bbfa6_w250_r1_s.jpg&q=75" alt="2024年10月9日，老撾萬象第44屆東盟高峰會開幕式。"></div><p align="center"><em>2024年10月9日，老撾萬象第44屆東盟高峰會開幕式。</em></p>
 
 越南近期外交動作頻頻，接連把它與新加坡及印尼的外交關係升級到最高級的全面戰略夥伴關係。觀察家分析，這不僅彰顯河內“竹子外交”的靈活性，也有助於在美中競爭中保持自主。他們也認為，東盟深化在海上安全與經貿領域的合作，或將強化區域應對中國威脅，並減少對其經濟依賴。
 
@@ -852,7 +852,7 @@ by 美國之音
 
 *2025-03-14 14:31｜陳筠*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20251208024911im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa4d22b50-1ed2-4aa3-0f34-08dd5c8d307c_w250_r1_s.png&q=75" alt="伊朗地圖"></div><p align="center"><em>伊朗地圖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20251208024911im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa4d22b50-1ed2-4aa3-0f34-08dd5c8d307c_w250_r1_s.png&q=75" alt="伊朗地圖"></div><p align="center"><em>伊朗地圖</em></p>
 
 中國、俄羅斯與伊朗三國舉行的「安全紐帶-2025」聯合軍演本週在伊朗恰巴哈爾港(Chabahar)附近海域舉行。這次軍演時間點恰逢美國敦促伊朗展開核協議談判遭拒、美國與烏克蘭在沙特就俄烏戰爭停火舉行會談以及本週五(3月14日)的中俄伊北京會晤的敏感時刻，時間點的巧合引發外界廣泛關注。分析家指出，伊朗借助「老大哥」中、俄支持，集體向美國施壓，三國的戰略同盟態勢日益明顯。
 
@@ -1182,7 +1182,7 @@ by 美國之音
 
 *2025-03-12 10:21｜美國之音*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260509162948im_/https:/gdb.voanews.com/d4540171-dd20-4f9b-0661-08dd5c8b1668_tv_w250_r1.jpg?w=1200&quality=75" alt="路透社：台積電向英偉達、超微和博通提議合資運營英特爾的代工部門"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260509162948im_%2Fhttps%3A%2Fgdb.voanews.com%2Fd4540171-dd20-4f9b-0661-08dd5c8b1668_tv_w250_r1.jpg&q=75" alt="路透社：台積電向英偉達、超微和博通提議合資運營英特爾的代工部門"></div>
 
 路透社：台積電向英偉達、超微和博通提議合資運營英特爾的代工部門
 
@@ -1488,7 +1488,7 @@ by 美國之音
 
 ?????????????????????????????????????????????????????????????
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260719101533im_/https:/gdb.voanews.com/a7a06ffc-4727-4fb2-8677-652ce78a6912_w250_r1_s.jpg?w=1200&quality=75" alt="??????2024???????????(????????)"></div><p align="center"><em>??????2024???????????(????????)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260719101533im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa7a06ffc-4727-4fb2-8677-652ce78a6912_w250_r1_s.jpg&q=75" alt="??????2024???????????(????????)"></div><p align="center"><em>??????2024???????????(????????)</em></p>
 
 俄羅斯與中國2024年舉行聯合軍演的地點。(美國之音資料圖片)
 
@@ -2506,13 +2506,11 @@ by 美國之音
 
 *2025-02-26 14:59*
 
-北京抨擊台灣對美國“予取予求” 要將台積電變成“美積電”
-
 * 美國之音
 
 2025年2月26日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F93a93d71-b948-4a64-b53f-cbde5750bf45_cx0_cy9_cw0_w1023_r1_s.jpg&q=75" alt="Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）"></div><p align="center"><em>Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F93a93d71-b948-4a64-b53f-cbde5750bf45_cx0_cy9_cw0_w250_r1_s.jpg&q=75" alt="Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）"></div><p align="center"><em>Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）</em></p>
 
 總部設在台灣新竹的台積電總部。 （2024年11月21日）
 
@@ -2704,13 +2702,11 @@ by 美國之音
 
 *2025-02-20 16:35*
 
-台灣國安會秘書長：特朗普政府對台灣的支持仍然“強勁有力”
-
 * 松仁
 
 2025年2月21日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ca01e17-767e-4492-fc98-08dd4a817620_w1023_r1_s.jpg&q=75" alt="Image 8: 2025年2月20日，台灣總統賴清德（左前）與台灣國家安全委員會主席吳鑷燮（右前）出席在台北舉行的哈利法克斯國際安全論壇會議。"></div><p align="center"><em>Image 8: 2025年2月20日，台灣總統賴清德（左前）與台灣國家安全委員會主席吳鑷燮（右前）出席在台北舉行的哈利法克斯國際安全論壇會議。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ca01e17-767e-4492-fc98-08dd4a817620_w250_r1_s.jpg&q=75" alt="Image 8: 2025年2月20日，台灣總統賴清德（左前）與台灣國家安全委員會主席吳鑷燮（右前）出席在台北舉行的哈利法克斯國際安全論壇會議。"></div><p align="center"><em>Image 8: 2025年2月20日，台灣總統賴清德（左前）與台灣國家安全委員會主席吳鑷燮（右前）出席在台北舉行的哈利法克斯國際安全論壇會議。</em></p>
 
 2025年2月20日，台灣總統賴清德（左前）與台灣國家安全委員會主席吳鑷燮（右前）出席在台北舉行的哈利法克斯國際安全論壇會議。
 

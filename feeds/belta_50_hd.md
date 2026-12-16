@@ -58,8 +58,6 @@
 
 订阅我们：
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
-
 
 ---
 ### 白俄罗斯与萨哈林州前10个月贸易额增长近89%
@@ -105,8 +103,6 @@
 在“新古塔”检查站，美国总统特使史蒂夫·威特科夫和贾里德·库什纳与乌克兰和俄罗斯战俘交谈。那里还举行了白俄罗斯、俄罗斯、乌克兰和美国代表参加的谈判。
 
 订阅我们：
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
 
 
 ---
@@ -162,8 +158,6 @@
 
 订阅我们：
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 10: X"></div><p align="center"><em>Image 10: X</em></p>
-
 俄军获释人员讲述归途故事：“一直盼着跨过白俄罗斯边境那一刻”
 
 
@@ -191,8 +185,6 @@
 交换在白俄罗斯总统亚历山大·卢卡申科的庇护下进行。白方承担了必要问题的组织工作。白俄罗斯已进行约80次交换行动，本次是最大规模的一次。
 
 订阅我们：
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
 
 
 ---
@@ -223,8 +215,6 @@
 为期两天的大规模交换在白俄罗斯总统亚历山大·卢卡申科的庇护下进行。白方承担了必要问题的组织工作。白俄罗斯一贯秉持和平与维和政策，是谈判进程的积极参与者，协助家庭团聚、交换战俘和阵亡军人遗体。白俄罗斯已进行约80次交换行动。
 
 订阅我们：
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 13: X"></div><p align="center"><em>Image 13: X</em></p>
 
 
 ---
@@ -312,8 +302,6 @@
 
 订阅我们：
 
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
-
 
 ---
 ### 信息部团队获介绍新任副部长
@@ -359,8 +347,6 @@
 交换在白俄罗斯总统亚历山大·卢卡申科的庇护下进行。白方承担了必要问题的组织工作。白俄罗斯一贯秉持和平与维和政策，是谈判进程的积极参与者，协助家庭团聚、交换战俘和阵亡军人遗体。白俄罗斯已进行约80次交换行动。
 
 订阅我们：
-
-<div align="center"><img src="https://i3.wp.com/chn.belta.by/desimages/1.png?w=1200&ssl=1&quality=75" alt="Image 9: X"></div><p align="center"><em>Image 9: X</em></p>
 
 
 ---
@@ -926,7 +912,7 @@ Wednesday, 16 December 2026
 
 <div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN2318_rezultat2318_rezultat2318.jpg?w=1200&ssl=1&quality=75" alt="Image 27"></div><p align="center"><em>Image 27</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN2651_rezultat2651-1.jpg?w=1200&ssl=1&quality=75" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN2651_rezultat2651-1.jpg&q=75" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
 
 交换在白俄罗斯总统亚历山大·卢卡申科的庇护下进行。白方承担了必要问题的组织工作。
 
@@ -1336,7 +1322,7 @@ Wednesday, 16 December 2026
 
 库什纳强调："参与此次交换对我们非常、非常重要。我希望这次交换能给所有这些家庭带来慰藉，并使我们朝着彻底结束这场战争迈进一步，也愿所有人都能回归自己的生活，迎来未来的美好事物。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN2651_rezultat2651-1.jpg?w=1200&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN2651_rezultat2651-1.jpg&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 据报道，一架载有美国代表的飞机已抵达戈梅利机场，他们将对俄罗斯与乌克兰战俘之间规模最大的交换进行观察。代表团成员包括美国特使史蒂夫・威特科夫和贾里德・库什纳。
 

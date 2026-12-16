@@ -428,9 +428,9 @@
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -676,7 +676,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -862,9 +862,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
@@ -1100,11 +1100,11 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
@@ -1256,11 +1256,11 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
@@ -1312,9 +1312,9 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/27.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/images/28.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
 
@@ -1870,7 +1870,7 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F03%2F113-23-53-57.png&q=75" alt="2026年前11月越南国际游客到访量达2160万人次"></div><p align="center"><em>2026年前11月越南国际游客到访量达2160万人次</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F03%2F13-0-21-34.jpg&q=70" alt="北宁市在2026年水果节期间推出93条免费旅游线路"></div><p align="center"><em>北宁市在2026年水果节期间推出93条免费旅游线路</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/13-0-21-34.jpg?w=800&ssl=1&quality=70" alt="北宁市在2026年水果节期间推出93条免费旅游线路"></div><p align="center"><em>北宁市在2026年水果节期间推出93条免费旅游线路</em></p>
 
 標籤：加大旅游推广力度 深挖越印旅游合作潜力
 
@@ -1964,7 +1964,7 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 决定自签发之日（2026年12月11日）起正式生效，并替代2021年11月30日签发的第2013/QĐ-TTg号决定。（完）
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/12/512-8-38-1.jpg?w=800&ssl=1&quality=75" alt="越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊"></div><p align="center"><em>越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F12%2F512-8-38-1.jpg&q=75" alt="越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊"></div><p align="center"><em>越南国会主席陈青敏和夫人参观俄罗斯国立特列季亚科夫画廊</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F11%2F911-7-50-57.png&q=75" alt="让越南语在多元文化背景下薪火相传"></div><p align="center"><em>让越南语在多元文化背景下薪火相传</em></p>
 
@@ -2158,7 +2158,7 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 在不断完善政策体系的同时，还需注重开展线上经营技能培训，普及法律、税务、支付及消费者权益保护等相关知识。广大消费者也应逐步养成选择来源清晰商品、核实卖家信息并在信誉良好的正规平台上进行交易的消费习惯。（完）
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/114-22-19-54.png?w=800&ssl=1&quality=1" alt="弘扬林海特色，向世界罗布斯塔咖啡之都目标迈进"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F114-22-19-54.png&q=75" alt="弘扬林海特色，向世界罗布斯塔咖啡之都目标迈进"></div>
 
 弘扬林海特色，向世界罗布斯塔咖啡之都目标迈进
 
@@ -2176,7 +2176,7 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F36-9-1-35.png&q=75" alt="河内发挥老年人资源优势 发展银发经济"></div><p align="center"><em>河内发挥老年人资源优势 发展银发经济</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/04/94-0-6-26.jpg?w=800&ssl=1&quality=75" alt="2026年越南一乡一品节首次在胡志明市举办"></div><p align="center"><em>2026年越南一乡一品节首次在胡志明市举办</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2F94-0-6-26.jpg&q=75" alt="2026年越南一乡一品节首次在胡志明市举办"></div><p align="center"><em>2026年越南一乡一品节首次在胡志明市举办</em></p>
 
 2026年越南“一乡一品”节首次在胡志明市举办
 
@@ -2200,9 +2200,9 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 2027年邦美蜀咖啡节开展的大规模传播活动共分为5个阶段，持续至2027年5月底，以文化与体验作为贯穿始终的主线。 本次宣传工作将主流权威媒体与数字生态系统有机结合，具体举措包括升级改造官方网站（lehoicaphe.vn）并集成人工智能聊天机器人（AI Chatbot）、打造“Buon Ma Thuot World Coffee”TikTok官方账号以及举办数字内容创作大赛。组委会预计将动员约90家新闻媒体机构及15至20名国内外知名意见领袖（KOL）、关键意见消费者（KOC）与内容创作者参与；同时与越南国家航空公司旗下的Heritage传媒中心以及驻外外交机构体系开展合作，向全球进行多语种推广。 传播内容聚焦于讲述贯穿始终的“邦美蜀咖啡之旅”品牌故事，紧密结合绿色生产、精深加工、精品咖啡（Robusta、Fine Robusta）以及“正宗邦美蜀咖啡”认证体系。此外，宣传还将重点推介西原地区独特的文化价值，如锣钲文化空间、长屋建筑、邦敦大象节等，并推出创下越南纪录的锣钲演奏与双舞（Múa xoang）表演，以及宣传推广得乐省“从森林到碧海”形象的“一程两地”特色旅游线路等新亮点。 据得乐省人民委员会副主席伊·纽安·比亚（Y Nhuân Byă）介绍，本届国家级盛会特别注重打造具有长远价值的产品，如“邦美蜀咖啡街”街区、位于“3·10”广场和富安广场的两大打卡空间综合体、实景演艺剧目《长屋秀》以及西原特色饮品和美食名录。得乐省希望借此进一步提升咖啡品牌影响力，促进贸易、投资与旅游推广，并广泛传播“文明—亲善—好客”的得乐人民形象。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F616-7-54-17.png&q=75" alt="线上购物：助力越南商品跨越地理空间阻隔"></div><p align="center"><em>线上购物：助力越南商品跨越地理空间阻隔</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-7-54-17.png?w=800&ssl=1&quality=1" alt="线上购物：助力越南商品跨越地理空间阻隔"></div><p align="center"><em>线上购物：助力越南商品跨越地理空间阻隔</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-13-8-18.png&q=75" alt="越南年货礼品市场提前升温"></div><p align="center"><em>越南年货礼品市场提前升温</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/113-13-8-18.png?w=800&ssl=1&quality=1" alt="越南年货礼品市场提前升温"></div><p align="center"><em>越南年货礼品市场提前升温</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/08/28-8-10-40.png?w=800&ssl=1&quality=1" alt="2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾"></div><p align="center"><em>2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾</em></p>
 
@@ -2322,11 +2322,11 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F113-13-8-18.png&q=75" alt="越南年货礼品市场提前升温"></div><p align="center"><em>越南年货礼品市场提前升温</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F08%2F28-8-10-40.png&q=75" alt="2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾"></div><p align="center"><em>2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/08/28-8-10-40.png?w=800&ssl=1&quality=1" alt="2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾"></div><p align="center"><em>2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F36-9-1-35.png&q=75" alt="河内发挥老年人资源优势 发展银发经济"></div><p align="center"><em>河内发挥老年人资源优势 发展银发经济</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/04/94-0-6-26.jpg?w=800&ssl=1&quality=75" alt="2026年越南一乡一品节首次在胡志明市举办"></div><p align="center"><em>2026年越南一乡一品节首次在胡志明市举办</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2F94-0-6-26.jpg&q=75" alt="2026年越南一乡一品节首次在胡志明市举办"></div><p align="center"><em>2026年越南一乡一品节首次在胡志明市举办</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F03%2F93-0-26-40.png&q=75" alt="真云-陵姑经济区吸引多个工业和港口基础设施大型项目"></div><p align="center"><em>真云-陵姑经济区吸引多个工业和港口基础设施大型项目</em></p>
 
@@ -2362,7 +2362,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 阮光辉相信，尽管身在海外，越南青年知识分子依然能够发挥所长，以实际行动为2027 APEC “越南年”成功举办贡献力量。(完)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-22-25-20.png&q=75" alt="越南留华青年知识分子网络正式成立"></div><p align="center"><em>越南留华青年知识分子网络正式成立</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/13/813-22-25-20.png?w=800&ssl=1&quality=1" alt="越南留华青年知识分子网络正式成立"></div><p align="center"><em>越南留华青年知识分子网络正式成立</em></p>
 
 越南驻中国大使馆12月12日在北京同创始成员共同举行“越南留华青年知识分子网络”（Vietnamese Young Scholars in China – VYSC）成立仪式。
 
@@ -2370,7 +2370,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 在华越南侨胞愿贡献智慧、汇聚资源助力国家发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F01%2F11-7-41-6.jpg&q=75" alt="越中鲜果供应链对接论坛为双方企业创造洽谈平台"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/01/11-7-41-6.jpg?w=800&ssl=1&quality=75" alt="越中鲜果供应链对接论坛为双方企业创造洽谈平台"></div>
 
 越中鲜果供应链对接论坛为双方企业创造洽谈平台
 
@@ -2380,9 +2380,9 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F18%2Fpotal-nam-bat-cac-co-hoi-lon-cho-hop-tac-trung-viet-nham-thuc-day-xay-dung-cong-dong-chau-a-thai-binh-duong-916167518-21-41-39.png&q=75" alt="抓住中越合作大机遇，促进亚太共同体建设"></div><p align="center"><em>抓住中越合作大机遇，促进亚太共同体建设</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F2aoborc6czosrykadcy8qw5aoyeom8npttfu7rzu17-13-21-15.jpg&q=75" alt="连接越中传媒的数字之桥"></div><p align="center"><em>连接越中传媒的数字之桥</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/2aoborc6czosrykadcy8qw5aoyeom8npttfu7rzu17-13-21-15.jpg?w=800&ssl=1&quality=75" alt="连接越中传媒的数字之桥"></div><p align="center"><em>连接越中传媒的数字之桥</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F16%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean-trung-quoc-lan-thu-29-915679616-21-35-58.jpg&q=75" alt="第49届东盟峰会：深化东盟与中国合作"></div><p align="center"><em>第49届东盟峰会：深化东盟与中国合作</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/16/vna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean-trung-quoc-lan-thu-29-915679616-21-35-58.jpg?w=800&ssl=1&quality=75" alt="第49届东盟峰会：深化东盟与中国合作"></div><p align="center"><em>第49届东盟峰会：深化东盟与中国合作</em></p>
 
 標籤：2027 APEC “越南年” ：在华越南青年知识分子愿为会议成功举办贡献力量
 
@@ -2788,7 +2788,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F1315-8-1-24.png&q=75" alt="河内：将知识转化为首都发展动力"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/11/111-21-56-6.jpg?w=800&ssl=1&quality=75" alt="越南跻身数字竞争力和人工智能领域全球前50大经济体行列"></div><p align="center"><em>越南跻身数字竞争力和人工智能领域全球前50大经济体行列</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F11%2F111-21-56-6.jpg&q=75" alt="越南跻身数字竞争力和人工智能领域全球前50大经济体行列"></div><p align="center"><em>越南跻身数字竞争力和人工智能领域全球前50大经济体行列</em></p>
 
 標籤：越南数字经济发展“令人惊叹”
 
@@ -2812,7 +2812,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，该排名涵盖从世界各地区收集的数据和信息。据评价，与其他参评经济体相比，越南在数字技术、人工智能应用和数字治理方面具有一定优势。 越南政府副总理胡国勇在仪式上发表指导性讲话时强调，科技与创新已成为经济增长的关键动力；数字化转型正在改变治理、生产和服务提供方式；人工智能正为生产力、知识和创新能力的发展开辟新的空间。数字竞争力和人工智能能力是衡量各经济体把握机遇、适应变化和打造发展优势能力的重要参考依据。对越南而言，这既是重大发展机遇，也是亟待采取行动的紧迫要求。 胡国勇指出，充分认识这一发展趋势，越共中央政治局第57-NQ/TW号决议已将科技、创新和数字化转型确定为首要突破重点，提出到2030年越南数字竞争力和电子政府发展指数进入东南亚前三名、全球前50名，在人工智能研究与发展方面进入东南亚前三名的目标。这些目标要求越南坚持推进革新事业，切实提升自身能力和国家在全球价值链中的地位等。（完）
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-22-21-6.png?w=800&ssl=1&quality=1" alt="2026年越南国际防务展：俄罗斯愿在东南亚授权生产无人机"></div><p align="center"><em>2026年越南国际防务展：俄罗斯愿在东南亚授权生产无人机</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-22-21-6.png&q=75" alt="2026年越南国际防务展：俄罗斯愿在东南亚授权生产无人机"></div><p align="center"><em>2026年越南国际防务展：俄罗斯愿在东南亚授权生产无人机</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F26-9-2-45.png&q=75" alt="战略技术为九龙江三角洲发展注入动力"></div><p align="center"><em>战略技术为九龙江三角洲发展注入动力</em></p>
 
@@ -2824,6 +2824,6 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F115-23-28-28.jpg&q=75" alt="越南数字经济发展令人惊叹"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/15/1315-8-1-24.png?w=800&ssl=1&quality=1" alt="河内：将知识转化为首都发展动力"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F1315-8-1-24.png&q=75" alt="河内：将知识转化为首都发展动力"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
 
 標籤：越南跻身数字竞争力和人工智能领域全球前50大经济体行列

@@ -308,19 +308,29 @@
 
 
 ---
-### 禁令解封　美國CBP撤除對巨大台灣製造據點暫扣令
+### 路透：SpaceX與博通合作開發AI晶片　減少依賴輝達
 
-*2026-12-16 23:05｜更新：2026-12-16 23:29*
+*2026-12-17 05:27｜更新：2026-12-17 05:59｜陳正健*
 
-禁令解封 美國CBP撤除對巨大台灣製造據點暫扣令
+路透：SpaceX與博通合作開發AI晶片 減少依賴輝達
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_055629758088_202509250144000000.jpg&q=75" alt="自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）；圖為為巨大集團旗下品牌捷安特自行車。（中央社檔案照片）"></div><p align="center"><em>自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）；圖為為巨大集團旗下品牌捷安特自行車。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1200x800_wmkn_065356774454_0.jpg&q=75" alt="圖為博通晶片在實驗室中測試。（路透社）"></div><p align="center"><em>圖為博通晶片在實驗室中測試。（路透社）</em></p>
 
-（中央社記者張良知台北16日電）自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）。
+（中央社舊金山16日綜合外電報導）路透社獨家報導，兩名知情人士透露，美國太空探索科技公司（SpaceX）正與博通合作開發自研人工智慧（AI）晶片，此舉可能降低SpaceX對輝達（Nvidia）的依賴。
 
-巨大公司表示，美國海關暨邊境保護局（CBP）於美東時間2025年9月24日，以巨大公司存在強迫勞動疑慮，宣布發布暫扣令（Withhold Release Order, WRO），禁止巨大公司台灣製造據點所生產的相關產品進口美國市場。
+其中一名知情人士表示，SpaceX計劃最快於2028年中開始生產這款晶片。但兩名知情人士都指出，SpaceX與博通（Broadcom）也可能要到2029年才能完成可供製造的晶片設計。（編譯：）1151217
 
-經巨大公司向CBP申訴及持續說明及溝通，CBP於美東時間2026年12月16日撤除該暫扣令。所有一次性改善與驗證費用已認列於前期財報中，並適當揭露。即日起，巨大台灣廠區生產之所有自行車產品，皆可恢復正常出口至美國市場。（編輯：楊蘭軒）1151216
+馬斯克資料中心太吵引民怨 擬建6層樓高牆阻隔噪音
+
+馬斯克：人類邁入AI奇點時代 機器人助解少子化與國債
+
+SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
+
+福斯德勒斯登廠轉型晶片設計中心 布局智慧駕駛
+
+桃色醜聞衝擊輝達股價 黃仁勳身家蒸發逾3兆
+
+美警方追捕遭竊曳引車 尋獲價值66億輝達晶片
 
 ---
 
@@ -336,7 +346,43 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：強迫勞動、美國海關暨邊境保護局、今彩539、4星彩、3星彩
+標籤：人工智慧、晶片、博通、輝達、太空探索科技公司
+
+
+---
+### 科技股領軍　美股反彈收紅
+
+*2026-12-17 05:38｜陳正健*
+
+（中央社紐約16日綜合外電報導）科技股領軍下，美國股市今天反彈收紅，半導體類股表現強勁。最新經濟數據使市場維持對聯邦準備理事會（Fed）下月升息的預期。
+
+道瓊工業指數上漲202.91點或0.43%，收報47916.42點。
+
+標普500指數上揚80.62點或1.17%，收在6974.08點。
+
+那斯達克指數揚升342.07點或1.48%，收23448.50點。
+
+費城半導體指數勁揚529.74點或5.99%，收9369.93點。（編譯：）1151217
+
+輝達股價續弱較10月高點腰斬 市值蒸發近2.9兆美元
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：標普500指數、費城半導體指數、那斯達克指數、聯邦準備理事會、道瓊工業指數、美國股市
 
 
 ---
@@ -529,50 +575,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、法蘭克福、倫敦、巴黎
-
-
----
-### 美參議員追查輝達晶片是否流入中國　台灣等10國列入調查
-
-*2026-12-17 01:55｜陳正健*
-
-（中央社首爾16日綜合外電報導）美國民主黨籍聯邦參議員華倫要求提供相關紀錄，以調查輝達（Nvidia）先進人工智慧（AI）晶片是否透過規避出口管制流入中國軍方，台灣、韓國等10個國家被列入調查範圍。
-
-韓國「中央日報」（Korea JoongAng Daily）報導，華倫（Elizabeth Warren）是聯邦參議院銀行、住宅暨都市事務委員會（Senate Committee on Banking, Housing and Urban Affairs）民主黨籍首席議員。
-
-華倫10日致函美國商務部長盧特尼克（Howard Lutnick）及商務部負責工業與安全事務的次長凱斯勒（Jeffrey I. Kessler），要求提供輝達晶片出口至韓國及其他9個國家的相關紀錄。這封信於14日對外公開。
-
-美國國會議員正擴大調查，釐清輝達出口至韓國及其他亞太市場的先進AI晶片，是否規避美國出口管制，流入中國軍方手中。
-
-上述信函寫道：「本委員會正監督美國出口管制法律的執行情況，尤其是鑑於近期令人憂心的報導，有輝達晶片遭走私至中國，並轉供與中國軍方關係密切的企業。」
-
-華倫要求提供自2025年1月1日以來的完整紀錄，列出企業申請將先進AI晶片出口至10個國家時所提交的通知，相關晶片包括輝達H200，這是同類產品中效能最強大的晶片之一。
-
-這些國家享有美國出口許可豁免，包括韓國、新加坡、馬來西亞、印尼、泰國、菲律賓、台灣、印度、越南及澳洲。
-
-除了上述紀錄，華倫也要求提供自2025年1月1日以來，先進AI晶片出口至中國及其他國家的許可申請、佐證文件及審核程序相關資訊。
-
-她也要求提供涉及近期被列入出口管制名單企業的最終用途檢查紀錄，並要求美國商務部公開自2023年1月1日以來，該部門與個別企業就先進AI半導體出口往來的所有通訊紀錄。
-
-華倫指出，輝達執行長黃仁勳近期在國會作證，引發更多疑問，包括輝達取得的出口許可，以及該公司向新加坡企業Megaspeed及其關係企業供應晶片。黃仁勳傳出有染的對象過去曾在Megaspeed任職。（編譯： 陳正健 ）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：Megaspeed、中國軍方、參議員、H200、人工智慧、華倫、美國商務部、輝達、黃仁勳
 
 
 ---
@@ -946,31 +948,29 @@
 
 
 ---
-### 南韓：北韓朝黃海發射數枚短程彈道飛彈
+### 美參議員追查輝達晶片是否流入中國　台灣等10國列入調查
 
-*2026-12-16 20:18｜更新：2026-12-16 20:42｜高照芬*
+*2026-12-17 01:55｜陳正健*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1024x682_wmkn_881565431833_0.jpg&q=75" alt="南韓軍方表示，北韓16日朝西部外海發射數枚短程彈道飛彈。圖為首爾車站電視正播放相關新聞。（美聯社）"></div><p align="center"><em>南韓軍方表示，北韓16日朝西部外海發射數枚短程彈道飛彈。圖為首爾車站電視正播放相關新聞。（美聯社）</em></p>
+（中央社首爾16日綜合外電報導）美國民主黨籍聯邦參議員華倫要求提供相關紀錄，以調查輝達（Nvidia）先進人工智慧（AI）晶片是否透過規避出口管制流入中國軍方，台灣、韓國等10個國家被列入調查範圍。
 
-（中央社首爾16日綜合外電報導）南韓軍方今天表示，北韓今天朝西部外海發射數枚短程彈道飛彈，這是平壤當局連續第2週進行飛彈試射。
+韓國「中央日報」（Korea JoongAng Daily）報導，華倫（Elizabeth Warren）是聯邦參議院銀行、住宅暨都市事務委員會（Senate Committee on Banking, Housing and Urban Affairs）民主黨籍首席議員。
 
-南韓合同參謀本部（JCS）稍早指出，軍方已偵測到北韓朝黃海方向發射至少1枚不明飛行物。
+華倫10日致函美國商務部長盧特尼克（Howard Lutnick）及商務部負責工業與安全事務的次長凱斯勒（Jeffrey I. Kessler），要求提供輝達晶片出口至韓國及其他9個國家的相關紀錄。這封信於14日對外公開。
 
-路透社報導，合同參謀本部稍後發布聲明說，北韓於今天下午約4時20分（台灣時間下午3時20分）從平安北道定州市一帶發射這些飛彈。
+美國國會議員正擴大調查，釐清輝達出口至韓國及其他亞太市場的先進AI晶片，是否規避美國出口管制，流入中國軍方手中。
 
-根據合同參謀本部，南韓、美國與日本正密切共享此次北韓試射飛彈的相關情資，並保持戒備，以因應北韓可能再次射彈。
+上述信函寫道：「本委員會正監督美國出口管制法律的執行情況，尤其是鑑於近期令人憂心的報導，有輝達晶片遭走私至中國，並轉供與中國軍方關係密切的企業。」
 
-聲明還提到，南韓與美國的情報單位從北韓試射短程飛彈一開始，就已追蹤試射活動並分享相關資訊。（譯者：/核稿：洪培英）1151216
+華倫要求提供自2025年1月1日以來的完整紀錄，列出企業申請將先進AI晶片出口至10個國家時所提交的通知，相關晶片包括輝達H200，這是同類產品中效能最強大的晶片之一。
 
-10日報導》南韓軍方：北韓連續兩天發射多枚短程彈道飛彈
+這些國家享有美國出口許可豁免，包括韓國、新加坡、馬來西亞、印尼、泰國、菲律賓、台灣、印度、越南及澳洲。
 
-北韓年底擬調整核計畫 警告日本成重要目標
+除了上述紀錄，華倫也要求提供自2025年1月1日以來，先進AI晶片出口至中國及其他國家的許可申請、佐證文件及審核程序相關資訊。
 
-英國防參謀長：俄中伊朗北韓加深合作 同步行動風險升高
+她也要求提供涉及近期被列入出口管制名單企業的最終用途檢查紀錄，並要求美國商務部公開自2023年1月1日以來，該部門與個別企業就先進AI半導體出口往來的所有通訊紀錄。
 
-烏克蘭情報機構：北韓暫停向俄羅斯運送飛彈 兩國外交現裂痕
-
-南韓軍方：北韓朝黃海發射至少1枚不明飛行物
+華倫指出，輝達執行長黃仁勳近期在國會作證，引發更多疑問，包括輝達取得的出口許可，以及該公司向新加坡企業Megaspeed及其關係企業供應晶片。黃仁勳傳出有染的對象過去曾在Megaspeed任職。（編譯： 陳正健 ）1151217
 
 ---
 
@@ -978,7 +978,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -988,7 +988,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：短程彈道飛彈、平安北道、北韓、黃海、南韓
+標籤：Megaspeed、中國軍方、參議員、H200、人工智慧、華倫、美國商務部、輝達、黃仁勳
 
 
 ---
@@ -1457,6 +1457,38 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：崇明、武漢、微博、湖北、中國中央氣象台、中國、上海
+
+
+---
+### 禁令解封　美國CBP撤除對巨大台灣製造據點暫扣令
+
+*2026-12-16 23:05｜更新：2026-12-16 23:29*
+
+禁令解封 美國CBP撤除對巨大台灣製造據點暫扣令
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_055629758088_202509250144000000.jpg&q=75" alt="自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）；圖為為巨大集團旗下品牌捷安特自行車。（中央社檔案照片）"></div><p align="center"><em>自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）；圖為為巨大集團旗下品牌捷安特自行車。（中央社檔案照片）</em></p>
+
+（中央社記者張良知台北16日電）自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）。
+
+巨大公司表示，美國海關暨邊境保護局（CBP）於美東時間2025年9月24日，以巨大公司存在強迫勞動疑慮，宣布發布暫扣令（Withhold Release Order, WRO），禁止巨大公司台灣製造據點所生產的相關產品進口美國市場。
+
+經巨大公司向CBP申訴及持續說明及溝通，CBP於美東時間2026年12月16日撤除該暫扣令。所有一次性改善與驗證費用已認列於前期財報中，並適當揭露。即日起，巨大台灣廠區生產之所有自行車產品，皆可恢復正常出口至美國市場。（編輯：楊蘭軒）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：強迫勞動、美國海關暨邊境保護局、今彩539、4星彩、3星彩
 
 
 ---
@@ -1945,39 +1977,3 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：群益台灣精選高息、台灣指數公司、國泰永續高股息
-
-
----
-### 市場關注各國升息可能性　亞股賣壓沉重多收低
-
-*2026-12-16 18:34｜洪培英*
-
-（中央社香港16日綜合外電報導）隨著投資人考量各國進一步升息可能性，恐使原本就已動搖的人工智慧（AI）熱潮信心面臨更大挑戰，亞洲股市今天再度遭遇沉重賣壓，收盤多下跌。
-
-法新社報導，隨著市場質疑，近年投入AI基礎建設的鉅額資金，未來是否真能透過獲利獲得合理回報，投資人持續拋售科技公司股票，這種情況過去半年大部分時間都在發生。
-
-儘管期間曾出現幾波賣壓緩解的情況，但整體下跌趨勢仍未改變，部分產業龍頭也受到波及。其中，輝達（NVIDIA）股價目前較10月創下的歷史高點下跌50%，市值蒸發近2.9兆美元。
-
-輝達面臨的危機加劇市場疑慮，外界擔心，由民主黨主導的新一屆美國國會將推動對AI產業實施更嚴格的監管。同時，市場也憂心部分AI模型的能力日益強大，包括今年夏季有些模型甚至脫離測試環境。
-
-市場目光現在聚焦美光科技（Micron Technology）預計明天公布的財報。甲骨文（Oracle）14日公布的財報則顯示，其營收優於市場預期。
-
-亞洲股市跟隨華爾街跌勢走低，東京、香港、上海、雪梨、新加坡、雅加達、馬尼拉及威靈頓股市全數收跌；台北與首爾股市則逆勢收高。（編譯： 洪培英 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美光科技、甲骨文、亞洲股市、人工智慧、輝達

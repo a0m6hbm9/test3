@@ -2096,7 +2096,7 @@ Caption: 新一届国会中，绿党排名议员南西（左）和机遇党党�
 
 她认为，语言障碍、文化隔阂、对新西兰政治体系的陌生以及政府决策层中缺乏亚裔部长都是国会中该群体代表性不足的原因。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--l-SVGh2I--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFISJT_Image_2026_11_07T205734_456_jpg?w=800&ssl=1&quality=75" alt="Green MP Lawrence Xu-Nan."></div><p align="center"><em>Green MP Lawrence Xu-Nan.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--l-SVGh2I--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFISJT_Image_2026_11_07T205734_456_jpg&q=75" alt="Green MP Lawrence Xu-Nan."></div><p align="center"><em>Green MP Lawrence Xu-Nan.</em></p>
 
 南西今年以绿党排名议员身份重返国会。 Cole Eastham-Farrelly
 
@@ -2112,7 +2112,7 @@ Cole Eastham-Farrelly
 
 许多学者和社区领袖也对下届国会中华人面孔减少感到担忧。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--T1BH5Tlk--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4K5PQ4O_Paul_Chin_JPG?w=800&ssl=1&quality=75" alt="Paul Chin, national president of the New Zealand Chinese Association"></div><p align="center"><em>Paul Chin, national president of the New Zealand Chinese Association</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--T1BH5Tlk--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4K5PQ4O_Paul_Chin_JPG&q=75" alt="Paul Chin, national president of the New Zealand Chinese Association"></div><p align="center"><em>Paul Chin, national president of the New Zealand Chinese Association</em></p>
 
 纽西兰华联总会主席陈植钦。 Supplied
 
@@ -2132,7 +2132,7 @@ Cole Eastham-Farrelly
 
 陈植钦还提到，社区也有责任培养从政人才，并鼓励人们走上通往政治领导岗位的道路。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---U6AKYBk--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4L30DDI_Jason_Young_jpg?w=800&ssl=1&quality=75" alt="Jason Young"></div><p align="center"><em>Jason Young</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---U6AKYBk--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4L30DDI_Jason_Young_jpg&q=75" alt="Jason Young"></div><p align="center"><em>Jason Young</em></p>
 
 惠灵顿维多利亚大学当代中国研究中心主任Jason Young。 Supplied
 
@@ -2158,7 +2158,7 @@ Young认为，在提升华人国会代表性方面仍有改进空间；各个党
 
 "如果今年我们的党团中能够出现华人面孔就太好了，我们希望下次大选时能够实现这个目标。"该发言人称，"我们清楚，让华人在国会中看到自己的身影至关重要，我们将继续重视并支持他们对我们的社区和国家所做出的贡献。"
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--JrB1Krs6--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFFTRS_Image_1_jpg?w=800&ssl=1&quality=75" alt="Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong."></div><p align="center"><em>Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--JrB1Krs6--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFFTRS_Image_1_jpg&q=75" alt="Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong."></div><p align="center"><em>Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong.</em></p>
 
 机遇党党魁Qiulae Wong是新西兰国会中首个亚裔党魁。 RNZ / Mark Papalii
 
@@ -2306,7 +2306,7 @@ RNZ/Nosiphi Mapukata
 
 但另一边，国家党和机遇党则表示继续兑现气候承诺是一条底线。此外，保住气候变化委员会是机遇党没有协商空间的硬性底线，国家党也无意解散该委员会。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--MbYP_H8O--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFFTRS_Image_3_jpg?w=800&ssl=1&quality=75" alt="Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong."></div><p align="center"><em>Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MbYP_H8O--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFFTRS_Image_3_jpg&q=75" alt="Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong."></div><p align="center"><em>Opportunity Party has arrived at Parliament for the first time, led by Qiulae Wong.</em></p>
 
 在Qiulae Wong（中）的带领下，机遇党首次实现进入国会的成绩。 RNZ / Mark Papalii
 
@@ -2318,7 +2318,7 @@ RNZ/Nosiphi Mapukata
 
 机遇党的态度尚不明确。该党政策底线当中说，"【怀唐伊条约】关系的维护无法靠单一政策来实现，但我们将在谈判桌上探讨这个议题。"
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ziq4AVBB--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFINYR_Image_2026_11_07T223636_259_jpg?w=800&ssl=1&quality=75" alt="NZ First leader Winston Peters"></div><p align="center"><em>NZ First leader Winston Peters</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ziq4AVBB--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFINYR_Image_2026_11_07T223636_259_jpg&q=75" alt="NZ First leader Winston Peters"></div><p align="center"><em>NZ First leader Winston Peters</em></p>
 
 优先党党魁Winston Peters。 Mark Papalii
 
@@ -2340,7 +2340,7 @@ Shane Jones。 RNZ / Mark Papalii
 
 这在右翼阵营内部埋下了怨恨的种子，Seymour希望保类似事件不再发生。他可能会力求在任何协议中都加入这样一条：各执政党必须在政府事务上保持一致。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--MM6GNcMR--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JGIRI9_Image_2_jfif?w=800&ssl=1&quality=75" alt="Labour science, technology and innovation spokesperson Reuben Davidson and Labour leader Chris Hipkins on 19 October 2026 pledge a social media ban for under-16s within 100 days, if elected."></div><p align="center"><em>Labour science, technology and innovation spokesperson Reuben Davidson and Labour leader Chris Hipkins on 19 October 2026 pledge a social media ban for under-16s within 100 days, if elected.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--MM6GNcMR--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JGIRI9_Image_2_jfif&q=75" alt="Labour science, technology and innovation spokesperson Reuben Davidson and Labour leader Chris Hipkins on 19 October 2026 pledge a social media ban for under-16s within 100 days, if elected."></div><p align="center"><em>Labour science, technology and innovation spokesperson Reuben Davidson and Labour leader Chris Hipkins on 19 October 2026 pledge a social media ban for under-16s within 100 days, if elected.</em></p>
 
 工党在10月时承诺，如果胜选，将在100天内禁止16岁以下青少年使用社交媒体。 RNZ / Baz Macdonald
 
@@ -2362,9 +2362,9 @@ Luxon热衷于公共部门改革，并且不太可能遭到优先党的反对（
 
 RNZ / News / 中文 / 精选新闻
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--vNI-ipjA--/w_32/f_auto/q_auto:eco/4JM8EXH_lauren_crimpl_profile_tight_2026_png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--vNI-ipjA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_lauren_crimpl_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--9MElZ-Uw--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JJPARX_IMG_6241_jpeg?w=800&ssl=1&quality=75" alt="Wellington Beehive"></div><p align="center"><em>Wellington Beehive</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--9MElZ-Uw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJPARX_IMG_6241_jpeg&q=75" alt="Wellington Beehive"></div><p align="center"><em>Wellington Beehive</em></p>
 
 Caption: 新一届国会必须在1月14日前开幕。 Photo credit: Alexia Russell/The Detail
 
@@ -2466,7 +2466,7 @@ RNZ / Samuel Rillstone
 
 优先党可能会选择留在中间席位，或者通过协议迫使毛利党无法加入全面联合政府，仅以信任供给协议模式参与中左翼政府事务。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Hqq9sv2e--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JZG8L0_Willie_Jackson_1_jpg?w=800&ssl=1&quality=75" alt="Rueben Taipari deliver sign petitions to parliament"></div><p align="center"><em>Rueben Taipari deliver sign petitions to parliament</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Hqq9sv2e--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JZG8L0_Willie_Jackson_1_jpg&q=75" alt="Rueben Taipari deliver sign petitions to parliament"></div><p align="center"><em>Rueben Taipari deliver sign petitions to parliament</em></p>
 
 工党毛利竞选主席Willie Jackson。 RNZ / Mark Papalii
 
@@ -2480,7 +2480,7 @@ RNZ / Samuel Rillstone
 
 Swarbrick此前与Peters、Jones二人之间公开的激烈分歧更像是一种政治作秀，实际关系并没有那么糟。因此如果谈判能够取得进展，或许将有助于左翼执政。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--fYsXZWYY--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JFIO4J_0H2A2954_jpg?w=800&ssl=1&quality=75" alt="Green Party stand up - Chlöe Swarbrick and Marama Davidson"></div><p align="center"><em>Green Party stand up - Chlöe Swarbrick and Marama Davidson</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fYsXZWYY--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JFIO4J_0H2A2954_jpg&q=75" alt="Green Party stand up - Chlöe Swarbrick and Marama Davidson"></div><p align="center"><em>Green Party stand up - Chlöe Swarbrick and Marama Davidson</em></p>
 
 Green Party co-leader 绿党联合党魁Chlöe Swarbrick。 RNZ / Cole Eastham-Farrelly
 
@@ -2492,7 +2492,7 @@ RNZ / Cole Eastham-Farrelly
 
 Peters应该会很想看到自己这两位执政联盟搭档如何回应部落主席论坛，优先党希望的是国家党终止优先与机遇党对话，这样优先党才能重新掌握核心话语权。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--osoCgpNz--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JH4X7R_election_2026_luxon_seymour_jpg?w=800&ssl=1&quality=75" alt="Election 2026: Composite of Christopher Luxon and David Seymour."></div><p align="center"><em>Election 2026: Composite of Christopher Luxon and David Seymour.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--osoCgpNz--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JH4X7R_election_2026_luxon_seymour_jpg&q=75" alt="Election 2026: Composite of Christopher Luxon and David Seymour."></div><p align="center"><em>Election 2026: Composite of Christopher Luxon and David Seymour.</em></p>
 
 国家党党魁 Christopher Luxon、行动党党魁David Seymour。 RNZ
 
@@ -2652,7 +2652,7 @@ RNZ / News / 中文 / 精选新闻
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--2Pw8G99s--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JEHYM8_Image_10_jfif?w=800&ssl=1&quality=75" alt="National leader Christopher Luxon speaks after the final results for the 2026 election were announced."></div><p align="center"><em>National leader Christopher Luxon speaks after the final results for the 2026 election were announced.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--2Pw8G99s--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_10_jfif&q=75" alt="National leader Christopher Luxon speaks after the final results for the 2026 election were announced."></div><p align="center"><em>National leader Christopher Luxon speaks after the final results for the 2026 election were announced.</em></p>
 
 Caption: 国家党党魁Christopher Luxon只有在与行动党、优先党和机遇党达成协议的情况下才能组成政府。 Photo credit: RNZ/Samuel Rillstone
 
@@ -2718,7 +2718,7 @@ RNZ / News / 中文 / 精选新闻
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Uo36QUZo--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4K4SLBM_Duoya_Lu_4F0A0366_jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--p84Eyqse--/t_kt-crop-16x10/w_800/f_auto/q_auto:eco/4JF04G7_20261117_0S8A9097_jpg?w=800&ssl=1&quality=75" alt="Browns Bay Senior Citizens Association English class senior Chinese"></div><p align="center"><em>Browns Bay Senior Citizens Association English class senior Chinese</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--p84Eyqse--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JF04G7_20261117_0S8A9097_jpg&q=75" alt="Browns Bay Senior Citizens Association English class senior Chinese"></div><p align="center"><em>Browns Bay Senior Citizens Association English class senior Chinese</em></p>
 
 Caption: 华人长者在奥克兰北岸Browns Bay的老年活动中心内上英文课。 Photo credit: RNZ / Yiting Lin
 
@@ -2762,7 +2762,7 @@ Video player removed for printing
 
 刚开始学习时，她几乎连英文字母都不认识。如今，她已经能够自信地用英语介绍自己以及家庭成员。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--go8MgvI0--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JF01C2_20261118_0S8A9119_jpg?w=800&ssl=1&quality=75" alt="Liu Junrong"></div><p align="center"><em>Liu Junrong</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--go8MgvI0--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF01C2_20261118_0S8A9119_jpg&q=75" alt="Liu Junrong"></div><p align="center"><em>Liu Junrong</em></p>
 
 经过六年的英语学习，70岁的刘俊荣如今已经可以用英文自信地介绍自己的家庭成员。 RNZ / Yiting Lin
 
@@ -2800,7 +2800,7 @@ Video player removed for printing
 
 同样是在奥克兰北岸，每周三和周五早上7点半到8点半，30名年龄在60岁至75岁之间的华人长者，也会不定期参加由北岸华人协会（North Shore Chinese Association）开设的清晨线上英语课。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s---e23qfUz--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JELTJH_early_bird_english_class_jpg?w=800&ssl=1&quality=75" alt="Older Chinese migrants attend an Early Bird English online class on Wednesday and Friday mornings."></div><p align="center"><em>Older Chinese migrants attend an Early Bird English online class on Wednesday and Friday mornings.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---e23qfUz--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JELTJH_early_bird_english_class_jpg&q=75" alt="Older Chinese migrants attend an Early Bird English online class on Wednesday and Friday mornings."></div><p align="center"><em>Older Chinese migrants attend an Early Bird English online class on Wednesday and Friday mornings.</em></p>
 
 华人长者每周三和周五早上参加清晨线上英语课。 Supplied
 
@@ -2816,7 +2816,7 @@ Video player removed for printing
 
 “这个过程中，他们的自信在建立。不会因为语言，开会总是坐到角落里去。”
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--9INmF6XR--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JF04YY_20261117_0S8A9088_jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--9INmF6XR--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF04YY_20261117_0S8A9088_jpg&q=75"></div>
 
 长者学生通过图解的场景，学习乘坐公交时会用到的英语表达。 RNZ / Yiting Lin
 
@@ -2834,7 +2834,7 @@ Dudgeon说，一些移民在申请签证时需要支付英语语言培训费用�
 
 “每位移民可以获得的英语课程学习专款金额，取决于他们申请签证时的英语水平，以及他们当时向新西兰移民局缴纳的金额。”Dudgeon说。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--27fn5x2y--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4KQX43H_GillianDx2_jpg?w=800&ssl=1&quality=75" alt="Gillian Dudgeon, deputy chief executive of the Tertiary Education Commission."></div><p align="center"><em>Gillian Dudgeon, deputy chief executive of the Tertiary Education Commission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--27fn5x2y--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4KQX43H_GillianDx2_jpg&q=75" alt="Gillian Dudgeon, deputy chief executive of the Tertiary Education Commission."></div><p align="center"><em>Gillian Dudgeon, deputy chief executive of the Tertiary Education Commission.</em></p>
 
 新西兰高等教育委员会副首席执行官Gillian Dudgeon。 Supplied
 
@@ -2848,7 +2848,7 @@ Dudgeon表示，自2025年初以来，已有超过1000名65岁及以上的华人
 
 华人长者群体中，这一增长则更加明显。同期，华人学习者人数增加了20.9%，总体课时数则增长了8.4%。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Qeo91l0r--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JF00TV_20261118_0S8A9139_jpg?w=800&ssl=1&quality=75" alt="Browns Bay Senior Citizens Association"></div><p align="center"><em>Browns Bay Senior Citizens Association</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Qeo91l0r--%2Ft_kt-crop-16x10%2Fw_614%2Ff_auto%2Fq_auto%3Aeco%2F4JF00TV_20261118_0S8A9139_jpg&q=75" alt="Browns Bay Senior Citizens Association"></div><p align="center"><em>Browns Bay Senior Citizens Association</em></p>
 
 华人长者在奥克兰北岸Browns Bay的老年活动中心内上英文课。 RNZ / Yiting Lin
 

@@ -562,7 +562,7 @@
 
 <div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0657_result.jpg?w=800&ssl=1&quality=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9699_result.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_9699_result.jpg?w=800&ssl=1&quality=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0586_result.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
@@ -832,7 +832,7 @@ Wednesday, 16 December 2026
 
 <div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN2997_rezultat.jpg?w=800&ssl=1&quality=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS4745_rezultat4745-1.jpg?w=800&ssl=1&quality=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS4745_rezultat4745-1.jpg&q=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS5203_rezultat5203.jpg&q=75" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
 
@@ -878,7 +878,7 @@ Wednesday, 16 December 2026
 
 <div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN2318_rezultat2318_rezultat2318.jpg?w=800&ssl=1&quality=75" alt="Image 27"></div><p align="center"><em>Image 27</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN2651_rezultat2651-1.jpg?w=800&ssl=1&quality=75" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN2651_rezultat2651-1.jpg&q=75" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
 
 交换在白俄罗斯总统亚历山大·卢卡申科的庇护下进行。白方承担了必要问题的组织工作。
 
@@ -924,7 +924,7 @@ Wednesday, 16 December 2026
 
 乌克兰代表团成员包括弗拉基米尔・泽连斯基办公室主任基里尔・布达诺夫、最高拉达 “人民公仆” 党团主席达维德・阿拉哈米亚、最高拉达人权事务专员德米特里・卢比涅茨、乌克兰总统办公室副主任伊琳娜・韦列修克等人。
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/MVAS4745_rezultat4745-1.jpg?w=800&ssl=1&quality=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS4745_rezultat4745-1.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/photo_2026-12-16_14-07-09.jpg?w=800&ssl=1&quality=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
@@ -1268,7 +1268,7 @@ Wednesday, 16 December 2026
 
 库什纳强调："参与此次交换对我们非常、非常重要。我希望这次交换能给所有这些家庭带来慰藉，并使我们朝着彻底结束这场战争迈进一步，也愿所有人都能回归自己的生活，迎来未来的美好事物。"
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSN2651_rezultat2651-1.jpg?w=800&ssl=1&quality=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN2651_rezultat2651-1.jpg&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 据报道，一架载有美国代表的飞机已抵达戈梅利机场，他们将对俄罗斯与乌克兰战俘之间规模最大的交换进行观察。代表团成员包括美国特使史蒂夫・威特科夫和贾里德・库什纳。
 

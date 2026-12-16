@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-16T21:08:44+00:00</updated>
+  <updated>2026-12-16T21:59:51+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,52 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/pensioner-grandfather-assaulted-broome/107506514</id>
+    <title>Grandfather assaulted by teenagers over cigarettes and beer</title>
+    <updated>2026-12-16T21:59:51+00:00</updated>
+    <author>
+      <name>Esse Deves</name>
+    </author>
+    <content type="html"><![CDATA[<p>Eddie Smith, 71, says teenagers attacked him in his Broome backyard after he refused their demand for cigarettes and beer.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/pensioner-grandfather-assaulted-broome/107506514"/>
+    <summary>Eddie Smith, 71, says teenagers attacked him in his Broome backyard after he refused their demand for cigarettes and beer.</summary>
+    <category term="Assault"/>
+    <category term="Youth Crime"/>
+    <category term="Police"/>
+    <published>2026-12-16T21:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/reggie-sultan-claims-he-witnessed-peter-falconio-murder/107501458</id>
+    <title>Peter Falconio murder witness claim in documentary branded 'questionable'</title>
+    <updated>2026-12-16T21:38:13+00:00</updated>
+    <author>
+      <name>Matt Garrick</name>
+    </author>
+    <content type="html"><![CDATA[<p>NT Police say a purported new witness to the murder of Peter Falconio has not engaged with detectives, despite explosive claims aired in a documentary.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/reggie-sultan-claims-he-witnessed-peter-falconio-murder/107501458"/>
+    <summary>NT Police say a purported new witness to the murder of Peter Falconio has not engaged with detectives, despite explosive claims aired in a documentary.</summary>
+    <category term="Crime"/>
+    <category term="Homicide"/>
+    <published>2026-12-16T21:38:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/school-addresses-literacy-crisis-dareton-public-school/107479826</id>
+    <title>Regional school shows how to successfully tackle a literacy crisis</title>
+    <updated>2026-12-16T21:35:01+00:00</updated>
+    <author>
+      <name>Wade Stephens</name>
+    </author>
+    <content type="html"><![CDATA[<p>A school on the Victoria-New South Wales border has achieved significant literacy improvements through a new program, and it is having huge flow-on effects.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/school-addresses-literacy-crisis-dareton-public-school/107479826"/>
+    <summary>A school on the Victoria-New South Wales border has achieved significant literacy improvements through a new program, and it is having huge flow-on effects.</summary>
+    <category term="Public Schools"/>
+    <category term="Access To Education"/>
+    <published>2026-12-16T21:35:01+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/regional-sa-teens-score-perfect-atars/107507090</id>
     <title>Country boy with perfect ATAR says 'you don't need boarding school'</title>
@@ -21,7 +67,6 @@
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-17/regional-sa-teens-score-perfect-atars/107507090"/>
     <summary>Teens from regional SA who pulled off unbeatable year 12 scores offer inspiring words to other country students wanting to pursue higher education.</summary>
-    <category term="Education"/>
     <category term="Secondary Education"/>
     <category term="Mathematics Education"/>
     <category term="Educational Institutions"/>
@@ -338,59 +383,6 @@
     <category term="Energy Industry"/>
     <category term="Oil and Gas"/>
     <category term="Foreign Affairs"/>
-    <published>2026-12-16T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/vic-election-major-party-marginal-seat-casey-briggs-analysis/107502632</id>
-    <title>We have to change how we think about elections in Australia</title>
-    <updated>2026-12-16T18:00:00+00:00</updated>
-    <author>
-      <name>Casey Briggs</name>
-    </author>
-    <content type="html"><![CDATA[<p>The term "marginal seat" has been used for decades to classify how valuable a seat is for the party that holds it, but after Victoria's landslide election, it may be time to retire the term.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/vic-election-major-party-marginal-seat-casey-briggs-analysis/107502632"/>
-    <summary>The term "marginal seat" has been used for decades to classify how valuable a seat is for the party that holds it, but after Victoria's landslide election, it may be time to retire the term.</summary>
-    <category term="State and Territory Elections"/>
-    <category term="Liberals"/>
-    <category term="ALP"/>
-    <category term="The Greens"/>
-    <category term="One Nation"/>
-    <published>2026-12-16T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/putin-loomed-large-over-g20-despite-europe-s-outrage/107507738</id>
-    <title>Trump's embrace of Russia at G20 was not welcomed by Europe</title>
-    <updated>2026-12-16T18:00:00+00:00</updated>
-    <author>
-      <name>Laura Tingle</name>
-    </author>
-    <content type="html"><![CDATA[<p>If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/putin-loomed-large-over-g20-despite-europe-s-outrage/107507738"/>
-    <summary>If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.</summary>
-    <category term="World Politics"/>
-    <category term="War"/>
-    <published>2026-12-16T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/landmark-child-sexual-abuse-redress-scheme-to-be-extended/107508796</id>
-    <title>Redress scheme to get $234m extension as government wrestles with backlog</title>
-    <updated>2026-12-16T18:00:00+00:00</updated>
-    <author>
-      <name>Claudia Long</name>
-    </author>
-    <content type="html"><![CDATA[<p>Analysis has shown thousands of victim survivors would be left behind without an extension to the national scheme.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/landmark-child-sexual-abuse-redress-scheme-to-be-extended/107508796"/>
-    <summary>Analysis has shown thousands of victim survivors would be left behind without an extension to the national scheme.</summary>
-    <category term="Federal Government"/>
-    <category term="Royal Commissions"/>
-    <category term="Child Abuse"/>
-    <category term="Sexual Offences"/>
-    <category term="Federal - State Issues"/>
-    <category term="Crime"/>
-    <category term="Family and Relationships"/>
     <published>2026-12-16T18:00:00+00:00</published>
   </entry>
 </feed>

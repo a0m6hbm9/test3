@@ -188,7 +188,7 @@ G7外長星期五發表聯合聲明，增加了有關台灣的措辭，並刪除
 
 ????????????????????????????????????????????????????????????????????????????????
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261009045456im_%2Fhttps%3A%2Fgdb.voanews.com%2F6a9eade6-d3fc-460a-a8c6-4afc162e6cb0_cx0_cy10_cw0_w250_r1_s.jpg&q=75" alt="??????????????·?????????????????????????????????(????2025?2?18?)"></div><p align="center"><em>??????????????·?????????????????????????????????(????2025?2?18?)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261009045456im_%2Fhttps%3A%2Fgdb.voanews.com%2F6a9eade6-d3fc-460a-a8c6-4afc162e6cb0_cx0_cy10_cw0_w250_r1_s.jpg&q=75" alt="??????????????·?????????????????????????????????(????2025?2?18?)"></div><p align="center"><em>??????????????·?????????????????????????????????(????2025?2?18?)</em></p>
 
 資料照：共和黨聯邦眾議員萊利·摩爾在環保署總部與西弗吉尼亞州國會代表團成員共同出席活動發表講話。(路透社，2025年2月18日)
 
@@ -700,7 +700,7 @@ by 美國之音
 
 *2025-03-14 16:56｜林柏宏*
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260521193150im_/https:/gdb.voanews.com/754c5d5f-dd23-444a-8ef3-04e3557bbfa6_w250_r1_s.jpg?w=800&quality=75" alt="2024年10月9日，老撾萬象第44屆東盟高峰會開幕式。"></div><p align="center"><em>2024年10月9日，老撾萬象第44屆東盟高峰會開幕式。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260521193150im_%2Fhttps%3A%2Fgdb.voanews.com%2F754c5d5f-dd23-444a-8ef3-04e3557bbfa6_w250_r1_s.jpg&q=75" alt="2024年10月9日，老撾萬象第44屆東盟高峰會開幕式。"></div><p align="center"><em>2024年10月9日，老撾萬象第44屆東盟高峰會開幕式。</em></p>
 
 越南近期外交動作頻頻，接連把它與新加坡及印尼的外交關係升級到最高級的全面戰略夥伴關係。觀察家分析，這不僅彰顯河內“竹子外交”的靈活性，也有助於在美中競爭中保持自主。他們也認為，東盟深化在海上安全與經貿領域的合作，或將強化區域應對中國威脅，並減少對其經濟依賴。
 
@@ -852,7 +852,7 @@ by 美國之音
 
 *2025-03-14 14:31｜陳筠*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20251208024911im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa4d22b50-1ed2-4aa3-0f34-08dd5c8d307c_w250_r1_s.png&q=75" alt="伊朗地圖"></div><p align="center"><em>伊朗地圖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20251208024911im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa4d22b50-1ed2-4aa3-0f34-08dd5c8d307c_w250_r1_s.png&q=75" alt="伊朗地圖"></div><p align="center"><em>伊朗地圖</em></p>
 
 中國、俄羅斯與伊朗三國舉行的「安全紐帶-2025」聯合軍演本週在伊朗恰巴哈爾港(Chabahar)附近海域舉行。這次軍演時間點恰逢美國敦促伊朗展開核協議談判遭拒、美國與烏克蘭在沙特就俄烏戰爭停火舉行會談以及本週五(3月14日)的中俄伊北京會晤的敏感時刻，時間點的巧合引發外界廣泛關注。分析家指出，伊朗借助「老大哥」中、俄支持，集體向美國施壓，三國的戰略同盟態勢日益明顯。
 
@@ -1356,7 +1356,7 @@ by 美國之音
 
 美國造船業面臨的挑戰 出席聽證會的美國海軍研究、開發和採購部助理部長布雷特·賽德爾(Brett Seidle)表示，美國擁有世界歷史上最優秀的海軍,美國的造船廠也在繼續生產全球質量最高、最安全先進的軍艦。然而，美國造船業正面臨挑戰。 “美國造船業面臨的挑戰是，如何以所需的速度生產出足夠數量的艦船，實現持久的效果和戰鬥力的可持續增長；海軍面臨的挑戰是，如何提供一致的方向，作為其成功的基礎；總的來說，成本和進度表現仍然面臨挑戰，交付時間大約推遲1到3年，成本上漲速度超過總體通脹率。這些問題在核動力和常規造船界都很普遍，”他說。 賽德爾指出，美國造船業面臨的其他挑戰還包括製造業萎縮、勞動力短缺和供應鏈中斷等問題。冷戰結束後，投資不足和產業整合一直以來削弱了一級造船廠及供應商的競爭和能力，導致資源短缺和造艦計劃落後。繁瑣的採購流程、新冠疫情和海軍需求的變化也是原因之一。 作證的國會預算辦公室海軍和武器高級分析師艾瑞克·萊布斯(Eric Labs)認為，勞動力短缺是美國造船廠和維修廠遇到的最大困境。他說，在這些地方招攬工作人員十分困難，要留住人才更是難上加難，特別是焊工、船舶裝配工和管道裝配工等關鍵工種，報告顯示人才流失率達30%，其他種類的工人流失率也達20%以上。 萊布斯認為要改變這種情況，應從改善勞動力狀況做起。 “從大幅提高工資到改善福利，從幫助大衆更負擔得起住房，到為從事這項關鍵工作提供稅收優惠，從改善造船廠的生活質量，到增加機器人和自動化的使用，在我看來，如果不能充分應對勞動力的挑戰，所有其他努力都將是微不足道的，”他說。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260516113337im_/https:/gdb.voanews.com/f3a4d554-0afd-4149-0ca9-08dd5c8d307c_w250_r1_s.png?w=800&quality=75" alt="美國海軍助理部長布雷特賽德爾、國會預算辦公室高級分析師艾瑞克萊布斯等人3月11日出席國會聽證會。"></div><p align="center"><em>美國海軍助理部長布雷特賽德爾、國會預算辦公室高級分析師艾瑞克萊布斯等人3月11日出席國會聽證會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260516113337im_%2Fhttps%3A%2Fgdb.voanews.com%2Ff3a4d554-0afd-4149-0ca9-08dd5c8d307c_w250_r1_s.png&q=75" alt="美國海軍助理部長布雷特賽德爾、國會預算辦公室高級分析師艾瑞克萊布斯等人3月11日出席國會聽證會。"></div><p align="center"><em>美國海軍助理部長布雷特賽德爾、國會預算辦公室高級分析師艾瑞克萊布斯等人3月11日出席國會聽證會。</em></p>
 
 美國海軍助理部長布雷特·賽德爾、國會預算辦公室高級分析師艾瑞克·萊布斯等人3月11日出席國會聽證會。
 
@@ -1488,7 +1488,7 @@ by 美國之音
 
 ?????????????????????????????????????????????????????????????
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260719101533im_/https:/gdb.voanews.com/a7a06ffc-4727-4fb2-8677-652ce78a6912_w250_r1_s.jpg?w=800&quality=75" alt="??????2024???????????(????????)"></div><p align="center"><em>??????2024???????????(????????)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260719101533im_%2Fhttps%3A%2Fgdb.voanews.com%2Fa7a06ffc-4727-4fb2-8677-652ce78a6912_w250_r1_s.jpg&q=75" alt="??????2024???????????(????????)"></div><p align="center"><em>??????2024???????????(????????)</em></p>
 
 俄羅斯與中國2024年舉行聯合軍演的地點。(美國之音資料圖片)
 

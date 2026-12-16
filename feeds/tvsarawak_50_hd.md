@@ -248,24 +248,6 @@ Konsert anjuran TJTM Entertainment yang sebelum ini dijadualkan berlangsung di S
 
 
 ---
-### FAM teliti insiden di Kuching selepas Kongres ke-62
-
-*2026-12-15 23:08｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-6-4.png&q=75"></div>
-
-KUALA LUMPUR, 16 Dis: Persatuan Bolasepak Malaysia (FAM) akan mengadakan mesyuarat Jawatankuasa Tatatertib bagi meneliti insiden kekecohan ketika aksi separuh akhir kedua Piala FA antara Kuching City FC dan Selangor FC di Stadium Taha Ariffin, Kuching, Sarawak pada 8 Nov lepas, sejurus selepas Kongres Tahunan FAM Ke-62 pada 29 Dis ini.
-
-FAM memaklumkan penetapan masa tersebut adalah selaras dengan proses pentadbiran serta peruntukan yang termaktub dalam Statut FAM, khususnya berkaitan pelantikan barisan keanggotaan jawatankuasa berkenaan.
-
-Untuk rekod, Mesyuarat Jawatankuasa Eksekutif FAM Keenam bagi baki Penggal 2025–2029 yang berlangsung pada Rabu, 30 Sept tahun ini telah mencadangkan pelantikan barisan ahli Jawatankuasa Tatatertib FAM yang baharu untuk dikemukakan bagi mendapatkan kelulusan kongres.
-
-Sehubungan dengan itu, notis mesyuarat telah dikeluarkan pada Rabu, 30 Sept tahun ini, iaitu 90 hari sebelum Kongres Tahunan FAM Ke-62 yang dijadualkan berlangsung pada 29 Dis ini.
-
-Justeru, sebaik sahaja pelantikan barisan ahli baharu Jawatankuasa Tatatertib FAM mendapat kelulusan kongres, jawatankuasa berkenaan akan mengadakan mesyuarat dalam kadar segera bagi meneliti laporan serta membincangkan insiden kekecohan yang berlaku di Kuching.-TVS
-
-
----
 ### 德利航运携手国际回收集团 拟在砂建化学回收设施
 
 *2026-12-16 09:23｜Siaw Yan*
@@ -369,6 +351,24 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 庆典的重头戏是午夜零时上演的音乐烟花秀，届时民众将伴随璀璨烟花与音乐，共同迎接2027年的到来。
 
 与此同时，刘芳菱指出，活动期间，布章苏东路将不会实施封路措施。她也呼吁民众提早抵达现场，以避开交通拥堵，并方便寻找停车位。
+
+
+---
+### FAM teliti insiden di Kuching selepas Kongres ke-62
+
+*2026-12-15 23:08｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-6-4.png&q=75"></div>
+
+KUALA LUMPUR, 16 Dis: Persatuan Bolasepak Malaysia (FAM) akan mengadakan mesyuarat Jawatankuasa Tatatertib bagi meneliti insiden kekecohan ketika aksi separuh akhir kedua Piala FA antara Kuching City FC dan Selangor FC di Stadium Taha Ariffin, Kuching, Sarawak pada 8 Nov lepas, sejurus selepas Kongres Tahunan FAM Ke-62 pada 29 Dis ini.
+
+FAM memaklumkan penetapan masa tersebut adalah selaras dengan proses pentadbiran serta peruntukan yang termaktub dalam Statut FAM, khususnya berkaitan pelantikan barisan keanggotaan jawatankuasa berkenaan.
+
+Untuk rekod, Mesyuarat Jawatankuasa Eksekutif FAM Keenam bagi baki Penggal 2025–2029 yang berlangsung pada Rabu, 30 Sept tahun ini telah mencadangkan pelantikan barisan ahli Jawatankuasa Tatatertib FAM yang baharu untuk dikemukakan bagi mendapatkan kelulusan kongres.
+
+Sehubungan dengan itu, notis mesyuarat telah dikeluarkan pada Rabu, 30 Sept tahun ini, iaitu 90 hari sebelum Kongres Tahunan FAM Ke-62 yang dijadualkan berlangsung pada 29 Dis ini.
+
+Justeru, sebaik sahaja pelantikan barisan ahli baharu Jawatankuasa Tatatertib FAM mendapat kelulusan kongres, jawatankuasa berkenaan akan mengadakan mesyuarat dalam kadar segera bagi meneliti laporan serta membincangkan insiden kekecohan yang berlaku di Kuching.-TVS
 
 
 ---

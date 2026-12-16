@@ -1,10 +1,40 @@
+### Grandfather assaulted by teenagers over cigarettes and beer
+
+*2026-12-16 21:59｜Esse Deves*
+
+Eddie Smith, 71, says teenagers attacked him in his Broome backyard after he refused their demand for cigarettes and beer.
+
+標籤：Assault、Youth Crime、Police
+
+
+---
+### Peter Falconio murder witness claim in documentary branded 'questionable'
+
+*2026-12-16 21:38｜Matt Garrick*
+
+NT Police say a purported new witness to the murder of Peter Falconio has not engaged with detectives, despite explosive claims aired in a documentary.
+
+標籤：Crime、Homicide
+
+
+---
+### Regional school shows how to successfully tackle a literacy crisis
+
+*2026-12-16 21:35｜Wade Stephens*
+
+A school on the Victoria-New South Wales border has achieved significant literacy improvements through a new program, and it is having huge flow-on effects.
+
+標籤：Public Schools、Access To Education
+
+
+---
 ### Country boy with perfect ATAR says 'you don't need boarding school'
 
 *2026-12-16 21:08｜George Yankovich*
 
 Teens from regional SA who pulled off unbeatable year 12 scores offer inspiring words to other country students wanting to pursue higher education.
 
-標籤：Education、Secondary Education、Mathematics Education、Educational Institutions、Universities
+標籤：Secondary Education、Mathematics Education、Educational Institutions、Universities
 
 
 ---
@@ -215,33 +245,3 @@ The ABC travels to the Al Shaab camp on the outskirts of Aden, where 180 displac
 A US-based firm has just become the majority shareholder of Santos, one of Australia's largest oil and gas companies, prompting warnings that the takeover may not be in the nation's interest.
 
 標籤：Energy Industry、Oil and Gas、Foreign Affairs
-
-
----
-### We have to change how we think about elections in Australia
-
-*2026-12-16 18:00｜Casey Briggs*
-
-The term "marginal seat" has been used for decades to classify how valuable a seat is for the party that holds it, but after Victoria's landslide election, it may be time to retire the term.
-
-標籤：State and Territory Elections、Liberals、ALP、The Greens、One Nation
-
-
----
-### Trump's embrace of Russia at G20 was not welcomed by Europe
-
-*2026-12-16 18:00｜Laura Tingle*
-
-If a single issue — and individual — dominated the G20 meeting in Miami this week, it was the war in Ukraine and Russian President Vladimir Putin.
-
-標籤：World Politics、War
-
-
----
-### Redress scheme to get $234m extension as government wrestles with backlog
-
-*2026-12-16 18:00｜Claudia Long*
-
-Analysis has shown thousands of victim survivors would be left behind without an extension to the national scheme.
-
-標籤：Federal Government、Royal Commissions、Child Abuse、Sexual Offences、Federal - State Issues、Crime、Family and Relationships
