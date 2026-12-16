@@ -482,7 +482,7 @@ Holden法官在权衡双方利益以及可能带来的潜在影响后，驳回�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ND-rbK5j--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KWXSM9_AI_robot_jpg&q=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=800&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3223376
 

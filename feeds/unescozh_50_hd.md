@@ -36,7 +36,9 @@
 
 电话：+33 1 45 68 14 22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/MC42022-10-12_11-40-54%20%281%29%201.jpg.webp?w=1200&ssl=1&quality=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
 
@@ -86,6 +88,8 @@
 
 电话：+33 1 45 68 15 24
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
@@ -122,9 +126,11 @@
 
 电话：+33 1 45 68 17 29
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/MC42022-10-12_11-40-54%20%281%29%201.jpg.webp?w=1200&ssl=1&quality=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75" alt="教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
 
@@ -174,6 +180,8 @@
 
 电话：+33 1 45 68 15 24
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/MC42022-10-12_11-40-54%20%281%29%201.jpg.webp?w=1200&ssl=1&quality=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
@@ -214,9 +222,11 @@
 
 电话：+33 1 45 68 17 29
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/MC42022-10-12_11-40-54%20%281%29%201.jpg.webp?w=1200&ssl=1&quality=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
 
@@ -254,9 +264,11 @@
 
 电话：+33 1 45 68 17 29
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/MC42022-10-12_11-40-54%20%281%29%201.jpg.webp?w=1200&ssl=1&quality=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
 
@@ -290,11 +302,13 @@
 
 保障记者安全，增强其抗灾韧性，就是帮助他们在社区最需要的时刻，持续提供及时、经核实的信息。
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2023-08/Scene07.jpeg.webp?w=1200&ssl=1&quality=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2025-05/Untitled%20design%284%29.png.webp?w=1200&ssl=1&quality=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/DSC09513.jpg.webp?w=1200&ssl=1&quality=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FCOU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp%3Fitok%3DkXZscnnp%26width%3D289%26height%3D192&q=75" alt="印度尼西亚布朗阿韦村教师阿齐扎的一天"></div><p align="center"><em>印度尼西亚布朗阿韦村教师阿齐扎的一天</em></p>
 
@@ -344,13 +358,15 @@
 
 全球各地项目和倡议顺利开展，得益于日本文部科学省（ MEXT ）通过日本信托基金提供的慷慨支持。
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2023-08/Scene07.jpeg.webp?w=1200&ssl=1&quality=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2025-05/Untitled%20design%284%29.png.webp?w=1200&ssl=1&quality=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=1200&ssl=1&quality=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FCOU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp%3Fitok%3DkXZscnnp%26width%3D289%26height%3D192&q=75" alt="印度尼西亚布朗阿韦村教师阿齐扎的一天"></div><p align="center"><em>印度尼西亚布朗阿韦村教师阿齐扎的一天</em></p>
+<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/COU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="印度尼西亚布朗阿韦村教师阿齐扎的一天"></div><p align="center"><em>印度尼西亚布朗阿韦村教师阿齐扎的一天</em></p>
 
 標籤：信息与传播
 
@@ -418,6 +434,8 @@
 
 随着全民信息计划进入新时代，杭州对话表明，包容的数字未来有赖于实用工具、知识共享与伙伴合作，让每个社群都能在塑造影响自身生活的技术方面拥有发言权。
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
@@ -450,6 +468,8 @@
 
 2026 年 12 月 7 日至 8 日，教科文组织将在北京召开国际专家磋商会，为拟设立的 “ 联合国教科文组织全球残障知识库 ” 提供建议。会议将探讨知识库如何帮助残障人士组织、政策制定者和实践工作者分享研究证据与实践经验，推动政策和公共服务的改善。
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F0000000000000000000_0.png.webp%3Fitok%3D70921aXf%26width%3D289%26height%3D192&q=75" alt="第三届让文化遗产“活”起来微视频征集公告"></div><p align="center"><em>第三届让文化遗产“活”起来微视频征集公告</em></p>
@@ -479,6 +499,8 @@
 11 月 4 日，训练营在福建经贸学校举行泉州饮食遗产主题烹饪挑战赛。 30 名学员分成五组，用泉州本地食材创作菜品。五天来的所见所学，连同各自的文化背景与专业经验，都融入了当天的菜品创作。泉州本地学员黄加兴是献水阿牛馆主理人，也是泉州市风味小吃同业公会秘书长。他介绍，团队创作的菜品名叫 “ 海上繁花 ” ， “ 灵感来源于本地的食材融合外地食材的辣味咸鲜 ” 。
 
 五天里，学员们向资深传承人学手艺，也彼此分享经验、分工合作。来自不同代际、不同文化背景的人们在交流中相互学习。正如联合国教科文组织 2003 年《保护非物质文化遗产公约》所指出的，非物质文化遗产 “ 世代相传 ” ，并在社区和群体与自然、历史的互动中 “ 被不断地再创造 ” 。对 “ 忘不了的味道 ” 项目而言，这次训练营将饮食记忆的记录与分享延伸到了传统技艺的学习与实践。饮食故事所承载的记忆，也由此与延续这些传统的人、知识和技艺联系起来。人们在日常生活中不断实践、传授这些技艺，让饮食传统得以延续，也让它随着一代代人的生活不断丰富和发展。
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
@@ -602,6 +624,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 3、邮箱： living_heritage@126.com
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
@@ -710,6 +734,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 联合国教科文组织—赤道几内亚国际生命科学研究奖由教科文组织执行局于2008年设立，在推动科学知识进步、加强可持续发展能力建设方面发挥着重要作用。该奖项与《2030年可持续发展议程》的目标高度契合，尤其致力于改善人类生活质量，不让任何人掉队。
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
@@ -750,6 +776,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 本活动旨在推动跨学科、跨国界、跨代际的持续合作， 其意义和价值，将随着与会青年回到各自家乡并投入工作而渐渐凸显出来。我们希望这些青年专家能够带着实用的知识和更坚定的信心回到各自国家，为当地和社区发展持续做出贡献。
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
@@ -788,6 +816,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 展望未来，联合国教科文组织期待与香港及亚太地区的艺术家、博物馆与画廊、文化机构、学术与研究界、民间社会、政策制定者及其他潜在合作伙伴继续开展交流。通过经验分享、共同创作与跨领域合作，持续推动区域合作网络建设，探索文化与创意如何为气候行动及可持续发展目标的实现作出贡献。
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
@@ -813,6 +843,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 教科文组织不持有各项非遗提名材料中所含照片 / 视频的相关权利。如需使用素材，请向相应申遗文件中注明的联系人申请授权。
 
 电话：+33 1 45 68 14 22
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
@@ -840,6 +872,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 2026 年是这项多年期案例征集活动的第一年，相关征集活动也由此开启了长期的知识积累和国际合作进程。在今年交流成果的基础上，联合国教科文组织及其合作伙伴将继续记录新兴实践、扩大参与范围，并推动形成日益壮大的实践社群，共同探索负责任、包容且立足文化语境的人工智能与设计路径。
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
@@ -857,6 +891,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 讨论强调，负责任的 AI 应用必须由相关社群主导塑造。在设计与治理中的深度参与、恰当的知情同意与数据保护措施、透明的监管机制以及公平的利益共享，对于防止文化不当占有、确保技术服务于社群需求至关重要。讲者们还强调了因地制宜、持续测试评估以及长期能力建设的重要性，而非假设某一种技术方案能够通用于所有遗产领域。
 
 本次研讨会再次重申了一个核心信息： 人工智能应当协助社区按照自身的意愿让遗产保持生机，而不是取代作为遗产核心的人、知识与社会关系 。推动这一路径需要遗产实践者、传承社区、研究人员、技术开发人员以及公共机构之间的紧密合作，以确保科技创新能够为活态遗产的保护作出积极而有意义的贡献。
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
@@ -883,6 +919,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 7 月 23-25 日，在编程猫专业课程团队的全程教学支持与技术指导下，各国学生团队参与为期三天的编程与人工智能项目共创营。学生们通过小组协作、联合开发、项目路演与成果发布，完整经历学习、实践探索、团队合作与公开展示全流程。经评审委员会评定，优秀参与者获教科文组织与编程猫联合颁发的证书与奖杯。
 
 政策论坛、实地研学与学生共创培训共同构成一套完整、多层次的活动体系。论坛搭建高级别国际对话平台，系列活动深化亚非青年之间的人文交流。展望未来，教科文组织将继续携手编程猫，在教师培训、校际交流与青年创新项目方面开展合作，持续推动亚非地区数字教育长效普惠发展。
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
@@ -916,6 +954,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 联合国教科文组织孔子教育奖将来自世界不同地区的创新实践带入国际视野，为促进知识分享和国际合作、推动全民读写能力发展以及为所有人创造终身学习机会作出贡献。
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
@@ -947,6 +987,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 如今，这项工作迈上新的台阶：作为联合国80周年倡议的一部分，其价值正在联合国秘书处层面得到认可和重视。对教科文组织而言，这也是一个重要契机，可向联合国其他机构和会员国展示本组织数据基础设施的实力，以及以可靠、可持续的方式共同事业作出贡献的能力。
 
 已发布54个数据集 — 下载量达10.4万次 — API调用量达650万次（ API即应用程序编程接口，是一种技术接口，可供其他网站、应用程序或工具自动从数据中心获取数据）
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
@@ -1018,6 +1060,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 为期五天的工作坊涵盖开幕研讨、主题论坛、互动工作坊及学校企业参访等多元环节，构建了政策对话、实践分享与人文交流深度融合的研修平台。代表们在课堂观摩与产业考察中真切感受了 AI 与数字化重塑教育生态的鲜活实践，也在跨文化互动中增进理解、深化互信。农教中心也将以此次工作坊为契机，通过教师互访、课程共建与知识共享，持续拓展区域教育合作网络，携手各方构建人工智能时代的跨国学习社区，为推动包容普惠的教育数字化转型、助力联合国 2030 年可持续发展目标贡献教育力量。
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
@@ -1050,6 +1094,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 “水文化国际研讨会”是中国水利水电科学研究院倡议并与联合国教科文组织东亚地区办事处联合主办的水文化领域学术交流活动， 2021 年至今已连续举办六届，成为具有全球影响力的水文化学术交流品牌活动。会议的成功举办是贯彻落实习近平文化思想以及关于治水重要论述的具体实践，是积极推动构建人类命运共同体的务实举措。会议将进一步推动全球水文化交流与合作，展现新时代中国水利事业以文化塑魂、以文明立基的战略担当，为推进全球水文化共建共享、促进人水和谐共生注入新动能。
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
@@ -1081,6 +1127,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 本次工作坊由二类中心亚太地区世界遗产培训与研究中心（北京）、中国古迹遗址保护协会、北京大学考古文博学院和泉州市文化广电和旅游局主办，安溪县人民政府、北京大学考古文博学院安溪教学研究基地、泉州遗产机构、联合国教科文组织东亚地区办事处和福建省文物局参与并提供支持。
 
 釜山和安溪的活动彰显了将区域研究、国际政策对话与在地学习衔接起来的价值。“联合守护与提升框架”（ FUSE ）在下一阶段实施中将继续把研究证据转化为实践指南。接下来，亚太地区世界遗产培训与研究中心上海分中心计划在中国周庄举办 2026 年亚太遗产实践者联盟（ HeritAP ）年会，并计划与中国金华的亚太地区非物质文化遗产国际培训中心（ CRIHAP ）合作举办专家工作坊。上述活动将延续这一对话，并协助制定用于综合识别、规划和守护的实践工具。这些经验将为更广泛的区域指南和未来试点活动提供参考，推动形成协同性更强的方法，以加强人、地与实践之间的关系。
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
@@ -1124,6 +1172,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 联系方式：SilkRoadsPhotoContest@unesco.org
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
@@ -1147,6 +1197,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 活动将于 2026 年 9 月 21 日（星期一） 14:30 （ GMT+8 ）开始。
 
 中国北京和平花园博物馆 中国北京市朝阳区霄云路 18 号
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
@@ -1186,6 +1238,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 联合国教科文组织还发布了一份工作文件 —— 《在人工智能时代维护教育这一共同利益：协商治理的必要性》，以及由专家撰写的 6 份背景文件，主题涵盖人工智能安全、年龄适宜性、采购和主权等。这些文件将在数字学习周期间及其后公开，供公众评论和参与咨询。所收到的意见将汇总形成一系列政策简报，并计划于 2027 年 3 月举行的下一届数字学习周期间发布。
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
@@ -1220,7 +1274,7 @@ UNESCO
 
 校园暴力十分普遍，影响着学生和教育工作者。全球范围内，每年有10亿2-17岁儿童遭受某种形式的暴力。
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2024-11/school-violence-bullying.jpg.webp?itok=bAjhLe02" alt="Image 22: school violence and bullying"></div><p align="center"><em>Image 22: school violence and bullying</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2024-11/school-violence-bullying.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 22: school violence and bullying"></div><p align="center"><em>Image 22: school violence and bullying</em></p>
 
 Yaw Niel/Shutterstock.com
 
@@ -1284,7 +1338,7 @@ Available in...
 
 * English
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/document_block_mobile/public/unesdoc_medias/0000391797.png.webp?itok=NX-rQqFx" alt="Image 23: 0000391797"></div><p align="center"><em>Image 23: 0000391797</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/document_block_mobile/public/unesdoc_medias/0000391797.png.webp?w=1200&ssl=1&quality=75" alt="Image 23: 0000391797"></div><p align="center"><em>Image 23: 0000391797</em></p>
 
 Copied to clipboard
 
@@ -1292,7 +1346,7 @@ SDG 4 - Ensure inclusive and equitable quality education and promote lifelong le
 
 新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="Image 24: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 24: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="Image 24: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 24: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
@@ -1337,6 +1391,8 @@ close
 阿富汗女童和妇女有权学习、工作、自由出行，并决定自己的未来。在其人权得到恢复之前，国际社会必须持续予以关注。性别平等是教科文组织的战略优先事项。教科文组织再次谴责针对女童和妇女的歧视，呼吁立即、无条件恢复其受教育权。我们将继续与社区和可信赖的合作伙伴一道，为所有人守护一切可能通往学习、尊严、机会的途径。
 
 电话：+33 1 45 68 15 24
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
@@ -1390,7 +1446,7 @@ All UNESCO websites
 
 Search
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/paragraph_full_mobile/article/2026-07/COU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp?itok=yMAQbN4p" alt="Image 4: z"></div><p align="center"><em>Image 4: z</em></p>
+<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/paragraph_full_mobile/article/2026-07/COU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 4: z"></div><p align="center"><em>Image 4: z</em></p>
 
 故事
 
@@ -1410,7 +1466,7 @@ Search
 
 * A single mother of two, Azizah gets her daughters off to school before turning her attention to the housework. ©Riska Munawarah * Azizah teaches at a school in Blang Awe, seven kilometres away from her home. ©Riska Munawarah
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_02_WEB.jpg.webp?itok=0Yblvdt8" alt="Image 5: Azizah combs her daughter’s hair at their home in Seunong village,"></div><p align="center"><em>Image 5: Azizah combs her daughter’s hair at their home in Seunong village,</em></p>
+<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_02_WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 5: Azizah combs her daughter’s hair at their home in Seunong village,"></div><p align="center"><em>Image 5: Azizah combs her daughter’s hair at their home in Seunong village,</em></p>
 
 <div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_03_WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 6: Mère célibataire de deux filles, Azizah les prépare pour l’école avant de se consacrer aux tâches ménagères."></div><p align="center"><em>Image 6: Mère célibataire de deux filles, Azizah les prépare pour l’école avant de se consacrer aux tâches ménagères.</em></p>
 
@@ -1420,17 +1476,17 @@ Previous _chevron\_left_ Next _chevron\_right_
 
 * Azizah teaches at a school in Blang Awe, seven kilometres away from her home. ©Riska Munawarah * Azizah teaches at a school in Blang Awe, seven kilometres away from her home. ©Riska Munawarah
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_04_WEB.jpg.webp?itok=U-GXdy0N" alt="Image 7: L’école où enseigne Azizah, à Blang Awe, se trouve à sept kilomètres de chez elle."></div><p align="center"><em>Image 7: L’école où enseigne Azizah, à Blang Awe, se trouve à sept kilomètres de chez elle.</em></p>
+<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_04_WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 7: L’école où enseigne Azizah, à Blang Awe, se trouve à sept kilomètres de chez elle."></div><p align="center"><em>Image 7: L’école où enseigne Azizah, à Blang Awe, se trouve à sept kilomètres de chez elle.</em></p>
 
 <div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_05_WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 8: L’école où enseigne Azizah, à Blang Awe, se trouve à sept kilomètres de chez elle."></div><p align="center"><em>Image 8: L’école où enseigne Azizah, à Blang Awe, se trouve à sept kilomètres de chez elle.</em></p>
 
 * Azizah teaches a class of 19 students. ©Riska Munawarah * ©Riska Munawarah
 
-<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_06_WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 9: zizah teaches her students during a lesson at a school in Meureudu,"></div><p align="center"><em>Image 9: zizah teaches her students during a lesson at a school in Meureudu,</em></p>
+<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_06_WEB.jpg.webp?itok=79aWheOh" alt="Image 9: zizah teaches her students during a lesson at a school in Meureudu,"></div><p align="center"><em>Image 9: zizah teaches her students during a lesson at a school in Meureudu,</em></p>
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_07_WEB.jpg.webp?itok=qHbsMEUS" alt="Image 10: Students listen attentively as Azizah teaches in a classroom at a school"></div><p align="center"><em>Image 10: Students listen attentively as Azizah teaches in a classroom at a school</em></p>
+<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_07_WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 10: Students listen attentively as Azizah teaches in a classroom at a school"></div><p align="center"><em>Image 10: Students listen attentively as Azizah teaches in a classroom at a school</em></p>
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_08_WEB.jpg.webp?itok=XpCLrPJq" alt="Image 11: À la fin des cours, les enseignantes se retrouvent pour échanger."></div><p align="center"><em>Image 11: À la fin des cours, les enseignantes se retrouvent pour échanger.</em></p>
+<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_08_WEB.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 11: À la fin des cours, les enseignantes se retrouvent pour échanger."></div><p align="center"><em>Image 11: À la fin des cours, les enseignantes se retrouvent pour échanger.</em></p>
 
 Once classes are over, the teachers gather to talk.
 
@@ -1528,13 +1584,15 @@ close
 
 我们面临的挑战，是确保科学包容、开放、值得信赖，并转化为造福全人类和地球的切实行动。
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2023-08/Scene07.jpeg.webp?w=1200&ssl=1&quality=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2025-05/Untitled%20design%284%29.png.webp?w=1200&ssl=1&quality=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=1200&ssl=1&quality=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/DSC09513.jpg.webp?w=1200&ssl=1&quality=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
 
 標籤：科学、技术、工程、数学、年国际量子科技年 2025
 
@@ -1568,7 +1626,7 @@ UNESCO
 
 经世界建筑之都联合委员会推荐，联合国教科文组织总干事阿纳尼指定北京为2029年联合国教科文组织—国际建筑师协会世界建筑之都。该联合委员会由著名建筑师佩罗（Dominique Perrault）担任主席。
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-08/8f703793-9e7f-46ee-b599-5d2cf68b6a68.png.webp?itok=QqXWEM7A" alt="Image 29: Beijing Capital of Architecture 2029"></div><p align="center"><em>Image 29: Beijing Capital of Architecture 2029</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-08/8f703793-9e7f-46ee-b599-5d2cf68b6a68.png.webp?w=1200&ssl=1&quality=75" alt="Image 29: Beijing Capital of Architecture 2029"></div><p align="center"><em>Image 29: Beijing Capital of Architecture 2029</em></p>
 
 Beijing Municipal Commission of Planning and Natural Resources
 
@@ -1602,7 +1660,7 @@ Previous _chevron\_left_ Next _chevron\_right_
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/3_0.png.webp?w=1200&ssl=1&quality=75" alt="Image 32: Beijing Capital of Architecture 2029"></div><p align="center"><em>Image 32: Beijing Capital of Architecture 2029</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/4.png.webp?itok=oEjE5GYf" alt="Image 33: Beijing Capital of Architecture 2029"></div><p align="center"><em>Image 33: Beijing Capital of Architecture 2029</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/4.png.webp?w=1200&ssl=1&quality=75" alt="Image 33: Beijing Capital of Architecture 2029"></div><p align="center"><em>Image 33: Beijing Capital of Architecture 2029</em></p>
 
 大会汇聚了来自世界各地的建筑师、规划师、研究员、学生、政府官员、国际组织代表，共同探讨建筑如何回应当今最紧迫的全球性挑战，包括气候变化、城市化、遗产保护和社会包容等。
 
@@ -1622,7 +1680,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="Image 36: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 36: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="Image 36: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 36: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
@@ -1674,7 +1732,7 @@ UNESCO
 
 搜索
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/banner_mobile/article/2026-07/DSC00708.jpg.webp?itok=u1TMJqxT" alt="Image 22: Beauty business ran by women in Côte d'Ivoire"></div><p align="center"><em>Image 22: Beauty business ran by women in Côte d&#x27;Ivoire</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/banner_mobile/article/2026-07/DSC00708.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 22: Beauty business ran by women in Côte d'Ivoire"></div><p align="center"><em>Image 22: Beauty business ran by women in Côte d&#x27;Ivoire</em></p>
 
 © UNESCO/Fredrik Lerneryd
 
@@ -1686,7 +1744,7 @@ UNESCO
 
 Thumbnail _play\_arrow_
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_full_mobile/article/oembed_thumbnails/MjrMEhrI4hSKT2NUTMYhfOkwAp_JNsIBn8-REEZMyO4.jpg.webp?itok=9Xp-2uNA" alt="Image 23: Skills move us!"></div><p align="center"><em>Image 23: Skills move us!</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_full_mobile/article/oembed_thumbnails/MjrMEhrI4hSKT2NUTMYhfOkwAp_JNsIBn8-REEZMyO4.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 23: Skills move us!"></div><p align="center"><em>Image 23: Skills move us!</em></p>
 
 Every journey starts somewhere. Sometimes, with just one skill.
 
@@ -1698,13 +1756,13 @@ Every journey starts somewhere. Sometimes, with just one skill.
 
 格邦多
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-07/DSC02987.jpg.webp?itok=vHtUmsg2" alt="Image 24: Man standing next to cassava flour mill"></div><p align="center"><em>Image 24: Man standing next to cassava flour mill</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-07/DSC02987.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 24: Man standing next to cassava flour mill"></div><p align="center"><em>Image 24: Man standing next to cassava flour mill</em></p>
 
 在塞拉利昂，木薯这种富含淀粉的块茎作物已成为重要的就业来源。它经过研磨和加工，可以制成面粉或其他食品。从种植、研磨、捣碎到销售，每一个环节都能让年轻人（尤其女性）实现经济自立，创造自我就业机会，并赋能整个社区。
 
 法特玛塔（Fatmata）的经历便是如此。她上过大学，但最终通过技术培训找到了工作。如今，她在市场上售卖木薯制品。“我凭借农业技能有了收入。而且我现在也是雇主了。”她说。
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-07/DSC03039.jpg.webp?itok=0i9oiMcE" alt="Image 25: Woman selling cassava products at market in Sierra Leone"></div><p align="center"><em>Image 25: Woman selling cassava products at market in Sierra Leone</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-07/DSC03039.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 25: Woman selling cassava products at market in Sierra Leone"></div><p align="center"><em>Image 25: Woman selling cassava products at market in Sierra Leone</em></p>
 
 在科特迪瓦，职业技术教育与培训项目帮助众多女性掌握了从美甲到美发等技能，并创办自己的美容事业。一位如今经营着自己美容院的女士言简意赅地表示：“我坚持下来，是因为我相信自己和自己的愿景，这帮助了我。但最重要的是，培训成就了我，对此我深怀感激。”
 
@@ -1712,25 +1770,25 @@ Every journey starts somewhere. Sometimes, with just one skill.
 
 * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00665.jpg.webp?itok=dK3dvL0P" alt="Image 26: Eye makeup session at beauty parlour in Côte d'Ivoire"></div><p align="center"><em>Image 26: Eye makeup session at beauty parlour in Côte d&#x27;Ivoire</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00665.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 26: Eye makeup session at beauty parlour in Côte d'Ivoire"></div><p align="center"><em>Image 26: Eye makeup session at beauty parlour in Côte d&#x27;Ivoire</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00667.jpg.webp?itok=h1TqAfPo" alt="Image 27: At work in a beauty parlour in Côte d'Ivoire"></div><p align="center"><em>Image 27: At work in a beauty parlour in Côte d&#x27;Ivoire</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00667.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 27: At work in a beauty parlour in Côte d'Ivoire"></div><p align="center"><em>Image 27: At work in a beauty parlour in Côte d&#x27;Ivoire</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00718.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 28: Nail session at a beauty parlour in Côte d'Ivoire"></div><p align="center"><em>Image 28: Nail session at a beauty parlour in Côte d&#x27;Ivoire</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00773.jpg.webp?itok=KUqBe9Hy" alt="Image 29: Woman putting technical skills learnt at BEAR to work"></div><p align="center"><em>Image 29: Woman putting technical skills learnt at BEAR to work</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00773.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 29: Woman putting technical skills learnt at BEAR to work"></div><p align="center"><em>Image 29: Woman putting technical skills learnt at BEAR to work</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00844.jpg.webp?itok=MT7VMHnV" alt="Image 30: Woman putting agricultural skills learnt at BEAR to work"></div><p align="center"><em>Image 30: Woman putting agricultural skills learnt at BEAR to work</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00844.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 30: Woman putting agricultural skills learnt at BEAR to work"></div><p align="center"><em>Image 30: Woman putting agricultural skills learnt at BEAR to work</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03000.jpg.webp?itok=3eW0J8iI" alt="Image 31: Agro mill skills learnt at BEAR programme"></div><p align="center"><em>Image 31: Agro mill skills learnt at BEAR programme</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03000.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 31: Agro mill skills learnt at BEAR programme"></div><p align="center"><em>Image 31: Agro mill skills learnt at BEAR programme</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC02984.jpg.webp?itok=pfTgz7x7" alt="Image 32: Business skills learnt at BEAR programme"></div><p align="center"><em>Image 32: Business skills learnt at BEAR programme</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC02984.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 32: Business skills learnt at BEAR programme"></div><p align="center"><em>Image 32: Business skills learnt at BEAR programme</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03090.jpg.webp?itok=XLE4Mb7i" alt="Image 33: Agro mill skills learnt at BEAR programme"></div><p align="center"><em>Image 33: Agro mill skills learnt at BEAR programme</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03090.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 33: Agro mill skills learnt at BEAR programme"></div><p align="center"><em>Image 33: Agro mill skills learnt at BEAR programme</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03073.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 34: Man working mill"></div><p align="center"><em>Image 34: Man working mill</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC02884.jpg.webp?itok=MCE7bhp_" alt="Image 35: Women working on their agricultural products business"></div><p align="center"><em>Image 35: Women working on their agricultural products business</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC02884.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 35: Women working on their agricultural products business"></div><p align="center"><em>Image 35: Women working on their agricultural products business</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03024.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 36: Women working on their agricultural products business"></div><p align="center"><em>Image 36: Women working on their agricultural products business</em></p>
 
@@ -1744,7 +1802,7 @@ Previous _chevron\_left_ Next _chevron\_right_
 
 * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03189.jpg.webp?itok=TARe-NUW" alt="Image 37: Woman talking during BEAR session."></div><p align="center"><em>Image 37: Woman talking during BEAR session.</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03189.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 37: Woman talking during BEAR session."></div><p align="center"><em>Image 37: Woman talking during BEAR session.</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03059.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 38: Ongoing BEAR session in Sierra Leone"></div><p align="center"><em>Image 38: Ongoing BEAR session in Sierra Leone</em></p>
 
@@ -1760,7 +1818,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="Image 41: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 41: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="Image 41: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 41: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
@@ -1776,19 +1834,19 @@ Copied to clipboard
 
 故事 在教育中选择使用科技前，需要思考的四个问题 12 November 2026
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2023-08/Scene07.jpeg.webp?w=1200&ssl=1&quality=75" alt="Image 45: 在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>Image 45: 在教育中选择使用科技前，需要思考的四个问题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="Image 45: 在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>Image 45: 在教育中选择使用科技前，需要思考的四个问题</em></p>
 
 故事 教育领导层中的性别差距有多大？ 12 November 2026
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2025-05/Untitled%20design%284%29.png.webp?w=1200&ssl=1&quality=75" alt="Image 46: 教育领导层中的性别差距有多大？"></div><p align="center"><em>Image 46: 教育领导层中的性别差距有多大？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="Image 46: 教育领导层中的性别差距有多大？"></div><p align="center"><em>Image 46: 教育领导层中的性别差距有多大？</em></p>
 
 故事 信息就是生命线：支持灾区记者 15 October 2026
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=1200&ssl=1&quality=75" alt="Image 47: 信息就是生命线：支持灾区记者"></div><p align="center"><em>Image 47: 信息就是生命线：支持灾区记者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="Image 47: 信息就是生命线：支持灾区记者"></div><p align="center"><em>Image 47: 信息就是生命线：支持灾区记者</em></p>
 
 故事 守护国家记忆之声 31 August 2026
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/DSC09513.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 48: 守护国家记忆之声"></div><p align="center"><em>Image 48: 守护国家记忆之声</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="Image 48: 守护国家记忆之声"></div><p align="center"><em>Image 48: 守护国家记忆之声</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -1809,6 +1867,8 @@ close
 数字包容、媒体参与和青年发声也将成为此次伙伴关系的重要合作领域。双方计划共同提升残障青年的无障碍数字技能、安全上网能力以及媒体与信息素养。有智力与发展障碍的特奥运动员可作为测试人员和意见反馈者，参与包容性数字工具的开发与试点，包括基于人工智能的应用。双方将支持由青年主导的数字故事讲述活动，展现残障青年的真实经历与领导力，传播有关残障包容的积极叙事。
 
 双方还将共同开展倡导和公众意识提升活动，交流知识和良好实践，并参与重要国际纪念活动。联合国教科文组织东亚地区办事处担任联合国中国残障主题组主席，双方将依托这一机制，进一步促进联合国系统内以及与其他相关利益攸关方之间的对话与知识交流。
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
@@ -1864,6 +1924,8 @@ close
 
 电子邮箱：training@whitr-ap.org
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
@@ -1883,6 +1945,8 @@ close
 来自中国的参会教师、课程设计者林良徵表示： “ 这次研讨会让我认识到，非物质文化遗产不是历史的遗存，而是激发课程创新的活态力量，它能够走进课堂，唤醒学生的文化认同。 ”
 
 自 2024 年项目启动以来，该项目在中国、日本、蒙古国和韩国开展了系统性的能力建设活动，覆盖 20 余所学校，超过 300 名学生参与了基于遗产的实践性学习。反馈表明，通过非遗体验式学习，学生展现出更强的文化意识，教学质量亦有所提升。作为该项目的重要成果之一，《 非遗进课堂：教师指南 》为教师提供了将非遗融入日常教学的实用指导和参考资料。
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
@@ -1940,11 +2004,9 @@ Last update:10 July 2026
 
 “联合国教科文组织—俄罗斯门捷列夫国际基础科学奖”于 2019 年根据 联合国教科文组织执行局的一项决定设立 ，旨在延续“化学元素周期表国际年”的成果，致力于促进科学进步、科学普及和国际合作。该奖项旨在纪念“元素周期表之父”德米特里·伊万诺维奇·门捷列夫的卓越贡献，他的研究成果为现代化学、物理学及其他学科奠定了基础。该奖项每年授予两人，以表彰其具有变革性社会经济影响的突破性发现或杰出创新。获奖者由七位杰出科学家组成的国际评审团提名。
 
-Copied to clipboard
-
 新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="Image 25: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 25: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="Image 25: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 25: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
@@ -2006,6 +2068,8 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 本次研讨会致力于搭建中国与东南亚职业技术教育管理者常态化对话和国际合作平台，以政策互通、案例互鉴、合作倡议落地为抓手，持续深化数字技能培育、产教融合、终身学习、乡村发展等主题领域区域协同，为落实联合国 2030 可持续发展目标，构建中国—东盟职业教育共同体提供坚实支撑。
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
@@ -2029,6 +2093,8 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 中国成人教育协会副秘书长、城市 CLC 项目执行副组长周延军介绍了第三期项目实施方案要点，并提出工作要求。巴中开放大学、广州开放大学、宁波开放大学、天津城市职业学院、上海崇明社区学院、常州开放大学、湖北大学文化科技融合创新研究中心、重庆九龙坡区教师进修学院、苏州吴中区木渎镇成人教育中心校等 9 个实验点代表作交流发言。巴中开放大学推介了“巴中云上大学城”。中国成人教育协会发布了新书《中国城市社区学习中心能力建设的探索与实践》。
 
 会议期间，全体与会人员前往川陕苏区将帅碑林、恩阳科普大视界开展项目点研学，实地考察巴中红色教育资源与社区科普阵地建设，探索红色文化赋能社区终身教育新路径。
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
@@ -2062,7 +2128,7 @@ UNESCO
 
 新闻
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-07/WeChat%20Cover_Seoguipo%20Community%20Music%20Festival_credit%20UNESCO.jpg.webp?itok=nHpAoEBs" alt="Image 22: Seoguipo Community Music Festival © UNESCO"></div><p align="center"><em>Image 22: Seoguipo Community Music Festival © UNESCO</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-07/WeChat%20Cover_Seoguipo%20Community%20Music%20Festival_credit%20UNESCO.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 22: Seoguipo Community Music Festival © UNESCO"></div><p align="center"><em>Image 22: Seoguipo Community Music Festival © UNESCO</em></p>
 
 Seoguipo Community Music Festival © UNESCO
 
@@ -2094,7 +2160,7 @@ SDG 4 - Ensure inclusive and equitable quality education and promote lifelong le
 
 新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="Image 25: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 25: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="Image 25: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 25: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
@@ -2154,7 +2220,7 @@ UNESCO
 
 北京，2026年6月23日 —— 联合国机构和中国合作伙伴今日共同呼吁采取持续、系统性的行动，进一步推进残障人士权利保障与平等参与。当天，联合国中国残障包容发展联合项目在北京举行结项与前瞻对话，为期三年的联合项目也由此画上阶段性句号。
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/GP.jpg.webp?itok=QexuhqiW" alt="Image 22: Group Photo © UNESCO"></div><p align="center"><em>Image 22: Group Photo © UNESCO</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/GP.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 22: Group Photo © UNESCO"></div><p align="center"><em>Image 22: Group Photo © UNESCO</em></p>
 
 Group Photo © UNESCO
 
@@ -2170,7 +2236,7 @@ Mr. Stephen Jackson delivering opening remarks © UNESCO
 
 “对联合国而言，残障包容并不是一个孤立议题。它是人权、可持续发展和社会进步的重要组成部分。” —— 联合国驻华协调员杰思衡先生
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/Picture3_0.png.webp?itok=ya9TJXoU" alt="Image 24: Prof. Shahbaz Khan delivering opening remarks © UNESCO"></div><p align="center"><em>Image 24: Prof. Shahbaz Khan delivering opening remarks © UNESCO</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/Picture3_0.png.webp?w=1200&ssl=1&quality=75" alt="Image 24: Prof. Shahbaz Khan delivering opening remarks © UNESCO"></div><p align="center"><em>Image 24: Prof. Shahbaz Khan delivering opening remarks © UNESCO</em></p>
 
 Prof. Shahbaz Khan delivering opening remarks © UNESCO
 
@@ -2222,7 +2288,7 @@ Panel Discussion II © UNESCO
 
 项目通过社区外展、本土化培训和“不再‘橙’默”无障碍小程序，扩大了残障女性和青年获取信息、支持服务和转介路径的机会。参与者不仅是服务的受益者，也积极作为同伴教育者、培训者和倡导者参与项目实施与推广。依托同伴支持网络和社区宣传活动，项目成果覆盖全国六个省份，惠及 900 余名残障女性和青年。
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/P3_0.jpg.webp?itok=xkEKZuH1" alt="Image 30: Panel Discussion III © UNESCO"></div><p align="center"><em>Image 30: Panel Discussion III © UNESCO</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/P3_0.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 30: Panel Discussion III © UNESCO"></div><p align="center"><em>Image 30: Panel Discussion III © UNESCO</em></p>
 
 Panel Discussion III © UNESCO
 
@@ -2248,7 +2314,7 @@ SDG 16 - Promote peaceful and inclusive societies for sustainable development, p
 
 新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="Image 32: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 32: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="Image 32: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 32: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
@@ -2286,6 +2352,8 @@ close
 
 注：“植物园教育国际日”是在 2025 年于首尔举行的国际植物园教育大会（ ICEBG ）上，由韩国国立树木园与国际植物园保护联盟（ BGCI ）共同发起设立的。该纪念日旨在确认植物园教育在全球范围内的核心重要性，并推动其在全球范围内提升环保意识与促成环保行动。
 
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
@@ -2309,6 +2377,8 @@ close
 作为 2026 北京艺术季活动之一，同时也是联合国教科文组织文化与艺术教育周的重要组成部分，本次展览为儿童与青年提供了展示创造力与艺术表达的平台，也体现了联合国教科文组织通过文化与艺术教育促进可持续发展与持久和平的承诺。通过支持儿童参与艺术创作与文化表达，活动进一步加强教育、文化与可持续发展之间的联系。
 
 展览于 2026 年 6 月 12 日至 28 日在北京 798CUBE 免费向公众开放。
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/Members%20of%20LeYi%20Troupe%20after%20a%20performance%20at%20the%20China%20Braille%20Library%2C%20Beijing.%20%C2%A9%20Sun%20Yaoyao_0.png.webp?w=1200&ssl=1&quality=75"></div>
 
@@ -2340,7 +2410,7 @@ UNESCO
 
 搜索
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/banner_mobile/article/2026-06/biosphere.png.webp?itok=B-2f9YqO" alt="Image 25: story_biosphere-paraguay"></div><p align="center"><em>Image 25: story_biosphere-paraguay</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/banner_mobile/article/2026-06/biosphere.png.webp?w=1200&ssl=1&quality=75" alt="Image 25: story_biosphere-paraguay"></div><p align="center"><em>Image 25: story_biosphere-paraguay</em></p>
 
 © Itaipu Biosphere Reserve
 
@@ -2364,9 +2434,9 @@ Last update:8 June 2026
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-05/Jagua%20pyta%20-%20Puma%20concolor.JPG?w=1200&ssl=1&quality=75" alt="Image 26: Puma (Puma concolor) in Itaipu Biosphere Reserve, Paraguay"></div><p align="center"><em>Image 26: Puma (Puma concolor) in Itaipu Biosphere Reserve, Paraguay</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-05/0D3A1913.JPG?itok=p5zYBmaN" alt="Image 27: Robust woodpecker in Itaipu Biosphere Reserve, Paraguay."></div><p align="center"><em>Image 27: Robust woodpecker in Itaipu Biosphere Reserve, Paraguay.</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-05/0D3A1913.JPG?w=1200&ssl=1&quality=75" alt="Image 27: Robust woodpecker in Itaipu Biosphere Reserve, Paraguay."></div><p align="center"><em>Image 27: Robust woodpecker in Itaipu Biosphere Reserve, Paraguay.</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-05/Aguara%20guasu%20-%20Chrysocyon%20brachyurus.JPG?itok=6ZTrkhWR" alt="Image 28: Maned wolf (Chrysocyon brachyurus) in Itaipu Biosphere Reserve, Paraguay"></div><p align="center"><em>Image 28: Maned wolf (Chrysocyon brachyurus) in Itaipu Biosphere Reserve, Paraguay</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-05/Aguara%20guasu%20-%20Chrysocyon%20brachyurus.JPG?w=1200&ssl=1&quality=75" alt="Image 28: Maned wolf (Chrysocyon brachyurus) in Itaipu Biosphere Reserve, Paraguay"></div><p align="center"><em>Image 28: Maned wolf (Chrysocyon brachyurus) in Itaipu Biosphere Reserve, Paraguay</em></p>
 
 1/3
 
@@ -2388,11 +2458,11 @@ Itaipu Binacional
 
 "伊泰普保护项目"（Itaipu Preserva Project）更进一步，积极重建失去的森林。该项目覆盖近3000公顷，是巴拉圭规模最大的本土森林恢复工程。已种植400万株树木，涵盖约100种本土和果树物种，其中许多是受威胁物种。树苗主要来自伊泰普双边水电站自有苗圃——该地区最大的同类设施，每年培育120万株本地植物，并供应给全国各地的土著社区和环境教育项目。
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-05/DJI_0527.JPG?itok=8LX3OMDy" alt="Image 30: Restauration parcel in Itaipu Biosphere Reserve, Paraguay"></div><p align="center"><em>Image 30: Restauration parcel in Itaipu Biosphere Reserve, Paraguay</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-05/DJI_0527.JPG?w=1200&ssl=1&quality=75" alt="Image 30: Restauration parcel in Itaipu Biosphere Reserve, Paraguay"></div><p align="center"><em>Image 30: Restauration parcel in Itaipu Biosphere Reserve, Paraguay</em></p>
 
 新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="Image 31: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 31: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="Image 31: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 31: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 
@@ -2408,19 +2478,19 @@ Itaipu Binacional
 
 故事 在教育中选择使用科技前，需要思考的四个问题 12 November 2026
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2023-08/Scene07.jpeg.webp?w=1200&ssl=1&quality=75" alt="Image 35: 在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>Image 35: 在教育中选择使用科技前，需要思考的四个问题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="Image 35: 在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>Image 35: 在教育中选择使用科技前，需要思考的四个问题</em></p>
 
 故事 教育领导层中的性别差距有多大？ 12 November 2026
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2025-05/Untitled%20design%284%29.png.webp?w=1200&ssl=1&quality=75" alt="Image 36: 教育领导层中的性别差距有多大？"></div><p align="center"><em>Image 36: 教育领导层中的性别差距有多大？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="Image 36: 教育领导层中的性别差距有多大？"></div><p align="center"><em>Image 36: 教育领导层中的性别差距有多大？</em></p>
 
 故事 信息就是生命线：支持灾区记者 15 October 2026
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=1200&ssl=1&quality=75" alt="Image 37: 信息就是生命线：支持灾区记者"></div><p align="center"><em>Image 37: 信息就是生命线：支持灾区记者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="Image 37: 信息就是生命线：支持灾区记者"></div><p align="center"><em>Image 37: 信息就是生命线：支持灾区记者</em></p>
 
 故事 守护国家记忆之声 31 August 2026
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/DSC09513.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 38: 守护国家记忆之声"></div><p align="center"><em>Image 38: 守护国家记忆之声</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="Image 38: 守护国家记忆之声"></div><p align="center"><em>Image 38: 守护国家记忆之声</em></p>
 
 我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
 
@@ -2446,7 +2516,7 @@ Forever Flavors Project
 
 “食物作为爱的语言” 是诸多投稿中反复出现的一个主题。它们提到，家庭成员或许很少直接表达情感，却会通过细心准备彼此喜爱的菜肴传递关怀。一位长期远离在家乡甘肃生活的提交者写道，母亲跨越 1500 多公里寄来冻排骨。提交者写道：“她从不问我过得好不好。只会问：‘排骨吃了吗？’”
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-06/Rib%20soup%20%C2%A9%20Forever%20Flavors%20Project.jpg.webp?itok=cjHS4eNy" alt="Image 2: Rib soup © Forever Flavors Project"></div><p align="center"><em>Image 2: Rib soup © Forever Flavors Project</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-06/Rib%20soup%20%C2%A9%20Forever%20Flavors%20Project.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 2: Rib soup © Forever Flavors Project"></div><p align="center"><em>Image 2: Rib soup © Forever Flavors Project</em></p>
 
 Rib soup © Forever Flavors Project
 
@@ -2468,7 +2538,7 @@ Oliver’s vegetarian Mapo Toufu © Oliver
 
 许多故事都将日常食物赋予了深厚情感。相比盛宴与节庆食品，人们更频繁地写到那些普通却熟悉的味道：路边和父亲一起吃的热干面、苏州河边的小馄饨、蒸蛋、剁椒，或是出国前匆匆吃下的一盘豌豆尖。一位回到重庆的提交者说：“这些让我脑海里瞬间‘燃起烟火气’的味道。在别人看来也许再普通不过，但对我而言，它们是家乡通过味觉写给我的确认信。”
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-06/Shen%20Ran%E2%80%99s%20crab%20paste%20steamed%20egg%20%C2%A9%20Shen%20Ran.png.webp?itok=prZS4cp2" alt="Image 5: Shen Ran’s crab paste steamed egg © Shen Ran"></div><p align="center"><em>Image 5: Shen Ran’s crab paste steamed egg © Shen Ran</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-06/Shen%20Ran%E2%80%99s%20crab%20paste%20steamed%20egg%20%C2%A9%20Shen%20Ran.png.webp?w=1200&ssl=1&quality=75" alt="Image 5: Shen Ran’s crab paste steamed egg © Shen Ran"></div><p align="center"><em>Image 5: Shen Ran’s crab paste steamed egg © Shen Ran</em></p>
 
 Shen Ran’s crab paste steamed egg © Shen Ran
 
@@ -2520,13 +2590,15 @@ Jess talking about food and her heritage © Jess
 
 推动“女性养蜂人”社群之间的协作，并将农业生态理念融入当地养蜂实践，是该项目重点应对的挑战之一。
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2023-08/Scene07.jpeg.webp?w=1200&ssl=1&quality=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2025-05/Untitled%20design%284%29.png.webp?w=1200&ssl=1&quality=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=1200&ssl=1&quality=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/DSC09513.jpg.webp?w=1200&ssl=1&quality=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
 
 標籤：生物多样性
 
@@ -2576,13 +2648,15 @@ CFIT项目引发的变革与教科文组织的 《转变高等教育：全球愿
 
 通过诸如 “非洲校园” 等倡议以及与会员国、政府、私营部门和发展伙伴的持续合作，教科文组织致力于维持和扩大这些成果——确保高等教育体系能够为青年提供技能、机会和自主能力，以塑造他们自己的未来。
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2023-08/Scene07.jpeg.webp?w=1200&ssl=1&quality=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2025-05/Untitled%20design%284%29.png.webp?w=1200&ssl=1&quality=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=1200&ssl=1&quality=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/DSC09513.jpg.webp?w=1200&ssl=1&quality=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
 
 
 ---
@@ -2614,7 +2688,7 @@ UNESCO
 
 新闻
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-05/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260504114035.jpg.webp?itok=ZOTeAY4u" alt="Image 22: HIST-UNESCO名录遗产可持续发展奖优秀案例征集通知"></div><p align="center"><em>Image 22: HIST-UNESCO名录遗产可持续发展奖优秀案例征集通知</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-05/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260504114035.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 22: HIST-UNESCO名录遗产可持续发展奖优秀案例征集通知"></div><p align="center"><em>Image 22: HIST-UNESCO名录遗产可持续发展奖优秀案例征集通知</em></p>
 
 HIST
 
@@ -2626,7 +2700,7 @@ Copied to clipboard
 
 新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="Image 23: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 23: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=1200&ssl=1&quality=75" alt="Image 23: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 23: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
 
 新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
 

@@ -140,6 +140,8 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 這位烏克蘭總統曾表達前往邁阿密的意願，但並未獲邀出席峰會。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
+
 烏克蘭並非G20成員國，然而此次活動仍有十多個其他非成員國派代表出席。
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/23b8/live/6c0139c0-f839-11f1-9b27-a536e19b45b0.jpg.webp?w=800&ssl=1&quality=75" alt="2026年12月14日，各國領導人及其配偶在佛羅里達州棕櫚灘海湖莊園舉行的二十國集團（G20）領導人晚宴上拍攝「全家福」合影。"></div><p align="center"><em>2026年12月14日，各國領導人及其配偶在佛羅里達州棕櫚灘海湖莊園舉行的二十國集團（G20）領導人晚宴上拍攝「全家福」合影。</em></p>
@@ -418,11 +420,13 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
 
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
+
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
 在追尋答案的過程中，她提出的訴訟也帶出一系列更棘手的問題，涉及青少年精神健康、校園安全，以及父母未能履行對子女的照顧責任時，應承擔怎樣的法律責任。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c498/live/a4d58340-f795-11f1-b2e6-bd35a84ac6ac.png.webp?w=800&ssl=1&quality=75" alt="黃麗萍與葉芯嫙乘船遊河時合照。"></div><p align="center"><em>黃麗萍與葉芯嫙乘船遊河時合照。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c498/live/a4d58340-f795-11f1-b2e6-bd35a84ac6ac.png.webp?w=800&ssl=1&quality=70" alt="黃麗萍與葉芯嫙乘船遊河時合照。"></div><p align="center"><em>黃麗萍與葉芯嫙乘船遊河時合照。</em></p>
 
 圖像加註文字， 黃麗萍（左）與女兒葉芯嫙（右）。黃麗萍形容，涉案男生獲判無罪，令家人再次受到傷害。
 
@@ -615,6 +619,8 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 42歲的中國移民梁傑財（家人暱稱他為Jacky）於11月25日從一家粵菜餐廳下班回家途中，在布魯克林一列地鐵車廂內，被兩名男孩及一名女孩接近。
 
 據稱，兩名男孩其後追趕梁傑財至地鐵月台，控方指他們在月台上毆打梁傑財。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
 
 控方表示，17歲少年將梁傑財擊倒在地，並拳打其頭部；較年幼的男孩則涉嫌「用全身的力量」跳到他的頸部。
 
@@ -3221,6 +3227,8 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 圖像加註文字， 作為實驗的一部分，我使用了一種非侵入式的醫療級腦部刺激裝置。
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
 
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 

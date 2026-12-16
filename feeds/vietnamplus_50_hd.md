@@ -1,48 +1,112 @@
+### 2026年前11个月越南吸引外资注册总额达 581.1 亿美元
+
+*2026-12-16 07:30｜Vietnam+ (VietnamPlus)*
+
+2026年前11个月越南吸引外资注册总额达 581.1 亿美元，其中实际到位资金预计达268亿美元，同比增长13.6%。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw/90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif?w=1200&ssl=1&quality=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
+
+岘港入选全球十大圣诞与新年理想旅游目的地
+
+国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
+
+標籤：吸引外资、FDI
+
+
+---
+### 越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+
+*2026-12-16 05:12｜更新：2026-12-16 05:16｜Vietnam+ (VietnamPlus)*
+
+当地时间12月15日下午，越共中央总书记、国家主席苏林率越南高级代表团离开美国迈阿密市，圆满结束应美利坚合众国总统唐纳德·特朗普（Donald J. Trump）邀请，于12月12日至15日赴美出席2026年二十国集团（G20）峰会并在美国开展双边活动的行程。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/EUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A/vnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif?w=1200&ssl=1&quality=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
+
+APEC 2027：汇聚知识、共创未来的机遇
+
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
+
+標籤：G20峰会、多拉尔宣言、越美结束ART谈判、全球科技论坛、商业合同、融入国际社会、越共中央总书记、国家主席苏林、唐纳德·特朗普总统、CPTPP
+
+
+---
 ### 越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
 
 *2026-12-16 03:36｜更新：2026-12-16 03:40｜Vietnam+ (VietnamPlus)*
 
 当地时间12月15日，越共中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu3la0L1RO1fpxW9akzGdw5PSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW791BzebH1RMc-sRQZ7WlqLZaF0L3npgeL6i9dW3xLtJIbNXN1a3V4TNM6_LoMtOvU1EKlndd9f_7trxK_evBw4mk_vVt0zrfVyWPhppUXMS1B%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222744-1.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/EUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A/vnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif?w=1200&ssl=1&quality=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+APEC 2027：汇聚知识、共创未来的机遇
 
-当地时间12月15日下午，越共中央总书记、国家主席苏林率越南高级代表团离开美国迈阿密市，圆满结束应美利坚合众国总统唐纳德·特朗普（Donald J. Trump）邀请，于12月12日至15日赴美出席2026年二十国集团（G20）峰会并在美国开展双边活动的行程。
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
 標籤：苏林总书记、G20峰会、习近平总书记、越中命运共同体、APEC、东盟、供应链、越俄全面战略伙伴、ART谈判、荷兰首相罗布·耶滕
 
 
 ---
-### 越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实
+### 3D Mapping技术再现越南全民抗战历史
 
-*2026-12-15 20:13｜更新：2026-12-15 20:19｜Vietnam+ (VietnamPlus)*
+*2026-12-16 09:32｜更新：2026-12-16 09:42｜Vietnam+ (VietnamPlus)*
 
-在第九次会议框架下，越南国会常务委员会于12月15日下午就第十六届国会第二次会议总结报告以及第三次会议的初步筹备工作提出意见。
+12月15日下午，“山河檄文·独立渴望——胡志明主席与《全民抗战号召书》”专题展览在河内胡志明博物馆开幕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu3la0L1RO1fpxW9akzGdw5PSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW791BzebH1RMc-sRQZ7WlqLZaF0L3npgeL6i9dW3xLtJIbNXN1a3V4TNM6_LoMtOvU1EKlndd9f_7trxK_evBw4mk_vVt0zrfVyWPhppUXMS1B%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222744-1.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/EUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A/vnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif?w=1200&ssl=1&quality=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+APEC 2027：汇聚知识、共创未来的机遇
 
-当地时间12月15日下午，越共中央总书记、国家主席苏林率越南高级代表团离开美国迈阿密市，圆满结束应美利坚合众国总统唐纳德·特朗普（Donald J. Trump）邀请，于12月12日至15日赴美出席2026年二十国集团（G20）峰会并在美国开展双边活动的行程。
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
-標籤：越南国会常务委员会、第十六届国会第二次会议、第三次会议初步筹备工作、Nghị quyết 66、pháp luật、đột phá thể chế、NQ 66
+標籤：越南全国抗战80周年、胡志明主席、全民抗战号召书、胡志明博物馆、3D Mapping、越南历史、民族团结、河内专题展览
 
 
 ---
-### 越南政府总理黎明兴看望岘港市优抚家庭和困难群众
+### 全国抗战日80周年：从外交斡旋到救国号召
 
-*2026-12-15 17:07｜更新：2026-12-15 17:12｜Vietnam+ (VietnamPlus)*
+*2026-12-15 15:52｜更新：2026-12-15 16:19｜Vietnam+ (VietnamPlus)*
 
-12月15日，越南政府总理黎明兴在岘港市工作期间，前往宋黄乡走访优抚家庭、革命有功人员、高威望人士和贫困户，并向群众赠送慰问品。
+加拿大专门研究胡志明主席的学者阮台庄博士认为，回顾1946年越南在外交方面所付出的努力，有助于加拿大读者更清晰地理解越南为何最终作出全面抗战的抉择。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1Tlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/EUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A/vnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif?w=1200&ssl=1&quality=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
+
+APEC 2027：汇聚知识、共创未来的机遇
+
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
+
+標籤：全国抗战日、胡志明主席、全国抗战号召书、和平谈判、捍卫民族独立、铭记历史与根脉、DLVN
+
+
+---
+### 弘扬全国抗战精神 建设和平、独立、富强的国家
+
+*2026-12-15 16:39｜Vietnam+ (VietnamPlus)*
+
+12月15日上午，越共中央政治局委员、国会主席陈青敏在河内出席纪念全国抗战80周年的党和国家领导人与革命老干部、有功人员及历史见证人代表座谈会并发表讲话。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/qJNpX8zmUfo1R6S6HYqiM3la0L1RO1fpxW9akzGdw5M27hkpBmMxV8KzIMenBAdg7WOxQNJIz01EYxyXQqSObX_gDfX8SnkxxzpBlYnpzjyKYvTFlcVlpxMi1JtvNebS/vna-potal-can-tho-lung-linh-cho-noi-cai-rang-8679405.jpg.avif?w=1200&ssl=1&quality=75" alt="芹苴市挖掘本土文化价值 激发旅游发展新动能"></div>
+
+芹苴市挖掘本土文化价值 激发旅游发展新动能
+
+天刚破晓，丐冷水上集市便热闹起来。来自各地的满载各类商品的船只纷纷汇聚于此。马达声、此起彼伏的招呼声和讨价还价声交织在一起，勾勒出一幅独具特色的水乡生活图景。如今，水上集市不仅是商品交易场所，更成为深受游客青睐的旅游目的地。游客可以乘船品尝咖啡、享用早餐，亲身体验这一延续数代的独特水上贸易文化。
+
+標籤：国会主席、陈青敏、全国抗战、革命老干部、历史见证人
+
+
+---
+### 新税收政策为民营经济实现突破创造动力
+
+*2026-12-16 09:30｜更新：2026-12-16 09:41｜Vietnam+ (VietnamPlus)*
+
+专家们指出，越南近期修改、补充的税收优惠政策正朝着同步、务实的方向推进，为民营经济实现突破、推动完成既定经济增长目标创造动力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
 
 岘港拓展发展空间、联通全球：整合资源提升国际竞争力
 
 《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
 
-標籤：越南、黎明兴、岘港市、黄江乡、优抚家庭、革命有功人员、贫困户、Agribank、文化馆、民生保障
+標籤：税收政策、民营经济、私营部门、第68号决议、Kinh tế tư nhân、NQ 68
 
 
 ---
@@ -60,63 +124,35 @@
 
 
 ---
-### 富国岛焕发新面貌
+### 芹苴市挖掘本土文化价值 激发旅游发展新动能
 
-*2026-10-16 08:00｜Vietnam+ (VietnamPlus)*
+*2026-12-16 09:56｜Vietnam+ (VietnamPlus)*
 
-越共中央政治局于2026年8月22日颁布了关于在新纪元将越南旅游业发展成为支柱经济产业的第26-NQ/TW号决议，明确提出逐步将富国建设成为新的经济增长极、具有国际竞争力的高端海滨度假旅游中心，吸引大型国际活动落户。富国在充分发挥自然景观和度假旅游优势的同时，正加快基础设施建设，特别是推进服务于2027年亚太经合组织（APEC）领导人非正式会议周的重点工程，为经济和旅游业发展注入新动力，进一步提升这座“玉岛”的地位。
+天刚破晓，丐冷水上集市便热闹起来。来自各地的满载各类商品的船只纷纷汇聚于此。马达声、此起彼伏的招呼声和讨价还价声交织在一起，勾勒出一幅独具特色的水乡生活图景。如今，水上集市不仅是商品交易场所，更成为深受游客青睐的旅游目的地。游客可以乘船品尝咖啡、享用早餐，亲身体验这一延续数代的独特水上贸易文化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg%2F170042-gear00000000.jpg.avif&q=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
 
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+从最细微之处实现自主：越南自研护具产品亮相防务展
 
-標籤：越共中央政治局、亚太经合组织、富国
+这些天，位于河内嘉林机场的2026年越南国际防务展体验区总是人头攒动，民众纷纷前来参观。人人都想通过试戴军队的装备来亲身体验一次当兵的感觉。其中，护膝、护肘套装吸引了不少人戴上、跪下、撑地，像战场上的士兵一样，感受一件虽小却伴随部队每一刻训练的装备。
 
-
----
-### 坚江省建设和升级技术基础设施 为2027年APEC峰会提供服务
-
-*2025-03-19 08:15｜Vietnam+ (VietnamPlus)*
-
-为服务于2027年在富国岛举行的亚太经合组织（APEC）峰会周，坚江省积极建设和升级许多重点项目和工程，例如：将富国国际机场建设为4E级；安泰国际海港升级至100公顷规模；投资湖泊和水厂，改造阳东河，建设废水和生活垃圾处理厂；建设APEC多功能综合体，包括会议展览中心、多功能礼堂、国际新闻中心、APEC广场、酒店高层综合体、免税购物中心和多功能文化艺术宫等。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
-
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
-
-標籤：富国岛、亚太经合组织、安泰国际海港、富国国际机场、APEC多功能综合体
+標籤：芹苴市、水上集市
 
 
 ---
-### 2026年前11个月越南吸引外资注册总额达 581.1 亿美元
+### APEC 2027：汇聚知识、共创未来的机遇
 
-*2026-12-16 07:30｜Vietnam+ (VietnamPlus)*
+*2026-12-16 09:37｜更新：2026-12-16 09:43｜Vietnam+ (VietnamPlus)*
 
-2026年前11个月越南吸引外资注册总额达 581.1 亿美元，其中实际到位资金预计达268亿美元，同比增长13.6%。
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu3la0L1RO1fpxW9akzGdw5PSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW791BzebH1RMc-sRQZ7WlqLZaF0L3npgeL6i9dW3xLtJIbNXN1a3V4TNM6_LoMtOvU1EKlndd9f_7trxK_evBw4mk_vVt0zrfVyWPhppUXMS1B%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222744-1.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社</em></p>
 
-岘港入选全球十大圣诞与新年理想旅游目的地
-
-国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
-
-標籤：吸引外资、FDI
-
-
----
-### 越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
-
-*2026-12-16 05:12｜更新：2026-12-16 05:16｜Vietnam+ (VietnamPlus)*
+越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
 
 当地时间12月15日下午，越共中央总书记、国家主席苏林率越南高级代表团离开美国迈阿密市，圆满结束应美利坚合众国总统唐纳德·特朗普（Donald J. Trump）邀请，于12月12日至15日赴美出席2026年二十国集团（G20）峰会并在美国开展双边活动的行程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzRIwy2DFRhET2rI9YvGC7UVSjj6bqMbFB4qP4lrl-IHanQir6x-nhc_SK3QHd-IxpY6AGg1W3Xm36El5AeA5bcy1YtRNv_vvndLM0ySYdGuFkd5KFxJT-kwwbo3Z8_znt6_MCh1SAOirYGgji3UKHMxZKOujoy1ZaaLb_Pw0_3So%2Fvnanet_potal-hiep-dinh-thuong-mai-viet-nam-hoa-ky-mo-rong-co-hoi-hop-tac-nang-tam-chuoi-gia-tri-9221109.jpg.avif&q=75" alt="越南工贸部副部长梁黄泰。图自越通社"></div><p align="center"><em>越南工贸部副部长梁黄泰。图自越通社</em></p>
-
-越美贸易协定：拓展合作机遇 提升价值链地位
-
-越共中央总书记、国家主席苏林在出席于美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间，于当地时间12月14日下午（越南时间12月15日上午）与美国总统唐纳德·特朗普（Donald Trump）共同签署了《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。
-
-標籤：G20峰会、多拉尔宣言、越美结束ART谈判、全球科技论坛、商业合同、融入国际社会、越共中央总书记、国家主席苏林、唐纳德·特朗普总统、CPTPP
+標籤：亚太经合组织、APE、富国、APEC领导人会议周、哈萨克斯坦纳扎尔巴耶夫大学、计算机科学与人工智能学院教授杜德尊、DLVN
 
 
 ---
@@ -142,7 +178,7 @@
 
 11月18日，大华银行（UOB）发布的《东盟消费者情绪研究》（ACSS）报告显示，2026年，越南继续成为东盟地区消费者乐观情绪最高的市场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif?w=1200&ssl=1&quality=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
 
 正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
 
@@ -158,45 +194,13 @@
 
 12月15日下午，越共中央政治局委员、胡志明国家政治学院院长段明训副教授在胡志明国家政治学院会见了即将结束驻越任期前来辞行的联合国常驻越南协调员宝琳·塔梅西斯（Pauline Tamesis）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu3la0L1RO1fpxW9akzGdw5PSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW791BzebH1RMc-sRQZ7WlqLZaF0L3npgeL6i9dW3xLtJIbNXN1a3V4TNM6_LoMtOvU1EKlndd9f_7trxK_evBw4mk_vVt0zrfVyWPhppUXMS1B%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222744-1.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/EUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A/vnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif?w=1200&ssl=1&quality=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+APEC 2027：汇聚知识、共创未来的机遇
 
-当地时间12月15日下午，越共中央总书记、国家主席苏林率越南高级代表团离开美国迈阿密市，圆满结束应美利坚合众国总统唐纳德·特朗普（Donald J. Trump）邀请，于12月12日至15日赴美出席2026年二十国集团（G20）峰会并在美国开展双边活动的行程。
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
 標籤：胡志明、国家政治学院、联合国、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-
----
-### G20峰会：越共中央总书记、国家主席苏林会见各国领导人
-
-*2026-12-15 22:25｜更新：2026-12-15 22:25｜Vietnam+ (VietnamPlus)*
-
-当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越共中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg%2F170042-gear00000000.jpg.avif&q=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
-
-从最细微之处实现自主：越南自研护具产品亮相防务展
-
-这些天，位于河内嘉林机场的2026年越南国际防务展体验区总是人头攒动，民众纷纷前来参观。人人都想通过试戴军队的装备来亲身体验一次当兵的感觉。其中，护膝、护肘套装吸引了不少人戴上、跪下、撑地，像战场上的士兵一样，感受一件虽小却伴随部队每一刻训练的装备。
-
-標籤：美国、苏林、法国总统、二十国集团
-
-
----
-### 越南始终将发展对华关系置于优先位置
-
-*2026-12-15 19:56｜Vietnam+ (VietnamPlus)*
-
-12月15日上午在党中央总部，越共中央政治局委员、中央书记处书记、中央检查委员会主任陈士清会见了中国驻越南大使何炜。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg%2F170042-gear00000000.jpg.avif&q=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
-
-从最细微之处实现自主：越南自研护具产品亮相防务展
-
-这些天，位于河内嘉林机场的2026年越南国际防务展体验区总是人头攒动，民众纷纷前来参观。人人都想通过试戴军队的装备来亲身体验一次当兵的感觉。其中，护膝、护肘套装吸引了不少人戴上、跪下、撑地，像战场上的士兵一样，感受一件虽小却伴随部队每一刻训练的装备。
-
-標籤：中央检查委员会、陈士清、中国驻越南大使、何炜
 
 
 ---
@@ -206,11 +210,11 @@
 
 人才是特殊的战略资源，与干部工作创新紧密相连。总体目标是到2030年，使越南在全球人才竞争力方面跻身东盟前三。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu3la0L1RO1fpxW9akzGdw5PSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW791BzebH1RMc-sRQZ7WlqLZaF0L3npgeL6i9dW3xLtJIbNXN1a3V4TNM6_LoMtOvU1EKlndd9f_7trxK_evBw4mk_vVt0zrfVyWPhppUXMS1B%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222744-1.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/EUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A/vnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif?w=1200&ssl=1&quality=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+APEC 2027：汇聚知识、共创未来的机遇
 
-当地时间12月15日下午，越共中央总书记、国家主席苏林率越南高级代表团离开美国迈阿密市，圆满结束应美利坚合众国总统唐纳德·特朗普（Donald J. Trump）邀请，于12月12日至15日赴美出席2026年二十国集团（G20）峰会并在美国开展双边活动的行程。
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
 標籤：越南人才战略、越共十四届四中全会、苏林、人才引进、人才重用、东盟前三、国家战略、HNTW 4
 
@@ -246,13 +250,45 @@
 
 
 ---
+### G20峰会：越共中央总书记、国家主席苏林会见各国领导人
+
+*2026-12-15 22:25｜更新：2026-12-15 22:25｜Vietnam+ (VietnamPlus)*
+
+当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越共中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg%2F170042-gear00000000.jpg.avif&q=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
+
+从最细微之处实现自主：越南自研护具产品亮相防务展
+
+这些天，位于河内嘉林机场的2026年越南国际防务展体验区总是人头攒动，民众纷纷前来参观。人人都想通过试戴军队的装备来亲身体验一次当兵的感觉。其中，护膝、护肘套装吸引了不少人戴上、跪下、撑地，像战场上的士兵一样，感受一件虽小却伴随部队每一刻训练的装备。
+
+標籤：美国、苏林、法国总统、二十国集团
+
+
+---
+### 越南始终将发展对华关系置于优先位置
+
+*2026-12-15 19:56｜Vietnam+ (VietnamPlus)*
+
+12月15日上午在党中央总部，越共中央政治局委员、中央书记处书记、中央检查委员会主任陈士清会见了中国驻越南大使何炜。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkuyHIcyJdluox96TkzGVHXqFB-PbVNoSsMmZ0eX1yZgxgqU10cT4nEvpnGV_PQ9YfJbU3sU91jXyK4fxFyBEWg%2F170042-gear00000000.jpg.avif&q=75" alt="从最细微之处实现自主：越南自研护具产品亮相防务展"></div>
+
+从最细微之处实现自主：越南自研护具产品亮相防务展
+
+这些天，位于河内嘉林机场的2026年越南国际防务展体验区总是人头攒动，民众纷纷前来参观。人人都想通过试戴军队的装备来亲身体验一次当兵的感觉。其中，护膝、护肘套装吸引了不少人戴上、跪下、撑地，像战场上的士兵一样，感受一件虽小却伴随部队每一刻训练的装备。
+
+標籤：中央检查委员会、陈士清、中国驻越南大使、何炜
+
+
+---
 ### 越美贸易协定：拓展合作机遇 提升价值链地位
 
 *2026-12-15 18:55｜更新：2026-12-15 19:31｜Vietnam+ (VietnamPlus)*
 
 越共中央总书记、国家主席苏林在出席于美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间，于当地时间12月14日下午（越南时间12月15日上午）与美国总统唐纳德·特朗普（Donald Trump）共同签署了《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1Tlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/3PDnhs7iydJ9piojA2UN1Tlutkjcs5lc-INuXOaPM8mKLPq_SQ2evbUfqmfLAyHt49R0x4U3CAr6PqsQ7IOZHE8i4Sh1N9EB0QnIOWLy07nL2mnGZBq0X6CuUBDDKLTxagUmbzLDrLH2RV_hMTBNFZOR5EqJ5ZgptZIb854D51VCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林与美国总统特朗普 图自越通社</em></p>
 
 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
@@ -316,11 +352,11 @@
 
 2027 APEC“越南年”不仅是促进经济合作的契机，也是越南向各成员经济体和国际友人推介文化特色和友好、好客国家形象的宝贵平台。从党和国家的政策、各地方的积极筹备到每一位民众的参与，服务于这一重大盛会的文化外交工作正得到同步推进。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu3la0L1RO1fpxW9akzGdw5PSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW791BzebH1RMc-sRQZ7WlqLZaF0L3npgeL6i9dW3xLtJIbNXN1a3V4TNM6_LoMtOvU1EKlndd9f_7trxK_evBw4mk_vVt0zrfVyWPhppUXMS1B%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222744-1.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/EUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A/vnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif?w=1200&ssl=1&quality=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+APEC 2027：汇聚知识、共创未来的机遇
 
-当地时间12月15日下午，越共中央总书记、国家主席苏林率越南高级代表团离开美国迈阿密市，圆满结束应美利坚合众国总统唐纳德·特朗普（Donald J. Trump）邀请，于12月12日至15日赴美出席2026年二十国集团（G20）峰会并在美国开展双边活动的行程。
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
 標籤：2027 APEC“越南年”、APEC、融入国际、亚太经合组织、文化产业、第80号决议、CPTPP、NQ 59、HNNG 33_2、NQ10
 
@@ -332,7 +368,7 @@
 
 12月15日下午，越南国会常务委员会第九次会议在国会大厦开幕。这是2026年最后一次例行会议，将审议多项重要议题。国会主席陈青敏主持会议并致开幕词。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1eBQvkTrS-U8OuaO40-Mqsi2_kxIsL_giVZpIms2YKPuEMGoZnkIeMvzfWpyLQIppVcQ2yWi_RWZeHDFIqEQ-vU%2F0110-phien-hop-thu-7-uy-ban-thuong-vu-quoc-hoi.jpg.avif&q=75" alt="据国会办公厅消息，国会常务委员会第八次会议预计分四个阶段举行 图自越通社"></div><p align="center"><em>据国会办公厅消息，国会常务委员会第八次会议预计分四个阶段举行 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/3PDnhs7iydJ9piojA2UN1eBQvkTrS-U8OuaO40-Mqsi2_kxIsL_giVZpIms2YKPuEMGoZnkIeMvzfWpyLQIppVcQ2yWi_RWZeHDFIqEQ-vU/0110-phien-hop-thu-7-uy-ban-thuong-vu-quoc-hoi.jpg.avif?w=1200&ssl=1&quality=75" alt="据国会办公厅消息，国会常务委员会第八次会议预计分四个阶段举行 图自越通社"></div><p align="center"><em>据国会办公厅消息，国会常务委员会第八次会议预计分四个阶段举行 图自越通社</em></p>
 
 国会常务委员会第八次会议将审议35项法律和决议草案的意见采纳及修改完善工作
 
@@ -342,49 +378,17 @@
 
 
 ---
-### 国际媒体积极评价越美经贸合作前景
-
-*2026-12-15 16:20｜更新：2026-12-15 16:46｜Vietnam+ (VietnamPlus)*
-
-多家国际通讯社及主流媒体于12月15日纷纷报道，当地时间12月14日，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署了关于结束《越南与美国对等、公平与平衡贸易协定》（ART）谈判的联合声明。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
-
-岘港拓展发展空间、联通全球：整合资源提升国际竞争力
-
-《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
-
-標籤：ART谈判、国际主流媒体、苏林总书记、特朗普总统、越美经贸关系、全球供应链、G20迈阿密峰会、双边多领域合作前景、CPTPP、NQ 59
-
-
----
-### ☕️ 越通社新闻下午茶（2026.12.15）
-
-*2026-12-15 16:29｜更新：2026-12-15 16:41｜Vietnam+ (VietnamPlus)*
-
-越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu3la0L1RO1fpxW9akzGdw5PSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW791BzebH1RMc-sRQZ7WlqLZaF0L3npgeL6i9dW3xLtJIbNXN1a3V4TNM6_LoMtOvU1EKlndd9f_7trxK_evBw4mk_vVt0zrfVyWPhppUXMS1B%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222744-1.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社</em></p>
-
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
-
-当地时间12月15日下午，越共中央总书记、国家主席苏林率越南高级代表团离开美国迈阿密市，圆满结束应美利坚合众国总统唐纳德·特朗普（Donald J. Trump）邀请，于12月12日至15日赴美出席2026年二十国集团（G20）峰会并在美国开展双边活动的行程。
-
-標籤：下午茶、CPTPP、NQ 59、HNNG 33_2、NQ10、越通社新闻 下午茶
-
-
----
 ### 第十六届国会第二次会议：正式新增两个法定带薪节假日
 
 *2026-11-21 15:39｜更新：2026-11-21 15:55｜Vietnam+ (VietnamPlus)*
 
 在越南第十六届国会第二次会议框架下，11月21日上午，国会以出席会议的463名代表中的461名代表投赞成票的结果，通过了《〈劳动法〉、〈档案法〉、〈性别平等法〉、〈红十字会活动法〉和〈就业法〉若干条款修改补充法》。该法共6条，自2027年3月1日起生效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu3la0L1RO1fpxW9akzGdw5PSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW791BzebH1RMc-sRQZ7WlqLZaF0L3npgeL6i9dW3xLtJIbNXN1a3V4TNM6_LoMtOvU1EKlndd9f_7trxK_evBw4mk_vVt0zrfVyWPhppUXMS1B%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222744-1.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/EUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A/vnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif?w=1200&ssl=1&quality=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+APEC 2027：汇聚知识、共创未来的机遇
 
-当地时间12月15日下午，越共中央总书记、国家主席苏林率越南高级代表团离开美国迈阿密市，圆满结束应美利坚合众国总统唐纳德·特朗普（Donald J. Trump）邀请，于12月12日至15日赴美出席2026年二十国集团（G20）峰会并在美国开展双边活动的行程。
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
 標籤：第十六届国会、第二次会议、新增、法定带薪节假日、Kỳ họp thứ Hai、Quốc hội khóa XVI
 
@@ -424,11 +428,11 @@
 
 据越通社特派记者报道，当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu3la0L1RO1fpxW9akzGdw5PSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW791BzebH1RMc-sRQZ7WlqLZaF0L3npgeL6i9dW3xLtJIbNXN1a3V4TNM6_LoMtOvU1EKlndd9f_7trxK_evBw4mk_vVt0zrfVyWPhppUXMS1B%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222744-1.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/EUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A/vnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif?w=1200&ssl=1&quality=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+APEC 2027：汇聚知识、共创未来的机遇
 
-当地时间12月15日下午，越共中央总书记、国家主席苏林率越南高级代表团离开美国迈阿密市，圆满结束应美利坚合众国总统唐纳德·特朗普（Donald J. Trump）邀请，于12月12日至15日赴美出席2026年二十国集团（G20）峰会并在美国开展双边活动的行程。
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
 標籤：越南、美国、越美关系、对等贸易协定、ART协定、苏林、唐纳德·特朗普、G20峰会、经贸合作、CPTPP
 
@@ -440,11 +444,11 @@
 
 越通社特派记者报道，在中国深圳举行的APEC第33次领导人会议期间，11月19日上午，越共中央总书记、国家主席苏林正式从中共中央总书记、国家主席习近平手中接过2027年APEC东道主接力棒，标志着2027年APEC会议（APEC越南年）的正式启动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F2DvYxTaDeehLzgmpirKBu3la0L1RO1fpxW9akzGdw5PSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW791BzebH1RMc-sRQZ7WlqLZaF0L3npgeL6i9dW3xLtJIbNXN1a3V4TNM6_LoMtOvU1EKlndd9f_7trxK_evBw4mk_vVt0zrfVyWPhppUXMS1B%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222744-1.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/EUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A/vnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif?w=1200&ssl=1&quality=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
 
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+APEC 2027：汇聚知识、共创未来的机遇
 
-当地时间12月15日下午，越共中央总书记、国家主席苏林率越南高级代表团离开美国迈阿密市，圆满结束应美利坚合众国总统唐纳德·特朗普（Donald J. Trump）邀请，于12月12日至15日赴美出席2026年二十国集团（G20）峰会并在美国开展双边活动的行程。
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
 標籤：越共中央总书记、国家主席苏林、2027年APEC东道主、APEC、东道主、亚太经济合作组织、习近平、CPTPP、NQ 59、HNNG 33_2
 
@@ -456,7 +460,7 @@
 
 12月14日上午，越南政府副总理胡国勇在政府总部主持召开关于山区与少数民族地区住房用地、生产用地及生活用水供水等问题的会议。会上，胡国勇要求，将解决上述问题确定为重点、紧迫和经常性任务，优先安排资源予以落实，力争到2030年基本解决少数民族群众住房用地、生产用地和生活用水短缺等问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif?w=1200&ssl=1&quality=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
 
 正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
 
@@ -516,7 +520,7 @@
 
 将有约1500名代表参加由胡志明市人民委员会于2027年1月25日至26日举办的“海外越南人迎丁未新春见面会”系列活动。主要活动将于1月26日在统一大会堂举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif?w=1200&ssl=1&quality=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
 
 正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
 
@@ -664,7 +668,7 @@
 
 12月15日，顺化市文化体育与旅游局同越南文化、艺术、体育与旅游研究院共同举办了“关于编研顺化市加入联合国教科文组织创意城市网络（美食领域）申报材料的咨询”国际研讨会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif?w=1200&ssl=1&quality=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
 
 正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
 
@@ -754,7 +758,7 @@
 
 12月15日，越南外交部同欧盟驻越南代表团在河内共同举办题为“弘扬遗产价值 促进可持续发展”的2026年“越南—欧盟日”活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg%2Fvnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif&q=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=1200&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
 
 国际合作在顺化遗产保护工作中发挥重要作用
 

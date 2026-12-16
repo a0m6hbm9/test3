@@ -384,11 +384,11 @@ Viettel集团在2026年国际防务展上推出的新一代无人机【组图】
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3emP6z3TWDAvr0iVX_2YnwHkO3i02eaoDnB-9VyY4dbg%2F01-3737.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 08:42
+2026年12月16日星期三 07:46
 
-苏林总书记、国家主席见证越美双方交换多份双边合作文本
+越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
 
-出席2026年G20峰会并在美国开展系列双边活动期间，当地时间12月13日下午，越共中央总书记、国家主席苏林和越南高级代表团在迈阿密市见证了越美伙伴交换多份双边合作文本。
+当地时间12月15日，在美国迈阿密出席二十国集团（G20）峰会期间，越共中央总书记、国家主席苏林分别会见了中共中央总书记、中国国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
 
 標籤：越共中央总书记、国家主席苏林、迈阿密、访美、美国总统唐纳德·J·特朗普、二十国集团峰会、二十国集团、'越共中央总书记、二十国集团'
 
@@ -568,7 +568,7 @@ Vinachem与美国Tireco Inc.签署战略合作备忘录
 
 12月14日上午，越南政府总理黎明兴在河内出席2027年医疗卫生工作部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
 
 越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
 
@@ -582,7 +582,7 @@ Vinachem与美国Tireco Inc.签署战略合作备忘录
 
 当地时间12月13日下午在佛罗里达州迈阿密，在出席G20峰会并在美国开展系列双边活动期间，越共中央总书记、国家主席苏林在全球技术论坛上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
 
 越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
 
@@ -616,11 +616,11 @@ Vinachem与美国Tireco Inc.签署战略合作备忘录
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75"></div>
 
-2026年12月16日星期三 09:17
+2026年12月14日星期一 09:50
 
-安江省加强安保和医疗保障工作 为2027年APEC会议提供服务
+越南2026年国际防务展圆满闭幕 参观人数近70万人次
 
-据安江省人民委员会办公室12月8日消息，安江省人民委员会主席胡文萌签发第6268/UBND-NC号公文，就协调做好2027年APEC会议期间富国特区的安保和医疗保障工作作出部署。
+为期4天的越南2026年国际防务展13日下午在河内嘉林机场闭幕。本届展会以“和平、友谊、合作、共同发展”为主题，吸引各国众多机构、企业和国际友人参展，广受民众关注，取得圆满成功。
 
 標籤：解除IUU“黄牌”警告、IUU、海防市渔业、渔船数据标准化、渔船、'解除IUU“黄牌”警告、'
 
@@ -652,11 +652,11 @@ Vinachem与美国Tireco Inc.签署战略合作备忘录
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75"></div>
 
-2026年12月16日星期三 09:16
+2026年12月01日星期二 11:40
 
-Vinachem与美国Tireco Inc.签署战略合作备忘录
+FDI企业与国内企业亟需建立务实有效的对接机制
 
-越南化工集团（Vinachem）与美国Tireco Inc.集团签署战略合作备忘录，标志着两家企业的合作关系迈上新台阶。以双方在橡胶工业领域的合作为基础，此次协议有望为该集团多个行业领域开拓进入美国市场的机会。
+河内市外商直接投资（FDI）企业保持较快增长势头，但其与国内企业的合作仍未充分发挥潜力。为缩小这一差距，河内市需要建立务实有效的对接机制，同时提升国内企业的能力，帮助各方更深入地参与供应链。
 
 標籤：第68号决议、经济增长、空间、私营经济、'第68号决议、私营经济'
 
@@ -670,11 +670,11 @@ Vinachem与美国Tireco Inc.签署战略合作备忘录
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75"></div>
 
-2026年12月06日星期日 17:09
+2026年12月16日星期三 00:21
 
-社论：推动越捷战略伙伴关系不断迈上新台阶
+2027 APEC“越南年”：推广国家形象 提升越南国际地位的良机
 
-应越南政府总理黎明兴邀请，捷克共和国总理安德烈·巴比什于2026年12月6日至9日对越南进行正式访问。此访有助于增进政治互信，推动合作框架得到有效落实，促进两国关系不断深化并取得务实成果。
+2027 APEC“越南年”不仅是促进经济合作的契机，也是越南向各成员经济体和国际友人推介文化特色和友好、好客国家形象的宝贵平台。从党和国家的政策、各地方的积极筹备到每一位民众的参与，服务于这一重大盛会的文化外交工作正得到同步推进。
 
 標籤：越南、东海、航空、航海、自由、越南外交部发言人、'越南、越南外交部发言人'
 
@@ -688,9 +688,11 @@ Vinachem与美国Tireco Inc.签署战略合作备忘录
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75"></div>
 
-2026年12月07日星期一 18:09
+2026年12月08日星期二 14:17
 
-此次活动是一次务实的文化外交和民间交流活动，有助于在年轻一代中培育友谊，进一步深化越古特殊关系。
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 標籤：莱州省、贫困、特困乡、'莱州省、特困乡'
 
@@ -702,7 +704,7 @@ Vinachem与美国Tireco Inc.签署战略合作备忘录
 
 应美国总统唐纳德·特朗普邀请，12月14日，越共中央总书记、国家主席苏林率领越南高级代表团在美国迈阿密出席2026年二十国集团（G20）领导人峰会首日活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
 
 越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
 
@@ -716,7 +718,7 @@ Vinachem与美国Tireco Inc.签署战略合作备忘录
 
 越南时间12月15日凌晨（美国当地时间12月14日下午），越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署关于完成互惠、公平和平衡贸易协定（ART）谈判的联合声明。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
 
 越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
 
@@ -802,11 +804,11 @@ Vinachem与美国Tireco Inc.签署战略合作备忘录
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s%2F1080.jpg.avif&q=75"></div>
 
-2026年06月01日星期一 22:21
+2026年12月16日星期三 09:17
 
-大群海豚现身广宁省盖旃岛近岸海域【视频】
+2027年APEC会议为富国岛房地产市场带来新机遇【视频】
 
-6月1日，广宁省海河县盖旃（Cái Chiên）岛乡人民委员会主席丁光孟表示，一大群海豚在当地近海海域现身。
+以“加强互联互通，建设包容且具有韧性的经济体”为主题的2027年亚太经合组织（APEC）领导人会议周将于富国岛举行。这一盛会有望提升富国旅游目的地地位，为当地旅游业和房地产市场发展带来新机遇。
 
 標籤：河内市、地区生产总值、增长、经济、'河内市、经济'
 
@@ -956,11 +958,11 @@ Vinachem与美国Tireco Inc.签署战略合作备忘录
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULk2DiuuApNCRkC3xwp9BOZ%2Fdsc.jpg.webp&q=75"></div>
 
-2026年08月11日星期二 20:04
+2026年12月15日星期二 19:50
 
-越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
+全国抗战日80周年：从外交斡旋到救国号召
 
-在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
+加拿大专门研究胡志明主席的学者阮台庄博士认为，回顾1946年越南在外交方面所付出的努力，有助于加拿大读者更清晰地理解越南为何最终作出全面抗战的抉择。
 
 標籤：捷克共和国总理、安德烈·巴比什、正式访问、越南与捷克、联合声明、'捷克共和国总理、'
 
@@ -1004,7 +1006,7 @@ Vinachem与美国Tireco Inc.签署战略合作备忘录
 
 应美国总统唐纳德·特朗普邀请，越共中央总书记、国家主席苏林于2026年12月12日至15日率越南高级代表团赴美国出席2026年二十国集团（G20）峰会并开展双边活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F4yZlAlrMy2Gm6Qo2izIyxzUZqehXkOxjBH6g-07JlKHFPHJ75XzSmeXLFuuuRNzO2vXqGGNA4VP7ewF1BcHn58juVDw2wo9t2Bam_a3kqsw-lnsmpd1fK-HLqheFVusd%2Fcach-gioi-han-thoi-gian-cuoc-goi-tren-iphone-1819.jpg.avif&q=75" alt="2024年10月5日，在法国巴黎出席第19届法语国家组织峰会之际，苏林总书记、国家主席会见了法语国家及地区国际组织秘书长路易丝·穆希基瓦博。 （图片来源：越通社）"></div><p align="center"><em>2024年10月5日，在法国巴黎出席第19届法语国家组织峰会之际，苏林总书记、国家主席会见了法语国家及地区国际组织秘书长路易丝·穆希基瓦博。 （图片来源：越通社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyxzUZqehXkOxjBH6g-07JlKHFPHJ75XzSmeXLFuuuRNzO2vXqGGNA4VP7ewF1BcHn58juVDw2wo9t2Bam_a3kqsw-lnsmpd1fK-HLqheFVusd/cach-gioi-han-thoi-gian-cuoc-goi-tren-iphone-1819.jpg.avif?w=1200&ssl=1&quality=75" alt="2024年10月5日，在法国巴黎出席第19届法语国家组织峰会之际，苏林总书记、国家主席会见了法语国家及地区国际组织秘书长路易丝·穆希基瓦博。 （图片来源：越通社）"></div><p align="center"><em>2024年10月5日，在法国巴黎出席第19届法语国家组织峰会之际，苏林总书记、国家主席会见了法语国家及地区国际组织秘书长路易丝·穆希基瓦博。 （图片来源：越通社）</em></p>
 
 越南积极作出务实有效贡献 携手建设团结、可持续发展的法语国家共同体
 
@@ -1174,11 +1176,11 @@ Vinachem与美国Tireco Inc.签署战略合作备忘录
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gMv6UDqJ-wPOaHdkFBUjq5hINO_nHFRakrwcfZ9Xz5GQ%2F1512lamphap.jpg.webp&q=75"></div>
 
-2026年12月16日星期三 07:46
+2026年12月14日星期一 08:21
 
-越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
+苏林总书记、国家主席：推动增长与合作，为共同繁荣开辟道路
 
-当地时间12月15日，在美国迈阿密出席二十国集团（G20）峰会期间，越共中央总书记、国家主席苏林分别会见了中共中央总书记、中国国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
+在出席G20峰会并在美国开展系列双边活动期间，当地时间12月13日中午，越共中央总书记、国家主席苏林在全球技术论坛上发表讲话。
 
 標籤：苏林、马克龙、越法关系、二十国集团峰会、科技合作、经贸合作、投资保护协定、自由贸易协定、EVIPA、EVFTA
 
@@ -1426,11 +1428,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3yuHxi6tH7otFDvKE0ZLKWsle3dHiRJ5wD6dqAdtiu9g%2F1-9790.jpg.webp&q=75"></div>
 
-2026年12月16日星期三 07:46
+2026年12月14日星期一 08:21
 
-越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
+苏林总书记、国家主席：推动增长与合作，为共同繁荣开辟道路
 
-当地时间12月15日，在美国迈阿密出席二十国集团（G20）峰会期间，越共中央总书记、国家主席苏林分别会见了中共中央总书记、中国国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
+在出席G20峰会并在美国开展系列双边活动期间，当地时间12月13日中午，越共中央总书记、国家主席苏林在全球技术论坛上发表讲话。
 
 標籤：苏林总书记、访美、越美全面战略伙伴、人工智能、数据中心、关键矿产、能源合作、越南国际金融中心、特朗普集团、'苏林总书记
 
@@ -1532,11 +1534,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSbVMgebNFKrTwq_X63rf0F2AYEr15lVDrhd-c2aBEFSg%2Fbaonhandan.jpg.webp&q=75"></div>
 
-2026年12月08日星期二 14:17
+2026年12月15日星期二 11:17
 
-国际合作在顺化遗产保护工作中发挥重要作用
+嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
 
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
 
 標籤：《人民报》、2026年新闻媒体、数字化转型、位居全国第一、'《人民报》、位居全国第一'
 
@@ -1550,11 +1552,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhYckmAIMSIRhNCnlil_4SlkE84k5sq5Uzl7VyJAv1C01UhXVuM1VPS_0LxTPnfSiq0xs3vgLmppNnLE3rgI6Iakro15zBNkTUiJtUygTyGcO37sTbPn-rWVlOxDYAhFYg%2Fpotal-gieo-mam-tinh-yeu-nghe-thuat-truyen-thong-tu-moi-truong-hoc-9188716.jpg.webp&q=75"></div>
 
-2026年12月15日星期二 11:17
+2026年12月08日星期二 14:17
 
-嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
+国际合作在顺化遗产保护工作中发挥重要作用
 
-日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 標籤：越南、传统艺术、校园、兴安省、'越南、兴安省'
 

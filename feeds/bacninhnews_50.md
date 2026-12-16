@@ -36,6 +36,52 @@
 
 
 ---
+### Vinachem与美国Tireco Inc.签署战略合作备忘录
+
+*2026-12-16*
+
+Vinachem与美国Tireco Inc.签署战略合作备忘录
+
+(北宁报网）越南化工集团（Vinachem）与美国Tireco Inc.集团签署战略合作备忘录，标志着两家企业的合作关系迈上新台阶。以双方在橡胶工业领域的合作为基础，此次协议有望为该集团多个行业领域开拓进入美国市场的机会。
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/kt1.jpg?w=800&ssl=1&quality=75"></div>
+
+在越共中央总书记、国家主席苏林及两国高级领导人的共同见证下，越南化工集团成员委员会主席冯光协与Tireco Inc.集团董事长Robert Liu交换战略合作备忘录。
+
+12月14日，越南化工集团领导人表示，此次签约仪式在越美合作文件及商业合同签署仪式上举行。这是越共中央总书记、国家主席苏林赴美国出席2026年二十国集团（G20）峰会并开展双边工作访问期间的一项重要活动。
+
+根据备忘录，Vinachem与Tireco Inc.建立长期战略合作伙伴关系，旨在拓展市场、提升竞争力并提高合作附加值。在第一阶段，双方将重点围绕工业橡胶领域开展合作。Vinachem及其成员单位将向Tireco Inc.供应轮胎产品，由Tireco Inc.在美国市场进行商业分销。
+
+橡胶工业是Vinachem的主要生产领域之一，汇聚了多家发展历史悠久、生产能力规模较大的企业，如南方橡胶工业股份公司（Casumina）、岘港橡胶股份公司（DRC）、金星橡胶股份公司（SRC）。这些企业拥有丰富的产品系列，涵盖汽车轮胎、摩托车轮胎、特种轮胎以及全钢子午线轮胎等，能够满足国内市场和出口市场的多样化需求。
+
+美国是全球最大的轮胎消费市场之一，同时对技术标准、安全、质量和产品溯源提出了严格要求。持续巩固并逐步扩大在这一市场的业务布局，是衡量越南轮胎生产企业国际竞争力的重要标准。
+
+Vinachem领导人强调：“这也是Vinachem发挥引领作用、开拓市场，为成员企业更深入参与全球供应链铺平道路的重要举措。本次备忘录的一大亮点是，Vinachem与Tireco Inc.的合作范围将从现有业务领域进一步拓展，同时着眼于与高新技术和绿色经济相关的新领域。
+
+在Vinachem正大力推动增长模式转型，发展技术含量和附加值更高的工业领域，并逐步深入参与全球经济新价值链的背景下，这一发展方向具有重要的战略意义。”
+
+Vinachem领导人还表示，凭借企业涵盖多个行业的生产基础，包括化肥、基础化学品、橡胶制品、电池、蓄电池及消费化学品等，与一家在北美市场开发方面拥有丰富经验的合作伙伴建立合作关系，有望创造更多商业对接机会，帮助企业接触新的合作伙伴，并推动未来投资与技术合作。
+
+特别是在集团正着力发展高新技术化学品、新材料和能源储存技术等领域的背景下，主动在发达经济体建立合作伙伴网络，对集团的长远发展战略具有重要意义。
+
+因此，此次签约的价值不仅在于巩固现有合作关系，更在于以传统合作伙伴为基础，拓展新的合作关系，为Vinachem的产品、技术和业务领域进一步深入开拓美国及北美市场创造条件。
+
+越南化工集团成员委员会主席冯光协强调：“Vinachem在越共中央总书记、国家主席苏林对美国进行高级别工作访问期间与Tireco Inc.签署战略合作协议，具有特殊意义。这体现了国有企业的主动作为，将对外活动和经济外交带来的机遇转化为切实可行的合作项目，使其与企业和国家的发展目标紧密结合。”
+
+Vinachem领导人还强调，此次合作也是具体落实越共中央政治局2026年1月6日关于发展国有经济的第79-NQ/TW号决议精神的重要举措，旨在发挥国有经济集团在关键行业和领域的先锋引领作用，提升竞争力，主动拓展区域和国际市场。
+
+Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员单位——南方橡胶工业股份公司（Casumina）超过10年的贸易合作基础之上。目前，Tireco Inc.是Casumina在美国市场最大的合作伙伴之一。仅2026年，Casumina就向Tireco出口了100多万条子午线轮胎，销售额超过1.2万亿越南盾。越南品牌高端乘用车轮胎Advenza也已进入美国市场。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct.jpg&q=75"></div>
+
+標籤：Vinachem与美国Tireco Inc.签署战略合作备忘录
+
+
+---
 ### 2026年Food Africa：为越南农产品企业打开北非市场大门
 
 *2026-12-16*
@@ -44,7 +90,7 @@
 
 (北宁报网）近年来，越南企业持续参加非洲规模最大的食品、饮料及农产品国际展览会——Food Africa，积极推广和展示越南产品。这进一步彰显了越南通过系统、有序的贸易促进活动，深入开拓北非市场的战略部署。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/sk.jpg?w=800&ssl=1&quality=75"></div>
 
 越南企业在2026年Food Africa展上的展位。
 
@@ -82,7 +128,7 @@
 
 (北宁报网）当地时间12月14日下午，值此二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/ct.jpg?w=800&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。
 
@@ -114,7 +160,7 @@
 
 (北宁报网）越共中央政治局委员、中央书记处书记、中央检查委员会主任陈士青12月15日上午在河内会见了中国驻越南大使何炜。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/ct.jpg?w=800&ssl=1&quality=75"></div>
 
 越共中央检查委员会主任陈士青会见中国驻越南大使何炜。
 
@@ -134,7 +180,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fxh1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct8.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/ct8.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt-copy-1.jpg&q=70"></div>
 
@@ -160,19 +206,19 @@
 
 越南Sinowin工业责任有限公司是一家投资超过2507亿越盾的企业，专门为多种科技产品提供磁性材料，如：智能手机、笔记本电脑、汽车零部件、线性电机，战略合作伙伴包括三星、富士康、歌尔等。公司目前有招聘需求，尤其是技术人才。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fgd.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/gd.jpg?w=800&ssl=1&quality=75"></div>
 
 北宁市融合航空业人力资源开发的培训与实践
 
 （北宁报网）在越南未来航空技术人力资源开发项目的框架内，Kenan Foundation Asia组织与北宁市教育培训厅前往内排国际航空港进行实地考察。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/ct1.jpg?w=800&ssl=1&quality=75"></div>
 
 G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 (北宁报网）出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越共中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/tt2.jpg?w=800&ssl=1&quality=75"></div>
 
 越南队打破两项世界纪录 位居世界脑力锦标赛团体总分第三
 
@@ -181,24 +227,6 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 北宁市职业院校与企业就培训计划及毕业生招聘支持达成一致-postid460280.bbg
 
 標籤：北宁市职业院校与企业就培训计划及毕业生招聘支持达成一致
-
-
----
-### 苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义
-
-*2026-12-15*
-
-苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义
-
-2026年12月15日 星期二 16:32
-
-(北宁报网）应美国总统唐纳德·特朗普邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct7.jpg&q=55"></div>
-
-苏林总书记国家主席出席年峰会并在美国开展双边工作此访具有重大意义-postid460295.bbg
-
-標籤：苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义
 
 
 ---
@@ -302,7 +330,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fvh1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/vh1.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越南2026年国际防务展圆满闭幕 参观人数近70万人次
 
@@ -608,59 +636,11 @@ SLP是东南亚工业和物流基础设施开发商，为现代生产业和供�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/kt.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt.jpg&q=35"></div>
 
 標籤：SLP在北宁市开工建设一座占地12.7万平方米的双层厂房项目
-
-
----
-### 越南数字基础设施加快向现代化、一体化发展
-
-*2026-12-11*
-
-越南数字基础设施加快向现代化、一体化发展
-
-(北宁报网）面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt.jpg&q=75"></div>
-
-面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
-
-2026年，越南新一代电信基础设施建设持续取得积极进展。越南科学技术部电信局局长阮成忠表示，截至2026年9月，全国已建成并投入运营5G基站逾6.6万个，服务用户近2800万户，网络覆盖全国93.4%以上的人口和99.3%的在运营工业园区。越南移动互联网网速跻身全球前十，固定宽带网速位居全球第七。全国光纤网络总长度已超过130万公里，实现100%的乡、坊覆盖，并延伸至86%的家庭。
-
-与此同时，越南对Starlink低地球轨道（LEO）卫星互联网服务开展受控试点。该服务已获准试点并正式投入运营。阮成忠表示，Starlink将作为现有数字基础设施的补充，扩大偏远地区、边境地区和海岛的网络覆盖，并为防灾减灾和突发事件应急通信提供支持。
-
-海底光缆是国际数据传输的关键基础设施。随着云计算、人工智能（AI）和数据中心需求增长，新增海缆不仅能够扩大国际通信容量，还可增强网络冗余和备份能力。根据2024年国际海底光缆系统发展战略，越南计划到2030年新增10条海底光缆，将设计总容量提升至至少350 Tbps，并推动建设由越南企业自主掌控的海缆线路。
-
-目前，越南共有6条在役海底光缆，分别为AAG、IA、AAE-1、APG、ADC和SJC2，总容量约80 Tbps。其中，ADC和SJC2于2024—2025年间投入运营。12月1日，科学技术部部长武海军向Stavian高科技基础设施股份公司（Stavian Hightech）颁发海底通信电缆管道铺设许可证，批准该企业与合作伙伴建设MViSTA国际海底光缆系统。这是越南首家获准投资海底光缆基础设施的民营企业，有助于拓宽投资渠道、提升国际通信能力和网络稳定性。
-
-MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底光缆系统。Stavian Hightech负责投资建设越南海域内约815.6公里长的海缆段，连接分支点与位于胡志明市隆田乡安义的海缆登陆站。
-
-未来，越南将继续扩大国际通信连接能力，增强网络冗余和备份保障，提升连接质量，满足数据中心和高性能计算产业的发展需求，吸引大型科技企业投资。
-
-除通信传输网络外，数据中心和算力基础设施正成为越南数字生态系统的重要支柱。目前，越南共有42座面向公众提供服务的数据中心，均由越南企业掌控，设计总容量约373兆瓦（MW）。
-
-越南电信局副局长阮英疆表示，尽管这一规模与地区数字枢纽相比仍有差距，但较此前已有明显增长，目前约为新加坡的50%。
-
-越南目前已建立10座人工智能数据中心，涉及越南邮政电信集团（VNPT）、越南军队工业与电信集团（Viettel）及公安部国家数据中心等机构。此外，Vingroup集团和越南科学技术翰林院也在投资高性能计算基础设施。
-
-大型数据中心持续建设并投入运营，逐步集成先进技术、向绿色化标准迈进，为人工智能、云计算和高附加值数字服务发展提供支撑，有助于越南提升核心技术自主能力，深度融入全球科技价值链。
-
-在越南互联网协会近日举办的2026年越南互联网日（Vietnam Internet Day 2026）上，与会专家指出，越南应加大数据基础设施和安全AI算力基础设施投资，优化能源利用效率，同时完善AI治理机制，加强对跨境AI的监管，保护个人和企业数据。
-
-国内科技企业应发挥主导作用，加快AI核心技术研发与自主掌控，逐步开发越南语大型语言模型和通用AI平台，为民众、企业及国家机关提供服务。同时，应通过普及数字技能和AI基础知识，提升全民数字安全防护能力，构建负责任的人工智能素养。企业与监管机构还需加强协作，保护用户权益，特别是青少年和儿童，使其免受网络诈骗、身份冒充和虚假信息侵害。
-
-随着智能互联网和人工智能加速普及，数字基础设施建设不仅要实现高速、高质量连接，还必须兼顾网络安全、数据保护和用户信任。通过统筹推进通信网络扩容、数据中心建设、算力能力提升和安全保障体系完善，越南将加快构建现代化、一体化、安全可靠的数字基础设施体系，为科技创新、数字经济发展和国家竞争力提升奠定基础。(完)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt.jpg&q=35"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct.jpg&q=75"></div>
-
-標籤：越南数字基础设施加快向现代化、一体化发展
 
 
 ---
@@ -690,7 +670,7 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/tt.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：北宁市：重组生产、推进绿色农业
 
@@ -702,7 +682,7 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 （北宁报网）据有关部门消息，近期，北宁市橙子、柚子、青枣和番石榴等主要水果售价呈现积极上涨趋势，预计较2026年10月底上涨30%至36%。这对果农而言是鼓舞人心的信号，表明当地农产品的市场需求和商业价值正在提升。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 北宁的橙子、柚子、青枣、番石榴等多种水果已上架胡志明市各大超市销售。
 
@@ -712,11 +692,11 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 2026年，北宁市农业在生产规模和质量方面均呈现良好增长态势。其中，橙子、柑橘、柚子、青枣和番石榴等主要水果种植总面积超过1.31万公顷，预计总产量超过13.17万吨，较2025年增长近32%。其中，数千公顷果园按照VietGAP标准和有机标准进行生产，有助于提升产品质量、保障食品安全，更好地满足市场需求。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fct-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/ct-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/ct.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Ffu-nuv-jiang.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/fu-nuv-jiang.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：北宁市主要水果价格上涨30%至36%
 
@@ -730,7 +710,7 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 (北宁报网）12月3日至6日举行的2026年越南“一乡一品”（OCOP）产品节吸引逾30万人次参观、体验和购物，现场销售额及贸易合同、合作协议金额预计近4000亿越盾。数字平台宣传推广活动累计获得逾3000万次互动，3场产品直播销售额近50亿越盾，彰显了地方特色产品的市场潜力及数字化营销的积极作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/kt.jpg?w=800&ssl=1&quality=75"></div>
 
 2026年越南OCOP产品节吸引逾30万人次，成交额近4000亿越盾。
 
@@ -750,11 +730,11 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 目前，胡志明市拥有1000多种OCOP产品，正逐步构建与创新、数字化转型和绿色经济相结合的OCOP生态体系。今后，该市将继续加强区域联动，推动产品向绿色化、循环化方向发展，并深化OCOP产品与乡村旅游、传统手工业村及地方文化特色的融合，进一步提升产品品牌价值，推动越南地方特色产品走向更广阔的国内外市场。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/dl.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/ct.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F07%2Fcdc-foundation.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/07/cdc-foundation.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：2026年越南OCOP产品节吸引逾30万人次 成交额近4000亿越盾
 
@@ -766,7 +746,7 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 （北宁报网）12月4日晚，由北宁市人民委员会主办的以“北宁水果——越南农产品的精华”为主题的2026年北宁水果节开幕式在朱坊中心广场举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 国会副主席阮氏清和各位代表举行2026年北宁水果节开幕式。
 
@@ -774,7 +754,7 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 北宁市委常务委员会委员、市人民委员会副主席、水果节组委会主任范文盛致开幕词时表示，在前几届成功举办和广泛影响的基础上，2026年北宁水果节将以开放、体验性强、充满数字时代精神设计。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fle-hoi-trai-cay-bac-ninh-2026-bac-ninh-luc-ngan-chu-cam-buoi2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/le-hoi-trai-cay-bac-ninh-2026-bac-ninh-luc-ngan-chu-cam-buoi2.jpg?w=800&ssl=1&quality=75"></div>
 
 国会副主席阮氏清和各位代表参观北宁水果节上的水果产品展位。
 
@@ -786,7 +766,7 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 为了提升北宁水果的品质，打造可持续发展的北宁水果品牌，市人民委员会副主席建议农民、合作社和企业继续研究和选择适合各地区土壤条件的高经济价值水果品种；同时，不断提高质量，改进包装，完善包装、保鲜方法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fdau-gia2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/dau-gia2.jpg?w=800&ssl=1&quality=75"></div>
 
 北宁市人民委员会副主席范文盛向参加北宁水果节期间两场美丽果树拍卖会的企业家赠送鲜花。
 
@@ -802,11 +782,11 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 
 按计划，2026年北宁水果节将于2026年12月4日至7日举行，届时将展示、推广、介绍和销售各种水果产品。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/kt.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fdl1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/dl1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fct3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/05/ct3.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：2026年北宁水果节绚丽色彩
 
@@ -830,7 +810,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 本次活动以“舞动巅峰，汇聚遗产”为主题，秉持“把世界带到越南，让越南连接世界”的理念。除赛事活动外，国际代表团还将有机会探访华闾古都，体验当地文化，游览被联合国教科文组织列入《世界遗产名录》的长安名胜群世界文化与自然遗产。通过分享体验和故事，宁平形象和越南文化特色将进一步传播给国际友人。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fsk.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/sk.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt.jpg&q=75"></div>
 
@@ -890,7 +870,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 近年来，BCI致力于创新培训计划和方法，与企业的实际需求和现代工业发展趋势密切相连，是后端半导体集成电路设备研发、制造和培训领域的领先机构。众多具有高应用潜力的行业和职业满足了劳动力市场的需求，例如：自动化、智能工厂、半导体集成电路、机器人、智能制造、机电一体化、电动汽车维修、数控加工、人工智能、嵌入式系统和物联网（IoT）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fgd1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/gd1.jpg?w=800&ssl=1&quality=75"></div>
 
 北宁市人民委员会常务副主席梅山参观了北宁工业高等专科学校的培训模式。
 
@@ -918,7 +898,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 (北宁报网）从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/vh.jpg?w=800&ssl=1&quality=75"></div>
 
 从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
@@ -952,7 +932,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 按照计划，12月12日18时30分将举行点火仪式，随后选手将在观众见证下通宵熬制高汤。决赛将于12月13日上午举行，并评选出各奖项优胜者。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/ct1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F12%2Fkt1.jpg&q=75"></div>
 
@@ -992,7 +972,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fgd.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdoan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/doan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt-copy-1.jpg&q=75"></div>
 
@@ -1008,7 +988,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 (北宁报网）12月9日上午，嘉莱省在瑶池站举行欢迎仪式，迎接乘坐越南南北包租旅游专列抵达的240名中国游客，并向游客献花、赠送礼品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fdl1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/dl1.jpg?w=800&ssl=1&quality=75"></div>
 
 乘坐越南南北包租旅游专列抵达嘉莱省的中国游客。
 
@@ -1040,7 +1020,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 (北宁报网）第35届世界脑力锦标赛于12月13日晚在越南圆满落幕。本届赛事共打破4项世界纪录，其中越南选手打破两项。越南代表队团体总分位列第三，较2025年排名上升一位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/tt2.jpg?w=800&ssl=1&quality=75"></div>
 
 经过三天激烈角逐，第35届世界脑力锦标赛（World Memory Championships - WMC 2026）于12月13日晚在越南圆满落幕。本届赛事共打破4项世界纪录，其中越南选手打破两项。越南代表队团体总分位列第三，较2025年排名上升一位。
 
@@ -1062,7 +1042,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fsk.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/sk.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越南队打破两项世界纪录 位居世界脑力锦标赛团体总分第三
 
@@ -1090,7 +1070,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Ftt.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fsk.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/sk.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt.jpg&q=75"></div>
 
@@ -1120,7 +1100,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fvh1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/vh1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Ftt.jpg&q=75"></div>
 
@@ -1150,9 +1130,27 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/vh.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/ct1.jpg?w=800&ssl=1&quality=75"></div>
+
+
+---
+### 苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义
+
+*2026-12-15*
+
+苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义
+
+2026年12月15日 星期二 16:32
+
+(北宁报网）应美国总统唐纳德·特朗普邀请，越共中央总书记、国家主席苏林将于12月12日至15日率领越南高级代表团赴美国出席二十国集团（G20）峰会并开展双边活动。
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/ct7.jpg?w=800&ssl=1&quality=40"></div>
+
+苏林总书记国家主席出席年峰会并在美国开展双边工作此访具有重大意义-postid460295.bbg
+
+標籤：苏林总书记、国家主席出席2026年G20峰会并在美国开展双边工作：此访具有重大意义
 
 
 ---
@@ -1408,7 +1406,7 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fgd.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fdoan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/doan-kieu-bao-tieu-bieu-dang-huong-tai-di-tich-quoc-gia-dac-biet-den-do.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：G20峰会：越南发挥作用、提升国家地位、负责任地参与国际事务
 
@@ -1442,7 +1440,7 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 在记者会上，针对记者提出关于《越美对等贸易协定》最新进展的提问，外交部发言人范秋姮表示，双方正加紧按规定完成相关技术和法律程序，以尽早签署并实施公平、平衡的对等贸易协定。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/kt.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt.jpg&q=35"></div>
 
@@ -1490,13 +1488,61 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 按访问日程，12月11日，国会主席陈青敏与国家杜马主席沃洛金将共同主持两国立法机构合作委员会第五次会议。会议将集中审查2025年9月河内第四次会议成果落实情况，交换解决困难、障碍措施，推动两国合作计划和项目落地落实。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/tt.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fdl1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/dl1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/10/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越南国会主席陈青敏与俄罗斯国家杜马主席维亚切斯拉夫·沃洛金举行会谈
+
+
+---
+### 越南数字基础设施加快向现代化、一体化发展
+
+*2026-12-11*
+
+越南数字基础设施加快向现代化、一体化发展
+
+(北宁报网）面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/kt.jpg?w=800&ssl=1&quality=75"></div>
+
+面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
+
+2026年，越南新一代电信基础设施建设持续取得积极进展。越南科学技术部电信局局长阮成忠表示，截至2026年9月，全国已建成并投入运营5G基站逾6.6万个，服务用户近2800万户，网络覆盖全国93.4%以上的人口和99.3%的在运营工业园区。越南移动互联网网速跻身全球前十，固定宽带网速位居全球第七。全国光纤网络总长度已超过130万公里，实现100%的乡、坊覆盖，并延伸至86%的家庭。
+
+与此同时，越南对Starlink低地球轨道（LEO）卫星互联网服务开展受控试点。该服务已获准试点并正式投入运营。阮成忠表示，Starlink将作为现有数字基础设施的补充，扩大偏远地区、边境地区和海岛的网络覆盖，并为防灾减灾和突发事件应急通信提供支持。
+
+海底光缆是国际数据传输的关键基础设施。随着云计算、人工智能（AI）和数据中心需求增长，新增海缆不仅能够扩大国际通信容量，还可增强网络冗余和备份能力。根据2024年国际海底光缆系统发展战略，越南计划到2030年新增10条海底光缆，将设计总容量提升至至少350 Tbps，并推动建设由越南企业自主掌控的海缆线路。
+
+目前，越南共有6条在役海底光缆，分别为AAG、IA、AAE-1、APG、ADC和SJC2，总容量约80 Tbps。其中，ADC和SJC2于2024—2025年间投入运营。12月1日，科学技术部部长武海军向Stavian高科技基础设施股份公司（Stavian Hightech）颁发海底通信电缆管道铺设许可证，批准该企业与合作伙伴建设MViSTA国际海底光缆系统。这是越南首家获准投资海底光缆基础设施的民营企业，有助于拓宽投资渠道、提升国际通信能力和网络稳定性。
+
+MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底光缆系统。Stavian Hightech负责投资建设越南海域内约815.6公里长的海缆段，连接分支点与位于胡志明市隆田乡安义的海缆登陆站。
+
+未来，越南将继续扩大国际通信连接能力，增强网络冗余和备份保障，提升连接质量，满足数据中心和高性能计算产业的发展需求，吸引大型科技企业投资。
+
+除通信传输网络外，数据中心和算力基础设施正成为越南数字生态系统的重要支柱。目前，越南共有42座面向公众提供服务的数据中心，均由越南企业掌控，设计总容量约373兆瓦（MW）。
+
+越南电信局副局长阮英疆表示，尽管这一规模与地区数字枢纽相比仍有差距，但较此前已有明显增长，目前约为新加坡的50%。
+
+越南目前已建立10座人工智能数据中心，涉及越南邮政电信集团（VNPT）、越南军队工业与电信集团（Viettel）及公安部国家数据中心等机构。此外，Vingroup集团和越南科学技术翰林院也在投资高性能计算基础设施。
+
+大型数据中心持续建设并投入运营，逐步集成先进技术、向绿色化标准迈进，为人工智能、云计算和高附加值数字服务发展提供支撑，有助于越南提升核心技术自主能力，深度融入全球科技价值链。
+
+在越南互联网协会近日举办的2026年越南互联网日（Vietnam Internet Day 2026）上，与会专家指出，越南应加大数据基础设施和安全AI算力基础设施投资，优化能源利用效率，同时完善AI治理机制，加强对跨境AI的监管，保护个人和企业数据。
+
+国内科技企业应发挥主导作用，加快AI核心技术研发与自主掌控，逐步开发越南语大型语言模型和通用AI平台，为民众、企业及国家机关提供服务。同时，应通过普及数字技能和AI基础知识，提升全民数字安全防护能力，构建负责任的人工智能素养。企业与监管机构还需加强协作，保护用户权益，特别是青少年和儿童，使其免受网络诈骗、身份冒充和虚假信息侵害。
+
+随着智能互联网和人工智能加速普及，数字基础设施建设不仅要实现高速、高质量连接，还必须兼顾网络安全、数据保护和用户信任。通过统筹推进通信网络扩容、数据中心建设、算力能力提升和安全保障体系完善，越南将加快构建现代化、一体化、安全可靠的数字基础设施体系，为科技创新、数字经济发展和国家竞争力提升奠定基础。(完)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F10%2Fkt.jpg&q=35"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct3.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct.jpg&q=75"></div>
+
+標籤：越南数字基础设施加快向现代化、一体化发展
 
 
 ---
@@ -1508,7 +1554,7 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 （北宁报网）12月8日上午，北宁市委常务委员会委员、市人民委员会副主席范文盛会见了以中国深圳市电子信息产业联合会副会长兼秘书长张革为团长的深圳市电子信息产业联合会代表团并举行工作会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct1-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/ct1-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
 范文盛先生介绍北宁市发展高科技工业的潜力和优势。
 
@@ -1516,7 +1562,7 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 在此次考察期间，代表团成员对越南市场电子元器件及配件的分销、物流服务和供应链以及生产企业的基础表现出浓厚的兴趣。从而加强合作，优化投资活动。代表团还希望了解北宁市电子技术生产业的配套产业、工业园区基础设施以及营商环境。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct2-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/ct2-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
 深圳市电子信息产业副会长张革在会上发言。
 
@@ -1524,7 +1570,7 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 范文盛先生代表北宁市领导欢迎深圳市电子信息产业联合会的此次访问，并重申北宁市目前已形成相对完整的电子工业生产生态系统，拥有三星、苹果等众多全球供应链上的大型企业。当地生产的产品种类繁多，涵盖电脑、手机、平板电脑、耳机以及服务于人工智能数据中心设备、服务器、冷却系统和光纤连接设备等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/ct-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
 范文盛先生向深圳市电子信息产业联合会和张革副会长赠送纪念品。
 
@@ -1536,7 +1582,7 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 会上，与会代表还讨论了北宁市吸引投资和支持投资的政策；深圳市电子信息产业联合会成员企业在构建和发展供应链方面的竞争优势；以及在电子商务和配套产业方面的合作，以帮助企业在国际化过程中优化效率。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/tt.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fkt1.jpg&q=75"></div>
 
@@ -1552,7 +1598,7 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 (北宁报网）2026年越南电子商务规模估计将突破370亿美元、增速超过20%，不断彰显其作为越南经济实现两位数增长目标重要引擎的作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
 2026年越南电子商务规模估计将突破370亿美元、增速超过20%，不断彰显其作为越南经济实现两位数增长目标重要引擎的作用。
 
@@ -1576,11 +1622,11 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 切实有效的对接与支持举措将在以“无距离电子商务”为主题的“2026年越南电子商务周（Online Friday 2026）”上得到具体落实。该系列活动的亮点包括聚焦无距离电子商务、数字内容及跨境电商出口的专题论坛、“电商诊所”（E-commerce Clinic）咨询专区，以及将于12月11日上午首次举办的“12·12国家电子商务日”响应仪式，有望为全行业的透明与可持续发展注入强劲动力。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/xh1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/ct1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fbi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/09/bi-thu-nguyen-hong-thai-tiep-chu-tich-singapo-7-chuan.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越南电子商务规模将突破370亿美元大关
 
@@ -1594,7 +1640,7 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 (北宁报网）越共中央政治局同意成立与隆城国际机场相结合的同奈市隆城经济特区，定位为科技创新、高科技产业、航空经济和航空金融中心，实行特殊、突破性机制和最高级别优惠政策，打造国际航空门户、物流枢纽及经济特区发展典范，为国家发展注入新动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt1-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/kt1-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
 越共中央政治局同意成立与隆城国际机场相结合的同奈市隆城经济特区，定位为科技创新、高科技产业、航空经济和航空金融中心，实行特殊、突破性机制和最高级别优惠政策，打造国际航空门户、物流枢纽及经济特区发展典范，为国家发展注入新动力。
 
@@ -1616,11 +1662,11 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 此外，该经济区建设须与巩固国防安全、维护社会秩序和安全相结合，并注重具有军民两用性质的项目和工程。对于实施过程中出现的超出权限范围的问题，同奈市委须及时汇总并向有关机关报告。(完)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fct-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/ct-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fgd.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/gd.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/kt-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：越共中央政治局同意成立隆城经济特区 打造国家发展新动力
 
@@ -1634,7 +1680,7 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 （北宁报网）据财政局的综合数据，今年前11个月北宁市境内预算收入约达67.34万亿越盾，超出北宁市人民委员会下达的年度预算收入13.9%，同比增长23.3%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/kt-copy-1.jpg?w=800&ssl=1&quality=75"></div>
 
 位与安风工业区的Samsung Electronics公司的生产线。
 
@@ -1644,46 +1690,10 @@ G20峰会：越南发挥作用、提升国家地位，负责任地参与国际�
 
 财政局负责人称，今年前11个月的预算收入结果显示，本市预算收入结构正朝着可持续方向转变,生产经营扮演主要角色。在今年最后一个月内，财政部门继续与有关单位配合核查税收来源并进行征收，同时与企业同行以保持预算收入增长势头。此外，财政部门也有效开展预算支出工作，加快公共投资资金拨付，为2027年注入动力。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fguo-hui-zhu-xi.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/guo-hui-zhu-xi.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/kt1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F08%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/08/kt.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：北宁市境内预算收入超出年度计划13.9%
-
-
----
-### 越南果蔬出口提速 力争突破100亿美元
-
-*2026-12-05*
-
-(北宁报网）据越南果蔬协会统计，2026年11月，越南果蔬出口额超过9.13亿美元，环比下降9.96%，但同比增长30.2%。2026年前十一月，果蔬出口总额超过92亿美元，同比增长18.6%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt.jpg&q=75"></div>
-
-越南安江省周富乡ANTESCO公司现代化冷冻芒果出口产品加工生产线。
-
-据越南果蔬协会统计，2026年11月，越南果蔬出口额超过9.13亿美元，环比下降9.96%，但同比增长30.2%。2026年前十一月，果蔬出口总额超过92亿美元，同比增长18.6%。
-
-果蔬进口额达近33亿美元，同比增长32.1%，实现贸易顺差逾59亿美元。在全球农产品市场持续波动、进口国不断提高产品质量、植物检疫、食品安全和溯源要求的背景下，这一成绩值得肯定。
-
-中国继续保持越南果蔬最大出口市场地位，其次为美国、日本、韩国和荷兰等。2026年前十月，越南对中国果蔬出口额超过54亿美元，同比增长20%；对美国出口额超过5.56亿美元，同比增长22%；对日本出口额超过2.94亿美元，同比增长12%。
-
-越南果蔬协会秘书长邓福元认为，得益于中国、亚洲、欧洲和美洲各国消费需求增长，今年最后几个月越南果蔬出口仍具有广阔的前景。
-
-增长动力主要来自热带水果需求的增加，特别是已形成出口供应链的产品。如果12月份继续保持这一增长势头，越南果蔬行业完全有望实现2026年出口额突破100亿美元的目标。
-
-从产品类别来看，榴莲出口规模继续位居全国首位。2026年前九月，榴莲出口额超过34.5亿美元，其中对中国出口约33亿美元。其次为火龙果、香蕉、椰子和芒果等。榴莲仍是出口的重要支柱，其他多种水果出口增长也展现出越南果蔬行业进一步丰富产品结构的潜力。
-
-在取得积极成果的同时，越南果蔬行业仍面临一些挑战，如部分产品对大型出口市场依赖较大、出口价格与投入成本不相匹配，以及原材料供应不稳定等。值得注意的是，许多果蔬产品的出口价格有所下降，或未能与投入成本的上涨幅度相匹配，直接影响企业和种植户的生产经营效益。
-
-越南同交出口食品股份公司（DOVECO）董事长丁高奎认为，2026年越南果蔬出口额有望达95亿至100亿美元。为拓展未来增长空间，须重点破解品种培育、原料产区建设和加工技术方面的瓶颈。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fdl1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fct3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fct.jpg&q=75"></div>
-
-標籤：越南果蔬出口提速 力争突破100亿美元

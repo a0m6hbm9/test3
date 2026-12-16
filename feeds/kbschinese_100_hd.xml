@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://world.kbs.co.kr/chinese/index.htm</id>
   <title><![CDATA[KBS World 韓國廣播公司中文新聞]]></title>
-  <updated>2026-12-16T10:56:19+00:00</updated>
+  <updated>2026-12-16T11:24:44+00:00</updated>
   <author>
     <name>KBS World 韓國廣播公司中文新聞</name>
   </author>
@@ -10,6 +10,23 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/world.kbs.co.kr.ico</icon>
   <subtitle>KBS World 韓國廣播公司中文新聞 自動轉載 ─ 授權：版權屬韓國廣播公司（KBS）及公眾</subtitle>
+  <entry>
+    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91568</id>
+    <title><![CDATA[韩国上月就业人数增加9.4万人 青年就业率创2020年以来新低]]></title>
+    <updated>2026-12-16T11:24:44+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国上月就业人数增加规模降至10万人以下，创近五个月来最低水平。青年就业率创近六年来同期最低水平。韩国国家数据处16日发布的11月就业动向显示，上月韩国就业总人数为2913.9万人，较去年同月增加9.4万人。就业人数增加规模从7月至10月连续四个月保 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&amp;ssl=1&amp;quality=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91568"/>
+    <summary><![CDATA[韩国国际广播电台报道：韩国上月就业人数增加规模降至10万人以下，创近五个月来最低水平。青年就业率创近六年来同期最低水平。韩国国家数据处16日发布的11月就业动向显示，上月韩国就业总人数为2913.9万人，较去年同月增加9.4万人。就业人数增加规模从7月至10月连续四个月保 ...]]></summary>
+    <published>2026-12-16T11:24:44+00:00</published>
+  </entry>
   <entry>
     <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91567</id>
     <title><![CDATA[李在明19日将在迈阿密与特朗普举行会谈 为就任总统以来第四次]]></title>
@@ -164,23 +181,6 @@
     <published>2026-12-15T15:26:44+00:00</published>
   </entry>
   <entry>
-    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91558</id>
-    <title><![CDATA[美国国务院发言人：特朗普不视同北韩对话为让步 美方维持北韩完全无核化政策]]></title>
-    <updated>2026-12-16T00:56:19.864785+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：美国国务院发言人汤米·皮戈特（Tommy Pigott）14日表示，特朗普政府维持北韩完全无核化政策，特朗普寻求与北韩国务委员长金正恩恢复对话的举动不应被视为“让步”。皮戈特当天在二十国集团领导人峰会举办地美国佛罗里达州迈阿密的特朗普国家多拉尔度假村内的国际 ...
-</p>
-<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&amp;ssl=1&amp;quality=75"/>
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91558"/>
-    <summary><![CDATA[韩国国际广播电台报道：美国国务院发言人汤米·皮戈特（Tommy Pigott）14日表示，特朗普政府维持北韩完全无核化政策，特朗普寻求与北韩国务委员长金正恩恢复对话的举动不应被视为“让步”。皮戈特当天在二十国集团领导人峰会举办地美国佛罗里达州迈阿密的特朗普国家多拉尔度假村内的国际 ...]]></summary>
-    <published>2026-12-15T15:05:27+00:00</published>
-  </entry>
-  <entry>
     <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91516</id>
     <title><![CDATA[北韩再次向东海发射弹道导弹 连续两天进行军事挑衅]]></title>
     <updated>2026-12-16T00:56:19.864785+00:00</updated>
@@ -232,10 +232,10 @@
     <published>2026-12-10T16:07:17+00:00</published>
   </entry>
   <entry>
-    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91557</id>
-    <title><![CDATA[韩国产业通商部长官金正官：美国或上调关税 须化解有关误解]]></title>
+    <id>https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91558</id>
+    <title><![CDATA[美国国务院发言人：特朗普不视同北韩对话为让步 美方维持北韩完全无核化政策]]></title>
     <updated>2026-12-16T00:56:19.864785+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国产业通商部长官金正官15日就美国可能进一步上调关税一事表示，美方的主张中有需要讨论的部分，也有存在误解的部分，这些问题需要得到解决。金正官当天上午赴美访问前在仁川国际机场对记者表示，对于美国贸易代表办公室（USTR）近期保留将关税上调至25%空间的做法， ...
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：美国国务院发言人汤米·皮戈特（Tommy Pigott）14日表示，特朗普政府维持北韩完全无核化政策，特朗普寻求与北韩国务委员长金正恩恢复对话的举动不应被视为“让步”。皮戈特当天在二十国集团领导人峰会举办地美国佛罗里达州迈阿密的特朗普国家多拉尔度假村内的国际 ...
 </p>
 <p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
 </p>
@@ -244,8 +244,8 @@
 </p>
 <p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://i3.wp.com/worldimg.kbs.co.kr/src/images/tmusic/261113092425_59.jpg?w=1200&amp;ssl=1&amp;quality=75"/>
 </p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91557"/>
-    <summary><![CDATA[韩国国际广播电台报道：韩国产业通商部长官金正官15日就美国可能进一步上调关税一事表示，美方的主张中有需要讨论的部分，也有存在误解的部分，这些问题需要得到解决。金正官当天上午赴美访问前在仁川国际机场对记者表示，对于美国贸易代表办公室（USTR）近期保留将关税上调至25%空间的做法， ...]]></summary>
-    <published>2026-12-15T14:43:48+00:00</published>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91558"/>
+    <summary><![CDATA[韩国国际广播电台报道：美国国务院发言人汤米·皮戈特（Tommy Pigott）14日表示，特朗普政府维持北韩完全无核化政策，特朗普寻求与北韩国务委员长金正恩恢复对话的举动不应被视为“让步”。皮戈特当天在二十国集团领导人峰会举办地美国佛罗里达州迈阿密的特朗普国家多拉尔度假村内的国际 ...]]></summary>
+    <published>2026-12-15T15:05:27+00:00</published>
   </entry>
 </feed>

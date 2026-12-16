@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-16T02:29:35+00:00</updated>
+  <updated>2026-12-16T02:41:30+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/australia-new-zealand-second-test-adelaide-when-how-to-watch/107506092</id>
+    <title><![CDATA[How to watch and follow the second Australia-New Zealand Test]]></title>
+    <updated>2026-12-16T02:41:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Australia and New Zealand are off to Adelaide for the second Test of a four-game series. Here's everything you need to know before the first ball.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/australia-new-zealand-second-test-adelaide-when-how-to-watch/107506092"/>
+    <summary><![CDATA[Australia and New Zealand are off to Adelaide for the second Test of a four-game series. Here's everything you need to know before the first ball.]]></summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-16T02:41:30+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/zeehan-pool-closed-chlorine-burn-bathing-suit-bleaching/107506562</id>
     <title><![CDATA[Pool shut after complaints of 'chemical burns' to kids and bleached swimmers]]></title>
@@ -26,7 +38,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/john-burdon-debbie-burdon-kylie-bazzo-fatal-mandurah-boat-crash/107506692</id>
-    <title><![CDATA[Breaking: Man re-arrested over boat crash that killed wife and AFL player's mother]]></title>
+    <title><![CDATA[Man re-arrested over boat crash that killed wife and AFL player's mother]]></title>
     <updated>2026-12-16T02:16:45+00:00</updated>
     <content type="html"><![CDATA[<p>A man who allegedly skippered a boat that crashed and killed his wife and her friend, the mother of a West Coast Eagles footballer, is re-arrested and charged with manslaughter two years after his trial was abandoned.
 </p>]]></content>
@@ -39,17 +51,18 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/nicky-winmar-guilty-strangling-ex-melbourne-court-vic/107506654</id>
-    <title><![CDATA[Breaking: Nicky Winmar guilty of strangling ex-girlfriend in Melbourne hotel room]]></title>
+    <title><![CDATA[Nicky Winmar guilty of strangling ex-girlfriend in Melbourne hotel room]]></title>
     <updated>2026-12-16T02:07:07+00:00</updated>
     <author>
       <name>Olivia Jenkins</name>
     </author>
-    <content type="html"><![CDATA[<p>Disgraced AFL great Nicky Winmar has been found guilty of strangling his ex-girlfriend during a drunken tirade in a hotel in Docklands last year.
+    <content type="html"><![CDATA[<p>Disgraced AFL great Nicky Winmar has been found guilty of strangling his ex-girlfriend during a drunken rage in a Docklands hotel last year.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/nicky-winmar-guilty-strangling-ex-melbourne-court-vic/107506654"/>
-    <summary><![CDATA[Disgraced AFL great Nicky Winmar has been found guilty of strangling his ex-girlfriend during a drunken tirade in a hotel in Docklands last year.]]></summary>
+    <summary><![CDATA[Disgraced AFL great Nicky Winmar has been found guilty of strangling his ex-girlfriend during a drunken rage in a Docklands hotel last year.]]></summary>
     <category term="Courts"/>
     <category term="Assault"/>
+    <category term="Domestic Violence"/>
     <published>2026-12-16T02:07:07+00:00</published>
   </entry>
   <entry>
@@ -68,7 +81,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/manslaughter-charges-new-zealand-pike-river-mining-disaster/107506394</id>
-    <title><![CDATA[Man faces 29 manslaughter charges over 2010 New Zealand mining disaster]]></title>
+    <title><![CDATA[Man to face manslaughter charges over one of NZ's worst industrial disasters]]></title>
     <updated>2026-12-16T01:47:14+00:00</updated>
     <content type="html"><![CDATA[<p>The man, who has not been named, was arrested overseas on Tuesday and is awaiting extradition to New Zealand, police say.
 </p>]]></content>
@@ -147,6 +160,7 @@
     <link href="https://www.abc.net.au/news/2026-12-16/firefighter-injured-in-goobarragandra-valley-blaze/107504782"/>
     <summary><![CDATA[A fire that broke out on Tuesday has scorched nearly 400 hectares east of Tumut, with one home and several outbuildings destroyed.]]></summary>
     <category term="Bushfires"/>
+    <category term="Public Emergencies"/>
     <published>2026-12-16T00:49:45+00:00</published>
   </entry>
   <entry>
@@ -249,7 +263,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/tas-fishermen-winched-to-safety-after-boat-strikes-rocks/107505430</id>
-    <title><![CDATA[Fishermen winched to safety after boat ends up wedged in cliff cave]]></title>
+    <title><![CDATA[Fishermen 'had to fight for their lives' after boat dashed against cliff]]></title>
     <updated>2026-12-16T00:04:31+00:00</updated>
     <author>
       <name>Monty Jacka</name>
@@ -363,16 +377,5 @@
     <category term="Community Organisations"/>
     <category term="Women"/>
     <published>2026-12-15T23:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/planes-clip-tails-new-york-jfk-airport-on-ground/107504658</id>
-    <title><![CDATA[Two planes clip tails on the ground at New York Airport]]></title>
-    <updated>2026-12-15T22:25:41+00:00</updated>
-    <content type="html"><![CDATA[<p>The Federal Aviation Authority is investigating if misty and rainy weather was a factor.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/planes-clip-tails-new-york-jfk-airport-on-ground/107504658"/>
-    <summary><![CDATA[The Federal Aviation Authority is investigating if misty and rainy weather was a factor.]]></summary>
-    <category term="Air Incidents"/>
-    <published>2026-12-15T22:25:41+00:00</published>
   </entry>
 </feed>

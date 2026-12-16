@@ -2,7 +2,7 @@
 
 *2026-12-16 10:30｜魏瑜嶙*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe849bb3f023989f7ef58e4958029f5000c8bcd81fcabb922ee1e9f9cc0f99f2b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄循财总理（中间）出席在美国迈阿密举行的二十国集团（G20）领导人峰会第二场全体会议，围绕能源与创新课题发言。右一为荷兰首相耶滕。 （数码发展及新闻部提供）"></div><p align="center"><em>黄循财总理（中间）出席在美国迈阿密举行的二十国集团（G20）领导人峰会第二场全体会议，围绕能源与创新课题发言。右一为荷兰首相耶滕。 （数码发展及新闻部提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe849bb3f023989f7ef58e4958029f5000c8bcd81fcabb922ee1e9f9cc0f99f2b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="黄循财总理（中）出席在美国迈阿密举行的二十国集团（G20）领导人峰会第二场全体会议，围绕能源与创新课题发言。右一为荷兰首相耶滕。 （数码发展及新闻部提供）"></div><p align="center"><em>黄循财总理（中）出席在美国迈阿密举行的二十国集团（G20）领导人峰会第二场全体会议，围绕能源与创新课题发言。右一为荷兰首相耶滕。 （数码发展及新闻部提供）</em></p>
 
 尽管 人工智能 发展迅速，本地企业仍未充分利用这项科技来创造新商机和提高营收。 黄循财 总理强调，我国必须加速采用这项技术促进生产力与经济增长，进而改善人民生活。
 
@@ -12,7 +12,7 @@
 
 “但同样值得关注的是，现有AI技术的应用速度仍不够快，未能充分发挥AI创造价值、提升生产力、促进经济增长和改善人民生活的潜力。”
 
-谈到企业，黄总理指出，企业若能运用AI推动业务转型，将可以释放更大的潜力。这不仅是为了削减成本、精简人力，更是为了扩大营收规模、开辟新业务，以及增加收入。而这也是政府正大力推动的方向。
+谈到企业，黄总理指出，企业若能运用AI推动业务转型，将可以释放更大的潜力。这不仅是为了削减成本、精简人力，更是为了扩大营收规模、开辟新业务，以及增加收入。这也是政府正大力推动的方向。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ace9119a5b272af0e6490a2949a02195607b80b90339d9f4aa9093765ed2965&q=75" alt="G20峰会场边 黄循财总理与多名外国领导人展开双边会晤"></div><p align="center"><em>G20峰会场边 黄循财总理与多名外国领导人展开双边会晤</em></p>
 
@@ -28,7 +28,7 @@
 
 主持这场全体会议的美国总统 特朗普 ，在黄总理结束发言后说：“新加坡不会犯错。你刚才说，我们在推进过程中会犯错，这么说很好，但我不得不说，新加坡不会犯错。”
 
-黄总理也在峰会举行第二天会见了德国总理 默茨 和英国首相伯纳姆，并已结束访美行程。
+黄总理也在峰会举行第二天会见德国总理 默茨 和英国首相伯纳姆，并已结束访美行程。
 
 他事后在脸书发文说：“作为一个小型开放的经济体，世界发生的事都会影响新加坡。我国长期受邀出席G20峰会，未来也会继续尽一分力，与各方寻求共识、应对共同挑战，加强国际合作。”
 
@@ -42,9 +42,9 @@
 
 租车走私漏税烟和电子烟 21岁马国男子关卡被捕
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F53b0052d5dc284ebd107d43b43808a3e8912add2f39cc04555c495422615c7c1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="当局发布的照片显示，红色汽车的后车厢有两个箱子和多条香烟，备用轮胎隔层则塞满五颜六色的电子烟及相关配件。起获的物品摆放出来时，六张长桌摆满了上述物品。 （新加坡移民与关卡局脸书）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F53b0052d5dc284ebd107d43b43808a3e8912add2f39cc04555c495422615c7c1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="当局发布的照片显示，红色汽车的后车厢有两个箱子和多条香烟，备用轮胎隔层则塞满五颜六色的电子烟及相关配件。起获的物品摆放出来时，六张长桌摆满上述物品。 （新加坡移民与关卡局脸书）"></div>
 
-当局发布的照片显示，红色汽车的后车厢有两个箱子和多条香烟，备用轮胎隔层则塞满五颜六色的电子烟及相关配件。起获的物品摆放出来时，六张长桌摆满了上述物品。 （新加坡移民与关卡局脸书）
+当局发布的照片显示，红色汽车的后车厢有两个箱子和多条香烟，备用轮胎隔层则塞满五颜六色的电子烟及相关配件。起获的物品摆放出来时，六张长桌摆满上述物品。 （新加坡移民与关卡局脸书）
 
 六张长桌摆得满满当当，尽是五颜六色的电子烟和相关配件，以及一条条漏税香烟。驾驶租赁汽车试图载“货”入境，21岁马来西亚籍男子在兀兰关卡被捕。
 
@@ -52,7 +52,7 @@
 
 关卡人员当时对一辆马来西亚注册的租赁汽车进行检查，结果在后车厢发现150条漏税香烟，并在备用轮胎隔层内查获超过800个电子烟及600多个相关配件。
 
-当局发布的照片显示，红色汽车的后车厢有两个箱子和多条香烟，备用轮胎隔层则塞满五颜六色的电子烟及相关配件。起获的物品摆放出来时，六张长桌摆满了上述物品。
+当局发布的照片显示，红色汽车的后车厢有两个箱子和多条香烟，备用轮胎隔层则塞满五颜六色的电子烟及相关配件。起获的物品摆放出来时，六张长桌摆满上述物品。
 
 驾驶汽车的21岁马来西亚籍男子当场被捕，起获的物品及嫌犯已移交新加坡关税局和卫生科学局进一步调查。
 
@@ -68,7 +68,9 @@
 
 聊天语气、表情包与平常无异 “哥哥”竟是骗子
 
-標籤：民生民声、移民与关卡局、兀兰关卡、漏税烟、电子烟、走私
+黄循财总理美国G20发言：须加速用AI促增长 改善人民生活
+
+標籤：民生民声、移民与关卡局、兀兰关卡、漏税烟、电子烟、走私、漏税香烟
 
 
 ---
@@ -406,33 +408,33 @@
 
 
 ---
-### G20峰会落幕 特朗普为习近平设私人晚宴
+### 特朗普为习近平设私人晚宴 持续近三小时
 
 *2026-12-16 10:29｜联合早报*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F80a9d7122526439f5b00f4cb118fb596e06e1fd815603d45b7790bf3924712df%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="在美国迈阿密举行的二十国集团（G20）峰会结束后，美国总统特朗普当地时间星期二（12月15日）晚设私人晚宴款待中国国家主席习近平。习近平抵达多拉尔度假村参加晚宴时，受到特朗普迎接。 （路透社）"></div><p align="center"><em>在美国迈阿密举行的二十国集团（G20）峰会结束后，美国总统特朗普当地时间星期二（12月15日）晚设私人晚宴款待中国国家主席习近平。习近平抵达多拉尔度假村参加晚宴时，受到特朗普迎接。 （路透社）</em></p>
 
-在美国迈阿密举行的二十国集团（G20）峰会结束后，美国总统特朗普当地时间星期二（12月15日）晚设私人晚宴款待中国国家主席习近平。
+在美国迈阿密举行的二十国集团（G20）峰会结束后，美国总统特朗普当地时间星期二（12月15日）晚设私人晚宴款待中国国家主席习近平。晚宴持续近三个小时后结束。
 
 据彭博社报道，当习近平抵达多拉尔度假村参加晚宴时，特朗普热情迎接习近平，拍了拍他的后背，并称他为“我的朋友”。
 
-此次G20峰会是两人今年的第四次双边会晤，如此频繁的高层外交接触凸显特朗普及其幕僚如何将美中关系置于优先地位，这一点在他的出访日程中也有所体现。特朗普此前在5月对中国进行国事访问，并于9月在白宫接待习近平夫妇 。上个月，两人又在中国深圳再次会面。预计此次G20将是他们今年的最后一次会晤。
+此次G20峰会是两人今年的第四次双边会晤，如此频繁的高层外交接触，凸显特朗普及其幕僚如何将美中关系置于优先地位，这一点在他的出访日程中也有所体现。特朗普此前在5月对中国进行国事访问，并于9月在白宫接待习近平夫妇 。上个月，两人又在中国深圳再次会面。预计此次G20将是他们今年的最后一次会晤。
 
 在G20峰会期间，习近平经常出现在特朗普身旁。星期一（12月14日）的集体合影中，习近平站在特朗普身侧；随后在峰会两天的全体会议上，他都坐在特朗普旁边。星期一的G20晚宴上，习近平也坐在特朗普身旁。
 
-尽管两人都试图展现出融洽，但美中关系仍高度紧张，包括在贸易、台湾和人工智能等问题上。
+尽管两人都试图展现出融洽，但美中关系仍高度紧张，包括在贸易、台湾和人工智能（AI）等问题上。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb&q=75" alt="G20领导人大合影暗藏玄机 特朗普让习近平成全场焦点"></div><p align="center"><em>G20领导人大合影暗藏玄机 特朗普让习近平成全场焦点</em></p>
 
-美国晶片巨头英伟达首席执行官黄仁勋与一名据称是中国间谍的人士之间的关系，令外界更加关注美中两国之间的间谍活动，以及双方在人工智能和技术进步领域争夺主导地位的竞争。
+美国晶片巨头英伟达首席执行官黄仁勋与一名据称是中国间谍的人士之间的关系，令外界更加关注美中两国之间的间谍活动，以及双方在AI和技术进步领域争夺主导地位的竞争。
 
-特朗普在晚宴前称，他将与习近平讨论人工智能领域的潜在护栏措施，暗示希望任何新增安全保障措施都由双方共同实施。若采取此类措施，将标志着特朗普的立场发生重大转变，因为他长期以来一直反对对AI施加严格限制。
+特朗普在晚宴前称，他将与习近平讨论AI领域的潜在护栏措施，暗示希望任何新增安全保障措施都由双方共同实施。若采取此类措施，将标志着特朗普的立场发生重大转变，因为他长期以来一直反对对AI施加严格限制。
 
-此次晚宴的另一大焦点是可能延长贸易休战协议，目前的协议将于1月10日到期。根据协议，美国暂停对中国加征超高额关税，在2025年双方针锋相对的贸易升级引发市场动荡后，维持了局势稳定。如果北京同意延期，将继续暂停对稀土金属的出口管制，并增加农产品采购。
+此次晚宴的另一大焦点是可能延长贸易休战协议，目前的协议将于1月10日到期。根据协议，美国暂停对中国加征超高额关税，在2025年双方针锋相对的贸易战引发市场动荡后，维持了局势稳定。如果北京同意延期，将继续暂停对稀土金属的出口管制，并增加农产品采购。
 
 特朗普上周称，贸易休战协议将延长，但未透露具体细节，但指中国将购买更多大豆以及此前承诺采购的其他产品。
 
-星期一的G20峰会凸显了双方的贸易分歧。特朗普盛赞“关税及其他措施”对美国经济产生的积极影响。坐在他身旁的习近平在发言中则说：“保护主义保护不出新产业、新就业，也保护不出竞争力。贸易畅通对全球经济‘肌体’健康至关重要。”
+星期一的G20峰会凸显了双方的贸易分歧。特朗普盛赞“关税及其他措施”对美国经济产生的积极影响。坐在他身旁的习近平发言时则说：“保护主义保护不出新产业、新就业，也保护不出竞争力。贸易畅通对全球经济‘肌体’健康至关重要。”
 
 北京还威胁要对美国国会正在审议的法案进行报复。这项法案将对英伟达等公司实施新的出口管制，限制向中国出售人工智能晶片和设备。此外，两国在执行此前达成的稀土协议方面也存在分歧。
 
@@ -446,9 +448,11 @@
 
 *2026-12-16 10:27｜联合早报*
 
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c40dfeca99bd870b009ff974e3bd069c292807ba700511b5d2b1ae8a3da38a5?w=800&ssl=1&quality=75" alt="中国国家主席习近平（左）当地时间星期二（12月15日）在二十国集团（G20）领导人迈阿密峰会第三阶段会议发表讲话，聚焦创新议题。 （法新社）"></div><p align="center"><em>中国国家主席习近平（左）当地时间星期二（12月15日）在二十国集团（G20）领导人迈阿密峰会第三阶段会议发表讲话，聚焦创新议题。 （法新社）</em></p>
+
 中国国家主席习近平强调，不管是人工智能（AI）还是超级智能（SI），都应该秉持以人为本、向上向善理念，确保其始终成为人类的可控可信工具，始终有利于生产力发展和社会进步，始终有利于提高人民生活水平，始终有利于世界和平稳定。
 
-二十国集团（G20）领导人迈阿密峰会第三阶段会议，当地时间星期二（12月15日）在美国佛罗里达州迈阿密西郊的特朗普国家多拉尔高尔夫度假村（Trump National Doral Miami） 举行。新华社发布习近平会上的讲话全文，聚焦创新议题
+二十国集团（G20）领导人迈阿密峰会第三阶段会议，当地时间星期二（12月15日）在美国佛罗里达州迈阿密西郊的特朗普国家多拉尔高尔夫度假村（Trump National Doral Miami） 举行。新华社发布习近平会上的讲话全文，聚焦创新议题。
 
 习近平指出，当前世界百年变局加速演进，科技创新和产业创新方兴未艾，世界发展格局深刻调整。引领创新向有利于全人类的方向发展，这是各国的共同责任。
 
@@ -482,15 +486,15 @@
 
 韩国总统李在明在美国迈阿密举行的二十国集团（G20）峰会期间，与中国国家主席习近平单独会面约16分钟。李在明会后称，韩中两国作为近邻，能够如此频繁会晤、坦诚交流，是两国关系全面恢复的重要成果。
 
-韩联社引述韩国总统府青瓦台报道，李在明当地时间星期二（12月15日）同习近平单独会面时，首先就中国甘肃省本周地震造成人员伤亡向习近平表示慰问，并就韩中关系、韩半岛局势等交换意见。这是两国领导人时隔约一个月再次会面。
+韩联社引述韩国总统府青瓦台报道，李在明当地时间星期二（12月15日）同习近平单独会面时，首先就中国甘肃省本周地震造成人员伤亡向习近平表示慰问，并就韩中关系、朝鲜半岛局势等交换意见。这是两国领导人时隔约一个月再次会面。
 
 李在明指出，自上月深圳会谈以来，韩中关系持续向好，应不断改善两国民众对彼此的认知，为双边关系发展营造良好的民意氛围。
 
-李在明称，维护韩半岛及东北亚地区和平稳定对韩中关系持续发展至关重要，希望中国继续为实现半岛和平共处发挥建设性作用。
+李在明称，维护朝鲜半岛及东北亚地区和平稳定对韩中关系持续发展至关重要，希望中国继续为实现半岛和平共处发挥建设性作用。
 
 报道称，双方一致同意以明年韩中建交35周年为契机，进一步加强各领域交流，推动双边关系迈上新台阶。
 
-李在明会后在社媒X发文称，当前韩半岛周边主要国家间对话日益活跃，正是推动半岛局势向好发展的良机。他还说，韩中两国作为近邻，能够如此频繁会晤、坦诚交流，是两国关系全面恢复的重要成果。
+李在明会后在社媒X发文称，当前朝鲜半岛周边主要国家间对话日益活跃，正是推动半岛局势向好发展的良机。他还说，韩中两国作为近邻，能够如此频繁会晤、坦诚交流，是两国关系全面恢复的重要成果。
 
 李在明写道：“即使经常见面，话题也总是很多，总觉得时间过得很快。期待下次相见时，能继续今天未尽的谈话。”
 
@@ -528,7 +532,7 @@
 
 *2026-12-16 09:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff992d13ce7aac8f61d5c3185ade828c75e0f56fbe7ab3ea4ac944eb0f9e7dd77%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本首相高市早苗（右三）当地时间星期一（12月14日）在首日全体会议召开前，探身向中国国家主席习近平（右一）握手打招呼。据报道，她也就中国甘肃省刚发生地震造成多人遇难表达了慰问。 （法新社）"></div><p align="center"><em>日本首相高市早苗（右三）当地时间星期一（12月14日）在首日全体会议召开前，探身向中国国家主席习近平（右一）握手打招呼。据报道，她也就中国甘肃省刚发生地震造成多人遇难表达了慰问。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2ce8d803de865def8f51c0be29547d7491eeab533a911e1b2bef1fc4b3cfabd6?w=800&ssl=1&quality=75" alt="中国国家主席习近平（右一背对镜头者）和日本首相高市早苗（右二），当地时间星期二（12月15日）在二十国集团（G20）峰会间隙交谈了约90秒。这是去年11月高市发表“台湾有事论”、导致中日关系跌入低谷以来，两国领导人持续时间最长的一次公开交谈。右三是中国外长王毅。 （CNBC直播视频截图）"></div><p align="center"><em>中国国家主席习近平（右一背对镜头者）和日本首相高市早苗（右二），当地时间星期二（12月15日）在二十国集团（G20）峰会间隙交谈了约90秒。这是去年11月高市发表“台湾有事论”、导致中日关系跌入低谷以来，两国领导人持续时间最长的一次公开交谈。右三是中国外长王毅。 （CNBC直播视频截图）</em></p>
 
 中国国家主席习近平和日本首相高市早苗，本周在二十国集团（G20）峰会间隙交谈了约90秒。这是去年11月高市发表“台湾有事论”、导致中日关系跌入低谷以来，两国领导人持续时间最长的一次公开交谈。
 
@@ -538,7 +542,7 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 共同社引述高市在迈阿密举行的、面向日本国内外记者的记者会上透露，她与习近平就中国甘肃省发生的地震进行了交谈。高市询问是否需要日本提供援助，习近平对日方的慰问表示感谢，并介绍了灾害应对情况。
 
-中国甘肃省会宁县星期一（14日）清晨发生地震，造成62人遇难。高市早苗说：“今天上午在全体会议开始前，我询问了地震救援工作的进展和当前灾情，并询问中方是否需要日本提供援助。”
+中国甘肃省会宁县星期一（14日）清晨发生5.8级地震，造成62人遇难。高市早苗说：“今天上午在全体会议开始前，我询问了地震救援工作的进展和当前灾情，并询问中方是否需要日本提供援助。”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa572d75cde0c95dd7ae21a98fe5b9abf68626394bfcce499cc333bd8f685e561&q=75" alt="高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满"></div><p align="center"><em>高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满</em></p>
 
@@ -1020,7 +1024,7 @@ G20领导人迈阿密峰会第二阶段会议，当地时间星期二（12月15�
 
 彭博社分析，伯纳姆到迈阿密与会，是为了要让国际社会听到他对俄罗斯发动俄乌战争的批评。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5970ff66bd6e96bd41d36533b446785e4fadc25c53038cbd0fdcfedd9b6d72cb&q=75" alt="G20多国领袖吁监管AI 英国拟促中美达成安全协议"></div><p align="center"><em>G20多国领袖吁监管AI 英国拟促中美达成安全协议</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5970ff66bd6e96bd41d36533b446785e4fadc25c53038cbd0fdcfedd9b6d72cb?w=800&ssl=1&quality=75" alt="G20多国领袖吁监管AI 英国拟促中美达成安全协议"></div><p align="center"><em>G20多国领袖吁监管AI 英国拟促中美达成安全协议</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac074e850146580b5c45b441af170f5f1454ef24f25e0c06c8e7503469bb19fd&q=75" alt="G20公报草案脚注藏玄机 采用特朗普偏好的“超级智能”"></div><p align="center"><em>G20公报草案脚注藏玄机 采用特朗普偏好的“超级智能”</em></p>
 
@@ -1798,11 +1802,45 @@ BMKG官员阿尔达塞纳在记者会上说，预计印尼大部分地区2027年
 
 
 ---
+### 明年NBA全明星赛 沿用美国队对世界队赛制
+
+*2026-12-16 10:57｜联合早报*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/106f83b600251172b36dff699a82cd1c29ab2ef7124cbab620e4b3d20ddf22d2?w=800&ssl=1&quality=75" alt="灰狼的球星爱德华兹在本赛季荣膺新赛制全星赛的最有价值球员奖项。 （路透社）"></div><p align="center"><em>灰狼的球星爱德华兹在本赛季荣膺新赛制全星赛的最有价值球员奖项。 （路透社）</em></p>
+
+（菲尼克斯综合电）美国职业篮球赛（NBA）全明星赛将再次上演“美国队对世界队”的对决。
+
+NBA星期二（12月15日）证实，2027年全明星赛将沿用2026年广受好评的赛制，由两支美国球员组成的球队和一支国际球员队展开循环赛。
+
+本届赛事将于明年2月21日在菲尼克斯举行，并重返美国的黄金时段，于美国东部时间晚上8时（新加坡时间22日上午）开打。赛事将由美国全国广播公司（NBC）转播；此前，NBC为配合2026年冬奥会的转播安排，曾将2026年全明星赛移出黄金时段。
+
+NBA总裁萧华（Silver）早在11月前往迈阿密宣布迈阿密热浪（Miami Heat）将主办2028年全明星周末时，便已透露继续采用这一赛制，但目前尚不清楚赛制会否在2028年继续沿用。
+
+萧华说：“至少目前来看，大家普遍认为，改用‘美国队对世界队’的赛制是球员们喜欢的，而且或许更重要的是，我们的球迷也对此非常投入。”
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/72fc8a16fa0015882c7f0edfffc91676f88f13c92357282d81b2b599cedcc7de?w=800&ssl=1&quality=75" alt="文班亚马率马刺逆转快艇 走出NBA杯决赛失利阴影"></div><p align="center"><em>文班亚马率马刺逆转快艇 走出NBA杯决赛失利阴影</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/964109de83cfb7d8f0ee4e214aef55a965483ab04982986ce63ae1c9b35ee23b?w=800&ssl=1&quality=75" alt="球星云集仍不敌残阵魔术 76人吞NBA四连败丢东部榜首"></div><p align="center"><em>球星云集仍不敌残阵魔术 76人吞NBA四连败丢东部榜首</em></p>
+
+2026年全明星赛为萧华带来他多年来一直期盼的竞争强度。此前，他与联赛对缺乏防守、对观众吸引力有限的表演赛感到厌倦，在采用“美国队对世界队”模式前，曾多次尝试调整全明星赛制。
+
+根据赛制，三支球队将先进行循环赛，排名前两位的球队晋级决赛。所有比赛时长均为12分钟，相当于NBA单节比赛的长度。
+
+球迷、球员、媒体和教练的投票先决定24人的全明星初步名单，东、西部不分场上位置各选出12人。其中，首发球员由球迷、球员和媒体票选产生，替补球员则由NBA各队主教练选出。
+
+这项赛制要求阵容中包含16名美国球员和八名国际球员。如果票选结果未能形成这一比例，萧华将额外增补球员。这一人员比例大致反映了目前NBA的球员构成——约三分之二球员来自美国，其余三分之一来自世界各地。
+
+此外，NBA也在星期二宣布，定于明年2月19日在菲尼克斯举行的新秀挑战赛（Rising Stars Game），将由10名一年级新秀对阵10名二年级球员，比赛时长为40分钟。参赛阵容将由NBA各队助理教练选出。
+
+標籤：美国职业篮球赛、NBA
+
+
+---
 ### 高球水球马术地位受威胁 18项目争夺奥运席位
 
 *2026-12-16 10:17｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F31ca8b90aa612184a23cfdf371e489761ddbc49e085aac4078fca06ceec41a9d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="以主席柯丝蒂为首的国际奥委会认为奥运项目要反映出年轻一代的价值观。 （路透社）"></div><p align="center"><em>以主席柯丝蒂为首的国际奥委会认为奥运项目要反映出年轻一代的价值观。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/31ca8b90aa612184a23cfdf371e489761ddbc49e085aac4078fca06ceec41a9d?w=800&ssl=1&quality=75" alt="以主席柯丝蒂为首的国际奥委会认为奥运项目要反映出年轻一代的价值观。 （路透社）"></div><p align="center"><em>以主席柯丝蒂为首的国际奥委会认为奥运项目要反映出年轻一代的价值观。 （路透社）</em></p>
 
 （洛桑法新电）九个奥运分项星期三（12月16日）接获通知，它们在2032年布里斯班奥运会的席位面临威胁，并将与另外九个潜在新晋项目进行“综合比较”。
 
@@ -1814,9 +1852,9 @@ BMKG官员阿尔达塞纳在记者会上说，预计印尼大部分地区2027年
 
 国际奥委会发表声明指出，评估过程侧重于全球吸引力，这项指标占每个分项总评分的60%；“成本与运作复杂性”以及“运动员参与度”则各占20%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F68c798e6d2174083788d31b4b5842f14a5ffe3efd3d95d030d0b5fc1faae1e2d&q=75" alt="欧盟对俄运动员实施制裁 加剧国际体育界危机"></div><p align="center"><em>欧盟对俄运动员实施制裁 加剧国际体育界危机</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/68c798e6d2174083788d31b4b5842f14a5ffe3efd3d95d030d0b5fc1faae1e2d?w=800&ssl=1&quality=75" alt="欧盟对俄运动员实施制裁 加剧国际体育界危机"></div><p align="center"><em>欧盟对俄运动员实施制裁 加剧国际体育界危机</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F489ba2c8a8a0c44314fbea01e10a29eaaf8098717d00dd0c19367c1078c3fe58&q=75" alt="洛杉矶奥运员工代表团赴瑞士会谈 促改善待遇并发罢工警告"></div><p align="center"><em>洛杉矶奥运员工代表团赴瑞士会谈 促改善待遇并发罢工警告</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/489ba2c8a8a0c44314fbea01e10a29eaaf8098717d00dd0c19367c1078c3fe58?w=800&ssl=1&quality=75" alt="洛杉矶奥运员工代表团赴瑞士会谈 促改善待遇并发罢工警告"></div><p align="center"><em>洛杉矶奥运员工代表团赴瑞士会谈 促改善待遇并发罢工警告</em></p>
 
 2032年布里斯班奥运会将设有47个大项（定义为需要专用场馆的项目），在 2028年洛杉矶奥运会 扩增至52项后，重新回到 2024年巴黎奥运会 的规模。
 
@@ -1858,7 +1896,7 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 *2026-12-16 09:51｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0443da55c3de49102457ed3ad74f0fadd05a8cbf6b1ac1b5d981390dc434493d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="威廉王子（右）对英超联赛财政规则为他所支持的球会维拉带来的负面影响表示不满，并声称这些规则已经不合时宜。 （路透社）"></div><p align="center"><em>威廉王子（右）对英超联赛财政规则为他所支持的球会维拉带来的负面影响表示不满，并声称这些规则已经不合时宜。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0443da55c3de49102457ed3ad74f0fadd05a8cbf6b1ac1b5d981390dc434493d?w=800&ssl=1&quality=75" alt="威廉王子（右）对英超联赛财政规则为他所支持的球会维拉带来的负面影响表示不满，并声称这些规则已经不合时宜。 （路透社）"></div><p align="center"><em>威廉王子（右）对英超联赛财政规则为他所支持的球会维拉带来的负面影响表示不满，并声称这些规则已经不合时宜。 （路透社）</em></p>
 
 （伦敦法新电）威廉王子对 英超联赛 财政规则给阿斯顿维拉（Aston Villa）造成的影响感到沮丧，并声称这些规则已经“不合时宜”。
 
@@ -1870,9 +1908,9 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 作为英格兰足球总会赞助人及维拉铁杆球迷，威廉王子希望能作出改变，以让各支球队能够持续与英超既有的超级豪门展开竞争。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2bdf83008adf45468dfa7bae75dae060a63cc086ce87038323feb27ea8e37280&q=75" alt="曼市财务违规上诉案 星期一伦敦开审"></div><p align="center"><em>曼市财务违规上诉案 星期一伦敦开审</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2bdf83008adf45468dfa7bae75dae060a63cc086ce87038323feb27ea8e37280?w=800&ssl=1&quality=75" alt="曼市财务违规上诉案 星期一伦敦开审"></div><p align="center"><em>曼市财务违规上诉案 星期一伦敦开审</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c53183bb1d685190b659f598fd66bbc4eb7d9e3cc07cc0f1bc99727a16783b8&q=75" alt="卷入曼市财务丑闻 英首相受促公开与球会老板往来"></div><p align="center"><em>卷入曼市财务丑闻 英首相受促公开与球会老板往来</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c53183bb1d685190b659f598fd66bbc4eb7d9e3cc07cc0f1bc99727a16783b8?w=800&ssl=1&quality=75" alt="卷入曼市财务丑闻 英首相受促公开与球会老板往来"></div><p align="center"><em>卷入曼市财务丑闻 英首相受促公开与球会老板往来</em></p>
 
 他在《Claret and Blue》播客节目中说：“我和你们大家有着同样的感受，我对这些规则感到沮丧，我认为它们并不适用于所有球会，已经不合时宜。
 
@@ -1898,7 +1936,7 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 *2026-12-16 09:29｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac7c1c07523a4e11a99455daba97ec56e74a87b63e2b5973cebdbdcb656c0594%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="阿尔及利亚拳手伊曼内击败对手后振臂欢呼庆祝。 （法新社）"></div><p align="center"><em>阿尔及利亚拳手伊曼内击败对手后振臂欢呼庆祝。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ac7c1c07523a4e11a99455daba97ec56e74a87b63e2b5973cebdbdcb656c0594?w=800&ssl=1&quality=75" alt="阿尔及利亚拳手伊曼内击败对手后振臂欢呼庆祝。 （法新社）"></div><p align="center"><em>阿尔及利亚拳手伊曼内击败对手后振臂欢呼庆祝。 （法新社）</em></p>
 
 （巴黎路透电）伊曼内·凯利夫（Imane Khelif）星期二（12月15日）重返拳台，在巴黎击败法国选手埃尔莎·埃马特（Elsa Hemat）；这是她两年前在法国首都顶着性别资格争议赢得奥运会次中量级冠军以来的首场比赛。
 
@@ -1910,9 +1948,9 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 此前从未在比赛中被击倒过的埃尔莎展现出顽强韧性，一直顶住伊曼内的进攻直到最后几秒，但当裁判介入终止比赛时，难掩沮丧神态。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb215ce1bf3ef57694c2b0da10aa51d18be1a9a12a508f75f832e7df3b4c61736&q=75" alt="拳击世锦赛强制性别检测 中华台北奥运冠军林郁婷未获答复弃赛"></div><p align="center"><em>拳击世锦赛强制性别检测 中华台北奥运冠军林郁婷未获答复弃赛</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b215ce1bf3ef57694c2b0da10aa51d18be1a9a12a508f75f832e7df3b4c61736?w=800&ssl=1&quality=75" alt="拳击世锦赛强制性别检测 中华台北奥运冠军林郁婷未获答复弃赛"></div><p align="center"><em>拳击世锦赛强制性别检测 中华台北奥运冠军林郁婷未获答复弃赛</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffd87c99a24730c0206586305be8c9421ac5a3e9c1ef005e9ef081665a50f8fb0&q=75" alt="【奥运会】击败中国选手 阿尔及利亚女拳手伊曼内夺金"></div><p align="center"><em>【奥运会】击败中国选手 阿尔及利亚女拳手伊曼内夺金</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fd87c99a24730c0206586305be8c9421ac5a3e9c1ef005e9ef081665a50f8fb0?w=800&ssl=1&quality=75" alt="【奥运会】击败中国选手 阿尔及利亚女拳手伊曼内夺金"></div><p align="center"><em>【奥运会】击败中国选手 阿尔及利亚女拳手伊曼内夺金</em></p>
 
 伊曼内开场时戴着兜帽、伴随阿尔及利亚饶舌歌手Tif的音乐步入拳台，激起场边包括不少家乡观众的热烈欢呼。
 
@@ -1932,7 +1970,7 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 *2026-12-16 09:29｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff3652188e0658dee4e4a2fa802b5e1c9650834a03fa5f430903a09c0bc4e56e8%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="尽管曼市本仗做出八处轮换，奥赖利（右二蓝衣）仍在开赛不久便头球破门，早早为比赛奠定基调，开启一场5比0的大胜。 （路透社）"></div><p align="center"><em>尽管曼市本仗做出八处轮换，奥赖利（右二蓝衣）仍在开赛不久便头球破门，早早为比赛奠定基调，开启一场5比0的大胜。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f3652188e0658dee4e4a2fa802b5e1c9650834a03fa5f430903a09c0bc4e56e8?w=800&ssl=1&quality=75" alt="尽管曼市本仗做出八处轮换，奥赖利（右二蓝衣）仍在开赛不久便头球破门，早早为比赛奠定基调，开启一场5比0的大胜。 （路透社）"></div><p align="center"><em>尽管曼市本仗做出八处轮换，奥赖利（右二蓝衣）仍在开赛不久便头球破门，早早为比赛奠定基调，开启一场5比0的大胜。 （路透社）</em></p>
 
 （曼彻斯特综合电）卫冕冠军 曼市 （Manchester City）于新加坡时间星期三（12月16日）凌晨在英格兰联赛杯复赛中，以5比0横扫大部分时间以10人应战的布拉德福德（Bradford），轻松晋级半决赛。
 
@@ -1944,9 +1982,9 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 里科·刘易斯（Rico Lewis）上半场扩大比分后，阿伊特—努里（Ait-Nouri）和切尔基（Cherki）在下半场先后破门，加上吉莱斯菲（Gillesphey）自摆乌龙，助曼市锁定5比0的胜局。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33957d53b4794fbec587004760070ee985659205316f0380581350fb99efd3d6&q=75" alt="西媒：曼市或面临重罚 哈兰德团队为明年潜在转会做准备"></div><p align="center"><em>西媒：曼市或面临重罚 哈兰德团队为明年潜在转会做准备</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/33957d53b4794fbec587004760070ee985659205316f0380581350fb99efd3d6?w=800&ssl=1&quality=75" alt="西媒：曼市或面临重罚 哈兰德团队为明年潜在转会做准备"></div><p align="center"><em>西媒：曼市或面临重罚 哈兰德团队为明年潜在转会做准备</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe719e43fc6d1cb741a913ca584fbfaed64e0faa3d30f514846d8c1b624acdda1&q=75" alt="曼市英超3比3战平切尔西 利物浦利兹互交白卷 阿申纳迎扩大优势良机"></div><p align="center"><em>曼市英超3比3战平切尔西 利物浦利兹互交白卷 阿申纳迎扩大优势良机</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e719e43fc6d1cb741a913ca584fbfaed64e0faa3d30f514846d8c1b624acdda1?w=800&ssl=1&quality=75" alt="曼市英超3比3战平切尔西 利物浦利兹互交白卷 阿申纳迎扩大优势良机"></div><p align="center"><em>曼市英超3比3战平切尔西 利物浦利兹互交白卷 阿申纳迎扩大优势良机</em></p>
 
 尽管取得一场大胜，曼市近期在场上与场外仍面临严峻考验。经历一段动荡期后，曼市目前在英超积分榜上落后领头羊 阿申纳 （Arsenal）六分。场外方面， 独立委员会此前裁定曼市违反114项顶级联赛财务规则 ，球会提出的上诉已于星期一（14日）在伦敦展开审理，最终裁决预计2027年公布。
 
@@ -1970,7 +2008,7 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 *2026-12-16 09:05｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e4f7eafbc57deb814a2dd5f25deece6e41671df5234925cb62715d2d36767f7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="阿根廷球星梅西连续三次荣获美职联MVP奖项。 （法新社档案照片）"></div><p align="center"><em>阿根廷球星梅西连续三次荣获美职联MVP奖项。 （法新社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2e4f7eafbc57deb814a2dd5f25deece6e41671df5234925cb62715d2d36767f7?w=800&ssl=1&quality=75" alt="阿根廷球星梅西连续三次荣获美职联MVP奖项。 （法新社档案照片）"></div><p align="center"><em>阿根廷球星梅西连续三次荣获美职联MVP奖项。 （法新社档案照片）</em></p>
 
 （洛杉矶法新电） 梅西 （Messi）在星期二（12月15日）被评为美国职业足球大联盟（MLS）最有价值球员，以创纪录的连续第三次荣膺这个奖项。
 
@@ -1982,9 +2020,9 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 在过去三个MLS常规赛赛季中，这名在今年 世界杯 后 退出国际足坛 的阿根廷国家队前队长共攻入75球并送出52次助攻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F72b02225d71f201598da4371d2b5a93ce23c1d4c7d537a1baa635ae5293da4f9&q=75" alt="梅西跨界再添新页 现身哈利·波特预告片 成芭比娃娃肯大使系列一员"></div><p align="center"><em>梅西跨界再添新页 现身哈利·波特预告片 成芭比娃娃肯大使系列一员</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/72b02225d71f201598da4371d2b5a93ce23c1d4c7d537a1baa635ae5293da4f9?w=800&ssl=1&quality=75" alt="梅西跨界再添新页 现身哈利·波特预告片 成芭比娃娃肯大使系列一员"></div><p align="center"><em>梅西跨界再添新页 现身哈利·波特预告片 成芭比娃娃肯大使系列一员</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb333ce86a551a63b69b7baea81ef952a7640531bad15423412c7522499fdca47&q=75" alt="“一年一年看” 梅西2027年留守迈阿密 盼找回踢球乐趣"></div><p align="center"><em>“一年一年看” 梅西2027年留守迈阿密 盼找回踢球乐趣</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b333ce86a551a63b69b7baea81ef952a7640531bad15423412c7522499fdca47?w=800&ssl=1&quality=75" alt="“一年一年看” 梅西2027年留守迈阿密 盼找回踢球乐趣"></div><p align="center"><em>“一年一年看” 梅西2027年留守迈阿密 盼找回踢球乐趣</em></p>
 
 梅西曾带领迈阿密国际夺得 2023年联盟杯冠军 、2024年支持者盾冠军，以及 2025年俱乐部首座足球大联盟杯（MLS Cup）桂冠 。
 
@@ -2008,7 +2046,7 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 *2026-12-16 08:36｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5bc62ce4f317439ce8c4b8277157bba9be51743065601b50adcb02fe714d2919%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="坎塞洛（面对镜头者）在为队友送出三个助攻后，遭裁判红卡罚下场，是巴塞比赛美中不足的地方。 （路透社）"></div><p align="center"><em>坎塞洛（面对镜头者）在为队友送出三个助攻后，遭裁判红卡罚下场，是巴塞比赛美中不足的地方。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5bc62ce4f317439ce8c4b8277157bba9be51743065601b50adcb02fe714d2919?w=800&ssl=1&quality=75" alt="坎塞洛（面对镜头者）在为队友送出三个助攻后，遭裁判红卡罚下场，是巴塞比赛美中不足的地方。 （路透社）"></div><p align="center"><em>坎塞洛（面对镜头者）在为队友送出三个助攻后，遭裁判红卡罚下场，是巴塞比赛美中不足的地方。 （路透社）</em></p>
 
 （马德里法新电）坎塞洛（Cancelo）在被红卡罚下之前上演助攻帽子戏法，帮助大幅轮换阵容的巴塞罗那（Barcelona）在星期二（12月15日）的西班牙国王杯32强赛中，以3比0轻松战胜第三级别球队皇家萨拉戈萨（Real Zaragoza）。
 
@@ -2020,9 +2058,9 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 在其他场次中，西甲表现出色的皇家贝蒂斯（Real Betis）以3比0轻取第三级别球队萨莫拉（Zamora）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc067b3cca62966788dac5cb1cc7f6d35b67892504c9aa86678b9772b9e901373&q=75" alt="巴塞罗那西甲六球大胜马拉加 迎各项赛事10连胜"></div><p align="center"><em>巴塞罗那西甲六球大胜马拉加 迎各项赛事10连胜</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c067b3cca62966788dac5cb1cc7f6d35b67892504c9aa86678b9772b9e901373?w=800&ssl=1&quality=75" alt="巴塞罗那西甲六球大胜马拉加 迎各项赛事10连胜"></div><p align="center"><em>巴塞罗那西甲六球大胜马拉加 迎各项赛事10连胜</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F505c10b103ccc880ae3eb2bd9ec4080ae331e8d52ea75b7c1c410fcd8947d2b8&q=75" alt="悼念列车相撞事故遇难者 西班牙国王杯展延首轮全部赛事"></div><p align="center"><em>悼念列车相撞事故遇难者 西班牙国王杯展延首轮全部赛事</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/505c10b103ccc880ae3eb2bd9ec4080ae331e8d52ea75b7c1c410fcd8947d2b8?w=800&ssl=1&quality=75" alt="悼念列车相撞事故遇难者 西班牙国王杯展延首轮全部赛事"></div><p align="center"><em>悼念列车相撞事故遇难者 西班牙国王杯展延首轮全部赛事</em></p>
 
 然而，另一支安达卢西亚顶级联赛球队马拉加（Malaga）则在客场0比1不敌第三级别球队欧罗巴（Europa），这支本赛季至今仍未在西甲尝胜绩的球队因而被淘汰。
 
@@ -2040,7 +2078,7 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 *2026-12-15 22:33｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0762a05b9087739a953526ea14a70d126a86cd9da6108a122d6f52448e9fc46d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="鲁尼此前参加完真人秀节目后，才知道老东家的糟糕状态，最终忍无可忍抨击曼联球员。 （路透社）"></div><p align="center"><em>鲁尼此前参加完真人秀节目后，才知道老东家的糟糕状态，最终忍无可忍抨击曼联球员。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0762a05b9087739a953526ea14a70d126a86cd9da6108a122d6f52448e9fc46d?w=800&ssl=1&quality=75" alt="鲁尼此前参加完真人秀节目后，才知道老东家的糟糕状态，最终忍无可忍抨击曼联球员。 （路透社）"></div><p align="center"><em>鲁尼此前参加完真人秀节目后，才知道老东家的糟糕状态，最终忍无可忍抨击曼联球员。 （路透社）</em></p>
 
 （曼彻斯特综合电） 曼联 （Manchester United）名宿鲁尼（Rooney）对老东家展开猛烈批评，并点名队长布鲁诺·费尔南德斯（Bruno Fernandes）在内的四名球员，不应该继续留在老特拉福德。
 
@@ -2050,13 +2088,13 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 这名曼联队史头号射脚直接点名费尔南德斯、拉什福德（Rashford）、马奎尔（Maguire）和卢克·肖（Luke Shaw），认为他们在曼联的时间已经结束。“拉什福德现在不应该在队里，马奎尔、卢克和布鲁诺也一样。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb83b42085ae76313d106993447f89c9ef5fc4399568159b2a5c2b79ff433f785&q=75" alt="曼联队长费尔南德斯（左起）、后卫卢克·肖及马奎尔被抨击是巨婴，不应该继续留在老特拉福德。（路透社）"></div><p align="center"><em>曼联队长费尔南德斯（左起）、后卫卢克·肖及马奎尔被抨击是巨婴，不应该继续留在老特拉福德。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b83b42085ae76313d106993447f89c9ef5fc4399568159b2a5c2b79ff433f785?w=800&ssl=1&quality=75" alt="曼联队长费尔南德斯（左起）、后卫卢克·肖及马奎尔被抨击是巨婴，不应该继续留在老特拉福德。（路透社）"></div><p align="center"><em>曼联队长费尔南德斯（左起）、后卫卢克·肖及马奎尔被抨击是巨婴，不应该继续留在老特拉福德。（路透社）</em></p>
 
 “我认识卢克，也了解哈里（马奎尔），他们都是好人，但已经达不到所需的水准了。他们不再足够出色，越早意识到这一点，对俱乐部越好。你可以继续努力、相信状态会回来，但对这两名球员来说，这不会发生。”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F202725d3c6d7801d900c5fd005025a2ddab956136083a383a88bc59c13fe47a4&q=75" alt="曼联与球迷信任“彻底破裂” 新球场计划支持率下滑"></div><p align="center"><em>曼联与球迷信任“彻底破裂” 新球场计划支持率下滑</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67c7927d73a86a0db3fc96990731efc2fba0b1d520dd0fcb645a3615c5fdca62&q=75" alt="不敌垫底球队水晶宫 曼联英超降级危机加剧"></div><p align="center"><em>不敌垫底球队水晶宫 曼联英超降级危机加剧</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/67c7927d73a86a0db3fc96990731efc2fba0b1d520dd0fcb645a3615c5fdca62?w=800&ssl=1&quality=75" alt="不敌垫底球队水晶宫 曼联英超降级危机加剧"></div><p align="center"><em>不敌垫底球队水晶宫 曼联英超降级危机加剧</em></p>
 
 费尔南德斯上赛季以21次助攻创下英超纪录，并荣获英格兰职业足球员协会年度最佳球员称号，但如今这名葡萄牙中场也面临着不少批评。鲁尼说：“我认为他上赛季的表现非常出色，但现在却没能给球队提供什么帮助。
 
@@ -2074,7 +2112,7 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 *2026-12-15 22:28｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c732a483b16325af41f6ff0c792ac20145a0a68c8cf1e84f0b2da426695a277%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="飞燕诺连续11场比赛不胜，让范布伦克霍斯特决定辞职。 （法新社）"></div><p align="center"><em>飞燕诺连续11场比赛不胜，让范布伦克霍斯特决定辞职。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8c732a483b16325af41f6ff0c792ac20145a0a68c8cf1e84f0b2da426695a277?w=800&ssl=1&quality=75" alt="飞燕诺连续11场比赛不胜，让范布伦克霍斯特决定辞职。 （法新社）"></div><p align="center"><em>飞燕诺连续11场比赛不胜，让范布伦克霍斯特决定辞职。 （法新社）</em></p>
 
 （海牙综合电）荷兰劲旅飞燕诺（Feyenoord）陷入队史最长不胜期，球队星期二（12月15日）宣布，范布伦克霍斯特（van Bronckhorst）已辞去主教练一职。
 
@@ -2102,7 +2140,7 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 *2026-12-15 21:55｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc1cde3fbaed637f65f0d25cb74b917f93c42de3270aed41cf7632a612c5fd2d1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="由塞弗林（图）领导的欧足联联合其他三大组织达成共识，将更好地保障球员健康。 （路透社）"></div><p align="center"><em>由塞弗林（图）领导的欧足联联合其他三大组织达成共识，将更好地保障球员健康。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c1cde3fbaed637f65f0d25cb74b917f93c42de3270aed41cf7632a612c5fd2d1?w=800&ssl=1&quality=75" alt="由塞弗林（图）领导的欧足联联合其他三大组织达成共识，将更好地保障球员健康。 （路透社）"></div><p align="center"><em>由塞弗林（图）领导的欧足联联合其他三大组织达成共识，将更好地保障球员健康。 （路透社）</em></p>
 
 （巴黎法新电）欧洲足球管理机构已达成共识，将确保球员享有为期三周的休赛期，旨在更好地保障球员健康，并合理管控其工作负荷。
 
@@ -2114,9 +2152,9 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 
 决议也规定，每名球员每周应至少享有一天休息日。如果因赛程安排无法落实，必须在最早可行的时间补上。无论球员参加哪项赛事，两场比赛之间也应至少间隔两整天。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83cb020b7a02b08fbc7c81c529ff77922c843962cd40aafc3877f2e08439cbf6&q=75" alt="体米前首席执行官加利亚尼 当选意大利足总主席"></div><p align="center"><em>体米前首席执行官加利亚尼 当选意大利足总主席</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/83cb020b7a02b08fbc7c81c529ff77922c843962cd40aafc3877f2e08439cbf6?w=800&ssl=1&quality=75" alt="体米前首席执行官加利亚尼 当选意大利足总主席"></div><p align="center"><em>体米前首席执行官加利亚尼 当选意大利足总主席</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F052073048c94895650468c21e88d970b614658037a7ed313d9800e9b16fe9fdb&q=75" alt="迪亚洛发表国际足联主席竞选宣言 承诺带来“真正的变革”"></div><p align="center"><em>迪亚洛发表国际足联主席竞选宣言 承诺带来“真正的变革”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/052073048c94895650468c21e88d970b614658037a7ed313d9800e9b16fe9fdb?w=800&ssl=1&quality=75" alt="迪亚洛发表国际足联主席竞选宣言 承诺带来“真正的变革”"></div><p align="center"><em>迪亚洛发表国际足联主席竞选宣言 承诺带来“真正的变革”</em></p>
 
 西甲主席特巴斯（Tebas）今年9月曾警告称，由于全球赛事日程日益密集，球员已处于崩溃的临界点。他指出， 国际足联 将 世界杯 参赛球队扩充至48支，以及创办32队参加的俱乐部世界杯，进一步加剧这一问题。
 
@@ -2127,32 +2165,6 @@ The IOC Executive Board has decided on the first 38 disciplines to be recommende
 此外，决议还呼吁对18岁以下的球员给予特别关照与保护，并提出该框架也应作为女子足球领域相关标准制定的基准。
 
 標籤：足球、欧洲
-
-
----
-### 世界杯挪威“维京划船”团结国民 “ro!”当选挪威年度词汇
-
-*2026-12-15 20:33｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F398d8d9cf4bd88e3dbda3cc5b2eab80c9d762a377eee29798666691b5fa0fb02%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="挪威前锋哈兰德在球队于世界杯16强淘汰巴西后，率领队员们一起“划船”庆祝。 （法新社）"></div><p align="center"><em>挪威前锋哈兰德在球队于世界杯16强淘汰巴西后，率领队员们一起“划船”庆祝。 （法新社）</em></p>
-
-（奥斯陆综合电）挪威球迷今年在世界杯赛场上掀起的 “维京划船”热潮 令人难忘，让带有感叹号、意为“划”的单词“ro!”（英语“row”）在星期二（12月15日）被评为挪威年度词汇。
-
-成千上万的球迷在世界杯期间，为球队加油打气，在鼓点的伴奏下高喊“Ro! Ro! Ro!”，同时身体前后摇摆，模仿着他们维京祖先在长船上奋力划桨的动作，成为世界杯经典场面。
-
-这个动作迅速流行开来，在挪威乃至其他国家的酒吧、地铁站及各类公共场所，也能见到人们进行模仿。
-
-在哈兰德（Haaland）和厄德高（Odegaard）等球星的带领下，挪威在世界杯闯入八强，创下了该国在世界杯历史上的最佳战绩。
-
-挪威语言委员会代理负责人尼娜·泰格兰（Nina Teigland）受访时说：“‘Ro’是一个源自古挪威语的词汇，如今又衍生出了新的隐喻含义。它能将我们凝聚在一起。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23d54ca2f003d21541e4cc953201e1313330440922075a56fc17061950626af8&q=75" alt="透视角：“维京划船”口号响彻美加墨 挪威不只有峡湾和三文鱼"></div><p align="center"><em>透视角：“维京划船”口号响彻美加墨 挪威不只有峡湾和三文鱼</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1a5f31e58a7978b9289d35f12ac91c589d0e653d9a919995e6a144a2937761f6&q=75" alt="“维京划船”世界杯爆红 挪威国会加入助威行列"></div><p align="center"><em>“维京划船”世界杯爆红 挪威国会加入助威行列</em></p>
-
-有趣的是，在挪威语中，“ro”一词本身还有“平静”或“安宁”之意，这与球迷们划船的喧闹声浪，形成了鲜明的对比。
-
-標籤：世界杯、挪威、哈兰德、世界杯2026
 
 
 ---
@@ -3116,7 +3128,7 @@ G20领导人峰会 首次全体会议当地时间星期一（12月14日）上午
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d6457eb8567ac8c9d6afa1c3b0c47e686f11d4f21e8cf1a64d2c0f1d5b07616&q=75" alt="特朗普：美国政府将正式把人工智能更名“超级智能”"></div><p align="center"><em>特朗普：美国政府将正式把人工智能更名“超级智能”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5970ff66bd6e96bd41d36533b446785e4fadc25c53038cbd0fdcfedd9b6d72cb&q=75" alt="G20多国领袖吁监管AI 英国拟促中美达成安全协议"></div><p align="center"><em>G20多国领袖吁监管AI 英国拟促中美达成安全协议</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5970ff66bd6e96bd41d36533b446785e4fadc25c53038cbd0fdcfedd9b6d72cb?w=800&ssl=1&quality=75" alt="G20多国领袖吁监管AI 英国拟促中美达成安全协议"></div><p align="center"><em>G20多国领袖吁监管AI 英国拟促中美达成安全协议</em></p>
 
 標籤：二十国集团（G20）峰会、特朗普
 

@@ -174,7 +174,7 @@
 
 电话：+33 1 45 68 15 24
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?w=800&ssl=1&quality=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
@@ -726,8 +726,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 本活动旨在推动跨学科、跨国界、跨代际的持续合作， 其意义和价值，将随着与会青年回到各自家乡并投入工作而渐渐凸显出来。我们希望这些青年专家能够带着实用的知识和更坚定的信心回到各自国家，为当地和社区发展持续做出贡献。
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=800&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 艺术走向行动：教科文组织在2026年香港文化与可持续发展会议上推动气候创意与文化遗产交流
@@ -783,8 +781,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 教科文组织不持有各项非遗提名材料中所含照片 / 视频的相关权利。如需使用素材，请向相应申遗文件中注明的联系人申请授权。
 
 电话：+33 1 45 68 14 22
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=800&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -1144,7 +1140,7 @@ UNESCO
 
 校园暴力十分普遍，影响着学生和教育工作者。全球范围内，每年有10亿2-17岁儿童遭受某种形式的暴力。
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2024-11/school-violence-bullying.jpg.webp?itok=bAjhLe02" alt="Image 22: school violence and bullying"></div><p align="center"><em>Image 22: school violence and bullying</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2024-11/school-violence-bullying.jpg.webp?w=800&ssl=1&quality=75" alt="Image 22: school violence and bullying"></div><p align="center"><em>Image 22: school violence and bullying</em></p>
 
 Yaw Niel/Shutterstock.com
 
@@ -1208,7 +1204,7 @@ Available in...
 
 * English
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/document_block_mobile/public/unesdoc_medias/0000391797.png.webp?itok=NX-rQqFx" alt="Image 23: 0000391797"></div><p align="center"><em>Image 23: 0000391797</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/document_block_mobile/public/unesdoc_medias/0000391797.png.webp?w=800&ssl=1&quality=75" alt="Image 23: 0000391797"></div><p align="center"><em>Image 23: 0000391797</em></p>
 
 Copied to clipboard
 
@@ -1310,7 +1306,7 @@ All UNESCO websites
 
 Search
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/paragraph_full_mobile/article/2026-07/COU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp?itok=yMAQbN4p" alt="Image 4: z"></div><p align="center"><em>Image 4: z</em></p>
+<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/paragraph_full_mobile/article/2026-07/COU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp?w=800&ssl=1&quality=75" alt="Image 4: z"></div><p align="center"><em>Image 4: z</em></p>
 
 故事
 
@@ -1330,7 +1326,7 @@ Search
 
 * A single mother of two, Azizah gets her daughters off to school before turning her attention to the housework. ©Riska Munawarah * Azizah teaches at a school in Blang Awe, seven kilometres away from her home. ©Riska Munawarah
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_02_WEB.jpg.webp?itok=0Yblvdt8" alt="Image 5: Azizah combs her daughter’s hair at their home in Seunong village,"></div><p align="center"><em>Image 5: Azizah combs her daughter’s hair at their home in Seunong village,</em></p>
+<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_02_WEB.jpg.webp?w=800&ssl=1&quality=75" alt="Image 5: Azizah combs her daughter’s hair at their home in Seunong village,"></div><p align="center"><em>Image 5: Azizah combs her daughter’s hair at their home in Seunong village,</em></p>
 
 <div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_03_WEB.jpg.webp?w=800&ssl=1&quality=75" alt="Image 6: Mère célibataire de deux filles, Azizah les prépare pour l’école avant de se consacrer aux tâches ménagères."></div><p align="center"><em>Image 6: Mère célibataire de deux filles, Azizah les prépare pour l’école avant de se consacrer aux tâches ménagères.</em></p>
 
@@ -1340,17 +1336,17 @@ Previous _chevron\_left_ Next _chevron\_right_
 
 * Azizah teaches at a school in Blang Awe, seven kilometres away from her home. ©Riska Munawarah * Azizah teaches at a school in Blang Awe, seven kilometres away from her home. ©Riska Munawarah
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_04_WEB.jpg.webp?itok=U-GXdy0N" alt="Image 7: L’école où enseigne Azizah, à Blang Awe, se trouve à sept kilomètres de chez elle."></div><p align="center"><em>Image 7: L’école où enseigne Azizah, à Blang Awe, se trouve à sept kilomètres de chez elle.</em></p>
+<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_04_WEB.jpg.webp?w=800&ssl=1&quality=75" alt="Image 7: L’école où enseigne Azizah, à Blang Awe, se trouve à sept kilomètres de chez elle."></div><p align="center"><em>Image 7: L’école où enseigne Azizah, à Blang Awe, se trouve à sept kilomètres de chez elle.</em></p>
 
 <div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_05_WEB.jpg.webp?w=800&ssl=1&quality=75" alt="Image 8: L’école où enseigne Azizah, à Blang Awe, se trouve à sept kilomètres de chez elle."></div><p align="center"><em>Image 8: L’école où enseigne Azizah, à Blang Awe, se trouve à sept kilomètres de chez elle.</em></p>
 
 * Azizah teaches a class of 19 students. ©Riska Munawarah * ©Riska Munawarah
 
-<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_06_WEB.jpg.webp?w=800&ssl=1&quality=75" alt="Image 9: zizah teaches her students during a lesson at a school in Meureudu,"></div><p align="center"><em>Image 9: zizah teaches her students during a lesson at a school in Meureudu,</em></p>
+<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_06_WEB.jpg.webp?itok=79aWheOh" alt="Image 9: zizah teaches her students during a lesson at a school in Meureudu,"></div><p align="center"><em>Image 9: zizah teaches her students during a lesson at a school in Meureudu,</em></p>
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_07_WEB.jpg.webp?itok=qHbsMEUS" alt="Image 10: Students listen attentively as Azizah teaches in a classroom at a school"></div><p align="center"><em>Image 10: Students listen attentively as Azizah teaches in a classroom at a school</em></p>
+<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_07_WEB.jpg.webp?w=800&ssl=1&quality=75" alt="Image 10: Students listen attentively as Azizah teaches in a classroom at a school"></div><p align="center"><em>Image 10: Students listen attentively as Azizah teaches in a classroom at a school</em></p>
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_08_WEB.jpg.webp?itok=XpCLrPJq" alt="Image 11: À la fin des cours, les enseignantes se retrouvent pour échanger."></div><p align="center"><em>Image 11: À la fin des cours, les enseignantes se retrouvent pour échanger.</em></p>
+<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_08_WEB.jpg.webp?w=800&ssl=1&quality=75" alt="Image 11: À la fin des cours, les enseignantes se retrouvent pour échanger."></div><p align="center"><em>Image 11: À la fin des cours, les enseignantes se retrouvent pour échanger.</em></p>
 
 Once classes are over, the teachers gather to talk.
 
@@ -1452,7 +1448,7 @@ close
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=800&ssl=1&quality=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
 
@@ -1488,7 +1484,7 @@ UNESCO
 
 经世界建筑之都联合委员会推荐，联合国教科文组织总干事阿纳尼指定北京为2029年联合国教科文组织—国际建筑师协会世界建筑之都。该联合委员会由著名建筑师佩罗（Dominique Perrault）担任主席。
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-08/8f703793-9e7f-46ee-b599-5d2cf68b6a68.png.webp?itok=QqXWEM7A" alt="Image 29: Beijing Capital of Architecture 2029"></div><p align="center"><em>Image 29: Beijing Capital of Architecture 2029</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-08/8f703793-9e7f-46ee-b599-5d2cf68b6a68.png.webp?w=800&ssl=1&quality=75" alt="Image 29: Beijing Capital of Architecture 2029"></div><p align="center"><em>Image 29: Beijing Capital of Architecture 2029</em></p>
 
 Beijing Municipal Commission of Planning and Natural Resources
 
@@ -1522,7 +1518,7 @@ Previous _chevron\_left_ Next _chevron\_right_
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/3_0.png.webp?w=800&ssl=1&quality=75" alt="Image 32: Beijing Capital of Architecture 2029"></div><p align="center"><em>Image 32: Beijing Capital of Architecture 2029</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/4.png.webp?itok=oEjE5GYf" alt="Image 33: Beijing Capital of Architecture 2029"></div><p align="center"><em>Image 33: Beijing Capital of Architecture 2029</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/4.png.webp?w=800&ssl=1&quality=75" alt="Image 33: Beijing Capital of Architecture 2029"></div><p align="center"><em>Image 33: Beijing Capital of Architecture 2029</em></p>
 
 大会汇聚了来自世界各地的建筑师、规划师、研究员、学生、政府官员、国际组织代表，共同探讨建筑如何回应当今最紧迫的全球性挑战，包括气候变化、城市化、遗产保护和社会包容等。
 
@@ -1594,7 +1590,7 @@ UNESCO
 
 搜索
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/banner_mobile/article/2026-07/DSC00708.jpg.webp?itok=u1TMJqxT" alt="Image 22: Beauty business ran by women in Côte d'Ivoire"></div><p align="center"><em>Image 22: Beauty business ran by women in Côte d&#x27;Ivoire</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/banner_mobile/article/2026-07/DSC00708.jpg.webp?w=800&ssl=1&quality=75" alt="Image 22: Beauty business ran by women in Côte d'Ivoire"></div><p align="center"><em>Image 22: Beauty business ran by women in Côte d&#x27;Ivoire</em></p>
 
 © UNESCO/Fredrik Lerneryd
 
@@ -1606,7 +1602,7 @@ UNESCO
 
 Thumbnail _play\_arrow_
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_full_mobile/article/oembed_thumbnails/MjrMEhrI4hSKT2NUTMYhfOkwAp_JNsIBn8-REEZMyO4.jpg.webp?itok=9Xp-2uNA" alt="Image 23: Skills move us!"></div><p align="center"><em>Image 23: Skills move us!</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_full_mobile/article/oembed_thumbnails/MjrMEhrI4hSKT2NUTMYhfOkwAp_JNsIBn8-REEZMyO4.jpg.webp?w=800&ssl=1&quality=75" alt="Image 23: Skills move us!"></div><p align="center"><em>Image 23: Skills move us!</em></p>
 
 Every journey starts somewhere. Sometimes, with just one skill.
 
@@ -1618,13 +1614,13 @@ Every journey starts somewhere. Sometimes, with just one skill.
 
 格邦多
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-07/DSC02987.jpg.webp?itok=vHtUmsg2" alt="Image 24: Man standing next to cassava flour mill"></div><p align="center"><em>Image 24: Man standing next to cassava flour mill</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-07/DSC02987.jpg.webp?w=800&ssl=1&quality=75" alt="Image 24: Man standing next to cassava flour mill"></div><p align="center"><em>Image 24: Man standing next to cassava flour mill</em></p>
 
 在塞拉利昂，木薯这种富含淀粉的块茎作物已成为重要的就业来源。它经过研磨和加工，可以制成面粉或其他食品。从种植、研磨、捣碎到销售，每一个环节都能让年轻人（尤其女性）实现经济自立，创造自我就业机会，并赋能整个社区。
 
 法特玛塔（Fatmata）的经历便是如此。她上过大学，但最终通过技术培训找到了工作。如今，她在市场上售卖木薯制品。“我凭借农业技能有了收入。而且我现在也是雇主了。”她说。
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-07/DSC03039.jpg.webp?itok=0i9oiMcE" alt="Image 25: Woman selling cassava products at market in Sierra Leone"></div><p align="center"><em>Image 25: Woman selling cassava products at market in Sierra Leone</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-07/DSC03039.jpg.webp?w=800&ssl=1&quality=75" alt="Image 25: Woman selling cassava products at market in Sierra Leone"></div><p align="center"><em>Image 25: Woman selling cassava products at market in Sierra Leone</em></p>
 
 在科特迪瓦，职业技术教育与培训项目帮助众多女性掌握了从美甲到美发等技能，并创办自己的美容事业。一位如今经营着自己美容院的女士言简意赅地表示：“我坚持下来，是因为我相信自己和自己的愿景，这帮助了我。但最重要的是，培训成就了我，对此我深怀感激。”
 
@@ -1632,25 +1628,25 @@ Every journey starts somewhere. Sometimes, with just one skill.
 
 * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00665.jpg.webp?itok=dK3dvL0P" alt="Image 26: Eye makeup session at beauty parlour in Côte d'Ivoire"></div><p align="center"><em>Image 26: Eye makeup session at beauty parlour in Côte d&#x27;Ivoire</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00665.jpg.webp?w=800&ssl=1&quality=75" alt="Image 26: Eye makeup session at beauty parlour in Côte d'Ivoire"></div><p align="center"><em>Image 26: Eye makeup session at beauty parlour in Côte d&#x27;Ivoire</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00667.jpg.webp?itok=h1TqAfPo" alt="Image 27: At work in a beauty parlour in Côte d'Ivoire"></div><p align="center"><em>Image 27: At work in a beauty parlour in Côte d&#x27;Ivoire</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00667.jpg.webp?w=800&ssl=1&quality=75" alt="Image 27: At work in a beauty parlour in Côte d'Ivoire"></div><p align="center"><em>Image 27: At work in a beauty parlour in Côte d&#x27;Ivoire</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00718.jpg.webp?w=800&ssl=1&quality=75" alt="Image 28: Nail session at a beauty parlour in Côte d'Ivoire"></div><p align="center"><em>Image 28: Nail session at a beauty parlour in Côte d&#x27;Ivoire</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00773.jpg.webp?itok=KUqBe9Hy" alt="Image 29: Woman putting technical skills learnt at BEAR to work"></div><p align="center"><em>Image 29: Woman putting technical skills learnt at BEAR to work</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00773.jpg.webp?w=800&ssl=1&quality=75" alt="Image 29: Woman putting technical skills learnt at BEAR to work"></div><p align="center"><em>Image 29: Woman putting technical skills learnt at BEAR to work</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00844.jpg.webp?itok=MT7VMHnV" alt="Image 30: Woman putting agricultural skills learnt at BEAR to work"></div><p align="center"><em>Image 30: Woman putting agricultural skills learnt at BEAR to work</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC00844.jpg.webp?w=800&ssl=1&quality=75" alt="Image 30: Woman putting agricultural skills learnt at BEAR to work"></div><p align="center"><em>Image 30: Woman putting agricultural skills learnt at BEAR to work</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03000.jpg.webp?itok=3eW0J8iI" alt="Image 31: Agro mill skills learnt at BEAR programme"></div><p align="center"><em>Image 31: Agro mill skills learnt at BEAR programme</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03000.jpg.webp?w=800&ssl=1&quality=75" alt="Image 31: Agro mill skills learnt at BEAR programme"></div><p align="center"><em>Image 31: Agro mill skills learnt at BEAR programme</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC02984.jpg.webp?itok=pfTgz7x7" alt="Image 32: Business skills learnt at BEAR programme"></div><p align="center"><em>Image 32: Business skills learnt at BEAR programme</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC02984.jpg.webp?w=800&ssl=1&quality=75" alt="Image 32: Business skills learnt at BEAR programme"></div><p align="center"><em>Image 32: Business skills learnt at BEAR programme</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03090.jpg.webp?itok=XLE4Mb7i" alt="Image 33: Agro mill skills learnt at BEAR programme"></div><p align="center"><em>Image 33: Agro mill skills learnt at BEAR programme</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03090.jpg.webp?w=800&ssl=1&quality=75" alt="Image 33: Agro mill skills learnt at BEAR programme"></div><p align="center"><em>Image 33: Agro mill skills learnt at BEAR programme</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03073.jpg.webp?w=800&ssl=1&quality=75" alt="Image 34: Man working mill"></div><p align="center"><em>Image 34: Man working mill</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC02884.jpg.webp?itok=MCE7bhp_" alt="Image 35: Women working on their agricultural products business"></div><p align="center"><em>Image 35: Women working on their agricultural products business</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC02884.jpg.webp?w=800&ssl=1&quality=75" alt="Image 35: Women working on their agricultural products business"></div><p align="center"><em>Image 35: Women working on their agricultural products business</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03024.jpg.webp?w=800&ssl=1&quality=75" alt="Image 36: Women working on their agricultural products business"></div><p align="center"><em>Image 36: Women working on their agricultural products business</em></p>
 
@@ -1664,7 +1660,7 @@ Previous _chevron\_left_ Next _chevron\_right_
 
 * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd * © UNESCO/Fredrik Lerneryd
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03189.jpg.webp?itok=TARe-NUW" alt="Image 37: Woman talking during BEAR session."></div><p align="center"><em>Image 37: Woman talking during BEAR session.</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03189.jpg.webp?w=800&ssl=1&quality=75" alt="Image 37: Woman talking during BEAR session."></div><p align="center"><em>Image 37: Woman talking during BEAR session.</em></p>
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/DSC03059.jpg.webp?w=800&ssl=1&quality=75" alt="Image 38: Ongoing BEAR session in Sierra Leone"></div><p align="center"><em>Image 38: Ongoing BEAR session in Sierra Leone</em></p>
 
@@ -1704,7 +1700,7 @@ Copied to clipboard
 
 故事 信息就是生命线：支持灾区记者 15 October 2026
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=800&ssl=1&quality=75" alt="Image 47: 信息就是生命线：支持灾区记者"></div><p align="center"><em>Image 47: 信息就是生命线：支持灾区记者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="Image 47: 信息就是生命线：支持灾区记者"></div><p align="center"><em>Image 47: 信息就是生命线：支持灾区记者</em></p>
 
 故事 守护国家记忆之声 31 August 2026
 
@@ -1848,8 +1844,6 @@ Last update:10 July 2026
 
 “联合国教科文组织—俄罗斯门捷列夫国际基础科学奖”于 2019 年根据 联合国教科文组织执行局的一项决定设立 ，旨在延续“化学元素周期表国际年”的成果，致力于促进科学进步、科学普及和国际合作。该奖项旨在纪念“元素周期表之父”德米特里·伊万诺维奇·门捷列夫的卓越贡献，他的研究成果为现代化学、物理学及其他学科奠定了基础。该奖项每年授予两人，以表彰其具有变革性社会经济影响的突破性发现或杰出创新。获奖者由七位杰出科学家组成的国际评审团提名。
 
-Copied to clipboard
-
 新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FNews%2520article%2520Mongolia%2520IRD.png.webp%3Fitok%3DAikZ3ixO%26width%3D289%26height%3D192&q=75" alt="Image 25: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容"></div><p align="center"><em>Image 25: 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
@@ -1962,7 +1956,7 @@ UNESCO
 
 新闻
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-07/WeChat%20Cover_Seoguipo%20Community%20Music%20Festival_credit%20UNESCO.jpg.webp?itok=nHpAoEBs" alt="Image 22: Seoguipo Community Music Festival © UNESCO"></div><p align="center"><em>Image 22: Seoguipo Community Music Festival © UNESCO</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-07/WeChat%20Cover_Seoguipo%20Community%20Music%20Festival_credit%20UNESCO.jpg.webp?w=800&ssl=1&quality=75" alt="Image 22: Seoguipo Community Music Festival © UNESCO"></div><p align="center"><em>Image 22: Seoguipo Community Music Festival © UNESCO</em></p>
 
 Seoguipo Community Music Festival © UNESCO
 
@@ -2054,7 +2048,7 @@ UNESCO
 
 北京，2026年6月23日 —— 联合国机构和中国合作伙伴今日共同呼吁采取持续、系统性的行动，进一步推进残障人士权利保障与平等参与。当天，联合国中国残障包容发展联合项目在北京举行结项与前瞻对话，为期三年的联合项目也由此画上阶段性句号。
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/GP.jpg.webp?itok=QexuhqiW" alt="Image 22: Group Photo © UNESCO"></div><p align="center"><em>Image 22: Group Photo © UNESCO</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/GP.jpg.webp?w=800&ssl=1&quality=75" alt="Image 22: Group Photo © UNESCO"></div><p align="center"><em>Image 22: Group Photo © UNESCO</em></p>
 
 Group Photo © UNESCO
 
@@ -2070,7 +2064,7 @@ Mr. Stephen Jackson delivering opening remarks © UNESCO
 
 “对联合国而言，残障包容并不是一个孤立议题。它是人权、可持续发展和社会进步的重要组成部分。” —— 联合国驻华协调员杰思衡先生
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/Picture3_0.png.webp?itok=ya9TJXoU" alt="Image 24: Prof. Shahbaz Khan delivering opening remarks © UNESCO"></div><p align="center"><em>Image 24: Prof. Shahbaz Khan delivering opening remarks © UNESCO</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/Picture3_0.png.webp?w=800&ssl=1&quality=75" alt="Image 24: Prof. Shahbaz Khan delivering opening remarks © UNESCO"></div><p align="center"><em>Image 24: Prof. Shahbaz Khan delivering opening remarks © UNESCO</em></p>
 
 Prof. Shahbaz Khan delivering opening remarks © UNESCO
 
@@ -2122,7 +2116,7 @@ Panel Discussion II © UNESCO
 
 项目通过社区外展、本土化培训和“不再‘橙’默”无障碍小程序，扩大了残障女性和青年获取信息、支持服务和转介路径的机会。参与者不仅是服务的受益者，也积极作为同伴教育者、培训者和倡导者参与项目实施与推广。依托同伴支持网络和社区宣传活动，项目成果覆盖全国六个省份，惠及 900 余名残障女性和青年。
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/P3_0.jpg.webp?itok=xkEKZuH1" alt="Image 30: Panel Discussion III © UNESCO"></div><p align="center"><em>Image 30: Panel Discussion III © UNESCO</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/P3_0.jpg.webp?w=800&ssl=1&quality=75" alt="Image 30: Panel Discussion III © UNESCO"></div><p align="center"><em>Image 30: Panel Discussion III © UNESCO</em></p>
 
 Panel Discussion III © UNESCO
 
@@ -2232,7 +2226,7 @@ UNESCO
 
 搜索
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/banner_mobile/article/2026-06/biosphere.png.webp?itok=B-2f9YqO" alt="Image 25: story_biosphere-paraguay"></div><p align="center"><em>Image 25: story_biosphere-paraguay</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/banner_mobile/article/2026-06/biosphere.png.webp?w=800&ssl=1&quality=75" alt="Image 25: story_biosphere-paraguay"></div><p align="center"><em>Image 25: story_biosphere-paraguay</em></p>
 
 © Itaipu Biosphere Reserve
 
@@ -2256,9 +2250,9 @@ Last update:8 June 2026
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-05/Jagua%20pyta%20-%20Puma%20concolor.JPG?w=800&ssl=1&quality=75" alt="Image 26: Puma (Puma concolor) in Itaipu Biosphere Reserve, Paraguay"></div><p align="center"><em>Image 26: Puma (Puma concolor) in Itaipu Biosphere Reserve, Paraguay</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-05/0D3A1913.JPG?itok=p5zYBmaN" alt="Image 27: Robust woodpecker in Itaipu Biosphere Reserve, Paraguay."></div><p align="center"><em>Image 27: Robust woodpecker in Itaipu Biosphere Reserve, Paraguay.</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-05/0D3A1913.JPG?w=800&ssl=1&quality=75" alt="Image 27: Robust woodpecker in Itaipu Biosphere Reserve, Paraguay."></div><p align="center"><em>Image 27: Robust woodpecker in Itaipu Biosphere Reserve, Paraguay.</em></p>
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-05/Aguara%20guasu%20-%20Chrysocyon%20brachyurus.JPG?itok=6ZTrkhWR" alt="Image 28: Maned wolf (Chrysocyon brachyurus) in Itaipu Biosphere Reserve, Paraguay"></div><p align="center"><em>Image 28: Maned wolf (Chrysocyon brachyurus) in Itaipu Biosphere Reserve, Paraguay</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-05/Aguara%20guasu%20-%20Chrysocyon%20brachyurus.JPG?w=800&ssl=1&quality=75" alt="Image 28: Maned wolf (Chrysocyon brachyurus) in Itaipu Biosphere Reserve, Paraguay"></div><p align="center"><em>Image 28: Maned wolf (Chrysocyon brachyurus) in Itaipu Biosphere Reserve, Paraguay</em></p>
 
 1/3
 
@@ -2280,7 +2274,7 @@ Itaipu Binacional
 
 "伊泰普保护项目"（Itaipu Preserva Project）更进一步，积极重建失去的森林。该项目覆盖近3000公顷，是巴拉圭规模最大的本土森林恢复工程。已种植400万株树木，涵盖约100种本土和果树物种，其中许多是受威胁物种。树苗主要来自伊泰普双边水电站自有苗圃——该地区最大的同类设施，每年培育120万株本地植物，并供应给全国各地的土著社区和环境教育项目。
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-05/DJI_0527.JPG?itok=8LX3OMDy" alt="Image 30: Restauration parcel in Itaipu Biosphere Reserve, Paraguay"></div><p align="center"><em>Image 30: Restauration parcel in Itaipu Biosphere Reserve, Paraguay</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-05/DJI_0527.JPG?w=800&ssl=1&quality=75" alt="Image 30: Restauration parcel in Itaipu Biosphere Reserve, Paraguay"></div><p align="center"><em>Image 30: Restauration parcel in Itaipu Biosphere Reserve, Paraguay</em></p>
 
 新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
 
@@ -2308,7 +2302,7 @@ Itaipu Binacional
 
 故事 信息就是生命线：支持灾区记者 15 October 2026
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=800&ssl=1&quality=75" alt="Image 37: 信息就是生命线：支持灾区记者"></div><p align="center"><em>Image 37: 信息就是生命线：支持灾区记者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="Image 37: 信息就是生命线：支持灾区记者"></div><p align="center"><em>Image 37: 信息就是生命线：支持灾区记者</em></p>
 
 故事 守护国家记忆之声 31 August 2026
 
@@ -2338,7 +2332,7 @@ Forever Flavors Project
 
 “食物作为爱的语言” 是诸多投稿中反复出现的一个主题。它们提到，家庭成员或许很少直接表达情感，却会通过细心准备彼此喜爱的菜肴传递关怀。一位长期远离在家乡甘肃生活的提交者写道，母亲跨越 1500 多公里寄来冻排骨。提交者写道：“她从不问我过得好不好。只会问：‘排骨吃了吗？’”
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-06/Rib%20soup%20%C2%A9%20Forever%20Flavors%20Project.jpg.webp?itok=cjHS4eNy" alt="Image 2: Rib soup © Forever Flavors Project"></div><p align="center"><em>Image 2: Rib soup © Forever Flavors Project</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-06/Rib%20soup%20%C2%A9%20Forever%20Flavors%20Project.jpg.webp?w=800&ssl=1&quality=75" alt="Image 2: Rib soup © Forever Flavors Project"></div><p align="center"><em>Image 2: Rib soup © Forever Flavors Project</em></p>
 
 Rib soup © Forever Flavors Project
 
@@ -2360,7 +2354,7 @@ Oliver’s vegetarian Mapo Toufu © Oliver
 
 许多故事都将日常食物赋予了深厚情感。相比盛宴与节庆食品，人们更频繁地写到那些普通却熟悉的味道：路边和父亲一起吃的热干面、苏州河边的小馄饨、蒸蛋、剁椒，或是出国前匆匆吃下的一盘豌豆尖。一位回到重庆的提交者说：“这些让我脑海里瞬间‘燃起烟火气’的味道。在别人看来也许再普通不过，但对我而言，它们是家乡通过味觉写给我的确认信。”
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-06/Shen%20Ran%E2%80%99s%20crab%20paste%20steamed%20egg%20%C2%A9%20Shen%20Ran.png.webp?itok=prZS4cp2" alt="Image 5: Shen Ran’s crab paste steamed egg © Shen Ran"></div><p align="center"><em>Image 5: Shen Ran’s crab paste steamed egg © Shen Ran</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-06/Shen%20Ran%E2%80%99s%20crab%20paste%20steamed%20egg%20%C2%A9%20Shen%20Ran.png.webp?w=800&ssl=1&quality=75" alt="Image 5: Shen Ran’s crab paste steamed egg © Shen Ran"></div><p align="center"><em>Image 5: Shen Ran’s crab paste steamed egg © Shen Ran</em></p>
 
 Shen Ran’s crab paste steamed egg © Shen Ran
 
@@ -2416,7 +2410,7 @@ Jess talking about food and her heritage © Jess
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=800&ssl=1&quality=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
 
@@ -2506,7 +2500,7 @@ UNESCO
 
 新闻
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-05/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260504114035.jpg.webp?itok=ZOTeAY4u" alt="Image 22: HIST-UNESCO名录遗产可持续发展奖优秀案例征集通知"></div><p align="center"><em>Image 22: HIST-UNESCO名录遗产可持续发展奖优秀案例征集通知</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-05/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260504114035.jpg.webp?w=800&ssl=1&quality=20" alt="Image 22: HIST-UNESCO名录遗产可持续发展奖优秀案例征集通知"></div><p align="center"><em>Image 22: HIST-UNESCO名录遗产可持续发展奖优秀案例征集通知</em></p>
 
 HIST
 

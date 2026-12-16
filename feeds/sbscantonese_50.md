@@ -1,3 +1,11 @@
+### 燒烤食材邊間超市買最平？調查：價差近 20 元
+
+*2026-12-16 13:38*
+
+澳洲消費者組織 CHOICE 公布最新季度超市價格調查，ALDI 再成為四大超市中價格最便宜的選擇。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【派對小食】韓式海鮮韭菜煎餅
 
 *2026-12-16 11:46*
@@ -10,7 +18,7 @@
 
 *2026-12-16 11:32*
 
-聯邦政府計劃改革技術移民計分制度，以吸引更多海外建築技工來澳洲，協助紓緩住屋短缺問題。不過，有移民專家認為，單靠調整計分制度，未必能夠有效增加建築工人數目，海外技工的專業資格認證才是主要障礙。 #sbsaudiopodcast #sbscantonese #cantonese
+聯邦政府計劃改革技術移民計分制度，以吸引更多海外建築技工來澳洲，紓緩住屋短缺問題。有移民專家認為，單靠調整計分制度，未必能夠有效增加建築工人數目，海外技工的專業資格認證才是主要障礙。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -387,11 +395,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-10 18:12*
 
 新州雪梨西南部 Wedderburn 發生山火，焚燒約 400 公頃林地。當局警告，周末熱浪來襲，火災風險將進一步上升。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【維州選舉】三位華人當選州議員 悉數代表自由黨
-
-*2026-12-10 17:24*
-
-今年維州議會選舉有超過 20 名華裔候選人參選，最終三人當選，其中兩人是連任。 #sbsaudiopodcast #sbscantonese #cantonese

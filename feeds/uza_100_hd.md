@@ -294,7 +294,7 @@
 
 沙夫卡特·米尔济约耶夫总统召开会议，讨论苏尔汉河州社会经济发展问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F24%2F15%2F43%2FeiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg&q=75" alt="在安集延，确保经济增长和人民福祉的优先任务已经确定"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/09/24/15/43/eiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg?w=1200&ssl=1&quality=75" alt="在安集延，确保经济增长和人民福祉的优先任务已经确定"></div>
 
 在安集延，确保经济增长和人民福祉的优先任务已经确定
 
@@ -594,7 +594,7 @@
 
 由乌兹别克斯坦国家通讯社（乌兹别克斯坦通讯社）与俄罗斯塔斯社主办的第三届乌兹别克斯坦—俄罗斯媒体论坛正在举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F09%2F13%2F00%2FH6mazx1OOUU4a4Re6Vt0P5u2L8z3MXVl_low.jpg&q=75" alt="乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/11/09/13/00/H6mazx1OOUU4a4Re6Vt0P5u2L8z3MXVl_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间"></div>
 
 乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间
 
@@ -606,7 +606,7 @@
 
 在第三届乌兹别克斯坦—俄罗斯媒体论坛上，俄罗斯塔斯社社长安德烈·孔德拉绍夫谈到了大众媒体在加强两国合作中的作用、现代媒体面临的任务以及联合项目前景。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F09%2F13%2F00%2FH6mazx1OOUU4a4Re6Vt0P5u2L8z3MXVl_low.jpg&q=75" alt="乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/11/09/13/00/H6mazx1OOUU4a4Re6Vt0P5u2L8z3MXVl_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间"></div>
 
 乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间
 
@@ -618,7 +618,7 @@
 
 目前，第三届乌兹别克斯坦—俄罗斯媒体论坛在我国首都“希尔顿”酒店启动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F09%2F13%2F00%2FH6mazx1OOUU4a4Re6Vt0P5u2L8z3MXVl_low.jpg&q=75" alt="乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/11/09/13/00/H6mazx1OOUU4a4Re6Vt0P5u2L8z3MXVl_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间"></div>
 
 乌兹别克斯坦与俄罗斯媒体合作：新项目、共同目标和可信信息空间
 
@@ -1068,7 +1068,7 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 乌兹别克斯坦-中国专家委员会第二次会议在塔什干举行，会议主题为“数字伙伴关系：人工智能与新一代信息经济”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F13%2F09%2F08%2FYvWNvjPXTYv1y1OJOwc0qUEpnAaVk6OC_low.jpg&q=75" alt="乌兹别克斯坦与中国：在人工智能、信息技术和教育领域的合作正在扩大"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/10/13/09/08/YvWNvjPXTYv1y1OJOwc0qUEpnAaVk6OC_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦与中国：在人工智能、信息技术和教育领域的合作正在扩大"></div>
 
 乌兹别克斯坦与中国：在人工智能、信息技术和教育领域的合作正在扩大
 
@@ -1148,6 +1148,6 @@ FlyArystan将开通阿拉木图至乌尔根奇的直飞航班
 
 今天，在首都乌兹别克斯坦信息技术园区举办了一场以“人工智能和数字化在教育、能源和包容性区域发展中的战略重要性”为主题的国际论坛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F13%2F09%2F08%2FYvWNvjPXTYv1y1OJOwc0qUEpnAaVk6OC_low.jpg&q=75" alt="乌兹别克斯坦与中国：在人工智能、信息技术和教育领域的合作正在扩大"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/10/13/09/08/YvWNvjPXTYv1y1OJOwc0qUEpnAaVk6OC_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦与中国：在人工智能、信息技术和教育领域的合作正在扩大"></div>
 
 乌兹别克斯坦与中国：在人工智能、信息技术和教育领域的合作正在扩大

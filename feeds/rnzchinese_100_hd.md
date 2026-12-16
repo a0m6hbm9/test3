@@ -66,7 +66,7 @@ NEMA还建议在家中准备充满电的移动电源、可换电池的收音机�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--2q3M2wOF--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KPH1FV_census02_jpg&q=75" alt="Stylised illustration of different people standing on a map of Aotearoa."></div><p align="center"><em>Stylised illustration of different people standing on a map of Aotearoa.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--2q3M2wOF--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KPH1FV_census02_jpg?w=1200&ssl=1&quality=75" alt="Stylised illustration of different people standing on a map of Aotearoa."></div><p align="center"><em>Stylised illustration of different people standing on a map of Aotearoa.</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
@@ -316,7 +316,7 @@ Scanlon说："如果你对自己的游泳能力没有信心，或者无法仰面
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Q69VrKcJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LWO3KT_copyright_image_286039&q=75" alt="Toilet paper rolls on wicker basket"></div><p align="center"><em>Toilet paper rolls on wicker basket</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--2q3M2wOF--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KPH1FV_census02_jpg&q=75" alt="Stylised illustration of different people standing on a map of Aotearoa."></div><p align="center"><em>Stylised illustration of different people standing on a map of Aotearoa.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--2q3M2wOF--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KPH1FV_census02_jpg?w=1200&ssl=1&quality=75" alt="Stylised illustration of different people standing on a map of Aotearoa."></div><p align="center"><em>Stylised illustration of different people standing on a map of Aotearoa.</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
@@ -482,6 +482,8 @@ Holden法官在权衡双方利益以及可能带来的潜在影响后，驳回�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ND-rbK5j--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KWXSM9_AI_robot_jpg&q=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3223376
@@ -638,6 +640,8 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--onMhUdY9--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4N788F4_image_crop_85903?w=1200&ssl=1&quality=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3081160
 
 
@@ -732,7 +736,9 @@ RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Q69VrKcJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LWO3KT_copyright_image_286039&q=75" alt="Toilet paper rolls on wicker basket"></div><p align="center"><em>Toilet paper rolls on wicker basket</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--2q3M2wOF--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KPH1FV_census02_jpg&q=75" alt="Stylised illustration of different people standing on a map of Aotearoa."></div><p align="center"><em>Stylised illustration of different people standing on a map of Aotearoa.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--2q3M2wOF--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KPH1FV_census02_jpg?w=1200&ssl=1&quality=75" alt="Stylised illustration of different people standing on a map of Aotearoa."></div><p align="center"><em>Stylised illustration of different people standing on a map of Aotearoa.</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1NqkOoMk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KJELZQ_DPA_Land_Base_Fishing_Workshop_for_Asian_Community_1_jpg?w=1200&ssl=1&quality=75" alt="Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand."></div><p align="center"><em>Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand.</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
@@ -888,6 +894,8 @@ Etū工会总监Amy Hansen呼吁下届政府妥善处理RNZ的预算问题。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--2q3M2wOF--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KPH1FV_census02_jpg&q=75" alt="Stylised illustration of different people standing on a map of Aotearoa."></div><p align="center"><em>Stylised illustration of different people standing on a map of Aotearoa.</em></p>
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1NqkOoMk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KJELZQ_DPA_Land_Base_Fishing_Workshop_for_Asian_Community_1_jpg?w=1200&ssl=1&quality=75" alt="Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand."></div><p align="center"><em>Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand.</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3210301%2Frnz
@@ -930,9 +938,9 @@ Supplied / Police
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Q69VrKcJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LWO3KT_copyright_image_286039&q=75" alt="Toilet paper rolls on wicker basket"></div><p align="center"><em>Toilet paper rolls on wicker basket</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Q69VrKcJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LWO3KT_copyright_image_286039?w=1200&ssl=1&quality=75" alt="Toilet paper rolls on wicker basket"></div><p align="center"><em>Toilet paper rolls on wicker basket</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--2q3M2wOF--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KPH1FV_census02_jpg&q=75" alt="Stylised illustration of different people standing on a map of Aotearoa."></div><p align="center"><em>Stylised illustration of different people standing on a map of Aotearoa.</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--2q3M2wOF--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KPH1FV_census02_jpg?w=1200&ssl=1&quality=75" alt="Stylised illustration of different people standing on a map of Aotearoa."></div><p align="center"><em>Stylised illustration of different people standing on a map of Aotearoa.</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75"></div>
 
@@ -1108,6 +1116,8 @@ Jang建议保持过滤装置的清洁，清除棉絮和沙粒至关重要。无�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3162744
 
 
@@ -1194,9 +1204,11 @@ RNZ是新西兰法定的民防应急广播电台，当紧急情况发生时，RN
 
 国家应急管理局（National Emergency Management Agency，NEMA）建议，在发生危机或民防紧急情况时如果遭遇停电或其他形式的通讯中断的情况，应使用以电池供电的收音机或车载广播以保持了解和掌握紧急资讯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Q69VrKcJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LWO3KT_copyright_image_286039&q=75" alt="Toilet paper rolls on wicker basket"></div><p align="center"><em>Toilet paper rolls on wicker basket</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Q69VrKcJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LWO3KT_copyright_image_286039?w=1200&ssl=1&quality=75" alt="Toilet paper rolls on wicker basket"></div><p align="center"><em>Toilet paper rolls on wicker basket</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--2q3M2wOF--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KPH1FV_census02_jpg&q=75" alt="Stylised illustration of different people standing on a map of Aotearoa."></div><p align="center"><em>Stylised illustration of different people standing on a map of Aotearoa.</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1NqkOoMk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KJELZQ_DPA_Land_Base_Fishing_Workshop_for_Asian_Community_1_jpg?w=1200&ssl=1&quality=75" alt="Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand."></div><p align="center"><em>Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand.</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
@@ -1384,6 +1396,8 @@ For online shopping fraud, a hacker might have accessed a retailer's online cust
 
 Consumers were encouraged to check the association's website for more tips on banking safety, Beaumont said.
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1NqkOoMk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KJELZQ_DPA_Land_Base_Fishing_Workshop_for_Asian_Community_1_jpg?w=1200&ssl=1&quality=75" alt="Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand."></div><p align="center"><em>Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand.</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75" alt="Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75"></div>
@@ -1428,9 +1442,11 @@ Seymour昨天（周三）证实，自谈判开始以来，他只与国家党和�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Q69VrKcJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LWO3KT_copyright_image_286039&q=75" alt="Toilet paper rolls on wicker basket"></div><p align="center"><em>Toilet paper rolls on wicker basket</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Q69VrKcJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LWO3KT_copyright_image_286039?w=1200&ssl=1&quality=75" alt="Toilet paper rolls on wicker basket"></div><p align="center"><em>Toilet paper rolls on wicker basket</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--2q3M2wOF--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KPH1FV_census02_jpg&q=75" alt="Stylised illustration of different people standing on a map of Aotearoa."></div><p align="center"><em>Stylised illustration of different people standing on a map of Aotearoa.</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1NqkOoMk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KJELZQ_DPA_Land_Base_Fishing_Workshop_for_Asian_Community_1_jpg?w=1200&ssl=1&quality=75" alt="Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand."></div><p align="center"><em>Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand.</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
@@ -1512,9 +1528,11 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 
 案件被押后至2月再审。不过，沈易欣的律师约翰·卡恩（John Kahn）表示，他将申请安排下周开庭，以替当事人申请保释。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Q69VrKcJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LWO3KT_copyright_image_286039&q=75" alt="Toilet paper rolls on wicker basket"></div><p align="center"><em>Toilet paper rolls on wicker basket</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Q69VrKcJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LWO3KT_copyright_image_286039?w=1200&ssl=1&quality=75" alt="Toilet paper rolls on wicker basket"></div><p align="center"><em>Toilet paper rolls on wicker basket</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--2q3M2wOF--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KPH1FV_census02_jpg&q=75" alt="Stylised illustration of different people standing on a map of Aotearoa."></div><p align="center"><em>Stylised illustration of different people standing on a map of Aotearoa.</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1NqkOoMk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KJELZQ_DPA_Land_Base_Fishing_Workshop_for_Asian_Community_1_jpg?w=1200&ssl=1&quality=75" alt="Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand."></div><p align="center"><em>Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand.</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
@@ -1597,6 +1615,8 @@ The ABC had put questions to the ministry several hours before a daily press bri
 Deputy Commissioner Sirec suggested Shen was acting as a lone wolf rather than operating as part of a broader network.
 
 * This article first appeared in the ABC .
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1NqkOoMk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KJELZQ_DPA_Land_Base_Fishing_Workshop_for_Asian_Community_1_jpg?w=1200&ssl=1&quality=75" alt="Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand."></div><p align="center"><em>Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand.</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---tmT7lJJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
 
@@ -1690,9 +1710,11 @@ ANZ银行高级经济师Miles Workman认为，央行明年可能还会有两次�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Q69VrKcJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4LWO3KT_copyright_image_286039&q=75" alt="Toilet paper rolls on wicker basket"></div><p align="center"><em>Toilet paper rolls on wicker basket</em></p>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--Q69VrKcJ--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4LWO3KT_copyright_image_286039?w=1200&ssl=1&quality=75" alt="Toilet paper rolls on wicker basket"></div><p align="center"><em>Toilet paper rolls on wicker basket</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--2q3M2wOF--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KPH1FV_census02_jpg&q=75" alt="Stylised illustration of different people standing on a map of Aotearoa."></div><p align="center"><em>Stylised illustration of different people standing on a map of Aotearoa.</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1NqkOoMk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KJELZQ_DPA_Land_Base_Fishing_Workshop_for_Asian_Community_1_jpg?w=1200&ssl=1&quality=75" alt="Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand."></div><p align="center"><em>Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand.</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--7rZ-lUZV--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDP2W4_Junlin_png&q=75" alt="66-year-old fisherman, Junlin Zhou"></div><p align="center"><em>66-year-old fisherman, Junlin Zhou</em></p>
 
@@ -1708,7 +1730,7 @@ RNZ / News / 中文 / 精选新闻
 
 Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114284%2Fellerslie-26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4_7F3GUp--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLQFOI_amy_williams_profile_tight_2026_png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--4_7F3GUp--/w_32/f_auto/q_auto:eco/4JLQFOI_amy_williams_profile_tight_2026_png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1HzN9fqV--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75" alt="Ellerslie double-murder trial begins"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
 
@@ -1995,6 +2017,8 @@ The spokesperson said the society's priority was to act in the best interests of
 Lim is a former member of Auckland’s Ōtara-Papatoetoe Local Board, serving from November 2022 to October 2025.
 
 He unsuccessfully contested the Papatoetoe subdivision election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket in April.
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1NqkOoMk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KJELZQ_DPA_Land_Base_Fishing_Workshop_for_Asian_Community_1_jpg?w=1200&ssl=1&quality=75" alt="Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand."></div><p align="center"><em>Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand.</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---tmT7lJJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75" alt="Credit card payment EFTPOS"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
 

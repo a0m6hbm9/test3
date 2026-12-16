@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title><![CDATA[SBS Cantonese（澳洲特別廣播服務粵語頻道）]]></title>
-  <updated>2026-12-16T11:46:00+11:00</updated>
+  <updated>2026-12-16T13:38:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/which-supermarket-has-the-cheapest-groceries-in-choice-survey/8wipnk01g</id>
+    <title><![CDATA[燒烤食材邊間超市買最平？調查：價差近 20 元]]></title>
+    <updated>2026-12-16T13:38:00+11:00</updated>
+    <content type="html"><![CDATA[<p>澳洲消費者組織 CHOICE 公布最新季度超市價格調查，ALDI 再成為四大超市中價格最便宜的選擇。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/which-supermarket-has-the-cheapest-groceries-in-choice-survey/8wipnk01g"/>
+    <summary><![CDATA[澳洲消費者組織 CHOICE 公布最新季度超市價格調查，ALDI 再成為四大超市中價格最便宜的選擇。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-16T13:38:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/fusion-express-seafood-and-garlic-chive-pancakes/cys93djsj</id>
     <title><![CDATA[【派對小食】韓式海鮮韭菜煎餅]]></title>
@@ -24,10 +34,10 @@
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/skilled-migration-points-test-changes-australia-2027/a5oqkz6se</id>
     <title><![CDATA[全澳建築業缺14萬工人 專家質疑技術移民改革成效]]></title>
     <updated>2026-12-16T11:32:00+11:00</updated>
-    <content type="html"><![CDATA[<p>聯邦政府計劃改革技術移民計分制度，以吸引更多海外建築技工來澳洲，協助紓緩住屋短缺問題。不過，有移民專家認為，單靠調整計分制度，未必能夠有效增加建築工人數目，海外技工的專業資格認證才是主要障礙。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+    <content type="html"><![CDATA[<p>聯邦政府計劃改革技術移民計分制度，以吸引更多海外建築技工來澳洲，紓緩住屋短缺問題。有移民專家認為，單靠調整計分制度，未必能夠有效增加建築工人數目，海外技工的專業資格認證才是主要障礙。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
 </p>]]></content>
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/skilled-migration-points-test-changes-australia-2027/a5oqkz6se"/>
-    <summary><![CDATA[聯邦政府計劃改革技術移民計分制度，以吸引更多海外建築技工來澳洲，協助紓緩住屋短缺問題。不過，有移民專家認為，單靠調整計分制度，未必能夠有效增加建築工人數目，海外技工的專業資格認證才是主要障礙。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <summary><![CDATA[聯邦政府計劃改革技術移民計分制度，以吸引更多海外建築技工來澳洲，紓緩住屋短缺問題。有移民專家認為，單靠調整計分制度，未必能夠有效增加建築工人數目，海外技工的專業資格認證才是主要障礙。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-16T11:32:00+11:00</published>
   </entry>
   <entry>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/sydney-bushfire-threatens-homes-ahead-of-new-heatwave/zawg4cxwd"/>
     <summary><![CDATA[新州雪梨西南部 Wedderburn 發生山火，焚燒約 400 公頃林地。當局警告，周末熱浪來襲，火災風險將進一步上升。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese<br>]]></summary>
     <published>2026-12-10T18:12:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/chinese-candidates-result-in-victorian-state-election-2026/i87f99ubk</id>
-    <title><![CDATA[【維州選舉】三位華人當選州議員 悉數代表自由黨]]></title>
-    <updated>2026-12-10T17:24:00+11:00</updated>
-    <content type="html"><![CDATA[<p>今年維州議會選舉有超過 20 名華裔候選人參選，最終三人當選，其中兩人是連任。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese <br>
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/chinese-candidates-result-in-victorian-state-election-2026/i87f99ubk"/>
-    <summary><![CDATA[今年維州議會選舉有超過 20 名華裔候選人參選，最終三人當選，其中兩人是連任。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese <br>]]></summary>
-    <published>2026-12-10T17:24:00+11:00</published>
   </entry>
 </feed>

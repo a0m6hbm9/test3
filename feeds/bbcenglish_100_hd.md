@@ -14,6 +14,14 @@ The Times has reported details of a memo sent to Prime Minister Andy Burnham by 
 
 
 ---
+### Trump closes G20 summit by defending relationship with Putin
+
+*2026-12-16 02:34*
+
+The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.
+
+
+---
 ### Mother of Henry Nowak's killer to be deported on 9 January
 
 *2026-12-15 17:34*

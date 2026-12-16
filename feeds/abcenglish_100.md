@@ -1,3 +1,13 @@
+### How to watch and follow the second Australia-New Zealand Test
+
+*2026-12-16 02:41*
+
+Australia and New Zealand are off to Adelaide for the second Test of a four-game series. Here's everything you need to know before the first ball.
+
+標籤：Cricket、Sport
+
+
+---
 ### Pool shut after complaints of 'chemical burns' to kids and bleached swimmers
 
 *2026-12-16 02:29｜Sandy Powell*
@@ -8,7 +18,7 @@ A Tasmanian council has temporarily closed a public pool after parents complaine
 
 
 ---
-### Breaking: Man re-arrested over boat crash that killed wife and AFL player's mother
+### Man re-arrested over boat crash that killed wife and AFL player's mother
 
 *2026-12-16 02:16*
 
@@ -18,13 +28,13 @@ A man who allegedly skippered a boat that crashed and killed his wife and her fr
 
 
 ---
-### Breaking: Nicky Winmar guilty of strangling ex-girlfriend in Melbourne hotel room
+### Nicky Winmar guilty of strangling ex-girlfriend in Melbourne hotel room
 
 *2026-12-16 02:07｜Olivia Jenkins*
 
-Disgraced AFL great Nicky Winmar has been found guilty of strangling his ex-girlfriend during a drunken tirade in a hotel in Docklands last year.
+Disgraced AFL great Nicky Winmar has been found guilty of strangling his ex-girlfriend during a drunken rage in a Docklands hotel last year.
 
-標籤：Courts、Assault
+標籤：Courts、Assault、Domestic Violence
 
 
 ---
@@ -38,7 +48,7 @@ The Australian TV star, who won seven Logies for her role in Cop Shop, reflects 
 
 
 ---
-### Man faces 29 manslaughter charges over 2010 New Zealand mining disaster
+### Man to face manslaughter charges over one of NZ's worst industrial disasters
 
 *2026-12-16 01:47*
 
@@ -94,7 +104,7 @@ Authorities warn that due to AI, the frequency and scale of data breaches by cyb
 
 A fire that broke out on Tuesday has scorched nearly 400 hectares east of Tumut, with one home and several outbuildings destroyed.
 
-標籤：Bushfires
+標籤：Bushfires、Public Emergencies
 
 
 ---
@@ -158,7 +168,7 @@ US President Donald Trump says he is open to AI guardrails, provided Chinese Pre
 
 
 ---
-### Fishermen winched to safety after boat ends up wedged in cliff cave
+### Fishermen 'had to fight for their lives' after boat dashed against cliff
 
 *2026-12-16 00:04｜Monty Jacka*
 
@@ -235,13 +245,3 @@ Gulf residents face a more than 500km trek to access drug and alcohol treatment 
 Many of the female members of this club had never picked up a drill or saw before they joined. Now there is no stopping them.
 
 標籤：Woodworking、Community Organisations、Women
-
-
----
-### Two planes clip tails on the ground at New York Airport
-
-*2026-12-15 22:25*
-
-The Federal Aviation Authority is investigating if misty and rainy weather was a factor.
-
-標籤：Air Incidents

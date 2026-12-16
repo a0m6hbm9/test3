@@ -3970,7 +3970,7 @@ From Russia with Love
 
 網傳影片是泰國飛往莫斯科的班機，若是要防範鼠疫，應該是針對離開俄羅斯的班機進行檢疫，而非抵達俄羅斯的班機
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgzhBHoGVnp-Yo62IPIx7cJs9imSyyCcQ9bPYYipnN3dwGMkhtJvLH1a7Cmmglgh9DpnKlARu143AeSv9MapSEwaKP2nkW3xLjdfldxlB8fDBgCutn4Q41FXjDuGdC8CaKFkKcFQ5tyftvzxfnqMII6r7gugTRiEpcpPcodsT-3F3RCW0bOF_JBbtjfUxc%2Fs1600%2Fimage.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgzhBHoGVnp-Yo62IPIx7cJs9imSyyCcQ9bPYYipnN3dwGMkhtJvLH1a7Cmmglgh9DpnKlARu143AeSv9MapSEwaKP2nkW3xLjdfldxlB8fDBgCutn4Q41FXjDuGdC8CaKFkKcFQ5tyftvzxfnqMII6r7gugTRiEpcpPcodsT-3F3RCW0bOF_JBbtjfUxc%2Fs1600%2Fimage.jpeg&q=75"></div>
 
 俄國鼠疫實驗室傳第2人染不明肺炎 世衛要求說明
 

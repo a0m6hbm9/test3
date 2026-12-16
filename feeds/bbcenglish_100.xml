@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-16T02:02:13+00:00</updated>
+  <updated>2026-12-16T02:34:59+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -29,6 +29,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.]]></summary>
     <published>2026-12-15T22:17:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Trump closes G20 summit by defending relationship with Putin]]></title>
+    <updated>2026-12-16T02:34:59+00:00</updated>
+    <content type="html"><![CDATA[<p>The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.]]></summary>
+    <published>2026-12-16T02:34:59+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&amp;at_campaign=rss</id>
