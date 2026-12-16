@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-16T08:18:35+00:00</updated>
+  <updated>2026-12-16T08:23:02+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -102,7 +102,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Doomsday for Doomsday: Critics pan Marvel's Avengers reunion]]></title>
+    <title><![CDATA[Doomsday for Doomsday: Reviews pan Marvel's Avengers reunion]]></title>
     <updated>2026-12-16T04:54:22+00:00</updated>
     <content type="html"><![CDATA[<p>Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.
 </p>]]></content>
@@ -119,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cr5y1vn46476o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.]]></summary>
     <published>2026-12-16T05:56:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[G20 exposes rifts between Trump and allies on Russia]]></title>
-    <updated>2026-12-16T01:44:27+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.]]></summary>
-    <published>2026-12-16T01:44:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -149,6 +139,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.]]></summary>
     <published>2026-12-16T00:23:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[G20 exposes rifts between Trump and allies on Russia]]></title>
+    <updated>2026-12-16T01:44:27+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.]]></summary>
+    <published>2026-12-16T01:44:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -272,13 +272,23 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[The visually impaired 'climbing nerd' whose summit keeps getting higher]]></title>
+    <title><![CDATA[The visually impaired 'climbing nerd' with new summit to scale]]></title>
     <updated>2026-12-16T06:44:15+00:00</updated>
     <content type="html"><![CDATA[<p>Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.]]></summary>
     <published>2026-12-16T06:44:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[No win in nine - can O'Neil save big-spending Ipswich?]]></title>
+    <updated>2026-12-16T08:23:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?]]></summary>
+    <published>2026-12-16T08:23:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&amp;at_campaign=rss</id>
@@ -292,7 +302,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Teenager Self becomes second-youngest main-draw winner]]></title>
+    <title><![CDATA[Self, 17, becomes second-youngest main-draw winner]]></title>
     <updated>2026-12-15T17:14:45+00:00</updated>
     <content type="html"><![CDATA[<p>Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes.
 </p>]]></content>

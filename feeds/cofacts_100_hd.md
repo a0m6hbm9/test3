@@ -1,3 +1,43 @@
+### https://www.facebook.com/share/r/1HFCbJY2Ec/?mibextid=wwXIfr
+
+*2026-12-16 08:53｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1HFCbJY2Ec/?mibextid=wwXIfr
+
+
+---
+### 【Apple ID 安全狀態對比】
+
+*2026-12-16 08:46｜Cofacts 真的假的（社群查核資料）*
+
+【Apple ID 安全狀態對比】
+
+目前狀態：⚠️ 異常（系統攔截中）
+
+交易項目：Nintendo eShop 禮物卡 3000 元（30 張）
+
+交易金額：NT$ 90,000
+
+交易日期：2026/12/16
+
+目前結果：未能成功付款，疑似有未經授權的購買行為且登入裝置異常。
+
+目標狀態：✅ 安全（恢復正常）
+
+處理要求：由於此筆交易與您一貫的消費模式不符，為避免帳號ID遭鎖定，請於 2026/12/16 23:59 前聯絡 Apple 支援中心處理。
+
+注意事項：
+
+- 若為本人操作：請勿手動嘗試付款，系統將自動從您綁定的信用卡／簽帳金融卡扣款並寄出禮物卡。
+
+- 若非本人授權：代表您的 Apple ID 帳密可能已遭外洩，請立即聯絡 Apple 支援中心Line。
+
+支援中心Line ID：@603jljzj
+
+https://line.me/ti/p/~@603jljzj
+
+
+---
 ### (詐騙宣導)
 
 *2026-12-16 08:20｜Cofacts 真的假的（社群查核資料）*
@@ -1449,19 +1489,3 @@ https://pop-proj.ndc.gov.tw/Custom_Fast_Statistics_Search.aspx?d=H08&m=81&n=235&
 *2026-12-15 03:39｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/-ePw2qLRBa8?is=teMO4Lw0qLif6xLM
-
-
----
-### 這影片說的是Kensington這城市、在那里?
-
-*2026-12-15 03:39｜Cofacts 真的假的（社群查核資料）*
-
-這影片說的是Kensington這城市、在那里?
-
-
----
-### https://youtube.com/shorts/oPzkzNfvaY0?si=f-6RBzvlnCxerZqq
-
-*2026-12-15 03:14｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/oPzkzNfvaY0?si=f-6RBzvlnCxerZqq

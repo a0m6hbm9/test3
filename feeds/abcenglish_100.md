@@ -1,4 +1,4 @@
-### We tracked influencer Lily Jay’s trail of deceit across the world
+### We tracked influencer Lily Jay's trail of deceit across the world
 
 *2026-12-16 08:32｜Matt Martino, Cherine Yazbeck, Lucy Carter, Michael Workman, and Maryanne Taouk*
 

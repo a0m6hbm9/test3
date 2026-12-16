@@ -378,11 +378,31 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 
 ---
+### 四川第18座民用机场 乐山机场正式通航
+
+*2026-12-16 16:55｜联合早报*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c459aa28655d723c3424596c7a431869e4a19e6c43ed31be5953dac3271c88ba?w=800&ssl=1&quality=75" alt="1中国四川省的乐山机场星期三（12月16日）正式通航。图为乐山机场出发大厅（上）和到达大厅一角。 （中新社）"></div><p align="center"><em>1中国四川省的乐山机场星期三（12月16日）正式通航。图为乐山机场出发大厅（上）和到达大厅一角。 （中新社）</em></p>
+
+中国四川省的乐山机场星期三（12月16日）正式通航，由杭州萧山国际机场起飞的川航3U6237次航班当天上午平稳降落。乐山由此成为四川省第18座民用运输机场，也是成都平原经济区唯一具备“公铁水空”全方式联运条件的综合交通节点。
+
+据新华社报道，乐山机场2022年8月开工建设，占地7000亩（653个足球场大小）、航站楼面积3万平方米，距离乐山市中心直线距离约14公里，按2035年旅客吞吐量260万人次、货邮吞吐量1.6万吨远景目标规划建设。
+
+航站楼综合体以“远航的舟楫”为设计意象，深度融合“山水嘉州”“云海峨眉”地域文化符号，通过优化采光、通风、节水等设计，系统性降低机场运行能耗。
+
+乐山机场一名负责人介绍，星期三开通了乐山到浙江杭州、乐山到湖北武汉往返航线，12月31日将开通乐山到云南西双版纳、乐山到河南郑州往返航线。今后，还将持续新开、加密优质航线，不断完善航线网络布局，计划2027年通航10个城市，并同步畅通航空货运通道。
+
+随着乐山机场的通航，“一张登机牌畅游乐山”惠民活动也在当地同步展开。其中，峨眉山景区、乐山大佛景区等多家景区，推出进港登机牌畅享半价或免首道门票的优惠。
+
+標籤：四川、机场
+
+
+---
 ### 中国外交部回应中美是否延长贸易休战：应落实好两国元首共识
 
 *2026-12-16 16:32｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a48b19bfaba8347e9553d1266f38fed269bbf9ed90b94f2e575b3b31824dcb3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中美元首今年第四次会晤落幕，外界关注两国将于明年1月到期的贸易休战协议是否延长。对此中国外交部发言人郭嘉昆星期三（12月16日）称，中美双方应当共同落实好两国元首达成的重要共识，维护中美经贸关系稳定发展态势。 （中国外交部档案照片）"></div><p align="center"><em>中美元首今年第四次会晤落幕，外界关注两国将于明年1月到期的贸易休战协议是否延长。对此中国外交部发言人郭嘉昆星期三（12月16日）称，中美双方应当共同落实好两国元首达成的重要共识，维护中美经贸关系稳定发展态势。 （中国外交部档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a48b19bfaba8347e9553d1266f38fed269bbf9ed90b94f2e575b3b31824dcb3?w=800&ssl=1&quality=75" alt="中美元首今年第四次会晤落幕，外界关注两国将于明年1月到期的贸易休战协议是否延长。对此中国外交部发言人郭嘉昆星期三（12月16日）称，中美双方应当共同落实好两国元首达成的重要共识，维护中美经贸关系稳定发展态势。 （中国外交部档案照片）"></div><p align="center"><em>中美元首今年第四次会晤落幕，外界关注两国将于明年1月到期的贸易休战协议是否延长。对此中国外交部发言人郭嘉昆星期三（12月16日）称，中美双方应当共同落实好两国元首达成的重要共识，维护中美经贸关系稳定发展态势。 （中国外交部档案照片）</em></p>
 
 中美元首今年第四次会晤落幕，外界关注两国将于明年1月到期的贸易休战协议是否延长。对此中国外交部称，中美双方应当共同落实好两国元首达成的重要共识，维护中美经贸关系稳定发展态势。
 
@@ -394,9 +414,9 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 此次晚宴的另一大焦点是可能延长贸易休战协议，目前的协议将于1月10日到期。根据协议，美国暂停对中国加征超高额关税，在2025年双方针锋相对的贸易战引发市场动荡后，维持了局势稳定。如果北京同意延期，将继续暂停对稀土金属的出口管制，并增加农产品采购。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc32246d381fadb3a5d9cbbced35bdb0671f6f69db50ce134b88bb86d3e0e9f4&q=75" alt="【视频】北京称中美元首晚宴达成重要共识 习近平提台湾问题"></div><p align="center"><em>【视频】北京称中美元首晚宴达成重要共识 习近平提台湾问题</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc32246d381fadb3a5d9cbbced35bdb0671f6f69db50ce134b88bb86d3e0e9f4?w=800&ssl=1&quality=75" alt="【视频】北京称中美元首晚宴达成重要共识 习近平提台湾问题"></div><p align="center"><em>【视频】北京称中美元首晚宴达成重要共识 习近平提台湾问题</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0150e5e1db3bedeff890cb4feeb8e381be8befdf49e7f7034408197d7139ccd2&q=75" alt="特朗普为习近平设私人晚宴 持续两个半小时后结束"></div><p align="center"><em>特朗普为习近平设私人晚宴 持续两个半小时后结束</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0150e5e1db3bedeff890cb4feeb8e381be8befdf49e7f7034408197d7139ccd2?w=800&ssl=1&quality=75" alt="特朗普为习近平设私人晚宴 持续两个半小时后结束"></div><p align="center"><em>特朗普为习近平设私人晚宴 持续两个半小时后结束</em></p>
 
 特朗普上周称，贸易休战协议将延长，但未透露具体细节，不过他指中国将购买更多大豆以及此前承诺采购的其他产品。
 
@@ -410,35 +430,27 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 
 *2026-12-16 16:11｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff67c344f8d0608d77261e06e29448a4e235f186d6787c467d150109054697cca%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国兵器工业集团研发的军用人形机器人上周在珠海航展首次公开亮相。图为12月7日，一名人形机器人士兵在中国兵器工业集团展馆内向俄罗斯联邦军事技术合作局副局长巴比奇（Mikhail Babich）敬礼。 （路透社）"></div><p align="center"><em>中国兵器工业集团研发的军用人形机器人上周在珠海航展首次公开亮相。图为12月7日，一名人形机器人士兵在中国兵器工业集团展馆内向俄罗斯联邦军事技术合作局副局长巴比奇（Mikhail Babich）敬礼。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f67c344f8d0608d77261e06e29448a4e235f186d6787c467d150109054697cca?w=800&ssl=1&quality=75" alt="中国兵器工业集团研发的军用人形机器人上周在珠海航展首次公开亮相。图为12月7日，一名人形机器人士兵在中国兵器工业集团展馆内向俄罗斯联邦军事技术合作局副局长巴比奇（Mikhail Babich）敬礼。 （路透社）"></div><p align="center"><em>中国兵器工业集团研发的军用人形机器人上周在珠海航展首次公开亮相。图为12月7日，一名人形机器人士兵在中国兵器工业集团展馆内向俄罗斯联邦军事技术合作局副局长巴比奇（Mikhail Babich）敬礼。 （路透社）</em></p>
 
 美国两家智库分析采购记录发现，中国军方及其关联机构持续寻求采购英伟达（Nvidia）晶片，用于机器人、无人机等军事人工智能（AI）项目。
 
 《华尔街日报》星期二（12月15日）报道，乔治城大学科技政策研究智库（CSET）以及詹姆斯敦基金会（Jamestown Foundation）分析采购文件和其他政府记录发现，尽管美国禁止向中国军方出口特定先进技术，解放军及其关联机构仍在寻求购入英伟达晶片，以开展AI实验。这是相关研究结果首次对外公开。
 
-数据显示，中国军事机构订购的硬件横跨英伟达多条产品线，包括用于控制无人机集群的机器人“大脑”，用于训练大语言模型的高性能服务器，以及用于运行作战模拟软件的消费级图形处理器（consumer-level GPU）。
+CSET分析中国非涉密军事采购平台上的招标公告发现，自2023年年中以来，中国军方单位及关联机构至少79次提出采购数据中心级AI晶片的需求。这些晶片受到美国对华出口管制。部分招标公告列出的晶片规格与英伟达产品相符，更多公告则直接点名要求采购英伟达晶片。
+
+据悉，相关硬件横跨英伟达多条产品线，包括用于控制无人机集群的机器人“大脑”，用于训练大语言模型的高性能服务器，以及用于运行作战模拟软件的消费级图形处理器（consumer-level GPU）。
 
 采购文件显示，中国兵器工业集团旗下具身智能机器人企业五八智能，数月前曾采购一款由英伟达设计、用于智能机器人的晶片。报道称，五八智能也是本月珠海航展上亮相的人形机器人士兵的设计方。
 
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/887157e2aea6a3de906053ac806ff804da7b010ef71bc50d17356772e5b2b6bd?w=800&ssl=1&quality=75" alt="英伟达法律顾问证词与黄仁勋相左 国会质疑声更大"></div><p align="center"><em>英伟达法律顾问证词与黄仁勋相左 国会质疑声更大</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/044a440640a20e4c1d7a0957d2299422953a14b97674bdc5577d7db6ec79b5a8?w=800&ssl=1&quality=75" alt="【视频】中国国产军用人形机器人首次亮相珠海航展"></div><p align="center"><em>【视频】中国国产军用人形机器人首次亮相珠海航展</em></p>
+
 不过，这不意味着五八智能成功购入晶片，也不意味着它在设计这款机器人士兵时使用了英伟达技术。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F24952b04ac1852c450d352cf5d0e29d7562c331f5229540d171ea3c81ef509ab&q=75" alt="珠海航展签约额超2900亿人民币"></div><p align="center"><em>珠海航展签约额超2900亿人民币</em></p>
+英伟达首席执行官黄仁勋此前承认，曾与客户公司超速国际（Megaspeed）前高管黄乐发生婚外情。超速国际涉嫌协助将受美国出口管制的英伟达晶片转运至中国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F044a440640a20e4c1d7a0957d2299422953a14b97674bdc5577d7db6ec79b5a8&q=75" alt="【视频】中国国产军用人形机器人首次亮相珠海航展"></div><p align="center"><em>【视频】中国国产军用人形机器人首次亮相珠海航展</em></p>
-
-CSET分析中国非涉密军事采购平台上的招标公告发现，自2023年年中以来，中国军方单位及关联机构至少79次提出采购数据中心级AI晶片的需求。这些晶片属于美国对华出口管制范围，即使买家是非军事客户，出口到中国同样受到限制。部分招标公告列出的晶片规格与英伟达产品相符，更多公告则直接点名要求采购英伟达晶片。
-
-CSET指出，其收集的数据并不完整，未涵盖涉密采购平台上的招标公告。因此，中国军方对英伟达高端处理器的实际需求可能更大。
-
-数据也显示，过去两年，中国军方对国产晶片的采购需求增加了一倍以上，但对英伟达硬件的需求并未因此而明显下降。自2023年底美国扩大对华高性能晶片出口管制以来，中国军方对英伟达晶片的采购需求仍持续存在。
-
-报道指出，部分采购需求在英伟达推出新产品后不久便出现。例如，英伟达2025年1月推出GeForce RTX 5090晶片，四个月后，一支驻扎在西藏、靠近中印边境的军事单位发布招标公告，拟采购这款晶片，用于空中三维测绘系统。该系统将结合中国初创公司深度求索（DeepSeek）的AI模型，分析高空无人机拍摄的影像。
-
-据悉，这类采购通常只涉及少量晶片，供部署在实际应用场景中的系统使用。这显示解放军更关注如何将现有AI模型应用于军事任务，而非自行训练新的尖端模型。
-
-报道也称，招标公告列出的用途包括追踪和识别水下目标、训练战斗机飞行员与无人机“忠诚僚机”协同作战，以及开展网络战场景模拟测试等。
-
-分析指出，英伟达晶片的一大优势是，能以远低于中国竞争对手的功耗，提供相当甚至更强的AI性能。对于需要部署到战场上的机器人而言，这种高能效尤为重要，否则电池很快就会耗尽，机器人也就失去了实用价值。
+美国国会议员随后就晶片流入中国及英伟达是否知情等问题质询黄仁勋。黄仁勋说，他看过英伟达晶片遭走私至中国的相关报道， 但否认知道中国军方正在使用英伟达晶片 。
 
 標籤：英伟达、晶片、解放军、人工智能、机器人
 
@@ -448,7 +460,7 @@ CSET指出，其收集的数据并不完整，未涵盖涉密采购平台上的�
 
 *2026-12-16 16:09｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Facf8861e4bee88e6d47e5dcb72afaf8d138d75a12cc4b260b11da2f5626586c4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中国国家主席习近平（右一背对镜头者）和日本首相高市早苗（右二），当地时间星期二（12月15日）在二十国集团（G20）峰会间隙交谈了约90秒。这是去年11月高市发表“台湾有事论”、导致中日关系跌入低谷以来，两国领导人持续时间最长的一次公开交谈。右三是中国外长王毅。 （CNBC直播视频截图）"></div><p align="center"><em>中国国家主席习近平（右一背对镜头者）和日本首相高市早苗（右二），当地时间星期二（12月15日）在二十国集团（G20）峰会间隙交谈了约90秒。这是去年11月高市发表“台湾有事论”、导致中日关系跌入低谷以来，两国领导人持续时间最长的一次公开交谈。右三是中国外长王毅。 （CNBC直播视频截图）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/acf8861e4bee88e6d47e5dcb72afaf8d138d75a12cc4b260b11da2f5626586c4?w=800&ssl=1&quality=75" alt="中国国家主席习近平（右一背对镜头者）和日本首相高市早苗（右二），当地时间星期二（12月15日）在二十国集团（G20）峰会间隙交谈了约90秒。这是去年11月高市发表“台湾有事论”、导致中日关系跌入低谷以来，两国领导人持续时间最长的一次公开交谈。右三是中国外长王毅。 （CNBC直播视频截图）"></div><p align="center"><em>中国国家主席习近平（右一背对镜头者）和日本首相高市早苗（右二），当地时间星期二（12月15日）在二十国集团（G20）峰会间隙交谈了约90秒。这是去年11月高市发表“台湾有事论”、导致中日关系跌入低谷以来，两国领导人持续时间最长的一次公开交谈。右三是中国外长王毅。 （CNBC直播视频截图）</em></p>
 
 中国国家主席习近平和日本首相高市早苗，本周在二十国集团（G20）峰会间隙交谈了约90秒。对于中方向高市早苗传递了什么信息，中国外交部并未回应，仅称中方关于中日关系的立场是明确的。
 
@@ -460,9 +472,9 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 共同社引述高市在迈阿密举行的、面向日本国内外记者的记者会上透露，她与习近平就中国甘肃省发生的地震进行了交谈。高市询问是否需要日本提供援助，习近平对日方的慰问表示感谢，并介绍了灾害应对情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcfa9fc50f2656af995aa10a33b3dc8cc2183d4c88f70d9f2316270e80af7501c&q=75" alt="交谈90秒 习近平与高市进行一年多来最长公开交谈"></div><p align="center"><em>交谈90秒 习近平与高市进行一年多来最长公开交谈</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cfa9fc50f2656af995aa10a33b3dc8cc2183d4c88f70d9f2316270e80af7501c?w=800&ssl=1&quality=75" alt="交谈90秒 习近平与高市进行一年多来最长公开交谈"></div><p align="center"><em>交谈90秒 习近平与高市进行一年多来最长公开交谈</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6cedd6776d7f26f11a79faeb893acfc71ada268fc283aa8f5dc1acdf62616314&q=75" alt="高市早苗G20峰会期间主动跟习近平握手"></div><p align="center"><em>高市早苗G20峰会期间主动跟习近平握手</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6cedd6776d7f26f11a79faeb893acfc71ada268fc283aa8f5dc1acdf62616314?w=800&ssl=1&quality=75" alt="高市早苗G20峰会期间主动跟习近平握手"></div><p align="center"><em>高市早苗G20峰会期间主动跟习近平握手</em></p>
 
 中国甘肃省会宁县星期一（14日）清晨发生5.8级地震，造成62人遇难。高市早苗说：“今天上午在全体会议开始前，我询问了地震救援工作的进展和当前灾情，并询问中方是否需要日本提供援助。”
 
@@ -480,7 +492,7 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 *2026-12-16 16:00｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4eefc89bc0327b784e9e582f564e9fab2961851867433727c893a995e567b921%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="台北市副市长林奕华（前右）与上海市副市长卢山（前左）星期三（12月16日）于双城论坛交流，双方中午出席上海市政府举办的答谢宴。 （自由时报）"></div><p align="center"><em>台北市副市长林奕华（前右）与上海市副市长卢山（前左）星期三（12月16日）于双城论坛交流，双方中午出席上海市政府举办的答谢宴。 （自由时报）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4eefc89bc0327b784e9e582f564e9fab2961851867433727c893a995e567b921?w=800&ssl=1&quality=75" alt="台北市副市长林奕华（前右）与上海市副市长卢山（前左）星期三（12月16日）于双城论坛交流，双方中午出席上海市政府举办的答谢宴。 （自由时报）"></div><p align="center"><em>台北市副市长林奕华（前右）与上海市副市长卢山（前左）星期三（12月16日）于双城论坛交流，双方中午出席上海市政府举办的答谢宴。 （自由时报）</em></p>
 
 台北上海双城论坛星期三（12月16日）上午举办后随即结束，上海副市长卢山当天中午在答谢宴上说，此次论坛筹备执行中出现不少“小插曲、小变故”，对各方表示感谢。他随后便搭机离台，在台时间仅约24小时。
 
@@ -492,9 +504,9 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 林奕华称，这次双城论坛筹备期间，台北市刚经历激烈选举，筹办过程格外辛苦，她感谢台北和上海双方工作团队，称中间很多的艰辛有些是不足为外人道，也向幕后工作人员致上谢意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10bde2f785cc560f2e92e76576f3c805fbfd18007fe95fe52ede4df620100a1c&q=75" alt="蒋万安：两岸飞机船舰对峙越少 和平对话越多"></div><p align="center"><em>蒋万安：两岸飞机船舰对峙越少 和平对话越多</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/10bde2f785cc560f2e92e76576f3c805fbfd18007fe95fe52ede4df620100a1c?w=800&ssl=1&quality=75" alt="蒋万安：两岸飞机船舰对峙越少 和平对话越多"></div><p align="center"><em>蒋万安：两岸飞机船舰对峙越少 和平对话越多</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec363f472de9bf85d806b8638af077a599082b8b51f69bc55a86ad5f34f46de3&q=75" alt="双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”"></div><p align="center"><em>双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec363f472de9bf85d806b8638af077a599082b8b51f69bc55a86ad5f34f46de3?w=800&ssl=1&quality=75" alt="双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”"></div><p align="center"><em>双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”</em></p>
 
 林奕华还透露，台北市立动物园两只白手长臂猿“夏强”、“立可白”即将进入检疫程序，若顺利，预计农历年前启程前往上海。她最后也和卢山一样，以“明年上海再相见”作结。
 
@@ -510,7 +522,7 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 *2026-12-16 15:13｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feefdf118efc2c7974a95d6748d80ff42333376b9cc03ae15fa2e11e2c8a8c27c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="一篇关于“卖淫母亲被嫖客杀害，靠卖淫培养出三名高学历女儿”的争议报道，在中国热传引起舆论撕裂。有人借此案反思中国社会保障缺位的同时，也出现质疑报道将矛头对准女性的批评声音。 （示意图）"></div><p align="center"><em>一篇关于“卖淫母亲被嫖客杀害，靠卖淫培养出三名高学历女儿”的争议报道，在中国热传引起舆论撕裂。有人借此案反思中国社会保障缺位的同时，也出现质疑报道将矛头对准女性的批评声音。 （示意图）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/eefdf118efc2c7974a95d6748d80ff42333376b9cc03ae15fa2e11e2c8a8c27c?w=800&ssl=1&quality=75" alt="一篇关于“卖淫母亲被嫖客杀害，靠卖淫培养出三名高学历女儿”的争议报道，在中国热传引起舆论撕裂。有人借此案反思中国社会保障缺位的同时，也出现质疑报道将矛头对准女性的批评声音。 （示意图）"></div><p align="center"><em>一篇关于“卖淫母亲被嫖客杀害，靠卖淫培养出三名高学历女儿”的争议报道，在中国热传引起舆论撕裂。有人借此案反思中国社会保障缺位的同时，也出现质疑报道将矛头对准女性的批评声音。 （示意图）</em></p>
 
 （北京综合讯）一篇关于“卖淫母亲被嫖客杀害，靠卖淫培养出三名高学历女儿”的争议报道，在中国热传引起舆论撕裂。有声音借此案反思中国社会保障缺位的同时，也出现质疑报道将矛头对准女性的批评。
 
@@ -538,7 +550,7 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 *2026-12-16 15:12｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F099bf577c6e938ca0493811cb655cb3128bbe3f107a43a79e2f4b4551040fa27%3Fo%3Dzbimg%26oloc%3Dse&q=60" alt="尽管冬天已经到来，但中国南方多地天气本月初仍明显回暖，大部地区偏高6摄氏度或以上。图为上海市民12月1日在长宁区黄金城道银杏树下拍照。 （中新社）"></div><p align="center"><em>尽管冬天已经到来，但中国南方多地天气本月初仍明显回暖，大部地区偏高6摄氏度或以上。图为上海市民12月1日在长宁区黄金城道银杏树下拍照。 （中新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/099bf577c6e938ca0493811cb655cb3128bbe3f107a43a79e2f4b4551040fa27?w=800&ssl=1&quality=65" alt="尽管冬天已经到来，但中国南方多地天气本月初仍明显回暖，大部地区偏高6摄氏度或以上。图为上海市民12月1日在长宁区黄金城道银杏树下拍照。 （中新社）"></div><p align="center"><em>尽管冬天已经到来，但中国南方多地天气本月初仍明显回暖，大部地区偏高6摄氏度或以上。图为上海市民12月1日在长宁区黄金城道银杏树下拍照。 （中新社）</em></p>
 
 中国官方通报称，2027年将聚焦安全前沿，积极应对超强厄尔尼诺影响，提升极端天气监测预警能力，健全以气象预警为先导的应急联动机制，筑牢气象防灾减灾第一道防线。
 
@@ -560,7 +572,7 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 *2026-12-16 14:26｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F636a4ef3fa75a455b23ff1def9d287bd0eb75b56389b2e91065987ca1a8960ca%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="台积电是全球最大的晶圆代工企业，占全球晶圆代工市场逾七成份额，并在先进制程领域占据主导地位。图为12月3日摄于美国亚利桑那州凤凰城的台积电厂区。 （法新社）"></div><p align="center"><em>台积电是全球最大的晶圆代工企业，占全球晶圆代工市场逾七成份额，并在先进制程领域占据主导地位。图为12月3日摄于美国亚利桑那州凤凰城的台积电厂区。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/636a4ef3fa75a455b23ff1def9d287bd0eb75b56389b2e91065987ca1a8960ca?w=800&ssl=1&quality=75" alt="台积电是全球最大的晶圆代工企业，占全球晶圆代工市场逾七成份额，并在先进制程领域占据主导地位。图为12月3日摄于美国亚利桑那州凤凰城的台积电厂区。 （法新社）"></div><p align="center"><em>台积电是全球最大的晶圆代工企业，占全球晶圆代工市场逾七成份额，并在先进制程领域占据主导地位。图为12月3日摄于美国亚利桑那州凤凰城的台积电厂区。 （法新社）</em></p>
 
 美国得克萨斯州州长阿博特星期二（12月15日）宣布，台湾晶片制造商台积电已选择得州布拉佐斯县（Brazos County），作为其投资226亿元（美元，下同，294亿新元）的新半导体制造园区的选址。
 
@@ -572,9 +584,9 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 本月早些时候，美国总统特朗普曾透露，台积电可能会在得州建设设施。随后，在该公司亚利桑那州晶片制造园区第五期工程的仪式上，首席执行官魏哲家宣布计划在美国追加投资1000亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e7d18d9d34c0fad84f57e56f34cc02fe6446f160d1bed22cad915c24d24b571&q=75" alt="张忠谋不认同“矽盾”论 怀疑北京高层也不这么看"></div><p align="center"><em>张忠谋不认同“矽盾”论 怀疑北京高层也不这么看</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e7d18d9d34c0fad84f57e56f34cc02fe6446f160d1bed22cad915c24d24b571?w=800&ssl=1&quality=75" alt="张忠谋不认同“矽盾”论 怀疑北京高层也不这么看"></div><p align="center"><em>张忠谋不认同“矽盾”论 怀疑北京高层也不这么看</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fedec9689e0050a82e01145201728b34c0c9ad16930e722d191fe5409329815e7&q=75" alt="台积电11月营收同比增63.5% 首11个月突破5万亿新台币"></div><p align="center"><em>台积电11月营收同比增63.5% 首11个月突破5万亿新台币</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/edec9689e0050a82e01145201728b34c0c9ad16930e722d191fe5409329815e7?w=800&ssl=1&quality=75" alt="台积电11月营收同比增63.5% 首11个月突破5万亿新台币"></div><p align="center"><em>台积电11月营收同比增63.5% 首11个月突破5万亿新台币</em></p>
 
 在美国主要客户要求扩大本土产能后，台积电一直在评估亚利桑那州以外的扩张机会，并最终锁定得克萨斯州。
 
@@ -590,7 +602,7 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 *2026-12-16 13:39｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc7a88f5db170bd0857f3776554f93ae4f6e54991f882b2f83aad894da90226c4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="台北上海双城论坛星期三（12月16日）上午登场，台北市长蒋万安称，两岸飞机船舰的呼啸与对峙越少，双城和平对话的共好与美好就会越多。 （彭博社）"></div><p align="center"><em>台北上海双城论坛星期三（12月16日）上午登场，台北市长蒋万安称，两岸飞机船舰的呼啸与对峙越少，双城和平对话的共好与美好就会越多。 （彭博社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c7a88f5db170bd0857f3776554f93ae4f6e54991f882b2f83aad894da90226c4?w=800&ssl=1&quality=75" alt="台北上海双城论坛星期三（12月16日）上午登场，台北市长蒋万安称，两岸飞机船舰的呼啸与对峙越少，双城和平对话的共好与美好就会越多。 （彭博社）"></div><p align="center"><em>台北上海双城论坛星期三（12月16日）上午登场，台北市长蒋万安称，两岸飞机船舰的呼啸与对峙越少，双城和平对话的共好与美好就会越多。 （彭博社）</em></p>
 
 台北上海双城论坛星期三（12月16日）登场，台北市长蒋万安形容，双城论坛是在波谲云诡的两岸关系中，可以稳健前行的一叶扁舟，并称两岸飞机船舰的呼啸与对峙越少，双城和平对话的共好与美好就会越多。
 
@@ -602,9 +614,9 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 蒋万安称，无论未来四年的环境如何，双城论坛基本上将持续举行。他说：“这不仅是台北市民主流的认可，也是在波涛诡谲的两岸关系里，可以稳健前行的一叶扁舟。我们珍惜这份机缘，也会呵护这个机会。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec363f472de9bf85d806b8638af077a599082b8b51f69bc55a86ad5f34f46de3&q=75" alt="双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”"></div><p align="center"><em>双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec363f472de9bf85d806b8638af077a599082b8b51f69bc55a86ad5f34f46de3?w=800&ssl=1&quality=75" alt="双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”"></div><p align="center"><em>双城论坛前夕 蒋万安称“双城好、两岸好” 卢山强调“两岸一家亲”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6bc00aed915e023724d00d29ada328c2e73aa249d79e403997ace86417d4878&q=75" alt="据报陶晶莹将主持双城论坛 开艺人主持先例"></div><p align="center"><em>据报陶晶莹将主持双城论坛 开艺人主持先例</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6bc00aed915e023724d00d29ada328c2e73aa249d79e403997ace86417d4878?w=800&ssl=1&quality=75" alt="据报陶晶莹将主持双城论坛 开艺人主持先例"></div><p align="center"><em>据报陶晶莹将主持双城论坛 开艺人主持先例</em></p>
 
 蒋万安也期盼两岸能够珍惜台北与上海共同搭建的双城论坛。他说，双城论坛不唱高调、异中求同，从城市治理的角度出发，尊重专业、以人为本，从市民的衣食住行、教育娱乐到城市的长远规划，都是施政的重点。
 
@@ -630,7 +642,7 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 
 张国清也提到，要更好统筹发展和安全，强化金融监管和风险防控。要以提高国际化为突破口，提升金融机构全球竞争力。要把加强党的领导贯穿于“五个中心”建设的全过程和各方面，以党建引领经济高质量发展，把党的政治优势、组织优势转化为发展优势、治理效能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0424b405f040cb30ff667a4f48326c3e238f250d9d0ecd766670c7411a3ea1b9&q=75" alt="杨丹旭：张国清空降上海滩的“救火”任务"></div><p align="center"><em>杨丹旭：张国清空降上海滩的“救火”任务</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0424b405f040cb30ff667a4f48326c3e238f250d9d0ecd766670c7411a3ea1b9?w=800&ssl=1&quality=75" alt="杨丹旭：张国清空降上海滩的“救火”任务"></div><p align="center"><em>杨丹旭：张国清空降上海滩的“救火”任务</em></p>
 
 当天下午，张国清也先后到上海亿通国际股份有限公司、大宗商品可信贸易综合服务管理平台，了解国际贸易“单一窗口”、跨境电子商务公共服务平台和大宗贸易供应链产业体系建设等情况。
 
@@ -639,30 +651,6 @@ G20领导人迈阿密峰会次日全体会议，当地时间星期二（12月15�
 张国清也在调研期间说，要按照中央经济工作会议部署，把思想和干劲聚焦到高质量发展上来，更好为全国挑大梁、作贡献。
 
 標籤：上海
-
-
----
-### 国民党台北市议员汪志冰涉诈领助理费 被声押禁见
-
-*2026-12-16 13:10｜联合早报*
-
-台湾在野的国民党台北市议员汪志冰因涉嫌诈领助理费近2000万元（新台币，下同，78万5705新元），被检察官向法院申请羁押禁见。
-
-综合《联合报》和TVBS新闻网报道，七度当选台北市第一选区（士林、北投）市议员的汪志冰，遭检举长期诈领助理费。士林地检署星期二（12月15日）指挥搜索十处地点，并约谈汪志冰等人。经检方连夜复讯，汪志冰星期三（16日）清晨被当庭逮捕，并被检察官声请羁押禁见。
-
-检方认为，汪志冰涉嫌利用胞兄充当人头，诈领助理费长达17年，金额初估近2000万元。
-
-面对现场记者询问，汪志冰仅回应：“不能讲话。”
-
-经检方连夜侦讯，汪志冰的大哥和二哥分别以10万元和15万元交保，其他涉案人员则分别以5万至20万元交保。汪志冰的特别助理谢秀玲也被当庭逮捕，与汪志冰同遭声押禁见。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51fc05915b454d075b6c4439062e0242e96a74be7bba5e385354b06685082782&q=75" alt="新闻人间：国民党火有了，锅呢？"></div><p align="center"><em>新闻人间：国民党火有了，锅呢？</em></p>
-
-汪志冰在今年“九合一”地方选举中顺利连任，原定12月25日宣誓就职，如今因涉贪被声押，能否亲自到场宣誓仍存在变数。
-
-台北市议会正副议长选举也将在12月25日登场，由于蓝绿席次未过半，正副议长选举备受关注。《联合报》报道认为，汪志冰若被羁押，对表态角逐议长的国民党市议员陈炳甫有不小影响。
-
-標籤：国民党、台北
 
 
 ---
@@ -974,11 +962,39 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 
 ---
-### 董事长涉转运晶片被控后辞职 利通电子周三跌停
+### 胜科工业与道达尔能源合资 在新加坡开展液化天然气加注业务
+
+*2026-12-16 16:54｜王阳发*
+
+胜科工业与道达尔能源合资 在新加坡开展液化天然气加注业务
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/89f90237a85c3034390f49ca78d1e007cc85ef31f095d0e910b234a4b1440ca5?w=800&ssl=1&quality=75" alt="胜科工业是新加坡交易所主板上市公司。公司星期三开盘至今股价涨1.13%至6.24元。 （胜科工业提供）"></div>
+
+胜科工业是新加坡交易所主板上市公司。公司星期三开盘至今股价涨1.13%至6.24元。 （胜科工业提供）
+
+法国石油巨头道达尔能源（TotalEnergies）星期三（12月16日）披露，已与（Sembcorp Industries）签署协议，将组建一家各持股50%的合资企业，在新加坡开展加注（LNG bunkering）业务。
+
+路透社星期三报道说，道达尔能源称，这家名为“胜科道达尔能源液化天然气加注公司”（Sembcorp TotalEnergies LNG Bunkering）的合资企业，计划自2027年1月起在新加坡投入并运营一艘全新的1万8600立方公尺液化天然气加注船（bunker vessel）。这艘船所用的液化天然气将由胜科工业供应，并由道达尔能源提供支持。
+
+胜科工业是新加坡交易所主板。公司星期三开盘至今股价涨1.13%至6.24元。
+
+4.41亿元收购泰电企两业务各33%股权 胜科工业股价起近4%
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6165c8575b643ad7a19e47e340d8365747022ed31c2447308c6768e8bc46f1f1?w=800&ssl=1&quality=75" alt="4.41亿元收购泰电企两业务各33%股权 胜科工业股价起近4%"></div>
+
+胜科工业与马国国油公司合作 未来可相互买卖液化天然气
+
+Prime美国房地产投资信托 超7亿元贷款延长两个月到期
+
+標籤：胜科工业、液化天然气、上市公司
+
+
+---
+### 董事长涉转运英伟达晶片被控后辞职 利通电子周三跌停
 
 *2026-12-16 16:26｜李涛*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb5e819b2ecabde9e4e273fdddf9195f4e0ecdcef670f1cb16ab6a82585304c2d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="被美国提控的中国籍商人邵树伟（左）宣布辞去董事长职位，他曾与早前已被美国提控的超微电脑（Super Micro）创办人廖益贤之间有互动。 （取自美国司法部）"></div><p align="center"><em>被美国提控的中国籍商人邵树伟（左）宣布辞去董事长职位，他曾与早前已被美国提控的超微电脑（Super Micro）创办人廖益贤之间有互动。 （取自美国司法部）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b5e819b2ecabde9e4e273fdddf9195f4e0ecdcef670f1cb16ab6a82585304c2d?w=800&ssl=1&quality=75" alt="被美国提控的中国籍商人邵树伟（左）宣布辞去董事长职位，他曾与早前已被美国提控的超微电脑（Super Micro）创办人廖益贤之间有互动。 （取自美国司法部）"></div><p align="center"><em>被美国提控的中国籍商人邵树伟（左）宣布辞去董事长职位，他曾与早前已被美国提控的超微电脑（Super Micro）创办人廖益贤之间有互动。 （取自美国司法部）</em></p>
 
 近期遭美国指控涉参与将 英伟达 晶片非法转运至中国，中国籍商人邵树伟宣布辞去江苏利通电子董事长一职。消息传出后，公司股价星期三（12月16日）跌停。
 
@@ -990,9 +1006,9 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 尽管辞职，邵树伟仍是江苏利通电子的实际控制人之一，直接和间接合计持有公司37.45%的股份。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f51eee2ef52754995566c15756aeb8d884098dbb6d2b4877a10bc8c16d038ae&q=75" alt="美智库：中国军方持续寻购英伟达晶片 用于无人机机器人等项目"></div><p align="center"><em>美智库：中国军方持续寻购英伟达晶片 用于无人机机器人等项目</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f51eee2ef52754995566c15756aeb8d884098dbb6d2b4877a10bc8c16d038ae?w=800&ssl=1&quality=75" alt="美智库：中国军方持续寻购英伟达晶片 用于无人机机器人等项目"></div><p align="center"><em>美智库：中国军方持续寻购英伟达晶片 用于无人机机器人等项目</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a88b618ab3b9e62d1d593fb7edb4ff4c3b53dba5be88a8d63b51fe2f3379b1d&q=75" alt="特朗普警告勿将黄仁勋推向中国"></div><p align="center"><em>特朗普警告勿将黄仁勋推向中国</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a88b618ab3b9e62d1d593fb7edb4ff4c3b53dba5be88a8d63b51fe2f3379b1d?w=800&ssl=1&quality=75" alt="特朗普警告勿将黄仁勋推向中国"></div><p align="center"><em>特朗普警告勿将黄仁勋推向中国</em></p>
 
 邵树伟是在12月8日被美国司法部起诉。美国当局指控他涉嫌合谋将搭载英伟达先进人工智能晶片的服务器非法转运至中国。事发后，他在12月10日仍 主持旗下上市公司的业绩发布会 ，并称公司及海外子公司始终“坚持合法经营”。
 
@@ -1010,7 +1026,7 @@ IMF指出，星期二的决定意味着约9亿美元可立即拨付，令这项�
 
 Prime美国房地产投资信托 超7亿元贷款延长两个月到期
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F642152552b4747005f00965904de078f4a8fb23dc0f46a7a799709ecbcd91ff1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="管理公司正与相关贷款方合作，为信托另一家独资子公司Prime US-Sorrento Towers的6695万美元贷款到期日，延长约60天。 （Prime美国房地产投资信托提供）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/642152552b4747005f00965904de078f4a8fb23dc0f46a7a799709ecbcd91ff1?w=800&ssl=1&quality=75" alt="管理公司正与相关贷款方合作，为信托另一家独资子公司Prime US-Sorrento Towers的6695万美元贷款到期日，延长约60天。 （Prime美国房地产投资信托提供）"></div>
 
 管理公司正与相关贷款方合作，为信托另一家独资子公司Prime US-Sorrento Towers的6695万美元贷款到期日，延长约60天。 （Prime美国房地产投资信托提供）
 
@@ -1026,13 +1042,15 @@ Prime美国房地产投资信托（Prime US REIT）独资子公司Prime US-Lower
 
 需求良好 Prime美国REIT第三季净房地产收入增24.4%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8044194fbb5289dad7c0b43b20d133457439783e154edce1ff0a7006417e830&q=55" alt="需求良好 Prime美国REIT第三季净房地产收入增24.4%"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8044194fbb5289dad7c0b43b20d133457439783e154edce1ff0a7006417e830?w=800&ssl=1&quality=65" alt="需求良好 Prime美国REIT第三季净房地产收入增24.4%"></div>
 
 Prime美国房地产投资信托 上半年每单位派息增至0.5美分
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0c6f8d399fba433960e874f45e6d86ca2fe4d2433a1c6c2dfeda39955e44a13&q=75" alt="Prime美国房地产投资信托 上半年每单位派息增至0.5美分"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0c6f8d399fba433960e874f45e6d86ca2fe4d2433a1c6c2dfeda39955e44a13?w=800&ssl=1&quality=75" alt="Prime美国房地产投资信托 上半年每单位派息增至0.5美分"></div>
 
 星展：海指明年底可达5550点 明年股市崩盘概率达25%
+
+胜科工业与道达尔能源合资 在新加坡开展液化天然气加注业务
 
 標籤：房地产投资信托、融资
 
@@ -1042,7 +1060,7 @@ Prime美国房地产投资信托 上半年每单位派息增至0.5美分
 
 *2026-12-16 14:44｜罗美琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41a5b65954008470c9e13f9ede78f1979b08c8f91d0d128983e2aa57cc3a9b9b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="在星期三（12月16日）发布的报告中，星展指出，海指自9月的高峰下跌超过17%，于4700点水平会呈现买入契机。 （档案照片）"></div><p align="center"><em>在星期三（12月16日）发布的报告中，星展指出，海指自9月的高峰下跌超过17%，于4700点水平会呈现买入契机。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/41a5b65954008470c9e13f9ede78f1979b08c8f91d0d128983e2aa57cc3a9b9b?w=800&ssl=1&quality=75" alt="在星期三（12月16日）发布的报告中，星展指出，海指自9月的高峰下跌超过17%，于4700点水平会呈现买入契机。 （档案照片）"></div><p align="center"><em>在星期三（12月16日）发布的报告中，星展指出，海指自9月的高峰下跌超过17%，于4700点水平会呈现买入契机。 （档案照片）</em></p>
 
 星展集团 研究发布的2027年 新加坡股市 前瞻报告预测， 海峡时报指数 在今年第四季将达到低点，并预计海指明年年底有望达到5550点。
 
@@ -1054,9 +1072,9 @@ Prime美国房地产投资信托 上半年每单位派息增至0.5美分
 
 经济师也分析了三个可能出现的经济情况。一是经济增长速度有45%的概率放缓，但现代服务，即信息通信科技和专业服务，增长将保持韧性，这有助支撑UMS控股（UMS Integration）和福根集团（Frencken）取得超越市场盈利的增长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04583a3a8bfb9ea5013f869cae1dca17596afde4d18d28a8f3abd07cba6e0440&q=75" alt="美元走强消费低迷 星展分析师下调三零售股目标价"></div><p align="center"><em>美元走强消费低迷 星展分析师下调三零售股目标价</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/04583a3a8bfb9ea5013f869cae1dca17596afde4d18d28a8f3abd07cba6e0440?w=800&ssl=1&quality=75" alt="美元走强消费低迷 星展分析师下调三零售股目标价"></div><p align="center"><em>美元走强消费低迷 星展分析师下调三零售股目标价</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1b61df293c68ce0207bdf6daf6b00318714cee03efea665a1c4a2309764a5ed7&q=75" alt="布局2027年 七招打造高韧性投资组合"></div><p align="center"><em>布局2027年 七招打造高韧性投资组合</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1b61df293c68ce0207bdf6daf6b00318714cee03efea665a1c4a2309764a5ed7?w=800&ssl=1&quality=75" alt="布局2027年 七招打造高韧性投资组合"></div><p align="center"><em>布局2027年 七招打造高韧性投资组合</em></p>
 
 明年出现股市崩盘的概率达25%，这对海指权重最大的银行股造成压力。信贷利差扩大和经济增长放缓推高了银行的信贷成本，而降息则压缩了利润率。
 
@@ -1080,7 +1098,7 @@ Prime美国房地产投资信托 上半年每单位派息增至0.5美分
 
 *2026-12-16 12:26｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65bc4ed576704c40405508f6b4aa64e8b1a07a1c7b69b2c93cd20e8272eb0752%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="摩根大通策略师团队将标普500指数明年底目标位从8200点下调至7700点，已低于美国银行的7800点目标位。 （路透社）"></div><p align="center"><em>摩根大通策略师团队将标普500指数明年底目标位从8200点下调至7700点，已低于美国银行的7800点目标位。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/65bc4ed576704c40405508f6b4aa64e8b1a07a1c7b69b2c93cd20e8272eb0752?w=800&ssl=1&quality=75" alt="摩根大通策略师团队将标普500指数明年底目标位从8200点下调至7700点，已低于美国银行的7800点目标位。 （路透社）"></div><p align="center"><em>摩根大通策略师团队将标普500指数明年底目标位从8200点下调至7700点，已低于美国银行的7800点目标位。 （路透社）</em></p>
 
 鉴于金融条件收紧以及人工智能（AI）周期风险，更多策略师大幅下调美国股市2027年底目标位。
 
@@ -1092,9 +1110,9 @@ Prime美国房地产投资信托 上半年每单位派息增至0.5美分
 
 富国银行首席股票策略师公布标普500指数新的交易区间，建议在指数处于7000点时买入股票，在7500点时卖出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c30ad2b7175c71b6bc097ae20fb16bf9b0eb07c67d02370fba8f955d9e50ec1&q=75" alt="淡马锡视近期AI股抛售为加仓良机 拟扩大相关投资"></div><p align="center"><em>淡马锡视近期AI股抛售为加仓良机 拟扩大相关投资</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c30ad2b7175c71b6bc097ae20fb16bf9b0eb07c67d02370fba8f955d9e50ec1?w=800&ssl=1&quality=75" alt="淡马锡视近期AI股抛售为加仓良机 拟扩大相关投资"></div><p align="center"><em>淡马锡视近期AI股抛售为加仓良机 拟扩大相关投资</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f6087695de6585b6aee2785c953e3ec3ff95fce605067882fe2afec68fef938&q=75" alt="美国就业数据疲弱 AI投资忧虑加剧 美股重挫"></div><p align="center"><em>美国就业数据疲弱 AI投资忧虑加剧 美股重挫</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f6087695de6585b6aee2785c953e3ec3ff95fce605067882fe2afec68fef938?w=800&ssl=1&quality=75" alt="美国就业数据疲弱 AI投资忧虑加剧 美股重挫"></div><p align="center"><em>美国就业数据疲弱 AI投资忧虑加剧 美股重挫</em></p>
 
 巴克莱、高盛和摩根士丹利对明年年末标普500指数的目标位预测则较高，是8700点。
 
@@ -1118,7 +1136,7 @@ Prime美国房地产投资信托 上半年每单位派息增至0.5美分
 
 *2026-12-16 11:40｜罗美琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff5ab5e9f831485a3c1596bed25d2c5dc9dcde6e4d98b9989d4793781f117ff36%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="截至星期三早上11时25分，新交所的股价起0.10%，报19.94元。 （档案照片）"></div><p align="center"><em>截至星期三早上11时25分，新交所的股价起0.10%，报19.94元。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f5ab5e9f831485a3c1596bed25d2c5dc9dcde6e4d98b9989d4793781f117ff36?w=800&ssl=1&quality=75" alt="截至星期三早上11时25分，新交所的股价起0.10%，报19.94元。 （档案照片）"></div><p align="center"><em>截至星期三早上11时25分，新交所的股价起0.10%，报19.94元。 （档案照片）</em></p>
 
 新加坡交易所（SGX） 旗下的波罗的海航运交易所（The Baltic Exchange）和瑞士大宗商品贸易商摩科瑞能源贸易（Mercuria Energy Trading），就涉及油轮定价数据准确性的诉讼中，获法庭裁定胜诉。
 
@@ -1130,7 +1148,7 @@ Prime美国房地产投资信托 上半年每单位派息增至0.5美分
 
 根据彭博社报道，法官贝克（Andrew Baker）说，摩科瑞能源未能证明，它在审讯中提出的诉讼请求成立，因此驳回摩科瑞能源的诉讼请求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd4bc7ab4681c9604da4e7b3b592f4613680f18190d8225488c96c90f1458c1db&q=75" alt="新交所：摩科瑞对海航运交易所违反合约指控不属实"></div><p align="center"><em>新交所：摩科瑞对海航运交易所违反合约指控不属实</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d4bc7ab4681c9604da4e7b3b592f4613680f18190d8225488c96c90f1458c1db?w=800&ssl=1&quality=75" alt="新交所：摩科瑞对海航运交易所违反合约指控不属实"></div><p align="center"><em>新交所：摩科瑞对海航运交易所违反合约指控不属实</em></p>
 
 判决结论认为，摩科瑞能源未能证明截至2026年7月3日，波罗的海航运交易所已超过采取行动的合理期限。
 
@@ -1154,7 +1172,7 @@ Prime美国房地产投资信托 上半年每单位派息增至0.5美分
 
 *2026-12-16 10:15｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff27dfecd75c498bbf6b3e1c154f1a1fd417e97bf77fab1e471044c39d8e9f0d9%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="自2023年以来，东南亚数据中心获得约480亿美元（约624亿新元）的银团贷款，其中约三分之一由东南亚贷款机构提供。图为马来西亚吉隆坡的一座数据中心内部。 （彭博社）"></div><p align="center"><em>自2023年以来，东南亚数据中心获得约480亿美元（约624亿新元）的银团贷款，其中约三分之一由东南亚贷款机构提供。图为马来西亚吉隆坡的一座数据中心内部。 （彭博社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f27dfecd75c498bbf6b3e1c154f1a1fd417e97bf77fab1e471044c39d8e9f0d9?w=800&ssl=1&quality=75" alt="自2023年以来，东南亚数据中心获得约480亿美元（约624亿新元）的银团贷款，其中约三分之一由东南亚贷款机构提供。图为马来西亚吉隆坡的一座数据中心内部。 （彭博社）"></div><p align="center"><em>自2023年以来，东南亚数据中心获得约480亿美元（约624亿新元）的银团贷款，其中约三分之一由东南亚贷款机构提供。图为马来西亚吉隆坡的一座数据中心内部。 （彭博社）</em></p>
 
 美国收紧先进晶片出口限制，冲击东南亚数据中心发展热潮。新加坡银行业明年的贷款增长和手续费收入恐受影响，银行业者也开始担忧交易减少和花红缩水。
 
@@ -1166,9 +1184,9 @@ Prime美国房地产投资信托 上半年每单位派息增至0.5美分
 
 多名银行业人士透露， 美国晶片出口限制 带来的不确定性，加上AI相关资产价格波动，预计加大明年争取融资交易和达到与花红挂钩的业绩目标的难度。不过，部分银行可能根据市场环境调整业绩目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ecd95afc2597a880f674f2c74c6558b56ba37e1a859574f4b7eb033a777f477&q=75" alt="算力电力与碳成本：新加坡数据中心布局的攻与守"></div><p align="center"><em>算力电力与碳成本：新加坡数据中心布局的攻与守</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ecd95afc2597a880f674f2c74c6558b56ba37e1a859574f4b7eb033a777f477?w=800&ssl=1&quality=75" alt="算力电力与碳成本：新加坡数据中心布局的攻与守"></div><p align="center"><em>算力电力与碳成本：新加坡数据中心布局的攻与守</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb950427ad566188081b460bc626976cbd67d7d2863b2d323ac6188a0e053ff29&q=75" alt="凯德投资启动日本大阪数据中心项目 2029年下半年竣工"></div><p align="center"><em>凯德投资启动日本大阪数据中心项目 2029年下半年竣工</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b950427ad566188081b460bc626976cbd67d7d2863b2d323ac6188a0e053ff29?w=800&ssl=1&quality=75" alt="凯德投资启动日本大阪数据中心项目 2029年下半年竣工"></div><p align="center"><em>凯德投资启动日本大阪数据中心项目 2029年下半年竣工</em></p>
 
 据知情人士透露，一家新加坡银行在年终业绩检讨中发现，相当大一部分贷款手续费收入来自数据中心融资交易，引发内部讨论这类交易减少会如何影响未来的花红。
 
@@ -1192,7 +1210,7 @@ Prime美国房地产投资信托 上半年每单位派息增至0.5美分
 
 *2026-12-16 10:00｜李涛*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F519a5630f1b378086116d0ac465b88cfc275d1565d95c6b37d41f6833bf3b28d%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="Radiant World创办人纳哈尔（Pinkesh Nahar，右）的代表律师星期二（12月15日）要求伦敦法院解除针对他的资产冻结令。 （彭博社）"></div><p align="center"><em>Radiant World创办人纳哈尔（Pinkesh Nahar，右）的代表律师星期二（12月15日）要求伦敦法院解除针对他的资产冻结令。 （彭博社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/519a5630f1b378086116d0ac465b88cfc275d1565d95c6b37d41f6833bf3b28d?w=800&ssl=1&quality=75" alt="Radiant World创办人纳哈尔（Pinkesh Nahar，右）的代表律师星期二（12月15日）要求伦敦法院解除针对他的资产冻结令。 （彭博社）"></div><p align="center"><em>Radiant World创办人纳哈尔（Pinkesh Nahar，右）的代表律师星期二（12月15日）要求伦敦法院解除针对他的资产冻结令。 （彭博社）</em></p>
 
 总部设在新加坡的铁矿石贸易商Radiant World，近期卷入的贸易融资欺诈案越滚越大。公司一名高管在提交给英国伦敦法院的证人陈述中承认，公司曾伪造贸易伙伴的电邮，并针对同一批货物制作两套交易文件。
 
@@ -1204,9 +1222,9 @@ Prime美国房地产投资信托 上半年每单位派息增至0.5美分
 
 Radiant World和Sapphire被指利用涉嫌虚假的发票，取得超过10亿美元的融资。这起案件是近年来金属贸易领域规模最大的涉嫌欺诈案之一。 新加坡警方此前也证实 ，正在调查Radiant World。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a88c08f5b7e2c84340e3a2b1d0df1290c2827a448aa5c78c91c91985c594acf&q=75" alt="嘉能可首席执行官：对铁矿石贸易商Radiant World审查仍在进行中"></div><p align="center"><em>嘉能可首席执行官：对铁矿石贸易商Radiant World审查仍在进行中</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a88c08f5b7e2c84340e3a2b1d0df1290c2827a448aa5c78c91c91985c594acf?w=800&ssl=1&quality=75" alt="嘉能可首席执行官：对铁矿石贸易商Radiant World审查仍在进行中"></div><p align="center"><em>嘉能可首席执行官：对铁矿石贸易商Radiant World审查仍在进行中</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdcaa3ae18aaf9b77b72e1056c47fc5dea179dd567c5a4ddac7739c6ddee34eb0&q=75" alt="传Radiant World与合作方在新加坡起诉嘉能可 索20亿美元"></div><p align="center"><em>传Radiant World与合作方在新加坡起诉嘉能可 索20亿美元</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dcaa3ae18aaf9b77b72e1056c47fc5dea179dd567c5a4ddac7739c6ddee34eb0?w=800&ssl=1&quality=75" alt="传Radiant World与合作方在新加坡起诉嘉能可 索20亿美元"></div><p align="center"><em>传Radiant World与合作方在新加坡起诉嘉能可 索20亿美元</em></p>
 
 Radiant World旗下公司负责营运和文件管理的高管瓦尔马（Harinakshi Varma）在证人陈述中说，她按照两家公司高层的指示，针对同一批货物制作两套交易文件。
 
@@ -1232,7 +1250,7 @@ Radiant World否认存在不当行为，并已在新加坡起诉嘉能可，索�
 
 *2026-12-16 09:22｜罗美琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2524723bf9bcc244fb45f211e2290b68570c62967099d4af66b990b905c84174%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="截至星期三（12月16日）早上9时零5分，海峡时报指数跌0.98%或46.5点，报4713.02点。 （档案照片）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2524723bf9bcc244fb45f211e2290b68570c62967099d4af66b990b905c84174?w=800&ssl=1&quality=75" alt="截至星期三（12月16日）早上9时零5分，海峡时报指数跌0.98%或46.5点，报4713.02点。 （档案照片）"></div>
 
 截至星期三（12月16日）早上9时零5分，海峡时报指数跌0.98%或46.5点，报4713.02点。 （档案照片）
 
@@ -1244,7 +1262,7 @@ Radiant World否认存在不当行为，并已在新加坡起诉嘉能可，索�
 
 唯一的上升股是星狮地产信托（Frasers Centrepoint Trust），起0.48%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F70ed42c16adcf70b6b7696b741d30ff64d5e926b9524c767b96c5b50497906c0&q=75" alt="星期三可关注股票"></div><p align="center"><em>星期三可关注股票</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/70ed42c16adcf70b6b7696b741d30ff64d5e926b9524c767b96c5b50497906c0?w=800&ssl=1&quality=75" alt="星期三可关注股票"></div><p align="center"><em>星期三可关注股票</em></p>
 
 AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点
 
@@ -1260,7 +1278,7 @@ AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点
 
 *2026-12-16 08:59｜罗美琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e6c5ac288d3f1d46cb3e3555f4ea26a46d91ad689a8afdc9d25e79b1d60cb99%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e6c5ac288d3f1d46cb3e3555f4ea26a46d91ad689a8afdc9d25e79b1d60cb99?w=800&ssl=1&quality=75"></div>
 
 美国隔夜股市在星期二（12月15日）回吐早盘的涨幅，三大股指都以跌盘收市。
 
@@ -1272,7 +1290,7 @@ AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点
 
 另一方面，美国上个月的生产者价格涨幅大，加强市场对美国联邦储备局再度加息的预期。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc4c61d61280cac76e5f4841148f289c110b425598ab77bb83b1e845608acb97&q=75" alt="AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点"></div><p align="center"><em>AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc4c61d61280cac76e5f4841148f289c110b425598ab77bb83b1e845608acb97?w=800&ssl=1&quality=75" alt="AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点"></div><p align="center"><em>AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点</em></p>
 
 市场对人工智能的持续性疑虑，拖累亚太股市下跌。海峡时报指数星期二闭市下跌1.29%或62.32点， 报4759.52点 。
 
@@ -1296,85 +1314,55 @@ AI忧虑蔓延亚股集体下滑 海指周二跌1.29%至4759.52点
 
 
 ---
-### 霸王茶姬新加坡前主要特许经营商 陷次级许可协议纠纷
+### 马来西亚东铁通车  新加坡港的生意会被抢走吗？
 
-*2026-12-15 23:27｜李蕙心*
+*2026-12-16 17:00｜林慧彦*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11aef9e222bf924b9e0303db41ccd1c4b5f69f1d066e04ac33a85c335ddb0768%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="诉方指辩方隐瞒了Ampersand7与拥有Chagee品牌的中国公司终止特许经营协议的事实，而它们当时受到租约和已投入的装修成本“挟持”，而签署了Ampstea特许经营协议。 （档案照片）"></div><p align="center"><em>诉方指辩方隐瞒了Ampersand7与拥有Chagee品牌的中国公司终止特许经营协议的事实，而它们当时受到租约和已投入的装修成本“挟持”，而签署了Ampstea特许经营协议。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e6c576da68943033b814b12bdc09a6323b42243e1b82173fd5c07bfa2dff50c?w=800&ssl=1&quality=75"></div>
 
-奶茶品牌霸王茶姬（Chagee）新加坡的前次级特许经营商起诉主要特许经营商Ampersand7，并指公司刻意隐瞒与中国品牌方终止合作的事，诱导它接受更换品牌的建议，以趁机推出自家品牌Ampstea。
+耗资超过500亿令吉（约156亿新元）、全长约665公里的马来西亚东海岸铁路（ECRL），12月12日正式开通首阶段客运服务。这条横贯马来半岛四个州属的大型铁路工程，究竟能为马来西亚带来什么改变？又会不会影响新加坡港的生意？
 
-起诉方除了两家前次级特许经营公司Sole Relief和Big Big Cup之外，还有股东兼董事颜婉珊（人名译音，Gan Wan Shan）
+目前通车的是雪州鹅唛至丹州哥打峇鲁约523公里的路段，让往返巴生谷和东海岸的居民与游客，多了一种交通选择。
 
-诉方指Ampersand7、公司负责人钟志宏（Sean Choong Zhi Hong）、业务发展经理翁贤敏（Lisa Ong Shiang Mei）和供应原料的子公司&7 Trade & Services，存在虚假陈述及合谋欺诈行为。
+但东铁不只是为了载客。根据马来西亚交通部11月在国会的答复，东铁计划于2027年1月率先在文冬（Bentong）至巴西富地（Pasir Putih）路段启动货运服务，通往港口的铁路支线将分阶段开放。连接西海岸巴生港的第二阶段，则预计2028年投入运营。
 
-诉方指辩方隐瞒了Ampersand7与拥有Chagee品牌的中国公司终止许可协议的事实，而它们当时受到租约和已投入的装修成本“挟持”，而签署了Ampstea许可协议。
+届时，这条横贯半岛东西两岸的“陆上桥梁”，将为货物提供一条新的运输路线。但铁路真的比海运更省时、更划算吗？港口装卸、铁路班次和运输成本，会带来哪些挑战？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4591f99b62881e51c1ff7aea4c93e0cfc462c2d31eb46536c2c3a027d61993c&q=75" alt="中国品牌为什么集体涌入新加坡？| 现在事"></div><p align="center"><em>中国品牌为什么集体涌入新加坡？| 现在事</em></p>
+马来西亚希望借助东铁改善国内交通与物流，带动东海岸经济活动。但铁路能否吸引足够货源？新加坡作为国际集装箱转运枢纽，多年来建立的航线和物流服务网络，又会受到多大影响？点击视频，看看新马学者怎么说。
 
-针对这起由高庭审理的诉讼，辩方代表律师玛穆贾纳维（Mahmood Gaznavi）和利扎贾纳维（Rezza Gaznavi）申请暂停诉讼程序，并获得批准。
-
-这是因为诉方于两年前便与Ampersand7和&7 Trade & Services对簿公堂，而未付清当时的相关费用。
-
-根据高庭星期一（12月14日）公布的判词，法庭下令诉方须在明年3月12日前，付清3万多元的法律费用，以及缴交10万元保证金，以备若这次索偿失败时用于支付辩方的法律费用。
-
-这起纠纷的起因，是辩方在失去霸王茶姬新加坡特许经营权后推出自家品牌所引发的。
-
-判词显示，Ampersand7于2019年8月，从中国云南铭味餐饮管理有限公司（Yunnan Mingwei Catering Management）获得霸王茶姬的新加坡特许经营权。
-
-Big Big Cup在2021年5月与Ampersand7签署了次级许可协议。
-
-2023年7月，Sole Relief接管了新达城商场内由另一家次级特许经营商的霸王茶姬门店。公司也在隔月就拟议中的JEM新门店，签署了次级许可协议。
-
-Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的郭姓顾问，与中方的主要许可协议已经终止。公司计划推出新品牌Ampstea，而Sole Relief和Big Big Cup能在新品牌下继续经营。
-
-可是双方就那次会议的谈话内容，说辞不一。
-
-诉方说，钟志宏在会议中表示会免除四家前霸王茶姬门店，转到Ampstea品牌后的特许经营费。他还说是中方提前终止主要特许经营协议，原因是霸王茶姬在新加坡很受欢迎，而中方要保留收入。
-
-诉方还称，Ampersand7的与中方的协议为期三年，短于总长10年的次级许可协议。
-
-此外，Ampersand7并未在2023年6月17日之前延长与中方的协议，却在7月告诉起诉方，可接手新达城的霸王茶姬店，但实际上，主要协议在8月失效后，这间店就无法继续在霸王茶姬品牌下经营。
-
-诉方指钟志宏做出不实陈述，目的是诱使当时面临巨大财务压力的Sole Relief承诺更换品牌。辩方则说，颜婉珊同意换成Ampstea品牌。
-
-辩方回应说，主要协议是在2023年11月与中方共同决定终止。
-
-诉方曾于2024年入禀国家法院，第一次起诉Ampersand7并要求赔偿。但这起原本较小型的诉讼，随着诉方去年入禀高庭发起索偿逾100万元的诉讼后而终止。
-
-&7 Trade & Services也在2024年反过来就所供应的原料未付款项，起诉这两家次级特许经营商。当时法院做出缺席裁决，判&7 Trade & Services胜诉。Sole Relief和Big Big Cup被令支付共14万元。
-
-標籤：高庭、法律、法庭、法庭新闻、餐饮业
+標籤：马来西亚、东铁、东海岸铁路项目、新加坡、铁路、物流、集装箱、大士港口
 
 
 ---
-### 默迪卡民调：安华满意度56%
+### 默迪卡民调：安华满意度回升至56%
 
 *2026-12-16 15:59｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb697cd46dab8dbd3d8e71f4b8bea70f38349a0b91f412e21cd29867f1ee2d506%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="马国著名智库默迪卡中心星期三（12月16日）发布的最新民调报告显示，首相安华的满意度从今年8月的50%回升至56%，上升6个百分点。 （取自安华脸书）"></div><p align="center"><em>马国著名智库默迪卡中心星期三（12月16日）发布的最新民调报告显示，首相安华的满意度从今年8月的50%回升至56%，上升6个百分点。 （取自安华脸书）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b697cd46dab8dbd3d8e71f4b8bea70f38349a0b91f412e21cd29867f1ee2d506?w=800&ssl=1&quality=75" alt="马来西亚著名智库默迪卡中心星期三（12月16日）发布的最新民调显示，首相安华的满意度从今年8月的50%回升至56%，4个月内上升6个百分点。 （取自安华脸书）"></div><p align="center"><em>马来西亚著名智库默迪卡中心星期三（12月16日）发布的最新民调显示，首相安华的满意度从今年8月的50%回升至56%，4个月内上升6个百分点。 （取自安华脸书）</em></p>
 
-马来西亚著名智库默迪卡中心最新公布的民意调查数据显示，首相安华的满意度从今年8月的50%回升至56%，上升6个百分点，远高于其他马国领袖。
+（吉隆坡综合讯）马来西亚著名智库默迪卡中心最新民意调查显示，首相安华的满意度从今年8月的50%回升至56%，上升6个百分点，远高于国内其他政治领袖。
 
-据《星洲日报》报道，默迪卡民调中心星期三（12月16日）公布的最新民调报告显示，首投族及第二次投票的选民中，约三分之二对安华的表现给出正面评价。
+据《星洲日报》报道，默迪卡民调中心星期三（12月16日）公布的最新民调报告显示，首投族及第二次投票的选民当中，约三分之二对安华的表现给出正面评价。
 
-报告显示，反对党土著团结党主席及前首相慕尤丁的满意度为34%，仅次于安华。其他依次为前经济部长拉菲兹（32%）、伊斯兰党主席哈迪阿旺（25%），以及副首相及巫统主席阿末扎希（22%）。
+根据这份民调，满意度居次的是前首相及现任反对党土著团结党主席慕尤丁，满意度为34%，落后安华22个百分点。
 
-报告指出，随着2026年步入尾声，在马六甲州选举落幕及2027年财政预算案顺利提呈后，安华的满意度进一步上升。
+其他政治领袖满意度依序为前经济部长拉菲兹（32%）、伊斯兰党主席哈迪阿旺（25%），以及副首相及巫统主席阿末扎希（22%）。
 
-民调也显示，56%受访者满意安华表现，41%不满意，净满意度达正15个百分点，是五名受调查政治领袖中，唯一取得正净满意度的领袖。
+报告指出，2026年步入尾声，马六甲州选举落幕，2027年财政预算案顺利提呈，让安华的满意度上扬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2cf14aabf3e77a857c6642384a0f8074b18ee9613d4d1f89d46992591d6e8c2c&q=75" alt="首相也不例外 安华：政府领导人都应申报资产"></div><p align="center"><em>首相也不例外 安华：政府领导人都应申报资产</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2cf14aabf3e77a857c6642384a0f8074b18ee9613d4d1f89d46992591d6e8c2c?w=800&ssl=1&quality=75" alt="首相也不例外 安华：政府领导人都应申报资产"></div><p align="center"><em>首相也不例外 安华：政府领导人都应申报资产</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F126d0a788a090c528ad51cba1d3c3fb2d5c976172dfe9002fac075d599841aa8&q=75" alt="纳入宗教与慈善组织 马国扩大柴油补贴范围"></div><p align="center"><em>纳入宗教与慈善组织 马国扩大柴油补贴范围</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/126d0a788a090c528ad51cba1d3c3fb2d5c976172dfe9002fac075d599841aa8?w=800&ssl=1&quality=75" alt="纳入宗教与慈善组织 马国扩大柴油补贴范围"></div><p align="center"><em>纳入宗教与慈善组织 马国扩大柴油补贴范围</em></p>
+
+民调也显示，56%受访者满意安华表现，41%不满意，净满意度达正15个百分点，是上述受调查政治领袖中，唯一取得正净满意度的领袖。
 
 默迪卡中心认为，安华满意度提升，关键因素包括政府推出多项重要措施，例如惠及全民的RON95汽油补贴计划，以及近期获得通过的2027年财政预算案。
 
-报告指出，民众对2027年财政预算案的满意度高达59%，另有57%受访者认同，这份财案反映希盟领导的政府了解人民面对的问题。
+报告指出，民众对2027年财政预算案的满意度达59%，另有57%受访者认同预算案反映团结政府了解人民的问题。
 
-上述民调于今年11月13日至12月5日进行，通过固网电话及手机访问1213名选民，以了解选民对当前局势的看法。民调的经费由该中心自行筹措。
+上述民调于今年11月13日至12月5日进行，通过固网电话及手机访问1213名选民，以了解选民对当前局势的看法。
 
-这些受访者是根据年龄层、种族、性别及州选区，以分层随机抽样方式选出。受访选民结构反映全国选民分布，包括马来族51%、华族27%、印度族8%，另有沙巴及砂拉越的回教徒土著和非回教徒土著各7%。
+这些受访者是根据年龄层、种族、性别及州选区，以分层随机抽样方式选出。受访选民反映全国选民结构，包括马来族51%、华族27%、印度族8%，另有沙巴及砂拉越的回教徒土著和非回教徒土著各7%。
 
 標籤：马来西亚首相、安华、民调
 
@@ -1384,7 +1372,7 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 
 *2026-12-16 14:46｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42ca958359f10d367dcc23bff7151fd86dfe1e3286273fcd22054ed28ac97e43%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="图为菲律宾副总统莎拉12月4日在弹劾案审讯中出庭作证后对媒体发言。 （路透社档案照片）"></div><p align="center"><em>图为菲律宾副总统莎拉12月4日在弹劾案审讯中出庭作证后对媒体发言。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/42ca958359f10d367dcc23bff7151fd86dfe1e3286273fcd22054ed28ac97e43?w=800&ssl=1&quality=75" alt="图为菲律宾副总统莎拉12月4日在弹劾案审讯中出庭作证后对媒体发言。 （路透社档案照片）"></div><p align="center"><em>图为菲律宾副总统莎拉12月4日在弹劾案审讯中出庭作证后对媒体发言。 （路透社档案照片）</em></p>
 
 菲律宾副总统莎拉弹劾案裁决在即，莎拉的发言人说，莎拉相信自己已尽一切努力证明清白，并祈祷能获判无罪，但也接受裁决结果已超出自身控制范围。
 
@@ -1396,9 +1384,9 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 
 他补充道：“她已经做了所有能做的事，包括出庭作证……但她明白，最终能否获判无罪并不由她掌控。她心境平和，承认裁决结果已超出自己的控制。她将一切交托给上帝，祈祷明天能获判无罪。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0963d46333a5016c7129481b7f45cc57975de7ae51c6f6dd5d3f8a52fde41a44&q=75" alt="菲法院下令逮捕涉贪参议员 或影响莎拉弹劾案表决"></div><p align="center"><em>菲法院下令逮捕涉贪参议员 或影响莎拉弹劾案表决</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0963d46333a5016c7129481b7f45cc57975de7ae51c6f6dd5d3f8a52fde41a44?w=800&ssl=1&quality=75" alt="菲法院下令逮捕涉贪参议员 或影响莎拉弹劾案表决"></div><p align="center"><em>菲法院下令逮捕涉贪参议员 或影响莎拉弹劾案表决</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51e15b3e72d17404a0ff14d999ebdd9f61fe206655c5d7484e898e92dc828f56&q=75" alt="莎拉首次出庭作证 抨击弹劾审讯沦为政治斗争"></div><p align="center"><em>莎拉首次出庭作证 抨击弹劾审讯沦为政治斗争</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/51e15b3e72d17404a0ff14d999ebdd9f61fe206655c5d7484e898e92dc828f56?w=800&ssl=1&quality=75" alt="莎拉首次出庭作证 抨击弹劾审讯沦为政治斗争"></div><p align="center"><em>莎拉首次出庭作证 抨击弹劾审讯沦为政治斗争</em></p>
 
 对于已宣布有意参加2028年总统选举的莎拉而言，这场裁决的政治风险极高。一旦罪名成立，她可能被革职并被剥夺未来担任公职的资格。
 
@@ -1424,7 +1412,7 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 
 *2026-12-16 14:20｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F573d77182d0a59c48281b27560c439ce83eceeab215884f597b9e6f8df345b63%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="马国内政部长赛夫丁透露，2022年元旦至今年11月15日，共有5万8247人获准放弃马国国籍，其中5万4603人或近94%选择成为新加坡公民。 （档案照片）"></div><p align="center"><em>马国内政部长赛夫丁透露，2022年元旦至今年11月15日，共有5万8247人获准放弃马国国籍，其中5万4603人或近94%选择成为新加坡公民。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/573d77182d0a59c48281b27560c439ce83eceeab215884f597b9e6f8df345b63?w=800&ssl=1&quality=75" alt="马国内政部长赛夫丁透露，2022年元旦至今年11月15日，共有5万8247人获准放弃马国国籍，其中5万4603人或近94%选择成为新加坡公民。 （档案照片）"></div><p align="center"><em>马国内政部长赛夫丁透露，2022年元旦至今年11月15日，共有5万8247人获准放弃马国国籍，其中5万4603人或近94%选择成为新加坡公民。 （档案照片）</em></p>
 
 马来西亚内政部数据显示，2022年元旦至今年11月15日，共有5万8247人获准放弃马来西亚国籍，其中5万4603人或近94%选择成为新加坡公民。其次为1122人选择的澳大利亚，以及857人选择的文莱。
 
@@ -1436,9 +1424,9 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 
 他说，家庭因素则指马国民众与外国人结婚后移居海外，并最终选择取得配偶国籍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F665768f2ce481b4c7c7704f0b985f026114bb285a6ffdb85e5a8156a4c05e533&q=75" alt="涉用网红招揽黄金投资诈骗 马国警方捣毁跨州团伙逮29人"></div><p align="center"><em>涉用网红招揽黄金投资诈骗 马国警方捣毁跨州团伙逮29人</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/665768f2ce481b4c7c7704f0b985f026114bb285a6ffdb85e5a8156a4c05e533?w=800&ssl=1&quality=75" alt="涉用网红招揽黄金投资诈骗 马国警方捣毁跨州团伙逮29人"></div><p align="center"><em>涉用网红招揽黄金投资诈骗 马国警方捣毁跨州团伙逮29人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa30dbea6aa2271c16188d6645f189b4fabef7724131c7ce4e6f3f02cfbcc968b&q=75" alt="马国东铁逐步开通 沿线州属抢搭经济列车求发展"></div><p align="center"><em>马国东铁逐步开通 沿线州属抢搭经济列车求发展</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a30dbea6aa2271c16188d6645f189b4fabef7724131c7ce4e6f3f02cfbcc968b?w=800&ssl=1&quality=75" alt="马国东铁逐步开通 沿线州属抢搭经济列车求发展"></div><p align="center"><em>马国东铁逐步开通 沿线州属抢搭经济列车求发展</em></p>
 
 马国政府上述期间也曾撤销一些人的马国国籍，比如有马国公民取得外国国籍后，在外国行使投票等公民权利，但马国不承认双重国籍，当局因此撤销相关公民马国国籍。
 
@@ -1450,7 +1438,7 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 
 *2026-12-16 14:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fccf2aa5be1bbb8834c40866dec7994766bbcf94b5390a56b7514d03b95fbb480%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="哀悼者手捧已故泰国王太后诗丽吉的照片，星期三（12月16日）清晨聚集在曼谷大皇宫附近，参加她的葬礼游行。 （法新社）"></div><p align="center"><em>哀悼者手捧已故泰国王太后诗丽吉的照片，星期三（12月16日）清晨聚集在曼谷大皇宫附近，参加她的葬礼游行。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ccf2aa5be1bbb8834c40866dec7994766bbcf94b5390a56b7514d03b95fbb480?w=800&ssl=1&quality=75" alt="哀悼者手捧已故泰国王太后诗丽吉的照片，星期三（12月16日）清晨聚集在曼谷大皇宫附近，参加她的葬礼游行。 （法新社）"></div><p align="center"><em>哀悼者手捧已故泰国王太后诗丽吉的照片，星期三（12月16日）清晨聚集在曼谷大皇宫附近，参加她的葬礼游行。 （法新社）</em></p>
 
 数千名身穿黑衣的泰国民众齐聚曼谷，参加已故王太后诗丽吉的火化葬礼。在这个王室广受尊崇的国家，这是一场延续数百年传统的隆重仪式。
 
@@ -1462,9 +1450,9 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 
 游行首先将象征诗丽吉的王室骨灰瓮移至镀金轿辇上，在整个仪式中，骨灰瓮将从王室轿辇移至“大胜利战车”，再移至王室炮车上。骨灰瓮抵达后，现场将每分钟鸣放一次礼炮，直至骨灰瓮安放进火化亭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc92a7adbfad0485157e184353090c6c538ad3ad8a9bb79f7440560891e2e9a98&q=75" alt="颜金勇赴泰 出席已故王太后诗丽吉皇家火葬仪式"></div><p align="center"><em>颜金勇赴泰 出席已故王太后诗丽吉皇家火葬仪式</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c92a7adbfad0485157e184353090c6c538ad3ad8a9bb79f7440560891e2e9a98?w=800&ssl=1&quality=75" alt="颜金勇赴泰 出席已故王太后诗丽吉皇家火葬仪式"></div><p align="center"><em>颜金勇赴泰 出席已故王太后诗丽吉皇家火葬仪式</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd5d083bb5041bf5e60203f4ee149a28210fdc936e34ca94888bb69e6aa372d14&q=75" alt="王太后诗丽吉——泰国人民的母亲 全球最美的王后"></div><p align="center"><em>王太后诗丽吉——泰国人民的母亲 全球最美的王后</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d5d083bb5041bf5e60203f4ee149a28210fdc936e34ca94888bb69e6aa372d14?w=800&ssl=1&quality=75" alt="王太后诗丽吉——泰国人民的母亲 全球最美的王后"></div><p align="center"><em>王太后诗丽吉——泰国人民的母亲 全球最美的王后</em></p>
 
 游行的最终环节是在皇家田广场一座金碧辉煌、专门建造的火化亭内进行火化；火化仪式定于下午私下进行。诗丽吉的骨灰也将与她丈夫一样，安放在大皇宫和两座王室寺庙内。
 
@@ -1492,7 +1480,7 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 
 *2026-12-16 13:30｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8605828648eafe5efabaf811b779866f340c6126b4ad52e1d609549ce8f6047%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="印度尼西亚经济事务统筹部长艾尔朗加（右）星期二与美国贸易代表格里尔（左）签署美印对等贸易协议的修订文件。 （印尼经济事务统筹部提供）"></div><p align="center"><em>印度尼西亚经济事务统筹部长艾尔朗加（右）星期二与美国贸易代表格里尔（左）签署美印对等贸易协议的修订文件。 （印尼经济事务统筹部提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b8605828648eafe5efabaf811b779866f340c6126b4ad52e1d609549ce8f6047?w=800&ssl=1&quality=75" alt="印度尼西亚经济事务统筹部长艾尔朗加（右）星期二与美国贸易代表格里尔（左）签署美印对等贸易协议的修订文件。 （印尼经济事务统筹部提供）"></div><p align="center"><em>印度尼西亚经济事务统筹部长艾尔朗加（右）星期二与美国贸易代表格里尔（左）签署美印对等贸易协议的修订文件。 （印尼经济事务统筹部提供）</em></p>
 
 印度尼西亚与美国修订对等贸易协议，希望避免美国对印尼出口征收更多关税。
 
@@ -1506,7 +1494,7 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ac381a3ed9fb51b3cacf140d35d13ecf6a0891caaac00a97b9c6e776ee2620e&q=75" alt="美国与越南印度签署贸易相关协议 惟最终关税仍不明朗"></div><p align="center"><em>美国与越南印度签署贸易相关协议 惟最终关税仍不明朗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff9210a804ae36f1a9279f8fdb67714e6aa099e81bf703b7d29659915592e3236&q=75" alt="美国完成产能过剩调查 拟对中欧等14经济体加征关税 新加坡不超过20%"></div><p align="center"><em>美国完成产能过剩调查 拟对中欧等14经济体加征关税 新加坡不超过20%</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f9210a804ae36f1a9279f8fdb67714e6aa099e81bf703b7d29659915592e3236?w=800&ssl=1&quality=75" alt="美国完成产能过剩调查 拟对中欧等14经济体加征关税 新加坡不超过20%"></div><p align="center"><em>美国完成产能过剩调查 拟对中欧等14经济体加征关税 新加坡不超过20%</em></p>
 
 印尼经济事务统筹部指出，印尼政府希望通过修订文件，维持美印两国平衡的贸易伙伴关系，加强印尼出口的市场准入确定性，并降低印尼商品被征收额外关税、国内工业竞争力受到削弱的风险。
 
@@ -1522,7 +1510,7 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 
 *2026-12-15 23:41｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5ad5ce600cb817cf0395d8cb437556f35a23a264e775da9468ea399dd317ab7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="位于东京以南川崎市京滨工业区的一家炼油厂。日本漫长海岸线有大批储油设施，由于用油需求下滑，储油设施出现严重过剩。 （路透社）"></div><p align="center"><em>位于东京以南川崎市京滨工业区的一家炼油厂。日本漫长海岸线有大批储油设施，由于用油需求下滑，储油设施出现严重过剩。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5ad5ce600cb817cf0395d8cb437556f35a23a264e775da9468ea399dd317ab7?w=800&ssl=1&quality=75" alt="位于东京以南川崎市京滨工业区的一家炼油厂。日本漫长海岸线有大批储油设施，由于用油需求下滑，储油设施出现严重过剩。 （路透社）"></div><p align="center"><em>位于东京以南川崎市京滨工业区的一家炼油厂。日本漫长海岸线有大批储油设施，由于用油需求下滑，储油设施出现严重过剩。 （路透社）</em></p>
 
 （东京彭博电） 日本 正提议向东南亚国家出租闲置的巨型储油库容量，借此协助亚细安提升能源安全，也稳住日本在东南亚日渐减弱的经济影响力。
 
@@ -1534,9 +1522,9 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 
 一名不愿具名的经济产业部官员透露，这项安排可动用日本国内炼油厂持有的库存，但所有权归属及运费分担等细节仍有待敲定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F14898fe1de4be3535a83c1b20531374e9aff435b955230a6283bbe3637a6310f&q=75" alt="符祝慧：石油危机让日本成“节能优等生”"></div><p align="center"><em>符祝慧：石油危机让日本成“节能优等生”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/14898fe1de4be3535a83c1b20531374e9aff435b955230a6283bbe3637a6310f?w=800&ssl=1&quality=75" alt="符祝慧：石油危机让日本成“节能优等生”"></div><p align="center"><em>符祝慧：石油危机让日本成“节能优等生”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6da90c8fe67ec758467359e317bda302f99f18a5020888b5555dacac45deb7a&q=75" alt="国际特稿：油将尽，灯欲枯？ 日本能源危机百日倒数"></div><p align="center"><em>国际特稿：油将尽，灯欲枯？ 日本能源危机百日倒数</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6da90c8fe67ec758467359e317bda302f99f18a5020888b5555dacac45deb7a?w=800&ssl=1&quality=75" alt="国际特稿：油将尽，灯欲枯？ 日本能源危机百日倒数"></div><p align="center"><em>国际特稿：油将尽，灯欲枯？ 日本能源危机百日倒数</em></p>
 
 为增强吸引力，东京也将财务支持与这项倡议挂钩，动用日本首相高市早苗今年4月宣布的“亚洲能源安全合作倡议”（POWERR Asia Initiative）的100亿美元（约130亿新元）资金，来加强区域供应链。日本已向孟加拉国、柬埔寨和菲律宾提供日元贷款，并为越南宜山炼油厂的原油采购提供政府担保。
 
@@ -1554,7 +1542,7 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 
 *2026-12-15 23:37｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b44b6b5fba560e6a74638a5a0acca886f6e18f1fd6160cdb8cab241093f9bb0%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="菲律宾外交部长拉扎罗接受法新社采访时说，一名菲律宾特使最早将于星期二（12月15日）会见俄罗斯国防部长别洛乌索夫。 （法新社）"></div><p align="center"><em>菲律宾外交部长拉扎罗接受法新社采访时说，一名菲律宾特使最早将于星期二（12月15日）会见俄罗斯国防部长别洛乌索夫。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0b44b6b5fba560e6a74638a5a0acca886f6e18f1fd6160cdb8cab241093f9bb0?w=800&ssl=1&quality=75" alt="菲律宾外交部长拉扎罗接受法新社采访时说，一名菲律宾特使最早将于星期二（12月15日）会见俄罗斯国防部长别洛乌索夫。 （法新社）"></div><p align="center"><em>菲律宾外交部长拉扎罗接受法新社采访时说，一名菲律宾特使最早将于星期二（12月15日）会见俄罗斯国防部长别洛乌索夫。 （法新社）</em></p>
 
 菲律宾外交部长拉扎罗说，一名菲律宾特使将到莫斯科会见俄罗斯国防部长别洛乌索夫，商讨将面临被派往乌克兰前线的菲律宾人遣返回国的事宜。
 
@@ -1566,9 +1554,9 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 
 目前已有数百名东南亚人被证实在俄罗斯军队服役。他们在对自身职责所知甚少的情况下，被卷入乌克兰战事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4bdfe6dcf6cfaddd94213af987da4406870c0af0217ce505eb94818e95169983&q=75" alt="菲逮捕涉人口贩运招募者 东南亚民众述赴俄经历"></div><p align="center"><em>菲逮捕涉人口贩运招募者 东南亚民众述赴俄经历</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4bdfe6dcf6cfaddd94213af987da4406870c0af0217ce505eb94818e95169983?w=800&ssl=1&quality=75" alt="菲逮捕涉人口贩运招募者 东南亚民众述赴俄经历"></div><p align="center"><em>菲逮捕涉人口贩运招募者 东南亚民众述赴俄经历</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F31f3d25057414f563e4fa13a4e511f6e111d35c3106c675b65249d7221e55b95&q=75" alt="约30名菲律宾劳工疑被骗到俄参军 菲政府展开搜寻"></div><p align="center"><em>约30名菲律宾劳工疑被骗到俄参军 菲政府展开搜寻</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/31f3d25057414f563e4fa13a4e511f6e111d35c3106c675b65249d7221e55b95?w=800&ssl=1&quality=75" alt="约30名菲律宾劳工疑被骗到俄参军 菲政府展开搜寻"></div><p align="center"><em>约30名菲律宾劳工疑被骗到俄参军 菲政府展开搜寻</em></p>
 
 本周，一名应征者通过脸书向法新社展示一条据称来自指挥官的信息，警告他再过几天就要被派往乌克兰前线了。
 
@@ -1598,7 +1586,7 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 
 *2026-12-15 21:44｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0bb83babb0d9fa9947953df896075a3540998546b587d57def44a0c177359df2%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="印尼受补贴的90号汽油和柴油是最多消费者使用的燃油，分别占今年7月汽油和柴油总销量的逾80%和94%。 （路透社档案照片）"></div><p align="center"><em>印尼受补贴的90号汽油和柴油是最多消费者使用的燃油，分别占今年7月汽油和柴油总销量的逾80%和94%。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0bb83babb0d9fa9947953df896075a3540998546b587d57def44a0c177359df2?w=800&ssl=1&quality=75" alt="印尼受补贴的90号汽油和柴油是最多消费者使用的燃油，分别占今年7月汽油和柴油总销量的逾80%和94%。 （路透社档案照片）"></div><p align="center"><em>印尼受补贴的90号汽油和柴油是最多消费者使用的燃油，分别占今年7月汽油和柴油总销量的逾80%和94%。 （路透社档案照片）</em></p>
 
 （雅加达路透电） 印度尼西亚 政府正考虑明年将燃油价格提高多达30%，以缓解日益沉重的财政补贴负担。
 
@@ -1610,7 +1598,7 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 
 燃油价格在印尼向来是高度敏感的政治课题，过去每次调涨往往引发抗议浪潮。受全球油价高企及 印尼盾贬值影响 ，印尼今年的能源补贴账单可能突破800万亿印尼盾（约565亿新元），促使政府考虑进行五年来的首次燃油价格上调。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61d43436be346bd07fb56da5df20149e5092a32d26d98159152b8aff0bf4298d&q=75" alt="美国印尼G20峰会前 达成七项总额34亿美元战略合作协议"></div><p align="center"><em>美国印尼G20峰会前 达成七项总额34亿美元战略合作协议</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/61d43436be346bd07fb56da5df20149e5092a32d26d98159152b8aff0bf4298d?w=800&ssl=1&quality=75" alt="美国印尼G20峰会前 达成七项总额34亿美元战略合作协议"></div><p align="center"><em>美国印尼G20峰会前 达成七项总额34亿美元战略合作协议</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F885cdaf344403201516a177887bd52c473ee2364cd64c0afd7851df042338333&q=75" alt="印尼气象局料明年下半年迎“拉尼娜” 吁抓紧修复林火烧毁土地"></div><p align="center"><em>印尼气象局料明年下半年迎“拉尼娜” 吁抓紧修复林火烧毁土地</em></p>
 
@@ -1628,7 +1616,7 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 
 *2026-12-15 21:30｜廖慧婷*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb42ac3051cf43a76bdae6d8c840bb8e3ace5d76025af3dd3208fe93f5f9ab322%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="中美科技竞争过去为东南亚带来投资转移机遇，但美国进一步收紧先进晶片出口限制，也可能削弱区域承接中国科技企业算力需求的优势。 （路透社）"></div><p align="center"><em>中美科技竞争过去为东南亚带来投资转移机遇，但美国进一步收紧先进晶片出口限制，也可能削弱区域承接中国科技企业算力需求的优势。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b42ac3051cf43a76bdae6d8c840bb8e3ace5d76025af3dd3208fe93f5f9ab322?w=800&ssl=1&quality=75" alt="中美科技竞争过去为东南亚带来投资转移机遇，但美国进一步收紧先进晶片出口限制，也可能削弱区域承接中国科技企业算力需求的优势。 （路透社）"></div><p align="center"><em>中美科技竞争过去为东南亚带来投资转移机遇，但美国进一步收紧先进晶片出口限制，也可能削弱区域承接中国科技企业算力需求的优势。 （路透社）</em></p>
 
 东南亚 近年出现 数据中心 建设热潮，目前已有、在建以及规划中的数据中心逾500座，占亚太在建容量约一半。
 
@@ -1640,11 +1628,11 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 
 相比之下，新加坡在运营容量1068兆瓦，在建和已规划容量232兆瓦，总容量1300兆瓦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88&q=75" alt="美收紧东南亚晶片管制 马来亚银行正检讨数据中心融资组合"></div><p align="center"><em>美收紧东南亚晶片管制 马来亚银行正检讨数据中心融资组合</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88?w=800&ssl=1&quality=75" alt="美收紧东南亚晶片管制 马来亚银行正检讨数据中心融资组合"></div><p align="center"><em>美收紧东南亚晶片管制 马来亚银行正检讨数据中心融资组合</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff19a4eb36d8bb9faa56a08f200281717863591b2e1e3599b6c2b9eda0fb76627&q=75" alt="联合国：人工智能数据中心加剧全球水资源压力"></div><p align="center"><em>联合国：人工智能数据中心加剧全球水资源压力</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f19a4eb36d8bb9faa56a08f200281717863591b2e1e3599b6c2b9eda0fb76627?w=800&ssl=1&quality=75" alt="联合国：人工智能数据中心加剧全球水资源压力"></div><p align="center"><em>联合国：人工智能数据中心加剧全球水资源压力</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbd8af4a714451153897b8c06232e9ed823cb1406d74e801248f0dc4be1452cd8&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/bd8af4a714451153897b8c06232e9ed823cb1406d74e801248f0dc4be1452cd8?w=800&ssl=1&quality=75"></div>
 
 受访专家指出， 新加坡数据中心市场趋于饱和 ，马来西亚电力渐紧，泰国正收紧审批，而印尼凭借庞大市场与洁净电力潜力备受看好，越南则是新兴选择。不过，美国11月新规将晶片出口管制延伸至海外算力出租，将冲击泰国、印尼及马国等多项牵涉中资需求的项目。
 
@@ -1699,29 +1687,3 @@ Ampersand7负责人钟志宏在2023年11月，告诉颜婉珊和Sole Relief的�
 巴差也认为，长远而言，亚细安国家将更注重如何有效利用数据中心，而非任由其盲目扩张。各国必须在吸引外资与可持续发展之间取得平衡，否则产业发展将难以为继。
 
 標籤：东南亚、泰国、印尼、数据中心、中美科技战、透视国际
-
-
----
-### 印尼气象局料明年下半年迎“拉尼娜” 吁抓紧修复林火烧毁土地
-
-*2026-12-15 20:38｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff7afe18c0306683ec4bb77a8ffa43c693705607cb248c9d29443e051c6ce8c7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="2026年10月7日，印度尼西亚南苏门答腊省班尤阿辛县一个居民区附近发生野火。印尼智库研究指出，强劲厄尔尼诺、极端高温及毁林开垦等活动，共同加剧了今年的林火灾情。 （路透社档案照片）"></div><p align="center"><em>2026年10月7日，印度尼西亚南苏门答腊省班尤阿辛县一个居民区附近发生野火。印尼智库研究指出，强劲厄尔尼诺、极端高温及毁林开垦等活动，共同加剧了今年的林火灾情。 （路透社档案照片）</em></p>
-
-（雅加达综合电） 印度尼西亚 气象、气候和地球物理局（BMKG）预测，印尼可能在明年7月至9月迎来多雨的 拉尼娜现象 ，届时降雨增多可能加剧水文气象灾害的风险。
-
-BMKG局长特乌库星期一（12月14日）在记者会上说，在2026年导致印尼发生多年来最严重林火的厄尔尼诺现象将持续至2027年初，但预计会在2027年5月至6月间逐渐转为“中性状态”，随后在下半年则可能发展为拉尼娜现象，导致降雨增多及水文气象灾害风险上升。
-
-BMKG官员阿尔达塞纳在记者会上说，预计印尼大部分地区2027年的降雨量将处于正常或高于平均水平。“考虑到预计会出现的雨季，2027年将是恢复2026年遭焚毁的森林和土地的合适时机。”
-
-不过，他也发出预警，提醒各地须高度防范明年可能出现的洪涝与山体滑坡风险。
-
-针对农业生产部署，BMKG呼吁农业领域尤其是稻农，善用拉尼娜现象带来的湿润气候条件延长播种期，油棕种植业也应相应调整收割周期，咖啡和可可种植户则须注意在多雨季节加强防治虫害。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9d85cb1829b8c5d0c30c46b6d743c5951bb5696ec7e9620860f5a7301b43c18&q=75" alt="林火碳排放占全球三分一 印尼恐无法实现2030年减排目标"></div><p align="center"><em>林火碳排放占全球三分一 印尼恐无法实现2030年减排目标</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0678767399bdd3b4b5716c5b0d253fff6a0e89900bde6dc956bedd673a6c83e9&q=75" alt="印尼稻米自给自足 叫停毁林造田计划"></div><p align="center"><em>印尼稻米自给自足 叫停毁林造田计划</em></p>
-
-此外，为保障即将到来的年终假期民众出行安全，BMKG已加强天气监测，并为陆路、海运及航空交通部署数码气象服务平台，同时持续监测地震和海啸，全力防范交通中断。
-
-標籤：天气、印尼、拉尼娜现象、印度尼西亚

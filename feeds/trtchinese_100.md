@@ -1,134 +1,52 @@
-### 习近平与特朗普同意在半导体领域开展合作
+### 土耳其启动世界银行支持的20亿欧元融资计划
 
-*2026-12-16 07:36*
+*2026-12-16 08:41*
 
-中国媒体报道消息称，在上述合作协议出台之际,华盛顿正试图限制中国获取先进芯片,并遏制其在人工智能领域的进展。
+土耳其总额达20亿欧元（约合21.5亿美元）的融资计划，旨在帮助2500家生产企业开展出口业务，并支持18万个就业岗位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F15%2F6b216e86cac1f582884ccd72%2Foriginal%2F179a5a21-dbdf-4f65-9638-e91fa3e70998-1797353094340.jpg&q=75" alt="习近平与特朗普同意在半导体领域开展合作"></div><p align="center"><em>习近平与特朗普同意在半导体领域开展合作</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/05/01/69f45e917fa4996c50b0d162/original/a94a0170-e36a-4442-89c2-9aca66c7a795-1777622673030.jpg?w=800&ssl=1&quality=75" alt="土耳其启动世界银行支持的20亿欧元融资计划"></div><p align="center"><em>土耳其启动世界银行支持的20亿欧元融资计划</em></p>
 
-2026年12月15日，在迈阿密多拉特朗普国家度假村举行的二十国集团（G20）峰会期间，唐纳德·特朗普总统与中国国家主席习近平交谈。 / AP
+土耳其卡德米尔（KARDEMİR）工厂的钢铁工人正在进行钢铁生产，为该国的工业产能和制造业提供有力支持。 / Anadolu Agency (Wire)
 
-中国官方媒体周三报道，中国国家主席习近平和美国总统唐纳德·特朗普就在半导体领域开展合作达成了共识。
+土耳其财政部启动了一项由世界银行支持的20亿欧元（约合21.5亿美元）计划，为出口商和具有高潜力的制造企业提供长期融资。
 
-两国领导人在二十国集团峰会期间于佛罗里达州会晤后，新华社报道消息称：“双方同意在芯片领域开展合作，实现互利共赢。”
+世界银行执行董事会批准“制造业与就业私营资本项目”后，土耳其瓦基弗银行（VakifBank）预计将在12年期限内，以更长期限和更低成本从全球商业银行筹集最多20亿欧元（约合21.5亿美元）。
 
-美国一直寻求限制中国获取先进半导体，以减缓中国人工智能领域的发展。在涉及芯片制造商英伟达及其首席执行官黄仁勋的争议发生后，美国寻求实施进一步限制。
+这项交易是土耳其银行业历史上规模最大的融资交易，由土耳其财政部提供反担保，世界银行提供最高10亿欧元（约合10.8亿美元）的担保。
 
-新华社称，两国领导人还就“中美关系和共同关心的问题深入交换意见”，并达成了“重要共识”。
+该计划面向现有出口商和具有高潜力的制造企业，旨在推动约2500家制造企业进入出口市场，并支持18万个就业岗位。
 
-据报道，习近平称2026年是两国关系中“具有历史性和里程碑意义的一年”。他说，两国领导人已会晤四次，并致力于建立“建设性战略稳定关系的新框架”。
+土耳其财政部长穆罕默德·希姆谢克表示：“我们正优先支持有助于可持续增长的投资，推动高附加值生产、出口和就业，同时继续加强私营部门以优惠条件获得长期融资的能力。”
 
-报道称，中国国家主席习近平表示：“双方要坚定不移坚持这一建设性战略稳定关系，尊重彼此核心利益和重大关切，继续引领中美关系这艘大船沿着正确航向行稳致远。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F11%2F6af3d548403787eddf803a2d%2Foriginal%2F559785bb-acdf-410f-8e15-d07e8d6ed186-1794364744662.jpg&q=75" alt="中国就南海局势紧张问题对菲律宾发出严厉警告"></div><p align="center"><em>中国就南海局势紧张问题对菲律宾发出严厉警告</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75" alt="中国隧道火灾致20余人死亡"></div><p align="center"><em>中国隧道火灾致20余人死亡</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F06%2F06%2F6a237fbc9654e8f3ba6ebc13%2Foriginal%2F353a40c1-d7b7-48d4-89c5-677d0094ea6e-1780711356772.jpg&q=75" alt="中国人工智能产业规模突破1800亿美元"></div><p align="center"><em>中国人工智能产业规模突破1800亿美元</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F27%2F6b096279c3abba7ebd8b2964%2Foriginal%2F3d1a561f-1805-4e48-be6c-54c6b1a90453-1795777145828.jpg&q=75" alt="台湾地方选举投票正式开始"></div><p align="center"><em>台湾地方选举投票正式开始</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b062d6de3c66f9d2584b809%2Foriginal%2F7b9f9cdf-a86c-4e03-a29c-b1d625ca1b9f-1795566957639.JPG&q=75" alt="中国发射神舟二十四号载人飞船，搭载巴基斯坦首位宇航员"></div><p align="center"><em>中国发射神舟二十四号载人飞船，搭载巴基斯坦首位宇航员</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F03%2F31%2F69cbb416b6c02d6e408969cc%2Foriginal%2F660dcfdf-6462-49f2-9407-7d137440661f-1774957590786.jpg&q=75" alt="美国陪审团裁定中国科技巨头华为窃取商业机密"></div><p align="center"><em>美国陪审团裁定中国科技巨头华为窃取商业机密</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F18%2F6afd348282b670fa7c7adc05%2Foriginal%2F63ac7405-4363-44b2-aec2-527b16bc348f-1794978946903.jpg&q=75" alt="习近平反对以色列在约旦河西岸强占土地"></div><p align="center"><em>习近平反对以色列在约旦河西岸强占土地</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F21%2F6ab135cd7ab4176013d08e6e%2Foriginal%2F82ed3b02-36fb-4072-ab70-cfd389e1e564-1789998541895.jpg&q=75" alt="中国要求美国撤回电信限制"></div><p align="center"><em>中国要求美国撤回电信限制</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F10%2F6a797e547f9988124151cde4%2Foriginal%2F12ac69d0-0ca8-4409-9610-a92a0e91d224-1786347092109.jpg&q=75" alt="欧盟重申对国际刑事法院的支持"></div><p align="center"><em>欧盟重申对国际刑事法院的支持</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F12%2F6af5a8db4c70a8358bc85ae1%2Foriginal%2F81c263a3-aa85-4dd4-a4b7-1f83a5cf1ec0-1794484443024.jpg&q=75" alt="土耳其与中国在可再生能源领域签署约150亿美元的投资协议"></div><p align="center"><em>土耳其与中国在可再生能源领域签署约150亿美元的投资协议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F13%2F6ace106f920a34a369b9ccb9%2Foriginal%2F4a5ce077-9dca-4b61-9f83-7773117c8a47-1791889519820.JPG&q=75" alt="中国：美国以间谍指控为借口限制技术"></div><p align="center"><em>中国：美国以间谍指控为借口限制技术</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F09%2F6af17c45b300cd1cf71794ee%2Foriginal%2Fef133ff9-d3ac-4f17-b3cd-253c5d31b2b0-1794210885459.webp&q=75" alt="中国将暂停对美加征关税措施再延长两个月"></div><p align="center"><em>中国将暂停对美加征关税措施再延长两个月</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F09%2F6af1648b4e38c5525a017ea4%2Foriginal%2Fb2c060e1-1347-46f6-adb9-482ffbea05c3-1794204811365.jpg&q=75" alt="中国北部一栋公寓发生火灾：致14人死"></div><p align="center"><em>中国北部一栋公寓发生火灾：致14人死</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F02%2F6ae8791732b417df4c7517ad%2Foriginal%2F7a063be7-da20-4b82-8d22-e8749a878eb5-1793620247416.webp&q=75" alt="中国在美国中期选举后释放愿与美国合作信号"></div><p align="center"><em>中国在美国中期选举后释放愿与美国合作信号</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F08%2F05%2F6a730f43bc2d17664ff38f91%2Foriginal%2Ff4f7e7a7-2b13-4ab4-8bcb-3002b606dc32-1785925443844.jpg&q=75" alt="台湾：中国军机在台湾岛周围飞行19次"></div><p align="center"><em>台湾：中国军机在台湾岛周围飞行19次</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F22%2F6a399a9b90d7c0920a7babc2%2Foriginal%2Fee259abf-119d-46bf-ae99-36e0f679ccc2-1782160027531.jpg&q=75" alt="中国品牌因姆巴佩被指发表影射毛泽东的言论而终止与其合作"></div><p align="center"><em>中国品牌因姆巴佩被指发表影射毛泽东的言论而终止与其合作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F22%2F6ad9c12da577b9c7fe624d76%2Foriginal%2F2702a395-52f0-4527-a225-4839be81d36c-1792655661683.jpg&q=75" alt="台风蔷琵导致台湾超过14.6万户家庭停电"></div><p align="center"><em>台风蔷琵导致台湾超过14.6万户家庭停电</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F20%2F6a5dc4c0f81a6326605bb1b1%2Foriginal%2F4876fb60-1f1c-4965-9294-9728a18af100-1784530112229.jpg&q=75" alt="中国以“再军事化”担忧为由而对日本实施稀土限制"></div><p align="center"><em>中国以“再军事化”担忧为由而对日本实施稀土限制</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F16%2F6ad19554aec7084b937d2cd6%2Foriginal%2F16b2d0ed-f055-40e5-b7f9-a0b0fa708bd5-1792120148223.JPG&q=75" alt="中国表示，以色列应停止在约旦河西岸“强迫建立”非法定居点"></div><p align="center"><em>中国表示，以色列应停止在约旦河西岸“强迫建立”非法定居点</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F05%2F6a72eaf44f01aaf1576786a3%2Foriginal%2F72356ce0-220f-41c7-b9cc-ce8707589e6e-1785916148492.jpg&q=75" alt="中国成功将10颗卫星送入轨道"></div><p align="center"><em>中国成功将10颗卫星送入轨道</em></p>
+希姆谢克还表示，世界银行今年迄今批准的优惠条件外部融资总额达到65亿美元，彰显了对土耳其的信心。
 
 
 ---
-### 基辅和第聂伯罗遭袭
+### 特朗普称想要达成协议的是普京而非泽连斯基
 
-*2026-12-16 06:45*
+*2026-12-16 06:51*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F15%2F6b21cf00776833bffd54433c%2Foriginal%2F4405449e-d807-4ba0-b7b0-956b97c3f52c-1797377792024.jpg&q=75" alt="基辅和第聂伯罗遭袭"></div><p align="center"><em>基辅和第聂伯罗遭袭</em></p>
+（泽连斯基表示，如果他的辞职能够结束战争，他愿意辞去职务）那就让他这么做，让他放手去做吧。那就让他在国内举行一次选举。不能因为有战争就不举行选举。我认为泽连斯基应该进行选举。
 
-基辅和第聂伯罗遭袭致7人死亡 / Anadolu Agency (Wire)
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/22/6ab2c32f5c30be7f7b606d45/original/914dff2d-52f2-4169-9c12-c97239011857-1790100271474.jpg?w=800&ssl=1&quality=75" alt="特朗普称想要达成协议的是普京而非泽连斯基"></div><p align="center"><em>特朗普称想要达成协议的是普京而非泽连斯基</em></p>
 
-据报道，俄罗斯军队对乌克兰首都基辅和第聂伯罗市发动空袭，造成6人死亡。
+（资料图）特朗普称想达成协议的是普京，而非泽连斯基 / Reuters (Wire)
 
-乌克兰总统弗拉基米尔·泽连斯基在社交媒体上表示，俄罗斯当晚袭击了基辅和第聂伯罗。
+美国总统唐纳德·特朗普认为乌克兰总统弗拉基米尔·泽连斯基应该举行选举。他说：“我相信（俄罗斯总统弗拉基米尔）普京想达成协议，但我不相信泽连斯基想达成协议。”
 
-美国加大对古巴的施压力度：将向关塔那摩湾派遣军队
+特朗普在迈阿密举行的二十国集团（G20）领导人峰会后的新闻发布会上，回答了记者有关外交政策的提问。
 
-泽连斯基称，根据目前掌握的信息，已有7人死亡，另有人员受伤。
+在谈及自2022年2月以来持续的俄乌战争时，特朗普表示，他相信普京希望达成协议，但认为泽连斯基不愿结束战争。
 
-泽连斯基表示，乌克兰仍面临导弹袭击的危险。他说：“美国特别代表史蒂夫·威特科夫和贾里德·库什纳正前往我国边境，以支持交换战俘并为人道主义工作注入更大动力，与此同时，俄罗斯正向乌克兰发射弹道导弹。”
+他说：“我相信普京想达成协议，但我不相信泽连斯基想达成协议。我可能是错的，但我确实不相信他想达成协议。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F27%2F69eec407f5cf4ce340246f7d%2Foriginal%2F20171521-f6e0-4283-a4b6-0c14cee00d4b-1777255431285.jpg&q=70" alt="朝鲜宣布有必要更新本国核政策"></div><p align="center"><em>朝鲜宣布有必要更新本国核政策</em></p>
+特朗普表示，他与普京和泽连斯基都保持着良好关系。他说：“我与普京关系良好是一件好事，不是坏事。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F01%2F6b0f55aa0db52e6ccb7f054d%2Foriginal%2F9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg&q=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
+特朗普称，泽连斯基以乌克兰处于战争状态为由不举行选举，并表示他认为这种做法不正确。他指出，即使发生战争，民主国家也应在选举时间到来时举行选举。
 
-泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
+特朗普认为，战争不能成为推迟选举的理由。他说：“如果你谈论民主，就必须举行选举。”
 
-埃森科特就任三天 以色列对加沙的致命袭击仍在持续
-
-特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
-
-特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf2035fb7c92fdd7e6c20%2Foriginal%2Fbe0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg&q=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F11%2F6b1b9448a24536f02a706135%2Foriginal%2F5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG&q=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
-
-日本在紧张局势升级之际于俄附近部署远程导弹
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F01%2F6a96de2ab11f8f4adba0f59e%2Foriginal%2F66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg&q=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
-
-普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F12%2F6a7bcb13e41364dbce308f00%2Foriginal%2F68e583ce-40cc-4453-b5e6-beae834b7da3-1786497811222.jpg&q=75" alt="韩国和日本称：朝鲜向东海发射导弹"></div><p align="center"><em>韩国和日本称：朝鲜向东海发射导弹</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
-
-俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F02%2F69ce89b7b0b4d4dbd18d7ebc%2Foriginal%2Fd0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg&q=75" alt="法国将研发射程达2500公里的弹道导弹"></div><p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F05%2F69fa2902de488d07035ef595%2Foriginal%2F87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg&q=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
-
-特朗普：美国正“赢得对伊战争”，不会撤出该地区
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b19f6601b0363c0a29eae54%2Foriginal%2F984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg&q=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
-
-哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75" alt="从加沙到地区战争：内塔尼亚胡的毁灭遗产"></div><p align="center"><em>从加沙到地区战争：内塔尼亚胡的毁灭遗产</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b191701a24536f02a705125%2Foriginal%2F47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp&q=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
-
-以军对加沙北部一难民营发动袭击 致2人死亡
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F09%2F6b192939d3b3a05cd8ded257%2Foriginal%2F10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg&q=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
-
-以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+当被问及泽连斯基此前表示“如果能结束战争，他准备辞职”时，特朗普说：“那就让他这么做，让他去做。那就在他的国家举行选举。现在因为有战争而不举行选举。我认为泽连斯基应该举行选举。”
 
 
 ---
@@ -288,77 +206,67 @@
 
 
 ---
-### 雅典爆发抗议2027年预算案的示威活动
+### 习近平与特朗普同意在半导体领域开展合作
 
-*2026-12-16 07:16*
+*2026-12-16 07:36*
 
-示威者要求从预算中为教育和医疗卫生拨出更多经费。
+中国媒体报道消息称，在上述合作协议出台之际,华盛顿正试图限制中国获取先进芯片,并遏制其在人工智能领域的进展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F15%2F6b2189c091a9f40317d1914c%2Foriginal%2Fe7bcfc3e-df8f-402c-9d63-4d8cec7f44a0-1797360064577.jpg&q=75" alt="雅典爆发抗议2027年预算案的示威活动"></div><p align="center"><em>雅典爆发抗议2027年预算案的示威活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F15%2F6b216e86cac1f582884ccd72%2Foriginal%2F179a5a21-dbdf-4f65-9638-e91fa3e70998-1797353094340.jpg&q=75" alt="习近平与特朗普同意在半导体领域开展合作"></div><p align="center"><em>习近平与特朗普同意在半导体领域开展合作</em></p>
 
-雅典民众抗议2027年预算 / Reuters (Wire)
+2026年12月15日，在迈阿密多拉特朗普国家度假村举行的二十国集团（G20）峰会期间，唐纳德·特朗普总统与中国国家主席习近平交谈。 / AP
 
-希腊首都雅典举行抗议活动，反对2027年预算案。
+中国官方媒体周三报道，中国国家主席习近平和美国总统唐纳德·特朗普就在半导体领域开展合作达成了共识。
 
-工人、公务员、退休人员和学生在首都雅典集结，游行前往议会大厦。
+两国领导人在二十国集团峰会期间于佛罗里达州会晤后，新华社报道消息称：“双方同意在芯片领域开展合作，实现互利共赢。”
 
-当天，为反映行业面临的问题而举行24小时罢工的出租车司机也驾车组成车队，从议会大厦前驶过。
+美国一直寻求限制中国获取先进半导体，以减缓中国人工智能领域的发展。在涉及芯片制造商英伟达及其首席执行官黄仁勋的争议发生后，美国寻求实施进一步限制。
 
-美国加大对古巴的施压力度：将向关塔那摩湾派遣军队
+新华社称，两国领导人还就“中美关系和共同关心的问题深入交换意见”，并达成了“重要共识”。
 
-抗议者高呼口号，要求在预算中为教育和医疗拨出更多资金，并呼吁政府采取措施应对生活成本上涨。
+据报道，习近平称2026年是两国关系中“具有历史性和里程碑意义的一年”。他说，两国领导人已会晤四次，并致力于建立“建设性战略稳定关系的新框架”。
 
-2027年预算案此前在拥有300个席位的议会中以158票赞成获得通过。
+报道称，中国国家主席习近平表示：“双方要坚定不移坚持这一建设性战略稳定关系，尊重彼此核心利益和重大关切，继续引领中美关系这艘大船沿着正确航向行稳致远。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F27%2F69eec407f5cf4ce340246f7d%2Foriginal%2F20171521-f6e0-4283-a4b6-0c14cee00d4b-1777255431285.jpg&q=70" alt="朝鲜宣布有必要更新本国核政策"></div><p align="center"><em>朝鲜宣布有必要更新本国核政策</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F11%2F6af3d548403787eddf803a2d%2Foriginal%2F559785bb-acdf-410f-8e15-d07e8d6ed186-1794364744662.jpg&q=75" alt="中国就南海局势紧张问题对菲律宾发出严厉警告"></div><p align="center"><em>中国就南海局势紧张问题对菲律宾发出严厉警告</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F01%2F6b0f55aa0db52e6ccb7f054d%2Foriginal%2F9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg&q=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13796cd52c4d84bbfad3a0%2Foriginal%2F93861547-52bb-4b31-b4ce-2f94bd0989dc-1796438380478.jpg&q=75" alt="中国隧道火灾致20余人死亡"></div><p align="center"><em>中国隧道火灾致20余人死亡</em></p>
 
-泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F06%2F06%2F6a237fbc9654e8f3ba6ebc13%2Foriginal%2F353a40c1-d7b7-48d4-89c5-677d0094ea6e-1780711356772.jpg&q=75" alt="中国人工智能产业规模突破1800亿美元"></div><p align="center"><em>中国人工智能产业规模突破1800亿美元</em></p>
 
-埃森科特就任三天 以色列对加沙的致命袭击仍在持续
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F27%2F6b096279c3abba7ebd8b2964%2Foriginal%2F3d1a561f-1805-4e48-be6c-54c6b1a90453-1795777145828.jpg&q=75" alt="台湾地方选举投票正式开始"></div><p align="center"><em>台湾地方选举投票正式开始</em></p>
 
-特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b062d6de3c66f9d2584b809%2Foriginal%2F7b9f9cdf-a86c-4e03-a29c-b1d625ca1b9f-1795566957639.JPG&q=75" alt="中国发射神舟二十四号载人飞船，搭载巴基斯坦首位宇航员"></div><p align="center"><em>中国发射神舟二十四号载人飞船，搭载巴基斯坦首位宇航员</em></p>
 
-特朗普称密尔沃基清真寺遭枪击事件“可怕”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F03%2F31%2F69cbb416b6c02d6e408969cc%2Foriginal%2F660dcfdf-6462-49f2-9407-7d137440661f-1774957590786.jpg&q=75" alt="美国陪审团裁定中国科技巨头华为窃取商业机密"></div><p align="center"><em>美国陪审团裁定中国科技巨头华为窃取商业机密</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf2035fb7c92fdd7e6c20%2Foriginal%2Fbe0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg&q=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F18%2F6afd348282b670fa7c7adc05%2Foriginal%2F63ac7405-4363-44b2-aec2-527b16bc348f-1794978946903.jpg&q=75" alt="习近平反对以色列在约旦河西岸强占土地"></div><p align="center"><em>习近平反对以色列在约旦河西岸强占土地</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F11%2F6b1b9448a24536f02a706135%2Foriginal%2F5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG&q=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F21%2F6ab135cd7ab4176013d08e6e%2Foriginal%2F82ed3b02-36fb-4072-ab70-cfd389e1e564-1789998541895.jpg&q=75" alt="中国要求美国撤回电信限制"></div><p align="center"><em>中国要求美国撤回电信限制</em></p>
 
-日本在紧张局势升级之际于俄附近部署远程导弹
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F08%2F10%2F6a797e547f9988124151cde4%2Foriginal%2F12ac69d0-0ca8-4409-9610-a92a0e91d224-1786347092109.jpg&q=75" alt="欧盟重申对国际刑事法院的支持"></div><p align="center"><em>欧盟重申对国际刑事法院的支持</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F01%2F6a96de2ab11f8f4adba0f59e%2Foriginal%2F66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg&q=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F12%2F6af5a8db4c70a8358bc85ae1%2Foriginal%2F81c263a3-aa85-4dd4-a4b7-1f83a5cf1ec0-1794484443024.jpg&q=75" alt="土耳其与中国在可再生能源领域签署约150亿美元的投资协议"></div><p align="center"><em>土耳其与中国在可再生能源领域签署约150亿美元的投资协议</em></p>
 
-普京：阿库尤项目正在落实埃尔多安设定的目标
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F13%2F6ace106f920a34a369b9ccb9%2Foriginal%2F4a5ce077-9dca-4b61-9f83-7773117c8a47-1791889519820.JPG&q=75" alt="中国：美国以间谍指控为借口限制技术"></div><p align="center"><em>中国：美国以间谍指控为借口限制技术</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F12%2F6a7bcb13e41364dbce308f00%2Foriginal%2F68e583ce-40cc-4453-b5e6-beae834b7da3-1786497811222.jpg&q=75" alt="韩国和日本称：朝鲜向东海发射导弹"></div><p align="center"><em>韩国和日本称：朝鲜向东海发射导弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F09%2F6af17c45b300cd1cf71794ee%2Foriginal%2Fef133ff9-d3ac-4f17-b3cd-253c5d31b2b0-1794210885459.webp&q=75" alt="中国将暂停对美加征关税措施再延长两个月"></div><p align="center"><em>中国将暂停对美加征关税措施再延长两个月</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F09%2F6af1648b4e38c5525a017ea4%2Foriginal%2Fb2c060e1-1347-46f6-adb9-482ffbea05c3-1794204811365.jpg&q=75" alt="中国北部一栋公寓发生火灾：致14人死"></div><p align="center"><em>中国北部一栋公寓发生火灾：致14人死</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F02%2F6ae8791732b417df4c7517ad%2Foriginal%2F7a063be7-da20-4b82-8d22-e8749a878eb5-1793620247416.webp&q=75" alt="中国在美国中期选举后释放愿与美国合作信号"></div><p align="center"><em>中国在美国中期选举后释放愿与美国合作信号</em></p>
 
-俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F08%2F05%2F6a730f43bc2d17664ff38f91%2Foriginal%2Ff4f7e7a7-2b13-4ab4-8bcb-3002b606dc32-1785925443844.jpg&q=75" alt="台湾：中国军机在台湾岛周围飞行19次"></div><p align="center"><em>台湾：中国军机在台湾岛周围飞行19次</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F02%2F69ce89b7b0b4d4dbd18d7ebc%2Foriginal%2Fd0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg&q=75" alt="法国将研发射程达2500公里的弹道导弹"></div><p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F22%2F6a399a9b90d7c0920a7babc2%2Foriginal%2Fee259abf-119d-46bf-ae99-36e0f679ccc2-1782160027531.jpg&q=75" alt="中国品牌因姆巴佩被指发表影射毛泽东的言论而终止与其合作"></div><p align="center"><em>中国品牌因姆巴佩被指发表影射毛泽东的言论而终止与其合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F05%2F69fa2902de488d07035ef595%2Foriginal%2F87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg&q=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F22%2F6ad9c12da577b9c7fe624d76%2Foriginal%2F2702a395-52f0-4527-a225-4839be81d36c-1792655661683.jpg&q=75" alt="台风蔷琵导致台湾超过14.6万户家庭停电"></div><p align="center"><em>台风蔷琵导致台湾超过14.6万户家庭停电</em></p>
 
-特朗普：美国正“赢得对伊战争”，不会撤出该地区
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F20%2F6a5dc4c0f81a6326605bb1b1%2Foriginal%2F4876fb60-1f1c-4965-9294-9728a18af100-1784530112229.jpg&q=75" alt="中国以“再军事化”担忧为由而对日本实施稀土限制"></div><p align="center"><em>中国以“再军事化”担忧为由而对日本实施稀土限制</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b19f6601b0363c0a29eae54%2Foriginal%2F984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg&q=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F16%2F6ad19554aec7084b937d2cd6%2Foriginal%2F16b2d0ed-f055-40e5-b7f9-a0b0fa708bd5-1792120148223.JPG&q=75" alt="中国表示，以色列应停止在约旦河西岸“强迫建立”非法定居点"></div><p align="center"><em>中国表示，以色列应停止在约旦河西岸“强迫建立”非法定居点</em></p>
 
-哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75" alt="从加沙到地区战争：内塔尼亚胡的毁灭遗产"></div><p align="center"><em>从加沙到地区战争：内塔尼亚胡的毁灭遗产</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b191701a24536f02a705125%2Foriginal%2F47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp&q=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
-
-以军对加沙北部一难民营发动袭击 致2人死亡
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F09%2F6b192939d3b3a05cd8ded257%2Foriginal%2F10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg&q=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
-
-以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F05%2F6a72eaf44f01aaf1576786a3%2Foriginal%2F72356ce0-220f-41c7-b9cc-ce8707589e6e-1785916148492.jpg&q=75" alt="中国成功将10颗卫星送入轨道"></div><p align="center"><em>中国成功将10颗卫星送入轨道</em></p>
 
 
 ---
@@ -449,6 +357,8 @@ netanyahu trump / TRT World
 加沙废墟下被困的生命，失去父母的孩子，在洪水中挣扎求生的家庭，利比亚空无一人的村庄，以及叙利亚迫切深化的政治分裂……这一切的一切都是内塔尼亚胡时代给中东留下的沉重遗产。
 
 现在，所有人的目光都集中在即将组建的以色列新政府上。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 
 ---
@@ -554,7 +464,7 @@ Tuesday’s vote endorses a memorandum of understanding signed in November 2019 
 
 在缺乏针对相互竞争的海洋主权主张的谈判的情况下，该争端有陷入外交抗议僵局的风险，而土耳其和利比亚则继续在东地中海巩固其地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf2035fb7c92fdd7e6c20%2Foriginal%2Fbe0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg&q=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 
 ---
@@ -792,13 +702,55 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 
 ---
+### 雅典爆发抗议2027年预算案的示威活动
+
+*2026-12-16 07:16*
+
+示威者要求从预算中为教育和医疗卫生拨出更多经费。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/15/6b2189c091a9f40317d1914c/original/e7bcfc3e-df8f-402c-9d63-4d8cec7f44a0-1797360064577.jpg?w=800&ssl=1&quality=75" alt="雅典爆发抗议2027年预算案的示威活动"></div><p align="center"><em>雅典爆发抗议2027年预算案的示威活动</em></p>
+
+雅典民众抗议2027年预算 / Reuters (Wire)
+
+希腊首都雅典举行抗议活动，反对2027年预算案。
+
+工人、公务员、退休人员和学生在首都雅典集结，游行前往议会大厦。
+
+当天，为反映行业面临的问题而举行24小时罢工的出租车司机也驾车组成车队，从议会大厦前驶过。
+
+美国加大对古巴的施压力度：将向关塔那摩湾派遣军队
+
+抗议者高呼口号，要求在预算中为教育和医疗拨出更多资金，并呼吁政府采取措施应对生活成本上涨。
+
+2027年预算案此前在拥有300个席位的议会中以158票赞成获得通过。
+
+特朗普：“美国与土耳其就F-35问题可以说已达成协议”
+
+泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
+
+特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
+
+埃森科特就任三天 以色列对加沙的致命袭击仍在持续
+
+埃尔多安总统抵达美国出席G20领导人峰会
+
+菲丹：土耳其不是一个会被迫接受人为设定选项的国家
+
+特朗普称密尔沃基清真寺遭枪击事件“可怕”
+
+埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
+
+土耳其强烈谴责针对美国伊斯兰中心的袭击事件
+
+
+---
 ### 印度煤矿爆炸死亡人数升至18人
 
 *2026-12-16 07:10*
 
 印度当局表示，有害气体浓度持续给救援人员带来严峻挑战，与此同时，搜寻失踪矿工工作仍在加紧推进。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F14%2F6b1faa41a24536f02a707af9%2Foriginal%2F23c709c8-d9e4-4712-8a1c-1d74b7779ac3-1797237313120.jpg&q=75" alt="印度煤矿爆炸死亡人数升至18人"></div><p align="center"><em>印度煤矿爆炸死亡人数升至18人</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/14/6b1faa41a24536f02a707af9/original/23c709c8-d9e4-4712-8a1c-1d74b7779ac3-1797237313120.jpg?w=800&ssl=1&quality=75" alt="印度煤矿爆炸死亡人数升至18人"></div><p align="center"><em>印度煤矿爆炸死亡人数升至18人</em></p>
 
 发生致命爆炸后，印度救援人员抵达位于东部西孟加拉邦的奇纳库里煤矿。 / AFP
 
@@ -816,26 +768,6 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 当局周二表示，搜寻和营救失踪矿工的工作仍在继续，但危险气体浓度对救援人员构成严峻挑战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf2035fb7c92fdd7e6c20%2Foriginal%2Fbe0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg&q=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F11%2F6b1ba0a0c4302c599946ee93%2Foriginal%2F3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg&q=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F11%2F6b1bbf7138c8735c14c5fd9d%2Foriginal%2Fb7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg&q=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F24%2F6a6313c6c8eeb1c13d6bbead%2Foriginal%2Faa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg&q=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F11%2F6b1b9448a24536f02a706135%2Foriginal%2F5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG&q=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a5e87a24536f02a705872%2Foriginal%2Fbb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG&q=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F01%2F6a96de2ab11f8f4adba0f59e%2Foriginal%2F66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg&q=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F17%2F6aabe70b0a8a4fe78a47e556%2Foriginal%2F2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg&q=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
 
 ---
 ### 救援队继续营救印度一煤矿被困数十名矿工
@@ -844,7 +776,7 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 救援队在危险环境和受损通风系统的重重阻碍下仍在努力搜救被困矿工，目前尚未与被困人员取得任何联系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b20e1501b0363c0a29ed8ff%2Foriginal%2F1ea1a686-2577-4817-9df7-6d811f48f9e2-1797316944749.JPG&q=75" alt="救援队继续营救印度一煤矿被困数十名矿工"></div><p align="center"><em>救援队继续营救印度一煤矿被困数十名矿工</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b20e1501b0363c0a29ed8ff/original/1ea1a686-2577-4817-9df7-6d811f48f9e2-1797316944749.JPG?w=800&ssl=1&quality=75" alt="救援队继续营救印度一煤矿被困数十名矿工"></div><p align="center"><em>救援队继续营救印度一煤矿被困数十名矿工</em></p>
 
 2026年12月15日，印度西孟加拉邦阿散索尔附近的奇纳库里3号煤矿发生爆炸后，安保人员聚集在现场。 / Reuters
 
@@ -874,61 +806,45 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 与此同时，印度政府于2026年2月提交议会的一份报告显示，煤矿事故死亡人数从2022年的28人上升至2024年的49人，2025年进一步增至54人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F27%2F69eec407f5cf4ce340246f7d%2Foriginal%2F20171521-f6e0-4283-a4b6-0c14cee00d4b-1777255431285.jpg&q=70" alt="朝鲜宣布有必要更新本国核政策"></div><p align="center"><em>朝鲜宣布有必要更新本国核政策</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F01%2F6b0f55aa0db52e6ccb7f054d%2Foriginal%2F9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg&q=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf2035fb7c92fdd7e6c20%2Foriginal%2Fbe0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg&q=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F11%2F6b1b9448a24536f02a706135%2Foriginal%2F5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG&q=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F01%2F6a96de2ab11f8f4adba0f59e%2Foriginal%2F66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg&q=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F12%2F6a7bcb13e41364dbce308f00%2Foriginal%2F68e583ce-40cc-4453-b5e6-beae834b7da3-1786497811222.jpg&q=75" alt="韩国和日本称：朝鲜向东海发射导弹"></div><p align="center"><em>韩国和日本称：朝鲜向东海发射导弹</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div><p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F02%2F69ce89b7b0b4d4dbd18d7ebc%2Foriginal%2Fd0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg&q=75" alt="法国将研发射程达2500公里的弹道导弹"></div><p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F05%2F69fa2902de488d07035ef595%2Foriginal%2F87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg&q=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div><p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b19f6601b0363c0a29eae54%2Foriginal%2F984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg&q=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div><p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75" alt="从加沙到地区战争：内塔尼亚胡的毁灭遗产"></div><p align="center"><em>从加沙到地区战争：内塔尼亚胡的毁灭遗产</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b191701a24536f02a705125%2Foriginal%2F47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp&q=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div><p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F09%2F6b192939d3b3a05cd8ded257%2Foriginal%2F10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg&q=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div><p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
-
 
 ---
-### 特朗普称想要达成协议的是普京而非泽连斯基
+### 基辅和第聂伯罗遭袭
 
-*2026-12-16 06:51*
+*2026-12-16 06:45*
 
-（泽连斯基表示，如果他的辞职能够结束战争，他愿意辞去职务）那就让他这么做，让他放手去做吧。那就让他在国内举行一次选举。不能因为有战争就不举行选举。我认为泽连斯基应该进行选举。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F15%2F6b21cf00776833bffd54433c%2Foriginal%2F4405449e-d807-4ba0-b7b0-956b97c3f52c-1797377792024.jpg&q=75" alt="基辅和第聂伯罗遭袭"></div><p align="center"><em>基辅和第聂伯罗遭袭</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F22%2F6ab2c32f5c30be7f7b606d45%2Foriginal%2F914dff2d-52f2-4169-9c12-c97239011857-1790100271474.jpg&q=75" alt="特朗普称想要达成协议的是普京而非泽连斯基"></div><p align="center"><em>特朗普称想要达成协议的是普京而非泽连斯基</em></p>
+基辅和第聂伯罗遭袭致7人死亡 / Anadolu Agency (Wire)
 
-（资料图）特朗普称想达成协议的是普京，而非泽连斯基 / Reuters (Wire)
+据报道，俄罗斯军队对乌克兰首都基辅和第聂伯罗市发动空袭，造成6人死亡。
 
-美国总统唐纳德·特朗普认为乌克兰总统弗拉基米尔·泽连斯基应该举行选举。他说：“我相信（俄罗斯总统弗拉基米尔）普京想达成协议，但我不相信泽连斯基想达成协议。”
+乌克兰总统弗拉基米尔·泽连斯基在社交媒体上表示，俄罗斯当晚袭击了基辅和第聂伯罗。
 
-特朗普在迈阿密举行的二十国集团（G20）领导人峰会后的新闻发布会上，回答了记者有关外交政策的提问。
+美国加大对古巴的施压力度：将向关塔那摩湾派遣军队
 
-在谈及自2022年2月以来持续的俄乌战争时，特朗普表示，他相信普京希望达成协议，但认为泽连斯基不愿结束战争。
+泽连斯基称，根据目前掌握的信息，已有7人死亡，另有人员受伤。
 
-他说：“我相信普京想达成协议，但我不相信泽连斯基想达成协议。我可能是错的，但我确实不相信他想达成协议。”
+泽连斯基表示，乌克兰仍面临导弹袭击的危险。他说：“美国特别代表史蒂夫·威特科夫和贾里德·库什纳正前往我国边境，以支持交换战俘并为人道主义工作注入更大动力，与此同时，俄罗斯正向乌克兰发射弹道导弹。”
 
-特朗普表示，他与普京和泽连斯基都保持着良好关系。他说：“我与普京关系良好是一件好事，不是坏事。”
+特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-特朗普称，泽连斯基以乌克兰处于战争状态为由不举行选举，并表示他认为这种做法不正确。他指出，即使发生战争，民主国家也应在选举时间到来时举行选举。
+泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
 
-特朗普认为，战争不能成为推迟选举的理由。他说：“如果你谈论民主，就必须举行选举。”
+特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
 
-当被问及泽连斯基此前表示“如果能结束战争，他准备辞职”时，特朗普说：“那就让他这么做，让他去做。那就在他的国家举行选举。现在因为有战争而不举行选举。我认为泽连斯基应该举行选举。”
+埃森科特就任三天 以色列对加沙的致命袭击仍在持续
+
+埃尔多安总统抵达美国出席G20领导人峰会
+
+菲丹：土耳其不是一个会被迫接受人为设定选项的国家
+
+特朗普称密尔沃基清真寺遭枪击事件“可怕”
+
+埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
+
+土耳其强烈谴责针对美国伊斯兰中心的袭击事件
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 
 ---
@@ -938,7 +854,7 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 美国总统唐纳德·特朗普在谈及古巴可能出现的新动向时表示，他相信未来两年内，古巴方面“会发生一些事情”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F16%2F6b221eb2fc627b401b30f30d%2Foriginal%2Fdbd95b9e-84f0-4c2f-baa8-d9e9087f52d1-1797398194402.webp&q=75" alt="美国加大对古巴的施压力度：将向关塔那摩湾派遣军队"></div><p align="center"><em>美国加大对古巴的施压力度：将向关塔那摩湾派遣军队</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/16/6b221eb2fc627b401b30f30d/original/dbd95b9e-84f0-4c2f-baa8-d9e9087f52d1-1797398194402.webp?w=800&ssl=1&quality=75" alt="美国加大对古巴的施压力度：将向关塔那摩湾派遣军队"></div><p align="center"><em>美国加大对古巴的施压力度：将向关塔那摩湾派遣军队</em></p>
 
 一名五角大楼官员表示，此类部署属于例行安排，旨在保持战备状态。 / َAA
 
@@ -964,7 +880,7 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 这一声明是在其与前Megaspeed高管Alice Huang的关系得到证实后发布的，此前有部分美国官员声称该高管与中国情报机构存在关联。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F02%2F6b1045ab0db52e6ccb7f4c5d%2Foriginal%2F202b243a-df0b-4c4c-96a8-7266e2619663-1796228523320.jpg&q=75" alt="英伟达首席执行官黄仁勋承认与多名外国女性有染"></div><p align="center"><em>英伟达首席执行官黄仁勋承认与多名外国女性有染</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/02/6b1045ab0db52e6ccb7f4c5d/original/202b243a-df0b-4c4c-96a8-7266e2619663-1796228523320.jpg?w=800&ssl=1&quality=75" alt="英伟达首席执行官黄仁勋承认与多名外国女性有染"></div><p align="center"><em>英伟达首席执行官黄仁勋承认与多名外国女性有染</em></p>
 
 黄就爱丽丝·黄及芯片被转运至中国一事接受议员质询。 / Reuters
 
@@ -990,7 +906,7 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 “为实现2053年零排放目标，我们预计在该领域将投入约3000亿美元的资金。为此，我们特别启动了加速审批机制，以便为外国投资打开大门，并提高了激励措施。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b21720afc627b401b30efca%2Foriginal%2F6061ba13-3942-4fa2-9d6d-e36aa8894c1e-1797353994124.jpg&q=75" alt="总统埃尔多安在G20领导人峰会“能源丰裕”专题会议上发表讲话"></div><p align="center"><em>总统埃尔多安在G20领导人峰会“能源丰裕”专题会议上发表讲话</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b21720afc627b401b30efca/original/6061ba13-3942-4fa2-9d6d-e36aa8894c1e-1797353994124.jpg?w=800&ssl=1&quality=75" alt="总统埃尔多安在G20领导人峰会“能源丰裕”专题会议上发表讲话"></div><p align="center"><em>总统埃尔多安在G20领导人峰会“能源丰裕”专题会议上发表讲话</em></p>
 
 埃尔多安总统在G20领导人峰会“能源充裕”会议上发表讲话 / AFP (Wire)
 
@@ -1024,7 +940,7 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 在G20领导人峰会上，土耳其总统雷杰普·塔伊普·埃尔多安与美国总统唐纳德·特朗普、法国总统埃马纽埃尔·马克龙、印度尼西亚总统普拉博沃·苏比安托进行了会谈，接见了德国总理弗里德里希·默茨和英国首相安迪·伯纳姆，并与中国国家主席习近平进行了交谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F14%2F6b201e79b182f574821ed258%2Foriginal%2F22262636-2ec1-4e7b-97b5-db579ff0be3f-1797267065178.jpg&q=75" alt="埃尔多安总统在二十国集团领导人峰会期间开展密集外交活动"></div><p align="center"><em>埃尔多安总统在二十国集团领导人峰会期间开展密集外交活动</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/14/6b201e79b182f574821ed258/original/22262636-2ec1-4e7b-97b5-db579ff0be3f-1797267065178.jpg?w=800&ssl=1&quality=75" alt="埃尔多安总统在二十国集团领导人峰会期间开展密集外交活动"></div><p align="center"><em>埃尔多安总统在二十国集团领导人峰会期间开展密集外交活动</em></p>
 
 埃尔多安总统在G20领导人峰会上的密集外交活动 / Anadolu Agency (Wire)
 
@@ -1082,7 +998,7 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 - "你们的F-35和F-16战机已完全处于待命状态。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F15%2F6b216407ccce7da05f580752%2Foriginal%2F1f88d0ae-02c6-4128-be46-3a08c0175e7d-1797350407384.jpg&q=75" alt="特朗普表示，F-35 和 F-16 战斗机将“很快”交付给土耳其"></div><p align="center"><em>特朗普表示，F-35 和 F-16 战斗机将“很快”交付给土耳其</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/15/6b216407ccce7da05f580752/original/1f88d0ae-02c6-4128-be46-3a08c0175e7d-1797350407384.jpg?w=800&ssl=1&quality=75" alt="特朗普表示，F-35 和 F-16 战斗机将“很快”交付给土耳其"></div><p align="center"><em>特朗普表示，F-35 和 F-16 战斗机将“很快”交付给土耳其</em></p>
 
 特朗普表示，将“迅速”向土耳其交付F-35和F-16战斗机。 / Anadolu Agency (Wire)
 
@@ -1112,7 +1028,7 @@ Turkish FM Hakan Fidan met Mohamed Miftah Takala, Chairman of the High Council o
 
 8国表示，对苏丹日益加剧的军事紧张局势，以及有关苏丹东部边境沿线出现军事集结的报道深感担忧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F16%2F6afa8e132d7fdcd739119879%2Foriginal%2F8a5c7f1b-5842-4c53-9691-a6f846c0af7d-1794805267668.jpg&q=75" alt="土耳其等8国就苏丹问题发出呼吁"></div><p align="center"><em>土耳其等8国就苏丹问题发出呼吁</em></p>
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/11/16/6afa8e132d7fdcd739119879/original/8a5c7f1b-5842-4c53-9691-a6f846c0af7d-1794805267668.jpg?w=800&ssl=1&quality=75" alt="土耳其等8国就苏丹问题发出呼吁"></div><p align="center"><em>土耳其等8国就苏丹问题发出呼吁</em></p>
 
 包括土耳其在内的8国就苏丹局势发出呼吁 / AP (Wire)
 
@@ -1229,40 +1145,6 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-
----
-### 习近平呼吁加强与法国和英国的贸易及全球合作
-
-*2026-12-15 07:53*
-
-这位中国领导人鼓励两国企业在能源转型、人工智能、量子技术及其他新兴产业领域探索合作机遇。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F15%2F6b20db08fc627b401b30ec7d%2Foriginal%2F87cd6b03-1ba4-431f-8eac-57c95db05b65-1797315336818.JPG&q=75" alt="习近平呼吁加强与法国和英国的贸易及全球合作"></div><p align="center"><em>习近平呼吁加强与法国和英国的贸易及全球合作</em></p>
-
-2026年12月14日，美国迈阿密，二十国集团（G20）领导人峰会间隙，伯纳姆会见中国国家主席习近平。 / Reuters (Wire)
-
-据中国官方媒体周二报道，中国国家主席习近平分别会见法国总统埃马纽埃尔·马克龙和英国首相安迪·伯纳姆，呼吁扩大贸易和投资合作，共同应对人工智能治理、能源安全和气候变化等全球性挑战。
-
-新华社报道，习近平周一在美国佛罗里达州迈阿密举行的二十国集团领导人峰会期间会见了两国领导人。
-
-在会见马克龙时，习近平呼吁中欧在新兴产业国际分工演变中创造新的合作机遇，并加强经贸联系。
-
-习近平表示，中国支持中法企业在能源转型、绿色发展、人工智能、量子技术和银发经济等新兴领域探索合作机会。
-
-他说，双方应共同应对人工智能治理、能源安全和气候变化等全球性挑战。
-
-习近平指出，中国始终重视法国的重要作用，并呼吁双方相互尊重彼此的核心利益。
-
-他强调，中欧关系正处于“关键时刻”，双方保持良好关系对于构建“平等有序的多极世界”、维护世界和平稳定具有重要意义。
-
-在会见伯纳姆时，习近平表示，中英应深化贸易和投资合作，进一步挖掘金融、生物医药、新能源、人工智能等领域的合作潜力，创造更多增长红利。
-
-他呼吁中英在维护多边主义和自由贸易方面发挥引领作用。
-
-习近平表示，推进中英互利合作的基础是相互尊重，这最符合双方共同利益。
-
-他指出，中英作为联合国安理会常任理事国，应承担大国责任，就事关世界和平稳定的重大问题加强战略沟通。
 
 
 ---
@@ -1392,13 +1274,45 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 
 ---
+### 习近平呼吁加强与法国和英国的贸易及全球合作
+
+*2026-12-15 07:53*
+
+这位中国领导人鼓励两国企业在能源转型、人工智能、量子技术及其他新兴产业领域探索合作机遇。
+
+<div align="center"><img src="https://i3.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/15/6b20db08fc627b401b30ec7d/original/87cd6b03-1ba4-431f-8eac-57c95db05b65-1797315336818.JPG?w=800&ssl=1&quality=75" alt="习近平呼吁加强与法国和英国的贸易及全球合作"></div><p align="center"><em>习近平呼吁加强与法国和英国的贸易及全球合作</em></p>
+
+2026年12月14日，美国迈阿密，二十国集团（G20）领导人峰会间隙，伯纳姆会见中国国家主席习近平。 / Reuters (Wire)
+
+据中国官方媒体周二报道，中国国家主席习近平分别会见法国总统埃马纽埃尔·马克龙和英国首相安迪·伯纳姆，呼吁扩大贸易和投资合作，共同应对人工智能治理、能源安全和气候变化等全球性挑战。
+
+新华社报道，习近平周一在美国佛罗里达州迈阿密举行的二十国集团领导人峰会期间会见了两国领导人。
+
+在会见马克龙时，习近平呼吁中欧在新兴产业国际分工演变中创造新的合作机遇，并加强经贸联系。
+
+习近平表示，中国支持中法企业在能源转型、绿色发展、人工智能、量子技术和银发经济等新兴领域探索合作机会。
+
+他说，双方应共同应对人工智能治理、能源安全和气候变化等全球性挑战。
+
+习近平指出，中国始终重视法国的重要作用，并呼吁双方相互尊重彼此的核心利益。
+
+他强调，中欧关系正处于“关键时刻”，双方保持良好关系对于构建“平等有序的多极世界”、维护世界和平稳定具有重要意义。
+
+在会见伯纳姆时，习近平表示，中英应深化贸易和投资合作，进一步挖掘金融、生物医药、新能源、人工智能等领域的合作潜力，创造更多增长红利。
+
+他呼吁中英在维护多边主义和自由贸易方面发挥引领作用。
+
+习近平表示，推进中英互利合作的基础是相互尊重，这最符合双方共同利益。
+
+他指出，中英作为联合国安理会常任理事国，应承担大国责任，就事关世界和平稳定的重大问题加强战略沟通。
+
+
+---
 ### 亿万富翁巴菲特向员工留下数百万美元遗产
 
 *2026-12-15 07:48*
 
 12月1日在美国去世、享年96岁的亿万富翁投资家沃伦·巴菲特的遗嘱内容曝光。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F01%2F6b0f55aa0db52e6ccb7f054d%2Foriginal%2F9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg&q=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
 
 （资料图）12月1日在美国去世、享年96岁的亿万富翁投资者沃伦·巴菲特的遗嘱曝光。 / Reuters (Wire)
 
@@ -1490,8 +1404,6 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 特朗普表示，美国和土耳其一直是很好的盟友，两国也一直相互友好相待。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf2035fb7c92fdd7e6c20%2Foriginal%2Fbe0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg&q=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
 
 ---
 ### 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
@@ -1576,36 +1488,6 @@ To Pontiki新闻网站则强调，雅典正密切关注迈阿密的事态发展�
 
 根据巴勒斯坦方面的数据，自2023年10月以来，随着以军和非法定居者加紧发动袭击，约旦河西岸已有超过1221名巴勒斯坦人遇难，超过26000人被捕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F16%2F6b221eb2fc627b401b30f30d%2Foriginal%2Fdbd95b9e-84f0-4c2f-baa8-d9e9087f52d1-1797398194402.webp&q=75" alt="美国加大对古巴的施压力度：将向关塔那摩湾派遣军队"></div><p align="center"><em>美国加大对古巴的施压力度：将向关塔那摩湾派遣军队</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F27%2F69eec407f5cf4ce340246f7d%2Foriginal%2F20171521-f6e0-4283-a4b6-0c14cee00d4b-1777255431285.jpg&q=70" alt="朝鲜宣布有必要更新本国核政策"></div><p align="center"><em>朝鲜宣布有必要更新本国核政策</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F01%2F6b0f55aa0db52e6ccb7f054d%2Foriginal%2F9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg&q=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf2035fb7c92fdd7e6c20%2Foriginal%2Fbe0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg&q=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F11%2F6b1b9448a24536f02a706135%2Foriginal%2F5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG&q=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F01%2F6a96de2ab11f8f4adba0f59e%2Foriginal%2F66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg&q=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F12%2F6a7bcb13e41364dbce308f00%2Foriginal%2F68e583ce-40cc-4453-b5e6-beae834b7da3-1786497811222.jpg&q=75" alt="韩国和日本称：朝鲜向东海发射导弹"></div><p align="center"><em>韩国和日本称：朝鲜向东海发射导弹</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div><p align="center"><em>俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F02%2F69ce89b7b0b4d4dbd18d7ebc%2Foriginal%2Fd0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg&q=75" alt="法国将研发射程达2500公里的弹道导弹"></div><p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F05%2F69fa2902de488d07035ef595%2Foriginal%2F87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg&q=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div><p align="center"><em>特朗普：美国正“赢得对伊战争”，不会撤出该地区</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b19f6601b0363c0a29eae54%2Foriginal%2F984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg&q=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div><p align="center"><em>哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75" alt="从加沙到地区战争：内塔尼亚胡的毁灭遗产"></div><p align="center"><em>从加沙到地区战争：内塔尼亚胡的毁灭遗产</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b191701a24536f02a705125%2Foriginal%2F47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp&q=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div><p align="center"><em>以军对加沙北部一难民营发动袭击 致2人死亡</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F09%2F6b192939d3b3a05cd8ded257%2Foriginal%2F10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg&q=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div><p align="center"><em>以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人</em></p>
-
 
 ---
 ### 中国甘肃省发生5.8级地震 61人遇难
@@ -1688,8 +1570,6 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf2035fb7c92fdd7e6c20%2Foriginal%2Fbe0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg&q=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
 
 ---
 ### 伊朗：霍尔木兹海峡3艘油轮发生爆炸
@@ -1708,59 +1588,23 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 6月，德黑兰与华盛顿达成协议后，霍尔木兹海峡重新开放船舶通行。由于协议未能得到落实，美军7月8日开始对伊朗发动袭击后，海峡再次关闭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F16%2F6b221eb2fc627b401b30f30d%2Foriginal%2Fdbd95b9e-84f0-4c2f-baa8-d9e9087f52d1-1797398194402.webp&q=75" alt="美国加大对古巴的施压力度：将向关塔那摩湾派遣军队"></div>
-
-美国加大对古巴的施压力度：将向关塔那摩湾派遣军队
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F27%2F69eec407f5cf4ce340246f7d%2Foriginal%2F20171521-f6e0-4283-a4b6-0c14cee00d4b-1777255431285.jpg&q=70" alt="朝鲜宣布有必要更新本国核政策"></div><p align="center"><em>朝鲜宣布有必要更新本国核政策</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F01%2F6b0f55aa0db52e6ccb7f054d%2Foriginal%2F9b91c776-b9ce-4671-8a79-9c4cbbaafd58-1796167082904.jpg&q=75" alt="亿万富翁巴菲特向员工留下数百万美元遗产"></div><p align="center"><em>亿万富翁巴菲特向员工留下数百万美元遗产</em></p>
+特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
 泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
 
+特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
+
 埃森科特就任三天 以色列对加沙的致命袭击仍在持续
 
-特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
+埃尔多安总统抵达美国出席G20领导人峰会
+
+菲丹：土耳其不是一个会被迫接受人为设定选项的国家
 
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf2035fb7c92fdd7e6c20%2Foriginal%2Fbe0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg&q=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
+埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F11%2F6b1b9448a24536f02a706135%2Foriginal%2F5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG&q=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
-
-日本在紧张局势升级之际于俄附近部署远程导弹
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F01%2F6a96de2ab11f8f4adba0f59e%2Foriginal%2F66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg&q=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
-
-普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F12%2F6a7bcb13e41364dbce308f00%2Foriginal%2F68e583ce-40cc-4453-b5e6-beae834b7da3-1786497811222.jpg&q=75" alt="韩国和日本称：朝鲜向东海发射导弹"></div><p align="center"><em>韩国和日本称：朝鲜向东海发射导弹</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F28%2F6a40da0f178b887e2db52853%2Foriginal%2F45448c35-a4bc-4b41-a864-717959e410bb-1782635023678.jpg&q=75" alt="德国约有2.8万人露宿街头"></div><p align="center"><em>德国约有2.8万人露宿街头</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F09%2F6a4f78a7538f29a7c493561f%2Foriginal%2F67bf9435-9ad0-460e-985b-1954791516ca-1783593127114.JPG&q=75" alt="俄罗斯：&quot;乌克兰对塔甘罗格市的袭击造成8人死亡&quot;"></div>
-
-俄罗斯："乌克兰对塔甘罗格市的袭击造成8人死亡"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F04%2F02%2F69ce89b7b0b4d4dbd18d7ebc%2Foriginal%2Fd0a079b9-73a7-4e52-a4ca-3f4882d2cbe5-1775143351110.jpg&q=75" alt="法国将研发射程达2500公里的弹道导弹"></div><p align="center"><em>法国将研发射程达2500公里的弹道导弹</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F05%2F69fa2902de488d07035ef595%2Foriginal%2F87f59db5-f62d-4ef5-b9e8-16c015c1f4fd-1778002178037.jpg&q=75" alt="特朗普：美国正“赢得对伊战争”，不会撤出该地区"></div>
-
-特朗普：美国正“赢得对伊战争”，不会撤出该地区
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b19f6601b0363c0a29eae54%2Foriginal%2F984ff882-a9dc-4105-8e43-d5809e36584a-1796863584353.jpg&q=75" alt="哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤"></div>
-
-哥伦比亚卡塔通博地区无人机袭击事件造成3人死亡15人受伤
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75" alt="从加沙到地区战争：内塔尼亚胡的毁灭遗产"></div><p align="center"><em>从加沙到地区战争：内塔尼亚胡的毁灭遗产</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F09%2F6b191701a24536f02a705125%2Foriginal%2F47deff52-85d9-4074-9ac0-3f655660aa0f-1796806401391.webp&q=75" alt="以军对加沙北部一难民营发动袭击 致2人死亡"></div>
-
-以军对加沙北部一难民营发动袭击 致2人死亡
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F09%2F6b192939d3b3a05cd8ded257%2Foriginal%2F10cf1e8d-2b73-490f-a1a2-dcf1eee9b994-1796811065952.jpg&q=75" alt="以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人"></div>
-
-以军突袭约旦河西岸，逮捕至少41名巴勒斯坦人
+土耳其强烈谴责针对美国伊斯兰中心的袭击事件
 
 
 ---
@@ -1824,45 +1668,23 @@ Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'ne katılmak üzere ABD'de
 
 预计埃尔多安总统将在峰会上“增长与放松管制”“能源充裕”和“创新”三个议题的会议中发言，并在峰会期间与二十国集团（G20）成员国及其他受邀国家领导人举行双边会谈。
 
+特朗普：“美国与土耳其就F-35问题可以说已达成协议”
+
+泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
+
+特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
+
+埃森科特就任三天 以色列对加沙的致命袭击仍在持续
+
+埃尔多安总统抵达美国出席G20领导人峰会
+
+菲丹：土耳其不是一个会被迫接受人为设定选项的国家
+
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf2035fb7c92fdd7e6c20%2Foriginal%2Fbe0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg&q=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F11%2F6b1ba0a0c4302c599946ee93%2Foriginal%2F3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg&q=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F11%2F6b1bbf7138c8735c14c5fd9d%2Foriginal%2Fb7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg&q=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
-
-菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F24%2F6a6313c6c8eeb1c13d6bbead%2Foriginal%2Faa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg&q=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
-Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F11%2F6b1b9448a24536f02a706135%2Foriginal%2F5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG&q=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
-
-日本在紧张局势升级之际于俄附近部署远程导弹
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a5e87a24536f02a705872%2Foriginal%2Fbb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG&q=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
-中国已解除对土耳其禽肉及禽制品出口的限制
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F01%2F6a96de2ab11f8f4adba0f59e%2Foriginal%2F66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg&q=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
-
-普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
-部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F17%2F6aabe70b0a8a4fe78a47e556%2Foriginal%2F2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg&q=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
-
-土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
 
 ---
@@ -1897,30 +1719,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 菲丹表示，在总统雷杰普·塔伊普·埃尔多安的坚定领导下，土耳其正努力防止冲突再度爆发。他说：“为此，我们与各方保持接触，奉行平衡的政策，并在必要时毫不犹豫地主动采取行动，以结束乌克兰战争，其中包括恢复黑海航行安全。我们高兴地看到，其他地区和全球行为体也与我国达成共识，认为应为通过外交途径持久解决冲突创造空间。不过，这来得有些晚了。”
 
 菲丹部长谈及对国家利益至关重要、塑造欧洲新安全架构的北约安卡拉峰会时表示：“通过提出具体政策建议并作出贡献，我们表明自己是这一进程中最重要的参与者之一。这里不仅涉及接待和礼宾工作，更重要的是把握这些会议的战略内容。值得庆幸的是，我们也出色地完成了这项工作。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F19%2F6a855a4264cc74ecf5f54f82%2Foriginal%2Fdd99c671-3ec3-4924-894a-8c74b8b08a80-1787124290948.JPG&q=75" alt="希腊媒体：&quot;土耳其重返F-35计划将增强其在爱琴海的实力&quot;"></div><p align="center"><em>希腊媒体：&quot;土耳其重返F-35计划将增强其在爱琴海的实力&quot;</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F11%2F6b1bbf7138c8735c14c5fd9d%2Foriginal%2Fb7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg&q=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F25%2F6b06e80ee3c66f9d2584b997%2Foriginal%2F65bfb124-eaf1-43a3-855e-11cfb1defb75-1795614734257.webp&q=75" alt="埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案"></div><p align="center"><em>埃尔多安呼吁国际社会确保人道援助畅通进入加沙，推动落实两国方案</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F17%2F6aabe70b0a8a4fe78a47e556%2Foriginal%2F2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg&q=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F10%2F6b1a7baf13dfd59a645e80ad%2Foriginal%2F6acae3a0-6a58-4d3e-8669-360f36c57896-1796897711003.jpg&q=75" alt="土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制"></div><p align="center"><em>土耳其、阿塞拜疆与格鲁吉亚之间建立了三方机制</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b12d115d316702fbae7376a%2Foriginal%2F44c007d7-d810-4f5d-8746-e3d1474bd8cc-1796395285710.jpg&q=75" alt="埃尔多安总统发表10月12日人权日致辞"></div><p align="center"><em>埃尔多安总统发表10月12日人权日致辞</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a60175fb7c92fdd7e5b45%2Foriginal%2F2eb33e4c-25c3-4ba1-a584-4945ea613ccc-1796890647133.jpg&q=75" alt="土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息"></div><p align="center"><em>土耳其大国民议会议长库尔图尔穆什发表“世界人权日”讯息</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F11%2F30%2F6b0d7b115a5bfe531fbe64ac%2Foriginal%2F98ec23ee-72c3-4d3a-b3e5-55ff43efda67-1796045585757.jpg&q=75" alt="埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛"></div><p align="center"><em>埃尔多安总统祝贺在加告兹自治区主席选举中获胜的斯托亚诺格洛</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F30%2F6b0d5b6b0af518def8d5b32a%2Foriginal%2F7c1de2b3-a845-400b-8c54-253585f9c214-1796037483968.jpg&q=75" alt="土阿格三国内政部长将在伊斯坦布尔举行会晤"></div><p align="center"><em>土阿格三国内政部长将在伊斯坦布尔举行会晤</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F08%2F6a4e7315a50e00db295d41ba%2Foriginal%2F98953f5c-513a-48f5-8473-1ffb84c85774-1783526165954.jpg&q=75" alt="埃尔多安总统与叙利亚总统沙拉通电话"></div><p align="center"><em>埃尔多安总统与叙利亚总统沙拉通电话</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F08%2F6b17b76abe91838f6fddaf34%2Foriginal%2F35de8bfc-b7b1-4131-aeb7-7e0970597969-1796716394171.jpg&q=75" alt="埃尔多安总统就博兹达逝世致哀"></div><p align="center"><em>埃尔多安总统就博兹达逝世致哀</em></p>
 
 
 ---
@@ -1984,43 +1782,21 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 埃尔多安表示，土耳其正密切关注麦加防御联盟框架下开展的活动，并将继续加大支持力度。
 
+特朗普：“美国与土耳其就F-35问题可以说已达成协议”
+
+泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
+
+特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
+
+埃森科特就任三天 以色列对加沙的致命袭击仍在持续
+
+埃尔多安总统抵达美国出席G20领导人峰会
+
+菲丹：土耳其不是一个会被迫接受人为设定选项的国家
+
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
 
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf2035fb7c92fdd7e6c20%2Foriginal%2Fbe0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg&q=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F11%2F6b1ba0a0c4302c599946ee93%2Foriginal%2F3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg&q=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F11%2F6b1bbf7138c8735c14c5fd9d%2Foriginal%2Fb7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg&q=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div>
-
-菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F24%2F6a6313c6c8eeb1c13d6bbead%2Foriginal%2Faa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg&q=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div>
-
-Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F11%2F6b1b9448a24536f02a706135%2Foriginal%2F5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG&q=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div>
-
-日本在紧张局势升级之际于俄附近部署远程导弹
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a5e87a24536f02a705872%2Foriginal%2Fbb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG&q=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div>
-
-中国已解除对土耳其禽肉及禽制品出口的限制
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F01%2F6a96de2ab11f8f4adba0f59e%2Foriginal%2F66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg&q=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div>
-
-普京：阿库尤项目正在落实埃尔多安设定的目标
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div>
-
-部长拜拉克塔尔："土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F17%2F6aabe70b0a8a4fe78a47e556%2Foriginal%2F2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg&q=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div>
-
-土耳其表示美国对F-35和F-16的诉求给出了"积极回应"
 
 
 ---
@@ -2063,46 +1839,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 特朗普称密尔沃基清真寺遭枪击事件“可怕”
 
 埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
-
-
----
-### 埃尔多安总统将前往美国
-
-*2026-12-12 13:32*
-
-土耳其总统雷杰普·塔伊普·埃尔多安将于周一启程前往美国，出席第21届二十国集团（G20）领导人峰会。
-
-总统雷杰普·塔伊普·埃尔多安 / Anadolu Agency (Wire)
-
-土耳其共和国总统府通讯署署长布尔汗丁·杜兰在其NSosyal账号上发布声明称，总统雷杰普·塔伊普·埃尔多安将于12月14日至15日访问美国，出席在迈阿密举行的第二十一届二十国集团领导人峰会。
-
-根据杜兰的声明，埃尔多安将在峰会期间就“增长与放松监管”“能源充裕”“创新”三个主题的会议发表讲话。
-
-总统埃尔多安在G20领导人峰会“能源丰裕”专题会议上发表讲话
-
-特朗普表示，F-35 和 F-16 战斗机将“很快”交付给土耳其
-
-埃尔多安总统在二十国集团领导人峰会期间开展密集外交活动
-
-预计埃尔多安还将在峰会期间与G20成员国及其他受邀国家的领导人举行双边会谈。
-
-特朗普：“美国与土耳其就F-35问题可以说已达成协议”
-
-泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
-
-特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
-
-埃森科特就任三天 以色列对加沙的致命袭击仍在持续
-
-埃尔多安总统抵达美国出席G20领导人峰会
-
-菲丹：土耳其不是一个会被迫接受人为设定选项的国家
-
-特朗普称密尔沃基清真寺遭枪击事件“可怕”
-
-埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
-
-土耳其强烈谴责针对美国伊斯兰中心的袭击事件
 
 
 ---
@@ -2184,8 +1920,6 @@ Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管
 
 土耳其强烈谴责针对美国伊斯兰中心的袭击事件
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf2035fb7c92fdd7e6c20%2Foriginal%2Fbe0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg&q=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
 
 ---
 ### 以色列：艾森科特宣布已组建结束内塔尼亚胡时代的联合政府
@@ -2241,26 +1975,6 @@ CIA局长约翰·拉特克利夫 / AP (Wire)
 拉特克利夫表示，加剧军事紧张局势的选项也在考虑之中，并强调美国情报部门正在密切关注伊朗的活动。
 
 拉特克利夫说：“我们在这方面的情报能力极强，清楚地知道伊朗在化学、生物、放射性和核领域究竟在做什么。总统也会获悉相关情况，以便在适当的时候作出正确决定。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf2035fb7c92fdd7e6c20%2Foriginal%2Fbe0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg&q=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a6b185fb7c92fdd7e5b81%2Foriginal%2Fabbcfc6d-ca19-45d0-b45e-edc9e75ac954-1796893464115.webp&q=75" alt="土耳其推出国产人工智能模型BİLGE"></div><p align="center"><em>土耳其推出国产人工智能模型BİLGE</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F11%2F6b1ba0a0c4302c599946ee93%2Foriginal%2F3f088156-6234-43dd-b01e-281ff789682c-1796972704882.jpg&q=75" alt="中国一工厂发生火灾"></div><p align="center"><em>中国一工厂发生火灾</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F11%2F6b1bbf7138c8735c14c5fd9d%2Foriginal%2Fb7df5491-a477-4261-b2be-f451f9c738bc-1796980593573.jpg&q=75" alt="菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”"></div><p align="center"><em>菲丹：“只有建立以东耶路撒冷为首都的独立巴勒斯坦国，才能实现和平”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F24%2F6a6313c6c8eeb1c13d6bbead%2Foriginal%2Faa4d48d5-6ea0-4306-b212-997eca3b2b67-1784878022577.jpg&q=75" alt="Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管"></div><p align="center"><em>Anthropic上调灾难性AI风险评估，CEO阿莫代伊抨击科技巨头高管</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F11%2F6b1b9448a24536f02a706135%2Foriginal%2F5fd6d1dc-eab6-46ff-b74b-6bd768297623-1796969544171.JPG&q=75" alt="日本在紧张局势升级之际于俄附近部署远程导弹"></div><p align="center"><em>日本在紧张局势升级之际于俄附近部署远程导弹</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a5e87a24536f02a705872%2Foriginal%2Fbb358dc3-270f-4b0f-a002-52c7c1df2496-1796890247227.JPG&q=75" alt="中国已解除对土耳其禽肉及禽制品出口的限制"></div><p align="center"><em>中国已解除对土耳其禽肉及禽制品出口的限制</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F01%2F6a96de2ab11f8f4adba0f59e%2Foriginal%2F66752c2a-d518-4db4-87ff-2f7a973ada3e-1788272170265.jpg&q=75" alt="普京：阿库尤项目正在落实埃尔多安设定的目标"></div><p align="center"><em>普京：阿库尤项目正在落实埃尔多安设定的目标</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F09%2F6a4fb6131ab706f758ff8642%2Foriginal%2Ff20fae37-ba66-4da2-901e-bf1702505a8e-1783608851878.jpg&q=75" alt="部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;"></div><p align="center"><em>部长拜拉克塔尔：&quot;土耳其在海外由公共部门主导实施的首个黄金生产项目位于尼日尔&quot;</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F17%2F6aabe70b0a8a4fe78a47e556%2Foriginal%2F2d916e3b-24b1-478b-81df-15bbb90924d6-1789650699582.jpg&q=75" alt="土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;"></div><p align="center"><em>土耳其表示美国对F-35和F-16的诉求给出了&quot;积极回应&quot;</em></p>
 
 
 ---
@@ -2534,6 +2248,8 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 当陵墓上的灰尘和蜘蛛网最终被清除后，加扎利的思想将在世界上得到更多的体现。也许世人在生活和工作上将比以往任何时候都更需要加扎利的教诲。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
+
 
 ---
 ### 随着时间的推移，宝莱坞对穆斯林的描绘已经从好变得丑陋。
@@ -2694,7 +2410,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 马姆达尼指出，纽约有超过1.7万名突厥裔居民。他表示，很高兴纽约能够举办电影节开幕活动，并对组织者为推广突厥社群的文化遗产和传统所作的努力表示祝贺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1cf2035fb7c92fdd7e6c20%2Foriginal%2Fbe0ac2fd-ea41-4006-bb92-811a14d09d8d-1797059075600.jpg&q=75" alt="塞尔维亚一家国防工厂发生剧烈爆炸"></div><p align="center"><em>塞尔维亚一家国防工厂发生剧烈爆炸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F06%2F69d3e30f8c273a09abbdc23a%2Foriginal%2F8e122338-2dc7-48c8-99cf-66adb080dca6-1775493903238.jpg&q=75" alt="埃尔多安总统将前往美国"></div><p align="center"><em>埃尔多安总统将前往美国</em></p>
 
 
 ---
@@ -2744,56 +2460,20 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 “有特殊需求的兄弟姐妹中有些人凭借自己的成就为人所知，有些人每天都在面对我们大多数人甚至未曾察觉的困难。他们每个人的存在都弥足珍贵，每个人都是我们的骄傲。我们每个人都有责任消除彼此之间的偏见壁垒，在生活的每一刻陪伴在他们身边。希望12月3日国际残疾人日能够帮助我们跨越思想中的障碍。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F05%2F6b13aac516a1426db9e5f0b5%2Foriginal%2Fe5604869-0829-4293-9214-77f644fd0e9e-1796451013105.webp&q=75" alt="“世界土耳其咖啡日”在世界各地得到庆祝"></div><p align="center"><em>“世界土耳其咖啡日”在世界各地得到庆祝</em></p>
+特朗普：“美国与土耳其就F-35问题可以说已达成协议”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F04%2F6aeae6650edc355a84131055%2Foriginal%2F64d29da8-c907-41a6-a669-443851c8d46d-1793779301658.jpg&q=75" alt="友谊延长了海豚的寿命"></div><p align="center"><em>友谊延长了海豚的寿命</em></p>
+泽连斯基敦促二十国集团领导人铭记是俄罗斯发动了这场战争
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F11%2F6af448d02fbc6aafbec6f270%2Foriginal%2F64cafdc5-c95a-4d48-b953-03fb20dd2956-1794394320260.jpg&q=75" alt="土耳其知名人士在COP31呼吁采取行动应对气候危机"></div>
+特朗普敦促尊重普京 英国誓言在G20峰会上"公开点名"俄罗斯
 
-土耳其知名人士在COP31呼吁采取行动应对气候危机
+埃森科特就任三天 以色列对加沙的致命袭击仍在持续
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F11%2F6af40b2dbe945d1c01ed821c%2Foriginal%2Fdc4de5fa-7bee-4256-b1a6-296aa0df311b-1794378541119.jpg&q=40" alt="世界上最美的词是什么？"></div><p align="center"><em>世界上最美的词是什么？</em></p>
+埃尔多安总统抵达美国出席G20领导人峰会
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F04%2F6aeae9310edc355a84131225%2Foriginal%2F9bfbc6e5-c1ac-4b00-b4de-a04b1a9bc88e-1793780017879.jpg&q=75" alt="埃米内·埃尔多安在首尔为尤努斯·埃姆雷文化中心揭幕"></div>
+菲丹：土耳其不是一个会被迫接受人为设定选项的国家
 
-埃米内·埃尔多安在首尔为尤努斯·埃姆雷文化中心揭幕
+特朗普称密尔沃基清真寺遭枪击事件“可怕”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F26%2F6adf4124e678e7bd27abca0e%2Foriginal%2F9d0c2a30-2300-4f64-ada0-a0aca086663e-1793016100359.jpg&q=75" alt="认识发现世界上最古老沉船的土耳其考古学家"></div>
+埃尔多安总统与沙特阿拉伯王储萨勒曼通电话
 
-认识发现世界上最古老沉船的土耳其考古学家
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F27%2F6ae056834c55048e9294f246%2Foriginal%2F877091ec-8182-4038-a831-499252693f19-1793087107220.jpg&q=65" alt="基尔库克第四届传统石榴节开幕"></div><p align="center"><em>基尔库克第四届传统石榴节开幕</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F23%2F6adb9390d771a40749c9057a%2Foriginal%2F40d3f4db-a815-4ab9-85c7-a27b999331b8-1792775056907.jpg&q=75" alt="土耳其第一夫人敬谒伊玛目布哈里陵墓"></div><p align="center"><em>土耳其第一夫人敬谒伊玛目布哈里陵墓</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F06%2F05%2F6a2282a0c66dff6f4fa7987c%2Foriginal%2F17458b4b-76c7-4ca3-9053-a62c03df8d6e-1780646560266.jpg&q=75" alt="语言联结的地域：突厥语族与旅游桥梁"></div><p align="center"><em>语言联结的地域：突厥语族与旅游桥梁</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F10%2F6aca05d1fc108253ed5de637%2Foriginal%2F0e5cdf24-5468-4b91-b4ee-1e14658b9dd0-1791624657776.jpg&q=75" alt="土耳其禁止社交媒体向15岁以下儿童提供服务"></div>
-
-土耳其禁止社交媒体向15岁以下儿童提供服务
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F01%2F6abe96bfbcb1c019efe1c2f7%2Foriginal%2Fa29883a1-6db2-4bb4-b248-98591f316fa5-1790875327103.jpg&q=75" alt="突厥世界的联合组织：突厥国家组织"></div><p align="center"><em>突厥世界的联合组织：突厥国家组织</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F10%2F08%2F6ac78a38e856e3c5013f87cf%2Foriginal%2F074dbe5a-c15d-4b19-9689-4a737c2b8425-1791461944954.jpg&q=75" alt="2026年诺贝尔文学奖获得者已揭晓"></div><p align="center"><em>2026年诺贝尔文学奖获得者已揭晓</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F08%2F6ac74d182b4c0a686bb2e84b%2Foriginal%2F08a74f39-9798-4793-973f-1dd8f4fc32e4-1791446296907.jpg&q=75" alt="科学家们在意大利发现了一个女性寿命异常长的小村庄"></div>
-
-科学家们在意大利发现了一个女性寿命异常长的小村庄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F02%2F6abf971a54d01395e0a79709%2Foriginal%2F061f25cd-f2fa-46fd-b6f3-4c23c5e13838-1790940954284.jpeg&q=75" alt="透过意大利摄影师奥利沃·巴尔比耶里的镜头看世界"></div>
-
-透过意大利摄影师奥利沃·巴尔比耶里的镜头看世界
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F05%2F6ac39aa554d01395e0a7a2b8%2Foriginal%2F4eea3b3a-e714-4b3b-951c-38b88bcd848c-1791204005827.jpg&q=75" alt="埃尔多安总统参观“家庭节”活动"></div><p align="center"><em>埃尔多安总统参观“家庭节”活动</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F01%2F6abe6ee93b6cae2d06a31a49%2Foriginal%2F0eaf340f-6722-459e-bd5c-28596636b920-1790865129483.jpg&q=55" alt="土耳其唯一一个不喜欢吸烟的村庄的故事"></div><p align="center"><em>土耳其唯一一个不喜欢吸烟的村庄的故事</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F10%2F6aa311c51b6cb019406c830d%2Foriginal%2F3d3aae10-7fdc-4094-9c8a-b92211b7ce54-1789071813907.jpg&q=75" alt="第77届国际宇航大会在安塔利亚开幕"></div><p align="center"><em>第77届国际宇航大会在安塔利亚开幕</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F04%2F23%2F69ea3c2f2580f4ec6ddd38e2%2Foriginal%2F6789bdc2-add1-4562-a1b8-3f89a738113c-1776958511968.jpg&q=75" alt="TEKNOFEST东南部活动迎来第三天"></div><p align="center"><em>TEKNOFEST东南部活动迎来第三天</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F30%2F6abcd22f25234406350ae06a%2Foriginal%2F44c44607-5430-4ec4-a548-75da8709cb38-1790759471878.jpg&q=75" alt="TEKNOFEST东南部天空上演精彩飞行表演"></div>
-
-TEKNOFEST东南部天空上演精彩飞行表演
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2026%2F9%2F26%2Fcropped%2Fimage%2F136d4c42-0fd1-4b30-bc22-6090052a3cce-1783671813979_MAIN.jpg&q=75" alt="杜兰：土耳其语承载深厚文明积淀"></div><p align="center"><em>杜兰：土耳其语承载深厚文明积淀</em></p>
+土耳其强烈谴责针对美国伊斯兰中心的袭击事件

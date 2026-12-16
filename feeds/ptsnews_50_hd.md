@@ -1,54 +1,10 @@
-### 美首款癌症血液檢測獲核准上市 FDA：仍不能取代常規篩檢
-
-*2026-12-16 15:38｜更新：2026-12-16 15:38｜洪詩宸*
-
-美國FDA於15日核准首款多癌症血液檢測產品，供50歲以上民眾持醫師處方自費購買，但無論檢測結果是陽性或陰性，仍須接受進一步檢查才能確定是否罹癌。FDA強調，該檢測並不能取代大腸癌篩檢、子宮頸抹片等常規癌症篩檢，但可能有助於發現胰臟癌、卵巢癌、肝癌等尚無常規篩檢的癌症。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305086%2Fconversions%2F74HrNHgazgR2KRspYRFjsSby1p202cC4nsOPSvzq-cover_lg.webp&q=75" alt="美國FDA核准首款多癌症血液檢測產品「Galleri」。（圖／Grail）"></div><p align="center"><em>美國FDA核准首款多癌症血液檢測產品「Galleri」。（圖／Grail）</em></p>
-
-美國生技公司Grail於15日宣布，旗下癌症血液檢測產品「Galleri」已獲美國FDA核准，成為首款經FDA核可的多癌症早期檢測產品，並已開放民眾持醫師處方自費購買，目前定價為799美元（約台幣2.6萬元）。
-
-根據該公司說明，Galleri可以檢測血液中是否出現癌細胞的微量DNA片段，並透過檢測所得資訊，推測是哪個器官或部位發生癌症，估計可幫助50歲以上民眾一次篩檢約100種不同癌症與其亞型，例如淋巴癌為主要癌症類型，但可再細分為非何杰金氏淋巴瘤、何杰金氏症等共70種亞型。
-
-FDA說明，本次是根據在美國及加拿大進行的3.5萬人臨床研究，以及在英國超過14萬人的大型臨床研究數據進行核可，這2項研究在追蹤受檢者1年後發現，最終確診罹癌的人當中，約有三分之一在早期Galleri檢測時就驗出陽性；而在沒有罹癌的人當中，偽陽性率則分別為0.15%與0.26%。
-
-FDA進一步解釋，這意味著Galleri漏掉約三分之二的罹癌者，因此即便檢測結果呈現陰性，也無法保證並未罹癌；至於驗出陽性的受檢者，則約有70%會在1年內確診癌症，但受檢者仍須接受額外檢查，才能確定是否罹癌，以及罹患了什麼癌症。
-
-因此FDA在核可時，也要求Grail必須對接受研究的3.5萬人進行3年追蹤，以確認其準確度、偽陽性及其他關鍵指標。
-
-FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹片等常規癌症篩檢 ，但可能有助於發現胰臟癌、卵巢癌、肝癌等無常規篩檢的癌症。
-
-美國智庫國家健康研究中心主席朱克曼（Diana Zuckerman）則警告， 該檢測方式可能會帶來負面影響 ，「如果他們的檢測結果是陰性，那麼即使他們出現症狀也會延誤就醫。」朱克曼也指出，陽性受檢者也必須花錢、時間做額外檢查，並承受可能罹癌的焦慮。
-
-西雅圖弗雷德・哈欽森癌症中心的研究員拉姆齊（Scott Ramsey）也指出， 即便Galleri的偽陽性率低，但若有數百萬美國人接受檢測，將會加重醫療體系負擔 ，「這會對已經非常吃緊的影像檢查、切片、正子斷層掃描和核磁共振等檢查，造成更大的壓力。」
-
-
----
-### 「罰鍰收入100％用於道安」修法拍板 明年元旦起正式上路
-
-*2026-12-16 15:31｜更新：2026-12-16 15:43｜吳仲安*
-
-交通部昨（15）日公告，修正《道路交通違規罰鍰收入分配及運用辦法》，將交通違規罰鍰收入改為全數提撥，應用於交通執法及交通安全改善，預計自明（2027）年1月1日起實施。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305085%2Fconversions%2F54idP3pcknl9NxDjdb767NOyuxJoSELAfPIavT7b-cover_lg.webp&q=75"></div>
-
-交通部 15日公告修正《道路交通違規罰鍰收入分配及運用辦法》第4條，針對地方政府罰鍰收入應提撥作為交通執法與交通安全改善經費比例之規定，從現行「至少12％」改為「全數提撥」，預計自明年1月1日起正式實施。
-
-交通部指出，是參考國外將罰鍰多數或全數用於道路交通安全改善議題之案例，以及《道路交通安全基本法》第23條，「各級政府為執行道路交通安全所需之政策或措施，應規劃及提供足夠經費，並視實際需要合理分配」之規定進行修正，並同步增訂經費運用項目。
-
-交通部表示，朝野與社會各界對「罰鍰回歸道安」已具備高度共識。為免除漫長修法程序、儘速回應民意，因此依現行法規授權直接修正「分配及運用辦法」，加速資源挹注。若以2025年度分配地方政府之罰鍰收入約205億元推估，新制實施後，每年預計可挹注逾200億元實質道安資源。
-
-在此之前，民眾黨曾提出「交通罰鍰100%用於改善道安」公投提案，並於8月獲立院表決通過，不過 中選會 審查認為，該案不符《公投法》當中「重大政策、創制或複決」的規定，因此否決。交通部隨後於10月 預告修法 。
-
-
----
 ### 巴西拒簽G20《多羅宣言》 反對理由與宣言內容一次看
 
 *2026-12-16 15:11｜更新：2026-12-16 15:20｜吳思嬋*
 
 全球高峰會G20今（16）日於美國邁阿密落幕，本次峰會主要聚焦經濟成長、能源安全和貿易等議題，並通過《多羅宣言》，與會各國中僅有巴西表態拒絕簽署。《多羅宣言》內容是什麼？巴西為什麼拒絕簽署？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305073%2Fconversions%2FyaTQGRqaS2S54oZm9hRmxYNaMUsf3Nl8qcRQNL8g-cover_lg.webp&q=75" alt="巴西宣布拒絕簽署此次G20達成的領袖協議《多羅宣言》。（圖／美聯社）"></div><p align="center"><em>巴西宣布拒絕簽署此次G20達成的領袖協議《多羅宣言》。（圖／美聯社）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305073/conversions/yaTQGRqaS2S54oZm9hRmxYNaMUsf3Nl8qcRQNL8g-cover_lg.webp?w=1200&ssl=1&quality=75" alt="巴西宣布拒絕簽署此次G20達成的領袖協議《多羅宣言》。（圖／美聯社）"></div><p align="center"><em>巴西宣布拒絕簽署此次G20達成的領袖協議《多羅宣言》。（圖／美聯社）</em></p>
 
 在美國邁阿密舉辦的2026年G20峰會今日畫下句點，本次峰會中通過的《多羅宣言》（Doral Declaration），內容談論到經濟成長、能源安全和貿易等議題， 但並未提及烏克蘭或氣候變遷 。巴西對此表達不滿，並宣布拒絕簽署該宣言，成為此次出席峰會的成員國中唯一表態反對者。
 
@@ -62,7 +18,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 巴西總統魯拉也曾在峰會發表演說時公開批評，這是過去18年以來， G20峰會首次忽視氣候變遷問題 。針對為何拒絕簽署宣言，魯拉則表示， 不能因為該宣言是向成員國提供的 ，自己就有應該要同意的義務；但他也強調，「自己對川普沒有任何敵對情緒」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305074%2Fconversions%2F01M9YV1XTQ5BB7B3WV8MAVY983-webp.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305074/conversions/01M9YV1XTQ5BB7B3WV8MAVY983-webp.webp?w=1200&ssl=1&quality=75"></div>
 
 主持本次G20峰會的美國總統川普表示，過去的G20峰會致力於推動氣候極端主義與反成長政策，但這次會議中，他成功團結全球各大經濟體，共同反對過度監管，支持能源生產，並擁抱超級智慧（SI）。
 
@@ -78,9 +34,9 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 肯定超級智慧（SI）及新興科技對提升生產力、產業競爭力及經濟成長的潛力，但同時也呼籲防範風險及確保安全的重要性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F296034%2Fconversions%2F01M3733K3QGB411NSB2EDJ5VQ2-cover_lg.webp&q=75" alt="川普聯合國大會發表演說 宣布改「AI」為「SI超級智慧」 ｜ 公視新聞 PNN"></div><p align="center"><em>川普聯合國大會發表演說 宣布改「AI」為「SI超級智慧」 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/296034/conversions/01M3733K3QGB411NSB2EDJ5VQ2-cover_lg.webp?w=1200&ssl=1&quality=75" alt="川普聯合國大會發表演說 宣布改「AI」為「SI超級智慧」 ｜ 公視新聞 PNN"></div><p align="center"><em>川普聯合國大會發表演說 宣布改「AI」為「SI超級智慧」 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news.pts.org.tw/favicon-96.png?w=1200&ssl=1&quality=75"></div>
 
 呼籲各國團結打擊恐怖主義、有組織犯罪和人口販運，並譴責強迫勞動和糧食武器化；宣言也提及，包括荷姆茲海峽在內的重要航道，能否安全通行至關重要。
 
@@ -494,7 +450,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 美國德州州長艾博特15日宣布，已批准超過2.61億美元（約台幣86.5億元）補助，讓台積電在德州布拉索斯郡興建半導體製造園區，台積電預計投資226億美元，第一階段將創造超過2000個工作機會，未來「德州製造」將是一個強而有力的全球品牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305046%2Fconversions%2FrOWlnvUZfXOww0O9ybEIpyIuj4MHugxGZlqkLJZJ-cover_lg.webp&q=75" alt="台積電砸226億美元赴德州設廠。（圖／資料照）"></div><p align="center"><em>台積電砸226億美元赴德州設廠。（圖／資料照）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305046/conversions/rOWlnvUZfXOww0O9ybEIpyIuj4MHugxGZlqkLJZJ-cover_lg.webp?w=1200&ssl=1&quality=75" alt="台積電砸226億美元赴德州設廠。（圖／資料照）"></div><p align="center"><em>台積電砸226億美元赴德州設廠。（圖／資料照）</em></p>
 
 美國德州州長艾博特（Greg Abbott）15日宣布， 將提供台積電超過2.61億美元補助 ，約相當於台幣86.5億元，在布拉索斯郡（Brazos County）興建半導體製造園區，整體投資金額將達226億美元（約新台幣7000億元），第一階段預計可創造2099個工作機會。
 
@@ -516,7 +472,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 台大研究團隊近期在台南發現距今40萬至80萬年前、更新世時期的鹹水鱷下顎化石，除可能是全球已知最古老的鹹水鱷化石紀錄外，更是首次證實台灣曾有「鱷科」分布，相關研究成果已於今（16）日發表於國際期刊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305044%2Fconversions%2Ff3KIEd4xuaDUItltWohMUtcD8yR9ECMxVK2c5EHX-cover_lg.webp&q=75" alt="台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305044/conversions/f3KIEd4xuaDUItltWohMUtcD8yR9ECMxVK2c5EHX-cover_lg.webp?w=1200&ssl=1&quality=75" alt="台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）</em></p>
 
 國際期刊英國《皇家學會開放科學》（Royal Society Open Science）16日發表 台灣大學最新研究 ，團隊在台南發現距今40萬至80萬年前（更新世時期）的 鹹水鱷 下顎化石，可能是全球已知最古老的鹹水鱷化石，更首次證實台灣曾有「鱷科（Crocodylidae）」成員及分布。
 
@@ -528,7 +484,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 蔡政修與自然科學博物館研究員張鈞翔均指出，最古老化石的發現地，並不等同於物種起源地，未來仍須結合更多印太地區的化石證據及分子演化研究，才能進一步釐清鹹水鱷的起源與擴散路徑。不過此次發現已顯示，早期鹹水鱷的分布範圍可能比過去認知更廣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305045%2Fconversions%2F01M9YDZR4ZH87M1XYB741HC6S8-webp.webp&q=75" alt="A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305045/conversions/01M9YDZR4ZH87M1XYB741HC6S8-webp.webp?w=1200&ssl=1&quality=75" alt="A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）</em></p>
 
 
 ---
@@ -538,7 +494,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 涉詐助理費近2千萬 北市資深議員汪志冰遭聲押
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305043%2Fconversions%2Fkd8rbZWSOQcjAuPu4TGmVf46nXDpP6iJcJONqfl7-cover_lg.webp&q=75" alt="北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）"></div><p align="center"><em>北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305043/conversions/kd8rbZWSOQcjAuPu4TGmVf46nXDpP6iJcJONqfl7-cover_lg.webp?w=1200&ssl=1&quality=75" alt="北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）"></div><p align="center"><em>北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）</em></p>
 
 剛在此次選戰連任成功的國民黨台北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，昨（15）日遭檢調搜索約談。檢方在經過漏夜偵訊後，認定汪志冰與謝姓特助涉貪情節重大，且有串證滅證之虞，今（16）日凌晨向法院聲押兩人，汪志冰2名胞兄與其餘涉案者則分別以3至20萬元不等金額交保。
 
@@ -610,7 +566,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 高為元續任清大校長再赴美覓職 調查：全校逾6成認校譽受損
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305040%2Fconversions%2Fm6I3PpHWjUTxBxufb6kE5hyDYUrjF4rUi37SjASl-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305040/conversions/m6I3PpHWjUTxBxufb6kE5hyDYUrjF4rUi37SjASl-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 清華大學校長高為元，在今（2026）年5月獲得續任校長後的第3天，就動身赴美、參加他校校長遴選，引發「騎驢找馬」爭議。一份針對全校教職員生的調查也在昨（15）日出爐，超過6成3的人認為，高為元這樣的舉動，對校譽造成傷害。
 
@@ -628,7 +584,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 多數歹徒會避免在犯罪時留下線索，更不要說被拍下影像，但是在暴力猖獗的墨西哥卻多次發生直播間謀殺案。這週又有一名網紅正在直播賣帽子的時候，被槍手在鏡頭前殺害。警方正在追查嫌犯是否跟黑幫有關。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305030%2Fconversions%2FZN6gVsvpK5LGDGZqltRmquYEaIeGj6P5kcspHJ4E-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305030/conversions/ZN6gVsvpK5LGDGZqltRmquYEaIeGj6P5kcspHJ4E-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 這是墨西哥網紅阿吉拉爾生前，為自家商店直播推銷棒球帽的最後身影，沒想到後來歹徒突然持槍闖入，他中了好幾槍倒下身亡，在他身旁有另一名男子也遭到波及受傷，
 
@@ -682,7 +638,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 從現金支付到近年的行動支付，現在各國有部分業者開始引進刷臉支付系統。日本有百貨公司和企業員工餐廳也正在計畫採用，但是多數民眾還是很不放心，擔憂自己的臉部資料會被盜用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305033%2Fconversions%2Fh5NQ8mwOJnpltPmuDXLsy73D41aZ07KFwi6oePP4-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305033/conversions/h5NQ8mwOJnpltPmuDXLsy73D41aZ07KFwi6oePP4-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 把臉靠近攝影機就出現綠色勾勾，代表支付成功，從頭到尾不需要錢包或手機，日本這家公司的員工餐廳，從今（2026）年開始進行刷臉試驗。
 
@@ -1120,7 +1076,7 @@ LEAD科技學院總裁劉哲涵博士質疑，「從商業模式本身來看的�
 
 日本熊害問題持續，據《讀賣新聞》等日媒報導，東京都今（2026）年累積已捕獲23頭熊，創下自2008年以來新高。學者指出，相關情形難以單以橡實的收成情形解釋，並示警熊的活動範圍正逐漸與人類生活圈重疊，提醒民眾妥善處理不需要的柿子樹及廚餘等，避免熊接近人類生活圈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304993%2Fconversions%2FXN0bYrnayFAP4PpDtVbUoJmPxqRi0b7UODWrtXNd-cover_lg.webp&q=75" alt="東京都今年度熊捕獲數創下2008年以來新高。（資料照／美聯社）"></div><p align="center"><em>東京都今年度熊捕獲數創下2008年以來新高。（資料照／美聯社）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304993/conversions/XN0bYrnayFAP4PpDtVbUoJmPxqRi0b7UODWrtXNd-cover_lg.webp?w=1200&ssl=1&quality=75" alt="東京都今年度熊捕獲數創下2008年以來新高。（資料照／美聯社）"></div><p align="center"><em>東京都今年度熊捕獲數創下2008年以來新高。（資料照／美聯社）</em></p>
 
 日本熊害問題持續，《讀賣新聞》報導， 東京都內今年已捕獲23頭熊，創下自2008年環境省公布統計以來的新高 ，且今年秋天東京都內的熊出沒情形也比去（2025）年增加。
 
@@ -1146,7 +1102,7 @@ LEAD科技學院總裁劉哲涵博士質疑，「從商業模式本身來看的�
 
 紐約華裔廚師梁傑財於搭地鐵時，遭3名未成年嫌犯攻擊導致傷重不治，3名兇嫌中年紀最大、17歲的加迪斯特（Naizaya Gaddist）週一出庭時，對二級謀殺與過失殺人兩項指控矢口否認，檢方則在庭上首次公開事發當時的監視器畫面，並指控加迪斯特是這起命案的主導者；承審法官則裁定，加迪斯特須以成人身分受審。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304992%2Fconversions%2FYkQZkhKePyA8qp3GOJWkbnS1SBA6TzssMsP1RAwU-cover_lg.webp&q=75" alt="梁傑財案中的17歲嫌犯加迪斯特，週一出庭時對二級謀殺與過失殺人兩項指控矢口否認。（圖／美聯社）"></div><p align="center"><em>梁傑財案中的17歲嫌犯加迪斯特，週一出庭時對二級謀殺與過失殺人兩項指控矢口否認。（圖／美聯社）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304992/conversions/YkQZkhKePyA8qp3GOJWkbnS1SBA6TzssMsP1RAwU-cover_lg.webp?w=1200&ssl=1&quality=75" alt="梁傑財案中的17歲嫌犯加迪斯特，週一出庭時對二級謀殺與過失殺人兩項指控矢口否認。（圖／美聯社）"></div><p align="center"><em>梁傑財案中的17歲嫌犯加迪斯特，週一出庭時對二級謀殺與過失殺人兩項指控矢口否認。（圖／美聯社）</em></p>
 
 紐約華裔廚師梁傑財於搭地鐵時，遭3名未成年挑釁攻擊後傷重不治，年紀最大的17歲兇嫌加迪斯特於14日出庭，他的律師雖然試圖讓案件移送到量刑較輕的家事法庭，但法官仍裁定，加迪斯特需以成人身分受審；至於另外兩名13歲與15歲的嫌犯，則因年齡關係皆被送往家事法庭受審，且未公開姓名。
 
@@ -1163,3 +1119,39 @@ LEAD科技學院總裁劉哲涵博士質疑，「從商業模式本身來看的�
 CBS揭露，加迪斯特曾被逮捕7次，罪名包括涉嫌襲擊、入室竊盜和非法持槍等。BBC報導則提及，在法官、檢察官和辯護律師爭論應該把加迪斯特送往刑事法院或家事法庭時，加迪斯特全程保持沉默不發一語。
 
 在開庭結束時，法官直接對加迪斯特表示，希望他在羈押期間能善用學校課程、遠離麻煩，「你在那裡的每一項表現，法院都會納入考量。」
+
+
+---
+### Liên tiếp hỏa hoạn trong đêm ở Đài Trung và Đào Viên
+
+*2026-12-15 17:13｜Tố Nga*
+
+Tối qua, hai vụ hỏa hoạn lần lượt xảy ra tại Đài Trung và Đào Viên gây thương vong nghiêm trọng. Tại khu Fengyuan Đài Trung, một căn nhà bất ngờ bốc cháy, khiến hai người lớn và một bé gái mắc kẹt sau khung sắt ở ban công. Lực lượng cứu hỏa khẩn cấp phá khung sắt để giải cứu. Cùng thời điểm, tại Đào Viên, một căn nhà nghi bốc cháy do chập điện, mặc dù đã đưa được người mẹ cùng hai con nhỏ ra khỏi đám cháy, nhưng không may cả ba mẹ con đều không qua khỏi.
+
+Khung cửa sổ cháy biến dạng, tòa nhà ám khói đen kịt, phía trước giăng dây phong tỏa hiện trường trong khi bên ngoài vẫn còn phơi quần áo trẻ em. Đây là hiện trường vụ hỏa hoạn xảy ra tại một ngôi nhà dân ở khu Xin-wu, thành phố Đào Viên vào tối ngày 14, khi lực lượng cứu hỏa đến hiện trường, toàn bộ khu vực tầng một đã chìm trong biển lửa.
+
+==Hàng xóm== (Người bố) đương nhiên là lo lắng sốt ruột rồi Vợ và 2 đứa con nhỏ đều ở bên trong mà (Ông ấy muốn xông vào trong) cứ khóc mãi thôi.
+
+Ngôi nhà xảy ra hỏa hoạn có kết cấu 3 tầng, điểm xuất phát cháy nằm ở tầng một. Trong quá trình cứu hộ, lực lượng cứu hỏa đã đưa được người mẹ 29 tuổi cùng bé trai 3 tuổi ra khỏi phòng ở tầng hai và giải cứu bé trai 7 tuổi tại khu vực cầu thang nối tầng một với tầng hai. Dù đám cháy được dập tắt hoàn toàn sau khoảng 30 phút, nhưng cả ba mẹ con đều không qua khỏi sau khi được đưa đi cấp cứu tại bệnh viện. Cơ quan chức năng bước đầu nhận định nguyên nhân vụ cháy nghi do chập điện.
+
+Cùng trong tối qua, khói trắng dày đặc bất ngờ bốc lên từ tầng một của một ngôi nhà dân 5 tầng ở khu Feng yuan, Đài Trung, khiến nhiều cư dân hốt hoảng tháo chạy. Một cặp đôi cùng một bé gái 9 tuổi phải đứng nép ra phía ngoài ban công tầng 2, lực lượng cứu hỏa đã nhanh chóng bắc thang, cắt khung sắt bảo vệ và giải cứu cả ba người ra ngoài an toàn.
+
+Trên khung sắt ban công tầng hai vẫn còn khoảng trống lớn được cắt mở để giải cứu người mắc kẹt. Nhiều hộ gia đình lắp "chuồng cọp" ở ban công để chống trộm, nhưng nếu không làm cửa mở thoát hiểm, kết cấu này dễ trở thành vật cản lối thoát nạn một khi xảy ra sự cố cháy nổ.
+
+==Ông Trần Ngạn Hàn // Đại đội Cứu nạn Cứu hộ số 1, Cục Cứu hỏa Thành phố Đài Trung== Chúng tôi kiến nghị là nên làm lại khung sắt tức là đổi sang loại có cửa mở thoát hiểm. Còn về ổ khóa thì họ có thể để ở chỗ ví dụ như đặt ở ban công tại vị trí mà bên ngoài không với tới được hoặc đặt ở nơi mà chính họ biết rõ nhưng vị trí này phải nằm ở ngay gần khu vực khung sắt của họ.
+
+Lực lượng cứu hỏa khuyến cáo, khi lắp khung sắt bảo vệ cho nhà ở, người dân nên chọn thiết kế dạng mở có tích hợp cửa thoát hiểm và giữ lối thoát nạn luôn thông thoáng, để tránh tình trạng khi hỏa hoạn xảy ra, khung sắt biến thành rào cản đe dọa tính mạng.
+
+
+---
+### Tấn công ngẫu nhiên giữa đường khiến người đi xe máy bị thương
+
+*2026-12-15 17:13｜Tường Vy*
+
+Tối qua, một vụ tấn công ngẫu nhiên xảy ra ngay trên đường phố khu Fengshan, thành phố Cao Hùng. Một người đi xe máy đang dừng chờ đèn đỏ thì bất ngờ bị một người đàn ông cầm rìu và lưỡi liềm liên tiếp tấn công, khiến vùng mặt và tay bị thương, rất may nạn nhân không nguy hiểm đến tính mạng. Cảnh sát nhanh chóng bắt giữ nghi phạm, điều tra với cáo buộc giết người không thành.
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/304990/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+
+Người đàn ông đi xe máy tắp vào lề đường dừng lại, sau đó cầm rìu tiến về phía giao lộ, tấn công một người đi xe máy đang dừng chờ đèn đỏ, người đi đường xung quanh hoảng sợ vội vàng né tránh.Vụ việc xảy ra vào hơn 10 giờ đêm ngày 14 tại khu Fengshan, thành phố Cao Hùng. Nghi phạm họ Trương sử dụng rìu và liềm liên tục tấn công cùng một nạn nhân, sau đó bỏ trốn. Nạn nhân bị thương ở mặt và tay, được đưa đến bệnh viện cấp cứu, rất may không nguy hiểm đến tính mạng.
+
+Cảnh sát nhanh chóng bắt giữ nghi phạm họ Trương. Tại hiện trường còn lưu lại nhiều vết máu, theo lời nạn nhân, trước khi bị tấn công, nghi phạm từng bắt chuyện với anh tại một giao lộ đằng trước, nhưng do không quen biết nên đã không đáp lại, nào ngờ đến giao lộ tiếp theo thì bị tấn công. Nghi phạm hiện đã được chuyển giao xử lý theo pháp luật, động cơ gây án vẫn đang chờ điều tra làm rõ.

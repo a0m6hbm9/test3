@@ -24,6 +24,10 @@ G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉
 
 他稱，烏克蘭戰爭「並非入侵」，而是旨在保障當地民眾自決權的行動。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F89D8%2Fproduction%2F_124888253_976x549comp.jpg.webp&q=75" alt="composite of police images"></div><p align="center"><em>composite of police images</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F04be%2Flive%2F8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
+
 這番言論引發多名歐洲領導人相繼譴責普京，指俄羅斯是戰事的始作俑者，而普京一人便能結束戰爭。
 
 英國首相貝安德向各國領導人表示：「現在有一個人能夠結束殺戮，實現永久停火，那就是普京總統。」
@@ -154,6 +158,8 @@ Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片�
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F89D8%2Fproduction%2F_124888253_976x549comp.jpg.webp&q=75" alt="composite of police images"></div><p align="center"><em>composite of police images</em></p>
+
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
 因此，人工智能的運作可以分為訓練和推論兩部分，而兩者對芯片有不同的要求。
@@ -275,6 +281,8 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 今年5月，特朗普曾暗示可能對古巴發動軍事行動。古巴總統米格爾·迪亞斯-卡內爾（Miguel Díaz-Canel）當時警告，美國的攻擊可能導致一場「後果不堪設想的血腥屠殺」。
 
 早前，特朗普政府對古巴實施近乎全面的燃料封鎖、進一步收緊制裁，並以前所未有的謀殺罪名起訴古巴前領導人勞爾·卡斯特羅（Raúl Castro，勞爾·卡斯楚）。華盛頓與哈瓦那的關係急劇惡化。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F89D8%2Fproduction%2F_124888253_976x549comp.jpg.webp&q=75" alt="composite of police images"></div><p align="center"><em>composite of police images</em></p>
 
 專家表示，目前華盛頓很可能繼續向哈瓦那施加經濟和政治壓力。
 
@@ -466,6 +474,8 @@ Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長�
 
 競爭對手OpenAI的行政總裁薩姆·奧爾特曼（Sam Altman）也表示，他相信奇點已非常接近。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F89D8%2Fproduction%2F_124888253_976x549comp.jpg.webp&q=75" alt="composite of police images"></div><p align="center"><em>composite of police images</em></p>
+
 不過，也有人認為這些言論只是企業為旗下產品製造的營銷噱頭。
 
 克拉克的言論也受到其他人工智能專家的質疑。
@@ -617,6 +627,8 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 早前，已有多國允許使用這套系統，包括荷蘭、比利時、克羅地亞、捷克、丹麥、愛沙尼亞、芬蘭、意大利、拉脫維亞、立陶宛、斯洛伐克和斯洛文尼亞。
 
 特斯拉對獲得批准表示歡迎，並指「目前尚未有進一步消息公布這套軟件何時會在英國推出，但我們認為這是朝着在英國推出邁出了積極的一步。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F89D8%2Fproduction%2F_124888253_976x549comp.jpg.webp&q=75" alt="composite of police images"></div><p align="center"><em>composite of police images</em></p>
 
 該公司表示，這套系統「允許客戶的車輛在司機主動監督、只需極少干預的情況下，幾乎可以駕駛到任何地方」。
 
@@ -774,7 +786,9 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 據稱，兩名男孩其後追趕梁傑財至地鐵月台，控方指他們在月台上毆打梁傑財。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F50c6%2Flive%2F98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg.webp&q=75" alt="2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓"></div><p align="center"><em>2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F89D8%2Fproduction%2F_124888253_976x549comp.jpg.webp&q=75" alt="composite of police images"></div><p align="center"><em>composite of police images</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F04be%2Flive%2F8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
 
 控方表示，17歲少年將梁傑財擊倒在地，並拳打其頭部；較年幼的男孩則涉嫌「用全身的力量」跳到他的頸部。
 
@@ -938,7 +952,7 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F50c6%2Flive%2F98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg.webp&q=75" alt="2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓"></div><p align="center"><em>2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F89D8%2Fproduction%2F_124888253_976x549comp.jpg.webp&q=75" alt="composite of police images"></div><p align="center"><em>composite of police images</em></p>
 
 黃麗萍想要答案：誰應該為芯嫙的死負責？事情何以發展至如此地步？
 
@@ -1197,6 +1211,8 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 此次上海代表團共100人，由副市長盧山率領。根據上海市政府公開資料，54歲的盧山是上海市七位副市長之一，主管業務包括對台事務。
 
 不過，上海市台辦主任金梅及副主任李驍東此次均未獲准來台。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F89D8%2Fproduction%2F_124888253_976x549comp.jpg.webp&q=75" alt="composite of police images"></div><p align="center"><em>composite of police images</em></p>
 
 台北市副市長林奕華日前表示，上海市台辦是雙城論壇的承辦單位，過去主任及副主任作為工作層級官員，通常獲准來台。她指出，這次應是「首次」台辦正副主任均未獲准入境，對此感到遺憾。
 
@@ -3197,8 +3213,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 圖像加註文字， 作為實驗的一部分，我使用了一種非侵入式的醫療級腦部刺激裝置。
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F50c6%2Flive%2F98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg.webp&q=75" alt="2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓"></div><p align="center"><em>2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓</em></p>
 
 那麼，真的可以透過「生物駭客」技術讓自己「變年輕」嗎？我為自己訂下目標：在10星期內年輕10歲。
 

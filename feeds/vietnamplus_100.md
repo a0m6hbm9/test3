@@ -1,95 +1,3 @@
-### 3D Mapping技术再现越南全民抗战历史
-
-*2026-12-16 09:32｜更新：2026-12-16 09:42｜Vietnam+ (VietnamPlus)*
-
-12月15日下午，“山河檄文·独立渴望——胡志明主席与《全民抗战号召书》”专题展览在河内胡志明博物馆开幕。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
-
-APEC 2027：汇聚知识、共创未来的机遇
-
-2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
-
-標籤：越南全国抗战80周年、胡志明主席、全民抗战号召书、胡志明博物馆、3D Mapping、越南历史、民族团结、河内专题展览
-
-
----
-### 新税收政策为民营经济实现突破创造动力
-
-*2026-12-16 09:30｜更新：2026-12-16 09:41｜Vietnam+ (VietnamPlus)*
-
-专家们指出，越南近期修改、补充的税收优惠政策正朝着同步、务实的方向推进，为民营经济实现突破、推动完成既定经济增长目标创造动力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
-
-岘港拓展发展空间、联通全球：整合资源提升国际竞争力
-
-《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
-
-標籤：税收政策、民营经济、私营部门、第68号决议、Kinh tế tư nhân、NQ 68
-
-
----
-### 富国岛喜迎APEC 2027：领略“玉岛”的醉美夕阳
-
-*2026-12-16 08:00｜Vietnam+ (VietnamPlus)*
-
-当夕阳余晖将吻桥畔的天际线染成一片绯红，素有“玉岛”美誉的富国岛不仅展现出世界知名度假天堂的迷人魅力，更彰显其作为国际交流与融合重要平台的独特地位。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
-
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
-
-標籤：APEC 2027、富国岛
-
-
----
-### 推动文化产业和旅游业发展的数字平台与创新举措
-
-*2026-12-16 15:25｜Vietnam+ (VietnamPlus)*
-
-数字平台与创新举措的发布，旨在推动文化产业和旅游业数字生态系统建设，拓展市场空间，提升产业价值，宣传推广越南国家形象和越南人民风貌。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
-
-岘港入选全球十大圣诞与新年理想旅游目的地
-
-国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
-
-標籤：数字化转型、旅游
-
-
----
-### 越南旅游业绿色转型：从承诺到实质行动
-
-*2026-12-15 15:39｜更新：2026-12-15 15:43｜Vietnam+ (VietnamPlus)*
-
-绿色旅游发展不再是一项鼓励性选择，而已成为生存要求和新的增长动力，帮助这个“无烟产业”提高竞争力、保护自然资源并为社区创造可持续生计。这是2026年第二届全国绿色旅游年度论坛上强调的核心信息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1Tlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
-
-岘港拓展发展空间、联通全球：整合资源提升国际竞争力
-
-《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
-
-標籤：越南旅游业、绿色转型、旅游、全国绿色旅游年度论坛、Chuyển đổi xanh - Kinh tế tuần hoàn、CDX
-
-
----
-### 创新旅游产品让文化遗产焕发新活力
-
-*2026-12-14 08:00｜Vietnam+ (VietnamPlus)*
-
-由LOALOA Show与升龙—河内遗产保护中心联合推出的创新旅游项目“舞宴升龙”（Vũ Yến Thăng Long），正受到越来越多游客的关注。该项目将传统艺术展演与美食、民族服饰体验有机结合，以丰富多元、富有感染力的形式，让游客近距离感受越南传统文化遗产的独特魅力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
-
-2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
-
-標籤：传统文化
-
-
----
 ### 美国—东盟商务理事会欢迎越美贸易谈判取得进展
 
 *2026-12-16 14:27｜更新：2026-12-16 14:32｜Vietnam+ (VietnamPlus)*
@@ -122,6 +30,118 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 
 ---
+### 3D Mapping技术再现越南全民抗战历史
+
+*2026-12-16 09:32｜更新：2026-12-16 09:42｜Vietnam+ (VietnamPlus)*
+
+12月15日下午，“山河檄文·独立渴望——胡志明主席与《全民抗战号召书》”专题展览在河内胡志明博物馆开幕。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
+
+APEC 2027：汇聚知识、共创未来的机遇
+
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
+
+標籤：越南全国抗战80周年、胡志明主席、全民抗战号召书、胡志明博物馆、3D Mapping、越南历史、民族团结、河内专题展览
+
+
+---
+### 越南内务部与国际伙伴举行政策对话
+
+*2026-12-16 15:20｜更新：2026-12-16 16:08｜Vietnam+ (VietnamPlus)*
+
+以“加强国际合作，推动数字时代现代治理、高效劳动力市场和包容性发展”为主题的2026年越南内务部与国际伙伴政策对话会于16日上午举行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
+
+APEC 2027：汇聚知识、共创未来的机遇
+
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
+
+標籤：越南、国际合作、内务部、政策对话、数字化转型、公共治理、行政改革、劳动力市场、包容性发展、人工智能
+
+
+---
+### 越南与韩国举行第13次防务政策对话
+
+*2026-12-11 16:01｜更新：2026-12-11 16:04｜Vietnam+ (VietnamPlus)*
+
+11日，越南国防部副部长阮长胜上将与韩国国防部次官(副部长)李斗熙在河内共同主持第13次越韩防务政策对话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
+
+APEC 2027：汇聚知识、共创未来的机遇
+
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
+
+標籤：越南、韩国、越韩防务政策对话、防务合作、国防工业、战后遗留问题、和平村扫雷项目、军事人才培养、东盟防长扩大会议、东海问题
+
+
+---
+### 越南共产党与德国左翼党开展理论交流与政策对话合作
+
+*2026-11-19 19:47｜更新：2026-11-19 20:59｜Vietnam+ (VietnamPlus)*
+
+11月19日上午，越共中央政治局委员、胡志明国家政治学院院长段明训副教授在河内会见了由德国左翼党联邦副主席西奥·格劳赫（Theo Glauch）博士率领的德国左翼党代表团。该代表团于2026年11月16日至21日对越南进行工作访问，并出席两党第七次政策对话。越共中央理论委员会主席阮春胜教授会见中在座。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
+
+APEC 2027：汇聚知识、共创未来的机遇
+
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
+
+標籤：越南共产党、德国左翼党、理论交流、政策对话、合作、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
+### 2026年越南农林水产品出口超额完成目标达750亿美元
+
+*2026-12-16 15:31｜更新：2026-12-16 15:43｜Vietnam+ (VietnamPlus)*
+
+2026年越南农林水产品出口额预计达750亿美元，超过742亿美元的既定目标；贸易顺差超过210亿美元。多个农林水产品行业出口额创新高，超额完成既定目标，体现出越南农业生产和市场应对国际贸易波动的适应能力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
+
+岘港拓展发展空间、联通全球：整合资源提升国际竞争力
+
+《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
+
+標籤：越南、农林水产品、越南出口、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
+### 推动文化产业和旅游业发展的数字平台与创新举措
+
+*2026-12-16 15:25｜Vietnam+ (VietnamPlus)*
+
+数字平台与创新举措的发布，旨在推动文化产业和旅游业数字生态系统建设，拓展市场空间，提升产业价值，宣传推广越南国家形象和越南人民风貌。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
+
+岘港入选全球十大圣诞与新年理想旅游目的地
+
+国际旅游杂志《孤独星球》（Lonely Planet）将岘港列为圣诞至新年前夕期间全球十大最佳旅游目的地之一，排名第四。该市凭借其海滨风光与山地景观的和谐交融、地道美食，以及邻近多处联合国教科文组织世界遗产的地理优势而备受推崇。岘港跻身《孤独星球》年终假期推荐目的地榜单第四位，进一步彰显了这座城市在国际旅游版图上日益增长的吸引力。
+
+標籤：数字化转型、旅游
+
+
+---
+### 岘港将规划愿景转化为增长动力
+
+*2026-12-16 15:27｜更新：2026-12-16 15:43｜Vietnam+ (VietnamPlus)*
+
+根据2026年10月21日第2016/QĐ-TTg号决定批准的《至2050年岘港市总体规划及2075年愿景》，岘港市确立了建设成为生态、现代、智慧、富有特色、宜居、具有国际地位的滨海城市以及国家增长极的目标。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1Tlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
+
+岘港拓展发展空间、联通全球：整合资源提升国际竞争力
+
+《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
+
+標籤：岘港市、行政区划、发展空间、Nghị quyết 79、Kinh tế nhà nước、NQ79
+
+
+---
 ### 越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
 
 *2026-12-16 15:28｜更新：2026-12-16 15:32｜Vietnam+ (VietnamPlus)*
@@ -144,7 +164,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 连日来，越南林同省大叻市处处花团锦簇，色彩斑斓，各条街道、公园、广场及公共空间竞相绽放着缤纷花卉。为迎接2026年第十一届大叻花卉节，林同省正加紧推进城市环境整治、花卉景观布置及各项活动筹备工作，做好迎接当地居民和各地游客的准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiM3la0L1RO1fpxW9akzGdw5M27hkpBmMxV8KzIMenBAdg7WOxQNJIz01EYxyXQqSObX_gDfX8SnkxxzpBlYnpzjyKYvTFlcVlpxMi1JtvNebS%2Fvna-potal-can-tho-lung-linh-cho-noi-cai-rang-8679405.jpg.avif&q=75" alt="芹苴市挖掘本土文化价值 激发旅游发展新动能"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/qJNpX8zmUfo1R6S6HYqiM3la0L1RO1fpxW9akzGdw5M27hkpBmMxV8KzIMenBAdg7WOxQNJIz01EYxyXQqSObX_gDfX8SnkxxzpBlYnpzjyKYvTFlcVlpxMi1JtvNebS/vna-potal-can-tho-lung-linh-cho-noi-cai-rang-8679405.jpg.avif?w=800&ssl=1&quality=75" alt="芹苴市挖掘本土文化价值 激发旅游发展新动能"></div>
 
 芹苴市挖掘本土文化价值 激发旅游发展新动能
 
@@ -160,7 +180,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 2026年是越南对外关系取得积极进展的一年。越南不仅持续巩固和深化国际关系，还着力将政治互信转化为经济、科技合作成果。意大利欧亚及地中海研究中心（CeSEM）分析师朱利奥·基纳皮（Giulio Chinappi）在接受越通社驻意大利记者采访时作出上述评价。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F9aZEvUphJdBQ2slqc_d2gIFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/9aZEvUphJdBQ2slqc_d2gIFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A/vnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif?w=800&ssl=1&quality=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
 
 APEC 2027：汇聚知识、共创未来的机遇
 
@@ -176,29 +196,13 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 河内力争2027年新增种植约50万棵树，逐步将森林覆盖率提高至6.2%，到2030年实现城市人均绿地面积达到10—12平方米。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4Lvj5niyr8I9Cbdm7_A5ZOCbzt564jja-QMc5YTGa2IOAbvmyy9fzR4335ypXkFHsNArEQDEwcNkLDd0PktemwOWhf2D6_qE5WYsW2KGvK56QbTcIJto4P84PLHjqUV3nISaaFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-vung-nui-quang-ngai-khan-truong-khac-phuc-thiet-hai-do-mua-lu-9147559.jpg.avif&q=75" alt="广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社"></div><p align="center"><em>广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4Lvj5niyr8I9Cbdm7_A5ZOCbzt564jja-QMc5YTGa2IOAbvmyy9fzR4335ypXkFHsNArEQDEwcNkLDd0PktemwOWhf2D6_qE5WYsW2KGvK56QbTcIJto4P84PLHjqUV3nISaaFwXBnJYLgzc2pvtOMH7yc/vnanet_potal-vung-nui-quang-ngai-khan-truong-khac-phuc-thiet-hai-do-mua-lu-9147559.jpg.avif?w=800&ssl=1&quality=75" alt="广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社"></div><p align="center"><em>广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社</em></p>
 
 中部地区多省市遭遇强降雨 多方面不同程度受损
 
 据越南农业与环境部堤防与防灾管理局统计，截至11月11日17时，中部地区强降雨已造成2人受伤（顺化市）；38座房屋屋顶被掀翻或受损（广治省12座、顺化市8座、广义省15座、得乐省3座）；11座房屋受到山体滑坡影响（岘港市9座、广义省2座）。目前，广义省福江乡低洼地区仍有部分房屋被淹，平均水深约0.5米。
 
 標籤：河内、植树造林、森林覆盖率、城市绿地、碳中和、Chuyển đổi xanh - Kinh tế tuần hoàn、CDX
-
-
----
-### 越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
-
-*2026-12-16 14:48｜更新：2026-12-16 14:51｜Vietnam+ (VietnamPlus)*
-
-获悉2026年12月14日中国甘肃省白银市会宁县发生严重地震，造成人员伤亡和财产重大损失，越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀代表越南祖国阵线中央委员会致信中共中央政治局常委、全国政协主席王沪宁表示慰问。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
-
-APEC 2027：汇聚知识、共创未来的机遇
-
-2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
-
-標籤：裴氏明怀、王沪宁、甘肃会宁地震、越南祖国阵线、慰问信、Biến đổi khí hậu、BĐKH
 
 
 ---
@@ -245,6 +249,22 @@ APEC 2027：汇聚知识、共创未来的机遇
 在越南西南部海域，有一座风光旖旎的岛屿。这里碧海蓝天，白沙绵延，热带风光令人流连忘返。它曾以理想度假胜地的形象为人熟知，如今，正朝着更广阔的国际舞台迈进。这就是被誉为越南“珍珠岛”的富国岛。从一个备受游客青睐的海滨度假胜地，到各国领导人和国际宾客汇聚的盛会举办地，富国岛正在经历怎样的转变？2027年APEC又将为这座“珍珠岛”带来哪些新的发展机遇？
 
 標籤：越南国际防务展、新型装备、国际军事代表团、一周要闻
+
+
+---
+### 越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
+
+*2026-12-16 14:48｜更新：2026-12-16 14:51｜Vietnam+ (VietnamPlus)*
+
+获悉2026年12月14日中国甘肃省白银市会宁县发生严重地震，造成人员伤亡和财产重大损失，越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀代表越南祖国阵线中央委员会致信中共中央政治局常委、全国政协主席王沪宁表示慰问。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
+
+APEC 2027：汇聚知识、共创未来的机遇
+
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
+
+標籤：裴氏明怀、王沪宁、甘肃会宁地震、越南祖国阵线、慰问信、Biến đổi khí hậu、BĐKH
 
 
 ---
@@ -316,11 +336,11 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURl796QdruzLH12nRrsFN5t73Sa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3Qy0q4j9k0fK4a9bLqVE1emQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186710.jpg.avif&q=75" alt="APEC多功能演艺中心。图自越通社"></div><p align="center"><em>APEC多功能演艺中心。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl3la0L1RO1fpxW9akzGdw5PSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW793q2BLriIPdxEJclyL1nF3GVYApUgpb2J9xUvzlnmgbVxmmqFTg-lKJQx-96TbX5DNzRcO3Xzx_khJSDHeDyPLTl3aJb8Dab782lykS7OfxL/vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-tham-du-hoi-nghi-thuong-dinh-g20-nam-2026-9220362.jpg.avif?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林和美国总统唐纳德·特朗普以及出席二十国集团（G20）领导人峰会的代表团团长合影。图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林和美国总统唐纳德·特朗普以及出席二十国集团（G20）领导人峰会的代表团团长合影。图自越通社</em></p>
 
-2027 APEC“越南年”：彰显越南塑造共同繁荣合作空间的引领作用
+苏林总书记、国家主席访美之行：提升越南地位 拓展新纪元发展空间
 
-2027年，新加坡担任东盟轮值主席国、越南主办亚太经合组织（APEC）会议将为两国密切协调与合作创造有利条件，推动东南亚一体化进程与更广泛的亚太地区相互衔接。由此，越南将有机会推动区域互联互通愿景，增强应对外部冲击的能力，同时为经济增长、创新和经济结构转型开辟新的发展空间。
+越共中央总书记、国家主席苏林率领越南高级代表团于12月12日至15日对美国进行工作访问并出席2026年二十国集团（G20）领导人峰会取得圆满成功，留下诸多具有深远意义的印记，生动体现了新发展阶段越南党独立、自主、自强、多边化、多样化以及主动、积极、全面、深入、高效融入国际社会的外交路线。
 
 標籤：亚太经合组织、APE、富国、APEC领导人会议周、哈萨克斯坦纳扎尔巴耶夫大学、计算机科学与人工智能学院教授杜德尊、DLVN
 
@@ -348,29 +368,13 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 11月18日，大华银行（UOB）发布的《东盟消费者情绪研究》（ACSS）报告显示，2026年，越南继续成为东盟地区消费者乐观情绪最高的市场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB/vnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif?w=800&ssl=1&quality=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
 
 正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
 
 2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
 
 標籤：大华银行、越南消费者、东盟之首、审慎
-
-
----
-### 进一步提升胡志明国家政治学院与联合国的合作成效
-
-*2026-12-15 20:57｜更新：2026-12-16 03:36｜Vietnam+ (VietnamPlus)*
-
-12月15日下午，越共中央政治局委员、胡志明国家政治学院院长段明训副教授在胡志明国家政治学院会见了即将结束驻越任期前来辞行的联合国常驻越南协调员宝琳·塔梅西斯（Pauline Tamesis）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
-
-APEC 2027：汇聚知识、共创未来的机遇
-
-2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
-
-標籤：胡志明、国家政治学院、联合国、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 
 ---
@@ -482,6 +486,22 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 
 ---
+### 进一步提升胡志明国家政治学院与联合国的合作成效
+
+*2026-12-15 20:57｜更新：2026-12-16 03:36｜Vietnam+ (VietnamPlus)*
+
+12月15日下午，越共中央政治局委员、胡志明国家政治学院院长段明训副教授在胡志明国家政治学院会见了即将结束驻越任期前来辞行的联合国常驻越南协调员宝琳·塔梅西斯（Pauline Tamesis）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
+
+APEC 2027：汇聚知识、共创未来的机遇
+
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
+
+標籤：胡志明、国家政治学院、联合国、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
 ### 将昆岛特区军民医学中心并入胡志明市115人民医院
 
 *2026-12-15 10:32｜更新：2026-12-15 11:16｜Vietnam+ (VietnamPlus)*
@@ -528,11 +548,11 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 
 ---
-### 越南与美国推动签署修订《避免双重征税协定》的议定书
+### 新税收政策为民营经济实现突破创造动力
 
-*2026-12-15 17:48｜更新：2026-12-15 19:31｜Vietnam+ (VietnamPlus)*
+*2026-12-16 09:30｜更新：2026-12-16 09:41｜Vietnam+ (VietnamPlus)*
 
-12月14日，在美国迈阿密举行的二十国集团（G20）峰会系列活动框架内，推动签署《越美避免双重征税协定》，并使其尽早生效的问题继续受到美国企业界的高度关注，充分彰显了双边税收合作框架对于促进两国经贸和投资关系的重要意义。
+专家们指出，越南近期修改、补充的税收优惠政策正朝着同步、务实的方向推进，为民营经济实现突破、推动完成既定经济增长目标创造动力。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
 
@@ -540,23 +560,21 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
 
-標籤：越南、美国、避免双重征税协定、CPTPP、NQ 59、HNNG 33_2、NQ10
+標籤：税收政策、民营经济、私营部门、第68号决议、Kinh tế tư nhân、NQ 68
 
 
 ---
-### 促进越南与美国在资本市场和信贷领域的合作
+### 富国岛喜迎APEC 2027：领略“玉岛”的醉美夕阳
 
-*2026-12-15 17:40｜更新：2026-12-15 17:52｜Vietnam+ (VietnamPlus)*
+*2026-12-16 08:00｜Vietnam+ (VietnamPlus)*
 
-越南财政部长吴文俊在二十国集团领导人第二十一次峰会期间开展的双边活动框架下，于当地时间12月14日与花旗集团（Citigroup）和美国进出口银行（US Eximbank）领导代表举行工作会谈，就资本市场、信用评级和出口信贷领域的合作方向交换意见。
+当夕阳余晖将吻桥畔的天际线染成一片绯红，素有“玉岛”美誉的富国岛不仅展现出世界知名度假天堂的迷人魅力，更彰显其作为国际交流与融合重要平台的独特地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
-APEC 2027：汇聚知识、共创未来的机遇
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
-2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
-
-標籤：越南财政部长吴文俊、二十国集团领导人第二十一次峰会、G20、花旗集团、Citigroup、美国进出口银行、US Eximbank、资本市场信用评级、出口信贷领域、CPTPP
+標籤：APEC 2027、富国岛
 
 
 ---
@@ -585,6 +603,36 @@ APEC 2027：汇聚知识、共创未来的机遇
 2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
 標籤：G20 峰会
+
+
+---
+### 创新旅游产品让文化遗产焕发新活力
+
+*2026-12-14 08:00｜Vietnam+ (VietnamPlus)*
+
+由LOALOA Show与升龙—河内遗产保护中心联合推出的创新旅游项目“舞宴升龙”（Vũ Yến Thăng Long），正受到越来越多游客的关注。该项目将传统艺术展演与美食、民族服饰体验有机结合，以丰富多元、富有感染力的形式，让游客近距离感受越南传统文化遗产的独特魅力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_01-isom-apec.jpg.avif&q=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+
+標籤：传统文化
+
+
+---
+### 越南旅游业绿色转型：从承诺到实质行动
+
+*2026-12-15 15:39｜更新：2026-12-15 15:43｜Vietnam+ (VietnamPlus)*
+
+绿色旅游发展不再是一项鼓励性选择，而已成为生存要求和新的增长动力，帮助这个“无烟产业”提高竞争力、保护自然资源并为社区创造可持续生计。这是2026年第二届全国绿色旅游年度论坛上强调的核心信息。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1Tlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
+
+岘港拓展发展空间、联通全球：整合资源提升国际竞争力
+
+《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
+
+標籤：越南旅游业、绿色转型、旅游、全国绿色旅游年度论坛、Chuyển đổi xanh - Kinh tế tuần hoàn、CDX
 
 
 ---
@@ -698,7 +746,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 国际足联（FIFA）主席吉安尼·因凡蒂诺（Gianni Infantino）重申将继续陪伴并支持越南足球发展，同时同意研究关于在越南南部地区投资建设一座青少年足球学院的提议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk6ZuQtDC9Q657oTsbj7_iGAe6Sl7e4c0WfSE7OwK21JvRAQdtrbHnurakv7CYaJl9fEfr-jc2tr0_VEjhidRuR2tkEmT-WK66rqnYDthdp55eDHSMeDpXpsxW3-yYcx2_u6vNLBU-MNcK2mRjJTOO0I%2Fvnanet_potal-vo-co-truyen-viet-nam-nhip-cau-ket-noi-van-hoa-viet-nam-va-algeria-9124664-1.jpg.avif&q=75" alt="越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社"></div><p align="center"><em>越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk6ZuQtDC9Q657oTsbj7_iGAe6Sl7e4c0WfSE7OwK21JvRAQdtrbHnurakv7CYaJl9fEfr-jc2tr0_VEjhidRuR2tkEmT-WK66rqnYDthdp55eDHSMeDpXpsxW3-yYcx2_u6vNLBU-MNcK2mRjJTOO0I/vnanet_potal-vo-co-truyen-viet-nam-nhip-cau-ket-noi-van-hoa-viet-nam-va-algeria-9124664-1.jpg.avif?w=800&ssl=1&quality=75" alt="越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社"></div><p align="center"><em>越南传统武术不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力 图自越通社</em></p>
 
 10月30日至11月1日，在阿尔及利亚学习越南传统武术的学员参加了在布迈尔代斯省举行的比赛，角逐国家队入选资格。这不仅是一项体育赛事，更展现了越南文化在数千公里之外的阿尔及利亚所焕发的生命力和传播力。在这个越南侨民人数不多的国家，越南文化价值依然受到当地民众的欢迎和珍视，并得到传承。
 
@@ -744,7 +792,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429/QĐ-TTg号决定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF/ngay-cua-pho.jpg.avif?w=800&ssl=1&quality=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
 
 越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -840,7 +888,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 越南建设部副部长黎鸿荣12月9日表示，目前全国已有910栋建筑获得绿色建筑认证，电动公交车占公交车总量的23%。下一步，越南将把能源消耗和排放标准纳入规划、投资及运营全过程，推动绿色建筑和低排放交通规模化发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F-VOlyX_IDvYSN7Rzb4Lvj5niyr8I9Cbdm7_A5ZOCbzt564jja-QMc5YTGa2IOAbvmyy9fzR4335ypXkFHsNArEQDEwcNkLDd0PktemwOWhf2D6_qE5WYsW2KGvK56QbTcIJto4P84PLHjqUV3nISaaFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-vung-nui-quang-ngai-khan-truong-khac-phuc-thiet-hai-do-mua-lu-9147559.jpg.avif&q=75" alt="广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社"></div><p align="center"><em>广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4Lvj5niyr8I9Cbdm7_A5ZOCbzt564jja-QMc5YTGa2IOAbvmyy9fzR4335ypXkFHsNArEQDEwcNkLDd0PktemwOWhf2D6_qE5WYsW2KGvK56QbTcIJto4P84PLHjqUV3nISaaFwXBnJYLgzc2pvtOMH7yc/vnanet_potal-vung-nui-quang-ngai-khan-truong-khac-phuc-thiet-hai-do-mua-lu-9147559.jpg.avif?w=800&ssl=1&quality=75" alt="广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社"></div><p align="center"><em>广义省芒布乡职能力量帮助受洪水和山体滑坡影响的居民。图自越通社</em></p>
 
 中部地区多省市遭遇强降雨 多方面不同程度受损
 
@@ -856,7 +904,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 印尼财政部长苏阿哈西尔·纳扎拉（Suahasil Nazara）14日表示，在雅加达正考虑调整燃料价格以减轻国家预算压力的背景下，印尼政府12月将增拨至少100万亿印尼盾（约合54.4亿美元），用于弥补向民众提供补贴燃料和电力的成本。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMLEOCBr0H1YaveOAgSgFD1LRrF4g9kwqJhIpsxdpykQIV0Wz-5Mbgj0Z3Ezh_Z82ICsOUk_-iIT2fNnmAqcXyUH4muhGZPhqhhQahglZSO0_4PwL8ScO-lftNaLPDz3pS25qrDNMspCFXkiMGYNouIC3n_HeYIJYEmJqlEtLI7aMsXc8-cfuourdzwEzSKI3n1wT1HORt0-UfhmcuNu6qQ%2Fvnanet_potal-pgs-ts-doan-minh-huan-tiep-doan-dai-bieu-cap-cao-hoc-vien-tu-cuong-dan-toc-cong-hoa-indonesia-9133596.jpg.avif&q=75" alt="胡志明国家政治学院院长段明训会见印度尼西亚国防研究院代表团。图自越通社"></div><p align="center"><em>胡志明国家政治学院院长段明训会见印度尼西亚国防研究院代表团。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD1LRrF4g9kwqJhIpsxdpykQIV0Wz-5Mbgj0Z3Ezh_Z82ICsOUk_-iIT2fNnmAqcXyUH4muhGZPhqhhQahglZSO0_4PwL8ScO-lftNaLPDz3pS25qrDNMspCFXkiMGYNouIC3n_HeYIJYEmJqlEtLI7aMsXc8-cfuourdzwEzSKI3n1wT1HORt0-UfhmcuNu6qQ/vnanet_potal-pgs-ts-doan-minh-huan-tiep-doan-dai-bieu-cap-cao-hoc-vien-tu-cuong-dan-toc-cong-hoa-indonesia-9133596.jpg.avif?w=800&ssl=1&quality=75" alt="胡志明国家政治学院院长段明训会见印度尼西亚国防研究院代表团。图自越通社"></div><p align="center"><em>胡志明国家政治学院院长段明训会见印度尼西亚国防研究院代表团。图自越通社</em></p>
 
 越南与印尼扩大学术交流、干部培训和研究结果分享
 
@@ -872,7 +920,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 摩洛哥与东盟近日一致同意制定合作路线图，推动在多个领域上开展合作，其中优先聚焦贸易、投资、互联互通、能源及粮食安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoaySYiizFfEaidIczuURlxQIej5ked04SHWzCsqzp42toX9QLsQFWuRYosCJKXLU%2Flogo.jpg.avif&q=75" alt="印尼增拨超50亿美元用于能源补贴"></div><p align="center"><em>印尼增拨超50亿美元用于能源补贴</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURlxQIej5ked04SHWzCsqzp42toX9QLsQFWuRYosCJKXLU/logo.jpg.avif?w=800&ssl=1&quality=75" alt="印尼增拨超50亿美元用于能源补贴"></div><p align="center"><em>印尼增拨超50亿美元用于能源补贴</em></p>
 
 印尼财政部长苏阿哈西尔·纳扎拉（Suahasil Nazara）14日表示，在雅加达正考虑调整燃料价格以减轻国家预算压力的背景下，印尼政府12月将增拨至少100万亿印尼盾（约合54.4亿美元），用于弥补向民众提供补贴燃料和电力的成本。
 
@@ -886,7 +934,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 据越通社驻金边记者报道，柬埔寨政府、联合国及合作伙伴呼吁加强协调行动，以制止针对妇女和女童的网络暴力，保护女性并追究肇事者责任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1dQYL3afweLbeCGchxFZ_4pv_81OxRF2X5Su2AHJMWcKaQsZfzpYMQNIndpf269sj5A1UWIYue21hj2O_d-Oy3LU5BSy6n-NFY2H5Hl8li5hQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-bo-ngoai-giao-hop-bao-thuong-ky-thang-112026-9134318.jpg.avif&q=75" alt="外交部发言人范秋姮回答新闻媒体代表提问。图：越通社"></div><p align="center"><em>外交部发言人范秋姮回答新闻媒体代表提问。图：越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/3PDnhs7iydJ9piojA2UN1dQYL3afweLbeCGchxFZ_4pv_81OxRF2X5Su2AHJMWcKaQsZfzpYMQNIndpf269sj5A1UWIYue21hj2O_d-Oy3LU5BSy6n-NFY2H5Hl8li5hQeJ2AXtlXJmG29AFarFa8A/vnanet_potal-bo-ngoai-giao-hop-bao-thuong-ky-thang-112026-9134318.jpg.avif?w=800&ssl=1&quality=75" alt="外交部发言人范秋姮回答新闻媒体代表提问。图：越通社"></div><p align="center"><em>外交部发言人范秋姮回答新闻媒体代表提问。图：越通社</em></p>
 
 越南外交部例行记者会：越南强烈谴责各类网络攻击行为
 
@@ -966,7 +1014,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 为让越南文化更加贴近年轻一代，兴安省各幼儿园积极将嘲剧、民歌等传统艺术形式融入教育活动。这一做法不仅为孩子们创造了有益的活动空间，而且从幼儿时期开启了文化教育的新途径，为保护和弘扬地方文化特色作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF/ngay-cua-pho.jpg.avif?w=800&ssl=1&quality=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
 
 越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -982,7 +1030,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 越通社驻巴黎记者报道，第五届国际茶日近日在法国巴黎联合国教育、科学及文化组织（UNESCO）总部举行，来自多个国家的外交代表、生产者和茶爱好者参加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF/ngay-cua-pho.jpg.avif?w=800&ssl=1&quality=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
 
 越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -998,7 +1046,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 对俄罗斯联邦进行正式访问期间，当地时间12月11日上午，越南国会主席陈青敏和夫人阮氏清娥以及越南高级代表团参观了俄罗斯联邦最重要的文化艺术机构之一——俄罗斯国立特列季亚科夫画廊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF/ngay-cua-pho.jpg.avif?w=800&ssl=1&quality=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
 
 越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -1014,7 +1062,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 12月10日晚，2026年国际艺术展——ART HANOI（越韩艺术交流展）在河内大广场酒店（Grand Plaza）开幕，汇聚了来自越南、韩国及其他一些国家的画廊、艺术家和艺术作品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FkXxg3NkhI7-iLh4dF-P8Ahd0-ot2iRBfOodCMnMWZDUh2mMMqYEReSpbbQ_UQ6nc470Snjb22kTMjSAo3btmBzFASnKCv1984SimLT8lw0QOFQJN8us01UH0RwWPjF-ChSLnUPYfpwFbQQhvdot6zg%2Fvnanet-bieu-dien-nghe-thuat-tai-buoi-gioi-thieu-chuong-trinh-anh-ttxvn.jpg.avif&q=75" alt="新闻发布会上的文艺节目。图自越通社"></div><p align="center"><em>新闻发布会上的文艺节目。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kXxg3NkhI7-iLh4dF-P8Ahd0-ot2iRBfOodCMnMWZDUh2mMMqYEReSpbbQ_UQ6nc470Snjb22kTMjSAo3btmBzFASnKCv1984SimLT8lw0QOFQJN8us01UH0RwWPjF-ChSLnUPYfpwFbQQhvdot6zg/vnanet-bieu-dien-nghe-thuat-tai-buoi-gioi-thieu-chuong-trinh-anh-ttxvn.jpg.avif?w=800&ssl=1&quality=75" alt="新闻发布会上的文艺节目。图自越通社"></div><p align="center"><em>新闻发布会上的文艺节目。图自越通社</em></p>
 
 河内将举行系列活动纪念文庙—国子监建校950周年
 
@@ -1046,7 +1094,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 在河内嘉林机场举行的2026年越南国际防务展框架内，组委会专门设立了与“一乡一品”（OCOP）产品相结合的越南北中南三地美食推介与体验空间，打造出独具特色的文化经济亮点，助力越南农产品直接触达各国代表团及国际企业。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF/ngay-cua-pho.jpg.avif?w=800&ssl=1&quality=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
 
 越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -1062,7 +1110,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 在海外传承弘扬民族文化过程中，越南语不仅是交流工具，更是连接海外越南人与祖国、维系世代情感的纽带。在中国台湾彰化师范大学语言中心任教的越南语讲师范氏玲正努力创新教学方法，使越南语成为在多元文化背景下成长的年轻一代的一种骄傲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF/ngay-cua-pho.jpg.avif?w=800&ssl=1&quality=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
 
 越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -1094,7 +1142,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 越南12岁杂技新秀阮裴嘉欣在俄罗斯联邦图拉市举行的第五届“世界的语言”（By the Language of the World）国际儿童和青少年杂技艺术节上表现出色，荣获金奖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF/ngay-cua-pho.jpg.avif?w=800&ssl=1&quality=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
 
 越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -1110,7 +1158,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 由艺人黄方红制作的高4米、重近800公斤的巨型灯笼以500张由竹根手工雕刻而成的人脸这一独特之处吸引许多游客驻足观赏并给他们留下深刻的印象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF/ngay-cua-pho.jpg.avif?w=800&ssl=1&quality=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
 
 越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -1126,7 +1174,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 在对哈萨克斯坦共和国进行正式访问期间，越南国会主席陈青敏及夫人与越南高级代表团于当地时间9日上午参观了哈萨克斯坦国家博物馆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF/ngay-cua-pho.jpg.avif?w=800&ssl=1&quality=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
 
 越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -1142,7 +1190,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 继2026年河粉节成功举办后，2027年3月底，该活动将继续在兴安省举行，并推出多项创新举措，既保留民族美食的独特风貌、核心风味和传统特色，又融入现代元素，旨在彰显河粉作为国家文化象征和当代“活态遗产”的价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF/ngay-cua-pho.jpg.avif?w=800&ssl=1&quality=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
 
 越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -1158,7 +1206,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF/ngay-cua-pho.jpg.avif?w=800&ssl=1&quality=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
 
 越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -1174,7 +1222,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 12月6日晚，越南电视台（VTV）与岘港市在奠海城国家级特别遗迹联合举办题为“广岘——不屈的精神源流”的政论性特别艺术晚会，弘扬广南—岘港军民历代爱国传统和不屈不挠的斗争精神。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF/ngay-cua-pho.jpg.avif?w=800&ssl=1&quality=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
 
 越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -1190,7 +1238,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 在加拿大多伦多，越南面包走上了当地食客的午餐餐桌，也摆上了国际学生的交流餐桌。从一位曾赴加留学的越南人开设的越南面包店，到维加学院（Vega Academy）的体验活动，这道对越南人而言再熟悉不过的朴实美食，正帮助国际友人进一步了解越南文化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF/ngay-cua-pho.jpg.avif?w=800&ssl=1&quality=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
 
 越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -1238,7 +1286,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 11月16日，越南文化体育与旅游部文化艺术展览中心透露，2026年首届越南文化日将于11月23日至27日在安江省举行。这是响应11月24日越南文化日的活动，弘扬民族文化价值，激发民族自豪感和对越南文化的热爱，并传播新时代国家发展的渴望。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF/ngay-cua-pho.jpg.avif?w=800&ssl=1&quality=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
 
 越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -1254,7 +1302,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 越南外交部11月22日上午在河内万福外交使团区举行了主题为“超越风味（Beyond Flavors）”的第十四届国际美食文化节开幕式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF/ngay-cua-pho.jpg.avif?w=800&ssl=1&quality=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
 
 越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -1270,7 +1318,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 随着53位国际佳丽自11月13日起陆续抵达越南，2026年第四届魅力小姐（Miss Charm 2026）大赛气氛日渐升温。在持续至12月6日的赛程中，各国佳丽将在胡志明市和大叻参加一系列文化体验、交流、培训及竞赛活动，最终角逐新一届桂冠。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF%2Fngay-cua-pho.jpg.avif&q=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxk2vFEvKvxp5DhCyU419m-NagwIp0NbP7jwZ4O1D66bCF/ngay-cua-pho.jpg.avif?w=800&ssl=1&quality=75" alt="从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社"></div><p align="center"><em>从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情 图自越通社</em></p>
 
 越南河粉荟萃 南北风味开启香飘世界新征程
 
@@ -1286,7 +1334,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 本周，在中国厦门举行的《保护非物质文化遗产公约》政府间委员会第21次会议通过决定，将越南芒族“芒巫仪式”列入《急需保护的非物质文化遗产名录》。这是越南第18项被联合国教科文组织列入非物质文化遗产名录的遗产。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FaKHCXZ2q30qCZSQEcXpLdQRDZEfym9kZryjeQuCNh-EO-S9n-XPApw23lgAYX6vNn1wT1HORt0-UfhmcuNu6qQ%2Fvnanet-nang-nong-3.jpg.avif&q=75" alt="一周要闻：极端高温来袭 全国用电量连续刷新纪录"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/aKHCXZ2q30qCZSQEcXpLdQRDZEfym9kZryjeQuCNh-EO-S9n-XPApw23lgAYX6vNn1wT1HORt0-UfhmcuNu6qQ/vnanet-nang-nong-3.jpg.avif?w=800&ssl=1&quality=75" alt="一周要闻：极端高温来袭 全国用电量连续刷新纪录"></div>
 
 一周要闻：极端高温来袭 全国用电量连续刷新纪录
 
@@ -1296,13 +1344,29 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 
 ---
+### 苏林总书记、国家主席访美之行：提升越南地位 拓展新纪元发展空间
+
+*2026-12-16 15:37｜更新：2026-12-16 16:09｜Vietnam+ (VietnamPlus)*
+
+越共中央总书记、国家主席苏林率领越南高级代表团于12月12日至15日对美国进行工作访问并出席2026年二十国集团（G20）领导人峰会取得圆满成功，留下诸多具有深远意义的印记，生动体现了新发展阶段越南党独立、自主、自强、多边化、多样化以及主动、积极、全面、深入、高效融入国际社会的外交路线。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FEUwR4K9eClbgpgCMxr7bPoFwmWH3s9uGHElW-DlHsUTSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW799AfCY75aQTjfLlxvKNPSBBVVdtUWVAZD1aQK7tVnwFZ885Uzy_Fu9NhpxCObh7-__k6zmAtDpliLcoPTYYTu3TTkjN-ItNS8CCUhFN4BeyvQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-thi-sat-kiem-tra-mot-so-cong-trinh-phuc-vu-apec-2027-tai-phu-quoc-9186718.jpg.avif&q=75" alt="2027年亚太经合组织（APEC）会议中心。图自越通社"></div><p align="center"><em>2027年亚太经合组织（APEC）会议中心。图自越通社</em></p>
+
+APEC 2027：汇聚知识、共创未来的机遇
+
+2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
+
+標籤：苏林总书记、国家主席访美之行、越南地位、新纪元、发展空间、越美、美国、G20集团、融入国际、CPTPP
+
+
+---
 ### G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 *2026-12-15 22:25｜更新：2026-12-15 22:25｜Vietnam+ (VietnamPlus)*
 
 当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越共中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiM3la0L1RO1fpxW9akzGdw5M27hkpBmMxV8KzIMenBAdg7WOxQNJIz01EYxyXQqSObX_gDfX8SnkxxzpBlYnpzjyKYvTFlcVlpxMi1JtvNebS%2Fvna-potal-can-tho-lung-linh-cho-noi-cai-rang-8679405.jpg.avif&q=75" alt="芹苴市挖掘本土文化价值 激发旅游发展新动能"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/qJNpX8zmUfo1R6S6HYqiM3la0L1RO1fpxW9akzGdw5M27hkpBmMxV8KzIMenBAdg7WOxQNJIz01EYxyXQqSObX_gDfX8SnkxxzpBlYnpzjyKYvTFlcVlpxMi1JtvNebS/vna-potal-can-tho-lung-linh-cho-noi-cai-rang-8679405.jpg.avif?w=800&ssl=1&quality=75" alt="芹苴市挖掘本土文化价值 激发旅游发展新动能"></div>
 
 芹苴市挖掘本土文化价值 激发旅游发展新动能
 
@@ -1318,7 +1382,7 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 12月15日上午在党中央总部，越共中央政治局委员、中央书记处书记、中央检查委员会主任陈士清会见了中国驻越南大使何炜。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiM3la0L1RO1fpxW9akzGdw5M27hkpBmMxV8KzIMenBAdg7WOxQNJIz01EYxyXQqSObX_gDfX8SnkxxzpBlYnpzjyKYvTFlcVlpxMi1JtvNebS%2Fvna-potal-can-tho-lung-linh-cho-noi-cai-rang-8679405.jpg.avif&q=75" alt="芹苴市挖掘本土文化价值 激发旅游发展新动能"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/qJNpX8zmUfo1R6S6HYqiM3la0L1RO1fpxW9akzGdw5M27hkpBmMxV8KzIMenBAdg7WOxQNJIz01EYxyXQqSObX_gDfX8SnkxxzpBlYnpzjyKYvTFlcVlpxMi1JtvNebS/vna-potal-can-tho-lung-linh-cho-noi-cai-rang-8679405.jpg.avif?w=800&ssl=1&quality=75" alt="芹苴市挖掘本土文化价值 激发旅游发展新动能"></div>
 
 芹苴市挖掘本土文化价值 激发旅游发展新动能
 
@@ -1344,6 +1408,22 @@ APEC 2027：汇聚知识、共创未来的机遇
 
 
 ---
+### 越南与美国推动签署修订《避免双重征税协定》的议定书
+
+*2026-12-15 17:48｜更新：2026-12-15 19:31｜Vietnam+ (VietnamPlus)*
+
+12月14日，在美国迈阿密举行的二十国集团（G20）峰会系列活动框架内，推动签署《越美避免双重征税协定》，并使其尽早生效的问题继续受到美国企业界的高度关注，充分彰显了双边税收合作框架对于促进两国经贸和投资关系的重要意义。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif&q=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
+
+岘港拓展发展空间、联通全球：整合资源提升国际竞争力
+
+《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
+
+標籤：越南、美国、避免双重征税协定、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
 ### 加强越中党内检查合作 巩固两国政治互信
 
 *2026-12-15 18:28｜更新：2026-12-15 18:31｜Vietnam+ (VietnamPlus)*
@@ -1357,22 +1437,6 @@ APEC 2027：汇聚知识、共创未来的机遇
 2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
 標籤：陈士青、何炜、越中关系、中央检查委员会、中央纪律检查委员会、越中党内检查、DHD
-
-
----
-### 越南国会常务委员会第九次会议开幕
-
-*2026-12-15 16:41｜更新：2026-12-15 16:47｜Vietnam+ (VietnamPlus)*
-
-12月15日下午，越南国会常务委员会第九次会议在国会大厦开幕。这是2026年最后一次例行会议，将审议多项重要议题。国会主席陈青敏主持会议并致开幕词。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3PDnhs7iydJ9piojA2UN1eBQvkTrS-U8OuaO40-Mqsi2_kxIsL_giVZpIms2YKPuEMGoZnkIeMvzfWpyLQIppVcQ2yWi_RWZeHDFIqEQ-vU%2F0110-phien-hop-thu-7-uy-ban-thuong-vu-quoc-hoi.jpg.avif&q=75" alt="据国会办公厅消息，国会常务委员会第八次会议预计分四个阶段举行 图自越通社"></div><p align="center"><em>据国会办公厅消息，国会常务委员会第八次会议预计分四个阶段举行 图自越通社</em></p>
-
-国会常务委员会第八次会议将审议35项法律和决议草案的意见采纳及修改完善工作
-
-据国会办公厅消息，国会常务委员会第八次会议预计分四个阶段举行：第一阶段为2026年11月2日下午（预计17时至20时）；第二阶段为11月10日、11日和13日三个半天（国会全体会议讨论结束后举行）；第三阶段为11月17日和18日；第四阶段为11月25日上午。会议地点为国会大厦新潮会议室。国会主席陈青敏将致开幕辞，并与各位国会副主席轮流主持会议各项议程。
-
-標籤：越南国会、国会常务委员会、第九次会议、陈青敏、2027年工作计划、立法工作、数字化转型、越南政治、Nghị quyết 66、pháp luật
 
 
 ---
@@ -1501,65 +1565,3 @@ APEC 2027：汇聚知识、共创未来的机遇
 2027年将是越南第三次担任亚太经合组织（APEC）东道主，重点活动是预计于2027年11月在富国举行的APEC领导人会议周。越通社驻独联体记者采访了哈萨克斯坦越南知识分子协会创始主席、哈萨克斯坦纳扎尔巴耶夫大学计算机科学与人工智能学院教授杜德尊博士。他认为，这是一个值得自豪的里程碑，也是越南展示活力、融入国际社会并主动参与制定区域合作议程的机遇。
 
 標籤：外交部例行记者会、海外越南人、纳税义务、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-
----
-### 2026年越南近9000万人接受健康检查
-
-*2026-12-10 14:36｜更新：2026-12-10 14:45｜Vietnam+ (VietnamPlus)*
-
-2026年，全国约有8930万人接受定期体检或疾病筛查，占人口总数的87%。2027年，卫生部门力争将这一比例提升至95%以上。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
-
-正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
-
-2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
-
-標籤：2026年、越南、健康检查、疾病筛查、Nghị quyết 72、Sức khỏe、NQ 72
-
-
----
-### 世界人权日：以务实政策切实保障人权
-
-*2026-12-10 11:09｜更新：2026-12-10 14:09｜Vietnam+ (VietnamPlus)*
-
-“作为一个中等收入国家，越南在人类发展、性别平等以及多维减贫等相关领域取得了十分优异的成绩。”这是联合国开发计划署（UNDP）日前在世界人权日（12月10日）前夕发布的《2026年人类发展报告》中作出的评价。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk3Lt-bwn1cM1Bkps6pJiOXrieaxmkKVZmnGSi8h5dtkxD93KaYZ5EJC4g_82n_KhxBlFrWCUkH1V8ka0255THvVf_WV3N8nH_fe5Gv8ldzYAHtL-iFEjwAmfu6zCOmQuS3aJkkVhhLN7rfTgh2w32lpCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_potal-cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-ve-tam-hoan-xuat-canh-do-nghia-vu-thue-9212832.jpg.avif&q=75" alt="2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社"></div><p align="center"><em>2026年12月10日晚，越南外交部海外越南人国家委员会与财政部税务局在河内联合举行见面会，就涉及纳税义务的暂缓出境规定执行情况及相关纾困措施与侨胞进行交流。图：越通社</em></p>
-
-正确认识欠税暂缓出境规定 助力海外侨胞安心回国过年
-
-2027年丁未年春节将至，海外越南人回国探亲、阖家团聚的需求日益增加。围绕欠税引发的相关问题，一些不准确甚至歪曲、误读法律规定的说法容易误导公众，使人误以为欠税人员将无法回国。事实上，暂缓出境与入境是两个不同的法律概念，适用范围必须明确区分；对有关部门正在采取的措施，也应客观看待，推动解决实际问题，切实保障民众的合法权益。
-
-標籤：世界人权日、人类发展指数、联合国开发计划署、保障人权成就、社会保障与民生、联合国人权理事会、不让任何人掉队、VNHP
-
-
----
-### 胡志明市推出系列优惠套餐 激发数字消费活力
-
-*2026-12-10 10:39｜更新：2026-12-10 10:51｜Vietnam+ (VietnamPlus)*
-
-12月9日下午，胡志明市数字化转型中心与越南胡志明市国际金融中心（VIFC-HCMC）联合举行数字产品和数字服务促消费优惠套餐发布仪式。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FdnYyIDUB4W3btKcHR7LjzaEDl7Pox3xbIitD-jRrr5lGomB-TYSVoeyjvSdKTv7xQeJ2AXtlXJmG29AFarFa8A%2Fvnanet-ha-noi2.jpg.avif&q=75" alt="河内市启动科学技术与创新发展基金。图自越通社"></div><p align="center"><em>河内市启动科学技术与创新发展基金。图自越通社</em></p>
-
-河内市启动科学技术与创新发展基金 推出两个新数字平台
-
-12月12日晚，在河内创新倡议计划框架下，为响应2026年越南国家创新创业节（TECHFEST Vietnam 2026）、迎接2027 APEC越南年，河内市正式启动河内市科学技术与创新发展基金（HANSTIF），同时推出超级应用iHanoi（SuperApp iHanoi）和科学技术、创新与数字化转型政策支持门户HanoiNext两大数字平台。
-
-標籤：胡志明市、优惠套餐、数字消费、数字化转型、金融中心、Nghị quyết 57、NQ 57
-
-
----
-### 为2027年文化产业与旅游业发展注入强劲动力
-
-*2026-12-10 09:25｜更新：2026-12-10 09:31｜Vietnam+ (VietnamPlus)*
-
-越南文化、体育与旅游部设定目标：到2027年，文化产业增加值增速达到12%及以上；旅游业接待国际游客2800万至2900万人次，其中国内游客1.55亿人次；旅游总收入突破1230万亿越盾。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FbKB08O_S664AscxONkJxk5aOhwcc-YxexEJHTLtYroEtnLqMlXOt3nCJxwap00DiW0yjEfWlS154b2-EO71sXCQpBn6zaaGqmxQXQlimiNrSHccrq6vRJ_28eT_fz6UkCwHRMxqqq5erfuIip9vZptD8MBYza-D4PtEr-LFxPY4%2Fvnanet_potal-quang-tri-tour-kham-pha-du-lich-mao-hiem-hang-son-doong-hut-khach-8468898.jpg.avif&q=75" alt="韩松洞内部广阔的空间。图：越通社"></div><p align="center"><em>韩松洞内部广阔的空间。图：越通社</em></p>
-
-12月4日，Oxalis Adventure探险旅游有限责任公司总经理阮洲亚透露，广治省人民委员会已批准该公司试运营“探索韩松洞奇观”旅游线路，行程为洞内2天1夜。新线路拟于2027年1月起全年运营，每年接待游客约1000人次，有望丰富当地旅游产品供给、稳定居民就业，并为2027年国家旅游年增添亮点。
-
-標籤：越南文化旅游目标、关键年、国际游客、文化产业增加值、范氏青茶副总理、2027年APEC契机、夜间经济与会奖旅游、CPTPP、NQ 59、HNNG 33_2

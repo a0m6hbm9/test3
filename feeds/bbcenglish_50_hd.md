@@ -70,7 +70,7 @@ Co-founder Jack Clark says the so-called "singularity" - which has long been pre
 
 
 ---
-### Doomsday for Doomsday: Critics pan Marvel's Avengers reunion
+### Doomsday for Doomsday: Reviews pan Marvel's Avengers reunion
 
 *2026-12-16 04:54*
 
@@ -83,14 +83,6 @@ Critics have questioned if Marvel's multiverse crossover blockbuster is the wors
 *2026-12-16 05:56*
 
 Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.
-
-
----
-### G20 exposes rifts between Trump and allies on Russia
-
-*2026-12-16 01:44*
-
-The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.
 
 
 ---
@@ -107,6 +99,14 @@ The UK Prime Minister sat down with political editor Chris Mason to discuss the 
 *2026-12-16 00:23*
 
 Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.
+
+
+---
+### G20 exposes rifts between Trump and allies on Russia
+
+*2026-12-16 01:44*
+
+The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.
 
 
 ---
@@ -206,11 +206,19 @@ After a spell on the sidelines, Rayan Cherki showcased his talent as holders Man
 
 
 ---
-### The visually impaired 'climbing nerd' whose summit keeps getting higher
+### The visually impaired 'climbing nerd' with new summit to scale
 
 *2026-12-16 06:44*
 
 Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.
+
+
+---
+### No win in nine - can O'Neil save big-spending Ipswich?
+
+*2026-12-16 08:23*
+
+Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?
 
 
 ---
@@ -222,7 +230,7 @@ Imane Khelif says she is "only looking at the positive" after winning her first 
 
 
 ---
-### Teenager Self becomes second-youngest main-draw winner
+### Self, 17, becomes second-youngest main-draw winner
 
 *2026-12-15 17:14*
 

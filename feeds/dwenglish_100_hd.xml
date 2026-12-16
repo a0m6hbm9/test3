@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-16T07:45:00+00:00</updated>
+  <updated>2026-12-16T08:44:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/thyssenkrupp-imports-amazon-tin-to-germany-amid-mining-pollution-probe/a-80231242?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Thyssenkrupp imports Amazon tin to Germany amid mining pollution probe]]></title>
+    <updated>2026-12-16T08:44:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Indigenous communities in Brazil's Amazon fear their lands are being polluted by a nearby tin mine. DW found Thyssenkrupp continued importing tin from its operator even as authorities investigated suspected pollution.
+</p>]]></content>
+    <link href="https://www.dw.com/en/thyssenkrupp-imports-amazon-tin-to-germany-amid-mining-pollution-probe/a-80231242?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Indigenous communities in Brazil's Amazon fear their lands are being polluted by a nearby tin mine. DW found Thyssenkrupp continued importing tin from its operator even as authorities investigated suspected pollution.]]></summary>
+    <category term="TOP STORIES"/>
+    <published>2026-12-16T08:44:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/germany-news-parties-criticize-afd-s-saxony-anhalt-remigration-plan/live-80235752?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Germany news: Parties criticize AfD's Saxony-Anhalt 'remigration' plan]]></title>
@@ -1098,16 +1109,5 @@
     <summary><![CDATA[Michael Caine, the British actor who rose to fame in Alfie and The Italian Job, has died at 93. He won two Oscars and played Alfred in Christopher Nolan’s Dark Knight trilogy.]]></summary>
     <category term="News"/>
     <published>2026-12-01T17:26:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/slopaganda-is-named-the-oxford-word-of-the-year-reflecting-ai-disinformation-fears-and-awareness/a-80106529?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA['Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness]]></title>
-    <updated>2026-12-01T17:04:00+00:00</updated>
-    <content type="html"><![CDATA[<p>"Slopaganda," in its modern usage, marries the ideas of AI "slop" content and propaganda. Oxford University Press said the award didn't just reflect concerns about slopaganda, but also growing public awareness of it.
-</p>]]></content>
-    <link href="https://www.dw.com/en/slopaganda-is-named-the-oxford-word-of-the-year-reflecting-ai-disinformation-fears-and-awareness/a-80106529?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA["Slopaganda," in its modern usage, marries the ideas of AI "slop" content and propaganda. Oxford University Press said the award didn't just reflect concerns about slopaganda, but also growing public awareness of it.]]></summary>
-    <category term="News"/>
-    <published>2026-12-01T17:04:00+00:00</published>
   </entry>
 </feed>

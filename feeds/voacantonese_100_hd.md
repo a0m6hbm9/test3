@@ -2592,13 +2592,11 @@ by 美國之音
 
 This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
 
-北京抨擊台灣對美國“予取予求” 要將台積電變成“美積電”
-
 * 美國之音
 
 2025年2月26日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F93a93d71-b948-4a64-b53f-cbde5750bf45_cx0_cy9_cw0_w1023_r1_s.jpg&q=75" alt="Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）"></div><p align="center"><em>Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/93a93d71-b948-4a64-b53f-cbde5750bf45_cx0_cy9_cw0_w250_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）"></div><p align="center"><em>Image 8: 總部設在台灣新竹的台積電總部。 （2024年11月21日）</em></p>
 
 總部設在台灣新竹的台積電總部。 （2024年11月21日）
 
@@ -2770,13 +2768,11 @@ This image contains sensitive content which some people may find offensive or di
 
 This image contains sensitive content which some people may find offensive or disturbing. Click to reveal
 
-台灣國安會秘書長：特朗普政府對台灣的支持仍然“強勁有力”
-
 * 松仁
 
 2025年2月21日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0ca01e17-767e-4492-fc98-08dd4a817620_w1023_r1_s.jpg&q=75" alt="Image 8: 2025年2月20日，台灣總統賴清德（左前）與台灣國家安全委員會主席吳鑷燮（右前）出席在台北舉行的哈利法克斯國際安全論壇會議。"></div><p align="center"><em>Image 8: 2025年2月20日，台灣總統賴清德（左前）與台灣國家安全委員會主席吳鑷燮（右前）出席在台北舉行的哈利法克斯國際安全論壇會議。</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/0ca01e17-767e-4492-fc98-08dd4a817620_w250_r1_s.jpg?w=1200&ssl=1&quality=75" alt="Image 8: 2025年2月20日，台灣總統賴清德（左前）與台灣國家安全委員會主席吳鑷燮（右前）出席在台北舉行的哈利法克斯國際安全論壇會議。"></div><p align="center"><em>Image 8: 2025年2月20日，台灣總統賴清德（左前）與台灣國家安全委員會主席吳鑷燮（右前）出席在台北舉行的哈利法克斯國際安全論壇會議。</em></p>
 
 2025年2月20日，台灣總統賴清德（左前）與台灣國家安全委員會主席吳鑷燮（右前）出席在台北舉行的哈利法克斯國際安全論壇會議。
 
@@ -3000,7 +2996,7 @@ _(本文依據了路透社的報導。)_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 
 ---
@@ -3028,7 +3024,7 @@ _(本文依據了路透社的報導。)_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 
 ---
@@ -3084,7 +3080,7 @@ _(本文依據了路透社的報導。)_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 
 ---
@@ -3112,7 +3108,7 @@ _(本文依據了路透社的報導。)_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-020c-08db64463592_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 
 ---
@@ -3140,7 +3136,7 @@ _(本文依據了路透社的報導。)_
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w256_r1.png&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://i3.wp.com/gdb.voanews.com/01000000-c0a8-0242-eba5-08dbbfb69313_w256_r1.png?w=1200&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 
 ---

@@ -1,8 +1,424 @@
+### Japanese PM Takaichi finishes G20 visit to US
+
+*2026-12-16 15:27*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92347_E0000280293_L.jpg?w=800&ssl=1&quality=75"></div>
+
+Japanese Prime Minister Takaichi Sanae has wrapped up her visit to the US for the Group of 20 summit, revealing to reporters on Tuesday several diplomatic developments stemming from the two-day forum.
+
+Takaichi said she met with US President Donald Trump before he sat down for a one-on-one with China's Xi Jinping.
+
+A Japanese government spokesperson said their meeting "reaffirmed the unwavering Japan-US alliance."
+
+Takaichi says she told Trump about the case of a Japanese national who was detained in the Russian region of Sakhalin, in the country's far east.
+
+The prime minister said she spoke with Russian President Vladimir Putin last month about the man, a Hokkaido Shimbun Press reporter who was detained in October.
+
+"I raised the issue of the protection of Japanese nationals to President Putin. I laid out Japan's position in full, and requested the detainee's early release," Takaichi said.
+
+She added: "Today, I asked President Trump for his cooperation on this matter. He responded positively and assured me he would help."
+
+Takaichi also told Trump the Japanese government will in the coming days release its new National Security Strategy, which could have implications for the US.
+
+She then commented on Japan's relationship with China, telling reporters she expressed her condolences to President Xi for the deadly earthquake that struck Gansu Province on Monday.
+
+The two leaders spoke for about a minute and a half through interpreters on Tuesday.
+
+She said: "I asked about the latest developments in their disaster response and offered Japan's assistance if needed. President Xi thanked me for my message of sympathy and filled me in on their response efforts."
+
+Japan and China have built up their ties over many years, she added, saying she hopes to maintain that mutually beneficial relationship.
+
+Takaichi said Tokyo wants to continue dialogue with Beijing in an effort to protect the interests of both countries.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Japan govt. panel urges steps to prevent online abuse
+
+*2026-12-16 16:13*
+
+A panel of Japan's communications ministry has presented a draft report calling on operators of social media and other online platforms to address online abuse and disinformation.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92435_E0000280681_L.jpg?w=800&ssl=1&quality=75"></div>
+
+The ministry has been holding discussions through an expert panel on ways to tackle these problems. The report, unveiled on Tuesday, says operators should not only remove inappropriate posts that infringe on the rights of others but also take steps to prevent such content from being posted.
+
+Specifically, it calls for introducing mechanisms to alert users, such as prompting them to reconsider the content before posting it or displaying on-screen warnings that they will not earn money from inappropriate posts.
+
+The report also says penalties, such as fines, should be imposed on operators that fail to comply with court orders to disclose information about inappropriate posts.
+
+The ministry says it will seek public comments on the report before considering what steps to take, including possible legislative changes.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Trump, Xi conclude 4th summit of the year
+
+*2026-12-16 16:21*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92211_E0000280761_L.jpg?w=800&ssl=1&quality=75"></div>
+
+US President Donald Trump and Chinese President Xi Jinping have wrapped up their summit in the southern state of Florida.
+
+The fourth in-person meeting between the two leaders this year, an unusual frequency, was held on Tuesday at Trump's golf resort in Miami, where the Group of 20 summit took place earlier in the day.
+
+At the entrance of the facility, Trump welcomed Xi with a smile, shook hands with him, and the two posed for a photo before entering the venue.
+
+The two met over dinner. The White House said the talks lasted for around 2.5 hours and ended at about 9 p.m.
+
+While details have yet to be made public, Trump told reporters ahead of the talks that he will discuss possible guardrails on the development of artificial intelligence with Xi. He added that the matter might be "the most important topic."
+
+Another possible topic was whether to extend a trade truce between the two countries. The measure is set to expire in January.
+
+As the two nations seek to stabilize their relations, attention is focused on how much in-depth discussions were held on the economy, security and AI.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Japan agrees on resuming Italian prosciutto imports
+
+*2026-12-16 17:38*
+
+Japan's agriculture ministry says it has agreed on conditions for resuming imports of Italian prosciutto.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92556_E0000280825_L.jpg?w=800&ssl=1&quality=75"></div>
+
+Imports of Italy's dry-cured ham delicacy have been banned in Japan since 2022 after an outbreak of African swine fever.
+
+The two parties have agreed to terms that include curing the meat for at least 400 days.
+
+A panel of experts at the ministry reported that the measure makes the risk of ASF virus entering Japan through Italian prosciutto extremely low.
+
+The ministry says Japan will conduct on-site inspections in Italy and the imports will be allowed only from facilities that meet the conditions.
+
+It says shipments will probably resume as early as next year.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### AI expected to drive global chip growth 60% by 2030
+
+*2026-12-16 17:13*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92491_E0000280797_L.jpg?w=800&ssl=1&quality=75"></div>
+
+An IT industry group in Japan says that demand for artificial intelligence will probably help the market for chips and electronic parts expand by 60 percent over the next four years.
+
+The Japan Electronics and Information Technology Industries Association, or JEITA, says that market will exceed 3 trillion dollars in 2030. It also predicts the global digital market overall will be worth 12.1 trillion dollars by then.
+
+It forecasts demand in the data center sector, including servers and storage devices, will increase more than 50 percent to 2 trillion dollars.
+
+JEITA's Chairperson Niino Takashi said: "Japanese companies need to leverage their strengths in fast-growing areas and, at the same time, take on the world in services with a huge market. The key lies in whether Japan can globally export its expertise in the infrastructure business."
+
+JEITA has expanded its survey coverage to new areas such as industrial robots starting with this forecast.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Second SDF member also injured after 'private training'
+
+*2026-12-16 15:40*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92227_E0000279668_L.jpg?w=800&ssl=1&quality=75"></div>
+
+Investigative sources say numerous wounds were also found on another Japan Self-Defense Forces member who took part in what was described as a "private training" along with the person who died.
+
+The defense ministry and police are investigating the training session in September on a mountain in Matsumoto City in Nagano Prefecture, central Japan. The 25-year-old male second lieutenant who died had numerous wounds apparently from being beaten with a bamboo sword and being whipped.
+
+Investigators are said to have found apparent whipping scars also on the body of the other trainee. He told the defense ministry that he had never met the deceased lieutenant before the training. The person reportedly said, "I feel sorry for the family of the deceased personnel."
+
+The training was organized by a company president who is a former Self-Defense Forces member. Four active SDF personnel took part as "instructors." Investigators are looking into more details of the incident, including interviewing the trainee.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### US extends Sakhalin-2 LNG import permission for Japan
+
+*2026-12-16 16:11*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92433_E0000280670_L.jpg?w=800&ssl=1&quality=75"></div>
+
+The US Treasury Department has renewed permission for Japan to import liquefied natural gas from the Sakhalin-2 project in Russia's Far East.
+
+The department said on Monday it had extended the exemption for Japan's transactions related to the project, including LNG imports until June 18 next year. The previous permission was set to expire on Friday.
+
+The US Treasury has imposed sanctions on Russia over Moscow's invasion of Ukraine, including restrictions affecting the Sakhalin-2 project. But it has made an exception for Japan's LNG imports.
+
+Japanese trading giant Mitsui & Co. holds a 12.5 percent stake in the project, while Mitsubishi Corporation owns 10 percent.
+
+The US has repeatedly extended the permission. The latest renewal allows Japan to import LNG from Sakhalin-2 until further notice.
+
+Japan's Natural Resources and Energy Agency says 8.9 percent of the country's LNG imports were from Russia in 2025.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Foreigners boosting population in Japanese municipalities
+
+*2026-12-15 21:51*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92145_E0000279226_L.jpg&q=75"></div>
+
+NHK has learned that about half of the municipalities in Japan whose population grew from last year saw an increase in the number of foreign residents, while the number of Japanese residents declined.
+
+NHK compared and analyzed population changes from 2025 to 2026 in some 1,700 municipalities nationwide, including Tokyo's 23 wards, based on data from the Basic Resident Register as of January 1. The register is compiled every year by the internal affairs ministry.
+
+The total population grew in 186 municipalities. In about half of them, or 92 municipalities, Japanese residents decreased but foreign residents increased, resulting in overall growth.
+
+The trend is most conspicuous in Tokyo, where 14 municipalities, including Edogawa, Katsushika, Nakano and Shinjuku wards, are among the 92. Osaka City and Nagoya City exhibited similar trends.
+
+Korekawa Yu of the National Institute of Population and Social Security Research points to the positive aspects, such as foreigners supporting community life and economic activities. He says some foreigners are actively contributing to society by joining fire brigades or working as volunteers.
+
+Korekawa adds that whenever there are more new residents, be they foreign or Japanese, problems will arise.
+
+He says the government should support municipalities in order to promote their coexistence.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Takaichi, von der Leyen aim for 'Trusted Partnership'
+
+*2026-12-15 20:29*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92009_E0000276623_L.jpg?w=800&ssl=1&quality=75"></div>
+
+Japanese Prime Minister Takaichi Sanae and the President of the European Commission, Ursula von der Leyen, have agreed to launch talks aimed at building what they call a "Trusted Partnership" in trade and investment. The discussions will include a proposed EU policy to provide subsidies for electric vehicles produced within the bloc.
+
+The two leaders met for about 20 minutes on Monday on the sidelines of the Group of 20 summit in the United States.
+
+Takaichi expressed her wish to hold candid discussions on issues relating to bilateral ties, and demonstrate their strong partnership.
+
+In a joint statement issued following their meeting, the two reaffirmed the importance of the Japan-EU strategic partnership in areas including democracy, human rights and the rules-based international order. The EU's proposed incentives for EVs produced within the bloc are expected to exclude Japanese-made EVs. But the two leaders stressed the importance of avoiding disruptions to trade and investment and confirmed their intention to continue dialogue.
+
+The Japanese government is seeking equal treatment for vehicles assembled in Japan with those produced within the EU.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Russia announces Christmas, New Year truces with Ukraine
+
+*2026-12-15 22:26*
+
+Russia's defense ministry has announced it will pause fighting with Ukraine over the upcoming Christmas and New Year holidays.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92013_E0000276627_L.jpg?w=800&ssl=1&quality=75"></div>
+
+It said on Monday that a ceasefire will be observed over three 48-hour windows, beginning on December 24 for Catholic Christmas, December 31 to mark the New Year, and January 6 for Orthodox Christmas.
+
+The ministry said all three will start at one minute past midnight Moscow time, and will involve a complete halt to artillery, missile and drone attacks in Ukraine.
+
+It urged Ukraine to ensure that civilians living in combat areas can attend religious services during the periods.
+
+It also warned of countermeasures to any truce violations by Ukraine such as attempts to launch strikes.
+
+The temporary pauses to hostilities are the result of an agreement reached by US President Donald Trump and Russian President Vladimir Putin over the phone last week. Ukraine's President Volodymyr Zelenskyy also signaled his approval.
+
+Zelenskyy said in a video address on Monday that "it is very important that all of this works out." He also said, "We would like to avoid having to return to war after this ceasefire," but that "Russia must have the same desire."
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### European leaders at G20 press Putin to end war
+
+*2026-12-15 18:45*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de91855_E0000276489_L.jpg&q=75"></div>
+
+European leaders at the Group of 20 summit meeting have pressed Russian President Vladimir Putin to achieve a permanent ceasefire in Ukraine.
+
+The summit opened in the US state of Florida on Monday, with economic growth topping the agenda.
+
+Russian President Vladimir Putin, who attended online, justified his military actions. He said he frequently hears criticism that Russian forces are illegally invading Ukraine, but that he wanted to point out that this is not a matter of an invasion of Ukraine by Russian troops.
+
+Italian Prime Minister Giorgia Meloni said, "The hardest blow to global growth and peace in recent years came precisely from Russia's choice to unjustly invade Ukraine." European Commission President Ursula von der Leyen addressed Putin. She said, "You chose to start this war." She then added: "So you can end it any day. Why not today?"
+
+British Prime Minister Andy Burnham said, "There is one person who could end the killing now and bring about a permanent ceasefire, and that is President Putin."
+
+German Chancellor Friedrich Merz addressed Russian Foreign Minister Sergey Lavrov, who was attending the meeting. He asked, "How many soldiers from Russia do you intend to sacrifice for this senseless war?"
+
+Ukrainian President Volodymyr Zelenskyy delivered a video address expressing gratitude to all the leaders who supported Ukraine. He said only pressure on Russia from the world and especially the United States can end this war.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### 'Storm' chosen as Japan's kanji of the year
+
+*2026-12-15 07:53*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91567_E0000275005_L.jpg?w=800&ssl=1&quality=75"></div>
+
+People in Japan have chosen the Chinese character for "storm" as the kanji that best represents 2026.
+
+An association promoting the use of kanji announced the results of its annual poll on Monday with a calligraphy event at Kiyomizu-dera Temple in the city of Kyoto.
+
+The temple's chief priest, Mori Seihan, used a large brush and sheet of paper to write the character, pronounced "arashi."
+
+The poll received 218,570 votes between October 15 and December 9. "Arashi" garnered 45,473 votes, marking the first time the character has been chosen to represent the year.
+
+The association cited both literal and figurative storms as reasons for the selection. It pointed to typhoons and other natural disasters, as well as social challenges such as rising food prices and cyberattacks.
+
+It also referenced the pop group Arashi, which brought its activities to a close this year.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Japan to launch inspection into deadly 'private training'
+
+*2026-12-15 11:33*
+
+Japan's Defense Minister Koizumi Shinjiro says a special inspection will be launched into the death of a Ground Self-Defense Force officer who died after participating in what was described as "private training."
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91647_E0000275405_L.jpg?w=800&ssl=1&quality=75"></div>
+
+The 25-year-old male second Lieutenant, based at the GSDF's Camp Hirosaki in Aomori Prefecture, northern Japan, took part in the so-called private training conducted on a mountain near the city of Matsumoto in Nagano Prefecture, central Japan, in September and later died.
+
+The lieutenant's body had numerous wounds and police are investigating the case on suspicion of bodily injury resulting in death and other offenses.
+
+Koizumi spoke to ministry officials and Self-Defense Forces personnel on Monday and said that he had met relatives of the dead lieutenant on Friday.
+
+Koizumi conveyed the bereaved family's earnest desire for the truth as to what resulted in the loss of their loved one. He said that the family wanted him to grasp the actual situation that other SDF members are facing and make sure they aren't put under the same conditions as the lieutenant.
+
+Koizumi said that he is dealing with the issue with a strong sense of crisis, and stressed that this kind of tragedy should not happen again.
+
+He added that the special defense inspection will target all personnel of the defense ministry and Self-Defense Forces and make sure SDF members aren't forced to take part in activities outside their official duties against their will.
+
+A special defense inspection is launched when a scandal occurs involving the ministry and the Self-Defense Forces and the defense minister determines that an objective probe is necessary.
+
+The ministry's Inspector General's Office of legal compliance conducts the inspection independently.
+
+The last time one was carried out was in 2024 over a money scandal involving Kawasaki Heavy Industries and a SDF submarine.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Tokyo court hands death sentence to 'Luffy' ringleader
+
+*2026-12-14 16:17*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261214de91312_E0000272485_L.jpg?w=800&ssl=1&quality=75"></div>
+
+The Tokyo District Court sentenced Watanabe Yuki to death for his involvement in seven robberies, including one that left a woman dead.
+
+The 42-year-old leader of a crime group received the sentence Monday.
+
+In one of the robberies, a 90-year-old woman died after being beaten with a metal bar at her home in Tokyo's Komae City. Prosecutors said he directed the crime remotely while he was detained in an immigration facility in the Philippines.
+
+Watanabe was sentenced to death even though his defense team had argued that he was only an accessory in four of the cases, including the fatal Komae robbery. The team had also argued the defendant was not guilty in three of the cases.
+
+Presiding judge Ishida Toshikazu said the case was unprecedented and outrageous. He denounced the defendant for committing a serious crime without even risking his own safety.
+
+This is the first time a robbery resulting in a single death has led to a capital punishment sentence in Japan.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### India and Vietnam agree trade deals with US
+
+*2026-12-15 21:27*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92121_E0000279193_L.jpg?w=800&ssl=1&quality=75"></div>
+
+The sidelines of the G20 summit in the US have been a hub of diplomatic activity, with India and Vietnam making substantial progress toward separate trade deals with the US.
+
+The announcement of India's deal followed a meeting between Prime Minister Narendra Modi and President Donald Trump.
+
+The Indian government said over the next five years it intends to purchase 500 billion dollars worth of US goods, including aircraft and energy-related products.
+
+The deal comes weeks after the Trump administration floated new tariffs on imports from India and other countries.
+
+The proposed rate for Indian goods was up to 25 percent. The US said it could lower it to 17 percent if the countries reached a trade deal.
+
+Vietnam also reached a substantial agreement in trade negotiations with the US.
+
+The announcement followed a meeting between Vietnamese Communist Party General Secretary and President To Lam and Trump.
+
+The Vietnamese government says companies from both countries have inked deals, including for the purchase of up to 20 Boeing aircraft.
+
+Trump said Vietnam would eliminate tariffs on nearly all US imports and also remove non-tariff barriers.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### About 50 trapped in Indian mine after fatal blast
+
+*2026-12-15 21:21*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92124_E0000278690_L.jpg?w=800&ssl=1&quality=75"></div>
+
+Rescue teams in India are racing to reach dozens of workers trapped underground after an explosion at a coal mine in the country's east. Authorities say one person died in the blast and they believe about 50 others are still stranded inside the mine.
+
+The explosion occurred on Sunday at a site managed by a state-run company in West Bengal. Authorities say that in addition to the worker who died, four people were injured.
+
+The rescue operation has been hampered by high levels of carbon monoxide and methane gas resulting from damage to ventilation and other equipment.
+
+Authorities are still trying to determine the cause of the explosion.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### UN: Opium poppy cultivation in Myanmar at 21-year high
+
+*2026-12-15 21:16*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92125_E0000279182_L.jpg?w=800&ssl=1&quality=75"></div>
+
+The United Nations says opium poppy cultivation in Myanmar has reached its highest level in 21 years, even as conflict impacts harvests.
+
+The report by the UN Office on Drugs and Crime says cultivation of the plant in 2026 increased by 9 percent from the previous year to 58,100 hectares.
+
+Shan State remains the center of opium farming in Myanmar. It accounts for nearly 90 percent of the total. The northern part of the state had the biggest increase. The report links the jump there to a growing number of internally displaced people with limited opportunities to make a living.
+
+Farming of the plant has been on an upward trend since 2021, when the military took power in a coup. In the ensuing years, the military has been embroiled in fighting with pro-democracy forces and ethnic armed groups.
+
+While cultivation of the plant climbs, actual production of illicit opium has declined by an estimated 3 percent from last year, possibly due to restrictions caused by the conflict.
+
+The UNODC Country Manager in Myanmar, Yatta Dakowah, stressed that farmers are not getting rich on opium but are growing it simply to survive. She called for coordinated support to stop the flow of drugs from the country spiraling further out of control.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### North Korea's leader Kim visits nuclear weapons base: KCNA
+
+*2026-12-15 19:42*
+
+North Korea's state media reports that leader Kim Jong Un has inspected a nuclear weapons base amid plans to beef up the country's nuclear arsenal.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92092_E0000278461_L.jpg?w=800&ssl=1&quality=75"></div>
+
+The Korean Central News Agency covered Kim's visit by publishing a statement on Tuesday by Kim Jong Sik, a ruling party official central to the development of ballistic missiles.
+
+The statement said Kim Jong Un was briefed by experts at a nuclear weapons base on Monday. The leader is said to have set annual goals for North Korea's nuclear program, but it did not provide details.
+
+It also quoted him as saying that an upgraded nuclear arsenal will contribute to North Korea's safety as well as regional and global stability. He reportedly inspected nuclear weapons management systems and the condition of troops.
+
+The report quoted Kim Jong Sik as saying that Japan had "recently declared and registered its island area" as an "important target by itself" for North Korea, likely referring to the deployment of long-range missiles in Hokkaido on Friday. He said further measures to bolster North Korea's nuclear arsenal will be discussed at a plenary meeting of the Central Committee, a key party gathering expected to be held by the end of the year.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### Aid crisis leaves Sudan's displaced staring into abyss
 
 *2026-12-15 17:55｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de91593_E0000276461_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91593_E0000276461_L.jpg?w=800&ssl=1&quality=75"></div>
 
 Sudan faces one of the worst humanitarian crises in modern times. Fighting has displaced millions of people, but they now suffer from a severe lack of international aid. The president of Doctors Without Borders Japan recently spoke to NHK World about the "unimaginable" conditions at three refugee camps she visited in Chad.
 
@@ -28,7 +444,7 @@ Takemura Tomomasa NHK World Correspondent
 
 *2026-12-14 19:32｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261210de89526_E0000273654_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000273654_L.jpg?w=800&ssl=1&quality=75"></div>
 
 A new tech trend is capturing the imagination of young people, especially women. It involves making one-of-a-kind miniature computers customized to their creator’s tastes and needs.
 
@@ -76,7 +492,7 @@ Miyuki Omori NHK World Producer
 
 *2026-12-14 12:24｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261202de84791_E0000232974_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261202de84791_E0000232974_L.jpg?w=800&ssl=1&quality=75"></div>
 
 A growing number of overseas social media accounts have been posting content that appears to be from Japanese users. Many are believed to be AI-generated with the aim of generating revenue, and some contain anti-foreigner narratives.
 
@@ -104,7 +520,7 @@ Taira says posts about foreigners may spread more easily because many are design
 
 *2026-12-11 20:26｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261210de89817_E0000265811_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89817_E0000265811_L.jpg?w=800&ssl=1&quality=75"></div>
 
 For some injured Ukrainian soldiers, leaving the battlefield means their struggles have just begun. Physical and psychological wounds from combat can be debilitating. But an effort to heal them is underway that gives these fighters a new mission: reaching the peak of Africa's highest mountain. The documentary "Second Wind" follows wounded warriors as they attempt to scale Mount Kilimanjaro. Their journey is part of a movement to help veterans rebuild their lives through the challenge and community of sport.
 
@@ -139,6 +555,96 @@ Nearly five years into Russia's full-scale invasion, the casualties continue to 
 Hirata Miyu NHK World Correspondent
 
 Miyamoto Rikuya NHK World Correspondent
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### ANA member services resume after cyberattack
+
+*2026-12-15 20:48*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92118_E0000278579_L.jpg&q=75"></div>
+
+All Nippon Airways says it has resumed online check-in and other services for loyalty program members following a cyberattack.
+
+The Japanese carrier says it has found no evidence of personal information being leaked.
+
+ANA announced on Monday it had upgraded security measures and confirmed its systems were safe to use. The airline detected unauthorized access to its computer network on Saturday.
+
+It suspended online check-in for loyalty program members. Crediting of mileage points also went down.
+
+Meanwhile, group company ANA Cargo says it is still working to restore full operations after the cyber breach. The company says it has partially resumed domestic shipments halted in the wake of the attack. It adds that deliveries have been delayed in some areas.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Nissan to slash model development time
+
+*2026-12-15 20:11*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92119_E0000278527_L.jpg&q=75"></div>
+
+Japanese automaker Nissan unveiled the latest model of its flagship sports sedan on Monday, crossing the first milestone in its drive to slash vehicle development time.
+
+The next-generation Skyline model was developed in less than half the usual time. Japan market launch is planned for next spring.
+
+The new process is part of the company's bid to turn around its business and respond more quickly to changing customer needs.
+
+Nissan says it will use existing vehicle platforms and speed up decision-making on designs and other aspects. The goal is to reduce development time from about 55 months to roughly 26 months.
+
+The company hopes the effort will help it better compete with Chinese and other rivals that are rapidly boosting their international presence.
+
+Nissan Motor President and CEO Ivan Espinosa says: "For us, having a shorter development time will allow us to pivot quickly. If there is need for us to change either the product content or place in which we manufacture a car, with this shortened process we can defend ourselves in this world that is so unstable."
+
+Nissan's president added that the company will steadily apply the new development process to all the models it produces.
+
+Other Japanese automakers are making similar moves. Suzuki has announced plans to halve the time it takes to get cars on the road by 2030. Subaru, meanwhile, says it is aiming for a 40 percent reduction in development time.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Japan to help firms cope with consumption tax cut
+
+*2026-12-15 18:56*
+
+With Japan's consumption tax cut bill given the green light, the government is now preparing to ensure its smooth implementation.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de91655_E0000275446_L.jpg&q=75"></div>
+
+The Upper House passed the legislation in a plenary session on Monday.
+
+The consumption tax on food is set to drop from the current 8 percent to 1 percent for two years from April.
+
+The government plans to help small and midsize retailers update their cash register systems.
+
+The restaurant industry will also get help to cope with any negative effects of the tax cut.
+
+Restaurants that decide to issue discount coupons to attract customers will be eligible for a subsidy of up to 315,000 yen, or nearly 2,000 dollars.
+
+Smaller-scale farmers and fishers will receive payments worth 5.4 percent of their revenue.
+
+Meanwhile, some experts see the tax cut leading to smaller declines in retail prices than expected if businesses end up charging more.
+
+The government will monitor and publish price trends before and after the tax cut takes effect.
+
+Major supermarket chain Ito Yokado expects the tax cut to boost demand for ready-to-eat meals.
+
+One of its stores in Tokyo debuted a live kitchen corner to showcase its new take-out food.
+
+The manager says the store is expanding the menu. He added: "The tax cut could create opportunities for us. We hope customers choose our store."
+
+However, the restaurant industry could see a negative impact, with the consumption tax on dining out remaining at 10 percent.
+
+A survey by the Japan Foodservice Association has found that 58 percent of the 204 respondents expect customer numbers to fall next April when the tax cut takes effect.
+
+Major restaurant operators are also bolstering their take-out services to take advantage of the lower tax rate.
+
+Saint Marc Holdings started trial sales of take-out food at some outlets this month.
+
+An executive says the company is testing products to gauge customer demand and find the best approach.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 

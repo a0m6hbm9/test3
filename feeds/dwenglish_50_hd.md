@@ -1,3 +1,13 @@
+### Thyssenkrupp imports Amazon tin to Germany amid mining pollution probe
+
+*2026-12-16 08:44*
+
+Indigenous communities in Brazil's Amazon fear their lands are being polluted by a nearby tin mine. DW found Thyssenkrupp continued importing tin from its operator even as authorities investigated suspected pollution.
+
+標籤：TOP STORIES
+
+
+---
 ### Germany news: Parties criticize AfD's Saxony-Anhalt 'remigration' plan
 
 *2026-12-16 07:45*
@@ -483,15 +493,5 @@ The shockwaves from China joining the World Trade Organization are still reshapi
 *2026-12-10 09:40*
 
 The digital euro is intended to complement cash and be Europe's response to a growing dependency on US payment systems such as Visa and MasterCard.
-
-標籤：News
-
-
----
-### Germany news: Far-right state premier makes Berlin debut
-
-*2026-12-10 08:37*
-
-State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians.
 
 標籤：News

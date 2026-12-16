@@ -182,8 +182,6 @@
 
 政府在10月30日与中国进出口银行（CEXIM）签署重组贷款协议，把50亿令吉融资用于推行NPWSS，以满足北霹雳及槟城居民的用水需求，同时支持农业和工业发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F60211d19cc1622de4f1dd726ff574f956b223b7914ff7-medium&q=75"></div>
-
 標籤：东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施、news malaysia
 
 
@@ -378,11 +376,47 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 
 ---
+### 社媒平台明年推年龄验证·通讯委会将展开合规审计
+
+*2026-12-16 16:59｜BERNAMA*
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/5d1a0de0c479e546a5c83cce87786dc667725fc8be98d?w=800&ssl=1&quality=75"></div>
+
+（布城16日马新社讯）通讯及多媒体委员会将针对定于明年1月1日开始起落实的未满16岁用户年龄验证机制，对社交媒体平台进行合规审计。
+
+昌明政府发言人拿督斯里法米指出，审计工作将依据2025年线上安全法令之下的儿童保护框架、儿童保护守则，以及风险降低守则进行。
+
+他在每周记者会上说，保护个人资料是政府与社交媒体平台展开讨论时，所强调的重要层面之一。
+
+他提到，他在本周一与谷歌、Meta及TikTok代表会面时也讨论此事，并谈及落实年龄验证的数个技术层面。
+
+“已鉴定数个技术层面，我们给予各平台一些空间，以探讨通讯委会就技术层面提出的反馈，包括个资保护。”
+
+提到使用大马卡（MyKad）进行年龄验证，法米说，选用大马卡是因为它是核实个人身分及年龄的权威政府证件。
+
+他解释，通讯委会并非旨在核实用户身分，而是按照现有法律框架，以大马卡作为验证年龄的依据。
+
+另一方面，法米说，政府正在研究把煽动法令现代化的建议，以应对新挑战包括人工智能（AI）及科技发展。
+
+他指出，上周内阁已讨论此事，并优先考量确保王室继续受到维护的举措，惟政府尚未得知具体将鉴定哪些须作出修订或改进的层面。
+
+“目标是确保在处理宗教、种族及王室（3R）课题时，不会偏离政府的立场，以免3R课题引起任何乱象。”
+
+他也说，首相署（法律及体制改革）部长拿督斯里阿莎丽娜和相关团队将负责深入研究此事。
+
+阿莎丽娜昨天说，政府有必要检讨1948年煽动法令及将其现代化，以确保相关条文仍符合时宜应对当前挑战，尤其是社交媒体及AI等科技的发展。
+
+她也说，有多个事项须获研究，包括随着时代变迁而被视为过时的法令，是否仍然适用。
+
+標籤：社媒平台明年推年龄验证·通讯委会将展开合规审计、news malaysia
+
+
+---
 ### 空军基地运毒案：警方援引有组织犯罪条文查主谋
 
 *2026-12-16 15:18｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F60211d19cc1622de4f1dd726ff574f956b223b7914ff7&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/60211d19cc1622de4f1dd726ff574f956b223b7914ff7?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡16日马新社讯）警方将援引刑事法典第130V条文（有组织犯罪），对涉嫌利用大马皇家空军设施运毒的不法集团主谋大卫乌丁展开调查。
 
@@ -412,7 +446,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 【SPM泄题】警方已向40人录供·调查仍
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4dbb3c0080b42f34478ca413a18c74d36b2234ff9ce7e&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4dbb3c0080b42f34478ca413a18c74d36b2234ff9ce7e?w=800&ssl=1&quality=75"></div>
 
 （怡保16日马新社讯）警方已向40名证人录供，以协助调查2026年大马教育文凭（SPM）考试泄题事件。
 
@@ -435,36 +469,6 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 至于历史（试卷1）和商业（试卷2）的重考日期为1月13日；生物（试卷1和试卷2）则是1月18日。
 
 標籤：【SPM泄题】警方已向40人录供·调查仍进行中、news malaysia
-
-
----
-### 砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓
-
-*2026-12-15 15:36｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0448a25968c2bb44e28ee3c3a904b3a06b20ed766c16d&q=75"></div>
-
-（古晋15日马新社讯）砂拉越总理丹斯里阿邦佐哈里指出，新内阁阵容仍在评估中，需要经过审慎考虑后才能作出最终决定。
-
-他说，他需要时间考虑此事，毕竟州政府有5年时间履行职责。
-
-“请给我一些时间（做决定），因为我们必须履行未来5年的职责，所以我需要先考虑清楚。”
-
-他今日出席国家人口及家庭发展局（LPPKN）砂拉越家庭中心开幕仪式后，向记者这么说。
-
-由阿邦佐哈里领导的砂拉越政党联盟在上周六举行的第13届砂拉越州选举中取得压倒性胜利，阿邦佐哈里隔天宣誓就任砂拉越总理。
-
-针对牛麻区候任州议员安益查纳提出会面要求，阿邦佐哈里说，他对此无异议。
-
-“如果他想见面，随时欢迎。没有问题，我的大门永远敞开。”
-
-安益查纳在州选举中以独立人士身分竞选及获胜，击败砂盟及砂拉越达雅党候选人。
-
-此外，砂盟宣传主任拿督斯里阿都卡林指出，砂拉越新内阁预计在本月杪宣誓就职，仪式料在2027年跨年庆典前两三天举行。
-
-他在2027年跨年倒计时活动新闻发布会上说，阿邦佐哈里在州选举中获得新委托后，目前仍在筹组新内阁。
-
-標籤：砂拉越新内阁仍在评估中· 料跨年庆典前两三天宣誓、news malaysia
 
 
 ---
@@ -536,11 +540,11 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 RelatedNews Recommended
 
+社媒平台明年推年龄验证·通讯委会将展开合规审计
+
 东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施
 
 第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
-
-YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -562,11 +566,11 @@ YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股
 
 RelatedNews Recommended
 
+社媒平台明年推年龄验证·通讯委会将展开合规审计
+
 东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施
 
 第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
-
-YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -834,8 +838,6 @@ PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao�
 
 注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F60211d19cc1622de4f1dd726ff574f956b223b7914ff7-medium&q=75"></div>
-
 標籤：第 21 届 PropertyGuru 亚洲不动产奖总决赛、树立了横跨 13 个多元且富有弹性的市场的卓越地产标准、news malaysia
 
 
@@ -867,8 +869,6 @@ YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综�
 YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
 
 SOURCE: YYForce Inc.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F60211d19cc1622de4f1dd726ff574f956b223b7914ff7-medium&q=75"></div>
 
 標籤：YYForce Inc. (NASDAQ: YFOR) 宣布回购 75、748 股 A 类普通股、news malaysia
 
@@ -1408,11 +1408,11 @@ SOURCE: Dorsett Kai Tak, Hong Kong --BERNAMA
 
 RelatedNews Recommended
 
+社媒平台明年推年龄验证·通讯委会将展开合规审计
+
 东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施
 
 第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
-
-YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股
 
 標籤：香港启德帝盛酒店荣获2025 香港环境卓越大奖铜奖、news malaysia
 
@@ -1450,11 +1450,11 @@ SOURCE: Space42 PLC --BERNAMA
 
 RelatedNews Recommended
 
+社媒平台明年推年龄验证·通讯委会将展开合规审计
+
 东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施
 
 第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
-
-YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股
 
 標籤：Space42 与 Viasat 携手成立 Equatys、news malaysia
 
@@ -1498,11 +1498,11 @@ SOURCE: Denodo Technologies Inc. (“Denodo”)
 
 RelatedNews Recommended
 
+社媒平台明年推年龄验证·通讯委会将展开合规审计
+
 东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施
 
 第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
-
-YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股
 
 標籤：news malaysia
 

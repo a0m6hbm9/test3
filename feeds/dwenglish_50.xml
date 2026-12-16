@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title><![CDATA[Deutsche Welle English（德國之聲英文）]]></title>
-  <updated>2026-12-16T07:45:00+00:00</updated>
+  <updated>2026-12-16T08:44:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/thyssenkrupp-imports-amazon-tin-to-germany-amid-mining-pollution-probe/a-80231242?maca=en-rss-en-all-1573-rdf</id>
+    <title><![CDATA[Thyssenkrupp imports Amazon tin to Germany amid mining pollution probe]]></title>
+    <updated>2026-12-16T08:44:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Indigenous communities in Brazil's Amazon fear their lands are being polluted by a nearby tin mine. DW found Thyssenkrupp continued importing tin from its operator even as authorities investigated suspected pollution.
+</p>]]></content>
+    <link href="https://www.dw.com/en/thyssenkrupp-imports-amazon-tin-to-germany-amid-mining-pollution-probe/a-80231242?maca=en-rss-en-all-1573-rdf"/>
+    <summary><![CDATA[Indigenous communities in Brazil's Amazon fear their lands are being polluted by a nearby tin mine. DW found Thyssenkrupp continued importing tin from its operator even as authorities investigated suspected pollution.]]></summary>
+    <category term="TOP STORIES"/>
+    <published>2026-12-16T08:44:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/germany-news-parties-criticize-afd-s-saxony-anhalt-remigration-plan/live-80235752?maca=en-rss-en-all-1573-rdf</id>
     <title><![CDATA[Germany news: Parties criticize AfD's Saxony-Anhalt 'remigration' plan]]></title>
@@ -548,16 +559,5 @@
     <summary><![CDATA[The digital euro is intended to complement cash and be Europe's response to a growing dependency on US payment systems such as Visa and MasterCard.]]></summary>
     <category term="News"/>
     <published>2026-12-10T09:40:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-rdf</id>
-    <title><![CDATA[Germany news: Far-right state premier makes Berlin debut]]></title>
-    <updated>2026-12-10T08:37:00+00:00</updated>
-    <content type="html"><![CDATA[<p>State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians.
-</p>]]></content>
-    <link href="https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-rdf"/>
-    <summary><![CDATA[State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians.]]></summary>
-    <category term="News"/>
-    <published>2026-12-10T08:37:00+00:00</published>
   </entry>
 </feed>

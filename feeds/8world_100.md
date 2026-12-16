@@ -424,6 +424,52 @@ NIB、Origin、新南威尔士州TAFE NSW及两家零售商均披露资料外泄
 
 
 ---
+### 经济韧性委员会探讨助马来回教社群拓展就业机会 料未来数月敲定建议
+
+*2026-12-16 15:07｜8world*
+
+摘要：经济韧性委员会正探讨如何协助本地马来回教社群进入增长型行业、提升技能及取得职业晋升，预计未来几个月敲定相关建议。
+
+主管回教事务代部长扎吉哈表示，委员会将结合工会及社区机构的资源，为年轻毕业生和较年长群体提供更多就业和职业发展支持。
+
+除了就业和技能提升，支持孩童也是另一大工作重点，包括鼓励孩童尽早接受学前教育，并确保他们定期上学。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/zaqy.jpeg?w=800&ssl=1&quality=75" alt="主管回教事务代部长扎吉哈。"></div><p align="center"><em>主管回教事务代部长扎吉哈。</em></p>
+
+由惹兰勿刹集选区议员文礼佳和碧山-大巴窑集选区议员安迪领导的经济韧性委员会正探讨如何协助本地马来回教社群进入增长型行业,提升技能，并取得职业晋升。主管回教事务代部长扎吉哈透露，委员会预计将在未来几个月敲定相关建议。接管回教事务近五个月的扎吉哈在接受媒体专访时表示，本地马来回教社群在教育和就业等领域已取得长足进步，但还有更多新机遇能够拓展。扎吉哈说：“议员安迪和文礼佳正着手推进这项工作，工会也积极参与其中。他们将根据相关建议调配资源，探讨如何协助年轻毕业生和较年长群体，以及如何让各个机构，无论是回教社会发展理事会，还是回教专业人士协会或其他机构，能提供更多帮助。”扎吉哈也指出，除了就业和提升技能，另一大工作要务是支持孩童。其中一个重点领域包括鼓励孩童尽早接受学前教育，并确保他们定期上学。
+
+標籤：扎吉哈、主管回教事务代部长
+
+
+---
+### 12月下半月续迎多雨天气 多数日子午后会有雷阵雨
+
+*2026-12-16 16:57｜8world*
+
+摘要：我国12月下半月多数日子的午后预计会下雷阵雨，部分日子的降雨将持续到傍晚，雨天最低气温可降至23摄氏度左右。
+
+气温方面，多数日子的最高气温预计介于32至34摄氏度之间，有几天可达35摄氏度左右。部分雨天的最低气温则可降至23摄氏度左右。
+
+除了其中一天，其余日子的最高气温都超过34摄氏度，当中有十天超过35摄氏度。巴耶利峇在12月11日录得35.8摄氏度，是这段期间的最高气温。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/17/2025-01-17_20h02_44.png?w=800&ssl=1&quality=75" alt="雨天。（图：CNA）"></div><p align="center"><em>雨天。（图：CNA）</em></p>
+
+我国12月下半月多数日子的午后预计会下雷阵雨，部分日子的降雨将持续到傍晚，最低气温可降至23摄氏度左右。 新加坡气象署今天（16日）发布文告说，东北季候风情况预计将在12月下半月持续，风向主要来自西北方或东北方。 今年剩余的日子里，有几天可能出现大范围强雷阵雨。全岛大部分地区在12月下半月的总降雨量预计接近长期平均水平。 气温方面，多数日子的最高气温预计介于32至34摄氏度之间，有几天可达35摄氏度左右。部分雨天的最低气温则可降至23摄氏度左右。
+
+气象署回顾过去两周的天气情况时指出，尽管12月上半月多数日子的午后都有雷阵雨，但整体天气仍然炎热，部分原因是降雨主要集中在局部地区。 除了其中一天，其余日子的最高气温都超过34摄氏度，当中有十天更是超过35摄氏度。 巴耶利峇在12月11日录得35.8摄氏度，是这段期间录得的最高气温。 本月5日午后，全岛多个地区下起强雷阵雨，盛港芬维尔巷（Fernvale Lane）当天录得94.4毫米的降雨量，是12月上半月录得的最高单日降雨量。 12月上半月，全岛约三分之二地区的降雨量低于平均水平。其中，榜鹅一带的降雨量比平均水平低74%，南洋道（Nanyang Avenue）一带的降雨量则比平均水平高69%。
+
+標籤：雷阵雨、thundery showers、气温、rainy weather
+
+
+---
 ### 个性化乳癌筛查方案 有望助近九成女性减少筛查次数
 
 *2026-12-16 13:07｜8world*
@@ -557,112 +603,6 @@ Swee Lee表示，公司已审查服务供应商提交的报告，并就事件通
 兀兰关卡今早出境交通拥堵，前往马来西亚新山的通关时间一度超过两个小时。移民与关卡局今早（16日）9点55分在Facebook发文说，由于马来西亚方面的车龙回堵，导致兀兰关卡出境交通繁忙，预计通关将出现延误。根据手机应用Checkpoint.sg，早上10点51分左右，通过兀兰关卡前往新山，通关时间约需85分钟到130分钟。若通过兀兰关卡从新山入境我国，也需55至80分钟。在大士关卡方面，出境预计需时50至75分钟，入境则需25至35分钟。移民与关卡局建议旅客在出发前先查看交通状况，并关注当局的Facebook专页，以获取最新消息。
 
 標籤：兀兰关卡、大士关卡、ica、移民与关卡局、陆交局
-
-
----
-### 100元ActiveSG积分年底到期 更多公众赶在期限前使用
-
-*2026-12-15 23:01｜吕思娴*
-
-摘要：超过170万名新加坡公民和永久居民领取了SG60 ActiveSG积分，当中超过半数已至少使用过一次。如果没有在年底前完成至少一次交易，积分将在本月底失效。
-
-随着积分到期日临近，使用积分的人数有所增加。今年11月，每天平均使用积分的人数比10月增加11%。
-
-为了延长积分有效期，有公众特地到健身房“打卡”。
-
-体育设施的预订需求也有所上升，11月的预订次数比去年同期增加三成，年底学校假期活动的报名人数则同比增长13%。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-超过170万名新加坡公民和永久居民领取了SG60 ActiveSG积分，当中超过半数已至少使用过一次。如果没有在年底前完成至少一次交易，积分将在本月底失效。为了延长积分有效期，有公众特地到健身房“打卡”。
-
-为庆祝新加坡建国60周年，并鼓励居民积极参与体育运动，政府去年3月宣布，新加坡公民和永久居民只须在去年6月2日至12月31日期间登录MyActiveSG+平台，即可获得一次性100元的SG60 ActiveSG积分充值。
-
-新加坡体育理事会ActiveSG副司长蔡依倩接受《8视界新闻网》访问时透露，随着积分到期日临近，使用积分的人数有所增加。今年11月，每天平均使用积分的人数比10月增加11%。
-
-《8视界新闻网》记者昨天（15日）走访ActiveSG榜鹅体育中心，了解公众使用积分的情况。
-
-中心一名健身房工作人员告诉记者，过去几个星期，前来使用积分的公众明显增多，有些人甚至只是为了完成一笔交易而前来“打卡”，进了健身房绕了一圈便离开。
-
-36岁的顾问陈骏龙受访时表示，自己上个月经朋友提醒，才想起自己今年还未使用ActiveSG积分。适逢榜鹅体育中心开幕，他也趁此机会增加运动量，更频繁地到中心健身和游泳。
-
-55岁的林玉淮则从去年起就开始使用ActiveSG积分，近期退休后，有了更多时间运动，使用积分的次数也随之增加。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fwhatsapp_image_2026-12-15_at_11.07.49_pm.jpeg%3Fitok%3DcPNzZO8Q&q=75" alt="ActiveSG榜鹅体育中心游泳池。（图：CNA/Alyssa Tan）"></div>
-
-ActiveSG榜鹅体育中心游泳池。（图：CNA/Alyssa Tan）
-
-ActiveSG会员可使用积分全额支付健身房及游泳池通行证、体育设施预订，以及“活跃健康”（Active Health）课程的费用。
-
-积分也可抵扣学校假期课程费用的60%，以及其他课程费用的30%。
-
-体育理事会表示，会员最常使用积分购买游泳池及健身房通行证，其次是预订体育设施和报名参加体育课程。
-
-在体育设施方面，羽毛球场和乒乓球台最受欢迎，两者合计占预订总次数的逾七成。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fhero_image_-_2026-12-16t010132.925.jpg%3Fitok%3DOO8aqEnd&q=75"></div>
-
-体育理事会提醒，会员无需赶在年底前用完所有积分，只须在今年12月31日前完成至少一笔符合条件的交易，即可将剩余积分的有效期延长至2027年12月31日。
-
-65岁及以上的新加坡公民，即使免费使用健身房或游泳池，也算完成一笔交易，同样可延长积分有效期。
-
-若会员今年内未完成任何符合条件的交易，剩余积分将在年底失效。
-
-会员可登录MyActiveSG+，查询积分余额、使用积分，以及查看可使用积分的体育活动和课程。
-
-標籤：SG60 ActiveSG积分、ActiveSG、新加坡体育理事会、SportSG
-
-
----
-### 28名驾驶者涉酒驾明被控 两人面对额外交通罪名
-
-*2026-12-16 10:02｜8world*
-
-摘要：28名25岁至57岁驾驶者涉嫌酒驾，17日将被控上法庭。
-
-其中两人面对额外交通罪名，包括疏忽驾驶撞毁护栏，以及违规停在快速公路路肩。
-
-酒驾罪成可罚款2000元至1万元、监禁最长12个月或两者兼施；法定酒精限制明年3月1日起收紧。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_100608.png%3Fitok%3DBZmfFwCT&q=75" alt="一名46岁男驾驶员被指于9月17日在兀兰路行驶时失控，车冲上路缘，撞上道路中央的护栏，导致九段护栏脱落。（图：新加坡警察部队）"></div>
-
-一名46岁男驾驶员被指于9月17日在兀兰路行驶时失控，车冲上路缘，撞上道路中央的护栏，导致九段护栏脱落。（图：新加坡警察部队）
-
-28名驾驶人士因涉嫌酒后驾驶，将于明天（17日）被控上法庭。其中两人还面对其他交通违规指控。
-
-警方今早（16日）发文告表示，这28人年龄介于25岁到57岁，他们在今年9月到12月，在警方展开执法行动时未能通过酒精呼气测试，因而被捕。
-
-另有两人因涉及其他交通违法行为，将面临额外指控。
-
-其中，一名46岁男司机被指于9月17日在兀兰路行驶时，汽车失控冲上路缘，撞上道路中央的护栏，导致九段护栏脱落。
-
-男子随后被发现酒后驾驶，将面对酒驾和疏忽驾驶两项控状。
-
-另一起案件则发生在11月13日。一名41岁男子被发现睡在实里达快速公路的路肩上，摩托车就停在他附近。
-
-调查显示，男子在饮酒后骑摩托车，随后把摩托车停在快速公路的路肩。
-
-他将面对酒驾和违规在快速公路路肩停车两项控状。
-
-根据《公路交通法令》，酒后驾驶一旦罪名成立，可被判罚款2000元到1万元，或监禁长达12个月，或两者兼施。若是重犯或后续定罪，则可被判罚款5000元到2万元，以及强制性监禁长达两年。违例者也可能被吊销所有级别的驾照。
-
-疏忽驾驶的初犯者可被判罚款最高1500元，或监禁最长六个月，或两者兼施。重犯者或后续定罪者可被判罚款最高3000元，或监禁最长12个月，或两者兼施。违例者也可能被吊销所有级别的驾照。
-
-违规在快速公路路肩停车，可被判罚款最高1000元，或监禁最长三个月，或两者兼施。
-
-另外，警方也提醒，从2027年3月1日起，当局将收紧酒后驾驶的法定酒精含量限制，以加强对酒后驾驶行为的威慑力。构成酒驾的门槛将从每100毫升呼气含有35微克酒精，下调至15微克；血液酒精浓度上限也会从每100毫升80毫克收紧到30毫克。
-
-警方强调，酒后驾驶是极其危险且不负责任的行为，警方绝不姑息酒驾行为，并将严厉对付违例者。
-
-警方也提醒驾驶者，如果打算饮酒，就不应开车，而应选择乘搭德士、私召车或公共交通工具，另外也可使用代客驾驶服务，或安排没有饮酒的人开车送自己回家。
-
-標籤：酒后驾驶、drink driving、疏忽驾驶
 
 
 ---
@@ -2624,6 +2564,50 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 
 ---
+### 《金枝欲孽》“尔淳”撞脸Chiikawa角色，佘诗曼亲自认证！
+
+*2026-12-16 16:44｜vibes by 8world*
+
+摘要：TVB宣布翻拍2004年经典宫斗剧《金枝欲孽》，再度掀起观众回忆，也让佘诗曼饰演的“尔淳”成为讨论焦点。
+
+早在一年半前，就有网红把“尔淳”的清宫造型与“Chiikawa”角色“平行世界小八”对比，还制作合成恶搞图。
+
+鲜少使用Threads的佘诗曼近日现身旧帖留言，笑称两者“蛮像的”，并感谢网友把尔淳“可爱化”。
+
+佘诗曼亲自回应后，网民惊喜不已，相关帖文也再次引发热议。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_charmainesheh.jpg?w=800&ssl=1&quality=75"></div>
+
+（综合讯）TVB近日宣布翻拍2004年经典宫斗剧《金枝欲孽》，随即勾起不少观众的集体回忆，就连当年凭“尔淳”一角深入民心的视后佘诗曼，也罕见在社媒上惊喜现身，与网民互动！
+
+原来，早在一年半前，就有网红在社媒发布恶搞视频，指出《金》中“尔淳”的清宫旗头造型，与日本人气动画“Chiikawa”中的角色“平行世界小八”极为神似。
+
+剧中“尔淳”戴着毛茸茸的浅蓝色头饰，搭配白色披风，与“平行世界小八”的大眼睛、蓝色大耳朵及白色身体如出一辙。该网红更发挥创意，将“小八”的五官合成到尔淳的脸上，并写道：“平行世界小八＝尔淳小主”。
+
+鲜少在Threads上活跃、个人账号一直维持零发文状态的佘诗曼，日前竟惊喜现身，在这则一年半前的旧帖文下留言：“又真的蛮像的喔，谢谢把尔淳可爱化。”
+
+佘诗曼亲自认证两者相似，让网民又惊又喜，纷纷留言：“等了一年多，终于等到本尊回复”、“我不敢相信佘诗曼也有用Threads”、“OMG，是真的‘董佳尔淳’啊！”、“看完之后真的回不去了！”。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：佘诗曼、Charmaine Sheh
+
+
+---
 ### 偷吃辣模再爆内幕！李博翔疑以不雅视频威胁王欣晨
 
 *2026-12-16 15:59｜vibes by 8world*
@@ -2640,7 +2624,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_leepohshiang.jpg%3Fitok%3DUS2StWMK&q=75" alt="（图：李博翔IG）"></div><p align="center"><em>（图：李博翔IG）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_leepohshiang.jpg?w=800&ssl=1&quality=75" alt="（图：李博翔IG）"></div><p align="center"><em>（图：李博翔IG）</em></p>
 
 （综合讯）曾参演多部本地电视剧的李博翔，近日卷入感情风波，遭爆背着歌手女友王欣晨，与成人展模特儿“离子”前往汽车旅馆，离开后还被拍到在车内亲吻。如今再有爆料指出，李博翔疑以不雅视频威胁王欣晨，甚至拟出3套分手说词要求她配合，让事件进一步延烧。
 
@@ -2662,13 +2646,13 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 另有友人向媒体透露，李博翔与离子被拍到前往汽车旅馆的前一天，才刚与王欣晨发生亲密关系，事发当天两人也依旧一起吃饭、同住，丝毫看不出已经分手的迹象，与男方对外的说法有所出入。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_amandawangxinchen_3.jpg%3Fitok%3DgEp6d4bi&q=75" alt="王欣晨认了分手，不评论李博翔私生活、祝福事业发展"></div><p align="center"><em>王欣晨认了分手，不评论李博翔私生活、祝福事业发展</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_dannyleepohsiang_amandawangxinchen_3.jpg?w=800&ssl=1&quality=75" alt="王欣晨认了分手，不评论李博翔私生活、祝福事业发展"></div><p align="center"><em>王欣晨认了分手，不评论李博翔私生活、祝福事业发展</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_amandawangxinchen.jpg%3Fitok%3DNqbFDs-t&q=75" alt="王欣晨经纪人、友人打脸李博翔“分手”文，爆两人仍同居、开房女也有男友"></div><p align="center"><em>王欣晨经纪人、友人打脸李博翔“分手”文，爆两人仍同居、开房女也有男友</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_dannyleepohsiang_amandawangxinchen.jpg?w=800&ssl=1&quality=75" alt="王欣晨经纪人、友人打脸李博翔“分手”文，爆两人仍同居、开房女也有男友"></div><p align="center"><em>王欣晨经纪人、友人打脸李博翔“分手”文，爆两人仍同居、开房女也有男友</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_2.jpg%3Fitok%3DEUlJLzJV&q=75" alt="李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道"></div><p align="center"><em>李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_dannyleepohsiang_2.jpg?w=800&ssl=1&quality=75" alt="李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道"></div><p align="center"><em>李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang.jpg%3Fitok%3DWgPTRSE4&q=60" alt="曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍"></div><p align="center"><em>曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ent_dannyleepohsiang.jpg?w=800&ssl=1&quality=65" alt="曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍"></div><p align="center"><em>曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍</em></p>
 
 ---
 
@@ -2692,7 +2676,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 材料：五花肉（选用肥瘦相间的部位）/1kg花雕酒/20g生抽//30g老抽/20g蚝油/60g椰糖/200g蒜头（拍碎）/100g清水/少许做法：1. 将五花肉清洗干净，沥干水分，切成4cm长条状。2. 准备一个大碗，加入花雕酒、生抽、老抽、蚝油和椰糖，再放入拍碎的蒜头。3. 将五花肉放入腌料中，充分翻拌，让每一面都均匀裹上酱汁。盖好,放入冰箱冷藏腌制4小时。4. 取出五花肉，稍微沥去表面多余腌料。锅中不需放油，直接放入五花肉，以中小火慢慢煎香至肉块两面呈现微微金黄色。5. 倒入剩余的腌料，再加入少许清水。盖上锅盖，以小火焖煮约40分钟，期间偶尔翻动肉块。6. 待五花肉熟透后，打开锅盖，转中小火慢慢收汁。不断翻动肉块至酱汁呈现浓稠、油亮的状态，即可关火。7. 将叉烧稍微放凉，再切成适当厚度的片状，摆入盘中。最后淋上锅里剩余的浓郁椰糖酱汁，即成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_food_palm-sugar-char-siew-recipe.jpeg%3Fitok%3D_x7jyE7R&q=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_food_palm-sugar-char-siew-recipe.jpeg?w=800&ssl=1&quality=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
 
@@ -2700,9 +2684,9 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 1. 将五花肉清洗干净，沥干水分，切成4cm长条状。 2. 准备一个大碗，加入花雕酒、生抽、老抽、蚝油和椰糖，再放入拍碎的蒜头。 3. 将五花肉放入腌料中，充分翻拌，让每一面都均匀裹上酱汁。盖好,放入冰箱冷藏腌制4小时。 4. 取出五花肉，稍微沥去表面多余腌料。锅中不需放油，直接放入五花肉，以中小火慢慢煎香至肉块两面呈现微微金黄色。 5. 倒入剩余的腌料，再加入少许清水。盖上锅盖，以小火焖煮约40分钟，期间偶尔翻动肉块。 6. 待五花肉熟透后，打开锅盖，转中小火慢慢收汁。不断翻动肉块至酱汁呈现浓稠、油亮的状态，即可关火。 7. 将叉烧稍微放凉，再切成适当厚度的片状，摆入盘中。最后淋上锅里剩余的浓郁椰糖酱汁，即成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F29%2F20250828_ls_food_five-spices-char-siew-chicken-recipe.jpg%3Fitok%3D6-g-La1e&q=75" alt="食谱：五香叉烧鸡"></div><p align="center"><em>食谱：五香叉烧鸡</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/29/20250828_ls_food_five-spices-char-siew-chicken-recipe.jpg?w=800&ssl=1&quality=75" alt="食谱：五香叉烧鸡"></div><p align="center"><em>食谱：五香叉烧鸡</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F30%2F20250530-_ls_food_char-siew-recipe.jpg%3Fitok%3DBe7B5OnL&q=75" alt="食谱：叉烧肉"></div><p align="center"><em>食谱：叉烧肉</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/05/30/20250530-_ls_food_char-siew-recipe.jpg?w=800&ssl=1&quality=75" alt="食谱：叉烧肉"></div><p align="center"><em>食谱：叉烧肉</em></p>
 
 ---
 
@@ -2717,74 +2701,6 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：食谱大全、食谱、猪肉、五花肉、叉烧
-
-
----
-### 谢霆锋19岁长子近照曝光，神复制爸爸帅气模样！
-
-*2026-12-16 11:44｜vibes by 8world*
-
-摘要：谢霆锋与张柏芝的19岁长子谢振轩近日被拍到选购专业赛车头盔，造型清爽，五官和神态被指越来越像谢霆锋。
-
-谢振轩当天穿着简约，身形高瘦匀称，不少网民称赞他星味浓，也看好他具备成为赛车手的潜质。
-
-这组照片也让人想起，谢振轩去年曾随谢霆锋到迪拜度假，并一起到“迪拜Motor City”赛道体验赛车。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-奥斯卡“最佳国际影片”15强出炉！《我们不是陌生人》落选，《欢迎来龙餐馆》成唯一突围华语片
-
-遇严重车祸腿骨断成4截，台语歌手蔡义德紧急输血保命！
-
-泪诉10个月停工低潮，赵露思曾以为自己要被迫转行
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_lucastse_01.jpg%3Fitok%3Dzwu8-Oqj&q=75"></div>
-
-（综合讯）谢霆锋与张柏芝的19岁长子谢振轩（Lucas）越长大越神复制爸爸的男神基因，星味极浓。网上近日流传一张Lucas前往选购专业赛车头盔的新近照。
-
-照片中的谢振轩留着一头帅气的微卷黑色短发，五官精致立体，眉宇间英气十足，笑起来的神态与爸爸霆锋简直如出一辙。
-
-当日谢振轩身穿简约黑色T恤搭配灰色运动裤，身材高瘦、骨架匀称，迅速长高的他，英气直逼爸爸谢霆锋。网民纷纷大赞他“越来越帅气”、“很有成为赛车手的潜质”。
-
-Lucas挑选头盔的照片，让人联想到去年Lucas与父亲谢霆锋一同飞往迪拜赛车，当时刚完成巡回演唱会杭州站的谢霆锋，利用空档带着大儿子谢振轩及动作演员好友吴永伦现身迪拜度假。
-
-热爱刺激与速度的父子二人，更相约前往当地的“迪拜Motor City”，换上整套专业赛车队服，在全长达1.2km的赛道上风驰电掣地玩赛车。
-
-被问王菲、谢霆锋悄悄返京行踪！刘嘉玲回应被赞超有分寸感
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ent_carina-lau_01.jpg%3Fitok%3D6W9Y5E19&q=65" alt="被问王菲、谢霆锋悄悄返京行踪！刘嘉玲回应被赞超有分寸感"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F17%2F20261117_ent_nicholas-tse-joey-yung_01.jpg%3Fitok%3DJeVAHZD5&q=75" alt="谢霆锋、容祖儿双双升格为英皇娱乐董事！"></div><p align="center"><em>谢霆锋、容祖儿双双升格为英皇娱乐董事！</em></p>
-
-谢霆锋曾气到一拳打凹保姆车！英皇金牌经纪人揭最难搞艺人竟不是他
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2F20261005_ent_mani-fok.png%3Fitok%3DF5d9D6d0&q=75" alt="谢霆锋曾气到一拳打凹保姆车！英皇金牌经纪人揭最难搞艺人竟不是他"></div>
-
-谢霆锋丧父后首个生日重拾笑容 谢婷婷晒舅甥温馨互动
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F31%2F20260831_ent_jennifer-tse-nicholas-tse-1.jpg%3Fitok%3DBr_tA6HT&q=75" alt="谢霆锋丧父后首个生日重拾笑容 谢婷婷晒舅甥温馨互动"></div>
-
-2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
-
-Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！
-
-圣诞不只吃火鸡！新加坡泛太平洋酒店端出咖啡牛小排、抹茶草莓树桐蛋糕对上本地味蕾
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：谢振轩、Lucas Tse、谢霆锋、Nicholas Tse
 
 
 ---
@@ -2994,15 +2910,15 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 
 ---
-### 吴奇隆公开“藏宝库”，一打开全是台湾古早味泡面！
+### 谢霆锋19岁长子近照曝光，神复制爸爸帅气模样！
 
-*2026-12-16 11:10｜vibes by 8world*
+*2026-12-16 11:44｜vibes by 8world*
 
-摘要：吴奇隆近日在社媒公开深夜煮泡面的“秘密橱柜”，柜里塞满多款台湾古早味泡面，展现他定居上海多年仍惦记家乡味。
+摘要：谢霆锋与张柏芝的19岁长子谢振轩近日被拍到选购专业赛车头盔，造型清爽，五官和神态被指越来越像谢霆锋。
 
-吴奇隆下厨时选了麻油鸡面，还加进不少火锅料；他也点名阿舍干面、台酒系列、冬菜鸭肉冬粉和排骨鸡面都是心头好。
+谢振轩当天穿着简约，身形高瘦匀称，不少网民称赞他星味浓，也看好他具备成为赛车手的潜质。
 
-吴奇隆坦言自己以前较能克制消夜，如今年纪渐长，偶尔会说服自己吃一点解馋，而且不叫外卖就当小小放纵。
+这组照片也让人想起，谢振轩去年曾随谢霆锋到迪拜度假，并一起到“迪拜Motor City”赛道体验赛车。
 
 本摘要由AI辅助生成，仅供参考
 
@@ -3014,33 +2930,31 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 泪诉10个月停工低潮，赵露思曾以为自己要被迫转行
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_nickywu.jpg%3Fitok%3D23ATJYUj&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_lucastse_01.jpg%3Fitok%3Dzwu8-Oqj&q=75"></div>
 
-（综合讯）长年定居上海的吴奇隆，近日分享深夜煮泡面的“秘密橱柜”，一打开全都是台湾古早味泡面！
+（综合讯）谢霆锋与张柏芝的19岁长子谢振轩（Lucas）越长大越神复制爸爸的男神基因，星味极浓。网上近日流传一张Lucas前往选购专业赛车头盔的新近照。
 
-吴奇隆在社媒分享自己的“藏宝库”，里面满满的泡面，他二话不脱挑起麻油鸡面，表示配料简单，却有小时候的味道，既然是煮泡面，还加了不少火锅料。
+照片中的谢振轩留着一头帅气的微卷黑色短发，五官精致立体，眉宇间英气十足，笑起来的神态与爸爸霆锋简直如出一辙。
 
-等待面煮开时，他顺便分享最喜欢的泡面口味，结果一看，全是经典台湾味，也可见他飘洋过海生活多年，仍难忘怀念的家乡味。
+当日谢振轩身穿简约黑色T恤搭配灰色运动裤，身材高瘦、骨架匀称，迅速长高的他，英气直逼爸爸谢霆锋。网民纷纷大赞他“越来越帅气”、“很有成为赛车手的潜质”。
 
-除了阿舍干面，有台酒系列，冬菜鸭肉冬粉，最经典就是排骨鸡面了，没有排骨也没有鸡肉，实在不知道这名称怎么来的，但就是爱吃。
+Lucas挑选头盔的照片，让人联想到去年Lucas与父亲谢霆锋一同飞往迪拜赛车，当时刚完成巡回演唱会杭州站的谢霆锋，利用空档带着大儿子谢振轩及动作演员好友吴永伦现身迪拜度假。
 
-吴奇隆也坦言以前是忍得住消夜诱惑，但上点年纪后，“吃点好吃的，应该不过分吧！”还安慰自己说，“我就吃一点点，又没叫外卖”。
+热爱刺激与速度的父子二人，更相约前往当地的“迪拜Motor City”，换上整套专业赛车队服，在全长达1.2km的赛道上风驰电掣地玩赛车。
 
-吴奇隆时隔33年香港献唱！梁咏琪秒变迷妹撒娇求抱抱，直呼美梦成真
+被问王菲、谢霆锋悄悄返京行踪！刘嘉玲回应被赞超有分寸感
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ent_gigi-leung-nicky-wu.png%3Fitok%3DZ3NTbB45&q=75" alt="吴奇隆时隔33年香港献唱！梁咏琪秒变迷妹撒娇求抱抱，直呼美梦成真"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ent_carina-lau_01.jpg%3Fitok%3D6W9Y5E19&q=65" alt="被问王菲、谢霆锋悄悄返京行踪！刘嘉玲回应被赞超有分寸感"></div>
 
-吴奇隆56岁生日感动落泪！镜头外传女性笑声意外引话题
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F17%2F20261117_ent_nicholas-tse-joey-yung_01.jpg%3Fitok%3DJeVAHZD5&q=75" alt="谢霆锋、容祖儿双双升格为英皇娱乐董事！"></div><p align="center"><em>谢霆锋、容祖儿双双升格为英皇娱乐董事！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ent_nicky-wu.jpg%3Fitok%3D-qOf9pfQ&q=75" alt="吴奇隆56岁生日感动落泪！镜头外传女性笑声意外引话题"></div>
+谢霆锋曾气到一拳打凹保姆车！英皇金牌经纪人揭最难搞艺人竟不是他
 
-吴奇隆突曝“不拍戏了”！亲揭近年重心转移，全放在这些事
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2F20261005_ent_mani-fok.png%3Fitok%3DF5d9D6d0&q=75" alt="谢霆锋曾气到一拳打凹保姆车！英皇金牌经纪人揭最难搞艺人竟不是他"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2F20261005_ent_nicky-wu.jpg%3Fitok%3DYPqkqcvF&q=75" alt="吴奇隆突曝“不拍戏了”！亲揭近年重心转移，全放在这些事"></div>
+谢霆锋丧父后首个生日重拾笑容 谢婷婷晒舅甥温馨互动
 
-曾是亚运储备跆拳道选手，吴奇隆曾夺23冠135面奖牌！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F01%2F20261001_ent_nickywu.jpeg%3Fitok%3Dfa0L7jm6&q=75" alt="曾是亚运储备跆拳道选手，吴奇隆曾夺23冠135面奖牌！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F31%2F20260831_ent_jennifer-tse-nicholas-tse-1.jpg%3Fitok%3DBr_tA6HT&q=75" alt="谢霆锋丧父后首个生日重拾笑容 谢婷婷晒舅甥温馨互动"></div>
 
 2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
 
@@ -3060,7 +2974,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-標籤：吴奇隆、Nicky Wu
+標籤：谢振轩、Lucas Tse、谢霆锋、Nicholas Tse
 
 
 ---
@@ -3756,6 +3670,8 @@ A. 迫不及待先夹鸡肉，先尝最精华的部分，再吃鸡饭 B. 先扒�
 
 *2026-12-13 11:55｜吴淑慧*
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_rongzishan.jpeg?w=800&ssl=1&quality=75" alt="荣姓男星遭爆在北京涉聚众淫乱被捕，网民疯猜是“他”！"></div><p align="center"><em>荣姓男星遭爆在北京涉聚众淫乱被捕，网民疯猜是“他”！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_singapore-chinese-music-competition-2.jpg%3Fitok%3DZNxV-Bko&q=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
@@ -4393,6 +4309,8 @@ Akairi鼓励想尝试的人“Just do it”，可先从喜欢的角色和基础�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_rongzishan.jpeg?w=800&ssl=1&quality=75" alt="荣姓男星遭爆在北京涉聚众淫乱被捕，网民疯猜是“他”！"></div><p align="center"><em>荣姓男星遭爆在北京涉聚众淫乱被捕，网民疯猜是“他”！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 

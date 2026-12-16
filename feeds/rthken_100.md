@@ -1,3 +1,43 @@
+### 100m suspected illicit cigarettes seized in joint op
+
+*2026-12-16 16:57*
+
+added by RTHK
+
+100m suspected illicit cigarettes seized in joint op
+
+2026-12-16 HKT 16:57
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881764_1_20261216162537.jpg?w=800&ssl=1&quality=75" alt="Customs officials said some 100 million suspected illicit cigarettes were seized in three regions. Photo: RTHK"></div>
+
+Customs officials said some 100 million suspected illicit cigarettes were seized in three regions. Photo: RTHK
+
+Customs officers on Wednesday said around 100 million suspected duty-not-paid cigarettes were seized in a joint operation with mainland and Australian law enforcement over the past three months. Speaking to reporters, Senior Investigator Wong Wing-yuen from the Revenue Crimes Investigation Bureau said an illicit cigarette syndicate had been exploiting Hong Kong's convenient logistics for smuggling. He said the joint operation, together with the Anti-Smuggling Bureau of the nation's General Administration of Customs and the Australian Border Force, was launched in September to combat the transnational smuggling route. "Investigations from this operation revealed that the smuggling syndicate imported a portion of their illicit cigarettes from Southeast Asian countries into various cities or ports on the mainland," he said. "They would then smuggle the cigarettes into Hong Kong via different channels, repackage them here and mix them with normal goods, and then export these cigarettes to countries with higher tobacco taxes to maximise their profits." Wong said during the operation, eight storage warehouses for the suspected illicit cigarettes were busted on the mainland, with law enforcers seizing some 42 million cigarettes. Hong Kong officers uncovered one storage warehouse and seized 11 suspicious containers, netting 17 million suspected illicit cigarettes, he added. Australian officers, meanwhile, seized around 41 million cigarettes, 10 tonnes of manufactured tobacco and about 20,000 pieces of alternative smoking products, bringing the total seizure to 100 million. Wong said the seized cigarettes in the operation would have been subject to more than HK$700 million in tax. He added that a 42-year-old mainland man was arrested in the SAR on suspicion of participating in the storage and smuggling of the illicit cigarettes.
+
+Edited by Tony Sabine
+
+
+---
+### Govt proposes sweeping privacy law overhaul
+
+*2026-12-16 16:47*
+
+added by RTHK
+
+Govt proposes sweeping privacy law overhaul
+
+2026-12-16 HKT 16:47
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881769_1_20261216164749.jpg?w=800&ssl=1&quality=75" alt="Under the proposal, data users will have to report any breaches to the privacy commissioner within 48 hours. File photo: RTHK"></div>
+
+Under the proposal, data users will have to report any breaches to the privacy commissioner within 48 hours. File photo: RTHK
+
+The government has proposed a major overhaul of the Personal Data (Privacy) Ordinance, including mandatory reporting in the case of a breach within 48 hours, direct regulation of data processors and administrative fines of up to HK$8 million. The Constitutional and Mainland Affairs Bureau and the Office of the Privacy Commissioner for Personal Data set out six proposed directions in a paper submitted to the Legislative Council's Panel on Constitutional Affairs. The moves come amid a sharp rise in data breaches in Hong Kong. The privacy commissioner received 203 breach notifications in 2024, rising to 246 in 2025 and 345 in the first 11 months of 2026. It also said some breaches were followed by customers receiving suspected scam calls, showing leaked personal data could be used for "precision fraud". A single breach in October triggered 55 criminal reports involving claimed losses of HK$11 million, the paper said, adding that existing penalties are disproportionate to the risks and damages and lack deterrence. Reporting is currently voluntary, and some data users notified the privacy commissioner and affected parties only days – or in the worst cases, more than four months – after a breach, the paper said. The government proposed a mandatory mechanism requiring data users to notify the commissioner and affected subjects within a specified time of becoming aware of a breach, which it suggests should be 48 hours. Data processors would also have to notify data users without undue delay, to meet the 48-hour deadline. The government also proposed requiring data users to draw up clear personal data retention policies specifying a maximum retention period or criteria for determining the length of the period, and to inform data subjects of the policy at or before collection. Officials also proposed regulating data processors directly. Currently, they are only regulated indirectly through contractual requirements imposed by data users. Under the government proposal, the privacy commissioner will have the powers to issue practical guidance, conduct inspections and investigations, obtain information, issue enforcement notices and impose fines. Many large breaches in recent years have involved third-party IT or cloud service providers or outsourcing arrangements, the paper noted, and the mainland, the EU and Singapore already regulate processors directly. The proposed overhaul also includes the introduction of administrative fines of up to HK$8 million – or 10 percent of local turnover in the preceding financial year, whichever is lower – for breaching the mandatory reporting requirement or the data protection principles. It will be based on the local, rather than global, turnover figure as used in the EU and UK, the paper said. The government will also review penalties for other offences, including providing false or misleading information in data access or correction requests and obstructing the commissioner, and will consider adjusting the penalty for failing to comply with an enforcement notice. As AI becomes more widespread, the government proposed requiring data users to clearly inform data subjects before collecting their data that it will be used in automated decision-making. The government also proposed clarifying the definition of "personal data" to cover data relating to an "identifiable" person, as well as an "identified" person. The current definition, drafted before the internet became widespread, does not account for online data such as cookies, geolocation data, IP addresses or mobile device identifiers, which can be used to identify users. The proposed raft of measures will be discussed in Legco later and the government said it will proceed with drafting work promptly, with a view to implementing the amendments as soon as possible.
+
+Edited by Edmond Fong
+
+
+---
 ### Claims of leaked data for sale are false: HK Electric
 
 *2026-12-16 16:15*
@@ -8,7 +48,7 @@ Claims of leaked data for sale are false: HK Electric
 
 2026-12-16 HKT 16:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881754_1_20261216161534.jpg&q=75" alt="The company says it takes the protection of customer data and its systems very seriously and is continuously upgrading its defences against cyber attacks. File photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881754_1_20261216161534.jpg?w=800&ssl=1&quality=75" alt="The company says it takes the protection of customer data and its systems very seriously and is continuously upgrading its defences against cyber attacks. File photo: RTHK"></div>
 
 The company says it takes the protection of customer data and its systems very seriously and is continuously upgrading its defences against cyber attacks. File photo: RTHK
 
@@ -28,11 +68,11 @@ Woolworths online down till 2027 due to hack
 
 2026-12-16 HKT 16:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881762_1_20261216160714.jpg&q=75" alt="Woolworths says its online service will remain suspended until the new year due to a cyberattack on its systems. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881762_1_20261216160714.jpg?w=800&ssl=1&quality=75" alt="Woolworths says its online service will remain suspended until the new year due to a cyberattack on its systems. Photo: Reuters"></div>
 
 Woolworths says its online service will remain suspended until the new year due to a cyberattack on its systems. Photo: Reuters
 
-A massive cyberattack that exposed personal details of millions of Woolworths customers will force the Australian shopping giant to suspend online services until the new year, the company said Wednesday. One of Australia's largest supermarket chains, Woolworths shut down its online service this month — just weeks before Christmas — after hackers accessed a database containing 14 million customer records, potentially one of the largest breaches in the nation's history. "We are sorry for the deep frustration this has caused you at a special time of year," Woolworths Group chief executive Amanda Bardwell said in a statement. "These services will return in stages once we know they are safe," Bardwell added. The chain said customers' names, addresses and dates of birth had been accessed, among other data, although credit card information was not affected. The decision to shut down a number of systems, including those tasked with managing distribution, to protect customers is now leading to supply delays. Shelves typically packed with fresh produce were bare at some Woolworths branches in Sydney, with a sign blaming "criminal cyberattacks". The firm said it was "rerouting supplies across states and regions" to keep shelves stocked. "Meeting demand at this time of year is always a challenge and these events have added extra complexity." Cherries, mangoes and strawberries normally destined for Australian Christmas tables have been left unpicked or piling up in warehouses as the impact of the cyberattack cascades down to farmers. Other major firms in the country have also reported massive data breaches in recent days, including hardware giant Bunnings, Australia Post and the National Australia Bank. The Australian government has warned that artificial intelligence is increasing cybersecurity threats. Speaking to journalists in Miami on the sidelines of the G20 summit, Australian Prime Minister Anthony Albanese said that cyberattacks aided by artificial intelligence were a global issue and that guardrails are needed in the wake of multiple hacking attacks. "The cyber attacks that have occurred in Australia ... have been replicated around the world," Albanese said. "We're not being singled out here," he said, pointing to the need for "regulation, guardrails" in governing the use of AI. Woolworths controls 38 percent of grocery sales nationally and along with fellow supermarket giant Coles is one of Australia's largest employers. In a filing with the Australian stock exchange on Monday, Woolworths said sales had been hit by approximately Aus$180 million (US$116 million), with Aus$140 million of that impacting its supermarket division, since the hack. It previously posted sales of Aus$71.5 billion for the financial year to June. (AFP)
+A massive cyberattack that exposed personal details of millions of Woolworths customers will force the Australian shopping giant to suspend online services until the new year, the company said on Wednesday. One of Australia's largest supermarket chains, Woolworths shut down its online service this month — just weeks before Christmas — after hackers accessed a database containing 14 million customer records, potentially one of the largest breaches in the nation's history. "We are sorry for the deep frustration this has caused you at a special time of year," Woolworths Group chief executive Amanda Bardwell said in a statement. "These services will return in stages once we know they are safe," Bardwell added. The chain said customers' names, addresses and dates of birth had been accessed, among other data, although credit card information was not affected. The decision to shut down a number of systems, including those tasked with managing distribution, to protect customers is now leading to supply delays. Shelves typically packed with fresh produce were bare at some Woolworths branches in Sydney, with a sign blaming "criminal cyberattacks". The firm said it was "rerouting supplies across states and regions" to keep shelves stocked. "Meeting demand at this time of year is always a challenge and these events have added extra complexity." Cherries, mangoes and strawberries normally destined for Australian Christmas tables have been left unpicked or piling up in warehouses as the impact of the cyberattack cascades down to farmers. Other major firms in the country have also reported massive data breaches in recent days, including hardware giant Bunnings, Australia Post and the National Australia Bank. The Australian government has warned that artificial intelligence is increasing cybersecurity threats. Speaking to journalists in Miami on the sidelines of the G20 summit, Australian Prime Minister Anthony Albanese said that cyberattacks aided by artificial intelligence were a global issue and that guardrails are needed in the wake of multiple hacking attacks. "The cyber attacks that have occurred in Australia... have been replicated around the world," Albanese said. "We're not being singled out here," he said, pointing to the need for "regulation, guardrails" in governing the use of AI. Woolworths controls 38 percent of grocery sales nationally and along with fellow supermarket giant Coles is one of Australia's largest employers. In a filing with the Australian stock exchange on Monday, Woolworths said sales had been hit by approximately Aus$180 million (US$116 million), with Aus$140 million of that impacting its supermarket division, since the hack. It previously posted sales of Aus$71.5 billion for the financial year to June. (AFP)
 
 Edited by Tony Sabine
 
@@ -1941,39 +1981,3 @@ Smoke and fire rise from the site of the explosion at an area housing a chemical
 A series of blasts ripped through an explosives manufacturer in a suburb of Serbia's capital Belgrade early on Saturday, killing at least 11 people and injuring more than 1,700 as nearby residential areas sustained widespread damage. The initial explosion occurred at around 3am local time (10am Hong Kong time) and was followed by several secondary blasts. More than 20 Chinese nationals were in hospital, Xinhua news agency reported, citing the Chinese embassy in Serbia. Images shared on social media showed a ball of flame and a mushroom cloud reaching high into the night sky. The blasts shattered windows and ripped the roofs off houses, according to witnesses. Local officials ordered evacuations of areas near the facility run by Prva Iskra-Namenska Proizvodnja, a state-owned Serbian defence and chemical manufacturing company, located in Baric, roughly 20 kilometres southwest of central Belgrade. A firefighter was among the seven people killed, Ivan Cvijovic, the deputy head of the Belgrade police department, told Serbia's parliamentary committees for defence and health. "There was a small explosion... A couple of minutes later, my wife and I went to the window to see what was going on and saw a red glow," said injured survivor Dusan Vasic. "Within about 10 seconds, a massive detonation hit and threw us across the room like ragdolls, completely wrecking the windows, doors, and everything else," he said. Serbian authorities said an investigation would establish whether the cause of the initial blast was an accident or sabotage. Established in 1938, the facility produces high explosives and defence materials for military and civilian use. "There are fatalities," Luka Causic, the head of the department for emergency situations at the interior ministry, told reporters, though he did not give a precise death toll. The blasts come at a complicated time for Serbia. A student-backed movement won a historic election to oust long-standing ruler Aleksandar Vucic in October, but it is yet to form a government. "We are not ruling out any possibility, including the possibility of sabotage," Bratislav Gasic, the outgoing defence minister, told Tanjug news agency. "The competent state authorities will thoroughly investigate all circumstances that led to this catastrophe." There has been an outpouring of condolences globally. Moscow expressed condolences to Serbia and said it stands ready to provide assistance. British Foreign Secretary Ed Miliband said he was shocked and saddened by the development. (Reuters/Xinhua) _____________________________
 
 Last updated: 2026-12-12 HKT 23:26
-
-
----
-### Evening News on TV32 - Dec 12
-
-*2026-12-12 20:45*
-
-Top stories for Saturday, Dec 12, 2026 ...
-
-added by RTHK
-
-Evening News on TV32 - Dec 12
-
-2026-12-12 HKT 20:45
-
-- Powerful explosions rip through an industrial area in Serbia, injuring over 700 people. - Authorities launch a probe after a man was found dead inside a toilet cubicle three days after he went for a jog. - Shoppers flock to Victoria Park as the annual Hong Kong Brands and Products Expo opens.
-
-Top stories for Saturday, Dec 12, 2026
-
-
----
-### Israeli strikes in Gaza kill pregnant woman, 3 others
-
-*2026-12-12 19:42*
-
-added by RTHK
-
-Israeli strikes in Gaza kill pregnant woman, 3 others
-
-2026-12-12 HKT 19:42
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881294_1_20261212194218.jpg&q=75" alt="Palestinian boys stand on a front-end loader as Palestinians search for missing people beneath the rubble in Gaza. Photo: Reuters"></div>
-
-Palestinian boys stand on a front-end loader as Palestinians search for missing people beneath the rubble in Gaza. Photo: Reuters
-
-Israeli strikes in Gaza on Saturday killed four people including a man and his pregnant wife, the territory's civil defence agency said. When asked by AFP, the Israeli military confirmed "strikes targeting military operatives" in both areas, without immediately providing further details. The strikes came on Gadi Eisenkot's second full day as Israel's new prime minister, with the former military chief promising changes from predecessor Benjamin Netanyahu, but vowing to keep up strikes on Gaza to destroy Hamas's capabilities. Israeli strikes on Friday killed 11 people including a young girl in the war-shattered Palestinian territory, according to the civil defence agency, which provides rescue services. In the early hours of Saturday, the civil defence said a man and his pregnant wife were killed and three people were injured in Israeli bombardment on a tent for displaced people west of Khan Yunis in southern Gaza. Nearby Nasser Hospital confirmed receiving the bodies of a man and his pregnant wife, both in their 30s. It said the deceased woman underwent surgery, after which her baby was placed in an incubator. Another Israeli airstrike near an intersection in central Gaza City killed two people and injured several others, the civil defence said. Civil defence spokesman Mahmoud Bassal said at least 15 people had been killed since dawn on Friday. "The escalation of Israeli aggression continues, despite expectations that it might subside particularly following the departure of Netanyahu and the formation of a new government," he said. More than 1,720 Palestinians have been killed in Gaza since the ceasefire, according to an AFP tally based on Gaza's health ministry, whose figures are considered reliable by the United Nations. The Israeli military said it had killed on Friday an Islamic Jihad commander "who was presented as a basketball player in the national Palestinian team". Musa's death brought the number of people killed from Palestinian sporting, youth and scouting movements in Gaza since the war began over three years ago to 1,023, the Palestine Olympic Committee said. (AFP/Reuters)

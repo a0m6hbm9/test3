@@ -1,3 +1,13 @@
+### Thyssenkrupp imports Amazon tin to Germany amid mining pollution probe
+
+*2026-12-16 08:44*
+
+Indigenous communities in Brazil's Amazon fear their lands are being polluted by a nearby tin mine. DW found Thyssenkrupp continued importing tin from its operator even as authorities investigated suspected pollution.
+
+標籤：TOP STORIES
+
+
+---
 ### Germany news: Parties criticize AfD's Saxony-Anhalt 'remigration' plan
 
 *2026-12-16 07:45*
@@ -983,15 +993,5 @@ US business magnate Warren Buffett was one of the world's most successful invest
 *2026-12-01 17:26*
 
 Michael Caine, the British actor who rose to fame in Alfie and The Italian Job, has died at 93. He won two Oscars and played Alfred in Christopher Nolan’s Dark Knight trilogy.
-
-標籤：News
-
-
----
-### 'Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness
-
-*2026-12-01 17:04*
-
-"Slopaganda," in its modern usage, marries the ideas of AI "slop" content and propaganda. Oxford University Press said the award didn't just reflect concerns about slopaganda, but also growing public awareness of it.
 
 標籤：News
