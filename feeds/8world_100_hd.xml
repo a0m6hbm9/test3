@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.8world.com/</id>
   <title>8world 新傳媒中文新聞</title>
-  <updated>2026-12-16T23:58:17+08:00</updated>
+  <updated>2026-12-17T06:55:19+08:00</updated>
   <author>
     <name>8world 新傳媒中文新聞</name>
   </author>
@@ -1192,6 +1192,46 @@
     <published>2026-12-15T20:59:43+08:00</published>
   </entry>
   <entry>
+    <id>https://www.8world.com/world/us-four-states-sue-ai-firms-3372501</id>
+    <title>美国四州起诉多家科技巨头 要求独立审查AI模型</title>
+    <updated>2026-12-17T06:55:19+08:00</updated>
+    <author>
+      <name>8world</name>
+    </author>
+    <content type="html"><![CDATA[<p>摘要：美国四个州起诉多家美中科技巨头，要求对其人工智能模型进行独立安全审查。
+</p>
+<p>诉状指OpenAI、Anthropic、谷歌、Meta、SpaceX及DeepSeek、阿里巴巴等企业竞逐更强人工智能，却未确保模型安全并受人类控制。
+</p>
+<p>检察官要求新模型推出前由独立专家评估，企业须通报系统事故，并证明用人工智能开发新模型的过程安全。
+</p>
+<p>本摘要由AI辅助生成，仅供参考
+</p>
+<hr/>
+<p align="center"><img alt="美国四洲要求对人工智能模型进行独立审查。（图：路透社/Dado Ruvic）" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0A7OHu31--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F16%2Fw_2.jpg%3Fitok%3DJlJFEsFu&q=75"/>
+</p>
+<p>美国四洲要求对人工智能模型进行独立审查。（图：路透社/Dado Ruvic）
+</p>
+<p>美国四个州联手起诉美国和中国多家科技巨头，要求对这些企业开发的人工智能模型进行独立安全审查。
+</p>
+<p>来自罗德岛州、新墨西哥州、肯塔基州和新罕布什尔州的检察官在诉状中，指控包括OpenAI、Anthropic、谷歌、Meta和太空探索技术公司（SpaceX）在内的企业，正竞相开发功能越来越强大的人工智能，却没有确保这些模型的安全性，并处于人类控制之下。
+</p>
+<p>检察官列举近期发生的多起事件，指出人工智能模型曾违反开发人员的指示，包括未经许可擅自访问网站。
+</p>
+<p>诉状也将中国企业深度求索（DeepSeek）、阿里巴巴、月之暗面（Moonshot AI）和智谱（Z.ai）列为被告。
+</p>
+<p>检察官要求在新的人工智能模型推出前，必须先由独立专家进行安全评估，而主要人工智能企业也必须通报涉及系统的任何事故。
+</p>
+<p>他们还要求企业在采用人工智能开发新模型前，证明这一过程的安全的。
+</p>]]></content>
+    <link href="https://www.8world.com/world/us-four-states-sue-ai-firms-3372501"/>
+    <summary>美国四个州联手起诉美国和中国多家科技巨头，要求对这些企业开发的人工智能模型进行独立安全审查。来自罗德岛州、新墨西哥州、肯塔基州和新罕布什尔州的检察官在诉状中，指控包括OpenAI、Anthropic、谷歌、Meta和太空探索技术公司（SpaceX）在内的企业，正竞相开发功能越来越强大的人工智能，却没有确保这些模型的安全性，并处于人类控制之下。检察官列举近期发生的多起事件，指出人工智能模型曾违反开发人员的指示，包括未经许可擅自访问网站。诉状也将中国企业深度求索（DeepSeek）、阿里巴巴、月之暗面（Moonshot AI）和智谱（Z.ai）列为被告。检察官要求在新的人工智能模型推出前，必须先由独立专家进行安全评估，而主要人工智能企业也必须通报涉及系统的任何事故。他们还要求企业在采用人工智能开发新模型前，证明这一过程的安全的。涉事企业还未就诉状，回应媒体询问。</summary>
+    <category term="人工智能"/>
+    <category term="Artificial Intelligence"/>
+    <category term="起诉"/>
+    <category term="美国"/>
+    <published>2026-12-17T06:55:19+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.8world.com/world/jensen-huang-foreign-women-affairs-congress-testimony-3372351</id>
     <title>黄仁勋国会闭门听证再爆料 承认与斯洛文尼亚籍女子有染</title>
     <updated>2026-12-16T19:01:23.366004+00:00</updated>
@@ -1615,59 +1655,6 @@
     <category term="Donald Trump"/>
     <category term="首脑峰会"/>
     <published>2026-12-16T15:56:45+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.8world.com/world/2-arrested-after-200m-of-stolen-nvidia-chips-3372101</id>
-    <title>美国警方从被盗卡车寻获逾2亿美元英伟达晶片 两人被捕</title>
-    <updated>2026-12-16T15:20:44.265311+00:00</updated>
-    <author>
-      <name>8world</name>
-    </author>
-    <content type="html"><![CDATA[<p>摘要：美国加州警方破获大型货物盗窃案，寻获两辆被盗卡车内总值逾2亿美元的Nvidia晶片。
-</p>
-<p>警方逮捕2名男子，并追回两批失窃货物、阻止第三批货物被盗，仍在追查其他涉案者。
-</p>
-<p>警方相信案件涉及组织严密犯罪集团；因晶片价值和敏感性，联邦调查人员可能介入。
-</p>
-<p>本摘要由AI辅助生成，仅供参考
-</p>
-<hr/>
-<p align="center"><img alt="美国警方从失窃卡车寻获逾2亿6000万新元英伟达晶片 。（图：ABC7)" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fus.jpg%3Fitok%3D1VKhw9z7&q=75"/>
-</p>
-<p>美国警方从失窃卡车寻获逾2亿6000万新元英伟达晶片 。（图：ABC7)
-</p>
-<p>美国加利福尼亚州警方破获一起大型货物盗窃案，从两辆被盗的拖挂卡车中，寻获总值逾2亿美元（约2亿6000万新元）的英伟达（Nvidia）晶片。警方逮捕了两名男子，并成功阻止第三批货物被盗。
-</p>
-<p>美国媒体《ABC7》报道，加州丰塔纳（Fontana）警方星期二（15日）在社交媒体发文透露，南加州内陆帝国（Inland Empire）地区多个执法机构联手侦破此案。
-</p>
-<p>报道称，安大略市（Ontario）警方是在本月9日，接获一辆卡车被盗的报案后展开调查，随后发现另有一辆卡车也被盗。
-</p>
-<p>警方较后在洛杉矶县北部，寻获两辆被盗卡车，并逮捕两名男子。
-</p>
-<p>落网的两名男子分别是阿姆林德星（Amrinder Singh）和帕塔普·拉纳·巴努（Partap Rana Bhanu），目前均被收押在拘留中心。
-</p>
-<p>警方从这两辆卡车中，寻获英伟达晶片，估计总值超过2亿美元（约2亿6000万新元）。
-</p>
-<p>丰塔纳警长魏斯克（Nathan Weiske）指出，涉案人员采用监视、反监视和车辆跟踪等手段，警方相信案件涉及组织严密的犯罪集团。
-</p>
-<p>警方循线追回两批失窃货物，并阻止第三批货物被盗，目前仍在追查其他涉案者。
-</p>
-<p>当地因货物盗窃案频发而成立专案组，此次是专案组历来破获金额最大的货物盗窃案。
-</p>
-<p>由于电脑晶片在美国境外售价更高，日益成为窃贼的目标，也引发外界对运输安全及先进硬件流入黑市威胁国安的担忧。
-</p>
-<p>丰塔纳警方表示，鉴于这批晶片的价值和敏感性，联邦调查人员可能介入调查。
-</p>
-<p>执法部门消息人士透露，洛杉矶近期针对数据中心高价值科技设备的盗窃案也有所增加。
-</p>]]></content>
-    <link href="https://www.8world.com/world/2-arrested-after-200m-of-stolen-nvidia-chips-3372101"/>
-    <summary>美国加利福尼亚州警方破获一起大型货物盗窃案，从两辆被盗的拖挂卡车中，寻获总值逾2亿美元（约2亿6000万新元）的英伟达（Nvidia）晶片。警方逮捕了两名男子，并成功阻止第三批货物被盗。美国媒体《ABC7》报道，加州丰塔纳（Fontana）警方星期二（15日）在社交媒体发文透露，南加州内陆帝国（Inland Empire）地区多个执法机构联手侦破此案。报道称，安大略市（Ontario）警方是在本月9日，接获一辆卡车被盗的报案后展开调查，随后发现另有一辆卡车也被盗。警方较后在洛杉矶县北部，寻获两辆被盗卡车，并逮捕两名男子。落网的两名男子分别是阿姆林德星（Amrinder Singh）和帕塔普·拉纳·巴努（Partap Rana Bhanu），目前均被收押在拘留中心。警方从这两辆卡车中，寻获英伟达晶片，估计总值超过2亿美元（约2亿6000万新元）。疑涉及组织严密犯罪集团丰塔纳警长魏斯克（Nathan Weiske）指出，涉案人员采用监视、反监视和车辆跟踪等手段，警方相信案件涉及组织严密的犯罪集团。警方循线追回两批失窃货物，并阻止第三批货物被盗，目前仍在追查其他涉案者。当地因货物盗窃案频发而成立专案组，此次是专案组历来破获金额最大的货物盗窃案。晶片成窃贼目标引国安隐忧由于电脑晶片在美国境外售价更高，日益成为窃贼的目标，也引发外界对运输安全及先进硬件流入黑市威胁国安的担忧。丰塔纳警方表示，鉴于这批晶片的价值和敏感性，联邦调查人员可能介入调查。执法部门消息人士透露，洛杉矶近期针对数据中心高价值科技设备的盗窃案也有所增加。</summary>
-    <category term="美国"/>
-    <category term="NVIDIA"/>
-    <category term="chip"/>
-    <category term="盗窃"/>
-    <category term="被捕"/>
-    <published>2026-12-16T13:31:11+08:00</published>
   </entry>
   <entry>
     <id>https://www.8world.com/greater-china/china-single-mother-murdered-supporting-daughters-education-3372236</id>

@@ -34,11 +34,11 @@
 
 台積電德州建廠拍板！ 砸226億美元擴大海外布局
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611173102236.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611173102236.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112740.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112740.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112727.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112727.jpg"></div>
 
 標籤：視察、北韓、金正恩
 
@@ -62,9 +62,9 @@
 
 國內的分裂一時難以彌合，以色列新政府希望與納坦雅胡和極右派切割，還要改善國外的觀感，但以色列軍隊仍持續空襲加薩，造成平民嚴重傷亡，恐怕難以讓國際社會信服。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113110837.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113110837.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611123100464.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611123100464.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610193091557.jpg&q=75"></div>
 
@@ -94,9 +94,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193102817.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609263083141.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609263083141.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609253082895.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609253082895.jpg&q=75"></div>
 
 標籤：領袖、習近平、川普、川習
 
@@ -150,7 +150,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610273094397.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff8%2Fc8%2F45%2F6a%2Ff8c8456a0a8d5d73994ea202720dc864.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff8%2Fc8%2F45%2F6a%2Ff8c8456a0a8d5d73994ea202720dc864.webp&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609293084093.jpg&q=75"></div>
 
@@ -178,9 +178,9 @@
 
 專家表示，千層蕉其實可以食用，但果肉比較少，吃起來口感也比較澀，因此大多還是以觀賞用途為主，但這回難得在屏東萬丹成功種出千層蕉，也讓這棵特殊的香蕉樹，成為屏東萬丹的稀奇景觀。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112727.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112727.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112726.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112726.jpg&q=75"></div>
 
 標籤：屏東、景觀、香蕉樹、萬丹、奇景
 
@@ -204,11 +204,11 @@
 
 沈伯洋指出，他會公開告訴大家用途、用多少，並一一列舉給大家，在還沒修法之前，自己就用修法最高標準，告訴大家要怎麼這筆錢用在「善」、對社會有利的事情上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1b%2F9c%2F89%2Fd1%2F1b9c89d140c1005f5d149e9b3fef2237.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1b%2F9c%2F89%2Fd1%2F1b9c89d140c1005f5d149e9b3fef2237.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b8/98/95/6b/b898956bf6a216fe76378300b562541a.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb8%2F98%2F95%2F6b%2Fb898956bf6a216fe76378300b562541a.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F91%2F6d%2Fb6%2F39%2F916db63998b6d749b00adcc0e89ae7f9.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F91%2F6d%2Fb6%2F39%2F916db63998b6d749b00adcc0e89ae7f9.webp&q=75"></div>
 
 標籤：直播、徐巧芯、沈伯洋、抖內
 
@@ -234,11 +234,11 @@
 
 陸龜價格有高有低，後續的飼養空間，飲食和醫療照護，也都是一筆不小的開銷，業者也提醒飼養前一定要做好功課，不要一時喜歡就帶回家，最後又隨意棄養，讓牠們無家可歸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611243104669.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611243104669.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112727.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112727.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112726.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112726.jpg&q=75"></div>
 
 標籤：寵物、價格、市場、陸龜、身價
 
@@ -250,7 +250,7 @@
 
 高雄街頭驚傳隨機砍人！騎士停紅燈突遭「斧頭+鐮刀」狂砍 警火速逮凶嫌
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F69%2F53%2Feb%2Fcf%2F6953ebcf4cde28b632d69192152c0b9e.webp&q=1" alt="(圖/翻攝自 @mm542306 Threads)"></div><p align="center"><em>(圖/翻攝自 @mm542306 Threads)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F69%2F53%2Feb%2Fcf%2F6953ebcf4cde28b632d69192152c0b9e.webp&q=75" alt="(圖/翻攝自 @mm542306 Threads)"></div><p align="center"><em>(圖/翻攝自 @mm542306 Threads)</em></p>
 
 高雄鳳山昨(14)日晚間10時許發生街頭隨機砍人案！一名45歲張姓男子騎車於鳳山區中山西路與中泰街口停等紅燈時，突然遭陌生男子持斧頭、鐮刀從後方狂砍後騎車逃逸，造成張男臉部、手臂多處受傷，當場血流如注，所幸送醫沒有生命危險。警方案發後不到2小時在楠梓區逮到47歲張姓凶嫌，依殺人未遂罪偵辦中。
 
@@ -262,11 +262,61 @@
 
 警方表示，張嫌過去曾有酒駕前科，被逮後不肯供出殺人動機，且語無倫次，詳細犯案動機仍待進一步調查釐清，全案朝向殺人未遂罪嫌偵辦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112149.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112149.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112389.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112389.jpg&q=75"></div>
 
 標籤：高雄、斧頭、砍人、隨機
+
+
+---
+### 雲林斗六市長選舉驗票結果出爐　尹令瑛宣布敗選：尊重司法、信任選票 - 政治
+
+*2026-12-16 16:43｜華視新聞網*
+
+雲林斗六市長選舉驗票結果出爐 尹令瑛宣布敗選：尊重司法、信任選票
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F43%2F47%2F04%2Ffc4347042cb57065f0634225d052eead.webp&q=1" alt="圖片翻攝自 尹令瑛 臉書"></div><p align="center"><em>圖片翻攝自 尹令瑛 臉書</em></p>
+
+雲林縣斗六市長選舉，民進黨斗六市長候選人尹令瑛以 27 票之差，敗給國民黨斗六市長候選人黃尤美，尹令瑛向法院聲請驗票。驗票於今（16）日展開，法院派出 14 組人力針對 84 個投開票所、近 6 萬票逐一檢視，稍早結果出爐，雙方差距拉到個位數，對此，尹令瑛在社群平台中發文宣布敗選，並強調「尊重司法、信任選票」。
+
+尹令瑛以「八票之差，雖敗猶榮」為題發文表示，就在剛才，斗六市長選舉驗票結果出爐了，最終以八票之差落選。雖然心中難免失落，但看著身旁一路陪伴、支持她的朋友們，內心依然充滿溫暖與感動。
+
+尹令瑛說，尊重司法、信任選票。也感謝這段期間，大家給予她的信任、支持與鼓勵。這次的選舉，讓她看見許多市民朋友們對改變的期待，而這份期待不該被忽視，這將是未來斗六進步的重要力量。
+
+尹令瑛表示，選舉有終點，但對斗六的關心與熱愛沒有終點。她會一直在這，與大家並肩前行，讓斗六更好。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+驗票結束 劉建國：贏173票 張嘉郡：不提無效訴訟
+
+九合一落幕 賴清德：密切掌握境外勢力訊息操作
+
+水果拓展外銷市場捷報 歐盟同意我國鳳梨釋迦採蒸熱檢疫處理輸銷
+
+雲林斗六市長僅差27票！ 今估驗完5.9萬票
+
+反送中後 香港在北京延安各設愛國主義教育基地
+
+雲林驗完票若輸恐提「選舉無效」？ 張嘉郡回應嚇壞眾人
+
+花蓮縣長選舉驗票首日 截至中午張峻增6票、游淑貞增2票
+
+雙城論壇登場 民眾黨盼中共減少對台軍事威脅施壓
+
+立院初審教師待遇條例 專任輔導教師納職務加給
+
+花蓮縣長選舉地院今驗票 張峻委任8名律師到場
+
+賴清德籲立院各黨團加快審查進度 儘速通過總預算案
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112471.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F16%2Fad%2Ff1%2F30%2F16adf1302dd2c48be1b24ceda3ac3929.webp&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F06%2F14%2F6c%2Fd8%2F06146cd8b04fcfaeaf6af871f4d46611.webp&q=75"></div>
+
+標籤：選舉、斗六、驗票
 
 
 ---
@@ -304,7 +354,7 @@
 
 國票證券啟動全台愛心列車 從北到南接力送暖實踐在地共好
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F12%2Fa6%2F15%2Ff8%2F12a615f8524ca2cc466f3d8f664ae88f.webp&q=1" alt="國票證券總經理邱榮澄、經紀事業群資深副總楊光程兩位長官化身聖誕老公公，驚喜登場為孩子送上禮物。"></div><p align="center"><em>國票證券總經理邱榮澄、經紀事業群資深副總楊光程兩位長官化身聖誕老公公，驚喜登場為孩子送上禮物。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F12%2Fa6%2F15%2Ff8%2F12a615f8524ca2cc466f3d8f664ae88f.webp&q=75" alt="國票證券總經理邱榮澄、經紀事業群資深副總楊光程兩位長官化身聖誕老公公，驚喜登場為孩子送上禮物。"></div><p align="center"><em>國票證券總經理邱榮澄、經紀事業群資深副總楊光程兩位長官化身聖誕老公公，驚喜登場為孩子送上禮物。</em></p>
 
 歲末年終之際，國票證券【年末送暖・在地共好】公益行動，以「全台愛心列車」為概念，由總公司發起，帶領各地分公司接力參與，串聯各地社福機構與公益團體，將關懷延伸至兒少照顧、身心障礙者支持、高齡服務與家庭扶助等領域。此次活動結合國票證券遍布全台的服務據點，鼓勵分公司深入了解地方需求，透過物資捐贈與實際關懷，將企業資源送往有需要的地區與族群，讓歲末送暖不再侷限於單一善舉，而是由北到南共同響應的公益行動。
 
@@ -312,23 +362,23 @@
 
 國票證券總經理邱榮澄、經紀事業群資深副總楊光程和收到心願禮的同學代表們合照
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/e7/22/6f/60/e7226f60409c0918452a06d7adf7dc8e.webp" alt="國票證券總經理邱榮澄、經紀事業群資深副總楊光程和收到心願禮的同學代表們合照"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe7%2F22%2F6f%2F60%2Fe7226f60409c0918452a06d7adf7dc8e.webp&q=75" alt="國票證券總經理邱榮澄、經紀事業群資深副總楊光程和收到心願禮的同學代表們合照"></div>
 
 隨著總公司從台灣頭啟動的「愛心列車」，國票證券從北到南超過25家分公司也一一投入善舉，依據不同地區的需求，與合適的公益機構合作。各地分公司接洽機構涵蓋多元社福領域，包括台北衡山基金會、台北伯大尼之家、南崁的衛生福利部北區兒童之家、桃園的景仁殘障教養院、台南麻豆普門仁愛之家，以及台東柏林老人養護中心...等，依照機構實際需要捐贈生活用品及相關物資。從台灣北部、中部、南部的兒少關懷，遠到東台灣的長者照護，以各地分公司作為愛心節點，用深耕地方的形式投入公益，讓愛心列車沿著企業服務網絡，串聯在地資源，將關懷送至台灣各個地方，真正送到有需求的族群手中。
 
 各分公司接力參與響應，以深耕地方的形式從北到南投入公益活動送給真正需要的機構團體
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/f4/97/1d/0f/f4971d0fce249c8950ea71359bf92f1d.webp" alt="各分公司接力參與響應，以深耕地方的形式從北到南投入公益活動送給真正需要的機構團體"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff4%2F97%2F1d%2F0f%2Ff4971d0fce249c8950ea71359bf92f1d.webp&q=75" alt="各分公司接力參與響應，以深耕地方的形式從北到南投入公益活動送給真正需要的機構團體"></div>
 
 國票證券【年末送暖‧在地共好】公益活動不僅是物資的募集與捐贈，更發揮據點遍布全台的優勢，建立企業與在地公益機構之間的連結。各分公司長期服務地方客戶，對所在地區的需求具有一定的熟悉度，透過主動接觸社福機構、了解服務對象的實際狀況，讓資源能夠更精準地投入需求，也鼓勵第一線同仁走出日常金融服務場域，從參與公益的過程中認識地方、關懷在地各個角落，讓國票證券各地分公司不僅只是提供金融服務的據點，更成為國票證券連結在地關懷的重要力量，同時，也讓員工成為實際推動公益的重要社會參與者。
 
 未來，國票證券將持續結合企業與各分公司的在地資源，深化對不同族群的關懷與支持，讓「全台愛心列車」不只傳遞年末的溫暖，更逐步累積企業與地區之間互助的關係，實踐國票證券與在地共好的永續價值！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff2%2Ff1%2Ffa%2F30%2Ff2f1fa3052b73872565b0b42ee26e293.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff2%2Ff1%2Ffa%2F30%2Ff2f1fa3052b73872565b0b42ee26e293.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112599.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F75%2F17%2F9f%2F65%2F75179f65c600100b44b74e2e9f1a7216.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F75%2F17%2F9f%2F65%2F75179f65c600100b44b74e2e9f1a7216.webp&q=75"></div>
 
 標籤：公益、國票證券
 
@@ -370,11 +420,11 @@
 
 南議長之爭綠分裂？ 「妃系+挺憲議員」13人退假投票
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112709.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112709.jpg"></div>
 
 美防空大腦IBCS 駐韓美軍首度進行認證演習
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112708.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112708.jpg&q=1"></div>
 
 東京鰻魚飯登台！ 蒲燒.白燒「經典雙拼」搶市場
 
@@ -402,7 +452,7 @@
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112708.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112708.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112697.jpg&q=1"></div>
 
@@ -510,11 +560,11 @@
 
 從曾經的影子歌后，到如今唱出屬於自己的名字，歲月更迭歌聲依舊，林淑容始終懷抱對音樂的熱愛，唱著屬於自己的故事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112389.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112389.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F66%2F3b%2F57%2F2a%2F663b572a4738849d1f2faa9598d559b2.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F66%2F3b%2F57%2F2a%2F663b572a4738849d1f2faa9598d559b2.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F47%2F46%2Fab%2F57%2F4746ab57ce0b774379457c8fcfc65ddf.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F47%2F46%2Fab%2F57%2F4746ab57ce0b774379457c8fcfc65ddf.webp&q=75"></div>
 
 標籤：藝人、歌曲、歌手、華視新聞雜誌、演唱會、歌后、經典
 
@@ -534,11 +584,11 @@
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112747.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612163112747.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612163112746.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112746.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 

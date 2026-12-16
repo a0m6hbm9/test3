@@ -1,3 +1,43 @@
+### Israeli strike kills four UN peacekeepers in Syria
+
+*2026-12-17 06:39*
+
+added by RTHK
+
+Israeli strike kills four UN peacekeepers in Syria
+
+2026-12-17 HKT 06:39
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881816_1_20261217012745.jpg&q=75" alt="Israeli soldiers helped transport people injured in the shelling to Israel for treatment. Photo: AFP"></div>
+
+Israeli soldiers helped transport people injured in the shelling to Israel for treatment. Photo: AFP
+
+At least four Nepalese peacekeepers were killed and several were injured when a shell fired by the Israeli military hit a United Nations facility in southern Syria on Wednesday. UN peacekeeping chief Jean-Pierre Lacroix said the peacekeepers were members of the UN Disengagement Observer Force, which is deployed in the buffer zone in the Israeli-occupied Golan Heights. The Israeli military confirmed that an artillery shell fired during a military operation in the security zone in southern Syria had "inadvertently" struck a UN facility, but did not give any details of casualties. "I want to express my profound sorrow and my deep condolences to the families and colleagues of the two Nepalese peacekeepers were killed early this morning when their position in the Golan was struck by fire from the Israeli Defense Forces," UN Secretary-General Antonio Guterres said in a statement. Syria "condemns, in the strongest terms, the targeting by Israeli occupation forces of a position belonging to the UNDOF near Mount Hermon in the south of the country," the Syrian foreign ministry said in a statement. The attack was "a flagrant violation of international law and a blatant assault on the sanctity of United Nations premises and the safety of their personnel," it said. Since the fall of longtime Syrian leader Bashar al-Assad in December 2024, Israel has established a de facto security zone in southern Syria, where its forces regularly conduct patrols, set up checkpoints and carry out searches and raids in villages. Syria has repeatedly called on Israel's military to withdraw to the buffer zone separating Syria from the Israeli-occupied Golan Heights. Israel has cited security concerns to justify its military operations inside Syria. The Israeli military expressed regret over what it said was an unintended strike, while Israeli Prime Minister Gadi Eisenkot ordered an investigation into the incident. It said several of the injured personnel were receiving medical treatment at hospitals in Israel after they were evacuated into Israeli territory following the attack. It said later on Wednesday that an initial inquiry determined that a reserve artillery battery operating under a brigade fired a shell that "deviated from its intended target and struck the UN post". It did not give details on the target. UNDOF was established in 1974 to supervise the disengagement of Israeli and Syrian forces, maintain the ceasefire and monitor the area of separation and the ceasefire line between the two countries. Nepal is the largest contributor among the 13 countries providing troops to the force, with more than 240 uniformed personnel. Israeli Foreign Minister Yair Lapid called his Nepalese counterpart to express his condolences to the families of those killed, a ministry statement said. Israel's ambassador to the United Nations, Danny Danon, also expressed regret over the incident, saying Israel was working with UN officials to assist with medical treatment and evacuation efforts. The European Union said it welcomed Israel’s announcement of an investigation into the death of the UN peacekeepers. "The EU takes note of the acknowledgment by the Israeli government that the shelling of a UN facility was accidental. We welcome that the Israeli government has ordered a full investigation into the incident," spokesman Anouar El Anouni posted online, adding the bloc was "saddened" by the deaths. (Agencies)
+
+Edited by Cecil Wong
+
+
+---
+### US stocks rally, powered by tech shares
+
+*2026-12-17 06:30*
+
+added by RTHK
+
+US stocks rally, powered by tech shares
+
+2026-12-17 HKT 06:30
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881828_1_20261217061119.jpg&q=75" alt="Leading AI names rallied on Wall Street, lifting the Nasdaq 1.5 percent. File photo: Reuters"></div>
+
+Leading AI names rallied on Wall Street, lifting the Nasdaq 1.5 percent. File photo: Reuters
+
+US stocks closed higher on Wednesday, rallying after a choppy start to trading as semiconductor stocks strengthened, while the latest economic data kept expectations intact for an interest-rate hike from the Federal Reserve next month. The S&P 500 technology index climbed 2.5 percent, the strongest advance of the 11 major S&P sectors, buoyed by gains in semiconductor stocks. Micron Technology jumped 7.9 percent after signing an US$8.5 billion deal with Apple to produce US-made memory chips. Tech also got a lift from media reports that US leader Donald Trump told President Xi Jinping on Tuesday that the US was willing to export more chips to China. The Philadelphia semiconductor index shot up 6 percent. Nvidia closed 3.4 percent higher after alternating between gains and losses in the initial stages of trading. The Dow Jones Industrial Average rose 202.91 points, or 0.4 percent, to 47,916.42, the S&P 500 gained 80.61 points, or 1.2 percent, to 6,974.07 and the Nasdaq Composite gained 342.07 points, or 1.5 percent, to 23,448.50. The gains were the biggest for the S&P 500 and Nasdaq since November 27. Equity markets have been pressured in recent weeks, with risk appetite dented by concerns about the AI trade and expectations the Fed will hike rates more to fight nagging inflation. Nvidia has retreated about 50 percent from its October record closing high, while the Dow on Tuesday closed below its end-2025 level for the first time this year. The S&P 500 and Nasdaq are barely above breakeven on the year. The outlook for the tech sector has also been clouded by greater scrutiny by US lawmakers of Nvidia's compliance with export controls following revelations of CEO Jensen Huang's multiple affairs. Concerns about a slowing economy have pushed Treasury yields lower, with parts of the yield curve recently inverting and pressuring bank stocks. "It is a bottoming process. What we don't know is whether more news is going to come out that sends it down again," said Tim Ghriskey, senior portfolio strategist at Ingalls & Snyder in New York. "There's certainly tax-loss selling by individual investors here, but institutions are sitting there licking their chops at a lot of these names. Institutions are sitting there waiting, waiting for the bottom here, and maybe we've seen it today." On the economic front, US retail sales were unchanged in November, in line with expectations, while S&P Global's surveys showed US business activity expanded at a slower pace in December. On Tuesday, Goldman Sachs moved up its call for the final rate hike of the current cycle to January from March, after New York Fed President John Williams suggested the central bank was less likely to maintain a gradual pace of tightening. On Wednesday, the Fed's Vice Chair for Supervision Michelle Bowman said incoming data will shape her view on the central bank's future approach to interest rates. Traders are pricing in an 82.7 percent chance for a rate hike of at least 25 basis points at the Fed's January meeting, according to CME FedWatch, up from 74.1 percent a week ago. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
 ### Russia, Ukraine continue largest prisoner swap yet
 
 *2026-12-16 22:26*
@@ -951,41 +991,3 @@ China's industrial output maintains growth for 2026
 China's industrial output increased by 5.2 percent year-on-year in the first 11 months of 2026, official data showed on Tuesday. Industrial output expanded 4.6 percent in November year on year, or 0.31 percent month on month, National Bureau of Statistics (NBS) data showed. The NBS also said the country's total retail sales of goods and services increased by 2.5 percent year-on-year in the first 11 months of 2026. On a monthly basis, retail sales grew 0.5 percent year-on-year in November, missing analysts' forecasts of 0.8 percent. Declines in fixed-asset investments – a key gauge of capital spending on projects including property development, factory construction and state-funded infrastructure – deepened. The NBS report showed an 8.9 percent year-on-year drop in the January-November period, following an 8.1 percent fall in the year to October. Still, the NBS said the economy "remained stable" in November. "However, it should be noted that the international environment remains complex and severe, and the country's economic transformation and development still face significant challenges," it added. The bureau said "it is essential to prioritise the strategy of expanding domestic demand" and called for "proactive and effective macroeconomic policies". Despite headwinds from geopolitical complexities and trade tensions, the country's economy is expected to grow "around 4.6 percent" this year, according to officials, meeting Beijing's target of a range between 4.5 and five percent growth for the whole of 2026. (Xinhua/AFP)
 
 Edited by Edmond Fong
-
-
----
-### John Lee hails record number of non-local firms in HK
-
-*2026-12-15 11:24*
-
-added by RTHK
-
-John Lee hails record number of non-local firms in HK
-
-2026-12-15 HKT 11:24
-
-Chief Executive John Lee on Tuesday announced that the number of companies with parent corporations outside of Hong Kong had reached a record 11,810 this year, up 740, or seven percent, from last year. It marked the third consecutive year of record highs and above the four to five percent annual growth target set in the SAR's first five-year plan. Lee said companies from both advanced and emerging economies increased, with firms from the Middle East up 19 percent, Singapore up more than 14 percent, Australia up nearly 10 percent, Switzerland up nine percent, the United States up six percent and Chinese mainland enterprises up 14 percent. Among the top five sectors, information technology services, plus finance and banking saw the biggest rises, up 23 percent and 13 percent respectively, Lee said. He added this provided strong momentum for Hong Kong's work to consolidate its status as an international financial centre and speed up its development as a global innovation and technology hub. He said the number of Hong Kong start-ups also reached a record of more than 5,654, up 433, or eight percent, year on year. "The government's impressive track record in attracting investment shows global investors are continuing to expand their footprint in Hong Kong, with confidence in the city only growing stronger," he said. He added that Hong Kong, under "One Country, Two Systems," enjoyed the advantages of being closely connected to the mainland while open to the world, and served as a safe haven for global capital. Lee said the government published the SAR's first five-year plan in September this year, aligning proactively with the national 15th Five-Year Plan and setting out a blueprint for the region's economic and social development. Under the plan, he said, the government would encourage small and medium enterprises to upgrade and transform, digitalise and adopt emerging technologies through flexible funding, capability building, training and promotion support, strengthening their capabilities in e-commerce operations and brand development. He added the government was working with the Ministry of Commerce and relevant mainland authorities to promote a comprehensive upgrade of Cepa, deepening co-operation in the services sector so that Hong Kong enterprises and professional services could tap the mainland market with more preferential treatment.
-
-Edited by Tony Sabine
-
-
----
-### HK and regional markets see red in Oracle reading
-
-*2026-12-15 11:01*
-
-Asian shares slipped on Tuesday as Oracle's earnings failed to ease concerns about the sustainability of the AI boo...
-
-added by RTHK
-
-HK and regional markets see red in Oracle reading
-
-2026-12-15 HKT 11:01
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881568_1_20261215104007.jpg&q=75" alt="The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters"></div>
-
-The Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050 in Hong Kong on Tuesday. File photo: Reuters
-
-Asian shares slipped on Tuesday as Oracle's earnings failed to ease concerns about the sustainability of the AI boom, which knocked Nvidia and Wall Street overnight, while the dollar and US Treasuries gained as investors sought safety. In Hong Kong, the benchmark Hang Seng Index opened down 282 points, or 1.26 percent, at 22,050. The tech index fell 52 points, or 1.44 percent, to 3,580 while the China enterprises index was 77 points, or 1.02 percent, lower at 7,510. On the mainland, the Shanghai Composite Index opened down 17 points, or 0.47 percent, at 3,615. The Shenzhen Component Index slipped 58 points, or 0.54 percent, to 10,690 while the ChiNext Index fell 14 points, or 0.64 percent, at 2,307. In Tokyo, the Nikkei opened 320 points, or 0.54 percent, at 58,363, with losses widening to 597 points at one stage before lunch as the 225 benchmark was weighed down by losses at chip-testing equipment maker Advantest, chip-making tool manufacturer Tokyo Electron and silicon-wafer maker Shin-Etsu Chemical. In Seoul, the Kospi slipped 26 points, or 0.5 percent, to open at 5,105 and plunged soon after that to be 176 points down at one stage before noon, with market heavyweight SK Hynix down nearly three percent. The slip in regional market openings came as AI jitters returned to Wall Street overnight with Nvidia shares falling 3.1 percent to drag the S&P 500 into the red, as worries over export violations grew ahead of US Commerce Secretary Howard Lutnick's senate testimony on Thursday about China's access to top AI chips. Meanwhile, cloud service provider Oracle reported second-quarter revenue that topped estimates, but said its contracted backlog fell after new US rules on remote access to advanced AI chips. "Oracle results beat but AI-trade bearishness may be hard to shake," said Kyle Rodda, senior financial market analyst at Capital.com. "Market participants remain anxious about the AI trade and the risk the boom could be turning into some sort of a bust that drags down the rest of the economy with it." The safe-haven dollar and US Treasuries continued to draw demand as stocks struggled. Investors will focus on producer price data for November, due to be released later on Tuesday, for more signs of whether price pressures are worsening. The greenback pushed to fresh peaks against major peers on Tuesday, with the yen hovering near its four-month trough of 161.915 per dollar. The two-year US Treasury note yield, which typically moves in step with Fed interest rate expectations, was on track for a fifth session of decline at 4.7274 percent. The yield on benchmark US 10-year notes dipped to 4.8552 percent. On the geopolitical front, President Xi Jinping said at the G20 summit in Florida that protectionism hurts jobs and competitiveness while his US counterpart, Donald Trump, extolled his tariff campaign as driving new investment and growth in the United States. (Agencies)
-
-Edited by Tony Sabine

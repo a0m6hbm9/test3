@@ -1,3 +1,13 @@
+### Defence spending $1.35m a month on GLP-1 drugs used for weight loss
+
+*2026-12-16 22:28｜Laura Lavelle*
+
+A source familiar with the defence medical system told the ABC around 90 per cent of prescriptions would be for weight loss and conditions associated with obesity.
+
+標籤：Defence Forces、Diet and Nutrition
+
+
+---
 ### Grandfather assaulted by teenagers over cigarettes and beer
 
 *2026-12-16 21:59｜Esse Deves*
@@ -112,7 +122,7 @@ The supermarket chief executive says the data leak did include dates of birth. F
 
 *2026-12-16 19:53｜Abbey Halter*
 
-There have been 16 confirmed cases in Mornington Island and Doomadgee, but health authorities fear there are likely more as they administer mass vaccinations.
+There have been nine confirmed cases in Mornington Island and Doomadgee, but health authorities fear there are likely more as they administer mass vaccinations.
 
 標籤：Public Health
 
@@ -235,13 +245,3 @@ The Australian Childhood Foundation has urged parents to educate themselves abou
 The ABC travels to the Al Shaab camp on the outskirts of Aden, where 180 displaced families face grave threats in a nation gripped by more than a decade of civil war.
 
 標籤：War、Foreign Aid、Refugees
-
-
----
-### US, Saudi interests circling major Australian gas producer sparks concern
-
-*2026-12-16 18:00｜Daniel Mercer*
-
-A US-based firm has just become the majority shareholder of Santos, one of Australia's largest oil and gas companies, prompting warnings that the takeover may not be in the nation's interest.
-
-標籤：Energy Industry、Oil and Gas、Foreign Affairs

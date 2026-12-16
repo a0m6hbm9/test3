@@ -1,3 +1,13 @@
+### France's top court rejects Marine Le Pen appeal in embezzlement case
+
+*2026-12-16 22:42*
+
+The decision is a setback for the far-right presidential front-runner ahead of next year's election. Le Pen wants her conviction last year over a fake jobs scam in the European Parliament overturned.
+
+標籤：News
+
+
+---
 ### Ukraine wants to boost mobilization despite war fatigue
 
 *2026-12-16 20:36*
@@ -183,16 +193,6 @@ Never before has so much cocaine been produced, consumed and seized worldwide. E
 *2026-12-16 05:47*
 
 Pretti's killing prompted a nationwide outcry. He was one of several people killed by immigration and border patrol agents during President Trump's "Operation Metro Surge."
-
-標籤：News
-
-
----
-### Cuba to grant presidential pardon to more than 700 prisoners
-
-*2026-12-16 04:25*
-
-The Cuban government has not specified if political prisoners are among the people who will be released early.
 
 標籤：News
 

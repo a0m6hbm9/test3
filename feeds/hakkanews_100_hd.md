@@ -1364,19 +1364,19 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-12-02 18:02｜簡琬真*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-02-12.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-12.webp&q=75"></div>
 
 【客庄中心／綜合報導】花蓮人運動新去處！在花蓮市區斥資3億所建造的花蓮縣全民運動館，日前迎來開幕營運，全館為地上4層樓建築，設有溫水游泳池、體適能中心、幼兒空間、韻律教室、銀髮族與身心障礙者友善健身器材等，收費方式為泳池全票每次110元，體適能中心全票每小時60元等，營業時間也從今（2）起正式改為早上6時至晚間20時止。
 
 花蓮縣全民運動館為昔日「花蓮復健游泳池」重建而成，全館地上4層樓建築，館內1樓設有溫水游泳池，以計次收費，全票110元、學生票77元、幼兒票及優待票皆55元，並提供SPA池、蒸氣室及烤箱等設施，讓民眾在運動之餘也能放鬆身心；2樓為行政區辦公室。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-02-1110.webp?w=1200&ssl=1&quality=75" alt="花蓮縣全民運動館1樓溫水游泳池，入場全票為110元。運動部提供"></div><p align="center"><em>花蓮縣全民運動館1樓溫水游泳池，入場全票為110元。運動部提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-1110.webp&q=75" alt="花蓮縣全民運動館1樓溫水游泳池，入場全票為110元。運動部提供"></div><p align="center"><em>花蓮縣全民運動館1樓溫水游泳池，入場全票為110元。運動部提供</em></p>
 
 3樓體適能中心配備心肺有氧及肌力訓練器材，包括跑步機、滑步機、自由重量訓練區及固定式阻力器材，並特別規劃銀髮族與身心障礙者友善健身器材，該區以小時計費，全票60元、優待票30元；另設有身體組成檢測儀器與血壓機，以每次200元收費提供健康監測。
 
 此外，花蓮縣65歲以上縣民、55歲以上原住民及低收入戶縣民，可憑證免費使用游泳池（含）SPA 池、烤箱、蒸氣室及體適能中心。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-02-360.webp?w=1200&ssl=1&quality=75" alt="花蓮縣全民運動館3樓體適能中心，全票每小時60元。運動部提供"></div><p align="center"><em>花蓮縣全民運動館3樓體適能中心，全票每小時60元。運動部提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-360.webp&q=75" alt="花蓮縣全民運動館3樓體適能中心，全票每小時60元。運動部提供"></div><p align="center"><em>花蓮縣全民運動館3樓體適能中心，全票每小時60元。運動部提供</em></p>
 
 4樓教室空間，設有幼兒體能活動空間、有氧、瑜珈及韻律等多元團體課程，更引進專業醫療級皮拉提斯核心床（Reformer）及挪威紅繩（Redcord）懸吊訓練系統，結合專業指導，提供一對一及小班制課程，針對體態雕塑、深層核心肌群訓練、產後恢復及運動復健等不同需求，另未排課時段提供桌球使用，滿足不同年齡層及族群的運動需求。
 
@@ -1656,7 +1656,7 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-12-10 15:31｜蔡依璇*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-117923.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75"></div>
 
 【生活中心／綜合報導】內政部統計，截至今年11月底，台灣人口數為2319萬7511人，總人口數較10月減少6489人，人口連續35個月負成長；11月新生兒為7923人，較10月減少112人，今年1至11月的新生兒共8萬5404人。
 
@@ -2046,17 +2046,17 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2025-03-18 14:56｜更新：2026-12-15 12:26｜蔡依璇*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2025/03/2025-03-18-10-3.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-18-10-3.webp&q=75"></div>
 
 【蔡依璇、李宥妍、洪藝晅／新竹報導】在「浪漫台三線」上的新竹縣新埔鎮，居民九成是客家人，當地除了客庄最知名的各式粄條外，從興建於1897年、鎮上最古老的「第一公有零售市場」步行約5分鐘，位於新埔國小旁，坐落著一間開業至今近120年的「錦興豆腐店」。
 
 《客新聞》記者冒著小雨，一走進豆腐店，濃郁豆香撲鼻而來。小小的店面乾淨明亮，寒意瞬間被熱氣蒸騰的鍋爐驅散。只見10幾名員工忙進忙出。早上約10點半左右，架上豆腐幾乎完售，櫃台人員充滿朝氣地招呼著絡繹不絕的客人。
 
-<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1249.webp?w=1200&ssl=1&quality=75" alt="店內環境明亮，員工忙碌著。洪藝晅攝"></div><p align="center"><em>店內環境明亮，員工忙碌著。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1249.webp&q=75" alt="店內環境明亮，員工忙碌著。洪藝晅攝"></div><p align="center"><em>店內環境明亮，員工忙碌著。洪藝晅攝</em></p>
 
 錦興豆腐店 店內環境明亮，員工忙碌著。洪藝晅攝
 
-<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1253.webp?w=1200&ssl=1&quality=75" alt="豆腐9格為30元。洪藝晅攝"></div><p align="center"><em>豆腐9格為30元。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1253.webp&q=75" alt="豆腐9格為30元。洪藝晅攝"></div><p align="center"><em>豆腐9格為30元。洪藝晅攝</em></p>
 
 錦興豆腐店 豆腐9格為30元。洪藝晅攝
 
@@ -2064,11 +2064,11 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 「他們家豆腐吃起來比較紮實，豆漿味道也特別濃。」特地從龍潭來的顧客鍾淑嬌說，他和家人吃這家的豆腐好多年了，只要想吃的時候，就會開車來買，再順便到附近的義民廟和吊橋走走。
 
-<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1245.webp?w=1200&ssl=1&quality=75" alt="顧客鍾淑嬌是豆腐店的常客。洪藝晅攝"></div><p align="center"><em>顧客鍾淑嬌是豆腐店的常客。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1245.webp&q=75" alt="顧客鍾淑嬌是豆腐店的常客。洪藝晅攝"></div><p align="center"><em>顧客鍾淑嬌是豆腐店的常客。洪藝晅攝</em></p>
 
 錦興豆腐店 顧客鍾淑嬌是豆腐店的常客。洪藝晅攝
 
-<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1255.webp?w=1200&ssl=1&quality=75" alt="顧客特別從龍潭前來豆腐店，買了一大箱。洪藝晅攝"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1255.webp&q=75" alt="顧客特別從龍潭前來豆腐店，買了一大箱。洪藝晅攝"></div>
 
 錦興豆腐店 顧客特別從龍潭前來豆腐店，買了一大箱。洪藝晅攝
 
@@ -2076,11 +2076,11 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 《客新聞》記者品嘗加入黑糖薑汁的豆花，入口質地綿密、軟嫩地恰到好處，微微的粉感中，吃得到濃郁豆香，搭配甜而不膩的黑糖薑汁，滑順好入喉，讓人忍不住一杓接一杓，吃完口齒留有天然豆香。一大碗純豆花只要25元，顧客買回家可依照自身喜好調味。店員推薦加入豆漿、花生牛奶、黑糖水、薑汁或八寶粥。冬季一天做100碗；夏季一天做250碗。
 
-<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1248.webp?w=1200&ssl=1&quality=75" alt="加入黑糖薑汁的豆花軟嫩香濃。洪藝晅攝"></div><p align="center"><em>加入黑糖薑汁的豆花軟嫩香濃。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1248.webp&q=75" alt="加入黑糖薑汁的豆花軟嫩香濃。洪藝晅攝"></div><p align="center"><em>加入黑糖薑汁的豆花軟嫩香濃。洪藝晅攝</em></p>
 
 錦興豆腐店 加入黑糖薑汁的豆花軟嫩香濃。洪藝晅攝
 
-<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1246.webp?w=1200&ssl=1&quality=75" alt="老闆在豆花上加入薑汁。洪藝晅攝"></div><p align="center"><em>老闆在豆花上加入薑汁。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1246.webp&q=75" alt="老闆在豆花上加入薑汁。洪藝晅攝"></div><p align="center"><em>老闆在豆花上加入薑汁。洪藝晅攝</em></p>
 
 錦興豆腐店 老闆在豆花上加入薑汁。洪藝晅攝
 
@@ -2088,29 +2088,29 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 詹統森說，店內最熱銷的是豆腐、豆漿；其次是豆花、豆腐乳。豆腐平日一天要做80板、假日做100板。豆漿只賣無糖口味，顧客可依自身習慣，添加砂糖或蜂蜜。豆腐乳則有原味與辣味。
 
-<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1236.webp?w=1200&ssl=1&quality=75" alt="第四代老闆詹統森熱情分享開店故事。洪藝晅攝"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1236.webp&q=75" alt="第四代老闆詹統森熱情分享開店故事。洪藝晅攝"></div>
 
 錦興豆腐店 第四代老闆詹統森熱情分享開店故事。洪藝晅攝
 
 第四代老闆詹統森熱情分享開店故事。洪藝晅攝
 
-<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1243.webp?w=1200&ssl=1&quality=75" alt="店內員工用模具壓製豆腐。洪藝晅攝"></div><p align="center"><em>店內員工用模具壓製豆腐。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1243.webp&q=75" alt="店內員工用模具壓製豆腐。洪藝晅攝"></div><p align="center"><em>店內員工用模具壓製豆腐。洪藝晅攝</em></p>
 
 錦興豆腐店 店內員工用模具壓製豆腐。洪藝晅攝
 
 看著十分吸睛的，還有一塊塊堆疊擺放、如磚塊般赭紅色的紅豆干。詹統森說，白豆干適合煎；紅豆干適合炒，傳統美食客家小炒就是用這種紅豆干。兩者口感差異，來自重壓的時間不同，白豆干壓15到20分；紅豆干壓20到30分，且紅豆干會另外用焦糖熬煮20分鐘，直至染上磚紅色。
 
-<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1234.webp?w=1200&ssl=1&quality=75" alt="紅豆干適合以炒入菜。洪藝晅攝"></div><p align="center"><em>紅豆干適合以炒入菜。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1234.webp&q=75" alt="紅豆干適合以炒入菜。洪藝晅攝"></div><p align="center"><em>紅豆干適合以炒入菜。洪藝晅攝</em></p>
 
 錦興豆腐店 紅豆干適合以炒入菜。洪藝晅攝
 
-<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1235.webp?w=1200&ssl=1&quality=75" alt="白豆干適合以煎的方式烹調。洪藝晅攝"></div><p align="center"><em>白豆干適合以煎的方式烹調。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1235.webp&q=75" alt="白豆干適合以煎的方式烹調。洪藝晅攝"></div><p align="center"><em>白豆干適合以煎的方式烹調。洪藝晅攝</em></p>
 
 錦興豆腐店 白豆干適合以煎的方式烹調。洪藝晅攝
 
 豆腐乳則要先將豆腐壓出水分，經過新竹九降風自然風乾，清洗並蒸過，再加入鹽巴發酵兩個月。店內員工依照流程，按部就班地把一顆顆小小的黃豆，變成美味又健康的豆類製品。
 
-<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1238.webp?w=1200&ssl=1&quality=75" alt="豆腐乳有分辣味和原味，一罐180元。洪藝晅攝"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1238.webp&q=75" alt="豆腐乳有分辣味和原味，一罐180元。洪藝晅攝"></div>
 
 錦興豆腐店 豆腐乳有分辣味和原味，一罐180元。洪藝晅攝
 
@@ -2118,23 +2118,23 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 「最重要的是品質好的黃豆、水質以及石膏粉的比例。」詹統森說，他只用加拿大的非基改黃豆，一天需要用350到400斤。比例以豆花來說，氣溫冷熱和溼度高低，都會影響添加石膏粉的量，因此沒有一定的公式，全憑詹統森從小身在豆腐之家、刻在身體裡的經驗，也是老店歷久彌新的最大關鍵。
 
-<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1254.webp?w=1200&ssl=1&quality=75" alt="老闆堅持用加拿大的非基改黃豆。洪藝晅攝"></div><p align="center"><em>老闆堅持用加拿大的非基改黃豆。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1254.webp&q=75" alt="老闆堅持用加拿大的非基改黃豆。洪藝晅攝"></div><p align="center"><em>老闆堅持用加拿大的非基改黃豆。洪藝晅攝</em></p>
 
 錦興豆腐店 老闆堅持用加拿大的非基改黃豆。洪藝晅攝
 
-<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1241.webp?w=1200&ssl=1&quality=75" alt="員工細心照料每一板豆腐。洪藝晅攝"></div><p align="center"><em>員工細心照料每一板豆腐。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1241.webp&q=75" alt="員工細心照料每一板豆腐。洪藝晅攝"></div><p align="center"><em>員工細心照料每一板豆腐。洪藝晅攝</em></p>
 
 錦興豆腐店 員工細心照料每一板豆腐。洪藝晅攝
 
 已經做10幾年的老員工表示，來這邊工作後，每天都吃自家豆腐，「因為實際參與製作過程，知道很有料、很乾淨、而且沒有防腐劑。」他喜歡豆腐沾醬油膏或煮蔬菜湯，「這樣最能吃出食材純粹的味道。」平日顧客以在地人居多，假日會有許多外地人慕名而來。
 
-<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1251.webp?w=1200&ssl=1&quality=75" alt="店內員工分享自家豆腐的美味吃法。洪藝晅攝"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1251.webp&q=75" alt="店內員工分享自家豆腐的美味吃法。洪藝晅攝"></div>
 
 錦興豆腐店 店內員工分享自家豆腐的美味吃法。洪藝晅攝
 
 店內員工分享自家豆腐的美味吃法。洪藝晅攝
 
-<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-18-errrrr-1240.webp?w=1200&ssl=1&quality=75" alt="豆腐壓製後過濾出豆渣。洪藝晅攝"></div><p align="center"><em>豆腐壓製後過濾出豆渣。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-18-errrrr-1240.webp&q=75" alt="豆腐壓製後過濾出豆渣。洪藝晅攝"></div><p align="center"><em>豆腐壓製後過濾出豆渣。洪藝晅攝</em></p>
 
 錦興豆腐店 豆腐壓製後過濾出豆渣。洪藝晅攝
 
@@ -2222,29 +2222,29 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-10-20 15:48｜洪藝晅*
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-20-file-1792482476.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75"></div>
 
 【洪藝晅、鍾惠欣／屏東報導】「在台灣的時間，比在我的家鄉還更久。」一邊擀著麵團，一邊道出落地生根近三十年的南國歲月。54歲、來自中國廣東梅縣的丘瑞平是「阿萍早餐店」的老闆，來買早餐的顧客不分男女老少，總是熟悉地喊她一聲「阿萍」。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2142.webp?w=1200&ssl=1&quality=75" alt="54歲、來自中國廣東梅縣的丘瑞平是「阿萍早餐店」的老闆，來買早餐的顧客，不分男女老少，總是熟悉地喊她一聲「阿萍」。洪藝晅攝"></div><p align="center"><em>54歲、來自中國廣東梅縣的丘瑞平是「阿萍早餐店」的老闆，來買早餐的顧客，不分男女老少，總是熟悉地喊她一聲「阿萍」。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2142.webp&q=75" alt="54歲、來自中國廣東梅縣的丘瑞平是「阿萍早餐店」的老闆，來買早餐的顧客，不分男女老少，總是熟悉地喊她一聲「阿萍」。洪藝晅攝"></div><p align="center"><em>54歲、來自中國廣東梅縣的丘瑞平是「阿萍早餐店」的老闆，來買早餐的顧客，不分男女老少，總是熟悉地喊她一聲「阿萍」。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2149.webp?w=1200&ssl=1&quality=75" alt="「在台灣的時間，比在我的家鄉還更久。」丘瑞平一邊擀著麵團，一邊道出落地生根近三十年的南國歲月。洪藝晅攝"></div><p align="center"><em>「在台灣的時間，比在我的家鄉還更久。」丘瑞平一邊擀著麵團，一邊道出落地生根近三十年的南國歲月。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2149.webp&q=75" alt="「在台灣的時間，比在我的家鄉還更久。」丘瑞平一邊擀著麵團，一邊道出落地生根近三十年的南國歲月。洪藝晅攝"></div><p align="center"><em>「在台灣的時間，比在我的家鄉還更久。」丘瑞平一邊擀著麵團，一邊道出落地生根近三十年的南國歲月。洪藝晅攝</em></p>
 
 從屏東內埔的鬧區主街彎入小巷，一眼就能望見顯眼的黃紅招牌，這家專做中式早點的傳統味，在內埔數十家早餐店的激烈競爭下，依舊殺出一條血路，平日早晨店面停滿機車，點餐人潮也從未停歇。
 
 店內必吃招牌「蛋餅」一口咬下滿是酥脆，反覆咀嚼後帶出自然麵香，那是撒上翠綠蔥花後多次揉製的用心，至於餡料，阿萍姐豪邁地說：「想加什麼就加什麼」，玉米、肉鬆、培根、起司擇你所愛。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2151.webp?w=1200&ssl=1&quality=75" alt="這家專做中式早點的傳統味，在內埔數十家早餐店的激烈競爭下，依舊殺出一條血路，平日早晨店面停滿機車。洪藝晅攝"></div><p align="center"><em>這家專做中式早點的傳統味，在內埔數十家早餐店的激烈競爭下，依舊殺出一條血路，平日早晨店面停滿機車。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2151.webp&q=75" alt="這家專做中式早點的傳統味，在內埔數十家早餐店的激烈競爭下，依舊殺出一條血路，平日早晨店面停滿機車。洪藝晅攝"></div><p align="center"><em>這家專做中式早點的傳統味，在內埔數十家早餐店的激烈競爭下，依舊殺出一條血路，平日早晨店面停滿機車。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2138.webp?w=1200&ssl=1&quality=75" alt="阿萍早餐店主打傳統中式早點，堅持各個品項新鮮現做。洪藝晅攝"></div><p align="center"><em>阿萍早餐店主打傳統中式早點，堅持各個品項新鮮現做。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2138.webp&q=75" alt="阿萍早餐店主打傳統中式早點，堅持各個品項新鮮現做。洪藝晅攝"></div><p align="center"><em>阿萍早餐店主打傳統中式早點，堅持各個品項新鮮現做。洪藝晅攝</em></p>
 
 待客之道「賣早餐要有活力」 客語串起家的歸屬感
 
 打通兩棟透天厝的四公尺面寬，有別於傳統早餐店的悶熱與忙亂，阿萍姐的店面通透又開闊。包含阿萍姐在內，負責包料、出餐、結帳的娘子軍共有三位——兩位新住民、一位內埔在地人。穿著果綠色POLO排汗衫的她們，總是充滿活力、笑臉迎人，「我覺得精神很重要，客人上班已經很累，我們賣早餐的更要有活力。」這是阿萍姐一路走來堅持的待客之道。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-19-gma36-2157.webp?w=1200&ssl=1&quality=75" alt="打通兩棟透天厝的四公尺面寬，有別於傳統早餐店的悶熱與忙亂，阿萍姐的店面通透又開闊。洪藝晅攝"></div><p align="center"><em>打通兩棟透天厝的四公尺面寬，有別於傳統早餐店的悶熱與忙亂，阿萍姐的店面通透又開闊。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-19-gma36-2157.webp&q=75" alt="打通兩棟透天厝的四公尺面寬，有別於傳統早餐店的悶熱與忙亂，阿萍姐的店面通透又開闊。洪藝晅攝"></div><p align="center"><em>打通兩棟透天厝的四公尺面寬，有別於傳統早餐店的悶熱與忙亂，阿萍姐的店面通透又開闊。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2148.webp?w=1200&ssl=1&quality=75" alt="「我覺得精神很重要，客人上班已經很累，我們賣早餐的更要有活力。」這是阿萍姐一路走來堅持的待客之道。洪藝晅攝"></div><p align="center"><em>「我覺得精神很重要，客人上班已經很累，我們賣早餐的更要有活力。」這是阿萍姐一路走來堅持的待客之道。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2148.webp&q=75" alt="「我覺得精神很重要，客人上班已經很累，我們賣早餐的更要有活力。」這是阿萍姐一路走來堅持的待客之道。洪藝晅攝"></div><p align="center"><em>「我覺得精神很重要，客人上班已經很累，我們賣早餐的更要有活力。」這是阿萍姐一路走來堅持的待客之道。洪藝晅攝</em></p>
 
 廣東梅縣到屏東內埔，直線距離480公里，兩地隔海相望。
 
@@ -2252,53 +2252,53 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 相似的母語，也讓她對內埔多了一層，如家一般的歸屬感。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-19-gma36-2165.webp?w=1200&ssl=1&quality=75" alt="在梅縣本就說著客家話的阿萍姐，來到屏東也能順利地和在地人溝通。鍾惠欣"></div><p align="center"><em>在梅縣本就說著客家話的阿萍姐，來到屏東也能順利地和在地人溝通。鍾惠欣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-19-gma36-2165.webp&q=75" alt="在梅縣本就說著客家話的阿萍姐，來到屏東也能順利地和在地人溝通。鍾惠欣"></div><p align="center"><em>在梅縣本就說著客家話的阿萍姐，來到屏東也能順利地和在地人溝通。鍾惠欣</em></p>
 
 從隻身一人到貴人相助 街坊、顧客成了堅實依靠
 
 「想過自己會來台灣嗎？」記者好奇問道，阿萍姐思索一番說了句：「就好像是緣分吧！好像命中注定就是要來台灣的，不過我很喜歡這邊。」點出溫暖的氣候、香甜的蓮霧，都是喜歡台灣的原因；但是除了這些，更重要的還有「人」，阿萍姐直言自己十分幸運，「在台灣遇到很多貴人。」
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2134.webp?w=1200&ssl=1&quality=75" alt="現點現包的「韭菜盒子」也是熱門品項，新鮮的韭菜香氣撲鼻。洪藝晅攝"></div><p align="center"><em>現點現包的「韭菜盒子」也是熱門品項，新鮮的韭菜香氣撲鼻。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2134.webp&q=75" alt="現點現包的「韭菜盒子」也是熱門品項，新鮮的韭菜香氣撲鼻。洪藝晅攝"></div><p align="center"><em>現點現包的「韭菜盒子」也是熱門品項，新鮮的韭菜香氣撲鼻。洪藝晅攝</em></p>
 
 當初隻身一人遠嫁來台，推著小餐車賣早餐，身邊沒有半個熟識的親友，阿萍姐說：「這是我自己選的啊，再苦我也不敢講，怕家人擔心。」每當遇到難過與挫折，也只能自己默默吞下，阿萍姐微笑緩緩道出昔日艱辛：「以前每天都哭啊，哭了快10年哦！ 」
 
 熬過無人熟知的艱辛、撐過了疫情寒冬，如今的「阿萍早餐店」已是在地人、觀光客必訪的巷口美食，透過一個個客人的好評與網路分享，更多人慕名前來；好心的房東主動提供更寬敞的店面，讓她無需再推著笨重的小攤車，有時客人的機車暫停到隔壁住家，鄰居們也都友善體諒，就連身旁的工作夥伴，也都是從熟客一路相挺成好友。「我好像跟這個地方很有緣。」語畢，阿萍姐默默地拿起衛生紙擦拭淚光，這一刻，滿是對這片土地和身邊貴人的深深感謝。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-19-gma36-2161.webp?w=1200&ssl=1&quality=75" alt="阿萍姐默默地拿起衛生紙擦拭淚光，這一刻，滿是對這片土地和身邊貴人的深深感謝。鍾惠欣攝"></div><p align="center"><em>阿萍姐默默地拿起衛生紙擦拭淚光，這一刻，滿是對這片土地和身邊貴人的深深感謝。鍾惠欣攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-19-gma36-2161.webp&q=75" alt="阿萍姐默默地拿起衛生紙擦拭淚光，這一刻，滿是對這片土地和身邊貴人的深深感謝。鍾惠欣攝"></div><p align="center"><em>阿萍姐默默地拿起衛生紙擦拭淚光，這一刻，滿是對這片土地和身邊貴人的深深感謝。鍾惠欣攝</em></p>
 
 而常懷感恩、笑容滿盈的阿萍姐，也讓已離職的員工捨不得離開，除了兩位正職，現場還有兩位沒穿制服的大姐，同樣在內場忙進忙出，她們是住在附近的廖家姐妹，以前也是早餐店的員工，後來因身體因素離開，但和阿萍早已像家人一般，只要有空，還是會自發地來幫忙。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2150.webp?w=1200&ssl=1&quality=75" alt="除了兩位正職，現場還有兩位沒穿制服的大姐，同樣在內場忙進忙出，幫忙包餃子。洪藝晅攝"></div><p align="center"><em>除了兩位正職，現場還有兩位沒穿制服的大姐，同樣在內場忙進忙出，幫忙包餃子。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2150.webp&q=75" alt="除了兩位正職，現場還有兩位沒穿制服的大姐，同樣在內場忙進忙出，幫忙包餃子。洪藝晅攝"></div><p align="center"><em>除了兩位正職，現場還有兩位沒穿制服的大姐，同樣在內場忙進忙出，幫忙包餃子。洪藝晅攝</em></p>
 
 品項、口味逐漸擴充 最費工的「芝麻甜餅」展現真功夫
 
 隨著口碑逐漸累積，為了滿足顧客多元的味蕾，店內的品項也從原味蛋餅、蔥抓餅，逐漸增添新口味，像是肉鬆，就是與內埔市場專門店家配合，「我的肉鬆是有口感、一絲一絲的，不是市售粉粉的。」談起自家料理，阿萍姐總是自信地分享。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2140.webp?w=1200&ssl=1&quality=75" alt="為了滿足顧客多元的味蕾，店內的品項也從原味蛋餅、蔥抓餅，逐漸增添新口味。洪藝晅攝"></div><p align="center"><em>為了滿足顧客多元的味蕾，店內的品項也從原味蛋餅、蔥抓餅，逐漸增添新口味。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2140.webp&q=75" alt="為了滿足顧客多元的味蕾，店內的品項也從原味蛋餅、蔥抓餅，逐漸增添新口味。洪藝晅攝"></div><p align="center"><em>為了滿足顧客多元的味蕾，店內的品項也從原味蛋餅、蔥抓餅，逐漸增添新口味。洪藝晅攝</em></p>
 
 現點現包的「韭菜盒子」與「高麗菜盒子」是熱門品項，韭菜香氣撲鼻、高麗菜脆口清甜；金黃酥脆、肉汁滿溢的「煎餃」也是饕客必點；順應綠竹筍產季推出的「古早味鹹粥」則是季節限定，阿萍姐點出，鹹粥特別選美濃147號香米，才能熬出綿密黏稠感；就連用餐桌上擺放的「客家韭菜醬油」，也都是她用心調製的獨門配方。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2154.webp?w=1200&ssl=1&quality=75" alt="店內必吃招牌「蛋餅」一口咬下滿是酥脆，反覆咀嚼後帶出自然麵香，那是撒上翠綠蔥花後多次揉製的用心。洪藝晅攝"></div><p align="center"><em>店內必吃招牌「蛋餅」一口咬下滿是酥脆，反覆咀嚼後帶出自然麵香，那是撒上翠綠蔥花後多次揉製的用心。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2154.webp&q=75" alt="店內必吃招牌「蛋餅」一口咬下滿是酥脆，反覆咀嚼後帶出自然麵香，那是撒上翠綠蔥花後多次揉製的用心。洪藝晅攝"></div><p align="center"><em>店內必吃招牌「蛋餅」一口咬下滿是酥脆，反覆咀嚼後帶出自然麵香，那是撒上翠綠蔥花後多次揉製的用心。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2139.webp?w=1200&ssl=1&quality=75" alt="現點現包的「韭菜盒子」與「高麗菜盒子」是熱門品項，韭菜香氣撲鼻、高麗菜脆口清甜。洪藝晅攝"></div><p align="center"><em>現點現包的「韭菜盒子」與「高麗菜盒子」是熱門品項，韭菜香氣撲鼻、高麗菜脆口清甜。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2139.webp&q=75" alt="現點現包的「韭菜盒子」與「高麗菜盒子」是熱門品項，韭菜香氣撲鼻、高麗菜脆口清甜。洪藝晅攝"></div><p align="center"><em>現點現包的「韭菜盒子」與「高麗菜盒子」是熱門品項，韭菜香氣撲鼻、高麗菜脆口清甜。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2147.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2147.webp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2135.webp?w=1200&ssl=1&quality=75" alt="用餐桌上擺放的「客家韭菜醬油」，也是阿萍姐用心調製的獨門配方。洪藝晅攝"></div><p align="center"><em>用餐桌上擺放的「客家韭菜醬油」，也是阿萍姐用心調製的獨門配方。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2135.webp&q=75" alt="用餐桌上擺放的「客家韭菜醬油」，也是阿萍姐用心調製的獨門配方。洪藝晅攝"></div><p align="center"><em>用餐桌上擺放的「客家韭菜醬油」，也是阿萍姐用心調製的獨門配方。洪藝晅攝</em></p>
 
 而所有品項當中，最費工的竟是「芝麻甜餅」，外表看似樸實無華，卻蘊含著真功夫。阿萍姐強調，甜餅要事先打電話預約才能做，由於內餡是黑白芝麻粒、黑糖與二砂的混合糖漿，溫度必須控制得宜，包餡時則要精準，稍微不留神就容易破洞溢出，從擀皮、包餡到掌控煎檯火候，每一步驟都考驗著多年功力，而芝麻甜餅最厲害之處，就在於即便放了兩小時，依舊保有香脆口感。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2137.webp?w=1200&ssl=1&quality=75" alt="而所有品項當中，最費工的竟是「芝麻甜餅」，外表看似樸實無華，卻蘊含著真功夫。洪藝晅攝"></div><p align="center"><em>而所有品項當中，最費工的竟是「芝麻甜餅」，外表看似樸實無華，卻蘊含著真功夫。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2137.webp&q=75" alt="而所有品項當中，最費工的竟是「芝麻甜餅」，外表看似樸實無華，卻蘊含著真功夫。洪藝晅攝"></div><p align="center"><em>而所有品項當中，最費工的竟是「芝麻甜餅」，外表看似樸實無華，卻蘊含著真功夫。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2141.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2141.webp&q=75"></div>
 
 三十年屹立不搖的「用心」 每一口早點都是真誠
 
 這份手作的堅持，也讓每道美味成了每日限量。阿萍姐說：「平日的話（麵皮）大概固定的量是100張，到了假日可能會再多個30張。」一旁的大姐笑喊，如果提早賣完了，有些客人會開玩笑地說：「哇！無面無皮（諧音梗，無麵無皮）了。」這是專屬於客庄的鬧騰聲，也是印證美味最好的證明。
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-19-gma36-2159.webp?w=1200&ssl=1&quality=75" alt="這份手作的堅持，也讓每道美味成了每日限量。平日（麵皮）大概固定的量是100張，售完即打烊。鍾惠欣攝"></div><p align="center"><em>這份手作的堅持，也讓每道美味成了每日限量。平日（麵皮）大概固定的量是100張，售完即打烊。鍾惠欣攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-19-gma36-2159.webp&q=75" alt="這份手作的堅持，也讓每道美味成了每日限量。平日（麵皮）大概固定的量是100張，售完即打烊。鍾惠欣攝"></div><p align="center"><em>這份手作的堅持，也讓每道美味成了每日限量。平日（麵皮）大概固定的量是100張，售完即打烊。鍾惠欣攝</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-gma36-2143.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-gma36-2143.webp&q=75"></div>
 
 「我從民國86年就開始做早餐了。」立足屏東內埔近30年，被問到至今屹立不搖的秘訣，阿萍姐露出招牌笑容說：「用心就好。」簡單四字，處處皆是細節，她強調，顧客都吃得出來，也都能感受到這份真誠，所以從不擔心受到大環境影響。
 

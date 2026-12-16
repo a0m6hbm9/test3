@@ -44,19 +44,9 @@
 ---
 ### 圣诞节农历新年过路费减半·南达：两佳节各享两天优惠
 
-*2026-12-16 15:12*
+*2026-12-16 15:12｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-普通新闻
-
-16/12/2026 03:12 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F700d45801e533a8a46415ff5f2c988295edc8f42efe60&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F700d45801e533a8a46415ff5f2c988295edc8f42efe60&q=75"></div>
 
 （吉隆坡16日马新社讯）配合下周的圣诞节及2027年农历新年，昌明政府同意继续提供50%过路费折扣优惠。
 
@@ -78,11 +68,9 @@
 
 他也提醒大道使用者遵守车速限制、保持安全车距，并在旅途中充分休息。
 
-“出行安全及舒适须时刻摆在首位。”
-
 他希望这项举措能鼓励人民善用学校假期及年终假期，与家人一同度假，进而促进多元种族社会的团结、凝聚力及和谐。
 
-KEYWORDS
+標籤：圣诞节农历新年过路费减半·南达：两佳节各享两天优惠、news malaysia
 
 
 ---

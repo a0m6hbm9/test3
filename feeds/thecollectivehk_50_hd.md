@@ -60,8 +60,6 @@
 
 她透露，在另一宗收費的調解案，一邦給予 5000 港元作為 4 小時調解經費、即平均每小時 1250 元，較市價每小時約 3000 元低近六成，自己是「捱義氣幫手」。她認為，一邦有條件取代坊間良莠不齊的調解中心，但若調解員繼續做義工或「食友情價」，而一邦接案量維持不變，相信難自負盈虧。
 
-<div align="center"><img src="http://web.archive.org/web/20261216115925im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261012-%E7%B0%A1%E6%A8%B8%E6%88%BF%E8%AA%BF%E8%A7%A3%E5%B9%B3%E5%8F%B0-edited-1024x683.jpeg"></div>
-
 繼推出滲漏義務調解服務，一邦今年 10 月推計劃免費調解涉簡樸房的糾紛。有調解員指一邦依賴調解員做「免費勞工」。（一邦相片）
 
 調解員憂一邦營運：「會唔會成為第二個郵局？」
@@ -228,7 +226,7 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261216044753im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261216044753im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：上訴、蔡天鳳案、鄺港智
 
@@ -324,11 +322,7 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 
 潘又質疑，報告以住戶水錶讀數評估用水量，但屋苑水錶用上 40 多年已老化，署方亦沒有派人抄錄所有水錶、僅以水費紀錄估計，水錶與實際用水量未必吻合；又批評水務署於 2025 年 9 月已為屋苑招標購買 1.2 萬個智慧型水錶，以確保用水量準確，惟至今仍未安裝。
 
-<div align="center"><img src="http://web.archive.org/web/20261214131814im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0498-1024x683.jpeg"></div>
-
 潘補充，錦綉花園設有污水濾水廠，2025 年每日平均生活污水為 4,743 立方米，當中不包括雨水，若連同飲用、煮食等估計消耗約 15% 水量，用水量應為近 5,500 立方米，質疑署方聲稱的失水量並不準確。
-
-<div align="center"><img src="http://web.archive.org/web/20261214131814im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0788-1024x683.jpeg"></div>
 
 潘強調，地契列明由水務署興建水管、業主出資，以保證水管符合政府標準，認為署方應根據地契行事；又指由政府招標，會比早前五億元的報價便宜、能「一勞永逸」，居民亦甘心付款。他又質疑，當局曾承諾報告將於今年四月公布，最終卻拖延了十個月，與署方稱漏水情況嚴重有矛盾。
 
@@ -337,8 +331,6 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 錦綉花園失水問題出現多年，水務署 2021 年起要求屋苑解決，管理公司去年完成招標，選出近五億元全面換水管方案，每戶需攤分約 9 至 13 萬元，引發 爭議 ，至宏福苑大火發生後，管理公司指不具備社區共識而煞停工程。
 
 水務署今年年初委託三位獨立專家，包括香港理工大學土地測量及地理空間科學系教授兼副系主任賴緯樂、香港科技大學教授兼香港科技大學（廣州）協理副校長關繼祖、國際管綫專業學會會長黃敬，展開第三方專業調查，他們今年 1 月開始調查、6 月完成實地勘察，至 12 月 8 日發表 報告 。
-
-<div align="center"><img src="http://web.archive.org/web/20261214131814im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0800-1024x683.jpeg"></div>
 
 有不願透露姓名的居民表示，B 段水管工程重鋪路面後，路面變得凹凸不平，雨天亦會有水坑，而新設渠蓋面積較大、位置較密，質量參差，使用不足一年已泛黃生銹，車輛經過也會產生噪音。
 
@@ -410,4 +402,4 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261215192507im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261214060125im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>

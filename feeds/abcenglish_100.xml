@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-16T21:59:51+00:00</updated>
+  <updated>2026-12-16T22:28:49+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/defence-spending-glp1-weight-loss-drugs/107503746</id>
+    <title>Defence spending $1.35m a month on GLP-1 drugs used for weight loss</title>
+    <updated>2026-12-16T22:28:49+00:00</updated>
+    <author>
+      <name>Laura Lavelle</name>
+    </author>
+    <content type="html"><![CDATA[<p>A source familiar with the defence medical system told the ABC around 90 per cent of prescriptions would be for weight loss and conditions associated with obesity.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/defence-spending-glp1-weight-loss-drugs/107503746"/>
+    <summary>A source familiar with the defence medical system told the ABC around 90 per cent of prescriptions would be for weight loss and conditions associated with obesity.</summary>
+    <category term="Defence Forces"/>
+    <category term="Diet and Nutrition"/>
+    <published>2026-12-16T22:28:49+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/pensioner-grandfather-assaulted-broome/107506514</id>
     <title>Grandfather assaulted by teenagers over cigarettes and beer</title>
@@ -180,10 +195,10 @@
     <author>
       <name>Abbey Halter</name>
     </author>
-    <content type="html"><![CDATA[<p>There have been 16 confirmed cases in Mornington Island and Doomadgee, but health authorities fear there are likely more as they administer mass vaccinations.
+    <content type="html"><![CDATA[<p>There have been nine confirmed cases in Mornington Island and Doomadgee, but health authorities fear there are likely more as they administer mass vaccinations.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-17/diphtheria-outbreak-qld-gulf-of-carpentaria/107507330"/>
-    <summary>There have been 16 confirmed cases in Mornington Island and Doomadgee, but health authorities fear there are likely more as they administer mass vaccinations.</summary>
+    <summary>There have been nine confirmed cases in Mornington Island and Doomadgee, but health authorities fear there are likely more as they administer mass vaccinations.</summary>
     <category term="Public Health"/>
     <published>2026-12-16T19:53:23+00:00</published>
   </entry>
@@ -367,22 +382,6 @@
     <category term="War"/>
     <category term="Foreign Aid"/>
     <category term="Refugees"/>
-    <published>2026-12-16T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/domestic-gas-fear-amid-santos-takeover-speculation/107498218</id>
-    <title>US, Saudi interests circling major Australian gas producer sparks concern</title>
-    <updated>2026-12-16T18:00:00+00:00</updated>
-    <author>
-      <name>Daniel Mercer</name>
-    </author>
-    <content type="html"><![CDATA[<p>A US-based firm has just become the majority shareholder of Santos, one of Australia's largest oil and gas companies, prompting warnings that the takeover may not be in the nation's interest.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/domestic-gas-fear-amid-santos-takeover-speculation/107498218"/>
-    <summary>A US-based firm has just become the majority shareholder of Santos, one of Australia's largest oil and gas companies, prompting warnings that the takeover may not be in the nation's interest.</summary>
-    <category term="Energy Industry"/>
-    <category term="Oil and Gas"/>
-    <category term="Foreign Affairs"/>
     <published>2026-12-16T18:00:00+00:00</published>
   </entry>
 </feed>

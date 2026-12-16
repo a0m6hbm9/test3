@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-16T23:45:00+00:00</updated>
+  <updated>2026-12-17T06:35:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -209,6 +209,24 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1272657"/>
     <published>2026-12-14T14:36:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1273683</id>
+    <title>習近平結束訪美  王毅: 中美元首外交成功收官</title>
+    <updated>2026-12-17T06:35:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F86fb0b07639545125ac1f67b44ea395f.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 國家主席習近平結束在美國出席 20國集團領導人峰會，當地週三 (16日) 上午離開邁阿密返回北京。
+</p>
+<p>中共中央政治局委員、外長王毅向隨行記者介紹今次訪問情況，提到美國總統特朗普為習近平舉行峰會期間唯一一場雙邊晚宴，體現對習近平的尊重和中美關係的重視。兩國元首在友好和務實氛圍中，就共同關心的問題深入交換意見，達成新的合作共識。雙方同意保持經貿渠道磋商，解決各自合理關切，擴大互利合作清單，包括在晶片領域開展合作。
+</p>
+<p>王毅稱，邁阿密會晤具有承前啟後的重要意義，實現今年(2026年)中美元首外交成功收官，為明年兩國關係發展打下良好基礎，釋放中美關係繼續保持總體穩定的積極信號，為動盪不安的世界帶來更多信心和希望。 (梁舒婷  歐婉姍)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1273683"/>
+    <published>2026-12-17T06:35:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1273674</id>
@@ -1083,21 +1101,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1273491"/>
     <published>2026-12-16T17:40:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1273494</id>
-    <title>消費爭議仲裁中心1至11月立案40宗</title>
-    <updated>2026-12-16T19:02:09.421731+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6ad4a6ba601b2fe8674518fc76223e7b.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 消費爭議調解及仲裁中心表示，1至 11月共立案 40宗，其中調解案件 12宗、仲裁案件 28宗。理事會主席邱潤華表示，中心 7月推出消費爭議調解及仲裁網上申請服務後，網上申請約佔總數 5成。中心未來會繼續加強宣傳，鼓勵更多市民使用網上服務，進一步提升服務效率和便民水平。
-</p>
-<p>消費爭議調解及仲裁中心理事會召開今年(2026年)度第 2次平常會議，總結年度工作。目前中心已與內地 33個省/市建立線上調解及仲裁合作機制，今年先後與四川省廣安市及廣東省汕尾市消保組織簽署合作協議，建立雙向跨域調解及單向跨域仲裁協作；並與葡萄牙里斯本消費爭議仲裁中心簽署合作協議，建立線上調解及仲裁機制，協議同時覆蓋內地居民，當在里斯本發生消費爭議時，可透過中心作跨域調解或仲裁，標誌澳門跨域消費維權服務延伸至葡語國家，充分發揮 “精準聯繫人”的橋樑作用。 (李惠珊  黃翠婷)<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1273494"/>
-    <published>2026-12-16T17:38:00+00:00</published>
   </entry>
 </feed>

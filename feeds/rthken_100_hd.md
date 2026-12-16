@@ -1,3 +1,43 @@
+### Israeli strike kills four UN peacekeepers in Syria
+
+*2026-12-17 06:39*
+
+added by RTHK
+
+Israeli strike kills four UN peacekeepers in Syria
+
+2026-12-17 HKT 06:39
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881816_1_20261217012745.jpg&q=75" alt="Israeli soldiers helped transport people injured in the shelling to Israel for treatment. Photo: AFP"></div>
+
+Israeli soldiers helped transport people injured in the shelling to Israel for treatment. Photo: AFP
+
+At least four Nepalese peacekeepers were killed and several were injured when a shell fired by the Israeli military hit a United Nations facility in southern Syria on Wednesday. UN peacekeeping chief Jean-Pierre Lacroix said the peacekeepers were members of the UN Disengagement Observer Force, which is deployed in the buffer zone in the Israeli-occupied Golan Heights. The Israeli military confirmed that an artillery shell fired during a military operation in the security zone in southern Syria had "inadvertently" struck a UN facility, but did not give any details of casualties. "I want to express my profound sorrow and my deep condolences to the families and colleagues of the two Nepalese peacekeepers were killed early this morning when their position in the Golan was struck by fire from the Israeli Defense Forces," UN Secretary-General Antonio Guterres said in a statement. Syria "condemns, in the strongest terms, the targeting by Israeli occupation forces of a position belonging to the UNDOF near Mount Hermon in the south of the country," the Syrian foreign ministry said in a statement. The attack was "a flagrant violation of international law and a blatant assault on the sanctity of United Nations premises and the safety of their personnel," it said. Since the fall of longtime Syrian leader Bashar al-Assad in December 2024, Israel has established a de facto security zone in southern Syria, where its forces regularly conduct patrols, set up checkpoints and carry out searches and raids in villages. Syria has repeatedly called on Israel's military to withdraw to the buffer zone separating Syria from the Israeli-occupied Golan Heights. Israel has cited security concerns to justify its military operations inside Syria. The Israeli military expressed regret over what it said was an unintended strike, while Israeli Prime Minister Gadi Eisenkot ordered an investigation into the incident. It said several of the injured personnel were receiving medical treatment at hospitals in Israel after they were evacuated into Israeli territory following the attack. It said later on Wednesday that an initial inquiry determined that a reserve artillery battery operating under a brigade fired a shell that "deviated from its intended target and struck the UN post". It did not give details on the target. UNDOF was established in 1974 to supervise the disengagement of Israeli and Syrian forces, maintain the ceasefire and monitor the area of separation and the ceasefire line between the two countries. Nepal is the largest contributor among the 13 countries providing troops to the force, with more than 240 uniformed personnel. Israeli Foreign Minister Yair Lapid called his Nepalese counterpart to express his condolences to the families of those killed, a ministry statement said. Israel's ambassador to the United Nations, Danny Danon, also expressed regret over the incident, saying Israel was working with UN officials to assist with medical treatment and evacuation efforts. The European Union said it welcomed Israel’s announcement of an investigation into the death of the UN peacekeepers. "The EU takes note of the acknowledgment by the Israeli government that the shelling of a UN facility was accidental. We welcome that the Israeli government has ordered a full investigation into the incident," spokesman Anouar El Anouni posted online, adding the bloc was "saddened" by the deaths. (Agencies)
+
+Edited by Cecil Wong
+
+
+---
+### US stocks rally, powered by tech shares
+
+*2026-12-17 06:30*
+
+added by RTHK
+
+US stocks rally, powered by tech shares
+
+2026-12-17 HKT 06:30
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881828_1_20261217061119.jpg&q=75" alt="Leading AI names rallied on Wall Street, lifting the Nasdaq 1.5 percent. File photo: Reuters"></div>
+
+Leading AI names rallied on Wall Street, lifting the Nasdaq 1.5 percent. File photo: Reuters
+
+US stocks closed higher on Wednesday, rallying after a choppy start to trading as semiconductor stocks strengthened, while the latest economic data kept expectations intact for an interest-rate hike from the Federal Reserve next month. The S&P 500 technology index climbed 2.5 percent, the strongest advance of the 11 major S&P sectors, buoyed by gains in semiconductor stocks. Micron Technology jumped 7.9 percent after signing an US$8.5 billion deal with Apple to produce US-made memory chips. Tech also got a lift from media reports that US leader Donald Trump told President Xi Jinping on Tuesday that the US was willing to export more chips to China. The Philadelphia semiconductor index shot up 6 percent. Nvidia closed 3.4 percent higher after alternating between gains and losses in the initial stages of trading. The Dow Jones Industrial Average rose 202.91 points, or 0.4 percent, to 47,916.42, the S&P 500 gained 80.61 points, or 1.2 percent, to 6,974.07 and the Nasdaq Composite gained 342.07 points, or 1.5 percent, to 23,448.50. The gains were the biggest for the S&P 500 and Nasdaq since November 27. Equity markets have been pressured in recent weeks, with risk appetite dented by concerns about the AI trade and expectations the Fed will hike rates more to fight nagging inflation. Nvidia has retreated about 50 percent from its October record closing high, while the Dow on Tuesday closed below its end-2025 level for the first time this year. The S&P 500 and Nasdaq are barely above breakeven on the year. The outlook for the tech sector has also been clouded by greater scrutiny by US lawmakers of Nvidia's compliance with export controls following revelations of CEO Jensen Huang's multiple affairs. Concerns about a slowing economy have pushed Treasury yields lower, with parts of the yield curve recently inverting and pressuring bank stocks. "It is a bottoming process. What we don't know is whether more news is going to come out that sends it down again," said Tim Ghriskey, senior portfolio strategist at Ingalls & Snyder in New York. "There's certainly tax-loss selling by individual investors here, but institutions are sitting there licking their chops at a lot of these names. Institutions are sitting there waiting, waiting for the bottom here, and maybe we've seen it today." On the economic front, US retail sales were unchanged in November, in line with expectations, while S&P Global's surveys showed US business activity expanded at a slower pace in December. On Tuesday, Goldman Sachs moved up its call for the final rate hike of the current cycle to January from March, after New York Fed President John Williams suggested the central bank was less likely to maintain a gradual pace of tightening. On Wednesday, the Fed's Vice Chair for Supervision Michelle Bowman said incoming data will shape her view on the central bank's future approach to interest rates. Traders are pricing in an 82.7 percent chance for a rate hike of at least 25 basis points at the Fed's January meeting, according to CME FedWatch, up from 74.1 percent a week ago. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
 ### Russia, Ukraine continue largest prisoner swap yet
 
 *2026-12-16 22:26*
@@ -1953,39 +1993,3 @@ FS vows financial support for blueprint policies
 Paul Chan says Hong Kong must manage its finances prudently. Photo courtesy of Paul Chan’s blog
 
 Financial Secretary Paul Chan on Sunday said the public consultation for the 2027-28 Budget has started. Writing in his weekly blog, Chan said the government would make sure that policies set out in the city's first five-year plan and the Policy Address are matched with corresponding financial resources. The Budget, to be delivered on February 24, would invest in infrastructure and industries to boost long-term competitiveness, while also addressing livelihood needs such as healthcare, education and social services, he said. Chan said technological change was driving industrial transformation, changing every aspect of life. The government would think about how to use public resources precisely and promote technological innovation to facilitate people’s daily lives and create better job opportunities, he said. The finance chief said the national 15th Five-Year Plan and the city’s five-year blueprint had offered important guidance to the preparation of the Budget. The Central Economic Work Conference held in Beijing earlier had also provided the city with the latest national-level development direction of boosting domestic demand and employment, which is of great significance to the SAR’s high-quality development, he added. Chan noted that Hong Kong’s economy had expanded by 5.1 percent year-on-year in the first three quarters, and growth for the year as a whole is expected to be the fastest in five years. However, he said the pace and extent of growth vary across sectors, with some industries facing rising costs and keener competition. He added that the rapid growth of AI had also brought new opportunities as well as challenges to the job market. Against this backdrop, authorities should consider how to assist various sectors in transforming and seizing business opportunities, enabling more small and medium-sized enterprises to make good use of AI and digital tools, and strengthening support for the working population, Chan said. He went on to say that Hong Kong must manage its finances prudently given a complex and volatile external environment.
-
-
----
-### One dead, one rescued after construction accident
-
-*2026-12-13 14:25*
-
-added by RTHK
-
-One dead, one rescued after construction accident
-
-2026-12-13 HKT 14:25
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881343_1_20261213135736.jpg&q=75" alt="Emergency personnel conduct rescue work at the Cheung Sha Wan construction site. Photo: RTHK"></div>
-
-Emergency personnel conduct rescue work at the Cheung Sha Wan construction site. Photo: RTHK
-
-The Labour Department on Sunday said it was highly concerned about a fatal work accident at a construction site in Sham Shui Po which left one person dead and another injured. In a statement, it said a male worker became unconscious while working inside a water tank, and was certified dead at the scene later. The other worker who was injured at the 280 Cheung Sha Wan Road site was rescued by emergency personnel and was conscious when he was sent to hospital. "We commenced an immediate on-site investigation as soon as we were notified of the accident and issued suspension notices to the contractors concerned, suspending the works inside water tanks at the construction site," the department said. "The contractors cannot resume the work process until the department is satisfied that measures to abate the relevant risks have been taken," it added. The department also expressed its deepest sympathy to the victim's family and the injured worker. Fay Siu, chief executive of the Association for the Rights of Industrial Accident Victims, questioned why construction was taking place on a Sunday. “We need to investigate why construction work was carried out on a Sunday – whether it was a matter of rushing the work or some other issue, it is something that should be addressed,” she said. “Could it be an attempt to avoid inspection or supervision? On Sundays with no supervisory staff, construction work should not be going on. But if such work must proceed, there must be sufficient supervisory staff on site.” Siu called on the authorities and the industry to conduct a thorough review to prevent accidents. The Labour Department has said it will complete the investigation as soon as possible to identify the cause of the accident, ascertain the liability of the duty holders and recommend improvement measures. _____________________________
-
-Last updated: 2026-12-13 HKT 21:59
-
-
----
-### Officials pay tribute to Nanjing Massacre victims
-
-*2026-12-13 12:26*
-
-added by RTHK
-
-Officials pay tribute to Nanjing Massacre victims
-
-2026-12-13 HKT 12:26
-
-Chief Executive John Lee attended a ceremony on Sunday to commemorate the Nanjing Massacre National Memorial Day at the Central Government Offices. The ceremony began at 10am with the playing of the national anthem, followed by two minutes of silence. During the ceremony, Lee laid a wreath, led participants in a bow of respect to the victims, and signed a memorial book. Those in attendance included the director of Beijing's liaison office in Hong Kong, Zhou Ji, former chief executives Donald Tsang and Carrie Lam, senior government officials, Executive Council members and lawmakers. In a social media post, Lee said the SAR government would continue to promote patriotic education so that the younger generation could remember history, carry forward national spirits and cherish the hard-won peace. On the mainland, a national memorial ceremony for the victims of the massacre was held at the Memorial Hall of the Victims in Nanjing Massacre by Japanese Invaders in Nanjing on Sunday morning. During the ceremony, the national flag was lowered to half-mast and wreaths were laid to pay tribute to the victims.
-
-Edited by Tony Sabine

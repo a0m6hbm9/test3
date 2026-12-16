@@ -1,3 +1,11 @@
+### SBS九點半新聞 (2026 年 12 月 17 日)
+
+*2026-12-17 09:32*
+
+2026 年 12 月 17 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【儲銀29年首次沽金】多國央行增持黃金 澳洲為何減持近半套現？
 
 *2026-12-16 22:12*
@@ -387,11 +395,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-11 12:16*
 
 除了聖誕市集、音樂、舞蹈表演外，墨爾本一年一度 Koorie Krismas 為大家帶來一個富有原住民特色的聖誕。慶祝活動已有超過十年歷史，透過熟悉節日，加強原住民與多元文化社群的連繫？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【大型基金倒閉賠過億業界要埋單】財務規劃服務只會更貴？
-
-*2026-12-11 12:14*
-
-兩大投資基金 Shield Master Fund 與 First Guardian 先後清盤倒閉，觸發逾千宗索償，餘波持續發酵，導致個人財務資詢業共同承擔逾億賠償，澳洲人日後是否要付天價諮詢費？ #sbsaudiopodcast #sbscantonese #cantonese

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-16T20:36:00+00:00</updated>
+  <updated>2026-12-16T22:42:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-rdf</id>
+    <title>France's top court rejects Marine Le Pen appeal in embezzlement case</title>
+    <updated>2026-12-16T22:42:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The decision is a setback for the far-right presidential front-runner ahead of next year's election. Le Pen wants her conviction last year over a fake jobs scam in the European Parliament overturned.
+</p>]]></content>
+    <link href="https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The decision is a setback for the far-right presidential front-runner ahead of next year's election. Le Pen wants her conviction last year over a fake jobs scam in the European Parliament overturned.</summary>
+    <category term="News"/>
+    <published>2026-12-16T22:42:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-rdf</id>
     <title>Ukraine wants to boost mobilization despite war fatigue</title>
@@ -218,17 +229,6 @@
     <summary>Pretti's killing prompted a nationwide outcry. He was one of several people killed by immigration and border patrol agents during President Trump's "Operation Metro Surge."</summary>
     <category term="News"/>
     <published>2026-12-16T05:47:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-rdf</id>
-    <title>Cuba to grant presidential pardon to more than 700 prisoners</title>
-    <updated>2026-12-16T04:25:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The Cuban government has not specified if political prisoners are among the people who will be released early.
-</p>]]></content>
-    <link href="https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The Cuban government has not specified if political prisoners are among the people who will be released early.</summary>
-    <category term="News"/>
-    <published>2026-12-16T04:25:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/how-germany-wants-to-attract-more-people-to-voluntary-service/a-80220322?maca=en-rss-en-all-1573-rdf</id>

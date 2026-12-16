@@ -52,58 +52,6 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 
 ---
-### 新州多個公共機構遭網絡攻擊 涉警方及TAFE
-
-*2026-12-16 09:46*
-
-新州多個公共機構接連遭網絡攻擊，涉及新州警方一間相關服務供應商，以及一個法律援助機構。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F47%2Fec%2Fa08fbf53409f9692abef9de3e5c4%2F20150904001173338224-original.jpg&q=75" alt="A close up of a NSW Police uniform with the badge."></div><p align="center"><em>A close up of a NSW Police uniform with the badge.</em></p>
-
-再有多個公共機構遭網絡攻擊，最新受影響機構涉及新州警方。 Source: AAP / AAPIMAGE
-
-Published 16 December 2026 9:46 am
-
-Updated 23 hrs ago, 10:11 am
-
-調查人員周二證實，正調查一宗涉及與警方有關連服務機構的資料外洩事件，以及新州法律援助中心 (Legal Aid NSW) 另一宗資料外洩事件。
-
-較早前亦有報道披露，新州職業教育與培訓機構 (TAFE) 學生及職員資料被未經授權取用。
-
-警方網絡罪案調查人員周日接報，指一間與新州警隊網站有關連的服務供應商，懷疑遭黑客入侵。警方發言人表示，正就事件展開調查。
-
-發言人周二表示：「調查仍在進行，初步調查顯示，被存取的資料與保險事務有關。」
-
-新州網絡罪案調查組 (Cybercrime Squad) 已就新州法律援助署涉嫌資料外洩事件展開調查。
-
-警方發言人表示：「探員已展開調查，正與新州法律援助中心及新州網絡安全局 (Cyber Security NSW) 密切合作。」
-
-新州法律援助中心由政府撥款資助，主要為司法制度中的弱勢人士提供法律服務。州政府發言人表示，首席網絡安全官已將中心資料外洩事件列為「重大事故」。
-
-近期澳洲多間大型零售商、政府部門及數十個知名企業品牌相繼發生網絡安全事故。
-
-過去兩周，網絡攻擊事件顯著增加，黑客取得包括姓名、出生日期及聯絡方式等個人資料。
-
-Bunnings、澳洲國民銀行 (National Australia Bank)、澳洲郵政 (Australia Post)，以及聯邦政府、昆州和塔州多個政府部門，12 月初陸續通報資料外洩事件。
-
-有專家指出，人工智能 (AI) 可能進一步提升網絡罪犯的攻擊能力。
-
-有意見質疑，企業如無法妥善保障消費者，是否仍應收集如此大量個人資料；亦有人指出，私營企業在資訊科技防禦及管治存在不足。
-
-當局提醒澳洲民眾保持警覺，小心提防詐騙電話、可疑短訊、來歷不明連結，以及其他企圖套取更多個人資料的手法。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 【全球網絡安全危機】澳洲再有大型企業中招 多國政府及企業受波及
 
 *2026-12-13 13:03*
@@ -675,6 +623,58 @@ Updated 14 December 2026 2:09 pm
 內陸地區氣溫預料持續接近攝氏 40 度，直至下周中期。
 
 塔州周末未有發出熱浪警告，但仍面臨山火威脅，尤其該州東岸 Triabunna 一帶。當局呼籲居民密切留意情況，預料該區發生山火將難以控制。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+
+---
+### 新州多個公共機構遭網絡攻擊 涉警方及TAFE
+
+*2026-12-16 09:46*
+
+新州多個公共機構接連遭網絡攻擊，涉及新州警方一間相關服務供應商，以及一個法律援助機構。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F47%2Fec%2Fa08fbf53409f9692abef9de3e5c4%2F20150904001173338224-original.jpg&q=75" alt="A close up of a NSW Police uniform with the badge."></div><p align="center"><em>A close up of a NSW Police uniform with the badge.</em></p>
+
+再有多個公共機構遭網絡攻擊，最新受影響機構涉及新州警方。 Source: AAP / AAPIMAGE
+
+Published 16 December 2026 9:46 am
+
+Updated 1 day ago, 10:11 am
+
+調查人員周二證實，正調查一宗涉及與警方有關連服務機構的資料外洩事件，以及新州法律援助中心 (Legal Aid NSW) 另一宗資料外洩事件。
+
+較早前亦有報道披露，新州職業教育與培訓機構 (TAFE) 學生及職員資料被未經授權取用。
+
+警方網絡罪案調查人員周日接報，指一間與新州警隊網站有關連的服務供應商，懷疑遭黑客入侵。警方發言人表示，正就事件展開調查。
+
+發言人周二表示：「調查仍在進行，初步調查顯示，被存取的資料與保險事務有關。」
+
+新州網絡罪案調查組 (Cybercrime Squad) 已就新州法律援助署涉嫌資料外洩事件展開調查。
+
+警方發言人表示：「探員已展開調查，正與新州法律援助中心及新州網絡安全局 (Cyber Security NSW) 密切合作。」
+
+新州法律援助中心由政府撥款資助，主要為司法制度中的弱勢人士提供法律服務。州政府發言人表示，首席網絡安全官已將中心資料外洩事件列為「重大事故」。
+
+近期澳洲多間大型零售商、政府部門及數十個知名企業品牌相繼發生網絡安全事故。
+
+過去兩周，網絡攻擊事件顯著增加，黑客取得包括姓名、出生日期及聯絡方式等個人資料。
+
+Bunnings、澳洲國民銀行 (National Australia Bank)、澳洲郵政 (Australia Post)，以及聯邦政府、昆州和塔州多個政府部門，12 月初陸續通報資料外洩事件。
+
+有專家指出，人工智能 (AI) 可能進一步提升網絡罪犯的攻擊能力。
+
+有意見質疑，企業如無法妥善保障消費者，是否仍應收集如此大量個人資料；亦有人指出，私營企業在資訊科技防禦及管治存在不足。
+
+當局提醒澳洲民眾保持警覺，小心提防詐騙電話、可疑短訊、來歷不明連結，以及其他企圖套取更多個人資料的手法。
 
 ---
 

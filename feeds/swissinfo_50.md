@@ -2,7 +2,7 @@
 
 *2026-12-16 19:20｜更新：2026-12-16 19:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92555905.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92555905.jpg%3Fver%3D5b851fef&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎16日电） 尽管目前看来少有工作会立即面临完全消失的风险，但从法务助理、后勤人员到网页开发人员，人工智慧（AI）革命颠覆各行各业的情况益发明显。
 
@@ -62,7 +62,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 *2026-12-16 19:05｜更新：2026-12-16 19:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92555919.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92555919.jpg%3Fver%3D691c1f58&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴基斯坦奎达市16日电） 巴基斯坦军方表示，在巴国西南部瓜达尔（Gwadar）地区与分离主义武装分子驳火，造成平民10人及1名士兵丧生。
 
@@ -106,7 +106,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 尼泊尔：8月洪灾导致4627人死亡或失踪
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92554398.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92554398.jpg%3Fver%3Dbfa0e6d1&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社加德满都16日电） 尼泊尔国家灾害管理当局今天表示，8月发生的严重洪灾造成4627人死亡或失踪，修正这起被列为尼泊尔最严重自然灾害之一的伤亡数字。
 
@@ -126,7 +126,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 *2026-12-16 14:05｜更新：2026-12-16 14:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92554033.jpg?w=800&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92554033.jpg%3Fver%3D0887e22f&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社台北16日电） 台日双边经贸合作取得新进展，台湾日本关系协会会长谢长廷与日本台湾交流协会会长隅修三，今天下午在东京签署台日经济架构协议（EFA），确立经济韧性与创新、数位贸易等5大优先合作领域，双方同意加强半导体、AI等领域合作。
 
@@ -1301,41 +1301,3 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 科技巨擘Meta也与越南政府部会签署人工智慧（AI）协议，白宫称双方将在「超级智慧」（Super Intelligence）领域合作。
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 普丁否认俄侵乌　乌克兰外长批谎话连篇
-
-*2026-12-14 21:35｜更新：2026-12-14 22:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92541935.jpg%3Fver%3Ddeeccc8e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社基辅14日电） 俄罗斯总统普丁（Vladimir Putin）今天透过视讯向20国集团（G20）峰会发表谈话，乌克兰外交部长西比哈（Andriy Sybiga）随后抨击「荒谬连篇谎言」。
-
-普丁否认俄罗斯入侵乌克兰，并称俄军在当地的军事行动是为了尊重人民行使「自决权」，重申目的在维护乌克兰境内俄语人口权利。
-
-西比哈随后在社群平台X发文表示：「全世界今天都看到普丁重拾2022年那套谎言，距离和平愈来愈远。」
-
-西比哈说：「我们向所有不得不坐在那里听完这番荒谬连篇谎言的领袖致上慰问。我们也衷心感谢所有挺身捍卫真相、直言事情本质的伙伴。」
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### G20峰会视讯谈话 普丁称俄未侵乌克兰
-
-*2026-12-14 21:35｜更新：2026-12-14 22:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92541921.jpg%3Fver%3D90ff51e3&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社莫斯科14日电） 俄罗斯总统普丁（Vladimir Putin）今天透过视讯向20国集团（G20）峰会发表谈话，坚称俄罗斯并未入侵乌克兰。
-
-普丁否认俄罗斯入侵乌克兰，并称俄军在当地的军事行动是为了尊重人民行使「自决权」，重申目的在维护乌克兰境内俄语人口权利。
-
-普丁对于达成和平协议的呼声表示欢迎，但也抨击西方国家对俄罗斯祭出制裁，称「切断与俄罗斯的关系，以及针对我国无止尽的制裁，特别是在能源领域，已导致欧洲陷入『去工业化』」。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。

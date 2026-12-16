@@ -1,3 +1,11 @@
+### SBS九點半新聞 (2026 年 12 月 17 日)
+
+*2026-12-17 09:32*
+
+2026 年 12 月 17 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【儲銀29年首次沽金】多國央行增持黃金 澳洲為何減持近半套現？
 
 *2026-12-16 22:12*
@@ -787,11 +795,3 @@ Last year, Toowoomba was named an International City of Peace. Locals told SBS E
 *2026-12-05 15:00*
 
 Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬到新地址，甚至 24 小時營業及推出「夜遊」活動。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞（2026 年 12 月 5 日）
-
-*2026-12-05 10:05*
-
-2026 年 12 月 5 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

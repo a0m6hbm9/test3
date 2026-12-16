@@ -430,7 +430,7 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 *2026-12-16 05:14｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/ace3ded4-6caf-4719-b1e4-6e18165f2fe6.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Face3ded4-6caf-4719-b1e4-6e18165f2fe6.webp&q=75"></div>
 
 （哥打三马拉汉16日讯）砂大争取近30年的自设教学医院即将实现，预计有关设施将在2027年底或2028年初正式投入运作。
 
@@ -458,7 +458,7 @@ Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前�
 
 *2026-12-16 04:50｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2023/12/PIXX-20231222-ENVATO-SCAM.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2023%2F12%2FPIXX-20231222-ENVATO-SCAM.jpg&q=75"></div>
 
 （古晋16日讯）一名41岁男子坠入网上招标采购便携式储能电源的诈骗陷阱，先后进行6次银行转账，最终损失12万2000令吉。
 

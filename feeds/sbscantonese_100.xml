@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-16T22:12:00+11:00</updated>
+  <updated>2026-12-17T09:32:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-17122026/mg64yz4bm</id>
+    <title>SBS九點半新聞 (2026 年 12 月 17 日)</title>
+    <updated>2026-12-17T09:32:00+11:00</updated>
+    <content type="html"><![CDATA[<p>2026 年 12 月 17 日 SBS 廣東話節目九點半新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-17122026/mg64yz4bm"/>
+    <summary><![CDATA[2026 年 12 月 17 日 SBS 廣東話節目九點半新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-17T09:32:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-global-finance-17122026/0onzy10nh</id>
     <title>【儲銀29年首次沽金】多國央行增持黃金 澳洲為何減持近半套現？</title>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/around-the-world-london-museum/a2hy93w5c"/>
     <summary><![CDATA[Museum of London 適逢五十周年慶祝，改名為 London Museum 外，亦搬到新地址，甚至 24 小時營業及推出「夜遊」活動。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-05T15:00:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-05122026/7dm2bh7uv</id>
-    <title>SBS廣東話新聞（2026 年 12 月 5 日）</title>
-    <updated>2026-12-05T10:05:00+11:00</updated>
-    <content type="html"><![CDATA[<p>2026 年 12 月 5 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-05122026/7dm2bh7uv"/>
-    <summary><![CDATA[2026 年 12 月 5 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-05T10:05:00+11:00</published>
   </entry>
 </feed>

@@ -350,6 +350,50 @@ SpaceX併購破局 特斯拉自駕計程車與機器人計畫面臨考驗
 
 
 ---
+### 歐盟印度正式簽署FTA　20億人口自貿市場成形
+
+*2026-12-17 06:42｜吳柏緯*
+
+（中央社記者 吳柏緯 布魯塞爾16日專電）歐盟與印度今天正式簽署自由貿易協定（FTA），96.6%歐盟輸出至印度的商品關稅將會取消或調降，預計使歐洲企業每年節省40億歐元關稅。
+
+歐盟與印度間的自由貿易協定談判始於2007年，一度於2013年暫停後於2022年重啟，最終今年1月順利完成。今天在布魯塞爾由歐盟貿易執委塞夫柯維奇（Maros Sefcovic）與印度商業與工業部部長戈雅（Piyush Goyal）共同簽署。
+
+歐盟執委會主席范德賴恩（Ursula von der Leyen）指出，印度是歐盟最重要的戰略夥伴之一，簽署這份FTA是雙方邁向更進一步合作的重要里程碑。
+
+她強調，歐印雙方一致同意，為公民與企業釋放協定所帶來的紅利刻不容緩。這項協定也向世界證明，以規則為基礎的貿易依然是促進全球穩定與繁榮的關鍵力量。
+
+這項協定創造出一個擁有近20億人口的市場。歐盟指出，在這個協定架構下，將進一步強化歐盟的競爭力、供應鏈多元化與經濟安全。目前歐盟與印度每年的商品與服務貿易額已超過1800億歐元，支撐歐盟境內超過80萬個就業機會，協定落實後將進一步帶動歐盟對印度的商品出口。
+
+根據這項協定，96.6%的歐盟輸出至印度商品關稅將會取消或調降，每年將為歐洲企業省下約40億歐元的關稅支出。歐盟評估至2037年，歐盟對印度的出口額將較目前成長54%。
+
+在具體市場開放項目上，將取消或調降葡萄酒、烈酒、加工食品及橄欖油等歐盟主要農產、食品出口品項的關稅，同時保護糖、稻米、牛肉、雞肉及蜂蜜等最敏感的農業項目；工業方面則放寬化工、製藥、機械、醫療器材、航空電子及汽車產業等重要出口產品進入印度市場的門檻。
+
+此外，協定也強調支持金融服務、電信及海運等關鍵服務業出口，確保智慧財產權保護與執法，並營造可預測、安全且公平的數位貿易環境。
+
+這份協定也將透過專章的方式支持環境保護、因應氣候變遷、促進性別平等、保障勞工權益，並設立對話與合作平台，以確保有效落實。
+
+協定於今天正式簽署後，後續仍需送交歐洲議會審議並通過才會生效。（編輯：陳亦偉）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：自由貿易協定、歐盟、塞夫柯維奇、范德賴恩、印度、戈雅
+
+
+---
 ### 中東情勢未緩外加跌深回彈　油價走揚
 
 *2026-12-17 06:11｜陳亦偉*
@@ -488,7 +532,7 @@ NBA總裁席佛（Adam Silver）11日在NBA盃（NBA Cup,原名季中錦標賽�
 
 *2026-12-17 03:47｜更新：2026-12-17 06:11｜陳正健*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/2000x1376_wmky_70643462468640_202605270218000000.jpg?w=1200&ssl=1&quality=75" alt="輝達執行長黃仁勳婚外情事件曝光後，身家如今已蒸發逾新台幣3.37兆元。（中央社檔案照片）"></div><p align="center"><em>輝達執行長黃仁勳婚外情事件曝光後，身家如今已蒸發逾新台幣3.37兆元。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F2000x1376_wmky_70643462468640_202605270218000000.jpg&q=75" alt="輝達執行長黃仁勳婚外情事件曝光後，身家如今已蒸發逾新台幣3.37兆元。（中央社檔案照片）"></div><p align="center"><em>輝達執行長黃仁勳婚外情事件曝光後，身家如今已蒸發逾新台幣3.37兆元。（中央社檔案照片）</em></p>
 
 （中央社紐約16日綜合外電報導）輝達曾是全球市值最高的公司，自執行長黃仁勳婚外情事件曝光後，輝達股價大幅下跌，市值不到10月時的一半，而黃仁勳的身家如今已蒸發逾1000億美元（約新台幣3.37兆元）。
 
@@ -523,46 +567,6 @@ NBA總裁席佛（Adam Silver）11日在NBA盃（NBA Cup,原名季中錦標賽�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：黃樂、Megaspeed、晶片、富比世、輝達、黃仁勳、紐約時報、股價、人工智慧、AI
-
-
----
-### 美警方追捕遭竊曳引車　尋獲價值66億輝達晶片
-
-*2026-12-17 02:52｜更新：2026-12-17 06:07｜陳正健*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/2000x1500_wmky_43455048895679_202605290197000000.jpg?w=1200&ssl=1&quality=75" alt="圖為輝達MGX機櫃。（中央社檔案照片）"></div><p align="center"><em>圖為輝達MGX機櫃。（中央社檔案照片）</em></p>
-
-（中央社洛杉磯16日綜合外電報導）美國調查人員昨天表示，加州洛杉磯附近警方追捕一輛遭竊曳引車，尋獲估計價值2億美元（新台幣約66億元）的遭竊輝達（Nvidia）運算晶片。
-
-美聯社報導，根據加州豐塔納（Fontana）警方，加州安大略市（Ontario）警員一週前在高速公路上攔下這輛曳引車。貨物竊盜專案小組後來又在帕姆戴（Palmdale）尋獲另一輛遭竊拖車，目前已逮捕2人。
-
-據報導，「內陸帝國貨物竊盜專案小組」（Inland Empire Cargo Theft Task Force）正追查是否還有其他人員涉案。當局尚未說明車內裝載的是哪種類型的晶片。
-
-輝達是電腦晶片的龍頭供應商，其產品用來訓練及執行人工智慧（AI）模型。在美國主導的限制措施下，中國被禁止取得輝達最先進AI晶片。
-
-豐塔納警方表示，調查人員發現，另有兩輛車涉嫌尾隨這輛遭攔停的遭竊曳引車。
-
-貨物竊盜是貨運業長期面臨的問題。美國貨車運輸協會（American Trucking Associations）指出，竊賊有時會冒充合法貨運公司，安排直接提領高價貨物，隨後將其載走。
-
-貨物竊盜集團也會鎖定慢速行駛或停靠中的火車下手。有時竊賊會切斷煞車管線，使列車停下來。（編譯： 陳正健 ）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、晶片、美國、輝達、中國
 
 
 ---
@@ -936,11 +940,51 @@ NBA總裁席佛（Adam Silver）11日在NBA盃（NBA Cup,原名季中錦標賽�
 
 
 ---
+### 美警方追捕遭竊曳引車　尋獲價值66億輝達晶片
+
+*2026-12-17 02:52｜更新：2026-12-17 06:07｜陳正健*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F2000x1500_wmky_43455048895679_202605290197000000.jpg&q=75" alt="圖為輝達MGX機櫃。（中央社檔案照片）"></div><p align="center"><em>圖為輝達MGX機櫃。（中央社檔案照片）</em></p>
+
+（中央社洛杉磯16日綜合外電報導）美國調查人員昨天表示，加州洛杉磯附近警方追捕一輛遭竊曳引車，尋獲估計價值2億美元（新台幣約66億元）的遭竊輝達（Nvidia）運算晶片。
+
+美聯社報導，根據加州豐塔納（Fontana）警方，加州安大略市（Ontario）警員一週前在高速公路上攔下這輛曳引車。貨物竊盜專案小組後來又在帕姆戴（Palmdale）尋獲另一輛遭竊拖車，目前已逮捕2人。
+
+據報導，「內陸帝國貨物竊盜專案小組」（Inland Empire Cargo Theft Task Force）正追查是否還有其他人員涉案。當局尚未說明車內裝載的是哪種類型的晶片。
+
+輝達是電腦晶片的龍頭供應商，其產品用來訓練及執行人工智慧（AI）模型。在美國主導的限制措施下，中國被禁止取得輝達最先進AI晶片。
+
+豐塔納警方表示，調查人員發現，另有兩輛車涉嫌尾隨這輛遭攔停的遭竊曳引車。
+
+貨物竊盜是貨運業長期面臨的問題。美國貨車運輸協會（American Trucking Associations）指出，竊賊有時會冒充合法貨運公司，安排直接提領高價貨物，隨後將其載走。
+
+貨物竊盜集團也會鎖定慢速行駛或停靠中的火車下手。有時竊賊會切斷煞車管線，使列車停下來。（編譯： 陳正健 ）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、晶片、美國、輝達、中國
+
+
+---
 ### Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮
 
 *2026-12-17 02:12｜更新：2026-12-17 06:26｜陳亦偉*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/960x640_wmkn_108630888438_0.jpg?w=1200&ssl=1&quality=75" alt="聯邦準備理事會（Fed）負責監管業務的副主席鮑曼。（路透社）"></div><p align="center"><em>聯邦準備理事會（Fed）負責監管業務的副主席鮑曼。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F960x640_wmkn_108630888438_0.jpg&q=75" alt="聯邦準備理事會（Fed）負責監管業務的副主席鮑曼。（路透社）"></div><p align="center"><em>聯邦準備理事會（Fed）負責監管業務的副主席鮑曼。（路透社）</em></p>
 
 （中央社紐約16日綜合外電報導）美國聯準會負責銀行監管業務的最高官員警告，推動人工智慧（AI）熱潮的不透明融資模式恐引發市場劇烈拋售與信貸緊縮。當前各國監管機關愈發擔憂相關風險可能危及金融穩定。
 
@@ -988,7 +1032,9 @@ NBA總裁席佛（Adam Silver）11日在NBA盃（NBA Cup,原名季中錦標賽�
 ---
 ### 美參議員追查輝達晶片是否流入中國　台灣等10國列入調查
 
-*2026-12-17 01:55｜陳正健*
+*2026-12-17 01:55｜更新：2026-12-17 06:36｜陳正健*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F2000x1241_wmky_03934835909372_202606030164000000.jpg&q=75" alt="晶片大廠輝達（NVIDIA）今年6月在台北設置的企業端產品展示區。（中央社檔案照片）"></div><p align="center"><em>晶片大廠輝達（NVIDIA）今年6月在台北設置的企業端產品展示區。（中央社檔案照片）</em></p>
 
 （中央社首爾16日綜合外電報導）美國民主黨籍聯邦參議員華倫要求提供相關紀錄，以調查輝達（Nvidia）先進人工智慧（AI）晶片是否透過規避出口管制流入中國軍方，台灣、韓國等10個國家被列入調查範圍。
 
@@ -1086,7 +1132,7 @@ NBA總裁席佛（Adam Silver）11日在NBA盃（NBA Cup,原名季中錦標賽�
 
 *2026-12-17 01:00｜更新：2026-12-17 06:20｜陳正健*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1920x1280_wmkn_33465684654_0.jpg?w=1200&ssl=1&quality=75" alt="美國4州檢察長組成的跨黨派聯盟，16日在法院對美中兩國主要AI公司提起訴訟。（路透社）"></div><p align="center"><em>美國4州檢察長組成的跨黨派聯盟，16日在法院對美中兩國主要AI公司提起訴訟。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1920x1280_wmkn_33465684654_0.jpg&q=75" alt="美國4州檢察長組成的跨黨派聯盟，16日在法院對美中兩國主要AI公司提起訴訟。（路透社）"></div><p align="center"><em>美國4州檢察長組成的跨黨派聯盟，16日在法院對美中兩國主要AI公司提起訴訟。（路透社）</em></p>
 
 （中央社舊金山16日綜合外電報導）路透社檢視過的一份訴狀顯示，美國4州已對美中兩國主要人工智慧（AI）公司提起訴訟，要求法院下令阻止它們開發及發布對兒童與公共安全構成不可接受風險的AI系統。
 
@@ -1124,45 +1170,11 @@ NBA總裁席佛（Adam Silver）11日在NBA盃（NBA Cup,原名季中錦標賽�
 
 
 ---
-### 美光、蘋果擴大合作　簽2800億元美製記憶體晶片協議
-
-*2026-12-16 23:59｜陳彥鈞*
-
-（中央社紐約16日綜合外電報導）美國半導體大廠美光（Micron）和科技巨擘蘋果（Apple）今天宣布，雙方已經擴大合作關係，承諾投入價值85億美元（約新台幣2800億元）資金在美國製造記憶體晶片。
-
-路透社報導，根據這項協議，兩家公司將共同為蘋果自行研發的5G行動通訊數據機開發記憶體晶片；生產預計2028年開始，並延續至2030年以後。
-
-美光將投資逾10億美元，擴充其維吉尼亞州廠區產能，使公司未來幾年在該州的總投資額增至逾35億美元。
-
-這項合作也將標誌著先進LPDDR5X記憶體晶片首度在美國生產，且採用美光的1-alpha製程技術。
-
-該協議出爐之際，美國總統川普（Donald Trump）正推動科技企業把更多製造業務帶回美國本土，而上述兩家公司先前都已承諾投入數千億美元，以強化國內晶片生產與供應鏈。（編譯： 陳彥鈞 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：蘋果、美國、美光、維吉尼亞州、川普
-
-
----
 ### 吳克群出席中國文聯大會　陸委會：依兩岸條例查處
 
 *2026-12-16 17:55｜更新：2026-12-16 18:04｜呂佳蓉*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1701x1276_wmky_002522506313_0.jpg?w=1200&ssl=1&quality=75" alt="陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）"></div><p align="center"><em>陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1701x1276_wmky_002522506313_0.jpg&q=75" alt="陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）"></div><p align="center"><em>陸委會16日表示，藝人吳克群無視政府法令規範，抱持罰不怕的態度以「正式代表」身分出席中國文聯、中國作協全國代表大會，政府會蒐整事證進行跨部會研商，續依兩岸條例第33條規定查處。（中央社檔案照片）</em></p>
 
 （中央社記者 呂佳蓉 台北16日電）藝人吳克群以「正式代表」身分出席中國文聯、中國作協全國代表大會，引發爭議。陸委會今天表示，吳克群無視政府法令規範，抱持罰不怕的態度，政府會蒐整相關事證進行跨部會研商，續依兩岸條例第33條規定查處。
 
@@ -1502,11 +1514,11 @@ NBA總裁席佛（Adam Silver）11日在NBA盃（NBA Cup,原名季中錦標賽�
 ---
 ### 禁令解封　美國CBP撤除對巨大台灣製造據點暫扣令
 
-*2026-12-16 23:05｜更新：2026-12-16 23:29*
+*2026-12-16 23:05｜更新：2026-12-17 06:35*
 
 禁令解封 美國CBP撤除對巨大台灣製造據點暫扣令
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_055629758088_202509250144000000.jpg?w=1200&ssl=1&quality=75" alt="自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）；圖為為巨大集團旗下品牌捷安特自行車。（中央社檔案照片）"></div><p align="center"><em>自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）；圖為為巨大集團旗下品牌捷安特自行車。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_055629758088_202509250144000000.jpg&q=75" alt="自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）；圖為為巨大集團旗下品牌捷安特自行車。（中央社檔案照片）"></div><p align="center"><em>自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）；圖為為巨大集團旗下品牌捷安特自行車。（中央社檔案照片）</em></p>
 
 （中央社記者張良知台北16日電）自行車廠巨大機械晚間公告，美國海關暨邊境保護局（CBP）撤除對巨大台灣製造據點暫扣令（WRO）。
 
@@ -1624,7 +1636,7 @@ NBA總裁席佛（Adam Silver）11日在NBA盃（NBA Cup,原名季中錦標賽�
 
 *2026-12-16 21:51｜更新：2026-12-16 22:31｜潘智義*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_0_C20261216000227.jpg?w=1200&ssl=1&quality=75" alt="台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，台鋼集團會長謝裕民（圖）表示，雖然較慢跨入AI產業領域，但進入賽道就一定全力前進，甚至彎道超車。中央社記者潘智義攝 115年12月16日"></div><p align="center"><em>台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，台鋼集團會長謝裕民（圖）表示，雖然較慢跨入AI產業領域，但進入賽道就一定全力前進，甚至彎道超車。中央社記者潘智義攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_0_C20261216000227.jpg&q=75" alt="台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，台鋼集團會長謝裕民（圖）表示，雖然較慢跨入AI產業領域，但進入賽道就一定全力前進，甚至彎道超車。中央社記者潘智義攝 115年12月16日"></div><p align="center"><em>台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，台鋼集團會長謝裕民（圖）表示，雖然較慢跨入AI產業領域，但進入賽道就一定全力前進，甚至彎道超車。中央社記者潘智義攝 115年12月16日</em></p>
 
 （中央社記者 潘智義 台北16日電）台鋼集團會長謝裕民表示，集團雖然較慢跨入人工智慧（AI）領域，也不像有些企業集團採取併購模式，加速建構AI事業的速度，但既然進入賽道就一定全力前進，甚至彎道超車。
 
@@ -1666,7 +1678,7 @@ NBA總裁席佛（Adam Silver）11日在NBA盃（NBA Cup,原名季中錦標賽�
 
 *2026-12-16 21:51｜更新：2026-12-16 22:31｜潘智義*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_0_C20261216000228.jpg?w=1200&ssl=1&quality=75" alt="台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，揮軍AI光通訊市場，整合旗5家上市櫃公司，發表「AI光通訊一條龍生態系」，搶攻企業主權AI與非紅供應鏈商機。中央社記者潘智義攝 115年12月16日"></div><p align="center"><em>台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，揮軍AI光通訊市場，整合旗5家上市櫃公司，發表「AI光通訊一條龍生態系」，搶攻企業主權AI與非紅供應鏈商機。中央社記者潘智義攝 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_0_C20261216000228.jpg&q=75" alt="台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，揮軍AI光通訊市場，整合旗5家上市櫃公司，發表「AI光通訊一條龍生態系」，搶攻企業主權AI與非紅供應鏈商機。中央社記者潘智義攝 115年12月16日"></div><p align="center"><em>台鋼集團16日舉行「AI光通訊生態系發表會暨工研院產研合作簽約儀式」，揮軍AI光通訊市場，整合旗5家上市櫃公司，發表「AI光通訊一條龍生態系」，搶攻企業主權AI與非紅供應鏈商機。中央社記者潘智義攝 115年12月16日</em></p>
 
 （中央社記者 潘智義 台北16日電）台鋼集團啟動「台鋼3.0」策略，攜手工研院簽署產研合作案，台鋼集團會長謝裕民看好AI PC、主權AI商機，並整合旗下公司切入AI光通訊一條龍供應鏈。台鋼集團旗下友訊執行長張家瑞指出，AI光通訊新產線預計明年3月底完成試量產。
 
@@ -1708,7 +1720,7 @@ NBA總裁席佛（Adam Silver）11日在NBA盃（NBA Cup,原名季中錦標賽�
 
 *2026-12-16 21:15｜更新：2026-12-16 22:19｜高華謙*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_743622979209_202504240159000000.jpg?w=1200&ssl=1&quality=75" alt="對於中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員16日表示，目前還沒收到申請案，相關細節仍要待業者送件後再依相應法規審查。（中央社檔案照片）"></div><p align="center"><em>對於中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員16日表示，目前還沒收到申請案，相關細節仍要待業者送件後再依相應法規審查。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1200x900_wmky_743622979209_202504240159000000.jpg&q=75" alt="對於中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員16日表示，目前還沒收到申請案，相關細節仍要待業者送件後再依相應法規審查。（中央社檔案照片）"></div><p align="center"><em>對於中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員16日表示，目前還沒收到申請案，相關細節仍要待業者送件後再依相應法規審查。（中央社檔案照片）</em></p>
 
 （中央社記者 高華謙 台北16日電）中信金控與安泰銀行今天共同宣布，中信金決議以新台幣310億元取得安泰銀全數股權。金管會官員表示，私募股份買賣搭配現金股份轉換，並非傳統併購架構，目前還沒收到申請案，相關細節仍要待業者送件後，再依相應法規審查。
 
@@ -1744,7 +1756,7 @@ NBA總裁席佛（Adam Silver）11日在NBA盃（NBA Cup,原名季中錦標賽�
 
 *2026-12-16 20:55｜更新：2026-12-16 22:20｜呂晏慈*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1333_wmky_38623396981485_202110140130000000.jpg?w=1200&ssl=1&quality=75" alt="中信金控16日宣布以新台幣310億元取得安泰銀行所有股權後，安泰銀行工會發布「呼籲程序應公開透明，反對黑箱作業」；「未完成員工安置計畫協商前，不得向主管機關送件」等4點聲明。（中央社檔案照片）"></div><p align="center"><em>中信金控16日宣布以新台幣310億元取得安泰銀行所有股權後，安泰銀行工會發布「呼籲程序應公開透明，反對黑箱作業」；「未完成員工安置計畫協商前，不得向主管機關送件」等4點聲明。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1333_wmky_38623396981485_202110140130000000.jpg&q=75" alt="中信金控16日宣布以新台幣310億元取得安泰銀行所有股權後，安泰銀行工會發布「呼籲程序應公開透明，反對黑箱作業」；「未完成員工安置計畫協商前，不得向主管機關送件」等4點聲明。（中央社檔案照片）"></div><p align="center"><em>中信金控16日宣布以新台幣310億元取得安泰銀行所有股權後，安泰銀行工會發布「呼籲程序應公開透明，反對黑箱作業」；「未完成員工安置計畫協商前，不得向主管機關送件」等4點聲明。（中央社檔案照片）</em></p>
 
 （中央社記者 呂晏慈 台北16日電）中信金控今天晚間宣布以新台幣310億元取得安泰銀行所有股權。安泰銀行工會發布4點聲明，呼籲程序應公開透明，反對黑箱作業；未完成「員工安置計畫」協商前，不得向主管機關送件；全體員工留任，落實「同工同酬」與年資承認；以及提供優離優退方案。
 
@@ -1928,7 +1940,7 @@ AI發展與利率走向籠罩不確定性 美股收盤盡墨
 
 *2026-12-16 20:08｜更新：2026-12-16 20:16｜江明晏*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1350x900_wmkn_0_C20261216000212.jpg?w=1200&ssl=1&quality=75" alt="特力集團旗下中欣實業邁向興櫃。圖為中欣實業董事長何湯雄（左）、中欣實業總經理謝有全（右）。（中欣實業提供） 中央社記者江明晏傳真 115年12月16日"></div><p align="center"><em>特力集團旗下中欣實業邁向興櫃。圖為中欣實業董事長何湯雄（左）、中欣實業總經理謝有全（右）。（中欣實業提供） 中央社記者江明晏傳真 115年12月16日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1350x900_wmkn_0_C20261216000212.jpg&q=75" alt="特力集團旗下中欣實業邁向興櫃。圖為中欣實業董事長何湯雄（左）、中欣實業總經理謝有全（右）。（中欣實業提供） 中央社記者江明晏傳真 115年12月16日"></div><p align="center"><em>特力集團旗下中欣實業邁向興櫃。圖為中欣實業董事長何湯雄（左）、中欣實業總經理謝有全（右）。（中欣實業提供） 中央社記者江明晏傳真 115年12月16日</em></p>
 
 （中央社記者 江明晏 台北16日電）特力集團旗下中欣實業邁向興櫃，憑藉營建工程整合、多元通路經營與修繕維運3引擎，本業營收連年成長，未來將深耕廠辦、物流設施、社會住宅及大專院校宿舍整建，並衝刺連鎖通路企業修繕維運外包商機。
 

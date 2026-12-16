@@ -84,6 +84,8 @@
 
 *2026-12-16*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F75598f076c060b638a9e8b9597dea670.webp&q=75"></div>
+
 2026年十二月16日 周三 19:44
 
 阿尔及尔——根据共和国总统阿卜杜勒马吉德·特本的委托，国务部长兼外交、海外侨民事务及非洲事务部长艾哈迈德·阿塔夫（Ahmed Attaf）先生于今天星期三抵达比利时首都布鲁塞尔，开始对比利时王国进行正式访问。外交部的一份公报发布了这一消息。
@@ -93,6 +95,8 @@
 ### 阿尔及利亚呼吁在联合国主持下，加强人工智能的全球治理
 
 *2026-12-16*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F26971971f45ce6bbad42bed676ca7e00.webp&q=75"></div>
 
 阿尔及利亚呼吁在联合国主持下，加强人工智能的全球治理
 
@@ -119,6 +123,8 @@
 ### 布哈里强调，所有相关参与方都必须积极参与各项优先事项的落实工作
 
 *2026-12-16*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fd14a91a3efb2c8719193bbf5013f313c.webp&q=75"></div>
 
 布哈里强调，所有相关参与方都必须积极参与各项优先事项的落实工作
 

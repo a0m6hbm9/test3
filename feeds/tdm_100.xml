@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-16T23:45:00+00:00</updated>
+  <updated>2026-12-17T06:35:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -209,6 +209,24 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1272657"/>
     <published>2026-12-14T14:36:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1273683</id>
+    <title>習近平結束訪美  王毅: 中美元首外交成功收官</title>
+    <updated>2026-12-17T06:35:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F86fb0b07639545125ac1f67b44ea395f.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 國家主席習近平結束在美國出席 20國集團領導人峰會，當地週三 (16日) 上午離開邁阿密返回北京。
+</p>
+<p>中共中央政治局委員、外長王毅向隨行記者介紹今次訪問情況，提到美國總統特朗普為習近平舉行峰會期間唯一一場雙邊晚宴，體現對習近平的尊重和中美關係的重視。兩國元首在友好和務實氛圍中，就共同關心的問題深入交換意見，達成新的合作共識。雙方同意保持經貿渠道磋商，解決各自合理關切，擴大互利合作清單，包括在晶片領域開展合作。
+</p>
+<p>王毅稱，邁阿密會晤具有承前啟後的重要意義，實現今年(2026年)中美元首外交成功收官，為明年兩國關係發展打下良好基礎，釋放中美關係繼續保持總體穩定的積極信號，為動盪不安的世界帶來更多信心和希望。 (梁舒婷  歐婉姍)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1273683"/>
+    <published>2026-12-17T06:35:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1273674</id>
@@ -2045,23 +2063,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1273296"/>
     <published>2026-12-16T07:02:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1273284</id>
-    <title>習近平:堅定合作信心讓智能技術安全普惠</title>
-    <updated>2026-12-16T19:02:09.421731+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F38774c1c785842ead30cf2ea040af31e.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 在美國邁阿密舉行的 20國集團(G20)峰會閉幕。國家主席習近平在第 2天會議上，圍繞“能源富足”和“創新”議題發表重要講話。
-</p>
-<p>習近平指出，當前國際能源格局深度調整，機遇和挑戰交織疊加。20國集團應當堅持多措並舉，合力實現全球能源共享富足的美好願景，包括大力提高能源可及性；切實維護能源安全；穩步推進能源轉型；積極開展礦產合作。他稱，中國已建成全球最大可再生能源體系和最完整清潔能源產業鏈，願同各方持續加強全球能源合作。
-</p>
-<p>習近平又稱，智能技術發展為世界提供機遇，也帶來挑戰。中國主張人工智能應秉持以人為本、向上向善理念，確保始終成為人類的可控可信工具，有利於生產力發展和社會進步、提高人民生活水平及世界和平穩定。各方要堅定合作信心，堅持互利共贏，讓智能技術安全、可靠、普惠，更好造福全人類。 (梁舒婷 鄭家賜)<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1273284"/>
-    <published>2026-12-16T06:46:00+00:00</published>
   </entry>
 </feed>
