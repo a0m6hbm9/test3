@@ -1,3 +1,19 @@
+### 越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
+
+*2026-12-16 03:36｜更新：2026-12-16 03:40｜Vietnam+ (VietnamPlus)*
+
+当地时间12月15日，越共中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/2DvYxTaDeehLzgmpirKBu3la0L1RO1fpxW9akzGdw5PSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW791BzebH1RMc-sRQZ7WlqLZaF0L3npgeL6i9dW3xLtJIbNXN1a3V4TNM6_LoMtOvU1EKlndd9f_7trxK_evBw4mk_vVt0zrfVyWPhppUXMS1B/vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222744-1.jpg.avif?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社</em></p>
+
+越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
+
+当地时间12月15日下午，越共中央总书记、国家主席苏林率越南高级代表团离开美国迈阿密市，圆满结束应美利坚合众国总统唐纳德·特朗普（Donald J. Trump）邀请，于12月12日至15日赴美出席2026年二十国集团（G20）峰会并在美国开展双边活动的行程。
+
+標籤：苏林总书记、G20峰会、习近平总书记、越中命运共同体、APEC、东盟、供应链、越俄全面战略伙伴、ART谈判、荷兰首相罗布·耶滕
+
+
+---
 ### 越南国会常务委员会第九次会议：确保各项决策得到认真、统一、有效落实
 
 *2026-12-15 20:13｜更新：2026-12-15 20:19｜Vietnam+ (VietnamPlus)*
@@ -30,19 +46,45 @@
 
 
 ---
-### 2026年“越南—欧盟日”：弘扬遗产价值 促进可持续发展
+### 富国岛喜迎APEC 2027：领略“玉岛”的醉美夕阳
 
-*2026-12-15 16:49｜更新：2026-12-15 16:52｜Vietnam+ (VietnamPlus)*
+*2026-12-16 08:00｜Vietnam+ (VietnamPlus)*
 
-12月15日，越南外交部同欧盟驻越南代表团在河内共同举办题为“弘扬遗产价值 促进可持续发展”的2026年“越南—欧盟日”活动。
+当夕阳余晖将吻桥畔的天际线染成一片绯红，素有“玉岛”美誉的富国岛不仅展现出世界知名度假天堂的迷人魅力，更彰显其作为国际交流与融合重要平台的独特地位。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=800&ssl=1&quality=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
 
-国际合作在顺化遗产保护工作中发挥重要作用
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
 
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+標籤：APEC 2027、富国岛
 
-標籤：黎氏秋姮副部长、钵场民间艺人、陶瓷制品、欧盟、遗产价值、可持续发展、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+---
+### 富国岛焕发新面貌
+
+*2026-10-16 08:00｜Vietnam+ (VietnamPlus)*
+
+越共中央政治局于2026年8月22日颁布了关于在新纪元将越南旅游业发展成为支柱经济产业的第26-NQ/TW号决议，明确提出逐步将富国建设成为新的经济增长极、具有国际竞争力的高端海滨度假旅游中心，吸引大型国际活动落户。富国在充分发挥自然景观和度假旅游优势的同时，正加快基础设施建设，特别是推进服务于2027年亚太经合组织（APEC）领导人非正式会议周的重点工程，为经济和旅游业发展注入新动力，进一步提升这座“玉岛”的地位。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=800&ssl=1&quality=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+
+標籤：越共中央政治局、亚太经合组织、富国
+
+
+---
+### 坚江省建设和升级技术基础设施 为2027年APEC峰会提供服务
+
+*2025-03-19 08:15｜Vietnam+ (VietnamPlus)*
+
+为服务于2027年在富国岛举行的亚太经合组织（APEC）峰会周，坚江省积极建设和升级许多重点项目和工程，例如：将富国国际机场建设为4E级；安泰国际海港升级至100公顷规模；投资湖泊和水厂，改造阳东河，建设废水和生活垃圾处理厂；建设APEC多功能综合体，包括会议展览中心、多功能礼堂、国际新闻中心、APEC广场、酒店高层综合体、免税购物中心和多功能文化艺术宫等。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/MLEOCBr0H1YaveOAgSgFD2Ws3yKCuqxARsp9PhPMoeSFwzcRdfRneYq4azs67TjVQnaehN9CZr5BgkPTyGZZwQ/vnanet_01-isom-apec.jpg.avif?w=800&ssl=1&quality=75" alt="2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕"></div>
+
+2027年APEC ISOM会议在嘉莱省举行：拉开2027年越南APEC年序幕
+
+標籤：富国岛、亚太经合组织、安泰国际海港、富国国际机场、APEC多功能综合体
 
 
 ---
@@ -62,38 +104,6 @@
 
 
 ---
-### 越南吸引外资超580亿美元
-
-*2026-12-03 15:14｜更新：2026-12-03 15:19｜Vietnam+ (VietnamPlus)*
-
-在581.1亿美元的注册外资总额中，注册资本315.9亿美元，新批项目达3815个，项目数量和注册资本分别较去年同期增长3.2%和72.5%。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif?w=800&ssl=1&quality=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
-
-岘港拓展发展空间、联通全球：整合资源提升国际竞争力
-
-《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
-
-標籤：吸引外资数据、注册资本、实际到位资金、加工制造业、领跑、新加坡对越投资、外资增资、并购、越南对外投资、Nghị quyết 79
-
-
----
-### 调整进出口发展重心
-
-*2026-12-02 03:26｜Vietnam+ (VietnamPlus)*
-
-多年来，出口一直是推动越南经济增长的重要动力。通过拓展市场、吸引外资、参与自由贸易协定以及逐步融入国际生产链，越南创造了更多就业机会，推动了经济结构调整。然而，适合上一阶段的发展方式未必能够满足下一阶段的要求。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bKB08O_S664AscxONkJxkzlutkjcs5lc-INuXOaPM8l-ARqcKlcCEWcgjWYXAmh3j2-Dv-DyWEzXTw1EwSIJdlSTR4o7gPC-GeybqvnSvBPFRYFyC7X08JWAL6lw00raQnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-lien-chieu-mo-cua-ngo-logistics-moi-cho-da-nang-8965355.jpg.avif?w=800&ssl=1&quality=75" alt="莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社"></div><p align="center"><em>莲沼港一期工程全景：港区内部集疏运道路系统逐步成型，为港口与后方交通网络衔接奠定基础。图：越通社</em></p>
-
-岘港拓展发展空间、联通全球：整合资源提升国际竞争力
-
-《岘港市至2050年总体规划（展望2075年）》为城市未来发展描绘了新的蓝图，不仅拓展了城市发展空间，也明确了新的经济增长方向，目标是将岘港建设成为区域性经济、金融、科技、物流和旅游中心。凭借优越的地理位置、丰富的文化遗产和多样的自然资源，岘港正迎来新的发展机遇。如何有效筹集和配置资源，在推动经济增长的同时改善民生，是城市迈向国际化必须解决的重要课题。
-
-標籤：进出口、出口、越南经济、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-
----
 ### 越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
 
 *2026-12-16 05:12｜更新：2026-12-16 05:16｜Vietnam+ (VietnamPlus)*
@@ -107,22 +117,6 @@
 越共中央总书记、国家主席苏林在出席于美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会期间，于当地时间12月14日下午（越南时间12月15日上午）与美国总统唐纳德·特朗普（Donald Trump）共同签署了《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。
 
 標籤：G20峰会、多拉尔宣言、越美结束ART谈判、全球科技论坛、商业合同、融入国际社会、越共中央总书记、国家主席苏林、唐纳德·特朗普总统、CPTPP
-
-
----
-### 越共中央总书记、国家主席苏林在G20峰会期间会见多国领导人
-
-*2026-12-16 03:36｜更新：2026-12-16 03:40｜Vietnam+ (VietnamPlus)*
-
-当地时间12月15日，越共中央总书记、国家主席苏林分别会见了中共中央总书记、国家主席习近平以及荷兰首相、印度总理、新加坡总理和俄罗斯外长。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/2DvYxTaDeehLzgmpirKBu3la0L1RO1fpxW9akzGdw5PSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW791BzebH1RMc-sRQZ7WlqLZaF0L3npgeL6i9dW3xLtJIbNXN1a3V4TNM6_LoMtOvU1EKlndd9f_7trxK_evBw4mk_vVt0zrfVyWPhppUXMS1B/vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-9222744-1.jpg.avif?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林出席二十国集团峰会第二阶段全体会议。图自越通社</em></p>
-
-越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程
-
-当地时间12月15日下午，越共中央总书记、国家主席苏林率越南高级代表团离开美国迈阿密市，圆满结束应美利坚合众国总统唐纳德·特朗普（Donald J. Trump）邀请，于12月12日至15日赴美出席2026年二十国集团（G20）峰会并在美国开展双边活动的行程。
-
-標籤：苏林总书记、G20峰会、习近平总书记、越中命运共同体、APEC、东盟、供应链、越俄全面战略伙伴、ART谈判、荷兰首相罗布·耶滕
 
 
 ---
@@ -590,20 +584,6 @@
 
 
 ---
-### 越共中央总书记、国家主席苏林会见美国企业集团代表
-
-*2026-12-13 23:43｜更新：2026-12-13 23:53｜Vietnam+ (VietnamPlus)*
-
-在美国出席G20峰会并开展双边工作期间，当地时间12月13日上午（河内时间当天晚间），越共中央总书记、国家主席苏林在佛罗里达州迈阿密市会见了美国多家公司和集团代表。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/kHpkfDs1HCUtht-DhR6j3Ln0nVqhVB_CThts4k7LkWfQwoj9qMUGSXA0R5hkKxNj/vnanet-npn-3.jpg.avif?w=800&ssl=1&quality=75" alt="越南外交部发言人范秋姮。图自越通社"></div><p align="center"><em>越南外交部发言人范秋姮。图自越通社</em></p>
-
-外交部例行记者会：越共中央总书记、国家主席苏林赴美出席G20峰会并开展系列双边活动，行程丰富、意义重大
-
-標籤：苏林、美国企业、G20峰会、迈阿密、莫德纳、波音、越美合作
-
-
----
 ### 越南旅游业绿色转型：从承诺到实质行动
 
 *2026-12-15 15:39｜更新：2026-12-15 15:43｜Vietnam+ (VietnamPlus)*
@@ -765,3 +745,19 @@
 从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
 標籤：文体旅十大新闻、越南文化体育与旅游部、文化报、第80-NQ/TW号决议、第26-NQ/TW号决议、候选事件、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
+
+
+---
+### 2026年“越南—欧盟日”：弘扬遗产价值 促进可持续发展
+
+*2026-12-15 16:49｜更新：2026-12-15 16:52｜Vietnam+ (VietnamPlus)*
+
+12月15日，越南外交部同欧盟驻越南代表团在河内共同举办题为“弘扬遗产价值 促进可持续发展”的2026年“越南—欧盟日”活动。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/-VOlyX_IDvYSN7Rzb4LvjwcxJlscdZGmfo7vN5Lc0hA4t-wOu5dN76kjq6FTUnzbkQuksmvUMA8y2RKq1n_inmsDzi1jEJlefBSavQoSisSCymtVdc54v74BFIoRWPXwW3k4M5menQ9ABP4bbN3cHg/vnanet_potal-hue-dien-kien-trung-long-lay-trong-nang-thu-vang-9054056.jpg.avif?w=800&ssl=1&quality=75" alt="在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社"></div><p align="center"><em>在金秋暖阳的映照下，顺化大内中的建中殿既尽显庄严古朴之美，又焕发出绚丽光彩。图自越通社</em></p>
+
+国际合作在顺化遗产保护工作中发挥重要作用
+
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+
+標籤：黎氏秋姮副部长、钵场民间艺人、陶瓷制品、欧盟、遗产价值、可持续发展、CPTPP、NQ 59、HNNG 33_2、NQ10

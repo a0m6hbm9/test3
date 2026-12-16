@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title><![CDATA[BBC News English（英國廣播公司英文）]]></title>
-  <updated>2026-12-16T00:16:03+00:00</updated>
+  <updated>2026-12-16T01:25:10+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -91,16 +91,6 @@
     <published>2026-12-16T00:16:03+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Harry and Meghan share Christmas card with Archie and Lilibet at their home]]></title>
-    <updated>2026-12-15T22:01:19+00:00</updated>
-    <content type="html"><![CDATA[<p>The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.]]></summary>
-    <published>2026-12-15T22:01:19+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss</id>
     <title><![CDATA[Point at which humans can no longer keep pace with AI has begun, Anthropic says]]></title>
     <updated>2026-12-15T18:02:43+00:00</updated>
@@ -121,34 +111,54 @@
     <published>2026-12-15T17:24:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[The teen sprinter whose unusual running style went viral]]></title>
-    <updated>2026-12-15T06:32:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.
+    <id>https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Pre-Christmas Tube strikes called off after talks]]></title>
+    <updated>2026-12-15T20:44:32+00:00</updated>
+    <content type="html"><![CDATA[<p>Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.]]></summary>
-    <published>2026-12-15T06:32:28+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.]]></summary>
+    <published>2026-12-15T20:44:32+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Car finance compensation scheme axed - how does it affect you?]]></title>
-    <updated>2026-12-15T14:30:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.
+    <id>https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Trump puts his stamp on G20 in summit showcasing divisions between US and allies]]></title>
+    <updated>2026-12-16T01:25:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Instead of global economic growth, Trump's G20 in Miami was largely marked by divisions over Russia's war in Ukraine, writes BBC's North America editor Sarah Smith.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.]]></summary>
-    <published>2026-12-15T14:30:22+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Instead of global economic growth, Trump's G20 in Miami was largely marked by divisions over Russia's war in Ukraine, writes BBC's North America editor Sarah Smith.]]></summary>
+    <published>2026-12-16T01:25:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm8942yj1lgno?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Murdered woman was trying to help friend who killed her, sister says]]></title>
-    <updated>2026-12-15T11:36:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Delia McInerney knew George Gordon for two decades before he murdered her and stored her in a freezer.
+    <id>https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[They built a $200m migrant bail empire - now they face disturbing allegations of abuse]]></title>
+    <updated>2026-12-16T00:23:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm8942yj1lgno?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Delia McInerney knew George Gordon for two decades before he murdered her and stored her in a freezer.]]></summary>
-    <published>2026-12-15T11:36:15+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.]]></summary>
+    <published>2026-12-16T00:23:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Ballet helps children in Nairobi's biggest slum leap towards their dreams]]></title>
+    <updated>2026-12-16T00:25:42+00:00</updated>
+    <content type="html"><![CDATA[<p>Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.]]></summary>
+    <published>2026-12-16T00:25:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[How much is the BBC licence fee and how could it change?]]></title>
+    <updated>2026-12-15T20:34:08+00:00</updated>
+    <content type="html"><![CDATA[<p>The corporation says it needs a new funding model to sustain its public service mission.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The corporation says it needs a new funding model to sustain its public service mission.]]></summary>
+    <published>2026-12-15T20:34:08+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -159,16 +169,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary><![CDATA[G20 tensions and BBC funding plans are the top stories in Wednesday's papers.]]></summary>
     <published>2026-12-15T23:26:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Beijing to Balmoral: Is UK entering a new era with China?]]></title>
-    <updated>2026-12-15T06:10:48+00:00</updated>
-    <content type="html"><![CDATA[<p>Burnham's first meeting with Xi seemed to signal that Britain is ready for a more predictable relationship with Beijing, writes the BBC's Laura Bicker.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Burnham's first meeting with Xi seemed to signal that Britain is ready for a more predictable relationship with Beijing, writes the BBC's Laura Bicker.]]></summary>
-    <published>2026-12-15T06:10:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqy4j3yvry3mo?at_medium=RSS&amp;at_campaign=rss</id>
@@ -191,14 +191,14 @@
     <published>2026-12-15T19:32:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&amp;at_campaign=rss</id>
-    <title><![CDATA[Pre-Christmas Tube strikes called off after talks]]></title>
-    <updated>2026-12-15T20:44:32+00:00</updated>
-    <content type="html"><![CDATA[<p>Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.
+    <id>https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss</id>
+    <title><![CDATA[Harry and Meghan share Christmas card with Archie and Lilibet at their home]]></title>
+    <updated>2026-12-15T22:01:19+00:00</updated>
+    <content type="html"><![CDATA[<p>The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary><![CDATA[Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.]]></summary>
-    <published>2026-12-15T20:44:32+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary><![CDATA[The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.]]></summary>
+    <published>2026-12-15T22:01:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss</id>

@@ -1,3 +1,47 @@
+### 韩美防长在美举行会谈 强调推动同盟现代化
+
+*2026-12-16 10:20｜李政芸*
+
+韩联社华盛顿12月15日电 韩国国防部长官姜信哲15日在美国五角大楼同美国防长赫格塞思举行会谈。双方在开场发言中重申韩美同盟牢不可破，强调将推动同盟现代化建设并保持高度战备态势。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216001100881_05_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国防长赫格塞思举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）"></div>
+
+当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国防长赫格塞思举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）
+
+姜信哲表示，韩美是“血盟”，双方在长期互信与合作的基础上不断深化同盟关系。面对安全环境和科学技术的变化，韩美同盟正处于亟待重新出发、实现新跨越的历史关头。韩国明年国防预算规模创历史新高，韩方将以此推动科技强军。
+
+赫格塞思对韩方持续加大国防投入、优先提升军事实力与战备水平表示感谢。他指出，美方同韩方一样无意寻求冲突，美方将继续联合韩国及其他盟友，威慑并遏制危及美国本土安全的势力。
+
+赫格塞思还表示，美国国防部高度评价韩军的实力，将继续同韩方加强协作，确保韩美同盟保持高度战备态势与合理军事部署。他强调，推进韩美同盟现代化将使同盟关系空前强大且持久稳固。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216001100881_03_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）同美国防长赫格塞思（右三）举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）"></div>
+
+当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）同美国防长赫格塞思（右三）举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）
+
+lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216001700038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+
+
+---
+### 简讯：李在明19日将在迈阿密与特朗普举行会谈
+
+*2026-12-16 10:03｜边龙珠*
+
+韩联社迈阿密12月15日电 韩国国家安保室长魏圣洛15日在美国迈阿密市区的新闻中心举行记者会并表示，总统李在明将于18日（韩国时间19日上午）在迈阿密同美国总统特朗普举行会谈。
+
+李在明近日为出席二十国集团（G20）领导人峰会访美。这将是李在明就任后举行的第四次韩美领导人会谈。
+
+魏圣洛表示，韩美两国领导人将以此前积累的合作成果为基础，推动韩美同盟朝着更加坚实、互惠的方向发展，同时讨论如何在经济、安全等各领域进一步取得两国民众能够切实感受到的实际成果。双方还将就维护韩半岛和平稳定的合作方案交换意见。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910560001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216001700038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+
+简讯：李在明19日将在迈阿密与特朗普举行会谈
+
+
+---
 ### 快讯：李在明19日将在迈阿密与特朗普举行会谈
 
 *2026-12-16 09:47｜边龙珠*
@@ -32,7 +76,7 @@
 
 就韩半岛问题，李在明强调，维护韩半岛及东北亚地区和平稳定对韩中关系持续发展至关重要，希望中方继续为实现半岛和平共处发挥建设性作用。习近平表示，面对变乱交织的国际形势，中方始终致力于维护地区和平稳定，愿同韩方保持密切沟通协调。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121600470001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121600470001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 李在明会后在社交平台X发文称，当前韩半岛周边主要国家间对话日益活跃，正是推动半岛局势向好发展的良机。他还表示，韩中两国作为近邻，能够如此频繁会晤、坦诚交流，是两国关系全面恢复的重要成果。（完）
 
@@ -130,7 +174,7 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
 李在明表示，维护韩半岛及东北亚和平稳定对韩中关系持续发展至关重要，并呼吁中方继续为实现韩半岛和平共处作出建设性努力。双方商定以明年韩中建交35周年为契机，加强各领域交流。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121600460001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121600460001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 lizhengyun@yna.co.kr
 
@@ -380,18 +424,6 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
 
 ---
-### 15：30外汇汇率:1美元=1344.4韩元
-
-*2026-12-15 15:30｜中文新闻组*
-
-韩元对美元汇率报1344.4，较前一交易日下跌22.1韩元。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216001700038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
-
-15：30外汇汇率:1美元=1344.4韩元
-
-
----
 ### 李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
 
 *2026-12-15 15:16｜张黎莉*
@@ -406,7 +438,11 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/16/MYH20261216001700038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美国举行双边会晤"></div><p align="center"><em>韩中领导人在美国举行双边会晤</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
 
 李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
 
@@ -434,11 +470,11 @@ zhanglili456@yna.co.kr
 
 韩国安高官魏圣洛：将力推韩美安全磋商获进展
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 韩联参议长人选：韩美移交战权条件已很成熟
 
@@ -460,11 +496,11 @@ zhanglili456@yna.co.kr
 
 当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -488,11 +524,11 @@ zhanglili456@yna.co.kr
 
 韩文体部长官人选：“韩流”有望进一步拓展中国市场
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -518,11 +554,11 @@ zhanglili456@yna.co.kr
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 韩行安、文体两部部长人选听证报告获国会通过
 
@@ -544,11 +580,11 @@ zhanglili456@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -574,11 +610,11 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -598,11 +634,11 @@ lizhengyun@yna.co.kr
 
 详讯：韩国光复节特赦84万人 含革新党前党首曹国
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -622,11 +658,11 @@ lizhengyun@yna.co.kr
 
 李在明13日起出访美国和秘鲁 将出席G20峰会
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -648,11 +684,11 @@ lizhengyun@yna.co.kr
 
 康锦实还介绍，她曾在由美国政府成立、支持六二五战争（韩国战争）战后重建项目的“亚洲基金会”担任理事职务10年，近期还通过律所与战略咨询公司“亚洲集团”进行了交流。她解释称，自己身为律师开展了各种全球性活动，并非仅涉及中国。（完）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -672,11 +708,11 @@ lizhengyun@yna.co.kr
 
 韩捷领导人通话高度评价两国签署核电站建设项目合同
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -698,11 +734,11 @@ lizhengyun@yna.co.kr
 
 当地时间12月10日，在美国华盛顿特区联合车站，魏圣洛回答韩媒记者提问。 韩联社
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -722,11 +758,11 @@ lizhengyun@yna.co.kr
 
 详讯：韩国国会通过最高院院长曹喜大弹劾案
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -748,71 +784,11 @@ lizhengyun@yna.co.kr
 
 资料图片：11月4日，在首尔站候车室，电视播放有关朝鲜射弹的新闻节目。 韩联社
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
-
-
----
-### 详讯：韩国国会通过最高院院长曹喜大弹劾案
-
-*2026-12-10 20:09｜尹洪京*
-
-韩联社首尔12月10日电 韩国国会10日召开全体会议，在执政党共同民主党的主导下表决通过大法院（最高法院）院长曹喜大弹劾案。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121023090001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月10日，在韩国国会，国民力量议员们手举标语牌，抗议弹劾大法院院长曹喜大。 韩联社"></div>
-
-12月10日，在韩国国会，国民力量议员们手举标语牌，抗议弹劾大法院院长曹喜大。 韩联社
-
-当天，该案在出席的180名议员中以169票赞成、4票反对、3票弃权、4票无效的结果获得通过，最大在野党国民力量缺席表决。据此，宪法裁判所（宪法法院）启动针对大法院院长的弹劾审理程序，这在韩国宪政史上尚属首次。
-
-这也是韩国国会史上第二次投票表决大法院院长弹劾案。上一次是在1985年（第十二届国会），新韩民主党针对时任大法院院长俞泰兴发起弹劾。
-
-由于国会已向代收人送达弹劾表决书，曹喜大于当晚7时9分被暂停职务，由大法院法官千大烨代行院长一职。宪法法院须在受理弹劾表决书的180天内作出裁决。若宪法法院‌至少6名法官赞成，曹喜大将被罢免；若宪法法院裁定弹劾不成立，他将立即恢复职务。
-
-民主党党首金民锡表示，国会本着对宪法和历史负责的使命感作出了重大决断，希望宪法法院根据宪法和法律作出客观且严肃的判断。国民力量党鞭郑点植则表示，今天的不当弹劾不是针对曹喜大一人，而是针对司法部门、宪法秩序和全体国民。他呼吁各方团结一心，行使抵抗不公与压迫的权利。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121021290001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月10日，在韩国国会，国会议长赵正湜前往全体会议会场。 韩联社"></div>
-
-12月10日，在韩国国会，国会议长赵正湜前往全体会议会场。 韩联社
-
-9日下午3时许，共同民主党和四大进步派政党向国会提出关于弹劾曹喜大的议案。弹劾案列举六大弹劾理由，包括曹喜大在“12·3”紧急戒严事件发生时未履行守护司法权的职责；审理在野党有力总统候选人违反《公职选举法》一案时采用不寻常的审判程序等；长期不行使大法官提请权并拒绝再次提请；内乱案庭审程序存在瑕疵等。（完）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121021900001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月10日，在韩国国会，国民力量议员们手举标语牌，抗议弹劾大法院院长曹喜大。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
-
-
----
-### 韩最高院院长曹喜大对弹劾案主张予以驳斥
-
-*2026-12-10 19:59｜刘羽安*
-
-韩联社首尔12月10日电 韩国大法院（最高法院）院长曹喜大10日傍晚在其弹劾案获国会通过后召开记者会，对弹劾案中所列出的弹劾理由予以反驳。
-
-首先，对于在紧急戒严期间未采取措施维护司法权一项，曹喜大辩称，自己当时虽晚到了一些，但参加了自发召集的干部会议，听取了情况汇报，并在会上明确指出戒严违宪违法，指示不得响应戒严法和戒严司令部提出的任何要求。
-
-他表示，最初，司法部门曾准备发表措辞强硬的声明。但在此期间，戒严被解除，故最终发表了措辞较为缓和的声明。
-
-对于弹劾理由中所称其在总统李在明涉嫌违反《公职选举法》一案和前国务总理韩悳洙内乱案中违反程序，曹喜大予以驳斥，称两项理由均与事实不符。
-
-曹喜大表示，两起案件的审判程序均属于大法院依据《刑事诉讼法》等法律行使审判职权的范畴，不违宪、不违法。推进审判程序本身也属于司法职权范畴，在缺乏依据的情况下，仅以程序存在瑕疵为由发起弹劾，有侵害司法独立之虞。（完）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/10/ACK20261210005800881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团"></div>
-
-12月10日，在韩国大法院，曹喜大发表立场。 韩联社/联合采访团
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -834,11 +810,11 @@ lizhengyun@yna.co.kr
 
 韩美国防部门当地时间7日至8日在华盛顿举行核咨商小组第七次会议，重申实现朝鲜无核化是韩美坚定不移的共同目标。 朝鲜劳动党中央委员会总务部长金与正10日发表谈话 ，对该会议结果表示抗议，并主张朝鲜的拥核地位绝对不可侵犯。 朝鲜外务省11日发表声明 ，谴责韩美重申朝鲜无核化目标。（完）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -858,11 +834,11 @@ lizhengyun@yna.co.kr
 
 金正恩向中国和尼泊尔领导人就山洪灾害致慰问电
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -888,11 +864,11 @@ lizhengyun@yna.co.kr
 
 据朝中社5月27日报道，朝鲜导弹总局和国防科学院前一日进行了轻型多用途导弹发射系统和多管战术巡航导弹武器系统试验，国务委员会委员长金正恩到场观摩。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -912,11 +888,27 @@ lizhengyun@yna.co.kr
 
 在全体工作岗位中，在同一岗位连续工作一年以上的占比78.6%，因退休、离职而出现人员更替的工作岗位占比11%，因企业业务拓展等新增的就业岗位占比10.4%，因企业倒闭或业务缩减等消失的岗位有256万个。（完）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
+
+---
+### 15：30外汇汇率:1美元=1344.4韩元
+
+*2026-12-15 15:30｜中文新闻组*
+
+韩元对美元汇率报1344.4，较前一交易日下跌22.1韩元。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
+
+15：30外汇汇率:1美元=1344.4韩元
 
 
 ---
@@ -926,11 +918,11 @@ lizhengyun@yna.co.kr
 
 KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -940,11 +932,11 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 
 KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -970,11 +962,11 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 韩11月外储4492.6亿美元 创近4年7个月新高
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -1000,11 +992,11 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -1014,11 +1006,11 @@ lizhengyun@yna.co.kr
 
 KOSDAQ收盘报734.17点，较前一交易日上升26.29点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -1028,11 +1020,11 @@ KOSDAQ收盘报734.17点，较前一交易日上升26.29点。
 
 KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -1042,11 +1034,11 @@ KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 
 韩元对美元汇率报1322.3，较前一交易日上升5.4韩元。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 15：30外汇汇率：1美元=1322.3韩元
 
@@ -1058,11 +1050,11 @@ KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 
 KOSPI开盘报5163.16点，较前一交易日上升98.84点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -1072,11 +1064,11 @@ KOSPI开盘报5163.16点，较前一交易日上升98.84点。
 
 KOSDAQ开盘报722.30点，较前一交易日上升14.42点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -1098,11 +1090,11 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 2025年第三季度到2026年第三季度全球HBM市场份额，橙色为SK海力士，蓝色为三星电子。 “对位研究”供图（图片严禁转载复制）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>
 
 
 ---
@@ -1120,8 +1112,8 @@ SK海力士和三星电子HBM4 韩联社/SK海力士和三星电子供图（图�
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2019/08/22/77/PCM20190822000177990_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片 韩联社"></div><p align="center"><em>资料图片 韩联社</em></p>
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216095635_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美实施空中联演“双鹰”"></div><p align="center"><em>韩美实施空中联演“双鹰”</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261216/ck_339_20261216090113_P2.jpg?w=1200&ssl=1&quality=75" alt="韩美防长会晤"></div><p align="center"><em>韩美防长会晤</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602430088100_P2.jpg?w=1200&ssl=1&quality=75" alt="金正恩视察新建蔬菜加工厂"></div><p align="center"><em>金正恩视察新建蔬菜加工厂</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602290088100_P2.jpg?w=1200&ssl=1&quality=75" alt="韩中领导人在美会晤"></div><p align="center"><em>韩中领导人在美会晤</em></p>

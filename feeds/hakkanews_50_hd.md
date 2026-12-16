@@ -406,7 +406,7 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-file-1797319189.webp?w=1200&ssl=1&quality=75" alt="經國大橋空拍圖。新竹縣政府提供"></div><p align="center"><em>經國大橋空拍圖。新竹縣政府提供</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2-1.webp?w=1200&ssl=1&quality=75" alt="經國大橋空拍圖。新竹縣政府提供"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2-1.webp?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1.webp?w=1200&ssl=1&quality=75" alt="楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉"></div><p align="center"><em>楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉</em></p>
 
@@ -808,7 +808,7 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-bin-cheng-san-zhe-ye-page0001-1.webp?w=1200&ssl=1&quality=75" alt="團隊所設計之檳城二日遊介紹三折頁。客不容緩團隊提供"></div><p align="center"><em>團隊所設計之檳城二日遊介紹三折頁。客不容緩團隊提供</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-bin-cheng-san-zhe-ye-page0002-1.webp?w=1200&ssl=1&quality=75" alt="團隊所設計之檳城二日遊介紹三折頁。客不容緩團隊提供"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-bin-cheng-san-zhe-ye-page0002-1.webp?w=1200&ssl=1&quality=75"></div>
 
 除了紙本導引外，他們也架設了檳城客家之旅網站，從歷史建築、信仰文化，到飲食、產業與日常生活等分類劃分，共設計出五條不同主題的「客跡」路線，囊括景點資訊、歷史沿革、參觀重點以及小知識，用華文、英文、馬來文三語呈現，帶領遊客探索客家人在檳城留下的足跡。他們期待遊客到訪檳城時，除了看見美麗的風景外，也能循著客家慢慢探索，感受歲月中持續流傳的故事。
 
@@ -1388,7 +1388,7 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-2706692-0.webp?w=1200&ssl=1&quality=75" alt="新書發表會現場座無虛席，與會貴賓及民眾開心合影留念。高市府客委會提供"></div><p align="center"><em>新書發表會現場座無虛席，與會貴賓及民眾開心合影留念。高市府客委會提供</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-2706691-0.webp?w=1200&ssl=1&quality=75" alt="與會貴賓共同見證《野蓮鳥歸來吔》繪本新書發表。高市府客委會提供"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-2706691-0.webp?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-1-2.webp?w=1200&ssl=1&quality=75" alt="台灣紅龍果登上日本小學營養午餐 茨城縣590名師生讚清甜爽口"></div><p align="center"><em>台灣紅龍果登上日本小學營養午餐 茨城縣590名師生讚清甜爽口</em></p>
 
@@ -2608,7 +2608,7 @@ LINE – 相簿內容使用協議 同意提供相簿項目資訊後可以使用�
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-934330175-1846889539980039-8928735385743995687-n.webp?w=1200&ssl=1&quality=75" alt="高雄友善跑步地圖整合跑者及在地店家意見，提供路線、補水、寄物及淋浴等資訊。高雄運發局提供"></div><p align="center"><em>高雄友善跑步地圖整合跑者及在地店家意見，提供路線、補水、寄物及淋浴等資訊。高雄運發局提供</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-939602105-1870361514117046-1693306630616786315-n.webp?w=1200&ssl=1&quality=75" alt="高雄友善跑步地圖整合跑者及在地店家意見，提供路線、補水、寄物及淋浴等資訊。高雄運發局提供"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-939602105-1870361514117046-1693306630616786315-n.webp?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-1-4.webp?w=1200&ssl=1&quality=75" alt="動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱"></div><p align="center"><em>動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱</em></p>
 
@@ -3312,7 +3312,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-2-2.webp?w=1200&ssl=1&quality=75" alt="新竹縣雲端聯合服務中心操作系統圖片。竹縣府提供"></div><p align="center"><em>新竹縣雲端聯合服務中心操作系統圖片。竹縣府提供</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-3-1.webp?w=1200&ssl=1&quality=75" alt="新竹縣雲端聯合服務中心操作系統圖片。竹縣府提供"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-3-1.webp?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-1-4.webp?w=1200&ssl=1&quality=75" alt="免出門也能用敬老愛心卡！新竹縣推「委託代買」開放申請"></div><p align="center"><em>免出門也能用敬老愛心卡！新竹縣推「委託代買」開放申請</em></p>
 
@@ -3666,7 +3666,7 @@ icyball冰球樂團也把2026跨年夜獻給台中觀眾。台中市政府提供
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-f4202300-d52e-46a3-95a4-83a316ac5ca5.webp?w=1200&ssl=1&quality=75" alt="苗栗縣政府8日舉辦「光啟山海・驚艷苗栗－2027台灣燈會形象影片暨燈區亮點揭曉記者會」，發布本次燈會形象影片，並搶先揭曉13個特色燈區亮點。苗縣府提供"></div><p align="center"><em>苗栗縣政府8日舉辦「光啟山海・驚艷苗栗－2027台灣燈會形象影片暨燈區亮點揭曉記者會」，發布本次燈會形象影片，並搶先揭曉13個特色燈區亮點。苗縣府提供</em></p>
 
-<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-02dc7905-43ee-48d8-a362-787677f02a22.webp?w=1200&ssl=1&quality=75" alt="2027台灣燈會規劃13個地方特色燈區，包含客家親子劇區、原住民、新住民、農村再生及地方職人等主題。苗縣府提供"></div>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-02dc7905-43ee-48d8-a362-787677f02a22.webp?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-1-2.webp?w=1200&ssl=1&quality=75" alt="漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」"></div><p align="center"><em>漲！北北基計程車明年4月起跳價「100元」、夜間加收費「30元」</em></p>
 

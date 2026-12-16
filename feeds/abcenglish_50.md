@@ -1,3 +1,13 @@
+### 'Unsophisticated' hackers blamed by police for spate of NSW attacks
+
+*2026-12-16 00:57｜Miriah Davis*
+
+Authorities have warned due to AI the frequency and scale of data breaches by cyber attackers had significantly increased in NSW and across the country.
+
+標籤：Cyber Crime、State and Territory Government
+
+
+---
 ### Firefighter injured, home lost in Snowy Mountains blaze
 
 *2026-12-16 00:49｜Melinda Hayter and Simon Wallace*
@@ -38,7 +48,7 @@ The US Justice Department asks a federal appeals court to let work begin on the 
 
 
 ---
-### Calls to end supermarket duopoly in favour of 'little guys'
+### Shelves empty at some Woolworths but full at local independent grocers
 
 *2026-12-16 00:29｜Andrew Chounding and Rachel Jennings*
 
@@ -64,7 +74,7 @@ A fossilised lower jaw bone, suspected to be from a saltwater crocodile, is esti
 
 US President Donald Trump says he is open to AI guardrails, provided Chinese President Xi Jinping agrees to them too.
 
-標籤：World Politics、AI
+標籤：World Politics
 
 
 ---
@@ -78,11 +88,11 @@ Two commercial cray fishermen are airlifted to hospital after their boat suffers
 
 
 ---
-### Volodymyr Zelenskyy says he is willing to step down if it would help end war
+### Zelenskyy willing to step down if it would help end war
 
 *2026-12-15 23:58*
 
-Donald Trump said Volodymyr Zelenskyy should step down, adding, "Let him do it."
+Donald Trump said Volodymyr Zelenskyy should step down, adding: "Let him do it."
 
 標籤：Unrest, Conflict and War、World Politics、Government and Politics
 
@@ -235,13 +245,3 @@ Australia's National Indigenous Children's Commissioner is among leading experts
 South Australian hospitals have seen almost double the number of patients struck down by heat in recent weeks as parts of the state continue to swelter through a severe heatwave.
 
 標籤：Heatwaves、Weather
-
-
----
-### Live: ASX opens sharply lower, Wall Street worries drive another losing session
-
-*2026-12-15 20:19｜Stephen Letts*
-
-The ASX has opened sharply lower and is set for its fourth losing session as the selling continues on Wall Street. Follow the day's events and insights from our business reporters on our live blog.
-
-標籤：Stock Market、Financial Markets、Currency、Cryptocurrency、Economy、Company News

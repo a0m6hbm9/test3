@@ -36,15 +36,13 @@
 
 *2026-12-16 00:21｜更新：2026-12-16 07:29｜Nhan Dan Online*
 
-2027 APEC“越南年”不仅是促进经济合作的契机，也是越南向各成员经济体和国际友人推介文化特色和友好、好客国家形象的宝贵平台。从党和国家的政策、各地方的积极筹备到每一位民众的参与，服务于这一重大盛会的文化外交工作正得到同步推进。
-
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw4FOUKNPcrkaMs84Y8D23yCH-89Q8PplutwIyn36rZAJA/261215a08.png.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月03日星期四 14:04
+2026年12月16日星期三 00:21
 
-社论：为推动越新关系全面高效发展注入新动力
+2027 APEC“越南年”：推广国家形象 提升越南国际地位的良机
 
-应越南社会主义共和国政府总理黎明兴邀请，新加坡共和国总理黄循财于2026年12月3日对越南进行工作访问。
+2027 APEC“越南年”不仅是促进经济合作的契机，也是越南向各成员经济体和国际友人推介文化特色和友好、好客国家形象的宝贵平台。从党和国家的政策、各地方的积极筹备到每一位民众的参与，服务于这一重大盛会的文化外交工作正得到同步推进。
 
 標籤：2027 APEC“越南年”、国家形象、越南国际地位、'2027 APEC“越南年”、越南国际地位'
 
@@ -374,17 +372,17 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 
 ---
-### 越共中央总书记、国家主席苏林抵达迈阿密 开始出席二十国集团峰会并在美国开展双边活动之行【组图】
+### 越共中央总书记、国家主席苏林出席二十国集团领导人峰会【组图】
 
-*2026-12-13 07:57｜更新：2026-12-13 10:05｜Nhan Dan Online*
+*2026-12-15 14:06｜Nhan Dan Online*
 
-当地时间12月12日下午（河内时间12月13日上午），越共中央总书记、国家主席苏林和越南高级代表团抵达美国佛罗里达州迈阿密市，开始应美国总统唐纳德·特朗普的邀请于12月12日至15日出席2026年二十国集团峰会并在美国开展双边活动。
+应美国总统唐纳德·特朗普邀请，12月14日，越共中央总书记、国家主席苏林率领越南高级代表团在美国迈阿密出席2026年二十国集团（G20）领导人峰会首日活动。
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
 
 越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
 
-標籤：越共中央总书记、国家主席苏林、美国总统唐纳德·特朗普、迈阿密市、二十国集团峰会、'越共中央总书记、二十国集团峰会'
+標籤：越共中央总书记、国家主席苏林、G20、美国总统、'越共中央总书记、美国总统'
 
 
 ---
@@ -456,7 +454,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 ---
 ### APEC 2027：越南提升国际地位的重要契机
 
-*2026-12-15 18:50｜Nhan Dan Online*
+*2026-12-15 18:50｜更新：2026-12-16 08:37｜Nhan Dan Online*
 
 越南担任2027年亚太经合组织（APEC）领导人会议主办方，不仅是对国家发展成就的认可，也为越南展现自身作用及对未来国际合作的贡献提供了契机。
 
@@ -614,11 +612,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg/quang-ngai-iuu.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月13日星期日 18:01
+2026年12月16日星期三 00:20
 
-河内市启动科学技术与创新发展基金 推出两个新数字平台
+政府总理黎明兴看望岘港市优抚家庭和困难群众
 
-12月12日晚，在河内创新倡议计划框架下，为响应2026年越南国家创新创业节（TECHFEST Vietnam 2026）、迎接2027 APEC越南年，河内市正式启动河内市科学技术与创新发展基金（HANSTIF），同时推出超级应用iHanoi（SuperApp iHanoi）和科学技术、创新与数字化转型政策支持门户HanoiNext两大数字平台。
+在岘港市工作期间，越南政府总理黎明兴12月15日前往宋黄乡走访优抚家庭、革命有功人员、高威望人士和贫困户，并向群众赠送慰问品。
 
 標籤：广义省、IUU、黄牌、eCDT应用程序、'广义省、eCDT应用程序'
 
@@ -666,27 +664,13 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg/laichau.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 11:17
+2026年12月08日星期二 14:17
 
-嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
+国际合作在顺化遗产保护工作中发挥重要作用
 
-日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 標籤：莱州省、贫困、特困乡、'莱州省、特困乡'
-
-
----
-### 越共中央总书记、国家主席苏林出席二十国集团领导人峰会【组图】
-
-*2026-12-15 14:06｜Nhan Dan Online*
-
-应美国总统唐纳德·特朗普邀请，12月14日，越共中央总书记、国家主席苏林率领越南高级代表团在美国迈阿密出席2026年二十国集团（G20）领导人峰会首日活动。
-
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzN6lbC_RN1gCy9hnw-VYBPEQ4tfIIzZ11yf-733i3PB-cDO98QFVDw84hF4AAl-fes2YgklTVxZmqYHLIA_xTMHeF5GkeTqs8c0QQTrDhXzEjYq6DPJZ4Zpl1wgWvmYeujVMY1TZ48-hU-h7gPIMLyHRi-RQrWuuXqoKfT_0jXc6htHIS55dw_yfE3bo4cupG_CfhIj7g9pJOP6nmE0u65M/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-jadestone-energy-va-carlyle-aviation-partners-8651.jpg.avif?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】"></div>
-
-越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
-
-標籤：越共中央总书记、国家主席苏林、G20、美国总统、'越共中央总书记、美国总统'
 
 
 ---
@@ -798,11 +782,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtamqqJqjXmt4dY13MdRlILpMonOYQBaKfZk5ODxk6Fa0s/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-2026年06月18日星期四 09:36
+2026年12月14日星期一 20:04
 
-越南政府总理黎明兴在东盟—俄罗斯商业论坛开幕式上讲话【视频】
+2026年越南国际防务展接待观众近70万人次【视频】
 
-在俄罗斯联邦喀山出席东盟—俄罗斯关系35周年纪念峰会期间，越南政府总理黎明兴日前率领越南高级代表团出席东盟—俄罗斯商业论坛开幕式并发表讲话。
+12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
 
 標籤：河内市、地区生产总值、增长、经济、'河内市、经济'
 
@@ -848,13 +832,13 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 *2026-12-15 11:17｜更新：2026-12-15 11:26｜Nhan Dan Online*
 
+日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
+
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7icUOk_EiuiizkaFnDzcGEm8J-EiPuD2kk4_qeYTS7rkw/1512gl1.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 11:17
+2026年12月07日星期一 22:13
 
-嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
-
-日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
+是什么让一位越南年轻设计师的作品集在米兰时装周大放异彩，又是什么让由俄山蔺草编织的手袋随受邀嘉宾登上纽约、伦敦时装周的舞台？答案就在于“文化本色”这一关键词。
 
 標籤：嘉莱省、APEC、历史文化价值、'嘉莱省、历史文化价值'
 
@@ -934,11 +918,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw7f1TWWvF4YSjFjuzx_MzjQAnM5iVnjmktZkS0Ju5JXTw/action-dung-30.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年11月28日星期六 18:35
+2026年10月21日星期三 22:56
 
-2026年U17男足世界杯：越南U17男足队赛后回国【组图】
+越南文化体育与旅游部领导致信祝贺越南残疾人体育代表团赢得首枚金牌
 
-2026年U17男足世界杯小组赛结束后，在比赛中取得乐观赛绩的越南U17男足队11月28日早晨已乘坐飞机抵达河内。
+据越南文化、体育与旅游部消息，在游泳运动员杜青海为越南残疾人体育代表团在第五届亚残运会上出色夺得首枚金牌后，越共中央委员、文化体育与旅游部部长林氏芳清向他致信表示祝贺。
 
 標籤：第十届全国运动会、运动员、比赛、'第十届全国运动会、比赛'
 
@@ -1002,11 +986,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhMJG7jVUTaMlGUlSXKUdNJJ_qCQ0WvAxDacU64z4HPug/thu-do.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 19:50
+2026年08月11日星期二 20:04
 
-全国抗战日80周年：从外交斡旋到救国号召
+越澳发表关于深化越南－澳大利亚全面战略伙伴关系的联合声明
 
-加拿大专门研究胡志明主席的学者阮台庄博士认为，回顾1946年越南在外交方面所付出的努力，有助于加拿大读者更清晰地理解越南为何最终作出全面抗战的抉择。
+在越共中央总书记、国家主席苏林对澳大利亚进行国事访问期间，两国领导人重申进一步深化全面战略伙伴关系的决心，以持续增强的战略互信和共同认知为坚实基础，致力于推动双边合作朝着更具雄心、更加务实、面向未来的方向发展。
 
 標籤：全国抗战、越南、抗战首都、外交宴会、'全国抗战、外交宴会'
 
@@ -1184,11 +1168,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1Ky_Uk6-iU1HZxNpFHU4t4pCk1RNfCdzf9gd5gFU7d6Q/1.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 14:21
+2026年12月14日星期一 00:48
 
-G20峰会：越共中央总书记、国家主席苏林会见各国领导人
+越共中央总书记、国家主席苏林会见美国企业及跨国集团代表
 
-出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越共中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
+当地时间12月13日上午，越共中央总书记、国家主席苏林在美国迈阿密市会见了多家美国企业及跨国集团领导。
 
 標籤：越共中央总书记、国家主席苏林、2026年全球技术论坛、VinFuture、二十国集团、G20峰会、'越共中央总书记、G20峰会'
 
@@ -1452,11 +1436,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw3vY3CBwMx_BgxMCaGvTtxTbK7fPkyzE2wHgz2DPnDCPg/1-2003.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月14日星期一 00:48
+2026年12月15日星期二 14:21
 
-越共中央总书记、国家主席苏林会见美国企业及跨国集团代表
+G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
-当地时间12月13日上午，越共中央总书记、国家主席苏林在美国迈阿密市会见了多家美国企业及跨国集团领导。
+出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越共中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
 
 標籤：越共中央总书记、国家主席苏林、美国大型集团、美国企业、越美、'越共中央总书记、'
 
@@ -1524,11 +1508,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhYckmAIMSIRhNCnlil_4SlkE84k5sq5Uzl7VyJAv1C01UhXVuM1VPS_0LxTPnfSiq0xs3vgLmppNnLE3rgI6Iakro15zBNkTUiJtUygTyGcO37sTbPn-rWVlOxDYAhFYg/potal-gieo-mam-tinh-yeu-nghe-thuat-truyen-thong-tu-moi-truong-hoc-9188716.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 11:17
+2026年12月08日星期二 14:08
 
-嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
+越南河粉的故事：从一道美食到文化象征的漫长历程
 
-日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
+继2026年河粉节成功举办后，2027年3月底，该活动将继续在兴安省举行，并推出多项创新举措，既保留民族美食的独特风貌、核心风味和传统特色，又融入现代元素，旨在彰显河粉作为国家文化象征和当代“活态遗产”的价值。
 
 標籤：越南、传统艺术、校园、兴安省、'越南、兴安省'
 
@@ -1560,11 +1544,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLHirTU9JYAxKQRe-zYqN4YJ88-sVADYVdgBD8Pl_I97qV0Dv1LyoFovyegD6CHAJW_FxvHwkplSoISjD_SzM7s0/dulich-224.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月08日星期二 14:17
+2026年12月15日星期二 11:17
 
-国际合作在顺化遗产保护工作中发挥重要作用
+嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
 
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
 
 標籤：越南旅游、'越南旅游'
 
@@ -1596,11 +1580,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToXErVih3S1Gkx9utBcphCjvNcQjkTAmR1L8-mJVz5n-Q/img-855.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月08日星期二 14:17
+2026年12月15日星期二 11:17
 
-国际合作在顺化遗产保护工作中发挥重要作用
+嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
 
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
 
 標籤：海外越南人、越南文化、第80-NQ/TW号决议、'海外越南人、第80-NQ/TW号决议'
 
@@ -1632,11 +1616,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEFbGeOIerVDb725GE-Z-Ox/dl1.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月15日星期二 11:17
+2026年12月08日星期二 14:17
 
-嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
+国际合作在顺化遗产保护工作中发挥重要作用
 
-日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
+历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 標籤：灯笼节、会安、遗产色彩活动、巡游活动、'灯笼节、巡游活动'
 
@@ -1686,11 +1670,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSfJAofEAZ2Cgqi7DHFCtgAFxwheYQQ3i8vRjKf2_TH1Q/denlong.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-2026年12月08日星期二 14:17
+2026年12月15日星期二 11:17
 
-国际合作在顺化遗产保护工作中发挥重要作用
+嘉莱省向2027年APEC非正式高官会与会代表推介地方历史文化价值
 
-历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
+日前，作为2027年亚太经合组织（APEC）非正式高官会（ISOM）系列配套活动之一，2027年APEC国家委员会与嘉莱省人民委员会联合为与会代表团组织参观活动，深入了解当地的历史文化价值。
 
 標籤：艺人、黄方红、巨型灯笼、竹根手工雕刻而成的人脸、游客、会安、灯笼、'艺人、灯笼'
 
@@ -1711,3 +1695,19 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 历经战争、自然灾害和岁月变迁，顺化古都的遗产体系一度面临严重损毁和消失的风险。从1981年国际社会发出拯救遗产的呼吁，到1993年顺化古都遗迹群被联合国教科文组织列入《世界遗产名录》，遗产重生之路始终离不开国际社会的重要支持。三十多年来，遗产保护取得的成果也对进一步发挥联合国教科文组织的作用，提升管理能力以及推动遗产保护与可持续发展相结合提出了新的要求。
 
 標籤：越南、越通社、陈锦秀、2026年工作总结、2027年工作部署、数字化转型、战略信息、新闻传播、人工智能、新闻舆论引导
+
+
+---
+### 2026年中文歌曲演唱比赛颁发3个金奖
+
+*2026-12-09 17:12｜Nhan Dan Online*
+
+12月8日晚，2026年中文歌曲演唱比赛越南全国总决赛暨颁奖典礼在河内欧姬艺术中心举行，为推动越中两国文化艺术交流作出积极贡献。
+
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQEj7zCwDzmhpnEohyEksPUHkO3i02eaoDnB-9VyY4dbg/hat1.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+2026年12月16日星期三 00:21
+
+越共中央政治局委员、中央书记处书记、中央检查委员会主任陈士青12月15日上午在河内会见了中国驻越南大使何炜。
+
+標籤：2026年中文歌曲演唱比赛、越南全国总决赛、颁奖典礼、越中文化艺术交流、'2026年中文歌曲演唱比赛、越中文化艺术交流'

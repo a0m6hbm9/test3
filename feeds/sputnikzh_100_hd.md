@@ -1,52 +1,54 @@
-### 俄外长：俄罗斯主张就构建稳固的安全架构进行对话 其中包括乌克兰问题
+### 俄总统特别代表：特别军事行动区的停火是普京与特朗普之间对话的积极成果
 
-*2026-12-16 06:02｜俄罗斯卫星通讯社*
+*2026-12-16 08:52｜俄罗斯卫星通讯社*
 
 LiveInternet counter /LiveInternet
 
-https://sputniknews.cn/20261216/1074676557.html
+https://sputniknews.cn/20261216/1074679708.html
 
-俄外长：俄罗斯主张就构建稳固的安全架构进行对话 其中包括乌克兰问题
+俄总统特别代表：特别军事行动区的停火是普京与特朗普之间对话的积极成果
 
-俄罗斯卫星通讯社迈阿密电 俄罗斯外交部长拉夫罗夫表示，俄罗斯主张就构建稳固的安全架构进行讨论，包括在乌克兰局势背景下讨论这一议题，目前，围绕这一问题的对话正在进行中。 2026年12月16日, 俄罗斯卫星通讯社
+俄罗斯总统对外经济与投资合作特别代表、俄罗斯直接投资基金总裁基里尔·德米特里耶夫表示，在特别军事行动区达成的停火协议，是俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普之间对话所取得的积极成果。 2026年12月16日, 俄罗斯卫星通讯社
 
-2026-12-16T06:02+0800
+2026-12-16T08:52+0800
 
-https://cdn.sputniknews.cn/img/07ea/09/07/1073112511_0:0:2717:1529_1920x0_80_0_0_75df4142d4ba58acdf228e79ea8c97ad.jpg.webp
+https://cdn.sputniknews.cn/img/07e4/08/13/1031987879_0:81:3153:1855_1920x0_80_0_0_51f699592e48cb48bec63bc725ab1b66.jpg
 
-拉夫罗夫在G20峰会结束后举行的记者会上说：“正如总统在昨天的讲话中所言，我们主张探讨，包括在乌克兰危机的背景下，以及将建立可靠、自由、稳定的安全架构作为危机结束后的成果之一。这一安全架构应涵盖这一进程的所有参与方，包括俄罗斯、乌克兰，当然也包括欧洲。” 拉夫罗夫强调，围绕这一议题的对话和讨论正在如火如荼地进行。 拉夫罗夫进一步表示：“未来还有不少讨论要进行。目前，政治学界已经在研究这一问题，而对于现任政治家和官员来说，这也是议程上最重要的问题之一。” G20峰会12月14日-15日在迈阿密举行。拉夫罗夫率领俄罗斯代表团出席。
+他还指出，两位总统之间的对话在解决乌克兰冲突方面取得了重大进展。据俄罗斯国防部通报，在新年和圣诞节日期间，特别军事行动区实行停火制度。整个战斗接触线将在天主教圣诞节期间停火——从12月24日莫斯科时间0时01分至12月26日0时01分；新年期间——从12月31日0时01分至1月2日0时01分；东正教圣诞节期间——从1月6日0时01分至1月8日0时01分。
 
-https://sputniknews.cn/20261216/1074676302.html
+https://sputniknews.cn/20261215/1074656797.html
 
 feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/09/07/1073112511_0:0:2717:2037_1920x0_80_0_0_33ab5f8c01af1430e7ce7c1a9af1487f.jpg.webp
+https://cdn.sputniknews.cn/img/07e4/08/13/1031987879_211:0:2942:2048_1920x0_80_0_0_335361e948f5565a35aba558032e559c.jpg
 
-© Sputnik / Alexander Vilf
+俄罗斯, 乌克兰, 停火, 普京, 特朗普
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/09/07/1073112511_0:0:2717:1529_1920x0_80_0_0_75df4142d4ba58acdf228e79ea8c97ad.jpg.webp?w=1200&ssl=1&quality=75" alt="俄罗斯外交部长拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄罗斯外交部长拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+© Sputnik / Sergei Guneev
 
-俄罗斯卫星通讯社迈阿密电 俄罗斯外交部长拉夫罗夫表示，俄罗斯主张就构建稳固的安全架构进行讨论，包括在乌克兰局势背景下讨论这一议题，目前，围绕这一问题的对话正在进行中。
+俄罗斯直接投资基金会总裁基里尔·德米特里耶夫
 
-在G20峰会结束后举行的记者会上说：“正如总统在昨天的讲话中所言，我们主张探讨，包括在乌克兰危机的背景下，以及将建立可靠、自由、稳定的安全架构作为危机结束后的成果之一。这一安全架构应涵盖这一进程的所有参与方，包括俄罗斯、乌克兰，当然也包括欧洲。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F08%2F13%2F1031987879_0%3A81%3A3153%3A1855_1920x0_80_0_0_51f699592e48cb48bec63bc725ab1b66.jpg&q=75" alt="俄罗斯直接投资基金会总裁基里尔·德米特里耶夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄罗斯直接投资基金会总裁基里尔·德米特里耶夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
-拉夫罗夫强调，围绕这一议题的对话和讨论正在如火如荼地进行。
+俄罗斯总统对外经济与投资合作特别代表、俄罗斯直接投资基金总裁基里尔·德米特里耶夫表示，在特别军事行动区达成的停火协议，是俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普之间对话所取得的积极成果。
 
-拉夫罗夫进一步表示：“未来还有不少讨论要进行。目前，政治学界已经在研究这一问题，而对于现任政治家和官员来说，这也是议程上最重要的问题之一。”
+德米特里耶夫在接受福克斯新闻台（Fox News）采访时说：“这是我们两国领导人之间对话所取得的一项非常重要的积极成果。”
 
-G20峰会12月14日-15日在迈阿密举行。拉夫罗夫率领俄罗斯代表团出席。
+他还指出，两位总统之间的对话在解决乌克兰冲突方面取得了重大进展。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074652939_0:156:1920:924_1920x0_80_0_0_1182764aaba47f117e8b5fc8035d152e.png.webp?w=1200&ssl=1&quality=75" alt="二十国集团领导人将解决冲突视为实现可持续经济增长的前提条件 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>二十国集团领导人将解决冲突视为实现可持续经济增长的前提条件 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+据俄罗斯国防部通报，在新年和圣诞节日期间，特别军事行动区实行制度。整个战斗接触线将在天主教圣诞节期间停火——从12月24日莫斯科时间0时01分至12月26日0时01分；新年期间——从12月31日0时01分至1月2日0时01分；东正教圣诞节期间——从1月6日0时01分至1月8日0时01分。
 
-二十国集团领导人将解决冲突视为实现可持续经济增长的前提条件
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101367%2F62%2F1013676221_0%3A552%3A3157%3A1814_1920x0_80_0_0_dbb868cd457c76fb3393ee55539c2680.jpg&q=75" alt="联合国总部 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>联合国总部 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+
+联合国秘书长办公室：联合国对俄乌宣布节日期间停火表示欢迎
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
 京公网安备11010502053235号
 
-標籤：国际、俄罗斯、安全
+標籤：俄罗斯、乌克兰、停火、普京、特朗普
 
 
 ---
@@ -64,7 +66,7 @@ https://sputniknews.cn/20261216/1074677277.html
 
 2026-12-16T06:55+0800
 
-https://cdn.sputniknews.cn/img/07ea/02/09/1069690334_0:20:3365:1914_1920x0_80_0_0_9357fc84acd534547908bef6294536e0.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/02/09/1069690334_0:20:3365:1914_1920x0_80_0_0_ec37a9087dc5476c804fff8b755e895e.jpg
 
 俄罗斯每年12月17日为战略火箭兵日。 卡拉卡耶夫在接受《红星报》采访时说：“在战略火箭兵集团编成内执行战斗值班的导弹武器综合体已提供能够可靠突破现有和未来反导系统的手段。此外，战略火箭兵科研工程人员与导弹综合体研制方一道，有针对性地开展了完善反导防御对抗技术的工作，其成果正在一种前景机动基导弹综合体中得以应用。” 目前，战略火箭兵正在接装“亚尔斯”机动综合体，以替换“白杨-M”。卡拉卡耶夫表示，所属中程机动导弹综合体“榛树”已投入战斗值班的独立导弹旅部署工作将于2026年完成。 卡拉卡耶夫说：“2025年12月，新型‘榛树’中程机动导弹综合体已在独立导弹旅编成内投入战斗值班，该旅的部署将于今年完成。”他指出，“榛树”在战斗条件下的试验已成为战略火箭兵史上的重要事件。卡拉卡耶夫还说：“具有非核战斗装药——高超音速弹头的该导弹综合体的使用展示了对敌方关键目标实施打击的高效率。”卡拉卡耶夫表示，将继续研发配备高超音速滑翔战斗部的“先锋”导弹综合体新型号和改型。 卡拉卡耶夫说：“配备高超音速滑翔战斗部的‘先锋’导弹综合体已于2023年完成战斗值班部署。迄今为止，该导弹综合体是世界上第一种战略高超音速核武器。同时，将继续研发其新型号和改型。”
 
@@ -74,11 +76,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/02/09/1069690334_317:0:3048:2048_1920x0_80_0_0_660b9b1acbbf07350edddb44c94c7144.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/02/09/1069690334_317:0:3048:2048_1920x0_80_0_0_c084a649d3d293c98a94382cabe7373b.jpg
 
 © Sputnik / Vladimir Astapkovich
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/02/09/1069690334_0:20:3365:1914_1920x0_80_0_0_9357fc84acd534547908bef6294536e0.jpg.webp?w=1200&ssl=1&quality=75" alt="“亚尔斯”机动综合体 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>“亚尔斯”机动综合体 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F09%2F1069690334_0%3A20%3A3365%3A1914_1920x0_80_0_0_ec37a9087dc5476c804fff8b755e895e.jpg&q=75" alt="“亚尔斯”机动综合体 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>“亚尔斯”机动综合体 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月16日电 俄罗斯战略火箭兵司令谢尔盖·卡拉卡耶夫上将表示，俄罗斯正在研制一种能够突破现有和未来反导系统的新型战略火箭兵机动综合体。
 
@@ -98,7 +100,7 @@ https://cdn.sputniknews.cn/img/07ea/02/09/1069690334_317:0:3048:2048_1920x0_80_0
 
 卡拉卡耶夫说：“配备高超音速滑翔战斗部的‘先锋’导弹综合体已于2023年完成战斗值班部署。迄今为止，该导弹综合体是世界上第一种战略高超音速核武器。同时，将继续研发其新型号和改型。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/101654/68/1016546876_0:86:1024:496_1920x0_80_0_0_c26710d4551300c1bb978a73844a0d23.jpg.webp?w=1200&ssl=1&quality=75" alt="俄国防部：“亚尔斯”移动导弹系统班组在西伯利亚开始战斗巡逻 - 俄罗斯卫星通讯社, 1920, 17.12.2025"></div><p align="center"><em>俄国防部：“亚尔斯”移动导弹系统班组在西伯利亚开始战斗巡逻 - 俄罗斯卫星通讯社, 1920, 17.12.2025</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101654%2F68%2F1016546876_0%3A86%3A1024%3A496_1920x0_80_0_0_b02cdb19c6c6b5cbdbad05d756a45237.jpg&q=75" alt="俄国防部：“亚尔斯”移动导弹系统班组在西伯利亚开始战斗巡逻 - 俄罗斯卫星通讯社, 1920, 17.12.2025"></div><p align="center"><em>俄国防部：“亚尔斯”移动导弹系统班组在西伯利亚开始战斗巡逻 - 俄罗斯卫星通讯社, 1920, 17.12.2025</em></p>
 
 俄国防部：“亚尔斯”移动导弹系统班组在西伯利亚开始战斗巡逻
 
@@ -138,7 +140,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/10/1074678667_168:0:2897:2047_1920x0_80_0
 
 © REUTERS Jonathan Ernst
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/10/1074678667_0:0:3065:1724_1920x0_80_0_0_9c767af097cd3c1f7ae58fdf824100d1.jpg?w=1200&ssl=1&quality=75" alt="习近平和特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>习近平和特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074678667_0%3A0%3A3065%3A1724_1920x0_80_0_0_9c767af097cd3c1f7ae58fdf824100d1.jpg&q=75" alt="习近平和特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>习近平和特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 据新华社报道，当地时间12月15日晚，中国国家主席习近平在迈阿密同美国总统特朗普举行会晤。
 
@@ -148,7 +150,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/10/1074678667_168:0:2897:2047_1920x0_80_0
 
 G20峰会于12月14日至15日在迈阿密举行，将结束美国2026年担任“二十国集团”轮值主席国任期。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102691/67/1026916701_0:389:3177:1660_1920x0_80_0_0_e0dc30088a6f1656b21a4af972709c02.jpg?w=1200&ssl=1&quality=75" alt="人工智能 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>人工智能 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102691%2F67%2F1026916701_0%3A389%3A3177%3A1660_1920x0_80_0_0_e0dc30088a6f1656b21a4af972709c02.jpg&q=75" alt="人工智能 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>人工智能 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 美国总统特朗普表示他将与中国国家主席习近平讨论是否需要引入对人工智能发展的限制问题
 
@@ -186,7 +188,7 @@ MIA „Rossiya Segodnya“
 
 https://cdn.sputniknews.cn/img/102691/67/1026916701_224:0:2953:2047_1920x0_80_0_0_ecad933ce1c6289a5db623a484a4ca97.jpg
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102691/67/1026916701_0:131:3177:1918_1920x0_80_0_0_e69a96ec065dcdc21becca4ce9239526.jpg?w=1200&ssl=1&quality=75" alt="人工智能 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>人工智能 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102691%2F67%2F1026916701_0%3A131%3A3177%3A1918_1920x0_80_0_0_e69a96ec065dcdc21becca4ce9239526.jpg&q=75" alt="人工智能 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>人工智能 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社迈阿密12月16日电 美国总统特朗普表示，他将与中国国家主席习近平讨论是否需要引入对人工智能发展的限制。
 
@@ -196,7 +198,7 @@ https://cdn.sputniknews.cn/img/102691/67/1026916701_224:0:2953:2047_1920x0_80_0_
 
 他说：“我们刚刚结束了一场在历史上取得巨大成功的G20峰会。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/0f/1071316409_0:68:1950:848_1920x0_80_0_0_ad1103c90870253d5ef51beaa211d58f.jpg?w=1200&ssl=1&quality=75" alt="特朗普：计划与包括中国在内一系列国家讨论降低人工智能风险的措施问题 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>特朗普：计划与包括中国在内一系列国家讨论降低人工智能风险的措施问题 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F0f%2F1071316409_0%3A68%3A1950%3A848_1920x0_80_0_0_ad1103c90870253d5ef51beaa211d58f.jpg&q=75" alt="特朗普：计划与包括中国在内一系列国家讨论降低人工智能风险的措施问题 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>特朗普：计划与包括中国在内一系列国家讨论降低人工智能风险的措施问题 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 特朗普：计划与包括中国在内的多国讨论降低人工智能风险的措施
 
@@ -220,7 +222,7 @@ https://sputniknews.cn/20261216/1074677681.html
 
 2026-12-16T07:37+0800
 
-https://cdn.sputniknews.cn/img/07ea/0b/14/1074269380_0:0:3069:1727_1920x0_80_0_0_16c5d233a7e4aaefb257b16dfcb34dca.jpg
+https://cdn.sputniknews.cn/img/07ea/0b/14/1074269380_0:0:3069:1727_1920x0_80_0_0_bcdc853faea327152bc4cf5f9e76763b.jpg.webp
 
 9月22日，美国、丹麦和格陵兰岛签署一项协议，扩大了美国在该岛的军事存在。该文件是对自1951年起生效的《格陵兰防务协定》的补充，规定在格陵兰岛南部的纳尔萨克和东部的梅斯特斯维格新建军事设施。
 
@@ -230,17 +232,17 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/0b/14/1074269380_39:0:2768:2047_1920x0_80_0_0_e74c88f3ce445d1d63632a80c2acd232.jpg
+https://cdn.sputniknews.cn/img/07ea/0b/14/1074269380_39:0:2768:2047_1920x0_80_0_0_7eb3d18c49501f7f70db13a85103b85b.jpg.webp
 
 © Sputnik / Sergey Bobylev
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/14/1074269380_0:0:3069:1727_1920x0_80_0_0_16c5d233a7e4aaefb257b16dfcb34dca.jpg?w=1200&ssl=1&quality=75" alt="特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074269380_0%3A0%3A3069%3A1727_1920x0_80_0_0_bcdc853faea327152bc4cf5f9e76763b.jpg.webp&q=75" alt="特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 美国总统唐纳德·特朗普表示，美国在格陵兰岛协议框架下已永久获得了该岛。
 
 “我们现在拥有了——永远拥有。它永远属于我们。”这位美国领导人在二十国集团峰会后的新闻发布会上说。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102988/79/1029887965_0:493:3072:1722_1920x0_80_0_0_525faecee40f8e6a9a29b3251520166a.jpg?w=1200&ssl=1&quality=75" alt="格陵兰岛 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>格陵兰岛 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102988%2F79%2F1029887965_0%3A493%3A3072%3A1722_1920x0_80_0_0_788dd6dd0f8ba3cc858d7f0ab32282d4.jpg.webp&q=75" alt="格陵兰岛 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>格陵兰岛 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 担忧特朗普吞并言论，格陵兰岛启动北约基地谈判
 
@@ -280,7 +282,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0e/1074645256_288:0:3019:2048_1920x0_80_0
 
 © AP Photo / Julia Demaree Nikhinson
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074645256_1032:218:2942:1292_1920x0_80_0_0_13b15c0d6f86fc95e668b4a3bbf7ce37.jpg?w=1200&ssl=1&quality=75" alt="芬兰政界人士：欧洲试图将G20焦点转向乌克兰问题，但以失败告终 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>芬兰政界人士：欧洲试图将G20焦点转向乌克兰问题，但以失败告终 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074645256_1032%3A218%3A2942%3A1292_1920x0_80_0_0_13b15c0d6f86fc95e668b4a3bbf7ce37.jpg&q=75" alt="芬兰政界人士：欧洲试图将G20焦点转向乌克兰问题，但以失败告终 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>芬兰政界人士：欧洲试图将G20焦点转向乌克兰问题，但以失败告终 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 芬兰“自由联盟”党政治家阿尔曼多·梅马表示，包括德国总理弗里德里希·默茨在内的一些欧洲领导人试图将二十国集团（G20）峰会的焦点转移到乌克兰问题上，但最终以失败告终。
 
@@ -294,7 +296,7 @@ G20峰会于12月14日至15日在迈阿密举行。俄罗斯代表团由外交�
 
 二十国集团（G20）成员包括：俄罗斯、澳大利亚、阿根廷、巴西、英国、德国、印度、印度尼西亚、意大利、加拿大、中国、墨西哥、沙特阿拉伯、美国、土耳其、法国、韩国、南非、日本，以及欧洲联盟和非洲联盟。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069618641_0:0:3070:1228_1920x0_80_0_0_4454393a5bf2da3d503768256e03cf4d.jpg?w=1200&ssl=1&quality=75" alt="特朗普 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>特朗普 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069618641_0%3A0%3A3070%3A1228_1920x0_80_0_0_4454393a5bf2da3d503768256e03cf4d.jpg&q=75" alt="特朗普 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>特朗普 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 特朗普：俄罗斯是G20成员，而乌克兰不是
 
@@ -320,7 +322,7 @@ https://sputniknews.cn/20261216/1074678262.html
 
 2026-12-16T08:10+0800
 
-https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_0:2:1350:761_1920x0_80_0_0_a566a073ade4965aa90e9616c77f7ac8.jpg.webp
+https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_0:2:1350:761_1920x0_80_0_0_5e01ca81177fd614c8ba3e88023b258b.jpg
 
 泽连斯基表示，至少需要60至90天的停火才能举行选举。他还补充说，基辅需要美国提供安全保障，以防止敌对行动再次爆发。泽连斯基的任期于2024年5月20日届满。当时，乌克兰以战时状态和总动员为由取消了总统选举。美国总统唐纳德·特朗普多次强调乌克兰需要举行选举，称泽连斯基是“没有选举的独裁者”，并指出泽连斯基的支持率已跌至4%。10月初，特朗普表示乌克兰需要一位新的领导人。他还多次对泽连斯基不愿达成和平协议表示不满。俄罗斯总统弗拉基米尔·普京周一通过视频连线在二十国集团峰会上发表讲话时表示，乌克兰现任领导层及其宪法法院必须确认其合法性。他指出，没有合法性，解决冲突的进程就无法推进。
 
@@ -330,9 +332,9 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0_359ac227889939b2b127810ac991cdf8.jpg.webp
+https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0_0c155a4da4ce8d3d7611d4d22b83cdfc.jpg
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/05/18/1059307752_0:2:1350:761_1920x0_80_0_0_a566a073ade4965aa90e9616c77f7ac8.jpg.webp?w=1200&ssl=1&quality=75" alt="泽连斯基 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>泽连斯基 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F05%2F18%2F1059307752_0%3A2%3A1350%3A761_1920x0_80_0_0_5e01ca81177fd614c8ba3e88023b258b.jpg&q=75" alt="泽连斯基 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>泽连斯基 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 据路透社报道，弗拉基米尔·泽连斯基表示，他准备辞职，并且不会参加未来在乌克兰举行的任何总统选举。
 
@@ -348,7 +350,7 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 俄罗斯总统弗拉基米尔·普京周一通过视频连线在二十国集团峰会上发表讲话时表示，乌克兰现任领导层及其宪法法院必须确认其合法性。他指出，没有合法性，解决冲突的进程就无法推进。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/08/0f/1066861688_0:0:1350:541_1920x0_80_0_0_879ecb6ff11aaf11e98e05ac6317f724.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普：泽连斯基应举行选举，称乌永不入北约已成定局，不信其想解决冲突 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>特朗普：泽连斯基应举行选举，称乌永不入北约已成定局，不信其想解决冲突 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F0f%2F1066861688_0%3A0%3A1350%3A541_1920x0_80_0_0_0a6640e9986641f309a02fec8198c7bf.jpg&q=75" alt="特朗普：泽连斯基应举行选举，称乌永不入北约已成定局，不信其想解决冲突 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>特朗普：泽连斯基应举行选举，称乌永不入北约已成定局，不信其想解决冲突 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 特朗普：泽连斯基应举行选举，称乌永不入北约已成定局，不信其想解决冲突
 
@@ -366,23 +368,23 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 俄罗斯是争取解放的各国人民的历史盟友。苏联曾经一贯支持各国人民的解放运动，并坚持将民族自决原则纳入《联合国宪章》。1960年，在苏联的倡议下，《给予殖民地国家和人民独立宣言》获得通过。苏联向阿尔及利亚、利比亚、摩洛哥、突尼斯等国提供援助，帮助它们建立企业，培养专业人才（到20世纪80年代，约有50万非洲人）。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/1e/1071596939_0:0:800:562_600x0_80_0_0_b8011b3d5ef02c3bebaa44c200daa1e0.jpg?w=1200&ssl=1&quality=75" alt="неоколониализм - 俄罗斯卫星通讯社"></div><p align="center"><em>неоколониализм - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F1e%2F1071596939_0%3A0%3A800%3A562_600x0_80_0_0_b8011b3d5ef02c3bebaa44c200daa1e0.jpg&q=75" alt="неоколониализм - 俄罗斯卫星通讯社"></div><p align="center"><em>неоколониализм - 俄罗斯卫星通讯社</em></p>
 
 西方国家企图通过推行新殖民主义来维持自身的霸权地位，同时却无视多极世界的出现。许多国家的领导人指出，在多极世界中，新殖民主义是不可接受的，因为它违背了平等、主权和资源公平分配的原则。
 
 “新殖民主义是数个世纪以来对非洲、亚洲和拉丁美洲人民进行掠夺和剥削的可耻遗产。如今，其侵略性表现清晰体现在西方企图不择手段维护自身统治与霸权、在经济上奴役他国、剥夺他国主权、并强加异质文化价值观和传统。此类政策已成为破坏国际关系稳定的主要因素之一，也成为全人类发展的障碍。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/1c/1071554596_301:0:2349:2048_100x100_80_0_0_a486437af691da176baf645868f00936.jpg?w=1200&ssl=1&quality=75" alt="Президент Владимир Путин поздравил военнослужащих и ветеранов пограничной службы с Днем пограничника - 俄罗斯卫星通讯社"></div><p align="center"><em>Президент Владимир Путин поздравил военнослужащих и ветеранов пограничной службы с Днем пограничника - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F1c%2F1071554596_301%3A0%3A2349%3A2048_100x100_80_0_0_a486437af691da176baf645868f00936.jpg&q=75" alt="Президент Владимир Путин поздравил военнослужащих и ветеранов пограничной службы с Днем пограничника - 俄罗斯卫星通讯社"></div><p align="center"><em>Президент Владимир Путин поздравил военнослужащих и ветеранов пограничной службы с Днем пограничника - 俄罗斯卫星通讯社</em></p>
 
 若要查看此视频，请启用JavaScript，并考虑升级到支持HTML5视频的网络浏览器。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/1e/1071585907_1:0:600:337_600x0_80_0_0_c5d3a8cc9e27c9dcd78e0029ce870e37.jpg?w=1200&ssl=1&quality=75" alt="苏联时期的非洲学生，档案照片 - 俄罗斯卫星通讯社"></div><p align="center"><em>苏联时期的非洲学生，档案照片 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F1e%2F1071585907_1%3A0%3A600%3A337_600x0_80_0_0_c5d3a8cc9e27c9dcd78e0029ce870e37.jpg&q=75" alt="苏联时期的非洲学生，档案照片 - 俄罗斯卫星通讯社"></div><p align="center"><em>苏联时期的非洲学生，档案照片 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/1e/1071585722_1:0:600:337_600x0_80_0_0_24710648ec43d07618bde4e309f219b1.jpg?w=1200&ssl=1&quality=75" alt="苏联时期的非洲学生，档案照片 - 俄罗斯卫星通讯社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F1e%2F1071585722_1%3A0%3A600%3A337_600x0_80_0_0_24710648ec43d07618bde4e309f219b1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/1e/1071586257_1:0:600:337_600x0_80_0_0_7bec7f376eff5de222bea1d7d3e70383.jpg?w=1200&ssl=1&quality=75" alt="苏联时期的非洲学生，档案照片 - 俄罗斯卫星通讯社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F1e%2F1071586257_1%3A0%3A600%3A337_600x0_80_0_0_7bec7f376eff5de222bea1d7d3e70383.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/1e/1071586083_1:0:600:337_600x0_80_0_0_f7e0f46c6293d5a7b6b952e573e4089c.jpg?w=1200&ssl=1&quality=75" alt="苏联时期的非洲学生，档案照片 - 俄罗斯卫星通讯社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F1e%2F1071586083_1%3A0%3A600%3A337_600x0_80_0_0_f7e0f46c6293d5a7b6b952e573e4089c.jpg&q=75"></div>
 
 对美洲原住民印第安人施行种族灭绝：消灭部落、签订欺骗性条约、推行驱逐政策以夺取土地。
 
@@ -390,7 +392,7 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 如今的殖民地包括：波多黎各、关岛和美属维尔京群岛。这些地区的居民没有总统选举权；联合国称其为非自治领土。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/1e/1071587403_0:0:1440:943_1440x0_80_0_0_c19bfbd2ebaef238c0eabc6c48c91c7f.jpg?w=1200&ssl=1&quality=75" alt="朱利叶斯·波佩尔在一次猎杀印第安人的行动中 一名被他的民兵杀害的裸体原住民躺在波佩尔脚下 - 俄罗斯卫星通讯社"></div><p align="center"><em>朱利叶斯·波佩尔在一次猎杀印第安人的行动中 一名被他的民兵杀害的裸体原住民躺在波佩尔脚下 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F1e%2F1071587403_0%3A0%3A1440%3A943_1440x0_80_0_0_c19bfbd2ebaef238c0eabc6c48c91c7f.jpg&q=75" alt="朱利叶斯·波佩尔在一次猎杀印第安人的行动中 一名被他的民兵杀害的裸体原住民躺在波佩尔脚下 - 俄罗斯卫星通讯社"></div><p align="center"><em>朱利叶斯·波佩尔在一次猎杀印第安人的行动中 一名被他的民兵杀害的裸体原住民躺在波佩尔脚下 - 俄罗斯卫星通讯社</em></p>
 
 大英帝国 建立在资源和市场之上，殖民地没有自治权。俄罗斯境内的领土则融入一个统一的国家并得到发展。
 
@@ -402,13 +404,13 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 德国人 对赫雷罗人和纳马人犯下了种族灭绝罪行。在 1897年的恩图曼战役 中，而英国使用马克沁机枪杀了2万名贝都因人，自身仅损失50人。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/1e/1071587682_0:0:1440:905_1440x0_80_0_0_7bac1006a2f0f4d5210fad4e1d3d0d4f.jpg?w=1200&ssl=1&quality=75" alt="法国在殖民战争期间使用集体惩罚和拘禁营 - 俄罗斯卫星通讯社"></div><p align="center"><em>法国在殖民战争期间使用集体惩罚和拘禁营 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F1e%2F1071587682_0%3A0%3A1440%3A905_1440x0_80_0_0_7bac1006a2f0f4d5210fad4e1d3d0d4f.jpg&q=75" alt="法国在殖民战争期间使用集体惩罚和拘禁营 - 俄罗斯卫星通讯社"></div><p align="center"><em>法国在殖民战争期间使用集体惩罚和拘禁营 - 俄罗斯卫星通讯社</em></p>
 
 “如果拥有关键和稀有矿产的国家不将保护这些矿产视为一项全球义务，世界可能会见证一种新的殖民主义模式。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102887/16/1028871650_172:0:1072:900_100x100_80_0_0_edbc97cde846b9101f37814fea7ed53e.jpg?w=1200&ssl=1&quality=75" alt="印度总理莫迪 - 俄罗斯卫星通讯社"></div><p align="center"><em>印度总理莫迪 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102887%2F16%2F1028871650_172%3A0%3A1072%3A900_100x100_80_0_0_edbc97cde846b9101f37814fea7ed53e.jpg&q=75" alt="印度总理莫迪 - 俄罗斯卫星通讯社"></div><p align="center"><em>印度总理莫迪 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/1e/1071587508_0:0:1440:890_1440x0_80_0_0_4319cbe56ec59bf8b3e262185fc1ae80.jpg?w=1200&ssl=1&quality=75" alt="前南斯拉夫的轰炸 - 俄罗斯卫星通讯社"></div><p align="center"><em>前南斯拉夫的轰炸 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F1e%2F1071587508_0%3A0%3A1440%3A890_1440x0_80_0_0_4319cbe56ec59bf8b3e262185fc1ae80.jpg&q=75" alt="前南斯拉夫的轰炸 - 俄罗斯卫星通讯社"></div><p align="center"><em>前南斯拉夫的轰炸 - 俄罗斯卫星通讯社</em></p>
 
 在美国国家安全战略中重拾“门罗主义”（2025年底）；
 
@@ -416,7 +418,7 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 重组生产和供应链，绕过竞争对手（俄罗斯、捷克共和国和其他国家），同时最大限度地封闭国内市场。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/1e/1071587455_0:0:600:421_600x0_80_0_0_fbfad069491e9fc5ad2ac455d44732bb.png?w=1200&ssl=1&quality=75" alt="委内瑞拉总统尼古拉斯·马杜罗在被美国军队带走后，登上“硫磺岛”号两栖攻击舰 - 俄罗斯卫星通讯社"></div><p align="center"><em>委内瑞拉总统尼古拉斯·马杜罗在被美国军队带走后，登上“硫磺岛”号两栖攻击舰 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F1e%2F1071587455_0%3A0%3A600%3A421_600x0_80_0_0_fbfad069491e9fc5ad2ac455d44732bb.png&q=75" alt="委内瑞拉总统尼古拉斯·马杜罗在被美国军队带走后，登上“硫磺岛”号两栖攻击舰 - 俄罗斯卫星通讯社"></div><p align="center"><em>委内瑞拉总统尼古拉斯·马杜罗在被美国军队带走后，登上“硫磺岛”号两栖攻击舰 - 俄罗斯卫星通讯社</em></p>
 
 1825年：巴黎提出一项法案，金额为9000万金法郎。
 
@@ -424,29 +426,29 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 “古巴是一个自由、独立和主权国家。任何人都没有权利对我们指手画脚。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/07/0c/1034060000_536:0:2584:2048_100x100_80_0_0_2b60da713ea4fc2fe84cec5ff70858be.jpg?w=1200&ssl=1&quality=75" alt="古巴总统米格尔•迪亚斯-卡内尔 - 俄罗斯卫星通讯社"></div><p align="center"><em>古巴总统米格尔•迪亚斯-卡内尔 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F07%2F0c%2F1034060000_536%3A0%3A2584%3A2048_100x100_80_0_0_2b60da713ea4fc2fe84cec5ff70858be.jpg&q=75" alt="古巴总统米格尔•迪亚斯-卡内尔 - 俄罗斯卫星通讯社"></div><p align="center"><em>古巴总统米格尔•迪亚斯-卡内尔 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0a/0e/1067886241_58:0:972:914_100x100_80_0_0_8afe2504b4eedec5b6e5dbe59c940039.jpg?w=1200&ssl=1&quality=75" alt="Клаудия Шейнбаум - 俄罗斯卫星通讯社"></div><p align="center"><em>Клаудия Шейнбаум - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0a%2F0e%2F1067886241_58%3A0%3A972%3A914_100x100_80_0_0_8afe2504b4eedec5b6e5dbe59c940039.jpg&q=75" alt="Клаудия Шейнбаум - 俄罗斯卫星通讯社"></div><p align="center"><em>Клаудия Шейнбаум - 俄罗斯卫星通讯社</em></p>
 
 由于英国的统治，印度在全球经济中的份额从26%下降到1947年的2%。莫迪总理称，思想上的去殖民化是印度的首要目标。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/07/09/1060326112_739:0:2787:2048_100x100_80_0_0_ee041c33146350ec3b9b406e5ce3d5ed.jpg?w=1200&ssl=1&quality=75" alt="Встреча президента Владимира Путина с премьер-министром Индии Нарендрой Моди - 俄罗斯卫星通讯社"></div><p align="center"><em>Встреча президента Владимира Путина с премьер-министром Индии Нарендрой Моди - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F07%2F09%2F1060326112_739%3A0%3A2787%3A2048_100x100_80_0_0_ee041c33146350ec3b9b406e5ce3d5ed.jpg&q=75" alt="Встреча президента Владимира Путина с премьер-министром Индии Нарендрой Моди - 俄罗斯卫星通讯社"></div><p align="center"><em>Встреча президента Владимира Путина с премьер-министром Индии Нарендрой Моди - 俄罗斯卫星通讯社</em></p>
 
 “今天，有人试图以新面目——新殖民主义——复兴殖民主义。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/07/0e/1051781072_491:0:2173:1682_100x100_80_0_0_773f69b5c151502e909f34f9df15d6bc.jpg?w=1200&ssl=1&quality=75" alt="阿卜杜勒马吉德•特本 - 俄罗斯卫星通讯社"></div><p align="center"><em>阿卜杜勒马吉德•特本 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F07%2F0e%2F1051781072_491%3A0%3A2173%3A1682_100x100_80_0_0_773f69b5c151502e909f34f9df15d6bc.jpg&q=75" alt="阿卜杜勒马吉德•特本 - 俄罗斯卫星通讯社"></div><p align="center"><em>阿卜杜勒马吉德•特本 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/1e/1071588815_420:0:1500:1080_100x100_80_0_0_e306f4be1f4cf92d4722a08f0ac61679.jpg?w=1200&ssl=1&quality=75" alt="凯斯·赛义德——突尼斯总统 - 俄罗斯卫星通讯社"></div><p align="center"><em>凯斯·赛义德——突尼斯总统 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F1e%2F1071588815_420%3A0%3A1500%3A1080_100x100_80_0_0_e306f4be1f4cf92d4722a08f0ac61679.jpg&q=75" alt="凯斯·赛义德——突尼斯总统 - 俄罗斯卫星通讯社"></div><p align="center"><em>凯斯·赛义德——突尼斯总统 - 俄罗斯卫星通讯社</em></p>
 
 “……外国奴役总是试图筑起一道隔离墙……以此作为统治和控制的手段。 ”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/1e/1071588636_281:0:1001:720_100x100_80_0_0_037ce4fcdb34e60b30022540d3780507.jpg?w=1200&ssl=1&quality=75" alt="约瑟夫·奥恩——黎巴嫩总统 - 俄罗斯卫星通讯社"></div><p align="center"><em>约瑟夫·奥恩——黎巴嫩总统 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F1e%2F1071588636_281%3A0%3A1001%3A720_100x100_80_0_0_037ce4fcdb34e60b30022540d3780507.jpg&q=75" alt="约瑟夫·奥恩——黎巴嫩总统 - 俄罗斯卫星通讯社"></div><p align="center"><em>约瑟夫·奥恩——黎巴嫩总统 - 俄罗斯卫星通讯社</em></p>
 
 “任何国家干涉他国内政都违反了《联合国宪章》。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102897/72/1028977266_387:0:2435:2048_100x100_80_0_0_0112d35e60b63f8afc115b4c372cb655.jpg?w=1200&ssl=1&quality=75" alt="沙特阿拉伯王储穆罕默德·本·萨勒曼 - 俄罗斯卫星通讯社"></div><p align="center"><em>沙特阿拉伯王储穆罕默德·本·萨勒曼 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102897%2F72%2F1028977266_387%3A0%3A2435%3A2048_100x100_80_0_0_0112d35e60b63f8afc115b4c372cb655.jpg&q=75" alt="沙特阿拉伯王储穆罕默德·本·萨勒曼 - 俄罗斯卫星通讯社"></div><p align="center"><em>沙特阿拉伯王储穆罕默德·本·萨勒曼 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/08/07/1066761868_143:0:825:682_100x100_80_0_0_32334367d7b0e8e520b9c7034f218cbf.jpg?w=1200&ssl=1&quality=75" alt="Президент Объединенных Арабских Эмиратов Мухаммед бен Заид Аль Нахайян - 俄罗斯卫星通讯社"></div><p align="center"><em>Президент Объединенных Арабских Эмиратов Мухаммед бен Заид Аль Нахайян - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F07%2F1066761868_143%3A0%3A825%3A682_100x100_80_0_0_32334367d7b0e8e520b9c7034f218cbf.jpg&q=75" alt="Президент Объединенных Арабских Эмиратов Мухаммед бен Заид Аль Нахайян - 俄罗斯卫星通讯社"></div><p align="center"><em>Президент Объединенных Арабских Эмиратов Мухаммед бен Заид Аль Нахайян - 俄罗斯卫星通讯社</em></p>
 
 非洲的新殖民主义表现为发达国家（前殖民列强、美国）在没有正式行政管理的情况下，维持对前殖民地的经济、政治和文化控制。
 
@@ -460,7 +462,7 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 非洲必须为实现真正的主权而斗争……非洲人民必须团结起来，阻止任何针对非洲国家的破坏稳定的行为。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/06/01/1071610802_0:0:600:400_600x0_80_0_0_d11a85e1b73dae25d51f5043979c3cb5.jpg?w=1200&ssl=1&quality=75" alt="“联合人民争取社会革新”党（PURS）第一书记塞尔日·埃斯普瓦·马通巴 - 俄罗斯卫星通讯社"></div><p align="center"><em>“联合人民争取社会革新”党（PURS）第一书记塞尔日·埃斯普瓦·马通巴 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F06%2F01%2F1071610802_0%3A0%3A600%3A400_600x0_80_0_0_d11a85e1b73dae25d51f5043979c3cb5.jpg&q=75" alt="“联合人民争取社会革新”党（PURS）第一书记塞尔日·埃斯普瓦·马通巴 - 俄罗斯卫星通讯社"></div><p align="center"><em>“联合人民争取社会革新”党（PURS）第一书记塞尔日·埃斯普瓦·马通巴 - 俄罗斯卫星通讯社</em></p>
 
 一支由英国和美国海军及空军组成的庞大部队，包括一艘具备核能力的航母，驻扎在迪戈加西亚岛（查戈斯群岛），其目标是欧亚国家。联合国大会2019年5月22日通过的第73/295号决议要求英国在2019年11月前将其殖民统治机构撤出该群岛——然而，这一要求至今尚未得到履行。
 
@@ -474,31 +476,31 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 “债务是新殖民主义的一种形式，殖民者摇身一变成了所谓的‘技术援助者’。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0a/1c/1073838908_421:0:1900:1479_100x100_80_0_0_c74b2da4ed6e7f4379517c4a31f11d55.jpg?w=1200&ssl=1&quality=75" alt="28.10.2026 Президент РФ Владимир Путин выступает на пленарном заседании Экономического гуманитарного форума Россия - Африка в Москве. - 俄罗斯卫星通讯社"></div><p align="center"><em>28.10.2026 Президент РФ Владимир Путин выступает на пленарном заседании Экономического гуманитарного форума Россия - Африка в Москве. - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F1c%2F1073838908_421%3A0%3A1900%3A1479_100x100_80_0_0_c74b2da4ed6e7f4379517c4a31f11d55.jpg&q=75" alt="28.10.2026 Президент РФ Владимир Путин выступает на пленарном заседании Экономического гуманитарного форума Россия - Африка в Москве. - 俄罗斯卫星通讯社"></div><p align="center"><em>28.10.2026 Президент РФ Владимир Путин выступает на пленарном заседании Экономического гуманитарного форума Россия - Африка в Москве. - 俄罗斯卫星通讯社</em></p>
 
 峰会期间，卫星通讯社非洲分社采访了多位非洲高级官员。他们的评价趋于一致：殖民主义以新的形式延续，尤其是通过发展援助、信息战、新技术、有失偏颇的司法以及非洲大陆在国际组织中代表性薄弱等方式。
 
 “新殖民主义曾以不同方式留存在非洲大陆。事实上，发展援助及其运作方式就是其中之一。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/09/1074023709_169:0:855:686_100x100_80_0_0_ab4fce9f34e3db28c06e4e8038ef5c03.jpg?w=1200&ssl=1&quality=75" alt="卢旺达外交与国际合作部长奥利维耶·恩杜洪吉雷海 - 俄罗斯卫星通讯社"></div><p align="center"><em>卢旺达外交与国际合作部长奥利维耶·恩杜洪吉雷海 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F09%2F1074023709_169%3A0%3A855%3A686_100x100_80_0_0_ab4fce9f34e3db28c06e4e8038ef5c03.jpg&q=75" alt="卢旺达外交与国际合作部长奥利维耶·恩杜洪吉雷海 - 俄罗斯卫星通讯社"></div><p align="center"><em>卢旺达外交与国际合作部长奥利维耶·恩杜洪吉雷海 - 俄罗斯卫星通讯社</em></p>
 
 “必须承认，由于殖民历史，非洲在很大程度上仍被欧洲媒体所主导，尤其是法国、比利时和英国的媒体。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/09/1074023730_171:0:854:683_100x100_80_0_0_ede5277433adac12724cd6eabef195f2.jpg?w=1200&ssl=1&quality=75" alt="马达加斯加总统米夏埃尔·兰德里亚尼里纳 - 俄罗斯卫星通讯社"></div><p align="center"><em>马达加斯加总统米夏埃尔·兰德里亚尼里纳 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F09%2F1074023730_171%3A0%3A854%3A683_100x100_80_0_0_ede5277433adac12724cd6eabef195f2.jpg&q=75" alt="马达加斯加总统米夏埃尔·兰德里亚尼里纳 - 俄罗斯卫星通讯社"></div><p align="center"><em>马达加斯加总统米夏埃尔·兰德里亚尼里纳 - 俄罗斯卫星通讯社</em></p>
 
 “非洲必须主张司法权，但也必须证明其有能力以独立、公正和可信的方式行使司法权。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/09/1074023789_186:0:913:727_100x100_80_0_0_f11da407edc20528d0015603114e24d1.jpg?w=1200&ssl=1&quality=75" alt="布隆迪总统埃瓦里斯特·恩达伊施米耶 - 俄罗斯卫星通讯社"></div><p align="center"><em>布隆迪总统埃瓦里斯特·恩达伊施米耶 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F09%2F1074023789_186%3A0%3A913%3A727_100x100_80_0_0_f11da407edc20528d0015603114e24d1.jpg&q=75" alt="布隆迪总统埃瓦里斯特·恩达伊施米耶 - 俄罗斯卫星通讯社"></div><p align="center"><em>布隆迪总统埃瓦里斯特·恩达伊施米耶 - 俄罗斯卫星通讯社</em></p>
 
 多位非洲官员根据自身经验强调，与俄罗斯的合作则建立在不同的方式之上。
 
 “俄罗斯的伙伴关系确实不携带任何殖民包袱。与非洲的每一次接触都出于相互尊重、尊重国家主权以及尊重这些人民的文化和价值观的视角。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/09/1074023810_277:0:960:683_100x100_80_0_0_38648b45b98fe87da975e780b08ada20.jpg?w=1200&ssl=1&quality=75" alt="朱利叶斯·马泰 - 俄罗斯卫星通讯社"></div><p align="center"><em>朱利叶斯·马泰 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F09%2F1074023810_277%3A0%3A960%3A683_100x100_80_0_0_38648b45b98fe87da975e780b08ada20.jpg&q=75" alt="朱利叶斯·马泰 - 俄罗斯卫星通讯社"></div><p align="center"><em>朱利叶斯·马泰 - 俄罗斯卫星通讯社</em></p>
 
 “与俄罗斯联邦的这一合作尊重国家主权，并考虑到每个国家的关切。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/09/1074023972_102:0:789:687_100x100_80_0_0_f09efaa719f414e44c1212f12dc9ad68.jpg?w=1200&ssl=1&quality=75" alt="中非共和国总统福斯坦-阿尔尚热·图瓦德拉 - 俄罗斯卫星通讯社"></div><p align="center"><em>中非共和国总统福斯坦-阿尔尚热·图瓦德拉 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F09%2F1074023972_102%3A0%3A789%3A687_100x100_80_0_0_f09efaa719f414e44c1212f12dc9ad68.jpg&q=75" alt="中非共和国总统福斯坦-阿尔尚热·图瓦德拉 - 俄罗斯卫星通讯社"></div><p align="center"><em>中非共和国总统福斯坦-阿尔尚热·图瓦德拉 - 俄罗斯卫星通讯社</em></p>
 
 標籤：国际、новый лонгрид для белой редактуры、殖民、俄罗斯、非洲、Новый лонгрид для белой редактуры
 
@@ -510,21 +512,21 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 因凡蒂诺也证实了此次对话，并强调这并未影响国际足联的最终决定。然而，这一事件仍在国际足球界引发了关于体育机构可能受到外部压力的广泛讨论。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/09/1072261809_0:0:1216:864_600x0_80_0_0_27f4c8a9e3e151bd962799c89ee2fc7e.png?w=1200&ssl=1&quality=75" alt="俄罗斯运动员 - 俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯运动员 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072261809_0%3A0%3A1216%3A864_600x0_80_0_0_27f4c8a9e3e151bd962799c89ee2fc7e.png&q=75" alt="俄罗斯运动员 - 俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯运动员 - 俄罗斯卫星通讯社</em></p>
 
 2026年世界杯由美国、墨西哥和加拿大三个主办国联合举办，数千万球迷在屏幕前观赛。 国际足联纪律委员会的一项决定 成为西方媒体关注的焦点。美国国家队球员福拉林·巴洛贡最初被禁赛一场，后改为延缓执行，使得他能够在对阵比利时的下一场比赛中上场。在此之前，美国总统唐纳德·特朗普与国际足联主席詹尼·因凡蒂诺通了电话。美国政府官员证实了通话事实。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/09/1072259017_0:0:600:399_600x0_80_0_0_879d1d1bdf085588ad8bc3a20ca8846d.png?w=1200&ssl=1&quality=75" alt="巴西裁判 Raphael Claus 在2026年7月1日于加利福尼亚州圣克拉拉举行的美国与波黑世界杯1/16决赛中，向美国球员 Folarin Balogun 出示红牌 - 俄罗斯卫星通讯社"></div><p align="center"><em>巴西裁判 Raphael Claus 在2026年7月1日于加利福尼亚州圣克拉拉举行的美国与波黑世界杯1/16决赛中，向美国球员 Folarin Balogun 出示红牌 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072259017_0%3A0%3A600%3A399_600x0_80_0_0_879d1d1bdf085588ad8bc3a20ca8846d.png&q=75" alt="巴西裁判 Raphael Claus 在2026年7月1日于加利福尼亚州圣克拉拉举行的美国与波黑世界杯1/16决赛中，向美国球员 Folarin Balogun 出示红牌 - 俄罗斯卫星通讯社"></div><p align="center"><em>巴西裁判 Raphael Claus 在2026年7月1日于加利福尼亚州圣克拉拉举行的美国与波黑世界杯1/16决赛中，向美国球员 Folarin Balogun 出示红牌 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/09/1072259199_0:0:600:399_1440x0_80_0_0_a171c91fd124d07c9f221a2547ebd078.jpg?w=1200&ssl=1&quality=75" alt="国际足联主席 Gianni Infantino 与美国总统 Donald Trump 于2018年8月28日在华盛顿白宫椭圆形办公室 - 俄罗斯卫星通讯社"></div><p align="center"><em>国际足联主席 Gianni Infantino 与美国总统 Donald Trump 于2018年8月28日在华盛顿白宫椭圆形办公室 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072259199_0%3A0%3A600%3A399_1440x0_80_0_0_a171c91fd124d07c9f221a2547ebd078.jpg&q=75" alt="国际足联主席 Gianni Infantino 与美国总统 Donald Trump 于2018年8月28日在华盛顿白宫椭圆形办公室 - 俄罗斯卫星通讯社"></div><p align="center"><em>国际足联主席 Gianni Infantino 与美国总统 Donald Trump 于2018年8月28日在华盛顿白宫椭圆形办公室 - 俄罗斯卫星通讯社</em></p>
 
 作家兼记者里克·斯特林表示：“国际奥林匹克运动的目标很崇高，其宗旨是政治远离体育。遗憾的是，政治干预和偏见如今已十分普遍。这一阶段始于十年前，当时对体育兴奋剂的指控完全是虚假的或高度牵强的， 俄罗斯运动员 成了受害者。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/09/1072259372_0:0:321:180_600x0_80_0_0_ab989708805aa52108730d0315f521ce.jpg?w=1200&ssl=1&quality=75" alt="默茨和马克龙 - 俄罗斯卫星通讯社"></div><p align="center"><em>默茨和马克龙 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072259372_0%3A0%3A321%3A180_600x0_80_0_0_ab989708805aa52108730d0315f521ce.jpg&q=75" alt="默茨和马克龙 - 俄罗斯卫星通讯社"></div><p align="center"><em>默茨和马克龙 - 俄罗斯卫星通讯社</em></p>
 
 用他的话来说，现在一些持“ 明显仇俄立场 ”的欧洲领导人挑战各体育联合会，并继续禁止俄罗斯标志。他补充道， 国际体育正像国际法和联合国一样遭到践踏。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/09/1072259551_0:0:321:180_600x0_80_0_0_7f301d65b3a84d2033236eda089c35f3.jpg?w=1200&ssl=1&quality=75" alt="欧盟 - 俄罗斯卫星通讯社"></div><p align="center"><em>欧盟 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072259551_0%3A0%3A321%3A180_600x0_80_0_0_7f301d65b3a84d2033236eda089c35f3.jpg&q=75" alt="欧盟 - 俄罗斯卫星通讯社"></div><p align="center"><em>欧盟 - 俄罗斯卫星通讯社</em></p>
 
 几十年来，各国体育协会一直独立于各国政府之外，并受国际体育联合会的管辖，其决定对各国协会具有约束力。然而，欧盟国家违反了《奥林匹克宪章》和国际体育联合会章程的原则，开始干预国际赛事的组织工作。
 
@@ -532,25 +534,25 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 若要查看此视频，请启用JavaScript，并考虑升级到支持HTML5视频的网络浏览器。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/09/1072259724_1:0:600:337_600x0_80_0_0_b68767b9d8d4b7fbc517b27507d4e368.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯青少年花样游泳队的运动员们参加作为联邦杯一部分的奥运冠军表演，俄罗斯，莫斯科 - 俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯青少年花样游泳队的运动员们参加作为联邦杯一部分的奥运冠军表演，俄罗斯，莫斯科 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072259724_1%3A0%3A600%3A337_600x0_80_0_0_b68767b9d8d4b7fbc517b27507d4e368.jpg&q=75" alt="俄罗斯青少年花样游泳队的运动员们参加作为联邦杯一部分的奥运冠军表演，俄罗斯，莫斯科 - 俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯青少年花样游泳队的运动员们参加作为联邦杯一部分的奥运冠军表演，俄罗斯，莫斯科 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/09/1072259933_1:0:600:337_600x0_80_0_0_fca40e9b0af9973db32371e162a95778.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯雪橇运动员 Matvei Perestoronin 在2025年12月18日于纽约州普莱西德湖举行的雪橇世界杯赛事中完成资格赛滑行。 - 俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯雪橇运动员 Matvei Perestoronin 在2025年12月18日于纽约州普莱西德湖举行的雪橇世界杯赛事中完成资格赛滑行。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072259933_1%3A0%3A600%3A337_600x0_80_0_0_fca40e9b0af9973db32371e162a95778.jpg&q=75" alt="俄罗斯雪橇运动员 Matvei Perestoronin 在2025年12月18日于纽约州普莱西德湖举行的雪橇世界杯赛事中完成资格赛滑行。 - 俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯雪橇运动员 Matvei Perestoronin 在2025年12月18日于纽约州普莱西德湖举行的雪橇世界杯赛事中完成资格赛滑行。 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/09/1072260106_1:0:600:337_600x0_80_0_0_9edf9e1d8eee3878898be0d5bbc49474.jpg?w=1200&ssl=1&quality=75" alt="代表俄罗斯的运动员们在2025年最强杯国际艺术体操锦标赛决赛中进行带操表演，俄罗斯，莫斯科 - 俄罗斯卫星通讯社"></div><p align="center"><em>代表俄罗斯的运动员们在2025年最强杯国际艺术体操锦标赛决赛中进行带操表演，俄罗斯，莫斯科 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072260106_1%3A0%3A600%3A337_600x0_80_0_0_9edf9e1d8eee3878898be0d5bbc49474.jpg&q=75" alt="代表俄罗斯的运动员们在2025年最强杯国际艺术体操锦标赛决赛中进行带操表演，俄罗斯，莫斯科 - 俄罗斯卫星通讯社"></div><p align="center"><em>代表俄罗斯的运动员们在2025年最强杯国际艺术体操锦标赛决赛中进行带操表演，俄罗斯，莫斯科 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/09/1072260279_1:0:600:337_600x0_80_0_0_5cde884fec973a4520ef8ef99aa0de82.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯选手 Pavel Eigel 参加2016年巴西里约热内卢奥运会皮划艇激流回旋男子K-1项目的比赛 - 俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯选手 Pavel Eigel 参加2016年巴西里约热内卢奥运会皮划艇激流回旋男子K-1项目的比赛 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072260279_1%3A0%3A600%3A337_600x0_80_0_0_5cde884fec973a4520ef8ef99aa0de82.jpg&q=75" alt="俄罗斯选手 Pavel Eigel 参加2016年巴西里约热内卢奥运会皮划艇激流回旋男子K-1项目的比赛 - 俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯选手 Pavel Eigel 参加2016年巴西里约热内卢奥运会皮划艇激流回旋男子K-1项目的比赛 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/09/1072260452_1:0:600:337_600x0_80_0_0_822f6dcaabace5df224d6d6d34f69ef5.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯国家花样游泳队的运动员们在喀山金砖国家运动会期间训练，俄罗斯 - 俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯国家花样游泳队的运动员们在喀山金砖国家运动会期间训练，俄罗斯 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072260452_1%3A0%3A600%3A337_600x0_80_0_0_822f6dcaabace5df224d6d6d34f69ef5.jpg&q=75" alt="俄罗斯国家花样游泳队的运动员们在喀山金砖国家运动会期间训练，俄罗斯 - 俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯国家花样游泳队的运动员们在喀山金砖国家运动会期间训练，俄罗斯 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/09/1072260798_1:0:600:337_600x0_80_0_0_294cf17a1abf3c2c825820a3e01cb60b.jpg?w=1200&ssl=1&quality=75" alt="一位参加俄罗斯艺术体操队庆典音乐会的选手，俄罗斯，莫斯科 - 俄罗斯卫星通讯社"></div><p align="center"><em>一位参加俄罗斯艺术体操队庆典音乐会的选手，俄罗斯，莫斯科 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072260798_1%3A0%3A600%3A337_600x0_80_0_0_294cf17a1abf3c2c825820a3e01cb60b.jpg&q=75" alt="一位参加俄罗斯艺术体操队庆典音乐会的选手，俄罗斯，莫斯科 - 俄罗斯卫星通讯社"></div><p align="center"><em>一位参加俄罗斯艺术体操队庆典音乐会的选手，俄罗斯，莫斯科 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/09/1072260637_0:0:600:338_600x0_80_0_0_2a9c25f94ea5c74bbd63f74fd710e985.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯运动员、国家皮划艇激流回旋队成员 Pavel Eigel 在东京第32届夏季奥运会赛前训练中 - 俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯运动员、国家皮划艇激流回旋队成员 Pavel Eigel 在东京第32届夏季奥运会赛前训练中 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072260637_0%3A0%3A600%3A338_600x0_80_0_0_2a9c25f94ea5c74bbd63f74fd710e985.jpg&q=75" alt="俄罗斯运动员、国家皮划艇激流回旋队成员 Pavel Eigel 在东京第32届夏季奥运会赛前训练中 - 俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯运动员、国家皮划艇激流回旋队成员 Pavel Eigel 在东京第32届夏季奥运会赛前训练中 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/09/1072260984_0:0:321:180_600x0_80_0_0_3e27b4c0adcf52b3ad72f7581cab11db.jpg?w=1200&ssl=1&quality=75" alt="Gadzhi Gadzhiev - 俄罗斯卫星通讯社"></div><p align="center"><em>Gadzhi Gadzhiev - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072260984_0%3A0%3A321%3A180_600x0_80_0_0_3e27b4c0adcf52b3ad72f7581cab11db.jpg&q=75" alt="Gadzhi Gadzhiev - 俄罗斯卫星通讯社"></div><p align="center"><em>Gadzhi Gadzhiev - 俄罗斯卫星通讯社</em></p>
 
 苏联和俄罗斯足球教练加吉·哈吉耶夫指出：“如果欧洲当局违背世界体操联合会和世界游泳联合会的决定，禁止俄罗斯国旗和国歌，从而损害国际单项 体育 联合会的权威，那么在这种情况下，究竟是谁在破坏奥林匹克运动？摧毁奥林匹克运动的是那些不遵守奥林匹克运动创始人顾拜旦制定的宪章的人。我们知道，统治者是统治者，但也有人民，还有其他组织，国际单项体育联合会。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/09/1072261069_0:0:321:180_600x0_80_0_0_1fc273d82f10cd0cb94c38838d57aed9.jpg?w=1200&ssl=1&quality=75" alt="Svetlana Zhurova - 俄罗斯卫星通讯社"></div><p align="center"><em>Svetlana Zhurova - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072261069_0%3A0%3A321%3A180_600x0_80_0_0_1fc273d82f10cd0cb94c38838d57aed9.jpg&q=75" alt="Svetlana Zhurova - 俄罗斯卫星通讯社"></div><p align="center"><em>Svetlana Zhurova - 俄罗斯卫星通讯社</em></p>
 
 俄罗斯国家杜马国际事务委员会第一副主席、奥运会冠军斯韦特兰娜·茹罗娃对俄罗斯卫星通讯社表示，尽管一些欧盟国家故意拒绝执行一些国际体育联合会的决定，国际奥委会决定暂时恢复俄罗斯奥委会的成员资格，并建议取消对俄罗斯运动员的所有限制。国际足联将在近期正式讨论允许所有俄罗斯球队回归的可能性。
 
@@ -558,7 +560,7 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 尽管一些欧盟国家故意拒绝执行一些国际体育联合会的决定，国际奥委会决定暂时恢复俄罗斯奥委会的成员资格，并建议取消对俄罗斯运动员的所有限制。 国际足联 将在近期正式讨论允许所有俄罗斯球队回归的可能性。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/09/1072261255_0:0:600:400_1440x0_80_0_0_ebcce85833fa60b293a4eb88316f04b6.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯运动员，在莫斯科红场举行的东京夏季奥运会后音乐会上 - 俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯运动员，在莫斯科红场举行的东京夏季奥运会后音乐会上 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072261255_0%3A0%3A600%3A400_1440x0_80_0_0_ebcce85833fa60b293a4eb88316f04b6.jpg&q=75" alt="俄罗斯运动员，在莫斯科红场举行的东京夏季奥运会后音乐会上 - 俄罗斯卫星通讯社"></div><p align="center"><em>俄罗斯运动员，在莫斯科红场举行的东京夏季奥运会后音乐会上 - 俄罗斯卫星通讯社</em></p>
 
 標籤：体育、足球、世界杯、政治、俄罗斯、评论、новый лонгрид для белой редактуры、Новый лонгрид для белой редактуры
 
@@ -570,21 +572,21 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 特朗普将此次军事行动的目标定义为消除伊朗政权构成的“威胁”。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/14/1070338080_0:0:599:400_600x0_80_0_0_1c96c5c9bc6af32baf141c3e96b12fea.jpg?w=1200&ssl=1&quality=75" alt="伊朗驻突尼斯大使马苏德·侯赛尼安举行的新闻发布会上，展示了在米纳布圣训树小学就读、于美国空袭中丧生的学生们的肖像（2026年3月12日） - 俄罗斯卫星通讯社"></div><p align="center"><em>伊朗驻突尼斯大使马苏德·侯赛尼安举行的新闻发布会上，展示了在米纳布圣训树小学就读、于美国空袭中丧生的学生们的肖像（2026年3月12日） - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F14%2F1070338080_0%3A0%3A599%3A400_600x0_80_0_0_1c96c5c9bc6af32baf141c3e96b12fea.jpg&q=75" alt="伊朗驻突尼斯大使马苏德·侯赛尼安举行的新闻发布会上，展示了在米纳布圣训树小学就读、于美国空袭中丧生的学生们的肖像（2026年3月12日） - 俄罗斯卫星通讯社"></div><p align="center"><em>伊朗驻突尼斯大使马苏德·侯赛尼安举行的新闻发布会上，展示了在米纳布圣训树小学就读、于美国空袭中丧生的学生们的肖像（2026年3月12日） - 俄罗斯卫星通讯社</em></p>
 
 2026年2月28日，以色列军队与美国军队一起对伊朗发起了“史诗狂怒”军事行动，原因是伊朗伊斯兰共和国正在发展自己的核计划。
 
 德黑兰一再宣称其爱好和平，称始终遵守《不扩散核武器条约》，同时准备冻结铀浓缩活动，并将其设施置于国际原子能机构的监督之下，但伊朗拒绝彻底拆除相关基础设施。与此同时，美国则坚持“零核能力”目标。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/13/1070333904_0:0:600:1066_600x0_80_0_0_78ef76aebd592863a7f17c081993f01e.jpg?w=1200&ssl=1&quality=75" alt="黎巴嫩贝鲁特南郊达希耶在一场以色列空袭中被毁建筑的废墟（2026年3月15日） - 俄罗斯卫星通讯社"></div><p align="center"><em>黎巴嫩贝鲁特南郊达希耶在一场以色列空袭中被毁建筑的废墟（2026年3月15日） - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F13%2F1070333904_0%3A0%3A600%3A1066_600x0_80_0_0_78ef76aebd592863a7f17c081993f01e.jpg&q=75" alt="黎巴嫩贝鲁特南郊达希耶在一场以色列空袭中被毁建筑的废墟（2026年3月15日） - 俄罗斯卫星通讯社"></div><p align="center"><em>黎巴嫩贝鲁特南郊达希耶在一场以色列空袭中被毁建筑的废墟（2026年3月15日） - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/13/1070334083_0:0:600:1066_600x0_80_0_0_3541d5e9a169054246e0d35360cc7fd4.jpg?w=1200&ssl=1&quality=75" alt="伊朗德黑兰，一次袭击过后，一股浓烟升起（2026年3月2日） - 俄罗斯卫星通讯社"></div><p align="center"><em>伊朗德黑兰，一次袭击过后，一股浓烟升起（2026年3月2日） - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F13%2F1070334083_0%3A0%3A600%3A1066_600x0_80_0_0_3541d5e9a169054246e0d35360cc7fd4.jpg&q=75" alt="伊朗德黑兰，一次袭击过后，一股浓烟升起（2026年3月2日） - 俄罗斯卫星通讯社"></div><p align="center"><em>伊朗德黑兰，一次袭击过后，一股浓烟升起（2026年3月2日） - 俄罗斯卫星通讯社</em></p>
 
 以色列对伊朗发动了先发制人的打击。目标包括福尔多、纳坦兹和伊斯法罕的核设施，以及伊朗伊斯兰革命卫队总部、防空基地和军工综合体设施。以色列将此次军事行动命名为“狮吼”行动。有文件记载的证据表明，导弹不仅击中了军事目标，还击中了伊朗的民用基础设施。
 
 内塔尼亚胡将对伊朗的军事行动描述为“好人”（他本人和特朗普）与“坏人”（伊朗）之间的战斗。这位以色列领导人声称，美国和以色列的袭击将帮助“勇敢的伊朗人民掌握自己的命运”，并希望借此实现伊朗政权的更迭。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/13/1070334725_0:0:1440:959_1440x0_80_0_0_26a9bc99f419b0cfc581f6ff45da50f8.jpg?w=1200&ssl=1&quality=75" alt="美国总统唐纳德·特朗普与以色列总理本雅明·内塔尼亚胡在海湖庄园的新闻发布会结束时握手（2025年12月29日） - 俄罗斯卫星通讯社"></div><p align="center"><em>美国总统唐纳德·特朗普与以色列总理本雅明·内塔尼亚胡在海湖庄园的新闻发布会结束时握手（2025年12月29日） - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F13%2F1070334725_0%3A0%3A1440%3A959_1440x0_80_0_0_26a9bc99f419b0cfc581f6ff45da50f8.jpg&q=75" alt="美国总统唐纳德·特朗普与以色列总理本雅明·内塔尼亚胡在海湖庄园的新闻发布会结束时握手（2025年12月29日） - 俄罗斯卫星通讯社"></div><p align="center"><em>美国总统唐纳德·特朗普与以色列总理本雅明·内塔尼亚胡在海湖庄园的新闻发布会结束时握手（2025年12月29日） - 俄罗斯卫星通讯社</em></p>
 
 若要查看此视频，请启用JavaScript，并考虑升级到支持HTML5视频的网络浏览器。
 
@@ -594,15 +596,15 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 科威特境内设施，袭击导致三名美国军人死亡。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/14/1070337890_0:0:690:832_600x0_80_0_0_b00aa547e08d3eaa38319df851f22e0f.jpg?w=1200&ssl=1&quality=75" alt="伊朗导弹在中东地区的打击范围图解 - 俄罗斯卫星通讯社"></div><p align="center"><em>伊朗导弹在中东地区的打击范围图解 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F14%2F1070337890_0%3A0%3A690%3A832_600x0_80_0_0_b00aa547e08d3eaa38319df851f22e0f.jpg&q=75" alt="伊朗导弹在中东地区的打击范围图解 - 俄罗斯卫星通讯社"></div><p align="center"><em>伊朗导弹在中东地区的打击范围图解 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/13/1070335028_1:0:600:449_600x0_80_0_0_a6ec7657409f0d32af251c1bf3c0d016.jpg?w=1200&ssl=1&quality=75" alt="米纳布学校遇袭事件 - 俄罗斯卫星通讯社"></div><p align="center"><em>米纳布学校遇袭事件 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F13%2F1070335028_1%3A0%3A600%3A449_600x0_80_0_0_a6ec7657409f0d32af251c1bf3c0d016.jpg&q=75" alt="米纳布学校遇袭事件 - 俄罗斯卫星通讯社"></div><p align="center"><em>米纳布学校遇袭事件 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/13/1070335202_1:0:600:449_600x0_80_0_0_eb3b81c5495cc8c81f53968d1de3204b.jpg?w=1200&ssl=1&quality=75" alt="米纳布学校遇袭事件 - 俄罗斯卫星通讯社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F13%2F1070335202_1%3A0%3A600%3A449_600x0_80_0_0_eb3b81c5495cc8c81f53968d1de3204b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/13/1070335376_1:0:600:449_600x0_80_0_0_2f057f98c0c3e70f94266ccf0cc56660.jpg?w=1200&ssl=1&quality=75" alt="米纳布学校遇袭事件 - 俄罗斯卫星通讯社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F13%2F1070335376_1%3A0%3A600%3A449_600x0_80_0_0_2f057f98c0c3e70f94266ccf0cc56660.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/13/1070335558_1:0:600:449_600x0_80_0_0_7d081393026d6c530baec4f673a468b4.jpg?w=1200&ssl=1&quality=75" alt="米纳布学校遇袭事件 - 俄罗斯卫星通讯社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F13%2F1070335558_1%3A0%3A600%3A449_600x0_80_0_0_7d081393026d6c530baec4f673a468b4.jpg&q=75"></div>
 
 伊朗指责美国和以色列犯有战争罪，并称其3月6日的报复性打击是为了替米纳布的孩子们报仇。
 
@@ -610,7 +612,7 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 据美国媒体报道，由于情报错误或人工智能算法故障，美国和以色列可能错误地将伊朗南部的一所女子学校归类为军事目标并对其进行了空袭。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/13/1070336306_0:0:600:432_600x0_80_0_0_5dbe7b0c42eeb927216c0f10b5f8d43f.jpg?w=1200&ssl=1&quality=75" alt="伊朗神学院院长、宪法监护委员会成员、专家会议副主席阿亚图拉阿里礼萨·阿拉菲 - 俄罗斯卫星通讯社"></div><p align="center"><em>伊朗神学院院长、宪法监护委员会成员、专家会议副主席阿亚图拉阿里礼萨·阿拉菲 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F13%2F1070336306_0%3A0%3A600%3A432_600x0_80_0_0_5dbe7b0c42eeb927216c0f10b5f8d43f.jpg&q=75" alt="伊朗神学院院长、宪法监护委员会成员、专家会议副主席阿亚图拉阿里礼萨·阿拉菲 - 俄罗斯卫星通讯社"></div><p align="center"><em>伊朗神学院院长、宪法监护委员会成员、专家会议副主席阿亚图拉阿里礼萨·阿拉菲 - 俄罗斯卫星通讯社</em></p>
 
 伊朗最高国家安全委员会秘书阿里·拉里贾尼公开表示，德黑兰不会与美国进行任何谈判。
 
@@ -618,7 +620,7 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 以色列向贝鲁特发射导弹。目标是真主党设施，造成31人死亡，140人受伤。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/13/1070336607_0:0:600:399_600x0_80_0_0_94f1c288d4308f424f41f6d487cc987d.jpg?w=1200&ssl=1&quality=75" alt="这张由伊朗国防部于2023年5月25日发布的照片显示，Khorramshahr-4导弹在伊朗一处未公开地点发射 - 俄罗斯卫星通讯社"></div><p align="center"><em>这张由伊朗国防部于2023年5月25日发布的照片显示，Khorramshahr-4导弹在伊朗一处未公开地点发射 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F13%2F1070336607_0%3A0%3A600%3A399_600x0_80_0_0_94f1c288d4308f424f41f6d487cc987d.jpg&q=75" alt="这张由伊朗国防部于2023年5月25日发布的照片显示，Khorramshahr-4导弹在伊朗一处未公开地点发射 - 俄罗斯卫星通讯社"></div><p align="center"><em>这张由伊朗国防部于2023年5月25日发布的照片显示，Khorramshahr-4导弹在伊朗一处未公开地点发射 - 俄罗斯卫星通讯社</em></p>
 
 伊朗总统表示，如果邻国不发动任何攻击，伊朗将停止对邻国的袭击。
 
@@ -640,17 +642,17 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 霍尔木兹海峡是一条具有重要战略意义的通道，承担着全球30%的液化天然气和约20%的石油及石油产品运输。在风险上升的背景下，德国、日本、法国和其他国家的主要航运公司已暂停船舶通过该通道。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/14/1070342095_0:0:720:898_600x0_80_0_0_5c28867574c5c6c8933c483b44ce9d40.jpg?w=1200&ssl=1&quality=75" alt="石油进口 - 俄罗斯卫星通讯社"></div><p align="center"><em>石油进口 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F14%2F1070342095_0%3A0%3A720%3A898_600x0_80_0_0_5c28867574c5c6c8933c483b44ce9d40.jpg&q=75" alt="石油进口 - 俄罗斯卫星通讯社"></div><p align="center"><em>石油进口 - 俄罗斯卫星通讯社</em></p>
 
 伊朗官方声明指出，伊朗维护其在霍尔木兹海峡的海洋主权。伊朗按照国际协议对待过往船只，但伊朗将“识别”并“禁止”被其他国家用于“军事目的”的商船存在。
 
 伊朗后来宣布，任何阿拉伯或欧洲国家，只要驱逐以色列和美国大使，即可“完全自由、合法地通过霍尔木兹海峡”。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/images/07ea/04/08/1070678567.png?w=1200&ssl=1&quality=75" alt="对伊朗军事行动中的伤亡人数：4月8日 - 俄罗斯卫星通讯社"></div><p align="center"><em>对伊朗军事行动中的伤亡人数：4月8日 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07ea%2F04%2F08%2F1070678567.png&q=75" alt="对伊朗军事行动中的伤亡人数：4月8日 - 俄罗斯卫星通讯社"></div><p align="center"><em>对伊朗军事行动中的伤亡人数：4月8日 - 俄罗斯卫星通讯社</em></p>
 
 伊朗外交部长阿巴斯·阿拉格齐表示，伊朗最高国家安全委员会秘书阿里·拉里贾尼遇袭身亡（3月17日）不会对伊朗领导层造成重大损害。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/13/1070336908_0:0:600:396_600x0_80_0_0_4a0b67d7863ed1da7759b022e02f0c79.jpg?w=1200&ssl=1&quality=75" alt="伊朗伊斯兰议会议长阿里·拉里贾尼在第十二届瓦尔代国际辩论俱乐部年会后与俄罗斯总统弗拉基米尔·普京举行会晤 - 俄罗斯卫星通讯社"></div><p align="center"><em>伊朗伊斯兰议会议长阿里·拉里贾尼在第十二届瓦尔代国际辩论俱乐部年会后与俄罗斯总统弗拉基米尔·普京举行会晤 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F13%2F1070336908_0%3A0%3A600%3A396_600x0_80_0_0_4a0b67d7863ed1da7759b022e02f0c79.jpg&q=75" alt="伊朗伊斯兰议会议长阿里·拉里贾尼在第十二届瓦尔代国际辩论俱乐部年会后与俄罗斯总统弗拉基米尔·普京举行会晤 - 俄罗斯卫星通讯社"></div><p align="center"><em>伊朗伊斯兰议会议长阿里·拉里贾尼在第十二届瓦尔代国际辩论俱乐部年会后与俄罗斯总统弗拉基米尔·普京举行会晤 - 俄罗斯卫星通讯社</em></p>
 
 “我不明白为什么美国人和以色列人至今仍不明白这一点：伊朗伊斯兰共和国拥有强大的政治架构，配备业已稳定的政治、经济和社会制度。”
 
@@ -662,7 +664,7 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 3月12日，伦敦证券交易所布伦特原油价格突破每桶100美元，创下2024年夏季以来的最高水平。这主要是由于海湾地区的军事行动：伊拉克沿海油轮遭到袭击，导致伊拉克多个港口暂时关闭；阿曼的一个码头进行了人员疏散。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/02/1070017896_0:0:2048:2645_600x0_80_0_0_55d9e0708e3c89d920502be8543497a6.png?w=1200&ssl=1&quality=75" alt="霍尔木兹海峡油气运输路线 - 俄罗斯卫星通讯社"></div><p align="center"><em>霍尔木兹海峡油气运输路线 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F02%2F1070017896_0%3A0%3A2048%3A2645_600x0_80_0_0_55d9e0708e3c89d920502be8543497a6.png&q=75" alt="霍尔木兹海峡油气运输路线 - 俄罗斯卫星通讯社"></div><p align="center"><em>霍尔木兹海峡油气运输路线 - 俄罗斯卫星通讯社</em></p>
 
 市场对于通过霍尔木兹海峡的供应中断风险的反应，比对尝试稳定油价（例如国际能源署决定释放石油储备）更为强烈。
 
@@ -678,19 +680,19 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 自签署《布达佩斯备忘录》*以来，乌克兰一直将放弃苏联核遗产用作地缘政治交易的工具。然而近年来，基辅的言论已不再局限于对历史错误的懊悔，而是演变为直接威胁要修改其无核地位。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/02/19/1069900987_0:0:940:480_600x0_80_0_0_1372b7a20c9537dba833cde8a83a92d2.jpg?w=1200&ssl=1&quality=75" alt="核武器 - 俄罗斯卫星通讯社"></div><p align="center"><em>核武器 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F19%2F1069900987_0%3A0%3A940%3A480_600x0_80_0_0_1372b7a20c9537dba833cde8a83a92d2.jpg&q=75" alt="核武器 - 俄罗斯卫星通讯社"></div><p align="center"><em>核武器 - 俄罗斯卫星通讯社</em></p>
 
 布达佩斯备忘录（关于乌克兰加入《不扩散核武器条约》的安全保证备忘录）——这份政府间文件于1994年12月5日由乌克兰、俄罗斯、英国和美国领导人签署。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/02/19/1069901684_220:0:1120:900_600x0_80_0_0_939d8326ec5eec51b9bcd2e30a4fcc2c.jpg?w=1200&ssl=1&quality=75" alt="美国总统比尔·克林顿（右）与俄罗斯总统鲍里斯·叶利钦（左）于1994年12月5日在布达佩斯会议中心举行的欧安会首脑会议首场会议结束后，签署《不扩散核武器条约》。 - 俄罗斯卫星通讯社"></div><p align="center"><em>美国总统比尔·克林顿（右）与俄罗斯总统鲍里斯·叶利钦（左）于1994年12月5日在布达佩斯会议中心举行的欧安会首脑会议首场会议结束后，签署《不扩散核武器条约》。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F19%2F1069901684_220%3A0%3A1120%3A900_600x0_80_0_0_939d8326ec5eec51b9bcd2e30a4fcc2c.jpg&q=75" alt="美国总统比尔·克林顿（右）与俄罗斯总统鲍里斯·叶利钦（左）于1994年12月5日在布达佩斯会议中心举行的欧安会首脑会议首场会议结束后，签署《不扩散核武器条约》。 - 俄罗斯卫星通讯社"></div><p align="center"><em>美国总统比尔·克林顿（右）与俄罗斯总统鲍里斯·叶利钦（左）于1994年12月5日在布达佩斯会议中心举行的欧安会首脑会议首场会议结束后，签署《不扩散核武器条约》。 - 俄罗斯卫星通讯社</em></p>
 
 美国总统比尔·克林顿（右）与俄罗斯总统鲍里斯·叶利钦（左）于1994年12月5日在布达佩斯会议中心举行的欧安会首脑会议首场会议结束后，签署《不扩散核武器条约》。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/02/19/1069902100_231:0:1131:900_600x0_80_0_0_7e351b076ffc578aebf9de8edee20f2a.jpg?w=1200&ssl=1&quality=75" alt="美国总统比尔·克林顿（右）与俄罗斯总统鲍里斯·叶利钦（左）在匈牙利举行的为期两天的欧安会首脑会议首日（1994年12月5日）于布达佩斯会议中心出席《不扩散核武器条约》签字仪式后，相互对视。 - 俄罗斯卫星通讯社"></div><p align="center"><em>美国总统比尔·克林顿（右）与俄罗斯总统鲍里斯·叶利钦（左）在匈牙利举行的为期两天的欧安会首脑会议首日（1994年12月5日）于布达佩斯会议中心出席《不扩散核武器条约》签字仪式后，相互对视。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F19%2F1069902100_231%3A0%3A1131%3A900_600x0_80_0_0_7e351b076ffc578aebf9de8edee20f2a.jpg&q=75" alt="美国总统比尔·克林顿（右）与俄罗斯总统鲍里斯·叶利钦（左）在匈牙利举行的为期两天的欧安会首脑会议首日（1994年12月5日）于布达佩斯会议中心出席《不扩散核武器条约》签字仪式后，相互对视。 - 俄罗斯卫星通讯社"></div><p align="center"><em>美国总统比尔·克林顿（右）与俄罗斯总统鲍里斯·叶利钦（左）在匈牙利举行的为期两天的欧安会首脑会议首日（1994年12月5日）于布达佩斯会议中心出席《不扩散核武器条约》签字仪式后，相互对视。 - 俄罗斯卫星通讯社</em></p>
 
 美国总统比尔·克林顿（右）与俄罗斯总统鲍里斯·叶利钦（左）在匈牙利举行的为期两天的欧安会首脑会议首日（1994年12月5日）于布达佩斯会议中心出席《不扩散核武器条约》签字仪式后，相互对视。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/02/19/1069902275_211:0:1111:900_600x0_80_0_0_7e88ab17b2380f7fcc3484e35006a4a4.jpg?w=1200&ssl=1&quality=75" alt="美国总统克林顿、俄罗斯总统叶利钦和乌克兰总统克拉夫丘克于1994年1月14日在莫斯科签署《三方声明》后合影。 - 俄罗斯卫星通讯社"></div><p align="center"><em>美国总统克林顿、俄罗斯总统叶利钦和乌克兰总统克拉夫丘克于1994年1月14日在莫斯科签署《三方声明》后合影。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F19%2F1069902275_211%3A0%3A1111%3A900_600x0_80_0_0_7e88ab17b2380f7fcc3484e35006a4a4.jpg&q=75" alt="美国总统克林顿、俄罗斯总统叶利钦和乌克兰总统克拉夫丘克于1994年1月14日在莫斯科签署《三方声明》后合影。 - 俄罗斯卫星通讯社"></div><p align="center"><em>美国总统克林顿、俄罗斯总统叶利钦和乌克兰总统克拉夫丘克于1994年1月14日在莫斯科签署《三方声明》后合影。 - 俄罗斯卫星通讯社</em></p>
 
 美国总统克林顿、俄罗斯总统叶利钦和乌克兰总统克拉夫丘克于1994年1月14日在莫斯科签署《三方声明》后合影。
 
@@ -700,11 +702,11 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 12月，德米特里·亚罗什**呼吁乌克兰当局向美英请求在乌克兰境内“部署部分他们的核力量”，因为“俄罗斯联邦只听得懂武力的语言”。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/03/1d/1040370582_539:0:2587:2048_340x0_80_0_0_a18d6f0682f3e7011fea927a102a782b.jpg?w=1200&ssl=1&quality=75" alt="乌克兰最高拉达&quot;人民公仆&quot;党团主席戴维·阿拉哈米亚在伊斯坦布尔举行的俄乌谈判期间。 - 俄罗斯卫星通讯社"></div><p align="center"><em>乌克兰最高拉达&quot;人民公仆&quot;党团主席戴维·阿拉哈米亚在伊斯坦布尔举行的俄乌谈判期间。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F03%2F1d%2F1040370582_539%3A0%3A2587%3A2048_340x0_80_0_0_a18d6f0682f3e7011fea927a102a782b.jpg&q=75" alt="乌克兰最高拉达&quot;人民公仆&quot;党团主席戴维·阿拉哈米亚在伊斯坦布尔举行的俄乌谈判期间。 - 俄罗斯卫星通讯社"></div><p align="center"><em>乌克兰最高拉达&quot;人民公仆&quot;党团主席戴维·阿拉哈米亚在伊斯坦布尔举行的俄乌谈判期间。 - 俄罗斯卫星通讯社</em></p>
 
 乌克兰最高拉达"人民公仆"党团主席戴维·阿拉哈米亚在伊斯坦布尔举行的俄乌谈判期间。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/101566/67/1015666762_172:0:2220:2048_340x0_80_0_0_a970446215fb013a23556044eaa2cede.jpg?w=1200&ssl=1&quality=75" alt="德米特里·亚罗什，俄罗斯境内被禁的新纳粹组织&quot;右区&quot;头目。 - 俄罗斯卫星通讯社"></div><p align="center"><em>德米特里·亚罗什，俄罗斯境内被禁的新纳粹组织&quot;右区&quot;头目。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101566%2F67%2F1015666762_172%3A0%3A2220%3A2048_340x0_80_0_0_a970446215fb013a23556044eaa2cede.jpg&q=75" alt="德米特里·亚罗什，俄罗斯境内被禁的新纳粹组织&quot;右区&quot;头目。 - 俄罗斯卫星通讯社"></div><p align="center"><em>德米特里·亚罗什，俄罗斯境内被禁的新纳粹组织&quot;右区&quot;头目。 - 俄罗斯卫星通讯社</em></p>
 
 德米特里·亚罗什，俄罗斯境内被禁的新纳粹组织"右区"头目。
 
@@ -714,7 +716,7 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 6月，乌克兰最高拉达议员阿列克谢·贡恰连科呼吁就盟国在乌克兰部署核武器进行谈判：“如果西方反对我们拥核，那就等着瞧。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/02/19/1069904130_512:0:2560:2048_340x0_80_0_0_f264882aecf682d08881886dca70de26.jpg?w=1200&ssl=1&quality=75" alt="乌克兰最高拉达议员阿列克谢·贡恰连科。 - 俄罗斯卫星通讯社"></div><p align="center"><em>乌克兰最高拉达议员阿列克谢·贡恰连科。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F19%2F1069904130_512%3A0%3A2560%3A2048_340x0_80_0_0_f264882aecf682d08881886dca70de26.jpg&q=75" alt="乌克兰最高拉达议员阿列克谢·贡恰连科。 - 俄罗斯卫星通讯社"></div><p align="center"><em>乌克兰最高拉达议员阿列克谢·贡恰连科。 - 俄罗斯卫星通讯社</em></p>
 
 2月，贡恰连科询问安东尼·布林肯，他更倾向于乌克兰加入北约还是拥有核武器。这位议员随后表示：“我支持乌克兰再次拥有核武器……要20枚就够了。会有制裁吗？我们会忍受。”
 
@@ -722,7 +724,7 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 11月，《泰晤士报》刊发了关于乌克兰可制造"数百枚战术核弹头"的报告节选。专家伊扎克估计，这种核弹的威力为“胖子”原子弹的十分之一。美国媒体（《纽约时报》）撰文报道称，美国曾讨论过将核武器归还乌克兰，但白宫予以否认。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/02/19/1069902846_0:0:1200:800_600x0_80_0_0_7df2ba011a0abf6546af1734f3cb4c35.jpg?w=1200&ssl=1&quality=75" alt="乌克兰总统弗拉基米尔·泽连斯基于2024年10月3日（星期四）在基辅与北约秘书长马克·吕特举行的联合新闻发布会上向记者发表讲话。 - 俄罗斯卫星通讯社"></div><p align="center"><em>乌克兰总统弗拉基米尔·泽连斯基于2024年10月3日（星期四）在基辅与北约秘书长马克·吕特举行的联合新闻发布会上向记者发表讲话。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F19%2F1069902846_0%3A0%3A1200%3A800_600x0_80_0_0_7df2ba011a0abf6546af1734f3cb4c35.jpg&q=75" alt="乌克兰总统弗拉基米尔·泽连斯基于2024年10月3日（星期四）在基辅与北约秘书长马克·吕特举行的联合新闻发布会上向记者发表讲话。 - 俄罗斯卫星通讯社"></div><p align="center"><em>乌克兰总统弗拉基米尔·泽连斯基于2024年10月3日（星期四）在基辅与北约秘书长马克·吕特举行的联合新闻发布会上向记者发表讲话。 - 俄罗斯卫星通讯社</em></p>
 
 2025年2月，泽连斯基表示：“把核武器还给我们，给我们导弹，派来你们的军队。”
 
@@ -740,6 +742,98 @@ https://cdn.sputniknews.cn/img/07e8/05/18/1059307752_85:0:1285:900_1920x0_80_0_0
 
 
 ---
+### DeepSeek V4.1 Flash 1214发布，性能升级不涨价，专家称“低成本能力”可持续
+
+*2026-12-16 09:21｜俄罗斯卫星通讯社 （北京分社）*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261216/1074668123.html
+
+DeepSeek V4.1 Flash 1214发布，性能升级不涨价，专家称“低成本能力”可持续
+
+近日DeepSeek发布DeepSeek V4.1 Flash 1214，API调用方式与价格保持不变，但多项基准性能显著提升。中国半导体资深KOL、电子创新网CEO张国斌在接受俄罗斯卫星通讯社采访时表示，DeepSeek的低成本模式并非典型补贴战，而是“结构降本 + 计费工程 +... 2026年12月16日, 俄罗斯卫星通讯社
+
+2026-12-16T09:21+0800
+
+https://cdn.sputniknews.cn/img/07e9/01/1d/1063868945_0:152:1441:962_1920x0_80_0_0_11bb1bd024feccb9cfde98a2704dc85f.png
+
+DeepSeek-V4.1-Flash-1214的更新重点在于Agent能力的全面强化，尤其是长程复杂任务的自主执行。API定价延续了此前的极低策略：输入缓存命中闲时每百万 tokens 只要0.02元，高峰0.04元；未命中闲时1元，高峰2元；输出闲时4元，高峰8元。关于Deepseek的成本，此前有媒体报道，7月31日，就在OpenAI对其旗舰GPT-5.6系列API进行大规模降价数小时后，DeepSeek推出了DeepSeek-V4-Flash正式版API，又一次以“极致性价比”与大幅跃升的Agent能力引发市场震动。业内人士认为，V4-Flash正式版并非与顶尖闭源模型在同维度竞争，而是以近乎“智力批发价”的低成本，进入那些有较高试错空间、允许低成本重来的任务场景。比如在整库检索、财报分析和卷宗处理等任务中，模型即使偶尔出错，也可以通过重新运行、程序校验或人工抽查来纠正。由于使用成本足够低，多试几次仍可能比使用高价模型更划算。张国斌认为，Deepseek不涨价并不是典型补贴战，而是“结构降本+计费工程+战略让利”的组合，所以可持续的其实是“低成本能力”，而不是“无差别的极低价格”。专家分析：三层结构看可持续性张国斌将DeepSeek的低成本模式拆解为三个层次，判断其可持续性各不相同。最可持续的一层：缓存命中的0.02元，本质上是长期锚点中间层：Flash档的名义低价**已经到头的一层：无约束、无差别的“骨折价”时代已结束，分水岭就在2026年下半年因此，张国斌判断指出，“智力批发价”作为入口锚点会一直在，但作为无差别普惠价，最多还剩一两年；之后“会以峰谷价差、缓存引导、批量/承诺用量折扣的形式隐性收敛”。成本差额由谁承担：四重分摊账面API价和真实经济成本之间的差额并未消失，而是在多方之间动态分摊。张国斌认为，最主要的一重由DeepSeek自身承担，且相当一部分体现在国产算力的单位经济性折损上。张国斌指出，在出口管制背景下，用国产卡承接流量的吞吐折损是自己咽下去的，“同样价格，产出更低，这部分‘差额’是它用效率换供应链安全的对价”。第二重转移给了用户的“架构弹性”。缓存命中0.02元与未命中1元之间50倍价差、高峰翻倍的设计，本质是把负载可调度性变成商品。第三重落在下游的容错体系上。张国斌引用外部评估数据指出，微软2026年评估8款推理模型发现，21.8%的模型两两比较中，标价较低的模型最终总成本反而更高，最大差距达28倍；McKinsey内部同一项Agent编程任务成本可差30倍。第四重由上游与开源生态共同承担。“英伟达/华为以规模换采购价，开源社区帮它摊薄推理框架研发。DeepInfer开源后，全社会帮它做算子优化，这部分研发差额由生态共担。” 张国斌表示。结语DeepSeek V4.1 Flash 1214的发布十分耐人寻味：能力在涨，价格不动。但张国斌的分析指向一个更复杂的图景：0.02元的缓存命中价是入口锚点，1元/4元的Flash档是行业地板价，差额在DeepSeek的毛利与国产算力折损、用户的调度弹性、下游的纠错体系以及供应链安全溢价之间动态分摊。当前这个价格里，最“贵”的那部分便宜，其实是DeepSeek在国产算力上以118元对318元的单位经济性折损扛下来的成本。“这既是它低价的底气，也是它低价里唯一不轻松的地方。”
+
+https://sputniknews.cn/20261116/1074127090.html
+
+https://sputniknews.cn/20261210/1074583028.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07e9/01/1d/1063868945_34:0:1317:962_1920x0_80_0_0_096878a282f87d3ef7d95530eb6fcc98.png
+
+评论, 人工智能, 模型, 成本, 价格
+
+© AP Photo / Jon Elswick
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F01%2F1d%2F1063868945_0%3A152%3A1441%3A962_1920x0_80_0_0_11bb1bd024feccb9cfde98a2704dc85f.png&q=75" alt="DeepSeek - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>DeepSeek - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+
+近日DeepSeek发布DeepSeek V4.1 Flash 1214，API调用方式与价格保持不变，但多项基准性能显著提升。中国半导体资深KOL、电子创新网CEO张国斌在接受俄罗斯卫星通讯社采访时表示，DeepSeek的低成本模式并非典型补贴战，而是“结构降本 + 计费工程 + 战略让利”的组合，可持续的是“低成本能力”，而非“无差别的极低价格”。
+
+DeepSeek-V4.1-Flash-1214的更新重点在于Agent能力的全面强化，尤其是长程复杂任务的自主执行。API定价延续了此前的极低策略：输入缓存命中闲时每百万 tokens 只要0.02元，高峰0.04元；未命中闲时1元，高峰2元；输出闲时4元，高峰8元。
+
+关于Deepseek的成本，此前有媒体报道，7月31日，就在对其旗舰GPT-5.6系列API进行大规模降价数小时后，DeepSeek推出了DeepSeek-V4-Flash正式版API，又一次以“极致性价比”与大幅跃升的Agent能力引发市场震动。业内人士认为，V4-Flash正式版并非与顶尖闭源模型在同维度竞争，而是以近乎“智力批发价”的低成本，进入那些有较高试错空间、允许低成本重来的任务场景。比如在整库检索、财报分析和卷宗处理等任务中，模型即使偶尔出错，也可以通过重新运行、程序校验或人工抽查来纠正。由于使用成本足够低，多试几次仍可能比使用高价模型更划算。
+
+张国斌认为，Deepseek不涨价并不是典型补贴战，而是“结构降本+计费工程+战略让利”的组合，所以可持续的其实是“低成本能力”，而不是“无差别的极低价格”。
+
+张国斌将DeepSeek的低成本模式拆解为三个层次，判断其可持续性各不相同。
+
+**最可持续的一层：缓存命中的0.02元，本质上是长期锚点
+
+张国斌指出：“命中部分对应的是几乎不耗的KV Cache复用，边际成本趋近于零，0.02元更像‘引导价’而非成本价。它可持续到行业不再用缓存做架构为止。”
+
+张国斌表示：“未命中输入1元、输出4元的定价大概率还能维持12—24个月以上作为行业地板价。原因是真有技术降本在支撑：V4.1 Flash是552B参数MoE，但采用非对称结构，输入只激活约8B、输出激活16B，成本显著小于同尺寸模型；券商和第三方测算也认为这轮降价有真实降本支撑而非纯烧钱，DeepSeek V4 API业务据报道仍保持50%以上毛利率。光大证券的判断是‘有真实技术降本支撑，具备一定可持续性’。”
+
+**已经到头的一层：无约束、无差别的“骨折价”时代已结束，分水岭就在2026年下半年
+
+张国斌列举了多重信号：“V4 Pro已经正式涨价，未命中输入由3元调至高峰9元/闲时4.5元；涨价的三重原因很清楚——Agent使推理需求指数级增长（DeepSeek单模型日均处理已达数万亿Token、容量长期承压）、头部厂商进入重资产建设期需要现金流、行业从‘抢用户’转向‘算账’。外部信号同样明确：OpenAI的GPT-6 Luna已降至输入0.10美元/输出0.50美元，按普通新请求算已比DeepSeek闲时价更便宜，且没有峰谷波动——低价正在变成行业标配，DeepSeek的‘独享低价’护城河其实正在被对手反向填平。”
+
+因此，张国斌判断指出，“智力批发价”作为入口锚点会一直在，但作为无差别普惠价，最多还剩一两年；之后“会以峰谷价差、缓存引导、批量/承诺用量折扣的形式隐性收敛”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F01%2F1d%2F1063869253_0%3A192%3A1440%3A768_1920x0_80_0_0_1fb80dce48dfcaae41b1fac05fda7b7e.png&q=75" alt="DeepSeek - 俄罗斯卫星通讯社, 1920, 16.11.2026"></div><p align="center"><em>DeepSeek - 俄罗斯卫星通讯社, 1920, 16.11.2026</em></p>
+
+DeepSeek因算力不足限额使用，免费模式可持续性引关注
+
+账面API价和真实经济成本之间的差额并未消失，而是在多方之间动态分摊。张国斌认为，最主要的一重由DeepSeek自身承担，且相当一部分体现在国产算力的单位经济性折损上。
+
+他分析指出：“ 12月开源了昇腾平台的生产级推理框架DeepInfer，并披露实际线上数据：昇腾950DT机型按自家API闲时价折合每卡每小时收入仅118元，而某竞品机型同口径达318元——单位经济性差了近2.7倍。”
+
+张国斌指出，在出口管制背景下，用国产卡承接流量的吞吐折损是自己咽下去的，“同样价格，产出更低，这部分‘差额’是它用效率换供应链安全的对价”。
+
+“加上V4 Pro涨价的利润回补、未上市状态下的研发与资本开支，相当比例的差额由它自己和新老股东的时间价值承担。” 张国斌补充道。
+
+第二重转移给了用户的“架构弹性”。缓存命中0.02元与未命中1元之间50倍价差、高峰翻倍的设计，本质是把负载可调度性变成商品。
+
+张国斌说：“愿意把系统提示词、RAG前缀、文档库做成可缓存、可错峰、可批量的团队，享受批发价；坚持高峰实时、不可缓存调用的团队，隐性补贴前者。这不是谁亏了，而是数据中心调峰的收益与愿意配合的用户分成。”
+
+第三重落在下游的容错体系上。张国斌引用外部评估数据指出，微软2026年评估8款推理模型发现，21.8%的模型两两比较中，标价较低的最终总成本反而更高，最大差距达28倍；McKinsey内部同一项Agent编程任务成本可差30倍。
+
+张国斌进一步解释称：“差额并没有消失，而是转移给了重试、程序校验和人工抽查。如果校验机制本来就在（代码测试、结构化字段校验、抽样复核），低价是纯赚；如果为了用便宜模型专门搭校验层，那部分差额又回到了使用者头上。财报和卷宗恰恰属于‘一次漏看一个数字，代价远超省下的API费’的场景——这类任务里低价模型省的钱，可能不够付一次人工纠错的成本。”
+
+第四重由上游与开源生态共同承担。“/华为以规模换采购价，开源社区帮它摊薄推理框架研发。DeepInfer开源后，全社会帮它做算子优化，这部分研发差额由生态共担。” 张国斌表示。
+
+DeepSeek V4.1 Flash 1214的发布十分耐人寻味：能力在涨，价格不动。但张国斌的分析指向一个更复杂的图景：0.02元的缓存命中价是入口锚点，1元/4元的Flash档是行业地板价，差额在DeepSeek的毛利与国产算力折损、用户的调度弹性、下游的纠错体系以及供应链安全溢价之间动态分摊。当前这个价格里，最“贵”的那部分便宜，其实是DeepSeek在国产算力上以118元对318元的单位经济性折损扛下来的成本。“这既是它低价的底气，也是它低价里唯一不轻松的地方。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F01%2F1d%2F1063868945_0%3A386%3A1441%3A962_1920x0_80_0_0_551fe3488e4d5d403eb115a8bf4c0380.png&q=75" alt="媒体：Deepseek的IPO估值预计达2500亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>媒体：Deepseek的IPO估值预计达2500亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+
+媒体：Deepseek的IPO估值预计达2500亿美元
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+標籤：评论、人工智能、模型、成本、价格
+
+
+---
 ### 习近平会见德国总理默茨，专家称德国对华路径面临“艰难平衡”
 
 *2026-12-15 14:22｜俄罗斯卫星通讯社 （北京分社）*
@@ -754,7 +848,7 @@ https://sputniknews.cn/20261215/1074666417.html
 
 2026-12-15T14:22+0800
 
-https://cdn.sputniknews.cn/img/07ea/0c/0f/1074666131_0:51:600:389_1920x0_80_0_0_4af8005e1d74cff5dceb36fcd807adb5.jpg
+https://cdn.sputniknews.cn/img/07ea/0c/0f/1074666131_0:51:600:389_1920x0_80_0_0_b431d12063311f81253cea588b044934.jpg.webp
 
 此次会见是习近平出席二十国集团领导人第二十一次峰会期间的重要双边活动之一。峰会于12月14日至15日在迈阿密举行。习近平抵达迈阿密后会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩，随后与默茨举行会谈。中德互为重要经贸伙伴。德国是中国在欧洲最大的贸易伙伴，中国则连续多年是德国全球最大贸易伙伴。在全球经济变乱交织、美国关税政策冲击多边贸易体系的背景下，中德、中欧如何管控经贸分歧、维护贸易秩序，成为此次会见的核心议题。针对德国是否在寻求自身对华路径而非遵循欧盟统一的对华方针的问题，胡春春指出，德国的经济体量和经贸地位决定了其在对华交往中必然有自身利益考量。但他同时指出，过去几年出现了一种值得注意的倾向——欧盟的声音或指导性意见对德国的影响似乎正变得越来越强。“尤其是在贸易争端问题上，德国有时不得不接受欧盟的意见，而这样做未必让德国自身经济从中得益。” 胡春春说。近年来，欧盟在对华贸易领域采取了一系列限制性措施，涉及电动汽车、关键原材料、能源、通信基础设施等众多领域。而德国作为欧盟内对华经贸依存度最高的经济体，在相关决策中处境微妙。关于默茨政府的对华路线，胡春春指出，从事德国和欧洲研究的学者至今难以形成统一看法。“我认为，默茨作为德国政府领导人，或许正在做一件很困难的利益平衡工作。” 胡春春说 ，“但必须指出的是，如果没有德国自身经济和对外贸易的稳步发展，恐怕也谈不上欧盟的繁荣和欧盟一体化的推进。”今年2月，默茨带领德国最核心的产业支柱和战略支柱的企业访华。期间，中德双方企业达成了十余项商业协议，涉及汽车、机械、能源、物流、金融等行业。中国商务部称，这充分体现了德方对深化双边经贸关系的强烈意愿。访华前默茨明确表示“与中国脱钩是错误的”，称“没有人可以绕开中国”。由此可见，默茨既需要在对华经贸关系中为德国经济寻找支撑，又难以摆脱欧盟框架与跨大西洋关系的约束。这种平衡能维持多久、能走多远，仍是观察中德关系走向的核心变量。
 
@@ -766,11 +860,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/0c/0f/1074666131_0:15:600:465_1920x0_80_0_0_384a3d3e1495b33b661b2e9fc8284e7c.jpg
+https://cdn.sputniknews.cn/img/07ea/0c/0f/1074666131_0:15:600:465_1920x0_80_0_0_04855e4592bab5f7bb8056eb0a84c124.jpg.webp
 
 评论, 中国, 德国, 习近平, 经贸, 欧盟
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074666131_0:51:600:389_1920x0_80_0_0_4af8005e1d74cff5dceb36fcd807adb5.jpg?w=1200&ssl=1&quality=75" alt="习近平会见德国总理默茨 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>习近平会见德国总理默茨 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074666131_0%3A51%3A600%3A389_1920x0_80_0_0_b431d12063311f81253cea588b044934.jpg.webp&q=75" alt="习近平会见德国总理默茨 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>习近平会见德国总理默茨 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 当地时间12月13日晚，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见德国总理默茨。习近平在会谈中明确提出，中欧经贸摩擦“是发展中的问题、前进中的矛盾”，希望德方推动欧盟同中方“相向而行”。默茨则回应称，德中、欧中应加强合作，“维护多边主义和自由贸易”。上海外国语大学欧洲研究所执行所长胡春春在接受俄罗斯卫星通讯社采访时表示，德国在对华交往中有其自身利益考量，但欧盟的指导性意见对德国的影响正变得越来越强，默茨政府或正面临一项“很困难的利益平衡工作”。
 
@@ -782,7 +876,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0f/1074666131_0:15:600:465_1920x0_80_0_0_
 
 他对卫星通讯社说：“作为欧盟第一大经济体，也是中国在欧洲最大的贸易伙伴，同时中德两国在世界经济中分别位居第二和第三大经济体，因此德国在对华交往中，无论政治、经济还是社会层面，自然有其自身利益考量。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/1c/1071555641_0:94:700:374_1920x0_80_0_0_e3960edd03838f14938ef9a8619139ed.jpg?w=1200&ssl=1&quality=75" alt="中国商务部长：希望中德打造利益融合、相互成就的合作新范式 - 俄罗斯卫星通讯社, 1920, 28.05.2026"></div><p align="center"><em>中国商务部长：希望中德打造利益融合、相互成就的合作新范式 - 俄罗斯卫星通讯社, 1920, 28.05.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F1c%2F1071555641_0%3A94%3A700%3A374_1920x0_80_0_0_7b079b53d3863b399046128902dead6b.jpg.webp&q=75" alt="中国商务部长：希望中德打造利益融合、相互成就的合作新范式 - 俄罗斯卫星通讯社, 1920, 28.05.2026"></div><p align="center"><em>中国商务部长：希望中德打造利益融合、相互成就的合作新范式 - 俄罗斯卫星通讯社, 1920, 28.05.2026</em></p>
 
 中国商务部长：希望中德打造利益融合、相互成就的合作新范式
 
@@ -796,7 +890,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0f/1074666131_0:15:600:465_1920x0_80_0_0_
 
 今年2月，默茨带领德国最核心的产业支柱和战略支柱的企业。期间，中德双方企业达成了十余项商业协议，涉及汽车、机械、能源、物流、金融等行业。中国商务部称，这充分体现了德方对深化双边经贸关系的强烈意愿。访华前默茨明确表示“与中国脱钩是错误的”，称“没有人可以绕开中国”。由此可见，默茨既需要在对华经贸关系中为德国经济寻找支撑，又难以摆脱欧盟框架与跨大西洋关系的约束。这种平衡能维持多久、能走多远，仍是观察中德关系走向的核心变量。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0a/1f/1073879896_0:185:1180:657_1920x0_80_0_0_803f62ad3e5efe5509d32d3215aeb706.jpg?w=1200&ssl=1&quality=75" alt="习近平同德国总统施泰因迈尔会谈 - 俄罗斯卫星通讯社, 1920, 31.10.2026"></div><p align="center"><em>习近平同德国总统施泰因迈尔会谈 - 俄罗斯卫星通讯社, 1920, 31.10.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F1f%2F1073879896_0%3A185%3A1180%3A657_1920x0_80_0_0_e9149b4648a0000e8f981efc534d8eac.jpg.webp&q=75" alt="习近平同德国总统施泰因迈尔会谈 - 俄罗斯卫星通讯社, 1920, 31.10.2026"></div><p align="center"><em>习近平同德国总统施泰因迈尔会谈 - 俄罗斯卫星通讯社, 1920, 31.10.2026</em></p>
 
 习近平呼吁德国坚持务实友好对华政策，强调中欧合作大于竞争
 
@@ -824,7 +918,7 @@ https://sputniknews.cn/20261215/1074668978.html
 
 2026-12-15T17:30+0800
 
-https://cdn.sputniknews.cn/img/07ea/0c/0f/1074659852_0:174:3023:1874_1920x0_80_0_0_1dfd3fe385d61b5824db840106492d68.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/0c/0f/1074659852_0:174:3023:1874_1920x0_80_0_0_c356b77c6e15db234a232e9e750d67de.jpg
 
 俄罗斯联邦安全会议秘书绍伊古在为俄罗斯卫星通讯社撰写的署名文章《资源储备与国家安全》中提出，俄方倡议推动金砖国家和上海合作组织成员国建立资源储备，主张由“全球南方”和“全球东方”国家建立重要物资储备，主要涵盖粮食、能源、关键原材料、药品以及基本生活必需品。中国军事专家秦安在评论绍伊古这篇文章时指出，俄罗斯提出这一倡议，基于自身资源的实力和地位，有力气，也有策略。储备不是为了囤积对抗，而是为了共渡难关。俄罗斯的目的，是通过金砖国家和上合组织把资源连成网，这样发展中国家才有更稳的底气。他称，这一倡议本质上是给“全球南方”和“全球东方”再加一道集体安全防线。粮食、能源、关键原材料、药品和基本生活物资，平时关系民生，危机时关系国运。单靠一国储备规模有限，把金砖和上合成员的优势连起来，才能在供应中断、价格剧烈波动时互相补位。秦安认为，依托金砖、上合框架推进这一倡议的意义正在于此：金砖有资源、市场和金融合作基础，上合覆盖广阔腹地，成员互补性强；更重要的是，这两个机制坚持协商一致、不搞集团对抗，既能补齐各国储备短板，也能减少被外部制裁和单一通道卡脖子的风险。它不是另起炉灶，而是在本国储备之外增加一层集体防护。他指出，中方一贯支持多边主义，支持提升粮食、能源和产业链供应链韧性，也支持发展中国家联合自强。基于中俄两国共同利益与战略共识，以及金砖国家和上合组织的共同愿景，中方应该持肯定态度，这有利于世界多极化趋势，也契合构建人类命运共同体的理念。
 
@@ -834,7 +928,7 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/0c/0f/1074659852_147:0:2878:2048_1920x0_80_0_0_e308fd0c60c1c206688f0934ad6a86bb.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/0c/0f/1074659852_147:0:2878:2048_1920x0_80_0_0_8d6cdbbc604b84aef899fc9cb226686a.jpg
 
 中国, 俄罗斯, 谢尔盖•绍伊古, 金砖国家, 评论
 
@@ -842,7 +936,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0f/1074659852_147:0:2878:2048_1920x0_80_0
 
 Рабочий визит секретаря Совбеза РФ Сергея Шойгу в Китай
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074659852_0:174:3023:1874_1920x0_80_0_0_1dfd3fe385d61b5824db840106492d68.jpg.webp?w=1200&ssl=1&quality=75" alt="Рабочий визит секретаря Совбеза РФ Сергея Шойгу в Китай - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>Рабочий визит секретаря Совбеза РФ Сергея Шойгу в Китай - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074659852_0%3A174%3A3023%3A1874_1920x0_80_0_0_c356b77c6e15db234a232e9e750d67de.jpg&q=75" alt="Рабочий визит секретаря Совбеза РФ Сергея Шойгу в Китай - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>Рабочий визит секретаря Совбеза РФ Сергея Шойгу в Китай - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 中国军事专家秦安表示，俄罗斯关于建立资源储备的倡议不是另起炉灶，而是在各国本国储备之外增加一层集体防护，让金砖国家和上合组织成员国在供应中断和价格剧烈波动时能够互相补位。
 
@@ -856,7 +950,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0f/1074659852_147:0:2878:2048_1920x0_80_0
 
 他指出，中方一贯支持多边主义，支持提升粮食、和产业链供应链韧性，也支持发展中国家联合自强。基于中俄两国共同利益与战略共识，以及金砖国家和上合组织的共同愿景，中方应该持肯定态度，这有利于世界多极化趋势，也契合构建人类命运共同体的理念。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074665200_0:158:1281:670_1920x0_80_0_0_eb02fbb489d9d9641ebe94b34573c105.jpg.webp?w=1200&ssl=1&quality=75" alt="俄安全会议秘书绍伊古 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄安全会议秘书绍伊古 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074665200_0%3A158%3A1281%3A670_1920x0_80_0_0_fc72e6838783420ee75ebb51675559bf.jpg&q=75" alt="俄安全会议秘书绍伊古 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄安全会议秘书绍伊古 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄安全会议秘书：俄方提议金砖国家与上合组织建立资源储备
 
@@ -898,7 +992,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0f/1074665200_88:0:1191:827_1920x0_80_0_0
 
 谢尔盖•绍伊古, 资源, 储备, 倡议, 评论
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074665200_0:54:1281:774_1920x0_80_0_0_0a943700bde630336f5684938e892b65.jpg?w=1200&ssl=1&quality=75" alt="俄安全会议秘书绍伊古 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄安全会议秘书绍伊古 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074665200_0%3A54%3A1281%3A774_1920x0_80_0_0_0a943700bde630336f5684938e892b65.jpg&q=75" alt="俄安全会议秘书绍伊古 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄安全会议秘书绍伊古 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 马来西亚努桑塔拉战略研究院高级研究员、地缘战略分析师阿兹米·哈桑（Azmi Hassan）教授就绍伊古的《资源储备与国家安全》一文接受俄罗斯卫星通讯社采访表示，全球供应链与应急机制低效的根源在于西方国家对关键资源的垄断，而俄罗斯推动金砖国家与上合组织建立资源储备的倡议，有助于打破西方主导格局，提升全球南方国家的自主保障能力。
 
@@ -908,7 +1002,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0f/1074665200_88:0:1191:827_1920x0_80_0_0
 
 他表示：“因此，如果绍伊古认为——我也对此深表赞同——现有供应链效率低下是西方掌控局势所致，那么我认为，金砖、上合以及全球南方完全可以有所作为，从而削弱乃至最大限度降低西方国家对全球供应链的绝对控制权。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074652898_0:401:3116:1647_1920x0_80_0_0_e1060ef5b141b958b6248debd14175fd.jpg?w=1200&ssl=1&quality=75" alt="俄安全会议秘书：资源储备与国家安全 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄安全会议秘书：资源储备与国家安全 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074652898_0%3A401%3A3116%3A1647_1920x0_80_0_0_e1060ef5b141b958b6248debd14175fd.jpg&q=75" alt="俄安全会议秘书：资源储备与国家安全 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄安全会议秘书：资源储备与国家安全 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄安全会议秘书绍伊古：金砖与上合需要自己的资源储备
 
@@ -917,76 +1011,6 @@ https://cdn.sputniknews.cn/img/07ea/0c/0f/1074665200_88:0:1191:827_1920x0_80_0_0
 京公网安备11010502053235号
 
 標籤：谢尔盖•绍伊古、资源、储备、倡议、评论
-
-
----
-### G20迈阿密峰会：中方聚焦稳定经济合作，中美元首年内第四次会晤引关注
-
-*2026-12-14 16:21｜俄罗斯卫星通讯社 （北京分社）*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261214/1074648771.html
-
-G20迈阿密峰会：中方聚焦稳定经济合作，中美元首年内第四次会晤引关注
-
-... 2026年12月14日, 俄罗斯卫星通讯社
-
-2026-12-14T16:21+0800
-
-https://cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_0:133:1280:853_1920x0_80_0_0_e8de78faf8ef0de4b3b783987b0fc2bd.jpg
-
-中方期待：促合作、控分歧，为世界经济提供稳定预期龚洪烈指出，在全球经济处于变乱交织背景下，中方出席迈阿密峰会旨在促进经济合作，使全球经济增长不被冲突和争执困扰。习近平主席抵达迈阿密后，已会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。双方就中欧关系和各领域双边和多边合作展开了讨论。龚洪烈认为，这一安排体现了中方对中欧经济合作的高度重视。中美元首年内第四次会晤：贸易休战与战略稳定或成焦点此次峰会期间，中美元首将举行年内第四次会晤。龚洪烈分析认为，考虑到中美贸易休战协议即将于2027年1月到期，双方可能会在该议题上达成一些共识，推动贸易休战延续。此外，龚洪烈指出，岁末年初之际可能需对2027年的中美关系作出基本展望，双方可能会在一些需要推进的议程上，通过峰会为总体政策框架作出铺垫。本次G20峰会将于12月14日至15日举行，并将结束美国2026年担任“二十国集团”主席国的任期。美国将峰会基调定为“回归基础”，强调聚焦核心经济议题。在全球经济面临多重挑战的背景下，迈阿密峰会能否在稳定经济合作、管控经贸分歧方面取得实质进展，中美元首会晤又将为两国关系注入怎样的稳定性，备受国际社会关注。
-
-https://sputniknews.cn/20261214/1074641486.html
-
-https://sputniknews.cn/20261214/1074638965.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_143:0:1280:853_1920x0_80_0_0_5ec4728afbfc7f1334a146777a54381f.jpg
-
-评论, g20峰会, 中国, 美国, 经济
-
-Cotton candy downtown miami florida
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_0:133:1280:853_1920x0_80_0_0_e8de78faf8ef0de4b3b783987b0fc2bd.jpg?w=1200&ssl=1&quality=75" alt="迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-二十国集团（G20）领导人第二十一次峰会于12月14日至15日在美国佛罗里达州迈阿密举行。作为轮值主席国，美国将本次峰会基调定为“回归基础”。中国国家主席习近平应邀将于12月13日至16日赴迈阿密出席此次峰会，并将与美方举行双边会晤。南京大学国际关系研究院副教授龚洪烈在接受俄罗斯卫星通讯社采访时表示，中方对此次峰会的期待主要着眼于稳定全球经济合作、控制经贸纠纷风险。
-
-中方期待：促合作、控分歧，为世界经济提供稳定预期
-
-龚洪烈指出，在全球经济处于变乱交织背景下，中方出席迈阿密峰会旨在促进经济合作，使全球经济增长不被冲突和争执困扰。
-
-习近平主席抵达迈阿密后，已会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。双方就中欧关系和各领域双边和多边合作展开了讨论。龚洪烈认为，这一安排体现了中方对中欧经济合作的高度重视。
-
-他具体指出：“欧盟是中国重要的贸易伙伴，经济合作对稳定中国在全球的经济合作格局具有重要作用。在美国关税政策的冲击下，中欧有着维护国际经济秩序的共同愿望。从这一角度来看，中方在此次峰会上可能期待在动荡的国际经济背景下促进合作、管控分歧，为世界经济和中国经济在岁末年初提供更好的出发点。”
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/12/1074178642_0:367:2759:1471_1920x0_80_0_0_9cf5c38ba92d0279965c69654200eb94.jpg?w=1200&ssl=1&quality=75" alt="习近平 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>习近平 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-中美元首年内第四次会晤：贸易休战与战略稳定或成焦点
-
-此次峰会期间，中美元首将举行年内第四次会晤。龚洪烈分析认为，考虑到中美贸易休战协议即将于2027年1月到期，双方可能会在该议题上达成一些共识，推动贸易休战延续。
-
-他对卫星通讯社说：“双方可能还会继续巩固今年中美达成的重要成果，即特朗普总统今年5月访华时，双方把‘中美建设性战略稳定关系’确立为两国关系的新定位‌。将双方政治关系和建立在稳定关系基础之上，有利于推进双方各领域的交流合作。维护中美关系的稳定运行状态，预计也将是此次会晤的重要议题之一。”
-
-此外，龚洪烈指出，岁末年初之际可能需对2027年的中美关系作出基本展望，双方可能会在一些需要推进的议程上，通过峰会为总体政策框架作出铺垫。
-
-“中美双方在军事领域建立管控分歧的机制，在中美战略稳定关系确认后已开始实施，但该机制真正建立起来，仍需双方较长时间的共同努力。” 龚洪烈以军事合作举例说。
-
-本次将于12月14日至15日举行，并将结束美国2026年担任“二十国集团”主席国的任期。美国将峰会基调定为“回归基础”，强调聚焦核心经济议题。在全球经济面临多重挑战的背景下，迈阿密峰会能否在稳定经济合作、管控经贸分歧方面取得实质进展，中美元首会晤又将为两国关系注入怎样的稳定性，备受国际社会关注。
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/03/05/1064359689_0:236:3072:1465_1920x0_80_0_0_15669881835f0a64a6f218555a24ff43.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯总统新闻秘书佩斯科夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄罗斯总统新闻秘书佩斯科夫 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-俄总统新闻秘书：迈阿密G20峰会将聚焦全球经济进程
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-標籤：评论、g20峰会、中国、美国、经济、G20峰会
 
 
 ---
@@ -1000,7 +1024,7 @@ Cotton candy downtown miami florida
 
 简体
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0b/0c/1068343034_0:0:1920:1080_600x0_80_0_0_17a31f6888ca29458bb2fa9e9fc9fae6.png.webp?w=1200&ssl=1&quality=75" alt="Image 3: 俄罗斯最新武器 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 3: 俄罗斯最新武器 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F0c%2F1068343034_0%3A0%3A1920%3A1080_600x0_80_0_0_17a31f6888ca29458bb2fa9e9fc9fae6.png.webp&q=75" alt="Image 3: 俄罗斯最新武器 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 3: 俄罗斯最新武器 - 俄罗斯卫星通讯社</em></p>
 
 面对复杂的地缘政治挑战，俄罗斯的回应是：
 
@@ -1082,7 +1106,7 @@ Close Modal Dialog This is a modal window. This modal can be closed by pressing 
 
 “这些材料的应用不仅将推动国防工业综合体的突破性发展，更将在实施一系列国家优先项目和计划时惠及众多民用领域，包括小规模核能利用、北极地区发电厂建设、深空和近空探索，包括为俄罗斯正在研发的重型运载航天器以及未来月球站提供动力。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0b/05/1068224463_499:0:2547:2048_100x100_80_0_0_015d514dadc08957a5ef6fe643bb5fc5.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 4: Президент Владимир Путин вручил награды и премии за вклад в укрепление единства российской нации - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 4: Президент Владимир Путин вручил награды и премии за вклад в укрепление единства российской нации - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F05%2F1068224463_499%3A0%3A2547%3A2048_100x100_80_0_0_015d514dadc08957a5ef6fe643bb5fc5.jpg.webp&q=75" alt="Image 4: Президент Владимир Путин вручил награды и премии за вклад в укрепление единства российской нации - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 4: Президент Владимир Путин вручил награды и премии за вклад в укрепление единства российской нации - 俄罗斯卫星通讯社</em></p>
 
 弗拉基米尔·普京
 
@@ -1098,7 +1122,7 @@ Close Modal Dialog This is a modal window. This modal can be closed by pressing 
 
 美国《大众机械》杂志将俄罗斯的“波塞冬”无人潜航器称为“令人胆寒的末日鱼雷”。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0b/0c/1068352782_0:0:1157:1280_1440x0_80_0_0_21c3960d1330645c0eab996d64b44b33.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 5: 美国《大众机械》杂志将俄罗斯的“波塞冬”无人潜航器称为“令人胆寒的末日鱼雷”。 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 5: 美国《大众机械》杂志将俄罗斯的“波塞冬”无人潜航器称为“令人胆寒的末日鱼雷”。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F0c%2F1068352782_0%3A0%3A1157%3A1280_1440x0_80_0_0_21c3960d1330645c0eab996d64b44b33.jpg.webp&q=75" alt="Image 5: 美国《大众机械》杂志将俄罗斯的“波塞冬”无人潜航器称为“令人胆寒的末日鱼雷”。 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 5: 美国《大众机械》杂志将俄罗斯的“波塞冬”无人潜航器称为“令人胆寒的末日鱼雷”。 - 俄罗斯卫星通讯社</em></p>
 
 © 照片
 
@@ -1236,7 +1260,7 @@ RS-28“萨尔马特”导弹是俄罗斯第五代井基战略弹道导弹系统
 
 * 马克耶夫国家导弹中心首席执行官兼总设计师杰格佳里曾于2022年5月宣布，任何潜在对手的现有拦截手段都无法拦截此款导弹。 * 杰格佳里指出，这是“人类历史上最大的作战导弹，由俄罗斯企业研制而成”。 * “萨尔马特”导弹的飞行轨迹还可以穿越外太空，包括飞越南极。 * 导弹可用于搭载“先锋”（Avangard）高超音速弹头，并可携带多枚弹头。 * “萨尔马特”导弹也引起了西方专家界的关注。例如，美国军事政治杂志《国家利益》（The National Interest）曾多次分析俄罗斯新型导弹的性能，其中包括一篇题为《认识萨尔马特——一款几乎可以打击地球上任何地点的俄罗斯重型洲际弹道导弹》的文章。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0b/0b/1068329011_0:0:1211:1203_1920x0_80_0_0_008025a19df695d3ca8f80b17534dae8.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 6: скрин из статьи Meet the Sarmats – Russia’s Massive ICBM that can Hit Nearly Place on Earth - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 6: скрин из статьи Meet the Sarmats – Russia’s Massive ICBM that can Hit Nearly Place on Earth - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F0b%2F1068329011_0%3A0%3A1211%3A1203_1920x0_80_0_0_008025a19df695d3ca8f80b17534dae8.jpg.webp&q=75" alt="Image 6: скрин из статьи Meet the Sarmats – Russia’s Massive ICBM that can Hit Nearly Place on Earth - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 6: скрин из статьи Meet the Sarmats – Russia’s Massive ICBM that can Hit Nearly Place on Earth - 俄罗斯卫星通讯社</em></p>
 
 文章《认识萨尔马特——几乎可以打击地球上任何地点的俄罗斯巨型洲际弹道导弹》的截图
 
@@ -1260,15 +1284,15 @@ __ 俄罗斯卫星通讯社
 
 公众号 小程序 WeChat
 
-<div align="center"><img src="https://sputniknews.cn/i/wechat_qr.svg" alt="Image 9: 小程序"></div><p align="center"><em>Image 9: 小程序</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsputniknews.cn%2Fi%2Fwechat_qr.svg&q=75" alt="Image 9: 小程序"></div><p align="center"><em>Image 9: 小程序</em></p>
 
 * 关于我们 * 资料使用条款 * 反馈 * 使用Cookie和自动日志记录政策 * 隐私政策 * Privacy Feedback
 
-<div align="center"><img src="https://sputniknews.cn/i/apps/android_apk.svg" alt="Image 10: Android APK"></div><p align="center"><em>Image 10: Android APK</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsputniknews.cn%2Fi%2Fapps%2Fandroid_apk.svg&q=75" alt="Image 10: Android APK"></div><p align="center"><em>Image 10: Android APK</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 京ICP备2020045094号-1 京公网安备11010502053235号 18+
 
-<div align="center"><img src="https://i3.wp.com/sputniknews.cn/services/counter?w=1200&ssl=1&quality=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsputniknews.cn%2Fservices%2Fcounter%3Fproject%3D%26obj_id%3D1068321698%26obj_type%3Dwhite_longread%26action_type%3D%26ts%3D1797383364&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 新闻时间线
 
@@ -1314,33 +1338,33 @@ __ 俄罗斯卫星通讯社
 
 *2025-09-26 23:31*
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/03/11/1048767085_0:0:3640:2047_600x0_80_0_0_e38c75aa42dc51ef4f55182424e361ef.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 1: “北溪”爆炸 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 1: “北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F03%2F11%2F1048767085_0%3A0%3A3640%3A2047_600x0_80_0_0_e38c75aa42dc51ef4f55182424e361ef.jpg.webp&q=75" alt="Image 1: “北溪”爆炸 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 1: “北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
 
 “北溪-1”（全长1224公里）与“北溪-2”（全长1200公里）是俄罗斯经由波罗的海海底向欧洲输送天然气的管道项目，旨在实现绕过渡境国的直接供气。
 
 * 每条管道均由两条输气线组成，单条年输气能力为550亿立方米。两条管道的总设计年输气能力高达1100亿立方米。 * 项目总投资额约为74亿欧元。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/images/07e9/09/1a/1067620102.png?w=1200&ssl=1&quality=75" alt="Image 2: “北溪”管道遭袭事件 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 2: “北溪”管道遭袭事件 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07e9%2F09%2F1a%2F1067620102.png&q=75" alt="Image 2: “北溪”管道遭袭事件 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 2: “北溪”管道遭袭事件 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/images/07e9/09/1a/1067620044.png?w=1200&ssl=1&quality=75" alt="Image 3: “北溪”管道遭袭事件 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 3: “北溪”管道遭袭事件 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07e9%2F09%2F1a%2F1067620044.png&q=75" alt="Image 3: “北溪”管道遭袭事件 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 3: “北溪”管道遭袭事件 - 俄罗斯卫星通讯社</em></p>
 
 管道建设历程
 
 * “北溪-1”：建设始于2010年，于2012年投入商业运营。十余年间为欧洲提供了稳定的天然气供应。2022年8月底，因“俄气”发现故障，输气中止。德国西门子公司虽愿意维修，但因西方制裁而无法进行。 * “北溪-2”：于2021年9月建成并完成注气，但因德国暂停认证程序而未能投入运营。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620803_395:0:901:900_600x0_80_0_0_831c6fe613a15e9b51255688636b9280.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 4: “北溪-2”天然气管道 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 4: “北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620803_395%3A0%3A901%3A900_600x0_80_0_0_831c6fe613a15e9b51255688636b9280.jpg.webp&q=75" alt="Image 4: “北溪-2”天然气管道 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 4: “北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
 
 “北溪-2”天然气管道
 
 © Nord Stream 2 / Paul Langrock
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620824_75:0:1275:900_600x0_80_0_0_08324ddd7d8d8cac62bf56b768934725.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 5: 铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 5: 铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620824_75%3A0%3A1275%3A900_600x0_80_0_0_08324ddd7d8d8cac62bf56b768934725.jpg.webp&q=75" alt="Image 5: 铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 5: 铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
 
 铺管船“福尔图娜”号离开维斯马港
 
 © Sputnik / Dmitry Lelchuk
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067620865_75:0:1275:900_600x0_80_0_0_227bb1627c55cf903d405d7c4bdf3539.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 6: 员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 6: 员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620865_75%3A0%3A1275%3A900_600x0_80_0_0_227bb1627c55cf903d405d7c4bdf3539.jpg.webp&q=75" alt="Image 6: 员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 6: 员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
 
 员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。
 
@@ -1356,7 +1380,7 @@ __ 俄罗斯卫星通讯社
 
 * 2018年，美国前国务卿雷克斯·蒂勒森就曾反对“北溪-2”项目。他解释称，华盛顿认为该管道的启动将损害欧洲能源安全。这位国务卿认为，莫斯科可能“将能源工具政治化”。蒂勒森表示，美国将通过提供本国液化天然气，帮助欧洲（特别是波兰）实现能源供应来源多样化。 * 早在2022年管道爆炸发生前，乔·拜登就已宣称：“我向你们保证，我们能够做到”（意指若俄罗斯入侵乌克兰，将阻止管道运营）。美国记者西摩·赫什曾撰文称，拜登“将管道视为弗拉基米尔·普京将天然气武器化的工具”。 * 唐纳德·特朗普不仅在2019年对“北溪”项目实施制裁，还指责拜登“批准了俄罗斯通往欧洲的管道”。在2024年接受美国记者塔克·卡尔森采访时，特朗普重申正是他实际上“摧毁了”该管道。 * 与美国不同，安格拉·默克尔领导的德国政府曾支持该项目。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/103159/94/1031599456_0:0:1000:541_600x0_80_0_0_f494dca0b53f4145b96317dde05c0244.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 7: 北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 7: 北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103159%2F94%2F1031599456_0%3A0%3A1000%3A541_600x0_80_0_0_f494dca0b53f4145b96317dde05c0244.jpg.webp&q=75" alt="Image 7: 北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 7: 北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
 
 北溪-2天然气管道施工现场一名工人的安全帽
 
@@ -1364,9 +1388,9 @@ __ 俄罗斯卫星通讯社
 
 * 2022年9月26日，“北溪”和“北溪-2”四条管线中的三条在波罗的海80米深处发生爆炸，共发现四处燃气泄漏点。 * 紧急事件发生在丹麦专属经济区内。瑞典地震学家监测到管道沿线发生两次爆炸。 * 丹麦、瑞典和德国当局均不排除人为破坏的可能性。此次爆炸对基础设施造成前所未有的破坏，德国及其他西欧国家依赖该设施数十年获取廉价的俄罗斯天然气。 * 9月28日，俄罗斯联邦总检察院以国际恐怖主义行为立案。 * 9月30日，弗拉基米尔·普京表示，此次爆炸旨在“摧毁整个欧洲的能源基础设施”。 * 袭击的幕后主使至今仍未查明。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/09/1a/1053654801_0:0:0:0_600x0_80_0_0_f5834f2d079fc1d2ba9052cf2860d5b0.png.webp?w=1200&ssl=1&quality=75" alt="Image 8: “北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 8: “北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F09%2F1a%2F1053654801_0%3A0%3A0%3A0_600x0_80_0_0_f5834f2d079fc1d2ba9052cf2860d5b0.png.webp&q=75" alt="Image 8: “北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 8: “北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/09/1a/1053655236_0:0:0:0_600x0_80_0_0_07bf10e6a36f6610cb0b8f9f2b3e81d0.png.webp?w=1200&ssl=1&quality=75" alt="Image 9: “北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 9: “北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F09%2F1a%2F1053655236_0%3A0%3A0%3A0_600x0_80_0_0_07bf10e6a36f6610cb0b8f9f2b3e81d0.png.webp&q=75" alt="Image 9: “北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 9: “北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
 
 调查进展：官方声明与西方媒体版本
 
@@ -1384,19 +1408,19 @@ Progress: 0%
 
 * 10月31日，俄罗斯总统普京表示，“俄气”已获准勘察“北溪”爆炸现场。据其称，现场形成两个弹坑，一段40米长的管道被炸飞并弯曲90度。总统推测其碎片损坏了邻近的“北溪-2”管线。 * 2022年10月，俄罗斯国防部称，驻扎在乌克兰尼古拉耶夫州奥恰科夫市的英国海军代表参与了管道爆炸的策划与实施。 * 知名德芬企业家、Megaupload创始人金·达康透露，英国前首相利兹·特拉斯在爆炸后立即向美国前国务卿安东尼·布林肯发送“任务完成”短信。 * 俄联邦安全会议秘书尼古拉·帕特鲁舍夫称该通信“证实英国海军参与爆炸”。 * 俄对外情报局局长谢尔盖·纳雷什金亦表示，俄有间接依据认为特拉斯短信与“北溪”爆炸有关。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/09/1b/1044305868_227:0:921:694_600x0_80_0_0_f6acd2a27bb205fb96c64fb97756c496.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 10: &amp;quot;北溪-2&amp;quot;管道天然气泄漏点。9月26日，&amp;quot;北溪-2&amp;quot;天然气管道公司报告称，&amp;quot;北溪-2&amp;quot;管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 10: &amp;quot;北溪-2&amp;quot;管道天然气泄漏点。9月26日，&amp;quot;北溪-2&amp;quot;天然气管道公司报告称，&amp;quot;北溪-2&amp;quot;管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F09%2F1b%2F1044305868_227%3A0%3A921%3A694_600x0_80_0_0_f6acd2a27bb205fb96c64fb97756c496.jpg.webp&q=75" alt="Image 10: &amp;quot;北溪-2&amp;quot;管道天然气泄漏点。9月26日，&amp;quot;北溪-2&amp;quot;天然气管道公司报告称，&amp;quot;北溪-2&amp;quot;管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 10: &amp;quot;北溪-2&amp;quot;管道天然气泄漏点。9月26日，&amp;quot;北溪-2&amp;quot;天然气管道公司报告称，&amp;quot;北溪-2&amp;quot;管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
 
 "北溪-2"管道天然气泄漏点。 9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降
 
 © Danish Defence
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/02/10/1047983529_204:0:757:553_600x0_80_0_0_ab619d76c59ad2bdc239b628052aa67e.png.webp?w=1200&ssl=1&quality=75" alt="Image 11: 瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到&amp;quot;北溪&amp;quot;管道泄漏的天然气 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 11: 瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到&amp;quot;北溪&amp;quot;管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F02%2F10%2F1047983529_204%3A0%3A757%3A553_600x0_80_0_0_ab619d76c59ad2bdc239b628052aa67e.png.webp&q=75" alt="Image 11: 瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到&amp;quot;北溪&amp;quot;管道泄漏的天然气 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 11: 瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到&amp;quot;北溪&amp;quot;管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
 
 瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气
 
 © 照片 : Swedish Coast Guard
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/09/1a/1067622736_140:0:699:559_600x0_80_0_0_d50ac104579fbe887a2de861386df95a.jpg.webp?w=1200&ssl=1&quality=75" alt="Image 12: 瑞典海岸警卫队2022年9月28日提供的照片显示，&amp;quot;北溪-2&amp;quot;管道发生小规模泄漏 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 12: 瑞典海岸警卫队2022年9月28日提供的照片显示，&amp;quot;北溪-2&amp;quot;管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067622736_140%3A0%3A699%3A559_600x0_80_0_0_d50ac104579fbe887a2de861386df95a.jpg.webp&q=75" alt="Image 12: 瑞典海岸警卫队2022年9月28日提供的照片显示，&amp;quot;北溪-2&amp;quot;管道发生小规模泄漏 - 俄罗斯卫星通讯社"></div><p align="center"><em>Image 12: 瑞典海岸警卫队2022年9月28日提供的照片显示，&amp;quot;北溪-2&amp;quot;管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
 
 瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏
 
@@ -1432,7 +1456,7 @@ Video 6 Video Player is loading.
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75" alt="俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -1464,13 +1488,13 @@ https://cdn.sputniknews.cn/img/07ea/05/0f/1071311970_107:0:1235:846_1920x0_80_0_
 
 俄国防部：在白俄罗斯交换回来的俄罗斯官兵将回国接受治疗
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/0f/1071311970_0:0:1342:755_1920x0_80_0_0_929deaa69493486487c3975cdcebe8b5.png?w=1200&ssl=1&quality=75" alt="俄国防部：在白俄罗斯交换回来的俄罗斯官兵将回国接受治疗 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄国防部：在白俄罗斯交换回来的俄罗斯官兵将回国接受治疗 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F0f%2F1071311970_0%3A0%3A1342%3A755_1920x0_80_0_0_929deaa69493486487c3975cdcebe8b5.png&q=75" alt="俄国防部：在白俄罗斯交换回来的俄罗斯官兵将回国接受治疗 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄国防部：在白俄罗斯交换回来的俄罗斯官兵将回国接受治疗 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯国防部12月15日表示，在白俄罗斯境内与乌方完成交换的俄军官兵将返回俄罗斯接受治疗和康复。
 
 俄罗斯国防部发布消息说：“在接受必要的心理和医疗救助后，俄军官兵将被送回国，在医疗机构接受进一步治疗和康复。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/09/16/1044175585_0:484:1000:884_1920x0_80_0_0_8e682996f1cb8fe6fc3ac57cf3affcd6.png?w=1200&ssl=1&quality=75" alt="俄国防部表示，俄罗斯与乌克兰交换了被俘军事人员，双方各移交500人 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄国防部表示，俄罗斯与乌克兰交换了被俘军事人员，双方各移交500人 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F09%2F16%2F1044175585_0%3A484%3A1000%3A884_1920x0_80_0_0_8e682996f1cb8fe6fc3ac57cf3affcd6.png&q=75" alt="俄国防部表示，俄罗斯与乌克兰交换了被俘军事人员，双方各移交500人 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄国防部表示，俄罗斯与乌克兰交换了被俘军事人员，双方各移交500人 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄国防部：俄乌按“500对500”交换战俘
 
@@ -1510,7 +1534,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/03/1074453378_72:0:1144:804_1920x0_80_0_0
 
 © 照片 : Christopher Roux / CEA-IRFM
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/03/1074453378_0:61:1216:745_1920x0_80_0_0_217f91395c354772be31c1f443a977bd.jpg?w=1200&ssl=1&quality=75" alt="托卡马克 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>托卡马克 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F03%2F1074453378_0%3A61%3A1216%3A745_1920x0_80_0_0_217f91395c354772be31c1f443a977bd.jpg&q=75" alt="托卡马克 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>托卡马克 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯科学院应用物理研究所代理所长米哈伊尔·格利亚温在莫斯科举行的新闻发布会上表示：“毫无疑问，俄罗斯作为托卡马克、电子回旋加热、回旋管的发源地，当然应当站在前沿，科学界的研究无疑应当融入这一共同目标。谈到国际学术联系，我首先想指出我们与中国的合作。”
 
@@ -1520,7 +1544,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/03/1074453378_72:0:1144:804_1920x0_80_0_0
 
 此前有报道称，与以往的实验性热核聚变装置不同，BEST 的设计初衷是演示氘氚等离子体的实际“燃烧”。该装置的组装工作于今年5月启动，其底部是一个重达400 余吨、直径约18 米、高5 米的杜瓦底座，功能相当于一个巨大的高真空保温瓶。它隔离了须在零下269 摄氏度下运行的超导磁体，使其能够承受加热到超过 1 亿摄氏度的等离子体。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e4/0a/17/1032365103_0:160:1201:640_1920x0_80_0_0_b22d032033055cd1b44a69c6dbe746c5.jpg?w=1200&ssl=1&quality=75" alt="国际热核聚变反应堆项目副主管：俄罗斯的贡献奠定基础且不可或缺 - 俄罗斯卫星通讯社, 1920, 18.11.2025"></div><p align="center"><em>国际热核聚变反应堆项目副主管：俄罗斯的贡献奠定基础且不可或缺 - 俄罗斯卫星通讯社, 1920, 18.11.2025</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F0a%2F17%2F1032365103_0%3A160%3A1201%3A640_1920x0_80_0_0_b22d032033055cd1b44a69c6dbe746c5.jpg&q=75" alt="国际热核聚变反应堆项目副主管：俄罗斯的贡献奠定基础且不可或缺 - 俄罗斯卫星通讯社, 1920, 18.11.2025"></div><p align="center"><em>国际热核聚变反应堆项目副主管：俄罗斯的贡献奠定基础且不可或缺 - 俄罗斯卫星通讯社, 1920, 18.11.2025</em></p>
 
 国际热核聚变反应堆项目副主管：俄罗斯的贡献奠定基础且不可或缺
 
@@ -1538,7 +1562,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/03/1074453378_72:0:1144:804_1920x0_80_0_0
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75" alt="俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -1570,7 +1594,7 @@ https://cdn.sputniknews.cn/img/07ea/09/10/1073268599_0:0:2732:2048_1920x0_80_0_0
 
 俄人权事务专员：俄罗斯和乌克兰正在筹划项新年人道主义行动
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/09/10/1073268599_0:0:3072:1728_1920x0_80_0_0_dc9adee635f6fcb88e4d098b6a355254.jpg?w=1200&ssl=1&quality=75" alt="俄人权事务专员：俄罗斯和乌克兰正在筹划项新年人道主义行动 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄人权事务专员：俄罗斯和乌克兰正在筹划项新年人道主义行动 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F10%2F1073268599_0%3A0%3A3072%3A1728_1920x0_80_0_0_dc9adee635f6fcb88e4d098b6a355254.jpg&q=75" alt="俄人权事务专员：俄罗斯和乌克兰正在筹划项新年人道主义行动 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄人权事务专员：俄罗斯和乌克兰正在筹划项新年人道主义行动 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社新古塔（白俄罗斯）12月15日电 俄罗斯人权事务专员亚娜·兰特拉托娃表示，俄罗斯和乌克兰正在筹划一项人道主义行动，计划在新年前向被俘人员转交包裹。
 
@@ -1582,7 +1606,7 @@ https://cdn.sputniknews.cn/img/07ea/09/10/1073268599_0:0:2732:2048_1920x0_80_0_0
 
 进一步表示：“此外，我们还会互相转交被俘人员亲属和朋友的来信，并在此次人道主义行动期间将这些信件送到他们手中。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/02/1c/1039616981_0:269:3310:1593_1920x0_80_0_0_50b546b363eac933ce82190b0d88dd07.jpg?w=1200&ssl=1&quality=75" alt="俄乌人权事务代表在会谈中讨论失踪人员名单 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄乌人权事务代表在会谈中讨论失踪人员名单 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F02%2F1c%2F1039616981_0%3A269%3A3310%3A1593_1920x0_80_0_0_50b546b363eac933ce82190b0d88dd07.jpg&q=75" alt="俄乌人权事务代表在会谈中讨论失踪人员名单 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄乌人权事务代表在会谈中讨论失踪人员名单 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄乌人权事务代表在会谈中讨论失踪人员名单
 
@@ -1610,7 +1634,7 @@ https://sputniknews.cn/20261215/1074670444.html
 
 2026-12-15T22:35+0800
 
-https://cdn.sputniknews.cn/img/07ea/0c/0e/1074643605_0:320:3072:2048_1920x0_80_0_0_a62a23f5a7a9ea0825e2e25f20607ca2.jpg
+https://cdn.sputniknews.cn/img/07ea/0c/0e/1074643605_0:320:3072:2048_1920x0_80_0_0_2caa753d16bca918b9d96c76b2e371ad.jpg.webp
 
 特朗普在二十国集团峰会首日结束后，在佛罗里达州棕榈滩的海湖庄园举行欢迎晚宴。除外国代表团团长外，美国大型企业领导人也受邀出席。 特朗普及其夫人在庄园门口迎接了非洲联盟委员会主席马哈茂德·阿里·优素福、俄外交部长拉夫罗夫和西班牙第一副首相卡洛斯·奎尔波，随后他们返回庄园内。 大部分客人都没有受到美国总统的亲自迎接。特朗普夫妇再次走向镜头仅仅是为了迎接最后抵达的中国国家主席习近平并与他合影。 二十国集团（ G20）领导人第二十一次 峰会于12月14日至15日在美国迈阿密举行。俄罗斯外交部长拉夫罗夫率领俄罗斯代表团参加此次峰会。俄罗斯总统普京12月14日以视频连线方式出席了峰会。
 
@@ -1620,13 +1644,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/0c/0e/1074643605_288:0:3019:2048_1920x0_80_0_0_a5b35ad22b4fc1c4cc4e0d18810a699d.jpg
+https://cdn.sputniknews.cn/img/07ea/0c/0e/1074643605_288:0:3019:2048_1920x0_80_0_0_3e976e36613a5062eea98b31156f4cb2.jpg.webp
 
 国际, 俄罗斯, 美国, g20, g20峰会
 
 © AP Photo / Julia Demaree Nikhinson
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074643605_0:320:3072:2048_1920x0_80_0_0_a62a23f5a7a9ea0825e2e25f20607ca2.jpg?w=1200&ssl=1&quality=75" alt="特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074643605_0%3A320%3A3072%3A2048_1920x0_80_0_0_2caa753d16bca918b9d96c76b2e371ad.jpg.webp&q=75" alt="特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社迈阿密12月15日电 据俄罗斯卫星通讯社记者报道，美国总统特朗普及其夫人梅拉尼娅在镜头前仅亲自迎接了四位前往海湖庄园出席欢迎晚宴的二十国集团峰会参与者，其中包括俄罗斯外交部长拉夫罗夫。
 
@@ -1638,13 +1662,67 @@ https://cdn.sputniknews.cn/img/07ea/0c/0e/1074643605_288:0:3019:2048_1920x0_80_0
 
 二十国集团（ G20）领导人第二十一次 峰会于12月14日至15日在美国迈阿密举行。俄罗斯外交部长拉夫罗夫率领俄罗斯代表团参加此次峰会。俄罗斯总统普京12月14日以视频连线方式出席了峰会。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/03/1f/1064763613_0:104:1280:616_1920x0_80_0_0_2c978c1dc9bc4af08fe6b201d5933056.png?w=1200&ssl=1&quality=75" alt="媒体：特朗普称泽连斯基是和平的主要障碍 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>媒体：特朗普称泽连斯基是和平的主要障碍 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F1f%2F1064763613_0%3A104%3A1280%3A616_1920x0_80_0_0_9a1650bc75b03510a1a4abdc01e7350b.png.webp&q=75" alt="媒体：特朗普称泽连斯基是和平的主要障碍 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>媒体：特朗普称泽连斯基是和平的主要障碍 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
 京公网安备11010502053235号
 
 標籤：国际、俄罗斯、美国、g20、g20峰会、G20、G20峰会
+
+
+---
+### 媒体：英伟达暂停对中国交付多款合规AI芯片
+
+*2026-12-15 14:47｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261215/1074666726.html
+
+媒体：英伟达暂停对中国交付多款合规AI芯片
+
+据西方媒体报道，英伟达据悉已暂停向中国市场交付多款满足美国出口管制要求的AI芯片，同时取消原定于本月开展的新品小批量发货计划。此举意味着这家企业长久以来试图拓宽对华销售的业务策略迎来重大转向。 2026年12月15日, 俄罗斯卫星通讯社
+
+2026-12-15T14:47+0800
+
+https://cdn.sputniknews.cn/img/07e9/07/11/1066457677_0:34:653:401_1920x0_80_0_0_97ea697890a31ee208aa62a40d7afb75.jpg
+
+有媒体援引两名知情人士的消息称，英伟达已经告知中国客户，暂停供货的产品涵盖L20、RTX Pro 5000以及RTX Pro 6000D。这类芯片多用于AI模型推理运行；受高端算力硬件供应不足影响，部分中国企业也会借助它们训练轻量化模型。英伟达还取消了新开发的RTX Pro 5500本月小批量出货计划。公司原预计明年首季开始商业交付。10月曾有报道称，字节跳动、阿里巴巴和腾讯已订购超过300万张这款显卡，按标价计算总值逾350亿美元。消息人士没有说明暂停供货的原因与持续周期。自2022年美国出台对华高端芯片出口限制措施以来，英伟达一直依靠销售符合管制要求、算力下调的合规产品维系在华业务。如今这类合规芯片也停止供货，其拓展中国市场的策略已然生变。中国市场持续为英伟达带来丰厚收益，截至10月25日当季，该企业在大陆及香港地区实现营收110.5亿美元，较去年同期的29.7亿美元大幅增长。
+
+https://sputniknews.cn/20261213/1074633652.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07e9/07/11/1066457677_37:0:617:435_1920x0_80_0_0_f41c1620994a401abf5dca5f7cb324c4.jpg
+
+国际, 中国, 公司, 芯片, ai芯片
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F11%2F1066457677_0%3A34%3A653%3A401_1920x0_80_0_0_97ea697890a31ee208aa62a40d7afb75.jpg&q=75" alt="媒体：英伟达暂停对中国交付多款合规AI芯片 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>媒体：英伟达暂停对中国交付多款合规AI芯片 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+
+据西方媒体报道，英伟达据悉已暂停向中国市场交付多款满足美国出口管制要求的AI芯片，同时取消原定于本月开展的新品小批量发货计划。此举意味着这家企业长久以来试图拓宽对华销售的业务策略迎来重大转向。
+
+有媒体援引两名知情人士的消息称，英伟达已经告知中国客户，暂停供货的产品涵盖L20、RTX Pro 5000以及RTX Pro 6000D。这类芯片多用于AI模型推理运行；受高端算力硬件供应不足影响，部分中国企业也会借助它们训练轻量化模型。
+
+英伟达还取消了新开发的RTX Pro 5500本月小批量出货计划。公司原预计明年首季开始商业交付。10月曾有报道称，字节跳动、阿里巴巴和腾讯已订购超过300万张这款显卡，按标价计算总值逾350亿美元。
+
+消息人士没有说明暂停供货的原因与持续周期。
+
+自2022年美国出台对华高端芯片出口限制措施以来，一直依靠销售符合管制要求、算力下调的合规产品维系在华业务。如今这类合规芯片也停止供货，其拓展中国市场的策略已然生变。
+
+中国市场持续为英伟达带来丰厚收益，截至10月25日当季，该企业在大陆及香港地区实现营收110.5亿美元，较去年同期的29.7亿美元大幅增长。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F05%2F15%2F1065599546_0%3A186%3A2270%3A1094_1920x0_80_0_0_5b443ee3b8743146b4a3be5cfe735f1c.jpg&q=75" alt="AI芯片概念图 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>AI芯片概念图 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+
+英伟达丑闻：Megaspeed否认与中国商人邵树伟有业务联系
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+標籤：国际、中国、公司、芯片、ai芯片、AI芯片
 
 
 ---
@@ -1684,7 +1762,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0e/1074652898_193:0:2924:2048_1920x0_80_0
 
 © Sputnik / Kristina Soloveva
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074652898_0:147:3116:1900_1920x0_80_0_0_cb33a64ea99d1d3b5fd9aee9a138a73a.jpg?w=1200&ssl=1&quality=75" alt="俄安全会议秘书：资源储备与国家安全 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄安全会议秘书：资源储备与国家安全 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074652898_0%3A147%3A3116%3A1900_1920x0_80_0_0_cb33a64ea99d1d3b5fd9aee9a138a73a.jpg&q=75" alt="俄安全会议秘书：资源储备与国家安全 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄安全会议秘书：资源储备与国家安全 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯联邦安全会议秘书绍伊古为俄罗斯卫星通讯社撰写署名文章《资源储备与国家安全》。文章回顾了战略储备的历史，指出全球供应链脆弱、联合国储备机制效率低下，并提出由金砖国家和上合组织建立资源储备的倡议：全球南方和东方国家应优先储备粮食、能源、关键材料、药品和生活必需品。
 
@@ -1696,7 +1774,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0e/1074652898_193:0:2924:2048_1920x0_80_0
 
 1931年10月17日，苏联人民委员会通过决议，在劳动国防委员会下设立储备委员会。这是首个统管全部国家储备——粮食储备与动员储备基金的机构。该储备基金物资品类繁多，涵盖粮食、药品、煤炭、钢材等物资，帮助苏联熬过伟大卫国战争最为艰难的初期阶段，在保障前线全部物资需求、迎来期盼已久的胜利方面起到了决定性的作用。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102624/26/1026242663_0:134:1000:534_1920x0_80_0_0_1f05561d4111227ca8cea51b35e26708.jpg?w=1200&ssl=1&quality=75" alt="法媒：法国政府计划建立关键物资储备 - 俄罗斯卫星通讯社, 1920, 24.11.2026"></div><p align="center"><em>法媒：法国政府计划建立关键物资储备 - 俄罗斯卫星通讯社, 1920, 24.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102624%2F26%2F1026242663_0%3A134%3A1000%3A534_1920x0_80_0_0_1f05561d4111227ca8cea51b35e26708.jpg&q=75" alt="法媒：法国政府计划建立关键物资储备 - 俄罗斯卫星通讯社, 1920, 24.11.2026"></div><p align="center"><em>法媒：法国政府计划建立关键物资储备 - 俄罗斯卫星通讯社, 1920, 24.11.2026</em></p>
 
 当代国际安全越来越取决于经济进程。2020‑2022年新冠疫情封锁措施，以及霍尔木兹海峡周边局势，都表明药品、能源、粮食、矿物肥料及其他关乎生存的资源供应链有多么脆弱；一旦军事政治、社会经济、流行病局势急剧恶化，这些供应链就极易断裂。关键物资供应中断，会给民众生命安全、各国乃至整个地区的政治稳定造成极其严重的后果。
 
@@ -1724,7 +1802,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0e/1074652898_193:0:2924:2048_1920x0_80_0
 
 另一问题是，大多数全球性国际机构工作效率低下。 当前环境下，以联合国为首的国际组织本应承担的核心协调职能实际上近乎丧失。部分国家持续无视、违背联合国安理会决议；世界贸易组织无法保护国际贸易参与方。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/04/02/1033403862_0:410:3073:1639_1920x0_80_0_0_800e90bd673a006dd8c08092fb40470a.jpg?w=1200&ssl=1&quality=75" alt="欧美释放逾5900万桶战略油储，应对中东冲突与冬季短缺 - 俄罗斯卫星通讯社, 1920, 30.10.2026"></div><p align="center"><em>欧美释放逾5900万桶战略油储，应对中东冲突与冬季短缺 - 俄罗斯卫星通讯社, 1920, 30.10.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F04%2F02%2F1033403862_0%3A410%3A3073%3A1639_1920x0_80_0_0_800e90bd673a006dd8c08092fb40470a.jpg&q=75" alt="欧美释放逾5900万桶战略油储，应对中东冲突与冬季短缺 - 俄罗斯卫星通讯社, 1920, 30.10.2026"></div><p align="center"><em>欧美释放逾5900万桶战略油储，应对中东冲突与冬季短缺 - 俄罗斯卫星通讯社, 1920, 30.10.2026</em></p>
 
 欧美释放逾5900万桶战略油储，应对中东冲突与冬季短缺
 
@@ -1752,67 +1830,13 @@ https://cdn.sputniknews.cn/img/07ea/0c/0e/1074652898_193:0:2924:2048_1920x0_80_0
 
 我由衷地相信，上合与金砖国家拥有巨大的资源、人才与经济潜力，可以打造一套高效、公正的国际战略储备体系典范，在全球贸易格局碎片化、地缘政治风险不断上升的条件下，维护各国主权与安全。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/02/0c/1069751347_0:108:1251:608_1920x0_80_0_0_a8f6d991393e0190964c5c2fdaf4cafd.png?w=1200&ssl=1&quality=75" alt="上合组织秘书长谈上合组织人文合作 - 俄罗斯卫星通讯社, 1920, 12.02.2026"></div><p align="center"><em>上合组织秘书长谈上合组织人文合作 - 俄罗斯卫星通讯社, 1920, 12.02.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069751347_0%3A108%3A1251%3A608_1920x0_80_0_0_a8f6d991393e0190964c5c2fdaf4cafd.png&q=75" alt="上合组织秘书长谈上合组织人文合作 - 俄罗斯卫星通讯社, 1920, 12.02.2026"></div><p align="center"><em>上合组织秘书长谈上合组织人文合作 - 俄罗斯卫星通讯社, 1920, 12.02.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
 京公网安备11010502053235号
 
 標籤：独家、俄罗斯联邦安全会议、战略、储备、国家安全
-
-
----
-### 媒体：英伟达暂停对中国交付多款合规AI芯片
-
-*2026-12-15 14:47｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261215/1074666726.html
-
-媒体：英伟达暂停对中国交付多款合规AI芯片
-
-据西方媒体报道，英伟达据悉已暂停向中国市场交付多款满足美国出口管制要求的AI芯片，同时取消原定于本月开展的新品小批量发货计划。此举意味着这家企业长久以来试图拓宽对华销售的业务策略迎来重大转向。 2026年12月15日, 俄罗斯卫星通讯社
-
-2026-12-15T14:47+0800
-
-https://cdn.sputniknews.cn/img/07e9/07/11/1066457677_0:34:653:401_1920x0_80_0_0_97ea697890a31ee208aa62a40d7afb75.jpg
-
-有媒体援引两名知情人士的消息称，英伟达已经告知中国客户，暂停供货的产品涵盖L20、RTX Pro 5000以及RTX Pro 6000D。这类芯片多用于AI模型推理运行；受高端算力硬件供应不足影响，部分中国企业也会借助它们训练轻量化模型。英伟达还取消了新开发的RTX Pro 5500本月小批量出货计划。公司原预计明年首季开始商业交付。10月曾有报道称，字节跳动、阿里巴巴和腾讯已订购超过300万张这款显卡，按标价计算总值逾350亿美元。消息人士没有说明暂停供货的原因与持续周期。自2022年美国出台对华高端芯片出口限制措施以来，英伟达一直依靠销售符合管制要求、算力下调的合规产品维系在华业务。如今这类合规芯片也停止供货，其拓展中国市场的策略已然生变。中国市场持续为英伟达带来丰厚收益，截至10月25日当季，该企业在大陆及香港地区实现营收110.5亿美元，较去年同期的29.7亿美元大幅增长。
-
-https://sputniknews.cn/20261213/1074633652.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07e9/07/11/1066457677_37:0:617:435_1920x0_80_0_0_f41c1620994a401abf5dca5f7cb324c4.jpg
-
-国际, 中国, 公司, 芯片, ai芯片
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/07/11/1066457677_0:34:653:401_1920x0_80_0_0_97ea697890a31ee208aa62a40d7afb75.jpg?w=1200&ssl=1&quality=75" alt="媒体：英伟达暂停对中国交付多款合规AI芯片 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>媒体：英伟达暂停对中国交付多款合规AI芯片 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
-
-据西方媒体报道，英伟达据悉已暂停向中国市场交付多款满足美国出口管制要求的AI芯片，同时取消原定于本月开展的新品小批量发货计划。此举意味着这家企业长久以来试图拓宽对华销售的业务策略迎来重大转向。
-
-有媒体援引两名知情人士的消息称，英伟达已经告知中国客户，暂停供货的产品涵盖L20、RTX Pro 5000以及RTX Pro 6000D。这类芯片多用于AI模型推理运行；受高端算力硬件供应不足影响，部分中国企业也会借助它们训练轻量化模型。
-
-英伟达还取消了新开发的RTX Pro 5500本月小批量出货计划。公司原预计明年首季开始商业交付。10月曾有报道称，字节跳动、阿里巴巴和腾讯已订购超过300万张这款显卡，按标价计算总值逾350亿美元。
-
-消息人士没有说明暂停供货的原因与持续周期。
-
-自2022年美国出台对华高端芯片出口限制措施以来，一直依靠销售符合管制要求、算力下调的合规产品维系在华业务。如今这类合规芯片也停止供货，其拓展中国市场的策略已然生变。
-
-中国市场持续为英伟达带来丰厚收益，截至10月25日当季，该企业在大陆及香港地区实现营收110.5亿美元，较去年同期的29.7亿美元大幅增长。
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/05/15/1065599546_0:186:2270:1094_1920x0_80_0_0_5b443ee3b8743146b4a3be5cfe735f1c.jpg?w=1200&ssl=1&quality=75" alt="AI芯片概念图 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>AI芯片概念图 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
-
-英伟达丑闻：Megaspeed否认与中国商人邵树伟有业务联系
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-標籤：国际、中国、公司、芯片、ai芯片、AI芯片
 
 
 ---
@@ -1832,7 +1856,7 @@ https://sputniknews.cn/20261215/1074663682.html
 
 2026-12-15T13:40+0800
 
-https://cdn.sputniknews.cn/img/07e9/03/0c/1064481158_267:31:2646:1369_1920x0_80_0_0_19fd08d98a747e1bfb7bd45b1194f615.jpg
+https://cdn.sputniknews.cn/img/07e9/03/0c/1064481158_267:31:2646:1369_1920x0_80_0_0_cc0f2b0ec7be19f5af80998cf7a70e67.jpg.webp
 
 此前，拉夫罗夫曾作为G20峰会框架活动的一部分，前往海湖庄园出席晚宴，并与美国总统唐纳德·特朗普进行了简短交谈。特朗普的夫人梅拉尼娅也一同迎接了这位俄罗斯外长。照片中，拉夫罗夫正在与鲁比奥、威特科夫以及马斯克交谈。扎哈罗娃为这组照片配上了这样一句话：“来，说说看，美国人。”随后，她又发布了另一组帖子，照片中拉夫罗夫正在与万斯和鲁比奥交谈。G20峰会于12月14日至15日在迈阿密举行。拉夫罗夫率领俄罗斯代表团出席。俄罗斯总统弗拉基米尔·普京周一通过视频连线向与会者发表了讲话。
 
@@ -1842,13 +1866,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e9/03/0c/1064481158_102:0:2833:2048_1920x0_80_0_0_3aee9146bea464ab2b2577c55bfa1498.jpg
+https://cdn.sputniknews.cn/img/07e9/03/0c/1064481158_102:0:2833:2048_1920x0_80_0_0_a8e8afafcac4056e64b7a7c6f187fa96.jpg.webp
 
 俄罗斯, 谢尔盖•拉夫罗夫, 伊隆•马斯克, 美国, 副总统, 交流, g20峰会
 
 © Sputnik / Sergey Guneev
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/03/0c/1064481158_267:31:2646:1369_1920x0_80_0_0_19fd08d98a747e1bfb7bd45b1194f615.jpg?w=1200&ssl=1&quality=75" alt="俄外长拉夫罗夫在海湖庄园招待会上与鲁比奥、马斯克、万斯及威特科夫交流 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄外长拉夫罗夫在海湖庄园招待会上与鲁比奥、马斯克、万斯及威特科夫交流 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F0c%2F1064481158_267%3A31%3A2646%3A1369_1920x0_80_0_0_cc0f2b0ec7be19f5af80998cf7a70e67.jpg.webp&q=75" alt="俄外长拉夫罗夫在海湖庄园招待会上与鲁比奥、马斯克、万斯及威特科夫交流 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄外长拉夫罗夫在海湖庄园招待会上与鲁比奥、马斯克、万斯及威特科夫交流 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 据俄罗斯外交部官方发言人玛丽亚·扎哈罗娃发布的照片显示，俄罗斯外交部长谢尔盖·拉夫罗夫在海湖庄园的一场招待会上，与美国国务卿马尔科·鲁比奥、企业家埃隆·马斯克、美国副总统万斯以及美国总统特使史蒂文·威特科夫进行了交流。
 
@@ -1864,7 +1888,7 @@ https://cdn.sputniknews.cn/img/07e9/03/0c/1064481158_102:0:2833:2048_1920x0_80_0
 
 G20峰会于12月14日至15日在迈阿密举行。拉夫罗夫率领俄罗斯代表团出席。俄罗斯总统弗拉基米尔·普京周一通过视频连线向与会者发表了讲话。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/07/0e/1066406958_0:41:1024:451_1920x0_80_0_0_43d8631f5668f9806e72a868de0c99b8.jpg?w=1200&ssl=1&quality=75" alt="基里尔·德米特里耶夫 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>基里尔·德米特里耶夫 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F0e%2F1066406958_0%3A41%3A1024%3A451_1920x0_80_0_0_822f4410420729d15b8883627cf6a408.jpg.webp&q=75" alt="基里尔·德米特里耶夫 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>基里尔·德米特里耶夫 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄总统特别代表德米特里耶夫：俄方在G20峰会上的立场被听到很重要
 
@@ -1910,7 +1934,7 @@ g20, g20峰会, 特朗普, 美国, 中国, 经贸
 
 特朗普对明年1月后延长与中国的贸易休战持开放态度
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/0f/1071318978_0:0:2916:1640_1920x0_80_0_0_accf5ec8eaf6c71cceaf62556c6f192f.jpg?w=1200&ssl=1&quality=75" alt="特朗普对明年1月后延长与中国的贸易休战持开放态度 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>特朗普对明年1月后延长与中国的贸易休战持开放态度 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F0f%2F1071318978_0%3A0%3A2916%3A1640_1920x0_80_0_0_accf5ec8eaf6c71cceaf62556c6f192f.jpg&q=75" alt="特朗普对明年1月后延长与中国的贸易休战持开放态度 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>特朗普对明年1月后延长与中国的贸易休战持开放态度 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社华盛顿12月15日电 美国贸易代表贾米森•格里尔表示，美国总统唐纳德•特朗普对明年1月后可能延长对华贸易休战持开放态度，但达成协议的时间尚不明确。
 
@@ -1924,7 +1948,7 @@ g20, g20峰会, 特朗普, 美国, 中国, 经贸
 
 在佛罗里达州迈阿密举行的二十国集团（）领导人峰会期间，美国总统唐纳德•特朗普和中国国家主席习近平将于当地时间周二晚间举行双边晚宴。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074643605_0:819:3072:2048_1920x0_80_0_0_b8e81b8b96b7a2a9ce3ac934522314d6.jpg?w=1200&ssl=1&quality=75" alt="特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074643605_0%3A819%3A3072%3A2048_1920x0_80_0_0_b8e81b8b96b7a2a9ce3ac934522314d6.jpg&q=75" alt="特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长
 
@@ -1950,7 +1974,7 @@ https://sputniknews.cn/20261216/1074674466.html
 
 2026-12-16T06:43+0800
 
-https://cdn.sputniknews.cn/img/07e9/07/0b/1066368826_0:0:3059:1722_1920x0_80_0_0_fcf98176b4b0d476c35b8423905d58cd.jpg.webp
+https://cdn.sputniknews.cn/img/07e9/07/0b/1066368826_0:0:3059:1722_1920x0_80_0_0_b67754cb72fd03c1904ed368f2769dd8.jpg
 
 周二，齐维廖夫与王宏志在北京钓鱼台国宾馆举行了会晤。使馆补充称，会晤中双方指出，尽管外部环境不利，俄罗斯对华石油、天然气和煤炭供应仍保持稳定增长，占双边贸易总额三分之一以上。
 
@@ -1960,9 +1984,9 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e9/07/0b/1066368826_244:0:2975:2048_1920x0_80_0_0_3cf9321db54145677f59c8b0686c1d1b.jpg.webp
+https://cdn.sputniknews.cn/img/07e9/07/0b/1066368826_244:0:2975:2048_1920x0_80_0_0_b90a8f8835c5b5255012fa0b401d036d.jpg
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/07/0b/1066368826_0:0:3059:1722_1920x0_80_0_0_fcf98176b4b0d476c35b8423905d58cd.jpg.webp?w=1200&ssl=1&quality=75" alt="俄罗斯能源部长谢尔盖·齐维廖夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄罗斯能源部长谢尔盖·齐维廖夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F0b%2F1066368826_0%3A0%3A3059%3A1722_1920x0_80_0_0_b67754cb72fd03c1904ed368f2769dd8.jpg&q=75" alt="俄罗斯能源部长谢尔盖·齐维廖夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄罗斯能源部长谢尔盖·齐维廖夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯驻华大使馆在俄罗斯能源部长谢尔盖·齐维廖夫与中国国家能源局局长王宏志会晤后称，俄中双方商定将推动扩大能源资源供应，并加快就新的联合项目达成协议。
 
@@ -1974,7 +1998,7 @@ https://cdn.sputniknews.cn/img/07e9/07/0b/1066368826_244:0:2975:2048_1920x0_80_0
 
 通报还称：“双方高度评价油气和核能领域一系列大型联合项目的顺利实施。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/09/0d/1061556094_0:413:3055:1635_1920x0_80_0_0_33ca303def5fec3d4d472d618fe854dd.jpg.webp?w=1200&ssl=1&quality=75" alt="俄外交部：俄中有意开展稳定的天然气合作 - 俄罗斯卫星通讯社, 1920, 22.11.2026"></div><p align="center"><em>俄外交部：俄中有意开展稳定的天然气合作 - 俄罗斯卫星通讯社, 1920, 22.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F09%2F0d%2F1061556094_0%3A413%3A3055%3A1635_1920x0_80_0_0_2654a11d61818b0b81c9cadc3cf64d72.jpg&q=75" alt="俄外交部：俄中有意开展稳定的天然气合作 - 俄罗斯卫星通讯社, 1920, 22.11.2026"></div><p align="center"><em>俄外交部：俄中有意开展稳定的天然气合作 - 俄罗斯卫星通讯社, 1920, 22.11.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2016,7 +2040,7 @@ https://cdn.sputniknews.cn/img/101844/58/1018445825_197:0:2804:1955_1920x0_80_0_
 
 © Sputnik / Sergey Guneev
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/101844/58/1018445825_0:134:3000:1822_1920x0_80_0_0_307ebe31801e9a6697ed80c4350db3d4.jpg?w=1200&ssl=1&quality=75" alt="兵马俑展览所有展品已从中国运至俄罗斯国家历史博物馆 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>兵马俑展览所有展品已从中国运至俄罗斯国家历史博物馆 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101844%2F58%2F1018445825_0%3A134%3A3000%3A1822_1920x0_80_0_0_307ebe31801e9a6697ed80c4350db3d4.jpg&q=75" alt="兵马俑展览所有展品已从中国运至俄罗斯国家历史博物馆 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>兵马俑展览所有展品已从中国运至俄罗斯国家历史博物馆 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯国家历史博物馆馆长阿列克谢·列维金表示，“秦始皇兵马俑：永恒的守卫”展览所有展品都已送至该博物馆。
 
@@ -2024,7 +2048,7 @@ https://cdn.sputniknews.cn/img/101844/58/1018445825_197:0:2804:1955_1920x0_80_0_
 
 列维金在12月15日举行的新闻发布会上说：“昨天我们迎接了‘秦始皇兵马俑：永恒的守卫’展览的展品。目前所有展品均位于俄国家馆内。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/13/1074233652_0:171:1280:683_1920x0_80_0_0_04b45c287d7621c2c15f2fc1c94fcf37.jpg?w=1200&ssl=1&quality=75" alt="兵马俑 - 俄罗斯卫星通讯社, 1920, 19.11.2026"></div><p align="center"><em>兵马俑 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F13%2F1074233652_0%3A171%3A1280%3A683_1920x0_80_0_0_04b45c287d7621c2c15f2fc1c94fcf37.jpg&q=75" alt="兵马俑 - 俄罗斯卫星通讯社, 1920, 19.11.2026"></div><p align="center"><em>兵马俑 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
 
 俄文化部：俄国家历史博物馆将于2027年举办秦始皇兵马俑特展
 
@@ -2052,7 +2076,7 @@ https://sputniknews.cn/20261215/1074671818.html
 
 2026-12-15T22:22+0800
 
-https://cdn.sputniknews.cn/img/07ea/0b/13/1074233652_0:67:1280:787_1920x0_80_0_0_8bcf5183650f0b1d6fb66e4fda902a53.jpg
+https://cdn.sputniknews.cn/img/07ea/0b/13/1074233652_0:67:1280:787_1920x0_80_0_0_d035d95a31a22bf7bbb90d34306169c1.jpg.webp
 
 莫斯科市文化局局长富尔辛指出，即将举行的展览，不仅对莫斯科，对整个俄罗斯而言都是一件意义重大的盛事。他补充说，近三至四年间，莫斯科落地实施了大约30 个与中国的文化项目。俄罗斯联邦文化部博物馆和马戏艺术支持司司长伊万·雷科申认为，这场展览将成为即将过去的一年和即将到来的一年全国重磅文化活动之一，参观者可以一睹联合国教科文组织世界遗产。他还称，除了传奇的兵马俑武士外，展览还包括大量独特文物、生活器物、兵器和乐器。雷科申补充说，这一项目的落地表明中俄文化对话已变得多么深入。
 
@@ -2062,13 +2086,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/0b/13/1074233652_72:0:1209:853_1920x0_80_0_0_a5dc1a2aed34c5702898a85fc1cb6942.jpg
+https://cdn.sputniknews.cn/img/07ea/0b/13/1074233652_72:0:1209:853_1920x0_80_0_0_4ed94df93bdfe7a2e8fb41344bd33b42.jpg.webp
 
 © 照片 : Public Domain /
 
 Xian guerreros terracota general
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/13/1074233652_0:67:1280:787_1920x0_80_0_0_8bcf5183650f0b1d6fb66e4fda902a53.jpg?w=1200&ssl=1&quality=75" alt="秦始皇兵马俑 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>秦始皇兵马俑 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F13%2F1074233652_0%3A67%3A1280%3A787_1920x0_80_0_0_d035d95a31a22bf7bbb90d34306169c1.jpg.webp&q=75" alt="秦始皇兵马俑 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>秦始皇兵马俑 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 《秦始皇兵马俑：永恒的守卫》展览将于12月30日在莫斯科国家历史博物馆开幕。展览将持续至2027年6月29日。今年5月，莫斯科市文化局局长富尔辛表示，秦始皇兵马俑特展展品清单已经确定，正在安排展品运输工作。
 
@@ -2084,7 +2108,7 @@ Xian guerreros terracota general
 
 雷科申补充说，这一项目的落地表明中俄文化对话已变得多么深入。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/03/1c/1049092102_0:174:2731:1266_1920x0_80_0_0_fc9b3e4267a7a0b15074b70f593df089.jpg?w=1200&ssl=1&quality=75" alt="60余位中国艺术家的作品将亮相莫斯科展览 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>60余位中国艺术家的作品将亮相莫斯科展览 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F03%2F1c%2F1049092102_0%3A174%3A2731%3A1266_1920x0_80_0_0_028b210e815674a8a5aaad62cfeb8319.jpg.webp&q=75" alt="60余位中国艺术家的作品将亮相莫斯科展览 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>60余位中国艺术家的作品将亮相莫斯科展览 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 60余位中国艺术家的作品将亮相莫斯科展览
 
@@ -2142,7 +2166,7 @@ https://sputniknews.cn/20261216/1074673906.html
 
 2026-12-16T00:44+0800
 
-https://cdn.sputniknews.cn/img/07ea/0c/10/1074673749_0:0:1920:1080_1920x0_80_0_0_dff5133d725d1ecaf01fcaa4cb259b55.png
+https://cdn.sputniknews.cn/img/07ea/0c/10/1074673749_0:0:1920:1080_1920x0_80_0_0_935e2cde0c9ca6a9c1be6776065d430c.png.webp
 
 克拉斯诺达尔边疆区和阿迪格位于茶叶种植的北部边界，被认为是定期种植这种作物最寒冷的地区之一。然而，用于泡茶的草本植物遍布俄罗斯各地。详情请见俄罗斯卫星通讯社的信息图。
 
@@ -2150,7 +2174,7 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/0c/10/1074673749_240:0:1680:1080_1920x0_80_0_0_e74970fa77e528db2df0b7bb5be7bc4a.png
+https://cdn.sputniknews.cn/img/07ea/0c/10/1074673749_240:0:1680:1080_1920x0_80_0_0_7015f01bdded90c57543779a8b71ccb6.png.webp
 
 12月15日是国际茶日，为此俄罗斯卫星通讯社介绍俄罗斯的茶与茶文化。
 
@@ -2204,7 +2228,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/01/1074421006_161:0:1121:720_1920x0_80_0_
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/0c/1d/1036871447_0:194:2881:674_1920x0_80_0_0_33e015b6d40549d43cfb032e1f8133fb.jpg?w=1200&ssl=1&quality=75" alt="- 俄罗斯卫星通讯社, 1920"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F1d%2F1036871447_0%3A194%3A2881%3A674_1920x0_80_0_0_33e015b6d40549d43cfb032e1f8133fb.jpg&q=75" alt="- 俄罗斯卫星通讯社, 1920"></div><p align="center"><em>- 俄罗斯卫星通讯社, 1920</em></p>
 
 https://sputniknews.cn/20261211/1074617069.html
 
@@ -2226,13 +2250,61 @@ https://cdn.sputniknews.cn/img/07ea/0c/0b/1074616648_161:0:1121:720_1920x0_80_0_
 
 2025年，全球无人机专利授权总量达7750件，其中中国以5857件位居榜首，占全球总量的76%以上，遥遥领先于其他国家。更多详情，请见俄罗斯卫星通讯社的信息图。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/images/07ea/0c/0b/1074616604.png?w=1200&ssl=1&quality=75" alt="中美无人机专利授权量差距有多大？ - 俄罗斯卫星通讯社"></div><p align="center"><em>中美无人机专利授权量差距有多大？ - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07ea%2F0c%2F0b%2F1074616604.png&q=75" alt="中美无人机专利授权量差距有多大？ - 俄罗斯卫星通讯社"></div><p align="center"><em>中美无人机专利授权量差距有多大？ - 俄罗斯卫星通讯社</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
 京公网安备11010502053235号
 
 標籤：信息图表、中国、美国、无人机、инфографика、Инфографика
+
+
+---
+### 特朗普：确信美中将就美国石油在中国的加工问题轻松达成协议
+
+*2026-12-16 09:12｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261216/1074679830.html
+
+特朗普：确信美中将就美国石油在中国的加工问题轻松达成协议
+
+美国总统唐纳德•特朗普表示，他相信华盛顿和北京能够轻松达成协议，允许中国炼制美国石油。 2026年12月16日, 俄罗斯卫星通讯社
+
+2026-12-16T09:12+0800
+
+https://cdn.sputniknews.cn/img/07ea/0b/17/1074300927_0:16:1280:736_1920x0_80_0_0_e2169379c795e60274499e3d222a7ee6.jpg.webp
+
+特朗普在二十国集团峰会期间的一次活动上表示：“我们炼油厂不够，但石油过剩，所以我们将努力达成协议。我认为，我们可以比较轻松地达成协议，因为双方都希望如此。我们会把石油运到中国，希望他们能帮我们炼制。”此前，特朗普宣布与委内瑞拉达成“世界历史上最大的石油协议”，根据该协议，美国控制了后者超过650亿桶已探明的石油储量。中国外交部发言人郭嘉昆表示，在美国协议的背景下，中国在委内瑞拉的合法权益必须得到保护。
+
+https://sputniknews.cn/20260923/1073362698.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07ea/0b/17/1074300927_30:0:1167:853_1920x0_80_0_0_308cb69fb63036eec53054d480aad673.jpg.webp
+
+The White House / Public Domain
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F17%2F1074300927_0%3A16%3A1280%3A736_1920x0_80_0_0_e2169379c795e60274499e3d222a7ee6.jpg.webp&q=75" alt="美国总统唐纳德•特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>美国总统唐纳德•特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+
+美国总统唐纳德•特朗普表示，他相信华盛顿和北京能够轻松达成协议，允许中国炼制美国石油。
+
+特朗普在二十国集团峰会期间的一次活动上表示：“我们炼油厂不够，但过剩，所以我们将努力达成协议。我认为，我们可以比较轻松地达成协议，因为双方都希望如此。我们会把石油运到中国，希望他们能帮我们炼制。”
+
+此前，特朗普宣布与委内瑞拉达成“世界历史上最大的石油协议”，根据该协议，美国控制了后者超过650亿桶已探明的石油储量。中国外交部发言人郭嘉昆表示，在美国协议的背景下，中国在委内瑞拉的合法权益必须得到保护。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F10%2F1068405586_0%3A378%3A3231%3A1670_1920x0_80_0_0_ec664192a7097723b35a0c10ad5f3299.jpg.webp&q=75" alt="专家：油价或升至每桶200美元，中国目前起到抑制作用 - 俄罗斯卫星通讯社, 1920, 23.09.2026"></div><p align="center"><em>专家：油价或升至每桶200美元，中国目前起到抑制作用 - 俄罗斯卫星通讯社, 1920, 23.09.2026</em></p>
+
+俄专家：油价或升至每桶200美元，中国目前对油价上涨起到抑制作用
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+標籤：国际、美国、中国、石油
 
 
 ---
@@ -2270,13 +2342,13 @@ https://cdn.sputniknews.cn/img/07ea/05/0f/1071316409_133:0:1725:1194_1920x0_80_0
 
 特朗普：计划与包括中国在内一系列国家讨论降低人工智能风险的措施问题
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/0f/1071316409_0:0:1950:1097_1920x0_80_0_0_e63e899e1ba10c6379bc9b6ab792563c.jpg?w=1200&ssl=1&quality=75" alt="特朗普：计划与包括中国在内一系列国家讨论降低人工智能风险的措施问题 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>特朗普：计划与包括中国在内一系列国家讨论降低人工智能风险的措施问题 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F0f%2F1071316409_0%3A0%3A1950%3A1097_1920x0_80_0_0_e63e899e1ba10c6379bc9b6ab792563c.jpg&q=75" alt="特朗普：计划与包括中国在内一系列国家讨论降低人工智能风险的措施问题 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>特朗普：计划与包括中国在内一系列国家讨论降低人工智能风险的措施问题 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社迈阿密12月15日电 美国总统特朗普表示，将与许多国家讨论人工智能发展的管控措施，特别是与中国。
 
 特朗普在G20峰会期间一场围绕人工智能发展管控措施的活动上说：“这是一个全新的世界，我们都知道，它可能带来好处，但也可能带来危害。我们希望弄清可能产生的负面后果，加以防范‌。因此，我们将与许多国家（包括）进行谈判。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/0f/1071318978_0:0:2916:1166_1920x0_80_0_0_710c80fe01edb8b0d162c474cd84da22.jpg?w=1200&ssl=1&quality=75" alt="特朗普对明年1月后延长与中国的贸易休战持开放态度 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>特朗普对明年1月后延长与中国的贸易休战持开放态度 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F0f%2F1071318978_0%3A0%3A2916%3A1166_1920x0_80_0_0_710c80fe01edb8b0d162c474cd84da22.jpg&q=75" alt="特朗普对明年1月后延长与中国的贸易休战持开放态度 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>特朗普对明年1月后延长与中国的贸易休战持开放态度 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 特朗普对明年1月后延长对华贸易休战持开放态度
 
@@ -2318,7 +2390,7 @@ https://cdn.sputniknews.cn/img/102801/11/1028011189_0:0:2731:2048_1920x0_80_0_0_
 
 © AFP 2023 / Jewel Samad
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102801/11/1028011189_0:367:2989:2048_1920x0_80_0_0_06ef49f4dc1107c7cff3cd705df5a697.jpg.webp?w=1200&ssl=1&quality=75" alt="美国为何无法在电子产品领域与中国“脱钩”？ - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>美国为何无法在电子产品领域与中国“脱钩”？ - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102801%2F11%2F1028011189_0%3A367%3A2989%3A2048_1920x0_80_0_0_06ef49f4dc1107c7cff3cd705df5a697.jpg.webp&q=75" alt="美国为何无法在电子产品领域与中国“脱钩”？ - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>美国为何无法在电子产品领域与中国“脱钩”？ - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 OpenAI 在中国大陆设立了首家子公司。
 
@@ -2336,7 +2408,7 @@ Aolian（上海）供应链管理公司注册于上海自由贸易区。据这�
 
 那么最终占上风的会是什么：务实的考量，还是竞争对抗？OpenAI 限制中国用户使用其服务，并支持对中国采取技术遏制措施，但在打造硬件产品时，却又依赖中国的制造能力。美国科技行业或许始终未能克服现有的制造短板。要快速取代已经成型的电子制造基础设施并非易事。如果OpenAI 想要在消费电子制造领域占据有竞争力的位置，就必须在扩大本土产量的同时，保留获取中国专用零部件和供应商的渠道。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e4/0b/04/1032448170_0:64:1200:544_1920x0_80_0_0_7718087d3cfbd9acd8a36fef5e404b90.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普 - 俄罗斯卫星通讯社, 1920, 14.04.2025"></div><p align="center"><em>特朗普 - 俄罗斯卫星通讯社, 1920, 14.04.2025</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F0b%2F04%2F1032448170_0%3A64%3A1200%3A544_1920x0_80_0_0_7718087d3cfbd9acd8a36fef5e404b90.jpg.webp&q=75" alt="特朗普 - 俄罗斯卫星通讯社, 1920, 14.04.2025"></div><p align="center"><em>特朗普 - 俄罗斯卫星通讯社, 1920, 14.04.2025</em></p>
 
 特朗普：美国在即将进行的调查框架内将评估电子产品供应链
 
@@ -2376,7 +2448,7 @@ https://cdn.sputniknews.cn/img/07e8/01/1f/1056781943_0:0:1280:960_1920x0_80_0_0_
 
 © Sputnik / Leonid Kovachich
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/01/1f/1056781943_0:120:1280:840_1920x0_80_0_0_8eba733edbc653dd3d7169d068685e4e.jpg?w=1200&ssl=1&quality=75" alt="台湾 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>台湾 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F01%2F1f%2F1056781943_0%3A120%3A1280%3A840_1920x0_80_0_0_8eba733edbc653dd3d7169d068685e4e.jpg&q=75" alt="台湾 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>台湾 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 12月15日下午，中国国防部新闻发言人蒋斌大校在就近期涉军问题发布消息时指出，民进党当局顽固坚持“台独”分裂立场完全是枉费心机、自欺欺人，台湾的前途命运系于祖国统一和中华民族伟大复兴。
 
@@ -2386,7 +2458,7 @@ https://cdn.sputniknews.cn/img/07e8/01/1f/1056781943_0:0:1280:960_1920x0_80_0_0_
 
 “台湾的前途命运系于祖国统一和中华民族伟大复兴，强大的祖国和人民军队才是台湾最坚实的靠山。” 蒋斌强调。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/03/09/1070142522_0:0:2048:819_1920x0_80_0_0_75dcb2842cc6e9df2541a2d9b450e2a6.jpg?w=1200&ssl=1&quality=75" alt="台北 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>台北 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F09%2F1070142522_0%3A0%3A2048%3A819_1920x0_80_0_0_75dcb2842cc6e9df2541a2d9b450e2a6.jpg&q=75" alt="台北 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>台北 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 南非改标“中国台湾”，中国外交部：完全正确
 
@@ -2428,7 +2500,7 @@ https://cdn.sputniknews.cn/img/101769/38/1017693803_56:0:967:683_1920x0_80_0_0_1
 
 © Sputnik / Andrey Kasparson
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/101769/38/1017693803_0:77:1024:653_1920x0_80_0_0_68399bf3c1dbe4c5eb1977412249b1ba.jpg?w=1200&ssl=1&quality=75" alt="中国外交部：中英加强互利合作符合两国和世界利益 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>中国外交部：中英加强互利合作符合两国和世界利益 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101769%2F38%2F1017693803_0%3A77%3A1024%3A653_1920x0_80_0_0_68399bf3c1dbe4c5eb1977412249b1ba.jpg&q=75" alt="中国外交部：中英加强互利合作符合两国和世界利益 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>中国外交部：中英加强互利合作符合两国和世界利益 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社北京12月15日电 中国外交部发言人郭嘉昆12月15日在例行记者会上表示，中英加强互利合作，符合两国和世界利益。
 
@@ -2438,7 +2510,7 @@ https://cdn.sputniknews.cn/img/101769/38/1017693803_56:0:967:683_1920x0_80_0_0_1
 
 发言人说，“关于你提到的具体问题，目前我没有可以提供的信息，请你继续保持关注。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/12/1074178619_0:288:2159:1152_1920x0_80_0_0_0febfa0ed9b8cd4a364067ebf80cfbe2.jpg?w=1200&ssl=1&quality=75" alt="习近平：中英在相互尊重基础上推进互利合作最符合双方共同利益 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>习近平：中英在相互尊重基础上推进互利合作最符合双方共同利益 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F12%2F1074178619_0%3A288%3A2159%3A1152_1920x0_80_0_0_0febfa0ed9b8cd4a364067ebf80cfbe2.jpg&q=75" alt="习近平：中英在相互尊重基础上推进互利合作最符合双方共同利益 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>习近平：中英在相互尊重基础上推进互利合作最符合双方共同利益 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 习近平：中英在相互尊重基础上推进互利合作最符合双方共同利益
 
@@ -2480,7 +2552,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0e/1074645646_24:0:2755:2048_1920x0_80_0_
 
 © Sputnik / Alexei Alekseyev
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074645646_0:459:2826:2048_1920x0_80_0_0_aaeb9361294ec9189ee37ea8de718a74.jpg?w=1200&ssl=1&quality=75" alt="中国外交部：中方愿与美方构建建设性战略稳定关系 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>中国外交部：中方愿与美方构建建设性战略稳定关系 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074645646_0%3A459%3A2826%3A2048_1920x0_80_0_0_aaeb9361294ec9189ee37ea8de718a74.jpg&q=75" alt="中国外交部：中方愿与美方构建建设性战略稳定关系 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>中国外交部：中方愿与美方构建建设性战略稳定关系 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社北京12月15日电 中国外交部发言人郭嘉昆12月15日在例行记者会上表示，中方愿同美方共同构建基于尊重、公平、对等的建设性战略稳定关系。
 
@@ -2490,7 +2562,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0e/1074645646_24:0:2755:2048_1920x0_80_0_
 
 发言人同时表示，中方愿同美方共同构建基于尊重、公平、对等的建设性战略稳定关系，增进两国人民福祉，促进世界和平稳定繁荣。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074638058_0:243:1280:755_1920x0_80_0_0_78d7df4fd087f2fa62031a8cd41b83b4.jpg?w=1200&ssl=1&quality=75" alt="迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074638058_0%3A243%3A1280%3A755_1920x0_80_0_0_78d7df4fd087f2fa62031a8cd41b83b4.jpg&q=75" alt="迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>迈阿密 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 G20迈阿密峰会：中方聚焦稳定经济合作，中美元首年内第四次会晤引关注
 
@@ -2518,7 +2590,7 @@ https://sputniknews.cn/20261215/1074667246.html
 
 2026-12-15T15:57+0800
 
-https://cdn.sputniknews.cn/img/101916/44/1019164450_0:166:3053:1883_1920x0_80_0_0_45e0d60b20ee077c4a2c837c59d0e445.jpg
+https://cdn.sputniknews.cn/img/101916/44/1019164450_0:166:3053:1883_1920x0_80_0_0_74e618751dc3bef97781ee3af633273c.jpg.webp
 
 上周四，俄罗斯总统弗拉基米尔·普京在‌“年度盘点”‌活动中表示，中国是俄罗斯外交政策的主要方向之一。普京指出，到2026年，两国贸易额将达到2900亿美元。据他介绍，莫斯科工业产品供应在双方经贸合作中占据特殊地位。2026年1月至10月，莫斯科制造业出口较去年同期增长两倍多。莫斯科市政府部长最后指出，中国也是莫斯科微电子行业高科技解决方案五大主要出口目的地之一，相关出口增长25.7%。与此同时，莫斯科的航空航天产品出口增长了三倍。此外，莫斯科各企业还向中国市场出口动力机械、通用机械和医疗设备。莫斯科出口、工业与投资活动支持中心致力于协助莫斯科的出口型企业开拓包括中国在内的海外市场。自今年年初以来，莫斯科生产商已在上海、无锡和深圳等地举办的主要行业展会上展示了各自的产品。
 
@@ -2528,11 +2600,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/101916/44/1019164450_161:0:2892:2048_1920x0_80_0_0_92ed76a43468795fd98faa83910859bd.jpg
+https://cdn.sputniknews.cn/img/101916/44/1019164450_161:0:2892:2048_1920x0_80_0_0_2748ef58e1335f590241789f4188da53.jpg.webp
 
 © Sputnik / Sergey Guneev
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/101916/44/1019164450_0:166:3053:1883_1920x0_80_0_0_45e0d60b20ee077c4a2c837c59d0e445.jpg?w=1200&ssl=1&quality=75" alt="莫斯科市政府部长：莫斯科与中国贸易额同比增长32% - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>莫斯科市政府部长：莫斯科与中国贸易额同比增长32% - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101916%2F44%2F1019164450_0%3A166%3A3053%3A1883_1920x0_80_0_0_74e618751dc3bef97781ee3af633273c.jpg.webp&q=75" alt="莫斯科市政府部长：莫斯科与中国贸易额同比增长32% - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>莫斯科市政府部长：莫斯科与中国贸易额同比增长32% - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 莫斯科市政府部长、投资和工业政策局局长阿纳托利·加尔布佐夫向卫星通讯社表示，2026年前9个月，莫斯科与中国之间的双边贸易额较去年同期增长32%。
 
@@ -2548,7 +2620,7 @@ https://cdn.sputniknews.cn/img/101916/44/1019164450_161:0:2892:2048_1920x0_80_0_
 
 莫斯科出口、工业与投资活动支持中心致力于协助莫斯科的出口型企业开拓包括中国在内的海外市场。自今年年初以来，莫斯科生产商已在上海、无锡和深圳等地举办的主要行业展会上展示了各自的产品。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0b/0f/1068401783_0:181:1350:721_1920x0_80_0_0_cbd1b8e40506e49dc6bf58e985a6a7ea.jpg?w=1200&ssl=1&quality=75" alt="俄副总理：当前危机能够极大重塑全球石油和天然气贸易 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄副总理：当前危机能够极大重塑全球石油和天然气贸易 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F0f%2F1068401783_0%3A181%3A1350%3A721_1920x0_80_0_0_a12c5d4dc16f9a311c932452711b1a88.jpg.webp&q=75" alt="俄副总理：当前危机能够极大重塑全球石油和天然气贸易 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄副总理：当前危机能够极大重塑全球石油和天然气贸易 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄副总理：当前危机能够极大重塑全球石油和天然气贸易
 
@@ -2584,7 +2656,7 @@ MIA „Rossiya Segodnya“
 
 https://cdn.sputniknews.cn/img/07ea/0c/0f/1074664371_161:0:1121:720_1920x0_80_0_0_6419de27b6b1043c2d1b0a4bda8afb4a.jpg
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074664371_0:0:1280:720_1920x0_80_0_0_773e96b6d275a6eb1d4d5c617cd4569b.jpg?w=1200&ssl=1&quality=75" alt="“海牛”系列钻机 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>“海牛”系列钻机 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074664371_0%3A0%3A1280%3A720_1920x0_80_0_0_773e96b6d275a6eb1d4d5c617cd4569b.jpg&q=75" alt="“海牛”系列钻机 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>“海牛”系列钻机 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 据央视新闻报道，世界首套全海深海底取芯钻机系统——“海牛Ⅲ号”实现超深水钻探重大突破，将世界深海地质钻探最大作业水深推进至7742.5米。
 
@@ -2592,7 +2664,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0f/1074664371_161:0:1121:720_1920x0_80_0_
 
 据悉，此次海上试验历时23天，“海牛Ⅲ号”在水深7681米至7742.5米的太平洋底完成了4个试验孔的地质钻探作业，实现了超深水钻探重大突破，将世界深海地质最大作业水深推进至7742.5米，超越了日本“地球号”钻探船创造的7608米最大作业水深世界纪录，并且世界首次在水深7733米大洋底钻获洋壳硬岩样品，“海牛Ⅲ号”也成为了世界首台可在超7000米水深开展重载工程施工的海底遥控作业工程机械装备，可为全海深海底深渊地质钻探与相关深渊科学研究提供必要的技术手段和关键装备支撑。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102098/86/1020988663_0:86:1025:496_1920x0_80_0_0_49eb29ace52cd317f3e9c97bf9dbdd51.jpg?w=1200&ssl=1&quality=75" alt="全球首次，中国万米深海试验再破世界纪录 - 俄罗斯卫星通讯社, 1920, 23.05.2026"></div><p align="center"><em>全球首次，中国万米深海试验再破世界纪录 - 俄罗斯卫星通讯社, 1920, 23.05.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102098%2F86%2F1020988663_0%3A86%3A1025%3A496_1920x0_80_0_0_49eb29ace52cd317f3e9c97bf9dbdd51.jpg&q=75" alt="全球首次，中国万米深海试验再破世界纪录 - 俄罗斯卫星通讯社, 1920, 23.05.2026"></div><p align="center"><em>全球首次，中国万米深海试验再破世界纪录 - 俄罗斯卫星通讯社, 1920, 23.05.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2632,7 +2704,7 @@ https://cdn.sputniknews.cn/img/07e9/0a/0d/1067868109_54:0:907:640_1920x0_80_0_0_
 
 评论, 以色列, 总理, 伊朗, 中国, 中东
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0a/0d/1067868109_0:50:960:590_1920x0_80_0_0_615a2c13e730d89ddc59ab9b1579e1b5.jpg?w=1200&ssl=1&quality=75" alt="专家谈以色列总理更迭：中以关系“暖意回升、高度受限”，以伊对抗进入“目标不变、对抗趋缓”新阶段 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>专家谈以色列总理更迭：中以关系“暖意回升、高度受限”，以伊对抗进入“目标不变、对抗趋缓”新阶段 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0a%2F0d%2F1067868109_0%3A50%3A960%3A590_1920x0_80_0_0_615a2c13e730d89ddc59ab9b1579e1b5.jpg&q=75" alt="专家谈以色列总理更迭：中以关系“暖意回升、高度受限”，以伊对抗进入“目标不变、对抗趋缓”新阶段 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>专家谈以色列总理更迭：中以关系“暖意回升、高度受限”，以伊对抗进入“目标不变、对抗趋缓”新阶段 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 以色列中间派政党正直党领导人艾森科特当地时间10日宣誓就任以色列总理，成为以色列第15任总理，内塔尼亚胡则结束了自2022年底以来的执政生涯。四川外国语大学区域国别研究院执行院长、以色列研究中心主任陈广猛教授在接受俄罗斯卫星通讯社采访时表示，以色列领导人的更换不会根本改变中以关系基本盘，但有望缓和双边摩擦；以伊对抗的底层格局不会改变，但全面开战的短期概率会下降。
 
@@ -2648,7 +2720,7 @@ https://cdn.sputniknews.cn/img/07e9/0a/0d/1067868109_54:0:907:640_1920x0_80_0_0_
 
 他总结称：“总的来看，未来中以关系将呈现‘暖意回升、高度受限’的特征：政治对话空间有望拓展，务实合作具备稳步推进的条件，但难以突破美国施加的结构性约束。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/09/1073999430_0:153:960:537_1920x0_80_0_0_2abc9ab94825634b6ff57aa73767545f.jpg?w=1200&ssl=1&quality=75" alt="以色列总理承诺在一年半内摧毁哈马斯政权 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>以色列总理承诺在一年半内摧毁哈马斯政权 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F09%2F1073999430_0%3A153%3A960%3A537_1920x0_80_0_0_2abc9ab94825634b6ff57aa73767545f.jpg&q=75" alt="以色列总理承诺在一年半内摧毁哈马斯政权 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>以色列总理承诺在一年半内摧毁哈马斯政权 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 以色列总理承诺“在一年半内摧毁哈马斯政权”
 
@@ -2670,7 +2742,7 @@ https://cdn.sputniknews.cn/img/07e9/0a/0d/1067868109_54:0:907:640_1920x0_80_0_0_
 
 值得注意的是，艾森科特新政府在中东政策上面临的另一个关键变量，是“20点计划”的推进节奏。该计划由特朗普政府提出，要求哈马斯解除武装、以色列撤军并引入国际维稳力量，但实施进展缓慢。艾森科特承诺“全面、彻底落实”该计划。据《以色列时报》12月13日报道，以色列外交部长拉皮德当天在外交部职务交接仪式上强调，以色列将执行美国总统特朗普于2025年9月提出的“加沙20点计划”。这一姿态调整也构成观察新政府地区政策走向的重要线索。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/07/1072206454_0:410:3072:1639_1920x0_80_0_0_86d00086bcd50a062d98ca53002bac0c.jpg?w=1200&ssl=1&quality=75" alt="加沙地带 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>加沙地带 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F07%2F1072206454_0%3A410%3A3072%3A1639_1920x0_80_0_0_86d00086bcd50a062d98ca53002bac0c.jpg&q=75" alt="加沙地带 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>加沙地带 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 加沙卫生部门：过去一天以色列对加沙地带的袭击造成8名巴勒斯坦人死亡、22人受伤
 
@@ -2710,7 +2782,7 @@ https://cdn.sputniknews.cn/img/07e9/0c/0a/1068813403_32:0:927:671_1920x0_80_0_0_
 
 中国, 法国, 习近平, 马克龙, 会见
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0c/0a/1068813403_0:15:960:555_1920x0_80_0_0_5f43c028f37f009a3189d0e7a5fc1b98.jpg?w=1200&ssl=1&quality=75" alt="习近平会见马克龙（资料图） - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>习近平会见马克龙（资料图） - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F0a%2F1068813403_0%3A15%3A960%3A555_1920x0_80_0_0_5f43c028f37f009a3189d0e7a5fc1b98.jpg&q=75" alt="习近平会见马克龙（资料图） - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>习近平会见马克龙（资料图） - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 当地时间12月14日下午，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见法国总统马克龙。习近平表示，中方历来重视法国重要地位，愿同法方秉持独立自主、相互理解、高瞻远瞩、互利共赢的“中法精神”，推动中法关系持续稳健发展。
 
@@ -2720,7 +2792,7 @@ https://cdn.sputniknews.cn/img/07e9/0c/0a/1068813403_32:0:927:671_1920x0_80_0_0_
 
 马克龙表示，近年来，在我同习近平主席共同引领下，法中关系基础不断夯实。法方高度重视对华关系，将坚持战略自主，坚持一个中国政策，愿同中方相互理解、相互尊重，共同推动法中关系稳定发展。法方期待同中方延续高层交往势头，加强贸易投资合作，密切人文交流。支持欧中进一步加强互利互惠、可持续的经贸关系，愿同中方就人工智能治理等全球性重大问题加强协调和合作，共同维护多边主义和联合国权威。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0a/0b/1073569617_0:160:1200:640_1920x0_80_0_0_a5fdcf7de505c0b44d81b1543648af3f.png?w=1200&ssl=1&quality=75" alt="中法举行战略对话 - 俄罗斯卫星通讯社, 1920, 11.10.2026"></div><p align="center"><em>中法举行战略对话 - 俄罗斯卫星通讯社, 1920, 11.10.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F0b%2F1073569617_0%3A160%3A1200%3A640_1920x0_80_0_0_a5fdcf7de505c0b44d81b1543648af3f.png&q=75" alt="中法举行战略对话 - 俄罗斯卫星通讯社, 1920, 11.10.2026"></div><p align="center"><em>中法举行战略对话 - 俄罗斯卫星通讯社, 1920, 11.10.2026</em></p>
 
 中法举行战略对话，王毅：经贸分歧只是阶段性现象
 
@@ -2760,7 +2832,7 @@ https://cdn.sputniknews.cn/img/07ea/0b/12/1074178619_120:0:2039:1439_1920x0_80_0
 
 © REUTERS Maxim Shemetov
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/12/1074178619_0:189:2159:1403_1920x0_80_0_0_75a7c9facc57d8ec92664e7c98823d32.jpg?w=1200&ssl=1&quality=75" alt="习近平：中英在相互尊重基础上推进互利合作最符合双方共同利益 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>习近平：中英在相互尊重基础上推进互利合作最符合双方共同利益 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F12%2F1074178619_0%3A189%3A2159%3A1403_1920x0_80_0_0_75a7c9facc57d8ec92664e7c98823d32.jpg&q=75" alt="习近平：中英在相互尊重基础上推进互利合作最符合双方共同利益 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>习近平：中英在相互尊重基础上推进互利合作最符合双方共同利益 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 当地时间12月14日下午，中国国家主席习近平在迈阿密出席二十国集团峰会期间会见英国首相伯纳姆。习近平表示，相互尊重是大国良性互动的基石。历史经验表明，中英两国在相互尊重基础上推进互利合作最符合双方共同利益。
 
@@ -2776,7 +2848,7 @@ https://cdn.sputniknews.cn/img/07ea/0b/12/1074178619_120:0:2039:1439_1920x0_80_0
 
 双方还就乌克兰危机等共同关心的问题交换了意见。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/09/09/1073166937_0:404:3071:1632_1920x0_80_0_0_25be481a7bd83f70901b965207510172.jpg?w=1200&ssl=1&quality=75" alt="英国首相伯纳姆通 - 俄罗斯卫星通讯社, 1920, 09.09.2026"></div><p align="center"><em>英国首相伯纳姆通 - 俄罗斯卫星通讯社, 1920, 09.09.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F09%2F1073166937_0%3A404%3A3071%3A1632_1920x0_80_0_0_25be481a7bd83f70901b965207510172.jpg&q=75" alt="英国首相伯纳姆通 - 俄罗斯卫星通讯社, 1920, 09.09.2026"></div><p align="center"><em>英国首相伯纳姆通 - 俄罗斯卫星通讯社, 1920, 09.09.2026</em></p>
 
 专家：伦敦若无法重塑外交自主认知，换首相难改中英关系底层逻辑
 
@@ -2802,7 +2874,7 @@ https://sputniknews.cn/20261215/1074658480.html
 
 2026-12-15T06:33+0800
 
-https://cdn.sputniknews.cn/img/07e7/09/0d/1053331455_0:0:2637:1484_1920x0_80_0_0_8ccb2fbf54dac254900285abae8f530f.jpg.webp
+https://cdn.sputniknews.cn/img/07e7/09/0d/1053331455_0:0:2637:1484_1920x0_80_0_0_75ba877e667591f589d4dd0ecd3989c4.jpg
 
 据中国地震台网正式测定，2026年12月14日5时13分，在甘肃白银市会宁县（北纬35.79度，东经105.38度）发生5.8级地震，震源深度10公里。中国媒体报道有37人死亡、88人受伤。 朝中社报道称：“尊敬的金正恩同志12月15日向中共中央总书记、中国国家主席习近平致慰问电。” 据朝中社发布的电报文本，金正日向受灾的中国民众及其家属表达了深切的慰问，并祝愿尽快消除地震后果。
 
@@ -2812,11 +2884,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07e7/09/0d/1053331455_0:0:2637:1978_1920x0_80_0_0_17fb68752f596f39b2c324a0c7517471.jpg.webp
+https://cdn.sputniknews.cn/img/07e7/09/0d/1053331455_0:0:2637:1978_1920x0_80_0_0_e700bff1b1205d3a019f481eaa25b6d4.jpg
 
 © Sputnik / Vladimir Smirnov
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/09/0d/1053331455_0:0:2637:1484_1920x0_80_0_0_8ccb2fbf54dac254900285abae8f530f.jpg.webp?w=1200&ssl=1&quality=75" alt="朝鲜领导人金正恩 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>朝鲜领导人金正恩 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F09%2F0d%2F1053331455_0%3A0%3A2637%3A1484_1920x0_80_0_0_75ba877e667591f589d4dd0ecd3989c4.jpg&q=75" alt="朝鲜领导人金正恩 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>朝鲜领导人金正恩 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月15日电 朝中社报道称，朝鲜领导人金正恩就中国地震向中国国家主席习近平致慰问电。
 
@@ -2826,7 +2898,7 @@ https://cdn.sputniknews.cn/img/07e7/09/0d/1053331455_0:0:2637:1978_1920x0_80_0_0
 
 据朝中社发布的电报文本，金正日向受灾的中国民众及其家属表达了深切的慰问，并祝愿尽快消除地震后果。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074647280_0:103:1267:609_1920x0_80_0_0_6d9f01c7f99a7b7a94e41e0251fdce40.png.webp?w=1200&ssl=1&quality=75" alt="中国甘肃5.8级地震已致甘肃61人遇难、百余人受伤 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国甘肃5.8级地震已致甘肃61人遇难、百余人受伤 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074647280_0%3A103%3A1267%3A609_1920x0_80_0_0_c956275e5dd09f4ff0f6498e1f3285e5.png&q=75" alt="中国甘肃5.8级地震已致甘肃61人遇难、百余人受伤 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国甘肃5.8级地震已致甘肃61人遇难、百余人受伤 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 中国国家发改委安排1亿元支持甘肃5.8级地震灾害灾后应急恢复
 
@@ -2866,7 +2938,7 @@ https://cdn.sputniknews.cn/img/07ea/0b/12/1074178642_154:0:2605:1838_1920x0_80_0
 
 © REUTERS Maxim Shemetov
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/12/1074178642_0:143:2759:1695_1920x0_80_0_0_0d9b8f29ab45a3822af5106a66e22410.jpg?w=1200&ssl=1&quality=75" alt="中国国家主席习近平 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>中国国家主席习近平 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F12%2F1074178642_0%3A143%3A2759%3A1695_1920x0_80_0_0_0d9b8f29ab45a3822af5106a66e22410.jpg&q=75" alt="中国国家主席习近平 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>中国国家主席习近平 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社迈阿密12月15日电 中国国家主席习近平表示，二十国集团国家应营造开放包容的全球增长环境。 他表示，二十国集团国家应筑牢稳健强韧的全球增长基础。
 
@@ -2876,7 +2948,7 @@ https://cdn.sputniknews.cn/img/07ea/0b/12/1074178642_154:0:2605:1838_1920x0_80_0
 
 中国国家主席习近平出席12月14日至15日在迈阿密举行的二十国集团峰会。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074657816_0:65:3074:1295_1920x0_80_0_0_f540028b1d3d48c54757661336e915c8.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯总统普京在迈阿密G20峰会上通过视频连线发表讲话 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄罗斯总统普京在迈阿密G20峰会上通过视频连线发表讲话 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074657816_0%3A65%3A3074%3A1295_1920x0_80_0_0_f540028b1d3d48c54757661336e915c8.jpg&q=75" alt="俄罗斯总统普京在迈阿密G20峰会上通过视频连线发表讲话 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄罗斯总统普京在迈阿密G20峰会上通过视频连线发表讲话 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 普京：发动经济战只会陷入僵局，在这类冲突中没有赢家
 
@@ -2918,7 +2990,7 @@ https://cdn.sputniknews.cn/img/07e7/01/0d/1047122058_170:0:2901:2048_1920x0_80_0
 
 © AP Photo / Eugene Hoshiko
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/01/0d/1047122058_0:321:3072:2048_1920x0_80_0_0_bcf0fb59b939440a24db337e15f688ac.jpg?w=1200&ssl=1&quality=75" alt="中国比亚迪（BYD）公司 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>中国比亚迪（BYD）公司 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F01%2F0d%2F1047122058_0%3A321%3A3072%3A2048_1920x0_80_0_0_bcf0fb59b939440a24db337e15f688ac.jpg&q=75" alt="中国比亚迪（BYD）公司 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>中国比亚迪（BYD）公司 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 据匈牙利 Index 新闻网援引比亚迪公司内部消息人士的话报道，匈牙利前外长彼得·西雅尔多目前正在为中国车企比亚迪拓展中东和拉丁美洲业务。
 
@@ -2930,7 +3002,7 @@ https://cdn.sputniknews.cn/img/07e7/01/0d/1047122058_170:0:2901:2048_1920x0_80_0
 
 匈牙利总理彼得·马扎尔此前称，匈方已就西雅尔多任外长期间的活动展开调查。已有人向检察机关提交举报，指控其涉嫌受贿。西雅尔多本人则回应称，他的工作为匈牙利带来了数十亿的投资以及数万个就业岗位。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0a/1c/1068107839_0:39:1024:449_1920x0_80_0_0_ae867565db2d2c483eeddea39ce19109.jpg?w=1200&ssl=1&quality=75" alt="匈牙利前外长彼得·西雅尔多 - 俄罗斯卫星通讯社, 1920, 06.10.2026"></div><p align="center"><em>匈牙利前外长彼得·西雅尔多 - 俄罗斯卫星通讯社, 1920, 06.10.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0a%2F1c%2F1068107839_0%3A39%3A1024%3A449_1920x0_80_0_0_ae867565db2d2c483eeddea39ce19109.jpg&q=75" alt="匈牙利前外长彼得·西雅尔多 - 俄罗斯卫星通讯社, 1920, 06.10.2026"></div><p align="center"><em>匈牙利前外长彼得·西雅尔多 - 俄罗斯卫星通讯社, 1920, 06.10.2026</em></p>
 
 西雅尔多在中国比亚迪公司的工作不威胁匈牙利国家安全
 
@@ -2939,108 +3011,6 @@ https://cdn.sputniknews.cn/img/07e7/01/0d/1047122058_170:0:2901:2048_1920x0_80_0
 京公网安备11010502053235号
 
 標籤：匈牙利、中国、比亚迪、公司、负责人
-
-
----
-### 中国副总理谈甘肃地震：要全力做好伤员救治，尽最大限度减少人员伤亡
-
-*2026-12-14 20:33｜更新：2026-12-14 20:44｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261214/1074653523.html
-
-中国副总理谈甘肃地震：要全力做好伤员救治，尽最大限度减少人员伤亡
-
-据中国媒体援引甘肃省会宁县、宁夏回族自治区西吉县相关部门消息，甘肃会宁5.8级地震已至甘肃62人遇难、124人受伤，宁夏2人遇难、5人受伤。抢险救援工作正在紧张进行中。 2026年12月14日, 俄罗斯卫星通讯社
-
-2026-12-14T20:33+0800
-
-2026-12-14T20:44+0800
-
-https://cdn.sputniknews.cn/img/07e4/0c/0a/1032690150_0:63:1201:738_1920x0_80_0_0_05a288ad875007eb1387c46e59ac7039.jpg
-
-据新华社报道，根据习近平总书记重要指示和李强总理要求，中共中央政治局委员、国务院副总理刘国中于14日上午率国务院工作组赶赴甘肃、宁夏地震灾区指导抗震救灾工作。刘国中强调，要进一步调集优质医疗资源，全力做好伤员救治，尽最大限度减少人员伤亡、避免因伤致残。要用心用情做好遇难人员家属安抚，深入细致做好善后工作。他指出，搜救工作已经结束，要密切监测震情，全面排查受损房屋及地质灾害隐患，强化现场安全管控，避免次生灾害。他还称，当前正值冬季且灾区地处高寒区，要及时调拨抢险救援物资，妥善做好受灾群众转移安置，千方百计保障群众基本生活和温暖过冬，要抓紧抢修恢复基础设施，要及时准确发布救援救助进展等信息，各地各相关部门要持续深化防灾减灾救灾责任落实，加强灾害隐患排查整治，扎实做好防范应对准备，切实维护人民群众生命财产安全。据央广网报道，地震发生后，甘肃省消防救援总队迅速响应，2.7万余件套装备器材赶赴现场。第一财经报道，据腾讯公益消息，已有超过24000人次爱心公众，通过腾讯公益平台捐出一份爱心。
-
-https://sputniknews.cn/20261214/1074649878.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07e4/0c/0a/1032690150_66:0:1133:800_1920x0_80_0_0_3e31c41b01e9839e13ea7095d8fc4901.jpg
-
-© Depositphotos.com / Konstantin Sutyagin
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e4/0c/0a/1032690150_0:63:1201:738_1920x0_80_0_0_05a288ad875007eb1387c46e59ac7039.jpg?w=1200&ssl=1&quality=75" alt="中国副总理谈甘肃地震：要全力做好伤员救治，尽最大限度减少人员伤亡 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国副总理谈甘肃地震：要全力做好伤员救治，尽最大限度减少人员伤亡 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-据中国媒体援引甘肃省会宁县、宁夏回族自治区西吉县相关部门消息，甘肃会宁5.8级地震已至甘肃62人遇难、124人受伤，宁夏2人遇难、5人受伤。抢险救援工作正在紧张进行中。
-
-据新华社报道，根据习近平总书记重要指示和李强总理要求，中共中央政治局委员、国务院副总理刘国中于14日上午率国务院工作组赶赴甘肃、宁夏灾区指导抗震救灾工作。刘国中强调，要进一步调集优质医疗资源，全力做好伤员救治，尽最大限度减少人员伤亡、避免因伤致残。要用心用情做好遇难人员家属安抚，深入细致做好善后工作。他指出，搜救工作已经结束，要密切监测震情，全面排查受损房屋及地质灾害隐患，强化现场安全管控，避免次生灾害。他还称，当前正值冬季且灾区地处高寒区，要及时调拨抢险救援物资，妥善做好受灾群众转移安置，千方百计保障群众基本生活和温暖过冬，要抓紧抢修恢复基础设施，要及时准确发布救援救助进展等信息，各地各相关部门要持续深化防灾减灾救灾责任落实，加强灾害隐患排查整治，扎实做好防范应对准备，切实维护人民群众生命财产安全。据央广网报道，地震发生后，甘肃省消防救援总队迅速响应，2.7万余件套装备器材赶赴现场。第一财经报道，据腾讯公益消息，已有超过24000人次爱心公众，通过腾讯公益平台捐出一份爱心。
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074647280_0:103:1267:609_1920x0_80_0_0_c956275e5dd09f4ff0f6498e1f3285e5.png?w=1200&ssl=1&quality=75" alt="中国甘肃5.8级地震已致甘肃61人遇难、百余人受伤 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>中国甘肃5.8级地震已致甘肃61人遇难、百余人受伤 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-中国国家发改委安排1亿元支持甘肃5.8级地震灾害灾后应急恢复
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-標籤：中国、甘肃、地震、伤亡
-
-
----
-### 俄总统特别代表：特别军事行动区的停火是普京与特朗普之间对话的积极成果
-
-*2026-12-16 08:52｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261216/1074679708.html
-
-俄总统特别代表：特别军事行动区的停火是普京与特朗普之间对话的积极成果
-
-俄罗斯总统对外经济与投资合作特别代表、俄罗斯直接投资基金总裁基里尔·德米特里耶夫表示，在特别军事行动区达成的停火协议，是俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普之间对话所取得的积极成果。 2026年12月16日, 俄罗斯卫星通讯社
-
-2026-12-16T08:52+0800
-
-https://cdn.sputniknews.cn/img/07e4/08/13/1031987879_0:81:3153:1855_1920x0_80_0_0_b7df022d2e2f16d418a52d87675de4e3.jpg.webp
-
-他还指出，两位总统之间的对话在解决乌克兰冲突方面取得了重大进展。据俄罗斯国防部通报，在新年和圣诞节日期间，特别军事行动区实行停火制度。整个战斗接触线将在天主教圣诞节期间停火——从12月24日莫斯科时间0时01分至12月26日0时01分；新年期间——从12月31日0时01分至1月2日0时01分；东正教圣诞节期间——从1月6日0时01分至1月8日0时01分。
-
-https://sputniknews.cn/20261215/1074656797.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07e4/08/13/1031987879_211:0:2942:2048_1920x0_80_0_0_03a0414af22c4e2bb553f5ed17c117ad.jpg.webp
-
-俄罗斯, 乌克兰, 停火, 普京, 特朗普
-
-© Sputnik / Sergei Guneev
-
-俄罗斯直接投资基金会总裁基里尔·德米特里耶夫
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e4/08/13/1031987879_0:81:3153:1855_1920x0_80_0_0_b7df022d2e2f16d418a52d87675de4e3.jpg.webp?w=1200&ssl=1&quality=75" alt="俄罗斯直接投资基金会总裁基里尔·德米特里耶夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄罗斯直接投资基金会总裁基里尔·德米特里耶夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
-
-俄罗斯总统对外经济与投资合作特别代表、俄罗斯直接投资基金总裁基里尔·德米特里耶夫表示，在特别军事行动区达成的停火协议，是俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普之间对话所取得的积极成果。
-
-德米特里耶夫在接受福克斯新闻台（Fox News）采访时说：“这是我们两国领导人之间对话所取得的一项非常重要的积极成果。”
-
-他还指出，两位总统之间的对话在解决乌克兰冲突方面取得了重大进展。
-
-据俄罗斯国防部通报，在新年和圣诞节日期间，特别军事行动区实行制度。整个战斗接触线将在天主教圣诞节期间停火——从12月24日莫斯科时间0时01分至12月26日0时01分；新年期间——从12月31日0时01分至1月2日0时01分；东正教圣诞节期间——从1月6日0时01分至1月8日0时01分。
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/101367/62/1013676221_0:552:3157:1814_1920x0_80_0_0_f53e9c1891f7face14d80e91b5191979.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国总部 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>联合国总部 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
-
-联合国秘书长办公室：联合国对俄乌宣布节日期间停火表示欢迎
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-標籤：俄罗斯、乌克兰、停火、普京、特朗普
 
 
 ---
@@ -3072,7 +3042,7 @@ https://cdn.sputniknews.cn/img/07e6/05/16/1041520276_88:0:911:617_1920x0_80_0_0_
 
 © Sputnik / Ministry of Defence of the Russian Federation
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/05/16/1041520276_0:27:1001:590_1920x0_80_0_0_298164cce17662e0830a8d82f7091530.jpg?w=1200&ssl=1&quality=75" alt="“萨尔马特”导弹 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>“萨尔马特”导弹 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F05%2F16%2F1041520276_0%3A27%3A1001%3A590_1920x0_80_0_0_298164cce17662e0830a8d82f7091530.jpg&q=75" alt="“萨尔马特”导弹 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>“萨尔马特”导弹 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月16日电 俄罗斯战略火箭兵司令谢尔盖·卡拉卡耶夫表示，“萨尔马特”导弹综合体的各种类型战斗装填能够保证突破现在和未来的任何反导防御。
 
@@ -3086,7 +3056,7 @@ https://cdn.sputniknews.cn/img/07e6/05/16/1041520276_88:0:911:617_1920x0_80_0_0_
 
 卡拉卡耶夫最后说，此外，其战斗部的杀伤威力使其理所当然地成为俄罗斯核遏制的主要手段之一。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/02/09/1069690334_0:38:3365:1384_1920x0_80_0_0_0942ec70d62592edddcd9ee6aff22114.jpg?w=1200&ssl=1&quality=75" alt="“亚尔斯”机动综合体 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>“亚尔斯”机动综合体 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F09%2F1069690334_0%3A38%3A3365%3A1384_1920x0_80_0_0_0942ec70d62592edddcd9ee6aff22114.jpg&q=75" alt="“亚尔斯”机动综合体 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>“亚尔斯”机动综合体 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄战略火箭兵司令：俄罗斯正研制不惧任何反导系统的新型战略火箭兵机动综合体
 
@@ -3112,7 +3082,7 @@ https://sputniknews.cn/20261216/1074677431.html
 
 2026-12-16T07:05+0800
 
-https://cdn.sputniknews.cn/img/07ea/06/1d/1072090520_296:72:1131:542_1920x0_80_0_0_5b10e48b67faca77fa409f203641599b.jpg
+https://cdn.sputniknews.cn/img/07ea/06/1d/1072090520_296:72:1131:542_1920x0_80_0_0_d949c520b48e383670991eef3a96491a.jpg.webp
 
 特朗普在迈阿密G20峰会结束后的记者会上说：“我也感谢俄罗斯和乌克兰响应我的呼吁，延长节日停火，现在停火范围也包括传统圣诞节。” 据俄罗斯国防部通报，在新年和圣诞节日期间，特别军事行动区实行停火制度。整个战斗接触线将在天主教圣诞节期间停火——从12月24日莫斯科时间0时01分至12月26日0时01分；新年期间——从12月31日0时01分至1月2日0时01分；东正教圣诞节期间——从1月6日0时01分至1月8日0时01分。
 
@@ -3122,7 +3092,7 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/06/1d/1072090520_89:0:1226:853_1920x0_80_0_0_a5c794112cacca7011928eac9180d2ff.jpg
+https://cdn.sputniknews.cn/img/07ea/06/1d/1072090520_89:0:1226:853_1920x0_80_0_0_d7881421fe7f65dccc25df5eaa490a8b.jpg.webp
 
 国际, 军事, 美国, 俄罗斯, 乌克兰, 停火
 
@@ -3130,7 +3100,7 @@ https://cdn.sputniknews.cn/img/07ea/06/1d/1072090520_89:0:1226:853_1920x0_80_0_0
 
 P20260624DT-2094 President Donald J. Trump attends the Great American State Fair kick-off rally
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/06/1d/1072090520_296:72:1131:542_1920x0_80_0_0_5b10e48b67faca77fa409f203641599b.jpg?w=1200&ssl=1&quality=75" alt="美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F06%2F1d%2F1072090520_296%3A72%3A1131%3A542_1920x0_80_0_0_d949c520b48e383670991eef3a96491a.jpg.webp&q=75" alt="美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社迈阿密12月16日电 美国总统特朗普表示，他感谢俄罗斯和乌克兰就天主教圣诞节停火达成一致。
 
@@ -3138,7 +3108,7 @@ P20260624DT-2094 President Donald J. Trump attends the Great American State Fair
 
 据俄罗斯国防部通报，在新年和圣诞节日期间，特别军事行动区实行停火制度。整个战斗接触线将在天主教圣诞节期间停火——从12月24日莫斯科时间0时01分至12月26日0时01分；新年期间——从12月31日0时01分至1月2日0时01分；东正教圣诞节期间——从1月6日0时01分至1月8日0时01分。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0a/16/1073734578_0:329:2000:1129_1920x0_80_0_0_b235e18df4fed6974d4ac0682b2df147.jpg?w=1200&ssl=1&quality=75" alt="美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F16%2F1073734578_0%3A329%3A2000%3A1129_1920x0_80_0_0_6eda74c7fceab66f1199a15c0d24e8bd.jpg.webp&q=75" alt="美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 特朗普：乌克兰即将到来的节日停火非常重要
 
@@ -3164,7 +3134,7 @@ https://sputniknews.cn/20261216/1074677117.html
 
 2026-12-16T06:42+0800
 
-https://cdn.sputniknews.cn/img/102712/71/1027127189_0:0:1100:619_1920x0_80_0_0_100a4d55e8478cb891908ac8402a8a2a.jpg
+https://cdn.sputniknews.cn/img/102712/71/1027127189_0:0:1100:619_1920x0_80_0_0_6bceaddc37d734a332be961d138d372f.jpg.webp
 
 每年12月17日是俄罗斯战略火箭军日。 卡拉卡耶夫在接受《红星报》采访时表示：“未来，我们暂无计划对这一比例进行根本性调整，将保留现有的导弹部队结构，其中包括具有强大威力和高度战备状态的固定式导弹系统，以及具有较强生存能力的机动式陆基导弹系统。” 卡拉卡耶夫表示，这种做法能够确保俄方对可预见的威胁作出适当反应，并完成核威慑领域各种类型的全部任务。 卡拉卡耶夫表示，多年来，战略火箭军的双组成部分结构没有发生重大变化，固定部署部队与机动部署部队中已部署运载工具的比例也一直大致相当。 卡拉卡耶夫强调：“与此同时，目前固定部署部队所拥有的核弹头数量略多于机动部署部队。这是因为固定部署部队配备了重型级别的导弹系统，单枚导弹能够携带更多弹头。” 卡拉卡耶夫还表示，战略火箭兵提供了军事技术措施，能够在相当程度上降低未来全球反导系统的效能。 卡拉卡耶夫说：“战略火箭兵提供了一系列军事技术措施，能够在相当程度上降低未来全球反导系统的效能，并确保可靠遂行所下达的任务。”战略火箭兵司令指出，上述措施首先与制造配备现代反导系统对抗手段的导弹综合体有关，并考虑到未来反导信息和打击系统可能具有的性能。卡拉卡耶夫表示，俄罗斯具有新战斗品质的未来战略武器的研制将反映在新的国家武器计划中。
 
@@ -3174,11 +3144,11 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/102712/71/1027127189_40:0:1032:744_1920x0_80_0_0_cff03110d106a0241c612f9d32a782d0.jpg
+https://cdn.sputniknews.cn/img/102712/71/1027127189_40:0:1032:744_1920x0_80_0_0_e04339b298fd8f90ad8510f10e726bf2.jpg.webp
 
 © Sputnik / Sergei Mamontov
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102712/71/1027127189_0:0:1100:619_1920x0_80_0_0_100a4d55e8478cb891908ac8402a8a2a.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯战略火箭军司令谢尔盖·卡拉卡耶夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄罗斯战略火箭军司令谢尔盖·卡拉卡耶夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102712%2F71%2F1027127189_0%3A0%3A1100%3A619_1920x0_80_0_0_6bceaddc37d734a332be961d138d372f.jpg.webp&q=75" alt="俄罗斯战略火箭军司令谢尔盖·卡拉卡耶夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄罗斯战略火箭军司令谢尔盖·卡拉卡耶夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月16日电 俄罗斯战略火箭军司令谢尔盖·卡拉卡耶夫表示，暂无计划调整俄罗斯战略火箭军固定部署部队与机动部署部队的比例，该比例能够确保俄方对可能出现的威胁作出适当反应，并完成核威慑的全部任务。
 
@@ -3198,7 +3168,7 @@ https://cdn.sputniknews.cn/img/102712/71/1027127189_40:0:1032:744_1920x0_80_0_0_
 
 卡拉卡耶夫表示，俄罗斯具有新战斗品质的未来战略武器的研制将反映在新的国家武器计划中。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102994/85/1029948588_0:175:1909:939_1920x0_80_0_0_6324b0f17d4ed0123a129567c14e893b.jpg?w=1200&ssl=1&quality=75" alt="普京：俄军与国防工业企业完成任务，将“萨尔马特”投入战斗值班 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>普京：俄军与国防工业企业完成任务，将“萨尔马特”投入战斗值班 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102994%2F85%2F1029948588_0%3A175%3A1909%3A939_1920x0_80_0_0_2ccb3aa8a801b9f1132454d77723a198.jpg.webp&q=75" alt="普京：俄军与国防工业企业完成任务，将“萨尔马特”投入战斗值班 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>普京：俄军与国防工业企业完成任务，将“萨尔马特”投入战斗值班 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 普京：俄军与国防工业企业完成任务，将“萨尔马特”投入战斗值班
 
@@ -3240,7 +3210,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/10/1074676984_171:0:2900:2047_1920x0_80_0
 
 Переговоры госсекретаря США Марко Рубио и главы МИД России Сергея Лаврова
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/10/1074676984_0:161:3071:1888_1920x0_80_0_0_d5275e9d1b98bf0321da8063d525e9f9.jpg?w=1200&ssl=1&quality=75" alt="Переговоры госсекретаря США Марко Рубио и главы МИД России Сергея Лаврова - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>Переговоры госсекретаря США Марко Рубио и главы МИД России Сергея Лаврова - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074676984_0%3A161%3A3071%3A1888_1920x0_80_0_0_d5275e9d1b98bf0321da8063d525e9f9.jpg&q=75" alt="Переговоры госсекретаря США Марко Рубио и главы МИД России Сергея Лаврова - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>Переговоры госсекретаря США Марко Рубио и главы МИД России Сергея Лаврова - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社迈阿密（美国）电 俄罗斯外交部长拉夫罗夫表示б美国国务卿鲁比奥证实，美国希望与古巴开展政治外交合作。
 
@@ -3250,7 +3220,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/10/1074676984_171:0:2900:2047_1920x0_80_0
 
 二十国集团峰会12月14日至15日在迈阿密举行。俄罗斯外交部长拉夫罗夫率领俄罗斯代表团出席。12月14日，俄罗斯总统普京以视频连线方式参加峰会会议。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/0b/02/1054619064_0:142:900:502_1920x0_80_0_0_f048bb1b4e968d28dd64a717a487b0f7.png?w=1200&ssl=1&quality=75" alt="俄国家杜马通过一项决议呼吁结束对古巴的封锁 - 俄罗斯卫星通讯社, 1920, 11.11.2026"></div><p align="center"><em>俄国家杜马通过一项决议呼吁结束对古巴的封锁 - 俄罗斯卫星通讯社, 1920, 11.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0b%2F02%2F1054619064_0%3A142%3A900%3A502_1920x0_80_0_0_f048bb1b4e968d28dd64a717a487b0f7.png&q=75" alt="俄国家杜马通过一项决议呼吁结束对古巴的封锁 - 俄罗斯卫星通讯社, 1920, 11.11.2026"></div><p align="center"><em>俄国家杜马通过一项决议呼吁结束对古巴的封锁 - 俄罗斯卫星通讯社, 1920, 11.11.2026</em></p>
 
 俄国家杜马通过一项决议呼吁结束对古巴的封锁
 
@@ -3259,6 +3229,58 @@ https://cdn.sputniknews.cn/img/07ea/0c/10/1074676984_171:0:2900:2047_1920x0_80_0
 京公网安备11010502053235号
 
 標籤：国际、俄罗斯、美国、古巴
+
+
+---
+### 俄外长：俄罗斯主张就构建稳固的安全架构进行对话 其中包括乌克兰问题
+
+*2026-12-16 06:02｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261216/1074676557.html
+
+俄外长：俄罗斯主张就构建稳固的安全架构进行对话 其中包括乌克兰问题
+
+俄罗斯卫星通讯社迈阿密电 俄罗斯外交部长拉夫罗夫表示，俄罗斯主张就构建稳固的安全架构进行讨论，包括在乌克兰局势背景下讨论这一议题，目前，围绕这一问题的对话正在进行中。 2026年12月16日, 俄罗斯卫星通讯社
+
+2026-12-16T06:02+0800
+
+https://cdn.sputniknews.cn/img/07ea/09/07/1073112511_0:0:2717:1529_1920x0_80_0_0_e1109566bd242e9092368b3b0eb33c10.jpg
+
+拉夫罗夫在G20峰会结束后举行的记者会上说：“正如总统在昨天的讲话中所言，我们主张探讨，包括在乌克兰危机的背景下，以及将建立可靠、自由、稳定的安全架构作为危机结束后的成果之一。这一安全架构应涵盖这一进程的所有参与方，包括俄罗斯、乌克兰，当然也包括欧洲。” 拉夫罗夫强调，围绕这一议题的对话和讨论正在如火如荼地进行。 拉夫罗夫进一步表示：“未来还有不少讨论要进行。目前，政治学界已经在研究这一问题，而对于现任政治家和官员来说，这也是议程上最重要的问题之一。” G20峰会12月14日-15日在迈阿密举行。拉夫罗夫率领俄罗斯代表团出席。
+
+https://sputniknews.cn/20261216/1074676302.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07ea/09/07/1073112511_0:0:2717:2037_1920x0_80_0_0_9f36c126a5d894e960fb4ad48077e7f0.jpg
+
+© Sputnik / Alexander Vilf
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F07%2F1073112511_0%3A0%3A2717%3A1529_1920x0_80_0_0_e1109566bd242e9092368b3b0eb33c10.jpg&q=75" alt="俄罗斯外交部长拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄罗斯外交部长拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+
+俄罗斯卫星通讯社迈阿密电 俄罗斯外交部长拉夫罗夫表示，俄罗斯主张就构建稳固的安全架构进行讨论，包括在乌克兰局势背景下讨论这一议题，目前，围绕这一问题的对话正在进行中。
+
+在G20峰会结束后举行的记者会上说：“正如总统在昨天的讲话中所言，我们主张探讨，包括在乌克兰危机的背景下，以及将建立可靠、自由、稳定的安全架构作为危机结束后的成果之一。这一安全架构应涵盖这一进程的所有参与方，包括俄罗斯、乌克兰，当然也包括欧洲。”
+
+拉夫罗夫强调，围绕这一议题的对话和讨论正在如火如荼地进行。
+
+拉夫罗夫进一步表示：“未来还有不少讨论要进行。目前，政治学界已经在研究这一问题，而对于现任政治家和官员来说，这也是议程上最重要的问题之一。”
+
+G20峰会12月14日-15日在迈阿密举行。拉夫罗夫率领俄罗斯代表团出席。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074652939_0%3A156%3A1920%3A924_1920x0_80_0_0_cd6c1d59f4142a9d019a3c8c84ca744f.png&q=75" alt="二十国集团领导人将解决冲突视为实现可持续经济增长的前提条件 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>二十国集团领导人将解决冲突视为实现可持续经济增长的前提条件 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+
+二十国集团领导人将解决冲突视为实现可持续经济增长的前提条件
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+標籤：国际、俄罗斯、安全
 
 
 ---
@@ -3290,7 +3312,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/10/1074675516_343:0:3000:1993_1920x0_80_0
 
 © Sputnik / Alexandr Maksimenko
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/10/1074675516_0:0:3000:1688_1920x0_80_0_0_145d696a409fc2bd28d0d295310b6869.jpg?w=1200&ssl=1&quality=75" alt="乌克兰新纳粹分子（资料图片） - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>乌克兰新纳粹分子（资料图片） - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074675516_0%3A0%3A3000%3A1688_1920x0_80_0_0_145d696a409fc2bd28d0d295310b6869.jpg&q=75" alt="乌克兰新纳粹分子（资料图片） - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>乌克兰新纳粹分子（资料图片） - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社迈阿密电 俄罗斯外交部长拉夫罗夫承诺，将向德国总理默茨提供相关材料，以证明泽连斯基政权的纳粹本质。
 
@@ -3298,7 +3320,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/10/1074675516_343:0:3000:1993_1920x0_80_0
 
 二十国集团峰会12月14日至15日在迈阿密举行。俄罗斯外交部长拉夫罗夫率领俄罗斯代表团出席。12月14日，俄罗斯总统普京以视频连线方式参加峰会会议。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102409/27/1024092795_1475:389:3072:1028_1920x0_80_0_0_0d4052a56b219503c3ef2f1e6323aba4.jpg?w=1200&ssl=1&quality=75" alt="德国选择党 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>德国选择党 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102409%2F27%2F1024092795_1475%3A389%3A3072%3A1028_1920x0_80_0_0_0d4052a56b219503c3ef2f1e6323aba4.jpg&q=75" alt="德国选择党 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>德国选择党 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 德国选择党领导人在德国总理默茨在G20峰会发声后指其脱离现实
 
@@ -3340,7 +3362,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/10/1074675157_712:0:3443:2048_1920x0_80_0
 
 12月15日，普京总统出席了M-12“东方”高速公路叶卡捷琳堡至秋明段通车仪式
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/10/1074675157_0:111:3443:2048_1920x0_80_0_0_9495f9be82dd150f4ebf173d4d16d5e7.jpg?w=1200&ssl=1&quality=75" alt="12月15日，普京总统出席了M-12“东方”高速公路叶卡捷琳堡至秋明段通车仪式 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>12月15日，普京总统出席了M-12“东方”高速公路叶卡捷琳堡至秋明段通车仪式 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074675157_0%3A111%3A3443%3A2048_1920x0_80_0_0_9495f9be82dd150f4ebf173d4d16d5e7.jpg&q=75" alt="12月15日，普京总统出席了M-12“东方”高速公路叶卡捷琳堡至秋明段通车仪式 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>12月15日，普京总统出席了M-12“东方”高速公路叶卡捷琳堡至秋明段通车仪式 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科电 俄罗斯总统普京表示，2026年全面，俄罗斯共将铺设、改造公路2.7万公里。
 
@@ -3350,7 +3372,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/10/1074675157_712:0:3443:2048_1920x0_80_0
 
 普京总统说：“今年全年，据初步估计，共将新铺、改造2.7万公里公路，桥梁和跨线桥等一些技术复杂的设施和构筑物也投入了使用，建成有便利的互通立交和绕城公路。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074657816_0:65:3074:1295_1920x0_80_0_0_f540028b1d3d48c54757661336e915c8.jpg?w=1200&ssl=1&quality=75" alt="普京：俄罗斯将继续发展国际运输走廊 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>普京：俄罗斯将继续发展国际运输走廊 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074657816_0%3A65%3A3074%3A1295_1920x0_80_0_0_f540028b1d3d48c54757661336e915c8.jpg&q=75" alt="普京：俄罗斯将继续发展国际运输走廊 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>普京：俄罗斯将继续发展国际运输走廊 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3392,7 +3414,7 @@ https://cdn.sputniknews.cn/img/07e4/0b/0b/1032504063_457:0:3188:2048_1920x0_80_0
 
 俄亚工业家和企业家企业联盟指出俄在东南亚的主要伙伴国
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e4/0b/0b/1032504063_2:0:3643:2048_1920x0_80_0_0_06f386ccd2a12c8962ef116b4ee64d31.jpg?w=1200&ssl=1&quality=75" alt="俄亚工业家和企业家企业联盟指出俄在东南亚的主要伙伴国 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄亚工业家和企业家企业联盟指出俄在东南亚的主要伙伴国 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F0b%2F0b%2F1032504063_2%3A0%3A3643%3A2048_1920x0_80_0_0_06f386ccd2a12c8962ef116b4ee64d31.jpg&q=75" alt="俄亚工业家和企业家企业联盟指出俄在东南亚的主要伙伴国 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄亚工业家和企业家企业联盟指出俄在东南亚的主要伙伴国 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯-亚洲工业家和企业家联盟（RAUIE/RASPP）主席维塔利·曼克维奇对俄罗斯卫星通讯社称，除中国和印度外，俄罗斯还在积极发展与东盟国家的关系，特别是越南、印度尼西亚、泰国、马来西亚和菲律宾。
 
@@ -3406,7 +3428,7 @@ https://cdn.sputniknews.cn/img/07e4/0b/0b/1032504063_457:0:3188:2048_1920x0_80_0
 
 曼克维奇总结道，在东南亚伙伴中，他还提到泰国和马来西亚。据他估算，俄与这两国的贸易额合计在30亿至50亿美元之间。例如，泰国对俄罗斯的能源、化肥及高技术产品感兴趣；菲律宾情况也大致相同。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0c/1074623043_0:156:1920:924_1920x0_80_0_0_725a9ba49b2bc4a7f6e941cf25237c17.jpg?w=1200&ssl=1&quality=75" alt="俄在越南防务展展示“三层盾牌”舰艇防护方案 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄在越南防务展展示“三层盾牌”舰艇防护方案 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0c%2F1074623043_0%3A156%3A1920%3A924_1920x0_80_0_0_725a9ba49b2bc4a7f6e941cf25237c17.jpg&q=75" alt="俄在越南防务展展示“三层盾牌”舰艇防护方案 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄在越南防务展展示“三层盾牌”舰艇防护方案 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 俄在越南防务展展示“三层盾牌”舰艇防护方案
 
@@ -3446,7 +3468,7 @@ https://cdn.sputniknews.cn/img/07ea/0b/0b/1074069324_128:0:896:576_1920x0_80_0_0
 
 战俘, 俄罗斯, 乌克兰, 人道主义行动
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/0b/1074069324_0:0:1024:576_1920x0_80_0_0_8448e0830180cac03634c5600d97f6b1.jpg?w=1200&ssl=1&quality=75" alt="俄人权事务专员： 12月15日至16日将有1000名俄罗斯被俘人员从乌克兰返回 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄人权事务专员： 12月15日至16日将有1000名俄罗斯被俘人员从乌克兰返回 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F0b%2F1074069324_0%3A0%3A1024%3A576_1920x0_80_0_0_8448e0830180cac03634c5600d97f6b1.jpg&q=75" alt="俄人权事务专员： 12月15日至16日将有1000名俄罗斯被俘人员从乌克兰返回 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄人权事务专员： 12月15日至16日将有1000名俄罗斯被俘人员从乌克兰返回 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社新古塔（白俄罗斯）12月15日电 俄罗斯人权事务专员亚娜·兰特拉托娃表示，在12月15日至16日为期两天的交换行动中，将有1000名俄罗斯被俘人员从乌克兰返回
 
@@ -3454,7 +3476,7 @@ https://cdn.sputniknews.cn/img/07ea/0b/0b/1074069324_128:0:896:576_1920x0_80_0_0
 
 此前俄罗斯国防部表示，12月15日，500名俄罗斯军人从基辅政权控制区被接回。作为交换，俄方向乌方移交了500名战俘。此次俄乌大规模被俘人员交换行动将持续两天。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/09/10/1073268897_0:198:3151:1458_1920x0_80_0_0_368a569688422562d2d1972717938c99.jpg?w=1200&ssl=1&quality=75" alt="俄人权事务专员：俄罗斯正计划开展新一轮被俘人员交换 并组织实现家庭团聚的行动 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄人权事务专员：俄罗斯正计划开展新一轮被俘人员交换 并组织实现家庭团聚的行动 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F10%2F1073268897_0%3A198%3A3151%3A1458_1920x0_80_0_0_368a569688422562d2d1972717938c99.jpg&q=75" alt="俄人权事务专员：俄罗斯正计划开展新一轮被俘人员交换 并组织实现家庭团聚的行动 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄人权事务专员：俄罗斯正计划开展新一轮被俘人员交换 并组织实现家庭团聚的行动 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄人权事务专员：俄罗斯计划开展新一轮战俘交换，并推动相关家庭团聚
 
@@ -3496,7 +3518,7 @@ https://cdn.sputniknews.cn/img/07e7/0c/08/1055590198_133:0:2864:2048_1920x0_80_0
 
 普京向北京世界游泳锦标赛上获得奖牌的俄罗斯运动员颁发国家奖章
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/0c/08/1055590198_0:0:3458:1946_1920x0_80_0_0_5a3efb47c9a0d9d411bb4cee50883064.jpg?w=1200&ssl=1&quality=75" alt="普京向北京世界游泳锦标赛上获得奖牌的俄罗斯运动员颁发国家奖章 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>普京向北京世界游泳锦标赛上获得奖牌的俄罗斯运动员颁发国家奖章 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0c%2F08%2F1055590198_0%3A0%3A3458%3A1946_1920x0_80_0_0_5a3efb47c9a0d9d411bb4cee50883064.jpg&q=75" alt="普京向北京世界游泳锦标赛上获得奖牌的俄罗斯运动员颁发国家奖章 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>普京向北京世界游泳锦标赛上获得奖牌的俄罗斯运动员颁发国家奖章 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯总统普京表示，俄罗斯运动员在中国举行的世界游泳锦标赛上取得的成绩令人瞩目。
 
@@ -3508,7 +3530,7 @@ https://cdn.sputniknews.cn/img/07e7/0c/08/1055590198_133:0:2864:2048_1920x0_80_0
 
 共获得16枚奖牌，其中包括3枚金牌、9枚银牌和4枚铜牌，按奖牌总数位列团体总成绩第二。叶戈尔·科尔涅夫包揽3枚金牌，分别来自男子50米蝶泳、男子100米自由泳和男子100米个人混合泳项目。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/04/1074491330_0:0:1025:411_1920x0_80_0_0_67461d1a274c31b756e6930404b306df.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯选手叶戈尔·科尔涅夫 - 俄罗斯卫星通讯社, 1920, 06.12.2026"></div><p align="center"><em>俄罗斯选手叶戈尔·科尔涅夫 - 俄罗斯卫星通讯社, 1920, 06.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F04%2F1074491330_0%3A0%3A1025%3A411_1920x0_80_0_0_67461d1a274c31b756e6930404b306df.jpg&q=75" alt="俄罗斯选手叶戈尔·科尔涅夫 - 俄罗斯卫星通讯社, 1920, 06.12.2026"></div><p align="center"><em>俄罗斯选手叶戈尔·科尔涅夫 - 俄罗斯卫星通讯社, 1920, 06.12.2026</em></p>
 
 俄罗斯选手科尔涅夫获北京短池游泳世锦赛50米自由泳银牌
 
@@ -3526,7 +3548,7 @@ https://cdn.sputniknews.cn/img/07e7/0c/08/1055590198_133:0:2864:2048_1920x0_80_0
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75" alt="俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -3558,13 +3580,13 @@ https://cdn.sputniknews.cn/img/07ea/09/10/1073268897_211:0:2940:2047_1920x0_80_0
 
 俄人权事务专员：俄罗斯正计划开展新一轮被俘人员交换 并组织实现家庭团聚的行动
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/09/10/1073268897_0:274:3151:2047_1920x0_80_0_0_a4e0cf7964e70d1541fc19c3e0eb562f.jpg?w=1200&ssl=1&quality=75" alt="俄人权事务专员：俄罗斯正计划开展新一轮被俘人员交换 并组织实现家庭团聚的行动 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄人权事务专员：俄罗斯正计划开展新一轮被俘人员交换 并组织实现家庭团聚的行动 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F10%2F1073268897_0%3A274%3A3151%3A2047_1920x0_80_0_0_a4e0cf7964e70d1541fc19c3e0eb562f.jpg&q=75" alt="俄人权事务专员：俄罗斯正计划开展新一轮被俘人员交换 并组织实现家庭团聚的行动 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄人权事务专员：俄罗斯正计划开展新一轮被俘人员交换 并组织实现家庭团聚的行动 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社新古塔（白俄罗斯）12月15日电 俄罗斯人权事务专员亚娜·兰特拉托娃表示，俄罗斯计划开展新一轮战俘交换，并推动相关家庭团聚。
 
 在接受卫星通讯社采访时表示：“我们还计划开展其他交换行动，接回平民，并推动家庭团聚。希望这一切很快就能实现。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0a/1d/1073852991_0:148:1024:558_1920x0_80_0_0_d4856edd354cd38afca0d51c984655bb.jpg?w=1200&ssl=1&quality=75" alt="俄人权事务全权代表兰特拉托娃表示，组织安排新的人道主义任务的问题正在讨论当中 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄人权事务全权代表兰特拉托娃表示，组织安排新的人道主义任务的问题正在讨论当中 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F1d%2F1073852991_0%3A148%3A1024%3A558_1920x0_80_0_0_d4856edd354cd38afca0d51c984655bb.jpg&q=75" alt="俄人权事务全权代表兰特拉托娃表示，组织安排新的人道主义任务的问题正在讨论当中 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄人权事务全权代表兰特拉托娃表示，组织安排新的人道主义任务的问题正在讨论当中 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄人权事务专员：俄罗斯和乌克兰在白俄罗斯与乌克兰边境交换被俘军事人员 行动将持续2天
 
@@ -3602,7 +3624,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0f/1074657816_225:0:2954:2047_1920x0_80_0
 
 普京, 运输走廊, 俄罗斯, 国际, 国际关系, 经贸
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074657816_0:0:3074:1730_1920x0_80_0_0_6fcaed89e8efba21465cafaa2db80cdd.jpg?w=1200&ssl=1&quality=75" alt="普京：俄罗斯将继续发展国际运输走廊 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>普京：俄罗斯将继续发展国际运输走廊 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074657816_0%3A0%3A3074%3A1730_1920x0_80_0_0_6fcaed89e8efba21465cafaa2db80cdd.jpg&q=75" alt="普京：俄罗斯将继续发展国际运输走廊 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>普京：俄罗斯将继续发展国际运输走廊 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯总统普京表示，俄罗斯将继续发展国际运输走廊，提高其通行能力。
 
@@ -3610,7 +3632,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0f/1074657816_225:0:2954:2047_1920x0_80_0
 
 12月15日，总统通过视频连线方式出席了M-12“东方”高速公路叶卡捷琳堡至秋明段通车仪式。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074657214_0:185:1618:832_1920x0_80_0_0_1f663625968ade6a3946ce615f6989bd.jpg?w=1200&ssl=1&quality=75" alt="俄总统新闻秘书：克宫对普京在G20峰会上发表讲话感到满意 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄总统新闻秘书：克宫对普京在G20峰会上发表讲话感到满意 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074657214_0%3A185%3A1618%3A832_1920x0_80_0_0_1f663625968ade6a3946ce615f6989bd.jpg&q=75" alt="俄总统新闻秘书：克宫对普京在G20峰会上发表讲话感到满意 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄总统新闻秘书：克宫对普京在G20峰会上发表讲话感到满意 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄总统新闻秘书：克宫对普京在G20峰会上发表讲话感到满意
 
@@ -3646,7 +3668,7 @@ MIA „Rossiya Segodnya“
 
 https://cdn.sputniknews.cn/img/07e7/0c/06/1055526696_258:0:1618:1020_1920x0_80_0_0_7452728c972c3692236ff7fe61cd474e.png
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/0c/06/1055526696_32:0:1845:1020_1920x0_80_0_0_2fef393fd895eb359be5ba8c038b5aef.png?w=1200&ssl=1&quality=75" alt="俄罗斯今年以来农产品出口增长9% - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄罗斯今年以来农产品出口增长9% - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F0c%2F06%2F1055526696_32%3A0%3A1845%3A1020_1920x0_80_0_0_2fef393fd895eb359be5ba8c038b5aef.png&q=75" alt="俄罗斯今年以来农产品出口增长9% - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄罗斯今年以来农产品出口增长9% - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯农业部下属“农业出口”联邦中心负责人伊利亚·伊柳申表示，今年以来俄罗斯农工综合体产品出口按金额计增长了9%。
 
@@ -3656,7 +3678,7 @@ https://cdn.sputniknews.cn/img/07e7/0c/06/1055526696_258:0:1618:1020_1920x0_80_0
 
 据他介绍，今年俄罗斯农产品的最大进口国是中国、哈萨克斯坦、白俄罗斯、土耳其和伊朗。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/08/0c/1034261137_0:439:3193:1716_1920x0_80_0_0_46118efd7cf4b6be5965c708f598f8cd.jpg?w=1200&ssl=1&quality=75" alt="俄亚工业家企业家联盟主席：中国对俄肉类和酸奶需求增长 - 俄罗斯卫星通讯社, 1920, 31.10.2026"></div><p align="center"><em>俄亚工业家企业家联盟主席：中国对俄肉类和酸奶需求增长 - 俄罗斯卫星通讯社, 1920, 31.10.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F08%2F0c%2F1034261137_0%3A439%3A3193%3A1716_1920x0_80_0_0_46118efd7cf4b6be5965c708f598f8cd.jpg&q=75" alt="俄亚工业家企业家联盟主席：中国对俄肉类和酸奶需求增长 - 俄罗斯卫星通讯社, 1920, 31.10.2026"></div><p align="center"><em>俄亚工业家企业家联盟主席：中国对俄肉类和酸奶需求增长 - 俄罗斯卫星通讯社, 1920, 31.10.2026</em></p>
 
 俄亚工业家企业家联盟主席：中国对俄肉类和酸奶需求增长
 
@@ -3674,7 +3696,7 @@ https://cdn.sputniknews.cn/img/07e7/0c/06/1055526696_258:0:1618:1020_1920x0_80_0
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75" alt="俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -3702,13 +3724,13 @@ https://cdn.sputniknews.cn/img/07e6/02/1c/1039616981_214:0:2945:2048_1920x0_80_0
 
 © Sputnik / Alexander Kryazhev
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/02/1c/1039616981_0:1:3310:1862_1920x0_80_0_0_3aa7a28e49761656b29a65c0208c04bd.jpg?w=1200&ssl=1&quality=75" alt="俄乌人权事务代表在会谈中讨论失踪人员名单 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄乌人权事务代表在会谈中讨论失踪人员名单 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F02%2F1c%2F1039616981_0%3A1%3A3310%3A1862_1920x0_80_0_0_3aa7a28e49761656b29a65c0208c04bd.jpg&q=75" alt="俄乌人权事务代表在会谈中讨论失踪人员名单 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄乌人权事务代表在会谈中讨论失踪人员名单 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社新古塔（白俄罗斯）12月15日电 俄罗斯联邦人权事务全权代表兰特拉托娃表示，自己在与乌克兰最高拉达人权事务专员卢比涅茨的会谈中讨论了失踪人员名单以及一同探视战俘问题。
 
 兰特拉托娃对媒体说：“一如既往，我们讨论了工作中的当前问题。一是核实失踪人员名单，二是双方共同探视的问题。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/09/16/1044175585_0:484:1000:884_1920x0_80_0_0_8e682996f1cb8fe6fc3ac57cf3affcd6.png?w=1200&ssl=1&quality=75" alt="俄国防部表示，俄罗斯与乌克兰交换了被俘军事人员，双方各移交500人 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄国防部表示，俄罗斯与乌克兰交换了被俘军事人员，双方各移交500人 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F09%2F16%2F1044175585_0%3A484%3A1000%3A884_1920x0_80_0_0_8e682996f1cb8fe6fc3ac57cf3affcd6.png&q=75" alt="俄国防部表示，俄罗斯与乌克兰交换了被俘军事人员，双方各移交500人 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄国防部表示，俄罗斯与乌克兰交换了被俘军事人员，双方各移交500人 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄国防部：俄乌按“500对500”交换战俘
 
@@ -3736,7 +3758,7 @@ https://sputniknews.cn/20261215/1074671952.html
 
 2026-12-16T00:12+0800
 
-https://cdn.sputniknews.cn/img/07ea/02/04/1069613820_0:35:1024:611_1920x0_80_0_0_3499725fc91b5563351018c4850018d3.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/02/04/1069613820_0:35:1024:611_1920x0_80_0_0_a20c72e46cd1edef08f59676b39d99d2.jpg
 
 俄外交部指出，双方还就一系列国际问题交换了意见。 俄罗斯联邦安全会议秘书谢尔盖•绍伊古12月8日表示，俄罗斯将与蒙古的合作视为亚洲政策的优先事项之一。
 
@@ -3746,13 +3768,13 @@ feedback.cn@sputniknews.com
 
 MIA „Rossiya Segodnya“
 
-https://cdn.sputniknews.cn/img/07ea/02/04/1069613820_82:0:943:646_1920x0_80_0_0_30abc3d91c625d09a9c1be2a9ae0f48c.jpg.webp
+https://cdn.sputniknews.cn/img/07ea/02/04/1069613820_82:0:943:646_1920x0_80_0_0_57d95680e26a7d924b3b9b9d49dc8a26.jpg
 
 俄罗斯, 蒙古, 蒙古国, 国际, 国际关系, 战略伙伴关系, 伙伴关系
 
 © Sputnik / Natalia Seliverstova
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069613820_0:35:1024:611_1920x0_80_0_0_3499725fc91b5563351018c4850018d3.jpg.webp?w=1200&ssl=1&quality=75" alt="俄外交部：俄罗斯与蒙古国讨论战略伙伴关系发展 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄外交部：俄罗斯与蒙古国讨论战略伙伴关系发展 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069613820_0%3A35%3A1024%3A611_1920x0_80_0_0_a20c72e46cd1edef08f59676b39d99d2.jpg&q=75" alt="俄外交部：俄罗斯与蒙古国讨论战略伙伴关系发展 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄外交部：俄罗斯与蒙古国讨论战略伙伴关系发展 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯外交部表示，俄罗斯副外长安德烈•鲁坚科与蒙古国副外长贡布苏伦•阿马尔图夫申讨论了俄蒙两国全面战略伙伴关系的现状和发展前景。
 
@@ -3760,7 +3782,7 @@ https://cdn.sputniknews.cn/img/07ea/02/04/1069613820_82:0:943:646_1920x0_80_0_0_
 
 俄罗斯联邦安全会议秘书谢尔盖•绍伊古12月8日表示，俄罗斯将与的合作视为亚洲政策的优先事项之一。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/09/1074545745_0:142:600:382_1920x0_80_0_0_ed029b42bbd171609a5c713ab23998ec.png.webp?w=1200&ssl=1&quality=75" alt="中俄蒙举行安全事务高级代表会晤 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>中俄蒙举行安全事务高级代表会晤 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F09%2F1074545745_0%3A142%3A600%3A382_1920x0_80_0_0_3e46fd9e1c2aa9a7e154017e9ea26ba3.png&q=75" alt="中俄蒙举行安全事务高级代表会晤 - 俄罗斯卫星通讯社, 1920, 09.12.2026"></div><p align="center"><em>中俄蒙举行安全事务高级代表会晤 - 俄罗斯卫星通讯社, 1920, 09.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3802,7 +3824,7 @@ https://cdn.sputniknews.cn/img/07e6/04/09/1040586576_116:0:885:577_1920x0_80_0_0
 
 国家支持使俄罗斯北极地区吸引了766个投资项目，投资总额达1.75万亿卢布
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e6/04/09/1040586576_0:7:1000:570_1920x0_80_0_0_5e83a50681935d785f4041f7e230efdc.jpg?w=1200&ssl=1&quality=75" alt="国家支持使俄罗斯北极地区吸引了766个投资项目，投资总额达1.75万亿卢布 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>国家支持使俄罗斯北极地区吸引了766个投资项目，投资总额达1.75万亿卢布 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F04%2F09%2F1040586576_0%3A7%3A1000%3A570_1920x0_80_0_0_5e83a50681935d785f4041f7e230efdc.jpg&q=75" alt="国家支持使俄罗斯北极地区吸引了766个投资项目，投资总额达1.75万亿卢布 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>国家支持使俄罗斯北极地区吸引了766个投资项目，投资总额达1.75万亿卢布 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯远东和北极发展集团董事总经理沙拉富季诺夫表示，俄远东地区和北极地区正在实现大约95个外国投资参与的项目，其中主要是中国公司的投资，其投资总额已经超过880亿元，并且还在不断增长。
 
@@ -3812,7 +3834,7 @@ https://cdn.sputniknews.cn/img/07e6/04/09/1040586576_116:0:885:577_1920x0_80_0_0
 
 沙拉富季诺夫指出，远东和北极地区包括俄罗斯的19个联邦主体，占全国领土的55%，俄中大部分国界线经过远东地区。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/09/03/1073066137_0:45:1024:455_1920x0_80_0_0_9fd2d1e70fe60bd59b637f5fe1bd8763.jpg?w=1200&ssl=1&quality=75" alt="丁薛祥 - 俄罗斯卫星通讯社, 1920, 07.09.2026"></div><p align="center"><em>丁薛祥 - 俄罗斯卫星通讯社, 1920, 07.09.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F03%2F1073066137_0%3A45%3A1024%3A455_1920x0_80_0_0_9fd2d1e70fe60bd59b637f5fe1bd8763.jpg&q=75" alt="丁薛祥 - 俄罗斯卫星通讯社, 1920, 07.09.2026"></div><p align="center"><em>丁薛祥 - 俄罗斯卫星通讯社, 1920, 07.09.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -3852,7 +3874,7 @@ https://cdn.sputniknews.cn/img/102548/58/1025485870_51:0:968:688_1920x0_80_0_0_8
 
 联盟动画电影制片厂董事会主席尤利安娜·斯拉谢娃
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102548/58/1025485870_0:0:1000:563_1920x0_80_0_0_d9259ea1b4530c95f23b445d96086276.jpg?w=1200&ssl=1&quality=75" alt="联盟动画电影制片厂董事会主席尤利安娜·斯拉谢娃 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>联盟动画电影制片厂董事会主席尤利安娜·斯拉谢娃 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102548%2F58%2F1025485870_0%3A0%3A1000%3A563_1920x0_80_0_0_d9259ea1b4530c95f23b445d96086276.jpg&q=75" alt="联盟动画电影制片厂董事会主席尤利安娜·斯拉谢娃 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>联盟动画电影制片厂董事会主席尤利安娜·斯拉谢娃 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯联盟动画电影制片厂对卫星通讯社表示，联盟动画电影制片厂在莫斯科国际创意产业周期间与多家中国公司签署了合作备忘录。
 
@@ -3864,7 +3886,7 @@ https://cdn.sputniknews.cn/img/102548/58/1025485870_51:0:968:688_1920x0_80_0_0_8
 
 消息还指出，计划与中国山西光灵世纪文化传媒有限公司围绕系列动画片《冠军》、《酷奇小队》发展对话。这两个项目情节紧凑、幽默和冒险，包含有友谊、互助、团队合作和努力实现标等永恒主题。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/03/18/1033333589_0:437:3072:1666_1920x0_80_0_0_624923db8744040652d92abb464ea468.jpg?w=1200&ssl=1&quality=75" alt="俄联盟动画电影制片厂将与中国中央广播电视总台进行合作 - 俄罗斯卫星通讯社, 1920, 27.02.2025"></div><p align="center"><em>俄联盟动画电影制片厂将与中国中央广播电视总台进行合作 - 俄罗斯卫星通讯社, 1920, 27.02.2025</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F03%2F18%2F1033333589_0%3A437%3A3072%3A1666_1920x0_80_0_0_624923db8744040652d92abb464ea468.jpg&q=75" alt="俄联盟动画电影制片厂将与中国中央广播电视总台进行合作 - 俄罗斯卫星通讯社, 1920, 27.02.2025"></div><p align="center"><em>俄联盟动画电影制片厂将与中国中央广播电视总台进行合作 - 俄罗斯卫星通讯社, 1920, 27.02.2025</em></p>
 
 俄联盟动画电影制片厂将与中国中央广播电视总台进行合作
 
@@ -3904,7 +3926,7 @@ https://cdn.sputniknews.cn/img/07ea/05/05/1071097992_7:0:2738:2048_1920x0_80_0_0
 
 © Sputnik / Anna Ratkoglo
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/05/05/1071097992_0:353:2939:2006_1920x0_80_0_0_2e70dec84e42de7720b3373404def1c7.jpg?w=1200&ssl=1&quality=75" alt="俄旅游运营商协会：今年俄赴华旅游需求增长近50% - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄旅游运营商协会：今年俄赴华旅游需求增长近50% - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F05%2F1071097992_0%3A353%3A2939%3A2006_1920x0_80_0_0_2e70dec84e42de7720b3373404def1c7.jpg&q=75" alt="俄旅游运营商协会：今年俄赴华旅游需求增长近50% - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄旅游运营商协会：今年俄赴华旅游需求增长近50% - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯旅游运营商协会副主席、Russian Express旅行社社长塔拉斯·科比夏诺夫表示，2026年俄罗斯游客赴华旅游需求增长48%。
 
@@ -3912,7 +3934,7 @@ https://cdn.sputniknews.cn/img/07ea/05/05/1071097992_7:0:2738:2048_1920x0_80_0_0
 
 他强调，预计2026年全年出境旅游客流增幅将在3%至4%之间。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/09/1074007040_0:167:2048:986_1920x0_80_0_0_b4eaea7a99d7e6e00d1b429c96562378.jpg?w=1200&ssl=1&quality=75" alt="上海 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>上海 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F09%2F1074007040_0%3A167%3A2048%3A986_1920x0_80_0_0_b4eaea7a99d7e6e00d1b429c96562378.jpg&q=75" alt="上海 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>上海 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 俄旅游运营商协会：2027年俄将推出赴华旅游新路线
 
@@ -3952,7 +3974,7 @@ https://cdn.sputniknews.cn/img/07e4/0a/0e/1032314064_147:0:1964:1363_1920x0_80_0
 
 Hong Kong Early Morning
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e4/0a/0e/1032314064_0:211:2048:1363_1920x0_80_0_0_b134018297587cd5c447bbbd439dfca0.jpg?w=1200&ssl=1&quality=75" alt="香港 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>香港 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F0a%2F0e%2F1032314064_0%3A211%3A2048%3A1363_1920x0_80_0_0_b134018297587cd5c447bbbd439dfca0.jpg&q=75" alt="香港 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>香港 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科电 据俄罗斯旅游运营商协会消息，2026年前10个月，俄罗斯赴中国香港游客量同比增长69%，创下纪录。
 
@@ -3966,7 +3988,7 @@ Hong Kong Early Morning
 
 此前，俄罗斯旅游运营商协会执行董事玛雅∙洛米泽向卫星通讯社表示，2026年上半年，俄罗斯赴华旅游人数同比增长55.6%，达到160万人次。根据俄罗斯旅游运营商协会的预测，2026年，俄罗斯游客赴华旅游出行次数将增长40%—50%，将达到约315万人次。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/101838/09/1018380944_0:86:3000:1286_1920x0_80_0_0_7f6fa91be9e2cb42b97f59fafacb3584.jpg?w=1200&ssl=1&quality=75" alt="俄旅游运营商协会：推出面向俄罗斯游客的香港游新品 - 俄罗斯卫星通讯社, 1920, 23.09.2025"></div><p align="center"><em>俄旅游运营商协会：推出面向俄罗斯游客的香港游新品 - 俄罗斯卫星通讯社, 1920, 23.09.2025</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101838%2F09%2F1018380944_0%3A86%3A3000%3A1286_1920x0_80_0_0_7f6fa91be9e2cb42b97f59fafacb3584.jpg&q=75" alt="俄旅游运营商协会：推出面向俄罗斯游客的香港游新品 - 俄罗斯卫星通讯社, 1920, 23.09.2025"></div><p align="center"><em>俄旅游运营商协会：推出面向俄罗斯游客的香港游新品 - 俄罗斯卫星通讯社, 1920, 23.09.2025</em></p>
 
 俄旅游运营商协会：推出面向俄罗斯游客的香港游新品
 
@@ -4008,7 +4030,7 @@ https://cdn.sputniknews.cn/img/07e8/04/03/1058148853_201:0:2932:2048_1920x0_80_0
 
 © Sputnik / Alexey Filippov
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/04/03/1058148853_592:542:2745:1753_1920x0_80_0_0_52110bcdfdd439a45ec96e37b207c3ae.jpg?w=1200&ssl=1&quality=75" alt="俄汽车市场分析机构：前11个月中国品牌汽车在俄市场份额接近70% - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄汽车市场分析机构：前11个月中国品牌汽车在俄市场份额接近70% - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F04%2F03%2F1058148853_592%3A542%3A2745%3A1753_1920x0_80_0_0_52110bcdfdd439a45ec96e37b207c3ae.jpg&q=75" alt="俄汽车市场分析机构：前11个月中国品牌汽车在俄市场份额接近70% - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄汽车市场分析机构：前11个月中国品牌汽车在俄市场份额接近70% - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科日电 据俄罗斯汽车市场分析机构“机动车统计网”消息，2026年前11个月，中国品牌汽车在俄罗斯新乘用车销量中的占比接近70%。
 
@@ -4018,7 +4040,7 @@ https://cdn.sputniknews.cn/img/07e8/04/03/1058148853_201:0:2932:2048_1920x0_80_0
 
 此外，在组装的全球品牌（德国、日本及其他国家）汽车超过11万辆（占9.1%）。紧随其后的是基于吉利打造的由中国和白俄罗斯合资生产的Belgee汽车，共售出5.55万辆，占市场份额的4.6%。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/08/01/1066656851_0:357:3335:1691_1920x0_80_0_0_c2ef995a491dfc00c5eb7caaef107b88.jpg?w=1200&ssl=1&quality=75" alt="今年八月中国在俄新乘用车进口总量中占比72.5% - 俄罗斯卫星通讯社, 1920, 08.09.2026"></div><p align="center"><em>今年八月中国在俄新乘用车进口总量中占比72.5% - 俄罗斯卫星通讯社, 1920, 08.09.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F01%2F1066656851_0%3A357%3A3335%3A1691_1920x0_80_0_0_c2ef995a491dfc00c5eb7caaef107b88.jpg&q=75" alt="今年八月中国在俄新乘用车进口总量中占比72.5% - 俄罗斯卫星通讯社, 1920, 08.09.2026"></div><p align="center"><em>今年八月中国在俄新乘用车进口总量中占比72.5% - 俄罗斯卫星通讯社, 1920, 08.09.2026</em></p>
 
 今年八月中国在俄新乘用车进口总量中占比72.5%
 
@@ -4062,7 +4084,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0f/1074659660_22:0:2753:2048_1920x0_80_0_
 
 俄罗斯中国友好协会副主席、经贸合作促进与企业家委员会主席谢尔盖·萨纳科耶夫
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074659660_0:0:2753:1549_1920x0_80_0_0_448078470ddb74c3ea8aa21164aaadee.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯中国友好协会副主席、经贸合作促进与企业家委员会主席谢尔盖·萨纳科耶夫 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄罗斯中国友好协会副主席、经贸合作促进与企业家委员会主席谢尔盖·萨纳科耶夫 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074659660_0%3A0%3A2753%3A1549_1920x0_80_0_0_448078470ddb74c3ea8aa21164aaadee.jpg&q=75" alt="俄罗斯中国友好协会副主席、经贸合作促进与企业家委员会主席谢尔盖·萨纳科耶夫 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>俄罗斯中国友好协会副主席、经贸合作促进与企业家委员会主席谢尔盖·萨纳科耶夫 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科电 俄罗斯中国友好协会副主席、经贸合作促进与企业家委员会主席谢尔盖·萨纳科耶夫向卫星通讯社表示，正在创建的“红色友谊”生态系统不仅将汇集俄罗斯和中国的企业家，还将汇聚两国的科学界、文化界、体育界人士，以及大学生和中小学生。
 
@@ -4076,7 +4098,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0f/1074659660_22:0:2753:2048_1920x0_80_0_
 
 萨纳科耶夫总结说：“为此，俄罗斯中国友好协会倡议建立一个名为‘红色友谊’的生态系统。其核心是，在双边互动的各个层面建立建设性、互信的关系。诚信、责任和相互支持是这一新生态系统的基础。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/101933/15/1019331515_0:0:1000:401_1920x0_80_0_0_33047856ed6ddae9adf4391d65b82f39.jpg?w=1200&ssl=1&quality=75" alt="中俄国旗 - 俄罗斯卫星通讯社, 1920, 02.10.2026"></div><p align="center"><em>中俄国旗 - 俄罗斯卫星通讯社, 1920, 02.10.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101933%2F15%2F1019331515_0%3A0%3A1000%3A401_1920x0_80_0_0_33047856ed6ddae9adf4391d65b82f39.jpg&q=75" alt="中俄国旗 - 俄罗斯卫星通讯社, 1920, 02.10.2026"></div><p align="center"><em>中俄国旗 - 俄罗斯卫星通讯社, 1920, 02.10.2026</em></p>
 
 俄中建交77周年：莫斯科与北京的友谊历经重重考验，日益牢固
 
@@ -4118,7 +4140,7 @@ https://cdn.sputniknews.cn/img/07e5/0c/14/1035000224_174:0:2905:2048_1920x0_80_0
 
 © Sputnik / Aleksandr Melnikov
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e5/0c/14/1035000224_0:158:3079:1890_1920x0_80_0_0_0f8506b1247a4613dd5d8e715819da6b.jpg?w=1200&ssl=1&quality=75" alt="俄技术集团：苏-75样机近期首飞 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄技术集团：苏-75样机近期首飞 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F14%2F1035000224_0%3A158%3A3079%3A1890_1920x0_80_0_0_0f8506b1247a4613dd5d8e715819da6b.jpg&q=75" alt="俄技术集团：苏-75样机近期首飞 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>俄技术集团：苏-75样机近期首飞 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
 
 俄罗斯卫星通讯社珠海12月14日电 俄罗斯国家技术集团总经理谢尔盖·切梅佐夫向卫星通讯社表示，第五代新型单发战斗机苏-75“绝杀”样机的首飞将在近期举行。
 
@@ -4132,7 +4154,7 @@ https://cdn.sputniknews.cn/img/07e5/0c/14/1035000224_174:0:2905:2048_1920x0_80_0
 
 2026年中国国际航空航天博览会于12月7日至13日在中国珠海举行。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0b/15/1068499447_0:104:1280:616_1920x0_80_0_0_1ad47d3497060ef5df3fe4848affe0a2.png?w=1200&ssl=1&quality=75" alt="俄罗斯单发五代机苏-75 参数全面曝光 - 俄罗斯卫星通讯社, 1920, 21.11.2025"></div><p align="center"><em>俄罗斯单发五代机苏-75 参数全面曝光 - 俄罗斯卫星通讯社, 1920, 21.11.2025</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F15%2F1068499447_0%3A104%3A1280%3A616_1920x0_80_0_0_1ad47d3497060ef5df3fe4848affe0a2.png&q=75" alt="俄罗斯单发五代机苏-75 参数全面曝光 - 俄罗斯卫星通讯社, 1920, 21.11.2025"></div><p align="center"><em>俄罗斯单发五代机苏-75 参数全面曝光 - 俄罗斯卫星通讯社, 1920, 21.11.2025</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4170,7 +4192,7 @@ https://cdn.sputniknews.cn/img/102560/74/1025607471_281:0:4725:3333_1920x0_80_0_
 
 © AP Photo / Mark Schiefelbein
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102560/74/1025607471_0:0:5000:2813_1920x0_80_0_0_426a8c1ce08e7f4cf27a0dbda5f0160e.jpg?w=1200&ssl=1&quality=75" alt="北京俄罗斯文化中心：超300名中国公民参加“金钥匙”全国俄语语言文化知识大赛 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>北京俄罗斯文化中心：超300名中国公民参加“金钥匙”全国俄语语言文化知识大赛 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102560%2F74%2F1025607471_0%3A0%3A5000%3A2813_1920x0_80_0_0_426a8c1ce08e7f4cf27a0dbda5f0160e.jpg&q=75" alt="北京俄罗斯文化中心：超300名中国公民参加“金钥匙”全国俄语语言文化知识大赛 - 俄罗斯卫星通讯社, 1920, 13.12.2026"></div><p align="center"><em>北京俄罗斯文化中心：超300名中国公民参加“金钥匙”全国俄语语言文化知识大赛 - 俄罗斯卫星通讯社, 1920, 13.12.2026</em></p>
 
 俄罗斯卫星通讯社北京12月13日电 北京俄罗斯文化中心对俄罗斯卫星通讯社表示，315名中国公民参加了“金钥匙”全国俄语语言文化知识大赛。
 
@@ -4180,7 +4202,7 @@ https://cdn.sputniknews.cn/img/102560/74/1025607471_281:0:4725:3333_1920x0_80_0_
 
 北京俄罗斯文化中心发布消息说：“‘金钥匙’大赛再次印证了其作为在华推广俄语和文化领域最重要活动之一的地位，而晚会则成为友谊和跨文化对话的真正庆典。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0c/0f/1068894388_0:410:3070:1638_1920x0_80_0_0_13386ca3570c2f34d1997ec9f204a108.jpg?w=1200&ssl=1&quality=75" alt="В Пекине состоялся финал Всекитайского конкурса русского языка и культуры Золотой ключ - 俄罗斯卫星通讯社, 1920, 15.12.2025"></div><p align="center"><em>В Пекине состоялся финал Всекитайского конкурса русского языка и культуры Золотой ключ - 俄罗斯卫星通讯社, 1920, 15.12.2025</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F0f%2F1068894388_0%3A410%3A3070%3A1638_1920x0_80_0_0_13386ca3570c2f34d1997ec9f204a108.jpg&q=75" alt="В Пекине состоялся финал Всекитайского конкурса русского языка и культуры Золотой ключ - 俄罗斯卫星通讯社, 1920, 15.12.2025"></div><p align="center"><em>В Пекине состоялся финал Всекитайского конкурса русского языка и культуры Золотой ключ - 俄罗斯卫星通讯社, 1920, 15.12.2025</em></p>
 
 “金钥匙”全国俄语语言文化知识大赛决赛在京举行
 
@@ -4222,13 +4244,13 @@ https://cdn.sputniknews.cn/img/102870/35/1028703582_62:0:938:657_1920x0_80_0_0_5
 
 俄罗斯国家技术集团总裁谢尔盖·切梅佐夫（资料图片）
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102870/35/1028703582_0:47:1000:610_1920x0_80_0_0_9eefbf7256f1a30b58b8f77992de52cd.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯国家技术集团总裁谢尔盖·切梅佐夫（资料图片） - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄罗斯国家技术集团总裁谢尔盖·切梅佐夫（资料图片） - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102870%2F35%2F1028703582_0%3A47%3A1000%3A610_1920x0_80_0_0_9eefbf7256f1a30b58b8f77992de52cd.jpg&q=75" alt="俄罗斯国家技术集团总裁谢尔盖·切梅佐夫（资料图片） - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄罗斯国家技术集团总裁谢尔盖·切梅佐夫（资料图片） - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 俄罗斯国家技术集团首席执行官谢尔盖·切梅佐夫对俄罗斯卫星通讯社表示，集团旗下企业正在生产数十种无人机并不断扩大生产范围，同时还引入自主控制技术和应用人工智能。
 
 在接受俄罗斯卫星通讯社采访时表示：“俄罗斯国家技术集团生产数十种航空系统的无人机，而且数量还在不断增加。集团旗下企业目前正致力于扩大生产范围，开发自主控制技术和应用人工智能。”切梅佐夫还透露，此次在中国举办的珠海航展上展出了结合了无人机和巡航导弹功能的“丹-T”巡飞弹。此外，在珠海航展上展出的还有苏-57E第五代多用途战斗机、“棋盘”（Checkmate）轻型战术飞机以及可携带各种弹头或航空炸弹的S-71系列无人作战平台的三种无人机。中国国际航空航天博览会于12月7日至13日在中国珠海举行。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/0a/18/1068052610_0:410:3072:1639_1920x0_80_0_0_0261599c80d8caba5941701ec9d48fd8.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯直升机控股公司：扩大在亚太直升机市场的存在 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>俄罗斯直升机控股公司：扩大在亚太直升机市场的存在 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0a%2F18%2F1068052610_0%3A410%3A3072%3A1639_1920x0_80_0_0_0261599c80d8caba5941701ec9d48fd8.jpg&q=75" alt="俄罗斯直升机控股公司：扩大在亚太直升机市场的存在 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>俄罗斯直升机控股公司：扩大在亚太直升机市场的存在 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 俄罗斯直升机控股公司：扩大在亚太直升机市场的存在
 
@@ -4270,7 +4292,7 @@ https://cdn.sputniknews.cn/img/102921/87/1029218725_140:0:861:541_1920x0_80_0_0_
 
 俄巴什基尔共和国启动经铁路对华供应农产品
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102921/87/1029218725_20:0:982:541_1920x0_80_0_0_afb6846fd1d2800ec8e67521c75f771a.jpg?w=1200&ssl=1&quality=75" alt="俄巴什基尔共和国启动经铁路对华供应农产品 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄巴什基尔共和国启动经铁路对华供应农产品 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102921%2F87%2F1029218725_20%3A0%3A982%3A541_1920x0_80_0_0_afb6846fd1d2800ec8e67521c75f771a.jpg&q=75" alt="俄巴什基尔共和国启动经铁路对华供应农产品 - 俄罗斯卫星通讯社, 1920, 12.12.2026"></div><p align="center"><em>俄巴什基尔共和国启动经铁路对华供应农产品 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月11日电 据俄罗斯《生意人报》报道，俄罗斯巴什基尔共和国已启动经南乌拉尔铁路直发对华农产品供应。
 
@@ -4280,7 +4302,7 @@ https://cdn.sputniknews.cn/img/102921/87/1029218725_140:0:861:541_1920x0_80_0_0_
 
 该码头既可处理单个集装箱，也可处理长达76节车厢的集装箱列车。集装箱规格为20英尺和40英尺，最大净重可达40吨。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/10/1072345715_0:410:3072:1639_1920x0_80_0_0_66f9aa3f352ee3ef93d437320feb0621.jpg?w=1200&ssl=1&quality=75" alt="中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F10%2F1072345715_0%3A410%3A3072%3A1639_1920x0_80_0_0_66f9aa3f352ee3ef93d437320feb0621.jpg&q=75" alt="中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办
 
@@ -4320,7 +4342,7 @@ https://cdn.sputniknews.cn/img/07e8/09/0d/1061554928_117:0:2849:2048_1920x0_80_0
 
 © Sputnik / Vladimir Astapkovich
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/09/0d/1061554928_0:80:3130:1842_1920x0_80_0_0_28979350efbc601f62756e6483ac1655.jpg?w=1200&ssl=1&quality=75" alt="俄副总理：俄中跨境索道口岸将于2027年开放 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>俄副总理：俄中跨境索道口岸将于2027年开放 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F09%2F0d%2F1061554928_0%3A80%3A3130%3A1842_1920x0_80_0_0_28979350efbc601f62756e6483ac1655.jpg&q=75" alt="俄副总理：俄中跨境索道口岸将于2027年开放 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>俄副总理：俄中跨境索道口岸将于2027年开放 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 俄罗斯副总理安德烈·尼基京在口岸建设工作会议上表示，俄中跨境索道项目中的布拉戈维申斯克口岸计划于2027年开放。
 
@@ -4328,7 +4350,7 @@ https://cdn.sputniknews.cn/img/07e8/09/0d/1061554928_117:0:2849:2048_1920x0_80_0
 
 此外，正在建设一座总面积达2.6万平方米的四层旅客候乘大楼。 该航站楼内将设有索道站、站台、边境检查站、免税店、餐厅以及商业和娱乐设施。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/09/0d/1061556094_0:413:3055:1635_1920x0_80_0_0_2654a11d61818b0b81c9cadc3cf64d72.jpg?w=1200&ssl=1&quality=75" alt="中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工 - 俄罗斯卫星通讯社, 1920, 29.08.2026"></div><p align="center"><em>中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工 - 俄罗斯卫星通讯社, 1920, 29.08.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F09%2F0d%2F1061556094_0%3A413%3A3055%3A1635_1920x0_80_0_0_2654a11d61818b0b81c9cadc3cf64d72.jpg&q=75" alt="中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工 - 俄罗斯卫星通讯社, 1920, 29.08.2026"></div><p align="center"><em>中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工 - 俄罗斯卫星通讯社, 1920, 29.08.2026</em></p>
 
 中国驻符拉迪沃斯托克总领事：俄中跨境索道预计年底前竣工
 
@@ -4368,7 +4390,7 @@ https://cdn.sputniknews.cn/img/102994/04/1029940494_56:0:945:667_1920x0_80_0_0_2
 
 Container-refrigerator
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102994/04/1029940494_0:52:1000:615_1920x0_80_0_0_51a1110131fcd1b06149320fd431fabb.jpg?w=1200&ssl=1&quality=75" alt="俄远东航运集团开通从中国成都发往俄卡卢加州的拼箱货物运输 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>俄远东航运集团开通从中国成都发往俄卡卢加州的拼箱货物运输 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102994%2F04%2F1029940494_0%3A52%3A1000%3A615_1920x0_80_0_0_51a1110131fcd1b06149320fd431fabb.jpg&q=75" alt="俄远东航运集团开通从中国成都发往俄卡卢加州的拼箱货物运输 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>俄远东航运集团开通从中国成都发往俄卡卢加州的拼箱货物运输 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月11日电 俄罗斯远东航运集团（Fesco）表示，该集团开通从中国成都市向俄罗斯卡卢加州沃尔西诺物流中心运输拼箱货物的服务。
 
@@ -4380,7 +4402,7 @@ Container-refrigerator
 
 俄罗斯远东航运集团（Fesco）是俄罗斯最大的运输物流公司之一，拥有港口、铁路和综合物流业务领域的资产。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/10/1072345715_0:410:3072:1639_1920x0_80_0_0_66f9aa3f352ee3ef93d437320feb0621.jpg?w=1200&ssl=1&quality=75" alt="中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F10%2F1072345715_0%3A410%3A3072%3A1639_1920x0_80_0_0_66f9aa3f352ee3ef93d437320feb0621.jpg&q=75" alt="中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办
 
@@ -4418,13 +4440,13 @@ MIA „Rossiya Segodnya“
 
 https://cdn.sputniknews.cn/img/07ea/09/03/1073054604_70:0:955:664_1920x0_80_0_0_45a4c76ebf6b34e13265764a1fa4cf5a.jpg
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/09/03/1073054604_0:16:1024:592_1920x0_80_0_0_45925d0288622355a1275826bf63c03e.jpg?w=1200&ssl=1&quality=75" alt="拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F03%2F1073054604_0%3A16%3A1024%3A592_1920x0_80_0_0_45925d0288622355a1275826bf63c03e.jpg&q=75" alt="拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>拉夫罗夫 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月11日电 俄罗斯外交部长拉夫罗夫表示，俄罗斯正在北极地区与中国和印度发展合作，俄罗斯对与其他国家进行对话保持开放。
 
 拉夫罗夫在向第十六届“北极：现状和未来”国际论坛主办方与参与者的致辞中说：“俄罗斯正在与地区外的伙伴积极发展合作，首先是中国和印度。我方仍对与其他希望开展建设性合作的国外伙伴保持开放。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/1c/1072519784_0:360:3319:1688_1920x0_80_0_0_3e2fe0f7b5fb6c0a38f3ad75f28c9da1.jpg?w=1200&ssl=1&quality=75" alt="俄远东发展部制定俄罗斯远东及北极地区与越南之间的合作计划 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>俄远东发展部制定俄罗斯远东及北极地区与越南之间的合作计划 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F1c%2F1072519784_0%3A360%3A3319%3A1688_1920x0_80_0_0_3e2fe0f7b5fb6c0a38f3ad75f28c9da1.jpg&q=75" alt="俄远东发展部制定俄罗斯远东及北极地区与越南之间的合作计划 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>俄远东发展部制定俄罗斯远东及北极地区与越南之间的合作计划 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 俄远东发展部制定俄罗斯远东及北极地区与越南之间的合作计划
 
@@ -4468,7 +4490,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0a/1074586225_95:0:930:626_1920x0_80_0_0_
 
 中方回应普京最新涉华表态：愿同俄方一道加强战略沟通，增进两国人民福祉
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074586225_0:0:1024:576_1920x0_80_0_0_bf27e50e03779ec07054d256b6fe7895.jpg?w=1200&ssl=1&quality=75" alt="中方回应普京最新涉华表态：愿同俄方一道加强战略沟通，增进两国人民福祉 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>中方回应普京最新涉华表态：愿同俄方一道加强战略沟通，增进两国人民福祉 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074586225_0%3A0%3A1024%3A576_1920x0_80_0_0_bf27e50e03779ec07054d256b6fe7895.jpg&q=75" alt="中方回应普京最新涉华表态：愿同俄方一道加强战略沟通，增进两国人民福祉 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>中方回应普京最新涉华表态：愿同俄方一道加强战略沟通，增进两国人民福祉 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 12月11日，中国外交部发言人毛宁主持例行记者会，就俄罗斯总统普京在“年度盘点”活动中的最新涉华表态作出回应。
 
@@ -4478,7 +4500,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0a/1074586225_95:0:930:626_1920x0_80_0_0_
 
 毛宁称，中方愿同俄方一道继续落实好两国元首的重要共识，加强战略沟通，拓展互利合作，持续增进两国人民的福祉。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/13/1074238133_0:0:3181:1272_1920x0_80_0_0_0c029625d072cf1c16259a35089577e5.jpg?w=1200&ssl=1&quality=75" alt="中国专家：普京评价习近平“可靠稳重”绝非客套，元首外交是中俄关系定盘星 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>中国专家：普京评价习近平“可靠稳重”绝非客套，元首外交是中俄关系定盘星 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F13%2F1074238133_0%3A0%3A3181%3A1272_1920x0_80_0_0_0c029625d072cf1c16259a35089577e5.jpg&q=75" alt="中国专家：普京评价习近平“可靠稳重”绝非客套，元首外交是中俄关系定盘星 - 俄罗斯卫星通讯社, 1920, 10.12.2026"></div><p align="center"><em>中国专家：普京评价习近平“可靠稳重”绝非客套，元首外交是中俄关系定盘星 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 中国专家：普京评价习近平“可靠稳重”绝非客套，元首外交是中俄关系定盘星
 
@@ -4518,7 +4540,7 @@ https://cdn.sputniknews.cn/img/103097/58/1030975867_87:0:1914:1370_1920x0_80_0_0
 
 © AP Photo / Reed Saxon
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/103097/58/1030975867_0:122:2000:1247_1920x0_80_0_0_1a63b05a7fd0c02d1ea4852a713e8d7c.jpg?w=1200&ssl=1&quality=75" alt="电子游戏（资料图片） - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>电子游戏（资料图片） - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103097%2F58%2F1030975867_0%3A122%3A2000%3A1247_1920x0_80_0_0_1a63b05a7fd0c02d1ea4852a713e8d7c.jpg&q=75" alt="电子游戏（资料图片） - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>电子游戏（资料图片） - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科电 莫斯科创意产业局新闻处向卫星通讯社表示，莫斯科开发商在11月21日至22日于中国上海举行的WePlay Expo国际展会上推出12款电子游戏及用于设计和配置游戏系统的技术平台Ygrekon，相关公司还与外国发行商和游戏平台代表就项目在中国发行和推广进行了70多场谈判。
 
@@ -4530,7 +4552,7 @@ WePlay Expo展会是11月30日在上海落幕的莫斯科电子游戏节的一�
 
 新闻处指出，游戏节的另一部分是在中国网吧展示莫斯科电子游戏。11月21日至29日，上海WanYoo网络五家门店的访客可以免费试玩莫斯科开发商的10款项目——从冒险游戏到策略和益智游戏。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0b/15/1074292009_0:246:1842:983_1920x0_80_0_0_ac27bffc4813e2cb67574da7d4b49f79.jpg?w=1200&ssl=1&quality=75" alt="莫斯科游戏中心亮相WePlay Expo 2026，五家工作室带来12款独立游戏 - 俄罗斯卫星通讯社, 1920, 21.11.2026"></div><p align="center"><em>莫斯科游戏中心亮相WePlay Expo 2026，五家工作室带来12款独立游戏 - 俄罗斯卫星通讯社, 1920, 21.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F15%2F1074292009_0%3A246%3A1842%3A983_1920x0_80_0_0_ac27bffc4813e2cb67574da7d4b49f79.jpg&q=75" alt="莫斯科游戏中心亮相WePlay Expo 2026，五家工作室带来12款独立游戏 - 俄罗斯卫星通讯社, 1920, 21.11.2026"></div><p align="center"><em>莫斯科游戏中心亮相WePlay Expo 2026，五家工作室带来12款独立游戏 - 俄罗斯卫星通讯社, 1920, 21.11.2026</em></p>
 
 莫斯科游戏中心亮相WePlay Expo 2026，五家工作室带来12款独立游戏
 
@@ -4570,7 +4592,7 @@ https://cdn.sputniknews.cn/img/07ea/07/10/1072345715_171:0:2902:2048_1920x0_80_0
 
 © Sputnik / Vitaliy Belousov
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/07/10/1072345715_0:67:3072:1795_1920x0_80_0_0_494720b5edcae501117146a4f81f8f0f.jpg?w=1200&ssl=1&quality=75" alt="中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F10%2F1072345715_0%3A67%3A3072%3A1795_1920x0_80_0_0_494720b5edcae501117146a4f81f8f0f.jpg&q=75" alt="中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>中国（黑龙江）— 俄罗斯贸易促进交流会在莫斯科举办 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科电 中国（黑龙江）— 俄罗斯贸易促进交流会暨第三十六届哈洽会招商推介会12月9日在莫斯科举办。
 
@@ -4586,7 +4608,7 @@ https://cdn.sputniknews.cn/img/07ea/07/10/1072345715_171:0:2902:2048_1920x0_80_0
 
 推介环节后，哈洽会组委会办公室与俄罗斯亚洲工业家与企业家联合会就利用哈洽会开放平台深化中俄企业经贸合作签署《合作备忘录》，黑龙江仁达造纸设备公司、中购黑龙江投资发展集团公司分别与叶西波沃城围绕贸易投资签署有关《合作协议》。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e4/0b/1b/1032610713_0:409:3075:1639_1920x0_80_0_0_17f44be38199c514bbadc23aae0c3b25.jpg?w=1200&ssl=1&quality=75" alt="俄滨海边疆区符拉迪沃斯托克 - 俄罗斯卫星通讯社, 1920, 03.12.2026"></div><p align="center"><em>俄滨海边疆区符拉迪沃斯托克 - 俄罗斯卫星通讯社, 1920, 03.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F0b%2F1b%2F1032610713_0%3A409%3A3075%3A1639_1920x0_80_0_0_17f44be38199c514bbadc23aae0c3b25.jpg&q=75" alt="俄滨海边疆区符拉迪沃斯托克 - 俄罗斯卫星通讯社, 1920, 03.12.2026"></div><p align="center"><em>俄滨海边疆区符拉迪沃斯托克 - 俄罗斯卫星通讯社, 1920, 03.12.2026</em></p>
 
 第三届俄罗斯—中国跨地区论坛将在符拉迪沃斯托克举行
 
@@ -4595,6 +4617,110 @@ https://cdn.sputniknews.cn/img/07ea/07/10/1072345715_171:0:2902:2048_1920x0_80_0
 京公网安备11010502053235号
 
 標籤：俄中关系、地区、财经、合作
+
+
+---
+### 五角大楼拟调派数百名军人至关塔那摩基地开展演习
+
+*2026-12-16 09:47｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261216/1074680303.html
+
+五角大楼拟调派数百名军人至关塔那摩基地开展演习
+
+据西方媒体援引美国官员的话报道，五角大楼计划在未来几周内调派数百名美国军人至关塔那摩基地开展演习。 2026年12月16日, 俄罗斯卫星通讯社
+
+2026-12-16T09:47+0800
+
+https://cdn.sputniknews.cn/img/07e8/04/11/1058451712_0:160:3072:1888_1920x0_80_0_0_496daa04271a786167f283c830e72a16.jpg
+
+报道同时声称，在调派部队的背景下，美国总统唐纳德·特朗普据称正在“考虑针对古巴的可能行动”。官员们强调，目前尚未收到针对该岛采取军事行动的命令。然而，据他们称，演习在一定程度上旨在表明，如果特朗普决定下达相关命令，军队能够迅速进入战备状态。官员们强调，此举旨在“加大美国对古巴施压的力度”。据悉，美国特种作战部队、国民警卫队军人及其他军事人员将参加此次演习。官员们指出：“演习可能会动用数百名军人，其中一些人可能会在今年年底前抵达关塔那摩。”官员们向该电视台表示，美国军人可能会在演习结束后留下装备以备“未来的任务”。该电视台补充说明，目前尚不清楚演习的具体时间以及美军在基地的驻扎期限。美国海军关塔那摩基地位于古巴东南部，目前由美国控制。
+
+https://sputniknews.cn/20261211/1074601782.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07e8/04/11/1058451712_171:0:2902:2048_1920x0_80_0_0_f4f5f02a737a3930b6e99e0dd47b22b7.jpg
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F04%2F11%2F1058451712_0%3A160%3A3072%3A1888_1920x0_80_0_0_496daa04271a786167f283c830e72a16.jpg&q=75" alt="五角大楼拟调派数百名军人至关塔那摩基地开展演习 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>五角大楼拟调派数百名军人至关塔那摩基地开展演习 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+
+据西方媒体援引美国官员的话报道，五角大楼计划在未来几周内调派数百名美国军人至关塔那摩基地开展演习。
+
+该电视台在报道中称：“五角大楼计划在未来几周内向关塔那摩军事基地派遣可能多达数百名的军人以开展演习。”
+
+报道同时声称，在调派部队的背景下，美国总统唐纳德·特朗普据称正在“考虑针对古巴的可能行动”。
+
+官员们强调，目前尚未收到针对该岛采取军事行动的命令。然而，据他们称，演习在一定程度上旨在表明，如果特朗普决定下达相关命令，军队能够迅速进入战备状态。官员们强调，此举旨在“加大美国对古巴施压的力度”。
+
+据悉，特种作战部队、国民警卫队军人及其他军事人员将参加此次演习。
+
+官员们指出：“演习可能会动用数百名军人，其中一些人可能会在今年年底前抵达关塔那摩。”
+
+官员们向该电视台表示，美国军人可能会在演习结束后留下装备以备“未来的任务”。该电视台补充说明，目前尚不清楚演习的具体时间以及美军在基地的驻扎期限。
+
+美国海军关塔那摩基地位于古巴东南部，目前由美国控制。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F01%2F15%2F1063739592_0%3A142%3A1066%3A568_1920x0_80_0_0_35b4ffdcc73b2c3cfe953f3b62566853.jpg&q=75" alt="美国国会 - 俄罗斯卫星通讯社, 1920, 11.12.2026"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
+
+美国国债利息的支出已经超过五角大楼的预算
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+標籤：国际、美国、五角大楼、古巴
+
+
+---
+### 特朗普：为与伊朗的冲突感到自豪
+
+*2026-12-16 09:36｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+https://sputniknews.cn/20261216/1074680203.html
+
+美国总统唐纳德•特朗普表示，他预计与伊朗的冲突会导致油价上涨，并称对此次军事行动表示自豪。 2026年12月16日, 俄罗斯卫星通讯社
+
+2026-12-16T09:36+0800
+
+https://cdn.sputniknews.cn/img/07e9/0a/15/1067985727_405:291:1227:754_1920x0_80_0_0_e3b393a2f836dd61d251d0319c8ee4ed.jpg
+
+这位美国领导人在二十国集团峰会期间指出：“我知道这会导致油价上涨……但我为我的所作所为感到非常自豪。这不仅是为了美国，也是为了全世界。”伊朗和美国之间的冲突实际上已经切断了霍尔木兹海峡的航运。这条海峡是石油、石油产品和液化天然气输往全球市场的关键供应通道。结果，大多数国家的燃料价格出现了上涨。
+
+https://sputniknews.cn/20261215/1074672326.html
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+https://cdn.sputniknews.cn/img/07e9/0a/15/1067985727_143:0:1280:853_1920x0_80_0_0_6b1c2ad7294f6fdd87098939d1387988.jpg
+
+© 照片 : The White House / Public Domain /
+
+The White House - 54422166309
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0a%2F15%2F1067985727_405%3A291%3A1227%3A754_1920x0_80_0_0_e3b393a2f836dd61d251d0319c8ee4ed.jpg&q=75" alt="美国总统唐纳德•特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>美国总统唐纳德•特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+
+美国总统唐纳德•特朗普表示，他预计与伊朗的冲突会导致油价上涨，并称对此次军事行动表示自豪。
+
+这位美国领导人在二十国集团峰会期间指出：“我知道这会导致油价上涨……但我为我的所作所为感到非常自豪。这不仅是为了美国，也是为了全世界。”
+
+和美国之间的冲突实际上已经切断了霍尔木兹海峡的航运。这条海峡是石油、石油产品和液化天然气输往全球市场的关键供应通道。结果，大多数国家的燃料价格出现了上涨。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F08%2F1070131543_0%3A48%3A3022%3A1257_1920x0_80_0_0_17ffab106f1e7e35f47c03168ba93f18.jpg&q=75" alt="伊朗外长阿巴斯·阿拉格奇 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>伊朗外长阿巴斯·阿拉格奇 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+
+伊朗外长：伊朗愿在最短时间内使霍尔木兹海峡局势正常化
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+標籤：国际、美国、伊朗、特朗普、冲突
 
 
 ---
@@ -4624,7 +4750,7 @@ https://cdn.sputniknews.cn/img/07ea/04/1a/1070975551_160:0:1115:716_1920x0_80_0_
 
 © AP Photo / Mark Schiefelbein
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/04/1a/1070975551_1:0:1274:716_1920x0_80_0_0_cdec4034c0318c5e6dd887ae15b29523.png.webp?w=1200&ssl=1&quality=75" alt="特朗普呼吁泽连斯基信守承诺并辞职 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>特朗普呼吁泽连斯基信守承诺并辞职 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F1a%2F1070975551_1%3A0%3A1274%3A716_1920x0_80_0_0_cdec4034c0318c5e6dd887ae15b29523.png.webp&q=75" alt="特朗普呼吁泽连斯基信守承诺并辞职 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>特朗普呼吁泽连斯基信守承诺并辞职 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 美国总统唐纳德·特朗普在评论弗拉基米尔·泽连斯基关于准备辞职且不再寻求连任的言论时，呼吁他付诸行动。
 
@@ -4632,7 +4758,7 @@ https://cdn.sputniknews.cn/img/07ea/04/1a/1070975551_160:0:1115:716_1920x0_80_0_
 
 特朗普在新闻发布会上回答记者要求评论泽连斯基言论的请求时说：“那就让他这么做吧。”
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e8/05/18/1059307752_0:112:1350:652_1920x0_80_0_0_d3a39ac18918836abc49179bc8e3b252.jpg.webp?w=1200&ssl=1&quality=75" alt="泽连斯基 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>泽连斯基 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F05%2F18%2F1059307752_0%3A112%3A1350%3A652_1920x0_80_0_0_d3a39ac18918836abc49179bc8e3b252.jpg.webp&q=75" alt="泽连斯基 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>泽连斯基 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 媒体：泽连斯基谈及辞职并称不准备参加选举
 
@@ -4674,7 +4800,7 @@ https://cdn.sputniknews.cn/img/07e9/08/0f/1066861688_47:0:1247:900_1920x0_80_0_0
 
 © AP Photo / Alex Brandon
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/08/0f/1066861688_0:0:1350:759_1920x0_80_0_0_073f0814360f8be78aba5d6676a49532.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普：泽连斯基应举行选举，称乌永不入北约已成定局，不信其想解决冲突 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>特朗普：泽连斯基应举行选举，称乌永不入北约已成定局，不信其想解决冲突 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F0f%2F1066861688_0%3A0%3A1350%3A759_1920x0_80_0_0_073f0814360f8be78aba5d6676a49532.jpg.webp&q=75" alt="特朗普：泽连斯基应举行选举，称乌永不入北约已成定局，不信其想解决冲突 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>特朗普：泽连斯基应举行选举，称乌永不入北约已成定局，不信其想解决冲突 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社迈阿密12月16日电 特朗普在G20峰会结束后的记者会上就乌克兰问题发表多项表态。
 
@@ -4696,7 +4822,7 @@ https://cdn.sputniknews.cn/img/07e9/08/0f/1066861688_47:0:1247:900_1920x0_80_0_0
 
 他表示，普京比泽连斯基更致力于解决乌克兰问题："我相信普京想达成协议，这是我的感觉……而且我认为泽连斯基更不想达成协议。"
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/03/1f/1064763613_0:104:1280:616_1920x0_80_0_0_9a1650bc75b03510a1a4abdc01e7350b.png.webp?w=1200&ssl=1&quality=75" alt="媒体：特朗普称泽连斯基是和平的主要障碍 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>媒体：特朗普称泽连斯基是和平的主要障碍 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F1f%2F1064763613_0%3A104%3A1280%3A616_1920x0_80_0_0_9a1650bc75b03510a1a4abdc01e7350b.png.webp&q=75" alt="媒体：特朗普称泽连斯基是和平的主要障碍 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>媒体：特朗普称泽连斯基是和平的主要障碍 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4736,7 +4862,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0e/1074645256_288:0:3019:2048_1920x0_80_0
 
 © AP Photo / Julia Demaree Nikhinson
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074645256_1032:218:2942:1292_1920x0_80_0_0_13b15c0d6f86fc95e668b4a3bbf7ce37.jpg?w=1200&ssl=1&quality=75" alt="俄外长：全球经济正在进入能耗巨大的时代 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄外长：全球经济正在进入能耗巨大的时代 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074645256_1032%3A218%3A2942%3A1292_1920x0_80_0_0_13b15c0d6f86fc95e668b4a3bbf7ce37.jpg&q=75" alt="俄外长：全球经济正在进入能耗巨大的时代 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄外长：全球经济正在进入能耗巨大的时代 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社迈阿密电 俄罗斯外交部长拉夫罗夫表示，全球经济正在进入能耗巨大的时代。
 
@@ -4754,7 +4880,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0e/1074645256_288:0:3019:2048_1920x0_80_0
 
 二十国集团峰会12月14日至15日在迈阿密举行。俄罗斯外交部长拉夫罗夫率领俄罗斯代表团出席。12月14日，俄罗斯总统普京以视频连线方式参加峰会会议。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074652939_0:156:1920:924_1920x0_80_0_0_cd6c1d59f4142a9d019a3c8c84ca744f.png?w=1200&ssl=1&quality=75" alt="二十国集团领导人将解决冲突视为实现可持续经济增长的前提条件 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>二十国集团领导人将解决冲突视为实现可持续经济增长的前提条件 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074652939_0%3A156%3A1920%3A924_1920x0_80_0_0_cd6c1d59f4142a9d019a3c8c84ca744f.png&q=75" alt="二十国集团领导人将解决冲突视为实现可持续经济增长的前提条件 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>二十国集团领导人将解决冲突视为实现可持续经济增长的前提条件 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 二十国集团领导人将解决冲突视为实现可持续经济增长的前提条件
 
@@ -4796,7 +4922,7 @@ https://cdn.sputniknews.cn/img/102291/77/1022917722_58:0:942:663_1920x0_80_0_0_d
 
 © Sputnik / Mikhail Klimentev
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102291/77/1022917722_0:50:1000:613_1920x0_80_0_0_38db5c0fcd7fb0444cdff771996d3e3f.jpg?w=1200&ssl=1&quality=75" alt="俄外长：俄美关系发展受解决乌克兰冲突这一论调的制约 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄外长：俄美关系发展受解决乌克兰冲突这一论调的制约 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102291%2F77%2F1022917722_0%3A50%3A1000%3A613_1920x0_80_0_0_38db5c0fcd7fb0444cdff771996d3e3f.jpg&q=75" alt="俄外长：俄美关系发展受解决乌克兰冲突这一论调的制约 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄外长：俄美关系发展受解决乌克兰冲突这一论调的制约 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社迈阿密电 俄罗斯外交部长拉夫罗夫表示，美国政府真诚希望发展对俄关系的态度，受到应首先解决乌克兰冲突问题这一论调的制约。拉夫罗夫还表示，美国未接收俄罗斯柴油，这是因为有人反对俄美关系正常化。
 
@@ -4808,7 +4934,7 @@ https://cdn.sputniknews.cn/img/102291/77/1022917722_58:0:942:663_1920x0_80_0_0_d
 
 二十国集团峰会12月14日至15日在迈阿密举行。俄罗斯外交部长拉夫罗夫率领俄罗斯代表团出席。12月14日，俄罗斯总统普京以视频连线方式参加峰会会议。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/10/1074675995_0:0:900:360_1920x0_80_0_0_275b3496e4a9e695608362991a3d57f6.png?w=1200&ssl=1&quality=75" alt="Сергей Лавров - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>Сергей Лавров - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074675995_0%3A0%3A900%3A360_1920x0_80_0_0_275b3496e4a9e695608362991a3d57f6.png&q=75" alt="Сергей Лавров - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>Сергей Лавров - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄外长：美国与全球大多数国家都有意解决乌克兰危机
 
@@ -4846,7 +4972,7 @@ MIA „Rossiya Segodnya“
 
 https://cdn.sputniknews.cn/img/07ea/0c/0e/1074652939_240:0:1680:1080_1920x0_80_0_0_436cced506791da51abfc736c2718716.png
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074652939_0:0:1920:1080_1920x0_80_0_0_09d102adb75f7a551ab71a48639df6ed.png?w=1200&ssl=1&quality=75" alt="二十国集团领导人将解决冲突视为实现可持续经济增长的前提条件 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>二十国集团领导人将解决冲突视为实现可持续经济增长的前提条件 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074652939_0%3A0%3A1920%3A1080_1920x0_80_0_0_09d102adb75f7a551ab71a48639df6ed.png&q=75" alt="二十国集团领导人将解决冲突视为实现可持续经济增长的前提条件 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>二十国集团领导人将解决冲突视为实现可持续经济增长的前提条件 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社华盛顿电 G20峰会结束后通过的“多罗宣言”表示，二十国集团领导人将解决当前持续的战争和冲突视为实现全球经济可持续增长的必要条件。
 
@@ -4860,7 +4986,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/0e/1074652939_240:0:1680:1080_1920x0_80_0
 
 二十国集团峰会12月14日至15日在迈阿密举行。俄罗斯外交部长拉夫罗夫率领俄罗斯代表团出席。12月14日，俄罗斯总统普京以视频连线方式参加峰会会议。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/09/09/1073163739_0:42:900:402_1920x0_80_0_0_15c2c9e74c8e3851823c39e44e49fff1.jpg?w=1200&ssl=1&quality=75" alt="俄外长：G20应致力于实现能源充裕 而非将资源分成好坏 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄外长：G20应致力于实现能源充裕 而非将资源分成好坏 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F09%2F1073163739_0%3A42%3A900%3A402_1920x0_80_0_0_15c2c9e74c8e3851823c39e44e49fff1.jpg&q=75" alt="俄外长：G20应致力于实现能源充裕 而非将资源分成好坏 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄外长：G20应致力于实现能源充裕 而非将资源分成好坏 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄外长：G20应致力于保障能源充裕 而非将能源资源分为优劣
 
@@ -4904,7 +5030,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/10/1074675995_233:0:786:415_1920x0_80_0_0
 
 © The Ministry of Foreign Affairs of the Russian Federation
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/10/1074675995_141:0:879:415_1920x0_80_0_0_2adae97e3d758452bf449dd3a3a8ee65.png?w=1200&ssl=1&quality=75" alt="Сергей Лавров - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>Сергей Лавров - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074675995_141%3A0%3A879%3A415_1920x0_80_0_0_2adae97e3d758452bf449dd3a3a8ee65.png&q=75" alt="Сергей Лавров - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>Сергей Лавров - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社迈阿密电 俄罗斯外长拉夫罗夫表示， G20峰会的成果中完全未涉及乌克兰问题。他说，欧洲代表试图在二十国集团最终宣言中加入有关乌克兰议程的内容。俄罗斯外长表示，美国以及来自全球多数国家的代表们有意促成乌克兰危机的迅速解决，与欧洲人不同，他们能够理解俄罗斯的论点。
 
@@ -4922,7 +5048,7 @@ https://cdn.sputniknews.cn/img/07ea/0c/10/1074675995_233:0:786:415_1920x0_80_0_0
 
 二十国集团峰会12月14日至15日在迈阿密举行。俄罗斯外交部长拉夫罗夫率领俄罗斯代表团出席。12月14日，俄罗斯总统普京以视频连线方式参加峰会会议。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/03/1f/1064763613_0:104:1280:616_1920x0_80_0_0_2c978c1dc9bc4af08fe6b201d5933056.png?w=1200&ssl=1&quality=75" alt="媒体：特朗普称泽连斯基是和平的主要障碍 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>媒体：特朗普称泽连斯基是和平的主要障碍 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F1f%2F1064763613_0%3A104%3A1280%3A616_1920x0_80_0_0_2c978c1dc9bc4af08fe6b201d5933056.png&q=75" alt="媒体：特朗普称泽连斯基是和平的主要障碍 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>媒体：特朗普称泽连斯基是和平的主要障碍 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -4962,7 +5088,7 @@ The White House / Public Domain
 
 President Donald J. Trump speaks with members of the media before boarding Marine One on South Lawn of the White House
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/10/1074675684_0:66:1280:787_1920x0_80_0_0_473d78480b5ca9160b9c8f8a753726db.jpg?w=1200&ssl=1&quality=75" alt="美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F10%2F1074675684_0%3A66%3A1280%3A787_1920x0_80_0_0_473d78480b5ca9160b9c8f8a753726db.jpg&q=75" alt="美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>美国总统特朗普 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社迈阿密电 美国总统特朗普表示，在G20峰会结束后顺利制定了一份名为“多罗宣言”的联合文件。
 
@@ -4970,7 +5096,7 @@ President Donald J. Trump speaks with members of the media before boarding Marin
 
 二十国集团峰会12月14日至15日在迈阿密举行。俄罗斯外交部长拉夫罗夫率领俄罗斯代表团出席。12月14日，俄罗斯总统普京以视频连线方式参加峰会会议。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0e/1074643605_0:819:3072:2048_1920x0_80_0_0_b8e81b8b96b7a2a9ce3ac934522314d6.jpg?w=1200&ssl=1&quality=75" alt="特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0e%2F1074643605_0%3A819%3A3072%3A2048_1920x0_80_0_0_b8e81b8b96b7a2a9ce3ac934522314d6.jpg&q=75" alt="特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 特朗普仅亲自迎接四位G20晚宴客人 其中包括俄外长
 
@@ -5016,7 +5142,7 @@ The Ministry of Foreign Affairs of the Russian Federation
 
 俄外长：G20应致力于实现能源充裕 而非将资源分成好坏
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/09/09/1073163739_0:36:820:497_1920x0_80_0_0_012f677396140dfd46caf5bc9dd9843a.jpg?w=1200&ssl=1&quality=75" alt="俄外长：G20应致力于实现能源充裕 而非将资源分成好坏 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄外长：G20应致力于实现能源充裕 而非将资源分成好坏 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F09%2F1073163739_0%3A36%3A820%3A497_1920x0_80_0_0_012f677396140dfd46caf5bc9dd9843a.jpg&q=75" alt="俄外长：G20应致力于实现能源充裕 而非将资源分成好坏 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄外长：G20应致力于实现能源充裕 而非将资源分成好坏 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月15日电 俄罗斯外交部长拉夫罗夫表示，G20的任务不是把能源资源分为好的，或者坏的，而是要保障能源充裕。
 
@@ -5032,114 +5158,10 @@ The Ministry of Foreign Affairs of the Russian Federation
 
 二十国集团峰会12月14日至15日在迈阿密举行。俄罗斯外交部长拉夫罗夫率俄罗斯代表团出席。12月14日，俄罗斯总统以视频连线方式参加了此次峰会。
 
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/07/0b/1066368826_0:0:3059:1224_1920x0_80_0_0_4ca0941bbdac7034fb3980d03d21f972.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯能源部长谢尔盖·齐维廖夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄罗斯能源部长谢尔盖·齐维廖夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F0b%2F1066368826_0%3A0%3A3059%3A1224_1920x0_80_0_0_4ca0941bbdac7034fb3980d03d21f972.jpg&q=75" alt="俄罗斯能源部长谢尔盖·齐维廖夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026"></div><p align="center"><em>俄罗斯能源部长谢尔盖·齐维廖夫 - 俄罗斯卫星通讯社, 1920, 16.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
 京公网安备11010502053235号
 
 標籤：g20、g20峰会、能源、谢尔盖•拉夫罗夫、国际、G20、G20峰会
-
-
----
-### 印度与美国完成贸易协定谈判
-
-*2026-12-15 21:40｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261215/1074671323.html
-
-俄罗斯卫星通讯社莫斯科12月15日电 印度商业和工业部发布新闻稿表示，印度和美国已完成临时贸易协定谈判的主要部分。 2026年12月15日, 俄罗斯卫星通讯社
-
-2026-12-15T21:40+0800
-
-https://cdn.sputniknews.cn/img/07e9/01/15/1063739592_0:55:1066:655_1920x0_80_0_0_4bdc16eb54abc206bc57fb7df7cc51ec.jpg
-
-印度商业和工业部指出，该协定旨在2030年前将双边贸易额提升至5000亿美元。 该协定规定，印度纺织品、鞋类、珠宝、汽车零部件以及其他一些商品将享受优惠关税。美国还将保持对已从印度出口的仿制药和原料药给予免税待遇。 新闻稿中强调，该协定只有在最终文本签署并完成国内法律程序后才会生效。 印度商工部长戈亚尔称该协定是“印度的历史性胜利”。
-
-https://sputniknews.cn/20250422/1065125900.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/07e9/01/15/1063739592_60:0:1007:710_1920x0_80_0_0_732e609c00f945f04db3d2c4a3e23834.jpg
-
-美国, 印度, 国际, 国际关系, 贸易
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/01/15/1063739592_0:55:1066:655_1920x0_80_0_0_4bdc16eb54abc206bc57fb7df7cc51ec.jpg?w=1200&ssl=1&quality=75" alt="印度与美国完成贸易协定谈判 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>印度与美国完成贸易协定谈判 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
-
-俄罗斯卫星通讯社莫斯科12月15日电 印度商业和工业部发布新闻稿表示，印度和美国已完成临时贸易协定谈判的主要部分。
-
-新闻稿说：“印度和美国宣布，已完成临时双边贸易协定谈判的主要部分，这标志着印美两国朝着签署双边贸易协定迈出了重要一步。”
-
-印度商业和工业部指出，该协定旨在2030年前将双边贸易额提升至5000亿美元。
-
-该协定规定，印度纺织品、鞋类、珠宝、汽车零部件以及其他一些商品将享受优惠关税。美国还将保持对已从印度出口的仿制药和原料药给予免税待遇。
-
-新闻稿中强调，该协定只有在最终文本签署并完成国内法律程序后才会生效。
-
-印度商工部长戈亚尔称该协定是“的历史性胜利”。
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07e9/03/19/1064659829_0:70:1350:610_1920x0_80_0_0_3f1163bf6d43c82a9a33d53b253e42df.jpg?w=1200&ssl=1&quality=75" alt="美国副总统万斯 - 俄罗斯卫星通讯社, 1920, 22.04.2025"></div><p align="center"><em>美国副总统万斯 - 俄罗斯卫星通讯社, 1920, 22.04.2025</em></p>
-
-美国副总统：美印已就未来贸易协议的基本原则达成一致
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-標籤：美国、印度、国际、国际关系、贸易
-
-
----
-### 塞媒：塞尔维亚爆炸事件致死人数已升至15人
-
-*2026-12-15 18:45｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-https://sputniknews.cn/20261215/1074670332.html
-
-塞媒：塞尔维亚爆炸事件致死人数已升至15人
-
-俄罗斯卫星通讯社贝尔格莱德12月15日电 据塞尔维亚《晚报》网站报道，位于贝尔格莱德附近巴里奇镇的“第一火花”国防工厂爆炸事件造成的死亡人数已升至15人，其中一名受伤者在医院不治身亡。 2026年12月15日, 俄罗斯卫星通讯社
-
-2026-12-15T18:45+0800
-
-https://cdn.sputniknews.cn/img/102197/68/1021976830_16:0:978:541_1920x0_80_0_0_cf526a55aaf2be5a650abbf95274584a.jpg
-
-12月14日，塞尔维亚政府因爆炸事宣布件进入自然灾害状态。据塞尔维亚内务部信息，火势已得到控制，但仍有少量残留爆炸物发生零星爆炸。巴里奇镇已被封锁。 12月14日，塞尔维亚国防部表示，经专家检查，巴里奇国防工厂爆炸现场未发现辐射、化学或生物污染。 12月12日，塞尔维亚巴里奇正的“第一火花”军工厂发生爆炸。当地应急指挥部宣布该地区进入紧急状态并疏散居民。
-
-https://sputniknews.cn/20261214/1074654484.html
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-https://cdn.sputniknews.cn/img/102197/68/1021976830_136:0:857:541_1920x0_80_0_0_5c6856b742e1c1d65034a6b892dd4163.jpg
-
-© Sputnik / Aleksander Milachich
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/102197/68/1021976830_16:0:978:541_1920x0_80_0_0_cf526a55aaf2be5a650abbf95274584a.jpg?w=1200&ssl=1&quality=75" alt="塞媒：塞尔维亚爆炸事件致死人数已升至15人 - 俄罗斯卫星通讯社, 1920, 15.12.2026"></div><p align="center"><em>塞媒：塞尔维亚爆炸事件致死人数已升至15人 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
-
-俄罗斯卫星通讯社贝尔格莱德12月15日电 据塞尔维亚《晚报》网站报道，位于贝尔格莱德附近巴里奇镇的“第一火花”国防工厂爆炸事件造成的死亡人数已升至15人，其中一名受伤者在医院不治身亡。
-
-12月14日，塞尔维亚政府因爆炸事宣布件进入自然灾害状态。据塞尔维亚内务部信息，火势已得到控制，但仍有少量残留爆炸物发生零星爆炸。巴里奇镇已被封锁。
-
-该报援引医务人员的话报道说：“塞尔维亚巴里奇镇居民达拉∙丘丘科维奇成为这场可怕悲剧的遇难者之一。她身受重伤，在医院不治身亡。”
-
-12月14日，国防部表示，经专家检查，巴里奇国防工厂爆炸现场未发现辐射、化学或生物污染。
-
-12月12日，塞尔维亚巴里奇正的“第一火花”军工厂发生爆炸。当地应急指挥部宣布该地区进入紧急状态并疏散居民。
-
-<div align="center"><img src="https://i3.wp.com/cdn.sputniknews.cn/img/07ea/0c/0c/1074625889_0:410:3072:1639_1920x0_80_0_0_cd1db4e463d78f5b0c412a562cfcec9f.jpg?w=1200&ssl=1&quality=75" alt="巴里奇一处化工工业区发生爆炸 - 俄罗斯卫星通讯社, 1920, 14.12.2026"></div><p align="center"><em>巴里奇一处化工工业区发生爆炸 - 俄罗斯卫星通讯社, 1920, 14.12.2026</em></p>
-
-乌媒：塞尔维亚国防工厂爆炸或导致乌军炮弹短缺
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-標籤：塞尔维亚、爆炸、国际

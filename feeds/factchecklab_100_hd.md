@@ -10,9 +10,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FThreads-numb1da.png&q=75" alt="圖1-3：Threads用戶「Numb1」、「loveloveannie」及Facebook用戶「Kanon Yip」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FThreads-on99._.love123.png&q=75" alt="圖1-3：Threads用戶「Numb1」、「loveloveannie」及Facebook用戶「Kanon Yip」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FThreads-on99._.love123.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FFacebook-Kanon-Yip.png&q=75" alt="圖1-3：Threads用戶「Numb1」、「loveloveannie」及Facebook用戶「Kanon Yip」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FFacebook-Kanon-Yip.png&q=75"></div>
 
 圖1-3：Threads用戶「Numb1」、「loveloveannie」及Facebook用戶「Kanon Yip」帖文截圖。
 
@@ -22,7 +22,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FX-------.png&q=75" alt="圖4-5：X用戶「수냥」帖文及翻譯版本截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FX--------translated.png&q=75" alt="圖4-5：X用戶「수냥」帖文及翻譯版本截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FX--------translated.png&q=75"></div>
 
 圖4-5：X用戶「수냥」帖文及翻譯版本截圖。
 
@@ -30,7 +30,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FX--------profile.png&q=75" alt="圖6-7：X用戶「수냥」帳戶主頁截圖、網傳圖片局部（經Factcheck Lab剪裁及放大）。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2Fi1753683481025880-crop.jpg&q=75" alt="圖6-7：X用戶「수냥」帳戶主頁截圖、網傳圖片局部（經Factcheck Lab剪裁及放大）。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2Fi1753683481025880-crop.jpg&q=75"></div>
 
 圖6-7：X用戶「수냥」帳戶主頁截圖、網傳圖片局部（經Factcheck Lab剪裁及放大）。
 
@@ -66,9 +66,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FThreads-albert.chang.9233.png&q=75" alt="圖1-3：Threads用戶「Albert Chang」、Meta AI回應Threads用戶「游翔瑜」及Instagram用戶「商祐嘉」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FThreads-Meta-AI.png&q=75" alt="圖1-3：Threads用戶「Albert Chang」、Meta AI回應Threads用戶「游翔瑜」及Instagram用戶「商祐嘉」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FThreads-Meta-AI.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FInstagram-yoag0937552488.png&q=75" alt="圖1-3：Threads用戶「Albert Chang」、Meta AI回應Threads用戶「游翔瑜」及Instagram用戶「商祐嘉」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FInstagram-yoag0937552488.png&q=75"></div>
 
 圖1-3：Threads用戶「Albert Chang」、Meta AI回應Threads用戶「游翔瑜」及Instagram用戶「商祐嘉」帖文截圖。
 
@@ -104,9 +104,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---1.png&q=75" alt="圖1-3：Facebook專頁「真相热点」、「热点第一线」以及Threads用戶「蔡雙齊」的帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---2.png&q=75" alt="圖1-3：Facebook專頁「真相热点」、「热点第一线」以及Threads用戶「蔡雙齊」的帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---3.png&q=75" alt="圖1-3：Facebook專頁「真相热点」、「热点第一线」以及Threads用戶「蔡雙齊」的帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F---3.png&q=75"></div>
 
 圖1-3：Facebook專頁「真相热点」、「热点第一线」以及Threads用戶「蔡雙齊」的帖文截圖。
 
@@ -156,13 +156,13 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F1.png&q=75" alt="圖1-5：Threads用戶「Real Moonlight Show🌙」、「Meta AI」、「dan.tw」、Instagram用戶「冰淇淋」和X用戶「MR.486」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F2.png&q=75" alt="圖1-5：Threads用戶「Real Moonlight Show🌙」、「Meta AI」、「dan.tw」、Instagram用戶「冰淇淋」和X用戶「MR.486」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F3.png&q=75" alt="圖1-5：Threads用戶「Real Moonlight Show🌙」、「Meta AI」、「dan.tw」、Instagram用戶「冰淇淋」和X用戶「MR.486」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F3.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F4.png&q=75" alt="圖1-5：Threads用戶「Real Moonlight Show🌙」、「Meta AI」、「dan.tw」、Instagram用戶「冰淇淋」和X用戶「MR.486」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F4.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F5.png&q=75" alt="圖1-5：Threads用戶「Real Moonlight Show🌙」、「Meta AI」、「dan.tw」、Instagram用戶「冰淇淋」和X用戶「MR.486」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F5.png&q=75"></div>
 
 圖1-5：Threads用戶「Real Moonlight Show🌙」、「Meta AI」、「dan.tw」、Instagram用戶「冰淇淋」和X用戶「MR.486」帖文截圖。
 
@@ -180,7 +180,7 @@ X用戶「れみ」於留言貼上另一用戶「スーパーマダオ」（@sup
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F7.png&q=75" alt="圖7-8：日本雜誌《FRIDAY》配圖和網傳影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F8.jpg&q=75" alt="圖7-8：日本雜誌《FRIDAY》配圖和網傳影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F8.jpg&q=75"></div>
 
 圖7-8：日本雜誌《FRIDAY》配圖和網傳影片截圖。
 
@@ -214,9 +214,9 @@ X用戶「れみ」於留言貼上另一用戶「スーパーマダオ」（@sup
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FThreads-a728728728.png&q=75" alt="圖1-3：Threads用戶「張峻瑜」、Facebook用戶「Mike Lin」及Instagram用戶「Tian Xie」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook-Mike-Lin.png&q=75" alt="圖1-3：Threads用戶「張峻瑜」、Facebook用戶「Mike Lin」及Instagram用戶「Tian Xie」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook-Mike-Lin.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=75" alt="圖1-3：Threads用戶「張峻瑜」、Facebook用戶「Mike Lin」及Instagram用戶「Tian Xie」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=75"></div>
 
 圖1-3：Threads用戶「張峻瑜」、Facebook用戶「Mike Lin」及Instagram用戶「Tian Xie」帖文截圖。
 
@@ -270,9 +270,9 @@ Factcheck Lab下載有關數據後，整理出德州及各縣的2025年推算成
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook-------------.png&q=75" alt="圖1-3：Facebook專頁「香港商報」、Threads用戶「Mk」及「messiah.d_eye_tw」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FThreads-mg_30678.png&q=75" alt="圖1-3：Facebook專頁「香港商報」、Threads用戶「Mk」及「messiah.d_eye_tw」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FThreads-mg_30678.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FThreads-messiah.d_eye_tw.png&q=75" alt="圖1-3：Facebook專頁「香港商報」、Threads用戶「Mk」及「messiah.d_eye_tw」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FThreads-messiah.d_eye_tw.png&q=75"></div>
 
 圖1-3：Facebook專頁「香港商報」、Threads用戶「Mk」及「messiah.d_eye_tw」帖文截圖。
 
@@ -280,7 +280,7 @@ Factcheck Lab下載有關數據後，整理出德州及各縣的2025年推算成
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FX-Optimus-RH.png&q=75" alt="圖4-5：X用戶「Optimus RH」及主頁帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FX-Optimus-RH-profile.png&q=75" alt="圖4-5：X用戶「Optimus RH」及主頁帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FX-Optimus-RH-profile.png&q=75"></div>
 
 圖4-5：X用戶「Optimus RH」及主頁帖文截圖。
 
@@ -294,7 +294,7 @@ Factcheck Lab下載有關數據後，整理出德州及各縣的2025年推算成
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FX-Tesla-Media.png&q=75" alt="圖6-7：X用戶「Tesla」及「Tesla Optimus」主頁截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FX-Tesla-Optimus-Media.png&q=75" alt="圖6-7：X用戶「Tesla」及「Tesla Optimus」主頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FX-Tesla-Optimus-Media.png&q=75"></div>
 
 圖6-7：X用戶「Tesla」及「Tesla Optimus」主頁截圖。
 
@@ -326,9 +326,9 @@ Factcheck Lab下載有關數據後，整理出德州及各縣的2025年推算成
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---1-2.png&q=75" alt="圖1-3：Threads用戶「bee」、「Walton Tu」以及Facebook專頁「韓國星程旅遊 Starway Travel 스타웨이」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---2-2.png&q=75" alt="圖1-3：Threads用戶「bee」、「Walton Tu」以及Facebook專頁「韓國星程旅遊 Starway Travel 스타웨이」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---2-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---3-2.png&q=75" alt="圖1-3：Threads用戶「bee」、「Walton Tu」以及Facebook專頁「韓國星程旅遊 Starway Travel 스타웨이」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---3-2.png&q=75"></div>
 
 圖1-3：Threads用戶「bee」、「Walton Tu」以及Facebook專頁「韓國星程旅遊 Starway Travel 스타웨이」帖文截圖。
 
@@ -336,7 +336,7 @@ Factcheck Lab下載有關數據後，整理出德州及各縣的2025年推算成
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---4-3.png&q=75" alt="圖4及5：Threads用戶「ricky_raon」帖文原文及譯文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---5-2.png&q=75" alt="圖4及5：Threads用戶「ricky_raon」帖文原文及譯文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---5-2.png&q=75"></div>
 
 圖4及5：Threads用戶「ricky_raon」帖文原文及譯文截圖。
 
@@ -370,9 +370,9 @@ Facebook用戶「Huang Otto」於2026年11月18日發佈相同影片，但宣稱
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F1-3.png&q=75" alt="圖1-3：Threads用戶「Chang Chang」、Facebook用戶「Huang Otto」和專頁「自由之聲」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F2-2.png&q=75" alt="圖1-3：Threads用戶「Chang Chang」、Facebook用戶「Huang Otto」和專頁「自由之聲」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F2-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F3-2.png&q=75" alt="圖1-3：Threads用戶「Chang Chang」、Facebook用戶「Huang Otto」和專頁「自由之聲」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F3-2.png&q=75"></div>
 
 圖1-3：Threads用戶「Chang Chang」、Facebook用戶「Huang Otto」和專頁「自由之聲」帖文截圖。
 
@@ -390,7 +390,7 @@ Facebook用戶「Huang Otto」於2026年11月18日發佈相同影片，但宣稱
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook-iceman_fox1-profile.png&q=75" alt="圖5-6：Facebook用戶「iceman_fox1」個人檔案和帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F6-1.png&q=75" alt="圖5-6：Facebook用戶「iceman_fox1」個人檔案和帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F6-1.png&q=75"></div>
 
 圖5-6：Facebook用戶「iceman_fox1」個人檔案和帖文截圖。
 
@@ -420,9 +420,9 @@ Facebook用戶「Huang Otto」於2026年11月18日發佈相同影片，但宣稱
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FThreads-writerhk.png&q=75" alt="圖1-3：Threads用戶「作者」、Facebook專頁「作者」及「新唐人快報」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook-------.png&q=75" alt="圖1-3：Threads用戶「作者」、Facebook專頁「作者」及「新唐人快報」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook-------.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook----------------.png&q=75" alt="圖1-3：Threads用戶「作者」、Facebook專頁「作者」及「新唐人快報」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook----------------.png&q=75"></div>
 
 圖1-3：Threads用戶「作者」、Facebook專頁「作者」及「新唐人快報」帖文截圖。
 
@@ -474,9 +474,9 @@ Facebook用戶「Huang Otto」於2026年11月18日發佈相同影片，但宣稱
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook----------2.png&q=75" alt="圖1-3：Facebook專頁「雪行者2」、Threads用戶「吳雨澄」及「高靖智」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FThreads-joanna.j.wu.png&q=75" alt="圖1-3：Facebook專頁「雪行者2」、Threads用戶「吳雨澄」及「高靖智」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FThreads-joanna.j.wu.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FThreads-no13pe.png&q=75" alt="圖1-3：Facebook專頁「雪行者2」、Threads用戶「吳雨澄」及「高靖智」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FThreads-no13pe.png&q=75"></div>
 
 圖1-3：Facebook專頁「雪行者2」、Threads用戶「吳雨澄」及「高靖智」帖文截圖。
 
@@ -484,7 +484,7 @@ Facebook用戶「Huang Otto」於2026年11月18日發佈相同影片，但宣稱
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FX-Kevin-Bass.png&q=75" alt="圖4-5：X用戶「Kevin Bass」帖文截圖及帖文附圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FHWYpOuQXEAARQPq.jpg&q=75" alt="圖4-5：X用戶「Kevin Bass」帖文截圖及帖文附圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FHWYpOuQXEAARQPq.jpg&q=75"></div>
 
 圖4-5：X用戶「Kevin Bass」帖文截圖及帖文附圖。
 
@@ -518,7 +518,7 @@ Factcheck Lab亦收集了《衛報》（The Guardian）列出的眾議院選舉�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FPew-Research-Center.png&q=75" alt="圖8-9：皮尤研究中心網頁及《美聯社》網頁截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FAP-Voter-Poll.png&q=75" alt="圖8-9：皮尤研究中心網頁及《美聯社》網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FAP-Voter-Poll.png&q=75"></div>
 
 圖8-9：皮尤研究中心網頁及《美聯社》網頁截圖。
 
@@ -530,9 +530,9 @@ Factcheck Lab亦收集了《衛報》（The Guardian）列出的眾議院選舉�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FNY-Times-1.png&q=75" alt="圖11-13：《紐約時報》網頁截圖。"></div><p align="center"><em>圖11-13：《紐約時報》網頁截圖。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FNY-Times-2.png&q=75" alt="圖11-13：《紐約時報》網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FNY-Times-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FNY-Times-3.png&q=75" alt="圖11-13：《紐約時報》網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FNY-Times-3.png&q=75"></div>
 
 綜合以上資料判斷，美國民主黨在2026年中期選舉得票大幅增長，有多項因素所致，而且增長橫跨美國各個地區。民調亦顯示不同種族、年齡、性別及學歷的選民均變得更支持民主黨。
 
@@ -566,9 +566,9 @@ Facebook用戶「志苑葉」於11月7日發佈相同截圖並作類似宣稱，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F1-2.png&q=75" alt="圖1-3：Threads用戶「James Li」、「志苑葉」和Facebook用戶「志苑葉」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F2-1.png&q=75" alt="圖1-3：Threads用戶「James Li」、「志苑葉」和Facebook用戶「志苑葉」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F2-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F3-1.png&q=75" alt="圖1-3：Threads用戶「James Li」、「志苑葉」和Facebook用戶「志苑葉」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F3-1.png&q=75"></div>
 
 圖1-3：Threads用戶「James Li」、「志苑葉」和Facebook用戶「志苑葉」帖文截圖。
 
@@ -608,9 +608,9 @@ Facebook用戶「志苑葉」於11月7日發佈相同截圖並作類似宣稱，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---1-1.png&q=75" alt="圖1-3：Threads用戶「s31f_du311」、「朦朦」以及Instagram用戶「semedia_hk」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---2-1.png&q=75" alt="圖1-3：Threads用戶「s31f_du311」、「朦朦」以及Instagram用戶「semedia_hk」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---2-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---3-1.png&q=75" alt="圖1-3：Threads用戶「s31f_du311」、「朦朦」以及Instagram用戶「semedia_hk」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---3-1.png&q=75"></div>
 
 圖1-3：Threads用戶「s31f_du311」、「朦朦」以及Instagram用戶「semedia_hk」帖文截圖。
 
@@ -654,9 +654,9 @@ Factcheck Lab未能找到網傳影片出處。阿科達總統府的官方影片�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---1.png&q=75" alt="圖1-3：Threads用戶「odinkaer」、Facebook專頁「東南傳媒 Southeast Media」以及Instagram用戶「semedia_hk」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---2.png&q=75" alt="圖1-3：Threads用戶「odinkaer」、Facebook專頁「東南傳媒 Southeast Media」以及Instagram用戶「semedia_hk」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---3.png&q=75" alt="圖1-3：Threads用戶「odinkaer」、Facebook專頁「東南傳媒 Southeast Media」以及Instagram用戶「semedia_hk」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---3.png&q=75"></div>
 
 圖1-3：Threads用戶「odinkaer」、Facebook專頁「東南傳媒 Southeast Media」以及Instagram用戶「semedia_hk」帖文截圖。
 
@@ -670,7 +670,7 @@ Factcheck Lab未能找到網傳影片出處。阿科達總統府的官方影片�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---6.png&q=75" alt="圖6及圖7：X用戶「𝐂𝐚𝐬𝐮𝐚𝐥 𝐔𝐥𝐭𝐫𝐚 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥」及X用戶「Erica Bladh」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---7.png&q=75" alt="圖6及圖7：X用戶「𝐂𝐚𝐬𝐮𝐚𝐥 𝐔𝐥𝐭𝐫𝐚 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥」及X用戶「Erica Bladh」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F---7.png&q=75"></div>
 
 圖6及圖7：X用戶「𝐂𝐚𝐬𝐮𝐚𝐥 𝐔𝐥𝐭𝐫𝐚 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥」及X用戶「Erica Bladh」帖文截圖。
 
@@ -706,9 +706,9 @@ Facebook專頁「萬年東海模型玩具」於10月31日發佈相同圖片並�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F1.png&q=75" alt="圖1-3：Threads用戶「YiFeng Su」、「TW洪先生」和Facebook專頁「萬年東海模型玩具」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F2.png&q=75" alt="圖1-3：Threads用戶「YiFeng Su」、「TW洪先生」和Facebook專頁「萬年東海模型玩具」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F3.png&q=75" alt="圖1-3：Threads用戶「YiFeng Su」、「TW洪先生」和Facebook專頁「萬年東海模型玩具」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F3.png&q=75"></div>
 
 圖1-3：Threads用戶「YiFeng Su」、「TW洪先生」和Facebook專頁「萬年東海模型玩具」帖文截圖。
 
@@ -718,7 +718,7 @@ Facebook專頁「萬年東海模型玩具」於10月31日發佈相同圖片並�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F4.png&q=75" alt="圖4-5：Instagram用戶「Vertex Official」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F5.png&q=75" alt="圖4-5：Instagram用戶「Vertex Official」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F5.png&q=75"></div>
 
 圖4-5：Instagram用戶「Vertex Official」帖文截圖。
 
@@ -726,7 +726,7 @@ Facebook專頁「萬年東海模型玩具」於10月31日發佈相同圖片並�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F6.png&q=75" alt="圖6：Instagram用戶「Vertex Official」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F7.png&q=75" alt="圖6：Instagram用戶「Vertex Official」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2F7.png&q=75"></div>
 
 圖6：Instagram用戶「Vertex Official」帖文截圖。
 
@@ -760,11 +760,11 @@ Facebook上有其他用戶分享了「張桂堂」的帖文，例如用戶「蘇
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-masakuni_0604.png&q=75" alt="圖1-4：Threads用戶「林政國」、Facebook用戶「張桂堂」、「蘇志成」及「桑普」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-----------1.png&q=75" alt="圖1-4：Threads用戶「林政國」、Facebook用戶「張桂堂」、「蘇志成」及「桑普」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-----------1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-----------2.png&q=75" alt="圖1-4：Threads用戶「林政國」、Facebook用戶「張桂堂」、「蘇志成」及「桑普」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-----------2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-------.png&q=75" alt="圖1-4：Threads用戶「林政國」、Facebook用戶「張桂堂」、「蘇志成」及「桑普」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-------.png&q=75"></div>
 
 圖1-4：Threads用戶「林政國」、Facebook用戶「張桂堂」、「蘇志成」及「桑普」帖文截圖。
 
@@ -772,7 +772,7 @@ Facebook上有其他用戶分享了「張桂堂」的帖文，例如用戶「蘇
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FX-El-Trumpista.png&q=75" alt="圖5-6：X用戶「El Trumpista」帖文及翻譯版本截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FX-El-Trumpista-translated.png&q=75" alt="圖5-6：X用戶「El Trumpista」帖文及翻譯版本截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FX-El-Trumpista-translated.png&q=75"></div>
 
 圖5-6：X用戶「El Trumpista」帖文及翻譯版本截圖。
 
@@ -816,9 +816,9 @@ Threads用戶「劉小涼」於10月20日發佈相似影片並作類似宣稱。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.png&q=75" alt="圖1-3：Facebook專頁「渾水財經Channel」、「8视界新闻新加坡 8world News」及Threads用戶「劉小涼」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-4.png&q=75" alt="圖1-3：Facebook專頁「渾水財經Channel」、「8视界新闻新加坡 8world News」及Threads用戶「劉小涼」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-4.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F3-4.png&q=75" alt="圖1-3：Facebook專頁「渾水財經Channel」、「8视界新闻新加坡 8world News」及Threads用戶「劉小涼」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F3-4.png&q=75"></div>
 
 圖1-3：Facebook專頁「渾水財經Channel」、「8视界新闻新加坡 8world News」及Threads用戶「劉小涼」帖文截圖。
 
@@ -836,7 +836,7 @@ Facebook專頁「8视界新闻新加坡 8world News」影片左上角註明來�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F7-1.jpg&q=75" alt="圖7-8：X用戶「날먹봇(Premium+)」影片第13秒和Google地圖實景截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F8.jpg&q=75" alt="圖7-8：X用戶「날먹봇(Premium+)」影片第13秒和Google地圖實景截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F8.jpg&q=75"></div>
 
 圖7-8：X用戶「날먹봇(Premium+)」影片第13秒和Google地圖實景截圖。
 
@@ -870,9 +870,9 @@ Facebook專頁「8视界新闻新加坡 8world News」影片左上角註明來�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-f34.5777.png&q=75" alt="圖1-3：Threads用戶「G時新聞」、「Tsubasa Asuka」及「Chiu Saki」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-asukaryosuke.png&q=75" alt="圖1-3：Threads用戶「G時新聞」、「Tsubasa Asuka」及「Chiu Saki」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-asukaryosuke.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Chiu-Saki---------------------------------------.png&q=75" alt="圖1-3：Threads用戶「G時新聞」、「Tsubasa Asuka」及「Chiu Saki」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Chiu-Saki---------------------------------------.png&q=75"></div>
 
 圖1-3：Threads用戶「G時新聞」、「Tsubasa Asuka」及「Chiu Saki」帖文截圖。
 
@@ -884,9 +884,9 @@ Facebook專頁「8视界新闻新加坡 8world News」影片左上角註明來�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films.png&q=75" alt="圖4-6：Instagram用戶「Jaranor Films」帖文、Instagram頁面及其YouTube影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films-videos.png&q=75" alt="圖4-6：Instagram用戶「Jaranor Films」帖文、Instagram頁面及其YouTube影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FInstagram-jaranor.films-videos.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FYouTube-Jaranor-Films.png&q=75" alt="圖4-6：Instagram用戶「Jaranor Films」帖文、Instagram頁面及其YouTube影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FYouTube-Jaranor-Films.png&q=75"></div>
 
 圖4-6：Instagram用戶「Jaranor Films」帖文、Instagram頁面及其YouTube影片截圖。
 
@@ -894,7 +894,7 @@ Facebook專頁「8视界新闻新加坡 8world News」影片左上角註明來�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2Fvideo-0003.jpg&q=75" alt="圖7-8：網傳影片截圖。"></div><p align="center"><em>圖7-8：網傳影片截圖。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2Fvideo-0004.jpg&q=75" alt="圖7-8：網傳影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2Fvideo-0004.jpg&q=75"></div>
 
 在Google搜尋「Eiffel Tower top close up」，可找到圖庫網站Getty Images一張巴黎鐵塔頂端照片。 [13]
 
@@ -902,9 +902,9 @@ Facebook專頁「8视界新闻新加坡 8world News」影片左上角註明來�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FEiffel-Tower-website.png&q=75" alt="圖9-11：巴黎鐵塔網站截圖、《維基百科》照片（Photo Credit: Taxiarchos228, Siren-Com）"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FEiffel_Tower_spire-_10_October_2010.jpg&q=75" alt="圖9-11：巴黎鐵塔網站截圖、《維基百科》照片（Photo Credit: Taxiarchos228, Siren-Com）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FEiffel_Tower_spire-_10_October_2010.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FTour_Eiffel_le_sommet_08-2015-1.jpg&q=75" alt="圖9-11：巴黎鐵塔網站截圖、《維基百科》照片（Photo Credit: Taxiarchos228, Siren-Com）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FTour_Eiffel_le_sommet_08-2015-1.jpg&q=75"></div>
 
 圖9-11：巴黎鐵塔網站截圖、《維基百科》照片（Photo Credit: Taxiarchos228, Siren-Com）
 
@@ -944,9 +944,9 @@ Meta於2026年7月推出其AI影像生成模型，並表示會在所生成之影
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---1-2.png&q=75" alt="圖1-3：Facebook用戶「Eric Choy」、專頁「生酮感受 x Wellness Wonderland」及專頁「Heavy-Weather Fashion」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---2-2.png&q=75" alt="圖1-3：Facebook用戶「Eric Choy」、專頁「生酮感受 x Wellness Wonderland」及專頁「Heavy-Weather Fashion」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---2-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---3-2.png&q=75" alt="圖1-3：Facebook用戶「Eric Choy」、專頁「生酮感受 x Wellness Wonderland」及專頁「Heavy-Weather Fashion」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---3-2.png&q=75"></div>
 
 圖1-3：Facebook用戶「Eric Choy」、專頁「生酮感受 x Wellness Wonderland」及專頁「Heavy-Weather Fashion」帖文截圖。
 
@@ -954,7 +954,7 @@ Meta於2026年7月推出其AI影像生成模型，並表示會在所生成之影
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---4-1.png&q=75" alt="圖4-5：Getty Images搜尋結果頁面及照片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---5-2.png&q=75" alt="圖4-5：Getty Images搜尋結果頁面及照片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---5-2.png&q=75"></div>
 
 圖4-5：Getty Images搜尋結果頁面及照片截圖。
 
@@ -966,7 +966,7 @@ Meta於2026年7月推出其AI影像生成模型，並表示會在所生成之影
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---7-2.png&q=75" alt="圖7-8：X用戶「The Resonance」帖文及影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---8-2.png&q=75" alt="圖7-8：X用戶「The Resonance」帖文及影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---8-2.png&q=75"></div>
 
 圖7-8：X用戶「The Resonance」帖文及影片截圖。
 
@@ -998,11 +998,11 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook----------.png&q=75" alt="圖1-4：Facebook用戶「胡川安」、Threads用戶「Don」、「莊定勳」及「路人NPC」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-weiidondon.png&q=75" alt="圖1-4：Facebook用戶「胡川安」、Threads用戶「Don」、「莊定勳」及「路人NPC」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-weiidondon.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-marco_zhuang.png&q=75" alt="圖1-4：Facebook用戶「胡川安」、Threads用戶「Don」、「莊定勳」及「路人NPC」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-marco_zhuang.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-semiaaallll.png&q=75" alt="圖1-4：Facebook用戶「胡川安」、Threads用戶「Don」、「莊定勳」及「路人NPC」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-semiaaallll.png&q=75"></div>
 
 圖1-4：Facebook用戶「胡川安」、Threads用戶「Don」、「莊定勳」及「路人NPC」帖文截圖。
 
@@ -1010,7 +1010,7 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy.png&q=75" alt="圖5-6：Facebook專頁「Hkaiguy」帖文及AI內容標籤截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-AI-label.png&q=75" alt="圖5-6：Facebook專頁「Hkaiguy」帖文及AI內容標籤截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-AI-label.png&q=75"></div>
 
 圖5-6：Facebook專頁「Hkaiguy」帖文及AI內容標籤截圖。
 
@@ -1022,9 +1022,9 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-1.png&q=75" alt="圖8-10：Facebook專頁「Hkaiguy」影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-2.png&q=75" alt="圖8-10：Facebook專頁「Hkaiguy」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-3.png&q=75" alt="圖8-10：Facebook專頁「Hkaiguy」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-3.png&q=75"></div>
 
 圖8-10：Facebook專頁「Hkaiguy」影片截圖。
 
@@ -1060,9 +1060,9 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---1-1.png&q=75" alt="圖1-3：Facebook專頁「兩岸時事評論」、Facebook用戶「Jerry Hu」以及Threads用戶「dandan22101」發佈帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---2-1.png&q=75" alt="圖1-3：Facebook專頁「兩岸時事評論」、Facebook用戶「Jerry Hu」以及Threads用戶「dandan22101」發佈帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---2-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---3-1.png&q=75" alt="圖1-3：Facebook專頁「兩岸時事評論」、Facebook用戶「Jerry Hu」以及Threads用戶「dandan22101」發佈帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---3-1.png&q=75"></div>
 
 圖1-3：Facebook專頁「兩岸時事評論」、Facebook用戶「Jerry Hu」以及Threads用戶「dandan22101」發佈帖文截圖。
 
@@ -1076,7 +1076,7 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---6-1.png&q=75" alt="圖6-7：「Angeldeer」」回覆其他抖音用戶留言截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---7-1.png&q=75" alt="圖6-7：「Angeldeer」」回覆其他抖音用戶留言截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---7-1.png&q=75"></div>
 
 圖6-7：「Angeldeer」」回覆其他抖音用戶留言截圖。
 
@@ -1086,7 +1086,7 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---9-1.png&q=75" alt="圖9-10：抖音用戶「馒头：」影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---10-1.png&q=75" alt="圖9-10：抖音用戶「馒头：」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---10-1.png&q=75"></div>
 
 圖9-10：抖音用戶「馒头：」影片截圖。
 
@@ -1114,9 +1114,9 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Brisbane-Foodie----------------------.png&q=75" alt="圖1-3：Facebook用戶「Runcorn Lee」、Threads用戶「KinPong / EDPLfilm. ArtDir 電鑽重創影像 藝術總監」及「Allen」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-kpsoil.png&q=75" alt="圖1-3：Facebook用戶「Runcorn Lee」、Threads用戶「KinPong / EDPLfilm. ArtDir 電鑽重創影像 藝術總監」及「Allen」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-kpsoil.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-allen_09011004.png&q=75" alt="圖1-3：Facebook用戶「Runcorn Lee」、Threads用戶「KinPong / EDPLfilm. ArtDir 電鑽重創影像 藝術總監」及「Allen」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FThreads-allen_09011004.png&q=75"></div>
 
 圖1-3：Facebook用戶「Runcorn Lee」、Threads用戶「KinPong / EDPLfilm. ArtDir 電鑽重創影像 藝術總監」及「Allen」帖文截圖。
 
@@ -1158,9 +1158,9 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1.png&q=75" alt="圖1-3：Threads用戶「Soo Lee」、Instagram用戶「So Lee」和Facebook用戶「Xian Xiu Cai」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-3.png&q=75" alt="圖1-3：Threads用戶「Soo Lee」、Instagram用戶「So Lee」和Facebook用戶「Xian Xiu Cai」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-3.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F3-3.png&q=75" alt="圖1-3：Threads用戶「Soo Lee」、Instagram用戶「So Lee」和Facebook用戶「Xian Xiu Cai」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F3-3.png&q=75"></div>
 
 圖1-3：Threads用戶「Soo Lee」、Instagram用戶「So Lee」和Facebook用戶「Xian Xiu Cai」帖文截圖。
 
@@ -1182,7 +1182,7 @@ Google逆向搜尋的另一結果為《莫斯科時報》（The Moscow Times）�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2Fvko-navigation-intro-01.jpg&q=75" alt="圖6-7：工作室「Artlebedev」為伏努科沃機場設計的視覺導覽和網傳影片第2秒截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F7.jpg&q=75" alt="圖6-7：工作室「Artlebedev」為伏努科沃機場設計的視覺導覽和網傳影片第2秒截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F7.jpg&q=75"></div>
 
 圖6-7：工作室「Artlebedev」為伏努科沃機場設計的視覺導覽和網傳影片第2秒截圖。
 
@@ -1216,9 +1216,9 @@ Google逆向搜尋的另一結果為《莫斯科時報》（The Moscow Times）�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---1.png&q=75" alt="圖1-3：Threads用戶「richmond.777」、「signmking」以及Facebook專頁「作者」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---2.png&q=75" alt="圖1-3：Threads用戶「richmond.777」、「signmking」以及Facebook專頁「作者」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---3.png&q=75" alt="圖1-3：Threads用戶「richmond.777」、「signmking」以及Facebook專頁「作者」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---3.png&q=75"></div>
 
 圖1-3：Threads用戶「richmond.777」、「signmking」以及Facebook專頁「作者」帖文截圖。
 
@@ -1246,9 +1246,9 @@ Threads用戶「richmond.777」及「signmking」的帖文及影片均沒有提�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---9.png&q=75" alt="圖9-11：Instagram用戶「romchik0101」主頁，10月1日帖文及10月5日帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---10.png&q=75" alt="圖9-11：Instagram用戶「romchik0101」主頁，10月1日帖文及10月5日帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---10.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---11.png&q=75" alt="圖9-11：Instagram用戶「romchik0101」主頁，10月1日帖文及10月5日帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F---11.png&q=75"></div>
 
 圖9-11：Instagram用戶「romchik0101」主頁，10月1日帖文及10月5日帖文截圖。
 
@@ -1282,11 +1282,11 @@ Threads用戶「YiFeng Su」於9月26日發佈相似片段並作類似聲稱。 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.png&q=75" alt="圖1-4：Facebook專頁「大紀元時報 - 台灣(The Epoch Times - Taiwan)」、Threads用戶「YiFeng Su」、X用戶「找尋歷史腳步-柏」和YouTube頻道「升旗易日報」影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-1.png&q=75" alt="圖1-4：Facebook專頁「大紀元時報 - 台灣(The Epoch Times - Taiwan)」、Threads用戶「YiFeng Su」、X用戶「找尋歷史腳步-柏」和YouTube頻道「升旗易日報」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F3-1.png&q=75" alt="圖1-4：Facebook專頁「大紀元時報 - 台灣(The Epoch Times - Taiwan)」、Threads用戶「YiFeng Su」、X用戶「找尋歷史腳步-柏」和YouTube頻道「升旗易日報」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F3-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F4-1.png&q=75" alt="圖1-4：Facebook專頁「大紀元時報 - 台灣(The Epoch Times - Taiwan)」、Threads用戶「YiFeng Su」、X用戶「找尋歷史腳步-柏」和YouTube頻道「升旗易日報」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F4-1.png&q=75"></div>
 
 圖1-4：Facebook專頁「大紀元時報 - 台灣(The Epoch Times - Taiwan)」、Threads用戶「YiFeng Su」、X用戶「找尋歷史腳步-柏」和YouTube頻道「升旗易日報」影片截圖。
 
@@ -1298,7 +1298,7 @@ Threads用戶「YiFeng Su」於9月26日發佈相似片段並作類似聲稱。 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F5-4.jpg&q=75" alt="圖5-6：《今日美國》影片截圖。"></div><p align="center"><em>圖5-6：《今日美國》影片截圖。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F6.jpg&q=75" alt="圖5-6：《今日美國》影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F6.jpg&q=75"></div>
 
 由此可見，在網傳片段拍攝時，特朗普和梅拉尼婭已跟習近平和彭麗媛分別握手。梅拉尼婭舉起右手的同時，彭麗媛亦舉起雙手合十，雙方此處應為互相道別。網傳片段刪去早前雙方互相握手畫面，抽離原有脈絡，令人認為梅拉尼婭拒絕與習近平握手，屬誤導內容。
 
@@ -1336,9 +1336,9 @@ Threads用戶「YiFeng Su」於9月26日發佈相似片段並作類似聲稱。 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-neiwa_bushiwa.png&q=75" alt="圖1-3：Threads用戶「奶蛙不是蛙」帖文、抖音用戶「百物娱乐」影片及Google搜尋頁面截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FGoogle---.png&q=75" alt="圖1-3：Threads用戶「奶蛙不是蛙」帖文、抖音用戶「百物娱乐」影片及Google搜尋頁面截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FGoogle---.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fdouyin-----.png&q=75" alt="圖1-3：Threads用戶「奶蛙不是蛙」帖文、抖音用戶「百物娱乐」影片及Google搜尋頁面截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fdouyin-----.png&q=75"></div>
 
 圖1-3：Threads用戶「奶蛙不是蛙」帖文、抖音用戶「百物娱乐」影片及Google搜尋頁面截圖。
 
@@ -1384,9 +1384,9 @@ Facebook用戶「Wen Wen」以及用戶「Keith Choy」分別於群組「TEMERLO
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-everything_acc_tw.png&q=75" alt="圖1-3：Threads用戶「愛麗的美麗空間 -愛麗的日常」、Facebook用戶「Wen Wen」和「Keith Choy」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FFacebook-Wen-Wen.png&q=75" alt="圖1-3：Threads用戶「愛麗的美麗空間 -愛麗的日常」、Facebook用戶「Wen Wen」和「Keith Choy」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FFacebook-Wen-Wen.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FFacebook-Keith-Choy.png&q=75" alt="圖1-3：Threads用戶「愛麗的美麗空間 -愛麗的日常」、Facebook用戶「Wen Wen」和「Keith Choy」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FFacebook-Keith-Choy.png&q=75"></div>
 
 圖1-3：Threads用戶「愛麗的美麗空間 -愛麗的日常」、Facebook用戶「Wen Wen」和「Keith Choy」帖文截圖。
 
@@ -1394,7 +1394,7 @@ Facebook用戶「Wen Wen」以及用戶「Keith Choy」分別於群組「TEMERLO
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fvideo-1.jpg&q=75" alt="圖4-5：網傳影片截圖。"></div><p align="center"><em>圖4-5：網傳影片截圖。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fvideo-2.jpg&q=75" alt="圖4-5：網傳影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fvideo-2.jpg&q=75"></div>
 
 影片下方顯示水印「TECHHALLA」，在Google搜尋該字串可發現同名X用戶「TechHalla」，個人檔案簡介為一名西班牙的AI內容創作者與教育者。 [5] 該用戶於2026年9月17日發佈更為清晰的相同影片，帖文標註為由AI生成。 [6]
 
@@ -1432,11 +1432,11 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F1-1.png&q=75" alt="圖1-4：Facebook用戶「Lầm Vĩnh Phúng」、「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻视频」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2-1.png&q=75" alt="圖1-4：Facebook用戶「Lầm Vĩnh Phúng」、「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻视频」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F3-1.png&q=75" alt="圖1-4：Facebook用戶「Lầm Vĩnh Phúng」、「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻视频」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F3-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F4-1.png&q=75" alt="圖1-4：Facebook用戶「Lầm Vĩnh Phúng」、「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻视频」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F4-1.png&q=75"></div>
 
 圖1-4：Facebook用戶「Lầm Vĩnh Phúng」、「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻视频」帖文截圖。
 
@@ -1450,7 +1450,7 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F6-1.png&q=75" alt="圖6-7：TikTok用戶「Wildly Ridiculous」帖文和主頁截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F7.png&q=75" alt="圖6-7：TikTok用戶「Wildly Ridiculous」帖文和主頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F7.png&q=75"></div>
 
 圖6-7：TikTok用戶「Wildly Ridiculous」帖文和主頁截圖。
 
@@ -1490,9 +1490,9 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-ng.johnng.png&q=75" alt="圖1-3：Threads用戶「John Ng」、「辛鹏」及Facebook專頁「Popcorn Moment」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-xinpengjilin.png&q=75" alt="圖1-3：Threads用戶「John Ng」、「辛鹏」及Facebook專頁「Popcorn Moment」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-xinpengjilin.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FFacebook-Popcorn-Moment.png&q=75" alt="圖1-3：Threads用戶「John Ng」、「辛鹏」及Facebook專頁「Popcorn Moment」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FFacebook-Popcorn-Moment.png&q=75"></div>
 
 圖1-3：Threads用戶「John Ng」、「辛鹏」及Facebook專頁「Popcorn Moment」帖文截圖。
 
@@ -1500,7 +1500,7 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-xinpengjilin-video-0002-crop.jpg&q=75" alt="圖4-5：Threads用戶「辛鹏」影片截圖（圖4經Factcheck Lab剪裁）。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-xinpengjilin-video-0015.jpg&q=75" alt="圖4-5：Threads用戶「辛鹏」影片截圖（圖4經Factcheck Lab剪裁）。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-xinpengjilin-video-0015.jpg&q=75"></div>
 
 圖4-5：Threads用戶「辛鹏」影片截圖（圖4經Factcheck Lab剪裁）。
 
@@ -1510,7 +1510,7 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fweibo-------.png&q=75" alt="圖6-7：微博用戶「我要反三俗呀」及「余一曼」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fweibo----.png&q=75" alt="圖6-7：微博用戶「我要反三俗呀」及「余一曼」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fweibo----.png&q=75"></div>
 
 圖6-7：微博用戶「我要反三俗呀」及「余一曼」帖文截圖。
 
@@ -1518,7 +1518,7 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fbilibili-----------.png&q=75" alt="圖8-9：Bilibili用戶「夜之城精神科强尼院长」影片及Facebook用戶「念念」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FFacebook---.png&q=75" alt="圖8-9：Bilibili用戶「夜之城精神科强尼院长」影片及Facebook用戶「念念」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FFacebook---.png&q=75"></div>
 
 圖8-9：Bilibili用戶「夜之城精神科强尼院长」影片及Facebook用戶「念念」帖文截圖。
 
@@ -1526,15 +1526,15 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fweibo-----1.jpg&q=75" alt="圖10-15：微博用戶「余一曼」影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fweibo-----2.jpg&q=75" alt="圖10-15：微博用戶「余一曼」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fweibo-----2.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fweibo-----3.jpg&q=75" alt="圖10-15：微博用戶「余一曼」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fweibo-----3.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fweibo-----4.jpg&q=75" alt="圖10-15：微博用戶「余一曼」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fweibo-----4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fweibo-----5.jpg&q=75" alt="圖10-15：微博用戶「余一曼」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fweibo-----5.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fweibo-----6.jpg&q=75" alt="圖10-15：微博用戶「余一曼」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fweibo-----6.jpg&q=75"></div>
 
 圖10-15：微博用戶「余一曼」影片截圖。
 
@@ -1542,7 +1542,7 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FYouTube-TVBS-1.png&q=75" alt="圖16-17：《TVBS新聞》YouTube影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FYouTube-TVBS-2.png&q=75" alt="圖16-17：《TVBS新聞》YouTube影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FYouTube-TVBS-2.png&q=75"></div>
 
 圖16-17：《TVBS新聞》YouTube影片截圖。
 
@@ -1574,9 +1574,9 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-hongyongxian7.png&q=75" alt="圖1-3：Threads用戶「洪詠嫺」帖文及Meta AI回應截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-Meta-AI-1.png&q=75" alt="圖1-3：Threads用戶「洪詠嫺」帖文及Meta AI回應截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-Meta-AI-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-Meta-AI-2.png&q=75" alt="圖1-3：Threads用戶「洪詠嫺」帖文及Meta AI回應截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-Meta-AI-2.png&q=75"></div>
 
 圖1-3：Threads用戶「洪詠嫺」帖文及Meta AI回應截圖。
 
@@ -1586,9 +1586,9 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FFacebook-Sugar-Huang.png&q=75" alt="圖4-6：Facebook用戶「Sugar Huang」、TikTok用戶「Light one」及Facebook用戶「李東昇」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FTikTok-light.one8.png&q=75" alt="圖4-6：Facebook用戶「Sugar Huang」、TikTok用戶「Light one」及Facebook用戶「李東昇」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FTikTok-light.one8.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FFacebook----.png&q=75" alt="圖4-6：Facebook用戶「Sugar Huang」、TikTok用戶「Light one」及Facebook用戶「李東昇」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FFacebook----.png&q=75"></div>
 
 圖4-6：Facebook用戶「Sugar Huang」、TikTok用戶「Light one」及Facebook用戶「李東昇」帖文截圖。
 
@@ -1602,7 +1602,7 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-quizard.ai.png&q=75" alt="圖8-9：「Quizard AI」Instagram及TikTok影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FTikTok-quizard.ai.png&q=75" alt="圖8-9：「Quizard AI」Instagram及TikTok影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FTikTok-quizard.ai.png&q=75"></div>
 
 圖8-9：「Quizard AI」Instagram及TikTok影片截圖。
 
@@ -1610,7 +1610,7 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-quizard.ai-2.png&q=75" alt="圖10-11：「Quizard AI」Instagram影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-quizard.ai-3.png&q=75" alt="圖10-11：「Quizard AI」Instagram影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-quizard.ai-3.png&q=75"></div>
 
 圖10-11：「Quizard AI」Instagram影片截圖。
 
@@ -1644,9 +1644,9 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fthreads-drk.health.png&q=75" alt="圖1-3：「Dr. K 保健專科」Threads帳戶、Instagram帳戶及Facebook專頁帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-drk.health.png&q=75" alt="圖1-3：「Dr. K 保健專科」Threads帳戶、Instagram帳戶及Facebook專頁帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-drk.health.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FFacebook-Dr.-K-----.png&q=75" alt="圖1-3：「Dr. K 保健專科」Threads帳戶、Instagram帳戶及Facebook專頁帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FFacebook-Dr.-K-----.png&q=75"></div>
 
 圖1-3：「Dr. K 保健專科」Threads帳戶、Instagram帳戶及Facebook專頁帖文截圖。
 
@@ -1656,7 +1656,7 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2Fvideo-0013.jpg&q=75" alt="圖4-5：「Dr. K 保健專科」影片截圖、美國公共醫學中心網頁截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FPMC.png&q=75" alt="圖4-5：「Dr. K 保健專科」影片截圖、美國公共醫學中心網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FPMC.png&q=75"></div>
 
 圖4-5：「Dr. K 保健專科」影片截圖、美國公共醫學中心網頁截圖。
 
@@ -1706,9 +1706,9 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F-1-------Facebook----.png&q=75" alt="圖1-3：《晴報》Facebook專頁以及「唐生大地震」Facebook專頁及Instagram發佈帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F-2--------Facebook------.png&q=75" alt="圖1-3：《晴報》Facebook專頁以及「唐生大地震」Facebook專頁及Instagram發佈帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F-2--------Facebook------.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F-3--------Instagram----.png&q=75" alt="圖1-3：《晴報》Facebook專頁以及「唐生大地震」Facebook專頁及Instagram發佈帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F-3--------Instagram----.png&q=75"></div>
 
 圖1-3：《晴報》Facebook專頁以及「唐生大地震」Facebook專頁及Instagram發佈帖文截圖。
 
@@ -1766,11 +1766,11 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F1.png&q=75" alt="圖1-4：Facebook用戶「主席」、「Lojacky Lo」、「车宏年」及X用戶「0」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2.png&q=75" alt="圖1-4：Facebook用戶「主席」、「Lojacky Lo」、「车宏年」及X用戶「0」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F3.png&q=75" alt="圖1-4：Facebook用戶「主席」、「Lojacky Lo」、「车宏年」及X用戶「0」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F3.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F4.png&q=75" alt="圖1-4：Facebook用戶「主席」、「Lojacky Lo」、「车宏年」及X用戶「0」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F4.png&q=75"></div>
 
 圖1-4：Facebook用戶「主席」、「Lojacky Lo」、「车宏年」及X用戶「0」帖文截圖。
 
@@ -1782,7 +1782,7 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F5.png&q=75" alt="圖5-6：Instagram用戶「Leigh Coates」帖文及回覆截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F6.png&q=75" alt="圖5-6：Instagram用戶「Leigh Coates」帖文及回覆截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2F6.png&q=75"></div>
 
 圖5-6：Instagram用戶「Leigh Coates」帖文及回覆截圖。
 
@@ -1816,9 +1816,9 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook-Calvin-Open.png&q=75" alt="圖1-3：Facebook用戶「張嘉文」、Instagram用戶「Calvin Open」及Gettr用戶「First Notice」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-gaga0098-1.png&q=75" alt="圖1-3：Facebook用戶「張嘉文」、Instagram用戶「Calvin Open」及Gettr用戶「First Notice」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-gaga0098-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FGettr-First-Notice-1.png&q=75" alt="圖1-3：Facebook用戶「張嘉文」、Instagram用戶「Calvin Open」及Gettr用戶「First Notice」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FGettr-First-Notice-1.png&q=75"></div>
 
 圖1-3：Facebook用戶「張嘉文」、Instagram用戶「Calvin Open」及Gettr用戶「First Notice」帖文截圖。
 
@@ -1860,9 +1860,9 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=75" alt="圖1-3：Facebook專頁「作者」及其Instagram帳戶帖文、Facebook專頁「雪行者2」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=75" alt="圖1-3：Facebook專頁「作者」及其Instagram帳戶帖文、Facebook專頁「雪行者2」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook----2-1.png&q=75" alt="圖1-3：Facebook專頁「作者」及其Instagram帳戶帖文、Facebook專頁「雪行者2」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook----2-1.png&q=75"></div>
 
 圖1-3：Facebook專頁「作者」及其Instagram帳戶帖文、Facebook專頁「雪行者2」帖文截圖。
 
@@ -1928,9 +1928,9 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-1-Threads---ryanpualpual--.png&q=75" alt="圖1-3：Threads用戶「ryanpualpual」、Threads用戶「pcc9431」及Facebook專頁「自由之聲」發佈的帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-2-Threads---pcc9431-.png&q=75" alt="圖1-3：Threads用戶「ryanpualpual」、Threads用戶「pcc9431」及Facebook專頁「自由之聲」發佈的帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-2-Threads---pcc9431-.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-3-Facebook--------.png&q=75" alt="圖1-3：Threads用戶「ryanpualpual」、Threads用戶「pcc9431」及Facebook專頁「自由之聲」發佈的帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-3-Facebook--------.png&q=75"></div>
 
 圖1-3：Threads用戶「ryanpualpual」、Threads用戶「pcc9431」及Facebook專頁「自由之聲」發佈的帖文截圖。
 
@@ -1946,9 +1946,9 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-5-X---------.png&q=75" alt="圖5-7：X用戶「羅翔～破幕推牆」帖文截圖、顯示「出境登記表」之附圖及帖文下另一網民回應截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-6------.jpeg&q=75" alt="圖5-7：X用戶「羅翔～破幕推牆」帖文截圖、顯示「出境登記表」之附圖及帖文下另一網民回應截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-6------.jpeg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-7-------.jpeg&q=75" alt="圖5-7：X用戶「羅翔～破幕推牆」帖文截圖、顯示「出境登記表」之附圖及帖文下另一網民回應截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-7-------.jpeg&q=75"></div>
 
 圖5-7：X用戶「羅翔～破幕推牆」帖文截圖、顯示「出境登記表」之附圖及帖文下另一網民回應截圖。
 
@@ -1988,11 +1988,11 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F1-2.png&q=75" alt="圖1-4：Threads用戶「Nick Huang」和「maggie」、Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F2-2.png&q=75" alt="圖1-4：Threads用戶「Nick Huang」和「maggie」、Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F2-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F3-2.png&q=75" alt="圖1-4：Threads用戶「Nick Huang」和「maggie」、Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F3-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F4-2.png&q=75" alt="圖1-4：Threads用戶「Nick Huang」和「maggie」、Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F4-2.png&q=75"></div>
 
 圖1-4：Threads用戶「Nick Huang」和「maggie」、Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」帖文截圖。
 
@@ -2006,9 +2006,9 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F6.jpg&q=75" alt="圖6-8：網傳影片第7秒截圖（紅框為Factcheck Lab所加）。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F7-1.jpg&q=75" alt="圖6-8：網傳影片第7秒截圖（紅框為Factcheck Lab所加）。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F7-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F8.jpg&q=75" alt="圖6-8：網傳影片第7秒截圖（紅框為Factcheck Lab所加）。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F8.jpg&q=75"></div>
 
 圖6-8：網傳影片第7秒截圖（紅框為Factcheck Lab所加）。
 
@@ -2016,7 +2016,7 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F9-1.png&q=75" alt="圖9-10：Instagram用戶「tananut」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10-1.png&q=75" alt="圖9-10：Instagram用戶「tananut」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10-1.png&q=75"></div>
 
 圖9-10：Instagram用戶「tananut」帖文截圖。
 
@@ -2050,9 +2050,9 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FThreads-monaco_268.png&q=75" alt="圖1-3：Threads用戶「R」、Facebook專頁「雪行者2」及X用戶「Nicolas Hulscher, MPH」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook----2.png&q=75" alt="圖1-3：Threads用戶「R」、Facebook專頁「雪行者2」及X用戶「Nicolas Hulscher, MPH」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook----2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FX-Nicolas-Hulscher.png&q=75" alt="圖1-3：Threads用戶「R」、Facebook專頁「雪行者2」及X用戶「Nicolas Hulscher, MPH」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FX-Nicolas-Hulscher.png&q=75"></div>
 
 圖1-3：Threads用戶「R」、Facebook專頁「雪行者2」及X用戶「Nicolas Hulscher, MPH」帖文截圖。
 
@@ -2100,11 +2100,11 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F1-1.png&q=75" alt="圖1-4：Threads用戶「Chang Chang」、「曾憲鴻」、Facebook用戶「车宏年」和X用戶「悉尼閒人」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F2-1.png&q=75" alt="圖1-4：Threads用戶「Chang Chang」、「曾憲鴻」、Facebook用戶「车宏年」和X用戶「悉尼閒人」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F2-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F3-1.png&q=75" alt="圖1-4：Threads用戶「Chang Chang」、「曾憲鴻」、Facebook用戶「车宏年」和X用戶「悉尼閒人」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F3-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F4-1.png&q=75" alt="圖1-4：Threads用戶「Chang Chang」、「曾憲鴻」、Facebook用戶「车宏年」和X用戶「悉尼閒人」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F4-1.png&q=75"></div>
 
 圖1-4：Threads用戶「Chang Chang」、「曾憲鴻」、Facebook用戶「车宏年」和X用戶「悉尼閒人」帖文截圖。
 
@@ -2116,7 +2116,7 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F6.jpeg&q=75" alt="圖6-7：英國《獨立報》配圖與網傳圖片。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F7.jpg&q=75" alt="圖6-7：英國《獨立報》配圖與網傳圖片。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F7.jpg&q=75"></div>
 
 圖6-7：英國《獨立報》配圖與網傳圖片。
 
@@ -2124,7 +2124,7 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F8-1.png&q=75" alt="圖8-9：Google地圖實景截圖。"></div><p align="center"><em>圖8-9：Google地圖實景截圖。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F9.png&q=75" alt="圖8-9：Google地圖實景截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F9.png&q=75"></div>
 
 使用Google逆向搜尋片段截圖，可發現微博用戶「无边桃炎」發佈於2026年8月9日的帖文。 [9] 該用戶稱，有網民在原圖的基礎上經修改製作出網傳的「黑白無常」圖，以幫助他人理解在英國醫院扮演死神為何可怕，實際並無相同新聞報導，但並未提供相關說法的出處。
 
@@ -2158,9 +2158,9 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FThreads-akirshayashi.png&q=75" alt="圖1-3：Threads用戶「Akira Hayashi」、Facebook專頁「兩岸時事評論」及Instagram用戶「🌐希望 のぞみ🌐」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook-------.png&q=75" alt="圖1-3：Threads用戶「Akira Hayashi」、Facebook專頁「兩岸時事評論」及Instagram用戶「🌐希望 のぞみ🌐」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook-------.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-xw73370.png&q=75" alt="圖1-3：Threads用戶「Akira Hayashi」、Facebook專頁「兩岸時事評論」及Instagram用戶「🌐希望 のぞみ🌐」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-xw73370.png&q=75"></div>
 
 圖1-3：Threads用戶「Akira Hayashi」、Facebook專頁「兩岸時事評論」及Instagram用戶「🌐希望 のぞみ🌐」帖文截圖。
 
@@ -2174,7 +2174,7 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FX-----Wanjun-Xie.png&q=75" alt="圖4-5：X用戶「谢万军 Wanjun Xie」及「GBC」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FX-GBC.png&q=75" alt="圖4-5：X用戶「谢万军 Wanjun Xie」及「GBC」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FX-GBC.png&q=75"></div>
 
 圖4-5：X用戶「谢万军 Wanjun Xie」及「GBC」帖文截圖。
 
@@ -2248,11 +2248,11 @@ X（前稱Twitter）用戶「艾米儿🥳BTC」發佈相同影片並作類似�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F1.png&q=75" alt="圖1-4：Threads用戶「朦朦」、「Tina娜娜娜」、Facebook用戶「婷婷观世界」和X用戶「艾米儿🥳BTC」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F2.png&q=75" alt="圖1-4：Threads用戶「朦朦」、「Tina娜娜娜」、Facebook用戶「婷婷观世界」和X用戶「艾米儿🥳BTC」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F3.png&q=75" alt="圖1-4：Threads用戶「朦朦」、「Tina娜娜娜」、Facebook用戶「婷婷观世界」和X用戶「艾米儿🥳BTC」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F3.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F4.png&q=75" alt="圖1-4：Threads用戶「朦朦」、「Tina娜娜娜」、Facebook用戶「婷婷观世界」和X用戶「艾米儿🥳BTC」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F4.png&q=75"></div>
 
 圖1-4：Threads用戶「朦朦」、「Tina娜娜娜」、Facebook用戶「婷婷观世界」和X用戶「艾米儿🥳BTC」帖文截圖。
 
@@ -2270,7 +2270,7 @@ X（前稱Twitter）用戶「艾米儿🥳BTC」發佈相同影片並作類似�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F7.png&q=75" alt="圖7-8：YouTube片段第1小時1分4秒與網傳片段第20秒畫面截圖（紅框為Factcheck Lab所加）。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F8.png&q=75" alt="圖7-8：YouTube片段第1小時1分4秒與網傳片段第20秒畫面截圖（紅框為Factcheck Lab所加）。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F8.png&q=75"></div>
 
 圖7-8：YouTube片段第1小時1分4秒與網傳片段第20秒畫面截圖（紅框為Factcheck Lab所加）。
 
@@ -2278,7 +2278,7 @@ X（前稱Twitter）用戶「艾米儿🥳BTC」發佈相同影片並作類似�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F9.jpg&q=75" alt="圖9-10：韓國紐西斯通訊社圖片與網傳片段第19秒畫面截圖（紅框為Factcheck Lab所加）。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10.jpeg&q=75" alt="圖9-10：韓國紐西斯通訊社圖片與網傳片段第19秒畫面截圖（紅框為Factcheck Lab所加）。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10.jpeg&q=75"></div>
 
 圖9-10：韓國紐西斯通訊社圖片與網傳片段第19秒畫面截圖（紅框為Factcheck Lab所加）。
 
@@ -2310,9 +2310,9 @@ X（前稱Twitter）用戶「艾米儿🥳BTC」發佈相同影片並作類似�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FThreads-siliaome.png&q=75" alt="圖1-3：Threads用戶「死了么」、「Yang Wilson 楊智鈞」及「張勝鈞」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FThreads-wilsonthewhite.png&q=75" alt="圖1-3：Threads用戶「死了么」、「Yang Wilson 楊智鈞」及「張勝鈞」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FThreads-wilsonthewhite.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FThreads-yeongee1.png&q=75" alt="圖1-3：Threads用戶「死了么」、「Yang Wilson 楊智鈞」及「張勝鈞」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FThreads-yeongee1.png&q=75"></div>
 
 圖1-3：Threads用戶「死了么」、「Yang Wilson 楊智鈞」及「張勝鈞」帖文截圖。
 
@@ -2322,7 +2322,7 @@ X（前稱Twitter）用戶「艾米儿🥳BTC」發佈相同影片並作類似�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FX-BrandonFalco.png&q=75" alt="圖4-5：X用戶「BrandonFalco」帖文及「Hive Detect」網頁截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FHive-Detect.png&q=75" alt="圖4-5：X用戶「BrandonFalco」帖文及「Hive Detect」網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FHive-Detect.png&q=75"></div>
 
 圖4-5：X用戶「BrandonFalco」帖文及「Hive Detect」網頁截圖。
 
@@ -2340,7 +2340,7 @@ Facebook專頁「Manhwa Time Z」的帖文在2026年8月6日早上4時發佈，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FOpenAI-Verify-1.png&q=75" alt="圖9-10：OpenAI驗證工具網頁截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FOpenAI-Verify-2.png&q=75" alt="圖9-10：OpenAI驗證工具網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FOpenAI-Verify-2.png&q=75"></div>
 
 圖9-10：OpenAI驗證工具網頁截圖。
 
@@ -2350,7 +2350,7 @@ Facebook專頁「Manhwa Time Z」的帖文在2026年8月6日早上4時發佈，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FNHK-----.png&q=75" alt="圖11-12：《NHK》及日本參議院網頁截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F--------------.png&q=75" alt="圖11-12：《NHK》及日本參議院網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F--------------.png&q=75"></div>
 
 圖11-12：《NHK》及日本參議院網頁截圖。
 
@@ -2380,9 +2380,9 @@ Facebook專頁「Manhwa Time Z」的帖文在2026年8月6日早上4時發佈，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-jk_cyc2025.png&q=75" alt="圖1-3：Threads用戶「朱承鎧」、Facebook用戶「張嘉文」及Instagram用戶「自然健康麥子之路」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook-----1.png&q=75" alt="圖1-3：Threads用戶「朱承鎧」、Facebook用戶「張嘉文」及Instagram用戶「自然健康麥子之路」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook-----1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FInstagram-wheatjourney.png&q=75" alt="圖1-3：Threads用戶「朱承鎧」、Facebook用戶「張嘉文」及Instagram用戶「自然健康麥子之路」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FInstagram-wheatjourney.png&q=75"></div>
 
 圖1-3：Threads用戶「朱承鎧」、Facebook用戶「張嘉文」及Instagram用戶「自然健康麥子之路」帖文截圖。
 
@@ -2440,11 +2440,11 @@ Facebook用戶「張原禎」在7月22日亦有發佈相同宣稱，未有附上
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-101bio.png&q=75" alt="圖1-4：Threads用戶「Bing Zhang」、「Cha｜ money is coming」 、Facebook用戶「張原禎」及X用戶「桃花岛主(Lucky) 」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-aninraelccc.png&q=75" alt="圖1-4：Threads用戶「Bing Zhang」、「Cha｜ money is coming」 、Facebook用戶「張原禎」及X用戶「桃花岛主(Lucky) 」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-aninraelccc.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook----.png&q=75" alt="圖1-4：Threads用戶「Bing Zhang」、「Cha｜ money is coming」 、Facebook用戶「張原禎」及X用戶「桃花岛主(Lucky) 」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook----.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX------Lucky-.png&q=75" alt="圖1-4：Threads用戶「Bing Zhang」、「Cha｜ money is coming」 、Facebook用戶「張原禎」及X用戶「桃花岛主(Lucky) 」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX------Lucky-.png&q=75"></div>
 
 圖1-4：Threads用戶「Bing Zhang」、「Cha｜ money is coming」 、Facebook用戶「張原禎」及X用戶「桃花岛主(Lucky) 」帖文截圖。
 
@@ -2452,9 +2452,9 @@ Facebook用戶「張原禎」在7月22日亦有發佈相同宣稱，未有附上
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX-LarryJones.png&q=75" alt="圖5-7：X用戶「🇺🇸 Larry 🇺🇸」、Instagram用戶「Patrick W. Cutler」及Facebook用戶「Terrence K Williams」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FInstagram-patrickwcutler_official.png&q=75" alt="圖5-7：X用戶「🇺🇸 Larry 🇺🇸」、Instagram用戶「Patrick W. Cutler」及Facebook用戶「Terrence K Williams」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FInstagram-patrickwcutler_official.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook-Terrence-K-Williams.png&q=75" alt="圖5-7：X用戶「🇺🇸 Larry 🇺🇸」、Instagram用戶「Patrick W. Cutler」及Facebook用戶「Terrence K Williams」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook-Terrence-K-Williams.png&q=75"></div>
 
 圖5-7：X用戶「🇺🇸 Larry 🇺🇸」、Instagram用戶「Patrick W. Cutler」及Facebook用戶「Terrence K Williams」帖文截圖。
 
@@ -2468,11 +2468,11 @@ Facebook用戶「張原禎」在7月22日亦有發佈相同宣稱，未有附上
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-Meta-AI.png&q=75" alt="圖8-11：Threads用戶「meta.ai」帖文、「Genesius Times」網頁、Facebook專頁帖文及Instagram帳戶帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FGenesius-Times.png&q=75" alt="圖8-11：Threads用戶「meta.ai」帖文、「Genesius Times」網頁、Facebook專頁帖文及Instagram帳戶帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FGenesius-Times.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook-Genesius-Times.png&q=75" alt="圖8-11：Threads用戶「meta.ai」帖文、「Genesius Times」網頁、Facebook專頁帖文及Instagram帳戶帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook-Genesius-Times.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FInstagram-genesiustimes.png&q=75" alt="圖8-11：Threads用戶「meta.ai」帖文、「Genesius Times」網頁、Facebook專頁帖文及Instagram帳戶帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FInstagram-genesiustimes.png&q=75"></div>
 
 圖8-11：Threads用戶「meta.ai」帖文、「Genesius Times」網頁、Facebook專頁帖文及Instagram帳戶帖文截圖。
 
@@ -2504,11 +2504,11 @@ Facebook用戶「Lojacky Lo」2026年7月15日於群組「我中國人🇨🇳�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F1-2.png&q=75" alt="圖1-4：Threads用戶「講過很多次了！」帖文和Meta AI回覆截圖，Facebook用戶「Lojacky Lo」、X用戶「海外爆料」和YouTube用戶「LaNe」短片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F2-2.png&q=75" alt="圖1-4：Threads用戶「講過很多次了！」帖文和Meta AI回覆截圖，Facebook用戶「Lojacky Lo」、X用戶「海外爆料」和YouTube用戶「LaNe」短片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F2-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F4-2.png&q=75" alt="圖1-4：Threads用戶「講過很多次了！」帖文和Meta AI回覆截圖，Facebook用戶「Lojacky Lo」、X用戶「海外爆料」和YouTube用戶「LaNe」短片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F4-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F3-2.png&q=75" alt="圖1-4：Threads用戶「講過很多次了！」帖文和Meta AI回覆截圖，Facebook用戶「Lojacky Lo」、X用戶「海外爆料」和YouTube用戶「LaNe」短片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F3-2.png&q=75"></div>
 
 圖1-4：Threads用戶「講過很多次了！」帖文和Meta AI回覆截圖，Facebook用戶「Lojacky Lo」、X用戶「海外爆料」和YouTube用戶「LaNe」短片截圖。
 
@@ -2518,7 +2518,7 @@ Facebook用戶「Lojacky Lo」2026年7月15日於群組「我中國人🇨🇳�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F5.jpg&q=75" alt="圖5-6：網傳片段第0秒與《JTBC新聞》片段第8分59秒截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F6-1.png&q=75" alt="圖5-6：網傳片段第0秒與《JTBC新聞》片段第8分59秒截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F6-1.png&q=75"></div>
 
 圖5-6：網傳片段第0秒與《JTBC新聞》片段第8分59秒截圖。
 
@@ -2556,9 +2556,9 @@ Instagram上也有流傳相同宣稱及類似影片。Instagram用戶「stan77a�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-1---Threads---Caishuangqi-.png&q=75" alt="圖1-3：Threads用戶「caishuangqi」、「chrislov84」及Instagram用戶「stan77a」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-2---Threads---chrislov84-.png&q=75" alt="圖1-3：Threads用戶「caishuangqi」、「chrislov84」及Instagram用戶「stan77a」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-2---Threads---chrislov84-.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-3---Instagram---stan77a-.png&q=75" alt="圖1-3：Threads用戶「caishuangqi」、「chrislov84」及Instagram用戶「stan77a」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-3---Instagram---stan77a-.png&q=75"></div>
 
 圖1-3：Threads用戶「caishuangqi」、「chrislov84」及Instagram用戶「stan77a」帖文截圖。
 
@@ -2576,7 +2576,7 @@ Instagram上也有流傳相同宣稱及類似影片。Instagram用戶「stan77a�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-6-------.png&q=75" alt="圖6-7：抖音用戶「福派麻椒鸡，」影片及微博用戶「周大静同学」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-7-------.png&q=75" alt="圖6-7：抖音用戶「福派麻椒鸡，」影片及微博用戶「周大静同学」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-7-------.png&q=75"></div>
 
 圖6-7：抖音用戶「福派麻椒鸡，」影片及微博用戶「周大静同学」帖文截圖。
 
@@ -2612,9 +2612,9 @@ Instagram上也有流傳相同宣稱及類似影片。Instagram用戶「stan77a�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-vincentchantt.png&q=75" alt="圖1-3：Threads用戶「Vincent Hiu Fai Chan」、「Travel the world」及X用戶「暱名」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-2026_travel_world.png&q=75" alt="圖1-3：Threads用戶「Vincent Hiu Fai Chan」、「Travel the world」及X用戶「暱名」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-2026_travel_world.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX---.png&q=75" alt="圖1-3：Threads用戶「Vincent Hiu Fai Chan」、「Travel the world」及X用戶「暱名」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX---.png&q=75"></div>
 
 圖1-3：Threads用戶「Vincent Hiu Fai Chan」、「Travel the world」及X用戶「暱名」帖文截圖。
 
@@ -2628,7 +2628,7 @@ Instagram上也有流傳相同宣稱及類似影片。Instagram用戶「stan77a�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F---------.png&q=75" alt="圖4-5：立法會網站陳穎欣出席記錄、立法會YouTube頻道影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FYouTube--------------.png&q=75" alt="圖4-5：立法會網站陳穎欣出席記錄、立法會YouTube頻道影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FYouTube--------------.png&q=75"></div>
 
 圖4-5：立法會網站陳穎欣出席記錄、立法會YouTube頻道影片截圖。
 
@@ -2668,11 +2668,11 @@ Threads用戶「Henry」於2026年6月30日發佈相同片段，並配上一句�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F1-1.png&q=75" alt="圖1-4：Facebook專頁「待灣音吶 Bay Area Taiwanese」、Threads用戶「Henry」、Instagram用戶「姆士捲」和YouTube頻道「夜半路燈」影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F2-1.png&q=75" alt="圖1-4：Facebook專頁「待灣音吶 Bay Area Taiwanese」、Threads用戶「Henry」、Instagram用戶「姆士捲」和YouTube頻道「夜半路燈」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F2-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F3-1.png&q=75" alt="圖1-4：Facebook專頁「待灣音吶 Bay Area Taiwanese」、Threads用戶「Henry」、Instagram用戶「姆士捲」和YouTube頻道「夜半路燈」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F3-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F4-1.png&q=75" alt="圖1-4：Facebook專頁「待灣音吶 Bay Area Taiwanese」、Threads用戶「Henry」、Instagram用戶「姆士捲」和YouTube頻道「夜半路燈」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F4-1.png&q=75"></div>
 
 圖1-4：Facebook專頁「待灣音吶 Bay Area Taiwanese」、Threads用戶「Henry」、Instagram用戶「姆士捲」和YouTube頻道「夜半路燈」影片截圖。
 
@@ -2680,9 +2680,9 @@ Threads用戶「Henry」於2026年6月30日發佈相同片段，並配上一句�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F5-1.png&q=75" alt="圖5-7：網傳片段截圖與曼城25/26賽季男子作客球衣對比（紅框為Factcheck Lab所加）"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F6.jpeg&q=75" alt="圖5-7：網傳片段截圖與曼城25/26賽季男子作客球衣對比（紅框為Factcheck Lab所加）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F6.jpeg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F7.jpeg&q=75" alt="圖5-7：網傳片段截圖與曼城25/26賽季男子作客球衣對比（紅框為Factcheck Lab所加）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F7.jpeg&q=75"></div>
 
 圖5-7：網傳片段截圖與曼城25/26賽季男子作客球衣對比（紅框為Factcheck Lab所加）
 
@@ -2694,7 +2694,7 @@ Threads用戶「Henry」於2026年6月30日發佈相同片段，並配上一句�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F9-1.png&q=75" alt="圖9-10：抖音用戶「小四！」片段和主頁截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F10-1.png&q=75" alt="圖9-10：抖音用戶「小四！」片段和主頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F10-1.png&q=75"></div>
 
 圖9-10：抖音用戶「小四！」片段和主頁截圖。
 
@@ -2724,11 +2724,11 @@ Facebook專頁「中華微視」於2026年6月26日發佈另一建築物倒塌�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F1.png&q=75" alt="圖1-4：Threads用戶「I’m Carolyn✨」、Facebook專頁「中華微視」和用戶「陳昶」、Instagram用戶「延昶陳」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F2.png&q=75" alt="圖1-4：Threads用戶「I’m Carolyn✨」、Facebook專頁「中華微視」和用戶「陳昶」、Instagram用戶「延昶陳」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F3.png&q=75" alt="圖1-4：Threads用戶「I’m Carolyn✨」、Facebook專頁「中華微視」和用戶「陳昶」、Instagram用戶「延昶陳」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F3.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F4.png&q=75" alt="圖1-4：Threads用戶「I’m Carolyn✨」、Facebook專頁「中華微視」和用戶「陳昶」、Instagram用戶「延昶陳」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F4.png&q=75"></div>
 
 圖1-4：Threads用戶「I’m Carolyn✨」、Facebook專頁「中華微視」和用戶「陳昶」、Instagram用戶「延昶陳」帖文截圖。
 
@@ -2746,7 +2746,7 @@ Threads用戶「I’m Carolyn✨」影片分為三段，分別為首9秒、10至
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F7.png&q=75" alt="圖7-8：Google地圖截圖和網傳片段截圖（紅框為Factcheck Lab所加）"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F8.png&q=75" alt="圖7-8：Google地圖截圖和網傳片段截圖（紅框為Factcheck Lab所加）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F8.png&q=75"></div>
 
 圖7-8：Google地圖截圖和網傳片段截圖（紅框為Factcheck Lab所加）
 
@@ -2762,7 +2762,7 @@ Threads用戶「I’m Carolyn✨」影片分為三段，分別為首9秒、10至
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F10.png&q=75" alt="圖10-11：YouTube頻道「Apung Pinung Plays」影片和網傳片段截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F11.png&q=75" alt="圖10-11：YouTube頻道「Apung Pinung Plays」影片和網傳片段截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F11.png&q=75"></div>
 
 圖10-11：YouTube頻道「Apung Pinung Plays」影片和網傳片段截圖。
 
@@ -2792,9 +2792,9 @@ Threads用戶「I’m Carolyn✨」影片分為三段，分別為首9秒、10至
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-1.png&q=75" alt="圖1-3：Facebook用戶「Ki Ki」帖文及留言截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-2-1.png&q=75" alt="圖1-3：Facebook用戶「Ki Ki」帖文及留言截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-2-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-3-1.png&q=75" alt="圖1-3：Facebook用戶「Ki Ki」帖文及留言截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-3-1.png&q=75"></div>
 
 圖1-3：Facebook用戶「Ki Ki」帖文及留言截圖。
 
@@ -2852,9 +2852,9 @@ Threads用戶「陳熯忠」於7月2日發佈相同影片及帖文。 [2] 一個
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook----------.png&q=75" alt="圖1-3：Facebook專頁「無法理解的空中現象」、Threads用戶「陳熯忠」及TikTok用戶「陳熯忠」影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-qoomessage.png&q=75" alt="圖1-3：Facebook專頁「無法理解的空中現象」、Threads用戶「陳熯忠」及TikTok用戶「陳熯忠」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-qoomessage.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FTiktok-qoomessage.png&q=75" alt="圖1-3：Facebook專頁「無法理解的空中現象」、Threads用戶「陳熯忠」及TikTok用戶「陳熯忠」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FTiktok-qoomessage.png&q=75"></div>
 
 圖1-3：Facebook專頁「無法理解的空中現象」、Threads用戶「陳熯忠」及TikTok用戶「陳熯忠」影片截圖。
 
@@ -2864,7 +2864,7 @@ Threads用戶「陳熯忠」於7月2日發佈相同影片及帖文。 [2] 一個
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX-DeepWebSlinger.png&q=75" alt="圖4-5：X用戶「DeepWebSlinger」及TikTok用戶「theearthboys」影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FTikTok-theearthboys.png&q=75" alt="圖4-5：X用戶「DeepWebSlinger」及TikTok用戶「theearthboys」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FTikTok-theearthboys.png&q=75"></div>
 
 圖4-5：X用戶「DeepWebSlinger」及TikTok用戶「theearthboys」影片截圖。
 
@@ -2878,7 +2878,7 @@ Threads用戶「陳熯忠」於7月2日發佈相同影片及帖文。 [2] 一個
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FOpenAI-verify-1.png&q=75" alt="圖7-8：OpenAI驗證工具網頁截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FOpenAI-verify-2.png&q=75" alt="圖7-8：OpenAI驗證工具網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FOpenAI-verify-2.png&q=75"></div>
 
 圖7-8：OpenAI驗證工具網頁截圖。
 
@@ -2906,9 +2906,9 @@ Threads用戶「陳熯忠」於7月2日發佈相同影片及帖文。 [2] 一個
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-ids_100.png&q=75" alt="圖1-3：Threads用戶「IDS」、「Thomas」及「#TRUCK _ BEST TRUCKS」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-thomas.c.1984.png&q=75" alt="圖1-3：Threads用戶「IDS」、「Thomas」及「#TRUCK _ BEST TRUCKS」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-thomas.c.1984.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-god_bless_america0.png&q=75" alt="圖1-3：Threads用戶「IDS」、「Thomas」及「#TRUCK _ BEST TRUCKS」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-god_bless_america0.png&q=75"></div>
 
 圖1-3：Threads用戶「IDS」、「Thomas」及「#TRUCK _ BEST TRUCKS」帖文截圖。
 
@@ -2944,9 +2944,9 @@ Threads用戶「陳熯忠」於7月2日發佈相同影片及帖文。 [2] 一個
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-tonywongaya.png&q=75" alt="圖1-3：Threads用戶「Tony」、「唐康妮」及Facebook用戶「Philip Ma」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-tongtong.0509.png&q=75" alt="圖1-3：Threads用戶「Tony」、「唐康妮」及Facebook用戶「Philip Ma」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-tongtong.0509.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook-Philip-Ma.png&q=75" alt="圖1-3：Threads用戶「Tony」、「唐康妮」及Facebook用戶「Philip Ma」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook-Philip-Ma.png&q=75"></div>
 
 圖1-3：Threads用戶「Tony」、「唐康妮」及Facebook用戶「Philip Ma」帖文截圖。
 
@@ -2990,11 +2990,11 @@ Threads用戶「衍生的整奇怪圖日常」於同日發佈相似圖片，惟�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F1-1.png&q=75" alt="圖1-4：Facebook用戶「白影」和「江以諾」、Threads用戶「Shouki」和「衍生的整奇怪圖日常」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F2-1.png&q=75" alt="圖1-4：Facebook用戶「白影」和「江以諾」、Threads用戶「Shouki」和「衍生的整奇怪圖日常」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F2-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F3.jpg&q=75" alt="圖1-4：Facebook用戶「白影」和「江以諾」、Threads用戶「Shouki」和「衍生的整奇怪圖日常」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F3.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F4-2.png&q=75" alt="圖1-4：Facebook用戶「白影」和「江以諾」、Threads用戶「Shouki」和「衍生的整奇怪圖日常」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F4-2.png&q=75"></div>
 
 圖1-4：Facebook用戶「白影」和「江以諾」、Threads用戶「Shouki」和「衍生的整奇怪圖日常」帖文截圖。
 
@@ -3008,7 +3008,7 @@ Threads用戶「衍生的整奇怪圖日常」於同日發佈相似圖片，惟�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-2.png&q=75" alt="圖6-7：YouTube頻道「FOX Sports」影片截圖和網傳圖片。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F7.jpeg&q=75" alt="圖6-7：YouTube頻道「FOX Sports」影片截圖和網傳圖片。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F7.jpeg&q=75"></div>
 
 圖6-7：YouTube頻道「FOX Sports」影片截圖和網傳圖片。
 
@@ -3018,7 +3018,7 @@ SynthID是一項不可見的浮水印技術，透過將浮水印直接嵌入AI�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F8-2.png&q=75" alt="圖8-9：OpenAI和Google Gemini檢測結果截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F9.png&q=75" alt="圖8-9：OpenAI和Google Gemini檢測結果截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F9.png&q=75"></div>
 
 圖8-9：OpenAI和Google Gemini檢測結果截圖。
 
@@ -3052,9 +3052,9 @@ Facebook用戶「蔣終政」於5月26日亦發佈類似說法，宣稱蓋茨基
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-szetaolai-2026-05-22.png&q=75" alt="圖1-3：Threads用戶「Dor Dor」及Facebook用戶「蔣終政」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-szetaolai-2026-05-25.png&q=75" alt="圖1-3：Threads用戶「Dor Dor」及Facebook用戶「蔣終政」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-szetaolai-2026-05-25.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook----.png&q=75" alt="圖1-3：Threads用戶「Dor Dor」及Facebook用戶「蔣終政」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook----.png&q=75"></div>
 
 圖1-3：Threads用戶「Dor Dor」及Facebook用戶「蔣終政」帖文截圖。
 
@@ -3112,11 +3112,11 @@ Facebook專頁「全民起義 改朝換代」於6月6日發佈相同片段，同
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-david.chou.modelworks.png&q=75" alt="圖1-4：Threads用戶「David Chou」、「Dexter NG」、Facebook專頁「全民起義 改朝換代」和X用戶「郑敏」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-dexterng.dev.png&q=75" alt="圖1-4：Threads用戶「David Chou」、「Dexter NG」、Facebook專頁「全民起義 改朝換代」和X用戶「郑敏」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-dexterng.dev.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F3-1.png&q=75" alt="圖1-4：Threads用戶「David Chou」、「Dexter NG」、Facebook專頁「全民起義 改朝換代」和X用戶「郑敏」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F3-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F4-1.png&q=75" alt="圖1-4：Threads用戶「David Chou」、「Dexter NG」、Facebook專頁「全民起義 改朝換代」和X用戶「郑敏」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F4-1.png&q=75"></div>
 
 圖1-4：Threads用戶「David Chou」、「Dexter NG」、Facebook專頁「全民起義 改朝換代」和X用戶「郑敏」帖文截圖。
 
@@ -3124,7 +3124,7 @@ Facebook專頁「全民起義 改朝換代」圖片下方顯示《ReNews》標�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-1.png&q=75" alt="圖5-6：Facebook專頁「全民起義 改朝換代」和「ReNews」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-1.png&q=75" alt="圖5-6：Facebook專頁「全民起義 改朝換代」和「ReNews」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-1.png&q=75"></div>
 
 圖5-6：Facebook專頁「全民起義 改朝換代」和「ReNews」帖文截圖。
 
@@ -3138,7 +3138,7 @@ Facebook專頁「全民起義 改朝換代」圖片下方顯示《ReNews》標�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F8-1.png&q=75" alt="圖8-9：YouTube頻道「영남일보TV」影片截圖和《韓聯社》報導配圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F9.jpg&q=75" alt="圖8-9：YouTube頻道「영남일보TV」影片截圖和《韓聯社》報導配圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F9.jpg&q=75"></div>
 
 圖8-9：YouTube頻道「영남일보TV」影片截圖和《韓聯社》報導配圖。
 
@@ -3174,9 +3174,9 @@ Threads用戶「a6820092」及Facebook用戶「廖太郎」也有發佈相同圖
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-1---tailangliao.png&q=75" alt="圖1-3：Threads用戶「tailangliao」、Threads用戶「a6820092」及Facebook用戶「廖太郎」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-2---a6820092.png&q=75" alt="圖1-3：Threads用戶「tailangliao」、Threads用戶「a6820092」及Facebook用戶「廖太郎」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-2---a6820092.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-3------.png&q=75" alt="圖1-3：Threads用戶「tailangliao」、Threads用戶「a6820092」及Facebook用戶「廖太郎」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-3------.png&q=75"></div>
 
 圖1-3：Threads用戶「tailangliao」、Threads用戶「a6820092」及Facebook用戶「廖太郎」帖文截圖。
 
@@ -3226,13 +3226,13 @@ Threads用戶「a6820092」及Facebook用戶「廖太郎」也有發佈相同圖
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-1---jr.lliou.png&q=75" alt="圖1-2：Threads用戶「jr.lliou」帖文及Meta AI留言截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-2---metaai.png&q=75" alt="圖1-2：Threads用戶「jr.lliou」帖文及Meta AI留言截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-2---metaai.png&q=75"></div>
 
 圖1-2：Threads用戶「jr.lliou」帖文及Meta AI留言截圖。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-3---chenzifan56.png&q=75" alt="圖3-4：Threads用戶「chenzifan56」及Facebook用戶「王師」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-4-----.png&q=75" alt="圖3-4：Threads用戶「chenzifan56」及Facebook用戶「王師」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-4-----.png&q=75"></div>
 
 圖3-4：Threads用戶「chenzifan56」及Facebook用戶「王師」帖文截圖。
 
@@ -3250,7 +3250,7 @@ Facebook用戶「王師」指圖片來源為X（前稱Twitter）。在Google逆�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-8-------1.png&q=75" alt="圖8-9：X用戶「real1RmConserve」圖片及Threads用戶「jr.lliou」圖片局部，由Factcheck Lab剪裁。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-9-------2.png&q=75" alt="圖8-9：X用戶「real1RmConserve」圖片及Threads用戶「jr.lliou」圖片局部，由Factcheck Lab剪裁。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-9-------2.png&q=75"></div>
 
 圖8-9：X用戶「real1RmConserve」圖片及Threads用戶「jr.lliou」圖片局部，由Factcheck Lab剪裁。
 
@@ -3284,7 +3284,7 @@ Facebook用戶「王師」指圖片來源為X（前稱Twitter）。在Google逆�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-a6820092.png&q=75" alt="圖1-2：Threads用戶「Yung Liang Jou」及「Patty🤍」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-ohhhpanpan.png&q=75" alt="圖1-2：Threads用戶「Yung Liang Jou」及「Patty🤍」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-ohhhpanpan.png&q=75"></div>
 
 圖1-2：Threads用戶「Yung Liang Jou」及「Patty🤍」帖文截圖。
 
@@ -3330,11 +3330,11 @@ Threads用戶「貓咪」於5月30日發佈兩張相同大象圖片，同樣聲�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F1.png&q=75" alt="圖1-4：Threads用戶「時間小偷」、「x.minna_」、「MA」和「貓咪」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F2.png&q=75" alt="圖1-4：Threads用戶「時間小偷」、「x.minna_」、「MA」和「貓咪」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F3.png&q=75" alt="圖1-4：Threads用戶「時間小偷」、「x.minna_」、「MA」和「貓咪」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F3.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F4.png&q=75" alt="圖1-4：Threads用戶「時間小偷」、「x.minna_」、「MA」和「貓咪」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F4.png&q=75"></div>
 
 圖1-4：Threads用戶「時間小偷」、「x.minna_」、「MA」和「貓咪」帖文截圖。
 
@@ -3352,7 +3352,7 @@ Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F7.png&q=75" alt="圖7-8：Facebook用戶「Rattx Phetcharat」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F8.png&q=75" alt="圖7-8：Facebook用戶「Rattx Phetcharat」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F8.png&q=75"></div>
 
 圖7-8：Facebook用戶「Rattx Phetcharat」帖文截圖。
 
@@ -3382,9 +3382,9 @@ Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-optic.club_hk.png&q=75" alt="圖1-3：Threads用戶「Sensei聲賒🇭🇰」、「正能量小語」及「Weima Chou」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-_effortgogo_.png&q=75" alt="圖1-3：Threads用戶「Sensei聲賒🇭🇰」、「正能量小語」及「Weima Chou」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-_effortgogo_.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-weimachou.png&q=75" alt="圖1-3：Threads用戶「Sensei聲賒🇭🇰」、「正能量小語」及「Weima Chou」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-weimachou.png&q=75"></div>
 
 圖1-3：Threads用戶「Sensei聲賒🇭🇰」、「正能量小語」及「Weima Chou」帖文截圖。
 
@@ -3394,7 +3394,7 @@ Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FInstagram-pakistantoday24news.png&q=75" alt="圖4-5：Instagram用戶「Pakistan Today」及Facebook群組「WorldStarHipHop」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FFacebook-Let-s-Geaux-WorldStarHipHop.png&q=75" alt="圖4-5：Instagram用戶「Pakistan Today」及Facebook群組「WorldStarHipHop」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FFacebook-Let-s-Geaux-WorldStarHipHop.png&q=75"></div>
 
 圖4-5：Instagram用戶「Pakistan Today」及Facebook群組「WorldStarHipHop」帖文截圖。
 
@@ -3402,7 +3402,7 @@ Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-profile.png&q=75" alt="圖6-7：TikTok用戶「EchoLens」主頁及2026年2月22日影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-20260222.png&q=75" alt="圖6-7：TikTok用戶「EchoLens」主頁及2026年2月22日影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-20260222.png&q=75"></div>
 
 圖6-7：TikTok用戶「EchoLens」主頁及2026年2月22日影片截圖。
 
@@ -3412,9 +3412,9 @@ Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-20251217.png&q=75" alt="圖8-10：TikTok用戶「EchoLens」2025年12月17日、12月28日及2026年5月24日影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-20251228.png&q=75" alt="圖8-10：TikTok用戶「EchoLens」2025年12月17日、12月28日及2026年5月24日影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-20251228.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-20260524.png&q=75" alt="圖8-10：TikTok用戶「EchoLens」2025年12月17日、12月28日及2026年5月24日影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-20260524.png&q=75"></div>
 
 圖8-10：TikTok用戶「EchoLens」2025年12月17日、12月28日及2026年5月24日影片截圖。
 
@@ -3422,7 +3422,7 @@ Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-20260222-0056.jpg&q=75" alt="圖11-12：TikTok用戶「EchoLens」2026年2月22日及5月24日影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-20260524-0027.jpg&q=75" alt="圖11-12：TikTok用戶「EchoLens」2026年2月22日及5月24日影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FTikTok-echolens11-20260524-0027.jpg&q=75"></div>
 
 圖11-12：TikTok用戶「EchoLens」2026年2月22日及5月24日影片截圖。
 
@@ -3460,9 +3460,9 @@ Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-rabbit_3961847386.png&q=75" alt="圖1-3：Threads用戶「紅燒北極兔的小小號🥵🥵🥵」、「橘之介」及Facebook用戶「暴將軍」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-tachibananosuke.png&q=75" alt="圖1-3：Threads用戶「紅燒北極兔的小小號🥵🥵🥵」、「橘之介」及Facebook用戶「暴將軍」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-tachibananosuke.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FFacebook----.png&q=75" alt="圖1-3：Threads用戶「紅燒北極兔的小小號🥵🥵🥵」、「橘之介」及Facebook用戶「暴將軍」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FFacebook----.png&q=75"></div>
 
 圖1-3：Threads用戶「紅燒北極兔的小小號🥵🥵🥵」、「橘之介」及Facebook用戶「暴將軍」帖文截圖。
 
@@ -3512,9 +3512,9 @@ Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-1-2.png&q=75" alt="圖1-3：Threads用戶「yuchuan.hong」、Threads用戶「jingyu_dai_1206」以及Facebook用戶「吳榮輝」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-2-2.png&q=75" alt="圖1-3：Threads用戶「yuchuan.hong」、Threads用戶「jingyu_dai_1206」以及Facebook用戶「吳榮輝」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-2-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3-2.png&q=75" alt="圖1-3：Threads用戶「yuchuan.hong」、Threads用戶「jingyu_dai_1206」以及Facebook用戶「吳榮輝」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3-2.png&q=75"></div>
 
 圖1-3：Threads用戶「yuchuan.hong」、Threads用戶「jingyu_dai_1206」以及Facebook用戶「吳榮輝」帖文截圖。
 
@@ -3574,9 +3574,9 @@ Facebook專頁「Me-Anywhere」於同一日發佈相似圖片，圖片左右經�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F1-2.png&q=75" alt="圖1-3:Facebook專頁「台灣佛克斯 Taiwan Focus」、專頁「Me-Anywhere」和Threads用戶「八炯」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F2-2.png&q=75" alt="圖1-3:Facebook專頁「台灣佛克斯 Taiwan Focus」、專頁「Me-Anywhere」和Threads用戶「八炯」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F2-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F3-2.png&q=75" alt="圖1-3:Facebook專頁「台灣佛克斯 Taiwan Focus」、專頁「Me-Anywhere」和Threads用戶「八炯」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F3-2.png&q=75"></div>
 
 圖1-3:Facebook專頁「台灣佛克斯 Taiwan Focus」、專頁「Me-Anywhere」和Threads用戶「八炯」帖文截圖。
 
@@ -3588,7 +3588,7 @@ Facebook專頁「Me-Anywhere」於同一日發佈相似圖片，圖片左右經�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F5.jpg&q=75" alt="圖5-6：網傳圖片與《BBC》直播影片對比（紅框為Factcheck Lab所加）。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F6-1.png&q=75" alt="圖5-6：網傳圖片與《BBC》直播影片對比（紅框為Factcheck Lab所加）。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F6-1.png&q=75"></div>
 
 圖5-6：網傳圖片與《BBC》直播影片對比（紅框為Factcheck Lab所加）。
 
@@ -3604,7 +3604,7 @@ Facebook專頁「Me-Anywhere」於同一日發佈相似圖片，圖片左右經�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F7-2.png&q=75" alt="圖7-8：「新高地」網站截圖。"></div><p align="center"><em>圖7-8：「新高地」網站截圖。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F8-1.png&q=75" alt="圖7-8：「新高地」網站截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F8-1.png&q=75"></div>
 
 「新高地」文章指，《紐約郵報》記者古丁（Emily Goodin）爆料稱特朗普團隊將來自中國的襟章、即棄式手機，以及可能包含習近平贈送的國禮或紀念品被直接扔進飛機舷梯底部的垃圾桶。
 
@@ -3646,7 +3646,7 @@ Facebook專頁「Me-Anywhere」於同一日發佈相似圖片，圖片左右經�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-ryanpualpual.png&q=75" alt="圖1-2：Threads用戶「Beekeeper Ryan」及Instagram帳戶「| UFO ARCHIVE🛸」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FInstagram-ufo_archive2.png&q=75" alt="圖1-2：Threads用戶「Beekeeper Ryan」及Instagram帳戶「| UFO ARCHIVE🛸」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FInstagram-ufo_archive2.png&q=75"></div>
 
 圖1-2：Threads用戶「Beekeeper Ryan」及Instagram帳戶「| UFO ARCHIVE🛸」帖文截圖。
 
@@ -3654,7 +3654,7 @@ Facebook專頁「Me-Anywhere」於同一日發佈相似圖片，圖片左右經�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-ryanpualpual-notice.png&q=75" alt="圖3-4：Threads用戶「Beekeeper Ryan」及Instagram帳戶「ExtratrrestreBR」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FInstagram-extratrrestrebr2.png&q=75" alt="圖3-4：Threads用戶「Beekeeper Ryan」及Instagram帳戶「ExtratrrestreBR」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FInstagram-extratrrestrebr2.png&q=75"></div>
 
 圖3-4：Threads用戶「Beekeeper Ryan」及Instagram帳戶「ExtratrrestreBR」帖文截圖。
 
@@ -3700,13 +3700,13 @@ Facebook專頁「Me-Anywhere」於同一日發佈相似圖片，圖片左右經�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-y.talkroom.png&q=75" alt="圖1-5：Threads用戶「歪。講堂 Y.Talkroom」、「Josh Sium」、Facebook專頁「Goodbye HK Hello Billy」、用戶「Alexander Huang」及《星島日報》網頁截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-Josh-Sium.png&q=75" alt="圖1-5：Threads用戶「歪。講堂 Y.Talkroom」、「Josh Sium」、Facebook專頁「Goodbye HK Hello Billy」、用戶「Alexander Huang」及《星島日報》網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FThreads-Josh-Sium.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FFacebook-Goodbye-HK-Hello-Billy.png&q=75" alt="圖1-5：Threads用戶「歪。講堂 Y.Talkroom」、「Josh Sium」、Facebook專頁「Goodbye HK Hello Billy」、用戶「Alexander Huang」及《星島日報》網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FFacebook-Goodbye-HK-Hello-Billy.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FFacebook-Alexander-Huang.png&q=75" alt="圖1-5：Threads用戶「歪。講堂 Y.Talkroom」、「Josh Sium」、Facebook專頁「Goodbye HK Hello Billy」、用戶「Alexander Huang」及《星島日報》網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FFacebook-Alexander-Huang.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FSingtaousa.png&q=75" alt="圖1-5：Threads用戶「歪。講堂 Y.Talkroom」、「Josh Sium」、Facebook專頁「Goodbye HK Hello Billy」、用戶「Alexander Huang」及《星島日報》網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2FSingtaousa.png&q=75"></div>
 
 圖1-5：Threads用戶「歪。講堂 Y.Talkroom」、「Josh Sium」、Facebook專頁「Goodbye HK Hello Billy」、用戶「Alexander Huang」及《星島日報》網頁截圖。
 
@@ -3744,9 +3744,9 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-1-1.png&q=75" alt="圖1-3：Facebook用戶「廖太郎」、Threads用戶「tailangliao」以及Facebook用戶「Eric Lin」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-2-1.png&q=75" alt="圖1-3：Facebook用戶「廖太郎」、Threads用戶「tailangliao」以及Facebook用戶「Eric Lin」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-2-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3-1.png&q=75" alt="圖1-3：Facebook用戶「廖太郎」、Threads用戶「tailangliao」以及Facebook用戶「Eric Lin」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3-1.png&q=75"></div>
 
 圖1-3：Facebook用戶「廖太郎」、Threads用戶「tailangliao」以及Facebook用戶「Eric Lin」帖文截圖。
 
@@ -3766,7 +3766,7 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-7-1.png&q=75" alt="圖7-8：抖音用戶「情刚反诈破局」及今日頭條用户「情刚（反诈破局）」影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-8-1.png&q=75" alt="圖7-8：抖音用戶「情刚反诈破局」及今日頭條用户「情刚（反诈破局）」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-8-1.png&q=75"></div>
 
 圖7-8：抖音用戶「情刚反诈破局」及今日頭條用户「情刚（反诈破局）」影片截圖。
 
@@ -3804,9 +3804,9 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F1-1.png&q=75" alt="圖1-3：Facebook群組「中國傻事」匿名參與者、Threads用戶「朦朦」和X用戶「歪。講堂 Y.Talkroom」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F2-1.png&q=75" alt="圖1-3：Facebook群組「中國傻事」匿名參與者、Threads用戶「朦朦」和X用戶「歪。講堂 Y.Talkroom」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F2-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F3-1.png&q=75" alt="圖1-3：Facebook群組「中國傻事」匿名參與者、Threads用戶「朦朦」和X用戶「歪。講堂 Y.Talkroom」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F3-1.png&q=75"></div>
 
 圖1-3：Facebook群組「中國傻事」匿名參與者、Threads用戶「朦朦」和X用戶「歪。講堂 Y.Talkroom」帖文截圖。
 
@@ -3818,7 +3818,7 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F4-1.png&q=75" alt="圖4-5：Instagram用戶「Shipspotter Hayri YAY」和網傳影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F5-1.png&q=75" alt="圖4-5：Instagram用戶「Shipspotter Hayri YAY」和網傳影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F5-1.png&q=75"></div>
 
 圖4-5：Instagram用戶「Shipspotter Hayri YAY」和網傳影片截圖。
 
@@ -3828,7 +3828,7 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F6.jpeg&q=75" alt="圖6-7：開源情報組織「Dnipro OSINT」發佈圖像，烏斯季盧加港的Google地圖衛星圖像。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F7-1.png&q=75" alt="圖6-7：開源情報組織「Dnipro OSINT」發佈圖像，烏斯季盧加港的Google地圖衛星圖像。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F7-1.png&q=75"></div>
 
 圖6-7：開源情報組織「Dnipro OSINT」發佈圖像，烏斯季盧加港的Google地圖衛星圖像。
 
@@ -3860,9 +3860,9 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-1.png&q=75" alt="圖1-3：Facebook用戶「Jerry Hu」、Threads用戶「jerryhu1998」及「jinbiao29」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-2.png&q=75" alt="圖1-3：Facebook用戶「Jerry Hu」、Threads用戶「jerryhu1998」及「jinbiao29」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3.png&q=75" alt="圖1-3：Facebook用戶「Jerry Hu」、Threads用戶「jerryhu1998」及「jinbiao29」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3.png&q=75"></div>
 
 圖1-3：Facebook用戶「Jerry Hu」、Threads用戶「jerryhu1998」及「jinbiao29」帖文截圖。
 
@@ -3922,11 +3922,11 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F1.png&q=75" alt="圖1-4：Facebook用戶「梁明華」、「C.F. Poon」、專頁「藍動2.0」和Threads用户「Lynnwu」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F2.png&q=75" alt="圖1-4：Facebook用戶「梁明華」、「C.F. Poon」、專頁「藍動2.0」和Threads用户「Lynnwu」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F3.png&q=75" alt="圖1-4：Facebook用戶「梁明華」、「C.F. Poon」、專頁「藍動2.0」和Threads用户「Lynnwu」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F3.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F4.png&q=75" alt="圖1-4：Facebook用戶「梁明華」、「C.F. Poon」、專頁「藍動2.0」和Threads用户「Lynnwu」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F4.png&q=75"></div>
 
 圖1-4：Facebook用戶「梁明華」、「C.F. Poon」、專頁「藍動2.0」和Threads用户「Lynnwu」帖文截圖。
 
@@ -3942,7 +3942,7 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F7.png&q=75" alt="圖7-8：澤連斯基的Instagram帖文截圖和《路透社》網站截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F8.png&q=75" alt="圖7-8：澤連斯基的Instagram帖文截圖和《路透社》網站截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F8.png&q=75"></div>
 
 圖7-8：澤連斯基的Instagram帖文截圖和《路透社》網站截圖。
 
@@ -3972,9 +3972,9 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-Mark-Tsai-1.png&q=75" alt="圖1-3：Facebook用戶「Mark Tsai」、「Richard R Liszt」及Threads用戶「richard chumsley」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-Richard-R-Liszt.png&q=75" alt="圖1-3：Facebook用戶「Mark Tsai」、「Richard R Liszt」及Threads用戶「richard chumsley」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-Richard-R-Liszt.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FThreads-richard_chumsley.png&q=75" alt="圖1-3：Facebook用戶「Mark Tsai」、「Richard R Liszt」及Threads用戶「richard chumsley」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FThreads-richard_chumsley.png&q=75"></div>
 
 圖1-3：Facebook用戶「Mark Tsai」、「Richard R Liszt」及Threads用戶「richard chumsley」帖文截圖。
 
@@ -3982,7 +3982,7 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FX-JoshHall2024-profile.png&q=75" alt="圖4-5：X用戶「Joshua Hall」主頁及帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FX-JoshHall2024.png&q=75" alt="圖4-5：X用戶「Joshua Hall」主頁及帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FX-JoshHall2024.png&q=75"></div>
 
 圖4-5：X用戶「Joshua Hall」主頁及帖文截圖。
 
@@ -4026,15 +4026,15 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-1--andyyfchang---.png&q=75" alt="圖1-6：Threads用戶「andyyfchang」、「jagerhsingchu」、「masters.degree.meme」、Facebook專頁「G時新聞網」、「938集團喇低塞事業部」及Instagram用戶「x232221」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-2--jagerhsingchu---.png&q=75" alt="圖1-6：Threads用戶「andyyfchang」、「jagerhsingchu」、「masters.degree.meme」、Facebook專頁「G時新聞網」、「938集團喇低塞事業部」及Instagram用戶「x232221」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-2--jagerhsingchu---.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-3--mastersdm---.png&q=75" alt="圖1-6：Threads用戶「andyyfchang」、「jagerhsingchu」、「masters.degree.meme」、Facebook專頁「G時新聞網」、「938集團喇低塞事業部」及Instagram用戶「x232221」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-3--mastersdm---.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-4--G-------.png&q=75" alt="圖1-6：Threads用戶「andyyfchang」、「jagerhsingchu」、「masters.degree.meme」、Facebook專頁「G時新聞網」、「938集團喇低塞事業部」及Instagram用戶「x232221」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-4--G-------.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-5--938---.png&q=75" alt="圖1-6：Threads用戶「andyyfchang」、「jagerhsingchu」、「masters.degree.meme」、Facebook專頁「G時新聞網」、「938集團喇低塞事業部」及Instagram用戶「x232221」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-5--938---.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-6--x232221---.png&q=75" alt="圖1-6：Threads用戶「andyyfchang」、「jagerhsingchu」、「masters.degree.meme」、Facebook專頁「G時新聞網」、「938集團喇低塞事業部」及Instagram用戶「x232221」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-6--x232221---.png&q=75"></div>
 
 圖1-6：Threads用戶「andyyfchang」、「jagerhsingchu」、「masters.degree.meme」、Facebook專頁「G時新聞網」、「938集團喇低塞事業部」及Instagram用戶「x232221」帖文截圖。
 
@@ -4090,9 +4090,9 @@ Threads用戶「masters.degree.meme」發佈的第一段影片下半部分顯示
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FThreads-mitsuolaird-1.png&q=75" alt="圖1-3：Threads用戶「Laird Mitsuo」及「QQ.AMOS」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FThreads-mitsuolaird-2.png&q=75" alt="圖1-3：Threads用戶「Laird Mitsuo」及「QQ.AMOS」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FThreads-mitsuolaird-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FThreads-qq.amos.png&q=75" alt="圖1-3：Threads用戶「Laird Mitsuo」及「QQ.AMOS」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FThreads-qq.amos.png&q=75"></div>
 
 圖1-3：Threads用戶「Laird Mitsuo」及「QQ.AMOS」帖文截圖。
 
@@ -4102,9 +4102,9 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-Kenneth-Li.png&q=75" alt="圖4-6：Facebook用戶「Kenneth Li」、「Mark Tsai」及專頁「台灣人不當中國人」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-Mark-Tsai.png&q=75" alt="圖4-6：Facebook用戶「Kenneth Li」、「Mark Tsai」及專頁「台灣人不當中國人」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-Mark-Tsai.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook---------.png&q=75" alt="圖4-6：Facebook用戶「Kenneth Li」、「Mark Tsai」及專頁「台灣人不當中國人」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook---------.png&q=75"></div>
 
 圖4-6：Facebook用戶「Kenneth Li」、「Mark Tsai」及專頁「台灣人不當中國人」帖文截圖。
 
@@ -4114,7 +4114,7 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FX-Truth-Bridge.png&q=75" alt="圖7-8：X用戶「Truth Bridge」帖文及微博用戶「骠骑尉--松亭先生」文章截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2Fweibo----------.png&q=75" alt="圖7-8：X用戶「Truth Bridge」帖文及微博用戶「骠骑尉--松亭先生」文章截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2Fweibo----------.png&q=75"></div>
 
 圖7-8：X用戶「Truth Bridge」帖文及微博用戶「骠骑尉--松亭先生」文章截圖。
 
@@ -4126,9 +4126,9 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F006ZQMZNly4gd0jgswcvgj30km0bxq3o.jpg&q=75" alt="圖9-11：「骠骑尉--松亭先生」文章附圖、《衛星通訊社》現時及舊版網站備份網頁截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FSputnik.png&q=75" alt="圖9-11：「骠骑尉--松亭先生」文章附圖、《衛星通訊社》現時及舊版網站備份網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FSputnik.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FSputnik-old.png&q=75" alt="圖9-11：「骠骑尉--松亭先生」文章附圖、《衛星通訊社》現時及舊版網站備份網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FSputnik-old.png&q=75"></div>
 
 圖9-11：「骠骑尉--松亭先生」文章附圖、《衛星通訊社》現時及舊版網站備份網頁截圖。
 
@@ -4166,9 +4166,9 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F1-2.png&q=75" alt="圖1-3：Facebook群組「DLLM爆seed群」帖文、Threads用戶「K線源來如此 x 萬大（萬相和分析師）」和X用戶「W_News」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F2-2.png&q=75" alt="圖1-3：Facebook群組「DLLM爆seed群」帖文、Threads用戶「K線源來如此 x 萬大（萬相和分析師）」和X用戶「W_News」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F2-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F3-2.png&q=75" alt="圖1-3：Facebook群組「DLLM爆seed群」帖文、Threads用戶「K線源來如此 x 萬大（萬相和分析師）」和X用戶「W_News」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F3-2.png&q=75"></div>
 
 圖1-3：Facebook群組「DLLM爆seed群」帖文、Threads用戶「K線源來如此 x 萬大（萬相和分析師）」和X用戶「W_News」帖文截圖。
 
@@ -4178,7 +4178,7 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F4-2.png&q=75" alt="圖4-5：YouTube頻道「Guardian News」和網傳影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F5.jpg&q=75" alt="圖4-5：YouTube頻道「Guardian News」和網傳影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F5.jpg&q=75"></div>
 
 圖4-5：YouTube頻道「Guardian News」和網傳影片截圖。
 
@@ -4216,9 +4216,9 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FThreads-ashy.chen.png&q=75" alt="圖1-3：Threads用戶「Ashy Chen」、Instagram用戶「鐘耀漢」及Facebook用戶「四月」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FInstagram-maccheng7878.png&q=75" alt="圖1-3：Threads用戶「Ashy Chen」、Instagram用戶「鐘耀漢」及Facebook用戶「四月」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FInstagram-maccheng7878.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook---.png&q=75" alt="圖1-3：Threads用戶「Ashy Chen」、Instagram用戶「鐘耀漢」及Facebook用戶「四月」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook---.png&q=75"></div>
 
 圖1-3：Threads用戶「Ashy Chen」、Instagram用戶「鐘耀漢」及Facebook用戶「四月」帖文截圖。
 
@@ -4234,15 +4234,15 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FTikTok-hiddentruths.ai_-profile.png&q=75" alt="圖5-10：TikTok用戶「thehiddentruths」主頁及影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FTikTok-hiddentruths.ai_2025-10-16.png&q=75" alt="圖5-10：TikTok用戶「thehiddentruths」主頁及影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FTikTok-hiddentruths.ai_2025-10-16.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FTikTok-hiddentruths.ai_2025-10-17b.png&q=75" alt="圖5-10：TikTok用戶「thehiddentruths」主頁及影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FTikTok-hiddentruths.ai_2025-10-17b.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FTikTok-hiddentruths.ai_2025-10-17c.png&q=75" alt="圖5-10：TikTok用戶「thehiddentruths」主頁及影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FTikTok-hiddentruths.ai_2025-10-17c.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FTikTok-hiddentruths.ai_2025-10-17d.png&q=75" alt="圖5-10：TikTok用戶「thehiddentruths」主頁及影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FTikTok-hiddentruths.ai_2025-10-17d.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FTikTok-hiddentruths.ai_2025-10-18.png&q=75" alt="圖5-10：TikTok用戶「thehiddentruths」主頁及影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FTikTok-hiddentruths.ai_2025-10-18.png&q=75"></div>
 
 圖5-10：TikTok用戶「thehiddentruths」主頁及影片截圖。
 
@@ -4256,7 +4256,7 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2Fvideo-0008.jpg&q=75" alt="圖11-12：網傳影片截圖及Yahoo網頁截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FYahoo-CT-Insider.png&q=75" alt="圖11-12：網傳影片截圖及Yahoo網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FYahoo-CT-Insider.png&q=75"></div>
 
 圖11-12：網傳影片截圖及Yahoo網頁截圖。
 
@@ -4264,7 +4264,7 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2Fvideo-0050.jpg&q=75" alt="圖13-14：網傳影片截圖及YouTube頻道「FOX 5 San Diego」影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FYouTube-FOX-5-San-Diego.png&q=75" alt="圖13-14：網傳影片截圖及YouTube頻道「FOX 5 San Diego」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FYouTube-FOX-5-San-Diego.png&q=75"></div>
 
 圖13-14：網傳影片截圖及YouTube頻道「FOX 5 San Diego」影片截圖。
 
@@ -4272,7 +4272,7 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2Fvideo-0126.jpg&q=75" alt="圖15-16：網傳影片截圖及YouTube頻道「Law&amp;Crime Network」影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FYouTube-Law-Crime-Network.png&q=75" alt="圖15-16：網傳影片截圖及YouTube頻道「Law&amp;Crime Network」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FYouTube-Law-Crime-Network.png&q=75"></div>
 
 圖15-16：網傳影片截圖及YouTube頻道「Law&Crime Network」影片截圖。
 
@@ -4306,9 +4306,9 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FInstagram-teeprnews.png&q=75" alt="圖1-3：Instagram帳戶「teeprnews」、Facebook專頁「TEEPR 亮新聞」及「有趣的動物們」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-TEEPR----.png&q=75" alt="圖1-3：Instagram帳戶「teeprnews」、Facebook專頁「TEEPR 亮新聞」及「有趣的動物們」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-TEEPR----.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-------.png&q=75" alt="圖1-3：Instagram帳戶「teeprnews」、Facebook專頁「TEEPR 亮新聞」及「有趣的動物們」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-------.png&q=75"></div>
 
 圖1-3：Instagram帳戶「teeprnews」、Facebook專頁「TEEPR 亮新聞」及「有趣的動物們」帖文截圖。
 
@@ -4322,7 +4322,7 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-Fur-Babies-Furever.png&q=75" alt="圖5-6：Facebook群組「Fur Babies Furever」及專頁「Story Space Media」帖文。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-Story-Space-Media.png&q=75" alt="圖5-6：Facebook群組「Fur Babies Furever」及專頁「Story Space Media」帖文。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-Story-Space-Media.png&q=75"></div>
 
 圖5-6：Facebook群組「Fur Babies Furever」及專頁「Story Space Media」帖文。
 
@@ -4360,9 +4360,9 @@ Factcheck Lab於Meta內容檔案庫（Meta Content Library）搜尋「woman dog 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F1-1.png&q=75" alt="圖1-3：Facebook用戶「Lojacky Lo」和「赵瑜」帖文截圖，Threads用戶「吳東昇」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F2-1.png&q=75" alt="圖1-3：Facebook用戶「Lojacky Lo」和「赵瑜」帖文截圖，Threads用戶「吳東昇」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F2-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F3-1.png&q=75" alt="圖1-3：Facebook用戶「Lojacky Lo」和「赵瑜」帖文截圖，Threads用戶「吳東昇」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F3-1.png&q=75"></div>
 
 圖1-3：Facebook用戶「Lojacky Lo」和「赵瑜」帖文截圖，Threads用戶「吳東昇」帖文截圖。
 
@@ -4372,7 +4372,7 @@ Factcheck Lab於Meta內容檔案庫（Meta Content Library）搜尋「woman dog 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F4-1.png&q=75" alt="圖4-5：《Fawasel Media》的X帖文和經「Grok」翻譯後帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F5-1.png&q=75" alt="圖4-5：《Fawasel Media》的X帖文和經「Grok」翻譯後帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F5-1.png&q=75"></div>
 
 圖4-5：《Fawasel Media》的X帖文和經「Grok」翻譯後帖文截圖。
 
@@ -4380,11 +4380,11 @@ Factcheck Lab於Meta內容檔案庫（Meta Content Library）搜尋「woman dog 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F6.jpg&q=75" alt="圖6-9：Facebook專頁「أخبار المدن الليبية」影片截圖，《Fawasel Media》片段截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F7.jpg&q=75" alt="圖6-9：Facebook專頁「أخبار المدن الليبية」影片截圖，《Fawasel Media》片段截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F7.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F8-1.jpg&q=75" alt="圖6-9：Facebook專頁「أخبار المدن الليبية」影片截圖，《Fawasel Media》片段截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F8-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F9.jpg&q=75" alt="圖6-9：Facebook專頁「أخبار المدن الليبية」影片截圖，《Fawasel Media》片段截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F9.jpg&q=75"></div>
 
 圖6-9：Facebook專頁「أخبار المدن الليبية」影片截圖，《Fawasel Media》片段截圖。
 
@@ -4412,9 +4412,9 @@ Facebook專頁「糖大米」以及X（前稱Twitter）用戶「豆浆油条」�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-1.png&q=75" alt="圖1-3：Facebook專頁「美式河蟹館」、「糖大米」及X用戶「豆浆油条」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-2.png&q=75" alt="圖1-3：Facebook專頁「美式河蟹館」、「糖大米」及X用戶「豆浆油条」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-3.png&q=75" alt="圖1-3：Facebook專頁「美式河蟹館」、「糖大米」及X用戶「豆浆油条」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-3.png&q=75"></div>
 
 圖1-3：Facebook專頁「美式河蟹館」、「糖大米」及X用戶「豆浆油条」帖文截圖。
 
@@ -4430,7 +4430,7 @@ Facebook專頁「糖大米」以及X（前稱Twitter）用戶「豆浆油条」�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-6.png&q=75" alt="圖6-7：TikTok用戶「Patrick」影片截圖及TikTok用戶「johneybee2」主頁截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-7.png&q=75" alt="圖6-7：TikTok用戶「Patrick」影片截圖及TikTok用戶「johneybee2」主頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F-7.png&q=75"></div>
 
 圖6-7：TikTok用戶「Patrick」影片截圖及TikTok用戶「johneybee2」主頁截圖。
 
@@ -4464,9 +4464,9 @@ Google搜尋結果中亦見美國事實查核機構LeadStories在2025年6月發�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F1.png&q=75" alt="圖1-3：Facebook群組「中國傻事」帖文及專頁「160 meme 」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F2.png&q=75" alt="圖1-3：Facebook群組「中國傻事」帖文及專頁「160 meme 」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F3.png&q=75" alt="圖1-3：Facebook群組「中國傻事」帖文及專頁「160 meme 」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F3.png&q=75"></div>
 
 圖1-3：Facebook群組「中國傻事」帖文及專頁「160 meme 」帖文截圖。
 
@@ -4474,7 +4474,7 @@ Google搜尋結果中亦見美國事實查核機構LeadStories在2025年6月發�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F4.png&q=75" alt="圖4-5：網傳片段第5及6秒截圖。"></div><p align="center"><em>圖4-5：網傳片段第5及6秒截圖。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F5.png&q=75" alt="圖4-5：網傳片段第5及6秒截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F5.png&q=75"></div>
 
 在Google搜尋影片右上方標誌中的文字「HK AI STUDIO」，可發現同名Instagram用戶，其頭像中的紅色標誌與影片顯示的標誌相同。 [4,5]
 
@@ -4484,7 +4484,7 @@ Google搜尋結果中亦見美國事實查核機構LeadStories在2025年6月發�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F6.png&q=75" alt="圖6-7：Instagram用戶「HK AI Studio」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F7.png&q=75" alt="圖6-7：Instagram用戶「HK AI Studio」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F7.png&q=75"></div>
 
 圖6-7：Instagram用戶「HK AI Studio」帖文截圖。
 
@@ -4496,7 +4496,7 @@ Google搜尋結果中亦見美國事實查核機構LeadStories在2025年6月發�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F8.jpg&q=75" alt="圖8-9：受訪者向《上遊新聞》提供的醫院照片和同濟醫院網站截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F9.png&q=75" alt="圖8-9：受訪者向《上遊新聞》提供的醫院照片和同濟醫院網站截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F9.png&q=75"></div>
 
 圖8-9：受訪者向《上遊新聞》提供的醫院照片和同濟醫院網站截圖。
 
@@ -4530,9 +4530,9 @@ Google搜尋結果中亦見美國事實查核機構LeadStories在2025年6月發�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook-Heavy-Weather-Fashion.png&q=75" alt="圖1-3：Facebook專頁「Heavy-Weather Fashion」、Threads用戶「蔡淵州」及「erin0720」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FThreads-ppoq888.png&q=75" alt="圖1-3：Facebook專頁「Heavy-Weather Fashion」、Threads用戶「蔡淵州」及「erin0720」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FThreads-ppoq888.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FThreads-erin0720.png&q=75" alt="圖1-3：Facebook專頁「Heavy-Weather Fashion」、Threads用戶「蔡淵州」及「erin0720」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FThreads-erin0720.png&q=75"></div>
 
 圖1-3：Facebook專頁「Heavy-Weather Fashion」、Threads用戶「蔡淵州」及「erin0720」帖文截圖。
 
@@ -4542,9 +4542,9 @@ Google搜尋結果中亦見美國事實查核機構LeadStories在2025年6月發�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FX-Yael-_Formosa-----.png&q=75" alt="圖4-6：X用戶「Yael _Formosa 鹿島之風🧋⛩️」、「Visegrád 24」及Threads用戶「dailyexpress」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FX-Visegr-d-24.png&q=75" alt="圖4-6：X用戶「Yael _Formosa 鹿島之風🧋⛩️」、「Visegrád 24」及Threads用戶「dailyexpress」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FX-Visegr-d-24.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FThreads-dailyexpress.png&q=75" alt="圖4-6：X用戶「Yael _Formosa 鹿島之風🧋⛩️」、「Visegrád 24」及Threads用戶「dailyexpress」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FThreads-dailyexpress.png&q=75"></div>
 
 圖4-6：X用戶「Yael _Formosa 鹿島之風🧋⛩️」、「Visegrád 24」及Threads用戶「dailyexpress」帖文截圖。
 
@@ -4598,9 +4598,9 @@ a. Factcheck Lab使用MediaVault備份部分平台上的資訊，惟MediaVault�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook-Masson-LI.png&q=75" alt="圖1-3：Facebook用戶「Masson LI」、「譚國榮」及「Roger Wong」帖文。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook-----------2.0----.png&q=75" alt="圖1-3：Facebook用戶「Masson LI」、「譚國榮」及「Roger Wong」帖文。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook-----------2.0----.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook----------------------Ukraine-Concern-Group---Breaking-News-Roger-Wong.png&q=75" alt="圖1-3：Facebook用戶「Masson LI」、「譚國榮」及「Roger Wong」帖文。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook----------------------Ukraine-Concern-Group---Breaking-News-Roger-Wong.png&q=75"></div>
 
 圖1-3：Facebook用戶「Masson LI」、「譚國榮」及「Roger Wong」帖文。
 
@@ -4652,11 +4652,11 @@ a. Factcheck Lab使用MediaVault備份部分平台上的資訊，惟MediaVault�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F1-2.png&q=75" alt="圖1-4：Facebook專頁「爱我中华/愛我中華/Love My China」、用戶「黄忠信」和「Marketing」帖文截圖，X用戶「Compute King」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F3-2.png&q=75" alt="圖1-4：Facebook專頁「爱我中华/愛我中華/Love My China」、用戶「黄忠信」和「Marketing」帖文截圖，X用戶「Compute King」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F3-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F2-2.png&q=75" alt="圖1-4：Facebook專頁「爱我中华/愛我中華/Love My China」、用戶「黄忠信」和「Marketing」帖文截圖，X用戶「Compute King」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F2-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F4-1.png&q=75" alt="圖1-4：Facebook專頁「爱我中华/愛我中華/Love My China」、用戶「黄忠信」和「Marketing」帖文截圖，X用戶「Compute King」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F4-1.png&q=75"></div>
 
 圖1-4：Facebook專頁「爱我中华/愛我中華/Love My China」、用戶「黄忠信」和「Marketing」帖文截圖，X用戶「Compute King」帖文截圖。
 
@@ -4676,7 +4676,7 @@ Factcheck Lab檢視兩段影片相應段落中德維韋迪的口型並發現當�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F6-2.png&q=75" alt="圖6-7：YouTube頻道「Firstpost」影片和「外星人点看」影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F7-2.png&q=75" alt="圖6-7：YouTube頻道「Firstpost」影片和「外星人点看」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F7-2.png&q=75"></div>
 
 圖6-7：YouTube頻道「Firstpost」影片和「外星人点看」影片截圖。
 
@@ -4712,9 +4712,9 @@ X（前稱Twitter）用戶「界立建」於2026年3月3日發佈相同影片及
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F1-1.png&q=75" alt="圖1-3：Facebook專頁「一路向西」和用戶「LiJian Jie」帖文截圖，X用戶「界立建」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F2-1.png&q=75" alt="圖1-3：Facebook專頁「一路向西」和用戶「LiJian Jie」帖文截圖，X用戶「界立建」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F2-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F3-1.png&q=75" alt="圖1-3：Facebook專頁「一路向西」和用戶「LiJian Jie」帖文截圖，X用戶「界立建」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F3-1.png&q=75"></div>
 
 圖1-3：Facebook專頁「一路向西」和用戶「LiJian Jie」帖文截圖，X用戶「界立建」帖文截圖。
 
@@ -4726,7 +4726,7 @@ X（前稱Twitter）用戶「界立建」於2026年3月3日發佈相同影片及
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F5.jpg&q=75" alt="圖5-6：阿聯酋航空網站的飛機圖片和網傳影片截圖（紅框為Factcheck Lab所加）。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F6-1.png&q=75" alt="圖5-6：阿聯酋航空網站的飛機圖片和網傳影片截圖（紅框為Factcheck Lab所加）。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F6-1.png&q=75"></div>
 
 圖5-6：阿聯酋航空網站的飛機圖片和網傳影片截圖（紅框為Factcheck Lab所加）。
 
@@ -4734,7 +4734,7 @@ X（前稱Twitter）用戶「界立建」於2026年3月3日發佈相同影片及
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F7-1.png&q=75" alt="圖7-8：Google地圖查看杜拜機場實景和網傳影片截圖（紅框為Factcheck Lab所加）。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F8-1.png&q=75" alt="圖7-8：Google地圖查看杜拜機場實景和網傳影片截圖（紅框為Factcheck Lab所加）。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F8-1.png&q=75"></div>
 
 圖7-8：Google地圖查看杜拜機場實景和網傳影片截圖（紅框為Factcheck Lab所加）。
 
@@ -4774,9 +4774,9 @@ X（前稱Twitter）用戶「界立建」於2026年3月3日發佈相同影片及
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F-1-1.png&q=75" alt="圖1-3：Threads用戶「insomni4gain」、Threads用戶「yyeroxii8964」以及X用戶「allen」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F-2-1.png&q=75" alt="圖1-3：Threads用戶「insomni4gain」、Threads用戶「yyeroxii8964」以及X用戶「allen」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F-2-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F-3-1.png&q=75" alt="圖1-3：Threads用戶「insomni4gain」、Threads用戶「yyeroxii8964」以及X用戶「allen」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F-3-1.png&q=75"></div>
 
 圖1-3：Threads用戶「insomni4gain」、Threads用戶「yyeroxii8964」以及X用戶「allen」帖文截圖。
 
@@ -4794,7 +4794,7 @@ X（前稱Twitter）用戶「界立建」於2026年3月3日發佈相同影片及
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F-6-1.png&q=75" alt="圖6-7：Facebook群組「Crazed AI」頁面及其群組守則截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F-7-1.png&q=75" alt="圖6-7：Facebook群組「Crazed AI」頁面及其群組守則截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F-7-1.png&q=75"></div>
 
 圖6-7：Facebook群組「Crazed AI」頁面及其群組守則截圖。
 
@@ -4842,15 +4842,15 @@ X（前稱Twitter）用戶「界立建」於2026年3月3日發佈相同影片及
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook---.png&q=75" alt="圖1-6：Facebook專頁「健吾」、用戶「李啓綸」、群組「DLLM爆seed群」、「香港突發事故報料區及討論區」及專頁「渾水財經Channel」帖文截圖，以及Google逆向搜尋圖片結果截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook----.png&q=75" alt="圖1-6：Facebook專頁「健吾」、用戶「李啓綸」、群組「DLLM爆seed群」、「香港突發事故報料區及討論區」及專頁「渾水財經Channel」帖文截圖，以及Google逆向搜尋圖片結果截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook----.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook-DLLM-seed--Kenneth-Li.png&q=75" alt="圖1-6：Facebook專頁「健吾」、用戶「李啓綸」、群組「DLLM爆seed群」、「香港突發事故報料區及討論區」及專頁「渾水財經Channel」帖文截圖，以及Google逆向搜尋圖片結果截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook-DLLM-seed--Kenneth-Li.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook---------------James-Ashley-.png&q=75" alt="圖1-6：Facebook專頁「健吾」、用戶「李啓綸」、群組「DLLM爆seed群」、「香港突發事故報料區及討論區」及專頁「渾水財經Channel」帖文截圖，以及Google逆向搜尋圖片結果截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook---------------James-Ashley-.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook-----Channel.png&q=75" alt="圖1-6：Facebook專頁「健吾」、用戶「李啓綸」、群組「DLLM爆seed群」、「香港突發事故報料區及討論區」及專頁「渾水財經Channel」帖文截圖，以及Google逆向搜尋圖片結果截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook-----Channel.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FGoogle-search-results-yipyatchee.png&q=75" alt="圖1-6：Facebook專頁「健吾」、用戶「李啓綸」、群組「DLLM爆seed群」、「香港突發事故報料區及討論區」及專頁「渾水財經Channel」帖文截圖，以及Google逆向搜尋圖片結果截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FGoogle-search-results-yipyatchee.png&q=75"></div>
 
 圖1-6：Facebook專頁「健吾」、用戶「李啓綸」、群組「DLLM爆seed群」、「香港突發事故報料區及討論區」及專頁「渾水財經Channel」帖文截圖，以及Google逆向搜尋圖片結果截圖。
 
@@ -4864,13 +4864,13 @@ X（前稱Twitter）用戶「界立建」於2026年3月3日發佈相同影片及
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FGoogle-search-CNN-1.png&q=75" alt="圖8-9：Google搜尋結果截圖。"></div><p align="center"><em>圖8-9：Google搜尋結果截圖。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FGoogle-search-CNN-2.png&q=75" alt="圖8-9：Google搜尋結果截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FGoogle-search-CNN-2.png&q=75"></div>
 
 Factcheck Lab在《CNN》網站搜尋「Trump Epstein Island」 [15] ，並檢視2026年2月28日至3月7日期間標題或摘要中含有「Epstein」的結果，均未見網傳圖片。 [16-20]
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FCNN-search-1.png&q=75" alt="圖10-11：《CNN》網站搜尋結果截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FCNN-search-2.png&q=75" alt="圖10-11：《CNN》網站搜尋結果截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FCNN-search-2.png&q=75"></div>
 
 圖10-11：《CNN》網站搜尋結果截圖。
 
@@ -4884,7 +4884,7 @@ Factcheck Lab在《CNN》網站搜尋「Trump Epstein Island」 [15] ，並檢�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FAlison-Jackson-Mental-Images.png&q=75" alt="圖12-13：積臣網站及Wayback Machine備份網頁截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FAlison-Jackson-Mental-Images-Wayback-Machine-backup.png&q=75" alt="圖12-13：積臣網站及Wayback Machine備份網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FAlison-Jackson-Mental-Images-Wayback-Machine-backup.png&q=75"></div>
 
 圖12-13：積臣網站及Wayback Machine備份網頁截圖。
 
@@ -4920,9 +4920,9 @@ Factcheck Lab在《CNN》網站搜尋「Trump Epstein Island」 [15] ，並檢�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F1.png&q=75" alt="圖1-3：Facebook專頁「一路向西」、「漫遊以色列 Wandering in Israel」及X用戶「Eason Mao」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F2.png&q=75" alt="圖1-3：Facebook專頁「一路向西」、「漫遊以色列 Wandering in Israel」及X用戶「Eason Mao」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F3.png&q=75" alt="圖1-3：Facebook專頁「一路向西」、「漫遊以色列 Wandering in Israel」及X用戶「Eason Mao」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F3.png&q=75"></div>
 
 圖1-3：Facebook專頁「一路向西」、「漫遊以色列 Wandering in Israel」及X用戶「Eason Mao」帖文截圖。
 
@@ -4940,7 +4940,7 @@ Factcheck Lab在《CNN》網站搜尋「Trump Epstein Island」 [15] ，並檢�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F6.png&q=75" alt="圖6-7：《BBC》報導及Getty Images網頁截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F7.png&q=75" alt="圖6-7：《BBC》報導及Getty Images網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F7.png&q=75"></div>
 
 圖6-7：《BBC》報導及Getty Images網頁截圖。
 
@@ -4948,7 +4948,7 @@ Factcheck Lab在《CNN》網站搜尋「Trump Epstein Island」 [15] ，並檢�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F8.png&q=75" alt="圖8-9：Google地圖街景圖截圖和網傳影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F9.png&q=75" alt="圖8-9：Google地圖街景圖截圖和網傳影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F9.png&q=75"></div>
 
 圖8-9：Google地圖街景圖截圖和網傳影片截圖。
 
@@ -4978,9 +4978,9 @@ Factcheck Lab在《CNN》網站搜尋「Trump Epstein Island」 [15] ，並檢�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F-1.png&q=75" alt="圖1-3：Threads用戶「holw1218」、Threads用戶「jacob9241008」以及Facebook用戶「Kamie Wong」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F-2.png&q=75" alt="圖1-3：Threads用戶「holw1218」、Threads用戶「jacob9241008」以及Facebook用戶「Kamie Wong」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F-3.png&q=75" alt="圖1-3：Threads用戶「holw1218」、Threads用戶「jacob9241008」以及Facebook用戶「Kamie Wong」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2F-3.png&q=75"></div>
 
 圖1-3：Threads用戶「holw1218」、Threads用戶「jacob9241008」以及Facebook用戶「Kamie Wong」帖文截圖。
 
@@ -5038,9 +5038,9 @@ Factcheck Lab在《CNN》網站搜尋「Trump Epstein Island」 [15] ，並檢�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FThreads-alan.keung.png&q=75" alt="圖1-3：Threads用戶「姜嘉偉」、Facebook群組「中國傻事」及「澳門高登起底組」帖文。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook-----.png&q=75" alt="圖1-3：Threads用戶「姜嘉偉」、Facebook群組「中國傻事」及「澳門高登起底組」帖文。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook-----.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook--------.png&q=75" alt="圖1-3：Threads用戶「姜嘉偉」、Facebook群組「中國傻事」及「澳門高登起底組」帖文。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook--------.png&q=75"></div>
 
 圖1-3：Threads用戶「姜嘉偉」、Facebook群組「中國傻事」及「澳門高登起底組」帖文。
 
@@ -5048,7 +5048,7 @@ Factcheck Lab在《CNN》網站搜尋「Trump Epstein Island」 [15] ，並檢�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FLIHKG------1.png&q=75" alt="圖4-5：LIHKG討論區用戶「蘋果乜乜乜」留言截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FLIHKG------2.png&q=75" alt="圖4-5：LIHKG討論區用戶「蘋果乜乜乜」留言截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FLIHKG------2.png&q=75"></div>
 
 圖4-5：LIHKG討論區用戶「蘋果乜乜乜」留言截圖。
 
@@ -5056,7 +5056,7 @@ Factcheck Lab在《CNN》網站搜尋「Trump Epstein Island」 [15] ，並檢�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FTVB-Jade-programme-0228.png&q=75" alt="圖6-7：TVB網站截圖。"></div><p align="center"><em>圖6-7：TVB網站截圖。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FTVB-Jade-programme-0301.png&q=75" alt="圖6-7：TVB網站截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FTVB-Jade-programme-0301.png&q=75"></div>
 
 Factcheck Lab於myTV SUPER網站檢視翡翠台串流直播片段 [9] ，以及在TVB網站上找到的翡翠台片段截圖 [10] ，對比發現翡翠台台徽與網傳圖片顯示的台徽不同。
 
@@ -5082,9 +5082,9 @@ Threads用戶「姜嘉偉」的帖文在查核報告發佈前已刪除，以下�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FInstagram-alan.keung.png&q=75" alt="圖10-12：Instagram用戶「alan.keung」、Facebook專頁「Free HK Media」及Instagram帳戶「freehkmedia」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook-Free-HK-Media.png&q=75" alt="圖10-12：Instagram用戶「alan.keung」、Facebook專頁「Free HK Media」及Instagram帳戶「freehkmedia」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook-Free-HK-Media.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FInstagram-freehkmedia.png&q=75" alt="圖10-12：Instagram用戶「alan.keung」、Facebook專頁「Free HK Media」及Instagram帳戶「freehkmedia」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FInstagram-freehkmedia.png&q=75"></div>
 
 圖10-12：Instagram用戶「alan.keung」、Facebook專頁「Free HK Media」及Instagram帳戶「freehkmedia」帖文截圖。
 
@@ -5108,9 +5108,9 @@ a. 加上附錄顯示與Threads用戶「姜嘉偉」相關之Instagram帳戶及F
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-1-1.png&q=75" alt="圖1-3：Facebook用戶「Runcorn Lee」、Threads用戶「qq.amos」及X用戶「一土2.0🍎🍇🥦」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-2-1.png&q=75" alt="圖1-3：Facebook用戶「Runcorn Lee」、Threads用戶「qq.amos」及X用戶「一土2.0🍎🍇🥦」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-2-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-3-1.png&q=75" alt="圖1-3：Facebook用戶「Runcorn Lee」、Threads用戶「qq.amos」及X用戶「一土2.0🍎🍇🥦」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-3-1.png&q=75"></div>
 
 圖1-3：Facebook用戶「Runcorn Lee」、Threads用戶「qq.amos」及X用戶「一土2.0🍎🍇🥦」帖文截圖。
 
@@ -5164,9 +5164,9 @@ Snopes向該專頁管理員查詢，對方表示圖片使用xAI的人工智能�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FFacebook-Runcorn-Lee--Australia-Bargain-Hunter-_-Brisbane-Foodie--------.png&q=75" alt="圖1-3：Facebook用戶「Runcorn Lee」、Threads用戶「Hoongsew Stanley」及「X K Cheong」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FThreads-stanwork2u.png&q=75" alt="圖1-3：Facebook用戶「Runcorn Lee」、Threads用戶「Hoongsew Stanley」及「X K Cheong」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FThreads-stanwork2u.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FThreads-x_k_cheong.png&q=75" alt="圖1-3：Facebook用戶「Runcorn Lee」、Threads用戶「Hoongsew Stanley」及「X K Cheong」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FThreads-x_k_cheong.png&q=75"></div>
 
 圖1-3：Facebook用戶「Runcorn Lee」、Threads用戶「Hoongsew Stanley」及「X K Cheong」帖文截圖。
 
@@ -5186,7 +5186,7 @@ Snopes向該專頁管理員查詢，對方表示圖片使用xAI的人工智能�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FFacebook-Explaining-The-World.png&q=75" alt="圖5-6：Facebook專頁「Explaining The World」及「Daily Knowledge」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FFacebook-Daily-Knowledge.png&q=75" alt="圖5-6：Facebook專頁「Explaining The World」及「Daily Knowledge」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FFacebook-Daily-Knowledge.png&q=75"></div>
 
 圖5-6：Facebook專頁「Explaining The World」及「Daily Knowledge」帖文截圖。
 
@@ -5234,9 +5234,9 @@ Science Feedback指出，根據宣稱以芬苯達唑治癒癌症的男子自述�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FThreads-can_hsiang.png&q=75" alt="圖1-3：Threads用戶「can_hsiang」、「朱世郎」及Facebook用戶「Mark Tsai」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FThreads-jkcyc2025.png&q=75" alt="圖1-3：Threads用戶「can_hsiang」、「朱世郎」及Facebook用戶「Mark Tsai」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FThreads-jkcyc2025.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FFacebook-Mark-Tsai.png&q=75" alt="圖1-3：Threads用戶「can_hsiang」、「朱世郎」及Facebook用戶「Mark Tsai」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FFacebook-Mark-Tsai.png&q=75"></div>
 
 圖1-3：Threads用戶「can_hsiang」、「朱世郎」及Facebook用戶「Mark Tsai」帖文截圖。
 
@@ -5252,9 +5252,9 @@ Science Feedback指出，根據宣稱以芬苯達唑治癒癌症的男子自述�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FFacebook-video-0001.jpg&q=75" alt="圖5-7：Facebook用戶「Aaron Schnepp」、Instagram用戶「duvalpromo」及Reddit用戶「MasterpieceTimely144」影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FInstagram-video-0002.jpg&q=75" alt="圖5-7：Facebook用戶「Aaron Schnepp」、Instagram用戶「duvalpromo」及Reddit用戶「MasterpieceTimely144」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FInstagram-video-0002.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FReddit-video-0002.jpg&q=75" alt="圖5-7：Facebook用戶「Aaron Schnepp」、Instagram用戶「duvalpromo」及Reddit用戶「MasterpieceTimely144」影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FReddit-video-0002.jpg&q=75"></div>
 
 圖5-7：Facebook用戶「Aaron Schnepp」、Instagram用戶「duvalpromo」及Reddit用戶「MasterpieceTimely144」影片截圖。
 
@@ -5296,9 +5296,9 @@ Threads用戶「Allen(Allen 热评)」和X（前稱Twitter）用戶「姜光宇�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F1-2.png&q=75" alt="圖1-3：Facebook用戶「Dave Guan」、Threads用戶「Allen(Allen 热评)」和X用戶「姜光宇」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F2-2.png&q=75" alt="圖1-3：Facebook用戶「Dave Guan」、Threads用戶「Allen(Allen 热评)」和X用戶「姜光宇」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F2-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F3-2.png&q=75" alt="圖1-3：Facebook用戶「Dave Guan」、Threads用戶「Allen(Allen 热评)」和X用戶「姜光宇」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F3-2.png&q=75"></div>
 
 圖1-3：Facebook用戶「Dave Guan」、Threads用戶「Allen(Allen 热评)」和X用戶「姜光宇」帖文截圖。
 
@@ -5308,7 +5308,7 @@ X用戶「🍁Blue Sky ✊ ✊ ✊」於同一日發佈相同圖片並聲稱艾�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F4-2.png&q=75" alt="圖4-5：Facebook用戶「Runcorn Lee」和X用戶「🍁Blue Sky ✊ ✊ ✊」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F5-2.png&q=75" alt="圖4-5：Facebook用戶「Runcorn Lee」和X用戶「🍁Blue Sky ✊ ✊ ✊」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F5-2.png&q=75"></div>
 
 圖4-5：Facebook用戶「Runcorn Lee」和X用戶「🍁Blue Sky ✊ ✊ ✊」帖文截圖。
 
@@ -5318,15 +5318,15 @@ X用戶「🍁Blue Sky ✊ ✊ ✊」於同一日發佈相同圖片並聲稱艾�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F6-2.png&q=75" alt="圖6-8：X用戶「DFF」帖文截圖。"></div><p align="center"><em>圖6-8：X用戶「DFF」帖文截圖。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F7-2.png&q=75" alt="圖6-8：X用戶「DFF」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F7-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F8-2.png&q=75" alt="圖6-8：X用戶「DFF」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F8-2.png&q=75"></div>
 
 「DFF」的個人簡介頁面顯示其為使用AI創作迷因、故事和視覺內容的「戲仿帳號」（parody account）。 [11,12] 瀏覽「DFF」過往帖文可發現，該用戶曾發佈多段誇張影像，例如特朗普和企鵝在雪地滑冰以及臉部變成美國政治人物的動物園猴子，以上影像均加上「DFF」的浮水印。 [13,14]
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F9-2.png&q=75" alt="圖9-10：X用戶「DFF」主頁截圖。"></div><p align="center"><em>圖9-10：X用戶「DFF」主頁截圖。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F10-2.png&q=75" alt="圖9-10：X用戶「DFF」主頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F10-2.png&q=75"></div>
 
 事實查核機構PolitiFact和Lead Stories於2026年2月發佈查核報告，判定網傳圖片並非顯示真實場景，而是戲仿帳號使用AI製作。 [15,16]
 
@@ -5336,7 +5336,7 @@ PolitiFact指出，美國司法部公佈的艾普斯坦文件中存在一封2009
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F11-2.png&q=75" alt="圖11-12：Google Gemini頁面截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F12-2.png&q=75" alt="圖11-12：Google Gemini頁面截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F12-2.png&q=75"></div>
 
 圖11-12：Google Gemini頁面截圖。
 
@@ -5370,11 +5370,11 @@ Google Gemini檢測顯示網傳圖片包括SynthID浮水印，圖片大部分或
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-1.png&q=75" alt="圖1-4：Threads用戶「jeffrey_epstein.chinese」、Instagram用戶「jeffrey_epstein.chinese」、Threads用戶「sam_navy_021」及Facebook用戶「蔣終政」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-2.png&q=75" alt="圖1-4：Threads用戶「jeffrey_epstein.chinese」、Instagram用戶「jeffrey_epstein.chinese」、Threads用戶「sam_navy_021」及Facebook用戶「蔣終政」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-3.png&q=75" alt="圖1-4：Threads用戶「jeffrey_epstein.chinese」、Instagram用戶「jeffrey_epstein.chinese」、Threads用戶「sam_navy_021」及Facebook用戶「蔣終政」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-3.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-4.png&q=75" alt="圖1-4：Threads用戶「jeffrey_epstein.chinese」、Instagram用戶「jeffrey_epstein.chinese」、Threads用戶「sam_navy_021」及Facebook用戶「蔣終政」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F-4.png&q=75"></div>
 
 圖1-4：Threads用戶「jeffrey_epstein.chinese」、Instagram用戶「jeffrey_epstein.chinese」、Threads用戶「sam_navy_021」及Facebook用戶「蔣終政」帖文截圖。
 
@@ -5422,9 +5422,9 @@ a. 原文「同樣未發現任何證據顯示拜迪曾發表有關言論」將�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FFacebook-Patrick-Yeh.png&q=75" alt="圖1-3：Facebook用戶「Patrick Yeh」及LIHKG用戶「ニジュー」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FLIHKG-1.png&q=75" alt="圖1-3：Facebook用戶「Patrick Yeh」及LIHKG用戶「ニジュー」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FLIHKG-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FLIHKG-2.png&q=75" alt="圖1-3：Facebook用戶「Patrick Yeh」及LIHKG用戶「ニジュー」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FLIHKG-2.png&q=75"></div>
 
 圖1-3：Facebook用戶「Patrick Yeh」及LIHKG用戶「ニジュー」帖文截圖。
 
@@ -5434,7 +5434,7 @@ a. 原文「同樣未發現任何證據顯示拜迪曾發表有關言論」將�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FFacebook-Eternal-Gentleman.png&q=75" alt="圖4-5：Facbook專頁「Eternal Gentleman」及用戶「余杰」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FFacebook---.png&q=75" alt="圖4-5：Facbook專頁「Eternal Gentleman」及用戶「余杰」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FFacebook---.png&q=75"></div>
 
 圖4-5：Facbook專頁「Eternal Gentleman」及用戶「余杰」帖文截圖。
 
@@ -5446,9 +5446,9 @@ a. 原文「同樣未發現任何證據顯示拜迪曾發表有關言論」將�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FKeanu-Reeves-article.png&q=75" alt="圖6-8：「zenvibe.daily24.blog」網頁截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FKeanu-Reeves-article-2.png&q=75" alt="圖6-8：「zenvibe.daily24.blog」網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FKeanu-Reeves-article-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2Fzenvibe.daily24.blog.png&q=75" alt="圖6-8：「zenvibe.daily24.blog」網頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2Fzenvibe.daily24.blog.png&q=75"></div>
 
 圖6-8：「zenvibe.daily24.blog」網頁截圖。
 
@@ -5472,9 +5472,9 @@ a. 原文「同樣未發現任何證據顯示拜迪曾發表有關言論」將�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FFacebook-BusinessFocus.png&q=75" alt="圖1-3：《BusinessFocus》Facebook、Instagram及Threads帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FInstagram-businessfocus.io.png&q=75" alt="圖1-3：《BusinessFocus》Facebook、Instagram及Threads帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FInstagram-businessfocus.io.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FThreads-businessfocus.io.png&q=75" alt="圖1-3：《BusinessFocus》Facebook、Instagram及Threads帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FThreads-businessfocus.io.png&q=75"></div>
 
 圖1-3：《BusinessFocus》Facebook、Instagram及Threads帖文截圖。
 
@@ -5484,9 +5484,9 @@ a. 原文「同樣未發現任何證據顯示拜迪曾發表有關言論」將�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FFacebook-------I-want-to-Travel-by-iwanttotravel.cc.png&q=75" alt="圖4-6：「IWantToTravel.cc」Facebook及Instagram帖文、Threads用戶「kobo___san」帖文。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FInstagram-i.wanttotravel.png&q=75" alt="圖4-6：「IWantToTravel.cc」Facebook及Instagram帖文、Threads用戶「kobo___san」帖文。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FInstagram-i.wanttotravel.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FThreads-koboo__san.png&q=75" alt="圖4-6：「IWantToTravel.cc」Facebook及Instagram帖文、Threads用戶「kobo___san」帖文。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FThreads-koboo__san.png&q=75"></div>
 
 圖4-6：「IWantToTravel.cc」Facebook及Instagram帖文、Threads用戶「kobo___san」帖文。
 
@@ -5494,13 +5494,13 @@ a. 原文「同樣未發現任何證據顯示拜迪曾發表有關言論」將�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2Fbusinessfocus-1.jpg&q=75" alt="圖7-11：《BusinessFocus》影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2Fbusinessfocus-2.jpg&q=75" alt="圖7-11：《BusinessFocus》影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2Fbusinessfocus-2.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2Fbusinessfocus-3.jpg&q=75" alt="圖7-11：《BusinessFocus》影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2Fbusinessfocus-3.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2Fbusinessfocus-4.jpg&q=75" alt="圖7-11：《BusinessFocus》影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2Fbusinessfocus-4.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2Fbusinessfocus-5.jpg&q=75" alt="圖7-11：《BusinessFocus》影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2Fbusinessfocus-5.jpg&q=75"></div>
 
 圖7-11：《BusinessFocus》影片截圖。
 
@@ -5508,15 +5508,15 @@ a. 原文「同樣未發現任何證據顯示拜迪曾發表有關言論」將�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F619911740_18545510986023923_70613909686705352_n.jpg&q=75" alt="圖12-17：Instagram帳戶「architectanddesign」發佈圖片。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F619847706_18545510998023923_5530258988033189217_n.jpg&q=75" alt="圖12-17：Instagram帳戶「architectanddesign」發佈圖片。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F619847706_18545510998023923_5530258988033189217_n.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F619831252_18545511016023923_4967545643826776117_n.jpg&q=75" alt="圖12-17：Instagram帳戶「architectanddesign」發佈圖片。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F619831252_18545511016023923_4967545643826776117_n.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F619730524_18545511013023923_5237396140526717427_n.jpg&q=75" alt="圖12-17：Instagram帳戶「architectanddesign」發佈圖片。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F619730524_18545511013023923_5237396140526717427_n.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F619745386_18545511025023923_5531674775784808393_n.jpg&q=75" alt="圖12-17：Instagram帳戶「architectanddesign」發佈圖片。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F619745386_18545511025023923_5531674775784808393_n.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F619758676_18545511034023923_2268111727291180234_n.jpg&q=75" alt="圖12-17：Instagram帳戶「architectanddesign」發佈圖片。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F619758676_18545511034023923_2268111727291180234_n.jpg&q=75"></div>
 
 圖12-17：Instagram帳戶「architectanddesign」發佈圖片。
 
@@ -5524,7 +5524,7 @@ a. 原文「同樣未發現任何證據顯示拜迪曾發表有關言論」將�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FThreads-ibotoved-1a.png&q=75" alt="圖18-19：Threads用戶「ibotoved」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FThreads-ibotoved-1b.png&q=75" alt="圖18-19：Threads用戶「ibotoved」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FThreads-ibotoved-1b.png&q=75"></div>
 
 圖18-19：Threads用戶「ibotoved」帖文截圖。
 
@@ -5558,11 +5558,11 @@ Snopes找到的圖片五最早出處為一則於2026年1月11日發佈的TikTok�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FBBC-1.png&q=75" alt="圖22-25：《BBC》影片、《Reuters》YouTube及Facebook影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FBBC-2.png&q=75" alt="圖22-25：《BBC》影片、《Reuters》YouTube及Facebook影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FBBC-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FYouTube-Reuters.png&q=75" alt="圖22-25：《BBC》影片、《Reuters》YouTube及Facebook影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FYouTube-Reuters.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FFacebook-Reuters.png&q=75" alt="圖22-25：《BBC》影片、《Reuters》YouTube及Facebook影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2FFacebook-Reuters.png&q=75"></div>
 
 圖22-25：《BBC》影片、《Reuters》YouTube及Facebook影片截圖。
 
@@ -5648,13 +5648,13 @@ Facebook用戶「Ng Hok Fai」、「Kok Keong Chong」和「全景」於2026年2
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F1-1.png&q=75" alt="圖1-6：Facebook專頁「香港商報」、用戶「Ng Hok Fai」、用戶「Kok Keong Chong」、用戶「全景」、X用戶「豫章信使」和「杨凡🇨🇳」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F3-1.png&q=75" alt="圖1-6：Facebook專頁「香港商報」、用戶「Ng Hok Fai」、用戶「Kok Keong Chong」、用戶「全景」、X用戶「豫章信使」和「杨凡🇨🇳」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F3-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F4-1.png&q=75" alt="圖1-6：Facebook專頁「香港商報」、用戶「Ng Hok Fai」、用戶「Kok Keong Chong」、用戶「全景」、X用戶「豫章信使」和「杨凡🇨🇳」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F4-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F5-1.png&q=75" alt="圖1-6：Facebook專頁「香港商報」、用戶「Ng Hok Fai」、用戶「Kok Keong Chong」、用戶「全景」、X用戶「豫章信使」和「杨凡🇨🇳」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F5-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F6-1.png&q=75" alt="圖1-6：Facebook專頁「香港商報」、用戶「Ng Hok Fai」、用戶「Kok Keong Chong」、用戶「全景」、X用戶「豫章信使」和「杨凡🇨🇳」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F6-1.png&q=75"></div>
 
 圖1-6：Facebook專頁「香港商報」、用戶「Ng Hok Fai」、用戶「Kok Keong Chong」、用戶「全景」、X用戶「豫章信使」和「杨凡🇨🇳」帖文截圖。
 
@@ -5672,7 +5672,7 @@ Facebook用戶「Ng Hok Fai」、「Kok Keong Chong」和「全景」於2026年2
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F9-1.png&q=75" alt="圖9-10：「EFTA01645970.pdf」文件在美國司法部網站和Wayback Machine存檔頁面的截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F10-1.png&q=75" alt="圖9-10：「EFTA01645970.pdf」文件在美國司法部網站和Wayback Machine存檔頁面的截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F10-1.png&q=75"></div>
 
 圖9-10：「EFTA01645970.pdf」文件在美國司法部網站和Wayback Machine存檔頁面的截圖。
 
@@ -5686,9 +5686,9 @@ Google搜尋結果中的第4頁可發現Harald Seiwert藝術項目「Cumrades」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F12-1.png&q=75" alt="圖12-14：Google搜尋結果和Wayback Machine存檔的「Cumrades」網站截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F13.png&q=75" alt="圖12-14：Google搜尋結果和Wayback Machine存檔的「Cumrades」網站截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F13.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F14.png&q=75" alt="圖12-14：Google搜尋結果和Wayback Machine存檔的「Cumrades」網站截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F14.png&q=75"></div>
 
 圖12-14：Google搜尋結果和Wayback Machine存檔的「Cumrades」網站截圖。
 
@@ -5724,11 +5724,11 @@ Instagram用户「lilylily」和Facebook用戶「自由中國」亦於2026年1�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F1.png&q=75" alt="圖1-4：Threads用戶「Allen(Allen 热评)」、X用戶「Lujun Quan」、Instagram用户「lilylily」和Facebook用戶「自由中國」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F2.png&q=75" alt="圖1-4：Threads用戶「Allen(Allen 热评)」、X用戶「Lujun Quan」、Instagram用户「lilylily」和Facebook用戶「自由中國」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F3.png&q=75" alt="圖1-4：Threads用戶「Allen(Allen 热评)」、X用戶「Lujun Quan」、Instagram用户「lilylily」和Facebook用戶「自由中國」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F3.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F4.png&q=75" alt="圖1-4：Threads用戶「Allen(Allen 热评)」、X用戶「Lujun Quan」、Instagram用户「lilylily」和Facebook用戶「自由中國」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F4.png&q=75"></div>
 
 圖1-4：Threads用戶「Allen(Allen 热评)」、X用戶「Lujun Quan」、Instagram用户「lilylily」和Facebook用戶「自由中國」帖文截圖。
 
@@ -5736,7 +5736,7 @@ Instagram用户「lilylily」和Facebook用戶「自由中國」亦於2026年1�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F5.png&q=75" alt="圖5-6：網傳影片截圖（紅框為Factcheck Lab所加）。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F6.png&q=75" alt="圖5-6：網傳影片截圖（紅框為Factcheck Lab所加）。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F6.png&q=75"></div>
 
 圖5-6：網傳影片截圖（紅框為Factcheck Lab所加）。
 
@@ -5744,9 +5744,9 @@ Instagram用户「lilylily」和Facebook用戶「自由中國」亦於2026年1�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F7.png&q=75" alt="圖7-9：Google用戶「Chan jy」、「Tuấn Nguyễn」上傳的照片截圖（紅框為Factcheck Lab所加）和網傳影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F8.png&q=75" alt="圖7-9：Google用戶「Chan jy」、「Tuấn Nguyễn」上傳的照片截圖（紅框為Factcheck Lab所加）和網傳影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F8.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F9.png&q=75" alt="圖7-9：Google用戶「Chan jy」、「Tuấn Nguyễn」上傳的照片截圖（紅框為Factcheck Lab所加）和網傳影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F9.png&q=75"></div>
 
 圖7-9：Google用戶「Chan jy」、「Tuấn Nguyễn」上傳的照片截圖（紅框為Factcheck Lab所加）和網傳影片截圖。
 
@@ -5754,7 +5754,7 @@ Instagram用户「lilylily」和Facebook用戶「自由中國」亦於2026年1�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F10.png&q=75" alt="圖10-11：網傳影片截圖局部（經Factcheck Lab剪裁及放大）和YouTube頻道「台灣小師妹」主頁截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F11.png&q=75" alt="圖10-11：網傳影片截圖局部（經Factcheck Lab剪裁及放大）和YouTube頻道「台灣小師妹」主頁截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F02%2F11.png&q=75"></div>
 
 圖10-11：網傳影片截圖局部（經Factcheck Lab剪裁及放大）和YouTube頻道「台灣小師妹」主頁截圖。
 
@@ -5798,9 +5798,9 @@ Threads用戶「richard chumsley」發佈了跟「Richard R Liszt」帖文相同
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FFacebook----.png&q=75" alt="圖1-3：Facebook專頁「曹長青」、用戶「Richard R Liszt」及Threads用戶「richard chumsley」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FFacebook-Richard-R-Liszt.png&q=75" alt="圖1-3：Facebook專頁「曹長青」、用戶「Richard R Liszt」及Threads用戶「richard chumsley」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FFacebook-Richard-R-Liszt.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FThreads-richard_chumsley.png&q=75" alt="圖1-3：Facebook專頁「曹長青」、用戶「Richard R Liszt」及Threads用戶「richard chumsley」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FThreads-richard_chumsley.png&q=75"></div>
 
 圖1-3：Facebook專頁「曹長青」、用戶「Richard R Liszt」及Threads用戶「richard chumsley」帖文截圖。
 
@@ -5814,7 +5814,7 @@ Facebook用戶「Richard R Liszt」的帖文附圖中（見圖2），展示了�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FX-StonedCloud.png&q=75" alt="圖4-5：X用戶「StonedCloud」帖文及《fishtank》影片截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FYouTube-fishtank---S2E02-MADHOUSE-59-14.png&q=75" alt="圖4-5：X用戶「StonedCloud」帖文及《fishtank》影片截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FYouTube-fishtank---S2E02-MADHOUSE-59-14.png&q=75"></div>
 
 圖4-5：X用戶「StonedCloud」帖文及《fishtank》影片截圖。
 
@@ -5828,7 +5828,7 @@ Facebook用戶「Richard R Liszt」的帖文附圖中（見圖2），展示了�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FFacebook-Kyle-Wagner-perma.cc.jpg&q=75" alt="圖7-8：Facebook用戶「Kyle Wagner」帖文permca.cc備份網頁截圖及Lead Stories提供截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FScreen-Shot-2026-01-26-at-12.31.14-PM-thumb-900xauto-3177447.png&q=75" alt="圖7-8：Facebook用戶「Kyle Wagner」帖文permca.cc備份網頁截圖及Lead Stories提供截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FScreen-Shot-2026-01-26-at-12.31.14-PM-thumb-900xauto-3177447.png&q=75"></div>
 
 圖7-8：Facebook用戶「Kyle Wagner」帖文permca.cc備份網頁截圖及Lead Stories提供截圖。
 
@@ -5862,9 +5862,9 @@ Facebook用戶「Richard R Liszt」的帖文附圖中（見圖2），展示了�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-1-Threads---yang_yang_op---.png&q=75" alt="圖1-3：Threads用戶「yang_yang_op」、Facebook專頁「938集團喇低塞事業部」及X用戶「LuJun Quan」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-2-Facebook---938---------.png&q=75" alt="圖1-3：Threads用戶「yang_yang_op」、Facebook專頁「938集團喇低塞事業部」及X用戶「LuJun Quan」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-2-Facebook---938---------.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-3-X---LuJun-Quan-.png&q=75" alt="圖1-3：Threads用戶「yang_yang_op」、Facebook專頁「938集團喇低塞事業部」及X用戶「LuJun Quan」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-3-X---LuJun-Quan-.png&q=75"></div>
 
 圖1-3：Threads用戶「yang_yang_op」、Facebook專頁「938集團喇低塞事業部」及X用戶「LuJun Quan」帖文截圖。
 
@@ -5874,7 +5874,7 @@ Facebook用戶「Richard R Liszt」的帖文附圖中（見圖2），展示了�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-4---------------.jpg&q=75" alt="圖4-5：片段一截圖（兩圖左方）與《巴西利亞郵報》圖片（兩圖右方）對比，由Factcheck Lab合併。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-5---------------.jpg&q=75" alt="圖4-5：片段一截圖（兩圖左方）與《巴西利亞郵報》圖片（兩圖右方）對比，由Factcheck Lab合併。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2F-5---------------.jpg&q=75"></div>
 
 圖4-5：片段一截圖（兩圖左方）與《巴西利亞郵報》圖片（兩圖右方）對比，由Factcheck Lab合併。
 
@@ -5918,9 +5918,9 @@ Facebook用戶「Richard R Liszt」的帖文附圖中（見圖2），展示了�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FThreads-waikuengary.png&q=75" alt="圖1-3：Threads用戶「Wai Kuen Gary Wong」、Facebook用戶「Philip Ma」及專頁「雪行者2」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FFacebook-Philip-Ma.png&q=75" alt="圖1-3：Threads用戶「Wai Kuen Gary Wong」、Facebook用戶「Philip Ma」及專頁「雪行者2」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FFacebook-Philip-Ma.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FFacebook----2.png&q=75" alt="圖1-3：Threads用戶「Wai Kuen Gary Wong」、Facebook用戶「Philip Ma」及專頁「雪行者2」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FFacebook----2.png&q=75"></div>
 
 圖1-3：Threads用戶「Wai Kuen Gary Wong」、Facebook用戶「Philip Ma」及專頁「雪行者2」帖文截圖。
 
@@ -5930,7 +5930,7 @@ Facebook用戶「Richard R Liszt」的帖文附圖中（見圖2），展示了�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FX-Radio-Canada-Info-original.png&q=75" alt="圖4-5：X帳戶「Radio-Canada Info」帖文截圖。"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FX-Radio-Canada-Info-translated.png&q=75" alt="圖4-5：X帳戶「Radio-Canada Info」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F01%2FX-Radio-Canada-Info-translated.png&q=75"></div>
 
 圖4-5：X帳戶「Radio-Canada Info」帖文截圖。
 

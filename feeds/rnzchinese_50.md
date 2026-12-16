@@ -152,6 +152,8 @@ Photo credit: RNZ / Quin Tauetau
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=800&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3232147
 
 
@@ -480,6 +482,8 @@ Holden法官在权衡双方利益以及可能带来的潜在影响后，驳回�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=800&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
+
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3223376
 
 
@@ -515,6 +519,8 @@ Caption: 新西兰车主很快将不再需要张贴纸质路税标签。 Photo c
 目前，汽油车的路税标准为每12个月181.45纽元，柴油车、电动车为每12个月241.59纽元。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=800&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3221859%2F3
 
@@ -569,6 +575,8 @@ Wright说："这些珍贵的物品并不是我们与华人社区联系所留下�
 "我们想感谢所有参与此次捐赠的人。这次捐赠延续了我们长期以来建立的关系，我们希望这种关系能够在未来一直持续下去。"
 
 由于位于Rolleston Avenue的坎特伯雷博物馆主楼正在重建，博物馆在Gloucester Street设立了临时展馆。
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=800&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3211893
 
@@ -629,8 +637,6 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 "所谓'一周'指的是你正常工作的一周。比如你每周工作3天，那么4周年假就相当于12个工作日。"
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=800&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3081160
 
@@ -810,7 +816,7 @@ Supplied / Police Supplied / Police
 
 Turner表示，警方正竭尽全力争取最好结果，但恶劣的天气状况对河流沿岸的搜索工作造成了困难。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--e_p23jFn--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JDN2VJ_935467454_1449726133814555_1915668367339199988_n_jpg?w=800&ssl=1&quality=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--e_p23jFn--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JDN2VJ_935467454_1449726133814555_1915668367339199988_n_jpg?w=800&ssl=1&quality=75"></div>
 
 他还对参与此次搜救行动的志愿者表示感谢。
 
@@ -914,7 +920,7 @@ Caption: 失踪老人Junlin Zhou。 Photo credit: Supplied
 
 警方在上周日表示，他们对于这名失踪老人的境遇表示担忧。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--e_p23jFn--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JDN2VJ_935467454_1449726133814555_1915668367339199988_n_jpg?w=800&ssl=1&quality=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--e_p23jFn--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JDN2VJ_935467454_1449726133814555_1915668367339199988_n_jpg?w=800&ssl=1&quality=75"></div>
 
 Supplied / Police
 
@@ -928,7 +934,7 @@ Supplied / Police
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--2q3M2wOF--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KPH1FV_census02_jpg?w=800&ssl=1&quality=75" alt="Stylised illustration of different people standing on a map of Aotearoa."></div><p align="center"><em>Stylised illustration of different people standing on a map of Aotearoa.</em></p>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=800&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=800&ssl=1&quality=75"></div>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3203482
 
@@ -1638,8 +1644,6 @@ RNZ已向外交部求证该案中是否有身在澳大利亚或新西兰本土�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=800&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114760
 
 
@@ -2156,8 +2160,6 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=800&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
 
@@ -2259,8 +2261,6 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 如果你认为相关罚单有误，最好按照相应的申诉程序提出异议，而不是置之不理。
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4MAX985_copyright_image_262909?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=800&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
 
@@ -2410,8 +2410,6 @@ Wong表示，自己在竞选期间与多个华人团体进行过接触，以深�
 
 "在我呼吁构建一个更具包容性、生产力和可持续性的经济体系--让所有人都能从中受益--的过程中，这些都将是我重点考量的事项。"Wong说，"更重要的是，我将倡导多元文化与多元视角所带来的益处--正是这些元素构成了现代新西兰。我相信，这是我们国家最伟大的优势之一。"
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=800&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
 
 
@@ -2495,8 +2493,6 @@ Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要�
 "我想很多人会觉得这是一个强制性的事情，但其实并不是。"
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=800&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
 
@@ -2610,8 +2606,6 @@ Luxon热衷于公共部门改革，并且不太可能遭到优先党的反对（
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=800&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2941576
 
 
@@ -2673,8 +2667,6 @@ Luxon办公室表示，总理有意将相关职务交由现任其他部长担任
 2023年大选时，最终结果公布后又花了三周时间才达成联合执政协议。不过今年由于有机遇党的加入，四个党派的谈判可能会耗时更久。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=800&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
 
@@ -2825,8 +2817,6 @@ RNZ进一步解释称："RNZ提议不再继续提供常规的新闻报道翻译�
 "这项提案一方面平衡了RNZ削减成本的需要，一方面继续专注于为亚裔社区提供原创英文新闻报道，这体现了对这些社群对奥克兰乃至整个新西兰的重要性的认可。"
 
 您对我们的翻译满意吗？如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz。谢谢！
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=800&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2816188%2Frnz-asia
 
@@ -2998,8 +2988,6 @@ RNZ / Samuel Rillstone
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=800&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2835604%2Fluxon
 
 
@@ -3112,7 +3100,7 @@ Video player removed for printing
 
 “这个过程中，他们的自信在建立。不会因为语言，开会总是坐到角落里去。”
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--9INmF6XR--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JF04YY_20261117_0S8A9088_jpg?w=800&ssl=1&quality=75" alt="Lu Qingyuan"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--9INmF6XR--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JF04YY_20261117_0S8A9088_jpg?w=800&ssl=1&quality=75"></div>
 
 长者学生通过图解的场景，学习乘坐公交时会用到的英语表达。 RNZ / Yiting Lin
 
@@ -3150,8 +3138,6 @@ Dudgeon表示，自2025年初以来，已有超过1000名65岁及以上的华人
 
 华人长者在奥克兰北岸Browns Bay的老年活动中心内上英文课。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=800&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
-
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2799403
 
 
@@ -3187,8 +3173,6 @@ Shane Jones表示，作为一项广泛的宣传活动的一部分，渔政部门
 不过他强调，任何计划赶海的人都应该熟悉相关规定，包括任何现有的特定区域规定。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=800&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2791365%2F250
 
@@ -3419,8 +3403,6 @@ Tawhai认为，红蓝两党支持率下跌的主要原因在于短时思维和"�
 他认为中间党派需要"对他们的行为以及吸引选民的方式进行真正的深度反思"。
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=800&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2772524
 

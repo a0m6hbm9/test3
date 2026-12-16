@@ -1722,7 +1722,7 @@ Firi Rahman： 我想透過這次的作品，來講述我自己的故事。我�
 
 我是印尼馬來人和印度人的後代，所以我到底是哪裡人、哪裡才算是家，我也說不明白。我的家人都在國外，也一直叫我搬去那裡和他們一起，但現在這裡不但是我的家、也是我工作的地方，所以我不想離開。我所愛的一切，都在這裡了。我不是作家，很難把我的感受說得清楚；但我可以透過我的藝術來表達。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/01/DSC01063-scaled-1.jpg?w=1200&ssl=1&quality=75" alt="Photo of an installation of Firi Rahman. Courtesy of Saskia Fernando Gallery via Groundviews. Used with permission."></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/01/DSC01063-scaled-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 圖片來自 Groundviews ／經授權使用
 
@@ -2356,7 +2356,7 @@ When we say dal bhat, it is only a short form that also includes tarkari (curry)
 
 Sharma 又說道：「而且我們吃的實際上不只是白飯──扁豆湯、蔬菜咖哩、還有其他的綠葉蔬菜，每樣配菜都讓米飯嘗起來更加地芳香可口，讓整道料理吃起來更加美味。」
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/04/dv4.jpg?w=1200&ssl=1&quality=75" alt="Photo by Jana Ašenbrennerová via Nepali Times. Used with permission."></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/04/dv4.jpg?w=1200&ssl=1&quality=75"></div>
 
 在當地，達八無疑是道樣式多變的傳統美食；但出了尼泊爾和南亞，它也同樣廣受世人喜愛。
 

@@ -22,9 +22,9 @@ Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片�
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
@@ -254,9 +254,9 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 此外，雙方仍有一連串尚未解決的分歧，涉及關稅、關鍵礦產，以至台灣問題。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
@@ -742,9 +742,9 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 他的一名鄰居亦被列為受益人，將獲得10萬美元。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
@@ -804,9 +804,9 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 他質疑烏克蘭政府及其國家機構的合法性，同時堅稱俄羅斯「願意致力解決烏克蘭衝突」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
@@ -1238,13 +1238,13 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 電郵也顯示，2019年9月，宮方將指控轉交給當時的盧森堡總理澤維爾·貝特爾（Xavier Bettel），而羅蘭父子的私人銀行哈維蘭銀行（Banque Havilland）總部設於該國。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c7e9/live/2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp?w=1200&ssl=1&quality=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 貝特爾向BBC確認收到宮方警告。他表示已轉交盧森堡銀行監管機構CSSF，該機構寫信給原始舉報人要求查看證據。
 
@@ -1352,7 +1352,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 「習近平主席抵達佛羅里達州，準備出席明天盛大的G20峰會。很榮幸有他到場！」特朗普寫道。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/71c3/live/59fde360-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75" alt="G20峰會前席，一群華人民眾站在路邊迎接習近平。"></div>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/71c3/live/59fde360-f788-11f1-8d5a-a56af8f29de8.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 香港大學哲學系助理教授黃裕舜（Brian Wong）向BBC中文表示，不應過度解讀特朗普沒有親自到機場迎接習近平的安排。
 
@@ -1402,7 +1402,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 黃裕舜指出，中國領導層希望與華盛頓就貿易關稅及出口限制達成更具永久性的安排，為雙邊關係建立穩定基礎，至少維持至預計於2027年第四季度召開的中共二十一大。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0552/live/81caa3b0-f788-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="APEC峰會上月在深圳舉行，習近平在寶安機場迎接特朗普。"></div>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0552/live/81caa3b0-f788-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 儘管外界對此次會晤取得重大突破的期待有限，郝思誠認為，中美元首持續保持接觸，本身仍具有價值。
 
@@ -1536,13 +1536,13 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c7e9/live/2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp?w=1200&ssl=1&quality=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
@@ -1800,13 +1800,13 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 不過，巴爾姆說：「一項太空服務中斷，可能會對地面上多個不同領域造成連鎖影響。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c7e9/live/2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp?w=1200&ssl=1&quality=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 巴爾姆向BBC表示，在1998年，「銀河四號（Galaxy IV）衛星的機載控制系統發生故障，導致美國約80%至90%的傳呼機無法運作，數百萬人受到影響，包括醫生和緊急聯絡人員。」
 
@@ -2162,13 +2162,13 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c7e9/live/2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp?w=1200&ssl=1&quality=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 經過一年的調查，BBC發現，小曬的經歷並非個別例子。數千名畢業生在類似的招募過程中蒙受了上億元的損失。
 
@@ -2568,13 +2568,13 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 這條評論快速吸引使用簡體中文用戶的質詢。有人說，「你不是關心他，你只是被罵怕了」。谷愛凌則直接在評論區回覆這一條稱：「希望你也能進步」。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c7e9/live/2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp?w=1200&ssl=1&quality=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 這條來自谷愛凌本人的回應迅速引發新一輪批評，不少網民認為，她將矛頭指向要求發聲的人，而非施暴者。
 
@@ -2726,13 +2726,13 @@ Muse並非首款人工智能代理，去年11月俗稱「龍蝦」的人工智�
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c7e9/live/2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp?w=1200&ssl=1&quality=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pqhx4z.jpg.webp?w=1200&ssl=1&quality=75" alt="音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
@@ -2900,13 +2900,13 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c7e9/live/2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp?w=1200&ssl=1&quality=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
@@ -3382,9 +3382,9 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
@@ -3700,13 +3700,13 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 不妨參考有關探討人類對壓力態度的研究，「如果你將焦慮重新詮釋為興奮，你的表現會更好，你也會感到比較良好，」密西根大學研究員、即將就任耶魯大學心理學助理教授的米凱拉·羅德里格斯（Micaela Rodriguez）表示。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75" alt="特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前"></div><p align="center"><em>特朗普總統身穿無尾禮服並佩戴領結，站在燈飾前</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75" alt="人們在紐約為梁傑財遊行"></div><p align="center"><em>人們在紐約為梁傑財遊行</em></p>
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac58/live/c605e100-f7a3-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="2025年5月9日，法輪功的學員在德國柏林。"></div><p align="center"><em>2025年5月9日，法輪功的學員在德國柏林。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c7e9/live/2329d3f0-f7ae-11f1-b26d-ad117c60d271.png.webp?w=1200&ssl=1&quality=75" alt="Aapple Wong and Shing Xuen smile while on a boat cruise on a river"></div><p align="center"><em>Aapple Wong and Shing Xuen smile while on a boat cruise on a river</em></p>
 
 重新評估壓力甚至能影響我們的生理：如果我們將焦慮視為一種能量的徵兆，在經歷壓力事件後，心臟將會恢復得更快。
 

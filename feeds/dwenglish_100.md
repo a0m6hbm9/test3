@@ -1,4 +1,4 @@
-### Trump questions Zelenskyy's interest in peace deal with Russia
+### Ukraine: Trump questions Zelenskyy's interest in Russia peace deal
 
 *2026-12-15 23:41*
 

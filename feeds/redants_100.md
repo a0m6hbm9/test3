@@ -1042,7 +1042,7 @@ Zaw和Kyaw（左一）为了能在新加坡工作，向中介支付了超过4000
 
 抽到的排队号码是否靠前，全凭运气，所有人的起跑点皆一致。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/bcd5e33b5cd120ca6115b6e1b324916d343a782519e17662214250e968e5967e?w=800&ssl=1&quality=65" alt="一些位于热门地段的组屋往往能以更高价转售，因此变相形成所谓的“彩票效应”。"></div><p align="center"><em>一些位于热门地段的组屋往往能以更高价转售，因此变相形成所谓的“彩票效应”。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/bcd5e33b5cd120ca6115b6e1b324916d343a782519e17662214250e968e5967e?w=800&ssl=1&quality=60" alt="一些位于热门地段的组屋往往能以更高价转售，因此变相形成所谓的“彩票效应”。"></div><p align="center"><em>一些位于热门地段的组屋往往能以更高价转售，因此变相形成所谓的“彩票效应”。</em></p>
 
 一些位于热门地段的组屋往往能以更高价转售，因此变相形成所谓的“彩票效应”。（海峡时报）
 
@@ -4412,7 +4412,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 他强调，不同阶层与族群应当住在同一个社区，而不是被隔离开来。城市空间，本身就可以成为促进社会融合的工具。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/931430377031a447d6d00eacec655f24adc96fa35a237ee85cd818cdc978abb6?w=800&ssl=1&quality=65" alt="刘太格为新加坡规划与设计了23个人口各约20万以上的卫星镇，并建成近50万户住宅及相关配套，是执行并推动建国总理李光耀“居者有其屋”愿景的一大功臣。"></div><p align="center"><em>刘太格为新加坡规划与设计了23个人口各约20万以上的卫星镇，并建成近50万户住宅及相关配套，是执行并推动建国总理李光耀“居者有其屋”愿景的一大功臣。</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/931430377031a447d6d00eacec655f24adc96fa35a237ee85cd818cdc978abb6?w=800&ssl=1&quality=60" alt="刘太格为新加坡规划与设计了23个人口各约20万以上的卫星镇，并建成近50万户住宅及相关配套，是执行并推动建国总理李光耀“居者有其屋”愿景的一大功臣。"></div><p align="center"><em>刘太格为新加坡规划与设计了23个人口各约20万以上的卫星镇，并建成近50万户住宅及相关配套，是执行并推动建国总理李光耀“居者有其屋”愿景的一大功臣。</em></p>
 
 刘太格为新加坡规划与设计了23个人口各约20万以上的卫星镇，并建成近50万户住宅及相关配套，是执行并推动建国总理李光耀“居者有其屋”愿景的一大功臣。 （联合早报）
 
@@ -5042,7 +5042,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 至于父亲在海外出生的（本地出生母亲+外国出生父亲）的跨国婚姻家庭， 来自马国的父亲比例更高达43%。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/e1034f4e97c7c974e5b9325c074ec1519b6df1d492ce0ed628d3002ac6c036a0?w=800&ssl=1&quality=75" alt="（资料来源：SG-LEADS，制图：李国豪）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/e1034f4e97c7c974e5b9325c074ec1519b6df1d492ce0ed628d3002ac6c036a0?w=800&ssl=1&quality=75"></div>
 
 换句话说，与外国人结婚生子的新加坡男女，有相当大比例选择了来自长堤彼岸的爱情。
 
@@ -7446,7 +7446,7 @@ SMRT脸书等官方渠道若“无声无息”，乘客就只有在抵达地铁�
 
 本地旅游相关产业，包括酒店、零售及餐饮业者也都已摩拳擦掌，希望在12月上演业绩大爆发的“传统好戏”，好好冲刺一番。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/0133020cd2e34769e938659bc7a05558e5029c75c5cc46e879149b88558c296a?w=800&ssl=1&quality=70" alt="每年12月是新加坡的旅游旺季之一。"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/0133020cd2e34769e938659bc7a05558e5029c75c5cc46e879149b88558c296a?w=800&ssl=1&quality=70"></div>
 
 每年12月是新加坡的旅游旺季之一。（海峡时报）
 

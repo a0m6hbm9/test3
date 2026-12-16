@@ -746,7 +746,7 @@ During the alleged crash landing, the aircraft’s right landing gear bends unna
 
 The aircraft’s windows vary in shape and size along the fuselage.
 
-<div align="center"><img src="https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-3.gif?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-3-1024x517.gif?w=800&ssl=1&quality=1"></div>
 
 From 0:05 to 0:07, the aircraft’s left wing appears to be positioned to strike a nearby roadside sign, but neither the wing nor the sign shows visible damage after the supposed impact.
 
@@ -3600,7 +3600,7 @@ Annie Lab透過圖片搜尋，成功確認影片中出現頻率最高的女性�
 
 網傳影片中使用的兩個畫面，擷取自Alo Chapin於2024年7月20日發布的影片（分別對應原片 7:24 及 1:05 的時間點）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_chi_6.1.png&q=75" alt="網傳影片（左）與原始片段（右）的對比。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_chi_6.1.png&q=75"></div>
 
 為了核實影片內容，Annie Lab諮詢了精通拉丁美洲西班牙語的阿根廷記者兼研究員 Ana Prieto 。
 
@@ -3786,7 +3786,7 @@ Her story has been featured by Guatemala-based YouTube content creators, Alo Cha
 
 The two scenes used in the Douyin compilation were lifted from the video (at 7:24 and 1:05 ) published by Alo Chapin on July 20, 2024.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_3.1-e1768362216609.png&q=75" alt="Comparison of viral video (left) and the original footage (right)."></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_3.1-e1768362216609.png&q=75"></div>
 
 To verify details from the interview videos, Annie Lab consulted Ana Prieto , an Argentinian journalist and digital researcher, who is fluent in Latin American Spanish.
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title><![CDATA[ABC News English（澳洲廣播公司英文）]]></title>
-  <updated>2026-12-16T00:49:45+00:00</updated>
+  <updated>2026-12-16T00:57:26+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080</id>
+    <title><![CDATA['Unsophisticated' hackers blamed by police for spate of NSW attacks]]></title>
+    <updated>2026-12-16T00:57:26+00:00</updated>
+    <author>
+      <name>Miriah Davis</name>
+    </author>
+    <content type="html"><![CDATA[<p>Authorities have warned due to AI the frequency and scale of data breaches by cyber attackers had significantly increased in NSW and across the country.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080"/>
+    <summary><![CDATA[Authorities have warned due to AI the frequency and scale of data breaches by cyber attackers had significantly increased in NSW and across the country.]]></summary>
+    <category term="Cyber Crime"/>
+    <category term="State and Territory Government"/>
+    <published>2026-12-16T00:57:26+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/firefighter-injured-in-goobarragandra-valley-blaze/107504782</id>
     <title><![CDATA[Firefighter injured, home lost in Snowy Mountains blaze]]></title>
@@ -69,7 +84,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/call-to-break-up-supermarket-duopoly/107503388</id>
-    <title><![CDATA[Calls to end supermarket duopoly in favour of 'little guys']]></title>
+    <title><![CDATA[Shelves empty at some Woolworths but full at local independent grocers]]></title>
     <updated>2026-12-16T00:29:49+00:00</updated>
     <author>
       <name>Andrew Chounding and Rachel Jennings</name>
@@ -120,7 +135,6 @@
     <link href="https://www.abc.net.au/news/2026-12-16/ai-guardrails-trump-xi-albanese-g20/107504860"/>
     <summary><![CDATA[US President Donald Trump says he is open to AI guardrails, provided Chinese President Xi Jinping agrees to them too.]]></summary>
     <category term="World Politics"/>
-    <category term="AI"/>
     <published>2026-12-16T00:08:53+00:00</published>
   </entry>
   <entry>
@@ -139,12 +153,12 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-16/volodymyr-zelenskyy-willing-to-step-down/107505300</id>
-    <title><![CDATA[Volodymyr Zelenskyy says he is willing to step down if it would help end war]]></title>
+    <title><![CDATA[Zelenskyy willing to step down if it would help end war]]></title>
     <updated>2026-12-15T23:58:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Donald Trump said Volodymyr Zelenskyy should step down, adding, "Let him do it."
+    <content type="html"><![CDATA[<p>Donald Trump said Volodymyr Zelenskyy should step down, adding: "Let him do it."
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-16/volodymyr-zelenskyy-willing-to-step-down/107505300"/>
-    <summary><![CDATA[Donald Trump said Volodymyr Zelenskyy should step down, adding, "Let him do it."]]></summary>
+    <summary><![CDATA[Donald Trump said Volodymyr Zelenskyy should step down, adding: "Let him do it."]]></summary>
     <category term="Unrest, Conflict and War"/>
     <category term="World Politics"/>
     <category term="Government and Politics"/>
@@ -370,24 +384,5 @@
     <category term="Heatwaves"/>
     <category term="Weather"/>
     <published>2026-12-15T20:32:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176</id>
-    <title><![CDATA[Live: ASX opens sharply lower, Wall Street worries drive another losing session]]></title>
-    <updated>2026-12-15T20:19:46+00:00</updated>
-    <author>
-      <name>Stephen Letts</name>
-    </author>
-    <content type="html"><![CDATA[<p>The ASX has opened sharply lower and is set for its fourth losing session as the selling continues on Wall Street. Follow the day's events and insights from our business reporters on our live blog.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"/>
-    <summary><![CDATA[The ASX has opened sharply lower and is set for its fourth losing session as the selling continues on Wall Street. Follow the day's events and insights from our business reporters on our live blog.]]></summary>
-    <category term="Stock Market"/>
-    <category term="Financial Markets"/>
-    <category term="Currency"/>
-    <category term="Cryptocurrency"/>
-    <category term="Economy"/>
-    <category term="Company News"/>
-    <published>2026-12-15T20:19:46+00:00</published>
   </entry>
 </feed>

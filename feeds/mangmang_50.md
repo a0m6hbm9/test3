@@ -348,7 +348,7 @@
 
 “那天在国家广场（Place de la Nation）的游行，是我第一次参加。（游行）由大学生组织，我们一起走往国家广场，中间很多其他的支援者加入，大家自发组织唱歌、跳舞，然后还有管弦乐表演，开个小演唱会，像party一样，气氛真的很快乐、很平和。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21-L-M%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd1c67743-c753-4e76-a2af-aae10b8e95ae_2048x1366.jpeg&q=75" alt="巴黎抗议现场。图源 / 蒋不"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21-L-M%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd1c67743-c753-4e76-a2af-aae10b8e95ae_2048x1366.jpeg&q=75"></div>
 
 但当队伍走到游行终点国家广场的时候，法国的防暴警察（Compagnies républicaines de sécurité，CRS）出现了。
 
@@ -442,7 +442,7 @@ Bolona也同样观察到，亚裔作为抗议参与者，似乎往往因为“�
 
 她也第一次吃到了催泪弹，满天的烟雾弥散，只听到更多的催泪弹落下来，打中了一辆车，车子随即起火，车子旁是一栋建筑，随后房子也烧了起来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TL_N%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7e0a290f-a7f3-479c-8574-1a3ec25bd901_2048x1366.jpeg&q=75" alt="巴黎抗议现场。图源 / 蒋不"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TL_N%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7e0a290f-a7f3-479c-8574-1a3ec25bd901_2048x1366.jpeg&q=75"></div>
 
 “我的人生可能从来，没有见过这么吓人的状况。我完全僵住了，看到一栋建筑，它一下子就开始起火，开始烧，我当时甚至在想，万一里面还有人怎么办。那应该是我第一次看到这么大的、失控的暴力。”
 
@@ -1522,7 +1522,7 @@ Kole还记得2019年5月台湾同婚法案通过的那一天，他在大雨中�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21MMDl%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5f0ca0e2-ff57-46b9-bfee-3cfa963f967f_828x788.png&q=75" alt="战后初期，国民政府在台湾推动国语运动，日语逐步退出学校、媒体与公共空间 / 图源：国立台湾图书馆电子馆藏"></div><p align="center"><em>战后初期，国民政府在台湾推动国语运动，日语逐步退出学校、媒体与公共空间 / 图源：国立台湾图书馆电子馆藏</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21iNCn%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F653b31d7-b045-4b49-9513-e98b1f67f522_1378x1336.png&q=75" alt="战后初期，国民政府在台湾推动国语运动，日语逐步退出学校、媒体与公共空间 / 图源：国立台湾图书馆电子馆藏"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21iNCn%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F653b31d7-b045-4b49-9513-e98b1f67f522_1378x1336.png&q=75"></div>
 
 某种意义上，《台湾漫游录》继承了自日治时期以来的台湾文学史，一部分通过书中提及的作家体现出来，另一部分则通过其后设框架展现出来。青山千鹤子在官方招待下来台湾游历，其原型是日本作家佐藤春夫1920年的台湾之旅。《台湾漫游录》中女校宿舍的一段情节，更是向佐藤春夫的小说《女诫扇绮谭》致敬。青山千鹤子在书中提到将要创作的《台湾纵贯铁道》《龙脉记》，实际作者则是在台湾成长的日本作家西川满。他是最常以“异国情调”视角看待台湾的作家之一。王千鹤曾阅读台湾作家许丙丁的《小封神》，而两位主角重叠的名字“千鹤”，则是在向台湾第一位女记者杨千鹤致敬……这些人物都是台湾日治文学的重要代表。
 
@@ -2830,11 +2830,11 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21bz0Y%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7666d464-edc9-4e6c-928e-b13a1ceafb72_3213x5712.jpeg&q=50" alt="台湾同志游行现场的标语 / 作者提供"></div><p align="center"><em>台湾同志游行现场的标语 / 作者提供</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21p8Pg%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9db655a7-8326-453a-96b2-1166b516e8e4_3213x5712.jpeg&q=70" alt="台湾同志游行现场的标语 / 作者提供"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21p8Pg%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9db655a7-8326-453a-96b2-1166b516e8e4_3213x5712.jpeg&q=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21BD-s%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fda964126-5291-4ee8-8f5d-f7e148efc38e_2268x4032.jpeg&q=10" alt="台湾同志游行现场的标语 / 作者提供"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21BD-s%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fda964126-5291-4ee8-8f5d-f7e148efc38e_2268x4032.jpeg&q=10"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TfeC%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faed8517e-3afa-4923-9013-6904afc33a19_2268x4032.jpeg&q=25" alt="台湾同志游行现场的标语 / 作者提供"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TfeC%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faed8517e-3afa-4923-9013-6904afc33a19_2268x4032.jpeg&q=25"></div>
 
 游行开始前，更有人在舞台上的主办单位发言时大喊：“支持跨性别，反跨真丢脸。”再对照今年游行的宣传语“超·连结——跨越标签，理解差异”，不免显得讽刺。
 
@@ -5788,11 +5788,11 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21I1LY%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff821dcdd-cdcc-498c-a693-014668c6102b_587x391.webp&q=75" alt="法庭外的道路全部被铁栅栏围起，附近几公里内都有国保监控，形同戒严。一位附近的居民告诉王宇，他在这里生活了几十年，从没有见到法院外被如此管制。保安发现他在和王宇交谈后将他驱离现场。《莽莽》/受访者供图"></div><p align="center"><em>法庭外的道路全部被铁栅栏围起，附近几公里内都有国保监控，形同戒严。一位附近的居民告诉王宇，他在这里生活了几十年，从没有见到法院外被如此管制。保安发现他在和王宇交谈后将他驱离现场。《莽莽》/受访者供图</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21bLUJ%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb3c35c2a-dc3e-45d5-b753-1070f0bbd035_872x581.webp&q=75" alt="法庭外的道路全部被铁栅栏围起，附近几公里内都有国保监控，形同戒严。一位附近的居民告诉王宇，他在这里生活了几十年，从没有见到法院外被如此管制。保安发现他在和王宇交谈后将他驱离现场。《莽莽》/受访者供图"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21bLUJ%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb3c35c2a-dc3e-45d5-b753-1070f0bbd035_872x581.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21soBY%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff93967a2-7328-4af9-8371-d43c10f1516c_932x621.webp&q=75" alt="法庭外的道路全部被铁栅栏围起，附近几公里内都有国保监控，形同戒严。一位附近的居民告诉王宇，他在这里生活了几十年，从没有见到法院外被如此管制。保安发现他在和王宇交谈后将他驱离现场。《莽莽》/受访者供图"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21soBY%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ff93967a2-7328-4af9-8371-d43c10f1516c_932x621.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%210Pai%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F1abc8e66-f9df-4caa-ac15-6a450aadffc1_815x543.webp&q=75" alt="法庭外的道路全部被铁栅栏围起，附近几公里内都有国保监控，形同戒严。一位附近的居民告诉王宇，他在这里生活了几十年，从没有见到法院外被如此管制。保安发现他在和王宇交谈后将他驱离现场。《莽莽》/受访者供图"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%210Pai%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F1abc8e66-f9df-4caa-ac15-6a450aadffc1_815x543.webp&q=75"></div>
 
 王宇也来到了法院，但她被拒之门外，禁止旁听。她说现场有至少几十个便衣国保，犹如戒严。不过，当各国的外交官员出现在现场时，国保们在一瞬间消失了。
 

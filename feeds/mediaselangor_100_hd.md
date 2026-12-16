@@ -1,3 +1,225 @@
+### 雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险
+
+*2026-12-16 01:50｜Nadhirah Fattah*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a5088190b8aff2e9d272a16f38ad1d00.jpg?w=1200&ssl=1&quality=75" alt="雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险"></div><p align="center"><em>雪州借鉴荷兰“还地于河”概念 降低低洼区水灾风险</em></p>
+
+（莎阿南16日讯）雪兰莪州政府将引进源自荷兰的“还地于河”（Room for Rivers，也可称河流空间）治水概念，以降低水灾，尤其是低洼地区的水灾发生风险。
+
+雪州基础设施及农业行政议员拿督依兹汉指出，这项措施是州政府开始落实的另一项防洪规划，主要针对如瓜拉雪兰莪易发水灾的低洼平坦区。
+
+“ ‘还地于河’ 概念是荷兰采用的一种管理低洼平坦水灾区的方法，例如瓜雪这类地区。”
+
+“我们从荷兰引进这项概念，并加以调整，以适用于本地。”
+
+他昨日（15日）在雪州政府大厦出席雪州防洪措施进展监督会议后，向媒体如是表示。
+
+他补充，这项概念允许来自上游的溢流水量，优先流入指定的洪泛区（dataran banjir），再流向其他地区。
+
+他说，目前已鉴定两条河流落实这项措施，即双溪毛糯河（Sungai Buloh）及丁宜河（Sungai Tengi），并已在这两条河流沿岸鉴定数个洪泛区。
+
+其中，双溪毛糯河已鉴定7个地点，且全数已获得雪州行政议会（MMKN）批准，涉及沿河两岸总面积达866公顷的政府土地。
+
+“因此，当河水泛滥时，这些地区将成为首个容纳溢出河水的空间，让河水先流入这些地区，再流向其他地方。”
+
+他表示，这些洪泛区在旱季也可用于农业活动，但必须事先研究适合种植的农作物种类，因为有关地区在雨季可能会被洪水淹没，因此不鼓励在雨季进行农业活动。
+
+至于丁宜河，当局则已鉴定6个地点，涉及总面积约1065公顷的土地，而上述两个地区分别命名为“双溪毛糯河还地于河计划”（R4R Sungai Buloh）及“丁宜河还地于河计划”（R4R Sungai Tengi）。
+
+依兹汉提及，这项新措施涉及的政府地，已获批进入宪报颁布程序，而州政府也将继续鉴定其他面对水灾问题的河流，以进一步落实有关措施。
+
+他说，若有关地区涉及私人地，州政府可能需要展开土地征用程序，但现阶段将优先在政府地落实“还地于河”计划。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/eb08daa94408797f09b2f9e39167fdae.jpg?w=1200&ssl=1&quality=75" alt="降雨量是荷兰近四倍！雪州治水技术需因地制宜调整"></div><p align="center"><em>降雨量是荷兰近四倍！雪州治水技术需因地制宜调整</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f305074e2e3fd4edee694f6e34bf0fa.jpg?w=1200&ssl=1&quality=75" alt="雪州明年1月办跨部门工作坊 探讨源头防洪新措施"></div><p align="center"><em>雪州明年1月办跨部门工作坊 探讨源头防洪新措施</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/a4527f3b4a1ece34f673a7db183c1937.jpg?w=1200&ssl=1&quality=75" alt="黄思汉率团访荷兰 探讨半导体及AI合作"></div><p align="center"><em>黄思汉率团访荷兰 探讨半导体及AI合作</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/608fbdc42f30f58a3ef6e2d5528ba154.jpg?w=1200&ssl=1&quality=75" alt="高庭驳政府要求暂缓赔偿申请 荷女模坠楼案：检署近期上诉"></div><p align="center"><em>高庭驳政府要求暂缓赔偿申请 荷女模坠楼案：检署近期上诉</em></p>
+
+標籤：还地于河、荷兰、治水、低洼、水灾、依兹汉
+
+
+---
+### 甲洞帝沙公寓斜坡侵蚀 MPS联手多机构商对策
+
+*2026-12-16 01:45｜雪兰莪媒体团队*
+
+士拉央市议会联合国家房屋局等机构，实地评估甲洞帝沙一公寓斜坡侵蚀情况，商讨应对措施，保障居民安全。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7e55523a424761b372173a9f730ddd99.jpg?w=1200&ssl=1&quality=75" alt="甲洞帝沙公寓斜坡侵蚀 MPS联手多机构商对策"></div><p align="center"><em>甲洞帝沙公寓斜坡侵蚀 MPS联手多机构商对策</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/661683bb6bb839aab56ea4ec00974560.jpg?w=1200&ssl=1&quality=75"></div>
+
+（莎阿南16日讯）士拉央市议会（MPS）联合相关政府机构，实地评估甲洞帝沙第一公寓（Pangsapuri Kos Rendah Desa Satu）的斜坡侵蚀情况，并商讨应对措施，以保障居民安全。
+
+市议会发文告指出，建筑物专员局（COB）于12月14日协调开展实地考察及讨论会议，全面了解受影响区域的现况，并结合各机构的技术评估，研究适当的缓解措施与解决方案。
+
+国家房屋局（JPN）总监陈亚旺（Tan Awang Besar）也亲自参与视察。期间，士拉央市议会工程局主任沙夫诺艾迪（Shaiful Nor Adli Mohd Jaya）向在场人员详细汇报有关土崩及斜坡侵蚀事件的经过。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e1b42136c1f644dde6ebf85521a7aeb0.jpg?w=1200&ssl=1&quality=75"></div>
+
+根据市议会资料，受侵蚀影响的山坡位于该公寓第3座前方，面向乌沙哈再也花园（Taman Usaha Jaya）第3路。
+
+市议会表示，此次跨机构合作旨在协助公寓管理机构制定妥善的处理方案，缓解斜坡侵蚀问题，降低意外风险，维护当地居民的安全与福祉。
+
+除国家房屋局外，参与考察的单位还包括地方政府局、房屋及地方政府部（KPKT）、雪州房屋及地产局（LPHS）、鹅唛县土地局，以及士拉央市议会多个相关部门。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/223b51c37100f559fa3e7c789b213fae.jpg?w=1200&ssl=1&quality=75" alt="甲洞巴冷刀袭警案 断腕警员出院休养"></div><p align="center"><em>甲洞巴冷刀袭警案 断腕警员出院休养</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/cfc5ed6ab6655a96f97122013f72e1c3.webp?w=1200&ssl=1&quality=75" alt="甲洞餐馆持刀骚乱 尼日利亚留学生认罪罚5000"></div><p align="center"><em>甲洞餐馆持刀骚乱 尼日利亚留学生认罪罚5000</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/1572db94712fceefe83d04faad5de007.jpg?w=1200&ssl=1&quality=75" alt="甲洞土崩夺命 34岁孟籍工人遭活埋身亡"></div><p align="center"><em>甲洞土崩夺命 34岁孟籍工人遭活埋身亡</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/d1b693cc0f819dadab1b5c15a7f9a89e.jpg?w=1200&ssl=1&quality=75" alt="持双巴冷刀袭警致断手 嫌犯遭警方击毙"></div><p align="center"><em>持双巴冷刀袭警致断手 嫌犯遭警方击毙</em></p>
+
+標籤：甲洞、士拉央市会
+
+
+---
+### 鹅唛－乌冷地质公园保国家地位 朝2028年申遗迈进
+
+*2026-12-16 01:31｜雪兰莪媒体团队*
+
+鹅唛－乌鲁冷岳地质公园（GHL Geopark）于今年10月的重新评估中，取得令人鼓舞的成绩，成功保留国家地质公园的地位。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bb8fb5ec04eae3b5e590097a88e6cbb6.jpg?w=1200&ssl=1&quality=75" alt="鹅唛－乌冷地质公园保国家地位 朝2028年申遗迈进"></div><p align="center"><em>鹅唛－乌冷地质公园保国家地位 朝2028年申遗迈进</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/999589352e9a5506f3874492e5b320e8.png?w=1200&ssl=1&quality=75"></div>
+
+（莎阿南16日讯）鹅唛－乌鲁冷岳地质公园（GHL Geopark）在今年10月的重新评估中取得令人鼓舞的成绩，成功保留国家地质公园的地位，为2028年申报联合国教科文组织世界地质公园（UNESCO Global Geopark）迈出重要一步。
+
+雪兰莪旅游局（Tourism Selangor）指出，这项成就证明雪州政府与技术机构、地方政府及当地社区，持续致力于确保地质公园的管理与保育工作，以可持续的方式落实。
+
+当局昨日发文告表示，作为 鹅唛－乌鲁冷岳地质公园 的管理机构，该局在协调地质公园发展、加强地质旅游产品，以及通过与各方建立策略合作关系，鼓励社区参与方面，扮演着重要角色。
+
+“成功保留绿卡地位，也是鹅唛－乌鲁冷岳地质公园朝向2028年，申报联合国教科文组织世界地质公园迈进的重要成就。”
+
+“有关努力将着重于加强治理、保护地质遗产与生物多样性、提升游客设施，以及发展以社区为基础的旅游产品，为当地居民创造经济效益。”
+
+雪州旅游局补充，该公园不仅是雪州珍贵的自然遗产，也具备进一步发展成为主要地质旅游目的地的潜力。
+
+当局解释，这是因为地质公园拥有约4亿年历史的独特地质景观、毗邻吉隆坡的优越地理位置，以及丰富多元的自然与文化体验。
+
+“我们希望这项成就，能进一步提高社会大众对保护地质遗产重要性的认识，同时巩固雪州作为具备可持续发展和竞争力的自然旅游目的地之地位。”
+
+“旅游局将继续加强与政府机构、研究机构、旅游业者及当地社区的合作，确保鹅唛－乌鲁冷岳地质公园的发展得以全面落实，并为雪州及社会带来长远利益。”
+
+较早前，今日召开的地质公园委员会会议上正式宣布，鹅唛－乌鲁冷岳地质公园成功保留绿卡地位，该会议由天然资源及环境永续部秘书长拿督斯里阿尼斯丽扎娜主持。
+
+根据记录，绿卡意味着有关地质公园在地质保育、生物多样性及可持续管理方面，符合未来4年的所有相关标准。
+
+此前，雪州大臣拿督斯里阿米鲁丁曾表示，鹅唛－乌鲁冷岳地质公园的重新评估，不仅是为了保留国家地质公园的地位，也提供机会检视过去的成就，并找出有待改善之处，进一步加强其未来发展方向。
+
+他解释，评估小组提出的意见、研究结果及建议，将成为重要参考，确保该公园持续朝向渐进、包容及可持续的方向发展。
+
+鹅唛－乌鲁冷岳地质公园于2022年获得国家地质公园的认证，占地面积超过11万2000公顷，涵盖两个县土地局的管辖范围、3个地方政府，以及20个主要地质景点。
+
+有关地区蕴藏丰富的地质资源、生物多样性、文化及历史遗产，具有重要的保育价值，值得妥善保护并传承予下一代。
+
+鹅唛－乌鲁冷岳地质公园的重新评估工作，于今年10月26日至30日进行。这项评估每4年定期展开一次，以确定该地质公园是否符合继续保留国家地质公园地位的资格。
+
+评估工作由荣休教授费利斯东古博士担任评估小组主席，并由玛德琳乔治保及弗雷多林贾维诺担任观察员。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/d9c2512b70787df2a09a0a7ae272e5e2.jpg?w=1200&ssl=1&quality=75" alt="鹅唛乌冷地质公园复审获“绿卡” 保持国家地质公园地位"></div><p align="center"><em>鹅唛乌冷地质公园复审获“绿卡” 保持国家地质公园地位</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/4fddfbc9874bc6a4e5325922c145c5f9.jpg?w=1200&ssl=1&quality=75" alt="黄瑞林：鹅唛-乌冷地质公园发展 兼顾保育与民生"></div><p align="center"><em>黄瑞林：鹅唛-乌冷地质公园发展 兼顾保育与民生</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/7122eaae86abef600c02ec83d1264c80.jpg?w=1200&ssl=1&quality=75" alt="鹅唛乌冷地质公园启动重新评估 雪州放眼迈向国际认可"></div><p align="center"><em>鹅唛乌冷地质公园启动重新评估 雪州放眼迈向国际认可</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/5f19ebc9f36e68c007546031b6515319.jpg?w=1200&ssl=1&quality=75" alt="大臣鼓励办更多本地活动 加强雪州经济和旅游业"></div><p align="center"><em>大臣鼓励办更多本地活动 加强雪州经济和旅游业</em></p>
+
+標籤：鹅唛-乌鲁冷岳地质公园、雪州旅游局、评估
+
+
+---
+### 梳邦机场噪音扰民20年 法米亚建议装声学传感器加强管制
+
+*2026-12-16 01:22｜Dewi Abdul Rahman*
+
+梳邦机场周边噪音污染持续20年，法米亚建议安装声学传感器并加强飞机引擎测试管制，措施预计2027年首季公布。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/05/692babeb54eb8584dd216886b8fc8ff1.jpg?w=1200&ssl=1&quality=75" alt="梳邦机场噪音扰民20年 法米亚建议装声学传感器加强管制"></div><p align="center"><em>梳邦机场噪音扰民20年 法米亚建议装声学传感器加强管制</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f4c07dfba74d15a6421dd9d47bfb919.jpg?w=1200&ssl=1&quality=75"></div>
+
+（莎阿南16日讯）雪兰莪伊斯兰及创新行政议员法米亚指出，安装声学传感器，并对飞机引擎测试实施更严格的管制机制，是解决梳邦机场周边噪音污染问题的建议方案之一。
+
+他表示，大部分噪音干扰发生于午夜12时至清晨6时之间，即获准运作时段外。
+
+他说，尽管有关地区设有噪音水平的限制，惟有关当局却从未进行实际的测量工作。
+
+“因为当局设有噪音水平标准，但却从未进行测量，这也是我们稍后将提出的改善建议之一。”
+
+他接受《雪兰莪媒体》访问时提及，居民记录的约50宗噪音干扰事件，已提交马来西亚民航局（CAAM）进行审查。
+
+针对这项已维持长达20年的污染问题，有关应对措施预计将于2027年首季公布。
+
+法米亚说，大马民航局已根据交通部的指示成立委员会，进一步研究相关的行动措施。
+
+“该委员会将拟定多项措施，确保梳邦航空航天生态系统的发展能持续推进，同时减少对周边居民造成的干扰。”
+
+民航局、大马机场控股（MAHB）、八打灵县土地局、梳邦航空交通管制单位的代表，于本周一（14日）与附近居民召开对话会，让长期以书面方式提出投诉的居民，有机会透过面对面的方式，直接向当局反映问题。
+
+身兼斯里斯迪亚区州议员的法米亚表示，雪州政府正致力在航空航天工业发展与居民福祉之间，取得平衡。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/88bfa104a3d9f57142d099631e795524.jpg?w=1200&ssl=1&quality=75" alt="梳邦机场增4条国内外航线 直飞峇厘岛印度等地"></div><p align="center"><em>梳邦机场增4条国内外航线 直飞峇厘岛印度等地</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/7ccd9f45ef98a601633cecaec36acb29.jpg?w=1200&ssl=1&quality=75" alt="梳邦机场直升机失火 民航局：航班暂停"></div><p align="center"><em>梳邦机场直升机失火 民航局：航班暂停</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/306c545d166facce1c2b516f42aece8c.jpg?w=1200&ssl=1&quality=75" alt="直升机维修后测试引擎突起火 造成一伤及3人及时逃生"></div><p align="center"><em>直升机维修后测试引擎突起火 造成一伤及3人及时逃生</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/a096e847911ed430014b579bb55e475c.jpg?w=1200&ssl=1&quality=75" alt="借三井经验提升梳邦航空枢纽 MAHB投资8000万建货运中心"></div><p align="center"><em>借三井经验提升梳邦航空枢纽 MAHB投资8000万建货运中心</em></p>
+
+標籤：梳邦机场、噪音污染、法米亚
+
+
+---
+### 雪州明年1月办跨部门工作坊 探讨源头防洪新措施
+
+*2026-12-16 01:16｜Nadhirah Fattah*
+
+雪州政府明年1月办工作坊，研究强制新发展区建蓄水池、采石场设蓄水设施及扩大河流空间概念等防洪方案。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f305074e2e3fd4edee694f6e34bf0fa.jpg?w=1200&ssl=1&quality=75" alt="雪州明年1月办跨部门工作坊 探讨源头防洪新措施"></div><p align="center"><em>雪州明年1月办跨部门工作坊 探讨源头防洪新措施</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a5088190b8aff2e9d272a16f38ad1d00.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4cf349198c3aa50e5275e2d22a85a905.jpg?w=1200&ssl=1&quality=75"></div>
+
+（莎阿南16日讯）雪兰莪州政府将于明年1月举办为期一天的跨部门工作坊，探讨更积极、具前瞻性的防范措施，以减轻州内突发水灾造成的影响。
+
+雪州基础设施及农业事务行政议员拿督依兹汉指出，工作坊将着重研究现有防洪工程以外的可行方案，尤其是不涉及大型工程、却能有效降低水灾风险的源头防范措施。
+
+他在雪州议会大厦出席雪州缓解水灾措施进展监督会议后，向媒体透露上述计划。
+
+依兹汉表示，州政府拟探讨的重点之一，是强制规定新发展区兴建蓄水池。他指出，目前这些地区普遍仅设有泥沙过滤池（silt trap）。
+
+此外，州政府也计划要求采石场设置蓄水设施，因为采石场同样被列为引发水灾问题的源头之一。
+
+另一项重点则是扩大河流空间（Room for Rivers，简称R4R）概念的应用，将更多池塘和湖泊纳入整体规划。
+
+他解释，通过整合河流、池塘与湖泊，相关区域可形成综合排水系统，不仅有助于应对水灾，也能在旱季发挥作用，同时兼顾供水与休闲用途。
+
+依兹汉说，工作坊将围绕这两大核心事项展开讨论，并研究其他从源头管理水资源的方案。
+
+他补充，所有建议将在工作坊中深入研究和细化，再推进至下一阶段，以正式制定为州政策。
+
+他强调，雪州政府将持续探索新方法，力求解决水灾问题，或尽可能减轻其影响，尤其是突发水灾给民众带来的困扰。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/05/afcd00b22364d55472fd170002e61c65.jpg?w=1200&ssl=1&quality=75" alt="阿米鲁丁：乌鲁冷岳防洪见效 加快推进高风险区治水"></div><p align="center"><em>阿米鲁丁：乌鲁冷岳防洪见效 加快推进高风险区治水</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/b12986129196b0225beca6585fbd8606.jpg?w=1200&ssl=1&quality=75" alt="雪州复查已批发展项目 确保工地落实防洪措施"></div><p align="center"><em>雪州复查已批发展项目 确保工地落实防洪措施</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0546ae2dfa56e7b3bf847482e9b60aa5.jpg?w=1200&ssl=1&quality=75" alt="雪州与地方政府开会检讨 重新检视发展计划防洪要求"></div><p align="center"><em>雪州与地方政府开会检讨 重新检视发展计划防洪要求</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c46005dc2ed14e5df7d421a1f5c021f4.jpg?w=1200&ssl=1&quality=75" alt="巴生皇城市厅强化防洪设施 市长：定期检查30蓄水池"></div><p align="center"><em>巴生皇城市厅强化防洪设施 市长：定期检查30蓄水池</em></p>
+
+標籤：防洪、依兹汉、工作坊、水灾
+
+
+---
 ### 雪州4地点今日大平卖 12种超值商品待采购
 
 *2026-12-16 00:30｜雪兰莪媒体团队*
@@ -76,9 +298,9 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/719df6324937de6a4585f406582eab9a.jpg?w=1200&ssl=1&quality=75" alt="雪州明召集12地方政府 商讨治水·优化治理对策"></div><p align="center"><em>雪州明召集12地方政府 商讨治水·优化治理对策</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/8a03c56626c307185cec9bc197ba750f.png?w=1200&ssl=1&quality=75" alt="雪州明召集12地方政府 商讨治水·优化治理对策"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/8a03c56626c307185cec9bc197ba750f.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2016/02/ac5576ae524cb98cfe8fd858fc6f66a0.jpg?w=1200&ssl=1&quality=75" alt="雪州明召集12地方政府 商讨治水·优化治理对策"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2016/02/ac5576ae524cb98cfe8fd858fc6f66a0.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南15日讯）雪兰莪州地方政府及旅游行政议员拿督黄瑞林指出，为应对近期频繁发生的水灾问题，地方政府常务委员会将于明日（16日）召集12个地方政府，收集治水报告并制定2027年地方政府的整体动向与规划。
 
@@ -488,7 +710,7 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/04785f9772257537eb9d6e781b5b9837.jpg?w=1200&ssl=1&quality=75" alt="雪苏丹褫夺前王室秘书三勋衔 “拿汀巴杜卡”尊称同步撤销"></div><p align="center"><em>雪苏丹褫夺前王室秘书三勋衔 “拿汀巴杜卡”尊称同步撤销</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4bc2f927b78edeeaa925b139da479550.jpg?w=1200&ssl=1&quality=75" alt="雪苏丹褫夺前王室秘书三勋衔 “拿汀巴杜卡”尊称同步撤销"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4bc2f927b78edeeaa925b139da479550.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南15日讯）雪州苏丹沙拉夫丁殿下在与雪州王室理事会商议后，御准撤销哈纳菲莎（Hanafisah binti Haji Jais）获颁的三项雪州勋衔及相关荣誉，追溯自2026年12月3日起生效。
 
@@ -593,82 +815,6 @@ PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5792875bd73eaab6a7aad5bbaf3fb2e5.jpg?w=1200&ssl=1&quality=75" alt="雪州精明巴士接驳TBG与LRT 黄思汉：鼓励民众乘搭"></div><p align="center"><em>雪州精明巴士接驳TBG与LRT 黄思汉：鼓励民众乘搭</em></p>
 
 標籤：地契、安法尔、鹅唛、士拉央峇鲁
-
-
----
-### 梳邦镇路洞问题恶化 各机构周四到场查明原因
-
-*2026-12-15 08:35｜Sofia Nasir*
-
-梳邦镇路洞问题恶化，各机构本周四到场检查，查明道路损坏原因。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/8e678e4dc54fd8c7cab2c3192c916b4c.webp?w=1200&ssl=1&quality=75" alt="梳邦镇路洞问题恶化 各机构周四到场查明原因"></div><p align="center"><em>梳邦镇路洞问题恶化 各机构周四到场查明原因</em></p>
-
-（莎阿南15日讯）尽管公共工程局（JKR）上周已展开临时修补工程，惟梳邦镇（Pekan Subang）的路洞问题仍日益严重，引发民众对道路使用者安全的隐忧。
-
-哥打白沙罗区州议员莫哈末依兹祖安指出，水灾及豪雨导致当地路况进一步恶化，加上附近疑似属于英达丽水公司（IWK）的水管发生泄漏，造成土壤侵蚀，导致问题雪上加霜。
-
-他表示，相关机构将于本周四前往现场检查，以查明道路损坏的原因。
-
-“遭遇水灾及豪雨后，梳邦镇的路洞问题变本加厉，道路甚至沦为‘水流通道’，而附近IWK水管泄漏的问题，进一步加剧情况。”
-
-“JKR上周曾进行临时修补，但路洞问题再次浮现，我们将在本周四与所有相关机构一同前往现场，检查水管泄漏的情况。”
-
-他接受《雪兰莪媒体》访问时，不忘提醒道路使用者途经有关路段时，务必提高警惕，尤其是在下雨期间。
-
-他表示，各机构之间必需加强协调，确保有关问题获得全面解决。
-
-此前，一名Threads用户@pdvki上传视频，指梳邦镇道路坑洞问题严重，并促请当局采取行动，避免发生交通意外，尤其是涉及摩托车骑士的事故。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/06a77cc6a89802e49162dcebe445a24e.jpg?w=1200&ssl=1&quality=75" alt="依祖安分享多元成长经历 倡各族互相尊重包容"></div><p align="center"><em>依祖安分享多元成长经历 倡各族互相尊重包容</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/b92c7fb24a2d42e884c35d167b1e25c0.jpg?w=1200&ssl=1&quality=75" alt="【雪州议会】新发展项目排水流量须受监管 依祖安促雪州检讨审批条件"></div><p align="center"><em>【雪州议会】新发展项目排水流量须受监管 依祖安促雪州检讨审批条件</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/eddd70ee44f7cb3ab07e057a33c03fb7.jpg?w=1200&ssl=1&quality=75" alt="“长者安全上网”工作坊 助长者识破网络诈骗陷阱"></div><p align="center"><em>“长者安全上网”工作坊 助长者识破网络诈骗陷阱</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/72a8378e40c3def5f5b8b3b4cd9a3f76.jpg?w=1200&ssl=1&quality=75" alt="依祖安促雪州增创业援助拨款 助低收入群体脱贫"></div><p align="center"><em>依祖安促雪州增创业援助拨款 助低收入群体脱贫</em></p>
-
-標籤：莫哈末依祖安、路洞
-
-
----
-### 雪州王室前秘书涉假文件案 庭上不认罪获1万令吉保释
-
-*2026-12-15 08:25｜马新社*
-
-前雪州王室理事会秘书哈纳菲莎被控使用虚假付款申索备忘录，涉及王储婚礼费用，庭上不认罪并获准保释。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2019/07/71067e77600749562e2ad1814a16f0a0.jpg?w=1200&ssl=1&quality=75" alt="雪州王室前秘书涉假文件案 庭上不认罪获1万令吉保释"></div><p align="center"><em>雪州王室前秘书涉假文件案 庭上不认罪获1万令吉保释</em></p>
-
-（莎阿南15日讯）前雪兰莪王室理事会秘书哈纳菲莎今日在沙亚南地庭被控，涉嫌 使用一份载有虚假重要资料的付款申索备忘录， 她当庭否认有罪。
-
-根据控状，哈纳菲莎被指于2025年9月26日在巴生阿南莎王宫，使用一份志期同日的付款 申索备忘录 ， 意图欺骗其上级王室事务总管 （Dato’ Pengelola Bijaya Diraja）。
-
-该备忘录涉及雪州王储皇室婚礼用品的印刷、订购及供应事宜，被告当时担任雪州王室理事会秘书，职级为S9级。
-
-控状指出，被告当时有理由相信该文件含有虚假的重要资料，却仍使用该文件，蓄意欺骗 王室事务总管 。
-
-她抵触2009年反贪污委员会法令第18条文，并可在相同法令第24（2）条文下被判刑。一旦罪成，可被判监禁不超过20年，以及罚款不少于贿金的5倍，或1万令吉，视何者为高。
-
-反贪会主控官莫哈末阿里夫阿斯拉夫建议法庭，允许被告以1万令吉及一名本地担保人保外候审，并附加三项条件：每月到沙亚南反贪会报到一次、将国际护照交由法庭保管，以及不得骚扰任何控方证人。
-
-被告代表律师沙米尔莫哈末奥斯曼同意控方建议的保释金额及附加条件。
-
-法官阿旺克里斯纳达随后批准被告以1万令吉及一名本地担保人保外候审，并接纳控方提出的所有附加条件。案件定于2027年1月27日过堂。
-
-此外，哈纳菲莎也曾于12月3日在另一间法庭，针对五项涉及总额38万4800令吉的失信控状表示不认罪。
-
-这五项失信罪行据指于2025年10月2日至31日期间，在苏丹沙拉夫丁阿都阿兹沙大厦内的雪州王室理事会秘书办公室发生。她在刑事法典第409条文下被控，一旦罪成，可面临最高20年监禁、鞭笞及罚款。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/04785f9772257537eb9d6e781b5b9837.jpg?w=1200&ssl=1&quality=75" alt="雪苏丹褫夺前王室秘书三勋衔 “拿汀巴杜卡”尊称同步撤销"></div><p align="center"><em>雪苏丹褫夺前王室秘书三勋衔 “拿汀巴杜卡”尊称同步撤销</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2019/05/2ac2e4957514fa32bdd0402b84ea9a59.png?w=1200&ssl=1&quality=75" alt="谕示霹雳王室显要别借势谋私 纳兹林：远离贪污滥权勿干政"></div><p align="center"><em>谕示霹雳王室显要别借势谋私 纳兹林：远离贪污滥权勿干政</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/891ef0ba61854819bcd809722c908eee.jpg?w=1200&ssl=1&quality=75" alt="雪州委任莫哈末哈纳菲 出任加影市会秘书"></div><p align="center"><em>雪州委任莫哈末哈纳菲 出任加影市会秘书</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ee6a506e0ec07065472c586eef935a21.jpg?w=1200&ssl=1&quality=75" alt="冒充雪州王储随扈行骗 男子判监7年及鞭笞6下"></div><p align="center"><em>冒充雪州王储随扈行骗 男子判监7年及鞭笞6下</em></p>
-
-標籤：王室理事会、秘书、王储、婚礼
 
 
 ---
@@ -1020,7 +1166,7 @@ ECRL车票开卖掀抢购潮 官网拥堵用户排4小时等买票
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0df42b59a0b358c982c57511404a202b.png?w=1200&ssl=1&quality=75" alt="EAIC警告包庇违纪官员 恐动摇民众对公共服务信心"></div><p align="center"><em>EAIC警告包庇违纪官员 恐动摇民众对公共服务信心</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/wp-content/uploads/2019/01/ismailbakar.jpg?w=1200&ssl=1&quality=75" alt="EAIC警告包庇违纪官员 恐动摇民众对公共服务信心"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/wp-content/uploads/2019/01/ismailbakar.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南15日讯）执法机构廉正委员会（EAIC）警告，部分纪律组织似乎存在包庇违纪官员的情况。若对违反廉正原则的行为妥协，恐将动摇民众对公共服务的信心，并削弱政府加强公共治理的努力。
 
@@ -1060,9 +1206,9 @@ ECRL车票开卖掀抢购潮 官网拥堵用户排4小时等买票
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/e34c9491471e393fc0c8527e0f6ed607.png?w=1200&ssl=1&quality=75" alt="防治校园霸凌须多管齐下 骆展丰：政府家长教师缺一不可"></div><p align="center"><em>防治校园霸凌须多管齐下 骆展丰：政府家长教师缺一不可</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/3c5252fa7a847be220167d22c5032c72.webp?w=1200&ssl=1&quality=75" alt="防治校园霸凌须多管齐下 骆展丰：政府家长教师缺一不可"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/3c5252fa7a847be220167d22c5032c72.webp?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6f050f772f1ebb339e0f614a3bc99e27.png?w=1200&ssl=1&quality=75" alt="防治校园霸凌须多管齐下 骆展丰：政府家长教师缺一不可"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6f050f772f1ebb339e0f614a3bc99e27.png?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南15日讯）马来西亚华教家长协会总会长骆展丰指出，校园霸凌问题不能单靠校方解决，政府、家长及教师必须加强配合与沟通，从政策落实、家庭教育及校园监管三方面着手，才能有效防范霸凌事件发生。
 
@@ -1108,7 +1254,7 @@ ECRL车票开卖掀抢购潮 官网拥堵用户排4小时等买票
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/18442fdf630aadaafb35722d4c77065a.jpg?w=1200&ssl=1&quality=75" alt="涉军机走私毒品案首脑 料明日从印尼押返大马"></div><p align="center"><em>涉军机走私毒品案首脑 料明日从印尼押返大马</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/cd902e88fe4d01ff40065db218b704db.jpg?w=1200&ssl=1&quality=75" alt="涉军机走私毒品案首脑 料明日从印尼押返大马"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/cd902e88fe4d01ff40065db218b704db.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡15日讯）涉嫌利用大马皇家空军（TUDM）资产走私毒品的集团主嫌犯大卫乌丁（Devid Udin），预计明日从印尼押返大马。
 
@@ -1214,6 +1360,82 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 
 ---
+### 梳邦镇路洞问题恶化 各机构周四到场查明原因
+
+*2026-12-15 08:35｜Sofia Nasir*
+
+梳邦镇路洞问题恶化，各机构本周四到场检查，查明道路损坏原因。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/8e678e4dc54fd8c7cab2c3192c916b4c.webp?w=1200&ssl=1&quality=75" alt="梳邦镇路洞问题恶化 各机构周四到场查明原因"></div><p align="center"><em>梳邦镇路洞问题恶化 各机构周四到场查明原因</em></p>
+
+（莎阿南15日讯）尽管公共工程局（JKR）上周已展开临时修补工程，惟梳邦镇（Pekan Subang）的路洞问题仍日益严重，引发民众对道路使用者安全的隐忧。
+
+哥打白沙罗区州议员莫哈末依兹祖安指出，水灾及豪雨导致当地路况进一步恶化，加上附近疑似属于英达丽水公司（IWK）的水管发生泄漏，造成土壤侵蚀，导致问题雪上加霜。
+
+他表示，相关机构将于本周四前往现场检查，以查明道路损坏的原因。
+
+“遭遇水灾及豪雨后，梳邦镇的路洞问题变本加厉，道路甚至沦为‘水流通道’，而附近IWK水管泄漏的问题，进一步加剧情况。”
+
+“JKR上周曾进行临时修补，但路洞问题再次浮现，我们将在本周四与所有相关机构一同前往现场，检查水管泄漏的情况。”
+
+他接受《雪兰莪媒体》访问时，不忘提醒道路使用者途经有关路段时，务必提高警惕，尤其是在下雨期间。
+
+他表示，各机构之间必需加强协调，确保有关问题获得全面解决。
+
+此前，一名Threads用户@pdvki上传视频，指梳邦镇道路坑洞问题严重，并促请当局采取行动，避免发生交通意外，尤其是涉及摩托车骑士的事故。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/06a77cc6a89802e49162dcebe445a24e.jpg?w=1200&ssl=1&quality=75" alt="依祖安分享多元成长经历 倡各族互相尊重包容"></div><p align="center"><em>依祖安分享多元成长经历 倡各族互相尊重包容</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/b92c7fb24a2d42e884c35d167b1e25c0.jpg?w=1200&ssl=1&quality=75" alt="【雪州议会】新发展项目排水流量须受监管 依祖安促雪州检讨审批条件"></div><p align="center"><em>【雪州议会】新发展项目排水流量须受监管 依祖安促雪州检讨审批条件</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/eddd70ee44f7cb3ab07e057a33c03fb7.jpg?w=1200&ssl=1&quality=75" alt="“长者安全上网”工作坊 助长者识破网络诈骗陷阱"></div><p align="center"><em>“长者安全上网”工作坊 助长者识破网络诈骗陷阱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/72a8378e40c3def5f5b8b3b4cd9a3f76.jpg?w=1200&ssl=1&quality=75" alt="依祖安促雪州增创业援助拨款 助低收入群体脱贫"></div><p align="center"><em>依祖安促雪州增创业援助拨款 助低收入群体脱贫</em></p>
+
+標籤：莫哈末依祖安、路洞
+
+
+---
+### 雪州王室前秘书涉假文件案 庭上不认罪获1万令吉保释
+
+*2026-12-15 08:25｜马新社*
+
+前雪州王室理事会秘书哈纳菲莎被控使用虚假付款申索备忘录，涉及王储婚礼费用，庭上不认罪并获准保释。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2019/07/71067e77600749562e2ad1814a16f0a0.jpg?w=1200&ssl=1&quality=75" alt="雪州王室前秘书涉假文件案 庭上不认罪获1万令吉保释"></div><p align="center"><em>雪州王室前秘书涉假文件案 庭上不认罪获1万令吉保释</em></p>
+
+（莎阿南15日讯）前雪兰莪王室理事会秘书哈纳菲莎今日在沙亚南地庭被控，涉嫌 使用一份载有虚假重要资料的付款申索备忘录， 她当庭否认有罪。
+
+根据控状，哈纳菲莎被指于2025年9月26日在巴生阿南莎王宫，使用一份志期同日的付款 申索备忘录 ， 意图欺骗其上级王室事务总管 （Dato’ Pengelola Bijaya Diraja）。
+
+该备忘录涉及雪州王储皇室婚礼用品的印刷、订购及供应事宜，被告当时担任雪州王室理事会秘书，职级为S9级。
+
+控状指出，被告当时有理由相信该文件含有虚假的重要资料，却仍使用该文件，蓄意欺骗 王室事务总管 。
+
+她抵触2009年反贪污委员会法令第18条文，并可在相同法令第24（2）条文下被判刑。一旦罪成，可被判监禁不超过20年，以及罚款不少于贿金的5倍，或1万令吉，视何者为高。
+
+反贪会主控官莫哈末阿里夫阿斯拉夫建议法庭，允许被告以1万令吉及一名本地担保人保外候审，并附加三项条件：每月到沙亚南反贪会报到一次、将国际护照交由法庭保管，以及不得骚扰任何控方证人。
+
+被告代表律师沙米尔莫哈末奥斯曼同意控方建议的保释金额及附加条件。
+
+法官阿旺克里斯纳达随后批准被告以1万令吉及一名本地担保人保外候审，并接纳控方提出的所有附加条件。案件定于2027年1月27日过堂。
+
+此外，哈纳菲莎也曾于12月3日在另一间法庭，针对五项涉及总额38万4800令吉的失信控状表示不认罪。
+
+这五项失信罪行据指于2025年10月2日至31日期间，在苏丹沙拉夫丁阿都阿兹沙大厦内的雪州王室理事会秘书办公室发生。她在刑事法典第409条文下被控，一旦罪成，可面临最高20年监禁、鞭笞及罚款。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/04785f9772257537eb9d6e781b5b9837.jpg?w=1200&ssl=1&quality=75" alt="雪苏丹褫夺前王室秘书三勋衔 “拿汀巴杜卡”尊称同步撤销"></div><p align="center"><em>雪苏丹褫夺前王室秘书三勋衔 “拿汀巴杜卡”尊称同步撤销</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2019/05/2ac2e4957514fa32bdd0402b84ea9a59.png?w=1200&ssl=1&quality=75" alt="谕示霹雳王室显要别借势谋私 纳兹林：远离贪污滥权勿干政"></div><p align="center"><em>谕示霹雳王室显要别借势谋私 纳兹林：远离贪污滥权勿干政</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/891ef0ba61854819bcd809722c908eee.jpg?w=1200&ssl=1&quality=75" alt="雪州委任莫哈末哈纳菲 出任加影市会秘书"></div><p align="center"><em>雪州委任莫哈末哈纳菲 出任加影市会秘书</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ee6a506e0ec07065472c586eef935a21.jpg?w=1200&ssl=1&quality=75" alt="冒充雪州王储随扈行骗 男子判监7年及鞭笞6下"></div><p align="center"><em>冒充雪州王储随扈行骗 男子判监7年及鞭笞6下</em></p>
+
+標籤：王室理事会、秘书、王储、婚礼
+
+
+---
 ### 理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度
 
 *2026-12-15 07:46｜Sheeda Fathil*
@@ -1266,9 +1488,9 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2d37f3ec861e21ec45d6187206d09b7d.jpg?w=1200&ssl=1&quality=75" alt="无牌营业2年无视通知 沙登按摩院被取缔查封"></div><p align="center"><em>无牌营业2年无视通知 沙登按摩院被取缔查封</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/52f755fecce7276d611f22f416cc7f85.jpg?w=1200&ssl=1&quality=75" alt="无牌营业2年无视通知 沙登按摩院被取缔查封"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/52f755fecce7276d611f22f416cc7f85.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e2d9610f50b57365a3f915e63d67bfd7.jpg?w=1200&ssl=1&quality=75" alt="无牌营业2年无视通知 沙登按摩院被取缔查封"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e2d9610f50b57365a3f915e63d67bfd7.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南15日讯）史里肯邦安怡观园一间按摩院，在未申请营业执照下违规经营，且无视梳邦再也市政厅（MBSJ）发出的通知，直至昨日（14日）遭执法人员上门取缔与查封。
 
@@ -1308,7 +1530,7 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/05/afcd00b22364d55472fd170002e61c65.jpg?w=1200&ssl=1&quality=75" alt="阿米鲁丁：乌鲁冷岳防洪见效 加快推进高风险区治水"></div><p align="center"><em>阿米鲁丁：乌鲁冷岳防洪见效 加快推进高风险区治水</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4305656f5004cb74b1b8b1963d996698.jpg?w=1200&ssl=1&quality=75" alt="阿米鲁丁：乌鲁冷岳防洪见效 加快推进高风险区治水"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4305656f5004cb74b1b8b1963d996698.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南15日讯）雪兰莪州政府几乎每周批准紧急防洪项目，并加速推进高风险地区治水工程，全力应对水患。
 
@@ -1374,201 +1596,15 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 
 ---
-### 雪邦市会推动绿色城市 赛城种植370棵树
-
-*2026-12-15 06:27｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5b8c80b931202f0b5b6cb17c878ffe84.jpg?w=1200&ssl=1&quality=75" alt="雪邦市会推动绿色城市 赛城种植370棵树"></div><p align="center"><em>雪邦市会推动绿色城市 赛城种植370棵树</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e21b569614518153c6b6573ad772c25c.jpg?w=1200&ssl=1&quality=75" alt="雪邦市会推动绿色城市 赛城种植370棵树"></div>
-
-（莎阿南15日讯）为提升生物多样性及碳吸收能力，雪邦市议会（MPSepang）在赛城休闲公园及Cyberpark 2种植370棵树，涵盖10种本土及森林树种。
-
-这项“2026年绿色脉动植树计划”于12月9日举行，共有200人参与，其中90棵树由Eclipse捐赠。
-
-雪邦市议会通过脸书发文指出，此次植树活动采用河岸缓冲区（riparian buffer zone）方式进行。
-
-当局表示，这项措施旨在强化水体岸边结构、减轻城市热岛效应、提升生物多样性，并支持碳吸收工作。
-
-有关行动也配合低碳城市发展目标，以及占地150英亩的赛城湖滨公园第二期发展规划。该项目预计每年可吸收超过6400公吨碳。
-
-这项活动由雪邦市议会主办，并与马来西亚变压器制造有限公司（MTM）、国家能源公司（TNB）数码与资讯组（D&I），以及战略管理与发展组（SMD）合作推动。
-
-活动由雪邦市议会景观发展规划与城市树艺组主任鲁海拉阿都拉曼主持开幕。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/0af2ffa6b775b3402f959aaff3157d84.jpg?w=1200&ssl=1&quality=75" alt="赛城工地食堂无牌营业 雪邦市议会开5张罚单"></div><p align="center"><em>赛城工地食堂无牌营业 雪邦市议会开5张罚单</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/d58f8ab90a814280cba0f91038b0c89e.jpg?w=1200&ssl=1&quality=75" alt="雪邦市会取缔赛城非法小贩 开5罚单充公22物"></div><p align="center"><em>雪邦市会取缔赛城非法小贩 开5罚单充公22物</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/fe2848d7fa317f5fde95e0aa1eea372e.jpg?w=1200&ssl=1&quality=75" alt="赛程建40公里长光纤网络 助90%数据中心向互联网连接"></div><p align="center"><em>赛程建40公里长光纤网络 助90%数据中心向互联网连接</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/bd5e330fbe5832bf12fa72d6c469b62b.jpg?w=1200&ssl=1&quality=75" alt="雪州王储到访赛城 体验城市花园农家乐"></div><p align="center"><em>雪州王储到访赛城 体验城市花园农家乐</em></p>
-
-標籤：赛城、MPSepang、种树计划、植树活动
-
-
----
-### 甘榜巴也加拉斯胡鲁臭水污染 大臣：源头若属私人地地主须负责
-
-*2026-12-15 06:04｜Sheeda Fathil*
-
-甘榜巴也加拉斯胡鲁水源污染恶臭，阿米鲁丁：若证实源自私人土地，地主须负责处理。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6748223c0f456b76ed51b32dc80c00b3.jpg?w=1200&ssl=1&quality=75" alt="甘榜巴也加拉斯胡鲁臭水污染 大臣：源头若属私人地地主须负责"></div><p align="center"><em>甘榜巴也加拉斯胡鲁臭水污染 大臣：源头若属私人地地主须负责</em></p>
-
-（莎阿南15日讯）针对甘榜巴也加拉斯胡鲁（Kampung Paya Jaras Hulu）的水源污染及恶臭问题，雪兰莪州务大臣阿米鲁丁指出，若当局调查证实污染源自私人土地，有关地主将被要求负责处理。
-
-阿米鲁丁今日在沙亚南第17区公共工程局迷你体育馆，为雪州公共工程局新车与机械移交仪式主持开幕后表示，根据雪兰莪水务管理机构（LUAS）的初步反馈，当地恶臭相信与旧垃圾填埋场的渗滤液（leachate）污染有关。
-
-他指出，州政府正向雪州水务管理机构索取进一步资料，以确定污染源头及相关责任方。
-
-他表示，一般而言，若涉事地段属于私人土地，当局会要求地主自行处理。若地主无力或不愿处理，州政府将介入解决，如同过去协助关闭非法垃圾场的做法。
-
-阿米鲁丁补充，州政府将依据雪州水务管理机构的最终调查结果，考虑采取适当行动。
-
-他也不排除此次污染与非法倾倒垃圾活动有关，但强调事件仍在调查中。
-
-此前，有网民在社交媒体Threads上反映，甘榜巴也加拉斯胡鲁长期弥漫刺鼻恶臭。阿米鲁丁随后在评论区回应，表示会将有关投诉转交雪州水务管理机构及环境局（JAS）跟进。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/a468c49c148d1f74aa720a73da6db976.png?w=1200&ssl=1&quality=75" alt="雪州放眼今年达成连续两年 零污染水供中断事件发生"></div><p align="center"><em>雪州放眼今年达成连续两年 零污染水供中断事件发生</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/40cde3edbc07413c97481df69b0a255d.jpg?w=1200&ssl=1&quality=75" alt="疑不当处理染料卡布变蓝色 雪环境局促业主立即清理"></div><p align="center"><em>疑不当处理染料卡布变蓝色 雪环境局促业主立即清理</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/c19877af0ceccbeecac2159fc21aba3a.jpg?w=1200&ssl=1&quality=75" alt="RON95疑污染车主获善意赔偿 阿米占：初步调查未发现水分"></div><p align="center"><em>RON95疑污染车主获善意赔偿 阿米占：初步调查未发现水分</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/586121843d5fa7f6a3f711fbd788c9d3.jpg?w=1200&ssl=1&quality=75" alt="RON95疑遭掺水 霹雳贸消局接获25宗投报"></div><p align="center"><em>RON95疑遭掺水 霹雳贸消局接获25宗投报</em></p>
-
-標籤：甘榜巴也加拉斯胡鲁、污染、私人地、阿米鲁丁
-
-
----
-### “别等损坏才处理” 阿米鲁丁促JKR按数据定期维修
-
-*2026-12-15 05:55｜Sheeda Fathil*
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/99979136b73a735a25cff30786f73510.jpg?w=1200&ssl=1&quality=75" alt="“别等损坏才处理” 阿米鲁丁促JKR按数据定期维修"></div><p align="center"><em>“别等损坏才处理” 阿米鲁丁促JKR按数据定期维修</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b449116ba92179a9e3000492797c8e46.jpg?w=1200&ssl=1&quality=75" alt="“别等损坏才处理” 阿米鲁丁促JKR按数据定期维修"></div>
-
-（莎阿南15日讯）雪兰莪州务大臣拿督斯里阿米鲁丁促请雪州公共工程局（JKR）在2027年聚焦三大重点，即定期维修、主动监督及工地安全。
-
-他说，公共设施维修工作必须根据数据有系统地进行，不应等到设施损坏或接获民众投诉后才采取行动。
-
-“我们必须加强公共设施的维修纪律，不要等到损坏才处理，而是应根据现有的观察、数据及资料，制定定期维修时间表。”
-
-阿米鲁丁今日在莎阿南第17区JKR迷你体育场出席雪州公共工程局新机械及车辆移交仪式时，发表上述谈话。
-
-他说，当局也必须加强主动监督，并迅速回应民众投诉，同时确保各项工程按照既定时间表落实。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/828cc60bb392e95282f0850b663a7c09.jpg?w=1200&ssl=1&quality=75"></div>
-
-“如果我们通知民众某项工程将在下个月或特定日期开工，就必须兑现已经作出的承诺。”
-
-至于工地安全方面，他指出，当局必须在承包商遴选及工作纪律方面加强关注，以保障所有前线工作人员的安全。
-
-他也强调，工程展开初期就应加强沟通，让民众了解工程目的、效益及施工期限。
-
-较早前，雪州政府拨款254万令吉，为雪州公共工程局采购10辆新车辆及机械。
-
-这批新资产包括4台挖掘装载机（backhoe loader）、2辆载重量3吨的平板式双排座货车，以及4辆载重量1吨的货车。
-
-雪州公共工程局发文告指出，更换现有资产有助于降低长期维修成本，同时提升员工安全。
-
-新添置的车辆及机械也将加强当局在水灾及土崩等紧急事故中的应对能力，并为州级及联邦级官方活动提供技术支援。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4305656f5004cb74b1b8b1963d996698.jpg?w=1200&ssl=1&quality=75" alt="理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度"></div><p align="center"><em>理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0546ae2dfa56e7b3bf847482e9b60aa5.jpg?w=1200&ssl=1&quality=75" alt="NADMA与各机构紧密合作 强化天气雷达监测系统"></div><p align="center"><em>NADMA与各机构紧密合作 强化天气雷达监测系统</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/e35fe66f0be78203fad9a1aa22eeb644.jpg?w=1200&ssl=1&quality=75" alt="阿米鲁丁：人民比政治重要 雪州全力投入救灾"></div><p align="center"><em>阿米鲁丁：人民比政治重要 雪州全力投入救灾</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/e83a8f4ff000c823fb3f050a8f1c0252.jpg?w=1200&ssl=1&quality=75" alt="武吉章岗加紧抽水 阿米鲁丁：积水最快明日起消退"></div><p align="center"><em>武吉章岗加紧抽水 阿米鲁丁：积水最快明日起消退</em></p>
-
-標籤：雪州大臣、阿米鲁丁、JKR、维修
-
-
----
-### 《黑潮》取景瓜雪渔村 黄瑞林包场邀逾600人观影
-
-*2026-12-15 04:38｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a69c57a53b4bd8225f3b78b0c370d287.jpg?w=1200&ssl=1&quality=75" alt="《黑潮》取景瓜雪渔村 黄瑞林包场邀逾600人观影"></div><p align="center"><em>《黑潮》取景瓜雪渔村 黄瑞林包场邀逾600人观影</em></p>
-
-（瓜拉雪兰莪15日讯）入围金马奖5项大奖提名的本地电影《黑潮》，全片于瓜雪巴西不南邦渔村实景拍摄，为此，雪兰莪州地方政府、旅游及新村行政议员拿督黄瑞林特意包下4个电影放映厅，邀请逾600名当地居民一同观影，以实际行动支持本地电影。
-
-由池家庆执导的《黑潮》，入围第63届金马奖共5项提名，最终斩获最佳摄影和最佳原创电影歌曲共两个奖项。
-
-由于全片在瓜雪数个渔村，包括巴西不南邦渔村等取景拍摄，因此黄瑞林日前也特别拨款支持，包场邀请瓜雪与沙白县等村委会，一同观影。
-
-黄瑞林表示，身为本地人的池家庆导演，选择把拍摄视角放在瓜雪渔村，许多场景画面格外熟悉，故事题材也取自身边的真人真事，观影体验令人沉浸其中。
-
-“电影里出现的渔村风貌，不论是常见的渔村住家、海面上搅动的蓝眼泪，与一大群白鹭齐飞的画面，或是角色的语调与生活经验，都充分展现出瓜雪渔村的独特样貌。”
-
-“电影也是旅游宣传的重要平台，透过大银幕的美丽画面，把最漂亮的人文风景，展现给世界各地的观众。”
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1a67237bae18e889b68b3cdce5ca3399.jpg?w=1200&ssl=1&quality=75"></div>
-
-黄瑞林于上周日（13日）连同池家庆导演与制片人温静娴，在瓜雪FST电影院出席“YB陪你看电影”包场放映会后，如此表示，出席者包括雪州旅游局首席执行员蔡依霖。
-
-他认为，电影角色里的更生人与精神病患者，充分展现出他们在现代社会所面对的困境，与其照顾者所面对的难题，并希望透过电影，让社会大众能给予更多包容与同理心。
-
-“人生难免面对高山低谷，尤其是低潮时更容易出现情绪疾病的困扰，希望大家都能保持积极向上的正能量，若发现身边的亲朋好友深受心理疾病的困扰，也希望大家携手扶持，协助他们走出心理疾病的阴霾。”
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/5ad7a071578a024999a864a968be8cd1.webp?w=1200&ssl=1&quality=75" alt="【雪州议会】4大举措塑造新村独特品牌 RS-2拟推“2030现代化新村计划”"></div><p align="center"><em>【雪州议会】4大举措塑造新村独特品牌 RS-2拟推“2030现代化新村计划”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/719df6324937de6a4585f406582eab9a.jpg?w=1200&ssl=1&quality=75" alt="雪州明召集12地方政府 商讨治水·优化治理对策"></div><p align="center"><em>雪州明召集12地方政府 商讨治水·优化治理对策</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/92cb82e818faff19cbe093d34a0de622.jpg?w=1200&ssl=1&quality=75" alt="雪州教育拨款惠及瓜雪及沙白县 黄思汉移交55万予20华小"></div><p align="center"><em>雪州教育拨款惠及瓜雪及沙白县 黄思汉移交55万予20华小</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8395f5a7b1c81760f30e46f7a58924c8.jpg?w=1200&ssl=1&quality=75" alt="雪州定期检视地方政府表现 加强排水维护与防洪工作"></div><p align="center"><em>雪州定期检视地方政府表现 加强排水维护与防洪工作</em></p>
-
-標籤：黄瑞林、本地电影、瓜拉雪兰莪、渔村
-
-
----
-### 荒地变身嫩椰废料管理中心 MBSJ推动循环经济
-
-*2026-12-15 03:15｜Suhaila Shahrul Annuar*
-
-梳邦再也市政厅将1.3英亩荒地打造成嫩椰废料管理中心，推动循环经济。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a491133df4044e63f872b37687673624.jpg?w=1200&ssl=1&quality=75" alt="荒地变身嫩椰废料管理中心 MBSJ推动循环经济"></div><p align="center"><em>荒地变身嫩椰废料管理中心 MBSJ推动循环经济</em></p>
-
-（莎阿南15日讯）梳邦再也市政厅（MBSJ）善用当地一片占地1.3英亩的荒置土地，成功将其打造成“嫩椰废料管理中心”。
-
-市政厅卫生组环境卫生高级助理官员哈兹丽娜今日在“2026年雪兰莪州地方政府”活动的地方政府最佳实践分享会上指出，该中心自2022年起正式投入运作。
-
-她介绍，该中心专门将嫩椰壳废料加工处理成具备经济价值的可再用产品，例如椰糠（cocopeat）及椰棕纤维（cocofibre）。
-
-“该中心把嫩椰废料转化为可循环使用的产品，这不仅减少了对垃圾土埋场的依赖，也推动了更高效的废料管理模式。”
-
-她补充，市政厅会向售卖椰水的小贩与商贩收集这些嫩椰废料；只要相关业者持有市政厅发出的合法营业执照，便可将废料送往该中心处理。
-
-玛兹丽娜表示，这项以循环经济为基础的举措不仅善用了荒置土地，更成功将原本的嫩椰废料转化为新的经济资源。
-
-“设立该中心也透过回收再循环及更可持续的资源运用方式，为强化环境保护与永续发展作出积极贡献。”
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/dd066568124f633c9b2eba783f8917fb.jpg?w=1200&ssl=1&quality=75" alt="深静华小首参赛即夺冠 两校回收逾34公吨物资"></div><p align="center"><em>深静华小首参赛即夺冠 两校回收逾34公吨物资</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2e5a65fdcd8d8b70d79cf8535b57649e.jpg?w=1200&ssl=1&quality=75" alt="梳邦再也校园环保创佳绩 54校10个月回收210.78公吨物资"></div><p align="center"><em>梳邦再也校园环保创佳绩 54校10个月回收210.78公吨物资</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2184d994e68c1c1f0e346e5d13940413.jpg?w=1200&ssl=1&quality=75" alt="梳邦再也市政加强执法 对付卫生不达标食肆"></div><p align="center"><em>梳邦再也市政加强执法 对付卫生不达标食肆</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/bd9b75bdb8cd4650969669bdf24690a7.webp?w=1200&ssl=1&quality=75" alt="格华芝班主要道路交通圈 提升工程正式启动！"></div><p align="center"><em>格华芝班主要道路交通圈 提升工程正式启动！</em></p>
-
-標籤：梳邦再也市政厅、椰子、废料、循环经济转
-
-
----
 ### 我们的雪州救护车 为B40群开出的生命之车
 
 *2025-12-04 00:30｜雪兰莪媒体团队*
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/f5b9afef4fac53284785ec2276a6fcc4.jpg?w=1200&ssl=1&quality=75" alt="我们的雪州救护车 为B40群开出的生命之车"></div><p align="center"><em>我们的雪州救护车 为B40群开出的生命之车</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/3cca6245210a80f38e4fb8e1af6b58e1.png?w=1200&ssl=1&quality=75" alt="我们的雪州救护车 为B40群开出的生命之车"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/3cca6245210a80f38e4fb8e1af6b58e1.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/30fe1c8a740d57ff60bb87df8cb1a6ea.png?w=1200&ssl=1&quality=75" alt="我们的雪州救护车 为B40群开出的生命之车"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/30fe1c8a740d57ff60bb87df8cb1a6ea.png?w=1200&ssl=1&quality=75"></div>
 
 当病痛来袭，能否及时送医，往往决定了生与死的距离。对低收入群体（B40）而言，这段距离，过去有时太昂贵、太遥远。如今，一项称为 “我们的雪兰莪救护车”（Ambulans Kita Selangor） 的计划，正为他们拉近这段生与死之间的距离。
 
@@ -1622,7 +1658,7 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/11/8cd3e03293bae300ef73f210f415636e.jpg?w=1200&ssl=1&quality=75" alt="建好屋、救烂尾、提品质 雪州三大行动打造宜居家园"></div><p align="center"><em>建好屋、救烂尾、提品质 雪州三大行动打造宜居家园</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/09/07e760f5b2bdefa8867dcce03bff5c2e.jpg?w=1200&ssl=1&quality=75" alt="建好屋、救烂尾、提品质 雪州三大行动打造宜居家园"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/09/07e760f5b2bdefa8867dcce03bff5c2e.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南21日讯）在生活成本与房价持续攀升的环境下，雪兰莪州持续推出更灵活、更以人为本的房屋政策，通过兴建可负担房屋、拯救搁置项目，并提升社区宜居环境，让更多雪州人民圆梦安居。
 
@@ -1690,7 +1726,7 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/0b559c2914aeb8cbd68f9e82a9190948.jpg?w=1200&ssl=1&quality=75" alt="雪州心脏治疗援助计划 守护人民的“心跳声”"></div><p align="center"><em>雪州心脏治疗援助计划 守护人民的“心跳声”</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/7329acf05a6fb603bf8cc522623bc10f.png?w=1200&ssl=1&quality=75" alt="雪州心脏治疗援助计划 守护人民的“心跳声”"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/7329acf05a6fb603bf8cc522623bc10f.png?w=1200&ssl=1&quality=75"></div>
 
 心脏病是马来西亚长期以来的“头号杀手”。根据马来西亚统计局数据，单在2021年，全国便有多达1万8515人死于心脏病，连续二十余年稳居主要死因榜首。
 
@@ -1754,7 +1790,7 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/693c64f15206caf0bf8895a54f0990be.png?w=1200&ssl=1&quality=75" alt="【选区重划专题一】高人口选区议员促重划选区 指“票少资源多、票多却吃亏”不公"></div><p align="center"><em>【选区重划专题一】高人口选区议员促重划选区 指“票少资源多、票多却吃亏”不公</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/2a6528e39a6feb0c6d615dff0137caf9.png?w=1200&ssl=1&quality=75" alt="【选区重划专题一】高人口选区议员促重划选区 指“票少资源多、票多却吃亏”不公"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/2a6528e39a6feb0c6d615dff0137caf9.png?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南15日讯） 随着8年一轮的选区重新划分周期将于今年3月届满，雪兰莪多个高人口选区的国州议员呼吁当局尽快检讨选区划分，以确保“票票等值”的民主原则真正落实，让选民获得更公平的政治代表权。
 
@@ -1826,9 +1862,9 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c9fbd76162535b9cbf6dfe53c027be43.png?w=1200&ssl=1&quality=75" alt="夹缝中的新角色：陪诊员的多重职责与挑战"></div><p align="center"><em>夹缝中的新角色：陪诊员的多重职责与挑战</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/109360acbd296505f92eb230cdef27a1.png?w=1200&ssl=1&quality=75" alt="夹缝中的新角色：陪诊员的多重职责与挑战"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/109360acbd296505f92eb230cdef27a1.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/97442bbbd3085958c41c9cf9e8ecad1e.png?w=1200&ssl=1&quality=75" alt="夹缝中的新角色：陪诊员的多重职责与挑战"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/97442bbbd3085958c41c9cf9e8ecad1e.png?w=1200&ssl=1&quality=75"></div>
 
 随着陪诊服务在我国医疗体系中兴起，这一新兴行业的现实面貌也逐步浮现。陪诊员在实际服务过程中，面对的挑战并不仅限于协助挂号或推轮椅，更需要在医疗流程、家属沟通以及制度尚待完善的环境中灵活应对，承担着外界不易察觉的责任与压力。
 
@@ -1892,13 +1928,13 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/5e11c6a016504abbbedd087320d7b0dd.png?w=1200&ssl=1&quality=75" alt="在医院走廊守护尊严：带你认识陪诊员"></div><p align="center"><em>在医院走廊守护尊严：带你认识陪诊员</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/effe3555638384bfcf8376b3449a0f79.png?w=1200&ssl=1&quality=75" alt="在医院走廊守护尊严：带你认识陪诊员"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/effe3555638384bfcf8376b3449a0f79.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/9a382160cf62cbf11f2309e8902b88d0.png?w=1200&ssl=1&quality=75" alt="在医院走廊守护尊严：带你认识陪诊员"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/9a382160cf62cbf11f2309e8902b88d0.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c35bbff52fb50f2b0946d2b1d8dd1c16.png?w=1200&ssl=1&quality=75" alt="在医院走廊守护尊严：带你认识陪诊员"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c35bbff52fb50f2b0946d2b1d8dd1c16.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/495738d47a71929dfe645099d24c5a84.png?w=1200&ssl=1&quality=75" alt="在医院走廊守护尊严：带你认识陪诊员"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/495738d47a71929dfe645099d24c5a84.png?w=1200&ssl=1&quality=75"></div>
 
 在忙碌的走廊、弥漫药水味的病房与紧张的诊间里，除了病容憔悴的患者与为手续奔波的家属，还有一群低调却不可或缺的身影——他们协助挂号、领取药物、陪同看诊、耐心转述医生的说明，甚至在危急时刻替患者作出关键沟通。
 
@@ -1962,9 +1998,9 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/3931e6b7f05bba6e983738bdf853113a.png?w=1200&ssl=1&quality=75" alt="【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位"></div><p align="center"><em>【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/cf9cdfe959502f18b4b701f7ab0102b2.jpg?w=1200&ssl=1&quality=75" alt="【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/cf9cdfe959502f18b4b701f7ab0102b2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=1200&ssl=1&quality=75" alt="【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南10日讯） 巴生港口成功跻身全球十大最繁忙港口，但业界提醒，真正的挑战才刚开始；政府必须在人才、基建与规划三方面同步发力，才能稳住领先地位。
 
@@ -2042,9 +2078,9 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/9d17bb6a570afe1b37bc281d259f9e5c.jpg?w=1200&ssl=1&quality=75" alt="【驶向世界的巴生港2/3】加厘岛第三港口料2028年动工 启用后年处理量达3000万标准箱"></div><p align="center"><em>【驶向世界的巴生港2/3】加厘岛第三港口料2028年动工 启用后年处理量达3000万标准箱</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=1200&ssl=1&quality=75" alt="【驶向世界的巴生港2/3】加厘岛第三港口料2028年动工 启用后年处理量达3000万标准箱"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg?w=1200&ssl=1&quality=75" alt="【驶向世界的巴生港2/3】加厘岛第三港口料2028年动工 启用后年处理量达3000万标准箱"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南9日讯）加厘岛第三港口预计在2028年动工，以进一步提升巴生港和我国整体的集装箱处理能力，一旦启用，按年处理量预计可达3000万个标准箱（TEU）。
 
@@ -2108,11 +2144,11 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=1200&ssl=1&quality=75" alt="【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/3931e6b7f05bba6e983738bdf853113a.png?w=1200&ssl=1&quality=75" alt="【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/3931e6b7f05bba6e983738bdf853113a.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/9d17bb6a570afe1b37bc281d259f9e5c.jpg?w=1200&ssl=1&quality=75" alt="【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/9d17bb6a570afe1b37bc281d259f9e5c.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg?w=1200&ssl=1&quality=75" alt="【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南9日讯） 坐拥马六甲海峡黄金航道的雪兰莪巴生港口，凭借优越地理位置、亲商政策和高效率营运体系，不仅稳居我国最繁忙港口之列，更首次跻身全球十大最繁忙集装箱港口，为雪州乃至我国海事贸易写下历史性新篇章。
 
@@ -2186,7 +2222,7 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/c02e56f800030d62aa57795f815a99f3.jpg?w=1200&ssl=1&quality=75" alt="【专题：谁来清走废车？4/4】 废车处理“卡”法令 雪州促简化报废机制解困境"></div><p align="center"><em>【专题：谁来清走废车？4/4】 废车处理“卡”法令 雪州促简化报废机制解困境</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/52efab43d4d46b631e0108d7390f653d.jpg?w=1200&ssl=1&quality=75" alt="【专题：谁来清走废车？4/4】 废车处理“卡”法令 雪州促简化报废机制解困境"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/52efab43d4d46b631e0108d7390f653d.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南24日讯）雪兰莪州废车问题长期难解，地方政府虽接获大量投诉，却因执法权限模糊与报废程序繁琐，往往陷入“看到，动不了”的执行困境。
 
@@ -2246,9 +2282,9 @@ LCS改用土耳其Atmaca导弹 防长：须承担系统整合费用
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/b133cd06cb85bc1737e0021a33a4eb02.jpg?w=1200&ssl=1&quality=75" alt="【专题：谁来清走废车？3/4】报废车不用排长龙 线上注销更方便安全"></div><p align="center"><em>【专题：谁来清走废车？3/4】报废车不用排长龙 线上注销更方便安全</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/c4b820bf70ef498fc61d0745a7ba5dbd.jpg?w=1200&ssl=1&quality=75" alt="【专题：谁来清走废车？3/4】报废车不用排长龙 线上注销更方便安全"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/c4b820bf70ef498fc61d0745a7ba5dbd.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/b7755d5da5c6fa9515cfbc437e3a2812.jpg?w=1200&ssl=1&quality=75" alt="【专题：谁来清走废车？3/4】报废车不用排长龙 线上注销更方便安全"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/b7755d5da5c6fa9515cfbc437e3a2812.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南23日讯）许多车主以为报废旧车必须亲自前往陆路交通局（JPJ）柜台排长龙提交文件，手续繁琐又耗时，于是选择把旧车弃置路旁或公共停车位。然而，如今报废车辆其实只需10分钟，甚至可以在家中轻松完成。
 
@@ -2306,13 +2342,13 @@ Car Medic呼吁车主切勿将废车弃之不理，尤其报废程序目前已�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/874da4c8fa6238d98cddba9545050e15.jpg?w=1200&ssl=1&quality=75" alt="【专题：谁来清走废车？2/4】别让废车淹没城市 “废物变宝”的重生之路"></div><p align="center"><em>【专题：谁来清走废车？2/4】别让废车淹没城市 “废物变宝”的重生之路</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/28b36153af0da6b04ee4c373ae173d3e.jpg?w=1200&ssl=1&quality=75" alt="【专题：谁来清走废车？2/4】别让废车淹没城市 “废物变宝”的重生之路"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/28b36153af0da6b04ee4c373ae173d3e.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/dc61e6ba57b274fdc2bfb24b8361afc5.jpg?w=1200&ssl=1&quality=75" alt="【专题：谁来清走废车？2/4】别让废车淹没城市 “废物变宝”的重生之路"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/dc61e6ba57b274fdc2bfb24b8361afc5.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/cf5b7d9dbeac1cd0712fa6ee10896f9e.jpg?w=1200&ssl=1&quality=75" alt="【专题：谁来清走废车？2/4】别让废车淹没城市 “废物变宝”的重生之路"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/cf5b7d9dbeac1cd0712fa6ee10896f9e.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/4d9aac66a922d9d1cff3e78456ebcd9d.jpg?w=1200&ssl=1&quality=75" alt="【专题：谁来清走废车？2/4】别让废车淹没城市 “废物变宝”的重生之路"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/4d9aac66a922d9d1cff3e78456ebcd9d.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南23日讯）随着汽车数量逐年攀升，被遗弃的废车正悄然累积，成为影响环境卫生与市容管理的“隐形垃圾”。然而，在多数人眼中毫无价值的废车，其实蕴藏丰富的可回收资源，只要妥善处理也能“变废为宝”。
 
@@ -2378,9 +2414,9 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/b0d0dd20084dc31e2ee9d32080a99f53.png?w=1200&ssl=1&quality=75" alt="【专题：谁来清走废车？1/4】废车拖不动，塞爆车库！ 程序繁琐考验地方政府"></div><p align="center"><em>【专题：谁来清走废车？1/4】废车拖不动，塞爆车库！ 程序繁琐考验地方政府</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/d08b9bf83fe0a42304bb15fc10c64db7.png?w=1200&ssl=1&quality=75" alt="【专题：谁来清走废车？1/4】废车拖不动，塞爆车库！ 程序繁琐考验地方政府"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/d08b9bf83fe0a42304bb15fc10c64db7.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/c3bf7a83eb29a2cb943efd43cba26cb2.jpg?w=1200&ssl=1&quality=75" alt="【专题：谁来清走废车？1/4】废车拖不动，塞爆车库！ 程序繁琐考验地方政府"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/c3bf7a83eb29a2cb943efd43cba26cb2.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南22日讯）不少车主抱着“等一下”或“嫌麻烦”的心态，将损坏或报废车辆弃置路旁或公共停车位，令雪兰莪废车问题日益恶化。然而在执法权限受限、报废程序繁琐的情况下，地方政府申诉陷入“拖不动、处理不了”的困境，车库更长期塞满废车！
 
@@ -2462,7 +2498,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7c7641dfa6f38dff5073873ac0c54843.jpg?w=1200&ssl=1&quality=75" alt="【街头，不该是它唯一的家5/5】当收容所不再堪重负 市议员：制度与公众意识为关键"></div><p align="center"><em>【街头，不该是它唯一的家5/5】当收容所不再堪重负 市议员：制度与公众意识为关键</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/06/fea6ea90a4afd512c8b9bd50424dee33.jpg?w=1200&ssl=1&quality=75" alt="【街头，不该是它唯一的家5/5】当收容所不再堪重负 市议员：制度与公众意识为关键"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/06/fea6ea90a4afd512c8b9bd50424dee33.jpg?w=1200&ssl=1&quality=75"></div>
 
 流浪狗数量持续攀升，既威胁公共安全，也考验地方政府的治理能力。面对民众投诉与收容压力，各地市政府纷纷探索不同方案，但普遍面对资金不足、公众意识薄弱、执法困境的共同难题。
 
@@ -2532,9 +2568,9 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/04f68be50f0a63d82a85a2ab43fd457d.jpg?w=1200&ssl=1&quality=75" alt="【街头，不该是它唯一的家4/5】不是“抓了就算” 地方政府面对治理挑战"></div><p align="center"><em>【街头，不该是它唯一的家4/5】不是“抓了就算” 地方政府面对治理挑战</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/ab347da621ef1ddddc34044cdf29f25f.jpg?w=1200&ssl=1&quality=75" alt="【街头，不该是它唯一的家4/5】不是“抓了就算” 地方政府面对治理挑战"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/ab347da621ef1ddddc34044cdf29f25f.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/0b1013af8ab8f0b0fd5034a8edfe7165.jpg?w=1200&ssl=1&quality=75" alt="【街头，不该是它唯一的家4/5】不是“抓了就算” 地方政府面对治理挑战"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/0b1013af8ab8f0b0fd5034a8edfe7165.jpg?w=1200&ssl=1&quality=75"></div>
 
 猫狗是人类最好的朋友，但在街头，它们往往被视为威胁。从追逐路人到制造卫生问题，流浪动物数量的持续攀升，已成为地方政府与社会的共同挑战。
 
@@ -2620,7 +2656,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/437b956cd11ea9f5ee304b83f0874458.jpg?w=1200&ssl=1&quality=75" alt="【街头，不该是它唯一的家3/4】NGO：打破恶性循环 绝育、教育与政策才是出路"></div><p align="center"><em>【街头，不该是它唯一的家3/4】NGO：打破恶性循环 绝育、教育与政策才是出路</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/9b8b37c7448a968c753fa330289f5a11.jpg?w=1200&ssl=1&quality=75" alt="【街头，不该是它唯一的家3/4】NGO：打破恶性循环 绝育、教育与政策才是出路"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/9b8b37c7448a968c753fa330289f5a11.jpg?w=1200&ssl=1&quality=75"></div>
 
 流浪动物数量持续攀升，民众与政府皆头痛不已。长期站在“拯救浪浪”第一线的非政府组织（NGO）直言，无止境的捕捉与收容只是治标不治本。唯有人道方式——如绝育、领养、推动责任饲养文化，并辅以制度与政策支持，才能打破恶性循环。
 
@@ -2690,9 +2726,9 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/9b7fbd041bdfd1110fbe514b35f643f0.jpg?w=1200&ssl=1&quality=75" alt="【街头，不该是它唯一的家2/4】弃养与缺乏绝育酿流浪危机 专家倡推TNR人道治理"></div><p align="center"><em>【街头，不该是它唯一的家2/4】弃养与缺乏绝育酿流浪危机 专家倡推TNR人道治理</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/9051fbc3bdb821c148ba30d26051a6b9.jpg?w=1200&ssl=1&quality=75" alt="【街头，不该是它唯一的家2/4】弃养与缺乏绝育酿流浪危机 专家倡推TNR人道治理"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/9051fbc3bdb821c148ba30d26051a6b9.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/fd0ed2ee600a14bfb41dd81f6c764c12.jpg?w=1200&ssl=1&quality=75" alt="【街头，不该是它唯一的家2/4】弃养与缺乏绝育酿流浪危机 专家倡推TNR人道治理"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/fd0ed2ee600a14bfb41dd81f6c764c12.jpg?w=1200&ssl=1&quality=75"></div>
 
 街头的流浪猫狗，已成为我国城乡共同的“日常景象”。它们翻找垃圾、四处游荡，既引发“人狗冲突”，也反映出社会在宠物饲养、公共政策与教育上的不足。
 
@@ -2752,9 +2788,9 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/903f11c44d3482fdb5afd53ba1a374e9.jpg?w=1200&ssl=1&quality=75" alt="【街头，不该是它唯一的家1/4】流浪动物问题源头在人 饲主：养宠物是一辈子的责任"></div><p align="center"><em>【街头，不该是它唯一的家1/4】流浪动物问题源头在人 饲主：养宠物是一辈子的责任</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7b72bc6d86906efaec90fa54ff07069c.jpg?w=1200&ssl=1&quality=75" alt="【街头，不该是它唯一的家1/4】流浪动物问题源头在人 饲主：养宠物是一辈子的责任"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7b72bc6d86906efaec90fa54ff07069c.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/373c77dcba9a3c03635a86ae73dc0ba8.jpg?w=1200&ssl=1&quality=75" alt="【街头，不该是它唯一的家1/4】流浪动物问题源头在人 饲主：养宠物是一辈子的责任"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/373c77dcba9a3c03635a86ae73dc0ba8.jpg?w=1200&ssl=1&quality=75"></div>
 
 街头上的流浪猫狗“越生越多”，牠们以街为家，在垃圾堆中觅食、四处游荡，不仅引发“人狗冲突”，也折射出社会在宠物饲养、教育与公共政策上的缺口。而在这当中，饲主又应承担怎样的角色？
 
@@ -2822,11 +2858,11 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/b7f0e46b7c42cce1b898051edeae744b.jpg?w=1200&ssl=1&quality=75" alt="【专题2/2】LRT3要改变出行习惯 接驳系统成关键考验"></div><p align="center"><em>【专题2/2】LRT3要改变出行习惯 接驳系统成关键考验</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/c9b1422fe39462ed30d41cef0b6104dd.jpg?w=1200&ssl=1&quality=75" alt="【专题2/2】LRT3要改变出行习惯 接驳系统成关键考验"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/c9b1422fe39462ed30d41cef0b6104dd.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/12/b5064586c6e7a86ffc060aefa8cdce72.jpg?w=1200&ssl=1&quality=75" alt="【专题2/2】LRT3要改变出行习惯 接驳系统成关键考验"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/12/b5064586c6e7a86ffc060aefa8cdce72.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/02/f68720a60f045df6270cbc4c35809a14.jpg?w=1200&ssl=1&quality=75" alt="【专题2/2】LRT3要改变出行习惯 接驳系统成关键考验"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/02/f68720a60f045df6270cbc4c35809a14.jpg?w=1200&ssl=1&quality=75"></div>
 
 轻快铁第三干线（LRT3）预计在今年底通车，将成为巴生与莎阿南居民的重要交通动脉。然而，它并非“八爪鱼”，无法伸展至每个社区。要让大众真正把它当作首选代步工具，完善的接驳系统才是成败关键。
 
@@ -2910,13 +2946,13 @@ LRT3不仅是一条交通线，更是一条复兴线。对居民，它意味着�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/97cd07f4876aef3a7628597fb9855254.jpg?w=1200&ssl=1&quality=75" alt="【专题1/2】LRT3，盼点亮巴生老区未来！"></div><p align="center"><em>【专题1/2】LRT3，盼点亮巴生老区未来！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/91b086588ee48afbd341d994c69fb3fc.jpg?w=1200&ssl=1&quality=75" alt="【专题1/2】LRT3，盼点亮巴生老区未来！"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/91b086588ee48afbd341d994c69fb3fc.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/e93bb9da468b767500bc303545e735a6.jpg?w=1200&ssl=1&quality=75" alt="【专题1/2】LRT3，盼点亮巴生老区未来！"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/e93bb9da468b767500bc303545e735a6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/96b2b243039e856892b8f5c87c175972.jpg?w=1200&ssl=1&quality=75" alt="【专题1/2】LRT3，盼点亮巴生老区未来！"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/96b2b243039e856892b8f5c87c175972.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/eeedb7f4670d6f6c898fe34f5c027fff.jpg?w=1200&ssl=1&quality=75" alt="【专题1/2】LRT3，盼点亮巴生老区未来！"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/eeedb7f4670d6f6c898fe34f5c027fff.jpg?w=1200&ssl=1&quality=75"></div>
 
 随着轻快铁第三干线（LRT3）预计在今年底通车，沿线多个发展停滞、日渐没落的老城区正迎来新的契机。贯穿巴生谷西部的这条轨道，不仅缩短各地之间的距离，也将为旧区注入久违的人潮与商机，被寄望成为推动地方经济与旅游发展的新引擎。
 
@@ -3000,9 +3036,9 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/227e72871839db111b6a6c69620daaa3.jpg?w=1200&ssl=1&quality=75" alt="【婚育渐远.人口新局专题】结婚、生子还是自由？年轻家庭说出真心话"></div><p align="center"><em>【婚育渐远.人口新局专题】结婚、生子还是自由？年轻家庭说出真心话</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/258255a55a615b492ca77d3af1fe5cb5.jpg?w=1200&ssl=1&quality=75" alt="【婚育渐远.人口新局专题】结婚、生子还是自由？年轻家庭说出真心话"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/258255a55a615b492ca77d3af1fe5cb5.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2020/06/2488faaab5ce3b68f616e865864e66e5.jpg?w=1200&ssl=1&quality=75" alt="【婚育渐远.人口新局专题】结婚、生子还是自由？年轻家庭说出真心话"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2020/06/2488faaab5ce3b68f616e865864e66e5.jpg?w=1200&ssl=1&quality=75"></div>
 
 配合马来西亚日，《雪兰莪媒体》特别推出 《婚育渐远，人口新局》系列专题，从多个层面剖析马来西亚人口结构变化。一连五天的报道，将带你走进数字背后的故事，听见家庭与国家人口变化所带来的局面和挑战。
 
@@ -3090,9 +3126,9 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/ae294cc615ce29eacd13886509683dc9.png?w=1200&ssl=1&quality=75" alt="【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数"></div><p align="center"><em>【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/f81e42772bdf35624dbcf19ae5f74b78.png?w=1200&ssl=1&quality=75" alt="【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/f81e42772bdf35624dbcf19ae5f74b78.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/1e3c62cfabedccdbac29d78745dbf5b3.png?w=1200&ssl=1&quality=75" alt="【婚育渐远.人口新局专题】推奖励金鼓励提升生育率 乡团苦喊：申请者屈指可数"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/1e3c62cfabedccdbac29d78745dbf5b3.png?w=1200&ssl=1&quality=75"></div>
 
 配合马来西亚日，《雪兰莪媒体》特别推出 《婚育渐远，人口新局》系列专题，从多个层面剖析马来西亚人口结构变化。一连五天的报道，将带你走进数字背后的故事，听见家庭与国家人口变化所带来的局面和挑战。
 
@@ -3148,7 +3184,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/9940f5536b4b65ec8d29fe066a02256b.png?w=1200&ssl=1&quality=75" alt="【婚育渐远.人口新局专题】人口变迁重塑政治版图 学者：跨族群议题将成核心"></div><p align="center"><em>【婚育渐远.人口新局专题】人口变迁重塑政治版图 学者：跨族群议题将成核心</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/b5baddd22f1973627e2ea8f00fd4150a.jpg?w=1200&ssl=1&quality=75" alt="【婚育渐远.人口新局专题】人口变迁重塑政治版图 学者：跨族群议题将成核心"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/b5baddd22f1973627e2ea8f00fd4150a.jpg?w=1200&ssl=1&quality=75"></div>
 
 配合马来西亚日，《雪兰莪媒体》特别推出 《婚育渐远，人口新局》系列专题，从多个层面剖析马来西亚人口结构变化。一连五天的报道，将带你走进数字背后的故事，听见家庭与国家人口变化所带来的局面和挑战。
 
@@ -3204,13 +3240,13 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/8992edbbdbaa5136517326ad41a18832.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div><p align="center"><em>【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6a5bb94da394951aa508fcf0b967e745.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6a5bb94da394951aa508fcf0b967e745.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/9fa35542b2034e260fd4cc777dcd7e8d.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/9fa35542b2034e260fd4cc777dcd7e8d.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/e1e4b761d95805f07599e46e4af9bdf9.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/e1e4b761d95805f07599e46e4af9bdf9.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/d30263ee078e04f030fa1dab06833d7a.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/d30263ee078e04f030fa1dab06833d7a.jpg?w=1200&ssl=1&quality=75"></div>
 
 加影（Kajang），这座雪兰莪的小城，融合了传统与现代的独特韵味。老街店屋与庙宇钟声，诉说着百年历史；街头的沙爹香气与茶室的喧哗，则承载着一代又一代人的味觉记忆。这里既有壁画与文物馆点缀的文化底蕴，也有湖畔公园与咖啡馆带来的惬意时光。走进加影，像是翻开一本细腻的故事集，页页都写满温情与烟火气。
 
@@ -3284,7 +3320,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/02d73d92fa946c71a8f2acabaf9c6690.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/10837f9fd44e5e7ba59ece23441dbb3b.png?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/10837f9fd44e5e7ba59ece23441dbb3b.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/aa5c6e7e7bfc9f357dbab7bddb75f590.webp?w=1200&ssl=1&quality=75" alt="金店劫案掠走28万财物 3嫌犯落网延扣5天"></div><p align="center"><em>金店劫案掠走28万财物 3嫌犯落网延扣5天</em></p>
 
@@ -3302,11 +3338,11 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/0725-17.jpg?w=1200&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/0727-03-500x339.jpg?w=1200&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/0727-03-500x339.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/0727-02-500x364.jpg?w=1200&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/0727-02-500x364.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/0727-04-500x332.jpg?w=1200&ssl=1&quality=75" alt="雪州旅游展惊喜连连 民众游客争相探索隐藏景点"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/0727-04-500x332.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡27日讯）2025年雪州旅游展惊喜连连，重点推介各大热门旅游景点与超值配套，吸引国内外游客踊跃参与，纷纷称赞展会资讯齐全，并考虑将雪州列为下一站旅游目的地！
 
@@ -3346,7 +3382,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/0718-04.jpg?w=1200&ssl=1&quality=75" alt="鼓浪屿号停靠巴生港口 雪州旅游业迎新契机"></div><p align="center"><em>鼓浪屿号停靠巴生港口 雪州旅游业迎新契机</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/05/0509-05.jpg?w=1200&ssl=1&quality=75" alt="鼓浪屿号停靠巴生港口 雪州旅游业迎新契机"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/05/0509-05.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡17日讯）来自中国的豪华邮轮“鼓浪屿号”（Piano Land）将于今年第四季度在马来西亚雪兰莪州巴生港口邮轮码头（PKCT）定期停靠或作为母港（home port），预计将为州內旅游业注入新元素和带来新的增长点！
 
@@ -3386,13 +3422,13 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/tourism-selangor_03.jpg?w=1200&ssl=1&quality=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/05/0509-05.jpg?w=1200&ssl=1&quality=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/05/0509-05.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/04/2d521f7b-1eeb-45c8-b21d-973edccb96ea.jpeg?w=1200&ssl=1&quality=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/04/2d521f7b-1eeb-45c8-b21d-973edccb96ea.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/MAHMERI-1-scaled-e1691635151829-760x570.jpg-500x375.webp?w=1200&ssl=1&quality=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/MAHMERI-1-scaled-e1691635151829-760x570.jpg-500x375.webp?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/tourism-selangor_02.jpg?w=1200&ssl=1&quality=75" alt="首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/tourism-selangor_02.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南12日讯）雪兰莪州首个“社区导览员计划”全面动起来！首批50名导览员，包括6名华裔导览员，已经在瓜拉雪兰莪及沙白安南县区上岗说好故事，让来自国内外的游客深入体验当地文化与风情。
 
@@ -3454,9 +3490,9 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/12/S_TOURISMRAWANG-24-600x400-1.jpg?w=1200&ssl=1&quality=75" alt="雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！"></div><p align="center"><em>雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/tourism-selangor_04-1.jpg?w=1200&ssl=1&quality=75" alt="雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/tourism-selangor_04-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/02/tourism02.webp?w=1200&ssl=1&quality=75" alt="雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/02/tourism02.webp?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南11日讯）2025年已迈入第三季度，雪兰莪旅游局（Tourism Selangor）继上半年专注于海外宣传后，下半年将集中火力拓展国内市场，积极参与各类旅游展及宣传活动，势必为“雪州旅游年”冲刺佳绩，力求交出最亮眼的成绩单！
 
@@ -3500,31 +3536,31 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/33.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/21-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/21-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/17-500x338.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/17-500x338.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/30-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/30-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/41-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/41-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/40-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/40-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/54-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/54-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/57-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/57-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/51-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/51-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/4-1-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/4-1-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/11-1-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/11-1-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/23-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/23-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/39-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/39-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/46-500x333.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/46-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
 距离吉隆坡市中心约二十公里的安邦（Ampang），拥有百年老街这一珍贵文化瑰宝。这里早期大批华人南迁拓荒，挥洒汗水筑起家园，因此被誉为“吉隆坡开埠的火车头”。
 
@@ -3622,9 +3658,9 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/02/padi-sekinchan-1024x683.jpg.webp?w=1200&ssl=1&quality=75" alt="捍卫荣誉再添雪州魅力！ 旅游局奋力前行吸引游客"></div><p align="center"><em>捍卫荣誉再添雪州魅力！ 旅游局奋力前行吸引游客</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/tourism-selangor_01-.jpg?w=1200&ssl=1&quality=75" alt="捍卫荣誉再添雪州魅力！ 旅游局奋力前行吸引游客"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/tourism-selangor_01-.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/tourism-selangor_04-1.jpg?w=1200&ssl=1&quality=75" alt="捍卫荣誉再添雪州魅力！ 旅游局奋力前行吸引游客"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/tourism-selangor_04-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南21日讯）雪兰莪州在国内旅游继续保持领头羊的地位，2024年本地游客人数达到3450万人次，雪州旅游局势必前进捉紧机会，以在今年下半年继续冲刺！
 
@@ -3670,23 +3706,23 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7992.jpg?w=1200&ssl=1&quality=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div><p align="center"><em>穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7946-500x333.jpg?w=1200&ssl=1&quality=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7946-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7949-500x333.jpg?w=1200&ssl=1&quality=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7949-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7950-500x333.jpg?w=1200&ssl=1&quality=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7950-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7957-500x333.jpg?w=1200&ssl=1&quality=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7957-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7958-500x333.jpg?w=1200&ssl=1&quality=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7958-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7960-500x333.jpg?w=1200&ssl=1&quality=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7960-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7978-500x333.jpg?w=1200&ssl=1&quality=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7978-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7981-500x333.jpg?w=1200&ssl=1&quality=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7981-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7973-500x333.jpg?w=1200&ssl=1&quality=75" alt="穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7973-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
 在高楼林立、繁华热闹的八打灵再也，有一个同样热闹却别具文化底蕴的地方——双溪威新村！
 
@@ -3754,7 +3790,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/001.jpg?w=1200&ssl=1&quality=75" alt="假期去哪儿？雪邦12必玩打卡点 等你来嗨翻！"></div><p align="center"><em>假期去哪儿？雪邦12必玩打卡点 等你来嗨翻！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/Farm-Fresh-@-UPM-500x333.jpg?w=1200&ssl=1&quality=75" alt="假期去哪儿？雪邦12必玩打卡点 等你来嗨翻！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/Farm-Fresh-@-UPM-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
 坐落在雪州南部的雪邦完美融合了迷人的自然风光、现代气息和丰富的文化遗产，是州内旅游宣传活动中最全方位、最值得一游的地区之一。
 
@@ -3814,9 +3850,9 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/04/P-MATTA-9.jpg.webp?w=1200&ssl=1&quality=75" alt="逾10万人到访雪旅游局展位 创130万销售额打响雪州旅游年"></div><p align="center"><em>逾10万人到访雪旅游局展位 创130万销售额打响雪州旅游年</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/02/Chua-Yee-Ling01.webp?w=1200&ssl=1&quality=75" alt="逾10万人到访雪旅游局展位 创130万销售额打响雪州旅游年"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/02/Chua-Yee-Ling01.webp?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/04/P-MATTA-5-768x512.jpg.webp?w=1200&ssl=1&quality=75" alt="逾10万人到访雪旅游局展位 创130万销售额打响雪州旅游年"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/04/P-MATTA-5-768x512.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南25日讯）雪兰莪旅游局（Tourism Selangor）在第56届马来西亚国际旅游展（MATTA Fair）设展，吸引超过10万名民众到访，销售额更是创下130万令吉，为2025雪州旅游年取得好开始！
 
@@ -3864,35 +3900,35 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_09.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div><p align="center"><em>【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_01.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_01.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_02.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_02.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_04.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_04.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_05.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_05.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_06.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_06.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_07.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_07.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_10.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_10.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_11.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_11.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_13.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_13.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_16.jpeg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_16.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_17.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_17.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_18.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_18.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_20.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_20.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_19.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_19.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_21.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_21.jpg?w=1200&ssl=1&quality=75"></div>
 
 若想远离都市的喧嚣，体验不同于生态与农业旅游的独特氛围，不妨前往巴生班达马兰（Pandamaran）。在这里，你将体验到与城市截然不同的多元文化氛围，感受浓厚的人情味。
 
@@ -3984,7 +4020,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/10837f9fd44e5e7ba59ece23441dbb3b.png?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div><p align="center"><em>【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/8992edbbdbaa5136517326ad41a18832.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/8992edbbdbaa5136517326ad41a18832.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/158aed55b7f9f540ba66688067d31702.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】新古毛：走进英殖民风小镇"></div><p align="center"><em>【吃喝玩乐在雪州】新古毛：走进英殖民风小镇</em></p>
 
@@ -4000,55 +4036,55 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_22.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div><p align="center"><em>【灵蛇献瑞】新春好去处，雪州玩翻天！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_01.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_01.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_02.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_02.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_03.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_03.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_04.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_04.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_05.jpeg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_05.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_06.jpeg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_06.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_07.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_07.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_08.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_08.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_09.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_09.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_10.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_10.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_11.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_11.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_12.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_12.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_13.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_13.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_14.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_14.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_15.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_15.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_16.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_16.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_17.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_17.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_18.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_18.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_19.jpeg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_19.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_20.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_20.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_21.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_21.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_23.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_23.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_24.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_24.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_25.jpeg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_25.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_26.jpg?w=1200&ssl=1&quality=75" alt="【灵蛇献瑞】新春好去处，雪州玩翻天！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_26.jpg?w=1200&ssl=1&quality=75"></div>
 
 雪州集新村文化、主题公园和神庙特色于一体，是新春出游的理想选择。传统华人新村的美食、渔村的风光、各种乐趣十足的主题乐园，都充满年味。
 
@@ -4168,9 +4204,9 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/thumbnail_4.jpg?w=1200&ssl=1&quality=75" alt="仁嘉隆幸福村.特色庙寺闻名 雪南部走廊重要吸睛元素"></div><p align="center"><em>仁嘉隆幸福村.特色庙寺闻名 雪南部走廊重要吸睛元素</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/thumbnail_11.jpg?w=1200&ssl=1&quality=75" alt="仁嘉隆幸福村.特色庙寺闻名 雪南部走廊重要吸睛元素"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/thumbnail_11.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/thumbnail_6.jpg?w=1200&ssl=1&quality=75" alt="仁嘉隆幸福村.特色庙寺闻名 雪南部走廊重要吸睛元素"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/thumbnail_6.jpg?w=1200&ssl=1&quality=75"></div>
 
 （仁嘉隆19日讯）雪兰莪地方政府和旅游行政议员拿督黄瑞林表示，仁嘉隆新村除了以“幸福村”闻名外，也拥有万寿宫和东禅寺等庙宇，其特殊吸睛元素绝对可以打造成为雪州南部走廊的重要旅游景点。
 
@@ -4214,9 +4250,9 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/thumbnail_2-1.jpg?w=1200&ssl=1&quality=75" alt="仁嘉隆幸福村新春庆典隆重引爆 拱门率先亮灯打响新春首炮"></div><p align="center"><em>仁嘉隆幸福村新春庆典隆重引爆 拱门率先亮灯打响新春首炮</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/thumbnail_1.jpg?w=1200&ssl=1&quality=75" alt="仁嘉隆幸福村新春庆典隆重引爆 拱门率先亮灯打响新春首炮"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/thumbnail_1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/thumbnail_16.jpg?w=1200&ssl=1&quality=75" alt="仁嘉隆幸福村新春庆典隆重引爆 拱门率先亮灯打响新春首炮"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/thumbnail_16.jpg?w=1200&ssl=1&quality=75"></div>
 
 （仁嘉隆19日讯）随着农历新年跫音渐进，幸福满满和年味十足的雪兰莪仁嘉隆新村，昨晚迎来“四合一新春嘉年华”，打响新春第一炮！
 
@@ -4254,9 +4290,9 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/12/1215-14.jpg?w=1200&ssl=1&quality=75" alt="雪州北部走廊瞄准百万游客 黄瑞林：生态旅游潜力无限"></div><p align="center"><em>雪州北部走廊瞄准百万游客 黄瑞林：生态旅游潜力无限</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/12/1215-05.jpg?w=1200&ssl=1&quality=75" alt="雪州北部走廊瞄准百万游客 黄瑞林：生态旅游潜力无限"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/12/1215-05.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/12/sekinchan08.webp?w=1200&ssl=1&quality=75" alt="雪州北部走廊瞄准百万游客 黄瑞林：生态旅游潜力无限"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/12/sekinchan08.webp?w=1200&ssl=1&quality=75"></div>
 
 （沙白安南15日讯）2025年雪州旅游年放眼吸引超过100万本地和外国游客游览雪兰莪北部走廊，以体验截然不同的生态旅游风貌。
 
@@ -4300,41 +4336,41 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/%E4%B8%BB%E5%9B%BE.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div><p align="center"><em>『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-15.jpeg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-15.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-13.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-13.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-18.jpeg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-18.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-16.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-16.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-22.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-22.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-20.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-20.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-19.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-19.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-23.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-23.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-25.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-25.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/S_TOURISMRAWANG-24.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/S_TOURISMRAWANG-24.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-1.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-2.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-4.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-5.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-5.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-9.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-9.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-7.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-7.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-12-e1730780965897.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-12-e1730780965897.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-10.jpeg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-10.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南5日讯）万挠（Rawang），这座位于雪兰莪州北部的小镇，以其壮丽的自然景观和丰富的美食闻名，成为游客打卡与寻觅美食的热门地点。
 
@@ -4418,7 +4454,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/10837f9fd44e5e7ba59ece23441dbb3b.png?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div><p align="center"><em>【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/8992edbbdbaa5136517326ad41a18832.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/8992edbbdbaa5136517326ad41a18832.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/158aed55b7f9f540ba66688067d31702.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】新古毛：走进英殖民风小镇"></div><p align="center"><em>【吃喝玩乐在雪州】新古毛：走进英殖民风小镇</em></p>
 
@@ -4434,41 +4470,41 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_02.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div><p align="center"><em>『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_05.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_05.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_06.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_06.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_08.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_08.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_09.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_09.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_10.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_10.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_12.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_12.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_15.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_15.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_14.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_14.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_16.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_16.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_17.jpeg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_17.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_18.jpeg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_18.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_22.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_22.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_23.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_23.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_25.jpeg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_25.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_28.jpeg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_28.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_29.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_29.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_30.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_30.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_32.jpg?w=1200&ssl=1&quality=75" alt="『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_32.jpg?w=1200&ssl=1&quality=75"></div>
 
 想找个好玩、好吃、还能趴趴走的地方？那就来沙登吧！这个兼具传统与现代魅力的小镇，是雪兰莪规模最大的华人新村，绝对是一日游的理想去处。
 
@@ -4558,7 +4594,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/10837f9fd44e5e7ba59ece23441dbb3b.png?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div><p align="center"><em>【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/8992edbbdbaa5136517326ad41a18832.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/8992edbbdbaa5136517326ad41a18832.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/158aed55b7f9f540ba66688067d31702.jpg?w=1200&ssl=1&quality=75" alt="【吃喝玩乐在雪州】新古毛：走进英殖民风小镇"></div><p align="center"><em>【吃喝玩乐在雪州】新古毛：走进英殖民风小镇</em></p>
 
@@ -4574,7 +4610,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/1004-04.jpg?w=1200&ssl=1&quality=75" alt="配合2025旅游年办嘉年华 雪州展示美食和文化魅力"></div><p align="center"><em>配合2025旅游年办嘉年华 雪州展示美食和文化魅力</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/Yb-Borhan-01.jpg?w=1200&ssl=1&quality=75" alt="配合2025旅游年办嘉年华 雪州展示美食和文化魅力"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/Yb-Borhan-01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南4日讯）州政府配合2025年雪兰莪旅游年将在9个县区巡回举办嘉年华，以展示雪州传统美食和文化表演，吸引更多海内外游客前来探索雪州魅力。
 
@@ -4616,11 +4652,11 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/0930-10.jpg?w=1200&ssl=1&quality=75" alt="2025雪州旅游年蓄势待发 12月推介吉祥物.旅游日历"></div><p align="center"><em>2025雪州旅游年蓄势待发 12月推介吉祥物.旅游日历</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2020/06/Tourism-Selangor.jpg?w=1200&ssl=1&quality=75" alt="2025雪州旅游年蓄势待发 12月推介吉祥物.旅游日历"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2020/06/Tourism-Selangor.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/KKB01.jpg?w=1200&ssl=1&quality=75" alt="2025雪州旅游年蓄势待发 12月推介吉祥物.旅游日历"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/KKB01.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/0915-08-1.jpg?w=1200&ssl=1&quality=75" alt="2025雪州旅游年蓄势待发 12月推介吉祥物.旅游日历"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/0915-08-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南30日讯）雪兰莪旅游局集中火力推广即将到来的2025雪兰莪旅游年，并计划于12月推出吉祥物和主题曲！
 
@@ -4678,7 +4714,7 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/0915-08-1.jpg?w=1200&ssl=1&quality=75" alt="学校假期遇上公假连假 欢迎游客玩转瓜雪！"></div><p align="center"><em>学校假期遇上公假连假 欢迎游客玩转瓜雪！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/0915-06-1.jpg?w=1200&ssl=1&quality=75" alt="学校假期遇上公假连假 欢迎游客玩转瓜雪！"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/0915-06-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南15日讯）适逢学校假期遇上公共假期连假，瓜拉雪兰莪市议会（MPKS）欢迎游客们一起来玩转瓜雪，探索不一样的旅游体验！
 
@@ -4718,13 +4754,13 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/48e9ea5c3a313c3a7aab55d23c1f1f7b.png?w=1200&ssl=1&quality=75" alt="【新村志】双溪威新村：都市角落的人情味"></div><p align="center"><em>【新村志】双溪威新村：都市角落的人情味</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/86d8e25f516ae6e573df95537e51b809.png?w=1200&ssl=1&quality=75" alt="【新村志】双溪威新村：都市角落的人情味"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/86d8e25f516ae6e573df95537e51b809.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/871faefcafd6ab42200c3fac354e7376.png?w=1200&ssl=1&quality=75" alt="【新村志】双溪威新村：都市角落的人情味"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/871faefcafd6ab42200c3fac354e7376.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/db1ef3cdec35f3a8096060da5a8008e3.png?w=1200&ssl=1&quality=75" alt="【新村志】双溪威新村：都市角落的人情味"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/db1ef3cdec35f3a8096060da5a8008e3.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/b2e13ff6a2c88c75e27cccbe38d42371.png?w=1200&ssl=1&quality=75" alt="【新村志】双溪威新村：都市角落的人情味"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/b2e13ff6a2c88c75e27cccbe38d42371.png?w=1200&ssl=1&quality=75"></div>
 
 在八打灵再也的摩天大楼与车流之间，竟有一隅保留乡土记忆的新村——双溪威新村。毗邻繁忙的联邦大道，它既承载着城市化进程的变迁，也延续着质朴的人情味与历史痕迹。
 
@@ -4826,11 +4862,11 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/7102f2d9fed9f0d46fa427081849f786.jpg?w=1200&ssl=1&quality=75" alt="从蚶田到景点 双溪由渔村华丽转身 【2/2】"></div><p align="center"><em>从蚶田到景点 双溪由渔村华丽转身 【2/2】</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/d5cedd027c0a2367129a1c4fb70d241b.jpg?w=1200&ssl=1&quality=75" alt="从蚶田到景点 双溪由渔村华丽转身 【2/2】"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/d5cedd027c0a2367129a1c4fb70d241b.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/8baf8764f81a66b8cf85435141fe4432.jpg?w=1200&ssl=1&quality=75" alt="从蚶田到景点 双溪由渔村华丽转身 【2/2】"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/8baf8764f81a66b8cf85435141fe4432.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/bd30e8edf8265d50236f1d1b8d986262.jpg?w=1200&ssl=1&quality=75" alt="从蚶田到景点 双溪由渔村华丽转身 【2/2】"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/bd30e8edf8265d50236f1d1b8d986262.jpg?w=1200&ssl=1&quality=75"></div>
 
 当上天关上了双溪由渔村“养蚶业”的那扇门，让曾经繁盛一时的产业走向夕阳，却也同时为这座渔村的“旅游业”打开了一扇窗。
 
@@ -4886,13 +4922,13 @@ Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/36bce4a6b06e354bd0237db632bc7fba.jpg?w=1200&ssl=1&quality=75" alt="百年蚶村 听双溪由潮起潮落【1/2】"></div><p align="center"><em>百年蚶村 听双溪由潮起潮落【1/2】</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/f62b09ff964ee8399919cb3e6eec7d02.jpg?w=1200&ssl=1&quality=75" alt="百年蚶村 听双溪由潮起潮落【1/2】"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/f62b09ff964ee8399919cb3e6eec7d02.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/7102f2d9fed9f0d46fa427081849f786.jpg?w=1200&ssl=1&quality=75" alt="百年蚶村 听双溪由潮起潮落【1/2】"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/7102f2d9fed9f0d46fa427081849f786.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/5efc42a5026bf7d05dbad61798b3c1c0.jpg?w=1200&ssl=1&quality=75" alt="百年蚶村 听双溪由潮起潮落【1/2】"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/5efc42a5026bf7d05dbad61798b3c1c0.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/871daa1fe665d4e7b6edf50bff182a26.jpg?w=1200&ssl=1&quality=75" alt="百年蚶村 听双溪由潮起潮落【1/2】"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/871daa1fe665d4e7b6edf50bff182a26.jpg?w=1200&ssl=1&quality=75"></div>
 
 提到百年渔村，以鲜蚶闻名全马的双溪由渔村不可不提。这座位于瓜拉雪兰莪县的渔村，历史可追溯至1888年，早年以养蚶业闻名全国。
 
@@ -4956,19 +4992,19 @@ Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶
 
 <div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-09.04.23.jpeg?w=1200&ssl=1&quality=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div><p align="center"><em>【新村志】从迁徙到扎根 千百家村的半世纪故事</em></p>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/Pic-3-1-500x333.jpg?w=1200&ssl=1&quality=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/Pic-3-1-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-09.04.23-1-500x375.jpeg?w=1200&ssl=1&quality=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-09.04.23-1-500x375.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/Pic-2-2-500x333.jpg?w=1200&ssl=1&quality=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/Pic-2-2-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/Pic-6-1-500x333.jpg?w=1200&ssl=1&quality=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/Pic-6-1-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/Pic-7-1-500x333.jpg?w=1200&ssl=1&quality=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/Pic-7-1-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-09.04.24-500x375.jpeg?w=1200&ssl=1&quality=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-09.04.24-500x375.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/HFT_1572-2-500x333.jpg?w=1200&ssl=1&quality=75" alt="【新村志】从迁徙到扎根 千百家村的半世纪故事"></div>
+<div align="center"><img src="https://i3.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/HFT_1572-2-500x333.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南21日讯）雪兰莪州千百家村（Kampung Chempaka），不仅是数千户家庭落地生根的见证，更是一段关于迁徙、适应与团结的集体记忆。
 

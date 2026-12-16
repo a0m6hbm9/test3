@@ -666,13 +666,13 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--JezxBnRh--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE01H2_dogs_final_png?w=1200&ssl=1&quality=75" alt="Composite graphic"></div><p align="center"><em>Composite graphic</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--x2wqlFiY--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=1200&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--onMhUdY9--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4N788F4_image_crop_85903?w=1200&ssl=1&quality=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3081160
 
@@ -856,7 +856,7 @@ Supplied / Police Supplied / Police
 
 Turner表示，警方正竭尽全力争取最好结果，但恶劣的天气状况对河流沿岸的搜索工作造成了困难。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--e_p23jFn--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JDN2VJ_935467454_1449726133814555_1915668367339199988_n_jpg?w=1200&ssl=1&quality=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--e_p23jFn--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JDN2VJ_935467454_1449726133814555_1915668367339199988_n_jpg?w=1200&ssl=1&quality=75"></div>
 
 他还对参与此次搜救行动的志愿者表示感谢。
 
@@ -964,7 +964,7 @@ Caption: 失踪老人Junlin Zhou。 Photo credit: Supplied
 
 警方在上周日表示，他们对于这名失踪老人的境遇表示担忧。
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--e_p23jFn--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JDN2VJ_935467454_1449726133814555_1915668367339199988_n_jpg?w=1200&ssl=1&quality=75" alt="Volunteers have come out in force to support the Police Search and Rescue operation currently running in the Castle Hill area looking for missing man Junlin. The search is entering its fourth day, and Police have grave concerns for the missing fisherman but still hold out hope for his safe return. A helicopter was contracted to search an area of interest today while specialised canyon teams scoured the more complicated water courses and expert kayakers paddled the heavy flow streams. Land-based search teams along with dogs continued to push into dense scrub and low flow streams looking for signs of Junlin. The search will continue tomorrow with drone teams assisting the management team to aerially clear some difficult terrain. We continue to appeal for information around Junlin’s disappearance. If you have any information that can help locate Junlin, such as CCTV, any sightings of him or his orange Toyota Hilux in the area around 28 November, please contact Police on 105. Please reference file number 261208/9"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--e_p23jFn--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JDN2VJ_935467454_1449726133814555_1915668367339199988_n_jpg?w=1200&ssl=1&quality=75"></div>
 
 Supplied / Police
 
@@ -980,7 +980,7 @@ Supplied / Police
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--1NqkOoMk--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KJELZQ_DPA_Land_Base_Fishing_Workshop_for_Asian_Community_1_jpg?w=1200&ssl=1&quality=75" alt="Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand."></div><p align="center"><em>Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand.</em></p>
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=1200&ssl=1&quality=75" alt="66-year-old fisherman, Junlin Zhou"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--7rZ-lUZV--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDP2W4_Junlin_png?w=1200&ssl=1&quality=75"></div>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese/3203482
 
@@ -1730,13 +1730,13 @@ RNZ已向外交部求证该案中是否有身在澳大利亚或新西兰本土�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--JezxBnRh--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE01H2_dogs_final_png?w=1200&ssl=1&quality=75" alt="Composite graphic"></div><p align="center"><em>Composite graphic</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--x2wqlFiY--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=1200&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--onMhUdY9--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4N788F4_image_crop_85903?w=1200&ssl=1&quality=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3114760
 
@@ -2284,13 +2284,13 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--JezxBnRh--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE01H2_dogs_final_png?w=1200&ssl=1&quality=75" alt="Composite graphic"></div><p align="center"><em>Composite graphic</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--x2wqlFiY--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=1200&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--onMhUdY9--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4N788F4_image_crop_85903?w=1200&ssl=1&quality=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3067742
 
@@ -2394,13 +2394,13 @@ Link: https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/4MAX985_copyright_image_262909?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--JezxBnRh--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE01H2_dogs_final_png?w=1200&ssl=1&quality=75" alt="Composite graphic"></div><p align="center"><em>Composite graphic</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--x2wqlFiY--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=1200&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--onMhUdY9--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4N788F4_image_crop_85903?w=1200&ssl=1&quality=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2981881
 
@@ -2550,13 +2550,13 @@ Wong表示，自己在竞选期间与多个华人团体进行过接触，以深�
 
 "在我呼吁构建一个更具包容性、生产力和可持续性的经济体系--让所有人都能从中受益--的过程中，这些都将是我重点考量的事项。"Wong说，"更重要的是，我将倡导多元文化与多元视角所带来的益处--正是这些元素构成了现代新西兰。我相信，这是我们国家最伟大的优势之一。"
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--JezxBnRh--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE01H2_dogs_final_png?w=1200&ssl=1&quality=75" alt="Composite graphic"></div><p align="center"><em>Composite graphic</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--x2wqlFiY--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=1200&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--onMhUdY9--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4N788F4_image_crop_85903?w=1200&ssl=1&quality=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/3006322
 
@@ -2642,13 +2642,13 @@ Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--JezxBnRh--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE01H2_dogs_final_png?w=1200&ssl=1&quality=75" alt="Composite graphic"></div><p align="center"><em>Composite graphic</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--x2wqlFiY--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=1200&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--onMhUdY9--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4N788F4_image_crop_85903?w=1200&ssl=1&quality=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2979416
 
@@ -2762,13 +2762,13 @@ Luxon热衷于公共部门改革，并且不太可能遭到优先党的反对（
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--JezxBnRh--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE01H2_dogs_final_png?w=1200&ssl=1&quality=75" alt="Composite graphic"></div><p align="center"><em>Composite graphic</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--x2wqlFiY--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=1200&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--onMhUdY9--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4N788F4_image_crop_85903?w=1200&ssl=1&quality=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2941576
 
@@ -2832,13 +2832,13 @@ Luxon办公室表示，总理有意将相关职务交由现任其他部长担任
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--JezxBnRh--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE01H2_dogs_final_png?w=1200&ssl=1&quality=75" alt="Composite graphic"></div><p align="center"><em>Composite graphic</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--x2wqlFiY--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=1200&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--onMhUdY9--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4N788F4_image_crop_85903?w=1200&ssl=1&quality=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2922848
 
@@ -2998,13 +2998,13 @@ RNZ进一步解释称："RNZ提议不再继续提供常规的新闻报道翻译�
 
 您对我们的翻译满意吗？如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--JezxBnRh--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE01H2_dogs_final_png?w=1200&ssl=1&quality=75" alt="Composite graphic"></div><p align="center"><em>Composite graphic</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--x2wqlFiY--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=1200&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--onMhUdY9--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4N788F4_image_crop_85903?w=1200&ssl=1&quality=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2816188%2Frnz-asia
 
@@ -3184,13 +3184,13 @@ RNZ / Samuel Rillstone
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--JezxBnRh--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE01H2_dogs_final_png?w=1200&ssl=1&quality=75" alt="Composite graphic"></div><p align="center"><em>Composite graphic</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--x2wqlFiY--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=1200&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--onMhUdY9--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4N788F4_image_crop_85903?w=1200&ssl=1&quality=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2835604%2Fluxon
 
@@ -3304,7 +3304,7 @@ Video player removed for printing
 
 “这个过程中，他们的自信在建立。不会因为语言，开会总是坐到角落里去。”
 
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--9INmF6XR--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JF04YY_20261117_0S8A9088_jpg?w=1200&ssl=1&quality=75" alt="Lu Qingyuan"></div>
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--9INmF6XR--/t_kt-crop-16x10/w_614/f_auto/q_auto:eco/4JF04YY_20261117_0S8A9088_jpg?w=1200&ssl=1&quality=75"></div>
 
 长者学生通过图解的场景，学习乘坐公交时会用到的英语表达。 RNZ / Yiting Lin
 
@@ -3342,13 +3342,13 @@ Dudgeon表示，自2025年初以来，已有超过1000名65岁及以上的华人
 
 华人长者在奥克兰北岸Browns Bay的老年活动中心内上英文课。
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--JezxBnRh--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE01H2_dogs_final_png?w=1200&ssl=1&quality=75" alt="Composite graphic"></div><p align="center"><em>Composite graphic</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--x2wqlFiY--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=1200&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--onMhUdY9--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4N788F4_image_crop_85903?w=1200&ssl=1&quality=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2799403
 
@@ -3386,13 +3386,13 @@ Shane Jones表示，作为一项广泛的宣传活动的一部分，渔政部门
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--JezxBnRh--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE01H2_dogs_final_png?w=1200&ssl=1&quality=75" alt="Composite graphic"></div><p align="center"><em>Composite graphic</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--x2wqlFiY--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=1200&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--onMhUdY9--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4N788F4_image_crop_85903?w=1200&ssl=1&quality=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2791365%2F250
 
@@ -3632,13 +3632,13 @@ Tawhai认为，红蓝两党支持率下跌的主要原因在于短时思维和"�
 
 您对我们的翻译满意吗？ 如果您有任何建议，请发送电子邮件至 chinese@rnz.co.nz 。谢谢！
 
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--JezxBnRh--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE01H2_dogs_final_png?w=1200&ssl=1&quality=75" alt="Composite graphic"></div><p align="center"><em>Composite graphic</em></p>
+
+<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--x2wqlFiY--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDSOBP_Zhao_png?w=1200&ssl=1&quality=75" alt="Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission."></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
+
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--onMhUdY9--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4N788F4_image_crop_85903?w=1200&ssl=1&quality=75" alt="white blank display monitor car video camera on windscreen"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
 <div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--icGSVAAO--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JDMRP8_Thomas_Lin_jpg?w=1200&ssl=1&quality=75" alt="Thomas Lin"></div><p align="center"><em>Thomas Lin</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--ND-rbK5j--/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4KWXSM9_AI_robot_jpg?w=1200&ssl=1&quality=75" alt="3D robot rendering, sleek and minimalist style"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
-<div align="center"><img src="https://i3.wp.com/media.rnztools.nz/rnz/image/upload/s--J3z1CUO---/t_kt-crop-16x10/w_250/f_auto/q_auto:eco/4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg?w=1200&ssl=1&quality=75" alt="Child with sand on his face."></div><p align="center"><em>Child with sand on his face.</em></p>
 
 © RNZ, original at https://www.rnz.co.nz/news/eyJhbGciOiJIUzI1NiJ9._v4.laWzzQVil69j0DGqQk4Ywh3JMAvc5jXoA1Fn8ldP8DY/chinese_feature/2772524
 

@@ -330,31 +330,67 @@
 
 
 ---
-### 川普捍衛對俄中立立場　稱與普丁交好有助促成俄烏和平
+### 川普加深與澤倫斯基裂痕　俄烏戰爭搶占G20峰會焦點
 
-*2026-12-16 08:38｜更新：2026-12-16 08:48｜陳昱婷*
+*2026-12-16 09:18｜更新：2026-12-16 09:26｜徐睿承*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1024x683_wmkn_431716238184_0.jpg?w=800&ssl=1&quality=75" alt="美國總統川普與俄羅斯總統普丁2025年8月在美國阿拉斯加州的高峰會上握手致意。（美聯社）"></div><p align="center"><em>美國總統川普與俄羅斯總統普丁2025年8月在美國阿拉斯加州的高峰會上握手致意。（美聯社）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1024x682_wmkn_755349841783_0.jpg?w=800&ssl=1&quality=75" alt="美國總統15日在G20峰會後召開記者會。（美聯社）"></div><p align="center"><em>美國總統15日在G20峰會後召開記者會。（美聯社）</em></p>
 
-（中央社華盛頓15日綜合外電報導）面對俄羅斯對烏克蘭的戰事，美國總統川普今天為自己對俄羅斯的立場辯護，表示他希望俄烏雙方達成協議，並稱自己與兩國領導人都相處融洽。
+（中央社美國多羅15日綜合外電報導）美國總統川普今天表示，他認為烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）並不想與俄羅斯達成和平協議，應該舉行選舉。這番言論加深外界對美歐領袖在20國集團（G20）峰會上出現重大分歧的憂慮。
 
-根據法新社，川普在他於邁阿密主辦的20國集團（G20）峰會結束後的記者會上說：「我告訴你們，我來這裡是為了促成和平。如果沒有我，情況會比現在糟得多。」
+綜合法新社和路透社報導，川普表示，他認為俄羅斯總統普丁（Vladimir Putin）已準備好達成協議，儘管俄軍仍持續對烏克蘭發動攻擊。普丁昨天透過影片向峰會發表談話，為俄羅斯入侵烏克蘭的行動辯護。
 
-川普還說，他與俄羅斯總統普丁（Vladimir Putin）的關係「是正面的，而不是負面的」。
+圍繞烏克蘭問題不斷升高的緊張局勢，打亂原本預定聚焦人工智慧（AI）與能源安全的峰會議程，也成為這場在川普佛州多羅（Doral）高爾夫球俱樂部舉行、原本被視為重要外交盛會的焦點。
 
-美國有線電視新聞網（CNN）報導，川普堅稱他在G20峰會上對俄羅斯採取「中立」的立場，並主張自己的言論反映出他一向以「促成協議」為行事原則。
+川普在G20峰會後的記者會上表示：「我相信普丁想要達成協議。我不認為澤倫斯基想要達成協議。當然，我可能錯了，但我就是不這麼認為。」
 
-一名記者在提問時詳細指出，幾乎所有其他G20領袖都討論到必須遏制、嚇阻和制裁俄羅斯領導人普丁，並促使莫斯科停止對烏克蘭的攻擊。川普對此回應道：「我沒有正面或負面的立場，我就是這樣的人，希望能促成協議。我想達成協議，但這需要雙方共同努力。」
+媒體詢問，有報導指出，澤倫斯基曾表示，如果普丁同意結束戰爭，他就願意下台，川普稱「他應該這麼做」，再次呼籲這位烏克蘭領導人舉行選舉。
 
-川普再度表示，他對普丁採取的立場已帶來一些小成果，例如烏克蘭與俄羅斯同意在假日期間停火，以及雙方最近進行的換俘行動，這也是俄烏戰爭爆發以來規模最大的戰俘交換。
+川普表示，「我認為澤倫斯基應該舉行選舉」，並對人權團體及觀察人士質疑俄羅斯選舉公正性的說法不以為意。
 
-川普也認為，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）最初提出的停戰條件過於不切實際，並以烏克蘭希望俄羅斯歸還克里米亞（Crimea），以及烏克蘭想要加入北大西洋公約組織（NATO）為例。
+他說：「我們曾經歷過多場戰爭，期間也舉行過選舉，我們並沒有延後選舉。」
 
-川普說：「那根本不可能實現。「他一開始就用很強硬的方式提出要求，結果普丁非常不高興。你可以說那是非常強硬的要求。我不知道，我的意思是，我不知道，我也不在乎。我要告訴你們，我來這裡是為了促成和平。」
+澤倫斯基今天指出，如果俄羅斯同意停止戰爭，他已準備好卸下職務，且不參加未來的選舉。
 
-川普隨後推測，如果他沒有執政，這場戰爭的情況是否會更加嚴重，並表示局勢可能會演變成「第三次世界大戰」。他明確主張，自己與普丁的關係「是一件好事」。
+他接受路透社專訪時，駁斥普丁指烏克蘭政府不具合法性的說法，稱這是莫斯科當局拖延衝突的藉口。
 
-川普告訴記者：「普丁有能力摧毀基輔，他擁有大量飛彈，可以做出非常可怕的事情。我甚至不打算提他還能做些什麼。他身邊有一個能保持中立的人，這是件好事。」（編譯： 陳昱婷 ）1151216
+澤倫斯基表示，川普上週要求他前往莫斯科與普丁會談，但他已排除這個選項，表示願意在任何中立地點舉行會談。（編譯： 徐睿承 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：普丁、人工智慧、澤倫斯基、烏克蘭、俄羅斯、俄烏戰爭、川普、20國集團
+
+
+---
+### 台積電拍板226億美元德州建廠　魏哲家：先進晶片需求旺
+
+*2026-12-16 09:13｜更新：2026-12-16 09:19｜張建中*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1125_wmky_07505980175460_202612050008000000.jpg?w=800&ssl=1&quality=75" alt="台積電董事長魏哲家4日出席美國亞利桑那州鳳凰城廠的第5期擴建工程動土典禮。（中央社檔案照片）"></div><p align="center"><em>台積電董事長魏哲家4日出席美國亞利桑那州鳳凰城廠的第5期擴建工程動土典禮。（中央社檔案照片）</em></p>
+
+（中央社記者 張建中 新竹16日電）晶圓代工廠台積電赴美國德州投資建廠一案拍板定案，預計投資226億美元，建置2奈米廠。台積電董事長暨總裁魏哲家表示，這一里程碑展現客戶對台積電產品的信任以及市場對先進晶片的巨大需求。
+
+彭博（Bloomberg News）報導，美國德州州長艾波特（Greg Abbott）透過聲明表示，台積電已選定布拉左斯郡（Brazos County）作為新半導體製造園區的設址地點。投資金額達226億美元（約新台幣7485億元），第一階段將在德州創造2099個新工作機會。
+
+魏哲家在聲明中說，這一里程碑展現客戶對台積電產品的信任，以及市場對先進晶片的巨大需求。隨著規模不斷擴大，以支持客戶實現下一代突破性技術，台積電對於促進當地社區繁榮發展和引領環境可持續發展的承諾始終堅定不移。台積電致力於在德州布拉左斯郡以負責任和可持續發展的方式進行。
+
+台積電是全球最大晶圓代工廠，為蘋果（Apple）、超微（AMD）、博通（Broadcom）、輝達（NVIDIA）和高通（Qualcomm）等客戶生產晶片。台積電創立於1987年，創辦人張忠謀曾在德州儀器（TI）擔任高階主管超過25年，台積電選擇在布拉左斯郡投資，是因為德州擁有優越的經營環境、完善的基礎設施以及豐富的人才儲備。
+
+台積電指出，初步規劃在德州布拉左斯郡建置1座2奈米廠，獲得德州企業基金以及德州半導體創新基金共計2.6億美元補助。（編輯：張均懋）1151216
 
 ---
 
@@ -372,7 +408,157 @@
 
 <div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：普丁、第三次世界大戰、澤倫斯基、北大西洋公約組織、烏克蘭、美國有線電視新聞網、俄羅斯、俄烏戰爭、克里米亞、川普
+標籤：艾波特、台積電、魏哲家、德州
+
+
+---
+### 台大團隊發現台南40萬年前鹹水鱷化石　現存最古老紀錄
+
+*2026-12-16 09:13｜更新：2026-12-16 09:34｜張雄風*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1778_wmkn_88953938252368_0.jpg?w=800&ssl=1&quality=75" alt="台大研究團隊透過3D掃描、骨骼量測，並比較現生和已滅絕鱷類標本，發現這件來自台南的化石與現生鹹水鱷高度相似。（圖取自皇家學會開放科學網頁royalsocietypublishing.org）"></div><p align="center"><em>台大研究團隊透過3D掃描、骨骼量測，並比較現生和已滅絕鱷類標本，發現這件來自台南的化石與現生鹹水鱷高度相似。（圖取自皇家學會開放科學網頁royalsocietypublishing.org）</em></p>
+
+（中央社記者 張雄風 台北16日電）台大團隊在台南發現距今40萬至80萬年前的鹹水鱷化石，為現存最古老的紀錄，同時也是鹹水鱷目前所知最北的分布；團隊下一步將探討鹹水鱷的起源是否在台灣、及其在台灣滅絕的原因。
+
+台灣大學研究團隊的最新研究，發現來自台南的鹹水鱷下顎化石，可能是全球已知最古老的鹹水鱷化石紀錄。本研究已發表於科學期刊「皇家學會開放科學」（Royal Society Open Science）。
+
+研究團隊透過3D掃描、骨骼量測，並比較現生和已滅絕鱷類標本，發現這件來自台南的化石與現生鹹水鱷高度相似，年代約為40萬至80萬年前，顯示台灣史前曾有多樣的大型鱷類。若其物種歸屬獲得確認，將比先前在澳洲發現的紀錄（約4萬至4.7萬年前）更早。
+
+本研究通訊作者、台灣大學生命科學系教授蔡政修表示，台灣這一件鹹水鱷的化石至少超過40萬年，大幅將鹹水鱷所知的化石推向更新世中期；這一個發現也指出早期的鹹水鱷有更遼闊的分布，而台灣這一個紀錄也是目前所知最北的分布。
+
+蔡政修指出，除此之外，這一個台灣鹹水鱷化石的發現，也是首次證實台灣有鱷科（Crocodylidae）的成員和分布。台灣目前並沒有現存的鹹水鱷，但鄰近的菲律賓卻有鹹水鱷，這一個最古老的鹹水鱷化石卻出現在台灣，清楚指出早期鹹水鱷有更大的分布範圍，而台灣這邊的族群卻已經滅絕。
+
+蔡政修認為，此化石的發現，讓人想像鹹水鱷的起源是否在台灣，但要下這樣的結論仍需要更多早期的鹹水鱷化石；更重要的是，為什麼會完全從台灣滅絕，是目前正在持續探索很關鍵和重要的研究方向。
+
+台灣科技媒體中心邀請自然科學博物館研究員張鈞翔表達意見。他解釋，最古老的化石發現地並不等同於物種的起源地，未來仍須結合更多印太地區的化石證據與分子演化研究，才能進一步釐清其起源及擴散路徑。
+
+張鈞翔說，這項發現不僅揭開台灣古生物多樣性的新篇章，也為探討氣候變遷、島嶼生物演化及大型動物滅絕提供了極具價值的研究契機。（編輯：張國政）1151216
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/webphotos/WebOrigin/450x450_892111951345.jpg?w=800&ssl=1&quality=75" alt="World"></div><p align="center"><em>World</em></p>
+
+World's oldest saltwater crocodile
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：蔡政修、台南、台灣大學
+
+
+---
+### 台股開盤跌226.14點
+
+*2026-12-16 09:06*
+
+（中央社台北16日電）台北股市今天開盤跌226.14點，加權股價指數為35875.92點，成交金額新台幣101.73億元。1151216
+
+台積電ADR挫1.79% 法人：台指期結算台股力守前低
+
+AI疑慮衝擊台股下跌逾9% 6大壽險11月合計虧52億元
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：加權股價指數、台北股市、開盤
+
+
+---
+### 新台幣開盤貶1.2分　為33.13元
+
+*2026-12-16 09:06*
+
+（中央社台北16日電）台北外匯市場新台幣兌美元匯率今天以33.13元開盤，貶1.2分。
+
+新台幣兌美元開盤交易區間為33.13元至33.15元。1151216
+
+股匯雙挫 新台幣收33.118元寫逾半個月新低
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：新台幣兌美元、貶值、美元、新台幣匯率、開盤、台北外匯市場
+
+
+---
+### G20美國阿根廷簽科技備忘錄　深化AI與能源可信賴供應鏈
+
+*2026-12-16 08:52｜黃韻如*
+
+（中央社記者 黃韻如 布宜諾斯艾利斯15日專電）阿根廷與美國14日在20國集團（G20）峰會期間簽署科技繁榮協議諒解備忘錄，規劃擴大人工智慧（AI）、民用核能、油氣、關鍵礦產、太空與5G、6G電信技術合作，並將科研安全、投資審查與可信賴科技供應鏈納入架構。
+
+G20峰會聚焦AI治理，美阿此舉進一步深化雙邊在科技與關鍵資源領域的戰略夥伴關係。
+
+這份備忘錄由阿根廷外交部長季里諾（Pablo Quirno）與美國白宮科技政策辦公室主任克拉茨修奧斯（Michael Kratsios）代表簽署。
+
+白宮文件指出，美阿規劃在五大方向深化合作：
+
+第一，太空合作：重申對「阿提米絲協議」（Artemis Accords）的承諾，加強衛星系統、地球觀測、太空交通協調及太空核能研究，並將基於客觀風險標準，評估第三方實體使用地面太空設施的潛在國安風險。
+
+第二，能源創新與韌性：延續今年2月簽署的關鍵礦產框架，深化鋰、銅及海底礦產的探勘與加工技術研發；同時合作開發阿根廷瓦卡穆爾塔（Vaca Muerta）頁岩油氣田及液化天然氣（LNG），並協商在2027年10月前更新「民用核能合作協定」，推動小型模組化反應爐（SMR）部署。
+
+第三，安全科技基礎設施與連結：加速部署可信賴超級智慧，並依據客觀、風險導向的標準打造可信賴的5G與6G供應鏈，在2027年世界無線電通訊大會（WRC）前協調美洲區域立場。
+
+第四，科研與產業安全：建立投資審查機制、強化智慧財產權保護，並要求政府資助的科研計畫揭露外國資金與隸屬關係，合作避免各自認定的「高風險實體」參與敏感科技研發；不過，條文中並未指名特定國家或企業。
+
+第五，推動「京都科學黃金時代願景」：推動Metascience以改善科研資助與執行機制，探索運用AI加速科學發現，並培育科學、科技、工程及數學（STEM）領域人才。
+
+阿根廷外交部長季里諾形容這份備忘錄，是阿根廷加入美國可信賴科技夥伴網絡的重要進展，盼將資源轉化為具體投資。不過，白宮也明確載明，備忘錄不具法律約束力，也不承諾支出資金，未來仍須透過個別投資或執行協議落實。
+
+阿根廷「號角報」（Clarín）與「國家報」（La Nación）指出，雖然備忘錄未設強制投資額度，但有助為巴塔哥尼亞地區的大型AI資料中心計畫，爭取高達35億美元的美國進出口銀行（Eximbank）潛在融資，並帶動頁岩油氣田與安第斯—太平洋走廊基礎建設。
+
+當地Página 12報則刊出評論，批評總統米雷伊（Javier Milei）政府在G20過於支持美國總統川普，質疑投資審查與科研安全條款，恐限縮阿根廷與其他大國往來的經貿自主空間。（編輯：田瑞華）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：人工智慧、米雷伊、能源、美國、阿根廷、20國集團
 
 
 ---
@@ -426,29 +612,21 @@
 
 
 ---
-### 台灣響應巴西「聖誕無飢餓」 助聖保羅弱勢家庭過節
+### 談直播抖內　沈伯洋：對齊政治獻金法揭露用途
 
-*2026-12-16 08:26｜更新：2026-12-16 08:36｜唐雅陵*
+*2026-12-15 23:38｜更新：2026-12-16 09:00｜許維庭*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1193x900_wmkn_0_C20261216003001.jpg?w=800&ssl=1&quality=75" alt="台灣參與資助巴西聖保羅「聖誕無飢餓」計畫，支持弱勢社區糧食援助。左起為G10貧民窟集團主席羅德里格斯、駐聖保羅辦事處處長朱怡靜、僑務委員支黃秀莉及「巴西貧民窟快遞」創辦人白瑞拉。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月16日"></div><p align="center"><em>台灣參與資助巴西聖保羅「聖誕無飢餓」計畫，支持弱勢社區糧食援助。左起為G10貧民窟集團主席羅德里格斯、駐聖保羅辦事處處長朱怡靜、僑務委員支黃秀莉及「巴西貧民窟快遞」創辦人白瑞拉。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月16日</em></p>
+（中央社記者 許維庭 、林敬殷台北15日電）民進黨立委沈伯洋今晚在直播談及網友捐款爭議時表示，相關法規應規範抖內（donate）的來源及用途，在尚未修法前，他會以政治獻金法作為最高標準，「用對齊政治獻金法的方式」，揭露抖內款項的用途。
 
-（中央社記者 唐雅陵 聖保羅15日專電）台灣駐聖保羅辦事處14日參與巴西聖保羅市帕拉伊索波利斯（Paraisópolis）社區「聖誕無飢餓」（Natal Sem Fome）公益捐贈活動，透過資助當地慈善計畫，協助弱勢家庭度過年終佳節，現場約300名居民及社區代表出席，氣氛溫馨。
+今年九合一選舉代表民進黨參選台北市長的沈伯洋，高票落選後，重新開設直播節目，上週的首播同時觀看人數突破14萬人，抖內金額突破新台幣200萬元；今天直播不到半小時，同時觀看人數突破15萬人，抖內金額也再次刷新紀錄、突破300萬元。
 
-駐聖保羅辦事處發布新聞稿，活動由巴西公益組織「愛之贈予」（Amor se Doa）及「G10貧民窟集團」（G10 Favelas）共同辦理，駐聖保羅台北經濟文化辦事處處長朱怡靜偕組長徐澤玗，以及「愛之贈予」創辦人支黃秀莉前往G10總部參與糧食等物資捐贈儀式。
+談及直播抖內爭議，沈伯洋表示，抖內具有「勞務性質」，類似政治人物上政論節目領取通告費，都是提供一定勞務後取得報酬。他說，相關法規應規範「錢的來源」以及「錢的用途」。
 
-G10貧民窟集團主席羅德里格斯（Gilson da Cruz Rodrigues）致詞時歡迎台灣代表團到訪。他表示，台灣在科技與經濟發展方面的成就令人印象深刻，也期盼相關經驗能為聖保羅社區發展帶來啟發。為感謝台灣政府支持公益行動，羅德里格斯並邀請現場民眾共同向台灣表達謝意。
+沈伯洋指出，首先，錢的來源，雖然抖內主要來自網友，但也可能來自境外的網友並涉及不同幣別，且抖內的資金來源可能也會有問題，所以應該要建立相關規範。
 
-朱怡靜致詞指出，很榮幸代表台灣政府支持「聖誕無飢餓」活動，雖然台灣與巴西相隔遙遠，但雙方同樣重視自由、民主與人權等普世價值，兩國人民也建立良好情誼。
+至於錢的用途，沈伯洋說，政治獻金法規定政治人物收取的政治獻金不能亂用，只能用在競選或做公益，這2大方向；有人質疑他涉及政治獻金，但他目前並非參選人，而是以立委身分從事公共活動，並不適用政治獻金法的規範。
 
-朱怡靜說，台灣是全球重要半導體供應來源，晶片廣泛應用於各類電子產品；台灣在推動科技發展的同時，也持續透過國際合作與公益參與回饋社會，希望能為當地社區帶來溫暖與希望。
-
-捐贈儀式結束後，羅德里格斯陪同台灣代表團參訪G10總部設施，包括公共食堂及種植近68種蔬果的都市農園，並介紹多項社區創新計畫。其中，「巴西貧民窟快遞」（Favela Brasil Xpress）旨在改善社區物流配送及「最後一哩路」運輸問題，協助居民取得更多就業與經濟發展機會。
-
-G10貧民窟集團長期推動教育、就業、糧食安全及創新創業等社區發展計畫。主辦單位表示，透過公私部門與國際夥伴合作，盼能持續提升弱勢社區居民福祉，讓更多家庭在歲末年終感受到社會關懷。（編輯：唐聲揚）1151216
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/900x1200_wmkn_0_C20261216003002.jpg?w=800&ssl=1&quality=65" alt="巴西聖保羅「聖誕無飢餓」計畫捐贈活動現場，物資箱印有台灣與巴西國旗，展現台巴合作關懷弱勢社區。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月16日"></div><p align="center"><em>巴西聖保羅「聖誕無飢餓」計畫捐贈活動現場，物資箱印有台灣與巴西國旗，展現台巴合作關懷弱勢社區。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月16日</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/900x1200_wmkn_0_C20261216003003.jpg?w=800&ssl=1&quality=75" alt="G10貧民窟集團主席羅德里格斯（左）陪同駐聖保羅台北經濟文化辦事處處長朱怡靜（右）參觀總部設施，並致贈自傳留念。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月16日"></div><p align="center"><em>G10貧民窟集團主席羅德里格斯（左）陪同駐聖保羅台北經濟文化辦事處處長朱怡靜（右）參觀總部設施，並致贈自傳留念。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月16日</em></p>
+不過，沈伯洋指出，在尚未修法前，他會以政治獻金法作為最高標準，「用對齊政治獻金法的方式」，揭露抖內款項用途，大家也不太需要太擔憂，「我會告訴大家，要怎麼樣把這筆錢用在『善』這件事情上面」。（編輯：林克倫）1151215
 
 ---
 
@@ -466,227 +644,7 @@ G10貧民窟集團長期推動教育、就業、糧食安全及創新創業等�
 
 <div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：巴西
-
-
----
-### 吳德榮：20至22日冷空氣影響　苗栗以北探8度以下
-
-*2026-12-16 08:24｜更新：2026-12-16 08:36｜張雄風*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/800x800_wmkn_981043999783_0.jpg?w=800&ssl=1&quality=75" alt="中央氣象署提醒，17日東北季風加上水氣增多，各地皆有降雨機率，北海岸、宜蘭降雨時間長且有較大雨勢󠀠。（圖取自facebook.com/cwa.weather）"></div><p align="center"><em>中央氣象署提醒，17日東北季風加上水氣增多，各地皆有降雨機率，北海岸、宜蘭降雨時間長且有較大雨勢󠀠。（圖取自facebook.com/cwa.weather）</em></p>
-
-（中央社記者 張雄風 台北16日電）氣象署表示，今天清晨平地最低溫為新竹關西攝氏11.5度。氣象專家吳德榮表示，預估20日至22日受冷空氣影響，台北氣象站低溫有機會達14度以下，苗栗以北局部平地下探至8度以下。
-
-根據中央氣象署網站，今天清晨平地最低溫為新竹縣關西鎮11.5度。
-
-中央大學大氣科學系兼任副教授吳德榮今天在氣象應用推廣基金會的「洩天機教室」專欄表示，最新歐洲模式模擬顯示，今天東北季風減弱，氣溫回升，北海岸、宜花地區偶有局部零星飄雨，其他地區多雲時晴，白天微熱、早晚涼。
-
-吳德榮表示，最新歐洲模式模擬顯示，明天另一波微弱東北風南下，水氣增多，北部及東半部轉有局部雨，中部亦有局部短暫雨，北台灣氣溫略降；18日水氣減少，大台北及東半部仍有局部短暫雨，中南部晴時多雲，各地白天偏熱、早晚涼。
-
-吳德榮說，最新模式模擬顯示，19日轉偏東風，有短暫空檔，白天熱早晚涼，19日入夜至20日清晨，鋒面挾水氣通過，為各地帶來降雨，20日白天北部及東半部仍有局部雨，21日大台北及東半部為局部短暫雨。
-
-吳德榮指出，20日白天至22日清晨受鋒面後冷空氣影響，20日晚、21日晨及22日晨台北氣象站低溫有機會降至14度以下，達「大陸冷氣團」標準，苗栗以北部分縣市的平地最低氣溫下探至8度以下。
-
-吳德榮提到，最新模式模擬顯示，22日白天起至23日冷空氣漸減弱、氣溫回升；24、25日另一波東北季風南下。模式末期的模擬，不確定性較大，需再觀察。（編輯：張銘坤）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：中央氣象署、吳德榮、鋒面、台北氣象站、大陸冷氣團
-
-
----
-### 假職缺真參軍　科技巨頭聯手揭露俄企濫用AI設招募陷阱
-
-*2026-12-16 08:23｜更新：2026-12-16 08:45｜劉文瑜*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/800x600_wmkn_794750436782_0.jpg?w=800&ssl=1&quality=75" alt="電腦上網示意圖。（圖取自Pixabay圖庫）"></div><p align="center"><em>電腦上網示意圖。（圖取自Pixabay圖庫）</em></p>
-
-（中央社巴黎15日綜合外電報導）科技巨頭Meta、OpenAI和Anthropic今天表示，3家公司首度聯手揭露一家俄羅斯公司利用人工智慧（AI）工具設下詐騙陷阱，誘騙年輕男性前往烏克蘭參戰。
-
-綜合法新社和路透社報導，3家公司表示，這家位於莫斯科的企業鎖定經濟弱勢、正在求職的辛巴威、剛果民主共和國和厄瓜多等20多國民眾為目標。
-
-Anthropic指出，據信這項行動至少誘騙了15名外籍男性前往俄羅斯，他們可能在不知情或受到誤導的情況下加入俄羅斯軍隊。
-
-Anthropic在聲明中表示：「我們公開這起案件的相關細節，是希望協助其他平台辨識自家服務是否出現類似活動。」
-
-Anthropic還說，此舉目的在於協助各界及早偵測並瓦解未來類似行動。
-
-Meta、OpenAI和Anthropic說，這是他們首度共同協調、公開揭露詐騙行動。
-
-OpenAI情報與調查團隊（Intelligence and Investigations team）首席研究員尼莫（Ben Nimmo）告訴記者：「我們分享這些調查結果，是希望提醒那些可能成為目標的民眾，注意這些詐騙手法和其對人身安全構成的風險。」
-
-隨著俄烏戰爭即將邁入第5年，外界認為俄軍已蒙受重大損失；近期屢傳有招募人員開出數千美元高額獎金，誘騙年輕男子前往俄羅斯，應徵待遇優渥的民間工作，或在軍中擔任非戰鬥職務。
-
-據報這些男子抵達俄羅斯後，不僅拿不到承諾的報酬，還被迫前往烏克蘭前線服役。
-
-Meta、OpenAI和Anthropic調查發現，總部位於莫斯科的SKALA科技公司（SKALA Technologies）利用AI工具，透過Meta旗下的社群平台臉書（Facebook）及通訊軟體WhatsApp等管道，接觸遠比以往更多的潛在招募對象。
-
-OpenAI指出，這項行動透過假新聞網站、社群媒體行銷，以及橫跨60多個平台活動擴大影響力。
-
-OpenAI在報告中表示，這項行動涉及數十個不同平台，「是我們迄今發現詐騙行動中技術最複雜、跨越最多平台的一套運作架構」。
-
-OpenAI指出，SKALA聲稱其廣告與社群媒體貼文吸引超過7萬人回應，但根據該公司掌握的紀錄，自2025年以來，SKALA實際招募人數可能僅約70人。
-
-Meta、OpenAI和Anthropic說，SKALA和其他類似組織使用大量不同的科技服務，使各界難以有效阻斷其活動。
-
-Anthropic在聲明中表示：「沒有任何一家企業能掌握其整體行動全貌，單靠封鎖個別帳號並不足以阻止這些網絡運作。」
-
-Anthropic威脅情報部門主管克雷恩（Jacob Klein）表示，公司打算持續與其他AI實驗室合作，「希望藉此提高整個產業在推動安全措施方面的標準」。（編譯： 劉文瑜 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：Anthropic、臉書、人工智慧、詐騙、烏克蘭、俄羅斯、俄烏戰爭、OpenAI、Meta
-
-
----
-### 美德州州長：台積電選定布拉左斯郡設半導體新園區
-
-*2026-12-16 08:20｜更新：2026-12-16 08:23*
-
-美德州州長：台積電選定布拉左斯郡設半導體新園區
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1125_wmky_10585119174978_202612040006000000.jpg?w=800&ssl=1&quality=75" alt="圖為位於美國鳳凰城北邊的台積電廠區。（中央社檔案照片）"></div><p align="center"><em>圖為位於美國鳳凰城北邊的台積電廠區。（中央社檔案照片）</em></p>
-
-（中央社紐約15日綜合外電報導）彭博（Bloomberg News）報導，美國德州州長艾波特（Greg Abbott）今天透過聲明表示，台積電已選定布拉左斯郡（Brazos County）作為新半導體製造園區的設址地點。
-
-聲明指出，這項投資規模達226億美元（約新台幣7485億元），第一階段將在德州創造2099個新工作機會。（編譯：李佩珊）1151216
-
-三星德州廠人才外流 台積電擬設新廠可能加劇挖角大戰
-
-川普出席台積電擴廠典禮 魏哲家承諾在美打造最先進生態系
-
-川普出席台積電亞利桑那州擴廠動土 美晶片製造回流關鍵計畫
-
-美表彰駐外人員商業外交成就 AIT促台積電擴大投資獲獎
-
-台積電美國投資仍為2650億美元 川普喊價3650億
-
-川普G20演說捍衛關稅政策 點名台積電盛讚魏哲家
-
-遭控性別歧視 台積電：招募升遷不會因性別有差別
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：艾波特、台積電、德州、彭博
-
-
----
-### 台積電ADR挫1.79%　法人：台指期結算台股力守前低
-
-*2026-12-16 07:58｜更新：2026-12-16 08:05｜鍾榮峰*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1538_wmky_94881105444593_202606300105000000.jpg?w=800&ssl=1&quality=75" alt="民眾關注台股走勢。（中央社檔案照片）"></div><p align="center"><em>民眾關注台股走勢。（中央社檔案照片）</em></p>
-
-（中央社記者 鍾榮峰 台北16日電）甲骨文（Oracle）展望佳股價漲9.8%，不過輝達（NVIDIA）挫跌3.56%，台積電ADR跌1.79%，美AI晶片股跌，4大指數盡墨，台指期夜盤收35788點下跌196點，台積電期貨夜盤收1990點下跌9點，美股期指電子盤震盪。
-
-期貨法人指出，今天台指期結算，17日央行召開理監事會利率決策動向受囑，美國時間17日盤後美光（Micron）公布財報，以及美國商務部長盧特尼克（Howard Lutnick）將出席參議院重要聽證會，說明輝達高階晶片流入中國事宜等變數，台股後續留意台積電站穩2000元整數關卡，本週下半週盤勢力守前波低點35442點，若變數鈍化，下週有機會反彈。
-
-法人分析，12月下旬外資開始放假，預期台股交易相對清淡，投信為主，年底仍有集團和投信作帳行情，力拚反彈走勢。
-
-道瓊工業指數大跌786.04點或1.62%，收報47713.51點，標普500指數下挫91.12點或1.3%，收6893.46點；那斯達克指數滑落202.32點或0.87%，收23106.43點，費城半導體指數下跌45.9點或0.52%，收8840.19點。
-
-輝達股價收盤下挫3.56%，收在119.22美元，較10月6日觸及的高點下殺50%，市值蒸發近2.9兆美元（約新台幣96兆元）。SK海力士ADR跌5.38%、超微（AMD）勁揚1.78%，英特爾（Intel）跌1.04%，日月光投控ADR跌4.03%。
-
-台股加權指數15日下跌926.11點，收36102.06點，成交值新台幣6019.83億元，三大法人合計賣超298.42億元，其中自營商買超5.34億元，投信賣超213.99億元，外資及陸資賣超89.77億元。法人分析，應是投資人擔心台股不確定因素或有資金需求，先保守退場，進而大量贖回ETF變現，造成ETF經理人跟著被迫賣股變現。
-
-在台指期淨部位方面，三大法人15日淨空單增加3697口，淨空單部位來到789口，其中外資淨空單增加1497口至9萬3429口。
-
-投資人對人工智慧（AI）熱潮疑慮未消，美科技股下挫，拖累台灣股匯同步走弱。新台幣兌美元15日收盤收33.118元，貶值7.8分，改寫逾半個月新低。（編輯：張均懋）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：甲骨文、盧特尼克、美光、台積電、台股、輝達
-
-
----
-### 國民黨台北市議員汪志冰涉詐領助理費　遭聲押禁見
-
-*2026-12-16 07:55｜更新：2026-12-16 08:07｜林長順*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1200x900_wmky_0_C20261216000001.jpg?w=800&ssl=1&quality=75" alt="國民黨台北市議員汪志冰涉嫌詐領助理費，士林地檢署指揮調查局北機站搜索汪志冰服務處、議會辦公室、住家等10處，並約談汪志冰等12人到案。檢察官16日清晨將汪志冰（中）聲押禁見。中央社記者林長順攝 115年12月16日"></div><p align="center"><em>國民黨台北市議員汪志冰涉嫌詐領助理費，士林地檢署指揮調查局北機站搜索汪志冰服務處、議會辦公室、住家等10處，並約談汪志冰等12人到案。檢察官16日清晨將汪志冰（中）聲押禁見。中央社記者林長順攝 115年12月16日</em></p>
-
-（中央社記者 林長順 台北16日電）檢調獲報，國民黨台北市議員汪志冰涉嫌詐領助理費。士林地檢署昨天指揮調查局北機站搜索汪志冰服務處、議會辦公室、住家等10處，並約談汪志冰等12人到案。檢察官今天清晨將汪志冰聲押禁見。
-
-士檢接獲檢舉，指汪志冰涉以人頭詐領助理費情事，承辦檢察官指揮法務部調查局北部地區機動工作站以貪污治罪條例利用職務詐領財物罪、刑法偽造文書等罪偵辦。
-
-經長期蒐證，檢察官昨天指揮北機站搜索汪志冰議員服務處、議會辦公室及住家共10處，並約談包含汪志冰在內的9名被告及3名證人說明，今天凌晨陸續移送士檢。
-
-檢察官訊問後，認為汪志冰及謝姓助理涉犯貪污等罪犯罪嫌疑重大，且有勾串之虞，今天清晨向士林地方法院聲請羈押禁見。士院預計最快下午召開羈押庭。
-
-另外，同案被告汪志冰2名胞兄各以新台幣10萬元交保，謝姓助理的丈夫、女兒及汪志冰的楊姓前助理各以20萬元交保，其餘被告分別以3至5萬元不等金額交保。（編輯：徐睿承）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：汪志冰
+標籤：沈伯洋、政治獻金
 
 
 ---
@@ -735,42 +693,6 @@ Anthropic威脅情報部門主管克雷恩（Jacob Klein）表示，公司打算
 <div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：國防預算、沈伯洋、九合一
-
-
----
-### 談直播抖內　沈伯洋：對齊政治獻金法揭露用途
-
-*2026-12-15 23:38｜許維庭*
-
-（中央社記者 許維庭 、林敬殷台北15日電）民進黨立委沈伯洋今晚在直播談及網友捐款爭議時表示，相關法規應規範抖內（donate）的來源及用途，在尚未修法前，他會以政治獻金法作為最高標準，「用對齊政治獻金法的方式」，揭露抖內款項的用途。
-
-今年九合一選舉代表民進黨參選台北市長的沈伯洋，高票落選後，重新開設直播節目，上週的首播同時觀看人數突破14萬人，抖內金額突破新台幣200萬元；今天直播不到半小時，同時觀看人數突破15萬人，抖內金額也再次刷新紀錄、突破300萬元。
-
-談及直播抖內爭議，沈伯洋表示，抖內具有「勞務性質」，類似政治人物上政論節目領取通告費，都是提供一定勞務後取得報酬。他說，相關法規應規範「錢的來源」以及「錢的用途」。
-
-沈伯洋指出，首先，錢的來源，雖然抖內主要來自網友，但也可能來自境外的網友並涉及不同幣別，且抖內的資金來源可能也會有問題，所以應該要建立相關規範。
-
-至於錢的用途，沈伯洋說，政治獻金法規定政治人物收取的政治獻金不能亂用，只能用在競選或做公益，這2大方向；有人質疑他涉及政治獻金，但他目前並非參選人，而是以立委身分從事公共活動，並不適用政治獻金法的規範。
-
-不過，沈伯洋指出，在尚未修法前，他會以政治獻金法作為最高標準，「用對齊政治獻金法的方式」，揭露抖內款項用途，大家也不太需要太擔憂，「我會告訴大家，要怎麼樣把這筆錢用在『善』這件事情上面」。（編輯：林克倫）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：沈伯洋、政治獻金
 
 
 ---
@@ -1050,6 +972,200 @@ Anthropic威脅情報部門主管克雷恩（Jacob Klein）表示，公司打算
 
 
 ---
+### 川普捍衛對俄中立立場　稱與普丁交好有助促成俄烏和平
+
+*2026-12-16 08:38｜更新：2026-12-16 08:48｜陳昱婷*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1024x683_wmkn_431716238184_0.jpg?w=800&ssl=1&quality=75" alt="美國總統川普與俄羅斯總統普丁2025年8月在美國阿拉斯加州的高峰會上握手致意。（美聯社）"></div><p align="center"><em>美國總統川普與俄羅斯總統普丁2025年8月在美國阿拉斯加州的高峰會上握手致意。（美聯社）</em></p>
+
+（中央社華盛頓15日綜合外電報導）面對俄羅斯對烏克蘭的戰事，美國總統川普今天為自己對俄羅斯的立場辯護，表示他希望俄烏雙方達成協議，並稱自己與兩國領導人都相處融洽。
+
+根據法新社，川普在他於邁阿密主辦的20國集團（G20）峰會結束後的記者會上說：「我告訴你們，我來這裡是為了促成和平。如果沒有我，情況會比現在糟得多。」
+
+川普還說，他與俄羅斯總統普丁（Vladimir Putin）的關係「是正面的，而不是負面的」。
+
+美國有線電視新聞網（CNN）報導，川普堅稱他在G20峰會上對俄羅斯採取「中立」的立場，並主張自己的言論反映出他一向以「促成協議」為行事原則。
+
+一名記者在提問時詳細指出，幾乎所有其他G20領袖都討論到必須遏制、嚇阻和制裁俄羅斯領導人普丁，並促使莫斯科停止對烏克蘭的攻擊。川普對此回應道：「我沒有正面或負面的立場，我就是這樣的人，希望能促成協議。我想達成協議，但這需要雙方共同努力。」
+
+川普再度表示，他對普丁採取的立場已帶來一些小成果，例如烏克蘭與俄羅斯同意在假日期間停火，以及雙方最近進行的換俘行動，這也是俄烏戰爭爆發以來規模最大的戰俘交換。
+
+川普也認為，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）最初提出的停戰條件過於不切實際，並以烏克蘭希望俄羅斯歸還克里米亞（Crimea），以及烏克蘭想要加入北大西洋公約組織（NATO）為例。
+
+川普說：「那根本不可能實現。「他一開始就用很強硬的方式提出要求，結果普丁非常不高興。你可以說那是非常強硬的要求。我不知道，我的意思是，我不知道，我也不在乎。我要告訴你們，我來這裡是為了促成和平。」
+
+川普隨後推測，如果他沒有執政，這場戰爭的情況是否會更加嚴重，並表示局勢可能會演變成「第三次世界大戰」。他明確主張，自己與普丁的關係「是一件好事」。
+
+川普告訴記者：「普丁有能力摧毀基輔，他擁有大量飛彈，可以做出非常可怕的事情。我甚至不打算提他還能做些什麼。他身邊有一個能保持中立的人，這是件好事。」（編譯： 陳昱婷 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：普丁、第三次世界大戰、澤倫斯基、北大西洋公約組織、烏克蘭、美國有線電視新聞網、俄羅斯、俄烏戰爭、克里米亞、川普
+
+
+---
+### 台灣響應巴西「聖誕無飢餓」 助聖保羅弱勢家庭過節
+
+*2026-12-16 08:26｜更新：2026-12-16 08:36｜唐雅陵*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1193x900_wmkn_0_C20261216003001.jpg?w=800&ssl=1&quality=75" alt="台灣參與資助巴西聖保羅「聖誕無飢餓」計畫，支持弱勢社區糧食援助。左起為G10貧民窟集團主席羅德里格斯、駐聖保羅辦事處處長朱怡靜、僑務委員支黃秀莉及「巴西貧民窟快遞」創辦人白瑞拉。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月16日"></div><p align="center"><em>台灣參與資助巴西聖保羅「聖誕無飢餓」計畫，支持弱勢社區糧食援助。左起為G10貧民窟集團主席羅德里格斯、駐聖保羅辦事處處長朱怡靜、僑務委員支黃秀莉及「巴西貧民窟快遞」創辦人白瑞拉。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月16日</em></p>
+
+（中央社記者 唐雅陵 聖保羅15日專電）台灣駐聖保羅辦事處14日參與巴西聖保羅市帕拉伊索波利斯（Paraisópolis）社區「聖誕無飢餓」（Natal Sem Fome）公益捐贈活動，透過資助當地慈善計畫，協助弱勢家庭度過年終佳節，現場約300名居民及社區代表出席，氣氛溫馨。
+
+駐聖保羅辦事處發布新聞稿，活動由巴西公益組織「愛之贈予」（Amor se Doa）及「G10貧民窟集團」（G10 Favelas）共同辦理，駐聖保羅台北經濟文化辦事處處長朱怡靜偕組長徐澤玗，以及「愛之贈予」創辦人支黃秀莉前往G10總部參與糧食等物資捐贈儀式。
+
+G10貧民窟集團主席羅德里格斯（Gilson da Cruz Rodrigues）致詞時歡迎台灣代表團到訪。他表示，台灣在科技與經濟發展方面的成就令人印象深刻，也期盼相關經驗能為聖保羅社區發展帶來啟發。為感謝台灣政府支持公益行動，羅德里格斯並邀請現場民眾共同向台灣表達謝意。
+
+朱怡靜致詞指出，很榮幸代表台灣政府支持「聖誕無飢餓」活動，雖然台灣與巴西相隔遙遠，但雙方同樣重視自由、民主與人權等普世價值，兩國人民也建立良好情誼。
+
+朱怡靜說，台灣是全球重要半導體供應來源，晶片廣泛應用於各類電子產品；台灣在推動科技發展的同時，也持續透過國際合作與公益參與回饋社會，希望能為當地社區帶來溫暖與希望。
+
+捐贈儀式結束後，羅德里格斯陪同台灣代表團參訪G10總部設施，包括公共食堂及種植近68種蔬果的都市農園，並介紹多項社區創新計畫。其中，「巴西貧民窟快遞」（Favela Brasil Xpress）旨在改善社區物流配送及「最後一哩路」運輸問題，協助居民取得更多就業與經濟發展機會。
+
+G10貧民窟集團長期推動教育、就業、糧食安全及創新創業等社區發展計畫。主辦單位表示，透過公私部門與國際夥伴合作，盼能持續提升弱勢社區居民福祉，讓更多家庭在歲末年終感受到社會關懷。（編輯：唐聲揚）1151216
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/900x1200_wmkn_0_C20261216003002.jpg?w=800&ssl=1&quality=65" alt="巴西聖保羅「聖誕無飢餓」計畫捐贈活動現場，物資箱印有台灣與巴西國旗，展現台巴合作關懷弱勢社區。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月16日"></div><p align="center"><em>巴西聖保羅「聖誕無飢餓」計畫捐贈活動現場，物資箱印有台灣與巴西國旗，展現台巴合作關懷弱勢社區。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月16日</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/900x1200_wmkn_0_C20261216003003.jpg?w=800&ssl=1&quality=75" alt="G10貧民窟集團主席羅德里格斯（左）陪同駐聖保羅台北經濟文化辦事處處長朱怡靜（右）參觀總部設施，並致贈自傳留念。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月16日"></div><p align="center"><em>G10貧民窟集團主席羅德里格斯（左）陪同駐聖保羅台北經濟文化辦事處處長朱怡靜（右）參觀總部設施，並致贈自傳留念。（駐聖保羅辦事處提供）中央社記者唐雅陵聖保羅傳真 115年12月16日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：巴西
+
+
+---
+### 假職缺真參軍　科技巨頭聯手揭露俄企濫用AI設招募陷阱
+
+*2026-12-16 08:23｜更新：2026-12-16 08:45｜劉文瑜*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/800x600_wmkn_794750436782_0.jpg?w=800&ssl=1&quality=75" alt="電腦上網示意圖。（圖取自Pixabay圖庫）"></div><p align="center"><em>電腦上網示意圖。（圖取自Pixabay圖庫）</em></p>
+
+（中央社巴黎15日綜合外電報導）科技巨頭Meta、OpenAI和Anthropic今天表示，3家公司首度聯手揭露一家俄羅斯公司利用人工智慧（AI）工具設下詐騙陷阱，誘騙年輕男性前往烏克蘭參戰。
+
+綜合法新社和路透社報導，3家公司表示，這家位於莫斯科的企業鎖定經濟弱勢、正在求職的辛巴威、剛果民主共和國和厄瓜多等20多國民眾為目標。
+
+Anthropic指出，據信這項行動至少誘騙了15名外籍男性前往俄羅斯，他們可能在不知情或受到誤導的情況下加入俄羅斯軍隊。
+
+Anthropic在聲明中表示：「我們公開這起案件的相關細節，是希望協助其他平台辨識自家服務是否出現類似活動。」
+
+Anthropic還說，此舉目的在於協助各界及早偵測並瓦解未來類似行動。
+
+Meta、OpenAI和Anthropic說，這是他們首度共同協調、公開揭露詐騙行動。
+
+OpenAI情報與調查團隊（Intelligence and Investigations team）首席研究員尼莫（Ben Nimmo）告訴記者：「我們分享這些調查結果，是希望提醒那些可能成為目標的民眾，注意這些詐騙手法和其對人身安全構成的風險。」
+
+隨著俄烏戰爭即將邁入第5年，外界認為俄軍已蒙受重大損失；近期屢傳有招募人員開出數千美元高額獎金，誘騙年輕男子前往俄羅斯，應徵待遇優渥的民間工作，或在軍中擔任非戰鬥職務。
+
+據報這些男子抵達俄羅斯後，不僅拿不到承諾的報酬，還被迫前往烏克蘭前線服役。
+
+Meta、OpenAI和Anthropic調查發現，總部位於莫斯科的SKALA科技公司（SKALA Technologies）利用AI工具，透過Meta旗下的社群平台臉書（Facebook）及通訊軟體WhatsApp等管道，接觸遠比以往更多的潛在招募對象。
+
+OpenAI指出，這項行動透過假新聞網站、社群媒體行銷，以及橫跨60多個平台活動擴大影響力。
+
+OpenAI在報告中表示，這項行動涉及數十個不同平台，「是我們迄今發現詐騙行動中技術最複雜、跨越最多平台的一套運作架構」。
+
+OpenAI指出，SKALA聲稱其廣告與社群媒體貼文吸引超過7萬人回應，但根據該公司掌握的紀錄，自2025年以來，SKALA實際招募人數可能僅約70人。
+
+Meta、OpenAI和Anthropic說，SKALA和其他類似組織使用大量不同的科技服務，使各界難以有效阻斷其活動。
+
+Anthropic在聲明中表示：「沒有任何一家企業能掌握其整體行動全貌，單靠封鎖個別帳號並不足以阻止這些網絡運作。」
+
+Anthropic威脅情報部門主管克雷恩（Jacob Klein）表示，公司打算持續與其他AI實驗室合作，「希望藉此提高整個產業在推動安全措施方面的標準」。（編譯： 劉文瑜 ）1151216
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Anthropic、臉書、人工智慧、詐騙、烏克蘭、俄羅斯、俄烏戰爭、OpenAI、Meta
+
+
+---
+### 美德州州長：台積電選定布拉左斯郡設半導體新園區
+
+*2026-12-16 08:20｜更新：2026-12-16 08:23*
+
+美德州州長：台積電選定布拉左斯郡設半導體新園區
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1125_wmky_10585119174978_202612040006000000.jpg?w=800&ssl=1&quality=75" alt="圖為位於美國鳳凰城北邊的台積電廠區。（中央社檔案照片）"></div><p align="center"><em>圖為位於美國鳳凰城北邊的台積電廠區。（中央社檔案照片）</em></p>
+
+（中央社紐約15日綜合外電報導）彭博（Bloomberg News）報導，美國德州州長艾波特（Greg Abbott）今天透過聲明表示，台積電已選定布拉左斯郡（Brazos County）作為新半導體製造園區的設址地點。
+
+聲明指出，這項投資規模達226億美元（約新台幣7485億元），第一階段將在德州創造2099個新工作機會。（編譯：李佩珊）1151216
+
+三星德州廠人才外流 台積電擬設新廠可能加劇挖角大戰
+
+川普出席台積電擴廠典禮 魏哲家承諾在美打造最先進生態系
+
+川普出席台積電亞利桑那州擴廠動土 美晶片製造回流關鍵計畫
+
+美表彰駐外人員商業外交成就 AIT促台積電擴大投資獲獎
+
+台積電美國投資仍為2650億美元 川普喊價3650億
+
+川普G20演說捍衛關稅政策 點名台積電盛讚魏哲家
+
+台積電拍板226億美元德州建廠 魏哲家：先進晶片需求旺
+
+遭控性別歧視 台積電：招募升遷不會因性別有差別
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：艾波特、台積電、德州、彭博
+
+
+---
 ### 德國推帶薪轉職新制　企業助員工另謀出路降裁員成本
 
 *2026-12-16 07:52｜更新：2026-12-16 08:15｜林尚縈*
@@ -1139,84 +1255,6 @@ Anthropic威脅情報部門主管克雷恩（Jacob Klein）表示，公司打算
 <div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國、莫迪、習近平、高市早苗、川普、人工智慧、20國集團
-
-
----
-### 介入輝達人事　川普：怕雷曼風暴重演、憂黃仁勳轉投中國
-
-*2026-12-16 07:40｜更新：2026-12-16 07:54｜蔡佳敏*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1024x682_wmkn_928932975307_0.jpg?w=800&ssl=1&quality=75" alt="美國總統川普（中）15日在G20峰會召開記者會，接受媒體提問。（美聯社）"></div><p align="center"><em>美國總統川普（中）15日在G20峰會召開記者會，接受媒體提問。（美聯社）</em></p>
-
-（中央社多羅15日綜合外電報導）美國總統川普今天表示，他力挺黃仁勳回任輝達（Nvidia）執行長，是為了穩定股市，並將這家晶片大廠的人事風波與2008年金融危機及雷曼兄弟（Lehman Brothers）倒閉事件相提並論。
-
-綜合法新社和金融時報（Financial Times）報導，川普在佛羅里達州多羅（Doral）自家高爾夫度假村主持20國集團（G20）峰會，並於峰會閉幕記者會上表示，輝達風波「確實」已傷害經濟，這也是「我希望他回任的原因之一」。
-
-輝達是人工智慧（AI）基礎建設熱潮的領頭企業之一，這波熱潮支撐美國今年的經濟成長。
-
-川普說，他希望黃仁勳回任的原因之一，是自己在2008年金融危機期間目睹的情況。
-
-他說：「我親眼看著雷曼兄弟拖垮股市，讓股市一路下跌，我可不想成為胡佛（Herbert Hoover）。」他指的是經濟大蕭條時期的美國總統，並表示：「我不希望在我的任內發生經濟大蕭條。」
-
-川普上月介入，說服輝達董事會讓黃仁勳復職。當被問及此舉是否押錯寶時，他再次暗示，若黃仁勳未能回任，恐有轉而投效中國的風險。
-
-他說：「他們說黃仁勳絕不會替中國工作。我的意思是，如果你們對他夠差，我想他有權替中國工作，不是嗎？這種事是可能發生的。」（編譯： 蔡佳敏 ）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：人工智慧、輝達、黃仁勳、金融時報、中國、20國集團
-
-
----
-### 美表彰駐外人員商業外交成就　AIT促台積電擴大投資獲獎
-
-*2026-12-16 07:33｜更新：2026-12-16 08:11｜侯姿瑩*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1333_wmky_72716627684154_202602050019000000.jpg?w=800&ssl=1&quality=75" alt="美國國務院徽。（中央社檔案照片）"></div><p align="center"><em>美國國務院徽。（中央社檔案照片）</em></p>
-
-（中央社記者 侯姿瑩 華盛頓15日專電）美國國務院與商務部今天共同表揚2026年「年度交易團隊獎」（Deal Team of the Year Award）得主，獲獎單位包括美國在台協會（AIT），因促成台積電超過1000億美元的對美投資而獲獎。
-
-國務院今天發布新聞稿表示，國務院商業與商務事務特別代表華茲（Mary-Kate Walz）、商務部底下的美國與外國商務服務局副局長布倫斯（Thomas Bruns）在頒獎典禮上共同宣布得主。這次共有6個獲獎單位。
-
-國務院指出，「年度交易團隊獎」旨在表彰派駐海外的美國人員在協助美國企業爭取商業交易，或為美國企業發掘新商機方面的成就。
-
-今年獲獎單位之一為AIT，因促成全球晶圓代工龍頭台積電超過1000億美元的對美投資而獲肯定。國務院表示，台積電的投資「鞏固亞利桑那州作為全球先進半導體生產樞紐的地位，將支持超過4萬個美國營建方面的工作機會，並在晶片製造領域創造數萬個額外的工作機會」。
-
-為因應客戶需求，台積電近年不斷加碼投資美國，在亞利桑那州打造獨立的超大晶圓廠聚落，目前在美投資總額達到2650億美元。美國總統川普（Donald Trump）本月稍早親赴亞利桑那州鳳凰城出席台積電擴廠動土典禮。
-
-根據國務院新聞稿，其他「年度交易團隊獎」得主包括美國駐莫三比克大使館、美國駐希臘大使館、美國駐卡達大使館等。（編輯：唐聲揚）1151216
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國在台協會、台積電、國務院、亞利桑那州、川普
 
 
 ---
@@ -1862,27 +1900,27 @@ AI也帶來學習的新動能，TWNIC說明，市話樣本中具生成式AI使�
 
 
 ---
-### AI淨零／沃旭取得大肚1號840MW開發容量　規劃透過CPPA售電
+### 台積電ADR挫1.79%　法人：台指期結算台股力守前低
 
-*2026-12-15 20:57｜更新：2026-12-15 22:14｜梁家柔*
+*2026-12-16 07:58｜更新：2026-12-16 08:05｜鍾榮峰*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_672053250620_202601070171000000.jpg?w=800&ssl=1&quality=75" alt="圖為離岸風電。 （中央社檔案照片）"></div><p align="center"><em>圖為離岸風電。 （中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1538_wmky_94881105444593_202606300105000000.jpg?w=800&ssl=1&quality=75" alt="民眾關注台股走勢。（中央社檔案照片）"></div><p align="center"><em>民眾關注台股走勢。（中央社檔案照片）</em></p>
 
-數位轉型已是產業進行式，人工智慧、淨零碳排更是政府與企業面對的兩大挑戰，攸關台灣未來競爭力。中央社第一線採訪團隊，深入報導政府與百工百業如何運用AI優化生產流程、驅動綠色創新，見證台灣產業再一次躍升。
+（中央社記者 鍾榮峰 台北16日電）甲骨文（Oracle）展望佳股價漲9.8%，不過輝達（NVIDIA）挫跌3.56%，台積電ADR跌1.79%，美AI晶片股跌，4大指數盡墨，台指期夜盤收35788點下跌196點，台積電期貨夜盤收1990點下跌9點，美股期指電子盤震盪。
 
-（中央社記者 梁家柔 台北15日電）經濟部今天公告離岸風電區塊開發第3期選商結果，由沃旭能源的大肚1號離岸風場拿到第1序位。沃旭能源表示，已順利獲配大肚1號離岸風電計畫840MW開發容量，目前計劃將透過長期企業購售電協議（CPPA），提供企業穩定綠電。
+期貨法人指出，今天台指期結算，17日央行召開理監事會利率決策動向受囑，美國時間17日盤後美光（Micron）公布財報，以及美國商務部長盧特尼克（Howard Lutnick）將出席參議院重要聽證會，說明輝達高階晶片流入中國事宜等變數，台股後續留意台積電站穩2000元整數關卡，本週下半週盤勢力守前波低點35442點，若變數鈍化，下週有機會反彈。
 
-經濟部今天公告離岸風電區塊開發第3期選商結果，哥本哈根基礎建設基金（CIP）的「渢妙3號離岸風場」，與沃旭能源的「大肚1號離岸風場」皆通過申請案，並由大肚1號離岸風場拿到第1序位，可優先於明年第1季完成簽約。
+法人分析，12月下旬外資開始放假，預期台股交易相對清淡，投信為主，年底仍有集團和投信作帳行情，力拚反彈走勢。
 
-沃旭能源今天透過新聞稿宣布，於經濟部離岸風電區塊開發3-3選商中，順利獲配大肚1號離岸風電計畫840MW開發容量，未來將持續推進開發大肚1號計畫，待通過最終投資決定後，預計於2031年完工商轉。
+道瓊工業指數大跌786.04點或1.62%，收報47713.51點，標普500指數下挫91.12點或1.3%，收6893.46點；那斯達克指數滑落202.32點或0.87%，收23106.43點，費城半導體指數下跌45.9點或0.52%，收8840.19點。
 
-沃旭能源表示，此次獲配是深耕台灣離岸風電市場的重要里程碑，延續過去10年在台灣累積的豐富經驗，以及成功建置近2GW離岸風電裝置容量的實績。
+輝達股價收盤下挫3.56%，收在119.22美元，較10月6日觸及的高點下殺50%，市值蒸發近2.9兆美元（約新台幣96兆元）。SK海力士ADR跌5.38%、超微（AMD）勁揚1.78%，英特爾（Intel）跌1.04%，日月光投控ADR跌4.03%。
 
-沃旭能源指出，大肚1號離岸風電計畫規劃透過長期企業購售電協議（CPPA），向企業客戶供應大量穩定綠電，進一步支持台灣產業減碳及能源轉型。
+台股加權指數15日下跌926.11點，收36102.06點，成交值新台幣6019.83億元，三大法人合計賣超298.42億元，其中自營商買超5.34億元，投信賣超213.99億元，外資及陸資賣超89.77億元。法人分析，應是投資人擔心台股不確定因素或有資金需求，先保守退場，進而大量贖回ETF變現，造成ETF經理人跟著被迫賣股變現。
 
-展望未來，沃旭能源表示，將推進大肚1號離岸風電計畫的技術、商務及許可相關作業，準備和經濟部簽訂行政契約、啟動海域場址調查、取得完整環境影響評估審查及後續電業籌設許可，並洽談及簽署CPPA。
+在台指期淨部位方面，三大法人15日淨空單增加3697口，淨空單部位來到789口，其中外資淨空單增加1497口至9萬3429口。
 
-CIP表示，CIP在台10年，以彰芳西島、中能、渢妙1號、渢妙2號離岸風場的準時交付、紮實開發，締造堅強的實績，未來會持續懷抱初心，與政府、產業鏈、銀行團、台電與綠電客戶繼續前行。（編輯：張良知）1151215
+投資人對人工智慧（AI）熱潮疑慮未消，美科技股下挫，拖累台灣股匯同步走弱。新台幣兌美元15日收盤收33.118元，貶值7.8分，改寫逾半個月新低。（編輯：張均懋）1151216
 
 ---
 
@@ -1890,7 +1928,7 @@ CIP表示，CIP在台10年，以彰芳西島、中能、渢妙1號、渢妙2號�
 
 <div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/ad300x223.jpg?w=800&ssl=1&quality=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1900,41 +1938,7 @@ CIP表示，CIP在台10年，以彰芳西島、中能、渢妙1號、渢妙2號�
 
 <div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：哥本哈根基礎建設基金、淨零台灣、減碳、離岸風電、綠電、經濟部、沃旭能源
-
-
----
-### 鴻海砸逾46億元取得台灣和暄綠能全數股份　布局綠色能源
-
-*2026-12-15 20:56｜更新：2026-12-15 21:54｜鍾榮峰*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/1200x900_wmky_7323224529_202603100211000000.jpg?w=800&ssl=1&quality=50" alt="圖為鴻海土城總部一隅。（中央社檔案照片）"></div><p align="center"><em>圖為鴻海土城總部一隅。（中央社檔案照片）</em></p>
-
-（中央社記者 鍾榮峰 台北15日電）鴻海擴大布局再生能源事業，傍晚公告子公司義和能源向英商TAIWAN CUBE SOLAR INVESTMENT LIMITED交易取得台灣和暄綠能全數股份，交易數量4487萬4908股，交易總金額約新台幣46.74億元。鴻海指出，此次交易為長期投資。
-
-根據官網，台灣和暄綠能（HEXA Renewables）是基礎建設投資基金I Squared Capital旗下再生能源平台，鎖定布局亞太市場的綠能開發與永續事業。
-
-官網資料顯示，台灣和暄綠能於2020年成立，積極拓展台灣市場，未來數年預計在台灣投資超過新台幣300億元，開發與營運超過1GW/GWh的再生能源與儲能案場，提供涵蓋開發、設計、建設到營運的一站式綠能專案管理服務，支援人工智慧AI與半導體等高耗電產業穩定用電，推動台灣產業升級與能源轉型。
-
-台灣和暄綠能除了彰濱水面型案場（192MW）穩定商轉外，也配合政策推動漁電共生開發，布局雲林、嘉義、台南，並逐步拓展至風電、地熱與儲能等多元領域。（編輯：楊蘭軒）1151215
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></div>
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=800&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/appstore.svg" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://imgcdn.cna.com.tw/www/website/img/googleplay.svg" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：鴻海、綠電、人工智慧
+標籤：甲骨文、盧特尼克、美光、台積電、台股、輝達
 
 
 ---

@@ -6,7 +6,7 @@
 
 发表时间： 15/12/2026 - 21:50
 
-<div align="center"><img src="https://s.rfi.fr/media/display/6ea12d04-edce-11f1-8554-7f8fe5b7a3f8/w:1024/p:16x9/2026-11-23T141712Z-473099447-RC27ZNA7H9F2-RTRMADP-3-NVIDIA-CEO.jpg" alt="特朗普和黄仁勋"></div><p align="center"><em>特朗普和黄仁勋</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ea12d04-edce-11f1-8554-7f8fe5b7a3f8%2Fw%3A1024%2Fp%3A16x9%2F2026-11-23T141712Z-473099447-RC27ZNA7H9F2-RTRMADP-3-NVIDIA-CEO.jpg&q=75" alt="特朗普和黄仁勋"></div><p align="center"><em>特朗普和黄仁勋</em></p>
 
 特朗普和黄仁勋 REUTERS - Evan Vucci
 
@@ -40,13 +40,13 @@
 
 *2026-12-15 23:45｜阿曼亭*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 16/12/2026 - 00:45
 
 欢迎收听要闻分析节目，本次节目的主题是看G20峰会期间，中国国家主席习近平先后会见欧盟委员会主席冯德莱恩、欧洲理事会主席科斯塔和法国总统马克龙。
 
-<div align="center"><img src="https://s.rfi.fr/media/display/5b6563da-0db7-11ea-999e-005056bfe576/w:1024/p:16x9/yao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5b6563da-0db7-11ea-999e-005056bfe576%2Fw%3A1024%2Fp%3A16x9%2Fyao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg&q=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
 
 要闻分析 RFI
 
@@ -92,7 +92,7 @@
 
 发表时间： 15/12/2026 - 21:15 更改时间： 15/12/2026 - 21:18
 
-<div align="center"><img src="https://s.rfi.fr/media/display/3602c8c2-f8b9-11f1-afe2-b345180e84f4/w:1024/p:16x9/AP26349674296453.jpg" alt="2026年12月15日星期二，在迈阿密举行的二十国集团（G20）峰会结束后，俄罗斯外交部长谢尔盖·拉夫罗夫向记者发表讲话。"></div><p align="center"><em>2026年12月15日星期二，在迈阿密举行的二十国集团（G20）峰会结束后，俄罗斯外交部长谢尔盖·拉夫罗夫向记者发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3602c8c2-f8b9-11f1-afe2-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26349674296453.jpg&q=75" alt="2026年12月15日星期二，在迈阿密举行的二十国集团（G20）峰会结束后，俄罗斯外交部长谢尔盖·拉夫罗夫向记者发表讲话。"></div><p align="center"><em>2026年12月15日星期二，在迈阿密举行的二十国集团（G20）峰会结束后，俄罗斯外交部长谢尔盖·拉夫罗夫向记者发表讲话。</em></p>
 
 2026年12月15日星期二，在迈阿密举行的二十国集团（G20）峰会结束后，俄罗斯外交部长谢尔盖·拉夫罗夫向记者发表讲话。 © AP Photo/Rebecca Blackwell - Rebecca Blackwell
 
@@ -116,7 +116,7 @@
 
 发表时间： 15/12/2026 - 21:12 更改时间： 15/12/2026 - 21:17
 
-<div align="center"><img src="https://s.rfi.fr/media/display/2dccd1dc-f4ba-11f1-874d-efe0e62d6892/w:1024/p:16x9/AP-Markus-Schreiber-1.jpg" alt="2026年12月10日星期四，德国东部萨克森-安哈尔特州新当选州长、极右翼政党“德国选择党”（AfD）成员乌尔里希·齐格蒙德抵达德国联邦议院上院（联邦参议院），参加在柏林举行的联邦州长会议，并在抵达时接受媒体采访。"></div><p align="center"><em>2026年12月10日星期四，德国东部萨克森-安哈尔特州新当选州长、极右翼政党“德国选择党”（AfD）成员乌尔里希·齐格蒙德抵达德国联邦议院上院（联邦参议院），参加在柏林举行的联邦州长会议，并在抵达时接受媒体采访。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2dccd1dc-f4ba-11f1-874d-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2FAP-Markus-Schreiber-1.jpg&q=75" alt="2026年12月10日星期四，德国东部萨克森-安哈尔特州新当选州长、极右翼政党“德国选择党”（AfD）成员乌尔里希·齐格蒙德抵达德国联邦议院上院（联邦参议院），参加在柏林举行的联邦州长会议，并在抵达时接受媒体采访。"></div><p align="center"><em>2026年12月10日星期四，德国东部萨克森-安哈尔特州新当选州长、极右翼政党“德国选择党”（AfD）成员乌尔里希·齐格蒙德抵达德国联邦议院上院（联邦参议院），参加在柏林举行的联邦州长会议，并在抵达时接受媒体采访。</em></p>
 
 2026年12月10日星期四，德国东部萨克森-安哈尔特州新当选州长、极右翼政党“德国选择党”（AfD）成员乌尔里希·齐格蒙德抵达德国联邦议院上院（联邦参议院），参加在柏林举行的联邦州长会议，并在抵达时接受媒体采访。 AP Photo/Markus Schreiber - Markus Schreiber
 
@@ -138,7 +138,7 @@
 
 发表时间： 15/12/2026 - 20:58 更改时间： 16/12/2026 - 00:43
 
-<div align="center"><img src="https://s.rfi.fr/media/display/85f71d62-b5e1-11f1-a6b1-4d220c210a04/w:1024/p:16x9/AP26146481253686.jpg" alt="新生儿，示意图"></div><p align="center"><em>新生儿，示意图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F85f71d62-b5e1-11f1-a6b1-4d220c210a04%2Fw%3A1024%2Fp%3A16x9%2FAP26146481253686.jpg&q=75" alt="新生儿，示意图"></div><p align="center"><em>新生儿，示意图</em></p>
 
 新生儿，示意图 AP Photo/Evgeniy Maloletka - Evgeniy Maloletka
 
@@ -168,7 +168,7 @@
 
 发表时间： 15/12/2026 - 20:06 更改时间： 15/12/2026 - 20:07
 
-<div align="center"><img src="https://s.rfi.fr/media/display/c0dd42b8-ef33-11f1-bf25-bb901a9e300d/w:1024/p:16x9/CPI-IMG-E3561.jpg" alt="2026年11月23日，国际刑事法院的主入口。"></div><p align="center"><em>2026年11月23日，国际刑事法院的主入口。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc0dd42b8-ef33-11f1-bf25-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2FCPI-IMG-E3561.jpg&q=75" alt="2026年11月23日，国际刑事法院的主入口。"></div><p align="center"><em>2026年11月23日，国际刑事法院的主入口。</em></p>
 
 2026年11月23日，国际刑事法院的主入口。 © Stéphanie Maupas/RFI
 
@@ -192,7 +192,7 @@
 
 发表时间： 15/12/2026 - 19:48
 
-<div align="center"><img src="https://s.rfi.fr/media/display/1446a81c-f8b8-11f1-9563-93f4f5b28d02/w:1024/p:16x9/2026-12-01T084521Z-2086495261-RC2F4EAIVKF6-RTRMADP-3-EUROPE-AUTOS-SALES-TESLA.jpg" alt="资料图片：2025年4月24日，在法国巴黎附近的瓦朗顿，特斯拉电动汽车陈列在该公司的一处交付中心内。"></div><p align="center"><em>资料图片：2025年4月24日，在法国巴黎附近的瓦朗顿，特斯拉电动汽车陈列在该公司的一处交付中心内。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1446a81c-f8b8-11f1-9563-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-01T084521Z-2086495261-RC2F4EAIVKF6-RTRMADP-3-EUROPE-AUTOS-SALES-TESLA.jpg&q=75" alt="资料图片：2025年4月24日，在法国巴黎附近的瓦朗顿，特斯拉电动汽车陈列在该公司的一处交付中心内。"></div><p align="center"><em>资料图片：2025年4月24日，在法国巴黎附近的瓦朗顿，特斯拉电动汽车陈列在该公司的一处交付中心内。</em></p>
 
 资料图片：2025年4月24日，在法国巴黎附近的瓦朗顿，特斯拉电动汽车陈列在该公司的一处交付中心内。 © Benoit Tessier, Reuters
 
@@ -214,7 +214,7 @@
 
 *2026-12-15 22:31｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社纽约15日电） 华尔街股市早盘一度反弹，随后气势消退，笼罩人工智慧（AI）发展布局和未来利率走向的不确定性，拖累美股今天收盘尽墨。
 
@@ -236,7 +236,7 @@
 
 *2026-12-15 21:31｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社纽约15日电） 美国纽约联邦准备银行总裁威廉斯（John Williams）今天表示，他预估联准会2027年将进一步调高基准利率，以应对居高不下的通膨。
 
@@ -262,7 +262,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 *2026-12-15 18:31｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社佛州多罗16日电） 20国集团（G20）峰会领袖设法应付人工智慧（AI）技术迅速发展带来的潜在危害之际，美国总统川普今天称拒绝任何建立「全球主义体制」监管AI的企图。
 
@@ -290,7 +290,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 *2026-12-15 18:09｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 AI建设与利率前景不明 欧洲三大股市收低
 
@@ -314,7 +314,7 @@ AI建设与利率前景不明 欧洲三大股市收低
 
 *2026-12-15 17:32｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社美国多罗15日电） 美国总统川普今天表示，土耳其已移除一套俄罗斯防空系统，很快将能取得长期以来争取购买的F-35战机。华府先前因为安卡拉拥有这套系统，而阻止出售这款美制战机。
 
@@ -346,7 +346,7 @@ AI建设与利率前景不明 欧洲三大股市收低
 
 发表时间： 15/12/2026 - 19:41 更改时间： 15/12/2026 - 19:44
 
-<div align="center"><img src="https://s.rfi.fr/media/display/69a9fde4-f6c5-11f1-b646-2733bb4eb9ba/w:1024/p:16x9/AFP-20261212-AA-13122026-3084624-v1-MidRes-MemorialSetUpForJackyLiangAtFortHami.jpg" alt="2026年12月12日，一名女子在纽约布鲁克林汉密尔顿堡公园大道地铁站献花，悼念华裔主厨梁杰基——他于12月4日因在该站遭遇袭击而身亡。"></div><p align="center"><em>2026年12月12日，一名女子在纽约布鲁克林汉密尔顿堡公园大道地铁站献花，悼念华裔主厨梁杰基——他于12月4日因在该站遭遇袭击而身亡。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F69a9fde4-f6c5-11f1-b646-2733bb4eb9ba%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261212-AA-13122026-3084624-v1-MidRes-MemorialSetUpForJackyLiangAtFortHami.jpg&q=75" alt="2026年12月12日，一名女子在纽约布鲁克林汉密尔顿堡公园大道地铁站献花，悼念华裔主厨梁杰基——他于12月4日因在该站遭遇袭击而身亡。"></div><p align="center"><em>2026年12月12日，一名女子在纽约布鲁克林汉密尔顿堡公园大道地铁站献花，悼念华裔主厨梁杰基——他于12月4日因在该站遭遇袭击而身亡。</em></p>
 
 2026年12月12日，一名女子在纽约布鲁克林汉密尔顿堡公园大道地铁站献花，悼念华裔主厨梁杰基——他于12月4日因在该站遭遇袭击而身亡。 © OLGA FEDOROVA / Anadolu via AFP
 
@@ -368,7 +368,7 @@ AI建设与利率前景不明 欧洲三大股市收低
 
 发表时间： 15/12/2026 - 19:22
 
-<div align="center"><img src="https://s.rfi.fr/media/display/78777662-f8b4-11f1-9ebb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T100005Z-777923509-RC2NFGAQZQCD-RTRMADP-3-NVIDIA-CEO-ALICE.jpg" alt="资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。"></div><p align="center"><em>资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F78777662-f8b4-11f1-9ebb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T100005Z-777923509-RC2NFGAQZQCD-RTRMADP-3-NVIDIA-CEO-ALICE.jpg&q=75" alt="资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。"></div><p align="center"><em>资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。</em></p>
 
 资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。 © Dado Ruvic, Reuters
 
@@ -394,7 +394,7 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 发表时间： 15/12/2026 - 18:57 更改时间： 15/12/2026 - 18:59
 
-<div align="center"><img src="https://s.rfi.fr/media/display/e90f3f0a-f8ae-11f1-8081-216aed18483f/w:1024/p:16x9/2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg" alt="12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe90f3f0a-f8ae-11f1-8081-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
 
 12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。 © 路透社图片
 
@@ -426,7 +426,7 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 发表时间： 15/12/2026 - 19:03
 
-<div align="center"><img src="https://s.rfi.fr/media/display/d7efbf12-f8b1-11f1-b132-93f4f5b28d02/w:1024/p:16x9/2026-12-15T160403Z-1528250884-RC2E8PA8YCWU-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg" alt="2026年12月15日，在乌克兰某未公开地点，一群裹着国旗的乌克兰战俘在交换后一同归来。"></div><p align="center"><em>2026年12月15日，在乌克兰某未公开地点，一群裹着国旗的乌克兰战俘在交换后一同归来。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7efbf12-f8b1-11f1-b132-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T160403Z-1528250884-RC2E8PA8YCWU-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg&q=75" alt="2026年12月15日，在乌克兰某未公开地点，一群裹着国旗的乌克兰战俘在交换后一同归来。"></div><p align="center"><em>2026年12月15日，在乌克兰某未公开地点，一群裹着国旗的乌克兰战俘在交换后一同归来。</em></p>
 
 2026年12月15日，在乌克兰某未公开地点，一群裹着国旗的乌克兰战俘在交换后一同归来。 © Alina Smutko, Reuters
 
@@ -452,7 +452,7 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://s.rfi.fr/media/display/efd1cb04-f8aa-11f1-83c2-93f4f5b28d02/w:1024/p:16x9/Capture-3833.jpg" alt="日本首相高市早苗于15日在二十国集团峰会会场内，与中国国家主席习近平进行了交谈。"></div><p align="center"><em>日本首相高市早苗于15日在二十国集团峰会会场内，与中国国家主席习近平进行了交谈。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fefd1cb04-f8aa-11f1-83c2-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FCapture-3833.jpg&q=75" alt="日本首相高市早苗于15日在二十国集团峰会会场内，与中国国家主席习近平进行了交谈。"></div><p align="center"><em>日本首相高市早苗于15日在二十国集团峰会会场内，与中国国家主席习近平进行了交谈。</em></p>
 
 日本首相高市早苗于15日在二十国集团峰会会场内，与中国国家主席习近平进行了交谈。 © 网络图片
 
@@ -472,7 +472,7 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 发表时间： 15/12/2026 - 17:54 更改时间： 15/12/2026 - 18:00
 
-<div align="center"><img src="https://s.rfi.fr/media/display/a5a3288a-f89f-11f1-a5e7-93f4f5b28d02/w:1024/p:16x9/AP26349548224103.jpg" alt="12月15日，美国总统特朗普在迈阿密举行的二十国集团峰会期间，在一次签字仪式上发表讲话。"></div><p align="center"><em>12月15日，美国总统特朗普在迈阿密举行的二十国集团峰会期间，在一次签字仪式上发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa5a3288a-f89f-11f1-a5e7-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26349548224103.jpg&q=75" alt="12月15日，美国总统特朗普在迈阿密举行的二十国集团峰会期间，在一次签字仪式上发表讲话。"></div><p align="center"><em>12月15日，美国总统特朗普在迈阿密举行的二十国集团峰会期间，在一次签字仪式上发表讲话。</em></p>
 
 12月15日，美国总统特朗普在迈阿密举行的二十国集团峰会期间，在一次签字仪式上发表讲话。 © 美联社图片
 
@@ -504,7 +504,7 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 发表时间： 15/12/2026 - 15:29 更改时间： 15/12/2026 - 16:32
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/9210ed34-e0f3-11f1-87de-f71d22e7fea9/w:1024/p:16x9/2026-11-15T112742Z-1126522605-RC2138A6839V-RTRMADP-3-NVIDIA-CEO.jpg?w=800&ssl=1&quality=75" alt="2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。"></div><p align="center"><em>2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9210ed34-e0f3-11f1-87de-f71d22e7fea9%2Fw%3A1024%2Fp%3A16x9%2F2026-11-15T112742Z-1126522605-RC2138A6839V-RTRMADP-3-NVIDIA-CEO.jpg&q=75" alt="2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。"></div><p align="center"><em>2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。</em></p>
 
 2024年6月2日，在2024年台北国际电脑展上，英伟达首席执行官黄仁勋在发表主题演讲后，与中国女商人黄乐打招呼。 © 路透社图片
 
@@ -570,7 +570,7 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 发表时间： 15/12/2026 - 16:29 更改时间： 15/12/2026 - 16:30
 
-<div align="center"><img src="https://s.rfi.fr/media/display/f1295a72-80ef-11f1-8428-005056a97e36/w:1024/p:16x9/2026-07-16T040506Z-41808582-RC28HKAUMDGD-RTRMADP-3-USA-TRUMP-BRAZIL-TARIFFS.jpg" alt="美国贸易代表格里尔资料图片"></div><p align="center"><em>美国贸易代表格里尔资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff1295a72-80ef-11f1-8428-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2F2026-07-16T040506Z-41808582-RC28HKAUMDGD-RTRMADP-3-USA-TRUMP-BRAZIL-TARIFFS.jpg&q=75" alt="美国贸易代表格里尔资料图片"></div><p align="center"><em>美国贸易代表格里尔资料图片</em></p>
 
 美国贸易代表格里尔资料图片 © 路透社图片
 
@@ -596,13 +596,13 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 *2026-12-15 15:23｜林兰*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 15/12/2026 - 16:23
 
 迈阿密20国集团峰会第二天，能源和人工智能成为会议两大重点，这是东道主美国为此次峰会所设立的核心议题。特朗普将呼吁各主要经济体增加能源生产，加强AI创新领域的合作，借此推动全球经济增长。而在峰会接近尾声之际，外界尤其关注中美领导人今天的会晤，在这一两人今年的第四次会晤中，能否就延长即将在1月10日到期的中美贸易休战备受关注。
 
-<div align="center"><img src="https://s.rfi.fr/media/display/4a6630f6-f89b-11f1-ac1f-216aed18483f/w:1024/p:16x9/2026-12-15T025424Z-853425879-RC218PAN10VN-RTRMADP-3-G20-SUMMIT.jpg" alt="2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平出席晚宴。"></div><p align="center"><em>2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平出席晚宴。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4a6630f6-f89b-11f1-ac1f-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T025424Z-853425879-RC218PAN10VN-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平出席晚宴。"></div><p align="center"><em>2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平出席晚宴。</em></p>
 
 2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平出席晚宴。 REUTERS - Jonathan Ernst
 
@@ -636,13 +636,13 @@ CBS News报道，这些晶片据称用于多个国防项目，包括核武研发
 
 *2026-12-15 14:43｜夏榕*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 15/12/2026 - 15:43
 
 周二12月15日出刊的法国主要日报头版关注国内新闻，例如《解放报》推出明年法国总统大选专题。与此同时，各报国际版面持续解析G20迈阿密峰会，《回声报》的迈阿密特派记者发回报道指出，G20峰会间隙，中国对欧盟态度忽冷忽热！
 
-<div align="center"><img src="https://s.rfi.fr/media/display/a68c990c-f87c-11f1-99fd-2f75c4d19738/w:1024/p:16x9/2026-12-15T032723Z-1661940229-RC228PA1PG2C-RTRMADP-3-G20-SUMMIT.jpg" alt="US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026."></div><p align="center"><em>US President Donald Trump, China&#x27;s President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders&#x27; Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa68c990c-f87c-11f1-99fd-2f75c4d19738%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T032723Z-1661940229-RC228PA1PG2C-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026."></div><p align="center"><em>US President Donald Trump, China&#x27;s President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders&#x27; Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026.</em></p>
 
 US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026. REUTERS - Jonathan Ernst
 
@@ -694,7 +694,7 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 发表时间： 15/12/2026 - 11:30
 
-<div align="center"><img src="https://s.rfi.fr/media/display/f057b4d8-d6d9-11f0-b73f-005056bfb2b6/w:1024/p:16x9/Une-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff057b4d8-d6d9-11f0-b73f-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2FUne-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png&q=75" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
 
 欧洲议会议员支持“欧洲制造”等相关规定 © REUTERS - POOL
 
@@ -714,13 +714,13 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 *2026-12-15 23:27｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 第一次播音 06:00 - 07:00（北京时间）
 
 法广2026年12月16日第一次播音北京时间6点至7点
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/26293c24-61e4-11ea-a991-005056a98db9/w:1024/p:16x9/WB161909-RFI-CN-20150122.png?w=800&ssl=1&quality=75" alt="Podcast"></div><p align="center"><em>Podcast</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F26293c24-61e4-11ea-a991-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2FWB161909-RFI-CN-20150122.png&q=75" alt="Podcast"></div><p align="center"><em>Podcast</em></p>
 
 Podcast © FMM
 
@@ -742,13 +742,13 @@ Podcast © FMM
 
 *2026-12-15 16:00｜更新：2026-12-15 16:02｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c3968476-7000-11ed-8449-005056a90284/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-deuxiemediffusion.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 第二次播音 19:00 - 20:00（北京时间）
 
 法广2026年12月15日第二次播音 北京时间19至20点
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/bd5893f2-ee4a-11f1-9d1c-f9cf020caef6/w:1024/p:16x9/Micro-Screenshot-2026-12-02-131918.jpg?w=800&ssl=1&quality=75" alt="法广"></div><p align="center"><em>法广</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbd5893f2-ee4a-11f1-9d1c-f9cf020caef6%2Fw%3A1024%2Fp%3A16x9%2FMicro-Screenshot-2026-12-02-131918.jpg&q=75" alt="法广"></div><p align="center"><em>法广</em></p>
 
 法广2026年12月14日第二次播音 北京时间19至20点
 
@@ -768,13 +768,13 @@ Podcast © FMM
 
 *2026-12-15 00:17｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 第一次播音 06:00 - 07:00（北京时间）
 
 法广2026年12月15日第一次播音北京时间6点至7点
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/26293c24-61e4-11ea-a991-005056a98db9/w:1024/p:16x9/WB161909-RFI-CN-20150122.png?w=800&ssl=1&quality=75" alt="Podcast"></div><p align="center"><em>Podcast</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F26293c24-61e4-11ea-a991-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2FWB161909-RFI-CN-20150122.png&q=75" alt="Podcast"></div><p align="center"><em>Podcast</em></p>
 
 Podcast © FMM
 
@@ -800,7 +800,7 @@ Podcast © FMM
 
 发表时间： 15/12/2026 - 11:43 更改时间： 15/12/2026 - 13:28
 
-<div align="center"><img src="https://s.rfi.fr/media/display/1bcb27f0-f874-11f1-9e71-833189f0ed14/w:1024/p:16x9/Capture-3832.jpg" alt="美国司法部公布的邵树伟和廖益贤资料图片"></div><p align="center"><em>美国司法部公布的邵树伟和廖益贤资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1bcb27f0-f874-11f1-9e71-833189f0ed14%2Fw%3A1024%2Fp%3A16x9%2FCapture-3832.jpg&q=75" alt="美国司法部公布的邵树伟和廖益贤资料图片"></div><p align="center"><em>美国司法部公布的邵树伟和廖益贤资料图片</em></p>
 
 美国司法部公布的邵树伟和廖益贤资料图片 © 网络图片
 
@@ -836,13 +836,13 @@ Megaspeed曾于上月表示，英伟达首席执行官黄仁勋的婚外情对�
 
 *2026-12-15 14:31｜加拿大特约记者 温晓平*
 
-<div align="center"><img src="https://s.rfi.fr/media/display/99d32f62-6fe8-11ed-9481-005056bfb2b6/w:480/p:1x1/carre-3000-%E5%8C%97%E7%BE%8E%E6%9D%A5%E9%B8%BF-ameriquedunordord.jpg" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99d32f62-6fe8-11ed-9481-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%258C%2597%25E7%25BE%258E%25E6%259D%25A5%25E9%25B8%25BF-ameriquedunordord.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 15/12/2026 - 15:31
 
 美加贸易战持续近两年，特朗普政府反复加征的关税与主权威胁言论，正从根本上改写北美数十年来高度一体化的消费模式。最新民调与海关数据揭示了一个极具讽刺意味的转折：当华盛顿试图以高墙围堵中国供应链之际，加拿大消费者却用实际行动抛弃美国品牌，当中最大得益者是中国。
 
-<div align="center"><img src="https://s.rfi.fr/media/display/304a57e6-f568-11f1-8370-af8654021c81/w:1024/p:16x9/AP26344573752711.jpg" alt="2026年12月10日，加拿大总理马克-卡尼与加拿大安全情报局局长丹尼尔·罗杰斯（Daniel Rogers，左）及公共安全部长加里·阿南达桑加里（Gary Anandasangaree）一同出席在渥太华加拿大安全情报局（CSIS）总部举行的新闻发布会。"></div><p align="center"><em>2026年12月10日，加拿大总理马克-卡尼与加拿大安全情报局局长丹尼尔·罗杰斯（Daniel Rogers，左）及公共安全部长加里·阿南达桑加里（Gary Anandasangaree）一同出席在渥太华加拿大安全情报局（CSIS）总部举行的新闻发布会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F304a57e6-f568-11f1-8370-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2FAP26344573752711.jpg&q=75" alt="2026年12月10日，加拿大总理马克-卡尼与加拿大安全情报局局长丹尼尔·罗杰斯（Daniel Rogers，左）及公共安全部长加里·阿南达桑加里（Gary Anandasangaree）一同出席在渥太华加拿大安全情报局（CSIS）总部举行的新闻发布会。"></div><p align="center"><em>2026年12月10日，加拿大总理马克-卡尼与加拿大安全情报局局长丹尼尔·罗杰斯（Daniel Rogers，左）及公共安全部长加里·阿南达桑加里（Gary Anandasangaree）一同出席在渥太华加拿大安全情报局（CSIS）总部举行的新闻发布会。</em></p>
 
 2026年12月10日，加拿大总理马克-卡尼与加拿大安全情报局局长丹尼尔·罗杰斯（Daniel Rogers，左）及公共安全部长加里·阿南达桑加里（Gary Anandasangaree）一同出席在渥太华加拿大安全情报局（CSIS）总部举行的新闻发布会。 Justin Tang/The Canadian Press v - Justin Tang
 
@@ -902,7 +902,7 @@ Megaspeed曾于上月表示，英伟达首席执行官黄仁勋的婚外情对�
 
 发表时间： 15/12/2026 - 11:18 更改时间： 15/12/2026 - 11:19
 
-<div align="center"><img src="https://s.rfi.fr/media/display/6c5c7ea2-f870-11f1-8444-85715af6f68d/w:1024/p:16x9/2026-12-14T171524Z-984914927-RC2T7PA2ST23-RTRMADP-3-G20-SUMMIT-1.jpg" alt="12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。"></div><p align="center"><em>12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c5c7ea2-f870-11f1-8444-85715af6f68d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T171524Z-984914927-RC2T7PA2ST23-RTRMADP-3-G20-SUMMIT-1.jpg&q=75" alt="12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。"></div><p align="center"><em>12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。</em></p>
 
 12月14日，在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议上，俄罗斯总统普京通过远程方式发表讲话，其画面出现在屏幕上；欧盟委员会主席冯德莱恩在一旁注视。 © 路透社图片
 
@@ -962,7 +962,7 @@ Megaspeed曾于上月表示，英伟达首席执行官黄仁勋的婚外情对�
 
 发表时间： 15/12/2026 - 09:50
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/fa0a8592-ecdb-11f0-b49c-005056bf30b7/w:1024/p:16x9/2025-12-31T011553Z-827378250-RC2NFGAYZT27-RTRMADP-3-BYTEDANCE-NVIDIA-CHIPS.jpg?w=800&ssl=1&quality=75" alt="Illustration shows Nvidia logo and Chinese flag"></div><p align="center"><em>Illustration shows Nvidia logo and Chinese flag</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffa0a8592-ecdb-11f0-b49c-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2F2025-12-31T011553Z-827378250-RC2NFGAYZT27-RTRMADP-3-BYTEDANCE-NVIDIA-CHIPS.jpg&q=75" alt="Illustration shows Nvidia logo and Chinese flag"></div><p align="center"><em>Illustration shows Nvidia logo and Chinese flag</em></p>
 
 Illustration shows Nvidia logo and Chinese flag REUTERS - Dado Ruvic
 
@@ -992,7 +992,7 @@ Illustration shows Nvidia logo and Chinese flag REUTERS - Dado Ruvic
 
 发表时间： 15/12/2026 - 08:41
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f503d702-f85a-11f1-854a-69cf48cc74da/w:1024/p:16x9/2026-12-14T162046Z-280028481-RC2S7PAHMV88-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China's President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders' Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026."></div><p align="center"><em>Japan&#x27;s Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China&#x27;s President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders&#x27; Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff503d702-f85a-11f1-854a-69cf48cc74da%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T162046Z-280028481-RC2S7PAHMV88-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China's President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders' Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026."></div><p align="center"><em>Japan&#x27;s Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China&#x27;s President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders&#x27; Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026.</em></p>
 
 Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, China's President Xi Jinping, and US President Donald Trump attend the first plenary session at the G20 Leaders' Summit at Trump National Doral resort in Doral, Florida, a suburb of Miami, on December 14, 2026. via REUTERS - OLI SCARFF
 
@@ -1028,7 +1028,7 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 发表时间： 15/12/2026 - 09:43
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f17a5ff4-f0dd-11f1-9bee-bb901a9e300d/w:1024/p:16x9/2026-12-03T164614Z-148962279-RC2G0PAE1985-RTRMADP-3-EUROPE-SECURITY-GERMANY-BRITAIN.jpg?w=800&ssl=1&quality=75" alt="2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。"></div><p align="center"><em>2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff17a5ff4-f0dd-11f1-9bee-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-03T164614Z-148962279-RC2G0PAE1985-RTRMADP-3-EUROPE-SECURITY-GERMANY-BRITAIN.jpg&q=75" alt="2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。"></div><p align="center"><em>2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。</em></p>
 
 2026年12月3日，德国外交部长约翰·瓦德富尔在柏林举行的新闻发布会上发言。 © 路透社图片
 
@@ -1058,13 +1058,13 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 *2026-12-15 11:32｜更新：2026-12-15 13:22｜罗拉*
 
-<div align="center"><img src="https://s.rfi.fr/media/display/ea0ba1e6-12d8-11ea-b111-005056a99247/w:480/p:1x1/science-2.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fea0ba1e6-12d8-11ea-b111-005056a99247%2Fw%3A480%2Fp%3A1x1%2Fscience-2.jpg&q=75"></div>
 
 发表时间： 15/12/2026 - 12:32
 
 法国国家信息与自动化研究院 (Inria)）和初创公司 Datacraft 最新发出的研究显示人工智能在企业中除了让生产力提升和收益增加之外，还会在企业中留下企业难以预测的副作用。
 
-<div align="center"><img src="https://s.rfi.fr/media/display/5bb29d52-d6a1-11f1-aa47-695cb59fade5/w:1024/p:16x9/AP26289259936992.jpg" alt="身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用"></div><p align="center"><em>身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5bb29d52-d6a1-11f1-aa47-695cb59fade5%2Fw%3A1024%2Fp%3A16x9%2FAP26289259936992.jpg&q=75" alt="身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用"></div><p align="center"><em>身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用</em></p>
 
 身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用 © Ahn Young-joon / AP Photo
 
@@ -1100,13 +1100,13 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 *2026-12-14 14:32｜艾米*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=800&ssl=1&quality=75" alt="法国生活"></div><p align="center"><em>法国生活</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd05a247e-b451-11ee-94f4-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fmain-paris--autre-angle-v3.png&q=75" alt="法国生活"></div><p align="center"><em>法国生活</em></p>
 
 发表时间： 14/12/2026 - 15:32
 
 如今在法国做年轻人更难吗？这是一段时间以来，尤其是法国高中大学生抗议潮以来，媒体高度关注的话题，报道分析的一个焦点集中在Z 世代和婴儿潮一代之间代际冲突。退休、工作、住房等引发 Z 世代和婴儿潮一代之间代际冲突的热门话题。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/10d7825e-c709-11f1-adf6-e362370cce2e/w:1024/p:16x9/2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg?w=800&ssl=1&quality=75" alt="2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F10d7825e-c709-11f1-adf6-e362370cce2e%2Fw%3A1024%2Fp%3A16x9%2F2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg&q=75" alt="2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
 
 2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。 REUTERS - Abdul Saboor
 
@@ -1144,13 +1144,13 @@ Japan's Prime Minister Sanae Takaichi, British Prime Minister Andy Burnham, Chin
 
 *2026-12-14 12:04｜东京特约记者 楚良一*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2c48bb24-6fe8-11ed-8e84-005056bfb2b6/w:480/p:1x1/carre-3000-%E4%B8%9C%E4%BA%AC%E4%B8%93%E6%A0%8F-relationssinojaponaises.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2c48bb24-6fe8-11ed-8e84-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25B8%259C%25E4%25BA%25AC%25E4%25B8%2593%25E6%25A0%258F-relationssinojaponaises.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 14/12/2026 - 13:04
 
 最近，一起有关一名日本自卫队员疑遭同僚等集体凌虐致死大案浮出水面：一名20多岁的日本陆上自卫队男性三等陆尉，在今年9月参加了于长野县松本市举行的所谓“私下训练”后死亡。据悉，此次“私下训练”由一名陆上自卫队退役人员和现役的自卫队员策划的。至少有7个人参加了这次所谓“私下训练”，其中两名现役自卫队员充当“受训者”的角色，其他人充当所谓“指导者”。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0527ed5e-c24f-11f1-96db-73f176a2394c/w:1024/p:16x9/AP26277348834813.jpg?w=800&ssl=1&quality=75" alt="Les États-Unis comptent environ 54 000 militaires stationnés au Japon, principalement à Okinawa. Ici, l'une de leurs bases militaires dans la ville de Ginowan, le 18 février 2025."></div><p align="center"><em>Les États-Unis comptent environ 54 000 militaires stationnés au Japon, principalement à Okinawa. Ici, l&#x27;une de leurs bases militaires dans la ville de Ginowan, le 18 février 2025.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0527ed5e-c24f-11f1-96db-73f176a2394c%2Fw%3A1024%2Fp%3A16x9%2FAP26277348834813.jpg&q=75" alt="Les États-Unis comptent environ 54 000 militaires stationnés au Japon, principalement à Okinawa. Ici, l'une de leurs bases militaires dans la ville de Ginowan, le 18 février 2025."></div><p align="center"><em>Les États-Unis comptent environ 54 000 militaires stationnés au Japon, principalement à Okinawa. Ici, l&#x27;une de leurs bases militaires dans la ville de Ginowan, le 18 février 2025.</em></p>
 
 Les États-Unis comptent environ 54 000 militaires stationnés au Japon, principalement à Okinawa. Ici, l'une de leurs bases militaires dans la ville de Ginowan, le 18 février 2025. AP Photo/Hiro Komae - Hiro Komae
 
@@ -1214,13 +1214,13 @@ Les États-Unis comptent environ 54 000 militaires stationnés au Japon, princip
 
 *2026-12-14 11:42｜林兰*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cbf8333e-e753-11f1-a540-1bac47ab2f5d/w:480/p:1x1/carre-3000-%E4%BB%8A%E6%97%A5%E7%BB%8F%E6%B5%8E-economie.jpg?w=800&ssl=1&quality=75" alt="今日经济"></div><p align="center"><em>今日经济</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcbf8333e-e753-11f1-a540-1bac47ab2f5d%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25BB%258A%25E6%2597%25A5%25E7%25BB%258F%25E6%25B5%258E-economie.jpg&q=75" alt="今日经济"></div><p align="center"><em>今日经济</em></p>
 
 发表时间： 14/12/2026 - 12:42
 
 在为期两天的美国迈阿密20国集团峰会期间，美国总统特朗普预计周一将与越南签署双边贸易协定，美国官员表示，与印度的贸易谈判也已非常接近达成，但美墨、美加之间的贸易议题仍面临分歧与谈判变数。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d8d5fae8-ed05-11f1-8198-1991d4929b54/w:1024/p:16x9/2026-11-25T135439Z-1707021412-RC21VOAK4F71-RTRMADP-3-USA-TRUMP-TARIFFS.jpg?w=800&ssl=1&quality=75" alt="printed miniature model of US President Donald Trump, the Vietnam flag and the word &quot;Tariffs\"></div><p align="center"><em>printed miniature model of US President Donald Trump, the Vietnam flag and the word &quot;Tariffs\</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd8d5fae8-ed05-11f1-8198-1991d4929b54%2Fw%3A1024%2Fp%3A16x9%2F2026-11-25T135439Z-1707021412-RC21VOAK4F71-RTRMADP-3-USA-TRUMP-TARIFFS.jpg&q=75" alt="printed miniature model of US President Donald Trump, the Vietnam flag and the word &quot;Tariffs\"></div><p align="center"><em>printed miniature model of US President Donald Trump, the Vietnam flag and the word &quot;Tariffs\</em></p>
 
 printed miniature model of US President Donald Trump, the Vietnam flag and the word "Tariffs\ REUTERS - Dado Ruvic
 
@@ -1260,13 +1260,13 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 *2026-12-14 09:35｜更新：2026-12-14 09:35｜特约专栏作者:赵越胜*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/80653c80-6ffe-11ed-801c-005056a90284/w:480/p:1x1/carre-3000-%E6%AC%A7%E6%B4%B2%E6%80%9D%E6%83%B3%E6%96%87%E5%8C%96%E9%95%BF%E5%BB%8A-penseesetcultureseuropeennes.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F80653c80-6ffe-11ed-801c-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25AC%25A7%25E6%25B4%25B2%25E6%2580%259D%25E6%2583%25B3%25E6%2596%2587%25E5%258C%2596%25E9%2595%25BF%25E5%25BB%258A-penseesetcultureseuropeennes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 14/12/2026 - 10:35
 
 西方政治思想是希腊人首创。政治生活是每一希腊公民必须参与的日常活动，他不仅表明公民身份，还证明一个人的道德品性。只有在希腊，参与政治活动是一种道德要求。 在希腊人眼中，一个逃避政治生活的人是一个有缺陷的人，因为建设和保卫城邦是义务，责 任。正是这样一种认知，产生了政治，因为政治的实质就是处理个人与国家的相互关系。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/138ab518-760d-11f1-aac3-005056a97e36/w:1024/p:16x9/East-Facade-of-the-Parthenon-on-July-23-2019-%E4%BD%8D%E4%BA%8E%E9%9B%85%E5%85%B8%E5%8D%AB%E5%9F%8E%E7%9A%84%E5%B8%95%E7%89%B9%E5%86%9C%E7%A5%9E%E5%BA%99-%E6%98%AF%E4%B8%BA%E5%A5%B3%E7%A5%9E%E9%9B%85%E5%85%B8%E5%A8%9C%E8%80%8C%E5%BB%BA-%E5%AE%83%E6%98%AF%E5%8F%A4%E5%B8%8C%E8%85%8A%E6%96%87%E6%98%8E%E7%9A%84%E6%A0%87%E5%BF%97%E6%80%A7%E7%AC%A6%E5%8F%B7%E4%B9%8B%E4%B8%80.jpg?w=800&ssl=1&quality=75" alt="位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片"></div><p align="center"><em>位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F138ab518-760d-11f1-aac3-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FEast-Facade-of-the-Parthenon-on-July-23-2019-%25E4%25BD%258D%25E4%25BA%258E%25E9%259B%2585%25E5%2585%25B8%25E5%258D%25AB%25E5%259F%258E%25E7%259A%2584%25E5%25B8%2595%25E7%2589%25B9%25E5%2586%259C%25E7%25A5%259E%25E5%25BA%2599-%25E6%2598%25AF%25E4%25B8%25BA%25E5%25A5%25B3%25E7%25A5%259E%25E9%259B%2585%25E5%2585%25B8%25E5%25A8%259C%25E8%2580%258C%25E5%25BB%25BA-%25E5%25AE%2583%25E6%2598%25AF%25E5%258F%25A4%25E5%25B8%258C%25E8%2585%258A%25E6%2596%2587%25E6%2598%258E%25E7%259A%2584%25E6%25A0%2587%25E5%25BF%2597%25E6%2580%25A7%25E7%25AC%25A6%25E5%258F%25B7%25E4%25B9%258B%25E4%25B8%2580.jpg&q=75" alt="位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片"></div><p align="center"><em>位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片</em></p>
 
 位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片 © 维基百科 古希腊文明图片
 
@@ -1296,7 +1296,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 15/12/2026 - 08:20 更改时间： 15/12/2026 - 09:12
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f9a0e0ca-f7dd-11f1-a5b2-af8654021c81/w:1024/p:16x9/AP26348596603417.jpg?w=800&ssl=1&quality=75" alt="12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。"></div><p align="center"><em>12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff9a0e0ca-f7dd-11f1-a5b2-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2FAP26348596603417.jpg&q=75" alt="12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。"></div><p align="center"><em>12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。</em></p>
 
 12月14日，在迈阿密特朗普国家多拉尔度假村举行的二十国集团峰会全体会议上，美国总统特朗普在与中国国家主席习近平并肩而坐时发言；他们的对面是加拿大总理卡尼。 © 美联社图片
 
@@ -1324,7 +1324,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 15/12/2026 - 08:15
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/33377c44-f857-11f1-a93f-81092073cb3d/w:1024/p:16x9/15-12-%E9%A9%BB%E6%B8%AF%E5%85%AC%E5%8F%B8%E6%95%B0%E7%9B%AE%E8%BF%9E%E7%BB%AD%E4%B8%89%E5%B9%B4%E5%88%9B%E6%96%B0%E9%AB%98-%E8%81%98%E7%94%A8%E4%BA%BA%E6%95%B0%E5%A2%9E%E5%B9%85%E5%88%99%E4%B8%8D%E5%8F%8A%E4%BC%81%E4%B8%9A%E6%95%B0%E7%9B%AE%E5%A2%9E%E5%B9%85-%E7%BD%91%E4%B8%8A%E8%B5%84%E6%96%99%E5%9B%BE%E7%89%87.jpg?w=800&ssl=1&quality=75" alt="驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。"></div><p align="center"><em>驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F33377c44-f857-11f1-a93f-81092073cb3d%2Fw%3A1024%2Fp%3A16x9%2F15-12-%25E9%25A9%25BB%25E6%25B8%25AF%25E5%2585%25AC%25E5%258F%25B8%25E6%2595%25B0%25E7%259B%25AE%25E8%25BF%259E%25E7%25BB%25AD%25E4%25B8%2589%25E5%25B9%25B4%25E5%2588%259B%25E6%2596%25B0%25E9%25AB%2598-%25E8%2581%2598%25E7%2594%25A8%25E4%25BA%25BA%25E6%2595%25B0%25E5%25A2%259E%25E5%25B9%2585%25E5%2588%2599%25E4%25B8%258D%25E5%258F%258A%25E4%25BC%2581%25E4%25B8%259A%25E6%2595%25B0%25E7%259B%25AE%25E5%25A2%259E%25E5%25B9%2585-%25E7%25BD%2591%25E4%25B8%258A%25E8%25B5%2584%25E6%2596%2599%25E5%259B%25BE%25E7%2589%2587.jpg&q=75" alt="驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。"></div><p align="center"><em>驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。</em></p>
 
 驻港公司数目连续三年创新高，聘用人数增幅则不及企业数目增幅。 © 网上资料图片
 
@@ -1346,13 +1346,13 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 *2026-12-15 00:11｜阿曼亭*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 15/12/2026 - 01:11
 
 俄罗斯总统普京通过视频方式远程参加G20峰会，欧洲各国领导人团结一致，纷纷呼吁普京结束乌克兰战争。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0c6066c4-4505-11ea-93b3-005056bf87d6/w:1024/p:16x9/yao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg?w=800&ssl=1&quality=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0c6066c4-4505-11ea-93b3-005056bf87d6%2Fw%3A1024%2Fp%3A16x9%2Fyao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg&q=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
 
 要闻分析 RFI
 
@@ -1406,7 +1406,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 14/12/2026 - 23:45 更改时间： 15/12/2026 - 00:26
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0f68f040-f79e-11f1-9318-79671445f994/w:1024/p:16x9/AP26348146042603.jpg?w=800&ssl=1&quality=75" alt="甘肃会宁县地震已造成6４人死亡。"></div><p align="center"><em>甘肃会宁县地震已造成6４人死亡。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0f68f040-f79e-11f1-9318-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26348146042603.jpg&q=75" alt="甘肃会宁县地震已造成6４人死亡。"></div><p align="center"><em>甘肃会宁县地震已造成6４人死亡。</em></p>
 
 甘肃会宁县地震已造成6４人死亡。 Anonymous/Xinhua via AP - Anonymous
 
@@ -1442,7 +1442,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 14/12/2026 - 21:48
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b2d2907c-f7ff-11f1-b828-51ed6efca356/w:1024/p:16x9/AP23198721856298-1.jpg?w=800&ssl=1&quality=75" alt="资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。"></div><p align="center"><em>资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb2d2907c-f7ff-11f1-b828-51ed6efca356%2Fw%3A1024%2Fp%3A16x9%2FAP23198721856298-1.jpg&q=75" alt="资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。"></div><p align="center"><em>资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。</em></p>
 
 资料图片——2021年8月11日，摩洛哥拉巴特外交部大楼内悬挂着摩洛哥国旗和以色列国旗。 © Mosa'ab Elshamy, AP
 
@@ -1464,7 +1464,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 14/12/2026 - 21:30
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e990679c-f6c4-11f1-acd2-efe0e62d6892/w:1024/p:16x9/AFP-20261213-MEI-USA-WDIM-NYJLD-20261212-001-v1-MidRes-NewYorkJackieLiangDemons.jpg?w=800&ssl=1&quality=75" alt="美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。"></div><p align="center"><em>美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe990679c-f6c4-11f1-acd2-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-MEI-USA-WDIM-NYJLD-20261212-001-v1-MidRes-NewYorkJackieLiangDemons.jpg&q=75" alt="美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。"></div><p align="center"><em>美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。</em></p>
 
 美国纽约华裔厨师梁杰财遭三名未成年人在地铁站围殴致死。 © WALID IBRAHIM / Middle East Images via AFP
 
@@ -1520,7 +1520,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 14/12/2026 - 20:22
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b09dadac-f7f3-11f1-b5b8-2dd007c79b74/w:1024/p:16x9/2026-12-14T183923Z-893429012-RC21H2AWB3Q8-RTRMADP-3-PEOPLE-RAONI-METUKTIRE.jpg?w=800&ssl=1&quality=75" alt="资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。"></div><p align="center"><em>资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb09dadac-f7f3-11f1-b5b8-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T183923Z-893429012-RC21H2AWB3Q8-RTRMADP-3-PEOPLE-RAONI-METUKTIRE.jpg&q=75" alt="资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。"></div><p align="center"><em>资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。</em></p>
 
 资料图片：2023年8月4日，巴西原住民首领拉奥尼·梅图库蒂雷。 REUTERS - Ueslei Marcelino
 
@@ -1542,7 +1542,7 @@ printed miniature model of US President Donald Trump, the Vietnam flag and the w
 
 发表时间： 14/12/2026 - 20:19 更改时间： 14/12/2026 - 20:40
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/05782cb4-f7d9-11f1-bac2-af8654021c81/w:1024/p:16x9/2026-12-14T155939Z-1595292631-RC2R7PAZEY3Y-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026."></div><p align="center"><em>Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d&#x27;autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F05782cb4-f7d9-11f1-bac2-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T155939Z-1595292631-RC2R7PAZEY3Y-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026."></div><p align="center"><em>Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d&#x27;autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026.</em></p>
 
 Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres dirigeants du G20 posent pour une photo de groupe lors de la première journée du sommet des dirigeants du G20, au club de golf Trump National Doral Miami, à Doral, en Floride (États-Unis), le 14 décembre 2026. © Jonathan Ernst / Reuters
 
@@ -1568,13 +1568,13 @@ Sans le Russe Sergueï Lavrov, le président américain Donald Trump et d'autres
 
 *2026-12-14 12:11｜罗拉*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 14/12/2026 - 13:11
 
 法国报纸头版关注国内新闻，《费加罗报》报道中右翼总统候选人利斯纳尔周日在里昂举行的2027年法国总统大选前的首次集会，他把自己定义为“自由之风”，支持者们对他够进入第二轮投票的想法兴奋。对此《解放报》报道利斯纳尔本次竞选集会上重申自己是应对极右翼勒庞和极左翼梅朗雄的最佳候选人，强调他如果进入第二轮决选也可以为法国人提供另一种选择。《回声报》头版报道经过数周的马拉松辩论，法国政府将推出新预算。关于中国方面的消息《费加罗报》报道在迈阿密举行的G20峰会，中美两国领袖努力维持脆弱的缓和关系。对此《回声报》的分析指出西方国家领袖分别与习近平会晤很难取得实质性进展。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e78344b8-f789-11f1-8a1b-2733bb4eb9ba/w:1024/p:16x9/AP26348024381486.jpg?w=800&ssl=1&quality=75" alt="Le président Donald Trump participe à une réunion avec le ministre saoudien de la Défense, Khalid bin Salman Al Saud, en amont du sommet du G20, au Trump National Doral Miami, le dimanche 13 décembre 2026, à Doral, en Floride."></div><p align="center"><em>Le président Donald Trump participe à une réunion avec le ministre saoudien de la Défense, Khalid bin Salman Al Saud, en amont du sommet du G20, au Trump National Doral Miami, le dimanche 13 décembre 2026, à Doral, en Floride.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe78344b8-f789-11f1-8a1b-2733bb4eb9ba%2Fw%3A1024%2Fp%3A16x9%2FAP26348024381486.jpg&q=75" alt="Le président Donald Trump participe à une réunion avec le ministre saoudien de la Défense, Khalid bin Salman Al Saud, en amont du sommet du G20, au Trump National Doral Miami, le dimanche 13 décembre 2026, à Doral, en Floride."></div><p align="center"><em>Le président Donald Trump participe à une réunion avec le ministre saoudien de la Défense, Khalid bin Salman Al Saud, en amont du sommet du G20, au Trump National Doral Miami, le dimanche 13 décembre 2026, à Doral, en Floride.</em></p>
 
 Le président Donald Trump participe à une réunion avec le ministre saoudien de la Défense, Khalid bin Salman Al Saud, en amont du sommet du G20, au Trump National Doral Miami, le dimanche 13 décembre 2026, à Doral, en Floride. © AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -1614,7 +1614,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 14/12/2026 - 13:10
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5508ebc6-eab2-11f1-bd22-77d069279b82/w:1024/p:16x9/2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg?w=800&ssl=1&quality=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5508ebc6-eab2-11f1-bd22-77d069279b82%2Fw%3A1024%2Fp%3A16x9%2F2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg&q=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）</em></p>
 
 资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片） REUTERS - Tingshu Wang
 
@@ -1670,7 +1670,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 13/12/2026 - 21:17
 
-<div align="center"><img src="https://s.rfi.fr/media/display/40cace22-f732-11f1-aa34-af8654021c81/w:1024/p:16x9/2026-12-13T032551Z-1124972183-RC2M6PAPH28I-RTRMADP-3-USA-CRIME-NEW-YORK-PROTESTS.jpg" alt="2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。"></div><p align="center"><em>2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F40cace22-f732-11f1-aa34-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F2026-12-13T032551Z-1124972183-RC2M6PAPH28I-RTRMADP-3-USA-CRIME-NEW-YORK-PROTESTS.jpg&q=75" alt="2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。"></div><p align="center"><em>2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。</em></p>
 
 2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。 REUTERS - Ed Ou
 
@@ -1704,13 +1704,13 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 *2026-12-12 23:36｜安东尼*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 13/12/2026 - 00:36
 
 美国白宫表示，美国总统特朗普将于周二在G20峰会结束后，于迈阿密设晚宴款待中国国家主席习近平，但预计这次会晤不会有重大声明发布。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0c6066c4-4505-11ea-93b3-005056bf87d6/w:1024/p:16x9/yao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg?w=800&ssl=1&quality=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0c6066c4-4505-11ea-93b3-005056bf87d6%2Fw%3A1024%2Fp%3A16x9%2Fyao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg&q=75" alt="要闻分析"></div><p align="center"><em>要闻分析</em></p>
 
 要闻分析 RFI
 
@@ -1764,7 +1764,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 12/12/2026 - 21:44 更改时间： 12/12/2026 - 22:03
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3b0c7798-f65a-11f1-a52d-79671445f994/w:1024/p:16x9/2026-12-12T171507Z-799514455-RC2H6PAP6E6R-RTRMADP-3-USA-CRIME-NEW-YORK.jpg?w=800&ssl=1&quality=75" alt="2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。"></div><p align="center"><em>2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3b0c7798-f65a-11f1-a52d-79671445f994%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T171507Z-799514455-RC2H6PAP6E6R-RTRMADP-3-USA-CRIME-NEW-YORK.jpg&q=75" alt="2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。"></div><p align="center"><em>2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。</em></p>
 
 2026年12月12日，在美国纽约市曼哈顿，人们参加了一场纪念42岁厨师梁杰财的抗议活动。 REUTERS - Eduardo Munoz
 
@@ -1820,7 +1820,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 12/12/2026 - 15:38 更改时间： 12/12/2026 - 16:34
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/612b2386-f63a-11f1-9302-250d84a13695/w:1024/p:16x9/AP26267589733521.jpg?w=800&ssl=1&quality=75" alt="2026年9月24日，中国国家主席习近平的夫人彭丽媛陪同美国第一夫人梅拉尼娅·特朗普参观史密森尼国家亚洲艺术博物馆时，观看儿童表演并做出反应。"></div><p align="center"><em>2026年9月24日，中国国家主席习近平的夫人彭丽媛陪同美国第一夫人梅拉尼娅·特朗普参观史密森尼国家亚洲艺术博物馆时，观看儿童表演并做出反应。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F612b2386-f63a-11f1-9302-250d84a13695%2Fw%3A1024%2Fp%3A16x9%2FAP26267589733521.jpg&q=75" alt="2026年9月24日，中国国家主席习近平的夫人彭丽媛陪同美国第一夫人梅拉尼娅·特朗普参观史密森尼国家亚洲艺术博物馆时，观看儿童表演并做出反应。"></div><p align="center"><em>2026年9月24日，中国国家主席习近平的夫人彭丽媛陪同美国第一夫人梅拉尼娅·特朗普参观史密森尼国家亚洲艺术博物馆时，观看儿童表演并做出反应。</em></p>
 
 2026年9月24日，中国国家主席习近平的夫人彭丽媛陪同美国第一夫人梅拉尼娅·特朗普参观史密森尼国家亚洲艺术博物馆时，观看儿童表演并做出反应。 © 美联社图片
 
@@ -1834,57 +1834,17 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 
 ---
-### 法国世界报 - 美国：纽约地铁凶杀案再次引发关于青少年司法制度辩论
-
-*2026-12-14 20:29｜更新：2026-12-14 20:30｜艾娃*
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
-
-发表时间： 14/12/2026 - 21:29
-
-《市场质疑 OpenAI 的战略》是周一 出版的法国晚报《世界报》头版关注的标题，指出竞争、营收、支出……关于 ChatGPT 母公司未来发展的方向，正在人工智能领域引发广泛的讨论；尽管OpenAI尚未上市，但金融市场已经开始对这家行业巨头商业模式的稳健性产生质疑；OpenAI 预测，其2026 年的支出将达到 450 亿美元，比之前的预期高出 80%，而同期收入预计为 350 亿美元；在短期盈利能力更强的企业级人工智能领域，由萨姆·奥尔特曼（ Sam Altman） 领导的 OpenAI 正被来自 Anthropic公司的竞争，其人工智能助手 Claude 在这一领域已经走在ChatGPT前面。至于面向普通消费者的人工智能助手市场，OpenAI 希望进一步挖掘 ChatGPT 的商业价值，尤其是通过引入网络购物功能，将用户的流量转化为收入。
-
-<div align="center"><img src="https://s.rfi.fr/media/display/40cace22-f732-11f1-aa34-af8654021c81/w:1024/p:16x9/2026-12-13T032551Z-1124972183-RC2M6PAPH28I-RTRMADP-3-USA-CRIME-NEW-YORK-PROTESTS.jpg" alt="2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。"></div><p align="center"><em>2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。</em></p>
-
-2026年12月12日，美国纽约市布鲁克林区，在汉密尔顿堡公园大道（Fort Hamilton Parkway）地铁站附近，人们为42岁的厨师“杰基”蔡杰良（“Jacky” Jie Cai Liang）举行了纪念活动。他此前在同一地铁站的站台上遭人袭击，因伤势过重而不幸身亡。 REUTERS - Ed Ou
-
-在国际版面刊登的名为《纽约地铁凶杀案再次引发关于青少年司法制度辩论》的专稿，介绍了华裔厨师梁杰财在纽约地铁里遭袭重伤不治案不仅在纽约亚裔社区引发强烈愤慨，也重新点燃了美国社会有关未成年人刑事责任和司法惩罚的争论。美国总统特朗普借此推动修改相关法律，主张在涉及暴力犯罪时，允许未成年人按照成年人接受审判。
-
-法国《世界报》驻纽约记者的这篇文章详细介绍了梁杰财受害的过程。指出这起案件在纽约亚裔社区引发强烈震动。案件发生后，连续两个周末，美国多个城市的亚裔民众举行集会，悼念这名遇害的华裔男子，并要求司法部门严惩凶手。
-
-一些参加集会的民众表示，这起袭击的暴力程度令人震惊。对他们来说，这不仅是一起孤立的刑事案件，也再次唤起了亚裔社区对自身安全的担忧。
-
-事实上，纽约华人社区此前已经发生过多起针对亚裔人士的致命袭击。新冠疫情期间，针对亚裔的种族歧视和仇恨言行更使这种不安全感加剧。
-
-不过，目前尚无证据证明这次袭击具有种族主义动机。三名行凶者分别为12岁和17岁的两名男孩，以及一名15岁的女孩，这三名青少年均为非洲裔美国人，但案发前双方究竟发生了什么言语冲突，监控录像并未提供明确答案。一些亚裔示威者则认为，社会对针对不同族裔的暴力事件存在不同程度的关注。他们借用美国反警察暴力运动的口号“黑人的命也是命”，要求政治人物同样重视亚裔人的生命安全。
-
-这场愤怒也将矛头指向美国的未成年人司法制度。三名涉案行凶者均已被捕。其中，17岁的男孩因涉嫌谋杀和致命殴打，将面临刑事审判，最高可能被判处25年监禁。而真正引发争议的是年仅12岁的男孩。
-
-根据纽约州现行法律，未满13岁的儿童不能被送交刑事法院审判。这名男孩目前被安置在青少年机构，可能面临最长五年的监管，其中包括18个月的封闭式拘留，之后转入开放式教育机构，相关措施还可能延长至其21岁。
-
-这一处罚安排令不少示威者无法接受。现场有人打出标语：“既然已经到了杀人的年龄，就应该承担坐牢的责任”。并认为，现行法律对严重暴力犯罪的未成年人惩罚过轻。
-
-美国总统特朗普也介入了这场争论。他在社交媒体上要求迅速修改针对未成年人的司法规则，并于12月10日签署行政令，要求司法部与各州合作，推动在涉及严重暴力犯罪时，允许未成年人按照成年人接受审判。特朗普同时感谢中国国家主席习近平协助梁杰财家人赴美。
-
-面对亚裔社区的不满，纽约市长承认，事发后政府最初的反应不够及时，并宣布在地铁系统增派100名警察。纽约州州长则调动国民警卫队，在200多个地铁站加强部署。
-
-《世界报》的文章在最后指出，统计数据令人费解。纽约市的凶杀案数量已降至二战以来的最低水平，地铁也比以往更加安全。但地铁凶杀案的数量仍然令人担忧，尤其是在新冠疫情爆发后，自2020年以来，平均每年发生7起凶杀案，相比之下，1997年至2019年间平均每年发生2起。12月4日，就在梁杰财在医院去世的当天，37岁的迈克尔·布朗（Michael Brown）在同一条地铁线路上因争抢座位而被刺身亡。他是今年的第十名受害者。
-
-標籤：美国、社会、美洲、法国世界报
-
-
----
 ### 法国报纸摘要 - 中国高层整肃风暴加剧 习近平为第四个任期提前布局
 
 *2026-12-12 13:41｜艾娃*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 12/12/2026 - 14:41
 
 周六出版的法国各大全国性报纸的头版头条主要关注法国国内新闻。《退休、工作、住房：代际之战》是右派费加罗报关注的重点，指出半个世纪以来，法国年轻人的贫困率翻了一番，而退休人员的贫困率却下降了三分之二。总理勒科尔努刚刚宣布了一项“代际协议”。该报称：法国年轻人指责长辈让他们背上了沉重的债务，购买力也日益下降。而老年人则反驳说，自己当年既无享受现代生活的舒适，也无法环游世界，更无法获得新的社会福利。在年轻的劳动者和婴儿潮一代之间，一场代际之战正在激烈上演。随着总统大选的临近，候选人将无法回避关于代际财富公平分配的根本性辩论。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5508ebc6-eab2-11f1-bd22-77d069279b82/w:1024/p:16x9/2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg?w=800&ssl=1&quality=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5508ebc6-eab2-11f1-bd22-77d069279b82%2Fw%3A1024%2Fp%3A16x9%2F2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg&q=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
 
 资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。 REUTERS - Tingshu Wang
 
@@ -1916,13 +1876,13 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 *2026-12-12 13:40｜台北特约记者 陈筱涵*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1931358e-6ff2-11ed-95fe-005056bfb2b6/w:480/p:1x1/carre-3000-%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AF%AD-microconversations.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1931358e-6ff2-11ed-95fe-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%25BE%25AE%25E8%25A8%2580%25E5%25BE%25AE%25E8%25AF%25AD-microconversations.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 12/12/2026 - 14:40
 
 11月25日一名42岁的中国移民厨师梁杰财（Jacky Jie Cai Liang）在美国纽约布鲁克林下班搭地铁回家途中在列车上遭3名未成年的美国青少年围殴重创，最后重伤不治。对一些亚裔纽约人来说，这起案件激起了他们熟悉的一种恐惧感。虽然美国检方表示，目前尚未发现任何证据显示这些攻击者是因为梁杰财的族裔背景而锁定他。但纽约华人社会已感受到对其自身的威胁，并走上街头高呼：「华人的命也是命」。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1fe13e18-f34e-11f1-a908-6f4f4903fd92/w:1024/p:16x9/2026-12-07T192422Z-1432698950-RC273PAYFRQW-RTRMADP-3-USA-CRIME-NEW-YORK.jpg?w=800&ssl=1&quality=75" alt="42岁的华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。"></div><p align="center"><em>42岁的华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1fe13e18-f34e-11f1-a908-6f4f4903fd92%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T192422Z-1432698950-RC273PAYFRQW-RTRMADP-3-USA-CRIME-NEW-YORK.jpg&q=75" alt="42岁的华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。"></div><p align="center"><em>42岁的华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。</em></p>
 
 42岁的华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。 Jiming Wu via REUTERS - Jiming Wu via gofundme
 
@@ -1998,7 +1958,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 10/12/2026 - 23:32
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/8cc7c1a4-f4e9-11f1-b109-f11af202405b/w:1024/p:16x9/2026-12-10T134247Z-856758035-RC205PAAQXK4-RTRMADP-3-RUSSIA-PUTIN.jpg?w=800&ssl=1&quality=75" alt="2026年12月10日，俄罗斯总统弗拉基米尔·普京在莫斯科出席年度记者会及电话问答活动。"></div><p align="center"><em>2026年12月10日，俄罗斯总统弗拉基米尔·普京在莫斯科出席年度记者会及电话问答活动。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8cc7c1a4-f4e9-11f1-b109-f11af202405b%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T134247Z-856758035-RC205PAAQXK4-RTRMADP-3-RUSSIA-PUTIN.jpg&q=75" alt="2026年12月10日，俄罗斯总统弗拉基米尔·普京在莫斯科出席年度记者会及电话问答活动。"></div><p align="center"><em>2026年12月10日，俄罗斯总统弗拉基米尔·普京在莫斯科出席年度记者会及电话问答活动。</em></p>
 
 2026年12月10日，俄罗斯总统弗拉基米尔·普京在莫斯科出席年度记者会及电话问答活动。 REUTERS - Ramil Sitdikov
 
@@ -2036,7 +1996,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 10/12/2026 - 22:56
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/87d673b6-f4e4-11f1-b84b-f7e012e49acf/w:1024/p:16x9/2026-12-10T184809Z-964910166-RC265PA9YWP1-RTRMADP-3-NVIDIA-CEO.jpg?w=800&ssl=1&quality=75" alt="2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。"></div><p align="center"><em>2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F87d673b6-f4e4-11f1-b84b-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T184809Z-964910166-RC265PA9YWP1-RTRMADP-3-NVIDIA-CEO.jpg&q=75" alt="2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。"></div><p align="center"><em>2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。</em></p>
 
 2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。 REUTERS - Evelyn Hockstein
 
@@ -2084,7 +2044,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 10/12/2026 - 22:52
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/aca42d40-e824-11f1-8905-95e072ff0a91/w:1024/p:16x9/AP26322455619306.jpg?w=800&ssl=1&quality=75" alt="中国国家主席习近平在深圳会晤美国总统特朗普。照片摄于2026年11月18日。"></div><p align="center"><em>中国国家主席习近平在深圳会晤美国总统特朗普。照片摄于2026年11月18日。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Faca42d40-e824-11f1-8905-95e072ff0a91%2Fw%3A1024%2Fp%3A16x9%2FAP26322455619306.jpg&q=75" alt="中国国家主席习近平在深圳会晤美国总统特朗普。照片摄于2026年11月18日。"></div><p align="center"><em>中国国家主席习近平在深圳会晤美国总统特朗普。照片摄于2026年11月18日。</em></p>
 
 中国国家主席习近平在深圳会晤美国总统特朗普。照片摄于2026年11月18日。 Maxim Shemetov/Pool Reuters via - Maxim Shemetov
 
@@ -2118,7 +2078,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 10/12/2026 - 22:32 更改时间： 10/12/2026 - 23:23
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2390b7fc-f4e1-11f1-8958-f7e012e49acf/w:1024/p:16x9/2026-12-10T211306Z-1461624467-RC285PA2P0MR-RTRMADP-3-ISRAEL-POLITICS.jpg?w=800&ssl=1&quality=75" alt="Eisenkot wins parliament confidence vote, becomes Israel's prime minister"></div><p align="center"><em>Eisenkot wins parliament confidence vote, becomes Israel&#x27;s prime minister</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2390b7fc-f4e1-11f1-8958-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T211306Z-1461624467-RC285PA2P0MR-RTRMADP-3-ISRAEL-POLITICS.jpg&q=75" alt="Eisenkot wins parliament confidence vote, becomes Israel's prime minister"></div><p align="center"><em>Eisenkot wins parliament confidence vote, becomes Israel&#x27;s prime minister</em></p>
 
 Eisenkot wins parliament confidence vote, becomes Israel's prime minister REUTERS - Amir Cohen
 
@@ -2176,7 +2136,7 @@ Eisenkot wins parliament confidence vote, becomes Israel's prime minister REUTER
 
 One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5f73e568-59fe-11ee-ad09-005056bfb2b6/w:1024/p:9x16/2023_09_23%20Federal%20Sports%20Minister%20Anika%20Wells.jpg?w=800&ssl=1&quality=75" alt="澳大利亚通信部长安妮卡·威尔斯"></div><p align="center"><em>澳大利亚通信部长安妮卡·威尔斯</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5f73e568-59fe-11ee-ad09-005056bfb2b6%2Fw%3A1024%2Fp%3A9x16%2F2023_09_23%2520Federal%2520Sports%2520Minister%2520Anika%2520Wells.jpg&q=75" alt="澳大利亚通信部长安妮卡·威尔斯"></div><p align="center"><em>澳大利亚通信部长安妮卡·威尔斯</em></p>
 
 封面图： 澳大利亚通信部长安妮卡·威尔斯 © RFI
 
@@ -2206,7 +2166,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 发表时间： 10/12/2026 - 15:41 更改时间： 10/12/2026 - 15:43
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a4697296-c986-11f1-9cea-d1d2c32ebb87/w:1024/p:16x9/rodan-can-6cqJPeTIuls-unsplash.jpg?w=800&ssl=1&quality=75" alt="资料图片"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa4697296-c986-11f1-9cea-d1d2c32ebb87%2Fw%3A1024%2Fp%3A16x9%2Frodan-can-6cqJPeTIuls-unsplash.jpg&q=75" alt="资料图片"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 © Rodan Can / Unsplash
 
@@ -2230,7 +2190,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 发表时间： 10/12/2026 - 00:59 更改时间： 11/12/2026 - 00:40
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/63f86402-f423-11f1-8834-f11af202405b/w:1024/p:16x9/fbd0e967-c970-4d9a-abfa-9044f2f67da0.jpg?w=800&ssl=1&quality=75" alt="2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。"></div><p align="center"><em>2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F63f86402-f423-11f1-8834-f11af202405b%2Fw%3A1024%2Fp%3A16x9%2Ffbd0e967-c970-4d9a-abfa-9044f2f67da0.jpg&q=75" alt="2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。"></div><p align="center"><em>2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。</em></p>
 
 2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。 © 胡雪杨提供
 
@@ -2240,7 +2200,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 胡雪杨用了整整十八年时间拍摄了『童年往事』、『牵牛花』和『上海一九七六』文革三部曲。第一部《童年往事》获1990年奥斯卡大学生电影节最佳故事片，但从未公映，最后一部纪念文革爆发四十周年、文革结束三十周年而作，送审至今20年，到今年2026年，文革爆发五十周年、文革结束六十周年……继续被封杀 !
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/97fb71f4-f428-11f1-b53e-af8654021c81/w:1024/34e8495f-31fa-460a-9b7d-a062a0159f0e.jpg?w=800&ssl=1&quality=75" alt="影片『上海1976』女主角之一。图中场景为中学教学楼过道。"></div><p align="center"><em>影片『上海1976』女主角之一。图中场景为中学教学楼过道。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F97fb71f4-f428-11f1-b53e-af8654021c81%2Fw%3A1024%2F34e8495f-31fa-460a-9b7d-a062a0159f0e.jpg&q=75" alt="影片『上海1976』女主角之一。图中场景为中学教学楼过道。"></div><p align="center"><em>影片『上海1976』女主角之一。图中场景为中学教学楼过道。</em></p>
 
 影片『上海1976』女主角之一。图中场景为中学教学楼过道。 © 胡雪杨提供
 
@@ -2250,7 +2210,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 而同时推出的重头大戏，就是他与严歌苓合作的四十二集系列电影『武汉2020—天边』，这是一部近六小时，每集8—10分钟的非纪录片、非故事片的全新电影! 先在流媒体上线，最终将剪辑合成一部两小时或上下集的三小时电影。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/fb2edd06-f428-11f1-8758-af8654021c81/w:1024/5cc81833-901b-4e43-b075-f9de45dcc744.jpg?w=800&ssl=1&quality=75" alt="影片『武汉2000——天边』一景：大白跟老红卫兵交错而过。"></div><p align="center"><em>影片『武汉2000——天边』一景：大白跟老红卫兵交错而过。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffb2edd06-f428-11f1-8758-af8654021c81%2Fw%3A1024%2F5cc81833-901b-4e43-b075-f9de45dcc744.jpg&q=75" alt="影片『武汉2000——天边』一景：大白跟老红卫兵交错而过。"></div><p align="center"><em>影片『武汉2000——天边』一景：大白跟老红卫兵交错而过。</em></p>
 
 影片『武汉2000——天边』一景：大白跟老红卫兵交错而过。 © 胡雪杨提供
 
@@ -2264,7 +2224,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 他在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得评委会特别奖、最佳长片编剧奖、最佳导演奖特别表彰。影片即将在所有希腊语地区率先公映。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/701db7e0-f424-11f1-bb82-efe0e62d6892/w:1024/501943d2-1266-4c0a-a542-e71031dfdc85.jpg?w=800&ssl=1&quality=75" alt="胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。"></div><p align="center"><em>胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F701db7e0-f424-11f1-bb82-efe0e62d6892%2Fw%3A1024%2F501943d2-1266-4c0a-a542-e71031dfdc85.jpg&q=75" alt="胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。"></div><p align="center"><em>胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。</em></p>
 
 胡雪杨在欧洲拍摄的首部法语故事片『交错』，先后在今年的塞浦路斯国际电影节、希腊伯罗奔尼撒国际电影节获得多项国际大奖。 © 胡雪杨提供
 
@@ -2290,7 +2250,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 当时他还在想：“既然我回到中国，我不如在中国悄悄地拍，反而拍得更好。但是我是一个多么天真和愚蠢的人，既然不让我在国外拍，怎么会让我在中国拍？”
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6f1fb9e4-f42c-11f1-8d85-efe0e62d6892/w:1024/df16427c-7cdb-4829-9a17-b2ccf58ed07e.jpg?w=800&ssl=1&quality=75" alt="『武汉2020——天边』剧照。"></div><p align="center"><em>『武汉2020——天边』剧照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6f1fb9e4-f42c-11f1-8d85-efe0e62d6892%2Fw%3A1024%2Fdf16427c-7cdb-4829-9a17-b2ccf58ed07e.jpg&q=75" alt="『武汉2020——天边』剧照。"></div><p align="center"><em>『武汉2020——天边』剧照。</em></p>
 
 『武汉2020——天边』剧照。 © 胡雪杨提供
 
@@ -2312,7 +2272,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 影片中有一插曲：一男一女两个小偷，武汉封城后东躲西藏像幽灵一般在城中游荡，潜入一座高楼，推开房门，映入眼帘的是封城隔离中染疫而亡死去多日的爷爷奶奶和孙子……
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b5abc872-f42b-11f1-bb17-f11af202405b/w:1024/f6b2881e-0d5a-4308-bb36-f9acd7622f70.jpg?w=800&ssl=1&quality=75" alt="『武汉2020——天边』剧照。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb5abc872-f42b-11f1-bb17-f11af202405b%2Fw%3A1024%2Ff6b2881e-0d5a-4308-bb36-f9acd7622f70.jpg&q=75"></div>
 
 『武汉2020——天边』剧照。 © 胡雪杨提供
 
@@ -2330,7 +2290,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 胡雪扬、严歌苓的个人命运也因这场始于武汉的新冠疫情发生巨大变异。胡雪杨，一个第六代导演的宣言者，以执导多部大片闻名，也因手笔不凡的『上海1976』遭至冷遇，原准备在海外拍摄『武汉2020—手机日记』，记录这场悲剧，却被骗回去“管理起来”。而常年与国内知名导演合作的著名作家严歌苓，痛心于吹哨人李文亮医生之死，愤笔写下『瞒瞒瞒』：“坏事瞒着瞒着就化了的，大事瞒着瞒着就变小的，再瞒一瞒吧。可这病毒只有三微米，什么样的遮天手掌能捂得住？”……严歌苓自此不能自由进出她的故乡。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/129e4a14-f42c-11f1-a414-af8654021c81/w:1024/fa8240a7-2806-4118-a846-8c257b18115d.jpg?w=800&ssl=1&quality=75" alt="胡雪杨导演工作照。"></div><p align="center"><em>胡雪杨导演工作照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F129e4a14-f42c-11f1-a414-af8654021c81%2Fw%3A1024%2Ffa8240a7-2806-4118-a846-8c257b18115d.jpg&q=75" alt="胡雪杨导演工作照。"></div><p align="center"><em>胡雪杨导演工作照。</em></p>
 
 胡雪杨导演工作照。 © 胡雪杨提供
 
@@ -2354,13 +2314,13 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 *2026-12-09 23:49｜安东尼*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 10/12/2026 - 00:49
 
 各位好，我是安东尼，欢迎收听法国世界报摘要。欧盟对华贸易逆差在2026年第三季度单季就达到了1140亿欧元，而2025全年的贸易逆差总额已达3600亿欧元。在这个背景下，12月9日（周三），负责工业战略的欧盟委员会执行副主席斯特凡纳·塞茹尔内（Stéphane Séjourné）提出了一系列立法建议，法国世界报今天说，如果这些措施得以实施，欧盟委员会将有权在无需成员国投票的情况下采取行动。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg?w=800&ssl=1&quality=75" alt="法国世界报"></div><p align="center"><em>法国世界报</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb0f09814-0ec6-11ea-bdff-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg&q=75" alt="法国世界报"></div><p align="center"><em>法国世界报</em></p>
 
 法国世界报 RFI
 
@@ -2406,7 +2366,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 发表时间： 10/12/2026 - 00:14
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/dd5ba56a-f28f-11f1-82de-bb901a9e300d/w:1024/p:16x9/2026-12-07T110435Z-647017976-RC276DAH4ZV6-RTRMADP-3-CHINA-POLITICS-SHANGHAI.jpg?w=800&ssl=1&quality=75" alt="2025年3月4日，中国国务院副总理张国清和上海市委书记陈吉宁在北京人民大会堂出席中国人民政治协商会议开幕式上交谈。2026年12月7日，张国清接替刚刚落马的陈吉宁兼任上海市委书记。"></div><p align="center"><em>2025年3月4日，中国国务院副总理张国清和上海市委书记陈吉宁在北京人民大会堂出席中国人民政治协商会议开幕式上交谈。2026年12月7日，张国清接替刚刚落马的陈吉宁兼任上海市委书记。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdd5ba56a-f28f-11f1-82de-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T110435Z-647017976-RC276DAH4ZV6-RTRMADP-3-CHINA-POLITICS-SHANGHAI.jpg&q=75" alt="2025年3月4日，中国国务院副总理张国清和上海市委书记陈吉宁在北京人民大会堂出席中国人民政治协商会议开幕式上交谈。2026年12月7日，张国清接替刚刚落马的陈吉宁兼任上海市委书记。"></div><p align="center"><em>2025年3月4日，中国国务院副总理张国清和上海市委书记陈吉宁在北京人民大会堂出席中国人民政治协商会议开幕式上交谈。2026年12月7日，张国清接替刚刚落马的陈吉宁兼任上海市委书记。</em></p>
 
 2025年3月4日，中国国务院副总理张国清和上海市委书记陈吉宁在北京人民大会堂出席中国人民政治协商会议开幕式上交谈。2026年12月7日，张国清接替刚刚落马的陈吉宁兼任上海市委书记。 REUTERS - Florence Lo
 
@@ -2442,7 +2402,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 发表时间： 09/12/2026 - 22:55
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ed03b5ca-f41a-11f1-9626-efe0e62d6892/w:1024/p:16x9/2026-12-04T141058Z-711340789-RC211PAYCUC0-RTRMADP-3-USA-TRUMP.jpg?w=800&ssl=1&quality=75" alt="美国总统特朗普。"></div><p align="center"><em>美国总统特朗普。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fed03b5ca-f41a-11f1-9626-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2F2026-12-04T141058Z-711340789-RC211PAYCUC0-RTRMADP-3-USA-TRUMP.jpg&q=75" alt="美国总统特朗普。"></div><p align="center"><em>美国总统特朗普。</em></p>
 
 美国总统特朗普。 REUTERS - Kylie Cooper
 
@@ -2488,7 +2448,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 发表时间： 09/12/2026 - 22:21
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/819dcc7a-f416-11f1-92c4-79671445f994/w:1024/p:16x9/2026-11-10T080200Z-814261518-RC2WKOAMS4NW-RTRMADP-3-G7-FOREIGN.jpg?w=800&ssl=1&quality=75" alt="G7 foreign ministers summit at the Quai d'Orsay in Paris"></div><p align="center"><em>G7 foreign ministers summit at the Quai d&#x27;Orsay in Paris</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F819dcc7a-f416-11f1-92c4-79671445f994%2Fw%3A1024%2Fp%3A16x9%2F2026-11-10T080200Z-814261518-RC2WKOAMS4NW-RTRMADP-3-G7-FOREIGN.jpg&q=75" alt="G7 foreign ministers summit at the Quai d'Orsay in Paris"></div><p align="center"><em>G7 foreign ministers summit at the Quai d&#x27;Orsay in Paris</em></p>
 
 G7 foreign ministers summit at the Quai d'Orsay in Paris via REUTERS - KENZO TRIBOUILLARD
 
@@ -2522,7 +2482,7 @@ G7 foreign ministers summit at the Quai d'Orsay in Paris via REUTERS - KENZO TRI
 
 发表时间： 09/12/2026 - 09:18 更改时间： 09/12/2026 - 09:20
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/078f293c-f3a9-11f1-9ab4-dbc46eed09f8/w:1024/p:16x9/1000056093.jpg?w=800&ssl=1&quality=75" alt="部分宏福苑业主不满港府委任的管理公司处理投票不公，愤而携票离场。"></div><p align="center"><em>部分宏福苑业主不满港府委任的管理公司处理投票不公，愤而携票离场。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F078f293c-f3a9-11f1-9ab4-dbc46eed09f8%2Fw%3A1024%2Fp%3A16x9%2F1000056093.jpg&q=75" alt="部分宏福苑业主不满港府委任的管理公司处理投票不公，愤而携票离场。"></div><p align="center"><em>部分宏福苑业主不满港府委任的管理公司处理投票不公，愤而携票离场。</em></p>
 
 部分宏福苑业主不满港府委任的管理公司处理投票不公，愤而携票离场。 © 麦燕庭提供
 
@@ -2554,13 +2514,13 @@ G7 foreign ministers summit at the Quai d'Orsay in Paris via REUTERS - KENZO TRI
 
 *2026-12-08 23:25｜安德烈*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 09/12/2026 - 00:25
 
 最终，胜负仅取决于区区三票之差，然而在德国现代史上划出一道鸿沟。12月8日是一个不平常的日子，自1949年德意志联邦共和国成立以来首次，一位极右翼人士当选州长，执掌德国16个联邦州中的一个。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/9fca41ca-f357-11f1-8f09-bb901a9e300d/w:1024/p:16x9/2026-12-08T184908Z-1694585596-RC2S3PAGH971-RTRMADP-3-GERMANY-POLITICS-SAXONY-ANHALT-PROTESTS-CANDLES.jpg?w=800&ssl=1&quality=75" alt="2026年12月8日，德国马格德堡，在“点亮灯光，驱散仇恨”抗议活动期间，抗议者将反纳粹符号投射在州政府办公大楼（State Chancellery）的外墙上。此前，德国选择党（AfD）成员齐格蒙德（Ulrich Siegmund）当选为萨克森-安哈尔特州州长。"></div><p align="center"><em>2026年12月8日，德国马格德堡，在“点亮灯光，驱散仇恨”抗议活动期间，抗议者将反纳粹符号投射在州政府办公大楼（State Chancellery）的外墙上。此前，德国选择党（AfD）成员齐格蒙德（Ulrich Siegmund）当选为萨克森-安哈尔特州州长。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9fca41ca-f357-11f1-8f09-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-08T184908Z-1694585596-RC2S3PAGH971-RTRMADP-3-GERMANY-POLITICS-SAXONY-ANHALT-PROTESTS-CANDLES.jpg&q=75" alt="2026年12月8日，德国马格德堡，在“点亮灯光，驱散仇恨”抗议活动期间，抗议者将反纳粹符号投射在州政府办公大楼（State Chancellery）的外墙上。此前，德国选择党（AfD）成员齐格蒙德（Ulrich Siegmund）当选为萨克森-安哈尔特州州长。"></div><p align="center"><em>2026年12月8日，德国马格德堡，在“点亮灯光，驱散仇恨”抗议活动期间，抗议者将反纳粹符号投射在州政府办公大楼（State Chancellery）的外墙上。此前，德国选择党（AfD）成员齐格蒙德（Ulrich Siegmund）当选为萨克森-安哈尔特州州长。</em></p>
 
 2026年12月8日，德国马格德堡，在“点亮灯光，驱散仇恨”抗议活动期间，抗议者将反纳粹符号投射在州政府办公大楼（State Chancellery）的外墙上。此前，德国选择党（AfD）成员齐格蒙德（Ulrich Siegmund）当选为萨克森-安哈尔特州州长。 REUTERS - Christian Mang
 
@@ -2592,7 +2552,7 @@ G7 foreign ministers summit at the Quai d'Orsay in Paris via REUTERS - KENZO TRI
 
 发表时间： 08/12/2026 - 22:48 更改时间： 08/12/2026 - 22:48
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/01fe2a98-f351-11f1-bcfb-39135063a4e7/w:1024/p:16x9/2026-12-02T045940Z-2110855456-RC2GZOAYGZLL-RTRMADP-3-CHINA-ECONOMY.jpg?w=800&ssl=1&quality=75" alt="&quot;1+10&quot; Dialogue meeting in Xiamen"></div><p align="center"><em>&quot;1+10&quot; Dialogue meeting in Xiamen</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F01fe2a98-f351-11f1-bcfb-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2F2026-12-02T045940Z-2110855456-RC2GZOAYGZLL-RTRMADP-3-CHINA-ECONOMY.jpg&q=75" alt="&quot;1+10&quot; Dialogue meeting in Xiamen"></div><p align="center"><em>&quot;1+10&quot; Dialogue meeting in Xiamen</em></p>
 
 "1+10" Dialogue meeting in Xiamen via REUTERS - ADEK BERRY
 
@@ -2622,7 +2582,7 @@ G7 foreign ministers summit at the Quai d'Orsay in Paris via REUTERS - KENZO TRI
 
 发表时间： 08/12/2026 - 22:47
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5c1551f8-8c47-11f1-9b0a-005056bfb2b6/w:1024/p:16x9/Afisul-filmului.jpeg?w=800&ssl=1&quality=75" alt="Afisul filmului La bataille de Gaulle: l’Age de Fer / Bătălia de Gaulle: Vârsta de fier."></div><p align="center"><em>Afisul filmului La bataille de Gaulle: l’Age de Fer / Bătălia de Gaulle: Vârsta de fier.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5c1551f8-8c47-11f1-9b0a-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2FAfisul-filmului.jpeg&q=75" alt="Afisul filmului La bataille de Gaulle: l’Age de Fer / Bătălia de Gaulle: Vârsta de fier."></div><p align="center"><em>Afisul filmului La bataille de Gaulle: l’Age de Fer / Bătălia de Gaulle: Vârsta de fier.</em></p>
 
 Afisul filmului La bataille de Gaulle: l’Age de Fer / Bătălia de Gaulle: Vârsta de fier. © Matei Visniec
 
@@ -2654,7 +2614,7 @@ Afisul filmului La bataille de Gaulle: l’Age de Fer / Bătălia de Gaulle: Vâ
 
 发表时间： 08/12/2026 - 22:41 更改时间： 08/12/2026 - 22:49
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c8108020-f34f-11f1-82df-bb901a9e300d/w:1024/p:16x9/2026-12-08T101652Z-962211033-RC2M3PAY74X2-RTRMADP-3-CHINA-POLAND.jpg?w=800&ssl=1&quality=75" alt="Poland's PM Tusk visits China"></div><p align="center"><em>Poland&#x27;s PM Tusk visits China</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc8108020-f34f-11f1-82df-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-08T101652Z-962211033-RC2M3PAY74X2-RTRMADP-3-CHINA-POLAND.jpg&q=75" alt="Poland's PM Tusk visits China"></div><p align="center"><em>Poland&#x27;s PM Tusk visits China</em></p>
 
 Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
@@ -2680,7 +2640,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 08/12/2026 - 22:27 更改时间： 08/12/2026 - 22:37
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1fe13e18-f34e-11f1-a908-6f4f4903fd92/w:1024/p:16x9/2026-12-07T192422Z-1432698950-RC273PAYFRQW-RTRMADP-3-USA-CRIME-NEW-YORK.jpg?w=800&ssl=1&quality=75" alt="42岁的厨师、华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。"></div><p align="center"><em>42岁的厨师、华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1fe13e18-f34e-11f1-a908-6f4f4903fd92%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T192422Z-1432698950-RC273PAYFRQW-RTRMADP-3-USA-CRIME-NEW-YORK.jpg&q=75" alt="42岁的厨师、华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。"></div><p align="center"><em>42岁的厨师、华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。</em></p>
 
 42岁的厨师、华裔厨师梁杰财（Jacky Liang Jie Cai）(左)于2026年12月4日（周五）不幸去世。他此前在11月25日于布鲁克林一个地铁站遭遇一群年轻人残暴袭击后处于昏迷状态。照片上的另一个人是梁杰财的表弟、美国退伍军人吴继明。 Jiming Wu via REUTERS - Jiming Wu via gofundme
 
@@ -2732,7 +2692,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 14/12/2026 - 20:17
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/bddb55de-f7f1-11f1-895b-2dd007c79b74/w:1024/p:16x9/2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg?w=800&ssl=1&quality=75" alt="法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbddb55de-f7f1-11f1-895b-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg&q=75" alt="法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
 
 法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。 © Benoit Tessier, Reuters
 
@@ -2756,7 +2716,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 14/12/2026 - 19:17 更改时间： 14/12/2026 - 19:22
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/57eef73e-f7e8-11f1-9a34-c77440bc5c4d/w:1024/p:16x9/2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg?w=800&ssl=1&quality=75" alt="2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F57eef73e-f7e8-11f1-9a34-c77440bc5c4d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg&q=75" alt="2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
 
 2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。 © Sarah Meyssonnier, Reuters
 
@@ -2778,7 +2738,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 13/12/2026 - 20:13 更改时间： 13/12/2026 - 20:13
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c84d548e-f6e5-11f1-bb46-79671445f994/w:1024/p:16x9/AFP-20261213-E2D96XV-v1-HighRes-France2027PoliticsElection.jpg?w=800&ssl=1&quality=75" alt="2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。"></div><p align="center"><em>2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc84d548e-f6e5-11f1-bb46-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-E2D96XV-v1-HighRes-France2027PoliticsElection.jpg&q=75" alt="2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。"></div><p align="center"><em>2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。</em></p>
 
 2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。 © Kenzo Tribouillard / AFP
 
@@ -2806,7 +2766,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 13/12/2026 - 19:13 更改时间： 13/12/2026 - 21:42
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/09a3591e-f71e-11f1-b8fd-79671445f994/w:1024/p:16x9/AFP-20261213-E2DR4LC-v1-HighRes-France2027PoliticsElection.jpg?w=800&ssl=1&quality=75" alt="2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。"></div><p align="center"><em>2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F09a3591e-f71e-11f1-b8fd-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-E2DR4LC-v1-HighRes-France2027PoliticsElection.jpg&q=75" alt="2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。"></div><p align="center"><em>2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。</em></p>
 
 2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。 © Alex Martin, AFP
 
@@ -2830,7 +2790,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 12/12/2026 - 21:46 更改时间： 12/12/2026 - 21:47
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/db7a1c5a-c296-11f1-bbf1-c55799ef8309/w:1024/p:16x9/2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg?w=800&ssl=1&quality=75" alt="2026年9月9日，位于法国巴黎的法国经济与财政部大楼。"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb7a1c5a-c296-11f1-bbf1-c55799ef8309%2Fw%3A1024%2Fp%3A16x9%2F2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg&q=75" alt="2026年9月9日，位于法国巴黎的法国经济与财政部大楼。"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
 
 2026年9月9日，位于法国巴黎的法国经济与财政部大楼。 © Abdul Saboor, Reuters
 
@@ -2854,7 +2814,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 11/12/2026 - 21:43
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0bfc35d6-f3c8-11f1-9a89-39135063a4e7/w:1024/p:16x9/AFP-20261202-HL-AJAUSSAUD-3410110-v1-HighRes-FrancePoliceRiotShieldsProtestCrow.jpg?w=800&ssl=1&quality=75" alt="2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。"></div><p align="center"><em>2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0bfc35d6-f3c8-11f1-9a89-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261202-HL-AJAUSSAUD-3410110-v1-HighRes-FrancePoliceRiotShieldsProtestCrow.jpg&q=75" alt="2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。"></div><p align="center"><em>2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。</em></p>
 
 2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。 © Hans Lucas via AFP - ANTOINE JAUSSAUD
 
@@ -2880,7 +2840,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 11/12/2026 - 21:32 更改时间： 11/12/2026 - 21:33
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75" alt="2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。"></div><p align="center"><em>2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75" alt="2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。"></div><p align="center"><em>2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。</em></p>
 
 2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。 © Thomas Samson, via Reuters
 
@@ -2906,7 +2866,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 11/12/2026 - 17:55
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/db3ceb56-f55d-11f1-97a2-79671445f994/w:1024/p:16x9/AFP-20261211-HL-XBOUZAS-3417786-v1-HighRes-FrancePoliticsGovernment493Plfss2027.jpg?w=800&ssl=1&quality=75" alt="周五（12月11日），法国总理勒科尔尼在议会发言。"></div><p align="center"><em>周五（12月11日），法国总理勒科尔尼在议会发言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb3ceb56-f55d-11f1-97a2-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261211-HL-XBOUZAS-3417786-v1-HighRes-FrancePoliticsGovernment493Plfss2027.jpg&q=75" alt="周五（12月11日），法国总理勒科尔尼在议会发言。"></div><p align="center"><em>周五（12月11日），法国总理勒科尔尼在议会发言。</em></p>
 
 周五（12月11日），法国总理勒科尔尼在议会发言。 Hans Lucas via AFP - XOSE BOUZAS
 
@@ -2932,7 +2892,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 11/12/2026 - 17:09 更改时间： 11/12/2026 - 17:09
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a250feb2-f57c-11f1-8326-efe0e62d6892/w:1024/p:16x9/2026-12-11T112730Z-946019487-RC2N5PACBSSJ-RTRMADP-3-CHINA-FRANCE.jpg?w=800&ssl=1&quality=75" alt="2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）"></div><p align="center"><em>2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa250feb2-f57c-11f1-8326-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2F2026-12-11T112730Z-946019487-RC2N5PACBSSJ-RTRMADP-3-CHINA-FRANCE.jpg&q=75" alt="2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）"></div><p align="center"><em>2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）</em></p>
 
 2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS） via REUTERS - ADEK BERRY
 
@@ -2980,7 +2940,7 @@ Poland's PM Tusk visits China via REUTERS - ADEK BERRY
 
 发表时间： 10/12/2026 - 22:53
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/19070ae0-f4e4-11f1-88fb-f7e012e49acf/w:1024/p:16x9/2026-12-10T113055Z-395343254-RC2Z4PATXS6Y-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75" alt="French President Macron attends Ecole de Guerre anniversary in Paris"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F19070ae0-f4e4-11f1-88fb-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T113055Z-395343254-RC2Z4PATXS6Y-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75" alt="French President Macron attends Ecole de Guerre anniversary in Paris"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
 
 French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS - Thomas Samson
 
@@ -3008,7 +2968,7 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 
 发表时间： 10/12/2026 - 22:44
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75" alt="French President Macron attends Ecole de Guerre anniversary in Paris"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75" alt="French President Macron attends Ecole de Guerre anniversary in Paris"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
 
 French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS - Thomas Samson
 
@@ -3038,7 +2998,7 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 
 发表时间： 09/12/2026 - 22:25
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/02a3833c-f417-11f1-8fcd-79671445f994/w:1024/p:16x9/images-332.jpg?w=800&ssl=1&quality=75" alt="France/Ukraine"></div><p align="center"><em>France/Ukraine</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F02a3833c-f417-11f1-8fcd-79671445f994%2Fw%3A1024%2Fp%3A16x9%2Fimages-332.jpg&q=75" alt="France/Ukraine"></div><p align="center"><em>France/Ukraine</em></p>
 
 France/Ukraine © REUTERS - Alice Sacco
 
@@ -3070,7 +3030,7 @@ France/Ukraine © REUTERS - Alice Sacco
 
 发表时间： 09/12/2026 - 00:19
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0aaf750a-f259-11f1-a00e-bb901a9e300d/w:1024/p:16x9/2026-12-07T160223Z-1241755137-RC223PAAZ0TK-RTRMADP-3-FRANCE-PROTEST-PM.jpg?w=800&ssl=1&quality=75" alt="法国总理勒科尔尼"></div><p align="center"><em>法国总理勒科尔尼</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0aaf750a-f259-11f1-a00e-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T160223Z-1241755137-RC223PAAZ0TK-RTRMADP-3-FRANCE-PROTEST-PM.jpg&q=75" alt="法国总理勒科尔尼"></div><p align="center"><em>法国总理勒科尔尼</em></p>
 
 法国总理勒科尔尼 via REUTERS - JULIEN DE ROSA
 
@@ -3118,7 +3078,7 @@ France/Ukraine © REUTERS - Alice Sacco
 
 发表时间： 08/12/2026 - 22:29
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/71c4f0c6-f34e-11f1-a7cd-bb901a9e300d/w:1024/p:16x9/2026-12-08T094540Z-1947556056-RC2L3PATH94A-RTRMADP-3-FRANCE-POLITICS-NUCLEAR.jpg?w=800&ssl=1&quality=75" alt="French President Macron holds a meeting about nuclear energy plans, in Paris"></div><p align="center"><em>French President Macron holds a meeting about nuclear energy plans, in Paris</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F71c4f0c6-f34e-11f1-a7cd-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-08T094540Z-1947556056-RC2L3PATH94A-RTRMADP-3-FRANCE-POLITICS-NUCLEAR.jpg&q=75" alt="French President Macron holds a meeting about nuclear energy plans, in Paris"></div><p align="center"><em>French President Macron holds a meeting about nuclear energy plans, in Paris</em></p>
 
 French President Macron holds a meeting about nuclear energy plans, in Paris via REUTERS - Teresa Suarez
 
@@ -3156,7 +3116,7 @@ French President Macron holds a meeting about nuclear energy plans, in Paris via
 
 发表时间： 07/12/2026 - 22:23
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6172191c-f284-11f1-b838-39135063a4e7/w:1024/p:16x9/2f9d585dbe1cc49c2a329b2a325fd91377bb78ff.jpg?w=800&ssl=1&quality=75" alt="Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026"></div><p align="center"><em>Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6172191c-f284-11f1-b838-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2F2f9d585dbe1cc49c2a329b2a325fd91377bb78ff.jpg&q=75" alt="Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026"></div><p align="center"><em>Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026</em></p>
 
 Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026 © 网络
 
@@ -3194,13 +3154,13 @@ Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicol
 
 *2026-12-06 22:30｜更新：2026-12-07 00:47｜娜塔莎*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 06/12/2026 - 23:30
 
 法新社报道，法国2027年总统大选竞逐升温，社会民主派候选人格吕克斯曼星期日举行首场大型竞选集会，试图在民调落后的情况下建立声势。他向支持者表示，希望避免法国走向一场由极右翼国民联盟领袖勒庞，与左翼激进派领袖梅朗雄对决的“自杀式第二轮选举”。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e461785a-f1b1-11f1-bc24-dbc46eed09f8/w:1024/p:16x9/2026-12-06T184905Z-337013913-RC2C2PANIT6R-RTRMADP-3-FRANCE-POLITICS.jpg?w=800&ssl=1&quality=75" alt="2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。"></div><p align="center"><em>2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe461785a-f1b1-11f1-bc24-dbc46eed09f8%2Fw%3A1024%2Fp%3A16x9%2F2026-12-06T184905Z-337013913-RC2C2PANIT6R-RTRMADP-3-FRANCE-POLITICS.jpg&q=75" alt="2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。"></div><p align="center"><em>2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。</em></p>
 
 2026年12月6日，在法国巴黎，一名支持者出席了拉斐尔·格卢克斯曼的首场大型总统竞选集会。 © Sarah Meyssonnier, Reuters
 
@@ -3254,7 +3214,7 @@ Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicol
 
 发表时间： 06/12/2026 - 22:05 更改时间： 06/12/2026 - 22:36
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/76f373b0-f1b9-11f1-b592-39135063a4e7/w:1024/p:16x9/Meeting-de-R-Glucksmann-au-Paris-Event-Center-le-6-d%C3%A9cembre-2026.jpeg?w=800&ssl=1&quality=75" alt="Glucksmann lors de son meeting à Paris le 06 décembre 2026"></div><p align="center"><em>Glucksmann lors de son meeting à Paris le 06 décembre 2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F76f373b0-f1b9-11f1-b592-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2FMeeting-de-R-Glucksmann-au-Paris-Event-Center-le-6-d%25C3%25A9cembre-2026.jpeg&q=75" alt="Glucksmann lors de son meeting à Paris le 06 décembre 2026"></div><p align="center"><em>Glucksmann lors de son meeting à Paris le 06 décembre 2026</em></p>
 
 Glucksmann lors de son meeting à Paris le 06 décembre 2026 © AP Photo/Teresa Suarez
 
@@ -3292,7 +3252,7 @@ Glucksmann lors de son meeting à Paris le 06 décembre 2026 © AP Photo/Teresa 
 
 发表时间： 05/12/2026 - 21:43
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/16b0a8c8-f0c0-11f1-8aa3-3d6b480227b1/w:1024/p:16x9/AP26339463580873.jpg?w=800&ssl=1&quality=75" alt="Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde."></div><p align="center"><em>Le Français Léon Marchand a remporté l&#x27;or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F16b0a8c8-f0c0-11f1-8aa3-3d6b480227b1%2Fw%3A1024%2Fp%3A16x9%2FAP26339463580873.jpg&q=75" alt="Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde."></div><p align="center"><em>Le Français Léon Marchand a remporté l&#x27;or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde.</em></p>
 
 Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 400 m 4 nages à Pékin en établissant un nouveau record du monde. AP Photo/Andy Wong - Andy Wong
 
@@ -3322,13 +3282,13 @@ Le Français Léon Marchand a remporté l'or ce samedi 5 décembre 2026 sur le 4
 
 *2026-12-04 22:30｜娜塔莎*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 04/12/2026 - 23:30
 
 法国巴黎近郊特拉普市一宗涉及种族动机袭击案的死者家属和支持者，星期五举行游行，悼念26岁黑人男子彭戈・博西奥・万吉(Pengo Bossio Wangi)，并呼吁法国社会正视种族主义问题。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5491b0d8-efc1-11f1-b54c-39135063a4e7/w:1024/p:16x9/AFP-20261204-HL-XBOUZAS-3412356-v1-HighRes-FrancePoliticsNationalTributeTerrori.jpg?w=800&ssl=1&quality=75" alt="2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。"></div><p align="center"><em>2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5491b0d8-efc1-11f1-b54c-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261204-HL-XBOUZAS-3412356-v1-HighRes-FrancePoliticsNationalTributeTerrori.jpg&q=75" alt="2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。"></div><p align="center"><em>2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。</em></p>
 
 2026年12月4日，在法国巴黎荣军院举行的、由总理主持的全国悼念仪式上，陈列着彭戈·博西奥·万吉的肖像。 © Xose Bouzas / Hans Lucas via AFP
 
@@ -3404,7 +3364,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 发表时间： 04/12/2026 - 14:18
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c9bd81c2-efe2-11f1-994d-7347ce762d59/w:1024/p:16x9/2026-12-04T101509Z-468112001-RC2X0PA47RM7-RTRMADP-3-UKRAINE-CRISIS-FRANCE-BRITAIN.jpg?w=800&ssl=1&quality=75" alt="法国外交部长巴罗指出 : ”由于俄罗斯驻法大使已离任，我们召见俄罗斯临时代办，以表达我们的抗议。”"></div><p align="center"><em>法国外交部长巴罗指出 : ”由于俄罗斯驻法大使已离任，我们召见俄罗斯临时代办，以表达我们的抗议。”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc9bd81c2-efe2-11f1-994d-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2F2026-12-04T101509Z-468112001-RC2X0PA47RM7-RTRMADP-3-UKRAINE-CRISIS-FRANCE-BRITAIN.jpg&q=75" alt="法国外交部长巴罗指出 : ”由于俄罗斯驻法大使已离任，我们召见俄罗斯临时代办，以表达我们的抗议。”"></div><p align="center"><em>法国外交部长巴罗指出 : ”由于俄罗斯驻法大使已离任，我们召见俄罗斯临时代办，以表达我们的抗议。”</em></p>
 
 法国外交部长巴罗指出 : ”由于俄罗斯驻法大使已离任，我们召见俄罗斯临时代办，以表达我们的抗议。” © Teresa Suarez/Pool via Reuters
 
@@ -3432,13 +3392,13 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 *2026-12-04 12:37｜瑞迪*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 04/12/2026 - 13:37
 
 4日出版的法国《费加罗报》头版头条聚焦中国国安部门在法国境内非法设立警察站，监控在法侨民等非法行为。该报指出，法国情报部门发现了数十个为中国政府服务的秘密警察站，这些警察站主要分布在巴黎大区。法国政府对这些非法行为构成的威胁十分重视，认为它们严重危害国家主权以及法国的根本利益。法国行政法院已经就此针对四名在法华人发出了驱逐令。《费加罗报》还特别介绍了法国情报部门对中国驻法大使馆政治处公使衔参赞冯学伟的调查。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b4091c92-0ec6-11ea-916d-005056a9aa4d/w:1024/p:16x9/fa_guo_bao_zhi_zhai_yao_wb15399-rfi-cn-20100304_cartouche.jpg?w=800&ssl=1&quality=75" alt="法国报纸摘要"></div><p align="center"><em>法国报纸摘要</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb4091c92-0ec6-11ea-916d-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_bao_zhi_zhai_yao_wb15399-rfi-cn-20100304_cartouche.jpg&q=75" alt="法国报纸摘要"></div><p align="center"><em>法国报纸摘要</em></p>
 
 法国报纸摘要 RFI
 
@@ -3488,7 +3448,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 发表时间： 03/12/2026 - 10:37
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/16b23ce8-eefd-11f1-b6b0-3d6b480227b1/w:1024/p:16x9/2026-12-03T083500Z-1040084329-RC2BMOAWDOZY-RTRMADP-3-DENMARK-FRANCE-1.jpg?w=800&ssl=1&quality=75" alt="丹麦首相弗雷德里克森近照。"></div><p align="center"><em>丹麦首相弗雷德里克森近照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F16b23ce8-eefd-11f1-b6b0-3d6b480227b1%2Fw%3A1024%2Fp%3A16x9%2F2026-12-03T083500Z-1040084329-RC2BMOAWDOZY-RTRMADP-3-DENMARK-FRANCE-1.jpg&q=75" alt="丹麦首相弗雷德里克森近照。"></div><p align="center"><em>丹麦首相弗雷德里克森近照。</em></p>
 
 丹麦首相弗雷德里克森近照。 © REUTERS - Natalia Campos摄影
 
@@ -3512,7 +3472,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 发表时间： 02/12/2026 - 21:30
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/197be6ba-ed57-11f1-bdc8-1991d4929b54/w:1024/p:16x9/2026-11-26T193509Z-943065891-RC2VVOAMXZRC-RTRMADP-3-EU-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições francesas"></div><p align="center"><em>Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições francesas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F197be6ba-ed57-11f1-bdc8-1991d4929b54%2Fw%3A1024%2Fp%3A16x9%2F2026-11-26T193509Z-943065891-RC2VVOAMXZRC-RTRMADP-3-EU-SUMMIT.jpg&q=75" alt="Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições francesas"></div><p align="center"><em>Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições francesas</em></p>
 
 Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições francesas REUTERS - Stephanie Lecocq
 
@@ -3542,7 +3502,7 @@ Emmanuel Macron pede a Donald Trump que não “interfira” nas eleições fran
 
 发表时间： 02/12/2026 - 21:26
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/abc20468-ee8e-11f1-9c7d-abf6b28f8633/w:1024/p:16x9/sudouest-photo-1-22574748.jpg?w=800&ssl=1&quality=75" alt="Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record"></div><p align="center"><em>Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fabc20468-ee8e-11f1-9c7d-abf6b28f8633%2Fw%3A1024%2Fp%3A16x9%2Fsudouest-photo-1-22574748.jpg&q=75" alt="Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record"></div><p align="center"><em>Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record</em></p>
 
 Virus du Nil occidental : près de 240 cas autochtones et sept décès en France, un nouveau record © illustration AFP
 
@@ -3570,13 +3530,13 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 *2026-12-01 12:58｜呢喃*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 01/12/2026 - 13:58
 
 12月1日，法国迎来新一轮全国性罢工和示威。法国公共部门工作人员与私营部门雇员共同参与本次行动，主要诉求是提高工资、维护购买力。法国总工会和法国民主劳工联盟等指责雇主阻碍薪资谈判，呼吁更多劳动者加入行动。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cb557e80-ed86-11f1-94c7-7f8fe5b7a3f8/w:1024/p:16x9/2026-12-01T092710Z-2134444812-RC2WYOAIUPR2-RTRMADP-3-FRANCE-PROTEST.jpg?w=800&ssl=1&quality=75" alt="2026年12月1日，法国巴黎伏尔泰高中门前，高中生聚集在一起，现场可见燃烧的垃圾桶。当天，法国公共部门工会在学生工会的支持下举行了罢工与抗议活动，此处为抗议封锁现场之一。"></div><p align="center"><em>2026年12月1日，法国巴黎伏尔泰高中门前，高中生聚集在一起，现场可见燃烧的垃圾桶。当天，法国公共部门工会在学生工会的支持下举行了罢工与抗议活动，此处为抗议封锁现场之一。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcb557e80-ed86-11f1-94c7-7f8fe5b7a3f8%2Fw%3A1024%2Fp%3A16x9%2F2026-12-01T092710Z-2134444812-RC2WYOAIUPR2-RTRMADP-3-FRANCE-PROTEST.jpg&q=75" alt="2026年12月1日，法国巴黎伏尔泰高中门前，高中生聚集在一起，现场可见燃烧的垃圾桶。当天，法国公共部门工会在学生工会的支持下举行了罢工与抗议活动，此处为抗议封锁现场之一。"></div><p align="center"><em>2026年12月1日，法国巴黎伏尔泰高中门前，高中生聚集在一起，现场可见燃烧的垃圾桶。当天，法国公共部门工会在学生工会的支持下举行了罢工与抗议活动，此处为抗议封锁现场之一。</em></p>
 
 2026年12月1日，法国巴黎伏尔泰高中门前，高中生聚集在一起，现场可见燃烧的垃圾桶。当天，法国公共部门工会在学生工会的支持下举行了罢工与抗议活动，此处为抗议封锁现场之一。 © REUTERS - Abdul Saboor摄影
 
@@ -3602,7 +3562,7 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 发表时间： 01/12/2026 - 10:44 更改时间： 01/12/2026 - 15:43
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/338c2460-ed1c-11f1-a2e3-f3f429403790/w:1024/p:16x9/AFP-20261120-D86269T-v1-HighRes-France2027PoliticsElection.jpg?w=800&ssl=1&quality=75" alt="法国生态绿党主席、总统选举候选人Marine Tondelier."></div><p align="center"><em>法国生态绿党主席、总统选举候选人Marine Tondelier.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F338c2460-ed1c-11f1-a2e3-f3f429403790%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261120-D86269T-v1-HighRes-France2027PoliticsElection.jpg&q=75" alt="法国生态绿党主席、总统选举候选人Marine Tondelier."></div><p align="center"><em>法国生态绿党主席、总统选举候选人Marine Tondelier.</em></p>
 
 法国生态绿党主席、总统选举候选人Marine Tondelier. AFP - ALEX MARTIN
 
@@ -3634,7 +3594,7 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 发表时间： 30/11/2026 - 13:17
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/274eac32-eca3-11f1-b832-f9cf020caef6/w:1024/p:16x9/AP26331446611177.jpg?w=800&ssl=1&quality=75" alt="法国前总统萨科齐近照：2026年10月20日，萨科齐在巴黎观看巴黎圣日耳曼足球队与西班牙巴塞罗那足球队的比赛。"></div><p align="center"><em>法国前总统萨科齐近照：2026年10月20日，萨科齐在巴黎观看巴黎圣日耳曼足球队与西班牙巴塞罗那足球队的比赛。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F274eac32-eca3-11f1-b832-f9cf020caef6%2Fw%3A1024%2Fp%3A16x9%2FAP26331446611177.jpg&q=75" alt="法国前总统萨科齐近照：2026年10月20日，萨科齐在巴黎观看巴黎圣日耳曼足球队与西班牙巴塞罗那足球队的比赛。"></div><p align="center"><em>法国前总统萨科齐近照：2026年10月20日，萨科齐在巴黎观看巴黎圣日耳曼足球队与西班牙巴塞罗那足球队的比赛。</em></p>
 
 法国前总统萨科齐近照：2026年10月20日，萨科齐在巴黎观看巴黎圣日耳曼足球队与西班牙巴塞罗那足球队的比赛。 AP Photo/Teresa Suarez - Teresa Suarez
 
@@ -3662,13 +3622,13 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 *2026-11-30 11:14｜艾娃*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 30/11/2026 - 12:14
 
 周一出版的法国 全国性报刊主要关注法国国内新闻，但焦点各不相同。法共人道报和左派解放报聚焦因利比亚金融案可能将再次入狱的前总统萨科齐，人道报质疑这是《一名囚犯（撰写）新日记 ?》的机会, 巴黎上诉法院周一将就利比亚资助2007年总统竞选一案作出判决；那么这位前国家元首很可能重返铁窗之后的生活。而解放报则以《萨科齐，团结的诱惑》为标题，指出鉴于玛丽娜·勒庞有望在明年的总统选举中获胜，将在今天得知在利比亚案上诉中自己是否被定罪的这位前国家元首正推动右翼政党与极右的国民联盟走向和解。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/da1c6ac2-e9db-11f1-aa4b-77d069279b82/w:1024/p:16x9/AP26267477800087.jpg?w=800&ssl=1&quality=75" alt="中国汽车制造商比亚迪已开始就收购位于法国东部摩泽尔省的一家工厂进行谈判。"></div><p align="center"><em>中国汽车制造商比亚迪已开始就收购位于法国东部摩泽尔省的一家工厂进行谈判。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fda1c6ac2-e9db-11f1-aa4b-77d069279b82%2Fw%3A1024%2Fp%3A16x9%2FAP26267477800087.jpg&q=75" alt="中国汽车制造商比亚迪已开始就收购位于法国东部摩泽尔省的一家工厂进行谈判。"></div><p align="center"><em>中国汽车制造商比亚迪已开始就收购位于法国东部摩泽尔省的一家工厂进行谈判。</em></p>
 
 中国汽车制造商比亚迪已开始就收购位于法国东部摩泽尔省的一家工厂进行谈判。 © Eraldo Peres / AP
 
@@ -3704,7 +3664,7 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 *2020-11-23 07:50｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 发表时间： 23/11/2020 - 08:50
 
@@ -3725,3 +3685,25 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 奎恩和冰桶挑战另一发起人弗瑞兹（Pete Frates）曾一同被提名为「时代杂志」（Time）年度风云人物；曾是美国波士顿学院棒球队明星队长的弗瑞兹2012年诊断罹患渐冻症，与病魔缠斗7年后于去年底辞世，享年34岁。
 
 另一冰桶挑战发起人谢奈尔嘉（Anthony Senerchia）则于2017年过世，享年46岁。（译者：刘文瑜/核稿：卢映孜）
+
+
+---
+### 川普竞选阵营宣布与律师鲍尔分道扬镳 – 法国国际广播电台 - RFI
+
+*2020-11-23 07:20｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+（法新社华盛顿22日电） 美国总统川普竞选阵营今天宣布，不再与律师鲍尔（Sidney Powell）合作。
+
+川普竞选阵营的律师朱利安尼（Rudy Giuliani）和艾里斯（Jenna Ellis）在声明中说：「鲍尔现在自行执行律师业务，她不是川普法律团队一员。」
+
+多家媒体报导，尽管拜登（Joe Biden）的普选票比川普多超过600万张，选举人票数也以306张领先川普232张，超过270张当选门槛，川普仍拒绝承认败选，鲍尔也主张川普压倒性击败拜登。
+
+朱利安尼和鲍尔等川普律师在19日记者会大谈选举阴谋论，广受嘲讽。
+
+鲍尔宣称投票系统出现舞弊问题，还说「共产主义国家资金」可能与投票系统遇骇有关，这些资金来自古巴、委内瑞拉，可能还包括中国。

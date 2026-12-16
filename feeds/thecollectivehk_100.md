@@ -20,7 +20,7 @@
 
 監警會亦公布截至今年三月底的 2025/26 工作報告，報告指接獲 1912 宗須匯報投訴，較上年度增加 7.2%。同期監警會通過 1898 宗須匯報投訴的調查結果，按年升 6.0%，除覆檢個案外，涉 2588 項指控，較上年度多 58 項。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS03594-1024x683.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211192525im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS03594-1024x683.jpeg&q=75"></div>
 
 當中有約一成三、335 項指控經全面調查，共有 89 項證明屬實或未經舉報但證明屬實，較上一年度上升三成。有 141 項指控無法證實、95 項並無過錯、 10 項虛假不確。而 2253 項無需進行全面調查的指控中，有1287項屬無法追查，監警會主席王沛詩指超過 99% 源於投訴人未協助投訴警察課調查。
 
@@ -30,7 +30,7 @@
 
 其中一項證明屬實的指控是「濫用職權」，屬性質嚴重，梅達明表示指控涉及截停搜查，一般而言須懷疑該人干犯某罪行才可進行，但涉事警員當成例行檢查般進行。監警會宣傳及社區關係委員會主席陳正欣則強調，整體性質嚴重指控按年輕微減少。而另一項未經舉報但證明屬實的性質嚴重指控，則屬結案後通知報案人的程序條文不清。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS03611-1024x683.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211192525im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS03611-1024x683.jpeg&q=75"></div>
 
 前年警員北角開槍案，擊斃思覺失調男子，家屬今年曾受傳媒訪問指，多次向投訴警察課及死因庭查詢進度，只收「調查中」的回覆。王沛詩回應指，事件屬不幸，但案件仍在法庭受理中，「就唔係到我哋嚟講呢單案應該係咁，唔應該係咁」，又說「甚至乎如果唔適當嘅評論，或者覺得應該咁咁咁，呢個係藐視法庭。」她又舉例說很多案件，「尤其是『黑暴』嗰時」，都要等法庭先審理。
 
@@ -138,6 +138,8 @@
 
 楊強調，酷熱天氣是「無聲殺手」。是次建議書其中兩位聯署學者、港大建築學院教授任超及港大公共衛生學院臨床教授貝大為的研究估計，2014 年至 2023 年間本港錄得 1,455 至 3,238 宗與高溫相關的額外死亡個案，死亡率直逼常見致命疾病第十位的糖尿病，「呢啲數據都話緊畀我哋聽，極端高溫唔止係一個天氣事件，而係對香港嘅公共衛生同社會服務造成重大嘅壓力」。
 
+<div align="center"><img src="http://web.archive.org/web/20261210192517im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261208-YIK_5928-1024x683.jpeg"></div>
+
 低碳想創坊政策分析員何偉歡指，該組織今年進行不適切居所住戶調查，發現單位內夏季的夜間平均氣溫均達 29.4 ℃，高於天文台「熱夜」28 ℃ 的門檻。調查顯示，逾七成受訪者認為高溫影響其睡眠質素，「酷熱問題係基層市民『廿四七』面對嘅問題，我哋話係一個『熱陷阱』，大部分戶外工作嘅工人係得唔到一個足夠嘅休息，第二日就再去工作，其實係一個好大嘅傷害」。
 
 何續指，對基層市民而言，長期開冷氣是難以負擔，形成「熱不公」的困境，「佢哋 24 小時暴露喺一個咁熱嘅環境入面，但偏偏係最少資源去應對呢個問題，佢哋只可以選擇究竟我係『捱熱』定係『捱貴』，畀貴一啲嘅電費，呢個唔係一個正常嘅狀態」，促當局制定「以人為本」的政策，為不同市民的需要制定相關措施。
@@ -153,72 +155,6 @@
 政府應對酷熱「杯水車薪」 楊潔荔批評，香港有不少獨有的氣候問題，如房屋密集加劇熱島效應、不適切居所的住所面對的問題等，而來年預視到酷熱問題只會更甚，當局不宜再以後知後覺態度應對，「唔好再好似今年咁樣，破晒紀錄，但係工作暑熱警告都仲係喺最低級別，或者每區臨時避暑中心仲係每區得一個，呢啲咁杯水車薪嘅現實」。
 
 標籤：酷熱天氣
-
-
----
-### 宏福苑大火一年｜重組「以災亂港」論調　如何重彈？
-
-*2026-12-08 01:10｜更新：2026-12-08 01:19｜集誌社記者*
-
-宏福苑大火一年，「以災亂港」論調，近日如何被重彈？重組事件來龍去脈，《大公報》先刊出評論文章，中聯辦、港澳辦轉載，其後保安局、建制派人士接力發文，至昨日（7日）新聞聯再炮轟，指部分網媒抹黑救援與善後「以災亂港」，記協干預媒體內部運作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261209040402im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2FWhatsApp-Image-2026-11-26-at-18.27.52-1-1024x682.jpeg&q=75"></div>
-
-11 月 26 日是宏福苑大火一年，早前數目，曾傳出 Now 新聞抽起有關宏福苑災民訪問的消息。11 月 27 日， 網媒 renews 播出Now 新聞部總監陳鐵彪解釋抽起宏福苑報道的一段會議錄音。陳鐵彪在錄音指，宏福苑是國安事件、拒賣樓居民軟對抗指其中一個不賣樓的個案，「又唔係死絕種嘅人」，指訪問「極度放負」內容「離 Q 晒大譜」。陳鐵彪其後透過下屬發放道歉訊息，其後他缺席頒授銅紫荊星章的儀式。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209040402im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0N5A2606.jpeg&q=75"></div>
-
-12 月 3 日《大公報》刊署名龔之平的評論文章《借災亂港現鬼影 清除遺毒務求盡》，指宏福苑大火，「照出了某些陰暗角落裏蠢蠢欲動的鬼影」，指「有人打着「追查真相」的旗號，進行抹黑之實；還有人將媒體內部閉門會議錄音外洩給黃媒，作政治攻擊」，「這些異動亂象的背後搞手，很多是原《蘋果日報》等反動傳媒的黑幹將」。文章指黎智英遺毒仍在，正告反動傳媒將徹底覆滅。中聯辦、港澳辦都轉載有關文章。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209040402im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F0N5A2602-1024x683.jpeg&q=75"></div>
-
-保安局在同日發文指，須防範有人假借新聞、資訊、言論自由之名，危害國家安全。新聞稿指，雖然黎智英及多名反中亂港分子身陷囹圄，「軟對抗」至今仍屢見不鮮，指以斷章取義、扭曲事實方式抹黑政府，假借個別社會問題、災難等煽動情緒，企圖「以災亂港」，破壞社會穩定和安全。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209040402im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2FLMH_9013-1-1024x683.jpeg&q=75"></div>
-
-保安局又指，政府最近留意到，多名「潛逃」海外人士及組織，「通過當地媒體或網絡，聯繫本地網絡，互相呼應，假借社會議題煽動情緒，企圖以災亂港」。新聞稿指，各界必須時刻警惕。發言人表示，社會各界須自覺維護國家安全，防範任何人士企圖借題發揮「以災亂港」，破壞社會安寧。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209040402im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F11%2FWhatsApp-Image-2026-11-26-at-18.27.52-2-2-1024x682.jpeg&q=75"></div>
-
-一日後，全國僑聯前副主席盧文端撰文指黎智英遺毒未清，宏福苑火災後一些輿論亂象是例證。文章指蘋果日報已停運，「部分前員工轉投網媒、自媒體、社交平台專頁，有的甚至進入本地和外媒機構工作。」又引述「龔文揭露有人將媒體內部閉門會議錄音外泄給黃媒，作政治攻擊，這顯然是傳媒中人所為。」
-
-本周一（7日）《大公報》頭版引新聞聯指部分網媒抹黑救援與善後「以災亂港」，記協干預媒體內部運作。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209040402im_/https://thecollectivehk.com/wp-content/uploads/2025/12/DSC00235-1024x683.jpeg?w=800&quality=70"></div>
-
-翻查資料，宏福苑大火自去年11月 26 日發生後，駐港國家安全公署、港府均指有人「以災亂港」，更曾傳出國安處以涉嫌煽動拘捕多人，後來警方確認有三人被控，包括大火早期，中大生關靖豐提出要求安置、問責等訴求，被國安警拘捕。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209040402im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F02%2F0N5A0546.jpeg&q=75"></div>
-
-中大學生關靖豐於大火後，成為「大埔宏福苑火災關注組」發起人之一。 2025 年 11 月 27 日，關於大埔火車站派發傳單，要求政府持續支援受災居民，確保妥善安置；成立獨立調查委員會，全面徹查潛利益輸送；重新審視工程監管制度，拒絕祭旗了事；全力追究監管疏忽，問責政府官員等四大訴求。
-
-關靖豐其後於 11 月 29 日，被國安處以涉嫌煽動拘捕，惟未被落案起訴。後來中大於今年 1 月7 日，在關靖豐未被定罪下召開紀律研訊，2 月 12 日以電郵通知他被開除學籍。
-
-前區議員張錦雄亦在11月30日於粉嶺住所，被國安警拘捕。另有一名曾負責大埔物資站的女子亦被拘捕。警方回覆查詢指，採取任何行動，均會按實際情況，依法處理。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209040402im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F12%2FIMG_7243.jpeg&q=75"></div>
-
-原召宏福記者會急煞停 王岸然披露與國安會面被控違廿三條
-
-大火後，民協連同民主黨背景的城市規劃師吳永輝，原定於2025年12月1日，召開關注樓宇維修政策民間記者會；但該記者會突然取消。時事評論員王岸然、民協主席廖成利二人，當日下午被國安署邀到警署會面。廖成利離開元朗警署時，向傳媒表示，因保密協議而不能透露會面相關內容，又指「民協會好恰如其份，就社會上發生嘅事，提出民生改善建議」。
-
-王岸然事後於 Facebook 承認被國安處人員約見，並已安全回家。至 12 月 5 日，警方引用《維護國家安全條例》第88 條將王拘捕，指他在社交平台披露相關內容。最終王岸然被起訴「妨害調查危害國家安全的罪行」和一項「明知而發布具煽動意圖刊物」罪，案件至今仍在審理。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209040402im_/https://thecollectivehk.com/wp-content/uploads/2025/12/DSC00210-1024x683.jpeg?w=800&quality=75"></div>
-
-大火一周 國安公署：「以災亂港者雖遠必誅」
-
-大火發生一周後的 12 月 3 日，駐港國家安全公署及特區政府均發稿。公署發表「以災亂港者雖遠必誅」文章，指宏福苑大火後，政府在中央支持協作下全力救災。然而一小撮外部敵對勢力借災生事，指其打著「為民請願」旗號，複製「修例風波」手法，以扶植其香港「代理人」，斥是妄圖重現「黑暴」亂象，用心險惡、行徑卑劣、人神共憤。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209040402im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F12%2FDSC00061.jpeg&q=75"></div>
-
-今年 2 月 11 日，警務處交代2025全年治安情況時，副處長（國家安全）簡啟恩指，大火後拘多人嫌煽動，三人被控。就有人表示因「不可抗力」不再發言，簡啟恩回應稱，部分人說「不可抗力」背後或因財政、資源、害怕觸犯法例等原因，「好似就將責任諉過於警方，我覺得呢個係唔公平，同埋抹黑緊警方嘅執法行動。」
-
-今年 4月15日，港澳辦主任夏寶龍於國家安全教育日致辭，則再次強調宏福苑火災發生後，有別有用心人士「把災情政治化，妄圖『以災亂港』」，故要強化底線思維提高警惕。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209040402im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F12%2FDSC00179-1.jpeg&q=75"></div>
-
-標籤：宏福苑、宏福苑大火一年
 
 
 ---
@@ -290,7 +226,7 @@
 
 據了解，前民主黨秘書長張賢登，今日（7日）約七時離世，家人陪伴在側。張賢登在元朗出生，紮根基層，一直為元朗天水圍居民爭取權益，曾任元朗、天水圍區的區議員，曾任民主黨的秘書長、司庫等職為，是民主黨的第二梯隊。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208041008im_/https://thecollectivehk.com/wp-content/uploads/2026/12/cheung-819x1024.jpg?w=800&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208041008im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fcheung-819x1024.jpg&q=75"></div>
 
 終年 62 歲的張賢登，1964 年出生，他在元朗長大，就讀鄉議局元朗區中學時，已積極參與學生活動，其後升讀師範，曾參與學運，推動社會改革及促進中國民主化，曾任中文及常識科教師。
 
@@ -312,21 +248,21 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033802im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS02703-1024x683.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033802im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS02692-1024x683.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033802im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS02692-1024x683.jpeg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033802im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS03165-1024x683.jpeg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033802im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS03079-1024x683.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033802im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS03095-1024x683.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033802im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS03095-1024x683.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033802im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS03138-1024x683.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033802im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS03138-1024x683.jpeg&q=75"></div>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033802im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033802im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：圖輯、天氣
 
@@ -372,71 +308,49 @@
 ---
 ### 圖輯｜香港保衛戰　加拿大陣亡將士追思
 
-*2026-12-06 12:56｜更新：2026-12-06 12:58｜集誌社記者*
+*2024-12-01 13:31｜更新：2024-12-01 13:31｜集誌社記者*
 
-加拿大駐香港及澳門總領事館，今日（6日）在柴灣哥連臣角道西灣國殤紀念墳場，舉行第 79 屆加拿大陣亡將士追思儀式 ，紀念在香港保衛戰，及淪陷期間，為保衛香港而捐軀的加拿大、其他盟國，和香港的將士。追思活動，自 1947 年起，每年都有舉行。加拿大駐港澳總領事芮强 (Charles E. Reeves) 出席悼念活動。
+加拿大駐香港及澳門總領事館今（12月1日）在西灣國殤紀念墳場舉行第 77 屆加拿大陣亡將士追思儀式。加拿大駐香港及澳門總領事館表示，香港保衛戰及淪陷時期，加拿大、其他盟國和香港的軍人，為捍衛香港捐軀，每年都會為他們舉行追思儀式悼念。這個活動，自1947年（即香港重光兩年後開始），至今已是第 77 屆，由最初是一個以加拿大人為主的小型活動，發展成為一個重要的大型紀念活動。#集誌社圖輯 #加拿大 #行第77屆加拿大陣亡將士追思儀式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035934im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS01601-1024x683.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119074933im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDVS04290.jpeg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035934im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS01802-1024x683.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119074933im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDVS04931.jpeg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035934im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS01910-1024x683.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119074933im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDVS04307.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035934im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS01956-1024x683.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119074933im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDVS04406.jpeg&q=65"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035934im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS01832-1024x683.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119074933im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDVS04435.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035934im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS02424-1024x683.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119074933im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDVS04421.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119074933im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDVS04492.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119074933im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDVS04174.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119074933im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDVS04809.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119074933im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDVS04486.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119074933im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDVS04747.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119074933im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDVS04861.jpeg&q=55"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119074933im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDVS04882.jpeg&q=65"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119074933im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDVS04976.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119074933im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDVS04144.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119074933im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2024%2F12%2FDVS04384.jpeg&q=70"></div>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035934im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261119074933im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2023%2F08%2FPayme.png&q=75"></div>
 
-標籤：圖輯、第79屆加拿大陣亡將士追思儀式、香港保衛戰
-
-
----
-### 圖輯｜香港保衛戰　加拿大陣亡將士追思
-
-*2024-12-01 13:31*
-
-加拿大駐香港及澳門總領事館今（12月1日）在西灣國殤紀念墳場舉行第 77 屆加拿大陣亡將士追思儀式。加拿大駐香港及澳門總領事館表示，香港保衛戰及淪陷時期，加拿大、其他盟國和香港的軍人，為捍衛香港捐軀，每年都會為他們舉行追思儀式悼念。這個活動，自1947年（即香港重光兩年後開始），至今已是第 77 屆，由最初是一個以加拿大人為主的小型活動，發展成為一個重要的大型紀念活動。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/12/DVS04290-1024x683.jpeg" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/12/DVS04931-1024x683.jpeg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/12/DVS04307-1024x683.jpeg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/12/DVS04406-1024x683.jpeg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/12/DVS04435-1024x683.jpeg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/12/DVS04421-1024x683.jpeg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/12/DVS04492-1024x683.jpeg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/12/DVS04174-1024x683.jpeg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/12/DVS04809-1024x683.jpeg" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/12/DVS04486-1024x683.jpeg" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/12/DVS04747-1024x683.jpeg" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/12/DVS04861-1024x683.jpeg" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/12/DVS04882-1024x683.jpeg" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/12/DVS04976-1024x683.jpeg" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/12/DVS04144-1024x683.jpeg" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/12/DVS04384-1024x683.jpeg" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+標籤：圖輯、第 77 屆加拿大陣亡將士追思儀式、香港保衛戰
 
 
 ---
@@ -446,7 +360,7 @@
 
 2026年11月26日，大埔宏福苑大火一年，曾經窗明几淨的外牆，留有大火焚燒後的斑駁痕跡，在藍天與暮色下靜默；一群飛鳥掠過大廈上空，彷彿替無法言說的思念引路。 入夜後，屋苑周邊的地面漸漸鋪滿白菊、紙鶴、零食與燭光，差不多一星期後仍有市民到場拜祭悼念。年邁老翁、剛下班OL、下課學生們手捧鮮花，低頭默哀、潸然淚下。一張張 memo 紙與手寫信箋，被小心翼翼地壓在花束或石磚上，有市民自發打理以膠紙貼實地面免被風吹走，是寫給168位罹難者、逝去小動物的「寄往天堂的信」。字裡行間，有家人與摯友對日常點滴的深切掛念，有老師對堅守良知的自我期許，有對倖存者與大埔街坊的溫柔寬慰，更有香港人對追尋真相與公義「永不遺忘」的期盼。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-1-1024x683.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209033837im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261126_WangFuk-%E5%89%AF%E6%9C%AC-1-1024x683.jpeg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209033837im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261126_WangFuk-%E5%89%AF%E6%9C%AC-2.jpeg&q=75" alt="致離世家人與愛犬： 「Kiki，梁婆婆，任婆婆，波波： 一年了，你們過得好嗎？ 請繼續快樂地在另一個世界生活，如果有想吃的東西（特別是波波）請一定不要客氣，回到我們的夢中告訴我們，偶爾想念我們的話也可以在上面或者夢中偷偷地看過來喔～ 這年我們都有努力且認真地生活，偶爾想起你們也會藏在心內，勇敢過日子。 跟往年一樣，祝一切安好，我會一直掛念你們的。」"></div><p align="center"><em>致離世家人與愛犬： 「Kiki，梁婆婆，任婆婆，波波： 一年了，你們過得好嗎？ 請繼續快樂地在另一個世界生活，如果有想吃的東西（特別是波波）請一定不要客氣，回到我們的夢中告訴我們，偶爾想念我們的話也可以在上面或者夢中偷偷地看過來喔～ 這年我們都有努力且認真地生活，偶爾想起你們也會藏在心內，勇敢過日子。 跟往年一樣，祝一切安好，我會一直掛念你們的。」</em></p>
 
@@ -460,13 +374,13 @@
 
 引用北野武名言的悼念字條： 「引用北野武先生的話：『災難並不是死了168人這樣一件事，而是死了1個人這件事，發生了168次』 人命不只是數字，我們會永遠記住每一個珍貴的靈魂。願公義永不缺席。」
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-6-1024x683.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209033837im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261126_WangFuk-%E5%89%AF%E6%9C%AC-6-1024x683.jpeg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209033837im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261126_WangFuk-%E5%89%AF%E6%9C%AC-7.jpeg&q=75" alt="致兒時好友： 「鄧恩彤，你記不記得我們小時候還一直說要去迪士尼，我真的很懷念。上中學後我們就沒有再見到你，再收聽到你的消息就是你的死訊，你知不知道有多痛苦，我很想你，可以回來吧，你在另一個世界要開心一點，我會一直想念你的。 你的朋友」"></div><p align="center"><em>致兒時好友： 「鄧恩彤，你記不記得我們小時候還一直說要去迪士尼，我真的很懷念。上中學後我們就沒有再見到你，再收聽到你的消息就是你的死訊，你知不知道有多痛苦，我很想你，可以回來吧，你在另一個世界要開心一點，我會一直想念你的。 你的朋友」</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209033837im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261126_WangFuk-%E5%89%AF%E6%9C%AC-8-1.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-9-1024x683.jpeg?w=800&quality=75" alt="致 Albert：「Albert, 願沉冤得雪」；致大家姐與愛犬迪迪仔：「大家姐 迪迪仔 如果有緣 下世我哋再見」。"></div><p align="center"><em>致 Albert：「Albert, 願沉冤得雪」；致大家姐與愛犬迪迪仔：「大家姐 迪迪仔 如果有緣 下世我哋再見」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209033837im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261126_WangFuk-%E5%89%AF%E6%9C%AC-9-1024x683.jpeg&q=75" alt="致 Albert：「Albert, 願沉冤得雪」；致大家姐與愛犬迪迪仔：「大家姐 迪迪仔 如果有緣 下世我哋再見」。"></div><p align="center"><em>致 Albert：「Albert, 願沉冤得雪」；致大家姐與愛犬迪迪仔：「大家姐 迪迪仔 如果有緣 下世我哋再見」。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209033837im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261126_WangFuk-%E5%89%AF%E6%9C%AC-10-1.jpeg&q=75"></div>
 
@@ -484,11 +398,11 @@
 
 <div align="center"><img src="http://web.archive.org/web/20261209033837im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-17-1024x683.jpeg" alt="手抄北島詩作《一切》： 「一切都是命運／一切都是煙雲／一切都是沒有結局的開始／一切都是稍縱即逝的追尋／一切歡樂都沒有微笑／一切苦難都沒有淚痕／一切語言都是重複／一切交往都是初逢／一切愛情都在心中／一切往事都在夢中／一切希望都帶著注釋／一切信仰都帶著呻吟／一切爆發都有片刻的寧靜／一切死亡都有冗長的回聲。」"></div><p align="center"><em>手抄北島詩作《一切》： 「一切都是命運／一切都是煙雲／一切都是沒有結局的開始／一切都是稍縱即逝的追尋／一切歡樂都沒有微笑／一切苦難都沒有淚痕／一切語言都是重複／一切交往都是初逢／一切愛情都在心中／一切往事都在夢中／一切希望都帶著注釋／一切信仰都帶著呻吟／一切爆發都有片刻的寧靜／一切死亡都有冗長的回聲。」</em></p>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-18.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209033837im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261126_WangFuk-%E5%89%AF%E6%9C%AC-18.jpeg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-19-1024x683.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/20261126_WangFuk-%E5%89%AF%E6%9C%AC-20.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209033837im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261126_WangFuk-%E5%89%AF%E6%9C%AC-20.jpeg&q=75"></div>
 
 致留下來的人： 「願 留下來的人 無論係罹難者家屬、大埔人、香港人都好 請 必定要好好接受所有情緒。 唯有好好接納一切情緒 才能繼續前行。」
 
@@ -496,7 +410,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209033837im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209033837im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：圖輯、宏福苑、宏福苑大火一年
 
@@ -566,11 +480,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261204_TaiPoElevator-19-1024x683.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261204_TaiPoElevator-20-1024x683.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261204_TaiPoElevator-20-1024x683.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261204_TaiPoElevator-23-1024x683.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261204_TaiPoElevator-23-1024x683.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261204_TaiPoElevator-25-1024x683.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261204_TaiPoElevator-25-1024x683.jpeg&q=75"></div>
 
 ---
 
@@ -600,41 +514,37 @@
 ---
 ### 宏福苑大火一年｜遺屬發呆　災民夜聚　「清花」過後　災民重返　休憩處成紓緩情緒出口
 
-*2026-12-03 22:58*
+*2026-12-03 22:58｜更新：2026-12-05 12:18｜集誌社記者*
 
 宏福苑大火一年，廣福休憩處的鮮花、字條今早（3日）已被移離至粉嶺的蓬瀛仙館。過去一周，休憩處一直有災民、街坊到場，駐足細看悼念的花海，仔細閱讀每一張市民寫下的打氣字條，有災民拍照留念、發呆、哭泣，休憩處變相成為了紓緩哀傷情緒的出口。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209030246im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261203_WangFukd-08-1024x683.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209030246im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261203_WangFukd-13-1024x683.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209030246im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261203_WangFukd-16-1024x683.jpeg&q=75"></div>
+
 鮮花今早被移走，晚上仍有市民前來獻花，在大火中失去四名家庭成員的遺屬李俊豪（Jack）及大嫂 Ali，晚上也再到來，坐在長椅上，望著宏福苑的家在「發呆」。Jack 幽幽說，想在這裏「影張相，留個念」，Ali 望著宏福苑的家，她想拍攝一張「好似返屋企咁」的背影。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261203_WangFukd-08-1024x683.jpeg" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261203_WangFukd-13-1024x683.jpeg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261203_WangFukd-16-1024x683.jpeg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209030246im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261203_WangFukd-26-1024x683.jpeg&q=75"></div>
 
 晚上再到場的，還有中學生 Donald ，他說，過去一周繁忙，今夜到來，方知道花海已被「清場」，他說：「政府話將落雨嚟收花，今日咁好太陽，可能係人心入面嘅一場雨，我哋都冇得拆解啦」。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261203_WangFukd-26-1024x683.jpeg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209030246im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261203_WangFukd-03-1024x683.jpeg&q=75"></div>
 
 民青局長麥美娟昨天表示，距離 11 月 26 日已近一周，未來天氣亦有變化，「可能落大雨」，需要處理現場鮮花。天文台的預測周五大致多震、日間短暫時間有陽光，早晚有一兩陣微雨，預計下周三（9日）有幾陣雨。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261203_WangFukd-03-1024x683.jpeg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261209030246im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261203_WangFukd-11-683x1024.jpeg&q=75"></div>
 
 為何他會到來？Donald 說，一年前，剛升五級火的一刻，他因塞車，留在宏福苑對出，「睇住個火升五級」。他說，想起多人無辜失去生命，感到婉惜。大火後，他曾幫忙做義工，協助急救、搬運。Donald 今晚重來，是希望向亡者說聲，有人關心他們，想亡者知道，人世間仍有一群人在意他們、願助他們爭取公義。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261203_WangFukd-11-683x1024.jpeg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
 對於政府將花移走，Donald 說：「政府要咁做，我哋市民如要反對，政府唔聽，咁我哋都冇乜辦法，政府係政府，𠵱家個世界同以前不太一樣。」他不介意花會被收走，他認為，心意不會被收走，「我哋對宏福嘅掛念仲會係度」。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261203_WangFuke-2-1024x683.jpeg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261203_WangFuke-3-1024x683.jpeg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="http://web.archive.org/web/20261209030246im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261203_WangFuke-7-1024x683.jpeg"></div>
 
 入夜，宏盛閣的何小姐、宏建閣的范小姐、宏志閣的譚生譚太也有到場，他們見面時熱情的打招呼相擁，又請街坊食雪條，好好相聚。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261203_WangFukd-09-1024x683.jpeg" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261203_WangFuke-7-1024x683.jpeg" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+標籤：宏福苑、宏福苑大火一年
 
 
 ---
@@ -690,114 +600,6 @@
 
 
 ---
-### 蔡天鳳案｜鄺家三父子謀殺罪成囚終身　官斥是殘殺　譚方駿：罪有應得　張燕花：女兒沉冤得雪
-
-*2026-12-04 10:12｜更新：2026-12-04 18:08｜集誌社記者*
-
-譚仔米線創辦人媳婦蔡天鳳被殺及碎屍案，陪審團裁定三人謀殺罪成，一致裁定蔡天鳳前大伯鄺港傑及前家翁鄺球罪成、前夫鄺港智則以 7:1 大比數裁定罪成。暫委法官祁彥輝指案件震驚香港社會，形容「不單是謀殺，是殘殺」，指刑罰只有終身監禁，又指以鄺球年紀，「非常可能在獄中死亡，大部分人會說你罪有應得。」 鄺港傑聞判決扁嘴、眼紅；鄺球、鄺港智則表情平靜。蔡的丈夫譚方駿及多名家屬聞判後激動落淚。蔡母張燕花在庭外表示女兒終沉冤得雪，感謝各界支持；譚方駿則稱鄺家罪有應得，會秉承蔡天鳳遺願，繼續照顧她的四名子女。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-04-at-13.47.37-2.jpeg&q=75"></div>
-
-鄺球、鄺港智及鄺港傑被控於 2023 年 2 月 21 日謀殺蔡天鳳，並於其後阻止合法埋葬其屍體。三人都否認謀殺，但先後承認阻止合法埋葬屍體。案件經歷 45 天審訊，陪審團星期四（3日）早上起退庭商議，經過兩日約 11 小時商議後今午約 12 時宣布裁決。陪審團一致裁定鄺港傑及鄺球謀殺罪成，另外以 7:1 大比數裁定鄺港智罪成。鄺港傑聞判決抿唇、眼紅並皺眉；鄺球、鄺港智則表情平靜。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F7%EF%BC%9A1-%E7%BD%AA%E6%88%90.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-04-at-13.08.40.jpeg&q=75"></div>
-
-蔡父、譚方駿及多名名家屬聞判激動落淚。散庭後蔡父向陪審團雙手舉起姆指及作揖，又與主控郭莎樂擁抱。譚向郭莎樂道謝，郭稱「我只是做了自己的工作」，著其感謝警方。家屬離開法庭時，公眾席上傳出掌聲。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/12/C4-819x1024.jpg?w=800&quality=75"></div>
-
-母親張燕花：女兒沉冤得雪 蔡天鳳母親張燕花離開法庭時表示，最想講感謝香港警方，這幾年不眠不休，為女兒搜集證據。她指女兒今日沉冤得雪，辛苦他們。她也感謝社會各界關心、支持及鼓勵。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-04-at-13.47.36.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FC-3.jpg&q=75"></div>
-
-丈夫譚方駿：鄺家罪有應得 蔡天鳳丈夫譚方駿離開法庭時表示，多謝香港警方捱更抵夜搜證，他指最後這結果，「我們大家想見到，他們罪有應得，鄺家罪有應得」。譚方駿表示，很滿意這裁決，認為公義追溯到回來，但永遠不會完整，因蔡天鳳已不在。他又說，願意繼續去相信，「人在情還在； 人不在，情還在」。他又指，會繼續秉承蔡天鳳遺願，繼續照顧四個小朋友，「繼續行我們要行的路」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-04-at-13.08.58-2.jpeg&q=75"></div>
-
-暫委法官祁彥輝讀出裁決，指蔡天鳳被殺害令到四名小朋友失去媽媽，亦震驚香港社會，形容案件「不單係謀殺，係殘殺，Abby 性命被起碼兩個信任嘅人奪走，遺體遭褻瀆。」法官指，肯定鄺球是謀殺計劃的幕後黑手，認為鄺球對蔡的憎恨是根深蒂固，而「發燒事件」是臨界點，蔡在此事之後禁止鄺球回到加多利山單位、禁止鄺球見孫仔孫女，令鄺球非常憤怒。2023 年農曆新年，鄺球瞞著蔡與孫仔女見面，當時在外旅遊的蔡因而未能與孫仔女視像通訊。法官指這是「壓垮駱駝的最後一根稻草」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-04-at-12.05.35.jpeg&q=75"></div>
-
-法官續指，鄺球是一個傲慢的男人，不能接受被一個比自己年輕 40 年的女子所侮辱，於是計劃殺害蔡，並拉攏兩名兒子參與其中，兩名兒子亦是願意參與的。控方案情指是動手殺人的是鄺港智，「不過喺法庭眼中，邊個落手殺害無分別，你哋全部都有份。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-04-at-13.47.37-5.jpeg&q=75"></div>
-
-法官隨即表示謀殺罪只有一個刑罰，就是終身監禁。法官宣判，判處三名被告終身監禁，「你哋幾時會被釋放，由長期監禁刑罰覆核委員會決定，但鄺球，以你年紀，你非常可能喺獄中死亡，大部分人會話你罪有應得。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-04-at-14.55.21-4.jpeg&q=75"></div>
-
-阻止合法葬埋屍體罪 官認為鄺球後期認罪無悔意
-
-至於阻止合法葬埋屍體罪，法官指出三人在裁決前均已認罪，監禁式刑罰無可避免，但因為三人已被判處終身監禁，所以此控罪的刑期長短不具意義。法官讀出判刑基礎，指鄺球買入絞肉機、電鋸、詢問碎骨機的事，肯定被告知道蔡被殺後會被肢解，而且有證人指出在蔡死後不久，就聽到鄺球龍尾村單位傳出電鋸聲。法官指，是鄺球計劃肢解、叫鄺港傑買工具，令到肢解計劃付諸實行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-04-at-12.52.16-2.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FC-1.jpg&q=75"></div>
-
-法官表示，鄺港傑協助鄺球買不同物品，用於肢解或放置屍體，以及掩蓋殘肢被煮時的氣味、清理單位。法官不認為他有親身參與肢解、亦沒有提議肢解，但有做其父鄺球想他做的事，例如在肢解房間鋪帆布及清潔工作。
-
-鄺港智方面，法官認為較少證據顯示他知道蔡會被肢解，但認為無法相信其他兩名被告沒有告知怎樣處理屍體。法官又認為，鄺港智 2 月 11 日到龍尾村單位時一定已經見到某些用於肢解的工具，當蔡的屍體被載往龍尾村單位時，鄺港智亦在車上，搬運屍體期間又曾遮擋他人視線。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-04-at-13.08.58-1.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FC-2-819x1024.jpg&q=75"></div>
-
-法官不接納鄺球在審訊後期才承認控罪，形容：「同你有無悔意係無關，你認罪只係因為意識到證據強而有力，陪審團判你無罪嘅機會微乎其微。」判處鄺球監禁七年，亦即本控罪的最高刑罰。鄺港傑被判監 5 年半、鄺港智被判監 3 月 9 個月。所有刑罰與終身監禁同期執行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-04-at-11.30.54-1.jpeg&q=75"></div>
-
-「非常災難性的悲劇」 官在判決後特別向蔡天鳳的家人致意，對蔡的遭遇表示哀悼，形容蔡天鳳被前夫一家殺害是「非常災難性的悲劇」，而眾被告必然曾明示或暗示其代表律師，讓其抹黑蔡天鳳、譚方駿以及蔡母的品格。官稱希望本案的結果至少可以向蔡的家人提供某程度的安慰，但亦明白他們失去蔡天鳳會令家人餘生的日子都受到無以名狀的影響。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-04-at-14.55.21.jpeg&q=75"></div>
-
-陪審團昨日問到控方所指謀劃（plot）可否只涉及兩名被告，法官今早表示：「簡短答案是可以的」，因為謀劃的意思只是指兩人或以上達成的協議。法官舉例指，在考慮鄺港傑謀殺罪是否成立時，要先回答問題（一），確認謀劃的存在，這不涉及謀劃參與者人數的問題；問題（三）才是確認該被告是否參與在謀劃當中。法官又指，而在鄺港智的情況，則須考慮其他問題以裁定是否涉誤殺。
-
-法官並指，陪審團提問顯示或只有兩名被告參與謀劃，而控方案情指三名被告均參與其中，法官提醒陪審團可以考慮所有證據，不限於控方或辯方案情。陪審團繼續退庭商議。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-04-at-14.55.21-2.jpeg&q=75"></div>
-
-蔡天鳳的前家翁鄺球、前夫鄺港智及前大伯鄺港傑被控於 2023 年 2 月 21 日謀殺蔡，並於其後阻止合法埋葬其屍體。三人都否認謀殺，但先後承認阻止合法埋葬屍體。
-
-法官早前向陪審團提供指引，指陪審團應就每名被告考慮：（一）能否確認謀劃（plot）的存在；（二）能否確認該謀劃導致蔡的死亡；（三）能否確認被告是謀劃的一份子；（四）能否確認被告按謀劃做了一些事，導致蔡的死亡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-04-at-11.30.55.jpeg&q=75"></div>
-
-控方結案陳詞時指，三被告各司其職，由鄺港傑駕駛七人車、鄺港智中途上車以鐵鎚襲擊蔡、再由鄺球與鄺港傑一同在龍尾村肢解並烹煮屍體。控方認為只有「鄺港智按計劃殺人」才能解釋他們為何事先購買工具、事前從未在單位留宿等。
-
-控方又指，蔡天鳳與鄺家因登記在鄺球名下、但實際由蔡天鳳出資的加多利山單位業權問題而生嫌隙，指一旦蔡失蹤或離世，作為登記業主的鄺球便可獲益。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-04-at-11.30.54.jpeg&q=75"></div>
-
-官指重點在於三人事前是否有殺人計劃，三被告均供稱事前沒有計劃殺害蔡。鄺球於當年2月2日租用龍尾村單位，其後購買電鋸、砧板、湯煲、牛肉刀、碎肉機等，鄺港傑則購買膠箱、清潔用品及鎚仔等。鄺球曾解釋大湯煲是打算用作花盆、碎肉機是替朋友購買；而鄺港傑則聲稱膠箱是為父親新居所買，鎚仔、繩索等則是為父親準備設立的圍欄所用。
-
-鄺港傑在 2022 年 11 月向蔡天鳳的前司機謊稱全家會旅行數月，要求他停薪留職，之後該司機辭職，鄺港傑接任。官昨提醒陪審團需考慮鄺港傑說謊的原因是如他所言，為了避免支付代通知金，或是為了在案發日成為蔡的司機。若為後者，即其在案發前四個月已有計劃。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-04-at-13.47.37-3.jpeg&q=75"></div>
-
-至於案發當日情況，鄺港傑、鄺球均聲稱是鄺港智殺害她。其中鄺港傑稱當日他駕車接載胞弟和蔡天鳳前往學校接長女放學，期間蔡在車上不斷責罵鄺港智，後發現蔡天鳳倒地，於是致電鄺球求助，並按其指示駕駛到大尾篤停車場，與鄺球會合；鄺球亦供稱當日接獲鄺港傑電話，並著其到停車場。
-
-鄺港智則供稱，當日自己在車上向蔡天鳳提及鄺球對不能與孫輩見面的不滿，並指鄺球以不配合出售加多利山物業為要脅。鄺港智指蔡天鳳十分憤怒，要求馬上與鄺球見面，於是著鄺港傑將車駛到大尾篤停車場，鄺球上車與蔡對話後，他便發現蔡倒地。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-04-at-13.47.37-6.jpeg&q=75"></div>
-
-辯方爭議鄺球作為有 30 年經驗的警務人員，不會愚蠢得在閉路電視拍攝下按計劃購物，又指若鄺球不願出售加多利山單位，他本可以隨時收回授權書，但他沒有這樣做。控方稱若鄺球所言屬實，即一系列事件有「驚人的多處巧合」，包括他在案發前購買了恰好可以作分屍的工具，認為唯一的解釋是他們有預謀犯案，而辯方認為巧合的確存在。
-
-被控方指為殺人武器的鎚仔手柄上驗出鄺港智的 DNA，鎚頭上則有少量無法分析的人類 DNA。代表鄺港智一方質疑，鎚仔上並無蔡天鳳的 DNA；而兩人即使離婚後仍關係密切，加上鄺港智的性格令即使存在有關謀劃，也不會信任他執行。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
-
-標籤：蔡天鳳案
-
-
----
 ### 國家憲法日｜保安局指「潛逃」人士聯繫本地網絡企圖「以災亂港」
 
 *2026-12-04 16:45｜更新：2026-12-04 16:47｜集誌社記者*
@@ -814,7 +616,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209032339im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209032339im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=1"></div>
 
 標籤：國家憲法日
 
@@ -822,65 +624,29 @@
 ---
 ### 食環蛇王｜據報警以串謀詐騙拘 13 人
 
-*2026-12-04 10:57*
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-專業傳承 在地記錄
-
-Search
-
-* 聚焦一周 * 2026-12-04 * 10:57 am * 集誌社記者
-
-分享：
+*2026-12-04 10:57｜更新：2026-12-04 16:35｜集誌社記者*
 
 無綫《東張西望》揭食環署有小販管理隊，借工會開會之名集體「蛇王」，據報警方拘捕 13 人，涉嫌串謀詐騙。被捕的 「13 蛇王」，包括一女 12 男，年齡 38 歲至 59 歲。
 
-據《東張西望》披露，最高級一人為首席小販管理主任，月薪七萬元，也有高級小販管理主任及助理小販管理主任。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208040939im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F07%2F20260709-YIK_9506.jpeg&q=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260709-YIK_9506-1024x683.jpeg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+據《東張西望》披露，最高級一人為首席小販管理主任，月薪七萬元，也有高級小販管理主任及助理小販管理主任。
 
 環境及生態局局長謝展寰日前表示，之前對事件「有聽聞風聲」，認為完全不可接受，有負社會期望，傷害盡忠職守同事，會嚴正跟進。
 
-食環署長袁旭健下午見記者交代事件指，13 名小販管理主任職系人員，涉嫌騙取部門批准參與工會事務，擅離職守。他們的職級由助理小販管理主任，到首席小販管理主任不等。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208040939im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fsnake-819x1024.jpg&q=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/snake-819x1024.jpg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+食環署長袁旭健下午見記者交代事件指，13 名小販管理主任職系人員，涉嫌騙取部門批准參與工會事務，擅離職守。他們的職級由助理小販管理主任，到首席小販管理主任不等。
 
 袁表示，經初步調查，有理由相信，涉事人員在今年 8 月至 11 月，先後七次分別以兩個工會名義，包括團結小販管理主任協會、政府僱員團結工會幹事身份，向部門申請暫離崗位處理職務。
 
-他們涉嫌以不實理由，騙取部門批准，及擅離職守，利用獲批參與工會活動時間，處理私人事務。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208040939im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F06%2FDVS09959-1-e1781575885317.jpeg&q=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/06/DVS09959-1-e1781575885317-1024x538.jpeg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+他們涉嫌以不實理由，騙取部門批准，及擅離職守，利用獲批參與工會活動時間，處理私人事務。
 
 袁指已就事件報警，警方今日以串謀涉嫌詐騙拘捕 13 人。他指已向有足夠證據，顯示相關人員涉及違紀違規，今日已向 13 人啟動紀律處分程序，勒令即時停職，及根據剛生效的《公務人員管理命令》及《公務人員紀律規例》，決定扣起 13 人停職期間一半薪酬，這已是目前程度最嚴厲的安排。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/xinjiangcover-500x263.png" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/news-500x263.png" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0712-1-e1797251539885-500x263.jpeg?v=1797251543" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/10/DSC06604-500x333.jpeg" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-* 食環署
-
-Prev Previous 黃之鋒上訴｜串謀勾結外國勢力罪被判囚十年 黃之鋒就刑期提上訴
-
-Next 國家憲法日｜保安局指「潛逃」人士聯繫本地網絡企圖「以災亂港」Next
-
-深入瞭解
-
-香港新聞報導
-
-宏福苑社區服務
-
-Podcast 節目製作
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+標籤：食環署
 
 
 ---
@@ -890,7 +656,7 @@ Podcast 節目製作
 
 前香港眾志秘書長黃之鋒上月就串謀勾結外國勢力罪被判囚十年，料 2036 年 11 月刑滿、出獄時已 40 歲。高等法院資料顯示，黃之鋒已就刑期提出上訴。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034106im_/https://thecollectivehk.com/wp-content/uploads/2026/12/WONG-819x1024.jpg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208034106im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FWONG-819x1024.jpg&q=75"></div>
 
 原本正就 47 人案服刑的黃之鋒，被指 2020 年與羅冠聰等串謀請求外國制裁，9 月承認一項串謀勾結外國勢力罪，案件上月判刑。法官指黃之鋒「罪行重大」判囚十年，其中兩個月零兩日、即 47 人案餘下刑期將同期執行，即加監 9 年 10 個月。黃之鋒原定明年 1 月出獄，10月月剛 30 歲生日的他，現料 2036 年 11 月刑滿，出獄時已 40 歲。
 
@@ -922,23 +688,25 @@ Podcast 節目製作
 
 港鐵公司投入逾 650 億元更新及保養維修鐵路資產，其中花費約一億元添置一部「流動軌道維修工程車（MMT） 」及四部「更換軌枕車」，以提升維修效率及人員安全。港鐵車務工程維修副總監李劍雄表示，新軌枕車比傳統人手施工三倍效率，充分善用「黃金兩小時」維修時段，計劃於 2029 年前更換東鐵綫四萬條軌枕。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035934im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261203-YIK_4956-1024x771.jpeg?w=800&quality=75" alt="流動軌道維修工程車（左）、更換軌道枕機（右）"></div><p align="center"><em>流動軌道維修工程車（左）、更換軌道枕機（右）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035934im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261203-YIK_4956-1024x771.jpeg&q=75" alt="流動軌道維修工程車（左）、更換軌道枕機（右）"></div><p align="center"><em>流動軌道維修工程車（左）、更換軌道枕機（右）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035934im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261203-YIK_5128-1024x705.jpeg?w=800&quality=75" alt="工人在流動軌道維修工程車內更換路軌。"></div><p align="center"><em>工人在流動軌道維修工程車內更換路軌。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035934im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261203-YIK_5128-1024x705.jpeg&q=75" alt="工人在流動軌道維修工程車內更換路軌。"></div><p align="center"><em>工人在流動軌道維修工程車內更換路軌。</em></p>
 
 港鐵 2023 年公佈鐵路資產管理及維修保養制度檢討計劃時，宣佈五年內投入超過 650 億港元更新資產。新車目前會專為東鐵綫服務，後續會視乎使用狀態、狀況及效率評估是否擴展至其他鐵路。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035934im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261203-YIK_4950-1024x684.jpeg?w=800&quality=75" alt="港鐵公司副總監-車務工程維修李劍雄（左）、港鐵公司總經理-基建維修謝福深（右）。"></div><p align="center"><em>港鐵公司副總監-車務工程維修李劍雄（左）、港鐵公司總經理-基建維修謝福深（右）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035934im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261203-YIK_4950-1024x684.jpeg&q=75" alt="港鐵公司副總監-車務工程維修李劍雄（左）、港鐵公司總經理-基建維修謝福深（右）。"></div><p align="center"><em>港鐵公司副總監-車務工程維修李劍雄（左）、港鐵公司總經理-基建維修謝福深（右）。</em></p>
 
 其中「流動軌道維修工程車（MMT） 」購自英國鐵路機械製造商 ROBEL，用作支援鋼軌及道岔維修和更換。該車由儲存艙及工作間組成，內置發電機與照明系統，能將人員及物料一併運送至施工地點更換短軌，減省搬運、隔電等工序的時間，所需人手較傳統做法少約三成。到達施工地點後，有蓋流動工作間的側壁可向外伸展至三米寬，除了能減少工程受天氣影響的機會，亦有助阻隔晚間維修時的聲響。新車已於今年10月中投入運作。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035934im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261203-YIK_4929-1024x734.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261208035934im_%2Fhttps%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F20261203-YIK_4929-1024x734.jpeg&q=75"></div>
 
 四部「更換軌枕車」則購自中國機械製造商三重一工。港鐵基建維修總經理謝福深表示，新車可直接在路面及軌道上行走，以專用夾頭及耙狀工具扒開道碴、夾走舊軌枕、放入新軌枕及鋪平道碴。目前更換軌枕需要 8 名工程人員施工，每晚可更換10多條軌枕，而新車每部機每晚可更換30多條軌枕，為傳統人手施工效率的三倍，將於本月底投入服務。
 
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035934im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261203-YIK_5111-1024x683.jpeg?w=800&quality=75"></div>
 
 2019年港鐵東鐵綫列車駛入紅磡站時出軌，事後調查指維修人員凌晨將木軌枕換成合成軌枕後，因剛度差異及未修正軌距釀成事故。被問到新車是否可避免同類意外，港鐵車務工程維修副總監李劍雄表示，軌枕有不同批次，當年事故只涉其中一個批次的軌枕，港鐵已制定維修預案及應急演練，假如出現問題，能夠盡快恢復服務。
+
+<div align="center"><img src="http://web.archive.org/web/20261208035934im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261203-YIK_5099-1024x683.jpeg" alt="工人在流動軌道維修工程車內更換路軌"></div><p align="center"><em>工人在流動軌道維修工程車內更換路軌</em></p>
 
 至於新車加入後會否削減人手，李劍雄指出，隨鐵路網絡擴大，港鐵仍然需要龐大人手，亦有持續招聘，因新車而減省的人力將被靈活調配至其他工作崗位。
 
@@ -1108,15 +876,11 @@ Sylvia 的憂傷，不止失去街坊舊友，還有痛失在這裏成長的家�
 
 那次上樓，她傷心，也憤怒。灰燼裏，無煙家居，竟發現有煙蒂，「呢件事之後，仲喺度食煙！呢樣我係好嬲，有咩可能你發生完呢件事，仲掉煙頭喺我哋屋企度！」
 
-<div align="center"><img src="http://web.archive.org/web/20261209030239im_/https://thecollectivehk.com/wp-content/uploads/2026/12/0N5A2472-1024x683.jpeg"></div>
-
 這一年，她經歷兩次上樓，揀樓重置家園，除要安頓生活，情緒問題，也難梳理。記者採訪期間，見到 Sylvia 眉頭深鎖，不時流淚。她坦言：「情緒好有問題」。她在大火後患創傷後遺症，要看精神科，「有 depression，亦都有 PDSD，𠵱家每晚都要食藥。食緊抗抑鬱嘅藥，亦都有醫生開一啲鎮靜劑，或者安眠藥。如果我哋真係頂唔順嘅時候就要去食。」
 
 <div align="center"><img src="http://web.archive.org/web/20261209030239im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_9567-1024x683.jpeg"></div>
 
 情緒來襲，她難以控制，幸而遇到好心的香港人支援。Sylvia 憶述，有一次在旺角朗豪坊過馬路時，突遭 panic attack ，「唔知點解好驚、好唔開心，情緒崩潰到我坐咗喺雅蘭中心樓梯度喊」。
-
-<div align="center"><img src="http://web.archive.org/web/20261209030239im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_9495-1024x683.jpeg"></div>
 
 暖心的路人送上紙巾，一位女士給她一包糖、一支水，還附上一張黃色字條，給她打氣。「佢哋未必知我係宏福苑嘅居民，我都冇透露到，但佢哋見到我喊到扯晒蝦，香港人真係好好，香港人真係好好」。她指著身邊的花堆說：「其實喺呢度睇，你已經知道究竟香港人有幾關心我哋宏福苑嘅人」。
 
@@ -1150,8 +914,6 @@ Sylvia 親手寫上字條，答謝關顧災民的香港人。
 
 Sylvia 續說：「168位走咗嘅人，佢哋嘅家屬、佢哋嘅朋友點原諒？（死者）最細嘅六個月、最大嘅 98 歲，你知唔知佢哋嗰陣時有幾煎熬 ？ 佢哋喺火場入邊，嗰種幾無助嘅感覺，好想等人嚟救⋯⋯」Sylvia 能做到的，是學習釋懷，「釋懷係對自己嘅好，因為你一世唔釋懷嘅話，你只會痛苦落去」。
 
-<div align="center"><img src="http://web.archive.org/web/20261209030239im_/https://thecollectivehk.com/wp-content/uploads/2026/12/0N5A2555-1024x768.jpeg"></div>
-
 「呢一年我哋過得好辛苦，好痛苦，但有你哋 back up Thank you so much.」Sylvia 以紙條回應香港人對她們的關心。
 
 在宏福苑外逗留了數小時，凝視一束束鮮花，細閱一張張打氣字條，或許令 Sylvia 得到一點安慰與力量，臨行前，她拿者紙筆，寫下了一張字條，送給街坊，也送給支持她們的香港人：「想多謝 HK 人對我哋一眾宏福居民嘅關心。呢一年我哋過得好辛苦，好痛苦，但有你哋 back up Thank you so much. 另外離世嘅人及寵物，我哋來世再做好鄰居」。
@@ -1168,117 +930,81 @@ Sylvia 續說：「168位走咗嘅人，佢哋嘅家屬、佢哋嘅朋友點原�
 ---
 ### 同志歷史文化展｜書寫香港同性戀者逾百年崎嶇路 　記女同志地下撲朔　男同志走過污名
 
-*2026-12-02 22:08*
+*2026-12-02 22:08｜更新：2026-12-03 10:11｜集誌社記者*
 
 同性戀刑事罪經歷的暗黑 126 年、從女性突破父權制度枷鎖，到女同志的身份建構，過程中聚集千萬人力量，正是香港同志運動歷史研究計劃展覽《千千萬萬個我：香港同志歷史文化展》所呈現的主題。展覽三個展區中，透過逾百件珍貴文物，重整爭取男同性性行為非刑事化脈絡，以及污名化下的生活外，亦設有女同志展區，發掘幾近無跡可尋的女女歷史。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09285-1024x683.jpeg" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261208050634im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS09285.jpeg&q=75" alt="《千千萬萬個我：香港同志歷史文化展》三位策展人，分別為「香港同志運動歷史研究計劃」創辦人 Connie（中）、Yan （左）和 Michael （右）。"></div><p align="center"><em>《千千萬萬個我：香港同志歷史文化展》三位策展人，分別為「香港同志運動歷史研究計劃」創辦人 Connie（中）、Yan （左）和 Michael （右）。</em></p>
 
-_《千千萬萬個我：香港同志歷史文化展》三位策展人，分別為「香港同志運動歷史研究計劃」創辦人 Connie（中）、Yan （左）和 Michael （右）。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09401-1024x683.jpeg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-_《千千萬萬個我：香港同志歷史文化展》展覽於尖沙咀 The Garage 舉行。_
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261208050634im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS09401.jpeg&q=75" alt="《千千萬萬個我：香港同志歷史文化展》展覽於尖沙咀 The Garage 舉行。"></div><p align="center"><em>《千千萬萬個我：香港同志歷史文化展》展覽於尖沙咀 The Garage 舉行。</em></p>
 
 香港同志運動歷史研究計劃於 2016 年成立，旨在疏理、保存和推廣性小眾社群的歷史、文化和平權脈絡，去年首度舉行「今夜星光燦爛：香港 90 年代同志文化展」，介紹男同志的經歷和「蒲點」等等，「事實上男同志嘅資訊比較容易搵到，所以我今年有個心願，係好好咁鋪陳返女性嘅歷史」。策展人陳文慧（Connie）在今次展覽中，找來研究年長女同志議題、《同聲同氣：香港年長女同志口述史》作者之一的伍詠欣（Yan），一同拼湊出女同志的故事。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08936-1024x683.jpeg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-_伍詠欣（Yan）一直研究年長女同志議題，認為談及女同志身份建構前，必先由女性身份說起。_
-
-新增女同志單元 ****
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261208050634im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS08936.jpeg&q=75" alt="伍詠欣（Yan）一直研究年長女同志議題，認為談及女同志身份建構前，必先由女性身份說起。"></div><p align="center"><em>伍詠欣（Yan）一直研究年長女同志議題，認為談及女同志身份建構前，必先由女性身份說起。</em></p>
 
 展覽中分三個單元，講述女同志歷史的一個為「夜與霧：她與她的百年史」，重溫 19 世紀初至 90 年代的女同志性身份發展。Yan 指，以研究時，一位年長女同志受訪者曾對她說，「我唔覺得自己係女同志喎」，令她發現談及女同志身份建構前，必先由女性身份說起，「如果你作為一個女性，本身已經係被壓迫嘅身份嘅時候，首先你要突破咗女性呢個被壓迫嘅身份，你先能夠再去講女同志係咩一回事」。
 
 展覽從 19 世紀初女性處境談起，在父權社會和制度制肘下，女性大多只有三個前景：進入異性婚姻和生育、不婚者則為「自梳」或「不落家」；不少女生亦被當作家庭資產而賣作「妹仔」或妾侍。其中一項展品為 1880 年《循環日報》報道，三名「不落家」女性因得知其中一人要嫁至遠方，決定一同投塘自盡，顯示女性被迫踏入婚姻的痛苦。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09080-1024x683.jpeg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-_圖為 1880 年《循環日報》報道，三名「不落家」女性因得知其中一人要嫁至遠方，決定一同投塘自盡。_
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261208050634im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS09080.jpeg&q=75" alt="圖為 1880 年《循環日報》報道，三名「不落家」女性因得知其中一人要嫁至遠方，決定一同投塘自盡。"></div><p align="center"><em>圖為 1880 年《循環日報》報道，三名「不落家」女性因得知其中一人要嫁至遠方，決定一同投塘自盡。</em></p>
 
 及後展覽疏理女性逐步走向自主的脈絡，包括 1890 年首間官立女子學校的誕生、1920 年代爭取廢除「妹仔」，令女性獲得更多教育和就業機會等。始於 1930 年代，同性戀的概念開始萌芽，不少報道同時以「金蘭姊妹」及「同性戀愛」形容女同性愛情。1950 年起，女校、夜校與工廠成為女生探索和表現情慾的安全空間。展覽亦展出香港文化人邁克編纂的《怎知春色如許：白雪仙珍藏相簿》，源於 1960 年代任劍輝和白雪仙在公在私合作無間，成為大量同志戲迷的啟蒙。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09061-1024x683.jpeg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-_1960 年代任劍輝和白雪仙的「任白」組合，成為大量同志戲迷的啟蒙，圖為香港文化人邁克於 2004 年編纂《怎知春色如許：白雪仙珍藏相簿》。_
-
-男同志的「罪與罰」 ****
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208050634im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS09061.jpeg&q=75" alt="1960 年代任劍輝和白雪仙的「任白」組合，成為大量同志戲迷的啟蒙，圖為香港文化人邁克於 2004 年編纂《怎知春色如許：白雪仙珍藏相簿》。"></div><p align="center"><em>1960 年代任劍輝和白雪仙的「任白」組合，成為大量同志戲迷的啟蒙，圖為香港文化人邁克於 2004 年編纂《怎知春色如許：白雪仙珍藏相簿》。</em></p>
 
 是次展覽同時包括男同志歷史，由男同性性行為刑事化說起的「罪與罰：香江（男）同志百年史」開始。於 1901 年，港英政府將「嚴重猥褻行為」刑事化，任何形式的男同性性行為均屬違法，最高可被判終身監禁。
 
 七十年代，「魚塘文化」（指男同志會於公廁、公園等認識伴侶）興起，卻屢遭警方掃蕩，展品中有多份舊報紙，報道更會披露當事人姓名、職業、住所等個人資料。Connie 指，這個情況在與同性行為相關報道尤其嚴重，「你見到有啲案件，其實佢係仲審緊、未定罪嘅，你可以想像到當時嘅白色恐怖」。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08778-1024x683.jpeg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-同性戀刑事罪歷史長達 126 年，Connie 指當時有關同志的報道，即使當事人未被定罪仍會披露大量個人資料，瀰漫白色恐怖。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261208050634im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS08778.jpeg&q=75" alt="同性戀刑事罪歷史長達 126 年，Connie 指當時有關同志的報道，即使當事人未被定罪仍會披露大量個人資料，瀰漫白色恐怖。"></div><p align="center"><em>同性戀刑事罪歷史長達 126 年，Connie 指當時有關同志的報道，即使當事人未被定罪仍會披露大量個人資料，瀰漫白色恐怖。</em></p>
 
 外籍督察麥樂倫懸案，成為污名化常態的轉捩點。1980 年，麥樂倫被控 8 項「嚴重猥褻行為」罪，在預約拘捕當天，他被發現反鎖於何文田宿舍內、身中五槍死亡，「呢件案至少牽連到一個好大嘅討論，究竟涉及私人範疇嘅同性性行為，係唔係應該刑事罪呢？」
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09072-1024x683.jpeg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-_外籍督察麥樂倫 1980 年被控 8 項「嚴重猥褻行為」罪，惟在預約拘捕當天被發現反鎖於何文田宿舍內、身中五槍死亡，至今仍是一大懸案，圖為麥樂倫所中的五槍彈洞位置。_
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261208050634im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS09072.jpeg&q=75" alt="外籍督察麥樂倫 1980 年被控 8 項「嚴重猥褻行為」罪，惟在預約拘捕當天被發現反鎖於何文田宿舍內、身中五槍死亡，至今仍是一大懸案，圖為麥樂倫所中的五槍彈洞位置。"></div><p align="center"><em>外籍督察麥樂倫 1980 年被控 8 項「嚴重猥褻行為」罪，惟在預約拘捕當天被發現反鎖於何文田宿舍內、身中五槍死亡，至今仍是一大懸案，圖為麥樂倫所中的五槍彈洞位置。</em></p>
 
 自此社會上要求法律改革的聲音此起彼落，展品中有一張 1983 年、荃灣明愛服務中心「有關同性戀行為之法律研究報告書」座談會傳單，活動更邀得時任立法會議員周梁淑治出席。1989 年香港首次舉辦同志電影節，成為爭取非刑事化的助力，「策展人林奕華當時亦都講，就係希望多啲市民入戲院睇睇同志嘅形象」，展品中亦有首屆同志電影節的訂票小冊子。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09318-1024x683.jpeg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261208050634im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS09318.jpeg&q=75" alt="圖為 1983 年荃灣明愛服務中心「有關同性戀行為之法律研究報告書」座談會傳單，活動更邀得時任立法會議員周梁淑治出席。"></div><p align="center"><em>圖為 1983 年荃灣明愛服務中心「有關同性戀行為之法律研究報告書」座談會傳單，活動更邀得時任立法會議員周梁淑治出席。</em></p>
 
-_圖為 1983 年荃灣明愛服務中心「有關同性戀行為之法律研究報告書」座談會傳單，活動更邀得時任立法會議員周梁淑治出席。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09334-1024x683.jpeg" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
-
-_1989 年香港首次舉辦同志電影節，圖為首屆同志電影節的訂票小冊子（右）。_
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208050634im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS09334.jpeg&q=75" alt="1989 年香港首次舉辦同志電影節，圖為首屆同志電影節的訂票小冊子（右）。"></div><p align="center"><em>1989 年香港首次舉辦同志電影節，圖為首屆同志電影節的訂票小冊子（右）。</em></p>
 
 媒體污名嚴重 以「基民」、「醜聞」形容同志
 
 看過男同志宏觀歷史，另一個展區「夜與日：污名化下的生活與生存」則講述 70 至 80 年代同志的地下生活，同時愛滋病污名化亦塵囂甚上。展區放置一顆「的士高球」，閃亮剪影折射到牆上時，映照出來的卻是種種媒體的報章標題，包括「龍陽」、「雞姦」、「基民」、「慾海」等，又會形容同志相關的報道是「醜聞」或「醜事」。策展人 Michael 指，這現象令同志被歧視情況加劇，「其實呢個就是當時同志每一日要面對人哋點樣去形容佢，亦都係傳媒擁有一個好大嘅話語權底下，公眾對佢哋嘅第一印象，都係來自呢啲社會頭條」。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08891-1024x683.jpeg" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-_「魚塘文化」指男同志會於公廁、公園等認識伴侶，70 至 80 年代，媒體標題屢以負面字眼形容同志，包括「公廁愛好者」、「龍陽」、「雞姦」等。_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208050634im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08891-1024x683.jpeg?w=800&quality=75" alt="「魚塘文化」指男同志會於公廁、公園等認識伴侶，70 至 80 年代，媒體標題屢以負面字眼形容同志，包括「公廁愛好者」、「龍陽」、「雞姦」等。"></div><p align="center"><em>「魚塘文化」指男同志會於公廁、公園等認識伴侶，70 至 80 年代，媒體標題屢以負面字眼形容同志，包括「公廁愛好者」、「龍陽」、「雞姦」等。</em></p>
 
 種種壓迫下，仍有人在地下嘗試反抗。70 年代末，Disco Disco（DD）在蘭桂坊一帶成立，號稱是一間「歡迎所有人的 Disco」，吸引同志社群消遣；80 年代小明雄創辦《粉紅三角》，引入西方同性戀解放嘅思想。Michael 指，書名源自在納粹集中營內，同性戀者需掛上一個粉紅色的三角形標記，「後來喺歐美同志運動，佢哋就去撤回呢個粉紅三角，等我哋記得呢個歷史，並且去勉勵我哋繼續嘅一個象徵」。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08967-1024x683.jpeg" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208050634im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS08967.jpeg&q=75" alt="展覽設有互動展區，其中一個「書信傳情徵友區」讓觀展者寫下自己的徵友廣告，重溫 90 年代的書信情誼。"></div><p align="center"><em>展覽設有互動展區，其中一個「書信傳情徵友區」讓觀展者寫下自己的徵友廣告，重溫 90 年代的書信情誼。</em></p>
 
-_展覽設有互動展區，其中一個「書信傳情徵友區」讓觀展者寫下自己的徵友廣告，重溫 90 年代的書信情誼。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08957-1024x683.jpeg" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-_展覽亦展出不少舊有的報章徵友廣告，除了自我介紹，部分更附上照片。_
-
-文物需要被看見
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208050634im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08957-1024x683.jpeg?w=800&quality=75" alt="展覽亦展出不少舊有的報章徵友廣告，除了自我介紹，部分更附上照片。"></div><p align="center"><em>展覽亦展出不少舊有的報章徵友廣告，除了自我介紹，部分更附上照片。</em></p>
 
 Connie 一直致力整理與保育香港同志運動的歷史文物及民間檔案，在去年首辦展覽後，她驚覺文物被看見的力量。她憶述，有七、八十歲的男同志會到場懷緬以往走過的路，「佢哋好感謝我帶佢重溫返後生嗰陣時，同我講返以往佢哋去『蒲』嘅情況，好驚有人『放蛇』，呢啲回憶如果佢無嚟呢個展覽，可能佢已經唔記得咗」。去年亦有人觀展三、四次，原來是希望拍下展覽所有角落，以所保存，驅使她展後到英國尋找更多殖民地時代的檔案，並以九 個月時間策劃是次展覽。
 
 「呢啲文物除咗係一啲人嘅遺物，或者嗰個人仍未去世，但佢點解會捐畀我哋呢？就係因為希望多啲人見到佢嘅收藏」。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09098-1024x683.jpeg" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-_展品中包括兩張「愛滋被」，圖為一位愛滋病人的照顧者於 90 年代製成，以紀念所有愛滋病病人。_
-
-「千千萬萬」的力量 推動半世紀同運
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208050634im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS09098.jpeg&q=75" alt="展品中包括兩張「愛滋被」，圖為一位愛滋病人的照顧者於 90 年代製成，以紀念所有愛滋病病人。"></div><p align="center"><em>展品中包括兩張「愛滋被」，圖為一位愛滋病人的照顧者於 90 年代製成，以紀念所有愛滋病病人。</em></p>
 
 Connie 在整理展品的過程中，發現不少同志相關的書籍難以在公共圖書館覓得，檔案館可供閱覽的舊報章亦減少。近年不少同志相關活動亦未能順利舉行，如「一點粉紅」（Pink Dot）因租場問題連續兩年被取消。
 
 不過，她未有因而認為同志空間變得狹窄，這亦是她在展覽最後以「社群力場」向近半世紀性小眾團體致敬的原因，「『社群力場』就係話畀你聽人喺嗰度，有人就有希望」。人的強大在於適應性，如香港同志遊行變成市集、「一點粉紅」改以網上音樂會舉行，「你會見到大家好努力，用好多唔同方式繼續展現自己嘅社群，呢個就係因為人嘅存在，人嘅存在係咩？就係『千千萬萬個我』」。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09373-1024x683.jpeg" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
-
-_展覽以「社群力場」作結，羅列近半世紀逾百性小眾團體、網上平台和活動。_
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208050634im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FDVS09373.jpeg&q=75" alt="展覽以「社群力場」作結，羅列近半世紀逾百性小眾團體、網上平台和活動。"></div><p align="center"><em>展覽以「社群力場」作結，羅列近半世紀逾百性小眾團體、網上平台和活動。</em></p>
 
 Yan 憶述，2025 年《同性伴侶關係登記條例草案》被否決時，她回溯同運的歷史，反而仍心存希望，「（以前）咁難捱嘅日子都捱得過喎！呢個係我哋今次回顧一百年歷史嘅原因，我覺得只要有人繼續做，向住你想行嘅方向，總有一日你會行到，只係可能要行耐啲」。
 
 Michael 亦指，這次眾多的文物正正呼應展覽主題，「由當時去剪低報紙嘅嗰位，我諗佢完全無想像過，嗰份報紙會成為 2026 年一個展覽嘅一部份。一個人嘅力量好微薄，但如果你一路慢慢去做，形成一個越嚟越大嘅社群，可以做到嘅嘢會越嚟越多」。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09070-1024x683.jpeg" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
-
-_三位策展人認為，是次展覽正是由歷史洪流中「千千萬萬」個社群中人而成，人在、希望就在。_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208050634im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09070-1024x683.jpeg?w=800&quality=75" alt="三位策展人認為，是次展覽正是由歷史洪流中「千千萬萬」個社群中人而成，人在、希望就在。"></div><p align="center"><em>三位策展人認為，是次展覽正是由歷史洪流中「千千萬萬」個社群中人而成，人在、希望就在。</em></p>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208050634im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+
+標籤：同志展覽、同志運動、平權、性小眾
 
 
 ---
@@ -1288,29 +1014,29 @@ _三位策展人認為，是次展覽正是由歷史洪流中「千千萬萬」�
 
 擁有 280 年歷史的大埔林村鄉十年一度太平清醮一連七日舉行。周二（1日）為正醮日，群山環繞之內，26 條村莊的居民及海外僑親筵開約 1300 圍齋菜，場面墟冚。是次打醮經兩年籌備，耗資千萬，包括搭建罕見「雙櫳頸龍船廠式」巨型竹戲棚，在神棚坐鎮的大士王更達兩層樓高，為歷屆最大規模打醮，吸引不少遊人到場參與。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208042052im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/CW_0219.jpeg?w=800&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208042052im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FCW_0219.jpeg&q=60"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208042052im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/IMG_20261201_085427_00_001.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208042052im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_20261201_085427_00_001.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208042052im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/CW_0467.jpeg?w=800&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208042052im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FCW_0467.jpeg&q=75"></div>
 
 林村鄉歷史最早可追溯至 700 多年前，村民在 1736 年興建天后宮，自此起每九至十年舉行太平清醮，酬謝神恩，祈求闔境平安。儀式於 2024 年被列為香港非物質文化遺產，依照習俗，主辦單位在放馬甫天后廟對出搭建大型戲棚，可容納逾 3000 人觀賞神功戲，並供奉天向及各村伯公神位，實行人鬼神同樂。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208042052im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/CW_0030.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208042052im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FCW_0030.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208042052im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/CW_0201.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208042052im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FCW_0201.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208042052im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/CW_0585.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208042052im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FCW_0585.jpeg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208042052im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/CW_0574.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208042052im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/CW_0665.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208042052im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FCW_0665.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208042052im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/CW_0687.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208042052im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FCW_0687.jpeg&q=75"></div>
 
 幾米高的紙紮大士王在戲棚後方瞪眼坐鎮，手執毛筆記錄善惡。傳統相信大士王作為觀音菩薩化身，負責監管現場的遊魂野鬼，維持秩序。大人紛紛舉機拍照，並帶小孩在大士王腳邊走一圈，相傳可驅除厄運，且保健康成長。大會將於本周五（4日）晚上子時祭幽，屆時大士王將被火化，象徵向幽靈分發衣食，是打醮嚴肅且觸目的儀式之一。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208042052im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/CW_9140.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208042052im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FCW_9140.jpeg&q=75"></div>
 
 打醮期間，26 條村皆遵齋戒習俗，戲棚外會供應免費齋菜。本屆打醮總幹事、大菴村村長張育文表示，今年準備了每日 400 圍福食，供公眾享用。他解釋，林村鄉打醮以祭幽為主，期望將人間的壞事藉打醮解除，使眾人獲神恩庇佑，平安健康。
 
@@ -1322,7 +1048,7 @@ _三位策展人認為，是次展覽正是由歷史洪流中「千千萬萬」�
 
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208042052im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/CW_9362.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208042052im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/CW_9473.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208042052im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FCW_9473.jpeg&q=1"></div>
 
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208042052im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/CW_9430.jpeg?w=800&quality=75"></div>
 
@@ -1446,7 +1172,7 @@ _三位策展人認為，是次展覽正是由歷史洪流中「千千萬萬」�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：食環蛇王
 
@@ -1458,7 +1184,7 @@ _三位策展人認為，是次展覽正是由歷史洪流中「千千萬萬」�
 
 宏福苑大火逾一年，居民一直要求第三次上樓，政務司副司長卓永興今（2日）指，因入伙日期臨近，會率先安排購買已落成的九龍灣盛緻苑、粉嶺樂嶺軒的 140 戶居民上樓。有遺屬不滿，申請大半年從未得到回應，質疑居民配合度越高可越早上樓。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209024237im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_9372-1024x683.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209024237im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_9372-1024x683.jpeg?w=800&quality=70"></div>
 
 政府今與立法會舉行第三次前廳交流會，副政務司長卓永興指，本月內會安排逾 140 戶宏福苑居民再次上樓。
 
@@ -1492,19 +1218,15 @@ _三位策展人認為，是次展覽正是由歷史洪流中「千千萬萬」�
 
 未出售業權的宏盛閣何小姐指，半年來三度向社工申請上樓，但社工反問她第三次上樓的理由，對方解釋「因為報畀警察知，要知係咪一定有嘢攞得翻落嚟」。何小姐認為說法奇怪，更質疑是否與自己曾經懸掛標語有關，但相信一日未拆，仍有機會返回單位，然而現時政府未曾公開批准條件，她直言「追到我自己都覺得口臭，唔想再追」。
 
-<div align="center"><img src="http://web.archive.org/web/20261209024237im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_9610-1024x683.jpeg"></div>
-
 黃綸偉稱盛緻苑樂嶺軒居民已開始裝修 有需要安排再上樓
 
 政府安排的特設銷售計劃當中，盛緻苑屬於已落成的綠置居項目，樂嶺軒則屬已落成的房協項目。黃偉綸早前提到，部分居民已開始裝修，故需要安排有關住戶上樓。黃偉綸又指，早前已安排約 80 戶上樓，年底前亦會再安排 80 戶上樓。他又在訪問提到，現時有1915戶簽署買賣協議，當中1749戶已完成轉讓。
-
-<div align="center"><img src="http://web.archive.org/web/20261209024237im_/https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_9594-1024x683.jpeg"></div>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209024237im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261209024237im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=70"></div>
 
 標籤：宏福苑、宏福苑大火一年
 
@@ -1584,55 +1306,55 @@ _三位策展人認為，是次展覽正是由歷史洪流中「千千萬萬」�
 
 歷盡變遷的古洞，如今地盤處處，將迎來二次發展成為高樓。據了解，周一（11 月 30 日）為政府最後一次大規模收地行動。11 年前曾兩度司法覆核，挑戰發展決定不果的村民曾廣權，正式離場。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/LMH_8868.jpeg?w=800&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035937im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FLMH_8868.jpeg&q=70"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/LMH_8919.jpeg?w=800&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035937im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FLMH_8919.jpeg&q=70"></div>
 
 曾廣權的先輩，最早於 1950 年搬入古洞聯鳳堂一帶。後來他的祖父與家人在1968年，搬到一條馬路之隔的河上鄉路旁經營「友明農場」，並向港英政府申請興建牌照屋，再由曾廣權的父親搭建。一家高峰時期曾有八兄弟姊妹同住，至今曾廣權閒時仍會落田簡單打理。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/%E6%9B%BE%E5%BB%A3%E6%AC%8A%E6%96%BC-1968-%E5%B9%B4%E8%88%87%E5%AE%B6%E4%BA%BA%E6%90%AC%E5%88%B0%E5%8F%A4%E6%B4%9E%E7%8F%BE%E5%9D%80%EF%BC%8C%E7%95%B6%E6%99%82%E4%B8%80%E5%AE%B6%E5%90%91%E6%94%BF%E5%BA%9C%E7%94%B3%E8%AB%8B%E8%88%88%E5%BB%BA%E7%89%8C%E7%85%A7%E5%B1%8B%E3%80%82.jpeg?w=800&quality=75" alt="曾廣權於 1968 年與家人搬到古洞現址，當時一家向政府申請興建牌照屋。"></div><p align="center"><em>曾廣權於 1968 年與家人搬到古洞現址，當時一家向政府申請興建牌照屋。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035937im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F%E6%9B%BE%E5%BB%A3%E6%AC%8A%E6%96%BC-1968-%E5%B9%B4%E8%88%87%E5%AE%B6%E4%BA%BA%E6%90%AC%E5%88%B0%E5%8F%A4%E6%B4%9E%E7%8F%BE%E5%9D%80%EF%BC%8C%E7%95%B6%E6%99%82%E4%B8%80%E5%AE%B6%E5%90%91%E6%94%BF%E5%BA%9C%E7%94%B3%E8%AB%8B%E8%88%88%E5%BB%BA%E7%89%8C%E7%85%A7%E5%B1%8B%E3%80%82.jpeg&q=75" alt="曾廣權於 1968 年與家人搬到古洞現址，當時一家向政府申請興建牌照屋。"></div><p align="center"><em>曾廣權於 1968 年與家人搬到古洞現址，當時一家向政府申請興建牌照屋。</em></p>
 
 挑戰城規會、立法會 兩度申司法覆核遭駁回
 
 2015 年 4 月，城規會被指無視數萬份反對意見書，直接通過新界東北古洞北及粉嶺北發展計劃大綱草圖，而無作任何修訂。當時曾廣權質疑時任城規會成員遲到早退，未有認真審視意見，此舉涉及程序不當，入稟高等法院作司法覆核。不過法院於 2017 年 5 月駁回申請指，委員已獲發相關資料，已有充分時間消化文件，因此認為曾廣權的理據沒有爭議之處，駁回申請。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/%E6%9B%BE%E5%BB%A3%E6%AC%8A%E6%9B%BE%E7%B6%93%E5%85%A9%E5%BA%A6%E7%94%B3%E8%AB%8B%E5%8F%B8%E6%B3%95%E8%A6%86%E6%A0%B8%EF%BC%8C%E6%89%93%E7%AE%97%E6%8C%91%E6%88%B0%E6%96%B0%E7%95%8C%E6%9D%B1%E5%8C%97%E7%99%BC%E5%B1%95%E8%A8%88%E5%8A%83%E8%8D%89%E5%9C%96%EF%BC%8C%E4%BB%A5%E5%8F%8A%E7%AB%8B%E6%B3%95%E6%9C%83%E8%AD%B0%E4%BA%8B%E7%9A%84%E7%A8%8B%E5%BA%8F%E4%B8%8D%E5%85%AC%EF%BC%8C%E6%83%9F%E4%B8%80%E4%B8%80%E8%A2%AB%E9%A7%81%E5%9B%9E%E3%80%82.jpeg?w=800&quality=75" alt="曾廣權曾經兩度申請司法覆核，打算挑戰新界東北發展計劃草圖，以及立法會議事的程序不公，惟一一被駁回。"></div><p align="center"><em>曾廣權曾經兩度申請司法覆核，打算挑戰新界東北發展計劃草圖，以及立法會議事的程序不公，惟一一被駁回。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035937im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F%E6%9B%BE%E5%BB%A3%E6%AC%8A%E6%9B%BE%E7%B6%93%E5%85%A9%E5%BA%A6%E7%94%B3%E8%AB%8B%E5%8F%B8%E6%B3%95%E8%A6%86%E6%A0%B8%EF%BC%8C%E6%89%93%E7%AE%97%E6%8C%91%E6%88%B0%E6%96%B0%E7%95%8C%E6%9D%B1%E5%8C%97%E7%99%BC%E5%B1%95%E8%A8%88%E5%8A%83%E8%8D%89%E5%9C%96%EF%BC%8C%E4%BB%A5%E5%8F%8A%E7%AB%8B%E6%B3%95%E6%9C%83%E8%AD%B0%E4%BA%8B%E7%9A%84%E7%A8%8B%E5%BA%8F%E4%B8%8D%E5%85%AC%EF%BC%8C%E6%83%9F%E4%B8%80%E4%B8%80%E8%A2%AB%E9%A7%81%E5%9B%9E%E3%80%82.jpeg&q=75" alt="曾廣權曾經兩度申請司法覆核，打算挑戰新界東北發展計劃草圖，以及立法會議事的程序不公，惟一一被駁回。"></div><p align="center"><em>曾廣權曾經兩度申請司法覆核，打算挑戰新界東北發展計劃草圖，以及立法會議事的程序不公，惟一一被駁回。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/LMH_8513.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035937im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FLMH_8513.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/LMH_8674.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035937im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FLMH_8674.jpeg&q=75"></div>
 
 曾廣權另一次司法覆核，是指 2014 年，立法會財委會就新界東北發展計劃的前期撥款會議，時任主席吳亮星未有理會工黨張超雄，就民建聯葉國謙涉利益衝突需避席的動議，違反立法會《議事規則》。高等法院駁回，指立法會有絕對權力處理內部事務，法院不會介入、裁斷內部程序合規程與否。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/LMH_8505.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035937im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FLMH_8505.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/%E8%A6%8B%E8%AD%89%E4%B8%88%E5%A4%AB%E7%88%AD%E5%8F%96%E5%A4%9A%E5%B9%B4%E7%9A%84%E6%9B%BE%E5%A4%AA%E8%AA%AA%EF%BC%8C%E7%8F%BE%E6%99%82%E5%8F%AA%E6%9C%9B%E5%B8%B6%E8%B5%B0%E5%85%AB%E6%AD%B2%E5%A4%A7%E7%9A%84%E3%80%8C%E7%95%AA%E8%96%AF%E3%80%8D%E3%80%82.jpeg?w=800&quality=70" alt="見證丈夫爭取多年的曾太說，現時只望帶走八歲大的「番薯」。"></div><p align="center"><em>見證丈夫爭取多年的曾太說，現時只望帶走八歲大的「番薯」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035937im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F%E8%A6%8B%E8%AD%89%E4%B8%88%E5%A4%AB%E7%88%AD%E5%8F%96%E5%A4%9A%E5%B9%B4%E7%9A%84%E6%9B%BE%E5%A4%AA%E8%AA%AA%EF%BC%8C%E7%8F%BE%E6%99%82%E5%8F%AA%E6%9C%9B%E5%B8%B6%E8%B5%B0%E5%85%AB%E6%AD%B2%E5%A4%A7%E7%9A%84%E3%80%8C%E7%95%AA%E8%96%AF%E3%80%8D%E3%80%82.jpeg&q=75" alt="見證丈夫爭取多年的曾太說，現時只望帶走八歲大的「番薯」。"></div><p align="center"><em>見證丈夫爭取多年的曾太說，現時只望帶走八歲大的「番薯」。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/LMH_8519.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035937im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FLMH_8519.jpeg&q=75"></div>
 
 曾廣權所住的區域，早已變成地盤，如今他與太太、兩位兒子同住，兄弟姊妹有的搬離、有的則移民海外。曾廣權一家四口周一早上仍在收拾物品，朝早九時許，地政總署清拆組帶同保安、社工隊等到場與曾廣權接觸，曾廣權在談妥寬限的七天收執期後，嘆指在古洞 60 年，相信無人想搬走。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/LMH_8974.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035937im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FLMH_8974.jpeg&q=75"></div>
 
 兩次司法覆核不果，曾廣權嘗試與政府爭拗，指當局未有專門為牌照屋劃定的補償，不過每次都未獲正面回覆。一同生活廿載的曾廣權太太，見證丈夫多年與政府爭取，她有感一直以來去信政府，最終都只轉介到執行收地的地政總署便沒有下文。最近癌症初癒的她說，夫妻曾為離開與否爭吵，但還是留到最後，如今她只望帶走八歲的唐狗「番薯」到新居。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/LMH_9234.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035937im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FLMH_9234.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/%E8%AB%87%E5%A6%A5%E9%81%B7%E5%87%BA%E5%AE%89%E6%8E%92%E5%BE%8C%EF%BC%8C%E6%89%BF%E5%BB%BA%E5%95%86%E5%B7%A5%E4%BA%BA%E5%8D%94%E5%8A%A9%E6%9B%BE%E5%BB%A3%E6%AC%8A%E6%90%AC%E8%B5%B0%E5%82%A2%E4%BF%AC%E3%80%82.jpeg?w=800&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035937im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F%E8%AB%87%E5%A6%A5%E9%81%B7%E5%87%BA%E5%AE%89%E6%8E%92%E5%BE%8C%EF%BC%8C%E6%89%BF%E5%BB%BA%E5%95%86%E5%B7%A5%E4%BA%BA%E5%8D%94%E5%8A%A9%E6%9B%BE%E5%BB%A3%E6%AC%8A%E6%90%AC%E8%B5%B0%E5%82%A2%E4%BF%AC%E3%80%82.jpeg&q=75"></div>
 
 收地隊到場，領頭交涉的地政署職員仍跟曾廣權說，「會幫你反映」。曾廣權不時自嘲無權無勢，他無奈道，「（但）唔係我一個人㗎嘛，屋企人點搞？」、「你邊到有得同佢搞？越搞越死？」
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/LMH_8553.jpeg?w=800&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035937im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FLMH_8553.jpeg&q=65"></div>
 
 據了解，今早為政府在古洞北新發展區最後一次大規模收地行動，並已收回所涉範圍用地，現時該區只餘下數戶，亦已與當局協調遷出時間，意味古洞北村民已經悉數離場。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/LMH_9313.jpeg?w=800&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035937im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F12%2FLMH_9313.jpeg&q=40"></div>
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035937im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208035937im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：北都收地
 
@@ -1716,7 +1438,7 @@ Beel 又指鄺港傑沒有動機殺害蔡，因與她情同兄妹、亦不能從
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033802im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033802im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：蔡天鳳案
 
@@ -1890,31 +1612,21 @@ NOW新聞部主管陳鐵彪周五（27日）一段內部會議錄音流出，引
 
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208040949im_/https://thecollectivehk.com/wp-content/uploads/2026/11/CKW_3608-1024x683.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="http://web.archive.org/web/20261208040949im_/https://thecollectivehk.com/wp-content/uploads/2026/11/CKW_3648-1024x683.jpeg"></div>
-
 前業主從蘇格蘭赴會 稱曾就圍標疑慮向部門求助卻無果
 
 在宏福苑居住了18年，2021年移居蘇格蘭的 Tom，昨日專程南下倫敦悼念。他表示認識不少街坊，部分人的名字如今出現在死難者名單上，感到難過。Tom透露昔日有參與關注屋苑管理及維修事務的工作，曾就屋苑管理及圍標疑慮向民政署、區議員及廉政公署等求助，惟政府部門的回覆流於敷衍，事件往往不了了之。
 
 他憶述因仍留在屋苑居民的 WhatsApp 群組，事發當日在群組得悉火災消息，街坊已迅速製作網上表格，記錄需要救援的居民及寵物所在單位，互相幫忙。惟政府其後的處理手法讓他感到心寒，形容「災後嗰個情況其實係差過災前，簡單啲講……公義會唔會來臨呢？好難講。但公義藏咗喺心中囉」。
 
-<div align="center"><img src="http://web.archive.org/web/20261208040949im_/https://thecollectivehk.com/wp-content/uploads/2026/11/CKW_3728-1024x683.jpeg"></div>
-
 前租戶災後決心離港：事發後有心無力 傷痛不會因時間而淡
 
 僅移居英國三個月的宏福苑前租戶陳氏夫婦，帶同六歲女兒前來悼念。大火當日，陳太與女兒正在附近圖書館，陳先生則準備上班，一家三口逃過一劫。夫婦本已有離港打算，惟考慮到家人仍在香港，一直未有下定決心。
-
-<div align="center"><img src="http://web.archive.org/web/20261208040949im_/https://thecollectivehk.com/wp-content/uploads/2026/11/CKW_3621-2-1024x683.jpeg"></div>
 
 大火及政府處理事件的手法，令其感到絕望，決心離開。陳生表示作為租戶所牽涉的問題雖不及業主複雜，但在屋苑居住多年，對街坊、社區均有感情。陳太形容，過去一年最深刻的是無力感，即使想發聲，也不知道可以用甚麼身分發聲。事隔一年，縱然身在異地，對火災的感受並未隨時間淡去。
 
 移英一年多的何先生、何太，自小在大埔長大，昔日居於宏福苑附近，認識不少居於屋苑的親友。他們得知倫敦舉辦悼念活動，特意到場。去年大火發生時，兩人已身在英國，得悉消息後感到錯愕及悲痛。「始終真係身邊有識嘅朋友住嗰度啦。」何太說起對事件的感受，仍忍不住流下淚水。
 
-<div align="center"><img src="http://web.archive.org/web/20261208040949im_/https://thecollectivehk.com/wp-content/uploads/2026/11/CKW_3800-1024x768.jpeg"></div>
-
 到場悼念的亦有英國人。現修讀哲學的Harley，女友為香港人，過往曾在非政府組織從事人權及人道主義相關工作，因而關注香港的言論自由問題。他批評港府處理火災的手法，認為事件與倫敦格倫費爾大廈（Grenfell Tower）大火有不少相似之處。被問及自己能在英國公開悼念，香港市民的悼念活動卻受到限制，有何感受，他說：「這令人悲痛，既悲慘又糟糕。」
-
-<div align="center"><img src="http://web.archive.org/web/20261208040949im_/https://thecollectivehk.com/wp-content/uploads/2026/11/CKW_3462-1024x682.jpeg"></div>
 
 <div align="center"><img src="http://web.archive.org/web/20261208040949im_/https://thecollectivehk.com/wp-content/uploads/2026/11/CKW_3772-1024x683.jpeg"></div>
 
@@ -1952,33 +1664,75 @@ NOW新聞部主管陳鐵彪周五（27日）一段內部會議錄音流出，引
 
 <div align="center"><img src="http://web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/11/%E7%A7%8B%E5%86%AC10-20261101yik-YIK_4627_1a-1024x689.jpeg"></div>
 
-<div align="center"><img src="http://web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/11/%E7%A7%8B%E5%86%AC11-20261102yik-YIK_5329_1-1024x678.jpeg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/11/%E7%A7%8B%E5%86%AC12-20261102yik-YIK_5373_1a-1024x677.jpeg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/11/%E7%A7%8B%E5%86%AC13-20261105yik-YIK00023_2a-1024x719.jpeg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/11/%E7%A7%8B%E5%86%AC14-20261109yik-YIK_7221_1a-1024x636.jpeg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261208033801im_/https://thecollectivehk.com/wp-content/uploads/2026/11/%E7%A7%8B%E5%86%AC15-20261024yik-YIK_3026c-1024x636.jpeg"></div>
-
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208033801im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033801im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：圖輯
 
 
 ---
-### Robot Challenge Screen
+### 台灣九合一選舉．分析2｜地方政治版圖洗牌　22 縣市「國退民進」　藍營少三席　綠營增五席
 
-*2026-11-29 05:05*
+*2026-11-29 01:48｜更新：2026-11-29 13:05｜集誌社記者*
 
-Checking the site connection security
+台灣 2026 年九合一選舉周六（28日）登場，並在下午四時起陸續開票，迎來全台 22 個縣市的地方政治版圖重新洗牌。 今屆多個縣市長陸續自行宣布當選，截至晚上十時半點票計算，22 個縣市長席次中，國民黨拿下 11 席，比上屆選舉減少三席；民進黨則拿下 10 席，比上屆增長五席。 另外，無黨籍高虹安在新竹市拿下一席次，比上屆無黨籍總共拿下的兩席次為少；民眾黨在今屆則由一個席次減少為零席次。 撰文：Yuzhen Fan
 
-<div align="center"><img src="https://captcha.mysitearea.com/loader.svg" alt="Image 1: CDN icon"></div><p align="center"><em>Image 1: CDN icon</em></p>
+2026年九合一選舉：22縣市長當選名單
+
+2022年九合一選舉：22縣市長當選名單
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/IMG_1891-1.jpg?w=800&quality=75"></div>
+
+今屆重點六都選情首先揭曉，熱門台北市長民進黨侯選人沈伯洋帶動「洋流效應」，選前直播號召上50萬人集氣，卻飲恨「逆流」而敗。據中選會 29 日凌晨發布的資料，沈伯洋獲 664,581票，得票率 45.69%；國民黨候選人蔣萬安則獲781,312票，得票率 53.72%。
+
+<div align="center"><img src="http://web.archive.org/web/20261211192525im_/https://thecollectivehk.com/wp-content/uploads/2026/11/0N5A1518-2-1024x768.jpeg"></div>
+
+沈伯洋以約九萬多票、約 8 %得票率之差距，敗給國民黨侯選人、政治世家後人蔣萬安。宣佈敗選後，沈伯洋以一異冷靜及的語氣道：「結果已經出來，我輸了，謝謝每一位小水滴，謝謝每一位投給他的市民朋友。」
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/25.jpeg?w=800&quality=75"></div>
+
+蔣萬安抵達競選總部宣布勝選時，因支持者湧上前致意，花了近 15 分鐘才走上開票舞台。他感謝盧秀燕臨危受命接納他競選總部的主委一職，也提到民眾黨夥伴柯文哲、黃國昌等，以及恭喜高票當選新北市長的李四川。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https://thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-01.04.14-1-1024x682.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https://thecollectivehk.com/wp-content/uploads/2026/11/0N5A0600-2-1024x768.jpeg?w=800&quality=75"></div>
+
+此外，作為全台人口最多的新北市，則由國民黨李四川及民進黨蘇巧慧爭持不下，票數一度追緊，最後由李四川獲112,555票，以得票率 51.21%，勝過1,055,630票的蘇巧慧（得票率 48.25%）。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/16a.jpeg?w=800&quality=75"></div>
+
+合稱「雙北」的台北及新北市的地方選情，亦意味著國民黨守住北部版圖的一場勝仗；而綠營則守著南部版圖，「北藍南綠」格局在今屆大致維持。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/DSC_9918-2-Edited.jpeg?w=800&quality=75"></div>
+
+但值得注意的是，民進黨在台中市扳回一城，何欣純以77萬6,310票、得票率50.68%當選，成功打入國民黨連續2屆執政的「藍營重鎮」，亦成為台中市合併升格後史上第2位民進黨籍市長。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https://thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-01.04.14-1024x682.jpeg?w=800&quality=75"></div>
+
+至於民進黨台南市長侯選人陳亭妃，則以521,419票、52.49%，擊敗獲444,098票的謝龍介（得票率44.70%）；她成為台南第一位女市長，也成功為綠營延續連續33年的台南市長執政寶座。
+
+高雄市也是由綠營守勝，由民進黨的市長侯選人賴瑞隆獲得約774,882票、得票率52.9%，勝過獲67,728票柯志恩的 45.79%。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/DSC_0056-3-Edited.jpeg?w=800&quality=75"></div>
+
+新竹縣、彰化縣、嘉義市、宜蘭縣 由綠翻藍
+
+地方選舉向來是國民黨的重點工程，過往擅長在縣市長選舉取得多數席次，不過，今屆民進黨的政勢亦非常激烈，分別在新竹縣、彰化縣、嘉義市及宜蘭縣取得突破，由綠翻藍。其中國民黨在結束新竹長達25年執政，由46 歲民進黨 80 後政治人物鄭朝方得勝，以174,384票（得票率57.35%）擊敗 54 歲的國民黨新竹縣長候選人徐欣瑩。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261211192525im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/0N5A0800.jpeg?w=800&quality=75"></div>
+
+相關報道： 台灣九合一選舉．分析1｜「六都」藍綠牌圖 由上屆 4:2 變 3:3 台灣九合一選舉｜「追星」式選選工程 告別悲情牌談政策 港人首投族如何看「洋流」？ 台灣九合一選舉｜沈伯洋以約九萬票之差敗選 蔣萬安連任 台灣九合一選舉｜選前之夜 逾 50 萬人次睇沈伯洋直播 VS 逾 15 萬人出席晚會撐蔣萬安 台灣九合一選舉｜香港學者台灣教書25年 退休前參選金門縣長 盼跨越藍綠聚焦地緣危機 台灣九合一選舉｜國民黨台北「安可」保衛戰 台灣九合一選舉 台北市長之戰 「洋流」掃街 台灣九合一選舉2026・前瞻｜ 一文睇清選情重點 牽動藍綠白版圖 影響 2028 總統大選佈局
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261211192525im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+
+標籤：台灣九合一選舉
 
 
 ---
@@ -2044,6 +1798,62 @@ Maggie 自言在整個九合一選舉中都「跟得很貼」，她認為沈伯�
 
 
 ---
+### 圖輯｜「洋流」下的台灣九合一選舉
+
+*2026-11-29 05:10｜集誌社記者*
+
+台灣四年一度、選出包括 22 名縣市首長在內的多個地方公職人員的九合一選舉，今天（28日）舉行。台北市長寶座誰屬是今次選舉的焦點，選舉初哥沈伯洋掀起「洋流」，力撼角逐連任的現任市長蔣萬安，但未能打破民進黨多年未能在台北市長選舉中獲勝的局面，最終以約九萬票之差敗選。蔣萬安取得 781,312 票，沈伯洋取得 664,568 票。沈伯洋宣布敗選後，引用前總統蔡英文在 2012 年台灣總統大選落敗後所說的話：「你可以哭泣，但不要洩氣。你可以悲傷，但是不要放棄。」勉勵支持者。蔣萬安在勝選感言說：「向可敬的對手沈伯洋委員，及他的競選團隊致上誠摯的敬意」。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033800im_/https://thecollectivehk.com/wp-content/uploads/2026/11/1-8-1024x683.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033800im_/https://thecollectivehk.com/wp-content/uploads/2026/11/2-6-1024x683.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033800im_/https://thecollectivehk.com/wp-content/uploads/2026/11/3-4-1024x683.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033800im_/https://thecollectivehk.com/wp-content/uploads/2026/11/3b-1024x718.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033800im_/https://thecollectivehk.com/wp-content/uploads/2026/11/5-4-1024x683.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033800im_/https://thecollectivehk.com/wp-content/uploads/2026/11/6-4-1024x758.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261208033800im_/https://thecollectivehk.com/wp-content/uploads/2026/11/8-4-1024x684.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261208033800im_/https://thecollectivehk.com/wp-content/uploads/2026/11/9a-1024x683.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261208033800im_/https://thecollectivehk.com/wp-content/uploads/2026/11/10-4-1024x683.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261208033800im_/https://thecollectivehk.com/wp-content/uploads/2026/11/13-4-1024x695.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261208033800im_/https://thecollectivehk.com/wp-content/uploads/2026/11/14-4-1024x731.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261208033800im_/https://thecollectivehk.com/wp-content/uploads/2026/11/15-4-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033800im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/16a.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261208033800im_/https://thecollectivehk.com/wp-content/uploads/2026/11/17-4-1024x683.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261208033800im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20-4-1024x683.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261208033800im_/https://thecollectivehk.com/wp-content/uploads/2026/11/22-1024x683.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261208033800im_/https://thecollectivehk.com/wp-content/uploads/2026/11/23-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033800im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/25.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261208033800im_/https://thecollectivehk.com/wp-content/uploads/2026/11/26-1024x683.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261208033800im_/https://thecollectivehk.com/wp-content/uploads/2026/11/27-1024x683.jpeg"></div>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033800im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+
+標籤：台灣九合一選舉、圖輯
+
+
+---
 ### 宏福苑大火一年｜英國曼徹斯特港人辦悼念會
 
 *2026-11-29 03:03｜更新：2026-11-29 03:09｜集誌社記者*
@@ -2065,8 +1875,6 @@ Maggie 自言在整個九合一選舉中都「跟得很貼」，她認為沈伯�
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034929im_/https://thecollectivehk.com/wp-content/uploads/2026/11/07-1024x683.jpeg?w=800&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034929im_/https://thecollectivehk.com/wp-content/uploads/2026/11/08-1024x683.jpeg?w=800&quality=75"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261208034929im_/https://thecollectivehk.com/wp-content/uploads/2026/11/09-1024x683.jpeg"></div>
 
 <div align="center"><img src="http://web.archive.org/web/20261208034929im_/https://thecollectivehk.com/wp-content/uploads/2026/11/10-5-1024x683.jpeg"></div>
 
@@ -2160,13 +1968,19 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 
 前攝影記者張先生帶女兒到場。他形容這場選戰擺脫傳統方式，即使明日投票結果不如人意，但已經開創新的選舉模式——不用攻擊對手，以比併政見方式打選戰。 他笑言：「這樣已經贏了9成，剩下1成看明天。」
 
+<div align="center"><img src="http://web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/0N5A0497-1024x683.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/0N5A0468-1024x683.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/0N5A0451-1024x683.jpeg"></div>
+
 國民黨候選人蔣萬安在凱達格蘭大道（凱道）集會。截至晚上8點半，人潮湧至景福門。主辦單位在 9 時 20 分宣佈，集會人數達 15 萬人。在活動上，蔣提起輝達進駐台北的政績：「這場選舉不是個人的得失，而是啟動的國際佈局，是不是能夠繼續往前走的選擇。今天台北已經大刀闊斧的發展，我們絕不能讓四年的努力歸零。」
 
 港人湯氏夫婦與朋友在場支持蔣萬安，他們早年在香港就讀國民黨支持的僑生學校，擁有台灣身份證，這次特意回台投票。 已經退休的湯先生表示，香港在2019年後一面倒是建制派當選，回台灣投票更感受到台灣投票的力量，可以用選票制衡不同政黨。
 
 <div align="center"><img src="http://web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/0N5A0479-1-1024x683.jpeg"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-01.04.14-1024x682.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-01.04.14-1024x682.jpeg?w=800&quality=1"></div>
 
 他表示，「洋流」冒起的確讓蔣萬安選戰打得辛苦，自己是「正藍軍」，即使未必同意現任國民黨主席鄭麗文言論，甚至覺得「哽耳」，但仍會支持國民黨候選人，形容藍營投票傾向是「根深蒂固」。
 
@@ -2175,6 +1989,10 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 身穿鮮紅風衣的蔣萬安在晚上 9 時 10 分進入會場，與夾道的支持者握手，集會民眾高呼「市長蔣萬安，台北五（有）夠讚」。
 
 蔣提起輝達進駐台北的政績：「這場選舉不是個人的得失，而是啟動的國際佈局，是不是能夠繼續往前走的選擇。今天台北已經大刀闊斧的發展，我們絕不能讓四年的努力歸零。」
+
+<div align="center"><img src="http://web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/7-3-1024x683.jpeg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/19-2-1024x683.jpeg"></div>
 
 蔣萬安表示，四年來把台北打造成光榮的城市，他細數任內輝達落戶台北、大巨蛋啟用、生生喝鮮奶等政績。 他向中間選民喊話，呼籲他們思考未來想要怎樣的生活，是否要迎接政治表演、政治鬥爭的台北。
 
@@ -2254,17 +2072,51 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 ---
 ### 宏福苑大火一年｜夜悼　哭聲不盡　獻花者不斷
 
-*2026-11-28 14:11｜更新：2026-11-28 14:12｜集誌社記者*
+*2026-11-28 14:11*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 影像 * 2026-11-28 * 2:11 pm * 集誌社記者
+
+分享：
 
 大埔宏福苑一周年，入夜氣氛寂靜，市民悼念方式各有不同，有人舉起白紙，無聲肅立；有人獻上百花，拜三拜；有人互相擁抱，或遞上紙巾。有宏福苑居民咽泣，獻花時顫抖不止；有市民帶上白板，寫下168位遇難者的姓名，寫到最後，淚流着說「香港人、大埔人，不會忘記。」11 月 26 日，一整夜，哭泣聲不盡，獻花者不斷，直至凌晨12時，人群逐漸散去。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/xinjiangcover-500x263.png" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/news-500x263.png" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/LMH_0712-1-e1797251539885-500x263.jpeg?v=1797251543" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/10/DSC06604-500x333.jpeg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+Prev Previous 宏福苑一年 夜悼 哭聲不盡 獻花者不斷
+
+Next 宏福苑大火一年｜採訪手記 —— 重要的是把事情發出去 Next
+
+深入瞭解
+
+香港新聞報導
+
+宏福苑社區服務
+
+Podcast 節目製作
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208203735im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
-
-標籤：宏福苑、宏福苑大火一年
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 
 ---
@@ -2281,6 +2133,140 @@ Amy 慨嘆：「香港已經冇咗呢啲機會喇，有優秀人才都冇機會�
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033913im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：宏福苑、宏福苑大火一年
+
+
+---
+### 台灣九合一選舉2026・前瞻｜ 一文睇清選情重點　牽動藍綠白版圖　影響 2028 總統大選佈局
+
+*2026-05-14 00:43｜更新：2026-05-17 01:39｜集誌社記者*
+
+2026年台灣九合一選舉將於 11 月 28 日登場。隨著多名市議員候選人在台北及新北市拉起橫額，藍綠白陣營已提早進入備戰狀態。這場重大地方選舉不但緊扣去年甫落幕的大罷免運動，其六都直轄市長選舉結果，更將牽動藍、綠、白三大陣營的政治版圖，並直接影響各黨對 2028 年總統大選的戰略佈局，尤其關乎藍綠陣營勢力的消長。 《集誌社》整理台灣 2026 年九合一選舉的重要資訊，回顧往年該地方選舉的結果、藍綠白陣營的市長勢力分佈，並主要折解是次重要「六都」的民進黨、國民黨與民眾黨的三黨初選競爭及出線者對疊情況。值得注意的是，民眾黨前黨主席柯文哲因捲入京華城與政治獻金等案件，於 3 月 26 日經台北地方法院一審判處有期徒刑 17年，並褫奪公權六年。Yahoo 奇摩新聞在 3 月 27 日發起的網絡投票調查顯示，截至 29 日下午5時的投票結果顯示，逾5成網民對此判決表示「不同意」。同日，台灣民眾黨亦動員支持者集結凱達格蘭大道聲援柯文哲。 文：范語媜 攝：余沛義（Peiyi Yu）
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/T1.jpeg?w=800&quality=50"></div>
+
+▌2026年8月20日（四）：發布選舉公告 ▌2026年10月23日（五）：候選人抽籤決定號次 ▌2026年11月12日（四）：公告直轄市長選舉候選人名單 ▌2026年11月17日（二）：公告直轄市議員、縣（市）長、縣（市）議員選舉候選人名單 ▌2026年11月24日（二）以前：公告選舉人人數 ▌2026年11月28日（六）：投票、開票日 ▌2026年12月4日（五）：公告當選人名單
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2024/01/IMG_0951.jpeg?w=800&quality=75"></div>
+
+「九合一選舉」是把九類地方公職在同一日合併選舉。選舉項目包括直轄市長、直轄市議員、縣（市）長、縣（市）議員、鄉（鎮、市）長、鄉（鎮、市）民代表、直轄市山地原住民區長、直轄市山地原住民區民代表及村（里）長，共九種選舉同日舉行投票。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-09.40.29-1.jpeg?w=800&quality=75"></div>
+
+根據《 公職人員選舉罷免法第》三章 ，年滿 20 歲之中華民國國民，且在選舉區繼續居住四個月以上，才有投票資格。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2024/01/IMG_0950.jpeg?w=800&quality=75"></div>
+
+2025 年 9 月 3 日已成立 2026 選舉對策委員會，由總統府資政邱義仁、民進黨秘書長徐國勇擔任共同召集人。多數爭取連任的縣市（如嘉義縣、彰化縣、屏東縣等）已陸續完成「直接提名」或「徵召」，避免長期內耗；少數熱門選區如高雄、台南打過一對一或多人對決的初選民調，高雄由 賴瑞隆 、台南由 陳亭妃 出線。
+
+<div align="center"><img src="http://web.archive.org/web/20260519032827im_/https://thecollectivehk.com/wp-content/uploads/2024/01/10-2-1-1024x684.jpeg"></div>
+
+國民黨新主席鄭麗文在 2025 年 10 月上任後，在 11 月 27 日中常會正式通過《 115年直轄市長暨縣市長選舉候選人提名特別辦法 》，在12 月 25 日啟動第一波四縣市長提名，黨內徵召藍委謝龍介競選台南市長、柯志恩選高雄市長，蘇清泉出戰屏東縣長，台東縣則由現任議長吳秀華出線。 2026 年 4 月 1 日中常會則公佈徵召立法院副院長 江啟臣 競選台中市長、立委徐欣瑩征戰新竹縣長、湖西鄉長陳振中參選澎湖縣長。
+
+國民黨和台灣民眾黨在 2026 年 3 月18日宣佈，經民眾黨中央委員會、國民黨中常會拍板， 正式通過「2026年聯合治理暨地方選舉合作協議」， 確認兩黨在部分縣市聯合競選、聯合治理的方向，並已啟動新北市、嘉義市、宜蘭縣的兩黨協商工作小組工作，朝「全民調」的方向前進。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2024/01/all-2.jpeg?w=800&quality=1"></div>
+
+2025 年 8 月 13 日成立 2026 選舉決策委員會，9 月10 日通過《 2026年公職人員選舉提名辦法 》。2025 年 12 月 3 日徵召宜蘭縣黨部主委陳琬惠代表參選 2026 宜蘭縣長；2025年12月24日徵召民眾黨不分區立委張啓楷參選嘉義市市長；2026年2月4日，徵召民眾黨主席黃國昌參選 2026 年新北市長。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-09.40.28.jpeg?w=800&quality=75"></div>
+
+全台灣目前共有 22 個一級行政區，包含六個直轄市、13個縣、三個市。這些地方自治團體直接由行政院或相關部會管轄，縣市首長皆為民選，其中六個直轄市又名為「六都」。
+
+作為地方選舉，外界最關注重點「六都」選情：台北、新北、桃園、台中、台南、高雄。歷年來，「首都」台北市長常被視為「總統預備班」，馬英九、陳水扁、柯文哲等人都在當過台北市長後參選總統或成為總統熱門人選。 台北市及新北市被統稱「雙北」地區，作為全台行政及經濟主力及副中心，市長施政方向或選舉主軸議題也有機會成為下一波、2028 年總統大選的熱門操作議題。 今年度新北市、台中市、台南市、高雄市等多個重要縣市首長皆屆滿兩任，接班人是否能順利承接地方樁腳，是政黨能否保著地方勢力的關鍵，也成為其他勢力政黨爭取輪替的搶攻點。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/T2.jpeg?w=800&quality=45"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-09.40.30.jpeg?w=800&quality=75"></div>
+
+4月25日，蔣萬安出席松山慈惠堂「母娘文化季」活動，首度同台民進黨潛在熱門市長候選人沈伯洋，被視為兩人在台北市交戰、在宮廟同台亮相的場合。 據自由時報報導 ，副總統蕭美琴、蔣萬安、民進黨秘書長徐國勇、沈伯洋都是座上客。
+
+蔣萬安力拼台北市長姿勢逐漸明朗，多次被媒體及國民黨內視為連任熱門人選，皆因他在大罷免運動一役，攜手台北市五名國民黨立委推廣告、掃街拜票，最後成功保住立委席位，藍營內部認為他比台中市長盧秀燕更能帶動外溢效果。
+
+蔣萬安生於1978年，出身於政治世家，父親是蔣孝嚴，外界普遍也把他視為蔣家第四代後人。他的形象別具典型的政治菁英色彩，先後就讀台北市建國高中、國立政治大學法律系與外交系雙學士，之後赴美取得賓夕法尼亞大學法學碩士與法律博士學位。曾在美國任職律師，後來返台後成立事務所。 他在 2016 年首度當選第九屆立法委員，2020 年成功連任第 10 屆立委，並曾擔任國民黨立院黨團書記長等職務 。2022 年，他代表國民黨參選台北市長並當選，之後出任現任台北市長。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/TW3.jpeg?w=800&quality=65"></div>
+
+民進黨在台北市人選則一度長達數月陷入疆局。黨內熱門人選最初為行政院副院長鄭麗君，其但鄭麗君因處理台美關稅、301調查等重大經貿議題，難以抽身投入選戰。其餘黨內潛在人選為壯闊台灣聯盟創辦人吳怡農、社民黨台北市議員苗博雅、立委王世堅、沈伯洋及吳思瑤等人。
+
+經過一輪人事命令紛擾後，民進黨於13日舉行正式的提名記者會，宣佈徵召立委沈伯洋挑戰台北市長蔣萬安，兼任黨主席的賴清德陪同沈伯洋出席，並為其披上競選背帶。
+
+2024年，沈伯洋獲民進黨列入立法委員選舉的不分區立委名單，排行第二順位並當選。沈伯洋長期關注國防、人權、兒少福利，創辦黑熊學院推廣全民防衛教育，獲前聯電董事長曹興誠贊助。他亦長期投入研究中國假訊息戰，對應各種樣態的分化、統戰與威脅，倡議從立法的層次加以規範。
+
+在 2024年10月，國台辦對沈伯洋、前聯電董事長曹興誠和「黑熊學院」實施懲戒，禁止沈、曹及他們的家屬，進入內地及港澳。在2025 年，重慶公安局曾指，沈伯洋建立的黑熊學院，為「台獨」分裂組織，以涉嫌分裂國家犯罪，立案偵查，追究其刑事責任。
+
+沈伯洋於4月1日接受訪問時表態願意參選，但指一切尊重民進黨選對會的結論。黨內人士分析，沈伯洋具備年輕、高學歷與邏輯清晰等特質，論述戰力強大，將吸引年輕選民票源。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2025/08/MG_5604.jpeg?w=800&quality=65"></div>
+
+據新台灣國策智庫 於5月7日召開 「2026六都市長爭霸戰—首都市長參選人民調發布記者會」，以國民黨籍蔣萬安對戰民進黨籍沈伯洋做調查，蔣萬安支持度過半，有53.1%，沈伯洋支持度29.5%，雙方差距達兩成多。
+
+政黨交叉分析更顯示，民進黨支持者只有67.4%挺沈，17%支持蔣萬安。這反映沈伯洋維持黨內基本盤的功力不足，一般被視為他「訊息戰」的年輕學者形象太深，欠缺地方施政或體制內施政履歷，難以如早期聲勢強勁的鄭麗君對疊政治世家後人蔣萬安。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2024/01/%E4%BE%AF%E5%8F%8B%E5%AE%9C1-3.jpeg?w=800&quality=75"></div>
+
+新北市長侯友宜卸任，國民黨內部推舉人稱「川伯」的李四川出戰。從台北市的基層公務員一路做到台北市工務局長，後來開啟了他的副市長之路，分別擔任過台北縣副縣長、新北市副市長、行政院秘書長、國民黨秘書長、高雄市副市長，再到台北市副市長，行政資歷豐富。2026年2月底辭台北副市長，正式宣告轉戰新北市長。
+
+新北市的競選最新看點是「藍白整合」。競選初期，民眾黨黃國昌已明確表態將新北市長列為目標之一，黃國昌的政治形象具爭議性，群眾皆觀望藍白是否協調、最後是否會整合成單一人選 。
+
+民調顯示，如果是新北「三腳督」（三方勢力對抗），蘇巧慧約 35.7%，李四川約 32.1%，黃國昌約 9.8% 。如果藍白合改推李四川，民調會變成李四川 39.1%、蘇巧慧 38.0%，差距非常小，代表藍白合確實有機會提升勝算 。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https://thecollectivehk.com/wp-content/uploads/2024/05/MG_5496-1-e1716901620255-1024x538.jpeg?w=800&quality=75"></div>
+
+4 月 28 日，國民黨及民眾黨舉行「藍白聯合治理新北市長民調結果發布」記者會，民調結果由李四川勝出，將對戰民進黨提名的蘇巧慧。李四川於 5 月 11 日 接受台灣在地媒體直播聯訪時透露 ，將會聯同提名參選新北市議員的參選人一起拍照掛看板，然而他直言黃國昌不會加入他的競選辦，但會參考其先前對新北市的政見。
+
+民進黨已定調立委蘇巧慧參戰，「三腳督」下領先李四川 3.6點，藍白合時僅落後1.1點，展現翻轉潛力。新北藍綠侯選人於四月清明連假期間拉票，打響「媽媽牌」的蘇巧慧於 4 月 3 日赴板橋區參加民進黨新北市議員山田摩衣在兒童節前夕舉辦的親子活動，宣傳包括「免費營養午餐」在內的六項福利政見。 國民黨市長參選人李四川，於同日前往新店區參訪胡璉將軍故居，胡璉曾於對日抗戰、金門防衛戰中立下戰功。媒體詢問胡璉以往站在金門反共第一線，如今國民黨主席鄭麗文將訪問中國大陸，詢問蘇巧慧對此看法。蘇巧慧回應指樂見兩岸在不犧牲台灣防衛能力、不犧牲國家主權的前提下交流；國民黨市長參選人李四川主張，交流勝於交惡，以對話代替對立。
+
+蘇巧慧另一身分是「親子網紅」，其 2020 年推出的 Podcast 頻道《水獺媽媽巧巧話》專門推廣優質本土故事繪本、推廣台語學習，獲一眾媽媽粉絲抬舉。李四川則於三月底開始參訪企業托兒所，力推容積獎勵、稅賦優惠等政策，提高企業參與附設托兒所的意願，旨在競奪年輕爸媽選票。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-09.40.29.jpeg?w=800&quality=75"></div>
+
+桃園市屬於搖擺城市，2018 由民進黨奪得首長之位，2022 年則由國民黨翻盤。國民黨方面，現任市長張善政已表態競選連任，屬於守勢但基礎穩固的一方 。作為六都最年輕的縣市，民進黨侯選人黃世杰則順勢拍攝一系列清新的定裝照，身穿便服、打藍球的運動形象，寓意要以清新的作風挑戰該區老將。 民進黨初期尋找人選，外界點名過何志偉、王義川、黃世杰、張惇涵被地方視為可能黑馬 。最後民進黨派黃世杰出戰。
+
+黃世杰是「法律專業出身、再轉入政治」的民進黨政治人物。黃世杰曾在國際通商法律事務所工作，2014年受鄭文燦邀請進入桃園市政府，先後擔任參議、顧問等職，之後在2019年投入民進黨立委初選並勝出，2020年當選桃園市第二選區立法委員。
+
+現任市長張善政在區內推行不少福利政策，但由於置業成本比台北市低，桃園處於急促發展階段，帶動龐大交通、住宅及托兒需求，黃世杰則強調將會在這方面大力推行更多基建及交通運輸政策作為回應。
+
+立法院會 8 日表決，藍白聯手通過《保衛國家安全及強化不對稱戰力計畫採購特別條例》，將軍購預算上限匡列 7800億，與行政院估算、綠黨推國防安全基本需求 1 兆 2500 億元仍有大缺口。
+
+黃世杰也針對此表決指出，桃園是國防科技、航太維修、精密加工、電子材料與軍民兩用供應鏈的重要節點，批評指藍白的議案將重挫桃園相關工廠的訂單，威脅區內工人的生計及發展機會。 現有民調大致都顯示張善政優勢明顯。最新可見的 TVBS 民調顯示，若民進黨派黃世杰對上現任桃園市長張善政，張善政支持度為 59%，黃世杰為 24%，差距 35 個百分點；另有 17% 未決定。在年齡層交叉分析中，50 到 59 歲族群對張善政支持最高，達 69%，黃世杰為 22%。20 到 29 歲年輕族群的差距較小，48% 支持張善政、32% 支持黃世杰，也是黃世杰現在力爭的選票群。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https://thecollectivehk.com/wp-content/uploads/2025/07/MG_0284-1024x683.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-09.40.26-1.jpeg?w=800&quality=75"></div>
+
+台中市長選戰的焦點，主要是台中市長盧秀燕不連任，國民黨內部初期由江啟臣與楊瓊瓔競逐出線，最後江啟臣在三月底的協調民調中勝出，成為藍營提名人；而民進黨則由何欣純出戰。 江啟臣於台中豐原，主打溫和派、國際政治經濟學者路線，之後在 2010 年進入政壇，先任行政院新聞局長，2012 年起當選立法委員，並在 2024 年出任立法院副院長 。曾在 2020 年 2021年擔任國民黨主席，算是黨內重要的中生代人物之一 。
+
+江啟臣獲現任市長盧秀燕力捧，曾在5月11日一同出席東勢區獨角仙公園剪綵活動，盧秀燕則在致詞時積極拉抬江啟臣，強調江長期關心地方發展，並在「中央」爭取許多建設經費，讓台中市發展更蓬勃。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2024/01/IMG_0973.jpeg?w=800&quality=75"></div>
+
+民進黨方面，何欣純擁有英國約克大學碩士學位，先從台中縣議員做起，之後當過台中市議員，2012 年起當選立法委員，並連任多屆。但何欣純過去的市議員與立委生涯，較專注於地方服務與經營，傾向實務型施政。
+
+去年12月首次民調中江啟臣支持度43.9% 對何欣純 29.4%，領先 14.5 個百分點。但TVBS 1月調查則是江啟臣 46% 對何欣純 31%，領先 15% 。3月初綠營第三次做何欣純民調，江、何支持度變動幅度不大，相差僅 9%。 江啟臣本來有既定知名度，拉票度已見頂；加上楊瓊瓔在初選一役有分走部分票源，另外何欣純開始勤跑地方票，並以市長參選人身分積極拜會社團，讓她的知名度後來貼近。
+
+換言之，本來台中是藍營重鎮，但猛將侯友宜不連任，國民黨內立委江啟臣與楊瓊瓔「姊弟之爭」僵持不下，內耗恐讓綠營有機可乘，具市議員及立委經驗的何欣純有望吸納地方中間派選票。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-10-at-09.40.28-1.jpeg?w=800&quality=75"></div>
+
+民進黨高雄市長初選曾由邱議瑩、賴瑞隆、許智傑、林岱樺四人角逐，最後是賴瑞隆以些微差距勝出第二名邱議瑩，黨內也已進入正式提名程序 。1 月 21 日，民進黨正式提名賴瑞隆參選高雄市長。 南部一向是民進黨陣營勢力範圍，外界普遍把高雄看成「綠營守城、藍營挑戰」的格局 。 賴瑞隆畢業於東吳大學政治學系、台大國發所碩士；他早期從國會助理與行政幕僚做起現任立法委員、民主進步黨中央評議委員會主任委員，現任立法委員、民主進步黨中央評議委員會主任委員。 柯志恩是國民黨籍政治人物，2025 年底正式獲徵召出戰高雄市長。她出身屏東，但長期在南部政治與教育圈發展，曾任淡江大學教授，也曾任不分區立委 。她 2022 年已經代表國民黨選過高雄市長，雖然最後敗給陳其邁，具一定知名度。別具教育、公共政策與媒體辨識度的知識型侯選人背景，也被視為能挑戰綠營的關鍵。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2026/05/T4.jpeg?w=800&quality=75"></div>
+
+民進黨內部的「陳亭妃和林俊憲之爭」已經結束，最後 1 月 15 日對比式民調顯示由陳亭妃勝出，代表民進黨出戰台南市長 。台南市長選情目前是民進黨陳亭妃對上國民黨謝龍介，最新民調顯示，陳亭妃支持度約 53%，謝龍介約 30%，陳亭妃領先 23% 。整體來看綠營仍佔優勢。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2025/04/MG_3827.jpeg?w=800&quality=65"></div>
+
+陳亭妃出生於台南，早年先當過台南市議員，之後從 2008 年起一路擔任立法委員至今，基層經營深、選票穩、在地方知名度高 。她曾任民進黨立法院黨團書記長，也在 2020 和 2024 年選舉中拿下台南全市最高票連任，顯示地方動員能力很強 。
+
+謝龍介曾經在今年四月拋出「藍白合」話題，稱明年九合一大選，希望民眾黨至少選上五席台南市議員，他若當選台南市長做完四年，再換民眾黨打拚。他亦在三月底赴凱道參與聲援柯文哲被判刑 17 年一事，並稱要爭取其「司法清白」，有藍營議員憂心拖累選情，但謝龍介堅定回應指高度期待藍白合作，終極目標就是 2028 年要實現政黨輪替。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260519032827im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=75"></div>
+
+標籤：台灣選舉
 
 
 ---
@@ -2330,8 +2316,6 @@ Vivian 則表示，今年九合一選舉用「追星」的方式做選舉宣傳�
 
 芬芬表示，自己是沈伯洋的支持者，但只是佛系「小水滴」，只有參與過一次的「洋流」拜車掃，但形容，對投票日的來臨有種「望穿秋水」的感覺，在選前一晚，特別細閱投票須知，確保能把自己的票投給沈伯洋。
 
-<div align="center"><img src="http://web.archive.org/web/20261208034406im_/https://thecollectivehk.com/wp-content/uploads/2026/11/0N5A0381-1024x683.jpeg"></div>
-
 她表示，相對這次選舉的1900 多萬合資格選民而言，在台港人選民僅是佔少數，並能左右大局的力量，但也不會輕視自己手中的一票，特別是選情膠著的情況，每一票都是重要的力量。她又說，投票後期待今晚的開票之夜活動，與其他「小水滴」一起，等待投票的結果。
 
 同樣是今年九合一選舉的首投族的張小姐，早在半年前已買了機票到日本旅遊，但因為想用手中的一票支持心目中的理想候選人，特別改機票延遲出發，希望可以送理想的候選人當選。
@@ -2346,8 +2330,6 @@ Vivian 則表示，今年九合一選舉用「追星」的方式做選舉宣傳�
 
 談政策帶動不一樣選舉氣氛 她表示，以往台灣的選舉像選明星一樣，很多選民都以貌取人，誰順眼便投誰，或是顏色行先，很少認真看候選人的政綱和選舉理念，但今年因為沈伯洋很重要談政策，亦帶動不一樣的選舉氣氛。
 
-<div align="center"><img src="http://web.archive.org/web/20261208034406im_/https://thecollectivehk.com/wp-content/uploads/2026/11/%E9%99%B3%E5%81%A5%E6%B0%91-1024x684.jpeg"></div>
-
 「九合一」首投族陳健民：由談悲情變談價值觀
 
 移居台灣的學者陳健民，也是今年九合一選舉的首投族，亦認為今年九合一選舉的不少選舉手法，打破了以往大家對選舉的認知。
@@ -2357,8 +2339,6 @@ Vivian 則表示，今年九合一選舉用「追星」的方式做選舉宣傳�
 他表示，以往台灣的選舉均是以悲情或憤怒，激化選民投票，但今年沈伯洋選擇談價值觀、談未來政策，例如改善交通和城市規劃等，用正面的手法做選舉宣傳外，亦鼓勵選民參與，包括「洋流」這個名稱的出現，和不少的應援飄帶設計，都是選民自發設計，與選民共同創造選舉工程，大大提高選民的參與度，令選舉出現像嘉年華般的氣氛，成功「破圈」，爭取中間選民的支持。陳健民表示，不論選舉結果如何，相信今次選舉是台灣選舉文化一個重要轉折點。
 
 台灣「九合一」選舉懶人包： 台灣九合一選舉2026・前瞻｜ 一文睇清選情重點 牽動藍綠白版圖 影響 2028 總統大選佈局
-
-<div align="center"><img src="http://web.archive.org/web/20261208034406im_/https://thecollectivehk.com/wp-content/uploads/2026/11/BB-819x1024.jpeg"></div>
 
 <div align="center"><img src="http://web.archive.org/web/20261208034406im_/https://thecollectivehk.com/wp-content/uploads/2026/11/CCC-819x1024.jpeg"></div>
 
@@ -2374,21 +2354,13 @@ Vivian 則表示，今年九合一選舉用「追星」的方式做選舉宣傳�
 
 
 ---
-### 宏福苑大火一年｜影像記錄｜拒賣業權何小姐　連日懷疑被跟蹤
+### 影像記錄｜宏福苑火災一年　花海、名字與寄往天堂的信
 
-*2026-11-27 19:03｜更新：2026-11-27 20:10｜集誌社記者*
+*2026-11-28 00:46｜更新：2026-11-28 00:46｜集誌社記者*
 
-宏福苑火災至今一年，居民、市民自發回到宏福苑悼念。多次就事件接受傳媒訪問的居民何小姐表示，踏入 11 月起已不時被不明人士跟蹤，最近的一次更尾隨她往住所。11 月 26 日大火一周年，何小姐和不少居民到廣福道休憩處獻花。何小姐之後跟約十個街坊，相約到元洲仔公園逛逛相聚，《集誌社》訪問和拍攝期間，留意到至少有一名男士一直尾隨約半小時。何小姐說，跟蹤使她近期變得疑神疑鬼，如今出門會四處張望，惟強調不會因而停止發聲。相關報道：
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/AlA0TQNaqu0/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
-宏福苑大火一年｜拒賣業權何小姐 連日懷疑被跟蹤 「不如你直接埋來同我講」
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208040939im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
-
-標籤：何小姐、宏福苑、宏福苑大火一年、影片
+宏福苑火災發生一年。由白天的道場祈福、圍欄外的花海，入夜後兩度清理鮮花與人潮，現場的聲音漸漸靜下來。有人坐在路邊，一筆一畫抄下 168 位逝者全名；有人怕觸景傷情，隔了整整一年終於走近；也有人在夜色中反覆斟酌字眼，寫下一封「寄往天堂的信」。一年過去，哀傷沒有統一的模樣。在花束、千紙鶴與黑夜之間，人們各自用自己的方式記住、告別，並學習與這場大火留下的空白共存。
 
 
 ---
@@ -2520,9 +2492,13 @@ Vivian 則表示，今年九合一選舉用「追星」的方式做選舉宣傳�
 
 鄉公所是以往村民的聯誼空間，更設有會員制度，曾有多達數百個會員。展品中其中一項，是余志偉先父、牛池灣村最後一任鄉長余運祺的會員證，「有會員制因為佢有好多功能，會費一次過交就 50 蚊，就永久會員，如果唔係呢就 10 蚊入會費，另外每個月供 1 蚊；如果有會員過身，大家都要做 3 蚊帛金，個會就做 300 蚊」，鄉公所亦會利用會員費在村內開設學校、改善衛生等公共服務。他亦展示鄉公所成立後的手寫會員冊，記錄會員資料、會費和帛金的繳交情況。
 
+<div align="center"><img src="http://web.archive.org/web/20261210192445im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261122-YIK_1384-1024x687.jpeg" alt="鄉公所更有手寫會員冊，紀錄會員資料和繳交會費情況。"></div><p align="center"><em>鄉公所更有手寫會員冊，紀錄會員資料和繳交會費情況。</em></p>
+
 余志偉形容，鄉公所是文化載體，希望通過是次展覽，讓村民回憶以往興盛的活動，除了體現國情和家情，鄰情和鄉情才是鄉村獨有的風景，「從而讓有參與過嘅人，或者無參與過嘅，都睇到呢啲嘢嘅來源、功用，同埋當時好開心嘅氣氛」。他指，鄉公所成立 70 年以來歷盡高低，由於二戰後大批人搬進村內居住，鄉公所活動參與人數激增；然而，熱鬧的日子不常，隨著七、八十年代經濟和工業起飛，鄉公所的作用陸續減弱。
 
 不過，余認為，現今保育文化熾熱，相信未來鄉公所的發展仍大有可為。目前鄉公所每年仍會舉辦神誕、新春團拜等活動，甚至有移居外國的村民都會回村參與，足見鄉情重量，「因為你有一個固定嘅地方、時間，啲人想感受以前嘅鄰里情，就係一個好嘅契機」。
+
+<div align="center"><img src="http://web.archive.org/web/20261210192445im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261122-YIK_1361-1024x669.jpeg" alt="牛池灣鄉公所位於牛池灣村 64 號，屬重建計劃的收地範圍內。"></div><p align="center"><em>牛池灣鄉公所位於牛池灣村 64 號，屬重建計劃的收地範圍內。</em></p>
 
 被政府列入「寮屋」未獲賠償和重置：唔公義、唔合理
 
@@ -2551,34 +2527,6 @@ Vivian 則表示，今年九合一選舉用「追星」的方式做選舉宣傳�
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261210192445im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：圖輯
-
-
----
-### 圖輯｜一年後給亡妻的說話
-
-*2026-11-27 07:06｜集誌社記者*
-
-宏福苑大火一年，《集誌社》再次訪問曾經受訪的遺屬。一年後眾人的生活怎渡過。居於宏泰閣七樓的歐陽先生，在火災失去妻子，這一年，他要兼顧工作、照顧兒子阿諾。阿諾升小學，歐陽先生學習父兼母職，他說，「媽咪做過啲乜嘢，佢都會喺隔離。你話唔開心一定有，細路成長你都想太太喺隔離睇住佢大。」他自言是位不合格父親，但仍然希望做好太太臨終所托。周三晚上的悼念彌撒，阿諾在爸爸懷中睡著了，醒來，懂事的阿諾為爸爸拭淚。在彌撒的心意卡上，歐陽生寫道：「太太，我照你說話做，我冇放棄，一路照顧阿諾。我會做到最好。愛你，王思懿。」
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034108im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFuk_FatherandSon-1-1024x683.jpeg?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034108im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFuk_FatherandSon-2-1024x683.jpeg?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034108im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFuk_FatherandSon-3-1024x683.jpeg?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034108im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFuk_FatherandSon-4-1024x683.jpeg?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034108im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFuk_FatherandSon-5-1024x683.jpeg?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034108im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFuk_FatherandSon-6-1024x683.jpeg?w=800&quality=75"></div>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034108im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
-
-標籤：圖輯、宏福苑、宏福苑大火一年
 
 
 ---
@@ -2612,15 +2560,7 @@ Vivian 則表示，今年九合一選舉用「追星」的方式做選舉宣傳�
 
 晚上仍陸續有市民前來悼念，氣氛平靜。在宏福苑對面油站的行人路上，有悼念者以電子蠟燭，砌出 168、RIP 的字樣。有住港島區的市民特意帶同一對愛犬到廣福休憩處，掛上「免費抱抱」的手寫牌，多人上前與小狗擁抱。狗主對遺屬打氣，稱「一年前我都喺度」，望帶愛犬前來表達支持。 下午以牧童笛吹奏 Amazing Grace 的阿魚，晚上以小提琴拉奏該曲及「獅子山下」。重新放置的「花壇」暫未被清場，有市民放下點燃的蠟燭，之後默站；亦有人圍坐摺紙鶴，放在四週。
 
-<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/LMH_9710-1024x683.jpeg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261126_WanFuk_F-15-1024x683.jpeg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-15.44.03-3-1024x682.jpeg"></div>
-
 宏泰閣 19 樓李家，一家七口在大火中失去了四人，叔叔李俊豪（Jack）與老父一同放下鮮花，Jack 望向宏福苑後難掩淚水，哭成淚人。愛自嘲的他，先說「如果當日喺度就好」，後表示沒有太多說話想講，只希望大家珍惜眼前人，「見到愛嘅人就儘量講多啲愛。」他望著昔日的家高聲大喊「你地好走啦！」之後轉身離去。
-
-<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261126_WanFuk_B-21-1024x683.jpeg"></div>
 
 選擇到元洲仔公園仰望故居的遺屬李國鴻說，因為單位近海，因此無意到廣福獻花區。李國鴻又指，大火一年會想起母親與外傭當時被困火場的情況，「根本上唔會抹得走㗎呢啲嘢。」對於調查報告，他指至今仍然不解，「點解政府咁唔負責任，求其搵個人祭吓旗就算數。」李國鴻又說，對於大火感到不甘心，「我都講咗，深深不忿、投訴無門、忐忑不安、耿耿於懷，我哋投訴無人理，點解要出事先去處理？」
 
@@ -2638,17 +2578,11 @@ Vivian 則表示，今年九合一選舉用「追星」的方式做選舉宣傳�
 
 宏福苑大火，吳女士說是人禍，不是天災，「佢哋係最安全嘅屋企走咗，好無辜」。她說，許多遺屬內心仍難過。這一年，她說自己心，像缺了一塊，「個心好飄」。她每個月都要看醫生、服藥，腦內會自然地浮現當日的影像，自己的記憶差了。她說，這種痛苦，會跟隨一生一世。
 
-<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-12.33.57-1-1024x683.jpeg"></div>
-
 遺屬 Christy 今日和女兒前來悼念，她本來住在宏昌閣，丈夫罹難，她說今天不想講大多，只想靜靜的紀念。對政府不做官方悼念，她表示「冇諗法」。作為家屬，是否接受政府鞠躬道歉？Christy 說：「你呢啲問題好難答」過去一年，她不多回來，今日回來，她說感覺沉重。
-
-<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-12.26.50-1-1024x683.jpeg"></div>
 
 宏泰閣吳先生的太太在大火中罹難，特意從澳洲買來這隻公仔紀念她。他又獻上一束花，貼上一張宏福苑的相片，寫有「給我的摯愛❤️❤️宏福永遠在我們心中」
 
 未賣業權的宏泰閣歐太，想放下鮮花悼念已不在的街坊，她準備了蛋榚等食物。她說心情複雜緊張，因未到場前，會擔心能否回來悼念。她指今日會抽時間在附走走，好好看一看自己的屋苑，跟相熟的街坊擁抱一下。她說，這一年悲喜交集，感受到香港人著緊宏福苑，總會有熱心市民叫自己「加油」。放下了鮮花，歐太說完了一件心事，秩序也維持得很好。
-
-<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261126_WanFuk_B-17-1024x683.jpeg"></div>
 
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208041957im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/LMH_9826.jpeg?w=800&quality=75"></div>
 
@@ -2656,17 +2590,17 @@ Vivian 則表示，今年九合一選舉用「追星」的方式做選舉宣傳�
 
 她下午與多名街坊圍繞元洲仔公園散步，期間有多名男子持續從遠處觀察、拍攝。何稱十一月起已開始被不明人士跟蹤，有男有女，最「貼身」一次是前晚跟她到回住所的路上。「做咩要晒公帑去揾啲無謂人來跟住我地？我覺得無意思囉，不如你直接埋來同我講，喂你唔可以做呢樣做嗰樣，咪算囉。」
 
-<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-15.44.03-1024x682.jpeg"></div>
-
 住大埔的吳先生，有家人是宏福苑居民，居於宏新閣。他今日到場悼念，「我想講一句，問題未解決，係咪上個月記者招待會就解決咗？未解決」。他說，獨立委員會的報告，公眾是否滿意，「大家心中有數」。他說，任何人做錯事都要負責，「就算小朋友做錯事，責任都要負返，呢個係做人知識」。他說，就算宏福苑八幢樓拆了，「件事都喺度」，大家會記得這件事。誰要負責？吳先生說，管理相關部門的人要負責，具體他不願多說。
 
-對於官員指悼念時小心被煽動，吳先生說：「多謝佢温馨提示，多謝佢哋關心」。大火造成 168 人死亡，吳先生認為，任何一個人都不應該如此去世。這一年，他花了不少時間陪伴家人安置，他今日也帶了公仔，來悼念在大火去世的小孩。
+<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DSCF0496-1024x683.jpeg"></div>
 
-<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261126_WanFuk_D-08-1024x683.jpeg"></div>
+對於官員指悼念時小心被煽動，吳先生說：「多謝佢温馨提示，多謝佢哋關心」。大火造成 168 人死亡，吳先生認為，任何一個人都不應該如此去世。這一年，他花了不少時間陪伴家人安置，他今日也帶了公仔，來悼念在大火去世的小孩。
 
 藝術家三木到場悼念，他用水在地下寫了一個沉字，將碗中的水灑在一棵植物上，再放到獻花區。被問及為何寫上沉字，他說：「自己諗啦，沉默呀、沉痛呀、沉淪呀、尋冤呀，沉乜都得」。
 
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/LMH_1442-1024x683.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/LMH_0369-1024x683.jpeg"></div>
 
 有住在大埔，在北區上學的中二女生巫同學，考試後跟同學到場悼念。她表示，去年因學業繁忙，考試季節，沒來悼念，今天想前來「彌補」。「自己身為香港人，大埔人，見一次火災有咁多傷亡，好心痛」，所以前來悼念。她說，同學之間，對火災的討論較去小減少，「對呢場火災最大尊重就係，唔去特別討論，不過自己要銘記於心」。
 
@@ -2678,19 +2612,21 @@ Vivian 則表示，今年九合一選舉用「追星」的方式做選舉宣傳�
 
 宏仁閣陳太和坐輪椅的陳先生來到獻花，她說本來只打算在家或寧靜地方播佛號，送給 168 條生命同在人間嘅街坊福，都平安、平靜，早日落葉歸根。但她有見政府不准這樣，不准那樣，「點解一個咁簡單嘅悼念，都要有咁多制爪㗎呢？」於是她便帶著好奇到來，形容好像政府邀請她來，「多謝政府畀我嚟一個好朋友嘅 gathering，多謝政府。」
 
+<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-18.27.21-1-1024x682.jpeg"></div>
+
 陳太「多謝政府」讓她見到視為偶像的葉家駒，認為他和何小姐等十分勇敢，做到很多自己不敢的事。她之前只曾隔著螢幕看報道見過他，今日終於有機會見到真人，感到很開心。她也見到很多舊街坊，以至以往不認識的人，都走來給予擁抱，「『我想支持下你哋』，『我哋冇忘記過宏福苑嘅嘢』，我覺得好感動。」「我哋一年之後，依然係覺得唔孤單。」她更見到有幾年未見、居於他處的朋友，特意走來獻花，甚至買了三紮花，代表仔女和媳婦獻花，以及尋找居於宏福苑的朋友，「我覺得好感動，好有 heart 。」
 
 在一周年之前，陳太感受最深的是居民大會，「簡單成個棟篤笑咁」。她指自己沒有缺席過，本希望會議中政府真的可以愛民如子，能夠真的感受民間聲音，「點知到最後嘅結果，原來我都係自作多情，我希望政府真係多啲情，佢成日都話以情行先，我其實真係、依家都係好單純咁係有呢個感覺，但當然個結果就係咁樣。」
 
 趙女士晚上帶同路透社記者蕭文超拍攝居民痛哭的相片到來，她形容照片非常震撼，是香港人不會忘記的歷史一刻。她指南丫海難一周年時，梁振英尚有帶頭悼念，但今次反而對悼念有所管制，「全世界都知道咁大件事，你連一個公開嘅悼念你都冇，係咪好失禮呢？呢個算乜嘢香港國際大都會？我覺得我哋香港人好難受係呢樣嘢，嗰個屈辱唔係淨係宏福苑居民，佢喺度侮辱全香港好多有良知、有愛心嘅人。」
 
+<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-23.57.05-1024x684.jpeg"></div>
+
 曾天真相信政府為災民 發現上樓安置喺居民身上灑鹽
 
 趙女士形容，自己一年前很天真相信政府會「為災民，查真相，還公義，平民憤」，「我自己都覺得，聽到由 27 號『習大人』喺新聞講完之後，官方、香港政府好快已經處理緊。」然而她今年看到很明顯是政府制度、不作為，縱容了維修時的違規而造成人禍，而令居民面對家人離別和家園被毀，而上樓和安置的安排，「我覺得完全係唔合情、唔合理、唔合法，繼續喺災民身上灑鹽，喺度每一次、每一個行動就撕開佢哋嘅傷口，冇考慮對佢們所承受嘅所有嘅精神挫傷。」她製作了一些「I❤️WFC」的飾物，並準備了聖經播放器和一些詩篇，希望有機會可以送給居民，給居民一些安慰。
 
 社運人士「女長毛」雷玉蓮傍晚帶同鮮花到場，花上貼有「南無阿彌陀佛」字句，以及香燭和溪錢。她先在獻花區附近向宏福苑三鞠躬，然後諗著經文向宏福苑走去，在封鎖區外再鞠躬，又高呼「感激你何偉豪先生，好英勇，你嘅精神香港市民永遠都會記在心裏」。她之後走到獻花區獻花，又在其他人鮮花上貼上香燭和溪錢。入夜後，她又將花朵逐支插在欄刊上。
-
-<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-18.27.34-1-1-1024x682.jpeg"></div>
 
 雷玉蓮認為 168 人離世非常淒慘，形容是人間煉獄和火燒連環船，「一年過去，我哋唔會忘記呢件事，世界唔會忘記呢件事。」她表示有感同身受的感覺，「當時如果自己喺入面會點樣？⋯⋯依家淨係睇到對面個宏福苑，好彩呢啲板點樣遮都遮唔到對面個宏福苑。」她指今日來悼念的比起一年前少人，「但個心喺度，個心先最重要。」
 
@@ -2702,8 +2638,6 @@ Vivian 則表示，今年九合一選舉用「追星」的方式做選舉宣傳�
 
 在宏福苑對開的廣福休憩處，早上起不斷有市民獻花。可眺望宏昌閣、宏泰閣、宏盛閣、宏志閣的元洲仔公園，有市民於單車徑旁的鐵欄插上鮮花，有人寫心意卡說，「大埔人，香港人永不忘記。願做錯的人得到懲罰，世界還是善良有用的世界。逝者安息，生者堅強。」在廣福邨、廣福休憩處範圍，有軍裝警員、民安隊、疑似便衣警出現。
 
-<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261126_WanFuk-03-1024x683.jpeg"></div>
-
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208041957im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/LMH_8051.jpeg?w=800&quality=75"></div>
 
 下午4時15分，元洲仔公園單車徑處插滿一束束鮮花，不過有民安隊逐一收走後帶進封鎖線內，有民安隊員表示，因為廣福休憩處已有正式獻花區，非「周圍都有」，惟他又指沒有阻礙市民擺花，但視乎數量會移向獻花區。
@@ -2712,17 +2646,11 @@ Vivian 則表示，今年九合一選舉用「追星」的方式做選舉宣傳�
 
 下午 4 時 36 分，十多名民安隊員攜帶約 20 個膠箱到達休憩處獻花區，表示會將花束放進膠箱，並放到後面花圃，以騰空更多空間讓市民獻花。多名記者及市民追問，收花理據為何、會如何處置、受哪個部門指示、是否會清走全部花束等，民安隊員均一律沒有回應，但有手拉手組成封鎖線的民安隊員不時提醒「小心踩到啲花」。
 
-<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-17.11.34-1024x768.jpeg"></div>
-
 整個收花過程近半小時，清空大部分放在右方的花束，期間大批市民等候獻花並鼓譟，有人叫「收完未、收咗好耐喇喎」、「你唔尊重生者亦都唔尊重死者」，有男人情緒激動大叫：「跌咗良心呀又？我係咪轉頭會畀人拉呀？」，其後崩潰嚎哭。
 
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208041957im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/LMH_8367.jpeg?w=800&quality=75"></div>
 
 下午約 5 時 50 分，大批警員聯同民安隊在廣福休憩處獻花區後方草皮拉起橙帶，要求傳媒和市民離開草皮。有大埔警民關係組警員稱，因來悼念的市民愈來愈多，要預留位置放花。亦有傳媒聯絡隊警員指，鮮花今晚之後會移送粉嶺蓬瀛仙館存放。
-
-<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/LMH_8404-1024x683.jpeg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261126_WanFuk_B-08-1024x683.jpeg"></div>
 
 粉嶺觀宗寺玉佛殿，早上舉行「宏福苑火災周年追思祈願法會」，宣傳表示「開放公眾獻花」、「歡迎各界善信隨喜參加」。寺外有警車駐守，外圍有十多名便衣警，當記者拍攝時，有便衣警出現，稱寺內表示不准拍攝，「唔好令我哋難做」，要求記者離開。
 
@@ -2734,11 +2662,7 @@ Vivian 則表示，今年九合一選舉用「追星」的方式做選舉宣傳�
 
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DSC09841-1024x683.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261123_WanFukChurch-4-1024x683.jpeg"></div>
-
 天主教聖母無原罪主教座堂周三（25日）晚舉行追思彌撒，悼念⽕災亡者。彌撒後設追悼禮，由四名遺屬逐一讀出 168 個罹難者姓名。
-
-<div align="center"><img src="http://web.archive.org/web/20261208041957im_/https://thecollectivehk.com/wp-content/uploads/2026/11/LMH_8592-2-1024x683.jpeg"></div>
 
 去年今日，下午 2 時 51 分，正在大維修的宏福苑宏昌閣首先起火，火勢隨非阻燃棚網、易燃發泡膠迅速蔓延，走火梯被開「生口」，令濃煙湧入妨礙逃生。大火造成 168 人死亡，包括殉職消防員何偉豪。 政府其後成立沒傳召權力的獨立委員會，舉行聽證會其間，揭露了房屋局 ICU 「預約巡查」、承建商宏業故意訂非阻燃棚網等問題。事隔近一年，房局局長何永賢在本月下台，特首李家超率高官鞠躬道歉。
 
@@ -2752,7 +2676,7 @@ Vivian 則表示，今年九合一選舉用「追星」的方式做選舉宣傳�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208041957im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208041957im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=70"></div>
 
 標籤：宏福苑、宏福苑大火一年
 
@@ -2868,109 +2792,73 @@ Vivian 則表示，今年九合一選舉用「追星」的方式做選舉宣傳�
 
 
 ---
-### Robot Challenge Screen
+### 宏福苑大火一年｜災民臨時獲告知可入封鎖區悼念　政府：理解悼念心情　居民：好多街坊都係唔知
 
-*2026-11-26 18:47*
+*2026-11-26 23:00｜更新：2026-11-27 02:47｜集誌社記者*
 
-Checking the site connection security
+今日下午時分，有災民表示經通訊群組得知，今日可在警方安排下進入封鎖區內悼念、燒衣。街坊何小姐表示，自己傍晚六時才知悉有關訊息，隨即回到停車場前等候警民關係組安排。
 
-<div align="center"><img src="https://captcha.mysitearea.com/loader.svg" alt="Image 1: CDN icon"></div><p align="center"><em>Image 1: CDN icon</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208203736im_/https://thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-22.29.28-768x1024.jpeg?w=800&quality=60"></div>
 
+事隔半年再進入曾經的家園範圍，何小姐認為，如能更早安排會更好，甚至可以截止時間、可逗留時間均一概不知，只能靠街坊口耳相傳，「變咗𠵱家好多街坊都係唔知，我都係突然之間知嘅時候，要嗱嗱聲過嚟。」入夜後，進入封鎖區內悼念的居民除了何小姐，亦包括葉家駒。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208203736im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-22.33.17-1.jpeg?w=800&quality=75"></div>
+
+政府發言人晚上十時回覆查詢指，居民家屬須經核實身份後，方可進入相關範圍進行祭祀。發言人又指，理解居民及家屬災後希望到場悼念心情，又指去年火災後，有不少居民家屬曾在宏福苑範圍內路祭；為顧及其祭祀需要，「警方會在確保現場安全及秩序的前提下，盡力為居民家屬在現場悼念提供協助。」
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208203736im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-22.36.12.jpeg?w=800&quality=75"></div>
+
+葉先生的父親及妹妹在火災中罹難，他與太太和兒子今到場獻花悼念。葉太說準備了彩色的花，「等大家唔好咁悲傷」，並準備了衣包，望在最近家的地方化寶。她又用一至兩個星期摺了 168 隻紙鶴，指不知可做什麼，「淨係識摺紙鶴」，可令人較平和：「要走都走咗，不如睇吓摺出嚟，好似飛走咗，大家個心舒服啲，唔好一直停留喺漆黑嘅環境。」
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208203736im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DSCF9688-1024x683.jpeg?w=800&quality=75"></div>
+
+一年後重返，葉太眼眶泛淚說感覺「好少少，但好似都放唔低咁」。她指，兒子知道爺爺在大火中離世，亦曾提及掛念爺爺和姑姐，故今日帶他到場，望令他釋懷、不要有遺憾。訪問期間葉太兒子在平板電腦畫上蝴蝶和螢火蟲，稱是旅行時看到。葉太解釋，他很掛念旅行，因有年在大埔海濱公園學校旅行時，爺爺從宏福苑專程去找他，此記憶仍留在兒子心中。
+
+被問到當局追究是否足夠？葉太說「乜有追究咩？我遲鈍我察覺唔到喎，佢淨係話譴責，睇唔出追究啲咩⋯我都未見識過追究係咁喎」，只是見到一班人仍很傷心，不接受、不開心、無法釋懷。她又指，如真的能追究，「大家個心都會舒服啲」，但現時由事發、津貼、政府如何處理、賣業權、悼念，「我唔係好鍾意囉，點解搞到好似一個禁忌咁？」
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208203736im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DSCF9693-1024x683.jpeg?w=800&quality=75"></div>
+
+被問到會否接受政府道歉，她表示：「一定要接受㗎咩？我聽完唔舒服囉。」她又認為，今日現場重兵把守：「望住我哋做咩啫？我又唔係犯人，屋企人睇屋企人唔得咩？」她拭淚說，家人離世是「政府做咩都彌補唔到」，生活要逐漸復常，但要放下也要時間。
+
+葉太一家下午獲准進入封鎖區。葉太指，曾透過一戶一社工申請於一周年當天進入宏福苑拜祭，但社工無收到通知；之前家人生忌，他們希望入內放低花，閘口帳篷和駐守後門的警員亦稱不准進入。由於當局無悼念安排，他們原打算在單車徑處悼念，不過今午約三時留意到網上流傳可進入屋苑的消息、又提到要化寶才可進入，於是即時購買化寶用品並致電登記，「試吓係咪真」。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208203736im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-01.59.17.jpeg?w=800&quality=75"></div>
+
+葉太一家下午約五時在警民關係組陪同下進入封鎖區，獲准在近宏志閣的指定位置化寶，又在詢問後，始知化寶後可行近宏泰閣。不過，他們不獲准自行獻花，有警員稱「怕有嘢跌落嚟」會危險，協助他們將花放在宏泰閣樓下。葉太指，丈夫認為「返屋企係應該」，不應特別感恩，又指悼念應將花放得最近親人，希望將花帶上樓放屋內，但當局無安排。對於當初稱不准進入、今日突獲准進入，她批「當權者惡、朝令夕改、無從適從」。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208203736im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-22.33.18.jpeg?w=800&quality=75"></div>
 
 ---
-### 宏福苑大火一年｜彌撒中為爸爸拭淚　歐陽先生努力學湊仔　一年後給亡妻的說話：我會做到最好。愛你
 
-*2026-11-26 02:24｜更新：2026-11-26 17:42｜集誌社記者*
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-宏福苑大火一年，《集誌社》再次訪問曾經受訪的遺屬。一年後眾人的生活怎渡過。居於宏泰閣七樓的歐陽先生，在火災失去妻子，這一年，他要兼顧工作、照顧兒子阿諾。阿諾升小學，歐陽先生學習父兼母職，他說，「媽咪做過啲乜嘢，佢都會喺隔離。你話唔開心一定有，細路成長你都想太太喺隔離睇住佢大。」他自言是位不合格父親，但仍然希望做好太太臨終所托。 周三晚上的悼念彌撒，阿諾在爸爸懷中睡著了，醒來，懂事的阿諾為爸爸拭淚。在彌撒的心意卡上，歐陽生寫道：「太太，我照你說話做，我冇放棄，一路照顧阿諾。我會做到最好。愛你，王思懿。」
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034023im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFukChurch-01-1024x683.jpeg?w=800&quality=75"></div>
-
-星期日一大朝早，歐陽生趁着假期帶阿諾到 playhouse 玩耍，他與記者在電話中閒談，自嘲道「唉，一個男人老狗對住細路仔，買衫都錯晒。」火災後，歐陽生與阿諾在婆婆家中暫住，近來則搬到同一棟大廈其他樓層，並由外傭協助照顧阿諾返學放學、處理家務。 歐陽生因為工作關係，安排剛升小學的阿諾，每晚都留在補習中心到七點，兩仔爺回家還要檢查功課、執書包。每逢星期日，是兩父子難得的相處時間，歐陽生亦把握機會帶他出遊。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034023im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFukChurch-16-1024x683.jpeg?w=800&quality=75"></div>
-
-「呢排又突然間肥咗。早排度都係，由婆婆屋企 24 KG 去到 27.5，校服都唔啱！」過去太太對阿諾呵護備至、事必躬親，看診、返學、補習班，到自己接手一年後，在外打拼生活的歐陽生還是有些笨拙。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034023im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFuk_FatherandSon-2-1024x683.jpeg?w=800&quality=75"></div>
-
-阿諾在今年九月升小一，歐陽生說，過去他願意上幼稚園，但如今變得「唔係好鍾意返學」，除了熱愛的英文科，其餘成績也不太好。所以他亦不忘向街坊請教，小至照顧小朋友、大至將來的家庭問題。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034023im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFuk_FatherandSon-3-1024x683.jpeg?w=800&quality=75"></div>
-
-近來政府安排的「特設銷售計劃」揀樓日期屆滿，歐陽生同樣堅持到較後時間，並選擇重回大埔。他解釋，阿諾需要有治療師、社工跟進，但在粉嶺卻求而不得，為了兒子未來，他只好選擇先搬到大埔過渡性房屋，並安排阿諾轉校到大埔浸信會公立學校，直至頌雅路西項目落成。
-
-電話筒裡頭，阿諾不時問「爸爸傾完未」，歐陽生即連忙安撫他，掛斷電話前，他說，「總之你見到吖諾就係會諗起好多嘢，帶佢去玩，帶佢去邊到玩，媽咪都有去過，媽咪做過啲乜嘢，佢都會喺隔離。你話唔開心一定有，細路成長你都想太太喺隔離睇住佢大。」
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034023im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFuk_FatherandSon-4-1024x683.jpeg?w=800&quality=75"></div>
-
-11月25日是大火一年前夕，堅道天主教聖母無原罪主教座堂舉行悼念彌撒。剛下班的歐陽生趕著從葵芳回到粉嶺，然後又接阿諾出發到中環。他說，自己盡量避談大火，但仍希望讓兒子了解更多媽媽的事，「有啲嘢由其他人把口講好啲」。
-
-走進禮拜堂前，教堂職員讓親友撰寫心意卡，阿諾在卡紙寫上 「heart, I love you mom, Jesus」、他最愛的 26 個大細楷英文字母，還畫了媽媽的畫像。一個多小時的彌撒中，約 50、60名遺屬獲安排坐在最前。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034023im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFuk_FatherandSon-5-1024x683.jpeg?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034023im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFuk_FatherandSon-6-1024x683.jpeg?w=800&quality=75"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261208034023im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFuk_FatherandSon-7-1024x683.jpeg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261208034023im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFuk_FatherandSon-8-1024x683.jpeg"></div>
-
-歐陽生和阿諾與其他遺屬同坐一張長椅，除了向爸爸扭偈抱抱，平日機不離手的阿諾竟然沒有鬧著要睇 iPad，只是在爸爸懷內睡著，醒來又幫不時流淚的爸爸拭淚。彌撒完成後，阿諾問爸爸：「我有無乖？」歐陽生摸摸他，「你今日真係好乖，攞晒獎，我都估唔到你今日咁乖。」
-
-記者問爸爸，其實阿諾會否已認知到媽媽的離世。歐陽生笑笑提起，不知道他是否真的有認知，但今年有機構邀請災民到海洋公園，兩父子遇上另一個街坊以及年紀與阿諾相若的小孩，對方衝口而出問，「點解你無帶媽媽嚟嘅？」阿諾未等爸爸回應已搶先說，「媽媽已經上咗天堂」，「我都以為佢會唔開心、發炆憎，點知佢無。」
-
-<div align="center"><img src="http://web.archive.org/web/20261208034023im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFuk_FatherandSon-9-1024x683.jpeg"></div>
-
-彌撒中，由在大火中喪失三位親人的林一君牧師演講，她提到大火帶走各自的家人，努力活著就是傳承對親人的愛和思念的最好方法。歐陽生慨嘆指，自己永遠忘記不了太太當時在濃煙中的呼叫，以及叮囑他照顧好阿諾的遺言，這是心中最大的刺，「拮住你個心，永遠都咁痛」。
-
-<div align="center"><img src="http://web.archive.org/web/20261208034023im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFuk_FatherandSon-10-1024x683.jpeg"></div>
-
-完成彌撒後，明天是大火一周年，但兩父子一個趕返工，一個趕返學，還要到大埔浸信會公立學校叩門，歐陽生說，聞說學校有很多宏福苑的學生，相信有助阿諾成長。從金鐘回到粉嶺已是夜晚十時許，歐陽生在樓下買了一個麥當勞說，要阿諾邊吃邊完成明天的功課，生怕他的學習有滯後。
-
-回顧過去一年，歐陽生說自己由零學習媽媽的工作，自己也不是合格的爸爸，他說，不知道阿諾日後會成為怎樣的人，但「我學緊、我未有資格⋯⋯呢啲全部以前媽咪做落嘅，而家由我經手由頭學起，你話我合唔合格？我絕對唔合格。」
-
-而在彌撒的心意卡上，歐陽生寫道：「太太，我照你說話做，我冇放棄，一路照顧阿諾。我會做到最好。愛你，王思懿。」
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208203736im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：宏福苑、宏福苑大火一年
 
 
 ---
-### 宏福苑大火一年｜雙親葬火海　火災景象揮之不去　遺屬要求上樓拜祭冇回音
+### 宏福苑大火一年｜前法團主席徐滿柑現身遭街坊圍攻
 
-*2026-11-26 16:01｜更新：2026-11-26 16:04｜集誌社記者*
+*2026-11-26 18:19｜更新：2026-11-26 18:21｜集誌社記者*
 
-宏昌閣低層陳小姐，是大火的遺屬，雙親葬身火海。陳小姐今早參與「毋忘愛」活動開幕禮後表示，未回到宏福苑的一刻，心情尚算平靜，「呢一年都畀件事挖空咗個心，心靈上、精神上都幾大折磨。」但她亦表示：「我去到可能好激動，因為太多聯想啦！舊年嘅今日你就係企咗喺度望住自己嘅屋，蔓延到一幢幢大廈喺度燒，你係洗唔走，呢啲喺個腦度係間唔時都會 replay。」
+前法團主席徐滿柑下午到場獻花，一度被街坊質問當日處理大維修的種種。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034346im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/20261126-YIK_2672.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035934im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/LMH_1621.jpeg?w=800&quality=75"></div>
 
-政府不舉辦官方紀念 遺屬批未從家屬角度關懷
+宏盛閣何小姐質疑，為何當日沒跟進三座樓不合格發泡膠「落架」？徐滿柑反問：「咁嗰啲錢點計？」何小姐說：「我哋有夾錢，你應該係嗰 3.3 億攞，你畀錢人哋做嘢，可以人哋惡返過你」。徐回應說，聽證會已交代了。他指，自己在聽證會說的，已是事實。
 
-政務司司長陳國基早前表示，不會辦官方紀念活動，陳小姐認為政府處事絕情，未有從家屬角道做太多直接關懷，「當你知道世界各地，喺一啲小角落都會為宏福苑災民搞掉念嘅時候，而香港政府正正係我哋發生災難嘅地方，反而係冇搞任何嘅悼念活動。」
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035934im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/LMH_9826.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034346im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/20261126-YIK_2685.jpeg?w=800&quality=75"></div>
+何小姐反問：「有一座，我有份㗎。你冇害死我咋，你害死好多街坊」。徐滿柑只重申，已在聽證會說了，現階段仍有調查，不便多說。他指當時的決定，有很多考慮及商量，也不能改變，「大家可以唔滿意效果，唔可以用你係受賄，你係做壞事，毀我哋初心，咁係唔公允」。他指團隊有其難處，「可能我哋點樣講，好多街坊未必可接受」。他又指自己不是迴避、沒有龜縮，街坊反駁：「你屋企冇死人」、「你諗吓其他街坊嗰啲」、「你冇能力真係唔好做呢個位啦」。
 
-陳小姐表示，一直有積極向一戶一社工與解說表達，想申請再上樓收拾物和父母遺骸，「燒到頹垣敗瓦，全部都係灰，咁短嘅時間，你畀幾多個三個鐘都好，我冇可能執到四十幾件嘢。」
+徐滿柑其後回應記者指，一直默默做協助居民，現希希居民慢慢回復正常，安居樂業，「有個家，先可以從新開始」，他又說，做了壞事的人，利用宏福苑，做過壞事，利用宏福苑貪過一分一毫的人，都希望上天可將他們繩之於法，「希望仲有良知嘅人，知內情嘅人，將佢哋知嘅嘢，話畀警方知」。「有做過壞事，有貪婪嘅人都要繩之於法」。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034346im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/20261126-YIK_2723.jpeg?w=800&quality=75"></div>
+---
 
-她說最遺憾未能找到父母任何一件物品，雖然當局未必認為是被盗，但亦已報案。她亦有特別表明想今天再上樓，「因為爸爸媽媽就喺間屋度走，咁正常可以去到都希望去到佢哋出事嗰度」，但沒有回音。
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034346im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/20261126-YIK_2658.jpeg?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034346im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/20261126-YIK_2644.jpeg?w=800&quality=75"></div>
-
-活動中作為家屬代表分享的羅曉琪（Phyllis）說今早早了醒來，會思考去年今日發生的事，這一年很多事都在慢慢消化和適應，所以心情平靜。接觸到其他家屬，反而令她會代入其中而傷心，「我自己媽媽嘅離開我覺得我都仲可以消化到，反而我仲喺度代入咗人哋嗰個角色。」
-
-<div align="center"><img src="http://web.archive.org/web/20261208034346im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261126-YIK_2606-1024x682.jpeg"></div>
-
-Phyllis 指懷勉過去見到很多媽媽的足跡，「佢對我哋嘅愛，我哋對佢嘅思念，呢啲都係延續落去。」她想和媽媽說自己生活還可以，可以照顧到自己。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034346im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/20261126-YIK_2710.jpeg?w=800&quality=75"></div>
-
-望遺屬「take your time 去療傷」
-
-Phyllis 說稍後會回宏福苑，帶上一束花悼念 168 個死難者，「返去懷勉下宏福苑，返去撞下啲街坊。」她也想其他遺屬好好照顧自己，「take your time 去療傷，一步一步咁行」，有需要可以互相支持和陪伴。
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035934im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：宏福苑、宏福苑大火一年
 
@@ -2978,55 +2866,55 @@ Phyllis 說稍後會回宏福苑，帶上一束花悼念 168 個死難者，「�
 ---
 ### 宏福苑大火一年｜藝術展陳列逾百市民創作　治療師伴失親者同行：我們不需要忘記這件事
 
-*2026-11-25 21:29*
+*2026-11-25 21:29｜更新：2026-11-26 14:46｜集誌社記者*
 
-大埔宏福苑事件踏入一周年，浸信會愛羣社會服務處與幸福實驗室由今日（25日）起至12月6日，於大埔藝術中心舉辦《希望之緒：Threads of Hope》生命教育藝術展，展出逾百件由藝術治療師、藝術家及市民共同創作的作品。
+大埔宏福苑事件踏入一周年，浸信會愛羣社會服務處與幸福實驗室由今日（25日）起至12月6日，於大埔藝術中心舉辦《希望之緒：Threads of Hope》生命教育藝術展，展出逾百件由藝術治療師、藝術家及市民共同創作的作品。 負責帶領藝術治療小組的英國註冊藝術心理治療師林旭艷，自今年六月起為回應事件開展小組，接觸宏福苑居民、大埔中學生及同樣經歷至親離世的市民，陪伴參加者透過陶瓷、書法及菲林攝影等創作整理悲傷。
 
-負責帶領藝術治療小組的英國註冊藝術心理治療師林旭艷，自今年六月起為回應事件開展小組，接觸宏福苑居民、大埔中學生及同樣經歷至親離世的市民，陪伴參加者透過陶瓷、書法及菲林攝影等創作整理悲傷。
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035928im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/DVS06306.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035928im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/DVS07017.jpeg?w=800&quality=75"></div>
 
 林旭艷亦在場展出自己16年前嫲嫲離世前繪畫的作品，與參加者在過程中互相扶持「呢個就係個過程入邊，提醒返自己仲有啲咩喺度——嗰個人唔喺度，但係我點樣行落去呢？都係一個「轉化」」。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/DVS06306-1024x683.jpeg" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/DVS07017-1024x683.jpeg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
 林旭艷：六月起開展小組 與失親者互為「同路人」
 
 林旭艷表示作為香港人很想出一分力，應機構邀請於今年六月至十一月開展多個為期兩個月、每週見面的藝術治療小組，接觸宏福苑居民及曾受新聞觸動、經歷過親人或十多年寵物離世的公眾人士。
 
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035928im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/DVS07051.jpeg?w=800&quality=75"></div>
+
 她觀察到，參加者初時未必準備好傾訴，有人情緒滿溢不知如何盛載，亦有人習慣將感覺壓抑；但在安全空間內感受到組員彼此共鳴、互相「托住」後，大家開始落淚並透過創作回應彼此「因為佢哋彼此都有啲共鳴感嘛，即係佢哋會有佢哋嘅悲傷或者佢哋嘅創傷，佢哋會互相去回應」。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/DVS07051-1024x683.jpeg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035928im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/DVS06779.jpeg?w=800&quality=75"></div>
 
 展場內陳列多組小組創作故事。在「彼此祝福」展區，參加者將字句與心聲寫於陶瓷及行書書法上，浮現「愛」、「放」、「光」、「望」、「心」等字眼，並集體繪畫送上對宏福苑居民的祝福；另一組參加者則將紙張用攪拌機打碎，再以「金繼」概念重新拼貼。生命教育工作坊的總結環節中，有參加者透過石頭進行「取捨」練習，哭訴一直沒機會與離世至親好好道別，經思考後最終決定放下石頭，領悟「其實他已經在我心裡面」。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/DVS06779-1024x683.jpeg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
 林旭艷亦帶領大埔中學生使用菲林相機拍攝社區日常，讓慣用數碼產品的學生在按下快門前停下來思考，於吐露港及屋邨角落尋找「溫暖」與「一點光」。她本人亦展出一幅16年前母親離世前最後一面所畫的皮膚畫作，指自己雖為治療師，但在陪伴過程中同樣重新體驗悲傷，與參加者互為創傷裡的「同路人」。面對一周年，她提醒大眾無需刻意忘記傷痛「一周年係一個都幾重要嘅日子，就算你忘記咗、唔記得咗，身邊嘅人都會提你」；不過她又指，自己也有看新聞感到心痛的時候，她建議大眾可適時暫停「熄一熄機」，準備好才接觸，有需要便尋求協助。
 
-葉皓賢：26人僅2人完成打磨光泥 折射港人忙到無暇照顧情緒
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035928im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/DVS06553.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/DVS06553-1024x683.jpeg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+葉皓賢：26人僅2人完成打磨光泥 折射港人忙到無暇照顧情緒
 
 展覽「活在當下」展區展出名為「光泥團子」（Hikaru Dorodango）的集體創作，源於日本「枯山水」概念，由陶藝工作者兼靜觀導師葉皓賢帶領。展場白沙上散落一顆顆泥球，大多表面仍呈粗糙暗啞，唯獨其中兩顆被打磨得光滑亮麗，他指「泥團子就好似宇宙裡邊嘅一粒粒星球咁，看似冇乜關係，但其實互相有連繫喺入面」。
 
 葉皓賢介紹，工作坊透過日本傳統「光泥團子」工藝結合靜觀練習，參加者先進行5至10分鐘靜觀冥想，以抽離情緒，再挑選代表情緒的顏色融入泥團。參加者隨雙手反覆搓揉泥團子、學會專注當下、逐步放鬆。每人製作兩顆，一顆即場完成，另一顆帶回家相處三個月並以玻璃瓶反覆打磨排解情緒。三個月後收回作品時，26名參加者中僅有兩人完成打磨，他反問「係咪因為香港人太忙呢，冇乜時間去照顧自己嘅情緒？」；不過當他看見交回的光亮泥球時，他亦感受到參加者「原來佢哋係有能力去照顧得到，將嗰個情緒轉化喺其他物件身上或者作品身上」。
 
-葉皓賢：「知道發生卻無能為力」 籲不遺忘
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035928im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/DVS06470.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/DVS06470-1024x683.jpeg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+葉皓賢：「知道發生卻無能為力」 籲不遺忘
 
 除集體作品外，葉皓賢亦展出受高畑勳1991年動畫《歲月的童話》啟發的候鳥陶瓷創作，借女主角在無對白話劇中向候鳥道別一幕，隱喻人生聚散與情緒消化。談及宏福苑事件一周年，他坦言自己亦在學習消化這場意外，並觀察到無論災民或普通市民往往將情緒壓抑，「嗰個壓抑係因為我哋知道佢發生咗，而我哋乜嘢都做唔到」。
 
 他期望觀眾不要抱著「事情已經過去」的心態，而是為過去動容，明白記憶與感受不會就此消失；同時學懂所有喜怒哀樂都必須存在，學習在未來面對生命無常時如何自處「嗰件事已經注入咗喺生活入面，而佢離唔開我哋，嗰樣嘢係必然會同我哋存在」。
 
-吳薏秋：傷痛無固定療癒期限 節日周年易觸發情緒 同行接住至關重要
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208035928im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/DVS06275.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/DVS06275-1024x683.jpeg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+吳薏秋：傷痛無固定療癒期限 節日周年易觸發情緒 同行接住至關重要
 
 浸信會愛羣社會服務處臨床心理及輔導服務主任吳薏秋表示，每個人面對失去的療癒進程不一，並非經過一年或十年便必然平復，難以一概而論「一年就 OK」。有人需要時間沉澱或傾訴，亦有人在日常中轉化情感，例如煮一頓已故母親生前喜歡的菜式懷念對方。
 
 她特別指出，聖誕節或事件周年等特定日子容易成為情緒觸發點，勾起對逝者及往事的記掛。無論居民或非直接受影響市民，面對失去均會經歷情緒起伏，藝術治療提供安全空間讓情緒自然流露並「有人接得住」，對療癒至為關鍵。她建議大眾接納情緒流動並尋找陪伴，旁觀者亦應給予理解與同行，藉此反思生命中最重要的事物，珍惜眼前人。
+
+標籤：宏福苑、宏福苑大火一年
 
 
 ---
@@ -3079,68 +2967,6 @@ Phyllis 說稍後會回宏福苑，帶上一束花悼念 168 個死難者，「�
 案件編號：STCC 3311 / 2026
 
 標籤：黃錦輝醉駕
-
-
----
-### 宏福苑大火一年｜輪迴情緒漩渦　跑步、見心理學家自救　把宏福紋在身上「行落去」
-
-*2026-11-26 09:55｜更新：2026-11-26 10:04｜集誌社記者*
-
-宏福苑大火一周年前數天，與嫲嫲同住宏新閣的 Dorz 去了紋身。手臂上，半棵生命之樹與半個逐漸褪色的宏福苑標誌相依，他說感覺有重生的意義。宏福苑的部分以點刺方式紋下，較一般紋身為痛。紋身時，Dorz 一手拿着手機、一手承受痛楚，剛好看到遺屬的報道：「嗰刻係覺得⋯（相比）佢哋嗰啲痛，我呢啲痛完全係微不足道。」 過去一年，Dorz 失去了自小成長的家園，與嫲嫲居於過渡屋，近月父親又中風癱瘓，情緒受多重打擊。這年，他嘗試跑步、畫畫療傷，亦更珍惜與家人朋友相處的時光。他說，在涉事的人未負責前，自己難以放低，但他仍盼能好好生活，「如果自己都唔好好照顧自己，好難去行落去」。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034106im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DSC09245-1024x683.jpeg?w=800&quality=75" alt="Dorz 以往鍾愛的猩猩公仔「阿猩」被熏黑，他打算第三次上樓再將它帶走清理。有朋友為他買過一隻新的「阿猩」放過渡屋，他會攬住睡。"></div><p align="center"><em>Dorz 以往鍾愛的猩猩公仔「阿猩」被熏黑，他打算第三次上樓再將它帶走清理。有朋友為他買過一隻新的「阿猩」放過渡屋，他會攬住睡。</em></p>
-
-距離上次農曆新年前的 訪問 ，Dorz 在啟福居的單位又增添了不少傢具，包括一個摺疊式衣櫃、一個鞋櫃、許多朋友送贈的物品，還有從宏新閣居所拾回的豬仔錢罌。不過，「我永遠都覺得呢度係返 hall（大學宿舍）⋯仲係未話呢度係屋企，講唔出口。」
-
-Dorz 自幼與爺爺嫲嫲居於廣福邨，2003 年小學時隨兩人遷至宏新閣；中學後一度搬走，至數年前爺爺逝世再遷回與嫲嫲同住。去年 11 月 26 日，他離家四小時便發生火災，88 歲嫲嫲成功脫險，但兩人分居於啟福居兩個單位，生活從此改寫。他至今仍覺得很不真實：「離開屋企四個鐘，之後個結局就咁樣，吓？真係會咁樣咩？」
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034106im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DSC09339-1024x683.jpeg?w=800&quality=75"></div>
-
-Dorz 上樓拾回的物品大部分放在迷你倉，但在過渡屋保留了一個已熏黑的豬仔錢罌：「想有啲嘢係感覺係以前屋企間房，有少少歸屬感。」
-
-在啟德過渡性房屋的日子，他不時會想起宏福苑。落樓買東西，不是自己熟悉的社區；出外跑步，與以往吐露港海旁是兩回事。今年在科學園參與 10 公里賽事，由科學園出發、跑至宏福苑再折返，去年他還跟朋友說，自己跑完能直接回家真好；但今年望住宏福苑，他不禁哭了，「因為⋯⋯返唔到屋企。」
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034106im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DSC09130-1024x683.jpeg?w=800&quality=75" alt="火災當晚 6 時，Dorz 拍下這幅照片，那刻望住自己居住的宏新閣被火舌吞噬，十分心痛。"></div><p align="center"><em>火災當晚 6 時，Dorz 拍下這幅照片，那刻望住自己居住的宏新閣被火舌吞噬，十分心痛。</em></p>
-
-過去一年，Dorz 形容如「情緒過山車」。每當有事發生，如兩次上樓、賣業權、政府事隔 11 個月才道歉，他便變得極為憤怒，甚至因此哭泣和作嘔；事件稍為平息，悲傷情緒又浮現，陷在「點解會搞成咁」的情緒漩渦。有時從情緒低谷爬上來，但政府一些言論或處事方法，又將他推回不開心的深淵。父親近月中風癱瘓、嫲嫲憂心他病情而憔悴，對他是多一重打擊。
-
-今年初開始，他定期會見臨床心理學家，心理學家教他呼吸法、靜觀（mindfulness）、拆解情緒、又進行藝術治療。兩個月前一個工作坊，他在玻璃畫下當日目睹宏新閣起火的畫面——他曾想過畫下宏福苑美麗的一面，但火災當天的畫面揮之不去：「唔得，呢個畫面係忘記唔到⋯我想畀佢知道，呢個 scenario 點樣改變咗我嘅人生」。
-
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034106im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DSC09099-1024x683.jpeg?w=800&quality=75" alt="Dorz 說，對於能畫下這幅畫很自豪，現在他能較從容地回望這個曾令他衝擊的畫面，笑說：「依家望一望都覺得，其實都畫得幾靚。」"></div><p align="center"><em>Dorz 說，對於能畫下這幅畫很自豪，現在他能較從容地回望這個曾令他衝擊的畫面，笑說：「依家望一望都覺得，其實都畫得幾靚。」</em></p>
-
-畫畫的時候，Dorz 不住眼濕濕，完成後感覺情緒得到渲洩，大概因為火代表着他當下的憤怒。他將畫放在單位當眼處，望住時，會想起這年來的種種：「要同自己講，影響到自己情緒嘅嘢，你就要即時去面對佢，你先可以慢慢放低、或者令到自己去習慣呢個感覺。同時提醒自己，邊一個搞到我哋咁樣。」
-
-<div align="center"><img src="http://web.archive.org/web/20261208034106im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DSC09315-1024x683.jpeg"></div>
-
-Dorz 今年已參加了 11 場跑步賽事，獎牌掛在大門。
-
-這年來，Dorz 形容如被人推下懸崖，他要不斷找方法自救、好好照顧自己。以前一年最多去兩次旅行，但他今年去了六次，朋友都叫他要多放鬆、叉電。他也維持每周兩次打排球的習慣、並視跑步為情緒出口，今年初首次挑戰半馬成功後，再赴台灣和日本參賽。跑步的時候，他可以暫時清空腦袋，與自己對話。
-
-不僅如此，他更珍惜與親友相處的時光，「我覺得好多嘢唔可以畀自己後悔」。不開心時，他多了主動地表達、尋求朋友的陪伴；與嫲嫲的聯絡，比以往同一屋簷下還要多。兩人常互傳訊息問候、聊天，經過對方單位會看看對方狀況，見面都會互說：「嫲嫲我真係好掛住你」、「阿仔我都好掛住你」。
-
-<div align="center"><img src="http://web.archive.org/web/20261208034106im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DSC09334-1024x683.jpeg"></div>
-
-有朋友找來填詞人周耀輝和王樂儀，為 Dorz 親筆寫下黃妍《我心中尚未崩壞的部分》的歌詞「我就算全身有傷，心至少一寸未變壞」，他收到後感觸落淚，說在現實社會，做善良的人很難，但這句話提醒自己「繼續選擇善良同埋堅強」。
-
-Dorz 說，明白生活要繼續，自己情緒有好轉，亦繼續返工、生活。但與此同時，當許多疑問未解，心裡始終未能放低、很難前行。「要負責嘅人都未負責過，要解決呢件事嘅人都冇解決過，點會可以忘記屋企呢件事呢？冇可能㗎，呢個係心結嚟」，「真係要負責嘅人都未負責，我何來真係可以 mentally 完全 move on 晒呢？」
-
-原本打算趁大維修快完成時重新裝修單位、甚至已經報價，還想好之後要領養兩隻貓，經歷大火後，這些計劃也擱置。Dorz 說現在很難想得長遠，「過得一日得一日」，每天過得平安快樂就足夠。不過他最近有個小小目標，就是想考車，與未去過日本的嫲嫲去一次自駕遊。他也盼能盡快第三次上樓，在每個角落與嫲嫲合照。
-
-Dorz 和嫲嫲預計 2028 年入伙啟陽苑，他覺得有日或能稱之為家，「但係 mentally，我都係覺得宏福苑永遠都係我嘅屋企」，「因為我永遠覺得而家呢件事係迫遷，唔係心甘命抵搬」。他最大心願，是「搞到呢件事嘅人可以繩之以法」，以及「好好照顧自己、好好生活」。「如果自己都唔好好照顧自己，好難去行落去」。
-
-<div align="center"><img src="http://web.archive.org/web/20261208034106im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DSC09008-1024x683.jpeg"></div>
-
-紋身師為 Dorz 設計的圖案，生命之樹為綠色、宏福苑則為金黃色，如太陽照射，預計 12 月頭再上色。
-
-Dorz 批評，政府的姿態和處事方法，「真係覺得係對生者係一種侮辱、對死者係一種褻瀆」。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261208034106im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
-
-標籤：Dorz、宏福苑、宏福苑大火一年
 
 
 ---
@@ -3198,21 +3024,21 @@ Dorz 批評，政府的姿態和處事方法，「真係覺得係對生者係一
 
 彌撒之後設追悼禮，在大火中有三名家人罹難的牧師林一君，以遺屬身份出席，指今天是其中一名離世親人的生日，「但我已經唔能夠再同佢講一聲生日快樂」。
 
+<div align="center"><img src="http://web.archive.org/web/20261208033922im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFukChurch-17-1024x683.jpeg"></div>
+
 <div align="center"><img src="http://web.archive.org/web/20261208033922im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261123_WanFukChurch-6-1024x683.jpeg"></div>
 
 她稱外人常言時間可沖淡一切，但只有親歷者知道「時間並沒有沖淡乜嘢」，形容一年前的痛使她肝腸寸斷、每日失眠，因一閉上眼全是家人的樣貌，惟後來明白要帶著對家人的愛和思念好好生活，祈禱亦非為了放下或忘記，籲遺屬不必為一年未能走出來而感到內疚，允許自己繼續思念，慢慢療傷。
+
+<div align="center"><img src="http://web.archive.org/web/20261208033922im_/https://thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-25-at-20.53.47-1-1024x765.jpeg"></div>
 
 大會並安排由四名遺屬逐一讀出 168 名罹難者姓名，最後一個是殉職消防員何偉豪。之後主持人帶領眾人向著刻有姓名的牌匾三鞠躬，並互相祝福。遺屬亦逐一上前接受神父祝福。
 
 <div align="center"><img src="http://web.archive.org/web/20261208033922im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125-YIK_2530-1024x658.jpeg"></div>
 
-<div align="center"><img src="http://web.archive.org/web/20261208033922im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261125_WanFukChurch-59-1024x683.jpeg"></div>
-
 本身是教徒的宏福苑居民阿 Da 出席彌撒後表示，讀出街坊的姓名令她感受深刻，欣見教會在壓力下仍舉行彌撒，形容是「愛的表現」，認為教會有遵從自己所強調的公義和愛。她稱知道有人被「關心、問候」，但明天亦會回到宏福苑悼念。
 
 同樣有出席彌撒的遺屬 Cindy 是佛教徒，同稱很感恩教會排除壓力下仍悼念，形容儀式莊嚴，「好感動、好感恩」。
-
-<div align="center"><img src="http://web.archive.org/web/20261208033922im_/https://thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-25-at-20.51.52-1024x731.jpeg"></div>
 
 本身是天主教徒的前民主黨主席楊森出席彌撒，他希望 168 位死者的亡魂，得到安息，他希望政府嚴肅面對事件，找出原因，令要負責的人，負上應有責任。他指有問責制在，全港市民都有期望，令錯誤得以糾正。
 
@@ -3222,15 +3048,11 @@ Dorz 批評，政府的姿態和處事方法，「真係覺得係對生者係一
 
 <div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033922im_/https://thecollectivehk.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-25-at-18.57.07-1024x707.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="http://web.archive.org/web/20261208033922im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DVS07260-1024x683.jpeg"></div>
-
 此外，在宏福苑對出的廣福休憩處，今日繼續有街坊到場獻花。災民潘太神情哀傷，她泣訴：「始終我哋有百幾個街坊唔係度」，為他們家人難過。明天是火災一年，潘太說，事發後，傳媒、大部分市民、社企、教會團體都待他們很好，給予很多心靈上幫助，「除咗政府」，「我都唔知政府做咗啲乜嘢，成日叫你唔好咁樣，唔好咁樣，又唔好咁樣」，「一陣間又話唔好出嚟講嘢，點解唔可以講嘢啫？間屋係我，你又唔畀我上樓執返我啲嘢，乜嘢叫私有財產？根本唔係呢回事」。
 
 <div align="center"><img src="http://web.archive.org/web/20261208033922im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DVS07560-1024x683.jpeg"></div>
 
 她指今日到場後，有「警察姐姐」帶她來獻花區，有提醒她影相「唔可以太埋」，因很多地方已封了路。她指自己已賣業權，只因沒能力跟政府打官司。她沒有揀樓，她指自己是最後期賣樓的一批，或許會在第二市場有其怹選擇。
-
-<div align="center"><img src="http://web.archive.org/web/20261208033922im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DVS07426-1024x683.jpeg"></div>
 
 標籤：宏福苑、宏福苑大火一年
 
@@ -3330,35 +3152,29 @@ Phyllis 再解釋之前說的「洗傷口論」，指每一次遺屬談及事件
 ---
 ### 宏福苑大火一年｜外傭 Maryan 回鄉結婚夢碎　愛侶兌現承諾辦婚禮　向遺照許諾「永不會忘記」
 
-*2026-11-17 00:22*
+*2026-11-17 00:22｜更新：2026-11-17 14:55｜集誌社記者*
 
-宏福苑大火奪去十名外傭的生命，包括當日帶着五歲女童煦翹逃生的 菲傭 Maryan 。《集誌社》訪問 Maryan 的同性伴侶 Cristine，大火發生前，兩人才剛慶祝拍拖三週年，原定去年 12 月到菲律賓舉行結婚儀式；Maryan 也打算辭工返鄉，但最終命喪火海，遺下十歲兒子。
+宏福苑大火奪去十名外傭的生命，包括當日帶着五歲女童煦翹逃生的 菲傭 Maryan 。《集誌社》訪問 Maryan 的同性伴侶 Cristine，大火發生前，兩人才剛慶祝拍拖三週年，原定去年 12 月到菲律賓舉行結婚儀式；Maryan 也打算辭工返鄉，但最終命喪火海，遺下十歲兒子。 過去一年，Cristine 由起初以淚洗面，到上樓取回遺物後內心稍為釋懷，「我慢慢接受她已離去」。後頸和手腕的紋身、手指上的訂婚和承諾戒指，皆是愛的見證；她也一步步實踐以往與 Maryan 的共同願望，買房子、照顧她的家人，「我告訴自己，即使她不在，我也能做到。」時日過去，但感覺猶在，回憶也沒有消失。「不論發生什麼事，不論她身在何方，我仍然愛她，很掛念她。」
 
-過去一年，Cristine 由起初以淚洗面，到上樓取回遺物後內心稍為釋懷，「我慢慢接受她已離去」。後頸和手腕的紋身、手指上的訂婚和承諾戒指，皆是愛的見證；她也一步步實踐以往與 Maryan 的共同願望，買房子、照顧她的家人，「我告訴自己，即使她不在，我也能做到。」時日過去，但感覺猶在，回憶也沒有消失。「不論發生什麼事，不論她身在何方，我仍然愛她，很掛念她。」
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261118033107im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/3N5A1496.jpeg?w=800&quality=75"></div>
 
-_Maryan 和 Cristine 的第一次相遇是 2021 年聖誕，在朋友介紹下認識。雖然沒有交談、也說不上確切原因，但 Cristine 對 Maryan 產生了特別感覺，九個月後兩人正式交往。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/3N5A1496-1024x683.jpeg" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
-
-充當已逝伴侶的角色 照顧遺下兒子
+Maryan 和 Cristine 的第一次相遇是 2021 年聖誕，在朋友介紹下認識。雖然沒有交談、也說不上確切原因，但 Cristine 對 Maryan 產生了特別感覺，九個月後兩人正式交往。
 
 十月初的一個周日，同在香港任外傭的 Cristine 得知工權會幹事將到菲律賓，探望大火中離世的菲傭 Maryan 家人，她預先為 Maryan 現年 11 歲的兒子購買他喜歡的朱古力，笑說：「（要買）給 Rap-Rap 的朱古力，他最喜歡是 Pepero」。
 
 要帶往菲律賓的，還有一件 Rap-Rap 喜歡的蜘蛛俠上衣。那是去年她隨僱主旅行時，為 Rap-Rap 買的手信，原待 Maryan 返鄉時送給兒子；但大火後留在屋內半年，直至她上樓執拾遺物時才尋回。「我猜這件衫對 Rap-Rap 來說太短了，因為他現在已長得很高」，她望着上衣苦笑。
 
-_Cristine 今年 5 月底上樓執拾 Maryan 遺物，尋回為兒子 Rap-Rap 買的蜘蛛俠圖案上衣。_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261118033107im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/3N5A1660.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/3N5A1660-1024x683.jpeg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+Cristine 今年 5 月底上樓執拾 Maryan 遺物，尋回為兒子 Rap-Rap 買的蜘蛛俠圖案上衣。
 
 Maryan 是單親媽媽，自二人戀愛後，Rap-Rap 叫 Maryan 做「Mama」，叫 Cristine 做「Papa」。大火後，Rap-Rap 失去媽媽，Cristine 就充當 Maryan 的角色，每天抽空與他視像見面，發訊息關心他。最近她甚至在菲律賓買了房子，那是原本兩人設想，她、Maryan 和 Rap-Rap 三人的家，「她（Maryan）想 Rap-Rap 有自己的房間。」
 
 「希望她會為我感到自豪」，Cristine 有點害羞地笑了，「我很希望繼續我們的每一個計劃。」
 
-_工權會幹事 Esther 上月到菲律賓探望 Maryan 家人，Cristine 特意買來 Rap-Rap 喜歡的朱古力託 Esther 送上。_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261118033107im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/3N5A1749.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/3N5A1749-1024x683.jpeg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-手腕紋下「一家三口」愛的印記
+工權會幹事 Esther 上月到菲律賓探望 Maryan 家人，Cristine 特意買來 Rap-Rap 喜歡的朱古力託 Esther 送上。
 
 大火發生前，Cristine 和 Maryan 已戀愛三年多。在 Cristine 眼中，Maryan 勇敢又開朗，經常滿臉笑容。兩人第一次相遇是 2021 年聖誕，Cristine 對 Maryan 一見鍾情，九個月後正式交往，不時互傳訊息、通電話，放假時愛到尖沙咀分享食物、聊天，又會到海傍走走，再與 Maryan 的兒子視像通話。
 
@@ -3366,9 +3182,9 @@ Cristine 形容，Maryan 很體貼，在她生病時，多忙也會帶來食物�
 
 Cristine 的右手手腕，以羅馬數字紋上兩人拍拖紀念日 2022 年 9 月 11 日，及她和 Maryan 䁥稱的縮寫。象徵愛意永恆的無限符號下，有一個紅心和 R 字，代表 Maryan 的兒子 Ralph，她們愛稱他為 Rap-Rap。
 
-_這個情侶紋身是兩人成為戀人約三個月時紋下，當時 Cristine 返鄉渡假，希望向 Maryan 承諾「我回來後總會選擇她」。因 Maryan 很愛她的兒子，故將 R 放在兩人中間。（受訪者提供相片）_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261118033107im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/TATTOOHAND.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/TATTOOHAND-1024x975.jpeg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+這個情侶紋身是兩人成為戀人約三個月時紋下，當時 Cristine 返鄉渡假，希望向 Maryan 承諾「我回來後總會選擇她」。因 Maryan 很愛她的兒子，故將 R 放在兩人中間。（受訪者提供相片）
 
 異鄉別井 20 年 盼 兒子過「好的人生」
 
@@ -3376,11 +3192,9 @@ Rap-Rap 是兩人關係不可或缺的一部分。作為單親媽媽，自交往
 
 為了養家，六兄弟姊妹中排行第三的 Maryan，20 出頭便離家，先後到杜拜和黎巴嫩工作，至 2021 年再來香港，離鄉別井已有 20 年。兒子由在菲的家人照顧，Rap-Rap 總是說，很掛念媽媽，問媽媽何時返回菲律賓？即使身處異地，Maryan 也很關心兒子，經常問他狀況如何，知悉他生病，會立即着在家鄉的姐姐帶他看醫生；Rap-Rap 遇到不會做的功課，她會即時教他，「她總是說，她想 Rap-Rap 完成他的學業，長大後過好的人生。」
 
-_求婚當天，Cristine 準備了氣球、親手摺的銀紙花和訂婚戒指，雖然緊張，但求婚成功後很開心。（受訪者提供相片）_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261118033107im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/PHOTO-2026-10-04-23-48-19-7.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/PHOTO-2026-10-04-23-48-19-7-1024x768.jpeg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-原定返鄉結婚 願望落空
+求婚當天，Cristine 準備了氣球、親手摺的銀紙花和訂婚戒指，雖然緊張，但求婚成功後很開心。（受訪者提供相片）
 
 為早日達成願望，Cristine 和 Maryan 一直為儲錢而自願於休息日工作，又一起買金器作為投資。Cristine 說，Maryan 原計劃 2027 年合約結束便辭工返鄉，打算發揮所長開餐廳。「那是我們原本的計劃，她想留在菲律賓照顧 Rap-Rap 和做生意，如果生意不錯，我再到菲律賓幫助她。」
 
@@ -3388,11 +3202,9 @@ _求婚當天，Cristine 準備了氣球、親手摺的銀紙花和訂婚戒指�
 
 她們還說好，會辦一個簡單的沙灘婚禮，完成 Maryan 的心願。場地、牧師早已安排，日子則定在 12 月 27 日，好讓重視家庭的兩人在聖誕與家人相聚後，再共諧連理。
 
-一場大火，令這些願望通通落空。
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261118033107im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/hannahMaryan.jpeg?w=800&quality=75"></div>
 
-_Maryan 20 出頭便離家先後到中東工作，至 2021 年來港，與僱主鄭生一家、五歲的煦翹關係友好。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/hannahMaryan.jpeg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+Maryan 20 出頭便離家先後到中東工作，至 2021 年來港，與僱員鄭家一家、五歲的煦翹關係友好。
 
 最後通話 聞愛侶說 “have fire”
 
@@ -3402,49 +3214,45 @@ Cristine 形容 Maryan 當時語氣冷靜，她不斷追問發生什麼事，但
 
 翌日早上，Cristine 和 Maryan 在港的親戚到社區會堂辨認屍體照片，她們很快認出煦翹，但一直未見 Maryan，當刻還存一絲希望。不過 28 日晚，僱主便通知已找到 Maryan 的遺體，Cristine 曾再赴會堂兩次，但不敢再看相片，「我不想看到 Maryan 的身體那樣。」
 
-_Maryan 離世後，Cristine 在後頸紋上紅色唇印，取自 Maryan 的舊照，兌現第二個情侶紋身的承諾。_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261118033107im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/2D7A0370.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/2D7A0370-1024x683.jpeg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-「她們不該承受這種事」
+Maryan 離世後，Cristine 在後頸紋上紅色唇印，取自 Maryan 的舊照，兌現第二個情侶紋身的承諾。
 
 再一次相見，已是在殮房。Cristine 記得，Maryan 的左臂被嚴重燒傷，臉部和頸部發紅，望到她的遺容，一眾親友都崩潰痛哭，「很可憐，真的很痛。」
 
 Cristine 事發前未曾與 Maryan 僱主一家見面，但以往通電話時，總聽到僱主常像朋友般與 Maryan 聊天、十分友善；煦翹則樂天可愛，Maryan 知道她喜歡小狗，會特意買狗仔玩具送她。Cristine 記得，煦翹有時在午飯的視像通話，會淘氣地對她這個「姐姐」做豬鼻動作，她則會笑着以菲律賓話的鼻子「ilong」叫她。
 
-_Maryan 大火當日發現火警，隨即帶五歲的煦翹離家，閉路電視拍下兩人最後身影。_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261118033107im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/lastcctv.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/lastcctv-1024x715.jpeg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+Maryan 大火當日發現火警，隨即帶五歲的煦翹離家，閉路電視拍下兩人最後身影。
 
 Maryan 的遺體最終在 9 樓𨋢口大堂被發現，煦翹則相信身處低層走火梯。Cristine 相信，Maryan 當時一定盡力照顧煦翹，望能一同逃出大樓，但最終因為濃煙而倒下。「她們不該承受這種事，尤其 Hannah，她太年輕了」，她說時語氣盡是悲傷。
 
 大火過後，Cristine 的僱主着她先休息、出外散心，「但當時我只想自己一個人」。她繼續工作，但無時無刻想起 Maryan 和那場大火，便淚流不止，每次憶起 Maryan，映入眼簾的就是她在殮房的模樣。
 
-_去年 12 月底，Cristine 到菲律賓舉辦婚禮。在牧師見證下，她在 Maryan 兒子 Rap-Rap 的見證下，對着 Maryan 宣讀誓詞。（受訪者提供相片）_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261118033107im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/weddingfuneral-edited.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/weddingfuneral-edited.jpeg" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+去年 12 月底，Cristine 到菲律賓舉辦婚禮。在牧師見證下，她在 Maryan 兒子 Rap-Rap 的見證下，對着 Maryan 宣讀誓詞。（受訪者提供相片）
 
 兌現承諾 向遺照說誓詞「永遠留在我們心裡」
 
 之後一段時間，Cristine 一一兌現那些未完的承諾。兩人原計劃返菲律賓時，再紋第二個情侶紋身，如今只剩 Cristine 一人完成，她去年底在後頸紋上一個紅色唇印，取自 Maryan 的舊照，「因為 Maryan 常親我的頸，所以我想將她的嘴唇紋在這裡。」
 
-她又與 Maryan 的遺體一同返鄉，「我想承諾不論發生什麼事，我都會和她在一起」；並把 12 月 27 日的婚禮提前數日，在牧師見證下，穿西裝、頭纏白布的 Cristine，望着 Maryan 的遺照宣讀親手寫的誓詞：「我說多謝她的一切，即使年月過去，我也不能忘記她，Rap-Rap 也同樣，無論發生何事，她永遠留在我們心裡。」讀着誓詞，她心深刺痛。
+她又與 Maryan 的遺體一同返鄉，「我想承諾不論發生什麼事，我都會和她在一起」；並把 12 月 27 日的婚禮提前數日，在牧師見證下，穿西裝、頭纏白布的 Cristine，望着 Maryan 的遺照宣讀親手寫的誓詞：「我說多謝她的一切，即使年月過去，我也不能忘記她和 Rap-Rap，無論發生何事，她永遠留在我們心裡。」讀着誓詞，她心深刺痛。
 
 「這本應是開心的婚禮，但變成傷心的婚禮」，Cristine 眼眶泛淚說。「如果可以，我想和 Maryan 互換，我想讓 Maryan 活下來，她的處境由我來承受…因為她有孩子，我沒有孩子，她有 Rap-Rap，而 Rap-Rap 需要她。」
 
-_Cristine 手上戴有與 Maryan 的訂婚和承諾戒指。_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261118033107im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/3N5A1606.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/3N5A1606-1024x683.jpeg" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-父聞噩耗 兩個多月後病逝 子默默思念
+Cristine 手上戴有與 Maryan 的訂婚和承諾戒指。
 
 Maryan 驟然離世，亦令整個家庭蒙上陰影。Cristine 說，Maryan 是家中經濟支柱，亦積極回應家人需求，喪禮上很多親戚都難以接受她已離世；最疼惜 Maryan 的六旬父親因承受太大打擊，身體變得虛弱，在女兒去世後兩個多月病逝。兒子 Rap-Rap 得知媽媽死訊後難過得大哭，「Maryan 的侄女說，看到 Maryan 的靈魂緊抱在哭泣的 Rap-Rap」，當有人問 Rap-Rap 長大後想做什麼，他說想當消防員。
 
 大火後，Cristine 如肩負起 Maryan 的責任，更頻繁地與她的家人聯繫。Maryan 的母親與她訴說對女兒的思念，她亦會每天關心 Rap-Rap 的狀況，着他分享自己的心情，「我承諾 Maryan，即使她已不在，我也會照顧 Rap-Rap」。已經懂事的 Rap-Rap 不常說想念媽媽，但每當他與 Cristine 視像通話時，總會默默連上媽媽的帳戶。
 
-_今年 5 月底，Cristine 在第二輪回家執拾 Maryan 的遺物，已送返菲律賓家人手上。_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261118033107im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/2D7A0649.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/2D7A0649-1024x683.jpeg" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+今年 5 月底，Cristine 在第二輪回家執拾 Maryan 的遺物，已送返菲律賓家人手上。
 
 取回遺物 聞着 Maryan 的氣味入睡
 
@@ -3454,11 +3262,9 @@ Cristine 亦一直希望能親自取回 Maryan 的遺物。單位狀況完好，
 
 上樓執拾遺物後，Cristine 覺得為 Maryan 完成了一件事，略感釋懷。事發近一年，Cristine 情緒略有好轉，但有時一個人靜下來，仍會泛起思念，獨自垂淚，「雖然痛苦仍在，但沒以前那樣強烈」。想念的時候，她會跟 Maryan 發訊息，又會跟她說話，說很掛念她、很愛她，着她不要擔心。她沒有清洗留有 Maryan 氣味的情侶衫，而是在噴上 Maryan 愛用的香水後，每晚穿着入眠，「感覺像與 Maryan 一同入睡」。
 
-_Cristine 在家中拾回數件情侶衫，在迷你倉逐一取出時，將臉孔埋在衣服，聞着 Maryan 的氣味淚下。_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261118033107im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/2D7A1006.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/2D7A1006-1024x683.jpeg" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-把記憶長留心中
+Cristine 在家中拾回數件情侶衫，在迷你倉逐一取出時，將臉孔埋在衣服，聞着 Maryan 的氣味淚下。
 
 至今提起 Maryan 時仍忍不住哭泣，Cristine 忍着傷痛受訪，是因為想讓人知道 Maryan 的好，她作為一個媽媽、女兒、姊妹、伴侶，又是一個怎樣的人。
 
@@ -3466,15 +3272,19 @@ Maryan 的遺物，十月中已由工權會協助送返其菲律賓的家人手�
 
 她說對於 Maryan 的感覺沒有隨時間消逝，記憶亦長留心中，與此同時，也一點一點地接受 Maryan 離去的事實。「可能她現在在天堂很開心，尤其她爸爸也在那裡陪伴她」，她有次這樣寫下。「我告訴自己，即使她不在，我也能做到。」
 
-_Cristine 仍不時向 Maryan 發訊息，談及對她的愛意和思念、工作和日常近況，亦保持每個周月慶（monthsary）發訊息的習慣。_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261118033107im_/https://thecollectivehk.com/wp-content/uploads/2026/11/3N5A1345-1024x683.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/3N5A1345-1024x683.jpeg" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+Cristine 仍不時向 Maryan 發訊息，談及對她的愛意和思念、工作和日常近況，亦保持每個周月慶（monthsary）發訊息的習慣。
+
+相關報道： 宏福苑回家｜五歲女兒、外傭罹難 金器遺物疑被盜 警指尋回機會微、有兩個月「空窗期」 宏福苑火災｜五歲煦翹、菲傭火警後急逃生 命喪低層吸濃煙致死 雙親痛斥：絕對係人禍
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261118033107im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+
+標籤：Maryan、宏福苑、宏福苑大火一年
 
 
 ---
@@ -3570,8 +3380,6 @@ _Cristine 仍不時向 Maryan 發訊息，談及對她的愛意和思念、工�
 
 她舉例說，在解決傷亡保險問題前，媽媽因為擔心婆婆應得的賠償被侵吞，一直不願簽署出售業權意向書，直至經律師確認條款後才簽署，解決上述一切後，媽媽始感到釋懷，「佢𠵱家都專注返令自己開心返。」
 
-<div align="center"><img src="http://web.archive.org/web/20261208210843im_/https://thecollectivehk.com/wp-content/uploads/2026/11/%E6%94%BF%E5%BA%9C%E6%96%BC%E5%9B%9B%E6%9C%88%E4%BB%BD%E5%AE%89%E6%8E%92%E5%AE%8F%E7%A6%8F%E8%8B%91%E5%B1%85%E6%B0%91%E9%A6%96%E6%AC%A1%E4%B8%8A%E6%A8%93%EF%BC%8C%E9%8D%BE%E5%A5%B3%E5%A3%AB%E8%88%87%E5%AE%B6%E4%BA%BA%E7%89%B9%E6%84%8F%E5%B8%B6%E5%90%8C%E9%AE%AE%E8%8A%B1%E6%82%BC%E5%BF%B5%E6%AF%8D%E8%A6%AA%E6%A5%8A%E7%85%A5%E8%8B%B1%E3%80%82-1-1024x683.jpeg" alt="政府於四月份安排宏福苑居民首次上樓，鍾女士與家人特意帶同鮮花悼念母親楊煥英。"></div><p align="center"><em>政府於四月份安排宏福苑居民首次上樓，鍾女士與家人特意帶同鮮花悼念母親楊煥英。</em></p>
-
 <div align="center"><img src="http://web.archive.org/web/20261208210843im_/https://thecollectivehk.com/wp-content/uploads/2026/11/%E9%8D%BE%E5%A5%B3%E5%A3%AB%E8%AA%AA%EF%BC%8C%E4%BB%A4%E5%A5%B9%E8%BD%89%E5%BF%B5%E6%93%94%E4%BB%BB%E6%B6%89%E4%BA%8B%E6%96%B9%EF%BC%8C%E6%98%AF%E5%B8%8C%E6%9C%9B%E5%9C%A8%E8%81%BD%E8%AD%89%E6%9C%83%E4%BA%86%E8%A7%A3%E5%AA%BD%E5%AA%BD%E6%98%AF%E5%90%A6%E5%9B%A0%E6%B6%88%E9%98%B2%E9%83%A8%E7%BD%B2%E5%A4%B1%E8%AA%A4%E8%80%8C%E4%BA%A1%E3%80%82-1-768x1024.jpeg" alt="鍾女士說，令她轉念擔任涉事方，是希望在聽證會了解媽媽是否因消防部署失誤而亡。"></div><p align="center"><em>鍾女士說，令她轉念擔任涉事方，是希望在聽證會了解媽媽是否因消防部署失誤而亡。</em></p>
 
 <div align="center"><img src="http://web.archive.org/web/20261208210843im_/https://thecollectivehk.com/wp-content/uploads/2026/11/%E9%8D%BE%E5%AE%B6%E5%96%AE%E4%BD%8D%E5%8F%97%E6%90%8D%E5%9A%B4%E9%87%8D%EF%BC%8C%E5%96%AE%E4%BD%8D%E9%83%BD%E8%A2%AB%E8%96%B0%E9%BB%91%EF%BC%8C%E7%94%9A%E8%87%B3%E6%9C%89%E6%9B%B8%E6%9E%B6%E8%A2%AB%E7%87%92%E8%87%B3%E8%AE%8A%E5%BD%A2%E3%80%82-2-768x1024.jpeg" alt="鍾家單位受損嚴重，單位都被薰黑，甚至有書架被燒至變形。"></div><p align="center"><em>鍾家單位受損嚴重，單位都被薰黑，甚至有書架被燒至變形。</em></p>
@@ -3579,12 +3387,6 @@ _Cristine 仍不時向 Maryan 發訊息，談及對她的愛意和思念、工�
 <div align="center"><img src="http://web.archive.org/web/20261208210843im_/https://thecollectivehk.com/wp-content/uploads/2026/11/%E8%AA%BF%E6%9F%A5%E5%A0%B1%E5%91%8A%E6%8C%87%EF%BC%8C%E5%AE%8F%E6%96%B0%E9%96%A3%E5%8F%97%E6%90%8D%E5%9A%B4%E9%87%8D%EF%BC%8C%E5%8C%85%E6%8B%AC-146-%E5%80%8B%E5%96%AE%E4%BD%8D%E8%A2%AB%E8%A9%95%E7%82%BA%E6%A5%B5%E5%BA%A6%E5%9A%B4%E9%87%8D%E6%90%8D%E6%AF%80%E6%88%96%E5%9A%B4%E9%87%8D%E6%90%8D%E6%AF%80%EF%BC%8C%E9%8D%BE%E5%AE%B6%E5%96%AE%E4%BD%8D%E4%BA%A6%E6%98%AF%E5%85%B6%E4%B8%AD%E4%B9%8B%E4%B8%80%E3%80%82-1-1024x683.jpeg" alt="調查報告指，宏新閣受損嚴重，包括 146 個單位被評為極度嚴重損毀或嚴重損毀，鍾家單位亦是其中之一。屋內的時鐘損毀。"></div><p align="center"><em>調查報告指，宏新閣受損嚴重，包括 146 個單位被評為極度嚴重損毀或嚴重損毀，鍾家單位亦是其中之一。屋內的時鐘損毀。</em></p>
 
 調查報告提到，宏新閣有146 個單位受損嚴重，鍾家亦不例外，社工提供的相片中，單位嚴重燻黑。今年四月、五月，政府安排居民兩次上樓，鍾女士在腦海演練過無數次，最壞打算是未能取走任何物品。慶幸第一次上樓仍能帶走十袋物品，她說，很多東西可能已無法再用，取下來是紀念性質，包括母親生前愛打的麻將、愛用的收音機、親手織的冷帽，以及在街坊眼中她最標誌性的碎花裙。
-
-<div align="center"><img src="http://web.archive.org/web/20261208210843im_/https://thecollectivehk.com/wp-content/uploads/2026/11/%E9%8D%BE%E5%AE%B6%E5%9C%A8%E5%96%AE%E4%BD%8D%E5%B8%B6%E8%B5%B0%E9%83%A8%E5%88%86%E5%A9%86%E5%A9%86%E9%81%BA%E7%89%A9%EF%BC%8C%E5%8C%85%E6%8B%AC%E5%A5%B9%E7%94%9F%E5%89%8D%E6%9C%80%E6%84%9B%E7%9A%84%E6%94%B6%E9%9F%B3%E6%A9%9F%EF%BC%8C%E9%8D%BE%E5%A5%B3%E5%A3%AB%E6%86%B6%E8%BF%B0%E7%95%B6%E5%A7%90%E5%A7%90%E5%9C%A8%E5%96%AE%E4%BD%8D%E5%8F%AB%E3%80%8C%E5%90%96%E5%AA%BD%EF%BC%8C%E8%B5%B0%E5%95%A6%E3%80%8D%E6%94%B6%E9%9F%B3%E6%A9%9F%E7%AB%9F%E7%AA%81%E7%84%B6%E9%9F%BF%E8%B5%B7%EF%BC%8C%E6%92%AD%E6%94%BE%E5%A9%86%E5%A9%86%E7%94%9F%E5%89%8D%E6%84%9B%E8%81%BD%E7%9A%84%E8%88%8A%E6%AD%8C%EF%BC%8C%E5%BE%90%E5%B0%8F%E9%B3%B3%E7%9A%84%E3%80%8A%E5%88%A5%E4%BA%A6%E9%9B%A3%E3%80%8B%E3%80%82-1-1024x683.jpeg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20261208210843im_/https://thecollectivehk.com/wp-content/uploads/2026/11/%E9%8D%BE%E5%AE%B6%E5%9C%A8%E5%85%A9%E6%AC%A1%E4%B8%8A%E6%A8%93%E6%9C%9F%E9%96%93%EF%BC%8C%E5%8F%96%E5%9B%9E%E5%A9%86%E5%A9%86%E7%9A%84%E9%81%BA%E7%89%A9%EF%BC%8C%E5%8C%85%E6%8B%AC%E5%A5%B9%E8%A6%AA%E6%89%8B%E7%B9%94%E7%9A%84%E5%86%B7%E5%B8%BD%E3%80%82-2-1024x683.jpeg" alt="鍾家在兩次上樓期間，取回婆婆的遺物，包括她親手織的冷帽。"></div><p align="center"><em>鍾家在兩次上樓期間，取回婆婆的遺物，包括她親手織的冷帽。</em></p>
-
-<div align="center"><img src="http://web.archive.org/web/20261208210843im_/https://thecollectivehk.com/wp-content/uploads/2026/11/%E5%9C%A8%E5%AE%B6%E4%BA%BA%E3%80%81%E8%A1%97%E5%9D%8A%E7%9C%BC%E4%B8%AD%EF%BC%8C%E6%A5%8A%E5%A9%86%E5%A9%86%E7%B8%BD%E6%98%AF%E5%85%85%E6%BB%BF%E6%B4%BB%E5%8A%9B%EF%BC%8C%E7%A2%8E%E8%8A%B1%E8%A3%99%E6%98%AF%E5%A5%B9%E6%9C%80%E6%A8%99%E8%AA%8C%E6%80%A7%E7%9A%84%E8%A3%9D%E6%89%AE%E3%80%82-2-1024x683.jpeg" alt="婆婆楊煥英生前愛穿的花裙，鍾家說，災後遇到的街坊無不對婆婆有印象。"></div><p align="center"><em>婆婆楊煥英生前愛穿的花裙，鍾家說，災後遇到的街坊無不對婆婆有印象。</em></p>
 
 上樓期間，鍾女士的姐姐在單位叫「吖媽，走啦」，一家人以為已經報廢的收音機竟突然響起，播放其生前愛聽的舊歌，徐小鳳的《別亦難》。鍾女士指，試過自責為何要搬入宏福苑，但回頭轉念母親在大火前，能夠在喜愛的環境生活、與街坊廣結良緣，「由19年到火燭一日，佢都有好開心，成日能夠同我哋一齊……惟有咁樣不斷安慰自己。」
 
@@ -3604,57 +3406,45 @@ _Cristine 仍不時向 Maryan 發訊息，談及對她的愛意和思念、工�
 ---
 ### 宏福苑大火一年｜工權會訪菲傭遺屬　二姐緊抱紀念冊痛哭：只有公義能帶來平靜
 
-*2026-11-25 01:41*
+*2026-11-25 01:41｜更新：2026-11-25 02:03｜集誌社記者*
 
-_謝欣然憶述，去迷你倉整理遺物時，即使仍有煙塵，Maryan 大姐仍激動攬住妹妹的遺物，想尋索她的味道。_
+宏福苑大火奪去十名外傭的性命，為家屬留下難以磨滅的傷痛。其中菲傭 Maryan 與僱主女兒同罹難，遺下一名 10 歲兒子，由在家鄉的姐姐照顧。工業傷亡權益會幹事謝欣然今年十月到訪菲律賓進行家訪，她指 Maryan 的姐姐最想港人記住，妹妹生命最後一刻仍在照顧僱主女兒；她亦很想知道真相，形容只有公義才能為她帶來平靜。 謝欣然說，家屬很想知道發生何事，但獨委會報告沒有印尼和菲律賓語版本，未來將協助翻譯；又指外傭家鄉的資訊和支援較缺乏，很多人仍未能「move on」。 相關報道： 宏福苑大火一年｜外傭 Maryan 回鄉結婚夢碎 愛侶兌現承諾辦婚禮 向遺照許諾「永不會忘記」 宏福苑大火一年｜工傷菲傭面臨身心後遺 恐情緒失控「寧收埋」 工權會稱追討賠償或需十年八載
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/DSCF9179-2-1024x683.jpeg" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033738im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DSCF9179-2-1024x683.jpeg?w=800&quality=75"></div>
+
+謝欣然憶述，去迷你倉整理遺物時，即使仍有煙塵，Maryan 大姐仍激動攬住妹妹的遺物，想尋索她的味道。
 
 工業傷亡權益會幹事謝欣然，繼今年初 到印尼家訪 後，十月到訪菲律賓，探訪殉職的 Maryan 家屬。Maryan 21 歲起赴中東工作，是名單親媽媽，11 歲兒子由其二姐照顧；父母於鄉下居住，父親今年初因患長期病、加上「白頭人送黑頭人」的刺激而離世。Maryan 的大姐及伴侶 Cristine 均在港工作，出發前，謝欣然與 Maryan 的大姐、僱主、伴侶製作紀念冊；她們亦準備大量零食、朱古力等託她帶給 Maryan 的兒子，裝滿整個行李箱。
 
-_謝欣然說，各人準備的零食共重逾 13 公斤，裝滿一個行李箱，兒子最喜歡熊仔餅，一看到後展露笑容。（鄧凱欣提供）_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033738im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261018-DSCF5278-1024x683.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/20261018-DSCF5278-1024x683.jpeg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-二姐 攬妹妹紀念冊痛哭
+謝欣然說，各人準備的零食共重逾 13 公斤，裝滿一個行李箱，兒子最喜歡熊仔餅，一看到後展露笑容。（鄧凱欣提供）
 
 謝欣然說，Maryan 的姐姐 W（化名）災後「揹起好多嘢」，負責照顧 Maryan 的兒子、跟進她的後事、處理捐款和賠償，承受很大壓力，亦未有時間處理自己情緒。紀念冊的封面寫上「In memory of Maryan」，W 看到後，淚水即奪眶而出，緊抱着紀念冊如緊抱妹妹，又哭着向謝欣然道歉「失禮晒」。
 
 謝說，兩人姊妹情深、常講電話，W 前一天才才與妹妹通話，無法相信她翌日在火災離世；兒子聞媽媽死訊亦大哭。當她提到當日火警鐘失效等，他們感難以置信，更有義工問她香港有否貪污。謝估計，他們或認為香港很文明、先進，沒料到會出現今次災難。
 
-_謝欣然說，W 看到紀念冊後淚水即奪眶而出，「喊到停唔到」，謝欣然亦很感觸，立即抱住她。（鄧凱欣提供）_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033738im_/https://thecollectivehk.com/wp-content/uploads/2026/11/maryan%E5%A7%90%E5%A7%90%E7%B7%8A%E6%8A%B1%E7%B4%80%E5%BF%B5%E5%86%8A-1024x683.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/maryan%E5%A7%90%E5%A7%90%E7%B7%8A%E6%8A%B1%E7%B4%80%E5%BF%B5%E5%86%8A-1024x683.jpeg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-兒子稱想做消防員
+謝欣然說，W 看到紀念冊後淚水即奪眶而出，「喊到停唔到」，謝欣然亦很感觸，立即抱住她。（鄧凱欣提供）
 
 家訪期間，謝欣然曾簡單訪問 W 和 Maryan 兒子，他說自己想做消防員救人，不怕辛苦。被問到與 Maryan 的關係時，兒子想了好一會，不懂怎回答。謝欣然說，Maryan 在兒子僅十個月大時便外出打工，至 2019 年短暫返鄉兩年、2021 年再赴香港。雖然無法得知他的想法，但她想起一般移工會面對的「留守兒童」問題，被留下的兒童或會對媽媽感憤怒、不解，至長大才理解媽媽對他的愛。
 
 謝說，原本可能待 Maryan 兒子長大後懂事、媽媽回鄉後多相處，彼此關係便會有所增進，可惜「Maryan 就冇呢個機會」，她哽咽，「往後嘅嘢只能靠囝囝自己幻想」。她感傷說，即使囝囝長大後能理解母親，但「佢永遠都冇辦法同媽媽講對唔住，Maryan 永遠都冇辦法聽返囝囝講我明白你」，成為難以接受的遺憾、亦是大家未必知道外傭要付的代價。她補充 Maryan 兒子的親戚都很疼惜他，他應能快樂成長，教育方面已有捐款無需擔心。
 
-_Maryan 兒子與堂兄弟姊妹在家與雞仔玩，謝欣然說，他看來玩得開心、與鄰居相處融洽，也暫時放心。（鄧凱欣提供）_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033738im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261018-DSCF5429-1024x683.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/20261018-DSCF5429-1024x683.jpeg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+Maryan 兒子與堂兄弟姊妹在家與雞仔玩，謝欣然說，他看來玩得開心、與鄰居相處融洽，也暫時放心。（鄧凱欣提供）
 
-_紀念冊裡載有 Maryan 在香港的愉快回憶，謝欣然笑說，Maryan 喜歡吃譚仔米線，但原來不喜歡吃 Jolibee。（鄧凱欣提供）_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/20261018-DSCF5447-1024x683.jpeg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-家人望知真相：只有公義才能帶來平靜
+紀念冊裡載有 Maryan 在香港的愉快回憶，謝欣然笑說，Maryan 喜歡吃譚仔米線，但原來不喜歡吃 Jolibee。（鄧凱欣提供）
 
 至於 Maryan 的姐姐 W，提及妹妹時也不禁落淚。她說，最掛念與妹妹講電話的時光，兩人會談及父母、兒子有否勤力讀書和食菜。W 形容，姐姐樂於助人、充滿愛，是家中經濟支柱，「要她幫忙，她永遠不會托手踭」。Maryan 曾於 2025 年中返鄉與兒子慶生，為家人租度假屋，到沙灘玩兩日一夜；原定 12 月再回鄉，可惜一切未能兌現。W 又說 Maryan 想快點儲錢，在兒子 2027 年小學畢業後回鄉陪伴他、不再出外打工；可惜她儲下多年的金器 被盜 ，家人也很傷心。Maryan 離世後，W 最擔心她兒子的教育和未來。
 
 W 說，最想香港人記住 Maryan 很疼惜僱主女兒 Hannah，在生命最後一刻都在照顧她，是一個充滿大愛的人。她亦希望對港人說，她很想知道真相、很想知道為什麼會發生這種事，認為只有公義才能為她帶來平靜。至於對未來的渴望，W 以泰加祿語「Magmahalan」（to love）來表達，說生命短暫、有太多不確定，「如果我哋愛一個人就要講出口，我哋要勇敢去愛」。
 
-_謝欣然說，製作紀念冊時找回 Maryan 年輕時在中東工作的照片，她穿吊帶裙、身體靠車，大家也打趣說「she was so hot」，「能夠搵得返呢啲相畀囝囝睇真係太好」。（鄧凱欣提供）_
+謝欣然說，製作紀念冊時找回 Maryan 年輕時在中東工作的照片，她穿吊帶裙、身體靠車，大家也打趣說「she was so hot」，「能夠搵得返呢啲相畀囝囝睇真係太好」。（鄧凱欣提供）
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/20261018-DSCF5453-1024x683.jpeg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-_Maryan 離世後，其姐姐曾製作 T 裇，印有 Maryan 的頭像及「You’ll always be in our hearts」」，全家一人一件。謝欣然說，當地文化與香港不同，菲律賓人很習慣表達愛意。相片是兒子今年慶生時拍下。（工權會提供）_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/IMG-20260316-WA0003.jpeg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-報告缺印尼、菲律賓語版本 工權會擬翻譯
+Maryan 離世後，其姐姐曾製作 T 裇，印有 Maryan 的頭像及「You’ll always be in our hearts」」，全家一人一件。謝欣然說，當地文化與香港不同，菲律賓人很習慣表達愛意。相片是兒子今年慶生時拍下。（工權會提供）
 
 謝欣然觀察，雖然當地有合作團體支援難屬，但相較香港有免費輔導、社會關懷氣氛等，外傭家屬的支援和資訊也較缺乏，更需人協助。她又指，哀悼有個過程，要先理解內心情緒，再思考如何面對、放下，但當支援不足，很多家屬也未能「move on」。工權會曾向勞工處反映，望將獨委會報告翻譯成印尼和菲律賓語，處方稱會考慮，但最終報告只有中文和英文版。謝說，工權會會將報告和重要新聞翻譯，強調真相對家屬來說很重要，「就算返唔到轉頭都好，起碼佢哋知屋企人發生咩事」。
 
@@ -3662,11 +3452,9 @@ _Maryan 離世後，其姐姐曾製作 T 裇，印有 Maryan 的頭像及「You�
 
 此外，她亦很想理解這些罹難外傭的故事，包括年幼子女的情緒。謝欣然嘆，移工要付出的代價不少，有很多遺憾和傷感是不為人知。作為香港人，因為這班移工而得益、釋放許多勞動力，她覺得自己有責任完整理解她們的故事：「因為佢哋真係為香港犧牲咗太多，甚至喺呢個意外入面，真係本咗條命咁去陪伴、嘗試去救佢哋嘅照顧對象⋯想盡量做一啲嘢，好想將佢哋嘅故事寫低，令到佢哋嘅犧牲唔好被遺忘」。
 
-_謝欣然於 11 月亦再赴印尼探望罹難者家屬，將遺物交給家屬。宏泰閣殉職印傭 Erawati 的僱主助她取回六袋遺物，包括兒子的畫作、每月匯款 3,000 元回家的支票，甚至有些泥土，原來外傭離鄉打工時，會帶同故鄉的泥隨行。印傭 Siti Khotimah 原承諾 為六年未見的 11 歲女兒送上手鏈做生日禮物，但遺物中未尋獲，謝欣然向警方查詢後得悉該條手鏈保存在警署做證物，調查完成後能取回。_
+<div align="center"><img src="http://web.archive.org/web/20261208033738im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DSCF9278-2-1024x683.jpeg"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/DSCF9278-2-1024x683.jpeg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
-
-勞工處：已向兩個案發補償評估證明書
+謝欣然於 11 月亦再赴印尼探望罹難者家屬，將遺物交給家屬。宏泰閣殉職印傭 Erawati 的僱主助她取回六袋遺物，包括兒子的畫作、每月匯款 3,000 元回家的支票，甚至有些泥土，原來外傭離鄉打工時，會帶同故鄉的泥隨行。印傭 Siti Khotimah 原承諾 為六年未見的 11 歲女兒送上手鏈做生日禮物，但遺物中未尋獲，謝欣然向警方查詢後得悉該條手鏈保存在警署做證物，調查完成後能取回。
 
 罹難外傭可獲逾 50 萬的勞工保險法定補償。謝欣然解釋，家屬須經外交部、領事館等協助證明家屬關係，再由死者代表進行宣誓，由勞工處發出補償評估證明書，不過實際所需時間難以估計。
 
@@ -3676,15 +3464,19 @@ _謝欣然於 11 月亦再赴印尼探望罹難者家屬，將遺物交給家屬
 
 印尼駐港總領事館則指，九宗個案中，有兩宗個案已呈交香港當局，其中一宗已成功處理、及由有關當局向死者指定代表直接發放，另一個案則尚待補充相關文件。其餘七宗個案則正進行「海牙認證簽發」（apostille issuance）程序，預計相關文件可於近日（in the coming days）備妥並呈交。領事館指，印尼政府正提供不同措施協助加快索償過程，包括直接與家屬接觸，並協助提供、驗證及公證規定所須文件。
 
-_勞工處指收到十宗相關外傭死亡呈報個案，至今就其中兩宗個案發出補償評估證明書，涉款約 103 萬元。（資料相片）_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033738im_/https://thecollectivehk.com/wp-content/uploads/2026/11/Collective_20261115_Taipo-Fire_No-Face_Final-Edited-4-1024x683.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/Collective_20261115_Taipo-Fire_No-Face_Final-Edited-4-1024x683.jpeg" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+勞工處指收到十宗相關外傭死亡呈報個案，至今就其中兩宗個案發出補償評估證明書，涉款約 103 萬元。（資料相片）
+
+相關報道： 宏福苑大火一年｜好友葬火海 倖存外傭理大做話劇悼亡者 遇「不可預計因素」取消 宏福苑火災｜工權會訪遺屬 記罹難外傭故事：想佢哋每個人嘅名、故事出現返
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033738im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=70"></div>
+
+標籤：宏福苑、宏福苑大火一年、工權會
 
 
 ---
@@ -3858,13 +3650,61 @@ Apple 知道，在搬新屋、安定下來前，會繼續創作有關宏福苑�
 
 
 ---
+### 蔡天鳳案．第44日｜鄺港智曾向警表示願做「特赦證人」指證鄺球　要求豁免起訴
+
+*2026-11-24 11:25｜更新：2026-11-24 19:59｜集誌社記者*
+
+28 歲女模特兒、譚仔米線創辦人的媳婦蔡天鳳 2023 年遭殺害並碎屍，她的前夫鄺港智、前家翁鄺球及前大伯鄺港傑被控謀殺及阻止合法埋葬屍體罪。審訊踏入第 44 日，鄺港智第四日出庭作供，承認曾向警方表示願錄口供、做「特赦證人」指證父親鄺球，惟對方最終拒絕豁免起訴。他又指錄該份口供時獲警方「指導」，字眼被修改，「（警方）話幫到控方就 ok」，形容自己受騙。 相關報道： 蔡天鳳案．第43日｜鄺港傑一方質疑虛構證供「一路講一路作」 鄺港智否認
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034927im_/https://thecollectivehk.com/wp-content/uploads/2026/09/defendants-1024x431.jpg?w=800&quality=75"></div>
+
+代表鄺球的大律師戴偉奧盤問，向鄺港智指出譚家多年來給予蔡天鳳約 8000 萬元、包括每月約 20 萬元生活費，而部分金錢用於蔡和鄺的子女，鄺港智指自己都有付錢予蔡，「冇咁樣計㗎喎」。戴問及案發日的駕駛路線，鄺港智即稱昨日被另一名大律師 Trevor Beel 盤問時，已指「答唔到呢個問題」，戴多次追問下，鄺重申不清楚、沒留意行車路線，「經邊條路點樣去，我真係答唔到你」。
+
+戴又指鄺港傑當日 3 時才致電鄺母，鄺港智指可能透過微信或 WhatsApp 致電而未有記錄，又稱不知母親未有接電話，以為兄長「會搞掂」安排鄺母接女兒放學，指在車上「冇留意」到鄺港傑與母親的聯絡情況。
+
+曾向警方表示願做證人指證父親 要求豁免起訴
+
+戴指出當他們到達大尾督時蔡天鳳已死亡，鄺球上車後檢查蔡的呼吸，真相是鄺港智逃避責任、怪罪他人，鄺港一律指不同意。戴再問鄺港智是否在 2024 年寫信予警方，指如果可以豁免起訴、他可以錄取口供？鄺港智稱「錯」，但確認有寫信予警方，但指「冇同佢講話錄份口供」，只是要求跟警方會面「講返真相」。鄺港智又指「我同佢講話我願意去指證我爸爸，跟住佢哋話要返去考慮下先咁樣」。
+
+戴追問他是否要求豁免起訴？鄺港智承認要求做「特赦嘅證人」，戴再指他是要求警方豁免起訴，鄺指據自己理解，「做證人就唔起訴你㗎啦」，重申自己「係想講返真相」願意指證父親。戴偉奧指警方拒絕要求，鄺港智指對方最初表示要考慮，「係去到最後尾，佢呃我去落口供」，指最初以為是「無損權益口供」、故最終反對該份口供呈堂。鄺港智承認，自己同意錄取證人口供是因向控方申請豁免起訴，但對方拒絕。戴偉奧指他去信鄺球是出於對錯誤地指控父親而感到內疚，鄺港智不同意。
+
+鄺港智一方反對口供呈堂 鄺球一方就內容盤問
+
+該份口供在 2026 年錄取。被問到在口供有否說出真相，鄺港智稱「口講就有」，但警方「寫落去」時作出很多改動，如搞亂「死同暈呢啲字眼」、亦略去他所說的內容，「根本都唔係我所表達嘅嘢嚟」，但最後仍有簽署核實口供，稱「佢（警方）叫我點做就點做」。他確認警員沒對他施加暴力、亦無作出威脅，又指他最初拒絕對方要求錄取「無損權益口供」，其後答應「以為係同一樣嘢，佢都係同我講話一樣㗎」。
+
+追問下，鄺港智確認有關口供由自己所寫，但重申「係傾掂咗先寫」、「好似佢指導咁樣」，又指「每一句佢都話唔係你鍾意寫咩就寫咩，咁我當時就配合佢」。戴偉奧引述該份證供，僅提及案發日他與兄長入大埔找父親、亦沒提及大尾督停車場，「不太準確」，鄺港智確認，重申警方略去很多他所說的內容，而自己「順住佢哋」。戴續引述，口供中他提到父親上車、與蔡天鳳爭執並令她昏迷，鄺港智確認但指「呢度都 skip 咗好多嘢」。
+
+戴追問他是否見或聽到父親與蔡爭執？鄺港智稱「見到唔㗎」承認是自己估計猜測，戴指他稱鄺球令蔡天鳳昏迷亦是猜測，鄺港智否認，又指警方更改其字眼，他原指出蔡已死亡遭警質疑他並非醫生，遂改稱昏迷，又指證供沒提及他和兄長下車，是警員要求並稱「無謂嘢唔駛寫咁多㗎」。戴指證供在同一段提及「阿爸叫阿哥拎個箱過來，擺喺間屋隔離」，鄺港智即稱「咁你明點解會斷咗咁多啦中間」。
+
+鄺港智重申自己有提及在停車場見面，但警方「唔畀我寫低吖嘛」，又否認捏造故事指控鄺球殺害蔡，反問「你有冇見過一個謀殺 statement 正常嘅係得幾行字嘅？」。戴再追問他在口供中稱，入屋後知悉膠箱內是蔡天鳳，意味他此前不知蔡已死亡？鄺港智否認，指口供內容與自己供述事實不符，形容「口供基本上係，作咁嘅意思囉，我都唔係咁講」。
+
+戴偉奧繼續讀出鄺港智的口供，提及「我發現他是昏迷的狀態，然後我詢問我爸什麼回事，然後我就離開了」，鄺港智確認由他所寫。戴指出鄺在錄取口供後，在 2026 年 3 月寫信給鄺球，提及他跟警察錄取了有「誤導成份」的口供，「他講咩我寫咩，到時我會在庭上講返」。
+
+戴偉奧兩度問鄺港智，為何不告訴鄺球，自己會到法庭交代鄺球如何謀殺蔡天鳳？鄺港智兩次「聽錯」問題，以為戴指他殺害蔡，故稱「因唔係事實呀嘛」、「呢個就冇發生過呀嘛」，之後強調是指自己並無殺害蔡天鳳。被問為何不直接跟父親指，會在庭上指控他殺害蔡，鄺港智稱「佢都知㗎啦，我唔駛寫得咁詳細」；戴指真正原因，是他企圖誤導父親、誤會他將於庭上講真相，鄺港智不同意，亦否認殺害蔡天鳳。
+
+戴偉奧之後問到鄺港智曾犯盜竊罪，認罪求情時提到犯案是因為要支援兄長讀大學，鄺港智稱「唔記得」；戴再指出他並無支援兄長讀大學，鄺港智稱「有份比過」，但不記得實際金額。戴偉奧亦指出求情信提到他在內地營商後，已向每名受害人賠償，但事實是由父親償還款項。
+
+戴偉奧亦指出鄺球從不曾表示要取消授權、鄺港智是捏造證供，鄺港智否認，又指記得鄺球曾提出三至五次。鄺港傑同意無人計劃殺害蔡天鳳，否認他在車上殺害蔡、之後鄺港傑致電鄺球求助、鄺球之後在村屋處理屍體。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034927im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+
+標籤：蔡天鳳案、鄺港傑、鄺港智、鄺球
+
+
+---
 ### 蔡天鳳案．第44日｜鄺港智否認「掂過」涉案鎚仔　稱檢獲其 DNA「匪夷所思」
 
-*2026-11-24 13:25*
+*2026-11-24 13:25｜更新：2026-11-24 19:57｜集誌社記者*
+
+28 歲女模特兒、譚仔米線創辦人的媳婦蔡天鳳 2023 年遭殺害並碎屍，她的前夫鄺港智、前家翁鄺球及前大伯鄺港傑被控謀殺及阻止合法埋葬屍體罪。鄺港智第四日出庭作供，主控郭莎樂展開盤問。他再度否認曾接觸涉案鎚仔，稱在其上檢獲其 DNA 「匪夷所思」，又強調鎚上沒有蔡天鳳的血。 相關報道： 蔡天鳳案．第44日｜鄺港智曾向警表示願做「特赦證人」指證鄺球 要求豁免起訴
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208042029im_/https://thecollectivehk.com/wp-content/uploads/2026/09/defendants-1024x431.jpg?w=800&quality=75"></div>
 
 主控郭莎樂盤問下，鄺港智確認直至案發日之前，鄺球和蔡天鳳最後一次見面是在加多利山單位因發燒事件起爭執，他亦同意之後鄺球生日、農曆新年見孫兒的事情，令兩人關係越趨惡劣。鄺港智供稱他們在案發日接載蔡到大尾督見鄺球，郭問到他們其中一人留在車上、以防情況變壞不是較為合理？鄺港智同意二人或談及探望孫兒、授權書和出售單位等問題，指「兩個都唔順對方」，但自己因想食煙故下車、打算食完煙便返轉頭。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/defendants-1024x431.jpg" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
 郭莎樂形容他供自己下車，便無需解釋鄺球如何與蔡起爭執、以至殺害她，是很「方便」的做法，鄺強調自己真的下了車；又指返回車時未有看見鄺球持有武器，形容他殺害蔡後神情「呆滯」，但沒有說自己殺害了蔡、而是要求返回村屋。鄺港智指自己返回私家車後，亦「冇見到」任何武器。
 
@@ -3882,8 +3722,6 @@ Apple 知道，在搬新屋、安定下來前，會繼續創作有關宏福苑�
 
 郭再指鄺港智無法解釋鎚仔為何有其 DNA，並指出一連串巧合，包括鄺港傑剛巧叫他一起接長女放學；鄺球剛巧為他買入新電話卡、又租了凱旋門單位並將鎖匙交給他；他剛巧因健身而帶了乾淨衣服，鄺港智一一確認。
 
-指蔡在盜竊案中曾幫忙「睇水」
-
 郭莎樂之後指出，鄺港智當日根本無需與蔡天鳳一起到大尾督，實際上他應自行到學校接女兒放學，尤其當知鄺港傑未能聯絡到鄺母；真實是當車輛駛經科學園時，他已襲擊蔡天鳳致其昏迷或死亡，鄺港智不同意，指當時他獲悉鄺港傑會負責聯絡母親接女兒，他及後才知道無法聯絡上。
 
 鄺港智早前供稱，蔡天鳳在他干犯盜竊案時有份參與，郭今追問詳情，鄺港智稱她曾幫忙「睇水」、又試過在電話與受害人打字「傾偈」，鄺港智又指因涉及六名受害人，已不記得相關詳情。
@@ -3896,7 +3734,9 @@ Apple 知道，在搬新屋、安定下來前，會繼續創作有關宏福苑�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208042029im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+
+標籤：蔡天鳳案、鄺港傑、鄺港智、鄺球
 
 
 ---
@@ -4000,7 +3840,7 @@ Phyllis 提起收購仍有不忿：「你（政府）只有用強權去做呢件
 
 如果沒有發生火災，「我哋𠵱家應該 very good 啦，開開心心同爹哋媽咪周圍玩、食嘢，過返佢哋安享晚年嘅生活。」蘇先生的八旬父母，在大火中罹難。回望這一年，他嘆人生被改寫，每天都被推着前行。 中秋節前數天，蘇生蘇太從過渡性房屋搬到位於大埔的居所，窗外望到宏福苑，「好似感覺就算返唔到入去，我都近咗先啦」。對父母和家園的思念未減，只盼學習帶住傷痕呼吸，為父母取回公道，「因為我父母已經發唔到聲，唯一可以發聲嘅就係我，我希望可以代佢哋攞返個公道、代佢哋發聲。」
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034328im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261115yik-YIK_8820_1a-1024x707.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="http://web.archive.org/web/20261208034328im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261115yik-YIK_8820_1a-1024x707.jpeg"></div>
 
 父母同葬於和合石，蘇生思念時便會駕車來探望，細心地清掃、整理。
 
@@ -4032,6 +3872,8 @@ Phyllis 提起收購仍有不忿：「你（政府）只有用強權去做呢件
 
 蘇太說，很感恩這年不少街坊如家人一樣，互相扶持。上樓後，有街坊畫下一幅畫送給他們，上有蘇生父母鍾愛的陶瓷龜。
 
+<div align="center"><img src="http://web.archive.org/web/20261208034328im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261115yik-YIK_8700_1a-1024x682.jpeg"></div>
+
 新居的間隔、佈置與宏志閣不同，但「起碼有返一張沙發」、「叫做似返個家先」。蘇生閒時會望出窗外，「好似感覺就算返唔到入去，我都近咗先啦」。但他強調，家還是在宏福苑，「個人唔喺度，心都喺度」。
 
 災後已一直堅持原址重建、以維持與父母連繫，但最終在立法收購壓力下，無奈出售業權。「呢一年我覺得佢哋做得最出色嘅，就係收我哋嘅業權」，蘇生說來仍有不忿。「消化唔到（不忿）㗎某程度上」，蘇生曾在簽買賣合約時，要求列明將來不會賣地建屋、一旦賣地要如何補償居民，但對方堅稱條款不能更改。「咁呢啲係以情行先咩？我完全體會唔到囉」。
@@ -4041,8 +3883,6 @@ Phyllis 提起收購仍有不忿：「你（政府）只有用強權去做呢件
 <div align="center"><img src="http://web.archive.org/web/20261208034328im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261115yik-YIK_8723_1a-1024x672.jpeg"></div>
 
 過去一年，蘇生失眠、記性變差，常睡到半夜醒來，滿腦都是父母、待辦事項和對未來擔憂，之後再睡不着。每逢大時大節，他會特別記掛父母，吃飯飲湯，又會想起「我再飲唔到媽媽嘅湯水」。思念時，他會到和合石探望父母，又會在家庭群組發出問候。回憶不盡是苦澀，前不久，他夢到父母開心地跟他說：「我哋去坐郵輪」，「我覺得佢哋都放心咗我囉」。
-
-<div align="center"><img src="http://web.archive.org/web/20261208034328im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261115yik-YIK_8794_1a-1024x685.jpeg" alt="父母同葬於和合石，蘇生思念時便會駕車來探望，細心地清掃、整理。"></div>
 
 這年來，蘇生說太太覺得他「硬淨」了，由以前許多事情都「是但」，到現在選擇企硬、不妥協。「為父母一定啦，因為係人命嚟㗎嘛，點可以妥協？」他語氣堅定。他不諱言壓力是大的，「其實有時都想，不如由得佢啦」，他苦笑，「但係好似第時如果我見到我父母，我交代唔到」。「你個衰仔，我哋咁慘，你唔幫我哋出聲？」，他半笑着模仿起父母的聲線，「𠵱家得我出到聲」，他語氣漸變凝重。
 
@@ -4098,6 +3938,8 @@ Phyllis 提起收購仍有不忿：「你（政府）只有用強權去做呢件
 
 題外話：朱家很希望社會對大火一周年的悼念沒有顧忌，希望他們的心願能實現。無奈，愈近一周年，愈多悼念活動被「不可抗力」地取消或改動，我也知道有電視台不容許記者訪問災民做周年報道，又有電視台把家屬訪問抽起，不同的傳媒也可能面對不同的壓力。希望前線的記者不要心灰，至少你們努力過，也希望中層高層管理層能盡力撐高天花板，為新聞自由留一絲空間。
 
+<div align="center"><img src="http://web.archive.org/web/20261208035929im_/https://thecollectivehk.com/wp-content/uploads/2026/11/chu-2-819x1024.jpg"></div>
+
 相關報道： 影像記錄｜宏福苑大火一年 父親的印記 宏福苑大火一年｜上樓見亡父骸骨自責 重繪父親印記 問責是為了別讓瓦礫尋親痛再現
 
 ---
@@ -4112,11 +3954,13 @@ Phyllis 提起收購仍有不忿：「你（政府）只有用強權去做呢件
 ---
 ### 宏福苑大火一年｜葉家駒：災民如螻蟻、被逼上梁山　帶著傷痛前行尋公義
 
-*2026-11-24 01:00*
+*2026-11-24 01:00｜更新：2026-11-24 10:08｜集誌社記者*
 
-_葉家駒說，每次探太太都會買來毋忘我、紫邊玫瑰、白玫瑰，是太太最愛的顏色和花種。這天沒有白玫瑰，便改為買香檳玫瑰。_
+「好喇老婆我走喇，我得閒再嚟睇你。」在太太生前愛光顧的街市花檔買花，再登上由大埔往東涌的巴士、轉乘纜車，抵達寶蓮寺。插花、上香，再靜靜望着亡妻白瑞蓮的牌位，默想要對她說的話，是葉家駒過去一年的日常。 昔日與妻相伴逾 40 載，現時只有自己一人的生活，葉家駒始終未能適應；不滿當局未有誠懇道歉、亦未有真正的公義，他至今也未能釋懷。到底何時才能真正放下，他沒有答案、亦沒設限期。這年來成為聽證會涉事方、頻頻受訪，葉家駒說，還太太一個公道是他對太太的承諾、亦成為他的信念，支撐他繼續攜着傷痛前行。 相關報道： 宏福苑大火一年｜思念雙親 遺屬蘇生預以十年計爭公義 盼官方立碑悼念 「佢哋太太太冤枉」 宏福苑大火一年｜以遺屬之名助人且療傷 感母愛不滅 羅曉琪嘆公義未彰顯
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/LMH_0407-1024x683.jpeg" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034923im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/LMH_0407.jpeg?w=800&quality=75"></div>
+
+葉家駒說，每次探太太都會買來毋忘我、紫邊玫瑰、白玫瑰，是太太最愛的顏色和花種。這天沒有白玫瑰，便改為買香檳玫瑰。
 
 嘲多人「關心、保護」 刻意淡化無法抹殺事實
 
@@ -4124,85 +3968,63 @@ _葉家駒說，每次探太太都會買來毋忘我、紫邊玫瑰、白玫瑰�
 
 「我相信香港係有法治，我係站喺一個香港市民同死難者家屬（的立場）、身為一個百分百受害者，我對於一啲措施或者運作表示不滿，我相信法律係容許嘅。」
 
-_不愛繁文縟節的葉太今年初進行海葬，但在寶蓮寺有一個牌位。葉家駒過去一年每個月至少兩次來寶蓮寺探望太太，換花、上香，臨行前說：「好喇老婆我走喇，我得閒再嚟睇你。」_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034923im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/LMH_0756.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/LMH_0756-1024x683.jpeg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
-
-仍自責未及早叫太太逃生
+不愛繁文縟節的葉太今年初進行海葬，但在寶蓮寺有一個牌位。葉家駒過去一年每個月至少兩次來寶蓮寺探望太太，換花、上香，臨行前說：「好喇老婆我走喇，我得閒再嚟睇你。」
 
 受訪只為說出自己的感受。大火初期，葉家駒無法接受妻子突然離去，生活一片混沌，不停回想火災當日情景、迷糊之間便睡着。他保留了太太的電話號碼，透過訊息訴說近況，「我覺得佢未係離開，嗰個感覺係佢會見到」。隨時間過去，回想的頻率少了，但有時在街走着，看見別人一家大細很開心、齊齊整整，「我都會企喺度戇居居咁⋯即係覺得好似有啲嘢少咗」。
 
 無法消解的還有自責的情緒。大火當天，葉太最先聞到燶味，着葉家駒落樓查看，他發現火勢猛烈後致電太太，惟她拍門提醒鄰居後未及逃生。「如果我能夠早一兩分鐘打電話叫佢走，咁係咪會好好多呢？而家我都仲有咁嘅諗法，我都覺得，嗰一刻我係咪猶豫咗、遲咗呢？⋯但係呢個世界冇如果。」
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/%E4%BB%A5%E5%BE%80%E8%91%89%E5%A4%AA%E4%B8%8D%E5%96%9C%E6%AD%A1%E4%B8%8A%E9%8F%A1%EF%BC%8C%E8%91%89%E5%AE%B6%E9%A7%92%E5%BE%88%E5%B0%91%E6%8B%8D%E6%94%9D%E5%A5%B9%EF%BC%8C%E4%BD%86%E9%80%99%E5%B9%B4%E5%9B%9E%E7%9C%8B%E8%88%8A%E7%85%A7%EF%BC%8C%E6%89%8D%E7%99%BC%E7%8F%BE%E8%91%89%E5%A4%AA%E5%BE%88%E5%A4%9A%E6%99%82%E3%80%8C%E9%9D%9C%E9%9D%9C%E9%9B%9E%E5%96%BA%E5%81%B4%E9%82%8A%E3%80%8D%E6%8B%8D%E8%87%AA%E5%B7%B1%EF%BC%8C%E3%80%8C%E6%88%90%E5%80%8B%E5%82%BB%E4%BD%AC%E5%92%81%E3%80%8D%E3%80%82%E8%91%89%E7%94%9F%E6%9C%89%E9%BB%9E%E6%84%9F%E8%A7%B8%E8%AA%AA%EF%BC%8C%E5%8E%9F%E4%BE%86%E5%9C%A8%E4%BB%96%E4%B8%8D%E5%9C%A8%E6%84%8F%E6%99%82%EF%BC%8C%E5%A4%AA%E5%A4%AA%E4%B8%80%E7%9B%B4%E6%9A%97%E4%B8%AD%E9%97%9C%E6%B3%A8%E4%BB%96%E3%80%82.jpeg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
-
-_以往葉太不喜歡上鏡，葉家駒很少拍攝她，但這年回看舊照，才發現葉太很多時「靜靜雞喺側邊」拍自己，「成個傻佬咁」。葉生有點感觸說，原來在他不在意時，太太一直暗中關注他。（受訪者提供相片）_
-
-想念妻子的陪伴 重新適應一人生活
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034923im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/%E4%BB%A5%E5%BE%80%E8%91%89%E5%A4%AA%E4%B8%8D%E5%96%9C%E6%AD%A1%E4%B8%8A%E9%8F%A1%EF%BC%8C%E8%91%89%E5%AE%B6%E9%A7%92%E5%BE%88%E5%B0%91%E6%8B%8D%E6%94%9D%E5%A5%B9%EF%BC%8C%E4%BD%86%E9%80%99%E5%B9%B4%E5%9B%9E%E7%9C%8B%E8%88%8A%E7%85%A7%EF%BC%8C%E6%89%8D%E7%99%BC%E7%8F%BE%E8%91%89%E5%A4%AA%E5%BE%88%E5%A4%9A%E6%99%82%E3%80%8C%E9%9D%9C%E9%9D%9C%E9%9B%9E%E5%96%BA%E5%81%B4%E9%82%8A%E3%80%8D%E6%8B%8D%E8%87%AA%E5%B7%B1%EF%BC%8C%E3%80%8C%E6%88%90%E5%80%8B%E5%82%BB%E4%BD%AC%E5%92%81%E3%80%8D%E3%80%82%E8%91%89%E7%94%9F%E6%9C%89%E9%BB%9E%E6%84%9F%E8%A7%B8%E8%AA%AA%EF%BC%8C%E5%8E%9F%E4%BE%86%E5%9C%A8%E4%BB%96%E4%B8%8D%E5%9C%A8%E6%84%8F%E6%99%82%EF%BC%8C%E5%A4%AA%E5%A4%AA%E4%B8%80%E7%9B%B4%E6%9A%97%E4%B8%AD%E9%97%9C%E6%B3%A8%E4%BB%96%E3%80%82.jpeg?w=800&quality=75" alt="以往葉太不喜歡上鏡，葉家駒很少拍攝她，但這年回看舊照，才發現葉太很多時「靜靜雞喺側邊」拍自己，「成個傻佬咁」。葉生有點感觸說，原來在他不在意時，太太一直暗中關注他。（受訪者提供相片）"></div><p align="center"><em>以往葉太不喜歡上鏡，葉家駒很少拍攝她，但這年回看舊照，才發現葉太很多時「靜靜雞喺側邊」拍自己，「成個傻佬咁」。葉生有點感觸說，原來在他不在意時，太太一直暗中關注他。（受訪者提供相片）</em></p>
 
 災後葉家駒與次子一家暫住長子家中，但各人外出上班上學後，時間還是要獨自消磨。以往做任何事都與太太一起、「邊度都會一齊去」，現在只餘自己一個，凡事都要重新適應。像從前膳食都由太太安排，但如今要獨自去餐廳吃飯；兩人昔日常一起煲劇，但這年無人相伴，他電視也沒看過，只是滑手機消磨時間。
 
 他連帶自己的興趣也無意繼續。從前葉家駒愛與太太外出攝影，一出去就差不多一整天，兩個人有說有笑。大火後，他試過拿相機重回舊地，卻失去了興致，「某一個 moment 我會突然間發覺，哎呀，原來得我一個，我隔離冇人。見到某啲景或者某啲角度想講，但原來冇人回應我⋯覺得好似冇乜意思。」
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/%E8%91%89%E5%AE%B6%E9%A7%92-2010-%E5%B9%B4%E6%8D%B7%E5%85%8B%E6%97%85%E8%A1%8C%E7%82%BA%E5%A4%AA%E5%A4%AA%E6%8B%8D%E4%B8%8B%E7%9A%84%E7%85%A7%E7%89%87%E3%80%82%E4%BB%A5%E5%BE%80%E5%A4%AA%E5%A4%AA%E5%B8%B8%E7%AC%91%E8%91%89%E7%94%9F%E6%8B%8D%E5%BE%97%E4%B8%8D%E5%A5%BD%E3%80%81%E4%B8%8D%E6%87%82%E6%8B%8D%E7%85%A7%EF%BC%8C%E3%80%8C%E8%80%8C%E5%AE%B6%E5%B7%B2%E7%B6%93%E5%86%87%E4%BA%BA%E8%A9%B1%E6%88%91%E5%94%94%E8%AD%98%E5%BD%B1%E7%9B%B8%E2%8B%AF%E4%BD%86%E5%85%B6%E5%AF%A6%E6%88%91%E8%80%8C%E5%AE%B6%E5%A5%BD%E6%83%B3%E8%81%BD%E5%88%B0%E3%80%8D%EF%BC%8C%E4%BB%96%E5%98%86%E3%80%82-1024x628.jpeg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
-
-_葉家駒 2010 年捷克旅行為太太拍下的照片。以往太太常笑葉生拍得不好、不懂拍照，「而家已經冇人話我唔識影相⋯但其實我而家好想聽到」，他嘆。（受訪者提供相片）_
-
-歷聽證會感憤怒 如引掣隨時燒
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034923im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/%E8%91%89%E5%AE%B6%E9%A7%92-2010-%E5%B9%B4%E6%8D%B7%E5%85%8B%E6%97%85%E8%A1%8C%E7%82%BA%E5%A4%AA%E5%A4%AA%E6%8B%8D%E4%B8%8B%E7%9A%84%E7%85%A7%E7%89%87%E3%80%82%E4%BB%A5%E5%BE%80%E5%A4%AA%E5%A4%AA%E5%B8%B8%E7%AC%91%E8%91%89%E7%94%9F%E6%8B%8D%E5%BE%97%E4%B8%8D%E5%A5%BD%E3%80%81%E4%B8%8D%E6%87%82%E6%8B%8D%E7%85%A7%EF%BC%8C%E3%80%8C%E8%80%8C%E5%AE%B6%E5%B7%B2%E7%B6%93%E5%86%87%E4%BA%BA%E8%A9%B1%E6%88%91%E5%94%94%E8%AD%98%E5%BD%B1%E7%9B%B8%E2%8B%AF%E4%BD%86%E5%85%B6%E5%AF%A6%E6%88%91%E8%80%8C%E5%AE%B6%E5%A5%BD%E6%83%B3%E8%81%BD%E5%88%B0%E3%80%8D%EF%BC%8C%E4%BB%96%E5%98%86%E3%80%82.jpeg?w=800&quality=75" alt="葉家駒 2010 年捷克旅行為太太拍下的照片。以往太太常笑葉生拍得不好、不懂拍照，「而家已經冇人話我唔識影相⋯但其實我而家好想聽到」，他嘆。（受訪者提供相片）"></div><p align="center"><em>葉家駒 2010 年捷克旅行為太太拍下的照片。以往太太常笑葉生拍得不好、不懂拍照，「而家已經冇人話我唔識影相⋯但其實我而家好想聽到」，他嘆。（受訪者提供相片）</em></p>
 
 佔據他心神的，還有聽證會。過去一年，葉家駒以涉事方身分參與，每天都到場旁聽。會上披露各部門不作為、居民多次投訴無果，教他憤怒，每日返家也全副心神放在查看相關文件、謄本、條例上，「好似呢個就係我唯一可以做、或者我唯一應該做嘅嘢」。他形容，當時有如一個高度運作、已屆臨界點的引掣，「如果再唔停可能個 engine 會燒」，很多晚，官員作供的神態佔據他腦海，致他無法入睡。
 
 不過，去到聽證會中段，葉家駒發現這份憤怒漸將自己推向極端、甚至凌駕了理智。察覺這樣有損身心健康，他慢慢調整，不再只着眼於聽證會，多了外出走走、與人接觸。憤怒猶在，只是變得更冷靜、理智：「我知道我仲有好長嘅路要走。」
 
-_葉家駒每天到聽證會旁聽，曾經歷極端憤怒，又說官員作供的神態佔據他腦海令他無法入睡。（資料相片）_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/06/9-1024x781.jpeg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-交律師跟進調查報告 尋公義不設時限
+葉家駒每天到聽證會旁聽，曾經歷極端憤怒，又說官員作供的神態佔據他腦海令他無法入睡。（資料相片）
 
 調查報告十月底公布，葉家駒質疑政府誠意欠奉、道歉「純粹形式」，舉例委員會代表大狀曾稱四大部門有不可推卸的責任，報告卻僅指須負部分責任；又批評只有一個局長下台力度不夠，無信心改革能徹底解決問題。他亦認為，死者名單至今只載於控罪書和調查報告末頁，政府從未正式公布，反映當局沒尊重死者：「佢哋唔係一個數字，佢哋有名有姓，係應該畀人記住」。「你話叫我點樣放低？我點樣能夠放低？」
 
 報告公布後，葉家駒已交由律師團隊審視，再決定下一步怎樣做。他說，這不代表事件完結，甚至對遺屬來說，「而家先至係真正嘅開始」。觀乎南丫海難 13 年後才迎來死因研訊裁決，他說不會為自己設時限，「哪怕我哋就算等同南丫海難需要花咁長時間，我哋都會堅持不懈」，「我係唔會停止為我老婆攞返公道同交代」。
 
-_這年來，與兒子同住大埔的葉家駒不時會返回宏福苑附近，從不同角度拍下宏福苑的景色、又遙看自己已燒毀的家，「我最後嘅記憶嚟，如果佢真係拆咗，我就連呢個都冇埋」。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/LMH_0329-1024x683.jpeg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-受訪如「洗傷口」
+這年來，與兒子同住大埔的葉家駒不時會返回宏福苑附近，從不同角度拍下宏福苑的景色、又遙看自己已燒毀的家，「我最後嘅記憶嚟，如果佢真係拆咗，我就連呢個都冇埋」。
 
 這年來，葉家駒頻頻接受傳媒訪問，臨近火災一年更一口氣接下近 20 個。他形容，受訪就如心理治療，每次講完，內心也舒服一些。他引喪母的羅曉琪 Phyllis 所言，遺屬的傷痛有如很深的傷口，有人不想面對、嘗試掩蓋，但可能會令傷口發炎潰爛；而他們反覆受訪、不停述說，就是一個洗傷口的過程，「每一次洗傷口都痛嘅，但係你係需要清理、清潔呢個傷口，佢先有機會會癒合，總比你掩埋住佢、唔理佢嚟得好。」
 
 過去一年，他的經歷遠比過去 60 多年人生為多。兒孫漸長，原與太太已到「收成期」，可安享晚年，但卻「畀人揼入去個火爐裡面，再重新歷練一次」，亦成為鏡頭前最為人熟悉的面孔之一。葉家駒說是性格使然，「我自己切身嘅嘢，如果我自己都唔去爭取，邊個同我爭取呢？」但他也慨嘆，「我呢個硬淨係逼出嚟」，「如果你問我，我寧願唔要呢個硬淨，我寧願要好似以前咁，不問世事，平平淡淡咁過。」
 
-_葉家駒現時仍維持向太太電話發 WhatsApp 訊息的習慣，不過次數較以前減少。_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034923im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/LMH_0938.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/LMH_0938-1024x683.jpeg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-自言政治冷感被逼上梁山
+葉家駒現時仍維持向太太電話發 WhatsApp 訊息的習慣，不過次數較以前減少。
 
 葉家駒自言，以前政治冷感，只想安居樂業、不理政府政策，但宏福苑一事後有如「逼我上梁山」。由最初覺得政府應妥善處理，至長遠安置計劃發現當局原來「已經決定咗，就無論我哋感覺如何、或者我哋實際面對嘅困難如何，你都唔會去諗、亦都唔會去改」，是完全改變了他的價值觀、有很大的扭曲和衝擊。
 
 曾盼原址重建，但最終考慮到兒子有按揭要償還，無奈售出業權助他置業。他說災民就如螻蟻，無計可施，最多只能多拍下宏福苑、還有自己家現在的樣子，「呢個係我最後嘅記憶嚟，如果佢真係拆咗，我就連呢個都冇埋。」
 
-_葉太的牌位原本只有「先母葉門白瑞蓮夫人」，相片是由葉家駒所準備加上。他指，太太附近的牌位都是宏福苑街坊。_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034923im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/blur1.jpg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/blur1-1024x683.jpg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
-
-盼告訴妻「會繼續好好生活」
+葉太的牌位原本只有「先母葉門白瑞蓮夫人」，相片是由葉家駒所準備加上。他指，太太附近的牌位都是宏福苑街坊。
 
 一年過去，葉生說他完全沒有釋懷、也完全未放得低，「我係未放得低呢件事，未能放得低我老婆唔喺度呢個事實」。他明白人要往前行、恢復正常生活，但與此同時，他也要完成對太太的承諾：「我真係會不惜一切代價還佢一個公道。」傷痛仍在，他不會刻意放低，而是學習與之共存、再攜着它前行。
 
 最近一個多月，葉家駒開始嘗試畫畫。有次在網上看到人畫畫的影片，他想起自己小時候也喜歡畫公仔，只是與太太相識不久便擱下這興趣。從沒與太太一起做過，反令他有繼續的動力，有時興起，他就獨自一人在房間，專注地畫數小時，畫宏福苑這個家、畫遊樂場的毛毛蟲，那刻感覺可完全放空。不知能否作為今後紓解情緒、往前行的「突破點」，但他會嘗試：「我都要話畀我老婆聽，我係嘗試去繼續努力咁生活」。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/%E8%91%89%E5%AE%B6%E9%A7%92%E6%9C%80%E8%BF%91%E9%96%8B%E5%A7%8B%E4%BB%A5%E5%B9%B3%E6%9D%BF%E9%9B%BB%E8%85%A6%E7%95%AB%E7%95%AB%EF%BC%8C%E7%95%AB%E4%B8%8B%E5%AE%8F%E7%A6%8F%E8%8B%91%E5%92%8C%E6%AF%9B%E6%AF%9B%E8%9F%B2%E7%9A%84%E6%99%AF%E8%89%B2%E3%80%82-1-1024x722.jpeg" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
-
-_葉家駒最近開始以平板電腦畫畫，畫下宏福苑和毛毛蟲的景色。_
+相關報道： 宏福苑大火一年｜三兄弟童年回憶被毀 遙望宏福苑流淚 宏福苑大火一年｜拒賣業權成最後 13 戶 前管委患創傷後壓力症 與子拍宏福遇警阻稱「太敏感」 宏福苑大火一年｜三位患難相扶的街坊 七旬李太痛失準媳婦 憶何偉豪擦身而過 宏福苑報告｜街坊睇記招拭淚 不滿僅何永賢辭職 葉家駒指如「最低消費」唔收貨 宏福苑聽證會｜聽證 30日 遺屬怎樣看？ 葉家駒：政府陳詞近冷血 李國鴻：矛頭指宏業、鴻毅，部門卸膊
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034923im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=70"></div>
+
+標籤：宏福苑、宏福苑大火一年、葉家駒、葉白瑞蓮
 
 
 ---
@@ -4314,11 +4136,17 @@ _葉家駒最近開始以平板電腦畫畫，畫下宏福苑和毛毛蟲的景�
 
 另外，圍標集團亦向業主訛稱，他們的樓宇已經收到屋宇署發出的強制驗樓通知書，利用假象催促業主盡快展開維修工程及撥款；但事實上，屋宇署從未發出過相關通知書，鄧炳強說：「整個維修工程，事實上係圍標集團夾埋被滲透的法團成員同物管公司職員，係無中生有、自編自演嘅劇本，令到被人蒙在鼓裏嘅業主喺不知情情況下，同意進行一啲不必要的工程」。他指，法團純粹口頭稱有通知書，從未展示文件，「佢連做都費事做，剩係夾埋個口講」，其他業主不虞有詐，以為工程需緊急去馬。
 
+<div align="center"><img src="http://web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261123WellEngLtd_ICAC-06-1024x683.jpeg"></div>
+
 廉政公署執行處首長蔡樹強舉例指，其一個案是，一幢不足 50 年樓齡的舊樓，約 30 名住戶。工程約幾百萬元，顧問公司 2024 年僅以幾萬元中標，佔工程總額只約 1%，而業界建議應為 3-4%。蔡樹強表示，工程顧問用虧本價入場，其後以其他方法賺回，「呢啲方法可以係唔做嘢，所以無成本，亦可以係靠收取工程公司嘅回佣嚟補返」。
 
 另外，集團利用「幽靈標」和「豬仔標」操控招標結果。例如其中一個工程中，三個屬於這集團的投標者獲邀面試，其一投標者故意缺席，另一投標者明顯欠缺相關經驗和能力，最終令業主被迫揀選剩下的承建商。亦有顧問公司涉嫌在評分報告中，刻意隱瞞投標者的訴訟紀錄，令集團旗下的承建商獲更高評分，企圖影響業主決定。
 
+<div align="center"><img src="http://web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261123GlorySkyGroup_ICAC_B-20-1024x683.jpeg"></div>
+
 調查亦發現，有顧問公司的認可人士，懷疑在多份樓宇檢驗報告造假，多次宣稱在簽署報告的時間，其實並不在香港，更同時負責近 90 項工程。另有專業的人士在去世後，被冒簽工程檔案。
+
+<div align="center"><img src="http://web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261123GlorySkyGroup_ICAC-08-1024x683.jpeg"></div>
 
 廉政公署執行處首長蔡樹強表示，廉署在是次行動拘捕 20 人，涉及 3 間顧問公司、7 間承建商負責人、註冊檢驗人員和職員，及業主立案法團成員，部分人有黑社會背景。集團獲取 7 份大維修工程合約，總值約 1.3 億元，樓宇分佈在觀塘、黃大仙、深水埗、中西區、灣仔和東區。
 
@@ -4326,13 +4154,9 @@ _葉家駒最近開始以平板電腦畫畫，畫下宏福苑和毛毛蟲的景�
 
 該集團亦訛稱大廈收到驗樓令，但事實上屋宇署從沒發出過通知書。法團沒按法例規定，通知所有業主出席業主大會。開會時，法團成員亦聯同顧問公司，「落嘴頭」極力推薦某一心儀承建商，目的是企圖在政府推出樓宇維修最佳化措施前，「趕搭尾班車」推工程上馬。該顧問公司聘用的註冊檢驗人員，同時負責數十項工程，未有履行職責。
 
-<div align="center"><img src="http://web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DVS05054-1024x683.jpeg"></div>
-
 警務處副處長（行動）葉雲龍表示，警方在港島、東九龍、西九龍和新界南總區，就 5 宗顧問公司和承辦商製造虛假文書案件執法，拘捕 13 人，包括 12 男 1 女，年齡介乎 38 歲至 69 歲，當中包括董事和職員。這些案件涉及冒簽，被冒簽者包括 2 名已離世及 3 名不知情專業人士，專業資格包括認可人士、結構工程師及獲授權簽署人。
 
 競委會行政總裁畢仲明指，是次行動搜查了 9 個處所，包括 2 間顧問公司、3 間承建商辦公室，及涉案人士住所。該集團涉嫌在 7 幢大廈的維修招標中，企圖以圍標、合謀定價及交換敏感資料等反競爭行為，操控結果。工程合約總值約 5,000 萬元。
-
-<div align="center"><img src="http://web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/DVS05247-1024x683.jpeg"></div>
 
 畢仲明表示，今次行動鎖定一個「相當規模的圍標集團」，形容集團組織嚴密，行事非常隱蔽。骨幹成員會透過旗下承建商，向其他成員「吹雞」及「派功課」價格指示。過程中，骨幹成員不會現身，溝通時亦不會直接提及目標大廈名稱，僅用一系列暗號代替，令外人難察覺其真正目標。
 
@@ -4348,107 +4172,135 @@ _葉家駒最近開始以平板電腦畫畫，畫下宏福苑和毛毛蟲的景�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033928im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png?w=800&quality=75"></div>
 
 標籤：圍標
 
 
 ---
-### 宏福苑大火一年｜好友葬火海　倖存外傭理大做話劇悼亡者　遇「不可預計因素」取消
+### 蔡天鳳案．第43日｜鄺港傑一方質疑虛構證供「一路講一路作」　鄺港智否認
 
-*2026-11-22 00:41*
+*2026-11-23 11:05｜更新：2026-11-23 16:49｜集誌社記者*
 
-在大埔墟站旁一個公園，十幾名印傭趁休假為話劇排練。劇末曲響起，僥倖逃過宏福苑大火的 Yanny（化名）在同鄉懷抱中哭得不能自已。她想到家鄉的兩個孩子，假如一年前大火當日，她並非剛好落樓買叉燒，或許與十名罹難外傭同一下場。她的一位兒時好友，剛到宏福苑工作兩周，在大火中隕命。
+28 歲女模特兒、譚仔米線創辦人的媳婦蔡天鳳 2023 年遭殺害並碎屍，她的前夫鄺港智、前家翁鄺球及前大伯鄺港傑被控謀殺及阻止合法埋葬屍體罪。審訊踏入第 43 日，鄺港智第三日出庭作供。鄺港傑一方多次質疑鄺港智虛構證供，「一路講一路作」，而鄺港智一方早前呈堂由鄺港傑所寫的信件，反映鄺港智要「綵排」內容、令雙方「大話」一致，鄺港智全部否認。 鄺球一方之後盤問，再次問到鄺港智與蔡天鳳、譚方駿的關係，問到譚方駿喜歡男性抑或女性，鄺港智兩度稱「唔想答」，又指「好似引人食花生咁」，辯方追問下他指譚「鍾意男仔多啲」。審訊明日繼續，由鄺球一方盤問鄺港智。 相關報道： 蔡天鳳案．第42日｜鄺港智稱鄺球大尾督上車與蔡天鳳「傾偈」 折返見蔡頭部流血「冇反應」
 
-話劇原訂周日（22日）在理工大學演出，同時發佈倖存印傭互助同行中創作的詩歌、散文、畫作等，透過分享去紀念亡者，治療生者。惟演出前一日，主辦單位指活動因「不可預見因素」遭理大取消，需另覓日子舉行，校方回覆《集誌社》查詢表示「場地申請人已取消預訂」，未回應具體原因，亦未回應活動是否由校方取消。
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034329im_/https://thecollectivehk.com/wp-content/uploads/2026/09/defendants-1024x431.jpg?w=800&quality=75"></div>
 
-_上周日，倖存外傭在區內的戶外地方綵排話劃，準備本周日（22日）演出，但周六（21日）得悉活動遇「不可預計因素」取消。_
+代表鄺港傑的大律師 Trevor Beel 繼續盤問，提到鄺港智在 2015 年涉盜竊案被捕、之後潛逃內地，鄺港傑因此放棄在美國工作計劃和理想，回香港照顧家庭，鄺港智承認「佢係有擔起呢個責任」；Beel 問鄺港智是否同意兄長「將屋企放喺第一位、放喺佢個人需要之前」，鄺港智稱「因為呢件事係」，亦同意此後鄺港傑和蔡天鳳關係變得更密切。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/Collective_20261115_Taipo-Fire_No-Face_Final-Edited-4-1024x683.jpeg" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+鄺港智確認直至 2023 年，與蔡有持續的性關係，重申譚方駿「可能一直都知」、亦沒有提出反對。鄺港智早前供稱譚方駿提議與鄺港智、蔡三人一起同住，鄺港智盤問下指譚應是在 2015 年後提出，又說「我知佢有咁嘅心意」，但否認與譚有性關係。被問到「三人行」的關係，鄺港智形容「好似屋企人咁」；Beel 追問他與前妻有性關係、又與前妻現任丈夫同住，是否好奇怪，鄺港智重申「係 complicated」。
 
-見外傭抱行動不便長者逃生
+Beel 之後問鄺球與蔡天鳳關係，鄺港智同意鄺球自 2022 年中的爭執事件後，沒有住在加多利山單位、亦沒有再與蔡「坐低食飯」；他同意鄺球「縱孫」，而蔡天鳳會每晚在家陪伴小朋友睡覺、與鄺家其他人晚飯。鄺又指每星期最少有一、兩次跟蔡天鳳一起往接長女放學，又指女兒會因此而開心、而蔡亦清楚知悉。
 
-Yanny（化名）在宏盛閣工作，起火前不久，她剛好落樓買叉燒，回家時驚見宏昌閣起火，並逐漸蔓延。她立刻打電話通知其他外傭，但無人接聽，同時見另一外傭奮力抱着行動不便的長者逃出大樓。
+鄺港智確認案發當日，蔡在往接長女期間，提過下午約了朋友 Ada 下午茶，鄺港智形容二人朋友關係「係表面嗰隻」。Beel 指出蔡當日預訂了 3 時 40 分下午茶，並計劃帶來長女前往，鄺港智同意，又稱「冇留意」蔡沒有取消預訂。Beel 指當時距離農曆新年發生的事已有一個月，期間鄺港智與蔡已多次見面，因此他供稱車程上提及農曆新年事件是虛假，鄺港智稱「唔同意，因為佢成日講」。
 
-_Yanny 災後一周無法入眠，現時聽到警鐘聲，依然不由自主呆住。_
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034329im_/https://thecollectivehk.com/wp-content/uploads/2026/09/DVS03793-1-1024x683.jpeg?w=800&quality=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/Collective_20261115_Taipo-Fire_No-Face_Final-Edited-3-1024x683.jpeg" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+代表鄺港傑的 Trevor Beel 今盤問鄺港智。（資料相片）
 
-聽到警鐘聲 仍不由自主呆住
+鄺港智確認案發當日，蔡在往接長女期間，提過下午約了朋友 Ava 下午茶，鄺港智形容二人朋友關係「係表面嗰隻」。Beel 指出蔡當日預訂了 3 時 40 分下午茶，並計劃帶來長女前往，鄺港智同意，又稱「冇留意」蔡沒有取消預訂。Beel 指當時距離農曆新年發生的事已有一個月，期間鄺港智與蔡已多次見面，因此他供稱車程上提及農曆新年事件是虛假，鄺港智稱「唔同意，因為佢成日講」。
 
-一年後，Yanny 說起這些畫面仍然情緒激動。她災後一周無法入眠，接受了一個月心理輔導，僱主讓她去酒店休息，但她寧願用工作蓋過胡思亂想，至今她聽到警鐘聲，依然不由自主呆住。
+鄺港智供稱，向蔡天鳳提到鄺球指不如讓他見孫兒「唔會再配合」，Beel 問他如何理解是指不配合甚麼？鄺港智稱「所有嘢，包括賣樓、物業手續嘅嘢」，亦包括「細路仔啲嘢」如自己去見孫兒。鄺港智確認知悉父親簽署了授權書，在第二次簽妥後，是他將文件交予蔡天鳳，而蔡亦管有樓契。Beel 追問鄺球可如何不配合？鄺港智稱「唔知佢可以點樣，佢可以取消授權書，或者之後唔配合」；Beel 指鄺球從沒有這樣說過，鄺港智強調鄺球有提過，但忘記是在何時說過，亦確認鄺球沒向鄺港傑提及可取消授權書。
 
-_Yanny 和其他倖存外傭，以書寫等方法舒緩不安的情緒。_
+Beel 指出鄺港智供稱鄺球提出的「威脅」全屬虛假，鄺港智連聲稱「唔同意」。Beel 多次追問鄺港智供稱蔡在車上，要求鄺港傑打給鄺球，一定是在車輛轉進蔡長女學校路口前發生，鄺港智多次沒留意、不懂駕駛而「唔知道」。他確認鄺港傑成功聯絡到鄺球、得知他在大埔，Beel 問蔡要鄺港傑叫鄺母接小朋友是急事？鄺港智稱「冇話急唔急」、又稱屬正常，Beel 質疑他常用「正常」形容鄺家正常，他「正常」的定義或與他人不同，鄺港智稱「咁你當佢急囉，你咁講」。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/Collective_20261115_Taipo-Fire_No-Face_Final-Edited-5-1024x668.jpeg" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+鄺港傑一方指鄺港智失控襲擊蔡致死 鄺港智否認
 
-好友也在大火中隕命 ****
+Beel 之後問鄺港智何時知悉鄺球有情婦，鄺港智稱是兄長發現，錄影了其微信對話，「除晒衫跳舞，色誘我老豆咁樣」，又指除了鄺母家中人人都知悉，否認是鄺球將相關訊息錯誤發送給自己，又指案發後從報紙得知爸爸的情婦是「骨妹紅牌」。Beel 再稱鄺港智「一路講一路作」，鄺港智否認，Beel 再追問他是何時跟蔡指出鄺球有情婦，鄺港智指兄長「成日錄低啲對話畀我哋笑」。盤問下，鄺港智重申蔡天鳳在車上罵鄺球，「教到個仔溝骨妹，教到個女做骨妹，咁就仆街啦。」Beel 再稱是他虛構，鄺球智否認。
 
-她有一位兒時好友，僅在宏福苑工作兩星期，在大火中隕命。今年六月，Yanny 回鄉探望對方的丈夫，他仍未接受妻子已離世的事實，戶口中 80 萬港元賠償金未動一毫：「他說他要太太回來，不要錢。」
+Beel 指鄺港傑打給鄺母時，鄺港智不知其母所在、要多久時間才能接到女兒、他亦沒有打電話予學校，鄺港智一一確認。Beel 指蔡當時已死亡、根本沒作出相關要求，鄺港智表示不同意；Beel 指鄺港智根本毋需到大尾督，鄺港智同意但指「我哋喺架車到，要去咪一齊去」。Beel 指出蔡在車上責罵鄺，令他失控襲擊她致死，事後鄺港傑聯絡鄺球前往大尾督，鄺球為保護他幫他處理事件，鄺港智一律否認。
 
-_相關的外傭，在周日假期時間，為話畫演出做準備，活動已被取消。_
+Beel 之後指根據閉路電視片段，鄺港傑當日下午 3 時 03 分到達大尾督，而在 3 時、3 時 01 分都曾致電鄺母李瑞香，鄺港智指「我唔知佢幾時打電話」；Beel 續指鄺港傑致電鄺母時，其駕駛的私家車已不在蔡女兒的學校附近，跟大尾督只有一分鐘車程，與鄺港智供稱鄺港傑在車上安排見鄺球後、蔡再叫他致電鄺母接女兒不符。Beel 再指鄺港傑在 3 時 08 分四次打予鄺母、3 時 11 分再致電，鄺港智重申不知鄺港傑何時致電母親，又指可能他透過微信或 WhatsApp 致電因而未有紀錄。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/Collective_20261115_Taipo-Fire_No-Face_Final-Edited-8-1024x683.jpeg" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+鄺港傑一方指寫信因要令雙方「大話」一 致
 
-十名外傭在火災中喪生
+Beel 指出鄺港智一方早前呈堂鄺港傑所寫信件，是關於蔡遇害事件的「大話」，而寫信原因是為了讓鄺港智記住內容，讓二人作供內容相同、「大話會一樣」，鄺港智否認；Beel 再指信件反映鄺港智要「綵排」和記住內容，鄺港智不同意，指鄺港傑所寫的是他記憶，「係寫佢記得嘅畀我」。Beel 追問這樣做的目的，鄺港智稱不知道，不同意鄺港傑稱信件內容是謊言。Beel 最後指出當日無人知鄺港智在車上、他本無需急於離港，離開原因是因他殺害了蔡天鳳，又指他沒勇氣承擔責任，於是說謊推卸責任予鄺球，鄺港智一律表示不同意。
 
-宏福苑大火前有 235 名印尼籍和菲律賓籍外傭工作，當中十人在火災中喪生。大火後，倖存外傭面對同鄉及好友逝世的悲痛，以及逃過大火的創傷，同時適應安置生活。
+鄺球一方問譚方駿是否同性戀 鄺港智兩度稱「唔想答」
 
-理工大學英文及傳意學系轄下 MICROLAB，過去一年持續跟進印尼藉傭工的情況，每周日舉行聚會，包括帶領參加者以書寫和繪畫等形式創作，從以了解及抒發心情。該組織由該系副教授 Lydia Catedral 、香港印尼移工網絡（JBMI）及電影製作人 Francis Catedral 共同發起，旨在促進草根移工、學術界及藝術家之間協作，推動社會對移工權益、勞動處境及身心健康的關注與理解，並在校內設有共享空間。
+代表鄺球的大律師戴偉奧盤問，問到鄺港智與蔡天鳳、譚方駿的關係。鄺港智確認由認識蔡到被捕，他一直是 Abby 所愛；戴再問譚方駿是喜歡男性抑或女性，鄺港智稱「唔想答」、「好似引人食花生咁」，辯方追問下他指譚「鍾意男仔多啲」。戴追問即譚是同性戀，鄺港智再稱「九成囉」、「唔想答呢啲」；暫委法官祁彥輝指出他應回答，因是鄺港智代表的大律師先指出譚欲與他發生性關係。
 
-_宏福苑大火，有 225 名印藉或菲藉外傭受影響。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/Collective_20261115_Taipo-Fire_No-Face_Final-Edited-7-1024x683.jpeg" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
-
-教倖存印傭以書寫療傷
-
-在 MICROLAB 的工作坊裏，導師教倖存印傭想到甚麼就寫甚麼，寫着寫着就會好一點。Yanny 將所有心情寫下來，旁邊的同鄉有的寫家鄉的生活，有的創作詩歌表達心情，有的用圖畫梳理情緒。Yanny 說，書寫確實助她排解情緒，她會想像離世好友身穿白衣，在天上微笑看着她們。
-
-_在 MICROLAB 的工作坊，導師教倖存印傭想到甚麼就寫甚麼，寫着寫着就會好一點。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/Collective_20261115_Taipo-Fire_No-Face_Final-Edited-2-1024x683.jpeg" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
-
-應參加者提議將經歷結集成書
-
-宏福苑大火一年臨近，MICROLAB 應參加者提議，將大家的經歷結集成書 “What We Carry Under the Same Sky” 。印尼移工網絡（JBMI）主席 Sringatin 表示，他們曾經在工作坊中向參加者展示圖片，協助他們認清感受，所有人看到黑暗的畫面都會感到恐懼，因此新書封面亦刻意使用明亮的顏色，首批 100 本會以印尼語編撰，日後計劃推出中英文翻譯本。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/Collective_20261115_Taipo-Fire_No-Face_Final-Edited-6-1024x683.jpeg" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
-
-**** 原訂發佈新書演出話劇 ****
-
-新書原定於理工大學舉行發佈會，並邀請了倖存菲傭與印傭攜手演出話劇，呈現外傭在大火前後的經歷，以及互相扶持的力量。部份人的僱主為表支持，也資助了食物和飲品，或準備到場觀看演出。另外，罹難外傭的親屬也會出席帶領祈禱，以紀念逝者。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/20261122_WanFukCourt-6-1024x683.jpeg" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
-
-遇「不可預期因素」臨時被取消
-
-不過，主辦單位在活動前一日（21日） 突然宣佈，因「不可預期因素（unforeseen circumstances）」需要臨時停辦活動。《集誌社》曾向理工大學查詢取消原因，校方僅回覆「場地申請人已取消預訂」，未回應具體原因，亦未回應活動是否由校方取消。
-
-_宏福苑大火近一年，屋苑的居民將會被重置，宏福苑日後將拆卸。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/20261122_WanFukCourt-2-1024x683.jpeg" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
-
-工會：校方取消後被通知
-
-籌辦活動的印尼移工網絡（JBMI）主席 Sringatin 兩度確認，演出由校方單方面取消，她僅被通知，不知取消原因。MICROLAB另一名負責人、理工大學英文及傳意學系副教授 Lydia Cateral 則未能回應，僅請記者向校方查詢。
-
-_周日，民安隊成員在宏福苑外的廣福休憩處巡邏。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/20261122_WanFukCourt-8-1024x683.jpeg" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
-
-理大：申請人已取消預訂
-
-理工大學回覆「場地申請人已取消是次活動的場地預訂」。翻查資料，MICROLAB 年初亦曾將外傭共同創作的散文、詩詞、攝影及畫作結集成刊物，書名與今次刊物相同，但主題則為印傭離鄉別井的壓力和情緒，今年三月同樣在理工大學舉辦新書發佈會及成果展，當時活動順利舉行。
-
-_廣福休憩處的地上已貼了界線的貼紙，有指是用來畫作獻花區。_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/20261122_WanFukCourt-1-1024x683.jpeg" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+主控郭莎樂打斷盤問，法官要求陪審團避席。審訊明日繼續，鄺球一方將盤問鄺港智。
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034329im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+
+標籤：蔡天鳳案、鄺港傑、鄺港智、鄺球
+
+
+---
+### 宏福苑大火一年｜好友葬火海　倖存外傭理大做話劇悼亡者　遇「不可預計因素」取消
+
+*2026-11-22 00:41｜更新：2026-11-23 15:34｜集誌社記者*
+
+在大埔墟站旁一個公園，十幾名印傭趁休假為話劇排練。劇末曲響起，僥倖逃過宏福苑大火的 Yanny（化名）在同鄉懷抱中哭得不能自已。她想到家鄉的兩個孩子，假如一年前大火當日，她並非剛好落樓買叉燒，或許與十名罹難外傭同一下場。她的一位兒時好友，剛到宏福苑工作兩周，在大火中隕命。 話劇原訂周日（22日）在理工大學演出，同時發佈倖存印傭互助同行中創作的詩歌、散文、畫作等，透過分享去紀念亡者，治療生者。惟演出前一日，主辦單位指活動因「不可預見因素」遭理大取消，需另覓日子舉行，校方回覆《集誌社》查詢表示「場地申請人已取消預訂」，未回應具體原因，亦未回應活動是否由校方取消。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034045im_/https://thecollectivehk.com/wp-content/uploads/2026/11/Collective_20261115_Taipo-Fire_No-Face_Final-Edited-4-1024x683.jpeg?w=800&quality=75"></div>
+
+上周日，倖存外傭在區內的戶外地方綵排話劃，準備本周日（22日）演出，但周六（21日）得悉活動遇「不可預計因素」取消。
+
+Yanny（化名）在宏盛閣工作，起火前不久，她剛好落樓買叉燒，回家時驚見宏昌閣起火，並逐漸蔓延。她立刻打電話通知其他外傭，但無人接聽，同時見另一外傭奮力抱着行動不便的長者逃出大樓。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034045im_/https://thecollectivehk.com/wp-content/uploads/2026/11/Collective_20261115_Taipo-Fire_No-Face_Final-Edited-3-1024x683.jpeg?w=800&quality=75"></div>
+
+Yanny 災後一周無法入眠，現時聽到警鐘聲，依然不由自主呆住。
+
+一年後，Yanny 說起這些畫面仍然情緒激動。她災後一周無法入眠，接受了一個月心理輔導，僱主讓她去酒店休息，但她寧願用工作蓋過胡思亂想，至今她聽到警鐘聲，依然不由自主呆住。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034045im_/https://thecollectivehk.com/wp-content/uploads/2026/11/Collective_20261115_Taipo-Fire_No-Face_Final-Edited-5-1024x668.jpeg?w=800&quality=75"></div>
+
+Yanny 和其他倖存外傭，以書寫等方法舒緩不安的情緒。
+
+她有一位兒時好友，僅在宏福苑工作兩星期，在大火中隕命。今年六月，Yanny 回鄉探望對方的丈夫，他仍未接受妻子已離世的事實，戶口中 80 萬港元賠償金未動一毫：「他說他要太太回來，不要錢。」
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034045im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/Collective_20261115_Taipo-Fire_No-Face_Final-Edited-8.jpeg?w=800&quality=75"></div>
+
+相關的外傭，在周日假期時間，為話畫演出做準備，活動已被取消。
+
+宏福苑大火前有 235 名印尼籍和菲律賓籍外傭工作，當中十人在火災中喪生。大火後，倖存外傭面對同鄉及好友逝世的悲痛，以及逃過大火的創傷，同時適應安置生活。
+
+理工大學英文及傳意學系轄下 MICROLAB，過去一年持續跟進印尼藉傭工的情況，每周日舉行聚會，包括帶領參加者以書寫和繪畫等形式創作，從以了解及抒發心情。該組織由該系副教授 Lydia Catedral 、香港印尼移工網絡（JBMI）及電影製作人 Francis Catedral 共同發起，旨在促進草根移工、學術界及藝術家之間協作，推動社會對移工權益、勞動處境及身心健康的關注與理解，並在校內設有共享空間。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034045im_/https://thecollectivehk.com/wp-content/uploads/2026/11/Collective_20261115_Taipo-Fire_No-Face_Final-Edited-7-1024x683.jpeg?w=800&quality=75"></div>
+
+宏福苑大火，有 225 名印藉或菲藉外傭受影響。
+
+教倖存印傭以書寫療傷 在 MICROLAB 的工作坊裏，導師教倖存印傭想到甚麼就寫甚麼，寫着寫着就會好一點。Yanny 將所有心情寫下來，旁邊的同鄉有的寫家鄉的生活，有的創作詩歌表達心情，有的用圖畫梳理情緒。Yanny 說，書寫確實助她排解情緒，她會想像離世好友身穿白衣，在天上微笑看着她們。
+
+<div align="center"><img src="http://web.archive.org/web/20261208034045im_/https://thecollectivehk.com/wp-content/uploads/2026/11/Collective_20261115_Taipo-Fire_No-Face_Final-Edited-2-1024x683.jpeg"></div>
+
+在 MICROLAB 的工作坊，導師教倖存印傭想到甚麼就寫甚麼，寫着寫着就會好一點。
+
+宏福苑大火一年臨近，MICROLAB 應參加者提議，將大家的經歷結集成書 “What We Carry Under the Same Sky” 。印尼移工網絡（JBMI）主席 Sringatin 表示，他們曾經在工作坊中向參加者展示圖片，協助他們認清感受，所有人看到黑暗的畫面都會感到恐懼，因此新書封面亦刻意使用明亮的顏色，首批 100 本會以印尼語編撰，日後計劃推出中英文翻譯本。
+
+<div align="center"><img src="http://web.archive.org/web/20261208034045im_/https://thecollectivehk.com/wp-content/uploads/2026/11/Collective_20261115_Taipo-Fire_No-Face_Final-Edited-6-1024x683.jpeg"></div>
+
+原訂發佈新書演出話劇 新書原定於理工大學舉行發佈會，並邀請了倖存菲傭與印傭攜手演出話劇，呈現外傭在大火前後的經歷，以及互相扶持的力量。部份人的僱主為表支持，也資助了食物和飲品，或準備到場觀看演出。另外，罹難外傭的親屬也會出席帶領祈禱，以紀念逝者。
+
+<div align="center"><img src="http://web.archive.org/web/20261208034045im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261122_WanFukCourt-6-1024x683.jpeg"></div>
+
+遇「不可預期因素」臨時被取消 不過，主辦單位在活動前一日（21日） 突然宣佈，因「不可預期因素（unforeseen circumstances）」需要臨時停辦活動。《集誌社》曾向理工大學查詢取消原因，校方僅回覆「場地申請人已取消預訂」，未回應具體原因，亦未回應活動是否由校方取消。
+
+宏福苑大火近一年，屋苑的居民將會被重置，宏福苑日後將拆卸。
+
+工會：校方取消後被通知 籌辦活動的印尼移工網絡（JBMI）主席 Sringatin 兩度確認，演出由校方單方面取消，她僅被通知，不知取消原因。MICROLAB另一名負責人、理工大學英文及傳意學系副教授 Lydia Cateral 則未能回應，僅請記者向校方查詢。
+
+周日，民安隊成員在宏福苑外的廣福休憩處巡邏。
+
+理大：申請人已取消預訂 理工大學回覆「場地申請人已取消是次活動的場地預訂」。翻查資料，MICROLAB 年初亦曾將外傭共同創作的散文、詩詞、攝影及畫作結集成刊物，書名與今次刊物相同，但主題則為印傭離鄉別井的壓力和情緒，今年三月同樣在理工大學舉辦新書發佈會及成果展，當時活動順利舉行。
+
+廣福休憩處的地上已貼了界線的貼紙，有指是用來畫作獻花區。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208034045im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+
+標籤：宏福苑、宏福苑大火一年
 
 
 ---
@@ -4518,6 +4370,8 @@ _廣福休憩處的地上已貼了界線的貼紙，有指是用來畫作獻花�
 
 雖然現時表面生活如常，大家如常返工返學、外出見人，但歐太說，宏福苑始終是大家心裡面的一個黑洞、還未結焦的傷口，「唔會咁輕易可以埋口」。「宏福苑真係我哋一世嘅疤、一世嘅痛、永遠都唔會磨滅到嘅陰影。」
 
+<div align="center"><img src="http://web.archive.org/web/20261208034040im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261115yik-YIK_8278_1a-1024x709.jpeg"></div>
+
 歐太有時坐車經過望到宏福苑也會拍照，「因為將來我哋一定係徹底失去宏福苑」，「仲有呢個機會會珍惜」。
 
 相關報道： 宏福苑收購｜限期前不交信 一家六口歐太 盼政府「以情為先」給災民空間考慮 宏福苑火災半年｜再回家婚戒未尋回 從崩潰到放下 歐太：每上去多一次，對件事放低多啲 宏福苑回家｜悼念街坊 淚崩執拾 屋內三小時記錄
@@ -4548,7 +4402,7 @@ _廣福休憩處的地上已貼了界線的貼紙，有指是用來畫作獻花�
 
 不過，小朋友始終未能完全適應、亦變得無安全感。歐太憶述，兒子半夜會發惡夢尖叫，又試過畫下宏福苑，寫上「2025-11-26 大災難，我失去了童年的回憶」。大哥亦故作輕鬆，試過在學校跟同學說：「哼，我冇嘢，宏福苑燒咗咪算囉」。熟悉他的家長老師，察覺到他在掩飾自己情感，由社工轉介予臨床心理學家跟進，一家人也開始定期見心理學家。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/2025-%E5%B9%B4-12-%E6%9C%88%E4%B8%AD%EF%BC%8C%E5%89%9B%E6%90%AC%E5%85%A5%E9%81%8E%E6%B8%A1%E6%80%A7%E6%88%BF%E5%B1%8B%E4%B8%80%E3%80%81%E5%85%A9%E6%98%9F%E6%9C%9F%E5%BE%8C%EF%BC%8C%E6%AD%90%E5%A4%AA%E7%9A%84%E5%85%92%E5%AD%90%E7%95%AB%E4%B8%8B%E9%80%99%E5%B9%85%E7%95%AB%E3%80%82-576x1024.jpeg?w=800&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/2025-%E5%B9%B4-12-%E6%9C%88%E4%B8%AD%EF%BC%8C%E5%89%9B%E6%90%AC%E5%85%A5%E9%81%8E%E6%B8%A1%E6%80%A7%E6%88%BF%E5%B1%8B%E4%B8%80%E3%80%81%E5%85%A9%E6%98%9F%E6%9C%9F%E5%BE%8C%EF%BC%8C%E6%AD%90%E5%A4%AA%E7%9A%84%E5%85%92%E5%AD%90%E7%95%AB%E4%B8%8B%E9%80%99%E5%B9%85%E7%95%AB%E3%80%82-576x1024.jpeg?w=800&quality=65"></div>
 
 歐太說兒子試過半夜會發惡夢尖叫，又試過畫下宏福苑，寫上「2025-11-26 大災難，我失去了童年的回憶」。（受訪者提供相片）
 
@@ -4568,6 +4422,8 @@ _廣福休憩處的地上已貼了界線的貼紙，有指是用來畫作獻花�
 
 其實他們最想做的是講再見。「我希望我爸爸媽媽可以爭取到第三次上樓，等我同兩個細佬睇吓可唔可以上去同間屋講 bye bye」，大哥說。
 
+<div align="center"><img src="http://web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/chungkiutakbb-1024x683.png"></div>
+
 二哥綽翹自小便很喜愛這隻黃色 Laa-Laa 公仔，經常擁抱和親吻它、又會帶它外出，公仔面頰的毛因而脫落（右）；公仔在大火中燒毀，幸在婆婆家中找回一隻「第二代」公仔（左）。被問到有什麼心願，綽翹說：「我搬屋都要搬喺大埔區得喇」，因為三兄弟也在大埔讀書，「我哋離唔開大埔」。
 
 歐太說，宏福苑是大家心裡面的一個黑洞，「而家冇辦法可以填補到」。過渡性房屋的窗戶可以看到宏福苑，這年歐太不時望出去，眼見燻黑痕跡減退、露出白色牆身，她沒最初那麼傷感；但到了晚上，望着眼前死城一片，想到原本宏福苑快重見天日、最終卻釀成悲劇，她依然很心痛，常忍不住落淚。雖然情緒被牽動，但「其實有得揀嘅，我會選擇心痛都好，你畀我望住佢，我唔知道宏福苑仲可以望多幾耐」，「我真係好掛住呢個屋企」。
@@ -4579,6 +4435,8 @@ _廣福休憩處的地上已貼了界線的貼紙，有指是用來畫作獻花�
 以往三個兒子對父母很依賴，但火災後如一晚長大，變得更獨立成熟，會自己做功課、自己執書包、嘗試自己出門，以免父母擔心，「覺得佢哋好想話畀我哋聽，好多嘢我哋做到」。不過這些表現教歐太心痛：「小朋友冇宏福苑呢件事，本應係無憂無慮、日日嘻嘻哈哈。」
 
 經歷火災一事，歐太發覺「冇一樣嘢比屋企人嚟得重要」。近日看着街坊揀樓，她不諱言也曾想過，「幾時先到我哋一家可以過返安穩嘅生活呢？」作為母親，看着樓價一直上升，她的確會擔心與兒子的將來會怎樣、很想小朋友不用像現在顛沛流離。但當滿腹疑問未解決，她心裡始終無法放低宏福苑：「宏福苑呢件事，始終對我嚟講係未完結」，「未去到最後一刻，我係唔想同宏福苑分手」。「現階段嚟講，我嘅堅持同執着，比我想定落嚟大。」
+
+<div align="center"><img src="http://web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/11/20261115yik-YIK_8565_1a-1024x662.jpeg"></div>
 
 大哥展翹有時早上會與弟弟花 5 至 10 分鐘，一起望出窗外的宏福苑，想到與弟弟的回憶、「冇咗個屋企」，便忍不住偷偷流淚。
 
@@ -4598,7 +4456,7 @@ _廣福休憩處的地上已貼了界線的貼紙，有指是用來畫作獻花�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033928im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261208033928im_/https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png?w=800&quality=75"></div>
 
 標籤：宏福苑大火一年、歐太
 
@@ -4624,10 +4482,70 @@ _廣福休憩處的地上已貼了界線的貼紙，有指是用來畫作獻花�
 
 
 ---
-### Robot Challenge Screen
+### 宏福苑火災｜居八鄉過渡屋　聾人藝術家念舊居溫暖　簡約過節慳錢租屋　新年盼「盡快安居」
 
-*2026-11-23 05:35*
+*2026-02-17｜更新：2026-02-17 00:51｜集誌社記者*
 
-Checking the site connection security
+今個農曆新年，1984 戶失去家園的宏福苑居民過得不再一樣。《集誌社》訪問三個宏福苑的居民和遺屬，述說新年祈願。 聾人藝術家 Apple 透過文字接受訪問，她憶述往昔在宏福苑過年的溫暖和喜悅，此情此景不再，現居新田過渡性房屋的一家三口，未有心情做節，計劃過年後搬回大埔。合適的私樓租金高達萬六元，租津不足以支付下，Apple 說要「咬緊牙關」慳得就慳。她說新年願望只有一個，「希望可以快點上樓」，換到合適居所安定下來，並盼政府加快處理，「不要讓我們無了期地等」。 相關報道： 宏福苑火災｜復刻蘿蔔糕滋味 寄託對亡母思念：好好生活，係佢最想見到嘅事 宏福苑火災｜「分居」兩嫲孫 過渡屋食盆菜團年：平安同開心就夠
 
-<div align="center"><img src="https://captcha.mysitearea.com/loader.svg" alt="Image 1: CDN icon"></div><p align="center"><em>Image 1: CDN icon</em></p>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908090540im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/apple2.jpeg?w=800&quality=75"></div>
+
+Apple 說以往在舊居過年，大家會吃着大盆盆菜，氣氛熱鬧，她更會親自製年糕，感覺溫暖。（受訪者提供相片）
+
+居過渡屋簡約過節 「這裏不是我們真正的家」
+
+牆上貼上賀年福字，水仙、菊花、蘭花清香撲鼻，桌上滿佈各式賀年食品如糖果、瓜子、鮑魚、海參、花膠、和她最喜歡的芋頭魚 —— 聾人藝術家 Apple，仍然記得以往 30 年，每年在宏福苑過年的日子。在那個兩房一廳、約 500 呎的家，每年新年會有約 20 多位親戚來訪，一家人吃着大盆盆菜，氣氛熱鬧，話題說不完，她亦會親自為家人製作低糖紅棗年糕和馬蹄糕；樓下的宏福苑居民也會互相打招呼，笑住講「恭喜發財」。「收到利是開心到不得了」，「嗰時嘅宏福苑，真係溫暖嘅一家人」。
+
+此情此景今年不再。Apple 現與母親、弟弟暫居八鄉雙魚薈約 240 呎過渡性房屋，正忙着搬家，坦言和家人心情都不好。一家人今年不打算買年花和賀年食品、亦不會再造糕點，計劃簡單外出吃飯，盡量省錢租屋。「這裏不是我們真正的家，等回到真正的家時，我們一定會佈置得漂漂亮亮，買年花、賀年食品，還有新衣服，好好慶祝一番。」
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908090540im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/Apple%E8%88%87%E5%AA%BD%E5%AA%BD%E5%9C%A8%E9%81%8E%E6%B8%A1%E6%88%BF%E5%B1%8B%E7%9D%A1%E7%9A%84%E7%A2%8C%E6%9E%B6%E5%BA%8A.jpeg?w=800&quality=75"></div>
+
+一家三口現居於 200 多呎的過渡性房屋，圖為 Apple 和媽媽的碌架床。（受訪者提供相片）
+
+244 呎的過渡性房屋環境狹窄，較舊居面積減半，無處擺放年花和做節，上落要走三層樓梯。Apple 工作要用到手提電腦、電繪板畫插畫，但新居空間細、光線不足、坐得不舒服，實在難靜下心專注，也沒有靈感。她提到早前氣溫驟降時，熱水爐供水不夠熱，她冷得身體發抖、頭痛、嘴唇發白；被子不夠暖、睡不着，雙手乾裂得發痛。
+
+她心裡一直想着那個既舒服又溫暖的家。以前家中兩房一廳，工作室寬敞明亮、安靜舒適，可以專心畫畫；眼睛累了，從窗戶望出去，可看到綠樹和風光，讓她暫時放下煩惱。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908090540im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/Apple%E8%88%87%E5%BC%9F%E5%BC%9F%E7%9A%84%E6%9B%B8%E6%9E%B1%E5%92%8C%E5%B7%A5%E4%BD%9C%E6%9E%B1.jpeg?w=800&quality=75"></div>
+
+以往家中兩房一廳，一間是她與媽媽的睡房兼畫室、另一間是弟弟書房；但在過渡屋，她要與弟弟共用工作枱，空間太小，她最終將畫具搬去荔枝角工作室，每天來回車程要兩個半小時。（受訪者提供相片）
+
+過渡屋位處八鄉，交通不便，鄰近沒社區配套，Apple 說每天要花上兩個半小時往返荔枝角工作室，身心疲累；下班後有時要到畫材店補貨，餓了就在外面吃過飯才回家，經常趕不及和家人一起晚飯，「少了那種溫暖的感覺，心裏總是空空的」。七旬的媽媽也不適應，覺得過渡屋不是家、住不慣，每天堅持回大埔買餸，加上附近沒公園做運動、睡不好，身體多了毛病。
+
+災後個多月，Apple 開始物色大埔的房屋，但過程較想像中困難。她看過不少租盤，有的很殘舊、有的空間太小不適合作畫、有的位處高層，媽媽擔心一旦發生火災難逃生。直到第八次，Apple 終於找到一間大小適中、容許她在家畫畫的單位，但租金要 1.6 萬元， 政府每月提供的 1.25 萬元租津不足以完全支付 。Apple 指租金太高，但「為了每天能回家與家人相聚，也只好咬緊牙關」，「對我來說，能和家人一起吃晚飯、珍惜相處的時間，就是最溫暖的幸福。」
+
+Apple 計劃過年後搬回大埔，為了應付新居租金，她說只能盡量節省，日用品要省用、減少外出吃飯，亦沒法買最心愛的東西，「有時候想買畫畫材料、繼續追自己的夢想，都會覺得很昂貴，甚至有點奢侈。」租金津貼目前為期兩年，之後的情況仍難以預計，她期望一年後能找到更便宜的住所。
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908090540im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/Appley%E6%96%B0%E4%BD%9CFinal.jpeg?w=800&quality=60"></div>
+
+Apple 過年後將與家人搬回大埔，搬屋前，她畫了一幅新作送給雙魚薈表示感謝，指火災後生活一片混亂，但慶幸這裡讓她重新感受到家的溫暖，「未來的路即使漫長，我們也相信終會找到真正的家」。（受訪者提供相片）
+
+盼盡快安居、上樓取父遺物 「不要讓我們無了期地等」
+
+對 Apple 而言，新年願望只有一個。「真的很希望可以快點上樓。」媽媽年紀大、災後對原址有陰影， 她們寧選擇樓換樓 ，而非購入新居屋或原址重建，只望快點重回安穩的家。Apple 盼望盡快換回與舊居大小相若的單位，認為只有換到合適的居所、安定下來，「才可以自由，恢復正常的生活和工作」，「希望政府能體恤居民的需要，加快處理，不要讓我們無了期地等」。
+
+一家人亦心心念念想返回家中，取回重要、承載着多年回憶與情感的物品——記錄家庭點滴的照片、離世父親的筆記本，亡父贈予媽媽的結婚週年頸鏈和戒指⋯
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908090540im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/Apple%E7%95%AB%E4%BD%9C1.jpeg?w=800&quality=70"></div>
+
+Apple 今年初創作了一幅女生看着魚兒游泳的畫。她說看到電視畫面中大海裡自由自在的魚，很是羨慕，想起去年曾有人鼓勵她參加香港展能節比賽，有機會去芬蘭；但自火災發生後，許多事未處理完，恐怕沒機會去，「好像不能像魚那樣自由呢」。（受訪者提供相片）
+
+回想火災當天，正在家中畫畫、聞到煙味的 Apple 與媽媽落樓逃生，在火場外駐足五小時，看着家園被大火吞噬，她說心裡難受、心痛得說不出話來。災禍現場，眾多人不停叫喊、打電話，聽障的她只能用力看着對方口形，最終在一片雜亂聲中、把助聽器關掉；到排隊登記援助，亦只能以手勢和寫字溝通，過程令人沮喪。
+
+災後一個多月，Apple 曾三度夢見自己聞到煙味，彷彿再次身處大火中；從噩夢中驚醒，要慌亂一陣才會慢慢平靜。她最近沒再做這樣的噩夢了；兩個多月來，她繼續畫畫、學習整麵包，說心裡平靜多了，學會了接受現實，也告訴自己要勇敢面對、克服。
+
+Apple 透過持續創作，抒發內心感受和療傷。其中一幅畫，是在夜空下，一個人在一所小房子裡，點起一根火柴。「有時，我會點燃一根火柴，看著小小的火光，心裡默默許願：希望租屋市場能合理一點，讓我找到交通方便的房子，每天都能回家與家人相聚。對我來說，能和家人一起吃晚飯、珍惜相處的時間，就是最溫暖的幸福。」她在社交平台這樣寫。
+
+「宏福苑在火災後已成廢墟，望著四周，一切都很安靜。我們心中掛念的宏福苑，已成了回憶。我們會繼續努力，向前行。」
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908090540im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/Apple%E7%95%AB%E4%BD%9C2.jpeg?w=800&quality=75"></div>
+
+其中一幅畫中，一個人在夜空下的小房子裡點起火柴。Apple 在社交平台寫道，「有時，我會點燃一根火柴，看著小小的火光，心裡默默許願：希望租屋市場能合理一點，讓我找到交通方便的房子，每天都能回家與家人相聚。」（受訪者提供相片）
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20260908090540im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=75"></div>
+
+標籤：宏福苑火災、新年

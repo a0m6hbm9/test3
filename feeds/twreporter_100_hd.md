@@ -150,7 +150,7 @@
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -308,7 +308,7 @@
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -490,7 +490,7 @@
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -602,7 +602,7 @@
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -698,7 +698,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -722,11 +722,11 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105810-238232a14796ba264bab1a0a7fe50a5f-mobile.jpg?w=1200&ssl=1&quality=75" alt="臀鈴是祭典中唯一的響器，與族人的歌聲交織，通常由數根竹管或金屬管組成，綴有小圓鏡、鈴鐺等飾物，垂掛在背負者的腰臀間。族人擺動身體，帶動臀鈴相互碰撞，發出清脆聲響。（攝影／謝佩穎）"></div><p align="center"><em>臀鈴是祭典中唯一的響器，與族人的歌聲交織，通常由數根竹管或金屬管組成，綴有小圓鏡、鈴鐺等飾物，垂掛在背負者的腰臀間。族人擺動身體，帶動臀鈴相互碰撞，發出清脆聲響。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105840-8fc95b18a829fa13f6ba6c54ade3ab3e-mobile.jpg?w=1200&ssl=1&quality=75" alt="（攝影／謝佩穎）"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105840-8fc95b18a829fa13f6ba6c54ade3ab3e-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105919-fde9a34f230569d8c0ed4975c039fff6-mobile.jpg?w=1200&ssl=1&quality=75" alt="（攝影／謝佩穎）"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105919-fde9a34f230569d8c0ed4975c039fff6-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105940-8794b41ea75feae4b9626fa08b2d48a7-mobile.jpg?w=1200&ssl=1&quality=75" alt="（攝影／謝佩穎）"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210105940-8794b41ea75feae4b9626fa08b2d48a7-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210111920-9bf2f7ad9027b7deae2eafc5c3aa42c7-mobile.jpg?w=1200&ssl=1&quality=75" alt="北群五峰的十年大祭，由夏家負責背負sinaton（大祭旗）。祭典中，胡姓、章姓族人協助扶旗，每隔兩小時左右會進祭場繞場。（攝影／謝佩穎）"></div><p align="center"><em>北群五峰的十年大祭，由夏家負責背負sinaton（大祭旗）。祭典中，胡姓、章姓族人協助扶旗，每隔兩小時左右會進祭場繞場。（攝影／謝佩穎）</em></p>
 
@@ -736,9 +736,9 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112140-763aa0b0c5d3fc9673adb3f142ba56c7-mobile.jpg?w=1200&ssl=1&quality=75" alt="祭儀第二天午夜零時，朱姓總主祭（前中）與趙姓頭目（後中）率領各姓氏爐主走到祭場中央，面向東方祭告矮靈並訓勉族人。（攝影／謝佩穎）"></div><p align="center"><em>祭儀第二天午夜零時，朱姓總主祭（前中）與趙姓頭目（後中）率領各姓氏爐主走到祭場中央，面向東方祭告矮靈並訓勉族人。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112734-c04ea8d7506afce5125a42b0b457065f-mobile.jpg?w=1200&ssl=1&quality=75" alt="（攝影／謝佩穎）"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112734-c04ea8d7506afce5125a42b0b457065f-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112316-0676604a0cba48ef2ccc40f009796924-mobile.jpg?w=1200&ssl=1&quality=75" alt="（攝影／謝佩穎）"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112316-0676604a0cba48ef2ccc40f009796924-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112507-eb86572907b6a4233b50c463735cd3de-mobile.jpg?w=1200&ssl=1&quality=75" alt="族人衝上前撿拾斷梢往東方丟棄，藉此取得矮靈的祝福。（攝影／謝佩穎）"></div><p align="center"><em>族人衝上前撿拾斷梢往東方丟棄，藉此取得矮靈的祝福。（攝影／謝佩穎）</em></p>
 
@@ -746,7 +746,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112417-1af2425dde39298b5e4630229026be3e-mobile.jpg?w=1200&ssl=1&quality=75" alt="象徵矮人休憩的樹木架橋固定後，由族人用力抖動支架直到樹梢斷裂，重現矮人墜落場景。（攝影／謝佩穎）"></div><p align="center"><em>象徵矮人休憩的樹木架橋固定後，由族人用力抖動支架直到樹梢斷裂，重現矮人墜落場景。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112355-9c3e0b2e061261b090b25bfc1fe17e13-mobile.jpg?w=1200&ssl=1&quality=75" alt="（攝影／謝佩穎）"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112355-9c3e0b2e061261b090b25bfc1fe17e13-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
 在尚未建立族語書寫系統、也沒有電子設備協助記錄祭歌與祭儀的年代，族人仰賴口耳相傳與百年來不曾間斷的身體實踐，將paSta'ay所蘊藏的文化意涵一代代傳承至今。然而，如今年輕族人多半在外工作、生活，留在部落者不多，能夠抽出時間返家參與練唱或協助其他祭典事宜，已屬難得。
 
@@ -754,29 +754,29 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 祭典結束後，賽夏年輕一代盡情釋放壓力。那些看似無所顧忌的笑鬧與玩樂，仍折射出恐懼、擔憂、不甘、釋然、承擔與希望等交織的情緒，泛著微微的光芒，在彼此身上相互映照。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112540-072b5791676ed5261f6187264f193ed5-mobile.jpg?w=1200&ssl=1&quality=75" alt="（攝影／謝佩穎）"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112540-072b5791676ed5261f6187264f193ed5-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112559-f95128721a87012a62b3d85256b23418-mobile.jpg?w=1200&ssl=1&quality=75" alt="2026年11月7日，正式祭典前，賽夏族南、北群族人依約相聚於苗栗縣南庄鄉中港溪畔，舉行'a'iyalaeho:（河邊會談）。依照paSta'ay（矮靈祭）的祭儀規矩，南、北群族人會在祭典前一、兩週舉行會談，共同檢討上次祭典的缺失，並交流此次祭典的籌備進度。（攝影／謝佩穎）"></div><p align="center"><em>2026年11月7日，正式祭典前，賽夏族南、北群族人依約相聚於苗栗縣南庄鄉中港溪畔，舉行&#x27;a&#x27;iyalaeho:（河邊會談）。依照paSta&#x27;ay（矮靈祭）的祭儀規矩，南、北群族人會在祭典前一、兩週舉行會談，共同檢討上次祭典的缺失，並交流此次祭典的籌備進度。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112619-a3a715c54de5a7a3c62de79b934ee82d-mobile.jpg?w=1200&ssl=1&quality=75" alt="（攝影／謝佩穎）"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112619-a3a715c54de5a7a3c62de79b934ee82d-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112849-0fc6998f1089227053c75dc395ecbaf5-mobile.jpg?w=1200&ssl=1&quality=75" alt="（攝影／謝佩穎）"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112849-0fc6998f1089227053c75dc395ecbaf5-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210113602-d3494b7072526c901f0de79be4e04efb-mobile.jpg?w=1200&ssl=1&quality=75" alt="（攝影／謝佩穎）"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210113602-d3494b7072526c901f0de79be4e04efb-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112832-615b25f7a5b256b9070c5e4371e73911-mobile.jpg?w=1200&ssl=1&quality=75" alt="（攝影／謝佩穎）"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112832-615b25f7a5b256b9070c5e4371e73911-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261212101058-04d1729e78f5fbbc4727436d52c0ea0f-mobile.jpg?w=1200&ssl=1&quality=75" alt="祭儀結束後隔日，賽夏南北群再度聚集上坪溪畔進行河邊送靈儀式，各姓氏的耆老在總主祭及趙氏頭目的帶領之下，手持祭品面向上坪溪下游祭拜ta'ay，並插於河沙上，彼此珍重再見。（攝影／謝佩穎）"></div><p align="center"><em>祭儀結束後隔日，賽夏南北群再度聚集上坪溪畔進行河邊送靈儀式，各姓氏的耆老在總主祭及趙氏頭目的帶領之下，手持祭品面向上坪溪下游祭拜ta&#x27;ay，並插於河沙上，彼此珍重再見。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112920-f41f3bc401a630ddbd0cb73d356dd13a-mobile.jpg?w=1200&ssl=1&quality=75" alt="（攝影／謝佩穎）"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112920-f41f3bc401a630ddbd0cb73d356dd13a-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210112940-8ceebe2beb7dc0c42cda20ed71ab99a9-mobile.jpg?w=1200&ssl=1&quality=75" alt="河邊送靈儀式後，族人終於卸下壓力。青年們以樹枝、空酒瓶及紙板製作簡易的「肩旗」，戲仿祭典中的儀式，以輕鬆玩鬧的方式，重現祭歌與祭舞。（攝影／謝佩穎）"></div><p align="center"><em>河邊送靈儀式後，族人終於卸下壓力。青年們以樹枝、空酒瓶及紙板製作簡易的「肩旗」，戲仿祭典中的儀式，以輕鬆玩鬧的方式，重現祭歌與祭舞。（攝影／謝佩穎）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210113000-c12540fc902f37d1c08b65c1d85ad123-mobile.jpg?w=1200&ssl=1&quality=75" alt="（攝影／謝佩穎）"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210113000-c12540fc902f37d1c08b65c1d85ad123-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210113015-aaac431fef08d5669c75097f6afd3629-mobile.jpg?w=1200&ssl=1&quality=75" alt="（攝影／謝佩穎）"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210113015-aaac431fef08d5669c75097f6afd3629-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210113029-e7bc9be854e755cc66b2051af1c0a316-mobile.jpg?w=1200&ssl=1&quality=75" alt="（攝影／謝佩穎）"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210113029-e7bc9be854e755cc66b2051af1c0a316-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261210003908-44fda0deeaf0ad4fba584596dec26650-w400.jpg?w=1200&ssl=1&quality=75" alt="走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定"></div><p align="center"><em>走進賽夏族心靈宇宙──在paSta&#x27;ay十年大祭與矮靈的約定</em></p>
 
@@ -794,7 +794,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 在東部振興觀光的討論聲中，位處南迴、沒有大山大水的土坂部落，試著跳脫觀光客的凝視，讓族人在小米收穫祭述說自己的故事。觀光客不再只是遙遠的他者，而是日常祭儀的一分子、部落文化傳播的生力軍。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240828150637-03bc5bb88811d9c1158e6a3d6c5ab559-w400.jpg?w=1200&ssl=1&quality=75" alt="走入日常祭儀的「土坂時間」：擺脫觀光凝視的部落文化展現，如何成為可能？"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240828150637-03bc5bb88811d9c1158e6a3d6c5ab559-w400.jpg?w=1200&ssl=1&quality=75"></div>
 
 有別於許多地方導覽員都是地方耆老，土坂部落見學之旅團隊大膽讓部落高中生、大學生成為引路人，介紹偷跑去喝酒睡覺的小角落，分享自己的夢想、失落和驕傲。這樣的交流讓部落新生代能被看見、也看見更多未來可能⋯⋯
 
@@ -828,7 +828,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -980,7 +980,7 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -1148,7 +1148,7 @@ paSta'ay近乎肅穆低沉的氛圍，始終帶有獨樹一幟的神祕氣息。
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -1324,7 +1324,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -1400,7 +1400,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -1628,7 +1628,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -1816,7 +1816,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -2052,7 +2052,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -2202,7 +2202,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -2364,7 +2364,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -2406,7 +2406,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 《報導者》以民團檢核的基礎安全項目，擴大分析至全台3,396筆國中小學校地周邊行路環境，發現在建議通學區範圍內，近7成道路兩側都沒有人行道，速限在30公里以下學校也僅5成多；即使設有人行道，也常因寬度不足或障礙物阻擋，無法讓學童安全通行。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261006204046-e9645ec4d27844654848aa9cd95bb886-w400.png?w=1200&ssl=1&quality=75" alt="你的孩子上學安全嗎？"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261006204046-e9645ec4d27844654848aa9cd95bb886-w400.png?w=1200&ssl=1&quality=75"></div>
 
 台北市外的學校，校園一周20公尺範圍內竟有超過65％的道路不是沒有人行道、就是人行道未符合寬度規定；行道樹、變電箱、停車格內的汽機車，這些在學童過馬路時容易擋住視線影響視距的障礙物，雙北的中小學附近路口有3成都被障礙物阻擋。
 
@@ -2452,7 +2452,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -2588,7 +2588,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -2720,7 +2720,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -2852,7 +2852,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -2962,7 +2962,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -3132,7 +3132,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -3282,7 +3282,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 不只教師荒，連一年一聘「代課的」也缺！全台國中小無證代理教師已破萬人，他們多如一張白紙般倉促上場，而融合教育與特教現場的挑戰更大。有人願意留下，卻撞上制度困局⋯⋯教育體系能如何協助無證代理教師？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260107170114-c4c246d684d6415eeaa3cd7e80af818d-w400.jpg?w=1200&ssl=1&quality=75" alt="無證上陣：國中小教師荒下，年輕人如何臨危接棒走進教室？"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260107170114-c4c246d684d6415eeaa3cd7e80af818d-w400.jpg?w=1200&ssl=1&quality=75"></div>
 
 根據統計，國小代理教師中已有超過半數沒有教師證，佔所有國小教師的一成，顯示無證代理教師已成為撐起教育現場的關鍵少數。這集，聽跨世代的教師們和記者一起聊聊，臨危接棒的年輕無證代理教師會遇到哪些挑戰？當他們在教室內接住孩子的時候，教室外又有哪些資源可以接住他們呢？
 
@@ -3324,7 +3324,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -3412,7 +3412,7 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -3506,7 +3506,7 @@ Carlos讓影像不只是速食時代下被快速滑過的像素，而是如同�
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261111115751-ce13addc223307ffe48857d4f8c9219b-mobile.JPG?w=1200&ssl=1&quality=75" alt="阿根廷藝術家Kümei Kirschmann的《Family Glitch》系列作品局部，透過數位掃描過程中的刻意錯位，使黑白家庭老照片產生扭曲與色彩分離的效果。（攝影／劉千鈺）"></div><p align="center"><em>阿根廷藝術家Kümei Kirschmann的《Family Glitch》系列作品局部，透過數位掃描過程中的刻意錯位，使黑白家庭老照片產生扭曲與色彩分離的效果。（攝影／劉千鈺）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261111112219-898ee9ab4e44d0bad8c5befa830c4efa-mobile.JPG?w=1200&ssl=1&quality=75" alt="阿根廷藝術家Kümei Kirschmann的《Family Glitch》系列作品局部，透過數位掃描過程中的刻意錯位，使黑白家庭老照片產生扭曲與色彩分離的效果。（攝影／劉千鈺）"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261111112219-898ee9ab4e44d0bad8c5befa830c4efa-mobile.JPG?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261111115805-8554034455bbeb68406e58009191de26-mobile.jpg?w=1200&ssl=1&quality=75" alt="阿根廷藝術家Kümei Kirschmann的《Family Glitch》系列作品局部，透過數位掃描過程中的刻意錯位，使黑白家庭老照片產生扭曲與色彩分離的效果。（攝影／鄭宇辰）"></div><p align="center"><em>阿根廷藝術家Kümei Kirschmann的《Family Glitch》系列作品局部，透過數位掃描過程中的刻意錯位，使黑白家庭老照片產生扭曲與色彩分離的效果。（攝影／鄭宇辰）</em></p>
 
@@ -3624,7 +3624,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -3736,7 +3736,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -3862,7 +3862,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -4004,7 +4004,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -4156,7 +4156,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -4280,7 +4280,7 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -4356,7 +4356,7 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -4424,7 +4424,7 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -4490,7 +4490,7 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -4538,7 +4538,7 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>
 
@@ -4606,6 +4606,6 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-desktop.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div><p align="center"><em>報導者學院</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75" alt="報導者學院"></div>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/academy-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/www.twreporter.org/assets/membership-promo/release/ciao.png?w=1200&ssl=1&quality=75" alt="即時追蹤最新報導"></div><p align="center"><em>即時追蹤最新報導</em></p>

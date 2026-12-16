@@ -746,7 +746,7 @@ During the alleged crash landing, the aircraft’s right landing gear bends unna
 
 The aircraft’s windows vary in shape and size along the fuselage.
 
-<div align="center"><img src="https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-3.gif?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://i3.wp.com/annielab.org/wp-content/uploads/2026/09/20260806_plane-crash-3-1024x517.gif?w=800&ssl=1&quality=1"></div>
 
 From 0:05 to 0:07, the aircraft’s left wing appears to be positioned to strike a nearby roadside sign, but neither the wing nor the sign shows visible damage after the supposed impact.
 

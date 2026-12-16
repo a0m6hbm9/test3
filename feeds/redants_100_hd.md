@@ -5042,7 +5042,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 至于父亲在海外出生的（本地出生母亲+外国出生父亲）的跨国婚姻家庭， 来自马国的父亲比例更高达43%。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/e1034f4e97c7c974e5b9325c074ec1519b6df1d492ce0ed628d3002ac6c036a0?w=1200&ssl=1&quality=75" alt="（资料来源：SG-LEADS，制图：李国豪）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/e1034f4e97c7c974e5b9325c074ec1519b6df1d492ce0ed628d3002ac6c036a0?w=1200&ssl=1&quality=75"></div>
 
 换句话说，与外国人结婚生子的新加坡男女，有相当大比例选择了来自长堤彼岸的爱情。
 
@@ -7446,7 +7446,7 @@ SMRT脸书等官方渠道若“无声无息”，乘客就只有在抵达地铁�
 
 本地旅游相关产业，包括酒店、零售及餐饮业者也都已摩拳擦掌，希望在12月上演业绩大爆发的“传统好戏”，好好冲刺一番。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/0133020cd2e34769e938659bc7a05558e5029c75c5cc46e879149b88558c296a?w=1200&ssl=1&quality=75" alt="每年12月是新加坡的旅游旺季之一。"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/redants/0133020cd2e34769e938659bc7a05558e5029c75c5cc46e879149b88558c296a?w=1200&ssl=1&quality=75"></div>
 
 每年12月是新加坡的旅游旺季之一。（海峡时报）
 
