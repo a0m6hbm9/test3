@@ -1,3 +1,49 @@
+### 美特使抵白俄罗斯　监督俄乌大规模换俘
+
+*2026-12-16 11:20｜更新：2026-12-16 11:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92552056.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社戈麦16日电） 美国特使魏科夫与库许纳今天抵达作为俄罗斯盟友的白俄罗斯，监督由美国斡旋的俄乌换俘行动。这是俄乌战争持续近5年来规模最大的一次战俘交换，预计将有3400多名军人获释返国。
+
+这是俄乌本次大规模换俘行动的第2天；美国总统川普（Donald Trump）的女婿库许纳（Jared Kushner），以及川普的商界盟友魏科夫（Steve Witkoff），今天抵达邻近俄乌边界的白俄罗斯城市戈麦（Gomel）。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+库许纳下机时告诉记者，外交工作并不容易，「但今天是一项重大突破，让3404名战俘能在佳节假期前回到家人身边，这值得我们所有人庆祝」。
+
+俄乌战争期间，两国不时交换战俘及阵亡士兵遗体，而邻国白俄罗斯传统上一直是双方进行交换的地点。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 南韩军方：北韩朝黄海方向　至少发射一枚不明飞行物
+
+*2026-12-16 09:35｜更新：2026-12-16 10:10｜SWI swissinfo.ch*
+
+南韩军方：北韩朝黄海方向 至少发射一枚不明飞行物
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92551314.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社首尔16日电） 南韩军方表示，北韩今天朝黄海方向发射至少1枚不明飞行物。北韩前一日才宣布加强自身核武态势的计画。
+
+南韩合同参谋本部（JCS）表示：「北韩朝黄海发射不明飞行物。」
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+尽管联合国长年实施制裁，北韩仍持续发展核武，并一再宣称，北韩拥核地位永久且不可逆转。
+
+北韩15日表示，计划「重新调整」核武态势，以因应其所称美国、南韩与日本日益升高的军事威胁。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
 ### 经济前景向好，瑞士企业招聘仍持谨慎态度
 
 *2026-12-16 08:30｜SWI swissinfo.ch*
@@ -1265,28 +1311,6 @@ G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与�
 法新社报导，俄罗斯国防部表示：「在这段期间，所有炮击、飞弹攻击、空袭，以及远程高精准武器的使用…都将全面暂停。」
 
 <div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 以色列内阁通过成立调查委员会 追查哈玛斯恐攻维安疏失
-
-*2026-12-14 10:20｜更新：2026-12-14 10:36｜SWI swissinfo.ch*
-
-以色列内阁通过成立调查委员会 追查哈玛斯恐攻维安疏失
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92537729.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社耶路撒冷14日电） 以色列新政府今天一致通过成立国家调查委员会，调查2023年10月7日巴勒斯坦伊斯兰主义组织哈玛斯（Hamas）对以色列发动攻击事件背后的维安疏失。
-
-法新社报导，以色列总理艾森科特（Gadi Eisenkot）表示：「依法成立独立且专业的国家调查委员会，是开始提供解答的最佳方式。」
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-他的前任尼坦雅胡（Benjamin Netanyahu）先前曾拒绝进行相关调查。
 
 在 Google 上优先显示 Swissinfo
 

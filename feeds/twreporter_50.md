@@ -190,7 +190,7 @@
 
 這個分析方法存在兩項限制，第一項在於衛星影像解析度僅10公尺，且每一格的面積比大多數的樹冠還大，所以較容易偵測大面積的減少，而零星移除或樹冠修剪情形，較不容易偵測，這導致低估樹冠減少值；第二項限制是模型可判斷天數不足3天的區域，會被排除不列入計算，以及衛星影像還存在雲層干擾與高樓陰影等情形，這導致可分析的面積減少。因此最終分析結果的樹冠減少數值為低估值，但2024到2026年的數值變化仍顯示城市樹冠減少。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214095223-a99389d00fc43bd35adca04899844b01-w400.jpg&q=75" alt="砍樹爭議頻傳，行道樹移除前如何好好說再見？"></div><p align="center"><em>砍樹爭議頻傳，行道樹移除前如何好好說再見？</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261214095223-a99389d00fc43bd35adca04899844b01-w400.jpg?w=800&ssl=1&quality=75" alt="砍樹爭議頻傳，行道樹移除前如何好好說再見？"></div><p align="center"><em>砍樹爭議頻傳，行道樹移除前如何好好說再見？</em></p>
 
 「如果一棵樹在森林裡倒下，沒有人聽見的話，那它有發出聲音嗎？」近來北市砍樹風波不斷，護樹人士批評市府僅張貼一紙施工公告，缺乏資訊說明與公民參與。樹木倒伏將對人車造成威脅，但在移除之前，如何跟樹好好說再見？
 
@@ -2644,7 +2644,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 眼前的威脅是否真的已經迫近？如果真的決定作戰，我們又準備留下什麼樣的戰後世界？華瑟的義戰論強調政治共同體的判斷及其責任，因為戰爭的開端始於我們的判斷；而無論結果如何，最後責任也只能止於我們。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240820152223-6e2058776eb6633c0eb3eb35c3089447-w400.jpg&q=75" alt="葉浩／調整二戰敘事下歐亞時差的巨著──導讀《二戰》"></div><p align="center"><em>葉浩／調整二戰敘事下歐亞時差的巨著──導讀《二戰》</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240820152223-6e2058776eb6633c0eb3eb35c3089447-w400.jpg?w=800&ssl=1&quality=75" alt="葉浩／調整二戰敘事下歐亞時差的巨著──導讀《二戰》"></div><p align="center"><em>葉浩／調整二戰敘事下歐亞時差的巨著──導讀《二戰》</em></p>
 
 本書將東亞人民的實際經驗與集體記憶納入更廣大的敘述中，一方面讓日德義成為第二次「世界」大戰的共同主角，另方面則藉此呈現交戰雙方在軍事、經濟、戰略及道德層面上的考量、計算與失算，因此整體而言並不如戰勝國之後所宣稱的那樣為自由和民主而戰。
 
@@ -2652,11 +2652,11 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 珍珠港事變後，美國裡超過11萬名日裔被視為國家之敵，被送到各地拘留營。移民第二代的是松豐三郎（Fred Korematsu）起身反抗，以他為名的判決，終成美國法律史上記錄種族壓迫的重要一頁。類似日裔移民的故事，由大塚茱麗（Julie Otsuka）寫為小說《天皇蒙塵》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20231025152938-5be01baf3f8b3ea9c00954e69219d415-w400.jpg&q=75" alt="沖繩戰役中最不忍直視的一頁：萬名「戰歿」的孩子們"></div><p align="center"><em>沖繩戰役中最不忍直視的一頁：萬名「戰歿」的孩子們</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20231025152938-5be01baf3f8b3ea9c00954e69219d415-w400.jpg?w=800&ssl=1&quality=75" alt="沖繩戰役中最不忍直視的一頁：萬名「戰歿」的孩子們"></div><p align="center"><em>沖繩戰役中最不忍直視的一頁：萬名「戰歿」的孩子們</em></p>
 
 沖繩為紀念戰後50週年建立「和平之礎」，銘刻所有沖繩戰中死亡的人名，不因國籍、人種有別，也不區分敵我，旨在向世界傳達戰爭的悲慘和無意義。然而，究竟有多少孩子被捲入沖繩戰，在戰場上活下來或喪命？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20221109145244-6edefdf47ea410f9a25902dfb7ca0b39-w400.jpg&q=75" alt="歷史學家對大屠殺的靈魂拷問：普通人一對一殺戮普通人，如何可能？"></div><p align="center"><em>歷史學家對大屠殺的靈魂拷問：普通人一對一殺戮普通人，如何可能？</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20221109145244-6edefdf47ea410f9a25902dfb7ca0b39-w400.jpg?w=800&ssl=1&quality=75" alt="歷史學家對大屠殺的靈魂拷問：普通人一對一殺戮普通人，如何可能？"></div><p align="center"><em>歷史學家對大屠殺的靈魂拷問：普通人一對一殺戮普通人，如何可能？</em></p>
 
 大屠殺令人心驚，是因為讓一位位普通人變成劊子手的因素與情境，未必那麼罕見。以《普通人》書中研究的第101後備警察營來說，執行納粹命令的第一線劊子手，就是普通的中年男子們⋯⋯
 

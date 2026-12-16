@@ -1,3 +1,11 @@
+### https://www.facebook.com/share/v/1DqJGEqsrm/?mibextid=wwXIfr
+
+*2026-12-16 11:58｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1DqJGEqsrm/?mibextid=wwXIfr
+
+
+---
 ### 【感謝您的訂購｜Apple Gift Card 訂單通知】
 
 *2026-12-16 11:00｜Cofacts 真的假的（社群查核資料）*
@@ -1511,19 +1519,3 @@ https://youtube.com/shorts/pVk6BMKVKMw?si=E8RaxKDtxpyXDtha
 我8/25出國至尼泊爾禪修~
 
 今再至馬來西亞到明天3月中~似乎超过半年了(7個月)~
-
-
----
-### 當你覺得壓力很大時，看看這張吧（@黃仁勳的聽證會）😬
-
-*2026-12-15 04:48｜Cofacts 真的假的（社群查核資料）*
-
-當你覺得壓力很大時，看看這張吧（@黃仁勳的聽證會）😬
-
-
----
-### (箭頭)到line主頁 / 點右上方齒輪圖示[設定] / 選擇[聊天] / 打開[偵測疑網站]
-
-*2026-12-15 04:44｜Cofacts 真的假的（社群查核資料）*
-
-(箭頭)到line主頁 / 點右上方齒輪圖示[設定] / 選擇[聊天] / 打開[偵測疑網站]

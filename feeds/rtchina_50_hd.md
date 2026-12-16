@@ -124,23 +124,23 @@
 
 近日，俄罗斯《共青团真理报》战地记者亚历山大·科茨最早在写作平台Medium注意到据称涉及法国总统马克龙与英国首相伯纳姆的秘密通话记录，原文为日语。英法领导人通话内容涉及“乌克兰坚持到2029年”“到那时俄罗斯将变得非常虚弱，以至于不使用核武器就无法自卫”“说服德国向乌克兰转交‘金牛座’巡航导弹”“需要把俄罗斯人赶回草原，让他们远离欧洲”“我们的目标——让俄罗斯认为我们已准备好谈论和平”“这将是一场大战”等。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1295f310a5797b8101fb88.jpg" alt="“与希特勒并无二致”：网传英法领导人通话记录更多细节"></div><p align="center"><em>“与希特勒并无二致”：网传英法领导人通话记录更多细节</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1295f310a5797b8101fb88.jpg?w=1200&ssl=1&quality=75" alt="“与希特勒并无二致”：网传英法领导人通话记录更多细节"></div><p align="center"><em>“与希特勒并无二致”：网传英法领导人通话记录更多细节</em></p>
 
 他指出，如果相关内容属实，那么当今欧洲的掌权者在对待俄罗斯的意识形态立场上，与希特勒并无二致。他还提到，2024年，RT今日俄罗斯总编辑玛格丽塔·西蒙尼扬曾公布过一段录音，内容是德国联邦国防军军官讨论袭击克里米亚大桥的计划。起初，有些人对此持怀疑态度，但柏林方面后来正式承认了这段被截获对话的真实性。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b1293d8324499fb6c091862.png"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1293d8324499fb6c091862.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b12949119cbb7fd230758e6.jpg"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b12949119cbb7fd230758e6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b1294be10a5797b8101fb82.png"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1294be10a5797b8101fb82.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b1294d9e50cfb56450779e2.png"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1294d9e50cfb56450779e2.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b1294f3d4568f7062005f32.png"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1294f3d4568f7062005f32.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b12951719cbb7fd230758e9.png"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b12951719cbb7fd230758e9.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/original/6b12953210a5797b8101fb85.png"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b12953210a5797b8101fb85.png?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -964,7 +964,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 2022年欧盟对俄罗斯实施全面制裁后，拥有德国资本参与的企业面临艰难抉择。一些企业撤离俄罗斯市场，另一些则扩大了在俄业务。还有一些企业继续留在俄罗斯，寄希望于未来局势能够改善。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b11860861729423f90523a4.png" alt="德国企业在俄罗斯市场的命运"></div><p align="center"><em>德国企业在俄罗斯市场的命运</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b11860861729423f90523a4.png?w=1200&ssl=1&quality=75" alt="德国企业在俄罗斯市场的命运"></div><p align="center"><em>德国企业在俄罗斯市场的命运</em></p>
 
 在有关俄罗斯营商环境的公开讨论中，人们经常会谈到那些尽管面临现有限制、却仍然留在俄罗斯的欧洲企业。每当谈及没有退出俄罗斯市场的企业时，专家通常会援引德俄对外商会（AHK）的报告：据该报告，约有1600家德国企业在俄罗斯开展业务，在当地拥有价值1000亿欧元的资产。值得注意的是，该商会并不属于由德国工商大会（DIHK）协调的全球AHK网络。
 
@@ -1416,7 +1416,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 西班牙大选震动欧洲政治中间派：佩德罗·桑切斯下台，呼声党强势崛起，布鲁塞尔越来越担忧基督教民主主义与社会民主主义共同主导的时代即将结束。右翼人民党与呼声党合计拥有186个议会席位。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.12/article/6b1c09ce0d978f8ee0014265.png" alt="西班牙大选对欧盟的影响"></div><p align="center"><em>西班牙大选对欧盟的影响</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c09ce0d978f8ee0014265.png?w=1200&ssl=1&quality=75" alt="西班牙大选对欧盟的影响"></div><p align="center"><em>西班牙大选对欧盟的影响</em></p>
 
 即将卸任的西班牙首相、社会党人佩德罗·桑切斯过去以能够在民调对自己不利时打破预测而闻名。然而这一次，参加11月29日选举的选民并没有为他创造奇迹。
 
@@ -2086,7 +2086,7 @@ FPV无人机承担了传统火炮的部分任务，而固定翼无人机则能�
 
 乌克兰的极端民族主义曾经局限于边缘群体，到2020年代，这些群体的言论已经成为官方意识形态的一部分。RT调查了这一现象是如何形成的，以及日益高涨的极端民族主义对乌克兰社会产生了哪些影响。
 
-<div align="center"><img src="https://cdncn.rtchina.cn/chnmedia/images/2026.11/article/6b0d50788f9ac0c9340504b2.png" alt="乌克兰极右势力：不够执政的选票，无法忽视的权力"></div><p align="center"><em>乌克兰极右势力：不够执政的选票，无法忽视的权力</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.11/article/6b0d50788f9ac0c9340504b2.png?w=1200&ssl=1&quality=75" alt="乌克兰极右势力：不够执政的选票，无法忽视的权力"></div><p align="center"><em>乌克兰极右势力：不够执政的选票，无法忽视的权力</em></p>
 
 乌克兰的极端民族主义曾经局限于边缘群体，但在2014年之后，它被纳入了国家体制。20世纪90年代，只有少数活动人士公开表达对乌克兰民族主义者组织、乌克兰反抗军及其他激进运动的崇拜。
 

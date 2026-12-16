@@ -1,3 +1,81 @@
+### 国际成品油价格走低 新一周燃油价格再下调
+
+*2026-12-16 12:20｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/6ce195ff6cb0262b7e6f58f25ae88b06.webp?w=1200&ssl=1&quality=75" alt="国际成品油价格走低 新一周燃油价格再下调"></div><p align="center"><em>国际成品油价格走低 新一周燃油价格再下调</em></p>
+
+（吉隆坡16日讯）财政部宣布，从明日（12月17日）至23日，RON97及无补贴RON95汽油每公升各下调5仙，分别降至3令吉70仙及3令吉37仙；柴油则下调15仙，每公升售价为4令吉22仙。
+
+财政部今日发文告指出，根据自动定价机制（APM）计算期间，区域市场的成品油价格下跌，其中柴油价格跌幅较汽油更大，因此带动本周燃油价格下调。
+
+至于享有补贴的燃油价格则维持不变，包括昌明惠泽RON95汽油补贴计划（BUDI95）每公升1令吉99仙、昌明柴油补贴计划（BUDI Diesel）每公升2令吉10仙、补贴汽油管制系统（SKPS）每公升2令吉05仙，以及补贴柴油管制系统（SKDS）每公升2令吉15仙。
+
+财政部表示，昌明政府将继续通过针对性燃油补贴，保护人民及企业免受燃油价格波动影响，同时确保国内燃油供应充足。
+
+财政部指出，根据《2027年财政预算案》，政府预计将拨出约400亿令吉作为燃油补贴。
+
+中东局势推高国际油价 无补贴燃油全面涨35仙
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/01/46e4f52adc87c4b4df6d6939e21cf1e6.jpg?w=1200&ssl=1&quality=75" alt="中东局势推高国际油价 无补贴燃油全面涨35仙"></div>
+
+【每周油价】无补贴汽油柴油价格 每公升降5仙
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/11/09422e203ae1185216777a7d20196b40.jpg?w=1200&ssl=1&quality=75" alt="【每周油价】无补贴汽油柴油价格 每公升降5仙"></div>
+
+RON97及无补贴RON95降5仙 柴油降10仙
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/694a45cb8659bbebd2a7f4066399cfb3.jpg?w=1200&ssl=1&quality=75" alt="RON97及无补贴RON95降5仙 柴油降10仙"></div>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/99b9a783b17dcd4097a0548daeb7aa13.jpg?w=1200&ssl=1&quality=75" alt="国际油价回落 新一周油价全面下调25仙"></div><p align="center"><em>国际油价回落 新一周油价全面下调25仙</em></p>
+
+標籤：BUDI95、燃油价格、RON95、柴油
+
+
+---
+### 窝藏及雇用非法外劳 雪州移民局开罚385万
+
+*2026-12-16 12:00｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/92022c58d325646d935df7ff8af95a35.webp?w=1200&ssl=1&quality=75" alt="窝藏及雇用非法外劳 雪州移民局开罚385万"></div><p align="center"><em>窝藏及雇用非法外劳 雪州移民局开罚385万</em></p>
+
+（莎阿南16日讯）雪兰莪州移民局今年1月至11月向窝藏及雇用非法外籍人士的雇主开出罚单，累计征收385万令吉罚款。
+
+雪州移民局代局长莫哈末胡赛里卡马鲁丁指出，当局在这11个月内展开521次执法行动，检查1万6891人，并逮捕171名本地及外籍雇主。
+
+他说，当局针对窝藏外籍人士的案件开出139张罚单，另有11宗涉及雇用没有合法准证的外籍员工，以及10宗允许非法外籍人士逗留在营业场所的案件。
+
+“所有罚单皆根据1959/63年移民法令第56（1）（d）、55B及55E条文开出。”
+
+他今日在雪州移民局办公室出席媒体交流活动时说，当局也接获其他执法机构移交的案件，并据此逮捕另外131人，涉及单位包括大马皇家警察、马来西亚海事执法机构（APMM），以及国内贸易及生活成本部。
+
+莫哈末胡赛里指出，遭采取行动的雇主大多是本地人，他们通常以劳动力短缺为由，聘用非法外籍人士。
+
+不过，他强调，雇主不应滥用外籍员工准证、雇用逾期逗留的员工，或聘请没有合法旅行证件的人士。
+
+他透露，雪州移民局在同一期间共扣留3485名涉及各种移民罪行的外籍人士，其中以孟加拉籍人士最多，达974人，其次是缅甸籍954人、印尼籍685人、印度籍389人及巴基斯坦籍153人。
+
+从地区来看，八打灵县录得最多逮捕人数，共1430人，其次是巴生县（1252人）、乌鲁冷岳县（298人）、鹅唛县（192人）及瓜拉冷岳县（103人）。
+
+他说，当局共开档调查404宗案件，1423人被控上法庭，另有1412名外籍人士被遣返回国。
+
+另一方面，雪州移民局同期录得8372万令吉收入。
+
+其中，移民遣返计划2.0（PRM 2.0）贡献最高，占总收入的37.8%；外籍员工组占32%，执法组占14.6%，签证、准证及许可证组占10.3%，安全及护照组则占5.3%。
+
+莫哈末胡赛里也指出，士毛月移民扣留营同期记录7911名外籍人士入营，其中2427人被控上法庭，3447人则被转移或遣返回国。
+
+至于吉隆坡国际机场（KLIA）移民扣留营，共有4085人入营，其中2634人通过航空门户被转移或遣返，另有754人完成提控程序。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/3b0656cf8f1a2ffebad28920e5357bde.webp?w=1200&ssl=1&quality=75" alt="移民局10个月开罚9178万 雇主罚款占54.5%"></div><p align="center"><em>移民局10个月开罚9178万 雇主罚款占54.5%</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6729482bf69725a0bccc6688ed044f8c.jpg?w=1200&ssl=1&quality=75" alt="移民局凌晨突击卡尤阿拉组屋 255外籍人士落网"></div><p align="center"><em>移民局凌晨突击卡尤阿拉组屋 255外籍人士落网</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6b5d23506ba710c55fbc8fe9964d0df7.jpg?w=1200&ssl=1&quality=75" alt="雪州6地点展开联合取缔行动 移民局逮捕68名外籍人士"></div><p align="center"><em>雪州6地点展开联合取缔行动 移民局逮捕68名外籍人士</em></p>
+
+標籤：移民局、外籍人士、雇主
+
+
+---
 ### 7菲籍男子被控持械非法入境 待传通译员认罪与否明揭晓
 
 *2026-12-16 11:43｜马新社*
@@ -1018,46 +1096,6 @@ SARA全民援助金是一项一次性100令吉援助，款项已存入所有符�
 
 
 ---
-### NSRC今年拦截876万 已归还1502万给网诈受害者
-
-*2026-12-16 04:45｜马新社*
-
-在2022年至今年11月期间，国家诈骗应对中心（NSRC）成功把1502万令吉归还给网络诈骗受害者。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/10/8770c3f8eed88fc09632ac2627ad05bb.jpg?w=1200&ssl=1&quality=75" alt="NSRC今年拦截876万 已归还1502万给网诈受害者"></div><p align="center"><em>NSRC今年拦截876万 已归还1502万给网诈受害者</em></p>
-
-（吉隆坡16日讯）2022年至今年11月期间，国家诈骗应对中心（NSRC）成功把1502万令吉归还给网络诈骗受害者。
-
-内政部副部长拿督斯里山苏安努亚指出，在相同期间，多达3705万令吉遭扣押。
-
-“仅在今年1月至11月期间，NSRC接获25万3155通电话，成功拦截876万令吉，另有1180万令吉被扣押，以及成功把769万令吉归还给受害者。”
-
-他今天在国会上议院问答环节，针对拿督尼尔森上议员询问关于NSRC、警方及金融机构之间，协调加速冻结网诈交易的成效，以及为提高归还给受害者的款额所采取的改善措施，如此答复。
-
-山苏安努亚说，改善措施涉及分阶段把警方的报案系统与国家反诈骗平台（NFP）整合，以便更迅速地传递资料，并减少采取后续行动时的延误。
-
-他表示，当局也加强使用NFP，以加快金融机构之间共享交易资料、追踪收款账户及协调拦截款项的行动。
-
-针对尼尔森提出关于加速归还款项的附加提问，山苏安努亚说，一个银行户头可能涉及多宗诈骗案及不同的受害者，因此警方必须细查及追查，才能考虑归还款项。
-
-“可归还的款项总额胥视调查结果、成功追踪到的款项去向及余额，以及法庭的裁决。”
-
-NSRC 2022年10月成立 997热线24小时运作
-
-NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包括追踪及拦截受害者的资金流向，民众可通过24小时运作的997热线联络该中心。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/ccc4292464b687035adb00df790415b4.png?w=1200&ssl=1&quality=75" alt="追回516万诈骗款项归还受害者 赛夫丁：人民直接感受执法成果"></div><p align="center"><em>追回516万诈骗款项归还受害者 赛夫丁：人民直接感受执法成果</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/1a953b13e7ee02d298849ca4983eea31.jpg?w=1200&ssl=1&quality=75" alt="1月接逾1.9万宗诈骗举报 冻结24亿.13%退还受害者"></div><p align="center"><em>1月接逾1.9万宗诈骗举报 冻结24亿.13%退还受害者</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/ea1a58fd651f96b5cbeba44104cb4dc1.png?w=1200&ssl=1&quality=75" alt="部长：强化网骗受害者保障 研究效法外国退款机制及鞭刑"></div><p align="center"><em>部长：强化网骗受害者保障 研究效法外国退款机制及鞭刑</em></p>
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/4c27dc7de895c8d99d6e765dcd182011.jpg?w=1200&ssl=1&quality=75" alt="诈骗集团10分钟内转走90%存款 内长：首两小时投报冻结最关键"></div><p align="center"><em>诈骗集团10分钟内转走90%存款 内长：首两小时投报冻结最关键</em></p>
-
-標籤：NSRC、网络诈骗、受害者、山苏安努亚
-
-
----
 ### 网民促地方政府主动处理投诉 勿等大臣亲自介入才行动
 
 *2026-12-16 06:22｜雪兰莪媒体团队*
@@ -1677,44 +1715,6 @@ Threads用户muf_qa更公开呼吁恢复地方政府选举，以推动市议会�
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e5ea1ded254c743258a848058d9b4147.jpg?w=1200&ssl=1&quality=75" alt="梳邦马来甘榜水灾频传 雪州拟建微型隧道防河水倒灌"></div><p align="center"><em>梳邦马来甘榜水灾频传 雪州拟建微型隧道防河水倒灌</em></p>
 
 標籤：防洪、依兹汉、工作坊、水灾
-
-
----
-### 雪州4地点今日大平卖 12种超值商品待采购
-
-*2026-12-16 00:30｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/132b7b44d8d0350a5007a51ba3c323ec.jpg?w=1200&ssl=1&quality=75" alt="雪州4地点今日大平卖 12种超值商品待采购"></div><p align="center"><em>雪州4地点今日大平卖 12种超值商品待采购</em></p>
-
-（莎阿南16日讯）益山慈悯市集今日移师至雪兰莪州4个地点大平卖，共有12种超值日用品与厨房食材，供民采购。
-
-雪州农业发展机构（PKPS）在脸书贴文表示，市集将于上午9时30分至下午1时开卖。
-
-今日设市集的州选区分别是淡江、双溪武隆、甘榜东姑及乌鲁柏南。
-
-由雪州政府推出的“雪州人民市集”，如今与雪州国内贸易和生活成本局合作，易名为益山慈悯市集（Jualan Ehsan Rahmah）。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/88e9897c40a378b614a1faed615902f1.jpg?w=1200&ssl=1&quality=75"></div>
-
-市集商品新价格将从2026年1月起生效，其中小幅度调整的只有鱼，即从6令吉调至6令吉50仙，而纸尿片则是从10令吉降价至8令吉。
-
-至于其他厨房食材和商品都维持原价，即肉鸡（10令吉）、牛肉（10令吉）、一托B级鸡蛋（9令吉）、白米（12令吉）、2公斤食用油（10令吉）、面粉（2令吉）、沙丁鱼罐头（5令吉50仙）、洗衣皂（14令吉）、米粉（2令吉50仙）、饼干（3令吉）。
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/1cecebc0d45667759daac8879de31168.jpg?w=1200&ssl=1&quality=75" alt="促销市集明到4地点开市 附近居民勿错过"></div><p align="center"><em>促销市集明到4地点开市 附近居民勿错过</em></p>
-
-配合雪州苏丹诞辰 益山慈悯市集明起休市两天
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3e36afd54f077c8008dda4a130d08df1.jpg?w=1200&ssl=1&quality=75" alt="配合雪州苏丹诞辰 益山慈悯市集明起休市两天"></div>
-
-雪州促销市集又来咯！ 4地点售12种超值日用品
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/3d5973bbc5cf0a643f41e6dedaf8ed72.jpg?w=1200&ssl=1&quality=75" alt="雪州促销市集又来咯！ 4地点售12种超值日用品"></div>
-
-PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1455f2beb18fe41edaec0d8d6b87e71c.webp?w=1200&ssl=1&quality=75" alt="PKPS总执行长获国际奖项提名 角逐香港LET全球领导力大奖"></div>
-
-標籤：PKPS、益山慈悯市集
 
 
 ---

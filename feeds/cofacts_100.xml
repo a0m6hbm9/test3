@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-16T11:00:45.648000+00:00</updated>
+  <updated>2026-12-16T11:58:51.068000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/1ab0c763puh48</id>
+    <title>https://www.facebook.com/share/v/1DqJGEqsrm/?mibextid=wwXIfr</title>
+    <updated>2026-12-16T11:58:51.068000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1DqJGEqsrm/?mibextid=wwXIfr
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1ab0c763puh48"/>
+    <summary>https://www.facebook.com/share/v/1DqJGEqsrm/?mibextid=wwXIfr</summary>
+    <published>2026-12-16T11:58:51.068000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/c6olujjz4hpw</id>
     <title>【感謝您的訂購｜Apple Gift Card 訂單通知】</title>
@@ -1944,31 +1957,5 @@
     <link href="https://cofacts.tw/article/1up9ai9bhyj2z"/>
     <summary>請教一下各位大大：</summary>
     <published>2026-12-15T04:51:51.947000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1t832cylrayv9</id>
-    <title>當你覺得壓力很大時，看看這張吧（@黃仁勳的聽證會）😬</title>
-    <updated>2026-12-15T04:48:58.095000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>當你覺得壓力很大時，看看這張吧（@黃仁勳的聽證會）😬
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1t832cylrayv9"/>
-    <summary>當你覺得壓力很大時，看看這張吧（@黃仁勳的聽證會）😬</summary>
-    <published>2026-12-15T04:48:58.095000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1kg0jntbatnl</id>
-    <title>(箭頭)到line主頁 / 點右上方齒輪圖示[設定] / 選擇[聊天] / 打開[偵測疑網站]</title>
-    <updated>2026-12-15T04:44:34.670000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>(箭頭)到line主頁 / 點右上方齒輪圖示[設定] / 選擇[聊天] / 打開[偵測疑網站]
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1kg0jntbatnl"/>
-    <summary>(箭頭)到line主頁 / 點右上方齒輪圖示[設定] / 選擇[聊天] / 打開[偵測疑網站]</summary>
-    <published>2026-12-15T04:44:34.670000+00:00</published>
   </entry>
 </feed>

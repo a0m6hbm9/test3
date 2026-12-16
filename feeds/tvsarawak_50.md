@@ -1,3 +1,23 @@
+### 老越男婴遭人遗弃 福利局寻生母近亲
+
+*2026-12-16 11:48｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/935887891_2558018608020327_3729522649677797355_n.jpg?w=800&ssl=1&quality=60"></div>
+
+（林梦16日讯）林梦省社会福利局（JKM）正在寻找一名遭遗弃的10天大男婴生母或近亲，以协助办理出生登记手续、确认其公民身份，并安排长期照护事宜。
+
+这名男婴于本月6日，在老越达密路（Jalan Lawas Damit）甘榜加雅拉玛（Kampung Gaya Lama）一间没有门牌号码的住家外被发现，身旁留有一张纸条，注明男婴为伦巴旺族（Lun Bawang）。
+
+林梦省社会福利局指出，寻找男婴生母或近亲，对于完善其出生登记手续、核实公民身份，以及安排未来长期照护至关重要。
+
+该局也强调，所有提供的资料及知情人士身份均将受到严格保密。
+
+目前，该名男婴已根据法庭昨日（15日）发出为期一个月的临时照护令，接受妥善照护。
+
+林梦省社会福利局呼吁，任何知情人士或男婴亲属，可联系林梦省社会福利局官员朱吉安娜（Jujiana Jouyah Jubang），联络号码为016-8025580或085-211930，或亲自前往林梦省社会福利局办事处提供相关资料。
+
+
+---
 ### 印尼警方移交主嫌 大马警方接手查案
 
 *2026-12-16 11:15｜Jeeridyne*
@@ -126,38 +146,6 @@
 
 
 ---
-### 德利航运携手国际回收集团 拟在砂建化学回收设施
-
-*2026-12-16 09:23｜Siaw Yan*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-16-171832.jpg?w=800&ssl=1&quality=75"></div>
-
-（古晋16日讯）大马证券交易所主板上市公司德利航运有限公司（HUBLine Berhad），与国际塑料废弃物化学回收集团Corsair Group International正式建立战略合作伙伴关系，携手在我国开发废弃物资源化及化学回收设施，推动循环经济发展。
-
-双方于12月16日发布的文告指出，计划于2027年启动砂首座相关设施的开发工作，并放眼于2028年投入商业运营，惟仍须获得相关监管机构批准。
-
-Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前在泰国及芬兰均设有相关业务设施。
-
-双方已向砂政府提呈项目建议，并就有关循环经济倡议获得积极且具建设性的反馈。
-
-根据规划，拟议项目将采用综合废弃物资源化模式，通过建设现代化废弃物分拣设施，对混合城市固体废弃物进行分类及回收，减少最终送往垃圾填埋场的废弃物数量。
-
-双方也将探索其他废弃物的回收及加工潜能，进一步提升资源利用价值。
-
-砂项目将借鉴Corsair集团在泰国及芬兰的技术与运营经验，通过热解技术（Pyrolysis），将适合处理的废塑料转化为热解油，作为石化企业生产新塑料产品的替代原料。
-
-目前，Corsair集团已与国际石化企业建立承购合作关系，包括签订多年期废塑料热解油供应协议，为拟议设施的商业化发展提供市场支持。
-
-作为战略合作的一部分，双方也将共同探索在大马开发塑料信用额（Plastic Credits）的机会，并与金融机构接洽，探讨潜在融资方案。
-
-双方计划以砂为起点，逐步在全国各地建立废弃物资源化及化学回收设施网络，同时拓展垃圾填埋场废弃物回收及管理业务。
-
-有关倡议符合大马《2025年至2035年固体废弃物循环经济蓝图》，也契合砂2030年后冠病发展策略（PCDS 2030）及砂2030年可持续发展蓝图的绿色经济发展愿景。
-
-双方表示，将继续与政府及相关利益方紧密合作，推动项目落实，进一步提升我国废弃物管理及资源回收能力，促进可持续循环经济发展。
-
-
----
 ### The Cats turun tanpa lapan tonggak, Aidil tetap optimis
 
 *2026-12-15 15:13｜Shafik Ahmad*
@@ -238,6 +226,26 @@ Kes disiasat mengikut Seksyen 302 Kanun Keseksaan kerana membunuh. – TVS
 
 
 ---
+### ADUN Muara Tuang bertemu 47 Ketua Ranting PBB
+
+*2026-12-15 13:16｜TVS*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-6.37.44-PM.jpeg?w=800&ssl=1&quality=70"></div>
+
+KOTA SAMARAHAN, 15 Dis: Ahli Dewan Undangan Negeri (ADUN) Muara Tuang, Dr Dayang Nurfizawati Abang Abdul Karim mengadakan pertemuan bersama 47 Ketua Ranting Parti Pesaka Bumiputera Bersatu (PBB) DUN Muara Tuang di Dewan Suarah Kota Samarahan hari ini.
+
+Pertemuan itu turut melibatkan wakil Wanita dan Pemuda Ranting bagi membincangkan pelbagai perkara berkaitan kepentingan serta keperluan masyarakat di kawasan berkenaan.
+
+Dayang Nurfizawati berkata, pertemuan sedemikian memberi ruang kepada semua pihak untuk bertukar pandangan, mendengar suara akar umbi dan mengenal pasti perkara yang perlu diberi perhatian.
+
+“Saya merakamkan penghargaan kepada semua Ketua Ranting serta wakil Wanita dan Pemuda Ranting yang hadir dan meluangkan masa menjayakan pertemuan itu.
+
+“Komitmen serta sokongan semua pihak amat dihargai dalam memastikan hubungan dan kerjasama yang terjalin terus diperkukuh,” katanya.
+
+Beliau berharap pertemuan seumpama itu dapat diteruskan sebagai platform komunikasi dan perkongsian pandangan antara kepimpinan kawasan dengan barisan kepimpinan ranting demi kepentingan bersama.-TVS
+
+
+---
 ### Polis kenal pasti dua lagi dalang sindiket dadah Devid Udin - JSJN
 
 *2026-12-15 14:34｜TVS*
@@ -262,23 +270,35 @@ Hussein mengetuai delegasi JSJN Bukit Aman ke Jakarta bagi urusan penyerahan Dev
 
 
 ---
-### ADUN Muara Tuang bertemu 47 Ketua Ranting PBB
+### 德利航运携手国际回收集团 拟在砂建化学回收设施
 
-*2026-12-15 13:16｜TVS*
+*2026-12-16 09:23｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-6.37.44-PM.jpeg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-16-171832.jpg?w=800&ssl=1&quality=75"></div>
 
-KOTA SAMARAHAN, 15 Dis: Ahli Dewan Undangan Negeri (ADUN) Muara Tuang, Dr Dayang Nurfizawati Abang Abdul Karim mengadakan pertemuan bersama 47 Ketua Ranting Parti Pesaka Bumiputera Bersatu (PBB) DUN Muara Tuang di Dewan Suarah Kota Samarahan hari ini.
+（古晋16日讯）大马证券交易所主板上市公司德利航运有限公司（HUBLine Berhad），与国际塑料废弃物化学回收集团Corsair Group International正式建立战略合作伙伴关系，携手在我国开发废弃物资源化及化学回收设施，推动循环经济发展。
 
-Pertemuan itu turut melibatkan wakil Wanita dan Pemuda Ranting bagi membincangkan pelbagai perkara berkaitan kepentingan serta keperluan masyarakat di kawasan berkenaan.
+双方于12月16日发布的文告指出，计划于2027年启动砂首座相关设施的开发工作，并放眼于2028年投入商业运营，惟仍须获得相关监管机构批准。
 
-Dayang Nurfizawati berkata, pertemuan sedemikian memberi ruang kepada semua pihak untuk bertukar pandangan, mendengar suara akar umbi dan mengenal pasti perkara yang perlu diberi perhatian.
+Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前在泰国及芬兰均设有相关业务设施。
 
-“Saya merakamkan penghargaan kepada semua Ketua Ranting serta wakil Wanita dan Pemuda Ranting yang hadir dan meluangkan masa menjayakan pertemuan itu.
+双方已向砂政府提呈项目建议，并就有关循环经济倡议获得积极且具建设性的反馈。
 
-“Komitmen serta sokongan semua pihak amat dihargai dalam memastikan hubungan dan kerjasama yang terjalin terus diperkukuh,” katanya.
+根据规划，拟议项目将采用综合废弃物资源化模式，通过建设现代化废弃物分拣设施，对混合城市固体废弃物进行分类及回收，减少最终送往垃圾填埋场的废弃物数量。
 
-Beliau berharap pertemuan seumpama itu dapat diteruskan sebagai platform komunikasi dan perkongsian pandangan antara kepimpinan kawasan dengan barisan kepimpinan ranting demi kepentingan bersama.-TVS
+双方也将探索其他废弃物的回收及加工潜能，进一步提升资源利用价值。
+
+砂项目将借鉴Corsair集团在泰国及芬兰的技术与运营经验，通过热解技术（Pyrolysis），将适合处理的废塑料转化为热解油，作为石化企业生产新塑料产品的替代原料。
+
+目前，Corsair集团已与国际石化企业建立承购合作关系，包括签订多年期废塑料热解油供应协议，为拟议设施的商业化发展提供市场支持。
+
+作为战略合作的一部分，双方也将共同探索在大马开发塑料信用额（Plastic Credits）的机会，并与金融机构接洽，探讨潜在融资方案。
+
+双方计划以砂为起点，逐步在全国各地建立废弃物资源化及化学回收设施网络，同时拓展垃圾填埋场废弃物回收及管理业务。
+
+有关倡议符合大马《2025年至2035年固体废弃物循环经济蓝图》，也契合砂2030年后冠病发展策略（PCDS 2030）及砂2030年可持续发展蓝图的绿色经济发展愿景。
+
+双方表示，将继续与政府及相关利益方紧密合作，推动项目落实，进一步提升我国废弃物管理及资源回收能力，促进可持续循环经济发展。
 
 
 ---
@@ -432,7 +452,7 @@ Beliau berharap pertemuan seumpama itu dapat diteruskan sebagai platform komunik
 
 *2026-12-16 05:20｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-16T101333.243.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-16T101333.243.png?w=800&ssl=1&quality=75"></div>
 
 （古晋16日讯）砂能源公司前集团首席执行员拿督沙比尼获委任为砂石油公司（PETROS）董事局主席，并于本月1日正式履新。
 
@@ -456,7 +476,7 @@ Beliau berharap pertemuan seumpama itu dapat diteruskan sebagai platform komunik
 
 *2026-12-16 05:14｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Face3ded4-6caf-4719-b1e4-6e18165f2fe6.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/ace3ded4-6caf-4719-b1e4-6e18165f2fe6.webp?w=800&ssl=1&quality=75"></div>
 
 （哥打三马拉汉16日讯）砂大争取近30年的自设教学医院即将实现，预计有关设施将在2027年底或2028年初正式投入运作。
 
@@ -484,7 +504,7 @@ Beliau berharap pertemuan seumpama itu dapat diteruskan sebagai platform komunik
 
 *2026-12-16 04:50｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2023%2F12%2FPIXX-20231222-ENVATO-SCAM.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2023/12/PIXX-20231222-ENVATO-SCAM.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋16日讯）一名41岁男子坠入网上招标采购便携式储能电源的诈骗陷阱，先后进行6次银行转账，最终损失12万2000令吉。
 
@@ -501,25 +521,3 @@ Beliau berharap pertemuan seumpama itu dapat diteruskan sebagai platform komunik
 他说，这起诈骗案导致受害者蒙受12万2000令吉损失。
 
 警方目前援引刑事法典第420条文（欺诈）调查此案。
-
-
----
-### 网络攻击威胁加剧 加拿大强化全民应变
-
-*2026-12-16 04:30｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F03%2Fcyber-security-e1711534512510.jpg&q=75"></div>
-
-（加拿大16日讯）随着网络安全威胁持续升高，加拿大政府近期也遭遇网络攻击，部分政府系统受到影响。为降低网络攻击及数码服务中断对日常生活造成的冲击，当局发布最新应急指南，呼吁民众提前做好防范与应对准备。
-
-根据指南，民众受促预先制定家庭应急计划，以便在通讯或互联网服务中断时，能妥善安排家人联络及应对措施。
-
-当局也建议民众准备少量小面额现金，并备妥足以维持至少3天的应急物资，以应付突发情况。
-
-加拿大紧急事务管理与社区韧性部长埃莉诺奥尔谢夫斯基表示，这项措施旨在确保民众能及时获取可靠资讯，并掌握实用网络安全知识与应对方法，进一步提升家庭及社区应变能力。
-
-同时，加拿大政府也推出国家网络安全行动计划，以强化国家网络防御能力，包括提升网络系统安全，以及加强能源、通讯、交通和金融等关键基础设施防护。
-
-这项行动是在加拿大政府近期遭遇疑似利用人工智能技术辅助发动的网络攻击后推出。有关事件影响部分政府系统，也进一步凸显人工智能技术发展所带来的网络安全风险。
-
-加拿大总理马克卡尼也发出警告，过去几个月，全球网络攻击整体规模可能已扩大至原来10倍，并呼吁国际社会加强合作，共同应对日益严峻的网络安全挑战。

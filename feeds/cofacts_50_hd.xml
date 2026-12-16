@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-16T11:00:45.648000+00:00</updated>
+  <updated>2026-12-16T11:58:51.068000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/1ab0c763puh48</id>
+    <title>https://www.facebook.com/share/v/1DqJGEqsrm/?mibextid=wwXIfr</title>
+    <updated>2026-12-16T11:58:51.068000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/v/1DqJGEqsrm/?mibextid=wwXIfr
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1ab0c763puh48"/>
+    <summary>https://www.facebook.com/share/v/1DqJGEqsrm/?mibextid=wwXIfr</summary>
+    <published>2026-12-16T11:58:51.068000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/c6olujjz4hpw</id>
     <title>【感謝您的訂購｜Apple Gift Card 訂單通知】</title>
@@ -940,18 +953,5 @@
     <link href="https://cofacts.tw/article/wpoezyi9mmoz"/>
     <summary>https://youtu.be/0qJMoryFKyU?si=nHhneM_zPFkh2Q7z</summary>
     <published>2026-12-15T13:04:05.765000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/33hbi3qbzvjlq</id>
-    <title>https://youtu.be/0TfpYRgApTo?si=I-wAFX6w65HZ4Oy0</title>
-    <updated>2026-12-16T10:50:01.538146+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtu.be/0TfpYRgApTo?si=I-wAFX6w65HZ4Oy0
-</p>]]></content>
-    <link href="https://cofacts.tw/article/33hbi3qbzvjlq"/>
-    <summary>https://youtu.be/0TfpYRgApTo?si=I-wAFX6w65HZ4Oy0</summary>
-    <published>2026-12-15T12:51:53.928000+00:00</published>
   </entry>
 </feed>

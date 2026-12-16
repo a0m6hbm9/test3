@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www3.nhk.or.jp/nhkworld/</id>
   <title>NHK World Radio Japan News（English）</title>
-  <updated>2026-12-16T19:29:48+09:00</updated>
+  <updated>2026-12-16T21:11:35+09:00</updated>
   <author>
     <name>NHK World Radio Japan News（English）</name>
   </author>
@@ -234,7 +234,7 @@
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/news/20261216de92675/</id>
     <title>NYT: Nvidia CEO admitted to more relationships</title>
-    <updated>2026-12-16T19:24:25+09:00</updated>
+    <updated>2026-12-16T19:24:00+09:00</updated>
     <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92675_E0000282666_L.jpg&q=75"/>
 </p>
 <p>The New York Times is reporting that Nvidia CEO Jensen Huang has admitted to intimate relationships with more foreign women than he previously acknowledged.
@@ -265,7 +265,7 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-16T19:24:25+09:00</published>
+    <published>2026-12-16T19:24:00+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/news/20261215de92145/</id>
@@ -432,25 +432,29 @@
     <published>2026-12-15T07:53:00+09:00</published>
   </entry>
   <entry>
-    <id>https://www3.nhk.or.jp/nhkworld/news/20261216de92433/</id>
-    <title>US extends Sakhalin-2 LNG import permission for Japan</title>
-    <updated>2026-12-16T16:11:00+09:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92433_E0000280670_L.jpg&q=75"/>
+    <id>https://www3.nhk.or.jp/nhkworld/news/20261216de92343/</id>
+    <title>Olympic figure skaters Miura, Kihara announce marriage</title>
+    <updated>2026-12-16T20:37:00+09:00</updated>
+    <content type="html"><![CDATA[<p>Miura Riku and Kihara Ryuichi, Japan's first Olympic gold medalists in pairs figure skating, have announced their marriage.
 </p>
-<p>The US Treasury Department has renewed permission for Japan to import liquefied natural gas from the Sakhalin-2 project in Russia's Far East.
+<p align="center"><img loading="lazy" src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92343_E0000280242_L.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p>The department said on Monday it had extended the exemption for Japan's transactions related to the project, including LNG imports until June 18 next year. The previous permission was set to expire on Friday.
+<p>The couple, known as "Riku-Ryu," updated their social media accounts on Wednesday.
 </p>
-<p>The US Treasury has imposed sanctions on Russia over Moscow's invasion of Ukraine, including restrictions affecting the Sakhalin-2 project. But it has made an exception for Japan's LNG imports.
+<p>They said they had officially registered their marriage and shared photos of rings on their left ring fingers.
 </p>
-<p>Japanese trading giant Mitsui & Co. holds a 12.5 percent stake in the project, while Mitsubishi Corporation owns 10 percent.
+<p>Miura, who is 24, and 34-year-old Kihara teamed up in 2019. They won two world championships thanks to their precision in executing difficult moves such as lifts and their highly synchronized skating.
 </p>
-<p>The US has repeatedly extended the permission. The latest renewal allows Japan to import LNG from Sakhalin-2 until further notice.
+<p>At the Milano Cortina 2026 Olympic Winter Games in February, Riku-Ryu placed fifth in the short program. But they delivered a stunning performance in the free skate, setting a world record and staging a dramatic comeback to win the gold medal.
 </p>
-<p>Japan's Natural Resources and Energy Agency says 8.9 percent of the country's LNG imports were from Russia in 2025.
+<p>The two retired from competitive skating after the Olympics and announced their engagement in August.
+</p>
+<p>They are currently involved in activities such as producing ice shows to promote pairs figure skating.
+</p>
+<p>In their social media posts, they said they will continue to dedicate themselves to promoting pairs skating as professional skaters, while remaining grateful to everyone who cheers them on and supports them.
 </p>]]></content>
-    <link href="https://www3.nhk.or.jp/nhkworld/news/20261216de92433/"/>
-    <summary>The US Treasury Department has renewed permission for Japan to import liquefied natural gas from the Sakhalin-2 project in Russia's Far East.</summary>
+    <link href="https://www3.nhk.or.jp/nhkworld/news/20261216de92343/"/>
+    <summary>Miura Riku and Kihara Ryuichi, Japan's first Olympic gold medalists in pairs figure skating, have announced their marriage.</summary>
     <category term="News"/>
     <category term="Japan"/>
     <category term="Asia"/>
@@ -461,13 +465,73 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-16T16:11:00+09:00</published>
+    <published>2026-12-16T20:37:00+09:00</published>
+  </entry>
+  <entry>
+    <id>https://www3.nhk.or.jp/nhkworld/news/20261216de92717/</id>
+    <title>India top court seeks confidential report on plane crash</title>
+    <updated>2026-12-16T21:11:35+09:00</updated>
+    <content type="html"><![CDATA[<p>India's Supreme Court has asked the government agency investigating a deadly plane crash last year to submit its final report confidentially. The court says it will review the findings first, before determining whether to make them public.
+</p>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92717_E0000283283_L.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p>The London-bound Air India flight crashed shortly after taking off from the western city of Ahmedabad in June of 2025. The accident killed 260 people, including victims who were on the ground.
+</p>
+<p>A preliminary report by the Aircraft Accident Investigation Bureau said the plane's fuel control switches had moved from the run to cut-off position shortly after take-off. But the report did not establish why this happened.
+</p>
+<p>The court says it will review the findings and decide whether to make them public. But global safety standards set by the the UN's aviation agency say a country must make any final report on a plane crash public within 12 months if possible.
+</p>]]></content>
+    <link href="https://www3.nhk.or.jp/nhkworld/news/20261216de92717/"/>
+    <summary>India's Supreme Court has asked the government agency investigating a deadly plane crash last year to submit its final report confidentially. The court says it will review the findings first, before determining whether to make them public.</summary>
+    <category term="News"/>
+    <category term="Japan"/>
+    <category term="Asia"/>
+    <category term="World"/>
+    <category term="Nuclear"/>
+    <category term="Biz"/>
+    <category term="Tech"/>
+    <category term="NHK"/>
+    <category term="Japan Broadcasting Corporation"/>
+    <category term="Public Broadcaster"/>
+    <published>2026-12-16T21:11:35+09:00</published>
+  </entry>
+  <entry>
+    <id>https://www3.nhk.or.jp/nhkworld/news/20261216de92711/</id>
+    <title>Thailand holds cremation ceremony for Queen Sirikit</title>
+    <updated>2026-12-16T21:09:09+09:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92711_E0000282837_L.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p>Thailand is holding a royal cremation ceremony for Queen Sirikit, the mother of King Maha Vajiralongkorn. She died in October last year at the age of 93.
+</p>
+<p>A royal procession carried the ceremonial urn to a crematorium. The king and queen, Buddhist monks and guards took part.
+</p>
+<p>The Thai government declared Wednesday a special holiday. Thousands of mourners lined the route to pay their final respects.
+</p>
+<p>Queen Sirikit was the wife of the late King Bhumibol Adulyadej, Thailand's longest-reigning monarch. She was referred to as the Queen Mother.
+</p>
+<p>Foreign guests are in attendance for the cremation. They include Japan's Crown Prince and Crown Princess Akishino who have close ties with Thailand's royal family.
+</p>
+<p>The ceremonies conclude Saturday with the enshrinement of Queen Sirikit's remains.
+</p>]]></content>
+    <link href="https://www3.nhk.or.jp/nhkworld/news/20261216de92711/"/>
+    <summary>Thailand is holding a royal cremation ceremony for Queen Sirikit, the mother of King Maha Vajiralongkorn. She died in October last year at the age of 93.</summary>
+    <category term="News"/>
+    <category term="Japan"/>
+    <category term="Asia"/>
+    <category term="World"/>
+    <category term="Nuclear"/>
+    <category term="Biz"/>
+    <category term="Tech"/>
+    <category term="NHK"/>
+    <category term="Japan Broadcasting Corporation"/>
+    <category term="Public Broadcaster"/>
+    <published>2026-12-16T21:09:09+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/news/20261216de92667/</id>
     <title>China: Xi, Trump discuss Taiwan, Japan, Korean Peninsula</title>
     <updated>2026-12-16T19:29:48+09:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92667_E0000282339_L.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92667_E0000282339_L.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>US President Donald Trump and Chinese President Xi Jinping have held their fourth bilateral summit meeting this year. China's Foreign Ministry says the two leaders exchanged views on issues related to Taiwan as well as the situations involving Japan and the Korean Peninsula.
 </p>
@@ -502,72 +566,6 @@
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
     <published>2026-12-16T19:29:48+09:00</published>
-  </entry>
-  <entry>
-    <id>https://www3.nhk.or.jp/nhkworld/news/20261215de92121/</id>
-    <title>India and Vietnam agree trade deals with US</title>
-    <updated>2026-12-15T21:27:03+09:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92121_E0000279193_L.jpg&q=75"/>
-</p>
-<p>The sidelines of the G20 summit in the US have been a hub of diplomatic activity, with India and Vietnam making substantial progress toward separate trade deals with the US.
-</p>
-<p>The announcement of India's deal followed a meeting between Prime Minister Narendra Modi and President Donald Trump.
-</p>
-<p>The Indian government said over the next five years it intends to purchase 500 billion dollars worth of US goods, including aircraft and energy-related products.
-</p>
-<p>The deal comes weeks after the Trump administration floated new tariffs on imports from India and other countries.
-</p>
-<p>The proposed rate for Indian goods was up to 25 percent. The US said it could lower it to 17 percent if the countries reached a trade deal.
-</p>
-<p>Vietnam also reached a substantial agreement in trade negotiations with the US.
-</p>
-<p>The announcement followed a meeting between Vietnamese Communist Party General Secretary and President To Lam and Trump.
-</p>
-<p>The Vietnamese government says companies from both countries have inked deals, including for the purchase of up to 20 Boeing aircraft.
-</p>
-<p>Trump said Vietnam would eliminate tariffs on nearly all US imports and also remove non-tariff barriers.
-</p>]]></content>
-    <link href="https://www3.nhk.or.jp/nhkworld/news/20261215de92121/"/>
-    <summary>The sidelines of the G20 summit in the US have been a hub of diplomatic activity, with India and Vietnam making substantial progress toward separate trade deals with the US.</summary>
-    <category term="News"/>
-    <category term="Japan"/>
-    <category term="Asia"/>
-    <category term="World"/>
-    <category term="Nuclear"/>
-    <category term="Biz"/>
-    <category term="Tech"/>
-    <category term="NHK"/>
-    <category term="Japan Broadcasting Corporation"/>
-    <category term="Public Broadcaster"/>
-    <published>2026-12-15T21:27:03+09:00</published>
-  </entry>
-  <entry>
-    <id>https://www3.nhk.or.jp/nhkworld/news/20261215de92124/</id>
-    <title>About 50 trapped in Indian mine after fatal blast</title>
-    <updated>2026-12-15T21:21:21+09:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92124_E0000278690_L.jpg&q=75"/>
-</p>
-<p>Rescue teams in India are racing to reach dozens of workers trapped underground after an explosion at a coal mine in the country's east. Authorities say one person died in the blast and they believe about 50 others are still stranded inside the mine.
-</p>
-<p>The explosion occurred on Sunday at a site managed by a state-run company in West Bengal. Authorities say that in addition to the worker who died, four people were injured.
-</p>
-<p>The rescue operation has been hampered by high levels of carbon monoxide and methane gas resulting from damage to ventilation and other equipment.
-</p>
-<p>Authorities are still trying to determine the cause of the explosion.
-</p>]]></content>
-    <link href="https://www3.nhk.or.jp/nhkworld/news/20261215de92124/"/>
-    <summary>Rescue teams in India are racing to reach dozens of workers trapped underground after an explosion at a coal mine in the country's east. Authorities say one person died in the blast and they believe about 50 others are still stranded inside the mine.</summary>
-    <category term="News"/>
-    <category term="Japan"/>
-    <category term="Asia"/>
-    <category term="World"/>
-    <category term="Nuclear"/>
-    <category term="Biz"/>
-    <category term="Tech"/>
-    <category term="NHK"/>
-    <category term="Japan Broadcasting Corporation"/>
-    <category term="Public Broadcaster"/>
-    <published>2026-12-15T21:21:21+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/news/20261215de91593/</id>
@@ -711,10 +709,48 @@
     <published>2026-12-14T12:24:18+09:00</published>
   </entry>
   <entry>
+    <id>https://www3.nhk.or.jp/nhkworld/news/20261215de92121/</id>
+    <title>India and Vietnam agree trade deals with US</title>
+    <updated>2026-12-15T21:27:03+09:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92121_E0000279193_L.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p>The sidelines of the G20 summit in the US have been a hub of diplomatic activity, with India and Vietnam making substantial progress toward separate trade deals with the US.
+</p>
+<p>The announcement of India's deal followed a meeting between Prime Minister Narendra Modi and President Donald Trump.
+</p>
+<p>The Indian government said over the next five years it intends to purchase 500 billion dollars worth of US goods, including aircraft and energy-related products.
+</p>
+<p>The deal comes weeks after the Trump administration floated new tariffs on imports from India and other countries.
+</p>
+<p>The proposed rate for Indian goods was up to 25 percent. The US said it could lower it to 17 percent if the countries reached a trade deal.
+</p>
+<p>Vietnam also reached a substantial agreement in trade negotiations with the US.
+</p>
+<p>The announcement followed a meeting between Vietnamese Communist Party General Secretary and President To Lam and Trump.
+</p>
+<p>The Vietnamese government says companies from both countries have inked deals, including for the purchase of up to 20 Boeing aircraft.
+</p>
+<p>Trump said Vietnam would eliminate tariffs on nearly all US imports and also remove non-tariff barriers.
+</p>]]></content>
+    <link href="https://www3.nhk.or.jp/nhkworld/news/20261215de92121/"/>
+    <summary>The sidelines of the G20 summit in the US have been a hub of diplomatic activity, with India and Vietnam making substantial progress toward separate trade deals with the US.</summary>
+    <category term="News"/>
+    <category term="Japan"/>
+    <category term="Asia"/>
+    <category term="World"/>
+    <category term="Nuclear"/>
+    <category term="Biz"/>
+    <category term="Tech"/>
+    <category term="NHK"/>
+    <category term="Japan Broadcasting Corporation"/>
+    <category term="Public Broadcaster"/>
+    <published>2026-12-15T21:27:03+09:00</published>
+  </entry>
+  <entry>
     <id>https://www3.nhk.or.jp/nhkworld/news/20261215de92118/</id>
     <title>ANA member services resume after cyberattack</title>
     <updated>2026-12-15T20:48:00+09:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92118_E0000278579_L.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92118_E0000278579_L.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>All Nippon Airways says it has resumed online check-in and other services for loyalty program members following a cyberattack.
 </p>
@@ -842,7 +878,7 @@
     </author>
     <content type="html"><![CDATA[<p>"Shodo," the art of writing characters with a brush and ink is deeply linked to life in Japan. You can find it everywhere. People still use Shodo in letters and many, including kids at school, create the first calligraphy of the new year with it, called Kakizome. Earlier this month, UNESCO decided to add Shodo to its Representative List of the Intangible Cultural Heritage of Humanity. One Tokyo teacher was instrumental in helping the traditional art form grab UNESCO's attention.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261209de88766_E0000257444_L.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261209de88766_E0000257444_L.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>Koike Kasumi has been teaching Shodo for 40 years. About 80 students, mostly neighborhood kids, currently attend Koike's class after school or on weekends. They come to learn the basic brushstrokes, appreciation for the tools, and to strive until practice makes perfect. It all happens in a classroom that's filled with the aroma of sumi, the Japanese word for the ink used in Shodo. A video featuring Koike's students promotes Shodo's values and how the art form is passed through generations. It was included in the application to UNESCO and made an impact on the nominations committee.
 </p>
@@ -883,7 +919,7 @@
     </author>
     <content type="html"><![CDATA[<p>The vacant desks are a telltale sign. So are the morning rollcalls punctuated by silence. About 4 percent of children at elementary and junior high school age in Japan are absentees. The reasons they don't attend are often highly complex, but support is growing for these young stayaways and their parents.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261208de88187_E0000252982_L.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261208de88187_E0000252982_L.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>"I think kids who are absent from school don't really like adults who act too much like grown-ups," says a 15-year-old boy in Tokyo who stopped attending school five years ago. He has struggled with sleep, and relies on medication to prevent him from waking up. But he has since returned to class, and even chosen a high school for next year.
 </p>
@@ -1081,7 +1117,7 @@
     </author>
     <content type="html"><![CDATA[<p>Character goods and sparkling toy accessories from Japan's Heisei era of the 1990s and 2000s are making a comeback. Leading the nostalgia-driven "Heisei Girl" trend are women buying products that bring back happy childhood memories. The phenomenon is driving sales, ranging from capsule toys costing just a few hundred yen to luxury jewelry worth thousands of dollars.
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80329_E0000208481_L.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000208481_L.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>Pendant accessories sold in sets with chocolate came out at the end of the 1970s. The joy of opening the box and finding which design you got thrilled young girls across Japan. With a stone in the middle of plastic and sold for less than two dollars, these "candy store jewels" are charming women once again.
 </p>

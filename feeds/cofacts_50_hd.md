@@ -1,3 +1,11 @@
+### https://www.facebook.com/share/v/1DqJGEqsrm/?mibextid=wwXIfr
+
+*2026-12-16 11:58｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1DqJGEqsrm/?mibextid=wwXIfr
+
+
+---
 ### 【感謝您的訂購｜Apple Gift Card 訂單通知】
 
 *2026-12-16 11:00｜Cofacts 真的假的（社群查核資料）*
@@ -681,11 +689,3 @@ https://www.facebook.com/share/r/1Dc5Hcjqri/?mibextid=wwXIfr
 *2026-12-15 13:04｜Cofacts 真的假的（社群查核資料）*
 
 https://youtu.be/0qJMoryFKyU?si=nHhneM_zPFkh2Q7z
-
-
----
-### https://youtu.be/0TfpYRgApTo?si=I-wAFX6w65HZ4Oy0
-
-*2026-12-15 12:51｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/0TfpYRgApTo?si=I-wAFX6w65HZ4Oy0

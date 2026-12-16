@@ -1,3 +1,13 @@
+### NZ residents told to stock three days of essentials amid cyber threats
+
+*2026-12-16 12:08｜Annabel Bowles*
+
+New Zealanders have also been encouraged to have at least two bank accounts following a spike in cyber crime across the globe.
+
+標籤：Cyber Security、Cyber Crime
+
+
+---
 ### Josh Hazlewood joins Pat Cummins, ruled out of second Test against New Zealand
 
 *2026-12-16 10:28*
@@ -235,13 +245,3 @@ A strong high pressure system this Christmas will control the weather across sou
 Sterling Mervyn Free pleaded guilty in 2019, when he was 27, to multiple offences including taking a child for immoral purposes and indecent treatment of a child under 12.
 
 標籤：Courts、Sexual Offences
-
-
----
-### Police continue search for missing teenage girl near Ballarat
-
-*2026-12-16 06:06｜Coco Veldkamp*
-
-Victoria Police are continuing to search for a 17-year-old girl who disappeared near the regional city of Ballarat.
-
-標籤：Missing Person

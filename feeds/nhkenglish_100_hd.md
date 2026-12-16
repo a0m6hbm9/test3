@@ -296,23 +296,67 @@ It also referenced the pop group Arashi, which brought its activities to a close
 
 
 ---
-### US extends Sakhalin-2 LNG import permission for Japan
+### Olympic figure skaters Miura, Kihara announce marriage
 
-*2026-12-16 16:11*
+*2026-12-16 20:37*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92433_E0000280670_L.jpg&q=75"></div>
+Miura Riku and Kihara Ryuichi, Japan's first Olympic gold medalists in pairs figure skating, have announced their marriage.
 
-The US Treasury Department has renewed permission for Japan to import liquefied natural gas from the Sakhalin-2 project in Russia's Far East.
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92343_E0000280242_L.jpg?w=1200&ssl=1&quality=75"></div>
 
-The department said on Monday it had extended the exemption for Japan's transactions related to the project, including LNG imports until June 18 next year. The previous permission was set to expire on Friday.
+The couple, known as "Riku-Ryu," updated their social media accounts on Wednesday.
 
-The US Treasury has imposed sanctions on Russia over Moscow's invasion of Ukraine, including restrictions affecting the Sakhalin-2 project. But it has made an exception for Japan's LNG imports.
+They said they had officially registered their marriage and shared photos of rings on their left ring fingers.
 
-Japanese trading giant Mitsui & Co. holds a 12.5 percent stake in the project, while Mitsubishi Corporation owns 10 percent.
+Miura, who is 24, and 34-year-old Kihara teamed up in 2019. They won two world championships thanks to their precision in executing difficult moves such as lifts and their highly synchronized skating.
 
-The US has repeatedly extended the permission. The latest renewal allows Japan to import LNG from Sakhalin-2 until further notice.
+At the Milano Cortina 2026 Olympic Winter Games in February, Riku-Ryu placed fifth in the short program. But they delivered a stunning performance in the free skate, setting a world record and staging a dramatic comeback to win the gold medal.
 
-Japan's Natural Resources and Energy Agency says 8.9 percent of the country's LNG imports were from Russia in 2025.
+The two retired from competitive skating after the Olympics and announced their engagement in August.
+
+They are currently involved in activities such as producing ice shows to promote pairs figure skating.
+
+In their social media posts, they said they will continue to dedicate themselves to promoting pairs skating as professional skaters, while remaining grateful to everyone who cheers them on and supports them.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### India top court seeks confidential report on plane crash
+
+*2026-12-16 21:11*
+
+India's Supreme Court has asked the government agency investigating a deadly plane crash last year to submit its final report confidentially. The court says it will review the findings first, before determining whether to make them public.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92717_E0000283283_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+The London-bound Air India flight crashed shortly after taking off from the western city of Ahmedabad in June of 2025. The accident killed 260 people, including victims who were on the ground.
+
+A preliminary report by the Aircraft Accident Investigation Bureau said the plane's fuel control switches had moved from the run to cut-off position shortly after take-off. But the report did not establish why this happened.
+
+The court says it will review the findings and decide whether to make them public. But global safety standards set by the the UN's aviation agency say a country must make any final report on a plane crash public within 12 months if possible.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Thailand holds cremation ceremony for Queen Sirikit
+
+*2026-12-16 21:09*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92711_E0000282837_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+Thailand is holding a royal cremation ceremony for Queen Sirikit, the mother of King Maha Vajiralongkorn. She died in October last year at the age of 93.
+
+A royal procession carried the ceremonial urn to a crematorium. The king and queen, Buddhist monks and guards took part.
+
+The Thai government declared Wednesday a special holiday. Thousands of mourners lined the route to pay their final respects.
+
+Queen Sirikit was the wife of the late King Bhumibol Adulyadej, Thailand's longest-reigning monarch. She was referred to as the Queen Mother.
+
+Foreign guests are in attendance for the cremation. They include Japan's Crown Prince and Crown Princess Akishino who have close ties with Thailand's royal family.
+
+The ceremonies conclude Saturday with the enshrinement of Queen Sirikit's remains.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -322,7 +366,7 @@ Japan's Natural Resources and Energy Agency says 8.9 percent of the country's LN
 
 *2026-12-16 19:29*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92667_E0000282339_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92667_E0000282339_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 US President Donald Trump and Chinese President Xi Jinping have held their fourth bilateral summit meeting this year. China's Foreign Ministry says the two leaders exchanged views on issues related to Taiwan as well as the situations involving Japan and the Korean Peninsula.
 
@@ -343,52 +387,6 @@ Xi and Trump also discussed situations involving Japan and the Korean Peninsula,
 The meeting came as the issue of export restrictions to China of Nvidia's advanced semiconductors is drawing attention. The Chinese Foreign Ministry says Trump stated that the US is willing to export more semiconductors to China, and the leaders agreed to work together on chips to the benefit of both sides.
 
 Meanwhile, it has not been revealed what the leaders discussed regarding possible guardrails on the development of artificial intelligence and the extension of a trade truce between the two countries, which is set to expire on January 10.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### India and Vietnam agree trade deals with US
-
-*2026-12-15 21:27*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92121_E0000279193_L.jpg&q=75"></div>
-
-The sidelines of the G20 summit in the US have been a hub of diplomatic activity, with India and Vietnam making substantial progress toward separate trade deals with the US.
-
-The announcement of India's deal followed a meeting between Prime Minister Narendra Modi and President Donald Trump.
-
-The Indian government said over the next five years it intends to purchase 500 billion dollars worth of US goods, including aircraft and energy-related products.
-
-The deal comes weeks after the Trump administration floated new tariffs on imports from India and other countries.
-
-The proposed rate for Indian goods was up to 25 percent. The US said it could lower it to 17 percent if the countries reached a trade deal.
-
-Vietnam also reached a substantial agreement in trade negotiations with the US.
-
-The announcement followed a meeting between Vietnamese Communist Party General Secretary and President To Lam and Trump.
-
-The Vietnamese government says companies from both countries have inked deals, including for the purchase of up to 20 Boeing aircraft.
-
-Trump said Vietnam would eliminate tariffs on nearly all US imports and also remove non-tariff barriers.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### About 50 trapped in Indian mine after fatal blast
-
-*2026-12-15 21:21*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92124_E0000278690_L.jpg&q=75"></div>
-
-Rescue teams in India are racing to reach dozens of workers trapped underground after an explosion at a coal mine in the country's east. Authorities say one person died in the blast and they believe about 50 others are still stranded inside the mine.
-
-The explosion occurred on Sunday at a site managed by a state-run company in West Bengal. Authorities say that in addition to the worker who died, four people were injured.
-
-The rescue operation has been hampered by high levels of carbon monoxide and methane gas resulting from damage to ventilation and other equipment.
-
-Authorities are still trying to determine the cause of the explosion.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
@@ -496,11 +494,39 @@ Taira says posts about foreigners may spread more easily because many are design
 
 
 ---
+### India and Vietnam agree trade deals with US
+
+*2026-12-15 21:27*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92121_E0000279193_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+The sidelines of the G20 summit in the US have been a hub of diplomatic activity, with India and Vietnam making substantial progress toward separate trade deals with the US.
+
+The announcement of India's deal followed a meeting between Prime Minister Narendra Modi and President Donald Trump.
+
+The Indian government said over the next five years it intends to purchase 500 billion dollars worth of US goods, including aircraft and energy-related products.
+
+The deal comes weeks after the Trump administration floated new tariffs on imports from India and other countries.
+
+The proposed rate for Indian goods was up to 25 percent. The US said it could lower it to 17 percent if the countries reached a trade deal.
+
+Vietnam also reached a substantial agreement in trade negotiations with the US.
+
+The announcement followed a meeting between Vietnamese Communist Party General Secretary and President To Lam and Trump.
+
+The Vietnamese government says companies from both countries have inked deals, including for the purchase of up to 20 Boeing aircraft.
+
+Trump said Vietnam would eliminate tariffs on nearly all US imports and also remove non-tariff barriers.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### ANA member services resume after cyberattack
 
 *2026-12-15 20:48*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92118_E0000278579_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92118_E0000278579_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 All Nippon Airways says it has resumed online check-in and other services for loyalty program members following a cyberattack.
 
@@ -592,7 +618,7 @@ Miyamoto Rikuya NHK World Correspondent
 
 "Shodo," the art of writing characters with a brush and ink is deeply linked to life in Japan. You can find it everywhere. People still use Shodo in letters and many, including kids at school, create the first calligraphy of the new year with it, called Kakizome. Earlier this month, UNESCO decided to add Shodo to its Representative List of the Intangible Cultural Heritage of Humanity. One Tokyo teacher was instrumental in helping the traditional art form grab UNESCO's attention.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261209de88766_E0000257444_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261209de88766_E0000257444_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Koike Kasumi has been teaching Shodo for 40 years. About 80 students, mostly neighborhood kids, currently attend Koike's class after school or on weekends. They come to learn the basic brushstrokes, appreciation for the tools, and to strive until practice makes perfect. It all happens in a classroom that's filled with the aroma of sumi, the Japanese word for the ink used in Shodo. A video featuring Koike's students promotes Shodo's values and how the art form is passed through generations. It was included in the application to UNESCO and made an impact on the nominations committee.
 
@@ -620,7 +646,7 @@ Tashiro Kyoko Anchor NHK World
 
 The vacant desks are a telltale sign. So are the morning rollcalls punctuated by silence. About 4 percent of children at elementary and junior high school age in Japan are absentees. The reasons they don't attend are often highly complex, but support is growing for these young stayaways and their parents.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261208de88187_E0000252982_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261208de88187_E0000252982_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 "I think kids who are absent from school don't really like adults who act too much like grown-ups," says a 15-year-old boy in Tokyo who stopped attending school five years ago. He has struggled with sleep, and relies on medication to prevent him from waking up. But he has since returned to class, and even chosen a high school for next year.
 
@@ -766,7 +792,7 @@ Oikawa Jun NHK World Senior Political Correspondent
 
 Character goods and sparkling toy accessories from Japan's Heisei era of the 1990s and 2000s are making a comeback. Leading the nostalgia-driven "Heisei Girl" trend are women buying products that bring back happy childhood memories. The phenomenon is driving sales, ranging from capsule toys costing just a few hundred yen to luxury jewelry worth thousands of dollars.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80329_E0000208481_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000208481_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Pendant accessories sold in sets with chocolate came out at the end of the 1970s. The joy of opening the box and finding which design you got thrilled young girls across Japan. With a stone in the middle of plastic and sold for less than two dollars, these "candy store jewels" are charming women once again.
 
