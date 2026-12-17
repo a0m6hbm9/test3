@@ -32,8 +32,21 @@ def _log(icon, message):
     print(f"{icon} {datetime.now().strftime('%m-%d %H:%M:%S')} │ {message}", flush=True)
 
 
+def _url_hostname(url):
+    try:
+        return (urllib.parse.urlsplit(url).hostname or "").lower()
+    except (TypeError, ValueError):
+        return ""
+
+
+def _hostname_matches(host, domain):
+    host = (host or "").lower()
+    domain = (domain or "").lower()
+    return bool(host) and (host == domain or host.endswith("." + domain))
+
+
 def is_wsrv_url(url):
-    return WSRV_HOST in url
+    return _url_hostname(url) == WSRV_HOST
 
 
 _TRANSFORM_QUERY_KEYS = {
@@ -106,11 +119,11 @@ def _unwrap_proxies(url):
     # 解開包裝：wsrv／DDG 代理、Next.js、Netlify、Cloudflare Images、Arc dims4、Substack、montsame share-image
     for _ in range(4):
         parts = urllib.parse.urlsplit(url)
-        host = parts.netloc.lower()
+        host = _url_hostname(url)
         path = parts.path or "/"
         query = urllib.parse.parse_qs(parts.query)
         target = None
-        if host in (WSRV_HOST, "images.weserv.nl") or host == "external-content.duckduckgo.com" or host.endswith(".duckduckgo.com"):
+        if host in (WSRV_HOST, "images.weserv.nl") or host == "external-content.duckduckgo.com" or _hostname_matches(host, "duckduckgo.com"):
             for key in ("url", "u"):
                 if key in query:
                     target = urllib.parse.unquote(query[key][0])
@@ -168,7 +181,7 @@ def _unwrap_proxies(url):
                     target = dec
                 else:
                     return urllib.parse.urlunsplit((parts.scheme or "https", parts.netloc, "/" + rest, "", ""))
-        elif "/unsafe/" in path or "/smart/" in path or host.endswith("cloudimg.io") or (re.search(r"/\d{1,5}x\d{1,5}/", path) and "://" in path):
+        elif "/unsafe/" in path or "/smart/" in path or _hostname_matches(host, "cloudimg.io") or (re.search(r"/\d{1,5}x\d{1,5}/", path) and "://" in path):
             low_path = path.lower()
             for scheme in ("https://", "http://"):
                 idx = low_path.rfind(scheme)
@@ -183,7 +196,7 @@ def _unwrap_proxies(url):
                         target = dec
         elif "dims4" in path and "url" in query:
             target = urllib.parse.unquote(query["url"][0])
-        elif host.endswith("substackcdn.com") and path.startswith("/image/fetch/"):
+        elif _hostname_matches(host, "substackcdn.com") and path.startswith("/image/fetch/"):
             segs = [s for s in path.split("/") if s]
             if segs:
                 dec = urllib.parse.unquote(segs[-1])
@@ -202,21 +215,21 @@ def _unwrap_proxies(url):
 def strip_image_transforms(url):
     url = _unwrap_proxies(url)
     parts = urllib.parse.urlsplit(url)
-    host = parts.netloc.lower()
+    host = _url_hostname(url)
     path = parts.path or "/"
 
-    if host == "ichef.bbci.co.uk" or host.endswith(".bbci.co.uk"):
+    if host == "ichef.bbci.co.uk" or _hostname_matches(host, "bbci.co.uk"):
         # BBC ichef 必須保留 recipe 段：改用等比例 ws recipe＋最高解像度，唔改就 404
         path = _BBC_ACE_RE.sub("/ace/ws/1920/", path)
         path = _BBC_IC_RE.sub("/images/ic/1920xn/", path)
 
     raw_segs = [s for s in path.split("/") if s]
     cloudinary_style = "image/upload" in path
-    is_blogger = host.endswith("googleusercontent.com") or host.endswith("blogspot.com") or host.endswith("ggpht.com")
-    is_ucare = host.endswith("ucarecdn.com")
+    is_blogger = _hostname_matches(host, "googleusercontent.com") or _hostname_matches(host, "blogspot.com") or _hostname_matches(host, "ggpht.com")
+    is_ucare = _hostname_matches(host, "ucarecdn.com")
     is_cna = host == "imgcdn.cna.com.tw"
     is_kabar = host == "cn.kabar.kg"
-    is_rthk = host.endswith("newsstatic.rthk.hk")
+    is_rthk = _hostname_matches(host, "newsstatic.rthk.hk")
     spatie = "/conversions/" in path
     drupal = "/sites/" in path
 
@@ -261,7 +274,7 @@ def strip_image_transforms(url):
         if is_cna and seg.isdigit() and len(seg) <= 4:
             i += 1
             continue
-        if host.endswith("storyblok.com") and low == "m" and i + 1 < n:
+        if _hostname_matches(host, "storyblok.com") and low == "m" and i + 1 < n:
             nxt_low = raw_segs[i + 1].lower()
             if nxt_low in ("fit-in", "") or _SIZE_SEG_RE.match(nxt_low) or nxt_low.startswith("filters:"):
                 i += 1
@@ -368,15 +381,26 @@ def photon_direct_base(original_url, width=800):
 
 def base_label(wsrv_base):
     try:
-        if urllib.parse.urlparse(wsrv_base).netloc == WP_PROXY_HOST:
+        if _url_hostname(wsrv_base) == WP_PROXY_HOST:
             return "i3.wp.com-direct"
     except Exception:
         pass
     # DDG／wp.com 候選 URL 係經 quote() 包入 wsrv 嘅 url 參數，要 unquote 先匹配到
     decoded = urllib.parse.unquote(wsrv_base)
-    if "external-content.duckduckgo.com" in decoded:
+    decoded_host = _url_hostname(decoded)
+    query_host = ""
+    try:
+        query = urllib.parse.parse_qs(urllib.parse.urlsplit(decoded).query)
+        for key in ("url", "u"):
+            if key in query:
+                query_host = _url_hostname(urllib.parse.unquote(query[key][0]))
+                if query_host:
+                    break
+    except (TypeError, ValueError):
+        pass
+    if decoded_host == "external-content.duckduckgo.com" or query_host == "external-content.duckduckgo.com":
         return "wsrv+DDG"
-    if WP_PROXY_HOST in decoded:
+    if _hostname_matches(decoded_host, "wp.com") or _hostname_matches(query_host, "wp.com"):
         return "wsrv+" + WP_PROXY_HOST
     return "wsrv"
 
