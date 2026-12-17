@@ -172,7 +172,7 @@ Indigenous communities in Brazil's Amazon fear their lands are being polluted by
 
 *2026-12-16 07:45*
 
-The new AfD government in Saxony-Anhalt has got its first vote through the state parliament. It plans to scrap the state's contracts with the public broadcast system when they expire at the end of 2029. DW has more.
+The new AfD government in Saxony-Anhalt has got its first vote through the state parliament. It plans to scrap the state's contracts with the public broadcast system when they expire at the end of 2029.
 
 標籤：News
 

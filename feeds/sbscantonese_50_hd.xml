@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-17T10:31:00+11:00</updated>
+  <updated>2026-12-17T11:11:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-17122026/pxxzin8w5</id>
+    <title>SBS廣東話新聞 (2026 年 12 月 17 日)</title>
+    <updated>2026-12-17T11:11:00+11:00</updated>
+    <content type="html"><![CDATA[<p>2026 年 12 月 17 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-17122026/pxxzin8w5"/>
+    <summary><![CDATA[2026 年 12 月 17 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-17T11:11:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/woolworths-online-shopping-likely-out-until-2027-as-middle-east-backing-of-santos-sparks-energy-security-concerns/irhmboxsu</id>
     <title>Woolworths 網購恐停運至明年 中東資金入股 Santos 惹能源安全爭議</title>
@@ -69,16 +79,6 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/how-koveve-brings-jewish-and-pacific-cultures-together/6cedmth6e"/>
     <summary><![CDATA[Koveve and her daughter narrowly missed the moment gunfire shattered so many lives in the 2025 Bondi terror attack. Still haunted by the horror of that day, she draws strength and hope from her Jewish faith and Cook Islands heritage. - 2025 年邦迪恐襲中，Koveve 與女兒幸運地避過那場摧毀無數人生命的槍擊悲劇。當日的恐怖經歷，至今仍揮之不去，但她從猶太教信仰及庫克群島文化根源中汲取力量，尋找希望。<br /><br />#sbsaudiopodcast, #sbsexamines, #ourpacific - #sbsaudiopodcast #cantonese #sbscantonese #sbsexamines]]></summary>
     <published>2026-12-16T16:37:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/new-york-strip-steak-with-black-pepper-sauce/hezad9itg</id>
-    <title>【簡單煎出餐廳風味】黑椒紐約牛扒</title>
-    <updated>2026-12-16T16:35:00+11:00</updated>
-    <content type="html"><![CDATA[<p>黑椒紐約牛扒以肉味濃郁的紐約客牛扒為主角，煎至表面焦香，鎖住肉汁，再配上香濃微辣的黑椒醬汁。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/new-york-strip-steak-with-black-pepper-sauce/hezad9itg"/>
-    <summary><![CDATA[黑椒紐約牛扒以肉味濃郁的紐約客牛扒為主角，煎至表面焦香，鎖住肉汁，再配上香濃微辣的黑椒醬汁。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-16T16:35:00+11:00</published>
   </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/the-hidden-festive-dangers-that-could-land-pet-in-emergency-care/n1wf19its</id>

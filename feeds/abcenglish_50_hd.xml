@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-16T23:18:15+00:00</updated>
+  <updated>2026-12-17T00:13:20+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,16 +11,73 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/tasmanian-government-websites-outage-parks-treasury/107510636</id>
+    <title>Several Tasmanian government websites go offline</title>
+    <updated>2026-12-17T00:13:20+00:00</updated>
+    <content type="html"><![CDATA[<p>The Tasmanian government is investigating outages that knocked several state government websites offline on Thursday morning. The cause is still unknown, but the incident comes following Australian businesses and governments being hit by a wave of cyber attacks.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/tasmanian-government-websites-outage-parks-treasury/107510636"/>
+    <summary>The Tasmanian government is investigating outages that knocked several state government websites offline on Thursday morning. The cause is still unknown, but the incident comes following Australian businesses and governments being hit by a wave of cyber attacks.</summary>
+    <category term="Cyber Security"/>
+    <category term="Cyber Crime"/>
+    <published>2026-12-17T00:13:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/victoria-upper-house-results-labor-liberal/107510504</id>
+    <title>Labor fails to secure third party status as final Victorian upper house seats determined</title>
+    <updated>2026-12-17T00:07:14+00:00</updated>
+    <author>
+      <name>Rachel Eddie</name>
+    </author>
+    <content type="html"><![CDATA[<p>Victorian Labor has been left with the worst case scenario in the upper house vote, which has delivered Premier Jess Wilson three pathways to pass her agenda.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/victoria-upper-house-results-labor-liberal/107510504"/>
+    <summary>Victorian Labor has been left with the worst case scenario in the upper house vote, which has delivered Premier Jess Wilson three pathways to pass her agenda.</summary>
+    <category term="State and Territory Elections"/>
+    <category term="State and Territory Government"/>
+    <published>2026-12-17T00:07:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/fosterville-gold-mine-case-dismissed/107510012</id>
+    <title>Couple loses court battle against Victoria's largest gold mine</title>
+    <updated>2026-12-16T23:46:43+00:00</updated>
+    <author>
+      <name>Nate Woodall</name>
+    </author>
+    <content type="html"><![CDATA[<p>A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a "living hell" have had their case against the company dismissed by the Victorian Supreme Court.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/fosterville-gold-mine-case-dismissed/107510012"/>
+    <summary>A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a "living hell" have had their case against the company dismissed by the Victorian Supreme Court.</summary>
+    <category term="Mining and Metals Industry"/>
+    <category term="Courts"/>
+    <published>2026-12-16T23:46:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/australia-vs-new-zealand-second-test-day-one-live-updates/107510462</id>
+    <title>Live: Australia bowling first in Adelaide as both teams make major changes</title>
+    <updated>2026-12-16T23:46:36+00:00</updated>
+    <author>
+      <name>Chris De Silva, Dean Bilton, and Henry Hanson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Australia and New Zealand resume hostilities in the second Test in Adelaide, with Steve Smith leading the hosts in the absence of the injured Pat Cummins. Follow live.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/australia-vs-new-zealand-second-test-day-one-live-updates/107510462"/>
+    <summary>Australia and New Zealand resume hostilities in the second Test in Adelaide, with Steve Smith leading the hosts in the absence of the injured Pat Cummins. Follow live.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-16T23:46:36+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-17/labor-resists-urging-citizens-to-stockpile-cyber-attacks/107509882</id>
     <title>Australians advised against stockpiling food amid rise in cyber attacks</title>
     <updated>2026-12-16T23:18:15+00:00</updated>
     <author>
       <name>Joshua Boscaini</name>
     </author>
-    <content type="html"><![CDATA[<p>The federal government has resisted advising Australians to stockpile food and maintain bank accounts across separate financial institutions as cyber attacks target critical sectors.
+    <content type="html"><![CDATA[<p>The federal government is resisting advising Australians to stockpile food and maintain bank accounts across separate financial institutions as cyber attacks target critical sectors.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-17/labor-resists-urging-citizens-to-stockpile-cyber-attacks/107509882"/>
-    <summary>The federal government has resisted advising Australians to stockpile food and maintain bank accounts across separate financial institutions as cyber attacks target critical sectors.</summary>
+    <summary>The federal government is resisting advising Australians to stockpile food and maintain bank accounts across separate financial institutions as cyber attacks target critical sectors.</summary>
     <category term="Federal Parliament"/>
     <category term="Government and Politics"/>
     <published>2026-12-16T23:18:15+00:00</published>
@@ -321,66 +378,5 @@
     <category term="Fiction"/>
     <category term="Kids Books"/>
     <published>2026-12-16T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/thrifty-and-green-christmas-ideas/107470082</id>
-    <title>From gifting to decorations, here's how I keep Christmas cheap and cheerful</title>
-    <updated>2026-12-16T18:30:00+00:00</updated>
-    <author>
-      <name>Koren Helbig</name>
-    </author>
-    <content type="html"><![CDATA[<p>To keep enjoying the silly season, I've had to tweak the traditions. Here are my favourite sustainable Christmas swaps.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/thrifty-and-green-christmas-ideas/107470082"/>
-    <summary>To keep enjoying the silly season, I've had to tweak the traditions. Here are my favourite sustainable Christmas swaps.</summary>
-    <category term="Sustainable Living"/>
-    <published>2026-12-16T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/avengers-doomsday-review-robert-downey-jr/107505956</id>
-    <title>Robert Downey Jr's return to the MCU is an exasperating mess</title>
-    <updated>2026-12-16T18:30:00+00:00</updated>
-    <author>
-      <name>Stephen A Russell</name>
-    </author>
-    <content type="html"><![CDATA[<p>As the Russo brothers look to top Endgame, Doomsday proves to be less epic than promised.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/avengers-doomsday-review-robert-downey-jr/107505956"/>
-    <summary>As the Russo brothers look to top Endgame, Doomsday proves to be less epic than promised.</summary>
-    <category term="Movies"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <published>2026-12-16T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/alleged-tasmanian-bird-egg-thief-hit-with-more-charges/107507734</id>
-    <title>Tasmanian man allegedly behind illegal egg collection now facing 29 charges</title>
-    <updated>2026-12-16T18:16:11+00:00</updated>
-    <author>
-      <name>Sophie Jaggers</name>
-    </author>
-    <content type="html"><![CDATA[<p>An American flamingo, peregrine falcon, Australian pelican, white-bellied sea eagle, and Cape Barron goose are among the bird species allegedly illegally handled by a Tasmanian man now facing 29 charges.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/alleged-tasmanian-bird-egg-thief-hit-with-more-charges/107507734"/>
-    <summary>An American flamingo, peregrine falcon, Australian pelican, white-bellied sea eagle, and Cape Barron goose are among the bird species allegedly illegally handled by a Tasmanian man now facing 29 charges.</summary>
-    <category term="Courts"/>
-    <published>2026-12-16T18:16:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/one-in-10-parents-suspect-their-children-have-been-abused-online/107501050</id>
-    <title>Children 'less visible' to caregivers in the digital age, advocates warn</title>
-    <updated>2026-12-16T18:05:56+00:00</updated>
-    <author>
-      <name>James Oaten</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Australian Childhood Foundation has urged parents to educate themselves about how to protect their children online.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/one-in-10-parents-suspect-their-children-have-been-abused-online/107501050"/>
-    <summary>The Australian Childhood Foundation has urged parents to educate themselves about how to protect their children online.</summary>
-    <category term="Children"/>
-    <category term="Parenting"/>
-    <category term="Child Abuse"/>
-    <category term="Internet Culture"/>
-    <category term="Crime"/>
-    <published>2026-12-16T18:05:56+00:00</published>
   </entry>
 </feed>

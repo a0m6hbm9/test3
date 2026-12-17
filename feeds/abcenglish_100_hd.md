@@ -1,8 +1,48 @@
+### Several Tasmanian government websites go offline
+
+*2026-12-17 00:13*
+
+The Tasmanian government is investigating outages that knocked several state government websites offline on Thursday morning. The cause is still unknown, but the incident comes following Australian businesses and governments being hit by a wave of cyber attacks.
+
+標籤：Cyber Security、Cyber Crime
+
+
+---
+### Labor fails to secure third party status as final Victorian upper house seats determined
+
+*2026-12-17 00:07｜Rachel Eddie*
+
+Victorian Labor has been left with the worst case scenario in the upper house vote, which has delivered Premier Jess Wilson three pathways to pass her agenda.
+
+標籤：State and Territory Elections、State and Territory Government
+
+
+---
+### Couple loses court battle against Victoria's largest gold mine
+
+*2026-12-16 23:46｜Nate Woodall*
+
+A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a "living hell" have had their case against the company dismissed by the Victorian Supreme Court.
+
+標籤：Mining and Metals Industry、Courts
+
+
+---
+### Live: Australia bowling first in Adelaide as both teams make major changes
+
+*2026-12-16 23:46｜Chris De Silva, Dean Bilton, and Henry Hanson*
+
+Australia and New Zealand resume hostilities in the second Test in Adelaide, with Steve Smith leading the hosts in the absence of the injured Pat Cummins. Follow live.
+
+標籤：Cricket、Sport
+
+
+---
 ### Australians advised against stockpiling food amid rise in cyber attacks
 
 *2026-12-16 23:18｜Joshua Boscaini*
 
-The federal government has resisted advising Australians to stockpile food and maintain bank accounts across separate financial institutions as cyber attacks target critical sectors.
+The federal government is resisting advising Australians to stockpile food and maintain bank accounts across separate financial institutions as cyber attacks target critical sectors.
 
 標籤：Federal Parliament、Government and Politics
 
@@ -205,43 +245,3 @@ By handing over the North Adelaide Golf Course to Adelaide Oval's management, al
 The festive season is upon us! Get in the Christmas spirit with our Yuletide literary quiz.
 
 標籤：Books、Arts, Culture and Entertainment、Fiction、Kids Books
-
-
----
-### From gifting to decorations, here's how I keep Christmas cheap and cheerful
-
-*2026-12-16 18:30｜Koren Helbig*
-
-To keep enjoying the silly season, I've had to tweak the traditions. Here are my favourite sustainable Christmas swaps.
-
-標籤：Sustainable Living
-
-
----
-### Robert Downey Jr's return to the MCU is an exasperating mess
-
-*2026-12-16 18:30｜Stephen A Russell*
-
-As the Russo brothers look to top Endgame, Doomsday proves to be less epic than promised.
-
-標籤：Movies、Arts, Culture and Entertainment
-
-
----
-### Tasmanian man allegedly behind illegal egg collection now facing 29 charges
-
-*2026-12-16 18:16｜Sophie Jaggers*
-
-An American flamingo, peregrine falcon, Australian pelican, white-bellied sea eagle, and Cape Barron goose are among the bird species allegedly illegally handled by a Tasmanian man now facing 29 charges.
-
-標籤：Courts
-
-
----
-### Children 'less visible' to caregivers in the digital age, advocates warn
-
-*2026-12-16 18:05｜James Oaten*
-
-The Australian Childhood Foundation has urged parents to educate themselves about how to protect their children online.
-
-標籤：Children、Parenting、Child Abuse、Internet Culture、Crime

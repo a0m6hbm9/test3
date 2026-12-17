@@ -1,3 +1,41 @@
+### 益山慈悯市集今早5地促销 附近居民切勿错过
+
+*2026-12-17 00:30｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fdbb5cf483b61d21a89aefacd91265844.png&q=75" alt="益山慈悯市集今早5地促销 附近居民切勿错过"></div><p align="center"><em>益山慈悯市集今早5地促销 附近居民切勿错过</em></p>
+
+（莎阿南17日讯）益山慈悯市集今日将到雪兰莪州5个地点进行大促销，附近居民切勿错过。
+
+雪州农业发展机构（PKPS）在脸书贴文表示，市集将于上午9时30分至下午1时开卖。
+
+今日设市集的州选区分别是丹绒士拔、莲花苑、摩立、双溪武隆及乌鲁安南。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fscontent.fkul4-4.fna.fbcdn.net%2Fv%2Ft39.99422-6%2F930216977_2000520870933277_702396403494774755_n.png%3Fstp%3Ddst-jpg_tt6%26cstp%3Dmx1088x1344%26ctp%3Ds1088x1344%26_nc_cat%3D110%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D127cfc%26_nc_eui2%3DAeEtLJxIdmUeRmdNMXe9JWojP4aRsahBsDM_hpGxqEGwM5MayXzzxJhLkfphqjuM2SA%26_nc_ohc%3DXORAQM81hYwQ7kNvwF-gv9h%26_nc_oc%3DAdpP4JXe9Dotv7HY7TTZXA_PG00WZ1dKpmGEE09cS99k_jD9aTauFxWoL-o0-ixmGg6SvvyACcnIgWcEVZY4IfRn%26_nc_zt%3D14%26_nc_ht%3Dscontent.fkul4-4.fna%26_nc_gid%3D0MVHKZFpbqKENRWOBAfV3w%26_nc_ss%3D7b3a8%26oh%3D00_AQVNfYL0RpwkHo_V85ZnZEbgvist9JWP-yr6W_U7olDOnQ%26oe%3D6B287E0B&q=75" alt="可能是包含下列内容的图片：懒猴和文字"></div><p align="center"><em>可能是包含下列内容的图片：懒猴和文字</em></p>
+
+由雪州政府推出的“雪州人民市集”，如今与雪州国内贸易和生活成本局合作，易名为益山慈悯市集（Jualan Ehsan Rahmah）。
+
+市集商品新价格将从2026年1月起生效，其中小幅度调整的只有鱼，即从6令吉调至6令吉50仙，而纸尿片则是从10令吉降价至8令吉。
+
+至于其他厨房食材和商品都维持原价，即肉鸡（10令吉）、牛肉（10令吉）、一托B级鸡蛋（9令吉）、白米（12令吉）、2公斤食用油（10令吉）、面粉（2令吉）、沙丁鱼罐头（5令吉50仙）、洗衣皂（14令吉）、米粉（2令吉50仙）、饼干（3令吉）。
+
+雪州4地点今日大平卖 12种超值商品待采购
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F132b7b44d8d0350a5007a51ba3c323ec.jpg&q=75" alt="雪州4地点今日大平卖 12种超值商品待采购"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F1cecebc0d45667759daac8879de31168.jpg&q=75" alt="促销市集明到4地点开市 附近居民勿错过"></div><p align="center"><em>促销市集明到4地点开市 附近居民勿错过</em></p>
+
+益山慈悯市集今早来到 莲花苑、双溪侨华、乌鲁安南及史里肯邦安
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F1fb125f79062fba5e578aca480620a37.jpg&q=75" alt="益山慈悯市集今早来到 莲花苑、双溪侨华、乌鲁安南及史里肯邦安"></div>
+
+益山慈悯市集明早4地点 促銷便宜厨房食材
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc04d8568583d4cdca0788a1ad230adf1.jpg&q=75" alt="益山慈悯市集明早4地点 促銷便宜厨房食材"></div>
+
+標籤：益山慈悯市集
+
+
+---
 ### 国际成品油价格走低 新一周燃油价格再下调
 
 *2026-12-16 12:20｜雪兰莪媒体团队*
@@ -1673,48 +1711,6 @@ Threads用户muf_qa更公开呼吁恢复地方政府选举，以推动市议会�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fa096e847911ed430014b579bb55e475c.jpg&q=75" alt="借三井经验提升梳邦航空枢纽 MAHB投资8000万建货运中心"></div><p align="center"><em>借三井经验提升梳邦航空枢纽 MAHB投资8000万建货运中心</em></p>
 
 標籤：梳邦机场、噪音污染、法米亚
-
-
----
-### 雪州明年1月办跨部门工作坊 探讨源头防洪新措施
-
-*2026-12-16 01:16｜Nadhirah Fattah*
-
-雪州政府明年1月办工作坊，研究强制新发展区建蓄水池、采石场设蓄水设施及扩大河流空间概念等防洪方案。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4f305074e2e3fd4edee694f6e34bf0fa.jpg&q=75" alt="雪州明年1月办跨部门工作坊 探讨源头防洪新措施"></div><p align="center"><em>雪州明年1月办跨部门工作坊 探讨源头防洪新措施</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa5088190b8aff2e9d272a16f38ad1d00.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4cf349198c3aa50e5275e2d22a85a905.jpg&q=75"></div>
-
-（莎阿南16日讯）雪兰莪州政府将于明年1月举办为期一天的跨部门工作坊，探讨更积极、具前瞻性的防范措施，以减轻州内突发水灾造成的影响。
-
-雪州基础设施及农业事务行政议员拿督依兹汉指出，工作坊将着重研究现有防洪工程以外的可行方案，尤其是不涉及大型工程、却能有效降低水灾风险的源头防范措施。
-
-他在雪州议会大厦出席雪州缓解水灾措施进展监督会议后，向媒体透露上述计划。
-
-依兹汉表示，州政府拟探讨的重点之一，是强制规定新发展区兴建蓄水池。他指出，目前这些地区普遍仅设有泥沙过滤池（silt trap）。
-
-此外，州政府也计划要求采石场设置蓄水设施，因为采石场同样被列为引发水灾问题的源头之一。
-
-另一项重点则是扩大河流空间（Room for Rivers，简称R4R）概念的应用，将更多池塘和湖泊纳入整体规划。
-
-他解释，通过整合河流、池塘与湖泊，相关区域可形成综合排水系统，不仅有助于应对水灾，也能在旱季发挥作用，同时兼顾供水与休闲用途。
-
-依兹汉说，工作坊将围绕这两大核心事项展开讨论，并研究其他从源头管理水资源的方案。
-
-他补充，所有建议将在工作坊中深入研究和细化，再推进至下一阶段，以正式制定为州政策。
-
-他强调，雪州政府将持续探索新方法，力求解决水灾问题，或尽可能减轻其影响，尤其是突发水灾给民众带来的困扰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F05%2Fafcd00b22364d55472fd170002e61c65.jpg&q=75" alt="阿米鲁丁：乌鲁冷岳防洪见效 加快推进高风险区治水"></div><p align="center"><em>阿米鲁丁：乌鲁冷岳防洪见效 加快推进高风险区治水</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fb12986129196b0225beca6585fbd8606.jpg&q=75" alt="雪州复查已批发展项目 确保工地落实防洪措施"></div><p align="center"><em>雪州复查已批发展项目 确保工地落实防洪措施</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe5ea1ded254c743258a848058d9b4147.jpg&q=75" alt="梳邦马来甘榜水灾频传 雪州拟建微型隧道防河水倒灌"></div><p align="center"><em>梳邦马来甘榜水灾频传 雪州拟建微型隧道防河水倒灌</em></p>
-
-標籤：防洪、依兹汉、工作坊、水灾
 
 
 ---
