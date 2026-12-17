@@ -28,15 +28,13 @@
 
 *2026-12-17 21:10｜Nhan Dan Online*
 
-12月17日上午，越南政府总理黎明兴出席2027年全国司法工作部署会议。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToX2r271BgNQXW38ErDCFGr2Zp-G3S8iMGpQz7BPqUEuw%2Fdsc-8630.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 13:18
+2026年12月17日星期四 21:10
 
-越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
+越南政府总理黎明兴出席2027年全国司法工作部署会议【组图】
 
-当地时间12月13日下午（河内时间12月14日凌晨），在美国佛罗里达州迈阿密市，越共中央总书记、国家主席苏林分别会见了Jadestone Energy公司和Carlyle Aviation Partners公司负责人。
+12月17日上午，越南政府总理黎明兴出席2027年全国司法工作部署会议。
 
 標籤：司法工作、黎明兴总理、'司法工作、黎明兴总理'
 
@@ -1860,13 +1858,15 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-16 15:55｜更新：2026-12-16 18:47｜Nhan Dan Online*
 
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1657.60点和230.83点。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgDEVtVY6kNqVCmMILgp6f5bkWUZqJWDRQnlgtS_TjF7A%2Fchung-khoan-20-7.png.webp&q=75"></div>
 
-2026年12月02日星期三 15:28
+2026年12月17日星期四 09:00
 
-12月2日越南证券市场数据一览 【图表新闻】
+越南外汇和黄金市场的相关信息【图表新闻】
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1669.74点和225.36点。
+2026年12月17日上午，越南国家银行所公布的越盾对美元的中心汇率为25717。
 
 標籤：证劵市场、证劵交易所、VN-Index、HNX-Index、'证劵市场、HNX-Index'
 

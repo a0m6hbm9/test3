@@ -190,28 +190,6 @@ Beliau berkata, siasatan lanjut sedang dijalankan bagi mengenal pasti rangkaian 
 
 
 ---
-### Kuching City kekal rekod tanpa kalah di pentas ASEAN Shopee Cup
-
-*2026-12-17 00:40｜更新：2026-12-17 02:17｜Luqman Muhammad*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-17T084011.357.jpg&q=75"></div>
-
-VIETNAM, 17 Dis: Kuching City FC meneruskan rekod tanpa kalah dalam saingan Kumpulan A Kejuaraan Kelab ASEAN Shopee Cup 2026/2027 selepas terikat 1-1 dengan Ho Chi Minh City Police di Stadium Thong Nhat.
-
-Ketua Jurulatih Kuching City FC, Aidil Sharin Sahak menyifatkan kutipan satu mata di tempat lawan sebagai keputusan yang baik, mengambil kira jadual perlawanan padat serta tuntutan fizikal yang perlu dihadapi kedua-dua pasukan.
-
-Menurutnya, beliau tetap berpuas hati dengan komitmen pemain yang memberikan sepenuh usaha sehingga wisel penamat meskipun Kuching City tidak dibarisi beberapa tonggak utama termasuk kapten pasukan dan penjaring terbanyak.
-
-“Dalam pertandingan seperti ini, apabila anda beraksi di tempat lawan dan berjaya memperoleh satu mata, ia sudah menjadi keputusan yang baik.
-
-“Sudah tentu kami perlu memperbaiki prestasi, tetapi saya sangat gembira dengan usaha pemain. Mereka memberikan 100 peratus komitmen sehingga minit-minit terakhir,” katanya pada sidang media selepas perlawanan.
-
-Keputusan itu menyaksikan skuad kendalian Aidil Sharin Sahak terus mengekalkan momentum dalam kempen peringkat kumpulan meskipun berdepan cabaran beraksi di gelanggang lawan.
-
-Beliau turut berharap pasukannya dapat mengekalkan momentum positif itu dalam baki perlawanan Kumpulan A bagi meneruskan cabaran Kuching City di pentas bola sepak ASEAN. -TVS
-
-
----
 ### Jadual padat, Aidil persiap Kuching City hadapi Selangor Ahad ini
 
 *2026-12-17 00:02｜Luqman Muhammad*
@@ -231,6 +209,28 @@ Menurutnya, Selangor bukan lawan mudah memandangkan pasukan itu kini berada di k
 Aidil turut berharap pemain yang tidak bersama pasukan dalam aksi di Vietnam, termasuk kapten dan penjaring terbanyak, dapat kembali menyumbang kepada pasukan dalam perlawanan akan datang.
 
 Beliau juga berharap pemain yang beraksi di Vietnam dapat menjalani proses pemulihan dengan baik bagi memastikan Kuching City mampu menampilkan persembahan terbaik menentang Selangor.
+
+
+---
+### Kuching City kekal rekod tanpa kalah di pentas ASEAN Shopee Cup
+
+*2026-12-17 00:40｜更新：2026-12-17 02:17｜Luqman Muhammad*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-17T084011.357.jpg&q=75"></div>
+
+VIETNAM, 17 Dis: Kuching City FC meneruskan rekod tanpa kalah dalam saingan Kumpulan A Kejuaraan Kelab ASEAN Shopee Cup 2026/2027 selepas terikat 1-1 dengan Ho Chi Minh City Police di Stadium Thong Nhat.
+
+Ketua Jurulatih Kuching City FC, Aidil Sharin Sahak menyifatkan kutipan satu mata di tempat lawan sebagai keputusan yang baik, mengambil kira jadual perlawanan padat serta tuntutan fizikal yang perlu dihadapi kedua-dua pasukan.
+
+Menurutnya, beliau tetap berpuas hati dengan komitmen pemain yang memberikan sepenuh usaha sehingga wisel penamat meskipun Kuching City tidak dibarisi beberapa tonggak utama termasuk kapten pasukan dan penjaring terbanyak.
+
+“Dalam pertandingan seperti ini, apabila anda beraksi di tempat lawan dan berjaya memperoleh satu mata, ia sudah menjadi keputusan yang baik.
+
+“Sudah tentu kami perlu memperbaiki prestasi, tetapi saya sangat gembira dengan usaha pemain. Mereka memberikan 100 peratus komitmen sehingga minit-minit terakhir,” katanya pada sidang media selepas perlawanan.
+
+Keputusan itu menyaksikan skuad kendalian Aidil Sharin Sahak terus mengekalkan momentum dalam kempen peringkat kumpulan meskipun berdepan cabaran beraksi di gelanggang lawan.
+
+Beliau turut berharap pasukannya dapat mengekalkan momentum positif itu dalam baki perlawanan Kumpulan A bagi meneruskan cabaran Kuching City di pentas bola sepak ASEAN. -TVS
 
 
 ---

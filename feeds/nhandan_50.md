@@ -28,15 +28,13 @@
 
 *2026-12-17 21:10｜Nhan Dan Online*
 
-12月17日上午，越南政府总理黎明兴出席2027年全国司法工作部署会议。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToX2r271BgNQXW38ErDCFGr2Zp-G3S8iMGpQz7BPqUEuw%2Fdsc-8630.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 13:18
+2026年12月17日星期四 21:10
 
-越共中央总书记、国家主席苏林会见Jadestone Energy公司和Carlyle Aviation Partners公司负责人【组图】
+越南政府总理黎明兴出席2027年全国司法工作部署会议【组图】
 
-当地时间12月13日下午（河内时间12月14日凌晨），在美国佛罗里达州迈阿密市，越共中央总书记、国家主席苏林分别会见了Jadestone Energy公司和Carlyle Aviation Partners公司负责人。
+12月17日上午，越南政府总理黎明兴出席2027年全国司法工作部署会议。
 
 標籤：司法工作、黎明兴总理、'司法工作、黎明兴总理'
 

@@ -2254,10 +2254,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
-
-由于兩人早退，塔臺內僅余另兩人負責指揮較平日更密集的航班，同時還要處理地面另一架飛機的緊急情況。
-
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2667,10 +2663,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 加拿大宣布追加撥款 1.17 億加元，以實施新的移民措施，歡迎來自烏克蘭的難民。
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
-
-由于兩人早退，塔臺內僅余另兩人負責指揮較平日更密集的航班，同時還要處理地面另一架飛機的緊急情況。
 
 
 ---
@@ -5140,10 +5132,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Radio Canada International / Samir Bendjafer
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
-
-由于兩人早退，塔臺內僅余另兩人負責指揮較平日更密集的航班，同時還要處理地面另一架飛機的緊急情況。
-
 
 ---
 ### 【評論】臺北市長選舉吸睛堪比總統大選，專家：鹿死誰手難以預料
@@ -5233,10 +5221,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 國民黨候選人蔣萬安與民眾互動。 照片：Reuters / Ann Wang
 
 照片：Reuters / Ann Wang
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
-
-由于兩人早退，塔臺內僅余另兩人負責指揮較平日更密集的航班，同時還要處理地面另一架飛機的緊急情況。
 
 
 ---
@@ -5437,10 +5421,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。 照片：Radio-Canada / Yan Liang / RCI
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
-
-由于兩人早退，塔臺內僅余另兩人負責指揮較平日更密集的航班，同時還要處理地面另一架飛機的緊急情況。
 
 
 ---
@@ -5854,10 +5834,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
-
-由于兩人早退，塔臺內僅余另兩人負責指揮較平日更密集的航班，同時還要處理地面另一架飛機的緊急情況。
-
 
 ---
 ### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”
@@ -5939,10 +5915,6 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
 
 2008年，老牛出版作品《印第安悲歌》（本人提供）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
-
-由于兩人早退，塔臺內僅余另兩人負責指揮較平日更密集的航班，同時還要處理地面另一架飛機的緊急情況。
 
 
 ---
@@ -6169,10 +6141,6 @@ Hong Kong people participate in their annual pro-democracy march to insist their
 陸耀輝在10月19日，安省律師宣誓典禮上留影。
 
 照片：Radio-Canada / 本人提供
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
-
-由于兩人早退，塔臺內僅余另兩人負責指揮較平日更密集的航班，同時還要處理地面另一架飛機的緊急情況。
 
 
 ---

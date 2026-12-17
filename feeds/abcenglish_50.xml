@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T17:00:04+00:00</updated>
+  <updated>2026-12-17T18:00:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,123 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/unemployed-australians-jobless-stories/107498232</id>
+    <title>Fourteen Australians reveal the 'soul-suck' of being unemployed</title>
+    <updated>2026-12-17T18:00:00+00:00</updated>
+    <author>
+      <name>Margaret Burin, Jarrod Fankhauser, Joshua Byrd, Jessica Riga, and Matt Liddy</name>
+    </author>
+    <content type="html"><![CDATA[<p>What is it like to be unemployed right now? More than 100 readers told us about the "soul-sucking" reality of searching for a job.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/unemployed-australians-jobless-stories/107498232"/>
+    <summary>What is it like to be unemployed right now? More than 100 readers told us about the "soul-sucking" reality of searching for a job.</summary>
+    <category term="Unemployment"/>
+    <category term="Community and Society"/>
+    <category term="Work"/>
+    <category term="Welfare"/>
+    <category term="Economic Trends and Indicators"/>
+    <published>2026-12-17T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/what-will-2027-look-like-for-albanese-taylor-hanson/107511186</id>
+    <title>Not even AI can tell us what 2027 will hold for Albanese, Taylor and Hanson</title>
+    <updated>2026-12-17T18:00:00+00:00</updated>
+    <author>
+      <name>Michelle Grattan</name>
+    </author>
+    <content type="html"><![CDATA[<p>As Christmas looms, the PM is deeply unpopular, Taylor is daring to hope and Hanson is still terrifying the major parties.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/what-will-2027-look-like-for-albanese-taylor-hanson/107511186"/>
+    <summary>As Christmas looms, the PM is deeply unpopular, Taylor is daring to hope and Hanson is still terrifying the major parties.</summary>
+    <category term="Federal Government"/>
+    <published>2026-12-17T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/more-than-half-of-public-housing-evictions-in-wa-indigenous/107460648</id>
+    <title>More than half of public housing evictions in WA are Indigenous tenants</title>
+    <updated>2026-12-17T18:00:00+00:00</updated>
+    <author>
+      <name>Ahmed Yussuf</name>
+    </author>
+    <content type="html"><![CDATA[<p>New data shows more than half of all public housing evictions in Western Australia between 2018–2019 and 2023–2024 were Aboriginal and Torres Strait Islander households.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/more-than-half-of-public-housing-evictions-in-wa-indigenous/107460648"/>
+    <summary>New data shows more than half of all public housing evictions in Western Australia between 2018–2019 and 2023–2024 were Aboriginal and Torres Strait Islander households.</summary>
+    <category term="Social Housing"/>
+    <category term="Indigenous Australians"/>
+    <category term="Housing Policy"/>
+    <published>2026-12-17T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/global-leaders-on-ai-regulation-g20-summit-warnings/107510384</id>
+    <title>World leaders deliver dire AI warnings in push for global regulation</title>
+    <updated>2026-12-17T18:00:00+00:00</updated>
+    <author>
+      <name>Annika Burgess</name>
+    </author>
+    <content type="html"><![CDATA[<p>The US rejected global AI guardrails but these world leaders are alarmed by the risks to humanity if the technology goes unregulated.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/global-leaders-on-ai-regulation-g20-summit-warnings/107510384"/>
+    <summary>The US rejected global AI guardrails but these world leaders are alarmed by the risks to humanity if the technology goes unregulated.</summary>
+    <category term="AI"/>
+    <category term="World Politics"/>
+    <published>2026-12-17T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/uk-police-probe-death-of-sydney-man-luke-favaloro/107445168</id>
+    <title>UK police not probing death of 35yo Sydney man 'seriously', inquest told</title>
+    <updated>2026-12-17T18:00:00+00:00</updated>
+    <author>
+      <name>Riley Stuart</name>
+    </author>
+    <content type="html"><![CDATA[<p>The father of Australian man Luke Favaloro, who was found dead at his London home more than seven months ago, tells a coronial inquest he has lost faith in the police investigation.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/uk-police-probe-death-of-sydney-man-luke-favaloro/107445168"/>
+    <summary>The father of Australian man Luke Favaloro, who was found dead at his London home more than seven months ago, tells a coronial inquest he has lost faith in the police investigation.</summary>
+    <category term="Police"/>
+    <published>2026-12-17T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394</id>
+    <title>Coles' November breach believed to be first known AI-assisted hack</title>
+    <updated>2026-12-17T18:00:00+00:00</updated>
+    <author>
+      <name>Cam Wilson</name>
+    </author>
+    <content type="html"><![CDATA[<p>A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"/>
+    <summary>A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.</summary>
+    <category term="Cyber Security"/>
+    <category term="Supermarkets"/>
+    <category term="Cyber Crime"/>
+    <category term="AI"/>
+    <published>2026-12-17T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/how-seabirds-could-help-track-maritime-crime/107479298</id>
+    <title>Scientists tracking seabirds stumble across potential new surveillance weapon</title>
+    <updated>2026-12-17T18:00:00+00:00</updated>
+    <author>
+      <name>Dana Kirimof</name>
+    </author>
+    <content type="html"><![CDATA[<p>Researchers who planted mini audio recorders on seabirds for conservation purposes might have unlocked a new way to detect maritime crime.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/how-seabirds-could-help-track-maritime-crime/107479298"/>
+    <summary>Researchers who planted mini audio recorders on seabirds for conservation purposes might have unlocked a new way to detect maritime crime.</summary>
+    <category term="Birds"/>
+    <category term="Drugs"/>
+    <category term="Conservation"/>
+    <category term="Animals"/>
+    <category term="Organised Crime"/>
+    <category term="Espionage"/>
+    <category term="Surveillance"/>
+    <category term="Illegal Fishing"/>
+    <category term="Oceans"/>
+    <category term="Media"/>
+    <published>2026-12-17T18:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/burnham-plans-to-abolish-house-of-lords/107514810</id>
     <title>UK PM Andy Burnham unveils plan to abolish unelected House of Lords</title>
@@ -280,104 +397,5 @@
     <summary>A 79-year-old man died after a collision between a car and a bus in Canberra's north on Thursday, which saw multiple other people taken to hospital with non-life-threatening injuries.</summary>
     <category term="Transport Accidents and Incidents"/>
     <published>2026-12-17T06:06:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/-preschool-suspended-children-injured-in-playground/107513326</id>
-    <title>Preschool suspended after children injured in playground</title>
-    <updated>2026-12-17T05:53:32+00:00</updated>
-    <author>
-      <name>Penny Burfitt and Brooke Chandler</name>
-    </author>
-    <content type="html"><![CDATA[<p>A public preschool in Wollongong has been suspended for three months after four children were injured in its playground.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/-preschool-suspended-children-injured-in-playground/107513326"/>
-    <summary>A public preschool in Wollongong has been suspended for three months after four children were injured in its playground.</summary>
-    <category term="Public Schools"/>
-    <category term="Occupational Health and Safety"/>
-    <published>2026-12-17T05:53:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/womens-and-childrens-hospital-blowout-risk-intensifies/107512274</id>
-    <title>Treasurer threatens to hold 'feet to the fire' over SA's WCH contract</title>
-    <updated>2026-12-17T05:42:05+00:00</updated>
-    <author>
-      <name>Daniel Keane and Kathryn Bermingham</name>
-    </author>
-    <content type="html"><![CDATA[<p>The soaring cost of SA's new Women's and Children's Hospital has prompted the state government to threaten the to tear up the contract with builder Lendlease.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/womens-and-childrens-hospital-blowout-risk-intensifies/107512274"/>
-    <summary>The soaring cost of SA's new Women's and Children's Hospital has prompted the state government to threaten the to tear up the contract with builder Lendlease.</summary>
-    <category term="Health Policy"/>
-    <category term="Healthcare Facilities"/>
-    <category term="Public Health"/>
-    <published>2026-12-17T05:42:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/dwayne-creighton-murder-sentence-court/107496826</id>
-    <title>Man jailed for 21 years over murder of mother of three</title>
-    <updated>2026-12-17T05:35:56+00:00</updated>
-    <author>
-      <name>Hannah Ross</name>
-    </author>
-    <content type="html"><![CDATA[<p>A man is jailed for 21 years for the 2024 bashing murder of mother-of-three Sarah Miles in her northern NSW home.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/dwayne-creighton-murder-sentence-court/107496826"/>
-    <summary>A man is jailed for 21 years for the 2024 bashing murder of mother-of-three Sarah Miles in her northern NSW home.</summary>
-    <category term="Courts"/>
-    <category term="Homicide"/>
-    <published>2026-12-17T05:35:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/cofco-fined-15-million-for-illegal-australian-wheat-market-moves/107510778</id>
-    <title>Chinese state-owned grain company fined for illegal Australian wheat trading</title>
-    <updated>2026-12-17T05:34:49+00:00</updated>
-    <author>
-      <name>Emma Field and Justine Longmore</name>
-    </author>
-    <content type="html"><![CDATA[<p>Chinese food company COFCO has been fined $15 million by the Federal Court for Australian wheat market manipulation in 2022.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/cofco-fined-15-million-for-illegal-australian-wheat-market-moves/107510778"/>
-    <summary>Chinese food company COFCO has been fined $15 million by the Federal Court for Australian wheat market manipulation in 2022.</summary>
-    <category term="Financial Markets"/>
-    <category term="Wheat Growing"/>
-    <category term="Exports"/>
-    <category term="Futures"/>
-    <published>2026-12-17T05:34:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/police-shoot-man-toowoomba-armed-with-knife/107513324</id>
-    <title>Man dies after being shot by police during confrontation with knife</title>
-    <updated>2026-12-17T05:31:40+00:00</updated>
-    <author>
-      <name>Cindy Wockner, Aisling Brennan, and Peter Gunders</name>
-    </author>
-    <content type="html"><![CDATA[<p>Officers went to the East Toowoomba address after reports of a disturbance.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/police-shoot-man-toowoomba-armed-with-knife/107513324"/>
-    <summary>Officers went to the East Toowoomba address after reports of a disturbance.</summary>
-    <category term="Police Sieges"/>
-    <published>2026-12-17T05:31:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/qld-dv-victim-dannielle-pickford-statement/107513352</id>
-    <title>DV survivor says ex-partner's attack was 'act of extreme violence'</title>
-    <updated>2026-12-17T05:22:12+00:00</updated>
-    <content type="html"><![CDATA[<p>Dannielle Pickford asked the public to "consider the impact of your words on the women, children and families who have experienced domestic violence".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/qld-dv-victim-dannielle-pickford-statement/107513352"/>
-    <summary>Dannielle Pickford asked the public to "consider the impact of your words on the women, children and families who have experienced domestic violence".</summary>
-    <category term="Domestic Violence"/>
-    <published>2026-12-17T05:22:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/trump-vetoes-legislation-requiring-release-of-epstein-files/107513404</id>
-    <title>Trump vetoes legislation requiring release of Epstein files</title>
-    <updated>2026-12-17T05:10:07+00:00</updated>
-    <content type="html"><![CDATA[<p>US President Donald Trump has vetoed legislation that would require the Justice Department to force the release of more records related to convicted sex offender Jeffrey Epstein.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/trump-vetoes-legislation-requiring-release-of-epstein-files/107513404"/>
-    <summary>US President Donald Trump has vetoed legislation that would require the Justice Department to force the release of more records related to convicted sex offender Jeffrey Epstein.</summary>
-    <category term="World Politics"/>
-    <published>2026-12-17T05:10:07+00:00</published>
   </entry>
 </feed>

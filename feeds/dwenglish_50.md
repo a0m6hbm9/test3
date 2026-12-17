@@ -1,3 +1,13 @@
+### How much power does Germany's first AfD state premier have?
+
+*2026-12-17 17:18*
+
+The AfD's Ulrich Siegmund is the first far-right head of government in Germany since World War II. What powers do state premiers in Germany have, and what is beyond their authority?
+
+標籤：Germany
+
+
+---
 ### Germany: Former transport minister sentenced for deceiving parliament
 
 *2026-12-17 17:14*
@@ -32,7 +42,7 @@ The expansion of the Trump Route for International Peace and Prosperity could bo
 
 *2026-12-17 15:14*
 
-A group of Andean villagers have filed a new David vs Goliath lawsuit against a German energy company as they seek its help to protect their city from the threat of a glacial lake flood.
+A group of Andean villagers have filed a new David vs. Goliath lawsuit against a German energy company as they seek its help to protect their city from the threat of a glacial lake flood.
 
 標籤：Climate
 
@@ -185,16 +195,6 @@ Per a media report, Chancellor Merz wants to remove protected status from more S
 The US Refugee Admissions Program has drawn great controversy over the admission of white Afrikaners from South Africa. While some have chosen to return home, others are happy to press on with their new lives in the US.
 
 標籤：World
-
-
----
-### US President Donald Trump vetoes Epstein files bill
-
-*2026-12-17 07:06*
-
-Trump reportedly called the transparency bill unconstitutional and said it "would harm victims and innocent witnesses."
-
-標籤：News
 
 
 ---

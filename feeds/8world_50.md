@@ -58,6 +58,10 @@
 
 警方在全岛展开为期两个星期的反诈骗执法行动，共有239人因涉嫌参与诈骗或充当钱骡，正在协助警方调查。调查显示，他们涉及超过649起诈骗案，受害者据报共损失约330万元。 警方今天（17日）发文告说，网络指挥处和七个警署的警员在12月3日至16日展开联合执法行动。共有151名男子和88名女子协助调查，年龄介于16岁至79岁。他们涉嫌欺骗、洗钱或无照提供支付服务。 有关案件主要包括电子商务诈骗、网络钓鱼诈骗、求职诈骗、冒充政府官员诈骗及投资诈骗。 欺骗罪一旦罪成，可被判坐牢最长十年及罚款；洗钱罪一旦罪成，可被判坐牢最长十年、罚款最高50万元，或两者兼施。 无照经营支付服务业务者一旦罪成，可被判罚款最高12万5000元、坐牢最长三年，或两者兼施。 警方指出，诈骗分子、诈骗团伙成员或招募人员将面对至少六下、最多24下的强制鞭刑。 协助诈骗分子清洗诈骗所得、提供手机SIM卡或Singpass登录资料的钱骡，则可能被判最多12下鞭刑。 警方提醒，任何被发现与这类罪案有关的人士都将被追究责任。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
 標籤：新加坡警察部队、SPF、钱骡、money mules、诈骗、scam
 
 
@@ -110,6 +114,10 @@
 
 法官认为，刑罚必须反映被告罪行的严重程度，并起到阻吓作用，最终判处他坐牢约八年九个月。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
 標籤：移民关卡局、Immigration & Checkpoints Authority、singpass、洗钱
 
 
@@ -154,6 +162,10 @@
 
 Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地区的内陆和山区尤其可能因降雪而出现交通受阻的情况，并敦促居民在周末来临之际关注最新天气信息。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
 標籤：日本、Japan、东京、Tokyo、冬季、winter temperature、降雪、snow
 
 
@@ -190,6 +202,8 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 联合国教科文组织今年 3 月发布的《全球教育监测报告》显示，全球超过一半国家已对校园使用手机实施全国性限制，高于 2023 年的不到四分之一。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
+
 標籤：英国、United Kingdom、孩童、children、智慧型手机、smartphone
 
 
@@ -223,6 +237,10 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 报道指出，这支旅游快速反应队于今年 2 月成立，全天候受理游客的投诉和通报，并根据情况及时派员到现场提供协助，协调解决涉及价格、服务质量、公共安全与秩序，以及游客安全等问题。
 
 今年以来，富国已接待近 1000 万人次的游客，其中包括 240 多万人次的国际游客，旅游收入超过 55 万亿越南盾（约 27 亿 4120 万新元）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
 
 標籤：越南、Vietnam、旅游、马来西亚、Malaysia、车资
 
@@ -261,6 +279,8 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 不过，也有网民对这项研究的安全性感到担忧，认为参与研究的对象是糖尿病患者，连续两个星期每天吃榴梿，可能对身体造成伤害。
 
 “如果因为两个星期的测试，结果导致糖尿病的病情变严重，那么谁来负责？”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
 
 標籤：新加坡中央医院、糖尿病患者、榴梿
 
@@ -338,6 +358,10 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 他预计，来届全国大选，各政党可能选择与志同道合的政党合作，也可能各自上阵，待选举结果出炉后，再以各自赢得的国会议席作为谈判筹码，商讨如何组织下一届联合政府。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
 標籤：安华、戳穿屋顶、Tebuk Atap、推翻
 
 
@@ -361,6 +385,8 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 据报道，招聘运动共锁定多达20个国家的男士。而公司大费周章借助人工智能创建假的新闻网站、社媒账号和收据等，所幸记录显示至今只有一人被骗，完成了招聘程序。
 
 人工智能公司OpenAI称这是公司至今见到在技术层面上，最复杂的骗局。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
 
 標籤：人工智能、招聘、recruitment
 
@@ -408,6 +434,10 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 在申请出入境准证时作出虚假申报者，一旦罪成可被判罚款最高4000元、监禁最长一年，或两者兼施。有关准证也可能被取消或撤销。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
 標籤：移民与关卡局、签证、虚假申报、false declaration、visa
 
 
@@ -454,6 +484,8 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 “公共交通工作人员载送我们上班、上学，以及回家与家人团聚。他们也理应能够平安回家，与自己的家人团聚。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
 標籤：新捷运、巴士车长、送院、萧振祥
 
 
@@ -473,6 +505,10 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 ---
 
 新加坡旅游局预计，明年到访的旅客人数和旅游消费将实现温和增长，休闲娱乐活动将是推动旅游业长期增长的关键。 不过当局也说，随着国际活动主办权的竞争加剧，加上旅客喜好日趋多元化，要继续维持旅游业的增长势头，可能变得更具挑战性。 从美国歌坛天后泰勒丝、女神卡卡，到近来的韩国人气男团防弹少年团。在本地举行的这些演唱会，吸引世界各地歌迷到访狮城。 但争办大型活动竞争日益激烈，如何满足旅客多元化需求是一大挑战。 新加坡旅游局休闲旅游活动署长郭特伊说：“我们必须在全年策划丰富多元的活动，让新加坡一整年都充满活力，让旅客不只是为了大型标志性活动而来。在这些活动之外，也有充分的理由到访新加坡。” 旅游局也为明年策划多项大型活动，包括日本流行音乐组合YOASOBI在东南亚的唯一一站演出，以及迈克尔杰克逊音乐剧的区域首演等。 不过旅游局表示，看重的不只是门票收入，还包括旅客在周边商品、餐饮，以及其他体验活动方面的消费。 当局预计，休闲娱乐活动将助力我国在2040年前，将年旅游消费额提高到470亿至500亿元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
 
 標籤：新加坡旅游局、taylor swift、BTS、BTS THE CITY ARIRANG SINGAPORE
 
@@ -520,6 +556,8 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 其他网民也纷纷留言提供各种建议，其中一名网民认为，如果与地铁线路重叠的巴士服务客流量有所下降，或许交通部可以考虑将这些巴士服务改为快捷巴士服务，而不是直接取消有关路线。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
+
 標籤：交通部长萧振祥、公共交通、亏本经营
 
 
@@ -543,6 +581,10 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 裕廊东Jem的罗敏申百货将在8月底结束营业。
 
 百货公司罗敏申（Robinsons）负责会员奖励计划的一家第三方供应商，发生网络安全事故。部分顾客的个人资料，包括姓名、电邮地址、手机号码，以及订单信息等可能泄露。不过公司表示，顾客的支付以及财务资料没有受到影响。 罗敏申今天（17日）发电邮通知顾客，负责管理公司会员奖励计划的第三方服务供应商Yotpo，在本月11日通知公司指，可能遭到未经授权的访问涉及顾客资料，并在13日证实发生资料外泄事件。 根据评估以及目前掌握的信息，可能受影响的顾客资料包括全名、电邮地址、手机号码，以及订单和商品详情等。 罗敏申表示，公司和Yotpo都未储存顾客的付款或财务资料，因此这类资料不受影响。截至发出通知时，公司未发现顾客资料遭滥用的迹象。 罗敏申也指出，事件发生在Yotpo的系统内，公司的官方网站及内部系统并未受到影响。Yotpo则在发现事件后立即启动应急程序。 公司说：“Yotpo已经停用受影响的访问权限，并在整个系统中实施额外安全措施等。他们也在外部网络安全专家的协助下，控制住未经授权的访问活动，预计不会再发生进一步的未经授权访问。” 罗敏申提醒顾客，不法分子可能利用受影响的个人资料，冒充罗敏申、旗下R List会员奖励计划或其他机构行骗。 “这些诈骗手法可能包括发送与会员积分、奖励、促销优惠、送货或账户更新有关的虚假电邮或简讯，诱骗顾客点击恶意链接、透露个人或财务资料，或进行未经授权的付款。 公司呼吁顾客对于类似的可疑讯息保持警惕。 个人资料保护委员会（PDPC）回复《8视界新闻网》询问时表示，已知悉罗敏申海外服务供应商发生的资料外泄事件，并正联系相关方面，以了解更多详情。 新加坡网络安全局受询时也证实已知悉有关事件，并已向罗敏申提供补救措施方面的建议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797521128-image.jpg%3Fitok%3DCU86ZadP&q=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797330325-image.jpg%3Fitok%3Do9nBEBSR&q=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
 
 
 ---

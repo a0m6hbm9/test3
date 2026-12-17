@@ -1,14 +1,14 @@
-### 共和国总统抵达展览宫，出席并为第34届阿尔及利亚国家产品博览会举行开幕仪式
+### 共和国总统为第34届阿尔及利亚国家产品博览会举行开幕仪式
 
 *2026-12-17*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3595826112d5661c1076b15eb1a53d3f.webp&q=75"></div>
 
-共和国总统抵达展览宫，出席并为第34届阿尔及利亚国家产品博览会举行开幕仪式
+共和国总统为第34届阿尔及利亚国家产品博览会举行开幕仪式
 
-2026年十二月17日 周四 14:58
+2026年十二月17日 周四 18:35
 
-阿尔及尔—— 阿尔及利亚共和国总统阿卜杜勒马吉德·特本于周四下午抵达位于阿尔及尔松树林海滨区的展览宫，为第34届阿尔及利亚国家产品博览会举行开幕仪式。
+阿尔及尔——阿尔及利亚共和国总统阿卜杜勒马吉德·特本于周四下午为第34届阿尔及利亚国家产品博览会举行开幕仪式。本届博览会以“今日生产，创造明日阿尔及利亚”为主题。
 
 
 ---
@@ -134,11 +134,25 @@
 
 
 ---
+### 共和国总统抵达展览宫，出席并为第34届阿尔及利亚国家产品博览会举行开幕仪式
+
+*2026-12-17*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3595826112d5661c1076b15eb1a53d3f.webp&q=75"></div>
+
+共和国总统抵达展览宫，出席并为第34届阿尔及利亚国家产品博览会举行开幕仪式
+
+2026年十二月17日 周四 14:58
+
+阿尔及尔—— 阿尔及利亚共和国总统阿卜杜勒马吉德·特本于周四下午抵达位于阿尔及尔松树林海滨区的展览宫，为第34届阿尔及利亚国家产品博览会举行开幕仪式。
+
+
+---
 ### 2027年：阿尔及利亚经济转型进程中的关键之年
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F39863786f17be2ec8fe81da6c87158e0.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/39863786f17be2ec8fe81da6c87158e0.webp?w=1200&ssl=1&quality=75"></div>
 
 2027年：阿尔及利亚经济转型进程中的关键之年
 
@@ -152,7 +166,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F0cd72fdce7e2595aad75141940a22c0e.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/0cd72fdce7e2595aad75141940a22c0e.webp?w=1200&ssl=1&quality=75"></div>
 
 阿尔及利亚将不承办2027年和2028年非洲国家杯足球赛
 
@@ -166,7 +180,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb990eb1e119abbf675871b75542c0bb0.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/b990eb1e119abbf675871b75542c0bb0.webp?w=1200&ssl=1&quality=75"></div>
 
 共和国总统强调发挥旅居海外的阿尔及利亚人才优势的重要性
 
@@ -180,7 +194,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ffff97027cd7e034cde6d809156356f07.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/fff97027cd7e034cde6d809156356f07.webp?w=1200&ssl=1&quality=75"></div>
 
 国家矿业项目是构建生产型和多元化国民经济的基本支柱
 
@@ -194,24 +208,10 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fc6bad6c56c0ca4f2215d7e731d3955e1.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www.aps.dz/cn/assets/article/c6bad6c56c0ca4f2215d7e731d3955e1.webp?w=1200&ssl=1&quality=75"></div>
 
 阿尔及利亚与非洲各国保持着公平的经济关系
 
 2026年十二月17日 周四 10:39
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生强调，阿尔及利亚与非洲各国保持着公平的经济关系，并对阿尔及利亚与非洲大陆多个国家开展的合作项目——尤其是在电力供应领域的项目——表示赞赏。
-
-
----
-### 面向符合条件群体的社会补贴定向政策将在2027年继续推进
-
-*2026-12-17*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F89f93e1e60a55c982dbbbb1247e3ce1b.webp&q=75"></div>
-
-面向符合条件群体的社会补贴定向政策将在2027年继续推进
-
-2026年十二月17日 周四 10:30
-
-阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生表示，阿尔及利亚将在2027年继续推进将社会补贴定向发放给符合条件群体的政策，并强调数字化将确保这一工作的精准度。

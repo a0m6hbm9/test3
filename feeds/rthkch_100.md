@@ -1,3 +1,29 @@
+### 俄羅斯稱打擊烏克蘭交通設施和海上船隻
+
+*2026-12-18 01:17*
+
+added by RTHK
+
+2026-12-18 HKT 01:17
+
+俄羅斯國防部表示，俄軍使用無人機對烏軍使用的交通基礎設施和海上船隻實施打擊。 俄方表示，當地星期四打擊了位於扎波羅熱市第聶伯水電站的一處橋梁，指有關橋梁被烏方用於向頓巴斯地區烏軍部隊運輸武器裝備。俄軍又打擊扎波羅熱地區一處為烏軍工設施提供電力支持的變電站，以及第聶伯羅彼得羅夫斯克州一部用於運輸烏方軍用物資的鐵路機車。 另外，俄軍又在黑海水域打擊一艘載有軍用物資的乾貨船。 編輯︰張萬燕
+
+
+---
+### 廣州東站預計明年下半年全面停運改造
+
+*2026-12-18 01:16*
+
+added by RTHK
+
+2026-12-18 HKT 01:16
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881956_1_20261218003438.jpg?w=800&ssl=1&quality=75" alt="廣州東站預計明年下半年全面停運改造"></div><p align="center"><em>廣州東站預計明年下半年全面停運改造</em></p>
+
+內地傳媒引述廣州鐵路官方發布的視頻報道，廣州東站預計明年下半年全面停運改造。明年春運期間，廣州東站仍然會正常運營。 報道說，廣州東站改造後將升級為高鐵客站，打通廣州鐵路樞紐東向通道瓶頸，強化樞紐各大客站互聯互通，提升大灣區軌道交通通達效率。 改造期間，廣州東站大部分客運業務將調整至廣州站、廣州白雲站、佛山站辦理，其餘部分客運業務，調整至天河東站、石牌站、以及廣州新塘站辦理。廣州東站關閉前，天河東站與石牌站將進行改造，作為臨時客運站承接需求。 編輯︰張萬燕
+
+
+---
 ### 秘魯發生山泥傾瀉　至少13人死亡
 
 *2026-12-18 00:18*
@@ -6,7 +32,7 @@ added by RTHK
 
 2026-12-18 HKT 00:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881955_1_20261218001825.jpg&q=30" alt="秘魯萬卡韋利卡省阿帕里納庫山附近發生山泥傾瀉。（法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881955_1_20261218001825.jpg?w=800&ssl=1&quality=50" alt="秘魯萬卡韋利卡省阿帕里納庫山附近發生山泥傾瀉。（法新社）"></div>
 
 秘魯萬卡韋利卡省阿帕里納庫山附近發生山泥傾瀉。（法新社）
 
@@ -24,7 +50,7 @@ added by RTHK
 
 2026-12-18 HKT 00:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881954_1_20261218001504.jpg&q=75" alt="藍十字保險表示，星期三發現電腦系統遭受網絡攻擊。（藍十字Facebook）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881954_1_20261218001504.jpg?w=800&ssl=1&quality=75" alt="藍十字保險表示，星期三發現電腦系統遭受網絡攻擊。（藍十字Facebook）"></div>
 
 藍十字保險表示，星期三發現電腦系統遭受網絡攻擊。（藍十字Facebook）
 
@@ -42,7 +68,7 @@ added by RTHK
 
 2026-12-17 HKT 23:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881952_1_20261217230746.jpg&q=75" alt="美國上月新屋動工、建築批則、臨時買賣合約表現均遜預期。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881952_1_20261217230746.jpg?w=800&ssl=1&quality=75" alt="美國上月新屋動工、建築批則、臨時買賣合約表現均遜預期。（港台圖片）"></div>
 
 美國上月新屋動工、建築批則、臨時買賣合約表現均遜預期。（港台圖片）
 
@@ -60,7 +86,7 @@ added by RTHK
 
 2026-12-17 HKT 23:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881953_1_20261217230935.jpg&q=75" alt="TikTok發言人表示，強烈反對歐盟執委會的決定，將會向法院上訴。(路透社資料圖片)"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881953_1_20261217230935.jpg?w=800&ssl=1&quality=75" alt="TikTok發言人表示，強烈反對歐盟執委會的決定，將會向法院上訴。(路透社資料圖片)"></div>
 
 TikTok發言人表示，強烈反對歐盟執委會的決定，將會向法院上訴。(路透社資料圖片)
 
@@ -76,7 +102,7 @@ added by RTHK
 
 2026-12-17 HKT 22:51
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881951_1_20261217225101.jpg&q=75" alt="美股初段造好，3大指數升約1%至近3%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881951_1_20261217225101.jpg?w=800&ssl=1&quality=75" alt="美股初段造好，3大指數升約1%至近3%。（法新社資料圖片）"></div>
 
 美股初段造好，3大指數升約1%至近3%。（法新社資料圖片）
 
@@ -94,7 +120,7 @@ added by RTHK
 
 2026-12-17 HKT 22:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881950_1_20261217224822.jpg&q=75" alt="律師團隊說，莎拉可能向最高法院上訴，證明參議院存在嚴重濫用裁量權行為。（路透社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881950_1_20261217224822.jpg?w=800&ssl=1&quality=75" alt="律師團隊說，莎拉可能向最高法院上訴，證明參議院存在嚴重濫用裁量權行為。（路透社資料圖片）"></div>
 
 律師團隊說，莎拉可能向最高法院上訴，證明參議院存在嚴重濫用裁量權行為。（路透社資料圖片）
 
@@ -1679,37 +1705,3 @@ added by RTHK
 油價升近3%或以上收市，上周美國原油庫存出乎意料減少，加上海灣地區油輪再度遇襲。（法新社資料圖片）
 
 國際油價由超過4個月低位反彈，升近3%或以上收市。因為上周美國原油庫存出乎意料減少210萬桶，加上海灣地區油輪再度遇襲，不過全球需求疲弱及明年供應過剩的憂慮限制油價升幅。 倫敦布蘭特期油2月合約收報每桶86.18美元，升3.01美元，升幅3.62%。 紐約期油1月合約收報每桶78.34美元，升2.26美元，升幅2.97%。 編輯：李意琴
-
-
----
-### 英法德股市低收逾1%
-
-*2026-12-17 05:35*
-
-added by RTHK
-
-2026-12-17 HKT 05:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881825_1_20261217053351.jpg&q=75" alt="法國CAC指數收報8012點，跌111點，跌幅1.37%。（法新社資料圖片）"></div>
-
-法國CAC指數收報8012點，跌111點，跌幅1.37%。（法新社資料圖片）
-
-歐洲3大指數向下。 英國富時100指數收報10496點，跌108點，跌幅1.02%。 德國DAX指數收報24823點，跌318點，跌幅1.27%。 法國CAC指數收報8012點，跌111點，跌幅1.37%。 編輯：李意琴
-
-
----
-### 國際奧委會明年3月31日開放首批米蘭冬奧選手津貼申請
-
-*2026-12-17 05:30*
-
-added by RTHK
-
-國際奧委會明年3月31日開放首批米蘭冬奧選手津貼申請
-
-2026-12-17 HKT 05:30
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881824_1_20261217052550.jpg&q=75" alt="國際奧委會重申，這筆津貼不屬於報酬或補償性質，所有符合資格的參賽選手都可以申領。（路透社資料圖片）"></div>
-
-國際奧委會重申，這筆津貼不屬於報酬或補償性質，所有符合資格的參賽選手都可以申領。（路透社資料圖片）
-
-國際奧委會宣布，明年3月31日開放首批奧運津貼申請，符合條件的2026米蘭冬奧選手可申領1萬美元，是奧運史上首次向所有參賽運動員直接發放津貼。 首批津貼申領範圍只限持有有效註冊資格的米蘭冬奧正式參賽運動員，每名選手在單屆奧運會只可申請一次，而且必須遵守《世界反興奮劑條例》等相關規定。運動員可以透過國際奧委會平台提交申請，期限為三個月。 國際奧委會將全權負責資格審查與資金發放，國際奧委會重申，這筆津貼不屬於報酬或補償性質，所有符合資格的參賽選手都可以申領，與參賽成績無關。 編輯：盧曉珊

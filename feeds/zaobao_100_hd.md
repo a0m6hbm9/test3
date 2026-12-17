@@ -2124,7 +2124,7 @@ NBA总裁萧华（Silver）上周在NBA杯决赛期间说：“我们在拉斯�
 
 每个有成员国承办世界杯的洲足联将额外获得一个洲际附加赛名额。洲际附加赛将于2030年3月举行，决出最后两支晋级世界杯正赛的球队。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8cc74e3232c3f4e507db1a6859ca1e3b3a0c82cbc14c5fa5bef77ea1789f4608&q=75" alt="国际足联和平奖颁给特朗普惹争议 将重订评选机制"></div><p align="center"><em>国际足联和平奖颁给特朗普惹争议 将重订评选机制</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8cc74e3232c3f4e507db1a6859ca1e3b3a0c82cbc14c5fa5bef77ea1789f4608?w=1200&ssl=1&quality=75" alt="国际足联和平奖颁给特朗普惹争议 将重订评选机制"></div><p align="center"><em>国际足联和平奖颁给特朗普惹争议 将重订评选机制</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F02ec111d54cde6ce54da5be3983300ef710892c31950df9945f32868e576a423&q=75" alt="西班牙足总会长：若未获2030世界杯决赛主办权 不可接受"></div><p align="center"><em>西班牙足总会长：若未获2030世界杯决赛主办权 不可接受</em></p>
 

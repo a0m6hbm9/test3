@@ -1,3 +1,73 @@
+### Fourteen Australians reveal the 'soul-suck' of being unemployed
+
+*2026-12-17 18:00｜Margaret Burin, Jarrod Fankhauser, Joshua Byrd, Jessica Riga, and Matt Liddy*
+
+What is it like to be unemployed right now? More than 100 readers told us about the "soul-sucking" reality of searching for a job.
+
+標籤：Unemployment、Community and Society、Work、Welfare、Economic Trends and Indicators
+
+
+---
+### Not even AI can tell us what 2027 will hold for Albanese, Taylor and Hanson
+
+*2026-12-17 18:00｜Michelle Grattan*
+
+As Christmas looms, the PM is deeply unpopular, Taylor is daring to hope and Hanson is still terrifying the major parties.
+
+標籤：Federal Government
+
+
+---
+### More than half of public housing evictions in WA are Indigenous tenants
+
+*2026-12-17 18:00｜Ahmed Yussuf*
+
+New data shows more than half of all public housing evictions in Western Australia between 2018–2019 and 2023–2024 were Aboriginal and Torres Strait Islander households.
+
+標籤：Social Housing、Indigenous Australians、Housing Policy
+
+
+---
+### World leaders deliver dire AI warnings in push for global regulation
+
+*2026-12-17 18:00｜Annika Burgess*
+
+The US rejected global AI guardrails but these world leaders are alarmed by the risks to humanity if the technology goes unregulated.
+
+標籤：AI、World Politics
+
+
+---
+### UK police not probing death of 35yo Sydney man 'seriously', inquest told
+
+*2026-12-17 18:00｜Riley Stuart*
+
+The father of Australian man Luke Favaloro, who was found dead at his London home more than seven months ago, tells a coronial inquest he has lost faith in the police investigation.
+
+標籤：Police
+
+
+---
+### Coles' November breach believed to be first known AI-assisted hack
+
+*2026-12-17 18:00｜Cam Wilson*
+
+A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.
+
+標籤：Cyber Security、Supermarkets、Cyber Crime、AI
+
+
+---
+### Scientists tracking seabirds stumble across potential new surveillance weapon
+
+*2026-12-17 18:00｜Dana Kirimof*
+
+Researchers who planted mini audio recorders on seabirds for conservation purposes might have unlocked a new way to detect maritime crime.
+
+標籤：Birds、Drugs、Conservation、Animals、Organised Crime、Espionage、Surveillance、Illegal Fishing、Oceans、Media
+
+
+---
 ### UK PM Andy Burnham unveils plan to abolish unelected House of Lords
 
 *2026-12-17 17:00*
@@ -175,73 +245,3 @@ New reforms are making it cheaper and easier for Canberrans to be diagnosed with
 A 79-year-old man died after a collision between a car and a bus in Canberra's north on Thursday, which saw multiple other people taken to hospital with non-life-threatening injuries.
 
 標籤：Transport Accidents and Incidents
-
-
----
-### Preschool suspended after children injured in playground
-
-*2026-12-17 05:53｜Penny Burfitt and Brooke Chandler*
-
-A public preschool in Wollongong has been suspended for three months after four children were injured in its playground.
-
-標籤：Public Schools、Occupational Health and Safety
-
-
----
-### Treasurer threatens to hold 'feet to the fire' over SA's WCH contract
-
-*2026-12-17 05:42｜Daniel Keane and Kathryn Bermingham*
-
-The soaring cost of SA's new Women's and Children's Hospital has prompted the state government to threaten the to tear up the contract with builder Lendlease.
-
-標籤：Health Policy、Healthcare Facilities、Public Health
-
-
----
-### Man jailed for 21 years over murder of mother of three
-
-*2026-12-17 05:35｜Hannah Ross*
-
-A man is jailed for 21 years for the 2024 bashing murder of mother-of-three Sarah Miles in her northern NSW home.
-
-標籤：Courts、Homicide
-
-
----
-### Chinese state-owned grain company fined for illegal Australian wheat trading
-
-*2026-12-17 05:34｜Emma Field and Justine Longmore*
-
-Chinese food company COFCO has been fined $15 million by the Federal Court for Australian wheat market manipulation in 2022.
-
-標籤：Financial Markets、Wheat Growing、Exports、Futures
-
-
----
-### Man dies after being shot by police during confrontation with knife
-
-*2026-12-17 05:31｜Cindy Wockner, Aisling Brennan, and Peter Gunders*
-
-Officers went to the East Toowoomba address after reports of a disturbance.
-
-標籤：Police Sieges
-
-
----
-### DV survivor says ex-partner's attack was 'act of extreme violence'
-
-*2026-12-17 05:22*
-
-Dannielle Pickford asked the public to "consider the impact of your words on the women, children and families who have experienced domestic violence".
-
-標籤：Domestic Violence
-
-
----
-### Trump vetoes legislation requiring release of Epstein files
-
-*2026-12-17 05:10*
-
-US President Donald Trump has vetoed legislation that would require the Justice Department to force the release of more records related to convicted sex offender Jeffrey Epstein.
-
-標籤：World Politics
