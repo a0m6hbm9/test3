@@ -1248,7 +1248,7 @@ https://youtu.be/YPQI1tRwg8c 籃球教練翁金驊在校園當眾掌摑學生風
 
 曾在香港電台開播17年的多元性向節目《自己人》，三年前被港台停播後，原本有望下周五在新城知訊台重開節目，但節目主持梁兆輝今日公告，指下午收到台長來電，表示新管理層突然作出決定，取消重啟節目的計劃，並沒有交待原因。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F05%2F%25E8%2587%25AA%25E5%25B7%25B1%25E4%25BA%25BA.png&q=1" alt="自己人"></div><p align="center"><em>自己人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F05%2F%25E8%2587%25AA%25E5%25B7%25B1%25E4%25BA%25BA.png&q=75" alt="自己人"></div><p align="center"><em>自己人</em></p>
 
 節目主持梁兆輝晚上在《自己人》社交專頁公告，指今年四月獲時任新城電台行政總裁馬浚偉主動邀請，於新城知訊台重開《自己人》節目。他接受邀請後，新城管理層進一步敲定節目時段及啟播日子，即5月29日。
 

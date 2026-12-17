@@ -1642,7 +1642,7 @@ G20目前共有21个正式成员（19个国家+欧盟+非盟）。本次峰会�
 
 发表时间： 01/11/2023 - 15:20
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/dd738706-b104-11ec-8fa8-005056a97e36/w:1024/p:16x9/000_327B9K2.jpg?w=1200&ssl=1&quality=75" alt="成蕾 2020年 资料照片."></div><p align="center"><em>成蕾 2020年 资料照片.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdd738706-b104-11ec-8fa8-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2F000_327B9K2.jpg&q=75" alt="成蕾 2020年 资料照片."></div><p align="center"><em>成蕾 2020年 资料照片.</em></p>
 
 成蕾 2020年 资料照片. © AFP - HANDOUT
 

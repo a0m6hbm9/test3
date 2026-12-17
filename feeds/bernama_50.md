@@ -720,6 +720,38 @@ SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
 
 
 ---
+### 税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
+
+*2026-12-15 18:17｜BERNAMA*
+
+税收局：停用纸本CP55表格·明年7月起M
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2748acefd84951674bac42796e7fe045e7c3ef749e1b&q=75"></div>
+
+（布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
+
+内陆税收局今日发文告说，这项服务已开放使用，纳税人如今可同时委任最多两名来自同一家或不同事务所的税务代理，以处理不同的税务事务。
+
+税收局指出，配合1967年所得税法令、1976年产业盈利税法令、1967年石油（所得税）法令及1990年纳闽商业活动税法令4项法令的修订，新规定将于2027年1月1日生效，但纳税人及税务代理将获6个月过渡期。
+
+“在过渡期间，仍允许使用纸本CP55表格委任税务代理、授予及撤销其权限，直至2027年7月1日才停用。”
+
+它说，这项服务也允许纳税人使用所委任税务代理的事务所地址，作为正式通讯地址，而所授予的权限及许可也适用于该事务所的员工。
+
+“税务代理也可代表纳税人亲临税收局柜台或办事处处理事务，以及与税收局官员讨论及商谈税务事宜。”
+
+另一方面，税收局指出，此前通过纸本表格委任税务代理，并符合既定条件的纳税人，将自动获得委任税务代理的选项。
+
+该局说，这项安排适用于在截至2026年9月30日的12个月内，曾由税务代理代为提交电子表格的纳税人。
+
+“纳税人可在2027年6月30日前决定是否接受这项安排。若在期限内未采取任何行动，将自动视为拒绝。”
+
+它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
+
+標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
+
+
+---
 ### KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
 
 *2026-12-15 17:29｜BERNAMA*
@@ -834,13 +866,31 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 ---
 ### 安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项
 
-*2026-12-11 12:54*
+*2026-12-11 12:54｜BERNAMA*
 
-|
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+（布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
 
-<div align="center"><img src="https://i3.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+首相拿督斯里安华说，他与正在我国展开3天官访的塔吉克总统拉赫蒙进行会谈时，讨论上述课题。
+
+安华今日与拉赫蒙召开联合记者会时说：“塔吉克是中亚的重要国家，他身为总统，一直亲自推动与大马的合作，以进一步加强两国在各领域的关系。
+
+“从我与他的私下会谈，到随后的双边会议，我都感受到他的诚意与坦率。他希望两国进一步加强贸易、投资和商业合作，也支持大马与塔吉克联合商业理事会。”
+
+他也建议两国的大学及研究中心加强合作，包括通过学生交换等方式。
+
+安华说，塔吉克希望加强中亚与东盟的互联互通，大马对此予以支持，并将提出建议，以在东盟现有框架内进行审议。
+
+他指出，他下周将与外交部长拿督斯里莫哈末哈山及投资、贸易及工业部长拿督斯里佐哈里阿都干尼，一同向内阁汇报会谈成果，以确保两国议定的各项事宜尽快落实，最好在明年初，最迟不超过年中。
+
+另一方面，大马与塔吉克今日互换3份谅解备忘录及6份照会，旨在进一步加强两国在投资、再生能源及数码转型等重点领域的合作。
+
+安华与拉赫蒙见证交换3份谅解备忘录，分别涉及金融情报交换、海关合作及促进出口。
+
+双方互换的照会涵盖外交培训、能源合作、投资保护、避免双重征税及数码转型等重点领域。
+
+標籤：安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项、news malaysia
 
 
 ---
@@ -910,19 +960,11 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 ---
 ### 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-*2026-12-14 16:24*
+*2026-12-14 16:24｜BERNAMA*
 
-|
+用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-<div align="center"><img src="https://i3.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://i3.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-国际
-
-14/12/2026 04:24 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -930,7 +972,15 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
 
-KEYWORDS
+RelatedNews Recommended
+
+AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
+
+砂盟挺团结政府至任期届满 · 阿都卡林：政治稳定利招资
+
+政府资讯传达求浅白 · 法米：明年强化沟通
+
+標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
 
 ---

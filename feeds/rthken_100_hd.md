@@ -1,3 +1,23 @@
+### US Congress humiliates Trump by overriding veto
+
+*2026-12-18 04:26*
+
+added by RTHK
+
+US Congress humiliates Trump by overriding veto
+
+2026-12-18 HKT 04:26
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881964_1_20261218035213.jpg&q=75" alt="Both the US House and Senate voted overwhelmingly to override Donald Trump's veto of a bill that will see millions more files on Jeffrey Epstein released. File photo: Reuters"></div>
+
+Both the US House and Senate voted overwhelmingly to override Donald Trump's veto of a bill that will see millions more files on Jeffrey Epstein released. File photo: Reuters
+
+US lawmakers voted overwhelmingly on Thursday to override Donald Trump's veto of a bill to force the release of more files on Jeffrey Epstein, with Republicans joining Democrats to hand a stunning rebuke to the weakened president. Trump, whose second presidency has been dogged by the scandal over the late sex offender, had vetoed the Epstein Files Transparency Act II minutes before it was set to pass into law at midnight, saying it was "UNCONSTITUTIONAL." But the House of Representatives and Senate both opposed a presidential veto for the first time in five years, meaning the Epstein bill now automatically passes into law. It comes as a huge blow to Trump's authority and underscores his lame-duck status for the remaining two years of his presidency following the huge Democratic victory in the US midterm elections. Trump had said it would risk the privacy of Epstein abuse survivors and overwhelm the Department of Justice, which had to trawl through millions of Epstein documents for a release last year. But the House voted 415-5 to override the veto and the Senate followed suit by 98-1, easily cresting the two-thirds majority required in both chambers to override the powerful presidential veto. "The president doesn't get it yet, but this was a big lesson sent to him today, with a bipartisan majority," top House Democrat Hakeem Jeffries told reporters after the vote in the lower chamber. Democratic Senator Chris Van Hollen said the vote sent Trump a message that "you can't run, you can't hide. That the survivors and the American people deserve the truth, and we're going to get it." The president has denied wrongdoing in connection with Epstein, the billionaire sex offender who died in a New York jail in 2019 while awaiting trial on sex trafficking charges. Trump and Epstein were once friends and the billionaire real estate developer is mentioned thousands of times in records that have already been released, although many references are in news clippings. US authorities have not accused the president of participating in Epstein's criminal conduct. Yet the scandal keeps returning to haunt the White House, with many of Trump's core supporters convinced that there is some kind of cover-up. The power of the veto is one of the most formidable in the US presidential armoury, and one that Trump had threatened to use repeatedly after the Republican defeat in the midterms. But now Trump finds himself on the receiving end of the first override of a veto since 2021, when lawmakers did the same to Trump's bid to nix a defence budget bill during his first term. Congress has only overridden 112 presidential vetoes since 1789, according to data from the House of Representatives. Trump, who is currently spending three weeks in Florida over the Christmas holidays, took to his Truth Social platform twice on Thursday to say he would veto the bill "again and again." But Trump is unable to do so under the US Constitution. Trump has repeatedly dismissed congressional scrutiny of the case as a waste of time, complaining that lawmakers and the Justice Department have more important business. Democrats, who take control of Congress in January, have vowed to intensify investigations into Epstein's network and the administration's handling of the files. Republican congressman Thomas Massie, who championed the Epstein legislation alongside Democrat Ro Khanna, said it was a "battle of good versus evil." Trump said on Wednesday the bill "would not result in additional public transparency. Instead, it would harm Epstein's victims and innocent witnesses." The legislation would strengthen a transparency law Trump signed in November 2025 – under pressure from Congress – requiring the release of government records concerning Epstein. Although millions of documents have been made public, the department has withheld millions more, citing privacy concerns and legal privileges. Democratic Senate leader Chuck Schumer called Trump's decision "one of the most pathetic presidential vetoes of all time." (AFP)
+
+Edited by Robert Kemp
+
+
+---
 ### ECB raises interest rates, more hikes possible
 
 *2026-12-17 22:34*
@@ -1953,23 +1973,3 @@ Evening News on TV32 - Dec 14
 - A powerful earthquake rocks Gansu province, killing 62 people and injuring over 120. - President Xi Jinping arrives in Miami and meets European leaders ahead of the G20 summit. - John Lee urges officials to think out of the box during a seminar to promote the spirit of the Fifth Plenary Session.
 
 Top stories for Monday, Dec 14, 2026
-
-
----
-### HK, mainland markets hop up amid wait for summit talks
-
-*2026-12-14 17:12*
-
-added by RTHK
-
-HK, mainland markets hop up amid wait for summit talks
-
-2026-12-14 HKT 17:12
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881465_1_20261214162351.jpg&q=75" alt="The Hang Seng Index ended 104 points, or 0.5 percent, higher at 22,332 in Hong Kong on Monday. File photo: Reuters"></div>
-
-The Hang Seng Index ended 104 points, or 0.5 percent, higher at 22,332 in Hong Kong on Monday. File photo: Reuters
-
-Hong Kong and mainland stocks rose on Monday after Beijing reiterated its pledge to steady markets while traders closely monitor Sino-US talks during the Group of 20 summit in Miami. The benchmark Hang Seng Index ended 104 points, or 0.5 percent, higher at 22,332 on turnover of HK$172.24 billion. The tech index rose 72 points, or two percent, to 3,632 while the China enterprises index was 54 points, or 0.7 percent, up at 7,587. Media, tech and consumption shares rose while banking and utility shares fell. On the mainland, the Shanghai Composite Index inched up three points, or 0.1 percent, to close at 3,632 on turnover of 714.43 billion yuan. The Shenzhen Component Index rose 64 points, or 0.6 percent, to 10,748 on turnover of 775.11 billion yuan while the ChiNext Index edged up five points, or 0.25 percent, to 2,322 on turnover of 333 billion yuan. Mainland markets have bounced off a 17-month low hit two weeks ago after Beijing urged state-backed "National Team" investors to step up stock buying. Although the rebound is losing steam, sentiment remains steady on the back of repeated government vows to keep the market stable. China's financial system should step up efforts to prevent and defuse financial risks, Vice Premier He Lifeng said on Friday, also calling for effective use of mechanisms to stabilise the capital market. The People's Bank of China also pledged on Friday to "resolutely" maintain financial market stability, adding it would cut interest rates and banks' required reserve ratios next year to bolster the economy. Traders are closely monitoring the Group of 20 summit in Miami, where President Xi Jinping is expected to discuss extending the US-China trade truce with his American counterpart, Donald Trump. Xi also discussed trade issues there with top EU officials as tensions simmer. China's automakers rose as investors bet on a potential easing of US restrictions against China, after Beijing summoned General Motors and other US automakers over proposed legislation restricting Chinese connected vehicles. But technology shares pulled back following strong rebounds over the past week. Information security stocks, chipmakers and big data companies were among the biggest losers on the mainland on Monday. In Tokyo, the Nikkei 225 advanced 1,118 points, or 1.94 percent, to end at 58,683 as the latest Bank of Japan's closely watched tankan survey showed business sentiment rose to its highest in more than 35 years in the December quarter and firms viewed financial conditions as loose. The broader Topix climbed 36 points, or 0.96 percent, to 3,815. In Seoul, the Kospi ended 66 points, or 1.3 percent, at 5,131, with index heavyweights SK Hynix up 2.2 percent and Samsung Electronics erasing early gains to close down 0.2 percent. (Agencies)
-
-Edited by Tony Sabine

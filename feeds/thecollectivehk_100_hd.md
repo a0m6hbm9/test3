@@ -84,7 +84,7 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 
 「佢哋話『知』，同埋都重視呢啲嘢，啲官方說話囉」。職員又對苦主說，如公司有產品要回收，正常是用電郵溝通，並表示正常會「原路退款」，「即係你用咩方法畀錢，就用返退嗰個方法退錢畀你，豐澤就咁樣回應」。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217084741im_/https://thecollectivehk.com/wp-content/uploads/2026/02/20260203-YIK_0804-1024x731.jpeg?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217084741im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/20260203-YIK_0804.jpeg?w=1200&quality=75"></div>
 
 個人資料私隱專員公署早前回覆，指截至 12 月11 日，就大型機構資料外洩事故接獲 94 宗查詢及119 宗投訴，當中 46 宗查詢及 68 投訴發生在 11 月1 日至 12 月11 日期間。涉及損失金額由約港幣數千元至超過 150 萬元不等。
 

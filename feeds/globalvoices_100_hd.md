@@ -48,7 +48,7 @@
 
 怒瓦闊特縣比德爾市／半毀的避難所，這裡曾是溫暖的家（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FOnce-a-whole-world-of-somebody.webp&q=75" alt="某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）"></div><p align="center"><em>某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/Once-a-whole-world-of-somebody.webp?w=1200&ssl=1&quality=75" alt="某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）"></div><p align="center"><em>某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／某人曾經的一切如今都成了瓦礫（照片由作者提供；經授權使用）
 
@@ -466,7 +466,7 @@ TK： 我認為現在老中青三代都非常樂於接觸 Line 、 抖音 或 FB
 
 要讓年輕人覺得：使用族語不只是學習義務，而是一件「酷的事」；只有讓語言成為生活的一部分，才能把它真正地延續下去
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FIMG_9986.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/zht.globalvoices.org/wp-content/uploads/2025/06/IMG_9986.jpeg?w=1200&ssl=1&quality=75"></div>
 
 泰雅 族語工作者 Pasang Teru（照片提供：Pasang Teru；經同意使用）
 

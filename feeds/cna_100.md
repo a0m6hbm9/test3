@@ -314,6 +314,94 @@
 
 
 ---
+### 黃仁勳婚外情涉安全風險　美商務部長：應對他進行調查
+
+*2026-12-18 03:52｜更新：2026-12-18 04:16｜侯姿瑩*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000002.jpg&q=75" alt="美國商務部長盧特尼克17日到聯邦參議院針對輝達晶片出口議題作證。中央社記者侯姿瑩華盛頓攝 115年12月18日"></div><p align="center"><em>美國商務部長盧特尼克17日到聯邦參議院針對輝達晶片出口議題作證。中央社記者侯姿瑩華盛頓攝 115年12月18日</em></p>
+
+（中央社記者 侯姿瑩 華盛頓17日專電）美國商務部長盧特尼克今天到聯邦參議院針對輝達晶片出口議題作證。議員抨擊，人工智慧（AI）晶片大廠輝達執行長黃仁勳婚外情對象涉嫌將晶片走私到中國，並質問黃仁勳是否將美國置於風險之中，盧特尼克說，應該對黃進行調查。
+
+盧特尼克（Howard Lutnick）今天到參議院銀行委員會作證，共和黨、民主黨議員炮火連連，聽證會進行3個多小時才結束。
+
+面對議員質詢，盧特尼克表示，新加坡雲端服務業者Megaspeed有走私部分輝達（NVIDIA）先進晶片到中國，他預計該公司前高階主管黃樂（Alice Huang）很快會被起訴，還稱黃樂為「轉運者」（diverter）。
+
+盧特尼克說，商務部工業暨安全局（BIS）的調查工作做得非常出色。他認為黃樂確實有參與晶片走私，預期黃樂會遭到起訴，但這部分交由司法部處理。
+
+黃樂先前被指控與中國情報單位有關聯，而輝達執行長黃仁勳已經公開承認曾跟這位中國籍女商人發生婚外情。
+
+共和黨籍聯邦參議員班克斯（Jim Banks）抨擊，可能是全球最有權勢的執行長，竟然和Megaspeed前高階主管發生婚外情，她還把輝達生產、價值數十億美元的晶片非法走私到美國最大的對手中國。
+
+班克斯問道，「黃仁勳不該接受調查嗎？」盧特尼克回答，「當然」，如果有任何懷疑，就應該進行調查。
+
+另外，對於民主黨籍聯邦參議員羅徹斯特（Lisa Blunt Rochester）多次問及，黃仁勳是否將美國置於風險之中，盧特尼克回答，「我們應該對他進行調查」。
+
+同時，盧特尼克也強調，需要在美國製造晶片。
+
+盧特尼克在聽證會上被問及美國晶片出口管制時，屢次提到台灣。「事實上，我們現在談論的這所有晶片，都是在台灣製造，不是在美國製造」。
+
+他還說，「如果中國攻擊台灣，我們就會有大麻煩」，因此，「我們需要在美國製造（晶片），這非常重要」。（編輯：楊昭彥）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：黃樂、Megaspeed、盧特尼克、人工智慧、輝達、黃仁勳、中國
+
+
+---
+### 長鑫存儲、DeepSeek未列黑名單　美商務部長歸咎貿易團隊
+
+*2026-12-18 04:19｜楊昭彥*
+
+（中央社華盛頓17日綜合外電報導）美國商務部長盧特尼克今天告訴聯邦參議員，他沒推動將中國長鑫存儲與深度求索（DeepSeek）列入貿易黑名單的計畫，是因為川普政府的貿易團隊阻擋這些措施。
+
+路透社先前報導，商務部暫緩將DeepSeek、長鑫存儲及其他100多家被認定構成國安風險的企業列入貿易黑名單。
+
+盧特尼克（Howard Lutnick）今天到聯邦參議院銀行委員會就輝達（Nvidia）公司晶片出口議題作證。他對該委員會表示：「貿易團隊負責處理與中國的貿易關係。」
+
+根據盧特尼克的說法，無論國務院、商務部、能源部、戰爭部就增列商務部主導的貿易黑名單作何決定，包括將中國人工智慧（AI）巨擘DeepSeek及中國晶片製造商長鑫存儲列入名單的計畫，「都遭到貿易團隊否決，因為他們當時正在與中國談協議」。
+
+路透社分析，盧特尼克的最新發言顯示，他為輝達晶片被走私至中國一事卸責的對象，已從民主黨籍前總統拜登（Joe Biden），轉向美國總統川普（Donald Trump）自家的貿易團隊。
+
+不過，商務部的行動也受到川普本人對中國立場軟化掣肘。北京去年宣布限制稀土礦物出口後，川普對中國的態度轉趨和緩。稀土是全球製造業的重要原料，供應掌握在中國手中。
+
+目前美國與新加坡當局正在調查新加坡資料中心業者Megaspeed，釐清該公司是否涉嫌將輝達先進AI晶片轉運至中國。消息曝光後，盧特尼克與商務部一直遭受抨擊。
+
+輝達執行長黃仁勳也坦承與Megaspeed前執行長黃樂（Alice Huang）有婚外情。一些美國官員指稱黃樂與中國情報單位有關聯，北京則予以否認。路透社未能聯繫上黃樂取得回應。（編譯： 楊昭彥 ）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Megaspeed、長鑫存儲、深度求索、盧特尼克、人工智慧、美國商務部、輝達、黃仁勳、拜登、川普
+
+
+---
 ### 英相柏南提重塑國家10年計畫　上議院改革入列
 
 *2026-12-18 03:56｜劉文瑜*
@@ -365,52 +453,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：柏南、人工智慧、國會上議院、參議院、英國、保守黨、社會住宅、歐盟、工黨
-
-
----
-### 黃仁勳婚外情涉安全風險　美商務部長：應對他進行調查
-
-*2026-12-18 03:52｜侯姿瑩*
-
-（中央社記者 侯姿瑩 華盛頓17日專電）美國商務部長盧特尼克今天到聯邦參議院針對輝達晶片出口議題作證。議員抨擊，人工智慧（AI）晶片大廠輝達執行長黃仁勳婚外情對象涉嫌將晶片走私到中國，並質問黃仁勳是否將美國置於風險之中，盧特尼克說，應該對黃進行調查。
-
-盧特尼克（Howard Lutnick）今天到參議院銀行委員會作證，共和黨、民主黨議員炮火連連，聽證會進行3個多小時才結束。
-
-面對議員質詢，盧特尼克表示，新加坡雲端服務業者Megaspeed有走私部分輝達（NVIDIA）先進晶片到中國，他預計該公司前高階主管黃樂（Alice Huang）很快會被起訴，還稱黃樂為「轉運者」（diverter）。
-
-盧特尼克說，商務部工業暨安全局（BIS）的調查工作做得非常出色。他認為黃樂確實有參與晶片走私，預期黃樂會遭到起訴，但這部分交由司法部處理。
-
-黃樂先前被指控與中國情報單位有關聯，而輝達執行長黃仁勳已經公開承認曾跟這位中國籍女商人發生婚外情。
-
-共和黨籍聯邦參議員班克斯（Jim Banks）抨擊，可能是全球最有權勢的執行長，竟然和Megaspeed前高階主管發生婚外情，她還把輝達生產、價值數十億美元的晶片非法走私到美國最大的對手中國。
-
-班克斯問道，「黃仁勳不該接受調查嗎？」盧特尼克回答，「當然」，如果有任何懷疑，就應該進行調查。
-
-另外，對於民主黨籍聯邦參議員羅徹斯特（Lisa Blunt Rochester）多次問及，黃仁勳是否將美國置於風險之中，盧特尼克回答，「我們應該對他進行調查」。
-
-同時，盧特尼克也強調，需要在美國製造晶片。
-
-盧特尼克在聽證會上被問及美國晶片出口管制時，屢次提到台灣。「事實上，我們現在談論的這所有晶片，都是在台灣製造，不是在美國製造」。
-
-他還說，「如果中國攻擊台灣，我們就會有大麻煩」，因此，「我們需要在美國製造（晶片），這非常重要」。（編輯：楊昭彥）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：黃樂、Megaspeed、盧特尼克、人工智慧、輝達、黃仁勳、中國
 
 
 ---
@@ -950,6 +992,42 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 
 
 ---
+### 美國初領失業金人數降至18.1萬人　創1969年以來最低
+
+*2026-12-17 22:14｜陳彥鈞*
+
+美國初領失業金人數降至18.1萬人 創1969年以來最低
+
+（中央社華盛頓17日綜合外電報導）美國勞工部今天公布數據指出，國內上週初次申領失業救濟金人數較前一週減少1萬4000人，來到18萬1000人，這顯示裁員情況仍不普遍。
+
+美聯社報導，這項數字不僅追平今年單週最低紀錄，也是1969年以來的最低人數。
+
+另外，在截至12月5日的那個星期，持續申領失業救濟人數增加3萬人，來到168萬3000人。
+
+今年以來，美國初次申領失業救濟金人數一直維持在歷史低檔，單週從未超過23萬人。從9月中旬後，每週人數都在20萬人左右徘徊。
+
+失業救濟金申領人數被視為裁員情況的指標，經濟學家密切關注這項數據，因為它能提供就業市場走向的線索。（編譯：）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國勞工部
+
+
+---
 ### 歐洲央行升息1碼符合預期　持續緊盯通膨壓力
 
 *2026-12-17 21:57｜更新：2026-12-17 22:04｜洪啓原*
@@ -992,42 +1070,6 @@ ECB發布聲明說：「始於3月的能源衝擊，在過去數月顯得更持�
 
 
 ---
-### 美國初領失業金人數降至18.1萬人　創1969年以來最低
-
-*2026-12-17 22:14｜陳彥鈞*
-
-美國初領失業金人數降至18.1萬人 創1969年以來最低
-
-（中央社華盛頓17日綜合外電報導）美國勞工部今天公布數據指出，國內上週初次申領失業救濟金人數較前一週減少1萬4000人，來到18萬1000人，這顯示裁員情況仍不普遍。
-
-美聯社報導，這項數字不僅追平今年單週最低紀錄，也是1969年以來的最低人數。
-
-另外，在截至12月5日的那個星期，持續申領失業救濟人數增加3萬人，來到168萬3000人。
-
-今年以來，美國初次申領失業救濟金人數一直維持在歷史低檔，單週從未超過23萬人。從9月中旬後，每週人數都在20萬人左右徘徊。
-
-失業救濟金申領人數被視為裁員情況的指標，經濟學家密切關注這項數據，因為它能提供就業市場走向的線索。（編譯：）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美國勞工部
-
-
----
 ### 歐洲央行決議升息1碼至2.75%　2026年第3次上調
 
 *2026-12-17 21:20｜更新：2026-12-17 21:28｜陳彥鈞*
@@ -1064,51 +1106,13 @@ ECB發布聲明說：「始於3月的能源衝擊，在過去數月顯得更持�
 
 
 ---
-### 英國央行意外維持利率不變　保留明年2月升息空間
-
-*2026-12-17 20:40｜更新：2026-12-17 20:45｜洪啓原*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F831x600_wmkn_07283434221_0.jpg&q=75" alt="英國近來能源價格下跌緩解通膨升溫疑慮後，英國央行英格蘭銀行17日宣布維持基準利率在4%不變，出乎外界預料。（路透社）"></div><p align="center"><em>英國近來能源價格下跌緩解通膨升溫疑慮後，英國央行英格蘭銀行17日宣布維持基準利率在4%不變，出乎外界預料。（路透社）</em></p>
-
-（中央社倫敦17日綜合外電報導）英國近來能源價格下跌緩解通膨升溫疑慮後，英國央行英格蘭銀行（BOE）今天宣布維持基準利率在4%不變，出乎外界預料。若通膨壓力加劇，央行可能在明年2月政策會議決議升息。
-
-綜合美聯社與路透社報導，央行此舉使市場大感意外，許多經濟學家原先預期，央行繼11月升息後，本月將再度調升基準利率1碼（0.25個百分點）至4.25%。
-
-BOE貨幣政策委員會（MPC）以5票比4票決議維持基準利率在4.0%不動，央行總裁貝里（Andrew Bailey）投票支持暫緩升息。
-
-央行決策官員過去數月一直擔心伊朗戰事可能引發通膨升溫。美國與以色列2月28日聯手空襲伊朗，造成石油和天然氣價格一度飆漲。
-
-不過，隨著能源價格在過去幾週回落，部分擔憂情緒已緩解。央行指出，跡象顯示中東戰事推升能源價格上漲引發的連鎖反應尚屬有限。
-
-央行強調，若通膨壓力加劇，明年2月召開決策會議時可能就會升息。（編譯： 洪啓原 ）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美伊戰爭、貝里、英國、伊朗、倫敦、英格蘭銀行、升息
-
-
----
 ### 中國青年失業率連3月下降　BBC紀錄片揭數據外求職困境爆紅
 
 *2026-12-17 21:51｜更新：2026-12-17 22:12｜廖文綺*
 
 （中央社台北17日電）中國國家統計局今天公布，11月中國大陸16至24歲青年失業率為16.7%，連續3個月下降。雖然官方數據好轉，但實際青年就業問題依然嚴峻，BBC近日推出紀錄片「上岸」，呈現中國青年求職困境，引發大量中國及海外網友關注。
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261023/2000x1333_wmky_8822524809146_202608240135000000.jpg?w=800&ssl=1&quality=75" alt="中國國家統計局17日公布，11月中國大陸16至24歲青年失業率為16.7%，連續3個月下降。（中央社檔案照片）"></div><p align="center"><em>中國國家統計局17日公布，11月中國大陸16至24歲青年失業率為16.7%，連續3個月下降。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261023%2F2000x1333_wmky_8822524809146_202608240135000000.jpg&q=75" alt="中國國家統計局17日公布，11月中國大陸16至24歲青年失業率為16.7%，連續3個月下降。（中央社檔案照片）"></div><p align="center"><em>中國國家統計局17日公布，11月中國大陸16至24歲青年失業率為16.7%，連續3個月下降。（中央社檔案照片）</em></p>
 
 中國國家統計局網站今天公布11月份分年齡組失業率數據，全國城鎮不包含在校生的16至24歲勞動力失業率為16.7%，較上月下降0.5個百分點；25至29歲勞動力失業率為7.4%，較上月上升0.1個百分點；30至59歲勞動力失業率為3.9%，與上月持平。
 
@@ -1502,7 +1506,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 *2026-12-17 21:42｜更新：2026-12-17 21:50｜潘姿羽*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/2000x1333_wmky_63064950573251_202612170145000000.jpg?w=800&ssl=1&quality=75" alt="中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明調整選擇性信用管制考量因素。中央社記者王騰毅攝 115年12月17日"></div><p align="center"><em>中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明調整選擇性信用管制考量因素。中央社記者王騰毅攝 115年12月17日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F2000x1333_wmky_63064950573251_202612170145000000.jpg&q=75" alt="中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明調整選擇性信用管制考量因素。中央社記者王騰毅攝 115年12月17日"></div><p align="center"><em>中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明調整選擇性信用管制考量因素。中央社記者王騰毅攝 115年12月17日</em></p>
 
 （中央社記者 潘姿羽 台北17日電）中央銀行今天舉行第4季理監事會，決議升息半碼，符合市場預期，同時大幅鬆綁房市管制。央行升息半碼考量為何，為何一次鬆綁多項房市管制，關鍵問答帶讀者一次看懂。
 

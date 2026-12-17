@@ -186,7 +186,7 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 
 乙酸乙酯是核心工业溶剂，广泛应用于涂料、胶粘剂、人造革等产品的生产加工。应韩国酒精产业公司申请，贸易委员会于今年8月启动反倾销调查，调查对象包括泰兴金江化学工业有限公司、江苏索普化工股份有限公司等3家中国供应商。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/01/06/14/PCM20260106000114990_P4.jpg?w=800&ssl=1&quality=75" alt="资料图片：产业通商部 韩联社"></div><p align="center"><em>资料图片：产业通商部 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F01%2F06%2F14%2FPCM20260106000114990_P4.jpg&q=75" alt="资料图片：产业通商部 韩联社"></div><p align="center"><em>资料图片：产业通商部 韩联社</em></p>
 
 lizhengyun@yna.co.kr
 

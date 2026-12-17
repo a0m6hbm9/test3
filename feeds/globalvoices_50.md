@@ -12,7 +12,7 @@
 
 這場 極端氣候所引發的天災 ，不但摧毀了怒瓦闊特這個風光一時的旅遊景點，也毀掉了當地的自然美景和經濟機會。房子成了瓦礫，馬路、橋梁和水力發電等 關鍵基礎設施 也 被沖毀，觸目所及在在令人心碎。至於確切的死亡人數，則有待官方證實。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FSurvivors-still-come.webp&q=65" alt="倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）"></div><p align="center"><em>倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FSurvivors-still-come.webp&q=1" alt="倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）"></div><p align="center"><em>倖存者仍重返家園尋找財物／怒瓦闊特縣德維加特／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
 
 怒瓦闊特縣的德維加特村──不時仍有村民會回到這裡，看看還能找到些什麼／攝於 2026 年 10 月 7 日（照片由作者提供；經授權使用）
 
@@ -1948,7 +1948,7 @@ Ignacio 相信，無論是現在的人們或將來的世代，都應該要好好
 
 *2023-08-28 06:00｜更新：2024-01-29 14:28｜Nurbek Bekmurzaev*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180324.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2023/07/1690445180324.jpg?w=800&ssl=1&quality=75"></div>
 
 櫛龍 化石／位於烏蘭巴托的 Hunnu 購物中心（照片由作者提供／經授權使用）
 
@@ -2368,7 +2368,7 @@ Eikeland 現在回到挪威，當起了老師。但他在世界彼端的尼泊�
 
 教他烹調達八的是 Subhadra Bhusal；而 Subhadra 對於這個挪威學生，也可說是傾囊相授。 她先是帶著 Eikeland 來到 Tansen 鎮上的市集，就為了要買上好的石缽和研杵來磨細香料；對於哪道菜該搭配什麼佐料、該以什麼樣的順序來烹調各種食材，Subhadra 也都有她的堅持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv5.jpg&q=45" alt="Image by Kunda Dixit via Nepali Times. Used with permission."></div><p align="center"><em>Image by Kunda Dixit via Nepali Times. Used with permission.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F04%2Fdv5.jpg&q=1" alt="Image by Kunda Dixit via Nepali Times. Used with permission."></div><p align="center"><em>Image by Kunda Dixit via Nepali Times. Used with permission.</em></p>
 
 攝影：Kunda Dixit／ 尼泊爾時報 ／經許可使用
 

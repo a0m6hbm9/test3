@@ -108,7 +108,7 @@
 
 消息人士補充，這是回應共和黨眾議員埃莉斯·斯特凡尼克（Elise Stefanik）的提問。她問黃仁勳曾與來自多少國家的女性發生性關係。BBC已聯繫斯特凡尼克辦公室求證。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa243%2Flive%2F5740e6c0-f8bb-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。"></div><p align="center"><em>聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7c79%2Flive%2Fd9647400-f938-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="習近平和特朗普在G20上對話"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
 
 據BBC了解，這個問題在現場引起強烈反應，但黃仁勳並未提供太多細節。在場有人推測，他可能不清楚委員會已掌握哪些資訊，因此回答得相當謹慎。
 
@@ -624,7 +624,7 @@ BBC在徵收和追繳現行電視牌照費方面，本來就面對不少問題�
 
 其中一些細胞想必已在她的生殖系統內定居，包括卵巢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa243%2Flive%2F5740e6c0-f8bb-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。"></div><p align="center"><em>聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7c79%2Flive%2Fd9647400-f938-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="習近平和特朗普在G20上對話"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
 
 親子鑑定之所以未能確認她是孩子的生母，是因為從基因鑑定的結果來看，莉迪雅其實是孩子們的姨母。
 
@@ -1008,7 +1008,7 @@ Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長�
 
 競爭對手OpenAI的行政總裁薩姆·奧爾特曼（Sam Altman）也表示，他相信奇點已非常接近。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa243%2Flive%2F5740e6c0-f8bb-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。"></div><p align="center"><em>聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7c79%2Flive%2Fd9647400-f938-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="習近平和特朗普在G20上對話"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
 
 不過，也有人認為這些言論只是企業為旗下產品製造的營銷噱頭。
 

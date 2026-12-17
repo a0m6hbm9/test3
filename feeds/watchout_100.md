@@ -56,7 +56,7 @@
 
 年改上路至今替國庫省下 2590 億，改革逐漸見效，藍白卻硬要停止改革。關於年改，還有哪些常見的迷思與誤解？《沃草》一次整理！
 
-<div align="center"><img src="https://i3.wp.com/i.waa.tw/8YrwpZe.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fi.waa.tw%2F8YrwpZe.jpeg&q=75"></div>
 
 中國國民黨與民眾黨強行中止公教年改，退休公教的退休金不僅打臉藍營所稱的「只是停砍」，更回溯到 2023 年，導致基金將提前 3-4 年破產，公教優渥退休金造成的 7000 億缺口要全民買單。
 
@@ -72,7 +72,7 @@
 
 其實只要開始踏出第一步，沒有你想像得那麼困難～我們整理了簡易的圖卡，你可以儲存下來，對照著一步步進行！（也記得給自己一點鼓勵，開始準備的你已經很棒了！）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fi.waa.tw%2FQ0DK7lI.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.waa.tw/Q0DK7lI.jpeg?w=800&ssl=1&quality=60"></div>
 
 如果你人在現場，可彈性運用以下 6 原則，點圖片看完整內容
 

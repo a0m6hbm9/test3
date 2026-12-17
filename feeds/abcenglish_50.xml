@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T20:08:14+00:00</updated>
+  <updated>2026-12-17T20:50:53+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,77 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996</id>
+    <title>Live: Antisemitism royal commission to deliver final report, one year after Bondi attack</title>
+    <updated>2026-12-17T20:50:53+00:00</updated>
+    <author>
+      <name>Joshua Boscaini and Elissa Fitzgerald</name>
+    </author>
+    <content type="html"><![CDATA[<p>More than 340 witnesses and 20,000 submissions have informed the final report by the royal commission into antisemitism due to be released today. Follow live.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996"/>
+    <summary>More than 340 witnesses and 20,000 submissions have informed the final report by the royal commission into antisemitism due to be released today. Follow live.</summary>
+    <category term="Royal Commissions"/>
+    <category term="Government and Politics"/>
+    <category term="Community and Society"/>
+    <category term="Discrimination"/>
+    <published>2026-12-17T20:50:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/palm-scheme-worker-living-conditions-investigated/107282940</id>
+    <title>PALM scheme worker paid $110 a week to share a garage with five others</title>
+    <updated>2026-12-17T20:38:08+00:00</updated>
+    <author>
+      <name>Lauren Bohane and Caitlan Charles</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Australian Workers' Union is calling for improved accommodation standards for Pacific Australia Labour Mobility (PALM) scheme workers, after 26 fruit pickers were removed from their accommodation.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/palm-scheme-worker-living-conditions-investigated/107282940"/>
+    <summary>The Australian Workers' Union is calling for improved accommodation standards for Pacific Australia Labour Mobility (PALM) scheme workers, after 26 fruit pickers were removed from their accommodation.</summary>
+    <category term="Agricultural Workers"/>
+    <category term="Horticulture Industry"/>
+    <category term="Human Rights"/>
+    <category term="Fundamental Rights"/>
+    <published>2026-12-17T20:38:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924</id>
+    <title>Live: US markets soar with Nvidia jumping 12pc, Aussie dollar recovers</title>
+    <updated>2026-12-17T20:20:21+00:00</updated>
+    <author>
+      <name>Jasper Wells</name>
+    </author>
+    <content type="html"><![CDATA[<p>Wall Street took an upwards turn after a week of mainly losses, and the Aussie dollar has recovered slightly to almost 65 US cents. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"/>
+    <summary>Wall Street took an upwards turn after a week of mainly losses, and the Aussie dollar has recovered slightly to almost 65 US cents. Follow the day's events and insights from our business reporters on the ABC News live markets blog.</summary>
+    <category term="Stock Market"/>
+    <category term="Financial Markets"/>
+    <category term="Currency"/>
+    <category term="Company News"/>
+    <category term="Business, Economics and Finance"/>
+    <category term="Economic Trends and Indicators"/>
+    <category term="Cryptocurrency"/>
+    <published>2026-12-17T20:20:21+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/central-coast-mariners-captain-says-womens-side-left-for-dead/107509104</id>
+    <title>Mariners captain says women's side 'left for dead' after club sale</title>
+    <updated>2026-12-17T20:14:44+00:00</updated>
+    <author>
+      <name>Kate O'Halloran</name>
+    </author>
+    <content type="html"><![CDATA[<p>Earlier this year new owners bought everything except the women's side and skipper Taren King says the final straw came when the women's gym equipment was relocated to the boys' academy.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/central-coast-mariners-captain-says-womens-side-left-for-dead/107509104"/>
+    <summary>Earlier this year new owners bought everything except the women's side and skipper Taren King says the final straw came when the women's gym equipment was relocated to the boys' academy.</summary>
+    <category term="A-League Women"/>
+    <category term="Sport"/>
+    <category term="Soccer"/>
+    <category term="Australia Soccer"/>
+    <published>2026-12-17T20:14:44+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/rory-mcilory-almost-hits-hole-in-one-with-putter-donald-trump/107514956</id>
     <title>McIlroy comes close to hitting 150-yard hole-in-one with putter</title>
@@ -39,7 +110,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/hobart-macquarie-point-stadium-signing-analysis/107511742</id>
-    <title>Hobart stadium signing today won't be the last word on the build</title>
+    <title>Inking of Hobart stadium contract won't be the last word on the build</title>
     <updated>2026-12-17T19:53:29+00:00</updated>
     <author>
       <name>Josh Duggan</name>
@@ -338,68 +409,6 @@
     <category term="Illegal Fishing"/>
     <category term="Oceans"/>
     <category term="Media"/>
-    <published>2026-12-17T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394</id>
-    <title>Australia's first known AI-assisted hack hit Coles harder than reported</title>
-    <updated>2026-12-17T18:00:00+00:00</updated>
-    <author>
-      <name>Cam Wilson</name>
-    </author>
-    <content type="html"><![CDATA[<p>A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"/>
-    <summary>A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.</summary>
-    <category term="Cyber Security"/>
-    <category term="Supermarkets"/>
-    <category term="Cyber Crime"/>
-    <category term="AI"/>
-    <published>2026-12-17T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/what-will-2027-look-like-for-albanese-taylor-hanson/107511186</id>
-    <title>Not even AI can tell us what 2027 will hold for Albanese, Taylor and Hanson</title>
-    <updated>2026-12-17T18:00:00+00:00</updated>
-    <author>
-      <name>Michelle Grattan</name>
-    </author>
-    <content type="html"><![CDATA[<p>As Christmas looms, the PM is deeply unpopular, Taylor is daring to hope and Hanson is still terrifying the major parties.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/what-will-2027-look-like-for-albanese-taylor-hanson/107511186"/>
-    <summary>As Christmas looms, the PM is deeply unpopular, Taylor is daring to hope and Hanson is still terrifying the major parties.</summary>
-    <category term="Federal Government"/>
-    <published>2026-12-17T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/global-leaders-on-ai-regulation-g20-summit-warnings/107510384</id>
-    <title>World leaders warn of AI 'catastrophe' within months</title>
-    <updated>2026-12-17T18:00:00+00:00</updated>
-    <author>
-      <name>Annika Burgess</name>
-    </author>
-    <content type="html"><![CDATA[<p>The US rejected global AI guardrails but these world leaders are alarmed by the risks to humanity if the technology goes unregulated.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/global-leaders-on-ai-regulation-g20-summit-warnings/107510384"/>
-    <summary>The US rejected global AI guardrails but these world leaders are alarmed by the risks to humanity if the technology goes unregulated.</summary>
-    <category term="AI"/>
-    <category term="World Politics"/>
-    <published>2026-12-17T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/more-than-half-of-public-housing-evictions-in-wa-indigenous/107460648</id>
-    <title>Most tenants evicted from public housing in WA are Indigenous</title>
-    <updated>2026-12-17T18:00:00+00:00</updated>
-    <author>
-      <name>Ahmed Yussuf</name>
-    </author>
-    <content type="html"><![CDATA[<p>New data shows more than half of all public housing evictions in Western Australia between 2018–2019 and 2023–2024 were Aboriginal and Torres Strait Islander households.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/more-than-half-of-public-housing-evictions-in-wa-indigenous/107460648"/>
-    <summary>New data shows more than half of all public housing evictions in Western Australia between 2018–2019 and 2023–2024 were Aboriginal and Torres Strait Islander households.</summary>
-    <category term="Social Housing"/>
-    <category term="Indigenous Australians"/>
-    <category term="Housing Policy"/>
     <published>2026-12-17T18:00:00+00:00</published>
   </entry>
 </feed>

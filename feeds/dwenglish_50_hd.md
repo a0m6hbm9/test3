@@ -1,3 +1,13 @@
+### US sees more departures than arrivals amid immigration crackdown
+
+*2026-12-17 20:35*
+
+For the first time in 72 years, the United States has recorded its first net migration loss. Donald Trump's immigration crackdown has seen a surge of deportations and deterred immigrants from coming to the US.
+
+標籤：News
+
+
+---
 ### Israel-Syria security deal in high demand, but details still unclear
 
 *2026-12-17 19:32*
@@ -92,7 +102,7 @@ India's dependence on imported energy has become a major foreign policy and econ
 
 *2026-12-17 14:00*
 
-Ukraine's Volodymyr Zelenskyy is in Brussels for talks with EU and NATO partners as support from the US fades and Donald Trump makes clear he is uninterested in helping Kyiv fend off Russian aggression. DW has more.
+Ukraine's Volodymyr Zelenskyy is in Brussels for talks with EU and NATO partners as support from the US fades and Donald Trump makes clear he is uninterested in helping Kyiv fend off Russian aggression.
 
 標籤：News
 
@@ -183,16 +193,6 @@ Nine Olympic sports — including field hockey, golf and equestrian events — c
 *2026-12-17 07:59*
 
 A dense fog cut visibility across Delhi, with the weather office warning of dense fog over northwest India for the next four to five days. Meanwhile, PM Modi was welcomed with a chocolate 'India Gate' in Brussels.
-
-標籤：News
-
-
----
-### Germany news: Government seeks to revoke protections for Syrians
-
-*2026-12-17 07:57*
-
-Per a media report, Chancellor Merz wants to remove protected status from more Syrian women and children. Elsewhere, the Bavarian state premier is having an audience with Pope Leo. DW has more.
 
 標籤：News
 

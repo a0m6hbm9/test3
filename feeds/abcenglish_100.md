@@ -1,3 +1,43 @@
+### Live: Antisemitism royal commission to deliver final report, one year after Bondi attack
+
+*2026-12-17 20:50｜Joshua Boscaini and Elissa Fitzgerald*
+
+More than 340 witnesses and 20,000 submissions have informed the final report by the royal commission into antisemitism due to be released today. Follow live.
+
+標籤：Royal Commissions、Government and Politics、Community and Society、Discrimination
+
+
+---
+### PALM scheme worker paid $110 a week to share a garage with five others
+
+*2026-12-17 20:38｜Lauren Bohane and Caitlan Charles*
+
+The Australian Workers' Union is calling for improved accommodation standards for Pacific Australia Labour Mobility (PALM) scheme workers, after 26 fruit pickers were removed from their accommodation.
+
+標籤：Agricultural Workers、Horticulture Industry、Human Rights、Fundamental Rights
+
+
+---
+### Live: US markets soar with Nvidia jumping 12pc, Aussie dollar recovers
+
+*2026-12-17 20:20｜Jasper Wells*
+
+Wall Street took an upwards turn after a week of mainly losses, and the Aussie dollar has recovered slightly to almost 65 US cents. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+
+標籤：Stock Market、Financial Markets、Currency、Company News、Business, Economics and Finance、Economic Trends and Indicators、Cryptocurrency
+
+
+---
+### Mariners captain says women's side 'left for dead' after club sale
+
+*2026-12-17 20:14｜Kate O'Halloran*
+
+Earlier this year new owners bought everything except the women's side and skipper Taren King says the final straw came when the women's gym equipment was relocated to the boys' academy.
+
+標籤：A-League Women、Sport、Soccer、Australia Soccer
+
+
+---
 ### McIlroy comes close to hitting 150-yard hole-in-one with putter
 
 *2026-12-17 20:08*
@@ -18,7 +58,7 @@ Senators reject key parts of Howard Lutnick's testimony on AI chip smuggling, wi
 
 
 ---
-### Hobart stadium signing today won't be the last word on the build
+### Inking of Hobart stadium contract won't be the last word on the build
 
 *2026-12-17 19:53｜Josh Duggan*
 
@@ -205,43 +245,3 @@ What is it like to be unemployed right now? More than 100 readers told us about 
 Researchers who planted mini audio recorders on seabirds for conservation purposes might have unlocked a new way to detect maritime crime.
 
 標籤：Birds、Drugs、Conservation、Animals、Organised Crime、Espionage、Surveillance、Illegal Fishing、Oceans、Media
-
-
----
-### Australia's first known AI-assisted hack hit Coles harder than reported
-
-*2026-12-17 18:00｜Cam Wilson*
-
-A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.
-
-標籤：Cyber Security、Supermarkets、Cyber Crime、AI
-
-
----
-### Not even AI can tell us what 2027 will hold for Albanese, Taylor and Hanson
-
-*2026-12-17 18:00｜Michelle Grattan*
-
-As Christmas looms, the PM is deeply unpopular, Taylor is daring to hope and Hanson is still terrifying the major parties.
-
-標籤：Federal Government
-
-
----
-### World leaders warn of AI 'catastrophe' within months
-
-*2026-12-17 18:00｜Annika Burgess*
-
-The US rejected global AI guardrails but these world leaders are alarmed by the risks to humanity if the technology goes unregulated.
-
-標籤：AI、World Politics
-
-
----
-### Most tenants evicted from public housing in WA are Indigenous
-
-*2026-12-17 18:00｜Ahmed Yussuf*
-
-New data shows more than half of all public housing evictions in Western Australia between 2018–2019 and 2023–2024 were Aboriginal and Torres Strait Islander households.
-
-標籤：Social Housing、Indigenous Australians、Housing Policy
