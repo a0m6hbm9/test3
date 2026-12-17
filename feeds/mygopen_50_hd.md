@@ -96,6 +96,56 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+### 【誤導】網傳新北護理之家「地下暗房」黑幕曝光影片？改編案件！事件混雜虛構情節
+
+*2026-12-17*
+
+網傳新北某護理之家有「地下暗房」且 36 名住民遭綁封口。經查，新北市蘆洲區的敏金、家妘兩家精神護理之家，確曾因涉嫌非法拘禁、超收及詐領逾億元安置費遭檢調偵辦，並已被廢止開業執照、全數轉安置住民。但網傳影片不僅出自近期密集發布聳動故事的頻道，更加上戲劇化改編；片中關於人物描述、破門過程、遺書發現經過
+
+原始謠傳版本： 主要流傳這段影片 查證解釋： 資料來源： 新北市政府衛生局 - 新北市政府法制局 - 聯合報 - 中央社 - 延伸閱讀：
+
+（1）過去新北兩家精神護理之家確實有因涉嫌非法拘禁、違規超收及詐領安置費遭到調查，兩家機構已被廢止開業執照，住民全數轉安置。（2）網傳影片經戲劇化改編，人物描述、發現經過與媒體報導不符，「地下暗房、36人遭綁」也未獲公開資料支持。
+
+網傳新北某護理之家有「地下暗房」且 36 名住民遭綁封口。經查，過去新北市蘆洲區的敏金、家妘兩家精神護理之家，確曾因涉嫌非法拘禁、超收及詐領逾億元安置費遭檢調偵辦，並已被廢止開業執照、全數轉安置住民。但網傳影片不僅出自近期密集發布聳動故事的頻道，更加上戲劇化改編；片中關於人物描述、破門過程、遺書發現經過等內容均與新聞報導不符，也沒有公開資料支持「地下暗房」或「36 人遭綁」的說法，整體內容將真實事件與虛構細節混雜，易造成誤導。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiKW-i5sqKu1W9cZdkSlXY0RZtDEiDYF-oHhe4ZjpI-rMZVyqy6Q9Wf2kg4onMK48Dn-_emEqaAE2KIbV6e8VT7KtvtlwuprpK4YPR_kup2OBlGWI09ql8RwaT1VU7CrNmVuq3FXqEQBTAdDJkeAMVscIy9v8O220NlZcCXLK1V1erqKxKTd6KDR6dx7II%2Fs1600%2Fsocial-cover-1797472387411.png&q=75"></div>
+
+新北護理之家「地下暗房」影片是案發紀錄嗎？
+
+84歲老翁鞋底與內褲竟藏血淚求救信！新北上億補助護理之家「地下暗房」黑幕曝光，檢警深夜破門驚見36名老人遭綁封口
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjgCpRz-AkxzKsK7jnuP2eBbWvxoMYWQuy5VltV3R9LKYZW74noYi8JVnOeCz455ETXTcYdXCB9CZ9swchizYwFUv8bCE0hnV6C5089DX-OEc0ycPp4g3Z5u_rIbFqR5r-hig74CSPqqpPMefUPQUOmZ-9y_h93moI_2Z60gwCcSQrWFAh_jVhadxGFS6U%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-16%2520%25E4%25B8%258B%25E5%258D%25886.00.27-stamped.png&q=75"></div>
+
+指出，市府於 2026 年 9 月移請檢調偵辦。新北市蘆洲區的敏金、家妘兩家精神護理之家涉嫌非法拘禁住民、超額收容及詐領政府安置費，兩家機構的開業執照自 11 月 27 日起廢止，住民已全數轉安置。所指的逾新台幣 1 億元，是案中涉嫌詐領的政府安置費，不能解讀為已確認某一家機構獲得上億元補助。 據，檢警在相驗時，於一名 73 歲住民的鞋底及內褲發現他留下的文字。這與影片描述的 84 歲老翁、家屬在殯儀館整理遺物時發現字條不同。和新北市法制局資料提到，檢方在不只一處據點發現住民疑遭限制行動，部分現場設有鐵柵欄；。 影片由 YouTube 頻道「Q檔案」於 2026 年 12 月 11 日發布。自稱採用「戲劇化敘事呈現」，並說明部分人物姓氏、細節和情境經過改編或化名。顯示加入日期為 12 月 5 日，截至 12 月 16 日查核時，已公開 8 部影片，。 該頻道於 2026 年 12 月 5 日加入 YouTube，截至 12 月 16 日已公開 8 部影片。。 總結來說，新北確實發生精神護理之家違法拘禁案，但網傳影片把真實事件與虛構情節混雜，加上「地下暗房、36人遭綁」等未經證實的聳動標題，容易造成誤解。遇到高度戲劇化的爆料影片時，務必多方檢查，謹慎看待並且不要輕易轉傳分享，應回頭查證相關資料以及主管機關公告和具備採訪來源的新聞報導，才能還原事實全貌。
+
+新北確有護理之家涉案，「逾億元」是涉嫌詐領的安置費
+
+住民留下文字有報導，發現經過卻與影片不同
+
+這些公開資料並未證實影片所稱的「地下暗房」或「36 人遭綁封口」
+
+影片自稱戲劇化改編，頻道近期密集發布聳動故事
+
+多支以聳動標題和拼貼縮圖吸引點閱，為典型的內容農場包裝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg6yED-Q_4TunG7ATEoA_m6wVFg46QtZMmE_AnRVpumojtbs8biibq9kNkqbmC-6fQNQSAEQPdITWpmYyXwTS9HRm4nvq_ovfRAxkm9J-8zr4BfucvKr4ycGxwQokuaNOzwFh5LzrhreRwVcC_xpmL6aDyiPQ2CyW1ExYO4Ate-rMhzUUSsU9wu9zSQZfo%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-16%2520%25E4%25B8%258B%25E5%258D%25885.20.37.png&q=75"></div>
+
+頻道成立時間短，影片又自述經過改編，不宜把它當成可靠的新聞來源
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiUQ1R_tCuMhOuZDHuR__e1MeX5OjRDzUheEXyoj4jAqQE5Z7VzHVipb1kIxXLmOEQclk0JSyWOyAG2FWxGKQo_7oek-8EQ4DpKJthE0onaZL9IGlDIbR2tJCg7FhKPzsfkMooSKwygn5Jd8p9faemgSFK97Ib6XVIKdA7xPOtCrdo75ltezxSgE1hCeY8%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-16%2520%25E4%25B8%258B%25E5%258D%25885.20.47.png&q=75"></div>
+
+新北市嚴正譴責侵害住民不法行為 全數完成安置、依法廢止執照並追究責任
+
+敏金、家妘精神護理之家非法拘禁事件消費爭議
+
+敏金、家妘護理之家涉拘禁逾百人 遺書揭弊端成破案關鍵
+
+【錯誤】俄羅斯富太太、杜拜王子來台獲救的影片？虛構故事！出自AI內容農場頻道
+
+【錯誤】百億富豪迫降台灣保命？台灣術後照驚呆美國權威的影片？來自AI內容農場的虛構故事
+
+
+---
 ### 【易誤解】川普與習近平在G20期間談台灣？點名賴清德？混淆中方轉述與川普的公開發言
 
 *2026-12-16*
@@ -2031,35 +2081,3 @@ Nvidia’s Jensen Huang says China ‘will win’ AI race with US
 （三）大腦需要碳水化合物 醫：正常飲食碳水應佔 5 成
 
 【錯誤】網傳影片：膽結石是因為油吃太少？動物脂肪是優質脂肪？誤導說法！醫師詳解
-
-
----
-### 【錯誤】吃地瓜球用化痰藥當糖霜的影片？咳嗽也能吃炸物？非藥商廣告涉違法且誤導用藥
-
-*2026-11-17*
-
-網傳「誰說感冒不能吃炸的？」影片，片中將「愛克痰」撒在地瓜球上。但食藥署表示，愛克痰是顆粒粉狀、必須溶於水服用，影片錯誤投藥恐造成喉嚨刺激、嗆咳，相關違法情事已由地方衛生局查處中。而專家也表示，吃炸物會刺激分泌讓痰「變多」，愛克痰則是讓痰「變稀」而非「變少」，傳言錯誤。
-
-原始謠傳版本： 主要流傳這樣的貼文： 以及在地瓜球上撒上藥粉的影片： 查證解釋： 諮詢專家：新光醫院健康管理部醫療副主任、家醫科醫師 - 柳朋馳
-
-（1）地瓜球業者不是「愛克痰」的藥商，不具有廣告愛克痰的資格，已涉嫌違反《藥事法》。（2）愛克痰是讓痰「變稀」，而炸物是刺激黏膜分泌讓痰「變多」，傳言錯誤連結。
-
-網傳「誰說感冒不能吃炸的？」影片，將化痰藥「愛克痰」撒在地瓜球上。食藥署澄清，愛克痰為顆粒劑型、須溶於水服用，直接配食物恐刺激喉嚨或嗆咳，且業者涉嫌違法廣告已由衛生局查處。專家也指出，炸物會刺激分泌讓痰「變多」，愛克痰則是讓痰「變稀」而非「變少」，網傳做法為錯誤資訊。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgJ7av53DQgwV6rq5fdMj-Pv4Rd9VAL8ODnH7gjUZ9_sAiJwImaamPyoDsDfn6MPsP-ETjignObBLjsKx-icH3rWePCpavJXHQnUCrw7igdYW2h0o4vWA50tvz6W8yhJsnDhbyoHMg2VpI5zHwqMykGFS97oLRsRjX_I5Z_Exqhml50JGohuwGsrLJLYdg%2Fs1600%2Fsocial-cover-1794885877956.png&q=75"></div>
-
-咳嗽不能吃炸的？吃地瓜球用化痰藥當糖霜？
-
-誰說感冒不能吃炸的？#口味 #地瓜球 #點心 #感冒 #咳
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhQtHazcj_LyNO9RtEQXVRx6ceBC9y48nJO7y9CmsDwnv3WD_yBzu_IQbEpOLwsbwgawo4awWUe0z8k-tMYzckgrqZ00SstiXcyAoDcUAzUQ5yX2dFay7Bn1NEbq2zyydFFgw-YK6M_hNCTKrT4WkzoMalJ93rluBR6jeNmc4QuTUNWhv-etK8mO9zLr9M%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-11-17%2520%25E4%25B8%258A%25E5%258D%258811.04.06.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjYrlm0r-TjZcpWzeHXIe30LR9bBRu37lha9AFWGGipX4tv5ftwdoaJ8T-7BEZscnBaQSuTEyzLws3iNz9cYEWbBzwOXwH4LHI39SEEpeZGwkaMVjVr3y6q3EhBbhvYwcpsC7j8EDWN0xuTVxJ9yLHFmqNgqQ8HlGuBNE8rP3FDbkrAmKjBg2fX2IVItMU%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-11-17%2520%25E4%25B8%258A%25E5%258D%258811.09.27-side-stamped.png&q=75"></div>
-
-網路流傳的影片來自業者的粉絲專頁，將「愛克痰」直接撒在地瓜球上，並稱「誰說咳嗽不能吃炸的？」。MyGoPen 以「愛克痰」查詢，，根據「藥品仿單查詢平台」，影片中愛克痰的包裝顏色應為： 【成分】Acetylcysteine【用途（適應症）】減少呼吸道粘膜分泌物的粘稠性。【類別】醫師藥師藥劑生指示藥品 而食藥署藥品組簡任技正黃玫甄時表示：（1）乙醯半胱胺酸（Acetylcysteine）成分，具有稀釋呼吸道黏液、幫助痰液排出的作用。（2）愛克痰屬指示用藥，民眾用藥前應諮詢醫師、藥師等專業人員，並依照藥品仿單正確使用。。（3）愛克痰屬顆粒劑型，應溶於水中後再服用，不可直接添加於食物中，否則恐造成喉嚨刺激、嗆咳等不適症狀。不論何種藥品，使用方式應依照食藥署核准仿單，及醫師、藥師指示正確使用。（4）依《藥事法》第 65 條規範，非藥商不得為藥物廣告，違者可處 20 萬至 500 萬元罰款，地瓜球業者在事發後已將影片刪除，公司登記所在地嘉義縣衛生局已接獲通報，並啟動調查是否違法。綜合上述食藥署的公開澄清，該業者的行為共有 4 大問題：第一，不具藥商資格卻涉嫌違法進行藥物廣告；第二，錯誤使用顆粒劑型，未溶於水即直接撒在食物上；第三，違反指示藥應依仿單規範、並在醫師或藥師指示下使用的原則；第四，錯把「愛克痰」當成吃炸物的解方，但 Acetylcysteine 僅能降低痰液黏稠度，並無抑制炸物刺激分泌更多痰的功效。因此，網傳影片傳遞的是錯誤資訊。 傳言說「媽媽說感冒不能吃炸的」、「誰說咳嗽不能吃炸的？」。MyGoPen 致電諮詢新光醫院健康管理部醫療副主任、家醫科醫師柳朋馳，他表示，一般而言不管是感冒感染的痰、抽菸者慢性發炎的痰，病人有痰時，通常建議不要吃油炸的、甜的，因為這些食物比較會刺激發炎，使得本來已經發炎的黏膜產生更多的分泌物，也就是更多的痰。傳言影片吃地瓜球炸物，就可能刺激發炎更嚴重、分泌更多的痰。柳朋馳強調，黏稠的痰因為「雙硫鍵」緊密交織成網狀而變得很濃稠，而 Acetylcysteine 帶有活性的硫氫基，能剪斷「雙硫鍵」、讓痰變稀，這和抑制黏膜分泌痰是二回事，所以正確地說，，痰變稀比較不會卡住、不會因為痰很深而一直咳不出來，但並不是不會產生痰。傳言錯誤連結炸物的刺激問題與愛克痰的用途，為錯誤訊息。 根據《藥事法》及其施行細則規定，唯有「持有該藥物許可證的藥商」才能刊登藥物廣告，且內容採「事前核准制」，須先向主管機關申請核准。總結而言，地瓜球業者在影片中的行為不僅涉嫌違法廣告，更錯誤將「感冒吃炸物」與「配愛克痰」畫上等號。實際上，吃炸物會刺激黏膜讓「痰變多」，而愛克痰的作用是讓「痰變稀」；傳言卻把事後「加水讓濃湯變稀」的稀釋作用，誤當成能從源頭「釜底抽薪」抑制生痰。影片混淆了疾病成因與藥物機轉，屬於錯誤資訊。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiN4YN4sv2oiSBwG_wSBPJDWJx1TJI5zR-hhOkhp73l1oJxMZQZqJ7N1e82yknFz53K4nk8ZBGyOhb0RT4mEsIpm95l5bjFwrpn-8ShwL5M-pXmk7I3iwhl6KnFqiPukJ4ovczJFnAys7ZBw3fQzzSPTgHekmIiKZ3Nq4hU-9p8ifUygvMXJUGbm4ON4NM%2Fs1600%2F900335286_1597297725768117_8462591936761872296_n.jpg&q=75"></div>
-
-（二）炸物會刺激讓痰變多 醫：愛克痰用來讓痰變稀、不是變少
-
-愛克痰是讓痰「變稀」，而不是讓痰「變少」

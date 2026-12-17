@@ -1,3 +1,23 @@
+### Stolen Nvidia chips seized after police freeway chase
+
+*2026-12-17 10:10*
+
+added by RTHK
+
+Stolen Nvidia chips seized after police freeway chase
+
+2026-12-17 HKT 10:10
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881854_1_20261217094427.jpg&q=75" alt="Amrinder Singh, 25, was arrested in connection with a stolen tractor-trailer containing Nvidia chips. Photo: Reuters via Fontana Police Department"></div>
+
+Amrinder Singh, 25, was arrested in connection with a stolen tractor-trailer containing Nvidia chips. Photo: Reuters via Fontana Police Department
+
+A freeway chase involving a tractor-trailer in Southern California netted an estimated US$200 million in stolen Nvidia computing chips, marking the latest major theft near one of the nation's biggest cargo hubs, police said. Investigators are trying to determine whether the heist near Los Angeles was part of a wider scheme and who else may have been involved. Officers in Ontario, California, pulled over the big rig on a freeway a week ago after it was reported stolen from a truck stop, police said Tuesday. The investigation led to a second stolen truck and so far has resulted in two arrests. Authorities have not said what type of chips were stolen. Prices vary widely and can reach as much as hundreds of thousands of dollars for a single chip. Nvidia is the dominant maker of computer chips used to train and run artificial intelligence models. The Inland Empire Cargo Theft Task Force — a group of law enforcement agencies around the San Bernardino Valley and east of Los Angeles — said the driver of the truck stopped on December 9 was among the two people arrested. Investigators found there were two other vehicles suspected of following the stolen tractor-trailer, Fontana police said. The FBI had no immediate comment on the case. The San Bernardino County District Attorney’s Office also had no comment, saying the case is ongoing. Officers arrested Amrinder Singh, 25, after pulling over the tractor-trailer, police said. Police identified the second suspect as Partap Rana Bhanu, 36, but court records listed him as Bhanu Partap Rana. Court records said they were represented by public defenders at their arraignments. Singh was being held in San Bernardino County on a grand theft charge, and his next court date is scheduled for Monday, according to online jail records. A judge entered a denial plea for him at his arraignment. This is not the first time authorities have investigated the theft of Nvidia cargo in California. Oakland police said they've made no arrests in a separate theft earlier this year. “We are working closely with our law enforcement partners to determine whether the cases may be connected,” the department said in a statement to The Associated Press. A shipment of Nvidia computer hardware worth US$11.4 million disappeared after leaving Oakland in August, according to the Bay Area News Group. The cargo was on its way to Fort Worth, Texas. Authorities lost track of it in San Bernardino County — the same area where last week’s heist occurred, the news group reported. (AP)
+
+Edited by Altis Wong
+
+
+---
 ### US Senate passes Chinese car ban through 2042
 
 *2026-12-17 08:17*
@@ -991,21 +1011,3 @@ Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the ag
 The world's largest business organisation, representing more than 45 million companies across over 170 countries, is set to establish a dedicated global trade and finance hub in Hong Kong. The initiative is part of a bilateral agreement signed between the International Chamber of Commerce (ICC) and the Hong Kong Monetary Authority (HKMA) to deepen collaboration on trade finance. HKMA chief executive Eddie Yue said the new hub offers significant benefits both internationally and locally. "From a global perspective, the hub will strengthen the ICC's capacity to develop and maintain international trade finance rules and standards," he said. "With Asia playing an increasingly important role in global trade, bringing more regional perspective and practical market experience into this process will help ensure that these standards remain relevant. "For Hong Kong, having the hub here will bring our financial community closer to the ICC's global network and expertise as well. "This will help our industry keep pace with international developments, facilitate the adoption of global standards, and also support the further modernisation of trade finance in Hong Kong." ICC secretary-general, John Denton, said the establishment of the hub could help narrow a US$2.7 trillion global trade finance gap, referring to the shortfall between what businesses may seek in funding and what lenders approve. "Our aim is to bridge that gap to ensure that US$2.7 trillion gap, which actually is making it impossible for so many good businesses to prosper, to get finance, to drive trade, to actually enable their families and their communities to be as prosperous as they can, is actually met," he said. "We have to build the rules, we have to lower the cost, we actually have to make it available to all those businesses, and that's what we want to do so we can bridge that gap, and that'll be a key part, I think, underlying why we're pulling this whole hub together and placing it in Hong Kong." Under the agreement, the HKMA will work with the ICC and industry associations to help local firms adopt ICC trade finance rules and standards, while supporting the ICC Global Banking Commission in developing practical global rules. Hong Kong will also host the ICC's flagship summit on global digital trade and finance next year, alongside the annual meeting of the ICC Global Banking Commission. In addition, the HKMA, the ICC and the Asia Global Institute of the University of Hong Kong will launch a multi-year research programme on global trade developments. The HKMA and ICC also agreed to boost capacity building through fellowship programmes and pursue closer cooperation in sustainable trade finance, market intelligence, and emerging technologies such as tokenisation and digital money.
 
 Edited by Tony Sabine
-
-
----
-### Warner Cheuk calls for better cybersecurity awareness
-
-*2026-12-15 16:32*
-
-added by RTHK
-
-Warner Cheuk calls for better cybersecurity awareness
-
-2026-12-15 HKT 16:32
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881615_1_20261215161700.jpg&q=75" alt="Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK"></div>
-
-Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK
-
-Deputy Chief Secretary Warner Cheuk on Tuesday urged data users to raise awareness on safeguarding cybersecurity and enhance their systems to prevent attacks. Cheuk made the call at a joint meeting of the Legislative Council's Panel on Information Technology and Broadcasting and Panel on Security. Cheuk said over the past two months, hackers had been using agentic AI technologies to conduct round-the-clock scanning to look for system vulnerabilities of enterprises and organisations, and steal their customers' data. The city's privacy watchdog received 345 data breach notifications in the first 11 months of this year – a 53 percent increase compared with the same period in 2025, he said. Cheuk said not enough is being done to protect people's personal data. "In recent months, police found that some incidents happened because data users – which are enterprises and organisations – were not doing enough in terms of how they store personal data," he said. "What we are saying is that these were not some high-tech, cutting-edge attacks. Data users basically failed to carry out some basic maintenance." He also called on data users to review whether the data they collect was necessary, and how they could better protect it. Cheuk said the government had rolled out 18 measures to enhance cybersecurity, including offering free one-off AI-powered scans for small and medium enterprises as well as non-governmental organisations. As of Monday, the Hong Kong Computer Emergency Response Team Coordination Centre had received more than 650 applications for such scans, he said. Cheuk added that the centre is expected to offer the AI scans for some 3,000 institutions within three months.

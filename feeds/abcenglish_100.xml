@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T01:50:26+00:00</updated>
+  <updated>2026-12-17T02:18:15+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,68 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/tas-council-reveals-cause-of-zeehan-pool-chemical-burns/107511076</id>
+    <title>Council reveals 'high levels' of pool chlorine faded bathers, caused rashes</title>
+    <updated>2026-12-17T02:18:15+00:00</updated>
+    <author>
+      <name>Sandy Powell</name>
+    </author>
+    <content type="html"><![CDATA[<p>Multiple people had complained on social media, saying the water in the Zeehan pool had caused skin rashes and even faded the colour of bathers.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/tas-council-reveals-cause-of-zeehan-pool-chemical-burns/107511076"/>
+    <summary>Multiple people had complained on social media, saying the water in the Zeehan pool had caused skin rashes and even faded the colour of bathers.</summary>
+    <category term="Public Health"/>
+    <published>2026-12-17T02:18:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/sa-premier-blasts-adelaide-council-complaining-over-golf-course/107510026</id>
+    <title>Council's complaining hampered consideration for golf course management, premier says</title>
+    <updated>2026-12-17T02:05:09+00:00</updated>
+    <author>
+      <name>Shannon Pearce</name>
+    </author>
+    <content type="html"><![CDATA[<p>SA Premier Peter Malinauskas has handed the operation of the redeveloped North Adelaide Golf Course to Adelaide Oval, passing over the city council due to their pushback on the project.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/sa-premier-blasts-adelaide-council-complaining-over-golf-course/107510026"/>
+    <summary>SA Premier Peter Malinauskas has handed the operation of the redeveloped North Adelaide Golf Course to Adelaide Oval, passing over the city council due to their pushback on the project.</summary>
+    <category term="Local Government"/>
+    <category term="Urban Development and Planning"/>
+    <category term="State and Territory Government"/>
+    <category term="Golf"/>
+    <category term="Sport"/>
+    <category term="Infrastructure"/>
+    <published>2026-12-17T02:05:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/men-charged-over-alleged-schoolies-bashing-face-court/107509874</id>
+    <title>Hundreds rally as men charged over alleged schoolies bashing face court</title>
+    <updated>2026-12-17T02:04:12+00:00</updated>
+    <author>
+      <name>Gemma Sapwell</name>
+    </author>
+    <content type="html"><![CDATA[<p>A father whose son who remains on life support after an alleged group bashing on the Gold Coast addresses a rally calling for harsher penalties for violent crime.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/men-charged-over-alleged-schoolies-bashing-face-court/107509874"/>
+    <summary>A father whose son who remains on life support after an alleged group bashing on the Gold Coast addresses a rally calling for harsher penalties for violent crime.</summary>
+    <category term="Assault"/>
+    <category term="Young People"/>
+    <published>2026-12-17T02:04:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/heide-moma-love-letters/107501254</id>
+    <title>Five artworks that bring the tender craft of love letters to life</title>
+    <updated>2026-12-17T02:00:00+00:00</updated>
+    <author>
+      <name>Bhakthi Puvanenthiran</name>
+    </author>
+    <content type="html"><![CDATA[<p>A new themed show about love letters is not just about pieces of paper — it brings the art behind these tender tributes to life.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/heide-moma-love-letters/107501254"/>
+    <summary>A new themed show about love letters is not just about pieces of paper — it brings the art behind these tender tributes to life.</summary>
+    <category term="Visual Art"/>
+    <published>2026-12-17T02:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/life-of-barkly-indigenous-cricket-pioneer-celebrated/107511134</id>
     <title>Life of Indigenous cricket pioneer and Barkly health advocate celebrated</title>
@@ -27,7 +89,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/former-fighter-pilot-daniel-duggan-us-extradition/107511556</id>
-    <title>Breaking: Former fighter pilot on way to US as part of extradition</title>
+    <title>Former fighter pilot on way to US as part of extradition</title>
     <updated>2026-12-17T01:46:33+00:00</updated>
     <author>
       <name>Joanna Woodburn</name>
@@ -40,13 +102,13 @@
     <published>2026-12-17T01:46:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/aflw-collingwood-tasmania-devils-senior-coach/107511236</id>
-    <title>Magpies make history with AFLW head coach appointment</title>
+    <id>https://www.abc.net.au/news/2026-12-17/aflw-collingwood-tasmania-devils-senior-coach-randall-morecroft/107511236</id>
+    <title>Devils name first AFLW head coach, Pies announce history-making appointment</title>
     <updated>2026-12-17T01:40:51+00:00</updated>
-    <content type="html"><![CDATA[<p>After winning just one match in the 2026 AFLW season, Collingwood names its new senior coach.
+    <content type="html"><![CDATA[<p>The Tasmania Devils turn to an Adelaide Crows great ahead of their debut season, while Collingwood also names a new senior coach.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/aflw-collingwood-tasmania-devils-senior-coach/107511236"/>
-    <summary>After winning just one match in the 2026 AFLW season, Collingwood names its new senior coach.</summary>
+    <link href="https://www.abc.net.au/news/2026-12-17/aflw-collingwood-tasmania-devils-senior-coach-randall-morecroft/107511236"/>
+    <summary>The Tasmania Devils turn to an Adelaide Crows great ahead of their debut season, while Collingwood also names a new senior coach.</summary>
     <category term="AFL Women’s"/>
     <category term="AFL"/>
     <category term="Australian Rules Football"/>
@@ -122,7 +184,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/sam-wood-pleads-guilty-to-strangling-and-assault/107510018</id>
-    <title>Breaking: Sam Wood pleads guilty to strangling his wife</title>
+    <title>Sam Wood pleads guilty to strangling his wife</title>
     <updated>2026-12-17T00:45:09+00:00</updated>
     <author>
       <name>Owen Jacques and Madeline Grace</name>
@@ -239,15 +301,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/australia-vs-new-zealand-second-test-day-one-live-updates/107510462</id>
-    <title>Live: Aussies turn to spin as seamers can't find early breakthrough in Adelaide</title>
+    <title>Live: Aussie attack toiling with NZ openers untroubled in Adelaide</title>
     <updated>2026-12-16T23:46:36+00:00</updated>
     <author>
       <name>Chris De Silva, Dean Bilton, and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>New Zealand's opening pair avoids giving Mitchell Starc a customary first-over wicket as the second Test gets underway in Adelaide. Follow live.
+    <content type="html"><![CDATA[<p>Australia's bowlers endure a torrid first session of the second Test in Adelaide, with Black Caps openers Tom Latham and Devon Conway untroubled in making their way to lunch. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-17/australia-vs-new-zealand-second-test-day-one-live-updates/107510462"/>
-    <summary>New Zealand's opening pair avoids giving Mitchell Starc a customary first-over wicket as the second Test gets underway in Adelaide. Follow live.</summary>
+    <summary>Australia's bowlers endure a torrid first session of the second Test in Adelaide, with Black Caps openers Tom Latham and Devon Conway untroubled in making their way to lunch. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-16T23:46:36+00:00</published>
@@ -327,63 +389,5 @@
     <category term="Public Schools"/>
     <category term="Access To Education"/>
     <published>2026-12-16T21:35:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/regional-sa-teens-score-perfect-atars/107507090</id>
-    <title>Country boy with perfect ATAR says 'you don't need boarding school'</title>
-    <updated>2026-12-16T21:08:44+00:00</updated>
-    <author>
-      <name>George Yankovich</name>
-    </author>
-    <content type="html"><![CDATA[<p>Teens from regional SA who pulled off unbeatable year 12 scores offer inspiring words to other country students wanting to pursue higher education.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/regional-sa-teens-score-perfect-atars/107507090"/>
-    <summary>Teens from regional SA who pulled off unbeatable year 12 scores offer inspiring words to other country students wanting to pursue higher education.</summary>
-    <category term="Secondary Education"/>
-    <category term="Mathematics Education"/>
-    <category term="Educational Institutions"/>
-    <category term="Universities"/>
-    <published>2026-12-16T21:08:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/woman-sinks-into-soft-sand-port-geographe-wa/107508082</id>
-    <title>Woman rescued from quicksand during beach walk</title>
-    <updated>2026-12-16T21:07:01+00:00</updated>
-    <content type="html"><![CDATA[<p>Yvonne Barron, 83, was walking her dog along the beach in Busselton when the sand gave way beneath her.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/woman-sinks-into-soft-sand-port-geographe-wa/107508082"/>
-    <summary>Yvonne Barron, 83, was walking her dog along the beach in Busselton when the sand gave way beneath her.</summary>
-    <category term="Disasters and Hazards"/>
-    <category term="Environmental Management"/>
-    <category term="Local Government"/>
-    <published>2026-12-16T21:07:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/surfing-pipe-masters-molly-picklum-carissa-moore/107509830</id>
-    <title>Reigning champ Picklum's world title showdown put on hold</title>
-    <updated>2026-12-16T20:53:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Molly Picklum faces another test of patience as the Pipe Masters final is put on hold in Hawaii because of an oversized swell.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/surfing-pipe-masters-molly-picklum-carissa-moore/107509830"/>
-    <summary>Molly Picklum faces another test of patience as the Pipe Masters final is put on hold in Hawaii because of an oversized swell.</summary>
-    <category term="Surfing"/>
-    <category term="Sport"/>
-    <published>2026-12-16T20:53:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074</id>
-    <title>Inside the briefing given to Woolworths staff as supermarket deals with cyber attack fallout</title>
-    <updated>2026-12-16T20:50:38+00:00</updated>
-    <author>
-      <name>Emilia Terzon</name>
-    </author>
-    <content type="html"><![CDATA[<p>Woolworths CEO Amanda Bardwell briefed 8,000 staff internally yesterday afternoon, saying the situation remained "live and dynamic".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074"/>
-    <summary>Woolworths CEO Amanda Bardwell briefed 8,000 staff internally yesterday afternoon, saying the situation remained "live and dynamic".</summary>
-    <category term="Cyber Crime"/>
-    <category term="Cyber Security"/>
-    <category term="Supermarkets"/>
-    <published>2026-12-16T20:50:38+00:00</published>
   </entry>
 </feed>

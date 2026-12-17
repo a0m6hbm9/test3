@@ -46,7 +46,7 @@
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217002258im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=1"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217002258im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：一邦、互動圖解、拆解財務報表、調解之都
 
@@ -105,8 +105,6 @@
 *2026-12-16 19:44｜集誌社記者*
 
 政府投入逾 1.6 億元營運的「一邦國際網上仲調中心」， KPI 不達標、收入不如預期 ，《集誌社》訪問其名冊上的調解員，拆解「死因」。 6 名受訪調解員中，有 4 人加入名冊近兩年仍「零接案」；曾接案的調解員則批評，一邦沒開拓商業市場，依靠調解員「義務」處理街坊滲水糾紛，質疑其定位「高不成、低不就」難自負盈虧，「唔知會唔會成為第二個郵局？」 有知情人士指業界流傳律政司或許「一邦」開刀，內部亦擔心用盡資助後就要結業。專門研究爭議解決的英國學者易知恩表示，從有限的業績數據來看，一邦營運似乎不太成功，看來「工作不夠積極」，建議管理層加強宣傳免浪費公帑。一邦則指，新冠疫情令平台發展受影響，而線上爭議解決在港屬「嶄新服務」，培養用家習慣需時，形容近年「發展軌跡持續向上」。
-
-<div align="center"><img src="http://web.archive.org/web/20261216115925im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00151-1024x683.jpeg"></div>
 
 港府近年大力推動香港成「調解之都」，如撥款逾 4.6 億元將舊灣仔警署改建為國際調解院。較鮮為人認知的是，政府亦撥款逾 1.6 億元支持調解平台「一邦」的營運。
 
@@ -188,19 +186,11 @@ X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁
 
 「Save Lily」事件的父母早前向法庭申請「釋放」正由收容所照顧的男嬰 Danny，被高等法院撤銷申請。兩人本月初再向少年法庭申請解除保護令，遭拒絕受理，今（16日）向高等法院申請司法覆核。Danny 父親曾偉邦指，少年法庭稱無權處理有關申請，不滿對方將其「排除於司法」。
 
-<div align="center"><img src="http://web.archive.org/web/20261216085053im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261216-YIK_8965-1024x730.jpeg"></div>
-
 男嬰 Danny 的父母曾偉邦及關佩仙，今年四月在家誕下 Danny、並因拒絕驗 DNA而被捕。法庭今年六月向 Danny 頒布三年保護令，期間 Danny 由社署看管。二人早前向法庭申請人身保護令，要求「釋放」正由收容所照顧的 Danny，被高等法院撤銷申請。他們今到高等法院申請司法覆核，指早前曾入稟少年法庭，要求解除原有的保護令，遭對方以「欠司法管轄權」為由拒絕受理。
-
-<div align="center"><img src="http://web.archive.org/web/20261216085053im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261216-YIK_8986-1024x696.jpeg"></div>
 
 根據曾提供的文件，他月初以「根據《保護兒童及少年條例》第34C(1)條申請解除及／或更改於 2026 年 6 月 26 日發出的附帶特別條件的監管令」為題，向少年法庭要求將案件轉送至高等法院原訟庭處理。法庭四天後回信，指無權處理有關「要求」，但明年二月則會如期開庭處理進度報告。
 
-<div align="center"><img src="http://web.archive.org/web/20261216085053im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261216-YIK_8982-1024x715.jpeg"></div>
-
 曾偉邦形容少年法庭做法不公平、自己「投訴無門」，昨已去信行政長官辦公室，要求他委任獨立人士調查 Danny 是否在社署看管期間遭受酷刑。他稱望透過司法覆核向法庭要求將 Danny 的保護令撤銷，並要求法庭宣告有關的保護令以及少年法庭的決定，違反公民權利和政治權利國際公約。
-
-<div align="center"><img src="http://web.archive.org/web/20261216085053im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261216-YIK_8990-1024x747.jpeg"></div>
 
 曾並指 Danny 在收容所期間沒有新鮮食物，只能吃預製的嬰兒食物及配方奶、且每個月僅獲一至兩次戶外活動、曾經三次入院等，認為社署和負責照顧 Danny 的保良局正對其施加酷刑。
 

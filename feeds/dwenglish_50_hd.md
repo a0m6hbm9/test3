@@ -122,7 +122,7 @@ Since its inception, the Indian Premier League (IPL) has been the preferred dest
 
 *2026-12-16 11:26*
 
-US envoys visiting Belarus hailed a record Russia-Ukraine prisoner swap as a breakthrough. Meanwhile, deadly missile strikes underscored how far the two sides remain from peace. Follow DW for the latest.
+US envoys visiting Belarus hailed a record Russia-Ukraine prisoner swap as a breakthrough. Meanwhile, deadly missile strikes underscored how far the two sides remain from peace.
 
 標籤：News
 

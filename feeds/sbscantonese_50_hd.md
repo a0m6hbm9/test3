@@ -1,3 +1,11 @@
+### 2026年維州VCE學校排名 私校及女校稱霸
+
+*2026-12-17 13:16*
+
+維州 VCE 考試成績已放榜，今年有哪些學校取得優異成績呢？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS廣東話新聞 (2026 年 12 月 17 日)
 
 *2026-12-17 11:11*
@@ -387,11 +395,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-11 15:34*
 
 最新研究報告指，澳洲人若要獲得最低的電力成本，仍需依賴約三成煤炭或天然氣等傳統發電。SBS 廣東話【大眾論壇】請來李偉才博士，與聽眾探討減排理想與平電費是否存在嚴重衝突？兩者之間能否取得平衡？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 政府大削NDIS及基建工程 冀四年慳132億元
-
-*2026-12-11 13:34*
-
-聯邦政府公布年中經濟及財政展望 (MYEFO) 報告，財長查默斯形容，今次是歷來最負責任的中期財政更新。 #sbsaudiopodcast #sbscantonese #cantonese

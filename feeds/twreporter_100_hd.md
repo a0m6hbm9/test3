@@ -858,7 +858,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210104200-d6a14c9b5ce48ecbae590e266b13d4f4-w400.jpg&q=75" alt="40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化"></div><p align="center"><em>40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化</em></p>
 
-今年適逢賽夏族矮靈祭十年大祭，影視聽中心帶著數位修復版的《矮人祭之歌》，回到當年拍攝地放映。40年後，群山環繞的祭場依然是北賽夏群的集會中心，看完紀錄片的耆老也激動地說：「40年後，我們還是唱一樣的歌、跳一樣的舞。」
+今年適逢賽夏族矮靈祭十年大祭，影視聽中心帶著數位修復版的《矮人祭之歌》，回到當年拍攝地放映。群山環繞的祭場依然是北賽夏群的集會中心，看完紀錄片的耆老也激動地說：「40年後，我們還是唱一樣的歌、跳一樣的舞。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230131144600-af3379e30de71062ab6252de3fad4d36-w400.jpg&q=75" alt="重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路"></div><p align="center"><em>重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路</em></p>
 
@@ -1022,7 +1022,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210104200-d6a14c9b5ce48ecbae590e266b13d4f4-w400.jpg&q=75" alt="40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化"></div><p align="center"><em>40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化</em></p>
 
-今年適逢賽夏族矮靈祭十年大祭，影視聽中心帶著數位修復版的《矮人祭之歌》，回到當年拍攝地放映。40年後，群山環繞的祭場依然是北賽夏群的集會中心，看完紀錄片的耆老也激動地說：「40年後，我們還是唱一樣的歌、跳一樣的舞。」
+今年適逢賽夏族矮靈祭十年大祭，影視聽中心帶著數位修復版的《矮人祭之歌》，回到當年拍攝地放映。群山環繞的祭場依然是北賽夏群的集會中心，看完紀錄片的耆老也激動地說：「40年後，我們還是唱一樣的歌、跳一樣的舞。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-w400.jpg&q=75" alt="PaSta'ay十年大祭圖輯"></div><p align="center"><em>PaSta'ay十年大祭圖輯</em></p>
 

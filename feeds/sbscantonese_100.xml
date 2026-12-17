@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-17T11:11:00+11:00</updated>
+  <updated>2026-12-17T13:16:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/vce-schools-ranking-2026/cxwu83kxy</id>
+    <title>2026年維州VCE學校排名 私校及女校稱霸</title>
+    <updated>2026-12-17T13:16:00+11:00</updated>
+    <content type="html"><![CDATA[<p>維州 VCE 考試成績已放榜，今年有哪些學校取得優異成績呢？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/vce-schools-ranking-2026/cxwu83kxy"/>
+    <summary><![CDATA[維州 VCE 考試成績已放榜，今年有哪些學校取得優異成績呢？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-17T13:16:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-17122026/pxxzin8w5</id>
     <title>SBS廣東話新聞 (2026 年 12 月 17 日)</title>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-new-bulletin-20261206/tam5n9qk8"/>
     <summary><![CDATA[2026 年 12 月 6 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-06T09:35:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261206-career-kickstart-guide-dec-ep45/y6kzksp5e</id>
-    <title>【創業搵食GUIDE】公司聖誕派對一旦出事 僱主要負責？</title>
-    <updated>2026-12-06T09:15:00+11:00</updated>
-    <content type="html"><![CDATA[<p>公司聖誕派對雖然在放工後舉行，僱主仍然可能有照顧責任。如果有人飲醉酒、發生爭執或牽涉性騷擾，應該如何處理？今集【創業搵食GUIDE】詳細了解。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261206-career-kickstart-guide-dec-ep45/y6kzksp5e"/>
-    <summary><![CDATA[公司聖誕派對雖然在放工後舉行，僱主仍然可能有照顧責任。如果有人飲醉酒、發生爭執或牽涉性騷擾，應該如何處理？今集【創業搵食GUIDE】詳細了解。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-06T09:15:00+11:00</published>
   </entry>
 </feed>

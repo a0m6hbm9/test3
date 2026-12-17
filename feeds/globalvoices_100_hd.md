@@ -48,7 +48,7 @@
 
 怒瓦闊特縣比德爾市／半毀的避難所，這裡曾是溫暖的家（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2026/10/Once-a-whole-world-of-somebody.webp?w=1200&ssl=1&quality=75" alt="某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）"></div><p align="center"><em>某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2026%2F10%2FOnce-a-whole-world-of-somebody.webp&q=75" alt="某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）"></div><p align="center"><em>某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／某人曾經的一切如今都成了瓦礫（照片由作者提供；經授權使用）
 
@@ -466,7 +466,7 @@ TK： 我認為現在老中青三代都非常樂於接觸 Line 、 抖音 或 FB
 
 要讓年輕人覺得：使用族語不只是學習義務，而是一件「酷的事」；只有讓語言成為生活的一部分，才能把它真正地延續下去
 
-<div align="center"><img src="https://i3.wp.com/zht.globalvoices.org/wp-content/uploads/2025/06/IMG_9986.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F06%2FIMG_9986.jpeg&q=75"></div>
 
 泰雅 族語工作者 Pasang Teru（照片提供：Pasang Teru；經同意使用）
 
@@ -1188,7 +1188,7 @@ Las empresas estadounidenses en Ecuador siempre han tenido declaraciones con int
 
 中國天然氣進口包括管道天然氣和液化天然氣（LNG）兩種。二者區別在於，管道一旦建成，其位置就固定不變，而液化天然氣則通過運輸油輪運輸。2022 年，管道天然氣進口佔中國總天然氣進口的 42％ 。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2024/06/Screenshot-2024-06-06-at-12.38.54%E2%80%AFPM.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2024%2F06%2FScreenshot-2024-06-06-at-12.38.54%E2%80%AFPM.png&q=75"></div>
 
 中國新疆的工人在檢查中亞天然氣管道的一部分，該管道始於土庫曼。圖片截圖來自於中國 China Global News Network's YouTube 頻道。
 
@@ -3746,7 +3746,7 @@ Nigina 目前正在對同樣逃離家鄉、來到伊斯坦堡的俄羅斯人進�
 
 而在卡德柯伊、反戰音樂會的現場──三月上旬才到伊斯坦堡的 Evgeniy 一個人站在場外，呼籲大家團結反戰；他手中的告示這樣寫道：「我們自顧不暇，竟讓戰爭發生。」Evgeniy 受訪時說，在 2014 年、俄羅斯 併吞了克里米亞 的時候，俄羅斯人都忙著自己的事、無暇他顧。「沒有人預見得到，居然會發生今天這樣的事情。而在我看來，即便是現在、在伊斯坦堡這裡，俄羅斯人多還是各有各忙──忙著 到銀行開戶 、忙著申請居留許可；可是在烏克蘭，戰火正在蔓延。雖然我也理解，大家都有自己的問題要面對，但再怎麼說，現在沒有什麼比烏克蘭正在經歷的一切來得更為迫切、更需要大家關注了。」
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/03/IMG_1625.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FIMG_1625.jpeg&q=75"></div>
 
 音樂會場外，舉著告示的 Evgeniy（照片由作者提供）
 
@@ -5846,7 +5846,7 @@ So many collaborators to bring this off!! Congratulations to us all. Let’s kee
 
 針對女性的暴力行為持續提高是墨西哥女性運動最重要的挑戰。
 
-<div align="center"><img src="https://i3.wp.com/es.globalvoices.org/wp-content/uploads/2020/03/Zocalo8MFrase-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fes.globalvoices.org%2Fwp-content%2Fuploads%2F2020%2F03%2FZocalo8MFrase-2.jpg&q=75"></div>
 
 照片拍攝於2020年3月8日墨西哥城舉辦的一場國際婦女節遊行上。文字寫著：「我們代表著那些不再存在於此的人的聲音。」
 

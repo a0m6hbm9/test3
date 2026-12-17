@@ -96,6 +96,56 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+### 【誤導】網傳新北護理之家「地下暗房」黑幕曝光影片？改編案件！事件混雜虛構情節
+
+*2026-12-17*
+
+網傳新北某護理之家有「地下暗房」且 36 名住民遭綁封口。經查，新北市蘆洲區的敏金、家妘兩家精神護理之家，確曾因涉嫌非法拘禁、超收及詐領逾億元安置費遭檢調偵辦，並已被廢止開業執照、全數轉安置住民。但網傳影片不僅出自近期密集發布聳動故事的頻道，更加上戲劇化改編；片中關於人物描述、破門過程、遺書發現經過
+
+原始謠傳版本： 主要流傳這段影片 查證解釋： 資料來源： 新北市政府衛生局 - 新北市政府法制局 - 聯合報 - 中央社 - 延伸閱讀：
+
+（1）過去新北兩家精神護理之家確實有因涉嫌非法拘禁、違規超收及詐領安置費遭到調查，兩家機構已被廢止開業執照，住民全數轉安置。（2）網傳影片經戲劇化改編，人物描述、發現經過與媒體報導不符，「地下暗房、36人遭綁」也未獲公開資料支持。
+
+網傳新北某護理之家有「地下暗房」且 36 名住民遭綁封口。經查，過去新北市蘆洲區的敏金、家妘兩家精神護理之家，確曾因涉嫌非法拘禁、超收及詐領逾億元安置費遭檢調偵辦，並已被廢止開業執照、全數轉安置住民。但網傳影片不僅出自近期密集發布聳動故事的頻道，更加上戲劇化改編；片中關於人物描述、破門過程、遺書發現經過等內容均與新聞報導不符，也沒有公開資料支持「地下暗房」或「36 人遭綁」的說法，整體內容將真實事件與虛構細節混雜，易造成誤導。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiKW-i5sqKu1W9cZdkSlXY0RZtDEiDYF-oHhe4ZjpI-rMZVyqy6Q9Wf2kg4onMK48Dn-_emEqaAE2KIbV6e8VT7KtvtlwuprpK4YPR_kup2OBlGWI09ql8RwaT1VU7CrNmVuq3FXqEQBTAdDJkeAMVscIy9v8O220NlZcCXLK1V1erqKxKTd6KDR6dx7II%2Fs1600%2Fsocial-cover-1797472387411.png&q=75"></div>
+
+新北護理之家「地下暗房」影片是案發紀錄嗎？
+
+84歲老翁鞋底與內褲竟藏血淚求救信！新北上億補助護理之家「地下暗房」黑幕曝光，檢警深夜破門驚見36名老人遭綁封口
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjgCpRz-AkxzKsK7jnuP2eBbWvxoMYWQuy5VltV3R9LKYZW74noYi8JVnOeCz455ETXTcYdXCB9CZ9swchizYwFUv8bCE0hnV6C5089DX-OEc0ycPp4g3Z5u_rIbFqR5r-hig74CSPqqpPMefUPQUOmZ-9y_h93moI_2Z60gwCcSQrWFAh_jVhadxGFS6U%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-16%2520%25E4%25B8%258B%25E5%258D%25886.00.27-stamped.png&q=75"></div>
+
+指出，市府於 2026 年 9 月移請檢調偵辦。新北市蘆洲區的敏金、家妘兩家精神護理之家涉嫌非法拘禁住民、超額收容及詐領政府安置費，兩家機構的開業執照自 11 月 27 日起廢止，住民已全數轉安置。所指的逾新台幣 1 億元，是案中涉嫌詐領的政府安置費，不能解讀為已確認某一家機構獲得上億元補助。 據，檢警在相驗時，於一名 73 歲住民的鞋底及內褲發現他留下的文字。這與影片描述的 84 歲老翁、家屬在殯儀館整理遺物時發現字條不同。和新北市法制局資料提到，檢方在不只一處據點發現住民疑遭限制行動，部分現場設有鐵柵欄；。 影片由 YouTube 頻道「Q檔案」於 2026 年 12 月 11 日發布。自稱採用「戲劇化敘事呈現」，並說明部分人物姓氏、細節和情境經過改編或化名。顯示加入日期為 12 月 5 日，截至 12 月 16 日查核時，已公開 8 部影片，。 該頻道於 2026 年 12 月 5 日加入 YouTube，截至 12 月 16 日已公開 8 部影片。。 總結來說，新北確實發生精神護理之家違法拘禁案，但網傳影片把真實事件與虛構情節混雜，加上「地下暗房、36人遭綁」等未經證實的聳動標題，容易造成誤解。遇到高度戲劇化的爆料影片時，務必多方檢查，謹慎看待並且不要輕易轉傳分享，應回頭查證相關資料以及主管機關公告和具備採訪來源的新聞報導，才能還原事實全貌。
+
+新北確有護理之家涉案，「逾億元」是涉嫌詐領的安置費
+
+住民留下文字有報導，發現經過卻與影片不同
+
+這些公開資料並未證實影片所稱的「地下暗房」或「36 人遭綁封口」
+
+影片自稱戲劇化改編，頻道近期密集發布聳動故事
+
+多支以聳動標題和拼貼縮圖吸引點閱，為典型的內容農場包裝
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEg6yED-Q_4TunG7ATEoA_m6wVFg46QtZMmE_AnRVpumojtbs8biibq9kNkqbmC-6fQNQSAEQPdITWpmYyXwTS9HRm4nvq_ovfRAxkm9J-8zr4BfucvKr4ycGxwQokuaNOzwFh5LzrhreRwVcC_xpmL6aDyiPQ2CyW1ExYO4Ate-rMhzUUSsU9wu9zSQZfo%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-16%2520%25E4%25B8%258B%25E5%258D%25885.20.37.png&q=75"></div>
+
+頻道成立時間短，影片又自述經過改編，不宜把它當成可靠的新聞來源
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiUQ1R_tCuMhOuZDHuR__e1MeX5OjRDzUheEXyoj4jAqQE5Z7VzHVipb1kIxXLmOEQclk0JSyWOyAG2FWxGKQo_7oek-8EQ4DpKJthE0onaZL9IGlDIbR2tJCg7FhKPzsfkMooSKwygn5Jd8p9faemgSFK97Ib6XVIKdA7xPOtCrdo75ltezxSgE1hCeY8%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-16%2520%25E4%25B8%258B%25E5%258D%25885.20.47.png&q=75"></div>
+
+新北市嚴正譴責侵害住民不法行為 全數完成安置、依法廢止執照並追究責任
+
+敏金、家妘精神護理之家非法拘禁事件消費爭議
+
+敏金、家妘護理之家涉拘禁逾百人 遺書揭弊端成破案關鍵
+
+【錯誤】俄羅斯富太太、杜拜王子來台獲救的影片？虛構故事！出自AI內容農場頻道
+
+【錯誤】百億富豪迫降台灣保命？台灣術後照驚呆美國權威的影片？來自AI內容農場的虛構故事
+
+
+---
 ### 【易誤解】川普與習近平在G20期間談台灣？點名賴清德？混淆中方轉述與川普的公開發言
 
 *2026-12-16*
@@ -4039,37 +4089,3 @@ MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「養生時
 Five arrested as counter-terror police investigate major incident near RAF Fairford
 
 UK police make further arrest over suspected Fairford airbase plot
-
-
----
-### 【錯誤】譚敦慈點名十大高蛋白之王的YouTube頻道影片？AI生成冒用名義！非優良資訊獲取管道
-
-*2026-10-12*
-
-原始謠傳版本： 主要流傳這些影片和不明 YouTube 頻道： 查證解釋： 資料來源：譚敦慈 Facebook - 譚敦慈 Facebook - 臺大醫院健康管理中心 - 延伸閱讀：
-
-網傳譚敦慈推薦影片來自非官方頻道，為 AI 生成影片冒用名義，不能當作本人推薦。
-
-網傳「譚敦慈點名十大高蛋白之王」的 YouTube 影片，影片說明也以「譚敦慈老師提醒」引介健康說法。經查證，影片出自非官方的頻道，聲音與畫面均為冒用名義的 AI 生成，譚敦慈已在 Facebook 親自回覆該頻道「是詐騙」，且影片頁面亦標示為 AI 生成內容，此影片非本人授權或發表，提醒民眾切勿作健康參考。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgq5QhfOQkYlHbZmJfiW9FSga5A9IynSFM-RD7tok5zGmSeFJIkSBA-L5jUCFlXF_WQc4IZLUftATN2nWRY9DHQf0enLKocYPXhm8p6q3z8WHJzlxjLaHBoDfhFUk6eUSDVzBFofkuXx4SqZl7bgUDgSdKztUmD6kAf69Jc_KIRLyT8OV16gBMairqB85s%2Fs1600%2Fsocial-cover-1791773890395.png&q=75"></div>
-
-網傳譚敦慈推薦「十大高蛋白之王」的影片？
-
-全球公認「十大高蛋白之王」！譚敦慈點名：雞蛋竟只排最後？第1名菜市場才幾塊錢，50歲後天天吃，拒絕肌少症、雙腿超有力！#高蛋白 #肌少症 #譚敦慈 #骨質疏鬆 #中老年養生 #無毒飲食
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjTQcEe4KrHD4jQ0tzmP8EbhGmhRwz_8RfUbi85mW2deSyfn4nOzIvPoxevK1ugYNM6bU3fHx44h-16JUBkHl9-wkssbKpJul5osn-QPRhdu4B6KTWbZI1h8H2HJJfs1kJfn_kqMvmv1jVLjfb3FqJHqLVWCJ15nkNPQjOfUXy7chjT9mG6_8vd8RogM7s%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-12%2520%25E4%25B8%258A%25E5%258D%258810.05.29-stamped.png&q=75"></div>
-
-檢視（），可見影片於 2026 年 9 月 21 日發布，長度為 22 分 11 秒，發布者為「無毒好生活」。標題使用「譚敦慈點名」，影片說明也以「譚敦慈老師提醒」引介健康說法，容易讓觀眾誤以為內容來自本人。頻道自稱是粉絲與健康推廣者成立的「非官方」知識彙整頻道，並明確說明並非譚敦慈本人或其官方團隊直接經營。頻道聲稱內容來自公開節目、書籍與講座的提煉及二次創作，。 譚敦慈的已驗證 Facebook 帳號在表示 AI 影片生成快速、難以逐一澄清，並提醒大家明辨，不要上當。 在同一貼文的留言區，有網友明確詢問「請問無毒好生活是您的頻道嗎？」譚敦慈的已驗證帳號以作者身分。事實上實際檢視該 YouTube 頻道資訊，也可以發現這是近期才成立的，並且在短時間大量透過 AI 生成內容，並仿造譚敦慈本人的聲音來念這些不明內容。查核重點是來源與本人背書：即使影片出現本人姓名、形象或相關知識，也不能據此認定為本人發表。 本次查核確認的是影片來源與本人推薦的關係，沒有逐項驗證影片列出的十大食物、排名及各項療效。頻道冒用本人名義，不等於其中每項營養資訊都必然錯誤；同樣地，即使部分食物具有蛋白質，也不能證明這個排名是「全球公認」，或證明所宣稱的效果。。以流傳影片為例，針對肌少症，指出，營養補充與運動治療都是預防與改善的重要方向，並提到足夠熱量、均衡飲食及肌力訓練。健康照護不能簡化成每天吃某一種排名食物就能保證雙腿有力。 網傳「譚敦慈點名十大高蛋白之王」影片由冒用名義的 YouTube 內容農場頻道發布，影片為 AI 製作的內容，譚敦慈也在 Facebook 針對該頻道回覆「是詐騙」。提醒民眾切勿把這支影片當作譚敦慈本人發表或背書的健康建議；其中個別營養主張仍須另外查證。
-
-但這是頻道自己的說明，不能因此視為已取得本人授權或背書
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgNm2wvPaUFNHY8317TYHgqV8AhYxyJP73GNMmMLnpcuPP7sTEimdZqN43QX1qvu2GxR1rmgtP_bLPJdjZvl5DT02lJhiNDByBOwYwIUfOViDXN6JlypbYf0JwGlpvFiWSeJ3ZLD72E0atCttaUG9NJPzgSsMO9YNqTvE0XUEN5YvF5oJLK5ze6qEpKeOw%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-12%2520%25E4%25B8%258A%25E5%258D%258810.44.28.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgIGI1tRss1KeOhVu7StwjC_7p1LEdsjVY6UXTTCApiBkWEEV9a_YfP7MbsOdyFaIgR-qnc6vfVHGvB3V46ns1u_1yhK6PdWkGIYnETi_roYhRs0kHX84JlOFPIuz4z9SZlRgn5rkUoUFMqmYuvL-8POqiOsoTk4qg2Ju8OTG7V8TF5KE-cZh7kGmTSwWE%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-10-12%2520%25E4%25B8%258A%25E5%258D%25889.15.17-stamped.png&q=75"></div>
-
-網傳影片出自短期內成立的 YouTube 內容農場頻道，並非優良資訊獲取管道
-
-【誤導】台灣十大跌落神壇名店？長輩天天吃的十種毒美食？農場AI影片！當心資訊獲取管道
-
-【部分錯誤】打疫苗前後一定要注意這5點的影片？要早睡不要熬夜？不要吃海鮮？

@@ -1,3 +1,51 @@
+### 準議員王妃拿到當選證書了！　16字全名清晰列出：全台質量最重的證書 - 生活
+
+*2026-12-17 10:12｜華視新聞網*
+
+準議員王妃拿到當選證書了！ 16字全名清晰列出：全台質量最重的證書
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb8%2F12%2F03%2F47%2Fb81203472e14be1077204a6a93a83d2d.webp&q=1" alt="圖／翻攝自Threads @_bao.7"></div><p align="center"><em>圖／翻攝自Threads @_bao.7</em></p>
+
+桃園市議員當選人「王妃天崩開局穿越整頓霸凌者佀廣洋」（簡稱王妃）自參選以來話題不斷，日前才因針對校園暴力事件提出「懲治霸凌者3作為」，引發網上熱議。昨天(16日)則是發文透露，已經收到當選證書，上面清晰列出16字全名，讓她也笑稱是「全台質量最重的當選證書」。
+
+王妃在社群平台發文表示，收到這張名字最長的證書，直呼是全台灣質量最重的當選證書，更幽默喊「最少比其他人多了12個字200微克」，感謝桃園區鄉親的支持，自己會負重前行。只見曬出的照片中，其證書上完整列出16字全名，也正式宣告王妃的議員之路又向前邁進一步。
+
+貼文一出，不少網友也紛紛笑回「排版排得不錯，沒有把名字拆成兩行。恭喜」、「記得保存好，這將來可能是國寶。 穿越到未來，天崩開局，發現這張證書價值上億」、「1B也沾光、被寫在當選證書上耶」、「證書名字還塞得下 字體大小蠻和諧的」、「妃妳莫屬了」、「質量的正確用法」。
+
+而日前王妃曾發文談及校園暴力事件，並提出幾項措施盼能防範，包含主張學校可增設金屬探測門、若有校園暴力記錄就自動報名教召，以及處罰成年後禁止考駕照、出境等作為，引發網上兩派論戰，並建議她還是先找個政策幕僚好好討論，未來才能做好議員工作。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/77/d1/1a/b6/77d11ab6a0be18817414eac28e63585b.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611303106971.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F82%2Ff6%2F6a%2F52%2F82f66a5228b813750a3d0fcf82e9de4a.webp&q=75"></div>
+
+標籤：議員、桃園、當選證書、王妃
+
+
+---
+### 台南平均年薪77萬增幅六都第一　高科技產業飆破156萬 - 綜合
+
+*2026-12-17 10:05｜華視新聞網*
+
+台南平均年薪77萬增幅六都第一 高科技產業飆破156萬
+
+根據南市府主計處統計，114年台南市本國籍全時受僱員工平均年薪77萬元，相較前年成長5.14%，高於全國平均增幅，增幅是六都第1，不過部分市民認為是科技業拉高整體薪資水準，基層勞工薪資成長不太有感。
+
+撒上抹茶粉，將濃厚茶韻揉入麵包裡，台南這間日式貝果店，過去曾有資料號稱作為網購冠軍，年銷量超過60座台北101大樓高度，而被封為美食天堂的古都府城，像是國華街這一帶，假日也總是湧入不少遊客，人潮帶動錢潮，似乎也反映在市民的薪資表現上。
+
+根據統計，台南114年平均年薪，年增幅成為六都第1，南市府主計處指出，台南市平均年薪，由111年68.3萬元，逐年升至114年77萬元，如果跟前年113年比較，增加3.7萬元、成長5.14%，高於全國平均增幅，年增幅成為六都第1。
+
+而在受僱員工人數占比前4大主要行業中，資訊電子工業平均年薪破156萬元，再來是金屬機電工業，批發業及民生工業，展現科技產業薪資優勢，不過市民有感嗎？對部分基層勞工而言，實際收入是否跟上經濟成長，或許才是最直觀的感受。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112801.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112796.jpg&q=1"></div>
+
+標籤：台南、年薪、平均、受僱員工
+
+
+---
 ### 美警追失竊曳引車　意外發現價值66億台幣輝達晶片 - 國際
 
 *2026-12-17 10:00｜華視新聞網*
@@ -32,13 +80,13 @@
 
 Google支付10億美元和解 學校可控制AI搜尋功能
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610143089688.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610143089688.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112796.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112796.jpg&q=1"></div>
 
 今各地降雨機率增 基隆北海岸.宜蘭局部大雨
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112794.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112794.jpg"></div>
 
 標籤：失竊、晶片、曳引車
 
@@ -78,11 +126,11 @@ Google支付10億美元和解 學校可控制AI搜尋功能
 
 美4州檢察長聯合提告AI巨頭 要求監督高風險AI模型
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112796.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112796.jpg&q=1"></div>
 
 今各地降雨機率增 基隆北海岸.宜蘭局部大雨
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112794.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112794.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112795.jpg&q=1"></div>
 
@@ -124,7 +172,7 @@ Google支付10億美元和解 學校可控制AI搜尋功能
 
 入冬「第一波冷氣團」來襲 週日溫度一路降
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112794.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112794.jpg"></div>
 
 美4州檢察長聯合提告AI巨頭 要求監督高風險AI模型
 
@@ -132,93 +180,11 @@ Google支付10億美元和解 學校可控制AI搜尋功能
 
 以軍砲彈擊中UN設施2死 敘利亞譴責公然違反國際法
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2b%2Fef%2F8e%2F23%2F2bef8e23fbcf130a3191a79a0a826416.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/2b/ef/8e/23/2bef8e23fbcf130a3191a79a0a826416.webp"></div>
 
 101官方帳號頭貼風波未平 賈永婕再曝「明年工作」將有滿滿的董事長
 
 標籤：天氣、氣象、華視生活氣象
-
-
----
-### 以軍砲彈擊中UN設施2死　敘利亞譴責公然違反國際法 - 國際
-
-*2026-12-17 09:45｜華視新聞網*
-
-以軍砲彈擊中UN設施2死 敘利亞譴責公然違反國際法
-
-聯合國表示，16日以色列軍方發射的砲彈，擊中敘利亞南部的一處聯合國設施，導致2名尼泊爾維和人員死亡，12人受傷。
-
-敘利亞外交部發出聲明，強烈譴責以色列攻擊觀察員部隊陣地，並指稱這已公然違反國際法，侵害到聯合國房舍與人員的安全。以色列軍方也證實這起事件，發出聲明表示是意外，感到遺憾同時也宣稱會進行徹查。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-聯合國：以色列對巴勒斯坦人犯下暴行罪風險日增
-
-以軍稱誤擊敘利亞聯合國設施 4尼泊爾維和人員喪生
-
-聯合國調查報告：美國疑在伊朗無差別攻擊平民 涉犯戰爭罪
-
-駐以色列代表李雅萍接受專訪 籲支持台灣參與聯合國
-
-哥斯大黎加禁聯合國巴勒斯坦領土特別報告員入境 人權高專關切
-
-以色列空襲鎖定哈瑪斯高層 10月7日事件週年釀5死
-
-聯合國：阿拉伯地區飢餓問題加劇 投資農業減少衝突
-
-艾爾段聯大籲重建加薩 批黑海商船遇襲不可接受
-
-伊朗總統：無意繼續交戰 是否停戰由美國決定
-
-國際刑事法院前法官獲頒諾貝爾和平獎後 美宣布制裁法院
-
-美4州檢察長聯合提告AI巨頭 要求監督高風險AI模型
-
-標籤：聯合國、敘利亞、以色列
-
-
----
-### 美4州檢察長聯合提告AI巨頭　要求監督高風險AI模型 - 國際
-
-*2026-12-17 09:45｜華視新聞網*
-
-美4州檢察長聯合提告AI巨頭 要求監督高風險AI模型
-
-包括美國肯塔基州、新墨西哥州、新罕布夏州以及羅德島州，四個州的州檢察長組成跨黨派聯盟，對美中AI巨頭發起訴訟。
-
-對象包括OpenAI、Anthropic、谷歌(Google)、Meta、美國太空探索科技公司(SpaceX)、中國的阿里巴巴以及深度求索(SpaceX)。跨黨派聯盟要求法院發布禁令，禁止這些公司在沒有經過獨立安全監督的情況下，開發或發布高風險的AI模型。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-義大利加入各國行列禁兒少使用社媒 全球狀況一覽
-
-Google支付10億美元和解 學校可控制AI搜尋功能
-
-美警方追捕遭竊曳引車 尋獲價值66億輝達晶片
-
-以軍稱誤擊敘利亞聯合國設施 4尼泊爾維和人員喪生
-
-德州新總檢察長曾寫七龍珠配樂！ 自豪「兒讚我超酷」
-
-義西西里青年不北漂 「留鄉津貼」月領1.7萬元
-
-美參議員追查輝達晶片是否流入中國 台灣等10國列入調查
-
-以軍砲彈擊中UN設施2死 敘利亞譴責公然違反國際法
-
-法國重推未滿15歲社群禁令 擬最快明年4月實施
-
-歐盟印度正式簽署FTA 20億人口自貿市場成形
-
-川習會談AI護欄與晶片合作 川普：願售中國非頂級晶片
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112795.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2b%2Fef%2F8e%2F23%2F2bef8e23fbcf130a3191a79a0a826416.webp&q=75"></div>
-
-101官方帳號頭貼風波未平 賈永婕再曝「明年工作」將有滿滿的董事長
-
-標籤：檢察長、提告、SPACEX
 
 
 ---
@@ -286,7 +252,7 @@ Google支付10億美元和解 學校可控制AI搜尋功能
 
 國內的分裂一時難以彌合，以色列新政府希望與納坦雅胡和極右派切割，還要改善國外的觀感，但以色列軍隊仍持續空襲加薩，造成平民嚴重傷亡，恐怕難以讓國際社會信服。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113110837.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113110837.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611123100464.jpg&q=75"></div>
 
@@ -348,7 +314,7 @@ Google支付10億美元和解 學校可控制AI搜尋功能
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2F70%2Fd9%2F75%2F4a70d97561a700ed8105ce52e5128070.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112445.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112445.jpg&q=75"></div>
 
 標籤：主持人、陶晶瑩、雙城論壇
 
@@ -372,11 +338,9 @@ Google支付10億美元和解 學校可控制AI搜尋功能
 
 ※飲酒過量，有害（礙）健康；酒後不開車，安全有保障。 《華視新聞網》提醒您，飲酒過量，有害（礙）健康，未滿十八歲禁止飲酒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fjrlzw0PZ2UY%2Fmaxresdefault.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610273094397.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff8%2Fc8%2F45%2F6a%2Ff8c8456a0a8d5d73994ea202720dc864.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff8%2Fc8%2F45%2F6a%2Ff8c8456a0a8d5d73994ea202720dc864.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609293084093.jpg&q=75"></div>
 
@@ -490,7 +454,7 @@ Google支付10億美元和解 學校可控制AI搜尋功能
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112149.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112389.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112801.jpg"></div>
 
 標籤：高雄、斧頭、砍人、隨機
 
@@ -538,61 +502,11 @@ Google支付10億美元和解 學校可控制AI搜尋功能
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112471.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F16%2Fad%2Ff1%2F30%2F16adf1302dd2c48be1b24ceda3ac3929.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F16%2Fad%2Ff1%2F30%2F16adf1302dd2c48be1b24ceda3ac3929.webp&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F06%2F14%2F6c%2Fd8%2F06146cd8b04fcfaeaf6af871f4d46611.webp&q=75"></div>
 
 標籤：選舉、斗六、驗票
-
-
----
-### 台南平均年薪77萬增幅六都第一　高科技產業飆破156萬 - 綜合
-
-*2026-12-17 10:05｜華視新聞網*
-
-台南平均年薪77萬增幅六都第一 高科技產業飆破156萬
-
-根據南市府主計處統計，114年台南市本國籍全時受僱員工平均年薪77萬元，相較前年成長5.14%，高於全國平均增幅，增幅是六都第1，不過部分市民認為是科技業拉高整體薪資水準，基層勞工薪資成長不太有感。
-
-撒上抹茶粉，將濃厚茶韻揉入麵包裡，台南這間日式貝果店，過去曾有資料號稱作為網購冠軍，年銷量超過60座台北101大樓高度，而被封為美食天堂的古都府城，像是國華街這一帶，假日也總是湧入不少遊客，人潮帶動錢潮，似乎也反映在市民的薪資表現上。
-
-根據統計，台南114年平均年薪，年增幅成為六都第1，南市府主計處指出，台南市平均年薪，由111年68.3萬元，逐年升至114年77萬元，如果跟前年113年比較，增加3.7萬元、成長5.14%，高於全國平均增幅，年增幅成為六都第1。
-
-而在受僱員工人數占比前4大主要行業中，資訊電子工業平均年薪破156萬元，再來是金屬機電工業，批發業及民生工業，展現科技產業薪資優勢，不過市民有感嗎？對部分基層勞工而言，實際收入是否跟上經濟成長，或許才是最直觀的感受。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112801.jpg&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112796.jpg"></div>
-
-標籤：台南、年薪、平均、受僱員工
-
-
----
-### 東京鰻魚飯登台！　蒲燒.白燒「經典雙拼」搶市場 - 綜合
-
-*2026-12-16 19:40｜華視新聞網*
-
-東京鰻魚飯登台！ 蒲燒.白燒「經典雙拼」搶市場
-
-您喜歡吃鰻魚飯嗎？近期有來自東京的鰻魚飯，首度插旗台灣，承襲傳統關東風做法，先蒸後烤、吃起來入口即化，就有在地開業10年的居酒屋，也是類似風格，不管是經典的蒲燒、或是不刷醬的白燒口味，都能凸顯鰻魚的原味；另外，也有源自日本的名店，是主打關西派的鰻魚飯，強調直火炭烤、口感更酥脆。
-
-幾乎一整尾鰻魚，在爐上反覆烘烤，現場瀰漫陣陣香氣，來自東京的炭火鰻魚飯，擴張版圖插旗台灣，承襲日本關東派作法先蒸後烤，經典的「蒲燒」口味，與不塗抹醬汁的「白燒」，組成雙拼搶攻老饕味蕾。
-
-消費者說：「油脂感好像滿豐富的，然後皮也QQ的，然後烤得有一些脆脆的部分，我個人還滿喜歡的。」、「口感很不錯，然後也不會有一個土腥味，我覺得跟我以往吃鰻魚的經驗，是滿不相同的。」
-
-同樣是鰻魚吃法大不同，開業10年的日式居酒屋，作法類似關東流派，卻更融合台灣在地風格，以炭烤保留焦香的同時，靠板夾大面積翻轉，送上烤爐前不只蒸過，經過「手工拔刺」更能大口吃，無論鹽烤或刷醬，都能呈現鮮美原味。
-
-消費者說：「因為我覺得鰻魚吃起來的肉質很細嫩，吃起來它有自己的特別的香氣，所以跟吃其他魚是不一樣的。」、「蒲燒我會覺得吃到最後，可能會有點膩一點點，白燒比較吃得到原味，而且脆脆的很特別。」
-
-源自於福岡北九州名店，師傅展現「關西派」技法，整尾鰻魚從腹部剖開，不切段不蒸煮，直接上爐烤到熟，隨時翻轉拍掉豐富油脂，等到表皮浮現焦糖色，潑醬回烤就大功告成，講究的是外酥內軟，帶有嚼勁和彈性的口感，無論流派作法，只要吃得出炭火香氣，與醬燒獨特鹹甜滋味，總能擄獲台灣人的心。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112697.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112692.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112694.jpg&q=75"></div>
-
-標籤：日本、東京、鰻魚、鰻魚飯
 
 
 ---
@@ -602,7 +516,7 @@ Google支付10億美元和解 學校可控制AI搜尋功能
 
 101官方帳號頭貼風波未平 賈永婕再曝「明年工作」將有滿滿的董事長
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2b%2Fef%2F8e%2F23%2F2bef8e23fbcf130a3191a79a0a826416.webp&q=75" alt="圖/翻攝賈永婕臉書"></div><p align="center"><em>圖/翻攝賈永婕臉書</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/2b/ef/8e/23/2bef8e23fbcf130a3191a79a0a826416.webp" alt="圖/翻攝賈永婕臉書"></div><p align="center"><em>圖/翻攝賈永婕臉書</em></p>
 
 台北101董事長賈永婕昨天(16日)才因出現在商場官方LINE帳號的頭貼，引發特權風波，沒想到，晚間她又發文預告大家，將再度現身官方LINE，並透露了明年的創新提案，引發網上熱議。
 
@@ -612,7 +526,7 @@ Google支付10億美元和解 學校可控制AI搜尋功能
 
 賈永婕也預告，商場將會有新的Line訊息，且再度由她本人現身。文末她也分享了拍攝宣傳影片的幕後花絮，自嘲喊話「休蛋！我不是只是去拍個宣傳影片嗎？為什麼腳上就多了一雙動物豹紋的靴子？這個職業傷害到底是有多可怕？」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F69%2F39%2F7f%2Fc1%2F69397fc1acf6eea6c9d69f94730007d7.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/69/39/7f/c1/69397fc1acf6eea6c9d69f94730007d7.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612083109734.jpg&q=75"></div>
 
@@ -678,7 +592,7 @@ Google支付10億美元和解 學校可控制AI搜尋功能
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112708.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112708.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112697.jpg&q=75"></div>
 
@@ -734,7 +648,7 @@ Google支付10億美元和解 學校可控制AI搜尋功能
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
@@ -811,54 +725,6 @@ Google支付10億美元和解 學校可控制AI搜尋功能
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112746.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
-
-
----
-### 入冬「第一波冷氣團」來襲　週日溫度一路降 - 氣象
-
-*2026-12-16 19:16｜華視新聞網*
-
-入冬「第一波冷氣團」來襲 週日溫度一路降
-
-明(17)日東北季風稍增強，各地早晚仍偏涼，低溫約17至19度，白天氣溫跟今(16)日變化不大，北部及宜花高溫約22至25度，其他地區可來到27至29度，感受較舒適溫暖；環境水氣增多，各地降雨機率高，基隆北海岸、宜蘭地區有較廣泛短暫陣雨，中部以北及花東地區有局部短暫陣雨，外出務必攜帶雨具備用，若溫度與水氣條件配合，3500公尺以上高山有零星降雪機率，前往高山請留意道路結冰及路面溼滑情形。離島天氣，澎湖陰時多雲短暫陣雨，20至24度；金門陰短暫陣雨，16至20度；馬祖陰短暫陣雨，13至15度。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
-
-今雨緩天氣穩定 北台氣溫回升高溫上看30度
-
-北.宜甩雨濕涼 週末挑戰「首波冷氣團」探12度
-
-東北季風減弱 清晨各地仍涼 迎風面零星雨
-
-今中南部逾30度 北.東部晚起變天轉雨降溫
-
-未來一週天氣變化大！週末「強冷空氣」報到 氣象署曝最冷時段
-
-把握今短暫好天氣！ 明降雨增 週末斷崖式降溫濕冷
-
-鋒面襲+東北季風增強 北東濕涼沿海強陣風
-
-11縣市颳8級強風！ 明回暖雨緩 週末恐探12度
-
-今白天短暫回溫！晚起變天 明中北部.東部下雨
-
-東北季風續影響 今迎風面濕涼.沿海強陣風
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112710.jpg&q=75"></div>
-
-南議長之爭綠分裂？ 「妃系+挺憲議員」13人退假投票
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112709.jpg&q=75"></div>
-
-美防空大腦IBCS 駐韓美軍首度進行認證演習
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112708.jpg&q=1"></div>
-
-東京鰻魚飯登台！ 蒲燒.白燒「經典雙拼」搶市場
-
-標籤：天氣、氣象、華視生活氣象
 
 
 ---

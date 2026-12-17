@@ -1,3 +1,23 @@
+### Stolen Nvidia chips seized after police freeway chase
+
+*2026-12-17 10:10*
+
+added by RTHK
+
+Stolen Nvidia chips seized after police freeway chase
+
+2026-12-17 HKT 10:10
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881854_1_20261217094427.jpg&q=75" alt="Amrinder Singh, 25, was arrested in connection with a stolen tractor-trailer containing Nvidia chips. Photo: Reuters via Fontana Police Department"></div>
+
+Amrinder Singh, 25, was arrested in connection with a stolen tractor-trailer containing Nvidia chips. Photo: Reuters via Fontana Police Department
+
+A freeway chase involving a tractor-trailer in Southern California netted an estimated US$200 million in stolen Nvidia computing chips, marking the latest major theft near one of the nation's biggest cargo hubs, police said. Investigators are trying to determine whether the heist near Los Angeles was part of a wider scheme and who else may have been involved. Officers in Ontario, California, pulled over the big rig on a freeway a week ago after it was reported stolen from a truck stop, police said Tuesday. The investigation led to a second stolen truck and so far has resulted in two arrests. Authorities have not said what type of chips were stolen. Prices vary widely and can reach as much as hundreds of thousands of dollars for a single chip. Nvidia is the dominant maker of computer chips used to train and run artificial intelligence models. The Inland Empire Cargo Theft Task Force — a group of law enforcement agencies around the San Bernardino Valley and east of Los Angeles — said the driver of the truck stopped on December 9 was among the two people arrested. Investigators found there were two other vehicles suspected of following the stolen tractor-trailer, Fontana police said. The FBI had no immediate comment on the case. The San Bernardino County District Attorney’s Office also had no comment, saying the case is ongoing. Officers arrested Amrinder Singh, 25, after pulling over the tractor-trailer, police said. Police identified the second suspect as Partap Rana Bhanu, 36, but court records listed him as Bhanu Partap Rana. Court records said they were represented by public defenders at their arraignments. Singh was being held in San Bernardino County on a grand theft charge, and his next court date is scheduled for Monday, according to online jail records. A judge entered a denial plea for him at his arraignment. This is not the first time authorities have investigated the theft of Nvidia cargo in California. Oakland police said they've made no arrests in a separate theft earlier this year. “We are working closely with our law enforcement partners to determine whether the cases may be connected,” the department said in a statement to The Associated Press. A shipment of Nvidia computer hardware worth US$11.4 million disappeared after leaving Oakland in August, according to the Bay Area News Group. The cargo was on its way to Fort Worth, Texas. Authorities lost track of it in San Bernardino County — the same area where last week’s heist occurred, the news group reported. (AP)
+
+Edited by Altis Wong
+
+
+---
 ### US Senate passes Chinese car ban through 2042
 
 *2026-12-17 08:17*
@@ -1979,25 +1999,5 @@ added by RTHK
 Lee Majors was one of the biggest stars in 1970s US television with the action series "The Six Million Dollar Man". File photo: Reuters
 
 US actor Lee Majors, who starred in the 1970s cult television series "The Six Million Dollar Man," has died. He was 87. Majors, who also played the title character in the action series "The Fall Guy," died "peacefully" on Saturday, his wife Faith Majors told People magazine. The actor began his Hollywood career in the 1960s and appeared in several television shows before starring in three "The Six Million Dollar Man" TV movies in 1973. The films paved the way for a series that ran for five seasons, earning Majors a Golden Globe nomination for his portrayal of test pilot Steve Austin, who nearly lost his life in a crash. The crash cost the character an arm and an eye, and crushed both his legs, but as the famous voice-over at the start of each episode insisted: "Gentlemen, we can rebuild him. We have the technology." His bionic replacements provided superhuman strength, speed and vision that he deployed in his new role as an American secret agent. Majors estimated he did about 85 percent of his own stunt work. "Sometimes I think fondly of it, then a lot of times I think, 'Boy, that was a lot of hard work. They ran my butt off!'" he said in a 2015 interview. Majors continued to play the superhuman hero in the spinoff "The Bionic Woman," alongside Lindsay Wagner, and TV mashups of the two shows. Wagner on Sunday paid tribute to her former co-star, writing that they grew especially close as they travelled and appeared together at fan conventions. "I'd look over and see Lee smiling, chatting and enjoying his time with fans. Then he'd turn to me and ask, 'When's lunch?'" Wagner wrote in a post on Facebook. "That's the Lee I'll remember." Other tributes kept pouring in. Actor William Shatner, who guest-starred in an episode of "The Six Million Dollar Man," said he mourned Majors's death. "He was a good man and a true professional; someone who carried himself with quiet strength and never needed the spotlight to prove it," Shatner wrote in a post on X. Between 1981 and 1986, Majors starred as stuntman and bounty hunter Colt Seavers in the TV series "The Fall Guy." The show was rebooted as a movie in 2024 with Ryan Gosling in the role – Majors made a cameo as a police officer. He also acted in dozens of films across many genres, including the 1967 western "Will Penny" with Charlton Heston. Majors largely retreated from public life after "The Fall Guy" and later made appearances on TV shows such as "Weeds" and "Community." He starred in the British crime action movie "Renegades" in 2022, playing a retired Green beret soldier avenging a murder. Majors was born Harvey Lee Yeary on April 23, 1939, in Michigan and was orphaned before he was two years old. He was raised by his aunt and uncle in Kentucky and dreamed of becoming a professional football player before a back injury ended his college career. When he turned to acting, he adopted the stage surname Majors to honour one of his childhood heroes, Tennessee football star Johnny Majors. He made his screen debut as Joan Crawford's cheating and quickly murdered husband in the 1964 horror movie "Strait-Jacket." Majors was married four times, including to "Charlie's Angels" star Farrah Fawcett from 1973 to 1982. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Australians mark one year since Bondi Beach shooting
-
-*2026-12-14 07:32*
-
-added by RTHK
-
-Australians mark one year since Bondi Beach shooting
-
-2026-12-14 HKT 07:32
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881399_1_20261214073204.jpg&q=75" alt="Australian lifesavers gather on Bondi Beach to mark the first anniversary of a mass shooting that targeted a Hanukkah celebration. Photo: Reuters"></div>
-
-Australian lifesavers gather on Bondi Beach to mark the first anniversary of a mass shooting that targeted a Hanukkah celebration. Photo: Reuters
-
-Flags flew at half-mast as rescuers gathered to pay tribute at the world-famous Bondi Beach on Monday, one year since gunmen opened fire at a Hanukkah festival in Australia's worst mass shooting in decades. Last year's attack, allegedly by a father and son, was one of the worst on Jews worldwide since the October 7, 2023, killings by Hamas in Israel. Fifteen people were killed – including a 10-year-old girl and elderly Holocaust survivors – and dozens were wounded. An elderly woman became the 16th victim last month, dying from complications linked to her wounds. One year on and the shooting still stirs widespread anger over the failure to shield Jewish Australians from harm. "There's still an element of disbelief," Alex Ryvchin of the Executive Council of Australian Jewry said. "In our hearts you still can't quite believe it happened." On Friday, a high-powered royal commission tasked with investigating the shooting will lay down its final report – likely reigniting debate over antisemitism, tolerance and what the security services could have done to prevent the attack. Flags flew at half-mast at dawn Monday on Bondi Beach, where hundreds of surf lifesavers – whose members are credited with rescuing dozens of people in the immediate aftermath of the shooting – gathered in a moment of unity. Lifesavers embraced and stood arm in arm before taking to the sea, oars raised in tribute to those who lost their lives a year ago. Later in the day, "A Moment for Bondi" will see communities hold a minute of silence at 6.42 pm local time – the moment the first shots rang out. The minute of silence is expected to be observed nationally. One year since the shootings, the country's spy agency warned there is a persistent threat to Jewish people in Australia and a risk of "copycat" attacks. One of the alleged gunmen, Sajid Akram, was shot and killed by police during the assault. His son Naveed, an Australian-born citizen who remains in prison, has been charged with terrorism and multiple counts of murder and attempted murder. (AFP)
 
 Edited by Cecil Wong

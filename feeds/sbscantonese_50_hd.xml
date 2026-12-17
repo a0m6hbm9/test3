@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-17T11:11:00+11:00</updated>
+  <updated>2026-12-17T13:16:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/vce-schools-ranking-2026/cxwu83kxy</id>
+    <title>2026年維州VCE學校排名 私校及女校稱霸</title>
+    <updated>2026-12-17T13:16:00+11:00</updated>
+    <content type="html"><![CDATA[<p>維州 VCE 考試成績已放榜，今年有哪些學校取得優異成績呢？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/vce-schools-ranking-2026/cxwu83kxy"/>
+    <summary><![CDATA[維州 VCE 考試成績已放榜，今年有哪些學校取得優異成績呢？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-17T13:16:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-17122026/pxxzin8w5</id>
     <title>SBS廣東話新聞 (2026 年 12 月 17 日)</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cheaper-power-sacrificed-for-net-zero-who-should-foot-the-bill-for-the-green-transition/arp6pgpvf"/>
     <summary><![CDATA[最新研究報告指，澳洲人若要獲得最低的電力成本，仍需依賴約三成煤炭或天然氣等傳統發電。SBS 廣東話【大眾論壇】請來李偉才博士，與聽眾探討減排理想與平電費是否存在嚴重衝突？兩者之間能否取得平衡？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-11T15:34:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/chalmers-unveils-ndis-cuts-and-project-delays-in-budget-update-see-whats-changing/yhd4fxfsz</id>
-    <title>政府大削NDIS及基建工程 冀四年慳132億元</title>
-    <updated>2026-12-11T13:34:00+11:00</updated>
-    <content type="html"><![CDATA[<p>聯邦政府公布年中經濟及財政展望 (MYEFO) 報告，財長查默斯形容，今次是歷來最負責任的中期財政更新。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/chalmers-unveils-ndis-cuts-and-project-delays-in-budget-update-see-whats-changing/yhd4fxfsz"/>
-    <summary><![CDATA[聯邦政府公布年中經濟及財政展望 (MYEFO) 報告，財長查默斯形容，今次是歷來最負責任的中期財政更新。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-11T13:34:00+11:00</published>
   </entry>
 </feed>

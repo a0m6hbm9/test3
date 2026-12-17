@@ -1,3 +1,11 @@
+### 2026年維州VCE學校排名 私校及女校稱霸
+
+*2026-12-17 13:16*
+
+維州 VCE 考試成績已放榜，今年有哪些學校取得優異成績呢？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS廣東話新聞 (2026 年 12 月 17 日)
 
 *2026-12-17 11:11*
@@ -787,11 +795,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 *2026-12-06 09:35*
 
 2026 年 12 月 6 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【創業搵食GUIDE】公司聖誕派對一旦出事 僱主要負責？
-
-*2026-12-06 09:15*
-
-公司聖誕派對雖然在放工後舉行，僱主仍然可能有照顧責任。如果有人飲醉酒、發生爭執或牽涉性騷擾，應該如何處理？今集【創業搵食GUIDE】詳細了解。 #sbsaudiopodcast #sbscantonese #cantonese

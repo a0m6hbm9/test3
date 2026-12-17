@@ -170,30 +170,6 @@
 
 
 ---
-### Sharbini dilantik Pengerusi PETROS berkuat kuasa 1 Disember
-
-*2026-12-16 02:19｜Saibi Gi*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-16T101333.243.png&q=75"></div>
-
-KUCHING, 16 Dis: Bekas Ketua Pegawai Eksekutif Kumpulan Sarawak Energy Berhad, Datuk Sharbini Suhaili dilantik sebagai Pengerusi Lembaga Pengarah Petroleum Sarawak Berhad (PETROS), berkuat kuasa 1 Disember 2026.
-
-PETROS memaklumkan Sharbini mempunyai pengalaman luas dalam kepimpinan sektor tenaga, termasuk memainkan peranan penting dalam membentuk landskap tenaga Sarawak serta menyokong aspirasi negeri dalam sektor berkenaan ketika menerajui Sarawak Energy.
-
-“Sebelum ini, beliau memegang pelbagai jawatan kanan di Shell dan PETRONAS, sekali gus memperoleh pengalaman berharga dalam industri minyak dan gas di peringkat nasional serta antarabangsa.
-
-“Sebagai ahli Lembaga Pengarah PETROS sejak penubuhannya pada 2017, beliau turut menyumbang kepada hala tuju strategik dan pembangunan syarikat sepanjang tempoh berkenaan,” menurut PETROS dalam kenyataan hari ini.
-
-PETROS berkata, pengalaman dalam industri serta pengetahuan mendalam Sharbini mengenai syarikat itu akan memainkan peranan penting dalam menerajui fasa pertumbuhan seterusnya, sekali gus memberikan nilai tambah kepada Sarawak.
-
-Dalam pada itu, PETROS turut merakamkan penghargaan kepada bekas Pengerusi PETROS, Tan Sri Datuk Amar Dr Hamid Bugo atas kepimpinan dan sumbangan besarnya kepada pembangunan syarikat berkenaan.
-
-Menurut kenyataan itu, di bawah kepimpinan Hamid, PETROS berkembang menjadi antara pemain utama industri minyak dan gas di Malaysia, selain berperanan sebagai pemacu pertumbuhan ekonomi serta pembangunan sektor tenaga dan perindustrian Sarawak.
-
-“Berlandaskan pencapaian ini, PETROS kekal komited dalam melaksanakan mandatnya, memperkukuh peranan dalam keseluruhan rantaian nilai tenaga serta menyumbang kepada pembangunan ekonomi jangka panjang Sarawak,” menurut kenyataan itu.
-
-
----
 ### Sembilu 2.0 Live In Concert himpunkan semula Awie, Ziana Zain dan Erra Fazira
 
 *2026-12-16 09:57｜Ali Toupan Rajalee*

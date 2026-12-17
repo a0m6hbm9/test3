@@ -1,3 +1,43 @@
+### Council reveals 'high levels' of pool chlorine faded bathers, caused rashes
+
+*2026-12-17 02:18｜Sandy Powell*
+
+Multiple people had complained on social media, saying the water in the Zeehan pool had caused skin rashes and even faded the colour of bathers.
+
+標籤：Public Health
+
+
+---
+### Council's complaining hampered consideration for golf course management, premier says
+
+*2026-12-17 02:05｜Shannon Pearce*
+
+SA Premier Peter Malinauskas has handed the operation of the redeveloped North Adelaide Golf Course to Adelaide Oval, passing over the city council due to their pushback on the project.
+
+標籤：Local Government、Urban Development and Planning、State and Territory Government、Golf、Sport、Infrastructure
+
+
+---
+### Hundreds rally as men charged over alleged schoolies bashing face court
+
+*2026-12-17 02:04｜Gemma Sapwell*
+
+A father whose son who remains on life support after an alleged group bashing on the Gold Coast addresses a rally calling for harsher penalties for violent crime.
+
+標籤：Assault、Young People
+
+
+---
+### Five artworks that bring the tender craft of love letters to life
+
+*2026-12-17 02:00｜Bhakthi Puvanenthiran*
+
+A new themed show about love letters is not just about pieces of paper — it brings the art behind these tender tributes to life.
+
+標籤：Visual Art
+
+
+---
 ### Life of Indigenous cricket pioneer and Barkly health advocate celebrated
 
 *2026-12-17 01:50｜Victoria Ellis and Stewart Brash*
@@ -8,7 +48,7 @@ The life of a Warumungu elder and pioneer of Indigenous cricket has been celebra
 
 
 ---
-### Breaking: Former fighter pilot on way to US as part of extradition
+### Former fighter pilot on way to US as part of extradition
 
 *2026-12-17 01:46｜Joanna Woodburn*
 
@@ -18,11 +58,11 @@ The family of former United States fighter pilot Daniel Duggan, who lost a court
 
 
 ---
-### Magpies make history with AFLW head coach appointment
+### Devils name first AFLW head coach, Pies announce history-making appointment
 
 *2026-12-17 01:40*
 
-After winning just one match in the 2026 AFLW season, Collingwood names its new senior coach.
+The Tasmania Devils turn to an Adelaide Crows great ahead of their debut season, while Collingwood also names a new senior coach.
 
 標籤：AFL Women’s、AFL、Australian Rules Football、Sport
 
@@ -68,7 +108,7 @@ Australia's unemployment rate has declined slightly to 4.8 per cent in November 
 
 
 ---
-### Breaking: Sam Wood pleads guilty to strangling his wife
+### Sam Wood pleads guilty to strangling his wife
 
 *2026-12-17 00:45｜Owen Jacques and Madeline Grace*
 
@@ -148,11 +188,11 @@ A central Victorian couple who claimed noise from the state's largest gold mine 
 
 
 ---
-### Live: Aussies turn to spin as seamers can't find early breakthrough in Adelaide
+### Live: Aussie attack toiling with NZ openers untroubled in Adelaide
 
 *2026-12-16 23:46｜Chris De Silva, Dean Bilton, and Henry Hanson*
 
-New Zealand's opening pair avoids giving Mitchell Starc a customary first-over wicket as the second Test gets underway in Adelaide. Follow live.
+Australia's bowlers endure a torrid first session of the second Test in Adelaide, with Black Caps openers Tom Latham and Devon Conway untroubled in making their way to lunch. Follow live.
 
 標籤：Cricket、Sport
 
@@ -205,43 +245,3 @@ NT Police say a purported new witness to the murder of Peter Falconio has not en
 A school on the Victoria-New South Wales border has achieved significant literacy improvements through a new program, and it is having huge flow-on effects.
 
 標籤：Public Schools、Access To Education
-
-
----
-### Country boy with perfect ATAR says 'you don't need boarding school'
-
-*2026-12-16 21:08｜George Yankovich*
-
-Teens from regional SA who pulled off unbeatable year 12 scores offer inspiring words to other country students wanting to pursue higher education.
-
-標籤：Secondary Education、Mathematics Education、Educational Institutions、Universities
-
-
----
-### Woman rescued from quicksand during beach walk
-
-*2026-12-16 21:07*
-
-Yvonne Barron, 83, was walking her dog along the beach in Busselton when the sand gave way beneath her.
-
-標籤：Disasters and Hazards、Environmental Management、Local Government
-
-
----
-### Reigning champ Picklum's world title showdown put on hold
-
-*2026-12-16 20:53*
-
-Molly Picklum faces another test of patience as the Pipe Masters final is put on hold in Hawaii because of an oversized swell.
-
-標籤：Surfing、Sport
-
-
----
-### Inside the briefing given to Woolworths staff as supermarket deals with cyber attack fallout
-
-*2026-12-16 20:50｜Emilia Terzon*
-
-Woolworths CEO Amanda Bardwell briefed 8,000 staff internally yesterday afternoon, saying the situation remained "live and dynamic".
-
-標籤：Cyber Crime、Cyber Security、Supermarkets
