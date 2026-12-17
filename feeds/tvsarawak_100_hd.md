@@ -1,3 +1,289 @@
+### 旧廉律路恢复通车 收尾工程料月底完成
+
+*2026-12-17 10:21｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-20-2.png?w=1200&ssl=1&quality=75"></div>
+
+（美里17日讯）美里旧廉律路二哩涵洞更换工程已进入收尾阶段，预计于本月底全面竣工，进一步改善当地道路交通状况。
+
+砂交通部长拿督斯里李景胜指出，有关路段已于本月11日恢复通车，目前仅剩部分收尾工程，包括加铺沥青、兴建挡土墙及增设车道。
+
+他说，为尽量减少施工对道路使用者造成的影响，沥青铺设工程可安排在傍晚或夜间交通流量较少时段进行。
+
+“目前，有关路段已恢复通车，不过仍需加铺一层沥青。同时，承包商也将在道路内侧兴建挡土墙，并增设一条车道。工程完成后，上坡及下坡方向将各设有两条车道。”
+
+他表示，承包商将争取在接下来数周内，即今年底之前，完成所有剩余工程。
+
+李景胜今日前往美里旧廉律路二哩巡视涵洞更换工程时，如是表示。
+
+他进一步指出，有关工程早前因涉及砂能源公司的地下电缆迁移问题，导致施工进度受到影响。不过，经过相关单位协调，有关问题目前已顺利解决。
+
+他希望承包商能在预定期限内完成所有工程，进一步提升旧廉律路的通行效率，改善当地交通状况，为道路使用者提供更便利、顺畅的出行环境。
+
+
+---
+### 砂盟暂不急结盟 卡林：大选后再评估
+
+*2026-12-17 10:11｜Bong Yi Sien*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-21-2.png?w=1200&ssl=1&quality=75"></div>
+
+（古晋17日讯）砂土保党宣传主任拿督斯里阿都卡林表示，砂盟目前不倾向于支持西马任何政治阵营，而是将视第16届全国大选前的政治局势发展，再评估未来政治合作方向。
+
+他指出，砂盟预计会在第16届全国大选成绩出炉后，才敲定是否与其他政党建立新政治合作关系，不过他也不排除在国会解散前后出现新变数。
+
+“政治局势瞬息万变，我们会在适当时候再作评估，目前，西马各政党之间已形成多个不同政治联盟。”
+
+阿都卡林今日在古晋婆罗洲文化博物馆出席砂博物馆局美好价值观文化活动后，召开记者会时，如是表示。
+
+他说，砂盟无意卷入西马政治阵营之间的角力，包括希盟与国盟；相反地，他认为砂沙将在第16届全国大选后，继续扮演维护联邦政府稳定的重要角色。
+
+同时，阿都卡林也感谢公正党、国阵、国盟、伊斯兰党及诚信党在第13届砂选举中没有上阵，展现政治上的友好精神与尊重。
+
+“我们很可能明年又会迎来一场选举，既然他们在砂选举时没有干预我们，希望这种做法能延续到全国大选，不要再来干预，让砂人民自己决定自己的命运。”
+
+他希望有关政党在第16届全国大选时，继续保持这种做法，让砂人民有空间自主决定自己的政治方向与未来。
+
+
+---
+### 济兴善社迎创社2周年 三庆大典传递慈善温情
+
+*2026-12-17 10:00｜Jeeridyne*
+
+（古晋17日讯）秉持“悲天悯人，崇德行善”精神，古晋德教会济兴善社将于2027年1月9日举办创社两周年庆典，并举行祭祀祈福、中医赠医施药及福利慈善布施三庆大典，以实际行动传递关爱，造福有需要的民众。
+
+在社长陈瑞兴领导下，济兴善社目前正积极展开各项筹备工作，并广邀社会贤达及热心公益人士参与，共同推动社区慈善事业。
+
+济兴善社宣教兼赠医施药筹委陈中兴今日分别礼貌拜会古晋北市行政委员薛华东及甲必丹拿督刘思乐，并移交庆典嘉宾请柬。
+
+值得一提的是，届时将邀请由台湾许国模医师率领的安康国际中医团队，携手本地医师为有需要民众提供免费中医服务，弘扬医者仁心精神。
+
+此外，有关活动也获得中发药业集团（TH Group）赞助“脱苦宝消炎镇痛风湿膏”（NEOBUN）药贴，并将于活动当天免费派发给有需要民众。
+
+薛华东与刘思乐也对济兴善社创社近两年来积极推广德教文化、关怀弱势群体，以及深入社区和甘榜举办中医义诊活动的善举给予肯定。
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-4.19.13-PM.jpeg?w=1200&ssl=1&quality=75" alt="济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。"></div><p align="center"><em>济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。</em></p>
+
+
+---
+### 砂盟挺团结政府至任满 卡林：未来合作待国选后定
+
+*2026-12-17 09:50｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-13.01.45-1.jpeg?w=1200&ssl=1&quality=75"></div>
+
+（古晋17日讯）砂盟将继续履行政治承诺，支持联邦团结政府，直至本届国会任期届满，至于未来政治合作方向，则将在届时再作评估。
+
+砂土保党宣传主任拿督斯里阿都卡林指出，砂盟立场与砂总理阿邦佐哈里此前作出的承诺一致，旨在维护国家政治稳定，确保政府行政事务顺畅运作。
+
+“既然我们此前已达成共识，同意支持团结政府，就会信守承诺，直至本届政府任期结束。至于任期届满后的安排，我们届时再作决定。”
+
+他进一步指出，随着本届国会任期届满，全国也将迎来新一届大选，而全国大选不仅涉及西马，也涵盖砂，并不排除大选于明年举行的可能性。
+
+阿都卡林今日在古晋婆罗洲文化博物馆出席砂博物馆局美好价值观文化活动后，，在记者会上回应通讯部长兼昌明政府发言人拿督斯里法米早前针对砂盟支持团结政府所发表的声明时，如是表示。
+
+他强调，维持联邦层面的政治与行政稳定，不仅是增强投资者信心的重要因素，也有助于营造良好投资环境，为国家经济持续增长及长远发展创造有利条件。
+
+
+---
+### 砂新内阁料迎人事变动 完整名单最迟28日揭晓
+
+*2026-12-17 09:42｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-23-2.png?w=1200&ssl=1&quality=75"></div>
+
+（古晋17日讯）砂新内阁料将迎来人事调整，部分部门名称也可能有所更动，完整内阁名单预计最迟于本月28日公布。
+
+不过，砂土保党宣传主任拿督斯里阿都卡林强调，目前在社交媒体上流传的新内阁名单及职务安排，并非由砂总理阿邦佐哈里正式公布的名单。
+
+“由于砂总理尚未正式公布新内阁阵容，因此现阶段我不便对网上流传的各种人事安排作出评论。”
+
+他透露，阿邦佐哈里目前正专注于筹组新内阁，砂副总理宣誓就职仪式预计于12月18日举行，而内阁部长则预计于本月28日宣誓就职。
+
+同时，他认为，除了内阁成员的人事调整，适时更动部分部门名称，也有助于为砂行政团队注入新活力。
+
+“当然，内阁成员及部门名称都会有所调整。如果一个部门沿用相同名称长达10年，或许会少了一些新鲜感，因此，我们需要适时作出改变，为内阁增添新意。”
+
+阿都卡林今日在古晋婆罗洲文化博物馆出席砂博物馆局美好价值观文化活动后，在记者会上如是表示。
+
+至于他本人及所属部门的两名副部长能否在新内阁中留任，阿都卡林表示，一切将交由砂总理决定，并尊重其人事安排。
+
+他也强调，无论自己是否获得重新委任，或继续担任内阁成员，他都将一如既往地支持阿邦佐哈里领导。
+
+
+---
+### Sultan Brunei sampaikan perutusan tahniah kepada Abang Johari
+
+*2026-12-16 13:39｜Muqri Aziz*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-16T185647.189.png?w=1200&ssl=1&quality=75"></div>
+
+KUCHING, 16 Dis: Sultan dan Yang Di-Pertuan Negara Brunei Darussalam, Sultan Hassanal Bolkiah berkenan menyampaikan perutusan tahniah kepada Datuk Patinggi Tan Sri Abang Johari Tun Openg berikutan pelantikan semula beliau sebagai Premier Sarawak.
+
+Menurut laporan akhbar rasmi Kerajaan Brunei Darussalam, Pelita Brunei, perutusan tahniah itu dihantar pada Isnin lalu.
+
+Abang Johari mengangkat sumpah sebagai Premier Sarawak bagi penggal kedua pada 13 Disember lalu selepas Gabungan Parti Sarawak (GPS) memperoleh mandat baharu pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13.
+
+Beliau mengangkat sumpah di hadapan Yang di-Pertua Negeri Sarawak, Tun Pehin Sri Dr Wan Junaidi Tuanku Jaafar dalam Istiadat Pengurniaan Surat Pelantikan dan Angkat Sumpah Jawatan yang berlangsung di Dewan Istiadat Astana Negeri Sarawak.
+
+Pada PRU DUN Sarawak Ke-13, GPS memperoleh majoriti dua pertiga apabila memenangi 77 daripada keseluruhan 82 kerusi DUN, sekali gus membolehkan gabungan itu meneruskan pentadbiran negeri bagi penggal baharu.
+
+Abang Johari mula menerajui kerajaan negeri pada 13 Januari 2017 selepas mengambil alih kepimpinan daripada Allahyarham Pehin Sri Adenan Satem. – TVS
+
+
+---
+### 老越男婴遭人遗弃 福利局寻生母近亲
+
+*2026-12-16 11:48｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/935887891_2558018608020327_3729522649677797355_n.jpg?w=1200&ssl=1&quality=75"></div>
+
+（林梦16日讯）林梦省社会福利局（JKM）正在寻找一名遭遗弃的10天大男婴生母或近亲，以协助办理出生登记手续、确认其公民身份，并安排长期照护事宜。
+
+这名男婴于本月6日，在老越达密路（Jalan Lawas Damit）甘榜加雅拉玛（Kampung Gaya Lama）一间没有门牌号码的住家外被发现，身旁留有一张纸条，注明男婴为伦巴旺族（Lun Bawang）。
+
+林梦省社会福利局指出，寻找男婴生母或近亲，对于完善其出生登记手续、核实公民身份，以及安排未来长期照护至关重要。
+
+该局也强调，所有提供的资料及知情人士身份均将受到严格保密。
+
+目前，该名男婴已根据法庭昨日（15日）发出为期一个月的临时照护令，接受妥善照护。
+
+林梦省社会福利局呼吁，任何知情人士或男婴亲属，可联系林梦省社会福利局官员朱吉安娜（Jujiana Jouyah Jubang），联络号码为016-8025580或085-211930，或亲自前往林梦省社会福利局办事处提供相关资料。
+
+
+---
+### 印尼警方移交主嫌 大马警方接手查案
+
+*2026-12-16 11:15｜Jeeridyne*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-16T172303.536.png?w=1200&ssl=1&quality=75"></div>
+
+（雅加达16日讯）印尼警方今日将一名涉嫌参与跨国毒品走私活动的主要嫌犯德维乌丁，正式移交大马警方，以协助马方进一步打击跨境毒品犯罪活动。
+
+这名马来西亚籍男子于本月9日在印尼北加里曼丹省打拉根落网，并于今日在印尼警察总部完成移交程序，随后被押送回国，以面对进一步的法律行动。
+
+印尼警察总长苏尤迪表示，德维被认为是马来西亚一个毒品走私集团的关键人物之一。此次成功缉捕嫌犯，得益于两国警方密切合作及有效的情报共享机制。
+
+他透露，德维于11月19日从沙巴斗湖经塞巴迪（Sebatik）取道海路进入印尼，随后藏匿于打拉根，直至警方展开执法行动将其逮捕。
+
+“这起案件反映出毒品问题是两国共同面对的挑战，我们将采取严厉行动，坚决打击跨境毒品走私集团。”
+
+苏尤迪今日在新闻发布会上指出，马印在打击毒品走私方面面对着共同挑战，尤其是来自“金三角”地区的毒品流入问题，不仅影响两国，也对其他东南亚国家构成威胁。
+
+同时，武吉阿曼毒品罪案调查部总监拿督胡仙奥玛表示，随着德维乌丁落网，相信将有助于大马警方深入追查有关集团的犯罪网络，进一步缉捕更多涉案人士。
+
+他指出，该集团相信拥有国际犯罪网络，其活动范围也涉及印尼，尤其是加里曼丹地区。
+
+胡仙奥玛形容，此次成功缉捕及移交嫌犯，充分体现马印两国警方长期以来建立的紧密合作关系，也彰显双方通过情报共享与执法协调，在短时间内采取有效行动的能力。
+
+“我相信，随着双方进一步深化合作，我们将能瓦解更多贩毒网络，缉捕更多涉案人士，并逐步朝着建立无毒品东盟区域的共同目标迈进。”
+
+他也代表大马皇家警察及大马人民，向印尼警方致以谢意，感谢对方在追踪、缉捕及移交有关通缉嫌犯过程中给予充分配合与协助。
+
+
+---
+### The Cats ikat Ho Chi Minh City 1-1
+
+*2026-12-16 13:19｜Shafik Ahmad*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-28-1.png?w=1200&ssl=1&quality=75"></div>
+
+HO CHI MINH, 16 Dis: Kuching City FC terpaksa berpuas hati membawa pulang satu mata selepas terikat 1-1 dengan Ho Chi Minh City Police dalam aksi Kumpulan A, Kejuaraan Kelab ASEAN Shopee Cup 2026/2027 di Stadium Thong Nhat, malam tadi.
+
+Beraksi di gelanggang lawan, skuad The Cats terlebih dahulu dikejutkan dengan jaringan tuan rumah menerusi M. Olaha pada minit ke-28.
+
+Olaha bijak mengambil kesempatan daripada situasi kelam-kabut di hadapan gawang sebelum melepaskan rembatan yang menewaskan penjaga gol Kuching City, Shahril Saari.
+
+Ketinggalan satu gol menyaksikan Kuching City meningkatkan intensiti permainan dalam usaha mencari gol penyamaan, namun kedudukan 1-0 kekal sehingga tamat babak pertama.
+
+Bersambung separuh masa kedua, skuad kendalian Aidil Sharin Sahak tampil lebih agresif dengan melancarkan beberapa serangan pantas ke arah kubu pertahanan tuan rumah.
+
+Usaha itu akhirnya membuahkan hasil apabila penyerang Kuching City, Ajdin Mugajic, meledak gol penyamaan pada minit ke-64 untuk mengikat kedudukan 1-1.
+
+Jaringan tersebut menyuntik motivasi tambahan kepada skuad Hijau Putih untuk terus mengasak bagi mencari gol kemenangan.
+
+Bagaimanapun, benteng pertahanan Ho Chi Minh City Police kekal utuh bagi memastikan keputusan seri 1-1 bertahan sehingga wisel penamat.
+
+Keputusan itu menyaksikan Kuching City membawa pulang satu mata berharga dari bumi Vietnam meskipun terpaksa beraksi tanpa lapan pemain.
+
+Kejayaan mengutip mata di gelanggang lawan itu turut memperlihatkan keyakinan Aidil terhadap kemampuan pemain yang diturunkan untuk menggalas tanggungjawab dalam saingan peringkat kumpulan. — TVS
+
+
+---
+### GPS dijangka kekal sokong Kerajaan Madani, komitmen Anwar jadi pertimbangan – Penganalisis
+
+*2026-12-16 12:06｜Nisa Kasnoon*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2024/08/PIXX-20240825-KUCHING-TVS-ANWAR.jpg?w=1200&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 16 Dis: Gabungan Parti Sarawak (GPS) dijangka terus mengekalkan sokongan terhadap Kerajaan Madani pimpinan Datuk Seri Anwar Ibrahim, mengambil kira komitmen Perdana Menteri dalam menangani beberapa isu berkepentingan Sarawak sejak menerajui kerajaan pada 2022.
+
+Profesor Undang-Undang dan Hubungan Antarabangsa Universiti Sultan Zainal Abidin (UniSZA), Prof. Dr. Mohd Afandi Salleh berpandangan, GPS berkemungkinan mengambil pendekatan untuk memanfaatkan baki tempoh pentadbiran Kerajaan Madani sehingga hujung 2027 bagi meneruskan rundingan berhubung tuntutan dan kepentingan wilayah itu.
+
+“Isu-isu seperti MA63 dan pertikaian antara Petronas dan Petros pastinya memerlukan komitmen Perdana Menteri untuk diselesaikan secara rundingan yang lebih matang. Dalam hal ini hanya Anwar Ibrahim sahaja yang berpotensi untuk menyelesaikan sebahagian besar dari tuntutan GPS ini dengan penuh berhemah tanpa berat sebelah.
+
+“Sekiranya GPS memilih untuk tarik sokongan seperti yang digembar-gemburkan di media sosial, bukankah GPS berada dalam kedudukan yang tidak menguntungkan kerana kerajaan selepas Anwar kemungkinan tidak mahu tunduk kepada permintaan GPS selepas ini,” jelas beliau.
+
+Sebelum ini, Pengarah Komunikasi Pakatan Harapan (PH), Datuk Seri Fahmi Fadzil berkata, PH menegaskan komitmen GPS dan Gabungan Rakyat Sabah (GRS) yang kekal jelas dan kukuh terhadap kepimpinan Perdana Menteri Anwar Ibrahim dalam kerajaan perpaduan.
+
+Fahmi berkata, setakat ini tiada perubahan dari segi komitmen dua gabungan berkenaan terhadap perdana menteri.
+
+Mengulas lanjut, Mohd. Afandi berkata, pihaknya yakin khabar angin mengenai penarikan sokongan tersebut tidak akan berlaku kerana GPS lebih mengenali Anwar dan sumbangannya kepada rakyat Sarawak. Malah, Anwar juga dilihat antara faktor yang memudahkan kemenangan besar GPS dalam PRU DUN Sarawak baru-baru ini. – TVS
+
+
+---
+### 拿笃海域持械落网 7菲籍男面控多罪
+
+*2026-12-17 09:30｜Bong Yi Sien*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-11T161715.391.jpg?w=1200&ssl=1&quality=75"></div>
+
+（拿笃17日讯）上周二在沙巴拿笃丹绒巴都附近海域持械被捕的7名菲律宾籍男子，昨日在警方严密戒备下，被押往拿笃地庭及推事庭，面对非法入境、非法持有枪械及弹药等多项控罪。
+
+7名被告分别被控抵触《1959/63年移民法令》、《1971年军火（增刑）法令》及《1960年军火法令》。
+
+根据控状，所有被告涉嫌在未持有合法通行证情况下入境马来西亚，抵触《1959/63年移民法令》第6（1）（c）条文。一旦罪成，可被判罚款最高1万令吉或监禁最长5年，或两者兼施，另可被判鞭笞最多6下。
+
+此外，7名被告也在《1971年军火（增刑）法令》第8条文下，共同面对5项非法持有军火的控罪，涉及3把长枪及3把手枪，其中一名被告另涉及非法持有一把手枪。
+
+在有关条文下，一旦罪成，可被判监禁最长14年，以及鞭笞至少6下。
+
+同时，所有被告也在《1960年军火法令》第8（a）条文下，面对5项非法持有弹药的控罪，涉及28个长枪弹匣、6个手枪弹匣，以及716发5.56毫米口径弹药、97发9毫米口径弹药和25发.45 ACP口径弹药。
+
+一旦罪成，可被判监禁最长7年或罚款最高1万令吉，或两者兼施。
+
+由于控状以巴瑶语宣读时，部分被告表示较为熟悉苏禄语，加上7名被告均无代表律师，因此法庭暂未记录被告是否认罪，并将案件安排至今日（17日），待通译员到场后再作处理。
+
+回顾案情，这7名持械男子于12月8日晚上8时40分，在拿笃丹绒巴都岸外海域被捕。
+
+他们当时声称隶属菲律宾安全部队，并指在边界海域执行巡逻任务期间，因船只发生故障，才随海流漂入马来西亚海域。
+
+
+---
+### 农业能源潜力可期 砂俄共拓合作空间
+
+*2026-12-17 08:58｜Bong Yi Sien*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-23-3.png?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡17日讯）俄罗斯有意进一步加强与砂合作，其中能源、农业及教育领域，将成为双方未来重点探讨的合作方向。
+
+俄罗斯驻马大使奈伊尔拉特波夫指出，他在过去三个月内两度访砂，发现双方在多个领域具备广阔合作潜力，尤其是在能源与农业方面。
+
+他说，双方在农业领域拥有广泛合作空间，包括兽医技术交流、农业专业知识共享，以及农产品贸易等。
+
+“我希望双方能在不同领域开拓更多合作机遇，尤其是在能源与农业方面。我了解到砂拥有优秀的兽医中心，相信砂在这方面的专业知识与经验，将对俄罗斯有所帮助，我们也已准备好在这一领域展开合作。”
+
+奈伊尔拉特波夫周三在吉隆坡出席媒体从业员午宴后，接受本台访问时，如是表示。
+
+同时，拉特波夫指出，俄罗斯也愿意探讨建立双向农产品供应机制，通过相互出口符合两地市场需求的农产品，进一步扩大双方贸易往来。
+
+其中，砂可向俄罗斯出口热带水果，而俄罗斯则可向砂供应谷物、肉类及其他农产品，以满足当地市场需求，实现优势互补。
+
+除了农业领域，拉特波夫也看好双方在能源领域的合作前景，并认为教育交流将是深化双方关系、推动长期合作的重要基础。
+
+
+---
 ### 特殊儿应享平等机会 展潜能绽放自身光彩
 
 *2026-12-17 08:42｜Bong Yi Sien*
@@ -142,140 +428,6 @@ Devid Udin于12月9日在印尼北加里曼丹打拉根落网，随后被押返�
 
 
 ---
-### Sultan Brunei sampaikan perutusan tahniah kepada Abang Johari
-
-*2026-12-16 13:39｜Muqri Aziz*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-16T185647.189.png?w=1200&ssl=1&quality=75"></div>
-
-KUCHING, 16 Dis: Sultan dan Yang Di-Pertuan Negara Brunei Darussalam, Sultan Hassanal Bolkiah berkenan menyampaikan perutusan tahniah kepada Datuk Patinggi Tan Sri Abang Johari Tun Openg berikutan pelantikan semula beliau sebagai Premier Sarawak.
-
-Menurut laporan akhbar rasmi Kerajaan Brunei Darussalam, Pelita Brunei, perutusan tahniah itu dihantar pada Isnin lalu.
-
-Abang Johari mengangkat sumpah sebagai Premier Sarawak bagi penggal kedua pada 13 Disember lalu selepas Gabungan Parti Sarawak (GPS) memperoleh mandat baharu pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13.
-
-Beliau mengangkat sumpah di hadapan Yang di-Pertua Negeri Sarawak, Tun Pehin Sri Dr Wan Junaidi Tuanku Jaafar dalam Istiadat Pengurniaan Surat Pelantikan dan Angkat Sumpah Jawatan yang berlangsung di Dewan Istiadat Astana Negeri Sarawak.
-
-Pada PRU DUN Sarawak Ke-13, GPS memperoleh majoriti dua pertiga apabila memenangi 77 daripada keseluruhan 82 kerusi DUN, sekali gus membolehkan gabungan itu meneruskan pentadbiran negeri bagi penggal baharu.
-
-Abang Johari mula menerajui kerajaan negeri pada 13 Januari 2017 selepas mengambil alih kepimpinan daripada Allahyarham Pehin Sri Adenan Satem. – TVS
-
-
----
-### Sembilu 2.0 Live In Concert himpunkan semula Awie, Ziana Zain dan Erra Fazira
-
-*2026-12-16 09:57｜Ali Toupan Rajalee*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/sembilu-waternmark-.png?w=1200&ssl=1&quality=75"></div>
-
-KUALA LUMPUR, 16 Dis: Konsert Sembilu 2.0 The Last Reunion Live in Concert bakal mencetuskan semula magis era 90-an apabila menyatukan tiga figura ikonik industri seni tanah air iaitu Datuk Awie, Datuk Ziana Zain dan Erra Fazira di atas satu pentas pada 15 Januari 2027.
-
-Menerusi edisi terbaharu itu, ketiga-tiga penghibur berkenaan bukan sekadar mahu mengimbau nostalgia fenomena Sembilu, malah menjanjikan nafas segar bagi memastikan persembahan mereka meninggalkan pengalaman berbeza kepada peminat.
-
-Awie berkata, pihaknya bersama pasukan produksi dan penganjur sudah merangka konsep persembahan baharu termasuk susunan repertoire lagu yang mampu menyuntik nilai tambah kepada konsert berkenaan.
-
-“Kalau kita dihadapkan dengan lagu-lagu yang sama sahaja, orang akan cakap ini copy yang dulu. Kita tak nak ada copy paste. Kita nak sesuatu yang lain dan persembahan yang sedikit kelainan daripada yang lepas.
-
-“Yang pastinya kita mahukan yang terbaik. Insya-Allah kita tiga orang dapat memikirkan sesuatu untuk Sembilu 2.0 ini,” katanya.
-
-Menurutnya, aspek teknikal merangkumi sistem bunyi, susun atur pentas serta dinamik peranan setiap penyanyi turut diperhalusi demi mencipta kejutan lebih besar berbanding edisi terdahulu.
-
-Sementara itu, Erra mengharapkan aura dan sorakan padu penonton seperti edisi pertama dapat diulangi kerana tindak balas peminat menjadi nadi utama mereka ketika beraksi di pentas.
-
-“Saya mengharapkan vibe yang lebih best lagi daripada penonton not just from us, sebab kita of course kita nak buat yang terbaik. Tapi vibe daripada penonton sendiri, kerana energy kami datang daripada penonton,” katanya.
-
-Dalam pada itu, Erra tidak menafikan berasa gementar apabila perlu berkongsi pentas bersama dua pemilik vokal bertenaga, namun menyifatkan peluang tersebut sebagai pembakar semangat untuk mempamerkan sisi terbaik dirinya.
-
-Ziana pula berharap kehangatan sambutan terhadap Sembilu 2.0 mampu menyamai edisi sulung, apatah lagi penganjur menyifatkan konsert itu sebagai detik pertemuan terakhir gabungan trio berkenaan di bawah jenama Sembilu.
-
-“Penerimaan peminat untuk 1.0 itu sangat memberangsangkan. Jadi, kita harap the same vibe juga yang datang, the same sokongan yang datang sebab ini merupakan yang terakhir 2.0 Sembilu, akan datang kita tak tahu lagi,” katanya.
-
-Konsert anjuran TJTM Entertainment yang sebelum ini dijadualkan berlangsung di Stadium Merdeka kini beralih lokasi ke Unifi Arena, Bukit Jalil, Kuala Lumpur, pada jam 8.30 malam. -TVS
-
-
----
-### 老越男婴遭人遗弃 福利局寻生母近亲
-
-*2026-12-16 11:48｜Jeeridyne*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/935887891_2558018608020327_3729522649677797355_n.jpg?w=1200&ssl=1&quality=75"></div>
-
-（林梦16日讯）林梦省社会福利局（JKM）正在寻找一名遭遗弃的10天大男婴生母或近亲，以协助办理出生登记手续、确认其公民身份，并安排长期照护事宜。
-
-这名男婴于本月6日，在老越达密路（Jalan Lawas Damit）甘榜加雅拉玛（Kampung Gaya Lama）一间没有门牌号码的住家外被发现，身旁留有一张纸条，注明男婴为伦巴旺族（Lun Bawang）。
-
-林梦省社会福利局指出，寻找男婴生母或近亲，对于完善其出生登记手续、核实公民身份，以及安排未来长期照护至关重要。
-
-该局也强调，所有提供的资料及知情人士身份均将受到严格保密。
-
-目前，该名男婴已根据法庭昨日（15日）发出为期一个月的临时照护令，接受妥善照护。
-
-林梦省社会福利局呼吁，任何知情人士或男婴亲属，可联系林梦省社会福利局官员朱吉安娜（Jujiana Jouyah Jubang），联络号码为016-8025580或085-211930，或亲自前往林梦省社会福利局办事处提供相关资料。
-
-
----
-### 印尼警方移交主嫌 大马警方接手查案
-
-*2026-12-16 11:15｜Jeeridyne*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-16T172303.536.png?w=1200&ssl=1&quality=75"></div>
-
-（雅加达16日讯）印尼警方今日将一名涉嫌参与跨国毒品走私活动的主要嫌犯德维乌丁，正式移交大马警方，以协助马方进一步打击跨境毒品犯罪活动。
-
-这名马来西亚籍男子于本月9日在印尼北加里曼丹省打拉根落网，并于今日在印尼警察总部完成移交程序，随后被押送回国，以面对进一步的法律行动。
-
-印尼警察总长苏尤迪表示，德维被认为是马来西亚一个毒品走私集团的关键人物之一。此次成功缉捕嫌犯，得益于两国警方密切合作及有效的情报共享机制。
-
-他透露，德维于11月19日从沙巴斗湖经塞巴迪（Sebatik）取道海路进入印尼，随后藏匿于打拉根，直至警方展开执法行动将其逮捕。
-
-“这起案件反映出毒品问题是两国共同面对的挑战，我们将采取严厉行动，坚决打击跨境毒品走私集团。”
-
-苏尤迪今日在新闻发布会上指出，马印在打击毒品走私方面面对着共同挑战，尤其是来自“金三角”地区的毒品流入问题，不仅影响两国，也对其他东南亚国家构成威胁。
-
-同时，武吉阿曼毒品罪案调查部总监拿督胡仙奥玛表示，随着德维乌丁落网，相信将有助于大马警方深入追查有关集团的犯罪网络，进一步缉捕更多涉案人士。
-
-他指出，该集团相信拥有国际犯罪网络，其活动范围也涉及印尼，尤其是加里曼丹地区。
-
-胡仙奥玛形容，此次成功缉捕及移交嫌犯，充分体现马印两国警方长期以来建立的紧密合作关系，也彰显双方通过情报共享与执法协调，在短时间内采取有效行动的能力。
-
-“我相信，随着双方进一步深化合作，我们将能瓦解更多贩毒网络，缉捕更多涉案人士，并逐步朝着建立无毒品东盟区域的共同目标迈进。”
-
-他也代表大马皇家警察及大马人民，向印尼警方致以谢意，感谢对方在追踪、缉捕及移交有关通缉嫌犯过程中给予充分配合与协助。
-
-
----
-### 电线屡遭破坏影响照明 刘可杰促加强设施防护
-
-*2026-12-16 09:24｜Jeeridyne*
-
-（诗巫16日讯）顺溪美禄大道（Sungai Bidut）两旁的路灯电线近期疑频遭偷窃或蓄意剪断，导致部分路段夜间照明不足，对道路使用者安全构成隐忧。
-
-针对有关问题，峇旺阿山区候任议员刘可杰今早率领团队，联合砂能源公司相关负责人前往现场勘察，了解路灯受损情况，并商讨后续维修及加强设施防护措施。
-
-随行者包括本固鲁黄文、甲必丹周富强及县议员黄新引。
-
-刘可杰指出，过去数周以来，其服务团队陆续接获居民反映当地路灯无法正常运作问题，并在接获投诉后第一时间联系砂能源公司，安排相关人员进行检查及维修。
-
-“砂能源公司一直给予高度配合，并迅速作出回应，及时展开所需维修工作。”
-
-然而，尽管有关路灯已多次获得修复，类似情况仍不断重演。根据目前掌握的情况，部分电线疑遭偷窃或蓄意剪断，显示路灯故障可能涉及人为破坏，而非单纯设备故障。
-
-刘可杰表示，其团队高度重视居民所反映的问题，同时感谢民众通过不同管道提供消息，让有关问题得以及时获得关注及跟进。
-
-“此次实地勘察也着重探讨如何进一步加强路灯电线及相关设施防护，以降低公共设施再次遭受人为破坏的风险。”
-
-同时，其团队也将联系警方，希望警方加强顺溪美禄大道一带的巡逻与监督，防范类似事件再次发生。
-
-他也呼吁当地居民共同参与社区监督，若发现任何涉及路灯电线或公共设施的可疑活动，应及时向警方或相关执法单位通报，也可直接联系其服务团队，以便有关方面尽早跟进及采取适当行动。
-
-刘可杰强调，公共设施是社会大众共享资源，任何破坏行为不仅增加维修成本，也影响设施正常运作，最终损害的是广大民众利益与安全。
-
-他促请有关人士停止破坏公共设施行为，并呼吁民众携手爱护及维护社区设施，确保顺溪美禄大道恢复正常夜间照明，为道路使用者营造更安全的通行环境。
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-2.56.08-PM-1.jpeg?w=1200&ssl=1&quality=75" alt="顺溪美禄地区的路灯电线被人蓄意破坏。"></div><p align="center"><em>顺溪美禄地区的路灯电线被人蓄意破坏。</em></p>
-
-
----
 ### 百万令吉扩大护坡工程 保障山顶路5民宅安全
 
 *2026-12-17 04:45｜Jeeridyne*
@@ -299,161 +451,3 @@ Konsert anjuran TJTM Entertainment yang sebelum ini dijadualkan berlangsung di S
 他也要求承包商及时处理土壤侵蚀情况进一步恶化的区域，确保有关民宅及居民安全。
 
 公共工程局将持续监督现有工程施工进度，确保各项工程按计划推进，同时落实必要的安全防护措施。
-
-
----
-### 明年元旦起禁售瓶装烟油 卫部强化电子烟监管
-
-*2026-12-17 04:22｜Jeeridyne*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/vape_1797398921.webp?w=1200&ssl=1&quality=75"></div>
-
-（布城17日讯）卫生部将从2027年1月1日起，正式禁止销售瓶装电子烟烟油，以进一步加强电子烟产品管制，防止电子烟装置被滥用于吸食毒品及其他违禁物质，尤其是保障儿童和青少年健康。
-
-卫生总监拿督马哈达指出，市面上销售的瓶装补充烟油容易遭到改动，或被掺入毒品及其他违禁物质，因此存在较高滥用风险。
-
-他说，政府希望通过落实这项禁令，限制民众获取瓶装补充烟油的途径，从而降低电子烟装置被滥用风险。
-
-同时，卫生部也强调，有必要通过统一法律框架，全面加强对各类吸烟产品的监管，确保相关执法工作能有效落实。
-
-“对于尼古丁所带来的危害，卫生部绝不妥协，更重要的是，我们希望全面落实吸烟产品管制，而非通过不同法令分别监管，导致监管工作出现不确定性。”
-
-马哈达指出，卫生部也再次将电子烟所使用的液态或凝胶状尼古丁，从《1952年毒药法令》（第366号法令）第一附表的毒药清单中豁免，使相关物质继续受到《2024年公共卫生烟草与吸烟产品管制法令》（第852号法令）统一监管。
-
-另一方面，卫生部疾病控制组（吸烟产品、酒精及药物滥用管制）部门主任诺哈丽扎医生指出，上述豁免措施是在高等法庭作出相关裁决后采取。
-
-她解释，有关裁决导致电子烟所使用的液态或凝胶状尼古丁重新受到第366号法令约束，进而引发法律上的不确定性，并可能影响执法成效。
-
-因此，卫生部再次落实有关豁免措施，旨在厘清相关法令的适用范围，消除法律上的不确定性，并确保监管机制更加明确及一致。
-
-诺哈丽扎也强调，尽管电子烟产品必须依法注册，但这并不意味着有关产品获得卫生部安全认证。
-
-“大家必须明白，产品注册是法律规定，但完成注册，并不意味着卫生部认可有关产品属于安全，这些产品依然有害健康，也仍存在成瘾风险。”
-
-根据第852号法令，包括电子烟在内的所有吸烟产品，均须遵守产品注册、包装、标签及销售管制等相关规定。
-
-该法令也明确禁止向未成年人销售吸烟产品，同时禁止相关产品的广告、促销及赞助活动。
-
-卫生部强调，将持续加强第852号法令的执法力度，并深化跨机构合作，确保各类吸烟产品受到有效监管，以保障公众健康、预防尼古丁成瘾，以及遏制电子烟装置遭到滥用。
-
-
----
-### 骨痛热症病例激增80% 武吉阿瑟居巫省之首
-
-*2026-12-17 03:52｜Siaw Yan*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-24-1.png?w=1200&ssl=1&quality=75"></div>
-
-（诗巫17日讯）武吉阿瑟区骨痛热症病例较去年同期激增80%，截至今年12月13日，共录得92宗病例，成为诗巫省骨痛热症病例最多的地区。
-
-武吉阿瑟区候任议员钱进一指出，病例持续增加，必须立即采取行动，进一步加强当地的骨痛热症防范与控制措施。
-
-他说，目前正值雨季，尤其是容易出现积水的地区，更容易成为伊蚊滋生的温床，因此有必要加大防蚊及灭蚊力度。
-
-“我将持续关注骨痛热症疫情的发展，并与卫生部门保持密切合作，进一步加强防范及灭蚊工作。”
-
-较早前，钱进一向诗巫省卫生局代表了解武吉阿瑟区骨痛热症病例增加的情况，以及目前所采取的防范与控制措施。
-
-他呼吁民众积极参与灭蚊工作，定期清理住家内外的积水，杜绝蚊虫滋生。
-
-与此同时，民众也应时刻保持环境卫生，若出现发烧或皮疹等症状，应立即寻求医疗诊治。
-
-钱进一也呼吁社会各界携手合作，共同遏制骨痛热症蔓延，以保障当地社区居民的健康与福祉。
-
-
----
-### 心脏中心洋溢圣诞温情 沈桂贤：多元共融展砂特色
-
-*2026-12-16 09:53｜Dawson*
-
-（哥打三马拉汉16日讯）随着圣诞节脚步渐近，砂心脏中心也换上充满温馨气息的节庆装饰，为平日忙碌的医疗环境增添几分欢乐与暖意，让患者、家属及医护人员共同感受佳节温情。
-
-砂副总理拿督阿玛沈桂贤感谢砂心脏中心员工自愿参与一年一度节庆布置活动，并强调，这份跨越族群与宗教界限的包容及共融精神，正是砂独有特色。
-
-在员工们悉心布置下，原本严肃的医疗环境焕然一新，处处洋溢着温馨与欢乐的圣诞气息。
-
-沈桂贤在脸书发文透露，继圣诞节之后，该中心将于明年1月换上农历新年装饰，3月迎来开斋节布置，并于6月迎接达雅节，让不同族群的节庆文化在同一空间绽放光彩。
-
-他表示，这种相互尊重、彼此包容及共享佳节喜悦氛围，正是砂最美的一面，并透露自己也十分期待接下来病房内的节庆装饰。
-
-砂心脏中心设圣心小堂 见证多元宗教和谐共存
-
-值得一提的是，砂心脏中心内还设有一座在马来西亚公立医院中别具特色的宗教设施，即圣心小堂。
-
-这座耗资逾30万令吉打造的圣心小堂，由砂政府通过砂其他宗教事务单位（UNIFOR）拨款兴建，并于2022年正式启用。
-
-圣心小堂的设立，也体现了砂对多元宗教信仰的尊重与包容，见证不同宗教和谐共存精神，为医疗环境增添一份人文关怀。
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/928262553_1707731757375716_2338634745534365930_n.jpg?w=1200&ssl=1&quality=75" alt="30万令吉打造的圣心小堂，由砂政府通过砂其他宗教事务单位（UNIFOR）拨款兴建，并于2022年正式启用。（图：沈桂贤脸书）"></div><p align="center"><em>30万令吉打造的圣心小堂，由砂政府通过砂其他宗教事务单位（UNIFOR）拨款兴建，并于2022年正式启用。（图：沈桂贤脸书）</em></p>
-
-除了注重人文关怀，砂心脏中心也致力于为民众提供可负担医疗服务。
-
-沈桂贤指出，砂心脏中心由砂政府拥有，并交由大马卫生部负责运营，让砂人民也能享有与西马公立医院相同的平价医疗收费待遇。
-
-其中，相关心脏医疗服务的收费包括：冠状动脉血管造影检查（50令吉）、经皮冠状动脉介入治疗（血管成形术）（200令吉）、开胸心脏手术（500令吉）。
-
-沈桂贤也指出，砂心脏中心是卫生部旗下10家提供心脏专科服务的机构中，唯一连续4年获国际媒体《新闻周刊》（Newsweek）评选，跻身亚太区百大心脏专科医疗机构的中心。
-
-作为砂心脏中心创院团队一员，沈桂贤也对该中心一路走来的发展与取得的成就深感自豪。
-
-
----
-### 土保党培育接班领袖 花蒂玛吁重视女性领导
-
-*2026-12-16 09:38｜Dawson*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/WATERMARK-TVS-DO-NOT-DELETE-55.png?w=1200&ssl=1&quality=75"></div>
-
-（古晋16日讯）砂土保党及砂盟在培育新一代接班领袖过程中，必须进一步重视女性参与，为女性提供更多发展机会，让她们在各层级发挥领导才能及承担领导职责。
-
-砂土保党妇女组主席拿督斯里花蒂玛阿都拉表示，女性不仅应获得实质性机会参与党内领导事务，也应拥有更广阔发展空间，以便在公共服务及政府部门承担更重要职责。
-
-花蒂玛今日发文告指出，培育新一代领袖必须采取系统化及持续性方式，包括发掘潜在人才、提供实践与历练机会，并通过资深领袖指导，为他们日后承担更大责任做好准备。
-
-她认为，无论是在砂土保党或砂盟内部，都应持续为女性创造更多参与各层级领导工作的机会。
-
-“砂土保党作为一个政治组织，在培育接班领袖方面扮演着重要角色，并可通过党基层组织架构及三大支部，发掘和培养具备领导潜力人才。”
-
-她说，这些平台不仅有助于党员提升领导能力及累积实践经验，也能让他们深入了解基层民情与社会实际需求。
-
-同时，她强调，资深领袖与新一代接班领袖之间的传承及指导机制也必须进一步加强，为年轻党员提供更多承担责任机会，同时鼓励更多女性积极参与领导事务。
-
-“对砂土保党妇女组而言，发掘、指导及培养女性领袖工作必须持续推进。这不仅是为了填补党内领导职位空缺，更是为了让她们做好充分准备，在公共服务及政府部门承担更重要职责。”
-
-另一方面，花蒂玛指出，砂政府通过旗下各机构及不同领导力发展计划，在发掘与培育人才，以及为未来领导层储备人才方面，同样扮演着重要角色。
-
-她说，通过让潜在领袖接触政府治理、政策制定、行政管理、社区领导及决策过程等领域，有助于培养具备综合能力及实践经验的领导人才。
-
-她强调，接班人规划不应等到领导职位出现空缺时才启动，而应是一项长期且持续推进的工作，以确保领导人才培养与传承有序进行。
-
-
----
-### 德利航运携手国际回收集团 拟在砂建化学回收设施
-
-*2026-12-16 09:23｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-16-171832.jpg&q=75"></div>
-
-（古晋16日讯）大马证券交易所主板上市公司德利航运有限公司（HUBLine Berhad），与国际塑料废弃物化学回收集团Corsair Group International正式建立战略合作伙伴关系，携手在我国开发废弃物资源化及化学回收设施，推动循环经济发展。
-
-双方于12月16日发布的文告指出，计划于2027年启动砂首座相关设施的开发工作，并放眼于2028年投入商业运营，惟仍须获得相关监管机构批准。
-
-Corsair集团总部位于泰国曼谷，并在荷兰设有欧洲总部，目前在泰国及芬兰均设有相关业务设施。
-
-双方已向砂政府提呈项目建议，并就有关循环经济倡议获得积极且具建设性的反馈。
-
-根据规划，拟议项目将采用综合废弃物资源化模式，通过建设现代化废弃物分拣设施，对混合城市固体废弃物进行分类及回收，减少最终送往垃圾填埋场的废弃物数量。
-
-双方也将探索其他废弃物的回收及加工潜能，进一步提升资源利用价值。
-
-砂项目将借鉴Corsair集团在泰国及芬兰的技术与运营经验，通过热解技术（Pyrolysis），将适合处理的废塑料转化为热解油，作为石化企业生产新塑料产品的替代原料。
-
-目前，Corsair集团已与国际石化企业建立承购合作关系，包括签订多年期废塑料热解油供应协议，为拟议设施的商业化发展提供市场支持。
-
-作为战略合作的一部分，双方也将共同探索在大马开发塑料信用额（Plastic Credits）的机会，并与金融机构接洽，探讨潜在融资方案。
-
-双方计划以砂为起点，逐步在全国各地建立废弃物资源化及化学回收设施网络，同时拓展垃圾填埋场废弃物回收及管理业务。
-
-有关倡议符合大马《2025年至2035年固体废弃物循环经济蓝图》，也契合砂2030年后冠病发展策略（PCDS 2030）及砂2030年可持续发展蓝图的绿色经济发展愿景。
-
-双方表示，将继续与政府及相关利益方紧密合作，推动项目落实，进一步提升我国废弃物管理及资源回收能力，促进可持续循环经济发展。

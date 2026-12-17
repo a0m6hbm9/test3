@@ -208,6 +208,8 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 
 *2026-12-17 12:34｜更新：2026-12-17 13:58｜張國樑*
 
+央行宣布明起升息半碼 終結自2024年以來「連10凍」
+
 花蓮縣長選舉驗票仍落敗 張峻提選舉、當選無效之訴
 
 花蓮縣長選舉日前重新計票，國民黨籍游淑貞得票數微幅下修，但還是以238票之差擊敗無黨籍的對手張峻，因此張峻今（17）日一早前往花蓮地院，正式提出選舉無效及當選無效之訴，再到地檢署提出妨害投票、違反《選罷法》等刑事告訴。
@@ -269,6 +271,8 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 ### 《兒少權法》修法卡關半年 民團籲衛福部盡速送審草案
 
 *2026-12-17 13:49｜更新：2026-12-17 13:57｜張國樑*
+
+央行宣布明起升息半碼 終結自2024年以來「連10凍」
 
 《兒少權法》修法卡關半年 民團籲衛福部盡速送審草案
 
@@ -422,6 +426,44 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 
 
 ---
+### 《島在現場》南科四期開發 民間團體質疑生態補償是否足夠【我們的島】｜2026.12.16
+
+*2026-12-17 16:56｜採訪／陳佳利、張光宗 ，整理／林燕如、陳佳利*
+
+位於台南市歸仁區的沙崙農場，是南科四期-沙崙生態科學園區的預定地 ，這裡也是一級保育類野生動物草鴞的重要棲地。今天(16日)上午有民間團體和民代舉辦記者會，質疑南科四期目前區外補償的規劃，未能充分反映草鴞對草生地的需求，要求南科重新檢視補償方案。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305203/conversions/TcpDqrwmoojrwFllZpsfF2HCPjxdVz0ihSsEhKyr-cover_lg.webp?w=800&ssl=1&quality=75" alt="2026年12月16日環團與民代在立法院召開「南科四期生態補償花大錢、草鴞生態補償玩假的？」記者會。"></div><p align="center"><em>2026年12月16日環團與民代在立法院召開「南科四期生態補償花大錢、草鴞生態補償玩假的？」記者會。</em></p>
+
+想收到最新推播，加入我們的島line社群
+
+台南社大環境小組召集人黃煥彰指出，目前草鴞保育平台使用的近零淨損（NNL）評估，原有農地263公頃、林地222公頃，開發之後損失約200公頃農地、150公頃人工林。南科局最新版本，補償的農地約97公頃、人工林約141公頃，人工林是農地的1.454倍，農地補償不足。黃煥彰提出NNL換算方式不合理，他以西瓜田為例，原有118公頃，換算後補償不到30公頃，認為這隱含「人工林更值得保留，草地或農地可以犧牲的價值判斷」，他認為應照比率來做公平分配。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305204/conversions/01MA1JRB24CENHZ5WKDF4EYKTZ-webp.webp?w=800&ssl=1&quality=75" alt="黃煥彰提出NNL換算的不合理，認為農地補償面積太少。"></div><p align="center"><em>黃煥彰提出NNL換算的不合理，認為農地補償面積太少。</em></p>
+
+其中南科局提出的區外補償，三座台糖農場中，又以深坑子農場與南科四期開發範圍相鄰，具備串聯成整體生態廊道的條件，但深坑子農場90%以上都是人工林，要有多少比例改為適合草鴞利用的草生地成為討論焦點。黃煥彰從現有規劃來看，認為草生地比例過低，建議應避開草鴞生態熱區開發且保留生態廊道，維持大面積草生地，提供草鴞利用。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305201/conversions/01MA1JP0V0VJ84VBQXXWM4NZWQ-webp.webp?w=800&ssl=1&quality=75" alt="南科局局長鄭秀絨發言"></div><p align="center"><em>南科局局長鄭秀絨發言</em></p>
+
+​南科管理局表示，現在深坑子農場可立即轉作草生地的面積約有21%，後續仍將進行林相及生態調查，評估是否進一步調整草生地面積，不會以目前數字作為最終規劃。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305202/conversions/01MA1JP1RWP094ZRPMM187FKKH-webp.webp?w=800&ssl=1&quality=75" alt="南科局表示依照環團建議，將迴避產(ㄧ)-2區塊。"></div><p align="center"><em>南科局表示依照環團建議，將迴避產(ㄧ)-2區塊。</em></p>
+
+​另外， 南科四期開發基地內已出現兩處草鴞繁殖紀錄，其中一處位在產1-2 區塊，民間團體要求南科局迴避，南科管理局局長鄭秀絨在記者會上回應，將會迴避產1-2這塊地。
+
+​此外，台灣水資源保育聯盟理事長陳椒華反對將乾式滯洪池納入草鴞生態補償棲地的計算，負責規劃的台灣世曦工程顧問公司蕭勝雄經理回應，草鴞繁殖季在10月到隔年3月，並非汛期，在滯洪池的生態島設計上，團隊已經做到10年洪水頻率再加2公尺的高度，盡量符合草鴞的需求，並會種植白茅草等植物，讓草鴞及其他生物可以共用。
+
+不過，蘋果鳥里山環境信託基金會籌備處曾瀧永提出，梅雨和颱風季節會讓滯洪池蓄水淹沒，不利草鴞利用；加上滯洪池鄰近道路，草鴞還可能面臨路殺風險，若只營造棲地、未同步處理周邊道路威脅，反而可能形成生態陷阱。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305205/conversions/01MA1JRBP68NK5J2S8FKV8KNSQ-webp.webp?w=800&ssl=1&quality=75" alt="蘋果鳥里山環境信託基金會籌備處曾瀧永提出，若只營造棲地、未同步處理周邊道路威脅，反而可能形成生態陷阱。"></div><p align="center"><em>蘋果鳥里山環境信託基金會籌備處曾瀧永提出，若只營造棲地、未同步處理周邊道路威脅，反而可能形成生態陷阱。</em></p>
+
+​對此，南科管理局表示NNL在國內尚未採用過，如何換算仍有討論空間，目前生態補償規劃尚未定案，將持續參考專家意見。隨著南科四期環評程序即將推進，草鴞棲地如何維持，以及生態補償能否真正落實，仍有待進一步釐清。
+
+<div align="center"><img src="https://i3.wp.com/ourisland.pts.org.tw/sites/default/files/field/image/1379-1-1s.jpg?w=800&ssl=1&quality=75" alt="沙崙的變局~從農場到生態科學園區"></div><p align="center"><em>沙崙的變局~從農場到生態科學園區</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ourisland.pts.org.tw/sites/default/files/ourisland-favicon-2020-w100.png?w=800&ssl=1&quality=75"></div>
+
+
+---
 ### 以軍砲彈擊中聯合國設施 釀12傷、2名維和人員死亡
 
 *2026-12-17 07:34｜更新：2026-12-17 09:21｜彭耀祖*
@@ -480,9 +522,11 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 
 *2026-12-17 08:41｜彭耀祖*
 
+央行宣布明起升息半碼 終結自2024年以來「連10凍」
+
 中信金斥310億元併購安泰銀 「同股不同價」交易模式創首例
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305160%2Fconversions%2Fw8uzy1bfofnBVqMiSsMruS23wCPvjKF4ts0dx07T-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305160/conversions/w8uzy1bfofnBVqMiSsMruS23wCPvjKF4ts0dx07T-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 金融圈再傳出重大併購案，中信金宣布，以310億元取得安泰銀行100%股權，寫下國內金融業首例「同股不同價」的交易模式。兩家銀行合併後，總資產規模將突破8.1兆，躍升國銀第一，全台分行數更將擴增到210家，位居第2。
 
@@ -546,7 +590,7 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 
 日本東京的多摩動物園昨（15）日有一頭年輕灰狼脫逃，園區因此緊急關閉，幸好牠在1個小時之後就被找回來，沒有鬧出大事。而特別的是，這頭小狼的媽媽去（2025）年也曾經離家出走，母女倆都很擅長脫逃術。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305146%2Fconversions%2Fh14L5b7hh5Hwk8zzpkSgj42qB1KlOKiv8n74LbWR-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305146/conversions/h14L5b7hh5Hwk8zzpkSgj42qB1KlOKiv8n74LbWR-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 日本東京多摩動物園昨日傳出猛獸逃脫事件。上午約11時30分，灰狼圍欄中傳出巨響，隨後園方發現一頭8個月大的母狼鮑姆脫逃。園方緊急關閉園區，以免發生危險。
 
@@ -692,7 +736,7 @@ G20峰會落幕前發表的「多羅宣言」，也將人工智慧列為重要�
 
 國民黨面對九合一選舉挫敗，黨主席鄭麗文持續走訪地方，舉辦選後檢討，而今（16）日中常會上，也宣布金門縣立委補選，拍板徵召前金門縣長楊鎮浯出戰。對於國民黨團呼籲能盡早推出2028人選，鄭麗文傍晚會面台中市長盧秀燕，雙方除了討論台中立委補選，也可能包含黨內整合、2028總統提名，引發關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305134%2Fconversions%2FMaGqEF0qj1vlvh00V7mVNKCmIbhmMxAbDRveMAYE-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305134/conversions/MaGqEF0qj1vlvh00V7mVNKCmIbhmMxAbDRveMAYE-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 國民黨主席鄭麗文表示，「我們今天就在中常會來完成徵召楊鎮浯的這個程序，跟我們的常會報告。」
 
@@ -798,7 +842,7 @@ G20峰會落幕前發表的「多羅宣言」，也將人工智慧列為重要�
 
 日本再次傳出高齡「老老照護」的人倫悲歌，東京一名80歲男子，照顧已經完全失能的100歲母親長達8年，去（2025）年11月，因為母親病情突然惡化，加上自己已經罹患癌症、慢性腎臟病，妹妹也因為癌症末期無法分擔，最後男子在身心崩潰、對未來絕望下，悶死母親並報警自首。這起案件經過多次開庭後，東京地院最終判處他3年有期徒刑、緩刑4年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305123%2Fconversions%2FYwczPZgzPgM7ck95mmrTPLtYCnuKJbyGV0KWQjsZ-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305123/conversions/YwczPZgzPgM7ck95mmrTPLtYCnuKJbyGV0KWQjsZ-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 從法庭速寫上，能看到80歲的男子坐著輪椅出庭，進行庭審。日本再次傳出「老老照護」的悲劇，東京有80歲男子渡部真人，在罹患慢性病同時，還得照顧已經完全失能的100歲母親，長達8年，最後在身心俱疲與對未來的絕望下，悶死母親、報警自首。
 
@@ -988,7 +1032,7 @@ PETA亞洲善待動物組織倡議專員林婷憶指出，「有高淘汰的賽�
 
 台灣網路資訊中心公布2026年《台灣網路報告》，調查結果顯示，台灣民眾整體上網率已達93.2%，是史上首度突破9成；生成式AI使用率則達52.45%，創下首度超過半數紀錄。進一步檢視AI融入日常生活情況，有近9成民眾曾看過AI生成影片，但與此同時，民眾對自身查證新聞能力信心比例，則從去 （2025）年的57.11％下降至53.48％。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305116%2Fconversions%2F04cLpBISTFpiUYQDmMPVcwjshYbMI7prTCN6yl9E-cover_lg.webp&q=75" alt="2026年《台灣網路報告》出爐，全台已有過半數民眾曾使用生成式AI。（圖／美聯社）"></div><p align="center"><em>2026年《台灣網路報告》出爐，全台已有過半數民眾曾使用生成式AI。（圖／美聯社）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305116/conversions/04cLpBISTFpiUYQDmMPVcwjshYbMI7prTCN6yl9E-cover_lg.webp?w=800&ssl=1&quality=75" alt="2026年《台灣網路報告》出爐，全台已有過半數民眾曾使用生成式AI。（圖／美聯社）"></div><p align="center"><em>2026年《台灣網路報告》出爐，全台已有過半數民眾曾使用生成式AI。（圖／美聯社）</em></p>
 
 台灣網路資訊中心15日公布2026年 《台灣網路報告》 ，調查結果顯示，國人整體上網率已達93.2％，是史上首度突破9成；生成式AI使用率則達52.45%，比2025年增加9.26個百分點，創下首度超過半數紀錄。
 
@@ -1024,7 +1068,7 @@ PETA亞洲善待動物組織倡議專員林婷憶指出，「有高淘汰的賽�
 
 容君當時曾經試過在網路上預約門診，一般的皮膚科、內科、外科、牙科，只要填資料基本上都可以完成掛號的手續，「但當我要掛的是精神科的時候，系統就會跳出一個框框，說明未成年需有監護人陪同才能預約。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305097%2Fconversions%2F01M9Z31VHQ97MS6HM5VRMNA42N-webp.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305097/conversions/01M9Z31VHQ97MS6HM5VRMNA42N-webp.webp?w=800&ssl=1&quality=75"></div>
 
 無論是醫院的精神科、或身心科診所，常常會擋下沒有監護人陪同的未成年病患。容君也有朋友發生類似情況，後來由媽媽陪同，雖然獲得醫生問診，但當下仍有壓力，「有一些事情就是不想讓媽媽知道，因為壓力可能是來自於媽媽。」
 
@@ -1038,7 +1082,7 @@ PETA亞洲善待動物組織倡議專員林婷憶指出，「有高淘汰的賽�
 
 而《精神衛生法》雖然有規定，讓滿14歲的青少年可以自行同意治療，卻只限於電痙攣這類特殊療法，一般門診並不適用，陽明交通大學公共衛生研究所副教授雷文玫表示，美國部分州相反的是規定電痙攣需要父母同意，「我國的精神衛生法反而是在一般治療上，沒有允許兒童青少年可以自己求助。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305098%2Fconversions%2F01M9Z31W3PTJAWY1WC4BV185JQ-webp.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305098/conversions/01M9Z31W3PTJAWY1WC4BV185JQ-webp.webp?w=800&ssl=1&quality=75"></div>
 
 因為這些規定，容君一直到成年後才得到醫療協助，後來因為自傷被送急診，藏了許久的祕密才隨著醫療通報，被父母知道他有看身心科，「我光是應付我自己狀況都來不及，我根本沒有其他的餘力去處理我家人對我的各種質疑、想法。」
 
@@ -1050,13 +1094,13 @@ PETA亞洲善待動物組織倡議專員林婷憶指出，「有高淘汰的賽�
 
 要打開這扇門，修法是關鍵之一。在國外已有制度讓具備成熟度的青少年自己做醫療決定。美國部分州的法院採用「成熟未成年人原則」，只要青少年足以理解治療的性質與後果，就能自己同意就醫。明尼蘇達、紐澤西州直接立法，16歲就能自己接受門診心理治療；加州更放寬到12歲，只要專業人員認為孩子夠成熟，就能自行接受門診心理諮商。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305099%2Fconversions%2F01M9Z31WCBKJY87VBY7Z5XM676-webp.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305099/conversions/01M9Z31WCBKJY87VBY7Z5XM676-webp.webp?w=800&ssl=1&quality=75"></div>
 
 雷文玫認為，原則上醫生還是要讓父母親參與，但如果醫生判斷這個青少年夠成熟，經過勸說還是不願意讓父母知道，而且通知反而不利於兒童的利益，就賦予醫師裁量權，可以在沒有告知父母的情況下提供治療。
 
 另一個關鍵是醫療資源，全台18歲以下人口約320萬人，但專精兒少精神醫療的醫師卻不到400人。李俊宏坦言，目前各縣市兒青專科醫師的分布一定是不均勻的，「在欠缺的地方，現在還是由一般精神科醫師，負擔起這個重責大任。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305100%2Fconversions%2F01M9Z31WJZGXZJ0GGH4HWTJXRT-webp.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305100/conversions/01M9Z31WJZGXZJ0GGH4HWTJXRT-webp.webp?w=800&ssl=1&quality=75"></div>
 
 在診間之外，還有其他支持系統能接住受精神疾病所苦的年輕人嗎？2012年開辦的真福之家，引進源自美國的「會所模式」，成員不叫病人，而是「會員」，和工作人員平起平坐，一起討論、決定會所大小事。每天的工作日裡，有人負責午餐料理，有人撰寫刊物、接聽電話，也有人擔任導覽；準備好了，還能透過「過渡性就業」，一步步回到校園或職場。
 
@@ -1088,7 +1132,7 @@ Thâm hụt thương mại của Mỹ đối với Việt Nam tiếp tục xu h�
 
 Gần đây, một đơn vị nước ngoài đăng tải thông tin cho biết sẽ chi trả 500 USD mỗi năm cùng dịch vụ định vị miễn phí để thu hút người dân Đài Loan lắp đặt các trạm định vị thuộc hệ thống vệ tinh GNSS. Tuy nhiên, hệ thống này bị nghi ngờ có liên quan đến tổ hợp công nghiệp quốc phòng Trung Quốc, làm dấy lên lo ngại dữ liệu thu thập được có thể được sử dụng để nâng cao độ chính xác trong các cuộc tấn công bằng tên lửa và máy bay không người lái của Trung Quốc.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305114%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305114/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Gần đây, đơn vị cung cấp dịch vụ định vị chính xác cao ở nước ngoài GEODNET đã tung quảng cáo về một thiết bị định vị toàn cầu GNSS có hình dáng giống chiếc đĩa. Theo đó, người dùng chỉ cần lắp thiết bị này lên mái nhà, là có thể nâng cao độ chính xác của tín hiệu định vị GPS quanh khu vực.
 
@@ -1110,7 +1154,7 @@ Trước nguy cơ can thiệp bầu cử có chủ đích từ Trung Quốc, C�
 
 Diễn đàn Đài Bắc – Thượng Hải đã được khai mạc vào hôm nay, với đoàn đại biểu khoảng 100 người do Phó Thị trưởng Thượng Hải Lư Sơn dẫn đầu sang thăm Đài Loan. Tuy nhiên, cùng thời điểm, hoạt động quân sự gây sức ép của Trung Quốc quanh Đài Loan vẫn tiếp diễn. Thị trưởng Đài Bắc Tưởng Vạn An nhấn mạnh, đối đầu giữa hai bờ eo biển càng giảm thì cơ hội thúc đẩy đối thoại hòa bình và cùng phát triển thông qua Diễn đàn sẽ càng được mở rộng.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305113%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305113/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Diễn đàn Thành phố Đài Bắc - Thượng Hải chính thức diễn ra vào ngày 16; nghệ sĩ Đào Tinh Oánh đảm nhận vai trò người dẫn chương trình, phá vỡ thông lệ trước đây khi người dẫn thường là các quan chức, học giả hoặc đại diện giới doanh nghiệp.
 
@@ -1124,7 +1168,7 @@ Chính quyền Thành phố Đài Bắc và Thượng Hải đã ký kết hai b
 
 Mưa sao băng Song Tử năm nay hoạt động từ ngày 4 đến ngày 20 tháng 12, với mật độ cực đại có thể lên đến 150 vệt mỗi giờ. Các khu vực Trung Nam bộ được đánh giá là những địa điểm quan sát lý tưởng nhất; tuy nhiên, tại Nam Đầu, một sinh viên đại học đã bị trượt xuống sườn dốc vào rạng sáng hôm qua khi đi ngắm mưa sao băng, rất may nạn nhân vẫn tỉnh táo và bình an sau khi được đưa đến bệnh viện.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305112%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305112/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Hòa nhịp cùng trào lưu săn mưa sao băng đợt này, nhiều gia đình đã tìm đến Công viên She-ding tại Kenting, và sử dụng chế độ tiểu hành tinh trên máy quay ghi lại trọn vẹn khoảnh khắc mưa sao băng Geminids (Song Tử) vào rạng sáng 13/12. Đến tối 14, tại khu vực bãi đỗ xe hồ Mei-nong cũng ghi nhận người dân quan sát được 3 vệt sao băng chỉ trong vòng 30 phút, ngoài ra nhiều người cũng tập trung về Qi-jin để chiêm ngưỡng hiện tượng thiên văn này.
 
@@ -1146,7 +1190,7 @@ Dù mưa sao băng dễ dàng quan sát bằng mắt thường, nhưng việc ch
 
 Hiện nay, tại Đài Loan, việc tiếp cận thuốc tránh thai bắt buộc phải thông qua thăm khám và kê đơn của bác sĩ. Bộ Y tế và Phúc lợi Đài Loan cho biết trong thời gian tới sẽ tham khảo mô hình đang được triển khai tại Nhật Bản, cho phép đồng thời việc mua thuốc theo đơn của bác sĩ và sử dụng thuốc theo hướng dẫn của dược sĩ. Dự kiến quy định pháp lý sẽ hoàn tất vào quý I năm sau, sau đó sẽ thí điểm tại một số nhà thuốc.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305111%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305111/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Trong trường hợp quan hệ tình dục không sử dụng biện pháp bảo vệ và không có ý định mang thai, chị em phụ nữ cần nhanh chóng đến cơ sở y tế để được kê đơn và sử dụng thuốc trong khoảng thời gian có hiệu quả nhằm giảm nguy cơ mang thai. Trong thời gian tới, Đài Loan dự kiến sẽ áp dụng theo mô hình của Nhật Bản để điều chỉnh quản lý thuốc tránh thai khẩn cấp theo hướng song song hai kênh: bên cạnh hình thức kê đơn của bác sĩ như hiện nay, sẽ bổ sung thí điểm cho phép dược sĩ đánh giá và hướng dẫn sử dụng thuốc. Bộ Y tế và Phúc lợi cho biết, sớm nhất trong quý I năm sau sẽ hoàn tất thủ tục pháp lý và chọn một số nhà thuốc để thí điểm. Chính sách này được kỳ vọng có thể giúp phụ nữ tiếp cận thuốc tránh thai khẩn cấp kịp thời, an toàn, chuyên nghiệp, thuận tiện và đảm bảo quyền riêng tư.
 
@@ -1178,7 +1222,7 @@ GEODNET ผู้ให้บริการระบุตำแหน่งค
 
 การประชุมไทเป-เซี่ยงไฮ้ฟอรัมเปิดฉากแล้ววันนี้ โดยมีรองผู้ว่าการนครเซี่ยงไฮ้ นำคณะผู้แทนราว 100 คนเดินทางเข้าร่วม ซึ่งระหว่างการแลกเปลี่ยนของทั้งสองฝ่าย บริเวณช่องแคบไตหวันก็ยังพบการก่อกวนจากกองทัพจีนต่อเนื่อง นายเจี่ยงว่านอัน ผู้ว่าการกรุงไทเป จึงเรียกร้องให้ลดการก่อกวน และเจรจาอย่างสันติเพื่อประโยชน์ร่วมกัน
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305109%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305109/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 เปิดฉากแล้ววันนี้ (16 ธ.ค.) สำหรับการประชุมไทเป-เซี่ยงไฮ้ฟอรัม โดยมีศิลปินหญิงเถาจิงอิ๋ง (陶晶瑩) รับหน้าที่พิธีกร ซึ่งเป็นการออกนอกกรอบเนียมปฏิบัติเดิม ที่มักจะให้เจ้าหน้าที่รัฐ นักวิชาการ หรือบุคคลในแวดวงธุรกิจเป็นผู้ดำเนินรายการ
 
@@ -1192,7 +1236,7 @@ GEODNET ผู้ให้บริการระบุตำแหน่งค
 
 ปีนี้ช่วงเวลาที่เห็นฝนดาวตกเจมินิดส์ชัดเจนคือระหว่างวันที่ 4-20 ธันวาคม และอาจมีอัตราการตกสูงสุดถึง 150 ดวงต่อชั่วโมง ซึ่งพื้นที่ภาคกลางและภาคใต้ของไต้หวันถือเป็นจุดชมดาวที่ดีที่สุด โดยเมื่อช่วงเช้ามืดวานนี้ที่เมืองหนานโถวเกิดอุบัติเหตุนักศึกษารายหนึ่งพลัดตกไหล่เขาลึก 6 เมตรขณะออกไปดูฝนดาวตก โชคดีตอนนี้ปลอดภัยแล้ว
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305108%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305108/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 ประชาชนจำนวนมากเดินทางไปชมปรากฏการณ์ฝนดาวตกเจมินิดส์ที่สวนสาธารณะเซ่อติ่ง เขตอุทยานแห่งชาติเขิ่นติง เมืองผิงตง ตั้งแต่เช้ามืดวันที่ 13 ธันวาคม ส่วนช่วงค่ำวันถัดมา ก็มีคนไปรอชมฝนดาวตกที่ลานจอดรถทะเลสาบเหม่ยหนง นครเกาสง ขณะที่บางส่วนเดินทางไปชมฝนดาวตกที่เขตฉีจิน นครเกาสง
 
@@ -1214,7 +1258,7 @@ GEODNET ผู้ให้บริการระบุตำแหน่งค
 
 ปัจจุบันการจำหน่ายยาคุมฉุกเฉินในไต้หวันต้องผ่านการตรวจวินิจฉัยจากแพทย์ก่อนจึงจะสามารถซื้อได้ ซึ่งล่าสุดกระทรวงสาธารณสุขฯ ไต้หวันเปิดเผยว่า ในอนาคตจะนำรูปแบบของประเทศญี่ปุ่นมาใช้เพื่อให้สามารถซื้อได้ทั้งแบบมีใบสั่งแพทย์และแบบให้เภสัชกรจ่ายยาโดยตรง คาดจะแก้ไขกฎระเบียบแล้วเสร็จในไตรมาสแรกของปีหน้า และจะคัดเลือกร้านขายยาบางแห่งเพื่อทดลองใช้ระบบดังกล่าว
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305107%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305107/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 หากผู้หญิงมีเพศสัมพันธ์โดยไม่ได้ป้องกันและยังไม่พร้อมตั้งครรภ์ ควรรีบไปพบแพทย์เพื่อขอใบสั่งยาและรับประทานยาคุมฉุกเฉินภายในระยะเวลาที่กำหนด เพื่อลดโอกาสการตั้งครรภ์ แต่ในอนาคตนโยบายเกี่ยวกับยาคุมฉุกเฉินเตรียมอ้างอิงของประเทศญี่ปุ่น โดยใช้สองช่องทางจำหน่ายการควบคู่กันคือ นอกจากแบบเดิมที่ต้องมีใบสั่งแพทย์แล้ว ก็จะเพิ่มช่องทางนำร่องให้เภสัชกรเป็นผู้ให้คำแนะนำและจ่ายยาได้โดยตรง ด้านกระทรวงสาธารณสุขและสวัสดิการไต้หวันย้ำว่า อย่างเร็วที่สุดภายในไตรมาสแรกของปีหน้าจะดำเนินการแก้ไขกฎหมายที่เกี่ยวข้องให้แล้วเสร็จ พร้อมคัดเลือกร้านขายยาบางแห่งทดลองนำร่องใช้งาน โดยหวังให้ผู้หญิงสามารถเข้าถึงยาคุมกำเนิดฉุกเฉินได้อย่างทันท่วงที ภายใต้สภาพแวดล้อมที่ปลอดภัย ปกป้องความเป็นส่วนตัว มีมาตรฐาน และสะดวกสบาย
 
@@ -1226,7 +1270,7 @@ GEODNET ผู้ให้บริการระบุตำแหน่งค
 
 ตั้งแต่วันที่ 15 ธ.ค. เป็นต้นมา สหรัฐอเมริกาได้ขยายขอบเขตการควบคุมใบอนุญาตส่งออกเทคโนโลยีเซมิคอนดักเตอร์ทั่วโลก ทั้งนี้ในช่วงไม่กี่ปีที่ผ่านมา อาเซียนกลายเป็นทำเลสำคัญของการตั้งศูนย์ข้อมูล ทำให้บริษัทต่างชาติเข้าถึงพลังการประมวลผล AI ขั้นสูงได้ผ่านการเช่าใช้งานระยะไกล โดยไม่ต้องครอบครองชิป นี่จึงเป็นความท้าทายสำคัญของมาตรการควบคุมการส่งออกครั้งนี้
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305106%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305106/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 เมื่อไม่นานมานี้ บริษัท Megaspeed ของสิงคโปร์ ได้จัดซื้อชิปขั้นสูงของ Nvidia ซึ่งทำให้หลายฝ่ายจับตาว่า ชิปเหล่านี้ถูกถ่ายโอนหรือส่งออกต่อไปยังบุคคลที่สามที่ไม่ได้รับอนุญาตหรือไม่ ขณะที่ทางการสหรัฐฯ เพิ่มความเข้มงวดในการควบคุมการส่งออกชิป AI ขั้นสูงมากขึ้น โดยเพิ่มกฎเกณฑ์ในการขออนุญาตส่งออกชิบไปยังมาเลเซีย สิงคโปร์ ไทย อินโดนีเซีย และบราซิล อย่างไรก็ตาม ความต้องการด้าน AI ที่เพิ่มสูงขึ้น ส่งผลให้ประเทศเอเชียตะวันออกเฉียงใต้ กลายเป็นจุดยุทธศาสตร์สำคัญที่บริษัทเทคโนโลยียักษ์ใหญ่เข้ามาตั้งศูนย์ข้อมูล
 
@@ -1268,7 +1312,7 @@ Guna menangkal Tiongkok melakukan intervensi pemilu secara terkoordinasi, NSB me
 
 Forum Kota Kembar Taipei-Shanghai digelar hari ini. Namun, di sela pertukaran antarkota yang berlangsung di Taipei ini, Tiongkok terus mengusik Taiwan lewat aktivitas jet dan kapal perang. Wali Kota Taipei, Chiang Wan-an menyatakan, semakin minim aktivitas militer lintas selat, semakin besar manfaat bersama dari dialog damai kedua kota.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305104%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305104/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Forum Kota Kembar Taipei-Shanghai yang berlangsung tanggal 16 menghadirkan entertainer Matilda Tao sebagai pewara, berbeda dari ajang sebelumnya yang menunjuk pejabat, akademisi, atau tokoh bisnis sebagai pembawa acara.
 
@@ -1282,7 +1326,7 @@ Kota Taipei dan Shanghai resmi menandatangani MoU kerja sama industri mode dan t
 
 Hujan meteor "Geminids" tahun ini berlangsung dari tanggal 4-20 Desember dan dapat disaksikan secara optimal di wilayah sentral, selatan dan Kaohsiung. Sementara itu, seorang mahasiswa di Nantou jatuh ke jurang sedalam 6 meter demi menyaksikan hujan meteor, untungnya ia tidak mengalami cedera serius.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305103%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305103/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Tanggal 13 dini hari, pemburu meteor mengunjungi Taman Sheding di Kenting untuk menyaksikan dan mengabadikan fenomena hujan meteor “Geminids” dengan perlengkapan kamera khusus. Sementara tanggal 14 malam, ada warga yang melihat tiga meteor dalam waktu setengah jam di area parkir Danau Meinong, fenomena ini bahkan dapat disaksikan di Distrik Cijin.
 
@@ -1304,7 +1348,7 @@ Tanggal 15 dini hari, seorang mahasiswa dari National Chi Nan University (NCNU) 
 
 Saat ini, pil kontrasepsi pascakoitus hanya dapat dibeli dengan resep dokter. Namun ke depannya, MOHW berencana merujuk pada metode jalur ganda yang diterapkan di Jepang, yakni memberlakukan resep dokter dan obat yang dianjurkan apoteker secara berdampingan. Uji coba akan diluncurkan tahun depan di sebagian apotek yang ditunjuk.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305102%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305102/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Bagi wanita yang melakukan hubungan seks tanpa pelindung dan ingin mencegah kehamilan diimbau segera berkonsultasi dengan dokter guna mendapatkan resep dan mengomsumsi pil kontrasepsi pascakoitus sesuai batas waktu. Namun, kebijakan pil kontrasepsi darurat ke depannya akan mengadopsi metode jalur ganda Jepang. Selain resep dokter yang berlaku saat ini, akan diluncurkan jalur uji coba obat anjuran apoteker. MOHW menegaskan, proses legalisasi rampung paling lambat kuartal pertama tahun depan dengan memilih sejumlah apotek untuk uji coba, guna memudahkan wanita memperoleh pil kontrasepsi pascakoitus dengan aman, profesional, dan privasi terjaga.
 
@@ -1316,7 +1360,7 @@ Bagi wanita yang melakukan hubungan seks tanpa pelindung dan ingin mencegah keha
 
 AS memperluas penerapan kontrol izin ekspor cip dan memasukkan lima negara termasuk Indonesia ke dalam daftar negara berisiko tinggi terkait pengalihan cip canggih. Namun belakangan ini, Asia Tenggara telah menjadi lokasi utama pendirian pusat data bagi industri teknologi. Meski tidak memperoleh cip secara langsung, perusahaan asing tetap bisa mengakses daya komputasi AI lewat metode penyewaan jarak jauh.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305101%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305101/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Pembelian cip Nvidia kelas atas oleh korporasi Megaspeed di Singapura akhir-akhir ini memicu kecurigaan perihal pengalihan komoditas terkait dan ekspor ulang kepada pihak ketiga yang tidak berwenang. AS telah memperketat kontrol ekspor produk cip AI canggih dengan memperluas cakupan kewajiban izin ekspor pada Malaysia, Singapura, Tailan, Indonesia, dan Brasil. Namun, seiring lonjakan permintaan sektor komputasi AI dewasa ini, Asia Tenggara telah menjadi pusat logistik bagi perusahaan teknologi besar untuk mendirikan gudang data mereka.
 
@@ -1338,7 +1382,7 @@ Walau AS memperketat kontrol ekspor cip fisik, bagaimana cara mengidentifikasi p
 
 阿里山林業鐵路今（16）日宣布，全新高階列車「森里號」將於明（2027）年元旦起正式投入營運，全車共97個對號座位、不販售站票，預計每日將增開往返各1班次列車，與現行阿里山號共同提供載客服務。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305089%2Fconversions%2FGovgQXkNqWkNdgedNttpzqN6jqbO0ysZKe6w4RLu-cover_lg.webp&q=75" alt="阿里山林鐵「森里號」2027年元旦起正式營運。（圖／阿里山林業鐵路及文化資產管理處）"></div><p align="center"><em>阿里山林鐵「森里號」2027年元旦起正式營運。（圖／阿里山林業鐵路及文化資產管理處）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305089/conversions/GovgQXkNqWkNdgedNttpzqN6jqbO0ysZKe6w4RLu-cover_lg.webp?w=800&ssl=1&quality=75" alt="阿里山林鐵「森里號」2027年元旦起正式營運。（圖／阿里山林業鐵路及文化資產管理處）"></div><p align="center"><em>阿里山林鐵「森里號」2027年元旦起正式營運。（圖／阿里山林業鐵路及文化資產管理處）</em></p>
 
 農業部林業及自然保育署阿里山林業鐵路及文化資產管理處今日公布， 全新高階列車「森里號」將從2027年1月1日起正式投入營運 ，預計每日增開嘉義至阿里山區間 往返各1班次 森里號定期列車，與阿里山號共同提供載客服務，讓每日往返定期列車班次由現行4班次增加為6班次。
 
@@ -1346,7 +1390,7 @@ Walau AS memperketat kontrol ekspor cip fisik, bagaimana cara mengidentifikasi p
 
 林鐵及文資處指出，是以鄒族語「樹林」之意譯命名為 「森里號」EVI ，蘊含從阿里山山腳向山巔致敬，兼容林業發展與觀光轉型歷程，象徵人與自然和諧共生。外觀則納入日出印象，採「林鐵黑、阿里山紅、聖光金」塗裝，全車共有97個對號座位，其中包含2席無障礙座位，不另外販售站票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305090%2Fconversions%2F01M9Z120P320RTFDH6AYYA7QVP-webp.webp&q=75" alt="森里號是阿里山林鐵首款搭載自動門及自動化旅客資訊顯示系統的新型列車。（圖／阿里山林業鐵路及文化資產管理處）"></div><p align="center"><em>森里號是阿里山林鐵首款搭載自動門及自動化旅客資訊顯示系統的新型列車。（圖／阿里山林業鐵路及文化資產管理處）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305090/conversions/01M9Z120P320RTFDH6AYYA7QVP-webp.webp?w=800&ssl=1&quality=75" alt="森里號是阿里山林鐵首款搭載自動門及自動化旅客資訊顯示系統的新型列車。（圖／阿里山林業鐵路及文化資產管理處）"></div><p align="center"><em>森里號是阿里山林鐵首款搭載自動門及自動化旅客資訊顯示系統的新型列車。（圖／阿里山林業鐵路及文化資產管理處）</em></p>
 
 阿里山林鐵表示，森里號列車造價約2.1億元，以1輛機關車連結5節車廂，採用符合我國及歐美環保排放標準、且動力更強的引擎，搭配轉向架懸吊系統及不同功能的減震彈簧，提升對山區路線的適應能力，符合阿里山林鐵自嘉義平原一路深入山區，沿線具有坡度、彎道及高海拔等特殊營運條件。
 
@@ -1360,7 +1404,7 @@ Walau AS memperketat kontrol ekspor cip fisik, bagaimana cara mengidentifikasi p
 
 美國FDA於15日核准首款多癌症血液檢測產品，供50歲以上民眾持醫師處方自費購買，但無論檢測結果是陽性或陰性，仍須接受進一步檢查才能確定是否罹癌。FDA強調，該檢測並不能取代大腸癌篩檢、子宮頸抹片等常規癌症篩檢，但可能有助於發現胰臟癌、卵巢癌、肝癌等尚無常規篩檢的癌症。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305086%2Fconversions%2F74HrNHgazgR2KRspYRFjsSby1p202cC4nsOPSvzq-cover_lg.webp&q=75" alt="美國FDA核准首款多癌症血液檢測產品「Galleri」。（圖／Grail）"></div><p align="center"><em>美國FDA核准首款多癌症血液檢測產品「Galleri」。（圖／Grail）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305086/conversions/74HrNHgazgR2KRspYRFjsSby1p202cC4nsOPSvzq-cover_lg.webp?w=800&ssl=1&quality=75" alt="美國FDA核准首款多癌症血液檢測產品「Galleri」。（圖／Grail）"></div><p align="center"><em>美國FDA核准首款多癌症血液檢測產品「Galleri」。（圖／Grail）</em></p>
 
 美國生技公司Grail於15日宣布，旗下癌症血液檢測產品「Galleri」已獲美國FDA核准，成為首款經FDA核可的多癌症早期檢測產品，並已開放民眾持醫師處方自費購買，目前定價為799美元（約台幣2.6萬元）。
 
@@ -1386,7 +1430,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 交通部昨（15）日公告，修正《道路交通違規罰鍰收入分配及運用辦法》，將交通違規罰鍰收入改為全數提撥，應用於交通執法及交通安全改善，預計自明（2027）年1月1日起實施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305085%2Fconversions%2F54idP3pcknl9NxDjdb767NOyuxJoSELAfPIavT7b-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305085/conversions/54idP3pcknl9NxDjdb767NOyuxJoSELAfPIavT7b-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 交通部 15日公告修正《道路交通違規罰鍰收入分配及運用辦法》第4條，針對地方政府罰鍰收入應提撥作為交通執法與交通安全改善經費比例之規定，從現行「至少12％」改為「全數提撥」，預計自明年1月1日起正式實施。
 
@@ -1404,7 +1448,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 全球高峰會G20今（16）日於美國邁阿密落幕，本次峰會主要聚焦經濟成長、能源安全和貿易等議題，並通過《多羅宣言》，與會各國中僅有巴西表態拒絕簽署。《多羅宣言》內容是什麼？巴西為什麼拒絕簽署？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305073%2Fconversions%2FyaTQGRqaS2S54oZm9hRmxYNaMUsf3Nl8qcRQNL8g-cover_lg.webp&q=75" alt="巴西宣布拒絕簽署此次G20達成的領袖協議《多羅宣言》。（圖／美聯社）"></div><p align="center"><em>巴西宣布拒絕簽署此次G20達成的領袖協議《多羅宣言》。（圖／美聯社）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305073/conversions/yaTQGRqaS2S54oZm9hRmxYNaMUsf3Nl8qcRQNL8g-cover_lg.webp?w=800&ssl=1&quality=75" alt="巴西宣布拒絕簽署此次G20達成的領袖協議《多羅宣言》。（圖／美聯社）"></div><p align="center"><em>巴西宣布拒絕簽署此次G20達成的領袖協議《多羅宣言》。（圖／美聯社）</em></p>
 
 在美國邁阿密舉辦的2026年G20峰會今日畫下句點，本次峰會中通過的《多羅宣言》（Doral Declaration），內容談論到經濟成長、能源安全和貿易等議題， 但並未提及烏克蘭或氣候變遷 。巴西對此表達不滿，並宣布拒絕簽署該宣言，成為此次出席峰會的成員國中唯一表態反對者。
 
@@ -1418,7 +1462,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 巴西總統魯拉也曾在峰會發表演說時公開批評，這是過去18年以來， G20峰會首次忽視氣候變遷問題 。針對為何拒絕簽署宣言，魯拉則表示， 不能因為該宣言是向成員國提供的 ，自己就有應該要同意的義務；但他也強調，「自己對川普沒有任何敵對情緒」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305074%2Fconversions%2F01M9YV1XTQ5BB7B3WV8MAVY983-webp.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305074/conversions/01M9YV1XTQ5BB7B3WV8MAVY983-webp.webp?w=800&ssl=1&quality=75"></div>
 
 主持本次G20峰會的美國總統川普表示，過去的G20峰會致力於推動氣候極端主義與反成長政策，但這次會議中，他成功團結全球各大經濟體，共同反對過度監管，支持能源生產，並擁抱超級智慧（SI）。
 
@@ -1434,9 +1478,9 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 肯定超級智慧（SI）及新興科技對提升生產力、產業競爭力及經濟成長的潛力，但同時也呼籲防範風險及確保安全的重要性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F296034%2Fconversions%2F01M3733K3QGB411NSB2EDJ5VQ2-cover_lg.webp&q=75" alt="川普聯合國大會發表演說 宣布改「AI」為「SI超級智慧」 ｜ 公視新聞 PNN"></div><p align="center"><em>川普聯合國大會發表演說 宣布改「AI」為「SI超級智慧」 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/296034/conversions/01M3733K3QGB411NSB2EDJ5VQ2-cover_lg.webp?w=800&ssl=1&quality=75" alt="川普聯合國大會發表演說 宣布改「AI」為「SI超級智慧」 ｜ 公視新聞 PNN"></div><p align="center"><em>川普聯合國大會發表演說 宣布改「AI」為「SI超級智慧」 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
 
 呼籲各國團結打擊恐怖主義、有組織犯罪和人口販運，並譴責強迫勞動和糧食武器化；宣言也提及，包括荷姆茲海峽在內的重要航道，能否安全通行至關重要。
 
@@ -1519,6 +1563,8 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 ### 吳克群、明道出席中國文聯大會 文化部長李遠：明顯統戰行為
 
 *2026-12-16 12:34｜更新：2026-12-16 14:23｜張梓嘉*
+
+央行宣布明起升息半碼 終結自2024年以來「連10凍」
 
 吳克群、明道出席中國文聯大會 文化部長李遠：明顯統戰行為
 
@@ -1716,6 +1762,8 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 *2026-12-16 12:34｜更新：2026-12-16 15:22｜許家瑞*
 
+央行宣布明起升息半碼 終結自2024年以來「連10凍」
+
 肌萎病友協會盼建立本土資料 啟動計畫追蹤症狀、疾病進程
 
 罕見疾病肌肉萎縮症的病友，隨著疾病進展，面臨不同的生活及照護難題，卻往往只能自行摸索。肌萎縮症病友協會今（16）日啟動病友自然史360計畫，透過記錄症狀、疾病發展過程，建立本土生活及照護資料，作為未來長照政策改善的參考。
@@ -1850,7 +1898,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 美國德州州長艾博特15日宣布，已批准超過2.61億美元（約台幣86.5億元）補助，讓台積電在德州布拉索斯郡興建半導體製造園區，台積電預計投資226億美元，第一階段將創造超過2000個工作機會，未來「德州製造」將是一個強而有力的全球品牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305046%2Fconversions%2FrOWlnvUZfXOww0O9ybEIpyIuj4MHugxGZlqkLJZJ-cover_lg.webp&q=75" alt="台積電砸226億美元赴德州設廠。（圖／資料照）"></div><p align="center"><em>台積電砸226億美元赴德州設廠。（圖／資料照）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305046/conversions/rOWlnvUZfXOww0O9ybEIpyIuj4MHugxGZlqkLJZJ-cover_lg.webp?w=800&ssl=1&quality=75" alt="台積電砸226億美元赴德州設廠。（圖／資料照）"></div><p align="center"><em>台積電砸226億美元赴德州設廠。（圖／資料照）</em></p>
 
 美國德州州長艾博特（Greg Abbott）15日宣布， 將提供台積電超過2.61億美元補助 ，約相當於台幣86.5億元，在布拉索斯郡（Brazos County）興建半導體製造園區，整體投資金額將達226億美元（約新台幣7000億元），第一階段預計可創造2099個工作機會。
 
@@ -1872,7 +1920,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 台大研究團隊近期在台南發現距今40萬至80萬年前、更新世時期的鹹水鱷下顎化石，除可能是全球已知最古老的鹹水鱷化石紀錄外，更是首次證實台灣曾有「鱷科」分布，相關研究成果已於今（16）日發表於國際期刊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305044%2Fconversions%2Ff3KIEd4xuaDUItltWohMUtcD8yR9ECMxVK2c5EHX-cover_lg.webp&q=75" alt="台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305044/conversions/f3KIEd4xuaDUItltWohMUtcD8yR9ECMxVK2c5EHX-cover_lg.webp?w=800&ssl=1&quality=75" alt="台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）</em></p>
 
 國際期刊英國《皇家學會開放科學》（Royal Society Open Science）16日發表 台灣大學最新研究 ，團隊在台南發現距今40萬至80萬年前（更新世時期）的 鹹水鱷 下顎化石，可能是全球已知最古老的鹹水鱷化石，更首次證實台灣曾有「鱷科（Crocodylidae）」成員及分布。
 
@@ -1884,7 +1932,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 蔡政修與自然科學博物館研究員張鈞翔均指出，最古老化石的發現地，並不等同於物種起源地，未來仍須結合更多印太地區的化石證據及分子演化研究，才能進一步釐清鹹水鱷的起源與擴散路徑。不過此次發現已顯示，早期鹹水鱷的分布範圍可能比過去認知更廣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305045%2Fconversions%2F01M9YDZR4ZH87M1XYB741HC6S8-webp.webp&q=75" alt="A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305045/conversions/01M9YDZR4ZH87M1XYB741HC6S8-webp.webp?w=800&ssl=1&quality=75" alt="A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）</em></p>
 
 
 ---
@@ -1892,9 +1940,11 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 *2026-12-16 10:59｜更新：2026-12-16 15:41｜洪詩宸*
 
+央行宣布明起升息半碼 終結自2024年以來「連10凍」
+
 涉詐助理費近2千萬 北市資深議員汪志冰遭聲押
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305043%2Fconversions%2Fkd8rbZWSOQcjAuPu4TGmVf46nXDpP6iJcJONqfl7-cover_lg.webp&q=75" alt="北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）"></div><p align="center"><em>北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305043/conversions/kd8rbZWSOQcjAuPu4TGmVf46nXDpP6iJcJONqfl7-cover_lg.webp?w=800&ssl=1&quality=75" alt="北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）"></div><p align="center"><em>北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）</em></p>
 
 剛在此次選戰連任成功的國民黨台北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，昨（15）日遭檢調搜索約談。檢方在經過漏夜偵訊後，認定汪志冰與謝姓特助涉貪情節重大，且有串證滅證之虞，今（16）日凌晨向法院聲押兩人，汪志冰2名胞兄與其餘涉案者則分別以3至20萬元不等金額交保。
 
@@ -1964,9 +2014,11 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 *2026-12-16 08:32｜鍾建剛*
 
+央行宣布明起升息半碼 終結自2024年以來「連10凍」
+
 高為元續任清大校長再赴美覓職 調查：全校逾6成認校譽受損
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305040%2Fconversions%2Fm6I3PpHWjUTxBxufb6kE5hyDYUrjF4rUi37SjASl-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305040/conversions/m6I3PpHWjUTxBxufb6kE5hyDYUrjF4rUi37SjASl-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 清華大學校長高為元，在今（2026）年5月獲得續任校長後的第3天，就動身赴美、參加他校校長遴選，引發「騎驢找馬」爭議。一份針對全校教職員生的調查也在昨（15）日出爐，超過6成3的人認為，高為元這樣的舉動，對校譽造成傷害。
 
@@ -1984,7 +2036,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 多數歹徒會避免在犯罪時留下線索，更不要說被拍下影像，但是在暴力猖獗的墨西哥卻多次發生直播間謀殺案。這週又有一名網紅正在直播賣帽子的時候，被槍手在鏡頭前殺害。警方正在追查嫌犯是否跟黑幫有關。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305030%2Fconversions%2FZN6gVsvpK5LGDGZqltRmquYEaIeGj6P5kcspHJ4E-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305030/conversions/ZN6gVsvpK5LGDGZqltRmquYEaIeGj6P5kcspHJ4E-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 這是墨西哥網紅阿吉拉爾生前，為自家商店直播推銷棒球帽的最後身影，沒想到後來歹徒突然持槍闖入，他中了好幾槍倒下身亡，在他身旁有另一名男子也遭到波及受傷，
 
@@ -2003,6 +2055,8 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 ### 甘肅強震搜救工作結束 逾七千災民房屋倒塌暫安置
 
 *2026-12-15 21:00｜更新：2026-12-15 21:18｜徐家仁*
+
+央行宣布明起升息半碼 終結自2024年以來「連10凍」
 
 甘肅強震搜救工作結束 逾七千災民房屋倒塌暫安置
 
@@ -2038,7 +2092,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 從現金支付到近年的行動支付，現在各國有部分業者開始引進刷臉支付系統。日本有百貨公司和企業員工餐廳也正在計畫採用，但是多數民眾還是很不放心，擔憂自己的臉部資料會被盜用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305033%2Fconversions%2Fh5NQ8mwOJnpltPmuDXLsy73D41aZ07KFwi6oePP4-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305033/conversions/h5NQ8mwOJnpltPmuDXLsy73D41aZ07KFwi6oePP4-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 把臉靠近攝影機就出現綠色勾勾，代表支付成功，從頭到尾不需要錢包或手機，日本這家公司的員工餐廳，從今（2026）年開始進行刷臉試驗。
 
@@ -2245,25 +2299,3 @@ G20的第一場全體會議打破往例，全程現場直播，也將世界領�
 國教盟理事長王瀚陽說明，「由校長跟校長組成的成員來去決定，那這件事它沒有辦法夠客觀，在調查過程當中可以像性平一樣，找受過一定的專業訓練、符合認證的人來做調查。」
 
 校事會議在2020年上路，2024年修正過，今（2026）年二度修正，1月刪除匿名檢舉、案件分流等。教育部統計，檢舉案件進入校事會議從82%降至22%，10月讓屬於合理管教案件直接結案，減少不必要調查。這次教育部朝退場研議，就是希望改善不當檢舉、小案大辦及學校行政負擔等問題。
-
-
----
-### 事後避孕藥擬採雙軌制 明年Q1試辦藥師指示用藥
-
-*2026-12-15 20:17｜更新：2026-12-15 20:25｜張旻儒*
-
-事後避孕藥目前不能自行購買，必須先經醫師診療取得處方箋才能到藥局領藥。不過衛福部長石崇良今（15）日表示，事後避孕藥政策未來將比照日本朝「雙軌制」，也就是改為醫師處方與藥師指示用藥同時並行，預計明（2027）年第1季完成法制作業，並擇定部分藥局在全國進行試辦。對此醫藥界表示樂觀其成，認為可望改善過去私下販售，缺乏追蹤把關的亂象。
-
-女性若發生無防護性行為，又不想懷孕，應儘快就醫取得醫師處方，並在時效內服用事後避孕藥，就可降低懷孕機率。不過事後避孕藥政策未來將比照日本朝向「雙軌制」，也就是除了現行的醫師處方模式，還新增藥師指示用藥試辦管道。
-
-衛福部長石崇良說明，「開放由這個藥師指示用藥的試辦模式，所以未來在社區藥局裡面會去擇點試辦，採雙軌制運作。」
-
-台灣女人連線常務理事黃淑英表示，「計畫裡面勢必要求食用者在藥師前面吃藥，如果不是一個隱密的場所，她在那邊吃藥大家都在看，就會覺得很不舒服，這是隱私的部分。」
-
-衛福部表示，食藥署已與相關醫學會、婦女團體及專家多次開會討論，希望兼顧民眾取得藥物的便利性及用藥安全，未來參與試辦的社區藥局藥師需事前接受教育訓練，並符合作業流程，包括衛教、給藥及發生特定情形時，應主動安排轉診到配合的婦產科醫師等。對此醫藥界認為，藉此可望改善過去私下販售，缺乏追蹤把關的亂象。
-
-基層藥師協會理事長沈采穎認為，「表單一樣讓她填寫，譬如說你可能最近月經什麼時候來，然後你大概是事後多久了，這二個可能是比較重點。」
-
-台灣婦產科醫學會秘書長黃建霈指出，「你要找婦產科醫師，這裡面包括不正常出血的，或者是你如果肚子痛得很厲害，可能要先檢查一下有沒有其他問題，比如說已經子宮外孕了啊。」
-
-衛福部強調，最快明年第一季會完成法制作業，並選擇部分藥局在全國試辦；而藥師公會全聯會則呼籲衛福部，應完善配套措施，儘快明確公布試辦參與資格、執行方式及實施時程，避免政策再次延宕，讓女性在安全、專業、便利且保障隱私的環境下，及時取得事後避孕藥。

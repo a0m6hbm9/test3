@@ -1,3 +1,325 @@
+### 吉布提外海油轮起火 19人获救7名船员失踪
+
+*2026-12-17 18:40｜8world*
+
+摘要：一艘油轮16日在吉布提外海起火后沉没，船上26人中19人获救、7人失踪。
+
+英国海事贸易行动办公室称油轮遭不明抛射物击中；专家怀疑胡塞武装涉案，但吉布提政府说起火原因未定。
+
+涉事油轮悬挂多米尼克国旗，事发前已在吉布提港卸下石油货物，正驶往阿联酋富查伊拉。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_184043.png?w=1200&ssl=1&quality=75" alt="示意图。（图：法新社）"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+
+东非国家吉布提（Djibouti）当局表示，一艘油轮昨天（16日）在吉布提外海起火，船上26人当中，有19人获救，另外七名船员下落不明。
+
+英国海事贸易行动办公室（UKMTO）表示，油轮遭不明抛射物击中，严重受损并沉没。有海事安全专家怀疑，袭击可能是也门胡塞武装所为，但吉布提政府强调，起火原因仍未确定。
+
+《法新社》报道，涉事船只悬挂多米尼克国旗、运输油品和化学品。
+
+吉布提总统府发表声明表示，这艘油轮昨天上午已在吉布提港卸下全部石油货物，随后继续驶往阿拉伯联合酋长国的富查伊拉（Fujairah）。事故发生在距离吉布提海岸约30海里的海域。
+
+一艘途经的帆船救起19名船员，当局正继续搜寻其余七人。
+
+吉布提位于非洲之角，地处非洲与阿拉伯半岛交汇处，并同具有重要战略意义的曼德海峡（Bab el-Mandeb Strait）毗邻。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+標籤：吉布提、油轮、起火、获救、djibouti
+
+
+---
+### 特朗普否决公开爱泼斯坦档案法案 引发两党议员强烈不满
+
+*2026-12-17 18:29｜8world*
+
+摘要：特朗普在期限届满前否决要求进一步公开爱泼斯坦档案的法案，称其“违反宪法”。
+
+特朗普称法案不会提高透明度，反会伤害受害者和无辜证人；两党议员强烈不满。
+
+众议院17日上午9点将表决是否推翻否决；法案此前在众议院419票对4票通过，参议院一致通过。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_183447.png?w=1200&ssl=1&quality=75" alt="美国总统特朗普。（图：美联社）"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
+
+美国总统特朗普在要求进一步公开已故富豪爱泼斯坦（Jeffrey Epstein）相关档案的法案即将自动成为法律前数分钟，行使总统否决权，引发共和党和民主党议员强烈不满。
+
+《法新社》报道，特朗普在午夜期限届满前，否决了《爱泼斯坦档案透明法案II》，并形容有关法案“违反宪法”。
+
+特朗普通过白宫发表声明表示，这项立法不会进一步提高公众透明度，反而会伤害爱泼斯坦案的受害者和无辜证人。
+
+美国国会众议院已安排在美国东部时间今天（17日）上午9点，也就是新加坡时间今晚10点举行表决，寻求推翻特朗普的否决决定。
+
+有关法案早前在众议院以419票对4票获得通过，并在参议院获得一致通过。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+標籤：特朗普、爱泼斯坦、Donald Trump、Jeffrey Epstein、否决权
+
+
+---
+### 第三方服务供应商发生网安事故 罗敏申部分顾客个人资料或外泄
+
+*2026-12-17 17:48｜8world*
+
+摘要：百货公司罗敏申（Robinsons）负责会员奖励计划的第三方供应商Yotpo发生网络安全事故。部分顾客的个人资料可能泄露。
+
+罗敏申在今天（17日）通知顾客的电邮中指出，受影响的资料包括顾客姓名、电邮地址、手机号码，以及订单信息等。但顾客的支付及财务资料不受影响。
+
+罗敏申也提醒顾客对可疑信息保持警惕。个人资料保护委员会正就这次网安事件了解详情。网络安全局则已就补救措施方面提出建议。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/robinsons-jem.JPG?w=1200&ssl=1&quality=75" alt="裕廊东Jem的罗敏申百货将在8月底结束营业。"></div>
+
+裕廊东Jem的罗敏申百货将在8月底结束营业。
+
+百货公司罗敏申（Robinsons）负责会员奖励计划的一家第三方供应商，发生网络安全事故。部分顾客的个人资料，包括姓名、电邮地址、手机号码，以及订单信息等可能泄露。不过公司表示，顾客的支付以及财务资料没有受到影响。 罗敏申今天（17日）发电邮通知顾客，负责管理公司会员奖励计划的第三方服务供应商Yotpo，在本月11日通知公司指，可能遭到未经授权的访问涉及顾客资料，并在13日证实发生资料外泄事件。 根据评估以及目前掌握的信息，可能受影响的顾客资料包括全名、电邮地址、手机号码，以及订单和商品详情等。 罗敏申表示，公司和Yotpo都未储存顾客的付款或财务资料，因此这类资料不受影响。截至发出通知时，公司未发现顾客资料遭滥用的迹象。 罗敏申也指出，事件发生在Yotpo的系统内，公司的官方网站及内部系统并未受到影响。Yotpo则在发现事件后立即启动应急程序。 公司说：“Yotpo已经停用受影响的访问权限，并在整个系统中实施额外安全措施等。他们也在外部网络安全专家的协助下，控制住未经授权的访问活动，预计不会再发生进一步的未经授权访问。” 罗敏申提醒顾客，不法分子可能利用受影响的个人资料，冒充罗敏申、旗下R List会员奖励计划或其他机构行骗。 “这些诈骗手法可能包括发送与会员积分、奖励、促销优惠、送货或账户更新有关的虚假电邮或简讯，诱骗顾客点击恶意链接、透露个人或财务资料，或进行未经授权的付款。 公司呼吁顾客对于类似的可疑讯息保持警惕。 个人资料保护委员会（PDPC）回复《8视界新闻网》询问时表示，已知悉罗敏申海外服务供应商发生的资料外泄事件，并正联系相关方面，以了解更多详情。 新加坡网络安全局受询时也证实已知悉有关事件，并已向罗敏申提供补救措施方面的建议。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+
+---
+### 樟宜机场查获漏税香烟走私案增29% 12名外籍人士被判监
+
+*2026-12-17 17:42｜王钲扬*
+
+今年首三个季度，樟宜机场共查获6619起走私漏税香烟案，比去年同期增加29%。移民与关卡局和新加坡关税局加强执法合作，在今年2月到6月间侦破一系列有组织的漏税香烟走私案，12名外籍人士被捕后分别被判坐牢三到五个月，涉及逃缴的关税和消费税总额超过17万元。移民与关卡局和新加坡关税局今天（17日）发表联合文告说，今年2月，移民与关卡局人员在樟宜机场发现三名外籍旅客行为可疑，于是对他们展开进一步检查，结果在他们携带的物品中发现大量漏税香烟。三人随后被移交关税局调查。关税局将调查所得的情报同移民与关卡局的综合目标中心（Integrated Targeting Centre，简称ITC）共享，双方在今年3月锁定另一名涉嫌走私漏税香烟的入境旅客。这名旅客声称没有托运行李，但调查发现，一名同伙已领取两人的托运行李，并离开樟宜机场。两个机构通过持续调查和共享情报，在4月锁定更多涉嫌参与走私活动的旅客，并掌握相关作案手法。当局随后改进风险评估机制，在5月到6月间逮捕更多人，包括3月案件中的同伙。被捕的12人因触犯《关税法令》被控上法庭及判刑，服刑后都已被驱逐出境，并被禁止再次入境我国。涉案漏税香烟也被起获，涉及逃缴的关税和消费税总额达17万3829元。利用情报锁定高风险对象当局表示，这些执法成果彰显了移民与关卡局采取多层次边境安全措施的成效。综合目标中心利用预先取得的资料和数据分析，在旅客、车辆和货物抵境前进行风险评估，识别风险较高的对象，并在关卡展开更严格的检查。这让移民与关卡局能更有效地调配资源，侦测潜在的边境安全威胁。多个执法机构进驻中心 加强执法合作为进一步加强我国的边境安全，移民与关卡局安排多个执法机构进驻综合目标中心。这些机构在同一地点办公，有助于更及时地共享情报和协调执法行动，更有效地在关卡识别和拦截可能构成安全威胁的人员和货物。关税局今年也进驻中心，进一步加强两个机构打击漏税商品走私活动，以及侦查企图逃缴关税和消费税行为的能力。除了利用情报锁定高风险对象，移民与关卡局也依靠前线人员的警觉性和行李扫描，侦查未在抵境前风险评估中发现的走私活动。根据《关税法令》，买卖、运送、储存或持有漏税香烟等行为均属严重罪行。一旦罪成，违例者可被判罚款最高相当于逃缴关税和消费税总额的40倍，或坐牢最长六年，或两者兼施。移民与关卡局和关税局表示，将继续紧密合作，打击走私漏税香烟和其他违禁品的活动。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/changi.jpeg?w=1200&ssl=1&quality=75" alt="樟宜机场。（图：王钲扬）"></div><p align="center"><em>樟宜机场。（图：王钲扬）</em></p>
+
+今年首三个季度，樟宜机场共查获6619起走私漏税香烟案，比去年同期增加29%。
+
+移民与关卡局和新加坡关税局加强执法合作，在今年2月到6月间侦破一系列有组织的漏税香烟走私案，12名外籍人士被捕后分别被判坐牢三到五个月，涉及逃缴的关税和消费税总额超过17万元。
+
+移民与关卡局和新加坡关税局今天（17日）发表联合文告说，今年2月，移民与关卡局人员在樟宜机场发现三名外籍旅客行为可疑，于是对他们展开进一步检查，结果在他们携带的物品中发现大量漏税香烟。三人随后被移交关税局调查。
+
+关税局将调查所得的情报同移民与关卡局的综合目标中心（Integrated Targeting Centre，简称ITC）共享，双方在今年3月锁定另一名涉嫌走私漏税香烟的入境旅客。
+
+这名旅客声称没有托运行李，但调查发现，一名同伙已领取两人的托运行李，并离开樟宜机场。
+
+两个机构通过持续调查和共享情报，在4月锁定更多涉嫌参与走私活动的旅客，并掌握相关作案手法。
+
+当局随后改进风险评估机制，在5月到6月间逮捕更多人，包括3月案件中的同伙。
+
+被捕的12人因触犯《关税法令》被控上法庭及判刑，服刑后都已被驱逐出境，并被禁止再次入境我国。
+
+涉案漏税香烟也被起获，涉及逃缴的关税和消费税总额达17万3829元。
+
+当局表示，这些执法成果彰显了移民与关卡局采取多层次边境安全措施的成效。
+
+综合目标中心利用预先取得的资料和数据分析，在旅客、车辆和货物抵境前进行风险评估，识别风险较高的对象，并在关卡展开更严格的检查。
+
+这让移民与关卡局能更有效地调配资源，侦测潜在的边境安全威胁。
+
+为进一步加强我国的边境安全，移民与关卡局安排多个执法机构进驻综合目标中心。
+
+这些机构在同一地点办公，有助于更及时地共享情报和协调执法行动，更有效地在关卡识别和拦截可能构成安全威胁的人员和货物。
+
+关税局今年也进驻中心，进一步加强两个机构打击漏税商品走私活动，以及侦查企图逃缴关税和消费税行为的能力。
+
+除了利用情报锁定高风险对象，移民与关卡局也依靠前线人员的警觉性和行李扫描，侦查未在抵境前风险评估中发现的走私活动。
+
+根据《关税法令》，买卖、运送、储存或持有漏税香烟等行为均属严重罪行。一旦罪成，违例者可被判罚款最高相当于逃缴关税和消费税总额的40倍，或坐牢最长六年，或两者兼施。
+
+移民与关卡局和关税局表示，将继续紧密合作，打击走私漏税香烟和其他违禁品的活动。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+標籤：樟宜机场、走私漏税香烟、移民与关卡局、新加坡关税局
+
+
+---
+### 服役期间擅离职守赴乌参战 本地男子遭军事法庭判监三年半
+
+*2026-12-17 16:50｜8world*
+
+摘要：一名新加坡男子在服全职国民服役期间擅离职守，离境参与俄乌战争，支持乌克兰一方，被判三项罪名成立。
+
+政府强调，新加坡公民不应参与与我国无关的外国武装冲突，否则可能影响我国的国家利益及国家安全。
+
+参与或计划参与外国武装冲突的新加坡公民将受到法律严惩，涉及这类罪行的国民服役人员也将面对纪律处分。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="新加坡军事法庭。（图：国防部）"></div><p align="center"><em>新加坡军事法庭。（图：国防部）</em></p>
+
+一名新加坡男子在履行全职国民服役期间擅离职守，以个人身份参与俄乌战争。男子被判坐牢三年六个月。
+
+国防部和内政部今天（17日）发表联合文告说，涉案男子名为Liaw Wei Heng Donovan，他是以个人身份参与俄乌战争。
+
+他被判违反《新加坡武装部队法令》下的擅离职守罪，也因协助对与新加坡政府维持和平关系的国家发动战争，触犯《刑事法典》第125条文。
+
+根据《刑事法典》第125节条文，新加坡公民向与我国政府结盟或维持和平关系的国家发动战争、企图发动战争或教唆他人发动战争，即使有关行为发生在海外，也属违法。
+
+政府表示，无论出于什么原因或动机，或支持冲突中的哪一方，新加坡公民都不应参与与我国无关的外国武装冲突。
+
+政府说，新加坡公民参与这类战争，可能被误解为我国参与战争或选边站，从而影响我国的国家利益。参战者回国后，也可能对国家安全构成威胁。
+
+如果发现有新加坡公民在外国武装冲突中参战，甚至计划参战，当局都将依法严肃处理。
+
+涉及这类罪行的国民服役人员也将面对纪律处分，包括可能在军事法庭面对提控。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+標籤：国防部、MINDEF、内政部、Ministry of Home Affairs、俄乌战争、Russia、Ukraine
+
+
+---
+### 啤酒配送平台Drinkies.sg 约3.8万客户个资恐遭外泄
+
+*2026-12-17 16:33｜8world*
+
+摘要：本地啤酒线上订购及送货平台Drinkies.sg这个月4日发生网络安全事故。经营Drinkies.sg的亚太酿酒厂表示，一个与平台相关，存有个人资料的云端储存环境遭未经授权访问，部分资料被下载。
+
+亚太酿酒厂初步评估，约3万8000人可能会受到影响。可能遭外泄的个人资料包括客户部分身份证号码以及包含最后四位数字信用卡号码的交易记录等资料。公司已经直接联系了可能受影响的人士。
+
+亚太酿酒集团也表示，目前正在调查事件，查明对方是如何取得未经授权的访问权限，并且已采取额外的安全防护措施，加强系统监控。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/71238267_116314203105792_8540700707576086528_n.jpg?w=1200&ssl=1&quality=75" alt="本地啤酒线上订购及送货平台Drinkies.sg发生网络安全事故，初步估计约3万8000客户可能受到影响。(图：Facebook/Drinkies Singapore）"></div>
+
+本地啤酒线上订购及送货平台Drinkies.sg发生网络安全事故，初步估计约3万8000客户可能受到影响。(图：Facebook/Drinkies Singapore）
+
+本地啤酒线上订购及送货平台Drinkies.sg发生网络安全事故，云端储存系统被未经授权者侵入，并下载资料。公司估计，约3万8000客户可能受到影响。
+
+亚洲新闻台CNA报道，经营Drinkies.sg的亚太酿酒厂（ Asia Pacific Breweries Singapore，简称APBS）今天（17日）答复询问时表示，一个与平台相关的云端储存环境遭未经授权访问，部分资料被下载。
+
+亚太酿酒厂表示，受影响的云端储存环境存有个人资料，公司无法排除被下载的资料包含个人信息的可能性。
+
+亚太酿酒厂透露，公司在这个月4日通过内部警报发现这起事故，并已立即采取措施加强受影响系统的安全防护，防止进一步的未经授权访问。
+
+“根据我们的初步评估，约3万8000人可能会受到影响。不过，这并不意味着所有这些人的个人资料都遭下载。”
+
+这些可能遭外泄的个人资料包括姓名、部分身份证号码、电邮地址、电话号码、住址、出生日期、性别及会员编号，根据个别用户情况而定。
+
+其他受影响资料还包括交易记录，例如优惠券购买及兑换记录、订单、订阅记录、账单及收据等。 交易记录可能包含经过遮蔽，显示最后四位数字的信用卡号码。
+
+不过，亚太酿酒厂强调，受影响的云端储存环境未存有银行账户资料和Drinkies账户密码。
+
+亚太酿酒集团表示，已采取额外的安全防护措施，加强系统监控，以及向个人资料保护委员会（Personal Data Protection Commission）通报这起事件。
+
+个人资料保护委员会表示，当局已知悉这起资料外泄事故，并已联系公司，以获取更多信息。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_140848.png?w=1200&ssl=1&quality=75" alt="曾兄弟旅游集团发生资料外泄事件 约8万名顾客受影响"></div><p align="center"><em>曾兄弟旅游集团发生资料外泄事件 约8万名顾客受影响</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/music_retailer_swee_lee.png?w=1200&ssl=1&quality=75" alt="乐器零售商Swee Lee服务供应商数据外泄 顾客个资遭第三方下载"></div><p align="center"><em>乐器零售商Swee Lee服务供应商数据外泄 顾客个资遭第三方下载</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75" alt="樟宜机场发生网安事故 约170万乘客护照资料外泄"></div><p align="center"><em>樟宜机场发生网安事故 约170万乘客护照资料外泄</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+標籤：啤酒、网络安全事故、个人资料外泄、cybersecurity、Asia Pacific Breweries Singapore (APB)
+
+
+---
+### 荷兰警告AI助长网络攻击 每周逾500起资料外泄事件
+
+*2026-12-17 17:37｜8world*
+
+摘要：荷兰当局警告，AI助长的网络攻击导致资料外泄迅速增加，目前每周发现逾500起。
+
+荷兰数据保护局说，去年全年通报约2500起网络攻击，显示攻击速度和规模大幅上升。
+
+当局呼吁企业加强防御并制定应急计划；近期电信和零售业个案已影响客户资料、供应链和日常营运。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+
+荷兰当局警告，由人工智能助长的网络攻击，所引发的资料外泄事件正迅速增加，当地目前每星期发现超过500起相关事件。
+
+荷兰数据保护局（Dutch Data Protection Authority，AP）副主席费尔迪尔（Monique Verdier）表示，网络攻击正以前所未有的速度和规模发生。
+
+她指出，去年荷兰共通报大约2500起网络攻击事件，而目前每周就超过500起。
+
+荷兰数据保护局呼吁企业加强网络安全防御能力，并制定应急计划，以应对网络攻击可能造成的业务中断。
+
+荷兰电信运营商VodafoneZiggo星期三宣布，由于一家外部服务供应商遭到网络攻击，约15万名客户的姓名和电邮地址被窃取。
+
+当地今年最严重的资料外泄事件则发生在2月，电信公司Odido约600万人的个人资料遭泄露。
+
+荷兰大型零售集团Ahold Delhaize上个月也遭遇网络攻击，导致旗下广受欢迎的连锁超市Albert Heijn出现货架空置的情况。
+
+这起事件凸显网络攻击除了可能造成个人资料外泄，也可能影响企业的供应链、物流配送和日常营运。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+標籤：资料外泄、网络攻击、人工智能、data breach
+
+
+---
+### 菲律宾参议院投票通过副总统莎拉弹劾案
+
+*2026-12-17 17:22｜8world*
+
+菲律宾参议院投票通过副总统莎拉·杜特尔特的弹劾案。莎拉被指在担任副总统期间累积来源不明的财富。参议院今天经过多轮表决后，有14名参议员投票认定莎拉有罪，达到裁决的三分之二多数票门槛。这意味，被视为2028年总统热门人选的莎拉将被解除副总统职务，并将被禁止竞选公职。莎拉并未出席今天（17日）的弹劾程序。她否认有任何不当行为，并形容这场弹劾审讯是“政治迫害”。
+
+摘要：菲律宾参议院17日通过副总统莎拉·杜特尔特弹劾案，14名参议员认定她有罪，达到三分之二门槛。
+
+莎拉被指任内累积来源不明财富，将被解除副总统职务，并被禁止竞选公职。
+
+莎拉缺席弹劾程序，否认不当行为，称审讯是“政治迫害”。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾副总统莎拉出席弹劾案审讯，为自己辩护。（图：路透社）"></div>
+
+菲律宾副总统莎拉出席弹劾案审讯，为自己辩护。（图：路透社）
+
+菲律宾参议院投票通过副总统莎拉·杜特尔特的弹劾案。
+
+莎拉被指在担任副总统期间累积来源不明的财富。参议院今天经过多轮表决后，有14名参议员投票认定莎拉有罪，达到裁决的三分之二多数票门槛。
+
+这意味，被视为2028年总统热门人选的莎拉将被解除副总统职务，并将被禁止竞选公职。
+
+莎拉并未出席今天（17日）的弹劾程序。她否认有任何不当行为，并形容这场弹劾审讯是“政治迫害”。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+標籤：弹劾案、菲律宾副总统莎拉、impeachment
+
+
+---
 ### 罗厘与脚踏车相撞致骑士昏迷送院 罗厘司机涉疏忽驾驶致人重伤被捕
 
 *2026-12-17 16:55｜8world*
@@ -89,6 +411,8 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 目前，武汉儿童医院的专科护理团队也通过远程指导，为当地医护人员提供技术支援，持续跟进男婴的康复情况。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -212,9 +536,9 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 標籤：防弹少年团、BTS、演唱会
 
@@ -296,11 +620,151 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：防弹少年团、巡回演唱会、BTS、concert
+
+
+---
+### 涉毒驾拒绝调查还撞伤警员 26岁男子明天被控上法庭
+
+*2026-12-17 14:07｜8world*
+
+摘要：一名26岁男子因涉嫌危险驾驶导致他人受伤，以及触犯其他多项涉及交通和毒品相关的罪行被警方逮捕，将在明天（18日）被控上法庭。
+
+警方发文告表示，星期三（16日）晚上追截涉未经授权使用车辆时，涉案男子拒绝停车接受检查，还撞伤两名警察，导致他们受伤。
+
+涉案男子因危险驾驶导致他人受伤，同时在被吊销驾驶资格期间开车、在毒品影响下驾驶，以及触犯毒品相关罪行而被捕。另外还有一名38岁的女乘客也因涉毒被捕。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/spf_photo_man_arrested_17122026.png?w=1200&ssl=1&quality=75" alt="事发现场。(图:新加坡警察部队)"></div><p align="center"><em>事发现场。(图:新加坡警察部队)</em></p>
+
+一名26岁男子因涉嫌危险驾驶导致他人受伤，以及触犯其他多项涉及交通和毒品相关的罪行被警方逮捕，将在明天（18日）被控上法庭。 警方今天（17日）发文告表示，12月16日星期三晚上7点15分左右，三名交通警察在跟进一起未经授权使用车辆的案件时，在机场路朝麦波申方向、靠近后港3道的交界处发现涉案汽车。 警员立即展开追截，并示意男司机靠边停车接受检查。但男司机没有遵从指示，反而突然转向，切入其中一名警员所骑摩托车的行驶路线，导致一名警员在罗弄阿苏和后港11街的交界处摔倒。这名25岁的男警员受伤后被送院。 另外两名警员则继续追捕。其中一名警员在一名没有执勤的中央肃毒局执法人员协助下，截住一名在汽车转入后港3道前下车的女乘客。这名38岁的女乘客，随后因涉嫌触犯毒品相关罪行被捕。 涉事男司机最终在后港3道第247座组屋的停车场入口处停下车子。一名交警在涉事汽车后方停下摩托车后，男司机竟然倒车撞向警员的摩托车。 所幸警员及时在碰撞发生前下车，并在两名公众的协助下制伏男司机。这名24岁的男警员随后也被送往医院。 涉案的26岁男司机因危险驾驶导致他人受伤，同时在被吊销驾驶资格期间开车、在毒品影响下驾驶，以及触犯毒品相关罪行而被捕。 警方也在车内发现疑似受管制毒品和吸毒用具。 此外，法院也因为这名男子早前缺席聆讯，发出逮捕令。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+標籤：新加坡警察部队、危险驾驶、SPF、Hougang
+
+
+---
+### 【N水准放榜】男生克服学业与运动挑战 女生发挥领导才能回馈社会
+
+*2026-12-17 15:18｜曾琬瑜*
+
+摘要：今年的N水准会考成绩今天（17日）放榜，近1万3000名考生领取成绩单。一名考生克服身体和学习上的挑战，在篮球场上取得佳绩，另一名考生则发掘领导潜能，积极回馈社会。
+
+16岁的江益恩患有发展性协调障碍和读写障碍，在教练、老师和队友的鼓励下逐渐建立信心，并同队友在全国校际篮球赛中夺得分区冠军和全国亚军。
+
+另一名考生黄诗惠担任学生理事会主席，带领逾百名学生领袖策划校园和社区活动，也参与粮食分发及豹猫保育工作，今年获得总统志愿服务与慈善奖的肯定。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/image_-_2026-12-17t151729.398.jpeg?w=1200&ssl=1&quality=75" alt="裕廊中学的江益恩和云锦中学的黄诗惠，在中学生涯中分别在体育和社区服务方面取得亮眼表现。（图：曾琬瑜）"></div>
+
+裕廊中学的江益恩和云锦中学的黄诗惠，在中学生涯中分别在体育和社区服务方面取得亮眼表现。（图：曾琬瑜）
+
+今年的N水准会考成绩今天（17日）放榜，近1万3000名考生领取成绩单。一名考生克服身体和学习上的挑战，在篮球场上取得佳绩，另一名考生则发掘领导潜能，积极回馈社会。 16岁的江益恩在小学时被诊断患有发展性协调障碍和读写障碍，动作协调和书写能力受到影响，从小三到小五接受职能治疗。 热爱篮球的他升上裕廊中学后加入校队，起初难以应付训练带来的体能和心理挑战。 在教练、老师和队友的鼓励下，他逐渐建立信心，并同队友在全国校际篮球赛中夺得分区冠军和全国亚军。
+
+就读普通学术源流的江益恩，在学业上也不断挑战自己，从中一起以快捷源流水平修读英文，中三起也以这个水平修读化学和生物。 为了兼顾学业和篮球训练，即使训练后感到疲倦，他每晚仍坚持抽出至少一个小时温习功课。 他希望未来朝运动科学领域发展，帮助运动员康复和提升运动表现。
+
+另一名来自云锦中学的考生黄诗惠，这次考取四科全A的佳绩。在老师的鼓励下走出舒适圈，成为学生理事会主席，带领超过100名学生领袖策划校园和社区活动。 她除了推动课后体育活动，也组织义工为有需要的家庭分发粮食，每次惠及约100户家庭。 她说： “最重要的是，我明白了领导者不只是安排别人做事，更重要的是为大家服务。” 黄诗惠也参与本地濒危动物豹猫的保育工作，到樟宜沿岸森林协助维护自动感应相机。 积极回馈社会的她，今年获得总统志愿服务与慈善奖的肯定。 她已通过提前招生计划，获得工艺教育学院商业行政课程的学额，希望未来能在公共部门工作。 她说：“帮助别人不一定需要做什么大事，有时候，只要愿意付出时间和关心，就能为别人带来温暖。”
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+標籤：N水准、N Levels、会考、裕廊中学、云锦中学
+
+
+---
+### 兀兰路车祸涉及巴士与轿车 38岁男性轿车司机协助调查
+
+*2026-12-17 14:59｜8world*
+
+摘要：有网民在Facebook群组分享视频，指克兰芝地铁站附近发生交通意外。一辆白色轿车从侧面撞上一辆160号巴士。轿车的车头部分明显受损，几乎变形。
+
+警方受询时表示，今天（17日）早上7点35分左右接获通报，指事故发生在兀兰路往武吉知马路上段方向的路段。车祸涉及一辆轿车和一辆新捷运巴士。
+
+民防部队则表示，事故不需要民防部队人员介入，提供协助。一名38岁的男性轿车司机目前正协助警方调查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/Untitled%20Design.jpg?w=1200&ssl=1&quality=75" alt="一辆巴士与一辆白色轿车在兀兰路发生碰撞。（图：Facebook/柔新关卡Both Checkpoint 分享站）"></div>
+
+一辆巴士与一辆白色轿车在兀兰路发生碰撞。（图：Facebook/柔新关卡Both Checkpoint 分享站）
+
+兀兰路一带今天（17日）早上发生交通意外，涉及一辆新捷运巴士和一辆轿车。38岁的轿车司机正协助警方调查。 网民在Facebook群组“柔新关卡Both Checkpoint分享站”上传的现场视频显示，一辆白色轿车从侧面撞上一辆160号巴士。轿车的车头部分明显受损，几乎变形。车子的前引擎盖几乎脱落，并掉落在路面上。 网民也表示，这起交通意外发生在克兰芝地铁站附近。 警方答复《8视界新闻网》询问时表示，今早7点35分左右接获通报，指事故发生在兀兰路往武吉知马路上段方向的路段。 车祸涉及一辆轿车和一辆巴士。一名38岁的男性轿车司机目前正协助调查。警方调查仍在进行中。 民防部队受询时也证实接获通报，但表示事故不需要民防部队人员介入，提供协助。 《8视界新闻网》已经向负责运营160号巴士的新捷运发出询问，以了解更多信息。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+標籤：新加坡、Singapore、兀兰、交通事故
+
+
+---
+### 剑桥N水准会考成绩放榜 近77%普通学术源流考生符合升中五资格
+
+*2026-12-17 14:52｜8world*
+
+摘要：今年的剑桥N水准会考成绩今天（17日）放榜，76.7%的普通学术源流学校考生符合升上中五的资格。
+
+教育部和新加坡考试与评鉴局发表联合文告说，今年共有8541名普通学术源流考生和4401名普通工艺源流考生参加N水准会考。
+
+配合全面科目编班制的落实，明年起，剑桥N水准和O水准会考将由新加坡－剑桥中学教育证书考试（SEC）取代。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/18/1766058026-image.jpg?w=1200&ssl=1&quality=75" alt="剑桥N水准会考成绩放榜。（档案图）"></div><p align="center"><em>剑桥N水准会考成绩放榜。（档案图）</em></p>
+
+今年的剑桥N水准会考成绩今天（17日）放榜，76.7%的普通学术源流学校考生符合升上中五的资格。
+
+其中，8488名普通学术源流考生(99.4%)至少有一门科目考获五级或更好的成绩；4306名普通工艺源流考生(97.8%)则至少有一门科目考获D级或更好的成绩。 今年共有58.6%的普通学术源流考生报考O水准科目。学校将综合考量学生的N水准会考成绩和校内O水准预考成绩，评估他们是否符合升上中五或其他升学途径的资格。 今年是最后一年举行剑桥N水准和O水准会考。配合全面科目编班制的落实，明年起，这些考试将由新加坡－剑桥中学教育证书考试（SEC）取代。
+
+普通学术源流考生如果在英文、数学和其他三门成绩最好的科目中，取得总积分19分或以下，并符合相关课程的入学条件，就可申请理工学院直接入学计划（DPP）。这意味着学生能通过工艺教育学院修读为期两年的高级国家工教局证书（Higher Nitec）课程，然后进入理工学院。他们无需参加O水准考试。
+
+在理工学院直接入学计划下，学生只要顺利完成工艺教育学院的课程，并达到最低平均积分(GPA)，就能获得相关理工学院文凭课程的学额。
+
+工艺教育学院将在2027学年提供约1200个相关学额，即日起接受申请。
+
+至于上述五门科目总积分不超过12分，并符合相关入学条件的普通学术源流考生，可申请修读为期一年的理工学院预科班（PFP）。学生上了预科班后，就可选择所属群组的专业文凭课程。
+
+五所理工学院明年将提供约2400个学额，并在明年1月O水准会考成绩放榜当天开放申请。
+
+有意申请预科班的学生，须在明年1月4日先回到中学报到，并继续上课至1月29日。
+
+至于普通工艺源流的考生，则可以到工艺教育学院修读为期三年的高级国家工教局证书课程。 教育部鼓励考生探索不同的升学和就业途径，并根据自己的兴趣和能力作出选择。有需要的考生也可向学校老师或教育与职业辅导员寻求建议。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+
+標籤：nlevel、N Levels、剑桥N水准会考
 
 
 ---
@@ -346,51 +810,13 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：柔佛、johor、乱丢垃圾、履行、社区服务
-
-
----
-### 澳洲超市伍尔沃斯遭网络攻击 部分货架料持续缺货几天
-
-*2026-12-17 16:23｜8world*
-
-摘要：澳洲超市巨头伍尔沃斯遭大规模网络攻击，部分货架未来几天料继续缺货。
-
-黑客取得存有1400万份顾客资料的数据库访问权限；网上购物服务预计至少到明年才恢复。
-
-当局吁民众勿囤积；伍尔沃斯改由农场直送部分食品，警方正调查是否涉及犯罪集团使用AI工具。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/screenshot_2026-12-04_160559.png?w=1200&ssl=1&quality=75" alt="澳大利亚连锁超市巨头伍尔沃斯集团。（图：路透社）"></div>
-
-澳大利亚连锁超市巨头伍尔沃斯集团。（图：路透社）
-
-澳大利亚连锁超级市场巨头 伍尔沃斯（Woolworths）遭大规模网络攻击 ，部分货架预计未来几天仍会缺货。当局呼吁民众不要囤积食品。
-
-较早前，黑客入侵伍尔沃斯的系统，取得存有1400万份顾客资料的数据库访问权限，公司随后暂停网上服务。这可能是澳洲历来规模最大的资料外泄事件之一。
-
-《法新社》报道，澳洲网络安全部长伯克（Tony Burke）表示，超市供应链目前面对压力，如果消费者购买超出实际需要的食品，可能进一步影响其他人的日常生活。
-
-伍尔沃斯的执行总裁表示，未来几天，部分货架可能继续缺货。公司必须全面检查和修复技术系统，确保安全后才能恢复服务。
-
-为了缓解供应问题，公司正安排牛奶、鸡蛋、家禽等直接从农场运往分店，绕过受影响的自动化配送中心，同时调整各州和地区之间的货物运输路线。
-
-随着圣诞节临近，澳洲农民也面对大量水果无法及时出售的问题。
-
-澳洲警方正调查这起网络攻击事件，并追查是否有犯罪集团使用人工智能工具犯案。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-標籤：伍尔沃斯、Woolworths、网络攻击、缺货
 
 
 ---
@@ -424,67 +850,13 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：印尼国会、死囚、处决
-
-
----
-### 涉毒驾拒绝调查还撞伤警员 26岁男子明天被控上法庭
-
-*2026-12-17 14:07｜8world*
-
-摘要：一名26岁男子因涉嫌危险驾驶导致他人受伤，以及触犯其他多项涉及交通和毒品相关的罪行被警方逮捕，将在明天（18日）被控上法庭。
-
-警方发文告表示，星期三（16日）晚上追截涉未经授权使用车辆时，涉案男子拒绝停车接受检查，还撞伤两名警察，导致他们受伤。
-
-涉案男子因危险驾驶导致他人受伤，同时在被吊销驾驶资格期间开车、在毒品影响下驾驶，以及触犯毒品相关罪行而被捕。另外还有一名38岁的女乘客也因涉毒被捕。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/spf_photo_man_arrested_17122026.png?w=1200&ssl=1&quality=75" alt="事发现场。(图:新加坡警察部队)"></div><p align="center"><em>事发现场。(图:新加坡警察部队)</em></p>
-
-一名26岁男子因涉嫌危险驾驶导致他人受伤，以及触犯其他多项涉及交通和毒品相关的罪行被警方逮捕，将在明天（18日）被控上法庭。 警方今天（17日）发文告表示，12月16日星期三晚上7点15分左右，三名交通警察在跟进一起未经授权使用车辆的案件时，在机场路朝麦波申方向、靠近后港3道的交界处发现涉案汽车。 警员立即展开追截，并示意男司机靠边停车接受检查。但男司机没有遵从指示，反而突然转向，切入其中一名警员所骑摩托车的行驶路线，导致一名警员在罗弄阿苏和后港11街的交界处摔倒。这名25岁的男警员受伤后被送院。 另外两名警员则继续追捕。其中一名警员在一名没有执勤的中央肃毒局执法人员协助下，截住一名在汽车转入后港3道前下车的女乘客。这名38岁的女乘客，随后因涉嫌触犯毒品相关罪行被捕。 涉事男司机最终在后港3道第247座组屋的停车场入口处停下车子。一名交警在涉事汽车后方停下摩托车后，男司机竟然倒车撞向警员的摩托车。 所幸警员及时在碰撞发生前下车，并在两名公众的协助下制伏男司机。这名24岁的男警员随后也被送往医院。 涉案的26岁男司机因危险驾驶导致他人受伤，同时在被吊销驾驶资格期间开车、在毒品影响下驾驶，以及触犯毒品相关罪行而被捕。 警方也在车内发现疑似受管制毒品和吸毒用具。 此外，法院也因为这名男子早前缺席聆讯，发出逮捕令。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-標籤：新加坡警察部队、危险驾驶、SPF、Hougang
-
-
----
-### 【N水准放榜】男生克服学业与运动挑战 女生发挥领导才能回馈社会
-
-*2026-12-17 15:18｜曾琬瑜*
-
-摘要：今年的N水准会考成绩今天（17日）放榜，近1万3000名考生领取成绩单。一名考生克服身体和学习上的挑战，在篮球场上取得佳绩，另一名考生则发掘领导潜能，积极回馈社会。
-
-16岁的江益恩患有发展性协调障碍和读写障碍，在教练、老师和队友的鼓励下逐渐建立信心，并同队友在全国校际篮球赛中夺得分区冠军和全国亚军。
-
-另一名考生黄诗惠担任学生理事会主席，带领逾百名学生领袖策划校园和社区活动，也参与粮食分发及豹猫保育工作，今年获得总统志愿服务与慈善奖的肯定。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/image_-_2026-12-17t151729.398.jpeg?w=1200&ssl=1&quality=75" alt="裕廊中学的江益恩和云锦中学的黄诗惠，在中学生涯中分别在体育和社区服务方面取得亮眼表现。（图：曾琬瑜）"></div>
-
-裕廊中学的江益恩和云锦中学的黄诗惠，在中学生涯中分别在体育和社区服务方面取得亮眼表现。（图：曾琬瑜）
-
-今年的N水准会考成绩今天（17日）放榜，近1万3000名考生领取成绩单。一名考生克服身体和学习上的挑战，在篮球场上取得佳绩，另一名考生则发掘领导潜能，积极回馈社会。 16岁的江益恩在小学时被诊断患有发展性协调障碍和读写障碍，动作协调和书写能力受到影响，从小三到小五接受职能治疗。 热爱篮球的他升上裕廊中学后加入校队，起初难以应付训练带来的体能和心理挑战。 在教练、老师和队友的鼓励下，他逐渐建立信心，并同队友在全国校际篮球赛中夺得分区冠军和全国亚军。
-
-就读普通学术源流的江益恩，在学业上也不断挑战自己，从中一起以快捷源流水平修读英文，中三起也以这个水平修读化学和生物。 为了兼顾学业和篮球训练，即使训练后感到疲倦，他每晚仍坚持抽出至少一个小时温习功课。 他希望未来朝运动科学领域发展，帮助运动员康复和提升运动表现。
-
-另一名来自云锦中学的考生黄诗惠，这次考取四科全A的佳绩。在老师的鼓励下走出舒适圈，成为学生理事会主席，带领超过100名学生领袖策划校园和社区活动。 她除了推动课后体育活动，也组织义工为有需要的家庭分发粮食，每次惠及约100户家庭。 她说： “最重要的是，我明白了领导者不只是安排别人做事，更重要的是为大家服务。” 黄诗惠也参与本地濒危动物豹猫的保育工作，到樟宜沿岸森林协助维护自动感应相机。 积极回馈社会的她，今年获得总统志愿服务与慈善奖的肯定。 她已通过提前招生计划，获得工艺教育学院商业行政课程的学额，希望未来能在公共部门工作。 她说：“帮助别人不一定需要做什么大事，有时候，只要愿意付出时间和关心，就能为别人带来温暖。”
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-標籤：N水准、N Levels、会考、裕廊中学、云锦中学
 
 
 ---
@@ -516,241 +888,13 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：马国大道、highway、圣诞节、农历新年、开斋节、折扣
-
-
----
-### 兀兰路车祸涉及巴士与轿车 38岁男性轿车司机协助调查
-
-*2026-12-17 14:59｜8world*
-
-摘要：有网民在Facebook群组分享视频，指克兰芝地铁站附近发生交通意外。一辆白色轿车从侧面撞上一辆160号巴士。轿车的车头部分明显受损，几乎变形。
-
-警方受询时表示，今天（17日）早上7点35分左右接获通报，指事故发生在兀兰路往武吉知马路上段方向的路段。车祸涉及一辆轿车和一辆新捷运巴士。
-
-民防部队则表示，事故不需要民防部队人员介入，提供协助。一名38岁的男性轿车司机目前正协助警方调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/Untitled%20Design.jpg?w=1200&ssl=1&quality=75" alt="一辆巴士与一辆白色轿车在兀兰路发生碰撞。（图：Facebook/柔新关卡Both Checkpoint 分享站）"></div>
-
-一辆巴士与一辆白色轿车在兀兰路发生碰撞。（图：Facebook/柔新关卡Both Checkpoint 分享站）
-
-兀兰路一带今天（17日）早上发生交通意外，涉及一辆新捷运巴士和一辆轿车。38岁的轿车司机正协助警方调查。 网民在Facebook群组“柔新关卡Both Checkpoint分享站”上传的现场视频显示，一辆白色轿车从侧面撞上一辆160号巴士。轿车的车头部分明显受损，几乎变形。车子的前引擎盖几乎脱落，并掉落在路面上。 网民也表示，这起交通意外发生在克兰芝地铁站附近。 警方答复《8视界新闻网》询问时表示，今早7点35分左右接获通报，指事故发生在兀兰路往武吉知马路上段方向的路段。 车祸涉及一辆轿车和一辆巴士。一名38岁的男性轿车司机目前正协助调查。警方调查仍在进行中。 民防部队受询时也证实接获通报，但表示事故不需要民防部队人员介入，提供协助。 《8视界新闻网》已经向负责运营160号巴士的新捷运发出询问，以了解更多信息。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-標籤：新加坡、Singapore、兀兰、交通事故
-
-
----
-### 剑桥N水准会考成绩放榜 近77%普通学术源流考生符合升中五资格
-
-*2026-12-17 14:52｜8world*
-
-摘要：今年的剑桥N水准会考成绩今天（17日）放榜，76.7%的普通学术源流学校考生符合升上中五的资格。
-
-教育部和新加坡考试与评鉴局发表联合文告说，今年共有8541名普通学术源流考生和4401名普通工艺源流考生参加N水准会考。
-
-配合全面科目编班制的落实，明年起，剑桥N水准和O水准会考将由新加坡－剑桥中学教育证书考试（SEC）取代。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/18/1766058026-image.jpg?w=1200&ssl=1&quality=75" alt="剑桥N水准会考成绩放榜。（档案图）"></div><p align="center"><em>剑桥N水准会考成绩放榜。（档案图）</em></p>
-
-今年的剑桥N水准会考成绩今天（17日）放榜，76.7%的普通学术源流学校考生符合升上中五的资格。
-
-其中，8488名普通学术源流考生(99.4%)至少有一门科目考获五级或更好的成绩；4306名普通工艺源流考生(97.8%)则至少有一门科目考获D级或更好的成绩。 今年共有58.6%的普通学术源流考生报考O水准科目。学校将综合考量学生的N水准会考成绩和校内O水准预考成绩，评估他们是否符合升上中五或其他升学途径的资格。 今年是最后一年举行剑桥N水准和O水准会考。配合全面科目编班制的落实，明年起，这些考试将由新加坡－剑桥中学教育证书考试（SEC）取代。
-
-普通学术源流考生如果在英文、数学和其他三门成绩最好的科目中，取得总积分19分或以下，并符合相关课程的入学条件，就可申请理工学院直接入学计划（DPP）。这意味着学生能通过工艺教育学院修读为期两年的高级国家工教局证书（Higher Nitec）课程，然后进入理工学院。他们无需参加O水准考试。
-
-在理工学院直接入学计划下，学生只要顺利完成工艺教育学院的课程，并达到最低平均积分(GPA)，就能获得相关理工学院文凭课程的学额。
-
-工艺教育学院将在2027学年提供约1200个相关学额，即日起接受申请。
-
-至于上述五门科目总积分不超过12分，并符合相关入学条件的普通学术源流考生，可申请修读为期一年的理工学院预科班（PFP）。学生上了预科班后，就可选择所属群组的专业文凭课程。
-
-五所理工学院明年将提供约2400个学额，并在明年1月O水准会考成绩放榜当天开放申请。
-
-有意申请预科班的学生，须在明年1月4日先回到中学报到，并继续上课至1月29日。
-
-至于普通工艺源流的考生，则可以到工艺教育学院修读为期三年的高级国家工教局证书课程。 教育部鼓励考生探索不同的升学和就业途径，并根据自己的兴趣和能力作出选择。有需要的考生也可向学校老师或教育与职业辅导员寻求建议。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-標籤：nlevel、N Levels、剑桥N水准会考
-
-
----
-### 泛岛快速公路发生连环车祸 36岁轿车司机送院并助查
-
-*2026-12-17 13:50｜8world*
-
-摘要：泛岛快速公路（PIE）昨天（16日）下午发生连环车祸，涉及一辆轿车、一辆罗厘以及一辆自卸卡车（tipper truck）。
-
-一名36岁的男性轿车司机在意识清醒的状态下，被送往陈笃生医院。
-
-这名司机目前也在协助警方调查。调查工作仍在进行中。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_143958.png?w=1200&ssl=1&quality=75" alt="泛岛快速公路发生连环车祸，涉及一辆轿车、一辆罗厘以及一辆自卸卡车。（图：Facebook/SGRV FRONT MAN）"></div>
-
-泛岛快速公路发生连环车祸，涉及一辆轿车、一辆罗厘以及一辆自卸卡车。（图：Facebook/SGRV FRONT MAN）
-
-泛岛快速公路（PIE）发生连环车祸，涉及一辆轿车、一辆罗厘以及一辆自卸卡车（tipper truck）。36岁的轿车司机送院，并协助警方调查。
-
-据SGRV FRONT MAN页面的Facebook帖文称，一辆轿车先后与罗厘和自卸卡车发生碰撞，随后横穿多条车道，撞上分界堤，最后停在第三条车道上。
-
-照片显示，一辆黑色轿车在撞上分界堤旁的树木后倾斜，并卡在路旁。
-
-民防部队答复《8视界新闻网》询问时表示，昨天（16日）下午1点25分左右接获通报，指泛岛快速公路往樟宜机场方向、靠近武吉知马快速公路出口的路段发生交通事故。
-
-警方受询时也证实接到通报，并表示一名36岁的男性轿车司机在意识清醒的状态下被送往医院。
-
-男子目前正协助调查，警方调查仍在进行中。
-
-Pan Island Expressway
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-標籤：泛岛快速公路、Pan Island Expressway、交通事故、traffic accident
-
-
----
-### 星展黄金代币掀投资热潮 入场前你须知道什么？
-
-*2026-12-17 12:58｜8world*
-
-摘要：星展银行推出代币化实体黄金服务，首三天交易额逾1000万元。
-
-每枚代币由1克存放在新加坡专属金库的实体黄金支持，投资者可从1克起买，之后以0.01克增持。
-
-分析师指出，代币化降低黄金投资门槛、免除自行保管，但区块链不代表风险更低，仍须关注托管、核实有足够实体黄金支持和权益安排。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/31/istock-538177056.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-星展银行这个月初推出代币化实体黄金（tokenised physical gold）交易服务，市场反应超出预期，推出首三天的交易额就突破1000万新元。 分析师指出，黄金代币化有助于降低投资门槛，为投资者提供更多选择，但采用区块链技术并不意味着投资风险更低。 星展银行本月8日推出实体黄金代币，成为首家向散户提供这类投资服务的银行。每枚代币都有一克实体黄金作为支持，黄金存放在星展位于新加坡的专属金库。 投资者可通过星展银行手机应用程序购买黄金代币，最低购买量为一克，之后可以0.01克为单位增持。 星展集团投资产品与咨询主管James Tan透露，这项服务推出首三天就有数千笔交易，交易总额超过1000万元，反应超出预期。他说每笔购买交易平均涉及约13克黄金，相等于大约2000元。散户占交易量超过九成，一半投资者为千禧世代和Z世代。
-
-世界黄金协会亚太区（中国除外）及全球央行事务主管Fan Shaokai指出，投资代币化实体黄金，本质上仍是投资实体黄金，不同之处在于，黄金的所有权是通过区块链上的数码代币来体现，而非传统的持有证明、账户记录，或直接持有金条或金币等方式。 Fan Shaokai说，这种投资方式让投资者能够购买存放在专属金库内的实体黄金，无需亲自处理、运输或保管黄金，同时享有更数码化的资产持有体验。 不过他补充说，尽管区块链技术有助于提高透明度和效率，但投资者不应认为采用区块链技术的产品本身就更加安全。 他说：“与其他黄金投资方式一样，投资者仍须考虑几个关键因素，包括实体黄金是否真实存在、黄金如何储存、托管安排是否稳妥、监管框架，以及投资者对底层资产享有的权利。” 按照银行的安排，这些黄金代币都被存在Ethereum blockchain（以太坊区块链）的共享数码钱包。 华侨银行财富咨询主管Chez Anbu指出，区块链技术有助于提高交易记录的可追溯性，也使记录更难被篡改。 不过，区块链追踪的是黄金代币，而非金库内的实体黄金。投资者仍须了解黄金由谁保管、如何核实代币有足够的实体黄金作为支持，以及投资者享有哪些权益。 Chez Anbu指出，代币化实体黄金的实际吸引力并不在于更高的安全性，而在于投资者可以小额购买黄金，同时无需自行保管。 另外，尽管投资者可能已熟悉黄金交易所挂牌基金（黄金ETF）或纸黄金等其他黄金投资工具，但专家强调，不同的黄金产品可满足不同的投资需求。 辉立Nova(Phillip Nova)市场研究主管 Priyanka Sachdeva指出，投资黄金ETF意味着投资者持有可能以实物黄金为资产的基金或信托单位，而黄金期货和永续合约则让投资者参与黄金价格涨跌带来的投资机会。 “代币化让实物黄金更容易分割，降低投资门槛，也让数码交易更加便利，同时保留投资者对实物黄金的所有权。” 她说，最大的优势在于投资者无须一次投入大笔资金，就能灵活地逐步累积实物黄金。投资者可以在数月甚至数年内逐步增加黄金持有量，同时无须自行处理黄金的保管事宜。 星展银行正着手让客户能够以每公斤为单位，将黄金代币兑换成实物金条，更多详情将在日后公布。 以推出时每克160新元的价格计算，一公斤金条相当于16万新元的投资额。 专家也指出，黄金代币能够吸引那些想要从实体黄金中得到更多保障、但又可以享有数码交易和灵活投资体验的投资者。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-標籤：黄金代币、星展银行、黄金投资、tokenised physical gold
-
-
----
-### YouTrip服务一度出现故障 有用户申诉付款六次被拒
-
-*2026-12-17 13:31｜8world*
-
-摘要：支持多种货币的电子钱包YouTrip的部分服务今天（17日）一度出现故障，影响用户充值、付款和提款等交易，有用户申诉付款至少六次被拒。
-
-YouTrip证实部分服务出现异常并致歉，截至今天下午1点11分，官方服务状态网页显示所有服务已恢复正常运作。
-
-YouTrip今年10月19日也曾因第三方供应商的系统出现技术问题而发生大规模故障，一度有多达19项服务受到影响。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/03/21/20230321_ls_multi-currency-cards-youtrip-1.png?w=1200&ssl=1&quality=75"></div>
-
-支持多种货币的电子钱包YouTrip的部分服务今天（17日）一度出现故障，影响用户充值、付款和提款等交易。
-
-一名用户今天上午11点42分在YouTrip的Facebook页面留言，指自己无论使用实体卡或电子钱包付款，都无法完成交易，至少六次付款被拒。
-
-另一名用户也在十分钟后留言，询问付款服务何时恢复，并申诉无法付款，影响了一整天的行程。
-
-YouTrip回复用户留言时证实，部分服务出现异常，用户通过绑定的银行卡充值、刷卡付款（包括使用Apple Pay和Google Pay）以及通过自动提款机提款时，都可能间歇性遇到问题。
-
-此外，应用程序内的交易记录也可能无法正确显示。
-
-YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决问题，以尽快恢复正常服务。
-
-记者今天下午1点11分查看YouTrip的官方服务状态网页时发现，所有服务均显示正常运作。
-
-《8视界新闻网》早前报道 ，YouTrip也曾在今年10月19日发生大规模故障，一度有多达19项服务受到影响，包括充值、换汇和付款等。公司当时表示，故障是第三方供应商的系统出现技术问题所致。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/19/untitled_design_2.jpg?w=1200&ssl=1&quality=75" alt="YouTrip多数服务恢复正常 部分用户付款仍可能受影响"></div><p align="center"><em>YouTrip多数服务恢复正常 部分用户付款仍可能受影响</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/19/untitled_design_1.jpg?w=1200&ssl=1&quality=75" alt="YouTrip大规模故障 充值换汇及付款功能受影响"></div><p align="center"><em>YouTrip大规模故障 充值换汇及付款功能受影响</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-標籤：YouTrip、电子钱包、服务故障
-
-
----
-### 地铁可靠度11月回升 东西线可靠度最高
-
-*2026-12-17 14:20｜8world*
-
-摘要：本地11月份的地铁可靠度小幅回升，整体地铁网络平均每行驶315万公里，才发生一起超过五分钟的延误事故，连续第八个月维持在200万公里以上。
-
-东西线、东北线、环线以及汤申-东海岸线的可靠度有所提升，其中东西线自2024年年中以来首次突破500万公里；滨海市区线保持稳定，南北线则下滑。
-
-本地上个月没有发生超过30分钟的列车延误事故。交通部长萧振祥表示，当局正努力提升地铁可靠度，也希望在服务偶尔中断时，能够获得乘客的理解。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/29/istock-1341796360.jpg?w=1200&ssl=1&quality=75" alt="地铁和巴士等公共交通工具。（图：iStock）"></div>
-
-地铁和巴士等公共交通工具。（图：iStock）
-
-陆路交通管理局的最新数据显示，本地11月份的地铁可靠度小幅回升。整体地铁网络平均每行驶315万公里，才发生一起超过五分钟的延误事故。
-
-陆路交通管理局今天（17日）发布最新的地铁可靠度报告。数据显示，地铁平均故障间隔公里数（Mean Kilometres Between Failure，简称MKBF）已经连续第八个月维持在200万公里以上，也是连续第三个月超过300万公里。
-
-平均故障间隔公里数指的是列车平均行驶多少公里后，发生一次服务延误超过五分钟的事故。数值越高，代表系统越可靠。
-
-在本地六条地铁线中，东西线、东北线、环线以及汤申-东海岸线的平均故障间隔公里数（MKBF）增加。其中，东西线自2024年年中以来，首次突破500万公里。
-
-另外，本地上个月没有发生超过30分钟的列车延误事故。
-
-数据也显示整体列车运行达成率（Train Service Delivery）上个月微跌，达99.89%。
-
-列车准点率（Train Punctuality）的整体表现下滑，上个月达99.57%。
-
-交通部长萧振祥在Instagram发文表示，当局知道地铁的可靠度对乘客来说非常重要，也正努力提升可靠度。
-
-“但我们也希望在服务偶尔中断时，能够获得乘客的理解。列车是由许多相互运作的部件组成的复杂系统，难免会有部件发生故障，导致服务延误。”
-
-随着今年即将结束，萧振祥也不忘感谢默默付出的公共交通工作人员，感谢他们日以继夜地工作，确保地铁和巴士服务顺畅运作，让我国拥有令国人引以为傲的公共交通系统。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-標籤：地铁、地铁可靠度、mrt、公共交通、地铁延误
 
 
 ---
@@ -768,13 +912,15 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华为全国公共服务改革大会主持开幕。（图：星报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_141507.png%3Fitok%3DSg_rzxlp&q=75" alt="安华为全国公共服务改革大会主持开幕。（图：星报）"></div>
 
 安华为全国公共服务改革大会主持开幕。（图：星报）
 
 马来西亚首相安华证实，近日确实有人企图通过所谓“戳穿屋顶”（Tebuk Atap）的方式推翻政府，但有关行动因未获得多数支持而失败。《星洲日报》报道，安华今天（17日）为全国公共服务改革大会主持开幕时指出，政府仍拥有人民赋予的委托，也还有约一年的任期，他不解为何有人企图在这个时候推翻政府。安华说，几天前再次有人企图通过“戳穿屋顶”的方式推翻政府，所幸有关政党内的大多数人都不认同这项行动。他也质疑，有关人士究竟是不认同政府推行的政策，认为政府未能充分落实施政议程，还是单纯为了争夺政权。安华说：“我们已经辛勤工作，历经各种曲折，究竟为何要推翻政府？”他指出，有关人士至今未交代企图推翻政府的原因。他强调，现任政府仍拥有人民赋予的委托，可继续推行施政议程及国家改革工作。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -798,7 +944,7 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/sabah.jpg?w=1200&ssl=1&quality=75" alt="洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsabah.jpg%3Fitok%3DRQ1Ef6NS&q=75" alt="洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）"></div>
 
 洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）
 
@@ -828,13 +974,15 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 大卫乌丁今天中午被押往沙亚南法庭，警方申请延扣他六天至本月22日，以协助调查
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_194934.png?w=1200&ssl=1&quality=75" alt="马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方"></div><p align="center"><em>马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_194934.png%3Fitok%3DMIdD4S1x&q=75" alt="马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方"></div><p align="center"><em>马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/whatsapp-image-2026-12-07-at-15.23.33-1.jpeg?w=1200&ssl=1&quality=75" alt="涉空军运毒案主脑印尼落网 料近期移交马国警方"></div><p align="center"><em>涉空军运毒案主脑印尼落网 料近期移交马国警方</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fwhatsapp-image-2026-12-07-at-15.23.33-1.jpeg%3Fitok%3DOM_Oo3AZ&q=75" alt="涉空军运毒案主脑印尼落网 料近期移交马国警方"></div><p align="center"><em>涉空军运毒案主脑印尼落网 料近期移交马国警方</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/32ad0c64-277f-46c8-991b-adcc46496379.png?w=1200&ssl=1&quality=75" alt="涉空军运毒案主脑印尼落网 安华：将引渡回国"></div><p align="center"><em>涉空军运毒案主脑印尼落网 安华：将引渡回国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F32ad0c64-277f-46c8-991b-adcc46496379.png%3Fitok%3D2Cr50I68&q=75" alt="涉空军运毒案主脑印尼落网 安华：将引渡回国"></div><p align="center"><em>涉空军运毒案主脑印尼落网 安华：将引渡回国</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -874,6 +1022,8 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -898,7 +1048,7 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_123613.png?w=1200&ssl=1&quality=75" alt="印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_123613.png%3Fitok%3D9CtFbSQN&q=75" alt="印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）"></div>
 
 印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）
 
@@ -915,6 +1065,8 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 亨妮强调，印尼驻外大使馆随时准备协助任何希望离开俄罗斯军队回国的公民。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -938,7 +1090,7 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/grab.jpg?w=1200&ssl=1&quality=75" alt="泰国曼谷一名GrabFood送餐员申诉，因身穿制服在商场美食阁用餐，被要求脱下外套。（图：The Thaiger）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fgrab.jpg%3Fitok%3D5CfuUsZj&q=75" alt="泰国曼谷一名GrabFood送餐员申诉，因身穿制服在商场美食阁用餐，被要求脱下外套。（图：The Thaiger）"></div>
 
 泰国曼谷一名GrabFood送餐员申诉，因身穿制服在商场美食阁用餐，被要求脱下外套。（图：The Thaiger）
 
@@ -968,6 +1120,8 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -990,7 +1144,7 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/unname_1.jpg?w=1200&ssl=1&quality=75" alt="11月峇厘岛水灾时，游客骑摩托车涉水而过。（图：Antara）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Funname_1.jpg%3Fitok%3DPrVLKZEC&q=75" alt="11月峇厘岛水灾时，游客骑摩托车涉水而过。（图：Antara）"></div>
 
 11月峇厘岛水灾时，游客骑摩托车涉水而过。（图：Antara）
 
@@ -1005,6 +1159,8 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 当局也鼓励连锁酒店和旅游景点业者取得防灾准备认证，并在人流密集地区配置自身的应急人员和设备。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -1028,7 +1184,7 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/ig.jpg?w=1200&ssl=1&quality=75" alt="马来西亚网红兼YouTuber西西歪（CCY）再次拍摄视频公开道歉。（图：CCY INSTAGRAM）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fig.jpg%3Fitok%3D60xBpBy0&q=75" alt="马来西亚网红兼YouTuber西西歪（CCY）再次拍摄视频公开道歉。（图：CCY INSTAGRAM）"></div>
 
 马来西亚网红兼YouTuber西西歪（CCY）再次拍摄视频公开道歉。（图：CCY INSTAGRAM）
 
@@ -1054,13 +1210,15 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 不过，也有网民留言给予鼓励，认同他促进各族相互理解和包容的初衷，认为重要的是勇于认错，并从中吸取教训。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/screenshot_2026-12-03_202750.png?w=1200&ssl=1&quality=75" alt="【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？"></div><p align="center"><em>【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2Fscreenshot_2026-12-03_202750.png%3Fitok%3D5u02AiWJ&q=75" alt="【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？"></div><p align="center"><em>【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/screenshot_2026-12-09_092402.png?w=1200&ssl=1&quality=75" alt="揭发SPM泄题女考生受访后再遭谩骂 制作团队下架视频道歉"></div><p align="center"><em>揭发SPM泄题女考生受访后再遭谩骂 制作团队下架视频道歉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fscreenshot_2026-12-09_092402.png%3Fitok%3Dpbajak8_&q=75" alt="揭发SPM泄题女考生受访后再遭谩骂 制作团队下架视频道歉"></div><p align="center"><em>揭发SPM泄题女考生受访后再遭谩骂 制作团队下架视频道歉</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/image_4.png?w=1200&ssl=1&quality=75" alt="马国SPM试卷外泄案 涉案教师面控后放声痛哭"></div><p align="center"><em>马国SPM试卷外泄案 涉案教师面控后放声痛哭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fimage_4.png%3Fitok%3D33cUjgtT&q=75" alt="马国SPM试卷外泄案 涉案教师面控后放声痛哭"></div><p align="center"><em>马国SPM试卷外泄案 涉案教师面控后放声痛哭</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -1084,7 +1242,7 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612scam.jpg?w=1200&ssl=1&quality=75" alt="11名中国人到马国追讨逾千万新元损失。（图：中国报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612scam.jpg%3Fitok%3DrU3Gdhe1&q=75" alt="11名中国人到马国追讨逾千万新元损失。（图：中国报）"></div>
 
 11名中国人到马国追讨逾千万新元损失。（图：中国报）
 
@@ -1120,6 +1278,8 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -1128,45 +1288,47 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 
 ---
-### 安华暗示团结政府仍获国家元首支持
+### 澳洲超市伍尔沃斯遭网络攻击 部分货架料持续缺货几天
 
-*2026-12-16 22:04｜8world*
+*2026-12-17 16:23｜8world*
 
-摘要：马国首相安华暗示，团结政府仍获国家元首苏丹依布拉欣支持。
+摘要：澳洲超市巨头伍尔沃斯遭大规模网络攻击，部分货架未来几天料继续缺货。
 
-安华说，国家元首谕令他继续维护国家稳定、推动经济增长，并加强国防与安全。
+黑客取得存有1400万份顾客资料的数据库访问权限；网上购物服务预计至少到明年才恢复。
 
-最新民调显示，安华执政满意度从8月的50%升至56%；巫统否认讨论撤回支持。
+当局吁民众勿囤积；伍尔沃斯改由农场直送部分食品，警方正调查是否涉及犯罪集团使用AI工具。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/930415787_1525037166390085_1224294550265225019_n.jpg?w=1200&ssl=1&quality=75" alt="安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2Fscreenshot_2026-12-04_160559.png%3Fitok%3D-KubUuM_&q=75" alt="澳大利亚连锁超市巨头伍尔沃斯集团。（图：路透社）"></div>
 
-安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）
+澳大利亚连锁超市巨头伍尔沃斯集团。（图：路透社）
 
-在马来西亚砂拉越州选举刚落幕，坊间盛传国民阵线最大成员党巫统可能联手砂拉越政党联盟推翻现有政府之际，首相安华暗示，他所领导的团结政府依然获得国家元首苏丹依布拉欣的支持。
+澳大利亚连锁超级市场巨头 伍尔沃斯（Woolworths）遭大规模网络攻击 ，部分货架预计未来几天仍会缺货。当局呼吁民众不要囤积食品。
 
-安华今天下午5点20分在社交网站Facebook贴文说，他今天前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣，禀报涉及国家利益的近期发展。
+较早前，黑客入侵伍尔沃斯的系统，取得存有1400万份顾客资料的数据库访问权限，公司随后暂停网上服务。这可能是澳洲历来规模最大的资料外泄事件之一。
 
-安华说，国家元首谕令他和团队继续肩负重任，维护国家稳定、推动经济增长，并加强国防与国家安全。
+《法新社》报道，澳洲网络安全部长伯克（Tony Burke）表示，超市供应链目前面对压力，如果消费者购买超出实际需要的食品，可能进一步影响其他人的日常生活。
 
-另一方面，默迪卡民意调查中心的最新民调显示，安华的执政满意度从今年8月的50%，上升6个百分点，到56%，远高于其他政党领袖。
+伍尔沃斯的执行总裁表示，未来几天，部分货架可能继续缺货。公司必须全面检查和修复技术系统，确保安全后才能恢复服务。
 
-巫统昨晚（15日）召开最高理事会会议，引发外界高度关注与揣测。
+为了缓解供应问题，公司正安排牛奶、鸡蛋、家禽等直接从农场运往分店，绕过受影响的自动化配送中心，同时调整各州和地区之间的货物运输路线。
 
-巫统总秘书阿斯拉夫会后发文告澄清，昨晚的会议只属于每月例行会议。
+随着圣诞节临近，澳洲农民也面对大量水果无法及时出售的问题。
 
-巫统最高理事莫哈末沙卡（Mohd Sharkar Shamsudin）也澄清，会议并没有讨论撤回对团结政府的支持。
+澳洲警方正调查这起网络攻击事件，并追查是否有犯罪集团使用人工智能工具犯案。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
-標籤：安华、Anwar Ibrahim、苏丹依布拉欣、国家元首
+標籤：伍尔沃斯、Woolworths、网络攻击、缺货
 
 
 ---
@@ -1184,13 +1346,15 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/canva_63.png?w=1200&ssl=1&quality=75" alt="韩国总统李在明在出席二十国集团（G20）峰会期间，收到意大利总理梅洛尼女儿的亲笔信。（图：韩联社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fcanva_63.png%3Fitok%3DJ1Q4VmCJ&q=75" alt="韩国总统李在明在出席二十国集团（G20）峰会期间，收到意大利总理梅洛尼女儿的亲笔信。（图：韩联社）"></div>
 
 韩国总统李在明在出席二十国集团（G20）峰会期间，收到意大利总理梅洛尼女儿的亲笔信。（图：韩联社）
 
 韩国总统李在明在出席二十国集团（G20）峰会期间，收到意大利总理梅洛尼女儿的亲笔信。身为韩流音乐（K-pop）粉丝的她，特地用韩文写信，表达自己对韩国的喜爱。 韩联社报道，李在明星期二（15日）在社交媒体平台X分享这封亲笔信的照片。 照片显示，信上除了画有相信是李在明、其夫人金惠景和梅洛尼的人物画像，还有韩国和意大利的国旗。 梅洛尼的女儿吉内芙拉（Ginevra Giambruno）在信中用韩文写道：“亲爱的李在明和金惠景，你们好。我叫吉内芙拉，我很喜欢你们的国家。” 李在明透露，这封信是由梅洛尼亲手转交给他的。两国领导人目前都在美国迈阿密出席G20峰会。 他在帖文中写道：“就像韩国喜爱意大利一样，意大利也喜爱韩国。” 吉内芙拉向来喜爱韩国流行音乐。今年1月，她随母亲访问韩国时，还带着韩国女团BLACKPINK的应援棒。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -1232,6 +1396,8 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -1266,6 +1432,8 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -1295,6 +1463,8 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 韩国韩亚航空完成最后一趟航班，为38年的独立营运历史画下句点。韩亚航空今天（17日）正式并入大韩航空，韩国长达数十年的两家全服务航空公司并立格局也宣告结束。 综合韩联社和《朝鲜商业日报》报道，韩亚航空（Asiana Airlines）最后一趟航班OZ1073从日本东京成田机场起飞，于韩国当地时间昨天（16日）晚上10点33分左右降落在仁川国际机场。 韩亚航空于1990年1月开通首条定期国际航线，目的地正是东京成田机场。时隔近37年，韩亚航空也以从成田机场飞返韩国的航班，结束独立营运。 机长通过机上广播向乘客致谢。 他说：“过去38年来，我们与韩亚航空结下了美好而珍贵的情谊。从明天起，我们将在大韩航空延续这份情谊。衷心感谢大家多年来的喜爱与支持。” 根据全球航班追踪网站Flightradar24的数据，OZ1073也是当天最多人追踪的航班。 韩亚航空的两个工会昨天也在首尔金浦国际机场举行告别仪式。 昨晚10点45分左右，工会代表在机场国际航班抵境大厅，向执飞东京羽田机场至金浦机场OZ1035航班的机组人员献上花束，以表达谢意。 韩亚航空于1988年开始营运，当时仅有两架客机，后来逐步发展成为一家大型国际航空公司，航线覆盖23个国家的60座城市。 不过，韩亚航空在冠病疫情期间陷入财务困境，最终于2024年12月被竞争对手大韩航空收购。 随着两家航空公司正式整合，韩亚航空的名称将从机场航班资讯显示屏上消失，客机标志性的多彩涂装也将逐步走入历史。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -1352,6 +1522,8 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -1385,6 +1557,8 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 Pablo Hernández de Cos
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -1422,117 +1596,13 @@ Taiwan Semiconductor Manufacturing Co (TSMC)
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：台积电、扩大投资、美国
-
-
----
-### 东京住所惊现遭肢解男婴遗体 尼泊尔籍生母疑涉案
-
-*2026-12-17 09:36｜8world*
-
-摘要：东京北区一间民宅16日发现一具遭肢解男婴遗体，遗体装在袋内并以毛毯包裹。
-
-一名20多岁尼泊尔籍女子疑为男婴生母，供称15日产子，并暗示可能涉及毁损遗体。
-
-东京警方正把案件列为涉嫌毁损尸体调查；女子今年较早前持学生签证赴日，与其他尼泊尔籍人士合住。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/canva_62.png?w=1200&ssl=1&quality=75" alt="日本东京一间民宅惊现一具遭肢解的男婴遗体，一名20多岁的尼泊尔籍女子疑为男婴的生母，并可能涉及案件。（图：共同社）"></div>
-
-日本东京一间民宅惊现一具遭肢解的男婴遗体，一名20多岁的尼泊尔籍女子疑为男婴的生母，并可能涉及案件。（图：共同社）
-
-日本东京一间民宅惊现一具遭肢解的男婴遗体，一名20多岁的尼泊尔籍女子疑为男婴的生母，并可能涉及案件。 日本共同社报道，东京警方昨天（16日）中午12点05分左右接获紧急求助电话，有人用外语要求派遣救护车到东京北区一间民宅。事发民宅位于住宅区，距离JR赤羽站约450米。 警方到场后，在一个袋子内发现一具用毛毯包裹、已遭肢解的男婴遗体。 警方透露，这名尼泊尔籍女子供称，她于星期二（15日）产下男婴，并在接受警方问话时，暗示自己可能涉及毁损男婴遗体。 这名女子今年较早时持学生签证赴日，与其他尼泊尔籍人士合住在一栋双层民宅。 屋主透露，他今年3月开始出租这栋民宅，目前至少有十名尼泊尔籍男女居住在那里。一楼的房间供单身女性居住，二楼则供已婚夫妇居住。 屋主说，他昨天上午曾到民宅打扫公共区域，当时并未发现任何异样。 警方正将这起事件列为涉嫌毁损尸体的案件展开调查。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-標籤：日本、Japan、肢解、婴儿、尼泊尔
-
-
----
-### 法国拟最快明年4月 禁止未满15岁者使用社媒
-
-*2026-12-17 09:04｜8world*
-
-法国计划最快从明年4月起，禁止15岁以下的孩童使用社交媒体。法国政府今天（17日）将在内阁会议上，提呈有关法案草案。预计，国民议会将在下个月18日那个星期，展开辩论，之后提交参议院审议。这是法国政府第二度尝试推进社媒禁令法案，并希望能在总统马克龙明年5月任期届满前，落实有关措施。国会早前通过的旧版法案在今年8月中旬，遭宪法委员会推翻，理由是其中部分条款对受影响人士的言论自由构成不必要的侵犯。新版法案不再全面禁止所有社交媒体平台，而是针对那些被认定拥有让年轻人容易上瘾的功能的平台。这些功能包括自动播放视频、无限滚动浏览、与未经用户事先批准的账号互动、推荐用户尚未关注的其他账号等。只要平台具备其中一项功能，就会受到禁令约束。TikTok、Instagram、Facebook等主要社媒平台都将受到影响，但网络百科全书和教育平台不受限制。
-
-摘要：法国计划最快明年4月起，禁止15岁以下孩童使用部分社交媒体。
-
-政府17日提呈新版法案，国民议会预计下月18日那周辩论，再交参议院审议。
-
-新版禁令针对具成瘾功能的平台，TikTok、Instagram、Facebook等受影响；网络百科和教育平台不受限。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-法国计划最快从明年4月起，禁止15岁以下的孩童使用社交媒体。
-
-法国政府今天（17日）将在内阁会议上，提呈有关法案草案。预计，国民议会将在下个月18日那个星期，展开辩论，之后提交参议院审议。
-
-这是法国政府第二度尝试推进社媒禁令法案，并希望能在总统马克龙明年5月任期届满前，落实有关措施。
-
-国会早前通过的旧版法案在今年8月中旬，遭宪法委员会推翻，理由是其中部分条款对受影响人士的言论自由构成不必要的侵犯。
-
-新版法案不再全面禁止所有社交媒体平台，而是针对那些被认定拥有让年轻人容易上瘾的功能的平台。
-
-这些功能包括自动播放视频、无限滚动浏览、与未经用户事先批准的账号互动、推荐用户尚未关注的其他账号等。只要平台具备其中一项功能，就会受到禁令约束。
-
-TikTok、Instagram、Facebook等主要社媒平台都将受到影响，但网络百科全书和教育平台不受限制。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-標籤：社交媒体、social media、儿童、禁止、法国
-
-
----
-### 以军炮弹偏离击中联合国设备 四名维和人员死亡
-
-*2026-12-17 08:40｜8world*
-
-摘要：以色列军方炮弹在叙利亚南部偏离目标，击中联合国哨所，造成至少四名尼泊尔籍维和人员死亡、数人受伤。
-
-死者属部署在以色列占领的戈兰高原缓冲区的联合国脱离接触观察员部队。
-
-叙利亚谴责以军违反国际法并促撤出缓冲区；以军称事件属意外，已下令彻查并协助伤者撤离救治。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_084213.png?w=1200&ssl=1&quality=75" alt="当局将伤者送往医院。（图：法新社）"></div><p align="center"><em>当局将伤者送往医院。（图：法新社）</em></p>
-
-以色列军方在叙利亚南部发射的炮弹偏离预定目标，击中联合国哨所，造成至少四名尼泊尔籍维和人员死亡，数人受伤。
-
-负责维和事务的联合国副秘书长拉克鲁瓦（Jean-Pierre Lacroix）说，死者是部署在以色列占领的戈兰高原（Golan Heights）的缓冲区的联合国脱离接触观察员部队（UN Disengagement Observer Force）成员。
-
-叙利亚外交部强烈谴责以军公然违反国际法，危及联合国人员的安全，呼吁以军撤出缓冲区。
-
-以军形容，这是“意外袭击”事件，并对此表示遗憾。总理艾森科特（Gadi Eisenkot）已下令彻查事件。外长拉皮德（Yair Lapid）也致电尼泊尔外长，向死者家属表达慰问。
-
-以色列驻联合国大使达农（Danny Danon）说，以方正同联合国人员合作，协助撤离和救治伤者。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-標籤：炮弹、死亡、peacemaker、以色列、叙利亚
 
 
 ---
@@ -1570,6 +1640,8 @@ TikTok、Instagram、Facebook等主要社媒平台都将受到影响，但网络
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -1601,6 +1673,8 @@ TikTok、Instagram、Facebook等主要社媒平台都将受到影响，但网络
 外交部另外三名发言人是：新闻司司长毛宁，以及副司长林剑和郭嘉昆。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -1688,6 +1762,8 @@ TikTok、Instagram、Facebook等主要社媒平台都将受到影响，但网络
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -1731,6 +1807,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 检方今天以涉嫌违反《两岸人民关系条例》为由，起诉两名台湾籍总经理叶力维和徐向纬，以及商线科技、先科技和乔富三家公司，同时通缉李婷等四人。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -1778,6 +1856,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -1813,6 +1893,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 张德熙也建议政府兴建大型黄金储存设施，让更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -1868,6 +1950,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -1908,6 +1992,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -1945,6 +2031,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 法官随后判处三人终身监禁。三人也承认阻止合法埋葬尸体罪，分别被判监禁三年九个月到七年。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -1994,6 +2082,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -2038,6 +2128,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -2079,6 +2171,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 international oil price
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -2122,6 +2216,8 @@ international oil price
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -2151,6 +2247,8 @@ international oil price
 交易员说，半导体类股走强，以及美国总统特朗普向中国国家主席习近平表示，美国愿意对华出口更多晶片，带动科技股上涨，支持股市回升。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -2191,6 +2289,8 @@ international oil price
 ，新元兑令吉本月再次走高，一度创下逾一年来的新高。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -2236,6 +2336,8 @@ international oil price
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -2269,6 +2371,8 @@ international oil price
 有分析师认为，黄仁勋继续担任英伟达首席执行官的可能性正日益降低。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -2306,6 +2410,8 @@ international oil price
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -2337,6 +2443,8 @@ international oil price
 此外，云端服务供应商甲骨文（Oracle）的收入预测超越预期，促使公司股价猛涨将近10%，未能带动受挫科技股的买盘，加上市场对人工智能投资回报的广泛担忧依然存在，使股市面对下行压力。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -2374,6 +2482,8 @@ Producer Price Index
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -2405,6 +2515,8 @@ Producer Price Index
 交易员说，晶片和人工智能相关类股上星期遭遇抛售后，仍面临下行压力；市场对人工智能投资热潮的担忧，以及联邦储备局加息的预期，也使市场处于守势，影响了股市的表现。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -2460,6 +2572,8 @@ Producer Price Index
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -2494,6 +2608,8 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -2518,6 +2634,8 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -2538,6 +2656,8 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -2557,6 +2677,8 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -2580,6 +2702,8 @@ English Premier League
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -2599,6 +2723,8 @@ English Premier League
 西班牙甲组足球联赛消息：马德里竞技队遭巴伦西亚以2比2逼和。拉科鲁尼亚以1比1，踢和毕尔巴鄂。皇家社会以2比0，击败赫塔费。皇家马德里队以5比0，轻取奥萨苏纳。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -2620,6 +2746,8 @@ English Premier League
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -2639,6 +2767,8 @@ English Premier League
 德国甲组足球联赛消息：拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。美因茨以1比4，惨败给弗赖堡。不来梅以0比3，输给莱沃库森。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -2662,6 +2792,8 @@ English Premier League
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -2683,6 +2815,8 @@ English Premier League
 English Premier League
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -2730,6 +2864,8 @@ English Premier League
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -2759,6 +2895,8 @@ English Premier League
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
@@ -2794,6 +2932,8 @@ English Premier League
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
@@ -2815,12 +2955,6 @@ English Premier League
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
 
 （综合讯） 曾参演多部本地电视剧的李博翔，近日卷入感情风波，遭爆背着歌手女友王欣晨偷吃成人展模特儿，更被爆料指， 以不雅视频威胁前女友 对外宣称两人已经分手，引发热议。昨天（16日）晚上，双方先后发表声明，证实已结束长达5年的恋情，并否认涉及恐吓及胁迫。李博翔也透露，未来工作重心将长期放在新加坡，暂时没有回台湾发展的打算。
 
@@ -2854,11 +2988,13 @@ English Premier League
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang.jpg%3Fitok%3DWgPTRSE4&q=75" alt="曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍"></div><p align="center"><em>曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -2889,12 +3025,6 @@ English Premier League
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
 
 （综合讯）52岁香港男星刘恺威自2018年与中国大陆女星 杨幂 离婚后，感情生活一直备受关注。早前他大方认爱小20岁的模特儿兼艺人黎纪君，女方昨天（16日）在恋情曝光后首度出席公开活动，大方分享恋爱细节。她透露两人交往未满3个月，却几乎天天见面，不仅已经见过男方父母，也曾与刘恺威的女儿打招呼，更甜赞对方是“110分好男友”！
 
@@ -2928,11 +3058,13 @@ English Premier League
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F08%2F20260408_ent_yang-mi-hawick-lau_01.jpg%3Fitok%3DJ4t9P_2P&q=75" alt="刘恺威、李晓峰惊传分手，与杨幂昔日婚姻再成焦点"></div><p align="center"><em>刘恺威、李晓峰惊传分手，与杨幂昔日婚姻再成焦点</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -2964,12 +3096,6 @@ MC梦近年接连卷入金钱纠纷、海外赌博疑云及名誉毁损争议，
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
-
 （综合讯）47岁韩国饶舌歌手MC梦（MC Mong，本名申东泫）宣布结婚！他昨天（16日）透过IG亲自向粉丝分享喜讯，透露即将与圈外女友步入婚姻，并感性感谢对方在自己经历艰难时期时，给予莫大的安慰与力量。两人预计于2027年1月在首尔一家酒店举行非公开婚礼，仅邀请双方亲友出席。
 
 MC梦昨天发文，开头便直接宣布：“大家好，梦要结婚了。”
@@ -2990,11 +3116,13 @@ MC梦1998年以团体People Crew成员身份出道，之后转为个人歌手，
 
 如今MC梦迎来人生喜讯，除了即将步入婚姻，他也预计于明年1月23日及24日在首尔延世大学新村校区大讲堂举行个人演唱会《恶魔的才能》（暂译）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -3028,14 +3156,6 @@ Dominic McLaughlin、Arabella Stanton和Alastair Stout分别饰演“Harry Potte
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="（图：HBO Max）"></div><p align="center"><em>（图：HBO Max）</em></p>
-
 “麻瓜们”，准备好一起重返魔法世界了吗？
 
 HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣诞节全球首播，全新一代魔法“铁三角”也正式亮相。最新曝光的预告片中，3名小演员互动自然又有默契，让不少网友对新版剧集充满期待。
@@ -3062,9 +3182,13 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F31%2F20250531_ent_harrypotter.jpg%3Fitok%3Dwergqyoy&q=75" alt="“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！"></div><p align="center"><em>“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -3098,13 +3222,7 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sy.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
 （图：Blue Sky Events、ORBA、Mandi Wildlife Group、A Christmas Story）
 
@@ -3418,9 +3536,13 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ls_dior-beauty-jeanette-aw-chantalle-ng-carrie-wong_0.jpg%3Fitok%3DbRHGfqHa&q=75" alt="Dior在滨海湾金沙打造本地最甜圣诞树！欧萱、黄思恬、黄暄婷抢先来打卡"></div><p align="center"><em>Dior在滨海湾金沙打造本地最甜圣诞树！欧萱、黄思恬、黄暄婷抢先来打卡</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -3452,12 +3574,6 @@ Russo兄弟透露，“Avengers: Doomsday”部分重要桥段已保密多年，
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_therussobrothers.jpg%3Fitok%3DGhRbYh-Q&q=75" alt="（图：The Russo Brothers IG）"></div>
 
 （图：The Russo Brothers IG）
@@ -3488,11 +3604,13 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2F20261030_ent_patrick-stewart.jpeg%3Fitok%3DgTk4x767&q=75" alt="永别了“X教授”！ 英国演员Patrick Stewart病逝，“Avengers: Doomsday”成遗作"></div><p align="center"><em>永别了“X教授”！ 英国演员Patrick Stewart病逝，“Avengers: Doomsday”成遗作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -3507,6 +3625,212 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：Avengers: Doomsday、The Russo Brothers、Anthony Russo、Joe Russo
+
+
+---
+### 边佑锡遭网络恶意攻击！经纪公司喊告，态度强硬绝不和解
+
+*2026-12-17 18:43｜vibes by 8world*
+
+摘要：边佑锡凭“Lovely Runner”走红后，持续遭网络恶意攻击，包括不实消息、诽谤、侮辱与性骚扰。
+
+所属经纪公司12月17日公布，部分涉嫌发布恶意帖文的网友已被移送检察机关，相关刑事程序正在进行。
+
+公司自2024年11月起持续搜证并提告，今年1月与7月也追加法律行动，强调绝不和解、绝不宽恕。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_byeon-woo-seok_01.jpg?w=1200&ssl=1&quality=75"></div>
+
+（综合讯） 韩国男星边佑锡2024年凭韩剧“Lovely Runner”（《背着善宰跑》）爆红，人气急升的同时，却也频频遭到网络酸民散布不实消息及恶意攻击。所属经纪公司BARO Entertainment今天（17日）公开最新法律行动进展，透露部分涉嫌发布恶意帖文的网友已被移送检察机关，相关刑事程序正在进行中，公司更强硬表态，绝不接受任何和解或宽恕！
+
+BARO Entertainment透过官方声明表示，为了保护边佑锡的权益，公司持续监察各大网络社群及社交平台，针对散布不实消息、诽谤、侮辱等涉嫌违法的行为搜集证据，并采取法律行动。
+
+公司强调：“绝不会对针对艺人的恶意伤害行为坐视不管，将不接受任何和解或宽恕，并会采取一切可能的法律措施到底，确保加害者受到与其行为相应的严厉惩罚。”
+
+事实上，边佑锡走红后便频频遭受网络恶意攻击，经纪公司早在2024年11月就宣布，已针对恶意诽谤、损害名誉、侮辱、性骚扰及散布不实消息等行为搜集证据并提告。
+
+今年1月，公司再度针对持续出现的性骚扰及人身攻击等行为追加采取法律行动。到了7月，公司更透露，仅今年第2季便针对36则涉嫌侮辱的恶意帖文追加提告。
+
+如今部分涉案网友已被移送检察机关，经纪公司也再次表明严正立场，将持续透过法律途径维护艺人的权益，绝不姑息恶意攻击行为。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_lee-jung-jae-byeon-woo-seok-solo-leveling-1.jpg?w=1200&ssl=1&quality=75" alt="“Squid Game”李政宰要演边佑锡的爸？“Solo Leveling”选角消息炸开，官方证实接洽中"></div><p align="center"><em>“Squid Game”李政宰要演边佑锡的爸？“Solo Leveling”选角消息炸开，官方证实接洽中</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ls_ji-ye-eun-vata-3.jpg?w=1200&ssl=1&quality=75" alt="“Running Man”池睿恩、舞者VATA婚礼泪点满满 刘在石一句话全场笑翻，边佑锡手拿红包“钞票透出来了”意外成焦点"></div><p align="center"><em>“Running Man”池睿恩、舞者VATA婚礼泪点满满 刘在石一句话全场笑翻，边佑锡手拿红包“钞票透出来了”意外成焦点</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/03/20261103_ent_perfect-crown.jpg?w=1200&ssl=1&quality=75" alt="2026年“最烂韩剧”出炉，IU、边佑锡“Perfect Crown”夺冠！孙艺真、丁海寅新剧也上榜"></div><p align="center"><em>2026年“最烂韩剧”出炉，IU、边佑锡“Perfect Crown”夺冠！孙艺真、丁海寅新剧也上榜</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/21/20260921_ent_byeonwooseok.png?w=1200&ssl=1&quality=75" alt="边佑锡遭私生饭越界跟踪，经纪公司严正警告！"></div><p align="center"><em>边佑锡遭私生饭越界跟踪，经纪公司严正警告！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/10/20260810_ent_twice-jeongyeon_01_0.jpg?w=1200&ssl=1&quality=75" alt="TWICE定延证实不续约JYP！将成为边佑锡师妹"></div><p align="center"><em>TWICE定延证实不续约JYP！将成为边佑锡师妹</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/30/20260630_ent_byeon-woo-seok_01.jpg?w=1200&ssl=1&quality=75" alt="共度浪漫之夜！边佑锡9月举办粉丝见面会 “The Secret Library”"></div><p align="center"><em>共度浪漫之夜！边佑锡9月举办粉丝见面会 “The Secret Library”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Byeon Woo Seok、边佑锡
+
+
+---
+### 直接对瓶喝，还是倒进杯子？喝水的习惯出卖你的真性格！
+
+*2026-12-17 18:25｜高明*
+
+拿起一瓶水，你是：A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来这个小动作，暴露了你对效率、秩序与生活质感的偏好！
+
+摘要：“直接对嘴喝”或“先倒进杯子”这类日常选择，带出一个关于效率、秩序与生活习惯的性格小测试。
+
+选前者的人偏向随性直觉派，重结果、怕麻烦，做事和社交都较直接，但有时会忽略场合细节与他人感受。
+
+选后者的人属于秩序仪式派，讲究整洁、节奏和分寸，处事稳妥让人安心，但也可能因太追求标准而给自己压力。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展
+
+自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居
+
+韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_lifetips_bottle-or-glass-what-your-drinking-habits-say-about-you_01.jpg?w=1200&ssl=1&quality=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+
+A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
+
+这个小动作，暴露了你对效率、秩序与生活质感的偏好！
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_lifetips_bottle-or-glass-what-your-drinking-habits-say-about-you_02.jpg?w=1200&ssl=1&quality=75"></div>
+
+你讨厌繁琐流程，遇到问题习惯先干起来再慢慢调整，结果比形式重要。
+
+你的个性不拘小节，对环境要求不高，怎么方便怎么来，随时能进入状态。
+
+在社交上你懒得客套，跟熟人尤其放松，有话直说，相处起来很痛快。
+
+不过，有时因为太求快，容易忽略场合细节或他人的小情绪，重要场合不妨慢半拍。
+
+你喜欢按自己的节奏办事，排斥杂乱无章，享受井然有序的掌控感。
+
+你在意整洁与细节，愿意在日常小事里花点小心思，让自己活得更体面舒服。
+
+你是一个注重分寸感与礼仪，做决定前习惯多想一步，稳妥又让人放心。
+
+不过，如果凡事都想做到最标准，容易把自己绷得太紧。偶尔随性一点，也是一种自在。
+
+一盘海南鸡饭，测出你的处事风格和生活节奏！
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_lifetips_quiz_eating-a-plate-of-chicken-ricec_01.png?w=1200&ssl=1&quality=75" alt="一盘海南鸡饭，测出你的处事风格和生活节奏！"></div>
+
+手机没带就像丢了魂？一个小动作，测出你是控制狂还是松弛派！
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ls_lifetips_quiz-are-you-a-control_-freak-or-a-free-spirit-when-you-left-your-phone-at-home.png?w=1200&ssl=1&quality=75" alt="手机没带就像丢了魂？一个小动作，测出你是控制狂还是松弛派！"></div>
+
+从打包食物，看穿你内心隐藏的“掌控欲”与“安全感”！
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/30/20261130_ls_lifetips_quiz-how-fussy-are-you_when-ordering-food_01.jpg?w=1200&ssl=1&quality=75" alt="从打包食物，看穿你内心隐藏的“掌控欲”与“安全感”！"></div>
+
+买单时，你会看一眼总额就付钱，还是仔细核对明细？
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/03/20261103_ls_lifetips_quiz-when-the_bills-are-sent-ti-you_01.png?w=1200&ssl=1&quality=75" alt="买单时，你会看一眼总额就付钱，还是仔细核对明细？"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
+
+圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
+
+2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：quiz、心理测验、心理、心理学、性格分析、喝水
+
+
+---
+### 食谱：木薯番薯西米甜汤
+
+*2026-12-17 17:20｜vibes by 8world*
+
+材料：木薯/500g番薯/400g小西米/100g清水/1300ml椰糖/130g盐/半茶匙椰奶/200ml淡奶/200ml做法：1. 木薯去皮，彻底清除外皮及表面的粉红色或紫色部分，切成大小均匀的小块。2. 番薯去皮，切成适中的滚刀块。3. 小西米用清水快速冲洗，沥干备用。4. 锅中加入清水，放入木薯块，开大火煮至沸腾后，转中小火继续煮约20分钟。加入番薯块，继续煮至木薯完全熟透、番薯软糯。5. 将小西米加入锅中，轻轻搅拌，避免西米沉底粘锅。继续煮约10分钟，期间适当搅拌。当西米外层逐渐透明、中心只剩少许白点时，即可关火。盖上锅盖焖约5分钟至西米熟透。6. 加入椰糖，再加入盐，轻轻搅拌，让椰糖完全融化。7. 倒入椰奶，再加入淡奶，轻轻搅拌均匀。转小火加热，让各种味道充分融合，加热至锅边微微冒小泡即可。8. 刚煮好的木薯甜汤可即刻享用。冷吃的话，可放凉后装入密封容器，冷藏保存。享用前加入少许冷开水或冰块调整浓稠度，即可。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261517_ls_food_cassava-and-sweet-potato-sago-dessert-with-coconut-milk-recipe.jpeg?w=1200&ssl=1&quality=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
+
+（食谱、图：Mr. Peter Cooking Show FB）
+
+木薯/500g 番薯/400g 小西米/100g 清水/1300ml 椰糖/130g 盐/半茶匙 椰奶/200ml 淡奶/200ml
+
+1. 木薯去皮，彻底清除外皮及表面的粉红色或紫色部分，切成大小均匀的小块。 2. 番薯去皮，切成适中的滚刀块。 3. 小西米用清水快速冲洗，沥干备用。 4. 锅中加入清水，放入木薯块，开大火煮至沸腾后，转中小火继续煮约20分钟。加入番薯块，继续煮至木薯完全熟透、番薯软糯。 5. 将小西米加入锅中，轻轻搅拌，避免西米沉底粘锅。继续煮约10分钟，期间适当搅拌。当西米外层逐渐透明、中心只剩少许白点时，即可关火。盖上锅盖焖约5分钟至西米熟透。 6. 加入椰糖，再加入盐，轻轻搅拌，让椰糖完全融化。 7. 倒入椰奶，再加入淡奶，轻轻搅拌均匀。转小火加热，让各种味道充分融合，加热至锅边微微冒小泡即可。 8. 刚煮好的木薯甜汤可即刻享用。冷吃的话，可放凉后装入密封容器，冷藏保存。享用前加入少许冷开水或冰块调整浓稠度，即可。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/20261214_ls_food_eight-treasure-dessert-soup-recipe.jpeg?w=1200&ssl=1&quality=75" alt="食谱：八宝清补凉糖水"></div><p align="center"><em>食谱：八宝清补凉糖水</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ls_food_sweet-potato-ginger-dessert-soup-recipe.jpeg?w=1200&ssl=1&quality=75" alt="食谱：番薯姜糖水"></div><p align="center"><em>食谱：番薯姜糖水</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/20261210_black-glutinous-rice-porridge-with-red-dates-and-dried-longan.jpeg?w=1200&ssl=1&quality=75" alt="食谱：红枣龙眼黑糯米粥"></div><p align="center"><em>食谱：红枣龙眼黑糯米粥</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/09/20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg?w=1200&ssl=1&quality=75" alt="食谱：传统绿豆爽"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/20261113_ls_food_sea-coconut-longan-snow-fungus-and-lotus-seed-dessert-recipe.jpeg?w=1200&ssl=1&quality=75" alt="食谱：海底椰龙眼雪耳莲子"></div><p align="center"><em>食谱：海底椰龙眼雪耳莲子</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：食谱大全、食谱、甜品、糖水
 
 
 ---
@@ -3528,15 +3852,9 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 
 王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div>
-
 自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div>
-
 韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_jay-chou_01.jpg?w=1200&ssl=1&quality=75" alt="（图：周杰伦IG）"></div><p align="center"><em>（图：周杰伦IG）</em></p>
 
@@ -3576,17 +3894,19 @@ View this post on Instagram
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/04/20261104_ent_jay-chou-1.jpg?w=1200&ssl=1&quality=75" alt="周杰伦网球赛拿亚军 幽默怪球拍：借别人的打不顺手啦"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div>
 
 圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
 
 2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div>
 
 ---
 
@@ -3618,13 +3938,7 @@ View this post on Instagram
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_landy_wen_01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3DWfVdr1st&q=75"></div>
 
 （综合讯）温岚时隔10年推出全新华语专辑《特有．种》，今天（17日）举行发片记者会，除了首度演唱新歌《去远方走走》，也首度完整分享今年5月因败血症休克、一度入住加护病房（ICU）长达11天的惊险经历。经历生死关头后，她更加珍惜身边的人，也大方认定男友雷诺是可以托付终身的对象。
 
@@ -3652,11 +3966,13 @@ View this post on Instagram
 
 温岚坦言，目前还没有做好当妈妈的准备，也没有冻卵，希望一切顺其自然。身边有朋友48岁仍能自然怀孕，也让她对未来保有期待，笑称希望能在停经前实现生育愿望。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -3692,17 +4008,11 @@ View this post on Instagram
 
 王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div>
-
 自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div>
 
 韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_brigitte_lin_01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_brigitte_lin_01.jpg%3Fitok%3DJGxaJz2H&q=75"></div>
 
 影坛巨星林青霞昨天（16日）获香港中文大学颁授社会科学荣誉博士学位，以表彰她在文化艺术及社会方面的卓越贡献。这是她继2023年获香港大学颁授名誉社会科学博士学位后，再获香港学府肯定，成为“双料博士”！
 
@@ -3716,35 +4026,37 @@ View this post on Instagram
 
 流逝的岁月岂无痕？林青霞，她把老去活成了另一种“美”！
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/24/20260924_ls_beauty_brigitte-lin-turns-aging-into-a-different-kind-of-beauty_01.jpeg?w=1200&ssl=1&quality=75" alt="流逝的岁月岂无痕？林青霞，她把老去活成了另一种“美”！"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ls_beauty_brigitte-lin-turns-aging-into-a-different-kind-of-beauty_01.jpeg%3Fitok%3D2tG0bXdc&q=75" alt="流逝的岁月岂无痕？林青霞，她把老去活成了另一种“美”！"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/05/20260805_ent_brigitte-lin-grace-chang_01.jpg?w=1200&ssl=1&quality=75" alt="林青霞悼念“曼波女郎”葛兰：永远的明月"></div><p align="center"><em>林青霞悼念“曼波女郎”葛兰：永远的明月</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F05%2F20260805_ent_brigitte-lin-grace-chang_01.jpg%3Fitok%3DHdmzGsEQ&q=75" alt="林青霞悼念“曼波女郎”葛兰：永远的明月"></div><p align="center"><em>林青霞悼念“曼波女郎”葛兰：永远的明月</em></p>
 
 施南生追思会众星云集！林青霞、梁朝伟、周润发等现身送别，前夫徐克一早到场打点
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/02/20260802_ent_shi-nansun.jpg?w=1200&ssl=1&quality=75" alt="施南生追思会众星云集！林青霞、梁朝伟、周润发等现身送别，前夫徐克一早到场打点"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F02%2F20260802_ent_shi-nansun.jpg%3Fitok%3DQdph0CLj&q=75" alt="施南生追思会众星云集！林青霞、梁朝伟、周润发等现身送别，前夫徐克一早到场打点"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/21/20260721_ent_brigitte-lin_01.jpg?w=1200&ssl=1&quality=75" alt="谢贤遗产传给林青霞？影迷会怒辟谣！"></div><p align="center"><em>谢贤遗产传给林青霞？影迷会怒辟谣！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F21%2F20260721_ent_brigitte-lin_01.jpg%3Fitok%3DX4b1xnVS&q=75" alt="谢贤遗产传给林青霞？影迷会怒辟谣！"></div><p align="center"><em>谢贤遗产传给林青霞？影迷会怒辟谣！</em></p>
 
 林青霞痛失生命贵人施南生：不舍还是得放手
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/14/20260714_ent_brigitte-lin_01.jpg?w=1200&ssl=1&quality=75" alt="林青霞痛失生命贵人施南生：不舍还是得放手"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F14%2F20260714_ent_brigitte-lin_01.jpg%3Fitok%3DvPb1MBPe&q=75" alt="林青霞痛失生命贵人施南生：不舍还是得放手"></div>
 
 71岁林青霞淡妆游会昌戏剧小镇！粉丝高呼“我爱你”，她亲切回应融化全场
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/09/20260609_ent_brigitte-lin-1.jpg?w=1200&ssl=1&quality=75" alt="71岁林青霞淡妆游会昌戏剧小镇！粉丝高呼“我爱你”，她亲切回应融化全场"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F09%2F20260609_ent_brigitte-lin-1.jpg%3Fitok%3DH-NfUBzG&q=75" alt="71岁林青霞淡妆游会昌戏剧小镇！粉丝高呼“我爱你”，她亲切回应融化全场"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div>
 
 圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
 
 2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div>
 
 ---
 
@@ -3776,13 +4088,7 @@ View this post on Instagram
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_benz-hui_01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_benz-hui_01.jpg%3Fitok%3DOKBfGgA7&q=75"></div>
 
 （综合讯）香港TVB“万千星辉颁奖典礼2026”昨天（16日）公布16个奖项的10强入围名单。已故资深演员许绍雄凭生前最后一部剧集《正义女神》入围“最佳男配角”，女儿 许惠菁 得知消息后，感性发文为亡父拉票，盼爸爸再获演技肯定！
 
@@ -3806,23 +4112,25 @@ View this post on Instagram
 
 值得一提的是，本届颁奖礼取消设立长达24年的飞跃进步男、女艺员奖，以及最佳男、女新人奖，改设最佳新晋艺人（剧集）奖及最佳新晋艺人（综艺与资讯）奖。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/20261029_ent_charmaine_hui_benz_hui_01.jpg.jpg?w=1200&ssl=1&quality=75" alt="“我从没试过这么久见不到你......”，许惠菁发文悼念许绍雄"></div><p align="center"><em>“我从没试过这么久见不到你......”，许惠菁发文悼念许绍雄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F20261029_ent_charmaine_hui_benz_hui_01.jpg.jpg%3Fitok%3DWgYtckV_&q=75" alt="“我从没试过这么久见不到你......”，许惠菁发文悼念许绍雄"></div><p align="center"><em>“我从没试过这么久见不到你......”，许惠菁发文悼念许绍雄</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/29/20261029_ent_benz_hui_01.jpg?w=1200&ssl=1&quality=75" alt="许绍雄逝世一周年！AI视频重现熟悉笑容，幽默“报平安”惹网友泪崩"></div><p align="center"><em>许绍雄逝世一周年！AI视频重现熟悉笑容，幽默“报平安”惹网友泪崩</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F20261029_ent_benz_hui_01.jpg%3Fitok%3DD2JXGzma&q=75" alt="许绍雄逝世一周年！AI视频重现熟悉笑容，幽默“报平安”惹网友泪崩"></div><p align="center"><em>许绍雄逝世一周年！AI视频重现熟悉笑容，幽默“报平安”惹网友泪崩</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/11/web_6.png?w=1200&ssl=1&quality=75" alt="“欢喜哥”许绍雄离世近一年仍“代言”？ 中国品牌：合约尚未到期"></div><p align="center"><em>“欢喜哥”许绍雄离世近一年仍“代言”？ 中国品牌：合约尚未到期</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Fweb_6.png%3Fitok%3D1IS2tKlF&q=75" alt="“欢喜哥”许绍雄离世近一年仍“代言”？ 中国品牌：合约尚未到期"></div><p align="center"><em>“欢喜哥”许绍雄离世近一年仍“代言”？ 中国品牌：合约尚未到期</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/23/20260823_ent_charmaine_hui_ruco_chan_sharon_chan_01.jpg?w=1200&ssl=1&quality=75" alt="许绍雄爱女许惠菁号召星级阵容，陈展鹏、陈敏之加盟打造网络内容"></div><p align="center"><em>许绍雄爱女许惠菁号召星级阵容，陈展鹏、陈敏之加盟打造网络内容</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F23%2F20260823_ent_charmaine_hui_ruco_chan_sharon_chan_01.jpg%3Fitok%3DArKJwwmp&q=75" alt="许绍雄爱女许惠菁号召星级阵容，陈展鹏、陈敏之加盟打造网络内容"></div><p align="center"><em>许绍雄爱女许惠菁号召星级阵容，陈展鹏、陈敏之加盟打造网络内容</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/17/20260417_ent_benz-hui.jpg?w=1200&ssl=1&quality=75" alt="许绍雄遗作父子戏，一句“我爱你”太催泪！丘梓谦揭对戏内幕"></div><p align="center"><em>许绍雄遗作父子戏，一句“我爱你”太催泪！丘梓谦揭对戏内幕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F17%2F20260417_ent_benz-hui.jpg%3Fitok%3DEJTcM0E3&q=75" alt="许绍雄遗作父子戏，一句“我爱你”太催泪！丘梓谦揭对戏内幕"></div><p align="center"><em>许绍雄遗作父子戏，一句“我爱你”太催泪！丘梓谦揭对戏内幕</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/13/20260313_ent_themis.jpg?w=1200&ssl=1&quality=75" alt="佘诗曼化身法官守护公义，许绍雄遗作《正义女神》3月16日上线"></div><p align="center"><em>佘诗曼化身法官守护公义，许绍雄遗作《正义女神》3月16日上线</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F13%2F20260313_ent_themis.jpg%3Fitok%3D8N_Zf7VL&q=75" alt="佘诗曼化身法官守护公义，许绍雄遗作《正义女神》3月16日上线"></div><p align="center"><em>佘诗曼化身法官守护公义，许绍雄遗作《正义女神》3月16日上线</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -3854,13 +4162,7 @@ View this post on Instagram
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_bts_01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3D805JfpGM&q=75"></div>
 
 （综合讯）韩国天团 BTS（防弹少年团）今天（17日）正式在狮城开唱 ，成员趁着演出前的空档四处趴趴走，从品尝美食到逛街、欣赏艺术展，尽情体验本地风情。继早前有成员被拍到光顾韩国餐馆后，J-Hope和V昨天又被粉丝目击在滨海湾金沙逛街，晚上更与Jungkook一同现身老巴刹吃沙爹，让巧遇偶像的粉丝惊喜不已！
 
@@ -3872,11 +4174,11 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 从高雄夜市吃到新加坡老巴刹，BTS成员的巡演之旅可谓美食、观光两不误。继沙爹之后，不知还有哪些狮城美食会成功俘虏他们的味蕾？
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg?w=1200&ssl=1&quality=75" alt="“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命"></div><p align="center"><em>“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg%3Fitok%3DbZWrRJVG&q=75" alt="“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命"></div><p align="center"><em>“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_bts-1.jpg?w=1200&ssl=1&quality=75" alt="62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_bts-1.jpg%3Fitok%3DSSuPeVDB&q=75" alt="62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ent_bts-official-lightsticks.png?w=1200&ssl=1&quality=75" alt="BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手"></div><p align="center"><em>BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3D4csXVvlf&q=75" alt="BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手"></div><p align="center"><em>BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
 
@@ -3884,11 +4186,13 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -3922,17 +4226,11 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div>
-
 自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div>
 
 韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_jang_sung-won_01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_jang_sung-won_01.jpg%3Fitok%3D976K-YPr&q=75"></div>
 
 （综合讯）韩国一名冻龄帅哥日前开车途中发现路边落叶起火，立即停车灭火，并向附近的人求助，及时阻止火势蔓延。祸患热心救火的视频曝光后，网友纷纷大赞他“人帅心也善”。原来，这名帅哥正是50岁韩国演员张诚元，也是大咖女星张娜拉的亲哥哥！
 
@@ -3946,18 +4244,20 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 另一方面，也有网友怒批乱丢烟蒂的行为缺乏公德心，指出干枯落叶本就容易起火，随手丢弃未熄灭的烟蒂，可能因一时疏忽酿成严重火灾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div>
 
 圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
 
 2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div>
-
 ---
 
 ---
@@ -3969,250 +4269,6 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-
----
-### 《黄金年华》评审方钟桦97岁母亲脑出血离世，遗憾未能见最后一面！
-
-*2026-12-17 14:32｜vibes by 8world*
-
-摘要：本地知名音乐老师、《黄金年华》评审方钟桦的母亲陈祥月因脑出血离世，享耆寿97岁；方钟桦12月17日在FB发讣告证实消息。
-
-陈祥月今年初曾因肺部发炎一度病重后康复，本月14日却突发脑出血昏迷，家人连日守候，最终于16日晚上安详离世。
-
-方钟桦遗憾因出席慈善活动，未能见母亲最后一面。丧礼将以潮州道教仪式进行，20日出殡火化。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_fang-zhong-hua_01.jpg?w=1200&ssl=1&quality=75" alt="（图：方钟桦FB）"></div><p align="center"><em>（图：方钟桦FB）</em></p>
-
-本地知名音乐老师、《黄金年华》评审方钟桦的母亲陈祥月因脑出血离世，享耆寿97岁。方妈妈今年初曾因肺部发炎一度病重，最终奇迹般康复，没想到这次突发脑出血陷入昏迷，家人日夜守候，期盼她再次跨过难关，却遗憾未能等到奇迹降临。
-
-方钟桦与母亲感情深厚，他今天（17日）在FB发布讣告，证实母亲离世的噩耗。
-
-方妈妈94岁时曾接受脊椎手术，术后恢复情况良好。今年农历新年期间，她又因咳嗽引发肺部发炎，病情一度严重，所幸最终挺过难关，住院期间甚至在短短两周内增重5kg，让全家人振奋不已，视为一个奇迹。
-
-没想到，本月14日中午，方妈妈在梳妆打扮时突然脑出血，陷入昏迷，方钟桦三兄弟赶紧将母亲送往盛港医院。
-
-方钟桦连续几天陪伴在母亲身旁，期盼她再次挺过难关。虽然方妈妈一直处于昏迷状态，但脸色红润，手脚也有动作，让家人一度以为情况有所好转。
-
-然而，这一次，家人终究没能等到奇迹。方妈妈最终于昨晚安详离世。
-
-遗憾的是，方钟桦当时因出席慈善活动，未能见到母亲最后一面。
-
-陈祥月的丧礼将以潮州道教仪式进行，由15名道士诵经超度。灵柩将于星期日（20日）出殡，送往万礼火化场火化，骨灰将安放于富贵山庄。
-
-治丧地点： 15C St Michael's Road, Singapore 327971 治丧日期： 12月17日3:30pm至12月20日
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：方钟桦
-
-
----
-### British Hainan落脚中峇鲁重新出发！70岁老板潘得立不言休：人生只有一次
-
-*2026-12-17 14:14｜陈诗雨*
-
-怀旧主题餐厅British Hainan回来了！这家主打英式风味海南西餐与经典海南菜肴的餐厅，今年初因地主的重建计划关闭如切旗舰店，加冷分店也因租约问题于两个月后结业，令不少老顾客深感不舍。如今，British Hainan落脚中峇鲁，以全新的咖啡店概念British Hainan Heritage Kobi Diam重新出发，再次端上熟悉的海南古早味。新店接手原由BreadTalk开设的日日茶室店面，延续怀旧咖啡店风格，室内用餐空间不设冷气，还有设有遮阳棚的户外餐区。老板潘得立（70岁）在新店接待vibes时介绍，咖啡店的海南话法音正是“Kobi Diam”，新店因此得名。新店沿用原本厚厚一本、选择丰富的餐厅菜单，过去的菜肴几乎都能在这里吃到，价格维持不变，但不另收服务费和消费税。虽然转型为咖啡店，这里依然有服务员将菜肴端上桌，潘得立也一如既往地热情招呼上门的顾客，引来顾客对他说：“咖啡店不用这样服务。”在他看来，成功经营餐饮生意离不开3大要素——美食、服务和环境。因此，即便如今经营的是咖啡店，潘得立也不在服务上打折扣，希望继续让顾客有宾至如归的感觉。
-
-摘要：British Hainan在如切和加冷分店结业后，于中峇鲁以British Hainan Heritage Kobi Diam重新出发，改走怀旧咖啡店概念，继续主打海南古早味。
-
-新店保留原有多数菜式和价格，不收服务费和消费税，也延续桌边服务；招牌包括英式炖牛尾、海南炸猪扒和药材羊肉汤。
-
-潘得立强调美食、服务和环境缺一不可，接下来将加入南洋咖啡茶水档与鱼圆面，并考虑增设酒吧柜台。
-
-潘得立也在物色地点再开餐厅，希望让古董收藏重新亮相，重现结合怀旧美食与交流氛围的“活博物馆”。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sy.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_british-hainan-kobi-diam-cover.jpg?w=1200&ssl=1&quality=75" alt="（摄影：吴芷桦）"></div><p align="center"><em>（摄影：吴芷桦）</em></p>
-
-怀旧主题餐厅British Hainan回来了！
-
-这家主打英式风味海南西餐与经典海南菜肴的餐厅，今年初因地主的重建计划关闭如切旗舰店， 加冷分店也因租约问题于两个月后结业 ，令不少老顾客深感不舍。如今，British Hainan落脚中峇鲁，以全新的咖啡店概念British Hainan Heritage Kobi Diam重新出发，再次端上熟悉的海南古早味。
-
-新店接手原由BreadTalk开设的日日茶室店面，延续怀旧咖啡店风格，室内用餐空间不设冷气，还有设有遮阳棚的户外餐区。老板潘得立（70岁）在新店接待vibes时介绍，咖啡店的海南话法音正是“Kobi Diam”，新店因此得名。
-
-新店沿用原本厚厚一本、选择丰富的餐厅菜单，过去的菜肴几乎都能在这里吃到，价格维持不变，但不另收服务费和消费税。
-
-虽然转型为咖啡店，这里依然有服务员将菜肴端上桌，潘得立也一如既往地热情招呼上门的顾客，引来顾客对他说：“咖啡店不用这样服务。”
-
-在他看来，成功经营餐饮生意离不开3大要素——美食、服务和环境。因此，即便如今经营的是咖啡店，潘得立也不在服务上打折扣，希望继续让顾客有宾至如归的感觉。
-
-潘得立于2013年创立British Hainan，开店灵感源自父亲。父亲早年曾在本地英国家庭担任厨师，后来在雇主推荐下登上英国轮船掌勺。菜单上许多经典海南菜肴及英式海南西餐，承载着潘得立的童年滋味与回忆。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_british-hainan-oxtail-stew.jpg?w=1200&ssl=1&quality=75" alt="（摄影：陈诗雨）"></div><p align="center"><em>（摄影：陈诗雨）</em></p>
-
-说到最让他引以为傲的招牌菜，非英式炖牛尾（$22.90）莫属，也是vibes尝过后大力推荐的一道菜！
-
-这道菜的食谱源自潘得立的父亲，牛尾经过15小时慢炖，肉质软嫩却不失口感，轻轻一拨便能脱骨，非常入味。
-
-潘得立的父亲当年在英国家庭掌厨时，因雇主患有糖尿病，便巧妙以番薯取代白砂糖为酱汁调味，搭配胡萝卜、马铃薯让浓郁的酱汁带有天然蔬菜甜味。搭配切成厚片、烘烤过的手工法棍面包，蘸着醇厚香浓的炖牛尾酱汁享用，让人一口接一口。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_british-hainan-hainanese-pork-cutlet.jpg?w=1200&ssl=1&quality=75"></div>
-
-海南炸猪扒（$17.90）也是这里的招牌菜，金黄酥脆的外衣背后，也藏着一段有趣的饮食故事。
-
-当年英国人爱吃Jacob's苏打饼，但铁罐里的方形饼干只要缺了一角，就不会被端上餐桌。海南厨师灵机一动，将这些上不了台面的饼干敲碎，用来取代面包糠制作炸猪扒，成就了别具特色的海南式做法。炸猪扒外层香脆，而酸甜的番茄酱汁恰好平衡炸肉的咸香，也为整道菜解腻。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_british-hainan-herbal-mutton-soup.jpg?w=1200&ssl=1&quality=75"></div>
-
-药材羊肉汤（$34/$54/$74）则是一道传统海南菜肴，采用32种食材熬制，制作工序繁琐，药材汤和羊肉须分开烹煮，最后才合二为一。
-
-潘得立介绍，早年生活艰苦，人们甚至买不起棉被，海南人便会烹煮药材羊肉汤暖身进补。
-
-羊肉汤浓郁醇厚，散发阵阵药材香气，却不带苦涩味，喝起来十分顺口。锅中的腐竹、黑木耳、枸杞等食材充分吸收汤头的精华，羊肉软嫩而不松散，也没有恼人的羊膻味，可见处理得相当用心。
-
-British Hainan坚持多道菜肴从原材料着手、手工自制。比如海南咖喱饭，从晒咖喱叶、研磨香料到自制香料酱（rempah），每一道工序都不马虎。咖喱酱汁香气馥郁，入口先尝到香甜滋味，随后辣劲在口腔蔓延，风味富有层次。
-
-既然转型经营咖啡店，潘得立也希望打造一个完整的海南咖啡店概念。除了自家的海南美食，他还引进合作伙伴开设南洋咖啡茶水档口，售卖咖椰吐司等传统早餐，以及永华手工鱼圆面，预计于本月底开业。
-
-届时，咖啡店的餐饮选择将更加丰富，British Hainan也会适度调整及精简自家菜单。
-
-虽已届退休之龄，潘得立却依然充满创业干劲，丝毫没有放慢脚步的打算。他直言：“道理很简单，人生只有一次。既然有机会来到这个世界，就应该好好把握有限的人生。只要还有精力继续向前，就不要轻言放弃。”
-
-对于新店的未来，他还有不少新点子。接下来，他有意在咖啡店增设酒吧柜台，供应生啤酒，让顾客晚上吹着凉风，一边品尝传统美食，一边小酌，享受更惬意的餐饮体验。
-
-熟悉British Hainan的老顾客一定很好奇：昔日摆满餐厅的古董珍藏，如今都到哪里去了？
-
-潘得立笑说，由于咖啡店空间有限，目前只摆放了一些装饰品，大部分古董珍藏暂时存放在仓库里。
-
-不过，他正在物色合适的地点，计划再开一家餐厅，除了提供更舒适的用餐环境，也希望让这些珍藏重见天日，再现昔日宛如博物馆的餐厅风貌。
-
-对潘得立而言，古董不只是装饰品，更是串联不同世代、促进一家人交流的媒介。
-
-“老一辈能来怀旧、年轻一辈来开眼界，这些古董让一家老少在等菜上桌时有交流的话题，食物上桌继续以古早味促进感情，这就是我乐见再次重现的‘活博物馆’。”
-
-British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160071 电话：9633 8122 营业时间：11 am –2.30 pm、5.30pm – 9.30pm（星期一休息）
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/30/0260730_ls_food_british-hainan-moving-out-in-october_01.jpeg?w=1200&ssl=1&quality=75" alt="复古主题英式海南餐厅British Hainan营业至10月中，将另觅新据点"></div><p align="center"><em>复古主题英式海南餐厅British Hainan营业至10月中，将另觅新据点</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：British Hainan、英式海南菜
-
-
----
-### 台湾女星做医美出状况，全脸肿到好友都认不出！
-
-*2026-12-17 14:07｜vibes by 8world*
-
-摘要：杨晨熙近日在节目中透露，自己赴韩国做激光美容后，脸部出现灼热、泛红和严重浮肿，连她照镜子都认不出自己。
-
-她原本只安排3天恢复期，结果近2周仍未完全消肿，导致多个通告、商业视频拍摄取消，一支MV也因她而改期。
-
-医生事后分析，可能与术前挤粉刺、激光能量过强，以及工作压力大、免疫力较差有关；杨晨熙休养约2周后才逐渐恢复。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_jelly_yang_01.jpg?w=1200&ssl=1&quality=75"></div>
-
-（综合讯）台湾女星杨晨熙近日上综艺节目自曝赴韩国做医美的惨痛经历！原本只是接受一般的激光美容疗程，没想到术后整张脸竟出现灼热、红肿的情况，近2周仍未完全消肿，导致多个工作被迫取消。就连交情深厚的好友玉兔（郑如吟）见到她时，也差点认不出来！
-
-杨晨熙透露，从去年起，她几乎每个月都会前往韩国做医美，对各项疗程相当熟悉。
-
-某次因为工作行程满档，还要拍摄MV，希望让皮肤状态更好的她，特地安排了具有美白、细致毛孔效果的激光美容疗程。
-
-没想到，疗程结束后，她的脸部竟出现灼热感，随后开始泛红、浮肿。
-
-杨晨熙在节目中公开当时的照片，让现场嘉宾全都吓了一跳。
-
-她坦言：“我隔天起来照镜子，我自己都被我自己吓到了，我完全认不出来这是谁。”
-
-杨晨熙原本只预留3天恢复期便要复工，没想到脸部肿胀持续近2周，导致多个通告无法出席，不少原定的商业视频拍摄工作也被取消。
-
-更惨的是，当时她还要参与一支由十多名儿童台哥哥姐姐共同演出的MV，整个团队为了她一人被迫改期。
-
-她苦笑表示：“被骂翻啦！我经纪人也骂翻我了。”
-
-事后，医生分析，可能是因为她在接受激光疗程前曾挤粉刺，加上激光能量偏强，以及当时工作压力较大、身体免疫力较差等因素，导致脸部出现严重的发炎及浮肿反应。
-
-杨晨熙透露，经过约2周休养，脸部才逐渐恢复，但外貌仍与平时有所不同。
-
-当时她出席一场活动，就连交情深厚的好友玉兔也不敢贸然上前打招呼。
-
-玉兔事后更对她说：“我们刚还想说有一个人长得好像你哦，原来就是你耶！”
-
-这次医美经历不仅让杨晨熙自己吓了一跳，也因错估恢复时间而影响多个工作行程，损失惨重。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：杨晨熙、医美、Jelly Yang
 
 
 ---
@@ -4231,12 +4287,6 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3DAtH-sDVJ&q=75"></div>
 
@@ -4266,11 +4316,13 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -4303,12 +4355,6 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -4360,11 +4406,13 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -4396,13 +4444,7 @@ Denis Villeneuve延续系列震撼影像风格，沙漠战争与沙虫场面仍�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_01.jpg%3Fitok%3DOGP_Oind&q=75" alt="20261216 ent dunepart3 01"></div><p align="center"><em>20261216 ent dunepart3 01</em></p>
 
@@ -4450,11 +4492,13 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F20%2F20240420_ent_dune2_10.jpeg%3Fitok%3DZSU6mTC0&q=75" alt="【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说"></div><p align="center"><em>【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -4486,12 +4530,6 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F17%2F20260917_ent_onceuponatimeinthemiddleeast_03.jpg%3Fitok%3DzMYBf1vw&q=75" alt="20260917 ent onceuponatimeinthemiddleeast 03"></div><p align="center"><em>20260917 ent onceuponatimeinthemiddleeast 03</em></p>
 
 （综合讯）美国影艺学院于美西时间昨天（15日）公布第99届奥斯卡金像奖12个奖项的初选名单，其中备受瞩目的“最佳国际影片”15强正式出炉。由名导文牧野执导、沈腾与蒋奇明主演的《欢迎来龙餐馆》成功突围，成为本届15强中唯一一部华语电影。由本地导演 陈哲艺 执导、代表新加坡角逐该奖项的《 我们不是陌生人 》，则遗憾止步。
@@ -4512,11 +4550,13 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F15%2F20261015_ent_once-upon-a-time-me_01.jpg%3Fitok%3DV9vE8Tdg&q=75" alt="【满城三带黄金甲】《欢迎来龙餐馆》：战火、灶火，世间残酷、人间温情"></div><p align="center"><em>【满城三带黄金甲】《欢迎来龙餐馆》：战火、灶火，世间残酷、人间温情</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -4547,12 +4587,6 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_yj.jpg%3Fitok%3DaQzFomOd&q=75"></div>
 
@@ -4638,11 +4672,13 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_avengers-doomsday_18.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -4676,12 +4712,6 @@ J.Sheon自2017年凭《街巷》崭露头角，随后以《巷子内》《结果
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DpfnGlSF_&q=75" alt="（图：J.Sheon IG）"></div><p align="center"><em>（图：J.Sheon IG）</em></p>
 
 由滨海艺术中心呈献的第25届华艺节，将于2027年2月19日至28日登场，以10天的精彩节目欢庆农历新年。适逢火羊年，华艺节2027汇聚多位堪称华人艺术界“历代翘楚”（Greatest Of All Time，简称G.O.A.T.）的艺术家，既有观众熟悉的老朋友，也有首次亮相的新面孔，带来戏剧、音乐、舞蹈及传统艺术等多元节目。
@@ -4702,11 +4732,13 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F02%2F20251202_ent_huayi2026.jpg%3Fitok%3DBAfLqHty&q=75" alt="华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！"></div><p align="center"><em>华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -4739,12 +4771,6 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
@@ -4788,11 +4814,13 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 日期： 12月18日（星期五） 时间： 7.30pm 地点： The Theatre at Mediacorp 票价： $208（VIP）、$158、$138、$118、$88 购票： BOOKMYSHOW.SG
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -4828,13 +4856,7 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ent_music_three-generations-of-cantopop-legends-who-reigns-supreme_01.jpeg%3Fitok%3DD-rS1IrY&q=75"></div>
 
@@ -4870,11 +4892,13 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_ent_music_they-sing-perfectly-like-listenting-to-cd.jpeg%3Fitok%3DjRldQ67n&q=75" alt="单靠一副好嗓子还不够！这些歌手如何练成“行走的CD”？"></div><p align="center"><em>单靠一副好嗓子还不够！这些歌手如何练成“行走的CD”？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -4892,6 +4916,112 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 
 ---
+### British Hainan落脚中峇鲁重新出发！70岁老板潘得立不言休：人生只有一次
+
+*2026-12-17 14:14｜陈诗雨*
+
+怀旧主题餐厅British Hainan回来了！这家主打英式风味海南西餐与经典海南菜肴的餐厅，今年初因地主的重建计划关闭如切旗舰店，加冷分店也因租约问题于两个月后结业，令不少老顾客深感不舍。如今，British Hainan落脚中峇鲁，以全新的咖啡店概念British Hainan Heritage Kobi Diam重新出发，再次端上熟悉的海南古早味。新店接手原由BreadTalk开设的日日茶室店面，延续怀旧咖啡店风格，室内用餐空间不设冷气，还有设有遮阳棚的户外餐区。老板潘得立（70岁）在新店接待vibes时介绍，咖啡店的海南话法音正是“Kobi Diam”，新店因此得名。新店沿用原本厚厚一本、选择丰富的餐厅菜单，过去的菜肴几乎都能在这里吃到，价格维持不变，但不另收服务费和消费税。虽然转型为咖啡店，这里依然有服务员将菜肴端上桌，潘得立也一如既往地热情招呼上门的顾客，引来顾客对他说：“咖啡店不用这样服务。”在他看来，成功经营餐饮生意离不开3大要素——美食、服务和环境。因此，即便如今经营的是咖啡店，潘得立也不在服务上打折扣，希望继续让顾客有宾至如归的感觉。
+
+摘要：British Hainan在如切和加冷分店结业后，于中峇鲁以British Hainan Heritage Kobi Diam重新出发，改走怀旧咖啡店概念，继续主打海南古早味。
+
+新店保留原有多数菜式和价格，不收服务费和消费税，也延续桌边服务；招牌包括英式炖牛尾、海南炸猪扒和药材羊肉汤。
+
+潘得立强调美食、服务和环境缺一不可，接下来将加入南洋咖啡茶水档与鱼圆面，并考虑增设酒吧柜台。
+
+潘得立也在物色地点再开餐厅，希望让古董收藏重新亮相，重现结合怀旧美食与交流氛围的“活博物馆”。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_british-hainan-kobi-diam-cover.jpg?w=1200&ssl=1&quality=75" alt="（摄影：吴芷桦）"></div><p align="center"><em>（摄影：吴芷桦）</em></p>
+
+怀旧主题餐厅British Hainan回来了！
+
+这家主打英式风味海南西餐与经典海南菜肴的餐厅，今年初因地主的重建计划关闭如切旗舰店， 加冷分店也因租约问题于两个月后结业 ，令不少老顾客深感不舍。如今，British Hainan落脚中峇鲁，以全新的咖啡店概念British Hainan Heritage Kobi Diam重新出发，再次端上熟悉的海南古早味。
+
+新店接手原由BreadTalk开设的日日茶室店面，延续怀旧咖啡店风格，室内用餐空间不设冷气，还有设有遮阳棚的户外餐区。老板潘得立（70岁）在新店接待vibes时介绍，咖啡店的海南话法音正是“Kobi Diam”，新店因此得名。
+
+新店沿用原本厚厚一本、选择丰富的餐厅菜单，过去的菜肴几乎都能在这里吃到，价格维持不变，但不另收服务费和消费税。
+
+虽然转型为咖啡店，这里依然有服务员将菜肴端上桌，潘得立也一如既往地热情招呼上门的顾客，引来顾客对他说：“咖啡店不用这样服务。”
+
+在他看来，成功经营餐饮生意离不开3大要素——美食、服务和环境。因此，即便如今经营的是咖啡店，潘得立也不在服务上打折扣，希望继续让顾客有宾至如归的感觉。
+
+潘得立于2013年创立British Hainan，开店灵感源自父亲。父亲早年曾在本地英国家庭担任厨师，后来在雇主推荐下登上英国轮船掌勺。菜单上许多经典海南菜肴及英式海南西餐，承载着潘得立的童年滋味与回忆。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_british-hainan-oxtail-stew.jpg?w=1200&ssl=1&quality=75" alt="（摄影：陈诗雨）"></div><p align="center"><em>（摄影：陈诗雨）</em></p>
+
+说到最让他引以为傲的招牌菜，非英式炖牛尾（$22.90）莫属，也是vibes尝过后大力推荐的一道菜！
+
+这道菜的食谱源自潘得立的父亲，牛尾经过15小时慢炖，肉质软嫩却不失口感，轻轻一拨便能脱骨，非常入味。
+
+潘得立的父亲当年在英国家庭掌厨时，因雇主患有糖尿病，便巧妙以番薯取代白砂糖为酱汁调味，搭配胡萝卜、马铃薯让浓郁的酱汁带有天然蔬菜甜味。搭配切成厚片、烘烤过的手工法棍面包，蘸着醇厚香浓的炖牛尾酱汁享用，让人一口接一口。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_british-hainan-hainanese-pork-cutlet.jpg?w=1200&ssl=1&quality=75"></div>
+
+海南炸猪扒（$17.90）也是这里的招牌菜，金黄酥脆的外衣背后，也藏着一段有趣的饮食故事。
+
+当年英国人爱吃Jacob's苏打饼，但铁罐里的方形饼干只要缺了一角，就不会被端上餐桌。海南厨师灵机一动，将这些上不了台面的饼干敲碎，用来取代面包糠制作炸猪扒，成就了别具特色的海南式做法。炸猪扒外层香脆，而酸甜的番茄酱汁恰好平衡炸肉的咸香，也为整道菜解腻。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_british-hainan-herbal-mutton-soup.jpg?w=1200&ssl=1&quality=75"></div>
+
+药材羊肉汤（$34/$54/$74）则是一道传统海南菜肴，采用32种食材熬制，制作工序繁琐，药材汤和羊肉须分开烹煮，最后才合二为一。
+
+潘得立介绍，早年生活艰苦，人们甚至买不起棉被，海南人便会烹煮药材羊肉汤暖身进补。
+
+羊肉汤浓郁醇厚，散发阵阵药材香气，却不带苦涩味，喝起来十分顺口。锅中的腐竹、黑木耳、枸杞等食材充分吸收汤头的精华，羊肉软嫩而不松散，也没有恼人的羊膻味，可见处理得相当用心。
+
+British Hainan坚持多道菜肴从原材料着手、手工自制。比如海南咖喱饭，从晒咖喱叶、研磨香料到自制香料酱（rempah），每一道工序都不马虎。咖喱酱汁香气馥郁，入口先尝到香甜滋味，随后辣劲在口腔蔓延，风味富有层次。
+
+既然转型经营咖啡店，潘得立也希望打造一个完整的海南咖啡店概念。除了自家的海南美食，他还引进合作伙伴开设南洋咖啡茶水档口，售卖咖椰吐司等传统早餐，以及永华手工鱼圆面，预计于本月底开业。
+
+届时，咖啡店的餐饮选择将更加丰富，British Hainan也会适度调整及精简自家菜单。
+
+虽已届退休之龄，潘得立却依然充满创业干劲，丝毫没有放慢脚步的打算。他直言：“道理很简单，人生只有一次。既然有机会来到这个世界，就应该好好把握有限的人生。只要还有精力继续向前，就不要轻言放弃。”
+
+对于新店的未来，他还有不少新点子。接下来，他有意在咖啡店增设酒吧柜台，供应生啤酒，让顾客晚上吹着凉风，一边品尝传统美食，一边小酌，享受更惬意的餐饮体验。
+
+熟悉British Hainan的老顾客一定很好奇：昔日摆满餐厅的古董珍藏，如今都到哪里去了？
+
+潘得立笑说，由于咖啡店空间有限，目前只摆放了一些装饰品，大部分古董珍藏暂时存放在仓库里。
+
+不过，他正在物色合适的地点，计划再开一家餐厅，除了提供更舒适的用餐环境，也希望让这些珍藏重见天日，再现昔日宛如博物馆的餐厅风貌。
+
+对潘得立而言，古董不只是装饰品，更是串联不同世代、促进一家人交流的媒介。
+
+“老一辈能来怀旧、年轻一辈来开眼界，这些古董让一家老少在等菜上桌时有交流的话题，食物上桌继续以古早味促进感情，这就是我乐见再次重现的‘活博物馆’。”
+
+British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160071 电话：9633 8122 营业时间：11 am –2.30 pm、5.30pm – 9.30pm（星期一休息）
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/30/0260730_ls_food_british-hainan-moving-out-in-october_01.jpeg?w=1200&ssl=1&quality=75" alt="复古主题英式海南餐厅British Hainan营业至10月中，将另觅新据点"></div><p align="center"><em>复古主题英式海南餐厅British Hainan营业至10月中，将另觅新据点</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：British Hainan、英式海南菜
+
+
+---
 ### 杨明烧腊生意版图再扩大，“丰六道”正式登陆新山！
 
 *2026-12-16 18:24｜林家豪*
@@ -4906,15 +5036,9 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_matyeung.jpg%3Fitok%3DqpErky0X&q=75" alt="（图：丰六道 FB）"></div><p align="center"><em>（图：丰六道 FB）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_matyeung.jpg?w=1200&ssl=1&quality=75" alt="（图：丰六道 FB）"></div><p align="center"><em>（图：丰六道 FB）</em></p>
 
 香港艺人杨明在马来西亚开设的烧腊店“丰六道”，继雪兰莪州及沙巴州之后，如今进军柔佛州，今天（16日）正式在新山开卖！
 
@@ -4930,19 +5054,21 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 营业时间：每天12pm至6pm 地址：66, Jalan Sutera Tanjung 8/4, Taman Sutera Utama, 81300 Skudai, Sutera Utama, 81300 Johor Bahru
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F31%2F0261031_ent_e-news_mat-yeung-couple-tv-interview.png%3Fitok%3DsWhz7Jua&q=75" alt="杨明港式烧味店获3美食大奖仍未回本 庄思明回应姐姐不和传闻"></div><p align="center"><em>杨明港式烧味店获3美食大奖仍未回本 庄思明回应姐姐不和传闻</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/31/0261031_ent_e-news_mat-yeung-couple-tv-interview.png?w=1200&ssl=1&quality=75" alt="杨明港式烧味店获3美食大奖仍未回本 庄思明回应姐姐不和传闻"></div><p align="center"><em>杨明港式烧味店获3美食大奖仍未回本 庄思明回应姐姐不和传闻</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F25%2F20161025_ent_matyeung.jpg%3Fitok%3Di0nPwIib&q=75" alt="马国开烧腊店夺3项饮食奖项，杨明顶全新平头造型亮相颁奖礼"></div><p align="center"><em>马国开烧腊店夺3项饮食奖项，杨明顶全新平头造型亮相颁奖礼</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/25/20161025_ent_matyeung.jpg?w=1200&ssl=1&quality=75" alt="马国开烧腊店夺3项饮食奖项，杨明顶全新平头造型亮相颁奖礼"></div><p align="center"><em>马国开烧腊店夺3项饮食奖项，杨明顶全新平头造型亮相颁奖礼</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F27%2F20260827_ent_mat_yeung_01.jpg%3Fitok%3Dn04pcEgi&q=75" alt="已解封重新营业！杨明马来西亚烧腊店被查封原因是……"></div><p align="center"><em>已解封重新营业！杨明马来西亚烧腊店被查封原因是……</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/27/20260827_ent_mat_yeung_01.jpg?w=1200&ssl=1&quality=75" alt="已解封重新营业！杨明马来西亚烧腊店被查封原因是……"></div><p align="center"><em>已解封重新营业！杨明马来西亚烧腊店被查封原因是……</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F26%2F20260829_ent_matyeung.jpg%3Fitok%3Dw0QbbgPE&q=75" alt="新婚、烧腊店遭查封、78岁岳母离世，杨明1个月内接连经历红白事！"></div><p align="center"><em>新婚、烧腊店遭查封、78岁岳母离世，杨明1个月内接连经历红白事！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/26/20260829_ent_matyeung.jpg?w=1200&ssl=1&quality=75" alt="新婚、烧腊店遭查封、78岁岳母离世，杨明1个月内接连经历红白事！"></div><p align="center"><em>新婚、烧腊店遭查封、78岁岳母离世，杨明1个月内接连经历红白事！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -4957,52 +5083,6 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：杨明、Mat Yeung、丰六道
-
-
----
-### 食谱：椰糖叉烧
-
-*2026-12-16 15:11｜vibes by 8world*
-
-材料：五花肉（选用肥瘦相间的部位）/1kg花雕酒/20g生抽//30g老抽/20g蚝油/60g椰糖/200g蒜头（拍碎）/100g清水/少许做法：1. 将五花肉清洗干净，沥干水分，切成4cm长条状。2. 准备一个大碗，加入花雕酒、生抽、老抽、蚝油和椰糖，再放入拍碎的蒜头。3. 将五花肉放入腌料中，充分翻拌，让每一面都均匀裹上酱汁。盖好,放入冰箱冷藏腌制4小时。4. 取出五花肉，稍微沥去表面多余腌料。锅中不需放油，直接放入五花肉，以中小火慢慢煎香至肉块两面呈现微微金黄色。5. 倒入剩余的腌料，再加入少许清水。盖上锅盖，以小火焖煮约40分钟，期间偶尔翻动肉块。6. 待五花肉熟透后，打开锅盖，转中小火慢慢收汁。不断翻动肉块至酱汁呈现浓稠、油亮的状态，即可关火。7. 将叉烧稍微放凉，再切成适当厚度的片状，摆入盘中。最后淋上锅里剩余的浓郁椰糖酱汁，即成。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_food_palm-sugar-char-siew-recipe.jpeg%3Fitok%3D_x7jyE7R&q=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
-
-（食谱、图：Mr. Peter Cooking Show FB）
-
-五花肉（选用肥瘦相间的部位）/1kg 花雕酒/20g 生抽//30g 老抽/20g 蚝油/60g 椰糖/200g 蒜头（拍碎）/100g 清水/少许
-
-1. 将五花肉清洗干净，沥干水分，切成4cm长条状。 2. 准备一个大碗，加入花雕酒、生抽、老抽、蚝油和椰糖，再放入拍碎的蒜头。 3. 将五花肉放入腌料中，充分翻拌，让每一面都均匀裹上酱汁。盖好,放入冰箱冷藏腌制4小时。 4. 取出五花肉，稍微沥去表面多余腌料。锅中不需放油，直接放入五花肉，以中小火慢慢煎香至肉块两面呈现微微金黄色。 5. 倒入剩余的腌料，再加入少许清水。盖上锅盖，以小火焖煮约40分钟，期间偶尔翻动肉块。 6. 待五花肉熟透后，打开锅盖，转中小火慢慢收汁。不断翻动肉块至酱汁呈现浓稠、油亮的状态，即可关火。 7. 将叉烧稍微放凉，再切成适当厚度的片状，摆入盘中。最后淋上锅里剩余的浓郁椰糖酱汁，即成。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F29%2F20250828_ls_food_five-spices-char-siew-chicken-recipe.jpg%3Fitok%3D6-g-La1e&q=75" alt="食谱：五香叉烧鸡"></div><p align="center"><em>食谱：五香叉烧鸡</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F30%2F20250530-_ls_food_char-siew-recipe.jpg%3Fitok%3DBe7B5OnL&q=75" alt="食谱：叉烧肉"></div><p align="center"><em>食谱：叉烧肉</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：食谱大全、食谱、猪肉、五花肉、叉烧
 
 
 ---
@@ -5022,13 +5102,7 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_bodysos_never-trusr-your-tongue_on-taste_01.jpg%3Fitok%3D5y6nFc4v&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
 
@@ -5062,11 +5136,13 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ls_bodysos_how-much-healthier-could-you-be-if-you-gave-up-chilli_01_0.png%3Fitok%3DasZL7SXu&q=75" alt="戒掉辣椒，能还你多少健康？"></div><p align="center"><em>戒掉辣椒，能还你多少健康？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -5102,13 +5178,7 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_bodysos_never-too-old-to-learn-singing_01.jpg%3Fitok%3D97Itlxws&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
 
@@ -5148,11 +5218,13 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F22%2F20260522_ls_bodysos_when-my-idols-cannot-sing-anymore_01.jpg%3Fitok%3D7sUWjBfL&q=75" alt="我的偶像“不能唱了”……"></div><p align="center"><em>我的偶像“不能唱了”……</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -5170,67 +5242,49 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 
 ---
-### 年龄只是数字？当你出现这5种心理变化，或许是真的开始老了！
+### ARTBOX欢庆10周年！创意市集携手SmileyWorld打造欢乐盛会
 
-*2026-12-16 18:33｜高明*
+*2026-12-15 15:40｜vibes by 8world*
 
-摘要：判断自己“不再年轻”未必看外表，更常体现在心态转变：对新鲜事物少了冲劲，更倾向熟悉、省心的生活方式。
+摘要：ARTBOX明年迎来登陆新加坡10周年，以“Homecoming”为主题回归，并联手同样庆祝30周年的SmileyWorld，结合笑脸元素与联名商品增添活动亮点。
 
-与年轻时相比，许多人开始减少争辩和解释，把精力留给重要的人与事，也更享受平静、独处和简单日常。
+活动设艺术、美食、音乐、游戏及儿童体验五大主题空间，约300个独立零售与餐饮品牌参加，多个印度尼西亚品牌及4家餐饮品牌将首次亮相。
 
-文中提到，若聊天更常回忆“当年”，也不再勉强融入不适合的圈子，往往意味着社交观和人生重心已逐渐成熟。
+ARTBOX也邀10名创意及表演艺术工作者参与，带来现场演出、开放麦、学生影视及亲子游戏，并提供超过12万元展览空间支持公益机构和社区项目。
 
-所谓变老更像是生活态度的“做减法”：放下无谓消耗，留下自在从容，这也是经历沉淀后的通透。
+早鸟票即日起至2027年1月31日发售，星期五$5、星期六及星期日$6；活动于2027年3月26日–28日、4月2日–4日在Singapore Expo举行。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261215_ls_artbox_01.jpg?w=1200&ssl=1&quality=75" alt="（图：ARTBOX）"></div><p align="center"><em>（图：ARTBOX）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
+东南亚大型创意生活节ARTBOX明年迎来登陆新加坡10周年，将以“Homecoming”（归家）为主题盛大回归，汇聚区域创意人才、独立品牌、美食商家及表演艺术工作者，邀公众一同感受艺术、娱乐与生活文化交融的魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D58CVRMz1&q=75" alt="韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！"></div><p align="center"><em>韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！</em></p>
+为庆祝10周年，ARTBOX特别携手同样将在明年迎来30周年的国际生活品牌SmileyWorld，将标志性的笑脸元素融入活动视觉设计及现场互动体验，并推出独家联名商品，为盛会增添欢乐气息。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75"></div>
+活动延续艺术、娱乐及生活方式3大核心元素，并以校园文化及群体归属感为灵感，推出涵盖艺术、美食、音乐、游戏及儿童体验的五大主题空间，让不同年龄层及兴趣爱好的访客找到属于自己的天地。ARTBOX标志性的集装箱装置也将重新亮相，以多层式结构串联五大主题空间，搭配特别委约创作的艺术作品及装置，将展厅化为充满创意的艺术空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_lifetips_5-signs-you-are-getting-older-mentally_01.jpg%3Fitok%3D4Rfx-SYi&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+本届活动将邀请10名创意及表演艺术工作者参与，同时带来现场音乐演出、开放麦表演、学生影视创作及亲子互动游戏，为新晋创意人才提供展示才华的平台。
 
-嘴上总说“年龄只是一个数字”，但真正让人意识到自己不再年轻的，往往不是眼角的皱纹或头上的白发，而是心态在不知不觉中转了弯。
+创意市集将汇聚约300个独立零售及餐饮品牌，除了时尚服饰、生活好物及街头美食，多个印度尼西亚品牌也将首次亮相新加坡ARTBOX。此外，餐饮品牌At Tea、BE MY TEA、BitterBrew Creamery及Hung Huat Cakes & Pastries也将首次参与活动。
 
-当你开始出现以下5种心理变化，或许代表你正在告别年轻时的心境：
+过去3年，ARTBOX累计吸引超过15万人次付费入场，并为超过400个餐饮品牌及800个零售品牌提供发展平台。欢庆10周年之际，主办方也将提供价值超过12万元的赞助展览空间，支持新加坡红十字会、新加坡行善运动及触爱社会服务等机构，并举办捐血活动及其他社区公益项目，鼓励公众传递善意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_lifetips_5-signs-you-are-getting-older-mentally_02.jpg%3Fitok%3DqWqWJK0P&q=75"></div>
+早鸟票即日起至2027年1月31日发售，星期五票价为$5，星期六及星期日为$6（未含行政费）。12岁及以下儿童可免费入场，公众也可携带宠物同游。
 
-年轻时看到新科技、新潮流，总想第一时间尝鲜；如今却常下意识地想：“又要重新学？旧的方式不是挺好的吗？”这并非丧失了学习能力，而是意识到改变需要成本。比起追赶每一波浪潮，你更倾向于守住熟悉、省心的舒适圈。
+更多活动及购票详情，可浏览官方网站： www.artbox.sg 。
 
-从前遇到误会或分歧，总想辩个水落石出，非要争出个对错；现在却越来越常在心里默念：“算了，没必要。” 你终于明白，不是所有人都需要理解自己。与其把精力耗在无谓的争执上，不如留给真正重要的人和事。
+日期： 2027年3月26日–28日、4月2日–4日（Fri-Sun） 时间： 12pm-11pm（10pm停止入场） 地点： 新加坡博览中心（Singapore Expo）3号展厅
 
-年轻时总怕虚度光阴，觉得生活必须靠聚会、狂欢和认识新朋友来填满；如今快乐的标准变得极简——身体无恙、心里无事、回家能舒舒服服歇着，便是幸福。 从前的怕孤单，变成了如今的享受独处。你不再需要用外界的热闹，来证明自己活得精彩。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F1797328818-image.jpg%3Fitok%3DnRbzy3oL&q=75" alt="20261215_ent_BTS_in_sg_ahead_arirang_concert"></div><p align="center"><em>20261215_ent_BTS_in_sg_ahead_arirang_concert</em></p>
 
-以前聚在一起总爱畅想未来：“下次去哪玩？”“接下来有什么大计划？”不知从哪天起，开场白渐渐变成了：“我们当年……”、“还是老歌耐听。”当熟悉的老旋律轻易勾起眼眶湿润，当你开始感叹年轻人活得不一样，便说明青春已悄悄沉淀成了回忆。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
 
-年轻时为了维系人脉，常硬着头皮参加无聊的饭局，甚至委屈自己去迎合别人；如今却学会了果断取舍——不合适的圈子不硬融，消耗自己的关系不强留。 社交不再追求通讯录里的数字，只求身边有两三知己，相处不累、久处不厌。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
-所谓的“变老”，未必是身体机能的衰退，更多是生活态度的转向。
-
-年轻时我们总想为人生做加法，追逐更多可能；走过半生后，才懂得做减法——减掉无谓的争执、低质量的社交和讨好他人的疲惫。
-
-这何尝不是一种经历沉淀后的通透与成熟？毕竟，岁月带走的只是胶原蛋白，留下的却是把日子过得更从容的底气。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F17%2F20261117_ls_bodysos_science-explains-4-key-reasons-why-are-men-more_-age-resistant-than-women_01.jpg%3Fitok%3DaetfhTbN&q=75" alt="男人真的比女人更“耐老”？从科学角度看，关键在这4点！"></div><p align="center"><em>男人真的比女人更“耐老”？从科学角度看，关键在这4点！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260911_ls_bodysos_why-do-some-people-already-look-old-at-60_01.jpg%3Fitok%3DTTu6qblK&q=75" alt="60岁不能算“老” 为何有些人却已难掩老态？"></div><p align="center"><em>60岁不能算“老” 为何有些人却已难掩老态？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F24%2F20260824_ls_lifetips_4-ways-to-be-younger-with-age_01.jpg%3Fitok%3D8wpuwRHO&q=75" alt="活得有质感 4个方法让你“越老越好看”"></div><p align="center"><em>活得有质感 4个方法让你“越老越好看”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F28%2F20260528_ls_lifetips_i-am-not-the-only-one-who-has-aged_01.jpg%3Fitok%3D4PBNVD6j&q=75" alt="原来不只是我变老！经历了这一层心理变化，你终于释然了……"></div><p align="center"><em>原来不只是我变老！经历了这一层心理变化，你终于释然了……</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3D0K_m6ZN7&q=75" alt="2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -5244,4 +5298,4 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
-標籤：老化、衰老、心理、生理年龄、心理年龄、心态、社交、社交圈子
+標籤：ARTBOX HOMECOMING 2027

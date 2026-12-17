@@ -380,7 +380,7 @@ Google的人工智能聊天機械人Gemini如今已廣泛供用戶使用，並�
 
 還有不少人原本未必特別關注這個問題，但如今被要求認真思考時，也開始懷疑，在娛樂和資訊選擇近乎無限的今天，BBC究竟還有多大價值，以及自己所付的錢是否物有所值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7c79%2Flive%2Fd9647400-f938-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="習近平和特朗普在G20上對話"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5f2%2Flive%2Fafc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp&q=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
 
 這些反對聲音相當響亮。到目前為止，除了政府官員，許多支持BBC的人士卻未有積極站出來，宣揚BBC的價值和重要性。
 
@@ -464,7 +464,7 @@ BBC在徵收和追繳現行電視牌照費方面，本來就面對不少問題�
 
 其中一些細胞想必已在她的生殖系統內定居，包括卵巢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7c79%2Flive%2Fd9647400-f938-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="習近平和特朗普在G20上對話"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp?w=800&ssl=1&quality=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
 
 親子鑑定之所以未能確認她是孩子的生母，是因為從基因鑑定的結果來看，莉迪雅其實是孩子們的姨母。
 
@@ -592,7 +592,7 @@ G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉
 
 他稱，烏克蘭戰爭「並非入侵」，而是旨在保障當地民眾自決權的行動。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7c79%2Flive%2Fd9647400-f938-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="習近平和特朗普在G20上對話"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp?w=800&ssl=1&quality=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
 
 這番言論引發多名歐洲領導人相繼譴責普京，指俄羅斯是戰事的始作俑者，而普京一人便能結束戰爭。
 
@@ -848,7 +848,7 @@ Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長�
 
 競爭對手OpenAI的行政總裁薩姆·奧爾特曼（Sam Altman）也表示，他相信奇點已非常接近。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7c79%2Flive%2Fd9647400-f938-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="習近平和特朗普在G20上對話"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5f2%2Flive%2Fafc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp&q=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
 
 不過，也有人認為這些言論只是企業為旗下產品製造的營銷噱頭。
 

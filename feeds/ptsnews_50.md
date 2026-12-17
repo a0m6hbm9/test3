@@ -208,6 +208,8 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 
 *2026-12-17 12:34｜更新：2026-12-17 13:58｜張國樑*
 
+央行宣布明起升息半碼 終結自2024年以來「連10凍」
+
 花蓮縣長選舉驗票仍落敗 張峻提選舉、當選無效之訴
 
 花蓮縣長選舉日前重新計票，國民黨籍游淑貞得票數微幅下修，但還是以238票之差擊敗無黨籍的對手張峻，因此張峻今（17）日一早前往花蓮地院，正式提出選舉無效及當選無效之訴，再到地檢署提出妨害投票、違反《選罷法》等刑事告訴。
@@ -269,6 +271,8 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 ### 《兒少權法》修法卡關半年 民團籲衛福部盡速送審草案
 
 *2026-12-17 13:49｜更新：2026-12-17 13:57｜張國樑*
+
+央行宣布明起升息半碼 終結自2024年以來「連10凍」
 
 《兒少權法》修法卡關半年 民團籲衛福部盡速送審草案
 
@@ -422,6 +426,44 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 
 
 ---
+### 《島在現場》南科四期開發 民間團體質疑生態補償是否足夠【我們的島】｜2026.12.16
+
+*2026-12-17 16:56｜採訪／陳佳利、張光宗 ，整理／林燕如、陳佳利*
+
+位於台南市歸仁區的沙崙農場，是南科四期-沙崙生態科學園區的預定地 ，這裡也是一級保育類野生動物草鴞的重要棲地。今天(16日)上午有民間團體和民代舉辦記者會，質疑南科四期目前區外補償的規劃，未能充分反映草鴞對草生地的需求，要求南科重新檢視補償方案。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305203/conversions/TcpDqrwmoojrwFllZpsfF2HCPjxdVz0ihSsEhKyr-cover_lg.webp?w=800&ssl=1&quality=75" alt="2026年12月16日環團與民代在立法院召開「南科四期生態補償花大錢、草鴞生態補償玩假的？」記者會。"></div><p align="center"><em>2026年12月16日環團與民代在立法院召開「南科四期生態補償花大錢、草鴞生態補償玩假的？」記者會。</em></p>
+
+想收到最新推播，加入我們的島line社群
+
+台南社大環境小組召集人黃煥彰指出，目前草鴞保育平台使用的近零淨損（NNL）評估，原有農地263公頃、林地222公頃，開發之後損失約200公頃農地、150公頃人工林。南科局最新版本，補償的農地約97公頃、人工林約141公頃，人工林是農地的1.454倍，農地補償不足。黃煥彰提出NNL換算方式不合理，他以西瓜田為例，原有118公頃，換算後補償不到30公頃，認為這隱含「人工林更值得保留，草地或農地可以犧牲的價值判斷」，他認為應照比率來做公平分配。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305204/conversions/01MA1JRB24CENHZ5WKDF4EYKTZ-webp.webp?w=800&ssl=1&quality=75" alt="黃煥彰提出NNL換算的不合理，認為農地補償面積太少。"></div><p align="center"><em>黃煥彰提出NNL換算的不合理，認為農地補償面積太少。</em></p>
+
+其中南科局提出的區外補償，三座台糖農場中，又以深坑子農場與南科四期開發範圍相鄰，具備串聯成整體生態廊道的條件，但深坑子農場90%以上都是人工林，要有多少比例改為適合草鴞利用的草生地成為討論焦點。黃煥彰從現有規劃來看，認為草生地比例過低，建議應避開草鴞生態熱區開發且保留生態廊道，維持大面積草生地，提供草鴞利用。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305201/conversions/01MA1JP0V0VJ84VBQXXWM4NZWQ-webp.webp?w=800&ssl=1&quality=75" alt="南科局局長鄭秀絨發言"></div><p align="center"><em>南科局局長鄭秀絨發言</em></p>
+
+​南科管理局表示，現在深坑子農場可立即轉作草生地的面積約有21%，後續仍將進行林相及生態調查，評估是否進一步調整草生地面積，不會以目前數字作為最終規劃。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305202/conversions/01MA1JP1RWP094ZRPMM187FKKH-webp.webp?w=800&ssl=1&quality=75" alt="南科局表示依照環團建議，將迴避產(ㄧ)-2區塊。"></div><p align="center"><em>南科局表示依照環團建議，將迴避產(ㄧ)-2區塊。</em></p>
+
+​另外， 南科四期開發基地內已出現兩處草鴞繁殖紀錄，其中一處位在產1-2 區塊，民間團體要求南科局迴避，南科管理局局長鄭秀絨在記者會上回應，將會迴避產1-2這塊地。
+
+​此外，台灣水資源保育聯盟理事長陳椒華反對將乾式滯洪池納入草鴞生態補償棲地的計算，負責規劃的台灣世曦工程顧問公司蕭勝雄經理回應，草鴞繁殖季在10月到隔年3月，並非汛期，在滯洪池的生態島設計上，團隊已經做到10年洪水頻率再加2公尺的高度，盡量符合草鴞的需求，並會種植白茅草等植物，讓草鴞及其他生物可以共用。
+
+不過，蘋果鳥里山環境信託基金會籌備處曾瀧永提出，梅雨和颱風季節會讓滯洪池蓄水淹沒，不利草鴞利用；加上滯洪池鄰近道路，草鴞還可能面臨路殺風險，若只營造棲地、未同步處理周邊道路威脅，反而可能形成生態陷阱。
+
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305205/conversions/01MA1JRBP68NK5J2S8FKV8KNSQ-webp.webp?w=800&ssl=1&quality=75" alt="蘋果鳥里山環境信託基金會籌備處曾瀧永提出，若只營造棲地、未同步處理周邊道路威脅，反而可能形成生態陷阱。"></div><p align="center"><em>蘋果鳥里山環境信託基金會籌備處曾瀧永提出，若只營造棲地、未同步處理周邊道路威脅，反而可能形成生態陷阱。</em></p>
+
+​對此，南科管理局表示NNL在國內尚未採用過，如何換算仍有討論空間，目前生態補償規劃尚未定案，將持續參考專家意見。隨著南科四期環評程序即將推進，草鴞棲地如何維持，以及生態補償能否真正落實，仍有待進一步釐清。
+
+<div align="center"><img src="https://i3.wp.com/ourisland.pts.org.tw/sites/default/files/field/image/1379-1-1s.jpg?w=800&ssl=1&quality=75" alt="沙崙的變局~從農場到生態科學園區"></div><p align="center"><em>沙崙的變局~從農場到生態科學園區</em></p>
+
+<div align="center"><img src="https://i3.wp.com/ourisland.pts.org.tw/sites/default/files/ourisland-favicon-2020-w100.png?w=800&ssl=1&quality=75"></div>
+
+
+---
 ### 以軍砲彈擊中聯合國設施 釀12傷、2名維和人員死亡
 
 *2026-12-17 07:34｜更新：2026-12-17 09:21｜彭耀祖*
@@ -480,9 +522,11 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 
 *2026-12-17 08:41｜彭耀祖*
 
+央行宣布明起升息半碼 終結自2024年以來「連10凍」
+
 中信金斥310億元併購安泰銀 「同股不同價」交易模式創首例
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305160%2Fconversions%2Fw8uzy1bfofnBVqMiSsMruS23wCPvjKF4ts0dx07T-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305160/conversions/w8uzy1bfofnBVqMiSsMruS23wCPvjKF4ts0dx07T-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 金融圈再傳出重大併購案，中信金宣布，以310億元取得安泰銀行100%股權，寫下國內金融業首例「同股不同價」的交易模式。兩家銀行合併後，總資產規模將突破8.1兆，躍升國銀第一，全台分行數更將擴增到210家，位居第2。
 
@@ -546,7 +590,7 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 
 日本東京的多摩動物園昨（15）日有一頭年輕灰狼脫逃，園區因此緊急關閉，幸好牠在1個小時之後就被找回來，沒有鬧出大事。而特別的是，這頭小狼的媽媽去（2025）年也曾經離家出走，母女倆都很擅長脫逃術。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305146%2Fconversions%2Fh14L5b7hh5Hwk8zzpkSgj42qB1KlOKiv8n74LbWR-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305146/conversions/h14L5b7hh5Hwk8zzpkSgj42qB1KlOKiv8n74LbWR-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 日本東京多摩動物園昨日傳出猛獸逃脫事件。上午約11時30分，灰狼圍欄中傳出巨響，隨後園方發現一頭8個月大的母狼鮑姆脫逃。園方緊急關閉園區，以免發生危險。
 
@@ -692,7 +736,7 @@ G20峰會落幕前發表的「多羅宣言」，也將人工智慧列為重要�
 
 國民黨面對九合一選舉挫敗，黨主席鄭麗文持續走訪地方，舉辦選後檢討，而今（16）日中常會上，也宣布金門縣立委補選，拍板徵召前金門縣長楊鎮浯出戰。對於國民黨團呼籲能盡早推出2028人選，鄭麗文傍晚會面台中市長盧秀燕，雙方除了討論台中立委補選，也可能包含黨內整合、2028總統提名，引發關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305134%2Fconversions%2FMaGqEF0qj1vlvh00V7mVNKCmIbhmMxAbDRveMAYE-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305134/conversions/MaGqEF0qj1vlvh00V7mVNKCmIbhmMxAbDRveMAYE-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 國民黨主席鄭麗文表示，「我們今天就在中常會來完成徵召楊鎮浯的這個程序，跟我們的常會報告。」
 
@@ -798,7 +842,7 @@ G20峰會落幕前發表的「多羅宣言」，也將人工智慧列為重要�
 
 日本再次傳出高齡「老老照護」的人倫悲歌，東京一名80歲男子，照顧已經完全失能的100歲母親長達8年，去（2025）年11月，因為母親病情突然惡化，加上自己已經罹患癌症、慢性腎臟病，妹妹也因為癌症末期無法分擔，最後男子在身心崩潰、對未來絕望下，悶死母親並報警自首。這起案件經過多次開庭後，東京地院最終判處他3年有期徒刑、緩刑4年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305123%2Fconversions%2FYwczPZgzPgM7ck95mmrTPLtYCnuKJbyGV0KWQjsZ-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305123/conversions/YwczPZgzPgM7ck95mmrTPLtYCnuKJbyGV0KWQjsZ-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 從法庭速寫上，能看到80歲的男子坐著輪椅出庭，進行庭審。日本再次傳出「老老照護」的悲劇，東京有80歲男子渡部真人，在罹患慢性病同時，還得照顧已經完全失能的100歲母親，長達8年，最後在身心俱疲與對未來的絕望下，悶死母親、報警自首。
 
@@ -988,7 +1032,7 @@ PETA亞洲善待動物組織倡議專員林婷憶指出，「有高淘汰的賽�
 
 台灣網路資訊中心公布2026年《台灣網路報告》，調查結果顯示，台灣民眾整體上網率已達93.2%，是史上首度突破9成；生成式AI使用率則達52.45%，創下首度超過半數紀錄。進一步檢視AI融入日常生活情況，有近9成民眾曾看過AI生成影片，但與此同時，民眾對自身查證新聞能力信心比例，則從去 （2025）年的57.11％下降至53.48％。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305116%2Fconversions%2F04cLpBISTFpiUYQDmMPVcwjshYbMI7prTCN6yl9E-cover_lg.webp&q=75" alt="2026年《台灣網路報告》出爐，全台已有過半數民眾曾使用生成式AI。（圖／美聯社）"></div><p align="center"><em>2026年《台灣網路報告》出爐，全台已有過半數民眾曾使用生成式AI。（圖／美聯社）</em></p>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305116/conversions/04cLpBISTFpiUYQDmMPVcwjshYbMI7prTCN6yl9E-cover_lg.webp?w=800&ssl=1&quality=75" alt="2026年《台灣網路報告》出爐，全台已有過半數民眾曾使用生成式AI。（圖／美聯社）"></div><p align="center"><em>2026年《台灣網路報告》出爐，全台已有過半數民眾曾使用生成式AI。（圖／美聯社）</em></p>
 
 台灣網路資訊中心15日公布2026年 《台灣網路報告》 ，調查結果顯示，國人整體上網率已達93.2％，是史上首度突破9成；生成式AI使用率則達52.45%，比2025年增加9.26個百分點，創下首度超過半數紀錄。
 
@@ -1024,7 +1068,7 @@ PETA亞洲善待動物組織倡議專員林婷憶指出，「有高淘汰的賽�
 
 容君當時曾經試過在網路上預約門診，一般的皮膚科、內科、外科、牙科，只要填資料基本上都可以完成掛號的手續，「但當我要掛的是精神科的時候，系統就會跳出一個框框，說明未成年需有監護人陪同才能預約。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305097%2Fconversions%2F01M9Z31VHQ97MS6HM5VRMNA42N-webp.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305097/conversions/01M9Z31VHQ97MS6HM5VRMNA42N-webp.webp?w=800&ssl=1&quality=75"></div>
 
 無論是醫院的精神科、或身心科診所，常常會擋下沒有監護人陪同的未成年病患。容君也有朋友發生類似情況，後來由媽媽陪同，雖然獲得醫生問診，但當下仍有壓力，「有一些事情就是不想讓媽媽知道，因為壓力可能是來自於媽媽。」
 
@@ -1038,7 +1082,7 @@ PETA亞洲善待動物組織倡議專員林婷憶指出，「有高淘汰的賽�
 
 而《精神衛生法》雖然有規定，讓滿14歲的青少年可以自行同意治療，卻只限於電痙攣這類特殊療法，一般門診並不適用，陽明交通大學公共衛生研究所副教授雷文玫表示，美國部分州相反的是規定電痙攣需要父母同意，「我國的精神衛生法反而是在一般治療上，沒有允許兒童青少年可以自己求助。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305098%2Fconversions%2F01M9Z31W3PTJAWY1WC4BV185JQ-webp.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305098/conversions/01M9Z31W3PTJAWY1WC4BV185JQ-webp.webp?w=800&ssl=1&quality=75"></div>
 
 因為這些規定，容君一直到成年後才得到醫療協助，後來因為自傷被送急診，藏了許久的祕密才隨著醫療通報，被父母知道他有看身心科，「我光是應付我自己狀況都來不及，我根本沒有其他的餘力去處理我家人對我的各種質疑、想法。」
 
@@ -1050,13 +1094,13 @@ PETA亞洲善待動物組織倡議專員林婷憶指出，「有高淘汰的賽�
 
 要打開這扇門，修法是關鍵之一。在國外已有制度讓具備成熟度的青少年自己做醫療決定。美國部分州的法院採用「成熟未成年人原則」，只要青少年足以理解治療的性質與後果，就能自己同意就醫。明尼蘇達、紐澤西州直接立法，16歲就能自己接受門診心理治療；加州更放寬到12歲，只要專業人員認為孩子夠成熟，就能自行接受門診心理諮商。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305099%2Fconversions%2F01M9Z31WCBKJY87VBY7Z5XM676-webp.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305099/conversions/01M9Z31WCBKJY87VBY7Z5XM676-webp.webp?w=800&ssl=1&quality=75"></div>
 
 雷文玫認為，原則上醫生還是要讓父母親參與，但如果醫生判斷這個青少年夠成熟，經過勸說還是不願意讓父母知道，而且通知反而不利於兒童的利益，就賦予醫師裁量權，可以在沒有告知父母的情況下提供治療。
 
 另一個關鍵是醫療資源，全台18歲以下人口約320萬人，但專精兒少精神醫療的醫師卻不到400人。李俊宏坦言，目前各縣市兒青專科醫師的分布一定是不均勻的，「在欠缺的地方，現在還是由一般精神科醫師，負擔起這個重責大任。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305100%2Fconversions%2F01M9Z31WJZGXZJ0GGH4HWTJXRT-webp.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305100/conversions/01M9Z31WJZGXZJ0GGH4HWTJXRT-webp.webp?w=800&ssl=1&quality=75"></div>
 
 在診間之外，還有其他支持系統能接住受精神疾病所苦的年輕人嗎？2012年開辦的真福之家，引進源自美國的「會所模式」，成員不叫病人，而是「會員」，和工作人員平起平坐，一起討論、決定會所大小事。每天的工作日裡，有人負責午餐料理，有人撰寫刊物、接聽電話，也有人擔任導覽；準備好了，還能透過「過渡性就業」，一步步回到校園或職場。
 
@@ -1088,7 +1132,7 @@ Thâm hụt thương mại của Mỹ đối với Việt Nam tiếp tục xu h�
 
 Gần đây, một đơn vị nước ngoài đăng tải thông tin cho biết sẽ chi trả 500 USD mỗi năm cùng dịch vụ định vị miễn phí để thu hút người dân Đài Loan lắp đặt các trạm định vị thuộc hệ thống vệ tinh GNSS. Tuy nhiên, hệ thống này bị nghi ngờ có liên quan đến tổ hợp công nghiệp quốc phòng Trung Quốc, làm dấy lên lo ngại dữ liệu thu thập được có thể được sử dụng để nâng cao độ chính xác trong các cuộc tấn công bằng tên lửa và máy bay không người lái của Trung Quốc.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305114%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305114/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Gần đây, đơn vị cung cấp dịch vụ định vị chính xác cao ở nước ngoài GEODNET đã tung quảng cáo về một thiết bị định vị toàn cầu GNSS có hình dáng giống chiếc đĩa. Theo đó, người dùng chỉ cần lắp thiết bị này lên mái nhà, là có thể nâng cao độ chính xác của tín hiệu định vị GPS quanh khu vực.
 
@@ -1110,7 +1154,7 @@ Trước nguy cơ can thiệp bầu cử có chủ đích từ Trung Quốc, C�
 
 Diễn đàn Đài Bắc – Thượng Hải đã được khai mạc vào hôm nay, với đoàn đại biểu khoảng 100 người do Phó Thị trưởng Thượng Hải Lư Sơn dẫn đầu sang thăm Đài Loan. Tuy nhiên, cùng thời điểm, hoạt động quân sự gây sức ép của Trung Quốc quanh Đài Loan vẫn tiếp diễn. Thị trưởng Đài Bắc Tưởng Vạn An nhấn mạnh, đối đầu giữa hai bờ eo biển càng giảm thì cơ hội thúc đẩy đối thoại hòa bình và cùng phát triển thông qua Diễn đàn sẽ càng được mở rộng.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305113%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305113/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Diễn đàn Thành phố Đài Bắc - Thượng Hải chính thức diễn ra vào ngày 16; nghệ sĩ Đào Tinh Oánh đảm nhận vai trò người dẫn chương trình, phá vỡ thông lệ trước đây khi người dẫn thường là các quan chức, học giả hoặc đại diện giới doanh nghiệp.
 
@@ -1124,7 +1168,7 @@ Chính quyền Thành phố Đài Bắc và Thượng Hải đã ký kết hai b
 
 Mưa sao băng Song Tử năm nay hoạt động từ ngày 4 đến ngày 20 tháng 12, với mật độ cực đại có thể lên đến 150 vệt mỗi giờ. Các khu vực Trung Nam bộ được đánh giá là những địa điểm quan sát lý tưởng nhất; tuy nhiên, tại Nam Đầu, một sinh viên đại học đã bị trượt xuống sườn dốc vào rạng sáng hôm qua khi đi ngắm mưa sao băng, rất may nạn nhân vẫn tỉnh táo và bình an sau khi được đưa đến bệnh viện.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305112%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305112/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Hòa nhịp cùng trào lưu săn mưa sao băng đợt này, nhiều gia đình đã tìm đến Công viên She-ding tại Kenting, và sử dụng chế độ tiểu hành tinh trên máy quay ghi lại trọn vẹn khoảnh khắc mưa sao băng Geminids (Song Tử) vào rạng sáng 13/12. Đến tối 14, tại khu vực bãi đỗ xe hồ Mei-nong cũng ghi nhận người dân quan sát được 3 vệt sao băng chỉ trong vòng 30 phút, ngoài ra nhiều người cũng tập trung về Qi-jin để chiêm ngưỡng hiện tượng thiên văn này.
 
@@ -1146,26 +1190,6 @@ Dù mưa sao băng dễ dàng quan sát bằng mắt thường, nhưng việc ch
 
 Hiện nay, tại Đài Loan, việc tiếp cận thuốc tránh thai bắt buộc phải thông qua thăm khám và kê đơn của bác sĩ. Bộ Y tế và Phúc lợi Đài Loan cho biết trong thời gian tới sẽ tham khảo mô hình đang được triển khai tại Nhật Bản, cho phép đồng thời việc mua thuốc theo đơn của bác sĩ và sử dụng thuốc theo hướng dẫn của dược sĩ. Dự kiến quy định pháp lý sẽ hoàn tất vào quý I năm sau, sau đó sẽ thí điểm tại một số nhà thuốc.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305111%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305111/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Trong trường hợp quan hệ tình dục không sử dụng biện pháp bảo vệ và không có ý định mang thai, chị em phụ nữ cần nhanh chóng đến cơ sở y tế để được kê đơn và sử dụng thuốc trong khoảng thời gian có hiệu quả nhằm giảm nguy cơ mang thai. Trong thời gian tới, Đài Loan dự kiến sẽ áp dụng theo mô hình của Nhật Bản để điều chỉnh quản lý thuốc tránh thai khẩn cấp theo hướng song song hai kênh: bên cạnh hình thức kê đơn của bác sĩ như hiện nay, sẽ bổ sung thí điểm cho phép dược sĩ đánh giá và hướng dẫn sử dụng thuốc. Bộ Y tế và Phúc lợi cho biết, sớm nhất trong quý I năm sau sẽ hoàn tất thủ tục pháp lý và chọn một số nhà thuốc để thí điểm. Chính sách này được kỳ vọng có thể giúp phụ nữ tiếp cận thuốc tránh thai khẩn cấp kịp thời, an toàn, chuyên nghiệp, thuận tiện và đảm bảo quyền riêng tư.
-
-
----
-### ผู้ให้บริการต่างชาติ ชักจูง ปชช. ตั้งสถานีฐานระบุตำแหน่งบนดาดฟ้า
-
-*2026-12-16 18:24｜จารุวรรณ สุทธิธนกูล*
-
-สวัสดีค่ะขอต้อนรับเข้าสู่ PTS โฟกัสไต้หวัน ประจำวันที่ 16 ธันวาคม กับดิฉัน มณฑิรา ไชยวุฒิ คุณผู้ชมคะ ช่วงที่ผ่านมามีบริษัทต่างชาติประกาศรับสมัครผ่านทางออนไลน์ โดยเสนอค่าตอบแทนปีละ 500 ดอลลาร์สหรัฐ เพื่อจูงใจให้ประชาชนไต้หวันติดตั้งสถานีอ้างอิงระบบดาวเทียมนำทางทั่วโลก อย่างไรก็ตาม ระบบดังกล่าวถูกแฉว่ามีความเชื่อมโยงกับการทหารของจีน ซึ่งอาจถูกนำไปใช้เพิ่มความแม่นยำในการโจมตีจากกองทัพจีนได้
-
-GEODNET ผู้ให้บริการระบุตำแหน่งความแม่นยำสูงจากต่างประเทศ โฆษณาชูจุดเด่นว่าติดตั้งง่าย เพียงวางบนดาดฟ้าก็ช่วยเพิ่มความแม่นยำของ GPS โดยรอบได้
-
-จ่ายปีละ 500 ดอลลาร์สหรัฐ พร้อมบริการระบุตำแหน่งฟรี ดึงดูดประชาชนให้ติดตั้งสถานีฐานระบบดาวเทียมนำทางทั่วโลก (GNSS) ทั่วไต้หวันแล้ว 47 จุด แต่กลับมีรายงานว่า GEODNET อาจเกี่ยวพันกับอุตสาหกรรมกลาโหมจีน ที่อาจช่วยให้ขีปนาวุธและโดรนของจีนยิงแม่นขึ้น แม้บริษัทจะออกมาปฏิเสธว่าไม่เกี่ยวข้องกับกองทัพจีน แต่สำนักงานความมั่นคงแห่งชาติของไต้หวัน (NSB) ทราบพิกัดทั้ง 47 จุดแล้ว ซึ่งครอบคลุมค่ายทหารราว 70 แห่ง โดยประเมินว่ากระทบความมั่นคงของชาติ พร้อมเตรียมเดินหน้าตรวจสอบและกวาดล้าง
-
-==เฉินจวิ้นอวี่ สส. พรรค DPP vs. ไช่หมิงเยี่ยน ผอ. สำนักงานความมั่นคงแห่งชาติไต้หวัน (NSB)== ทราบพิกัดทั้ง 47 แห่งแล้ว บางจุดรู้ละเอียดถึงเลขที่บ้าน พื้นที่โดยรอบในรัศมี 20 กิโลเมตร ครอบคลุมค่ายทหารประมาณ 70 แห่ง รวมถึงฐานทัพชิงเฉวียนกัง เบื้องหลังอาจมีเครือข่ายที่คอยประสานงานเป็นระบบ คอยช่วยจีนระบุพิกัดเป้าหมายทางทหาร?
-
-นอกจากนี้ ยังมีรายงานว่า พบกลุ่มอิทธิพลมืดเปิดร้านอาหารใกล้ค่ายทหารบังหน้าเพื่อปล่อยเงินกู้นอกระบบ ล่อลวงทหารไต้หวันให้ข้อมูลแลกเงินกู้
-
-==ไช่หมิงเยี่ยน ผอ. สำนักงานความมั่นคงแห่งชาติไต้หวัน (NSB)== เป็นไปได้ว่าจีนอาจใช้จุดนี้ ผูกมิตรกับกำลังพลของเรา หรือยื่นผลประโยชน์ล่อใจ เพื่อแลกกับข้อมูลข่าวกรองทางทหาร
-
-ทั้งนี้ เพื่อรับมือกับการแทรกแซงการเลือกตั้งของจีน สำนักงานความมั่นคงแห่งชาติไต้หวัน ยังใช้ AI ค้นหาและติดตามบัญชีต้องสงสัย พร้อมจัดตั้งกลไกตรวจสอบแล้ว

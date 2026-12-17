@@ -298,10 +298,6 @@ Google的人工智能聊天機械人Gemini如今已廣泛供用戶使用，並�
 
 他說：「最重要的是與家人相聚，包括我的兄弟和他的伴侶、侄兒，以及表親。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
-
 尼克表示，他會選擇喝健怡可樂，而在飲食方面，他只有一項原則：「我不會告訴自己甚麼都不能吃，因為這樣反而會令你更想吃。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff23e%2Flive%2F0c0b1e60-f329-11f1-be71-e7f20e05de79.jpg.webp&q=75" alt="一名留著鬍子、穿著灰色上衣的男子直視著鏡頭。"></div><p align="center"><em>一名留著鬍子、穿著灰色上衣的男子直視著鏡頭。</em></p>
@@ -392,7 +388,7 @@ Google的人工智能聊天機械人Gemini如今已廣泛供用戶使用，並�
 
 還有不少人原本未必特別關注這個問題，但如今被要求認真思考時，也開始懷疑，在娛樂和資訊選擇近乎無限的今天，BBC究竟還有多大價值，以及自己所付的錢是否物有所值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7c79%2Flive%2Fd9647400-f938-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="習近平和特朗普在G20上對話"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5f2%2Flive%2Fafc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp&q=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
 
 這些反對聲音相當響亮。到目前為止，除了政府官員，許多支持BBC的人士卻未有積極站出來，宣揚BBC的價值和重要性。
 
@@ -480,7 +476,7 @@ BBC在徵收和追繳現行電視牌照費方面，本來就面對不少問題�
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7c79/live/d9647400-f938-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="習近平和特朗普在G20上對話"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5f2%2Flive%2Fafc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp&q=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
 
 親子鑑定之所以未能確認她是孩子的生母，是因為從基因鑑定的結果來看，莉迪雅其實是孩子們的姨母。
 
@@ -746,9 +742,9 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 
 早前，特朗普政府對古巴實施近乎全面的燃料封鎖、進一步收緊制裁，並以前所未有的謀殺罪名起訴古巴前領導人勞爾·卡斯特羅（Raúl Castro，勞爾·卡斯楚）。華盛頓與哈瓦那的關係急劇惡化。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
 
 專家表示，目前華盛頓很可能繼續向哈瓦那施加經濟和政治壓力。
 
@@ -870,7 +866,7 @@ Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長�
 
 競爭對手OpenAI的行政總裁薩姆·奧爾特曼（Sam Altman）也表示，他相信奇點已非常接近。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7c79%2Flive%2Fd9647400-f938-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="習近平和特朗普在G20上對話"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5f2%2Flive%2Fafc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp&q=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
 
 不過，也有人認為這些言論只是企業為旗下產品製造的營銷噱頭。
 
@@ -1096,9 +1092,9 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 特斯拉對獲得批准表示歡迎，並指「目前尚未有進一步消息公布這套軟件何時會在英國推出，但我們認為這是朝着在英國推出邁出了積極的一步。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
 
 該公司表示，這套系統「允許客戶的車輛在司機主動監督、只需極少干預的情況下，幾乎可以駕駛到任何地方」。
 
@@ -1472,8 +1468,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 他指出，特朗普今年早些時候已曾親自接機，而此次G20屬於多邊峰會，並非正式的雙邊國事訪問，因此適用一般外交禮賓慣例。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp?w=1200&ssl=1&quality=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
@@ -1557,8 +1551,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 自特朗普於2025年重返白宮以來，主要科技公司的老闆似乎成為美國總統身邊的常客。
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
 

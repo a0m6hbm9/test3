@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T09:15:11+00:00</updated>
+  <updated>2026-12-17T10:00:24+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,40 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/kalani-brooks-assault-charge-country-football/107514326</id>
+    <title>Country footy player admits coward punching opponent</title>
+    <updated>2026-12-17T10:00:24+00:00</updated>
+    <author>
+      <name>Gabrielle Becerra Mellet</name>
+    </author>
+    <content type="html"><![CDATA[<p>Kalani Brooks has pleaded guilty to assault occasioning bodily harm over the on-field attack, which also left him with a mammoth 32-week suspension.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/kalani-brooks-assault-charge-country-football/107514326"/>
+    <summary>Kalani Brooks has pleaded guilty to assault occasioning bodily harm over the on-field attack, which also left him with a mammoth 32-week suspension.</summary>
+    <category term="Assault"/>
+    <category term="Courts"/>
+    <published>2026-12-17T10:00:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/pfas-forever-chemicals-fish-warning-townsville-queensland/107510224</id>
+    <title>Seafood from popular fishing spots too contaminated to eat, doctors warn</title>
+    <updated>2026-12-17T09:34:36+00:00</updated>
+    <author>
+      <name>Chloe Chomicki and Emily Anderson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Residents of Australia's largest defence city are being warned that seafood from some popular fishing spots is contaminated with PFAS.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/pfas-forever-chemicals-fish-warning-townsville-queensland/107510224"/>
+    <summary>Residents of Australia's largest defence city are being warned that seafood from some popular fishing spots is contaminated with PFAS.</summary>
+    <category term="Water Pollution"/>
+    <category term="Fishing and Aquaculture Industry"/>
+    <category term="Environmental Health"/>
+    <category term="Defence Forces"/>
+    <published>2026-12-17T09:34:36+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604</id>
-    <title>Breaking: Philippines Senate convicts vice-president over unexplained wealth</title>
+    <title>Philippines Senate convicts vice-president over unexplained wealth</title>
     <updated>2026-12-17T09:15:11+00:00</updated>
     <author>
       <name>Tim Swanston</name>
@@ -65,7 +97,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/forrest-wa-weirs-dismissed-over-fears-for-sacred-serpent/107513646</id>
-    <title>Sacred serpent trumps Andrew Forrest in WA irrigation project</title>
+    <title>Billionaire suffers renewed setback over plans to alter Pilbara river</title>
     <updated>2026-12-17T08:20:04+00:00</updated>
     <author>
       <name>Alistair Bates</name>
@@ -344,39 +376,11 @@
     <author>
       <name>Arianna Levy</name>
     </author>
-    <content type="html"><![CDATA[<p>Daniel Alan Ewing appeared before Brisbane Magistrates Court on Thursday morning in prison greens after being arrested on Wednesday night.
+    <content type="html"><![CDATA[<p>Dan Ewing appeared before Brisbane Magistrates Court on Thursday morning in prison greens after being arrested on Wednesday night.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-17/home-and-away-actor-daniel-ewing-refused-bail-rape-charges/107513284"/>
-    <summary>Daniel Alan Ewing appeared before Brisbane Magistrates Court on Thursday morning in prison greens after being arrested on Wednesday night.</summary>
+    <summary>Dan Ewing appeared before Brisbane Magistrates Court on Thursday morning in prison greens after being arrested on Wednesday night.</summary>
     <category term="Sexual Offences"/>
     <published>2026-12-17T04:55:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/newcastle-knights-nrl-jacob-saifiti-depart-jack-bostock/107511286</id>
-    <title>Saifiti to leave Knights as Bostock firms to join Newcastle in 2028</title>
-    <updated>2026-12-17T04:54:42+00:00</updated>
-    <author>
-      <name>Bridget Murphy</name>
-    </author>
-    <content type="html"><![CDATA[<p>Newcastle are set to lose Jacob Saifiti in free agency but the Knights are also set to sign a major name with Jack Bostock all but certain to head to the Hunter in 2028.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/newcastle-knights-nrl-jacob-saifiti-depart-jack-bostock/107511286"/>
-    <summary>Newcastle are set to lose Jacob Saifiti in free agency but the Knights are also set to sign a major name with Jack Bostock all but certain to head to the Hunter in 2028.</summary>
-    <category term="NRL"/>
-    <published>2026-12-17T04:54:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/sa-apostle-broikos-operation-ironside-jailed/107510826</id>
-    <title>Young man jailed for distributing encrypted devices to bikies</title>
-    <updated>2026-12-17T04:51:44+00:00</updated>
-    <author>
-      <name>Olivia Mason</name>
-    </author>
-    <content type="html"><![CDATA[<p>Apostle Alexi Broikos, the youngest offender arrested as part of Operation Ironside, has been jailed for distributing encrypted devices to Comanchero members.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/sa-apostle-broikos-operation-ironside-jailed/107510826"/>
-    <summary>Apostle Alexi Broikos, the youngest offender arrested as part of Operation Ironside, has been jailed for distributing encrypted devices to Comanchero members.</summary>
-    <category term="Courts"/>
-    <published>2026-12-17T04:51:44+00:00</published>
   </entry>
 </feed>

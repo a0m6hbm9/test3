@@ -38,8 +38,6 @@
 
 • 州级政府机构：6 家(其中1起攻击成功)
 
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
 <div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
@@ -157,8 +155,6 @@
 （法新社布鲁塞尔16日电） 以色列军队今天发射炮弹击中叙利亚南部一处联合国设施，造成4名尼泊尔维和人员丧生。以军宣称这是误击。欧洲联盟（EU）随后对以色列宣布调查表示肯定。
 
 欧盟发言人艾拉努尼（Anouar El Anouni）在网路发文说，欧盟对这些人员丧生感到「悲痛」。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 即将卸任的联合国秘书长古特瑞斯（Antonio Guterres）告诉媒体：「以色列已承认以军炮火击中他们的据点，而且并非蓄意。」
 
@@ -305,8 +301,6 @@
 （法新社旧金山16日电） 美国联邦贸易委员会（FTC）今天宣布，针对违反儿童隐私法规的指控，Google同意支付创纪录的10亿美元。
 
 Google在部落格表示，全球各地的学校与家长「未来几个月内」将可选择要为儿童开启哪一种搜寻版本。
-
-<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 Google因向年幼用户推销AI产品招致攻击后，上个月已同意为儿童关闭预设工具。不过，Google当时表示，学校无法让学生使用不含AI功能的Google搜寻。
 
@@ -1351,6 +1345,62 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 艾思普雷雅就职总统前，曾于7月承诺上任后将与古巴和尼加拉瓜断交。
 
 哥伦比亚政府9月时也宣布与伊朗断交，成为拉丁美洲国家中，最新一个与美国宿敌伊朗切断关系的华府盟友。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 日本尼崎市抗告 盼法院推翻受理海外同婚命令
+
+*2026-12-15 09:20｜更新：2026-12-15 09:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92543830.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社东京15日电） 日本法院本月命令兵库县尼崎市受理一名日本人与其同性伴侣在法国的结婚证书。不过尼崎市不服，今天表示已向高等法院提出即时抗告。
+
+这对佳偶为日本人与法国人。她们2018年在法国结婚，目前住在法国。法国承认同性婚姻。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+她们根据日本的户籍法，使用在法国的结婚证书副本等文件，于2023年向礼在日本的户籍地尼崎市办理结婚。
+
+不过，尼崎市以「宪法、民法是以男女之间的婚姻为前提，并未规定同性之间的婚姻」为由拒绝受理。这对伴侣因此不服，向家事法院提出异议。
+
+神户家事法院尼崎分部本月1日指出，国民接受同性婚姻的意识正在逐渐普及，并认定规定婚姻制度的日本宪法第24条「容许同性婚姻」。
+
+神户家事法院最后认定，「只要『民法』与『户籍法』尚未将同性婚姻纳入制度，在日本国内便无法透过申办使同性婚姻成立；但对于日本人在外国成立的同性婚姻，则可以判断其法律效力。」
+
+两人的律师团表示，这似乎是日本司法首度认定，在海外成立的同性婚姻依日本法律也具有法律效力。
+
+尼崎市长松本真今天说明，「包含申办结婚在内的户籍事务，被定位为法定受托事务（国家委托地方办理的事务），而处理户籍事务本来是中央的责任，必须确保能适当地处理。」
+
+松本真接着表示，「这次的判决结果会对全国统一执行的户籍事务产生很大的影响，因此与国家协议后，已提出即时抗告」。
+
+由于尼崎市提出即时抗告，这项司法判断尚未定谳，案件将移交大阪高等法院审理。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 英相柏南：中国总理访英期间　将获英王邀请访行宫
+
+*2026-12-15 08:50｜更新：2026-12-15 09:05｜SWI swissinfo.ch*
+
+英相柏南：中国总理访英期间 将获英王邀请访行宫
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92543554.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社伦敦14日电） 英国首相柏南今天宣布，英王查尔斯三世（King Charles III）将于中国国务院总理李强下个月访问英国期间，邀请他前往位于苏格兰的王室行宫巴尔莫勒尔堡。
+
+李强将成为2015年中国国家主席习近平访英以来，访问英国的最高层级中国官员，此举显示双方均有意修复两国关系。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75" alt="ad manager 中文，男性 阅读 平板电脑 新闻"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+柏南（Andy Burnham）在美国佛罗里达州举行的20国集团（G20）领袖峰会场边向习近平表示：「今天这场会晤之后，双方发展关系的下一步，将是明年1月中国国务院总理李强访问英国。我非常高兴今天能亲自与您会面。」
+
+柏纳姆还告诉习近平，英王将邀请李强总理前往苏格兰的巴尔莫勒尔堡（Balmoral Castle）。
 
 在 Google 上优先显示 Swissinfo
 

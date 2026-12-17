@@ -6,7 +6,7 @@
 
 
 ---
-### 你家中有足夠應急物資儲備嗎？
+### 家中應急物資儲備充足嗎？
 
 *2026-12-17 15:54*
 
@@ -94,7 +94,7 @@ Woolworths 上周遭網絡攻擊後，網購及送貨服務預計延至 2027 年
 
 
 ---
-### Koveve: Proud to be Jewish and Pasifika - 【SBS Examines】《Our Pacific》Koveve 為身為猶太人與太平洋島民身份而驕傲
+### Koveve: Proud to be Jewish and Pasifika - 【SBS Examines】《Our Pacific》Koveve為身為猶太人與太平洋島民身份而驕傲
 
 *2026-12-16 16:37*
 

@@ -1,3 +1,23 @@
+### UK's Andy Burnham unveils 10-year 'Hope for Britain' plan
+
+*2026-12-17 10:37*
+
+Closer ties with the EU are part of Prime Minister Andy Burnham's 10-year plan for Britain. He has said he also wants to undo 40 years of damage he blames on deregulation and privatization.
+
+標籤：News
+
+
+---
+### MLS Final: Müller's Whitecaps fight for more than a title
+
+*2026-12-17 09:55*
+
+A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Thomas Müller promised the Whitecaps would be back in 2026. But winning the title would do little to ease the pain their fans may soon feel.
+
+標籤：Sports
+
+
+---
 ### Philippine VP Sara Duterte impeached by Senate, ousted from office
 
 *2026-12-17 09:14*
@@ -112,7 +132,7 @@ The decision is a setback for the far-right presidential front-runner ahead of n
 
 *2026-12-16 20:36*
 
-So far, many Ukrainians with jobs were able to able to obtain military deferments but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.
+So far, many employed Ukrainians have been able to obtain military deferments, but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.
 
 標籤：World
 
@@ -175,26 +195,6 @@ Israel's military confirmed that an artillery shell hit a UN facility in souther
 The agreement signed between India and the EU will regulate free trade among approximately 2 billion people, accounting for about 25% of the global GDP.
 
 標籤：News
-
-
----
-### Iran: How war and poverty are militarizing classrooms
-
-*2026-12-16 14:31*
-
-As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.
-
-標籤：World
-
-
----
-### India-US trade deal: What's at stake for the Indian economy?
-
-*2026-12-16 14:27*
-
-India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some remain wary of its potential impact.
-
-標籤：World
 
 
 ---

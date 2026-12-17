@@ -1,3 +1,31 @@
+### https://youtube.com/shorts/kfPtaaz5WKE?si=8ohllo_iPmk8Zdtc
+
+*2026-12-17 10:47｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/kfPtaaz5WKE?si=8ohllo_iPmk8Zdtc
+
+
+---
+### https://shorturl.at/KVsrm
+
+*2026-12-17 09:34｜Cofacts 真的假的（社群查核資料）*
+
+https://shorturl.at/KVsrm
+
+
+---
+### 大家好，此群已經被機器人入侵，導致我那個群主皇冠帳號被封禁了，現在管理不了群組，群組準備大調整
+
+*2026-12-17 09:34｜Cofacts 真的假的（社群查核資料）*
+
+大家好，此群已經被機器人入侵，導致我那個群主皇冠帳號被封禁了，現在管理不了群組，群組準備大調整
+
+1.主群不用退，大家進入二群，配合版主篩選機器人.沒進備用群的將默認為機器人，會移除群組
+
+2.群管理重新選舉，有能力，有責任，有時間的人優先考慮，大家可以在二群表達自己的觀點，謝謝大家理解配合
+
+
+---
 ### 【UrMart 優馬選品｜您的配送扣款方案通知】
 
 *2026-12-17 08:07｜Cofacts 真的假的（社群查核資料）*
@@ -1269,73 +1297,3 @@ https://www.youtube.com/shorts/Wx-5EfNWML4
 *2026-12-16 14:24｜Cofacts 真的假的（社群查核資料）*
 
 https://youtu.be/MpIfBZPbNbg?si=16wL6Vb87HgrEMZy
-
-
----
-### 10:14 1
-
-*2026-12-16 14:15｜Cofacts 真的假的（社群查核資料）*
-
-10:14 1
-
-<
-
-我們無法處理你的付款收件匣
-
-Spotify 下午2:54
-
-寄給 me v
-
-Spotify
-
-我們無法處理你的付
-
-款。
-
-我們未能收到你的 Premium for Students
-
-付款。請花幾分鐘查看付款詳細資料並再次
-
-檢查關聯帳戶中的餘額。我們會在未來幾天
-
-內再次嘗試處理此付款。
-
-Spotify
-
-更新資料
-
-← 回覆
-
-→ 轉寄
-
-51
-
-
----
-### https://www.facebook.com/share/r/1MAGhGEzKx/?mibextid=wwXIfr
-
-*2026-12-16 14:09｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1MAGhGEzKx/?mibextid=wwXIfr
-
-
----
-### 台灣不應依賴軍事防禦,
-
-*2026-12-16 14:04｜Cofacts 真的假的（社群查核資料）*
-
-台灣不應依賴軍事防禦,
-
-「必須相信習近平」
-
-大陸軍力強大很多,
-
-台灣無法獲勝」
-
-馬英九
-
-他馬的
-
-匪諜
-
-\#RFA 2024.01.10

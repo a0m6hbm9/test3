@@ -1,74 +1,24 @@
-### 紅十字會尋人呼籲：父親尋失聯逾30年子女 盼親口道歉了遺憾
+### 新地及載通獲批啟德智慧綠色集體運輸系統 全程收費約6元
 
-*2026-12-17 08:32｜獨媒報導*
+*2026-12-17 06:54｜獨媒報導*
 
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/202612173.png"></div>
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/20261217_1437-01.jpg"></div>
 
-【獨媒報導】香港紅十字會尋人服務今年踏入75周年，今日（12月17日）舉行分享會，為一名與子女失聯逾30年的父親發出尋人呼籲。
+（獨媒報導）新鴻基地產發展有限公司及載通國際控股有限公司旗下子公司綠色智軌集團有限公司，獲批啟德智慧綠色集體運輸系統項目，中標價格為33億元。項目全長約3.5公里，沿線設有6個高架車站，連接港鐵啟德站，料於2031年投入服務。
 
-現年72歲的李明耀，年輕時曾誤入歧途並染上毒癮，因而與家人關係破裂，其後失聯。後來他痛改前非戒毒並修讀神學，至今已成功戒毒30年。李明耀近年健康情況轉差，加上半年前發現自己患上腦退化症，使他更盼望有機會與子女重逢。
+本身是九巴母公司載通昨日稱，系統全程收費料約6元，亦將於九巴設轉乘優惠。全程行車時間將為10分鐘，每日服務時間為早上6時至凌晨1時。
 
-縱然他內心掙扎、不希望影響子女生活，但他仍然希望自己能在失去記憶之前，尋找到現年48歲的兒子李煒建及43歲的女兒李慧妍，向他們道歉，說一聲「對唔住」，以了卻遺憾，「我想同佢哋講，當年我錯咗。」
+<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55713052941_56981692da_b.jpg?w=800&ssl=1&quality=75" alt="6tarsukDktedlV9a9I3mPDtEvue4kWpbwBMVr8ATFa8"></div><p align="center"><em>6tarsukDktedlV9a9I3mPDtEvue4kWpbwBMVr8ATFa8</em></p>
 
-痛改前非戒毒30年 內心掙扎盼重逢
+啟德系統採用中國中車提供的膠輪式智能軌道快運系統，毋須鋪設路軌及架設架空電纜。綠色智軌將負責系統的融資、設計、建造、營運及維修。當局同時批出沿線三幅用地的物業發展權，作為項目的財務資助。
 
-現年72歲的李明耀，年輕時曾誤入歧途並染上毒癮，因而與家人關係破裂。1991年，妻子與他離婚，並帶同當時分別12歲的兒子和7歲的女兒離開，其後他因無法返回當時的居所，一度流落街頭，之後便一直與家人和親友失去聯繫。
+土木工程拓展署東拓展處處長梁中立今早在港台節目《千禧年代》表示，中國中車首條智軌線於2018年在株洲投入運作，至今累積營運里程達140公里，載客量達4.5萬人次，對其經驗有信心，系統將預留空間延伸至啟德醫院。
 
-後來，李明耀因受吸毒影響，導致需要切除右手前臂，之後便決定痛改前非，於1996年在晨曦島福音戒毒中心成功戒除毒癮。戒毒後，他參與香港電台特輯《毒海浮生》的拍攝，又修讀神學，曾擔任福音傳道人，希望以自身經歷鼓勵他人走出困境，30年來亦一直在美沙酮中心擔任義工。
+項目採用「雙信封制」，技術建議及價格建議的評分比重分別佔60%及40%。除「綠色智軌」外港鐵亦有入標，最終「綠色智軌」在兩部分皆獲評最高分。梁中立在節目中提到，綠色智軌採用機電裝備合成法，即先將機電組件預先整合，再運送到啟德現場接駁安裝，減低對居民的影響及加快施工進度。
 
-紅十字會提供圖片
+立法會議員陳紹雄在同一節目稱，專營巴士與智慧綠色集體運輸系統營運模式相似，今次由巴士公司與發展商一同合作中標，能為專營巴士業界開闢出路。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55713644310_01f9e6d721_z.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55713360598_2bbd5090e5_z.jpg?w=800&ssl=1&quality=75"></div>
-
-望向子女道歉：我想同佢哋講，當年我錯咗
-
-李明耀憶述，自己童年時遭母親長期家暴虐打，亦經常被兄長欺負，導致他把這些情感也投射在子女身上，因此內心也較偏愛年紀較小的女兒。他在一次目睹子女二人爭執時，看見兒子用門夾打女兒，於是一氣之下也對兒子動手，大力得使兒子哭泣、面色變青和變黑，甚至難以呼吸。後來回想，他知道自己當時過於衝動，那次之後再沒有打過兒子，「我會成日諗，我以前咁打個仔，即係同我阿媽對我，冇乜分別。」他明白可能對兒子造成難以磨滅的傷痕，感到十分後悔，哽咽說，最希望跟兒子道歉，說一聲「對唔住」。
-
-李明耀坦言，知道兒子十分孝順，女兒小時候則由他親手照顧。但他作為父親不懂管教兩人，因此想對子女兩人道歉，「我想同佢哋講，當年我錯咗。」對於尋親，他感到十分矛盾，唯獨希望子女能夠好好生活：「我唔想影響佢哋嘅生活……希望佢哋過到美好嘅生活。」若果可以重遇，他最希望可以與子女慶祝生日，「其實我從來冇同佢哋做過生日。」
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55712250477_4ec1112379_z.jpg?w=800&ssl=1&quality=75"></div>
-
-兒時被交託同鄉 失散逾半世紀終重逢
-
-此外，分享會上亦有成功重聚的個案。1961年，韓鳳華一家居於黃大仙竹園一帶的木屋區，由於父親患癌，家中頓失經濟支柱，母親何慧在窮困下，把當時約兩歲、排行第三的韓鳳華交託一名同鄉女出家人照顧，後改名為「韓妙根」。其後木屋區清拆，一家人搬走，自此韓家便與韓鳳華失去聯絡。
-
-韓鳳華（中）
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55712060057_1fe5396efe_z.jpg?w=800&ssl=1&quality=75" alt="無標題"></div><p align="center"><em>無標題</em></p>
-
-韓鳳華之後輾轉被轉交至他人照顧，並被送到東蓮覺苑的佛學班，後來一直升讀中學和大學，畢業後在中學任教，之後結婚和組織家庭。她在小學六年級時，已從收養人手上的字條得知親生父母名字，但她形容小時候的自己「懵懵懂懂」，長大後亦自覺生活幸福，因此並沒有特意尋親的意願。
-
-直至2018年，韓鳳華一名好友在報上看到一則紅十字會的尋人啟事，轉告給當時59歲的她得知。她起初因出生月份不符而不以為然，之後好友再核對農曆和新曆，才發現出生日子原來一樣。在丈夫支持下，她致電紅十字會，最終成功與失散逾半世紀的家人相認。
-
-韓女士一家舊照
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55713360608_e7d61d2997_b.jpg?w=800&ssl=1&quality=75"></div>
-
-幸與家人重聚 了結母親心願
-
-重聚後，韓鳳華才得知當年母親環境好轉後曾回木屋區找她，但該處已清拆，之後多年來一直惦掛。姊姊憶述，事隔多年，母親逛街時亦常望着路人問：「你望下呢個，係咪阿鳳華嚟嘅？」
-
-弟弟眼見母親年事已高，因而向紅十字會求助。紅十字會按家人提供的名字「韓根」搜尋近兩年，多番查詢無果，之後才發現原來韓鳳華已改名「韓妙根」，但母親只記得頭尾兩字。個案原定2018年9月左右結案，惟紅十字會與家人決定在結案前接受傳媒訪問，報道刊出約一星期後，終於尋回韓鳳華。
-
-韓鳳華十分慶幸可以與母親和兄弟姊妹重聚，並陪同母親走完最後一段路。一家人每逢生日和節日都會一同慶祝，即使母親在疫情期間感染離世，但傳統一直延續。
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55713360613_c83ea7f26b_b.jpg?w=800&ssl=1&quality=75"></div>
-
-尋人大使：曾受助尋親 盼回饋他人
-
-另外，3位尋人大使亦分享成為義工的原因和故事。其中尋人大使 Eve 亦曾透過紅十字會的尋人服務，成功尋到失散逾半世紀的姊姊。她表示，當年一家重聚時，亦有資深義工陪伴，因此亦希望自己能幫助其他家庭，「如果我有能力去幫返其他嘅家庭，我覺得係好有意思」。
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55713454290_51ff4f8b06_b.jpg?w=800&ssl=1&quality=75" alt="三位尋人大使"></div><p align="center"><em>三位尋人大使</em></p>
-
-她又分享，印象最深刻的一次是協助一人尋找父母，卻發現二人已離世，但團隊最後也憑死亡證替他尋回其他兄弟姊妹，亦很有意思。讓她深刻體會到尋人服務的「精神」，即使被尋者已去世，亦能盡量協助他們尋回其他家人。
-
-每年平均220宗求助 成功率約35%
-
-香港紅十字會尋人服務自1951年成立，截至今年10月31日累計接獲逾33,000宗求助個案，近年平均約220宗，成功率約35%。
-
-如有任何被尋者消息，可即時聯絡： 香港紅十字會尋人服務 熱線：2507 7135 電郵： tracing@redcross.org.hk
+九龍城區議員張景勛指，單程收費約6元尚可接受，建議設分段收費、長者及學童票價優惠。他又期望營運商在啟德體育園舉行大型活動期間，適時增加車廂數目或加密班次。此外，啟德居民關注的私隱問題， 他倡列車應加入屏蔽設計 。
 
 
 ---
@@ -175,50 +125,6 @@
 <div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55711474688_69d209a2d0_b.jpg?w=800&ssl=1&quality=75"></div>
 
 至於如何說服商界投資社福項目亦可帶來回報？譚穎茜坦言，並非所有社福項目均適合採取有關建議，但銀髮經濟、SEN評估、「平安三寶」（「平安紙」、持久授權書及預設醫療指示）及退休資金配置等均具發展潛力，可透過相關項目創造收益，再將利潤用以支援弱勢社群。她認為社福界亦須轉變思維，以更多元化的方式創造收入，並透過市場力量促進資源配對。
-
-
----
-### 明年1月6日西貢荔枝莊測試緊急警示系統  鄰近村落或收到訊息
-
-*2026-12-16 07:59｜獨媒報導*
-
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/20261216_1549-01.jpg"></div>
-
-（獨媒報導）去年宏福苑五級火期間，政府未有啟動價值1.5億元的緊急警示系統，及後 以事故屬地區性而非全港性為由解釋 ，隨後揭示系統當時 發放警示需時約1小時 。
-
-當局今年2月完成系統升級 ，新增按需要向個別或多個指定地區推送訊息的功能，將發放警示所需時間由約1小時縮短至約15分鐘。當局將於明年1月6日下午1時，在西貢荔枝莊一帶進行測試，系統屆時將發出為時10秒的聲響及震動，市民手機螢幕會顯示通知。
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55710264297_4db1140b88_b.jpg?w=800&ssl=1&quality=75" alt="無標題"></div><p align="center"><em>無標題</em></p>
-
-除荔枝莊外，當日身處大埔大美督村、西貢深涌、南山洞村，以及附近山徑和海域的市民，亦可能會收到測試訊息。
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55710317807_ae997dac28_b.jpg?w=800&ssl=1&quality=75" alt="page-07"></div><p align="center"><em>page-07</em></p>
-
-政府於2020年斥資1.5億元設立緊急警示系統，當發生嚴重緊急事故時，可向全港流動用戶發出警示。系統推出至今，僅曾在新冠疫情期間，即2022年3月動用系統向市民發放伊利沙伯醫院轉為新冠病人定點醫院的消息， 不過當時被市民批評訊息不緊急 ，屬濫用系統。
-
-去年宏福苑發生五級火，以及近年多次出現的極端天氣等，政府皆未有啟動系統，外界質疑啟動警示的準則。
-
-被問啟動準則為何 保安局：因應情況
-
-保安局助理秘書長戴欣表示，緊急警示系統不會取代現時政府發放消息的渠道，相關政策局及部門會按實際情況，考慮事故的影響範圍及迫切性，決定是否啟動緊急警示系統。她指一般情況下由相關政策局局長決定是否發放警示，情況極度危急則由司長負責。
-
-保安局助理秘書長戴欣
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55711376568_8282e447b0_b.jpg?w=800&ssl=1&quality=75"></div>
-
-火警級別會否成為指標之一？戴欣表示火警級別主要按所需動用的資源及出動規模釐定，不能單因而判斷是否需要啟動緊急警示系統。她引述消防處在10月發出的指引，指日後如發生特大火警，包括大型樓宇火警及山火，當局可視乎實際情況啟動系統。至於一般火警，她表示，由於較少涉及整個分區的市民須即時採取應變措施，啟動系統未必符合比例原則。
-
-被問到荔枝莊屬郊野地區，是否足以測試緊急警示系統的成效。戴欣則稱警示會對市民造成一定程度的騷擾，需平衡對市民影響。
-
-動員關愛隊協助家探訪村民
-
-保安局聯同民政總署、民安隊及警方已陸續到可能受影響地點進行家訪，民政處亦會動員關愛隊協助探訪，以及知會相關區議員、分區鄉委員會、鄉事委員會、村代表和漁民代表等，亦會在村落告示版及主要行山徑入口張貼通告。測試當日現場亦會有軍裝警員及民安隊制服人員提供協助。
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55711304366_f948e72ee2_b.jpg?w=800&ssl=1&quality=75" alt="page-10"></div><p align="center"><em>page-10</em></p>
-
-通訊事務管理局辦公室首席規管事務經理何焜指，緊急警示系統有別於一般短訊服務，是透過基站以廣播形式發放訊息，運作模式與電台相似。
-
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55711446289_b14e8ff561_b.jpg?w=800&ssl=1&quality=75"></div>
 
 
 ---
@@ -352,7 +258,7 @@ eClass昨日發聲明指系統在周一被惡意攻擊，為保障學校系統�
 
 何韻詩社交媒體圖片
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55709754399_b677b967aa_b.jpg?w=800&ssl=1&quality=40" alt="957943963_1110073915441694_6916464370427136726_n"></div><p align="center"><em>957943963_1110073915441694_6916464370427136726_n</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55709754399_b677b967aa_b.jpg&q=45" alt="957943963_1110073915441694_6916464370427136726_n"></div><p align="center"><em>957943963_1110073915441694_6916464370427136726_n</em></p>
 
 呼籲支持者支持吳靄儀新書
 
@@ -360,7 +266,7 @@ eClass昨日發聲明指系統在周一被惡意攻擊，為保障學校系統�
 
 何韻詩最後提到，吳靄儀已間接成為其這趟旅程的最好導師及教練，「沒有她從旁的鼓勵和打氣，整個過程以至成品，也許又很不一樣了」，並呼籲支持者支持吳靄儀、同樣在下周六出版的新書《光影流年》。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55709967920_c501840e2a_b.jpg?w=800&ssl=1&quality=75" alt="958292493_1033470239802866_8276631756832748025_n"></div><p align="center"><em>958292493_1033470239802866_8276631756832748025_n</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55709967920_c501840e2a_b.jpg&q=75" alt="958292493_1033470239802866_8276631756832748025_n"></div><p align="center"><em>958292493_1033470239802866_8276631756832748025_n</em></p>
 
 
 ---
@@ -396,9 +302,9 @@ eClass昨日發聲明指系統在周一被惡意攻擊，為保障學校系統�
 
 eClass昨日起出現大規模死機，有家長昨日在社交網站Threads表示，未能登入eClass，多間學校今早發公告，指eClass系統遭到網絡攻擊，今日全日停用，更有學校要用紙本點名。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55709232436_d90683fcc4_b.jpg?w=800&ssl=1&quality=75" alt="signal-2026-12-15-104653"></div><p align="center"><em>signal-2026-12-15-104653</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55709232436_d90683fcc4_b.jpg&q=75" alt="signal-2026-12-15-104653"></div><p align="center"><em>signal-2026-12-15-104653</em></p>
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55709643350_dc849fd01a_b.jpg?w=800&ssl=1&quality=75" alt="signal-2026-12-15-110105"></div><p align="center"><em>signal-2026-12-15-110105</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55709643350_dc849fd01a_b.jpg&q=75" alt="signal-2026-12-15-110105"></div><p align="center"><em>signal-2026-12-15-110105</em></p>
 
 eClass公司向受影響學校表示，昨日發現有人進行惡意攻擊，經進一步調查及風險評估後，為保障學校系統及資料安全，需要更多時間進行保安檢查及相關處理工作。
 
@@ -438,7 +344,7 @@ eClass公司向受影響學校表示，昨日發現有人進行惡意攻擊，�
 
 Skye
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707408318_6d10bf859a_b.jpg?w=800&ssl=1&quality=75" alt="2"></div><p align="center"><em>2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707408318_6d10bf859a_b.jpg&q=75" alt="2"></div><p align="center"><em>2</em></p>
 
 出席記者會的青年 Skye 指，家人看到自己「捱夜」，第一句便是問「做咩咁夜都唔瞓」、「你已經係大人黎」。她坦言自己還有其他事情處理，對被家人責罵亦感到不開心，認為在家中得不到理解，故漸漸減少跟家人談心事。
 
@@ -456,7 +362,7 @@ Skye
 
 駐校社工嚴家詠
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55706294937_828cc21a77_b.jpg?w=800&ssl=1&quality=75" alt="3"></div><p align="center"><em>3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706294937_828cc21a77_b.jpg&q=75" alt="3"></div><p align="center"><em>3</em></p>
 
 資深駐校社工嚴家詠指，青年捱夜並非欠缺時間管理，亦非紀律不足，更多是情緒問題的結果。她指現今學生課業壓力嚴重，部分學生下課後亦需「兼職」補習，面對時間被切碎的處境。嚴家詠強調，青年渴望有自己的 Me Time，家長過多的說教往往令對話無法開始。
 
@@ -468,11 +374,11 @@ Skye
 
 香港浸會大學中醫藥學院助理教授陳錦華
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707290321_14fd0176a4_b.jpg?w=800&ssl=1&quality=75" alt="4"></div><p align="center"><em>4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707290321_14fd0176a4_b.jpg&q=75" alt="4"></div><p align="center"><em>4</em></p>
 
 香港浸會大學中醫藥學院助理教授陳錦華指，抑鬱、煩躁會令肝氣不舒、鬱而化火，肝火擾動心神，而飲食不節則「胃不和則臥不安」。此外，思慮勞倦過度或長期睡眠不足，會耗傷心脾陰血，導致心神不安。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707408303_9e423fed4c_b.jpg?w=800&ssl=1&quality=75" alt="IMG_3215"></div><p align="center"><em>IMG_3215</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707408303_9e423fed4c_b.jpg&q=75" alt="IMG_3215"></div><p align="center"><em>IMG_3215</em></p>
 
 
 ---
@@ -496,7 +402,7 @@ Skye
 
 徐女士和患嚴重關節炎的兒子，租住200多呎僭建天台屋。今年12月4日，她發現家門貼上政府告示，要求她在12月18日前遷出，她主動聯絡有關部門後方獲安排社工跟進。徐女士任職地盤散工，收入不穩，擔憂無法負擔日後的租金，亦憂慮搬遷帶來的額外開支，例如搬屋費用、需重新購買傢具等。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707273301_2f41617328_b.jpg?w=800&ssl=1&quality=75" alt="IMG_3139"></div><p align="center"><em>IMG_3139</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707273301_2f41617328_b.jpg&q=75" alt="IMG_3139"></div><p align="center"><em>IMG_3139</em></p>
 
 跨區搬遷代價沉重
 
@@ -506,7 +412,7 @@ Skye
 
 街坊阿禮（大會圖片）
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707391443_f599f42dfd_b.jpg?w=800&ssl=1&quality=75" alt="３"></div><p align="center"><em>３</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707391443_f599f42dfd_b.jpg&q=75" alt="３"></div><p align="center"><em>３</em></p>
 
 街坊阿禮批評「依家成日兩日後搬，叫人點算？」他指如果公屋政策完善，便不會出現劏房，促請政府「唔好淨係執法，要有跟進。」
 
@@ -516,7 +422,7 @@ Skye
 
 執法流程方面，團體望「先安置、後清拆」，包括在行動前廣泛發放資訊，執法時設立即時轉介機制及居民熱線。此外設立專責社工隊，或將現時「分間單位區域服務隊」擴展至涵蓋天台屋、工廈、寮屋及無家者範圍，協助他們獲得適切安置。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55707273371_7ae1e5be0b_b.jpg?w=800&ssl=1&quality=75" alt="４"></div><p align="center"><em>４</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55707273371_7ae1e5be0b_b.jpg&q=75" alt="４"></div><p align="center"><em>４</em></p>
 
 
 ---
@@ -532,11 +438,11 @@ Skye
 
 另外，莫文韜希望，會所未來加入更多復康設施，及從飲品入手，讓球員恢復得更快及改善身體質素。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55706018695_35a071a3ac_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706018695_35a071a3ac_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705795684_d671a7d113_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705795684_d671a7d113_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55704615877_3849aa6082_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704615877_3849aa6082_b.jpg&q=75"></div>
 
 預告將增兵 嘆欠運要搵風水師
 
@@ -544,9 +450,9 @@ Skye
 
 莫文韜認為球隊今季有進步空間，亦出現欠運的情況：「一開始賽程，都唔知點解賽程排成咁，全部對晒頭嗰啲，好易被佢打到無信心。」他續提到在之後的四場比賽與同級的球隊交手，卻被對手在補時扳平：「真係唔係好得，除咗搵外援之外，我哋會拜神，同埋搵風水師睇一睇。」
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55706021035_8419734121_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706021035_8419734121_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55704618062_a06a35a37c_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704618062_a06a35a37c_b.jpg&q=75"></div>
 
 伍樂城：女團做音樂與踢波均需台下十年功
 
@@ -554,7 +460,7 @@ Skye
 
 伍樂城又期望透過今次合作，Honey Punch 能夠成為橋樑，將充滿動感的流行音樂元素，帶入球場，令球場更熱血沸騰。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55704619062_b4f59aaf34_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704619062_b4f59aaf34_b.jpg&q=75"></div>
 
 獲委任為青苗發展專員 李輝立：原本是出任賽事監督
 
@@ -562,10 +468,88 @@ Skye
 
 李輝立稱原本是出任賽事監督一職，惟姚基斯認為其出任流浪總監數十年，在退休後卻改任賽事監督是十分低微：「佢突然間整個『專員』俾我，我被人笑我級數好高，內部可能有啲人覺得唔係咁好。」
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55705801569_2c8745b1b8_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705801569_2c8745b1b8_b.jpg&q=75"></div>
 
 足總董事局未通過該委任 冀一併協助三梯隊
 
 另外，李輝立表示，早前已觀看兩支青年隊四課賽事，情況已經有改善。李輝立稱，個人認為「足球嘅嘢幫到就盡量幫」，並透露昨日出席足總主席霍啟山婚禮的時候，曾向足總董事胡偉民提出，希望一併協助U14、U16及U18，對方稱支持，惟足總董事局尚未通過該委任，其或要向其他董事成員商討。
 
 談到流浪今季成績未如理想，李輝立表示「已經無點理」，但認為難以接受：「12場輸8場、和3場，贏東方係好彩，搞咁多動作，不如搞好隊波先，啱唔啱？不過新老闆有新思維，做一年睇吓點先囉。」
+
+
+---
+### 【港超聯】至尊沙田贏南區取今季第二勝 李多慧半場表演助慶
+
+*2026-12-13 12:36｜獨媒報導*
+
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/lead-1200x628.jpg"></div>
+
+（獨媒報導）至尊沙田周日在主場斧山道運動場出戰港超聯，以2：0擊敗冠忠南區，取得今季第二場聯賽勝仗，並且為各項共13場賽事以來，第一次保持清白之身。今場焦點之一落在來自韓國的女藝人，現為台灣味全龍 Dragon Beauties 啦啦隊成員李多慧，她在半場表演，並先以流利普通話發言多謝球迷，並熱舞打氣助慶。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705620176_aea72cfe58_b.jpg&q=75"></div>
+
+至尊沙田今場由黃梓謙把關，並盡用6名外援，包括馬斯奧、鄧達思、安沙、鷹取聖、艾托爾及占士史葛。南區則續有隊長佐佐木周任正選，配合黃皓雋、井上龍也及卡朗攻堅。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706030160_36cd107758_b.jpg&q=75"></div>
+
+上半場南區先開波，至尊沙田欲採取主動，18分鐘，占士史葛右路盤球推進，此子勉強起腳，皮球落入林學曦腳下，後者禁區外起腳得手，收死伍瑋謙，主隊先拔頭籌領先1：0。鄧達思及後在禁區內疑犯手球，惟球證黃寶陞未有表示，引起南區球員不滿，至尊沙田半場領先一球。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706031120_d8f44dc8f2_b.jpg&q=75"></div>
+
+李多慧半場表演助慶 安沙下半場入波
+
+今場焦點之一落在來自韓國的女藝人，現為台灣味全龍Dragon Beauties 啦啦隊成員李多慧，至尊沙田邀請其在半場表演，她先以流利普通話發言多謝球迷，並熱舞打氣助慶。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705625641_16356be45b_b.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704633937_bf1bf996a2_b.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55704635267_6d1807256d_b.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705817229_7dbdc3b478_b.jpg&q=75"></div>
+
+下半場換邊，南區換入史提芬彭利拿，收起卡朗，惟仍未能取回主導權，只能透過兩翼高空攻勢。56分鐘，至尊沙田一次角球攻勢，安沙接應頂入，主隊贏到2：0。58分鐘，南區眼見勢色不對，派出潘沛軒、川瀨浩太，收起佐佐木周及李嘉耀。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705816469_3a3eb2e15b_b.jpg&q=75"></div>
+
+逾千人入場 王至尊對贏波感非常開心
+
+南區及後繼續加強攻勢，透過高空轟炸。67分鐘，史提芬彭利拿禁區內竟用「上帝之手」拍打皮球，被罰黃牌。兩隊及後互有攻勢，均未能轉化成入球。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705631306_7714227ee2_b.jpg&q=75"></div>
+
+戰至補時階段，潘沛軒左路單刀竟射中柱，未能為南區破蛋，至尊沙田最後2：0贏波，取得今季第二場聯賽勝仗，兼為各項共13場賽事以來，首次保持清白之身，安沙在賽後獲選為今場最佳球員。
+
+今場入場人數為1,033人，至尊沙田班主兼球員王至尊在賽後表示，對贏波感到非常開心，因為球隊今季成為網絡熱話，「流量大咗，成隊波都一齊承受」：「我哋作為升班馬，每一場都進步緊。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705818064_fd01d09155_b.jpg&q=75"></div>
+
+下月簽兩名新外援 指本地球員欠選擇
+
+王至尊讚賞球員今場的拼勁，在防守時的落腳均「俾到足」，重提對上仗不敵東方感到不開心，因為在一場五五波中落敗，但深信球隊向好的方向發展：「今日話到俾大家聽，我哋呢隊波有辦法護級同埋贏到波，所以真係非常之開心。」他稱在首戰東方贏波後，經歷了不少事情，終於可以在斧山道運動場最後一戰贏波而回，感謝球迷不離不棄。
+
+《獨媒》問王至尊在1月會否增兵，他表示將簽入2名外援球員，包括1名前鋒、1名後衛，希望加強攻力及防守。他主動回應網民指至尊沙田簽入多名外援「乒鈴嘭唥」，惟沒有空間簽入本地球員，解釋指：「都冇乜選擇，因為大部份港超球員都係一年、兩年約。」球隊戰術上亦要遷就球員，實在缺乏空間簽入本地球員，原有外援亦會有調整。
+
+預告明年再有「一場限定」 望為香港球市帶來好聲音
+
+被問到會否再有類似大衛施華的「一場限定」世界級球員，王至尊表示已在早兩日達成共識，明年成事的機會很大，惟強調「大衛施華會唔會返嚟」、「呢個球星會唔會幫到隊球隊」都不是最重要，只希望為香港球市帶來好聲音及反應。
+
+記者追問王至尊，該名「一場限定」的世界級球員「有無提示」，他表示「國籍一講就知」、「好大提示㗎啦已經」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705631436_2ba3fed0dc_b.jpg&q=75"></div>
+
+港超聯或改期遷就省港盃 王至尊：希望就唔好改啦
+
+港隊主教練盧比度昨日表示，已知會足總就明年1月初的港超聯比賽改期，以遷就分別在1月6日及13日舉行的省港盃兩回合賽事，避免球隊不想派兵的情況。
+
+至尊沙田原定在1月10日重返「真主場」，在沙田運動場出戰大埔，被問到改期會否打亂部署，王至尊表明至尊沙田完全配合港隊，但球隊現正護級，已沒有失分空間：「希望就唔好改啦，因為後面嗰四場主場嘉賓我都請晒。如果佢一改，我又要再改啲嘉賓，就有啲溝通成本。你話如果配合返港隊，我都願意。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55705819129_2ff6261b72_b.jpg&q=75"></div>
+
+力保主場入場人數1,000人 王灝兒落淚
+
+王至尊提到，今季KPI是力保球隊主場平均入場人數為1,000人，即使轉往沙田運動場作賽，亦有信心做到。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55706041305_04d60190e5_b.jpg&q=75"></div>
+
+在接受記者訪問後，王至尊向看台嗌咪，感謝一眾球迷尤其創始會員的支持，表示再次贏波並不容易，並揚言在下月對大埔的賽事贏波，其妻子兼歌手王灝兒聞言後落淚，王至尊立刻擁抱安慰。

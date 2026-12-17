@@ -1,3 +1,103 @@
+### 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
+
+*2026-12-17*
+
+巴通社伊斯兰堡12月17日电 气候和水资源专家阿里夫·戈希尔强调，必须将未来的气候预测纳入基础设施规划和设计，同时采取可持续的水资源管理解决方案，以增强巴基斯坦应对气候变化的能力。
+
+阿里夫·戈希尔是全球气候变化影响研究中心（GCISC）的执行主任，也是巴基斯坦国家自主贡献（NDC 3.0）的主要撰写人和国家适应计划（NAP）的共同撰写人。
+
+他在接受APP采访时表示，2022年毁灭性的洪水影响了3300万人，造成超过300亿美元的损失和经济损失，凸显了发展气候适应型基础设施的迫切性。
+
+“我们不能承受今天建设基础设施，明天就失去它，后天再借钱重建的后果，”他说道。
+
+他呼吁巴基斯坦的发展方针进行五项根本性转变，包括综合发展规划、面向未来的基础设施设计、前瞻性的气候行动、将政策承诺转化为可融资的项目以及确保基于结果的问责制。
+
+戈希尔强调，为应对巴基斯坦日益严峻的气候挑战，必须加强联邦与省级之间的协调，采用创新的气候融资方式，推进技术本土化和科学驱动的治理。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-19.44.401-1536x845-1.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fgold-prices-dip-by-rs-900-to-rs-355-100-per-tola-1752753468-5696-300x164-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F1-129.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
+
+---
+### 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+*2026-12-17*
+
+巴通社阿斯塔纳12月17日电据哈通社援引卡巴尔通讯社报道，六位来自吉尔吉斯斯坦大学和研究机构的科学家入选2026年全球顶尖2%科学家榜单。该榜单每年根据科学家的研究影响力及其论文在特定年度的引用频率进行排名。
+
+这六位科学家分别是：埃尔金·米拉希莫夫（Erkin Mirrakhimov），米拉希莫夫院士国家心脏病与治疗中心（临床医学）；罗伊·卡尔·西德尔（Roy Carl Sidle），中亚大学（工程与地球科学）；穆罕默德·亚武兹（Mehmet Yavuz），吉尔吉斯-土耳其马纳斯大学（数学与统计学）；法提赫·厄兹（Fatih Öz），吉尔吉斯-土耳其马纳斯大学（农业、渔业和林业）。阿亚特·乌拉（Ayat Ullah），欧安组织比什凯克学院；塞尔坎·耶尔德勒姆（Serkan Yildirim），吉尔吉斯-土耳其马纳斯大学。
+
+该排名基于爱思唯尔旗下国际科学数据库Scopus的数据编制而成。自2019年以来，由斯坦福大学教授约翰·伊奥尼迪斯（John Ioannidis）领导的研究团队每年发布该排名。
+
+该榜单旨在表彰那些在其各自领域内发表的科学论文具有重大影响的研究人员。
+
+值得注意的是，哈萨克斯坦科学家已将21项科学创新推向市场。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-19.44.401-1536x845-1.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fgold-prices-dip-by-rs-900-to-rs-355-100-per-tola-1752753468-5696-300x164-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F1-129.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
+
+---
+### 总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
+
+*2026-12-17*
+
+巴通社伊斯兰堡12月17日电 巴基斯坦总理夏巴兹·谢里夫周四对巴基斯坦科学与工业研究委员会（PCSIR）的表现表示不满，称该机构未能为巴基斯坦出口商提供国际认可的产品测试和认证服务。
+
+总理在伊斯兰堡主持召开的PCSIR相关事务会议上指出，商界人士曾多次强调该机构存在的不足之处，但PCSIR未能解决他们的关切。
+
+他指示将PCSIR改造成为一个积极高效的机构，使巴基斯坦产品的质量达到国际标准，并帮助出口商进入全球市场。
+
+总理下令成立一个委员会，负责提出PCSIR专业和机构改革的永久性解决方案。委员会将提出中长期措施建议，以改善测试和认证设施，加强该机构的运营体系，并提升其整体绩效，从而满足投资者的期望。
+
+他还指示立即采取措施重组巴基斯坦科学与工业研究理事会（PCSIR）的实验室和其他设施，并要求委员会在一周内提交提案和建议。
+
+总理强调需要为出口商，特别是小型企业提供便利，呼吁建立世界一流的移动检测实验室，以提供便捷的检测和认证服务。
+
+他还指示制定一项针对小型出口商的专项财政援助计划，帮助他们根据全球标准，从国际认可的机构获得产品检测、认证和认可。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
+
+---
+### 校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
+
+*2026-12-17*
+
+巴通社伊斯兰堡12月17日电真纳大学（QAU）校长扎法尔·纳瓦兹·贾斯帕尔教授博士将这所著名学府比作“迷你巴基斯坦”，反映了巴基斯坦丰富的文化、语言和地域多样性。强调，有效运用人工智能（AI）对于提升学术水平、科研和创新至关重要。
+
+在接受巴基斯坦联合通讯社（APP）的独家专访时，校长重点介绍了真纳大学的学术成就、科研能力、国际声誉以及在培养学生应对瞬息万变的世界挑战方面所发挥的重要作用。
+
+“真纳大学就像一个迷你巴基斯坦，”他解释说，来自不同省份、地区和社区的学生在这里共同学习，将各自的语言、传统、习俗和文化带到校园。
+
+他表示，这种多元化创造了独特的学术和社会环境，学生们可以了解彼此的文化，增进相互理解，并建立超越地域和语言界限的友谊，从而促进民族凝聚力和共同的身份认同感。
+
+贾斯帕尔教授博士表示，大学的招生制度，包括地区和省份配额，为来自全国各地，特别是偏远和欠发达地区的学生提供了在国家一流学府接受高等教育的机会。
+
+他补充说，学生们不仅获得了学术资格，还通过互动、文化活动和庆祝活动体验了国家的文化底蕴，使奎德·阿卜杜拉大学成为巴基斯坦多元化社会的缩影。
+
+贾斯帕尔教授博士强调了新兴技术日益增长的重要性，他表示，将人工智能有效且负责任地融入学术活动对于推进研究、创新、知识发展和高等教育质量至关重要。
+
+他指出，大学需要适应技术进步，并使学生和研究人员具备在日益数字化和知识驱动的全球环境中竞争所需的技能。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-19.44.401-1536x845-1.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F1-129.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
+
+---
 ### 副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
 
 *2026-12-16*
@@ -14,6 +114,8 @@
 
 规划、发展和特别倡议部长兼总理特别助理塔里克·巴杰瓦出席了会议。伊斯兰大会党代表团成员包括赛义德·法拉萨特·沙阿、工程师纳萨尔·乌拉·兰德哈瓦、阿纳亚特·乌拉·汗以及利亚卡特·巴洛赫。
 
+校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fgold-prices-dip-by-rs-900-to-rs-355-100-per-tola-1752753468-5696-300x164-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F1-129.jpeg&q=75"></div>
@@ -32,17 +134,11 @@
 
 阿赫桑强调及时改革以适应不断变化的国家挑战
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
-
-总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
-
 
 ---
 ### 黄金价格每托拉下跌2500卢比
 
 *2026-12-16*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fgold-prices-dip-by-rs-900-to-rs-355-100-per-tola-1752753468-5696-300x164-1.jpg&q=75"></div>
 
 巴通社伊斯兰堡12月16日电 据巴基斯坦全境珠宝首饰商协会（All Pakistan Sarafa Gems and Jewelers Association）发布的数据显示，周三，巴基斯坦本地市场黄金价格下跌，24K黄金每托拉价格下跌2500卢比，至390236卢比。
 
@@ -58,9 +154,7 @@
 
 副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-19.44.401-1536x845-1.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F1-129.jpeg&q=75"></div>
+校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
@@ -74,17 +168,11 @@
 
 阿赫桑强调及时改革以适应不断变化的国家挑战
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
-
-总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
-
 
 ---
 ### 总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
 
 *2026-12-16*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F1-129.jpeg&q=75"></div>
 
 巴通社穆扎法拉巴德12月15日电 巴基斯坦总理Shehbaz Sharif周二宣布，政府将在阿扎德查谟和克什米尔（AJK）为有才华但家境贫困的儿童开办免费寄宿式Daanish Schools。
 
@@ -106,15 +194,9 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 他表示，在Erdogan总统访问其所称的“第二故乡”时，对方提出了在阿扎德克什米尔再建一所学校的构想。他还感谢当地政府及行政部门为该项目提供支持和便利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-19.44.401-1536x845-1.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fgold-prices-dip-by-rs-900-to-rs-355-100-per-tola-1752753468-5696-300x164-1.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
 
 
 ---
@@ -142,7 +224,11 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
 
+校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
+
 副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F1-129.jpeg&q=75"></div>
 
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
 
@@ -151,142 +237,6 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
 
 阿赫桑强调及时改革以适应不断变化的国家挑战
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
-
-总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
-
-
----
-### 从中国走向世界：中国新能源汽车为何受到消费者青睐
-
-*2026-12-16*
-
-巴通社北京12月16日电 10月下旬举行的第二届京津冀国际汽车展上，一幕鲜明的对比令人印象深刻。中国国家会议中心内，中国汽车制造商占据了显眼的展位，展示了种类繁多的新能源汽车（NEV），吸引了络绎不绝的参观者。相比之下，一些国际知名汽车品牌的展位则显得较为冷清，现场人流明显较少。
-
-同月早些时候，在世界另一端，2026年巴黎国际汽车展在巴黎凡尔赛门展览中心举行，吸引了60多个汽车品牌参展。其中，中国品牌达到25个，占参展品牌总数的40%以上，创下中国汽车制造商参展数量的新纪录。
-
-这一市场格局的变化也反映在销售数据中。根据中国乘用车市场信息联席会的数据，2026年前10个月，包括纯电动汽车（BEV）和插电式混合动力汽车（PHEV）在内的新能源汽车，占中国乘用车零售市场的59.2%。比亚迪、吉利和零跑汽车位列中国新能源乘用车市场销量前三名，三家企业合计占零售销量的40.3%。特斯拉是进入销量前十的唯一外国品牌，排名第七，市场份额为4.4%。
-
-对于消费者而言，中国电动汽车（EV）最直接的吸引力在于其出色的综合优势，即价格实惠、配置丰富以及日益先进的技术。
-
-国际能源署（IEA）在《2026年全球电动汽车展望》报告中指出，2025年，中国贡献了全球电动汽车销量增长的一半以上，而且在中国销售的纯电动汽车中，70%的价格已经低于传统汽车的平均价格。
-
-中国电动汽车在海外市场同样具有价格优势。开放式电动汽车数据库EVStats的数据显示，排除由中国企业拥有的欧洲品牌后，在欧洲市场销售的中国品牌电动汽车车型中位数价格约为46,295欧元，而其他品牌的中位数价格为55,305欧元，两者相差约16%。
-
-欧洲清洁交通与能源倡导组织Transport & Environment（T&E）于2026年7月发布的报告也指出，中国电动汽车的平均价格仍比其他品牌低21%。
-
-这些价格优势的背后，是中国完善的汽车产业供应链。从电池、电动机到整车组装，完善的供应商网络、大规模制造能力以及不断增强的研发实力，帮助汽车制造商有效控制成本，并更快地将新技术推向市场。
-
-这一产业生态体系所带来的优势最终体现在消费者身上，使他们能够以更实惠的价格购买到配置更加丰富、技术更加先进的汽车。
-
-一名参观京津冀国际汽车展的观众笑着说道：“几乎每隔几天就有新的电动汽车车型推出。我现在甚至很难判断哪一款才是最好的。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-19.44.401-1536x845-1.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fgold-prices-dip-by-rs-900-to-rs-355-100-per-tola-1752753468-5696-300x164-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F1-129.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
-
-
----
-### 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
-
-*2026-12-16*
-
-巴通社伊斯兰堡12月16日电 巴基斯坦总理 Muhammad Shehbaz Sharif 周三强烈谴责恐怖分子在俾路支省 Gwadar 地区 Pasni 袭击未遂失败后，向当地平民开枪的行为。
-
-总理对恐怖分子枪击事件造成10名无辜平民死亡、3人受伤表示深切悲痛，并向遇难者家属致以诚挚慰问和深切同情。总理办公室媒体部门在一份新闻稿中表示。
-
-总理指出，袭击手无寸铁的平民，充分暴露了恐怖分子的残暴行径。他表示，Fitna al-Hindustan 发动此次袭击，是企图破坏巴基斯坦的和平与稳定。
-
-高度赞扬安全部队的专业作战能力，并表示安全部队在此次行动中击毙了6名 Fitna al-Hindustan 恐怖分子。
-
-总理还谴责该组织利用妇女参与恐怖活动的行为，称其令人不齿。
-
-他向在英勇打击恐怖分子过程中殉职的士兵 Mushtaq 致以崇高敬意。
-
-总理表示：“安全部队和执法机构在反恐战争中作出的牺牲令人永远铭记。”他补充说，烈士们的牺牲进一步坚定了整个国家打击恐怖主义的决心。
-
-他强调：“巴基斯坦绝不容忍恐怖主义及其外部支持者的存在。”并誓言，巴基斯坦将继续开展反恐斗争，直至彻底铲除境内恐怖主义。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-19.44.401-1536x845-1.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F1-129.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
-
-
----
-### 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
-
-*2026-12-15*
-
-巴通社北京12月11日电 中国外交部周五宣布，应美国总统唐纳德·特朗普的邀请，中国国家主席习近平将出席12月13日至16日在美国迈阿密举行的第二十一届二十国集团（G20）峰会。
-
-外交部表示，习近平主席将参加此次高级别国际会议，该会议汇聚了世界主要经济体的领导人，共同探讨重要的全球经济和政治问题。
-
-此次峰会的宣布标志着北京和华盛顿之间重要的外交互动，两国在全球经济和地缘政治事务中仍然扮演着举足轻重的角色。
-
-预计此次峰会将为世界各国领导人就国际合作和应对共同的全球挑战交换意见提供一个重要平台。
-
-阿赫桑强调及时改革以适应不断变化的国家挑战
-
-总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-19.44.401-1536x845-1.jpeg&q=75"></div>
-
-副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fgold-prices-dip-by-rs-900-to-rs-355-100-per-tola-1752753468-5696-300x164-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F1-129.jpeg&q=75"></div>
-
-总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
-
-从中国走向世界：中国新能源汽车为何受到消费者青睐
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
-
-总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
-
-
----
-### 阿赫桑强调及时改革以适应不断变化的国家挑战
-
-*2026-12-15*
-
-巴通社伊斯兰堡12月15日电 联邦计划、发展和特别倡议部长阿赫桑·伊克巴尔教授周二强调，需要及时调整体制结构和治理体系，以有效应对不断变化的国家挑战。
-
-在题为“创建新省份——前进之路”的全国研讨会上，部长表示，积极拥抱变革的社会、机构和组织更有利于发展，而抵制变革的最终会成为环境变化的受害者。
-
-“接受变革的人才能生存。提前了解变革并积极应对的人才能引领潮流。而那些试图否认变革的人，最终会成为变革的受害者。”他指出。
-
-他表示，人们可以积极主动地接受变革，也可以被动地接受变革，或者选择否认。他还补充说，成功的国家始终对不断变化的环境采取积极主动的态度。
-
-阿赫桑·伊克巴尔在回顾历史上强大帝国和成功商业组织的衰落时指出，它们未能调整思维方式、决策方法和组织结构是导致其衰落的原因之一。
-
-他以诺基亚和黑莓为例，指出这两家曾经占据主导地位的科技公司在短时间内失去了领先地位，原因在于它们未能适应不断变化的市场动态。
-
-这位部长告诫人们不要试图用简单的方案来解决复杂的国家挑战，并表示巴基斯坦的问题不能仅仅归咎于其行政体系的缺陷。
-
-他指出，缺乏支持性和可持续发展的生态系统是一个根本性的挑战，并认为政治不稳定和政策的不连续性削弱了巴基斯坦实现持续经济发展的能力。
-
-他以农业为例，指出如果没有合适的土壤、水分、有利的条件和稳定的环境，种子就无法发芽结果。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-1.jpg&q=75"></div>
 
 
 ---
@@ -336,13 +286,9 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-19.44.401-1536x845-1.jpeg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fgold-prices-dip-by-rs-900-to-rs-355-100-per-tola-1752753468-5696-300x164-1.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F1-129.jpeg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
 
 
 ---
@@ -378,13 +324,9 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-19.44.401-1536x845-1.jpeg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fgold-prices-dip-by-rs-900-to-rs-355-100-per-tola-1752753468-5696-300x164-1.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F1-129.jpeg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
 
 
 ---
@@ -422,11 +364,7 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 大使表示，自2012年中共十八大以来，习近平主席高度重视提升中国航天实力。习近平主席明确指出，“中国愿同国际社会加强合作，和平探索、开发和利用外层空间，使太空探索及其技术进步为建设更加美好的未来做出贡献。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-19.44.401-1536x845-1.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fgold-prices-dip-by-rs-900-to-rs-355-100-per-tola-1752753468-5696-300x164-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F1-129.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
 
 ---
@@ -472,15 +410,7 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 他表示，截至本月，中国已与50多个国家和国际组织签署了200多项航天合作协议。随着中巴宇航员成功执行联合航天任务，习主席 再次强调，中国愿同包括巴基斯坦在内的世界各国一道，高举和平利用外层空间的旗帜，深化空间探索国际合作，完善外层空间全球治理，确保空间探索成果更好地造福全人类。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-19.44.401-1536x845-1.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fgold-prices-dip-by-rs-900-to-rs-355-100-per-tola-1752753468-5696-300x164-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F1-129.jpeg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
 
 
 ---
@@ -526,8 +456,6 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
-
 
 ---
 ### 巴基斯坦驻华大使：中巴经济走廊是“全球南方”国家合作的典范
@@ -552,6 +480,12 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 中巴双方一致同意，当前务实合作的重点是推进中巴经济走廊高质量发展，打造“中巴经济走廊2.0”版本，将其建设成为增长、民生、创新、绿色和开放的走廊。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-19.44.401-1536x845-1.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F1-129.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
+
 
 ---
 ### 巴基斯坦与中国高校在第六届中巴经济走廊（CPEC）高校联盟会议上深化学术联系
@@ -574,15 +508,7 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 此外，会议还举办了四个平行论坛，分别聚焦海洋信息、人工智能、先进材料与智能制造，以及青年合作。这些交流活动再次彰显了双方在中巴经济走廊框架下推进学术合作与创新的坚定决心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-19.44.401-1536x845-1.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fgold-prices-dip-by-rs-900-to-rs-355-100-per-tola-1752753468-5696-300x164-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F1-129.jpeg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
 
 
 ---
@@ -604,15 +530,7 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 中巴经济走廊2.0版并非从零起步，其第一阶段已取得了丰硕成果。总价值约250亿美元的43个项目已顺利完工。其中，17个能源项目为巴基斯坦新增了约8900兆瓦的发电能力，此外还包括两个煤矿项目以及具有里程碑意义的默蒂亚里-拉合尔（Matiari-Lahore）高压输电线路。重大交通基础设施项目改善了互联互通状况，同时为巴基斯坦创造了约20万个直接就业岗位。部长指出，对于2013年当时面临严重电力短缺和基础设施匮乏困境的国家而言，中国挺身而出，展现了真诚友谊。电力供应保障了工厂的正常运转，而交通网络的贯通则为投资开辟了新的机遇。 这一新阶段的显著特征在于“中巴经济走廊2.0版”（CPEC 2.0）与“URAAN Pakistan”（意为“崛起巴基斯坦”）的深度融合。后者是我们国家的转型发展框架，其优先事项与中巴经济走廊的五大发展方向——即增长、创新、绿色发展、民生改善以及开放与区域互联互通——高度契合。 中巴经济走廊2.0版为加速推进“URAAN Pakistan”提供了国际合作平台，而“URAAN”则赋予了走廊项目明确的国家发展目标。这两大框架的结合，将注入技能提升、企业发展、创新驱动及高效体制机制等“软件”要素，从而实现协同增效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-15-at-19.44.401-1536x845-1.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fgold-prices-dip-by-rs-900-to-rs-355-100-per-tola-1752753468-5696-300x164-1.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2F1-129.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAsif-Ali-Zardari-e1783398991364-1024x682-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
 
 
 ---
@@ -674,11 +592,39 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 
 ---
+### 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
+
+*2026-12-15*
+
+巴通社北京12月11日电 中国外交部周五宣布，应美国总统唐纳德·特朗普的邀请，中国国家主席习近平将出席12月13日至16日在美国迈阿密举行的第二十一届二十国集团（G20）峰会。
+
+外交部表示，习近平主席将参加此次高级别国际会议，该会议汇聚了世界主要经济体的领导人，共同探讨重要的全球经济和政治问题。
+
+此次峰会的宣布标志着北京和华盛顿之间重要的外交互动，两国在全球经济和地缘政治事务中仍然扮演着举足轻重的角色。
+
+预计此次峰会将为世界各国领导人就国际合作和应对共同的全球挑战交换意见提供一个重要平台。
+
+阿赫桑强调及时改革以适应不断变化的国家挑战
+
+总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
+
+校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
+
+副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
+
+总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
+
+从中国走向世界：中国新能源汽车为何受到消费者青睐
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
+
+
+---
 ### 金砖国家论坛在厦门举行，聚焦合作与共同发展
 
 *2026-12-10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2FFlag_of_the_Peoples_Republic_of_China.svg_.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/Flag_of_the_Peoples_Republic_of_China.svg_.png?w=800&ssl=1&quality=75"></div>
 
 巴通社北京12月9日电 2026年金砖国家治理与文化交流研讨会于12月8日至9日在中国东南部福建省厦门市举行，与会者齐聚一堂，探讨金砖国家间的合作与发展。
 
@@ -700,7 +646,7 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 *2026-12-09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-09-115410.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-115410.png?w=800&ssl=1&quality=75"></div>
 
 巴基斯坦总统阿西夫·阿里·扎尔达里（Asif Ali Zardari）周三向坦桑尼亚联合共和国总统萨米娅·苏卢胡·哈桑（Samia Suluhu Hassan）、坦桑尼亚政府及人民致以热烈祝贺，庆祝坦桑尼亚独立日。
 
@@ -709,6 +655,8 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 他表示相信，未来两国之间现有的友谊和互利合作关系将在各个领域进一步深化和拓展。
 
 巴基斯坦与波兰同意加强能源和矿产领域的合作
+
+校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
 
 副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
 
@@ -720,15 +668,13 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
-阿赫桑强调及时改革以适应不断变化的国家挑战
-
 
 ---
 ### 巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
 
 *2026-12-08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAustralia10.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Australia10.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月8日电 巴基斯坦总理Shehbaz Sharif周二与澳大利亚总理Anthony Albanese通电话。针对俾路支省Reko Diq矿业项目遭受恐怖袭击事件，Shehbaz Sharif重申，巴基斯坦政府坚定致力于保障在巴外国公民及外国投资项目的安全。
 
@@ -754,7 +700,7 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 *2026-12-07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP48-181126Islamabad-768x516-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/APP48-181126Islamabad-768x516-1.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月5日电 巴基斯坦副总理兼外交部长穆罕默德·伊沙克·达尔参议员周六在第24届多哈论坛期间与埃及外交部长Dr. Badr Abdelatty举行了亲切友好的会晤。
 
@@ -764,17 +710,17 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
 
+专家：气候预测必须指导基础设施设计和可持续水资源解决方案
+
+六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
+
+校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
+
 副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
 
 总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
-
-从中国走向世界：中国新能源汽车为何受到消费者青睐
-
-总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
-
-习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
-
-阿赫桑强调及时改革以适应不断变化的国家挑战
 
 
 ---
@@ -782,7 +728,7 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 *2026-12-04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-22.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-22.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月3日电 中国国际新闻传播中心媒体研究员穆罕默德·扎米尔·阿萨迪周四表示，加强巴基斯坦、俄罗斯和伊朗之间的经济合作可以促进区域贸易，吸引投资，改善互联互通，为共同经济增长和发展创造新的机遇。
 
@@ -804,7 +750,7 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 *2026-12-03*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAmbassador-Syed-Haider-Shah-presents-credentials-to-UN-secretary-general-1.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Ambassador-Syed-Haider-Shah-presents-credentials-to-UN-secretary-general-1.webp?w=800&ssl=1&quality=75"></div>
 
 巴通社联合国12月3日电 巴基斯坦敦促联合国安理会团结一致，制止胡塞武装对沙特阿拉伯和红海航运的袭击。
 
@@ -828,7 +774,7 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 *2026-12-03*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FTatarstan.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Tatarstan.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社圣彼得堡12月3日电巴基斯坦总理谢赫巴兹·谢里夫周四强调，加强巴基斯坦与俄罗斯之间的企业间联系和民间交流至关重要，这有助于促进投资，并探索在共同感兴趣的领域开展合资项目的机会。
 
@@ -848,7 +794,7 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 *2026-12-02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAPP67-011226PM-Moscow-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/APP67-011226PM-Moscow-1.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社莫斯科12月2日电Pakistan和俄罗斯联邦已同意扩大两国经济伙伴关系，计划到2030年将双边贸易额提高至50亿美元，并承诺进一步加强在能源、区域互联互通、农业、工业、科学技术、教育以及人文交流等领域的合作。
 
@@ -874,6 +820,30 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 
 ---
+### 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
+
+*2026-12-16*
+
+巴通社伊斯兰堡12月16日电 巴基斯坦总理 Muhammad Shehbaz Sharif 周三强烈谴责恐怖分子在俾路支省 Gwadar 地区 Pasni 袭击未遂失败后，向当地平民开枪的行为。
+
+总理对恐怖分子枪击事件造成10名无辜平民死亡、3人受伤表示深切悲痛，并向遇难者家属致以诚挚慰问和深切同情。总理办公室媒体部门在一份新闻稿中表示。
+
+总理指出，袭击手无寸铁的平民，充分暴露了恐怖分子的残暴行径。他表示，Fitna al-Hindustan 发动此次袭击，是企图破坏巴基斯坦的和平与稳定。
+
+高度赞扬安全部队的专业作战能力，并表示安全部队在此次行动中击毙了6名 Fitna al-Hindustan 恐怖分子。
+
+总理还谴责该组织利用妇女参与恐怖活动的行为，称其令人不齿。
+
+他向在英勇打击恐怖分子过程中殉职的士兵 Mushtaq 致以崇高敬意。
+
+总理表示：“安全部队和执法机构在反恐战争中作出的牺牲令人永远铭记。”他补充说，烈士们的牺牲进一步坚定了整个国家打击恐怖主义的决心。
+
+他强调：“巴基斯坦绝不容忍恐怖主义及其外部支持者的存在。”并誓言，巴基斯坦将继续开展反恐斗争，直至彻底铲除境内恐怖主义。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
+
+
+---
 ### 总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
 
 *2026-12-15*
@@ -889,6 +859,8 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
 
 阿赫桑强调及时改革以适应不断变化的国家挑战
+
+校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
 
 副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
 
@@ -906,7 +878,7 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 *2026-12-15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-14-at-19.49.53-1-2048x1362-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-19.49.53-1-2048x1362-1.jpeg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月14日电中华人民共和国驻巴基斯坦大使姜再冬周一在巴基斯坦外交部拜会了巴基斯坦副总理兼外交部长穆罕默德·伊沙克·达尔参议员。
 
@@ -922,6 +894,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
 
+校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
+
 副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
 
 总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
@@ -931,8 +905,6 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
 
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
-
-阿赫桑强调及时改革以适应不断变化的国家挑战
 
 
 ---
@@ -950,17 +922,17 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 中国电动汽车制造商助力东南亚构建本地供应链
 
+专家：气候预测必须指导基础设施设计和可持续水资源解决方案
+
+六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
+
+校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
+
 副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
 
 总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
-
-从中国走向世界：中国新能源汽车为何受到消费者青睐
-
-总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
-
-习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
-
-阿赫桑强调及时改革以适应不断变化的国家挑战
 
 
 ---
@@ -968,7 +940,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-11*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.51.13-AM-2048x1366-1.jpeg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月11日电巴基斯坦总理穆罕默德·夏巴兹·谢里夫周五向商界领袖保证，政府将全力支持他们应对贸易相关挑战，并指示有关部门在他们赴新加坡开展业务之前解决运输、认证和其他问题。
 
@@ -988,17 +960,17 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
 
+专家：气候预测必须指导基础设施设计和可持续水资源解决方案
+
+六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
+
+校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
+
 副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
 
 总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
-
-从中国走向世界：中国新能源汽车为何受到消费者青睐
-
-总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
-
-习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
-
-阿赫桑强调及时改革以适应不断变化的国家挑战
 
 
 ---
@@ -1006,7 +978,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/asif-ali-zardari-1-1.webp?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月10日电 值此国际人权日之际，阿西夫·阿里·扎尔达里总统重申巴基斯坦致力于保护基本人权，确保所有公民无论信仰、种姓或信条，享有平等和正义。
 
@@ -1028,7 +1000,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-09-141316-768x347-1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-09-141316-768x347-1.png?w=800&ssl=1&quality=75"></div>
 
 在纪念国际反腐败日举行的题为“公共支出透明度与问责制”的研讨会上，Ahsan Iqbal 表示，每一位巴基斯坦公民都应积极参与发现资金流失问题，并举报发展资金滥用行为，确保公共资源用于预定用途。
 
@@ -1050,7 +1022,7 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 *2026-12-08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FAPP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/APP26-011026PM-Islamabad-e1791267739179-768x558-3.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月8日电 巴基斯坦总理Shehbaz Sharif周二再次重申，巴基斯坦坚定不移地致力于彻底消除恐怖主义，并呼吁国际社会支持巴基斯坦打击这一威胁。他保证，将把Reko Diq恐怖袭击事件的所有实施者、协助者、教唆者及幕后支持者绳之以法。
 
@@ -1074,35 +1046,57 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 
 ---
-### 巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
+### 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
-*2026-12-07*
+*2026-12-16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fasif-ali-zardari-1-1.webp&q=75"></div>
+巴通社北京12月16日电 10月下旬举行的第二届京津冀国际汽车展上，一幕鲜明的对比令人印象深刻。中国国家会议中心内，中国汽车制造商占据了显眼的展位，展示了种类繁多的新能源汽车（NEV），吸引了络绎不绝的参观者。相比之下，一些国际知名汽车品牌的展位则显得较为冷清，现场人流明显较少。
 
-巴通社伊斯兰堡12月5日电 巴基斯坦总统周六对中国福建省福鼎市发生的严重隧道火灾表示深切悲痛。此次火灾造成宝贵生命损失。
+同月早些时候，在世界另一端，2026年巴黎国际汽车展在巴黎凡尔赛门展览中心举行，吸引了60多个汽车品牌参展。其中，中国品牌达到25个，占参展品牌总数的40%以上，创下中国汽车制造商参展数量的新纪录。
 
-他向中国国家习主席及中国人民，特别是此次悲剧中失去亲人的遇难者家属，表达最深切的慰问。
+这一市场格局的变化也反映在销售数据中。根据中国乘用车市场信息联席会的数据，2026年前10个月，包括纯电动汽车（BEV）和插电式混合动力汽车（PHEV）在内的新能源汽车，占中国乘用车零售市场的59.2%。比亚迪、吉利和零跑汽车位列中国新能源乘用车市场销量前三名，三家企业合计占零售销量的40.3%。特斯拉是进入销量前十的唯一外国品牌，排名第七，市场份额为4.4%。
 
-总统表示，巴基斯坦人民与中国兄弟姐妹感同身受，共同分担这一悲痛。
+对于消费者而言，中国电动汽车（EV）最直接的吸引力在于其出色的综合优势，即价格实惠、配置丰富以及日益先进的技术。
 
-他还表达了对伤者早日全面康复的祝愿，并重申巴基斯坦将在这一艰难时刻坚定地与中国站在一起。
+国际能源署（IEA）在《2026年全球电动汽车展望》报告中指出，2025年，中国贡献了全球电动汽车销量增长的一半以上，而且在中国销售的纯电动汽车中，70%的价格已经低于传统汽车的平均价格。
 
-巴基斯坦副总理兼外交部长达尔与埃及外长重申加强双边关系的承诺
+中国电动汽车在海外市场同样具有价格优势。开放式电动汽车数据库EVStats的数据显示，排除由中国企业拥有的欧洲品牌后，在欧洲市场销售的中国品牌电动汽车车型中位数价格约为46,295欧元，而其他品牌的中位数价格为55,305欧元，两者相差约16%。
 
-巴基斯坦孔子学院教学点赞赏中国对巴基斯坦航天事业的支持，中文学习热度持续上升
+欧洲清洁交通与能源倡导组织Transport & Environment（T&E）于2026年7月发布的报告也指出，中国电动汽车的平均价格仍比其他品牌低21%。
 
-副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
+这些价格优势的背后，是中国完善的汽车产业供应链。从电池、电动机到整车组装，完善的供应商网络、大规模制造能力以及不断增强的研发实力，帮助汽车制造商有效控制成本，并更快地将新技术推向市场。
 
-总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
+这一产业生态体系所带来的优势最终体现在消费者身上，使他们能够以更实惠的价格购买到配置更加丰富、技术更加先进的汽车。
 
-从中国走向世界：中国新能源汽车为何受到消费者青睐
+一名参观京津冀国际汽车展的观众笑着说道：“几乎每隔几天就有新的电动汽车车型推出。我现在甚至很难判断哪一款才是最好的。”
 
-总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
 
-习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
-阿赫桑强调及时改革以适应不断变化的国家挑战
+---
+### 阿赫桑强调及时改革以适应不断变化的国家挑战
+
+*2026-12-15*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FAhsan-1-1024x682-1.jpg&q=75"></div>
+
+巴通社伊斯兰堡12月15日电 联邦计划、发展和特别倡议部长阿赫桑·伊克巴尔教授周二强调，需要及时调整体制结构和治理体系，以有效应对不断变化的国家挑战。
+
+在题为“创建新省份——前进之路”的全国研讨会上，部长表示，积极拥抱变革的社会、机构和组织更有利于发展，而抵制变革的最终会成为环境变化的受害者。
+
+“接受变革的人才能生存。提前了解变革并积极应对的人才能引领潮流。而那些试图否认变革的人，最终会成为变革的受害者。”他指出。
+
+他表示，人们可以积极主动地接受变革，也可以被动地接受变革，或者选择否认。他还补充说，成功的国家始终对不断变化的环境采取积极主动的态度。
+
+阿赫桑·伊克巴尔在回顾历史上强大帝国和成功商业组织的衰落时指出，它们未能调整思维方式、决策方法和组织结构是导致其衰落的原因之一。
+
+他以诺基亚和黑莓为例，指出这两家曾经占据主导地位的科技公司在短时间内失去了领先地位，原因在于它们未能适应不断变化的市场动态。
+
+这位部长告诫人们不要试图用简单的方案来解决复杂的国家挑战，并表示巴基斯坦的问题不能仅仅归咎于其行政体系的缺陷。
+
+他指出，缺乏支持性和可持续发展的生态系统是一个根本性的挑战，并认为政治不稳定和政策的不连续性削弱了巴基斯坦实现持续经济发展的能力。
+
+他以农业为例，指出如果没有合适的土壤、水分、有利的条件和稳定的环境，种子就无法发芽结果。
 
 
 ---
@@ -1110,7 +1104,7 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 *2026-12-11*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-11-143953.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-11-143953.png?w=800&ssl=1&quality=75"></div>
 
 巴通社迪拜12月11日电 巴基斯坦技术和电信部长莎扎·法蒂玛·哈瓦贾(Shaza Fatima Khawaja)会见了由华为全球网络安全与隐私保护总裁王杰夫(Jeff Wang)率领的华为高级代表团，双方就人工智能(AI)、网络安全、数字基础设施、互联互通、创新和技能发展等领域的合作进行了探讨。
 
@@ -1140,7 +1134,7 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 *2026-12-10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-10-113717.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-12-10-113717.png?w=800&ssl=1&quality=75"></div>
 
 巴通社伦敦12月10日电 巴基斯坦联邦商务部长贾姆·卡迈勒·汗在巴基斯坦驻伦敦高级专员公署的商务厅与英国-巴基斯坦工商会（UKPCCI）举行了午餐会。
 
@@ -1158,7 +1152,7 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 *2026-12-09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FSenate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Senate-Standing-Committee-on-Defence-Chairman-Mushahid-Hussain-Syed-768x432-1.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月9日电 巴基斯坦-中国研究所主席、参议员穆沙希德·侯赛因·赛义德周三呼吁加强巴中在工程、科学、技术和创新领域的合作，并表示两国可以共同为发展、繁荣和地区稳定做出贡献。
 
@@ -1184,7 +1178,7 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 *2026-12-08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Faustralia-FM-e1796714994553.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/australia-FM-e1796714994553.jpg?w=800&ssl=1&quality=75"></div>
 
 巴基斯坦副总理兼外交部长参议员穆罕默德·伊沙克·达尔（Senator Mohammad Ishaq Dar）周二与澳大利亚外交部长佩妮·黄（Senator Penny Wong）通电话，对澳大利亚公民肖恩·哈德森（Shane Hudson）在雷科迪克（Reko Diq）矿业项目遭受的恐怖袭击中不幸遇难，向其家属表达深切哀悼。
 
@@ -1198,17 +1192,17 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
 
+专家：气候预测必须指导基础设施设计和可持续水资源解决方案
+
+六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
+
+校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
+
 副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
 
 总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
-
-从中国走向世界：中国新能源汽车为何受到消费者青睐
-
-总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
-
-习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
-
-阿赫桑强调及时改革以适应不断变化的国家挑战
 
 
 ---
@@ -1216,7 +1210,7 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 *2026-12-03*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-02-at-6.50.23-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-6.50.23-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡12月2日电 巴基斯坦总理穆罕默德·夏巴兹·谢里夫周三强调，有必要扩大与俄罗斯联邦的双边贸易。他指出，目前的贸易额应该反映出两国在各个领域共享的巨大经济潜力。
 
@@ -1230,6 +1224,8 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 阿萨迪：巴基斯坦、俄罗斯、伊朗三国经济合作可促进区域贸易和互联互通
 
+校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
+
 副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
 
 总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
@@ -1239,8 +1235,6 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
 
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
-
-阿赫桑强调及时改革以适应不断变化的国家挑战
 
 
 ---
@@ -1262,17 +1256,17 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 巴基斯坦总理将于12月4日访问伊朗，出席在德黑兰举行的第十八届经济合作组织峰会
 
+专家：气候预测必须指导基础设施设计和可持续水资源解决方案
+
+六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
+
+校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
+
 副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
 
 总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
-
-从中国走向世界：中国新能源汽车为何受到消费者青睐
-
-总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
-
-习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
-
-阿赫桑强调及时改革以适应不断变化的国家挑战
 
 
 ---
@@ -1280,7 +1274,7 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 *2026-12-01*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-11-27-131933.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Screenshot-2026-11-27-131933.png?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡11月27日电 一场精彩纷呈的巴基斯坦文化节——2026年巴基斯坦文化节（Lok Mela 2026）于周五在伊斯兰堡盛大开幕，汇聚了来自全国各地的数百名工匠和艺术家。此次文化节由巴基斯坦联邦国家遗产和文化部长奥朗则布·汗·基奇（Aurangzeb Khan Khichi）主持开幕。
 
@@ -1316,7 +1310,7 @@ Shehbaz Sharif重申，巴基斯坦数十年来在打击恐怖主义过程中已
 
 *2026-12-14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FFinal-APP-Digital-Logo-04.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/Final-APP-Digital-Logo-04.png?w=800&ssl=1&quality=75"></div>
 
 巴通社北京12月12日电 9月21日，一辆比亚迪Atto 3在泰国东海岸的罗勇府下线。这是这家中国汽车制造商在两年多一点的时间里，在泰国生产的第10万辆汽车。
 
@@ -1384,7 +1378,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-11-24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F11%2Fgold-price-decreases-by-rs2-500-per-tola-in-pakistan-1680783889-6398-900x505-1-1.avif&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/11/gold-price-decreases-by-rs2-500-per-tola-in-pakistan-1680783889-6398-900x505-1-1.avif?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡11月24日电据巴基斯坦全境金银珠宝商协会（All Pakistan Sarafa Gems and Jewellers Association）发布的最新价格，周二当地市场金价上涨。其中，24K金每托拉价格上涨1300卢比，达到385,436卢比。 与此同时，10克24K金的价格上涨1115卢比，至330,449卢比；10克22K金的价格则上涨1022卢比，至302,922卢比。
 
@@ -1394,17 +1388,17 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 中国成功发射“神舟二十四号”，巴基斯坦首位航天员进入太空
 
+专家：气候预测必须指导基础设施设计和可持续水资源解决方案
+
+六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
+
+总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
+
+校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
+
 副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
 
 总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
-
-从中国走向世界：中国新能源汽车为何受到消费者青睐
-
-总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
-
-习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
-
-阿赫桑强调及时改革以适应不断变化的国家挑战
 
 
 ---
@@ -1412,7 +1406,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-10-26*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FScreenshot-2026-10-26-160137-768x422-1.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/Screenshot-2026-10-26-160137-768x422-1.png?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡10月26日电 埃塞俄比亚联邦民主共和国驻巴基斯坦特命全权大使奥马尔·侯赛因·奥巴（Oumer Hussein Oba）拜会了巴基斯坦财政部长穆罕默德·奥朗泽布（Muhammad Aurangzeb）参议员。双方就加强两国间的双边贸易、投资以及金融和银行业互联互通等议题进行了探讨。
 
@@ -1430,7 +1424,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-10-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2FWhatsApp-Image-2026-10-21-at-4.02.07-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-21-at-4.02.07-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 巴通社德黑兰10月21日电 巴基斯坦驻德黑兰大使馆在经济合作组织文化研究所（ECI）举办了题为“跨越时代的巴基斯坦”的文化展览，旨在展示巴基斯坦丰富的历史文化遗产，及其与周边地区文明之间源远流长的联系。
 
@@ -1454,7 +1448,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-10-13*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2Fdaanish.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/daanish.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡10月12日的 巴基斯坦总理夏巴兹·谢里夫（Shehbaz Sharif）周一指示有关部门，通过学术界与产业界的有效合作，将伊斯兰堡Daanish IT园区（Daanish IT Park Islamabad）建设成为世界级的科技中心，并将其打造为现代信息技术（IT）生态系统的核心枢纽。
 
@@ -1476,7 +1470,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-10-01*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F10%2Fpolitical-activities-not-banned-in-punjab-says-mohsin-naqvi-1678617011-9638-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/10/political-activities-not-banned-in-punjab-says-mohsin-naqvi-1678617011-9638-1.jpeg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡10月1日电 巴基斯坦联邦内政部长莫辛·纳克维（Mohsin Naqvi）就中华人民共和国成立77周年向中国领导层及人民表示祝贺，并重申了巴中之间牢固的伙伴关系与友谊。
 
@@ -1506,7 +1500,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-09-29*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F09%2FPBS-1-1280x720-2-1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/09/PBS-1-1280x720-2-1.jpg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡9月28日电 巴基斯坦统计局（PBS）报告称，本财年前两个月，以卢比计算的出口额同比增长了5.58%。 根据PBS的临时数据，7月至8月（2026-27财年）期间的出口额为15,264.58亿卢比，而去年同期为14,457.87亿卢比，增幅为5.58%。 从同比来看，与2025年8月的6,832.09亿卢比出口额相比，出口额增长了3.32%，达到7,058.92亿卢比。同样，与7月份8,205.66亿卢比的出口额相比，2026年8月的出口额增长了13.97%。 2026年8月的主要出口商品包括：针织品（1,306.91亿卢比）、成衣（1,019.03亿卢比）、床上用品（708.16亿卢比）、棉布（373.90亿卢比）、其他大米（289.53亿卢比）、棉纱（261.40亿卢比）、巴斯马蒂大米（243.41亿卢比）、毛巾（235.37亿卢比）、其他纺织制成品（不含毛巾和床上用品，191.10亿卢比）以及肉类及肉制品（130.87亿卢比）。 另一方面，2026年7月至8月期间的进口总额为35,462.80亿卢比，而…… ……与去年同期的3,154,176百万卢比相比，增长了12.43%。 2026年8月，巴基斯坦进口额为1,625,993百万卢比；相比之下，2026年7月为1,920,287百万卢比，2025年8月为1,495,210百万卢比。这意味着该月进口额较2026年7月下降了15.33%，但较2025年8月增长了8.75%。 2026年8月的主要进口商品包括：原油（201,173百万卢比）、石油产品（132,941百万卢比）、电机及电气设备（85,874百万卢比）、棕榈油（75,666百万卢比）、塑料原料（68,191百万卢比）、钢铁废料（55,807百万卢比）、液化天然气（52,122百万卢比）、钢铁（50,373百万卢比）、原棉（47,033百万卢比）以及汽车（CKD/SKD散件）（46,798百万卢比）。
 
@@ -1516,7 +1510,7 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 *2026-08-31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F08%2FWhatsApp-Image-2026-08-28-at-9.08.01-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/chinese.app.com.pk/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-28-at-9.08.01-AM.jpeg?w=800&ssl=1&quality=75"></div>
 
 巴通社伊斯兰堡8月30日电 巴基斯坦和沙特阿拉伯已达成共识，双方将在未来两年内努力将巴基斯坦对沙特阿拉伯的农产品和食品出口额提升至30亿美元，以深化两国在粮食安全和农业领域的合作。
 
@@ -1530,6 +1524,8 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 巴基斯坦与吉尔吉斯斯坦签署双边协议加强多领域合作
 
+校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
+
 副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
 
 总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
@@ -1539,5 +1535,3 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
 
 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
-
-阿赫桑强调及时改革以适应不断变化的国家挑战

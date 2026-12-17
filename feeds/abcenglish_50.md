@@ -1,4 +1,24 @@
-### Breaking: Philippines Senate convicts vice-president over unexplained wealth
+### Country footy player admits coward punching opponent
+
+*2026-12-17 10:00｜Gabrielle Becerra Mellet*
+
+Kalani Brooks has pleaded guilty to assault occasioning bodily harm over the on-field attack, which also left him with a mammoth 32-week suspension.
+
+標籤：Assault、Courts
+
+
+---
+### Seafood from popular fishing spots too contaminated to eat, doctors warn
+
+*2026-12-17 09:34｜Chloe Chomicki and Emily Anderson*
+
+Residents of Australia's largest defence city are being warned that seafood from some popular fishing spots is contaminated with PFAS.
+
+標籤：Water Pollution、Fishing and Aquaculture Industry、Environmental Health、Defence Forces
+
+
+---
+### Philippines Senate convicts vice-president over unexplained wealth
 
 *2026-12-17 09:15｜Tim Swanston*
 
@@ -28,7 +48,7 @@ Controversial Whalers Way rocket site on Eyre Peninsula approved and could deliv
 
 
 ---
-### Sacred serpent trumps Andrew Forrest in WA irrigation project
+### Billionaire suffers renewed setback over plans to alter Pilbara river
 
 *2026-12-17 08:20｜Alistair Bates*
 
@@ -222,26 +242,6 @@ A woman is being taken to hospital after being bitten by a crocodile just before
 
 *2026-12-17 04:55｜Arianna Levy*
 
-Daniel Alan Ewing appeared before Brisbane Magistrates Court on Thursday morning in prison greens after being arrested on Wednesday night.
+Dan Ewing appeared before Brisbane Magistrates Court on Thursday morning in prison greens after being arrested on Wednesday night.
 
 標籤：Sexual Offences
-
-
----
-### Saifiti to leave Knights as Bostock firms to join Newcastle in 2028
-
-*2026-12-17 04:54｜Bridget Murphy*
-
-Newcastle are set to lose Jacob Saifiti in free agency but the Knights are also set to sign a major name with Jack Bostock all but certain to head to the Hunter in 2028.
-
-標籤：NRL
-
-
----
-### Young man jailed for distributing encrypted devices to bikies
-
-*2026-12-17 04:51｜Olivia Mason*
-
-Apostle Alexi Broikos, the youngest offender arrested as part of Operation Ironside, has been jailed for distributing encrypted devices to Comanchero members.
-
-標籤：Courts
