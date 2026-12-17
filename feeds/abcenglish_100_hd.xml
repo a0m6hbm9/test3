@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T16:35:12+00:00</updated>
+  <updated>2026-12-17T17:00:04+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/burnham-plans-to-abolish-house-of-lords/107514810</id>
+    <title>UK PM Andy Burnham unveils plan to abolish unelected House of Lords</title>
+    <updated>2026-12-17T17:00:04+00:00</updated>
+    <content type="html"><![CDATA[<p>The UK's upper chamber, which comprises unelected political appointees, experts and Church of England bishops, could be replaced by an elected senate.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/burnham-plans-to-abolish-house-of-lords/107514810"/>
+    <summary>The UK's upper chamber, which comprises unelected political appointees, experts and Church of England bishops, could be replaced by an elected senate.</summary>
+    <category term="World Politics"/>
+    <category term="Constitution"/>
+    <category term="Parliament"/>
+    <published>2026-12-17T17:00:04+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/australian-fears-pike-river-mining-disaster-repeat-in-india/107514758</id>
     <title>Australian rescuer fears Pike River mining disaster repeat in India</title>
@@ -26,7 +39,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/epstein-vote-override-veto/107514596</id>
-    <title>Trump refuses to back down over Epstein bill as Congress mounts rare challenge</title>
+    <title>US House overrides Trump veto of Epstein bill, as president digs in</title>
     <updated>2026-12-17T15:49:13+00:00</updated>
     <author>
       <name>Thomas Morgan</name>
@@ -366,21 +379,5 @@
     <summary>US President Donald Trump has vetoed legislation that would require the Justice Department to force the release of more records related to convicted sex offender Jeffrey Epstein.</summary>
     <category term="World Politics"/>
     <published>2026-12-17T05:10:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898</id>
-    <title>Hackers steal patient info from at least 10 Victorian health providers</title>
-    <updated>2026-12-17T05:08:28+00:00</updated>
-    <author>
-      <name>Tim Callanan and Sacha Payne</name>
-    </author>
-    <content type="html"><![CDATA[<p>Cyber experts warn more hacks of health providers are inevitable unless organisations change the way they approach data security.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898"/>
-    <summary>Cyber experts warn more hacks of health providers are inevitable unless organisations change the way they approach data security.</summary>
-    <category term="Cyber Crime"/>
-    <category term="Cyber Security"/>
-    <category term="Health"/>
-    <published>2026-12-17T05:08:28+00:00</published>
   </entry>
 </feed>

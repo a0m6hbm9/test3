@@ -118,9 +118,9 @@ Ecolife 安忠项目正在加快施工进度。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fvh.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/xh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
 
 標籤：发挥侨胞作用、传播国家软实力
 
@@ -892,7 +892,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 (北宁报网）越南卫生部食品安全局近日制定了2027年越南APEC年各场会议、活动和事件的食品安全保障计划，集中于APEC领导人非正式会议周以及有高层领导、国际代表和国内嘉宾参加的各项活动。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/xh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
 
 根据食品安全局制定的计划，食品安全保障工作须主动、协同、全面开展，并贯穿2027年APEC各项活动前、中、后各个阶段。计划要求重点对服务于APEC各项会议和活动的食品原料供应、食品生产、加工、经营及餐饮服务单位实施严格监管；主动开展监测，及早发现并及时处置食品安全风险和突发事件；充分配备人员、交通工具和设备，并制定食品中毒事件应急处置预案。
 
@@ -920,7 +920,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 该计划还要求各相关单位加强宣传工作，普及食品安全保障规定、食物中毒预防措施以及2027年APEC活动期间可能出现的食品安全风险。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct.jpg&q=75"></div>
 
@@ -1614,7 +1614,7 @@ SLP是东南亚工业和物流基础设施开发商，为现代生产业和供�
 
 (北宁报网）面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/11/kt.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fkt.jpg&q=75"></div>
 
 面对网络速度、传输容量、运行稳定性和数据安全等方面日益增长的需求，越南正从扩大数字服务覆盖范围转向提升基础设施自主掌控能力和服务质量，为新兴技术发展提供支撑，进一步提升其在地区数字生态系统中的地位，推动落实越共中央政治局2024年12月22日颁布的关于推动科技创新和国家数字化转型实现突破的第57-NQ/TW号决议。
 
@@ -2000,7 +2000,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fxh.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/ct7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct7.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fsk.jpg&q=75"></div>
 
@@ -2028,7 +2028,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 此外，以“From Tech to Life——将科技融入生活”为主题的全国创新创业人才选拔赛共吸引近200个项目报名参赛。系列投融资对接活动、论坛、会议及专题研讨会重点聚焦科研成果商业化转化、资金筹措、科技型企业培育、创业导师网络拓展以及深化国际合作等议题。众多部委、地方和相关机构也联合举办了围绕创新创业、数字经济、绿色创业及国际对接的专题论坛。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/ct7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct7.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fsk.jpg&q=75"></div>
 
@@ -2076,7 +2076,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 (北宁报网）从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/vh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fvh.jpg&q=75"></div>
 
 从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。
 
@@ -2110,7 +2110,7 @@ BCI的优势之一在于其与70多家外商投资企业建立的合作关系网
 
 按照计划，12月12日18时30分将举行点火仪式，随后选手将在观众见证下通宵熬制高汤。决赛将于12月13日上午举行，并评选出各奖项优胜者。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/ct1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fct1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F12%2Fkt1.jpg&q=75"></div>
 

@@ -2,6 +2,8 @@
 
 *2026-12-17*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3595826112d5661c1076b15eb1a53d3f.webp&q=75"></div>
+
 共和国总统抵达展览宫，出席并为第34届阿尔及利亚国家产品博览会举行开幕仪式
 
 2026年十二月17日 周四 14:58
@@ -13,6 +15,8 @@
 ### 共和国总统强调阿尔及利亚凭借独立自主的立场在国际体系中占据重要地位
 
 *2026-12-17*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F1d0c261c055046f1cf1f0b0f90c01cc8.webp&q=75"></div>
 
 共和国总统强调阿尔及利亚凭借独立自主的立场在国际体系中占据重要地位
 
@@ -92,6 +96,8 @@
 
 *2026-12-17*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F21f3a1092d2165865779647664e3407e.webp&q=75"></div>
+
 国际媒体纷纷报道了共和国总统接受国内媒体采访一事
 
 2026年十二月17日 周四 14:38
@@ -103,6 +109,8 @@
 ### 举行阿尔及利亚和突尼斯海关地区局局长第六次评估会议
 
 *2026-12-17*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F70a5e9882f5ac10eb6e46505769d3dbd.webp&q=75"></div>
 
 举行阿尔及利亚和突尼斯海关地区局局长第六次评估会议
 
@@ -116,6 +124,8 @@
 
 *2026-12-17*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F43b4ad29b6a5f530588955d878a803aa.webp&q=75"></div>
+
 阿塔夫先生在布鲁塞尔会见比利时副首相兼外交事务、欧洲事务及发展合作大臣
 
 2026年十二月17日 周四 16:33
@@ -127,6 +137,8 @@
 ### 2027年：阿尔及利亚经济转型进程中的关键之年
 
 *2026-12-17*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F39863786f17be2ec8fe81da6c87158e0.webp&q=75"></div>
 
 2027年：阿尔及利亚经济转型进程中的关键之年
 

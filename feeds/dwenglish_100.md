@@ -1,8 +1,18 @@
-### US Congress overrides Trump veto of Epstein bill
+### Germany: Former transport minister sentenced for deceiving parliament
 
-*2026-12-17 15:50*
+*2026-12-17 17:14*
 
-The move by the Republican-controlled House is an extraordinary rebuke of Donald Trump. He has vowed to veto the legislation "again and again," even though that is not possible under the US Constitution.
+Former German Transport Minister Andreas Scheuer has been found guilty of making false statements in connection with a failed scheme to charge foreign motorists highway tolls.
+
+標籤：Germany
+
+
+---
+### US House overrides Trump veto of Epstein bill
+
+*2026-12-17 16:43*
+
+The move by the Republican-controlled House is an extraordinary rebuke of Donald Trump. The US president has vowed to veto the legislation "again and again," even though that is not possible under the US Constitution.
 
 標籤：News
 
@@ -183,16 +193,6 @@ The US Refugee Admissions Program has drawn great controversy over the admission
 *2026-12-17 07:06*
 
 Trump reportedly called the transparency bill unconstitutional and said it "would harm victims and innocent witnesses."
-
-標籤：News
-
-
----
-### $200 million of Nvidia chips found in stolen trucks in California
-
-*2026-12-17 04:07*
-
-Two men have been arrested in connection with the haul uncovered near Los Angeles earlier in December. It's not the first time an Nvidia chip shipment has gone missing in California.
 
 標籤：News
 

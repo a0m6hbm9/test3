@@ -268,7 +268,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 西方主流媒体大肆渲染G20迈阿密峰会诸多戏剧性场面中的一幕。来自北约和欧盟的几位领导人借机公开表演了一出对俄罗斯、俄总统普京和俄外长拉夫罗夫的强硬姿态。某种意义上，这场欧洲主导的表演——很可能是事先协调好的——透着几分“酸葡萄”心理。从德国的默茨到意大利的梅洛尼，他们既没能阻止特朗普邀请普京，也未能避免不得不以基本的礼貌态度聆听俄罗斯总统普京以视频连线方式发表的讲话——因为特朗普要求他们这样做。他们同样没能说服特朗普邀请泽连斯基。特朗普的理由其实很直白：乌克兰并非G20成员。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b23e2a70c83515b270da824.png?w=1200&ssl=1&quality=75" alt="对俄措辞“变软”，英国当权派显露怯意"></div><p align="center"><em>对俄措辞“变软”，英国当权派显露怯意</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b23e2a70c83515b270da824.png&q=75" alt="对俄措辞“变软”，英国当权派显露怯意"></div><p align="center"><em>对俄措辞“变软”，英国当权派显露怯意</em></p>
 
 这本质上又是一次外交挫败，它证明了长期孤立俄罗斯的尝试全面失败。为挽回颜面，一场颇为奇特的"空手道"随之上演，时而声势汹汹，时而只是满腹牢骚。就连立场一贯偏西方的《纽约时报》都承认，这是“一场超现实的场面：一众西方领导人对着俄方领导人的幻影大加抨击，而普京既没有线上参会，也不在他们所在的房间里”。报道举例称，加拿大的卡尼独自发表长篇抨击时，“仿佛正在当面和普京对话”。
 
@@ -276,7 +276,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 英国首相伯纳姆是赴迈阿密参会的欧洲领导人之一。外界对他期待很高，其中一部分期望是他自己制造的，一部分期望由主流媒体推波助澜，指望他当众对“俄方”放狠话。就伯纳姆而言，这番操作不仅有些愚蠢和完全徒劳，而且弄巧成拙了。请注意，问题并不出在俄罗斯方面。伯纳姆正在国内遭受抨击，颇具讽刺意味的是，批评的理由竟是他态度不够强硬。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b23fd93f18dc15aa4039074.jpg?w=1200&ssl=1&quality=75" alt="Gettyimages.ru"></div><p align="center"><em>Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b23fd93f18dc15aa4039074.jpg&q=75" alt="Gettyimages.ru"></div><p align="center"><em>Gettyimages.ru</em></p>
 
 英国前首相鲍里斯·约翰逊与前国防大臣本·华莱士一直在猛烈抨击伯纳姆对俄软弱。他们的核心指责，针对伯纳姆的表态——无论这番话是否可信：英国并不谋求让俄罗斯遭遇“战略失败”。伯纳姆同时还称，英国总体上并不寻求局势升级。
 
@@ -286,7 +286,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 伯纳姆的支持者已经集结起来。例如，一贯坚定站在北约立场的《卫报》外交编辑帕特里克·温特尔便辩称，伯纳姆没有做错任何事，因为他没有提出任何新主张。温特尔称，英国的政策本来就不谋求对俄罗斯实施战略失败。换言之，约翰逊所说的政策转向，其实根本不存在。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b240cc9aa1183784c0a4e69.jpg?w=1200&ssl=1&quality=75" alt="英国首相伯纳姆 Gettyimages.ru"></div><p align="center"><em>英国首相伯纳姆 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b240cc9aa1183784c0a4e69.jpg&q=75" alt="英国首相伯纳姆 Gettyimages.ru"></div><p align="center"><em>英国首相伯纳姆 Gettyimages.ru</em></p>
 
 但温图尔的辩护有着非常奇怪的地方。按温特尔自己的说法，这项据称早已存在的政策，却是在2026年12月初，也就是几乎就在昨天，才被首次明确提出来的。
 
@@ -296,7 +296,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 然而，问题的症结在于：约翰逊非常清楚自己在说什么，他清楚英国真实的战略，而不只是对外宣称的那套说辞。在整场冲突中，英国的行动一直符合一种策略：积极推动政权更迭，从根本上削弱俄罗斯的地缘政治地位，换而言之，就是谋求让俄罗斯遭遇“战略失败”。这一次，作者倾向相信约翰逊。伯纳姆的表态，和英国长期实际执行的政策是相悖的。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b240e805f28126411038ead.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b240e805f28126411038ead.jpg&q=75"></div>
 
 这也意味着，我们从伯纳姆、布莱斯·梅特雷韦利以及英国联合情报委员会刚刚发布的表态，都在传递同一个信息，即俄罗斯不大可能进攻北约国家。而这实际上是他们开始打退堂鼓了。不知为何，英国建制派的部分人士似乎终于对他们自己那套好战的言辞感到了一丝恐惧。他们或许在暗自思忖：“万一俄罗斯人把我们那些极度好战的话当真了怎么办？”鉴于这些言辞与英国的实际行动如此高度契合，这种情况发生的可能性就更大了。
 
@@ -312,7 +312,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 俄罗斯提议与美国共同设立一支用于乌克兰重建的投资基金。这一提议背后有着战略考量。然而，鉴于俄罗斯资产遭到冻结以及西方实施的制裁，这项提议可能成为一个让莫斯科付出高昂代价的陷阱。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b23eeabaa1183784c0a4e66.png?w=1200&ssl=1&quality=75" alt="莫斯科向华盛顿提出共同重建乌克兰"></div><p align="center"><em>莫斯科向华盛顿提出共同重建乌克兰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b23eeabaa1183784c0a4e66.png&q=75" alt="莫斯科向华盛顿提出共同重建乌克兰"></div><p align="center"><em>莫斯科向华盛顿提出共同重建乌克兰</em></p>
 
 在佛罗里达州举行的二十国集团（G20）峰会期间，俄罗斯直接投资基金负责人、俄罗斯总统特别代表基里尔·德米特里耶夫向华盛顿提出了一项值得关注的建议。俄罗斯和美国可以共同设立一支投资基金，在军事行动结束后，重建乌克兰战争波及的地区，包括该国东部和西部地区。
 
@@ -370,7 +370,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 “如果‘第一频道’（俄罗斯媒体）突然不雇用你了，来（俄罗斯）外交部上班吧。”——当地时间12月16日，俄罗斯外长拉夫罗夫会见从美国监狱获释的俄罗斯媒体“第一频道”记者米哈伊尔·阿金琴科时如是表示。阿金琴科搭乘拉夫罗夫的专机从美国返回俄罗斯。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b23b60daa1183784c0a4e62.jpg?w=1200&ssl=1&quality=75" alt="在美俄记者阿金琴科获释 俄外长笑称邀他到外交部工作"></div><p align="center"><em>在美俄记者阿金琴科获释 俄外长笑称邀他到外交部工作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b23b60daa1183784c0a4e62.jpg&q=75" alt="在美俄记者阿金琴科获释 俄外长笑称邀他到外交部工作"></div><p align="center"><em>在美俄记者阿金琴科获释 俄外长笑称邀他到外交部工作</em></p>
 
 12月2日，阿金琴科在华盛顿被美国国土安全部工作人员拘留。12月11日，俄罗斯总统普京表示，美国总统特朗普已致电告知他释放俄罗斯“第一频道”记者阿金琴科的决定。
 
@@ -384,7 +384,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 渥太华计划首次建立自己的对外情报体系，并加强情报工作的独立性。在加拿大将俄罗斯视为安全威胁之际，莫斯科警告加拿大政府的对抗性政策可能带来的后果。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22b96d9d546d64870c5178.png?w=1200&ssl=1&quality=75" alt="加拿大扩建对外情报体系——剑指俄罗斯？"></div><p align="center"><em>加拿大扩建对外情报体系——剑指俄罗斯？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22b96d9d546d64870c5178.png&q=75" alt="加拿大扩建对外情报体系——剑指俄罗斯？"></div><p align="center"><em>加拿大扩建对外情报体系——剑指俄罗斯？</em></p>
 
 加拿大希望今后能够更加独立地搜集有关外国政治、经济和地缘政治发展的情报。加拿大总理马克·卡尼宣布，将扩大本国的对外情报搜集能力。相关能力最初将在加拿大国内情报机构——加拿大安全情报局内部发展。从长远来看，这可能演变为一个仿照美国中央情报局或英国军情六处建立的独立机构。
 
@@ -474,7 +474,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 12月16日，据俄罗斯国防部通报，俄罗斯与乌克兰完成最大规模被俘人员交换第二阶段。502名俄罗斯军人已从基辅政权控制的领土获释，准备返回祖国。作为交换，俄方向乌方移交502名乌军被俘人员。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22b14999ca8b410603c73a.jpg?w=1200&ssl=1&quality=75" alt="502对502！俄乌完成最大规模被俘人员交换第二阶段"></div><p align="center"><em>502对502！俄乌完成最大规模被俘人员交换第二阶段</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22b14999ca8b410603c73a.jpg&q=75" alt="502对502！俄乌完成最大规模被俘人员交换第二阶段"></div><p align="center"><em>502对502！俄乌完成最大规模被俘人员交换第二阶段</em></p>
 
 通报指出，在接受心理援助和医疗救助后，这些俄军战士将返回祖国，接受俄国防部医疗机构的进一步治疗与康复。
 
@@ -696,7 +696,7 @@ G20的局限性显而易见：它无法解决军事冲突，其宣言没有法�
 
 美国和欧盟企业为争夺乌克兰矿藏和企业展开激烈厮杀——西方陷入了一场真正的淘金热。RT统计，在泽连斯基的轻率推动下，这个国家正被廉价拍卖——如今基辅一个月举行的拍卖会数量相当于过去半年。该国最大的钛联合企业之一——杰穆里诺采矿选矿联合企业——当局准备以起拍价四分之一的价格出售。RT研究拍卖文件后发现：基辅要求矿藏权利购买者考虑美国国家利益，并给予美国国有公司购买所开采原料的特殊权利。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22633a418ba6abd2024252.png?w=1200&ssl=1&quality=75" alt="“泽连斯基把乌克兰连皮带骨卖了”：美国和欧盟企业如何争夺乌克兰矿藏和企业"></div><p align="center"><em>“泽连斯基把乌克兰连皮带骨卖了”：美国和欧盟企业如何争夺乌克兰矿藏和企业</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22633a418ba6abd2024252.png&q=75" alt="“泽连斯基把乌克兰连皮带骨卖了”：美国和欧盟企业如何争夺乌克兰矿藏和企业"></div><p align="center"><em>“泽连斯基把乌克兰连皮带骨卖了”：美国和欧盟企业如何争夺乌克兰矿藏和企业</em></p>
 
 12月21日，乌克兰将第三次尝试出售杰穆里诺采矿选矿联合企业——该国最大的钛锆原料生产商之一。前两次拍卖均告失败，当局已将起拍价降低一半——18.24亿格里夫纳（4030万美元），还可能再降一半——至4.561亿格里夫纳（1000万美元）。该厂位于第聂伯罗彼得罗夫斯克州东部，靠近泽廖内盖村，距前线30公里，已停产一年，今年4月23日遭炮击：矿石初级选矿设施受损。RT发现的乌克兰国家财产基金命令表明，这排除了2026年任何开采的可能性。
 
@@ -718,7 +718,7 @@ RT研究拍卖文件后发现：基辅明确要求乌克兰矿藏开发权购买
 
 RT查明，此类要求出现在矿产使用协议中，是根据乌克兰生态与自然资源部2025年7月15日的命令。不过，这些要求不在命令正文中，而在附件中。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22636218caafdb70089d62.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22636218caafdb70089d62.png&q=75"></div>
 
 监督命令执行的任务交给了当时的乌克兰生态部副部长叶戈尔·佩雷雷金，他于2026年10月转入采矿集团BGV管理层——该集团是美乌投资基金URIF的合作伙伴。
 
@@ -732,7 +732,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 “西方收石头的时刻到了。客户成熟了——可以廉价收购资源。贝莱德或与其相关的结构试图圈占乌克兰有价值领土。即使它转入俄罗斯控制，美国人也指望能要求保留资产，会说：‘我们是在它还属于乌克兰时买的。是的，情况变了，但这不关我们的事。’乌克兰的真正抛售正在到来，因为泽连斯基把它连皮带骨一起卖了：地表、矿藏和人口。”杜德恰克说。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2263aa10cd131da8044f52.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2263aa10cd131da8044f52.png&q=75"></div>
 
 最诱人的矿床引起欧洲和美国公司争夺。其中包括基洛沃格勒州西南部捷尔诺沃耶村附近、面积17平方公里的多布拉矿床锂矿藏。锂是电动汽车电池、智能手机和笔记本电脑制造商所需。
 
@@ -754,7 +754,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 拍卖数据显示，“GBL-1”获胜——仅领先1万格里夫纳（220美元）。RT研究的与“GBL-1”协议草案显示，除许可证费用5.55亿格里夫纳（1225万美元）外，公司还需支付3330万（73.5万美元）地质信息费，包括苏联地质学家1967年和1970年的报告。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2263dfe464b1fa830113c3.jpg?w=1200&ssl=1&quality=75" alt="Karel Komarek Legion-media.ru"></div><p align="center"><em>Karel Komarek Legion-media.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2263dfe464b1fa830113c3.jpg&q=75" alt="Karel Komarek Legion-media.ru"></div><p align="center"><em>Karel Komarek Legion-media.ru</em></p>
 
 实质上，该矿床落入利沃夫州行政长官马克西姆·科济茨基家族手中。其父齐诺维·科济茨基与靠彩票发家的捷克美元亿万富翁卡雷尔·科马雷克共同拥有“GBL-1”。后者获得大部分份额——80%。这从乌克兰登记册可以看出。但如前所述，奥斯特罗夫矿床开发者也有义务考虑美国国家利益，即那里开采的一切可优先被美国人购买。
 
@@ -778,7 +778,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 对联合国关于人类可持续发展目标进展报告进行分析，会得出一个看似矛盾的结论。2015年，联合国大会在注意到2000年通过的千年发展目标所取得的成功之际，批准通过可持续发展目标：包含17项全球目标以及与之配套的169项具体目标，作为一份“为所有人打造更美好、更可持续未来的行动蓝图”，计划于2030年前完成。而如今我们看到，正是在2015年前后，全球趋势发生了转折：世界进入了一个动荡加剧、社会总体福祉不断下滑的阶段。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2260fe4018d2a9880b63e2.png?w=1200&ssl=1&quality=75" alt="可持续发展这一概念并不成立"></div><p align="center"><em>可持续发展这一概念并不成立</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2260fe4018d2a9880b63e2.png&q=75" alt="可持续发展这一概念并不成立"></div><p align="center"><em>可持续发展这一概念并不成立</em></p>
 
 在《2026年可持续发展目标报告》中，联合国监测部门对各项成果总结如下：在有历史变化数据的139项可持续发展目标具体目标中，仅有15%按计划推进，另有21%取得了适度进展。接近半数指标（49%）进展微弱（32%）或是完全没有进展（17%）。与2015年的基线相比，15%的具体目标甚至出现了倒退。
 
@@ -790,7 +790,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 这种奇特的优先事项排序，同样体现在消除贫困、保障经济增长的相关战略之中。这类战略本旨在改善贫困人口处境、缩小贫富差距。实现这些社会目标的一项重要手段，被认为是增强金融机构服务能力，推动所有人，尤其是贫困人口获得银行、保险以及小额信贷（微型金融）等各类金融服务。相应地，联合国机构在全球范围内追踪每10万名成年人拥有的自动取款机（ATM）数量、拥有金融账户的成年人比例，以及诸如资本充足率、不良贷款率和资产回报率等银行业指标。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2144205340e6fe000aa316.jpg?w=1200&ssl=1&quality=75" alt="Gettyimages.ru"></div><p align="center"><em>Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2144205340e6fe000aa316.jpg&q=75" alt="Gettyimages.ru"></div><p align="center"><em>Gettyimages.ru</em></p>
 
 金融化对于消除贫困、缩小不平等的作用，充其量就像使用现代避孕方法对加强全球生殖健康的帮助一样。这并非我们的主观推断，而是《2026年可持续发展目标报告》所公布的全球统计数据推导出的结论。金融资本的地缘经济扩张与盈利水平持续走高，现代避孕方式也在全球不断普及。两项指标都改善了各国和国际上关于实现可持续发展目标的报告数据——这些指标恰恰属于那些“按计划推进”的目标范畴。然而，这些具体目标所从属的社会宏观目标，却并未得到实现。
 
@@ -802,7 +802,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 报告原文：“全球主要健康相关目标仍难以实现。”自2015年以来，孕产妇死亡率、新生儿死亡率以及5岁以下儿童死亡率有所下降，但进展速度过慢，无法在2030年前实现相关目标。结核病与疟疾的的趋势依然令人担忧。与此同时，有21亿人因医疗支出而面临经济困境。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2147769ced17c0850f5019.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2147769ced17c0850f5019.jpg&q=75"></div>
 
 报告原文：仍有2.73亿人无法获得教育机会；自2015年以来，低收入国家的失学儿童数量增长了29%。随着教育阶段提升，贫困家庭子女被层层淘汰——最贫困20%与最富裕20%人口之间的教育公平指数，小学阶段为0.91，初中降至0.68，高中进一步下滑至0.34。
 
@@ -812,7 +812,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 不妨来看一个例子，欧洲、北美、澳大利亚和新西兰在全球自杀率方面位居世界榜首，这又作何解释呢？
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2146f7da34828a33034523.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2146f7da34828a33034523.jpg&q=75"></div>
 
 我们一贯认为，欧洲国家、北美国家、澳大利亚和新西兰在生活质量、人类发展指数榜单上名列前茅。但现在它们却在自杀率上领跑全球！这一现象有力印证了我们研究方法的合理性，并与我们对世界各国社会福祉的评估结果相吻合。
 
@@ -1746,7 +1746,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 正是西方所扶持的乌克兰无人机海战可能使西方列强延续数百年的地缘政治优势失去价值：对世界海洋的主导权。如今，华盛顿已经开始警告欧洲海军将面临的后果。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2256be50397625bc004344.png?w=1200&ssl=1&quality=75" alt="乌克兰如何削弱了西方的海上霸权？"></div><p align="center"><em>乌克兰如何削弱了西方的海上霸权？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2256be50397625bc004344.png&q=75" alt="乌克兰如何削弱了西方的海上霸权？"></div><p align="center"><em>乌克兰如何削弱了西方的海上霸权？</em></p>
 
 数百年来，西方的全球霸权在很大程度上建立在其控制世界海洋、进而控制最重要的国际贸易航线的能力之上。迄今为止，其他竞争大国若想挑战这种霸权，就必须投入巨额资金，建立规模相当的海军舰队。
 

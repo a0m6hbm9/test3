@@ -2,7 +2,7 @@
 
 *2026-12-18｜馮紹夫*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217231852_79.jpg?w=1200&ssl=1&quality=75" alt="連江政府召開年度治安會報，盤點全年治安成果。（圖／文：馮紹夫）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217231852_79.jpg&q=75" alt="連江政府召開年度治安會報，盤點全年治安成果。（圖／文：馮紹夫）"></div>
 
 連江政府召開年度治安會報，盤點全年治安成果。（圖／文：馮紹夫）
 
@@ -54,7 +54,7 @@
 
 *2026-12-18*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217232039_31.jpg?w=1200&ssl=1&quality=75" alt="民航局長何淑萍昨（17）日至國會辦公室拜會立委陳雪生，就北竿機場擴建及「邊建邊飛」方案，說明後續規劃。（圖：立委陳雪生辦公室）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217232039_31.jpg&q=75" alt="民航局長何淑萍昨（17）日至國會辦公室拜會立委陳雪生，就北竿機場擴建及「邊建邊飛」方案，說明後續規劃。（圖：立委陳雪生辦公室）"></div>
 
 民航局長何淑萍昨（17）日至國會辦公室拜會立委陳雪生，就北竿機場擴建及「邊建邊飛」方案，說明後續規劃。（圖：立委陳雪生辦公室）
 
@@ -116,7 +116,7 @@ li> ShareThis BEGIN ShareThis END 縣選委會主委王忠銘頒發縣議員當�
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217232322_78.jpg?w=1200&ssl=1&quality=75" alt="縣選委會主委王忠銘頒發縣議員當選人曹爾章（左）、林惠萍（中）、曹以標（右）當選證書，備傳統禮餅分享當選喜悅。（圖／文：馮紹夫）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217232322_78.jpg&q=75" alt="縣選委會主委王忠銘頒發縣議員當選人曹爾章（左）、林惠萍（中）、曹以標（右）當選證書，備傳統禮餅分享當選喜悅。（圖／文：馮紹夫）"></div>
 
 縣選委會主委王忠銘頒發縣議員當選人曹爾章（左）、林惠萍（中）、曹以標（右）當選證書，備傳統禮餅分享當選喜悅。（圖／文：馮紹夫）
 
@@ -170,7 +170,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-18*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217232558_31.JPG?w=1200&ssl=1&quality=75" alt="北台灣海面及北部海峽近期海象惡劣，過去10天台馬長程船班僅成行一趟。（圖：資料照片）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217232558_31.JPG&q=75" alt="北台灣海面及北部海峽近期海象惡劣，過去10天台馬長程船班僅成行一趟。（圖：資料照片）"></div>
 
 北台灣海面及北部海峽近期海象惡劣，過去10天台馬長程船班僅成行一趟。（圖：資料照片）
 

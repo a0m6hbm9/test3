@@ -16,7 +16,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113081.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112092.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112092.jpg&q=75"></div>
 
 標籤：羈押、共諜案、林宸佑、馬德
 
@@ -94,7 +94,7 @@
 
 專家表示，千層蕉其實可以食用，但果肉比較少，吃起來口感也比較澀，因此大多還是以觀賞用途為主，但這回難得在屏東萬丹成功種出千層蕉，也讓這棵特殊的香蕉樹，成為屏東萬丹的稀奇景觀。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113190.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113190.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113189.jpg&q=1"></div>
 
@@ -124,11 +124,11 @@
 
 民眾如需前往，應做好防蚊措施，如穿著淺色長袖衣褲、皮膚裸露處塗抹政府機關核可的防蚊藥劑、住在有紗窗、紗門或空調的房舍等。自流行地區返國後，無論是否出現疑似症狀，男性在3個月內及女性在2個月內均應使用保險套，採取安全性行為，或避免性行為，男性之性伴侶若為孕婦，則性行為時應戴保險套或避免性行為至性伴侶分娩。另請落實自主防蚊措施至少3週，暫緩捐血至少1個月。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/dc/6e/8f/08/dc6e8f0837597ba31592a6665ed4d24e.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdc%2F6e%2F8f%2F08%2Fdc6e8f0837597ba31592a6665ed4d24e.webp&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc6%2F0c%2Fe6%2F8b%2Fc60ce68b3e16838d00a630316e0c4052.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173112933.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173112933.jpg&q=75"></div>
 
 標籤：蚊子、台中、防蚊、疾管署、茲卡病毒、咬人狗坑
 
@@ -140,19 +140,19 @@
 
 徐乃麟「頭蝨」老梗重提引全場暴動！ 連工作人員都看不下去：沒關係我們剪掉
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb8%2Fa2%2Fb6%2F52%2Fb8a2b652e324e704ec67f56473a162db.webp&q=1" alt="《女俠俱樂部》陳亞蘭率徒弟踢館《天才》！ 現場走圓場、清唱歌仔戲驚豔眾人"></div><p align="center"><em>《女俠俱樂部》陳亞蘭率徒弟踢館《天才》！ 現場走圓場、清唱歌仔戲驚豔眾人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb8%2Fa2%2Fb6%2F52%2Fb8a2b652e324e704ec67f56473a162db.webp&q=75" alt="《女俠俱樂部》陳亞蘭率徒弟踢館《天才》！ 現場走圓場、清唱歌仔戲驚豔眾人"></div><p align="center"><em>《女俠俱樂部》陳亞蘭率徒弟踢館《天才》！ 現場走圓場、清唱歌仔戲驚豔眾人</em></p>
 
 華視招牌綜藝節目《天才衝衝衝》每週六晚間十點於華視主頻播出， 由徐乃麟、曾國城、張文綺、徐凱希、籃籃、巫苡萱共同主持。 本週六（ 19 日）重磅邀請首部歌仔戲實境綜藝《女俠俱樂部》 陳亞蘭攜學徒莊凱勛與 Dora 謝雨芝前來踢館挑戰。節目一開場， 徐乃麟特地提醒《女俠俱樂部》播出時間正好安排在《天才衝衝衝》 前面，直言收視重擔「很重要喔！」 陳亞蘭聽完隨即展現可愛的一面，撒嬌笑喊：「我希望你頂我一把！ 」沒想到徐乃麟卻當場求饒笑回：「是妳拉我一把啦！ 我已經頂不住了！」兩人一來一往的幽默鬥嘴讓全場瞬間笑翻。 緊接著，莊凱勛與 Dora 謝雨芝更在師父陳亞蘭的指令下， 現場大秀歌仔戲基本功「走圓場」，兩人架勢十足、有模有樣； Do ra 謝雨芝面對眾人質疑歌喉時，更直接現場清唱小露一手， 超水準表現瞬間驚豔眾人。
 
 《女俠俱樂部》陳亞蘭率徒弟踢館《天才衝衝衝》
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffe%2F38%2F35%2F3a%2Ffe38353a857ae53b06e23ada6a3062f6.webp&q=1" alt="《女俠俱樂部》陳亞蘭率徒弟踢館《天才衝衝衝》"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffe%2F38%2F35%2F3a%2Ffe38353a857ae53b06e23ada6a3062f6.webp&q=75" alt="《女俠俱樂部》陳亞蘭率徒弟踢館《天才衝衝衝》"></div>
 
 在「急中生字ㄅㄆㄇ（演技默契版）」單元中， 城城隊率先搶攻並抽到「台灣名人」題型， 不料卻接連幾輪節節敗退， 關鍵時刻全隊決定派出金鐘視帝莊凱勛力挽狂瀾！只見莊凱勛抽到「 ㄊ」字開頭，賣力比出塔羅占卜手勢想提示「國師唐綺陽」， 無奈演得太抽象，隊友依舊看得霧煞煞，讓全隊哀聲連連直呼「 太難了」。緊接著輪到乃乃隊上場， 歌仔戲天王陳亞蘭首次挑戰比手畫腳，面對「ㄒ」開頭且「 住在水裡的」提示，她直接神還原吃蝦子的畫面， 與隊友徐凱希心靈相通秒速答對，讓凱希興奮直呼：「 剝蝦我秒懂耶！」一旁的徐乃麟見狀也技癢難耐， 積極跳出來親自教學該如何演繹「蝦子」，逗得陳亞蘭笑回：「好！ 我第二季再來演！」
 
 莊凱勛(右)與Dora謝雨芝(左)錄影現場大秀歌仔戲基本功
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b5/69/7e/51/b5697e516fccfcbe10167fd804ef474e.webp" alt="莊凱勛(右)與Dora謝雨芝(左)錄影現場大秀歌仔戲基本功"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb5%2F69%2F7e%2F51%2Fb5697e516fccfcbe10167fd804ef474e.webp&q=75" alt="莊凱勛(右)與Dora謝雨芝(左)錄影現場大秀歌仔戲基本功"></div>
 
 《女俠俱樂部》陳亞蘭(右)率徒弟莊凱勛(左)踢館《天才衝衝衝》
 
@@ -238,7 +238,7 @@
 
 東北季風續影響 今迎風面濕涼.沿海強陣風
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113130.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113130.jpg&q=75"></div>
 
 國會「億元男」！ 顏寬恒擁69筆土地 任企業董事長
 
@@ -246,7 +246,7 @@
 
 民眾黨發函北大要任教資料 沈伯洋：如白色恐怖
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb8%2Fa2%2Fb6%2F52%2Fb8a2b652e324e704ec67f56473a162db.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb8%2Fa2%2Fb6%2F52%2Fb8a2b652e324e704ec67f56473a162db.webp&q=75"></div>
 
 《女俠俱樂部》陳亞蘭率徒弟踢館《天才》！ 現場走圓場、清唱歌仔戲驚豔眾人
 
@@ -336,7 +336,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173113209.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113209.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -442,7 +442,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173113209.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113209.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113206.jpg&q=75"></div>
 

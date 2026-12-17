@@ -1,3 +1,13 @@
+### UK PM Andy Burnham unveils plan to abolish unelected House of Lords
+
+*2026-12-17 17:00*
+
+The UK's upper chamber, which comprises unelected political appointees, experts and Church of England bishops, could be replaced by an elected senate.
+
+標籤：World Politics、Constitution、Parliament
+
+
+---
 ### Australian rescuer fears Pike River mining disaster repeat in India
 
 *2026-12-17 16:35｜Claire Campbell*
@@ -8,7 +18,7 @@ At least 33 bodies have been recovered from the coal mine in West Bengal but the
 
 
 ---
-### Trump refuses to back down over Epstein bill as Congress mounts rare challenge
+### US House overrides Trump veto of Epstein bill, as president digs in
 
 *2026-12-17 15:49｜Thomas Morgan*
 
@@ -235,13 +245,3 @@ Dannielle Pickford asked the public to "consider the impact of your words on the
 US President Donald Trump has vetoed legislation that would require the Justice Department to force the release of more records related to convicted sex offender Jeffrey Epstein.
 
 標籤：World Politics
-
-
----
-### Hackers steal patient info from at least 10 Victorian health providers
-
-*2026-12-17 05:08｜Tim Callanan and Sacha Payne*
-
-Cyber experts warn more hacks of health providers are inevitable unless organisations change the way they approach data security.
-
-標籤：Cyber Crime、Cyber Security、Health

@@ -190,28 +190,6 @@ Beliau berkata, siasatan lanjut sedang dijalankan bagi mengenal pasti rangkaian 
 
 
 ---
-### Jadual padat, Aidil persiap Kuching City hadapi Selangor Ahad ini
-
-*2026-12-17 00:02｜Luqman Muhammad*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-8-5.png&q=75"></div>
-
-HO CHI MINH, 17 Dis: Kuching City FC berdepan cabaran tempoh pemulihan singkat apabila hanya mempunyai dua hari untuk membuat persiapan menjelang aksi menentang Selangor dalam saingan Liga Super, Ahad ini.
-
-Ketua jurulatihnya, Aidil Sharin Sahak berkata, jadual padat itu menuntut pemain memberikan perhatian terhadap aspek pemulihan fizikal selepas mengharungi aksi sengit menentang Ho Chi Minh City Police dalam saingan Kejuaraan Kelab ASEAN Shopee Cup 2026/2027.
-
-Menurutnya, Selangor bukan lawan mudah memandangkan pasukan itu kini berada di kedudukan teratas liga.
-
-“Kami hanya mempunyai dua hari untuk pulih sebelum menghadapi satu lagi perlawanan besar menentang Selangor, yang ketika ini berada di tangga teratas liga.
-
-“Sudah tentu kami mahu mendapatkan keputusan yang baik, lebih-lebih lagi apabila beraksi di laman sendiri,” katanya selepas perlawanan menentang Ho Chi Minh City Police di Stadium Thong Nhat.
-
-Aidil turut berharap pemain yang tidak bersama pasukan dalam aksi di Vietnam, termasuk kapten dan penjaring terbanyak, dapat kembali menyumbang kepada pasukan dalam perlawanan akan datang.
-
-Beliau juga berharap pemain yang beraksi di Vietnam dapat menjalani proses pemulihan dengan baik bagi memastikan Kuching City mampu menampilkan persembahan terbaik menentang Selangor.
-
-
----
 ### Kuching City kekal rekod tanpa kalah di pentas ASEAN Shopee Cup
 
 *2026-12-17 00:40｜更新：2026-12-17 02:17｜Luqman Muhammad*
@@ -231,6 +209,28 @@ Menurutnya, beliau tetap berpuas hati dengan komitmen pemain yang memberikan sep
 Keputusan itu menyaksikan skuad kendalian Aidil Sharin Sahak terus mengekalkan momentum dalam kempen peringkat kumpulan meskipun berdepan cabaran beraksi di gelanggang lawan.
 
 Beliau turut berharap pasukannya dapat mengekalkan momentum positif itu dalam baki perlawanan Kumpulan A bagi meneruskan cabaran Kuching City di pentas bola sepak ASEAN. -TVS
+
+
+---
+### Jadual padat, Aidil persiap Kuching City hadapi Selangor Ahad ini
+
+*2026-12-17 00:02｜Luqman Muhammad*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-8-5.png&q=75"></div>
+
+HO CHI MINH, 17 Dis: Kuching City FC berdepan cabaran tempoh pemulihan singkat apabila hanya mempunyai dua hari untuk membuat persiapan menjelang aksi menentang Selangor dalam saingan Liga Super, Ahad ini.
+
+Ketua jurulatihnya, Aidil Sharin Sahak berkata, jadual padat itu menuntut pemain memberikan perhatian terhadap aspek pemulihan fizikal selepas mengharungi aksi sengit menentang Ho Chi Minh City Police dalam saingan Kejuaraan Kelab ASEAN Shopee Cup 2026/2027.
+
+Menurutnya, Selangor bukan lawan mudah memandangkan pasukan itu kini berada di kedudukan teratas liga.
+
+“Kami hanya mempunyai dua hari untuk pulih sebelum menghadapi satu lagi perlawanan besar menentang Selangor, yang ketika ini berada di tangga teratas liga.
+
+“Sudah tentu kami mahu mendapatkan keputusan yang baik, lebih-lebih lagi apabila beraksi di laman sendiri,” katanya selepas perlawanan menentang Ho Chi Minh City Police di Stadium Thong Nhat.
+
+Aidil turut berharap pemain yang tidak bersama pasukan dalam aksi di Vietnam, termasuk kapten dan penjaring terbanyak, dapat kembali menyumbang kepada pasukan dalam perlawanan akan datang.
+
+Beliau juga berharap pemain yang beraksi di Vietnam dapat menjalani proses pemulihan dengan baik bagi memastikan Kuching City mampu menampilkan persembahan terbaik menentang Selangor.
 
 
 ---

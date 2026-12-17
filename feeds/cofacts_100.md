@@ -1,3 +1,27 @@
+### https://youtu.be/XJ9I4pixF-o?si=1lEOPBHRP6gGLPdf
+
+*2026-12-17 16:58｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/XJ9I4pixF-o?si=1lEOPBHRP6gGLPdf
+
+
+---
+### 夥伴 因該是不會的 因為有其他夥伴是用這比例去審核通過的案例 所以廠商才會讓你以低金額四萬元去嘗試做流通試試 夥伴目前就等廠商回覆消息 暫且先別把壞的想起來 芳…
+
+*2026-12-17 16:58｜Cofacts 真的假的（社群查核資料）*
+
+夥伴 因該是不會的 因為有其他夥伴是用這比例去審核通過的案例 所以廠商才會讓你以低金額四萬元去嘗試做流通試試 夥伴目前就等廠商回覆消息 暫且先別把壞的想起來 芳姊這邊也會請廠商跟銀行部分做加急處理看看是否能加快審核時間
+
+
+---
+### https://www.facebook.com/share/v/1A6KQv6yGp/
+
+*2026-12-17 16:35｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1A6KQv6yGp/
+
+
+---
 ### 艾多美諾麗果發酵液
 
 *2026-12-17 15:49｜Cofacts 真的假的（社群查核資料）*
@@ -2045,49 +2069,3 @@ https://www.chinatimes.com/realtimenews/20261216000954-260407
 *2026-12-16 09:37｜Cofacts 真的假的（社群查核資料）*
 
 【恭喜您獲得精選用戶禮】中信卡費繳了沒？今年底前使用iPASS MONEY APP繳納中信卡費，繳納卡費金額享一卡通綠點1％回饋，輕鬆樂賺最高300點！一卡通綠點可事後全額折抵繳費金額！專屬優惠分享無效，立即繳費去＞ https://i-pass.co/9zp62l
-
-
----
-### https://www.youtube.com/shorts/p46vXA-SWho?si=H4Arh5vGmFg7NaO4
-
-*2026-12-16 09:10｜Cofacts 真的假的（社群查核資料）*
-
-https://www.youtube.com/shorts/p46vXA-SWho?si=H4Arh5vGmFg7NaO4
-
-
----
-### https://www.facebook.com/share/r/1HFCbJY2Ec/?mibextid=wwXIfr
-
-*2026-12-16 08:53｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1HFCbJY2Ec/?mibextid=wwXIfr
-
-
----
-### 【Apple ID 安全狀態對比】
-
-*2026-12-16 08:46｜Cofacts 真的假的（社群查核資料）*
-
-【Apple ID 安全狀態對比】
-
-目前狀態：⚠️ 異常（系統攔截中）
-
-交易項目：Nintendo eShop 禮物卡 3000 元（30 張）
-
-交易金額：NT$ 90,000
-
-交易日期：2026/12/16
-
-目前結果：未能成功付款，疑似有未經授權的購買行為且登入裝置異常。
-
-目標狀態：✅ 安全（恢復正常）
-
-處理要求：由於此筆交易與您一貫的消費模式不符，為避免帳號ID遭鎖定，請於 2026/12/16 23:59 前聯絡 Apple 支援中心處理。
-
-注意事項：
-
-- 若為本人操作：請勿手動嘗試付款，系統將自動從您綁定的信用卡／簽帳金融卡扣款並寄出禮物卡。
-
-- 若非本人授權：代表您的 Apple ID 帳密可能已遭外洩，請立即聯絡 Apple 支援中心Line。
-
-支援中心Line ID：@603jljzj
