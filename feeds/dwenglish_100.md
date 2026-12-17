@@ -1,3 +1,23 @@
+### $200 million of Nvidia chips found in stolen trucks in California
+
+*2026-12-17 04:07*
+
+Two men have been arrested in connection with the haul uncovered near Los Angeles earlier in December. It's not the first time an Nvidia chip shipment has gone missing in California.
+
+標籤：News
+
+
+---
+### Security Council continues to be in deadlock over next UN chief
+
+*2026-12-17 03:41*
+
+The UN Security Council could not agree on a candidate to lead the United Nations for an 11th time. The clock is ticking for Council members to prevent a vacuum as Secretary-General Antonio Guterres leaves in two weeks.
+
+標籤：News
+
+
+---
 ### EU appoints de Cos new head of European Central Bank
 
 *2026-12-17 00:38*
@@ -175,16 +195,6 @@ Germany's car industry risks being left behind in the shift to electric mobility
 Indigenous communities in Brazil's Amazon fear their lands are being polluted by a nearby tin mine. DW found Thyssenkrupp continued importing tin from its operator even as authorities investigated suspected pollution.
 
 標籤：TOP STORIES
-
-
----
-### Germany news: Saxony-Anhalt votes to scrap public broadcast deal
-
-*2026-12-16 07:45*
-
-The new AfD government in Saxony-Anhalt has got its first vote through the state parliament. It plans to scrap the state's contracts with the public broadcast system when they expire at the end of 2029.
-
-標籤：News
 
 
 ---
@@ -735,16 +745,6 @@ Ulrich Siegmund has become the first Alternative for Germany (AfD) politician to
 Inflation in the eurozone and the United States has remained high, forcing the European Central Bank and the Federal Reserve to balance efforts to bring it back to target without slowing economic growth.
 
 標籤：Business
-
-
----
-### Ukraine updates: Zelenskyy, Finnish PM host civil defense summit
-
-*2026-12-08 09:14*
-
-Zelenskyy and Finnish PM Petteri Orpo hosted a civil defense summit in Helsinki where European nations and NGOs on pledged more than €100 million. Meanwhile, Ukraine will crack down on draft dodgers.
-
-標籤：News
 
 
 ---

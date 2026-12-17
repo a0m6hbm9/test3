@@ -1,33 +1,3 @@
-### 柬中高度评价排雷合作成果 续深化民生与安全领域协作
-
-*2026-02-12｜Agence Kampuchea Presse - AKP*
-
-柬中高度评价排雷合作成果 续深化民生与安全领域协作
-
-柬新社金边，2026年2月12日—— 柬埔寨扫雷行动与受害者援助机构（CMAA）与中国驻柬埔寨大使馆高度评价双方在排雷领域取得的积极成果，并重申将继续深化合作，携手减少事故风险、改善民生福祉。
-
-2026年2月11日上午，柬埔寨国务部长兼CMAA第一副主席李突阁下率代表团在中国驻柬使馆与中国驻柬埔寨大使汪文斌举行会谈。李突阁下代表柬埔寨首相洪玛奈，介绍了柬埔寨排雷工作取得的进展，并感谢中国政府长期以来提供的宝贵支持。中方援助涵盖排雷行动、技术转移、能力建设、爆炸物风险教育、受害者援助，以及“澜湄合作”框架下排雷项目等内容。
-
-李突阁下还感谢中方在柬泰边境局势背景下，向爆炸物清除工作提供紧急援助，并为受影响民众提供人道主义支持。他表示，中方合作切实回应基层民众迫切需求，有效减少事故发生，提升社区安全水平，并希望中国继续支持柬埔寨解决地雷和战争遗留爆炸物问题。
-
-汪文斌大使祝贺柬埔寨排雷事业取得显著成效。他强调，排雷合作是柬中务实合作的重要优先领域。中方将继续支持柬埔寨排雷事业，助力拯救生命、改善人民生活条件。双方并计划于2026年开展联合实地考察，推进相关项目落实。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260311085258im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F03%2F11%2FPiRPSpy14kZlAOuwdwwVdbkxNq9PubzHvxT3Go95.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260311085258im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F03%2F10%2FrthgrwlyQiM64c8Lweaca9nyCn6jGYVnUG33mX4h.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260311085258im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F03%2F10%2FbSSOByMc5u5XA7AwcXRm5RFVBGhZnTqIXLA3MWEt.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260311085258im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F03%2F09%2FC61z1keELiwUOvzFmxKJqJNf3FXVfTvTN0pDFK95.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260311085258im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F03%2F09%2Fhd2vC4ipzOEYiVGbaRUNbftgRx97oBQAeIc2nDWy.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260311085258im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-
----
 ### 东盟重申打击非法武器贸易的承诺，并支持东盟排雷行动区域中心（ARMAC）
 
 *2026-10-22｜Agence Kampuchea Presse - AKP*
@@ -178,35 +148,83 @@ Single Featured Post
 
 
 ---
-### 汪文斌大使向2108户流离失所家庭提供援助物资
+### 柬埔寨与阿塞拜疆承诺加强政治、经济关系及多边合作
 
-*2026-04-12｜Agence Kampuchea Presse - AKP*
+*2026-10-12｜Agence Kampuchea Presse - AKP*
 
-Single Featured Post
+柬埔寨与阿塞拜疆承诺加强政治、经济关系及多边合作
 
-汪文斌大使向2108户流离失所家庭提供援助物资
+柬新社 金边， 2026 年 10 月 12 日
 
-<div align="center"><img src="http://web.archive.org/web/20260610120013im_/https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i2.jpg"></div>
+柬埔寨首相洪玛奈亲王阁下与阿塞拜疆总统伊利哈姆·阿利耶夫阁下于周一在阿塞拜疆首都巴库举行会谈，双方重申将致力于加强双边政治关系，并扩大在国际平台上的合作。
 
-<div align="center"><img src="http://web.archive.org/web/20260610120013im_/https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i3.jpg"></div>
+在双边会谈后的联合新闻发布会上，阿利耶夫总统阁下表示，柬埔寨与阿塞拜疆是友好国家和合作伙伴，并强调双方一直保持积极合作，致力于在双边及多边事务中相互支持。
 
-<div align="center"><img src="http://web.archive.org/web/20260610120013im_/https://akp.gov.khhttps//cloud.vdootech.com/cn/2026/Aprial/12/i7.jpg"></div>
+阿利耶夫总统阁下指出，两国保持着良好的政治关系，并积极在联合国及其他国际框架内开展合作。两国领导人还同意加强双边交往，将长期友谊转化为更加务实的合作成果。
 
-中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
+阿利耶夫总统强调，加强议会间关系十分重要，并指出两国均已成立议会友好小组。他还欢迎柬埔寨支持阿塞拜疆参与东盟各国议会间大会（AIPA）的相关活动，并表示东南亚是阿塞拜疆外交政策重点关注的重要地区。
 
-洪森重申柬埔寨以和平方式解决柬泰边界问题立场
+洪玛奈亲王首相也重申了加强合作的承诺。他表示，在此次正式访问期间，双方就广泛议题进行了讨论。他强调，在当前全球形势日益复杂的背景下，加强双边交往也有助于推动双方在国际平台上的合作。
 
-柬埔寨136件珍贵古代文物在山西博物院展出
+柬埔寨领导人指出，此次访问期间，双方共签署了三项协议，为进一步拓展贸易、教育及其他潜在领域的合作奠定了基础。双方还同意成立联合工作组，制定具体措施，以加强贸易与投资关系。
 
-柬埔寨首相洪玛奈亲王启程前往越南进行正式访问并出席第三届东盟...
+洪玛奈亲王首相强调：“通过今天的访问，我坚信双方能够共同努力，改善包括贸易关系在内的各个领域。我们同意建立一项框架协议，并据此成立联合工作组，负责推动实施并商定具体行动，以改善两国贸易关系。”
 
-会见中国驻柬埔寨大使馆主管经济和经贸事务参赞女士并接受辞行拜...
+除经济合作外，两国领导人还讨论了加强国防与安全、教育、交通运输及互联互通领域合作的机会。双方还探讨了签署航空运输服务协定的可能性，以便利两国人员往来与交流。
 
-<div align="center"><img src="http://web.archive.org/web/20260610120013im_/https://cn.akp.gov.kh/uploads/posts/2026/06/02/6hMgnXYcLFoZ35B0r3c4woxVCw7QKrrzV4vxsqnC.jpg"></div>
+阿利耶夫总统阁下进一步强调国际法、国家主权和领土完整的重要性，并指出和平与安全是国家发展的必要条件。
 
-柬埔寨协助建设的数字文件验证平台在东帝汶正式上线
+两国领导人均强调，合作对于应对共同挑战十分重要，其中包括地雷问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260610120013im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
+此次会谈体现了柬埔寨与阿塞拜疆进一步深化政治对话、加强机构间联系以及扩大双边合作的共同意愿。
+
+洪玛奈亲王首相对阿塞拜疆给予柬埔寨的支持，特别是在教育奖学金方面提供的帮助，表示感谢，并邀请阿利耶夫总统阁下未来访问柬埔寨。
+
+两国领导人均强调，下一阶段的重点是将双方达成的协议和会谈成果转化为具体行动，使两国及两国人民从中受益。
+
+中文编译 : 英淑萍 （ Im Sopheap ）
+
+<div align="center"><img src="http://web.archive.org/web/20261012220945im_/https://cn.akp.gov.kh/uploads/posts/2026/10/12/fPaYPwanAjEtGJtvsqpprObLpSwgzJlapDETmhxz.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261012220945im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F12%2FeMDgFOijEFFEXCcs3KekZ1sVMJviJ2cdOqM1g0It.jpg&q=75"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261012220945im_/https://cn.akp.gov.kh/uploads/posts/2026/10/09/ELR3nNd0IFbMagn3lIsJYy8CEIa9bu2xfVBHPTWG.jpg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261012220945im_/https://cn.akp.gov.kh/uploads/posts/2026/10/09/PMTI46rvNk1uEqpDfZLKuxRHpWYR1Gv6KljZEmKl.jpg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20261012220945im_/https://cn.akp.gov.kh/uploads/posts/2026/10/09/5prP3907ifdQWeNKnQIidQTqSSoOnJuiMzdUGOIX.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261012220945im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 柬中高度评价排雷合作成果 续深化民生与安全领域协作
+
+*2026-02-12｜Agence Kampuchea Presse - AKP*
+
+柬中高度评价排雷合作成果 续深化民生与安全领域协作
+
+柬新社金边，2026年2月12日—— 柬埔寨扫雷行动与受害者援助机构（CMAA）与中国驻柬埔寨大使馆高度评价双方在排雷领域取得的积极成果，并重申将继续深化合作，携手减少事故风险、改善民生福祉。
+
+2026年2月11日上午，柬埔寨国务部长兼CMAA第一副主席李突阁下率代表团在中国驻柬使馆与中国驻柬埔寨大使汪文斌举行会谈。李突阁下代表柬埔寨首相洪玛奈，介绍了柬埔寨排雷工作取得的进展，并感谢中国政府长期以来提供的宝贵支持。中方援助涵盖排雷行动、技术转移、能力建设、爆炸物风险教育、受害者援助，以及“澜湄合作”框架下排雷项目等内容。
+
+李突阁下还感谢中方在柬泰边境局势背景下，向爆炸物清除工作提供紧急援助，并为受影响民众提供人道主义支持。他表示，中方合作切实回应基层民众迫切需求，有效减少事故发生，提升社区安全水平，并希望中国继续支持柬埔寨解决地雷和战争遗留爆炸物问题。
+
+汪文斌大使祝贺柬埔寨排雷事业取得显著成效。他强调，排雷合作是柬中务实合作的重要优先领域。中方将继续支持柬埔寨排雷事业，助力拯救生命、改善人民生活条件。双方并计划于2026年开展联合实地考察，推进相关项目落实。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260311085258im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F03%2F11%2FPiRPSpy14kZlAOuwdwwVdbkxNq9PubzHvxT3Go95.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260311085258im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F03%2F10%2FrthgrwlyQiM64c8Lweaca9nyCn6jGYVnUG33mX4h.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260311085258im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F03%2F10%2FbSSOByMc5u5XA7AwcXRm5RFVBGhZnTqIXLA3MWEt.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260311085258im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F03%2F09%2FC61z1keELiwUOvzFmxKJqJNf3FXVfTvTN0pDFK95.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260311085258im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F03%2F09%2Fhd2vC4ipzOEYiVGbaRUNbftgRx97oBQAeIc2nDWy.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260311085258im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -218,19 +236,17 @@ Single Featured Post
 
 Single Featured Post
 
-<div align="center"><img src="http://web.archive.org/web/20260809154646im_/https://cloud.vdootech.com/cn/2026/Aprial/1/M_26.jpg"></div>
-
 柬埔寨首相于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
 
 柬埔寨部长呼吁确保流离失所平民安全返乡，称仍有逾2万人无法返...
 
 柬埔寨首相鼓励各大学注重教育质量，呼吁学生恪守纪律、秉持诚信
 
+<div align="center"><img src="http://web.archive.org/web/20260809154646im_/https://cn.akp.gov.kh/uploads/posts/2026/08/06/BtkIVcSEsSr87Z1OCWVcbAa1YxN1sTKE0YCPdYfS.jpg"></div>
+
 第三届柬埔寨公私部门早餐交流会举办，聚焦供应链与产业转型
 
 第23届东盟公务员事务合作会议（ACCSM）暨第8届东盟与中日韩公务...
-
-<div align="center"><img src="http://web.archive.org/web/20260809154646im_/https://cn.akp.gov.kh/uploads/posts/2026/08/04/zVZCkIEJ5l8QUI45h5s3X5YbPbfDwj3Fe9lYBt4o.jpg"></div>
 
 专题：金边在第二届国际议会大会（ISC-2）召开前崛起为议会外交...
 
@@ -294,87 +310,11 @@ Single Featured Post
 
 
 ---
-### 碧占莫妮夫人向磅清扬省烈士家属移交新居
-
-*2026-03-09｜Agence Kampuchea Presse - AKP*
-
-Single Featured Post
-
-<div align="center"><img src="http://web.archive.org/web/20260809154917im_/https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_25.jpg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260809154917im_/https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_27.jpg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260809154917im_/https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_28.jpg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260809154917im_/https://www.akp.gov.khhttps//cloud.vdootech.com/cn/2026/March/9/M_30.jpg"></div>
-
-柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
-
-柬埔寨部长呼吁确保流离失所平民安全返乡，称仍有逾2万人无法返...
-
-柬埔寨首相鼓励各大学注重教育质量，呼吁学生恪守纪律、秉持诚信
-
-第三届柬埔寨公私部门早餐交流会举办，聚焦供应链与产业转型
-
-第23届东盟公务员事务合作会议（ACCSM）暨第8届东盟与中日韩公务...
-
-<div align="center"><img src="http://web.archive.org/web/20260809154917im_/https://cn.akp.gov.kh/uploads/posts/2026/08/04/zVZCkIEJ5l8QUI45h5s3X5YbPbfDwj3Fe9lYBt4o.jpg"></div>
-
-专题：金边在第二届国际议会大会（ISC-2）召开前崛起为议会外交...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260809154917im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-
----
-### 洪森亲王会见法语国家国际组织秘书长
-
-*2026-03-02｜Agence Kampuchea Presse - AKP*
-
-Single Featured Post
-
-<div align="center"><img src="http://web.archive.org/web/20260809164900im_/https://cloud.vdootech.com/cn/2026/March/2/M_5.jpg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260809164900im_/https://cloud.vdootech.com/cn/2026/March/2/M_6.jpg"></div>
-
-<div align="center"><img src="http://web.archive.org/web/20260809164900im_/https://cloud.vdootech.com/cn/2026/March/2/M_9.jpg"></div>
-
-今日上午，柬埔寨代国家元首洪森亲王在金边团结大楼会见法语国家国际组织（OIF）秘书长路易丝·穆希基瓦博（Louise Mushikiwabo）女士，双方进行了礼节性拜会并就相关工作交换意见。
-
-图片：Hun Yuthkun & Kok Ky
-
-<div align="center"><img src="http://web.archive.org/web/20260809164900im_/https://cn.akp.gov.kh/uploads/posts/2026/08/07/L8zmsRwmmW5OScApWZhKyBMvaK3bMCuB6TVrcoWK.jpg"></div>
-
-柬埔寨部长呼吁确保流离失所平民安全返乡，称仍有逾2万人无法返...
-
-<div align="center"><img src="http://web.archive.org/web/20260809164900im_/https://cn.akp.gov.kh/uploads/posts/2026/08/07/8XO7chdVPT0NFaz09k7FBndyRm8bEpQTI94SORdo.jpg"></div>
-
-柬埔寨首相鼓励各大学注重教育质量，呼吁学生恪守纪律、秉持诚信
-
-第三届柬埔寨公私部门早餐交流会举办，聚焦供应链与产业转型
-
-<div align="center"><img src="http://web.archive.org/web/20260809164900im_/https://cn.akp.gov.kh/uploads/posts/2026/08/05/LuqxojpcoFrcwu42KPT7dTVIqtKI6L0E7k2h9qLP.jpg"></div>
-
-第23届东盟公务员事务合作会议（ACCSM）暨第8届东盟与中日韩公务...
-
-<div align="center"><img src="http://web.archive.org/web/20260809164900im_/https://cn.akp.gov.kh/uploads/posts/2026/08/04/zVZCkIEJ5l8QUI45h5s3X5YbPbfDwj3Fe9lYBt4o.jpg"></div>
-
-专题：金边在第二届国际议会大会（ISC-2）召开前崛起为议会外交...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260809164900im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-
----
 ### 洪玛奈首相会见新任联合国驻柬协调员
 
 *2026-03-02｜Agence Kampuchea Presse - AKP*
 
 Single Featured Post
-
-<div align="center"><img src="http://web.archive.org/web/20260716132416im_/https://cloud.vdootech.com/cn/2026/March/2/M_14.jpg"></div>
 
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
@@ -410,13 +350,23 @@ Single Featured Post
 
 <div align="center"><img src="http://web.archive.org/web/20260716143435im_/https://cloud.vdootech.com/cn/February/20/f_8_1.jpg"></div>
 
-<div align="center"><img src="http://web.archive.org/web/20260716143435im_/https://cloud.vdootech.com/cn/February/20/f_8_3.jpg"></div>
+<div align="center"><img src="http://web.archive.org/web/20260716143435im_/https://cloud.vdootech.com/cn/February/20/f_8_2.jpg"></div>
 
 <div align="center"><img src="http://web.archive.org/web/20260716143435im_/https://cloud.vdootech.com/cn/February/20/f_8_4.jpg"></div>
 
+<div align="center"><img src="http://web.archive.org/web/20260716143435im_/https://cloud.vdootech.com/cn/February/20/f_8_5.jpg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20260716143435im_/https://cloud.vdootech.com/cn/February/20/f_8_6.jpg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20260716143435im_/https://cloud.vdootech.com/cn/February/20/f_8_7.jpg"></div>
+
 2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
 
+<div align="center"><img src="http://web.archive.org/web/20260716143435im_/https://cn.akp.gov.kh/uploads/posts/2026/07/16/2CgEgMRD5gAsTCEIX4KZxbEXIfNWPF5SEsY4lHMd.jpg"></div>
+
 柬中正式签署协议，为柬埔寨鲜菠萝蜜出口中国市场开辟新通道
+
+<div align="center"><img src="http://web.archive.org/web/20260716143435im_/https://cn.akp.gov.kh/uploads/posts/2026/07/15/Y8vWwpvP8RCNrYooJ4FxUSS5g7dESEzBRLRb1zCX.jpg"></div>
 
 柬埔寨首相洪玛奈抵达北京 开启柬中合作新机遇
 
@@ -446,13 +396,17 @@ Single Featured Post
 
 外交部向外国使节通报打击网络犯罪行动情况
 
-<div align="center"><img src="http://web.archive.org/web/20260809161722im_/https://cloud.vdootech.com/cn/February/18/v4.jpg"></div>
+<div align="center"><img src="http://web.archive.org/web/20260809161722im_/https://cloud.vdootech.com/cn/February/18/v2.jpg"></div>
 
 <div align="center"><img src="http://web.archive.org/web/20260809161722im_/https://cloud.vdootech.com/cn/February/18/v7.jpg"></div>
 
+<div align="center"><img src="http://web.archive.org/web/20260809161722im_/https://cloud.vdootech.com/cn/February/18/v8.jpg"></div>
+
+<div align="center"><img src="http://web.archive.org/web/20260809161722im_/https://cloud.vdootech.com/cn/February/18/v9.jpg"></div>
+
 <div align="center"><img src="http://web.archive.org/web/20260809161722im_/https://cloud.vdootech.com/cn/February/18/v10.jpg"></div>
 
-<div align="center"><img src="http://web.archive.org/web/20260809161722im_/https://cloud.vdootech.com/cn/February/18/v3.jpg"></div>
+<div align="center"><img src="http://web.archive.org/web/20260809161722im_/https://cloud.vdootech.com/cn/February/18/v11.jpg"></div>
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 
@@ -460,15 +414,9 @@ Single Featured Post
 
 柬埔寨首相鼓励各大学注重教育质量，呼吁学生恪守纪律、秉持诚信
 
-<div align="center"><img src="http://web.archive.org/web/20260809161722im_/https://cn.akp.gov.kh/uploads/posts/2026/08/06/BtkIVcSEsSr87Z1OCWVcbAa1YxN1sTKE0YCPdYfS.jpg"></div>
-
 第三届柬埔寨公私部门早餐交流会举办，聚焦供应链与产业转型
 
-<div align="center"><img src="http://web.archive.org/web/20260809161722im_/https://cn.akp.gov.kh/uploads/posts/2026/08/05/LuqxojpcoFrcwu42KPT7dTVIqtKI6L0E7k2h9qLP.jpg"></div>
-
 第23届东盟公务员事务合作会议（ACCSM）暨第8届东盟与中日韩公务...
-
-<div align="center"><img src="http://web.archive.org/web/20260809161722im_/https://cn.akp.gov.kh/uploads/posts/2026/08/04/zVZCkIEJ5l8QUI45h5s3X5YbPbfDwj3Fe9lYBt4o.jpg"></div>
 
 专题：金边在第二届国际议会大会（ISC-2）召开前崛起为议会外交...
 

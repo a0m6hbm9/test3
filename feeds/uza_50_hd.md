@@ -68,6 +68,60 @@
 
 
 ---
+### 日本要求承认爱子公主为皇位继承人
+
+*2026-12-16 23:25｜Sherzod Isayev*
+
+在东京，支持承认爱子公主为日本皇位继承人的抗议游行已经开始。活动中呼吁废除确保只有男性享有继承权的首相高市早苗改革。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2020%2F10%2F05%2F07%2F35%2F8Of20bBccHec9lSUbWc1c2u0zosGwPo0_low.jpg&q=75" alt="日本呼吁美国合作监测中国在该地区的努力"></div><p align="center"><em>日本呼吁美国合作监测中国在该地区的努力</em></p>
+
+
+---
+### 国际足联不会对被暂停的大型投资项目进行独立审查
+
+*2026-12-16 23:11｜Sherzod Isayev*
+
+据“路透社”看到的一份文件，国际足球联合会（FIFA）拒绝了就与世界锦标赛相关的、被暂停的数十亿美元投资项目进行独立调查的呼吁。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F09%2F08%2F20%2F21%2FRM34bV9looQqxviidGJZ1mcxS1XfVVaR_low.jpg&q=75" alt="乌兹别克斯坦总统强调扩大与国际足联伙伴关系的重要性"></div>
+
+乌兹别克斯坦总统强调扩大与国际足联伙伴关系的重要性
+
+
+---
+### 哈萨克斯坦和美国研究美国小型模块化反应堆
+
+*2026-12-16 23:00｜Sherzod Isayev*
+
+哈萨克斯坦原子能机构主席阿尔马萨达姆·萨特卡利耶夫与美国副国务卿克里斯托弗·兰道签署了关于小型模块化反应堆（SMR）技术的谅解备忘录。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F07%2F01%2F10%2F43%2FRop1GcCsu2P6wi1W4GGJNSEphKAIme34_low.webp&q=75" alt="美国和塔吉克斯坦在重要矿产领域开展合作"></div><p align="center"><em>美国和塔吉克斯坦在重要矿产领域开展合作</em></p>
+
+
+---
+### 中国因强风暴宣布进入紧急状态
+
+*2026-12-16 22:58｜Sherzod Isayev*
+
+中国中部和东部地区遭遇强冬季风暴。强降雪、冻雨和严寒使居民出行困难。国家气象中心发布了风暴、结冰状况、冰冻气温和大风预警。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F09%2F25%2F20%2F14%2FU2UrAsMJJprfMsxSSzJRecjUBBzU6pVa_low.jpg&q=75" alt="台风“拉格萨”逼近，中国数百万人撤离"></div><p align="center"><em>台风“拉格萨”逼近，中国数百万人撤离</em></p>
+
+
+---
+### 奥迪在美国建造其首座汽车工厂
+
+*2026-12-16 22:55｜Sherzod Isayev*
+
+大众汽车于12月16日批准了其奥迪部门在美国建造价值40亿美元工厂的计划。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F09%2F26%2F13%2F00%2Fb9xCRuycTKSEfCd40kyuSipqDtxdGeqM_low.jpg&q=75" alt="乌兹别克斯坦总统支持“比亚迪”公司在我国全面启动汽车生产的计划"></div>
+
+乌兹别克斯坦总统支持“比亚迪”公司在我国全面启动汽车生产的计划
+
+
+---
 ### 世界市场油价小幅上涨
 
 *2026-12-16 17:57｜Sherzod Isayev*
@@ -210,28 +264,6 @@ U-20亚洲杯将于2027年3月24日至4月10日在中国杭州举行。由贾莫
 
 
 ---
-### 171个破坏生态的建设项目的施工被暂时叫停
-
-*2026-12-15 13:24｜Sherzod Isayev*
-
-在近期开展的监督检查中，全国各地的建筑、住房和饮用水设施发现了违反生态规定的行为。数百项工程被叫停，并下达了整改要求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F04%2F08%2F14%2F34%2FB72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg&q=75" alt="在乌兹别克斯坦，绿地减少了不到 8%"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>
-
-
----
-### 我国跆拳道选手在“世界跆拳道大满贯冠军系列赛”团体赛中获得铜牌
-
-*2026-12-15 12:55｜Sherzod Isayev*
-
-在中国无锡市举行的世界跆拳道（WT）“世界跆拳道大满贯冠军系列赛”团体赛中，乌兹别克斯坦国家队成功参赛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F10%2F24%2F12%2F18%2Fd2y9gDR9NVsPZobyHx4RSCPIwoPxKfvG_low.jpg&q=75" alt="我们的跆拳道运动员在世界锦标赛上取得了成功"></div>
-
-我们的跆拳道运动员在世界锦标赛上取得了成功
-
-
----
 ### 齐罗阿特·米尔济约耶娃出席了以美国第一夫人名义举办的正式午宴
 
 *2026-12-15 10:04｜Sherzod Isayev*
@@ -350,16 +382,6 @@ U-20亚洲杯将于2027年3月24日至4月10日在中国杭州举行。由贾莫
 
 
 ---
-### 马尔代夫148年来首次遭遇热带气旋
-
-*2026-12-11 11:20｜Sherzod Isayev*
-
-马尔代夫群岛预计将出现强烈热带风暴。这可能是自1878年以来袭击该群岛的最强气旋。气象学家预计最糟糕的情况将出现在12月11日。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F05%2F07%2F06%2F06%2FeGVxZ6UMkByrjHGs6bPoXAwvaqF3zhJu_low.jpg&q=75" alt="马尔代夫前总统在该国首都爆炸中受伤"></div><p align="center"><em>马尔代夫前总统在该国首都爆炸中受伤</em></p>
-
-
----
 ### 我国总统祝贺贾沃希尔·辛达罗夫取得历史性胜利
 
 *2026-12-11 08:20｜Sherzod Isayev*
@@ -369,6 +391,16 @@ U-20亚洲杯将于2027年3月24日至4月10日在中国杭州举行。由贾莫
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F10%2Fd70e53d487a5b31e09985f8e184bbe48_low.jpg&q=75" alt="贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军"></div>
 
 贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军
+
+
+---
+### 马尔代夫148年来首次遭遇热带气旋
+
+*2026-12-11 11:20｜Sherzod Isayev*
+
+马尔代夫群岛预计将出现强烈热带风暴。这可能是自1878年以来袭击该群岛的最强气旋。气象学家预计最糟糕的情况将出现在12月11日。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F05%2F07%2F06%2F06%2FeGVxZ6UMkByrjHGs6bPoXAwvaqF3zhJu_low.jpg&q=75" alt="马尔代夫前总统在该国首都爆炸中受伤"></div><p align="center"><em>马尔代夫前总统在该国首都爆炸中受伤</em></p>
 
 
 ---
@@ -541,37 +573,3 @@ U-20亚洲杯将于2027年3月24日至4月10日在中国杭州举行。由贾莫
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F07%2F24%2F17%2F18%2F78zNS8orZQhWvoRPcuCf1Vk1ee2vuoRd_low.jpg&q=75" alt="哈萨克斯坦首任总统祝贺乌兹别克斯坦领导人生日快乐"></div>
 
 哈萨克斯坦首任总统祝贺乌兹别克斯坦领导人生日快乐
-
-
----
-### 将扩大欧洲和中亚国家在保障性别平等方面的工作
-
-*2026-12-02 12:11｜Sherzod Isayev*
-
-参议院与联合国妇女署合作，在联合国妇女地位委员会第71届会议筹备框架内举行了一场在线次区域活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F25%2F09%2F11%2FKSkCGJ7WFgIGlZxCpijC6typbwAwyIky_low.jpg&q=75" alt="联合国妇女署驻乌兹别克斯坦办事处的设立，将国际合作提升到了一个新的水平"></div>
-
-联合国妇女署驻乌兹别克斯坦办事处的设立，将国际合作提升到了一个新的水平
-
-
----
-### 第6轮：贾沃希尔·辛多罗夫执黑战胜现任世界冠军
-
-*2026-11-30 23:55｜Sherzod Isayev*
-
-在瑞士日内瓦举行的世界棋王争霸赛第6轮中，贾沃希尔·辛多罗夫执黑对阵现任世界冠军古克什·多马拉朱，展现了稳健的棋局。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F23%2F10%2F02%2FcrAqUTu6LM9X8x5Mdlh4nvpMoNvlxmUd_low.jpg&q=75" alt="贾沃希尔·辛多罗夫：我渴望从争夺世界棋王的较量中享受乐趣"></div>
-
-贾沃希尔·辛多罗夫：我渴望从争夺世界棋王的较量中享受乐趣
-
-
----
-### “宪法之旅”：为儿童创作了首部互动法律书籍和动画片
-
-*2026-11-18 15:10｜Sherzod Isayev*
-
-在首都举行了由“正义”国家法律信息中心制作的英文版“宪法之旅”互动书籍及其配套法律动画片的推介会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F03%2F30%2F16%2F18%2FjdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg&q=75" alt="宪法加强了对保护家庭、儿童权利的保障"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>

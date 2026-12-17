@@ -1,3 +1,43 @@
+### 700 organisations sign up for free AI security scans
+
+*2026-12-17 12:21*
+
+added by RTHK
+
+700 organisations sign up for free AI security scans
+
+2026-12-17 HKT 12:21
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881868_1_20261217122112.jpg&q=75" alt="Sun Dong says a single scan or system update cannot guarantee cybersecurity in the long term. Photo: RTHK"></div>
+
+Sun Dong says a single scan or system update cannot guarantee cybersecurity in the long term. Photo: RTHK
+
+About 700 small and medium-sized enterprises (SMEs) and non-governmental organisations have signed up for free, one-off AI-powered security scans since the programme launched this month, the government said. The programme is one of 18 government measures to strengthen cybersecurity and personal data protection in response to a wave of recent cyberattacks and data breaches that have hit hospitals, insurers, the Octopus electronic payment system and schools. Speaking at the Cybersecurity Symposium and Summit on Thursday, Secretary for Innovation, Technology and Industry Sun Dong stressed that the government would help businesses strengthen their defences. "To enable SMEs that complete the AI security scans to quickly strengthen their ability to respond to cyber threats, we have further optimised the Digital Transformation Support Pilot Programme to help enterprises adopt readily available cybersecurity solutions," he said. Authorities, Sun added, would also arrange for organisations affected by cybersecurity incidents as well as all government IT contractors to participate in the Hong Kong Cybersecurity Attack and Defence Drill. The contractors' performance, he pointed out, would be taken into account in the future selection process and assessment of their eligibility for government services. Sun stressed cybersecurity could not be guaranteed in the long term with a single scan or system update and that a cybersecurity defence programme would be launched in the first half of next year to establish a mechanism for sharing threat intelligence. Cola Lam, a general manager from the Productivity Council’s digital trust and AI transformation division, said scans had been completed for about 100 organisations so far, with follow-up support planned for those flagged as being at high risk. A second scan would be conducted for those organisations deemed to be at high risk in three months to check whether the vulnerabilities have been fixed, he added.
+
+
+---
+### Telcos reminded to make services more elderly-friendly
+
+*2026-12-17 12:16*
+
+added by RTHK
+
+Telcos reminded to make services more elderly-friendly
+
+2026-12-17 HKT 12:16
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881871_1_20261217121624.jpg&q=75" alt="The Consumer Council says the elderly could turn to their families for help over mobile phone contracts. Photo: RTHK"></div>
+
+The Consumer Council says the elderly could turn to their families for help over mobile phone contracts. Photo: RTHK
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881871_2_20261217122302.jpg&q=75" alt="The watchdog also called on service providers to be more elderly friendly, such as being more patient on phone calls. Photo: RTHK"></div>
+
+The watchdog also called on service providers to be more elderly friendly, such as being more patient on phone calls. Photo: RTHK
+
+The Consumer Council has called on telecommunications firms to step up the transparency of contract arrangements, particularly those for senior customers. Complaints about mobile-phone service contracts surpassed 2,000 since 2023, and was among the top five categories filed to the council over the past three years. About 35 percent of the cases involved consumers who are 55 or older. One of the cases involved Tin, in his 70s, who wanted to find a cheaper alternative to his HK$226 monthly mobile plan. Speaking to a sales representative over the phone, Tin said he was put on a HK$136 plan even though he had not agreed to renew his contract. Tin said he was in a noisy environment and failed to hear the details of the new plan, so he made enquiries at a shop. There, he was told that his new 50-month contract would only see the HK$136 monthly fee applied to the first 12 months, and that it would gradually increase to HK$356. The watchdog's chief executive Alaina Shum called on service providers to be more elderly friendly, such as being more patient on phone calls. "We also hope that they could actually adopt larger fonts in terms of how they would like to communicate with the elderly in writing, and also try to offer plans that are more suitable to their own needs," she said. Shum went on to say that these firms should also clearly inform customers of all relevant charges such as tunnel fees. Customers, for their part, should also identify their needs first, or turn to their families for help to find out which plan is the most suitable one. "In case of any aggressive sales tactics by the service operators, they should try to hold on themselves while not coming into contract arrangement, and they could also ask for a copy of the contract being sent to them after committing to a new service contract," Shum said. "This would really help to allow senior customers to make more informed choices before committing to any contract arrangements."
+
+
+---
 ### Kai Tak transit meeting arranged to expedite project
 
 *2026-12-17 10:48*
@@ -1951,49 +1991,3 @@ The Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753
 Asian share markets rallied on Monday after a bounce on Wall Street offered hope for a break in the recent cycle of AI-driven selling, while a fistful of central banks meet this week with at least three expected to raise borrowing costs. In Hong Kong, the benchmark Hang Seng Index started trading for the day higher by 160 points, or 0.72 percent, at 22,388. The China enterprises index rose 60 points, or 0.79 percent, to 7,593 while the tech index was up 49 points, 1.37 percent, at 3,609. Up north, the Shanghai Composite Index inched less than one point higher to 3,630. The Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753 while the ChiNext Index opened 16 points, or 0.7 percent, higher at 2,333. The gains came as tech sentiment faces yet more tests in upcoming earnings from Oracle and Micron Technology while the Nvidia imbroglio gets another chapter as US Commerce Secretary Howard Lutnick testifies in Congress on Thursday. The chip giant has almost halved in value since its October peak, shedding US$2.8 trillion in market capitalisation or roughly the annual gross domestic product of Italy. "Worries grow that the AI metropolis only gets half built as the circular financing strictness and scrutiny makes for a much tougher road especially on the neoclouds," said Dan Ives, a senior managing director at Yorkville Ives. "The Lutnick hearing will either help or hurt Jensen Huang and Nvidia and likely determine the path forward for Jensen staying on as CEO or departing in early 2027." There are also likely to be plenty of headlines generated by leaders of the G20 who meet in Miami this week, with President Xi Jinping set to be feted by his US counterpart, Donald Trump, at dinner on Tuesday. Early on Monday, investors seemed to be hoping for the best as the Nikkei rose 554 points, or 0.96 percent, higher at 58,118 in Tokyo after losing almost four percent last week. It sat 1,061 points higher at one stage before noon. A closely watched survey of business by the Bank of Japan showed sentiment at major manufacturers hit its highest since 1991, despite all the angst over AI investment. In Seoul, the Kospi opened 98 points, or 1.95 percent, higher at 5,163 and was 68 points up at one stage before lunch. The European Central Bank, Bank of Japan and Bank of England are expected to raise rates by 25 basis points, though the latter is seen as a closer call than the first two. Central banks in Sweden and Norway are seen on hold. "After six years of well-above-target inflation, there is a growing urgency to finish the job, lest credibility be lost and expectations de-anchor," said Bruce Kasman, chief economist at JPMorgan. "Absent further material market disruptions, central banks look committed to higher rates in the coming months." "Our forecast sees [developed market] policy rates tightening 60 basis points by the end of the first quarter. If our growth and inflation outlook is right, we would see the risks to this as skewed towards even more hikes." (Agencies)
 
 Edited by Tony Sabine
-
-
----
-### 49ers clinch NFL playoff spot as Bengals dump Chiefs
-
-*2026-12-14 10:19*
-
-added by RTHK
-
-49ers clinch NFL playoff spot as Bengals dump Chiefs
-
-2026-12-14 HKT 10:19
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881423_1_20261214100023.jpg&q=75" alt="The Niners defeated rivals the Los Angeles Rams at home to wrap up the NFC West title, improving to a league-best record of 12-1. Photo: Reuters"></div>
-
-The Niners defeated rivals the Los Angeles Rams at home to wrap up the NFC West title, improving to a league-best record of 12-1. Photo: Reuters
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881423_2_20261214100023.jpg&q=75" alt="The Cincinnati Bengals defeated the Kansas City Chiefs 30-20 in a pivotal week 14 showdown. Photo: Reuters"></div>
-
-The Cincinnati Bengals defeated the Kansas City Chiefs 30-20 in a pivotal week 14 showdown. Photo: Reuters
-
-Brock Purdy threw for 217 yards and two touchdowns on Sunday as the San Francisco 49ers became the first team to clinch an NFL playoff berth by beating the Los Angeles Rams 27-12. The host Niners stretched their win streak to six games, improving to an NFL-best 12-1 to claim the NFC West division title. "We still have a lot of games to go out and play at the standard we want," playoff-bound Purdy said. "We just can't have our heads get too big." The Niners, who beat the Rams 27-7 in Australia in September, dominated in California as they did in Melbourne. Purdy threw touchdown passes of 13 yards to George Kittle and five yards to Kyle Juszczyk for a 17-6 Niners half-time lead and they cruised from there. Cincinnati defenders frustrated Kansas City's Patrick Mahomes as the Bengals beat the Chiefs 30-20 in a duel of division co-leaders. Joe Burrow threw for 217 yards to direct Cincinnati scoring drives while Mahomes threw for 243 yards and two touchdowns but was intercepted twice and lost a fumble in the end zone. "We were able to respond in big spots," Burrow said. "Our defence and special teams really stepped up." The host Bengals improved to 9-4, pulling ahead of Pittsburgh atop the AFC North division, while the Chiefs fell to 9-4, slipping behind Denver in the AFC West. "It's a big win," Burrow said. "Want to get some more momentum heading down the stretch into the playoffs and finish strong." Mahomes hit Travis Kelce with a 21-yard touchdown pass, Cincinnati responded with a 75-yard march that ended with Chase Brown's one-yard touchdown run and Mahomes threw a 38-yard touchdown pass to Cyrus Allen to equalise at 20-20. A 48-yard Evan McPherson field goal put Cincinnati ahead before Bryan Cook intercepted a Mahomes pass in the end zone to kill a late Chiefs drive. "You can't make that throw in that situation," Mahomes said. "We've been in those situations a couple of times this year and I haven't been able to come through. You get down there, you have to win the football game." Cincinnati punted with 11 seconds remaining and on the next play Dexter Lawrence sacked Mahomes, forcing a fumble he recovered in the end zone for a clinching touchdown. Denver's Wil Lutz kicked a 39-yard field goal as time expired to give Denver a 24-22 road victory over the New York Jets. Bo Nix threw for 314 yards and a touchdown for the Broncos (10-3). Chicago's Caleb Williams threw for 222 yards and two touchdowns as the Bears held off Miami 29-23, improving to 11-2 with their eighth consecutive victory as the Dolphins fell to 1-12. Defending champions Seattle, ignited by five touchdown passes from Sam Darnold, defeated the visiting New York Giants 38-10 and improved to 8-5, jumping into an NFC playoff position. NFL reception yardage leader Jaxon Smith-Njigba caught seven passes for 171 yards and three touchdowns for the Seahawks. Tampa Bay's Cade Otton made a diving touchdown catch as time expired to give the Buccaneers a 33-32 victory at Baltimore, where the Ravens' losing streak hit eight games. Baker Mayfield threw for 306 yards and four touchdowns for the Bucs. Jared Goff threw for two touchdowns and ran for another as Detroit (10-3) held off visiting Tennessee 31-24. Bryce Young completed 23-of-30 passes for 312 yards and four touchdowns and Chuba Hubbard ran for 174 yards and three touchdowns for Carolina in a 52-35 victory over visiting New Orleans. Raheim Sanders ran for 107 yards and two touchdowns and Shedeur Sanders completed 30-of-33 passes for 235 yards and a touchdown in Cleveland's 27-13 home victory over Atlanta. Drew Stevens kicked a 35-yard field goal with 2:32 remaining in overtime to lift host Washington over Houston 22-19. Justin Herbert threw for three touchdowns and ran for another to spark the Los Angeles Chargers over host Las Vegas 41-18. Anthony Richardson threw three touchdown passes to lead Indianapolis in a 27-0 victory at Philadelphia. (AFP)
-
-Edited by Tony Sabine
-
-
----
-### At least 14 dead in Gansu quake
-
-*2026-12-14 09:18｜Tony Sabine*
-
-added by RTHK
-
-At least 14 dead in Gansu quake
-
-2026-12-14 HKT 09:18
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881409_2_20261214095240.jpg&q=75" alt="Rescue efforts are underway at the quake-hit Huining County of Baiyin City in Gansu province. Screenshot: Xinhua"></div>
-
-Rescue efforts are underway at the quake-hit Huining County of Baiyin City in Gansu province. Screenshot: Xinhua
-
-At least 14 people were killed and 66 others injured after a magnitude 5.8 earthquake struck the northwestern province of Gansu, leaving some residents trapped in collapsed buildings. President Xi Jinping, who's in Miami to attend the G20 summit, ordered "all-out rescue efforts" to minimise casualties. He also said rescue supplies should be urgently allocated, and that affected residents should be properly resettled to ensure they're protected from the cold winter weather. A Level III national emergency response has been activated, and more than 920 personnel, 200 vehicles, and 26 rescue dogs have been dispatched to the area to assist in rescue operations. According to the China Earthquake Networks Centre (CENC), the quake jolted Huining County in Baiyin City at 5.13am at a depth of 10 kilometres. Multiple witnesses said the quake had caused houses to collapse or sustain damage, leaving some people trapped. A Xinhua News Agency report said two people were killed and another injured in Xiji County in the neighbouring Ningxia Hui Autonomous Region, some 37 kilometres away from the quake's epicentre. Premier Li Qiang has ordered a comprehensive and rapid assessment of the situation. He stressed the need to stay on guard against possible aftershocks. (Reporting by Xinhua) _____________________________
-
-Last updated: 2026-12-14 HKT 10:21
-
-Edited by Cecil Wong

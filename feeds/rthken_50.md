@@ -1,3 +1,43 @@
+### 700 organisations sign up for free AI security scans
+
+*2026-12-17 12:21*
+
+added by RTHK
+
+700 organisations sign up for free AI security scans
+
+2026-12-17 HKT 12:21
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881868_1_20261217122112.jpg&q=75" alt="Sun Dong says a single scan or system update cannot guarantee cybersecurity in the long term. Photo: RTHK"></div>
+
+Sun Dong says a single scan or system update cannot guarantee cybersecurity in the long term. Photo: RTHK
+
+About 700 small and medium-sized enterprises (SMEs) and non-governmental organisations have signed up for free, one-off AI-powered security scans since the programme launched this month, the government said. The programme is one of 18 government measures to strengthen cybersecurity and personal data protection in response to a wave of recent cyberattacks and data breaches that have hit hospitals, insurers, the Octopus electronic payment system and schools. Speaking at the Cybersecurity Symposium and Summit on Thursday, Secretary for Innovation, Technology and Industry Sun Dong stressed that the government would help businesses strengthen their defences. "To enable SMEs that complete the AI security scans to quickly strengthen their ability to respond to cyber threats, we have further optimised the Digital Transformation Support Pilot Programme to help enterprises adopt readily available cybersecurity solutions," he said. Authorities, Sun added, would also arrange for organisations affected by cybersecurity incidents as well as all government IT contractors to participate in the Hong Kong Cybersecurity Attack and Defence Drill. The contractors' performance, he pointed out, would be taken into account in the future selection process and assessment of their eligibility for government services. Sun stressed cybersecurity could not be guaranteed in the long term with a single scan or system update and that a cybersecurity defence programme would be launched in the first half of next year to establish a mechanism for sharing threat intelligence. Cola Lam, a general manager from the Productivity Council’s digital trust and AI transformation division, said scans had been completed for about 100 organisations so far, with follow-up support planned for those flagged as being at high risk. A second scan would be conducted for those organisations deemed to be at high risk in three months to check whether the vulnerabilities have been fixed, he added.
+
+
+---
+### Telcos reminded to make services more elderly-friendly
+
+*2026-12-17 12:16*
+
+added by RTHK
+
+Telcos reminded to make services more elderly-friendly
+
+2026-12-17 HKT 12:16
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881871_1_20261217121624.jpg&q=75" alt="The Consumer Council says the elderly could turn to their families for help over mobile phone contracts. Photo: RTHK"></div>
+
+The Consumer Council says the elderly could turn to their families for help over mobile phone contracts. Photo: RTHK
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881871_2_20261217122302.jpg&q=75" alt="The watchdog also called on service providers to be more elderly friendly, such as being more patient on phone calls. Photo: RTHK"></div>
+
+The watchdog also called on service providers to be more elderly friendly, such as being more patient on phone calls. Photo: RTHK
+
+The Consumer Council has called on telecommunications firms to step up the transparency of contract arrangements, particularly those for senior customers. Complaints about mobile-phone service contracts surpassed 2,000 since 2023, and was among the top five categories filed to the council over the past three years. About 35 percent of the cases involved consumers who are 55 or older. One of the cases involved Tin, in his 70s, who wanted to find a cheaper alternative to his HK$226 monthly mobile plan. Speaking to a sales representative over the phone, Tin said he was put on a HK$136 plan even though he had not agreed to renew his contract. Tin said he was in a noisy environment and failed to hear the details of the new plan, so he made enquiries at a shop. There, he was told that his new 50-month contract would only see the HK$136 monthly fee applied to the first 12 months, and that it would gradually increase to HK$356. The watchdog's chief executive Alaina Shum called on service providers to be more elderly friendly, such as being more patient on phone calls. "We also hope that they could actually adopt larger fonts in terms of how they would like to communicate with the elderly in writing, and also try to offer plans that are more suitable to their own needs," she said. Shum went on to say that these firms should also clearly inform customers of all relevant charges such as tunnel fees. Customers, for their part, should also identify their needs first, or turn to their families for help to find out which plan is the most suitable one. "In case of any aggressive sales tactics by the service operators, they should try to hold on themselves while not coming into contract arrangement, and they could also ask for a copy of the contract being sent to them after committing to a new service contract," Shum said. "This would really help to allow senior customers to make more informed choices before committing to any contract arrangements."
+
+
+---
 ### Kai Tak transit meeting arranged to expedite project
 
 *2026-12-17 10:48*
@@ -963,43 +1003,3 @@ John Tse, front centre, meets with the regional media representatives. Photo cou
 Representatives from member organisations of the Asia-Pacific Broadcasting Union (ABU) are in Hong Kong for a six-day visit at the invitation of the Information Services Department. The 27-strong group comprises media workers from 14 countries across central, south and southeast Asia as well as the Pacific. Director of Information Services John Tse met with the representatives on Tuesday, the second day of their trip, to brief them on the department's role in telling good stories about Hong Kong. "Through this visit, we hope to provide media organisations across the Asia-Pacific region with a platform for direct dialogue and exchanges, strengthen regional industry cooperation, and enable them to gain first-hand insights into Hong Kong's latest developments in areas such as the economy, trade, innovation and technology, and culture," he said. "This will allow them to share Hong Kong's true and good stories with a global audience." The trip is the first major activity since the department and the union signed a memorandum of understanding on cooperation in August. A series of activities was also arranged to deepen the representative’s understanding of the SAR and promote its strengths, opportunities and latest developments. During their stay, delegates will attend briefings by government departments and public bodies on Hong Kong's commercial and trade development, its first five-year plan, the Belt and Road Initiative, and local broadcasting and telecommunications services. Their itinerary also includes visits to major infrastructure and landmarks such as Kai Tak Sports Park, West Kowloon Cultural District and the Hong Kong-Shenzhen Innovation and Technology Park in the Northern Metropolis. They will also visit local union member organisations, including RTHK, TVB and Phoenix Satellite Television, to foster industry exchanges. The department will support the union in hosting the 2027 Asiavision Coordinators' Meeting and the 33rd ABU Intellectual Property and Legal Committee meeting in January. The department said it would leverage the union's international network to share updates on Hong Kong's achievements and celebratory events with global audiences.
 
 Edited by Edmond Fong
-
-
----
-### HK, mainland slip amid soft domestic demand, AI fears
-
-*2026-12-15 17:07*
-
-added by RTHK
-
-HK, mainland slip amid soft domestic demand, AI fears
-
-2026-12-15 HKT 17:07
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881623_1_20261215164944.jpg&q=75" alt="The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK"></div>
-
-The Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 in Hong Kong on Tuesday. File photo: RTHK
-
-Hong Kong and mainland stocks ended lower on Tuesday after economic data highlighted persistent softness in domestic demand, while losses in overseas markets over concerns about the AI trade further weighed on sentiment. The benchmark Hang Seng Index ended 206 points, or 0.9 percent, lower at 22,126 on turnover of HK$165.79 billion. The tech index fell 36 points, or one percent, to 3,596 while the China enterprises index was 52 points, or 0.7 percent, lower at 7,535. On the mainland, the Shanghai Composite Index fell five points, or 0.14 percent, to end at 3,627 on turnover of 649.5 billion yuan. The Shenzhen Component Index rose 22 points, or 0.21 percent, to 10,771 on turnover of 702 billion yuan while the ChiNext Index edged up six points, or 0.28 percent, to 2,329 on turnover of 310.1 billion yuan. The losses came with China's economy closing out the year increasingly reliant on exports as faltering domestic demand and investment expose vulnerabilities that could worsen if rising trade tensions hit growth next year. "China's domestic data came in weaker than expected, with retail sales recovering less robustly and industrial production and fixed asset investment slowing," said Lynn Song, chief economist for Greater China at ING. "The auto sector weighed on activity across the board. Momentum looks sluggish in the fourth quarter, upping the odds of stronger policy support to bolster growth next year." Meanwhile, trade relations between the world's largest economies remained in focus, with a China-US trade truce set to expire on January 10, though US President Donald Trump last week said Washington would extend it. President Xi Jinping said on Monday trade imbalances should be addressed through cooperation rather than restrictions, in contrast to Trump's defence of tariffs as a driver of investment and growth at the G20 summit. "A significant deterioration in external demand remains the most likely trigger for a stronger policy response," ANZ said in a note. "Without such a shock, we expect policymakers to maintain a measured approach, prioritising structural adjustments over broad-based stimulus." In Tokyo, the Nikkei ended 485 points, or 0.8 percent, down for the day at 58,198.21, with losses for chip-equipment makers Advantest and Lasertec. The broader Topix slipped 29 points, or 0.8 percent, to 3,785.84. In Seoul, the Kospi closed down 121 points, or 2.36 percent, at 5,010 on losses of 2.17 and 3.02 percent, respectively, for heavyweights Samsung Electronics and SK Hynix. (Agencies)
-
-Edited by Tony Sabine
-
-
----
-### 'Employees should receive a four-percent raise'
-
-*2026-12-15 16:58*
-
-added by RTHK
-
-'Employees should receive a four-percent raise'
-
-2026-12-15 HKT 16:58
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881618_1_20261215165846.jpg&q=75" alt="Employers have been urged to pay their workers more to match rising costs. Photo: RTHK"></div>
-
-Employers have been urged to pay their workers more to match rising costs. Photo: RTHK
-
-Federation chairman and lawmaker Lam Chun-sing speaks to Marcus Lum
-
-A survey by one of the largest trade unions in Hong Kong on Tuesday recommended an average pay rise of at least four percent for workers, slightly higher than 3.5 percent a year earlier. The survey, conducted by the Federation of Hong Kong & Kowloon Labour Unions between June and September this year, collected data from 1,080 workers. The federation’s chairman Lam Chun-sing said the recommendation was made in view of a rising consumer price index and economic growth after weighing a basket of factors. He said that the consumer price index has continued to rise steadily, with electricity, gas and water up by 12.7 percent year on year, miscellaneous services up by five percent, and transport increasing by 4.5 percent in October. "As you can see in the price index, some of the items, for example, the transportation costs is much higher than four percent or five percent," Lam said. "We hope that a salary increase by four percent that not only to catch up the inflation rate, but can improve the living standards of the employees." He also noted wide variations across sectors, with transport recording the strongest average pay rise of 3.05 percent for 2025-26, while services saw an increase of 1.28 percent and catering was up only 0.43 percent. With Hong Kong's economy growing by 5.1 percent in the first three quarters of this year and full-year growth forecast at 4.8 percent, Lam said he expects pay conditions in the private sector to improve further so workers can share the “fruits of economic success”. The union also urged the government and business sector to step up targeted AI training and productivity support to foster a virtuous cycle of economic transformation and better pay.

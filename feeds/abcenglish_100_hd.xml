@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T03:11:58+00:00</updated>
+  <updated>2026-12-17T04:31:28+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,160 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/fire-authority-ambulance-communication-alert-system-fault/107512154</id>
+    <title>Fault prompts CFA, Ambulance Victoria to disable phone alert system</title>
+    <updated>2026-12-17T04:31:28+00:00</updated>
+    <author>
+      <name>Harrison Tippet</name>
+    </author>
+    <content type="html"><![CDATA[<p>The communications fault was discovered as three Victorian districts experience total fire bans.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/fire-authority-ambulance-communication-alert-system-fault/107512154"/>
+    <summary>The communications fault was discovered as three Victorian districts experience total fire bans.</summary>
+    <category term="Emergency Services"/>
+    <category term="Fires"/>
+    <published>2026-12-17T04:31:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614</id>
+    <title>Growing list of Australian retailers affected by Yotpo cyber attack</title>
+    <updated>2026-12-17T04:25:54+00:00</updated>
+    <author>
+      <name>Hanan Dervisevic</name>
+    </author>
+    <content type="html"><![CDATA[<p>You may never have heard of Yotpo, but if you've shopped with some of Australia's biggest retailers, the company could be holding your personal information.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614"/>
+    <summary>You may never have heard of Yotpo, but if you've shopped with some of Australia's biggest retailers, the company could be holding your personal information.</summary>
+    <category term="Cyber Security"/>
+    <category term="Retail Industry"/>
+    <published>2026-12-17T04:25:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/17-yo-boy-arrested-counter-terrorism-operation-tasmania/107512768</id>
+    <title>Breaking: Boy, 17, arrested in counter-terrorism operation in Tasmania</title>
+    <updated>2026-12-17T04:20:37+00:00</updated>
+    <content type="html"><![CDATA[<p>Tasmania Police and the Australian Federal Police say they expect to charge the 17-year-old boy with terrorism offences.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/17-yo-boy-arrested-counter-terrorism-operation-tasmania/107512768"/>
+    <summary>Tasmania Police and the Australian Federal Police say they expect to charge the 17-year-old boy with terrorism offences.</summary>
+    <category term="Terrorism"/>
+    <category term="Police"/>
+    <published>2026-12-17T04:20:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/man-sails-boat-made-from-sea-debris-hobart-to-sydney/107507032</id>
+    <title>Man completes Hobart-Sydney voyage in boat made from sea debris</title>
+    <updated>2026-12-17T04:14:14+00:00</updated>
+    <author>
+      <name>Declan Bowring</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Tasmanian sailor spent years building the boat from cast-off pieces of local aquaculture farms before setting off on his years-long voyage.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/man-sails-boat-made-from-sea-debris-hobart-to-sydney/107507032"/>
+    <summary>The Tasmanian sailor spent years building the boat from cast-off pieces of local aquaculture farms before setting off on his years-long voyage.</summary>
+    <category term="Sustainability"/>
+    <category term="Human Interest"/>
+    <category term="Pollution"/>
+    <category term="Water Pollution"/>
+    <published>2026-12-17T04:14:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/aemc-approves-ev-charger-tax-for-networks/107512134</id>
+    <title>Consumers see red as power networks get green light for 'EV charger tax'</title>
+    <updated>2026-12-17T04:12:14+00:00</updated>
+    <author>
+      <name>Daniel Mercer</name>
+    </author>
+    <content type="html"><![CDATA[<p>A key energy regulator has ruled in favour of letting poles-and-wires companies charge all households for EV chargers whether they drive one or not.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/aemc-approves-ev-charger-tax-for-networks/107512134"/>
+    <summary>A key energy regulator has ruled in favour of letting poles-and-wires companies charge all households for EV chargers whether they drive one or not.</summary>
+    <category term="Electric Vehicles"/>
+    <category term="Energy Industry"/>
+    <category term="Electricity Production and Distribution"/>
+    <published>2026-12-17T04:12:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/wollongong-craft-rum-makers-win-international-award/107485010</id>
+    <title>Craft rum makers out to shed rowdy reputation and target whisky market</title>
+    <updated>2026-12-17T04:00:00+00:00</updated>
+    <author>
+      <name>Justin Huntsdale</name>
+    </author>
+    <content type="html"><![CDATA[<p>Rum producer Ryan Aitchison is on a mission to reintroduce people to rum as a complex sipping spirit that can target whisky's market share.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/wollongong-craft-rum-makers-win-international-award/107485010"/>
+    <summary>Rum producer Ryan Aitchison is on a mission to reintroduce people to rum as a complex sipping spirit that can target whisky's market share.</summary>
+    <category term="Awards and Prizes"/>
+    <category term="Food and Beverage Processing Industry"/>
+    <category term="Exports"/>
+    <published>2026-12-17T04:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/teen-jailed-for-murdering-intellectually-disabled-man/107507424</id>
+    <title>Teen jailed for murder of intellectually disabled man at train station</title>
+    <updated>2026-12-17T03:58:29+00:00</updated>
+    <author>
+      <name>Grace Crivellaro</name>
+    </author>
+    <content type="html"><![CDATA[<p>A 17-year-old who fatally stabbed intellectually disabled man Jack Westren at a train station in Shellharbour is jailed for more than 10 years.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/teen-jailed-for-murdering-intellectually-disabled-man/107507424"/>
+    <summary>A 17-year-old who fatally stabbed intellectually disabled man Jack Westren at a train station in Shellharbour is jailed for more than 10 years.</summary>
+    <category term="Homicide"/>
+    <category term="Courts"/>
+    <category term="Youth Crime"/>
+    <published>2026-12-17T03:58:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/inside-a-scam-monetising-woolworths-hack/107478046</id>
+    <title>The shockingly cheap scam machine fuelled by Australian data</title>
+    <updated>2026-12-17T03:56:43+00:00</updated>
+    <author>
+      <name>Ange Lavoipierre</name>
+    </author>
+    <content type="html"><![CDATA[<p>Researchers asked what it would cost scammers to monetise the stolen Woolworths database. The answer? Just $7,500.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/inside-a-scam-monetising-woolworths-hack/107478046"/>
+    <summary>Researchers asked what it would cost scammers to monetise the stolen Woolworths database. The answer? Just $7,500.</summary>
+    <category term="Cyber Security"/>
+    <category term="Cyber Crime"/>
+    <published>2026-12-17T03:56:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/david-jones-more-store-closures-receivers/107510922</id>
+    <title>Breaking: David Jones's receivers to close more Australian stores</title>
+    <updated>2026-12-17T03:52:52+00:00</updated>
+    <author>
+      <name>Emilia Terzon</name>
+    </author>
+    <content type="html"><![CDATA[<p>After already announcing 19 of its 38 stores would close, David Jones is now going to shutter more of its department stores across Australia.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/david-jones-more-store-closures-receivers/107510922"/>
+    <summary>After already announcing 19 of its 38 stores would close, David Jones is now going to shutter more of its department stores across Australia.</summary>
+    <category term="Retail Industry"/>
+    <category term="Businesses"/>
+    <category term="Economic Trends and Indicators"/>
+    <category term="Cost of Living"/>
+    <published>2026-12-17T03:52:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/yolngu-leaders-welcome-kava-trial-in-east-arnhem-land/107510704</id>
+    <title>Kava to be legalised in remote NT region for 12-month trial</title>
+    <updated>2026-12-17T03:51:03+00:00</updated>
+    <author>
+      <name>Matt Garrick</name>
+    </author>
+    <content type="html"><![CDATA[<p>Kava was banned from sale in East Arnhem Land in 1998 and since then, a black market trade has thrived. Now Aboriginal leaders are taking back control.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/yolngu-leaders-welcome-kava-trial-in-east-arnhem-land/107510704"/>
+    <summary>Kava was banned from sale in East Arnhem Land in 1998 and since then, a black market trade has thrived. Now Aboriginal leaders are taking back control.</summary>
+    <category term="Indigenous Australians"/>
+    <category term="Government Policy"/>
+    <published>2026-12-17T03:51:03+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/christmas-seafood-demand-strong-despite-price-hikes/107505056</id>
     <title>Prawn prices rise as trawlers face challenging year</title>
@@ -100,7 +254,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/heide-moma-love-letters/107501254</id>
-    <title>Five artworks that bring the tender craft of love letters to life</title>
+    <title>This exhibition brings the tender art of love letters to life</title>
     <updated>2026-12-17T02:00:00+00:00</updated>
     <author>
       <name>Bhakthi Puvanenthiran</name>
@@ -236,152 +390,5 @@
     <category term="Courts"/>
     <category term="Domestic Violence"/>
     <published>2026-12-17T00:45:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/victorian-crime-statistics-retail/107510130</id>
-    <title>Crime in Victoria drops but retail offences rise, according to new data</title>
-    <updated>2026-12-17T00:39:20+00:00</updated>
-    <author>
-      <name>Olivia Jenkins</name>
-    </author>
-    <content type="html"><![CDATA[<p>Victoria's crime rate has decreased by four per cent, according to new data from the Crime Statistics Agency but Victoria Police says overall offending levels remain too high.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/victorian-crime-statistics-retail/107510130"/>
-    <summary>Victoria's crime rate has decreased by four per cent, according to new data from the Crime Statistics Agency but Victoria Police says overall offending levels remain too high.</summary>
-    <category term="Crime"/>
-    <published>2026-12-17T00:39:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/new-aemo-analysis-predicts-wa-gas-surplus-until-2037/107508368</id>
-    <title>Decade-long gas surplus predicted for resource-rich WA</title>
-    <updated>2026-12-17T00:37:11+00:00</updated>
-    <author>
-      <name>Keane Bourke and Daniel Mercer</name>
-    </author>
-    <content type="html"><![CDATA[<p>The AEMO prediction comes after last year's analysis forecast a shortfall by 2030, and is driven by more gas supply coming online alongside renewables use.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/new-aemo-analysis-predicts-wa-gas-surplus-until-2037/107508368"/>
-    <summary>The AEMO prediction comes after last year's analysis forecast a shortfall by 2030, and is driven by more gas supply coming online alongside renewables use.</summary>
-    <category term="Oil and Gas"/>
-    <category term="Energy Industry"/>
-    <category term="State and Territory Government"/>
-    <category term="State and Territory Parliament"/>
-    <category term="Government and Politics"/>
-    <published>2026-12-17T00:37:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/qld-apology-wrong-body-buried-logan-hospital/107510974</id>
-    <title>Wrong body buried after man died in Logan Hospital</title>
-    <updated>2026-12-17T00:33:30+00:00</updated>
-    <author>
-      <name>Jessica Black</name>
-    </author>
-    <content type="html"><![CDATA[<p>The man died at Logan Hospital and was prepared for burial, but another person was put into his grave at Mt Gravatt Cemetery in Brisbane's south.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/qld-apology-wrong-body-buried-logan-hospital/107510974"/>
-    <summary>The man died at Logan Hospital and was prepared for burial, but another person was put into his grave at Mt Gravatt Cemetery in Brisbane's south.</summary>
-    <category term="Healthcare Facilities"/>
-    <published>2026-12-17T00:33:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/residents-evacuated-after-shots-fired-in-south-burnett/107510800</id>
-    <title>Residents evacuated in South Burnett town after shots fired</title>
-    <updated>2026-12-17T00:28:20+00:00</updated>
-    <author>
-      <name>Aisling Brennan and Grace Nakamura</name>
-    </author>
-    <content type="html"><![CDATA[<p>Police were called following reports of a man firing shots and making threats at a property about 50 kilometres north of Kingaroy.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/residents-evacuated-after-shots-fired-in-south-burnett/107510800"/>
-    <summary>Police were called following reports of a man firing shots and making threats at a property about 50 kilometres north of Kingaroy.</summary>
-    <category term="Public Emergencies"/>
-    <published>2026-12-17T00:28:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/tasmanian-government-websites-outage-parks-treasury/107510636</id>
-    <title>Several Tasmanian government websites go offline</title>
-    <updated>2026-12-17T00:13:20+00:00</updated>
-    <content type="html"><![CDATA[<p>The Tasmanian government is investigating outages that knocked several state government websites offline on Thursday morning. The cause is still unknown, but the incident comes following Australian businesses and governments being hit by a wave of cyber attacks.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/tasmanian-government-websites-outage-parks-treasury/107510636"/>
-    <summary>The Tasmanian government is investigating outages that knocked several state government websites offline on Thursday morning. The cause is still unknown, but the incident comes following Australian businesses and governments being hit by a wave of cyber attacks.</summary>
-    <category term="Cyber Security"/>
-    <category term="Cyber Crime"/>
-    <published>2026-12-17T00:13:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/victoria-upper-house-results-labor-liberal/107510504</id>
-    <title>Labor fails to secure third party status as final Victorian upper house seats determined</title>
-    <updated>2026-12-17T00:07:14+00:00</updated>
-    <author>
-      <name>Rachel Eddie</name>
-    </author>
-    <content type="html"><![CDATA[<p>Victorian Labor has been left with the worst case scenario in the upper house vote, which has delivered Premier Jess Wilson three pathways to pass her agenda.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/victoria-upper-house-results-labor-liberal/107510504"/>
-    <summary>Victorian Labor has been left with the worst case scenario in the upper house vote, which has delivered Premier Jess Wilson three pathways to pass her agenda.</summary>
-    <category term="State and Territory Elections"/>
-    <category term="State and Territory Government"/>
-    <published>2026-12-17T00:07:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/fosterville-gold-mine-case-dismissed/107510012</id>
-    <title>Couple loses court battle against Victoria's largest gold mine</title>
-    <updated>2026-12-16T23:46:43+00:00</updated>
-    <author>
-      <name>Nate Woodall</name>
-    </author>
-    <content type="html"><![CDATA[<p>A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a "living hell" have had their case against the company dismissed by the Victorian Supreme Court.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/fosterville-gold-mine-case-dismissed/107510012"/>
-    <summary>A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a "living hell" have had their case against the company dismissed by the Victorian Supreme Court.</summary>
-    <category term="Mining and Metals Industry"/>
-    <category term="Courts"/>
-    <published>2026-12-16T23:46:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/australia-vs-new-zealand-second-test-day-one-live-updates/107510462</id>
-    <title>Live: Aussie attack toiling with NZ openers untroubled in Adelaide</title>
-    <updated>2026-12-16T23:46:36+00:00</updated>
-    <author>
-      <name>Chris De Silva, Dean Bilton, and Henry Hanson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australia's bowlers endure a torrid first session of the second Test in Adelaide, with Black Caps openers Tom Latham and Devon Conway untroubled in making their way to lunch. Follow live.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/australia-vs-new-zealand-second-test-day-one-live-updates/107510462"/>
-    <summary>Australia's bowlers endure a torrid first session of the second Test in Adelaide, with Black Caps openers Tom Latham and Devon Conway untroubled in making their way to lunch. Follow live.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-16T23:46:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/labor-resists-urging-citizens-to-stockpile-cyber-attacks/107509882</id>
-    <title>Australians urged to shop normally amid rise in cyber attacks</title>
-    <updated>2026-12-16T23:18:15+00:00</updated>
-    <author>
-      <name>Joshua Boscaini</name>
-    </author>
-    <content type="html"><![CDATA[<p>The federal government is resisting advising Australians to stockpile food and maintain bank accounts across separate financial institutions as cyber attacks target critical sectors.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/labor-resists-urging-citizens-to-stockpile-cyber-attacks/107509882"/>
-    <summary>The federal government is resisting advising Australians to stockpile food and maintain bank accounts across separate financial institutions as cyber attacks target critical sectors.</summary>
-    <category term="Federal Parliament"/>
-    <category term="Government and Politics"/>
-    <published>2026-12-16T23:18:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/defence-spending-glp1-weight-loss-drugs/107503746</id>
-    <title>Nearly 40pc of defence pharmaceutical spending used on GLP-1 drugs</title>
-    <updated>2026-12-16T22:28:49+00:00</updated>
-    <author>
-      <name>Laura Lavelle</name>
-    </author>
-    <content type="html"><![CDATA[<p>A source familiar with the defence medical system told the ABC about 90 per cent of prescriptions would be for weight loss and conditions associated with obesity.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/defence-spending-glp1-weight-loss-drugs/107503746"/>
-    <summary>A source familiar with the defence medical system told the ABC about 90 per cent of prescriptions would be for weight loss and conditions associated with obesity.</summary>
-    <category term="Defence Forces"/>
-    <category term="Diet and Nutrition"/>
-    <published>2026-12-16T22:28:49+00:00</published>
   </entry>
 </feed>

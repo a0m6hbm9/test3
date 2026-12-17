@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-17T00:38:00+00:00</updated>
+  <updated>2026-12-17T04:07:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-rdf</id>
+    <title>$200 million of Nvidia chips found in stolen trucks in California</title>
+    <updated>2026-12-17T04:07:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Two men have been arrested in connection with the haul uncovered near Los Angeles earlier in December. It's not the first time an Nvidia chip shipment has gone missing in California.
+</p>]]></content>
+    <link href="https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Two men have been arrested in connection with the haul uncovered near Los Angeles earlier in December. It's not the first time an Nvidia chip shipment has gone missing in California.</summary>
+    <category term="News"/>
+    <published>2026-12-17T04:07:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-all-1573-rdf</id>
+    <title>Security Council continues to be in deadlock over next UN chief</title>
+    <updated>2026-12-17T03:41:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The UN Security Council could not agree on a candidate to lead the United Nations for an 11th time. The clock is ticking for Council members to prevent a vacuum as Secretary-General Antonio Guterres leaves in two weeks.
+</p>]]></content>
+    <link href="https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The UN Security Council could not agree on a candidate to lead the United Nations for an 11th time. The clock is ticking for Council members to prevent a vacuum as Secretary-General Antonio Guterres leaves in two weeks.</summary>
+    <category term="News"/>
+    <published>2026-12-17T03:41:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf</id>
     <title>EU appoints de Cos new head of European Central Bank</title>
@@ -207,17 +229,6 @@
     <summary>Indigenous communities in Brazil's Amazon fear their lands are being polluted by a nearby tin mine. DW found Thyssenkrupp continued importing tin from its operator even as authorities investigated suspected pollution.</summary>
     <category term="TOP STORIES"/>
     <published>2026-12-16T08:44:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/germany-news-saxony-anhalt-votes-to-scrap-public-broadcast-deal/live-80235752?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany news: Saxony-Anhalt votes to scrap public broadcast deal</title>
-    <updated>2026-12-16T07:45:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The new AfD government in Saxony-Anhalt has got its first vote through the state parliament. It plans to scrap the state's contracts with the public broadcast system when they expire at the end of 2029.
-</p>]]></content>
-    <link href="https://www.dw.com/en/germany-news-saxony-anhalt-votes-to-scrap-public-broadcast-deal/live-80235752?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The new AfD government in Saxony-Anhalt has got its first vote through the state parliament. It plans to scrap the state's contracts with the public broadcast system when they expire at the end of 2029.</summary>
-    <category term="News"/>
-    <published>2026-12-16T07:45:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-all-1573-rdf</id>
@@ -548,16 +559,5 @@
     <summary>A hard-fought draw in the 13th game was all it took to clinch the title for the Uzbek player. Now, Sindarov has his sights set on climbing the world chess rankings.</summary>
     <category term="Sports"/>
     <published>2026-12-11T14:55:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/nazis-in-video-games-what-they-can-teach-us-about-history/a-80132979?maca=en-rss-en-all-1573-rdf</id>
-    <title>Nazis in video games: What they can teach us about history</title>
-    <updated>2026-12-11T14:04:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Nazis are common villains in video games. They require little explanation and give players a clear enemy. But some games take a more nuanced approach to exploring the Nazi era.
-</p>]]></content>
-    <link href="https://www.dw.com/en/nazis-in-video-games-what-they-can-teach-us-about-history/a-80132979?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Nazis are common villains in video games. They require little explanation and give players a clear enemy. But some games take a more nuanced approach to exploring the Nazi era.</summary>
-    <category term="Culture"/>
-    <published>2026-12-11T14:04:00+00:00</published>
   </entry>
 </feed>

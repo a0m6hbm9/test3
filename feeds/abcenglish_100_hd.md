@@ -1,3 +1,103 @@
+### Fault prompts CFA, Ambulance Victoria to disable phone alert system
+
+*2026-12-17 04:31｜Harrison Tippet*
+
+The communications fault was discovered as three Victorian districts experience total fire bans.
+
+標籤：Emergency Services、Fires
+
+
+---
+### Growing list of Australian retailers affected by Yotpo cyber attack
+
+*2026-12-17 04:25｜Hanan Dervisevic*
+
+You may never have heard of Yotpo, but if you've shopped with some of Australia's biggest retailers, the company could be holding your personal information.
+
+標籤：Cyber Security、Retail Industry
+
+
+---
+### Breaking: Boy, 17, arrested in counter-terrorism operation in Tasmania
+
+*2026-12-17 04:20*
+
+Tasmania Police and the Australian Federal Police say they expect to charge the 17-year-old boy with terrorism offences.
+
+標籤：Terrorism、Police
+
+
+---
+### Man completes Hobart-Sydney voyage in boat made from sea debris
+
+*2026-12-17 04:14｜Declan Bowring*
+
+The Tasmanian sailor spent years building the boat from cast-off pieces of local aquaculture farms before setting off on his years-long voyage.
+
+標籤：Sustainability、Human Interest、Pollution、Water Pollution
+
+
+---
+### Consumers see red as power networks get green light for 'EV charger tax'
+
+*2026-12-17 04:12｜Daniel Mercer*
+
+A key energy regulator has ruled in favour of letting poles-and-wires companies charge all households for EV chargers whether they drive one or not.
+
+標籤：Electric Vehicles、Energy Industry、Electricity Production and Distribution
+
+
+---
+### Craft rum makers out to shed rowdy reputation and target whisky market
+
+*2026-12-17 04:00｜Justin Huntsdale*
+
+Rum producer Ryan Aitchison is on a mission to reintroduce people to rum as a complex sipping spirit that can target whisky's market share.
+
+標籤：Awards and Prizes、Food and Beverage Processing Industry、Exports
+
+
+---
+### Teen jailed for murder of intellectually disabled man at train station
+
+*2026-12-17 03:58｜Grace Crivellaro*
+
+A 17-year-old who fatally stabbed intellectually disabled man Jack Westren at a train station in Shellharbour is jailed for more than 10 years.
+
+標籤：Homicide、Courts、Youth Crime
+
+
+---
+### The shockingly cheap scam machine fuelled by Australian data
+
+*2026-12-17 03:56｜Ange Lavoipierre*
+
+Researchers asked what it would cost scammers to monetise the stolen Woolworths database. The answer? Just $7,500.
+
+標籤：Cyber Security、Cyber Crime
+
+
+---
+### Breaking: David Jones's receivers to close more Australian stores
+
+*2026-12-17 03:52｜Emilia Terzon*
+
+After already announcing 19 of its 38 stores would close, David Jones is now going to shutter more of its department stores across Australia.
+
+標籤：Retail Industry、Businesses、Economic Trends and Indicators、Cost of Living
+
+
+---
+### Kava to be legalised in remote NT region for 12-month trial
+
+*2026-12-17 03:51｜Matt Garrick*
+
+Kava was banned from sale in East Arnhem Land in 1998 and since then, a black market trade has thrived. Now Aboriginal leaders are taking back control.
+
+標籤：Indigenous Australians、Government Policy
+
+
+---
 ### Prawn prices rise as trawlers face challenging year
 
 *2026-12-17 03:11｜Brooke Tindall and Madeline Grace*
@@ -58,7 +158,7 @@ A father whose son who remains on life support after an alleged group bashing on
 
 
 ---
-### Five artworks that bring the tender craft of love letters to life
+### This exhibition brings the tender art of love letters to life
 
 *2026-12-17 02:00｜Bhakthi Puvanenthiran*
 
@@ -145,103 +245,3 @@ Australia's unemployment rate has declined slightly to 4.8 per cent in November 
 The Melbourne entrepreneur has been in custody since being arrested and charged with two offences on the Sunshine Coast.
 
 標籤：Courts、Domestic Violence
-
-
----
-### Crime in Victoria drops but retail offences rise, according to new data
-
-*2026-12-17 00:39｜Olivia Jenkins*
-
-Victoria's crime rate has decreased by four per cent, according to new data from the Crime Statistics Agency but Victoria Police says overall offending levels remain too high.
-
-標籤：Crime
-
-
----
-### Decade-long gas surplus predicted for resource-rich WA
-
-*2026-12-17 00:37｜Keane Bourke and Daniel Mercer*
-
-The AEMO prediction comes after last year's analysis forecast a shortfall by 2030, and is driven by more gas supply coming online alongside renewables use.
-
-標籤：Oil and Gas、Energy Industry、State and Territory Government、State and Territory Parliament、Government and Politics
-
-
----
-### Wrong body buried after man died in Logan Hospital
-
-*2026-12-17 00:33｜Jessica Black*
-
-The man died at Logan Hospital and was prepared for burial, but another person was put into his grave at Mt Gravatt Cemetery in Brisbane's south.
-
-標籤：Healthcare Facilities
-
-
----
-### Residents evacuated in South Burnett town after shots fired
-
-*2026-12-17 00:28｜Aisling Brennan and Grace Nakamura*
-
-Police were called following reports of a man firing shots and making threats at a property about 50 kilometres north of Kingaroy.
-
-標籤：Public Emergencies
-
-
----
-### Several Tasmanian government websites go offline
-
-*2026-12-17 00:13*
-
-The Tasmanian government is investigating outages that knocked several state government websites offline on Thursday morning. The cause is still unknown, but the incident comes following Australian businesses and governments being hit by a wave of cyber attacks.
-
-標籤：Cyber Security、Cyber Crime
-
-
----
-### Labor fails to secure third party status as final Victorian upper house seats determined
-
-*2026-12-17 00:07｜Rachel Eddie*
-
-Victorian Labor has been left with the worst case scenario in the upper house vote, which has delivered Premier Jess Wilson three pathways to pass her agenda.
-
-標籤：State and Territory Elections、State and Territory Government
-
-
----
-### Couple loses court battle against Victoria's largest gold mine
-
-*2026-12-16 23:46｜Nate Woodall*
-
-A central Victorian couple who claimed noise from the state's largest gold mine had turned their home into a "living hell" have had their case against the company dismissed by the Victorian Supreme Court.
-
-標籤：Mining and Metals Industry、Courts
-
-
----
-### Live: Aussie attack toiling with NZ openers untroubled in Adelaide
-
-*2026-12-16 23:46｜Chris De Silva, Dean Bilton, and Henry Hanson*
-
-Australia's bowlers endure a torrid first session of the second Test in Adelaide, with Black Caps openers Tom Latham and Devon Conway untroubled in making their way to lunch. Follow live.
-
-標籤：Cricket、Sport
-
-
----
-### Australians urged to shop normally amid rise in cyber attacks
-
-*2026-12-16 23:18｜Joshua Boscaini*
-
-The federal government is resisting advising Australians to stockpile food and maintain bank accounts across separate financial institutions as cyber attacks target critical sectors.
-
-標籤：Federal Parliament、Government and Politics
-
-
----
-### Nearly 40pc of defence pharmaceutical spending used on GLP-1 drugs
-
-*2026-12-16 22:28｜Laura Lavelle*
-
-A source familiar with the defence medical system told the ABC about 90 per cent of prescriptions would be for weight loss and conditions associated with obesity.
-
-標籤：Defence Forces、Diet and Nutrition

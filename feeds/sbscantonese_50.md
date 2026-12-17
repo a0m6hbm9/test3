@@ -1,3 +1,19 @@
+### 【港人工程師轉工 18 次】回望崎嶇職場路 深信上天有安排
+
+*2026-12-17 15:09*
+
+從香港移民到墨爾本的退休工程師梁國才 (Danny) ，涉獵八個不同行業、從事過超過 19 份工作，雖然多次無奈要轉工，但他卻深信「上天自有安排」，令他每次待業之際總有出路。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 外賣平台收費陷阱 比直接餐廳買可貴2成
+
+*2026-12-17 14:42*
+
+外賣平台為消費者帶來便利，但可能有收費陷阱。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 11月失業率微跌至4.8% 全職職位減少逾4萬個
 
 *2026-12-17 14:06*
@@ -379,19 +395,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-11 18:30*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### After Bondi: How the tragedy brought out the best of Australia - 【SBS Examines】邦迪恐襲一周年：澳洲社區如何從傷痛中凝聚及展現人性光輝？
-
-*2026-12-11 17:41*
-
-From food relief to trauma-informed support for children — Australia's communities have come together in the year since the Bondi terror attack. - 從提供食物援助，到照顧兒童心理創傷，澳洲各個社區在邦迪恐襲發生後的一年間，攜手同行、守望相助。 #sbsaudiopodcast #sbsexamines - #sbsaudiopodcast #sbscantonese #cantonese #sbsexamines
-
-
----
-### 【境內申請費】畢業生簽證變相加價 港人一家申請費增至逾萬元
-
-*2026-12-11 15:54*
-
-政府上月底宣布，澳洲境內申請特定簽證，包括 485 畢業生簽證，須額外繳付境內申請費。有移民中介指，485 簽證不能境外申請，實質變相加價。有準備申請簽證的港人預料，一家三口申請費將近 1.5 萬元。 #sbsaudiopodcast #sbscantonese #cantonese
