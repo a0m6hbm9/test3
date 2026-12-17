@@ -554,6 +554,8 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=800&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 简讯：李在明19日将在迈阿密与特朗普举行会谈
 
 
@@ -563,6 +565,8 @@ lizhengyun@yna.co.kr
 *2026-12-16 09:47｜边龙珠*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=800&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 快讯：李在明19日将在迈阿密与特朗普举行会谈
 
@@ -678,6 +682,8 @@ zhanglili456@yna.co.kr
 
 韩国安高官魏圣洛：将力推韩美安全磋商获进展
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=800&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 韩联参议长人选：韩美移交战权条件已很成熟
 
 
@@ -697,6 +703,8 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121502190088100_P4.jpg&q=75" alt="当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=800&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -740,6 +748,8 @@ zhanglili456@yna.co.kr
 
 韩美国防部门当地时间7日至8日在华盛顿举行核咨商小组第七次会议，重申实现朝鲜无核化是韩美坚定不移的共同目标。 朝鲜劳动党中央委员会总务部长金与正10日发表谈话 ，对该会议结果表示抗议，并主张朝鲜的拥核地位绝对不可侵犯。 朝鲜外务省11日发表声明 ，谴责韩美重申朝鲜无核化目标。（完）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=800&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 详讯：韩11月同比新增就业9.4万人 失业率2%
@@ -759,6 +769,8 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F11%2FPYH2026111113540001300_P4.jpg&q=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=800&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -802,6 +814,8 @@ KOSPI开盘报4883.31点，较前一交易日下跌126.73点。
 
 KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=800&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 快讯：韩11月同比新增就业9.4万人
@@ -818,6 +832,8 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
 详讯：韩8月同比新增就业18.4万人 失业率2%
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=800&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 股市收盘:KOSDAQ▲6.35
@@ -825,6 +841,8 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 *2026-12-15 15:33｜中文新闻组*
 
 KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=800&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -834,6 +852,8 @@ KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
 
 KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=800&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 15：30外汇汇率:1美元=1344.4韩元
@@ -841,6 +861,8 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 *2026-12-15 15:30｜中文新闻组*
 
 韩元对美元汇率报1344.4，较前一交易日下跌22.1韩元。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=800&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 15：30外汇汇率:1美元=1344.4韩元
 
@@ -908,6 +930,8 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）同中国国家主席习近平（左三）举行会晤。 韩联社/联合采访团（图片严禁转载复制）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=800&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 韩国四大古宫和朝鲜王陵遗址年度访客首破2000万人次
@@ -935,3 +959,5 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（右）向游客赠送纪念品。 韩联社
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=800&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>

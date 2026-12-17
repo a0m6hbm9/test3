@@ -14,38 +14,6 @@ C羅續拚紀錄！ 艾納斯客場踢館費哈「反客為主」
 
 但他的進球秀還沒結束，面對費哈頑強反撲，把比數追到2比3，關鍵時刻C羅又跳出來當英雄！賽事主播說：「Ronaldo又破門了，他個人本場第2顆進球。」在角球混戰中，Ronaldo冷靜觀察找到空間，最後用左腳勁射破網，幫忙艾納斯以4比2鎖定勝局，他生涯的總進球數也改寫為991球，跟史無前例的千球里程碑只剩下個位數，9球的距離！
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/2gxt3hn20to/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yjcB8R5nqVU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/O5godIivKMg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/J4QZD9SohGQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611063098009.jpg"></div>
-
-標籤：足球、C羅、艾納斯、沙烏地阿拉伯足球聯賽、森姆哥斯達
-
-
----
-### 「性商教母」遭立案調查、封號　　周媛重出江湖了！12月實體課親自參與 - 娛樂
-
-*2026-12-17 14:34｜華視新聞網*
-
-「性商教母」遭立案調查、封號 周媛重出江湖了！12月實體課親自參與
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/ea/45/a9/df/ea45a9df4f6c5b2b3b574a6e25813ad6.webp" alt="圖／翻攝微博"></div><p align="center"><em>圖／翻攝微博</em></p>
-
-中國網紅周媛自稱「性商教母」，因「眼神給出去」、「身體形成X字形」等魔性教學在社群爆紅，不過年初時，她名下的「黑白顛覆商學院」遭長沙相關單位立案調查，涉及廣告違規而被重罰，同時被強制停止所有社會活動，並遭到封號和監管。沒十想到，近日傳出周媛和團隊早已重出江湖，還在12月安排10場線下課，其中9場在長沙，甚至周媛還會參與相關課程。
-
-根據中國媒體《界面新聞》報導，周媛和她背後的「黑白顛覆商學苑」儘管經歷立案調查、依法重罰，仍未停止相關業務，而是轉向私域直播、線下課程等方式持續運轉，而原「黑白顛」團隊也早已更名為「向上她學」，客服還稱「改名了，其他的都是一樣的」。
-
-報導指出，4月24日該團隊將「湖南黑白顛生物科技有限公司」更名為「湖南優之源顧問管理有限公司」，同日周媛卸下法定代表人及經理、財務負責人職務，看似與工商層面的切割動作，實際上並未讓周媛與團隊停止業務。關於商品販售，優之源公司關聯的微信小程式中的商品城，已搬遷至另一個設立於2月的小程式，販售包括成人用品在內的上百種商品。
-
-此後於11月，優之源公司關聯小程式新增AI情感諮詢、評估中心、親密演練等功能在「一站式情感陪伴」介面，而該介面會員收費為季卡499元、年卡1299元，另可1元體驗30天會員。客服強調，AI不止能提供情感建議，但要看用戶如何開發，例如想讓AI教人撒嬌，就看用戶怎麼和它聊天，不過客服也說，AI對話內容不會涵蓋在售課程內容。
-
-除此之外，線下課程也在販售，據了解，線上課程除了主打999元的「全維訓練營」，還有老師的「私定課」，定價在588至1288元間。客服更透露，周媛的「獵艷本能媚術大師課」於11月推出，售價699元；宣傳海報還顯示，團隊在12月有10場線下課，其中9場在長沙，且周媛將會參與長沙場課程。
-
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/o6rX1i1is84/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/zSN4Dx3qJy4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
@@ -54,9 +22,9 @@ C羅續拚紀錄！ 艾納斯客場踢館費哈「反客為主」
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/nDVVI2Xulak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/64/a8/91/9c/64a8919c36a83dd75b5389194be40dbd.webp"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611063098009.jpg"></div>
 
-標籤：中國、課程、教學、團隊、網紅、周媛
+標籤：足球、C羅、艾納斯、沙烏地阿拉伯足球聯賽、森姆哥斯達
 
 
 ---
@@ -144,13 +112,13 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 春美歌劇團演員孫凱琳說：「喜歡春美團的風格的就會來看春美團，那如果喜歡明華園他們風格的人也會去看他們。」台上歌仔戲唱的精彩、台下信眾看得入迷，搭配精緻宴王造景，讓這場百年建醮盛典，展現傳統民俗魅力。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/2gxt3hn20to/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/o6rX1i1is84/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yjcB8R5nqVU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/zSN4Dx3qJy4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/O5godIivKMg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/vdPXuO4JQLw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/J4QZD9SohGQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/nDVVI2Xulak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112892.jpg"></div>
 
@@ -336,13 +304,13 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 立院初審通過教師待遇條例 工會籲勿遺忘代理師
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/2gxt3hn20to/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/o6rX1i1is84/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yjcB8R5nqVU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/zSN4Dx3qJy4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/O5godIivKMg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/vdPXuO4JQLw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/J4QZD9SohGQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/nDVVI2Xulak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109625.jpg"></div>
 
@@ -372,13 +340,13 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 南投縣警察局交通隊長張瑞忠說：「同時我們針對這些以上的違停車輛，我們將統一移置到昆陽停車場。」不過民眾可別為了省停車費，就把車違停路邊，警方依法違停可罰900元，違規臨停則是300到600元，一旦遭到拖吊還得多付600元拖吊費，保管費則是汽車一天100元，機車一天50元，警方也強調將加強取締及拖吊，避免違停亂象加劇，與管理單位各自出招，希望加快車位周轉率，紓解合歡山長期以來的交通壅塞問題。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/2gxt3hn20to/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/o6rX1i1is84/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yjcB8R5nqVU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/zSN4Dx3qJy4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/O5godIivKMg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/vdPXuO4JQLw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/J4QZD9SohGQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/nDVVI2Xulak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611063098055.jpg"></div>
 
@@ -418,7 +386,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112886.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112878.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112878.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112879.jpg"></div>
 
@@ -454,9 +422,9 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109236.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112878.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112878.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112877.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112877.jpg"></div>
 
 標籤：雞蛋、價格、限購
 
@@ -572,13 +540,13 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 沈伯洋指出，他會公開告訴大家用途、用多少，並一一列舉給大家，在還沒修法之前，自己就用修法最高標準，告訴大家要怎麼這筆錢用在「善」、對社會有利的事情上。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/2gxt3hn20to/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/o6rX1i1is84/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yjcB8R5nqVU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/zSN4Dx3qJy4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/O5godIivKMg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/vdPXuO4JQLw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/J4QZD9SohGQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/nDVVI2Xulak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1b%2F9c%2F89%2Fd1%2F1b9c89d140c1005f5d149e9b3fef2237.webp&q=75"></div>
 
@@ -610,13 +578,13 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 陸龜價格有高有低，後續的飼養空間，飲食和醫療照護，也都是一筆不小的開銷，業者也提醒飼養前一定要做好功課，不要一時喜歡就帶回家，最後又隨意棄養，讓牠們無家可歸。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/2gxt3hn20to/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/o6rX1i1is84/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yjcB8R5nqVU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/zSN4Dx3qJy4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/O5godIivKMg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/vdPXuO4JQLw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/J4QZD9SohGQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/nDVVI2Xulak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611243104669.jpg&q=75"></div>
 
@@ -668,13 +636,13 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 賴清德籲立院各黨團加快審查進度 儘速通過總預算案
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/2gxt3hn20to/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/o6rX1i1is84/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yjcB8R5nqVU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/zSN4Dx3qJy4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/O5godIivKMg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/vdPXuO4JQLw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/J4QZD9SohGQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/nDVVI2Xulak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112471.jpg&q=75"></div>
 
@@ -724,13 +692,13 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 阿里山林業鐵路串聯嘉義平原、山村聚落與高山森林，承載林業發展歷史、山林景觀及沿線文化記憶。森里號的加入，是百年林鐵邁向新世代的重要里程碑，歡迎國內外遊客搭乘體驗，感受阿里山林鐵嶄新的乘車服務。116年1月1日起最新班次時刻、票價及購票方式等相關資訊，請至林鐵及文資處官網（http://afrch.forest.gov.tw）查詢。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/2gxt3hn20to/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/o6rX1i1is84/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yjcB8R5nqVU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/zSN4Dx3qJy4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/O5godIivKMg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/vdPXuO4JQLw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/J4QZD9SohGQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/nDVVI2Xulak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612103110523.jpg"></div>
 
@@ -773,6 +741,38 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112892.jpg"></div>
 
 標籤：花海、桃園、波斯菊、稻田
+
+
+---
+### 「性商教母」遭立案調查、封號　　周媛重出江湖了！12月實體課親自參與 - 娛樂
+
+*2026-12-17 14:34｜華視新聞網*
+
+「性商教母」遭立案調查、封號 周媛重出江湖了！12月實體課親自參與
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/ea/45/a9/df/ea45a9df4f6c5b2b3b574a6e25813ad6.webp" alt="圖／翻攝微博"></div><p align="center"><em>圖／翻攝微博</em></p>
+
+中國網紅周媛自稱「性商教母」，因「眼神給出去」、「身體形成X字形」等魔性教學在社群爆紅，不過年初時，她名下的「黑白顛覆商學院」遭長沙相關單位立案調查，涉及廣告違規而被重罰，同時被強制停止所有社會活動，並遭到封號和監管。沒十想到，近日傳出周媛和團隊早已重出江湖，還在12月安排10場線下課，其中9場在長沙，甚至周媛還會參與相關課程。
+
+根據中國媒體《界面新聞》報導，周媛和她背後的「黑白顛覆商學苑」儘管經歷立案調查、依法重罰，仍未停止相關業務，而是轉向私域直播、線下課程等方式持續運轉，而原「黑白顛」團隊也早已更名為「向上她學」，客服還稱「改名了，其他的都是一樣的」。
+
+報導指出，4月24日該團隊將「湖南黑白顛生物科技有限公司」更名為「湖南優之源顧問管理有限公司」，同日周媛卸下法定代表人及經理、財務負責人職務，看似與工商層面的切割動作，實際上並未讓周媛與團隊停止業務。關於商品販售，優之源公司關聯的微信小程式中的商品城，已搬遷至另一個設立於2月的小程式，販售包括成人用品在內的上百種商品。
+
+此後於11月，優之源公司關聯小程式新增AI情感諮詢、評估中心、親密演練等功能在「一站式情感陪伴」介面，而該介面會員收費為季卡499元、年卡1299元，另可1元體驗30天會員。客服強調，AI不止能提供情感建議，但要看用戶如何開發，例如想讓AI教人撒嬌，就看用戶怎麼和它聊天，不過客服也說，AI對話內容不會涵蓋在售課程內容。
+
+除此之外，線下課程也在販售，據了解，線上課程除了主打999元的「全維訓練營」，還有老師的「私定課」，定價在588至1288元間。客服更透露，周媛的「獵艷本能媚術大師課」於11月推出，售價699元；宣傳海報還顯示，團隊在12月有10場線下課，其中9場在長沙，且周媛將會參與長沙場課程。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/o6rX1i1is84/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/zSN4Dx3qJy4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/vdPXuO4JQLw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/nDVVI2Xulak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/64/a8/91/9c/64a8919c36a83dd75b5389194be40dbd.webp"></div>
+
+標籤：中國、課程、教學、團隊、網紅、周媛
 
 
 ---
@@ -842,13 +842,13 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 民眾如需前往，應做好防蚊措施，如穿著淺色長袖衣褲、皮膚裸露處塗抹政府機關核可的防蚊藥劑、住在有紗窗、紗門或空調的房舍等。自流行地區返國後，無論是否出現疑似症狀，男性在3個月內及女性在2個月內均應使用保險套，採取安全性行為，或避免性行為，男性之性伴侶若為孕婦，則性行為時應戴保險套或避免性行為至性伴侶分娩。另請落實自主防蚊措施至少3週，暫緩捐血至少1個月。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/2gxt3hn20to/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/o6rX1i1is84/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yjcB8R5nqVU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/zSN4Dx3qJy4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/O5godIivKMg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/vdPXuO4JQLw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/J4QZD9SohGQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/nDVVI2Xulak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/dc/6e/8f/08/dc6e8f0837597ba31592a6665ed4d24e.webp"></div>
 
@@ -902,7 +902,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 <div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/nDVVI2Xulak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112877.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112877.jpg"></div>
 
 正副議長「藍白合」破局？ 陳炳甫：原則以藍人選為主
 
@@ -910,7 +910,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 「大港開唱」房價漲？飯店1晚1.5萬 觀光局將開罰
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112878.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112878.jpg"></div>
 
 手搖飲放9小時「半價賣」驚發酸 業者歉：人員疏失
 
@@ -938,13 +938,13 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/2gxt3hn20to/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/o6rX1i1is84/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/yjcB8R5nqVU/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/zSN4Dx3qJy4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/O5godIivKMg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/vdPXuO4JQLw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/J4QZD9SohGQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/nDVVI2Xulak/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112708.jpg&q=75"></div>
 

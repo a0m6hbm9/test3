@@ -176,6 +176,36 @@
 
 
 ---
+### 金正恩視察軍工企業滿意生產計劃
+
+*2026-12-17 15:30｜澳廣視 TDM（澳門廣播電視）*
+
+朝鮮領袖金正恩視察軍工企業，對企業完成重要武器系統的生產計劃表示滿意。
+
+朝中社報道，金正恩周三在勞動黨中央委員會及軍工部門領導幹部陪同下，視察一間重要軍工企業。金正恩對企業完成重要武器系統的生產計劃及把生產工序的現代化水平提升到創新高度表示滿意。
+
+金正恩要求企業嚴格遵守品質管理，保質批量生產重要產品，同時明確明年要完成的生產計劃。
+
+另一方面，韓國軍方表示，同日下午4時許，發現朝鮮從平安北道一帶向西部海域發射多枚飛行器，包括短程彈道導彈，是朝鮮時隔六天再次發射彈道導彈。
+
+
+---
+### 俄烏再各釋502名戰俘 美特使在場見證
+
+*2026-12-17 15:30｜澳廣視 TDM（澳門廣播電視）*
+
+俄羅斯及烏克蘭連續第二日交換戰俘，再各自釋放502人，美國代表到場監督，俄方表示在本月底前雙方會再各自交換700名戰俘。
+
+俄羅斯及烏克蘭當地周三繼續在白俄羅斯接壤烏克蘭邊境地區展開交換戰俘行動，大批戰俘乘車越過邊境分別返回俄羅斯或烏克蘭，俄烏雙方及白俄的官員，連同有份促成今次行動的美國特使威特科夫及庫什納到現場見證。威特科夫及庫什納形容，今次是美國主導和平努力的一次重大突破。
+
+在第二日交換戰俘中，俄烏雙方再各自釋放502人，連同前一日釋放的1000人，兩日共有逾2000名戰俘獲釋，據報是雙方爆發戰事以來規模最大的交換戰俘行動。俄方預計在本月底前會再與烏克蘭各交換700名戰俘。
+
+美國總統特朗普近日在G20峰會上，質疑烏克蘭總統澤連斯基尋求和平的意願，並指相信俄羅斯總統普京希望達成和平協議結束戰事，有關言論引發歐洲多國領袖不滿。
+
+歐盟隨後臨時邀請澤連斯基出席當地周三在比利時布魯塞爾舉行的歐盟峰會，歐盟重申支持烏克蘭，並提議在明年再向基輔提供450億歐元貸款的財政援助，並宣布計劃透過新制裁加大對俄施壓。
+
+
+---
 ### 澳門與哈薩克互免簽證逗留期限將延至30日
 
 *2026-12-17 14:56｜澳廣視 TDM（澳門廣播電視）*
@@ -400,9 +430,9 @@
 
 *2026-12-17 12:25｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/39c4cf3541f8221e96f76ccb8c97ba59.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F39c4cf3541f8221e96f76ccb8c97ba59.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ced245be5d23e2c5345d6a4dd4c6e600.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fced245be5d23e2c5345d6a4dd4c6e600.jpg&q=75"></div>
 
 (澳門電台消息) 自來水公司執行董事關小冰稱，今年 (2026年)至 11月，全澳的用水量約為 8,600萬立方米，按年微升 0.2%，由於 12月假期較多，將有不少居民外遊，預計今年用水量與去年相若。她指出，建築用水上升約 8%，主要涉及包括輕軌及大潭山隧道的大型工程。而路環再生水站平均每日用水量約為 1,500立方米。
 
@@ -414,7 +444,7 @@
 
 *2026-12-17 12:22｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/78c05740534a391b08deb18ff4c06718.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F78c05740534a391b08deb18ff4c06718.jpg&q=75"></div>
 
 (澳門電台消息) 治安警察局聯同勞工事務局打擊非法工作，上月 (11月)截獲101名懷疑非法工作者，期間巡查建築地盤、私人樓宇、商業場所及工業場所等共 316次。(陳依琳 李芬艷)
 
@@ -424,7 +454,7 @@
 
 *2026-12-17 12:09｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cf64fa0013ad1f192956de4b7869e8eb.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcf64fa0013ad1f192956de4b7869e8eb.jpg&q=75"></div>
 
 (澳門電台消息) 澳洲最大連鎖超市 Woolworths遭網絡攻擊後，行政總裁巴德威爾表示，公司今年內不會恢復網購及送貨服務，由於修復系統需時數星期，期望相關服務可於明年 (2027年) 復活節前恢復，並會仔細檢查所有系統。
 
@@ -482,7 +512,7 @@ Woolworths本月 (12月) 兩度遭黑客攻擊，據報約 1,400萬名澳洲客�
 
 *2026-12-17 11:34｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1a1f5ac4d3100c3b90dd77530c11da3d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a1f5ac4d3100c3b90dd77530c11da3d.jpg&q=75"></div>
 
 (澳門電台消息) 澳洲昆士蘭州 1個小鎮發生槍擊事件，暫無傷亡報告。警方搜捕槍手，並宣布當地進入緊急狀態。
 
@@ -494,9 +524,9 @@ Woolworths本月 (12月) 兩度遭黑客攻擊，據報約 1,400萬名澳洲客�
 
 *2026-12-17 10:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1207b9452c1bf54d3bd6bfce0eaf97a7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1207b9452c1bf54d3bd6bfce0eaf97a7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/480e092fa1c51f541a798f057f522a27.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F480e092fa1c51f541a798f057f522a27.jpg&q=75"></div>
 
 (澳門電台消息) 有粵澳兩地牌客車司機涉嫌偷運 20.1公斤燕窩往內地，被港珠澳大橋海關截獲。
 
@@ -508,13 +538,13 @@ Woolworths本月 (12月) 兩度遭黑客攻擊，據報約 1,400萬名澳洲客�
 
 *2026-12-17 10:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/89088dea52f83a2de1d1713363baeb9d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F89088dea52f83a2de1d1713363baeb9d.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dc73a2c445b7cdca1358ea14bdd378ac.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdc73a2c445b7cdca1358ea14bdd378ac.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6e11d91b1fbbd5d44f8013e58c362ac2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6e11d91b1fbbd5d44f8013e58c362ac2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5f4047a7a9f97b28926ec0d696aa3de7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5f4047a7a9f97b28926ec0d696aa3de7.jpg&q=75"></div>
 
 (澳門電台消息) 社會工作局及法務局聯合推出“婚育同行‧幸福你我”推廣計劃，面向註冊新婚夫婦開展婚育觀宣傳，積極響應國家“十五五”規劃“倡導積極婚育觀”，體現特區政府對新婚家庭的祝賀和關懷。
 
@@ -528,11 +558,11 @@ Woolworths本月 (12月) 兩度遭黑客攻擊，據報約 1,400萬名澳洲客�
 
 *2026-12-17 10:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8c1271e5319cd12dd58369810186dd51.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8c1271e5319cd12dd58369810186dd51.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/898f963d84ccdef05f2ff878cf9ca1c6.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F898f963d84ccdef05f2ff878cf9ca1c6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bd975d65848d1473aadce4c5f8a85f3b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbd975d65848d1473aadce4c5f8a85f3b.jpg&q=75"></div>
 
 (澳門電台消息) 東區-2教育用地 B1地段上蓋工程第 2區公開招標，下月 (2027年1月) 25日截標，翌日開標。
 
@@ -546,7 +576,7 @@ Woolworths本月 (12月) 兩度遭黑客攻擊，據報約 1,400萬名澳洲客�
 
 *2026-12-17 10:29｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8706cbc8e8d38cfddbff39681b216dd3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8706cbc8e8d38cfddbff39681b216dd3.jpg&q=75"></div>
 
 (澳門電台消息) 社會文化司司長柯嵐表示，應對老齡化及少子化，做好 “一老一小”是現階段重點民生工作之一；當中計劃明年 (2027年) 首季推出適老化設備資助計劃，首階段將為獨居雙老資料庫內 75歲或以上長者作家居評估。
 
@@ -580,7 +610,7 @@ Woolworths本月 (12月) 兩度遭黑客攻擊，據報約 1,400萬名澳洲客�
 
 *2026-12-17 09:55｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fac84ed2bb621c5f438529f80ba9b9671.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ac84ed2bb621c5f438529f80ba9b9671.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 歐洲理事會宣布，任命現任國際清算銀行總經理、前西班牙央行行長德科斯，為歐洲央行下一任行長。
 
@@ -741,37 +771,3 @@ Woolworths本月 (12月) 兩度遭黑客攻擊，據報約 1,400萬名澳洲客�
 周三上午十一時二十一分，力箭一號遙十六運載火箭在山東日照附近海域升空，成功將中國移動03星及泰景六號衛星送入預定軌道。而在本月一日，力箭一號遙十七運載火箭亦在廣東陽江附近海域成功發射，兩次任務僅相隔十五日。研製團隊表示，海上發射可根據衛星軌道需求靈活選擇發射地點和方向。今次更是力箭一號首次在海上執行低傾角軌道任務，有助提升火箭運載效率，減少衛星調整軌道所需燃料。目前力箭一號已具備年產三十枚火箭的能力，海上發射保障設備亦採用可重複使用設計，首次發射後僅需三日便完成設備檢查及復原。
 
 另外，兩次發射所處海域環境溫差超過二十攝氏度，研製團隊透過移動式保溫工房以及優化火箭飛行控制方案，應對北方海域的低溫及強風，為未來常態化海上發射奠定基礎。
-
-
----
-### 12月31日澳門及氹仔除夕倒數活動迎新年
-
-*2026-12-16 23:01｜澳廣視 TDM（澳門廣播電視）*
-
-澳門和氹仔除夕倒數活動，12月31日晚上分別在西灣湖廣場及氹仔龍環葡韻舉行。
-
-由文化體育局及六間休閒企業合辦的澳門除夕倒數演唱會，12月31日晚上10時在西灣湖廣場舉行，演唱會邀請內地、香港及本澳歌手和樂隊演出。
-
-而氹仔除夕倒數晚會，同日晚上9時至翌日凌晨零時15分在龍環葡韻舉行，活動以多元文化共融為主軸，除了歌手獻唱及藝團表演，當晚8時30分至11時30分設有居澳社群文化攤位。
-
-演唱會禁止攜帶大型體積物品、玻璃瓶、易燃物品等進場。當晚將實施多項封路及交通管制措施。
-
-
----
-### 團體倡完善長者醫療及心理健康機制
-
-*2026-12-16 23:01｜澳廣視 TDM（澳門廣播電視）*
-
-有調查發現，受訪的有情緒困擾長者較少主動求助，發起調查的團體建議當局建立心理健康早期識別、分層轉介等工作。
-
-目前特區政府有為本澳長者提供免費公營醫療及保健，長者認為成效如何？
-
-蘇女士：“有時去看急診的時候時間太長，可不可以改善一下，輪候時間不要太長？（試過最長等多久？）等三個小時多。”
-
-曾女士：“（會不會用手機掛號？）我們不懂使用，有急事都自己來，自己去排隊排幾個小時。沒有嘗試用過，經常怕用錯。”
-
-經濟民生聯盟年初展開長者未來醫療服務需求調查，收回有效問卷510份。調查發現，逾八成受訪者反映資源緊張及輪候時間長，亦有三成受訪者有心理與社會支援需要，但較少主動為情緒困擾求助。
-
-經濟民生聯盟副監事長陳智佳：“現在長者普遍認為，或者是照顧者都有一定的心理壓力，承受都比較大，但他們未必會主動去求助。他們可能會直白一點，認為需要去打預防針，或者是做一些體檢，是他們較需要的項目，反而會衍生到一些可能隱性的心理問題的狀況。”
-
-團體建議建立心理健康“早期識別、分層轉介、確認接收”機制，銜接既有團體、成人保健、衛生中心心理服務及心晴熱線，完善長者心理健康機制。

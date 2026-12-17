@@ -128,6 +128,22 @@
 
 
 ---
+### 越南向巴拿马提供5万美元紧急人道主义援助
+
+*2026-12-17 11:32｜更新：2026-12-17 14:13｜Vietnam+ (VietnamPlus)*
+
+越南向巴拿马提供5万美元紧急人道主义援助
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oaySYiizFfEaidIczuURl3la0L1RO1fpxW9akzGdw5PSa9flYgXgf1STHO9Uf3w3KTbITqmKXExxKpeEuwW793q2BLriIPdxEJclyL1nF3GVYApUgpb2J9xUvzlnmgbVxmmqFTg-lKJQx-96TbX5DNzRcO3Xzx_khJSDHeDyPLTl3aJb8Dab782lykS7OfxL/vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-tham-du-hoi-nghi-thuong-dinh-g20-nam-2026-9220362.jpg.avif?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林和美国总统唐纳德·特朗普以及出席二十国集团（G20）领导人峰会的代表团团长合影。图自越通社"></div><p align="center"><em>越共中央总书记、国家主席苏林和美国总统唐纳德·特朗普以及出席二十国集团（G20）领导人峰会的代表团团长合影。图自越通社</em></p>
+
+苏林总书记、国家主席访美之行：提升越南地位 拓展新纪元发展空间
+
+越共中央总书记、国家主席苏林率领越南高级代表团于12月12日至15日对美国进行工作访问并出席2026年二十国集团（G20）领导人峰会取得圆满成功，留下诸多具有深远意义的印记，生动体现了新发展阶段越南党独立、自主、自强、多边化、多样化以及主动、积极、全面、深入、高效融入国际社会的外交路线。
+
+標籤：越南、巴拿马、人道主义援助、地震、灾后重建、国际合作
+
+
+---
 ### 柬埔寨与美国举行第五次公私对话
 
 *2026-12-17 11:32｜更新：2026-12-17 11:35｜Vietnam+ (VietnamPlus)*
@@ -168,23 +184,11 @@
 
 *2026-12-17 10:51｜更新：2026-12-17 11:20｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JmJbRV057cmBBzwiix-v9eWuXPWfyUF4YACt5WwA-jOzY0xHvfpT6EPE0NrXekLUwrKoAVn6pczJuzNVeC0osdkmtApFTZqpE8KeRM25BH03AmA2L_lj6-uzkHPLynmmtE/vnanet_potal-trien-khai-chuoi-cung-ung-ca-phe-khong-gay-mat-rung-tai-lam-dong-9224408.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JmJbRV057cmBBzwiix-v9eWuXPWfyUF4YACt5WwA-jOzY0xHvfpT6EPE0NrXekLUwrKoAVn6pczJuzNVeC0osdkmtApFTZqpE8KeRM25BH03AmA2L_lj6-uzkHPLynmmtE%2Fvnanet_potal-trien-khai-chuoi-cung-ung-ca-phe-khong-gay-mat-rung-tai-lam-dong-9224408.jpg.webp&q=75"></div>
 
 越通社林同省——12月16日，世界宣明会驻越南办事处在林同省启动“推动无毁林咖啡供应链”项目（DF Coffee）。该项目将于即日起至2029年在建德、广信和仁基三个乡实施。 目前，越南是全球第二大咖啡出口国，也是欧盟市场第二大咖啡供应国。仅2025年，越南咖啡出口量近160万吨，出口总额约89亿美元，其中，欧盟是最大市场。 然而，越南咖啡产业当前正面临诸多挑战，包括扩大种植面积的压力导致天然林面积缩减、气候变化对农业生产的影响日益加剧，欧盟《零毁林法案》（EUDR）对整个供应链的溯源、透明度和责任履行提出的新要求。这既是挑战，也是越南咖啡产业实现可持续发展转型、提升在国际市场上竞争力的契机。 世界宣明会驻越南办事处首席代表多塞巴·图阿·西奈（Doseba Tua Sinay）表示，DF Coffee项目致力于构建“零毁林”、适应气候变化并促进性别平等的咖啡供应链，同时助力林同省实现可持续发展目标。该项目总预算为80万欧元，实施周期为3年，从2026年持续至2029年10月，直接惠及约1685人，并间接惠及约5000人。 DF Coffee项目将提高各方对零毁林规定的认识和合规能力，支持发展“零毁林”咖啡行动计划，推广适应气候变化的智慧咖啡种植模式，构建溯源体系并加强市场对接，以满足欧盟尽职调查要求，与出口企业相连接等。 林同省农业与环境厅副厅长武廷强指出，对林同省而言，保护森林就是保护咖啡产区的水源。只有当民众能够在现有耕地面积上提高收入，当企业与原料产区建立长期关系，与当地民众携手护林时，林同省咖啡产业才能拥有坚实的发展基础。 DF Coffee项目预期取得多项重要成果，包括：按照保护和可持续利用模式对2000公顷咖啡种植园进行管理；85%接受培训的农户至少应用一项新生产技术；建立15个由妇女担任领导角色的约450户家庭生产小组；600户家庭通过数字储蓄小组获得金融服务；400名农民在咖啡生产中使用数字工具；225个供应链参与主体具备按欧盟《零毁林法案》要求编制尽职调查报告的能力；合作社与出口企业之间签署至少2项商业合作协议等。 多塞巴·图阿·西奈强调，世界宣明会坚信健康的生态系统是民众实现经济可持续发展的基础；而当生计得到改善时，他们将能够积极参与自然资源保护活动。他相信，DF Coffee项目将成为发展“零毁林”咖啡供应链的示范模式，为实现气候、生物多样性、性别平等及地方经济发展目标作出积极贡献。（完）
 
 標籤：“零毁林”咖啡供应链项目、DF Coffee、世界宣明会、咖啡、可持续发展、环保、零毁林、绿色转型、Biến đổi khí hậu、BĐKH
-
-
----
-### 发挥侨胞资源优势 促进越德工业合作与供应链发展
-
-*2026-12-17 11:09｜更新：2026-12-17 11:20｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ji6Eo-sl-Dk3K67hpESNNjDOEozg9Tbi6zdkZuDFjhF-QEAKsvwsOBx84cgr0T86psm47byWzffWHD8_lWaxs4BLFi4DbSxaPTBQNwlRoCaoV3cXuiGxyb5DI0yifm50o/vnanet_potal-ninh-binh-san-xuat-cong-nghiep-vuot-kho-giu-vung-da-tang-truong-8688131.jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-越通社河内——12月16日，由越南工贸部联合越南驻德国大使馆和旅德越南人联合会主办的“推动越德工业合作与供应链发展的桥梁”旅德越南企业家座谈会在柏林举行。座谈会重点就如何将旅德越南企业界、专家与国内合作伙伴对接，拓展两国经贸合作机遇进行交流。 越南工贸部国外市场发展与多边贸易司副司长阮红阳，越南驻德国大使馆公使衔参赞、副大使邓黄灵以及旅德越南各机构、社团、企业、企业家和知识分子代表出席活动。 越南驻德国大使馆公使衔参赞、副大使邓黄灵在开幕致辞中表示，旅德越南人社群日益发展壮大，不仅数量不断增加，经营能力和专业水平也在持续提升。除了熟悉德国市场和营商环境的企业家队伍外，社群中还汇聚了大批就职于德国企业、研究院所和高校的专家、科学家、工程师和知识分子。这是一支潜力巨大的资源，能够为国内经济发展作出贡献，并推动两国贸易与投资合作。 座谈会上，越南工贸部国外市场发展与多边贸易司副司长阮红阳介绍了越南经济形势以及政府和工贸部旨在为连接、动员海外越南人资源服务国家经济发展所展开的相关计划。 与会代表分享了与德国伙伴开展业务与合作的实践经验，内容涵盖亚洲商品分销、推动越南产品进入德国零售体系以及科技创新、工业合作和培训等领域的对接。 旅德越南创新网络代表朱芳女士透露，该网络目前拥有59名核心成员和200多名支持成员，汇聚了医疗、人工智能、机械制造、汽车工业、能源、生物、金融和教育等领域的教授、博士、科学家和专家。她建议在越南试点推行德国“双元制”职业教育模式，优先聚焦机械、机械制造、电子电气、自动化、汽车工业和能源等急需技术工人的行业。 通过讨论，工业、贸易、科技、培训和供应链发展等领域的合作需求得到进一步明确。与会代表认为，需要保持管理机构、企业和旅德越南人组织之间的经常性交流，明确合作需求和协调对接机制，以继续制定契合两国企业实际需求的具体合作项目。（完）
-
-標籤：侨胞资源、越德工业合作、供应链、越南工贸部、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 
 ---
@@ -292,11 +296,23 @@ ART协定的一项重要期待，是吸引更多高质量投资，尤其是流�
 
 
 ---
+### 发挥侨胞资源优势 促进越德工业合作与供应链发展
+
+*2026-12-17 11:09｜更新：2026-12-17 11:20｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ji6Eo-sl-Dk3K67hpESNNjDOEozg9Tbi6zdkZuDFjhF-QEAKsvwsOBx84cgr0T86psm47byWzffWHD8_lWaxs4BLFi4DbSxaPTBQNwlRoCaoV3cXuiGxyb5DI0yifm50o/vnanet_potal-ninh-binh-san-xuat-cong-nghiep-vuot-kho-giu-vung-da-tang-truong-8688131.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+越通社河内——12月16日，由越南工贸部联合越南驻德国大使馆和旅德越南人联合会主办的“推动越德工业合作与供应链发展的桥梁”旅德越南企业家座谈会在柏林举行。座谈会重点就如何将旅德越南企业界、专家与国内合作伙伴对接，拓展两国经贸合作机遇进行交流。 越南工贸部国外市场发展与多边贸易司副司长阮红阳，越南驻德国大使馆公使衔参赞、副大使邓黄灵以及旅德越南各机构、社团、企业、企业家和知识分子代表出席活动。 越南驻德国大使馆公使衔参赞、副大使邓黄灵在开幕致辞中表示，旅德越南人社群日益发展壮大，不仅数量不断增加，经营能力和专业水平也在持续提升。除了熟悉德国市场和营商环境的企业家队伍外，社群中还汇聚了大批就职于德国企业、研究院所和高校的专家、科学家、工程师和知识分子。这是一支潜力巨大的资源，能够为国内经济发展作出贡献，并推动两国贸易与投资合作。 座谈会上，越南工贸部国外市场发展与多边贸易司副司长阮红阳介绍了越南经济形势以及政府和工贸部旨在为连接、动员海外越南人资源服务国家经济发展所展开的相关计划。 与会代表分享了与德国伙伴开展业务与合作的实践经验，内容涵盖亚洲商品分销、推动越南产品进入德国零售体系以及科技创新、工业合作和培训等领域的对接。 旅德越南创新网络代表朱芳女士透露，该网络目前拥有59名核心成员和200多名支持成员，汇聚了医疗、人工智能、机械制造、汽车工业、能源、生物、金融和教育等领域的教授、博士、科学家和专家。她建议在越南试点推行德国“双元制”职业教育模式，优先聚焦机械、机械制造、电子电气、自动化、汽车工业和能源等急需技术工人的行业。 通过讨论，工业、贸易、科技、培训和供应链发展等领域的合作需求得到进一步明确。与会代表认为，需要保持管理机构、企业和旅德越南人组织之间的经常性交流，明确合作需求和协调对接机制，以继续制定契合两国企业实际需求的具体合作项目。（完）
+
+標籤：侨胞资源、越德工业合作、供应链、越南工贸部、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
 ### 越印建交55周年：迈向增强型全面战略伙伴关系
 
 *2026-12-17 10:37｜更新：2026-12-17 11:09｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ji6Eo-sl-Dk3K67hpESNNjOAkNTVlCSD1exglgOsJfOTx4BrueqTNystTesXxniXLcz6QDV3VNTSkfSHrwnOilVDW_kYiGxEsd9XdMWXr7zzWKa9Z6Cv3MCQQMn43L85w%2Fvnanet_potal-hoi-thao-quoc-te-huong-toi-55-nam-quan-he-viet-nam-an-do-9225202.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ji6Eo-sl-Dk3K67hpESNNjOAkNTVlCSD1exglgOsJfOTx4BrueqTNystTesXxniXLcz6QDV3VNTSkfSHrwnOilVDW_kYiGxEsd9XdMWXr7zzWKa9Z6Cv3MCQQMn43L85w/vnanet_potal-hoi-thao-quoc-te-huong-toi-55-nam-quan-he-viet-nam-an-do-9225202.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——值此越印建交55周年（1972—2027年）即将到来之际，12月16日，越南研究中心与印度基金会（India Foundation）联合举办了题为“越印关系：迈向增强型全面战略伙伴关系”的国际研讨会。 印度人民党（BJP）全国副主席拉姆·马达夫博士、越南驻印度大使郑明孟、印度基金会代表索努·特里维迪博士、德里大学高级教授雷卡·萨克塞纳以及双方多名学者和演讲嘉宾出席了活动。 索努·特里维迪博士在开幕致辞中表示，印度将越南视为“东向行动政策”中的重要因素，以及“共同全面推进跨地区安全与增长”(MAHASAGAR) 的愿景中的关键伙伴。越南也加入了印度的“印度洋-太平洋倡议”（IPOI）。此外，两国同处全球经济增长最快的经济体行列，正致力于深度融入区域和全球价值链。 她认为，越共中央总书记、国家主席苏林于今年5月访印期间两国将关系提升为增强型全面战略伙伴关系，体现了这两个“全球南方”重要发声国家之间深度的战略契合，两国正朝着成为发达国家的目标迈进。 郑明孟大使在作主旨发言时明确指出，两国关系建立在政治互信和目标互补的基础之上，正朝着“将战略互信转化为战略联通”和“将传统友谊转化为务实高效的伙伴关系”的方向推进。 郑明孟提出了6个优先合作领域，包括：保持经常性高层接触；推动经贸关系迈上新台阶；将科技与创新打造成双边关系新动力；深化防务与安全合作；加强面向自由、开放、包容、以规则为基础的印太地区合作；夯实人文和社会基础。 与会代表重点围绕5个议题展开讨论，包括：防务与海上安全；贸易与供应链韧性；战略矿产与新兴技术；小多边机制与多边合作；文化纽带与人文交流。 拉姆·马达夫博士在总结发言中重申，印度将越南视为“东向行动政策”的支柱之一，并希望通过这一关系同东盟各国开展合作，以维护印太地区的和平、稳定、自由与包容。 他认为，双边合作空间依然巨大，正通过贸易、防务、关键矿产、电子产品和旅游等领域不断拓展。他预计2027年将是两国的重要里程碑之年，并表示希望印越不仅加强高层交往，还进一步推动企业间合作以及民间交往。（完）
 
@@ -308,7 +324,7 @@ ART协定的一项重要期待，是吸引更多高质量投资，尤其是流�
 
 *2026-12-17 09:40｜更新：2026-12-17 10:21｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ji6Eo-sl-Dk3K67hpESNNjo3uH3_-NSWkv2gV5cwzZWNu6CtC3s3LiNlvSEHjrKLVuTxNZp2t1V5hw_8cdsbkRQ_vEK941qOaOCdMaB61TXVEijtVRbifpufnu1v7nq3E/vnanet_potal-nganh-nong-nghiep-va-moi-truong-tong-ket-cong-tac-nam-2026-9224257.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ji6Eo-sl-Dk3K67hpESNNjo3uH3_-NSWkv2gV5cwzZWNu6CtC3s3LiNlvSEHjrKLVuTxNZp2t1V5hw_8cdsbkRQ_vEK941qOaOCdMaB61TXVEijtVRbifpufnu1v7nq3E%2Fvnanet_potal-nganh-nong-nghiep-va-moi-truong-tong-ket-cong-tac-nam-2026-9224257.jpg.webp&q=75"></div>
 
 越通社河内——推动数字化绿色化协同转型发展正为实现农业朝着现代化、可持续方向发展开辟新路径。 据宁平省南强农业生产与服务合作社，该单位将绿色生产确立为长期方向。在经济作物种植基地，该合作社协同农民执行越南良好农业规范（VietGAP）流程，至今已有七种果蔬产品获评四星级“一乡一品”（OCOP）标准。自2026年起，合作社拓展至优质低排放水稻种植模式，并应用多项先进耕作技术，有助于节约成本、劳动力，并促进温室气体减排。 经济专家指出，减少投入品、节约用水或控制排放是必要的改变，但仍不足以为农产品创造长期价值。从生产、采收、初加工到销售等各个环节更加紧密地衔接起来。 除绿色转型外，数字化转型正开辟新的市场拓展渠道，农业产品在Shopee、Facebook、Zalo等电商平台及社交媒体上展示和销售。然而，要扩大市场尤其是出口市场，线上销售需与数据管理和产品溯源同步推进。 在地方层面，宁平省正集中支持合作社获取基础设施、机械设备和技术投资政策，提升农民数字技能，同时注重将生产与加工、保鲜和销售相结合，特别是通过深加工提高农产品附加值。 在管理层面，植物种植与保护局正与各地方支持农民和合作社管理种植区代码、包装设施、产品溯源以及发展价值链生产。农业与环境部已就代码发放、使用和管理作出指导，并将监管方式从事前审批转向事后监管。 与主管机构一道，越南农民协会着力组建数字农民小组，指导技术使用技能，协助农产品上线电商平台，并组建社区监督小组，对化肥和农药使用情况进行监督。 在各级部门的积极参与以及生产者的主动举措下，农业数字化转型正逐步落地，从生产技术应用、数据管理到农产品推广销售。 未来，支持政策需更加紧贴实际需求，注重实用性和实效性，助力生产者逐步掌握技术，提升生产经营组织能力并拓展市场。
 
@@ -322,7 +338,7 @@ ART协定的一项重要期待，是吸引更多高质量投资，尤其是流�
 
 *2026-12-17 10:12｜更新：2026-12-17 10:21｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JmJbRV057cmBBzwiix-v9eWCBIJX0bBAcZuS6J5TZr_MK071A6DwBknwju4uyq1DaTYARZ53tpZH5DBVtlFJgfjKlEWcImZD7q5SUVBEOk9jt1cU-xBUhzdNbtEdpTcsvm24Q1aTO573a5DX38q2gYS6bmaKbnfqP5kFaygJk2RQA/vnanet_potal-an-giang-du-an-mo-rong-cang-hang-khong-quoc-te-phu-quoc-vao-giai-doan-tang-toc-hoan-thien-9124824.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JmJbRV057cmBBzwiix-v9eWCBIJX0bBAcZuS6J5TZr_MK071A6DwBknwju4uyq1DaTYARZ53tpZH5DBVtlFJgfjKlEWcImZD7q5SUVBEOk9jt1cU-xBUhzdNbtEdpTcsvm24Q1aTO573a5DX38q2gYS6bmaKbnfqP5kFaygJk2RQA%2Fvnanet_potal-an-giang-du-an-mo-rong-cang-hang-khong-quoc-te-phu-quoc-vao-giai-doan-tang-toc-hoan-thien-9124824.jpg.webp&q=75"></div>
 
 越通社安江省——移交太阳集团（Sun Group）管理与运营不到一年，富国国际机场旅客吞吐量已创历史新高，突破760万人次，较2025年全年增长28%。 在旅客量持续快速增长的背景下，富国国际机场仍保持运营通畅，同时加快现有基础设施升级改造和大型扩建项目施工进度，为迎接2027年亚太经合组织（APEC）领导人会议周做准备。 据富国国际机场的统计，2026年1月1日至12月15日，该机场旅客吞吐量超过760万人次，同比增长38%。其中，国际旅客超过330万人次，占旅客吞吐量的43%以上。 为解决客流量增长带来的压力，太阳集团投入约5000亿越盾（约合人民币1.28亿元），对T1航站楼进行改造升级。 各项改造工程于2026年11月25日正式投入使用。11月26日，扩建后的1D机坪也正式投入运营，新增5个C类飞机停机位。 此前，长3300米、宽45米、符合国际民用航空组织（ICAO）4E级标准的2号跑道经过8个月的施工，已建成并投入使用，迎来太阳富国航空的首个商业航班。 在保障机场正常运营的同时，富国国际机场正加快推进服务2027年APEC会议的扩建项目进度。截至2026年11月22日，贵宾航站楼已完成99.85%的工程量，T2航站楼一期工程已完成84.45%的工程量，预计于2027年3月31日全面完工。 扩建工程完成后，富国国际机场初期年旅客吞吐量提升至2000万至2400万人次，未来力争达到5000万人次，满足2027年APEC会议的服务保障需求，并为富国旅游、商业和国际经贸往来拓展长期增长空间，巩固其作为现代、独立的国际航空门户和本地区旅游经济中心的地位。（完）
 
@@ -336,7 +352,7 @@ ART协定的一项重要期待，是吸引更多高质量投资，尤其是流�
 
 越通社河内——面向越南将于2027年主办亚太经合组织（APEC）领导人会议这一盛事，中国澳门特别行政区工商界及各贸易促进协会正积极拓展对接渠道，寻求与越南市场在投资及文化旅游领域的交流合作机遇。 接受越通社驻香港、澳门记者采访时，澳门-越南（亚太）旅游商务交流促进会会长、澳门中国-欧洲经贸交流协会会长兼马来西亚-澳门商会创始人赵文豪（Raymond Chio）表示，越南将担任2027年亚太经合组织（APEC）东道主，岘港、胡志明市、河内和富国岛等重点举办地正对区域工商界产生强大吸引力。 赵文豪高度评价越南的发展速度以及稳定安全的社会环境，并认为越南与澳门在旅游领域中具有高度互补优势，为双边合作开辟了广阔空间。 据赵文豪介绍，澳门是国际知名的休闲度假及会展（MICE）中心，而越南则拥有得天独厚的自然风光、优美的海岸线以及全年舒适的气候，对国际游客尤其是东北亚地区游客极具吸引力。 今后，该协会计划组织多个企业考察团赴河内、胡志明市、岘港和北宁等地进行实地调研，旨在拓展旅游、活动举办及住宿基础设施投资等领域的合作。 特别是，该协会将大力推广“一程多站”旅游模式，引导中国内地及国际游客经由澳门前往越南旅游。 另一方面，凭借每年约4000万人次的客流量，澳门是向国际市场推广越南商品与品牌的理想“门户”。目前，赵文豪已直接将越南腰果、咖啡、猫屎咖啡及天然果干等产品进口至澳门市场。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5tmhw_a9gGo7sw9tWR7dlmvpbUQmIZ3-wVdsbsF2_mDz4Qsf2I4ztBEfcQoHgr_I-LcxJfmpkXUWbzLoHkXju4Nn3y4T-VDOra9HLD5fXuFyvR27GMLaWNo7lD5XyNXxOVYUbJoc5Pq_iErNSGYqGFO6w7oKiEfmOEdd5JJFVXwS5d2iW_A2m-_NpcpEuzn8Sw/vnanet_potal-apec-2027-doanh-nghiep-macau-trung-quoc-ky-vong-mo-rong-hop-tac-kinh-te-du-lich-voi-viet-nam-9224362-1.jpg.avif?w=1200&ssl=1&quality=75" alt="vnanet_potal-apec-2027-doanh-nghiep-macau-trung-quoc-ky-vong-mo-rong-hop-tac-kinh-te-du-lich-voi-viet-nam-9224362-1.jpg"></div><p align="center"><em>vnanet_potal-apec-2027-doanh-nghiep-macau-trung-quoc-ky-vong-mo-rong-hop-tac-kinh-te-du-lich-voi-viet-nam-9224362-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5tmhw_a9gGo7sw9tWR7dlmvpbUQmIZ3-wVdsbsF2_mDz4Qsf2I4ztBEfcQoHgr_I-LcxJfmpkXUWbzLoHkXju4Nn3y4T-VDOra9HLD5fXuFyvR27GMLaWNo7lD5XyNXxOVYUbJoc5Pq_iErNSGYqGFO6w7oKiEfmOEdd5JJFVXwS5d2iW_A2m-_NpcpEuzn8Sw%2Fvnanet_potal-apec-2027-doanh-nghiep-macau-trung-quoc-ky-vong-mo-rong-hop-tac-kinh-te-du-lich-voi-viet-nam-9224362-1.jpg.avif&q=75" alt="vnanet_potal-apec-2027-doanh-nghiep-macau-trung-quoc-ky-vong-mo-rong-hop-tac-kinh-te-du-lich-voi-viet-nam-9224362-1.jpg"></div><p align="center"><em>vnanet_potal-apec-2027-doanh-nghiep-macau-trung-quoc-ky-vong-mo-rong-hop-tac-kinh-te-du-lich-voi-viet-nam-9224362-1.jpg</em></p>
 
 澳门越南人协会主席杨忠德。图自越通社
 
@@ -352,7 +368,7 @@ ART协定的一项重要期待，是吸引更多高质量投资，尤其是流�
 
 越通社河内——越共中央书记处书记、国家副主席武氏映春12月16日下午代表越南国家和人民，出席在泰国首都曼谷皇家田广场（Sanam Luang）隆重举行的泰国已故王太后诗丽吉火化大典。 越通社驻曼谷记者报道，泰国已故王太后诗丽吉火化大典是一项具有特别重要意义的国家级仪式，严格遵循泰国传统王室礼仪举行，旨在缅怀并铭记已故王太后为泰国国家和人民作出的卓越贡献。 泰国已故王太后诗丽吉火化大典由泰国国王玛哈·哇集拉隆功亲自驾临主持，素提达王后、泰国王室成员、总理阿努廷·参威拉军（Anutin Charnvirakul）以及政府、国会成员和泰国立法、司法机关众多主要领导人出席。来自泰国各地的大批民众也汇聚皇家田广场，瞻仰火化大典。15个国家高级代表出席了仪式。 泰国已故王太后诗丽吉是现任泰国国王的母亲，曾作为泰王普密蓬·阿杜德（拉玛九世）的王后长达60余年，被泰国人民尊称为“国母”。她于1950年4月28日受封为王后，在普密蓬·阿杜德国王驾崩后，自2016年10月起成为王太后，并于2025年10月24日逝世，享年93岁。 越南国家副主席武氏映春出席此次活动，体现了越南国家和人民对已故王太后诗丽吉逝世向泰国王室和人民致以的诚挚慰问；同时彰显了越南对越泰友好及多领域合作关系的高度重视。 与泰国政府代表交流时，武氏映春向泰国国王、王室、政府和人民表示深切哀悼；希望泰国王室、政府和人民早日克服这一巨大损失，继续团结一心，将泰王国建设得日益繁荣、昌盛与幸福。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5tmhw_a9gGo7sw9tWR7dlmsuc9NY8z4W8kwnLPBUuCSKbjMSf0nG545vrtLx3BoNQzacl1QtbzENTsyzz_sUFGy53Mhw1LX-qN28WSoYM6uNPqzESgBre4RwhtDw4gL4ypiBnsm1p0bGhQtUGyuw3VYj0TJIv8vmWA2z1HlYTwQ9QnaehN9CZr5BgkPTyGZZwQ/vnanet_potal-pho-chu-tich-nuoc-vo-thi-anh-xuan-tham-dai-su-quan-va-gap-go-cong-dong-nguoi-viet-nam-tai-thai-lan-9224404.jpg.avif?w=1200&ssl=1&quality=75" alt="vnanet_potal-pho-chu-tich-nuoc-vo-thi-anh-xuan-tham-dai-su-quan-va-gap-go-cong-dong-nguoi-viet-nam-tai-thai-lan-9224404.jpg"></div><p align="center"><em>vnanet_potal-pho-chu-tich-nuoc-vo-thi-anh-xuan-tham-dai-su-quan-va-gap-go-cong-dong-nguoi-viet-nam-tai-thai-lan-9224404.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5tmhw_a9gGo7sw9tWR7dlmsuc9NY8z4W8kwnLPBUuCSKbjMSf0nG545vrtLx3BoNQzacl1QtbzENTsyzz_sUFGy53Mhw1LX-qN28WSoYM6uNPqzESgBre4RwhtDw4gL4ypiBnsm1p0bGhQtUGyuw3VYj0TJIv8vmWA2z1HlYTwQ9QnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_potal-pho-chu-tich-nuoc-vo-thi-anh-xuan-tham-dai-su-quan-va-gap-go-cong-dong-nguoi-viet-nam-tai-thai-lan-9224404.jpg.avif&q=75" alt="vnanet_potal-pho-chu-tich-nuoc-vo-thi-anh-xuan-tham-dai-su-quan-va-gap-go-cong-dong-nguoi-viet-nam-tai-thai-lan-9224404.jpg"></div><p align="center"><em>vnanet_potal-pho-chu-tich-nuoc-vo-thi-anh-xuan-tham-dai-su-quan-va-gap-go-cong-dong-nguoi-viet-nam-tai-thai-lan-9224404.jpg</em></p>
 
 国家副主席武氏映春走访越南驻泰国大使馆。图自越通社
 
@@ -368,7 +384,7 @@ ART协定的一项重要期待，是吸引更多高质量投资，尤其是流�
 
 越通社早安咖啡为您梳理昨晚今晨主要资讯，几分钟了解天下事！
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5oXEEQYQf3wV3eOX2sYxzJbW8S1JLwNyy_-nip7MST-GPcacFml0JNN4vU4NgbyCEA/vnanet_mc3b4i-trc6b0e1bb9dng.jpg.avif?w=1200&ssl=1&quality=75" alt="vnanet_mc3b4i-trc6b0e1bb9dng.jpg"></div><p align="center"><em>vnanet_mc3b4i-trc6b0e1bb9dng.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5oXEEQYQf3wV3eOX2sYxzJbW8S1JLwNyy_-nip7MST-GPcacFml0JNN4vU4NgbyCEA%2Fvnanet_mc3b4i-trc6b0e1bb9dng.jpg.avif&q=75" alt="vnanet_mc3b4i-trc6b0e1bb9dng.jpg"></div><p align="center"><em>vnanet_mc3b4i-trc6b0e1bb9dng.jpg</em></p>
 
 越南政府总理黎明兴发表讲话。图自越通社
 
@@ -382,7 +398,7 @@ ART协定的一项重要期待，是吸引更多高质量投资，尤其是流�
 
 ·2026年《禁止生物武器公约》（BWC）缔约国会议于12月14日至16日在瑞士日内瓦举行。越南常驻联合国、世界贸易组织（WTO）及日内瓦其他国际组织代表团团长梅潘勇大使率团与会。 阅读全文
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5oXEEQYQf3wV3eOX2sYxzJZ6iLXsXfGG7wAIMlDUjifZogKzXAFL07swP82VcRV-T44WxtQTRxash51AV_ASLP01pdl_zguiO9StgZCOIkJ_r7FZHq18cZ6ir0x1mD5Rlo-by8arWrnCLGaOOlH1VFw/vnanet_potal-viet-nam-gan-thuc-thi-cong-uoc-cam-vu-khi-sinh-hoc-voi-hop-tac-phat-trien-9225032.jpg.avif?w=1200&ssl=1&quality=75" alt="vnanet_potal-viet-nam-gan-thuc-thi-cong-uoc-cam-vu-khi-sinh-hoc-voi-hop-tac-phat-trien-9225032.jpg"></div><p align="center"><em>vnanet_potal-viet-nam-gan-thuc-thi-cong-uoc-cam-vu-khi-sinh-hoc-voi-hop-tac-phat-trien-9225032.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5oXEEQYQf3wV3eOX2sYxzJZ6iLXsXfGG7wAIMlDUjifZogKzXAFL07swP82VcRV-T44WxtQTRxash51AV_ASLP01pdl_zguiO9StgZCOIkJ_r7FZHq18cZ6ir0x1mD5Rlo-by8arWrnCLGaOOlH1VFw%2Fvnanet_potal-viet-nam-gan-thuc-thi-cong-uoc-cam-vu-khi-sinh-hoc-voi-hop-tac-phat-trien-9225032.jpg.avif&q=75" alt="vnanet_potal-viet-nam-gan-thuc-thi-cong-uoc-cam-vu-khi-sinh-hoc-voi-hop-tac-phat-trien-9225032.jpg"></div><p align="center"><em>vnanet_potal-viet-nam-gan-thuc-thi-cong-uoc-cam-vu-khi-sinh-hoc-voi-hop-tac-phat-trien-9225032.jpg</em></p>
 
 越南常驻联合国、世界贸易组织（WTO）及日内瓦其他国际组织代表团团长梅潘勇大使率团出席2026年《禁止生物武器公约》（BWC）缔约国会议。图自越通社
 
@@ -394,7 +410,7 @@ ART协定的一项重要期待，是吸引更多高质量投资，尤其是流�
 
 ·12月16日晚，越南新闻工作者协会在河内同中华全国新闻工作者协会举行会谈，旨在评估近期合作成果，交流两国新闻事业情况，并围绕“数字时代的越中新闻交流”这一主题展开探讨。 阅读全文
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVKRLWUfu0P2P_dgCjJhGZr6f1Ty9_ByTXa_pPxYAqycG5d2iW_A2m-_NpcpEuzn8Sw/vnanet_journalists.jpg.avif?w=1200&ssl=1&quality=75" alt="vnanet_journalists.jpg"></div><p align="center"><em>vnanet_journalists.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVKRLWUfu0P2P_dgCjJhGZr6f1Ty9_ByTXa_pPxYAqycG5d2iW_A2m-_NpcpEuzn8Sw%2Fvnanet_journalists.jpg.avif&q=75" alt="vnanet_journalists.jpg"></div><p align="center"><em>vnanet_journalists.jpg</em></p>
 
 越南新闻工作者协会在河内同中华全国新闻工作者协会举行会谈。图自越通社
 
@@ -408,7 +424,7 @@ ART协定的一项重要期待，是吸引更多高质量投资，尤其是流�
 
 ·越南与美国刚签署关于结束《对等、公平与平衡贸易协定》（ART）内容谈判的联合声明，有望减少贸易活动中的不确定性，为出口企业创造更有利条件。然而，企业仍须面对来自美国市场的竞争压力、生产成本上升和日益提高的合规要求。安平证券股份公司（ABS）投资银行部总监阮世明就协定对进出口活动的影响及证券市场各行业板块前景接受了越通社记者的采访。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVKRLWUfu0P2P_dgCjJhGZr5e-0tmlfltDnPN80Af3uzl/vnanet_cai-mep.jpg.avif?w=1200&ssl=1&quality=75" alt="vnanet_cai-mep.jpg"></div><p align="center"><em>vnanet_cai-mep.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVKRLWUfu0P2P_dgCjJhGZr5e-0tmlfltDnPN80Af3uzl%2Fvnanet_cai-mep.jpg.avif&q=75" alt="vnanet_cai-mep.jpg"></div><p align="center"><em>vnanet_cai-mep.jpg</em></p>
 
 盖梅港。图自越通社
 
@@ -490,7 +506,7 @@ ART协定的一项重要期待，是吸引更多高质量投资，尤其是流�
 
 *2026-11-26 18:00｜更新：2026-11-26 18:17｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtzndN6E03s-Sm2ohRmjhHemDA5C66mlulvwBbcai0gBAMJTK63GZucH8_pg_BAqSiQpKk5VKv9PlizOdXANAu1gHx4farrFsrBfDO0J8eO_a898KR_pn4IofEgn9FuF5Pw%2Fvnanet_potal-bo-ngoai-giao-hop-bao-thuong-ky-thang-112026-9180543.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtzndN6E03s-Sm2ohRmjhHemDA5C66mlulvwBbcai0gBAMJTK63GZucH8_pg_BAqSiQpKk5VKv9PlizOdXANAu1gHx4farrFsrBfDO0J8eO_a898KR_pn4IofEgn9FuF5Pw/vnanet_potal-bo-ngoai-giao-hop-bao-thuong-ky-thang-112026-9180543.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——越南建议美国客观、平衡评价越南在贸易和知识产权保护等领域所作出的努力及取得的成果，并表示将继续本着诚意与美方开展直接磋商，通过加强信息分享、政策沟通，妥善解决双方存在的分歧。这是越南外交部发言人范秋恒11月26日在例行记者会上针对美国拟对越南加征新关税及延长相关贸易调查期限所作出的表态。 针对美国贸易代表办公室（USTR）拟对包括越南在内的16个经济体加征新进口关税，并建议对越南进口商品加征最高35%的关税，外交部发言人表示，越南工贸部已掌握相关信息。 发言人指出，美方公布初步调查结论并提出最高关税税率是其依法开展相关程序的一部分。目前，这仅是一项提议，尚未生效或正式实施。美方将在作出最终决定前听取各方意见并开展磋商，进一步确定适用税率、征税机制、与其他关税措施的关系及免税商品范围。根据美方规定和惯例，最终决定预计最迟于2027年3月11日作出。 发言人强调，近期，越南在与美国就互惠、公平和平衡贸易协定开展谈判过程中作出多项承诺，并主动实施一系列重要改革措施，积极回应美方关切，包括美国《1974年贸易法》第301条款项下调查涉及的问题。双方已基本完成几乎所有谈判内容，目前仅剩少数技术性问题有待进一步沟通和澄清，正努力推动谈判全面完成。 关于美国贸易代表办公室将涉及越南知识产权保护的贸易调查延期至2027年2月，外交部发言人表示，这是美方内部程序，并不反映调查本身的性质或程度。越南已多次明确阐述此问题的立场，再次建议美方客观、平衡地评价越南在相关领域，特别是近期所作出的努力和取得的成果。 越南将继续本着诚意与美方开展直接磋商，愿意向包括美国在内的国际伙伴分享信息，进一步阐明越南相关政策、规定及其实际执行情况，妥善解决双方分歧，为营造透明、健康的投资营商环境作出贡献。(完)
 
@@ -554,7 +570,7 @@ ART协定的一项重要期待，是吸引更多高质量投资，尤其是流�
 
 *2026-12-15 20:57｜更新：2026-12-16 03:36｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn1ZXVZfzcJkhnxdoS45Ad5y-m2BiO6FRIjyjr2tnAPJnApPyC9Zp4j3y-RRiLlDi8lRNHjg45vUTylZa1tg5DRefSaScru0VUdaTljHUDff2umvuKBxsHTwSfiMWhzED-OmevdIXqssrhCb9th907eOqvDrSpSLD9a4R3qtSgucwg%2Fvnanet_potal-giam-doc-hoc-vien-chinh-tri-quoc-gia-ho-chi-minh-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-9222237.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn1ZXVZfzcJkhnxdoS45Ad5y-m2BiO6FRIjyjr2tnAPJnApPyC9Zp4j3y-RRiLlDi8lRNHjg45vUTylZa1tg5DRefSaScru0VUdaTljHUDff2umvuKBxsHTwSfiMWhzED-OmevdIXqssrhCb9th907eOqvDrSpSLD9a4R3qtSgucwg/vnanet_potal-giam-doc-hoc-vien-chinh-tri-quoc-gia-ho-chi-minh-tiep-dieu-phoi-vien-thuong-tru-lhq-tai-viet-nam-9222237.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——12月15日下午，越共中央政治局委员、胡志明国家政治学院院长段明训副教授在胡志明国家政治学院会见了即将结束驻越任期前来辞行的联合国常驻越南协调员宝琳·塔梅西斯（Pauline Tamesis）。 会见时，段明训高度评价胡志明国家政治学院与联合国开发计划署（UNDP）及联合国驻越各机构在政策咨询、公共治理与行政管理、促进性别平等、增强女性领导力、发展绿色经济、干部教育培训及学术交流等诸多领域取得的丰硕合作成果。 段明训希望，宝琳·塔梅西斯今后无论担任何种职务，都能继续分享经验，为胡志明国家政治学院与联合国各合作伙伴之间的合作顺利延续作出贡献。 宝琳·塔梅西斯表示，联合国与胡志明国家政治学院之间的伙伴关系是双方多年来持续发展关系、建立互信和开展合作的成果。她指出，联合国工作的重点是坚持以人为中心的发展理念；胡志明国家政治学院在基于证据的反馈机制中发挥着重要作用，有助于衡量领导干部队伍、国家机关以及包括联合国在内的各合作伙伴履行问责责任的情况。 宝琳·塔梅西斯认为，在保持经济高速增长的同时推进绿色转型，是一项不易实现的平衡任务，需要采取特别措施，运用数据和衡量指标，确保不让任何人掉队。 宝琳·塔梅西斯强调，联合国将继续推动合作，落实《2027—2031年越南—联合国合作框架》，各项优先事项将紧密契合越南共产党第十四次全国代表大会确立的发展方向，涵盖全面开发人力资本、依托数字化转型推动经济转型、保护环境以及适应和减缓气候变化、完善国家治理与法治建设等领域。 段明训对宝琳·塔梅西斯的上述观点表示赞同，并强调在国家发展进程中可持续增长的根本动力正是在于妥善解决好社会民生、人的发展、生态环境与绿色转型问题，并将文化保护转化为推动经济社会发展的内生资源。（完）
 
@@ -568,25 +584,13 @@ ART协定的一项重要期待，是吸引更多高质量投资，尤其是流�
 
 越通社胡志明市 ——胡志明市人民委员会14日颁布第8320号决定，将昆岛特区军民医学中心并入胡志明市卫生局下属115人民医院。这是提高昆岛特区诊疗质量、确保民众公平获得医疗服务的一项措施。 根据决定，自2027年1月1日起，115人民医院将接收昆岛特区军民医学中心。合并后，115人民医院按照“一个机构、两个院区”模式运行，其中第二院区设在昆岛特区。 胡志明市人民委员会责成卫生局指导115人民医院在昆岛院区组织活动，确保诊疗活动的稳定性和连续性，加强人力资源轮换和培训，开展技术转让和提供符合实际需求的专业支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaVzOWdG86F2IUf3kFR1JrWBCLZ-YqHR2J9G11KbkZ0woX3Jw2W7hZlm0La4KXvN-TsqWNoFelEJnBdHpHXxuopYvQjgA7O0c6NgM5RaBX6hA%2Fphau-thuat-thanh-cong-ca-noi-soi-dau-tien-tai-dac-khu-con-dao.jpg.avif&q=75" alt="phau-thuat-thanh-cong-ca-noi-soi-dau-tien-tai-dac-khu-con-dao.jpg"></div><p align="center"><em>phau-thuat-thanh-cong-ca-noi-soi-dau-tien-tai-dac-khu-con-dao.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaVzOWdG86F2IUf3kFR1JrWBCLZ-YqHR2J9G11KbkZ0woX3Jw2W7hZlm0La4KXvN-TsqWNoFelEJnBdHpHXxuopYvQjgA7O0c6NgM5RaBX6hA/phau-thuat-thanh-cong-ca-noi-soi-dau-tien-tai-dac-khu-con-dao.jpg.avif?w=1200&ssl=1&quality=75" alt="phau-thuat-thanh-cong-ca-noi-soi-dau-tien-tai-dac-khu-con-dao.jpg"></div><p align="center"><em>phau-thuat-thanh-cong-ca-noi-soi-dau-tien-tai-dac-khu-con-dao.jpg</em></p>
 
 昆岛军民医学中心一个急性阑尾炎腹腔镜手术。图自越通社
 
 值得注意的是，115人民医院将接收、管理和运营昆岛115卫星急救站，安排充足人力、车辆、医疗设备，组织24小时院前急救值班，及时满足昆岛特区民众和游客的急救和院外患者转运需求。 此前，自2025年9月2日以来，卫生局派出了多批终端医院医生轮流支援昆岛特区。自从有轮换医生以来，昆岛诊疗质量明显提高，许多手术和危险急救病例直接在岛上实施，无需像以前那样转往大陆。 值得注意的是，得益于这一支持，昆岛军民医学中心成立了人工肾单位，民众不再需要回大陆透析，同时服务游客需求。（完）
 
 標籤：昆岛特区、昆岛军民医学中心、115人民医院、biển đảo Việt Nam、BĐVN
-
-
----
-### 越中新闻工作者共议数字时代的新闻报道
-
-*2026-12-16 23:06｜更新：2026-12-16 23:12｜Vietnam+ (VietnamPlus)*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8iSKrsbUxRxSE0hO9IX93znK09M4CBqG1XBsTtKMq0KKg%2Fvnanet_journalists.jpg.webp&q=75"></div>
-
-越通社河内——12月16日晚，越南新闻工作者协会在河内同中华全国新闻工作者协会举行会谈，旨在评估近期合作成果，交流两国新闻事业情况，并围绕“数字时代的越中新闻交流”这一主题展开探讨。 越南新闻工作者协会常务副主席阮德利热烈欢迎中华全国新闻工作者协会代表团来访。他表示，两国新闻工作者协会和新闻界之间的合作关系日益紧密，为加强越中新闻工作者的交流与团结作出了贡献。 中华全国新闻工作者协会代表团团长、中国日报社文教部主任李文莎感谢越南记协和越南各新闻机构的接待。李文莎表示，近来，两国新闻界的合作交流取得多项成果，为巩固和发展越中友好关系作出了贡献。这是该协会在中华全国新闻工作者协会第十一次全国代表大会成功举办后，派出的首个出访代表团，体现了其对越南以及两个协会合作关系的重视。 会谈中，李文莎同代表团成员与越方围绕人工智能（AI）影响和对外宣传工作等新闻事业面临的问题进行了交流。 阮德利在会上发言时表示，当前越南新闻报道中对人工智能的应用主要体现在信息采集分析、内容制作和发布三个环节。不过，各新闻机构在人工智能应用程度上存在明显差异，部分大型新闻机构的应用程度较高，而不少机构仍处于起步阶段，应用程度有限。 另一项挑战是人工智能技术的持续更迭。目前，越南多数新闻机构使用的是源自国外的人工智能平台，过度依赖此类平台，给信息把关、保证准确性和坚守文化特色带来需要重视的问题。此外，缺乏责任意识、缺乏信息核实和缺乏人工监督地使用人工智能，潜藏着扭曲事件本质或侵犯版权的风险。针对这一实际情况，越南文化体育与旅游部颁布了《新闻报道中使用AI十条准则》，以引导负责任地应用该技术，确保准确性和遵守职业准则。 谈及新闻机构改革与调整，阮德利表示，越南已在全国范围内推进新闻机构精简整合，以适应新的组织模式，对规模较小、职能重叠的机构进行合并或重组，同时集中力量打造主力新闻机构。他还高度评价中国报业集团特别是地方报业集团的模式，认为其在构建报业联合体、开展多媒体内容生产和发展现代传播平台方面具有借鉴意义。（完）
-
-標籤：越中新闻工作者、数字时代、新闻报道、CPTPP、NQ 59、HNNG 33_2、NQ10
 
 
 ---
@@ -1392,6 +1396,18 @@ ART协定的一项重要期待，是吸引更多高质量投资，尤其是流�
 
 
 ---
+### 越中新闻工作者共议数字时代的新闻报道
+
+*2026-12-16 23:06｜更新：2026-12-16 23:12｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8iSKrsbUxRxSE0hO9IX93znK09M4CBqG1XBsTtKMq0KKg%2Fvnanet_journalists.jpg.webp&q=75"></div>
+
+越通社河内——12月16日晚，越南新闻工作者协会在河内同中华全国新闻工作者协会举行会谈，旨在评估近期合作成果，交流两国新闻事业情况，并围绕“数字时代的越中新闻交流”这一主题展开探讨。 越南新闻工作者协会常务副主席阮德利热烈欢迎中华全国新闻工作者协会代表团来访。他表示，两国新闻工作者协会和新闻界之间的合作关系日益紧密，为加强越中新闻工作者的交流与团结作出了贡献。 中华全国新闻工作者协会代表团团长、中国日报社文教部主任李文莎感谢越南记协和越南各新闻机构的接待。李文莎表示，近来，两国新闻界的合作交流取得多项成果，为巩固和发展越中友好关系作出了贡献。这是该协会在中华全国新闻工作者协会第十一次全国代表大会成功举办后，派出的首个出访代表团，体现了其对越南以及两个协会合作关系的重视。 会谈中，李文莎同代表团成员与越方围绕人工智能（AI）影响和对外宣传工作等新闻事业面临的问题进行了交流。 阮德利在会上发言时表示，当前越南新闻报道中对人工智能的应用主要体现在信息采集分析、内容制作和发布三个环节。不过，各新闻机构在人工智能应用程度上存在明显差异，部分大型新闻机构的应用程度较高，而不少机构仍处于起步阶段，应用程度有限。 另一项挑战是人工智能技术的持续更迭。目前，越南多数新闻机构使用的是源自国外的人工智能平台，过度依赖此类平台，给信息把关、保证准确性和坚守文化特色带来需要重视的问题。此外，缺乏责任意识、缺乏信息核实和缺乏人工监督地使用人工智能，潜藏着扭曲事件本质或侵犯版权的风险。针对这一实际情况，越南文化体育与旅游部颁布了《新闻报道中使用AI十条准则》，以引导负责任地应用该技术，确保准确性和遵守职业准则。 谈及新闻机构改革与调整，阮德利表示，越南已在全国范围内推进新闻机构精简整合，以适应新的组织模式，对规模较小、职能重叠的机构进行合并或重组，同时集中力量打造主力新闻机构。他还高度评价中国报业集团特别是地方报业集团的模式，认为其在构建报业联合体、开展多媒体内容生产和发展现代传播平台方面具有借鉴意义。（完）
+
+標籤：越中新闻工作者、数字时代、新闻报道、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
 ### 越南将履行《禁止生物武器公约》与发展合作紧密结合
 
 *2026-12-16 22:43｜更新：2026-12-16 22:46｜Vietnam+ (VietnamPlus)*
@@ -1414,7 +1430,7 @@ ART协定的一项重要期待，是吸引更多高质量投资，尤其是流�
 
 *2026-12-16 22:17｜更新：2026-12-16 22:27｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8j6WwoIcxMotp_VBkuvlbdOQnaehN9CZr5BgkPTyGZZwQ%2Fvnanet_ttman.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8j6WwoIcxMotp_VBkuvlbdOQnaehN9CZr5BgkPTyGZZwQ/vnanet_ttman.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——12月16日下午在国会大厦，越共中央政治局委员、国会党委书记、国会主席陈青敏出席了国会办公厅2026年工作总结暨2027年工作任务部署会议。 2026年，国会办公厅配合组织并做好2026—2031年任期第十六届国会代表和各级人民议会代表选举、3次国会会议、17次国会常务委员会会议、国会主席及各位国会副主席的600多项活动以及其他多项重要外交活动的保障服务工作。 选举保障工作同步推进，确保安全、准确进行；选举信息管理系统实现与3320个乡、坊在线联网，运行平稳。3次国会会议提前统筹筹备，组织方式实现多项创新，助力国会审议通过62部法律和64项决议。 2026年的一项突出成果是创新指导调控方式，朝着以具体任务、产出成果和实际成效为导向的工作管理方向迈进。国会办公厅将任务跟踪纳入电子公文与运行管理系统，由此使任务按期完成率从2025年的80.7%提升至2026年的100%，实现任务零逾期。 国会常务副主席杜文战在会上发表讲话时，充分肯定国会办公厅2026年取得的各项成果，并建议国会办公厅严明纪律规矩，推动各项任务一抓到底；提升战略参谋工作水平，结合工作岗位大胆调整优化队伍结构，大力推进放权分权，全面转向按工作岗位和产出成果管理。此外，他还建议在建设数字国会方面实现突破，高质量完成百日行动计划，立即部署实施《数字国会架构》2.0版，加快建设共享数据，推动人工智能（AI）应用于立法、监督和汇总选民意见，并同步做好网络安全保障。（完）
 
@@ -1428,7 +1444,7 @@ ART协定的一项重要期待，是吸引更多高质量投资，尤其是流�
 
 12月16日下午，政府总理黎明兴在河内出席农业与环境部2026年工作总结暨2027年任务部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fs4-xBlYytIk%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/s4-xBlYytIk/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年，农业与环境业取得诸多积极成果。全行业增长预计超过4%；农林水产品出口额预计达750亿美元，超额完成既定目标，贸易顺差超过210亿美元。
 
@@ -1443,32 +1459,6 @@ ART协定的一项重要期待，是吸引更多高质量投资，尤其是流�
 关于资源管理、环境保护、防灾减灾和疫情防控工作，黎明兴总理要求该部主动应对厄尔尼诺影响；坚决落实按照欧盟委员会建议打击IUU捕捞的各项任务和措施，力争早日解除对越南水产品的黄牌警告。（完）
 
 標籤：政府总理黎明兴、农业与环境部、2026年工作总结会议、越南农业
-
-
----
-### 越南蔬果对华出口取得令人瞩目的成绩
-
-*2026-12-16 21:37｜更新：2026-12-16 21:53｜Vietnam+ (VietnamPlus)*
-
-2026年，越南农产品出口继续取得积极成果，其中中国保持最大蔬果消费市场地位。这一结果不仅反映中国市场的潜力，也显示越南农产品在产品结构和质量方面的转变。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft3cQ9o1O3MQ%2Fhqdefault.jpg&q=75"></div>
-
-2026年前11个月，越南农林水产品出口总额预计超过700亿美元，同比增长逾9.5%。其中中国市场达175亿美元以上，增长近20%，约占全行业出口总值的四分之一。就蔬果而言，全国出口额超过93亿美元，增长约20%，超过2025年全年成绩。其中，中国占越南蔬果出口总值的65%以上。
-
-越南驻华大使馆农业参赞 杜光松：“今年蔬果出口的亮点不仅在于金额增长，还在于产品结构的积极转变。除传统鲜果品类外，加工蔬果组，特别是椰子、百香果、芒果等产品，正录得较为积极的增长速度。这一趋势对提升附加值、延长保质期、减少采后损失和季节性销售压力具有重要意义。同时，加工产品运输更为便利，有更多机会深入中国内陆市场，进入现代分销体系，满足消费者日益多样化的需求。”
-
-越南向中国出口蔬果具有诸多优势，突出的是气候条件多样、全年多种水果供应能力以及地理位置邻近。公路、铁路和海运联通系统日益改善，也有助于缩短运输时间、降低物流成本并保持产品品质。
-
-越南驻华大使馆农业参赞 杜光松：“季节和地理位置优势是固有优势，但质量、技术、品牌和供应链组织能力才是决定越南蔬果在中国市场长期竞争力的因素。”
-
-为保持增长势头并提升竞争力，越南农业行业正集中同步实施多项措施，从提高质量、控制食品安全和溯源，到发展达标原料区、加强价值链联结以及推动科学技术应用和数字化转型。重要方向之一是提高加工产品比重、多样化出口品类，同时疏通物流和市场准入瓶颈。
-
-越南驻华大使馆农业参赞 杜光松：“市场日益提高的要求和竞争压力也正是我们更大力革新、推动科学技术应用和数字化转型、提高产品质量和价值的机遇。最终目标不仅是增加出口金额，更重要的是提升越南农业价值，建设现代、高效、具有高竞争力和可持续发展的农业，其中农民真正从增长和国际融入过程中受益。”
-
-凭借市场规模大、消费需求多样和地理联通优势，中国继续是越南蔬果行业的战略市场。然而，为保持可持续增长，不仅要扩大产量，还必须提高质量、建设品牌和发展现代供应链，从而逐步确立越南农产品在该市场的地位和价值。（完）
-
-標籤：越南蔬果、中国、出口、越南农产品、越中关系、贸易合作
 
 
 ---

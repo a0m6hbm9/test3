@@ -20,30 +20,6 @@ C羅續拚紀錄！ 艾納斯客場踢館費哈「反客為主」
 
 
 ---
-### 「性商教母」遭立案調查、封號　　周媛重出江湖了！12月實體課親自參與 - 娛樂
-
-*2026-12-17 14:34｜華視新聞網*
-
-「性商教母」遭立案調查、封號 周媛重出江湖了！12月實體課親自參與
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/ea/45/a9/df/ea45a9df4f6c5b2b3b574a6e25813ad6.webp" alt="圖／翻攝微博"></div><p align="center"><em>圖／翻攝微博</em></p>
-
-中國網紅周媛自稱「性商教母」，因「眼神給出去」、「身體形成X字形」等魔性教學在社群爆紅，不過年初時，她名下的「黑白顛覆商學院」遭長沙相關單位立案調查，涉及廣告違規而被重罰，同時被強制停止所有社會活動，並遭到封號和監管。沒十想到，近日傳出周媛和團隊早已重出江湖，還在12月安排10場線下課，其中9場在長沙，甚至周媛還會參與相關課程。
-
-根據中國媒體《界面新聞》報導，周媛和她背後的「黑白顛覆商學苑」儘管經歷立案調查、依法重罰，仍未停止相關業務，而是轉向私域直播、線下課程等方式持續運轉，而原「黑白顛」團隊也早已更名為「向上她學」，客服還稱「改名了，其他的都是一樣的」。
-
-報導指出，4月24日該團隊將「湖南黑白顛生物科技有限公司」更名為「湖南優之源顧問管理有限公司」，同日周媛卸下法定代表人及經理、財務負責人職務，看似與工商層面的切割動作，實際上並未讓周媛與團隊停止業務。關於商品販售，優之源公司關聯的微信小程式中的商品城，已搬遷至另一個設立於2月的小程式，販售包括成人用品在內的上百種商品。
-
-此後於11月，優之源公司關聯小程式新增AI情感諮詢、評估中心、親密演練等功能在「一站式情感陪伴」介面，而該介面會員收費為季卡499元、年卡1299元，另可1元體驗30天會員。客服強調，AI不止能提供情感建議，但要看用戶如何開發，例如想讓AI教人撒嬌，就看用戶怎麼和它聊天，不過客服也說，AI對話內容不會涵蓋在售課程內容。
-
-除此之外，線下課程也在販售，據了解，線上課程除了主打999元的「全維訓練營」，還有老師的「私定課」，定價在588至1288元間。客服更透露，周媛的「獵艷本能媚術大師課」於11月推出，售價699元；宣傳海報還顯示，團隊在12月有10場線下課，其中9場在長沙，且周媛將會參與長沙場課程。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/64/a8/91/9c/64a8919c36a83dd75b5389194be40dbd.webp"></div>
-
-標籤：中國、課程、教學、團隊、網紅、周媛
-
-
----
 ### 石虎「達文西」野放僅3個月！　不幸遭路殺命喪仁愛山區 - 綜合
 
 *2026-12-17 13:05｜華視新聞網*
@@ -322,7 +298,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112886.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112878.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112878.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112879.jpg"></div>
 
@@ -350,9 +326,9 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109236.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112878.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112878.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112877.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112877.jpg"></div>
 
 標籤：雞蛋、價格、限購
 
@@ -498,7 +474,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 雲林斗六市長選舉驗票結果出爐 尹令瑛宣布敗選：尊重司法、信任選票
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F43%2F47%2F04%2Ffc4347042cb57065f0634225d052eead.webp&q=1" alt="圖片翻攝自 尹令瑛 臉書"></div><p align="center"><em>圖片翻攝自 尹令瑛 臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F43%2F47%2F04%2Ffc4347042cb57065f0634225d052eead.webp&q=75" alt="圖片翻攝自 尹令瑛 臉書"></div><p align="center"><em>圖片翻攝自 尹令瑛 臉書</em></p>
 
 雲林縣斗六市長選舉，民進黨斗六市長候選人尹令瑛以 27 票之差，敗給國民黨斗六市長候選人黃尤美，尹令瑛向法院聲請驗票。驗票於今（16）日展開，法院派出 14 組人力針對 84 個投開票所、近 6 萬票逐一檢視，稍早結果出爐，雙方差距拉到個位數，對此，尹令瑛在社群平台中發文宣布敗選，並強調「尊重司法、信任選票」。
 
@@ -534,7 +510,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112471.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F16%2Fad%2Ff1%2F30%2F16adf1302dd2c48be1b24ceda3ac3929.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F16%2Fad%2Ff1%2F30%2F16adf1302dd2c48be1b24ceda3ac3929.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F06%2F14%2F6c%2Fd8%2F06146cd8b04fcfaeaf6af871f4d46611.webp&q=75"></div>
 
@@ -613,6 +589,30 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112892.jpg"></div>
 
 標籤：花海、桃園、波斯菊、稻田
+
+
+---
+### 「性商教母」遭立案調查、封號　　周媛重出江湖了！12月實體課親自參與 - 娛樂
+
+*2026-12-17 14:34｜華視新聞網*
+
+「性商教母」遭立案調查、封號 周媛重出江湖了！12月實體課親自參與
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/ea/45/a9/df/ea45a9df4f6c5b2b3b574a6e25813ad6.webp" alt="圖／翻攝微博"></div><p align="center"><em>圖／翻攝微博</em></p>
+
+中國網紅周媛自稱「性商教母」，因「眼神給出去」、「身體形成X字形」等魔性教學在社群爆紅，不過年初時，她名下的「黑白顛覆商學院」遭長沙相關單位立案調查，涉及廣告違規而被重罰，同時被強制停止所有社會活動，並遭到封號和監管。沒十想到，近日傳出周媛和團隊早已重出江湖，還在12月安排10場線下課，其中9場在長沙，甚至周媛還會參與相關課程。
+
+根據中國媒體《界面新聞》報導，周媛和她背後的「黑白顛覆商學苑」儘管經歷立案調查、依法重罰，仍未停止相關業務，而是轉向私域直播、線下課程等方式持續運轉，而原「黑白顛」團隊也早已更名為「向上她學」，客服還稱「改名了，其他的都是一樣的」。
+
+報導指出，4月24日該團隊將「湖南黑白顛生物科技有限公司」更名為「湖南優之源顧問管理有限公司」，同日周媛卸下法定代表人及經理、財務負責人職務，看似與工商層面的切割動作，實際上並未讓周媛與團隊停止業務。關於商品販售，優之源公司關聯的微信小程式中的商品城，已搬遷至另一個設立於2月的小程式，販售包括成人用品在內的上百種商品。
+
+此後於11月，優之源公司關聯小程式新增AI情感諮詢、評估中心、親密演練等功能在「一站式情感陪伴」介面，而該介面會員收費為季卡499元、年卡1299元，另可1元體驗30天會員。客服強調，AI不止能提供情感建議，但要看用戶如何開發，例如想讓AI教人撒嬌，就看用戶怎麼和它聊天，不過客服也說，AI對話內容不會涵蓋在售課程內容。
+
+除此之外，線下課程也在販售，據了解，線上課程除了主打999元的「全維訓練營」，還有老師的「私定課」，定價在588至1288元間。客服更透露，周媛的「獵艷本能媚術大師課」於11月推出，售價699元；宣傳海報還顯示，團隊在12月有10場線下課，其中9場在長沙，且周媛將會參與長沙場課程。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/64/a8/91/9c/64a8919c36a83dd75b5389194be40dbd.webp"></div>
+
+標籤：中國、課程、教學、團隊、網紅、周媛
 
 
 ---
@@ -718,7 +718,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 把握今短暫好天氣！ 明降雨增 週末斷崖式降溫濕冷
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112877.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112877.jpg"></div>
 
 正副議長「藍白合」破局？ 陳炳甫：原則以藍人選為主
 
@@ -726,7 +726,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 「大港開唱」房價漲？飯店1晚1.5萬 觀光局將開罰
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112878.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112878.jpg"></div>
 
 手搖飲放9小時「半價賣」驚發酸 業者歉：人員疏失
 

@@ -1560,7 +1560,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 「亞洲移民的聲音太微弱了。」同為社運份子的伊恩明白這道理。「我們必須站出來，因為如果不這麼做，誰會為我們發聲？沒有人。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210830170934-fe040619b37741c0240c0019b6960170-w400.jpg&q=75" alt="陳昭如／這裡人人皆平等──戰爭下的美國「集中營」"></div><p align="center"><em>陳昭如／這裡人人皆平等──戰爭下的美國「集中營」</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20210830170934-fe040619b37741c0240c0019b6960170-w400.jpg?w=1200&ssl=1&quality=75" alt="陳昭如／這裡人人皆平等──戰爭下的美國「集中營」"></div><p align="center"><em>陳昭如／這裡人人皆平等──戰爭下的美國「集中營」</em></p>
 
 珍珠港事變後，美國裡超過11萬名日裔被視為國家之敵，被送到各地拘留營。移民第二代的是松豐三郎（Fred Korematsu）起身反抗，以他為名的判決，終成美國法律史上記錄種族壓迫的重要一頁。類似日裔移民的故事，由大塚茱麗（Julie Otsuka）寫為小說《天皇蒙塵》。
 
@@ -2616,7 +2616,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 台灣的行人交通安全問題經國際媒體披露，以及如台中母子過馬路死亡等嚴重事故一再發生，從地方到中央，政府不得不正視，許多關注交通安全的民間團體提出，規劃合理明確的行人動線，改造馬路設計才是提升行人安全的關鍵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg&q=75" alt="馬路醫生"></div><p align="center"><em>馬路醫生</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg?w=1200&ssl=1&quality=75" alt="馬路醫生"></div><p align="center"><em>馬路醫生</em></p>
 
 25歲的劉冠頡、35歲的莊哲維，兩人因「畫馬路」的狂熱而在網路社群認識。他們除了親身推動馬路改造，也正著手於一本「完全道路設計」，希望成為台灣所有道路設計的規範藍圖。
 
@@ -2736,7 +2736,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 本書將東亞人民的實際經驗與集體記憶納入更廣大的敘述中，一方面讓日德義成為第二次「世界」大戰的共同主角，另方面則藉此呈現交戰雙方在軍事、經濟、戰略及道德層面上的考量、計算與失算，因此整體而言並不如戰勝國之後所宣稱的那樣為自由和民主而戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210830170934-fe040619b37741c0240c0019b6960170-w400.jpg&q=75" alt="陳昭如／這裡人人皆平等──戰爭下的美國「集中營」"></div><p align="center"><em>陳昭如／這裡人人皆平等──戰爭下的美國「集中營」</em></p>
+<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20210830170934-fe040619b37741c0240c0019b6960170-w400.jpg?w=1200&ssl=1&quality=75" alt="陳昭如／這裡人人皆平等──戰爭下的美國「集中營」"></div><p align="center"><em>陳昭如／這裡人人皆平等──戰爭下的美國「集中營」</em></p>
 
 珍珠港事變後，美國裡超過11萬名日裔被視為國家之敵，被送到各地拘留營。移民第二代的是松豐三郎（Fred Korematsu）起身反抗，以他為名的判決，終成美國法律史上記錄種族壓迫的重要一頁。類似日裔移民的故事，由大塚茱麗（Julie Otsuka）寫為小說《天皇蒙塵》。
 

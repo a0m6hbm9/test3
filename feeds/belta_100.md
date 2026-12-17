@@ -88,7 +88,7 @@
 
 “无人需要住院”白俄罗斯医务人员谈交换中向战俘提供的帮助 (/
 
-<div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/0912/ANSK3006_rezultat3006.jpg?w=800&ssl=1&quality=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK3006_rezultat3006.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/262886-27_result-1.jpg?w=800&ssl=1&quality=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
@@ -1267,29 +1267,3 @@ Thursday, 17 December 2026
 <div align="center"><img src="https://i3.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0662_result.jpg?w=800&ssl=1&quality=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 订阅我们：
-
-
----
-### 卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-*2026-12-15 11:11*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797327104_50109_big.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
-
-白通社明斯克12月15日电 白通社报道。制定《二十一世纪欧亚多样性与多极化宪章》旨在欧亚大陆建立合作空间。白俄罗斯总统亚历山大·卢卡申科在接受外国大使递交国书时作出上述表示。
-
-国家元首指出，地球正陷入危及人类自身生存的冲突之中。他表示："我们政治家和外交官应当不负人民对安宁幸福生活、各国和平共处的期望。白俄罗斯的国际倡议正是为此。"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_7946-kopija_rezultat7946.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FGOR_8537_result-1.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
-
-白俄罗斯领导人表示："上周，明斯克承办了《二十一世纪欧亚多样性与多极化宪章》首轮谈判。白俄罗斯提出的制定宪章构想正逐步具体化。我们希望在欧亚建立合作空间，联合欧亚大陆各国，使其成为世界其他地区构建国家间关系的典范。"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FGOR_8408_result.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
-
-亚历山大·卢卡申科指出，外交艺术在于通过对话和谈判达成目标、解决问题，即通过协调立场、说服和寻求妥协来实现。
-
-订阅我们：
-
-卢卡申科指示总统事务管理局：布拉斯拉夫区旅游基础设施须加快建设

@@ -1,3 +1,23 @@
+### Between hope and regret: South African refugees in the US
+
+*2026-12-17 07:28*
+
+The US Refugee Admissions Program has drawn great controversy over the admission of white Afrikaners from South Africa. While some have chosen to return home, others are happy to press on with their new lives in the US.
+
+標籤：World
+
+
+---
+### US President Donald Trump vetoes Epstein files bill
+
+*2026-12-17 07:06*
+
+Trump reportedly called the transparency bill unconstitutional and said it "would harm victims and innocent witnesses."
+
+標籤：News
+
+
+---
 ### $200 million of Nvidia chips found in stolen trucks in California
 
 *2026-12-17 04:07*
@@ -185,16 +205,6 @@ A bus driver needed medical care after being attacked during a protest in Jerusa
 Germany's car industry risks being left behind in the shift to electric mobility, despite record EV registrations. The challenge is to secure a place in the automotive value chain — but where?
 
 標籤：Business
-
-
----
-### Thyssenkrupp imports Amazon tin to Germany amid mining pollution probe
-
-*2026-12-16 08:44*
-
-Indigenous communities in Brazil's Amazon fear their lands are being polluted by a nearby tin mine. DW found Thyssenkrupp continued importing tin from its operator even as authorities investigated suspected pollution.
-
-標籤：TOP STORIES
 
 
 ---
@@ -485,13 +495,3 @@ The United States have a chance for revenge against Sweden while holders Spain w
 EU leaders had hoped to agree on the bloc's next budget before the end of the year. Now negotiations have been pushed back again, raising questions over Europe's spending priorities and future support for Ukraine.
 
 標籤：World
-
-
----
-### New AfD state premier shakes Berlin's political establishment
-
-*2026-12-11 15:56*
-
-The election of Ulrich Siegmund of the far-right AfD to head the state government in Saxony-Anhalt has put the federal government in Berlin under pressure, widening cracks in the governing coalition.
-
-標籤：Germany

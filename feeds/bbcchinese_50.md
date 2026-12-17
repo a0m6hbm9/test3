@@ -1860,7 +1860,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 在追尋答案的過程中，她提出的訴訟也帶出一系列更棘手的問題，涉及青少年精神健康、校園安全，以及父母未能履行對子女的照顧責任時，應承擔怎樣的法律責任。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c498/live/a4d58340-f795-11f1-b2e6-bd35a84ac6ac.png.webp?w=800&ssl=1&quality=75" alt="黃麗萍與葉芯嫙乘船遊河時合照。"></div><p align="center"><em>黃麗萍與葉芯嫙乘船遊河時合照。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c498/live/a4d58340-f795-11f1-b2e6-bd35a84ac6ac.png.webp?w=800&ssl=1&quality=70" alt="黃麗萍與葉芯嫙乘船遊河時合照。"></div><p align="center"><em>黃麗萍與葉芯嫙乘船遊河時合照。</em></p>
 
 圖像加註文字， 黃麗萍（左）與女兒葉芯嫙（右）。黃麗萍形容，涉案男生獲判無罪，令家人再次受到傷害。
 

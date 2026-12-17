@@ -176,6 +176,36 @@
 
 
 ---
+### 金正恩視察軍工企業滿意生產計劃
+
+*2026-12-17 15:30｜澳廣視 TDM（澳門廣播電視）*
+
+朝鮮領袖金正恩視察軍工企業，對企業完成重要武器系統的生產計劃表示滿意。
+
+朝中社報道，金正恩周三在勞動黨中央委員會及軍工部門領導幹部陪同下，視察一間重要軍工企業。金正恩對企業完成重要武器系統的生產計劃及把生產工序的現代化水平提升到創新高度表示滿意。
+
+金正恩要求企業嚴格遵守品質管理，保質批量生產重要產品，同時明確明年要完成的生產計劃。
+
+另一方面，韓國軍方表示，同日下午4時許，發現朝鮮從平安北道一帶向西部海域發射多枚飛行器，包括短程彈道導彈，是朝鮮時隔六天再次發射彈道導彈。
+
+
+---
+### 俄烏再各釋502名戰俘 美特使在場見證
+
+*2026-12-17 15:30｜澳廣視 TDM（澳門廣播電視）*
+
+俄羅斯及烏克蘭連續第二日交換戰俘，再各自釋放502人，美國代表到場監督，俄方表示在本月底前雙方會再各自交換700名戰俘。
+
+俄羅斯及烏克蘭當地周三繼續在白俄羅斯接壤烏克蘭邊境地區展開交換戰俘行動，大批戰俘乘車越過邊境分別返回俄羅斯或烏克蘭，俄烏雙方及白俄的官員，連同有份促成今次行動的美國特使威特科夫及庫什納到現場見證。威特科夫及庫什納形容，今次是美國主導和平努力的一次重大突破。
+
+在第二日交換戰俘中，俄烏雙方再各自釋放502人，連同前一日釋放的1000人，兩日共有逾2000名戰俘獲釋，據報是雙方爆發戰事以來規模最大的交換戰俘行動。俄方預計在本月底前會再與烏克蘭各交換700名戰俘。
+
+美國總統特朗普近日在G20峰會上，質疑烏克蘭總統澤連斯基尋求和平的意願，並指相信俄羅斯總統普京希望達成和平協議結束戰事，有關言論引發歐洲多國領袖不滿。
+
+歐盟隨後臨時邀請澤連斯基出席當地周三在比利時布魯塞爾舉行的歐盟峰會，歐盟重申支持烏克蘭，並提議在明年再向基輔提供450億歐元貸款的財政援助，並宣布計劃透過新制裁加大對俄施壓。
+
+
+---
 ### 澳門與哈薩克互免簽證逗留期限將延至30日
 
 *2026-12-17 14:56｜澳廣視 TDM（澳門廣播電視）*
@@ -400,9 +430,9 @@
 
 *2026-12-17 12:25｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/39c4cf3541f8221e96f76ccb8c97ba59.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F39c4cf3541f8221e96f76ccb8c97ba59.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ced245be5d23e2c5345d6a4dd4c6e600.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fced245be5d23e2c5345d6a4dd4c6e600.jpg&q=75"></div>
 
 (澳門電台消息) 自來水公司執行董事關小冰稱，今年 (2026年)至 11月，全澳的用水量約為 8,600萬立方米，按年微升 0.2%，由於 12月假期較多，將有不少居民外遊，預計今年用水量與去年相若。她指出，建築用水上升約 8%，主要涉及包括輕軌及大潭山隧道的大型工程。而路環再生水站平均每日用水量約為 1,500立方米。
 
@@ -414,7 +444,7 @@
 
 *2026-12-17 12:22｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/78c05740534a391b08deb18ff4c06718.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F78c05740534a391b08deb18ff4c06718.jpg&q=75"></div>
 
 (澳門電台消息) 治安警察局聯同勞工事務局打擊非法工作，上月 (11月)截獲101名懷疑非法工作者，期間巡查建築地盤、私人樓宇、商業場所及工業場所等共 316次。(陳依琳 李芬艷)
 
@@ -424,7 +454,7 @@
 
 *2026-12-17 12:09｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cf64fa0013ad1f192956de4b7869e8eb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcf64fa0013ad1f192956de4b7869e8eb.jpg&q=75"></div>
 
 (澳門電台消息) 澳洲最大連鎖超市 Woolworths遭網絡攻擊後，行政總裁巴德威爾表示，公司今年內不會恢復網購及送貨服務，由於修復系統需時數星期，期望相關服務可於明年 (2027年) 復活節前恢復，並會仔細檢查所有系統。
 
@@ -482,7 +512,7 @@ Woolworths本月 (12月) 兩度遭黑客攻擊，據報約 1,400萬名澳洲客�
 
 *2026-12-17 11:34｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1a1f5ac4d3100c3b90dd77530c11da3d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a1f5ac4d3100c3b90dd77530c11da3d.jpg&q=75"></div>
 
 (澳門電台消息) 澳洲昆士蘭州 1個小鎮發生槍擊事件，暫無傷亡報告。警方搜捕槍手，並宣布當地進入緊急狀態。
 
@@ -494,9 +524,9 @@ Woolworths本月 (12月) 兩度遭黑客攻擊，據報約 1,400萬名澳洲客�
 
 *2026-12-17 10:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1207b9452c1bf54d3bd6bfce0eaf97a7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1207b9452c1bf54d3bd6bfce0eaf97a7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/480e092fa1c51f541a798f057f522a27.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F480e092fa1c51f541a798f057f522a27.jpg&q=75"></div>
 
 (澳門電台消息) 有粵澳兩地牌客車司機涉嫌偷運 20.1公斤燕窩往內地，被港珠澳大橋海關截獲。
 
@@ -508,13 +538,13 @@ Woolworths本月 (12月) 兩度遭黑客攻擊，據報約 1,400萬名澳洲客�
 
 *2026-12-17 10:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/89088dea52f83a2de1d1713363baeb9d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F89088dea52f83a2de1d1713363baeb9d.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dc73a2c445b7cdca1358ea14bdd378ac.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdc73a2c445b7cdca1358ea14bdd378ac.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6e11d91b1fbbd5d44f8013e58c362ac2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6e11d91b1fbbd5d44f8013e58c362ac2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5f4047a7a9f97b28926ec0d696aa3de7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5f4047a7a9f97b28926ec0d696aa3de7.jpg&q=75"></div>
 
 (澳門電台消息) 社會工作局及法務局聯合推出“婚育同行‧幸福你我”推廣計劃，面向註冊新婚夫婦開展婚育觀宣傳，積極響應國家“十五五”規劃“倡導積極婚育觀”，體現特區政府對新婚家庭的祝賀和關懷。
 
@@ -528,11 +558,11 @@ Woolworths本月 (12月) 兩度遭黑客攻擊，據報約 1,400萬名澳洲客�
 
 *2026-12-17 10:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8c1271e5319cd12dd58369810186dd51.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8c1271e5319cd12dd58369810186dd51.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/898f963d84ccdef05f2ff878cf9ca1c6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F898f963d84ccdef05f2ff878cf9ca1c6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bd975d65848d1473aadce4c5f8a85f3b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbd975d65848d1473aadce4c5f8a85f3b.jpg&q=75"></div>
 
 (澳門電台消息) 東區-2教育用地 B1地段上蓋工程第 2區公開招標，下月 (2027年1月) 25日截標，翌日開標。
 
@@ -546,7 +576,7 @@ Woolworths本月 (12月) 兩度遭黑客攻擊，據報約 1,400萬名澳洲客�
 
 *2026-12-17 10:29｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8706cbc8e8d38cfddbff39681b216dd3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8706cbc8e8d38cfddbff39681b216dd3.jpg&q=75"></div>
 
 (澳門電台消息) 社會文化司司長柯嵐表示，應對老齡化及少子化，做好 “一老一小”是現階段重點民生工作之一；當中計劃明年 (2027年) 首季推出適老化設備資助計劃，首階段將為獨居雙老資料庫內 75歲或以上長者作家居評估。
 
@@ -580,7 +610,7 @@ Woolworths本月 (12月) 兩度遭黑客攻擊，據報約 1,400萬名澳洲客�
 
 *2026-12-17 09:55｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fac84ed2bb621c5f438529f80ba9b9671.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ac84ed2bb621c5f438529f80ba9b9671.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 歐洲理事會宣布，任命現任國際清算銀行總經理、前西班牙央行行長德科斯，為歐洲央行下一任行長。
 
@@ -1551,59 +1581,3 @@ Woolworths本月 (12月) 兩度遭黑客攻擊，據報約 1,400萬名澳洲客�
 講者之一北京航空航天大學可靠性與系統工程學院副教授廖偉駿指出，全球低空標準剛起步，本澳受限於地方及硬件條件，應發揮平台優勢協助內地企業出海及推動制定相關標準，並透過賽事與科普激發青少年對科技的興趣。
 
 參與論壇的培正中學初三學生楊同學表示，透過活動能認識無人機行業對經濟的幫助，期望向飛手及學者學習技術與應用知識，未來朝數理化及編程等相關方向發展。 (陳嘉信 雷翠雲)
-
-
----
-### 澳青訪延安革命紀念地 學習革命精神
-
-*2026-12-16 15:17｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F37b15421b157c3388f5fe065e943f862.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe3bdd54c1a42a11b43916797f772b29a.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F284acec41b1db7dac6bb24b96ac64b01.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa8355173555d72a9584773166036c035.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F717e63e53eebfe42a554964295479139.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc0acc34a6a4b3dac7414676c61920046.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F108f7aec5015dfa752b638744246d773.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9c26bf6ae09a88c1133a2d7e749dbd7f.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb8f5b861561d0a39dd24ac35305c0334.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc0508f63140169b8a58982629458e27f.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F372c672efcf2b4b1265dbd5fba74a3ac.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F91b6dac27456502a7072ae24428a441c.jpg&q=75"></div>
-
-(澳門電台消息) “澳門青年看祖國”陝西省參訪研習團繼續在延安行程，參觀延安革命紀念地旅遊景區、王家坪革命舊址等地，有團員稱會學習革命精神，應用在日常生活。
-
-延安革命紀念地景區由寶塔山、楊家嶺革命舊址、中共中央西北局舊址、延安革命紀念館等組成，是全國愛國主義、革命傳統、延安精神三大教育示範基地。
-
-中國政法大學大四學生蕭嘉欣指出，毛澤東在艱苦環境下堅持謀劃革命事業，令她深有感觸，她在面對困難時會學習這份精神，堅持不懈；暨南大學碩士學生胡卓霖亦對毛澤東事蹟為之感動，反思自己日常生活不應抱怨環境帶來的影響，只要堅定信念、努力做好，相信會取得成功。
-
-陝西省青聯澳區委員、教師陳嘉豪表示，希望能夠將今次所見所聞帶到學校，深入分享，相信學校願意組織學生實地參觀學習，更好把書本知識應用在實際生活，並更好了解歷史背後的意義。他又稱，陝西省擁有豐富紅色學習資源，而澳門亦有中西文化交流的優勢，會推動兩地學生共同學習、優勢互補。(陳彩新於陝西延安報道)
-
-
----
-### 西班牙盃巴塞挫丙組薩拉戈薩 躋16強
-
-*2026-12-16 14:08｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3b43844ed27353a5db210ad3d9f170c3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F214cfd61e0c994b0e7d5c95eba9f93d9.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa0c01d5a4f386d5eb2a9a1eba37b641a.jpg&q=75"></div>
-
-(澳門電台消息) 西班牙盃第三圈，巴塞隆拿作客 3:0擊敗丙組球隊薩拉戈薩，晉身 16強。
-
-英聯盃，曼城主場 5:0大勝甲組的巴拉福特，率先晉級 4強。
-
-NBA常規賽，聖安東尼奧馬刺作客 4分險勝克里夫蘭騎士，贏 117:113，取得 5連勝。 (鄭家賜 梁舒婷)

@@ -112,8 +112,6 @@
 
 消息人士補充，這是回應共和黨眾議員埃莉斯·斯特凡尼克（Elise Stefanik）的提問。她問黃仁勳曾與來自多少國家的女性發生性關係。BBC已聯繫斯特凡尼克辦公室求證。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
 據BBC了解，這個問題在現場引起強烈反應，但黃仁勳並未提供太多細節。在場有人推測，他可能不清楚委員會已掌握哪些資訊，因此回答得相當謹慎。
@@ -246,8 +244,6 @@ Google上月宣布調整其面向學校的人工智能工具時表示，禁止�
 
 這項宣布引起部分學校、家長及Google員工的強烈反對。洛杉磯聯合學區（Los Angeles Unified School District）是美國最大的學區之一，此前已限制旗下學校使用人工智能。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
 在Google內部，約1,000名員工上月聯署請願，敦促公司讓學校能夠使用其搜尋工具，而毋須接受人工智能功能。
@@ -301,8 +297,6 @@ Google的人工智能聊天機械人Gemini如今已廣泛供用戶使用，並�
 對來自倫敦的尼克而言，今年聖誕節不再以食物或酒精為重心，令他鬆了一口氣。
 
 他說：「最重要的是與家人相聚，包括我的兄弟和他的伴侶、侄兒，以及表親。」
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
@@ -610,8 +604,6 @@ G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉
 
 他稱，烏克蘭戰爭「並非入侵」，而是旨在保障當地民眾自決權的行動。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7c79%2Flive%2Fd9647400-f938-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="習近平和特朗普在G20上對話"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
@@ -749,8 +741,6 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 今年5月，特朗普曾暗示可能對古巴發動軍事行動。古巴總統米格爾·迪亞斯-卡內爾（Miguel Díaz-Canel）當時警告，美國的攻擊可能導致一場「後果不堪設想的血腥屠殺」。
 
 早前，特朗普政府對古巴實施近乎全面的燃料封鎖、進一步收緊制裁，並以前所未有的謀殺罪名起訴古巴前領導人勞爾·卡斯特羅（Raúl Castro，勞爾·卡斯楚）。華盛頓與哈瓦那的關係急劇惡化。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
@@ -1002,8 +992,6 @@ Anthropic及其競爭對手OpenAI也表示，反對全面實現遞迴自我改�
 
 這位烏克蘭總統曾表達前往邁阿密的意願，但並未獲邀出席峰會。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
 烏克蘭並非G20成員國，然而此次活動仍有十多個其他非成員國派代表出席。
@@ -1252,8 +1240,6 @@ Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片�
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
@@ -1374,8 +1360,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
 談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
@@ -1472,8 +1456,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 他指出，特朗普今年早些時候已曾親自接機，而此次G20屬於多邊峰會，並非正式的雙邊國事訪問，因此適用一般外交禮賓慣例。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
 「這類安排不一定意味著刻意冷落對方，或降低外交接待規格。」他說。
@@ -1555,8 +1537,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 自特朗普於2025年重返白宮以來，主要科技公司的老闆似乎成為美國總統身邊的常客。
 
 在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
@@ -1711,8 +1691,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 這種依賴在很大程度上「不為公眾所察覺」，因為衛星服務已融入人們視為理所當然的日常科技和基礎設施，例如智能手機、衛星導航，以及網上銀行和支付服務。
 
 不過，巴爾姆說：「一項太空服務中斷，可能會對地面上多個不同領域造成連鎖影響。」
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
@@ -1911,8 +1889,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 事件引發公眾強烈反響，檢方已就裁決提出上訴。她希望這能「為我女兒討回公道」。
 
 然而，黃麗萍決定更進一步。她已對18名被告提出民事訴訟，包括涉案男生、他的父母，以及馬來西亞政府。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
@@ -2120,8 +2096,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 美國總統與佛羅里達州的關係可追溯至四十多年前。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
 1985年，特朗普買下位於棕櫚灘島的豪華豪宅馬阿拉歌，距離多拉爾約一小時車程。「佛羅里達對特朗普一直很重要。但最初，他的焦點在馬阿拉歌，自第一任期以來，他就把它當作『冬季白宮』。」《邁阿密先驅報》記者克萊爾·赫德爾斯（Claire Heddles）今年3月告訴BBC西語部。
@@ -2241,8 +2215,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 然而，他們走進的是一個灰色地帶：有些中介聲稱可以利用人脈關係，幫求職者進入國有企業（國企），並以此收取費用。事實上，如果中介確向國企支付費用以換取職位，這屬於違法行為。但對家長來說，這類服務看起來就像是花錢託人打通門路。小曬也以為自己找到了一條「捷徑」。在中國競爭激烈的就業市場中，求助人脈、花錢打通門路，是不少求職者和家庭會考慮的途徑。
 
 中國就業市場低迷，求職競爭異常激烈。有些招募中介聲稱可以利用人脈關係，並幫求職者打通就業門路。對家長來說，這看起來就像是花錢託人辦事。小曬也以為自己找到了一條「捷徑」。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
@@ -2440,8 +2412,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 
 穆迪評級副總裁李秀軍、高級副總裁阿努什卡·沙阿（Anushka Shah）向BBC中文表示，北京在2026年水平之上加大財政擴張的意願較為有限，而化解地方政府債務風險、確保融資平台按時退出並優化完善相關金融支持政策的決心依然不變。隨著通過債務置換化解地方政府債務的工作接近完成，更多資源有望投向投資、民營經濟以及社會保障等重點領域。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
 人工智能正日益成為一個跨領域政策議題，同時牽動產業競爭力、就業和安全治理三條線。AI在今年通稿中三度出現：「人工智能+」行動、AI對就業的影響，以及AI治理和風險防範處置體系。相比之下，2025年通稿出現過兩次，2024年一次。
@@ -2523,8 +2493,6 @@ BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
 8月中旬，他到寧夏夜市拜票，有支持者自製以「洋流」為名的應援海報，這後來被轉化成競選主軸，支持者則以「小水滴」自稱。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
@@ -2694,8 +2662,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
@@ -2791,8 +2757,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 微短劇是專為手機觀看而製作、篇幅短小、節奏明快的肥皂劇式作品，近年在中國各地迅速走紅。據估計，中國有超過8.5億人觀看這類內容。
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
@@ -2891,8 +2855,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 唐斯表示，這些煉油廠的利潤率微薄，採購策略非常靈活，總是在尋找價格最優惠的石油。
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
@@ -3030,8 +2992,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
@@ -3160,8 +3120,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
 這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
@@ -3223,8 +3181,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 圖像加註文字， 作為實驗的一部分，我使用了一種非侵入式的醫療級腦部刺激裝置。
 
 我的一些朋友過度執着於睡眠和運動的數據評分，甚至為了維持良好數據而不去酒吧。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
@@ -3386,8 +3342,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 吃甚麼也很重要。他說，酒精是一種毒素，會在體內引發發炎反應，而高脂肪、高糖分的加工食品同樣如此。
 
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
-
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
 他說：「兩者疊加後會形成雙重打擊，引發更強烈的發炎反應，可能使腦霧、噁心和腸胃不適等症狀變得更嚴重。」
@@ -3465,8 +3419,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 已有強力的證據顯示，重新定義人生事件可以有效地影響結果，就像我在我的作品《期望效應》（The Expectation Effect）一書中也探討過這一點。
 
 不妨參考有關探討人類對壓力態度的研究，「如果你將焦慮重新詮釋為興奮，你的表現會更好，你也會感到比較良好，」密西根大學研究員、即將就任耶魯大學心理學助理教授的米凱拉·羅德里格斯（Micaela Rodriguez）表示。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 
@@ -3565,8 +3517,6 @@ BBC運用可公開獲取的技術，成功繞過了旨在防止 AI 散佈有害�
 英國政府向BBC表示，英國針對爆裂物設有嚴格法規，並期望所有網路平台採取強力措施，防止其係統遭濫用以進行非法活動。
 
 英國首相貝安德（Andy Burnham）上週警告 ，AI 正處於一個可能造成「重大危害」的「臨界點」。他表示，當英國明年接任二十國集團（G20）輪值主席國時，將推動各國領袖針對新的安全防護措施達成共識。
-
-<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 <div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
 

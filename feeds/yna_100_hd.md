@@ -450,11 +450,11 @@ zhanglili456@yna.co.kr
 
 资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 快讯：韩联参称朝鲜向西部海域发射不明飞行器
 
@@ -476,11 +476,11 @@ zhanglili456@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 李在明再次要求国会提交外长等三名人选听证报告
 
@@ -510,11 +510,11 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -534,11 +534,11 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -564,11 +564,11 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -638,11 +638,11 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -662,11 +662,11 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -690,11 +690,11 @@ lizhengyun@yna.co.kr
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -712,11 +712,11 @@ zhanglili456@yna.co.kr
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
 
@@ -798,11 +798,11 @@ zhanglili456@yna.co.kr
 
 韩文体部长官人选：“韩流”有望进一步拓展中国市场
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -864,11 +864,11 @@ zhanglili456@yna.co.kr
 
 KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -878,11 +878,11 @@ KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 
 KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -892,11 +892,11 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 韩元对美元汇率报1350.0，较前一交易日下跌5.6韩元。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 15：30外汇汇率:1美元=1350.0韩元
 
@@ -908,11 +908,11 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 KOSPI开盘报4883.31点，较前一交易日下跌126.73点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -1002,11 +1002,11 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
 KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -1016,11 +1016,11 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 
 KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -1046,11 +1046,11 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 韩11月外储4492.6亿美元 创近4年7个月新高
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -1140,11 +1140,11 @@ zhanglili456@yna.co.kr
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -1176,11 +1176,11 @@ zhanglili456@yna.co.kr
 
 2026年12月9日韩国主要报纸头条新闻
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 2026年12月16日韩国主要报纸头条新闻
 
@@ -1250,11 +1250,11 @@ zhanglili456@yna.co.kr
 
 资料图片：尹锡悦（左二）和明泰均（右一） 韩联社
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -1284,11 +1284,11 @@ zhanglili456@yna.co.kr
 
 当地时间12月14日，在美国迈阿密特朗普国家多拉尔度假村，李在明（居中）出席G20峰会。 韩联社/联合采访团
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -1386,11 +1386,11 @@ zhanglili456@yna.co.kr
 
 资料图片：1月15日，在京畿道龙仁市的爱宝乐园，“睿宝”和“辉宝”手捧竹笋大快朵颐，萌态可掬。 韩联社
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -1418,11 +1418,11 @@ zhanglili456@yna.co.kr
 
 2026年12月10日韩国主要报纸头条新闻
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 2026年12月15日韩国主要报纸头条新闻
 
@@ -1496,11 +1496,11 @@ zhanglili456@yna.co.kr
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -1526,11 +1526,11 @@ zhanglili456@yna.co.kr
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -1552,8 +1552,8 @@ zhanglili456@yna.co.kr
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/template/ck/20261217/ck_339_20261217161453_P2.jpg?w=1200&ssl=1&quality=75" alt="一睹法国王室风采"></div><p align="center"><em>一睹法国王室风采</em></p>
+
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
 <div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>

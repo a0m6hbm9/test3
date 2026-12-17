@@ -1,3 +1,421 @@
+### 5 former, active SDF members arrested over officer's death
+
+*2026-12-17 16:27*
+
+A former member of Japan's Self-Defense Forces and four active members have been arrested on suspicion of assaulting and injuring an officer who died after taking part in what was described as "private training."
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92795_E0000283623_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+The 25-year-old second lieutenant, who was based at the Ground Self-Defense Force's Camp Hirosaki, died after the training that took place in the mountains of Matsumoto City in Nagano Prefecture, central Japan, in September.
+
+The session was organized by a company executive who once served in the SDF. Four active members took part as "instructors," and two, including the dead officer, were "trainees."
+
+Police launched an investigation after multiple injuries believed to be caused by a bamboo sword and whipping were found on the officer's body.
+
+The organizer and instructors were arrested on suspicion of injury, resulting from assault. They are alleged to have repeatedly whipped the officer and hit him with a bamboo sword, and pressed a stun gun against his body, between September 19 and 22.
+
+The arrested are Abe Ryo, 35, a company executive in Amagasaki City, Hyogo Prefecture, and four SDF members: Otani Rikuto, 34, and Arai Hiroshi, 34, both of Matsumoto City, Okuda Tatsuhiko, 29, of Gotemba City, Shizuoka Prefecture, and Tanaka Seito, 28, of Izumi City, Osaka Prefecture.
+
+The police have not revealed whether the suspects have admitted to the charges.
+
+In voluntary questioning before their arrest, the SDF members reportedly explained that the "private training" was aimed at enhancing mental strength.
+
+Defense Minister Koizumi Shinjiro said in the Diet on Thursday that he takes the arrests seriously, will cooperate fully with the investigation and respond strictly based on the facts that come to light.
+
+Koizumi said SDF personnel having to take part in outside activities against their will, and precious lives being lost as a result, must never happen again.
+
+He vowed to find out through his ministry's special inspection whether there were any problems with the SDF as an organization, and take necessary measures to prevent a recurrence.
+
+He added that he undoubtedly bears responsibility for what happened in the SDF and the Defense Ministry, and he does not intend to avoid it.
+
+The family of the deceased Ground Self-Defense Force second lieutenant issued a comment on Thursday.
+
+"Today, five perpetrators were arrested. What we want clarified more than anything else is why our son died. We want to know the reason. Our son had a great number of terrible wounds on his body. He looked completely different from his usual self. How were the wounds made and why did he have to die? We believe our son was killed. We want the perpetrators to properly take responsibility for our son's death. We hope the Nagano Prefectural Police and other investigative authorities will get to the bottom of his death."
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Kim Jong Un orders increased production at munitions plant
+
+*2026-12-17 16:00*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93073_E0000284880_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+North Korean media has reported that leader Kim Jong Un inspected a munitions factory on Wednesday and ordered increased production.
+
+The country's ruling Workers' Party newspaper Rodong Sinmun covered the visit in its Thursday edition.
+
+Photos in the report show Kim inspecting the production process of what appear to be missiles.
+
+The newspaper said Kim praised the factory for its contribution to reinforcing the country's armed forces through the implementation of a plan for producing a major weapon system.
+
+It said Kim also ordered the factory to expand production while ensuring quality.
+
+A South Korean expert says the move likely indicates the weapons have completed the research and experimental stage and have entered the process of mass production for actual combat deployment and exports.
+
+The expert also expressed the view that Kim is likely planning long-term military cooperation with Russia, which continues with its invasion of Ukraine.
+
+Meanwhile, South Korea's military reported that North Korea launched projectiles on Wednesday, including close-range ballistic missiles, from the northwest of the country towards the Yellow Sea, west of the Korean Peninsula. But North Korean media have so far not reported on the launch.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Iran official warns of preemptive attacks on US ships
+
+*2026-12-17 11:28*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92800_E0000283855_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+An Iranian military official has warned that Iran may carry out preemptive strikes against US vessels if they continue the naval blockade.
+
+The head of the Iranian army's Strategic Studies Center told the Iranian media on Wednesday that the country will certainly organize offensive operations if the "enemy" maintains the blockade.
+
+The Secretary of the Supreme National Security Council, Mohsen Rezaei, had posted a message on social media earlier indicating that steps were underway to break the blockade.
+
+Rezaei, who is a close aide to Supreme Leader Ayatollah Mojtaba Khamenei, also wrote, "The armed forces have received their orders, and the next steps will be carried out according to a predetermined timeline."
+
+Clashes have been occurring sporadically in the Strait of Hormuz. Iran claims to have control over the waterway, while the US military has been blocking ships from entering and leaving Iranian ports.
+
+US President Donald Trump has suggested that he will make a decision regarding future plans for the Iran conflict when he meets with Israel's new prime minister, Gadi Eisenkot, next week.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Ukraine-Europe missile system set for early 2027 test
+
+*2026-12-17 15:17*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92849_E0000284345_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+French President Emmanuel Macron says a missile defense system that Ukraine is jointly developing with European and other nations will be tested early next year.
+
+Thirteen countries, including Ukraine, France and Britain, are working on a project to create a shared defense system to counter Russian ballistic missiles.
+
+A meeting was held in Paris on Wednesday to discuss the project. The participants included Macron, Ukrainian President Volodymyr Zelenskyy, and defense industry officials.
+
+Macron later told a news conference that Russia's continued mass production of ballistic and other missiles had been increasing civilian casualties across Ukraine.
+
+He noted that the skies and Ukrainian civilians need to be protected in the short term. He said that is their responsibility.
+
+Macron went on to say that the partners would accelerate the development process and start testing early in 2027.
+
+Zelenskyy stressed the need for an early operational deployment of the system, noting that it is becoming difficult to procure interceptor missiles for the US Patriot air defense system.
+
+Russian forces have been continuing to carry out ballistic missile attacks across Ukraine. Seven people died in Kyiv on Tuesday.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### UK govt. plans to charge every household to fund BBC
+
+*2026-12-17 13:25*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92802_E0000284627_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+The British government announced a new plan on Wednesday for funding public broadcaster, the BBC. It will scrap the current license fee model and replace it with a levy on every household in the country.
+
+Prime Minister Andy Burnham said: "At the moment, 95 percent of people are using BBC services, 80 percent paying the license fee. Obviously, that gives us a problem with the sustainability of the BBC."
+
+Burnham added that it would be dangerous to allow the BBC to fall into decline in an era of misinformation. The BBC has seen license fee revenue decline amid the growing popularity of subscription streaming services.
+
+Some opposition lawmakers are against a mandatory payment by all households, calling it a new tax.
+
+Currently, households are charged 180 pounds, or about 230 dollars, a year to watch or record live TV on any channel, but the government wants all households to pay a lower levy of 150 pounds, or a little over 190 dollars, starting in 2028.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### BOJ starting meeting to decide policy rate
+
+*2026-12-17 11:51*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92801_E0000283907_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+Bank of Japan officials are gathering on Thursday to decide their next policy move.
+
+Expectations have been for the BOJ to raise its key interest rate from about 1.25 percent to around 1.5 percent.
+
+The policymakers are set to announce their decision when the two-day meeting ends on Friday.
+
+This will come after they determined in the last meeting in October that the underlying inflation has reached the central bank's 2 percent target. They said they will focus on keeping price moves stable.
+
+The board members are increasingly concerned that a weaker yen as well as rising food and oil prices is adding to inflationary pressure.
+
+A widely watched measure of what businesses pay each other for goods soared 7.7 percent from a year earlier in November.
+
+If the BOJ decides on a rate increase, it would be a third hike in a single year. That's something that hasn't happened since 1989.
+
+The central bank raised the rate at its meetings in June and September.
+
+At this week's meeting, the policymakers are also expected to discuss how another hike could impact the economy. This comes amid concern that personal spending is weakening due to rising prices.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### CPJ: 341 journalists held in jail around world
+
+*2026-12-17 11:45*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92796_E0000283488_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+The international nonprofit organization Committee to Protect Journalists says governments around the world held at least 341 journalists behind bars as of December 1, exceeding 300 for a sixth straight year.
+
+CPJ issued the report on journalists detained in connection with their work on Wednesday.
+
+By country, China had the largest number at 45, followed by Israel at 37 and Russia at 31.
+
+The organization referred to Japanese journalist Imai Yuki of The Hokkaido Shimbun Press. It said Imai "remains in detention after he was arrested in October 2026 on suspicion of espionage, echoing charges laid recently against other foreign journalists."
+
+CPJ says 56 percent of the imprisoned reporters were jailed on anti-state charges, including espionage, "reflecting pervasive framing of the press as a threat to national security." The report says such cases show "the ways in which authorities try to brand journalism as a subversive act rather than what it is."
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Japanese PM Takaichi finishes G20 visit to US
+
+*2026-12-16 15:27*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92347_E0000280293_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+Japanese Prime Minister Takaichi Sanae has wrapped up her visit to the US for the Group of 20 summit, revealing to reporters on Tuesday several diplomatic developments stemming from the two-day forum.
+
+Takaichi said she met with US President Donald Trump before he sat down for a one-on-one with China's Xi Jinping.
+
+A Japanese government spokesperson said their meeting "reaffirmed the unwavering Japan-US alliance."
+
+Takaichi says she told Trump about the case of a Japanese national who was detained in the Russian region of Sakhalin, in the country's far east.
+
+The prime minister said she spoke with Russian President Vladimir Putin last month about the man, a Hokkaido Shimbun Press reporter who was detained in October.
+
+"I raised the issue of the protection of Japanese nationals to President Putin. I laid out Japan's position in full, and requested the detainee's early release," Takaichi said.
+
+She added: "Today, I asked President Trump for his cooperation on this matter. He responded positively and assured me he would help."
+
+Takaichi also told Trump the Japanese government will in the coming days release its new National Security Strategy, which could have implications for the US.
+
+She then commented on Japan's relationship with China, telling reporters she expressed her condolences to President Xi for the deadly earthquake that struck Gansu Province on Monday.
+
+The two leaders spoke for about a minute and a half through interpreters on Tuesday.
+
+She said: "I asked about the latest developments in their disaster response and offered Japan's assistance if needed. President Xi thanked me for my message of sympathy and filled me in on their response efforts."
+
+Japan and China have built up their ties over many years, she added, saying she hopes to maintain that mutually beneficial relationship.
+
+Takaichi said Tokyo wants to continue dialogue with Beijing in an effort to protect the interests of both countries.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Olympic figure skaters Miura, Kihara announce marriage
+
+*2026-12-16 20:37*
+
+Miura Riku and Kihara Ryuichi, Japan's first Olympic gold medalists in pairs figure skating, have announced their marriage.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92343_E0000280242_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+The couple, known as "Riku-Ryu," updated their social media accounts on Wednesday.
+
+They said they had officially registered their marriage and shared photos of rings on their left ring fingers.
+
+Miura, who is 24, and 34-year-old Kihara teamed up in 2019. They won two world championships thanks to their precision in executing difficult moves such as lifts and their highly synchronized skating.
+
+At the Milano Cortina 2026 Olympic Winter Games in February, Riku-Ryu placed fifth in the short program. But they delivered a stunning performance in the free skate, setting a world record and staging a dramatic comeback to win the gold medal.
+
+The two retired from competitive skating after the Olympics and announced their engagement in August.
+
+They are currently involved in activities such as producing ice shows to promote pairs figure skating.
+
+In their social media posts, they said they will continue to dedicate themselves to promoting pairs skating as professional skaters, while remaining grateful to everyone who cheers them on and supports them.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Foreigners boosting population in Japanese municipalities
+
+*2026-12-15 21:51*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92145_E0000279226_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+NHK has learned that about half of the municipalities in Japan whose population grew from last year saw an increase in the number of foreign residents, while the number of Japanese residents declined.
+
+NHK compared and analyzed population changes from 2025 to 2026 in some 1,700 municipalities nationwide, including Tokyo's 23 wards, based on data from the Basic Resident Register as of January 1. The register is compiled every year by the internal affairs ministry.
+
+The total population grew in 186 municipalities. In about half of them, or 92 municipalities, Japanese residents decreased but foreign residents increased, resulting in overall growth.
+
+The trend is most conspicuous in Tokyo, where 14 municipalities, including Edogawa, Katsushika, Nakano and Shinjuku wards, are among the 92. Osaka City and Nagoya City exhibited similar trends.
+
+Korekawa Yu of the National Institute of Population and Social Security Research points to the positive aspects, such as foreigners supporting community life and economic activities. He says some foreigners are actively contributing to society by joining fire brigades or working as volunteers.
+
+Korekawa adds that whenever there are more new residents, be they foreign or Japanese, problems will arise.
+
+He says the government should support municipalities in order to promote their coexistence.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### China: Xi, Trump discuss Taiwan, Japan, Korean Peninsula
+
+*2026-12-16 19:29*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92667_E0000282339_L.jpg&q=75"></div>
+
+US President Donald Trump and Chinese President Xi Jinping have held their fourth bilateral summit meeting this year. China's Foreign Ministry says the two leaders exchanged views on issues related to Taiwan as well as the situations involving Japan and the Korean Peninsula.
+
+The summit took place on Tuesday in the southern US state of Florida, where the Group of 20 summit was held.
+
+China's Foreign Ministry says the two leaders had an in-depth exchange of views and reached important common understanding on bilateral relations and issues of shared interest.
+
+According to the ministry, Xi said during the bilateral summit that 2026 was a historic and landmark year for the relations between China and the US.
+
+He also said the two sides should stay firmly committed to the vision of a constructive relationship of strategic stability, and respect each other's core interests and major concerns.
+
+The ministry says Trump responded by saying he will maintain close exchanges with Xi and promote the continuous development of the bilateral relationship of strategic stability.
+
+The ministry also says Xi elaborated on Beijing's position on the Taiwan question. According to the ministry, Trump said that the US policy on Taiwan has not changed and Washington does not support the views and actions of the leader of the Taiwan region.
+
+Xi and Trump also discussed situations involving Japan and the Korean Peninsula, according to the ministry.
+
+The meeting came as the issue of export restrictions to China of Nvidia's advanced semiconductors is drawing attention. The Chinese Foreign Ministry says Trump stated that the US is willing to export more semiconductors to China, and the leaders agreed to work together on chips to the benefit of both sides.
+
+Meanwhile, it has not been revealed what the leaders discussed regarding possible guardrails on the development of artificial intelligence and the extension of a trade truce between the two countries, which is set to expire on January 10.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Korean Air completes merger with Asiana Airlines
+
+*2026-12-17 07:07*
+
+South Korea's Asiana Airlines has ceased operations after 38 years following its merger with Korean Air. The combined carrier began operations on Thursday.
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92778_E0000283944_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+Korean Air announced plans to acquire the struggling airline, South Korea's second largest, in 2020. It has since worked to integrate flight operations and obtain approval from the relevant regulatory authorities.
+
+South Korean media say the two airlines' combined annual revenue amounts to 23 trillion won, or roughly 17 billion dollars, making the merged company one of the world's largest airlines.
+
+Korean Air says it will boost international competitiveness by making more efficient use of its fleet.
+
+One of Asiana's final flights, from Tokyo's Haneda Airport, arrived at Gimpo International Airport in Seoul on Wednesday night.
+
+Crowds greeted the crew members at the arrival gate, where labor union members presented them with bouquets.
+
+A Japanese woman living in South Korea who was on the flight said she was sad to see the airline go. She said she had always flown with Asiana because of its friendly crew and wanted to express her gratitude.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### NYT: Nvidia CEO admitted to more relationships
+
+*2026-12-16 19:24*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92675_E0000282666_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+The New York Times is reporting that Nvidia CEO Jensen Huang has admitted to intimate relationships with more foreign women than he previously acknowledged.
+
+The report says lawmakers are examining whether the remarks contradict his earlier congressional testimony.
+
+The revelation came on Tuesday that Huang confessed to the relationships during a closed-door hearing last week with the House Intelligence Committee.
+
+He reportedly acknowledged relationships with a woman in Taiwan and at least one other foreign woman.
+
+Under earlier questioning at another House committee, Huang denied having any intimate relationships with foreign nationals since 2023 other than Alice Huang. She is suspected of having ties with Chinese intelligence.
+
+The Times says a spokesperson for the Nvidia CEO argues his testimony was consistent.
+
+But it cites the view of a law professor that Jensen Huang could face charges of perjury.
+
+He resigned as CEO last month over the scandal. But he was reinstated less than two weeks later.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Japan agrees on resuming Italian prosciutto imports
+
+*2026-12-16 17:38*
+
+Japan's agriculture ministry says it has agreed on conditions for resuming imports of Italian prosciutto.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92556_E0000280825_L.jpg&q=75"></div>
+
+Imports of Italy's dry-cured ham delicacy have been banned in Japan since 2022 after an outbreak of African swine fever.
+
+The two parties have agreed to terms that include curing the meat for at least 400 days.
+
+A panel of experts at the ministry reported that the measure makes the risk of ASF virus entering Japan through Italian prosciutto extremely low.
+
+The ministry says Japan will conduct on-site inspections in Italy and the imports will be allowed only from facilities that meet the conditions.
+
+It says shipments will probably resume as early as next year.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### Japan, Taiwan liaison bodies agree on cooperation
+
+*2026-12-17 07:03*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92757_E0000283620_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+The liaison bodies of Japan and Taiwan say they have agreed to set up a framework for dialogue to promote cooperation and investment in such fields as technological innovation and disaster preparedness.
+
+The Japan-Taiwan Exchange Association and the Taiwan-Japan Relations Association held a meeting in Tokyo on Wednesday. Representatives signed an agreement that calls for advancing comprehensive economic cooperation.
+
+The agreement sets out a framework for dialogue to promote cooperation, as well as trade and investment, in five fields, including economic resilience and technological innovation, disaster prevention and digital trade.
+
+They say topics in further discussions could include ways to strengthen the supply chain in the semiconductor sector, where Japan and Taiwan are deepening cooperation.
+
+During the meeting, the chair of the Japanese association, Sumi Shuzo, said he was convinced that the agreement will contribute to the further development of the Japan-Taiwan economic relationship.
+
+Meanwhile, the Taiwanese association's chair, Hsieh Chang-ting, said he wanted to use the agreement for exchanges in economic security and other areas to further deepen cooperation.
+
+The Japanese side hopes to step up cooperation with Taiwan in a wide range of areas, including the semiconductor supply chain.
+
+The Taiwanese side likely wants to strengthen economic cooperation with Japan as China has been increasing pressure on the administration of President Lai Ching-te.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
+### India coal mine death toll rises to 18
+
+*2026-12-16 21:14*
+
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92720_E0000283370_L.jpg?w=1200&ssl=1&quality=75"></div>
+
+Authorities in eastern India say the death toll from an explosion at a coal mine has climbed to 18. Dozens of workers remain trapped underground.
+
+The families of the workers have gathered near the mine for news of their loved ones.
+
+"We want to see our children," said the mother of a missing miner. "I want to see my son, I want my son to come out alive. He was doing his duty and he should return alive. That's all we want. We just want our children alive."
+
+The explosion occurred on Sunday at a mine in West Bengal State.
+
+Local authorities said one worker was killed immediately and around 50 others were trapped.
+
+Reuters news agency cites officials as saying the death toll has since risen.
+
+A rescue operation is ongoing, with the Indian Army expected to dispatch a team to join. But the company managing the mine says these efforts are being hampered by a toxic gas build-up. Carbon monoxide in the mine has exceeded safe levels after the explosion damaged the ventilation system.
+
+標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
+
+
+---
 ### Reviving Thailand's traditional rice wine 'sato'
 
 *2026-12-16 19:14｜NHK (Japan Broadcasting Corporation)*

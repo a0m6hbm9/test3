@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-17T04:07:00+00:00</updated>
+  <updated>2026-12-17T07:28:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/between-hope-and-regret-south-african-refugees-in-the-us/a-80247126?maca=en-rss-en-all-1573-rdf</id>
+    <title>Between hope and regret: South African refugees in the US</title>
+    <updated>2026-12-17T07:28:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The US Refugee Admissions Program has drawn great controversy over the admission of white Afrikaners from South Africa. While some have chosen to return home, others are happy to press on with their new lives in the US.
+</p>]]></content>
+    <link href="https://www.dw.com/en/between-hope-and-regret-south-african-refugees-in-the-us/a-80247126?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The US Refugee Admissions Program has drawn great controversy over the admission of white Afrikaners from South Africa. While some have chosen to return home, others are happy to press on with their new lives in the US.</summary>
+    <category term="World"/>
+    <published>2026-12-17T07:28:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/us-president-donald-trump-vetoes-epstein-files-bill/a-80246739?maca=en-rss-en-all-1573-rdf</id>
+    <title>US President Donald Trump vetoes Epstein files bill</title>
+    <updated>2026-12-17T07:06:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Trump reportedly called the transparency bill unconstitutional and said it "would harm victims and innocent witnesses."
+</p>]]></content>
+    <link href="https://www.dw.com/en/us-president-donald-trump-vetoes-epstein-files-bill/a-80246739?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Trump reportedly called the transparency bill unconstitutional and said it "would harm victims and innocent witnesses."</summary>
+    <category term="News"/>
+    <published>2026-12-17T07:06:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-rdf</id>
     <title>$200 million of Nvidia chips found in stolen trucks in California</title>
@@ -218,17 +240,6 @@
     <summary>Germany's car industry risks being left behind in the shift to electric mobility, despite record EV registrations. The challenge is to secure a place in the automotive value chain — but where?</summary>
     <category term="Business"/>
     <published>2026-12-16T09:39:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/thyssenkrupp-imports-amazon-tin-to-germany-amid-mining-pollution-probe/a-80231242?maca=en-rss-en-all-1573-rdf</id>
-    <title>Thyssenkrupp imports Amazon tin to Germany amid mining pollution probe</title>
-    <updated>2026-12-16T08:44:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Indigenous communities in Brazil's Amazon fear their lands are being polluted by a nearby tin mine. DW found Thyssenkrupp continued importing tin from its operator even as authorities investigated suspected pollution.
-</p>]]></content>
-    <link href="https://www.dw.com/en/thyssenkrupp-imports-amazon-tin-to-germany-amid-mining-pollution-probe/a-80231242?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Indigenous communities in Brazil's Amazon fear their lands are being polluted by a nearby tin mine. DW found Thyssenkrupp continued importing tin from its operator even as authorities investigated suspected pollution.</summary>
-    <category term="TOP STORIES"/>
-    <published>2026-12-16T08:44:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-all-1573-rdf</id>
@@ -548,16 +559,5 @@
     <summary>EU leaders had hoped to agree on the bloc's next budget before the end of the year. Now negotiations have been pushed back again, raising questions over Europe's spending priorities and future support for Ukraine.</summary>
     <category term="World"/>
     <published>2026-12-11T16:56:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/new-afd-state-premier-shakes-berlin-s-political-establishment/a-80199242?maca=en-rss-en-all-1573-rdf</id>
-    <title>New AfD state premier shakes Berlin's political establishment</title>
-    <updated>2026-12-11T15:56:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The election of Ulrich Siegmund of the far-right AfD to head the state government in Saxony-Anhalt has put the federal government in Berlin under pressure, widening cracks in the governing coalition.
-</p>]]></content>
-    <link href="https://www.dw.com/en/new-afd-state-premier-shakes-berlin-s-political-establishment/a-80199242?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The election of Ulrich Siegmund of the far-right AfD to head the state government in Saxony-Anhalt has put the federal government in Berlin under pressure, widening cracks in the governing coalition.</summary>
-    <category term="Germany"/>
-    <published>2026-12-11T15:56:00+00:00</published>
   </entry>
 </feed>

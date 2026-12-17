@@ -32,8 +32,6 @@
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9c5bd7e719d1b7b82208b370a3fe08a064e03c4c7320a-medium&q=75"></div>
-
 標籤：质问动机是争权或政策分歧 · 安华：策动政变应到此为止、news malaysia
 
 
@@ -94,8 +92,6 @@
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：空军运毒案主嫌今引渡回马助查 · 29人落网警通缉3集团核心人物、news malaysia
 
 
@@ -142,8 +138,6 @@
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：民调：安华支持率上升至56%·57%受访者满意联邦政府表现、news malaysia
 
 
@@ -180,8 +174,6 @@
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：圣诞节农历新年过路费减半·南达：两佳节各享两天优惠、news malaysia
 
 
@@ -217,8 +209,6 @@
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：马印联手追查跨国贩毒网络 · 胡仙：“Mr G”身份有待确认、news malaysia
 
@@ -262,8 +252,6 @@
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：回顾森州过去纷争与挑战 · 依斯迈呈财案时一度哽咽、news malaysia
 
 
@@ -303,8 +291,6 @@
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：水灾治理不能全赖NADMA · 阿末扎希促州政府加强协调、news malaysia
 
@@ -347,8 +333,6 @@
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：空军基地运毒案：大卫乌丁已移交大马警方、news malaysia
 
@@ -393,8 +377,6 @@
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施、news malaysia
 
@@ -448,8 +430,6 @@
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：公立大专无线网络计划近尾声·张念群：预计本月底全面完工、news malaysia
 
 
@@ -478,47 +458,7 @@
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9c5bd7e719d1b7b82208b370a3fe08a064e03c4c7320a-medium&q=75"></div>
-
 標籤：建筑业职安条例暂采审慎执法 · 人资部：宽限至明年6月30日、news malaysia
-
-
----
-### 黄金投资案：警接113宗投报 · 捕3名代理助查
-
-*2026-12-16 18:35｜BERNAMA*
-
-黄金投资案：警接113宗投报 · 捕3名代
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/fbf4599bba6340f4055d37308f47293f6b22695a0f454?w=1200&ssl=1&quality=75"></div>
-
-（吉隆坡16日马新社讯）截至今天，警方一共接获113宗有关斯里士曼丹（Sri Semantan）金店黄金投资计划的投报，损失总额达193万6097令吉99仙。
-
-武吉阿曼商业罪案调查局总监拿督鲁斯迪说，警方援引刑事法典第420条文（欺诈）及第406条文（失信），开启23份调查档案。
-
-他今天发文告说，该局也逮捕3名充当代理的人士，以协助调查此案。
-
-他说：“该计划的运作方式涉及提供各种黄金储存、投资及买卖配套。
-
-“当中包括客户获献议在6个月内每月领取回酬，并获承诺归还原有黄金或交予客户同等重量的新黄金，胥视所选择的配套。
-
-“其他配套也包括以数码方式购买及储存黄金（e-gold），以及向客户献议出售黄金后可每月领取溢价（特别回购）。”
-
-鲁斯迪说，警方仍在进行深入调查，包括向证人录取口供，以及研究相关文件和交易记录。
-
-他指出，警方致力以独立、透明及专业的方式，依法展开每一项调查工作。
-
-“任何怀疑本身已受骗的人士，也受促报案以协助调查。”
-
-根据媒体上周四的报道，警方在对有关黄金投资计划展开调查后，已逮捕12人及冻结总额超过318万令吉的34个银行户头。
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：黄金投资案：警接113宗投报 · 捕3名代理助查、news malaysia
 
 
 ---
@@ -557,8 +497,6 @@
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：社媒平台明年推年龄验证·通讯委会将展开合规审计、news malaysia
 
@@ -603,8 +541,6 @@
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
@@ -658,8 +594,6 @@
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
 
@@ -684,6 +618,8 @@
 
 RelatedNews Recommended
 
+减少民众重复跑柜台办事 · 三苏促检讨程序定下目标
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁
@@ -691,10 +627,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
 质问动机是争权或政策分歧 · 安华：策动政变应到此为止
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
-建筑业职安条例暂采审慎执法 · 人资部：宽限至明年6月30日
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -729,8 +661,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9c5bd7e719d1b7b82208b370a3fe08a064e03c4c7320a-medium&q=75"></div>
 
 標籤：安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁、news malaysia
 
@@ -780,8 +710,6 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：MIMOS研发转为市场导向 · 科技创新须解决实际问题、news malaysia
 
 
@@ -817,8 +745,6 @@ SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia
 
@@ -1024,8 +950,6 @@ PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao�
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：第 21 届 PropertyGuru 亚洲不动产奖总决赛、树立了横跨 13 个多元且富有弹性的市场的卓越地产标准、news malaysia
 
 
@@ -1061,8 +985,6 @@ PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao�
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
 
@@ -1101,8 +1023,6 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼、news malaysia
 
@@ -1145,8 +1065,6 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场、news malaysia
 
@@ -1192,8 +1110,6 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：政府推“由大马制造” 议程·冀本地企业拥自主IP品牌、news malaysia
 
 
@@ -1228,8 +1144,6 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项、news malaysia
 
 
@@ -1263,8 +1177,6 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作、news malaysia
 
@@ -1304,9 +1216,41 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
+標籤：政府研究开放亚罗士打周边土地 · 安华：外资对居林科技园兴趣浓、news malaysia
+
+
+---
+### 减少民众重复跑柜台办事 · 三苏促检讨程序定下目标
+
+*2026-12-17 15:34｜BERNAMA*
+
+（莎阿南17日马新社讯）政府继续把廉正与良好治理列为应对当前课题与挑战的优先事项，并已推行多项措施以加强公共服务领域的良好价值文化。
+
+政府首席秘书丹斯里三苏阿兹里说，价值观与良好治理是公共服务改革议程（ARPA）的核心，政府首席秘书办公室、公共服务局及执法机构通过合作，推动相关工作。
+
+他说，已落实的措施包括于上月13日发出的“落实与强化廉正文化倡议”指示函，这项倡议相信将在下一次内阁会议上提呈。
+
+他今日在2026年全国公共服务改革大会开幕礼，在会上致词时这么说。大会主题是“加速落实、强化改革”，并由首相拿督斯里安华主持开幕。
+
+出席者包括通讯部长拿督斯里法米、公共服务局总监拿督阿都哈林等人。
+
+另外，他也提醒所有政府机构加强和完善各层级的改革行动计划，并将落实已规划的改善措施列为明年的优先事项。
+
+他说，各机构必须找出经常导致申请者必须多次亲临柜台办事，并征询负责处理相关事务的官员及工作人员的意见，以查明问题根源。
+
+三苏阿兹里说，各机构也必须检讨相关办事程序，找出导致决策延误的环节，并厘清解决问题的责任单位，同时订下落实期限及具体改善目标，让民众能够评估改革成效。
+
+“这是因为人民是根据自身感受来评估，而非根据他们所阅读的内容。”
+
+他说，大会将通过6场论坛及与各州政府秘书举行的全体会议，讨论公务员尤其是前线人员实际面对的困难。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
 
-標籤：政府研究开放亚罗士打周边土地 · 安华：外资对居林科技园兴趣浓、news malaysia
+標籤：减少民众重复跑柜台办事 · 三苏促检讨程序定下目标、news malaysia
 
 
 ---
@@ -1326,6 +1270,8 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 
 RelatedNews Recommended
 
+减少民众重复跑柜台办事 · 三苏促检讨程序定下目标
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁
@@ -1333,10 +1279,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
 质问动机是争权或政策分歧 · 安华：策动政变应到此为止
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
-建筑业职安条例暂采审慎执法 · 人资部：宽限至明年6月30日
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -1371,8 +1313,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：拉赫蒙结束访问离马、news malaysia
 
@@ -1418,8 +1358,6 @@ RelatedNews Recommended
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
 
@@ -1449,8 +1387,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
@@ -1492,8 +1428,6 @@ RelatedNews Recommended
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
 
@@ -1525,8 +1459,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制、news malaysia
 
@@ -1563,8 +1495,6 @@ SOURCE: YYForce Inc.
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：YYForce Inc. (NASDAQ: YFOR) 宣布回购 75、748 股 A 类普通股、news malaysia
 
@@ -1620,8 +1550,6 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：NetBox Labs 获得 8、500 万美元 C 轮融资、助力企业应对 Ai 发展带来的网络管理挑战、吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资、news malaysia
 
 
@@ -1658,6 +1586,8 @@ SOURCE: Dorsett Kai Tak, Hong Kong --BERNAMA
 
 RelatedNews Recommended
 
+减少民众重复跑柜台办事 · 三苏促检讨程序定下目标
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁
@@ -1665,10 +1595,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
 质问动机是争权或政策分歧 · 安华：策动政变应到此为止
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
-建筑业职安条例暂采审慎执法 · 人资部：宽限至明年6月30日
 
 標籤：香港启德帝盛酒店荣获2025 香港环境卓越大奖铜奖、news malaysia
 
@@ -1704,6 +1630,8 @@ SOURCE: Space42 PLC --BERNAMA
 
 RelatedNews Recommended
 
+减少民众重复跑柜台办事 · 三苏促检讨程序定下目标
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁
@@ -1711,10 +1639,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
 质问动机是争权或政策分歧 · 安华：策动政变应到此为止
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
-建筑业职安条例暂采审慎执法 · 人资部：宽限至明年6月30日
 
 標籤：Space42 与 Viasat 携手成立 Equatys、news malaysia
 
@@ -1740,8 +1664,6 @@ RS Hyper 在高并发作业、路径密度、取货效率、运营安全和工�
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：彰显紧凑空间内的高吞吐能力、news malaysia
 
 
@@ -1764,6 +1686,8 @@ SOURCE: Denodo Technologies Inc. (“Denodo”)
 
 RelatedNews Recommended
 
+减少民众重复跑柜台办事 · 三苏促检讨程序定下目标
+
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁
@@ -1771,10 +1695,6 @@ RelatedNews Recommended
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
 
 质问动机是争权或政策分歧 · 安华：策动政变应到此为止
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
-
-建筑业职安条例暂采审慎执法 · 人资部：宽限至明年6月30日
 
 標籤：news malaysia
 
@@ -1827,7 +1747,5 @@ SOURCE: Nearhuman Ltd
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/6e27ed696cc7a2c68250a5609608ecf56b2381cf1f990-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c488e0c7477c2b9223dfbce619293e295eb67e0923515-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：Nearhuman 推出 MDP、以便于 AI 智能体操控联网硬件、news malaysia

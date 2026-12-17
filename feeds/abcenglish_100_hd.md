@@ -8,7 +8,7 @@ Australia's T20 captain Mitch Marsh could be slapped with a lifetime ban from th
 
 
 ---
-### Driver jailed for hitting two schoolboys has sentence appeal dismissed
+### Drug-fuelled driver who struck schoolboys has sentence appeal dismissed
 
 *2026-12-17 06:31｜Harry Frost*
 
@@ -18,7 +18,7 @@ A man sentenced to 13 years in jail after hitting two Canberra boys with a stole
 
 
 ---
-### After a bad year, Albanese says it's not too late to win people back
+### Deja vu as Albanese limps towards the end of the year
 
 *2026-12-17 06:31｜Courtney Gould*
 
@@ -38,7 +38,7 @@ A delivery driver who twice reported being lost almost drove onto a runway at To
 
 
 ---
-### Canberra GPs now allowed to diagnose ADHD and prescribe medication
+### Canberra GPs given new powers to make 'life changing' ADHD diagnosis
 
 *2026-12-17 06:27｜Lily Nothling*
 
@@ -48,7 +48,7 @@ New reforms are making it cheaper and easier for Canberrans to be diagnosed with
 
 
 ---
-### Man dies after car collides with bus at Canberra roundabout
+### Man dies, others injured after car collides with public bus
 
 *2026-12-17 06:06｜Niki Burnside*
 

@@ -1,3 +1,67 @@
+### 减少民众重复跑柜台办事 三苏促检讨程序定下目标
+
+*2026-12-17 07:40｜马新社*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/dcf4682e190c923de8f48932a7434361.jpg?w=1200&ssl=1&quality=75" alt="减少民众重复跑柜台办事 三苏促检讨程序定下目标"></div><p align="center"><em>减少民众重复跑柜台办事 三苏促检讨程序定下目标</em></p>
+
+（莎阿南17日讯）政府继续把廉正与良好治理列为应对当前课题与挑战的优先事项，并已推行多项措施以加强公共服务领域的良好价值文化。
+
+政府首席秘书丹斯里三苏阿兹里说，价值观与良好治理是公共服务改革议程（ARPA）的核心，政府首席秘书办公室、公共服务局及执法机构通过合作，推动相关工作。
+
+他说，已落实的措施包括于上月13日发出的“落实与强化廉正文化倡议”指示函，这项倡议相信将在下一次内阁会议上提呈。
+
+他今日在2026年全国公共服务改革大会开幕礼，在会上致词时这么说。大会主题是“加速落实、强化改革”，并由首相拿督斯里安华主持开幕。
+
+出席者包括通讯部长拿督斯里法米、公共服务局总监拿督阿都哈林等人。
+
+另外，他也提醒所有政府机构加强和完善各层级的改革行动计划，并将落实已规划的改善措施列为明年的优先事项。
+
+他说，各机构必须找出经常导致申请者必须多次亲临柜台办事，并征询负责处理相关事务的官员及工作人员的意见，以查明问题根源。
+
+三苏阿兹里说，各机构也必须检讨相关办事程序，找出导致决策延误的环节，并厘清解决问题的责任单位，同时订下落实期限及具体改善目标，让民众能够评估改革成效。
+
+“这是因为人民是根据自身感受来评估，而非根据他们所阅读的内容。”
+
+他说，大会将通过6场论坛及与各州政府秘书举行的全体会议，讨论公务员尤其是前线人员实际面对的困难。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/01/aa4e0aa797a88c75c76c9d37f058317b.jpg?w=1200&ssl=1&quality=75" alt="公务员禁用Waze 山苏阿兹里：仅限执行公务期间"></div><p align="center"><em>公务员禁用Waze 山苏阿兹里：仅限执行公务期间</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2020/11/70a4c177a1e85b34c8856ab88980c499.jpg?w=1200&ssl=1&quality=75" alt="顾及信息安全与行动数据风险 政府即日起禁公务员用Waze"></div><p align="center"><em>顾及信息安全与行动数据风险 政府即日起禁公务员用Waze</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/c21ffa1d02862334b446556a296420ef.jpg?w=1200&ssl=1&quality=75" alt="祖哈迪受委沙巴联邦秘书"></div><p align="center"><em>祖哈迪受委沙巴联邦秘书</em></p>
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/c8076dcb432c24f16743f055cb121ab0.jpg?w=1200&ssl=1&quality=75" alt="496项繁文缛节改革项目完成 山苏：政府节省32亿合规成本"></div><p align="center"><em>496项繁文缛节改革项目完成 山苏：政府节省32亿合规成本</em></p>
+
+標籤：首席秘书、三苏阿兹里、公共服务
+
+
+---
+### 陈尸学校通风系统 美警查9岁女童死因
+
+*2026-12-17 07:34｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0a13be644adb58dc488c0f5f53c4737e.webp?w=1200&ssl=1&quality=75" alt="陈尸学校通风系统 美警查9岁女童死因"></div><p align="center"><em>陈尸学校通风系统 美警查9岁女童死因</em></p>
+
+（华盛顿17日讯）美国密苏里州圣路易斯一名9岁女童被发现困在一所小学的通风系统内，送院后不治身亡，警方目前正调查事件起因。
+
+据俄罗斯卫星通讯社及俄新社报道，圣路易斯警察局长罗伯特特雷西在记者会上表示，警方于当地时间上午约8时30分接获校方通报，指一名学生被发现身处学校暖气及空调系统内的一台大型风扇中。
+
+紧急救援人员接报后赶抵现场，尝试抢救女童，但最终未能挽回其性命。女童随后在医院宣告不治。
+
+特雷西指出，警方目前正展开调查，以厘清女童如何进入学校的通风系统。
+
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/924dd65f9376e09ac65a64869d724225.webp?w=1200&ssl=1&quality=75" alt="7岁女童酒店泳池溺水 抢救4天后不治"></div><p align="center"><em>7岁女童酒店泳池溺水 抢救4天后不治</em></p>
+
+8岁女童泳池内昏迷送院不治 警方调查排除刑事成分
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F420d949456963ebc4cf0cad59000cc21.webp&q=75" alt="8岁女童泳池内昏迷送院不治 警方调查排除刑事成分"></div>
+
+女学生疑呼吸道阻塞呼吸困难 父亲急救无效痛失爱女
+
+標籤：女童、死亡
+
+
+---
 ### 明年起禁售瓶装电子烟烟油 李霖泰促加强执法
 
 *2026-12-17 07:05｜雪兰莪媒体团队*
@@ -144,11 +208,11 @@ MBSA全体职员承诺与市长 齐心加强服务传递
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8245ac112713e91f8104de227da8b843.jpg?w=1200&ssl=1&quality=75" alt="元首谕令陆兆福复职 续推国家交通发展议程"></div><p align="center"><em>元首谕令陆兆福复职 续推国家交通发展议程</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f77935024def7159fc2341f5487dc703.jpg?w=1200&ssl=1&quality=75" alt="安华：年拨10亿仍不足应付债务 联土局完整报告料明年初呈内阁"></div><p align="center"><em>安华：年拨10亿仍不足应付债务 联土局完整报告料明年初呈内阁</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/322425f6af98b2693d38f94bfce362e6.jpg?w=1200&ssl=1&quality=75" alt="民调：安华满意度升至56% 成唯一正净满意度领袖"></div><p align="center"><em>民调：安华满意度升至56% 成唯一正净满意度领袖</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F322425f6af98b2693d38f94bfce362e6.jpg&q=75" alt="民调：安华满意度升至56% 成唯一正净满意度领袖"></div><p align="center"><em>民调：安华满意度升至56% 成唯一正净满意度领袖</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/94b0594b135c73a7d020b162576b3b84.jpg?w=1200&ssl=1&quality=75" alt="PHB亏损逐年收窄至910万 安华：预计明年恢复盈利"></div><p align="center"><em>PHB亏损逐年收窄至910万 安华：预计明年恢复盈利</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F94b0594b135c73a7d020b162576b3b84.jpg&q=75" alt="PHB亏损逐年收窄至910万 安华：预计明年恢复盈利"></div><p align="center"><em>PHB亏损逐年收窄至910万 安华：预计明年恢复盈利</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/6c2794733bedbea61d0728042276e693.jpg?w=1200&ssl=1&quality=75" alt="F1阔别近10年重返雪邦 安华：成2026年大马光荣时刻"></div><p align="center"><em>F1阔别近10年重返雪邦 安华：成2026年大马光荣时刻</em></p>
 
 標籤：安华、推翻政府、国家元首
 
@@ -394,7 +458,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 出席活动的嘉宾包括马来西亚林氏宗亲总会总会长丹斯里林福山，以及华总副总会长兼马六甲中华大会堂主席房有平等。
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/13baa2dd70612d1093f23bc35c83eb2d.jpg?w=1200&ssl=1&quality=75" alt="林家全倡汤圆申请清真认证 推动中华文化走入多元社会"></div><p align="center"><em>林家全倡汤圆申请清真认证 推动中华文化走入多元社会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F13baa2dd70612d1093f23bc35c83eb2d.jpg&q=75" alt="林家全倡汤圆申请清真认证 推动中华文化走入多元社会"></div><p align="center"><em>林家全倡汤圆申请清真认证 推动中华文化走入多元社会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/8badb2edbf72b25f92a8083652077b3e.jpg?w=1200&ssl=1&quality=75" alt="华总促政府发放重考援助金 减轻42万SPM考生负担"></div><p align="center"><em>华总促政府发放重考援助金 减轻42万SPM考生负担</em></p>
 
@@ -438,9 +502,9 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F06%2F99de90c831c4b886769140e2159a9bb3.jpg&q=75" alt="黄金投资案：警接113宗投报 捕3名代理助查"></div><p align="center"><em>黄金投资案：警接113宗投报 捕3名代理助查</em></p>
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=1200&ssl=1&quality=75" alt="公路鲁莽驾驶霸凌女司机 警方追查涉案男子下落"></div><p align="center"><em>公路鲁莽驾驶霸凌女司机 警方追查涉案男子下落</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75" alt="公路鲁莽驾驶霸凌女司机 警方追查涉案男子下落"></div><p align="center"><em>公路鲁莽驾驶霸凌女司机 警方追查涉案男子下落</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c97d8a4f1bd99d95ab5dde25faf90ed.jpg&q=75" alt="玻州警员涉毒品案被捕 毒品原拟运往巴生谷分销"></div><p align="center"><em>玻州警员涉毒品案被捕 毒品原拟运往巴生谷分销</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6c97d8a4f1bd99d95ab5dde25faf90ed.jpg?w=1200&ssl=1&quality=75" alt="玻州警员涉毒品案被捕 毒品原拟运往巴生谷分销"></div><p align="center"><em>玻州警员涉毒品案被捕 毒品原拟运往巴生谷分销</em></p>
 
 標籤：印尼警方、国际机场、警方、胡申奥马
 
@@ -756,44 +820,6 @@ Suhaila Shahrul Annuar
 
 
 ---
-### 蔡伟杰走访雪州大学 盼整合资源惠及万挠居民
-
-*2026-12-17 03:31｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/272ae70dbaad74fbd1536eb121d4676f.jpg?w=1200&ssl=1&quality=75" alt="蔡伟杰走访雪州大学 盼整合资源惠及万挠居民"></div><p align="center"><em>蔡伟杰走访雪州大学 盼整合资源惠及万挠居民</em></p>
-
-（莎阿南17日讯）万挠区州议员蔡伟杰日前走访雪兰莪大学（UNISEL）八丁燕带校园，与校方交流学术发展，并探讨大学与其负责的智库CROSS在政策研究及学术领域的合作机会，期望借助大学资源，让万挠居民尤其年轻一代受惠。
-
-蔡伟杰在脸书发文指出，此行获得雪州大学校长拿督哈山及校方团队热情接待。
-
-他说，雪州大学是马来西亚首所由州政府创办的大学，不仅校园环境宽敞优美，也具备良好的学习条件。
-
-他表示，此次访问除了进行学术交流，也针对大学与智库CROSS未来在政策研究及学术领域的合作空间交换意见，并探讨如何整合大学资源，让万挠居民，尤其是年轻一代有机会受惠。
-
-他认为，大学不仅肩负培育人才的使命，也能成为推动社区发展的重要伙伴，并期待未来促成更多实质合作。
-
-万挠甘榜双溪峇高沟渠堵塞获清理 道路同步修复
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/073418d1907bfc740525ba5f64e9d097.jpg?w=1200&ssl=1&quality=75" alt="万挠甘榜双溪峇高沟渠堵塞获清理 道路同步修复"></div>
-
-万挠甘榜肯南加礼堂加顶铺砖 打造舒适社区活动空间
-
-Suhaila Shahrul Annuar
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/3b56c849fbb22383264151f84f1c3c89.jpg?w=1200&ssl=1&quality=75" alt="万挠甘榜肯南加礼堂加顶铺砖 打造舒适社区活动空间"></div>
-
-蔡伟杰促10至12月生日会员 24日前申领SMUE购物券
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/88f737439ef8c0e18405205756db46a4.jpg?w=1200&ssl=1&quality=75" alt="蔡伟杰促10至12月生日会员 24日前申领SMUE购物券"></div>
-
-接连发生破门行窃案 万挠新村受促成立治安小组防范
-
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/45893bbd89ec4343ace3772377e00442.jpg?w=1200&ssl=1&quality=75" alt="接连发生破门行窃案 万挠新村受促成立治安小组防范"></div>
-
-標籤：蔡伟杰、雪州大学、UNISEL、万挠、资源
-
-
----
 ### 涉滥用空军资产运毒案 大卫乌丁为集团首脑左右手
 
 *2026-12-17 03:20｜雪兰莪媒体团队*
@@ -840,7 +866,7 @@ Suhaila Shahrul Annuar
 
 *2026-12-17 02:28｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F0fa9f1887db4caafeae863dbd8052518.jpg&q=75" alt="Meta联手全球执法机构打诈 删除逾24.5万个脸书及IG账号"></div><p align="center"><em>Meta联手全球执法机构打诈 删除逾24.5万个脸书及IG账号</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/0fa9f1887db4caafeae863dbd8052518.jpg?w=1200&ssl=1&quality=75" alt="Meta联手全球执法机构打诈 删除逾24.5万个脸书及IG账号"></div><p align="center"><em>Meta联手全球执法机构打诈 删除逾24.5万个脸书及IG账号</em></p>
 
 （新加坡17日讯） Meta联手全球执法机构展开大规模反诈骗行动，包括马来西亚皇家警察在内，成功删除超过24万5000个与诈骗中心有关的脸书及Instagram账号。
 
@@ -860,9 +886,9 @@ Meta透露，此次遭瓦解的大部分诈骗网络，相信主要以澳洲、�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F11483084c58c75478c8d168f691c40e1.jpg&q=75" alt="黄金投资骗案再捕5人 累计21人落网包括网红"></div><p align="center"><em>黄金投资骗案再捕5人 累计21人落网包括网红</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F9e601d7b4158ae70d7f143b054046bee.webp&q=75" alt="刷TikTok坠虚拟投资广告 退休会计师被骗逾44万"></div><p align="center"><em>刷TikTok坠虚拟投资广告 退休会计师被骗逾44万</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/9e601d7b4158ae70d7f143b054046bee.webp?w=1200&ssl=1&quality=75" alt="刷TikTok坠虚拟投资广告 退休会计师被骗逾44万"></div><p align="center"><em>刷TikTok坠虚拟投资广告 退休会计师被骗逾44万</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2c8883a7bfa018e2390a358acb753578.jpg&q=75" alt="雪州警方捣破6诈骗集团 逮捕38人起获逾17万财物"></div><p align="center"><em>雪州警方捣破6诈骗集团 逮捕38人起获逾17万财物</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2c8883a7bfa018e2390a358acb753578.jpg?w=1200&ssl=1&quality=75" alt="雪州警方捣破6诈骗集团 逮捕38人起获逾17万财物"></div><p align="center"><em>雪州警方捣破6诈骗集团 逮捕38人起获逾17万财物</em></p>
 
 標籤：诈骗、Meta
 
@@ -874,7 +900,7 @@ Meta透露，此次遭瓦解的大部分诈骗网络，相信主要以澳洲、�
 
 泰国警方联同军方突击曼谷廊曼区出租屋，逮捕3名马来西亚籍男子，起获约148公斤冰毒，估计价值1900万泰铢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2f5a6d989b593c8d1cd1608448e80876.webp&q=75" alt="深夜搬运大包裹引民众举报 3大马男子藏148袋冰毒被捕"></div><p align="center"><em>深夜搬运大包裹引民众举报 3大马男子藏148袋冰毒被捕</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2f5a6d989b593c8d1cd1608448e80876.webp?w=1200&ssl=1&quality=75" alt="深夜搬运大包裹引民众举报 3大马男子藏148袋冰毒被捕"></div><p align="center"><em>深夜搬运大包裹引民众举报 3大马男子藏148袋冰毒被捕</em></p>
 
 （曼谷17日讯）泰国警方联同军方突击搜查曼谷廊曼区一间可疑出租屋，逮捕3名涉嫌参与黑帮网络及贩毒活动的马来西亚籍男子，并起获约148袋、总重约148公斤的冰毒，估计价值1900万泰铢（约233万7000令吉）。
 
@@ -894,9 +920,9 @@ Meta透露，此次遭瓦解的大部分诈骗网络，相信主要以澳洲、�
 
 据泰国当地媒体报道，3名嫌犯及起获的证物已移交查案官，以展开进一步调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fc9724bbdcb4e4c3631030bd028122ab0.jpg&q=75" alt="曼谷暴雨成灾 数千人撤往疏散中心"></div><p align="center"><em>曼谷暴雨成灾 数千人撤往疏散中心</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/c9724bbdcb4e4c3631030bd028122ab0.jpg?w=1200&ssl=1&quality=75" alt="曼谷暴雨成灾 数千人撤往疏散中心"></div><p align="center"><em>曼谷暴雨成灾 数千人撤往疏散中心</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F785b06d988b23ab943fb2dfd1617cd72.jpg&q=75" alt="空军军官涉毒案震惊全国 分析员促查幕后黑手与保护伞"></div><p align="center"><em>空军军官涉毒案震惊全国 分析员促查幕后黑手与保护伞</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/785b06d988b23ab943fb2dfd1617cd72.jpg?w=1200&ssl=1&quality=75" alt="空军军官涉毒案震惊全国 分析员促查幕后黑手与保护伞"></div><p align="center"><em>空军军官涉毒案震惊全国 分析员促查幕后黑手与保护伞</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F577fe46d56e80e8b0949b85576edda7e.jpg&q=75" alt="吉打海域90分钟追逐战 水警截获519万令吉冰毒"></div><p align="center"><em>吉打海域90分钟追逐战 水警截获519万令吉冰毒</em></p>
 
@@ -912,7 +938,7 @@ Meta透露，此次遭瓦解的大部分诈骗网络，相信主要以澳洲、�
 
 内政部数据显示，外国执法当局今年侦破61宗涉及从大马出发路线的毒品走私案，起获1927.50公斤毒品，市值8755万令吉，逮捕85人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F383f2369d163bc2f902455ba573aca66.jpg&q=75" alt="今年破61宗涉大马出发毒品案 起获逾1927公斤毒品捕85人"></div><p align="center"><em>今年破61宗涉大马出发毒品案 起获逾1927公斤毒品捕85人</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/383f2369d163bc2f902455ba573aca66.jpg?w=1200&ssl=1&quality=75" alt="今年破61宗涉大马出发毒品案 起获逾1927公斤毒品捕85人"></div><p align="center"><em>今年破61宗涉大马出发毒品案 起获逾1927公斤毒品捕85人</em></p>
 
 （吉隆坡17日讯）内政部数据显示，外国执法当局今年共侦破61宗涉及从马来西亚出发路线的毒品走私案，起获各类毒品总重1927.50公斤，市值达8755万令吉，并逮捕85人。
 
@@ -932,135 +958,53 @@ Meta透露，此次遭瓦解的大部分诈骗网络，相信主要以澳洲、�
 
 内政部补充，内阁已于今年8月19日批准涵盖17项实质建议的《吉隆坡国际机场及国家国际入境处安全改善与缓解行动计划》，目前正分阶段落实。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F9a8ed0cee0c1e5e272f715d2c3ceb8e4.jpg&q=75" alt="警察总长：加强跨境合作 全力追缉空军资产运毒案夫妻"></div><p align="center"><em>警察总长：加强跨境合作 全力追缉空军资产运毒案夫妻</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/9a8ed0cee0c1e5e272f715d2c3ceb8e4.jpg?w=1200&ssl=1&quality=75" alt="警察总长：加强跨境合作 全力追缉空军资产运毒案夫妻"></div><p align="center"><em>警察总长：加强跨境合作 全力追缉空军资产运毒案夫妻</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F25c39a37c6683d1b105f0bc3caa2a3fb.jpg&q=75" alt="KLIA安检升级见效 起获毒品总值增至近4倍"></div><p align="center"><em>KLIA安检升级见效 起获毒品总值增至近4倍</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/25c39a37c6683d1b105f0bc3caa2a3fb.jpg?w=1200&ssl=1&quality=75" alt="KLIA安检升级见效 起获毒品总值增至近4倍"></div><p align="center"><em>KLIA安检升级见效 起获毒品总值增至近4倍</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c97d8a4f1bd99d95ab5dde25faf90ed.jpg&q=75" alt="玻州警员涉毒品案被捕 毒品原拟运往巴生谷分销"></div><p align="center"><em>玻州警员涉毒品案被捕 毒品原拟运往巴生谷分销</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6c97d8a4f1bd99d95ab5dde25faf90ed.jpg?w=1200&ssl=1&quality=75" alt="玻州警员涉毒品案被捕 毒品原拟运往巴生谷分销"></div><p align="center"><em>玻州警员涉毒品案被捕 毒品原拟运往巴生谷分销</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F577fe46d56e80e8b0949b85576edda7e.jpg&q=75" alt="警方旺吉辇突击走私集团 起获328公斤冰毒"></div><p align="center"><em>警方旺吉辇突击走私集团 起获328公斤冰毒</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/577fe46d56e80e8b0949b85576edda7e.jpg?w=1200&ssl=1&quality=75" alt="警方旺吉辇突击走私集团 起获328公斤冰毒"></div><p align="center"><em>警方旺吉辇突击走私集团 起获328公斤冰毒</em></p>
 
 標籤：毒品、内政部、走私
 
 
 ---
-### Sidec首办AI人形机器人足球赛 16大学队伍同场竞技
+### 蔡伟杰走访雪州大学 盼整合资源惠及万挠居民
 
-*2026-12-17 02:00｜雪兰莪媒体团队*
+*2026-12-17 03:31｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7e0febfe74497f01ee59c8fa9f0e532c.jpg&q=75" alt="Sidec首办AI人形机器人足球赛 16大学队伍同场竞技"></div><p align="center"><em>Sidec首办AI人形机器人足球赛 16大学队伍同场竞技</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/272ae70dbaad74fbd1536eb121d4676f.jpg?w=1200&ssl=1&quality=75" alt="蔡伟杰走访雪州大学 盼整合资源惠及万挠居民"></div><p align="center"><em>蔡伟杰走访雪州大学 盼整合资源惠及万挠居民</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbe7e7f8d4ecfbe789a8f7067717f3ea5.jpg&q=75"></div>
+（莎阿南17日讯）万挠区州议员蔡伟杰日前走访雪兰莪大学（UNISEL）八丁燕带校园，与校方交流学术发展，并探讨大学与其负责的智库CROSS在政策研究及学术领域的合作机会，期望借助大学资源，让万挠居民尤其年轻一代受惠。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff65965772d47473a8cbddaf885eccbf4.jpg&q=75"></div>
+蔡伟杰在脸书发文指出，此行获得雪州大学校长拿督哈山及校方团队热情接待。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F86e8e3cb66cd8cf7ef615e6ca2901041.jpg&q=75"></div>
+他说，雪州大学是马来西亚首所由州政府创办的大学，不仅校园环境宽敞优美，也具备良好的学习条件。
 
-（吉隆坡17日讯）马来西亚首届全自主人工智能（AI）人形机器人足球赛，吸引来自全国16所大学的队伍参与，展示各自研发的机器人技术，并通过实战考验人工智能的自主操作能力。
+他表示，此次访问除了进行学术交流，也针对大学与智库CROSS未来在政策研究及学术领域的合作空间交换意见，并探讨如何整合大学资源，让万挠居民，尤其是年轻一代有机会受惠。
 
-这项2026年人工智能机器人挑战赛（ARC 2026），于12月4日至6日在白沙罗高原柏威年广场的The Arena举行。
+他认为，大学不仅肩负培育人才的使命，也能成为推动社区发展的重要伙伴，并期待未来促成更多实质合作。
 
-雪兰莪资讯科技及数码经济机构（Sidec）昨日发文告指出，各参赛队伍必须自行编写程序，让人形机器人运用人工智能技术自主踢足球，比赛期间完全禁止使用遥控装置。
+万挠甘榜双溪峇高沟渠堵塞获清理 道路同步修复
 
-参赛学生来自全国16所大学，并通过马来西亚先进半导体学院（ASEM）与大马人工智能机器人协会（MARS）联合推动的培训计划，免费接受人形机器人技术培训。
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/073418d1907bfc740525ba5f64e9d097.jpg?w=1200&ssl=1&quality=75" alt="万挠甘榜双溪峇高沟渠堵塞获清理 道路同步修复"></div>
 
-“最终夺冠的队伍将有机会代表大马，参加2027年举行的国际赛事。”
+万挠甘榜肯南加礼堂加顶铺砖 打造舒适社区活动空间
 
-这项赛事由MARS与Jorvix Robotics联合主办，旨在让我国年轻人获得实体人工智能（Physical AI）的实践经验，同时加强大学与工业界之间的长期合作。
+Suhaila Shahrul Annuar
 
-文告指出，赛事期间也交换了3项合作协议，以推动我国机器人及智能自动化领域的发展。
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/3b56c849fbb22383264151f84f1c3c89.jpg?w=1200&ssl=1&quality=75" alt="万挠甘榜肯南加礼堂加顶铺砖 打造舒适社区活动空间"></div>
 
-其中，Sidec与Jorvix签署合作备忘录，推动机器人技术在雪州的商业应用。
+蔡伟杰促10至12月生日会员 24日前申领SMUE购物券
 
-根据协议，Jorvix计划在雪州开展业务，并与制造商、物流中心、房地产管理业者、零售商、酒店业及政府机构合作，展开机器人技术试点项目。
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/88f737439ef8c0e18405205756db46a4.jpg?w=1200&ssl=1&quality=75" alt="蔡伟杰促10至12月生日会员 24日前申领SMUE购物券"></div>
 
-相关应用涵盖包裹及仓库处理、物料运输，以及其他重复性工作。
+接连发生破门行窃案 万挠新村受促成立治安小组防范
 
-Jorvix也将聘请及培训本地机器人工程师、操作员与技术人员。
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/45893bbd89ec4343ace3772377e00442.jpg?w=1200&ssl=1&quality=75" alt="接连发生破门行窃案 万挠新村受促成立治安小组防范"></div>
 
-Sidec则负责协助该公司联系政府部门及相关利益单位、争取投资与融资机会、申请奖励措施，以及推广机器人解决方案。
-
-此外，Sidec将在蒲种集成电路设计园1（IC Design Park 1）提供空间，以设立Jorvix实体人工智能实验室。
-
-另一方面，ASEM与Jorvix也签署谅解备忘录，计划成立机器人培训学院。
-
-Jorvix同时与16所大学交换合作意向书，推动联合研发、工业实习、毕业专题项目及实体人工智能人才培训。
-
-雪州投资、贸易及交通事务行政议员黄思汉表示，希望我国未来能够培养具备国际竞争力的机器人足球队伍。
-
-他说，全球机器人技术发展的其中一项目标，是在2050年前让自主机器人具备击败世界顶尖人类足球冠军队伍的能力。
-
-“我希望届时马来西亚也能参与这项成就，不仅拥有自己的机器人足球队，更能够在国内自行制造机器人、设计晶片及编写人工智能程序。”
-
-Sidec总执行长杨凯斌指出，这项赛事证明大马已经具备实体人工智能领域的人才基础，同时也为相关技术的商业化创造机会。
-
-“看到大学生能够编写程序，让机器人自主踢足球，证明我国已经拥有实体人工智能人才。”
-
-他说，通过与Jorvix签署合作备忘录，雪州将提供平台，让机器人技术从足球赛场走入实际工作环境。
-
-“成功落实的试点项目，未来也有望推广至全国。”
-
-ASEM总经理刘安琪表示，要缩小学术培训与工业需求之间的差距，系统化的专业培训至关重要。
-
-她指出，通过培训来自16所大学的工程系学生，以及设立专门的机器人培训学院，ASEM正积极培养我国未来高科技产业所需的人才。
-
-“与Jorvix、Sidec及大学伙伴合作，将确保本地人才有机会把课堂所学的知识与技能，应用在真实的工业环境中。”
-
-这项赛事也开放公众参观，出席者包括雪州足球俱乐部（Selangor FC）总执行长佐汉卡马博士、两名球队球员，以及约50名来自日本、澳门、中国、泰国、越南、印度及印尼的国际嘉宾。
-
-赛事经费由主办单位、ASEM及企业赞助商共同承担，主要赞助商包括J&T Express、Fipper、Thousand of Year Media及Tayago Group。
-
-白沙罗高原柏威年广场及First Pavilion Capital Group担任策略合作伙伴，雪州足球俱乐部则是特别合作伙伴。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F3ce33e974b3046704fc40f2b958d2cbd.jpg&q=75" alt="【雪州议会】SIDEC扩建机器人生态圈 雪州放眼引领机器人产业"></div><p align="center"><em>【雪州议会】SIDEC扩建机器人生态圈 雪州放眼引领机器人产业</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F1c29f3e50d1936052a73ddaffb93c0a8.jpg&q=75" alt="小学生已开始编程制机器人 法米亚：机器人产业挑战大"></div><p align="center"><em>小学生已开始编程制机器人 法米亚：机器人产业挑战大</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F10ea6120574c54f01d6e78192387cc29.jpg&q=75" alt="采用部署新科技须评估安全性 哥宾星吁提升人才技能迎变革"></div><p align="center"><em>采用部署新科技须评估安全性 哥宾星吁提升人才技能迎变革</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F803b928afab7fad88f933dc2d07962c1.webp&q=75" alt="5少年涉AI制少女假裸照 警方接投报开档调查"></div><p align="center"><em>5少年涉AI制少女假裸照 警方接投报开档调查</em></p>
-
-標籤：人工智能、SIDEC、机器人、足球赛
-
-
----
-### 怡保14岁少女失踪案　警方在雪州安邦平安寻获
-
-*2026-12-17 01:51｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F971c74ad4bd97d4afd91d4232a89fb64.jpg&q=75" alt="怡保14岁少女失踪案 警方在雪州安邦平安寻获"></div><p align="center"><em>怡保14岁少女失踪案 警方在雪州安邦平安寻获</em></p>
-
-（怡保17日讯） 一名14岁少女本月13日离开怡保住宿地点后失踪，警方昨日在雪兰莪州安邦再也寻获少女，证实她平安无事。
-
-怡保警区主任莫哈末纳吉助理总监表示，来自怡保巴西布爹警局的一组警员，于昨日下午约5时成功寻获失踪少女温彩洁（Voon Cai Jie）。
-
-他说，初步调查发现，少女在家人不知情的情况下，跟随朋友前往雪州。
-
-他今日发文告指出，少女来自砂拉越民都鲁，事发时与家人一同身处怡保。
-
-根据早前报道，少女本月13日早上曾告知家人，她将与一名朋友外出，随后便失去联系。
-
-少女母亲最后一次与她联系，是当天下午约3时30分通过WhatsApp通讯应用程序传送信息。
-
-由于之后一直无法联系上女儿，母亲遂向警方报案。
-
-尼泊尔洪灾54名大马失踪者 家属最快下个月中获死亡证明
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fb20dddba5ad1328c94c412db802cbd20.jpg&q=75" alt="尼泊尔洪灾54名大马失踪者 家属最快下个月中获死亡证明"></div>
-
-3915名尼泊尔洪灾失踪者 政府正式宣告死亡
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb6e9e551a61bd6da8b2ba9cce4e426e6.jpg&q=75" alt="3915名尼泊尔洪灾失踪者 政府正式宣告死亡"></div>
-
-失踪男子遗体寻获 警方逮捕嫌犯起获一把刀
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F04%2F185051133b3452bade0c4ceece642c09.jpg&q=75" alt="失踪男子遗体寻获 警方逮捕嫌犯起获一把刀"></div>
-
-74岁医生风帆冲浪失踪 遗体今早岸边寻获
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fbad2a0285c92cff35d284c32885385a4.webp&q=75" alt="74岁医生风帆冲浪失踪 遗体今早岸边寻获"></div>
-
-標籤：失踪、怡保警区
+標籤：蔡伟杰、雪州大学、UNISEL、万挠、资源
 
 
 ---
@@ -1084,7 +1028,7 @@ ASEM总经理刘安琪表示，要缩小学术培训与工业需求之间的差�
 
 林家全倡汤圆申请清真认证 推动中华文化走入多元社会
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/13baa2dd70612d1093f23bc35c83eb2d.jpg?w=1200&ssl=1&quality=75" alt="林家全倡汤圆申请清真认证 推动中华文化走入多元社会"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F13baa2dd70612d1093f23bc35c83eb2d.jpg&q=75" alt="林家全倡汤圆申请清真认证 推动中华文化走入多元社会"></div>
 
 从物资援助到灾后清理 雪州助瓜冷灾民恢复正轨
 

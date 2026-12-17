@@ -1,3 +1,69 @@
+### 意大利总理女儿热爱韩流 亲笔写韩文信给李在明夫妇
+
+*2026-12-17 15:15｜8world*
+
+摘要：韩国总统李在明在G20峰会期间，收到意大利总理梅洛尼女儿吉内芙拉用韩文写的亲笔信。
+
+吉内芙拉在信中表达对韩国的喜爱，信纸上还画有两国领导人相关人物和韩意国旗。
+
+李在明说信由梅洛尼亲手转交；吉内芙拉是K-pop粉丝，今年访韩时曾带BLACKPINK应援棒。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/canva_63.png?w=1200&ssl=1&quality=75" alt="韩国总统李在明在出席二十国集团（G20）峰会期间，收到意大利总理梅洛尼女儿的亲笔信。（图：韩联社）"></div>
+
+韩国总统李在明在出席二十国集团（G20）峰会期间，收到意大利总理梅洛尼女儿的亲笔信。（图：韩联社）
+
+韩国总统李在明在出席二十国集团（G20）峰会期间，收到意大利总理梅洛尼女儿的亲笔信。身为韩流音乐（K-pop）粉丝的她，特地用韩文写信，表达自己对韩国的喜爱。 韩联社报道，李在明星期二（15日）在社交媒体平台X分享这封亲笔信的照片。 照片显示，信上除了画有相信是李在明、其夫人金惠景和梅洛尼的人物画像，还有韩国和意大利的国旗。 梅洛尼的女儿吉内芙拉（Ginevra Giambruno）在信中用韩文写道：“亲爱的李在明和金惠景，你们好。我叫吉内芙拉，我很喜欢你们的国家。” 李在明透露，这封信是由梅洛尼亲手转交给他的。两国领导人目前都在美国迈阿密出席G20峰会。 他在帖文中写道：“就像韩国喜爱意大利一样，意大利也喜爱韩国。” 吉内芙拉向来喜爱韩国流行音乐。今年1月，她随母亲访问韩国时，还带着韩国女团BLACKPINK的应援棒。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
+
+標籤：韩国、意大利、李在明、lee jae myung、South Korea、梅洛尼
+
+
+---
+### 剑桥N水准会考成绩放榜 近77%普通学术源流考生符合升中五资格
+
+*2026-12-17 14:52｜8world*
+
+摘要：今年的剑桥N水准会考成绩今天（17日）放榜，76.7%的普通学术源流学校考生符合升上中五的资格。
+
+教育部和新加坡考试与评鉴局发表联合文告说，今年共有8541名普通学术源流考生和4401名普通工艺源流考生参加N水准会考。
+
+配合全面科目编班制的落实，明年起，剑桥N水准和O水准会考将由新加坡－剑桥中学教育证书考试（SEC）取代。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/18/1766058026-image.jpg?w=1200&ssl=1&quality=75" alt="剑桥N水准会考成绩放榜。（档案图）"></div><p align="center"><em>剑桥N水准会考成绩放榜。（档案图）</em></p>
+
+今年的剑桥N水准会考成绩今天（17日）放榜，76.7%的普通学术源流学校考生符合升上中五的资格。
+
+其中，8488名普通学术源流考生(99.4%)至少有一门科目考获五级或更好的成绩；4306名普通工艺源流考生(97.8%)则至少有一门科目考获D级或更好的成绩。 今年共有58.6%的普通学术源流学校考生报考O水准科目。学校将综合考量学生的N水准会考成绩和校内O水准预考成绩，评估他们是否符合升上中五或其他升学途径的资格。 今年是最后一年举行剑桥N水准和O水准会考。配合全面科目编班制的落实，明年起，这些考试将由新加坡－剑桥中学教育证书考试（SEC）取代。
+
+普通学术源流考生如果在英文、数学和其他三门成绩最好的科目中，取得总积分19分或以下，并符合相关课程的入学条件，就可申请理工学院直接入学计划（DPP）。这意味着学生能通过工艺教育学院修读为期两年的高级国家工教局证书（Higher Nitec）课程，然后进入理工学院。他们无需参加O水准考试。
+
+在理工学院直接入学计划下，学生只要顺利完成工艺教育学院的课程，并达到最低平均积分(GPA)，就能获得相关理工学院文凭课程的学额。
+
+工艺教育学院将在2027学年提供约1200个相关学额，即日起接受申请。
+
+至于上述五门科目总积分不超过12分，并符合相关入学条件的普通学术源流考生，可申请修读为期一年的理工学院预科班（PFP）。学生上了预科班后，就可选择所属群组的专业文凭课程。
+
+五所理工学院明年将提供约2400个学额，并在明年1月O水准会考成绩放榜当天开放申请。
+
+有意申请预科班的学生，须在明年1月4日先回到中学报到，并继续上课至1月29日。
+
+至于普通工艺源流的考生，则可以到工艺教育学院修读为期三年的高级国家工教局证书课程。 教育部鼓励考生探索不同的升学和就业途径，并根据自己的兴趣和能力作出选择。有需要的考生也可向学校老师或教育与职业辅导员寻求建议。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
+
+標籤：nlevel、N Levels、剑桥N水准会考
+
+
+---
 ### 泛岛快速公路发生连环车祸 36岁轿车司机送院并助查
 
 *2026-12-17 13:50｜8world*
@@ -352,40 +418,6 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 
 ---
-### 经马国走私毒品案件今年破获61起 十人在新加坡被捕
-
-*2026-12-17 12:49｜8world*
-
-摘要：马来西亚内政部说，今年海外执法单位侦破61起经马国走私毒品案，其中十人在新加坡被捕。
-
-相关案件起获1927.5公斤毒品，市值约8755万令吉；今年共有85名涉案者在海外被捕。
-
-马国内政部正检讨出境关卡安检和情报共享，并考虑提升扫描设备、人工智能监控及通行证审查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-马来西亚内政部说，今年海外执法单位共侦破61起经马国走私毒品的案件，其中有十人因涉案在新加坡被捕。
-
-《马新社》报道，马国内政部书面答复议员询问时说，在这些案件中起获的毒品多达1927.5公斤，市值高达8755万令吉，或约2722万新元。
-
-今年有85人因涉嫌通过马国走私毒品，在海外被捕。其中，在泰国被捕的人数最多，达23人；新加坡排第二，在台湾被捕的人数排第三，有八人。
-
-为加强管控出境关口，马国内政部已通过皇家警察部队和边境管制与保护机构，检讨各出境关卡的安全检查程序和情报共享机制。
-
-检讨结果显示，根据国际民航组织（ICAO）标准进行的行李安检，重点放在侦测武器和爆炸物，而非毒品；针对飞行员的毒品和酒精检测则以随机抽查的方式进行。
-
-马国内政部指出，目前永久安全通行证持有者的电子安全审查有效期为五年，单日通行证申请者则无须接受电子安全审查。这两项安排有必要重新评估，以加强出入境管控。
-
-检讨结果也显示，当局有必要提升扫描设备以侦测毒品和非金属物质，在闭路电视监控系统中运用人工智能分析技术，进行人工检查，以及加强各机构之间的管理协调和情报共享。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
-標籤：走私毒品、drug trafficking、drugs、马来西亚
-
-
----
 ### 新樟宜路上段有大树倒下 一度影响交通
 
 *2026-12-17 11:34｜8world*
@@ -470,7 +502,7 @@ New Upper Changi Road
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo5.jpeg?w=1200&ssl=1&quality=75" alt="为长期控制猴群数量、减少人猴冲突，当局从2023年起推行绝育计划，至今已为超过300只长尾猕猴绝育。（图：谢伟健）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fphoto5.jpeg%3Fitok%3D5HjeOvFo&q=75" alt="为长期控制猴群数量、减少人猴冲突，当局从2023年起推行绝育计划，至今已为超过300只长尾猕猴绝育。（图：谢伟健）"></div>
 
 为长期控制猴群数量、减少人猴冲突，当局从2023年起推行绝育计划，至今已为超过300只长尾猕猴绝育。（图：谢伟健）
 
@@ -540,7 +572,7 @@ New Upper Changi Road
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsimplygo%2520japan%2520korea.jpg%3Fitok%3DWE1WFar7&q=75" alt="本地旅客到日本和韩国旅游，如今也能使用新易通应用程序扫码付款。（视频截图：Facebook/SimplyGo）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/simplygo%20japan%20korea.jpg?w=1200&ssl=1&quality=75" alt="本地旅客到日本和韩国旅游，如今也能使用新易通应用程序扫码付款。（视频截图：Facebook/SimplyGo）"></div>
 
 本地旅客到日本和韩国旅游，如今也能使用新易通应用程序扫码付款。（视频截图：Facebook/SimplyGo）
 
@@ -586,7 +618,7 @@ New Upper Changi Road
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_104456.png%3Fitok%3Diqi0eMkr&q=75" alt="两款Tasti品牌Snak Logs零食可能含有金属线，新加坡食品局下令将其回收。（图：新西兰初级产业部）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_104456.png?w=1200&ssl=1&quality=75" alt="两款Tasti品牌Snak Logs零食可能含有金属线，新加坡食品局下令将其回收。（图：新西兰初级产业部）"></div>
 
 两款Tasti品牌Snak Logs零食可能含有金属线，新加坡食品局下令将其回收。（图：新西兰初级产业部）
 
@@ -606,37 +638,37 @@ New Upper Changi Road
 
 
 ---
-### 武吉知马路上段部分路段 即日起车速限制下调至每小时60公里
+### 经马国走私毒品案件今年破获61起 十人在新加坡被捕
 
-*2026-12-17 09:53｜8world*
+*2026-12-17 12:49｜8world*
 
-摘要：武吉知马路上段部分路段17日起车速限制下调至每小时60公里。
+摘要：马来西亚内政部说，今年海外执法单位侦破61起经马国走私毒品案，其中十人在新加坡被捕。
 
-调整涉及从谦道（Hume）地铁站朝海希德路之间的路段，旨在改善道路安全。
+相关案件起获1927.5公斤毒品，市值约8755万令吉；今年共有85名涉案者在海外被捕。
 
-当局此前接获居民反映，该路段因车辆U转曾发生或险些发生交通事故。
+马国内政部正检讨出境关卡安检和情报共享，并考虑提升扫描设备、人工智能监控及通行证审查。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_101604.png%3Fitok%3De_JoL5Yh&q=75" alt="武吉知马路上段的部分路段车速限制，从12月17日起下调至每小时60公里。（图：Facebook/沈颖）"></div>
+马来西亚内政部说，今年海外执法单位共侦破61起经马国走私毒品的案件，其中有十人因涉案在新加坡被捕。
 
-武吉知马路上段的部分路段车速限制，从12月17日起下调至每小时60公里。（图：Facebook/沈颖）
+《马新社》报道，马国内政部书面答复议员询问时说，在这些案件中起获的毒品多达1927.5公斤，市值高达8755万令吉，或约2722万新元。
 
-武吉知马路上段的部分路段车速限制，从今天（17日）起下调至每小时60公里，以改善道路安全。
+今年有85人因涉嫌通过马国走私毒品，在海外被捕。其中，在泰国被捕的人数最多，达23人；新加坡排第二，在台湾被捕的人数排第三，有八人。
 
-也是荷兰-武吉知马集选区议员的外交部兼内政部第二部长沈颖昨天（16日）在Facebook贴文说，当局接获居民反映，指武吉知马路上段朝海希德（Hindhede）方向的路段，不时因车辆U转而发生交通事故，或险些发生事故，居民为此对道路安全感到担忧。
+为加强管控出境关口，马国内政部已通过皇家警察部队和边境管制与保护机构，检讨各出境关卡的安全检查程序和情报共享机制。
 
-有关部门在研究情况后，决定从今天（17日）起下调这段道路的车速限制，到每小时60公里。从帖文显示的地图可见，减速路段介于谦道（Hume）地铁站至海希德路（Hindhede Road）之间的路段。
+检讨结果显示，根据国际民航组织（ICAO）标准进行的行李安检，重点放在侦测武器和爆炸物，而非毒品；针对飞行员的毒品和酒精检测则以随机抽查的方式进行。
 
-沈颖也呼吁所有公路使用者继续把安全放在首位。
+马国内政部指出，目前永久安全通行证持有者的电子安全审查有效期为五年，单日通行证申请者则无须接受电子安全审查。这两项安排有必要重新评估，以加强出入境管控。
 
-upper bukit timah road
+检讨结果也显示，当局有必要提升扫描设备以侦测毒品和非金属物质，在闭路电视监控系统中运用人工智能分析技术，进行人工检查，以及加强各机构之间的管理协调和情报共享。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
 
-標籤：车速限制、speed limit、武吉知马路上段、upper bukit timah road
+標籤：走私毒品、drug trafficking、drugs、马来西亚
 
 
 ---
@@ -692,7 +724,7 @@ upper bukit timah road
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/grab.jpg?w=1200&ssl=1&quality=75" alt="泰国曼谷一名GrabFood送餐员申诉，因身穿制服在商场美食阁用餐，被要求脱下外套。（图：The Thaiger）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fgrab.jpg%3Fitok%3D5CfuUsZj&q=75" alt="泰国曼谷一名GrabFood送餐员申诉，因身穿制服在商场美食阁用餐，被要求脱下外套。（图：The Thaiger）"></div>
 
 泰国曼谷一名GrabFood送餐员申诉，因身穿制服在商场美食阁用餐，被要求脱下外套。（图：The Thaiger）
 
@@ -740,7 +772,7 @@ upper bukit timah road
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Funname_1.jpg%3Fitok%3DPrVLKZEC&q=75" alt="11月峇厘岛水灾时，游客骑摩托车涉水而过。（图：Antara）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/unname_1.jpg?w=1200&ssl=1&quality=75" alt="11月峇厘岛水灾时，游客骑摩托车涉水而过。（图：Antara）"></div>
 
 11月峇厘岛水灾时，游客骑摩托车涉水而过。（图：Antara）
 
@@ -1076,7 +1108,7 @@ upper bukit timah road
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/2026-12-07t132431z_2026760007_rc213paye9xi_rtrmadp_3_ecb-president-hearing.jpg?w=1200&ssl=1&quality=75" alt="德科斯获任命为欧洲央行行长。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F2026-12-07t132431z_2026760007_rc213paye9xi_rtrmadp_3_ecb-president-hearing.jpg%3Fitok%3DQrtjhqTN&q=75" alt="德科斯获任命为欧洲央行行长。（图：路透社）"></div>
 
 德科斯获任命为欧洲央行行长。（图：路透社）
 
@@ -1106,7 +1138,7 @@ Pablo Hernández de Cos
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/2026-12-04t011344z_1252889989_rc2m0pacp695_rtrmadp_3_usa-trump-tsmc.jpg?w=1200&ssl=1&quality=75" alt="台积电在菲尼克斯的制造厂。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F2026-12-04t011344z_1252889989_rc2m0pacp695_rtrmadp_3_usa-trump-tsmc.jpg%3Fitok%3Dlb4L3hdQ&q=75" alt="台积电在菲尼克斯的制造厂。（图：路透社）"></div>
 
 台积电在菲尼克斯的制造厂。（图：路透社）
 
@@ -1138,7 +1170,7 @@ Taiwan Semiconductor Manufacturing Co (TSMC)
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fcanva_62.png%3Fitok%3DIcxV691J&q=75" alt="日本东京一间民宅惊现一具遭肢解的男婴遗体，一名20多岁的尼泊尔籍女子疑为男婴的生母，并可能涉及案件。（图：共同社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/canva_62.png?w=1200&ssl=1&quality=75" alt="日本东京一间民宅惊现一具遭肢解的男婴遗体，一名20多岁的尼泊尔籍女子疑为男婴的生母，并可能涉及案件。（图：共同社）"></div>
 
 日本东京一间民宅惊现一具遭肢解的男婴遗体，一名20多岁的尼泊尔籍女子疑为男婴的生母，并可能涉及案件。（图：共同社）
 
@@ -1200,7 +1232,7 @@ TikTok、Instagram、Facebook等主要社媒平台都将受到影响，但网络
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_084213.png%3Fitok%3Dy0W1fxlO&q=75" alt="当局将伤者送往医院。（图：法新社）"></div><p align="center"><em>当局将伤者送往医院。（图：法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_084213.png?w=1200&ssl=1&quality=75" alt="当局将伤者送往医院。（图：法新社）"></div><p align="center"><em>当局将伤者送往医院。（图：法新社）</em></p>
 
 以色列军方在叙利亚南部发射的炮弹偏离预定目标，击中联合国哨所，造成至少四名尼泊尔籍维和人员死亡，数人受伤。
 
@@ -1286,42 +1318,6 @@ Artificial Intelligence
 
 
 ---
-### 澳洲超市伍尔沃斯遭网攻 网上服务暂停至明年
-
-*2026-12-17 07:27｜8world*
-
-摘要：遭大规模网络攻击的澳大利亚超市巨头伍尔沃斯将暂停网上服务至明年，并称会在确认安全后分阶段恢复。
-
-集团关闭配送等多个系统，导致供应延误，多家分店新鲜农产品供应中断，并为佳节期间供货受影响道歉。
-
-伍尔沃斯称储存1400万份顾客记录的数据库遭入侵，网袭已造成约1亿8000万澳元营业额损失。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F2026-12-16t054853z_1276528494_rc2t8paww5s1_rtrmadp_3_australia-cyber.jpg%3Fitok%3DvkZj6Qe2&q=75" alt="伍尔沃斯（Woolworths）将暂停网上服务直到明年。（图：路透社）"></div>
-
-伍尔沃斯（Woolworths）将暂停网上服务直到明年。（图：路透社）
-
-日前遭到大规模网络攻击的澳大利亚连锁超级市场巨头伍尔沃斯（Woolworths）将暂停网上服务直到明年。
-
-集团行政总裁巴德韦尔（Amanda Bardwell）发表声明说，集团会在确认安全后，分阶段恢复网上服务。
-
-集团也为无法在年底佳节期间正常供应商品，向顾客道歉。《澳洲广播公司》（ABC）报道，集团已经取得紧急庭令，禁止他人存取被窃取的资料。集团也正在调查黑客已把资料上载到网上的说法。
-
-集团在事发后关闭了包括配送系统在内的多个系统，导致供应延误，多家分店的新鲜农产品供应中断。
-
-根据集团向澳洲证券交易所提交的文件，遭到网袭后，集团损失了约1亿8000万澳元的营业额，其中1亿4000万元来自超市业务。
-
-伍尔沃斯上星期表示，集团一个储存1400万份顾客记录的数据库遭黑客入侵。这可能是澳洲历来规模最大的数据泄露事件之一。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
-標籤：网络攻击、cyberattack、Woolworths、黑客侵入、澳洲
-
-
----
 ### 香港规定个资外泄须48小时内通报 违规最高罚款800万港元
 
 *2026-12-17 11:10｜8world*
@@ -1354,7 +1350,7 @@ Artificial Intelligence
 
 香港今年头11个月，共接到345起资料外泄事故的通报，年比增加53%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fthumbnail_1.png%3Fitok%3DsgViU-qY&q=75" alt="20261216 Harbin"></div><p align="center"><em>20261216 Harbin</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
 
 標籤：个资外泄、personal information、information leaking、网络攻击、香港
 
