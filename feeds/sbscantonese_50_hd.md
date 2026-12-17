@@ -1,3 +1,11 @@
+### SBS 晚間新聞 (2026 年 12 月 17 日)
+
+*2026-12-17 18:30*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 你家中有足夠應急物資儲備嗎？
 
 *2026-12-17 15:54*
@@ -387,11 +395,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-13 07:00*
 
 清香豆腐芝士蛋糕將豆腐融入芝士蛋糕之中，結合芝士的香濃與豆腐的淡淡豆香，口感綿密細滑，味道清新。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞（2026 年 12 月 12 日）
-
-*2026-12-12 10:23*
-
-2026 年 12 月 12 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast

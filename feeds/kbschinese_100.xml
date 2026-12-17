@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://world.kbs.co.kr/chinese/index.htm</id>
   <title>KBS World 韓國廣播公司中文新聞</title>
-  <updated>2026-12-17T16:13:16+00:00</updated>
+  <updated>2026-12-17T16:34:52+00:00</updated>
   <author>
     <name>KBS World 韓國廣播公司中文新聞</name>
   </author>
@@ -10,6 +10,40 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/world.kbs.co.kr.ico</icon>
   <subtitle>KBS World 韓國廣播公司中文新聞 自動轉載 ─ 授權：版權屬韓國廣播公司（KBS）及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91593]]></id>
+    <title>12月17日主要外汇牌价和韩国综合股价指数</title>
+    <updated>2026-12-17T16:34:52+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1370.47, 1元人民币兑韩币的汇率是1比210.48；顾客现钞卖出价，1美元兑韩币的汇率是1比1323.33，1元人民币兑韩币的汇率是1比190.44。12月17日韩国综合股价指数（KOSPI）5153.66点收 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91593"/>
+    <summary>韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1370.47, 1元人民币兑韩币的汇率是1比210.48；顾客现钞卖出价，1美元兑韩币的汇率是1比1323.33，1元人民币兑韩币的汇率是1比190.44。12月17日韩国综合股价指数（KOSPI）5153.66点收 ...</summary>
+    <published>2026-12-17T16:34:52+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91592]]></id>
+    <title>韩国政府将投入990亿韩元研发国产量子计算机 力争2029年前推出整机</title>
+    <updated>2026-12-17T16:30:16+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国政府将从明年起至2029年投入国家财政和民间资本共计990亿韩元，研制国产量子计算机。韩国科学技术信息通信部17日透露，副总理兼科学技术信息通信部长官裴庆勋当天在首尔中区主持召开了“七大SEED量子产业界恳谈会”。七大SEED项目旨在将量子、小型 ...
+</p>
+<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91592"/>
+    <summary>韩国国际广播电台报道：韩国政府将从明年起至2029年投入国家财政和民间资本共计990亿韩元，研制国产量子计算机。韩国科学技术信息通信部17日透露，副总理兼科学技术信息通信部长官裴庆勋当天在首尔中区主持召开了“七大SEED量子产业界恳谈会”。七大SEED项目旨在将量子、小型 ...</summary>
+    <published>2026-12-17T16:30:16+00:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91591]]></id>
     <title>涉嫌违反中国《反间谍法》的韩国侨民被羁押三年后一审获刑8年</title>
@@ -145,40 +179,6 @@
     <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91584"/>
     <summary>韩国国际广播电台报道: 今年赴日本旅游的韩国游客人数首次突破1000万人次，创历史新高。据日本政府观光局统计，今年1月至11月，访问日本的韩国游客总计达1026.62万人次，同比增长21%。韩国游客人数大幅增加，主要得益于再次赴日的游客不再首选东京、大阪等大城市，转而前往 ...</summary>
     <published>2026-12-17T11:26:12+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91583]]></id>
-    <title>李在明签批任雄淳外长任命案 任雄淳预计出席韩美首脑会谈</title>
-    <updated>2026-12-17T11:06:11+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：正在对秘鲁进行国事访问的韩国总统李在明于当地时间16日签批了任命任雄淳为外交部长官的任命案。韩国总统府青瓦台总统秘书室宣传沟通首席秘书成耆洪前往利马当地新闻中心，通报了任命案获批的消息。以韩国时间为准，签批时间为17日上午。此前，由于国会未能 ...
-</p>
-<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91583"/>
-    <summary>韩国国际广播电台报道：正在对秘鲁进行国事访问的韩国总统李在明于当地时间16日签批了任命任雄淳为外交部长官的任命案。韩国总统府青瓦台总统秘书室宣传沟通首席秘书成耆洪前往利马当地新闻中心，通报了任命案获批的消息。以韩国时间为准，签批时间为17日上午。此前，由于国会未能 ...</summary>
-    <published>2026-12-17T11:06:11+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91582]]></id>
-    <title>大韩航空与韩亚航空完成合并 以“大韩航空”之名正式启航</title>
-    <updated>2026-12-17T10:44:21+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电调报道：韩国两大航空公司——大韩航空和韩亚航空历经6年1个月完成了合并程序，于17日以“大韩航空”之名正式启航。韩进集团会长赵源泰当天在官网发布的致辞中表示，将通过两家航空公司的合并，为旅客提供更加便捷的全球航线连接服务和一流的中转体验，以提升企业竞争力。随 ...
-</p>
-<p>《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img alt="《漫话国乐》 水龙吟 / 御史登场 / 珍岛丧舆游戏歌" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fworldimg.kbs.co.kr%2Fsrc%2Fimages%2Ftmusic%2F261113092425_59.jpg&q=75"/>
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91582"/>
-    <summary>韩国国际广播电调报道：韩国两大航空公司——大韩航空和韩亚航空历经6年1个月完成了合并程序，于17日以“大韩航空”之名正式启航。韩进集团会长赵源泰当天在官网发布的致辞中表示，将通过两家航空公司的合并，为旅客提供更加便捷的全球航线连接服务和一流的中转体验，以提升企业竞争力。随 ...</summary>
-    <published>2026-12-17T10:44:21+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91516]]></id>

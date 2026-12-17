@@ -1,3 +1,43 @@
+### Controversial Whalers Way rocket site on Eyre Peninsula set for take-off
+
+*2026-12-17 08:20｜Jodie Hamilton*
+
+Controversial Whalers Way rocket site on Eyre Peninsula approved and could deliver 1,400 jobs to the state despite opposition from environmentalists, surfers and bird enthusiasts.
+
+標籤：Space、Space Exploration、Spacecraft、Environmental Impacts、Environment、Birds、Animals、Nature Reserves、Nature、Regional Development and Planning
+
+
+---
+### Sacred serpent trumps Andrew Forrest in WA irrigation project
+
+*2026-12-17 08:20｜Alistair Bates*
+
+A tribunal has knocked back the most recent bid by the mining billionaire to alter the Ashburton River on his holdings at Minderoo Station in the Pilbara.
+
+標籤：Indigenous Culture、Beef Cattle Farming、Rivers
+
+
+---
+### Quick hits: NZ skipper forgets his teammate's name and Carey clips an umpire
+
+*2026-12-17 08:02｜Jon Healy*
+
+New Zealand makes enough changes to confuse captain Tom Latham, while Alex Carey blindsides an umpire with his throw and Mitchell Starc loses his radar. Here are the quick hits from day one of the second trans-Tasman Test in Adelaide.
+
+標籤：Cricket、Sport
+
+
+---
+### Assisted living facility fined after food, hygiene and license breaches
+
+*2026-12-17 07:54｜Sam Bradbrook*
+
+A court has heard residents at a supported living facility were given inadequate food and lived in dirty conditions while its operator was running the facility without an approved manager.
+
+標籤：Disability Access、Aged Care
+
+
+---
 ### Mitch Marsh and others facing lifetime ban from IPL
 
 *2026-12-17 06:58*
@@ -60,7 +100,7 @@ A 79-year-old man died after a collision between a car and a bus in Canberra's n
 ---
 ### Preschool suspended after children injured in playground
 
-*2026-12-17 05:53｜Penny Burfitt*
+*2026-12-17 05:53｜Penny Burfitt and Brooke Chandler*
 
 A public preschool in Wollongong has been suspended for three months after four children were injured in its playground.
 
@@ -98,9 +138,9 @@ Chinese food company COFCO has been fined $15 million by the Federal Court for A
 
 
 ---
-### Man dies after being shot by police during alleged confrontation involving knife
+### Man dies after being shot by police during confrontation with knife
 
-*2026-12-17 05:31｜Cindy Wockner and Aisling Brennan*
+*2026-12-17 05:31｜Cindy Wockner, Aisling Brennan, and Peter Gunders*
 
 Officers went to the East Toowoomba address after reports of a disturbance.
 
@@ -205,43 +245,3 @@ The pair could be seen openly filling up bags of perfume right in front of staff
 Year 11 students in Whyalla renovate a property for the SA Housing Trust, learning trades in the process.
 
 標籤：Apprenticeships、Work、Construction and Real Estate Industry
-
-
----
-### Fault prompts CFA, Ambulance Victoria to disable phone alert system
-
-*2026-12-17 04:31｜Harrison Tippet*
-
-The communications fault was discovered as three Victorian districts experience total fire bans.
-
-標籤：Emergency Services、Fires
-
-
----
-### Yotpo data breach hits Australian major retailers. Here's what you should know
-
-*2026-12-17 04:25｜Hanan Dervisevic*
-
-You may never have heard of Yotpo, but if you've shopped with some of Australia's biggest retailers, the company could be holding your personal information.
-
-標籤：Cyber Security、Retail Industry
-
-
----
-### Boy, 17, arrested in counterterrorism operation in Tasmania
-
-*2026-12-17 04:20*
-
-Tasmania Police and the Australian Federal Police say they expect to charge the 17-year-old boy with terrorism offences.
-
-標籤：Terrorism、Police
-
-
----
-### Man completes three-year Hobart-Sydney odyssey in boat made from debris
-
-*2026-12-17 04:14｜Declan Bowring*
-
-The Tasmanian sailor spent years building the boat from cast-off pieces of local aquaculture farms before setting off on his years-long voyage.
-
-標籤：Sustainability、Human Interest、Pollution、Water Pollution

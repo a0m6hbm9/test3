@@ -1,3 +1,11 @@
+### SBS 晚間新聞 (2026 年 12 月 17 日)
+
+*2026-12-17 18:30*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 你家中有足夠應急物資儲備嗎？
 
 *2026-12-17 15:54*
@@ -787,11 +795,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 *2026-12-07 09:47*
 
 2026 年 12 月 7 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【潮玩科技】免費AI時代步入尾聲 拆解分級收費與私隱代價
-
-*2026-12-07 09:45*
-
-近年不少人習慣透過手機免費使用 AI 撰寫電郵、搜尋資料及處理日常工作，各大 AI 平台紛紛收緊免費使用額度，推出不同級別收費方案。為甚麼科技公司不約而同由免費轉向收費？免費版與收費版在功能、使用次數及效能方面有甚麼實際分別？今集探討 AI 工具走向收費背後的商業策略與營運成本、免費版功能及用量限制、用戶對話數據的私隱保障，以及廣告商業化可能帶來的影響。 #sbsaudiopodcast #sbscantonese #cantonese

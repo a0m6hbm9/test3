@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T06:58:30+00:00</updated>
+  <updated>2026-12-17T08:20:26+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,75 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/whalers-way-rocket-site-on-eyre-peninsula-set-for-take-off-/107512282</id>
+    <title>Controversial Whalers Way rocket site on Eyre Peninsula set for take-off</title>
+    <updated>2026-12-17T08:20:26+00:00</updated>
+    <author>
+      <name>Jodie Hamilton</name>
+    </author>
+    <content type="html"><![CDATA[<p>Controversial Whalers Way rocket site on Eyre Peninsula approved and could deliver 1,400 jobs to the state despite opposition from environmentalists, surfers and bird enthusiasts.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/whalers-way-rocket-site-on-eyre-peninsula-set-for-take-off-/107512282"/>
+    <summary>Controversial Whalers Way rocket site on Eyre Peninsula approved and could deliver 1,400 jobs to the state despite opposition from environmentalists, surfers and bird enthusiasts.</summary>
+    <category term="Space"/>
+    <category term="Space Exploration"/>
+    <category term="Spacecraft"/>
+    <category term="Environmental Impacts"/>
+    <category term="Environment"/>
+    <category term="Birds"/>
+    <category term="Animals"/>
+    <category term="Nature Reserves"/>
+    <category term="Nature"/>
+    <category term="Regional Development and Planning"/>
+    <published>2026-12-17T08:20:26+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/forrest-wa-weirs-dismissed-over-fears-for-sacred-serpent/107513646</id>
+    <title>Sacred serpent trumps Andrew Forrest in WA irrigation project</title>
+    <updated>2026-12-17T08:20:04+00:00</updated>
+    <author>
+      <name>Alistair Bates</name>
+    </author>
+    <content type="html"><![CDATA[<p>A tribunal has knocked back the most recent bid by the mining billionaire to alter the Ashburton River on his holdings at Minderoo Station in the Pilbara.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/forrest-wa-weirs-dismissed-over-fears-for-sacred-serpent/107513646"/>
+    <summary>A tribunal has knocked back the most recent bid by the mining billionaire to alter the Ashburton River on his holdings at Minderoo Station in the Pilbara.</summary>
+    <category term="Indigenous Culture"/>
+    <category term="Beef Cattle Farming"/>
+    <category term="Rivers"/>
+    <published>2026-12-17T08:20:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/australia-new-zealand-adelaide-oval-test-day-one-quick-hits/107511074</id>
+    <title>Quick hits: NZ skipper forgets his teammate's name and Carey clips an umpire</title>
+    <updated>2026-12-17T08:02:28+00:00</updated>
+    <author>
+      <name>Jon Healy</name>
+    </author>
+    <content type="html"><![CDATA[<p>New Zealand makes enough changes to confuse captain Tom Latham, while Alex Carey blindsides an umpire with his throw and Mitchell Starc loses his radar. Here are the quick hits from day one of the second trans-Tasman Test in Adelaide.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/australia-new-zealand-adelaide-oval-test-day-one-quick-hits/107511074"/>
+    <summary>New Zealand makes enough changes to confuse captain Tom Latham, while Alex Carey blindsides an umpire with his throw and Mitchell Starc loses his radar. Here are the quick hits from day one of the second trans-Tasman Test in Adelaide.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-17T08:02:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/lambert-living-assisted-living-compliance-breaches/107190860</id>
+    <title>Assisted living facility fined after food, hygiene and license breaches</title>
+    <updated>2026-12-17T07:54:51+00:00</updated>
+    <author>
+      <name>Sam Bradbrook</name>
+    </author>
+    <content type="html"><![CDATA[<p>A court has heard residents at a supported living facility were given inadequate food and lived in dirty conditions while its operator was running the facility without an approved manager.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/lambert-living-assisted-living-compliance-breaches/107190860"/>
+    <summary>A court has heard residents at a supported living facility were given inadequate food and lived in dirty conditions while its operator was running the facility without an approved manager.</summary>
+    <category term="Disability Access"/>
+    <category term="Aged Care"/>
+    <published>2026-12-17T07:54:51+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/mitch-marsh-facing-lifetime-ipl-ban-liam-marsh-marco-jansen/107513986</id>
     <title>Mitch Marsh and others facing lifetime ban from IPL</title>
@@ -99,7 +168,7 @@
     <title>Preschool suspended after children injured in playground</title>
     <updated>2026-12-17T05:53:32+00:00</updated>
     <author>
-      <name>Penny Burfitt</name>
+      <name>Penny Burfitt and Brooke Chandler</name>
     </author>
     <content type="html"><![CDATA[<p>A public preschool in Wollongong has been suspended for three months after four children were injured in its playground.
 </p>]]></content>
@@ -158,15 +227,15 @@
     <published>2026-12-17T05:34:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/police-shoot-man-toowoomba-allegedly-armed-with-knife/107513324</id>
-    <title>Man dies after being shot by police during alleged confrontation involving knife</title>
+    <id>https://www.abc.net.au/news/2026-12-17/police-shoot-man-toowoomba-armed-with-knife/107513324</id>
+    <title>Man dies after being shot by police during confrontation with knife</title>
     <updated>2026-12-17T05:31:40+00:00</updated>
     <author>
-      <name>Cindy Wockner and Aisling Brennan</name>
+      <name>Cindy Wockner, Aisling Brennan, and Peter Gunders</name>
     </author>
     <content type="html"><![CDATA[<p>Officers went to the East Toowoomba address after reports of a disturbance.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/police-shoot-man-toowoomba-allegedly-armed-with-knife/107513324"/>
+    <link href="https://www.abc.net.au/news/2026-12-17/police-shoot-man-toowoomba-armed-with-knife/107513324"/>
     <summary>Officers went to the East Toowoomba address after reports of a disturbance.</summary>
     <category term="Police Sieges"/>
     <published>2026-12-17T05:31:40+00:00</published>
@@ -308,64 +377,5 @@
     <category term="Work"/>
     <category term="Construction and Real Estate Industry"/>
     <published>2026-12-17T04:39:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/fire-authority-ambulance-communication-alert-system-fault/107512154</id>
-    <title>Fault prompts CFA, Ambulance Victoria to disable phone alert system</title>
-    <updated>2026-12-17T04:31:28+00:00</updated>
-    <author>
-      <name>Harrison Tippet</name>
-    </author>
-    <content type="html"><![CDATA[<p>The communications fault was discovered as three Victorian districts experience total fire bans.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/fire-authority-ambulance-communication-alert-system-fault/107512154"/>
-    <summary>The communications fault was discovered as three Victorian districts experience total fire bans.</summary>
-    <category term="Emergency Services"/>
-    <category term="Fires"/>
-    <published>2026-12-17T04:31:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614</id>
-    <title>Yotpo data breach hits Australian major retailers. Here's what you should know</title>
-    <updated>2026-12-17T04:25:54+00:00</updated>
-    <author>
-      <name>Hanan Dervisevic</name>
-    </author>
-    <content type="html"><![CDATA[<p>You may never have heard of Yotpo, but if you've shopped with some of Australia's biggest retailers, the company could be holding your personal information.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614"/>
-    <summary>You may never have heard of Yotpo, but if you've shopped with some of Australia's biggest retailers, the company could be holding your personal information.</summary>
-    <category term="Cyber Security"/>
-    <category term="Retail Industry"/>
-    <published>2026-12-17T04:25:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/17-yo-boy-arrested-counterterrorism-operation-tasmania/107512768</id>
-    <title>Boy, 17, arrested in counterterrorism operation in Tasmania</title>
-    <updated>2026-12-17T04:20:37+00:00</updated>
-    <content type="html"><![CDATA[<p>Tasmania Police and the Australian Federal Police say they expect to charge the 17-year-old boy with terrorism offences.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/17-yo-boy-arrested-counterterrorism-operation-tasmania/107512768"/>
-    <summary>Tasmania Police and the Australian Federal Police say they expect to charge the 17-year-old boy with terrorism offences.</summary>
-    <category term="Terrorism"/>
-    <category term="Police"/>
-    <published>2026-12-17T04:20:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/man-sails-boat-made-from-sea-debris-hobart-to-sydney/107507032</id>
-    <title>Man completes three-year Hobart-Sydney odyssey in boat made from debris</title>
-    <updated>2026-12-17T04:14:14+00:00</updated>
-    <author>
-      <name>Declan Bowring</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Tasmanian sailor spent years building the boat from cast-off pieces of local aquaculture farms before setting off on his years-long voyage.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/man-sails-boat-made-from-sea-debris-hobart-to-sydney/107507032"/>
-    <summary>The Tasmanian sailor spent years building the boat from cast-off pieces of local aquaculture farms before setting off on his years-long voyage.</summary>
-    <category term="Sustainability"/>
-    <category term="Human Interest"/>
-    <category term="Pollution"/>
-    <category term="Water Pollution"/>
-    <published>2026-12-17T04:14:14+00:00</published>
   </entry>
 </feed>

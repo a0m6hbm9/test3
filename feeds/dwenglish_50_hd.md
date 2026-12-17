@@ -1,3 +1,43 @@
+### Why German cities want drivers to pay more for parking
+
+*2026-12-17 08:25*
+
+Car owners in German cities can essentially "rent" a patch of public space for pennies a day. But mobility experts say that space could be put to better use.
+
+標籤：Environment
+
+
+---
+### Nine Olympic sports fight for survival ahead of Brisbane
+
+*2026-12-17 08:19*
+
+Nine Olympic sports — including field hockey, golf and equestrian — are fighting for survival as the IOC reshapes Brisbane 2032. Nine new disciplines, including cricket and flag football, could replace them.
+
+標籤：Sports
+
+
+---
+### India: Delhi wakes to first fog of winter as cold grips north India
+
+*2026-12-17 07:59*
+
+A dense fog cut visibility across Delhi, with the weather office warning of dense fog over northwest India for the next four to five days. Meanwhile, PM Modi was welcomed with a chocolate 'India Gate' in Brussels.
+
+標籤：News
+
+
+---
+### Germany news: Government seeks to revoke protections for Syrians
+
+*2026-12-17 07:57*
+
+Per a media report, Chancellor Merz wants to remove protected status from more Syrian women and children. Elsewhere, the Bavarian state premier is having an audience with Pope Leo. DW has more.
+
+標籤：News
+
+
+---
 ### Between hope and regret: South African refugees in the US
 
 *2026-12-17 07:28*
@@ -155,46 +195,6 @@ India and the US have struck an interim trade deal after months of tariff tensio
 Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.
 
 標籤：Sports
-
-
----
-### Ukraine: US hails record prisoner swap as Russia's strikes continue
-
-*2026-12-16 11:26*
-
-US envoys visiting Belarus hailed a record Russia-Ukraine prisoner swap as a breakthrough. Meanwhile, deadly missile strikes underscored how far the two sides remain from peace.
-
-標籤：News
-
-
----
-### Kenya: Anthrax-infected hippo meat kills 5, infects dozens
-
-*2026-12-16 11:11*
-
-At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal was infected with anthrax bacteria.
-
-標籤：News
-
-
----
-### Pakistan: 10 dead in Balochistan militant attack, army says
-
-*2026-12-16 09:54*
-
-Pakistan has accused arch-rival India of orchestrating the attack, calling the militants in Balochistan province "Indian-sponsored terrorists."
-
-標籤：News
-
-
----
-### Israel's Eisenkot vows crackdown after attacks on Arab motorists
-
-*2026-12-16 09:44*
-
-A bus driver needed medical care after being attacked during a protest in Jerusalem. The violence has put an early test of public safety before Israel's new government, which took office with Arab lawmakers' support.
-
-標籤：News
 
 
 ---

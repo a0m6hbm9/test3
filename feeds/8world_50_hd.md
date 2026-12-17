@@ -1,3 +1,195 @@
+### 四名新加坡人因乱丢垃圾 在柔佛履行社区服务令
+
+*2026-12-17 15:03｜8world*
+
+摘要：4名新加坡人因乱丢垃圾，17日在柔佛履行社区服务令；同批共有28名违规者。
+
+93%违规行为涉及在公共场所乱丢烟蒂；柔佛截至16日已开出3818张违规通知书。
+
+柔佛将在圣诞和跨年期间加强执法，重点巡查人潮密集处、旅游区和乱丢垃圾热点。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjb.jpg%3Fitok%3D7oCmIllO&q=75" alt="28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）"></div>
+
+28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）
+
+四名新加坡人因乱丢垃圾，今天（17日）在马来西亚柔佛州履行社区服务令。同批履行社区服务令的共有28人，其中93%的违规行为涉及在公共场所乱丢烟蒂。
+
+柔佛州固体废料管理及公共卫生机构（SWCorp）发文告表示，该局主任再纳菲特里（Zainal Fitri Ahmad）今天率队在州内两个地点展开第117轮社区服务令行动。
+
+28名违规者包括18名马国人、四名新加坡人、四名孟加拉人及两名尼泊尔人。
+
+其中，15人在敦阿都拉萨路的新山关税、移民与检疫大厦（CIQ）前履行社区服务令，另外13人则在士乃士拉昔花园履行社区服务令。
+
+再纳菲特里表示，马国自今年2月13日起，已在全国展开117轮社区服务令行动。
+
+截至昨天（16日），柔佛州共开出3818张违规通知书，344起案件已完成法庭提控程序，罚款总额达17万9100令吉（约5万5700新元），其中342名违规者也被判履行社区服务令。
+
+另一起案件中，一名外籍男子因在新山士都兰海边一带乱丢烟蒂，未能缴付1000令吉（约311新元）的罚款，被判监禁一个月，从今年8月28日起服刑。
+
+再纳菲特里表示，随着圣诞节和元旦将至，当局将在本月23日至26日，以及本月31日至明年1月1日加强执法，重点巡查人潮密集处、旅游区及乱丢垃圾热点。
+
+根据马国法律，乱丢垃圾者可被罚款最高2000令吉（约622新元），并被令履行最长12小时的社区服务。
+
+未遵守社区服务令者，可被罚款2000至1万令吉（约622至3110新元）。
+
+再纳菲特里提醒公众遵守相关法令，切勿轻视在公共场所乱丢垃圾的行为，尤其是随手丢弃烟蒂。
+
+標籤：柔佛、johor、乱丢垃圾、履行、社区服务
+
+
+---
+### 澳洲超市伍尔沃斯遭网络攻击 部分货架料持续缺货几天
+
+*2026-12-17 16:23｜8world*
+
+摘要：澳洲超市巨头伍尔沃斯遭大规模网络攻击，部分货架未来几天料继续缺货。
+
+黑客取得存有1400万份顾客资料的数据库访问权限；网上购物服务预计至少到明年才恢复。
+
+当局吁民众勿囤积；伍尔沃斯改由农场直送部分食品，警方正调查是否涉及犯罪集团使用AI工具。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2Fscreenshot_2026-12-04_160559.png%3Fitok%3D-KubUuM_&q=75" alt="澳大利亚连锁超市巨头伍尔沃斯集团。（图：路透社）"></div>
+
+澳大利亚连锁超市巨头伍尔沃斯集团。（图：路透社）
+
+澳大利亚连锁超级市场巨头 伍尔沃斯（Woolworths）遭大规模网络攻击 ，部分货架预计未来几天仍会缺货。当局呼吁民众不要囤积食品。
+
+较早前，黑客入侵伍尔沃斯的系统，取得存有1400万份顾客资料的数据库访问权限，公司随后暂停网上服务。这可能是澳洲历来规模最大的资料外泄事件之一。
+
+《法新社》报道，澳洲网络安全部长伯克（Tony Burke）表示，超市供应链目前面对压力，如果消费者购买超出实际需要的食品，可能进一步影响其他人的日常生活。
+
+伍尔沃斯的执行总裁表示，未来几天，部分货架可能继续缺货。公司必须全面检查和修复技术系统，确保安全后才能恢复服务。
+
+为了缓解供应问题，公司正安排牛奶、鸡蛋、家禽等直接从农场运往分店，绕过受影响的自动化配送中心，同时调整各州和地区之间的货物运输路线。
+
+随着圣诞节临近，澳洲农民也面对大量水果无法及时出售的问题。
+
+澳洲警方正调查这起网络攻击事件，并追查是否有犯罪集团使用人工智能工具犯案。
+
+標籤：伍尔沃斯、Woolworths、网络攻击、缺货
+
+
+---
+### 印尼国会通过法案 数百名死囚有望免于死刑
+
+*2026-12-17 16:19｜8world*
+
+摘要：印度尼西亚国会通过法案，为数百名死囚提供免于处决机会，包括近百名外国籍死囚。
+
+新法案设10年考察期和新赦免机制，现有死囚也适用；期间再犯重罪、表现不佳或赦免被拒，仍可能被处决。
+
+法案也允许孕妇、哺乳期、严重末期疾病或精神障碍死囚延后执行；印尼自2016年以来未执行死刑。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_161904.png%3Fitok%3DYSesU8Zr&q=75" alt="印尼国会。（图：路透社）"></div><p align="center"><em>印尼国会。（图：路透社）</em></p>
+
+印度尼西亚国会通过一项法案，让数百名死囚有机会免于被处决，其中包括近百名外国籍死囚。
+
+新法案为死囚设立十年考察期，并制定新的赦免机制。根据《路透社》取得的草案，现有死囚也适用这些规定。
+
+参与法案审议的议员表示，如果囚犯在10年考察期内，再次犯下最低刑期为五年监禁的罪行，就可能被执行死刑。
+
+另外，如果死刑犯表现不佳，或赦免申请遭拒，也可能被处决。
+
+法案也规定，如果死刑犯怀孕、正在哺乳、患有严重末期疾病或精神障碍，死刑执行可以延后。
+
+根据国际特赦组织印尼分会的数据，截至去年，印尼有超过500名死囚。去年有68人被判死刑，今年上半年则至少有14人，大部分涉及毒品罪行。
+
+標籤：印尼国会、死囚、处决
+
+
+---
+### 涉毒驾拒绝调查还撞伤警员 26岁男子明天被控上法庭
+
+*2026-12-17 14:07｜8world*
+
+摘要：一名26岁男子因涉嫌危险驾驶导致他人受伤，以及触犯其他多项涉及交通和毒品相关的罪行被警方逮捕，将在明天（18日）被控上法庭。
+
+警方发文告表示，星期三（16日）晚上追截涉未经授权使用车辆时，涉案男子拒绝停车接受检查，还撞伤两名警察，导致他们受伤。
+
+涉案男子因危险驾驶导致他人受伤，同时在被吊销驾驶资格期间开车、在毒品影响下驾驶，以及触犯毒品相关罪行而被捕。另外还有一名38岁的女乘客也因涉毒被捕。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fspf_photo_man_arrested_17122026.png%3Fitok%3DOhRXlZ90&q=75" alt="事发现场。(图:新加坡警察部队)"></div><p align="center"><em>事发现场。(图:新加坡警察部队)</em></p>
+
+一名26岁男子因涉嫌危险驾驶导致他人受伤，以及触犯其他多项涉及交通和毒品相关的罪行被警方逮捕，将在明天（18日）被控上法庭。 警方今天（17日）发文告表示，12月16日星期三晚上7点15分左右，三名交通警察在跟进一起未经授权使用车辆的案件时，在机场路朝麦波申方向、靠近后港3道的交界处发现涉案汽车。 警员立即展开追截，并示意男司机靠边停车接受检查。但男司机没有遵从指示，反而突然转向，切入其中一名警员所骑摩托车的行驶路线，导致一名警员在罗弄阿苏和后港11街的交界处摔倒。这名25岁的男警员受伤后被送院。 另外两名警员则继续追捕。其中一名警员在一名没有执勤的中央肃毒局执法人员协助下，截住一名在汽车转入后港3道前下车的女乘客。这名38岁的女乘客，随后因涉嫌触犯毒品相关罪行被捕。 涉事男司机最终在后港3道第247座组屋的停车场入口处停下车子。一名交警在涉事汽车后方停下摩托车后，男司机竟然倒车撞向警员的摩托车。 所幸警员及时在碰撞发生前下车，并在两名公众的协助下制伏男司机。这名24岁的男警员随后也被送往医院。 涉案的26岁男司机因危险驾驶导致他人受伤，同时在被吊销驾驶资格期间开车、在毒品影响下驾驶，以及触犯毒品相关罪行而被捕。 警方也在车内发现疑似受管制毒品和吸毒用具。 此外，法院也因为这名男子早前缺席聆讯，发出逮捕令。
+
+標籤：新加坡警察部队、危险驾驶、SPF、Hougang
+
+
+---
+### 【N水准放榜】男生克服学业与运动挑战 女生发挥领导才能回馈社会
+
+*2026-12-17 15:18｜曾琬瑜*
+
+摘要：今年的N水准会考成绩今天（17日）放榜，近1万3000名考生领取成绩单。一名考生克服身体和学习上的挑战，在篮球场上取得佳绩，另一名考生则发掘领导潜能，积极回馈社会。
+
+16岁的江益恩患有发展性协调障碍和读写障碍，在教练、老师和队友的鼓励下逐渐建立信心，并同队友在全国校际篮球赛中夺得分区冠军和全国亚军。
+
+另一名考生黄诗惠担任学生理事会主席，带领逾百名学生领袖策划校园和社区活动，也参与粮食分发及豹猫保育工作，今年获得总统志愿服务与慈善奖的肯定。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fimage_-_2026-12-17t151729.398.jpeg%3Fitok%3DKsGNBzBm&q=75" alt="裕廊中学的江益恩和云锦中学的黄诗惠，在中学生涯中分别在体育和社区服务方面取得亮眼表现。（图：曾琬瑜）"></div>
+
+裕廊中学的江益恩和云锦中学的黄诗惠，在中学生涯中分别在体育和社区服务方面取得亮眼表现。（图：曾琬瑜）
+
+今年的N水准会考成绩今天（17日）放榜，近1万3000名考生领取成绩单。一名考生克服身体和学习上的挑战，在篮球场上取得佳绩，另一名考生则发掘领导潜能，积极回馈社会。 16岁的江益恩在小学时被诊断患有发展性协调障碍和读写障碍，动作协调和书写能力受到影响，从小三到小五接受职能治疗。 热爱篮球的他升上裕廊中学后加入校队，起初难以应付训练带来的体能和心理挑战。 在教练、老师和队友的鼓励下，他逐渐建立信心，并同队友在全国校际篮球赛中夺得分区冠军和全国亚军。
+
+就读普通学术源流的江益恩，在学业上也不断挑战自己，从中一起以快捷源流水平修读英文，中三起也以这个水平修读化学和生物。 为了兼顾学业和篮球训练，即使训练后感到疲倦，他每晚仍坚持抽出至少一个小时温习功课。 他希望未来朝运动科学领域发展，帮助运动员康复和提升运动表现。
+
+另一名来自云锦中学的考生黄诗惠，这次考取四科全A的佳绩。在老师的鼓励下走出舒适圈，成为学生理事会主席，带领超过100名学生领袖策划校园和社区活动。 她除了推动课后体育活动，也组织义工为有需要的家庭分发粮食，每次惠及约100户家庭。 她说： “最重要的是，我明白了领导者不只是安排别人做事，更重要的是为大家服务。” 黄诗惠也参与本地濒危动物豹猫的保育工作，到樟宜沿岸森林协助维护自动感应相机。 积极回馈社会的她，今年获得总统志愿服务与慈善奖的肯定。 她已通过提前招生计划，获得工艺教育学院商业行政课程的学额，希望未来能在公共部门工作。 她说：“帮助别人不一定需要做什么大事，有时候，只要愿意付出时间和关心，就能为别人带来温暖。”
+
+標籤：N水准、N Levels、会考、裕廊中学、云锦中学
+
+
+---
+### 圣诞节农历新年及开斋节 马国大道过路费一律半价
+
+*2026-12-17 15:38｜8world*
+
+摘要：马来西亚将在圣诞节、明年农历新年和开斋节期间，为大道收费站提供50%过路费折扣。
+
+圣诞节折扣时段为12月23日晚上11点59分至24日；农历新年为明年2月4日和5日，开斋节时段未公布。
+
+圣诞节折扣不适用于苏丹依斯干达大厦和丹绒古邦国际边境收费站；政府预计耗资3860万令吉。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_153854.png%3Fitok%3D5flQa1tx&q=75" alt="马国吉隆坡。（图：法新社）"></div><p align="center"><em>马国吉隆坡。（图：法新社）</em></p>
+
+在来临的圣诞节期间，以及明年农历新年和开斋节期间，开车经过马来西亚大道收费闸门的驾车人士，将能享有50%的过路费折扣。
+
+《马来邮报》报道，马国内阁这个星期三（15日）原则上同意给予这项折扣。
+
+这月23日深夜11点59分到24日圣诞节前夕，以及明年2月4日和5日农历新年期间，马国全国大道收费站都将提供50%的过路费折扣。开斋节的折扣收费时段还未公布。
+
+不过，从新加坡驾车入境马国的人士须注意，圣诞节过路费折扣不适用于苏丹依斯干达大厦和丹绒古邦的国际边境收费站。
+
+预计，马国政府将耗资3860万令吉，或约1200万新元，提供佳节期间的过路费折扣。
+
+標籤：马国大道、highway、圣诞节、农历新年、开斋节、折扣
+
+
+---
 ### 意大利总理女儿热爱韩流 亲笔写韩文信给李在明夫妇
 
 *2026-12-17 15:15｜8world*
@@ -12,15 +204,37 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/canva_63.png?w=1200&ssl=1&quality=75" alt="韩国总统李在明在出席二十国集团（G20）峰会期间，收到意大利总理梅洛尼女儿的亲笔信。（图：韩联社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fcanva_63.png%3Fitok%3DJ1Q4VmCJ&q=75" alt="韩国总统李在明在出席二十国集团（G20）峰会期间，收到意大利总理梅洛尼女儿的亲笔信。（图：韩联社）"></div>
 
 韩国总统李在明在出席二十国集团（G20）峰会期间，收到意大利总理梅洛尼女儿的亲笔信。（图：韩联社）
 
 韩国总统李在明在出席二十国集团（G20）峰会期间，收到意大利总理梅洛尼女儿的亲笔信。身为韩流音乐（K-pop）粉丝的她，特地用韩文写信，表达自己对韩国的喜爱。 韩联社报道，李在明星期二（15日）在社交媒体平台X分享这封亲笔信的照片。 照片显示，信上除了画有相信是李在明、其夫人金惠景和梅洛尼的人物画像，还有韩国和意大利的国旗。 梅洛尼的女儿吉内芙拉（Ginevra Giambruno）在信中用韩文写道：“亲爱的李在明和金惠景，你们好。我叫吉内芙拉，我很喜欢你们的国家。” 李在明透露，这封信是由梅洛尼亲手转交给他的。两国领导人目前都在美国迈阿密出席G20峰会。 他在帖文中写道：“就像韩国喜爱意大利一样，意大利也喜爱韩国。” 吉内芙拉向来喜爱韩国流行音乐。今年1月，她随母亲访问韩国时，还带着韩国女团BLACKPINK的应援棒。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
 標籤：韩国、意大利、李在明、lee jae myung、South Korea、梅洛尼
+
+
+---
+### 兀兰路车祸涉及巴士与轿车 38岁男性轿车司机协助调查
+
+*2026-12-17 14:59｜8world*
+
+摘要：有网民在Facebook群组分享视频，指克兰芝地铁站附近发生交通意外。一辆白色轿车从侧面撞上一辆160号巴士。轿车的车头部分明显受损，几乎变形。
+
+警方受询时表示，今天（17日）早上7点35分左右接获通报，指事故发生在兀兰路往武吉知马路上段方向的路段。车祸涉及一辆轿车和一辆新捷运巴士。
+
+民防部队则表示，事故不需要民防部队人员介入，提供协助。一名38岁的男性轿车司机目前正协助警方调查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2FUntitled%2520Design.jpg%3Fitok%3DHiP7I-R9&q=75" alt="一辆巴士与一辆白色轿车在兀兰路发生碰撞。（图：Facebook/柔新关卡Both Checkpoint 分享站）"></div>
+
+一辆巴士与一辆白色轿车在兀兰路发生碰撞。（图：Facebook/柔新关卡Both Checkpoint 分享站）
+
+兀兰路一带今天（17日）早上发生交通意外，涉及一辆新捷运巴士和一辆轿车。38岁的轿车司机正协助警方调查。 网民在Facebook群组“柔新关卡Both Checkpoint分享站”上传的现场视频显示，一辆白色轿车从侧面撞上一辆160号巴士。轿车的车头部分明显受损，几乎变形。车子的前引擎盖几乎脱落，并掉落在路面上。 网民也表示，这起交通意外发生在克兰芝地铁站附近。 警方答复《8视界新闻网》询问时表示，今早7点35分左右接获通报，指事故发生在兀兰路往武吉知马路上段方向的路段。 车祸涉及一辆轿车和一辆巴士。一名38岁的男性轿车司机目前正协助调查。警方调查仍在进行中。 民防部队受询时也证实接获通报，但表示事故不需要民防部队人员介入，提供协助。 《8视界新闻网》已经向负责运营160号巴士的新捷运发出询问，以了解更多信息。
+
+標籤：新加坡、Singapore、兀兰、交通事故
 
 
 ---
@@ -38,7 +252,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/18/1766058026-image.jpg?w=1200&ssl=1&quality=75" alt="剑桥N水准会考成绩放榜。（档案图）"></div><p align="center"><em>剑桥N水准会考成绩放榜。（档案图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F18%2F1766058026-image.jpg%3Fitok%3Dk12Njw6J&q=75" alt="剑桥N水准会考成绩放榜。（档案图）"></div><p align="center"><em>剑桥N水准会考成绩放榜。（档案图）</em></p>
 
 今年的剑桥N水准会考成绩今天（17日）放榜，76.7%的普通学术源流学校考生符合升上中五的资格。
 
@@ -58,8 +272,6 @@
 
 至于普通工艺源流的考生，则可以到工艺教育学院修读为期三年的高级国家工教局证书课程。 教育部鼓励考生探索不同的升学和就业途径，并根据自己的兴趣和能力作出选择。有需要的考生也可向学校老师或教育与职业辅导员寻求建议。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
 標籤：nlevel、N Levels、剑桥N水准会考
 
 
@@ -78,7 +290,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_143958.png?w=1200&ssl=1&quality=75" alt="泛岛快速公路发生连环车祸，涉及一辆轿车、一辆罗厘以及一辆自卸卡车。（图：Facebook/SGRV FRONT MAN）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_143958.png%3Fitok%3Db0zZdgHo&q=75" alt="泛岛快速公路发生连环车祸，涉及一辆轿车、一辆罗厘以及一辆自卸卡车。（图：Facebook/SGRV FRONT MAN）"></div>
 
 泛岛快速公路发生连环车祸，涉及一辆轿车、一辆罗厘以及一辆自卸卡车。（图：Facebook/SGRV FRONT MAN）
 
@@ -95,8 +307,6 @@
 男子目前正协助调查，警方调查仍在进行中。
 
 Pan Island Expressway
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
 
 標籤：泛岛快速公路、Pan Island Expressway、交通事故、traffic accident
 
@@ -116,13 +326,11 @@ Pan Island Expressway
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/31/istock-538177056.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F31%2Fistock-538177056.jpg%3Fitok%3DqP-7ciuH&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 星展银行这个月初推出代币化实体黄金（tokenised physical gold）交易服务，市场反应超出预期，推出首三天的交易额就突破1000万新元。 分析师指出，黄金代币化有助于降低投资门槛，为投资者提供更多选择，但采用区块链技术并不意味着投资风险更低。 星展银行本月8日推出实体黄金代币，成为首家向散户提供这类投资服务的银行。每枚代币都有一克实体黄金作为支持，黄金存放在星展位于新加坡的专属金库。 投资者可通过星展银行手机应用程序购买黄金代币，最低购买量为一克，之后可以0.01克为单位增持。 星展集团投资产品与咨询主管James Tan透露，这项服务推出首三天就有数千笔交易，交易总额超过1000万元，反应超出预期。他说每笔购买交易平均涉及约13克黄金，相等于大约2000元。散户占交易量超过九成，一半投资者为千禧世代和Z世代。
 
 世界黄金协会亚太区（中国除外）及全球央行事务主管Fan Shaokai指出，投资代币化实体黄金，本质上仍是投资实体黄金，不同之处在于，黄金的所有权是通过区块链上的数码代币来体现，而非传统的持有证明、账户记录，或直接持有金条或金币等方式。 Fan Shaokai说，这种投资方式让投资者能够购买存放在专属金库内的实体黄金，无需亲自处理、运输或保管黄金，同时享有更数码化的资产持有体验。 不过他补充说，尽管区块链技术有助于提高透明度和效率，但投资者不应认为采用区块链技术的产品本身就更加安全。 他说：“与其他黄金投资方式一样，投资者仍须考虑几个关键因素，包括实体黄金是否真实存在、黄金如何储存、托管安排是否稳妥、监管框架，以及投资者对底层资产享有的权利。” 按照银行的安排，这些黄金代币都被存在Ethereum blockchain（以太坊区块链）的共享数码钱包。 华侨银行财富咨询主管Chez Anbu指出，区块链技术有助于提高交易记录的可追溯性，也使记录更难被篡改。 不过，区块链追踪的是黄金代币，而非金库内的实体黄金。投资者仍须了解黄金由谁保管、如何核实代币有足够的实体黄金作为支持，以及投资者享有哪些权益。 Chez Anbu指出，代币化实体黄金的实际吸引力并不在于更高的安全性，而在于投资者可以小额购买黄金，同时无需自行保管。 另外，尽管投资者可能已熟悉黄金交易所挂牌基金（黄金ETF）或纸黄金等其他黄金投资工具，但专家强调，不同的黄金产品可满足不同的投资需求。 辉立Nova(Phillip Nova)市场研究主管 Priyanka Sachdeva指出，投资黄金ETF意味着投资者持有可能以实物黄金为资产的基金或信托单位，而黄金期货和永续合约则让投资者参与黄金价格涨跌带来的投资机会。 “代币化让实物黄金更容易分割，降低投资门槛，也让数码交易更加便利，同时保留投资者对实物黄金的所有权。” 她说，最大的优势在于投资者无须一次投入大笔资金，就能灵活地逐步累积实物黄金。投资者可以在数月甚至数年内逐步增加黄金持有量，同时无须自行处理黄金的保管事宜。 星展银行正着手让客户能够以每公斤为单位，将黄金代币兑换成实物金条，更多详情将在日后公布。 以推出时每克160新元的价格计算，一公斤金条相当于16万新元的投资额。 专家也指出，黄金代币能够吸引那些想要从实体黄金中得到更多保障、但又可以享有数码交易和灵活投资体验的投资者。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
 
 標籤：黄金代币、星展银行、黄金投资、tokenised physical gold
 
@@ -142,7 +350,7 @@ YouTrip今年10月19日也曾因第三方供应商的系统出现技术问题而
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/03/21/20230321_ls_multi-currency-cards-youtrip-1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F03%2F21%2F20230321_ls_multi-currency-cards-youtrip-1.png%3Fitok%3DqDa0LBFW&q=75"></div>
 
 支持多种货币的电子钱包YouTrip的部分服务今天（17日）一度出现故障，影响用户充值、付款和提款等交易。
 
@@ -159,6 +367,10 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 记者今天下午1点11分查看YouTrip的官方服务状态网页时发现，所有服务均显示正常运作。
 
 《8视界新闻网》早前报道 ，YouTrip也曾在今年10月19日发生大规模故障，一度有多达19项服务受到影响，包括充值、换汇和付款等。公司当时表示，故障是第三方供应商的系统出现技术问题所致。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2Funtitled_design_2.jpg%3Fitok%3DIZ7BBABo&q=75" alt="YouTrip多数服务恢复正常 部分用户付款仍可能受影响"></div><p align="center"><em>YouTrip多数服务恢复正常 部分用户付款仍可能受影响</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2Funtitled_design_1.jpg%3Fitok%3D4btguC2Q&q=75" alt="YouTrip大规模故障 充值换汇及付款功能受影响"></div><p align="center"><em>YouTrip大规模故障 充值换汇及付款功能受影响</em></p>
 
 標籤：YouTrip、电子钱包、服务故障
 
@@ -178,7 +390,7 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/29/istock-1341796360.jpg?w=1200&ssl=1&quality=75" alt="地铁和巴士等公共交通工具。（图：iStock）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F29%2Fistock-1341796360.jpg%3Fitok%3D3Hjj2vLh&q=75" alt="地铁和巴士等公共交通工具。（图：iStock）"></div>
 
 地铁和巴士等公共交通工具。（图：iStock）
 
@@ -202,173 +414,7 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 随着今年即将结束，萧振祥也不忘感谢默默付出的公共交通工作人员，感谢他们日以继夜地工作，确保地铁和巴士服务顺畅运作，让我国拥有令国人引以为傲的公共交通系统。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
 標籤：地铁、地铁可靠度、mrt、公共交通、地铁延误
-
-
----
-### 安华证实有人企图推翻政府 因未获多数支持宣告失败
-
-*2026-12-17 14:15｜8world*
-
-摘要：马来西亚首相安华证实，近日有人企图以“戳穿屋顶”方式推翻政府，但因未获多数支持而失败。
-
-安华说，现任政府仍拥有人民委托，任期还剩约一年，可继续推行施政议程和国家改革。
-
-他质疑企图推翻政府者未说明原因，不清楚是反对政策、认为施政不足，还是单纯争权。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华为全国公共服务改革大会主持开幕。（图：星报）"></div>
-
-安华为全国公共服务改革大会主持开幕。（图：星报）
-
-马来西亚首相安华证实，近日确实有人企图通过所谓“戳穿屋顶”（Tebuk Atap）的方式推翻政府，但有关行动因未获得多数支持而失败。《星洲日报》报道，安华今天（17日）为全国公共服务改革大会主持开幕时指出，政府仍拥有人民赋予的委托，也还有约一年的任期，他不解为何有人企图在这个时候推翻政府。安华说，几天前再次有人企图通过“戳穿屋顶”的方式推翻政府，所幸有关政党内的大多数人都不认同这项行动。他也质疑，有关人士究竟是不认同政府推行的政策，认为政府未能充分落实施政议程，还是单纯为了争夺政权。安华说：“我们已经辛勤工作，历经各种曲折，究竟为何要推翻政府？”他指出，有关人士至今未交代企图推翻政府的原因。他强调，现任政府仍拥有人民赋予的委托，可继续推行施政议程及国家改革工作。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
-標籤：马来西亚、Malaysia、推翻政府、戳穿屋顶、Tebuk Atap、安华、Anwar
-
-
----
-### 马国空军涉运毒案另有主脑 大卫乌丁被揭是沙巴大毒枭下属
-
-*2026-12-17 12:30｜8world*
-
-摘要：马国警方称，空军涉运毒案幕后主脑并非大卫乌丁，而是沙巴大毒枭洪瑜顺。
-
-警方通缉洪瑜顺及两名助手；两名助手分别负责砂拉越和沙巴贩毒活动。
-
-大卫乌丁17日从印尼被押返马国，警方申请延扣至22日协助调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/sabah.jpg?w=1200&ssl=1&quality=75" alt="洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）"></div>
-
-洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）
-
-马来西亚警方调查发现，早前被指是空军涉运毒案主脑的大卫乌丁，实际上是沙巴大毒枭下属，后者才是这起运毒案的幕后主脑。
-
-《星洲日报》报道，马国全国警察毒品罪案调查部总监胡申今天（17日）早上在吉隆坡国际机场第一航站楼召开记者会，公布三名通缉犯的身份，其中包括来自槟城的洪瑜顺（译音）。
-
-洪瑜顺曾涉及沙巴历来最大宗毒品案，是警方重点追缉的在逃嫌犯之一。他自今年初便销声匿迹，警方仍在追查其下落。
-
-胡申透露，洪瑜顺曾因涉及多起毒品案遭通缉，最后登记的住址位于沙巴亚庇。
-
-胡申指出，警方也在追缉洪瑜顺的两名得力助手，分别是负责砂拉越贩毒活动、绰号“老虎“的34岁田顺传，以及负责沙巴贩毒活动的38岁哈里依拉万。
-
-胡申透露，田顺传相信是涉及空军运毒案的贩毒集团在砂拉越的最高负责人，负责统筹当地的贩毒活动；另一名通缉犯是哈里依拉万则专门负责沙巴地区的贩毒活动。
-
-警方调查发现，洪瑜顺被揭曾是沙巴最大贩毒集团“UPIK党“的成员。
-
-该集团自2015年起在当地从事毒品走私活动，直到2023年圣诞节被警方捣毁，十多名成员随后陆续被控上庭。
-
-拥有拿督头衔的集团首脑马斯兰沙尼据称名下有12家公司，他在去年面对马国刑事法典第130V（1）（有组织犯罪团伙成员）条文控状时俯首认罪，被判监禁五年。
-
-胡申透露，洪瑜顺是在集团头目被捕面控后逃过法网，之后召集原有成员成立新集团，逐步壮大在沙巴的势力。
-
-另一方面，早前在印度尼西亚落网的大卫乌丁，今天早上已从雅加达被押返马国。
-
-基于安全考量，警方没有安排他通过一般入境通道，而是直接从机场停机坪将他带走，押往警区总部接受调查。
-
-標籤：空军运毒、马来西亚、Malaysia、大毒枭、下属
-
-
----
-### 民调：韩国总统李在明施政满意度跌破三成
-
-*2026-12-17 13:55｜8world*
-
-韩国三项最新的民意调查显示，总统李在明的施政满意度跌破30%。《路透社》报道，调查机构韩国信息研究（Korea Information Research）对一1000多名成年人进行的调查显示，认可李在明施政表现的民众下跌到29.1%，不认可的受访者多达70.4%。在当地另外两家民调机构（JoWon C&I Hangil Research）的调查中，李在明的施政满意度也分别达到29.4%和29.8%，都低于30%。其中一家民调机构指出，李在明的支持率下滑，是因为最高法院院长曹喜大遭弹劾，以及韩俊镐获委任为行政安全部长。受访者认为，这两起事件有违三权分立、民选代表为人民发声等民主价值。韩俊镐因深陷履历及诚信争议，任命受到批评。他过去曾形容新加坡是全球“最肮脏种族”的聚居地，并为有关言论道歉。
-
-摘要：韩国三项最新民调显示，总统李在明施政满意度跌破30%。
-
-韩国信息研究调查显示，李在明支持率降至29.1%，不认可率达70.4%。
-
-民调机构指支持率下滑与最高法院院长曹喜大遭弹劾、韩俊镐获任行政安全部长有关。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_135631.png?w=1200&ssl=1&quality=75" alt="韩国总统李在明的施政满意度跌破30%。（图：Korea.net）"></div>
-
-韩国总统李在明的施政满意度跌破30%。（图：Korea.net）
-
-韩国三项最新的民意调查显示，总统李在明的施政满意度跌破30%。
-
-《路透社》报道，调查机构韩国信息研究（Korea Information Research）对一1000多名成年人进行的调查显示，认可李在明施政表现的民众下跌到29.1%，不认可的受访者多达70.4%。
-
-在当地另外两家民调机构（JoWon C&I Hangil Research）的调查中，李在明的施政满意度也分别达到29.4%和29.8%，都低于30%。
-
-其中一家民调机构指出，李在明的支持率下滑，是因为最高法院院长曹喜大遭弹劾，以及获委任为行政安全部长。受访者认为，这两起事件有违三权分立、民选代表为人民发声等民主价值。
-
-因深陷履历及诚信争议，任命受到批评。他过去曾形容新加坡是全球“最肮脏种族”的聚居地，并为有关言论道歉。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
-標籤：李在明、lee jae myung、施政满意、支持率、韩国
-
-
----
-### 金正恩要求提升朝鲜武器生产能力
-
-*2026-12-17 13:45｜8world*
-
-摘要：金正恩视察军工厂，要求扩大武器生产能力。
-
-他指示工厂加强技术队伍，并要求军工部门稳步扩大重要项目产能。
-
-朝鲜本周称将“重新调整”核态势，并在金正恩视察当天向黄海发射多枚短程弹道导弹。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-朝鲜政府矢言加强核武能力仅仅几天后，朝鲜最高领导人金正恩要求扩大当地的武器生产能力。
-
-朝鲜官方的朝中社报道，金正恩在视察一家军工厂时，指示这家工厂加强技术队伍，并要求军工部门稳步扩大重要项目的生产能力。
-
-金正恩也列出这家军工厂明年须完成的生产计划，并提出重要任务，但报道没有透露详情。
-
-朝鲜本星期矢言，将“重新调整”核态势，以应对来自美国、韩国和日本的军事威胁。
-
-金正恩视察军工厂当天，朝鲜也向西部沿岸外的黄海发射了多枚短程弹道导弹。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
-標籤：武器、nuclear weapon、发展核武器、kim jung en、韩国
-
-
----
-### 韩亚航空完成最后一趟航班 并入大韩航空结束38年历史
-
-*2026-12-17 13:26｜8world*
-
-摘要：韩亚航空17日正式并入大韩航空，结束38年独立营运，也终结韩国两大全服务航空公司并立格局。
-
-最后一趟航班OZ1073于16日晚从东京成田飞抵仁川，呼应其1990年首条国际定期航线。
-
-韩亚航空疫情期间陷入财务困境，2024年12月被大韩航空收购；品牌名称和多彩涂装将逐步消失。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_132647.png?w=1200&ssl=1&quality=75" alt="韩亚航空的两个工会在首尔金浦国际机场举行告别仪式。（图：韩联社）"></div>
-
-韩亚航空的两个工会在首尔金浦国际机场举行告别仪式。（图：韩联社）
-
-韩国韩亚航空完成最后一趟航班，为38年的独立营运历史画下句点。韩亚航空今天（17日）正式并入大韩航空，韩国长达数十年的两家全服务航空公司并立格局也宣告结束。 综合韩联社和《朝鲜商业日报》报道，韩亚航空（Asiana Airlines）最后一趟航班OZ1073从日本东京成田机场起飞，于韩国当地时间昨天（16日）晚上10点33分左右降落在仁川国际机场。 韩亚航空于1990年1月开通首条定期国际航线，目的地正是东京成田机场。时隔近37年，韩亚航空也以从成田机场飞返韩国的航班，结束独立营运。 机长通过机上广播向乘客致谢。 他说：“过去38年来，我们与韩亚航空结下了美好而珍贵的情谊。从明天起，我们将在大韩航空延续这份情谊。衷心感谢大家多年来的喜爱与支持。” 根据全球航班追踪网站Flightradar24的数据，OZ1073也是当天最多人追踪的航班。 韩亚航空的两个工会昨天也在首尔金浦国际机场举行告别仪式。 昨晚10点45分左右，工会代表在机场国际航班抵境大厅，向执飞东京羽田机场至金浦机场OZ1035航班的机组人员献上花束，以表达谢意。 韩亚航空于1988年开始营运，当时仅有两架客机，后来逐步发展成为一家大型国际航空公司，航线覆盖23个国家的60座城市。 不过，韩亚航空在冠病疫情期间陷入财务困境，最终于2024年12月被竞争对手大韩航空收购。 随着两家航空公司正式整合，韩亚航空的名称将从机场航班资讯显示屏上消失，客机标志性的多彩涂装也将逐步走入历史。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
-標籤：韩亚航空、Asiana Airlines、告别仪式、大韩航空、韩国、South Korea
 
 
 ---
@@ -386,7 +432,7 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_132212.png?w=1200&ssl=1&quality=75" alt="交通警察在全岛展开为期三天的执法行动。（图：新加坡警察部队）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_132212.png%3Fitok%3DEQbG4d-I&q=75" alt="交通警察在全岛展开为期三天的执法行动。（图：新加坡警察部队）"></div>
 
 交通警察在全岛展开为期三天的执法行动。（图：新加坡警察部队）
 
@@ -408,11 +454,9 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 警方提醒所有驾驶者，包括商用车辆司机，必须遵守交通规则，并在道路上谨慎驾驶。当局也将继续展开执法行动，以遏制交通违规行为，确保道路使用者的安全。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_132303.png?w=1200&ssl=1&quality=75" alt="执法行动于12月7日到9日举行，针对违规商用车辆司机展开取缔行动。（图：新加坡警察部队）"></div><p align="center"><em>执法行动于12月7日到9日举行，针对违规商用车辆司机展开取缔行动。（图：新加坡警察部队）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_132303.png%3Fitok%3DfGVdFcZW&q=75" alt="执法行动于12月7日到9日举行，针对违规商用车辆司机展开取缔行动。（图：新加坡警察部队）"></div><p align="center"><em>执法行动于12月7日到9日举行，针对违规商用车辆司机展开取缔行动。（图：新加坡警察部队）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_132313.png?w=1200&ssl=1&quality=75" alt="当局针对各种交通违规行为开出30张传票，包括持临时驾照驾驶、超速，以及开车时没有系上安全带。（图：新加坡警察部队）"></div><p align="center"><em>当局针对各种交通违规行为开出30张传票，包括持临时驾照驾驶、超速，以及开车时没有系上安全带。（图：新加坡警察部队）</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_132313.png%3Fitok%3DLVh7aDSN&q=75" alt="当局针对各种交通违规行为开出30张传票，包括持临时驾照驾驶、超速，以及开车时没有系上安全带。（图：新加坡警察部队）"></div><p align="center"><em>当局针对各种交通违规行为开出30张传票，包括持临时驾照驾驶、超速，以及开车时没有系上安全带。（图：新加坡警察部队）</em></p>
 
 標籤：新加坡、Singapore、交警、传票、交通违规
 
@@ -432,7 +476,7 @@ YouTrip对对事件造成的不便表示歉意，并表示团队正积极解决�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/939708330_3862314040584272_6064433983945583589_n_0.jpeg?w=1200&ssl=1&quality=75" alt="新樟宜路上段路旁一棵大树12月17日凌晨突然倒下。（图：Facebook/SGRV FRONT MAN）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F939708330_3862314040584272_6064433983945583589_n_0.jpeg%3Fitok%3DYp8XACAF&q=75" alt="新樟宜路上段路旁一棵大树12月17日凌晨突然倒下。（图：Facebook/SGRV FRONT MAN）"></div>
 
 新樟宜路上段路旁一棵大树12月17日凌晨突然倒下。（图：Facebook/SGRV FRONT MAN）
 
@@ -452,8 +496,6 @@ SGRV FRONT MAN Facebook页面发布的帖文显示，事发地点位于新樟宜
 
 New Upper Changi Road
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
 標籤：新樟宜路上段、New Upper Changi Road、树倒、tree
 
 
@@ -472,7 +514,7 @@ New Upper Changi Road
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/18/ndr2026_housing_1.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F18%2Fndr2026_housing_1.jpg%3Fitok%3DWcVeKi1Y&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 非官方预估数据显示，本地公寓和政府组屋租赁市场进一步放缓。11月份的租赁交易双双下滑，不过租金却有上涨趋势。 其中，公寓租赁量环比下跌11.9%，组屋租赁量则减少1.5%。 房地产网站99.co和新加坡房地产联合交易网（SRX）联合发布的预估数据显示，公寓整体租金环比上涨0.2%，组屋整体租金则上涨0.3%。
 
@@ -481,8 +523,6 @@ New Upper Changi Road
 在组屋租赁市场方面，成熟和非成熟组屋区租金分别上涨0.3%和0.2%。 如果按照房型来看，三房、四房和五房式组屋租金分别上涨0.3%、0.4%和0.6%。公寓式组屋租金则下滑2.9%。 跟去年同期相比，今年11月份的政府组屋整体租金价格上涨1.9%。各类房型组屋的租金都有上涨，其中五房式组屋涨幅最大，达2.7%。 交易量方面，11月份共有2354个组屋单位被租出，比前个月（10月）的2391个少了1.5%，也比去年同期少4%，较过去五年同期的平均水平低6.2%。 在11月份，四房式组屋占租赁交易总量的最大比重，达39%，其次是三房式组屋（30.8%）、五房式组屋（24.6%）和公寓式组屋（5.6%）。
 
 房地产网站99.co首席数据与分析员鲁克曼（Luqman Hakim）指出，继第三季度较为活跃的租赁市场后，11月份的交易量下滑，符合年底租赁活动季节性放缓的趋势。 公寓租金小幅上涨，也反映租户倾向续租而非搬家。这主要是考虑到搬家成本和生活上的不便，租户可能更愿意接受租金小幅上涨。不过，随着更多私宅项目竣工，租户的选择增加，预计将限制房东进一步调高租金的空间。 至于组屋市场，他认为，私宅屋主购买转售组屋前须等待15个月的降温措施取消后，这些屋主对临时住所的需求可能有所减少，或是组屋租赁活动放缓的原因之一。 他也预计，随着年底佳节和假期的到来，12月份的租赁交易量仍将处于较低水平。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
 
 標籤：政府组屋、公寓、租赁市场、执行共管公寓
 
@@ -516,125 +556,77 @@ New Upper Changi Road
 
 国家公园局提醒公众，喂食猕猴会改变它们自然觅食的习惯，使它们越来越依赖人类提供食物。居民也应妥善存放食物和处理厨余。 遇到猕猴时，公众应保持冷静和安静，避免突然移动或直视猕猴，并慢慢后退，直到猕猴离开。公众也应将塑料袋收好，以免被猕猴抢夺。 根据野生动物法令，首次因非法喂食野生动物而罪成者，可被判罚款最高1万元；重犯者可被判罚款最高2万元，或监禁最长12个月，或两者兼施。 公众如遇到野生动物相关问题，可拨打24小时热线1800-476-1600寻求协助。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
 標籤：国家公园局、长尾猕猴、NParks、long-tailed macaques、绝育
 
 
 ---
-### 一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康
+### 安华证实有人企图推翻政府 因未获多数支持宣告失败
 
-*2026-12-16 20:06｜沈欣颖*
+*2026-12-17 14:15｜8world*
 
-摘要：樟宜综合医院的社区护士今年4月起定期登上乌敏岛，为居民检查身体、协助管理慢性疾病。岛上约八到九成居民是年长者，至今已有24名居民接受健康筛查。
+摘要：马来西亚首相安华证实，近日有人企图以“戳穿屋顶”方式推翻政府，但因未获多数支持而失败。
 
-这项服务源于一名社区护士今年1月在白沙一个活跃乐龄中心偶遇乌敏岛居民，了解到岛民的护理需求，随后促成院方和国家公园局合作。
+安华说，现任政府仍拥有人民委托，任期还剩约一年，可继续推行施政议程和国家改革。
 
-每隔三到四个月，就有两到三名社区护士上岛服务，为行动不便的居民带来便利。护士若发现居民的健康状况出现异常，也会联系他们的医生，并提醒居民及时复诊。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="樟宜综合医院的社区护士今年4月起定期上岛，为有需要的居民检查身体，协助他们管理慢性疾病，也有助于及早发现健康问题。（图：沈欣颖）"></div>
-
-樟宜综合医院的社区护士今年4月起定期上岛，为有需要的居民检查身体，协助他们管理慢性疾病，也有助于及早发现健康问题。（图：沈欣颖）
-
-<div align="center"><img src="https://i3.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/1947a95c-44b6-4e32-8317-b52300343cfc/image.jpg?w=1200&ssl=1&quality=75"></div>
-
-一次偶遇，让社区护理服务延伸到乌敏岛。樟宜综合医院的社区护士今年4月起定期上岛，免费为居民检查身体和协助管理慢性疾病。岛上约八到九成居民是年长者，至今已有24人接受健康筛查。
-
-一次偶然的相遇，让社区护理服务从新加坡本岛延伸到乌敏岛。樟宜综合医院的社区护士今年4月起定期上岛，为有需要的居民检查身体，协助他们管理慢性疾病，及早发现健康问题。 岛上约八到九成居民是年长者，至今已有24名居民接受健康筛查。 这项免费服务不仅为行动不便的岛民带来便利，岛民的热情和浓厚的甘榜精神，也让上岛服务的护士倍感满足。
-
-83岁的王秀凤在乌敏岛一住就是60多年。丈夫去世后，她和58岁的女儿黄小娟继续打理岛上的韋陀法宫，母女俩目前也住在庙里。 从小在岛上长大的黄小娟，八年前爬树时不慎跌落，受伤后动过手术。两三年前，她的双脚开始乏力，如今得靠个人代步工具出行。 母女俩都患有慢性疾病，需要长期服药。黄小娟每半年得出岛复诊，但对行动不便的她来说，光是上下船就不容易。 她受访时说：“出去看医生很不方便，又要人家推我上船，下船时又要人家拉我一把，推我，就是很不方便，所以我比较少出门。” 尽管出入不便，她依然喜欢岛上的生活，也早已习惯这里的居住环境。 如今，有了社区护士定期上门，母女俩在家也能接受基本健康检查。虽然仍须按需要出岛复诊和领药，但多了医护人员的关照，也让她们更加安心。 王秀凤谈到护士上门服务时说：“我比较好啦！有人帮忙嘛。她（护士）也可以帮忙我们啊！”
-
-这项服务源于樟宜综合医院一名社区护士今年1月在白沙一个活跃乐龄中心的经历。 当时，樟宜综合医院社区护理助理临床护士林美玲偶然听见一名年长者同朋友交谈，提到自己下午要返回乌敏岛。出于好奇，她主动上前攀谈，并询问岛民是否需要社区护理服务，获得对方热情回应。 她随后通过这名居民联系上负责管理乌敏岛的国家公园局。经过约三个月的筹备，樟宜综合医院和国家公园局今年4月正式推出这项服务，至今已为24名居民进行健康筛查，并根据个别居民的需求安排后续探访。 目前，每隔三到四个月，就有两到三名社区护士携带血压计、体温计和听诊器等基本医疗设备上岛，为有需要的居民检查身体，协助他们管理慢性疾病和用药。 护士也会评估居民的身体机能、自我照护能力和居家安全风险，并提供健康指导。 林美玲说：“就帮他们检查一下他们的血压、心跳之类的，然后看看当天有没有任何的问题需要跟进。那如果需要的话，我们可以跟他们的医生联系。” 社区护士不直接提供药物，但如果发现居民的健康状况出现异常，就会通过书信或电邮通知居民的医生，并提醒居民及时复诊。有需要的居民也会被转介到本岛接受进一步医疗服务 对林美玲而言，上岛服务也别具意义。除了能亲近大自然，岛上浓厚的甘榜精神和居民的热情，也让她深有感触。 她说：“这里的居民很热情，也非常欢迎我们，所以我觉得我们进来服务他们的这个满足感非常大。”
-
-根据国家公园局提供的资料，目前约有二三十户人家在乌敏岛登记住址，岛上约八到九成居民是年长者。 国家公园局多年来同岛民保持联系，了解他们的生活需求，并协助他们获取所需的援助。 每次社区护士上岛前，当局都会提前通知岛民，并安排船只和车辆，接送护士前往居民住家，尤其是行动不便的居民家中。 国家公园局自然保护处（乌敏岛）副处长洪水清指出，岛民过去一般会自行出岛看医生，如今社区护士主动上门，不仅让他们更容易获得医护人员的协助，也有助于他们在下一次复诊前及早察觉身体出现的异常情况。 岛民对这项服务反应积极，尤其是行动不便的居民，都很欢迎护士上门探访。 国家公园局过去也曾同其他机构合作，为岛民提供疫苗接种服务，并举办健康相关活动。未来，当局将继续支持樟宜综合医院的社区护理服务，并同其他社区伙伴合作，照顾岛民的健康需求。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
-標籤：乌敏岛、Pulau Ubin、Changi General Hospital、樟宜综合医院、国家公园局、NParks、医疗服务
-
-
----
-### 新易通拓展海外支付服务 赴日韩旅游可扫码付款
-
-*2026-12-17 11:17｜8world*
-
-摘要：本地旅客到日本和韩国旅游，如今也能使用新易通（SimplyGo）应用程序在参与商家扫码付款，无须另外开设当地电子钱包，也无须支付额外交易费。
-
-配合新功能推出，即日起至明年2月28日，用户在日韩进行首笔至少1元且符合条件的交易，可获得3元现金回扣，优惠期间最多可获8元回扣。
-
-新易通明年也将探讨把海外扫码支付服务扩大至更多目的地。
+他质疑企图推翻政府者未说明原因，不清楚是反对政策、认为施政不足，还是单纯争权。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/simplygo%20japan%20korea.jpg?w=1200&ssl=1&quality=75" alt="本地旅客到日本和韩国旅游，如今也能使用新易通应用程序扫码付款。（视频截图：Facebook/SimplyGo）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_141507.png%3Fitok%3DSg_rzxlp&q=75" alt="安华为全国公共服务改革大会主持开幕。（图：星报）"></div>
 
-本地旅客到日本和韩国旅游，如今也能使用新易通应用程序扫码付款。（视频截图：Facebook/SimplyGo）
+安华为全国公共服务改革大会主持开幕。（图：星报）
 
-本地旅客到日本和韩国旅游，如今也能使用新易通应用程序扫码付款，无须另外开设当地电子钱包，也无须支付额外交易费。
+马来西亚首相安华证实，近日确实有人企图通过所谓“戳穿屋顶”（Tebuk Atap）的方式推翻政府，但有关行动因未获得多数支持而失败。《星洲日报》报道，安华今天（17日）为全国公共服务改革大会主持开幕时指出，政府仍拥有人民赋予的委托，也还有约一年的任期，他不解为何有人企图在这个时候推翻政府。安华说，几天前再次有人企图通过“戳穿屋顶”的方式推翻政府，所幸有关政党内的大多数人都不认同这项行动。他也质疑，有关人士究竟是不认同政府推行的政策，认为政府未能充分落实施政议程，还是单纯为了争夺政权。安华说：“我们已经辛勤工作，历经各种曲折，究竟为何要推翻政府？”他指出，有关人士至今未交代企图推翻政府的原因。他强调，现任政府仍拥有人民赋予的委托，可继续推行施政议程及国家改革工作。
 
-新易通（SimplyGo）今天（17日）发文告表示，公司同跨境支付网络HIVEX合作，通过SimplyGo Wallet Premium电子钱包推出海外扫码支付功能，让用户在海外用餐、购物等日常消费时，也能使用平时搭乘公共交通工具的应用程序付款。
-
-用户可在日本接受PayPay付款，以及韩国接受ZeroPay和HIVEX支付网络的参与商家消费，包括餐饮店、药房和零售店等。
-
-用户只须为电子钱包充值，就可在海外付款，也能通过控制电子钱包余额，以及使用应用程序内的安全开关功能，管理资金风险。
-
-视商家支持的付款方式而定，用户可扫描商家的二维码，或出示应用程序内的付款二维码，让商家扫描。
-
-款项将从用户的SimplyGo Wallet Premium电子钱包余额中扣除。用户可查看汇率和折算后的新元金额，无须支付额外交易费。
-
-配合新功能推出，用户在日本或韩国进行首笔至少1元且符合条件的交易，可获得3元现金回扣。每名用户在两国合计只可享有一次这项优惠。
-
-之后符合条件的交易则可享有1%的现金回扣，每名用户在两国合计最多可获5元回扣。
-
-优惠活动从这个月15日持续至明年2月28日，每名用户最多可获得8元现金回扣。
-
-新易通执行总裁陈锦鸿表示，用户平时已使用新易通出行，公司希望让他们到日本和韩国旅游时，也能更方便地进行日常消费，无论是购买早餐还是生活必需品，都能通过熟悉的应用程序付款。
-
-公司明年也将继续探讨把海外扫码支付服务扩大至更多目的地，让本地乘客无论在国内还是海外，都能更充分地利用新易通的服务。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
-標籤：新易通、SimplyGo、日本、Japan、韩国、South Korea、扫码付款
+標籤：马来西亚、Malaysia、推翻政府、戳穿屋顶、Tebuk Atap、安华、Anwar
 
 
 ---
-### 两款Tasti品牌零食或含金属线 食品局下令召回
+### 马国空军涉运毒案另有主脑 大卫乌丁被揭是沙巴大毒枭下属
 
-*2026-12-17 10:45｜8world*
+*2026-12-17 12:30｜8world*
 
-摘要：两款Tasti品牌Snak Logs零食可能含有金属线，新加坡食品局已指示进口商召回受影响产品。
+摘要：马国警方称，空军涉运毒案幕后主脑并非大卫乌丁，而是沙巴大毒枭洪瑜顺。
 
-受影响产品为240克装的角豆涂层杏桃口味及水果坚果口味零食，最佳食用日期分别为2027年8月19日至22日，以及2027年8月17日至19日。
+警方通缉洪瑜顺及两名助手；两名助手分别负责砂拉越和沙巴贩毒活动。
 
-食品局提醒消费者不要食用相关产品。若已食用并对健康状况感到担忧，应寻求医疗建议。
+大卫乌丁17日从印尼被押返马国，警方申请延扣至22日协助调查。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_104456.png?w=1200&ssl=1&quality=75" alt="两款Tasti品牌Snak Logs零食可能含有金属线，新加坡食品局下令将其回收。（图：新西兰初级产业部）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsabah.jpg%3Fitok%3DRQ1Ef6NS&q=75" alt="洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）"></div>
 
-两款Tasti品牌Snak Logs零食可能含有金属线，新加坡食品局下令将其回收。（图：新西兰初级产业部）
+洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）
 
-两款Tasti品牌Snak Logs零食可能含金属线（metal wire），被新加坡食品局下令召回。
+马来西亚警方调查发现，早前被指是空军涉运毒案主脑的大卫乌丁，实际上是沙巴大毒枭下属，后者才是这起运毒案的幕后主脑。
 
-食品局今天（17日）发文告说，新西兰初级产业部发出召回通报，指这两款产品可能含有金属线。
+《星洲日报》报道，马国全国警察毒品罪案调查部总监胡申今天（17日）早上在吉隆坡国际机场第一航站楼召开记者会，公布三名通缉犯的身份，其中包括来自槟城的洪瑜顺（译音）。
 
-作为预防措施，食品局已指示进口商冷藏公司和Home & Health Distributors Pte Ltd召回受影响产品。相关的召回工作正在进行中。
+洪瑜顺曾涉及沙巴历来最大宗毒品案，是警方重点追缉的在逃嫌犯之一。他自今年初便销声匿迹，警方仍在追查其下落。
 
-受影响的产品分别是240克装的角豆涂层杏桃口味零食（Carob Coated Apricot）和水果坚果口味零食（Carob Coated Fruit and Nut），最佳食用日期分别为2027年8月19日到22日，以及2027年8月17日到19日。
+胡申透露，洪瑜顺曾因涉及多起毒品案遭通缉，最后登记的住址位于沙巴亚庇。
 
-食品局提醒，根据《食品销售法令》，已知存在食用安全问题的食品不得出售。
+胡申指出，警方也在追缉洪瑜顺的两名得力助手，分别是负责砂拉越贩毒活动、绰号“老虎“的34岁田顺传，以及负责沙巴贩毒活动的38岁哈里依拉万。
 
-已购买相关产品的消费者不应食用；若已经食用并对健康状况感到担忧，应求医。消费者如有疑问，可向购买地点查询。
+胡申透露，田顺传相信是涉及空军运毒案的贩毒集团在砂拉越的最高负责人，负责统筹当地的贩毒活动；另一名通缉犯是哈里依拉万则专门负责沙巴地区的贩毒活动。
 
-標籤：新加坡、Singapore、新加坡食品局、金属线、回收
+警方调查发现，洪瑜顺被揭曾是沙巴最大贩毒集团“UPIK党“的成员。
+
+该集团自2015年起在当地从事毒品走私活动，直到2023年圣诞节被警方捣毁，十多名成员随后陆续被控上庭。
+
+拥有拿督头衔的集团首脑马斯兰沙尼据称名下有12家公司，他在去年面对马国刑事法典第130V（1）（有组织犯罪团伙成员）条文控状时俯首认罪，被判监禁五年。
+
+胡申透露，洪瑜顺是在集团头目被捕面控后逃过法网，之后召集原有成员成立新集团，逐步壮大在沙巴的势力。
+
+另一方面，早前在印度尼西亚落网的大卫乌丁，今天早上已从雅加达被押返马国。
+
+基于安全考量，警方没有安排他通过一般入境通道，而是直接从机场停机坪将他带走，押往警区总部接受调查。
+
+標籤：空军运毒、马来西亚、Malaysia、大毒枭、下属
 
 
 ---
@@ -666,8 +658,6 @@ New Upper Changi Road
 
 检讨结果也显示，当局有必要提升扫描设备以侦测毒品和非金属物质，在闭路电视监控系统中运用人工智能分析技术，进行人工检查，以及加强各机构之间的管理协调和情报共享。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
 標籤：走私毒品、drug trafficking、drugs、马来西亚
 
 
@@ -688,7 +678,7 @@ New Upper Changi Road
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_123613.png?w=1200&ssl=1&quality=75" alt="印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_123613.png%3Fitok%3D9CtFbSQN&q=75" alt="印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）"></div>
 
 印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）
 
@@ -703,8 +693,6 @@ New Upper Changi Road
 印尼驻俄罗斯和乌克兰的外交机构，目前正收集疑似卷入俄乌战争的印尼公民的资料。
 
 亨妮强调，印尼驻外大使馆随时准备协助任何希望离开俄罗斯军队回国的公民。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
 
 標籤：雇佣兵、Soldier、俄乌战争、印尼
 
@@ -752,8 +740,6 @@ New Upper Changi Road
 
 多名送餐员也留言分享类似经历，指自己曾因身穿工作制服而遭商家区别对待，甚至有餐饮业者不允许他们在店内等候取餐。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
 標籤：泰国、bangkok、mall、Grab、歧视、用餐
 
 
@@ -772,7 +758,7 @@ New Upper Changi Road
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/unname_1.jpg?w=1200&ssl=1&quality=75" alt="11月峇厘岛水灾时，游客骑摩托车涉水而过。（图：Antara）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Funname_1.jpg%3Fitok%3DPrVLKZEC&q=75" alt="11月峇厘岛水灾时，游客骑摩托车涉水而过。（图：Antara）"></div>
 
 11月峇厘岛水灾时，游客骑摩托车涉水而过。（图：Antara）
 
@@ -785,8 +771,6 @@ New Upper Changi Road
 为确保业者遵守规定，峇厘岛地方灾害管理局正同省旅游局、印尼酒店和餐馆协会，以及峇厘岛旅游局协调合作，监督业者的安全程序和紧急应变准备工作。
 
 当局也鼓励连锁酒店和旅游景点业者取得防灾准备认证，并在人流密集地区配置自身的应急人员和设备。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
 
 標籤：天灾、Christmas、元旦、旅游、峇厘岛
 
@@ -806,7 +790,7 @@ New Upper Changi Road
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/ig.jpg?w=1200&ssl=1&quality=75" alt="马来西亚网红兼YouTuber西西歪（CCY）再次拍摄视频公开道歉。（图：CCY INSTAGRAM）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fig.jpg%3Fitok%3D60xBpBy0&q=75" alt="马来西亚网红兼YouTuber西西歪（CCY）再次拍摄视频公开道歉。（图：CCY INSTAGRAM）"></div>
 
 马来西亚网红兼YouTuber西西歪（CCY）再次拍摄视频公开道歉。（图：CCY INSTAGRAM）
 
@@ -832,7 +816,11 @@ New Upper Changi Road
 
 不过，也有网民留言给予鼓励，认同他促进各族相互理解和包容的初衷，认为重要的是勇于认错，并从中吸取教训。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/screenshot_2026-12-03_202750.png?w=1200&ssl=1&quality=75" alt="【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？"></div><p align="center"><em>【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2Fscreenshot_2026-12-03_202750.png%3Fitok%3D5u02AiWJ&q=75" alt="【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？"></div><p align="center"><em>【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fscreenshot_2026-12-09_092402.png%3Fitok%3Dpbajak8_&q=75" alt="揭发SPM泄题女考生受访后再遭谩骂 制作团队下架视频道歉"></div><p align="center"><em>揭发SPM泄题女考生受访后再遭谩骂 制作团队下架视频道歉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fimage_4.png%3Fitok%3D33cUjgtT&q=75" alt="马国SPM试卷外泄案 涉案教师面控后放声痛哭"></div><p align="center"><em>马国SPM试卷外泄案 涉案教师面控后放声痛哭</em></p>
 
 標籤：SPM考试、泄题、受访视频、道歉、网红
 
@@ -886,8 +874,6 @@ New Upper Changi Road
 
 《8视界新闻网》提醒您：珍惜生命，请给自己一个机会。 新加坡援人协会24小时热线：1767 24小时“关怀短信“服务：9151 1767（WhatsApp）
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
 標籤：投资骗局、损失、外汇投资、中国投资者、马来西亚
 
 
@@ -924,121 +910,93 @@ New Upper Changi Road
 
 巫统最高理事莫哈末沙卡（Mohd Sharkar Shamsudin）也澄清，会议并没有讨论撤回对团结政府的支持。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
 標籤：安华、Anwar Ibrahim、苏丹依布拉欣、国家元首
 
 
 ---
-### 马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方
+### 民调：韩国总统李在明施政满意度跌破三成
 
-*2026-12-16 19:49｜8world*
+*2026-12-17 13:55｜8world*
 
-印度尼西亚警方将马来西亚空军运毒案主嫌犯大卫乌丁移交给马国警方。《马新社》报道，移交仪式于印尼时间今天（16日）下午2点30分，在印尼国家警察总部举行。另外，马国警方表示，原定今天乘搭航班将大卫乌丁押送回国，不过，今晚的航班已经取消，返马的行程将推迟到明天早上。报道说，预料马国警方会在今天乘搭航班将大卫乌丁押送回国，随后马国警方预计在今晚10点30分，在吉隆坡国际机场召开新闻发布会。47岁的大卫乌丁是沙巴商人和《巫统》前基层领袖。他在马印两国警方共享情报后，在北加里曼丹省打拉根（Tarakan）落网。马国警方早前联合武装部队，捣毁了利用空军资源运毒的犯罪团伙，并锁定了三名嫌犯，包括大卫乌丁。另外两名嫌犯仍然在逃，据了解相信也是潜逃到印尼。截至目前，警方共逮捕26人，包括九名空军人员、两名监狱局官员、一名关税局官员等，警方也在行动中起获重达1136公斤、总值5688万令吉的毒品。
+韩国三项最新的民意调查显示，总统李在明的施政满意度跌破30%。《路透社》报道，调查机构韩国信息研究（Korea Information Research）对一1000多名成年人进行的调查显示，认可李在明施政表现的民众下跌到29.1%，不认可的受访者多达70.4%。在当地另外两家民调机构（JoWon C&I Hangil Research）的调查中，李在明的施政满意度也分别达到29.4%和29.8%，都低于30%。其中一家民调机构指出，李在明的支持率下滑，是因为最高法院院长曹喜大遭弹劾，以及韩俊镐获委任为行政安全部长。受访者认为，这两起事件有违三权分立、民选代表为人民发声等民主价值。韩俊镐因深陷履历及诚信争议，任命受到批评。他过去曾形容新加坡是全球“最肮脏种族”的聚居地，并为有关言论道歉。
 
-摘要：印尼警方今天把马来西亚空军运毒案主嫌大卫乌丁移交马国警方。
+摘要：韩国三项最新民调显示，总统李在明施政满意度跌破30%。
 
-大卫乌丁是沙巴商人和巫统前基层领袖，在马印警方共享情报后于北加里曼丹落网。
+韩国信息研究调查显示，李在明支持率降至29.1%，不认可率达70.4%。
 
-马国警方已逮捕26人，起获1136公斤、值5688万令吉毒品；另2名嫌犯仍在逃。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_194934.png%3Fitok%3DXIs2uKVz&q=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
-
-印度尼西亚警方将马来西亚空军运毒案主嫌犯大卫乌丁移交给马国警方。
-
-《马新社》报道，移交仪式于印尼时间今天（16日）下午2点30分，在印尼国家警察总部举行。
-
-另外，马国警方表示，原定今天乘搭航班将大卫乌丁押送回国，不过，今晚的航班已经取消，返马的行程将推迟到明天早上。
-
-报道说，预料马国警方会在今天乘搭航班将大卫乌丁押送回国，随后马国警方预计在今晚10点30分，在吉隆坡国际机场召开新闻发布会。
-
-47岁的大卫乌丁是沙巴商人和《巫统》前基层领袖。他在马印两国警方共享情报后，在北加里曼丹省打拉根（Tarakan）落网。
-
-马国警方早前联合武装部队，捣毁了利用空军资源运毒的犯罪团伙，并锁定了三名嫌犯，包括大卫乌丁。
-
-另外两名嫌犯仍然在逃，据了解相信也是潜逃到印尼。
-
-截至目前，警方共逮捕26人，包括九名空军人员、两名监狱局官员、一名关税局官员等，警方也在行动中起获重达1136公斤、总值5688万令吉的毒品。
-
-標籤：空军运毒、大卫乌丁、马国警方
-
-
----
-### 调高外国车入境费 狮城驻新山总领事：缩小新马车辆成本差距
-
-*2026-12-16 16:14｜8world*
-
-摘要：新加坡明年1月1日起调高外国车辆入境准证和货车准证费用，以缩小外国和本地车辆成本差距。
-
-每年10天免缴准证费优惠和平日免费时段将取消；周末和新加坡公共假期仍免缴车辆入境准证费。
-
-外国注册货车准证月费从40元调高至70元；陆路关卡缴费程序维持不变，仍用Autopass付款。
-
-新马跨境德士配额已从上月16日起增至各500辆，并增设跨境电召车服务和上车点。
+民调机构指支持率下滑与最高法院院长曹喜大遭弹劾、韩俊镐获任行政安全部长有关。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fjb.jpg%3Fitok%3DH-Q73_0C&q=75" alt="我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_135631.png%3Fitok%3D4Rmp0YdJ&q=75" alt="韩国总统李在明的施政满意度跌破30%。（图：Korea.net）"></div>
 
-我国明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用。（图：马新社）
+韩国总统李在明的施政满意度跌破30%。（图：Korea.net）
 
-新加坡明年1月1日起调高外国车辆入境准证（VEP）和货车准证（GVP）费用，以缩小外国与本地注册车辆所承担的成本差距。
+韩国三项最新的民意调查显示，总统李在明的施政满意度跌破30%。
 
-据马新社报道，新加坡驻新山总领事黄冠凯在书面回复询问时指出，近年来新马两国的车辆相关成本差距逐渐扩大，因此我国决定调整相关收费。
+《路透社》报道，调查机构韩国信息研究（Korea Information Research）对一1000多名成年人进行的调查显示，认可李在明施政表现的民众下跌到29.1%，不认可的受访者多达70.4%。
 
-他解释，取消每年十天免缴车辆入境准证费的优惠及平日免费时段，主要是为了鼓励驾驶人士将非必要的跨境行程安排在周末和我国公共假期。这些日子仍可免缴车辆入境准证费。
+在当地另外两家民调机构（JoWon C&I Hangil Research）的调查中，李在明的施政满意度也分别达到29.4%和29.8%，都低于30%。
 
-黄冠凯指出，车辆入境准证和货车准证收费有别于公路电子收费（ERP），陆路关卡现有的缴费程序将维持不变。
+其中一家民调机构指出，李在明的支持率下滑，是因为最高法院院长曹喜大遭弹劾，以及获委任为行政安全部长。受访者认为，这两起事件有违三权分立、民选代表为人民发声等民主价值。
 
-所有外国注册车辆无论是否安装智能行车器（OBU），仍须在我国陆路关卡的通关柜台使用自动通行卡（Autopass），缴付车辆入境准证费、过路费和相应道路收费（RRC）等适用费用。
+因深陷履历及诚信争议，任命受到批评。他过去曾形容新加坡是全球“最肮脏种族”的聚居地，并为有关言论道歉。
 
-此外，外国注册货车的货车准证月费将从目前的40元调高至70元。货运业者仍可在新收费生效前，以现有价格购买准证。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
-標籤：马来西亚、VEP、调高、GVP、成本
+標籤：李在明、lee jae myung、施政满意、支持率、韩国
 
 
 ---
-### 近五年逾5.8万人放弃马国公民权 超九成入籍新加坡
+### 金正恩要求提升朝鲜武器生产能力
 
-*2026-12-16 11:58｜8world*
+*2026-12-17 13:45｜8world*
 
-近五年来，马来西亚有超过5万8000人放弃公民权，其中超过九成选择入籍新加坡。马国媒体《东方日报》报道，马国内政部长赛夫丁纳苏申在马国国会上议院的书面答复中，作出上述回答。他表示，从2022年1月1日至今年11月15日，共有5万8247人获准放弃马国公民权，分别选择入籍40个国家。报道说，其中选择入籍新加坡的人数最多，共有5万4603人，占总人数的93.7%。其次是澳大利亚和文莱，分别有1122人和857人。
+摘要：金正恩视察军工厂，要求扩大武器生产能力。
 
-摘要：马来西亚近五年有5万8247人获准放弃公民权。
+他指示工厂加强技术队伍，并要求军工部门稳步扩大重要项目产能。
 
-其中5万4603人选择入籍新加坡，占93.7%，为最多。
-
-澳大利亚和文莱居次，分别有1122人和857人。
+朝鲜本周称将“重新调整”核态势，并在金正恩视察当天向黄海发射多枚短程弹道导弹。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fmalaysia.jpg%3Fitok%3DutrncvDP&q=75" alt="马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）"></div>
+朝鲜政府矢言加强核武能力仅仅几天后，朝鲜最高领导人金正恩要求扩大当地的武器生产能力。
 
-马国内政部长赛夫丁纳苏申表示，在过去五年有超过5万8000人放弃马国公民权 。（图: 东方日报）
+朝鲜官方的朝中社报道，金正恩在视察一家军工厂时，指示这家工厂加强技术队伍，并要求军工部门稳步扩大重要项目的生产能力。
 
-近五年来，马来西亚有超过5万8000人放弃公民权，其中超过九成选择入籍新加坡。
+金正恩也列出这家军工厂明年须完成的生产计划，并提出重要任务，但报道没有透露详情。
 
-马国媒体《东方日报》报道，马国内政部长赛夫丁纳苏申在马国国会上议院的书面答复中，作出上述回答。
+朝鲜本星期矢言，将“重新调整”核态势，以应对来自美国、韩国和日本的军事威胁。
 
-他表示，从2022年1月1日至今年11月15日，共有5万8247人获准放弃马国公民权，分别选择入籍40个国家。
+金正恩视察军工厂当天，朝鲜也向西部沿岸外的黄海发射了多枚短程弹道导弹。
 
-报道说，其中选择入籍新加坡的人数最多，共有5万4603人，占总人数的93.7%。
+標籤：武器、nuclear weapon、发展核武器、kim jung en、韩国
 
-其次是澳大利亚和文莱，分别有1122人和857人。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
+---
+### 韩亚航空完成最后一趟航班 并入大韩航空结束38年历史
 
-標籤：马来西亚、Malaysia、放弃国籍、新加坡、最多
+*2026-12-17 13:26｜8world*
+
+摘要：韩亚航空17日正式并入大韩航空，结束38年独立营运，也终结韩国两大全服务航空公司并立格局。
+
+最后一趟航班OZ1073于16日晚从东京成田飞抵仁川，呼应其1990年首条国际定期航线。
+
+韩亚航空疫情期间陷入财务困境，2024年12月被大韩航空收购；品牌名称和多彩涂装将逐步消失。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_132647.png%3Fitok%3DQVl3mm80&q=75" alt="韩亚航空的两个工会在首尔金浦国际机场举行告别仪式。（图：韩联社）"></div>
+
+韩亚航空的两个工会在首尔金浦国际机场举行告别仪式。（图：韩联社）
+
+韩国韩亚航空完成最后一趟航班，为38年的独立营运历史画下句点。韩亚航空今天（17日）正式并入大韩航空，韩国长达数十年的两家全服务航空公司并立格局也宣告结束。 综合韩联社和《朝鲜商业日报》报道，韩亚航空（Asiana Airlines）最后一趟航班OZ1073从日本东京成田机场起飞，于韩国当地时间昨天（16日）晚上10点33分左右降落在仁川国际机场。 韩亚航空于1990年1月开通首条定期国际航线，目的地正是东京成田机场。时隔近37年，韩亚航空也以从成田机场飞返韩国的航班，结束独立营运。 机长通过机上广播向乘客致谢。 他说：“过去38年来，我们与韩亚航空结下了美好而珍贵的情谊。从明天起，我们将在大韩航空延续这份情谊。衷心感谢大家多年来的喜爱与支持。” 根据全球航班追踪网站Flightradar24的数据，OZ1073也是当天最多人追踪的航班。 韩亚航空的两个工会昨天也在首尔金浦国际机场举行告别仪式。 昨晚10点45分左右，工会代表在机场国际航班抵境大厅，向执飞东京羽田机场至金浦机场OZ1035航班的机组人员献上花束，以表达谢意。 韩亚航空于1988年开始营运，当时仅有两架客机，后来逐步发展成为一家大型国际航空公司，航线覆盖23个国家的60座城市。 不过，韩亚航空在冠病疫情期间陷入财务困境，最终于2024年12月被竞争对手大韩航空收购。 随着两家航空公司正式整合，韩亚航空的名称将从机场航班资讯显示屏上消失，客机标志性的多彩涂装也将逐步走入历史。
+
+標籤：韩亚航空、Asiana Airlines、告别仪式、大韩航空、韩国、South Korea
 
 
 ---
@@ -1056,7 +1014,7 @@ New Upper Changi Road
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/japan.jpg?w=1200&ssl=1&quality=75" alt="日本熊本市一家螃蟹料理餐馆店主再发文，喊话新加坡网民尽管给一星差评。（图：matsuba60 IG)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjapan.jpg%3Fitok%3DiaNIrVD2&q=75" alt="日本熊本市一家螃蟹料理餐馆店主再发文，喊话新加坡网民尽管给一星差评。（图：matsuba60 IG)"></div>
 
 日本熊本市一家螃蟹料理餐馆店主再发文，喊话新加坡网民尽管给一星差评。（图：matsuba60 IG)
 
@@ -1088,8 +1046,6 @@ New Upper Changi Road
 
 店主早前在Instagram发布手写告示，列举部分顾客的不当行为，并宣布拒绝接待来自新加坡、马来西亚、中国大陆和台湾的顾客。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
 標籤：日本、Japan、店主、发文、新加坡人、拒绝
 
 
@@ -1117,8 +1073,6 @@ New Upper Changi Road
 他将在明年2月8日上任，接替任期届满的现任行长拉加德（Christine Lagarde），并在明年3月18日主持首次政策会议。
 
 Pablo Hernández de Cos
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
 
 標籤：欧洲中央银行、Pablo Hernández de Cos、西班牙中央银行
 
@@ -1150,8 +1104,6 @@ Pablo Hernández de Cos
 
 Taiwan Semiconductor Manufacturing Co (TSMC)
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
 標籤：台积电、扩大投资、美国
 
 
@@ -1170,13 +1122,11 @@ Taiwan Semiconductor Manufacturing Co (TSMC)
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/canva_62.png?w=1200&ssl=1&quality=75" alt="日本东京一间民宅惊现一具遭肢解的男婴遗体，一名20多岁的尼泊尔籍女子疑为男婴的生母，并可能涉及案件。（图：共同社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fcanva_62.png%3Fitok%3DIcxV691J&q=75" alt="日本东京一间民宅惊现一具遭肢解的男婴遗体，一名20多岁的尼泊尔籍女子疑为男婴的生母，并可能涉及案件。（图：共同社）"></div>
 
 日本东京一间民宅惊现一具遭肢解的男婴遗体，一名20多岁的尼泊尔籍女子疑为男婴的生母，并可能涉及案件。（图：共同社）
 
 日本东京一间民宅惊现一具遭肢解的男婴遗体，一名20多岁的尼泊尔籍女子疑为男婴的生母，并可能涉及案件。 日本共同社报道，东京警方昨天（16日）中午12点05分左右接获紧急求助电话，有人用外语要求派遣救护车到东京北区一间民宅。事发民宅位于住宅区，距离JR赤羽站约450米。 警方到场后，在一个袋子内发现一具用毛毯包裹、已遭肢解的男婴遗体。 警方透露，这名尼泊尔籍女子供称，她于星期二（15日）产下男婴，并在接受警方问话时，暗示自己可能涉及毁损男婴遗体。 这名女子今年较早时持学生签证赴日，与其他尼泊尔籍人士合住在一栋双层民宅。 屋主透露，他今年3月开始出租这栋民宅，目前至少有十名尼泊尔籍男女居住在那里。一楼的房间供单身女性居住，二楼则供已婚夫妇居住。 屋主说，他昨天上午曾到民宅打扫公共区域，当时并未发现任何异样。 警方正将这起事件列为涉嫌毁损尸体的案件展开调查。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
 
 標籤：日本、Japan、肢解、婴儿、尼泊尔
 
@@ -1212,8 +1162,6 @@ Taiwan Semiconductor Manufacturing Co (TSMC)
 
 TikTok、Instagram、Facebook等主要社媒平台都将受到影响，但网络百科全书和教育平台不受限制。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
 標籤：社交媒体、social media、儿童、禁止、法国
 
 
@@ -1232,7 +1180,7 @@ TikTok、Instagram、Facebook等主要社媒平台都将受到影响，但网络
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_084213.png?w=1200&ssl=1&quality=75" alt="当局将伤者送往医院。（图：法新社）"></div><p align="center"><em>当局将伤者送往医院。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_084213.png%3Fitok%3Dy0W1fxlO&q=75" alt="当局将伤者送往医院。（图：法新社）"></div><p align="center"><em>当局将伤者送往医院。（图：法新社）</em></p>
 
 以色列军方在叙利亚南部发射的炮弹偏离预定目标，击中联合国哨所，造成至少四名尼泊尔籍维和人员死亡，数人受伤。
 
@@ -1243,8 +1191,6 @@ TikTok、Instagram、Facebook等主要社媒平台都将受到影响，但网络
 以军形容，这是“意外袭击”事件，并对此表示遗憾。总理艾森科特（Gadi Eisenkot）已下令彻查事件。外长拉皮德（Yair Lapid）也致电尼泊尔外长，向死者家属表达慰问。
 
 以色列驻联合国大使达农（Danny Danon）说，以方正同联合国人员合作，协助撤离和救治伤者。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
 
 標籤：炮弹、死亡、peacemaker、以色列、叙利亚
 
@@ -1280,44 +1226,6 @@ TikTok、Instagram、Facebook等主要社媒平台都将受到影响，但网络
 
 
 ---
-### 特朗普不排除设AI安全护栏 前提是中国跟进
-
-*2026-12-17 08:14｜8world*
-
-摘要：特朗普表示愿为人工智能模型设安全护栏，但前提是中国也愿意采取相关措施。
-
-特朗普称习近平倾向为人工智能制定护栏；美中将决定共同、各自或是否采取行动。
-
-双方也谈及晶片、伊朗和贸易；贸易休战协议下月10日到期，是否延长仍不明朗。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-美国总统特朗普表示，对人工智能模型设定安全护栏持开放态度，但前提是中国也愿意这么做。
-
-特朗普在同中国国家主席习近平共进晚宴后，接受《路透社》访问时说，习近平倾向采取一些行动，为人工智能制定安全护栏，并表示美中两国将决定要共同采取行动，还是各自实施相关措施、或是否要采取这些措施。
-
-他说，如果习近平愿意实施相关措施，他也会跟进。
-
-当被问及两国在晶片领域合作的可能性时，特朗普说，对于非顶尖晶片，美方非常乐意合作。
-
-在伊朗问题方面，特朗普说，习近平希望伊朗战事结束，同时也不希望伊朗拥有核武器。
-
-特朗普也说，中国确实曾向伊朗购买石油，但中国现在找到其他石油进口来源地，包括美国。
-
-特朗普表示，双方也讨论了贸易问题，但没有透露细节，因此目前仍不清楚，美中两国是否在延长贸易休战协议方面取得进展。协议将在下个月10日到期。
-
-此外，特朗普也同习近平讨论了晶片巨头英伟达创办人黄仁勋的事件，并非常简短地讨论了朝鲜问题。
-
-Artificial Intelligence
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
-標籤：人工智能、Artificial Intelligence、安全护栏、特朗普、Donald Trump
-
-
----
 ### 香港规定个资外泄须48小时内通报 违规最高罚款800万港元
 
 *2026-12-17 11:10｜8world*
@@ -1332,7 +1240,7 @@ Artificial Intelligence
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_111122.png?w=1200&ssl=1&quality=75" alt="个人资料私隐专员公署。（图：无线新闻）"></div><p align="center"><em>个人资料私隐专员公署。（图：无线新闻）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_111122.png%3Fitok%3DpyX7rDIo&q=75" alt="个人资料私隐专员公署。（图：无线新闻）"></div><p align="center"><em>个人资料私隐专员公署。（图：无线新闻）</em></p>
 
 为应付近期接连发生的网络攻击事件，香港政府拟议规定机构在发现个人资料外泄后的48小时内，必须通知私隐监管机构和受影响人士，否则可能面对高达800万港元，约相等于133万新元的罚款。
 
@@ -1349,8 +1257,6 @@ Artificial Intelligence
 此外，企业使用自动化人工智能工具处理所收集的个人资料，也将受到监管。
 
 香港今年头11个月，共接到345起资料外泄事故的通报，年比增加53%。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
 
 標籤：个资外泄、personal information、information leaking、网络攻击、香港
 
@@ -1377,8 +1283,6 @@ Artificial Intelligence
 华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
 
 外交部另外三名发言人是：新闻司司长毛宁，以及副司长林剑和郭嘉昆。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
 
 標籤：华春莹、新闻发言人、外交部、中国
 
@@ -1460,8 +1364,6 @@ Artificial Intelligence
 
 她坦言，三姐妹过去过于关注自己的生活和家庭，忽略了母亲的处境。她们不禁反思，如果当年能更坚决地劝母亲转行，并为她提供更稳定的经济支持，这场悲剧是否就有可能避免。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
 標籤：性工作、卖淫、勒毙、单亲妈妈、中国
 
 
@@ -1499,8 +1401,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 检方指，广州华多通过上述方式控制欢聚集团，再通过新加坡的 JOYY 公司辗转投资 6 家公司，最终由注册在英属维京群岛的 TF 公司入主 SHOPLINE 。
 
 检方今天以涉嫌违反《两岸人民关系条例》为由，起诉两名台湾籍总经理叶力维和徐向纬，以及商线科技、先科技和乔富三家公司，同时通缉李婷等四人。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
 
 標籤：台湾、Taiwan、起诉、中国、china investor
 
@@ -1542,8 +1442,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 李祥兵目前已抵达泰国寻人，并准备向中国驻泰国大使馆寻求协助。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
 標籤：河北、中国、China、Hebei
 
 
@@ -1573,8 +1471,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 另外，黄金交易所正研究如何以更低成本、更短时间，将黄金运往中国大陆提炼和提纯，再运回香港出售。
 
 张德熙也建议政府兴建大型黄金储存设施，让更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
 
 標籤：黄金、Gold、Hong Kong、香港
 
@@ -1624,8 +1520,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 双方明天（ 16 日）将举行一日城市论坛，预计签署协议，推动时尚行业及交通领域的合作。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
 標籤：中国、China、台湾、Taiwan、上海、Shanghai、论坛、forum
 
 
@@ -1660,8 +1554,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 这名人士坦言，选举结束后，国民党的资金几乎已经耗尽。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
 標籤：国民党、财务困境、薪水、郑丽文
 
 
@@ -1693,8 +1585,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 案件经过52天审讯后，陪审团一致裁定邝球和蔡天凤的前大伯邝港杰，并以七比一的多数票，裁定前夫邝港智罪成。
 
 法官随后判处三人终身监禁。三人也承认阻止合法埋葬尸体罪，分别被判监禁三年九个月到七年。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
 
 標籤：名媛蔡天凤碎尸案、谋杀罪、Murder、上诉、香港
 
@@ -1737,8 +1627,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 酮症酸中毒是一种可能危及生命的代谢性急症。当身体无法获得足够的葡萄糖作为能量，或无法有效利用葡萄糖时，便可能转而分解脂肪供能，过程中产生大量酮体。
 
 当酮体在血液中大量积聚，导致血液酸性增加，就可能引发酮症酸中毒。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
 
 標籤：中国、china、女子、减肥、注射、中毒
 
@@ -1794,8 +1682,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 香港葵涌一座工业大厦内的食品工场疑发生炉具爆炸，造成三名女子受伤，其中两人严重烧伤，昏迷送院抢救。 爆炸威力强大，导致大厦多扇玻璃窗爆裂，有冷气机因爆炸而松脱，悬挂在大厦外墙。 《香港01》报道，事故于今天（14日）下午约3点14分，发生在葵涌国瑞路新丰中心一家食品工场。 两名昏迷女伤者分别有88%及14%的皮肤烧伤，面部及四肢多处受伤，伤口以敷料覆盖后送往玛嘉烈医院抢救；另一名女子则脚部受伤，意识清醒，被送往仁济医院治理。 事发时，一辆行驶中的汽车行车记录仪拍下爆炸一刻。画面显示，大厦中层单位突然喷出巨大火球，大量白烟涌出，玻璃碎片及水花随即从高处洒落。 现场照片也显示，事发单位外墙的冷气机疑受爆炸冲击后松脱，悬挂半空；大厦部分玻璃窗、假天花及电梯门也受损。 初步调查怀疑，事发时工场正在煮食，期间电磁炉发生爆炸。煤气公司随后派员到场检测，证实事故不涉及气体泄漏。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
 標籤：爆炸、严重烧伤、送院抢救、昏迷、香港葵涌
 
 
@@ -1832,8 +1718,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 international oil price
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
-
 標籤：油价下跌、international oil price、consumer spending、US .消费开支
 
 
@@ -1869,7 +1753,5 @@ international oil price
 服务业采购经理指数初值也跌2.1点，报51.7点。
 
 分析认为，这可能拖慢美国这一季的经济增长。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797482417-image.jpg?w=1200&ssl=1&quality=75" alt="pmwonginottawawithcanadapm"></div><p align="center"><em>pmwonginottawawithcanadapm</em></p>
 
 標籤：美国商业活动、business activity、放缓、美国

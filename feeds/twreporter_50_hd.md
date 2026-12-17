@@ -1334,7 +1334,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 許多人擔憂「醫療介入會削弱管教與紀律」，這反映的正是當前教育與醫療在合作上的斷裂──如果我們能把「醫療診斷」與「教育管教」的角色分工釐清，兩者非但不會互相抵消，反而是彼此最需要的後盾。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217114209-9e6fb91d55d8d1e70df4d75ee3464e9b-mobile.jpg?w=1200&ssl=1&quality=75" alt="2026年12月16日，國教署、師大特教系舉辦「校園安全正向防衛與保護性介入進階研習」，數十名來自全台各地的教師報名參加，研習中也邀請諮商心理師針對教學現場的身心覺察到衝突預防，以及共同調節與關係修復進行研討。（攝影／陳曉威）"></div><p align="center"><em>2026年12月16日，國教署、師大特教系舉辦「校園安全正向防衛與保護性介入進階研習」，數十名來自全台各地的教師報名參加，研習中也邀請諮商心理師針對教學現場的身心覺察到衝突預防，以及共同調節與關係修復進行研討。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217114209-9e6fb91d55d8d1e70df4d75ee3464e9b-mobile.jpg&q=75" alt="2026年12月16日，國教署、師大特教系舉辦「校園安全正向防衛與保護性介入進階研習」，數十名來自全台各地的教師報名參加，研習中也邀請諮商心理師針對教學現場的身心覺察到衝突預防，以及共同調節與關係修復進行研討。（攝影／陳曉威）"></div><p align="center"><em>2026年12月16日，國教署、師大特教系舉辦「校園安全正向防衛與保護性介入進階研習」，數十名來自全台各地的教師報名參加，研習中也邀請諮商心理師針對教學現場的身心覺察到衝突預防，以及共同調節與關係修復進行研討。（攝影／陳曉威）</em></p>
 
 近日關於校園管教權與精神醫學角色引發討論，道出了許多第一線教育工作者的真實心聲。身為長期在診間與校園之間奔走的兒童青少年精神科醫師，我們非常理解老師們面對高衝突行為時，那種「缺乏支持系統、卻必須獨自承擔所有後果」的沉重壓力。
 
@@ -1348,7 +1348,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 精神醫療的角色，在於協助孩子穩定情緒波動、改善注意力與衝動控制，為其搭建得以順利學習的生理與心理基礎；至於是非價值的建立、同理心的培養與團體紀律的內化，則必須結合家庭與學校建立黃金三角；透過品格教育立下清晰的準則，以及良好的溝通技巧。缺乏醫療協助，部分孩子連維持情緒穩定行為控制的基本條件都不具備；但若缺乏紀律與責任的培養，再密集的心理輔導亦難以協助孩子真正適應社會。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261217114252-860e569dee800056da5bf987b5468571-mobile.jpg?w=1200&ssl=1&quality=75" alt="台北市立聯合醫院松德院區的兒童青少年心理衛生門診。圖中非當事人。（攝影／陳曉威）"></div><p align="center"><em>台北市立聯合醫院松德院區的兒童青少年心理衛生門診。圖中非當事人。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217114252-860e569dee800056da5bf987b5468571-mobile.jpg&q=75" alt="台北市立聯合醫院松德院區的兒童青少年心理衛生門診。圖中非當事人。（攝影／陳曉威）"></div><p align="center"><em>台北市立聯合醫院松德院區的兒童青少年心理衛生門診。圖中非當事人。（攝影／陳曉威）</em></p>
 
 今日基層教師之所以陷入進退維谷的處境，關鍵在於政策端在推動「正向管教」與「創傷知情」的高標準時，未能同步補足第一線所需的支援系統。
 
@@ -1364,7 +1364,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 孩子需要的，從來不是沒有底線的縱容，亦非缺乏理解的懲罰，而是「在被充分理解協助的基礎上，學會為自己的行為負起責任」。期盼社會能凝聚共識，將公共討論的焦點轉向如何建構一個真正能支持教師、承接孩子的制度安全網。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg?w=1200&ssl=1&quality=75" alt="台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg&q=75" alt="台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
 
 「融合教育」是國際間對於特殊教育的共識，台灣雖已達到高融合率，但因師資人力和支持配套不足，普特融合反而加深更多衝突。理想與實務的落差下，一般生、特教生與教師只能陷入各自承受困境的「三輸」局面？
 
@@ -1372,19 +1372,19 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 當「特教生入班」已成常態，「融合教育」更需系統性的配套，建立教師支持與合理調整機制，讓教育工作者有能力、有資源回應學生的特殊需求。這不只是特教老師的責任，更是政府、學校與家長、特教孩子都要共同面對的問題。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240105211944-6632ee3c55f1ca307740fead079e5bcd-w400.jpg?w=1200&ssl=1&quality=75" alt="【新北國三生殺人案】深入教育與司法現場，看「管」與「教」權利拔河"></div><p align="center"><em>【新北國三生殺人案】深入教育與司法現場，看「管」與「教」權利拔河</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240105211944-6632ee3c55f1ca307740fead079e5bcd-w400.jpg&q=75" alt="【新北國三生殺人案】深入教育與司法現場，看「管」與「教」權利拔河"></div><p align="center"><em>【新北國三生殺人案】深入教育與司法現場，看「管」與「教」權利拔河</em></p>
 
 30年來，台灣校園走向開放，重視兒少主體權，對遊走法律邊緣的少年採「行政輔導先行，司法為後盾」處遇模式。立意雖好，配套卻尚未確實跟上。新北國中生殺人案，逼社會再次面對司法、教學和家庭功能的震盪和不足之處。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250801145813-092d71c6e95b8634119cab03d5d2aed8-w400.jpg?w=1200&ssl=1&quality=75" alt="【Podcast】童年創傷不斷重現的背後，是大腦的警報系統失靈？第一線的醫師、心理師們，如何「走出診間」也真正走進孩子心裡？"></div><p align="center"><em>【Podcast】童年創傷不斷重現的背後，是大腦的警報系統失靈？第一線的醫師、心理師們，如何「走出診間」也真正走進孩子心裡？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250801145813-092d71c6e95b8634119cab03d5d2aed8-w400.jpg&q=75" alt="【Podcast】童年創傷不斷重現的背後，是大腦的警報系統失靈？第一線的醫師、心理師們，如何「走出診間」也真正走進孩子心裡？"></div><p align="center"><em>【Podcast】童年創傷不斷重現的背後，是大腦的警報系統失靈？第一線的醫師、心理師們，如何「走出診間」也真正走進孩子心裡？</em></p>
 
 在「廢墟少年二部曲」系列 Podcast 的最後一集，我們走入兒少心理工作者的現場，聽見他們從診間「出走」之後的「野戰」經驗：診間裡的說詞和現場狀況究竟會有哪些落差？近十年的概念「創傷知情治療」，如何幫助第一線的助人工作者面對脆家少年？當孩子辨識危機的警鈴隨時都在響起時，又該如何建立一個新的「開關」呢？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250711185521-422a8cc6efd6c35ee498b26fe26fb989-w400.jpg?w=1200&ssl=1&quality=75" alt="走進脆家兒少心理廢墟：用創傷知情，療癒家庭帶來的傷"></div><p align="center"><em>走進脆家兒少心理廢墟：用創傷知情，療癒家庭帶來的傷</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250711185521-422a8cc6efd6c35ee498b26fe26fb989-w400.jpg&q=75" alt="走進脆家兒少心理廢墟：用創傷知情，療癒家庭帶來的傷"></div><p align="center"><em>走進脆家兒少心理廢墟：用創傷知情，療癒家庭帶來的傷</em></p>
 
 近10年，「家庭會傷人」的觀念被更多人理解。除了社工，有醫師、心理師試著踏進脆弱家庭、安置機構、矯正學校，探向兒少與家長的心理狀態，帶入醫療資源。改變未必能立刻發生，他們的願望，是讓傷害到此為止。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241008141354-f0d398259c02fc72d6778aa3df641d5e-w400.jpg?w=1200&ssl=1&quality=75" alt="成長的路上，卻走向死亡──國小生自殺通報與死亡率連年增加的警示"></div><p align="center"><em>成長的路上，卻走向死亡──國小生自殺通報與死亡率連年增加的警示</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241008141354-f0d398259c02fc72d6778aa3df641d5e-w400.jpg&q=75" alt="成長的路上，卻走向死亡──國小生自殺通報與死亡率連年增加的警示"></div><p align="center"><em>成長的路上，卻走向死亡──國小生自殺通報與死亡率連年增加的警示</em></p>
 
 根據統計，自殺已成為台灣6～12歲學齡兒童第六大死因，6年來國小生自殺通報數更飆升逾10倍。本該無憂的童年，為何籠罩死亡暗影？記者訪談第一線教師、爬梳國內外研究報告，全面檢視正在浮現的小學生心靈危機。
 
@@ -1424,7 +1424,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 *2026-12-15 16:00*
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261216150419-1961121813d030dadd6822d7aca73331-mobile.jpg?w=1200&ssl=1&quality=75" alt="2026年12月11日，紐約地鐵BMT西城線漢密爾頓堡公園大道站，在中國移民梁傑財遇襲的月台上有民眾留下的悼念鮮花。（攝影／Adam Gray／Getty Images）"></div><p align="center"><em>2026年12月11日，紐約地鐵BMT西城線漢密爾頓堡公園大道站，在中國移民梁傑財遇襲的月台上有民眾留下的悼念鮮花。（攝影／Adam Gray／Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216150419-1961121813d030dadd6822d7aca73331-mobile.jpg&q=75" alt="2026年12月11日，紐約地鐵BMT西城線漢密爾頓堡公園大道站，在中國移民梁傑財遇襲的月台上有民眾留下的悼念鮮花。（攝影／Adam Gray／Getty Images）"></div><p align="center"><em>2026年12月11日，紐約地鐵BMT西城線漢密爾頓堡公園大道站，在中國移民梁傑財遇襲的月台上有民眾留下的悼念鮮花。（攝影／Adam Gray／Getty Images）</em></p>
 
 2026年美國感恩節前夕，42歲的中國移民梁傑財剛結束在中餐館的工作，隨即在搭乘紐約地鐵返家途中遭陌生少年圍毆至腦死，經搶救10天後仍告不治。這場悲劇不僅讓以華裔為首的美國亞裔社群陷入悲憤，更引爆一場跨越國界的政治論戰。
 
@@ -1446,7 +1446,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 在場的目擊者表示，從梁傑財在地鐵車廂內遭少年挑釁，到他在月台上被痛毆至腦死，前後竟不到兩分鐘──這場短短兩分鐘的陌路相逢，不僅奪走了梁傑財的生命，更在美國亞裔社群內掀起空前怒火和對「美國夢」的悲憤質疑。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261216150008-76759977147bad63fb3dfda6c8b18b89-mobile.jpg?w=1200&ssl=1&quality=75" alt="2026年12月12日，吳繼明在紐約漢密爾頓堡公園大道地鐵站月台，為其表兄梁傑財舉行祭拜儀式。（攝影／Adam Gray／Getty Images）"></div><p align="center"><em>2026年12月12日，吳繼明在紐約漢密爾頓堡公園大道地鐵站月台，為其表兄梁傑財舉行祭拜儀式。（攝影／Adam Gray／Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216150008-76759977147bad63fb3dfda6c8b18b89-mobile.jpg&q=75" alt="2026年12月12日，吳繼明在紐約漢密爾頓堡公園大道地鐵站月台，為其表兄梁傑財舉行祭拜儀式。（攝影／Adam Gray／Getty Images）"></div><p align="center"><em>2026年12月12日，吳繼明在紐約漢密爾頓堡公園大道地鐵站月台，為其表兄梁傑財舉行祭拜儀式。（攝影／Adam Gray／Getty Images）</em></p>
 
 梁傑財在地鐵遇襲的消息，起初並未引起紐約市政府與媒體輿論的關注。一來是感恩節連假的節慶氣氛分散了公眾的注意力；二來是被捕的涉案嫌犯均未成年，因此在檢方尚未正式以刑事重罪起訴之前，司法系統不得公開案情細節，尤其是嫌犯的身分與背景資訊；三來則是因為地鐵系統裡的治安事件，對紐約客而言早已是司空見慣的無奈日常。
 
@@ -1460,7 +1460,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 對於司法界而言，仇恨犯罪的起訴與否，必須考慮客觀證據與定罪機率；但在質疑者眼裡，類似的慘案再三發生，其背後真正的原因，即是亞裔社群的權益並未受到美國主流社會的重視。 因此，在梁傑財傷重不治翌日，以紐約華人為首的北美亞裔社群也開始各種大型集會，上萬人高舉著「為梁傑財伸張正義！」（Justice for Jacky Jie Cai Liang）的標語，要求各界必須更嚴肅地重視針對亞裔的歧視與仇恨犯罪。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261216151714-f44da2b85832cdcb1cc028cec0b2dbc0-mobile.jpg?w=1200&ssl=1&quality=75" alt="2026年12月5日，要求為梁傑財伸張正義的示威者穿過布魯克林大橋，前往位於曼哈頓的紐約市政廳參與集會。（攝影／VCG via Getty Images）"></div><p align="center"><em>2026年12月5日，要求為梁傑財伸張正義的示威者穿過布魯克林大橋，前往位於曼哈頓的紐約市政廳參與集會。（攝影／VCG via Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216151714-f44da2b85832cdcb1cc028cec0b2dbc0-mobile.jpg&q=75" alt="2026年12月5日，要求為梁傑財伸張正義的示威者穿過布魯克林大橋，前往位於曼哈頓的紐約市政廳參與集會。（攝影／VCG via Getty Images）"></div><p align="center"><em>2026年12月5日，要求為梁傑財伸張正義的示威者穿過布魯克林大橋，前往位於曼哈頓的紐約市政廳參與集會。（攝影／VCG via Getty Images）</em></p>
 
 根據檢方12月14日在法庭上引述的驗屍報告，梁傑財死於頭部多處鈍傷所引發的併發症，法醫並認定為他殺。而在3名被捕的未成年被告中，少女J雖然涉嫌在車廂內襲擊梁傑財，但目前沒有證據顯示她直接參與導致被害人身亡的月台圍毆，因此僅被以傷害未遂與恐嚇等輕罪起訴；在月台上反覆拳打、踩踏梁傑財頭部的少年G與少年R，則被視為本案主嫌，雙雙面臨謀殺指控。
 
@@ -1476,7 +1476,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 除了曼達尼在安撫亞裔社群上的消極態度引發不滿，梁傑財案也讓許多非亞裔的紐約市民感到驚懼：一來是擔憂紐約市日漸惡化的青少年犯罪問題，二來則是對作為市民主要交通工具的紐約地鐵，竟已淪為暴力事件溫床而感到絕望。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261216152021-18593eb38cd90050f003f1bcbe35295f-mobile.jpg?w=1200&ssl=1&quality=75" alt="2026年12月10日，美國紐約州國民警衛隊與紐約市警察局的警員在福爾頓街車站（Fulton Street station）巡邏。（攝影／Adam Gray／Getty Images）"></div><p align="center"><em>2026年12月10日，美國紐約州國民警衛隊與紐約市警察局的警員在福爾頓街車站（Fulton Street station）巡邏。（攝影／Adam Gray／Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216152021-18593eb38cd90050f003f1bcbe35295f-mobile.jpg&q=75" alt="2026年12月10日，美國紐約州國民警衛隊與紐約市警察局的警員在福爾頓街車站（Fulton Street station）巡邏。（攝影／Adam Gray／Getty Images）"></div><p align="center"><em>2026年12月10日，美國紐約州國民警衛隊與紐約市警察局的警員在福爾頓街車站（Fulton Street station）巡邏。（攝影／Adam Gray／Getty Images）</em></p>
 
 意識到市民不滿的曼達尼，在梁傑財死後開始積極亡羊補牢。他先是主動聯繫總統川普，透過外交管道加速梁傑財的家人赴美奔喪；同時，紐約市也向各大地鐵站緊急增派100名駐站巡警，並協調紐約州政府向地鐵站派遣 國民兵 。
 
@@ -1506,7 +1506,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 儘管數據顯示紐約市的青少年犯罪並未「失控」，但梁傑財之死仍喚起紐約通勤客心中的恐懼。像是31歲的少年緩刑輔導員埃雷拉（Jose Herrera）就對《紐約時報》（The New York Times） 坦承 ，即使自己受過專業訓練，每當在地鐵上看到成群結隊的青少年，還是會感到害怕；下班後，他也會盡量避開那些「擾亂秩序的孩子」，「就是盡可能不要和他們對到眼，然後默默地躲去下一節車廂，」埃雷拉說。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261216154259-006285b697a0f864e4103d2306b9df82-mobile.jpg?w=1200&ssl=1&quality=75" alt="2026年12月12日，在紐約參加「全國梁傑財日」（National Jacky Liang Day）悼念活動的遊行群眾。（攝影／Adam Gray／Getty Images）"></div><p align="center"><em>2026年12月12日，在紐約參加「全國梁傑財日」（National Jacky Liang Day）悼念活動的遊行群眾。（攝影／Adam Gray／Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216154259-006285b697a0f864e4103d2306b9df82-mobile.jpg&q=75" alt="2026年12月12日，在紐約參加「全國梁傑財日」（National Jacky Liang Day）悼念活動的遊行群眾。（攝影／Adam Gray／Getty Images）"></div><p align="center"><em>2026年12月12日，在紐約參加「全國梁傑財日」（National Jacky Liang Day）悼念活動的遊行群眾。（攝影／Adam Gray／Getty Images）</em></p>
 
 雖然地鐵安全與青少年犯罪問題，已是困擾紐約數十年的市政痼疾，但對於今年1月才就任的曼達尼來說，卻隱藏著極為敏感的政治陷阱。
 
@@ -1544,27 +1544,27 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 「所以，如果你希望自己過得安全，就也該希望這個社會願意投入資源，幫助別人過上好日子，讓他們能跟其他人建立連結、找到人生目標，不至於抱著『反正我已經沒什麼好失去的』心態，什麼都無所謂了。」吉瑞達拉達斯表示：「但不幸的是，梁傑財死後的種種反應，讓我們看到自己的思維究竟僵化到了什麼地步。如今有這麼多美國人，只要碰上跟自己原有認知不完全相符的事實與經驗，就已經消化不了。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240106203542-cb8d688948fd7ba5262238b547188195-w400.jpg?w=1200&ssl=1&quality=75" alt="少年兇惡犯該不該用重刑？日本愛的法律、韓國刑責年齡、美國「超級掠奪者」的難題"></div><p align="center"><em>少年兇惡犯該不該用重刑？日本愛的法律、韓國刑責年齡、美國「超級掠奪者」的難題</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240106203542-cb8d688948fd7ba5262238b547188195-w400.jpg&q=75" alt="少年兇惡犯該不該用重刑？日本愛的法律、韓國刑責年齡、美國「超級掠奪者」的難題"></div><p align="center"><em>少年兇惡犯該不該用重刑？日本愛的法律、韓國刑責年齡、美國「超級掠奪者」的難題</em></p>
 
 隨著時代變遷，未成年犯罪是否低齡化、殘酷化？是否要加重刑責？如影集《少年法庭》與《黑暗榮耀》所示，台灣周遭的韓國、日本現實上同樣面臨巨大的社會討論和反省。而多年前為了壓制少年犯罪而祭出嚴刑峻法的美國，如今又有何苦果警示？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20210325152447-4a6e616ba4b339089bef8da1842cd940-w400.jpg?w=1200&ssl=1&quality=75" alt="杜曜霖／亞特蘭大槍擊案背後的種族、性別和階級──那些亞裔女性面對的騷擾和恐懼"></div><p align="center"><em>杜曜霖／亞特蘭大槍擊案背後的種族、性別和階級──那些亞裔女性面對的騷擾和恐懼</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210325152447-4a6e616ba4b339089bef8da1842cd940-w400.jpg&q=75" alt="杜曜霖／亞特蘭大槍擊案背後的種族、性別和階級──那些亞裔女性面對的騷擾和恐懼"></div><p align="center"><em>杜曜霖／亞特蘭大槍擊案背後的種族、性別和階級──那些亞裔女性面對的騷擾和恐懼</em></p>
 
 亞特蘭大槍擊案是一起交織著種族、性別和階級的悲劇。站在亞裔、女性和媒體工作者的身分交叉口，我聽見身旁因種族因素被打壓之人的怒吼，我看見媒體為了小心拿捏報導的分寸而造成他人的苦痛...
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240220185904-4972711a62208b2b407092b4ccb9af2f-w400.jpg?w=1200&ssl=1&quality=75" alt="養不教誰之過？美國牛津高中少年槍擊案，「兇手媽媽也有罪」過失刑責爭議"></div><p align="center"><em>養不教誰之過？美國牛津高中少年槍擊案，「兇手媽媽也有罪」過失刑責爭議</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240220185904-4972711a62208b2b407092b4ccb9af2f-w400.jpg&q=75" alt="養不教誰之過？美國牛津高中少年槍擊案，「兇手媽媽也有罪」過失刑責爭議"></div><p align="center"><em>養不教誰之過？美國牛津高中少年槍擊案，「兇手媽媽也有罪」過失刑責爭議</em></p>
 
 美國司法史上，第一次出現對校園槍擊事件中「未成年兇手的父母」，追究刑事責任、起訴並判以重罪。這在法界引起哪些爭論？除了槍枝管制，對於親職教養、心理醫療資源等議題也將帶來重大影響嗎？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20171202212024-b392a01b57b8880a639f0d4cf380adee-mobile.JPG?w=1200&ssl=1&quality=75" alt="走過沈寂的年少 在美亞裔無證青年的告白。"></div><p align="center"><em>走過沈寂的年少 在美亞裔無證青年的告白。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20171202212024-b392a01b57b8880a639f0d4cf380adee-mobile.JPG&q=75" alt="走過沈寂的年少 在美亞裔無證青年的告白。"></div><p align="center"><em>走過沈寂的年少 在美亞裔無證青年的告白。</em></p>
 
 「亞洲移民的聲音太微弱了。」同為社運份子的伊恩明白這道理。「我們必須站出來，因為如果不這麼做，誰會為我們發聲？沒有人。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20210830170934-fe040619b37741c0240c0019b6960170-w400.jpg?w=1200&ssl=1&quality=75" alt="陳昭如／這裡人人皆平等──戰爭下的美國「集中營」"></div><p align="center"><em>陳昭如／這裡人人皆平等──戰爭下的美國「集中營」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210830170934-fe040619b37741c0240c0019b6960170-w400.jpg&q=75" alt="陳昭如／這裡人人皆平等──戰爭下的美國「集中營」"></div><p align="center"><em>陳昭如／這裡人人皆平等──戰爭下的美國「集中營」</em></p>
 
 珍珠港事變後，美國裡超過11萬名日裔被視為國家之敵，被送到各地拘留營。移民第二代的是松豐三郎（Fred Korematsu）起身反抗，以他為名的判決，終成美國法律史上記錄種族壓迫的重要一頁。類似日裔移民的故事，由大塚茱麗（Julie Otsuka）寫為小說《天皇蒙塵》。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20220406145218-d3877631ab28d8dc87e6806f28dc7c6a-w400.jpeg?w=1200&ssl=1&quality=75" alt="阿潑／韓劇《少年法庭》的法官群像：是審判少年犯還是審判社會？"></div><p align="center"><em>阿潑／韓劇《少年法庭》的法官群像：是審判少年犯還是審判社會？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20220406145218-d3877631ab28d8dc87e6806f28dc7c6a-w400.jpeg&q=75" alt="阿潑／韓劇《少年法庭》的法官群像：是審判少年犯還是審判社會？"></div><p align="center"><em>阿潑／韓劇《少年法庭》的法官群像：是審判少年犯還是審判社會？</em></p>
 
 《少年法庭》表面上透過少年刑事法庭的審判，與沈恩錫對少年犯的「厭惡」，傳達一種「應報主義」的觀點；實際上，所有案件卻也清楚呈現這個意旨：法庭上站的是少年，但該受審判的是他們身邊的大人，乃至於這個社會。
 
@@ -1608,7 +1608,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241231160921-a89c80eaec2f5373e9afaf65fac156b9-mobile.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241231160921-a89c80eaec2f5373e9afaf65fac156b9-mobile.jpg&q=75"></div>
 
 2024年冬季，在基隆外海舉辦的北海鴿賽，於資格賽階段發生多年來最嚴峻的「殺關」：近9萬羽賽鴿，僅7,712羽在時間內順利完賽，歸返率8.6%。大量賽鴿從海上飛返陸地時迷途飛往東部，爾後一週，整個東海岸持續發現受傷或迷途鴿；另一批順著強勁東北風飛過頭的鴿子，不知自己已因逾時未歸失去比賽資格，仍從南部一路逆風，苦苦歸返中北部的家。
 
@@ -1622,7 +1622,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 「到處都是因為鴿賽人為製造的傷病鳥，救援貼文一天4篇起跳，打字指導別人急救都來不及。」吳先生常在「迷途鴿子要回家」留言分享鴿子救傷知識，他指出，自己在2024年4月加入社團，第一次看到這麼高頻率的救援文。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241231161012-082e2c93a970be1f4971f2d033a81c8f-mobile.jpg?w=1200&ssl=1&quality=75" alt="每到鴿賽季節，台灣鳥類救援協會就為了賽鴿救援疲於奔命。這羽疑似遭淘汰的賽鴿，飼主為避免其歸巢，剪去賽鴿的飛行羽。在新羽毛長出前，賽鴿暫時無法飛行，或成為野生犬貓追趕的對象，或移動時遭車輛撞擊，該賽鴿被發現時，頭部血流如注。（攝影／陳曉威）"></div><p align="center"><em>每到鴿賽季節，台灣鳥類救援協會就為了賽鴿救援疲於奔命。這羽疑似遭淘汰的賽鴿，飼主為避免其歸巢，剪去賽鴿的飛行羽。在新羽毛長出前，賽鴿暫時無法飛行，或成為野生犬貓追趕的對象，或移動時遭車輛撞擊，該賽鴿被發現時，頭部血流如注。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241231161012-082e2c93a970be1f4971f2d033a81c8f-mobile.jpg&q=75" alt="每到鴿賽季節，台灣鳥類救援協會就為了賽鴿救援疲於奔命。這羽疑似遭淘汰的賽鴿，飼主為避免其歸巢，剪去賽鴿的飛行羽。在新羽毛長出前，賽鴿暫時無法飛行，或成為野生犬貓追趕的對象，或移動時遭車輛撞擊，該賽鴿被發現時，頭部血流如注。（攝影／陳曉威）"></div><p align="center"><em>每到鴿賽季節，台灣鳥類救援協會就為了賽鴿救援疲於奔命。這羽疑似遭淘汰的賽鴿，飼主為避免其歸巢，剪去賽鴿的飛行羽。在新羽毛長出前，賽鴿暫時無法飛行，或成為野生犬貓追趕的對象，或移動時遭車輛撞擊，該賽鴿被發現時，頭部血流如注。（攝影／陳曉威）</em></p>
 
 對台灣鳥類救援協會而言，賽鴿救援已是令人揪心的例行公事。協會平均每月接獲13件賽鴿救援通報，占整體救援量40%。
 
@@ -1636,7 +1636,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 台灣動物保護行政監督聯盟（動督盟）祕書長何宗勳曾提議發起「禁止海上賽鴿」公投想法，吳雨心則因2024年夏季鴿賽，協會每天至少接5通賽鴿救援電話後，決定與何宗勳聯手共同成為公投領銜提案人，「救的都是殘疾傷鳥，如果我們不幫牠們做點什麼，就不會有人做。」她說，鴿賽背後權力盤根錯節，導致公部門無作為。唯有仰賴公投凝聚民意，才能有效要求政府機關管制。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241226134513-f531ebfdf4a26f5159927c641a08e6f3-mobile.jpg?w=1200&ssl=1&quality=75" alt="每到鴿賽季節，台灣鳥類救援協會就有接不完的救援電話，車上放滿救援野鴿、野鳥使用的工具隨時出動，這也是祕書長吳羽心發起禁止海上賽鴿公投的原因。（攝影／陳曉威）"></div><p align="center"><em>每到鴿賽季節，台灣鳥類救援協會就有接不完的救援電話，車上放滿救援野鴿、野鳥使用的工具隨時出動，這也是祕書長吳羽心發起禁止海上賽鴿公投的原因。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241226134513-f531ebfdf4a26f5159927c641a08e6f3-mobile.jpg&q=75" alt="每到鴿賽季節，台灣鳥類救援協會就有接不完的救援電話，車上放滿救援野鴿、野鳥使用的工具隨時出動，這也是祕書長吳羽心發起禁止海上賽鴿公投的原因。（攝影／陳曉威）"></div><p align="center"><em>每到鴿賽季節，台灣鳥類救援協會就有接不完的救援電話，車上放滿救援野鴿、野鳥使用的工具隨時出動，這也是祕書長吳羽心發起禁止海上賽鴿公投的原因。（攝影／陳曉威）</em></p>
 
 「這些（賽鴿死傷、下落不明的）事情再三發生，但往往發生在人們目光所及之外，很難引起大眾的情感共鳴。」PETA US調查研究部門副總經理漢娜・沙因（Hannah Schein）說。
 
@@ -1646,7 +1646,7 @@ MOMO也來了，他掛心這些散落在海外的青年夥伴，因此若有機�
 
 PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考，民眾不能把寵物貓狗載到遠方棄養，當牠回家時又載到更遠的地方拋棄，但賽鴿就是這樣的邏輯。鴿友就算沒有實際下手，仍透過賽制殺害鴿子。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241231161111-b15db96eb7e4612a120709d6aeb41a8b-mobile.jpg?w=1200&ssl=1&quality=75" alt="兩羽疑因成績不佳，被剪去飛行羽棄置路邊的賽鴿，最後被台灣鳥類救援協會發現收留。（攝影／陳曉威）"></div><p align="center"><em>兩羽疑因成績不佳，被剪去飛行羽棄置路邊的賽鴿，最後被台灣鳥類救援協會發現收留。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241231161111-b15db96eb7e4612a120709d6aeb41a8b-mobile.jpg&q=75" alt="兩羽疑因成績不佳，被剪去飛行羽棄置路邊的賽鴿，最後被台灣鳥類救援協會發現收留。（攝影／陳曉威）"></div><p align="center"><em>兩羽疑因成績不佳，被剪去飛行羽棄置路邊的賽鴿，最後被台灣鳥類救援協會發現收留。（攝影／陳曉威）</em></p>
 
 對於在壞天氣放鴿，鴿友與賽鴿業界人士各有解讀。有人坦言，沒人會參加一場沒有輸贏的比賽，壞天氣才有高額報酬率；且天氣增添的機運成分，也消弭職業櫥與業餘鴿友的資源落差，更加「人人有機會」獲勝。
 
@@ -1664,7 +1664,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 2024年參與偵辦新世紀鴿會案的台南市刑警大隊警務員黃俊璟表示，也因為這長期的地方生態，鴿會並不覺得自己在賭博。新世紀鴿會被鎖定，正因鴿會對外宣稱比賽公平、公正、公開，直接把賭客的參賽資料、鴿數、插組金額、獎金分配都在官網公告。「賭客也不認為這是賭，說這（以賭博罪偵辦賽鴿）是惡法，他們認為鴿子的天命就是比賽。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241231161153-532476446f0b8c55efae633418581aab-mobile.jpg?w=1200&ssl=1&quality=75" alt="2018年9月5日，林務局新竹林管處在苗栗通霄山區巡查，赫見國有林地內遭人架設大型鳥網，網上7隻賽鴿有的已經死亡。（攝影／余建勳／中央社傳真）"></div><p align="center"><em>2018年9月5日，林務局新竹林管處在苗栗通霄山區巡查，赫見國有林地內遭人架設大型鳥網，網上7隻賽鴿有的已經死亡。（攝影／余建勳／中央社傳真）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241231161153-532476446f0b8c55efae633418581aab-mobile.jpg&q=75" alt="2018年9月5日，林務局新竹林管處在苗栗通霄山區巡查，赫見國有林地內遭人架設大型鳥網，網上7隻賽鴿有的已經死亡。（攝影／余建勳／中央社傳真）"></div><p align="center"><em>2018年9月5日，林務局新竹林管處在苗栗通霄山區巡查，赫見國有林地內遭人架設大型鳥網，網上7隻賽鴿有的已經死亡。（攝影／余建勳／中央社傳真）</em></p>
 
 30年前陸翔時期，從山頭到溪谷，賽鴿通過處都有鳥網埋伏。改為海翔後，擄鴿減少，卻不曾消失，每逢賽季，各地都有鴿會自組的「掃網大隊」上山掃網，此時警方亦微妙轉換角色，與鴿會站在同一陣線偵辦組織犯罪。
 
@@ -1688,7 +1688,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 他表示，由於這套系統需搭配手機門號與Google Maps的圖資授權，成本極高，一顆售價是5,000元，使用的鴿友有限。未來若能克服成本問題，或許能作為制衡擄鴿集團的工具。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241231164240-3271e9f2ef26bdaad952bc3631b514db-mobile.jpg?w=1200&ssl=1&quality=75" alt="台灣的賽鴿活動從日治時期發展至今，卻遲無明確的法規監管，長期由民間主導訂定賽制。（攝影／陳曉威）"></div><p align="center"><em>台灣的賽鴿活動從日治時期發展至今，卻遲無明確的法規監管，長期由民間主導訂定賽制。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241231164240-3271e9f2ef26bdaad952bc3631b514db-mobile.jpg&q=75" alt="台灣的賽鴿活動從日治時期發展至今，卻遲無明確的法規監管，長期由民間主導訂定賽制。（攝影／陳曉威）"></div><p align="center"><em>台灣的賽鴿活動從日治時期發展至今，卻遲無明確的法規監管，長期由民間主導訂定賽制。（攝影／陳曉威）</em></p>
 
 為何台灣鴿賽會走到如此極端？曾有鴿友在 論文 中分析，台灣早年鴿賽由公會舉辦，接受政府的強力約束，但在1989年開放成立人民團體後，私人鴿會大增，賽鴿活動蓬勃、競爭激烈，卻沒有對應的管理法規，因應比賽弊端的方式，就是民間自行更改賽制，陸翔改為海翔就是一例。
 
@@ -1702,7 +1702,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 「我根本不知道中選會要開公投公聽會，完全沒人通知我們出席，」中華民國賽鴿總會理事長吳宗銘語帶不平地說。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250102122352-12355ad7d46e6da84b7d03ac2b6d3965-mobile.jpg?w=1200&ssl=1&quality=75" alt="中華民國賽鴿總會理事長吳宗銘表示，只要由政府出面，他都很願意擔任協商橋梁。（攝影／陳曉威）"></div><p align="center"><em>中華民國賽鴿總會理事長吳宗銘表示，只要由政府出面，他都很願意擔任協商橋梁。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250102122352-12355ad7d46e6da84b7d03ac2b6d3965-mobile.jpg&q=75" alt="中華民國賽鴿總會理事長吳宗銘表示，只要由政府出面，他都很願意擔任協商橋梁。（攝影／陳曉威）"></div><p align="center"><em>中華民國賽鴿總會理事長吳宗銘表示，只要由政府出面，他都很願意擔任協商橋梁。（攝影／陳曉威）</em></p>
 
 來到吳宗銘位在屏東的家，客廳有個擺滿賽鴿雜誌與刊物的書架，日期可追溯到1983年。吳宗銘侃侃而談，說明台灣如何藉由賽鴿進行國際交流，包括在1971年退出聯合國那年加入國際鴿協聯盟（FCI），作為會員國至今；曾舉辦 FCI國際公棚賽 ，20多國、1,600多隻賽鴿參與；亦曾爭取賽鴿奧林匹克。
 
@@ -1726,7 +1726,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 他表示，可惜整個公投過程，完全沒有人與鴿界接洽，動保團體對於歸返率的解讀也未盡確實。一開始就指責鴿友是殺鴿兇手、虐待動物，很難讓雙方好好說話，只要政府做東，無論協商對象是動保團體或政府單位，他都非常樂意。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241231164852-6e9c8a8f45725ecea092a0b96314edbe-mobile.jpg?w=1200&ssl=1&quality=75" alt="從對「鴿話」一竅不通，到開始養鴿得了「鴿癌」，吳宗銘也期待台灣能討論出更合規的鴿賽賽制。（攝影／陳曉威）"></div><p align="center"><em>從對「鴿話」一竅不通，到開始養鴿得了「鴿癌」，吳宗銘也期待台灣能討論出更合規的鴿賽賽制。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241231164852-6e9c8a8f45725ecea092a0b96314edbe-mobile.jpg&q=75" alt="從對「鴿話」一竅不通，到開始養鴿得了「鴿癌」，吳宗銘也期待台灣能討論出更合規的鴿賽賽制。（攝影／陳曉威）"></div><p align="center"><em>從對「鴿話」一竅不通，到開始養鴿得了「鴿癌」，吳宗銘也期待台灣能討論出更合規的鴿賽賽制。（攝影／陳曉威）</em></p>
 
 司法與動保端，也清楚賽鴿不可能徹底禁絕，但需要更完善的法律約束以健全賽制。陳鋕銘舉例，海翔出海需要船舶，若能讓賽鴿改採特許制，縮短比賽距離，且唯有符合動物福利規範，在天氣許可前提下才能出航，或許比改回陸翔還好管理。
 
@@ -1736,7 +1736,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 動保團體難掩錯愕，共同提案的動督盟祕書長何宗勳表示，先前跟農業部開會，對方提到能循《動保法》禁絕海上賽鴿，只是遲無進展；他們期待透過公投實現重大政策創制，讓民意成為政府後援，竟被中選會否決。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250106205516-b6f30a2d88f74a68e6a8621a613aba70-mobile.jpg?w=1200&ssl=1&quality=75" alt="唯有人類先展開對話，才有機會扭轉賽鴿的未來。圖為2024年7月19日上午，動督盟祕書長、禁止海上賽鴿公投提案共同領銜提案人何宗勳（舉手者）、吳羽心與公投志工送交公投連署書至中央選舉委員會。（攝影／陳曉威）"></div><p align="center"><em>唯有人類先展開對話，才有機會扭轉賽鴿的未來。圖為2024年7月19日上午，動督盟祕書長、禁止海上賽鴿公投提案共同領銜提案人何宗勳（舉手者）、吳羽心與公投志工送交公投連署書至中央選舉委員會。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250106205516-b6f30a2d88f74a68e6a8621a613aba70-mobile.jpg&q=75" alt="唯有人類先展開對話，才有機會扭轉賽鴿的未來。圖為2024年7月19日上午，動督盟祕書長、禁止海上賽鴿公投提案共同領銜提案人何宗勳（舉手者）、吳羽心與公投志工送交公投連署書至中央選舉委員會。（攝影／陳曉威）"></div><p align="center"><em>唯有人類先展開對話，才有機會扭轉賽鴿的未來。圖為2024年7月19日上午，動督盟祕書長、禁止海上賽鴿公投提案共同領銜提案人何宗勳（舉手者）、吳羽心與公投志工送交公投連署書至中央選舉委員會。（攝影／陳曉威）</em></p>
 
 動保團體表示，2018年《公民投票法》修法廢除公投審議委員會，旨在限制行政部門阻止公投的權力，擴大民眾政治參與，中選會卻擅自擴權，實質恢復審議功能，自2021年至今未讓任何公投成案，剝奪人民公投權利。對本次否決結果，動團將依法提起行政訴訟，並要求立法管制競技動物，同時向國際揭露台灣海上賽鴿殘忍現況，監督行政部門直至海上賽鴿終止。
 
@@ -1780,19 +1780,19 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 他認為，公投原可讓多元議題形成公民運動、推動改革，卻可能受到既得利益與政治動員阻礙。若只有政黨動員的議題能夠突圍，公投便容易加劇社會撕裂；讓不同議題都能進入公共討論，人們才有機會在不同議題上形成各異的立場與合作關係，讓民主社會更有韌性。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250102130330-bf0ed28884c116c56d7f021603fe4bde-w400.jpg?w=1200&ssl=1&quality=75" alt="人間鴿劇：空戰、策略戰、心理戰，與那些被賽鴿養活的人"></div><p align="center"><em>人間鴿劇：空戰、策略戰、心理戰，與那些被賽鴿養活的人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250102130330-bf0ed28884c116c56d7f021603fe4bde-w400.jpg&q=75" alt="人間鴿劇：空戰、策略戰、心理戰，與那些被賽鴿養活的人"></div><p align="center"><em>人間鴿劇：空戰、策略戰、心理戰，與那些被賽鴿養活的人</em></p>
 
 每年春、夏、冬，都有逾10萬羽賽鴿掠過台灣的天空。這是鴿子的空戰，也是賽鴿手的策略與心理戰，人人有機會的發財夢是最大驅力，捲動每年200～300億元產業規模，及難以計量的周邊經濟效益⋯⋯
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241227202723-7bd8b9ec61e00ab23f019d5e02251de7-w400.jpg?w=1200&ssl=1&quality=75" alt="擄鴿歹徒或跑鴿同盟？離島鴿賽特殊生態"></div><p align="center"><em>擄鴿歹徒或跑鴿同盟？離島鴿賽特殊生態</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241227202723-7bd8b9ec61e00ab23f019d5e02251de7-w400.jpg&q=75" alt="擄鴿歹徒或跑鴿同盟？離島鴿賽特殊生態"></div><p align="center"><em>擄鴿歹徒或跑鴿同盟？離島鴿賽特殊生態</em></p>
 
 是眾鴿友的彩金冀望，也是離島捕鴿人的外快來源，賽鴿的命運，在離島也飄搖。我們來到小琉球，直擊民眾手持鳥網，用百般招式追捕賽鴿，成為當地隨鴿賽節奏流轉的離島特殊眾生相。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241226130305-724ebfd2e550bd093196f762e363fa41-w400.jpg?w=1200&ssl=1&quality=75" alt="菁英戰將成鳥害源頭：賽鴿變野鴿，如何與人類共存？"></div><p align="center"><em>菁英戰將成鳥害源頭：賽鴿變野鴿，如何與人類共存？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241226130305-724ebfd2e550bd093196f762e363fa41-w400.jpg&q=75" alt="菁英戰將成鳥害源頭：賽鴿變野鴿，如何與人類共存？"></div><p align="center"><em>菁英戰將成鳥害源頭：賽鴿變野鴿，如何與人類共存？</em></p>
 
 賽鴿被比擬為「天上飛的鈔票」，成為野鴿後便被稱作「天上飛的老鼠」，成為除之而後快的外來種，卻也不少人愛好餵鴿。當野鴿融入台灣都市、鄉村、學校甚至寺廟地景，人鴿共存有解嗎？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20241228142003-d3db4c7d1aa50f3b97503f739847b65f-w400.jpg?w=1200&ssl=1&quality=75" alt="賽鴿圖輯"></div><p align="center"><em>賽鴿圖輯</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241228142003-d3db4c7d1aa50f3b97503f739847b65f-w400.jpg&q=75" alt="賽鴿圖輯"></div><p align="center"><em>賽鴿圖輯</em></p>
 
 從鴿舍、賽場、天空到人間，攝影鏡頭記錄鴿群的起落，而海洋上空拚盡全力回家的賽鴿沒空回答；在人類建物間盤旋覓食的野鴿，也沒有。
 
@@ -1834,7 +1834,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 不論群眾擔心間諜滲透，或有心人士向這股恐懼見縫插針，「對國家安全的陌生心理」或許正是脆弱根源。專家強調，「國安問題不應該依靠人的判斷，必須建立制度保護。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250709053920-7b2e4386e7b8b16129f38f11a1e40f22-mobile.jpg?w=1200&ssl=1&quality=75" alt="手機的影音紀錄功能愈來愈強大，也更容易引發民眾對於街拍者對國安的危害疑慮甚至恐慌。（圖為設計畫面，非指涉）（攝影／陳曉威）"></div><p align="center"><em>手機的影音紀錄功能愈來愈強大，也更容易引發民眾對於街拍者對國安的危害疑慮甚至恐慌。（圖為設計畫面，非指涉）（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250709053920-7b2e4386e7b8b16129f38f11a1e40f22-mobile.jpg&q=75" alt="手機的影音紀錄功能愈來愈強大，也更容易引發民眾對於街拍者對國安的危害疑慮甚至恐慌。（圖為設計畫面，非指涉）（攝影／陳曉威）"></div><p align="center"><em>手機的影音紀錄功能愈來愈強大，也更容易引發民眾對於街拍者對國安的危害疑慮甚至恐慌。（圖為設計畫面，非指涉）（攝影／陳曉威）</em></p>
 
 當國家安全和個人隱私產生衝突時，台灣是否已有足夠準備？近期網路上頻傳「檢舉可疑路人」的貼文，並持續引發論戰與誤會，導致因政治分裂的社群媒體更加極化，甚至成為有心人士發動「認知作戰」的養分。
 
@@ -1846,7 +1846,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 黃瑜萍回應「我是高雄人，搬來台北工作」，對方又發抖著追問她的生日、星座、血型。兩人的對話時間不到3分鐘，僅是捷運中正紀念堂站到下一站古亭的短短距離。因為黃瑜萍必須趕著下車，她既無法向對方確認「為什麼懷疑我？」也來不及安撫對方情緒，究竟她被懷疑在偷拍或是間諜，黃瑜萍一頭霧水，心裡只留下恐慌的種子。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250708214552-dfd2f745cd97fb56d726e34b28e52cc3-mobile.jpg?w=1200&ssl=1&quality=75" alt="健身教練黃瑜萍自詡是「台派」支持者，被懷疑一事雖讓她錯愕，但她也相信這是溝通的機會。（攝影／陳曉威）"></div><p align="center"><em>健身教練黃瑜萍自詡是「台派」支持者，被懷疑一事雖讓她錯愕，但她也相信這是溝通的機會。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250708214552-dfd2f745cd97fb56d726e34b28e52cc3-mobile.jpg&q=75" alt="健身教練黃瑜萍自詡是「台派」支持者，被懷疑一事雖讓她錯愕，但她也相信這是溝通的機會。（攝影／陳曉威）"></div><p align="center"><em>健身教練黃瑜萍自詡是「台派」支持者，被懷疑一事雖讓她錯愕，但她也相信這是溝通的機會。（攝影／陳曉威）</em></p>
 
 在親身面對爭議之前，黃瑜萍雖看過不少類似的網路貼文，但從未深入瞭解，「以前看到那些討論和影片，我覺得應該大多是造假，有人在刻意散播假資訊，想營造我們『台派』都很不理性的形象。」
 
@@ -1868,7 +1868,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 但該人士強調，從事上述行為「不代表一定犯法」，假設記錄路人拍照行為的「檢舉者」在網路上影射對方是中國間諜，檢舉者甚至可能涉《刑法》妨害名譽。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250709055524-f102636495cf7e4cc50a8c8ac16dd3c2-mobile.jpg?w=1200&ssl=1&quality=75" alt="圖為2023年漢光演習期間，民眾與媒體一同在桃園機場觀景台拍攝演習課目實施情形。（攝影／林彥廷／資料照片）"></div><p align="center"><em>圖為2023年漢光演習期間，民眾與媒體一同在桃園機場觀景台拍攝演習課目實施情形。（攝影／林彥廷／資料照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250709055524-f102636495cf7e4cc50a8c8ac16dd3c2-mobile.jpg&q=75" alt="圖為2023年漢光演習期間，民眾與媒體一同在桃園機場觀景台拍攝演習課目實施情形。（攝影／林彥廷／資料照片）"></div><p align="center"><em>圖為2023年漢光演習期間，民眾與媒體一同在桃園機場觀景台拍攝演習課目實施情形。（攝影／林彥廷／資料照片）</em></p>
 
 拍攝影像之後，用途是否涉及商業利益、誹謗或公然侮辱，以及被拍攝者的年齡，這些條件都是衡量路上「公開拍人」犯法與否的依據；那麼記錄台灣街道，甚至軍事設施和關鍵基礎設施周遭的地貌，又可能碰觸哪些法律爭議？
 
@@ -1888,7 +1888,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 陳彥廷表示，國家安全和情報戰等詞彙對大眾而言十分神祕，再加上兩岸局勢詭譎，任何一點風吹草動都難免引發臆測，此刻保持冷靜並理解法律，比個人實施檢舉行動更重要。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250708214651-a01943ebffe719db8e2b86705cfc9bb0-mobile.jpg?w=1200&ssl=1&quality=75" alt="台灣防禦協會理事長陳彥廷強調，軍事知識雖然神祕，但民眾遇到陌生情況時或言論時，查證和冷靜以對才能破除慌張。（攝影／陳曉威）"></div><p align="center"><em>台灣防禦協會理事長陳彥廷強調，軍事知識雖然神祕，但民眾遇到陌生情況時或言論時，查證和冷靜以對才能破除慌張。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250708214651-a01943ebffe719db8e2b86705cfc9bb0-mobile.jpg&q=75" alt="台灣防禦協會理事長陳彥廷強調，軍事知識雖然神祕，但民眾遇到陌生情況時或言論時，查證和冷靜以對才能破除慌張。（攝影／陳曉威）"></div><p align="center"><em>台灣防禦協會理事長陳彥廷強調，軍事知識雖然神祕，但民眾遇到陌生情況時或言論時，查證和冷靜以對才能破除慌張。（攝影／陳曉威）</em></p>
 
 為了解決長期曖昧難解的民眾拍攝爭議，國防部還新訂 《軍事營區安全維護條例》 ，即將於8月1日上路。該條例設計各項管制措施，定義何謂「重要軍事設施或軍事機關之駐地」，可望將過去的灰色地帶明文化，界定出合法、非法拍攝之間的界線。國防部參謀本部聯合作戰計畫處處長董冀星補充，未來若因訓練需求，必須臨時劃定限制區域，軍方會在45天前進行公告。
 
@@ -1900,7 +1900,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 由於社群媒體必須不斷吸引用戶「黏在螢幕上」，平台方會透過程式演算法加強熱門話題，並鼓勵網友即時互動，這些因素都加固了陰謀論的土壤，甚至讓有心人士更容易發起「認知作戰」。吳易叡分析，網友們的負面情緒，以及憤怒感、羞辱言行都會被社群平台上的討論放大，在俗稱「同溫層」的迴聲室效應（Echo Chamber Effect）影響中兩極化。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250708224342-554d879b5840b6b933d6da273fbff9b3-mobile.jpg?w=1200&ssl=1&quality=75" alt="社群平台Threads上流傳關於「可疑街拍」的各種檢舉與教戰守則。（圖片來源／Threads截圖拼接）"></div><p align="center"><em>社群平台Threads上流傳關於「可疑街拍」的各種檢舉與教戰守則。（圖片來源／Threads截圖拼接）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250708224342-554d879b5840b6b933d6da273fbff9b3-mobile.jpg&q=75" alt="社群平台Threads上流傳關於「可疑街拍」的各種檢舉與教戰守則。（圖片來源／Threads截圖拼接）"></div><p align="center"><em>社群平台Threads上流傳關於「可疑街拍」的各種檢舉與教戰守則。（圖片來源／Threads截圖拼接）</em></p>
 
 醫學專家看待認知作戰的角度是：在心理上容易形成「現實的錯亂感」。吳易叡解釋，人們變得難以分辨「哪些是真實經驗？哪些是受操弄的資訊？」久而久之，事物的真相不再受重視，或失去可供檢驗的客觀標準，因為人們開始懷疑原本具有公信力的媒體、由政府發布的官方訊息，只相信自己熟悉的消息來源。
 
@@ -1914,7 +1914,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 史文德森主張，恐懼並非最適當的選擇，因為「恐懼極少讓我們對『恐懼的對象』有所認識」，一旦人們對風險產生執迷，危害可能勝過恐懼的對象本身。他更寫道，當個人或社會基於恐懼採取自保行動，這過程中產生的焦慮，通常是「反映自己的脆弱」多於「我們所懼怕的現象」。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250708231213-931043aafc136650010f09274e041e76-mobile.jpg?w=1200&ssl=1&quality=75" alt="民眾在松山機場外圍拍攝飛機降落，現場雖標示禁止攝影、記述等告示牌，但僅限於「管制內」適用。（攝影／陳曉威）"></div><p align="center"><em>民眾在松山機場外圍拍攝飛機降落，現場雖標示禁止攝影、記述等告示牌，但僅限於「管制內」適用。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250708231213-931043aafc136650010f09274e041e76-mobile.jpg&q=75" alt="民眾在松山機場外圍拍攝飛機降落，現場雖標示禁止攝影、記述等告示牌，但僅限於「管制內」適用。（攝影／陳曉威）"></div><p align="center"><em>民眾在松山機場外圍拍攝飛機降落，現場雖標示禁止攝影、記述等告示牌，但僅限於「管制內」適用。（攝影／陳曉威）</em></p>
 
 不論群眾擔心間諜滲透，或有心人士向這股恐懼見縫插針，在各界專家眼裡， 「對國家安全的陌生心理」或許正是脆弱根源 。
 
@@ -1936,7 +1936,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 至於法律能否跟上兩岸風險升溫的速度？ 蘇彥圖認為，政府必須制定有效預防滲透的法律工具，同時向民間說明「現在發生什麼事？」或許這作法會遭民眾質疑緩不濟急，但以現況觀察，中國問題將會長期存在，唯有建立制度，透過不同的法律判例持續修正它，才能健全民主政體的防禦韌性 ，「這過程不應該是民主的弱點，而是強項。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250708214711-0cf21eb5a99883e2bab02240e94046d2-mobile.jpg?w=1200&ssl=1&quality=75" alt="陳彥廷形容，建立「防衛意識」就像為國家安全買保險，備而不用即可，莫須為此焦慮。（攝影／陳曉威）"></div><p align="center"><em>陳彥廷形容，建立「防衛意識」就像為國家安全買保險，備而不用即可，莫須為此焦慮。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250708214711-0cf21eb5a99883e2bab02240e94046d2-mobile.jpg&q=75" alt="陳彥廷形容，建立「防衛意識」就像為國家安全買保險，備而不用即可，莫須為此焦慮。（攝影／陳曉威）"></div><p align="center"><em>陳彥廷形容，建立「防衛意識」就像為國家安全買保險，備而不用即可，莫須為此焦慮。（攝影／陳曉威）</em></p>
 
 當中國威脅來到眼前，台灣內部尚未做好準備，導致焦慮與陰謀論橫行，陳彥廷正致力扭轉現況，他常在民防課堂上詢問聽眾：「你家的巷口有幾支監視器、最近的消防栓和AED（自動體外心臟電擊去顫器）在哪裡？郵差都幾點來按門鈴？」能完整回答者卻寥寥可數。
 
@@ -1958,29 +1958,29 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 事發半個月後回想當下，她笑說：「我練這麼壯，那位女生還敢伸手擋住我，我覺得她很愛台灣這個國家，才會有勇氣去做這件事。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250708214613-9354fbdf61a69726172625684df9c711-mobile.jpg?w=1200&ssl=1&quality=75" alt="黃瑜萍希望，守護「民主自由」的過程，應是珍惜這股價值觀，不能因為恐懼而改變標準。（攝影／陳曉威）"></div><p align="center"><em>黃瑜萍希望，守護「民主自由」的過程，應是珍惜這股價值觀，不能因為恐懼而改變標準。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250708214613-9354fbdf61a69726172625684df9c711-mobile.jpg&q=75" alt="黃瑜萍希望，守護「民主自由」的過程，應是珍惜這股價值觀，不能因為恐懼而改變標準。（攝影／陳曉威）"></div><p align="center"><em>黃瑜萍希望，守護「民主自由」的過程，應是珍惜這股價值觀，不能因為恐懼而改變標準。（攝影／陳曉威）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250322180951-48a846a24b04762e378e635249de8be1-w400.jpg?w=1200&ssl=1&quality=75" alt="改革或倒退？修法解凍軍事審判之前，12年未解的難題與斷層"></div><p align="center"><em>改革或倒退？修法解凍軍事審判之前，12年未解的難題與斷層</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250322180951-48a846a24b04762e378e635249de8be1-w400.jpg&q=75" alt="改革或倒退？修法解凍軍事審判之前，12年未解的難題與斷層"></div><p align="center"><em>改革或倒退？修法解凍軍事審判之前，12年未解的難題與斷層</em></p>
 
 軍審制度曾留下眾多冤案，如今賴清德總統宣布「因應統戰」措施包含修法重啟軍審，引發討論。政府提出的修法方向是否合理？軍法體系又該如何重拾全民信任？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240124171926-a0f7e2c5d4cef4685251b2a6fd15f8eb-w400.jpg?w=1200&ssl=1&quality=75" alt="下班後的「社區守護者」──民防訓練團如何由下而上參與全民國防"></div><p align="center"><em>下班後的「社區守護者」──民防訓練團如何由下而上參與全民國防</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240124171926-a0f7e2c5d4cef4685251b2a6fd15f8eb-w400.jpg&q=75" alt="下班後的「社區守護者」──民防訓練團如何由下而上參與全民國防"></div><p align="center"><em>下班後的「社區守護者」──民防訓練團如何由下而上參與全民國防</em></p>
 
 「中國衛星飛越台灣南部上空」國家警報發布後的週五晚上，台中中央公園集結20個人，背著10至20公斤重的求生物資，步行超過一小時⋯⋯下班後繼續民防訓練的人們說：我住在這裡，自然想守護它。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20231117110659-c044e8bf859350de5a8a31f621093ca5-w400.jpeg?w=1200&ssl=1&quality=75" alt="王子榮／從《異能》裡虛實交錯的國安議題，看台灣法制的待補強之處"></div><p align="center"><em>王子榮／從《異能》裡虛實交錯的國安議題，看台灣法制的待補強之處</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20231117110659-c044e8bf859350de5a8a31f621093ca5-w400.jpeg&q=75" alt="王子榮／從《異能》裡虛實交錯的國安議題，看台灣法制的待補強之處"></div><p align="center"><em>王子榮／從《異能》裡虛實交錯的國安議題，看台灣法制的待補強之處</em></p>
 
 以超能力者穿梭於南北韓的緊張局勢為背景，文武戲皆精彩的韓劇《異能》收獲高收視與討論，王子榮法官則藉此談及台灣司法守護國家安全的待補強之處。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230825163040-08829279595f79b1ba8340d7e4aaec78-w400.jpg?w=1200&ssl=1&quality=75" alt="紅色網戰：中國駭客組織發起網路攻擊鏈，台灣百處基礎設施如何防備？"></div><p align="center"><em>紅色網戰：中國駭客組織發起網路攻擊鏈，台灣百處基礎設施如何防備？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230825163040-08829279595f79b1ba8340d7e4aaec78-w400.jpg&q=75" alt="紅色網戰：中國駭客組織發起網路攻擊鏈，台灣百處基礎設施如何防備？"></div><p align="center"><em>紅色網戰：中國駭客組織發起網路攻擊鏈，台灣百處基礎設施如何防備？</em></p>
 
 記得裴洛西來台期間台灣受到的駭客攻擊嗎？中國支持的駭客組織，正將箭頭指向全台100多處包含軍校、能源公司、水資源處理設施、電信公司、金融單位的「關鍵基礎設施」。我們的資安防護夠嗎？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230627162143-2587d5f5acb67a10b00e3ced069d7907-w400.jpg?w=1200&ssl=1&quality=75" alt="林明昕等／強化國家關鍵基礎設施防護，加重刑罰就夠了嗎？"></div><p align="center"><em>林明昕等／強化國家關鍵基礎設施防護，加重刑罰就夠了嗎？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230627162143-2587d5f5acb67a10b00e3ced069d7907-w400.jpg&q=75" alt="林明昕等／強化國家關鍵基礎設施防護，加重刑罰就夠了嗎？"></div><p align="center"><em>林明昕等／強化國家關鍵基礎設施防護，加重刑罰就夠了嗎？</em></p>
 
 海纜斷纜、全台停電、總統府網站遭駭客入侵⋯⋯我國關鍵基礎設施事故頻傳，衝擊社會與國家安全。為嚇阻不法，立法院近日修法提高破壞設施者的刑責，但7位法律專家參照歐美先例，指出法案的4大缺失。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250507145308-a7c57ee8428f44d52d014098541f9c74-w400.JPG?w=1200&ssl=1&quality=75" alt="毀其心志從網戰開始：面對俄軍滲透升級、永不停火的資訊戰，烏克蘭怎麼轉守為攻？"></div><p align="center"><em>毀其心志從網戰開始：面對俄軍滲透升級、永不停火的資訊戰，烏克蘭怎麼轉守為攻？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250507145308-a7c57ee8428f44d52d014098541f9c74-w400.JPG&q=75" alt="毀其心志從網戰開始：面對俄軍滲透升級、永不停火的資訊戰，烏克蘭怎麼轉守為攻？"></div><p align="center"><em>毀其心志從網戰開始：面對俄軍滲透升級、永不停火的資訊戰，烏克蘭怎麼轉守為攻？</em></p>
 
 由守轉攻是民主對抗極權政府認知戰必要踏出的一步，無論是面對國內社會的信任維繫、對敵國民眾的真相傳遞、回擊極權的官宣，還是在國際輿論舞台爭取支持，三條資訊戰線缺一不可，也都不能失守。
 
@@ -2022,7 +2022,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 「我關注的是人，不是地緣政治，也不是政權。」以《我們最幸福》、《吃佛》、《竹林姊妹》等作品聞名的美國記者芭芭拉．德米克（Barbara Demick），始終相信記者必須在場，更相信長篇非虛構敘事是新聞的最高形式：「如果我們成功了，我們就為讀者提供了沉浸在一個完全不同世界的體驗。它擁有小說的美，卻更勝一籌，因為它是真實的。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261204213219-0e3e40f193193b22afc8d16080fc4ee8-mobile.jpg?w=1200&ssl=1&quality=75" alt="以《我們最幸福》、《吃佛》、《竹林姊妹》等書聞名的美國記者、非虛構作家芭芭拉．德米克（Barbara Demick），11月來台出席台灣作家節之際，接受《報導者》專訪。（攝影／黃世澤）"></div><p align="center"><em>以《我們最幸福》、《吃佛》、《竹林姊妹》等書聞名的美國記者、非虛構作家芭芭拉．德米克（Barbara Demick），11月來台出席台灣作家節之際，接受《報導者》專訪。（攝影／黃世澤）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261204213219-0e3e40f193193b22afc8d16080fc4ee8-mobile.jpg&q=75" alt="以《我們最幸福》、《吃佛》、《竹林姊妹》等書聞名的美國記者、非虛構作家芭芭拉．德米克（Barbara Demick），11月來台出席台灣作家節之際，接受《報導者》專訪。（攝影／黃世澤）"></div><p align="center"><em>以《我們最幸福》、《吃佛》、《竹林姊妹》等書聞名的美國記者、非虛構作家芭芭拉．德米克（Barbara Demick），11月來台出席台灣作家節之際，接受《報導者》專訪。（攝影／黃世澤）</em></p>
 
 當戰爭不再登上新聞頭條、當威權統治成為生活日常，記錄真相的記者們能怎麼突破「同情疲勞」，讓世界持續關心那些身處新聞當中的人們？
 
@@ -2046,7 +2046,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 當時《MORE》位於曼哈頓中城57街一棟現代建築裡，德米克幾乎一踏進辦公室，就知道：自己來到對的地方、遇到了頻率相同的人們。而她也很快就知道，可以滿足她對各種議題好奇心的記者工作，是最適合她的職業。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261204213651-b5be4a3c3925d09d3457017a133dd94a-mobile.jpg?w=1200&ssl=1&quality=75" alt="德米克來台參與2026年台灣作家節。2003年，她曾因採訪SARS疫情首度來台，從此認識了台灣長期受到國際孤立的處境。（攝影／黃世澤）"></div><p align="center"><em>德米克來台參與2026年台灣作家節。2003年，她曾因採訪SARS疫情首度來台，從此認識了台灣長期受到國際孤立的處境。（攝影／黃世澤）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261204213651-b5be4a3c3925d09d3457017a133dd94a-mobile.jpg&q=75" alt="德米克來台參與2026年台灣作家節。2003年，她曾因採訪SARS疫情首度來台，從此認識了台灣長期受到國際孤立的處境。（攝影／黃世澤）"></div><p align="center"><em>德米克來台參與2026年台灣作家節。2003年，她曾因採訪SARS疫情首度來台，從此認識了台灣長期受到國際孤立的處境。（攝影／黃世澤）</em></p>
 
 踏進新聞業之初，德米克或許未曾想像過，有一天會因書寫 脫北者 故事的 《我們最幸福》 ，以及描述中國藏人處境的 《吃佛》 ，成為當代非虛構寫作的代表名家，並在台灣擄獲大群讀者。
 
@@ -2066,7 +2066,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 「我當時並不是很勇敢，不打算讓自己置身在危險之中。」德米克起初對派令有點遲疑，擔心自己會被捲進鄰近的南斯拉夫戰事。她向編輯坦言了這份擔心，並抗拒報導這場戰爭，但編輯卻向她保證：「等妳抵達那裡，戰爭應該早已結束。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261204213417-898f82c627fc06ce24030f5c6a20c95d-mobile.jpg?w=1200&ssl=1&quality=75" alt="德米克受訪時展示波士尼亞戰爭期間的照片，當時她與其他國際記者住在塞拉耶佛的假日酒店。畫面中她正在飯店內遭戰火破壞的房間使用電腦。（攝影／黃世澤；螢幕內照片攝影／John Costello）"></div><p align="center"><em>德米克受訪時展示波士尼亞戰爭期間的照片，當時她與其他國際記者住在塞拉耶佛的假日酒店。畫面中她正在飯店內遭戰火破壞的房間使用電腦。（攝影／黃世澤；螢幕內照片攝影／John Costello）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261204213417-898f82c627fc06ce24030f5c6a20c95d-mobile.jpg&q=75" alt="德米克受訪時展示波士尼亞戰爭期間的照片，當時她與其他國際記者住在塞拉耶佛的假日酒店。畫面中她正在飯店內遭戰火破壞的房間使用電腦。（攝影／黃世澤；螢幕內照片攝影／John Costello）"></div><p align="center"><em>德米克受訪時展示波士尼亞戰爭期間的照片，當時她與其他國際記者住在塞拉耶佛的假日酒店。畫面中她正在飯店內遭戰火破壞的房間使用電腦。（攝影／黃世澤；螢幕內照片攝影／John Costello）</em></p>
 
 德米克被派到歐洲這年，建有清真寺、猶太會堂、東正教和天主教教堂的波士尼亞首都 塞拉耶佛（Sarajevo） ，自該年4月起遭到圍困，不僅糧食和電力供應被切斷，一般民眾也遭到無情砲擊。而塞拉耶佛的圍困長達1,425天。
 
@@ -2092,7 +2092,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 於是，在駐歐的這幾年，最初以報導歐洲經濟再整合過程為目標的德米克，最後卻一篇商業報導都沒有寫，她大部分時間都在報導波士尼亞戰爭。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261204213131-0fcf5b2267b91c4dfff91287f9d95af8-mobile.jpg?w=1200&ssl=1&quality=75" alt="塞拉耶佛圍城期間，德米克透過長期記錄洛加維納街（Logavina Street）居民的生活，書寫戰爭如何改變人們的日常。圖為1994年11月13日，塞拉耶佛一名女子走過由遭砲火及槍彈破壞的巴士與汽車堆成的路障。（攝影／Jacqueline Arzt／AP）"></div><p align="center"><em>塞拉耶佛圍城期間，德米克透過長期記錄洛加維納街（Logavina Street）居民的生活，書寫戰爭如何改變人們的日常。圖為1994年11月13日，塞拉耶佛一名女子走過由遭砲火及槍彈破壞的巴士與汽車堆成的路障。（攝影／Jacqueline Arzt／AP）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261204213131-0fcf5b2267b91c4dfff91287f9d95af8-mobile.jpg&q=75" alt="塞拉耶佛圍城期間，德米克透過長期記錄洛加維納街（Logavina Street）居民的生活，書寫戰爭如何改變人們的日常。圖為1994年11月13日，塞拉耶佛一名女子走過由遭砲火及槍彈破壞的巴士與汽車堆成的路障。（攝影／Jacqueline Arzt／AP）"></div><p align="center"><em>塞拉耶佛圍城期間，德米克透過長期記錄洛加維納街（Logavina Street）居民的生活，書寫戰爭如何改變人們的日常。圖為1994年11月13日，塞拉耶佛一名女子走過由遭砲火及槍彈破壞的巴士與汽車堆成的路障。（攝影／Jacqueline Arzt／AP）</em></p>
 
 「新聞界有一句名言：『見血的新聞，才登得上頭條。』（When it bleeds, it leads.）戰爭比什麼都更能吸引（報導）關注，但熱潮也消退得極快。」德米克抵達塞拉耶佛時，這座城市已經被圍攻近兩年，受困的居民掙扎著尋找食物、水、暖氣和藥品，不斷躲避狙擊手，並在迫擊砲轟炸下瑟瑟發抖：
 
@@ -2116,7 +2116,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 德米克認為，當時的記者們或許帶點天真，卻都對這場戰爭有著強烈的情感。日後，她以書寫脫北者的《我們最幸福》和以藏人為題的《吃佛》獲得肯定，在非虛構寫作領域打響名號，雖然這兩部作品也讓她投入不少情感與精力，但塞拉耶佛在她心裡始終有著特別的位置，因為她和自己筆下的人一起經歷了這場戰爭，「就像報導 西班牙內戰 的記者一樣，報導這場戰爭是我們的共同使命，我們深深投入其中。」
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261204213122-d0114a39aab5d37e8aec4e380e8cf417-mobile.jpg?w=1200&ssl=1&quality=75" alt="德米克派駐首爾期間，透過訪談來自清津的脫北者，逐步重建北韓居民的生活樣貌，最後寫成《我們最幸福》一書。圖為2017年11月19日，北韓東北部城市清津的街道。（攝影／Ed Jones／AFP）"></div><p align="center"><em>德米克派駐首爾期間，透過訪談來自清津的脫北者，逐步重建北韓居民的生活樣貌，最後寫成《我們最幸福》一書。圖為2017年11月19日，北韓東北部城市清津的街道。（攝影／Ed Jones／AFP）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261204213122-d0114a39aab5d37e8aec4e380e8cf417-mobile.jpg&q=75" alt="德米克派駐首爾期間，透過訪談來自清津的脫北者，逐步重建北韓居民的生活樣貌，最後寫成《我們最幸福》一書。圖為2017年11月19日，北韓東北部城市清津的街道。（攝影／Ed Jones／AFP）"></div><p align="center"><em>德米克派駐首爾期間，透過訪談來自清津的脫北者，逐步重建北韓居民的生活樣貌，最後寫成《我們最幸福》一書。圖為2017年11月19日，北韓東北部城市清津的街道。（攝影／Ed Jones／AFP）</em></p>
 
 洛加維納街系列報導，不僅得到新聞界肯定，也讓不少記者仿效，逐漸成為一種常見的報導方法，德米克自己也持續採用這種「以小見大」（microcosm）的方法採訪寫作：寫北韓時，她選擇 清津市 ；寫藏區時，她選擇 阿壩鎮 ；而現在正在寫的新作品，則鎖定了柏林的某一條街。她選擇持續追蹤同一群人，讓讀者逐漸關心他們，進而勾出同理心。
 
@@ -2138,7 +2138,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 於是，德米克決定以藏人的生活為題採訪，並選定 阿壩鎮 作為故事背景地。阿壩位處四川省，不需要西藏自治區的特別許可證就能進入，但經過檢查站時，他們總會被勸阻：「這裡很危險，你必須回去。」作為外國人，德米克只能戴上帽子、口罩遮掩，藏身在計程車後座，才得以完成採訪。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261204213112-4502c1371dd34b4ee3285de7c3f7b239-mobile.jpg?w=1200&ssl=1&quality=75" alt="2011年10月17日，中國四川省阿壩鎮，武警駐守在街道旁的蔬果店前。當時當地接連發生藏人自焚抗議事件，德米克日後以阿壩鎮為《吃佛》一書的背景，透過居民的生活經歷，探討藏人在中國統治下的處境。（攝影／CN-STR／AFP）"></div><p align="center"><em>2011年10月17日，中國四川省阿壩鎮，武警駐守在街道旁的蔬果店前。當時當地接連發生藏人自焚抗議事件，德米克日後以阿壩鎮為《吃佛》一書的背景，透過居民的生活經歷，探討藏人在中國統治下的處境。（攝影／CN-STR／AFP）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261204213112-4502c1371dd34b4ee3285de7c3f7b239-mobile.jpg&q=75" alt="2011年10月17日，中國四川省阿壩鎮，武警駐守在街道旁的蔬果店前。當時當地接連發生藏人自焚抗議事件，德米克日後以阿壩鎮為《吃佛》一書的背景，透過居民的生活經歷，探討藏人在中國統治下的處境。（攝影／CN-STR／AFP）"></div><p align="center"><em>2011年10月17日，中國四川省阿壩鎮，武警駐守在街道旁的蔬果店前。當時當地接連發生藏人自焚抗議事件，德米克日後以阿壩鎮為《吃佛》一書的背景，透過居民的生活經歷，探討藏人在中國統治下的處境。（攝影／CN-STR／AFP）</em></p>
 
 儘管德米克筆下的藏區，讀來揪心， 藏人自焚的情事 讓人感到殘酷，但她仍強調自己想呈現的僅是人們的日常生活。
 
@@ -2156,7 +2156,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 「普通人有時比知識分子更有智慧。」德米克表示，自己對藏傳佛教的理解，來自一位幾乎沒受過教育的阿壩婦人，但她的說法卻比任何艱深的典籍都對德米克更有幫助；而一位她在中國邊境訪談的北韓煤礦工人，則對她說：
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261204213610-f07c07bf5ee714b56dc18904c32a95e9-mobile.jpg?w=1200&ssl=1&quality=75" alt="德米克對人的好奇，讓她始終相信記者必須在場。她認為長篇非虛構敘事是新聞的最高形式，能讓讀者沉浸在與自身經驗截然不同的世界，而這些故事都是真實的。（攝影／黃世澤）"></div><p align="center"><em>德米克對人的好奇，讓她始終相信記者必須在場。她認為長篇非虛構敘事是新聞的最高形式，能讓讀者沉浸在與自身經驗截然不同的世界，而這些故事都是真實的。（攝影／黃世澤）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261204213610-f07c07bf5ee714b56dc18904c32a95e9-mobile.jpg&q=75" alt="德米克對人的好奇，讓她始終相信記者必須在場。她認為長篇非虛構敘事是新聞的最高形式，能讓讀者沉浸在與自身經驗截然不同的世界，而這些故事都是真實的。（攝影／黃世澤）"></div><p align="center"><em>德米克對人的好奇，讓她始終相信記者必須在場。她認為長篇非虛構敘事是新聞的最高形式，能讓讀者沉浸在與自身經驗截然不同的世界，而這些故事都是真實的。（攝影／黃世澤）</em></p>
 
 在非民主國家採訪，意味著頂著風險，對受訪者而言如此，對採訪者也是。
 
@@ -2196,27 +2196,27 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 對人的好奇，也讓她始終相信記者必須在場。即使在這個資訊碎片化、閱聽眾沒有耐心專注於一個議題與報導的時代，德米克仍堅持記者存在的必要，更相信長篇非虛構敘事是新聞的最高形式：
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20210716165829-d396869d385de9ec492c5647ac9c151f-w400.jpg?w=1200&ssl=1&quality=75" alt="藏人為何自焚？從一座城市窺見西藏的劫難與求生"></div><p align="center"><em>藏人為何自焚？從一座城市窺見西藏的劫難與求生</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210716165829-d396869d385de9ec492c5647ac9c151f-w400.jpg&q=75" alt="藏人為何自焚？從一座城市窺見西藏的劫難與求生"></div><p align="center"><em>藏人為何自焚？從一座城市窺見西藏的劫難與求生</em></p>
 
 一個沒沒無名的小鎮阿壩，為何成為藏人自焚之都、中共維穩重點？著有《我們最幸福：北韓人民的真實生活》的美國記者潛入採訪，以《吃佛》一書見證藏人橫跨三個世代的創傷。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20251008091528-2ca5992dcef1b7498b28bc28dcc35ce8-w400.jpg?w=1200&ssl=1&quality=75" alt="《竹林姊妹》從失蹤女嬰揭露跨國收養真相：中國孤兒院如何成為販嬰搖籃？"></div><p align="center"><em>《竹林姊妹》從失蹤女嬰揭露跨國收養真相：中國孤兒院如何成為販嬰搖籃？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20251008091528-2ca5992dcef1b7498b28bc28dcc35ce8-w400.jpg&q=75" alt="《竹林姊妹》從失蹤女嬰揭露跨國收養真相：中國孤兒院如何成為販嬰搖籃？"></div><p align="center"><em>《竹林姊妹》從失蹤女嬰揭露跨國收養真相：中國孤兒院如何成為販嬰搖籃？</em></p>
 
 就像「熊貓外交」把最上相的國寶送往海外動物園一樣，國際收養也曾是中國拓展軟實力的一種方式。海外家庭收養業務帶來龐大的「捐款」收入，成為中國不少孤兒院的經濟支柱。表面看來似乎是多贏的局面，但這一切終究是違法的⋯⋯
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20170223122550-dd45e782b0b4d96388c214331d2b0de5-mobile.jpg?w=1200&ssl=1&quality=75" alt="梅英東專訪。（攝影／余志偉）"></div><p align="center"><em>梅英東專訪。（攝影／余志偉）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20170223122550-dd45e782b0b4d96388c214331d2b0de5-mobile.jpg&q=75" alt="梅英東專訪。（攝影／余志偉）"></div><p align="center"><em>梅英東專訪。（攝影／余志偉）</em></p>
 
 以《消失的老北京》、《在滿州》著作聞名，並於美國匹茲堡大學教授「非虛構寫作」課程的梅英東（Michael Meyer），接受《報導者》專訪暢談其中國書寫歷程。當其他西方記者致力於六四天安門等禁忌議題時，梅英東的目光，始終投向胡同與農村裡的常民百姓……
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250729161720-4c661f26c166e7e2b807d1f434200864-w400.jpg?w=1200&ssl=1&quality=75" alt="阿潑／為什麼想踏上「原子彈落下的世界」──導讀約翰．赫西《廣島》"></div><p align="center"><em>阿潑／為什麼想踏上「原子彈落下的世界」──導讀約翰．赫西《廣島》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250729161720-4c661f26c166e7e2b807d1f434200864-w400.jpg&q=75" alt="阿潑／為什麼想踏上「原子彈落下的世界」──導讀約翰．赫西《廣島》"></div><p align="center"><em>阿潑／為什麼想踏上「原子彈落下的世界」──導讀約翰．赫西《廣島》</em></p>
 
 和那個時代的人比起來，身處當代的我們彷彿擁有全知視角，知道核爆造成多大的災難──可能就只是「知道」──但也因為數位技術發達，資訊傳播太過容易，而無法想像1940年代的媒體有多重要，特別是一個意識到問題、從而冒險尋找真相的「真正的記者」。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250204165020-7a5950857939a5ca68d0ade71db2d143-w400.jpg?w=1200&ssl=1&quality=75" alt="父親是中共軍人，我是紐時記者：兩個世代在新疆的探尋足跡"></div><p align="center"><em>父親是中共軍人，我是紐時記者：兩個世代在新疆的探尋足跡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250204165020-7a5950857939a5ca68d0ade71db2d143-w400.jpg&q=75" alt="父親是中共軍人，我是紐時記者：兩個世代在新疆的探尋足跡"></div><p align="center"><em>父親是中共軍人，我是紐時記者：兩個世代在新疆的探尋足跡</em></p>
 
 父親和最初駐紮在這裡的漢族士兵就像是現代版的清朝駐軍。每一位在首都治理天下的征服者都必須在邊疆建立統治正當性。數十年後，到了21世紀，共產黨仍然在新疆的統治正當性上掙扎。在這趟旅程中，我注意到最明顯的是警察持續不斷的監控。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20160815140047-532d95fc5a13856b1a8d6768bb527fce-mobile.jpg?w=1200&ssl=1&quality=75" alt="斯雷布尼查──重返二戰後歐洲最大規模種族滅絕現場_cover_(攝影/張子午)"></div><p align="center"><em>斯雷布尼查──重返二戰後歐洲最大規模種族滅絕現場_cover_(攝影/張子午)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20160815140047-532d95fc5a13856b1a8d6768bb527fce-mobile.jpg&q=75" alt="斯雷布尼查──重返二戰後歐洲最大規模種族滅絕現場_cover_(攝影/張子午)"></div><p align="center"><em>斯雷布尼查──重返二戰後歐洲最大規模種族滅絕現場_cover_(攝影/張子午)</em></p>
 
 1995年發生在波士尼亞東部小鎮的「斯雷布尼查大屠殺」，8,000名穆斯林男子被塞爾維亞軍隊殺害，成為強調人權的西方世界永恆的汙點。
 
@@ -2344,29 +2344,29 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 有時候，公所也會特別跟我們說，這位往生者雖然沒有親屬認領，但有朋友很想送他最後一程，能不能通知他？我們一定會通知。只要有人願意來，一方面讓亡者得到安慰，另一方面，也讓活著的朋友不會留下遺憾。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260909163902-7762dda657ff257cd4aba00448975e64-desktop.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260909163902-7762dda657ff257cd4aba00448975e64-desktop.png&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260914193637-44315304b996badf037906a315cdb2ad-w400.jpg?w=1200&ssl=1&quality=75" alt="消失以前：家人變少、關係變遠的「無緣時代」來臨，人生歸途終究孤獨？"></div><p align="center"><em>消失以前：家人變少、關係變遠的「無緣時代」來臨，人生歸途終究孤獨？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260914193637-44315304b996badf037906a315cdb2ad-w400.jpg&q=75" alt="消失以前：家人變少、關係變遠的「無緣時代」來臨，人生歸途終究孤獨？"></div><p align="center"><em>消失以前：家人變少、關係變遠的「無緣時代」來臨，人生歸途終究孤獨？</em></p>
 
 在孤獨死案件及政府的「有名無主」死亡公告裡，我們看見愈來愈多「無人知曉的死亡」。曾經大眾所熟悉、以家庭為核心的支持網絡，正在弱化。那些過去由家人承擔的照顧、陪伴與人生最後的安排，未來又會由誰承接？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260914110740-93bb219801183e6b73a8e03ec99176b9-w400.jpg?w=1200&ssl=1&quality=75" alt="消失以後：當制度仍以血緣優先，5年3千位「有名無主」者留下的死亡圖譜"></div><p align="center"><em>消失以後：當制度仍以血緣優先，5年3千位「有名無主」者留下的死亡圖譜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260914110740-93bb219801183e6b73a8e03ec99176b9-w400.jpg&q=75" alt="消失以後：當制度仍以血緣優先，5年3千位「有名無主」者留下的死亡圖譜"></div><p align="center"><em>消失以後：當制度仍以血緣優先，5年3千位「有名無主」者留下的死亡圖譜</em></p>
 
 台灣5年有近3,000名已知身分卻無親屬認領的死者。里長、基層公務員說，在目前以血緣優先的法律制度下，亡者即便有朋友、鄰居、同事惦記並想送別最後一程，難上加難；他們遺留下的遺物、遺產，處置起來也充滿矛盾與困難。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260915141541-c776d740245fe96f7f7230819d7830cf-w400.jpg?w=1200&ssl=1&quality=75" alt="他們從何時開始慢慢「消失」？一名女兒與友人看見的「孤立」與「無緣」"></div><p align="center"><em>他們從何時開始慢慢「消失」？一名女兒與友人看見的「孤立」與「無緣」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260915141541-c776d740245fe96f7f7230819d7830cf-w400.jpg&q=75" alt="他們從何時開始慢慢「消失」？一名女兒與友人看見的「孤立」與「無緣」"></div><p align="center"><em>他們從何時開始慢慢「消失」？一名女兒與友人看見的「孤立」與「無緣」</em></p>
 
 一個人不是到了獨自死亡那一刻，才突然變得孤立。離家、失聯、失去住處，在疾病與貧窮中接連受挫，都可能讓他與親友的距離愈來愈遠。我們試著從遺族與友人的視角了解：兩個獨居猝逝的人，生前遇上哪些維繫關係的難？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260914155615-c31478f5b687d5bf4ba9e4d58eecd1c9-w400.jpg?w=1200&ssl=1&quality=75" alt="高齡海嘯第一排：卸下照顧重擔後，他們如何預習自己的老？專訪郭強生、鄭秋豫"></div><p align="center"><em>高齡海嘯第一排：卸下照顧重擔後，他們如何預習自己的老？專訪郭強生、鄭秋豫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260914155615-c31478f5b687d5bf4ba9e4d58eecd1c9-w400.jpg&q=75" alt="高齡海嘯第一排：卸下照顧重擔後，他們如何預習自己的老？專訪郭強生、鄭秋豫"></div><p align="center"><em>高齡海嘯第一排：卸下照顧重擔後，他們如何預習自己的老？專訪郭強生、鄭秋豫</em></p>
 
 人生壯年大把時間，他們傾盡全力照顧父母、子女；等到自己也走入六、七旬，身旁卻不一定有人能照顧自己。62歲的作家郭強生、76歲的語言學者鄭秋豫，從高齡「海嘯第一排」回頭向尚未走到這一步的人們「通風報信」。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260915145505-17c6b0d07a2a24ff11432196c028c7a0-w400.jpg?w=1200&ssl=1&quality=75" alt="敲開孤立的家門：台北、新北、嘉義3個社區，如何嘗試重新連結高齡鄰里？"></div><p align="center"><em>敲開孤立的家門：台北、新北、嘉義3個社區，如何嘗試重新連結高齡鄰里？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260915145505-17c6b0d07a2a24ff11432196c028c7a0-w400.jpg&q=75" alt="敲開孤立的家門：台北、新北、嘉義3個社區，如何嘗試重新連結高齡鄰里？"></div><p align="center"><em>敲開孤立的家門：台北、新北、嘉義3個社區，如何嘗試重新連結高齡鄰里？</em></p>
 
 超高齡與獨居人口的激增，是台灣社區裡的普遍情況。當孤獨生活已逐漸成為常態，但如何不讓孤獨變成孤立？當政府的名冊找不到所有需要幫助的孤立者，地方社區又如何找到他們、敲開他們的家門？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20260915161412-717d7c33d076ceb0e67d7c1076ab80aa-w400.jpg?w=1200&ssl=1&quality=75" alt="給「獨活者」的養老準備7問：如何立遺囑？我的遺物、遺產會怎麼處理？"></div><p align="center"><em>給「獨活者」的養老準備7問：如何立遺囑？我的遺物、遺產會怎麼處理？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260915161412-717d7c33d076ceb0e67d7c1076ab80aa-w400.jpg&q=75" alt="給「獨活者」的養老準備7問：如何立遺囑？我的遺物、遺產會怎麼處理？"></div><p align="center"><em>給「獨活者」的養老準備7問：如何立遺囑？我的遺物、遺產會怎麼處理？</em></p>
 
 不只是高齡者，現在有許多年輕人也以獨居、單身、不生育且沒有朋友的方式生活。無論你已是獨活者，或預期未來可能一個人老去，走向終點前可能都得面對緊急救援、醫療決定，以及最後的身後事；這些事，可以提早做好哪些準備？
 
@@ -2408,7 +2408,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 你家附近都投誰？《報導者》盤點中選會數據，為讀者呈現2026選舉各政黨版圖位移的結果，以及備受矚目的台北、新北和台中各行政區、村里投票意向。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261129165659-5d257f819a0189007b190b0c91c3562b-mobile.png?w=1200&ssl=1&quality=75" alt="18張圖表，帶你看2026九合一大選關鍵結果"></div><p align="center"><em>18張圖表，帶你看2026九合一大選關鍵結果</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-mobile.png&q=75" alt="18張圖表，帶你看2026九合一大選關鍵結果"></div><p align="center"><em>18張圖表，帶你看2026九合一大選關鍵結果</em></p>
 
 2026九合一選舉落幕，選前全國矚目的「洋流」雖讓民進黨士氣高昂，但最後國民黨仍穩住情勢，在22席縣市長中獲得11席、民進黨獲得10席、無黨籍1席。國民黨除了驚險守住雙北市，比上屆大選還增加了澎湖縣；民進黨則從上屆的5席大幅增至10席，新增台中市、彰化縣、新竹縣、雲林縣、嘉義市、宜蘭縣，尤其是台中市由藍轉綠後，六都藍綠各拿3席平分秋色。台中市何欣純擊敗立法院副院長江啟臣，讓現任市長盧秀燕無法順利交棒，也撼動2028總統選舉大局。
 
@@ -2508,27 +2508,27 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 ★延伸閱讀： 〈8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投〉
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg?w=1200&ssl=1&quality=75" alt="小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題"></div><p align="center"><em>小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75" alt="小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題"></div><p align="center"><em>小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題</em></p>
 
 日本學者小笠原欣幸認為，蔣萬安陣營充分認知，拉到多少民眾黨的票將是連任關鍵，從結果來看也驗證民眾黨仍有一定支持度。「但這也是國民黨的矛盾與困境」，未來藍白合的影響力是否維持、在其他縣市是否也加分，是國民黨必須思考的問題。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg?w=1200&ssl=1&quality=75" alt="卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數首次超越藍營值得觀察"></div><p align="center"><em>卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數首次超越藍營值得觀察</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75" alt="卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數首次超越藍營值得觀察"></div><p align="center"><em>卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數首次超越藍營值得觀察</em></p>
 
 本次台北市長選戰中最後階段的「藍白合」，對於市長、市議員席次的影響是什麼？上屆黃珊珊票源分流到哪能辨識嗎？《報導者》訪問長期研究政治社會學與台灣選舉的政治大學創新國際學院助理教授卞中佩，試圖從數據分析。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg?w=1200&ssl=1&quality=75" alt="王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲"></div><p align="center"><em>王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75" alt="王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲"></div><p align="center"><em>王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲</em></p>
 
 成大政治系教授王奕婷觀察，洋流吸引的是傾向進步價值的選民，國民黨在選戰中打毒品、光電議題是訴求保守的選民，而台北市不僅藍營基本盤穩固、又是較高齡化的都市，從結果來看，保守價值勝過進步訴求。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg?w=1200&ssl=1&quality=75" alt="張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳"></div><p align="center"><em>張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75" alt="張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳"></div><p align="center"><em>張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳</em></p>
 
 台大政治系教授張登及分析，民進黨全國整體得票數提升，雙北雖沒有成功翻轉，但「洋流」確實有外溢到其他縣市，綠營小勝；國民黨最後只能算是勉強過關；民眾黨全國議員席次大有斬獲，成功穩住腳步，避免泡沫化。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg?w=1200&ssl=1&quality=75" alt="野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央"></div><p align="center"><em>野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75" alt="野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央"></div><p align="center"><em>野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央</em></p>
 
 一方面「推」的文化已經進入政治，「洋流」為民進黨注入新能量，使年輕人重新把政治參與當成可以投入、分享甚至享受的事情；實際結果卻又反映基本盤的穩固和參政經歷的多元仍是不可忽視的關鍵⋯⋯
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg?w=1200&ssl=1&quality=75" alt="【總論篇】檢視六都市長候選人政見"></div><p align="center"><em>【總論篇】檢視六都市長候選人政見</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75" alt="【總論篇】檢視六都市長候選人政見"></div><p align="center"><em>【總論篇】檢視六都市長候選人政見</em></p>
 
 面對候選人洋洋灑灑的各類政見，究竟要如何全面了解並評比？我們請12位六都市長主要候選人，填寫生養住育、社會安全網、交通安全與綠運輸、都市韌性與產業政策四大面向，再由專業團體檢視與解讀。
 
@@ -2572,7 +2572,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261006155957-dab79c983f8438f3d0789642bcb57e75-mobile.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006155957-dab79c983f8438f3d0789642bcb57e75-mobile.jpg&q=75"></div>
 
 你家的小孩平常怎麼上下學？家長放心讓小孩自己走路上學嗎？近幾年台灣努力改善交通安全，試圖擺脫行人地獄稱號，但國小、國中和高中學生的交通傷亡事故仍逐年上升。政府花上百億元改善通學廊道《報導者》亦推出 數篇報導 ，從數據面和法規面檢討通學區對學童保護的不足之處。
 
@@ -2596,27 +2596,27 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 礙於瀏覽器與行動裝置顯示限制，〈通學路上〉遊戲會自動根據效能顯示約100～1,800萬組降解析度後的高斯點，部分街道與場景細節可能有所缺失。《報導者》盡可能還原現場通學狀況與障礙物，然場景僅捕捉清晨現況，且模型訓練過程中經重建與後製處理，僅作為通學體驗現況參考。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261006204517-0b080f668021e4deef890fd7c7b53b26-w400.png?w=1200&ssl=1&quality=75" alt="你的孩子上學安全嗎？"></div><p align="center"><em>你的孩子上學安全嗎？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006204517-0b080f668021e4deef890fd7c7b53b26-w400.png&q=75" alt="你的孩子上學安全嗎？"></div><p align="center"><em>你的孩子上學安全嗎？</em></p>
 
 《報導者》以民團檢核的基礎安全項目，擴大分析至全台3,396筆國中小學校地周邊行路環境，發現在建議通學區範圍內，近7成道路兩側都沒有人行道，速限在30公里以下學校也僅5成多；即使設有人行道，也常因寬度不足或障礙物阻擋，無法讓學童安全通行。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261006204046-e9645ec4d27844654848aa9cd95bb886-w400.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006204046-e9645ec4d27844654848aa9cd95bb886-w400.png&q=75"></div>
 
 台北市外的學校，校園一周20公尺範圍內竟有超過65％的道路不是沒有人行道、就是人行道未符合寬度規定；行道樹、變電箱、停車格內的汽機車，這些在學童過馬路時容易擋住視線影響視距的障礙物，雙北的中小學附近路口有3成都被障礙物阻擋。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261006155854-635fecb758f113b17e8ac6d6d0a2f513-w400.jpg?w=1200&ssl=1&quality=75" alt="無法安心行走的通學區：交通安全如何跨出圍牆、連結社區和居民？"></div><p align="center"><em>無法安心行走的通學區：交通安全如何跨出圍牆、連結社區和居民？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006155854-635fecb758f113b17e8ac6d6d0a2f513-w400.jpg&q=75" alt="無法安心行走的通學區：交通安全如何跨出圍牆、連結社區和居民？"></div><p align="center"><em>無法安心行走的通學區：交通安全如何跨出圍牆、連結社區和居民？</em></p>
 
 趕工壓力、居民或里長反對、學校人員不懂交通專業怎麼提案⋯⋯要增加人行道、改變道路或號誌規劃，做出真正安全的通學區有多難？日韓都因重大學童車禍開啟通學區的改革，台灣社會要如何不再固步自封？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20250523122744-2083726c5ce349b60913f8b5b4fc7a76-w400.jpg?w=1200&ssl=1&quality=75" alt="三峽重大車禍後"></div><p align="center"><em>三峽重大車禍後</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250523122744-2083726c5ce349b60913f8b5b4fc7a76-w400.jpg&q=75" alt="三峽重大車禍後"></div><p align="center"><em>三峽重大車禍後</em></p>
 
 三峽車禍讓社會輿論沸騰，但需要評估回訓的高風險駕駛只有高齡者嗎？還有哪些改革也很重要？台灣的駕照監理制度到底有哪些最關鍵的問題？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230104003957-a0c7c84e556b4fcf16b19839a2177ec2-w400.jpg?w=1200&ssl=1&quality=75" alt="行人地獄"></div><p align="center"><em>行人地獄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230104003957-a0c7c84e556b4fcf16b19839a2177ec2-w400.jpg&q=75" alt="行人地獄"></div><p align="center"><em>行人地獄</em></p>
 
 台灣的行人交通安全問題經國際媒體披露，以及如台中母子過馬路死亡等嚴重事故一再發生，從地方到中央，政府不得不正視，許多關注交通安全的民間團體提出，規劃合理明確的行人動線，改造馬路設計才是提升行人安全的關鍵。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg?w=1200&ssl=1&quality=75" alt="馬路醫生"></div><p align="center"><em>馬路醫生</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg&q=75" alt="馬路醫生"></div><p align="center"><em>馬路醫生</em></p>
 
 25歲的劉冠頡、35歲的莊哲維，兩人因「畫馬路」的狂熱而在網路社群認識。他們除了親身推動馬路改造，也正著手於一本「完全道路設計」，希望成為台灣所有道路設計的規範藍圖。
 
@@ -2672,7 +2672,7 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 與時俱進的應用性轉化，可謂義戰論的核心傳統。 華瑟（Michael Walzer） 的義戰論亦是如此，而理解這一轉化的關鍵，就在萬民法逐漸演化為現代國際法的過程。按照主流國際關係課本的歷史敘事，1648年結束30年戰爭的 《西伐利亞和約》（Peace of Westphalia） ，向來被視為現代主權國家體系形成的起點。早在1555年的 《奧格斯堡和約》（Peace of Augsburg） 中，「教隨君定」（cuius regio, eius religio）便已成為處理宗教歧見所造成的政治衝突之方案，讓各領地自行選擇教派；《西伐利亞和約》則進一步重整了神聖羅馬帝國內部政治與宗教權威的關係，後來也逐漸成為領土內政治權威與外部不干涉原則的象徵性起點。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20261201113601-32bf747a95684aed3c2dbf3b9c8cd034-desktop.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261201113601-32bf747a95684aed3c2dbf3b9c8cd034-desktop.png&q=75"></div>
 
 國際關係教科書向來將這套安排理解為一種以「宗教寬容」為名義的「暫定協議」（modus vivendi，原意為「活命之道」），也經常以羅馬民法中的財產權概念說明近代領土主權逐漸形成的排他性。正如財產所有人原則上有權排除他人介入其所有物，領土政治權威也逐漸被理解為在一定疆界之內享有排他的統治權。土地、統治權與君主之間原本緊密交纏的關係，因而提供了一種理解近代領土主權的重要法律類比；國家之間的互不干涉，也逐漸被理解為彼此尊重各自在領土範圍內的政治權威。
 
@@ -2732,23 +2732,23 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 華瑟在書中援引大量歷史事件，以及決策者、軍官、士兵和受害者的親身陳述，證明：人們即使在戰爭中違反道德規範，也往往必須提出理由、辯解或藉口；而遲疑、罪惡感、懊悔乃至事後的重新評價，更反過來顯示那些規範並未因戰爭爆發而消失。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20240820152223-6e2058776eb6633c0eb3eb35c3089447-w400.jpg?w=1200&ssl=1&quality=75" alt="葉浩／調整二戰敘事下歐亞時差的巨著──導讀《二戰》"></div><p align="center"><em>葉浩／調整二戰敘事下歐亞時差的巨著──導讀《二戰》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240820152223-6e2058776eb6633c0eb3eb35c3089447-w400.jpg&q=75" alt="葉浩／調整二戰敘事下歐亞時差的巨著──導讀《二戰》"></div><p align="center"><em>葉浩／調整二戰敘事下歐亞時差的巨著──導讀《二戰》</em></p>
 
 本書將東亞人民的實際經驗與集體記憶納入更廣大的敘述中，一方面讓日德義成為第二次「世界」大戰的共同主角，另方面則藉此呈現交戰雙方在軍事、經濟、戰略及道德層面上的考量、計算與失算，因此整體而言並不如戰勝國之後所宣稱的那樣為自由和民主而戰。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20210830170934-fe040619b37741c0240c0019b6960170-w400.jpg?w=1200&ssl=1&quality=75" alt="陳昭如／這裡人人皆平等──戰爭下的美國「集中營」"></div><p align="center"><em>陳昭如／這裡人人皆平等──戰爭下的美國「集中營」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210830170934-fe040619b37741c0240c0019b6960170-w400.jpg&q=75" alt="陳昭如／這裡人人皆平等──戰爭下的美國「集中營」"></div><p align="center"><em>陳昭如／這裡人人皆平等──戰爭下的美國「集中營」</em></p>
 
 珍珠港事變後，美國裡超過11萬名日裔被視為國家之敵，被送到各地拘留營。移民第二代的是松豐三郎（Fred Korematsu）起身反抗，以他為名的判決，終成美國法律史上記錄種族壓迫的重要一頁。類似日裔移民的故事，由大塚茱麗（Julie Otsuka）寫為小說《天皇蒙塵》。
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20231025152938-5be01baf3f8b3ea9c00954e69219d415-w400.jpg?w=1200&ssl=1&quality=75" alt="沖繩戰役中最不忍直視的一頁：萬名「戰歿」的孩子們"></div><p align="center"><em>沖繩戰役中最不忍直視的一頁：萬名「戰歿」的孩子們</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20231025152938-5be01baf3f8b3ea9c00954e69219d415-w400.jpg&q=75" alt="沖繩戰役中最不忍直視的一頁：萬名「戰歿」的孩子們"></div><p align="center"><em>沖繩戰役中最不忍直視的一頁：萬名「戰歿」的孩子們</em></p>
 
 沖繩為紀念戰後50週年建立「和平之礎」，銘刻所有沖繩戰中死亡的人名，不因國籍、人種有別，也不區分敵我，旨在向世界傳達戰爭的悲慘和無意義。然而，究竟有多少孩子被捲入沖繩戰，在戰場上活下來或喪命？
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20221109145244-6edefdf47ea410f9a25902dfb7ca0b39-w400.jpg?w=1200&ssl=1&quality=75" alt="歷史學家對大屠殺的靈魂拷問：普通人一對一殺戮普通人，如何可能？"></div><p align="center"><em>歷史學家對大屠殺的靈魂拷問：普通人一對一殺戮普通人，如何可能？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20221109145244-6edefdf47ea410f9a25902dfb7ca0b39-w400.jpg&q=75" alt="歷史學家對大屠殺的靈魂拷問：普通人一對一殺戮普通人，如何可能？"></div><p align="center"><em>歷史學家對大屠殺的靈魂拷問：普通人一對一殺戮普通人，如何可能？</em></p>
 
 大屠殺令人心驚，是因為讓一位位普通人變成劊子手的因素與情境，未必那麼罕見。以《普通人》書中研究的第101後備警察營來說，執行納粹命令的第一線劊子手，就是普通的中年男子們⋯⋯
 
-<div align="center"><img src="https://i3.wp.com/www.twreporter.org/images/20230331204702-7df3e10a26e6fe8f13314d3180405fc3-w400.JPG?w=1200&ssl=1&quality=75" alt="葉浩／從英國到世界，立憲為何成為潮流？《槍炮、船艦與筆墨》裡的另類憲法史觀"></div><p align="center"><em>葉浩／從英國到世界，立憲為何成為潮流？《槍炮、船艦與筆墨》裡的另類憲法史觀</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230331204702-7df3e10a26e6fe8f13314d3180405fc3-w400.JPG&q=75" alt="葉浩／從英國到世界，立憲為何成為潮流？《槍炮、船艦與筆墨》裡的另類憲法史觀"></div><p align="center"><em>葉浩／從英國到世界，立憲為何成為潮流？《槍炮、船艦與筆墨》裡的另類憲法史觀</em></p>
 
 18世紀前，全世界沒有一個國家擁有憲法，為何今日成為現代文明與普世價值不可或缺的一部分？葉浩導讀《槍炮、船艦與筆墨》，從哲學思想辯證到遍地開花的社會實踐，思考憲法為何成為潮流？以及落地生根適用的根本要件。
 

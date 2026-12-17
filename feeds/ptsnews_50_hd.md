@@ -1,10 +1,34 @@
+### 國民年金、老農津貼調增估318萬人受惠 發放日期追溯至今年7月
+
+*2026-12-17 15:16｜更新：2026-12-17 15:16｜洪詩宸*
+
+行政院今（17）日表示，為合理反映物價與生活成本變動，調增老農津貼、國民年金及6項社福津貼金額，其中老農津貼增加為每月1萬元、弱勢兒少的社福補貼也增至每月至少5000元起，並追溯至今（2026）年7月1日實施。調增金額預計於12月28日至31日匯入原領款帳戶，民眾無須另外申請，估計全台將有318萬人受惠。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305198%2Fconversions%2Fsj8cbXV965fddgvo0p0VO93zz79Vi4ayxu6UhkrV-cover_lg.webp&q=75" alt="行政院宣布調增老農津貼、國民年金及6項社福津貼金額。（圖／YT@行政院開麥啦-2）"></div><p align="center"><em>行政院宣布調增老農津貼、國民年金及6項社福津貼金額。（圖／YT@行政院開麥啦-2）</em></p>
+
+行政院17日宣布，調增老農津貼、國民年金，以及身心障礙者生活補助、中低收入老人生活津貼、弱勢兒童及少年生活扶助、低收入戶家庭生活補助、低收入戶兒童生活補助與低收入戶就學生活補助等6項社福津貼金額，以反映物價與生活成本變動，並強化弱勢族群與老農經濟保障。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305199%2Fconversions%2F01MA1DR1TYWAZWFYBBTJRT7SQK-webp.webp&q=75" alt="社福津貼調增金額。（圖／衛福部）"></div><p align="center"><em>社福津貼調增金額。（圖／衛福部）</em></p>
+
+在國民年金方面，包含老年、遺屬年金及原住民給付基本保障，均由每月4049元提高至5000元，身心障礙年金基本保障則由每月5437元提高至6715元，合計約176萬人受惠；老農津貼則由每月8110元提高提高至1萬元，估計約有53萬人受惠。
+
+至於6項社福津貼金額調整，衛生福利部社會救助及社工司司長楊雅嵐說明，6項津貼全面調增23.5%，為歷年來最大調幅，估計約有89萬人受惠；此外為加強兒少扶助，包含低收入戶兒童生活補助、弱勢兒童及少年生活扶助等相關補貼，將再提高至每人每月至少5000元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305200%2Fconversions%2F01MA1DR222KP8Y29XCM44FG39T-webp.webp&q=75" alt="社福津貼補發入帳時程。（圖／衛福部）"></div><p align="center"><em>社福津貼補發入帳時程。（圖／衛福部）</em></p>
+
+楊雅嵐補充，相關規定會追溯至今年7月1日實施，其中國民年金7至10月的調增金額，預計於12月28日至31日入帳至民眾原領款帳戶；11月與12月的國民年金給付，則分別預計於今年12月31日、明（2027）年1月29日前發放；老農津貼7至11月的調增金額，則預計於12月28日至30日入帳，12月津貼預計明年1月20日發放。
+
+此外，衛福部今年1月至明年1月期間辦理的「關懷弱勢民眾加發生活補助」，民眾已領取的加發生活補助，也將納入本次調增金額計算，今年7月至12月期間應補發的差額，預計會於12月28日至31日直接匯入民眾原領款帳戶。
+
+
+---
 ### 英國BBC費用擬改全民繳納 2028年起每戶收6300元年費
 
 *2026-12-17 14:11｜更新：2026-12-17 14:11｜謝承恩*
 
 英國政府16日宣布實施新的公共媒體改方案，將現行BBC的電視執照費制度，從使用者付費改為「全民繳納」，預計每戶每年收取150英鎊（約新台幣6300元），較現行180英鎊年費調降30英鎊，是BBC電視執照費制度實施以來首度調降，新制預計2028年1月1日起正式生效。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305187/conversions/CgszTDPmGblVd561Cq01HkMT5TD0here21mLsMB5-cover_lg.webp?w=1200&ssl=1&quality=75" alt="英國BBC電視執照費從使用者付費，改為全民繳納，年費從180英鎊調降至150英鎊。（圖／美聯社）"></div><p align="center"><em>英國BBC電視執照費從使用者付費，改為全民繳納，年費從180英鎊調降至150英鎊。（圖／美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305187%2Fconversions%2FCgszTDPmGblVd561Cq01HkMT5TD0here21mLsMB5-cover_lg.webp&q=75" alt="英國BBC電視執照費從使用者付費，改為全民繳納，年費從180英鎊調降至150英鎊。（圖／美聯社）"></div><p align="center"><em>英國BBC電視執照費從使用者付費，改為全民繳納，年費從180英鎊調降至150英鎊。（圖／美聯社）</em></p>
 
 英國政府16日提出新的 公共媒體改革方案 ，將英國廣播公司（BBC）的電視執照改為「全國媒體執照」（National Media Licence），並將年費從180英鎊調降至150英鎊，相當於每月12.5英鎊（約新台幣528元），是BBC首度調降電視執照費，但實施對象擴及全民，不論是否使用BBC服務都需要繳費，新政策預計在2028年1月1日起正式生效。
 
@@ -24,13 +48,13 @@
 
 美國加州警方於當地時間16日公布偵破一起貨車竊盜案，並追回價值逾2億美元的輝達晶片，同時逮捕2名涉案嫌犯。美國ABC News報導指出，近期載送高價值科技設備的貨車竊盜案越加頻繁，由於涉及國家安全，FBI已介入展開調查。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305166/conversions/QwHGfwIONk1DZSJwWa5KoKoJIEAwT73pKjm9ncVB-cover_lg.webp?w=1200&ssl=1&quality=75" alt="美國加州警方追回遭竊裝載輝達晶片的貨車，估計價值約2億美元。（圖／資料照）"></div><p align="center"><em>美國加州警方追回遭竊裝載輝達晶片的貨車，估計價值約2億美元。（圖／資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305166%2Fconversions%2FQwHGfwIONk1DZSJwWa5KoKoJIEAwT73pKjm9ncVB-cover_lg.webp&q=75" alt="美國加州警方追回遭竊裝載輝達晶片的貨車，估計價值約2億美元。（圖／資料照）"></div><p align="center"><em>美國加州警方追回遭竊裝載輝達晶片的貨車，估計價值約2億美元。（圖／資料照）</em></p>
 
 美國加州豐塔納警方16日宣布，偵破一起貨車（tractor-trailer）竊盜案，並追回遭竊的輝達晶片，總價值估計逾2億美元（約台幣66億元），同時逮捕2名涉嫌重大的男子。
 
 警方表示， 整起事件可能涉及精密策畫犯罪集團， 正在追查是否還有其他共犯。美國廣播公司新聞網ABC News則報導， 輝達已取回這批失竊的晶片 。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305167/conversions/01MA1645Q95MQEZFTQMCG12XXM-webp.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305167%2Fconversions%2F01MA1645Q95MQEZFTQMCG12XXM-webp.webp&q=75"></div>
 
 根據警方公布資訊，這起發生於加州南部的竊案，該輛裝載輝達晶片的貨車是在卡車停車場（truck yard）遭竊，安大略市警察局（Ontario Police Department）的巡邏警員在高速公路上發現該遭竊車輛後，成功追回貨車及車上的輝達晶片等貨物，並逮捕當時駕車的25歲嫌犯。
 
@@ -380,7 +404,7 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 
 美國民主黨籍參議員華倫（Elizabeth Warren）日前致函商務部，要求提供自2025年元旦以來對台灣、南韓等10國出口先進AI晶片的所有資訊，以釐清是否有高階晶片規避出口管制並流入中國軍方。華倫表示，是由於近期輝達晶片疑似遭走私流入中國，因此國會正在對美國出口管制執法情形進行調查。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305163/conversions/TEy5dNU0WvYtlemPmv0tCGLtLHmiG9iCyhBPmg85-cover_lg.webp?w=1200&ssl=1&quality=75" alt="美國民主黨籍參議員華倫擬調查輝達H200等先進AI晶片的流向。（圖／NVIDIA）"></div><p align="center"><em>美國民主黨籍參議員華倫擬調查輝達H200等先進AI晶片的流向。（圖／NVIDIA）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305163%2Fconversions%2FTEy5dNU0WvYtlemPmv0tCGLtLHmiG9iCyhBPmg85-cover_lg.webp&q=75" alt="美國民主黨籍參議員華倫擬調查輝達H200等先進AI晶片的流向。（圖／NVIDIA）"></div><p align="center"><em>美國民主黨籍參議員華倫擬調查輝達H200等先進AI晶片的流向。（圖／NVIDIA）</em></p>
 
 美國民主黨籍參議員華倫（Elizabeth Warren），同時也是參議院銀行、住房和城市事務委員會成員，10日致函商務部長盧特尼克（HowardLutnick）與工業與安全事務次長凱斯勒（Jeffrey Kessler）， 要求商務部提供先進AI晶片出口的許可資訊 ，信件內容於14日對外公開。
 
@@ -456,7 +480,7 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 
 中信金斥310億元併購安泰銀 「同股不同價」交易模式創首例
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305160/conversions/w8uzy1bfofnBVqMiSsMruS23wCPvjKF4ts0dx07T-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305160%2Fconversions%2Fw8uzy1bfofnBVqMiSsMruS23wCPvjKF4ts0dx07T-cover_lg.webp&q=75"></div>
 
 金融圈再傳出重大併購案，中信金宣布，以310億元取得安泰銀行100%股權，寫下國內金融業首例「同股不同價」的交易模式。兩家銀行合併後，總資產規模將突破8.1兆，躍升國銀第一，全台分行數更將擴增到210家，位居第2。
 
@@ -1143,17 +1167,3 @@ GEODNET ผู้ให้บริการระบุตำแหน่งค
 ==ไช่หมิงเยี่ยน ผอ. สำนักงานความมั่นคงแห่งชาติไต้หวัน (NSB)== เป็นไปได้ว่าจีนอาจใช้จุดนี้ ผูกมิตรกับกำลังพลของเรา หรือยื่นผลประโยชน์ล่อใจ เพื่อแลกกับข้อมูลข่าวกรองทางทหาร
 
 ทั้งนี้ เพื่อรับมือกับการแทรกแซงการเลือกตั้งของจีน สำนักงานความมั่นคงแห่งชาติไต้หวัน ยังใช้ AI ค้นหาและติดตามบัญชีต้องสงสัย พร้อมจัดตั้งกลไกตรวจสอบแล้ว
-
-
----
-### ประชุมไทเป-เซี่ยงไฮ้ฟอรัม กองทัพจีนยังคงก่อกวน
-
-*2026-12-16 18:23｜มณฑิรา ไชยวุฒิ*
-
-การประชุมไทเป-เซี่ยงไฮ้ฟอรัมเปิดฉากแล้ววันนี้ โดยมีรองผู้ว่าการนครเซี่ยงไฮ้ นำคณะผู้แทนราว 100 คนเดินทางเข้าร่วม ซึ่งระหว่างการแลกเปลี่ยนของทั้งสองฝ่าย บริเวณช่องแคบไตหวันก็ยังพบการก่อกวนจากกองทัพจีนต่อเนื่อง นายเจี่ยงว่านอัน ผู้ว่าการกรุงไทเป จึงเรียกร้องให้ลดการก่อกวน และเจรจาอย่างสันติเพื่อประโยชน์ร่วมกัน
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305109%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-เปิดฉากแล้ววันนี้ (16 ธ.ค.) สำหรับการประชุมไทเป-เซี่ยงไฮ้ฟอรัม โดยมีศิลปินหญิงเถาจิงอิ๋ง (陶晶瑩) รับหน้าที่พิธีกร ซึ่งเป็นการออกนอกกรอบเนียมปฏิบัติเดิม ที่มักจะให้เจ้าหน้าที่รัฐ นักวิชาการ หรือบุคคลในแวดวงธุรกิจเป็นผู้ดำเนินรายการ
-
-กรุงไทเปและนครเซี่ยงไฮ้ได้ร่วมลงนาม MOU ด้านอุตสาหกรรมแฟชั่นและการแลกเปลี่ยนด้านคมนาคม โดยมีนายเจี่ยงว่านอัน (蔣萬安) ผู้ว่าการกรุงไทเป ร่วมเป็นสักขีพยาน อย่างไรก็ตาม ท่ามกลางบรรยากาศการแลกเปลี่ยนระหว่างสองเมือง บริเวณช่องแคบไต้หวันก็ยังพบการก่อกวนจากเครื่องบินและเรือรบของกองทัพจีนต่อเนื่อง โดยกระทรวงกลาโหมไต้หวันเปิดเผยว่า เมื่อวันที่ 15 ธ.ค. ที่ผ่านมา ตรวจพบเครื่องบินรบจีน 2 ลำ เรือรบ 7 ลำ และเรือราชการอีก 1 ลำ ปฏิบัติการอยู่บริเวณรอบช่องแคบไต้หวัน ขณะที่นายหลูซาน (盧山) รองผู้ว่าการนครเซี่ยงไฮ้ ได้กล่าวในงานเลี้ยงต้อนรับย้ำว่า สองฝั่งช่องแคบคือครอบครัวเดียวกัน และมุ่งเน้นไปที่การแลกเปลี่ยนความร่วมมือเป็นสำคัญ

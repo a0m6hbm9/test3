@@ -50,7 +50,7 @@
 
 獵人書店就稱，雖然將迎來最後營業日，但指不需太傷感：「我哋唔會就咁遠去的⋯⋯會有復刊消息嘅，等到時ready了再同大家講！」
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55712085237_25c159c697_h.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712085237_25c159c697_h.jpg&q=75"></div>
 
 本地的獨立書店今年可謂風雨飄搖。 四間書店先後被指涉出售具煽動意圖刊物等罪 ，負責人及店員被捕，包括一拳書館、獵人書店、留下書舍及田園書屋。其中，留下書舍已經結業，田園書局亦已宣布會在租約期滿後結業。
 
@@ -66,9 +66,9 @@
 
 （獨媒報導）有網民昨日在社交網站圖文並茂，稱「食中午飯，見到個人好面善，但又講唔出口咩名」，圖中人疑為民政及青年事務局局長麥美娟。不過，麥美娟昨晚上澄清，指該兩張圖片均由AI虛構而成，並稱「其實我是不喝凍奶茶的」。
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55713136409_d4250594de_b.jpg?w=1200&ssl=1&quality=75" alt="螢幕截圖 2026-12-17 上午10.55.28"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.55.28</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713136409_d4250594de_b.jpg&q=75" alt="螢幕截圖 2026-12-17 上午10.55.28"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.55.28</em></p>
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55712939336_da1e30ca9d_b.jpg?w=1200&ssl=1&quality=75" alt="螢幕截圖 2026-12-17 上午10.56.47"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.56.47</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712939336_da1e30ca9d_b.jpg&q=75" alt="螢幕截圖 2026-12-17 上午10.56.47"></div><p align="center"><em>螢幕截圖 2026-12-17 上午10.56.47</em></p>
 
 麥美娟昨晚以「有圖有真相？」為題發文，稱今日接獲不少朋友訊息「約食飯」，更喚其不要再一個人吃午飯，兼且有圖為證。
 
@@ -88,7 +88,7 @@
 
 陳文宜
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55711474693_ef564bb29c_b.jpg?w=1200&ssl=1&quality=75" alt="無標題"></div><p align="center"><em>無標題</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711474693_ef564bb29c_b.jpg&q=75" alt="無標題"></div><p align="center"><em>無標題</em></p>
 
 調查於今年7月至11月進行，包括收回125份有效問卷（57%為受惠方、43%為資助方）、四場聚焦小組及四次深入訪談，共接觸逾170名來自慈善機構、社企、企業、基金會、家族辦公室及影響力投資平台的持份者。
 
@@ -98,7 +98,7 @@
 
 譚穎茜
 
-<div align="center"><img src="https://i3.wp.com/live.staticflickr.com/65535/55711474688_69d209a2d0_b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711474688_69d209a2d0_b.jpg&q=75"></div>
 
 至於如何說服商界投資社福項目亦可帶來回報？譚穎茜坦言，並非所有社福項目均適合採取有關建議，但銀髮經濟、SEN評估、「平安三寶」（「平安紙」、持久授權書及預設醫療指示）及退休資金配置等均具發展潛力，可透過相關項目創造收益，再將利潤用以支援弱勢社群。她認為社福界亦須轉變思維，以更多元化的方式創造收入，並透過市場力量促進資源配對。
 
