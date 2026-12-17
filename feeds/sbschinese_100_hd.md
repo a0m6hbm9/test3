@@ -1,3 +1,51 @@
+### 艾巴尼斯料明年初赴歐簽署澳歐自貿協定
+
+*2026-12-17 12:07｜Anna Henderson*
+
+總理外訪行程或與新州州選在同一個月進行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F5d%2Fc3%2F1e9e632140f99ae2e001aadcbcf9%2Fanthony-albanese-eu-trade-deal.jpg&q=75" alt="A man wearing glasses looks on with a stern face."></div><p align="center"><em>A man wearing glasses looks on with a stern face.</em></p>
+
+Albanese revealed his plans at the G20 summit in Florida. Source: AAP / Lukas Coch
+
+Published 17 December 2026 12:07 pm
+
+二十國集團峰會在邁阿密結束，總理艾巴尼斯 (Anthony Albanese) 確認，計劃明年年初前往比利時布魯塞爾，正式簽署澳洲與歐盟的自由貿易協定。
+
+SBS 新聞獲一名高級消息人士透露，當局目前考慮多個出訪日期，但明年三月的可能性最高。
+
+澳洲與歐盟的自由貿易協定已醞釀多年，終於在今年較早時達成協議，其後亦在國會上議院獲得綠黨支持，確保協定取得大多數議員支持。
+
+艾巴尼斯在邁阿密 (Miami) 表示，將很快公布出訪日期。
+
+他有信心已經取得多數支持，預料能簽署這項協定。
+
+但兩黨聯盟部份資深議員強烈批評協定中涉及的氣候變遷條款，認為將對牛肉和乳製品產業帶來重大影響。
+
+聯邦國家黨黨魁加納文 (Matt Canavan) 表示：「總理遠赴地球另一端會見歐盟主席，結果他唯一談妥的就是下一次的外訪行程。」
+
+他表示，根據協定澳洲將取消對歐洲芝士徵稅，但歐洲仍然可對行業進行農業補貼。
+
+他指出歐盟對其乳製品業提供高額補貼，當地奶農平均近三成收入來自政府，而本地奶農就要靠自己，未獲得同樣的政府補貼。
+
+全國農民聯會 (National Farmers Federation) 一直公開反對協議。
+
+聯邦貿易部長費雷爾向聯會表示，政府已為農業界爭取到能夠達成的最佳協議，業界應該停止公開反對。
+
+他希望農民支持協議，但如果無法支持政府，至少不要全面反對。
+
+費雷爾說：「不少人私下向我表示，希望利用這份協定帶來的新機遇，進入歐洲市場。你們不一定要透過這份協定出口，但請不要阻撓那些有能力及有意出口的人。」
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+
+---
 ### 澳元陷「完美風暴」 美元走強加上經濟放緩拖低匯價
 
 *2026-12-16 13:05｜Jack Revell*

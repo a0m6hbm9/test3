@@ -4,13 +4,13 @@
 
 韩联社利马12月16日电 韩国总统李在明在美国迈阿密结束二十国集团（G20）领导人峰会行程后，于16日飞抵秘鲁首都利马，开启对秘鲁的正式访问。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700310001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月16日，韩国总统李在明（左）和夫人金惠景乘专机抵达秘鲁利马。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700310001300_P4.jpg&q=75" alt="当地时间12月16日，韩国总统李在明（左）和夫人金惠景乘专机抵达秘鲁利马。 韩联社"></div>
 
 当地时间12月16日，韩国总统李在明（左）和夫人金惠景乘专机抵达秘鲁利马。 韩联社
 
 当天，李在明将与当地韩人韩侨举行座谈会。17日，李在明将与秘鲁总统藤森庆子举行秘鲁新政府成立以来的首场双边会谈。据悉，韩国综合产业集团HD现代会长郑基宣及军工企业相关人士陪同访秘，此访能否在韩国潜艇出口南美等军工领域取得成果备受关注。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700370001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月16日，韩国总统李在明（右二）和夫人金惠景（右一）乘专机抵达秘鲁利马。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700370001300_P4.jpg&q=75" alt="当地时间12月16日，韩国总统李在明（右二）和夫人金惠景（右一）乘专机抵达秘鲁利马。 韩联社"></div>
 
 当地时间12月16日，韩国总统李在明（右二）和夫人金惠景（右一）乘专机抵达秘鲁利马。 韩联社
 
@@ -30,7 +30,7 @@
 
 青瓦台有关人士表示，考虑到外长缺席韩美首脑会谈有欠妥当，李在明将报告提交期限设为16日，并于期限届满后立即批准任命。预计任雄淳将出席定于韩国时间19日在美国佛罗里达州海湖庄园举行的韩美首脑会谈。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121012960001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：12月10日，任雄淳出席国会人事听证会。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121012960001300_P4.jpg&q=75" alt="资料图片：12月10日，任雄淳出席国会人事听证会。 韩联社"></div>
 
 资料图片：12月10日，任雄淳出席国会人事听证会。 韩联社
 
@@ -54,7 +54,7 @@ lizhengyun@yna.co.kr
 
 朝鲜常驻联合国代表金星在表决前发言，批评美国和西方国家将人权问题政治化，指责美国在国际刑事法院及人权问题上奉行双重标准。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/17/ACK20261217000300881_03_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月16日，在纽约联合国总部，朝鲜常驻联合国代表金星发言。 联合国网络直播截图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217000300881_03_i_P4.jpg&q=75" alt="当地时间12月16日，在纽约联合国总部，朝鲜常驻联合国代表金星发言。 联合国网络直播截图（图片严禁转载复制）"></div>
 
 当地时间12月16日，在纽约联合国总部，朝鲜常驻联合国代表金星发言。 联合国网络直播截图（图片严禁转载复制）
 
@@ -128,7 +128,7 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 韩美安保会议是两国防长讨论战权移交、延伸威慑等国防议题的例行协商机制。两位防长今年10月底在菲律宾商定12月举行双边会谈，并就明年初举行韩美安保会议达成一致。这是该会议自1998年以来时隔28年再次跨年度举行。据分析，双方在此次会谈上着力缩小在战权移交问题上的分歧。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/17/ACK20261217000100881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月15日，在美国华盛顿的五角大楼，韩国国防部长官姜信哲（左排左二）和美国防长赫格塞思（右排右三）举行会谈。 华盛顿特派联合记者团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217000100881_01_i_P4.jpg&q=75" alt="当地时间12月15日，在美国华盛顿的五角大楼，韩国国防部长官姜信哲（左排左二）和美国防长赫格塞思（右排右三）举行会谈。 华盛顿特派联合记者团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国华盛顿的五角大楼，韩国国防部长官姜信哲（左排左二）和美国防长赫格塞思（右排右三）举行会谈。 华盛顿特派联合记者团（图片严禁转载复制）
 
@@ -142,7 +142,7 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 韩联社首尔12月17日电 韩国两大航司——大韩航空和韩亚航空17日正式完成合并程序，以“大韩航空”为名全新启航。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216004100881_02_i_P4.jpg?w=1200&ssl=1&quality=75" alt="大韩航空波音777-300ER客机 大韩航空供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216004100881_02_i_P4.jpg&q=75" alt="大韩航空波音777-300ER客机 大韩航空供图（图片严禁转载复制）"></div>
 
 大韩航空波音777-300ER客机 大韩航空供图（图片严禁转载复制）
 
@@ -154,11 +154,11 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 大韩航空表示，为从整合首日起保障飞行安全和客户服务不受影响，公司已及时获得国内外相关许可和批准，并提前推进系统整合，为顺利完成合并做好充分准备。在正式启航前，大韩航空已从韩国国土交通部获得了整合后的航司航空运营许可（AOC）的最终批准，并通过了包括美国联邦航空管理局（FAA）、欧洲航空安全局（EASA）和中国民用航空局（CAAC）在内的39个国家和地区航空主管部门的审查。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121615910001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：12月16日，在仁川国际机场第二航站楼，韩亚航空值机台前摆放着大韩航空提示条幅。根据今年5月签订的合并协议，两家航司于17日以“大韩航空”之名进行合并登记。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121615910001300_P4.jpg&q=75" alt="资料图片：12月16日，在仁川国际机场第二航站楼，韩亚航空值机台前摆放着大韩航空提示条幅。根据今年5月签订的合并协议，两家航司于17日以“大韩航空”之名进行合并登记。 韩联社"></div>
 
 资料图片：12月16日，在仁川国际机场第二航站楼，韩亚航空值机台前摆放着大韩航空提示条幅。根据今年5月签订的合并协议，两家航司于17日以“大韩航空”之名进行合并登记。 韩联社
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121514470001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：停在金浦机场的大韩航空客机 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121514470001300_P4.jpg&q=75" alt="资料图片：停在金浦机场的大韩航空客机 韩联社"></div>
 
 资料图片：停在金浦机场的大韩航空客机 韩联社
 
@@ -474,7 +474,7 @@ KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701810088100_P2.jpg&q=75" alt="金正恩视察军工企业"></div><p align="center"><em>金正恩视察军工企业</em></p>
 
 
 ---
@@ -493,8 +493,6 @@ lizhengyun@yna.co.kr
 韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
 
 
 ---
@@ -520,7 +518,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701810088100_P2.jpg&q=75" alt="金正恩视察军工企业"></div><p align="center"><em>金正恩视察军工企业</em></p>
 
 
 ---
@@ -536,8 +534,6 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701700088100_P2.jpg&q=75" alt="李在明在秘鲁与韩人韩侨座谈"></div><p align="center"><em>李在明在秘鲁与韩人韩侨座谈</em></p>
-
 简讯：李在明19日将在迈阿密与特朗普举行会谈
 
 
@@ -548,7 +544,7 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701810088100_P2.jpg&q=75" alt="金正恩视察军工企业"></div><p align="center"><em>金正恩视察军工企业</em></p>
 
 快讯：李在明19日将在迈阿密与特朗普举行会谈
 
@@ -582,8 +578,6 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
-
 
 ---
 ### 李在明在G20峰会期间会晤习近平
@@ -602,7 +596,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701810088100_P2.jpg&q=75" alt="金正恩视察军工企业"></div><p align="center"><em>金正恩视察军工企业</em></p>
 
 
 ---
@@ -626,8 +620,6 @@ lizhengyun@yna.co.kr
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
-
 
 ---
 ### 李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
@@ -644,7 +636,7 @@ zhanglili456@yna.co.kr
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701810088100_P2.jpg&q=75" alt="金正恩视察军工企业"></div><p align="center"><em>金正恩视察军工企业</em></p>
 
 李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
 
@@ -672,7 +664,7 @@ zhanglili456@yna.co.kr
 
 韩国安高官魏圣洛：将力推韩美安全磋商获进展
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701810088100_P2.jpg&q=75" alt="金正恩视察军工企业"></div><p align="center"><em>金正恩视察军工企业</em></p>
 
 韩联参议长人选：韩美移交战权条件已很成熟
 
@@ -693,8 +685,6 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121502190088100_P4.jpg&q=75" alt="当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
 
 
 ---
@@ -717,8 +707,6 @@ zhanglili456@yna.co.kr
 韩文体部长官人选：将了解旅游业界对华业务需求
 
 韩文体部长官人选：“韩流”有望进一步拓展中国市场
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
 
 
 ---
@@ -744,8 +732,6 @@ zhanglili456@yna.co.kr
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
-
 韩行安、文体两部部长人选听证报告获国会通过
 
 
@@ -768,8 +754,6 @@ zhanglili456@yna.co.kr
 
 韩美国防部门当地时间7日至8日在华盛顿举行核咨商小组第七次会议，重申实现朝鲜无核化是韩美坚定不移的共同目标。 朝鲜劳动党中央委员会总务部长金与正10日发表谈话 ，对该会议结果表示抗议，并主张朝鲜的拥核地位绝对不可侵犯。 朝鲜外务省11日发表声明 ，谴责韩美重申朝鲜无核化目标。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
-
 
 ---
 ### 金正恩就地震灾害向习近平致慰问电
@@ -787,8 +771,6 @@ zhanglili456@yna.co.kr
 资料图片：金正恩 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
 金正恩向中国和尼泊尔领导人就山洪灾害致慰问电
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
 
 
 ---
@@ -814,7 +796,7 @@ zhanglili456@yna.co.kr
 
 据朝中社5月27日报道，朝鲜导弹总局和国防科学院前一日进行了轻型多用途导弹发射系统和多管战术巡航导弹武器系统试验，国务委员会委员长金正恩到场观摩。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701810088100_P2.jpg&q=75" alt="金正恩视察军工企业"></div><p align="center"><em>金正恩视察军工企业</em></p>
 
 
 ---
@@ -836,7 +818,7 @@ zhanglili456@yna.co.kr
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701810088100_P2.jpg&q=75" alt="金正恩视察军工企业"></div><p align="center"><em>金正恩视察军工企业</em></p>
 
 
 ---
@@ -846,8 +828,6 @@ zhanglili456@yna.co.kr
 
 KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
-
 
 ---
 ### 15：30外汇汇率:1美元=1350.0韩元
@@ -855,8 +835,6 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 *2026-12-16 15:31｜中文新闻组*
 
 韩元对美元汇率报1350.0，较前一交易日下跌5.6韩元。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
 
 15：30外汇汇率:1美元=1350.0韩元
 
@@ -868,8 +846,6 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 KOSPI开盘报4883.31点，较前一交易日下跌126.73点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
-
 
 ---
 ### 股市开盘:KOSDAQ▼8.76
@@ -877,8 +853,6 @@ KOSPI开盘报4883.31点，较前一交易日下跌126.73点。
 *2026-12-16 09:01｜中文新闻组*
 
 KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
 
 
 ---
@@ -896,7 +870,7 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
 详讯：韩8月同比新增就业18.4万人 失业率2%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701700088100_P2.jpg&q=75" alt="李在明在秘鲁与韩人韩侨座谈"></div><p align="center"><em>李在明在秘鲁与韩人韩侨座谈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701810088100_P2.jpg&q=75" alt="金正恩视察军工企业"></div><p align="center"><em>金正恩视察军工企业</em></p>
 
 
 ---
@@ -906,8 +880,6 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
 KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
-
 
 ---
 ### 股市收盘:KOSPI▼121.20
@@ -916,8 +888,6 @@ KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
 
 KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
-
 
 ---
 ### 15：30外汇汇率:1美元=1344.4韩元
@@ -925,8 +895,6 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 *2026-12-15 15:30｜中文新闻组*
 
 韩元对美元汇率报1344.4，较前一交易日下跌22.1韩元。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
 
 15：30外汇汇率:1美元=1344.4韩元
 
@@ -938,8 +906,6 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
 KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701700088100_P2.jpg&q=75" alt="李在明在秘鲁与韩人韩侨座谈"></div><p align="center"><em>李在明在秘鲁与韩人韩侨座谈</em></p>
-
 
 ---
 ### 股市开盘:KOSDAQ▲1.21
@@ -947,8 +913,6 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 *2026-12-15 09:01｜中文新闻组*
 
 KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
 
 
 ---
@@ -974,8 +938,6 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 韩11月外储4492.6亿美元 创近4年7个月新高
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
-
 
 ---
 ### 中国绿地集团将助力韩国济州医疗城项目重启
@@ -1000,8 +962,6 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>
-
 
 ---
 ### 股市收盘：KOSDAQ▲26.29
@@ -1009,5 +969,3 @@ lizhengyun@yna.co.kr
 *2026-12-14 15:33｜中文新闻组*
 
 KOSDAQ收盘报734.17点，较前一交易日上升26.29点。
-
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121703780088100_P2.jpg?w=1200&ssl=1&quality=75" alt="抢购麦当劳吉伊卡哇套餐"></div><p align="center"><em>抢购麦当劳吉伊卡哇套餐</em></p>

@@ -52,7 +52,7 @@
 
 *2026-12-17 09:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/03ff0f5e19190a48d0a3bc5f06ad4a96.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F03ff0f5e19190a48d0a3bc5f06ad4a96.jpg&q=75"></div>
 
 (澳門電台消息) 在美國被捕的 1名俄羅斯記者獲釋，並隨同出席 20國集團峰會的俄羅斯外長拉夫羅夫，乘搭政府專機回國。
 
@@ -66,7 +66,7 @@
 
 *2026-12-17 08:16｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dd57ca408c0592e15048a98980642861.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdd57ca408c0592e15048a98980642861.jpg&q=75"></div>
 
 (澳門電台消息) 塞爾維亞造成 14死的軍工廠爆炸事故，內務部證實現場的明火已經撲滅，消防及救援人員仍留守現場監測，防止復燃，搜救隊亦繼續排查周邊受波及區域，確保無人身處危險。
 
@@ -90,7 +90,7 @@
 
 *2026-12-17 07:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/774ce69ed1ea7ee0c5ae0b323f4b1105.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F774ce69ed1ea7ee0c5ae0b323f4b1105.jpg&q=75"></div>
 
 (澳門電台消息) 俄羅斯與烏克蘭連續第 2天在白俄羅斯戈梅利州邊境口岸交換戰俘，雙方當地週三 (16日) 各自釋放 502人，美國總統特朗普的特使威特科夫及女婿庫什納在場監督，並與俄烏及白俄代表舉行四方會談。
 
@@ -98,7 +98,7 @@
 
 烏克蘭方面稱，共 1,002名烏方人員在今次換俘行動中返回烏克蘭，又稱烏俄已就今年底前再互換 700名戰俘達成共識。
 
-威特科夫希望戰俘行動有助俄烏建立信任。 (梁舒婷 歐婉姍)
+威特科夫希望換俘行動有助俄烏建立信任。 (梁舒婷 歐婉姍)
 
 
 ---

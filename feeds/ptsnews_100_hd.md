@@ -1,3 +1,27 @@
+### 以軍砲彈誤擊聯合國設施 釀12傷、2名維和人員死亡
+
+*2026-12-17 07:34｜更新：2026-12-17 09:15｜彭耀祖*
+
+以色列總理艾森科特上任不到1週，就面臨棘手的外交考驗。以軍16日在敘利亞南部展開軍事行動時，一枚砲彈偏離預定目標，意外擊中聯合國設在戈蘭高地緩衝區的觀察員部隊設施，造成2名尼泊爾籍維和人員死亡、還有12人受傷。以色列方面隨即發聲明致歉，並下令徹查。敘利亞外交部則是強烈譴責以軍嚴重侵犯主權、威脅區域穩定。聯合國秘書長古提瑞斯也表達哀悼，強調維和人員不該成為戰火下的犧牲品。
+
+軍用直升機降落在以色列北部，海法市的蘭巴姆醫院外，以軍士兵與醫護人員推著擔架，緊急將受傷的聯合國維和人員送進急診室搶救。
+
+以色列國防軍16日證實，在敘利亞南部行動期間，一枚砲彈偏離預定目標，意外擊中聯合國設施，造成2名尼泊爾籍維和人員喪命、12人受傷。以軍隨即發文表達遺憾並協助後送傷患，總理艾森科特也下令展開徹查。
+
+以色列蘭巴姆醫院副院長霍洛維茲說明，「過去15分鐘內，我們接收3名傷患，1名男性與2名女性，其中2人傷勢嚴重，1人情況較佳，他們已被送往急診室接受初步治療，目前情況穩定，正在接受影像檢查，以便我們能夠全面評估他們的傷情，並做出相應的後續決定。」
+
+針對這起致命誤擊，敘利亞外交部發表最強烈譴責，痛批以軍公然違反國際法，蓄意攻擊聯合國駐地，加劇區域緊張局勢。敘國官媒更指控，以軍一度阻撓敘利亞救護車前往救援。聯合國秘書長古提瑞斯也在記者會上，對罹難者表達深切哀悼。
+
+古提瑞斯表示，「以色列方面已承認砲火擊中該陣地，並表示這是一起意外事件，他們也已宣布將展開調查。」
+
+這起事件發生地點戈蘭高地，是以色列在1967年中東戰爭，從敘利亞奪取並兼併的戰略高地，但多數國際社會並不承認。
+
+為了維持停火，聯合國在1974年設立「聯合國脫離接觸觀察員部隊」，簡稱UNDOF，長期在兩國之間的緩衝區巡邏監督；然而，2024年底敘利亞阿塞德政權垮台後，以軍就以邊境安全為由進駐緩衝區，使當地局勢更加敏感。
+
+以色列新總理艾森科特上任後，力圖修補與鄰國及國際社會關係，卻碰上誤擊維和部隊風波。如何在確保邊境安全，與避免區域衝突升高之間取得平衡，考驗新政府的執政智慧。
+
+
+---
 ### 澳洲超市龍頭三度遭駭 物流大亂損失38億台幣
 
 *2026-12-16 21:05｜更新：2026-12-16 21:12｜游沛駿*
@@ -2217,17 +2241,3 @@ Lubang besar menganga di atas teralis jendela lantai dua. Banyak warga memasang 
 ==Chen Yan-han // Ketua tim penyelamat medis no. 1, Biro Pemadam Kebakaran Kota Taichung== Disarankan agar jendela besi itu Diganti menjadi teralis yang dilengkapi pintu Kunci (gembok) mungkin harus ditaruh Di dekat balkon Yang tidak dapat dicungkil dari luar Atau disimpan di tempat yang mereka ketahui sendiri Namun tempat ini sebaiknya berada di sekitar area jendela besi tersebut
 
 Petugas damkar menyarankan warga yang hendak memasang teralis jendela untuk memilih desain yang dilengkapi pintu darurat dan memastikan jalur evakuasi ini senantiasa dikosongkan agar tidak menjadi rintangan saat mereka berupaya menyelamatkan diri dari kobaran api.
-
-
----
-### Serangan acak di jalanan Fengshan, Kaohsiung, pengendara motor dibacok kapak
-
-*2026-12-15 17:02｜Shantina*
-
-Serangan acak terjadi di Distrik Fengshan, Kaohsiung, Senin malam. Seorang pengendara motor yang menunggu lampu merah tiba-tiba diserang pria bersenjata kapak dan pisau sabit hingga melukai wajah dan tangannya. Polisi menangkap pelaku dan menyerahkannya ke kejaksaan atas dugaan percobaan pembunuhan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304980%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Berhenti di pinggir jalan, seorang pria mengambil kapak lalu menyerang salah satu pengendara motor yang menunggu lampu merah, membuat pengendara lain panik menghindar. Dalam insiden di Distrik Fengshan, Kaohsiung, Senin malam sekitar pukul 22.00 itu, pelaku bermarga Chang menyerang korban dengan kapak dan pisau sabit hingga melukai wajah serta tangannya, lalu kabur. Beruntung, kondisi korban tidak mengancam jiwa.
-
-Polisi segera meringkus tersangka dari lokasi yang dipenuhi bercak darah. Korban mengaku sempat diajak bicara pelaku di persimpangan sebelumnya, tetapi ia mengabaikannya karena tak kenal, hingga akhirnya diserang. Tersangka kini diserahkan ke kejaksaan, sementara motifnya masih diselidiki.

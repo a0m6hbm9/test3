@@ -1,3 +1,23 @@
+### Door still shut to WA GST shake-up despite another damning report
+
+*2026-12-17 01:09｜Tom Crowley*
+
+The Productivity Commission's final report into the WA GST deal says it should be scrapped. This is the same as the interim finding, which saw WA Premier Roger Cook brand the authors "clowns".
+
+標籤：Federal Government、Government and Politics、Federal Parliament、Economy
+
+
+---
+### Cross-country effort delivers outback community much-needed rubbish truck
+
+*2026-12-17 01:04｜Kimberley Putland*
+
+A network of helpers stretching thousands of kilometres across Australia delivered the remote Jigalong community a much-needed new rubbish truck.
+
+標籤：Rural and Remote Communities、Recycling and Waste Management
+
+
+---
 ### Breaking: Unemployment declines slightly to 4.8pc in November as part-time jobs increase
 
 *2026-12-17 00:49｜Gareth Hutchens and Daniel Ziffer*
@@ -10,7 +30,7 @@ Australia's unemployment rate has declined slightly to 4.8 per cent in November 
 ---
 ### Breaking: Sam Wood pleads guilty to strangling his wife
 
-*2026-12-17 00:45｜Owen Jacques*
+*2026-12-17 00:45｜Owen Jacques and Madeline Grace*
 
 The Melbourne entrepreneur has been in custody since being arrested and charged with two offences on the Sunshine Coast.
 
@@ -38,7 +58,7 @@ The AEMO prediction comes after last year's analysis forecast a shortfall by 203
 
 
 ---
-### Breaking: Wrong body buried after man died in Logan Hospital
+### Wrong body buried after man died in Logan Hospital
 
 *2026-12-17 00:33｜Jessica Black*
 
@@ -48,9 +68,9 @@ The man died at Logan Hospital and was prepared for burial, but another person w
 
 
 ---
-### Breaking: Residents evacuated in South Burnett town after shots fired
+### Residents evacuated in South Burnett town after shots fired
 
-*2026-12-17 00:28｜Aisling Brennan*
+*2026-12-17 00:28｜Aisling Brennan and Grace Nakamura*
 
 Police were called following reports of a man firing shots and making threats at a property about 50 kilometres north of Kingaroy.
 
@@ -88,11 +108,11 @@ A central Victorian couple who claimed noise from the state's largest gold mine 
 
 
 ---
-### Live: Australia bowling first in Adelaide as both teams make major changes
+### Live: NZ openers off to steady start as Aussie quicks toil after losing toss
 
 *2026-12-16 23:46｜Chris De Silva, Dean Bilton, and Henry Hanson*
 
-Australia and New Zealand resume hostilities in the second Test in Adelaide, with Steve Smith leading the hosts in the absence of the injured Pat Cummins. Follow live.
+New Zealand's opening pair avoids giving Mitchell Starc a customary first-over wicket as the second Test gets underway in Adelaide. Follow live.
 
 標籤：Cricket、Sport
 
@@ -118,7 +138,7 @@ A source familiar with the defence medical system told the ABC about 90 per cent
 
 
 ---
-### Grandfather assaulted by teenagers over cigarettes and beer
+### Grandfather suffers backyard bashing over cigarettes and beer
 
 *2026-12-16 21:59｜Esse Deves*
 
@@ -225,23 +245,3 @@ Indigenous ranger groups are battling to save remote populations of turtles and 
 The supermarket chief executive says the data leak did include dates of birth. Follow live.
 
 標籤：Stock Market、Economic Trends and Indicators、Personal Finance、Cost of Living、Interest Rates
-
-
----
-### Diphtheria outbreak spreads to Gulf of Carpentaria communities
-
-*2026-12-16 19:53｜Abbey Halter*
-
-There have been nine confirmed cases in Mornington Island and Doomadgee, but health authorities fear there are likely more as they administer mass vaccinations.
-
-標籤：Public Health
-
-
----
-### Young Aussie quick lands lucrative IPL deal
-
-*2026-12-16 19:42*
-
-Mahli Beardman scoops a handsome payday after the promising young Australian quick bowler found himself the subject of a bidding war at the Indian Premier League auction.
-
-標籤：Cricket、Sport、Twenty20

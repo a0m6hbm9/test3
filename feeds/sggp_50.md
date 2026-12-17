@@ -172,13 +172,33 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 
 ---
+### 越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议
+
+*2026-12-17 08:20*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_17%2Fttman-2734-2765.jpg&q=75" alt="党中央政治局委员、国会党委书记、国会主席陈青敏出席会议。图自越通社"></div><p align="center"><em>党中央政治局委员、国会党委书记、国会主席陈青敏出席会议。图自越通社</em></p>
+
+据越通社报道，12月16日下午在国会大厦，党中央政治局委员、国会党委书记、国会主席陈青敏出席了国会办公厅2026年工作总结暨2027年工作任务部署会议。
+
+2026年，国会办公厅配合组织并做好2026—2031年任期第十六届国会代表和各级人民议会代表选举、3次国会会议、17次国会常务委员会会议、国会主席及各位国会副主席的600多项活动以及其他多项重要外交活动的保障服务工作。
+
+选举保障工作同步推进，确保安全、准确进行；选举信息管理系统实现与3320个乡、坊在线联网，运行平稳。3次国会会议提前统筹筹备，组织方式实现多项创新，助力国会审议通过62部法律和64项决议。
+
+2026年的一项突出成果是创新指导调控方式，朝着以具体任务、产出成果和实际成效为导向的工作管理方向迈进。国会办公厅将任务跟踪纳入电子公文与运行管理系统，由此使任务按期完成率从2025年的80.7%提升至2026年的100%，实现任务零逾期。
+
+国会常务副主席杜文战在会上发表讲话时，充分肯定国会办公厅2026年取得的各项成果，并建议国会办公厅严明纪律规矩，推动各项任务一抓到底；提升战略参谋工作水平，结合工作岗位大胆调整优化队伍结构，大力推进放权分权，全面转向按工作岗位和产出成果管理。此外，他还建议在建设数字国会方面实现突破，高质量完成百日行动计划，立即部署实施《数字国会架构》2.0版，加快建设共享数据，推动人工智能（AI）应用于立法、监督和汇总选民意见，并同步做好网络安全保障。
+
+標籤：国会主席、陈青敏、国会办公厅、2026年工作总结、2027年工作任务部署、杜文战、第十六届国会代表选举、数字国会、西贡解放日报
+
+
+---
 ### 越中新闻工作者共议数字时代的新闻报道
 
 *2026-12-17 08:04*
 
 据越通社报道，12月16日晚，越南新闻工作者协会在河内同中华全国新闻工作者协会举行会谈，旨在评估近期合作成果，交流两国新闻事业情况，并围绕“数字时代的越中新闻交流”这一主题展开探讨。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8961-5375-5791.jpeg?w=800&ssl=1&quality=75" alt="会谈现场。图自越通社"></div><p align="center"><em>会谈现场。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8961-5375-5791.jpeg&q=75" alt="会谈现场。图自越通社"></div><p align="center"><em>会谈现场。图自越通社</em></p>
 
 越南新闻工作者协会常务副主席阮德利热烈欢迎中华全国新闻工作者协会代表团来访。阮德利常务副主席表示，两国新闻工作者协会和新闻界之间的合作关系日益紧密，为加强越中新闻工作者的交流与团结作出了贡献。
 
@@ -224,7 +244,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 *2026-12-17 06:01*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_16/potal-tong-bi-thu-chu-tich-nuoc-to-lam-tham-du-hoi-nghi-thuong-dinh-g20-nam-2026-9220362-9213-2083.jpg?w=800&ssl=1&quality=75" alt="党中央总书记、国家主席苏林和美国总统唐纳德·特朗普以及出席二十国集团（G20）领导人峰会的代表团团长合影。图自越通社"></div><p align="center"><em>党中央总书记、国家主席苏林和美国总统唐纳德·特朗普以及出席二十国集团（G20）领导人峰会的代表团团长合影。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-tham-du-hoi-nghi-thuong-dinh-g20-nam-2026-9220362-9213-2083.jpg&q=75" alt="党中央总书记、国家主席苏林和美国总统唐纳德·特朗普以及出席二十国集团（G20）领导人峰会的代表团团长合影。图自越通社"></div><p align="center"><em>党中央总书记、国家主席苏林和美国总统唐纳德·特朗普以及出席二十国集团（G20）领导人峰会的代表团团长合影。图自越通社</em></p>
 
 据越通社特派记者报道，越南共产党中央总书记、国家主席苏林率领越南高级代表团于12月12日至15日对美国进行工作访问并出席2026年二十国集团（G20）领导人峰会取得圆满成功，留下诸多具有深远意义的印记，生动体现了新发展阶段越南党独立、自主、自强、多边化、多样化以及主动、积极、全面、深入、高效融入国际社会的外交路线。
 
@@ -250,7 +270,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 苏林总书记、国家主席希望各合作伙伴不仅将越南作为投资和生产基地，更将其视为共同开展研发、创新以及致力于人类长远发展的热土；相信两国科学技术、创新创意和投资合作将继续强劲发展，为两国人民和企业带来切实利益。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tIXEEQYQf3wV3eOX2sYxzJYn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzX9EIbNzcytwiX2mltzKH_s4brHpk8gn-rIl1NhLDq9T0AjVDeoPLmVX2bQqsRZpN7zA2Qf1OPlggV-06CE9c6lo2eJz3vNUktWVRuUmHCqj/vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-phat-bieu-tai-hoi-nghi-thuong-dinh-cong-nghe-toan-cau-9218146.jpg.avif?w=800&ssl=1&quality=75" alt="党中央总书记、国家主席苏林在全球技术论坛上发表演讲。图自越通社"></div><p align="center"><em>党中央总书记、国家主席苏林在全球技术论坛上发表演讲。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tIXEEQYQf3wV3eOX2sYxzJYn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzX9EIbNzcytwiX2mltzKH_s4brHpk8gn-rIl1NhLDq9T0AjVDeoPLmVX2bQqsRZpN7zA2Qf1OPlggV-06CE9c6lo2eJz3vNUktWVRuUmHCqj%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-phat-bieu-tai-hoi-nghi-thuong-dinh-cong-nghe-toan-cau-9218146.jpg.avif&q=75" alt="党中央总书记、国家主席苏林在全球技术论坛上发表演讲。图自越通社"></div><p align="center"><em>党中央总书记、国家主席苏林在全球技术论坛上发表演讲。图自越通社</em></p>
 
 此访正值越美关系在2023年9月提升为致力于和平、合作与可持续发展的全面战略伙伴关系框架基础上强劲发展之际举行。
 
@@ -278,7 +298,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 据越通社报道，应美国总统唐纳德·特朗普（Donald Trump）邀请，越南党中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越南党中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/potal-viet-nam-khang-dinh-chu-truong-chu-dong-tich-cuc-hoi-nhap-quoc-te-toan-dien-sau-rong-9251-2987.jpg?w=800&ssl=1&quality=75" alt="越南党中央政治局委员、外交部长黎怀忠。图自越通社"></div><p align="center"><em>越南党中央政治局委员、外交部长黎怀忠。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fpotal-viet-nam-khang-dinh-chu-truong-chu-dong-tich-cuc-hoi-nhap-quoc-te-toan-dien-sau-rong-9251-2987.jpg&q=75" alt="越南党中央政治局委员、外交部长黎怀忠。图自越通社"></div><p align="center"><em>越南党中央政治局委员、外交部长黎怀忠。图自越通社</em></p>
 
 黎怀忠部长表示，本届二十国集团峰会在世界局势快速、复杂且难以预料地演变，全球经济面临诸多挑战的同时也涌现出新机遇与新增长动力的背景下举行。峰会已取得了一系列重要成果，旨在寻求疏通资源渠道、提高生产率以及增强世界经济应对快速复杂变化适应能力的解决方案。
 
@@ -302,101 +322,79 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 
 ---
-### 柬埔寨亚洲航空开通暹粒至富国直飞航线
-
-*2026-12-16 20:45*
-
-据越通社报道，12月16日，柬埔寨亚洲航空公司（AirAsia Cambodia）正式重启暹粒至富国的直飞航线，将柬埔寨“古迹之都”与越南顶尖海岛度假胜地之一紧密相连，单程飞行时间仅约1小时。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/air-asia-cambodia-6699-9520.jpg?w=800&ssl=1&quality=75" alt="柬埔寨亚洲航空飞机。"></div><p align="center"><em>柬埔寨亚洲航空飞机。</em></p>
-
-该航线每周执飞3班，班期为每周三、周五和周日，将持续运营至2027年3月26日。
-
-该航线为游客提供了将吴哥文化观光与富国岛海滨度假相结合的绝佳机会；与此同时，身处富国岛的游客也能快捷前往东南亚最负盛名的世界遗产地之一。航线的恢复将柬埔寨的文化中心与越南顶尖的度假海岛紧密相连，打造出暹粒与富国岛之间顺畅便捷的“一程多站”旅游线路。
-
-该直飞航线面向区域及国际游客设计，免去了多段中转的不便，让旅客能够实现“上午探访吴哥古迹、下午畅享富国岛海滩”的同日无缝衔接体验，从而有力推动两国旅游业协同发展。
-
-为庆祝该航线重启，单程含税票价起价为96美元，适用于2026年12月16日至2027年3月26日的整个运营周期。
-
-目前，该航线机票已在亚航官网（airasia.com）、AirAsia MOVE应用程式全面开售，旅客亦可致电柬埔寨亚洲航空售票热线（089 583 168、081 583 168或060 583 168）咨询购票。
-
-標籤：越南、柬埔寨、暹粒、柬埔寨亚洲航空公司（AirAsia Cambodia）、富国岛、海滨度假、吴哥古迹、亚航官网（airasia.com）、AirAsia MOVE应用程式
-
-
----
 ### 胡志明市统一潮剧团成立50周年
 
 *2026-12-17 08:02｜趣儿 图/文*
 
 值胡志明市统一潮剧团成立50周年（1976—2026年）之际，经市少数民族文学艺术协会领导同意，该剧团于12月16日晚在温莎大酒店举行庆典联欢晚宴。胡志明市市委宣教处副主任丁氏清水、市民族与宗教厅副厅长曾福禄、市少数民族文学艺术协会主席张四妹、各部门领导、堤岸坊代表、各华人会馆代表、嘉宾及剧团艺人出席。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8824-653-7303.jpeg?w=800&ssl=1&quality=75" alt="胡志明市统一潮剧团成立50周年庆典上，嘉宾合影留念。"></div><p align="center"><em>胡志明市统一潮剧团成立50周年庆典上，嘉宾合影留念。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8824-653-7303.jpeg&q=75" alt="胡志明市统一潮剧团成立50周年庆典上，嘉宾合影留念。"></div><p align="center"><em>胡志明市统一潮剧团成立50周年庆典上，嘉宾合影留念。</em></p>
 
 当晚，统一粤潮剧团团长陈映舒和统一潮剧团团长林宝雄分别以越文和华文介绍剧团的成立背景及50年来的发展历程。南方解放后，在胡志明市人委会指导及市文体厅直接领导下，统一剧团于1976年底正式成立，设下潮剧团和粤剧团。2016年，该团正式划归胡志明市少数民族文学艺术协会直接管理。成立以来，该剧团一直得到该协会的关心、支持和指导。该协会每年拨款支持剧团举行1至2场推广演出，并向市文化体育厅提议，每年资助剧团10场演出经费。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8932-3946-8454.jpeg?w=800&ssl=1&quality=75" alt="Nguoi_hoa"></div><p align="center"><em>Nguoi_hoa</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8932-3946-8454.jpeg&q=75" alt="Nguoi_hoa"></div><p align="center"><em>Nguoi_hoa</em></p>
 
 嘉宾与剧团艺人共同切周年纪念蛋糕，庆祝剧团成立50周年。
 
 值得一提的是，潮州义安会馆理事会多年来也给予剧团大力支持，成为传承和推广潮州戏曲的重要力量。每年元宵节期间，义安会馆都会邀请该剧团演出，为乡亲献上传统戏曲；近两年来，每逢庙内各项诞忌庆典，也邀请该剧团前来演出。此外，义安会馆理事会还资助剧本排练、舞台布置、演员服装及演出补贴，并关心剧团工作人员和艺人的工作与生活，为剧团持续开展演出提供支持。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8837-5147-8022.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8837-5147-8022.jpeg&q=75"></div>
 
 市民族与宗教厅代表向胡志明市统一潮剧团赠送花篮，祝贺该团成立50周年。
 
 50年来，该剧团始终坚持服务社区，在华人社群中赢得良好声誉和影响力。除了在胡志明市华人聚居地区演出，还前往南部西区各省巡演，为当地华人乡亲献上传统潮州戏曲。近年来，应金瓯天后宫理事会邀请，该剧团也前往演出，受到当地观众欢迎。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8849-85-6542.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8849-85-6542.jpeg&q=75"></div>
 
 潮州义安会馆理事会赠送纪念礼品，并赞助1亿元，祝贺该剧团成立50周年。
 
 过去50年来，该剧团改编了部分越南改良戏剧剧本，如《榴梿叶》、《后母心》、《苏映月》、《榴姑传》、《佛门前的嫁衣》等。尤其是2018年，该剧团响应纪念1968年戊申春季总进攻和崛起50周年文学艺术创作及推广活动，编排潮剧《当年恩情》，反映华人同胞在民族解放革命和国家建设事业中的牺牲与贡献获得好评。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8867-2062-4430.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8867-2062-4430.jpeg&q=75"></div>
 
 市少数民族文学艺术协会主席张四妹向义安会馆理事会颁发奖状，表彰其在保护和传承传统戏曲艺术方面作出的贡献。
 
 该剧团多年来积极致力于民族传统艺术的保护与传承，并先后获得市人委会、市文体厅、市文学艺术联合会及市少数民族文学艺术协会颁发的奖状和荣誉证书。其中，2016年荣获胡志明市人委会颁赠传统锦旗。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8897-8282-9040.jpeg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8897-8282-9040.jpeg&q=65"></div>
 
 胡志明市统一潮剧团艺人与嘉宾合影留念。
 
 统一潮剧团团长林宝雄还透露，目前，该剧团面临的主要困难是青年演员培养及新剧本创作。展望未来，该剧团将努力克服困难，积极寻求有效解决方案，进一步做好潮剧艺术的保护与传承工作，不断提升演出质量。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8902-8732-1736.jpeg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8902-8732-1736.jpeg&q=65"></div>
 
 胡志明市统一潮剧团艺人与嘉宾合影留念。
 
 当晚，市少数民族文学艺术协会主席张四妹也发表，充分肯定历届领导、艺人、演员及乐师所作出的贡献。张四妹主席指出，50年来，该剧团始终秉持责任感和对艺术的热爱，坚持传承和弘扬潮州传统古装戏曲，为保存传统语言、音乐、曲调及表演艺术作出了积极贡献。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8911-6720-2620.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8911-6720-2620.jpeg&q=75"></div>
 
 胡志明市统一潮剧团艺人与嘉宾合影留念。
 
 张四妹主席表示，今后，该协会将继续与剧团及义安会馆理事会合作，研究改进措施，提升演出质量，更好地满足华人同胞的艺术欣赏需求，共同保护和弘扬传统艺术。她特别感谢潮州义安会馆理事会多年来在物质和精神方面给予剧团的支持与鼓励，尤其是积极推动“酬神戏”演出。这种传统艺术形式由会馆理事会委托剧团在庙宇节庆期间向神明献演，既具有娱乐作用，也体现了传统艺术与民间信仰的融合。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8889-368-4669.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8889-368-4669.jpeg&q=75"></div>
 
 市少数民族文学艺术协会向剧团艺人颁发奖状，表彰他们在保护、传承和弘扬潮剧传统艺术方面作出的贡献。
 
 张四妹主席还分享说，2019年，该剧团受邀赴中国汕头市参加“世界潮剧节”，通过演出与各地艺术团体交流学习，获得当地观众好评，同时向国际友人展现越南在保护、传承和弘扬传统文化方面所作出的努力，以及党和政府对此项工作的关心与重视。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8877-730-1814.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8877-730-1814.jpeg&q=75"></div>
 
 张四妹也向多年来关心、支持和喜爱潮州传统戏曲的广大观众致以谢意，感谢大家一直以来的关注、鼓励和到场观赏，为剧团带来信心与动力，激励艺人继续坚守舞台，传承和弘扬潮州戏曲艺术。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8880-7176-5141.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8880-7176-5141.jpeg&q=75"></div>
 
 值该剧团成立50周年之际，市少数民族文学艺术协会、市民族与宗教厅副厅长、堤岸坊越南祖国阵线委员会及各社团分别向剧团赠送礼物和鲜花，祝贺该团成立50周年。其中，义安会馆赞助1亿元。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8940-6886-746.jpeg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8940-6886-746.jpeg&q=65"></div>
 
 胡志明市统一潮剧团历届艺人合影留念，庆祝剧团成立50周年。
 
 此外，市少数民族文学艺术协会向义安会馆及28名个人颁发奖状，表彰他们在保护、弘扬和推广潮剧传统艺术方面取得的优异成绩。同时，该剧团也向市少数民族文学艺术协会、义安会馆及各社团赠送纪念章。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8948-2777-7074.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8948-2777-7074.jpeg&q=75"></div>
 
 市统一潮剧团乐师现场演奏传统潮剧音乐，为成立50周年庆典助兴。
 
@@ -534,6 +532,28 @@ LNS International Corporation总经理阮氏金玄（Jolie Nguyễn）接受越�
 
 
 ---
+### 柬埔寨亚洲航空开通暹粒至富国直飞航线
+
+*2026-12-16 20:45*
+
+据越通社报道，12月16日，柬埔寨亚洲航空公司（AirAsia Cambodia）正式重启暹粒至富国的直飞航线，将柬埔寨“古迹之都”与越南顶尖海岛度假胜地之一紧密相连，单程飞行时间仅约1小时。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fair-asia-cambodia-6699-9520.jpg&q=75" alt="柬埔寨亚洲航空飞机。"></div><p align="center"><em>柬埔寨亚洲航空飞机。</em></p>
+
+该航线每周执飞3班，班期为每周三、周五和周日，将持续运营至2027年3月26日。
+
+该航线为游客提供了将吴哥文化观光与富国岛海滨度假相结合的绝佳机会；与此同时，身处富国岛的游客也能快捷前往东南亚最负盛名的世界遗产地之一。航线的恢复将柬埔寨的文化中心与越南顶尖的度假海岛紧密相连，打造出暹粒与富国岛之间顺畅便捷的“一程多站”旅游线路。
+
+该直飞航线面向区域及国际游客设计，免去了多段中转的不便，让旅客能够实现“上午探访吴哥古迹、下午畅享富国岛海滩”的同日无缝衔接体验，从而有力推动两国旅游业协同发展。
+
+为庆祝该航线重启，单程含税票价起价为96美元，适用于2026年12月16日至2027年3月26日的整个运营周期。
+
+目前，该航线机票已在亚航官网（airasia.com）、AirAsia MOVE应用程式全面开售，旅客亦可致电柬埔寨亚洲航空售票热线（089 583 168、081 583 168或060 583 168）咨询购票。
+
+標籤：越南、柬埔寨、暹粒、柬埔寨亚洲航空公司（AirAsia Cambodia）、富国岛、海滨度假、吴哥古迹、亚航官网（airasia.com）、AirAsia MOVE应用程式
+
+
+---
 ### APEC 2027：汇聚知识、共创未来的机遇
 
 *2026-12-16 20:25*
@@ -602,6 +622,346 @@ LNS International Corporation总经理阮氏金玄（Jolie Nguyễn）接受越�
 
 
 ---
+### 土龙木坊天后宫热衷社会慈善公益
+
+*2026-12-16 16:38｜更新：2026-12-16 17:37｜仁建*
+
+胡志明市土龙木坊天后宫理事会向来积极参与社会慈善公益活动，最近，该天后宫先后向林同省“为穷人”基金捐资，并支持当地贫困家庭改善居住条件，以实际行动，传递爱心，展现华人社团热心公益、回馈社会的精神。
+
+日前，土龙木坊天后宫理事会通过越南林同省祖国阵线委员会，捐赠1亿元，支持2026年“为穷人”基金，为当地贫困家庭提供援助，帮助有需要的民众改善生活。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_16%2Fimg-5845-9100-7103.jpeg&q=75" alt="土龙木坊天后宫向林同省越南祖国阵线委员会“为穷人”基金捐助一亿元。天后宫供图"></div><p align="center"><em>土龙木坊天后宫向林同省越南祖国阵线委员会“为穷人”基金捐助一亿元。天后宫供图</em></p>
+
+此外，胡志明市平阳坊越南祖国阵线委员会日前举行“大团结屋”移交仪式，将一间新建房屋移交给居住于该坊富美二街区的阮氏内女士一家。
+
+该房屋面积40平方米，按照四级住宅标准兴建，总经费为1亿9000万元。其中，“为穷人”基金资助1亿元，土龙木坊天后庙理事会捐助5000万元，其余经费由当地动员筹募。新居落成，不仅改善了受助家庭的居住环境，也让他们感受到社会各界的关怀。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_16%2Fimg-5851-3201-2084.jpeg&q=75" alt="IMG_5851.jpeg-nguoi-hoa"></div><p align="center"><em>IMG_5851.jpeg-nguoi-hoa</em></p>
+
+向阮氏内移交“大团结屋”仪式。天后宫供图。
+
+理事长李振发表示，这只是一份微薄的心意，但希望借此与当地携手合作，为生活困难的家庭提供更多支持，让他们逐步改善生活条件。他也衷心感谢各界热心人士、善心人士及远近各地善男信女，长期以来对天后宫各项慈善公益活动给予信任与支持。正是大家的爱心汇聚，才使各项善举得以持续开展，让更多有需要的家庭感受到社会的关怀与温暖。
+
+值得一提的是，土龙木坊天后宫理事会因积极参与慈善公益活动，最近获得富利坊越南祖国阵线委员会表彰，充分体现当地对其热心公益、服务社会的肯定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_16%2Fimg-5848-4503-2875.jpeg&q=75" alt="IMG_5848.jpeg-nguoi-hoa"></div><p align="center"><em>IMG_5848.jpeg-nguoi-hoa</em></p>
+
+天后宫副会长陈永安（右二）代表天后宫领奖。天后宫供图
+
+標籤：土龙木坊天后宫、平阳坊、李振发、仁建、大团结屋、林同省、越南祖国阵线委员会、慈善公益活动、生活困难、富利坊
+
+
+---
+### 阮仲义大将：以实际成效和人民参与作为衡量准绳
+
+*2026-12-16 14:48｜更新：2026-12-16 16:56｜秋怀－孟胜*
+
+12月16日上午，胡志明市人委会举行“全民建设强大、现代化国防”运动启动仪式。
+
+党中央政治局原委员、原国家主席阮明哲，党中央政治局原委员、党中央书记处原常务书记黎鸿英大将出席仪式。
+
+党中央政治局委员、党中央书记、越南人民军总政治局主任阮仲义大将，党中央政治局委员、胡志明市市委书记陈留光，党中央委员、国防部副部长范怀南上将，越南人民军副总参谋长阮伯力中将，越南人民军总政治局副主任黎明光中将，第七军区政委陈荣玉中将出席并指导启动仪式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_16%2F2-1797380558676-8844901753954587660-8844901753954587660-100e2e256211aa9d45ea5b40dc3fe107-7671-8565-8784-1678.jpg&q=75" alt="2 1797380558676-8844901753954587660-8844901753954587660-100e2e256211aa9d45ea5b40dc3fe107-7671-8565.jpg"></div><p align="center"><em>2 1797380558676-8844901753954587660-8844901753954587660-100e2e256211aa9d45ea5b40dc3fe107-7671-8565.jpg</em></p>
+
+﻿各位代表在胡志明市司令部院内的胡志明主席雕像前献花、上香。图：越勇
+
+党中央委员、胡志明市市委副书记、胡志明市人委会主席黎国峰，胡志明市人委会副主席、启动仪式组委会主任陈文柒出席仪式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_16%2F3-1797382180745-8844901753954587660-8844901753954587660-72289212ca5e929547cf3ff9941c7866-6917-6052-9637-9313.jpg&q=75" alt="3 1797382180745-8844901753954587660-8844901753954587660-72289212ca5e929547cf3ff9941c7866-6917-6052.jpg"></div><p align="center"><em>3 1797382180745-8844901753954587660-8844901753954587660-72289212ca5e929547cf3ff9941c7866-6917-6052.jpg</em></p>
+
+﻿各位代表举行升旗仪式。图：越勇
+
+阮仲义大将在仪式上发表指导意见时强调，这是一项全民运动，其中人民是主体，武装力量是核心。各级党委、地方政府和整个政治系统有责任领导、指导和组织实施。运动的结果必须以实质效果、人民的参与以及建设全民国防中的具体转变来评价。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_16%2F4-1797387687818-8844901753954587660-8844901753954587660-9557c65e369c42a5bce2132167aaa9cc-3779-271-6428-5529.jpg&q=75" alt="4 1797387687818-8844901753954587660-8844901753954587660-9557c65e369c42a5bce2132167aaa9cc-3779-271.jpg"></div><p align="center"><em>4 1797387687818-8844901753954587660-8844901753954587660-9557c65e369c42a5bce2132167aaa9cc-3779-271.jpg</em></p>
+
+﻿阮仲义大将在启动仪式上发表指导意见。图：越勇
+
+阮仲义大将要求保持党对武装力量和国防、安全事业的绝对、直接、全面领导；提高国家管理效能，在组织实施运动中强调负责人的责任。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_16%2F5-1797394234854-5089444651203917330-5089444651203917330-95997a7588f21d04682b09187a7b2dff-4149-4942-9177-2333.jpg&q=75" alt="5 1797394234854-5089444651203917330-5089444651203917330-95997a7588f21d04682b09187a7b2dff-4149-4942.jpg"></div><p align="center"><em>5 1797394234854-5089444651203917330-5089444651203917330-95997a7588f21d04682b09187a7b2dff-4149-4942.jpg</em></p>
+
+各武装力量方阵参加启动仪式。图：越勇
+
+为巩固“民心阵势”，阮仲义大将建议越南祖国阵线和各政治—社会组织发挥集合、动员、监察、在人民中营造共识的角色。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_16%2F6-1797396367365-5089444651203917330-5089444651203917330-91edc0d1d146e6b15fb82c357d30e4aa-3172-9390-7625-7003.jpg&q=75" alt="6 1797396367365-5089444651203917330-5089444651203917330-91edc0d1d146e6b15fb82c357d30e4aa-3172-9390.jpg"></div><p align="center"><em>6 1797396367365-5089444651203917330-5089444651203917330-91edc0d1d146e6b15fb82c357d30e4aa-3172-9390.jpg</em></p>
+
+﻿各武装力量方阵参加启动仪式。图：越勇
+
+武装力量继续做好民运工作，帮助人民发展经济；参与防范天灾、疫病和救援。与此同时，加强捍卫党的思想基础，主动斗争反对错误、敌对观点以及分裂全民族大团结的行为。
+
+阮仲义大将强调，胡志明市的先锋作用应通过具体成果、有效模式和影响广泛的创新做法来体现，为与全国一道建设强大、现代化的全民国防体作出贡献。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_16%2F7-1797396766224-5089444651203917330-5089444651203917330-9b676a6f600f32ba0ec5fcba738c6eb3-967-9028-735-9310.jpg&q=75" alt="7 1797396766224-5089444651203917330-5089444651203917330-9b676a6f600f32ba0ec5fcba738c6eb3-967-9028.jpg"></div><p align="center"><em>7 1797396766224-5089444651203917330-5089444651203917330-9b676a6f600f32ba0ec5fcba738c6eb3-967-9028.jpg</em></p>
+
+﻿武装力量参加启动仪式。图：越勇
+
+阮仲义大将建议中央各部委、部门和各地方抓紧将政府总理第38号《指示》具体化为行动计划，为在12月22日全民国防盛会期间启动该运动做好准备。各新闻媒体机关须介绍有效做法，明确人民可以参与的具体事项，以及这项运动带来的切实利益。
+
+標籤：全民国防、现代国防、武装力量、国防事业、安全事业、全民运动、民心阵势、越南祖国阵线、政治社会组织、民运工作
+
+
+---
+### 胡志明市在吸引外商直接投资方面实现突破
+
+*2026-12-15 22:12｜更新：2026-12-16 14:48*
+
+据越通社报道，2026年全年注册外资总额预计达220亿美元，为原定计划的两倍，胡志明市继续在全国吸引外商直接投资（FDI）方面保持领跑地位。外资流向主要集中在海港基础设施、半导体、数据中心及国际金融等关键领域。
+
+外资向战略基础设施和高新技术领域加速转移
+
+根据胡志明市人委会在刚刚举行的第十一届市人民议会第八次会议上所作的报告，2026年全年全市吸引外资总额预计达220亿美元，达到年初设定110亿美元计划目标的两倍。这一亮眼成绩有力推动了胡志明市2026年地区生产总值（GRDP）增速预计达到10.12%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_15%2Fpotal-tp-ho-chi-minh-chu-dong-don-dong-von-fdi-chien-luoc-9168974-2-8239-2304.jpg&q=75" alt="位于丐密工业区的韩国外商直接投资（FDI）项目——晓星维纳化工有限责任公司（Hyosung Vina Chemicals）总投资额达13亿美元的聚丙烯（PP）生产工厂及液化石油气（LPG）地下储库综合体一角。图自越通社"></div><p align="center"><em>位于丐密工业区的韩国外商直接投资（FDI）项目——晓星维纳化工有限责任公司（Hyosung Vina Chemicals）总投资额达13亿美元的聚丙烯（PP）生产工厂及液化石油气（LPG）地下储库综合体一角。图自越通社</em></p>
+
+财政部统计局公布的数据显示，2026年前11个月，全国注册外商直接投资（FDI）总额达581.1亿美元，较2025年同期增长72.5%。其中，胡志明市吸引外资205.2亿美元，占全国总量的35.3%。
+
+从引资结构来看，胡志明市的新批项目与增资扩产项目均实现双增长。前11个月，该市新批外资达103.6亿美元，占全国的32.8%；增资（调整投资）资金达57.6亿美元，占比近31.9%。
+
+资金流向不仅持续扩大规模，更集中投向战略性基础设施和高新技术项目。值得注意的是，在海运基础设施领域，总投资额近129万亿元（约合49.23亿美元）的芹耶国际中转港项目正受到特别关注。该项目由越南航海总公司（VIMC）、西贡港股份公司与瑞士地中海航运公司（MSC）旗下码头投资有限公司（Terminal Investment Limited Holding S.A，持股49%）组成的合资企业合作投资建设。
+
+在高新技术与数据中心领域，经济合作与发展组织（OECD）发布关于越南半导体生态系统的报告显示，截至2025年底，胡志明市以54个半导体外商直接投资（FDI）项目领跑全国，总投资额超过51亿美元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5gaIqUjVDbaIra8wi08ulhOiFDrsfs52g0v4JU5uJDf3KMnHBW_G2KEdNtB7KIa9JjXY-vRDa6AIvpJDSBD-_zErVvG0HZWWVFZyDF1WyBS0EY5B9fEPgryH5mh1mCXL1g%2Fvnanet_potal-tp-ho-chi-minh-chu-dong-don-dong-von-fdi-chien-luoc-9168974-1.jpg.avif&q=75"></div>
+
+2026年，胡志明市批准了位于新富中工业园区（古芝）、总投资达21亿美元的“AI工厂”数据中心项目。12月3日，位于胡志明市高科技园区的Starmason数据中心综合体正式破土动工，该项目总投资逾4.8亿美元，由新加坡胜科城镇发展有限公司（Sembcorp Development，持股49%）与越南BB Holding（持股51%）合资建设。
+
+各大国际投资者持续扩大在胡志明市的业务布局。12月1日，已在越南累计投放逾15亿新元的新加坡淡马锡控股（Temasek Holdings）董事会代表与胡志明市领导举行工作会谈，探讨追加投资大型数据中心项目，以及推动胡志明市与新加坡银行体系之间的金融互联互通。
+
+据胡志明市财政厅厅长黄武坦介绍，市各厅、部门以及各工业园区、高科技园区管委会正按周跟踪各个项目的审批材料进度与资金到位情况，明确界定经办机构和办结时限；与此同时，提前筹备好在规划、用地和基础设施方面均已具备条件的高质量“净地”项目清单。
+
+迈入被确定为“加速发展之年”的2027年，胡志明市正根据市委常委会关于贯彻落实党中央政治局第10号《决议》的第34号行动计划，大力推动外商直接投资向高质量方向转型升级；同时，将其与越南国际金融中心（胡志明市）的正式运营、设立与丐密下海港联动的自由贸易区，以及实施2025—2050年阶段总体规划紧密结合。
+
+胡志明市人委会副主席阮功荣强调，除充分用好《都市发展法》赋予的特殊机制及发挥传统增长动能外，本市还将全力促进来自国际金融中心、自由贸易区、海港、物流、科技创新和数字化转型等领域的新动能；同时，不断提升两级地方政府的运行效能，持续扩大招商引资，推动经济社会实现可持续发展。
+
+標籤：胡志明市、外商直接投资、FDI、芹耶国际中转港、半导体、数据中心、国际金融中心、自由贸易区、西贡解放日报
+
+
+---
+### 12月16日天气：冷空气南下北部 河内阴雨寒冷 山区严寒
+
+*2026-12-16 08:40｜更新：2026-12-16 11:42｜黎富*
+
+12月16日，冷空气继续向南扩散，导致北部东区和清化省出现降雨、寒冷天气，部分高山区气温降至12摄氏度以下。河内天气寒冷，时有降雨。海上东北风增强，海浪高5米。
+
+据国家气象水文中心消息，冷空气已逼近我国北部边境地区。北部东区出现降雨和小雨。凌晨1时，气温普遍为14至17摄氏度，局部地区超过17摄氏度；北部山区为11至14摄氏度。
+
+据预报，12月16日上午，冷空气将影响北部东北面地区，随后扩展至北部东面其他地区、中部北面地区以及北部西区。陆地东北风风力为2至3级，沿海地区为3至4级。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_16%2F1797381017459-257261487127308964-6554211000358836160-cff6fad6fb6fcaaa04c929618d26a60c-1940-5794.jpg&q=75" alt="冷空气导致雷雨和寒冷天气。图：越通社"></div><p align="center"><em>冷空气导致雷雨和寒冷天气。图：越通社</em></p>
+
+在海上，自12月16日起，北部湾东北风将增强至6级，阵风7至8级，海浪高2至3米，海上波涛汹涌。
+
+首都河内天气预报多云，时有降雨和阵雨。东北风2至3级。天气寒冷。最低气温14至16摄氏度。最高气温16至18摄氏度。
+
+南部地区多云，白天晴朗，南部东区局部出现炎热天气；傍晚和夜间局部有阵雨和雷雨。东北风转偏东风2至3级。最低气温24至27摄氏度。最高气温32至35摄氏度，南部东区局部超过35摄氏度。
+
+胡志明市多云，白天晴朗，有地方出现炎热天气，夜间无雨。东北风转偏东风2至3级。最低气温25至27摄氏度。最高气温33至35摄氏度，局部超过35摄氏度。
+
+標籤：冷空气、雷雨、寒冷天气、东北风、东北部地区、国家气象水文中心、北部湾、海浪、阵雨、气温
+
+
+---
+### 五秩梨园薪火传 粤韵悠扬谱新篇
+
+*2026-12-16 08:36｜更新：2026-12-16 10:12｜仁建*
+
+值统一粤剧团成立50周年之际，胡志明市统一粤剧团于12月15日晚在温莎大酒店举行庆典联欢晚宴。胡志明市民族与宗教厅副厅长曾福禄、市越南祖国阵线委员会、堤岸坊、各华人会馆、《西贡解放报》华文电子版代表、各位顾问、嘉宾，及剧团艺人齐聚一堂，共同回顾剧团半世纪以来的发展历程，见证粤剧艺术薪火相传的成果。
+
+庆典上，统一粤剧团顾问会会长丁文森致辞，热烈欢迎各界嘉宾莅临，并感谢社会各界长期以来对剧团的关心与支持，同时肯定历代团员为传承粤剧艺术、推动剧团发展所付出的努力，期盼未来继续携手共创佳绩。
+
+团长黄翠霞介绍，统一粤剧团经胡志明市文化新闻厅批准，于1976年12月15日正式成立。创团以来，剧团除在原第五郡三多戏院演出外，也先后前往守德、边和、平阳和其他省市，为广大群众献上粤曲、粤剧表演。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_16%2F9cbb49eb-3390-4408-a8c0-414a72acc821-877-91.jpeg&q=75" alt="市各少数民族文学艺术协会、穗城会馆、统一粤剧团成员和顾问会代表，一起切生日蛋糕，庆祝剧团成立50周年。仁建/摄"></div><p align="center"><em>市各少数民族文学艺术协会、穗城会馆、统一粤剧团成员和顾问会代表，一起切生日蛋糕，庆祝剧团成立50周年。仁建/摄</em></p>
+
+1995年，剧团参加全国专业舞台汇演，荣获越南文化通讯部颁发的特别奖，另有7位艺人分别获得金、银、铜奖。1998年，参加胡志明市秋季舞台联欢演出；2016年加入胡志明市各少数民族文学艺术协会，并获市人民委员会颁发成立40周年纪念旗。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_16%2Fimg-5825-32-8846.jpeg&q=75" alt="IMG_5825.jpeg-nguoi-hoa"></div><p align="center"><em>IMG_5825.jpeg-nguoi-hoa</em></p>
+
+各位领导、会馆、嘉宾和顾问会祝贺统一粤剧团成立50周年。仁建/摄
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_16%2F1000044423-5678-449.jpg&q=75" alt="chung.jpg"></div><p align="center"><em>chung.jpg</em></p>
+
+她特别指出，自2017年以来，剧团在市文化体育厅及市各少数民族文学艺术协会的支持下，获得活动方向指导及演出经费，为推广传统舞台艺术、服务华人同胞创造了有利条件。
+
+黄翠霞衷心感谢市人民委员会、市文化体育厅、市民族与宗教厅、胡志明市各少数民族文学艺术协会、穗城会馆及历届顾问会多年来给予的关心与支持，协助剧团购置戏服、道具、培养新秀及开展演出。她表示，剧团将继续团结奋斗，提升艺术水平，传承粤剧文化，更好地为胡志明市及全国华人同胞服务。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_16%2Fimg-5826-8911-8764.jpeg&q=75" alt="IMG_5826.jpeg"></div><p align="center"><em>IMG_5826.jpeg</em></p>
+
+市各少数民族文学艺术协会主席张四妹向统一粤剧团各位团员作出表彰。仁建/摄
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_16%2Fimg-5827-5188-8100.jpeg&q=75" alt="IMG_5827.jpeg"></div><p align="center"><em>IMG_5827.jpeg</em></p>
+
+市各少数民族文学艺术协会原主席陈耀枝向统一粤剧团各位团员作出表彰。仁建/摄
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_16%2Fimg-5830-6255-501.jpeg&q=75" alt="IMG_5830.jpeg-nguoi-hoa"></div><p align="center"><em>IMG_5830.jpeg-nguoi-hoa</em></p>
+
+市各少数民族文学艺术协会常委梁鸿德向统一粤剧团各位顾问作出表彰。仁建/摄
+
+值此成立50周年之际，剧团表示深切缅怀并感念历年来为剧团发展作出贡献的先贤与艺人，包括已故总团长何锦棠、何德明，已故艺人张锦洪、梁玉燕、杨锦全，以及顾问会已故会长黄远扬、常务副会长曾炳洪等，感念他们为粤剧艺术传承所付出的心血与努力。
+
+市各少数民族文学艺术协会主席张四妹致辞时指出：50年来，统一粤剧团秉持对艺术的热爱与坚守，团结历代艺人、演员及乐师，致力传承和弘扬粤潮传统戏曲艺术，为胡志明市华人社区文化生活作出了积极贡献。
+
+粤剧戏曲不仅是独具特色的表演艺术，也是华人非物质文化遗产的重要组成部分。剧团多年来坚持传统语言、音乐、曲调及表演艺术的传承，促进世代之间的文化交流，也为丰富胡志明市多元文化艺术生活发挥了积极作用。
+
+统一粤剧团是本协会大家庭的重要成员。在此，我谨代表协会，向50年来为剧团发展付出心血的历届领导、艺人、演员、乐师，以及所有关心和支持剧团的各界人士，致以诚挚的感谢与敬意。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_16%2Fimg-5834-1906-3757.jpeg&q=75" alt="IMG_5834.jpeg-nguoi-hoa"></div><p align="center"><em>IMG_5834.jpeg-nguoi-hoa</em></p>
+
+统一粤剧团顾问会会长丁文森代表顾问会向市越南祖国阵线委员会“为穷人”基金捐助1000万元。仁建/摄
+
+张四妹强调，未来，本协会将继续与剧团携手合作，提升演出质量，推动传统戏曲艺术传承与发展，更好地服务华人同胞，为胡志明市文化艺术事业作出贡献。
+
+庆典当晚，胡志明市各少数民族文学艺术协会向剧团团员及顾问颁发奖状，以表彰他们多年来为传统艺术传承所作出的贡献。统一粤剧与团顾问会，则向市各少数民族文学艺术协会、穗成会馆和各位顾问赠送纪念章，表达衷心谢意。值此，穗城会馆向各位团员赠送红包祝贺。
+
+此外，为回馈社会、传递爱心，剧团顾问会分别向胡志明市越南祖国阵线委员会“为穷人”基金及堤岸坊越南祖国阵线委员会“为穷人”基金各捐助1000万元，作为关怀社会的一面。
+
+联欢晚宴期间，优秀艺人林振威、艺人廖嘉玉、艺人龚志雄先后登台献唱，现场气氛热烈欢快。整场庆典在欢声笑语中圆满举行，也为统一粤剧团半世纪的艺术历程留下了美好而难忘的一页。
+
+以下为统一粤剧团与顾问会向各单位与顾问赠送纪念章。仁建/摄
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_16%2Fimg-5837-5317-4071.jpeg&q=75" alt="IMG_5837.jpeg"></div><p align="center"><em>IMG_5837.jpeg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_16%2Fimg-5838-7461-5422.jpeg&q=75" alt="IMG_5838.jpeg"></div><p align="center"><em>IMG_5838.jpeg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_16%2Fimg-5831-674-335.jpeg&q=75" alt="IMG_5831.jpeg"></div><p align="center"><em>IMG_5831.jpeg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_16%2Fimg-5832-3938-6996.jpeg&q=75" alt="IMG_5832.jpeg"></div><p align="center"><em>IMG_5832.jpeg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_16%2Fimg-5833-2510-428.jpeg&q=75" alt="IMG_5833.jpeg"></div><p align="center"><em>IMG_5833.jpeg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_16%2Fimg-5835-6744-6150.jpeg&q=75" alt="IMG_5835.jpeg"></div><p align="center"><em>IMG_5835.jpeg</em></p>
+
+优秀艺人林振威与廖嘉玉倾情演唱。仁建/摄
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_16%2Fimg-5836-8583-6500.jpeg&q=65" alt="IMG_5836.jpeg"></div><p align="center"><em>IMG_5836.jpeg</em></p>
+
+众多歌迷与优秀艺人林振威与廖嘉玉合照。仁建/摄
+
+標籤：统一粤剧团、成立50周年纪念、市各少数民族文学艺术协会、张四妹、胡志明市民族与宗教厅、曾福祿、顾问会、丁文森、黄翠霞、仁建
+
+
+---
+### 阮越辛因涉嫌两项罪名被起诉与暂拘
+
+*2026-12-15 15:58｜更新：2026-12-15 22:17｜阮新*
+
+12月15日，胡志明市公安厅调查警察机关已对阮越辛（1993年出生，家住新兴坊）作出嫌犯起诉《决定》并实施暂拘令，以调查其“利用民主自由权利侵犯国家利益以及组织、个人合法权益”和“在民事交易中放高利贷”两项罪名。
+
+根据收集到的相关资料与证据，12月15日，胡志明市公安厅调查警察机关已根据《刑法》的第331条第2款和第201条第2款对分别犯下“利用民主自由权利侵犯国家利益以及组织、个人合法权益”和“在民事交易中放高利贷”罪名的阮越辛作出案件、嫌犯起诉《决定》并实施暂拘令。上述《决定》与命令均已获得胡志明市人民检察院批准通过。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fanh-khoi-to-bat-giam-nguyen-viet-sin-ve-2-toi-danh-3-4285-9546-9731-4280.jpg&q=75" alt="胡志明市公安厅已阮越辛作出起诉并实施暂拘。图：公安提供"></div><p align="center"><em>胡志明市公安厅已阮越辛作出起诉并实施暂拘。图：公安提供</em></p>
+
+据初步调查结果显示，2023年1月29日，当交警工作组正在前江省（现为同塔省）管威四岔路口区域执行巡逻、检查与交通疏导任务时，阮越辛已擅自拍摄工作组执法画面，自行剪辑视频后公开发布在其名为“Nguyễn Sin”的脸书个人账号上。
+
+在公安机关核查之时，该帖文已获得超过1万次互动表态及超过800条评论。
+
+在接受调查机关审讯时，阮越辛供认自己是上述脸书账号的管理者与使用者，直接负责视频的剪辑与发布。阮越辛同时供称，自己并不知晓该交警工作组的执勤计划，也无法确定工作组的执法行为是否符合规定，但仍执意发布相关内容，旨在博取流量互动、塑造个人网络形象并在社交媒体上制造传播效应。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2F1-khoi-to-bat-giam-nguyen-viet-sin-ve-2-toi-danh-1-9592-672-1537-2272.jpg&q=75" alt="1-khoi-to-bat-giam-nguyen-viet-sin-ve-2-toi-danh-1-9592-672.jpg"></div><p align="center"><em>1-khoi-to-bat-giam-nguyen-viet-sin-ve-2-toi-danh-1-9592-672.jpg</em></p>
+
+阮越辛因涉嫌两项罪名被正式起诉。图：公安提供
+
+调查机关确定，发布未经核实的信息并附带侮辱性言辞及错误定性指责，不仅严重损害了相关个人的名誉与信誉，同时也对交警部门乃至整个公安队伍的形象造成了负面影响。
+
+此外，公安机关还确定，阮越辛曾以每月5%至10%的利率对外放贷。经核实其中5笔借贷交易，阮越辛从中非法牟利逾3亿3000万元。
+
+目前，胡志明市公安厅调查警察机关正继续巩固相关资料与证据，扩大调查与核实范围，以依法严惩各项违法行为。
+
+標籤：胡志明市、市公安厅、调查警察机关、阮越辛、滥用民主自由权利侵犯国家利益以及组织、个人合法权益、在民事交易中放高利贷、刑法、同塔省、管威四岔路口区域
+
+
+---
+### 黎明兴总理：岘港需集中落实三大战略转型
+
+*2026-12-15 15:42｜更新：2026-12-15 21:35*
+
+据越通社报道，12月15日，政府总理黎明兴在岘港市行政中心出席至2050年和至2075年愿景岘港市总体《规划》公布仪式暨2026年投资促进会议。
+
+会议上，黎明兴总理向岘港市颁发了已获批准的岘港市总体规划决定书。据此，规划覆盖全市行政边界，包括黄沙特区和法律规定管理范围内的海域空间，自然面积约1万1870平方公里，这是行政单位重组后统一组织发展空间的重要基础。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_15%2Fpotal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221086-3837-4263.jpeg&q=75" alt="政府总理黎明兴在仪式上发表讲话。"></div><p align="center"><em>政府总理黎明兴在仪式上发表讲话。</em></p>
+
+总体规划提出目标是到2050年，岘港市成为生态、现代、智慧、富有特色、安全、宜居、具有吸引力和国际地位的海滨城市，是国家重要增长重地；至2075年愿景，岘港连接全球，跻身亚洲领先特色城市组，并逐步满足特殊城市标准。
+
+黎明兴总理在讲话中指出，岘港具有经济、社会、国防、安全战略位置，是中部—西原地区大城市、发展动力和中心，是东西经济走廊的东部门户。岘港在自然、文化历史传统和人民方面拥有许多潜力和优势，基础设施系统得到同步、现代投资发展，具有高度连接性。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_15%2Fpotal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221122-7839-7671.jpeg&q=75" alt="potal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221122.jpeg"></div><p align="center"><em>potal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221122.jpeg</em></p>
+
+黎明兴总理向岘港市颁发该市总体规划决定书。
+
+黎明兴总理对城市总体规划采用多极、多中心、多层级、多层次的都市链模式，结构为“3区—3极—2轴—4走廊”等给予高度评价。为有效落实至2050年和至2075年愿景城市规划，黎明兴总理建议岘港市集中落实好三大战略转型：从扩大空间转向提高空间组织效率；从主要依靠开发基于自然优势的增长转向基于生产率、技术、创新和人力资源质量的增长；从区域发展中心转变为具有连接国内和国际市场、供应链能力的重要增长重地。
+
+关于今后重点任务和措施，黎明兴总理要求该市抓紧将规划具体化为各项计划、方案，按“明确人、明确事、明确责任、明确进度、明确结果”精神分配资源；整合、连接各发展空间；明确每个区域、每个中心和经济增长走廊的作用和职能。
+
+黎明兴总理建议岘港集中实现战略基础设施和区域连接突破，推进工业园区、经济区、城市中心、生产服务中心与高速公路系统、海港和大型交通枢纽连接。
+
+黎明兴总理还指出，必须强力改革投资环境，解决瓶颈并提高执行责任；继续按权限审查、简化行政手续，推进数字化转型，降低民众、企业合规成本；集中处理土地、征地拆迁、投资审批流程中遇到的困难，加强中央和地方之间的密切配合。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_15%2Fpotal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221073-6201-2198.jpeg&q=75" alt="potal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221073.jpeg"></div><p align="center"><em>potal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221073.jpeg</em></p>
+
+黎明兴总理参观岘港市规划沙盘模型。
+
+黎明兴总理肯定，今天公布的规划不仅为岘港、中部—西原地区和全国开辟新发展空间，还为该市迎接高质量、长期投资流创造条件。岘港需集中吸引四个具有引领性领域的投资。
+
+值此机会，黎明兴总理代表政府感谢投资者、企业和国际组织信任选择岘港乃至越南投资、合作。相信，岘港将把规划愿景转化为有效项目，把投资信心转化为实质增长资源，把增长成果转化为民众日益美好的生活。
+
+值此机会，岘港市还颁发13个项目投资批准决定、投资登记证和投资者选择结果批准决定，投资总额超过136万亿元。会议还举行与国内外伙伴7份谅解备忘录、合作协议交接仪式，集中于该市有潜力和发展方向的领域，如可再生能源、农业、旅游、文化产业、国际金融、绿色金融、数字金融和碳信用市场。
+
+標籤：岘港市、总体规划、投资促进会议、行政中心、黄沙特区、经济走廊、都市链、战略转型、空间组织、生产率
+
+
+---
+### 胡志明市公安厅启动春节打击镇压罪犯高峰行动
+
+*2026-12-15 11:12｜更新：2026-12-15 14:23｜阮新*
+
+12月15日上午，胡志明市公安厅举行治安复杂区域整治暨2027丁未年春节严厉打击、镇压各类罪犯高峰行动出征仪式。
+
+党中央委员、胡志明市市委副书记、市人委会主席黎国峰出席并作指导讲话；胡志明市市委常务处委员、市公安厅厅长梅煌中将主持仪式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fanh-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-17-506-5899-9718-9237.jpg&q=75" alt="各单位整装出征。图：阮新"></div><p align="center"><em>各单位整装出征。图：阮新</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2F1-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-1-7489-1403-1763-2010.jpg&q=75" alt="1-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-1-7489-1403.jpg"></div><p align="center"><em>1-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-1-7489-1403.jpg</em></p>
+
+﻿胡志明市公安厅出征开展春节打击罪犯高峰行动。图：胡志明市公安厅
+
+在斯次出征行动中，胡志明市公安厅在16个小辖区部署40个工作组，专门执行治安复杂区域的转化整治任务。与此同时，公安在西贡坊白腾码头公园及头顿坊星晨—滨亭港区域同步举行水路警务巡防出征仪式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2F2-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-23-1969-6016-4216-7536.jpg&q=75" alt="2-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-23-1969-6016.jpg"></div><p align="center"><em>2-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-23-1969-6016.jpg</em></p>
+
+﻿胡志明市人委会主席黎国峰在出征仪式上致辞。图：阮新
+
+梅煌中将要求，在为期两个月的高峰行动期内，全市公安必须以更高的目标、更大的力度和更果断的措施扎实推进各项工作。各单位要最大限度集中警力与装备，坚决打击各类违法犯罪活动，力争在高峰行动期间即完成2027年全年工作指标的至少35%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2F3-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-1-9358-8280-9875-6697.jpg&q=75" alt="3-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-1-9358-8280.jpg"></div><p align="center"><em>3-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-1-9358-8280.jpg</em></p>
+
+T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图：胡志明市公安厅
+
+全市各级公安单位、地方公安机关要大力发扬“最纪律、最忠诚、最亲民”的“三最”竞赛精神，紧密结合“主动、创新、专业、高效”的行动方针。
+
+其中，着重从基层源头解决复杂的社会治安隐患，将其与建设“无毒辖区”紧密结合；主动发现、及时遏制并严厉打击各类刑事犯罪与社会弊端现象，全力保障重点目标以及各节日庆典、迎春贺岁活动的绝对安全。
+
+胡志明市人委会主席黎国峰在仪式上致辞时充分肯定并表彰了市公安力量过去一段时期在维护社会秩序治安方面作出的突出贡献。他对市公安厅开展此次增派力量整治重点复杂区域的高峰行动，并将其与“力争到2030年把胡志明市建设成为无毒城市”目标相结合的做法给予高度评价。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2F4-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-22-4303-2709-5136-6307.jpg&q=75" alt="4-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-22-4303-2709.jpg"></div><p align="center"><em>4-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-22-4303-2709.jpg</em></p>
+
+﻿参加出征仪式的胡志明市公安厅力量。图：阮新
+
+黎国峰同志要求胡志明市公安厅抓紧对各辖区治安形势进行全面梳理与评估，精准锁定存在潜在复杂因素的重点区域、线路、地段和突出问题，集中力量加以整治。各厅、部门、祖国阵线及各社政团体要与公安力量密切配合，同步落实保障和改善民生及犯罪预防综合措施，充分发挥整个政治体系的强大合力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2F5-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-20-6822-323-8049-1223.jpg&q=75" alt="5-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-20-6822-323.jpg"></div><p align="center"><em>5-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-20-6822-323.jpg</em></p>
+
+启动仪式结束后，梅煌中将随即下达出征命令，各警力同步奔赴一线执行任务。
+
+与此同时，在全市168个坊、乡及昆岛特区，基层公安也同步举行出征仪式，展现主动防范、严厉打击和镇压各类罪犯、从基层一线筑牢社会治安防线的坚定决心。
+
+標籤：胡志明市、市公安厅、168个坊、乡及昆仑岛特区、黎国峰、市人委会主席、梅煌中将、2027丁未年春节、严厉打击、镇压各类罪犯高峰行动
+
+
+---
 ### 《互惠、公平和平衡贸易协定》：保持出口市场份额 促进体制改革
 
 *2026-12-16 19:42*
@@ -633,346 +993,6 @@ LNS International Corporation总经理阮氏金玄（Jolie Nguyễn）接受越�
 从与美国开展谈判的实践中，越南得出的更深层次启示在于必须坚定不移实施进出口市场多元化战略。特别是企业界必须成为这一进程中的先锋力量，灵活适应全球贸易格局的各类变化。
 
 標籤：越南、美国、党中央总书记、国家主席、苏林、二十国集团（G20）领导人峰会、工业和贸易信息中心、工商部、2027年APEC、《越美双边贸易协定》（BTA）
-
-
----
-### 土龙木坊天后宫热衷社会慈善公益
-
-*2026-12-16 16:38｜更新：2026-12-16 17:37｜仁建*
-
-胡志明市土龙木坊天后宫理事会向来积极参与社会慈善公益活动，最近，该天后宫先后向林同省“为穷人”基金捐资，并支持当地贫困家庭改善居住条件，以实际行动，传递爱心，展现华人社团热心公益、回馈社会的精神。
-
-日前，土龙木坊天后宫理事会通过越南林同省祖国阵线委员会，捐赠1亿元，支持2026年“为穷人”基金，为当地贫困家庭提供援助，帮助有需要的民众改善生活。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_16/img-5845-9100-7103.jpeg?w=800&ssl=1&quality=75" alt="土龙木坊天后宫向林同省越南祖国阵线委员会“为穷人”基金捐助一亿元。天后宫供图"></div><p align="center"><em>土龙木坊天后宫向林同省越南祖国阵线委员会“为穷人”基金捐助一亿元。天后宫供图</em></p>
-
-此外，胡志明市平阳坊越南祖国阵线委员会日前举行“大团结屋”移交仪式，将一间新建房屋移交给居住于该坊富美二街区的阮氏内女士一家。
-
-该房屋面积40平方米，按照四级住宅标准兴建，总经费为1亿9000万元。其中，“为穷人”基金资助1亿元，土龙木坊天后庙理事会捐助5000万元，其余经费由当地动员筹募。新居落成，不仅改善了受助家庭的居住环境，也让他们感受到社会各界的关怀。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_16/img-5851-3201-2084.jpeg?w=800&ssl=1&quality=75" alt="IMG_5851.jpeg-nguoi-hoa"></div><p align="center"><em>IMG_5851.jpeg-nguoi-hoa</em></p>
-
-向阮氏内移交“大团结屋”仪式。天后宫供图。
-
-理事长李振发表示，这只是一份微薄的心意，但希望借此与当地携手合作，为生活困难的家庭提供更多支持，让他们逐步改善生活条件。他也衷心感谢各界热心人士、善心人士及远近各地善男信女，长期以来对天后宫各项慈善公益活动给予信任与支持。正是大家的爱心汇聚，才使各项善举得以持续开展，让更多有需要的家庭感受到社会的关怀与温暖。
-
-值得一提的是，土龙木坊天后宫理事会因积极参与慈善公益活动，最近获得富利坊越南祖国阵线委员会表彰，充分体现当地对其热心公益、服务社会的肯定。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_16/img-5848-4503-2875.jpeg?w=800&ssl=1&quality=75" alt="IMG_5848.jpeg-nguoi-hoa"></div><p align="center"><em>IMG_5848.jpeg-nguoi-hoa</em></p>
-
-天后宫副会长陈永安（右二）代表天后宫领奖。天后宫供图
-
-標籤：土龙木坊天后宫、平阳坊、李振发、仁建、大团结屋、林同省、越南祖国阵线委员会、慈善公益活动、生活困难、富利坊
-
-
----
-### 阮仲义大将：以实际成效和人民参与作为衡量准绳
-
-*2026-12-16 14:48｜更新：2026-12-16 16:56｜秋怀－孟胜*
-
-12月16日上午，胡志明市人委会举行“全民建设强大、现代化国防”运动启动仪式。
-
-党中央政治局原委员、原国家主席阮明哲，党中央政治局原委员、党中央书记处原常务书记黎鸿英大将出席仪式。
-
-党中央政治局委员、党中央书记、越南人民军总政治局主任阮仲义大将，党中央政治局委员、胡志明市市委书记陈留光，党中央委员、国防部副部长范怀南上将，越南人民军副总参谋长阮伯力中将，越南人民军总政治局副主任黎明光中将，第七军区政委陈荣玉中将出席并指导启动仪式。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_16/2-1797380558676-8844901753954587660-8844901753954587660-100e2e256211aa9d45ea5b40dc3fe107-7671-8565-8784-1678.jpg?w=800&ssl=1&quality=75" alt="2 1797380558676-8844901753954587660-8844901753954587660-100e2e256211aa9d45ea5b40dc3fe107-7671-8565.jpg"></div><p align="center"><em>2 1797380558676-8844901753954587660-8844901753954587660-100e2e256211aa9d45ea5b40dc3fe107-7671-8565.jpg</em></p>
-
-﻿各位代表在胡志明市司令部院内的胡志明主席雕像前献花、上香。图：越勇
-
-党中央委员、胡志明市市委副书记、胡志明市人委会主席黎国峰，胡志明市人委会副主席、启动仪式组委会主任陈文柒出席仪式。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_16/3-1797382180745-8844901753954587660-8844901753954587660-72289212ca5e929547cf3ff9941c7866-6917-6052-9637-9313.jpg?w=800&ssl=1&quality=75" alt="3 1797382180745-8844901753954587660-8844901753954587660-72289212ca5e929547cf3ff9941c7866-6917-6052.jpg"></div><p align="center"><em>3 1797382180745-8844901753954587660-8844901753954587660-72289212ca5e929547cf3ff9941c7866-6917-6052.jpg</em></p>
-
-﻿各位代表举行升旗仪式。图：越勇
-
-阮仲义大将在仪式上发表指导意见时强调，这是一项全民运动，其中人民是主体，武装力量是核心。各级党委、地方政府和整个政治系统有责任领导、指导和组织实施。运动的结果必须以实质效果、人民的参与以及建设全民国防中的具体转变来评价。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_16/4-1797387687818-8844901753954587660-8844901753954587660-9557c65e369c42a5bce2132167aaa9cc-3779-271-6428-5529.jpg?w=800&ssl=1&quality=75" alt="4 1797387687818-8844901753954587660-8844901753954587660-9557c65e369c42a5bce2132167aaa9cc-3779-271.jpg"></div><p align="center"><em>4 1797387687818-8844901753954587660-8844901753954587660-9557c65e369c42a5bce2132167aaa9cc-3779-271.jpg</em></p>
-
-﻿阮仲义大将在启动仪式上发表指导意见。图：越勇
-
-阮仲义大将要求保持党对武装力量和国防、安全事业的绝对、直接、全面领导；提高国家管理效能，在组织实施运动中强调负责人的责任。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_16/5-1797394234854-5089444651203917330-5089444651203917330-95997a7588f21d04682b09187a7b2dff-4149-4942-9177-2333.jpg?w=800&ssl=1&quality=75" alt="5 1797394234854-5089444651203917330-5089444651203917330-95997a7588f21d04682b09187a7b2dff-4149-4942.jpg"></div><p align="center"><em>5 1797394234854-5089444651203917330-5089444651203917330-95997a7588f21d04682b09187a7b2dff-4149-4942.jpg</em></p>
-
-各武装力量方阵参加启动仪式。图：越勇
-
-为巩固“民心阵势”，阮仲义大将建议越南祖国阵线和各政治—社会组织发挥集合、动员、监察、在人民中营造共识的角色。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_16/6-1797396367365-5089444651203917330-5089444651203917330-91edc0d1d146e6b15fb82c357d30e4aa-3172-9390-7625-7003.jpg?w=800&ssl=1&quality=75" alt="6 1797396367365-5089444651203917330-5089444651203917330-91edc0d1d146e6b15fb82c357d30e4aa-3172-9390.jpg"></div><p align="center"><em>6 1797396367365-5089444651203917330-5089444651203917330-91edc0d1d146e6b15fb82c357d30e4aa-3172-9390.jpg</em></p>
-
-﻿各武装力量方阵参加启动仪式。图：越勇
-
-武装力量继续做好民运工作，帮助人民发展经济；参与防范天灾、疫病和救援。与此同时，加强捍卫党的思想基础，主动斗争反对错误、敌对观点以及分裂全民族大团结的行为。
-
-阮仲义大将强调，胡志明市的先锋作用应通过具体成果、有效模式和影响广泛的创新做法来体现，为与全国一道建设强大、现代化的全民国防体作出贡献。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_16/7-1797396766224-5089444651203917330-5089444651203917330-9b676a6f600f32ba0ec5fcba738c6eb3-967-9028-735-9310.jpg?w=800&ssl=1&quality=75" alt="7 1797396766224-5089444651203917330-5089444651203917330-9b676a6f600f32ba0ec5fcba738c6eb3-967-9028.jpg"></div><p align="center"><em>7 1797396766224-5089444651203917330-5089444651203917330-9b676a6f600f32ba0ec5fcba738c6eb3-967-9028.jpg</em></p>
-
-﻿武装力量参加启动仪式。图：越勇
-
-阮仲义大将建议中央各部委、部门和各地方抓紧将政府总理第38号《指示》具体化为行动计划，为在12月22日全民国防盛会期间启动该运动做好准备。各新闻媒体机关须介绍有效做法，明确人民可以参与的具体事项，以及这项运动带来的切实利益。
-
-標籤：全民国防、现代国防、武装力量、国防事业、安全事业、全民运动、民心阵势、越南祖国阵线、政治社会组织、民运工作
-
-
----
-### 胡志明市在吸引外商直接投资方面实现突破
-
-*2026-12-15 22:12｜更新：2026-12-16 14:48*
-
-据越通社报道，2026年全年注册外资总额预计达220亿美元，为原定计划的两倍，胡志明市继续在全国吸引外商直接投资（FDI）方面保持领跑地位。外资流向主要集中在海港基础设施、半导体、数据中心及国际金融等关键领域。
-
-外资向战略基础设施和高新技术领域加速转移
-
-根据胡志明市人委会在刚刚举行的第十一届市人民议会第八次会议上所作的报告，2026年全年全市吸引外资总额预计达220亿美元，达到年初设定110亿美元计划目标的两倍。这一亮眼成绩有力推动了胡志明市2026年地区生产总值（GRDP）增速预计达到10.12%。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_15/potal-tp-ho-chi-minh-chu-dong-don-dong-von-fdi-chien-luoc-9168974-2-8239-2304.jpg?w=800&ssl=1&quality=75" alt="位于丐密工业区的韩国外商直接投资（FDI）项目——晓星维纳化工有限责任公司（Hyosung Vina Chemicals）总投资额达13亿美元的聚丙烯（PP）生产工厂及液化石油气（LPG）地下储库综合体一角。图自越通社"></div><p align="center"><em>位于丐密工业区的韩国外商直接投资（FDI）项目——晓星维纳化工有限责任公司（Hyosung Vina Chemicals）总投资额达13亿美元的聚丙烯（PP）生产工厂及液化石油气（LPG）地下储库综合体一角。图自越通社</em></p>
-
-财政部统计局公布的数据显示，2026年前11个月，全国注册外商直接投资（FDI）总额达581.1亿美元，较2025年同期增长72.5%。其中，胡志明市吸引外资205.2亿美元，占全国总量的35.3%。
-
-从引资结构来看，胡志明市的新批项目与增资扩产项目均实现双增长。前11个月，该市新批外资达103.6亿美元，占全国的32.8%；增资（调整投资）资金达57.6亿美元，占比近31.9%。
-
-资金流向不仅持续扩大规模，更集中投向战略性基础设施和高新技术项目。值得注意的是，在海运基础设施领域，总投资额近129万亿元（约合49.23亿美元）的芹耶国际中转港项目正受到特别关注。该项目由越南航海总公司（VIMC）、西贡港股份公司与瑞士地中海航运公司（MSC）旗下码头投资有限公司（Terminal Investment Limited Holding S.A，持股49%）组成的合资企业合作投资建设。
-
-在高新技术与数据中心领域，经济合作与发展组织（OECD）发布关于越南半导体生态系统的报告显示，截至2025年底，胡志明市以54个半导体外商直接投资（FDI）项目领跑全国，总投资额超过51亿美元。
-
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5gaIqUjVDbaIra8wi08ulhOiFDrsfs52g0v4JU5uJDf3KMnHBW_G2KEdNtB7KIa9JjXY-vRDa6AIvpJDSBD-_zErVvG0HZWWVFZyDF1WyBS0EY5B9fEPgryH5mh1mCXL1g/vnanet_potal-tp-ho-chi-minh-chu-dong-don-dong-von-fdi-chien-luoc-9168974-1.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-2026年，胡志明市批准了位于新富中工业园区（古芝）、总投资达21亿美元的“AI工厂”数据中心项目。12月3日，位于胡志明市高科技园区的Starmason数据中心综合体正式破土动工，该项目总投资逾4.8亿美元，由新加坡胜科城镇发展有限公司（Sembcorp Development，持股49%）与越南BB Holding（持股51%）合资建设。
-
-各大国际投资者持续扩大在胡志明市的业务布局。12月1日，已在越南累计投放逾15亿新元的新加坡淡马锡控股（Temasek Holdings）董事会代表与胡志明市领导举行工作会谈，探讨追加投资大型数据中心项目，以及推动胡志明市与新加坡银行体系之间的金融互联互通。
-
-据胡志明市财政厅厅长黄武坦介绍，市各厅、部门以及各工业园区、高科技园区管委会正按周跟踪各个项目的审批材料进度与资金到位情况，明确界定经办机构和办结时限；与此同时，提前筹备好在规划、用地和基础设施方面均已具备条件的高质量“净地”项目清单。
-
-迈入被确定为“加速发展之年”的2027年，胡志明市正根据市委常委会关于贯彻落实党中央政治局第10号《决议》的第34号行动计划，大力推动外商直接投资向高质量方向转型升级；同时，将其与越南国际金融中心（胡志明市）的正式运营、设立与丐密下海港联动的自由贸易区，以及实施2025—2050年阶段总体规划紧密结合。
-
-胡志明市人委会副主席阮功荣强调，除充分用好《都市发展法》赋予的特殊机制及发挥传统增长动能外，本市还将全力促进来自国际金融中心、自由贸易区、海港、物流、科技创新和数字化转型等领域的新动能；同时，不断提升两级地方政府的运行效能，持续扩大招商引资，推动经济社会实现可持续发展。
-
-標籤：胡志明市、外商直接投资、FDI、芹耶国际中转港、半导体、数据中心、国际金融中心、自由贸易区、西贡解放日报
-
-
----
-### 12月16日天气：冷空气南下北部 河内阴雨寒冷 山区严寒
-
-*2026-12-16 08:40｜更新：2026-12-16 11:42｜黎富*
-
-12月16日，冷空气继续向南扩散，导致北部东区和清化省出现降雨、寒冷天气，部分高山区气温降至12摄氏度以下。河内天气寒冷，时有降雨。海上东北风增强，海浪高5米。
-
-据国家气象水文中心消息，冷空气已逼近我国北部边境地区。北部东区出现降雨和小雨。凌晨1时，气温普遍为14至17摄氏度，局部地区超过17摄氏度；北部山区为11至14摄氏度。
-
-据预报，12月16日上午，冷空气将影响北部东北面地区，随后扩展至北部东面其他地区、中部北面地区以及北部西区。陆地东北风风力为2至3级，沿海地区为3至4级。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_16/1797381017459-257261487127308964-6554211000358836160-cff6fad6fb6fcaaa04c929618d26a60c-1940-5794.jpg?w=800&ssl=1&quality=75" alt="冷空气导致雷雨和寒冷天气。图：越通社"></div><p align="center"><em>冷空气导致雷雨和寒冷天气。图：越通社</em></p>
-
-在海上，自12月16日起，北部湾东北风将增强至6级，阵风7至8级，海浪高2至3米，海上波涛汹涌。
-
-首都河内天气预报多云，时有降雨和阵雨。东北风2至3级。天气寒冷。最低气温14至16摄氏度。最高气温16至18摄氏度。
-
-南部地区多云，白天晴朗，南部东区局部出现炎热天气；傍晚和夜间局部有阵雨和雷雨。东北风转偏东风2至3级。最低气温24至27摄氏度。最高气温32至35摄氏度，南部东区局部超过35摄氏度。
-
-胡志明市多云，白天晴朗，有地方出现炎热天气，夜间无雨。东北风转偏东风2至3级。最低气温25至27摄氏度。最高气温33至35摄氏度，局部超过35摄氏度。
-
-標籤：冷空气、雷雨、寒冷天气、东北风、东北部地区、国家气象水文中心、北部湾、海浪、阵雨、气温
-
-
----
-### 五秩梨园薪火传 粤韵悠扬谱新篇
-
-*2026-12-16 08:36｜更新：2026-12-16 10:12｜仁建*
-
-值统一粤剧团成立50周年之际，胡志明市统一粤剧团于12月15日晚在温莎大酒店举行庆典联欢晚宴。胡志明市民族与宗教厅副厅长曾福禄、市越南祖国阵线委员会、堤岸坊、各华人会馆、《西贡解放报》华文电子版代表、各位顾问、嘉宾，及剧团艺人齐聚一堂，共同回顾剧团半世纪以来的发展历程，见证粤剧艺术薪火相传的成果。
-
-庆典上，统一粤剧团顾问会会长丁文森致辞，热烈欢迎各界嘉宾莅临，并感谢社会各界长期以来对剧团的关心与支持，同时肯定历代团员为传承粤剧艺术、推动剧团发展所付出的努力，期盼未来继续携手共创佳绩。
-
-团长黄翠霞介绍，统一粤剧团经胡志明市文化新闻厅批准，于1976年12月15日正式成立。创团以来，剧团除在原第五郡三多戏院演出外，也先后前往守德、边和、平阳和其他省市，为广大群众献上粤曲、粤剧表演。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_16/9cbb49eb-3390-4408-a8c0-414a72acc821-877-91.jpeg?w=800&ssl=1&quality=75" alt="市各少数民族文学艺术协会、穗城会馆、统一粤剧团成员和顾问会代表，一起切生日蛋糕，庆祝剧团成立50周年。仁建/摄"></div><p align="center"><em>市各少数民族文学艺术协会、穗城会馆、统一粤剧团成员和顾问会代表，一起切生日蛋糕，庆祝剧团成立50周年。仁建/摄</em></p>
-
-1995年，剧团参加全国专业舞台汇演，荣获越南文化通讯部颁发的特别奖，另有7位艺人分别获得金、银、铜奖。1998年，参加胡志明市秋季舞台联欢演出；2016年加入胡志明市各少数民族文学艺术协会，并获市人民委员会颁发成立40周年纪念旗。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_16/img-5825-32-8846.jpeg?w=800&ssl=1&quality=75" alt="IMG_5825.jpeg-nguoi-hoa"></div><p align="center"><em>IMG_5825.jpeg-nguoi-hoa</em></p>
-
-各位领导、会馆、嘉宾和顾问会祝贺统一粤剧团成立50周年。仁建/摄
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_16/1000044423-5678-449.jpg?w=800&ssl=1&quality=75" alt="chung.jpg"></div><p align="center"><em>chung.jpg</em></p>
-
-她特别指出，自2017年以来，剧团在市文化体育厅及市各少数民族文学艺术协会的支持下，获得活动方向指导及演出经费，为推广传统舞台艺术、服务华人同胞创造了有利条件。
-
-黄翠霞衷心感谢市人民委员会、市文化体育厅、市民族与宗教厅、胡志明市各少数民族文学艺术协会、穗城会馆及历届顾问会多年来给予的关心与支持，协助剧团购置戏服、道具、培养新秀及开展演出。她表示，剧团将继续团结奋斗，提升艺术水平，传承粤剧文化，更好地为胡志明市及全国华人同胞服务。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_16/img-5826-8911-8764.jpeg?w=800&ssl=1&quality=75" alt="IMG_5826.jpeg"></div><p align="center"><em>IMG_5826.jpeg</em></p>
-
-市各少数民族文学艺术协会主席张四妹向统一粤剧团各位团员作出表彰。仁建/摄
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_16/img-5827-5188-8100.jpeg?w=800&ssl=1&quality=75" alt="IMG_5827.jpeg"></div><p align="center"><em>IMG_5827.jpeg</em></p>
-
-市各少数民族文学艺术协会原主席陈耀枝向统一粤剧团各位团员作出表彰。仁建/摄
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_16/img-5830-6255-501.jpeg?w=800&ssl=1&quality=75" alt="IMG_5830.jpeg-nguoi-hoa"></div><p align="center"><em>IMG_5830.jpeg-nguoi-hoa</em></p>
-
-市各少数民族文学艺术协会常委梁鸿德向统一粤剧团各位顾问作出表彰。仁建/摄
-
-值此成立50周年之际，剧团表示深切缅怀并感念历年来为剧团发展作出贡献的先贤与艺人，包括已故总团长何锦棠、何德明，已故艺人张锦洪、梁玉燕、杨锦全，以及顾问会已故会长黄远扬、常务副会长曾炳洪等，感念他们为粤剧艺术传承所付出的心血与努力。
-
-市各少数民族文学艺术协会主席张四妹致辞时指出：50年来，统一粤剧团秉持对艺术的热爱与坚守，团结历代艺人、演员及乐师，致力传承和弘扬粤潮传统戏曲艺术，为胡志明市华人社区文化生活作出了积极贡献。
-
-粤剧戏曲不仅是独具特色的表演艺术，也是华人非物质文化遗产的重要组成部分。剧团多年来坚持传统语言、音乐、曲调及表演艺术的传承，促进世代之间的文化交流，也为丰富胡志明市多元文化艺术生活发挥了积极作用。
-
-统一粤剧团是本协会大家庭的重要成员。在此，我谨代表协会，向50年来为剧团发展付出心血的历届领导、艺人、演员、乐师，以及所有关心和支持剧团的各界人士，致以诚挚的感谢与敬意。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_16/img-5834-1906-3757.jpeg?w=800&ssl=1&quality=75" alt="IMG_5834.jpeg-nguoi-hoa"></div><p align="center"><em>IMG_5834.jpeg-nguoi-hoa</em></p>
-
-统一粤剧团顾问会会长丁文森代表顾问会向市越南祖国阵线委员会“为穷人”基金捐助1000万元。仁建/摄
-
-张四妹强调，未来，本协会将继续与剧团携手合作，提升演出质量，推动传统戏曲艺术传承与发展，更好地服务华人同胞，为胡志明市文化艺术事业作出贡献。
-
-庆典当晚，胡志明市各少数民族文学艺术协会向剧团团员及顾问颁发奖状，以表彰他们多年来为传统艺术传承所作出的贡献。统一粤剧与团顾问会，则向市各少数民族文学艺术协会、穗成会馆和各位顾问赠送纪念章，表达衷心谢意。值此，穗城会馆向各位团员赠送红包祝贺。
-
-此外，为回馈社会、传递爱心，剧团顾问会分别向胡志明市越南祖国阵线委员会“为穷人”基金及堤岸坊越南祖国阵线委员会“为穷人”基金各捐助1000万元，作为关怀社会的一面。
-
-联欢晚宴期间，优秀艺人林振威、艺人廖嘉玉、艺人龚志雄先后登台献唱，现场气氛热烈欢快。整场庆典在欢声笑语中圆满举行，也为统一粤剧团半世纪的艺术历程留下了美好而难忘的一页。
-
-以下为统一粤剧团与顾问会向各单位与顾问赠送纪念章。仁建/摄
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_16/img-5837-5317-4071.jpeg?w=800&ssl=1&quality=75" alt="IMG_5837.jpeg"></div><p align="center"><em>IMG_5837.jpeg</em></p>
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_16/img-5838-7461-5422.jpeg?w=800&ssl=1&quality=75" alt="IMG_5838.jpeg"></div><p align="center"><em>IMG_5838.jpeg</em></p>
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_16/img-5831-674-335.jpeg?w=800&ssl=1&quality=75" alt="IMG_5831.jpeg"></div><p align="center"><em>IMG_5831.jpeg</em></p>
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_16/img-5832-3938-6996.jpeg?w=800&ssl=1&quality=70" alt="IMG_5832.jpeg"></div><p align="center"><em>IMG_5832.jpeg</em></p>
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_16/img-5833-2510-428.jpeg?w=800&ssl=1&quality=75" alt="IMG_5833.jpeg"></div><p align="center"><em>IMG_5833.jpeg</em></p>
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_16/img-5835-6744-6150.jpeg?w=800&ssl=1&quality=75" alt="IMG_5835.jpeg"></div><p align="center"><em>IMG_5835.jpeg</em></p>
-
-优秀艺人林振威与廖嘉玉倾情演唱。仁建/摄
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_16/img-5836-8583-6500.jpeg?w=800&ssl=1&quality=65" alt="IMG_5836.jpeg"></div><p align="center"><em>IMG_5836.jpeg</em></p>
-
-众多歌迷与优秀艺人林振威与廖嘉玉合照。仁建/摄
-
-標籤：统一粤剧团、成立50周年纪念、市各少数民族文学艺术协会、张四妹、胡志明市民族与宗教厅、曾福祿、顾问会、丁文森、黄翠霞、仁建
-
-
----
-### 阮越辛因涉嫌两项罪名被起诉与暂拘
-
-*2026-12-15 15:58｜更新：2026-12-15 22:17｜阮新*
-
-12月15日，胡志明市公安厅调查警察机关已对阮越辛（1993年出生，家住新兴坊）作出嫌犯起诉《决定》并实施暂拘令，以调查其“利用民主自由权利侵犯国家利益以及组织、个人合法权益”和“在民事交易中放高利贷”两项罪名。
-
-根据收集到的相关资料与证据，12月15日，胡志明市公安厅调查警察机关已根据《刑法》的第331条第2款和第201条第2款对分别犯下“利用民主自由权利侵犯国家利益以及组织、个人合法权益”和“在民事交易中放高利贷”罪名的阮越辛作出案件、嫌犯起诉《决定》并实施暂拘令。上述《决定》与命令均已获得胡志明市人民检察院批准通过。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_15/anh-khoi-to-bat-giam-nguyen-viet-sin-ve-2-toi-danh-3-4285-9546-9731-4280.jpg?w=800&ssl=1&quality=75" alt="胡志明市公安厅已阮越辛作出起诉并实施暂拘。图：公安提供"></div><p align="center"><em>胡志明市公安厅已阮越辛作出起诉并实施暂拘。图：公安提供</em></p>
-
-据初步调查结果显示，2023年1月29日，当交警工作组正在前江省（现为同塔省）管威四岔路口区域执行巡逻、检查与交通疏导任务时，阮越辛已擅自拍摄工作组执法画面，自行剪辑视频后公开发布在其名为“Nguyễn Sin”的脸书个人账号上。
-
-在公安机关核查之时，该帖文已获得超过1万次互动表态及超过800条评论。
-
-在接受调查机关审讯时，阮越辛供认自己是上述脸书账号的管理者与使用者，直接负责视频的剪辑与发布。阮越辛同时供称，自己并不知晓该交警工作组的执勤计划，也无法确定工作组的执法行为是否符合规定，但仍执意发布相关内容，旨在博取流量互动、塑造个人网络形象并在社交媒体上制造传播效应。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_15/1-khoi-to-bat-giam-nguyen-viet-sin-ve-2-toi-danh-1-9592-672-1537-2272.jpg?w=800&ssl=1&quality=75" alt="1-khoi-to-bat-giam-nguyen-viet-sin-ve-2-toi-danh-1-9592-672.jpg"></div><p align="center"><em>1-khoi-to-bat-giam-nguyen-viet-sin-ve-2-toi-danh-1-9592-672.jpg</em></p>
-
-阮越辛因涉嫌两项罪名被正式起诉。图：公安提供
-
-调查机关确定，发布未经核实的信息并附带侮辱性言辞及错误定性指责，不仅严重损害了相关个人的名誉与信誉，同时也对交警部门乃至整个公安队伍的形象造成了负面影响。
-
-此外，公安机关还确定，阮越辛曾以每月5%至10%的利率对外放贷。经核实其中5笔借贷交易，阮越辛从中非法牟利逾3亿3000万元。
-
-目前，胡志明市公安厅调查警察机关正继续巩固相关资料与证据，扩大调查与核实范围，以依法严惩各项违法行为。
-
-標籤：胡志明市、市公安厅、调查警察机关、阮越辛、滥用民主自由权利侵犯国家利益以及组织、个人合法权益、在民事交易中放高利贷、刑法、同塔省、管威四岔路口区域
-
-
----
-### 黎明兴总理：岘港需集中落实三大战略转型
-
-*2026-12-15 15:42｜更新：2026-12-15 21:35*
-
-据越通社报道，12月15日，政府总理黎明兴在岘港市行政中心出席至2050年和至2075年愿景岘港市总体《规划》公布仪式暨2026年投资促进会议。
-
-会议上，黎明兴总理向岘港市颁发了已获批准的岘港市总体规划决定书。据此，规划覆盖全市行政边界，包括黄沙特区和法律规定管理范围内的海域空间，自然面积约1万1870平方公里，这是行政单位重组后统一组织发展空间的重要基础。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_15/potal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221086-3837-4263.jpeg?w=800&ssl=1&quality=75" alt="政府总理黎明兴在仪式上发表讲话。"></div><p align="center"><em>政府总理黎明兴在仪式上发表讲话。</em></p>
-
-总体规划提出目标是到2050年，岘港市成为生态、现代、智慧、富有特色、安全、宜居、具有吸引力和国际地位的海滨城市，是国家重要增长重地；至2075年愿景，岘港连接全球，跻身亚洲领先特色城市组，并逐步满足特殊城市标准。
-
-黎明兴总理在讲话中指出，岘港具有经济、社会、国防、安全战略位置，是中部—西原地区大城市、发展动力和中心，是东西经济走廊的东部门户。岘港在自然、文化历史传统和人民方面拥有许多潜力和优势，基础设施系统得到同步、现代投资发展，具有高度连接性。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_15/potal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221122-7839-7671.jpeg?w=800&ssl=1&quality=75" alt="potal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221122.jpeg"></div><p align="center"><em>potal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221122.jpeg</em></p>
-
-黎明兴总理向岘港市颁发该市总体规划决定书。
-
-黎明兴总理对城市总体规划采用多极、多中心、多层级、多层次的都市链模式，结构为“3区—3极—2轴—4走廊”等给予高度评价。为有效落实至2050年和至2075年愿景城市规划，黎明兴总理建议岘港市集中落实好三大战略转型：从扩大空间转向提高空间组织效率；从主要依靠开发基于自然优势的增长转向基于生产率、技术、创新和人力资源质量的增长；从区域发展中心转变为具有连接国内和国际市场、供应链能力的重要增长重地。
-
-关于今后重点任务和措施，黎明兴总理要求该市抓紧将规划具体化为各项计划、方案，按“明确人、明确事、明确责任、明确进度、明确结果”精神分配资源；整合、连接各发展空间；明确每个区域、每个中心和经济增长走廊的作用和职能。
-
-黎明兴总理建议岘港集中实现战略基础设施和区域连接突破，推进工业园区、经济区、城市中心、生产服务中心与高速公路系统、海港和大型交通枢纽连接。
-
-黎明兴总理还指出，必须强力改革投资环境，解决瓶颈并提高执行责任；继续按权限审查、简化行政手续，推进数字化转型，降低民众、企业合规成本；集中处理土地、征地拆迁、投资审批流程中遇到的困难，加强中央和地方之间的密切配合。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_15/potal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221073-6201-2198.jpeg?w=800&ssl=1&quality=75" alt="potal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221073.jpeg"></div><p align="center"><em>potal-thu-tuong-le-minh-hung-du-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-9221073.jpeg</em></p>
-
-黎明兴总理参观岘港市规划沙盘模型。
-
-黎明兴总理肯定，今天公布的规划不仅为岘港、中部—西原地区和全国开辟新发展空间，还为该市迎接高质量、长期投资流创造条件。岘港需集中吸引四个具有引领性领域的投资。
-
-值此机会，黎明兴总理代表政府感谢投资者、企业和国际组织信任选择岘港乃至越南投资、合作。相信，岘港将把规划愿景转化为有效项目，把投资信心转化为实质增长资源，把增长成果转化为民众日益美好的生活。
-
-值此机会，岘港市还颁发13个项目投资批准决定、投资登记证和投资者选择结果批准决定，投资总额超过136万亿元。会议还举行与国内外伙伴7份谅解备忘录、合作协议交接仪式，集中于该市有潜力和发展方向的领域，如可再生能源、农业、旅游、文化产业、国际金融、绿色金融、数字金融和碳信用市场。
-
-標籤：岘港市、总体规划、投资促进会议、行政中心、黄沙特区、经济走廊、都市链、战略转型、空间组织、生产率
-
-
----
-### 胡志明市公安厅启动春节打击镇压罪犯高峰行动
-
-*2026-12-15 11:12｜更新：2026-12-15 14:23｜阮新*
-
-12月15日上午，胡志明市公安厅举行治安复杂区域整治暨2027丁未年春节严厉打击、镇压各类罪犯高峰行动出征仪式。
-
-党中央委员、胡志明市市委副书记、市人委会主席黎国峰出席并作指导讲话；胡志明市市委常务处委员、市公安厅厅长梅煌中将主持仪式。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_15/anh-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-17-506-5899-9718-9237.jpg?w=800&ssl=1&quality=75" alt="各单位整装出征。图：阮新"></div><p align="center"><em>各单位整装出征。图：阮新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_15/1-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-1-7489-1403-1763-2010.jpg?w=800&ssl=1&quality=75" alt="1-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-1-7489-1403.jpg"></div><p align="center"><em>1-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-1-7489-1403.jpg</em></p>
-
-﻿胡志明市公安厅出征开展春节打击罪犯高峰行动。图：胡志明市公安厅
-
-在斯次出征行动中，胡志明市公安厅在16个小辖区部署40个工作组，专门执行治安复杂区域的转化整治任务。与此同时，公安在西贡坊白腾码头公园及头顿坊星晨—滨亭港区域同步举行水路警务巡防出征仪式。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_15/2-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-23-1969-6016-4216-7536.jpg?w=800&ssl=1&quality=75" alt="2-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-23-1969-6016.jpg"></div><p align="center"><em>2-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-23-1969-6016.jpg</em></p>
-
-﻿胡志明市人委会主席黎国峰在出征仪式上致辞。图：阮新
-
-梅煌中将要求，在为期两个月的高峰行动期内，全市公安必须以更高的目标、更大的力度和更果断的措施扎实推进各项工作。各单位要最大限度集中警力与装备，坚决打击各类违法犯罪活动，力争在高峰行动期间即完成2027年全年工作指标的至少35%。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_15/3-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-1-9358-8280-9875-6697.jpg?w=800&ssl=1&quality=75" alt="3-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-1-9358-8280.jpg"></div><p align="center"><em>3-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-1-9358-8280.jpg</em></p>
-
-T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图：胡志明市公安厅
-
-全市各级公安单位、地方公安机关要大力发扬“最纪律、最忠诚、最亲民”的“三最”竞赛精神，紧密结合“主动、创新、专业、高效”的行动方针。
-
-其中，着重从基层源头解决复杂的社会治安隐患，将其与建设“无毒辖区”紧密结合；主动发现、及时遏制并严厉打击各类刑事犯罪与社会弊端现象，全力保障重点目标以及各节日庆典、迎春贺岁活动的绝对安全。
-
-胡志明市人委会主席黎国峰在仪式上致辞时充分肯定并表彰了市公安力量过去一段时期在维护社会秩序治安方面作出的突出贡献。他对市公安厅开展此次增派力量整治重点复杂区域的高峰行动，并将其与“力争到2030年把胡志明市建设成为无毒城市”目标相结合的做法给予高度评价。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_15/4-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-22-4303-2709-5136-6307.jpg?w=800&ssl=1&quality=75" alt="4-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-22-4303-2709.jpg"></div><p align="center"><em>4-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-22-4303-2709.jpg</em></p>
-
-﻿参加出征仪式的胡志明市公安厅力量。图：阮新
-
-黎国峰同志要求胡志明市公安厅抓紧对各辖区治安形势进行全面梳理与评估，精准锁定存在潜在复杂因素的重点区域、线路、地段和突出问题，集中力量加以整治。各厅、部门、祖国阵线及各社政团体要与公安力量密切配合，同步落实保障和改善民生及犯罪预防综合措施，充分发挥整个政治体系的强大合力。
-
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_15/5-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-20-6822-323-8049-1223.jpg?w=800&ssl=1&quality=75" alt="5-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-20-6822-323.jpg"></div><p align="center"><em>5-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-20-6822-323.jpg</em></p>
-
-启动仪式结束后，梅煌中将随即下达出征命令，各警力同步奔赴一线执行任务。
-
-与此同时，在全市168个坊、乡及昆岛特区，基层公安也同步举行出征仪式，展现主动防范、严厉打击和镇压各类罪犯、从基层一线筑牢社会治安防线的坚定决心。
-
-標籤：胡志明市、市公安厅、168个坊、乡及昆仑岛特区、黎国峰、市人委会主席、梅煌中将、2027丁未年春节、严厉打击、镇压各类罪犯高峰行动
 
 
 ---
@@ -1202,34 +1222,6 @@ Vingroup集团善心基金会代表冯氏美丽在仪式上表达了对革命先
 
 
 ---
-### 越美企业座谈会：连接资金、技术和市场，促进共同繁荣
-
-*2026-12-16 17:35*
-
-据越通社报道， 当地时间12月15日，在美国迈阿密市，值越南党中央总书记、国家主席苏林赴美工作访问并出席二十国集团（G20）领导人峰会之际，越南财政部长吴文俊主持题为“连接资金、技术和市场，促进共同繁荣”的越美企业座谈会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fpotal-toa-dam-doanh-nghiep-viet-hoa-ky-ket-noi-nguon-von-cong-nghe-va-thi-truong-vi-su-thinh-vuong-chung-8723-3337.jpg&q=75" alt="越美企业座谈会。图自越通社"></div><p align="center"><em>越美企业座谈会。图自越通社</em></p>
-
-据越通社记者从迈阿密发回的报道，座谈会由越南财政部与国际谅解商业理事会（BCIU）、King & Spalding律师事务所和苹果集团联合举办，吸引多个部委、地方领导，越南典型企业，以及美国集团、金融机构、投资基金和投资贸易促进机构代表参加。
-
-吴文俊部长在开幕致辞中表示，越美全面战略伙伴关系正为促进经济、贸易和投资合作务实、平衡、可持续和互利发展创造有利基础。2026年前11个月，双边贸易额突破2000亿美元。越南吸引FDI 资金581.1亿美元，同比增长72.5%。面向2045年成为高收入发达国家目标，越南积极推进体制革新、发展战略基础设施、提高人力资源质量并推动科学技术、创新创意、数字化转型。
-
-吴文俊部长期待美国企业不仅扩大在越生产经营，还参与创建新经济产业、新价值链和长期增长动力，聚焦双向金融与投资；高科技与创新创意；基础设施、能源和物流，将技术与长期资金动员和风险管理解决方案相结合。
-
-苹果集团代表在座谈会上发言，祝贺越南经济贸易取得的突出成就，欢迎两国签署对等税收协定，为投资、贸易合作增添动力。此外，苹果高度评价越南在税收、海关、风险控制和改善营商环境方面的改革努力，肯定越南已成为全球生产中心，同时表示愿扩大投资、推动绿色清洁生产，并在全球供应链中与越南科技企业界开展更紧密的合作。
-
-讨论环节中，代表们深入交流新合作机会和模式、解决投资障碍以及从2027年开展具体计划、项目的可能性。许多意见集中于巨大能源需求和美国的支持潜力（包括可再生能源与和平利用核能），建议支持Meta技术项目、海关改革—数字化、财政政策、修改《投资法》和承包商税务制度，以及迈阿密和佛罗里达州在吸引三方投资和拓展拉美、加勒比市场中的桥梁作用。
-
-关于今后路线图，吴文俊部长建议加强两国企业与佛罗里达、迈阿密和美洲伙伴对接，研究连接美国投资者与国家创新中心（NIC）、国际金融中心和越南科技社群的计划。
-
-吴文俊部长还建议利用2027 APEC“越南年”、世界贸易中心协会全球商业论坛（预计2027年4月在越南举行）以及佛罗里达企业代表团预计2028年初访越，推动可行项目。
-
-此前，吴文俊部长与苹果集团亚太区执行总监迈克·奥吉尔和代表卡罗琳·吴举行工作会谈。双方就苹果在越南活动情况、为投资、经营、进出口创造便利的解决方案以及扩大研发合作、提高供应链能力方向交换了意见。
-
-標籤：越南、越美全面战略伙伴关系、美国、党中央总书记、国家主席、苏林、二十国集团（G20）领导人峰会、财政部、吴文俊、越美企业座谈会
-
-
----
 ### 茉莉园坊就重建吴嘉嗣公寓楼群征求居民意见
 
 *2026-12-16 17:06｜廷裕*
@@ -1262,7 +1254,7 @@ Vingroup集团善心基金会代表冯氏美丽在仪式上表达了对革命先
 
 胡志明市公安厅调查警察机关12月15日表示，刚成功侦破两个非法贩卖、储藏及组织使用毒品的团伙，共起诉65名嫌犯。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_15/cong-an-tphcm-khoi-to-65-bi-can-trong-2-vu-an-ma-tuy-2-2789-2876-1027-7742.png?w=800&ssl=1&quality=75" alt="胡志明市公安厅查获的赃物。图：胡志明市公安厅"></div><p align="center"><em>胡志明市公安厅查获的赃物。图：胡志明市公安厅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_15%2Fcong-an-tphcm-khoi-to-65-bi-can-trong-2-vu-an-ma-tuy-2-2789-2876-1027-7742.png&q=75" alt="胡志明市公安厅查获的赃物。图：胡志明市公安厅"></div><p align="center"><em>胡志明市公安厅查获的赃物。图：胡志明市公安厅</em></p>
 
 据调查警察机关称，经搜查，职能力量已查获大量各类毒品，包括氯胺酮（Ketamine）、甲基苯丙胺（冰毒）、MDMA（摇头丸），以及含有成瘾物质依托咪酯（Etomidate）的电子烟（Pod chill）。
 
@@ -1276,7 +1268,7 @@ Vingroup集团善心基金会代表冯氏美丽在仪式上表达了对革命先
 
 第二起案件源于公安机关在胡志明市新顺坊发现一人非法使用毒品，从而集中斗争，查明多个非法贩卖、储藏及组织使用毒品的团伙。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_15/cong-an-tphcm-khoi-to-65-bi-can-trong-2-vu-an-ma-tuy-4-6955-9508-8702-445.png?w=800&ssl=1&quality=75" alt="cong-an-tphcm-khoi-to-65-bi-can-trong-2-vu-an-ma-tuy-4-6955-9508.png"></div><p align="center"><em>cong-an-tphcm-khoi-to-65-bi-can-trong-2-vu-an-ma-tuy-4-6955-9508.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_15%2Fcong-an-tphcm-khoi-to-65-bi-can-trong-2-vu-an-ma-tuy-4-6955-9508-8702-445.png&q=75" alt="cong-an-tphcm-khoi-to-65-bi-can-trong-2-vu-an-ma-tuy-4-6955-9508.png"></div><p align="center"><em>cong-an-tphcm-khoi-to-65-bi-can-trong-2-vu-an-ma-tuy-4-6955-9508.png</em></p>
 
 ﻿胡志明市公安厅目前正在扩大对两起毒品案件的调查。图：胡志明市公安厅
 
@@ -1296,7 +1288,7 @@ Vingroup集团善心基金会代表冯氏美丽在仪式上表达了对革命先
 
 越捷航空（Vietjet）近日获全球权威品牌价值评估机构 Brand Finance 授予 “2026年全球增长最快的航空公司品牌”（Fastest-growing Airline Brand Globally 2026）称号。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvv2-8940-1190.jpg?w=800&ssl=1&quality=75" alt="越捷航空榮获“2026年全球增长最快的航空公司品牌”称号"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvv2-8940-1190.jpg&q=75" alt="越捷航空榮获“2026年全球增长最快的航空公司品牌”称号"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
 
 根据Brand Finance发布的《2026年全球航空品牌50强》（Airlines 50 2026）报告，越捷航空的品牌价值较去年同期实现翻倍以上增长，增幅高达117%，达到9.06亿美元。这一亮眼成绩使越捷航空跻身全球增速最快的航空品牌行列，并成功入围全球最具价值航空品牌50强。Brand Finance指出，越捷航空的强劲突破得益于其国际航线网络的持续拓展、旺盛的客运需求、多元化的辅助收入来源以及卓越的运营效率。此前在2025年，越捷航空也曾入选Brand Finance东盟最具价值航空品牌榜单，并蝉联越南最具价值航空品牌。
 
@@ -1304,13 +1296,13 @@ Vingroup集团善心基金会代表冯氏美丽在仪式上表达了对革命先
 
 目前，越捷航空正持续拓展国际航线版图，不断加大在运营能力、技术创新及多元化服务方面的投入。公司接连斩获多项国际权威大奖，包括世界旅游大奖（World Travel Awards）颁发的“2026年亚洲领先航空品牌”、亚太航空中心（CAPA）授予的“亚洲年度低成本/混合型航空公司”，以及《世界商业展望》（World Business Outlook）颁发的2026年投资者关系与企业财务战略双料全球大奖。此外，越捷航空还连续多年获评“全球最安全航空公司”之一。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv3-9401-1900.jpg?w=800&ssl=1&quality=75" alt="vvvvvv3.jpg"></div><p align="center"><em>vvvvvv3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv3-9401-1900.jpg&q=75" alt="vvvvvv3.jpg"></div><p align="center"><em>vvvvvv3.jpg</em></p>
 
 越捷航空的可持续发展战略再次获得国际认可，在台湾地区举办的 “ESG交通可持续发展奖” 评选中荣膺金奖
 
 谈及越捷航空在国际市场的发展战略及品牌价值提升路径，越捷航空首席执行官阮青山表示：“越捷航空正致力于转型成为一家全球化的混合型航空公司（Hybrid Airline），将高性价比优势与多元化、高品质的飞行体验有机结合。我们坚定推进国际航线网络拓展、现代化机队投资及数字化转型战略，并持续提升服务品质。这不仅是推动业务增长的坚实基础，更有助于构建可持续的品牌价值，赢得全球旅客及合作伙伴的信赖。凭借累计服务逾3亿人次旅客所积累的信任，越捷航空将继续在世界范围内连接各地目的地，承载机遇、梦想与未来。”
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv1-3921-9566.jpg?w=800&ssl=1&quality=75" alt="VVVVVV1.jpg"></div><p align="center"><em>VVVVVV1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv1-3921-9566.jpg&q=75" alt="VVVVVV1.jpg"></div><p align="center"><em>VVVVVV1.jpg</em></p>
 
 越捷航空现代化机队
 
@@ -1326,17 +1318,17 @@ Vingroup集团善心基金会代表冯氏美丽在仪式上表达了对革命先
 
 岁末佳节来临，位于 Union Square 三楼的 Noi 餐厅推出两款地中海风味节日菜单：Noël Set Menu圣诞套餐（2026年12月1日至23日）及 The Grand Festive Menu 节庆菜单（2026年12月24日至2027年1月3日）。餐厅环境优雅温馨，充满圣诞气息，适合商务会晤、庆祝特别时刻及亲友聚餐，皆是理想之选。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-03-094643-4826-6276.png?w=800&ssl=1&quality=70" alt="节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味"></div><p align="center"><em>节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-03-094643-4826-6276.png&q=75" alt="节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味"></div><p align="center"><em>节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味</em></p>
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-03-094654-5369-9361.png?w=800&ssl=1&quality=75" alt="Screenshot 2026-12-03 094654.png"></div><p align="center"><em>Screenshot 2026-12-03 094654.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-03-094654-5369-9361.png&q=75" alt="Screenshot 2026-12-03 094654.png"></div><p align="center"><em>Screenshot 2026-12-03 094654.png</em></p>
 
 Noël Set Menu 圣诞套餐 以圣诞鸡尾酒及两款餐前小点开启，包括 Hyogo 牡蛎配 Oscietra 鱼子酱、香槟冰沙和手指青柠，以及黑松露布拉塔奶酪佛卡夏。前菜为北海道扇贝，搭配柚子、青苹果和橄榄油；随后是加拿大龙虾卡布奇诺浓汤。主菜包括香煎巴塔哥尼亚鳕鱼配苏玳甜酒冻，以及干式熟成36天的 Shimo Wagyu MS4+ 牛肋眼肉，搭配鹅肝和红酒酱汁。最后以白巧克力慕斯及肉桂覆盆子果酱椰子开心果圣诞树造型甜点收尾。
 
 The Grand Festive Menu 节庆菜单专为新年晚宴设计，以鸡尾酒配无花果酱意大利醋鹅肝马卡龙开场。前菜包括北海道扇贝及香煎西班牙红虾，搭配蒜香黄油酱和藏红花酱，随后呈上慢煮鸭肉馅意式饺子汤。主菜为西葫芦卷大西洋比目鱼，搭配柠檬白黄油刺山柑酱；随后香槟雪葩，下一道为干式熟成36天的 Shimo Wagyu MS4+ 牛肋眼肉，搭配香煎鹅肝和红酒酱汁。最后的甜点为黑巧克力球形蛋糕，内含慕斯、覆盆子果酱及榛果糖。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-01-165422-7689-2733.png?w=800&ssl=1&quality=75" alt="Screenshot 2026-12-01 165422.png"></div><p align="center"><em>Screenshot 2026-12-01 165422.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-01-165422-7689-2733.png&q=75" alt="Screenshot 2026-12-01 165422.png"></div><p align="center"><em>Screenshot 2026-12-01 165422.png</em></p>
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/document2-page-0001-1964-1601.jpg?w=800&ssl=1&quality=75" alt="Document2_page-0001.jpg"></div><p align="center"><em>Document2_page-0001.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fdocument2-page-0001-1964-1601.jpg&q=75" alt="Document2_page-0001.jpg"></div><p align="center"><em>Document2_page-0001.jpg</em></p>
 
 Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适的节庆用餐环境，适合庆祝佳绩、接待合作伙伴，以及与家人朋友欢聚，共度岁末及新年时光。
 
@@ -1350,7 +1342,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 敬请读者关注招聘信息，欢迎有意者查询及应征。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_09_28/screenshot-2026-09-28-083207-9676-564.png?w=800&ssl=1&quality=75" alt="西贡三十载 粤菜精髓传"></div><p align="center"><em>西贡三十载 粤菜精髓传</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_09_28%2Fscreenshot-2026-09-28-083207-9676-564.png&q=75" alt="西贡三十载 粤菜精髓传"></div><p align="center"><em>西贡三十载 粤菜精髓传</em></p>
 
 西贡银庭承袭三十余载粤菜精髓 — “品鉴鲜萃顶级火锅” 焕新启幕
 
@@ -1364,7 +1356,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 据新华社报道，印度媒体12月16日报道，印度东部西孟加拉邦13日晚发生的煤矿爆炸事故遇难人数升至18人，仍有约40名矿工被困井下。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_16/bengal-coal-mine-blast-iaf-1284-3857jpg-8947-6560.jpg?w=800&ssl=1&quality=75" alt="印度空军救援力量准备飞往西孟加拉邦。 图：IAF"></div><p align="center"><em>印度空军救援力量准备飞往西孟加拉邦。 图：IAF</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_16%2Fbengal-coal-mine-blast-iaf-1284-3857jpg-8947-6560.jpg&q=75" alt="印度空军救援力量准备飞往西孟加拉邦。 图：IAF"></div><p align="center"><em>印度空军救援力量准备飞往西孟加拉邦。 图：IAF</em></p>
 
 印度报业托拉斯援引当地官员的话报道说，救援人员又在井下发现10具遗体，遇难人数升至18人；另有约40名矿工在井下被困已超过60小时。
 
@@ -1394,7 +1386,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 12月15日，暴雪、结冰和气温骤降导致中国中部和东部地区大范围交通受阻。超过830架次航班取消，多条铁路和公路线路被迫暂时停运。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_15/bao-tuyet-2466-1183-2162-4554.jpeg?w=800&ssl=1&quality=75" alt="2026年12月13日，中国湖北省襄阳市保康县，专用车辆在224号省道上清理积雪。图：新华社"></div><p align="center"><em>2026年12月13日，中国湖北省襄阳市保康县，专用车辆在224号省道上清理积雪。图：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_15%2Fbao-tuyet-2466-1183-2162-4554.jpeg&q=75" alt="2026年12月13日，中国湖北省襄阳市保康县，专用车辆在224号省道上清理积雪。图：新华社"></div><p align="center"><em>2026年12月13日，中国湖北省襄阳市保康县，专用车辆在224号省道上清理积雪。图：新华社</em></p>
 
 据《南华早报》报道，截至当日上午11时（当地时间），湖北省武汉市天河国际机场有320架次航班取消、10架次航班延误。河南省郑州市新郑国际机场则有141架次航班取消、2架次航班延误。
 
@@ -1462,13 +1454,13 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 12月15日中午，胡志明市教育与培训厅举行仪式，接受日本驻本市总领事颁发的奖状，以表彰其为越日友好合作关系所作的贡献，其中包括在教育与培训领域的诸多突出贡献。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_15/1797309172065-520586263920679665-520586263920679665-a2c651fbc8637dacae36acc64942e9f2-8376-8185-241-6463.jpg?w=800&ssl=1&quality=75" alt="胡志明市教育与培训厅因对越日合作关系的贡献，荣获日本驻本市总领事颁发奖状。图：黄雄"></div><p align="center"><em>胡志明市教育与培训厅因对越日合作关系的贡献，荣获日本驻本市总领事颁发奖状。图：黄雄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_15%2F1797309172065-520586263920679665-520586263920679665-a2c651fbc8637dacae36acc64942e9f2-8376-8185-241-6463.jpg&q=75" alt="胡志明市教育与培训厅因对越日合作关系的贡献，荣获日本驻本市总领事颁发奖状。图：黄雄"></div><p align="center"><em>胡志明市教育与培训厅因对越日合作关系的贡献，荣获日本驻本市总领事颁发奖状。图：黄雄</em></p>
 
 日本驻本市总领事小野松尾（Ono Masuo）在颁奖仪式上致辞时表示，从2017年至今，胡志明市教育与培训厅已通过举办中学生日语演讲比赛，为普及日语教育、促进越日两国文化交流作出巨大贡献。
 
 胡志明市教育与培训厅与日本合作伙伴在相互信任的基础上，通过日本总领事馆组织的文化和教育交流活动密切开展合作关系。这些活动不仅激发了越南年轻一代学习日语的热情，也进一步加深了两国之间的关系和相互了解。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_15/1797309172009-520586263920679665-520586263920679665-9c4c4ae0fcf3df9e46842a83be388404-4067-6906-9879-2312.jpg?w=800&ssl=1&quality=75" alt="ong-ono-masuo-tong-lanh-su-nhat-ban-tai-tphcm-trao-doi-voi-giam-doc-so-gddt-tphcm-nguyen-tan-phatjpg"></div><p align="center"><em>ong-ono-masuo-tong-lanh-su-nhat-ban-tai-tphcm-trao-doi-voi-giam-doc-so-gddt-tphcm-nguyen-tan-phatjpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_15%2F1797309172009-520586263920679665-520586263920679665-9c4c4ae0fcf3df9e46842a83be388404-4067-6906-9879-2312.jpg&q=75" alt="ong-ono-masuo-tong-lanh-su-nhat-ban-tai-tphcm-trao-doi-voi-giam-doc-so-gddt-tphcm-nguyen-tan-phatjpg"></div><p align="center"><em>ong-ono-masuo-tong-lanh-su-nhat-ban-tai-tphcm-trao-doi-voi-giam-doc-so-gddt-tphcm-nguyen-tan-phatjpg</em></p>
 
 ﻿日本驻本市总领事小野松尾同胡志明市教育与培训厅厅长阮晋发交谈。图：黄雄
 
@@ -1476,7 +1468,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 胡志明市教育与培训厅厅长阮晋发代表该厅集体对日本驻本市总领事对胡志明市教育与培训厅在为建设胡志明市教育与培训厅以及日本驻本市总领事之间良好合作关系所作贡献的认可表示感谢。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_15/1797309172082-520586263920679665-520586263920679665-ebf3c1371f390fef35fa87a5d0407b10-839-1143-839-8294.jpg?w=800&ssl=1&quality=75" alt="giam-doc-so-gddt-tphcm-nguyen-tan-phat-bay-to-su-biet-on-truoc-su-ghi-nhan-cua-tong-lanh-su-nhat-ban-tai-tphcmpg"></div><p align="center"><em>giam-doc-so-gddt-tphcm-nguyen-tan-phat-bay-to-su-biet-on-truoc-su-ghi-nhan-cua-tong-lanh-su-nhat-ban-tai-tphcmpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_15%2F1797309172082-520586263920679665-520586263920679665-ebf3c1371f390fef35fa87a5d0407b10-839-1143-839-8294.jpg&q=75" alt="giam-doc-so-gddt-tphcm-nguyen-tan-phat-bay-to-su-biet-on-truoc-su-ghi-nhan-cua-tong-lanh-su-nhat-ban-tai-tphcmpg"></div><p align="center"><em>giam-doc-so-gddt-tphcm-nguyen-tan-phat-bay-to-su-biet-on-truoc-su-ghi-nhan-cua-tong-lanh-su-nhat-ban-tai-tphcmpg</em></p>
 
 ﻿胡志明市教育与培训厅厅长阮晋发对日本驻本市总领事的认可表示感谢。图：黄雄
 
@@ -1492,7 +1484,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 *2026-12-14 22:02*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_14/phan-hien-thu-huong-2540-4526.jpg?w=800&ssl=1&quality=75" alt="越南体育舞蹈选手潘显和邓秋香。（组委会供图）"></div><p align="center"><em>越南体育舞蹈选手潘显和邓秋香。（组委会供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_14%2Fphan-hien-thu-huong-2540-4526.jpg&q=75" alt="越南体育舞蹈选手潘显和邓秋香。（组委会供图）"></div><p align="center"><em>越南体育舞蹈选手潘显和邓秋香。（组委会供图）</em></p>
 
 越通社报道，12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。
 
@@ -1516,7 +1508,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 据來自越南足球联合会（VFF）消息，在国际足联（FIFA）近日公布的2026年12月五人制足球世界排名中，越南女子五人制足球队继续稳居世界第11位，而越南男子五人制足球队则位列第24位（较2026年9月最近一次更新下降4位）。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_14/doi-tuyen-futsal-nu-viet-nam-xep-hang-11-the-gioi-tren-bang-xep-hang-fifa-thang-12-2026-6104-7344.jpg?w=800&ssl=1&quality=75" alt="越南女子五人制足球队在2026年12月国际足联排名中位居世界第11位。图：vff.org.vn"></div><p align="center"><em>越南女子五人制足球队在2026年12月国际足联排名中位居世界第11位。图：vff.org.vn</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_14%2Fdoi-tuyen-futsal-nu-viet-nam-xep-hang-11-the-gioi-tren-bang-xep-hang-fifa-thang-12-2026-6104-7344.jpg&q=75" alt="越南女子五人制足球队在2026年12月国际足联排名中位居世界第11位。图：vff.org.vn"></div><p align="center"><em>越南女子五人制足球队在2026年12月国际足联排名中位居世界第11位。图：vff.org.vn</em></p>
 
 在刚刚过去的11月国际比赛日期间，越南女子五人制足球队取得了1胜3负的战绩。具体是，女足在首回合以2比3负于新西兰队，随后在次回合以4比2扳回一城；紧接着在与俄罗斯女子五人制足球队的两场友谊赛中，先后以1比4和2比5告负。上述赛果导致球队较上期排名被扣除19.85分，但仍成功守住了国际足联排名第11的位置。
 
@@ -1540,7 +1532,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 值传统农历新年即将来临，胡志明市黄馆联勇堂国术龙狮团第五十届理事会，于公历十二月十二日晚假莲潭水榭酒楼举行新届理事会就职暨点睛开光礼。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_13/1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-4906-8435.jpg?w=800&ssl=1&quality=65" alt="co.jpg"></div><p align="center"><em>co.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_13%2F1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-4906-8435.jpg&q=75" alt="co.jpg"></div><p align="center"><em>co.jpg</em></p>
 
 热心人士苏文光(中)与令千金和团长周伟强(右)点睛开光。
 
@@ -1548,7 +1540,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 黄馆联勇堂国术龙狮团新届理事会成员包括有：李文德，苏文光，李清泉，周慧贞，谢安。团长：周伟强；总领导：何锦威。武术总顾问：古义钊；武术顾问：何肇，陈伟厚。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_13/1797157040699-5064604615932276599-5064604615932276599-fdf3dbb6775acf6f437ad403950f0118-5777-6198.jpg?w=800&ssl=1&quality=75" alt="ban.jpg"></div><p align="center"><em>ban.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_13%2F1797157040699-5064604615932276599-5064604615932276599-fdf3dbb6775acf6f437ad403950f0118-5777-6198.jpg&q=75" alt="ban.jpg"></div><p align="center"><em>ban.jpg</em></p>
 
 黄馆联勇堂国术龙狮团第五十届理事会就职合照。
 
@@ -1564,41 +1556,41 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 值越南荣军烈士节79周年（1947.7.27－2026.7.27）之际，全国人民共同缅怀和深切追思为捍卫革命成果、建设和平、独立、民主、繁荣、文明、幸福的越南而奉献青春、英勇战斗、壮烈牺牲的优秀儿女。当前，全国正如火如荼地开展“500昼夜加快推进烈士遗骸搜寻、归集和身份确认行动”。这是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”、“报恩答义”优良传统的延续。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/1-7675-3629.jpg?w=800&ssl=1&quality=75" alt="1.jpg"></div><p align="center"><em>1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F1-7675-3629.jpg&q=75" alt="1.jpg"></div><p align="center"><em>1.jpg</em></p>
 
 在胡志明市黎氏莲文化公园开展烈士遗骸搜寻、发掘和迁葬工作。图：越通社
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/2-3016-388.jpg?w=800&ssl=1&quality=75" alt="2.jpg"></div><p align="center"><em>2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F2-3016-388.jpg&q=75" alt="2.jpg"></div><p align="center"><em>2.jpg</em></p>
 
 2026年7月17日，党中央总书记、国家主席苏林前往胡志明市黎氏莲文化公园，看望并检查执行烈士遗骸搜寻、迁葬任务的有关力量。图：越通社
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/3-8604-6031.jpg?w=800&ssl=1&quality=75" alt="3.jpg"></div><p align="center"><em>3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F3-8604-6031.jpg&q=75" alt="3.jpg"></div><p align="center"><em>3.jpg</em></p>
 
 越南政府总理黎明兴与各有关力量在胡志明市和兴坊黎氏莲文化公园参加烈士遗骸迁葬工作。图：越通社
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/4-5493-6719.jpg?w=800&ssl=1&quality=75" alt="4.jpg"></div><p align="center"><em>4.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F4-5493-6719.jpg&q=75" alt="4.jpg"></div><p align="center"><em>4.jpg</em></p>
 
 党中央书记处书记，政府副总理，国家烈士遗骸搜寻、归集和身份确认指委会主任范氏青茶查看现场初步发现的烈士遗物。图：越通社
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/5-4403-4380.jpg?w=800&ssl=1&quality=75" alt="5.jpg"></div><p align="center"><em>5.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F5-4403-4380.jpg&q=70" alt="5.jpg"></div><p align="center"><em>5.jpg</em></p>
 
 香溪乡烈士陵园安葬逾750位烈士，其中84座烈士墓尚未确认身份信息。图：越通社
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/6-6894-3655.jpg?w=800&ssl=1&quality=75" alt="6.jpg"></div><p align="center"><em>6.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F6-6894-3655.jpg&q=75" alt="6.jpg"></div><p align="center"><em>6.jpg</em></p>
 
 使用探测设备对烈士遗骸搜寻、归集区域内遗留的地雷、爆炸物等危险物进行探测和清除。图：越通社
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/7-3600-4569.jpg?w=800&ssl=1&quality=75" alt="7.jpg"></div><p align="center"><em>7.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F7-3600-4569.jpg&q=75" alt="7.jpg"></div><p align="center"><em>7.jpg</em></p>
 
 协助年迈、身体虚弱的烈士亲属前往DNA生物样本采集点采集样本。图：越通社
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/8-800-9508.jpg?w=800&ssl=1&quality=75" alt="8.jpg"></div><p align="center"><em>8.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F8-800-9508.jpg&q=75" alt="8.jpg"></div><p align="center"><em>8.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/9-348-6610.jpg?w=800&ssl=1&quality=75" alt="9.jpg"></div><p align="center"><em>9.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F9-348-6610.jpg&q=75" alt="9.jpg"></div><p align="center"><em>9.jpg</em></p>
 
 广治古城是越南重要的历史遗迹，也是缅怀为祖国英勇牺牲的英雄烈士的重要红色教育基地。图：越通社
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/10-1106-6906.jpg?w=800&ssl=1&quality=75" alt="10.jpg"></div><p align="center"><em>10.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F10-1106-6906.jpg&q=75" alt="10.jpg"></div><p align="center"><em>10.jpg</em></p>
 
 “500昼夜行动”是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”“报恩答义”优良传统的延续。图：越通社
 
@@ -1614,27 +1606,27 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 这是都市发展战略中的核心任务，有助实现中央和党中央政治局关于建设文明、现代、情义城市的导向。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song2-7798-6928.jpg?w=800&ssl=1&quality=75" alt="song2.jpg"></div><p align="center"><em>song2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong2-7798-6928.jpg&q=75" alt="song2.jpg"></div><p align="center"><em>song2.jpg</em></p>
 
 在政兴坊阮维街沿线的双涌进行打桩、筑护堤（属于双涌北岸疏浚、基础设施建设、环境整饬项目，总投资超过7万3000亿元）。
 
 从曾经严重污染的河涌，至今穿心涌、双涌、环术河等整饬项目正加快进度，延续饶禄-氏艺涌的“重生”历程。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song3-930-6748.jpg?w=800&ssl=1&quality=75" alt="song3.jpg"></div><p align="center"><em>song3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong3-930-6748.jpg&q=75" alt="song3.jpg"></div><p align="center"><em>song3.jpg</em></p>
 
 阮维街支线上的协恩桥正在完善中，连接政兴坊和富定坊（属于双涌北岸疏浚、基础设施建设及环境整饬项目）。
 
 未来，这些河涌将成为绿色空间、景观亮点，服务水路旅游、体育和社群活动。这些天工地上紧张的施工氛围，反映了政府的决心和民众在恢复河涌系统活力、迈向绿色、清洁、现代的胡志明市进程中的同行。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song4-511-2188.jpg?w=800&ssl=1&quality=75" alt="song4.jpg"></div><p align="center"><em>song4.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong4-511-2188.jpg&q=75" alt="song4.jpg"></div><p align="center"><em>song4.jpg</em></p>
 
 在安仁坊穿心涌整饬项目中的桩基连接焊接。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song5-3597-3033.jpg?w=800&ssl=1&quality=65" alt="song5.jpg"></div><p align="center"><em>song5.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong5-3597-3033.jpg&q=50" alt="song5.jpg"></div><p align="center"><em>song5.jpg</em></p>
 
 穿心涌改造项目投资总额约17万2290亿元，有望改善生活环境和胡志明市的容貌。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song6-8674-9893.jpg?w=800&ssl=1&quality=70" alt="song6.jpg"></div><p align="center"><em>song6.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong6-8674-9893.jpg&q=70" alt="song6.jpg"></div><p align="center"><em>song6.jpg</em></p>
 
 整饬后，饶禄-氏艺涌不仅有助改善环境，还成为胡志明市文化、体育与旅游空间。
 

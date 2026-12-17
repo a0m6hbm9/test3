@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T00:49:42+00:00</updated>
+  <updated>2026-12-17T01:09:50+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,38 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/chalmers-rejects-wa-gst-changes-despite-productivity-commission/107511132</id>
+    <title>Door still shut to WA GST shake-up despite another damning report</title>
+    <updated>2026-12-17T01:09:50+00:00</updated>
+    <author>
+      <name>Tom Crowley</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Productivity Commission's final report into the WA GST deal says it should be scrapped. This is the same as the interim finding, which saw WA Premier Roger Cook brand the authors "clowns".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/chalmers-rejects-wa-gst-changes-despite-productivity-commission/107511132"/>
+    <summary>The Productivity Commission's final report into the WA GST deal says it should be scrapped. This is the same as the interim finding, which saw WA Premier Roger Cook brand the authors "clowns".</summary>
+    <category term="Federal Government"/>
+    <category term="Government and Politics"/>
+    <category term="Federal Parliament"/>
+    <category term="Economy"/>
+    <published>2026-12-17T01:09:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/jigalong-community-in-wa-pilbara-gifted-rubbish-truck/107503220</id>
+    <title>Cross-country effort delivers outback community much-needed rubbish truck</title>
+    <updated>2026-12-17T01:04:44+00:00</updated>
+    <author>
+      <name>Kimberley Putland</name>
+    </author>
+    <content type="html"><![CDATA[<p>A network of helpers stretching thousands of kilometres across Australia delivered the remote Jigalong community a much-needed new rubbish truck.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/jigalong-community-in-wa-pilbara-gifted-rubbish-truck/107503220"/>
+    <summary>A network of helpers stretching thousands of kilometres across Australia delivered the remote Jigalong community a much-needed new rubbish truck.</summary>
+    <category term="Rural and Remote Communities"/>
+    <category term="Recycling and Waste Management"/>
+    <published>2026-12-17T01:04:44+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572</id>
     <title>Breaking: Unemployment declines slightly to 4.8pc in November as part-time jobs increase</title>
@@ -34,7 +66,7 @@
     <title>Breaking: Sam Wood pleads guilty to strangling his wife</title>
     <updated>2026-12-17T00:45:09+00:00</updated>
     <author>
-      <name>Owen Jacques</name>
+      <name>Owen Jacques and Madeline Grace</name>
     </author>
     <content type="html"><![CDATA[<p>The Melbourne entrepreneur has been in custody since being arrested and charged with two offences on the Sunshine Coast.
 </p>]]></content>
@@ -78,7 +110,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/qld-apology-wrong-body-buried-logan-hospital/107510974</id>
-    <title>Breaking: Wrong body buried after man died in Logan Hospital</title>
+    <title>Wrong body buried after man died in Logan Hospital</title>
     <updated>2026-12-17T00:33:30+00:00</updated>
     <author>
       <name>Jessica Black</name>
@@ -92,10 +124,10 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/residents-evacuated-after-shots-fired-in-south-burnett/107510800</id>
-    <title>Breaking: Residents evacuated in South Burnett town after shots fired</title>
+    <title>Residents evacuated in South Burnett town after shots fired</title>
     <updated>2026-12-17T00:28:20+00:00</updated>
     <author>
-      <name>Aisling Brennan</name>
+      <name>Aisling Brennan and Grace Nakamura</name>
     </author>
     <content type="html"><![CDATA[<p>Police were called following reports of a man firing shots and making threats at a property about 50 kilometres north of Kingaroy.
 </p>]]></content>
@@ -148,15 +180,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/australia-vs-new-zealand-second-test-day-one-live-updates/107510462</id>
-    <title>Live: Australia bowling first in Adelaide as both teams make major changes</title>
+    <title>Live: NZ openers off to steady start as Aussie quicks toil after losing toss</title>
     <updated>2026-12-16T23:46:36+00:00</updated>
     <author>
       <name>Chris De Silva, Dean Bilton, and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Australia and New Zealand resume hostilities in the second Test in Adelaide, with Steve Smith leading the hosts in the absence of the injured Pat Cummins. Follow live.
+    <content type="html"><![CDATA[<p>New Zealand's opening pair avoids giving Mitchell Starc a customary first-over wicket as the second Test gets underway in Adelaide. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-17/australia-vs-new-zealand-second-test-day-one-live-updates/107510462"/>
-    <summary>Australia and New Zealand resume hostilities in the second Test in Adelaide, with Steve Smith leading the hosts in the absence of the injured Pat Cummins. Follow live.</summary>
+    <summary>New Zealand's opening pair avoids giving Mitchell Starc a customary first-over wicket as the second Test gets underway in Adelaide. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-16T23:46:36+00:00</published>
@@ -193,7 +225,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/pensioner-grandfather-assaulted-broome/107506514</id>
-    <title>Grandfather assaulted by teenagers over cigarettes and beer</title>
+    <title>Grandfather suffers backyard bashing over cigarettes and beer</title>
     <updated>2026-12-16T21:59:51+00:00</updated>
     <author>
       <name>Esse Deves</name>
@@ -353,32 +385,5 @@
     <category term="Cost of Living"/>
     <category term="Interest Rates"/>
     <published>2026-12-16T20:07:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/diphtheria-outbreak-qld-gulf-of-carpentaria/107507330</id>
-    <title>Diphtheria outbreak spreads to Gulf of Carpentaria communities</title>
-    <updated>2026-12-16T19:53:23+00:00</updated>
-    <author>
-      <name>Abbey Halter</name>
-    </author>
-    <content type="html"><![CDATA[<p>There have been nine confirmed cases in Mornington Island and Doomadgee, but health authorities fear there are likely more as they administer mass vaccinations.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/diphtheria-outbreak-qld-gulf-of-carpentaria/107507330"/>
-    <summary>There have been nine confirmed cases in Mornington Island and Doomadgee, but health authorities fear there are likely more as they administer mass vaccinations.</summary>
-    <category term="Public Health"/>
-    <published>2026-12-16T19:53:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/ipl-australia-mahli-beardman-cricket-delhi-capitals/107509750</id>
-    <title>Young Aussie quick lands lucrative IPL deal</title>
-    <updated>2026-12-16T19:42:48+00:00</updated>
-    <content type="html"><![CDATA[<p>Mahli Beardman scoops a handsome payday after the promising young Australian quick bowler found himself the subject of a bidding war at the Indian Premier League auction.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/ipl-australia-mahli-beardman-cricket-delhi-capitals/107509750"/>
-    <summary>Mahli Beardman scoops a handsome payday after the promising young Australian quick bowler found himself the subject of a bidding war at the Indian Premier League auction.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <category term="Twenty20"/>
-    <published>2026-12-16T19:42:48+00:00</published>
   </entry>
 </feed>

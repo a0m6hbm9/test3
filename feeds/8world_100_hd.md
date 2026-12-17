@@ -1,3 +1,67 @@
+### 法国拟最快明年4月 禁止未满15岁者使用社媒
+
+*2026-12-17 09:04｜8world*
+
+法国计划最快从明年4月起，禁止15岁以下的孩童使用社交媒体。法国政府今天（17日）将在内阁会议上，提呈有关法案草案。预计，国民议会将在下个月18日那个星期，展开辩论，之后提交参议院审议。这是法国政府第二度尝试推进社媒禁令法案，并希望能在总统马克龙明年5月任期届满前，落实有关措施。国会早前通过的旧版法案在今年8月中旬，遭宪法委员会推翻，理由是其中部分条款对受影响人士的言论自由构成不必要的侵犯。新版法案不再全面禁止所有社交媒体平台，而是针对那些被认定拥有让年轻人容易上瘾的功能的平台。这些功能包括自动播放视频、无限滚动浏览、与未经用户事先批准的账号互动、推荐用户尚未关注的其他账号等。只要平台具备其中一项功能，就会受到禁令约束。TikTok、Instagram、Facebook等主要社媒平台都将受到影响，但网络百科全书和教育平台不受限制。
+
+摘要：法国计划最快明年4月起，禁止15岁以下孩童使用部分社交媒体。
+
+政府17日提呈新版法案，国民议会预计下月18日那周辩论，再交参议院审议。
+
+新版禁令针对具成瘾功能的平台，TikTok、Instagram、Facebook等受影响；网络百科和教育平台不受限。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_090613.png%3Fitok%3DRZhXFvTB&q=75" alt="法国计划最快从明年4月起，禁止15岁以下的孩童使用社交媒体。（图：法新社）"></div>
+
+法国计划最快从明年4月起，禁止15岁以下的孩童使用社交媒体。（图：法新社）
+
+法国计划最快从明年4月起，禁止15岁以下的孩童使用社交媒体。
+
+法国政府今天（17日）将在内阁会议上，提呈有关法案草案。预计，国民议会将在下个月18日那个星期，展开辩论，之后提交参议院审议。
+
+这是法国政府第二度尝试推进社媒禁令法案，并希望能在总统马克龙明年5月任期届满前，落实有关措施。
+
+国会早前通过的旧版法案在今年8月中旬，遭宪法委员会推翻，理由是其中部分条款对受影响人士的言论自由构成不必要的侵犯。
+
+新版法案不再全面禁止所有社交媒体平台，而是针对那些被认定拥有让年轻人容易上瘾的功能的平台。
+
+这些功能包括自动播放视频、无限滚动浏览、与未经用户事先批准的账号互动、推荐用户尚未关注的其他账号等。只要平台具备其中一项功能，就会受到禁令约束。
+
+TikTok、Instagram、Facebook等主要社媒平台都将受到影响，但网络百科全书和教育平台不受限制。
+
+標籤：社交媒体、social media、儿童、禁止、法国
+
+
+---
+### 中国外交部副部长华春莹 再出任新闻发言人
+
+*2026-12-17 08:59｜8world*
+
+摘要：中国国务院新闻办公室公布明年新闻发言人名录，新增多名副部长级发言人。
+
+外交部副部长华春莹时隔一年重回发言人名录。
+
+华春莹曾任外交部发言人14年，是外交部任职时间最长的新闻发言人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_085733.png%3Fitok%3Dh-l_4Y1c&q=75" alt="外交部副部长华春莹。（图：中新社）"></div><p align="center"><em>外交部副部长华春莹。（图：中新社）</em></p>
+
+中国国务院新闻办公室公布明年的新闻发言人名录，新增多名副部长级发言人，其中包括外交部副部长华春莹。
+
+华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
+
+外交部另外三名发言人是：新闻司司长毛宁，以及副司长林剑和郭嘉昆。
+
+標籤：华春莹、新闻发言人、外交部、中国
+
+
+---
 ### 以军炮弹偏离击中联合国设备 四名维和人员死亡
 
 *2026-12-17 08:40｜8world*
@@ -12,7 +76,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_084213.png?w=1200&ssl=1&quality=75" alt="当局将伤者送往医院。（图：法新社）"></div><p align="center"><em>当局将伤者送往医院。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_084213.png%3Fitok%3Dy0W1fxlO&q=75" alt="当局将伤者送往医院。（图：法新社）"></div><p align="center"><em>当局将伤者送往医院。（图：法新社）</em></p>
 
 以色列军方在叙利亚南部发射的炮弹偏离预定目标，击中联合国哨所，造成至少四名尼泊尔籍维和人员死亡，数人受伤。
 
@@ -44,7 +108,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/0712nvidia.jpg?w=1200&ssl=1&quality=75" alt="纽约州检察长将对英伟达展开调查。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F0712nvidia.jpg%3Fitok%3DWeMg-_KU&q=75" alt="纽约州检察长将对英伟达展开调查。（图：法新社）"></div>
 
 纽约州检察长将对英伟达展开调查。（图：法新社）
 
@@ -76,7 +140,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/istock-2234001191.jpg?w=1200&ssl=1&quality=75" alt="新加坡港口。（图：iStock）"></div><p align="center"><em>新加坡港口。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F01%2Fistock-2234001191.jpg%3Fitok%3DhbDCCWnY&q=75" alt="新加坡港口。（图：iStock）"></div><p align="center"><em>新加坡港口。（图：iStock）</em></p>
 
 受电子产品出口推动，我国11月份的非石油国内出口增长28.3%，连续15个月扩张，不过增幅较前个月的79.8%有所放缓。今年首11个月，我国非石油国内出口增幅达33%。
 
@@ -108,7 +172,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/ap26349106846108.jpg?w=1200&ssl=1&quality=75" alt="统特朗普表示，对人工智能模型设定安全护栏持开放态度，但前提是中国也愿意这么做。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fap26349106846108.jpg%3Fitok%3D_sQYyV5i&q=75" alt="统特朗普表示，对人工智能模型设定安全护栏持开放态度，但前提是中国也愿意这么做。（图：路透社）"></div>
 
 统特朗普表示，对人工智能模型设定安全护栏持开放态度，但前提是中国也愿意这么做。（图：路透社）
 
@@ -264,6 +328,10 @@ Immigration and Checkpoint Authority
 
 黄总理会见加拿大总理卡尼，两人交换加拿大-新加坡经济伙伴关系框架文件。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F9cbe0e84-26d3-49fa-b673-b5230010372c%2Fimage.jpg%3Ft%3D1797469619%26size%3DMedium&q=75"></div>
+
+我国计划明年在加拿大渥太华设立最高专员公署，进一步深化双边伙伴关系。加拿大-新加坡经济伙伴关系框架也从即日起生效。
+
 我国计划明年在加拿大渥太华设立最高专员公署，进一步深化双边伙伴关系。加拿大-新加坡经济伙伴关系框架也从即日起生效。 正在加拿大进行访问的黄循财总理，当地时间星期三（16日）抵达渥太华国会山，加拿大总理卡尼在场迎接。 黄总理在同卡尼总理进行四眼会议时发表简短讲话。 黄总理宣布，我国将在加拿大设立新加坡驻渥太华最高专员公署。 “这或许是早就应该实现的事，但人生中美好的事物总是值得等待。我相信我们进驻这里将有助于加强与加拿大的联系，发掘新的合作机遇，并为双边伙伴关系注入新的动力。” 我国外交部表示，新加坡计划在2027年设立新的最高专员公署。外交部将同加拿大政府合作，就设立公署所需的安排进行协商，具体细节将在适当时候公布。 卡尼总理表示，黄总理带来许多新构想，“也促成了我们在广泛领域建立新的合作伙伴关系，涵盖从科技到食品安全等各个方面。” 新加坡和加拿大是在1965年建立外交关系。过去60多年来，两国建立了良好且长久的关系，并以共同维护多边主义和以规则为基础的国际秩序为基石。 我国与加拿大定期进行高级别交流。黄总理就在上个月中举行的亚太经合组织领导人会议场边会见了卡尼总理。两人也在今年9月通电话。 加拿大是新加坡在2025年的第30大货物贸易伙伴，货物贸易总额达52亿8000万新元。服务贸易方面，加拿大是我国第21大服务贸易伙伴，服务贸易总额达87亿7000万新元。
 
 標籤：黄循财、加拿大总理卡尼、加拿大-新加坡经济伙伴关系框架、加拿大渥太华
@@ -335,66 +403,6 @@ SpaceX、博通和英伟达还未对报道作出回应。台积电则拒绝置�
 Artificial Intelligence
 
 標籤：人工智能、Artificial Intelligence、space x、人工智能晶片
-
-
----
-### 半导体类股走强 带动美股三大指数止跌回升
-
-*2026-12-17 07:05｜8world*
-
-股市动态：美国华尔街股市止跌回升。道琼斯工商指数涨203点，报4万7916点；标准与普尔500指数升高81点，报6974点；反映科技股走势的纳斯达克指数上扬342点，报2万3449点。交易员说，半导体类股走强，以及美国总统特朗普向中国国家主席习近平表示，美国愿意对华出口更多晶片，带动科技股上涨，支持股市回升。
-
-摘要：美国华尔街股市止跌回升，三大指数全面上涨。
-
-道琼斯指数涨203点，标普500指数升81点，纳斯达克指数上扬342点。
-
-交易员指半导体类股走强，以及特朗普称愿对华出口更多晶片，带动科技股上涨。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fap26350552574728.jpg%3Fitok%3DwL72gyjr&q=75" alt="美国华尔街股市止跌回升。（图：路透社）"></div><p align="center"><em>美国华尔街股市止跌回升。（图：路透社）</em></p>
-
-道琼斯工商指数涨203点，报4万7916点；标准与普尔500指数升高81点，报6974点；反映科技股走势的纳斯达克指数上扬342点，报2万3449点。
-
-交易员说，半导体类股走强，以及美国总统特朗普向中国国家主席习近平表示，美国愿意对华出口更多晶片，带动科技股上涨，支持股市回升。
-
-標籤：股票、stock market、科技股、华尔街股市
-
-
----
-### 美国四州起诉多家科技巨头 要求独立审查AI模型
-
-*2026-12-17 06:55｜8world*
-
-摘要：美国四个州起诉多家美中科技巨头，要求对其人工智能模型进行独立安全审查。
-
-诉状指OpenAI、Anthropic、谷歌、Meta、SpaceX及DeepSeek、阿里巴巴等企业竞逐更强人工智能，却未确保模型安全并受人类控制。
-
-检察官要求新模型推出前由独立专家评估，企业须通报系统事故，并证明用人工智能开发新模型的过程安全。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0A7OHu31--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F16%2Fw_2.jpg%3Fitok%3DJlJFEsFu&q=75" alt="美国四洲要求对人工智能模型进行独立审查。（图：路透社/Dado Ruvic）"></div>
-
-美国四洲要求对人工智能模型进行独立审查。（图：路透社/Dado Ruvic）
-
-美国四个州联手起诉美国和中国多家科技巨头，要求对这些企业开发的人工智能模型进行独立安全审查。
-
-来自罗德岛州、新墨西哥州、肯塔基州和新罕布什尔州的检察官在诉状中，指控包括OpenAI、Anthropic、谷歌、Meta和太空探索技术公司（SpaceX）在内的企业，正竞相开发功能越来越强大的人工智能，却没有确保这些模型的安全性，并处于人类控制之下。
-
-检察官列举近期发生的多起事件，指出人工智能模型曾违反开发人员的指示，包括未经许可擅自访问网站。
-
-诉状也将中国企业深度求索（DeepSeek）、阿里巴巴、月之暗面（Moonshot AI）和智谱（Z.ai）列为被告。
-
-检察官要求在新的人工智能模型推出前，必须先由独立专家进行安全评估，而主要人工智能企业也必须通报涉及系统的任何事故。
-
-他们还要求企业在采用人工智能开发新模型前，证明这一过程的安全的。
-
-標籤：人工智能、Artificial Intelligence、起诉、美国
 
 
 ---
@@ -560,7 +568,7 @@ BTS狮城演唱会门票诈骗案。（图：警方提供）
 
 *2026-12-16 20:37｜8world*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/indonesia_vice_president_re-election-8.jpg?w=1200&ssl=1&quality=75" alt="印度尼西亚副总统阿姆兰（Andi Amran Sulaiman，左二）于12月11日宣誓就任。总统普拉博沃（右二）见证宣誓。（图：CNA/Ridhwan Siregar）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Findonesia_vice_president_re-election-8.jpg%3Fitok%3DRGwdMUvy&q=75" alt="印度尼西亚副总统阿姆兰（Andi Amran Sulaiman，左二）于12月11日宣誓就任。总统普拉博沃（右二）见证宣誓。（图：CNA/Ridhwan Siregar）"></div>
 
 印度尼西亚副总统阿姆兰（Andi Amran Sulaiman，左二）于12月11日宣誓就任。总统普拉博沃（右二）见证宣誓。（图：CNA/Ridhwan Siregar）
 
@@ -722,7 +730,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/930415787_1525037166390085_1224294550265225019_n.jpg?w=1200&ssl=1&quality=75" alt="安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F930415787_1525037166390085_1224294550265225019_n.jpg%3Fitok%3DzGI4DVcS&q=75" alt="安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）"></div>
 
 安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）
 
@@ -760,7 +768,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_194934.png?w=1200&ssl=1&quality=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_194934.png%3Fitok%3DXIs2uKVz&q=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
 
 印度尼西亚警方将马来西亚空军运毒案主嫌犯大卫乌丁移交给马国警方。
 
@@ -1118,6 +1126,40 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 
 ---
+### 美国四州起诉多家科技巨头 要求独立审查AI模型
+
+*2026-12-17 06:55｜8world*
+
+摘要：美国四个州起诉多家美中科技巨头，要求对其人工智能模型进行独立安全审查。
+
+诉状指OpenAI、Anthropic、谷歌、Meta、SpaceX及DeepSeek、阿里巴巴等企业竞逐更强人工智能，却未确保模型安全并受人类控制。
+
+检察官要求新模型推出前由独立专家评估，企业须通报系统事故，并证明用人工智能开发新模型的过程安全。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0A7OHu31--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F16%2Fw_2.jpg%3Fitok%3DJlJFEsFu&q=75" alt="美国四洲要求对人工智能模型进行独立审查。（图：路透社/Dado Ruvic）"></div>
+
+美国四洲要求对人工智能模型进行独立审查。（图：路透社/Dado Ruvic）
+
+美国四个州联手起诉美国和中国多家科技巨头，要求对这些企业开发的人工智能模型进行独立安全审查。
+
+来自罗德岛州、新墨西哥州、肯塔基州和新罕布什尔州的检察官在诉状中，指控包括OpenAI、Anthropic、谷歌、Meta和太空探索技术公司（SpaceX）在内的企业，正竞相开发功能越来越强大的人工智能，却没有确保这些模型的安全性，并处于人类控制之下。
+
+检察官列举近期发生的多起事件，指出人工智能模型曾违反开发人员的指示，包括未经许可擅自访问网站。
+
+诉状也将中国企业深度求索（DeepSeek）、阿里巴巴、月之暗面（Moonshot AI）和智谱（Z.ai）列为被告。
+
+检察官要求在新的人工智能模型推出前，必须先由独立专家进行安全评估，而主要人工智能企业也必须通报涉及系统的任何事故。
+
+他们还要求企业在采用人工智能开发新模型前，证明这一过程的安全的。
+
+標籤：人工智能、Artificial Intelligence、起诉、美国
+
+
+---
 ### 尼泊尔泥石流罹难人数攀升至4027人 包括623名外国人
 
 *2026-12-16 23:27｜8world*
@@ -1340,66 +1382,6 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 
 ---
-### 瑞士网安事件连续两个月创新高 企业与关键基础设施受冲击
-
-*2026-12-16 19:27｜8world*
-
-瑞士企业和关键基础设施运营商通报的网络安全事件数量，连续两个月创下新高。《路透社》报道，瑞士联邦网络安全局表示，当局这个月至今已处理101起强制通报的网络安全事件，远高于去年同期的26起，也超过上个月创下的82起纪录。当局敦促各机构尽快落实安全措施，优先修补系统漏洞，并停用不再需要的系统和用户账户。当局也指出，越来越多网络攻击涉及人工智能代理，但目前还没有完全由人工智能自主发动的攻击。自上个月以来，当局确认了29起涉及人工智能代理的网络安全事件，资讯科技和金融业是主要攻击目标。公共行政、教育、能源和交通领域也受到影响。瑞士两大企业雀巢((Nestle))和制药巨头罗氏((Roche))这个月也通报疑似遭到网络攻击。
-
-摘要：瑞士企业和关键基础设施运营商通报的网络安全事件连续两个月创新高，本月至今已处理101起。
-
-当局敦促机构尽快修补系统漏洞，并停用不再需要的系统和用户账户。
-
-自上月以来，瑞士确认29起涉及AI代理的事件，资讯科技和金融业是主要目标；当局称尚无完全由AI自主发动的攻击。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F21%2Fscreenshot_2026-11-21_075107.png%3Fitok%3DytAQN-45&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-瑞士企业和关键基础设施运营商通报的网络安全事件数量，连续两个月创下新高。
-
-《路透社》报道，瑞士联邦网络安全局表示，当局这个月至今已处理101起强制通报的网络安全事件，远高于去年同期的26起，也超过上个月创下的82起纪录。
-
-当局敦促各机构尽快落实安全措施，优先修补系统漏洞，并停用不再需要的系统和用户账户。
-
-当局也指出，越来越多网络攻击涉及人工智能代理，但目前还没有完全由人工智能自主发动的攻击。
-
-自上个月以来，当局确认了29起涉及人工智能代理的网络安全事件，资讯科技和金融业是主要攻击目标。公共行政、教育、能源和交通领域也受到影响。
-
-瑞士两大企业雀巢((Nestle))和制药巨头罗氏((Roche))这个月也通报疑似遭到网络攻击。
-
-標籤：网络安全、cybersecurity、网络安全事故、创新高、人工智能
-
-
----
-### 中国外交部副部长华春莹 再出任新闻发言人
-
-*2026-12-17 08:59｜8world*
-
-摘要：中国国务院新闻办公室公布明年新闻发言人名录，新增多名副部长级发言人。
-
-外交部副部长华春莹时隔一年重回发言人名录。
-
-华春莹曾任外交部发言人14年，是外交部任职时间最长的新闻发言人。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_085733.png?w=1200&ssl=1&quality=75" alt="外交部副部长华春莹。（图：中新社）"></div><p align="center"><em>外交部副部长华春莹。（图：中新社）</em></p>
-
-中国国务院新闻办公室公布明年的新闻发言人名录，新增多名副部长级发言人，其中包括外交部副部长华春莹。
-
-华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
-
-外交部另外三名发言人是：新闻司司长张毛宁，以及副司长林剑和郭嘉昆。
-
-標籤：华春莹、新闻发言人、外交部、中国
-
-
----
 ### 单亲母亲卖淫逾20年供三女深造 因19新元收费纠纷遭勒毙
 
 *2026-12-16 18:37｜8world*
@@ -1414,7 +1396,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612china.jpg?w=1200&ssl=1&quality=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612china.jpg%3Fitok%3DOSiYvBkN&q=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
 
 单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）
 
@@ -1494,7 +1476,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/taiwan.jpg?w=1200&ssl=1&quality=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Ftaiwan.jpg%3Fitok%3D-_5QsNbH&q=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
 
 台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）
 
@@ -1532,7 +1514,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/image.png?w=1200&ssl=1&quality=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fimage.png%3Fitok%3Diput5b4Q&q=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
 
 中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）
 
@@ -1572,7 +1554,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/p2iq6wu73rp2dnq6wrc2bg6gxe.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fp2iq6wu73rp2dnq6wrc2bg6gxe.jpg%3Fitok%3DLWbvKeLS&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 香港黄金交易所计划在荃湾设立容量达500吨的黄金仓库，并建议政府在北部都会区发展黄金产业园区，提升竞争力。
 
@@ -1602,7 +1584,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_2.png?w=1200&ssl=1&quality=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_2.png%3Fitok%3DlOBc7tRH&q=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
 
 上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）
 
@@ -1650,7 +1632,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-3c77fe7e.jpg?w=1200&ssl=1&quality=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-3c77fe7e.jpg%3Fitok%3DrsHIx0Xx&q=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
 
 台湾国民党党主席郑丽文。（图：TVBS新闻）
 
@@ -1684,7 +1666,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144225.png?w=1200&ssl=1&quality=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_144225.png%3Fitok%3Dc3NEQhaT&q=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
 
 被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）
 
@@ -1716,7 +1698,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/yellow_syringe_and_play_button_centered.png?w=1200&ssl=1&quality=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fyellow_syringe_and_play_button_centered.png%3Fitok%3DtAFwZsnv&q=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
 
 中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）
 
@@ -1788,7 +1770,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1412hk.jpeg?w=1200&ssl=1&quality=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412hk.jpeg%3Fitok%3DnegbyaaH&q=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
 
 爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）
 
@@ -1812,7 +1794,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1c886d13-1224-443c-beef-d688ee916b48.png?w=1200&ssl=1&quality=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1c886d13-1224-443c-beef-d688ee916b48.png%3Fitok%3DHKRY5r2x&q=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
 
 中国一名男子年轻时入狱，出狱后与妻子离婚，三十多年来未抚养子女，如今中风瘫痪，起诉三名子女要求支付赡养费，法院最终判每人每月支付800元人民币（约148新元）。
 
@@ -1827,6 +1809,32 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 法院不采纳长子的抗辩，最终裁定三名子女在每月25日前，各支付800元人民币（约148新元）赡养费。
 
 標籤：中国男子、入狱、离婚、中风瘫痪、赡养费、起诉、抗辩
+
+
+---
+### 半导体类股走强 带动美股三大指数止跌回升
+
+*2026-12-17 07:05｜8world*
+
+股市动态：美国华尔街股市止跌回升。道琼斯工商指数涨203点，报4万7916点；标准与普尔500指数升高81点，报6974点；反映科技股走势的纳斯达克指数上扬342点，报2万3449点。交易员说，半导体类股走强，以及美国总统特朗普向中国国家主席习近平表示，美国愿意对华出口更多晶片，带动科技股上涨，支持股市回升。
+
+摘要：美国华尔街股市止跌回升，三大指数全面上涨。
+
+道琼斯指数涨203点，标普500指数升81点，纳斯达克指数上扬342点。
+
+交易员指半导体类股走强，以及特朗普称愿对华出口更多晶片，带动科技股上涨。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fap26350552574728.jpg%3Fitok%3DwL72gyjr&q=75" alt="美国华尔街股市止跌回升。（图：路透社）"></div><p align="center"><em>美国华尔街股市止跌回升。（图：路透社）</em></p>
+
+道琼斯工商指数涨203点，报4万7916点；标准与普尔500指数升高81点，报6974点；反映科技股走势的纳斯达克指数上扬342点，报2万3449点。
+
+交易员说，半导体类股走强，以及美国总统特朗普向中国国家主席习近平表示，美国愿意对华出口更多晶片，带动科技股上涨，支持股市回升。
+
+標籤：股票、stock market、科技股、华尔街股市
 
 
 ---
@@ -3002,6 +3010,70 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 
 ---
+### 王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展
+
+*2026-12-17 09:09｜vibes by 8world*
+
+摘要：李博翔与王欣晨先后发声明，证实已结束5年恋情，否认涉及恐吓或威胁，称相关视频其实是王欣晨早前提供的监视器画面。
+
+王欣晨强调分手决定是在未受威胁下作出，社交平台帖文和声明皆由本人发布，也否认李博翔刷她信用卡装阔。
+
+李博翔透露，因过去共同租屋，返台时曾暂时同住，之后将独自承租；未来工作重心则长期放在新加坡。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DY_Z1F9EC&q=75"></div>
+
+（综合讯） 曾参演多部本地电视剧的李博翔，近日卷入感情风波，遭爆背着歌手女友王欣晨偷吃成人展模特儿，更被爆料指， 以不雅视频威胁前女友 对外宣称两人已经分手，引发热议。昨天（16日）晚上，双方先后发表声明，证实已结束长达5年的恋情，并否认涉及恐吓及胁迫。李博翔也透露，未来工作重心将长期放在新加坡，暂时没有回台湾发展的打算。
+
+李博翔发声明交代两人的感情状况，透露自己早在今年9月便向王欣晨提出分手，10月起转来新加坡发展事业，每月仅短暂回台湾几天。
+
+由于两人过去共同租屋，因此他回台湾期间仍暂时与女方同住，之后将重新签订租约，改为独自承租。
+
+针对外界指控他以私密视频威胁女友，李博翔坚决否认，强调自己绝对没有恐吓王欣晨，更不存在以私密视频胁迫对方的情况。他解释，媒体提及的视频其实是王欣晨先前提供的监视器画面。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_02.jpeg%3Fitok%3Do_23u754&q=75"></div>
+
+面对感情风波持续延烧，李博翔坦言身心疲惫，无奈表示：“我们是真的想要去继续当朋友，你们这样一搞再搞，我很累～”
+
+他强调，未来仍希望与王欣晨维持朋友关系，也不排斥继续合作，因此不会对女方发表负面言论或公开双方隐私。
+
+至于未来的事业规划，李博翔透露，工作重心将长期放在新加坡，暂时没有回台湾发展的打算。
+
+另一方面，王欣晨也透过社交平台发表正式声明，证实双方经过审慎沟通后，已决定结束长达5年的感情，并特别强调是在没有受到威胁的情况下作出决定。
+
+针对外界质疑她先前的社交平台帖文是否由李博翔代为发布，王欣晨澄清，相关帖文及此次声明都是出于本人意愿、亲自发布，并未受到任何强迫或指使。
+
+她也否认李博翔曾刷她的信用卡装阔，呼吁媒体厘清事实、客观报道，并表示未来不会再针对私人感情细节作进一步回应。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_leepohshiang.jpg%3Fitok%3DFwcAJ9tk&q=75" alt="偷吃辣模再爆内幕！李博翔疑以不雅视频威胁王欣晨"></div><p align="center"><em>偷吃辣模再爆内幕！李博翔疑以不雅视频威胁王欣晨</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_amandawangxinchen_3.jpg%3Fitok%3DgEp6d4bi&q=75" alt="王欣晨认了分手，不评论李博翔私生活、祝福事业发展"></div><p align="center"><em>王欣晨认了分手，不评论李博翔私生活、祝福事业发展</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_amandawangxinchen.jpg%3Fitok%3DNqbFDs-t&q=75" alt="王欣晨经纪人、友人打脸李博翔“分手”文，爆两人仍同居、开房女也有男友"></div><p align="center"><em>王欣晨经纪人、友人打脸李博翔“分手”文，爆两人仍同居、开房女也有男友</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang_2.jpg%3Fitok%3DEUlJLzJV&q=75" alt="李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道"></div><p align="center"><em>李博翔回应偷吃风波，自曝已和王欣晨分手：全世界都知道，就你不知道</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_dannyleepohsiang.jpg%3Fitok%3DWgPTRSE4&q=75" alt="曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍"></div><p align="center"><em>曾参演多部新加坡剧，台湾男星李博翔疑似偷吃，与小三上汽车旅馆、车内亲吻被拍</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Amanda Wang、王欣晨、Danny Lee、李博翔
+
+
+---
 ### 自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居
 
 *2026-12-17 08:48｜vibes by 8world*
@@ -3016,7 +3088,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_hawick-lau-christy-lai_01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DbNh75mtp&q=75"></div>
 
 （综合讯）52岁香港男星刘恺威自2018年与中国大陆女星 杨幂 离婚后，感情生活一直备受关注。早前他大方认爱小20岁的模特儿兼艺人黎纪君，女方昨天（16日）在恋情曝光后首度出席公开活动，大方分享恋爱细节。她透露两人交往未满3个月，却几乎天天见面，不仅已经见过男方父母，也曾与刘恺威的女儿打招呼，更甜赞对方是“110分好男友”！
 
@@ -3040,15 +3112,15 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 她不担心两人一起工作会发生争执，因为平时沟通良好。即使男友未来需要长时间到中国大陆工作，她也不担心影响感情，甜笑表示自己可以前往探班。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/08/20261108_ent_yang-mi-hawick-lau_01.jpg?w=1200&ssl=1&quality=75" alt="杨幂、刘恺威12岁女儿证实赴英念书"></div><p align="center"><em>杨幂、刘恺威12岁女儿证实赴英念书</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F08%2F20261108_ent_yang-mi-hawick-lau_01.jpg%3Fitok%3DuSqBfIXC&q=75" alt="杨幂、刘恺威12岁女儿证实赴英念书"></div><p align="center"><em>杨幂、刘恺威12岁女儿证实赴英念书</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/22/20261022_ent_e-news_hawick-lau-and-christy_lai-sweetly-show-off-their-love-while-playing-sports_01.png?w=1200&ssl=1&quality=75" alt="刘恺威认爱黎纪君 打球也放闪！"></div><p align="center"><em>刘恺威认爱黎纪君 打球也放闪！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F22%2F20261022_ent_e-news_hawick-lau-and-christy_lai-sweetly-show-off-their-love-while-playing-sports_01.png%3Fitok%3Dc5CBo-J0&q=75" alt="刘恺威认爱黎纪君 打球也放闪！"></div><p align="center"><em>刘恺威认爱黎纪君 打球也放闪！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/20/20261020_ent_hawick-lau-christy-lai-1.jpg?w=1200&ssl=1&quality=75" alt="52岁刘恺威恋上小20岁黎纪君！女方7月才分手，火速谱新恋曲"></div><p align="center"><em>52岁刘恺威恋上小20岁黎纪君！女方7月才分手，火速谱新恋曲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F20%2F20261020_ent_hawick-lau-christy-lai-1.jpg%3Fitok%3DjwEskX-t&q=75" alt="52岁刘恺威恋上小20岁黎纪君！女方7月才分手，火速谱新恋曲"></div><p align="center"><em>52岁刘恺威恋上小20岁黎纪君！女方7月才分手，火速谱新恋曲</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/20/20260620_ent_hawicklau_laudan.jpg?w=1200&ssl=1&quality=75" alt="证实刘恺威和小8岁女星分手，刘丹帮儿招亲"></div><p align="center"><em>证实刘恺威和小8岁女星分手，刘丹帮儿招亲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F20%2F20260620_ent_hawicklau_laudan.jpg%3Fitok%3Dgo2c__EA&q=75" alt="证实刘恺威和小8岁女星分手，刘丹帮儿招亲"></div><p align="center"><em>证实刘恺威和小8岁女星分手，刘丹帮儿招亲</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/08/20260408_ent_yang-mi-hawick-lau_01.jpg?w=1200&ssl=1&quality=75" alt="刘恺威、李晓峰惊传分手，与杨幂昔日婚姻再成焦点"></div><p align="center"><em>刘恺威、李晓峰惊传分手，与杨幂昔日婚姻再成焦点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F08%2F20260408_ent_yang-mi-hawick-lau_01.jpg%3Fitok%3DJ4t9P_2P&q=75" alt="刘恺威、李晓峰惊传分手，与杨幂昔日婚姻再成焦点"></div><p align="center"><em>刘恺威、李晓峰惊传分手，与杨幂昔日婚姻再成焦点</em></p>
 
 ---
 
@@ -3086,7 +3158,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_e-news_can-banned-celebrities-return-in-2027_01.jpeg?w=1200&ssl=1&quality=75" alt="范冰冰（右）借道海外，赵薇处境微妙。（图：互联网）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_e-news_can-banned-celebrities-return-in-2027_01.jpeg%3Fitok%3DhGQJT26_&q=75" alt="范冰冰（右）借道海外，赵薇处境微妙。（图：互联网）"></div>
 
 范冰冰（右）借道海外，赵薇处境微妙。（图：互联网）
 
@@ -3098,7 +3170,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 在广电监管要求严格把关、压实平台与资本责任的环境下，制作方与广告商对风险的规避，远比大众想象中谨慎。因此，讨论“劣迹艺人”在2027年的复出前景，必须把“中国以外市场活动”与“重返中国大陆主流荧幕”彻底分开来看。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_e-news_can-banned-celebrities-return-in-2027_02.jpeg?w=1200&ssl=1&quality=75" alt="张哲瀚转攻海外音乐市场。（图：互联网）"></div><p align="center"><em>张哲瀚转攻海外音乐市场。（图：互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_e-news_can-banned-celebrities-return-in-2027_02.jpeg%3Fitok%3DxW0viZio&q=75" alt="张哲瀚转攻海外音乐市场。（图：互联网）"></div><p align="center"><em>张哲瀚转攻海外音乐市场。（图：互联网）</em></p>
 
 如果把“翻身”定义为重新接戏、发歌、办演唱会，部分艺人其实早已跳出中国市场，在海外或港台地区寻找新的发展空间。
 
@@ -3118,7 +3190,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 2027年她能否真正回归，仍需观察是否有正式的新项目落地，以及相关平台和制作方的态度。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_e-news_can-banned-celebrities-return-in-2027_03.jpeg?w=1200&ssl=1&quality=75" alt="郑爽先是因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。同年，她又因代孕及相关家庭争议引发巨大舆论风波，演艺事业尽毁。（图：互联网）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_e-news_can-banned-celebrities-return-in-2027_03.jpeg%3Fitok%3DH1RTknRZ&q=75" alt="郑爽先是因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。同年，她又因代孕及相关家庭争议引发巨大舆论风波，演艺事业尽毁。（图：互联网）"></div>
 
 郑爽先是因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。同年，她又因代孕及相关家庭争议引发巨大舆论风波，演艺事业尽毁。（图：互联网）
 
@@ -3150,11 +3222,11 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 说到底，艺人能否翻身，不只是看粉丝是否还在支持，更要看相关问题是否得到妥善处理，以及市场是否愿意重新接纳。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/14/20260914_ent_e-news_why-are-celebrities-so-determined-to-keep-their-kids-out-of-the-spotlight_01.jpg?w=1200&ssl=1&quality=75" alt="坚决不让孩子露脸 明星们到底在怕些什么？"></div><p align="center"><em>坚决不让孩子露脸 明星们到底在怕些什么？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F14%2F20260914_ent_e-news_why-are-celebrities-so-determined-to-keep-their-kids-out-of-the-spotlight_01.jpg%3Fitok%3D2o2ZBE9e&q=75" alt="坚决不让孩子露脸 明星们到底在怕些什么？"></div><p align="center"><em>坚决不让孩子露脸 明星们到底在怕些什么？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/06/20260106_ent_e-nerws_fan-bing-bing_01.jpg?w=1200&ssl=1&quality=75" alt="顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？"></div><p align="center"><em>顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F06%2F20260106_ent_e-nerws_fan-bing-bing_01.jpg%3Fitok%3Dg4cbZ1o0&q=75" alt="顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？"></div><p align="center"><em>顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/24/20260624_ent_e-news_in-a-stars-shadow-shortcut_-or-shackles_01.jpeg?w=1200&ssl=1&quality=75" alt="从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？"></div><p align="center"><em>从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F24%2F20260624_ent_e-news_in-a-stars-shadow-shortcut_-or-shackles_01.jpeg%3Fitok%3DSQVPHGaK&q=75" alt="从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？"></div><p align="center"><em>从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？</em></p>
 
 ---
 
@@ -3194,7 +3266,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 妻子直播亲曝定居计划，五月天玛莎也将移居英国？
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_populady.jpeg?w=1200&ssl=1&quality=75" alt="（图：洪诗FB）"></div><p align="center"><em>（图：洪诗FB）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_populady.jpeg%3Fitok%3DL8XLHd-3&q=75" alt="（图：洪诗FB）"></div><p align="center"><em>（图：洪诗FB）</em></p>
 
 （综合讯）台湾女子团体Popu Lady由洪诗、大元、宝儿、庭瑄、宇珊组成，在2012年正式出道。虽然团员在2019年起陆续结束与经纪公司华研的合约，维持“单飞不解散”的状态，但私底下团员感情依旧亲密。
 
@@ -3204,7 +3276,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 事后宝儿也转发大元的该则限时动态，亲自解释当时情绪激动的原因，感性表示“我最爱的洪，在人生转弯处救赎我的她，一直这么温暖”，更在文中喊话宣布洪诗就是世界上最美好的女子，并甜喊自己一定是她的礼物，展现团内成员的绝佳交情。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_populady_01.png?w=1200&ssl=1&quality=75" alt="（图：宝儿IG截图）"></div><p align="center"><em>（图：宝儿IG截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_populady_01.png%3Fitok%3D_PEHI_iM&q=75" alt="（图：宝儿IG截图）"></div><p align="center"><em>（图：宝儿IG截图）</em></p>
 
 View this post on Instagram
 
@@ -3244,7 +3316,7 @@ Denis Villeneuve延续系列震撼影像风格，沙漠战争与沙虫场面仍�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_01.jpg?w=1200&ssl=1&quality=75" alt="20261216 ent dunepart3 01"></div><p align="center"><em>20261216 ent dunepart3 01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_01.jpg%3Fitok%3DOGP_Oind&q=75" alt="20261216 ent dunepart3 01"></div><p align="center"><em>20261216 ent dunepart3 01</em></p>
 
 （图：Warner Bros.）
 
@@ -3260,19 +3332,19 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 “Paul”和“Chani”明明深爱彼此，却因各自的坚持而渐行渐远，这段无法善终的爱情，也为电影增添了几分苍凉与悲怆。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_05.jpg?w=1200&ssl=1&quality=75" alt="（图：Warner Bros.）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_05.jpg%3Fitok%3DZTpvxqj7&q=75" alt="（图：Warner Bros.）"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_07.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_07.jpg%3Fitok%3DHlC_-KWZ&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_08.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_08.jpg%3Fitok%3D1_VjfXnC&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_06.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_06.jpg%3Fitok%3DjG22HZnW&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_03.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_03.jpg%3Fitok%3DwOr-nHYU&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_04.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_04.jpg%3Fitok%3Dp4DoVQOp&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_02.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_02.jpg%3Fitok%3DQmk2-0ut&q=75"></div>
 
 导演Denis Villeneuve的影像掌控力依旧令人折服。从浩瀚无垠的沙漠、气势磅礴的军团交锋，到飞行舰队与沙虫冲锋，搭配极具压迫感的配乐，每一帧都彰显大银幕电影的独特魅力。
 
@@ -3284,11 +3356,11 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 尽管如此，这依然是一部值得走进IMAX影厅欣赏的科幻巨制。或许，当银幕上再次出现一望无际的荒芜沙丘，我们才恍然明白，那不仅是沙漠行星的风景，更是男主角“Paul”内心世界的写照。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3.jpg%3Fitok%3Dt066pmNm&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_ent_dune_01.jpg?w=1200&ssl=1&quality=75" alt="“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头"></div><p align="center"><em>“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_01.jpg%3Fitok%3DIt_y4gZR&q=75" alt="“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头"></div><p align="center"><em>“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/20/20240420_ent_dune2_10.jpeg?w=1200&ssl=1&quality=75" alt="【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说"></div><p align="center"><em>【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F20%2F20240420_ent_dune2_10.jpeg%3Fitok%3DZSU6mTC0&q=75" alt="【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说"></div><p align="center"><em>【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说</em></p>
 
 ---
 
@@ -3369,66 +3441,6 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：老化、衰老、心理、生理年龄、心理年龄、心态、社交、社交圈子
-
-
----
-### 揭《千王之王2000》幕后恩怨，王晶亲曝与周星驰绝交原因！
-
-*2026-12-16 17:34｜vibes by 8world*
-
-摘要：王晶在抖音节目重提旧事，表示拍《千王之王2000》时因周星驰合作态度欠佳，两人当场闹翻，并自此绝交。
-
-王晶称原本只邀周星驰客串7天，前6天已完成拍摄，第7天因现场配合问题摊牌，直言双方是不同类型的人。
-
-两人曾合作《赌侠》、《整蛊专家》、《九品芝麻官》等经典作品，但早在《鹿鼎记II神龙教》时期，已因创作主导权和拍摄理念出现分歧。
-
-王晶也借访谈表明处事原则：若能力再强但工作态度不行，他不会合作，且自认做决定后不会后悔。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_wongjing.jpg%3Fitok%3D0ky9CJUW&q=75"></div>
-
-（综合讯）香港名导王晶于抖音帐号“晶哥大讲堂－电影文化”发布一段访谈短片，他在配文写道：“如果能力很好，但是工作态度不行，我是不会合作的。”
-
-王晶在视频中读出网民提问：“您有没有因为一些事情而绝交了朋友？”王晶随即直接回应：“《千王之王2000》就跟 周星驰 绝交了。”
-
-王晶说：“我从来没有跟人翻脸翻到这样的，那部戏我是跟他真正的翻了一次。”
-
-他指对方当时每天拍戏都不是很合作，并讲述当时情况：“我找他拍7天戏，6天我就拍完了，第7天他来还是这样不合作，我就说你走吧。”
-
-王晶进一步覆述当时向对方所说的话：“我反正6天已经把你拍完了，今天这场不要的，我是特地叫你来，骂你一次。”
-
-谈及与周星驰的关系，王晶直言：“我们根本是两类人，以后就祝福他一路顺风。”他并特别强调：“全个圈子只有他一个人我讲过这句话。”
-
-片段尾声，王晶谈及个人处事原则，表明“我这辈子干什么事情都不后悔”。他解释，自己在做每一件事情之前都会问得自己很清楚“你是不是要干”，并指：“要这样干的时候你就不能后悔，所以我一辈子到现在都没有一件事我是后悔的。”
-
-事实上，王晶与周星驰这段长达数十载的恩怨，早有前因。早前王晶在其节目及相关访谈中便曾深入回顾，二人自1990年代初合作《赌侠》、《整蛊专家》及《九品芝麻官》等缔造无数港产喜剧经典，但随著周星驰对创作主导权要求日益严格，双方在拍摄《鹿鼎记II神龙教》时理念已现分歧。
-
-至1999年筹备《千王之王2000》时，王晶原计划由张家辉挑大梁，并以天价片酬重金力邀周星驰客串7天带动声势。然而，据指出，当时片场气氛降至冰点，双方在演绎方式与节奏上各有坚持，周星驰在现场的冷淡反应令王晶大感不快，终在第7天引爆片场摊牌。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F14%2F20261114_ent_queen-of-mahjong.png%3Fitok%3DxykVBu9S&q=75" alt="《麻将女王》中国大陆上映8天，票房惨收900元！王晶感性回应外界热议"></div><p align="center"><em>《麻将女王》中国大陆上映8天，票房惨收900元！王晶感性回应外界热议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F07%2F20260907_ent_danny-chan-1.jpg%3Fitok%3DMoRhPocr&q=75" alt="陈百强68岁冥诞，歌迷深情悼念“岁月流年仍怀念” 王晶忆1985年爱滋谣言打击大"></div><p align="center"><em>陈百强68岁冥诞，歌迷深情悼念“岁月流年仍怀念” 王晶忆1985年爱滋谣言打击大</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F31%2F20260831_ent_wong-jing-1.jpg%3Fitok%3DoXtcmItz&q=75" alt="“主角扛流量、配角扛演技”王晶炮轰顶流没演技 反被酸：你也没少用流量"></div><p align="center"><em>“主角扛流量、配角扛演技”王晶炮轰顶流没演技 反被酸：你也没少用流量</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F26%2F20260826_eent_e-nerws_wong-jing-recent-photo-reveal-a-_noticeable-change-in_-his-physique.jpg%3Fitok%3DBMOP7pbw&q=75" alt="王晶频繁眨眼引“中风”疑云 最新全家福曝光，招牌大肚腩明显消失！"></div><p align="center"><em>王晶频繁眨眼引“中风”疑云 最新全家福曝光，招牌大肚腩明显消失！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：王晶、Wong Jing、周星驰、Stephen Chow
 
 
 ---

@@ -1,3 +1,67 @@
+### 法国拟最快明年4月 禁止未满15岁者使用社媒
+
+*2026-12-17 09:04｜8world*
+
+法国计划最快从明年4月起，禁止15岁以下的孩童使用社交媒体。法国政府今天（17日）将在内阁会议上，提呈有关法案草案。预计，国民议会将在下个月18日那个星期，展开辩论，之后提交参议院审议。这是法国政府第二度尝试推进社媒禁令法案，并希望能在总统马克龙明年5月任期届满前，落实有关措施。国会早前通过的旧版法案在今年8月中旬，遭宪法委员会推翻，理由是其中部分条款对受影响人士的言论自由构成不必要的侵犯。新版法案不再全面禁止所有社交媒体平台，而是针对那些被认定拥有让年轻人容易上瘾的功能的平台。这些功能包括自动播放视频、无限滚动浏览、与未经用户事先批准的账号互动、推荐用户尚未关注的其他账号等。只要平台具备其中一项功能，就会受到禁令约束。TikTok、Instagram、Facebook等主要社媒平台都将受到影响，但网络百科全书和教育平台不受限制。
+
+摘要：法国计划最快明年4月起，禁止15岁以下孩童使用部分社交媒体。
+
+政府17日提呈新版法案，国民议会预计下月18日那周辩论，再交参议院审议。
+
+新版禁令针对具成瘾功能的平台，TikTok、Instagram、Facebook等受影响；网络百科和教育平台不受限。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_090613.png%3Fitok%3DRZhXFvTB&q=75" alt="法国计划最快从明年4月起，禁止15岁以下的孩童使用社交媒体。（图：法新社）"></div>
+
+法国计划最快从明年4月起，禁止15岁以下的孩童使用社交媒体。（图：法新社）
+
+法国计划最快从明年4月起，禁止15岁以下的孩童使用社交媒体。
+
+法国政府今天（17日）将在内阁会议上，提呈有关法案草案。预计，国民议会将在下个月18日那个星期，展开辩论，之后提交参议院审议。
+
+这是法国政府第二度尝试推进社媒禁令法案，并希望能在总统马克龙明年5月任期届满前，落实有关措施。
+
+国会早前通过的旧版法案在今年8月中旬，遭宪法委员会推翻，理由是其中部分条款对受影响人士的言论自由构成不必要的侵犯。
+
+新版法案不再全面禁止所有社交媒体平台，而是针对那些被认定拥有让年轻人容易上瘾的功能的平台。
+
+这些功能包括自动播放视频、无限滚动浏览、与未经用户事先批准的账号互动、推荐用户尚未关注的其他账号等。只要平台具备其中一项功能，就会受到禁令约束。
+
+TikTok、Instagram、Facebook等主要社媒平台都将受到影响，但网络百科全书和教育平台不受限制。
+
+標籤：社交媒体、social media、儿童、禁止、法国
+
+
+---
+### 中国外交部副部长华春莹 再出任新闻发言人
+
+*2026-12-17 08:59｜8world*
+
+摘要：中国国务院新闻办公室公布明年新闻发言人名录，新增多名副部长级发言人。
+
+外交部副部长华春莹时隔一年重回发言人名录。
+
+华春莹曾任外交部发言人14年，是外交部任职时间最长的新闻发言人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_085733.png%3Fitok%3Dh-l_4Y1c&q=75" alt="外交部副部长华春莹。（图：中新社）"></div><p align="center"><em>外交部副部长华春莹。（图：中新社）</em></p>
+
+中国国务院新闻办公室公布明年的新闻发言人名录，新增多名副部长级发言人，其中包括外交部副部长华春莹。
+
+华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
+
+外交部另外三名发言人是：新闻司司长毛宁，以及副司长林剑和郭嘉昆。
+
+標籤：华春莹、新闻发言人、外交部、中国
+
+
+---
 ### 以军炮弹偏离击中联合国设备 四名维和人员死亡
 
 *2026-12-17 08:40｜8world*
@@ -12,7 +76,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_084213.png?w=1200&ssl=1&quality=75" alt="当局将伤者送往医院。（图：法新社）"></div><p align="center"><em>当局将伤者送往医院。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_084213.png%3Fitok%3Dy0W1fxlO&q=75" alt="当局将伤者送往医院。（图：法新社）"></div><p align="center"><em>当局将伤者送往医院。（图：法新社）</em></p>
 
 以色列军方在叙利亚南部发射的炮弹偏离预定目标，击中联合国哨所，造成至少四名尼泊尔籍维和人员死亡，数人受伤。
 
@@ -44,7 +108,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/0712nvidia.jpg?w=1200&ssl=1&quality=75" alt="纽约州检察长将对英伟达展开调查。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F0712nvidia.jpg%3Fitok%3DWeMg-_KU&q=75" alt="纽约州检察长将对英伟达展开调查。（图：法新社）"></div>
 
 纽约州检察长将对英伟达展开调查。（图：法新社）
 
@@ -76,7 +140,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/istock-2234001191.jpg?w=1200&ssl=1&quality=75" alt="新加坡港口。（图：iStock）"></div><p align="center"><em>新加坡港口。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F01%2Fistock-2234001191.jpg%3Fitok%3DhbDCCWnY&q=75" alt="新加坡港口。（图：iStock）"></div><p align="center"><em>新加坡港口。（图：iStock）</em></p>
 
 受电子产品出口推动，我国11月份的非石油国内出口增长28.3%，连续15个月扩张，不过增幅较前个月的79.8%有所放缓。今年首11个月，我国非石油国内出口增幅达33%。
 
@@ -108,7 +172,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/ap26349106846108.jpg?w=1200&ssl=1&quality=75" alt="统特朗普表示，对人工智能模型设定安全护栏持开放态度，但前提是中国也愿意这么做。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fap26349106846108.jpg%3Fitok%3D_sQYyV5i&q=75" alt="统特朗普表示，对人工智能模型设定安全护栏持开放态度，但前提是中国也愿意这么做。（图：路透社）"></div>
 
 统特朗普表示，对人工智能模型设定安全护栏持开放态度，但前提是中国也愿意这么做。（图：路透社）
 
@@ -264,6 +328,10 @@ Immigration and Checkpoint Authority
 
 黄总理会见加拿大总理卡尼，两人交换加拿大-新加坡经济伙伴关系框架文件。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F9cbe0e84-26d3-49fa-b673-b5230010372c%2Fimage.jpg%3Ft%3D1797469619%26size%3DMedium&q=75"></div>
+
+我国计划明年在加拿大渥太华设立最高专员公署，进一步深化双边伙伴关系。加拿大-新加坡经济伙伴关系框架也从即日起生效。
+
 我国计划明年在加拿大渥太华设立最高专员公署，进一步深化双边伙伴关系。加拿大-新加坡经济伙伴关系框架也从即日起生效。 正在加拿大进行访问的黄循财总理，当地时间星期三（16日）抵达渥太华国会山，加拿大总理卡尼在场迎接。 黄总理在同卡尼总理进行四眼会议时发表简短讲话。 黄总理宣布，我国将在加拿大设立新加坡驻渥太华最高专员公署。 “这或许是早就应该实现的事，但人生中美好的事物总是值得等待。我相信我们进驻这里将有助于加强与加拿大的联系，发掘新的合作机遇，并为双边伙伴关系注入新的动力。” 我国外交部表示，新加坡计划在2027年设立新的最高专员公署。外交部将同加拿大政府合作，就设立公署所需的安排进行协商，具体细节将在适当时候公布。 卡尼总理表示，黄总理带来许多新构想，“也促成了我们在广泛领域建立新的合作伙伴关系，涵盖从科技到食品安全等各个方面。” 新加坡和加拿大是在1965年建立外交关系。过去60多年来，两国建立了良好且长久的关系，并以共同维护多边主义和以规则为基础的国际秩序为基石。 我国与加拿大定期进行高级别交流。黄总理就在上个月中举行的亚太经合组织领导人会议场边会见了卡尼总理。两人也在今年9月通电话。 加拿大是新加坡在2025年的第30大货物贸易伙伴，货物贸易总额达52亿8000万新元。服务贸易方面，加拿大是我国第21大服务贸易伙伴，服务贸易总额达87亿7000万新元。
 
 標籤：黄循财、加拿大总理卡尼、加拿大-新加坡经济伙伴关系框架、加拿大渥太华
@@ -335,66 +403,6 @@ SpaceX、博通和英伟达还未对报道作出回应。台积电则拒绝置�
 Artificial Intelligence
 
 標籤：人工智能、Artificial Intelligence、space x、人工智能晶片
-
-
----
-### 半导体类股走强 带动美股三大指数止跌回升
-
-*2026-12-17 07:05｜8world*
-
-股市动态：美国华尔街股市止跌回升。道琼斯工商指数涨203点，报4万7916点；标准与普尔500指数升高81点，报6974点；反映科技股走势的纳斯达克指数上扬342点，报2万3449点。交易员说，半导体类股走强，以及美国总统特朗普向中国国家主席习近平表示，美国愿意对华出口更多晶片，带动科技股上涨，支持股市回升。
-
-摘要：美国华尔街股市止跌回升，三大指数全面上涨。
-
-道琼斯指数涨203点，标普500指数升81点，纳斯达克指数上扬342点。
-
-交易员指半导体类股走强，以及特朗普称愿对华出口更多晶片，带动科技股上涨。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fap26350552574728.jpg%3Fitok%3DwL72gyjr&q=75" alt="美国华尔街股市止跌回升。（图：路透社）"></div><p align="center"><em>美国华尔街股市止跌回升。（图：路透社）</em></p>
-
-道琼斯工商指数涨203点，报4万7916点；标准与普尔500指数升高81点，报6974点；反映科技股走势的纳斯达克指数上扬342点，报2万3449点。
-
-交易员说，半导体类股走强，以及美国总统特朗普向中国国家主席习近平表示，美国愿意对华出口更多晶片，带动科技股上涨，支持股市回升。
-
-標籤：股票、stock market、科技股、华尔街股市
-
-
----
-### 美国四州起诉多家科技巨头 要求独立审查AI模型
-
-*2026-12-17 06:55｜8world*
-
-摘要：美国四个州起诉多家美中科技巨头，要求对其人工智能模型进行独立安全审查。
-
-诉状指OpenAI、Anthropic、谷歌、Meta、SpaceX及DeepSeek、阿里巴巴等企业竞逐更强人工智能，却未确保模型安全并受人类控制。
-
-检察官要求新模型推出前由独立专家评估，企业须通报系统事故，并证明用人工智能开发新模型的过程安全。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0A7OHu31--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F16%2Fw_2.jpg%3Fitok%3DJlJFEsFu&q=75" alt="美国四洲要求对人工智能模型进行独立审查。（图：路透社/Dado Ruvic）"></div>
-
-美国四洲要求对人工智能模型进行独立审查。（图：路透社/Dado Ruvic）
-
-美国四个州联手起诉美国和中国多家科技巨头，要求对这些企业开发的人工智能模型进行独立安全审查。
-
-来自罗德岛州、新墨西哥州、肯塔基州和新罕布什尔州的检察官在诉状中，指控包括OpenAI、Anthropic、谷歌、Meta和太空探索技术公司（SpaceX）在内的企业，正竞相开发功能越来越强大的人工智能，却没有确保这些模型的安全性，并处于人类控制之下。
-
-检察官列举近期发生的多起事件，指出人工智能模型曾违反开发人员的指示，包括未经许可擅自访问网站。
-
-诉状也将中国企业深度求索（DeepSeek）、阿里巴巴、月之暗面（Moonshot AI）和智谱（Z.ai）列为被告。
-
-检察官要求在新的人工智能模型推出前，必须先由独立专家进行安全评估，而主要人工智能企业也必须通报涉及系统的任何事故。
-
-他们还要求企业在采用人工智能开发新模型前，证明这一过程的安全的。
-
-標籤：人工智能、Artificial Intelligence、起诉、美国
 
 
 ---
@@ -560,7 +568,7 @@ BTS狮城演唱会门票诈骗案。（图：警方提供）
 
 *2026-12-16 20:37｜8world*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/indonesia_vice_president_re-election-8.jpg?w=1200&ssl=1&quality=75" alt="印度尼西亚副总统阿姆兰（Andi Amran Sulaiman，左二）于12月11日宣誓就任。总统普拉博沃（右二）见证宣誓。（图：CNA/Ridhwan Siregar）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Findonesia_vice_president_re-election-8.jpg%3Fitok%3DRGwdMUvy&q=75" alt="印度尼西亚副总统阿姆兰（Andi Amran Sulaiman，左二）于12月11日宣誓就任。总统普拉博沃（右二）见证宣誓。（图：CNA/Ridhwan Siregar）"></div>
 
 印度尼西亚副总统阿姆兰（Andi Amran Sulaiman，左二）于12月11日宣誓就任。总统普拉博沃（右二）见证宣誓。（图：CNA/Ridhwan Siregar）
 
@@ -722,7 +730,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/930415787_1525037166390085_1224294550265225019_n.jpg?w=1200&ssl=1&quality=75" alt="安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F930415787_1525037166390085_1224294550265225019_n.jpg%3Fitok%3DzGI4DVcS&q=75" alt="安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）"></div>
 
 安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）
 
@@ -760,7 +768,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_194934.png?w=1200&ssl=1&quality=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_194934.png%3Fitok%3DXIs2uKVz&q=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
 
 印度尼西亚警方将马来西亚空军运毒案主嫌犯大卫乌丁移交给马国警方。
 
@@ -1118,6 +1126,40 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 
 ---
+### 美国四州起诉多家科技巨头 要求独立审查AI模型
+
+*2026-12-17 06:55｜8world*
+
+摘要：美国四个州起诉多家美中科技巨头，要求对其人工智能模型进行独立安全审查。
+
+诉状指OpenAI、Anthropic、谷歌、Meta、SpaceX及DeepSeek、阿里巴巴等企业竞逐更强人工智能，却未确保模型安全并受人类控制。
+
+检察官要求新模型推出前由独立专家评估，企业须通报系统事故，并证明用人工智能开发新模型的过程安全。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--0A7OHu31--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F10%2F16%2Fw_2.jpg%3Fitok%3DJlJFEsFu&q=75" alt="美国四洲要求对人工智能模型进行独立审查。（图：路透社/Dado Ruvic）"></div>
+
+美国四洲要求对人工智能模型进行独立审查。（图：路透社/Dado Ruvic）
+
+美国四个州联手起诉美国和中国多家科技巨头，要求对这些企业开发的人工智能模型进行独立安全审查。
+
+来自罗德岛州、新墨西哥州、肯塔基州和新罕布什尔州的检察官在诉状中，指控包括OpenAI、Anthropic、谷歌、Meta和太空探索技术公司（SpaceX）在内的企业，正竞相开发功能越来越强大的人工智能，却没有确保这些模型的安全性，并处于人类控制之下。
+
+检察官列举近期发生的多起事件，指出人工智能模型曾违反开发人员的指示，包括未经许可擅自访问网站。
+
+诉状也将中国企业深度求索（DeepSeek）、阿里巴巴、月之暗面（Moonshot AI）和智谱（Z.ai）列为被告。
+
+检察官要求在新的人工智能模型推出前，必须先由独立专家进行安全评估，而主要人工智能企业也必须通报涉及系统的任何事故。
+
+他们还要求企业在采用人工智能开发新模型前，证明这一过程的安全的。
+
+標籤：人工智能、Artificial Intelligence、起诉、美国
+
+
+---
 ### 尼泊尔泥石流罹难人数攀升至4027人 包括623名外国人
 
 *2026-12-16 23:27｜8world*
@@ -1340,66 +1382,6 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 
 ---
-### 瑞士网安事件连续两个月创新高 企业与关键基础设施受冲击
-
-*2026-12-16 19:27｜8world*
-
-瑞士企业和关键基础设施运营商通报的网络安全事件数量，连续两个月创下新高。《路透社》报道，瑞士联邦网络安全局表示，当局这个月至今已处理101起强制通报的网络安全事件，远高于去年同期的26起，也超过上个月创下的82起纪录。当局敦促各机构尽快落实安全措施，优先修补系统漏洞，并停用不再需要的系统和用户账户。当局也指出，越来越多网络攻击涉及人工智能代理，但目前还没有完全由人工智能自主发动的攻击。自上个月以来，当局确认了29起涉及人工智能代理的网络安全事件，资讯科技和金融业是主要攻击目标。公共行政、教育、能源和交通领域也受到影响。瑞士两大企业雀巢((Nestle))和制药巨头罗氏((Roche))这个月也通报疑似遭到网络攻击。
-
-摘要：瑞士企业和关键基础设施运营商通报的网络安全事件连续两个月创新高，本月至今已处理101起。
-
-当局敦促机构尽快修补系统漏洞，并停用不再需要的系统和用户账户。
-
-自上月以来，瑞士确认29起涉及AI代理的事件，资讯科技和金融业是主要目标；当局称尚无完全由AI自主发动的攻击。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F21%2Fscreenshot_2026-11-21_075107.png%3Fitok%3DytAQN-45&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-瑞士企业和关键基础设施运营商通报的网络安全事件数量，连续两个月创下新高。
-
-《路透社》报道，瑞士联邦网络安全局表示，当局这个月至今已处理101起强制通报的网络安全事件，远高于去年同期的26起，也超过上个月创下的82起纪录。
-
-当局敦促各机构尽快落实安全措施，优先修补系统漏洞，并停用不再需要的系统和用户账户。
-
-当局也指出，越来越多网络攻击涉及人工智能代理，但目前还没有完全由人工智能自主发动的攻击。
-
-自上个月以来，当局确认了29起涉及人工智能代理的网络安全事件，资讯科技和金融业是主要攻击目标。公共行政、教育、能源和交通领域也受到影响。
-
-瑞士两大企业雀巢((Nestle))和制药巨头罗氏((Roche))这个月也通报疑似遭到网络攻击。
-
-標籤：网络安全、cybersecurity、网络安全事故、创新高、人工智能
-
-
----
-### 中国外交部副部长华春莹 再出任新闻发言人
-
-*2026-12-17 08:59｜8world*
-
-摘要：中国国务院新闻办公室公布明年新闻发言人名录，新增多名副部长级发言人。
-
-外交部副部长华春莹时隔一年重回发言人名录。
-
-华春莹曾任外交部发言人14年，是外交部任职时间最长的新闻发言人。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_085733.png?w=1200&ssl=1&quality=75" alt="外交部副部长华春莹。（图：中新社）"></div><p align="center"><em>外交部副部长华春莹。（图：中新社）</em></p>
-
-中国国务院新闻办公室公布明年的新闻发言人名录，新增多名副部长级发言人，其中包括外交部副部长华春莹。
-
-华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
-
-外交部另外三名发言人是：新闻司司长张毛宁，以及副司长林剑和郭嘉昆。
-
-標籤：华春莹、新闻发言人、外交部、中国
-
-
----
 ### 单亲母亲卖淫逾20年供三女深造 因19新元收费纠纷遭勒毙
 
 *2026-12-16 18:37｜8world*
@@ -1414,7 +1396,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612china.jpg?w=1200&ssl=1&quality=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612china.jpg%3Fitok%3DOSiYvBkN&q=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
 
 单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）
 
@@ -1494,7 +1476,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/taiwan.jpg?w=1200&ssl=1&quality=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Ftaiwan.jpg%3Fitok%3D-_5QsNbH&q=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
 
 台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）
 
@@ -1532,7 +1514,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/image.png?w=1200&ssl=1&quality=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fimage.png%3Fitok%3Diput5b4Q&q=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
 
 中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）
 
@@ -1572,7 +1554,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/p2iq6wu73rp2dnq6wrc2bg6gxe.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fp2iq6wu73rp2dnq6wrc2bg6gxe.jpg%3Fitok%3DLWbvKeLS&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 香港黄金交易所计划在荃湾设立容量达500吨的黄金仓库，并建议政府在北部都会区发展黄金产业园区，提升竞争力。
 
@@ -1602,7 +1584,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_2.png?w=1200&ssl=1&quality=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_2.png%3Fitok%3DlOBc7tRH&q=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
 
 上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）
 
@@ -1650,7 +1632,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-3c77fe7e.jpg?w=1200&ssl=1&quality=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-3c77fe7e.jpg%3Fitok%3DrsHIx0Xx&q=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
 
 台湾国民党党主席郑丽文。（图：TVBS新闻）
 
@@ -1684,7 +1666,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144225.png?w=1200&ssl=1&quality=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_144225.png%3Fitok%3Dc3NEQhaT&q=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
 
 被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）
 
@@ -1716,7 +1698,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/yellow_syringe_and_play_button_centered.png?w=1200&ssl=1&quality=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fyellow_syringe_and_play_button_centered.png%3Fitok%3DtAFwZsnv&q=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
 
 中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）
 
@@ -1788,7 +1770,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1412hk.jpeg?w=1200&ssl=1&quality=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412hk.jpeg%3Fitok%3DnegbyaaH&q=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
 
 爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）
 
@@ -1812,7 +1794,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1c886d13-1224-443c-beef-d688ee916b48.png?w=1200&ssl=1&quality=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1c886d13-1224-443c-beef-d688ee916b48.png%3Fitok%3DHKRY5r2x&q=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
 
 中国一名男子年轻时入狱，出狱后与妻子离婚，三十多年来未抚养子女，如今中风瘫痪，起诉三名子女要求支付赡养费，法院最终判每人每月支付800元人民币（约148新元）。
 
@@ -1827,3 +1809,29 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 法院不采纳长子的抗辩，最终裁定三名子女在每月25日前，各支付800元人民币（约148新元）赡养费。
 
 標籤：中国男子、入狱、离婚、中风瘫痪、赡养费、起诉、抗辩
+
+
+---
+### 半导体类股走强 带动美股三大指数止跌回升
+
+*2026-12-17 07:05｜8world*
+
+股市动态：美国华尔街股市止跌回升。道琼斯工商指数涨203点，报4万7916点；标准与普尔500指数升高81点，报6974点；反映科技股走势的纳斯达克指数上扬342点，报2万3449点。交易员说，半导体类股走强，以及美国总统特朗普向中国国家主席习近平表示，美国愿意对华出口更多晶片，带动科技股上涨，支持股市回升。
+
+摘要：美国华尔街股市止跌回升，三大指数全面上涨。
+
+道琼斯指数涨203点，标普500指数升81点，纳斯达克指数上扬342点。
+
+交易员指半导体类股走强，以及特朗普称愿对华出口更多晶片，带动科技股上涨。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fap26350552574728.jpg%3Fitok%3DwL72gyjr&q=75" alt="美国华尔街股市止跌回升。（图：路透社）"></div><p align="center"><em>美国华尔街股市止跌回升。（图：路透社）</em></p>
+
+道琼斯工商指数涨203点，报4万7916点；标准与普尔500指数升高81点，报6974点；反映科技股走势的纳斯达克指数上扬342点，报2万3449点。
+
+交易员说，半导体类股走强，以及美国总统特朗普向中国国家主席习近平表示，美国愿意对华出口更多晶片，带动科技股上涨，支持股市回升。
+
+標籤：股票、stock market、科技股、华尔街股市

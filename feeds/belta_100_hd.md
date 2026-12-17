@@ -440,21 +440,107 @@ noindex /noindex /noindex
 ---
 ### 科斯特维奇谈库什纳问路诺沃格鲁多克：“并非随口一问”，白方已准备好在其祖籍地接待
 
-*2026-12-16 20:20*
+*2026-12-16 20:20｜更新：2026-12-16 21:51*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797444100_50214_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+Thursday, 17 December 2026
+
+交换后载有俄罗斯军人的飞机离开戈梅利机场
+
+政治学家：乌克兰和平协议必须考虑白俄罗斯利益
+
+共和国院批准白俄罗斯与越南教育合作协定议定书
+
+白俄罗斯与萨哈林州前10个月贸易额增长近89%
+
+科斯特维奇谈库什纳问路诺沃格鲁多克：“并非随口一问”，白方已准备好在其祖籍地接待
+
+俄军获释人员讲述归途故事：“一直盼着跨过白俄罗斯边境那一刻”
+
+俄军获释人员：“我的归来是给妈妈的惊喜”
+
+科斯捷维奇：“新古塔”四方谈判提出停火问题
+
+“无人需要住院”白俄罗斯医务人员谈交换中向战俘提供的帮助
+
+俄罗斯军人：“如果不是白俄罗斯，真不知道我们还要多久才能拥抱亲人”
+
+载有威特科夫和库什纳的飞机从戈梅利机场起飞
+
+俄军获释人员感言：“跨过白俄罗斯边境，心里就暖了”
+
+交换后载有俄罗斯军人的车辆开始抵达戈梅利机场
+
+佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
+
+沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
+
+白俄罗斯完成 1002 对 1002 的大规模俄乌战俘交换
+
+美国代表团从 “新古塔” 前往乌克兰方向
+
+能来到这里是我的莫大荣幸：库什纳谈探访先辈故土
+
+乌伊特科夫：“希望此类形式能发展为和平协议”
+
+科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
+
+谢尔盖延科：白俄罗斯30年发展成就令人自豪
+
+威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
+
+格雷兹洛夫：“新古塔” 会谈各方讨论了继续交换事宜
+
+白俄罗斯外长与黎巴嫩大使讨论两国合作现实问题
+
+载有俄乌战俘的车辆抵达“新古塔”进行交换
+
+白俄罗斯与俄罗斯确定考虑货物供应预期确认系统的跨境贸易协作程序
+
+白俄罗斯、俄罗斯、乌克兰和美国代表在 “新古塔” 开始会谈
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797444100_50214_big.jpg&q=75"></div>
 
 白通社戈梅利区12月16日电 白通社记者报道，众议院劳动与社会问题常设委员会主席伊琳娜·科斯捷维奇在与记者交谈时强调，新格鲁多克准备在美国特使贾里德·库什纳的历史故乡迎接他，并向他展示他根脉所在的城市。
 
 在回答关于今天观察俄罗斯和乌克兰战俘最大规模交换的美国代表团中在这里有根脉的成员在白俄罗斯有何感受时，伊琳娜·科斯捷维奇指出：“库什纳先生不是随便问的：到新格鲁多克有多远？这个问题是有暗示的。我们说了，我们准备好接待，并将很高兴在新格鲁多克见面并展示他的根在哪里。我看到他被（白通社注：白俄罗斯）吸引。”
 
-* 参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
+参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
 
 据报道，美国代表团今天抵达观察在白俄罗斯境内进行的俄罗斯和乌克兰战俘交换。贾里德·库什纳抵达戈梅利后感谢白俄罗斯总统亚历山大·卢卡申科组织俄罗斯与乌克兰之间的交换。
 
 在“新古塔”检查站，美国总统特使史蒂夫·威特科夫和贾里德·库什纳与乌克兰和俄罗斯战俘交谈。那里还举行了白俄罗斯、俄罗斯、乌克兰和美国代表参加的谈判。
 
-订阅我们：
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797450715_50215_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797433714_50203_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797444119_50213_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797441572_50212_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797439810_50211_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797439666_50210_medium.jpg&q=75"></div>
+
+总统人事日：从政府部长到地方执委会，从集团总裁到企业负责人，多岗位同步调整
+
+克鲁托伊披露卢卡申科在全白俄罗斯人民大会上的咨文内容有哪些？
+
+noindex /noindex /noindex
+
+经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
+
+卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
+
+费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
+
+卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
+
+卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
+
+谢尔盖延科：加强技术主权是战略问题，谈电动交通领域发展
+
+大规模交换：首架载有乌克兰战俘的飞机降落在戈梅利机场
 
 
 ---
@@ -850,7 +936,39 @@ noindex /noindex /noindex
 ---
 ### 载有威特科夫和库什纳的飞机从戈梅利机场起飞
 
-*2026-12-16 18:25｜更新：2026-12-16 18:56*
+*2026-12-16 18:25*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797436582_50207_big.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+白通社戈梅利区12月16日电 白通社记者报道，载有美国总统特使史蒂夫·威特科夫和贾里德·库什纳的飞机从戈梅利机场起飞。
+
+* 白俄罗斯完成 1002 对 1002 的大规模俄乌战俘交换
+
+据报道，美国代表团抵达观察在白俄罗斯境内为期两天进行的俄罗斯与乌克兰战俘交换。贾里德·库什纳抵达戈梅利后感谢白俄罗斯总统亚历山大·卢卡申科组织俄罗斯与乌克兰之间的交换。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS5562_result.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS5605_result.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+
+在“新古塔”检查站，威特科夫和库什纳与乌克兰和俄罗斯战俘交谈。那里还举行了白俄罗斯、俄罗斯、乌克兰和美国代表参加的谈判。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN3113_rezultat3113.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FANSN3086_rezultat.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS5296_rezultat.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
+
+众议院劳动与社会问题常设委员会主席伊琳娜·科斯捷维奇在机场为美国代表团送行。
+
+交换在白俄罗斯总统亚历山大·卢卡申科的庇护下进行。白方承担了必要问题的组织工作。白俄罗斯一贯秉持和平与维和政策，是谈判进程的积极参与者，协助家庭团聚、交换战俘和阵亡军人遗体。白俄罗斯已进行约80次交换行动。
+
+订阅我们：
+
+
+---
+### 俄军获释人员感言：“跨过白俄罗斯边境，心里就暖了”
+
+*2026-12-16 18:12｜更新：2026-12-16 18:35*
 
 Thursday, 17 December 2026
 
@@ -908,27 +1026,19 @@ Thursday, 17 December 2026
 
 白俄罗斯、俄罗斯、乌克兰和美国代表在 “新古塔” 开始会谈
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797436582_50207_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797435343_50206_big.jpg&q=75"></div>
 
-白通社戈梅利区12月16日电 白通社记者报道，载有美国总统特使史蒂夫·威特科夫和贾里德·库什纳的飞机从戈梅利机场起飞。
+白通社戈梅利区12月16日电 白通社记者报道，俄罗斯军人康斯坦丁在“新古塔”交换行动结束后向白通社记者分享了他最主要的希望和最大的梦想。
 
-据报道，美国代表团抵达观察在白俄罗斯境内为期两天进行的俄罗斯与乌克兰战俘交换。贾里德·库什纳抵达戈梅利后感谢白俄罗斯总统亚历山大·卢卡申科组织俄罗斯与乌克兰之间的交换。
+康斯坦丁来自滨海边疆区。他说：“妻子、妈妈、爸爸、兄弟姐妹都在符拉迪沃斯托克等我。我有一年零三个月没见到他们了。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS5562_result.jpg&q=75"></div>
+这位男子分享说：“当得知自己被列入交换名单时，我很高兴。说实话，到现在还不敢相信。感受难以言表。我要回俄罗斯了，很快就能见到所有亲人。这就像新年奇迹，真正的礼物。感谢所有人送来这样的礼物。”他与亲人失联了几个月。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMVAS5605_result.jpg&q=75"></div>
+经历这一切后，康斯坦丁重新审视了人生价值。他谈到自己最大的梦想时说：“现在我最大的心愿是想要个孩子。我非常喜欢孩子，我有侄子侄女。孩子就是幸福。”
 
-在“新古塔”检查站，威特科夫和库什纳与乌克兰和俄罗斯战俘交谈。那里还举行了白俄罗斯、俄罗斯、乌克兰和美国代表参加的谈判。
+这位军人对白俄罗斯表达特别感谢。他最后说：“一越过白俄罗斯边境，心里就非常高兴和温暖。令人欣慰的是，人们帮助我们、支持我们，等着我们、相信我们。感谢白俄罗斯帮助像我们这样的战俘。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN3113_rezultat3113.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FANSN3086_rezultat.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS5296_rezultat.jpg&q=75"></div>
-
-众议院劳动与社会问题常设委员会主席伊琳娜·科斯捷维奇在机场为美国代表团送行。
-
-交换在白俄罗斯总统亚历山大·卢卡申科的庇护下进行。白方承担了必要问题的组织工作。白俄罗斯一贯秉持和平与维和政策，是谈判进程的积极参与者，协助家庭团聚、交换战俘和阵亡军人遗体。白俄罗斯已进行约80次交换行动。
+为期两天的大规模交换在白俄罗斯总统亚历山大·卢卡申科的庇护下进行。白方承担了必要问题的组织工作，从戈梅利机场飞机降落到车队前往“新古塔”检查站进行交换程序的路线。白俄罗斯一贯秉持和平与维和政策，是谈判进程的积极参与者，协助家庭团聚、交换战俘和阵亡军人遗体。白俄罗斯已进行约80次交换行动。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797450715_50215_medium.jpg&q=75"></div>
 
@@ -963,30 +1073,6 @@ noindex /noindex /noindex
 谢尔盖延科：加强技术主权是战略问题，谈电动交通领域发展
 
 大规模交换：首架载有乌克兰战俘的飞机降落在戈梅利机场
-
-
----
-### 俄军获释人员感言：“跨过白俄罗斯边境，心里就暖了”
-
-*2026-12-16 18:12*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797435343_50206_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
-
-白通社戈梅利区12月16日电 白通社记者报道，俄罗斯军人康斯坦丁在“新古塔”交换行动结束后向白通社记者分享了他最主要的希望和最大的梦想。
-
-* 白俄罗斯完成 1002 对 1002 的大规模俄乌战俘交换
-
-康斯坦丁来自滨海边疆区。他说：“妻子、妈妈、爸爸、兄弟姐妹都在符拉迪沃斯托克等我。我有一年零三个月没见到他们了。”
-
-这位男子分享说：“当得知自己被列入交换名单时，我很高兴。说实话，到现在还不敢相信。感受难以言表。我要回俄罗斯了，很快就能见到所有亲人。这就像新年奇迹，真正的礼物。感谢所有人送来这样的礼物。”他与亲人失联了几个月。
-
-经历这一切后，康斯坦丁重新审视了人生价值。他谈到自己最大的梦想时说：“现在我最大的心愿是想要个孩子。我非常喜欢孩子，我有侄子侄女。孩子就是幸福。”
-
-这位军人对白俄罗斯表达特别感谢。他最后说：“一越过白俄罗斯边境，心里就非常高兴和温暖。令人欣慰的是，人们帮助我们、支持我们，等着我们、相信我们。感谢白俄罗斯帮助像我们这样的战俘。”
-
-为期两天的大规模交换在白俄罗斯总统亚历山大·卢卡申科的庇护下进行。白方承担了必要问题的组织工作，从戈梅利机场飞机降落到车队前往“新古塔”检查站进行交换程序的路线。白俄罗斯一贯秉持和平与维和政策，是谈判进程的积极参与者，协助家庭团聚、交换战俘和阵亡军人遗体。白俄罗斯已进行约80次交换行动。
-
-订阅我们：
 
 
 ---
@@ -2139,6 +2225,32 @@ Thursday, 17 December 2026
 此次交换在白俄罗斯总统亚历山大・卢卡申科的庇护下进行。白方承担了必要问题的组织工作。
 
 订阅我们：
+
+
+---
+### 卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
+
+*2026-12-15 11:11*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797327104_50109_big.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+白通社明斯克12月15日电 白通社报道。制定《二十一世纪欧亚多样性与多极化宪章》旨在欧亚大陆建立合作空间。白俄罗斯总统亚历山大·卢卡申科在接受外国大使递交国书时作出上述表示。
+
+国家元首指出，地球正陷入危及人类自身生存的冲突之中。他表示："我们政治家和外交官应当不负人民对安宁幸福生活、各国和平共处的期望。白俄罗斯的国际倡议正是为此。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_7946-kopija_rezultat7946.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FGOR_8537_result-1.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+白俄罗斯领导人表示："上周，明斯克承办了《二十一世纪欧亚多样性与多极化宪章》首轮谈判。白俄罗斯提出的制定宪章构想正逐步具体化。我们希望在欧亚建立合作空间，联合欧亚大陆各国，使其成为世界其他地区构建国家间关系的典范。"
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FGOR_8408_result.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+亚历山大·卢卡申科指出，外交艺术在于通过对话和谈判达成目标、解决问题，即通过协调立场、说服和寻求妥协来实现。
+
+订阅我们：
+
+卢卡申科指示总统事务管理局：布拉斯拉夫区旅游基础设施须加快建设
 
 
 ---
