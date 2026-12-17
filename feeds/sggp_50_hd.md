@@ -172,6 +172,36 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 
 ---
+### 从G20议程到2027 APEC“越南年”：塑造新增长动力
+
+*2026-12-17 22:05*
+
+据越通社报道，在全球经济增长放缓的背景下，越南为2027 APEC年提出了主题和三项优先事项，以提升生产率为重点，并获得各成员高度共识。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/potal-apec-2027-hon-15500-ky-su-cong-nhan-lam-viec-xuyen-le-tren-dai-cong-truong-phu-quoc-4930-289.jpg?w=1200&ssl=1&quality=75" alt="服务2027年APEC会议的工程。图自越通社"></div><p align="center"><em>服务2027年APEC会议的工程。图自越通社</em></p>
+
+党中央总书记、国家主席苏林在美国迈阿密举行的二十国集团（G20）领导人峰会关于“增长和去监管”议题全体会议上发表讲话时明确指出，作为2027 APEC东道主，越南确定首要优先事项是通过结构性改革和改善营商环境、数字化转型与科技创新、人力资源开发以及扶持私营经济来提升生产率。这一信息是在嘉莱省归仁举行的2027年APEC非正式高官会议（ISOM）仅数日后发出的，当时各成员经济体代表就越南提出的主题和三项优先事项进行了讨论并达成高度共识。
+
+继2006年和2017年之后，这是越南第三次主办APEC。越南驻印度原大使、外交学院高级讲师孙生成博士认为，历经三次主办，越南的地位已从积极参与的新成员转变为具有威望的主体，在区域内“具备塑造议程和协调合作的能力”。
+
+在G20峰会上，苏林总书记、国家主席也指出，世界经济正放缓增长，面临创60多年来最低增速的风险，并面对国际环境动荡；数字技术和缺乏管控的新兴技术带来的风险；体制壁垒带来的增长瓶颈等三大全球性挑战。为应对这些挑战，2027 APEC“越南年”主题定为“共建自立自强、创新创意与共同繁荣的新纪元”，并确定三大重点优先事项，即提高经济生产率、促进区域贸易与投资、增强经济韧性和活力及提高人民生活质量。
+
+围绕这一合作重点，苏林总书记、国家主席建议推动数字经济、银发经济、太空经济、低空经济等新经济模式；增强经济体和供应链抵御各类动荡的韧性；同时保障知识畅通流动，推动安全、多元的新技术供应链，并让发展中国家深入参与。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-7322-5019.jpg?w=1200&ssl=1&quality=75" alt="potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-.jpg"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-.jpg</em></p>
+
+苏林总书记、国家主席出席二十国集团（G20）领导人峰会。图自越通社
+
+就在迈阿密G20峰会期间，经过18个多月的谈判，苏林总书记、国家主席与美国总统唐纳德·特朗普签署了《关于结束越南与美国对等、公平与平衡贸易协定》（ART）谈判的联合声明。孙生成博士认为，两国领导人直接签署体现了最高层面的政治承诺；随着对美关系更加稳定，越南在APEC进程中拥有更大空间推动达成共识，特别是在数字贸易、透明度和履约等问题上。
+
+2027 APEC“越南年”预计在7个省市举办200多项活动，核心节点是预计于2027年11月在富国举行的领导人会议周。距离仅剩不到一年时间，需要做的工作是将优先事项转化为可行的倡议和行动方案；周密、安全、节俭地办好各项活动；按期完成服务会议的各项工程。起决定作用的不是签署声明的数量，而是各项承诺从2027年及以后能否得到一以贯之的落实。
+
+从迈阿密到富国，从G20议程到APEC领导人会议周，贯穿始终的思路是以国家民族利益为最高目标，将民族力量与时代力量相结合，以合作与发展为路径。我们有充分理由相信，2027 APEC“越南年”将取得成功，为区域塑造新动能和增长周期，同时进一步提升越南的国际地位。
+
+標籤：越南、苏林、党中央总书记、国家主席、数字经济、银发经济、太空经济、低空经济、迈阿密、027 APEC“越南年”
+
+
+---
 ### 党中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
 *2026-12-17 21:32*
@@ -269,30 +299,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 此次释慧功和尚荣获二等劳动勋章，不仅是对他多年弘扬佛法、护持佛教及热心公益事业的充分肯定，也是国家和社会对其慈悲善行的高度赞誉。这份荣誉，实至名归。
 
 標籤：龙华寺、释慧功和尚、越南胡志明市佛教教会理事会、二等劳动勋章、慈悲为怀、伸出援手、热心公益、护法会、仁建、实至名归
-
-
----
-### 研究暂停实施因欠税采取的暂缓出境措施
-
-*2026-12-17 18:08｜更新：2026-12-17 18:59｜林源、清华*
-
-12月17日上午，政府副总理阮文胜在政府总部主持与各部委、部门召开关于研究解决暂缓出境及遗留税号处理等工作中的堵点问题会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2Fpho-thu-tuong-nguyen-van-thang-chu-tri-cuoc-hop-ve-cac-giai-phap-thao-go-vuong-mac-ve-tam-hoan-xuat-canh-xu-ly-ma-so-thue-ton-dong-5682-9800.jpg&q=75" alt="政府副总理阮文胜主持召开关于解决暂缓出境及遗留税号处理难题会议。图：政府新闻网"></div><p align="center"><em>政府副总理阮文胜主持召开关于解决暂缓出境及遗留税号处理难题会议。图：政府新闻网</em></p>
-
-政府副总理阮文胜在会议作总结讲话时指出，政府正指导财政部及各级税务机关坚决贯彻落实2026年第十六届国会关于处理营业执照费欠款及滞纳金的特殊政策的第63号《决议》，以切实为纳税人纾困解难。
-
-政府副总理责成财政部牵头，与司法部配合研究在执行国会第63号《决议》期间（直至2028年6月底）暂停实施暂缓出境措施，以进一步缓解纳税人面临的困难；财政部须于2026年12月内向政府提交《报告》。
-
-政府副总理同时要求各部门及时掌握社会舆论关注的焦点问题，提出切实可行的应对方案并做好正确的舆论引导工作。
-
-公安部需与财政部密切配合，推进个人身份识别及护照数据的标准化建设，完成与国家电子身份认证系统（VNeID）的数据对接，实现对暂缓出境及解除暂缓出境信息的实时比对与核查。
-
-财政部配合公安部研究建立纳税义务担保机制，梳理明确各类适用对象的具体条件，并构建针对冒用他人身份注册设立个体经营户及企业的核查甄别机制。上述配套机制须加快制定完善，确保在国会第63号《决议》执行期满后能够及时无缝衔接实施。
-
-政府副总理要求财政部继续深入研究并提出科学合理的解决方案，在维护法纪严肃性的同时，切实保障人民群众和企业的合法权益。其中，重点研究提高适用暂缓出境措施的欠税金额门槛，并考虑以纳税人欠缴的税款本金作为核定该门槛的计算基准。
-
-標籤：政府副总理、阮文胜、财政部、公安部、暂缓出境、遗留税号、国家电子身份认证系统（VNeID）、国会第63号《决议》、纳税人、税款
 
 
 ---
@@ -464,6 +470,30 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 
 ---
+### 研究暂停实施因欠税采取的暂缓出境措施
+
+*2026-12-17 18:08｜更新：2026-12-17 18:59｜林源、清华*
+
+12月17日上午，政府副总理阮文胜在政府总部主持与各部委、部门召开关于研究解决暂缓出境及遗留税号处理等工作中的堵点问题会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2Fpho-thu-tuong-nguyen-van-thang-chu-tri-cuoc-hop-ve-cac-giai-phap-thao-go-vuong-mac-ve-tam-hoan-xuat-canh-xu-ly-ma-so-thue-ton-dong-5682-9800.jpg&q=75" alt="政府副总理阮文胜主持召开关于解决暂缓出境及遗留税号处理难题会议。图：政府新闻网"></div><p align="center"><em>政府副总理阮文胜主持召开关于解决暂缓出境及遗留税号处理难题会议。图：政府新闻网</em></p>
+
+政府副总理阮文胜在会议作总结讲话时指出，政府正指导财政部及各级税务机关坚决贯彻落实2026年第十六届国会关于处理营业执照费欠款及滞纳金的特殊政策的第63号《决议》，以切实为纳税人纾困解难。
+
+政府副总理责成财政部牵头，与司法部配合研究在执行国会第63号《决议》期间（直至2028年6月底）暂停实施暂缓出境措施，以进一步缓解纳税人面临的困难；财政部须于2026年12月内向政府提交《报告》。
+
+政府副总理同时要求各部门及时掌握社会舆论关注的焦点问题，提出切实可行的应对方案并做好正确的舆论引导工作。
+
+公安部需与财政部密切配合，推进个人身份识别及护照数据的标准化建设，完成与国家电子身份认证系统（VNeID）的数据对接，实现对暂缓出境及解除暂缓出境信息的实时比对与核查。
+
+财政部配合公安部研究建立纳税义务担保机制，梳理明确各类适用对象的具体条件，并构建针对冒用他人身份注册设立个体经营户及企业的核查甄别机制。上述配套机制须加快制定完善，确保在国会第63号《决议》执行期满后能够及时无缝衔接实施。
+
+政府副总理要求财政部继续深入研究并提出科学合理的解决方案，在维护法纪严肃性的同时，切实保障人民群众和企业的合法权益。其中，重点研究提高适用暂缓出境措施的欠税金额门槛，并考虑以纳税人欠缴的税款本金作为核定该门槛的计算基准。
+
+標籤：政府副总理、阮文胜、财政部、公安部、暂缓出境、遗留税号、国家电子身份认证系统（VNeID）、国会第63号《决议》、纳税人、税款
+
+
+---
 ### 国会主席陈青敏：不让实践等体制 不让体制等国会
 
 *2026-12-17 17:28*
@@ -497,42 +527,6 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 陈青敏主席还提出了从现在起至2月底绝不能延期的5个时间节点：总结数字化转型和“数字扫盲——数字国会” 运动；完成对每名干部、公务员的KPI考核评价；召开国会常委会第十次会议并公布文件全面审查结果；实施《法律规范性文件颁布法》；全面落实《人工智能法》合规要求。
 
 標籤：越南、陈青敏、国会主席、数字化转型、数字扫盲、数字国会、法律规范性文件颁布法、人工智能法、2027 APEC“越南年”、第八次越欧议会对话
-
-
----
-### 黎明兴总理：将体制打造成为国家动力、资源和竞争优势
-
-*2026-12-17 17:17*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Fpotal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-2296-2836.jpg&q=75" alt="越南政府总理黎明兴在会议上发言。图自越通社"></div><p align="center"><em>越南政府总理黎明兴在会议上发言。图自越通社</em></p>
-
-据越通社报道，12月17日，政府总理黎明兴在河内出席司法部门2026年工作总结暨2027年工作部署会议。会议以线上线下相结合方式举行，主会场设在司法部总部，并与全国各省、市人委员会进行视频连线。
-
-黎明兴总理在会议指导发言时强调，为实现今后快速、可持续发展，越南需要现代、透明、通畅的法律基础，不仅解决瓶颈，还疏通资源，为革新和国家发展开辟道路。
-
-评价2026年工作成果时，黎明兴总理认可司法部做好党建工作、履行好职能任务和组织机构工作，同时接收一些新任务；体制战略参谋工作得到提升，中央完善体制和执行法律指导委员会常设机构作用得到发挥；完成大量立法工作，首次在全国范围组织对4.3万多份法律规范性文件进行全面审查。判决执行、司法行政、司法辅助和数字化转型工作也取得许多进步。
-
-黎明兴总理代表政府表彰司法部门的努力和成果，同时指出一些不足之处，如政策质量不均衡；一些部委立法纪律、规矩不严；法律组织实施仍较薄弱；法制干部队伍质量不均衡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Fpotal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-1-8014-2031.jpg&q=75" alt="potal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-1.jpg"></div><p align="center"><em>potal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-1.jpg</em></p>
-
-政府总理黎明兴与各位代表合影。图自越通社
-
-黎明兴总理要求司法部门将建党整党与建设专业、现代、廉洁、纪律、规矩的司法行业相结合，发挥政府和国会战略参谋和体制质量把关机构作用，按期保质落实2027年立法计划和第十六届国会立法方向，同时提高政策审查质量并视其为关键任务。
-
-黎明兴总理要求确保法律生效后同步、及时组织实施，督促颁布各项实施细则，特别是2027年初生效的法律，不让文件积压状况重演。同时，全面革新法律组织实施工作，加强检查、审查、处理矛盾、重叠、不合理规定，并建设法律规范性文件颁布后效果评估指标体系。
-
-2027年，司法部需抓紧完善、提请颁布和开展三项重要方案：完善国家法律体系战略；建设守法文化，确保崇尚宪法和法律成为社会一切主体行为标准；2026—2031年阶段促进革新、提高法律组织实施工作效率。
-
-对于民事判决执行工作，黎明兴总理要求完成被交付指标，在腐败、经济案件，特别是大案资产追回中创造明显转变。
-
-关于国际投资争端，黎明兴总理指示从应对思维转向主动预防，从政策制定和实施大项目环节加强法律风险早期预警，确保国内法与国际承诺相兼容。同时，建设足以参与解决争端、保护国家和民族利益的越南律师、专家队伍。
-
-黎明兴总理要求推进司法领域改革，提高人力资源质量并在数字化转型中实现突破，特别是完善国家法律数据库、行业数字平台和人工智能应用。
-
-强调完善体制、法律是整个政治体系共同任务，不仅是司法行业，黎明兴总理相信，司法部门将圆满完成被交付任务，为将体制真正打造成为国家动力、资源和竞争优势，推动国家快速、可持续发展作出贡献。
-
-標籤：越南政府总理、黎明兴、司法部、党建工作、立法、法制干部队伍、国家法律、国际投资争端
 
 
 ---
@@ -774,6 +768,42 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 
 ---
+### 黎明兴总理：将体制打造成为国家动力、资源和竞争优势
+
+*2026-12-17 17:17*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Fpotal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-2296-2836.jpg&q=75" alt="越南政府总理黎明兴在会议上发言。图自越通社"></div><p align="center"><em>越南政府总理黎明兴在会议上发言。图自越通社</em></p>
+
+据越通社报道，12月17日，政府总理黎明兴在河内出席司法部门2026年工作总结暨2027年工作部署会议。会议以线上线下相结合方式举行，主会场设在司法部总部，并与全国各省、市人委员会进行视频连线。
+
+黎明兴总理在会议指导发言时强调，为实现今后快速、可持续发展，越南需要现代、透明、通畅的法律基础，不仅解决瓶颈，还疏通资源，为革新和国家发展开辟道路。
+
+评价2026年工作成果时，黎明兴总理认可司法部做好党建工作、履行好职能任务和组织机构工作，同时接收一些新任务；体制战略参谋工作得到提升，中央完善体制和执行法律指导委员会常设机构作用得到发挥；完成大量立法工作，首次在全国范围组织对4.3万多份法律规范性文件进行全面审查。判决执行、司法行政、司法辅助和数字化转型工作也取得许多进步。
+
+黎明兴总理代表政府表彰司法部门的努力和成果，同时指出一些不足之处，如政策质量不均衡；一些部委立法纪律、规矩不严；法律组织实施仍较薄弱；法制干部队伍质量不均衡。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Fpotal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-1-8014-2031.jpg&q=75" alt="potal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-1.jpg"></div><p align="center"><em>potal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-1.jpg</em></p>
+
+政府总理黎明兴与各位代表合影。图自越通社
+
+黎明兴总理要求司法部门将建党整党与建设专业、现代、廉洁、纪律、规矩的司法行业相结合，发挥政府和国会战略参谋和体制质量把关机构作用，按期保质落实2027年立法计划和第十六届国会立法方向，同时提高政策审查质量并视其为关键任务。
+
+黎明兴总理要求确保法律生效后同步、及时组织实施，督促颁布各项实施细则，特别是2027年初生效的法律，不让文件积压状况重演。同时，全面革新法律组织实施工作，加强检查、审查、处理矛盾、重叠、不合理规定，并建设法律规范性文件颁布后效果评估指标体系。
+
+2027年，司法部需抓紧完善、提请颁布和开展三项重要方案：完善国家法律体系战略；建设守法文化，确保崇尚宪法和法律成为社会一切主体行为标准；2026—2031年阶段促进革新、提高法律组织实施工作效率。
+
+对于民事判决执行工作，黎明兴总理要求完成被交付指标，在腐败、经济案件，特别是大案资产追回中创造明显转变。
+
+关于国际投资争端，黎明兴总理指示从应对思维转向主动预防，从政策制定和实施大项目环节加强法律风险早期预警，确保国内法与国际承诺相兼容。同时，建设足以参与解决争端、保护国家和民族利益的越南律师、专家队伍。
+
+黎明兴总理要求推进司法领域改革，提高人力资源质量并在数字化转型中实现突破，特别是完善国家法律数据库、行业数字平台和人工智能应用。
+
+强调完善体制、法律是整个政治体系共同任务，不仅是司法行业，黎明兴总理相信，司法部门将圆满完成被交付任务，为将体制真正打造成为国家动力、资源和竞争优势，推动国家快速、可持续发展作出贡献。
+
+標籤：越南政府总理、黎明兴、司法部、党建工作、立法、法制干部队伍、国家法律、国际投资争端
+
+
+---
 ### 胡志明市女童遭非法拘禁虐待案：起诉16名涉案人
 
 *2026-12-17 16:52｜阮新*
@@ -802,7 +832,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 12月17日，胡志明市公安厅在政兴坊公共服务供应中心举行了面向毒品犯罪高风险群体的政策宣传、普及、职业指导与就业盛会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2Fanh-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-01-410-7254-2375-6530.jpg&q=75" alt="胡志明市公安厅在现场展示各类非法吸食毒品工具。图：阮新"></div><p align="center"><em>胡志明市公安厅在现场展示各类非法吸食毒品工具。图：阮新</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/anh-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-01-410-7254-2375-6530.jpg?w=1200&ssl=1&quality=75" alt="胡志明市公安厅在现场展示各类非法吸食毒品工具。图：阮新"></div><p align="center"><em>胡志明市公安厅在现场展示各类非法吸食毒品工具。图：阮新</em></p>
 
 斯次活动得到了各厅、部门、团体、职技培训单位以及约30家企业的积极配合与参与。
 
@@ -810,7 +840,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 截至2026年12月4日，全市共有9483名处于戒毒康复后管理阶段的人、2529名瘾君子以及1231名非法使用毒品的人。其中，缺乏就业岗位、缺少职业技能、缺乏生产经营启动资金以及自卑心理，是阻碍他们重返社会的主要障碍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2F1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457-7130-7288.jpg&q=75" alt="1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457.jpg"></div><p align="center"><em>1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457-7130-7288.jpg?w=1200&ssl=1&quality=75" alt="1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457.jpg"></div><p align="center"><em>1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457.jpg</em></p>
 
 胡志明市公安厅举办就业盛会，为戒毒康复者提供辅助条件。图：阮新
 
@@ -822,7 +852,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 此外，胡志明市社会政策银行也在现场提供信贷咨询，详细指导相关人按照政府总理2026年3月3日颁布的关于戒毒康复者信贷辅助政策的第08号《决定》办理贷款手续与审核申请条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2F2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297-1802-1232.jpg&q=75" alt="2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297.jpg"></div><p align="center"><em>2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297-1802-1232.jpg?w=1200&ssl=1&quality=75" alt="2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297.jpg"></div><p align="center"><em>2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297.jpg</em></p>
 
 ﻿众多回归社会者在现场了解职业培训与求职就业机会。图：阮新
 
@@ -840,7 +870,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 12月17日上午，越南胡志明市佛教教会理事会举行2026年佛事工作总结会议，部署2027年活动方向，以及迎接国家主席一等劳动勋章。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Ftrao-huan-chuong-ld-4374-7169.jpg&q=75" alt="胡志明市民族与宗教厅厅长林廷胜向越南胡志明市佛教教会理事会集体颁发国家主席授予的一等劳动勋章。图：秋怀"></div><p align="center"><em>胡志明市民族与宗教厅厅长林廷胜向越南胡志明市佛教教会理事会集体颁发国家主席授予的一等劳动勋章。图：秋怀</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/trao-huan-chuong-ld-4374-7169.jpg?w=1200&ssl=1&quality=75" alt="胡志明市民族与宗教厅厅长林廷胜向越南胡志明市佛教教会理事会集体颁发国家主席授予的一等劳动勋章。图：秋怀"></div><p align="center"><em>胡志明市民族与宗教厅厅长林廷胜向越南胡志明市佛教教会理事会集体颁发国家主席授予的一等劳动勋章。图：秋怀</em></p>
 
 胡志明市民族与宗教厅厅长林廷胜在会上致辞时，充分肯定市内各位高僧大德、佛教教会理事会以及僧尼、佛教徒在2026年所作出的贡献。
 
@@ -852,7 +882,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 此外，各宗教场所应继续做好社会民生工作，大力推动建设胡志明文化空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Ftrao-huan-chuong-ld-1-6955-5646.jpg&q=75" alt="trao-huan-chuong-LD-1.jpg"></div><p align="center"><em>trao-huan-chuong-LD-1.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/trao-huan-chuong-ld-1-6955-5646.jpg?w=1200&ssl=1&quality=75" alt="trao-huan-chuong-LD-1.jpg"></div><p align="center"><em>trao-huan-chuong-LD-1.jpg</em></p>
 
 释丽庄和尚在会议开幕式上致辞。图：秋怀
 
@@ -860,11 +890,11 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 值此，另有1名个人获颁二等劳动勋章，2名个人获颁民族大团结勋章，3名个人获政府总理奖状。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Ftrao-huan-chuong-ld-2-8385-1391.jpg&q=75" alt="trao-huan-chuong-LD-2.jpg"></div><p align="center"><em>trao-huan-chuong-LD-2.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/trao-huan-chuong-ld-2-8385-1391.jpg?w=1200&ssl=1&quality=75" alt="trao-huan-chuong-LD-2.jpg"></div><p align="center"><em>trao-huan-chuong-LD-2.jpg</em></p>
 
 僧尼、佛教徒出席会议。图：越勇
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Ftrao-huan-chuong-ld-3-5253-4699.jpg&q=75" alt="trao-huan-chuong-LD-3.jpg"></div><p align="center"><em>trao-huan-chuong-LD-3.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/trao-huan-chuong-ld-3-5253-4699.jpg?w=1200&ssl=1&quality=75" alt="trao-huan-chuong-LD-3.jpg"></div><p align="center"><em>trao-huan-chuong-LD-3.jpg</em></p>
 
 胡志明市民族与宗教厅厅长林廷胜向永严寺住持释青峰上座颁发政府总理奖状。图：越勇
 
@@ -878,7 +908,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 12月17日，越南胡志明市国际金融中心（VIFC-HCMC）运营机构与胡志明市日本商会（JCCH）举行会晤，就该中心的发展方向、运行机制及合作机遇进行信息通报与交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2F2-385-2452-1518-2647.jpg&q=75" alt="胡志明市人委会副主席、越南胡志明市国际金融中心运营机构主席张明辉武在工作会议上发言。图：廷余"></div><p align="center"><em>胡志明市人委会副主席、越南胡志明市国际金融中心运营机构主席张明辉武在工作会议上发言。图：廷余</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/2-385-2452-1518-2647.jpg?w=1200&ssl=1&quality=75" alt="胡志明市人委会副主席、越南胡志明市国际金融中心运营机构主席张明辉武在工作会议上发言。图：廷余"></div><p align="center"><em>胡志明市人委会副主席、越南胡志明市国际金融中心运营机构主席张明辉武在工作会议上发言。图：廷余</em></p>
 
 胡志明市人委会副主席、越南胡志明市国际金融中心运营机构主席张明辉武在会上致辞时表示，此次会晤旨在全面介绍相关信息、解答疑问，并认真倾听日本企业界围绕参与越南胡志明市国际金融中心建设运营所提出的意见与建议。
 
@@ -902,7 +932,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 12月17日，胡志明市隆长坊公安机关与有关单位配合，调查导致T.M.K.（20岁）死亡的火灾原因。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8993-8745-8950.jpeg&q=75" alt="Xa_hoi"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8993-8745-8950.jpeg?w=1200&ssl=1&quality=75" alt="Xa_hoi"></div><p align="center"><em>Xa_hoi</em></p>
 
 隆长坊火灾现场。图片：建文
 
@@ -910,7 +940,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 居民发现火情后立即呼救，并尝试灭火，但未能成功。火势迅速蔓延至邻近房屋。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8992-9910-9773.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8992-9910-9773.jpeg?w=1200&ssl=1&quality=75"></div>
 
 南康居民区发生火灾的临时住房。图片：建文
 
@@ -919,26 +949,6 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 约30分钟后，火势得到控制并被完全扑灭。
 
 標籤：胡志明市、隆长坊、南康居民区、阮维贞街、临时房屋火灾、住宅火灾、火势蔓延、20岁青年、火灾死亡事故、胡志明市公安厅
-
-
----
-### 胡志明市学生2027年丁未年春节放假10天
-
-*2026-12-17 15:03｜秋心*
-
-胡志明市人委会刚向胡志明市教育与培训厅以及各坊、乡、特区人委会发文，通知本市教育与培训部门2027年丁未年春节放假安排。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_17%2Fz7480231961056-2bc0058d9b25e397ec2233c31c21c5ff-7183-4021-439-4973.jpg&q=75" alt="胡志明市滨城坊阮攸初中学校学生了解传统春节。资料图"></div><p align="center"><em>胡志明市滨城坊阮攸初中学校学生了解传统春节。资料图</em></p>
-
-据此，胡志明市人委会同意胡志明市教育与培训厅关于全市幼儿园、普通教育及成人教育机构儿童、学生、学员、职工和劳工2027年丁未年春节放假时间的建议。
-
-2027年丁未年春节假期从2027年2月1日（农历丙午年腊月廿五）至2月10日（农历丁未年正月初五），共10天。
-
-胡志明市人委会责成胡志明市教育与培训厅厅长根据获授权限，决定并公布2027年丁未年春节放假时间；同时尽快通知各教育机构、家长和学生，以便主动安排计划。
-
-教育与培训厅指导各教育机构负责人本着确保按规定完成35周实际教学、考核与评价的原则，根据本单位实际情况，主动检查并合理安排春节假期。
-
-標籤：胡志明市、2027年丁未年春节、放假、胡志明市人委会、胡志明市教育与培训厅、实际教学、西贡解放日报
 
 
 ---
@@ -1133,6 +1143,26 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 值得一提的是，胡志明市头顿崇正天后宫每逢盂兰节及四面佛诞，均配合地方政府开展济贫活动，所需善款皆由前来参神祈福的各社团、各界善信，以及理事和顾问等热心捐助。
 
 標籤：头顿崇正天后宫、岁末慈善活动、爱心物资派发、济贫活动、四面佛诞、200份礼物、贫困家庭、残疾人士、视障者、邹国荣
+
+
+---
+### 胡志明市学生2027年丁未年春节放假10天
+
+*2026-12-17 15:03｜秋心*
+
+胡志明市人委会刚向胡志明市教育与培训厅以及各坊、乡、特区人委会发文，通知本市教育与培训部门2027年丁未年春节放假安排。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_17/z7480231961056-2bc0058d9b25e397ec2233c31c21c5ff-7183-4021-439-4973.jpg?w=1200&ssl=1&quality=75" alt="胡志明市滨城坊阮攸初中学校学生了解传统春节。资料图"></div><p align="center"><em>胡志明市滨城坊阮攸初中学校学生了解传统春节。资料图</em></p>
+
+据此，胡志明市人委会同意胡志明市教育与培训厅关于全市幼儿园、普通教育及成人教育机构儿童、学生、学员、职工和劳工2027年丁未年春节放假时间的建议。
+
+2027年丁未年春节假期从2027年2月1日（农历丙午年腊月廿五）至2月10日（农历丁未年正月初五），共10天。
+
+胡志明市人委会责成胡志明市教育与培训厅厅长根据获授权限，决定并公布2027年丁未年春节放假时间；同时尽快通知各教育机构、家长和学生，以便主动安排计划。
+
+教育与培训厅指导各教育机构负责人本着确保按规定完成35周实际教学、考核与评价的原则，根据本单位实际情况，主动检查并合理安排春节假期。
+
+標籤：胡志明市、2027年丁未年春节、放假、胡志明市人委会、胡志明市教育与培训厅、实际教学、西贡解放日报
 
 
 ---
@@ -1427,39 +1457,3 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 “越南留华青年知识分子网络”的诞生，标志着在凝聚、连接和发挥在华越南青年知识分子资源工作方面迈出了新的重要一步；有助于激发在华越南留学生及知识分子群体的爱国情怀与奉献精神，弘扬知识共享、科研合作与创新创造的文化氛围，逐步将海外越南人的智力资源转化为推动国家在新发展阶段的重要动力。
 
 標籤：越南留华青年知识分子网络（VYSC）、越南驻中国大使馆、海外越南人智力资源、留华青年学者、越南人才吸引与重用政策、学术互助与科研合作、青年知识分子资源整合、越中科研交流、科研成果转化、海外人才服务国家发展
-
-
----
-### 越南2026年国际防务展赢得国际合作伙伴好评
-
-*2026-12-12 20:30*
-
-出席2026年越南国际防务展的各国驻越大使、国际组织代表及外国代表团高度评价本届展会的规模和专业水平，认为展会为深化与越南在国防工业领域的合作提供了良好契机。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_12%2Fpotal-dong-dao-nguoi-dan-du-khach-tham-quan-trien-lam-quoc-phong-quoc-te-viet-nam-2026-9216655-5835-8677.jpg&q=75" alt="丰富多样的展览空间为参观者探索国防科技最新成果创造机会。图自越通社"></div><p align="center"><em>丰富多样的展览空间为参观者探索国防科技最新成果创造机会。图自越通社</em></p>
-
-据越通社报道，12月10日至13日，以“和平、友谊、合作、共同发展”为主题的2026年越南国际防务展在河内嘉林机场举行。出席展会的各国驻越大使、国际组织代表及外国代表团高度评价本届展会的规模和专业水平，认为展会为深化与越南在国防工业领域的合作提供了良好契机。
-
-欧盟驻越南代表团团长朱利安·格里尔（Julien Guerrier）大使表示，来自14个欧盟成员国的110家企业参展，占国际参展商总数的近40%，汇聚了多家领军企业及专业技术供应商。
-
-朱利安·格里尔团长认为，随着欧越全面战略伙伴关系开启新篇章，国防安全、技术创新和工业合作正日益成为双方的重要合作领域。他重申，欧盟承诺同越南并肩同行，助力越南增强安全保障能力与战略自主权。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tPXjhu544nWOHp5-ffBgNiW38iRB7oc-cin6JJIPiCw4h0tXPSLnzuAuMyTe_LpWDnnodjAKNWProzcigGLm9ECWbfS1UiYjF8GX8aecIv0DpE0bLE5CrtCyesCz_mXe_ONMzh-amkrTa7pP5LLzDYWhcFwZyWC4M3Nqb7TjB-8n%2Fvnanet_potal-dong-dao-nguoi-dan-du-khach-tham-quan-trien-lam-quoc-phong-quoc-te-viet-nam-2026-9216654.jpg.avif&q=75" alt="参观者了解国防工业产品。图自越通社"></div><p align="center"><em>参观者了解国防工业产品。图自越通社</em></p>
-
-法国驻越南大使迪迪埃·勒布雷（Didier Le Bret）在接受媒体采访时表示，法越两国在国防工业领域的合作潜力巨大。越南已展现出快速吸收新技术技能并开发具有国际市场竞争力企业的能力。
-
-迪迪埃·勒布雷大使表示，法国愿与越南分享国防工业发展和增强技术自主能力方面的经验，并在装备采购基础上，进一步开展工程师和技术人员培训、联合研发、技术转让及联合生产，逐步提升越南本土生产能力。他指出，除直升机机队现代化升级和航天能力建设外，造船也是双方合作潜力较大的领域。他强调，这体现了双方在平等基础上，尊重彼此主权和自主决策权的伙伴关系本质。
-
-迪迪埃·勒布雷大使指出，在党中央总书记、国家主席苏林今年9月访问法国期间，两国领导人已将国防工业与技术合作确定为法越两国全面战略伙伴关系中的首要优先事项。法国企业此次积极参展充分体现了法方推进这一进程的坚定决心。
-
-谈及展会组织工作，迪迪埃·勒布雷表示，本届展会不仅展示了越南的组织能力，也体现出越南蓬勃发展的活力和坚定的发展决心。他指出，展会以“和平”为主题，强调以强大的国防力量捍卫和平，体现了越南人民团结一心、共同维护国家安全的坚定意志。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tPXjhu544nWOHp5-ffBgNiXPQti8IcCpOkXb5e_E_h5FmMdWrz_RiPz8OfuEELwnZUW-IQkeWHhge2F-m43-uEDs1QDAzCmBQTBtIgma1t-42ob52CMlWEM6BZH2vWLEezvtwW2oMtD1FvQ_MohGC8WKYvTFlcVlpxMi1JtvNebS%2Fvnanet_potal-cac-trang-thiet-bi-khi-tai-trung-bay-tai-trien-lam-quoc-phong-quoc-te-viet-nam-2026-9214275.jpg.avif&q=75" alt="国际企业的展位。图自越通社"></div><p align="center"><em>国际企业的展位。图自越通社</em></p>
-
-迪迪埃·勒布雷大使还谈到越法两国在维和行动和军医领域的合作。他高度评价越南积极参与联合国维和行动，并表示法国愿在二级野战医院部署、复杂环境下医疗救治以及国际维和任务后勤保障等方面与越南分享经验。
-
-本届防务展共有12家意大利企业参展。意大利驻越南大使马尔科·德拉塞塔（Marco della Seta）表示，意大利参展旨在推动双方将对话成果转化为工业和技术领域的务实合作，建立以互信、共同利益以及维护和平、安全与稳定为基础的长期合作关系。意大利展区也为两国企业、机构和组织开展交流、洽谈合作提供了重要平台。
-
-巴基斯坦国防工业集团首席执行官阿萨德·卡迈勒（Asad Kamal）表示，这是巴基斯坦企业首次参加越南国际防务展，展会给他留下了深刻印象。他指出，越南是重要的合作伙伴，经济发展充满活力，工业化进程不断推进。此次参展是巴基斯坦国防工业拓展在远东地区合作、提升地区影响力的战略举措之一，而越南是巴方重点合作伙伴。
-
-標籤：越南、国际防务展、河内、嘉林机场、欧越、全面战略伙伴关系、欧盟、法国驻越南大使、意大利驻越南大使、国防工业合作

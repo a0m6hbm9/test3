@@ -1,6 +1,102 @@
+### 安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演
+
+*2026-12-17 22:58｜朱静盈*
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="马国首相安华。（图：马新社）"></div><p align="center"><em>马国首相安华。（图：马新社）</em></p>
+
+马来西亚首相安华指有人企图推翻政府，但因未获得多数支持而失败。受访学者和时事评论员认为，安华选择公开谈及倒政府风波，除了安抚支持者，也意在向企图倒政府的人士发出警告。不过，随着全国大选临近，类似的政治风波依然还会持续。
+
+安华今天（17日）为马国全国公共服务改革大会主持开幕时表示，几天前再次有人企图通过 “戳穿屋顶” （Tebuk Atap）的方式推翻政府。他质疑，有关人士究竟是不认同政府推行的政策，还是单纯为了争夺政权。
+
+新加坡国际事务学会高级研究员胡逸山博士接受《8视界新闻网》访问时表示，安华选择公开揭露有人企图推翻政府，是要向有关人士发出警告，希望他们不要继续采取类似行动。
+
+他指出，在议会民主制度下，任何一方只要争取到过半数国会议员的支持，就有可能推翻现任政府，另组新政府。
+
+胡逸山说：“我想，这种企图成立新政府，或者（要安华下台）促成举行新一届大选的做法，还是会持续下去。”
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_231313.png?w=1200&ssl=1&quality=75" alt="马国首相安华（中）出席全国公共服务改革大会。（图：马新社）"></div>
+
+马国首相安华（中）出席全国公共服务改革大会。（图：马新社）
+
+马国时事评论员戴子豪则认为，安华此次公开谈及倒政府风波，主要是希望释放两个讯息。第一，是向支持者信心喊话，表明自己的地位依然稳固，倒政府行动不会得逞。
+
+第二个原因则是向那些受邀撤回对政府支持的政治人物或政党发出警告，表明自己已掌握有关动向。
+
+戴子豪形容，安华要向这些政治人物传达的讯息是：“我在看着你们，所以你们在做什么，我知道，而且我先告诉你们，这个行动已经不成功了。”
+
+马新社报道，默迪卡民调中心的最新调查显示，马国首相安华的支持率从今年8月的50%上升至12月的56%，反映公众对其领导表现的评价有所改善。
+
+戴子豪受访时指出，这项民调的抽样数据可能受到质疑，因为调查结果与近期举行的几场州选成绩并不相符。
+
+他说，从柔佛、马六甲、森美兰和砂拉越的州选成绩，加上去年的沙巴州选成绩来看，选民对国阵和希盟的支持已出现两极化现象，部分族群和地区倾向希盟，另一部分则倾向国阵与国盟合作。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230407.png?w=1200&ssl=1&quality=75" alt="砂拉越州选期间，砂拉越政党联盟插旗造势。（图：马来邮报）"></div>
+
+砂拉越州选期间，砂拉越政党联盟插旗造势。（图：马来邮报）
+
+戴子豪分析，安华此次公开揭露有人企图推翻政府，可能是在影射巫统两天前召开的内部会议，而有关会议或许曾讨论撤回对安华支持的事宜。
+
+在这样的政治形势下，有政党撤回对安华的支持，进而导致政府垮台，并非没有可能。
+
+戴子豪说：“只是用政治话语来诠释的话，这不算是推翻政府，而是可能对首相提出不信任动议、要求举行选举，或者撤回对首相的支持。”
+
+《阳光日报》报道，公正党巴西古当国会议员哈山卡林（Hassan Abdul Karim）发文告指出，砂拉越政党联盟和沙巴人民联盟承诺继续支持安华政府，直至来届全国大选。他认为，这是“戳穿屋顶”行动无法得逞的关键。
+
+戴子豪指出，单凭巫统或国阵撤回对安华政府的支持，并不足以撼动现有政权。如果国阵希望通过退出政府促成政权更替，或提前举行全国大选，就必须获得东马政党的支持。
+
+胡逸山则指出，如果东马政党的支持确实是安华政府得以继续运作的原因，这进一步凸显东马在马国政坛的地位日益重要，尤其是在维持政局稳定方面。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_231100.png?w=1200&ssl=1&quality=75" alt="公正党巴西古当国会议员哈山卡林。（图：公正党官网）"></div>
+
+公正党巴西古当国会议员哈山卡林。（图：公正党官网）
+
+随着来届全国大选临近，安华除了要应对倒政府风波，也面对如何维系执政联盟的挑战。
+
+胡逸山指出，不仅是巫统，希望联盟内部的民主行动党及其他政党也对安华的施政和领导能力有所不满，而安华领导的人民公正党，在过去一两年也陆续有议员退党。
+
+希盟在2022年全国大选中连同盟友赢得82个国会议席，未能达到单独执政所需的112席门槛，最终在国阵、砂盟等政治联盟的支持下，组成团结政府。
+
+戴子豪指出，由于希盟本身并未掌握过半数国会议席，安华的执政地位取决于其他政治联盟是否愿意继续与希盟合作。
+
+对于提前举行大选的可能性，胡逸山认为，安华政府的任期只剩大约一年，现在举行大选或等到一年后才举行大选，结果其实不会有太大差别。
+
+他预计，来届全国大选，各政党可能选择与志同道合的政党合作，也可能各自上阵，待选举结果出炉后，再以各自赢得的国会议席作为谈判筹码，商讨如何组织下一届联合政府。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
+標籤：安华、戳穿屋顶、Tebuk Atap、推翻
+
+
+---
 ### 俄公司用AI诱骗外国男子赴乌参战 承诺高薪后勤实则送上前线
 
 *2026-12-17 22:54｜8world*
+
+摘要：报道指一家俄罗斯软件公司利用AI招募外国男子赴乌克兰参战，却谎称工作不涉及前线。
+
+招聘行动锁定多达20个国家，并承诺优厚待遇；真正目的据称是送人上前线且不支付签约奖金。
+
+OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目前只有1人完成招聘程序。
+
+本摘要由AI辅助生成，仅供参考
+
+---
 
 报道指一家俄罗斯软件公司试图利用人工智能招聘外国男士到乌克兰加入战事，承诺给予他们优渥的待遇但工作不涉及前线战事。不过招聘公司真正的目的是把这些人送往前线作战，而又不打算支付签约奖金。
 
@@ -25,6 +121,8 @@
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
+標籤：人工智能、招聘、recruitment
 
 
 ---
@@ -204,7 +302,7 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_3.png%3Fitok%3D5ztx7_z5&q=75" alt="台湾科技集团鸿海。（图：中央社）"></div><p align="center"><em>台湾科技集团鸿海。（图：中央社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web_3.png?w=1200&ssl=1&quality=75" alt="台湾科技集团鸿海。（图：中央社）"></div><p align="center"><em>台湾科技集团鸿海。（图：中央社）</em></p>
 
 台湾科技集团鸿海旗下的鸿佰科技新竹湖口厂有近百片英伟达（）晶片失窃，疑似至少名主管与员工涉案，晶片疑似被销往香港与中国大陆。
 
@@ -252,7 +350,7 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3DD-uSUrvo&q=75" alt="新捷运的女巴士车长被乘客袭击。（图：fb/新捷运）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/sbs_bus_captain.jpeg?w=1200&ssl=1&quality=75" alt="新捷运的女巴士车长被乘客袭击。（图：fb/新捷运）"></div>
 
 新捷运的女巴士车长被乘客袭击。（图：fb/新捷运）
 
@@ -316,7 +414,7 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fistock-502642453.jpg%3Fitok%3Dyv_S-zzS&q=75" alt="本地三大银行。（图：iStock）"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/istock-502642453.jpg?w=1200&ssl=1&quality=75" alt="本地三大银行。（图：iStock）"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
 
 本地三大银行股今天（17日）齐齐走低，全日跌幅均超过2%，其中星展集团股价更是七个月来，首次跌破60元关口。本地三大银行股自11月以来均明显回落，今天进一步下跌。星展集团股价早盘一度跌至58.90元，午后跌幅有所收窄，最终收报59.56元，全日下跌1.24元或2.04%。华侨银行股价早盘一度跌至24.14元，午后有所回升，但随后再次走低，最终收报24.18元，下跌0.57元或2.30%，是三家本地银行中跌幅最大的。大华银行股价早盘一度低见33.10元左右，随后小幅回升，闭市报33.25元，下跌0.75元或2.21%。本地股市今天也整体走低，海峡时报指数闭市报4687.85点，下跌66.95点，跌幅达1.41%。
 
@@ -403,74 +501,6 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：印度、India、煤矿场、coal mine、爆炸、blasts
-
-
----
-### 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯
-
-*2026-12-17 19:26｜8world*
-
-摘要：吉隆坡捷运加影线一名年轻男子被指遭邻座男子触摸和捏大腿，视频上网后引发热议。
-
-多名网民声称涉事男子疑似性骚扰惯犯，常在清晨接近男学生和年轻男子。
-
-Rapid KL称，已交内部安全团队审查和监控，并呼吁受害者报警或提供资料协助调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DLvqeXGNz&q=75" alt="马来西亚吉隆坡一名年轻男子被指在地铁上遭邻座男子不断触摸大腿，还被捏大腿。（图：中国报）"></div>
-
-马来西亚吉隆坡一名年轻男子被指在地铁上遭邻座男子不断触摸大腿，还被捏大腿。（图：中国报）
-
-马来西亚吉隆坡一名年轻男子被指在地铁上遭邻座男子不断触摸大腿，还被捏大腿。相关视频上传至社交媒体平台后引发热议，许多网民指控有关男子疑似性骚扰惯犯。
-
-马国《中国报》报道，一名网民昨天（ 16 日）在社交媒体平台发文表示，他在下班搭乘捷运加影线时，目睹事情的经过。
-
-这名网民指出，他认为有关行为已构成性骚扰，并呼吁捷运业者 Rapid KL 调查此事。
-
-另一名网民则称，他事发时也在同一辆列车上，并发现男子除了触摸年轻男子大腿还在对方腿上写字。男子在对方出声警告后，仍继续骚扰对方。
-
-他指出，被骚扰的年轻男子最终起身，并换到其他座位。这名网民也于事后向地铁辅警通报。
-
-据报道，多名网民声称，有关男子疑似是性骚扰惯犯，并常在清晨时段出现，主动接近男学生及年轻男子。
-
-有网民透露，他自己曾遇到同一名男子，并指对方不仅会在捷运加影线出现，也似乎于每天清晨 6 点搭乘轻轨大城堡线。
-
-该网民称，他曾发现男子与一名男大学生搭讪。
-
-也有网民表示，自己的儿子曾两度遇上同一名男子，并遭对方触摸与性骚扰。所幸，儿子及时推开对方的手，出声喝止并移往另一节车厢。
-
-她说，儿子第二次遇到该名男子是在今年 10 月左右，由于儿子当时感到害怕，不敢录影，只能远距离拍下对方照片，以便向当局通报。
-
-她称，在儿子离开后，该男子竟转而接近另一名小男孩。
-
-也有网民指出，自己的双胞胎孩子曾多次遇到该名男子，并表示该男子会从另一节车厢走过来，刻意坐在男性乘客、尤其是穿短裤的男性身旁，搭讪对方并不断触摸对方。
-
-Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步行动，并呼吁任何曾遭该名男子骚扰的人士向警方报案。
-
-受害者也可通过即时通信应用软件 WhatsApp 将相关资料分享给支援团队，以协助监控工作。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
-標籤：马来西亚、Malaysia、吉隆坡、Kuala Lumpur、地铁、性骚扰、sexual harassment、惯犯
 
 
 ---
@@ -1064,6 +1094,76 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 
 ---
+### 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯
+
+*2026-12-17 19:26｜8world*
+
+摘要：吉隆坡捷运加影线一名年轻男子被指遭邻座男子触摸和捏大腿，视频上网后引发热议。
+
+多名网民声称涉事男子疑似性骚扰惯犯，常在清晨接近男学生和年轻男子。
+
+Rapid KL称，已交内部安全团队审查和监控，并呼吁受害者报警或提供资料协助调查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DLvqeXGNz&q=75" alt="马来西亚吉隆坡一名年轻男子被指在地铁上遭邻座男子不断触摸大腿，还被捏大腿。（图：中国报）"></div>
+
+马来西亚吉隆坡一名年轻男子被指在地铁上遭邻座男子不断触摸大腿，还被捏大腿。（图：中国报）
+
+马来西亚吉隆坡一名年轻男子被指在地铁上遭邻座男子不断触摸大腿，还被捏大腿。相关视频上传至社交媒体平台后引发热议，许多网民指控有关男子疑似性骚扰惯犯。
+
+马国《中国报》报道，一名网民昨天（ 16 日）在社交媒体平台发文表示，他在下班搭乘捷运加影线时，目睹事情的经过。
+
+这名网民指出，他认为有关行为已构成性骚扰，并呼吁捷运业者 Rapid KL 调查此事。
+
+另一名网民则称，他事发时也在同一辆列车上，并发现男子除了触摸年轻男子大腿还在对方腿上写字。男子在对方出声警告后，仍继续骚扰对方。
+
+他指出，被骚扰的年轻男子最终起身，并换到其他座位。这名网民也于事后向地铁辅警通报。
+
+据报道，多名网民声称，有关男子疑似是性骚扰惯犯，并常在清晨时段出现，主动接近男学生及年轻男子。
+
+有网民透露，他自己曾遇到同一名男子，并指对方不仅会在捷运加影线出现，也似乎于每天清晨 6 点搭乘轻轨大城堡线。
+
+该网民称，他曾发现男子与一名男大学生搭讪。
+
+也有网民表示，自己的儿子曾两度遇上同一名男子，并遭对方触摸与性骚扰。所幸，儿子及时推开对方的手，出声喝止并移往另一节车厢。
+
+她说，儿子第二次遇到该名男子是在今年 10 月左右，由于儿子当时感到害怕，不敢录影，只能远距离拍下对方照片，以便向当局通报。
+
+她称，在儿子离开后，该男子竟转而接近另一名小男孩。
+
+也有网民指出，自己的双胞胎孩子曾多次遇到该名男子，并表示该男子会从另一节车厢走过来，刻意坐在男性乘客、尤其是穿短裤的男性身旁，搭讪对方并不断触摸对方。
+
+Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步行动，并呼吁任何曾遭该名男子骚扰的人士向警方报案。
+
+受害者也可通过即时通信应用软件 WhatsApp 将相关资料分享给支援团队，以协助监控工作。
+
+有多名网民留言称，涉事男子患有自闭症。《8视界新闻网》已向有关机构查询，以进一步了解情况。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
+標籤：马来西亚、Malaysia、吉隆坡、Kuala Lumpur、地铁、性骚扰、sexual harassment、惯犯
+
+
+---
 ### 沙巴垃圾填埋场火患受控 亚庇烟霾显著消散
 
 *2026-12-17 19:19｜8world*
@@ -1078,7 +1178,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web.png?w=1200&ssl=1&quality=75" alt="马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb.png%3Fitok%3DIKdMFaGu&q=75" alt="马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）"></div>
 
 马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）
 
@@ -1244,7 +1344,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_161904.png%3Fitok%3DYSesU8Zr&q=75" alt="印尼国会。（图：路透社）"></div><p align="center"><em>印尼国会。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_161904.png?w=1200&ssl=1&quality=75" alt="印尼国会。（图：路透社）"></div><p align="center"><em>印尼国会。（图：路透社）</em></p>
 
 印度尼西亚国会通过一项法案，让数百名死囚有机会免于被处决，其中包括近百名外国籍死囚。
 
@@ -1380,7 +1480,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/sabah.jpg?w=1200&ssl=1&quality=75" alt="洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsabah.jpg%3Fitok%3DRQ1Ef6NS&q=75" alt="洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）"></div>
 
 洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）
 
@@ -1410,11 +1510,11 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 大卫乌丁今天中午被押往沙亚南法庭，警方申请延扣他六天至本月22日，以协助调查
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_194934.png?w=1200&ssl=1&quality=75" alt="马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方"></div><p align="center"><em>马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_194934.png%3Fitok%3DMIdD4S1x&q=75" alt="马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方"></div><p align="center"><em>马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/whatsapp-image-2026-12-07-at-15.23.33-1.jpeg?w=1200&ssl=1&quality=75" alt="涉空军运毒案主脑印尼落网 料近期移交马国警方"></div><p align="center"><em>涉空军运毒案主脑印尼落网 料近期移交马国警方</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fwhatsapp-image-2026-12-07-at-15.23.33-1.jpeg%3Fitok%3DOM_Oo3AZ&q=75" alt="涉空军运毒案主脑印尼落网 料近期移交马国警方"></div><p align="center"><em>涉空军运毒案主脑印尼落网 料近期移交马国警方</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/32ad0c64-277f-46c8-991b-adcc46496379.png?w=1200&ssl=1&quality=75" alt="涉空军运毒案主脑印尼落网 安华：将引渡回国"></div><p align="center"><em>涉空军运毒案主脑印尼落网 安华：将引渡回国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F32ad0c64-277f-46c8-991b-adcc46496379.png%3Fitok%3D2Cr50I68&q=75" alt="涉空军运毒案主脑印尼落网 安华：将引渡回国"></div><p align="center"><em>涉空军运毒案主脑印尼落网 安华：将引渡回国</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
 
@@ -1504,7 +1604,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_123613.png?w=1200&ssl=1&quality=75" alt="印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_123613.png%3Fitok%3D9CtFbSQN&q=75" alt="印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）"></div>
 
 印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）
 
@@ -1556,7 +1656,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/grab.jpg?w=1200&ssl=1&quality=75" alt="泰国曼谷一名GrabFood送餐员申诉，因身穿制服在商场美食阁用餐，被要求脱下外套。（图：The Thaiger）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fgrab.jpg%3Fitok%3D5CfuUsZj&q=75" alt="泰国曼谷一名GrabFood送餐员申诉，因身穿制服在商场美食阁用餐，被要求脱下外套。（图：The Thaiger）"></div>
 
 泰国曼谷一名GrabFood送餐员申诉，因身穿制服在商场美食阁用餐，被要求脱下外套。（图：The Thaiger）
 
@@ -1603,56 +1703,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：泰国、bangkok、mall、Grab、歧视、用餐
-
-
----
-### 峇厘岛加强酒店及景区安全与游客登记规定 提升救灾能力
-
-*2026-12-17 10:16｜8world*
-
-摘要：圣诞和元旦假期前，印尼峇厘岛加强酒店和景点安全及游客登记规定，提升天气灾害救援能力。
-
-业者须记录游客身份资料，并提供符合安全标准的防灾设施。
-
-新规源于巴东县豪华露营度假村土崩后救援核实受害者困难；当局将协调监督业者应急准备。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/unname_1.jpg?w=1200&ssl=1&quality=75" alt="11月峇厘岛水灾时，游客骑摩托车涉水而过。（图：Antara）"></div>
-
-11月峇厘岛水灾时，游客骑摩托车涉水而过。（图：Antara）
-
-印度尼西亚峇厘岛省政府在圣诞节和元旦假期来临前，加强酒店和旅游景点的安全和游客登记规定，以提高应对天气相关灾害的紧急救援能力。
-
-《安塔拉通讯社》报道，当地官员说，业者必须记录游客的身份资料，并提供符合安全标准的防灾设施。
-
-这项政策是在当局在上个初巴东县（Badung）一处豪华露营度假村发生土崩后，进行检讨推出的。当时，由于游客管理程序不完善，救援人员在核实受害者情况时，遇到困难。
-
-为确保业者遵守规定，峇厘岛地方灾害管理局正同省旅游局、印尼酒店和餐馆协会，以及峇厘岛旅游局协调合作，监督业者的安全程序和紧急应变准备工作。
-
-当局也鼓励连锁酒店和旅游景点业者取得防灾准备认证，并在人流密集地区配置自身的应急人员和设备。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
-標籤：天灾、Christmas、元旦、旅游、峇厘岛
 
 
 ---
@@ -3758,18 +3808,6 @@ English Premier League
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
@@ -3837,18 +3875,6 @@ English Premier League
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F13%2F20260313_ent_themis.jpg%3Fitok%3D8N_Zf7VL&q=75" alt="佘诗曼化身法官守护公义，许绍雄遗作《正义女神》3月16日上线"></div><p align="center"><em>佘诗曼化身法官守护公义，许绍雄遗作《正义女神》3月16日上线</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
@@ -3928,18 +3954,6 @@ View this post on Instagram
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
-
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div>
@@ -4006,18 +4020,6 @@ View this post on Instagram
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
@@ -4082,18 +4084,6 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
-
 ---
 
 ---
@@ -4149,18 +4139,6 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
@@ -4221,18 +4199,6 @@ BARO Entertainment透过官方声明表示，为了保护边佑锡的权益，�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F30%2F20260630_ent_byeon-woo-seok_01.jpg%3Fitok%3DOwSEt5ED&q=75" alt="共度浪漫之夜！边佑锡9月举办粉丝见面会 “The Secret Library”"></div><p align="center"><em>共度浪漫之夜！边佑锡9月举办粉丝见面会 “The Secret Library”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
@@ -4318,18 +4284,6 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
-
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div>
@@ -4379,18 +4333,6 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ls_food_sea-coconut-longan-snow-fungus-and-lotus-seed-dessert-recipe.jpeg%3Fitok%3DGIrjlJ8B&q=75" alt="食谱：海底椰龙眼雪耳莲子"></div><p align="center"><em>食谱：海底椰龙眼雪耳莲子</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
@@ -4466,18 +4408,6 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
-
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div>
@@ -4537,18 +4467,6 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 另一方面，也有网友怒批乱丢烟蒂的行为缺乏公德心，指出干枯落叶本就容易起火，随手丢弃未熄灭的烟蒂，可能因一时疏忽酿成严重火灾。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
 
@@ -4617,18 +4535,6 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
@@ -4716,18 +4622,6 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
@@ -4810,18 +4704,6 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
@@ -4875,18 +4757,6 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F15%2F20261015_ent_once-upon-a-time-me_01.jpg%3Fitok%3DV9vE8Tdg&q=75" alt="【满城三带黄金甲】《欢迎来龙餐馆》：战火、灶火，世间残酷、人间温情"></div><p align="center"><em>【满城三带黄金甲】《欢迎来龙餐馆》：战火、灶火，世间残酷、人间温情</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
@@ -4952,18 +4822,6 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
@@ -5019,18 +4877,6 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F02%2F20251202_ent_huayi2026.jpg%3Fitok%3DBAfLqHty&q=75" alt="华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！"></div><p align="center"><em>华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
@@ -5110,18 +4956,6 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
@@ -5195,18 +5029,6 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_ent_music_they-sing-perfectly-like-listenting-to-cd.jpeg%3Fitok%3DjRldQ67n&q=75" alt="单靠一副好嗓子还不够！这些歌手如何练成“行走的CD”？"></div><p align="center"><em>单靠一副好嗓子还不够！这些歌手如何练成“行走的CD”？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
@@ -5310,18 +5132,6 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
@@ -5381,18 +5191,6 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F26%2F20260829_ent_matyeung.jpg%3Fitok%3Dw0QbbgPE&q=75" alt="新婚、烧腊店遭查封、78岁岳母离世，杨明1个月内接连经历红白事！"></div><p align="center"><em>新婚、烧腊店遭查封、78岁岳母离世，杨明1个月内接连经历红白事！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
@@ -5463,18 +5261,6 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ls_bodysos_how-much-healthier-could-you-be-if-you-gave-up-chilli_01_0.png%3Fitok%3DasZL7SXu&q=75" alt="戒掉辣椒，能还你多少健康？"></div><p align="center"><em>戒掉辣椒，能还你多少健康？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
@@ -5553,18 +5339,6 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F22%2F20260522_ls_bodysos_when-my-idols-cannot-sing-anymore_01.jpg%3Fitok%3D7sUWjBfL&q=75" alt="我的偶像“不能唱了”……"></div><p align="center"><em>我的偶像“不能唱了”……</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
@@ -5916,18 +5690,6 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
@@ -5983,18 +5745,6 @@ ARTBOX也邀10名创意及表演艺术工作者参与，带来现场演出、开
 日期： 2027年3月26日–28日、4月2日–4日（Fri-Sun） 时间： 12pm-11pm（10pm停止入场） 地点： 新加坡博览中心（Singapore Expo）3号展厅
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
@@ -6444,18 +6194,6 @@ VivoCity今年推出 “Super Mario Holiday Power-Up” ，将经典电玩世界
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
@@ -6535,18 +6273,6 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_game-on-dreamers.jpg%3Fitok%3DvCzbOk8y&q=75" alt="电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会"></div><p align="center"><em>电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
@@ -6717,18 +6443,6 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 这也是两人选择在AI时代携手创业的初衷，在科技不断革新的同时，坚守影视音乐创作中属于人的情感和温度。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 

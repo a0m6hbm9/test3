@@ -2146,7 +2146,7 @@ NBA总裁萧华（Silver）上周在NBA杯决赛期间说：“我们在拉斯�
 
 “我前几天在卡塔尔与因凡蒂诺（Infantino，国际足联主席）进行了交谈，并告诉他需要来西班牙一趟，因为这个项目涉及整个国家。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F865101e7fcd9fcae9b3a6ada8354b40b5196e71505f0fe61192a1aa993be99ed&q=75" alt="国际足联拒绝独立调查世界杯投资项目 回应中未答复不少问题"></div><p align="center"><em>国际足联拒绝独立调查世界杯投资项目 回应中未答复不少问题</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/865101e7fcd9fcae9b3a6ada8354b40b5196e71505f0fe61192a1aa993be99ed?w=800&ssl=1&quality=75" alt="国际足联拒绝独立调查世界杯投资项目 回应中未答复不少问题"></div><p align="center"><em>国际足联拒绝独立调查世界杯投资项目 回应中未答复不少问题</em></p>
 
 <div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c49b79315233a15403ac67e1740e56f3480f8c42bb6662287d4d951a5116b10a?w=800&ssl=1&quality=65" alt="美加墨世界杯结束近半年 多名球迷投诉国际足联拖欠门票转售款项"></div><p align="center"><em>美加墨世界杯结束近半年 多名球迷投诉国际足联拖欠门票转售款项</em></p>
 

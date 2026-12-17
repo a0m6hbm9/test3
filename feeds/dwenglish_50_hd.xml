@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-17T14:54:00+00:00</updated>
+  <updated>2026-12-17T15:24:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-all-1573-rdf</id>
+    <title>What Trump's TRIPP trade corridor means for Russia, Turkey and Iran</title>
+    <updated>2026-12-17T15:24:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The expansion of the Trump Route for International Peace and Prosperity could boost Turkish and US influence while reducing the transit leverage of Iran and Russia
+</p>]]></content>
+    <link href="https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The expansion of the Trump Route for International Peace and Prosperity could boost Turkish and US influence while reducing the transit leverage of Iran and Russia</summary>
+    <category term="Business"/>
+    <published>2026-12-17T15:24:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/peruvians-target-german-energy-giant-in-new-climate-lawsuit/a-80255430?maca=en-rss-en-all-1573-rdf</id>
+    <title>Peruvians target German energy giant in new climate lawsuit</title>
+    <updated>2026-12-17T15:14:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A group of Andean villagers have filed a new David vs Goliath lawsuit against a German energy company as they seek its help to protect their city from the threat of a glacial lake flood.
+</p>]]></content>
+    <link href="https://www.dw.com/en/peruvians-target-german-energy-giant-in-new-climate-lawsuit/a-80255430?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A group of Andean villagers have filed a new David vs Goliath lawsuit against a German energy company as they seek its help to protect their city from the threat of a glacial lake flood.</summary>
+    <category term="Climate"/>
+    <published>2026-12-17T15:14:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf</id>
     <title>ECB raises interest rates again amid Iran war energy inflation</title>
@@ -22,13 +44,13 @@
     <published>2026-12-17T14:54:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/pakistan-s-remote-workers-and-the-rights-they-never-had/a-80253549?maca=en-rss-en-all-1573-rdf</id>
-    <title>Pakistan's remote workers and the rights they never had</title>
+    <id>https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf</id>
+    <title>Companies exploit lack of labor rights for remote workers in Pakistan</title>
     <updated>2026-12-17T14:28:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Western companies rely on IT staff in Pakistan to keep labor costs low, but also because many of these workers can be fired in a heartbeat with no legal recourse.
+    <content type="html"><![CDATA[<p>International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.
 </p>]]></content>
-    <link href="https://www.dw.com/en/pakistan-s-remote-workers-and-the-rights-they-never-had/a-80253549?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Western companies rely on IT staff in Pakistan to keep labor costs low, but also because many of these workers can be fired in a heartbeat with no legal recourse.</summary>
+    <link href="https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf"/>
+    <summary>International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.</summary>
     <category term="World"/>
     <published>2026-12-17T14:28:00+00:00</published>
   </entry>
@@ -209,28 +231,6 @@
     <published>2026-12-17T03:41:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf</id>
-    <title>EU appoints de Cos new head of European Central Bank</title>
-    <updated>2026-12-17T00:38:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Spanish economist Pablo Hernandez de Cos will replace the departing Christine Lagarde as ECB president in February. De Cos is considered an advocate of a relatively loose monetary policy with lower interest rates.
-</p>]]></content>
-    <link href="https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Spanish economist Pablo Hernandez de Cos will replace the departing Christine Lagarde as ECB president in February. De Cos is considered an advocate of a relatively loose monetary policy with lower interest rates.</summary>
-    <category term="News"/>
-    <published>2026-12-17T00:38:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-rdf</id>
-    <title>France's top court rejects Marine Le Pen appeal in embezzlement case</title>
-    <updated>2026-12-16T22:42:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The decision is a setback for the far-right presidential front-runner ahead of next year's election. Le Pen wants her conviction last year over a fake jobs scam in the European Parliament overturned.
-</p>]]></content>
-    <link href="https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The decision is a setback for the far-right presidential front-runner ahead of next year's election. Le Pen wants her conviction last year over a fake jobs scam in the European Parliament overturned.</summary>
-    <category term="News"/>
-    <published>2026-12-16T22:42:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-rdf</id>
     <title>Ukraine wants to boost mobilization despite war fatigue</title>
     <updated>2026-12-16T20:36:00+00:00</updated>
@@ -374,12 +374,12 @@
     <published>2026-12-15T10:52:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/greener-skies-how-the-aviation-industry-can-reduce-its-climate-impact/a-79876959?maca=en-rss-en-all-1573-rdf</id>
-    <title>Greener skies: How the aviation industry can reduce its climate impact</title>
+    <id>https://www.dw.com/en/can-flying-ever-be-green/a-79876959?maca=en-rss-en-all-1573-rdf</id>
+    <title>Can flying ever be green?</title>
     <updated>2026-12-15T10:51:00+00:00</updated>
     <content type="html"><![CDATA[<p>Flying comes with heavy climate costs. Yet airlines already have tools at their disposal to cut emissions and reduce climate damage, from smarter routing to cleaner fuels.
 </p>]]></content>
-    <link href="https://www.dw.com/en/greener-skies-how-the-aviation-industry-can-reduce-its-climate-impact/a-79876959?maca=en-rss-en-all-1573-rdf"/>
+    <link href="https://www.dw.com/en/can-flying-ever-be-green/a-79876959?maca=en-rss-en-all-1573-rdf"/>
     <summary>Flying comes with heavy climate costs. Yet airlines already have tools at their disposal to cut emissions and reduce climate damage, from smarter routing to cleaner fuels.</summary>
     <category term="Environment"/>
     <published>2026-12-15T10:51:00+00:00</published>

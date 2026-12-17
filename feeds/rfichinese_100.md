@@ -1,18 +1,44 @@
+### 美参议院拟传唤英伟达董事会成员作证：若拒绝出席，或采取强制措施
+
+*2026-12-17 15:14｜左依*
+
+据路透社报导，美国参议院银行委员会主席蒂姆·斯科特（Tim Scott）周四上午表示，如果英伟达董事会主席哈维·琼斯（Harvey Jones）和总法律顾问蒂姆·泰特（Tim Teter）拒绝自愿出席听证会，该委员会领导层将采取强制措施，要求两人作证。据悉，这是斯科特第二次公开要求泰特出席听证会作证。今年12月初，泰特曾在一次闭门问询中回答美国众议院两个委员会提出的问题。
+
+发表时间： 17/12/2026 - 16:14
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/097399ee-f9ef-11f1-8d1b-c96e65c7c051/w:1024/p:16x9/Jensen-Huang-PDG-de-Nvidia-%C3%A0-l-issue-d-une-audition-%C3%A0-huis-clos-au-Capitole-le-jeudi-10-d%C3%A9cembre-2026-%C3%A0-Washington.jpg?w=800&ssl=1&quality=75" alt="2026年12月10日星期四，英伟达首席执行官黄仁勋在华盛顿国会大厦参加了一场闭门听证会。"></div><p align="center"><em>2026年12月10日星期四，英伟达首席执行官黄仁勋在华盛顿国会大厦参加了一场闭门听证会。</em></p>
+
+2026年12月10日星期四，英伟达首席执行官黄仁勋在华盛顿国会大厦参加了一场闭门听证会。 AP Photo/Rod Lamkey - Rod Lamkey
+
+路透社报道称，参议院银行委员会共和党主席斯科特和该委员会民主党首席议员伊丽莎白·沃伦（Elizabeth Warren）计划要求琼斯、泰特以及三名负责监督英伟达出口管制事务的董事会成员公开作证。斯科特随后发表的声明态度更加强硬，明确表示，如果相关人员拒绝自愿出席，委员会将投票采取强制措施，要求他们作证。斯科特还表示，委员会将要求负责监督出口管制的美国商务部官员杰弗里·凯斯勒（Jeffrey Kessler）出席听证会。
+
+参议院银行委员会在推动限制美国技术对华出口的立法方面发挥着关键作用。
+
+美国商务部长卢特尼克周四已出席该委员会的听证会，就为何在美国实施出口管制的情况下，英伟达芯片仍不断流入中国的问题接受尖锐质询。11月底，在黄仁勋辞职数日后，特朗普曾施加压力，促使英伟达董事会重新任命黄仁勋。有参议员认为，卢特尼克似乎遵循了特朗普的方针，以极为宽松的方式执行针对英伟达的出口管制规定。
+
+据本台此前的报道，美国哥伦比亚广播公司（CBS）查阅的一份外交电报显示，早在六个月前，美国国务院驻台湾官员就已发出警告，指责美国商务部未能有效监管敏感芯片出口。其他民主党议员也公开质疑，由卢特尼克两个儿子掌管的坎托·菲茨杰拉德公司，是否可能从卢特尼克作出的决定中获益。
+
+除了卢特尼克本人的政治前途，周四的听证会对黄仁勋而言同样至关重要。黄仁勋此前已三次在国会接受质询，并遭到民主、共和两党议员指责，涉嫌撒谎和隐瞒事实。
+
+標籤：美国、政治
+
+
+---
 ### 特别节目 - 【专访】从新闻主播到国安囚犯：成蕾的1154天牢狱岁月
 
-*2026-12-17 14:43｜更新：2026-12-17 14:44｜娜塔莎*
+*2026-12-17 14:43｜更新：2026-12-17 15:14｜娜塔莎*
 
 <div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cb393878-6fff-11ed-bdaa-005056bfb2b6/w:480/p:1x1/carre-3000-%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE-programmespecial.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 17/12/2026 - 15:43
 
-澳大利亚籍华裔新闻主播成蕾，2020年在中国被拘押，经历超过三年的羁押生活，直到2023年获释并返回澳大利亚。 之后，她将这段经历写入回忆录《如果牆能说话：她在国安牢狱的1,154天》。这本书近期也推出了中文版。 今天，本台专访成蕾，与她一起回顾这段漫长历程，也谈谈她如何看待新闻、身份，以及那三年多失去自由的日子。
+澳大利亚籍华裔新闻主播成蕾，2020年8月在中国被拘押，经历超过三年的监禁生活，直到2023年10月获释并返回澳大利亚。 之后，她将这段经历写入回忆录《如果牆能说话：她在国安牢狱的1,154天》。这本书近期也推出了中文版。 今天，本台专访成蕾，与她一起回顾这段漫长历程，也谈谈她如何看待新闻、身份，以及那三年多失去自由的日子。
 
 <div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c85d9fbe-fa24-11f1-8caa-93f4f5b28d02/w:1024/p:16x9/AP23291173456949.jpg?w=800&ssl=1&quality=75" alt="2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。"></div><p align="center"><em>2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。</em></p>
 
 2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。 © AP - Sarah Hodges
 
-法广: 您出生于中国湖南，然后大概十岁的时候随父母移居澳大利亚，后来也在当地生活、求学，还有工作。请问当初是什么契机让您决定回到中国发展，然后踏入新闻媒体这个行业？
+法广: 您出生于中国湖南，十岁的时候随父母移居澳大利亚，后来也在当地生活、求学，还有工作。请问当初是什么契机让您决定回到中国发展，然后踏入新闻媒体这个行业？
 
 成蕾: 我当时在澳大利亚做了5年会计，其实我想学新闻，但是我父亲认为那样找不到工作。我就很想利用我的双语优势，先利用这个优势，然后再进入媒体行业。其实最简单的初衷就是不想再做财务了。
 
@@ -72,9 +98,9 @@
 
 法广: 您觉得华裔记者和其他外籍记者，在面对中国政府时，会受到不同的对待吗？
 
-成蕾: 这个肯定不好说，因为中国近年抓的就是人质外交，抓的白人也有，但是有一些处理方式会不一样，就是在对他们的污名化方面。
+成蕾: 这个肯定不好说，因为中国近年抓的人质外交，抓的白人也有，但是有一些处理方式会不一样，就是在对他们的污名化方面。
 
-比如说加拿大的这两个Michael，对吧？你没法说他们是汉奸吧，你没法去抹黑他们，说他们是卖国贼，对吧？然后对他们，比如说我知道康明凯（Michael Kovrig）[编者注：加拿大前外交官，2018年12月至2021年9月遭中国拘押]，他就获得了更多给家人打电话的机会。
+比如说加拿大的这两个Michael，对吧？你没法说他们是汉奸吧，你没法去抹黑他们，说他们是卖国贼，对吧？然后对他们，比如说我知道康明凯（Michael Kovrig）[编者注：加拿大前外交官，2018年12月至2021年9月遭中国关押]，他就获得了更多给家人打电话的机会。
 
 这当然也跟在加拿大，主流社会可能普遍会更加同情白人，或者说会更加相信非华裔的人有关。因为这些移民国家有时候也会有一点怀疑，就是你既然都离开那个地方了，你还回去，那你是不是其实也是忠诚于那个国家的呢？
 
@@ -92,7 +118,7 @@
 
 法广: 您那段时间几乎不能和任何人正常交流。长期处在这样孤立的状态，是一种什么样的感受？
 
-成蕾: 我觉得那种感觉是很痛苦的，因为你最想做的事情就是能够跟一个人倾诉、分享、吐槽，但是面前明明有两个大活人，你却不能跟他们交谈。
+成蕾: 我觉得那种感觉是很痛苦的，因为你最想做的事情就是能够跟一个人倾诉、分享、吐槽，但是面前明明有两个大活人(看守)，你却不能跟他们交谈。
 
 但就算是这样，我觉得人，说到底还是人。他能看见你的痛苦，而当他觉得你也不会给他带来麻烦，而且你也同情他的时候，因为他们其实也在受煎熬。他们站在那儿，就坐在我边上，看着我也很痛苦。
 
@@ -192,13 +218,13 @@ G20峰会成员国首脑合影。 © REUTERS - Jonathan Ernst摄影
 
 *2026-12-17 10:47｜呢喃*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 17/12/2026 - 11:47
 
 本台订阅的12月17日出刊的法国主流日刊与中国相关的话题有两则，首先一起来看费加罗报刊出的“中国在古巴有条不紊地推进布局”。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5722be34-e335-11f1-89bd-c5c0357b2a0c/w:1024/p:16x9/2026-11-18T091122Z-390875595-RC29QOAGN0J5-RTRMADP-3-APEC-SUMMIT-TRUMP-ARRIVAL.jpg?w=800&ssl=1&quality=75" alt="习近平与特朗普近照。"></div><p align="center"><em>习近平与特朗普近照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5722be34-e335-11f1-89bd-c5c0357b2a0c%2Fw%3A1024%2Fp%3A16x9%2F2026-11-18T091122Z-390875595-RC29QOAGN0J5-RTRMADP-3-APEC-SUMMIT-TRUMP-ARRIVAL.jpg&q=75" alt="习近平与特朗普近照。"></div><p align="center"><em>习近平与特朗普近照。</em></p>
 
 习近平与特朗普近照。 © REUTERS - Carlos Barria摄影
 
@@ -234,7 +260,7 @@ G20峰会成员国首脑合影。 © REUTERS - Jonathan Ernst摄影
 
 发表时间： 17/12/2026 - 11:05 更改时间： 17/12/2026 - 12:57
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/271cdc94-f9e0-11f1-8e0a-dda51d11c6f2/w:1024/p:16x9/AP26350007912903.jpg?w=800&ssl=1&quality=75" alt="Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026."></div><p align="center"><em>Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F271cdc94-f9e0-11f1-8e0a-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26350007912903.jpg&q=75" alt="Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026."></div><p align="center"><em>Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026.</em></p>
 
 Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026. AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -268,7 +294,7 @@ Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026. AP Phot
 
 发表时间： 17/12/2026 - 11:01 更改时间： 17/12/2026 - 11:02
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6006388c-f94c-11f1-aae3-dda51d11c6f2/w:1024/p:16x9/AP26349849908085-1.jpg?w=800&ssl=1&quality=75" alt="2026年12月15日，美国总统特朗普在美国佛罗里达州的多拉尔特朗普国家高尔夫俱乐部（Trump National Doral Miami）接待了中国国家主席习近平；当时正值二十国集团（G20）峰会结束后，一场盛大晚宴即将举行。"></div><p align="center"><em>2026年12月15日，美国总统特朗普在美国佛罗里达州的多拉尔特朗普国家高尔夫俱乐部（Trump National Doral Miami）接待了中国国家主席习近平；当时正值二十国集团（G20）峰会结束后，一场盛大晚宴即将举行。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6006388c-f94c-11f1-aae3-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26349849908085-1.jpg&q=75" alt="2026年12月15日，美国总统特朗普在美国佛罗里达州的多拉尔特朗普国家高尔夫俱乐部（Trump National Doral Miami）接待了中国国家主席习近平；当时正值二十国集团（G20）峰会结束后，一场盛大晚宴即将举行。"></div><p align="center"><em>2026年12月15日，美国总统特朗普在美国佛罗里达州的多拉尔特朗普国家高尔夫俱乐部（Trump National Doral Miami）接待了中国国家主席习近平；当时正值二十国集团（G20）峰会结束后，一场盛大晚宴即将举行。</em></p>
 
 2026年12月15日，美国总统特朗普在美国佛罗里达州的多拉尔特朗普国家高尔夫俱乐部（Trump National Doral Miami）接待了中国国家主席习近平；当时正值二十国集团（G20）峰会结束后，一场盛大晚宴即将举行。 AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -281,34 +307,6 @@ Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026. AP Phot
 中国商务部发言人黄玲周四在新闻发布会上表示，两国元首进行了深入交流，并达成重要共识。她补充说，双方官员将继续加强沟通，尊重彼此的核心利益和重大关切。
 
 標籤：中美关系、政治
-
-
----
-### 特朗普：与习近平会晤时很少谈及台湾问题
-
-*2026-12-17 09:54*
-
-美国总统特朗普周三（12月16日）向路透社表示，他与中国国家主席习近平会晤期间很少讨论台湾问题。此前，中国方面在会晤通报中单方面援引特朗普有关台湾问题的表态。
-
-发表时间： 17/12/2026 - 10:54
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e90f3f0a-f8ae-11f1-8081-216aed18483f/w:1024/p:16x9/2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
-
-12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。 © 路透社图片
-
-周二晚间，G20峰会结束后，特朗普与习近平在佛罗里达州共进晚餐。随后，中国外交部发布的会晤通报援引特朗普的话称：“特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动。”
-
-当路透社就此询问特朗普时，他回答说：“实际上，我们很少谈到台湾问题。”
-
-尽管美国与台湾没有正式外交关系，但根据美国法律，华盛顿有义务向台湾提供自卫所需的手段，同时也是台湾最重要的国际支持者。
-
-台湾当局周三对中国在特朗普与习近平会晤通报中提及台湾问题表示强烈不满。台湾陆委会表示，中国正利用国际场合“散布虚假叙事”。该委员会在一份声明中指出：“北京又在故技重施，企图利用美中领导人互动的场合，针对台湾问题发动认知战。”声明还称：“政府与美方保持密切联系，美方已多次重申其对台政策没有改变。中共的蓄意操弄最终将徒劳无功。”
-
-中国外交部周三被问及其通报中援引的特朗普涉台言论时表示，外交部已经发布了相关声明，没有其他信息可以补充。
-
-此外，台湾方面仍在等待特朗普批准一项价值140亿美元的新军售协议。特朗普今年5月曾表示，自己尚未就此作出决定。
-
-標籤：美国、台湾、中国、政治
 
 
 ---
@@ -416,6 +414,34 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 
 ---
+### 特朗普：与习近平会晤时很少谈及台湾问题
+
+*2026-12-17 09:54*
+
+美国总统特朗普周三（12月16日）向路透社表示，他与中国国家主席习近平会晤期间很少讨论台湾问题。此前，中国方面在会晤通报中单方面援引特朗普有关台湾问题的表态。
+
+发表时间： 17/12/2026 - 10:54
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e90f3f0a-f8ae-11f1-8081-216aed18483f/w:1024/p:16x9/2026-12-15T173711Z-1136099216-RC2H8PAV90MF-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。"></div><p align="center"><em>12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。</em></p>
+
+12月15日，在二十国集团领导人峰会期间，美国总统特朗普与中国外交部长王毅在以能源领域为议题的第二次全体会议上，于中国国家主席习近平身旁进行交谈。 © 路透社图片
+
+周二晚间，G20峰会结束后，特朗普与习近平在佛罗里达州共进晚餐。随后，中国外交部发布的会晤通报援引特朗普的话称：“特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动。”
+
+当路透社就此询问特朗普时，他回答说：“实际上，我们很少谈到台湾问题。”
+
+尽管美国与台湾没有正式外交关系，但根据美国法律，华盛顿有义务向台湾提供自卫所需的手段，同时也是台湾最重要的国际支持者。
+
+台湾当局周三对中国在特朗普与习近平会晤通报中提及台湾问题表示强烈不满。台湾陆委会表示，中国正利用国际场合“散布虚假叙事”。该委员会在一份声明中指出：“北京又在故技重施，企图利用美中领导人互动的场合，针对台湾问题发动认知战。”声明还称：“政府与美方保持密切联系，美方已多次重申其对台政策没有改变。中共的蓄意操弄最终将徒劳无功。”
+
+中国外交部周三被问及其通报中援引的特朗普涉台言论时表示，外交部已经发布了相关声明，没有其他信息可以补充。
+
+此外，台湾方面仍在等待特朗普批准一项价值140亿美元的新军售协议。特朗普今年5月曾表示，自己尚未就此作出决定。
+
+標籤：美国、台湾、中国、政治
+
+
+---
 ### 美财长：H200是目前对华出口芯片上限，未来或逐步放宽
 
 *2026-12-17 09:42｜左依*
@@ -424,7 +450,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 发表时间： 17/12/2026 - 10:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe03028ae-f94e-11f1-b74c-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026."></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e03028ae-f94e-11f1-b74c-216aed18483f/w:1024/p:16x9/2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026."></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
 
 美国财政部长斯科特·贝森特与美国总统唐纳德·特朗普。美国佛罗里达州，2026年12月15日 © Brian Snyder / Reuters
 
@@ -450,7 +476,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 发表时间： 17/12/2026 - 10:13 更改时间： 17/12/2026 - 10:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3bc4ca40-efc1-11f1-8199-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2FAP25289292892923.jpg&q=75" alt="文档照片，丹尼尔 杜根的妻子萨芙琳·达根在悉尼中央法院庭审开始前讲话。丹尼尔 杜根原定当天出庭。2024年5月24日"></div><p align="center"><em>文档照片，丹尼尔 杜根的妻子萨芙琳·达根在悉尼中央法院庭审开始前讲话。丹尼尔 杜根原定当天出庭。2024年5月24日</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3bc4ca40-efc1-11f1-8199-7347ce762d59/w:1024/p:16x9/AP25289292892923.jpg?w=800&ssl=1&quality=75" alt="文档照片，丹尼尔 杜根的妻子萨芙琳·达根在悉尼中央法院庭审开始前讲话。丹尼尔 杜根原定当天出庭。2024年5月24日"></div><p align="center"><em>文档照片，丹尼尔 杜根的妻子萨芙琳·达根在悉尼中央法院庭审开始前讲话。丹尼尔 杜根原定当天出庭。2024年5月24日</em></p>
 
 文档照片，丹尼尔 杜根的妻子萨芙琳·达根在悉尼中央法院庭审开始前讲话。丹尼尔 杜根原定当天出庭。2024年5月24日 AP - Rick Rycroft
 
@@ -482,7 +508,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 发表时间： 17/12/2026 - 10:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd622ed4a-bc42-11f1-b862-91cf9f3cd539%2Fw%3A1024%2Fp%3A16x9%2FMALI-SOLDATS-NIONO.jpg&q=75" alt="2013年1月，一支马里军队车队正前往尼奥诺。（示意图）"></div><p align="center"><em>2013年1月，一支马里军队车队正前往尼奥诺。（示意图）</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d622ed4a-bc42-11f1-b862-91cf9f3cd539/w:1024/p:16x9/MALI-SOLDATS-NIONO.jpg?w=800&ssl=1&quality=75" alt="2013年1月，一支马里军队车队正前往尼奥诺。（示意图）"></div><p align="center"><em>2013年1月，一支马里军队车队正前往尼奥诺。（示意图）</em></p>
 
 2013年1月，一支马里军队车队正前往尼奥诺。（示意图） AFP - FRED DUFOUR
 
@@ -504,7 +530,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 发表时间： 17/12/2026 - 10:12
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ff919666-d9cc-11f1-8e47-1beafce15fea/w:1024/p:16x9/000-D6CN9XU.jpg?w=800&ssl=1&quality=75" alt="2026年11月4日，中国外交部长王毅在北京出席澜沧江—湄公河合作机制第11次外长会期间举行的记者会并发表讲话。"></div><p align="center"><em>2026年11月4日，中国外交部长王毅在北京出席澜沧江—湄公河合作机制第11次外长会期间举行的记者会并发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fff919666-d9cc-11f1-8e47-1beafce15fea%2Fw%3A1024%2Fp%3A16x9%2F000-D6CN9XU.jpg&q=75" alt="2026年11月4日，中国外交部长王毅在北京出席澜沧江—湄公河合作机制第11次外长会期间举行的记者会并发表讲话。"></div><p align="center"><em>2026年11月4日，中国外交部长王毅在北京出席澜沧江—湄公河合作机制第11次外长会期间举行的记者会并发表讲话。</em></p>
 
 2026年11月4日，中国外交部长王毅在北京出席澜沧江—湄公河合作机制第11次外长会期间举行的记者会并发表讲话。 AFP - MAXIM SHEMETOV
 
@@ -530,7 +556,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 发表时间： 17/12/2026 - 10:01
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2b041cdc-c3b7-11f1-bcd6-f50f6d982dc3/w:1024/p:16x9/2026-10-08T140522Z-2001343059-RC2TYNABQEWJ-RTRMADP-3-TAIWAN-POLITICS.jpg?w=800&ssl=1&quality=75" alt="2026年10月8日，在台湾桃园，一排排台湾旗帜已陈列就绪，为“双十”国庆庆祝活动做准备。"></div><p align="center"><em>2026年10月8日，在台湾桃园，一排排台湾旗帜已陈列就绪，为“双十”国庆庆祝活动做准备。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2b041cdc-c3b7-11f1-bcd6-f50f6d982dc3%2Fw%3A1024%2Fp%3A16x9%2F2026-10-08T140522Z-2001343059-RC2TYNABQEWJ-RTRMADP-3-TAIWAN-POLITICS.jpg&q=75" alt="2026年10月8日，在台湾桃园，一排排台湾旗帜已陈列就绪，为“双十”国庆庆祝活动做准备。"></div><p align="center"><em>2026年10月8日，在台湾桃园，一排排台湾旗帜已陈列就绪，为“双十”国庆庆祝活动做准备。</em></p>
 
 2026年10月8日，在台湾桃园，一排排台湾旗帜已陈列就绪，为“双十”国庆庆祝活动做准备。 © Ann Wang / Reuters
 
@@ -552,13 +578,13 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 发表时间： 17/12/2026 - 09:50
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6c83c5c0-f9f6-11f1-87db-93f4f5b28d02/w:1024/p:16x9/17-12-%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E5%B9%B4%E5%86%85%E7%9A%84%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%BC%9A%E6%99%A4-%E6%9C%AA%E8%83%BD%E4%B8%BA%E4%B8%A4%E5%9B%BD%E7%83%AD%E7%82%B9%E9%97%AE%E9%A2%98%E5%B8%A6%E6%9D%A5%E7%AA%81%E7%8E%BB-%E8%B7%AF%E9%80%8F%E7%A4%BE%E5%9B%BE%E7%89%87.jpg?w=800&ssl=1&quality=75" alt="习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。"></div><p align="center"><em>习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c83c5c0-f9f6-11f1-87db-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F17-12-%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3%25E4%25B8%258E%25E7%2589%25B9%25E6%259C%2597%25E6%2599%25AE%25E5%25B9%25B4%25E5%2586%2585%25E7%259A%2584%25E7%25AC%25AC%25E5%259B%259B%25E6%25AC%25A1%25E4%25BC%259A%25E6%2599%25A4-%25E6%259C%25AA%25E8%2583%25BD%25E4%25B8%25BA%25E4%25B8%25A4%25E5%259B%25BD%25E7%2583%25AD%25E7%2582%25B9%25E9%2597%25AE%25E9%25A2%2598%25E5%25B8%25A6%25E6%259D%25A5%25E7%25AA%2581%25E7%258E%25BB-%25E8%25B7%25AF%25E9%2580%258F%25E7%25A4%25BE%25E5%259B%25BE%25E7%2589%2587.jpg&q=75" alt="习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。"></div><p align="center"><em>习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。</em></p>
 
 习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。 © 路透社供图
 
 美方直至今(17日)天中午仍未就特朗普与习近平今次以晚宴方式进行的年内第四次会晤发表公告，但从双方的媒体报道中，均未见提及将於下月10日到期的贸易休战协议可获延长，人工智能(AI)管制亦未有共识，「习特四会」成果显然不彰。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cd0d0b90-f9f6-11f1-95ab-dda51d11c6f2/w:1024/17-12-%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E7%89%B9%E6%9C%97%E6%99%AE-%E5%8F%B3-%E5%9C%A8%E5%B3%B0%E4%BC%9A%E6%9C%9F%E9%97%B4%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E4%B9%A0%E8%BF%91%E5%B9%B3-%E5%B7%A6-%E7%83%AD%E6%83%85%E6%8F%A1%E6%89%8B-%E4%BD%86%E5%A4%96%E7%95%8C%E7%9C%8B%E6%9D%A5%E4%BC%BC-%E6%8B%97%E6%89%8B%E7%93%9C-%E8%B0%81%E8%83%9C%E8%B0%81%E8%B4%9F-%E8%A8%80%E4%BA%BA%E4%BA%BA%E6%AE%8A-%E6%B3%95%E6%96%B0%E7%A4%BE%E5%9B%BE%E7%89%87.jpg?w=800&ssl=1&quality=75" alt="美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。"></div><p align="center"><em>美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcd0d0b90-f9f6-11f1-95ab-dda51d11c6f2%2Fw%3A1024%2F17-12-%25E7%25BE%258E%25E5%259B%25BD%25E6%2580%25BB%25E7%25BB%259F%25E7%2589%25B9%25E6%259C%2597%25E6%2599%25AE-%25E5%258F%25B3-%25E5%259C%25A8%25E5%25B3%25B0%25E4%25BC%259A%25E6%259C%259F%25E9%2597%25B4%25E4%25B8%258E%25E4%25B8%25AD%25E5%259B%25BD%25E5%259B%25BD%25E5%25AE%25B6%25E4%25B8%25BB%25E5%25B8%25AD%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3-%25E5%25B7%25A6-%25E7%2583%25AD%25E6%2583%2585%25E6%258F%25A1%25E6%2589%258B-%25E4%25BD%2586%25E5%25A4%2596%25E7%2595%258C%25E7%259C%258B%25E6%259D%25A5%25E4%25BC%25BC-%25E6%258B%2597%25E6%2589%258B%25E7%2593%259C-%25E8%25B0%2581%25E8%2583%259C%25E8%25B0%2581%25E8%25B4%259F-%25E8%25A8%2580%25E4%25BA%25BA%25E4%25BA%25BA%25E6%25AE%258A-%25E6%25B3%2595%25E6%2596%25B0%25E7%25A4%25BE%25E5%259B%25BE%25E7%2589%2587.jpg&q=75" alt="美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。"></div><p align="center"><em>美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。</em></p>
 
 美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。 © 法新社图
 
@@ -596,7 +622,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 发表时间： 17/12/2026 - 09:44
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/096ebc88-d908-11f1-b977-bf1914cabd52/w:1024/p:16x9/2026-10-07T065755Z-1267947544-RC24YNAI4CPV-RTRMADP-3-JAPAN-POLITICS.jpg?w=800&ssl=1&quality=75" alt="2026年10月7日，日本东京国会大厦前，日本国旗迎风飘扬。"></div><p align="center"><em>2026年10月7日，日本东京国会大厦前，日本国旗迎风飘扬。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F096ebc88-d908-11f1-b977-bf1914cabd52%2Fw%3A1024%2Fp%3A16x9%2F2026-10-07T065755Z-1267947544-RC24YNAI4CPV-RTRMADP-3-JAPAN-POLITICS.jpg&q=75" alt="2026年10月7日，日本东京国会大厦前，日本国旗迎风飘扬。"></div><p align="center"><em>2026年10月7日，日本东京国会大厦前，日本国旗迎风飘扬。</em></p>
 
 2026年10月7日，日本东京国会大厦前，日本国旗迎风飘扬。 © Kim Kyung-Hoon, Reuters摄影
 
@@ -624,7 +650,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 发表时间： 17/12/2026 - 09:38
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f466ac9e-dcf2-11f1-9847-3f371022a770/w:1024/p:16x9/2026-10-22T202508Z-885774082-RC2K8OAXMNB0-RTRMADP-3-CYBERSECURITY-PHP.jpg?w=800&ssl=1&quality=75" alt="加拿大警告中、俄准备好发动网攻 呼吁民众储备物资和现金"></div><p align="center"><em>加拿大警告中、俄准备好发动网攻 呼吁民众储备物资和现金</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff466ac9e-dcf2-11f1-9847-3f371022a770%2Fw%3A1024%2Fp%3A16x9%2F2026-10-22T202508Z-885774082-RC2K8OAXMNB0-RTRMADP-3-CYBERSECURITY-PHP.jpg&q=75" alt="加拿大警告中、俄准备好发动网攻 呼吁民众储备物资和现金"></div><p align="center"><em>加拿大警告中、俄准备好发动网攻 呼吁民众储备物资和现金</em></p>
 
 加拿大警告中、俄准备好发动网攻 呼吁民众储备物资和现金 © REUTERS - Dado Ruvic制图
 
@@ -654,7 +680,7 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 
 发表时间： 17/12/2026 - 09:13 更改时间： 17/12/2026 - 10:02
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/922cdfae-f961-11f1-b7f6-93f4f5b28d02/w:1024/p:16x9/Copy-of-Luishia03.jpg?w=800&ssl=1&quality=75" alt="刚果钴矿带地区的住宅使用了来自附近矿山的材料，这可能导致当地居民在日常环境中接触到辐射。"></div><p align="center"><em>刚果钴矿带地区的住宅使用了来自附近矿山的材料，这可能导致当地居民在日常环境中接触到辐射。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F922cdfae-f961-11f1-b7f6-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FCopy-of-Luishia03.jpg&q=75" alt="刚果钴矿带地区的住宅使用了来自附近矿山的材料，这可能导致当地居民在日常环境中接触到辐射。"></div><p align="center"><em>刚果钴矿带地区的住宅使用了来自附近矿山的材料，这可能导致当地居民在日常环境中接触到辐射。</em></p>
 
 刚果钴矿带地区的住宅使用了来自附近矿山的材料，这可能导致当地居民在日常环境中接触到辐射。 © Lighthouse Report
 
@@ -684,7 +710,7 @@ G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国�
 
 发表时间： 16/12/2026 - 23:39 更改时间： 16/12/2026 - 23:43
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/95d09ca0-f9a1-11f1-84b9-c96e65c7c051/w:1024/p:16x9/2026-12-16T062547Z-1273316383-RC218PANJLK4-RTRMADP-3-G20-SUMMIT-CHINA.jpg?w=800&ssl=1&quality=75" alt="2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F95d09ca0-f9a1-11f1-84b9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T062547Z-1273316383-RC218PANJLK4-RTRMADP-3-G20-SUMMIT-CHINA.jpg&q=75" alt="2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。</em></p>
 
 2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。 REUTERS - Jonathan Ernst
 
@@ -725,46 +751,6 @@ G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国�
 一些专家预计，所谓“中美建设性战略稳定关系”在2026年或许得以巩固，但这种局面在2027年可能无法维持太久。
 
 標籤：中国、美国、习近平、特朗普、贸易保护、G20
-
-
----
-### 泽连斯基抵达布鲁塞尔出席欧盟峰会 寻求欧洲盟友支持
-
-*2026-12-16 21:21｜更新：2026-12-16 21:21｜安娜*
-
-乌克兰总统泽连斯基周三（12月16日）晚抵达布鲁塞尔，将在欧盟峰会上寻求欧洲盟友的支持。此前，他没有获邀出席在美国举行的二十国集团（G20）峰会。
-
-发表时间： 16/12/2026 - 22:21 更改时间： 16/12/2026 - 22:21
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a4b2c1e0-f996-11f1-b4f5-dda51d11c6f2/w:1024/p:16x9/2026-12-16T193709Z-1442692774-RC209PANDEAH-RTRMADP-3-UKRAINE-CRISIS-FRANCE-ZELENSKIY.jpg?w=800&ssl=1&quality=75" alt="Ukraine's Zelenskiy visits Paris for a meeting on air defence"></div><p align="center"><em>Ukraine's Zelenskiy visits Paris for a meeting on air defence</em></p>
-
-Ukraine's Zelenskiy visits Paris for a meeting on air defence via REUTERS - YOAN VALAT
-
-泽连斯基抵达比利时首都后在社交平台X上表示：“今天和明天，我们将在布鲁塞尔与伙伴举行重要会谈。这些会谈紧接着G20峰会举行，具有象征意义。”
-
-欧盟一名发言人表示，泽连斯基将于当晚欧盟成员国国家元首和政府首脑会议结束前发表讲话。
-
-按照原定日程，泽连斯基将于周四在布鲁塞尔与欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩举行会谈。
-
-欧盟27国领导人周三晚首先与印度总理莫迪共进晚餐，随后举行简短的工作会议，议题几乎全部围绕乌克兰展开。
-
-欧盟领导人计划再次重申对基辅的支持。此前，泽连斯基没有获邀参加G20峰会，而峰会最终宣言对乌克兰战争只字未提。
-
-欧洲领导人周三晚再次展现团结一致支持乌克兰的立场。此前，在迈阿密举行的G20峰会上，俄罗斯总统普京通过视频连线发表毫不妥协的讲话，部分欧洲领导人当时已重申对乌克兰的支持。
-
-荷兰首相耶滕表示：“在G20峰会上听了普京那番荒谬的讲话之后，泽连斯基今晚能够来到这里，是一件非常好的事。”
-
-法国总统马克龙当天早些时候在巴黎会见泽连斯基后表示：“如果说有哪个国家渴望和平，那就是乌克兰。”美国总统特朗普前一天则持相反看法，认为真正希望实现和平的是普京，而非泽连斯基。
-
-泽连斯基在巴黎与马克龙共同审视了一项反弹道导弹防御系统研发计划的进展。该项目由乌克兰与约十个欧洲国家及加拿大合作推进。
-
-欧盟27个成员国也在努力推动乌克兰加入欧盟的进程，力争在今年年底前启动这一复杂谈判的所有章节，但包括匈牙利和斯洛伐克在内的部分成员国仍持保留态度。
-
-多个国家表示，将努力促使匈牙利和斯洛伐克改变立场。波兰总理图斯克表示：希望能够说服各国不要阻挠这一进程。这将再次有力表明，欧洲毫无保留地支持乌克兰抵御俄罗斯的侵略。”
-
-泽连斯基还希望确保欧洲盟友继续向乌克兰提供财政支持。不过，这一问题与欧盟下一期预算谈判密切相关，而欧盟领导人要到明年1月底举行下一次峰会时才会重启相关谈判。
-
-標籤：乌克兰、泽连斯基、欧洲
 
 
 ---
@@ -978,6 +964,46 @@ G20目前共有21个正式成员（19个国家+欧盟+非盟）。本次峰会�
 
 
 ---
+### 泽连斯基抵达布鲁塞尔出席欧盟峰会 寻求欧洲盟友支持
+
+*2026-12-16 21:21｜更新：2026-12-16 21:21｜安娜*
+
+乌克兰总统泽连斯基周三（12月16日）晚抵达布鲁塞尔，将在欧盟峰会上寻求欧洲盟友的支持。此前，他没有获邀出席在美国举行的二十国集团（G20）峰会。
+
+发表时间： 16/12/2026 - 22:21 更改时间： 16/12/2026 - 22:21
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a4b2c1e0-f996-11f1-b4f5-dda51d11c6f2/w:1024/p:16x9/2026-12-16T193709Z-1442692774-RC209PANDEAH-RTRMADP-3-UKRAINE-CRISIS-FRANCE-ZELENSKIY.jpg?w=800&ssl=1&quality=75" alt="Ukraine's Zelenskiy visits Paris for a meeting on air defence"></div><p align="center"><em>Ukraine's Zelenskiy visits Paris for a meeting on air defence</em></p>
+
+Ukraine's Zelenskiy visits Paris for a meeting on air defence via REUTERS - YOAN VALAT
+
+泽连斯基抵达比利时首都后在社交平台X上表示：“今天和明天，我们将在布鲁塞尔与伙伴举行重要会谈。这些会谈紧接着G20峰会举行，具有象征意义。”
+
+欧盟一名发言人表示，泽连斯基将于当晚欧盟成员国国家元首和政府首脑会议结束前发表讲话。
+
+按照原定日程，泽连斯基将于周四在布鲁塞尔与欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩举行会谈。
+
+欧盟27国领导人周三晚首先与印度总理莫迪共进晚餐，随后举行简短的工作会议，议题几乎全部围绕乌克兰展开。
+
+欧盟领导人计划再次重申对基辅的支持。此前，泽连斯基没有获邀参加G20峰会，而峰会最终宣言对乌克兰战争只字未提。
+
+欧洲领导人周三晚再次展现团结一致支持乌克兰的立场。此前，在迈阿密举行的G20峰会上，俄罗斯总统普京通过视频连线发表毫不妥协的讲话，部分欧洲领导人当时已重申对乌克兰的支持。
+
+荷兰首相耶滕表示：“在G20峰会上听了普京那番荒谬的讲话之后，泽连斯基今晚能够来到这里，是一件非常好的事。”
+
+法国总统马克龙当天早些时候在巴黎会见泽连斯基后表示：“如果说有哪个国家渴望和平，那就是乌克兰。”美国总统特朗普前一天则持相反看法，认为真正希望实现和平的是普京，而非泽连斯基。
+
+泽连斯基在巴黎与马克龙共同审视了一项反弹道导弹防御系统研发计划的进展。该项目由乌克兰与约十个欧洲国家及加拿大合作推进。
+
+欧盟27个成员国也在努力推动乌克兰加入欧盟的进程，力争在今年年底前启动这一复杂谈判的所有章节，但包括匈牙利和斯洛伐克在内的部分成员国仍持保留态度。
+
+多个国家表示，将努力促使匈牙利和斯洛伐克改变立场。波兰总理图斯克表示：希望能够说服各国不要阻挠这一进程。这将再次有力表明，欧洲毫无保留地支持乌克兰抵御俄罗斯的侵略。”
+
+泽连斯基还希望确保欧洲盟友继续向乌克兰提供财政支持。不过，这一问题与欧盟下一期预算谈判密切相关，而欧盟领导人要到明年1月底举行下一次峰会时才会重启相关谈判。
+
+標籤：乌克兰、泽连斯基、欧洲
+
+
+---
 ### 美国四州联手起诉中美AI巨头 要求实施独立安全监管
 
 *2026-12-16 21:25｜安娜*
@@ -986,7 +1012,7 @@ G20目前共有21个正式成员（19个国家+欧盟+非盟）。本次峰会�
 
 发表时间： 16/12/2026 - 22:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2286102c-f997-11f1-bbdb-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg&q=75" alt='Illustration shows the words "AI Artificial Intelligence" and a keyboard'></div><p align="center"><em>Illustration shows the words "AI Artificial Intelligence" and a keyboard</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2286102c-f997-11f1-bbdb-c96e65c7c051/w:1024/p:16x9/2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg?w=800&ssl=1&quality=75" alt='Illustration shows the words "AI Artificial Intelligence" and a keyboard'></div><p align="center"><em>Illustration shows the words "AI Artificial Intelligence" and a keyboard</em></p>
 
 Illustration shows the words "AI Artificial Intelligence" and a keyboard REUTERS - Dado Ruvic
 
@@ -1022,7 +1048,7 @@ Illustration shows the words "AI Artificial Intelligence" and a keyboard REUTERS
 
 发表时间： 16/12/2026 - 22:38 更改时间： 16/12/2026 - 22:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb668706a-f955-11f1-96f3-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26350478578191.jpg&q=75" alt="2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。"></div><p align="center"><em>2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b668706a-f955-11f1-96f3-93f4f5b28d02/w:1024/p:16x9/AP26350478578191.jpg?w=800&ssl=1&quality=75" alt="2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。"></div><p align="center"><em>2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。</em></p>
 
 2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。 Yoan Valat/Pool EPA via AP - Yoan Valat
 
@@ -1054,7 +1080,7 @@ G20峰会期间，特朗普明显亲俄，让普京通过视频方式在大会�
 
 发表时间： 16/12/2026 - 22:27 更改时间： 16/12/2026 - 22:28
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8269d5fa-f997-11f1-8fea-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T100017Z-1982902115-RC2138APYQI5-RTRMADP-3-NVIDIA-CEO-ALICE.jpg&q=75" alt="Nvidia CEO Jensen Huang and Alice Huang at COMPUTEX 2024 in Taipei"></div><p align="center"><em>Nvidia CEO Jensen Huang and Alice Huang at COMPUTEX 2024 in Taipei</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/8269d5fa-f997-11f1-8fea-b345180e84f4/w:1024/p:16x9/2026-12-12T100017Z-1982902115-RC2138APYQI5-RTRMADP-3-NVIDIA-CEO-ALICE.jpg?w=800&ssl=1&quality=75" alt="Nvidia CEO Jensen Huang and Alice Huang at COMPUTEX 2024 in Taipei"></div><p align="center"><em>Nvidia CEO Jensen Huang and Alice Huang at COMPUTEX 2024 in Taipei</em></p>
 
 Nvidia CEO Jensen Huang and Alice Huang at COMPUTEX 2024 in Taipei REUTERS - Ann Wang
 
@@ -1086,7 +1112,7 @@ Nvidia CEO Jensen Huang and Alice Huang at COMPUTEX 2024 in Taipei REUTERS - Ann
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0af85c4c-f999-11f1-bc29-c96e65c7c051/w:1024/p:16x9/171678525665594.jpg?w=800&ssl=1&quality=75" alt="Chine"></div><p align="center"><em>Chine</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0af85c4c-f999-11f1-bc29-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F171678525665594.jpg&q=75" alt="Chine"></div><p align="center"><em>Chine</em></p>
 
 Chine © 网络
 
@@ -1108,7 +1134,7 @@ Chine © 网络
 
 发表时间： 16/12/2026 - 22:43 更改时间： 16/12/2026 - 22:43
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/4267a4a0-f96a-11f1-9c47-216aed18483f/w:1024/p:16x9/2026-12-16T154113Z-848747330-RC219PA7LL7L-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg?w=800&ssl=1&quality=75" alt="Ukrainian POWs return after a swap, expected to be the largest since the start of Russia's attack"></div><p align="center"><em>Ukrainian POWs return after a swap, expected to be the largest since the start of Russia's attack</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4267a4a0-f96a-11f1-9c47-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T154113Z-848747330-RC219PA7LL7L-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg&q=75" alt="Ukrainian POWs return after a swap, expected to be the largest since the start of Russia's attack"></div><p align="center"><em>Ukrainian POWs return after a swap, expected to be the largest since the start of Russia's attack</em></p>
 
 Ukrainian POWs return after a swap, expected to be the largest since the start of Russia's attack REUTERS - Alina Smutko
 
@@ -1141,52 +1167,6 @@ Ukrainian POWs return after a swap, expected to be the largest since the start o
 尽管战事持续，俄乌双方仍商定在节日期间实施三次短暂停火，分别为12月24日至26日的圣诞节期间、12月31日至明年1月2日的新年期间，以及1月6日至8日的东正教圣诞节期间。
 
 標籤：乌克兰、俄罗斯、乌克兰战争、欧洲
-
-
----
-### 旅法大熊猫双胞胎即将回国 新一对明年1月抵法
-
-*2026-12-16 21:47｜安娜*
-
-目前旅居法国的最后两只大熊猫将于12月17日启程返回中国。在明年1月迎来新一对大熊猫之前，法国各动物园将自2012年以来首次没有大熊猫与游客见面。法国博瓦勒动物园计划将2027年打造为“大熊猫年”，推出系列主题活动、主题装饰及周边产品。
-
-发表时间： 16/12/2026 - 22:47
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3678e2aa-f99a-11f1-abbb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg?w=800&ssl=1&quality=75" alt="France's Beauval Zoo bids final goodbye to giant panda twins"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
-
-France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicholson
-
-2021年8月出生于法国卢瓦尔博瓦勒动物园的大熊猫双胞胎姐妹“圆嘟嘟”和“欢黎黎”，将前往位于中国西南部的成都大熊猫保护研究机构。
-
-两只大熊猫将于17日凌晨4时起陆续被安置进专用运输箱。运送它们的卡车预计于5时30分左右在警方护送下驶离动物园，前往巴黎戴高乐机场，航班将于中午起飞。
-
-上周六，博瓦勒动物园举行了一场特别午餐活动，让游客与这对自出生以来便备受公众喜爱的大熊猫姐妹作最后的告别。
-
-根据中法两国大熊猫保护合作计划，两只大熊猫返回中国早已列入日程。
-
-博瓦勒动物园园长德洛尔10月曾对法新社表示：“从它们出生之日起，我们就知道它们将返回中国，以便与没有血缘关系的雄性大熊猫繁育后代。”
-
-法国球星姆巴佩和东京奥运会跳水冠军、中国运动员张家齐曾受邀担任这对大熊猫的命名嘉宾。
-
-为迎接此次长途旅行，两只大熊猫在饲养员的协助下接受了医疗适应性训练，以熟悉运输过程中涉及的各项操作。法国和中国的兽医及科研人员共同对它们进行跟踪监测。
-
-这对双胞胎是2012年抵达博瓦勒动物园的首对大熊猫最后留在法国的后代。它们的父母已于2025年底离开法国。它们的哥哥“圆梦”于2017年出生，是首只在法国出生的大熊猫，已于2023年返回中国。
-
-博瓦勒动物园12月初宣布，新一对来自中国的大熊猫将于明年1月抵达法国，分别是4岁的雄性大熊猫“子宇”和3岁的雌性大熊猫“星云”。
-
-据德洛尔介绍，这对大熊猫将在法国生活10年，未来有望再次实现在法国繁育大熊猫的目标。
-
-博瓦勒动物园计划将2027年打造为“大熊猫年”，推出系列主题活动、主题装饰及周边产品。
-
-作为“熊猫外交”的一部分，北京以收取高额租借费用的方式，向部分国家出借这种珍稀动物，以加强外交关系。
-
-目前，中国境外仅有约20家动物园饲养大熊猫。
-
-作为中国特有物种，大熊猫数十年来逐渐成为中国软实力的象征。世界自然保护联盟（IUCN）在其濒危物种红色名录中将大熊猫列为易危物种。
-
-2012年首对大熊猫的到来极大提升了博瓦勒动物园的知名度。该园年接待游客人数从2010年代初的约60万人次增至2023年的200万人次，2023年营业额达1.13亿欧元。
-
-標籤：法国、中国、外交
 
 
 ---
@@ -1364,6 +1344,52 @@ Members of Chinese Unification Promotion Party welcome the visit by Shanghai dep
 
 
 ---
+### 旅法大熊猫双胞胎即将回国 新一对明年1月抵法
+
+*2026-12-16 21:47｜安娜*
+
+目前旅居法国的最后两只大熊猫将于12月17日启程返回中国。在明年1月迎来新一对大熊猫之前，法国各动物园将自2012年以来首次没有大熊猫与游客见面。法国博瓦勒动物园计划将2027年打造为“大熊猫年”，推出系列主题活动、主题装饰及周边产品。
+
+发表时间： 16/12/2026 - 22:47
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3678e2aa-f99a-11f1-abbb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg&q=75" alt="France's Beauval Zoo bids final goodbye to giant panda twins"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
+
+France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicholson
+
+2021年8月出生于法国卢瓦尔博瓦勒动物园的大熊猫双胞胎姐妹“圆嘟嘟”和“欢黎黎”，将前往位于中国西南部的成都大熊猫保护研究机构。
+
+两只大熊猫将于17日凌晨4时起陆续被安置进专用运输箱。运送它们的卡车预计于5时30分左右在警方护送下驶离动物园，前往巴黎戴高乐机场，航班将于中午起飞。
+
+上周六，博瓦勒动物园举行了一场特别午餐活动，让游客与这对自出生以来便备受公众喜爱的大熊猫姐妹作最后的告别。
+
+根据中法两国大熊猫保护合作计划，两只大熊猫返回中国早已列入日程。
+
+博瓦勒动物园园长德洛尔10月曾对法新社表示：“从它们出生之日起，我们就知道它们将返回中国，以便与没有血缘关系的雄性大熊猫繁育后代。”
+
+法国球星姆巴佩和东京奥运会跳水冠军、中国运动员张家齐曾受邀担任这对大熊猫的命名嘉宾。
+
+为迎接此次长途旅行，两只大熊猫在饲养员的协助下接受了医疗适应性训练，以熟悉运输过程中涉及的各项操作。法国和中国的兽医及科研人员共同对它们进行跟踪监测。
+
+这对双胞胎是2012年抵达博瓦勒动物园的首对大熊猫最后留在法国的后代。它们的父母已于2025年底离开法国。它们的哥哥“圆梦”于2017年出生，是首只在法国出生的大熊猫，已于2023年返回中国。
+
+博瓦勒动物园12月初宣布，新一对来自中国的大熊猫将于明年1月抵达法国，分别是4岁的雄性大熊猫“子宇”和3岁的雌性大熊猫“星云”。
+
+据德洛尔介绍，这对大熊猫将在法国生活10年，未来有望再次实现在法国繁育大熊猫的目标。
+
+博瓦勒动物园计划将2027年打造为“大熊猫年”，推出系列主题活动、主题装饰及周边产品。
+
+作为“熊猫外交”的一部分，北京以收取高额租借费用的方式，向部分国家出借这种珍稀动物，以加强外交关系。
+
+目前，中国境外仅有约20家动物园饲养大熊猫。
+
+作为中国特有物种，大熊猫数十年来逐渐成为中国软实力的象征。世界自然保护联盟（IUCN）在其濒危物种红色名录中将大熊猫列为易危物种。
+
+2012年首对大熊猫的到来极大提升了博瓦勒动物园的知名度。该园年接待游客人数从2010年代初的约60万人次增至2023年的200万人次，2023年营业额达1.13亿欧元。
+
+標籤：法国、中国、外交
+
+
+---
 ### 韩国芯片工程师在中国被判八年监禁，曾任职三星，后加入长鑫存储
 
 *2026-12-16 16:18｜更新：2026-12-16 16:20*
@@ -1424,7 +1450,7 @@ Members of Chinese Unification Promotion Party welcome the visit by Shanghai dep
 
 发表时间： 16/12/2026 - 16:33
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e71d931a-f965-11f1-a0e9-216aed18483f/w:1024/p:16x9/2026-12-16T151857Z-357328980-RC239PA50C7P-RTRMADP-3-EU-INDIA-TRADE.jpg?w=800&ssl=1&quality=75" alt="印度总理纳伦德拉·莫迪、欧委会主席乌苏拉·冯德莱恩和欧洲理事会主席安东尼奥·科斯塔于2026年12月16日在比利时布鲁塞尔合影。"></div><p align="center"><em>印度总理纳伦德拉·莫迪、欧委会主席乌苏拉·冯德莱恩和欧洲理事会主席安东尼奥·科斯塔于2026年12月16日在比利时布鲁塞尔合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe71d931a-f965-11f1-a0e9-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T151857Z-357328980-RC239PA50C7P-RTRMADP-3-EU-INDIA-TRADE.jpg&q=75" alt="印度总理纳伦德拉·莫迪、欧委会主席乌苏拉·冯德莱恩和欧洲理事会主席安东尼奥·科斯塔于2026年12月16日在比利时布鲁塞尔合影。"></div><p align="center"><em>印度总理纳伦德拉·莫迪、欧委会主席乌苏拉·冯德莱恩和欧洲理事会主席安东尼奥·科斯塔于2026年12月16日在比利时布鲁塞尔合影。</em></p>
 
 印度总理纳伦德拉·莫迪、欧委会主席乌苏拉·冯德莱恩和欧洲理事会主席安东尼奥·科斯塔于2026年12月16日在比利时布鲁塞尔合影。 © REUTERS - Stephanie Lecocq摄影
 
@@ -1448,7 +1474,7 @@ Members of Chinese Unification Promotion Party welcome the visit by Shanghai dep
 
 发表时间： 16/12/2026 - 15:38 更改时间： 16/12/2026 - 17:22
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3b0e458c-f96b-11f1-b77c-b345180e84f4/w:1024/p:16x9/5843649623413690829.jpg?w=800&ssl=1&quality=75" alt="资料图片"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3b0e458c-f96b-11f1-b77c-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F5843649623413690829.jpg&q=75" alt="资料图片"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 ASSOCIATED PRESS - Wally Santana
 
@@ -1472,7 +1498,7 @@ Members of Chinese Unification Promotion Party welcome the visit by Shanghai dep
 
 发表时间： 16/12/2026 - 15:28 更改时间： 16/12/2026 - 15:28
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/4ee24a46-f00f-11f1-9080-7347ce762d59/w:1024/p:16x9/2026-12-04T130746Z-1546080039-RC201PA5TECB-RTRMADP-3-BUSINESS-AI.jpg?w=800&ssl=1&quality=75" alt="2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI国际峰会”上，可见英伟达的标志。"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI国际峰会”上，可见英伟达的标志。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4ee24a46-f00f-11f1-9080-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2F2026-12-04T130746Z-1546080039-RC201PA5TECB-RTRMADP-3-BUSINESS-AI.jpg&q=75" alt="2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI国际峰会”上，可见英伟达的标志。"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI国际峰会”上，可见英伟达的标志。</em></p>
 
 2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI国际峰会”上，可见英伟达的标志。 © Benoit Tessier, REUTERS
 
@@ -1491,54 +1517,6 @@ Aivres Systems与浪潮集团存在股权关系。在浪潮集团2023年被美�
 另一家供应商Maginfra与浪潮集团存在股权及研发方面的联系。这两家公司均由中国山东省控制。路透社审查发现，Maginfra在中国提交的专利申请中列出的26名发明人，有24人此前曾出现在浪潮集团的专利申请文件中。Maginfra成立于2025年2月，向字节跳动位于印度尼西亚和马来西亚的子公司出口了数万台服务器，总价值约17亿美元。
 
 標籤：美国、中国、政治
-
-
----
-### 从北京批评者到被怀疑与中国有牵连：美商务部长卢特尼克周四赴国会听证
-
-*2026-12-16 13:32｜更新：2026-12-16 13:32｜艾米*
-
-美国商务部长霍华德·卢特尼克将于周四（12月17号）就英伟达芯片流入中国事件在参议院经济委员会作证。该委员会曾在12月3日对美国半导体巨头英伟达的首席执行官黄仁勋进行了跨党派的猛烈抨击。尽管卢特尼克本人似乎并不情愿接受质询，但他最终还是向参议员们挑衅地宣称：“你们想要公开听证会？我没什么好隐瞒的。17号见！来吧！” 而随着听证会的到来，美国媒体称局势已演变成特朗普政府内部的一场激烈暗战。
-
-发表时间： 16/12/2026 - 14:32 更改时间： 16/12/2026 - 14:32
-
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2481ef1e-df88-11f1-9a83-695cb59fade5/w:1024/p:16x9/AP26210725048779.jpg?w=800&ssl=1&quality=75" alt="英伟达前首席执行官黄仁勋和美国商务部长卢特尼克资料图片"></div><p align="center"><em>英伟达前首席执行官黄仁勋和美国商务部长卢特尼克资料图片</em></p>
-
-英伟达前首席执行官黄仁勋和美国商务部长卢特尼克资料图片 © 美联社图片
-
-法新社周三报道称，尽管卢特尼克与性侵犯罪犯杰弗里·爱泼斯坦关系密切，如今又被指控允许尖端技术芯片流入中国市场。但他迄今为止一直保住了职位，深受总统特朗普的信任。他陪同特朗普访问中国，最近出席了在佛罗里达州举行的二十国集团峰会。
-
-这位65岁的金融界老将以其敏锐的智慧和与特朗普家族的长期密切关系而闻名，他的所作所为并不令人意外。在与中国的关系上，法新社报道描述卢特尼克是从北京批评者到被怀疑与中国有牵连的人。
-
-卢特尼克曾是财政部长这一重要职位的候选人，但最终却执掌了商务部，负责执行特朗普的保护主义政策，尤其是在对华政策方面。这个职位似乎很适合这位亿万富翁，因为他长期以来一直批评北京，指责中国通过反竞争手段损害美国产业。他掌控了出口限制，其目的之一是阻止中国获取先进半导体，从而在人工智能（AI）竞赛中赶上美国。
-
-正是这一点让他不得不向参议员们做出解释，因为民主党反对派指责他为了企业利润而罔顾国家安全，对美国芯片巨头英伟达与其亚洲客户之间错综复杂的关系视而不见。
-
-英伟达丑闻——涉及婚外情、中国可能进行的间谍活动以及芯片走私——几乎让黄仁勋丢掉了工作。卢特尼克从未掩饰过他们的密切关系，称黄仁勋为“国宝”。
-
-在11月丑闻爆发之初，卢特尼克似乎显得有些力不从心。当时，他的同事、财政部长斯科特·贝森特将下一代芯片“泄露”给中国的责任推回给了他的部门。共和党议员们似乎也对这位官员失去了耐心，他的名字在今年早些时候出现在针对性侵犯罪犯爱泼斯坦的法律诉讼中，此外还有许多其他人也牵涉其中。
-
-《华尔街日报》周三报道，周四举行这场听证会远非例行监督那么简单。随着听证会临近，局势已演变成特朗普政府内部的一场激烈暗战，卢特尼克与其他官员相互对立，这些官员正私下里四处联络，试图削弱他在国会山的地位。
-
-接近卢特尼克的人士称，尽管卢特尼克曾多次在特朗普政府的争议和白宫西翼的地盘之争中安然脱身，但他眼下清楚政治利害格局已经改变。知情人士透露，卢特尼克将周四这场备受关注的听证会视为决定自己去留的“生死节点”，并打算奋力应战。
-
-虽然好斗的本能长期以来让卢特尼克深得特朗普的赏识，但他咄咄逼人的行事风格却让部分内阁同僚、白宫高级幕僚和数名共和党参议员与他疏远，这些参议员已厌倦了他的强势做派。现任和前政府官员说，卢特尼克不愿实施芯片出口管制，他们始终不明白他为何如此犹豫。
-
-报道称，包括对华鹰派、印第安纳州参议员吉姆·班克斯(Jim Banks)和路易斯安那州参议员约翰·肯尼迪(John Kennedy)在内的该委员会其他共和党成员，也已公开表示打算就卢特尼克处理出口管制的方式对其追问。据一位了解准备工作的人士透露，该委员会的两党议员私下一直在协调提问路线，以期联手轮番发难，重现英伟达首席执行官黄仁勋在12月听证会上遭遇的严厉拷问。
-
-据法新社报道，他曾为2024年总统竞选以及总统的得意之作——白宫宴会厅的建设——提供资金支持。预计在周四的听证会上，议员们将就卢特尼克与英伟达公司（Nvidia）之间潜在的利益冲突进行质询，特别是通过他之前经营的金融服务公司康托·菲茨杰拉德（Cantor Fitzgerald），该公司目前由他的儿子们掌管。
-
-预料到这场听证会将火药味十足且事关个人前途，卢特尼克聘请了一支外部顾问团队协助备战，其中包括特朗普政府前官员拉杰·沙阿(Raj Shah)。在布雷特·卡瓦诺(Brett Kavanaugh)获提名出任最高法院大法官的确认程序期间，沙阿曾牵头白宫为卡瓦诺公开辩护的工作，此外还曾执掌福斯公司(Fox Corp)的战略传播业务，并担任过众议院议长迈克·约翰逊(Mike Johnson)的发言人。知情人士透露，白宫法律顾问办公室也参与了准备工作。其中一名知情人士称，卢特尼克有时会对筹备过程以及来自参议员的审视表达不满。政府官员已劝告卢特尼克在听证会上保持冷静。
-
-据了解其准备工作的人士透露，卢特尼克在迈阿密出席二十国集团(G-20)峰会期间，他的团队也随行来到佛罗里达州，他利用周末在那里演练了如何应对连珠炮式的提问。
-
-法新社周三报道称，卢特尼克承认，他曾在2012年在爱泼斯坦位于加勒比海的私人岛屿上与他共进午餐，而此前他曾声称自己很久以前就与爱泼斯坦断绝了关系。
-
-今年五月，在出席美国国会委员会听证会后，一位民主党议员称霍华德·卢特尼克为“病态的骗子”。
-
-这位亿万富翁经常谈及2001年9月11日发生在康托·菲茨杰拉德公司的悲剧。该公司位于纽约世界贸易中心，658名员工遇难，其中包括他的兄弟加里和他的挚友。他本人之所以幸免于难，是因为他当时正送儿子去上幼儿园的第一天。
-
-標籤：美国、英伟达、政治、美洲
 
 
 ---
@@ -1600,7 +1578,7 @@ Aivres Systems与浪潮集团存在股权关系。在浪潮集团2023年被美�
 
 *2026-12-16 10:55｜夏榕*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 16/12/2026 - 11:55
 
@@ -1676,7 +1654,7 @@ Le président américain Donald Trump tient une conférence de presse aux côté
 
 *2026-12-15 14:43｜夏榕*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 15/12/2026 - 15:43
 
@@ -1776,7 +1754,7 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 发表时间： 15/12/2026 - 11:30
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f057b4d8-d6d9-11f0-b73f-005056bfb2b6/w:1024/p:16x9/Une-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png?w=800&ssl=1&quality=75" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f057b4d8-d6d9-11f0-b73f-005056bfb2b6/w:1024/p:16x9/Une-rangee-de-sanctions-menace-laccord-dinvestissement-UE-Chine-1-1.png?w=800&ssl=1&quality=70" alt="欧洲议会议员支持“欧洲制造”等相关规定"></div><p align="center"><em>欧洲议会议员支持“欧洲制造”等相关规定</em></p>
 
 欧洲议会议员支持“欧洲制造”等相关规定 © REUTERS - POOL
 
@@ -1860,7 +1838,7 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 *2026-12-14 12:11｜罗拉*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 14/12/2026 - 13:11
 
@@ -2130,7 +2108,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 *2026-12-12 13:41｜艾娃*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 12/12/2026 - 14:41
 
@@ -3582,7 +3560,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 *2026-12-04 12:37｜瑞迪*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 04/12/2026 - 13:37
 

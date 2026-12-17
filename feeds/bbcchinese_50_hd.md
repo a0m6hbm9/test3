@@ -108,7 +108,7 @@
 
 消息人士補充，這是回應共和黨眾議員埃莉斯·斯特凡尼克（Elise Stefanik）的提問。她問黃仁勳曾與來自多少國家的女性發生性關係。BBC已聯繫斯特凡尼克辦公室求證。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a243/live/5740e6c0-f8bb-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。"></div><p align="center"><em>聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。</em></p>
 
 據BBC了解，這個問題在現場引起強烈反應，但黃仁勳並未提供太多細節。在場有人推測，他可能不清楚委員會已掌握哪些資訊，因此回答得相當謹慎。
 
@@ -488,7 +488,7 @@ Google、TikTok與Snap均未回覆BBC的評論請求。
 
 還有不少人原本未必特別關注這個問題，但如今被要求認真思考時，也開始懷疑，在娛樂和資訊選擇近乎無限的今天，BBC究竟還有多大價值，以及自己所付的錢是否物有所值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a243/live/5740e6c0-f8bb-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。"></div><p align="center"><em>聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。</em></p>
 
 這些反對聲音相當響亮。到目前為止，除了政府官員，許多支持BBC的人士卻未有積極站出來，宣揚BBC的價值和重要性。
 
@@ -572,7 +572,7 @@ BBC在徵收和追繳現行電視牌照費方面，本來就面對不少問題�
 
 其中一些細胞想必已在她的生殖系統內定居，包括卵巢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c68%2Flive%2F891c5390-f8da-11f1-8709-8773894d26e4.jpg.webp&q=75" alt="2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。"></div><p align="center"><em>2026年12月14日，各國領導人在佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫球度假村出席G20領導人峰會期間合影。</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a243/live/5740e6c0-f8bb-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75" alt="聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。"></div><p align="center"><em>聖誕節餐桌上擺滿了各式餐點與飲品。畫面特寫顯示有人正將一盤烤馬鈴薯遞向桌子對面；桌子的另一側坐著一個孩子，背景中可見聖誕樹上閃爍著點點燈光。</em></p>
 
 親子鑑定之所以未能確認她是孩子的生母，是因為從基因鑑定的結果來看，莉迪雅其實是孩子們的姨母。
 

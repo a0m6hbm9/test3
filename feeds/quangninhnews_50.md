@@ -128,13 +128,13 @@
 
 本届赛事吸引了来自越南、新加坡、中国香港、俄罗斯、印度、中国台湾和马来西亚等7个国家和地区的11支队伍、47名选手参赛。其中，越南派出3支参赛队伍（包括巡洲代表队），其余8支队伍来自其他国家和地区。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQfNGf6DcWNkorWdo94ozzx9tVsD02VY0glJqZBvlpEH/000.jpg.avif?w=800&ssl=1&quality=75" alt="000.jpg"></div><p align="center"><em>000.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQfNGf6DcWNkorWdo94ozzx9tVsD02VY0glJqZBvlpEH/000.jpg.avif?w=800&ssl=1&quality=1" alt="000.jpg"></div><p align="center"><em>000.jpg</em></p>
 
 2026年下龙国际帆船赛新闻发布会吸引了众多新闻媒体的关注。
 
 发布会上，组委会介绍了赛事规模、竞赛规则及各项活动安排，并介绍了巡洲举办海上体育赛事所具备的自然景观、基础设施和交通条件等优势。根据赛程安排，12月16日为参赛队伍报到、训练及欢迎交流活动日。12月17日至19日为正式比赛日，各赛段比赛均于每日9时至12时举行。19日比赛结束后，将举行闭幕式和庆祝晚宴。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfpddjleNWQR8TbQhCyeL4WKr5mymcNfeK7am_sC6Cz4/6000.jpg.avif" alt="6000.jpg"></div><p align="center"><em>6000.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfpddjleNWQR8TbQhCyeL4WKr5mymcNfeK7am_sC6Cz4/6000.jpg.avif?w=800&ssl=1&quality=75" alt="6000.jpg"></div><p align="center"><em>6000.jpg</em></p>
 
 媒体代表就赛事筹备和组织工作向组委会提问。
 

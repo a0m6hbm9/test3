@@ -80,7 +80,7 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIRwkWo7HDDePdEdFzWUEo3RbIX0PV2liqicwxCg4uAwA/anh-hessen-6465.jpg.avif?w=1200&ssl=1&quality=75" alt="anh-hessen-6465.jpg"></div><p align="center"><em>anh-hessen-6465.jpg</em></p>
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZCvd-HqyL3nCFbVfIaifXe6pkIDPtIwdNS4ONiuH9iu/dc-bt.jpg.avif?w=800&ssl=1&quality=75" alt="dc-bt.jpg"></div><p align="center"><em>dc-bt.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZCvd-HqyL3nCFbVfIaifXe6pkIDPtIwdNS4ONiuH9iu/dc-bt.jpg.avif?w=1200&ssl=1&quality=75" alt="dc-bt.jpg"></div><p align="center"><em>dc-bt.jpg</em></p>
 
 越共中央委员、广宁市委书记、广宁市国会代表团团长管明强在会谈中发言。
 
@@ -134,11 +134,11 @@
 
 发布会上，组委会介绍了赛事规模、竞赛规则及各项活动安排，并介绍了巡洲举办海上体育赛事所具备的自然景观、基础设施和交通条件等优势。根据赛程安排，12月16日为参赛队伍报到、训练及欢迎交流活动日。12月17日至19日为正式比赛日，各赛段比赛均于每日9时至12时举行。19日比赛结束后，将举行闭幕式和庆祝晚宴。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfpddjleNWQR8TbQhCyeL4WKr5mymcNfeK7am_sC6Cz4/6000.jpg.avif" alt="6000.jpg"></div><p align="center"><em>6000.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfpddjleNWQR8TbQhCyeL4WKr5mymcNfeK7am_sC6Cz4/6000.jpg.avif?w=1200&ssl=1&quality=75" alt="6000.jpg"></div><p align="center"><em>6000.jpg</em></p>
 
 媒体代表就赛事筹备和组织工作向组委会提问。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXeld5DAx8egZgBJSOS8dxNqhy8eiXodaTNfr_opTx65Q/999.jpg.avif?w=800&ssl=1&quality=75" alt="999.jpg"></div><p align="center"><em>999.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXeld5DAx8egZgBJSOS8dxNqhy8eiXodaTNfr_opTx65Q/999.jpg.avif?w=1200&ssl=1&quality=75" alt="999.jpg"></div><p align="center"><em>999.jpg</em></p>
 
 12月16日清晨，各参赛队伍便开始在下龙湾进行训练，熟悉比赛水域及相关竞赛条件。
 
@@ -200,7 +200,7 @@
 
 (本报讯） 在访问德国期间，12月15日，由越共中央委员、广宁市委书记、市人民议会代表团团长管明强率领的广宁市工作代表团与法兰克福市交通运输与物流厅举行工作会谈，就都市交通网络规划、投资、管理和发展等方面交流经验。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-7DEgPIbykAWDH97DycSXy/chia-se.jpg.avif?w=800&ssl=1&quality=75" alt="chia-se.jpg"></div><p align="center"><em>chia-se.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-7DEgPIbykAWDH97DycSXy/chia-se.jpg.avif?w=1200&ssl=1&quality=75" alt="chia-se.jpg"></div><p align="center"><em>chia-se.jpg</em></p>
 
 广宁市代表团与法兰克福市交通、运输与物流厅就都市交通网络规划、投资、管理和发展等方面交流经验。
 
@@ -1138,7 +1138,7 @@ Tết Đoan Ngọ ngày nay của Việt Nam đã được truyền lại qua m�
 
 （本报讯）越南内务部近日发布决定，正式将云屯特区和冒溪坊分别评定为特级特区和特级坊。根据现行规定，这是特区和坊两类乡级行政单位的最高等级。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbs1L4h-9DaIY6iDAztGYWnpKLuHHspGD_851W7eaGyiFbLkUlqJWtnwglOm5CXwFA/picture2-11zon-1.jpg.avif?w=800&ssl=1&quality=75" alt="picture2-11zon-1.jpg"></div><p align="center"><em>picture2-11zon-1.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbs1L4h-9DaIY6iDAztGYWnpKLuHHspGD_851W7eaGyiFbLkUlqJWtnwglOm5CXwFA/picture2-11zon-1.jpg.avif?w=1200&ssl=1&quality=75" alt="picture2-11zon-1.jpg"></div><p align="center"><em>picture2-11zon-1.jpg</em></p>
 
 澳仙国际港是云屯特区水路交通和水上贸易的重要门户。
 

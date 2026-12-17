@@ -1,21 +1,3 @@
-### 立法會細則性通過明年財政預算案
-
-*2026-12-17 19:03｜澳廣視 TDM（澳門廣播電視）*
-
-立法會細則性通過《2027年財政年度預算案》法案，將繼續實施一系列惠民措施，包括現金分享計劃等。經濟財政司司長吳惠嫻稱，估算明年博彩毛收入為2,400億元，若實際收入持續疲弱而出現預算收支壓力，會啟動緊縮預算機制，在確保不影響民生福利開支下，要求各部門減少非必要開支。
-
-2027年財政年度預算案預算收入為1,436.4億澳門元，預算開支為1,429.3億元，預算結餘為7.2億元，整份財政預算以年度博彩毛收入2,400億元作為主要計算基礎。經濟財政司司長吳惠嫻表示，若博彩毛收入未如預期而出現預算收支壓力，會啟動緊縮預算機制，在確保民生福利開支不受影響的情況下，要求各部門減少及暫停非必要開支。
-
-經濟財政司司長吳惠嫻：“如果真是出現平衡不到、非常異常的情況時，如果不是法律已經明確規定一定要買的東西，不是原先已經訂立的合同一定要買的東西，我們就先不要買，其實意思是叫公共部門大家麻煩要量入為出。真的有很多東西未必完全可以控制到，譬如博彩毛收入每一個月的情況，但如果萬一有這樣的情況，我們自己內部都有機制去調節，用好每一筆的款項。”
-
-另外，立法會一般性通過修改《行政程序法典》法案。行政法務司司長黃少澤表示，法案建議引入“電子行政原則”，推進行政現代化。
-
-行政法務司司長黃少澤：“明確公共行政當局優先使用電子方式開展行政程序，並推動利害關係人透過電子方式使用公共服務。此外，如具備相關技術條件，且能確保通訊安全性，容許合議機關以視像方式舉行會議。為程式上的行為方式設立原則性的指引，訂明程式上的行為原則上須以最簡單且最能符合而達致目的的方式為之，取消部分已經不合時宜的通知方式，以及增加電子通知方式。”
-
-法案又建議縮短現行制度中已有的期間，並規定尚未明確的期間，以進一步促進程序快捷性。
-
-
----
 ### 連環賞最後一日 市民把握機會使用立減優惠
 
 *2026-12-17 16:22｜澳廣視 TDM（澳門廣播電視）*
@@ -38,19 +20,55 @@
 
 
 ---
+### 立法會細則性通過明年財政預算案
+
+*2026-12-17 19:03｜澳廣視 TDM（澳門廣播電視）*
+
+立法會細則性通過《2027年財政年度預算案》法案，將繼續實施一系列惠民措施，包括現金分享計劃等。經濟財政司司長吳惠嫻稱，估算明年博彩毛收入為2,400億元，若實際收入持續疲弱而出現預算收支壓力，會啟動緊縮預算機制，在確保不影響民生福利開支下，要求各部門減少非必要開支。
+
+2027年財政年度預算案預算收入為1,436.4億澳門元，預算開支為1,429.3億元，預算結餘為7.2億元，整份財政預算以年度博彩毛收入2,400億元作為主要計算基礎。經濟財政司司長吳惠嫻表示，若博彩毛收入未如預期而出現預算收支壓力，會啟動緊縮預算機制，在確保民生福利開支不受影響的情況下，要求各部門減少及暫停非必要開支。
+
+經濟財政司司長吳惠嫻：“如果真是出現平衡不到、非常異常的情況時，如果不是法律已經明確規定一定要買的東西，不是原先已經訂立的合同一定要買的東西，我們就先不要買，其實意思是叫公共部門大家麻煩要量入為出。真的有很多東西未必完全可以控制到，譬如博彩毛收入每一個月的情況，但如果萬一有這樣的情況，我們自己內部都有機制去調節，用好每一筆的款項。”
+
+另外，立法會一般性通過修改《行政程序法典》法案。行政法務司司長黃少澤表示，法案建議引入“電子行政原則”，推進行政現代化。
+
+行政法務司司長黃少澤：“明確公共行政當局優先使用電子方式開展行政程序，並推動利害關係人透過電子方式使用公共服務。此外，如具備相關技術條件，且能確保通訊安全性，容許合議機關以視像方式舉行會議。為程式上的行為方式設立原則性的指引，訂明程式上的行為原則上須以最簡單且最能符合而達致目的的方式為之，取消部分已經不合時宜的通知方式，以及增加電子通知方式。”
+
+法案又建議縮短現行制度中已有的期間，並規定尚未明確的期間，以進一步促進程序快捷性。
+
+
+---
+### 粵澳社保一窗通實現灣區全覆蓋 服務澳人逾5.8萬人次
+
+*2026-12-17 21:59｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a6de914810ef6ddbb86c20083a636c0d.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/39fae6c00b149163936f3fc98eafddbe.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ca51f39b894fe7b66da104f9a61218b2.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 澳門社會保障基金與廣州、珠海等 7個大灣區內地城市社保經辦機構聯合簽署 《關於建設“粵澳社保一窗通”專窗的聯合備忘錄》，連同已投入運作的中山及江門專窗，“粵澳社保一窗通”合共 24個專窗網點全面覆蓋大灣區內地城市，標誌粵澳社保服務對接更上一台階。
+
+聯合備忘錄簽署儀式週二 (15日)舉行。社保基金稱，“粵澳社保一窗通”可讓居民同時辦理廣東、澳門兩個地區的社保服務，自2023年首個專窗在橫琴建成以來，累計服務澳門居民逾 5.8萬人次，建議未來進一步將專窗服務延伸至街道及社區，並透過定期培訓提升前線人員的業務水平，為兩地居民帶來專業、可靠的辦事體驗。
+
+另外，粵港澳三地社保交流座談會同日在中山舉行，廣東省社會保險基金管理局、香港強制性公積金計劃管理局，以及澳門社保基金代表分別介紹社保最新發展，並探討社保服務跨境互通及數據互聯等議題。 (李惠珊 黃翠婷)
+
+
+---
 ### 友誼橋大馬路拓至8車道工程料明年第2季動工
 
 *2026-12-17 11:08｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F31c6a2bdea1ba48821eb1df23078e7f3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/31c6a2bdea1ba48821eb1df23078e7f3.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f0087059bf991efa07cc8b6e0327a209.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6e5d5d0bddb67b891f64337193a0e141.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6e5d5d0bddb67b891f64337193a0e141.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3a6fb3d2c31311929f0f30f9b1403a82.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3a6fb3d2c31311929f0f30f9b1403a82.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2fa47dab1986bd910029e1b826b3ff18.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2fa47dab1986bd910029e1b826b3ff18.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 鄰近馬場北大馬路灘塗整治區周邊行車及行人天橋建造工程公開開標，預計明年 (2027年)第 2季動工。公共建設局共收到 7份標書，經開標程序後，所有標書獲接納，工程造價介乎 4.68億元至 4.96億元，總施工期均為 608工作天。
 
@@ -134,9 +152,9 @@
 
 *2026-12-17 10:34｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F920a93c552c7e235c33c73204cc144c5.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/920a93c552c7e235c33c73204cc144c5.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff82d5cbf19cf83e140bce09d732642eb.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f82d5cbf19cf83e140bce09d732642eb.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 社會文化司司長柯嵐表示，澳琴國際教育(大學)城一期已投入使用，二期校區已動工，三期校區完成購地並開展設計；並繼續推進建設澳門國博文化館，預計 2029年完成第一期展館建設，將同步推進第二期整體項目建設，明年 (2027年)將為國博館開展提供商業營運策略分析及支援服務的諮詢招標。
 
@@ -150,7 +168,7 @@
 
 *2026-12-17 17:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb019fda9ccb8219852f6e7acff301a36.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b019fda9ccb8219852f6e7acff301a36.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 氣象局下調氣溫預測，預料本月 (12月) 20日回歸紀念日最低溫 8℃。
 
@@ -179,20 +197,6 @@
 王毅最後表示，習近平此行是中國特色大國外交的又一次重大實踐，為“十五五”開局之年的元首外交劃上圓滿句號。
 
 特朗普周三接受路透社訪問時表示，與習近平在雙邊晚宴時有討論貿易問題，又指兩人主要討論先進人工智能晶片和伊朗問題，也有談及英偉達行政總裁黃仁勳的婚外情爭議等，不過沒有過多討論台灣問題。
-
-
----
-### 習近平結束訪美  王毅: 中美元首外交成功收官
-
-*2026-12-17 06:35｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F86fb0b07639545125ac1f67b44ea395f.jpg&q=75"></div>
-
-(澳門電台消息) 國家主席習近平結束在美國出席 20國集團領導人峰會，當地週三 (16日) 上午離開邁阿密返回北京。
-
-中共中央政治局委員、外長王毅向隨行記者介紹今次訪問情況，提到美國總統特朗普為習近平舉行峰會期間唯一一場雙邊晚宴，體現對習近平的尊重和中美關係的重視。兩國元首在友好和務實氛圍中，就共同關心的問題深入交換意見，達成新的合作共識。雙方同意保持經貿渠道磋商，解決各自合理關切，擴大互利合作清單，包括在晶片領域開展合作。
-
-王毅稱，邁阿密會晤具有承前啟後的重要意義，實現今年(2026年)中美元首外交成功收官，為明年兩國關係發展打下良好基礎，釋放中美關係繼續保持總體穩定的積極信號，為動盪不安的世界帶來更多信心和希望。 (梁舒婷 歐婉姍)
 
 
 ---
@@ -252,24 +256,6 @@
 
 
 ---
-### 粵澳社保一窗通實現灣區全覆蓋 服務澳人逾5.8萬人次
-
-*2026-12-17 21:59｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a6de914810ef6ddbb86c20083a636c0d.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/39fae6c00b149163936f3fc98eafddbe.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ca51f39b894fe7b66da104f9a61218b2.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 澳門社會保障基金與廣州、珠海等 7個大灣區內地城市社保經辦機構聯合簽署 《關於建設“粵澳社保一窗通”專窗的聯合備忘錄》，連同已投入運作的中山及江門專窗，“粵澳社保一窗通”合共 24個專窗網點全面覆蓋大灣區內地城市，標誌粵澳社保服務對接更上一台階。
-
-聯合備忘錄簽署儀式週二 (15日)舉行。社保基金稱，“粵澳社保一窗通”可讓居民同時辦理廣東、澳門兩個地區的社保服務，自2023年首個專窗在橫琴建成以來，累計服務澳門居民逾 5.8萬人次，建議未來進一步將專窗服務延伸至街道及社區，並透過定期培訓提升前線人員的業務水平，為兩地居民帶來專業、可靠的辦事體驗。
-
-另外，粵港澳三地社保交流座談會同日在中山舉行，廣東省社會保險基金管理局、香港強制性公積金計劃管理局，以及澳門社保基金代表分別介紹社保最新發展，並探討社保服務跨境互通及數據互聯等議題。 (李惠珊 黃翠婷)
-
-
----
 ### 工聯青委辦座談學習貫徹五中全會精神
 
 *2026-12-17 21:25｜澳廣視 TDM（澳門廣播電視）*
@@ -298,7 +284,7 @@
 
 *2026-12-17 21:03｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/673af8ee476ffd462fed19ecf9510d5d.jpg?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/673af8ee476ffd462fed19ecf9510d5d.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 醫務委員會舉行全體會議，由醫委會副主席黎啟盛主持。
 
@@ -312,7 +298,7 @@
 
 *2026-12-17 20:47｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1b29b6fefb235c6ec885183271d39a34.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b9e62030f99ce4d1af9660f247605e44.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 湖南張家界法院宣判，利用 AI造謠“張家界大峽谷玻璃橋坍塌”案件，被告人犯編造、故意傳播虛假信息罪，被依法判處有期徒刑 8個月。
 
@@ -476,13 +462,13 @@
 
 *2026-12-17 19:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd0719f05f045b154c76c2414e4ae2531.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d0719f05f045b154c76c2414e4ae2531.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff98fa7fe2f2409fb1b1ee1c826936b59.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f98fa7fe2f2409fb1b1ee1c826936b59.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdde67c02cf71aaf942dc6ce90e1dae3e.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dde67c02cf71aaf942dc6ce90e1dae3e.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9598a77a43370e5ccc61e17819689737.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9598a77a43370e5ccc61e17819689737.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 東北大馬路空中走廊主橋鋼結構已全線完成，正裝修橋面。特區政府藉空中走廊建設契機，將同步整改現時東北大馬路周邊地下使用已久的排水管網及重鋪路面，以優化區內排水系統佈局，減少道路井蓋，進一步優化行車環境。
 
@@ -586,9 +572,9 @@ eClass系統日前遭受惡意攻擊的事件，教育及青年發展局已與�
 
 *2026-12-17 18:59｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F56e071c6db367876a530ffc55e69eb8f.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/56e071c6db367876a530ffc55e69eb8f.jpeg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd53c978fbc986768bce8858a07458cc7.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d53c978fbc986768bce8858a07458cc7.jpeg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 立法會全體會議一般性通過修改《行政程序法典》法案。法案建議引入電子行政原則，明確行政當局優先使用電子方式開展行政程序；容許合議機關以視像方式舉行會議；簡化行政程序，包括取消部分不合時宜的通知方式，增加電子通知方式等。
 
@@ -602,7 +588,7 @@ eClass系統日前遭受惡意攻擊的事件，教育及青年發展局已與�
 
 *2026-12-17 18:56｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe0c98dc591b87fdff1e5f15ae368b655.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e0c98dc591b87fdff1e5f15ae368b655.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 菲律賓參議院彈劾法庭通過對副總統莎拉的彈劾，根據憲法，莎拉被免職，且不得繼續擔任公職，將影響她參加 2028年菲律賓總統選舉。
 
@@ -616,9 +602,9 @@ eClass系統日前遭受惡意攻擊的事件，教育及青年發展局已與�
 
 *2026-12-17 18:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4ecbc02db8d22a4bd6b13e2d02bbf70a.jpg&q=40"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4ecbc02db8d22a4bd6b13e2d02bbf70a.jpg?w=800&ssl=1&quality=55"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F87eba22c72583c0f043c92f63bfe4204.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/87eba22c72583c0f043c92f63bfe4204.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) “休”遊巴士將於聖誕節假期(12 月 24 日及 25 日)及明年元旦日( 2027年1 月 1 日)增加營運服務，應對聖誕及元旦假期訪澳客流上升。政府綜合評估“休”遊巴士整體運作暢順，引流達預期成效，明年1 月 4 日起由階段性措施轉為逢週末常態化營運，延續以免費接駁方式，串聯主要旅遊熱點與不同特色社區。
 
@@ -632,19 +618,19 @@ eClass系統日前遭受惡意攻擊的事件，教育及青年發展局已與�
 
 *2026-12-17 18:17｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F53214d35585dd0179aec458594dbcb30.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/53214d35585dd0179aec458594dbcb30.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F20fa299619304f940bca85c698c98f6c.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/20fa299619304f940bca85c698c98f6c.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc4459be3075d40730b8839e364373d59.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c4459be3075d40730b8839e364373d59.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F85111ae9fdcb33222f4ec4c1f580a841.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/85111ae9fdcb33222f4ec4c1f580a841.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F14a329734a45d6bc33c8c4419572af2c.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/14a329734a45d6bc33c8c4419572af2c.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8c50be0b8f1a7cd9fb2e742680aafce0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8c50be0b8f1a7cd9fb2e742680aafce0.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdf78b9baca325e506d93033065eeb1fb.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/df78b9baca325e506d93033065eeb1fb.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 勞工事務局主辦的人工智慧生成內容 (AIGC)短片創作大賽頒獎，共頒發 14個獎項。勞工局局長陳元童致辭時期望透過大賽讓澳門青年在實踐中掌握AIGC創作的工具，協助日後投身在數字文創和相關產業累積經驗。
 
@@ -658,7 +644,7 @@ eClass系統日前遭受惡意攻擊的事件，教育及青年發展局已與�
 
 *2026-12-17 17:58｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa5b5eeb783377dcfb56f4cbba775139f.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a5b5eeb783377dcfb56f4cbba775139f.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 2間學校和 1間托兒所共 14人集體感染流感樣疾病，其中 10人甲型流感病毒陽性。
 
@@ -670,7 +656,7 @@ eClass系統日前遭受惡意攻擊的事件，教育及青年發展局已與�
 
 *2026-12-17 17:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0ea62935c4523517f700227cd1e3991b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0ea62935c4523517f700227cd1e3991b.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 校園綜合管理與電子學習平台“eClass”遭受惡意網絡攻擊。教育及青年發展局表示，已責成服務供應商採取相應措施，將倘有的影響減至最低，確保系統在安全情況下盡快恢復運作，根據服務供應商回覆，今次事件涉及本澳有1所規模較小的學校，約數十名學生的資料有機會涉及風險。
 
@@ -682,7 +668,7 @@ eClass系統日前遭受惡意攻擊的事件，教育及青年發展局已與�
 
 *2026-12-17 17:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F645c26b188f906ad35c81e48e0bb3843.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/645c26b188f906ad35c81e48e0bb3843.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 中央氣象台預報，今日晚間至週六 (17日至19日) 日間，黃河以南地區還將有 1次雨雪冰凍天氣，最強降雪時段為明日(18日)晚間至週六。中央氣象台已發布低溫藍色預警。
 
@@ -754,14 +740,34 @@ eClass系統日前遭受惡意攻擊的事件，教育及青年發展局已與�
 
 *2026-12-17 17:29｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6fe872d95c7fc9657b10971675a454e5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6fe872d95c7fc9657b10971675a454e5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/256ace2af153acc8aff0486bccb63e10.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F256ace2af153acc8aff0486bccb63e10.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/afb811c0f76ebbad18c865fde3089df5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fafb811c0f76ebbad18c865fde3089df5.jpg&q=75"></div>
 
 (澳門電台消息) 橫琴加入中珠澳旅遊區域合作聯盟，組成“中珠澳琴旅遊區域合作聯盟”，共同推動四地聯線旅遊推廣。
 
 中山、珠海、澳門三地旅遊部門於2006年成立中珠澳旅遊區域合作聯盟，四地旅遊部門本月 (12月) 1日舉行工作會議，正式通過橫琴粵澳深度合作區正式加入聯盟。輪值主席單位、澳門特區政府旅遊局總結工作情況，並舉行聯盟旗織煥新及交接儀式，並確定橫琴深合區產業發展局擔任明年度輪值單位，同時商討明年(2027年)工作計劃。
 
 另外，澳門旅遊局昨日應邀參加珠琴聯席會議，聯合發佈 4條“珠琴澳一程多站”精品旅遊路線，進一步加強聯線旅遊推廣，提升區域旅遊競爭力。(李芬艷 葉永貞)
+
+
+---
+### 立法會細則性通過2027年財政預算案
+
+*2026-12-17 17:28｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4c8f5413c9b63b3f995a349e4748d93a.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F95c87645a9a8a2f504b6b4855a0dfdae.jpeg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F33ca2469722f45030de0341c2881e49a.jpeg&q=75"></div>
+
+(澳門電台消息) 立法會全體會議細則性表決通過 2027年財政年度預算案，明年 1月 1日起生效。特區政府明年繼續實施一系列惠民措施，包括延續現金分享計劃、醫療補貼計劃、非強制性央積金的盈餘特別分配及各項津助，預計涉及 268.7億元。
+
+特區政府估算明年( 2027年)博彩毛收入 2,400億元，作為編製預算案的主要計算基礎。列席的經濟財政司司長吳惠嫻強調，有關估算基於綜合考慮國際旅客走勢、盛事經濟效應、區域協同發展及相關扶持政策等因素而審慎評定，倘未來實際收入持續疲弱而出現預算收支壓力，政府會啟動緊縮預算機制，在確保民生福利開支不受影響的情況下，要求各部門減少及暫停非必要開支。
+
+2027年財政年度預算案的預算收入 1,436.4億元，預算開支 1,429.3億元，預算結餘為7.2億元，包括中央預算結餘6.1億元，以及自治部門及機構預算結餘1.1億元。明年向逾 1,500個座位場地的表演活動恢復徵收表演印花稅，有關稅收預計約有 1.14億元。
+
+另外，明年將延續多項稅務優惠，分別是減免及退還職業稅、扣減市區房屋稅及所得補充稅，向符合法定條件的企業財資中心及投資基金管理公司提供稅務優惠等，預計涉及 54億元。(李惠珊 黃翠婷)

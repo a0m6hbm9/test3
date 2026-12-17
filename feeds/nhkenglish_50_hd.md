@@ -1,478 +1,10 @@
-### 5 former, active SDF members arrested over officer's death
-
-*2026-12-17 22:17*
-
-A former member of Japan's Self-Defense Forces and four active members have been arrested on suspicion of assaulting and injuring an officer who died after taking part in what was described as "private training."
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92795_E0000283623_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-The 25-year-old second lieutenant, who was based at the Ground Self-Defense Force's Camp Hirosaki, died after the training that took place in the mountains of Matsumoto City in Nagano Prefecture, central Japan, in September.
-
-The session was organized by a company executive who once served in the SDF. Four active members took part as "instructors," and two, including the dead officer, were "trainees."
-
-Police launched an investigation after multiple injuries believed to be caused by a bamboo sword and whipping were found on the officer's body.
-
-The organizer and instructors were arrested on suspicion of injury, resulting from assault. They are alleged to have repeatedly whipped the officer and hit him with a bamboo sword, and pressed a stun gun against his body, between September 19 and 22.
-
-The arrested are Abe Ryo, 35, a company executive in Amagasaki City, Hyogo Prefecture, and four SDF members: Otani Rikuto, 34, and Arai Hiroshi, 34, both of Matsumoto City, Okuda Tatsuhiko, 29, of Gotemba City, Shizuoka Prefecture, and Tanaka Seito, 28, of Izumi City, Osaka Prefecture.
-
-The police have not revealed whether the suspects have admitted to the charges.
-
-In voluntary questioning before their arrest, the SDF members reportedly explained that the "private training" was aimed at enhancing mental strength.
-
-Defense Minister Koizumi Shinjiro said in the Diet on Thursday that he takes the arrests seriously, will cooperate fully with the investigation and respond strictly based on the facts that come to light.
-
-Koizumi said SDF personnel having to take part in outside activities against their will, and precious lives being lost as a result, must never happen again.
-
-He vowed to find out through his ministry's special inspection whether there were any problems with the SDF as an organization, and take necessary measures to prevent a recurrence.
-
-He added that he undoubtedly bears responsibility for what happened in the SDF and the Defense Ministry, and he does not intend to avoid it.
-
-The family of the deceased Ground Self-Defense Force second lieutenant issued a comment on Thursday.
-
-"Today, five perpetrators were arrested. What we want clarified more than anything else is why our son died. We want to know the reason. Our son had a great number of terrible wounds on his body. He looked completely different from his usual self. How were the wounds made and why did he have to die? We believe our son was killed. We want the perpetrators to properly take responsibility for our son's death. We hope the Nagano Prefectural Police and other investigative authorities will get to the bottom of his death."
-
-A senior officer of the Self-Defense Forces said that there is nothing but anger as a SDF member died after taking part in what was described as "private training."
-
-The officer made the remarks after one former member and four active members of the SDF were arrested on Thursday on suspicion of assaulting and injuring the 25-year-old male second lieutenant of the Ground Self-Defense Force.
-
-The senior officer said it was an extremely malicious act for a crime to be committed during an activity described as private training outside the official scope of the SDF, and urged police to uncover what really happened. The officer also said that the defense ministry needs to discuss what to do in its initial response.
-
-Another senior SDF officer said that it is necessary to review whether accurate information was properly shared within the ministry as the police investigation proceeds. The person said that it is a brutal incident that needs to be thoroughly investigated.
-
-Another senior officer said it is utterly unthinkable that active SDF personnel were involved in the incident.
-
-The officer suspected the defense ministry might have had a misconception that the ministry did not know, as it was not the SDF's official activity.
-
-The officer said the ministry lacked crisis management awareness and urged a thorough review.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Japan GSDF head says he takes arrests seriously
-
-*2026-12-17 21:12*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93346_E0000287525_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-Ground Self-Defense Force Chief of Staff Arai Masayoshi says he takes extremely seriously the arrests of four active Self-Defense Force members on suspicion of causing injury.
-
-Arai said on Thursday that he carries deeply in his heart the loss of the life of a precious member of the GSDF and the earnest feelings of the bereaved family.
-
-He also said he takes seriously the facts and issues that have come to light. Arai added that he himself will take the lead in preparing the necessary measures to secure the safety of SDF personnel and prevent a recurrence.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Japan sees record number of foreign visitors for November
-
-*2026-12-17 21:17*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93356_E0000287565_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-The number of foreign visitors to Japan hit a record high for the month of November, as the autumn foliage helped to push up tourism demand.
-
-The Japan National Tourism Organization released preliminary data on Wednesday.
-
-They show more than 3.62 million people entered the country last month.
-
-That is up 3 percent from a year earlier, and the second straight month of year-on-year increase.
-
-Travelers from South Korea topped the list with nearly 970,000, up 17.4 percent.
-
-Taiwan came in second with more than 600,000. This is a rise of almost 11 percent.
-
-The figure for Hong Kong exceeded 218,000, climbing 5 percent.
-
-In contrast, inbound traffic from mainland China was about 340,000, a drop of just under 40 percent.
-
-Arrivals from the mainland have declined for 12 consecutive months in the wake of worsening relations between Tokyo and Beijing.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Trump reportedly discussed AI and chips with China's Xi
-
-*2026-12-17 22:15*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93309_E0000286636_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-Reuters news agency has reported that US President Donald Trump says he discussed artificial intelligence safeguards with Chinese President Xi Jinping over dinner on Tuesday.
-
-The news agency also quoted Trump as expressing a willingness to cooperate with China on less advanced chips.
-
-Trump and Xi met in the US state of Florida after the meeting of leaders of the G20 major economies. It was their fourth summit this year.
-
-The US president spoke to Reuters in a phone interview on Wednesday about his meeting with Xi.
-
-According to the news agency, Trump said that he discussed AI guardrails with Xi and that the Chinese leader is "inclined to do something" on them. Trump also said that if Xi does so, then he would also like to.
-
-China's foreign ministry said the countries agreed to advance cooperation on semiconductors and realize mutual benefits.
-
-Regarding that, Trump said the US is willing to cooperate with China on "non-elite" chips.
-
-On other issues, Trump said China does not like Iran having a nuclear weapon.
-
-Trump also said they did not discuss Taiwan very much. He said they did discuss North Korea.
-
-It remains unclear whether a trade truce between the two countries that is set to expire on January 10 will be extended.
-
-Trump mentioned that trade was discussed but did not provide details.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Financial assets of individuals in Japan hit record high
-
-*2026-12-17 18:04*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93255_E0000284994_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-Bank of Japan data released on Thursday shows financial assets held by individuals in Japan hit a record high last quarter due to growth in their investment holdings.
-
-The BOJ conducts a quarterly survey covering individual assets including cash savings, securities and insurance.
-
-Total assets as of the end of September came to 2,522.19 trillion yen, or about 15.5 trillion dollars. That was up 8.8 percent from a year earlier.
-
-Equity holdings jumped 37.4 percent. Investment trusts rose 26.5 percent.
-
-Holdings of stocks and investment trusts have risen as more people make use of the government's tax-free investment program known as NISA.
-
-Higher interest rates also helped expand holdings of government and corporate bonds.
-
-Cash and deposits totaled about 1,122 trillion yen, accounting for just under 45 percent of individual assets and the lowest ratio on record.
-
-Liabilities also hit a new high, rising 4.1 percent to about 420 trillion yen. That was partly due to bigger mortgage loans as housing prices soar.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### UK govt. plans to charge every household to fund BBC
-
-*2026-12-17 13:25*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92802_E0000284627_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-The British government announced a new plan on Wednesday for funding public broadcaster, the BBC. It will scrap the current license fee model and replace it with a levy on every household in the country.
-
-Prime Minister Andy Burnham said: "At the moment, 95 percent of people are using BBC services, 80 percent paying the license fee. Obviously, that gives us a problem with the sustainability of the BBC."
-
-Burnham added that it would be dangerous to allow the BBC to fall into decline in an era of misinformation. The BBC has seen license fee revenue decline amid the growing popularity of subscription streaming services.
-
-Some opposition lawmakers are against a mandatory payment by all households, calling it a new tax.
-
-Currently, households are charged 180 pounds, or about 230 dollars, a year to watch or record live TV on any channel, but the government wants all households to pay a lower levy of 150 pounds, or a little over 190 dollars, starting in 2028.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### BOJ starting meeting to decide policy rate
-
-*2026-12-17 11:51*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92801_E0000283907_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-Bank of Japan officials are gathering on Thursday to decide their next policy move.
-
-Expectations have been for the BOJ to raise its key interest rate from about 1.25 percent to around 1.5 percent.
-
-The policymakers are set to announce their decision when the two-day meeting ends on Friday.
-
-This will come after they determined in the last meeting in October that the underlying inflation has reached the central bank's 2 percent target. They said they will focus on keeping price moves stable.
-
-The board members are increasingly concerned that a weaker yen as well as rising food and oil prices is adding to inflationary pressure.
-
-A widely watched measure of what businesses pay each other for goods soared 7.7 percent from a year earlier in November.
-
-If the BOJ decides on a rate increase, it would be a third hike in a single year. That's something that hasn't happened since 1989.
-
-The central bank raised the rate at its meetings in June and September.
-
-At this week's meeting, the policymakers are also expected to discuss how another hike could impact the economy. This comes amid concern that personal spending is weakening due to rising prices.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Olympic figure skaters Miura, Kihara announce marriage
-
-*2026-12-16 20:37*
-
-Miura Riku and Kihara Ryuichi, Japan's first Olympic gold medalists in pairs figure skating, have announced their marriage.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92343_E0000280242_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-The couple, known as "Riku-Ryu," updated their social media accounts on Wednesday.
-
-They said they had officially registered their marriage and shared photos of rings on their left ring fingers.
-
-Miura, who is 24, and 34-year-old Kihara teamed up in 2019. They won two world championships thanks to their precision in executing difficult moves such as lifts and their highly synchronized skating.
-
-At the Milano Cortina 2026 Olympic Winter Games in February, Riku-Ryu placed fifth in the short program. But they delivered a stunning performance in the free skate, setting a world record and staging a dramatic comeback to win the gold medal.
-
-The two retired from competitive skating after the Olympics and announced their engagement in August.
-
-They are currently involved in activities such as producing ice shows to promote pairs figure skating.
-
-In their social media posts, they said they will continue to dedicate themselves to promoting pairs skating as professional skaters, while remaining grateful to everyone who cheers them on and supports them.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Japanese PM Takaichi finishes G20 visit to US
-
-*2026-12-16 15:27*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92347_E0000280293_L.jpg&q=75"></div>
-
-Japanese Prime Minister Takaichi Sanae has wrapped up her visit to the US for the Group of 20 summit, revealing to reporters on Tuesday several diplomatic developments stemming from the two-day forum.
-
-Takaichi said she met with US President Donald Trump before he sat down for a one-on-one with China's Xi Jinping.
-
-A Japanese government spokesperson said their meeting "reaffirmed the unwavering Japan-US alliance."
-
-Takaichi says she told Trump about the case of a Japanese national who was detained in the Russian region of Sakhalin, in the country's far east.
-
-The prime minister said she spoke with Russian President Vladimir Putin last month about the man, a Hokkaido Shimbun Press reporter who was detained in October.
-
-"I raised the issue of the protection of Japanese nationals to President Putin. I laid out Japan's position in full, and requested the detainee's early release," Takaichi said.
-
-She added: "Today, I asked President Trump for his cooperation on this matter. He responded positively and assured me he would help."
-
-Takaichi also told Trump the Japanese government will in the coming days release its new National Security Strategy, which could have implications for the US.
-
-She then commented on Japan's relationship with China, telling reporters she expressed her condolences to President Xi for the deadly earthquake that struck Gansu Province on Monday.
-
-The two leaders spoke for about a minute and a half through interpreters on Tuesday.
-
-She said: "I asked about the latest developments in their disaster response and offered Japan's assistance if needed. President Xi thanked me for my message of sympathy and filled me in on their response efforts."
-
-Japan and China have built up their ties over many years, she added, saying she hopes to maintain that mutually beneficial relationship.
-
-Takaichi said Tokyo wants to continue dialogue with Beijing in an effort to protect the interests of both countries.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Korean Air completes merger with Asiana Airlines
-
-*2026-12-17 07:07*
-
-South Korea's Asiana Airlines has ceased operations after 38 years following its merger with Korean Air. The combined carrier began operations on Thursday.
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92778_E0000283944_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-Korean Air announced plans to acquire the struggling airline, South Korea's second largest, in 2020. It has since worked to integrate flight operations and obtain approval from the relevant regulatory authorities.
-
-South Korean media say the two airlines' combined annual revenue amounts to 23 trillion won, or roughly 17 billion dollars, making the merged company one of the world's largest airlines.
-
-Korean Air says it will boost international competitiveness by making more efficient use of its fleet.
-
-One of Asiana's final flights, from Tokyo's Haneda Airport, arrived at Gimpo International Airport in Seoul on Wednesday night.
-
-Crowds greeted the crew members at the arrival gate, where labor union members presented them with bouquets.
-
-A Japanese woman living in South Korea who was on the flight said she was sad to see the airline go. She said she had always flown with Asiana because of its friendly crew and wanted to express her gratitude.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Foreigners boosting population in Japanese municipalities
-
-*2026-12-15 21:51*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92145_E0000279226_L.jpg&q=75"></div>
-
-NHK has learned that about half of the municipalities in Japan whose population grew from last year saw an increase in the number of foreign residents, while the number of Japanese residents declined.
-
-NHK compared and analyzed population changes from 2025 to 2026 in some 1,700 municipalities nationwide, including Tokyo's 23 wards, based on data from the Basic Resident Register as of January 1. The register is compiled every year by the internal affairs ministry.
-
-The total population grew in 186 municipalities. In about half of them, or 92 municipalities, Japanese residents decreased but foreign residents increased, resulting in overall growth.
-
-The trend is most conspicuous in Tokyo, where 14 municipalities, including Edogawa, Katsushika, Nakano and Shinjuku wards, are among the 92. Osaka City and Nagoya City exhibited similar trends.
-
-Korekawa Yu of the National Institute of Population and Social Security Research points to the positive aspects, such as foreigners supporting community life and economic activities. He says some foreigners are actively contributing to society by joining fire brigades or working as volunteers.
-
-Korekawa adds that whenever there are more new residents, be they foreign or Japanese, problems will arise.
-
-He says the government should support municipalities in order to promote their coexistence.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### China: Xi, Trump discuss Taiwan, Japan, Korean Peninsula
-
-*2026-12-16 19:29*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92667_E0000282339_L.jpg&q=75"></div>
-
-US President Donald Trump and Chinese President Xi Jinping have held their fourth bilateral summit meeting this year. China's Foreign Ministry says the two leaders exchanged views on issues related to Taiwan as well as the situations involving Japan and the Korean Peninsula.
-
-The summit took place on Tuesday in the southern US state of Florida, where the Group of 20 summit was held.
-
-China's Foreign Ministry says the two leaders had an in-depth exchange of views and reached important common understanding on bilateral relations and issues of shared interest.
-
-According to the ministry, Xi said during the bilateral summit that 2026 was a historic and landmark year for the relations between China and the US.
-
-He also said the two sides should stay firmly committed to the vision of a constructive relationship of strategic stability, and respect each other's core interests and major concerns.
-
-The ministry says Trump responded by saying he will maintain close exchanges with Xi and promote the continuous development of the bilateral relationship of strategic stability.
-
-The ministry also says Xi elaborated on Beijing's position on the Taiwan question. According to the ministry, Trump said that the US policy on Taiwan has not changed and Washington does not support the views and actions of the leader of the Taiwan region.
-
-Xi and Trump also discussed situations involving Japan and the Korean Peninsula, according to the ministry.
-
-The meeting came as the issue of export restrictions to China of Nvidia's advanced semiconductors is drawing attention. The Chinese Foreign Ministry says Trump stated that the US is willing to export more semiconductors to China, and the leaders agreed to work together on chips to the benefit of both sides.
-
-Meanwhile, it has not been revealed what the leaders discussed regarding possible guardrails on the development of artificial intelligence and the extension of a trade truce between the two countries, which is set to expire on January 10.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### NYT: Nvidia CEO admitted to more relationships
-
-*2026-12-16 19:24*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92675_E0000282666_L.jpg&q=75"></div>
-
-The New York Times is reporting that Nvidia CEO Jensen Huang has admitted to intimate relationships with more foreign women than he previously acknowledged.
-
-The report says lawmakers are examining whether the remarks contradict his earlier congressional testimony.
-
-The revelation came on Tuesday that Huang confessed to the relationships during a closed-door hearing last week with the House Intelligence Committee.
-
-He reportedly acknowledged relationships with a woman in Taiwan and at least one other foreign woman.
-
-Under earlier questioning at another House committee, Huang denied having any intimate relationships with foreign nationals since 2023 other than Alice Huang. She is suspected of having ties with Chinese intelligence.
-
-The Times says a spokesperson for the Nvidia CEO argues his testimony was consistent.
-
-But it cites the view of a law professor that Jensen Huang could face charges of perjury.
-
-He resigned as CEO last month over the scandal. But he was reinstated less than two weeks later.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### A 'white Christmas' in Bangkok
-
-*2026-12-17 21:09*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93345_E0000287421_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-In tropical Bangkok, a white Christmas is usually a far-off fantasy. But at one spot in the capital, locals are getting a flurry of festive cheer.
-
-The shopping complex draws large crowds every day with its lavish Christmas decorations. The biggest reaction comes when snow-like foam starts to fall from overhead, giving visitors a small taste of winter even as the temperature hovers around 30 degrees Celsius.
-
-The centerpiece of the display is a 40-meter Christmas tree, fitted with more than 100,000 lights.
-
-Most of Thailand's population is Buddhist. Even so, in December, city malls and resorts go all out with elaborate Christmas trees and colorful lights. It's also a time for people to look ahead to the new year.
-
-A 5-year-old boy visiting with his grandmother described the experience as really fun.
-
-And a young girl said: "My wish is that next year, I can go back to my hometown more often and spend more time with family."
-
-The display will stay up until January 3.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### India, EU sign 'mother of all deals' on trade
-
-*2026-12-17 21:06*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93344_E0000287236_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-India and the European Union have signed a free trade agreement that's been called "the mother of all deals." The pact will create a trade zone of about 2 billion people -- roughly a quarter of the world's population.
-
-Indian Prime Minister Narendra Modi met with EU leaders in Brussels on Wednesday to ink the deal, which is the culmination of nearly 20 years of talks.
-
-Modi said history would remember that at a time when new barriers are going up across the world, India and the EU are building new bridges. He called the agreement the beginning of a new golden chapter in relations.
-
-European Commission President Ursula von der Leyen also hailed the significance of cooperation between the sides in an era of growing global uncertainty and tensions.
-
-She said: "This is the mother of all deals ... In times like these, partners need to stand together, and that's why the momentum of our new cooperations matters so much."
-
-The pact will liberalize trade for over 96 percent of EU exports to India. It will slash tariffs on European vehicles from 110 percent to 10 percent for up to 250,000 units, and cut levies on wine from 150 percent to as low as 20 percent.
-
-Going the other way, the agreement will cover 99 percent of Indian exports to the EU.
-
-The EU and India already trade over 190 billion dollars worth of goods and services annually. The agreement is expected to deliver a strong boost to both economies.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Philippine VP Sara Duterte convicted in impeachment trial
-
-*2026-12-17 20:56*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93342_E0000286928_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-The Philippine Senate sitting as an impeachment court has voted to convict Vice President Sara Duterte, the eldest daughter of former president Rodrigo Duterte. The guilty verdict ends a months-long trial over allegations of unexplained wealth, among other charges.
-
-Of the 20 senators present, 15 voted in favor of a conviction on Thursday. That number satisfied the two-thirds majority required to convict Duterte and remove her from office.
-
-The impeachment trial got underway in July, with Duterte facing a range of charges, including amassing unexplained wealth and failing to report assets as required by law.
-
-Prosecutors argued the vice president and her husband have more than 12 million dollars in assets that are either undeclared or of unexplained origin.
-
-Duterte's defense team countered that the figure is based on speculation and lacks supporting evidence.
-
-Protesters in the Philippines celebrated the news of the guilty verdict.
-
-Duterte's lawyer has reportedly said that she respects the court's decision, which has derailed her plans to run in the presidential election scheduled for 2028.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
-### Kim Jong Un orders increased production at munitions plant
-
-*2026-12-17 16:00*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93073_E0000284880_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-North Korean media has reported that leader Kim Jong Un inspected a munitions factory on Wednesday and ordered increased production.
-
-The country's ruling Workers' Party newspaper Rodong Sinmun covered the visit in its Thursday edition.
-
-Photos in the report show Kim inspecting the production process of what appear to be missiles.
-
-The newspaper said Kim praised the factory for its contribution to reinforcing the country's armed forces through the implementation of a plan for producing a major weapon system.
-
-It said Kim also ordered the factory to expand production while ensuring quality.
-
-A South Korean expert says the move likely indicates the weapons have completed the research and experimental stage and have entered the process of mass production for actual combat deployment and exports.
-
-The expert also expressed the view that Kim is likely planning long-term military cooperation with Russia, which continues with its invasion of Ukraine.
-
-Meanwhile, South Korea's military reported that North Korea launched projectiles on Wednesday, including close-range ballistic missiles, from the northwest of the country towards the Yellow Sea, west of the Korean Peninsula. But North Korean media have so far not reported on the launch.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
 ### Reviving Thailand's traditional rice wine 'sato'
 
 *2026-12-16 19:14｜NHK (Japan Broadcasting Corporation)*
 
 Thailand, a major rice-producing country, has a long tradition of making a fermented rice wine known as sato. Once part of everyday rural life, sato nearly disappeared due to tighter regulations. Recent reforms have helped a new generation of brewers revive the centuries-old drink, reintroducing it to the country and bringing it around the world.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92153_E0000280722_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000280722_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 In one of Bangkok's trendiest neighborhoods, the Michelin-listed restaurant Electric Sheep is introducing diners to the fermented sticky rice wine that was once rare on urban menus. Some customers come specifically to try sato. Others, who are unaware of it, give it a try. One remarked, "It's a locally made drink that I am really not familiar with, but it tasted very delicious."
 
@@ -508,7 +40,7 @@ Mitsui Shoko NHK World Correspondent
 
 Sudan faces one of the worst humanitarian crises in modern times. Fighting has displaced millions of people, but they now suffer from a severe lack of international aid. The president of Doctors Without Borders Japan recently spoke to NHK World about the "unimaginable" conditions at three refugee camps she visited in Chad.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de91593_E0000276461_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91593_E0000276461_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The armed conflict erupted in April 2023 between Sudan's military and the paramilitary Rapid Support Forces. The United Nations Refugee Agency says more than 11 million people have since fled their homes. The figure includes four million who escaped across the border.
 
@@ -534,7 +66,7 @@ Takemura Tomomasa NHK World Correspondent
 
 A new tech trend is capturing the imagination of young people, especially women. It involves making one-of-a-kind miniature computers customized to their creator’s tastes and needs.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261210de89526_E0000273654_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000273654_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 A crowd of young women gathered in Manhattan, New York. They are focused on wiring up electronic components like microcontrollers, display screens and circuit boards.
 
@@ -582,7 +114,7 @@ Miyuki Omori NHK World Producer
 
 A growing number of overseas social media accounts have been posting content that appears to be from Japanese users. Many are believed to be AI-generated with the aim of generating revenue, and some contain anti-foreigner narratives.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261202de84791_E0000232974_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261202de84791_E0000232974_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 A post on X from someone claiming to be a Japanese taxi driver relating their experience with a foreign passenger went viral in November. It said the passenger complained about payment, leading to a dispute, and was viewed nearly two million times.
 
@@ -604,39 +136,13 @@ Taira says posts about foreigners may spread more easily because many are design
 
 
 ---
-### Four US states sue AI firms over safety risks
-
-*2026-12-17 16:48*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de93117_E0000284926_L.jpg?w=1200&ssl=1&quality=75"></div>
-
-Four US states have filed a lawsuit calling for greater AI safety. They're seeking to block companies from developing and releasing high-risk AI models until controls can be put in place.
-
-Rhode Island, Kentucky, New Mexico and New Hampshire made the filing on Wednesday.
-
-The defendants include US firms OpenAI and Anthropic as well as China's DeepSeek.
-
-The four states allege the companies are racing "to develop increasingly powerful AI without ensuring the AI models are safe and subject to human control."
-
-They are calling for a system of independent third-party monitoring to verify the safety of AI models.
-
-The suit targets high-risk AI models that can seriously damage critical infrastructure or carry out cyberattacks.
-
-The states say they do not seek to restrain development of AI that does not pose a high risk.
-
-They also want the firms to devote at least 10 percent of their computing power to researching control procedures.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
 ### From battlefield to summit: Ukrainian soldiers heal wounds
 
 *2026-12-11 20:26｜NHK (Japan Broadcasting Corporation)*
 
 For some injured Ukrainian soldiers, leaving the battlefield means their struggles have just begun. Physical and psychological wounds from combat can be debilitating. But an effort to heal them is underway that gives these fighters a new mission: reaching the peak of Africa's highest mountain. The documentary "Second Wind" follows wounded warriors as they attempt to scale Mount Kilimanjaro. Their journey is part of a movement to help veterans rebuild their lives through the challenge and community of sport.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261210de89817_E0000265811_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89817_E0000265811_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The documentary records five Ukrainian soldiers injured in the war as they climb Kilimanjaro, which reaches 5,895 meters above sea level. It's an arduous ascent even for experienced climbers in peak shape. Among the participants taking on the challenge are one soldier who was severely wounded in combat and four others with prosthetic legs.
 
@@ -680,7 +186,7 @@ Miyamoto Rikuya NHK World Correspondent
 
 "Shodo," the art of writing characters with a brush and ink is deeply linked to life in Japan. You can find it everywhere. People still use Shodo in letters and many, including kids at school, create the first calligraphy of the new year with it, called Kakizome. Earlier this month, UNESCO decided to add Shodo to its Representative List of the Intangible Cultural Heritage of Humanity. One Tokyo teacher was instrumental in helping the traditional art form grab UNESCO's attention.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261209de88766_E0000257444_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261209de88766_E0000257444_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Koike Kasumi has been teaching Shodo for 40 years. About 80 students, mostly neighborhood kids, currently attend Koike's class after school or on weekends. They come to learn the basic brushstrokes, appreciation for the tools, and to strive until practice makes perfect. It all happens in a classroom that's filled with the aroma of sumi, the Japanese word for the ink used in Shodo. A video featuring Koike's students promotes Shodo's values and how the art form is passed through generations. It was included in the application to UNESCO and made an impact on the nominations committee.
 
@@ -708,7 +214,7 @@ Tashiro Kyoko Anchor NHK World
 
 The vacant desks are a telltale sign. So are the morning rollcalls punctuated by silence. About 4 percent of children at elementary and junior high school age in Japan are absentees. The reasons they don't attend are often highly complex, but support is growing for these young stayaways and their parents.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261208de88187_E0000252982_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261208de88187_E0000252982_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 "I think kids who are absent from school don't really like adults who act too much like grown-ups," says a 15-year-old boy in Tokyo who stopped attending school five years ago. He has struggled with sleep, and relies on medication to prevent him from waking up. But he has since returned to class, and even chosen a high school for next year.
 
@@ -740,7 +246,7 @@ Katsumata Chieko NHK World Correspondent
 
 Imagine witnessing a nuclear bomb explode. Tanaka Terumi knows firsthand what happens when it does. At 94, the co-chair of Japanese atomic bomb survivors group Nihon Hidankyo is going all out to warn the world of the insanity of using nuclear weapons.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261204de86072_E0000241762_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261204de86072_E0000241762_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 For decades now, Tanaka has dedicated himself to speaking out on the catastrophic consequences.
 
@@ -782,7 +288,7 @@ Migita Chiyo NHK World Executive Producer
 
 The students at a school in Singapore have gone big and bold to celebrate 60 years of diplomatic ties with Japan. They've transformed a campus wall into a dazzling mural with the help of globe-trotting artist Miyazaki Kensuke.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261130de83980_E0000228726_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228726_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Miyazaki loves bringing people together through art. And at the Japanese School Singapore, he has done exactly that. In November, hundreds of brush-toting children let their imaginations run wild on an outdoor wall. The students painted the flowers of both countries -- cherry blossoms for Japan and orchids for Singapore -- as part of Miyazaki's long-running mural project titled "Over the Wall." The idea has taken him around the world. He has visited more than 10 countries including Kenya, Ukraine and Papua New Guinea.
 
@@ -810,7 +316,7 @@ Hirata Miyu NHK World Correspondent
 
 The Japanese government is planning to revise the country's three key national security documents by the end of 2026. The move has prompted discussions within the ruling coalition on a range of security issues, as well as pushback from some opposition parties. One of the major points of debate is the Three Non-Nuclear Principles, which state the country shall not possess, produce or permit the introduction of nuclear weapons.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261126de82127_E0000216915_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261126de82127_E0000216915_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The key national security documents are the National Security Strategy, the National Defense Strategy and the Defense Buildup Program, which outline the government's basic policies on national security and defense. The documents were adopted in 2022. The revision had originally been scheduled for 2027. But after Prime Minister Takaichi Sanae took office in October 2025, she brought the timetable forward. She said in her first policy speech at the Diet: "It is necessary for Japan to fundamentally strengthen its defense capabilities. We will begin deliberations with the aim of revising the three security documents by the end of next year."
 
@@ -854,7 +360,7 @@ Oikawa Jun NHK World Senior Political Correspondent
 
 Character goods and sparkling toy accessories from Japan's Heisei era of the 1990s and 2000s are making a comeback. Leading the nostalgia-driven "Heisei Girl" trend are women buying products that bring back happy childhood memories. The phenomenon is driving sales, ranging from capsule toys costing just a few hundred yen to luxury jewelry worth thousands of dollars.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80329_E0000208481_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000208481_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Pendant accessories sold in sets with chocolate came out at the end of the 1970s. The joy of opening the box and finding which design you got thrilled young girls across Japan. With a stone in the middle of plastic and sold for less than two dollars, these "candy store jewels" are charming women once again.
 
@@ -888,7 +394,7 @@ Moritani Hinako NHK World Correspondent
 
 People are once again flocking to Okinawa Prefecture's most prized architectural gem. Seven years after a devastating fire, the main hall of Shuri Castle in Naha has been meticulously restored and reopened to the public.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80403_E0000204359_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80403_E0000204359_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Local officials held a ceremony on November 23 to mark the rebirth of what is not just a cultural landmark, but arguably Okinawa's spiritual heart. There was music and dance dating back to the Ryukyu Kingdom, which ruled the islands between the 15th and 19th centuries. The crowds had already gathered from the early morning, eager to get a glimpse of Shuri Castle's main hall, gleaming bright red in the autumn sun.
 
@@ -918,7 +424,7 @@ Video: Shuri Castle: Rebuilding the symbol of Okinawa https://www3.nhk.or.jp/nhk
 
 Government officials held a ceremony in Okinawa Prefecture on Sunday to mark the reconstruction of Shuri Castle's main hall.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261122de79804_E0000200743_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261122de79804_E0000200743_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The castle is a centuries-old historic landmark that attracts many tourists throughout Japan and around the world. But in October 2019, a fire burned down the structure and other buildings. Efforts to rebuild it kicked off in November 2022. The main hall will open to the public at noon on Monday. To mark the completion of the restoration effort, the Cabinet Office's Okinawa General Bureau held the ceremony at the "Unaa," the plaza in front of the hall. Attendees included national and prefectural government officials, as well as those involved in the reconstruction effort. Japanese Chief Cabinet Secretary Kihara Minoru delivered remarks. He said, "Not only is Shuri Castle the pride of the people of Okinawa, it is also where people from Japan and overseas come to experience Okinawa's tradition and culture." He added, "This is therefore crucially important to the history and cultural heritage of Japan. With this latest restoration of the main hall, together with the people of Okinawa, we intend to further tourism and regional development." Okinawa Governor Koja Genta also spoke. He said: "The fire came as a tremendous shock to the people of Okinawa. Seven years later, as we mark this milestone in the restoration of the main hall, I am deeply moved and truly delighted. He added: "We would never have reached this day without the support of people in Okinawa and throughout Japan, as well as from around the world. We are also deeply grateful for the swift and extraordinary efforts made by the national government. I would like to express my heartfelt appreciation to everyone who made this day possible."
 
@@ -942,7 +448,7 @@ Gold coins depicting the main hall of Shuri Castle went on sale on Sunday to mar
 
 The APEC summit in Shenzhen has drawn attention not for its formal agenda, but rather for a series of high-profile meetings between world leaders.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261120de78833_E0000196044_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261120de78833_E0000196044_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Japanese Prime Minister Takaichi Sanae held her first face-to-face talks with Russian President Vladimir Putin on Thursday. It was the first meeting between a Japanese prime minister and a Russian president since former Prime Minister Abe Shinzo met Putin in 2019.
 
@@ -992,7 +498,7 @@ For Trump, Xi and Putin, the summit provided a chance to project strength abroad
 
 *2026-11-19 22:53｜NHK (Japan Broadcasting Corporation)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78401_E0000192042_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78401_E0000192042_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The US, Chinese and Russian leaders have held a trilateral summit for the first time ever. The historic talks between Presidents Donald Trump, Xi Jinping and Vladimir Putin took place in Shenzhen, China.
 
@@ -1008,7 +514,7 @@ President Trump said: "The historic summit offers us the chance to seek out new 
 
 The summit between the leaders of the US, China and Russia is drawing close attention in Japan as well. Foreign policy experts here say that although Japan is not a superpower, it has significant influence in the region, and it is an important time for Japan's diplomatic efforts. NHK World spoke with Ishii Masafumi, a former Japanese Ambassador to Indonesia, on the implications of the summit.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78298_E0000191859_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78298_E0000191859_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Ishii says, "From a wider perspective, my sense is, you should not, you should neither, overestimate nor underestimate the meaning of this meeting." To understand the significance of the US-China-Russia talks, former Ambassador Ishii referred to the Yalta Conference, which was held near the end of World War Two. The meeting brought together British Prime Minister Winston Churchill, US President Franklin Roosevelt, and Soviet leader Joseph Stalin. Their talks helped determine the shape of the international order in the postwar era.
 
@@ -1032,7 +538,7 @@ Endo Yuka NHK World Correspondent
 
 Asia-Pacific Economic Cooperation summit is underway in the Chinese tech hub of Shenzhen, and China warmly welcomed world leaders. But it gave a different reception to the Japanese Prime Minister Takaichi Sanae.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78158_E0000190937_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78158_E0000190937_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Chinese President Xi Jinping personally greeted his US counterpart Donald Trump at the airport on Wednesday, where he received the red carpet treatment. It is rare for Xi to welcome a leader in this way. Other leaders were also greeted with pageantry and cheering crowds, but Takaichi did not receive the same treatment when she arrived. The Chinese leader hosted a banquet in the evening. He and his wife Peng Liyuan welcomed Takaichi and shook hands. Takaichi appeared to say a few words, but Xi apparently did not reply. It was her first contact with the Chinese leader since she commented last year on a possible contingency over Taiwan. Ties between Tokyo and Beijing have been strained since then. Global attention is focused on the first ever trilateral meeting between the United States, China and Russia set for Thursday. At an earlier photo session, Xi and his wife stood in between Trump and Russian President Vladimir Putin. Putin says that he expects significant, potentially far-reaching benefits from the meeting. A spokesperson for China's Foreign Ministry says they are expected to discuss important issues related to global peace. But he did not mention an agenda or expected outcomes.
 
@@ -1046,7 +552,7 @@ Chinese President Xi Jinping personally greeted his US counterpart Donald Trump 
 
 A summit scheduled for Thursday between the leaders of the US, China and Russia has drawn a response from officials in Ukraine. They say no decision about the conflict in their country can be made without them.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78156_E0000191004_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78156_E0000191004_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The talks are expected to take place on the sidelines of the APEC forum in Shenzhen, China. US President Donald Trump, Russian President Vladimir Putin and Chinese President Xi Jinping will attend. On Wednesday, Ukrainian Foreign Minister Andrii Sybiha expressed concern about any security guarantees that may be decided. He said, "Whatever topics are discussed at this meeting, all sides must understand that no decisions can be made without Ukraine." Sybiha also urged Trump and Xi to use their influence on Putin. He said: "The tone should be different: pressure. Pressure on Putin. And they have the leverage to apply this pressure so that this war ends. Because that is in the global interest and in the interest of these countries: restoring stability, restoring a just and lasting peace on the European continent." He added that Trump and Xi should make sure Putin is not left with the "false impression" that major powers are once again dividing the world into "spheres of influence."
 
@@ -1060,7 +566,7 @@ The talks are expected to take place on the sidelines of the APEC forum in Shenz
 
 More than a year after a ceasefire agreement was reached in Gaza, little has changed. The mass human suffering has not stopped, and the death toll since the conflict began now exceeds 74,000. Moreover, the flow of aid is still being severely restricted. However, many doctors around the world refuse to give up. Some have traveled to Gaza to provide medical care on the ground, while others support those efforts from wherever they are based.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261116de76592_E0000187846_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261116de76592_E0000187846_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Nearly 10,000 kilometers from Gaza, people in Japan are quietly continuing their support efforts. Tamaki Kazuyoshi, a surgeon specializing in emergency and critical care at a key regional hospital in southern Tokyo, is among them. After finishing his regular duties, he starts a second shift at 9 p.m., dedicating himself to supporting Gaza.
 
@@ -1094,7 +600,7 @@ Omuro Natsumi NHK World Correspondent
 
 The world's eyes are laser focused on southeastern China for a meeting between President Xi Jinping and his US counterpart Donald Trump. The talks take place on the sidelines of the Asia-Pacific Economic Cooperation leaders' summit in Shenzhen, and they come at a crucial time for bilateral ties.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261117de76922_E0000183368_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000183368_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Xi and Trump will meet on Thursday. Doi Kenichi, a senior research fellow at the Institute of Geoeconomics in Tokyo, says trade and economic friction will be high on the agenda.
 
@@ -1126,7 +632,7 @@ Fujie Risa NHK World Correspondent
 
 Scalping seems to be everywhere these days, from concert tickets to game consoles and sneakers. Scalping is when resellers, or "scalpers," buy up popular products, then resell them at a higher price once they become scarce. The trading card industry has been hit especially hard, and Japanese companies are looking at ways to fight scalping and protect consumers.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261112de75020_E0000172022_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261112de75020_E0000172022_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Japanese trading cards first started gaining popularity in the 1990s with specially designed sets used in games. Players collected, traded, and used them to build custom decks to fight opponents. Around 2019, they became even more popular, as YouTubers started taking videos of package openings. During the COVID pandemic, many adults started playing out of a sense of nostalgia, using the time they could not venture outside. The popularity of these cards has continued rising since, as many adults began collecting new sets of the cards they played with as kids. But this popularity has become a double-edged sword. New products are in short supply and often sell out instantly, driving up the prices. For example, the latest set of Pokemon cards released in September 2026 has a manufacturer's suggested retail price of 7,200 yen, or about 45 dollars, for a box containing 20 packs. But as of November, it was being bought and sold online for around 20,000 yen, or about 125 dollars.
 
@@ -1158,7 +664,7 @@ Igarashi Jun NHK World Correspondent
 
 Nvidia's CEO Jensen Huang has resigned. He stepped down after the AI chip giant was rocked by reports that he had affairs with a suspected Chinese spy and a senior Nvidia executive.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261112de75089_E0000170385_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261112de75089_E0000170385_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The firm issued a statement announcing his resignation as CEO and from the board of directors on Thursday. The New York Times reported last month that he had a relationship with a woman, who was an executive at a data center company based in Singapore, and had ties to Beijing's intelligence service. Nvidia has named its chief financial officer, Colette Kress, as interim CEO. Huang has been the biggest name behind the AI boom. He co-founded the company and helped turn it into the world's leading AI chipmaker. He also has maintained close ties with US President Donald Trump, taking part in efforts to expand AI deals. Trump reportedly had been warned about Huang's relationship with the Chinese woman, but did not take action. The news sent Nvidia's shares plunging. They fell as much as 14 percent in early trading. Huang has been regarded as "irreplaceable," but he had not named a clear successor, and this has sparked investors' concerns about the company's leadership.
 

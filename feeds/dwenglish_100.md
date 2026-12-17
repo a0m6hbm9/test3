@@ -1,3 +1,23 @@
+### What Trump's TRIPP trade corridor means for Russia, Turkey and Iran
+
+*2026-12-17 15:24*
+
+The expansion of the Trump Route for International Peace and Prosperity could boost Turkish and US influence while reducing the transit leverage of Iran and Russia
+
+標籤：Business
+
+
+---
+### Peruvians target German energy giant in new climate lawsuit
+
+*2026-12-17 15:14*
+
+A group of Andean villagers have filed a new David vs Goliath lawsuit against a German energy company as they seek its help to protect their city from the threat of a glacial lake flood.
+
+標籤：Climate
+
+
+---
 ### ECB raises interest rates again amid Iran war energy inflation
 
 *2026-12-17 14:54*
@@ -8,11 +28,11 @@ The European Central Bank has raised its benchmark interest rates for the eurozo
 
 
 ---
-### Pakistan's remote workers and the rights they never had
+### Companies exploit lack of labor rights for remote workers in Pakistan
 
 *2026-12-17 14:28*
 
-Western companies rely on IT staff in Pakistan to keep labor costs low, but also because many of these workers can be fired in a heartbeat with no legal recourse.
+International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.
 
 標籤：World
 
@@ -178,26 +198,6 @@ The UN Security Council could not agree on a candidate to lead the United Nation
 
 
 ---
-### EU appoints de Cos new head of European Central Bank
-
-*2026-12-17 00:38*
-
-Spanish economist Pablo Hernandez de Cos will replace the departing Christine Lagarde as ECB president in February. De Cos is considered an advocate of a relatively loose monetary policy with lower interest rates.
-
-標籤：News
-
-
----
-### France's top court rejects Marine Le Pen appeal in embezzlement case
-
-*2026-12-16 22:42*
-
-The decision is a setback for the far-right presidential front-runner ahead of next year's election. Le Pen wants her conviction last year over a fake jobs scam in the European Parliament overturned.
-
-標籤：News
-
-
----
 ### Ukraine wants to boost mobilization despite war fatigue
 
 *2026-12-16 20:36*
@@ -328,7 +328,7 @@ EU sanctions appear to rule out Russia's participation in the Men’s Ice Hockey
 
 
 ---
-### Greener skies: How the aviation industry can reduce its climate impact
+### Can flying ever be green?
 
 *2026-12-15 10:51*
 

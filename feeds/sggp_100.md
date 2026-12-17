@@ -172,6 +172,36 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 
 ---
+### 从G20议程到2027 APEC“越南年”：塑造新增长动力
+
+*2026-12-17 22:05*
+
+据越通社报道，在全球经济增长放缓的背景下，越南为2027 APEC年提出了主题和三项优先事项，以提升生产率为重点，并获得各成员高度共识。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/potal-apec-2027-hon-15500-ky-su-cong-nhan-lam-viec-xuyen-le-tren-dai-cong-truong-phu-quoc-4930-289.jpg?w=800&ssl=1&quality=75" alt="服务2027年APEC会议的工程。图自越通社"></div><p align="center"><em>服务2027年APEC会议的工程。图自越通社</em></p>
+
+党中央总书记、国家主席苏林在美国迈阿密举行的二十国集团（G20）领导人峰会关于“增长和去监管”议题全体会议上发表讲话时明确指出，作为2027 APEC东道主，越南确定首要优先事项是通过结构性改革和改善营商环境、数字化转型与科技创新、人力资源开发以及扶持私营经济来提升生产率。这一信息是在嘉莱省归仁举行的2027年APEC非正式高官会议（ISOM）仅数日后发出的，当时各成员经济体代表就越南提出的主题和三项优先事项进行了讨论并达成高度共识。
+
+继2006年和2017年之后，这是越南第三次主办APEC。越南驻印度原大使、外交学院高级讲师孙生成博士认为，历经三次主办，越南的地位已从积极参与的新成员转变为具有威望的主体，在区域内“具备塑造议程和协调合作的能力”。
+
+在G20峰会上，苏林总书记、国家主席也指出，世界经济正放缓增长，面临创60多年来最低增速的风险，并面对国际环境动荡；数字技术和缺乏管控的新兴技术带来的风险；体制壁垒带来的增长瓶颈等三大全球性挑战。为应对这些挑战，2027 APEC“越南年”主题定为“共建自立自强、创新创意与共同繁荣的新纪元”，并确定三大重点优先事项，即提高经济生产率、促进区域贸易与投资、增强经济韧性和活力及提高人民生活质量。
+
+围绕这一合作重点，苏林总书记、国家主席建议推动数字经济、银发经济、太空经济、低空经济等新经济模式；增强经济体和供应链抵御各类动荡的韧性；同时保障知识畅通流动，推动安全、多元的新技术供应链，并让发展中国家深入参与。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-7322-5019.jpg?w=800&ssl=1&quality=75" alt="potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-.jpg"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-.jpg</em></p>
+
+苏林总书记、国家主席出席二十国集团（G20）领导人峰会。图自越通社
+
+就在迈阿密G20峰会期间，经过18个多月的谈判，苏林总书记、国家主席与美国总统唐纳德·特朗普签署了《关于结束越南与美国对等、公平与平衡贸易协定》（ART）谈判的联合声明。孙生成博士认为，两国领导人直接签署体现了最高层面的政治承诺；随着对美关系更加稳定，越南在APEC进程中拥有更大空间推动达成共识，特别是在数字贸易、透明度和履约等问题上。
+
+2027 APEC“越南年”预计在7个省市举办200多项活动，核心节点是预计于2027年11月在富国举行的领导人会议周。距离仅剩不到一年时间，需要做的工作是将优先事项转化为可行的倡议和行动方案；周密、安全、节俭地办好各项活动；按期完成服务会议的各项工程。起决定作用的不是签署声明的数量，而是各项承诺从2027年及以后能否得到一以贯之的落实。
+
+从迈阿密到富国，从G20议程到APEC领导人会议周，贯穿始终的思路是以国家民族利益为最高目标，将民族力量与时代力量相结合，以合作与发展为路径。我们有充分理由相信，2027 APEC“越南年”将取得成功，为区域塑造新动能和增长周期，同时进一步提升越南的国际地位。
+
+標籤：越南、苏林、党中央总书记、国家主席、数字经济、银发经济、太空经济、低空经济、迈阿密、027 APEC“越南年”
+
+
+---
 ### 党中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
 *2026-12-17 21:32*
@@ -269,30 +299,6 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 此次释慧功和尚荣获二等劳动勋章，不仅是对他多年弘扬佛法、护持佛教及热心公益事业的充分肯定，也是国家和社会对其慈悲善行的高度赞誉。这份荣誉，实至名归。
 
 標籤：龙华寺、释慧功和尚、越南胡志明市佛教教会理事会、二等劳动勋章、慈悲为怀、伸出援手、热心公益、护法会、仁建、实至名归
-
-
----
-### 研究暂停实施因欠税采取的暂缓出境措施
-
-*2026-12-17 18:08｜更新：2026-12-17 18:59｜林源、清华*
-
-12月17日上午，政府副总理阮文胜在政府总部主持与各部委、部门召开关于研究解决暂缓出境及遗留税号处理等工作中的堵点问题会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2Fpho-thu-tuong-nguyen-van-thang-chu-tri-cuoc-hop-ve-cac-giai-phap-thao-go-vuong-mac-ve-tam-hoan-xuat-canh-xu-ly-ma-so-thue-ton-dong-5682-9800.jpg&q=75" alt="政府副总理阮文胜主持召开关于解决暂缓出境及遗留税号处理难题会议。图：政府新闻网"></div><p align="center"><em>政府副总理阮文胜主持召开关于解决暂缓出境及遗留税号处理难题会议。图：政府新闻网</em></p>
-
-政府副总理阮文胜在会议作总结讲话时指出，政府正指导财政部及各级税务机关坚决贯彻落实2026年第十六届国会关于处理营业执照费欠款及滞纳金的特殊政策的第63号《决议》，以切实为纳税人纾困解难。
-
-政府副总理责成财政部牵头，与司法部配合研究在执行国会第63号《决议》期间（直至2028年6月底）暂停实施暂缓出境措施，以进一步缓解纳税人面临的困难；财政部须于2026年12月内向政府提交《报告》。
-
-政府副总理同时要求各部门及时掌握社会舆论关注的焦点问题，提出切实可行的应对方案并做好正确的舆论引导工作。
-
-公安部需与财政部密切配合，推进个人身份识别及护照数据的标准化建设，完成与国家电子身份认证系统（VNeID）的数据对接，实现对暂缓出境及解除暂缓出境信息的实时比对与核查。
-
-财政部配合公安部研究建立纳税义务担保机制，梳理明确各类适用对象的具体条件，并构建针对冒用他人身份注册设立个体经营户及企业的核查甄别机制。上述配套机制须加快制定完善，确保在国会第63号《决议》执行期满后能够及时无缝衔接实施。
-
-政府副总理要求财政部继续深入研究并提出科学合理的解决方案，在维护法纪严肃性的同时，切实保障人民群众和企业的合法权益。其中，重点研究提高适用暂缓出境措施的欠税金额门槛，并考虑以纳税人欠缴的税款本金作为核定该门槛的计算基准。
-
-標籤：政府副总理、阮文胜、财政部、公安部、暂缓出境、遗留税号、国家电子身份认证系统（VNeID）、国会第63号《决议》、纳税人、税款
 
 
 ---
@@ -464,6 +470,30 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 
 ---
+### 研究暂停实施因欠税采取的暂缓出境措施
+
+*2026-12-17 18:08｜更新：2026-12-17 18:59｜林源、清华*
+
+12月17日上午，政府副总理阮文胜在政府总部主持与各部委、部门召开关于研究解决暂缓出境及遗留税号处理等工作中的堵点问题会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2Fpho-thu-tuong-nguyen-van-thang-chu-tri-cuoc-hop-ve-cac-giai-phap-thao-go-vuong-mac-ve-tam-hoan-xuat-canh-xu-ly-ma-so-thue-ton-dong-5682-9800.jpg&q=75" alt="政府副总理阮文胜主持召开关于解决暂缓出境及遗留税号处理难题会议。图：政府新闻网"></div><p align="center"><em>政府副总理阮文胜主持召开关于解决暂缓出境及遗留税号处理难题会议。图：政府新闻网</em></p>
+
+政府副总理阮文胜在会议作总结讲话时指出，政府正指导财政部及各级税务机关坚决贯彻落实2026年第十六届国会关于处理营业执照费欠款及滞纳金的特殊政策的第63号《决议》，以切实为纳税人纾困解难。
+
+政府副总理责成财政部牵头，与司法部配合研究在执行国会第63号《决议》期间（直至2028年6月底）暂停实施暂缓出境措施，以进一步缓解纳税人面临的困难；财政部须于2026年12月内向政府提交《报告》。
+
+政府副总理同时要求各部门及时掌握社会舆论关注的焦点问题，提出切实可行的应对方案并做好正确的舆论引导工作。
+
+公安部需与财政部密切配合，推进个人身份识别及护照数据的标准化建设，完成与国家电子身份认证系统（VNeID）的数据对接，实现对暂缓出境及解除暂缓出境信息的实时比对与核查。
+
+财政部配合公安部研究建立纳税义务担保机制，梳理明确各类适用对象的具体条件，并构建针对冒用他人身份注册设立个体经营户及企业的核查甄别机制。上述配套机制须加快制定完善，确保在国会第63号《决议》执行期满后能够及时无缝衔接实施。
+
+政府副总理要求财政部继续深入研究并提出科学合理的解决方案，在维护法纪严肃性的同时，切实保障人民群众和企业的合法权益。其中，重点研究提高适用暂缓出境措施的欠税金额门槛，并考虑以纳税人欠缴的税款本金作为核定该门槛的计算基准。
+
+標籤：政府副总理、阮文胜、财政部、公安部、暂缓出境、遗留税号、国家电子身份认证系统（VNeID）、国会第63号《决议》、纳税人、税款
+
+
+---
 ### 国会主席陈青敏：不让实践等体制 不让体制等国会
 
 *2026-12-17 17:28*
@@ -497,42 +527,6 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 陈青敏主席还提出了从现在起至2月底绝不能延期的5个时间节点：总结数字化转型和“数字扫盲——数字国会” 运动；完成对每名干部、公务员的KPI考核评价；召开国会常委会第十次会议并公布文件全面审查结果；实施《法律规范性文件颁布法》；全面落实《人工智能法》合规要求。
 
 標籤：越南、陈青敏、国会主席、数字化转型、数字扫盲、数字国会、法律规范性文件颁布法、人工智能法、2027 APEC“越南年”、第八次越欧议会对话
-
-
----
-### 黎明兴总理：将体制打造成为国家动力、资源和竞争优势
-
-*2026-12-17 17:17*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Fpotal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-2296-2836.jpg&q=75" alt="越南政府总理黎明兴在会议上发言。图自越通社"></div><p align="center"><em>越南政府总理黎明兴在会议上发言。图自越通社</em></p>
-
-据越通社报道，12月17日，政府总理黎明兴在河内出席司法部门2026年工作总结暨2027年工作部署会议。会议以线上线下相结合方式举行，主会场设在司法部总部，并与全国各省、市人委员会进行视频连线。
-
-黎明兴总理在会议指导发言时强调，为实现今后快速、可持续发展，越南需要现代、透明、通畅的法律基础，不仅解决瓶颈，还疏通资源，为革新和国家发展开辟道路。
-
-评价2026年工作成果时，黎明兴总理认可司法部做好党建工作、履行好职能任务和组织机构工作，同时接收一些新任务；体制战略参谋工作得到提升，中央完善体制和执行法律指导委员会常设机构作用得到发挥；完成大量立法工作，首次在全国范围组织对4.3万多份法律规范性文件进行全面审查。判决执行、司法行政、司法辅助和数字化转型工作也取得许多进步。
-
-黎明兴总理代表政府表彰司法部门的努力和成果，同时指出一些不足之处，如政策质量不均衡；一些部委立法纪律、规矩不严；法律组织实施仍较薄弱；法制干部队伍质量不均衡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Fpotal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-1-8014-2031.jpg&q=75" alt="potal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-1.jpg"></div><p align="center"><em>potal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-1.jpg</em></p>
-
-政府总理黎明兴与各位代表合影。图自越通社
-
-黎明兴总理要求司法部门将建党整党与建设专业、现代、廉洁、纪律、规矩的司法行业相结合，发挥政府和国会战略参谋和体制质量把关机构作用，按期保质落实2027年立法计划和第十六届国会立法方向，同时提高政策审查质量并视其为关键任务。
-
-黎明兴总理要求确保法律生效后同步、及时组织实施，督促颁布各项实施细则，特别是2027年初生效的法律，不让文件积压状况重演。同时，全面革新法律组织实施工作，加强检查、审查、处理矛盾、重叠、不合理规定，并建设法律规范性文件颁布后效果评估指标体系。
-
-2027年，司法部需抓紧完善、提请颁布和开展三项重要方案：完善国家法律体系战略；建设守法文化，确保崇尚宪法和法律成为社会一切主体行为标准；2026—2031年阶段促进革新、提高法律组织实施工作效率。
-
-对于民事判决执行工作，黎明兴总理要求完成被交付指标，在腐败、经济案件，特别是大案资产追回中创造明显转变。
-
-关于国际投资争端，黎明兴总理指示从应对思维转向主动预防，从政策制定和实施大项目环节加强法律风险早期预警，确保国内法与国际承诺相兼容。同时，建设足以参与解决争端、保护国家和民族利益的越南律师、专家队伍。
-
-黎明兴总理要求推进司法领域改革，提高人力资源质量并在数字化转型中实现突破，特别是完善国家法律数据库、行业数字平台和人工智能应用。
-
-强调完善体制、法律是整个政治体系共同任务，不仅是司法行业，黎明兴总理相信，司法部门将圆满完成被交付任务，为将体制真正打造成为国家动力、资源和竞争优势，推动国家快速、可持续发展作出贡献。
-
-標籤：越南政府总理、黎明兴、司法部、党建工作、立法、法制干部队伍、国家法律、国际投资争端
 
 
 ---
@@ -774,6 +768,42 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 
 ---
+### 黎明兴总理：将体制打造成为国家动力、资源和竞争优势
+
+*2026-12-17 17:17*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Fpotal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-2296-2836.jpg&q=75" alt="越南政府总理黎明兴在会议上发言。图自越通社"></div><p align="center"><em>越南政府总理黎明兴在会议上发言。图自越通社</em></p>
+
+据越通社报道，12月17日，政府总理黎明兴在河内出席司法部门2026年工作总结暨2027年工作部署会议。会议以线上线下相结合方式举行，主会场设在司法部总部，并与全国各省、市人委员会进行视频连线。
+
+黎明兴总理在会议指导发言时强调，为实现今后快速、可持续发展，越南需要现代、透明、通畅的法律基础，不仅解决瓶颈，还疏通资源，为革新和国家发展开辟道路。
+
+评价2026年工作成果时，黎明兴总理认可司法部做好党建工作、履行好职能任务和组织机构工作，同时接收一些新任务；体制战略参谋工作得到提升，中央完善体制和执行法律指导委员会常设机构作用得到发挥；完成大量立法工作，首次在全国范围组织对4.3万多份法律规范性文件进行全面审查。判决执行、司法行政、司法辅助和数字化转型工作也取得许多进步。
+
+黎明兴总理代表政府表彰司法部门的努力和成果，同时指出一些不足之处，如政策质量不均衡；一些部委立法纪律、规矩不严；法律组织实施仍较薄弱；法制干部队伍质量不均衡。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Fpotal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-1-8014-2031.jpg&q=75" alt="potal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-1.jpg"></div><p align="center"><em>potal-thu-tuong-le-minh-hung-du-hoi-nghi-toan-quoc-trien-khai-cong-tac-tu-phap-nam-1.jpg</em></p>
+
+政府总理黎明兴与各位代表合影。图自越通社
+
+黎明兴总理要求司法部门将建党整党与建设专业、现代、廉洁、纪律、规矩的司法行业相结合，发挥政府和国会战略参谋和体制质量把关机构作用，按期保质落实2027年立法计划和第十六届国会立法方向，同时提高政策审查质量并视其为关键任务。
+
+黎明兴总理要求确保法律生效后同步、及时组织实施，督促颁布各项实施细则，特别是2027年初生效的法律，不让文件积压状况重演。同时，全面革新法律组织实施工作，加强检查、审查、处理矛盾、重叠、不合理规定，并建设法律规范性文件颁布后效果评估指标体系。
+
+2027年，司法部需抓紧完善、提请颁布和开展三项重要方案：完善国家法律体系战略；建设守法文化，确保崇尚宪法和法律成为社会一切主体行为标准；2026—2031年阶段促进革新、提高法律组织实施工作效率。
+
+对于民事判决执行工作，黎明兴总理要求完成被交付指标，在腐败、经济案件，特别是大案资产追回中创造明显转变。
+
+关于国际投资争端，黎明兴总理指示从应对思维转向主动预防，从政策制定和实施大项目环节加强法律风险早期预警，确保国内法与国际承诺相兼容。同时，建设足以参与解决争端、保护国家和民族利益的越南律师、专家队伍。
+
+黎明兴总理要求推进司法领域改革，提高人力资源质量并在数字化转型中实现突破，特别是完善国家法律数据库、行业数字平台和人工智能应用。
+
+强调完善体制、法律是整个政治体系共同任务，不仅是司法行业，黎明兴总理相信，司法部门将圆满完成被交付任务，为将体制真正打造成为国家动力、资源和竞争优势，推动国家快速、可持续发展作出贡献。
+
+標籤：越南政府总理、黎明兴、司法部、党建工作、立法、法制干部队伍、国家法律、国际投资争端
+
+
+---
 ### 胡志明市女童遭非法拘禁虐待案：起诉16名涉案人
 
 *2026-12-17 16:52｜阮新*
@@ -802,7 +832,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 12月17日，胡志明市公安厅在政兴坊公共服务供应中心举行了面向毒品犯罪高风险群体的政策宣传、普及、职业指导与就业盛会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2Fanh-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-01-410-7254-2375-6530.jpg&q=75" alt="胡志明市公安厅在现场展示各类非法吸食毒品工具。图：阮新"></div><p align="center"><em>胡志明市公安厅在现场展示各类非法吸食毒品工具。图：阮新</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/anh-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-01-410-7254-2375-6530.jpg?w=800&ssl=1&quality=75" alt="胡志明市公安厅在现场展示各类非法吸食毒品工具。图：阮新"></div><p align="center"><em>胡志明市公安厅在现场展示各类非法吸食毒品工具。图：阮新</em></p>
 
 斯次活动得到了各厅、部门、团体、职技培训单位以及约30家企业的积极配合与参与。
 
@@ -810,7 +840,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 截至2026年12月4日，全市共有9483名处于戒毒康复后管理阶段的人、2529名瘾君子以及1231名非法使用毒品的人。其中，缺乏就业岗位、缺少职业技能、缺乏生产经营启动资金以及自卑心理，是阻碍他们重返社会的主要障碍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2F1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457-7130-7288.jpg&q=75" alt="1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457.jpg"></div><p align="center"><em>1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457-7130-7288.jpg?w=800&ssl=1&quality=75" alt="1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457.jpg"></div><p align="center"><em>1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457.jpg</em></p>
 
 胡志明市公安厅举办就业盛会，为戒毒康复者提供辅助条件。图：阮新
 
@@ -822,7 +852,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 此外，胡志明市社会政策银行也在现场提供信贷咨询，详细指导相关人按照政府总理2026年3月3日颁布的关于戒毒康复者信贷辅助政策的第08号《决定》办理贷款手续与审核申请条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2F2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297-1802-1232.jpg&q=75" alt="2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297.jpg"></div><p align="center"><em>2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297-1802-1232.jpg?w=800&ssl=1&quality=75" alt="2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297.jpg"></div><p align="center"><em>2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297.jpg</em></p>
 
 ﻿众多回归社会者在现场了解职业培训与求职就业机会。图：阮新
 
@@ -840,7 +870,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 12月17日上午，越南胡志明市佛教教会理事会举行2026年佛事工作总结会议，部署2027年活动方向，以及迎接国家主席一等劳动勋章。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Ftrao-huan-chuong-ld-4374-7169.jpg&q=75" alt="胡志明市民族与宗教厅厅长林廷胜向越南胡志明市佛教教会理事会集体颁发国家主席授予的一等劳动勋章。图：秋怀"></div><p align="center"><em>胡志明市民族与宗教厅厅长林廷胜向越南胡志明市佛教教会理事会集体颁发国家主席授予的一等劳动勋章。图：秋怀</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/trao-huan-chuong-ld-4374-7169.jpg?w=800&ssl=1&quality=75" alt="胡志明市民族与宗教厅厅长林廷胜向越南胡志明市佛教教会理事会集体颁发国家主席授予的一等劳动勋章。图：秋怀"></div><p align="center"><em>胡志明市民族与宗教厅厅长林廷胜向越南胡志明市佛教教会理事会集体颁发国家主席授予的一等劳动勋章。图：秋怀</em></p>
 
 胡志明市民族与宗教厅厅长林廷胜在会上致辞时，充分肯定市内各位高僧大德、佛教教会理事会以及僧尼、佛教徒在2026年所作出的贡献。
 
@@ -852,7 +882,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 此外，各宗教场所应继续做好社会民生工作，大力推动建设胡志明文化空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Ftrao-huan-chuong-ld-1-6955-5646.jpg&q=75" alt="trao-huan-chuong-LD-1.jpg"></div><p align="center"><em>trao-huan-chuong-LD-1.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/trao-huan-chuong-ld-1-6955-5646.jpg?w=800&ssl=1&quality=75" alt="trao-huan-chuong-LD-1.jpg"></div><p align="center"><em>trao-huan-chuong-LD-1.jpg</em></p>
 
 释丽庄和尚在会议开幕式上致辞。图：秋怀
 
@@ -860,11 +890,11 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 值此，另有1名个人获颁二等劳动勋章，2名个人获颁民族大团结勋章，3名个人获政府总理奖状。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Ftrao-huan-chuong-ld-2-8385-1391.jpg&q=75" alt="trao-huan-chuong-LD-2.jpg"></div><p align="center"><em>trao-huan-chuong-LD-2.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/trao-huan-chuong-ld-2-8385-1391.jpg?w=800&ssl=1&quality=75" alt="trao-huan-chuong-LD-2.jpg"></div><p align="center"><em>trao-huan-chuong-LD-2.jpg</em></p>
 
 僧尼、佛教徒出席会议。图：越勇
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Ftrao-huan-chuong-ld-3-5253-4699.jpg&q=75" alt="trao-huan-chuong-LD-3.jpg"></div><p align="center"><em>trao-huan-chuong-LD-3.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/trao-huan-chuong-ld-3-5253-4699.jpg?w=800&ssl=1&quality=75" alt="trao-huan-chuong-LD-3.jpg"></div><p align="center"><em>trao-huan-chuong-LD-3.jpg</em></p>
 
 胡志明市民族与宗教厅厅长林廷胜向永严寺住持释青峰上座颁发政府总理奖状。图：越勇
 
@@ -878,7 +908,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 12月17日，越南胡志明市国际金融中心（VIFC-HCMC）运营机构与胡志明市日本商会（JCCH）举行会晤，就该中心的发展方向、运行机制及合作机遇进行信息通报与交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2F2-385-2452-1518-2647.jpg&q=75" alt="胡志明市人委会副主席、越南胡志明市国际金融中心运营机构主席张明辉武在工作会议上发言。图：廷余"></div><p align="center"><em>胡志明市人委会副主席、越南胡志明市国际金融中心运营机构主席张明辉武在工作会议上发言。图：廷余</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/2-385-2452-1518-2647.jpg?w=800&ssl=1&quality=75" alt="胡志明市人委会副主席、越南胡志明市国际金融中心运营机构主席张明辉武在工作会议上发言。图：廷余"></div><p align="center"><em>胡志明市人委会副主席、越南胡志明市国际金融中心运营机构主席张明辉武在工作会议上发言。图：廷余</em></p>
 
 胡志明市人委会副主席、越南胡志明市国际金融中心运营机构主席张明辉武在会上致辞时表示，此次会晤旨在全面介绍相关信息、解答疑问，并认真倾听日本企业界围绕参与越南胡志明市国际金融中心建设运营所提出的意见与建议。
 
@@ -902,7 +932,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 12月17日，胡志明市隆长坊公安机关与有关单位配合，调查导致T.M.K.（20岁）死亡的火灾原因。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8993-8745-8950.jpeg&q=75" alt="Xa_hoi"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8993-8745-8950.jpeg?w=800&ssl=1&quality=75" alt="Xa_hoi"></div><p align="center"><em>Xa_hoi</em></p>
 
 隆长坊火灾现场。图片：建文
 
@@ -910,7 +940,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 居民发现火情后立即呼救，并尝试灭火，但未能成功。火势迅速蔓延至邻近房屋。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8992-9910-9773.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8992-9910-9773.jpeg?w=800&ssl=1&quality=75"></div>
 
 南康居民区发生火灾的临时住房。图片：建文
 
@@ -919,26 +949,6 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 约30分钟后，火势得到控制并被完全扑灭。
 
 標籤：胡志明市、隆长坊、南康居民区、阮维贞街、临时房屋火灾、住宅火灾、火势蔓延、20岁青年、火灾死亡事故、胡志明市公安厅
-
-
----
-### 胡志明市学生2027年丁未年春节放假10天
-
-*2026-12-17 15:03｜秋心*
-
-胡志明市人委会刚向胡志明市教育与培训厅以及各坊、乡、特区人委会发文，通知本市教育与培训部门2027年丁未年春节放假安排。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_17%2Fz7480231961056-2bc0058d9b25e397ec2233c31c21c5ff-7183-4021-439-4973.jpg&q=75" alt="胡志明市滨城坊阮攸初中学校学生了解传统春节。资料图"></div><p align="center"><em>胡志明市滨城坊阮攸初中学校学生了解传统春节。资料图</em></p>
-
-据此，胡志明市人委会同意胡志明市教育与培训厅关于全市幼儿园、普通教育及成人教育机构儿童、学生、学员、职工和劳工2027年丁未年春节放假时间的建议。
-
-2027年丁未年春节假期从2027年2月1日（农历丙午年腊月廿五）至2月10日（农历丁未年正月初五），共10天。
-
-胡志明市人委会责成胡志明市教育与培训厅厅长根据获授权限，决定并公布2027年丁未年春节放假时间；同时尽快通知各教育机构、家长和学生，以便主动安排计划。
-
-教育与培训厅指导各教育机构负责人本着确保按规定完成35周实际教学、考核与评价的原则，根据本单位实际情况，主动检查并合理安排春节假期。
-
-標籤：胡志明市、2027年丁未年春节、放假、胡志明市人委会、胡志明市教育与培训厅、实际教学、西贡解放日报
 
 
 ---
@@ -1133,6 +1143,26 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 值得一提的是，胡志明市头顿崇正天后宫每逢盂兰节及四面佛诞，均配合地方政府开展济贫活动，所需善款皆由前来参神祈福的各社团、各界善信，以及理事和顾问等热心捐助。
 
 標籤：头顿崇正天后宫、岁末慈善活动、爱心物资派发、济贫活动、四面佛诞、200份礼物、贫困家庭、残疾人士、视障者、邹国荣
+
+
+---
+### 胡志明市学生2027年丁未年春节放假10天
+
+*2026-12-17 15:03｜秋心*
+
+胡志明市人委会刚向胡志明市教育与培训厅以及各坊、乡、特区人委会发文，通知本市教育与培训部门2027年丁未年春节放假安排。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_17/z7480231961056-2bc0058d9b25e397ec2233c31c21c5ff-7183-4021-439-4973.jpg?w=800&ssl=1&quality=75" alt="胡志明市滨城坊阮攸初中学校学生了解传统春节。资料图"></div><p align="center"><em>胡志明市滨城坊阮攸初中学校学生了解传统春节。资料图</em></p>
+
+据此，胡志明市人委会同意胡志明市教育与培训厅关于全市幼儿园、普通教育及成人教育机构儿童、学生、学员、职工和劳工2027年丁未年春节放假时间的建议。
+
+2027年丁未年春节假期从2027年2月1日（农历丙午年腊月廿五）至2月10日（农历丁未年正月初五），共10天。
+
+胡志明市人委会责成胡志明市教育与培训厅厅长根据获授权限，决定并公布2027年丁未年春节放假时间；同时尽快通知各教育机构、家长和学生，以便主动安排计划。
+
+教育与培训厅指导各教育机构负责人本着确保按规定完成35周实际教学、考核与评价的原则，根据本单位实际情况，主动检查并合理安排春节假期。
+
+標籤：胡志明市、2027年丁未年春节、放假、胡志明市人委会、胡志明市教育与培训厅、实际教学、西贡解放日报
 
 
 ---
@@ -1472,13 +1502,13 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 面对全国生育率持续低于更替水平的现状，已有9个地方颁布鼓励生育的决议，其中5个地方出台政策，对35岁前生育两个孩子的女性给予补助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_17%2Fscreenshot-2026-12-17-at-095901-5009-3456-2066-5352.png&q=75" alt="多个地方实施对35岁前生育两个孩子的女性给予补助的政策。资料图"></div><p align="center"><em>多个地方实施对35岁前生育两个孩子的女性给予补助的政策。资料图</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_17/screenshot-2026-12-17-at-095901-5009-3456-2066-5352.png?w=800&ssl=1&quality=75" alt="多个地方实施对35岁前生育两个孩子的女性给予补助的政策。资料图"></div><p align="center"><em>多个地方实施对35岁前生育两个孩子的女性给予补助的政策。资料图</em></p>
 
 12月17日上午，卫生部举行纪念越南人口日65周年（1961年12月26日—2026年12月26日）的集会。此次集会主题为“健康人口、繁荣国家、幸福家庭”。卫生部副部长杜春宣表示，越南的生育率从20世纪60年代初每名妇女生育约6.3个孩子，降至2006年达到更替水平，并于2007年进入人口黄金结构时期。同时，1岁以下婴儿死亡率从1993年的43.3‰降至2025年的11.2‰；人均预期寿命则从65.5岁提高至74.7岁。
 
 然而，近年来越南全国生育率持续低于更替水平。2026年，总和生育率预计为每名妇女1.9个孩子，低于1.96个孩子的目标；粗出生率下降0.6‰，与增长0.4‰的目标相反。此外，出生人口性别比仍高于自然平衡水平，人口老龄化进程加快，各地区人口素质仍存在差异。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fvowklcvo%2F2026_12_17%2F2aobork42ck1614ghqstzbrvqwiwtvgspyofdacw-3650-7602.jpg.webp&q=75" alt="卫生部副部长杜春宣在纪念越南人口日65周年的集会上发表讲话。图：玉蓉"></div><p align="center"><em>卫生部副部长杜春宣在纪念越南人口日65周年的集会上发表讲话。图：玉蓉</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/vowklcvo/2026_12_17/2aobork42ck1614ghqstzbrvqwiwtvgspyofdacw-3650-7602.jpg.webp?w=800&ssl=1&quality=75" alt="卫生部副部长杜春宣在纪念越南人口日65周年的集会上发表讲话。图：玉蓉"></div><p align="center"><em>卫生部副部长杜春宣在纪念越南人口日65周年的集会上发表讲话。图：玉蓉</em></p>
 
 ﻿卫生部副部长杜春宣在纪念越南人口日65周年的集会上发表讲话。图：玉蓉
 
@@ -1498,7 +1528,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 *2026-12-15 20:02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_15%2Fpotal-ngay-viet-nam-e28093-eu-2026-phat-huy-gia-tri-di-san-vi-phat-trien-ben-vung-9861-8821-6227.jpg&q=75" alt="各位代表合影。图自越通社"></div><p align="center"><em>各位代表合影。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_15/potal-ngay-viet-nam-e28093-eu-2026-phat-huy-gia-tri-di-san-vi-phat-trien-ben-vung-9861-8821-6227.jpg?w=800&ssl=1&quality=75" alt="各位代表合影。图自越通社"></div><p align="center"><em>各位代表合影。图自越通社</em></p>
 
 据越通社报道，12月15日，越南外交部同欧盟驻越南代表团在河内共同举办题为“弘扬遗产价值 促进可持续发展”的2026年“越南—欧盟日”活动。
 
@@ -1510,7 +1540,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 黎氏秋姮副部长强调，保护和弘扬遗产不仅在于留存过去的珍贵价值，更是一项肩负使命、面向未来创造新价值的时代机遇。遗产保护也是越南与欧洲开展合作的潜在领域，双方可进一步加强经验交流，在遗产保护、可持续旅游发展、文化产业、绿色转型以及科技赋能遗产管理与推广等方面推动更多务实倡议落地见效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5gaIqUjVDbaIra8wi08ulhMF5XrYFUr8oOtNalyQjxSQQK8iNlIKJQRlTW74ixlEOyLM71L2kvG-z5v2YcmLrqf3p-nphg3KadLnUkmMuMquyHmuXYXfnEPeQcuNVe60I_c1To_0Yfy2BZx2qRX5alU%2Fvnanet_potal-ngay-viet-nam-e28093-eu-2026-phat-huy-gia-tri-di-san-vi-phat-trien-ben-vung-9222065.jpg.avif&q=75" alt="黎氏秋姮副部长与各位代表体验陶瓷制品的拉坯成型工序。图自越通社"></div><p align="center"><em>黎氏秋姮副部长与各位代表体验陶瓷制品的拉坯成型工序。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5gaIqUjVDbaIra8wi08ulhMF5XrYFUr8oOtNalyQjxSQQK8iNlIKJQRlTW74ixlEOyLM71L2kvG-z5v2YcmLrqf3p-nphg3KadLnUkmMuMquyHmuXYXfnEPeQcuNVe60I_c1To_0Yfy2BZx2qRX5alU/vnanet_potal-ngay-viet-nam-e28093-eu-2026-phat-huy-gia-tri-di-san-vi-phat-trien-ben-vung-9222065.jpg.avif?w=800&ssl=1&quality=75" alt="黎氏秋姮副部长与各位代表体验陶瓷制品的拉坯成型工序。图自越通社"></div><p align="center"><em>黎氏秋姮副部长与各位代表体验陶瓷制品的拉坯成型工序。图自越通社</em></p>
 
 活动期间，黎氏秋姮副部长与各位代表在钵场民间艺人的指导下，亲身体验了陶瓷制品的拉坯成型工序。通过每一道细致入微的操作，代表们切身感受到传统手工艺的精巧匠心与深厚功力，更加深刻地领悟到历代手工艺人薪火相传、精心守护的文化价值。此次活动有力促进了民间交流与民心相通，进一步增进了越南与欧盟各成员国之间的相互理解与传统友谊。
 
@@ -1528,7 +1558,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 *2026-12-15 01:22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_14%2Fpotal-van-hoa-viet-nam-toa-sang-tai-le-hoi-ngoai-giao-la-haye-1131-4580.jpg&q=75" alt="荷兰越南人协会的文艺节目《越南豪气》。图自越通社"></div><p align="center"><em>荷兰越南人协会的文艺节目《越南豪气》。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_14/potal-van-hoa-viet-nam-toa-sang-tai-le-hoi-ngoai-giao-la-haye-1131-4580.jpg?w=800&ssl=1&quality=75" alt="荷兰越南人协会的文艺节目《越南豪气》。图自越通社"></div><p align="center"><em>荷兰越南人协会的文艺节目《越南豪气》。图自越通社</em></p>
 
 据越通社报道，越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429号决定。
 
@@ -1542,7 +1572,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 拓展国际合作伙伴，携手宣传推广越南国家形象与风土人情
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_14%2Fpotal-le-hoi-viet-nam-tai-nhat-ban-2026-1-6492-3235.jpg&q=75" alt="potal-le-hoi-viet-nam-tai-nhat-ban-2026-1.jpg"></div><p align="center"><em>potal-le-hoi-viet-nam-tai-nhat-ban-2026-1.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_14/potal-le-hoi-viet-nam-tai-nhat-ban-2026-1-6492-3235.jpg?w=800&ssl=1&quality=75" alt="potal-le-hoi-viet-nam-tai-nhat-ban-2026-1.jpg"></div><p align="center"><em>potal-le-hoi-viet-nam-tai-nhat-ban-2026-1.jpg</em></p>
 
 2026年日本“越南节”开幕式上的欢迎文艺演出。图自越通社
 
@@ -1566,13 +1596,13 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 据越通社报道，当前，全球马戏艺术正经历显著转型。过去，马戏演出通常围绕单一技巧展示进行节目编排；如今，众多演出团体选择将马戏与戏剧、音乐、科技及其他表演形式相融合，不仅丰富了演员的艺术表现力，拓宽了观众的观赏体验，也为演艺市场开辟了新的发展方向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fxiec-tre-1-9251-8997.jpg&q=75" alt="马戏剧目《我的村庄》（Làng tôi）堪称新马戏发展的一座里程碑。图自 Lune Production"></div><p align="center"><em>马戏剧目《我的村庄》（Làng tôi）堪称新马戏发展的一座里程碑。图自 Lune Production</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_13/xiec-tre-1-9251-8997.jpg?w=800&ssl=1&quality=75" alt="马戏剧目《我的村庄》（Làng tôi）堪称新马戏发展的一座里程碑。图自 Lune Production"></div><p align="center"><em>马戏剧目《我的村庄》（Làng tôi）堪称新马戏发展的一座里程碑。图自 Lune Production</em></p>
 
 20世纪70年代在法国开展的探索实践，为20世纪80年代末兴起的“新马戏”潮流奠定了基础，也为当代马戏的发展开辟了道路。传统马戏往往突出杂技翻腾、抛接或空中飞人等单项技艺，而新马戏则将这些技艺融于同一舞台，让表演、舞蹈与音乐共同服务于叙事或主题表达。这一编排模式从欧洲起步，逐步得到世界各地的广泛接纳。
 
 编排方式的革新也伴随着对科技与题材的积极探索。在德国，龙卡利马戏团（Roncalli）运用全息三维投影技术在舞台上重现大象、骏马等动物形象，取代了真动物表演。在比利时，Circumstances艺术团直接从演员自身经历中汲取创作素材，例如由53至67岁演员出演的剧目《辉煌之躯》（Glorious Bodies），便以身体随岁月发生的自然变化为核心主题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2F2-xiec-tre-5594-1903.jpg&q=75" alt="2-xiec-tre.jpg"></div><p align="center"><em>2-xiec-tre.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_13/2-xiec-tre-5594-1903.jpg?w=800&ssl=1&quality=75" alt="2-xiec-tre.jpg"></div><p align="center"><em>2-xiec-tre.jpg</em></p>
 
 马戏剧目《我的村庄》源于21世纪00年代中期的艺术探索，巧妙运用竹子既作为攀爬、翻腾的杂技道具，又搭建出越南北部乡村的舞台意境。图自Vietnam+
 
@@ -1580,7 +1610,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 在越南，马戏剧目《我的村庄》（Làng tôi）堪称新马戏发展的一座里程碑。该剧源于21世纪00年代中期的艺术探索，巧妙运用竹子既作为攀爬、翻腾的杂技道具，又搭建出越南北部乡村的舞台意境；在舞台之上，杂技动作与音乐水乳交融，生动再现了当地民众的劳作与生活节奏。这一编排理念随后在《À Ố秀》（À Ố show）和《Teh Dar》（格贺族语意为“围成圆圈”）中得到进一步延续与升华——前者展现越南南部从乡村到都市的变迁律动，后者则将高空杂技与传统民族乐器演奏相结合，勾勒出西原地区独特的文化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fxiec-tre-3-7143-1114.jpg&q=75" alt="xiec-tre-3.jpg"></div><p align="center"><em>xiec-tre-3.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_13/xiec-tre-3-7143-1114.jpg?w=800&ssl=1&quality=75" alt="xiec-tre-3.jpg"></div><p align="center"><em>xiec-tre-3.jpg</em></p>
 
 2012年成立于胡志明市的艺术企业Lune Production不仅推动《我的村庄》走向国际舞台（该剧在2009—2012年间于海外演出逾300场），还制作了《À Ố秀》和《Teh Dar》，开展常态化演出并组织多部作品赴海外巡演。据越南文体与旅游部统计，2015—2017年间，《À Ố秀》演出近200场，吸引国际观众逾15万人次；结束欧洲巡演后，《Teh Dar》受邀参加了在中国香港举办的“亚艺无疆”艺术节。
 
@@ -1706,7 +1736,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 越南牛肉河粉、南部牛肉米线、河内烤肉米线等五道特色美食入选Taste Atlas评选的2027年全球百大美食榜单，凭借丰富的食材搭配和独特的风味，再次展现越南饮食文化的魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_17%2Fbun-bo-5312-4604.jpg&q=75" alt="南部牛肉米线。 图自越通社Vietnam+"></div><p align="center"><em>南部牛肉米线。 图自越通社Vietnam+</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_17/bun-bo-5312-4604.jpg?w=800&ssl=1&quality=75" alt="南部牛肉米线。 图自越通社Vietnam+"></div><p align="center"><em>南部牛肉米线。 图自越通社Vietnam+</em></p>
 
 据越通社报道，12月16日，国际美食网站Taste Atlas正式公布2026—2027年度美食奖（Taste Atlas Awards 26/27）评选结果。在2027年全球百大美食榜单中，越南共有五道美食上榜，分别是牛肉河粉、河内烤肉米线、烤肉米粉、南部牛肉干拌米线和烧肉面包。
 
@@ -1720,7 +1750,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 排名第53位的是越南传统美食牛肉河粉。这道经典汤粉以牛肉和牛骨熬制汤底，通常选用牛骨、牛腱肉和牛尾等食材长时间炖煮，使汤汁鲜香醇厚。食客可根据喜好选择牛胸肉、牛腩、牛百叶、鲜牛肉片、牛筋或牛肉丸等配料。牛肉河粉的独特风味还离不开多种香料的调和，包括肉桂、八角、草果和芫荽籽。热腾腾的河粉上桌时，通常配以香菜、洋葱片和葱花；豆芽、青柠、鲜辣椒、黑酱和辣椒酱则另行盛放，供食客根据个人口味添加。鲜香的汤底、柔软的河粉与不同部位牛肉的丰富口感相互衬托，构成这道美食经久不衰的魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwpzBgypUBeShFjrBOp1heCJ6fXBPUc5G3T5R-GZy427qp%2Fbun-cha.jpg.avif&q=75" alt="河内烤肉米线 图自Vietnam+"></div><p align="center"><em>河内烤肉米线 图自Vietnam+</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwpzBgypUBeShFjrBOp1heCJ6fXBPUc5G3T5R-GZy427qp/bun-cha.jpg.avif?w=800&ssl=1&quality=75" alt="河内烤肉米线 图自Vietnam+"></div><p align="center"><em>河内烤肉米线 图自Vietnam+</em></p>
 
 排名第55位的是河内烤肉米线。这道与河内饮食文化紧密相连的特色美食，以烤猪肉搭配米线和新鲜蔬菜，风味独具。按照Taste Atlas的介绍，一份传统烤肉米线通常包括一碗盛有烤猪肉的鱼露蘸汁、一盘米线，以及紫苏、生菜、香菜和空心菜等新鲜蔬菜。食用时，将米线和蔬菜蘸入汤汁，烤肉的焦香、鱼露的酸甜与香草的清新相互融合，令人回味。
 
@@ -1738,7 +1768,7 @@ Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河
 
 *2026-12-17 11:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8973-295-8773.jpeg&q=75" alt="富国国际机场旅客吞吐量突破760万人次。图自越通社"></div><p align="center"><em>富国国际机场旅客吞吐量突破760万人次。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8973-295-8773.jpeg?w=800&ssl=1&quality=75" alt="富国国际机场旅客吞吐量突破760万人次。图自越通社"></div><p align="center"><em>富国国际机场旅客吞吐量突破760万人次。图自越通社</em></p>
 
 据越通社报道，移交太阳集团（Sun Group）管理与运营不到一年，富国国际机场旅客吞吐量已创历史新高，突破760万人次，较2025年全年增长28%。
 
@@ -1782,17 +1812,17 @@ Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75" alt="SGGP Online"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75" alt="SGGP Online"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75" alt="SGGP Đầu tư Tài chính"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75" alt="SGGP Đầu tư Tài chính"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75" alt="SGGP Thể Thao"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75" alt="SGGP Thể Thao"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75" alt="English Edition"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75" alt="English Edition"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=800&ssl=1&quality=75" alt="SGGP Epaper"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75" alt="SGGP Epaper"></div><p align="center"><em>SGGP Epaper</em></p>
 
 : 阮玉英、范文长、裴氏红霜、张德义、范氏云英、杨文光、阮德显、阮克强、陈嘉宝
 
@@ -1832,15 +1862,15 @@ quangcaohoavan09@gmail.com;
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75" alt="SGGP Online"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75" alt="SGGP Online"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75" alt="SGGP Đầu tư Tài chính"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75" alt="SGGP Đầu tư Tài chính"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75" alt="SGGP Thể Thao"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75" alt="SGGP Thể Thao"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75" alt="English Edition"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75" alt="English Edition"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75" alt="SGGP Epaper"></div><p align="center"><em>SGGP Epaper</em></p>
 
@@ -1882,17 +1912,17 @@ quangcaohoavan09@gmail.com;
 
 越南国会主席陈青敏与俄罗斯联邦委员会主席瓦莲金娜·马特维延科举行会谈
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75" alt="SGGP Online"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75" alt="SGGP Online"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75" alt="SGGP Đầu tư Tài chính"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75" alt="SGGP Đầu tư Tài chính"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75" alt="SGGP Thể Thao"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75" alt="SGGP Thể Thao"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75" alt="English Edition"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75" alt="English Edition"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://i3.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=800&ssl=1&quality=75" alt="SGGP Epaper"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75" alt="SGGP Epaper"></div><p align="center"><em>SGGP Epaper</em></p>
 
 : 阮玉英、范文长、裴氏红霜、张德义、范氏云英、杨文光、阮德显、阮克强、陈嘉宝
 
@@ -2674,7 +2704,7 @@ quangcaohoavan09@gmail.com;
 
 为确保2026年胡志明市体育表彰活动的交通秩序安全，胡志明市公安厅交警科通报，自12月17日上午起调整市中心部分街道交通组织。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_17%2F2aobork4xxarltd7gylnxuegr10zofh3dpvk3nm8-5788-4283.jpg&q=75" alt="胡志明市交警在市中心区域疏导交通"></div><p align="center"><em>胡志明市交警在市中心区域疏导交通</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_17/2aobork4xxarltd7gylnxuegr10zofh3dpvk3nm8-5788-4283.jpg?w=800&ssl=1&quality=75" alt="胡志明市交警在市中心区域疏导交通"></div><p align="center"><em>胡志明市交警在市中心区域疏导交通</em></p>
 
 具体是，12月17日（周四），胡志明市中心区域将举行一系列活动，包括：
 
@@ -2712,9 +2742,9 @@ quangcaohoavan09@gmail.com;
 
 这是响应“500个昼夜加大烈士遗骸搜寻、归集和身份确认工作力度”行动的活动之一，旨在迎接荣军烈士节80周年（1947年7月27日—2027年7月27日）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fkpuouht%2F2026_12_16%2F1797411818897-3873217365245460346-3873217365245460346-cee9e1578383922121b539a917b6e50d-3416-9920.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/kpuouht/2026_12_16/1797411818897-3873217365245460346-3873217365245460346-cee9e1578383922121b539a917b6e50d-3416-9920.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fkpuouht%2F2026_12_16%2F1797411818829-3873217365245460346-3873217365245460346-b0bbcfa512fb5124ee9a612e272c41ae-7457-5214.jpg.webp&q=75" alt="两名烈士的遗骸被送往巴地—头顿烈士陵园安葬。"></div><p align="center"><em>两名烈士的遗骸被送往巴地—头顿烈士陵园安葬。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/kpuouht/2026_12_16/1797411818829-3873217365245460346-3873217365245460346-b0bbcfa512fb5124ee9a612e272c41ae-7457-5214.jpg.webp?w=800&ssl=1&quality=75" alt="两名烈士的遗骸被送往巴地—头顿烈士陵园安葬。"></div><p align="center"><em>两名烈士的遗骸被送往巴地—头顿烈士陵园安葬。</em></p>
 
 ﻿两名烈士的遗骸被送往巴地—头顿烈士陵园安葬。
 
@@ -2734,13 +2764,13 @@ quangcaohoavan09@gmail.com;
 
 在胡志明市，贯彻落实中央指示精神，本市已完成核查并批准了62位“越南英雄母亲”和507名重号荣军（身体伤残率达从81%以上）的受赠名单，他们将获得Vingroup集团提供的铭恩慰问礼品，其中包括住房修缮建设辅助或赠送存折，每份铭恩慰问礼品价值均为10亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fanh-so-noi-vu-tphcm-phoi-hop-quy-thien-tam-tap-doan-vingroup-to-chuc-le-trao-tang-so-tiet-kiem-3381-7608.jpg&q=75" alt="1- Sở Nội vụ TPHCM phối hợp Quỹ Thiện Tâm (Tập đoàn Vingroup) tổ chức lễ trao tặng sổ tiết kiệm.jpg"></div><p align="center"><em>1- Sở Nội vụ TPHCM phối hợp Quỹ Thiện Tâm (Tập đoàn Vingroup) tổ chức lễ trao tặng sổ tiết kiệm.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/anh-so-noi-vu-tphcm-phoi-hop-quy-thien-tam-tap-doan-vingroup-to-chuc-le-trao-tang-so-tiet-kiem-3381-7608.jpg?w=800&ssl=1&quality=75" alt="1- Sở Nội vụ TPHCM phối hợp Quỹ Thiện Tâm (Tập đoàn Vingroup) tổ chức lễ trao tặng sổ tiết kiệm.jpg"></div><p align="center"><em>1- Sở Nội vụ TPHCM phối hợp Quỹ Thiện Tâm (Tập đoàn Vingroup) tổ chức lễ trao tặng sổ tiết kiệm.jpg</em></p>
 
 ﻿胡志明市内务厅与Vingroup集团善心基金会配合举行存折赠送仪式。图：芳鸾
 
 Vingroup集团善心基金会代表冯氏美丽在仪式上表达了对革命先辈无私奉献的深切感激，特别是对那些为祖国独立与自由献出部分身躯的伤残军人致以崇高敬意，正是他们的牺牲奉献换来了当今世代在和平环境中生活、学习与工作的幸福时光。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2F1-thuong-binh-14-6798-7810-4128-5723.jpeg&q=75" alt="2-thuong-binh-14-6798-7810.jpeg"></div><p align="center"><em>2-thuong-binh-14-6798-7810.jpeg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_16/1-thuong-binh-14-6798-7810-4128-5723.jpeg?w=800&ssl=1&quality=75" alt="2-thuong-binh-14-6798-7810.jpeg"></div><p align="center"><em>2-thuong-binh-14-6798-7810.jpeg</em></p>
 
 ﻿Vingroup集团善心基金会代表冯氏美丽向重号荣军赠送价值10亿元的存折。图：芳鸾
 
@@ -2756,7 +2786,7 @@ Vingroup集团善心基金会代表冯氏美丽在仪式上表达了对革命先
 
 胡志明市茉莉园坊人委会近日发布通知，就吴嘉嗣公寓楼群改造重建计划草案征询公寓所有者和使用者的意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2Fc8fb2f06c4b944e71da8-1497-8884-5993-5009.jpg&q=75" alt="吴嘉嗣公寓楼群现有17栋楼需要改造重建。图：廷裕"></div><p align="center"><em>吴嘉嗣公寓楼群现有17栋楼需要改造重建。图：廷裕</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_16/c8fb2f06c4b944e71da8-1497-8884-5993-5009.jpg?w=800&ssl=1&quality=75" alt="吴嘉嗣公寓楼群现有17栋楼需要改造重建。图：廷裕"></div><p align="center"><em>吴嘉嗣公寓楼群现有17栋楼需要改造重建。图：廷裕</em></p>
 
 吴嘉嗣旧公寓楼群共有17栋楼（建于1975年以前）和2块空地，现有住房2152套。
 
@@ -2773,25 +2803,3 @@ Vingroup集团善心基金会代表冯氏美丽在仪式上表达了对革命先
 预计，项目将于2027年启动，分3个阶段实施，并于2036年完工。其中，首栋公寓楼重建工程预计于2028年第一季度启动，其余各栋楼的重建工作将持续至2033年第四季度。
 
 標籤：茉莉园坊、吴嘉嗣、公寓楼群、改造重建计划、征求居民意见、胡志明市、补偿系数K、原地安置、社会住房、西贡解放日报
-
-
----
-### 北部各省市面临严寒、极寒及冰冻天气风险
-
-*2026-12-16 16:14｜福厚*
-
-据国家气象水文预报中心消息，目前冷空气已影响北部各省和清化省。北部山区部分地区气温已降至11摄氏度以下。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2F1k9uqad7p-8s14a0-4903-9885-6854-5518.jpeg&q=75" alt="预计即将到来的冷空气可能导致大范围严寒，并伴有冰冻风险。资料图"></div><p align="center"><em>预计即将到来的冷空气可能导致大范围严寒，并伴有冰冻风险。资料图</em></p>
-
-预计从12月19日夜间至22日，北部和清化省将继续出现大范围寒冷天气，山区将出现严寒。日平均气温普遍为11至13摄氏度。高山地区部分地方气温可能降至8摄氏度以下，有出现冰冻和霜冻的风险。
-
-12月16日下午，国家民事防护指委会发文，要求北部至清化省各省、市人委会采取措施，应对寒冷和严寒天气。
-
-各地方应检查应对预案，指导民众做好健康防护，尤其要关注寄宿学校的学生。指委会提醒民众不要在密闭房间内使用煤炉取暖，以免危及生命安全。
-
-指导养殖户加固、遮蔽畜禽圈舍，储备饲料，为家畜、家禽做好保暖和疫病防控工作；同时采取措施，保护水稻、蔬菜及其他农作物生产。
-
-指委会还要求加强信息发布和宣传，向民众普及应对寒冷、严寒天气的技能，保持值班制度，并定期向国家民事防护指委会报告情况。
-
-標籤：北部各省市、严寒、极寒、冰冻、霜冻、冷空气、国家气象水文预报中心、清化省、国家民事防护指委会、西贡解放日报

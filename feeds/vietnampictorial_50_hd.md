@@ -1278,11 +1278,17 @@
 
 谈及新闻机构改革与调整，阮德利表示，越南已在全国范围内推进新闻机构精简整合，以适应新的组织模式，对规模较小、职能重叠的机构进行合并或重组，同时集中力量打造主力新闻机构。他还高度评价中国报业集团特别是地方报业集团的模式，认为其在构建报业联合体、开展多媒体内容生产和发展现代传播平台方面具有借鉴意义。（完）
 
+推动文化产业和旅游业发展的数字平台与创新举措
+
+数字平台与创新举措的发布，旨在推动文化产业和旅游业数字生态系统建设，拓展市场空间，提升产业价值，宣传推广越南国家形象和越南人民风貌。
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议"></div>
+
+越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议
+
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=1200&ssl=1&quality=75" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div>
 
 国会主席陈青敏：不让实践等体制 不让体制等国会
-
-12月17日上午，越共中央政治局委员、国会主席陈青敏在国会大厦主持召开国会各机关和国会办公厅2026年工作总结暨2027年重点任务部署会议。
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=1200&ssl=1&quality=75" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div>
 
@@ -1297,14 +1303,6 @@
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=1200&ssl=1&quality=75" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div>
 
 越南向巴拿马提供5万美元紧急人道主义援助
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=1200&ssl=1&quality=75" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div>
-
-越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=1200&ssl=1&quality=75" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div>
-
-2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -1434,11 +1432,17 @@
 
 对于出境前检测结果未呈阴性的人员：从入境口岸到居住地的过程中，尽可能减少沿途停车；避免与周围的人密切接触。
 
+推动文化产业和旅游业发展的数字平台与创新举措
+
+数字平台与创新举措的发布，旨在推动文化产业和旅游业数字生态系统建设，拓展市场空间，提升产业价值，宣传推广越南国家形象和越南人民风貌。
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议"></div>
+
+越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议
+
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=1200&ssl=1&quality=75" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div>
 
 国会主席陈青敏：不让实践等体制 不让体制等国会
-
-12月17日上午，越共中央政治局委员、国会主席陈青敏在国会大厦主持召开国会各机关和国会办公厅2026年工作总结暨2027年重点任务部署会议。
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=1200&ssl=1&quality=75" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div>
 
@@ -1453,14 +1457,6 @@
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=1200&ssl=1&quality=75" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div>
 
 越南向巴拿马提供5万美元紧急人道主义援助
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=1200&ssl=1&quality=75" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div>
-
-越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=1200&ssl=1&quality=75" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div>
-
-2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2614,6 +2610,8 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 明天（2026年10月7日），中央委员会将按照议程继续召开会议。（完）
 
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议"></div><p align="center"><em>越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议</em></p>
+
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=1200&ssl=1&quality=75" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div><p align="center"><em>国会主席陈青敏：不让实践等体制 不让体制等国会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=1200&ssl=1&quality=75" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div><p align="center"><em>越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用</em></p>
@@ -2625,8 +2623,6 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=1200&ssl=1&quality=75" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div><p align="center"><em>越南向巴拿马提供5万美元紧急人道主义援助</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=1200&ssl=1&quality=75" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div><p align="center"><em>越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪</em></p>
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=1200&ssl=1&quality=75" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div><p align="center"><em>2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2674,11 +2670,17 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 文章强调，越南在多边论坛特别是APEC框架内组织筹办、积极参与和提出倡议是老挝推进区域一体化进程和拓展对外关系的宝贵经验教训。（完）
 
+推动文化产业和旅游业发展的数字平台与创新举措
+
+数字平台与创新举措的发布，旨在推动文化产业和旅游业数字生态系统建设，拓展市场空间，提升产业价值，宣传推广越南国家形象和越南人民风貌。
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议"></div>
+
+越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议
+
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=1200&ssl=1&quality=75" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div>
 
 国会主席陈青敏：不让实践等体制 不让体制等国会
-
-12月17日上午，越共中央政治局委员、国会主席陈青敏在国会大厦主持召开国会各机关和国会办公厅2026年工作总结暨2027年重点任务部署会议。
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=1200&ssl=1&quality=75" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div>
 
@@ -2693,14 +2695,6 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=1200&ssl=1&quality=75" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div>
 
 越南向巴拿马提供5万美元紧急人道主义援助
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=1200&ssl=1&quality=75" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div>
-
-越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=1200&ssl=1&quality=75" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div>
-
-2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2744,11 +2738,17 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 论坛还围绕完善政策和数字基础设施、发展战略技术、应用人工智能、保障能源安全及推动电子商务绿色可持续发展等议题展开讨论，提出支持中小企业和地方特色产品拓展数字市场、破解数字化转型瓶颈等建议。（完）
 
+推动文化产业和旅游业发展的数字平台与创新举措
+
+数字平台与创新举措的发布，旨在推动文化产业和旅游业数字生态系统建设，拓展市场空间，提升产业价值，宣传推广越南国家形象和越南人民风貌。
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议"></div>
+
+越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议
+
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=1200&ssl=1&quality=75" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div>
 
 国会主席陈青敏：不让实践等体制 不让体制等国会
-
-12月17日上午，越共中央政治局委员、国会主席陈青敏在国会大厦主持召开国会各机关和国会办公厅2026年工作总结暨2027年重点任务部署会议。
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=1200&ssl=1&quality=75" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div>
 
@@ -2763,14 +2763,6 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=1200&ssl=1&quality=75" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div>
 
 越南向巴拿马提供5万美元紧急人道主义援助
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=1200&ssl=1&quality=75" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div>
-
-越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
-
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=1200&ssl=1&quality=75" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div>
-
-2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
