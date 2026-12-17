@@ -2,7 +2,7 @@
 
 *2026-12-17 08:56*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__pNZbkxE.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__pNZbkxE.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月16日，卡巴尔通讯社） 据卡巴尔通讯社报道，来自国外的侨汇在吉尔吉斯斯坦经济中发挥着显著作用，支撑着许多家庭的收入和国内消费需求。同时，其影响超出家庭预算范围，还涉及贸易、服务业和外汇市场。这些资金对国家经济有多重要，以及有哪些降低依赖的可能性，请看以下材料。
 
@@ -46,7 +46,7 @@
 
 *2026-12-17 08:31*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__ppC9LdH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ppC9LdH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦选手在塔什干亚洲击剑杯赛上夺得历史性金牌
 
@@ -66,7 +66,7 @@
 
 *2026-12-17 08:27*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__Yl4EQwe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Yl4EQwe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 巴雷克奇—马克马尔铁路计划2032年前完工
 
@@ -88,7 +88,7 @@
 
 *2026-12-16 16:14*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__yoTyO0i.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__yoTyO0i.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦国防部新闻处消息，在国家按揭计划框架内，165名吉尔吉斯斯坦武装力量军人领取了新住房钥匙。
 
@@ -112,7 +112,7 @@
 
 *2026-12-16 16:12*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__JJDyiK3.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__JJDyiK3.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉总统：2027至2028年将有8万排队家庭获得住房
 
@@ -140,7 +140,7 @@
 
 *2026-12-17 08:40*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__Ke7COnz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Ke7COnz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦文化、信息和青年政策部消息，比什凯克举行了上合组织文化人文对话和人民外交框架内“上海合作组织文化一体化中心”国家机构工作展示活动。
 
@@ -160,7 +160,7 @@
 
 *2026-12-17 08:26*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__jhy4Zmc.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__jhy4Zmc.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 2026年吉尔吉斯斯坦道路行业采购140多台专用设备
 
@@ -186,7 +186,7 @@
 
 *2026-12-17 08:50*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__luDLyQu.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__luDLyQu.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月16日，卡巴尔通讯社） 据吉尔吉斯斯坦交通和通信部消息，吉尔吉斯斯坦与巴基斯坦拟发展交通物流合作，包括增加货运量和扩大巴基斯坦海港的使用。
 
@@ -206,7 +206,7 @@
 
 *2026-12-17 08:42*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__WoW9YF3.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__WoW9YF3.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦交通和通信部副部长巴克特卢·蒙别科夫向卡巴尔通讯社介绍，作为穿越布姆峡谷公路的替代方案，托克马克—沙姆希—科奇科尔替代路线因地形复杂正在接受详细研究。该路段需要建设大型隧道。
 
@@ -226,7 +226,7 @@
 
 *2026-12-17 08:37*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__kKggMtn.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__kKggMtn.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦最高议会通过2027—2029年预算法案
 
@@ -250,7 +250,7 @@
 
 *2026-12-17 08:35*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__nTCwnme.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__nTCwnme.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月16日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会消息，比什凯克公共交通司机短缺问题持续存在。为解决这一问题，市政府正考虑从哈萨克斯坦和乌兹别克斯坦引进专业人员的可能性。比什凯克市长艾别克·朱努沙利耶夫12月16日在吉最高议会会议上通报了这一情况。
 
@@ -292,7 +292,7 @@
 
 *2026-12-17 08:25*
 
-<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__gK6DFUz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__gK6DFUz.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 2026年吉尔吉斯斯坦道路建设和维修拨款超过620亿索姆
 
@@ -618,49 +618,47 @@
 
 
 ---
-### 萨德尔·扎帕罗夫就中国地震表示哀悼
+### 卡瑟马利耶夫主张在独联体框架内启动新工业项目
 
-*2026-12-15 08:24*
+*2026-12-12 15:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__KaVshIw.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__BtxCANa.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-据吉尔吉斯斯坦总统办公厅消息，吉尔吉斯斯坦总统萨德尔·扎帕罗夫就破坏性地震造成大量人员伤亡，向中华人民共和国主席习近平致慰问电。
+（比什凯克，12月11日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，吉尔吉斯斯坦内阁总理阿德尔别克·卡瑟马利耶夫在莫斯科举行的独联体国家政府首脑理事会例行会议上表示，必须扩大独联体国家间贸易经济合作、发展工业协作并落实联合投资项目。
 
-（比什凯克，12月14日，卡巴尔通讯社）
+据他介绍，吉尔吉斯斯坦经济增长为扩大相互贸易、加强生产领域合作和落实联合项目创造了新机遇。
 
-国家元首表示：“我怀着深切悲痛获悉甘肃省白银市会宁县发生地震造成人员遇难的消息。我谨代表吉尔吉斯共和国人民并以我个人名义，向遇难者亲属表示诚挚哀悼，分担他们的悲痛，并祝愿所有伤者早日康复。”
+内阁总理强调，对没有直接出海口的吉尔吉斯斯坦而言，货物畅通运输、运输路线稳定和缩短交货期限尤为重要。
 
-吉尔吉斯斯坦总统萨德尔·扎帕罗夫向塞尔维亚总统表示哀悼
+因此，他建议在独联体框架内编制相互贸易和货运障碍清单，并制定消除障碍的具体措施。此外，他指出加快向电子单据流转过渡和简化企业行政程序的重要性。
 
-扎帕罗夫总统向奥什和新波克罗夫卡事故遇难者家属表示哀悼
+卡瑟马利耶夫强调，发展工业协作也是优先方向之一，并建议2027年编制有商界和金融机构参与的联合生产项目清单。
 
-吉尔吉斯斯坦总统萨德尔·扎帕罗夫就印度客机失事向印度总理致慰问电
+据他介绍，必须扩大加工工业、机械制造、建筑材料生产等领域的合作。
+
+此外，他指出发展交通领域合作、扩大多式联运、引入电子运输单据和改善运输与监管机构互动的重要性。
+
+会议期间，内阁总理称旅游业是经济合作的前景方向之一。
+
+据他数据，2025年访吉游客超过500万人次，直接投资额超过8700万美元。
 
 
 ---
-### 欧亚经济联盟农工综合体合作项目或获额外财政支持
+### 吉总理阿德尔别克·卡瑟马利耶夫抵达莫斯科进行工作访问
 
-*2026-12-11 13:30*
+*2026-12-10 07:29*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__D4dCnRF.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__anHMdRW.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-欧亚经济联盟农工综合体合作项目或获额外财政支持
+吉总理阿德尔别克·卡瑟马利耶夫抵达莫斯科进行工作访问
 
-据吉尔吉斯斯坦内阁消息，吉尔吉斯斯坦内阁总理阿德尔别克·卡瑟马利耶夫在莫斯科举行的欧亚政府间理事会例行会议上表示，欧亚经济联盟正在研究将合作项目财政支持机制扩展至农工综合体的可能性。
+据吉尔吉斯斯坦内阁消息，吉尔吉斯共和国内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫抵达俄罗斯联邦莫斯科进行工作访问。
 
-（比什凯克，12月11日，卡巴尔通讯社）
+工作访问期间，阿德尔别克·卡瑟马利耶夫将参加吉尔吉斯斯坦-俄罗斯政府间委员会第27次会议、欧亚政府间理事会例行会议以及独联体政府首脑理事会例行会议。
 
-据他介绍，有效利用金融工具对发展伙伴关系和落实联盟国家联合倡议十分必要。
+吉尔吉斯斯坦总统扎帕罗夫抵达莫斯科进行工作访问
 
-卡瑟马利耶夫指出：“我们将支持合作项目机制扩展至农工综合体并为此修改相关规定视为重要步骤之一。”
-
-此外，卡瑟马利耶夫通报，欧亚经济联盟正在积极筹备启动共同电力市场。
-
-他强调，联盟国家的联合决定不仅应作出，还应在实践中有效落实，确保其经济可持续发展。
-
-吉议会委员会批准修改欧亚经济联盟协议以支持农业合作
-
-吉尔吉斯斯坦与欧亚经济联盟国家相互贸易增长1.3%
+吉总理阿德尔别克·卡瑟马利耶夫抵达伊朗进行工作访问
 
 
 ---
@@ -687,36 +685,6 @@
 他表示相信，讨论中提出的方法和建议将为加强组织成员国之间的伙伴关系和同盟关系提供动力。
 
 会见结束时，马尔伦·马马塔利耶夫感谢弗拉基米尔·普京在传统友好和建设性氛围中进行的富有内容和成效的交谈。
-
-
----
-### 朱马别科夫：“阿拉套度假区”将为各地区旅游业发展开辟新机遇
-
-*2026-12-02 15:15*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__QrzG91G.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-朱马别科夫：“阿拉套度假区”将为各地区旅游业发展开辟新机遇
-
-吉尔吉斯斯坦最高议会议员达斯坦·朱马别科夫在项目一期开业仪式上向卡巴尔通讯社表示，山地滑雪场“阿拉套度假区”的开业将为吉尔吉斯斯坦旅游业发展和全年吸引游客到各地区创造新机遇。
-
-据他介绍，项目实施将为冬季和夏季旅游发展提供动力。具体而言，度假区发展可能促进附近村庄出现旅游村，为当地居民创造额外机会。
-
-该议员表示：“这首先将促进吉尔吉斯斯坦冬季旅游发展。同时，在夏季，附近村庄完全有可能出现旅游村以吸引游客。”
-
-他还强调，未来一两年内所有滑雪道建设完成后，“阿拉套度假区”可能成为中亚领先的滑雪综合体之一。
-
-朱马别科夫称该项目是对国家旅游业的大型投资，并感谢总统萨德尔·扎帕罗夫的倡议和启动项目实施。
-
-塔兰特·马梅托夫：“阿拉套度假区”将全年吸引游客到吉尔吉斯斯坦
-
-“阿拉套度假区”开业活动将由3000名内务部人员保障安全
-
-“阿拉套度假区”在日尔加兰举行盛大开业活动——图片报道
-
-比什凯克设立观看著名“阿拉套度假区”开业直播区
-
-萨德尔·扎帕罗夫携夫人到“阿拉套度假区”滑雪
 
 
 ---

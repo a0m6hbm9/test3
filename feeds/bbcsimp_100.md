@@ -20,7 +20,7 @@
 
 香港大學學者黃裕舜（Brian Wong）向BBC中文表示，特朗普在這次會晤中很可能重申了一些他相信能夠安撫習近平的說法，包括在台灣問題上的表態，以及強調自己與習近平的私人友誼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36f4%2Flive%2F0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F56d4%2Flive%2F16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
 
@@ -104,7 +104,7 @@ G20輪值主席國現由英國接任，明年11月的峰會將在曼徹斯特舉
 
 他稱，烏克蘭戰爭「並非入侵」，而是旨在保障當地民眾自決權的行動。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36f4%2Flive%2F0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F56d4%2Flive%2F16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 這番言論引發多名歐洲領導人相繼譴責普京，指俄羅斯是戰事的始作俑者，而普京一人便能結束戰爭。
 
@@ -235,6 +235,8 @@ G20峰會宣言呼籲結束持續中的衝突，並確保包括霍爾木茲海�
 過去兩星期的事態發展，至少讓我們明白了一件事：政府一度提出將電視牌照費擴展至串流平台訂戶，卻在遭到強烈反對後擱置方案。這反映不滿聲音並非只來自少數一向反對BBC、但敢於高聲表達意見的人。
 
 還有不少人原本未必特別關注這個問題，但如今被要求認真思考時，也開始懷疑，在娛樂和資訊選擇近乎無限的今天，BBC究竟還有多大價值，以及自己所付的錢是否物有所值。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F56d4%2Flive%2F16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 這些反對聲音相當響亮。到目前為止，除了政府官員，許多支持BBC的人士卻未有積極站出來，宣揚BBC的價值和重要性。
 
@@ -570,7 +572,7 @@ Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長�
 
 競爭對手OpenAI的行政總裁薩姆·奧爾特曼（Sam Altman）也表示，他相信奇點已非常接近。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36f4%2Flive%2F0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F56d4%2Flive%2F16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 不過，也有人認為這些言論只是企業為旗下產品製造的營銷噱頭。
 
@@ -906,7 +908,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 特斯拉對獲得批准表示歡迎，並指「目前尚未有進一步消息公布這套軟件何時會在英國推出，但我們認為這是朝着在英國推出邁出了積極的一步。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F36f4%2Flive%2F0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg.webp&q=75" alt="克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。"></div><p align="center"><em>克柔伊坐在高壓氧治療艙內。艙體是一個金屬箱，裏面設有皮椅。她戴著連接氧氣供應管道的面罩，正用左手調整面罩。她身穿牛仔襯衫，左臂戴著黑色腕帶，用來固定Whoop健康追蹤器。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F56d4%2Flive%2F16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg.webp&q=75" alt="插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。"></div><p align="center"><em>插畫中，一個人捧著一個巨大的細胞，細胞內畫有希臘神話中的嵌合怪獸。</em></p>
 
 該公司表示，這套系統「允許客戶的車輛在司機主動監督、只需極少干預的情況下，幾乎可以駕駛到任何地方」。
 

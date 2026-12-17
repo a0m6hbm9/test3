@@ -1,3 +1,127 @@
+### 两款Tasti品牌零食或含金属线 食品局下令召回
+
+*2026-12-17 10:45｜8world*
+
+摘要：两款Tasti品牌Snak Logs零食可能含有金属线，新加坡食品局已指示进口商召回受影响产品。
+
+受影响产品为240克装的角豆涂层杏桃口味及水果坚果口味零食，最佳食用日期分别为2027年8月19日至22日，以及2027年8月17日至19日。
+
+食品局提醒消费者不要食用相关产品。若已食用并对健康状况感到担忧，应寻求医疗建议。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_104456.png%3Fitok%3Diqi0eMkr&q=75" alt="两款Tasti品牌Snak Logs零食可能含有金属线，新加坡食品局下令将其回收。（图：新西兰初级产业部）"></div>
+
+两款Tasti品牌Snak Logs零食可能含有金属线，新加坡食品局下令将其回收。（图：新西兰初级产业部）
+
+两款Tasti品牌Snak Logs零食可能含金属线（metal wire），被新加坡食品局下令召回。
+
+食品局今天（17日）发文告说，新西兰初级产业部发出召回通报，指这两款产品可能含有金属线。
+
+作为预防措施，食品局已指示进口商冷藏公司和Home & Health Distributors Pte Ltd召回受影响产品。相关的召回工作正在进行中。
+
+受影响的产品分别是240克装的角豆涂层杏桃口味零食（Carob Coated Apricot）和水果坚果口味零食（Carob Coated Fruit and Nut），最佳食用日期分别为2027年8月19日到22日，以及2027年8月17日到19日。
+
+食品局提醒，根据《食品销售法令》，已知存在食用安全问题的食品不得出售。
+
+已购买相关产品的消费者不应食用；若已经食用并对健康状况感到担忧，应求医。消费者如有疑问，可向购买地点查询。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_104606.png%3Fitok%3Dam2toDyN&q=75" alt="两款Tasti品牌Snak Logs产品可能含有金属线等异物。（图：新西兰初级产业部）"></div>
+
+两款Tasti品牌Snak Logs产品可能含有金属线等异物。（图：新西兰初级产业部）
+
+標籤：新加坡、Singapore、新加坡食品局、金属线、回收
+
+
+---
+### 香港规定个资外泄须48小时内通报 违规最高罚款800万港元
+
+*2026-12-17 11:10｜8world*
+
+摘要：香港拟规定机构发现个人资料外泄后48小时内通报监管机构和受影响人士。
+
+违规者最高可罚800万港元；大型机构罚款可达本地营业额10%。
+
+修订建议也拟直接监管第三方资料处理服务商，并涵盖企业使用自动化AI工具处理个人资料。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_111122.png%3Fitok%3DpyX7rDIo&q=75" alt="个人资料私隐专员公署。（图：无线新闻）"></div><p align="center"><em>个人资料私隐专员公署。（图：无线新闻）</em></p>
+
+为应付近期接连发生的网络攻击事件，香港政府拟议规定机构在发现个人资料外泄后的48小时内，必须通知私隐监管机构和受影响人士，否则可能面对高达800万港元，约相等于133万新元的罚款。
+
+如果机构上一财政年度在当地的营业额超过8000万港元，罚款则可达到营业额的10%。
+
+《香港电台》报道，香港政制及内地事务局和个人资料私隐专员公署公布相关条例的修订建议时说，当局发现，一些机构在得知资料外泄后，最长拖延四个月才作出通报，或在通报时只提供有限资料，以避免损害企业声誉及减轻法律责任。
+
+另一项建议是直接监管负责处理企业资料的第三方服务供应商。
+
+当局指出，近期多起大规模资料外泄事故涉及第三方服务供应商出错或疏忽。由于资料处理机构可能同时为多家企业提供服务，单一安全事故就可能导致多方资料同时外泄。
+
+不过，根据现行制度，私隐监管机构只能向聘用第三方服务供应商的机构，发出执行通知，而不能直接向这些服务供应商采取有关执法行动。
+
+此外，企业使用自动化人工智能工具处理所收集的个人资料，也将受到监管。
+
+香港今年头11个月，共接到345起资料外泄事故的通报，年比增加53%。
+
+標籤：个资外泄、personal information、information leaking、网络攻击、香港
+
+
+---
+### 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评
+
+*2026-12-17 10:33｜8world*
+
+摘要：日本熊本市一家螃蟹料理餐馆拒接新加坡等4地顾客引争议，店主17日再发文回应。
+
+店主称事件源于4名新加坡顾客用餐前1小时取消订位，餐馆已备好食材，因此宣布拒接新加坡顾客。
+
+店主指餐馆随后遭一星差评，反呛新加坡网民尽管给差评，并称希望改善新加坡人礼仪。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjapan.jpg%3Fitok%3DiaNIrVD2&q=75" alt="日本熊本市一家螃蟹料理餐馆店主再发文，喊话新加坡网民尽管给一星差评。（图：matsuba60 IG)"></div>
+
+日本熊本市一家螃蟹料理餐馆店主再发文，喊话新加坡网民尽管给一星差评。（图：matsuba60 IG)
+
+日本熊本市一家螃蟹料理餐馆日前因宣布拒绝接待包括新加坡在内的四个国家和地区的顾客 ，引发争议。店主如今再发文回应，声称餐馆接连收到一星差评，更直接向新加坡网民喊话，尽管给餐馆一星差评。
+
+店主今天（17日）在Instagram发布手写告示，重述事件经过，指四名新加坡顾客原本预约晚上7点用餐，却在用餐时间前一小时发电邮取消订位，而餐馆当时已准备好食材。
+
+他说，自己因此感到气愤，发文宣布拒绝接待新加坡顾客，之后餐馆的谷歌评论区便接连出现一星差评。
+
+店主以“卑鄙、耍小手段“形容有关行为，并直接向新加坡网民喊话。
+
+“正在看这篇帖文的新加坡人，尽管给一星差评吧。只要给一星，外国人就不会来了，那正是我求之不得的事。”
+
+他还称，谷歌评分不过是花钱就能买到的东西，并调侃自己想成为全日本评分最低的餐馆。
+
+针对有网民指出，并非所有新加坡人都有不当行为，日本人同样也会临时取消订位，店主表示，他并非不能理解这些观点。
+
+不过，他坦言，面对临时取消订位的顾客，他无法若无其事地说：“知道了，欢迎下次再来。”
+
+他认为，正是日本人过于宽容，才让外国人得寸进尺、为所欲为。
+
+他也认为，临时取消订位的顾客可能在其他餐馆做出同样的行为，因此必须好好管教他们，不能纵容这种行为。
+
+店主表示，希望这篇帖文能让新加坡人的礼仪有所改善。
+
+针对早前发布的Instagram帖文被删除，店主强调，自己绝不会主动删除帖文，因为他一点也不觉得心虚。
+
+他也表示不会封锁网民，并称自己行事光明磊落。
+
+店主早前在Instagram发布手写告示，列举部分顾客的不当行为，并宣布拒绝接待来自新加坡、马来西亚、中国大陆和台湾的顾客。
+
+標籤：日本、Japan、店主、发文、新加坡人、拒绝
+
+
+---
 ### 峇厘岛加强酒店及景区安全与游客登记规定 提升救灾能力
 
 *2026-12-17 10:16｜8world*
@@ -287,100 +411,6 @@ international oil price
 此外，居民应避免电源插座超负荷使用，也不应让电子设备在无人看管或夜间充电。香烛和香烟等明火物品也不应无人看管，丢弃前必须确保已经完全熄灭。
 
 標籤：新加坡、Singapore、火灾、义顺、冒浓烟
-
-
----
-### 法国拟最快明年4月 禁止未满15岁者使用社媒
-
-*2026-12-17 09:04｜8world*
-
-法国计划最快从明年4月起，禁止15岁以下的孩童使用社交媒体。法国政府今天（17日）将在内阁会议上，提呈有关法案草案。预计，国民议会将在下个月18日那个星期，展开辩论，之后提交参议院审议。这是法国政府第二度尝试推进社媒禁令法案，并希望能在总统马克龙明年5月任期届满前，落实有关措施。国会早前通过的旧版法案在今年8月中旬，遭宪法委员会推翻，理由是其中部分条款对受影响人士的言论自由构成不必要的侵犯。新版法案不再全面禁止所有社交媒体平台，而是针对那些被认定拥有让年轻人容易上瘾的功能的平台。这些功能包括自动播放视频、无限滚动浏览、与未经用户事先批准的账号互动、推荐用户尚未关注的其他账号等。只要平台具备其中一项功能，就会受到禁令约束。TikTok、Instagram、Facebook等主要社媒平台都将受到影响，但网络百科全书和教育平台不受限制。
-
-摘要：法国计划最快明年4月起，禁止15岁以下孩童使用部分社交媒体。
-
-政府17日提呈新版法案，国民议会预计下月18日那周辩论，再交参议院审议。
-
-新版禁令针对具成瘾功能的平台，TikTok、Instagram、Facebook等受影响；网络百科和教育平台不受限。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_090613.png%3Fitok%3DRZhXFvTB&q=75" alt="法国计划最快从明年4月起，禁止15岁以下的孩童使用社交媒体。（图：法新社）"></div>
-
-法国计划最快从明年4月起，禁止15岁以下的孩童使用社交媒体。（图：法新社）
-
-法国计划最快从明年4月起，禁止15岁以下的孩童使用社交媒体。
-
-法国政府今天（17日）将在内阁会议上，提呈有关法案草案。预计，国民议会将在下个月18日那个星期，展开辩论，之后提交参议院审议。
-
-这是法国政府第二度尝试推进社媒禁令法案，并希望能在总统马克龙明年5月任期届满前，落实有关措施。
-
-国会早前通过的旧版法案在今年8月中旬，遭宪法委员会推翻，理由是其中部分条款对受影响人士的言论自由构成不必要的侵犯。
-
-新版法案不再全面禁止所有社交媒体平台，而是针对那些被认定拥有让年轻人容易上瘾的功能的平台。
-
-这些功能包括自动播放视频、无限滚动浏览、与未经用户事先批准的账号互动、推荐用户尚未关注的其他账号等。只要平台具备其中一项功能，就会受到禁令约束。
-
-TikTok、Instagram、Facebook等主要社媒平台都将受到影响，但网络百科全书和教育平台不受限制。
-
-標籤：社交媒体、social media、儿童、禁止、法国
-
-
----
-### 中国外交部副部长华春莹 再出任新闻发言人
-
-*2026-12-17 08:59｜8world*
-
-摘要：中国国务院新闻办公室公布明年新闻发言人名录，新增多名副部长级发言人。
-
-外交部副部长华春莹时隔一年重回发言人名录。
-
-华春莹曾任外交部发言人14年，是外交部任职时间最长的新闻发言人。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_085733.png%3Fitok%3Dh-l_4Y1c&q=75" alt="外交部副部长华春莹。（图：中新社）"></div><p align="center"><em>外交部副部长华春莹。（图：中新社）</em></p>
-
-中国国务院新闻办公室公布明年的新闻发言人名录，新增多名副部长级发言人，其中包括外交部副部长华春莹。
-
-华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
-
-外交部另外三名发言人是：新闻司司长毛宁，以及副司长林剑和郭嘉昆。
-
-標籤：华春莹、新闻发言人、外交部、中国
-
-
----
-### 以军炮弹偏离击中联合国设备 四名维和人员死亡
-
-*2026-12-17 08:40｜8world*
-
-摘要：以色列军方炮弹在叙利亚南部偏离目标，击中联合国哨所，造成至少四名尼泊尔籍维和人员死亡、数人受伤。
-
-死者属部署在以色列占领的戈兰高原缓冲区的联合国脱离接触观察员部队。
-
-叙利亚谴责以军违反国际法并促撤出缓冲区；以军称事件属意外，已下令彻查并协助伤者撤离救治。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_084213.png%3Fitok%3Dy0W1fxlO&q=75" alt="当局将伤者送往医院。（图：法新社）"></div><p align="center"><em>当局将伤者送往医院。（图：法新社）</em></p>
-
-以色列军方在叙利亚南部发射的炮弹偏离预定目标，击中联合国哨所，造成至少四名尼泊尔籍维和人员死亡，数人受伤。
-
-负责维和事务的联合国副秘书长拉克鲁瓦（Jean-Pierre Lacroix）说，死者是部署在以色列占领的戈兰高原（Golan Heights）的缓冲区的联合国脱离接触观察员部队（UN Disengagement Observer Force）成员。
-
-叙利亚外交部强烈谴责以军公然违反国际法，危及联合国人员的安全，呼吁以军撤出缓冲区。
-
-以军形容，这是“意外袭击”事件，并对此表示遗憾。总理艾森科特（Gadi Eisenkot）已下令彻查事件。外长拉皮德（Yair Lapid）也致电尼泊尔外长，向死者家属表达慰问。
-
-以色列驻联合国大使达农（Danny Danon）说，以方正同联合国人员合作，协助撤离和救治伤者。
-
-標籤：炮弹、死亡、peacemaker、以色列、叙利亚
 
 
 ---
@@ -677,32 +707,6 @@ BTS狮城演唱会门票诈骗案。（图：警方提供）
 随着明年迎来更多大型活动和旅游新体验，我国旅游业有望延续今年的增长势头。
 
 標籤：旅游业、Singapore Tourism board、新加坡旅游局、大型活动
-
-
----
-### 颜金勇贺阿姆兰任印尼副总统 邀请他访问新加坡
-
-*2026-12-16 20:37｜8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Findonesia_vice_president_re-election-8.jpg%3Fitok%3DRGwdMUvy&q=75" alt="印度尼西亚副总统阿姆兰（Andi Amran Sulaiman，左二）于12月11日宣誓就任。总统普拉博沃（右二）见证宣誓。（图：CNA/Ridhwan Siregar）"></div>
-
-印度尼西亚副总统阿姆兰（Andi Amran Sulaiman，左二）于12月11日宣誓就任。总统普拉博沃（右二）见证宣誓。（图：CNA/Ridhwan Siregar）
-
-副总理兼能源、贸易及工业部长（贸易）颜金勇致函祝贺阿姆兰（Andi Amran Sulaiman）出任印度尼西亚副总统，期待进一步加强两国伙伴关系，并邀请他访问我国。
-
-根据外交部今天（16日）公布的贺函内容，颜金勇于本月14日致函阿姆兰，赞扬他过去担任印尼农业部长和国家粮食局局长时表现出色，并指出他将带着丰富的经验履新。
-
-颜金勇在贺函中指出，新加坡与印度尼西亚拥有源远流长的多元伙伴关系，两国关系建立在密切合作及深厚的民间情谊之上。
-
-他表示，明年意义尤其重大，两国将迎来两个重要的里程碑，即新印建交60周年和亚细安成立60周年。
-
-颜金勇说：“我期待与您紧密合作，进一步加强双边伙伴关系，并为本地区的和平、稳定与繁荣作出贡献。”
-
-颜金勇也祝愿阿姆兰履新顺利，并欢迎他在方便时尽早访问新加坡。
-
-《8视界新闻网》早前报道 ，阿姆兰在本月11日宣誓就任印尼副总统，并承诺维护宪法和法律，竭尽所能为国家和人民服务。
-
-標籤：颜金勇、印度尼西亚、副总统、阿姆兰、DPM、Indonesia、Amran Sulaiman
 
 
 ---
@@ -1096,6 +1100,74 @@ BTS狮城演唱会门票诈骗案。（图：警方提供）
 
 
 ---
+### 法国拟最快明年4月 禁止未满15岁者使用社媒
+
+*2026-12-17 09:04｜8world*
+
+法国计划最快从明年4月起，禁止15岁以下的孩童使用社交媒体。法国政府今天（17日）将在内阁会议上，提呈有关法案草案。预计，国民议会将在下个月18日那个星期，展开辩论，之后提交参议院审议。这是法国政府第二度尝试推进社媒禁令法案，并希望能在总统马克龙明年5月任期届满前，落实有关措施。国会早前通过的旧版法案在今年8月中旬，遭宪法委员会推翻，理由是其中部分条款对受影响人士的言论自由构成不必要的侵犯。新版法案不再全面禁止所有社交媒体平台，而是针对那些被认定拥有让年轻人容易上瘾的功能的平台。这些功能包括自动播放视频、无限滚动浏览、与未经用户事先批准的账号互动、推荐用户尚未关注的其他账号等。只要平台具备其中一项功能，就会受到禁令约束。TikTok、Instagram、Facebook等主要社媒平台都将受到影响，但网络百科全书和教育平台不受限制。
+
+摘要：法国计划最快明年4月起，禁止15岁以下孩童使用部分社交媒体。
+
+政府17日提呈新版法案，国民议会预计下月18日那周辩论，再交参议院审议。
+
+新版禁令针对具成瘾功能的平台，TikTok、Instagram、Facebook等受影响；网络百科和教育平台不受限。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_090613.png%3Fitok%3DRZhXFvTB&q=75" alt="法国计划最快从明年4月起，禁止15岁以下的孩童使用社交媒体。（图：法新社）"></div>
+
+法国计划最快从明年4月起，禁止15岁以下的孩童使用社交媒体。（图：法新社）
+
+法国计划最快从明年4月起，禁止15岁以下的孩童使用社交媒体。
+
+法国政府今天（17日）将在内阁会议上，提呈有关法案草案。预计，国民议会将在下个月18日那个星期，展开辩论，之后提交参议院审议。
+
+这是法国政府第二度尝试推进社媒禁令法案，并希望能在总统马克龙明年5月任期届满前，落实有关措施。
+
+国会早前通过的旧版法案在今年8月中旬，遭宪法委员会推翻，理由是其中部分条款对受影响人士的言论自由构成不必要的侵犯。
+
+新版法案不再全面禁止所有社交媒体平台，而是针对那些被认定拥有让年轻人容易上瘾的功能的平台。
+
+这些功能包括自动播放视频、无限滚动浏览、与未经用户事先批准的账号互动、推荐用户尚未关注的其他账号等。只要平台具备其中一项功能，就会受到禁令约束。
+
+TikTok、Instagram、Facebook等主要社媒平台都将受到影响，但网络百科全书和教育平台不受限制。
+
+標籤：社交媒体、social media、儿童、禁止、法国
+
+
+---
+### 以军炮弹偏离击中联合国设备 四名维和人员死亡
+
+*2026-12-17 08:40｜8world*
+
+摘要：以色列军方炮弹在叙利亚南部偏离目标，击中联合国哨所，造成至少四名尼泊尔籍维和人员死亡、数人受伤。
+
+死者属部署在以色列占领的戈兰高原缓冲区的联合国脱离接触观察员部队。
+
+叙利亚谴责以军违反国际法并促撤出缓冲区；以军称事件属意外，已下令彻查并协助伤者撤离救治。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_084213.png%3Fitok%3Dy0W1fxlO&q=75" alt="当局将伤者送往医院。（图：法新社）"></div><p align="center"><em>当局将伤者送往医院。（图：法新社）</em></p>
+
+以色列军方在叙利亚南部发射的炮弹偏离预定目标，击中联合国哨所，造成至少四名尼泊尔籍维和人员死亡，数人受伤。
+
+负责维和事务的联合国副秘书长拉克鲁瓦（Jean-Pierre Lacroix）说，死者是部署在以色列占领的戈兰高原（Golan Heights）的缓冲区的联合国脱离接触观察员部队（UN Disengagement Observer Force）成员。
+
+叙利亚外交部强烈谴责以军公然违反国际法，危及联合国人员的安全，呼吁以军撤出缓冲区。
+
+以军形容，这是“意外袭击”事件，并对此表示遗憾。总理艾森科特（Gadi Eisenkot）已下令彻查事件。外长拉皮德（Yair Lapid）也致电尼泊尔外长，向死者家属表达慰问。
+
+以色列驻联合国大使达农（Danny Danon）说，以方正同联合国人员合作，协助撤离和救治伤者。
+
+標籤：炮弹、死亡、peacemaker、以色列、叙利亚
+
+
+---
 ### 纽约州总检察长对英伟达展开调查
 
 *2026-12-17 08:28｜8world*
@@ -1292,43 +1364,29 @@ Artificial Intelligence
 
 
 ---
-### 日本螃蟹料理餐馆贴告示 拒接新加坡等四地食客惹议
+### 中国外交部副部长华春莹 再出任新闻发言人
 
-*2026-12-16 23:17｜8world*
+*2026-12-17 08:59｜8world*
 
-摘要：日本熊本市一家螃蟹料理餐馆发帖称，拒绝接待新加坡、马来西亚、中国大陆及台湾顾客，引发热议。
+摘要：中国国务院新闻办公室公布明年新闻发言人名录，新增多名副部长级发言人。
 
-店主称，部分顾客曾有打嗝、乱放牙线棒、要求装热水、自行定规则等行为。
+外交部副部长华春莹时隔一年重回发言人名录。
 
-新加坡顾客被列入名单，源于4人预约后临时取消；网民质疑是否应因个别行为拒绝整个地区顾客。
+华春莹曾任外交部发言人14年，是外交部任职时间最长的新闻发言人。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612japan.jpg%3Fitok%3DHZedHy5U&q=75" alt="店主在网上发布告示，拒绝招到包括新加坡等四个国家及地区的顾客。（图：Instagram/ @matsuba60）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_085733.png%3Fitok%3Dh-l_4Y1c&q=75" alt="外交部副部长华春莹。（图：中新社）"></div><p align="center"><em>外交部副部长华春莹。（图：中新社）</em></p>
 
-店主在网上发布告示，拒绝招到包括新加坡等四个国家及地区的顾客。（图：Instagram/ @matsuba60）
+中国国务院新闻办公室公布明年的新闻发言人名录，新增多名副部长级发言人，其中包括外交部副部长华春莹。
 
-日本九州熊本市一家螃蟹料理餐馆近日在社交媒体发帖称，拒绝接待来自新加坡、马来西亚、中国大陆及台湾等四个地区的顾客，引发网民热议。
+华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
 
-餐馆店主星期一（14日）在Instagram账号发布手写告示，并在帖文中说明拒绝接待的理由。
+外交部另外三名发言人是：新闻司司长毛宁，以及副司长林剑和郭嘉昆。
 
-店主声称，曾有中国大陆顾客在用餐期间不断打嗝，影响其他食客。
-
-他也遇到了台湾顾客将使用过的牙线棒留在盘子上，和被要求将热水装进保温瓶的情况。
-
-而马来西亚顾客到店后自行制定规则，也令他感到不满。
-
-新加坡顾客则是后来才被加入拒绝接待名单。
-
-店主表示，曾有四名新加坡顾客预约晚上7点，却在一小时之前临时取消，因此决定不再接待新加坡顾客。
-
-不过，店主也提到，之前曾有六名新加坡顾客没有预约便到店用餐，但由于他们举止有礼，也遵守店内规则，因此仍获准入座。
-
-有关帖文引发网民热烈讨论。有人认同店主有权要求顾客遵守餐馆礼仪，也有人质疑，店主是否应该因为个别顾客的不当行为，就将整个国家或地区的食客拒之门外。
-
-標籤：拒绝招待、食客、熊本市、Kumamoto、新加坡、日本
+標籤：华春莹、新闻发言人、外交部、中国
 
 
 ---
@@ -1727,38 +1785,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 香港葵涌一座工业大厦内的食品工场疑发生炉具爆炸，造成三名女子受伤，其中两人严重烧伤，昏迷送院抢救。 爆炸威力强大，导致大厦多扇玻璃窗爆裂，有冷气机因爆炸而松脱，悬挂在大厦外墙。 《香港01》报道，事故于今天（14日）下午约3点14分，发生在葵涌国瑞路新丰中心一家食品工场。 两名昏迷女伤者分别有88%及14%的皮肤烧伤，面部及四肢多处受伤，伤口以敷料覆盖后送往玛嘉烈医院抢救；另一名女子则脚部受伤，意识清醒，被送往仁济医院治理。 事发时，一辆行驶中的汽车行车记录仪拍下爆炸一刻。画面显示，大厦中层单位突然喷出巨大火球，大量白烟涌出，玻璃碎片及水花随即从高处洒落。 现场照片也显示，事发单位外墙的冷气机疑受爆炸冲击后松脱，悬挂半空；大厦部分玻璃窗、假天花及电梯门也受损。 初步调查怀疑，事发时工场正在煮食，期间电磁炉发生爆炸。煤气公司随后派员到场检测，证实事故不涉及气体泄漏。
 
 標籤：爆炸、严重烧伤、送院抢救、昏迷、香港葵涌
-
-
----
-### 抛妻弃子30年索赡养费 中国法院判三子女每人每月支付800元
-
-*2026-12-14 17:42｜8world*
-
-摘要：中国62岁男子中风瘫痪后起诉3名子女索赡养费，法院判每人每月支付800元人民币。
-
-长子抗辩称父亲年轻时入狱、离婚后30多年未抚养子女，且自己负债并需照顾母亲。
-
-法院认为男子缺乏劳动能力、生活困难，依法有权要求成年子女赡养，不采纳长子抗辩。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1c886d13-1224-443c-beef-d688ee916b48.png%3Fitok%3DHKRY5r2x&q=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
-
-中国一名男子年轻时入狱，出狱后与妻子离婚，三十多年来未抚养子女，如今中风瘫痪，起诉三名子女要求支付赡养费，法院最终判每人每月支付800元人民币（约148新元）。
-
-据中国媒体《羊城晚报》报道，现年62岁的毛某，将三名亲生子女起诉到法院，要求每人每月支付1400元人民币（约259新元）。
-
-不过，长子谷某提出强烈抗议，指父亲在他出生仅六个月，就因偷窃罪入狱，出狱后与母亲离异，他从小由母亲独自抚养，学费、医药费和生活费都由母亲承担。
-
-谷某指出，父亲名下有房产，并非没有财产；自己则投资失败，背负十几万元人民币（约1万8500新元）债务，母亲也因摔伤行动不便，照料母亲已让他吃力。
-
-法院审理后认为，毛某中风瘫痪，无法自理，并获评肢体二级残疾，属于缺乏劳动能力、生活困难的情况，有权依法要求成年子女赡养。
-
-法院不采纳长子的抗辩，最终裁定三名子女在每月25日前，各支付800元人民币（约148新元）赡养费。
-
-標籤：中国男子、入狱、离婚、中风瘫痪、赡养费、起诉、抗辩
 
 
 ---
@@ -2330,10 +2356,6 @@ English Premier League
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
 （综合讯） 曾参演多部本地电视剧的李博翔，近日卷入感情风波，遭爆背着歌手女友王欣晨偷吃成人展模特儿，更被爆料指， 以不雅视频威胁前女友 对外宣称两人已经分手，引发热议。昨天（16日）晚上，双方先后发表声明，证实已结束长达5年的恋情，并否认涉及恐吓及胁迫。李博翔也透露，未来工作重心将长期放在新加坡，暂时没有回台湾发展的打算。
 
 李博翔发声明交代两人的感情状况，透露自己早在今年9月便向王欣晨提出分手，10月起转来新加坡发展事业，每月仅短暂回台湾几天。
@@ -2396,8 +2418,6 @@ English Premier League
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DbNh75mtp&q=75"></div>
-
 （综合讯）52岁香港男星刘恺威自2018年与中国大陆女星 杨幂 离婚后，感情生活一直备受关注。早前他大方认爱小20岁的模特儿兼艺人黎纪君，女方昨天（16日）在恋情曝光后首度出席公开活动，大方分享恋爱细节。她透露两人交往未满3个月，却几乎天天见面，不仅已经见过男方父母，也曾与刘恺威的女儿打招呼，更甜赞对方是“110分好男友”！
 
 据港媒报道，黎纪君与刘恺威恋情曝光后，不时在社交平台高调放闪，感情相当甜蜜。
@@ -2459,10 +2479,6 @@ MC梦近年接连卷入金钱纠纷、海外赌博疑云及名誉毁损争议，
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
 
 （综合讯）47岁韩国饶舌歌手MC梦（MC Mong，本名申东泫）宣布结婚！他昨天（16日）透过IG亲自向粉丝分享喜讯，透露即将与圈外女友步入婚姻，并感性感谢对方在自己经历艰难时期时，给予莫大的安慰与力量。两人预计于2027年1月在首尔一家酒店举行非公开婚礼，仅邀请双方亲友出席。
 
@@ -2530,17 +2546,17 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 剧集每集约1小时，于12月25日圣诞节全球首播，HBO Max将于4pm一次上线两集。后续集数则从2027年1月4日至2月8日，每周日9am上线。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/26/20260326_ent_harry-potter3.jpg?w=800&ssl=1&quality=75" alt="“Harry Potter”电视剧预告片曝光，圣诞节就要开播！"></div><p align="center"><em>“Harry Potter”电视剧预告片曝光，圣诞节就要开播！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F26%2F20260326_ent_harry-potter3.jpg%3Fitok%3DMCDIAN0y&q=75" alt="“Harry Potter”电视剧预告片曝光，圣诞节就要开播！"></div><p align="center"><em>“Harry Potter”电视剧预告片曝光，圣诞节就要开播！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/09/20260909_ent_harrypotter.jpg?w=800&ssl=1&quality=75" alt="剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！"></div><p align="center"><em>剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F09%2F20260909_ent_harrypotter.jpg%3Fitok%3DCYT4Ofv6&q=75" alt="剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！"></div><p align="center"><em>剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/10/20260310_ent_harry-potter-series.jpg?w=800&ssl=1&quality=70" alt="“Harry Potter”电视剧开拍爆霸凌风波！童星互殴被高层赶出剧组"></div><p align="center"><em>“Harry Potter”电视剧开拍爆霸凌风波！童星互殴被高层赶出剧组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F10%2F20260310_ent_harry-potter-series.jpg%3Fitok%3DppT7le9r&q=75" alt="“Harry Potter”电视剧开拍爆霸凌风波！童星互殴被高层赶出剧组"></div><p align="center"><em>“Harry Potter”电视剧开拍爆霸凌风波！童星互殴被高层赶出剧组</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/16/20250716_ent_harrypotter_01.jpg?w=800&ssl=1&quality=75" alt="“Harry Potter”剧集版英国开拍，主角造型剧照曝光！"></div><p align="center"><em>“Harry Potter”剧集版英国开拍，主角造型剧照曝光！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F16%2F20250716_ent_harrypotter_01.jpg%3Fitok%3D03deniVr&q=75" alt="“Harry Potter”剧集版英国开拍，主角造型剧照曝光！"></div><p align="center"><em>“Harry Potter”剧集版英国开拍，主角造型剧照曝光！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/11/20250611_ent_harrypotter.jpg?w=800&ssl=1&quality=75" alt="“Harry Potter”原创剧集再公开9位角色演员名单！"></div><p align="center"><em>“Harry Potter”原创剧集再公开9位角色演员名单！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F11%2F20250611_ent_harrypotter.jpg%3Fitok%3DuXRDKSuy&q=75" alt="“Harry Potter”原创剧集再公开9位角色演员名单！"></div><p align="center"><em>“Harry Potter”原创剧集再公开9位角色演员名单！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/05/31/20250531_ent_harrypotter.jpg?w=800&ssl=1&quality=75" alt="“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！"></div><p align="center"><em>“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F31%2F20250531_ent_harrypotter.jpg%3Fitok%3Dwergqyoy&q=75" alt="“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！"></div><p align="center"><em>“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！</em></p>
 
 ---
 
@@ -2964,6 +2980,180 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 
 
 ---
+### 韩马利、杜燕歌曾陷婚姻瓶颈，却在生死关头不离不弃！
+
+*2026-12-17 11:11｜vibes by 8world*
+
+摘要：韩马利接受王祖蓝访问，回顾与杜燕歌逾30年婚姻，透露两人在结婚10周年时曾因长期缺乏沟通陷入瓶颈。
+
+韩马利后来接触录音工作，才体会杜燕歌配音后的疲惫，夫妻关系逐渐改善，学会更体谅彼此。
+
+2019年韩马利在内蒙古拍剧时感染脑膜炎，一度昏迷失忆；杜燕歌每日熬鱼粥照料，两人最终靠信仰与扶持走出难关。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mary-hon-to-yin-gor_01.jpg%3Fitok%3D7P7-0EDc&q=75"></div>
+
+（综合讯）香港资深女星韩马利日前作客王祖蓝主持的节目《艺人之家》，真情流露分享与配音大师杜燕歌携手走过30多年的婚姻历程。夫妻俩曾经历婚姻瓶颈，也曾携手走过生死关卡。
+
+谈及2019年因脑膜炎昏迷、苏醒后甚至一度认不出丈夫的经历，韩马利感激老公始终不离不弃，杜燕歌更感性表示：“希望将你的病痛转移到我身上，因为我可以承受。”
+
+据港媒报道，韩马利透露，夫妻俩在结婚10周年时曾遭遇婚姻瓶颈。
+
+当时杜燕歌长期为电影主角配音，每天工作结束回到家后，已累得不想说话，让苦等丈夫回家的韩马利感到十分委屈。
+
+“他不说话，不知道他想要什么，关系到达了瓶颈期。他永远回到家不说话，还面色阴沉。我心想等了你整天回来，又不笑一下。”
+
+直到韩马利后来亲自尝试录音工作，才发现配音原来如此耗费体力，也逐渐学会体谅丈夫，每当对方回家便贴心送上蜂蜜水，让一度陷入僵局的夫妻关系逐渐回暖。
+
+2019年，韩马利在内蒙古拍摄电视剧期间不幸感染脑膜炎，一度陷入昏迷，苏醒后更出现短暂失忆的情况，甚至认不出丈夫。
+
+当时同样忙于拍戏的杜燕歌，坚持每天清晨亲自到市场挑选鲜鱼，细心去骨熬成鱼粥，再一口一口喂给妻子吃。
+
+回忆起韩马利当时认不出自己，还嚷着要出院开工的情景，杜燕歌至今仍感到心痛：“我抓住你的手祈祷，希望将你的病痛转移到我身上，因为我可以承受。”
+
+所幸夫妻俩凭借共同的信仰及彼此扶持，最终携手度过难关。
+
+节目中，王祖蓝还无预警拿出杜燕歌珍藏多年的木盒，里面不仅放满夫妻俩的婚纱合照，还有杜燕歌在病榻前喂妻子吃粥的照片。
+
+看到丈夫亲笔写下的浪漫诗句，韩马利忍不住泪眼盈眶。
+
+惊喜接踵而来，杜燕歌随后捧着寓意“一生一世”的11支鲜花现身，更深情献唱《月亮代表我的心》，场面温馨感人。
+
+曾经历婚姻失败的韩马利，回顾与杜燕歌一路走来的点滴，格外珍惜如今的幸福，也感恩共同的信仰让夫妻俩携手走过人生高低起伏。
+
+她感性表示：“婚姻一定要有神在其中，否则真的很难维持。”
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：韩马利、Mary Hon、杜燕歌、To Yin Gor
+
+
+---
+### 太甜或太咸，别太相信你的舌头！
+
+*2026-12-17 11:07｜高明*
+
+你以为吃起来不咸，盐分就低？甜味不明显，糖分就少？其实，舌头并不是判断钠和糖含量的可靠标准。很多食物明明加了不少调味料，却因味道互相掩盖，让你毫无警觉。长期只靠味觉判断，很容易在不知不觉中摄取超标！
+
+摘要：舌头不是判断钠和糖含量的可靠标准；糖、酸、鲜味会掩盖咸甜感，长期重口味也会让味觉变迟钝。
+
+红烧、卤味、糖醋料理，以及面包、面条、加工食品和常见酱料、汤底，往往暗藏高钠或高糖，整餐摄取量更容易超标。
+
+控盐控糖可从少拌浓酱、少喝浓汤、查看营养标签做起，并逐步减盐减糖，改用蒜、姜、葱和天然香料提味。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_bodysos_never-trusr-your-tongue_on-taste_01.jpg%3Fitok%3D5y6nFc4v&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+
+你以为吃起来不咸，盐分就低？甜味不明显，糖分就少？
+
+其实，舌头并不是判断钠和糖含量的可靠标准。很多食物明明加了不少调味料，却因味道互相掩盖，让你毫无警觉。长期只靠味觉判断，很容易在不知不觉中摄取超标！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_bodysos_never-trusr-your-tongue_on-taste_02.jpg%3Fitok%3Dfs45xsLv&q=75"></div>
+
+食物的味道并非独立存在。糖、鲜味和酸味同时出现时，会干扰我们对咸味的感知。像红烧肉、卤味、蜜汁叉烧和糖醋料理，都同时用了糖和酱油；甜味让口感更顺滑，却让人忽略了其中的高钠。
+
+长期吃重口味，味觉会逐渐钝化，需要更强的刺激才能尝出咸甜——就像刚开始觉得咸的菜，吃几口就没那么明显了。此外，随着年龄增长，部分人的味觉敏感度也会自然下降，更容易在调味时不自觉“下重手”。
+
+高钠食物未必尝起来咸，比如面包、面条及各类加工食品；酱油、蚝油、豆瓣酱、腐乳、鸡精等更是含钠大户。而番茄酱、烧烤酱、沙律酱等调味汁，也往往藏着不少添加糖。这些成分在日常饮食中极易悄然累积。
+
+味觉只能告诉你当下的口感，却无法计算整餐的摄取量。吃火锅、面食或浓汤时，若把蘸酱、汤底和调味汁一并算上，实际摄入的钠和糖往往远超你的想象。
+
+少拌浓稠酱汁：吃红烧、蜜汁、糖醋、黑椒或卤制菜肴时，少沾点汁，别把盘底的浓汁全拿来拌饭。
+
+汤底别喝精光：火锅汤、肉骨茶、浓汤和卤汁经过长时间熬煮，浓缩了大量钠，即使喝起来不算咸，也别大量饮用。
+
+养成看标签的习惯：买酱料、罐头、零食和饮料时，直接查看营养标签上的 钠（Sodium） 和 糖（Sugar） 含量，别只凭试吃判断。
+
+逐步调淡口味：做菜时有意识地减盐、减糖、少放酱料，多用蒜、姜、葱和天然香料提味，帮味觉慢慢找回对清淡食物的敏感度。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_01.jpg%3Fitok%3Dxi1TJ2SB&q=75" alt="别认定它有害无益！碳酸饮料其实还有这些特殊用途！"></div><p align="center"><em>别认定它有害无益！碳酸饮料其实还有这些特殊用途！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_bodysos_is-steamed-food-always-healthy_01.jpg%3Fitok%3DQatyMYRv&q=75" alt="清蒸，就一定健康？4类常见蒸食，暗藏高油、高盐、高糖陷阱！"></div><p align="center"><em>清蒸，就一定健康？4类常见蒸食，暗藏高油、高盐、高糖陷阱！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ls_bodysos_knowing-it-is-unhealthy-yet-chefs-still-use-so-much_01_0.jpg%3Fitok%3D4occDblL&q=75" alt="明知道不健康，厨师为何还要下重手？"></div><p align="center"><em>明知道不健康，厨师为何还要下重手？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ls_bodysos_how-much-healthier-could-you-be-if-you-gave-up-chilli_01_0.png%3Fitok%3DasZL7SXu&q=75" alt="戒掉辣椒，能还你多少健康？"></div><p align="center"><em>戒掉辣椒，能还你多少健康？</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：控糖、控盐、高钠、高糖、味觉、饮食健康、不健康食物、隐形糖、隐形盐
+
+
+---
+### 日本女星7个月大女儿猝逝！警方展开调查
+
+*2026-12-17 10:52｜vibes by 8world*
+
+摘要：日本宝冢歌剧团月组前首席男役龙真咲今年1月迎来女儿出生，不料女儿8月突然离世，年仅7个月。
+
+龙真咲未公开女儿死因，目前警方已展开调查；她受访时谈及女儿躺在小棺木中的画面，情绪崩溃，至今仍接受心理咨询。
+
+2016年离开宝冢歌剧团后，龙真咲结婚并育有一子一女。她原计划复出舞台，虽剖腹产后练声仍会腹痛，仍坚持练唱。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_masaki-ryu_01.jpg%3Fitok%3DlTtr7gvk&q=75" alt="（图：龙真咲IG）"></div><p align="center"><em>（图：龙真咲IG）</em></p>
+
+（综合讯） 日本宝冢歌剧团月组前首席男役龙真咲，今年1月才开心迎来女儿出生，没想到爱女8月突然离世，年仅7个月。遭受丧女之痛的她至今仍在接受心理治疗，近日受访时更忍不住痛哭失声，坦言亲眼看见女儿躺在小棺木里的那一刻，至今仍难以接受。
+
+据日本媒体报道，龙真咲于2016年离开宝冢歌剧团，之后与从事医疗工作的丈夫结婚，并于2023年诞下儿子，今年1月再迎来女儿出生。
+
+女儿出生后，龙真咲还特地找出自己儿时的照片，让女儿穿上可爱的传统和服出门参拜，祈愿孩子平安健康长大。
+
+岂料，年仅7个月大的女儿却于今年8月突然离世。龙真咲并未透露女儿的具体死因，目前警方已展开调查。
+
+面对突如其来的丧女之痛，龙真咲至今仍在接受心理咨询。受访时，她回忆起女儿离世后躺在小棺木里的画面，忍不住痛哭：“无论如何都无法相信。”
+
+龙真咲透露，自己原本计划复出重返舞台，但由于两胎都是剖腹产，练习发声时腹部仍会传来阵阵剧痛。
+
+即使如此，她依然忍痛坚持练唱，只希望有朝一日能让女儿看见“妈妈在舞台上发光的帅气模样”。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：龙真咲、Masaki Ryu
+
+
+---
 ### 老来才学唱歌，白交学费了吗？
 
 *2026-12-17 10:33｜高明*
@@ -2982,17 +3172,15 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_bodysos_never-too-old-to-learn-singing_01.jpg?w=800&ssl=1&quality=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_bodysos_never-too-old-to-learn-singing_01.jpg%3Fitok%3D97Itlxws&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
 
 即便是知名歌手，很多到了这个年纪，高音越来越吃力，甚至需要降Key演唱，不少人难免怀疑：年纪这么大才找老师学唱歌，是不是白花钱？
 
 只要方法正确，60岁后学唱歌依然能改善发声、提升音质，关键是别再一味追求年轻时的高音。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_bodysos_never-too-old-to-learn-singing_02.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_bodysos_never-too-old-to-learn-singing_02.jpg%3Fitok%3DJTrVrTk5&q=75"></div>
 
 随着年龄增长，声带的弹性、厚度及闭合能力可能发生变化，加上呼吸肌肉力量逐渐下降，都会影响发声表现。这也是部分资深歌手需要降低歌曲调性的原因。
 
@@ -3020,9 +3208,9 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 
 当然，唱歌不能保证预防失智或治疗呼吸系统疾病，但作为一种身心活动，确实值得中老年人尝试。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/02/20260702_sing-like-jay-chou-is-not-an-excuse_01.png?w=800&ssl=1&quality=75" alt="“咬字不清”是风格？好好唱歌，别再拿周杰伦当挡箭牌！"></div><p align="center"><em>“咬字不清”是风格？好好唱歌，别再拿周杰伦当挡箭牌！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F02%2F20260702_sing-like-jay-chou-is-not-an-excuse_01.png%3Fitok%3D6me-a4gp&q=75" alt="“咬字不清”是风格？好好唱歌，别再拿周杰伦当挡箭牌！"></div><p align="center"><em>“咬字不清”是风格？好好唱歌，别再拿周杰伦当挡箭牌！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/22/20260522_ls_bodysos_when-my-idols-cannot-sing-anymore_01.jpg?w=800&ssl=1&quality=75" alt="我的偶像“不能唱了”……"></div><p align="center"><em>我的偶像“不能唱了”……</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F22%2F20260522_ls_bodysos_when-my-idols-cannot-sing-anymore_01.jpg%3Fitok%3D7sUWjBfL&q=75" alt="我的偶像“不能唱了”……"></div><p align="center"><em>我的偶像“不能唱了”……</em></p>
 
 ---
 
@@ -3054,7 +3242,7 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_miho-miyazaki-shinya-hasegawa_01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_miho-miyazaki-shinya-hasegawa_01.jpg%3Fitok%3DHnkzxwUP&q=75"></div>
 
 （综合讯）日本女团AKB48前成员、33岁女星宫崎美穗宣布与小9岁的日本职棒球员长谷川真也结婚！男方受访时透露，两人交往约3年后修成正果，没想到这番话却意外引发争议。宫崎美穗去年曾参加恋爱真人秀，不仅与一名男模成功配对，两人还曾过夜约会、一起泡澡，甚至在浴缸内多次激吻。如今昔日亲密画面被网友翻出，令外界质疑她的恋爱时间线。
 
@@ -3066,7 +3254,7 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 
 节目中，两人不仅展开过夜约会，还一起泡澡，并在浴缸内多次热吻，亲密互动一度成为节目话题。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ENT_Miho-Miyazaki_01_0.jpeg?w=800&ssl=1&quality=75" alt="宫崎美穗2025年曾参加ABEMA恋爱真人秀，与小她8岁的男模兼网红森长一诚擦出火花。（图：互联网）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ENT_Miho-Miyazaki_01_0.jpeg%3Fitok%3Dd3o3zr8t&q=75" alt="宫崎美穗2025年曾参加ABEMA恋爱真人秀，与小她8岁的男模兼网红森长一诚擦出火花。（图：互联网）"></div>
 
 宫崎美穗2025年曾参加ABEMA恋爱真人秀，与小她8岁的男模兼网红森长一诚擦出火花。（图：互联网）
 
@@ -3168,170 +3356,6 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 
 
 ---
-### 2027年，中国“劣迹艺人”翻身有望？
-
-*2026-12-16 23:14｜高明*
-
-“劣迹艺人”并非单一标签。不同性质的争议，决定了艺人截然不同的事业出路。触犯法律、偷逃税款、言行失当，乃至引发重大舆论风波，在监管层面与市场容忍度上都有着本质区别。根据中国演出行业协会2021年发布的《演出行业演艺人员从业自律管理办法》，行业自律管理设有不同期限，包括1年、3年、5年及永久等不同处理方式，期满后也设有申请与评议程序。但行业自律期满，不等于平台自动解禁。在广电监管要求严格把关、压实平台与资本责任的环境下，制作方与广告商对风险的规避，远比大众想象中谨慎。因此，讨论“劣迹艺人”在2027年的复出前景，必须把“中国以外市场活动”与“重返中国大陆主流荧幕”彻底分开来看。
-
-摘要：“劣迹艺人”涉及违法、税务或舆论争议，处理方式与市场容忍度各异；行业自律期满，也不等于平台会自动解禁。
-
-范冰冰、张哲瀚近年主要转向海外或港台发展，仍有活动空间，但这不代表已获中国大陆主流娱乐市场重新认可。
-
-赵薇虽出现旧作上映等试探性信号，但是否真正回归仍待观察；郑爽、李易峰、邓伦因违法或失德事件，重返中国主流演艺圈空间有限。
-
-判断艺人是否复出，应看正式项目是否落地、主流平台与品牌态度，以及处罚、自律评议和合规程序是否完成。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_e-news_can-banned-celebrities-return-in-2027_01.jpeg?w=800&ssl=1&quality=75" alt="范冰冰（右）借道海外，赵薇处境微妙。（图：互联网）"></div>
-
-范冰冰（右）借道海外，赵薇处境微妙。（图：互联网）
-
-“劣迹艺人”并非单一标签。不同性质的争议，决定了艺人截然不同的事业出路。
-
-触犯法律、偷逃税款、言行失当，乃至引发重大舆论风波，在监管层面与市场容忍度上都有着本质区别。
-
-根据中国演出行业协会2021年发布的《演出行业演艺人员从业自律管理办法》，行业自律管理设有不同期限，包括1年、3年、5年及永久等不同处理方式，期满后也设有申请与评议程序。
-
-在广电监管要求严格把关、压实平台与资本责任的环境下，制作方与广告商对风险的规避，远比大众想象中谨慎。因此，讨论“劣迹艺人”在2027年的复出前景，必须把“中国以外市场活动”与“重返中国大陆主流荧幕”彻底分开来看。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_e-news_can-banned-celebrities-return-in-2027_02.jpeg?w=800&ssl=1&quality=75" alt="张哲瀚转攻海外音乐市场。（图：互联网）"></div><p align="center"><em>张哲瀚转攻海外音乐市场。（图：互联网）</em></p>
-
-如果把“翻身”定义为重新接戏、发歌、办演唱会，部分艺人其实早已跳出中国市场，在海外或港台地区寻找新的发展空间。
-
-范冰冰 于2018年因“阴阳合同”及偷逃税款问题，被中国税务机关追缴税款、滞纳金并处罚款，演艺事业因此受到重大影响。沉寂多年后，她逐渐将事业重心转向海外电影圈，继续参与国际影视项目。2026年7月，她携《地母》亮相韩国富川国际奇幻电影节，并在之前凭同部电影在第62届金马奖勇夺影后殊荣，显示她仍有机会在海外市场寻找发展空间。
-
-展望2027年，她在海外影坛仍有拓展机会，但距离重回中国主流影视及综艺市场，仍有相当大的距离。
-
-张哲瀚 于2021年因参观靖国神社及相关历史问题引发巨大舆论争议，随后遭中国演出行业协会发布抵制公告，演艺事业受到严重冲击。近年，他转向海外音乐市场，以个人音乐作品及海外活动维持曝光度，也逐渐建立中国以外的粉丝市场。
-
-不过，即使海外演艺活动持续进行，也不代表他已经获得中国大陆主流娱乐市场的认可。2027年能否进一步拓展事业，仍有待观察。
-
-相比转战海外的艺人，部分仍受到中国娱乐市场关注的艺人，近年动向则显得格外微妙。
-
-赵薇 近年来的演艺事业受到明显限制。2021年，她参与的部分影视作品在中国网络平台遭到下架或移除相关信息，但至今并没有公开明确的官方处罚决定将其定性为劣迹艺人。
-
-2026年3月，她早年参与执导的电影《没有别的爱》更名为《蜂蜜的针》在中国上映，宣传物料中未保留她的导演署名，而她本人低调现身放映活动，也引发外界揣测。不过，旧作能够通过审核并上映，并不代表本人已经重新获得执导、演出或商业合作许可。
-
-2027年她能否真正回归，仍需观察是否有正式的新项目落地，以及相关平台和制作方的态度。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_e-news_can-banned-celebrities-return-in-2027_03.jpeg?w=800&ssl=1&quality=75" alt="郑爽先是因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。同年，她又因代孕及相关家庭争议引发巨大舆论风波，演艺事业尽毁。（图：互联网）"></div>
-
-郑爽先是因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。同年，她又因代孕及相关家庭争议引发巨大舆论风波，演艺事业尽毁。（图：互联网）
-
-对于已有明确行政处罚或税务违法记录的艺人而言，2027年想要重回中国主流演艺圈，现实空间相对有限。
-
-郑爽 于2021年因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。同年，她也因代孕及相关家庭争议引发巨大舆论风波，公众形象和商业价值受到严重冲击。2026年10月，她因现身台湾夜市再次引发关注，但私人生活近况曝光，并不代表演艺事业重新启动。
-
-目前，她要重返中国主流影视及综艺市场，仍面临相当大的现实阻力。
-
-李易峰 于2022年因多次嫖娼被北京警方依法行政拘留，相关事件曝光后，演艺活动及商业合作迅速受到冲击。其主演作品、品牌代言及原有演艺资源也受到不同程度影响。
-
-即使网上偶尔出现有关他的讨论，目前也看不到重返中国主流荧幕的实质性迹象。
-
-邓伦 于2022年因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。事件曝光后，他的多个商业合作受到影响，原有演艺事业也遭受重大打击。与李易峰因治安违法受到处理的情况不同，邓伦的问题属于税务违法，但两人的演艺事业都因此受到严重冲击。
-
-进入2027年，与其听信网上的粉丝喊话或小道消息，不如从以下3个现实标准来判断艺人是否真正复出。
-
-社交账号恢复更新、现身街头、参加私人聚会，甚至与圈内好友互动，都不代表正式复出。
-
-真正值得关注的是，是否有正式备案的影视剧、大型商业演出、综艺节目或主流品牌代言落地。
-
-海外演出、独立工作室出品或港台地区的影视活动，只能证明艺人仍有一定的市场活动空间。
-
-只有获得中国主流视频平台、卫视、院线及商业品牌的认可，才比较能说明其重新进入主流娱乐产业。
-
-涉及税务与法律问题的艺人，必须依法履行相关处罚及法律义务；涉及行业协会自律抵制的，则需要按照相应程序申请评议。
-
-单靠“时间可以冲淡一切”，并不足以成为复出的理由。
-
-说到底，艺人能否翻身，不只是看粉丝是否还在支持，更要看相关问题是否得到妥善处理，以及市场是否愿意重新接纳。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/14/20260914_ent_e-news_why-are-celebrities-so-determined-to-keep-their-kids-out-of-the-spotlight_01.jpg?w=800&ssl=1&quality=75" alt="坚决不让孩子露脸 明星们到底在怕些什么？"></div><p align="center"><em>坚决不让孩子露脸 明星们到底在怕些什么？</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/06/20260106_ent_e-nerws_fan-bing-bing_01.jpg?w=800&ssl=1&quality=75" alt="顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？"></div><p align="center"><em>顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/24/20260624_ent_e-news_in-a-stars-shadow-shortcut_-or-shackles_01.jpeg?w=800&ssl=1&quality=75" alt="从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？"></div><p align="center"><em>从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：中国娱乐圈、内娱、劣迹艺人
-
-
----
-### Popu Lady庆14周年5人合体，宝儿紧抱洪诗激动落泪！
-
-*2026-12-16 20:13｜vibes by 8world*
-
-摘要：Popu Lady由洪诗、大元、宝儿、庭瑄、宇珊组成，2012年出道；团员自2019年起陆续结束与华研合约，目前维持“单飞不解散”。
-
-5名成员近日难得聚首，提前庆祝出道14周年，合照曝光后勾起不少粉丝回忆。
-
-洪诗透露成员特地配合她时间“中午开喝”，并形容每次相聚都像打开时光机，话题始终聊不完。
-
-宝儿随后转发动态，感谢洪诗在人生低潮时给予支持，也展现Popu Lady成员之间深厚情谊。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展
-
-自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居
-
-韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_populady.jpeg%3Fitok%3DL8XLHd-3&q=75" alt="（图：洪诗FB）"></div><p align="center"><em>（图：洪诗FB）</em></p>
-
-（综合讯）台湾女子团体Popu Lady由洪诗、大元、宝儿、庭瑄、宇珊组成，在2012年正式出道。虽然团员在2019年起陆续结束与经纪公司华研的合约，维持“单飞不解散”的状态，但私底下团员感情依旧亲密。
-
-近日5人难得齐聚一堂，共同庆祝迎来出道14周年，照片曝光后立刻引发许多网友与粉丝的“回忆杀”。
-
-洪诗昨天（15日）在社媒发文，透露成员们为了配合她的时间，这次Popu Lady特地选择“中午开喝”，并且感性表示每次见面就像开启时光机的门，不管是以前、现在甚至未来，都有聊不完的话题，直呼“我们的存在就是这么自然又有趣”。
-
-事后宝儿也转发大元的该则限时动态，亲自解释当时情绪激动的原因，感性表示“我最爱的洪，在人生转弯处救赎我的她，一直这么温暖”，更在文中喊话宣布洪诗就是世界上最美好的女子，并甜喊自己一定是她的礼物，展现团内成员的绝佳交情。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_populady_01.png%3Fitok%3D_PEHI_iM&q=75" alt="（图：宝儿IG截图）"></div><p align="center"><em>（图：宝儿IG截图）</em></p>
-
-View this post on Instagram
-
-准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
-
-圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
-
-2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：Popu Lady
-
-
----
 ### BTS狮城开唱倒数！官方荧光棒不用排队买，pandamart下单1小时送到手
 
 *2026-12-11 11:15｜vibes by 8world*
@@ -3364,11 +3388,11 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_pandamart.png%3Fitok%3Dw5YQ-qyS&q=75" alt="（图：foodpanda）"></div><p align="center"><em>（图：foodpanda）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/19/20261019_ent_bts_01.jpg?w=800&ssl=1&quality=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_03.jpg?w=800&ssl=1&quality=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_0.jpg?w=800&ssl=1&quality=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
@@ -3516,11 +3540,11 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_0.jpg?w=800&ssl=1&quality=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_03.jpg?w=800&ssl=1&quality=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/19/20261019_ent_bts_01.jpg?w=800&ssl=1&quality=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
 
 ---
 
@@ -4173,54 +4197,6 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：老化、衰老、心理、生理年龄、心理年龄、心态、社交、社交圈子
-
-
----
-### 别认定它有害无益！碳酸饮料其实还有这些特殊用途！
-
-*2026-12-16 17:22｜vibes by 8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_01.jpg%3Fitok%3DUXKPGpul&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
-
-在许多人眼中，碳酸饮料几乎与“不健康”画上等号。长期狂喝含糖汽水确实会带来肥胖与蛀牙风险，但碳酸饮料并非全是甜汽水，其中也包括无糖气泡水、苏打水、以及气泡茶或咖啡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_04.jpg%3Fitok%3DEbMycNja&q=75"></div>
-
-我们常把碳酸饮料和甜味汽水混为一谈，实际上前者泛指所有含二氧化碳的气泡饮品，成分大不相同。无糖气泡水仅含水与二氧化碳，零糖零热量；苏打水含有碳酸氢钠，部分带微咸味；而甜味汽水则加入了大量糖分、代糖与酸味剂。选购时别只看瓶身的“清爽”字眼，翻看营养标签上的糖分、热量与钠含量才是关键。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_02.jpg%3Fitok%3D4uEj8fXz&q=75"></div>
-
-碳酸饮料绝非保健品，但只要分清种类、喝对时机，它们在特定场景下也能发挥实际作用。
-
-对于觉得白开水寡淡无味的人来说，仅含水与二氧化碳的无糖气泡水就是最佳替身，绵密刺激的爽口感能增加日常饮水意愿，帮你顺理成章戒掉高糖汽水，佐餐解腻也毫无负担。而大家避之唯恐不及的普通含糖汽水，在突发低血糖、身边又没有葡萄糖片时，反而是极佳的救急补糖水——低血糖时可饮用含约15g糖分的普通汽水快速升糖，15分钟后再测血糖（切记必须喝含糖款，零卡汽水无效，且患者意识不清时切勿强行灌饮）。
-
-此外，在长跑、骑行等长时间耐力运动中，含糖汽水能比固体食物更快补充碳水能量，部分可乐含有的咖啡因还能短暂提神，只是气泡易引起运动胃胀且缺乏电解质，不能取代专业运动饮料。
-
-更冷门的是，医学上甚至曾利用可乐的酸性特性，配合内窥镜辅助溶解因空腹吃大量柿子等形成的“植物性胃结石”，但这属于严格评估下的临床手段，绝不代表日常喝可乐能“刮油”或助消化，肠胃不适切勿自行模仿。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_03.jpg%3Fitok%3DVuhTnzKC&q=75"></div>
-
-碳酸饮料再有特殊用途，也并非人人适合。容易胃胀气或胃酸反流的人喝了会增加胃内压力，加重打嗝与烧心；控糖与糖尿病患者日常应严格避开含糖汽水；牙齿敏感或易蛀牙者需警惕汽水中的酸味剂与糖分酸蚀牙釉质；而腹泻或脱水时，汽水的高糖与低电解质比例会加重肠胃负担，此时应饮用口服补液盐（ORS），切勿用汽水替代。
-
-碳酸饮料并非洪水猛兽，关键在于分清成分、量力而行。日常想过气泡瘾，优先挑选配料表只有“水与二氧化碳”的无糖气泡水，偶尔用含糖汽水调节心情也无妨，但千万别把汽水当水喝，更不要拿来治小病。若想真正维持健康，一杯平淡的白开水永远是最可靠的首选。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F27%2F20260727_ls_bodysos_is-coke-really-harmful.png%3Fitok%3DG-PykqP8&q=75" alt="可乐虽说“不健康”，但喝对了也能发挥效益！"></div><p align="center"><em>可乐虽说“不健康”，但喝对了也能发挥效益！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F01%2F20241001_ls_bodysos_dirty-soda_01.jpg%3Fitok%3DFSDLmPyh&q=75" alt="Dirty Soda有多“脏”？美国人都为之风靡"></div><p align="center"><em>Dirty Soda有多“脏”？美国人都为之风靡</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：碳酸饮料、汽水、气泡水、苏打水、饮品、饮料、饮食健康、不健康食物
 
 
 ---

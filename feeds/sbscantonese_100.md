@@ -1,3 +1,11 @@
+### 11月失業率微跌至4.8% 全職職位減少逾4萬個
+
+*2026-12-17 14:06*
+
+統計局公布最新就業數據，失業率較上月微跌 0.1%。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 2026年維州VCE學校排名 私校及女校稱霸
 
 *2026-12-17 13:16*
@@ -70,7 +78,7 @@ Koveve and her daughter narrowly missed the moment gunfire shattered so many liv
 
 
 ---
-### 【物業全攻略】預製房屋能否成為解決澳洲住房問題的新方向？
+### 【物業全攻略】預製樓能否成為解決澳洲住房問題的新方向？
 
 *2026-12-16 14:06*
 
@@ -787,11 +795,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 *2026-12-06 10:00*
 
 在清朝的對外貿易史上，廣州十三行曾經扮演舉足輕重的角色，不僅是中國與西方商人進行貿易的重要橋樑，更造就了一批富甲一方的商人。清朝乾隆皇帝實施一口通商政策，廣州成為西方商人與中國進行海上貿易的唯一指定口岸。外商要在廣州經商，須透過獲官方特許的行商進行交易，而茶葉、絲綢及瓷器等中國商品，亦經由廣州遠銷海外。究竟廣州十三行是如何形成的？本集《文化360》，陳玉清將帶大家回顧廣州十三行的歷史。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞（2026 年 12 月 6 日）
-
-*2026-12-06 09:35*
-
-2026 年 12 月 6 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

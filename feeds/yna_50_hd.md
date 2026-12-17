@@ -810,8 +810,6 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 韩元对美元汇率报1350.0，较前一交易日下跌5.6韩元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261217%2Fck_339_20261217105506_P2.jpg&q=75" alt="大韩航空新启航"></div><p align="center"><em>大韩航空新启航</em></p>
-
 15：30外汇汇率:1美元=1350.0韩元
 
 
@@ -887,8 +885,6 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 *2026-12-15 09:01｜中文新闻组*
 
 KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261217%2Fck_339_20261217105506_P2.jpg&q=75" alt="大韩航空新启航"></div><p align="center"><em>大韩航空新启航</em></p>
 
 
 ---

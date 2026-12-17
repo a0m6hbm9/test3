@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T02:39:45+00:00</updated>
+  <updated>2026-12-17T03:11:58+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/christmas-seafood-demand-strong-despite-price-hikes/107505056</id>
+    <title>Prawn prices rise as trawlers face challenging year</title>
+    <updated>2026-12-17T03:11:58+00:00</updated>
+    <author>
+      <name>Brooke Tindall and Madeline Grace</name>
+    </author>
+    <content type="html"><![CDATA[<p>East coast prawn trawlers have had a challenging year with mixed catch rates and high fuel prices, but demand remains high despite the Christmas favourite fetching a premium.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/christmas-seafood-demand-strong-despite-price-hikes/107505056"/>
+    <summary>East coast prawn trawlers have had a challenging year with mixed catch rates and high fuel prices, but demand remains high despite the Christmas favourite fetching a premium.</summary>
+    <category term="Fishing and Aquaculture Industry"/>
+    <category term="Agriculture"/>
+    <published>2026-12-17T03:11:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/florida-learjet-avoided-icy-weather-before-explosive-fatal-crash/107511824</id>
+    <title>US jet avoided icy weather but flew into turbulence before explosive crash</title>
+    <updated>2026-12-17T03:11:10+00:00</updated>
+    <content type="html"><![CDATA[<p>A private jet that nosedived into a Florida road in a crash that killed nine people had flown into severe turbulence and icy weather moments before plummeting from the sky, a safety report shows.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/florida-learjet-avoided-icy-weather-before-explosive-fatal-crash/107511824"/>
+    <summary>A private jet that nosedived into a Florida road in a crash that killed nine people had flown into severe turbulence and icy weather moments before plummeting from the sky, a safety report shows.</summary>
+    <category term="Air Incidents"/>
+    <published>2026-12-17T03:11:10+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/canberra-strata-collapse-owners-unable-to-pay-contractors/107509988</id>
     <title>Apartment owners in 'stand-off' with Canberra Strata liquidators over funds access</title>
@@ -179,7 +205,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572</id>
-    <title>Unemployment declines slightly to 4.8pc in November as part-time jobs increase</title>
+    <title>Unemployment dips slightly to 4.8pc in November as part-time jobs increase</title>
     <updated>2026-12-17T00:49:42+00:00</updated>
     <author>
       <name>Gareth Hutchens and Daniel Ziffer</name>
@@ -357,36 +383,5 @@
     <category term="Defence Forces"/>
     <category term="Diet and Nutrition"/>
     <published>2026-12-16T22:28:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/pensioner-grandfather-assaulted-broome/107506514</id>
-    <title>Grandfather suffers backyard bashing over cigarettes and beer</title>
-    <updated>2026-12-16T21:59:51+00:00</updated>
-    <author>
-      <name>Esse Deves</name>
-    </author>
-    <content type="html"><![CDATA[<p>Eddie Smith, 71, says teenagers attacked him in his Broome backyard after he refused their demand for cigarettes and beer.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/pensioner-grandfather-assaulted-broome/107506514"/>
-    <summary>Eddie Smith, 71, says teenagers attacked him in his Broome backyard after he refused their demand for cigarettes and beer.</summary>
-    <category term="Assault"/>
-    <category term="Youth Crime"/>
-    <category term="Police"/>
-    <published>2026-12-16T21:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/reggie-sultan-claims-he-witnessed-peter-falconio-murder/107501458</id>
-    <title>Artist's claim he witnessed Falconio murder questioned by ex-police officer</title>
-    <updated>2026-12-16T21:38:13+00:00</updated>
-    <author>
-      <name>Matt Garrick</name>
-    </author>
-    <content type="html"><![CDATA[<p>NT Police say a purported new witness to the murder of Peter Falconio has not engaged with detectives, despite explosive claims aired in a documentary.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/reggie-sultan-claims-he-witnessed-peter-falconio-murder/107501458"/>
-    <summary>NT Police say a purported new witness to the murder of Peter Falconio has not engaged with detectives, despite explosive claims aired in a documentary.</summary>
-    <category term="Crime"/>
-    <category term="Homicide"/>
-    <published>2026-12-16T21:38:13+00:00</published>
   </entry>
 </feed>

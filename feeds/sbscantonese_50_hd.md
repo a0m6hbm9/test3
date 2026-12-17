@@ -1,3 +1,11 @@
+### 11月失業率微跌至4.8% 全職職位減少逾4萬個
+
+*2026-12-17 14:06*
+
+統計局公布最新就業數據，失業率較上月微跌 0.1%。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 2026年維州VCE學校排名 私校及女校稱霸
 
 *2026-12-17 13:16*
@@ -70,7 +78,7 @@ Koveve and her daughter narrowly missed the moment gunfire shattered so many liv
 
 
 ---
-### 【物業全攻略】預製房屋能否成為解決澳洲住房問題的新方向？
+### 【物業全攻略】預製樓能否成為解決澳洲住房問題的新方向？
 
 *2026-12-16 14:06*
 
@@ -387,11 +395,3 @@ From food relief to trauma-informed support for children — Australia's communi
 *2026-12-11 15:54*
 
 政府上月底宣布，澳洲境內申請特定簽證，包括 485 畢業生簽證，須額外繳付境內申請費。有移民中介指，485 簽證不能境外申請，實質變相加價。有準備申請簽證的港人預料，一家三口申請費將近 1.5 萬元。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【淨零排放犧牲更平電費】環保代價應由誰支付？
-
-*2026-12-11 15:34*
-
-最新研究報告指，澳洲人若要獲得最低的電力成本，仍需依賴約三成煤炭或天然氣等傳統發電。SBS 廣東話【大眾論壇】請來李偉才博士，與聽眾探討減排理想與平電費是否存在嚴重衝突？兩者之間能否取得平衡？ #sbsaudiopodcast #sbscantonese #cantonese

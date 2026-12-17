@@ -1,74 +1,188 @@
-### 新北捷運8年4線通車！　侯友宜：7線施工.7線規劃中 - 綜合
+### 金融界重磅整併！　中信金砸310億併購安泰銀 - 財經
 
-*2026-12-17 10:45｜華視新聞網*
+*2026-12-17 11:25｜華視新聞網*
 
-新北捷運8年4線通車！ 侯友宜：7線施工.7線規劃中
+金融界重磅整併！ 中信金砸310億併購安泰銀
 
-新北市的捷運蓋的如何？15日市政會議舉行專題報告市長侯友宜指出，過去八年已完成四條路線通車，每日運量增加快13倍；目前「七線齊發」已在施工，另外還有七條路線也在前瞻規劃當中，朝著「四環.八線」的目標全速前進。
+年關將近，金融圈又傳花田喜事！中信金和安泰銀昨(16)日晚間，共同召開重訊記者會，中信金將斥資新台幣310億元全資併購安泰銀行，不僅將重塑國內民營銀行的版圖，更因罕見引入「同股不同價」的交易機制備受矚目。
 
-新北市長侯友宜和捷運局代表，一同舉起獎盃喊口號，因為捷運三鶯線以及秀朗橋開發案，這回榮獲第27屆國家建築金獎，公共建設優質獎等四座獎項，隨著侯市長任期即將屆滿，市政會議也特別針對捷運路網，舉辦專題報告。
+國內再傳金融併購好消息，中信金和安泰銀行，16日晚間7點半，共同召開重訊記者會，中信金以310億元，全數現金方式，正式收購安泰銀，中信金副總經理吳文傑說：「希望藉由這次取得50家分行，來提升我們整體的分行價值，那第二個是藉由併購安泰銀行，我們也可以擴大我們個人中小企業客群，那同時我們可以取得，安泰銀金融的專業人才，充實我們整體人才庫。」
 
-新北捷運工程局長李政安說：「新北捷運局八年四線，全國第一，四環八線，幸福可期。」細數八年來的捷運建設成果，四條路線，包含淡海一期藍海線新北環狀線，安坑線及三鶯線都已經完工通車，也讓新北捷運日均運量，由9千人次攀升至11.6萬人次，漲幅將近13倍，另外還有七條路線正如火如荼施工中，包含萬大中和預計明年就要完工，土城樹林環狀線南北環段汐止東湖，基隆捷運三鶯延伸八德線淡海線二期，也都已經順利啟動工程。
+中信金期望，藉由這次合併擴大服務客群，及提升服務品質，中信金截至今年9月30日，銀行總資產約7.70兆元，是台灣大型金融控股公司，業務涵蓋銀行壽險證券資產管理等，而安泰銀行，總資產約0.41兆元，是台灣本土商業銀行，具備區域市場經營，和客戶服務經驗，合併後總資產規模，超過8兆1000億元。
 
-新北市長侯友宜說：「我們已經規劃到2035年，能夠完成189公里，182座車站，達到10萬人有4.5座車站，不但超過東京首爾的10萬人3座，在全世界也都是名列前茅。」為了將現行的三環六線，升級為四環八線，新北捷運已前瞻布局七條路線，其中往社子延伸的五股泰山線，以及連接汐止東湖的民生線，兩條路線只要核定後就能動工，至於還在可行性研究階段的，包含泰山板橋線八里線深坑線中和光復線，還有串聯新北與桃園的新桃林線，逐步實現北北基桃一小時生活圈。
+而這一次交易，分成兩個部分，安泰大股東隆力，以8.43812元出售持有的，39.2%私募股權給中信金，另外中信金以每股現金20.6元，取得安泰剩餘所有股權，若以安泰銀16號收盤價17.3元計算，每股轉換對價溢價幅度接近20%。
 
-新北市長侯友宜說：「最重要的沿線會有37處的聯開案，目前已經發包15處，也挹注了1400多億的經費。」最重要的沿線會有37處的聯開案，目前已經發包15處，也挹注了1400多億的經費，新北捷運路網全面啟動，盼帶給民眾更便利的生活。
+首創「同股不同價」交易模式，中信金總經理高麗雪說：「因為這是一個過程，我覺得就是顧問在中間協調，出這樣的一個方法。」溢價購買股權，外界有擔憂，是否影響明年股利發放？中信金總經理高麗雪說：「明年預期應該是有機會發，比今年的股利還要多，我們會先用短期借款的方式，然後現金增資，所以股利的部分的發放，是會跟這個我們310億是完全脫鉤的。」這起併購案，替年底金融圈投下震撼彈，預計明年3月12號召開股東會，待主管機關核准後開始生效。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/bd/d0/b2/18/bdd0b2187b891d04204c126efef30d3b.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112836.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ef/45/1e/d9/ef451ed9c193a5559fa0f543a413296b.webp"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112835.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/d8/fc/c6/19/d8fcc6198bfea86d2f504e2c95d6483d.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112833.jpg&q=1"></div>
 
-標籤：捷運、通車、新北
-
-
----
-### 「馬德」林宸佑70萬交保生變！檢方抗告成功　高雄高分院發回更裁 - 社會
-
-*2026-12-17 10:40｜華視新聞網*
-
-「馬德」林宸佑70萬交保生變！檢方抗告成功 高雄高分院發回更裁
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/2f/f3/e7/8a/2ff3e78a9258b55fac5ad16cd6c40308.webp" alt="圖/資料照"></div><p align="center"><em>圖/資料照</em></p>
-
-前電視台主播兼記者「馬德」林宸佑涉共諜案，遭檢方依《反滲透法》等罪嫌起訴，求刑12年，在被羈押11月後，經歷檢方抗告，於15日重開羈押庭，將交保金額從裁定50萬提高至70萬，並增加定期向派出所報到、配戴電子腳鐶，但檢方不服二度提出抗告，如今最新結果出爐，高雄高分院上午裁定「原裁定撤銷，發回台灣橋頭地方法院」，等於馬德將再度開羈押庭。
-
-林宸佑今年1月17日遭羈押，橋頭地方法院在12月3日裁定50萬交保，並限制住居、出境、出海；禁止接觸或騷擾本案相關證人及司法人員；禁止對外揭露、評論或發布任何與本案相關之案情，但隨後檢方就提出抗告，並於15日重開羈押庭。
-
-橋頭地方法院表示，經再次訊問後，認為被告有勾串、滅證及逃亡之虞，但考量累計羈押時間將近11個月，已接近羈押期限，因此審酌檢辯雙方意見及全案情節後，裁定交保金額提高至70萬，並新增定期到派出所報到、配戴電子腳鐶之處分。對此，檢方不服火速提出抗告，如今抗告成功，也讓馬德自由生變數。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112092.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112325.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113111110.jpg"></div>
-
-標籤：共諜案、抗告、羈押庭、裁定、馬德
+標籤：金融、中信、安泰
 
 
 ---
-### 視察中捷藍線工程　盧秀燕：打造黃金十字軸 - 綜合
+### 「德陽艦」進水歪斜　疑遭人敲取船身貝類釀破損 - 綜合
 
-*2026-12-17 10:40｜華視新聞網*
+*2026-12-17 11:20｜華視新聞網*
 
-視察中捷藍線工程 盧秀燕：打造黃金十字軸
+「德陽艦」進水歪斜 疑遭人敲取船身貝類釀破損
 
-台中市民期待已久的捷運藍線，海線高架段，首件主線工程正式推進，台中市長盧秀燕16日前往梧棲視察工區，除了掌握管線遷移與交維規劃，也強調要和綠線構成「黃金十字軸」，力拚2032年如期完工。
+停在台南安平港的「德陽艦」，昨(16)日上午被發現船體嚴重傾斜，園區工作人員隨即通報，文化局初步研判，疑似有人開小筏靠近，再以工具敲擊，為了是要採集附著在船身的，牡蠣等貝類，結果，竟然造成船體破損滲水，園區緊急休園，相關單位派抽水機抽水堵漏，全面進行搶修。
 
-戴著安全帽，台中市長盧秀燕前往台中梧棲，視察捷運藍線BC11標工區，這是藍線海線高架段首件主線土建工程，盧秀燕現場聽取簡報，掌握管線遷移等施工前置作業，以及交通維持規劃，盧秀燕指出台中捷運藍線，未來是台中市最長而且最重要一條路線，和現在已經通車的綠線，構成黃金十字軸路網，市府在中央核定後就加速推進工程。
+停靠在台南安平的德陽艦，船體明顯向岸邊傾斜，原本好好一艘船艦，怎麼會變這樣？附近民眾說：「來的時候就傾斜成這樣了，越來越傾斜對啦。」船身大幅歪斜，也擠壓到登艦樓梯設施，監視器畫面可以看出，16日凌晨1點，工作人員離開定情碼頭德陽艦園區時，德陽艦狀況還正常，不過後續卻漸漸傾斜，到了上午更加明顯，文化局初步研判，疑似有人開小筏接近艦體，以工具敲取船身附著的，牡蠣等貝類生物，結果造成船體老舊鋼板受損破洞，海水滲入船艙，造成傾斜。
 
-台中市長盧秀燕說：「多線齊發要把它建構起來，一起做規劃一起走，這樣子才不會一條做完再一條，市民要等很久。」面對交通衝擊，盧秀燕也要求相關單位，嚴格把關安全與品質，規劃替代道路與分流指示，台中市長盧秀燕說：「在興建的過程中施工的安全很重要，第二個要有效的調撥調度，把對市民的影響減少到最小。」
+遊客說：「我們帶小孩子想說來看看軍艦這樣。」記者VS.遊客說：「(不能進去)，對啊，就休館啊，就失望了。」相關單位第一時間，緊急調借抽水馬達來抽水，也派遣潛水人員，下水進行排查，16日臨時休園一天搶修，台南市文化局副局長林韋旭說：「破洞的一個地方我們做個堵漏，讓水不要再進來，那把船艙裡面的水，我們積極地把它抽出去。」
 
-捷運藍線推動歷經漫長的中央審查，海線首件主線工程正式啟動，力拚2032年如期完工，讓台中捷運的黃金十字軸早日成形，華視新聞戴君伃張智鈞羅代章台中報導。
+德陽艦，在1977年時，由美國移交給我國海軍，在台灣服役28年，2005年正式除役，經過整理修復，2010年開放民眾參觀，成為全台唯一開放參觀的除役軍艦，沒想到現在傳出，疑似因為人為因素破損傾斜，相關單位將加強巡邏，並強化監控設備蒐證不法行為。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113111128.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F75%2F17%2F9f%2F65%2F75179f65c600100b44b74e2e9f1a7216.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/d6/f5/ad/65/d6f5ad65e0a1c039f8ba8dddcab1f8ae.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611153101369.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112819.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609183080382.jpg"></div>
 
-標籤：台中、捷運、藍線
+標籤：傾斜、破損、人為、德陽艦
+
+
+---
+### 金融併購又一樁！中信金聘金310億元迎娶安泰銀 - 財經
+
+*2026-12-17 11:15｜華視新聞網*
+
+金融併購又一樁！中信金聘金310億元迎娶安泰銀
+
+台新、新光金控去年完成合併，當初中信金也曾加入搶親戰局，卻沒能如願。如今中信金轉而出手併購安泰銀行，預計砸下310億元，取得百分之百股權，若順利完成，中信銀行分行據點將增加到210家，躍升全台第二多，金融業版圖再掀洗牌。
+
+揭牌，按下按鈕紅布落下，這塊嶄新招牌大家都等了好久，台新新光金控正式合併，2023年合併議題重啟，但隔年8月殺出中信金宣布搶親，在台新金內部通過合併案後，中信金甚至想要公開收購，下一步，新光金提高換股比回應市場競爭，中信金才正式退出戰局，而金融圈整併腳步還沒停下來。
+
+16日中信金再投下一顆震撼彈，中信金和安泰銀行同步召開董事會，正式通過股份轉換案，中信金預計斥資約310億元，取得安泰銀行百分之百股權，不過這筆交易還得經過股東會及主管機關核准，待程序完成後，安泰銀行將成為中信金旗下全資子公司，並終止上市。
+
+當初台新與新光換股合併，交易價值達2500億，金控總資產約9兆多元，分行據點約204家，穩居國內第4大金控，對中信金來說安泰銀規模不大，這樁併購案並不吃力，但加入安泰銀的50家分行，金控整體資產破10兆元，分行數衝破210家，躍升全台第2多。
+
+從目前金控資產排名來看，前五名依序是國泰金富邦金中信金，台新新光金以及玉山金，總資產合計達55.28兆元，占整體金控資產超過六成，大型金融併購案接連登場，不只重新改寫金控資產排名，銀行分行版圖也跟著洗牌，金融業競爭持續升溫。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612103110771.jpg&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112833.jpg&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112831.jpg&q=75"></div>
+
+標籤：合併、併購、金融
+
+
+---
+### 台積電德州建廠拍板！　砸226億美元擴大海外布局 - 國際
+
+*2026-12-17 11:15｜華視新聞網*
+
+台積電德州建廠拍板！ 砸226億美元擴大海外布局
+
+台積電海外布局再擴大！美國德州州長艾波特宣布，台積電斥資226億美元，在德州布拉索斯.郡設廠，預計2031年啟用。對此，宏碁董事長陳俊聖表示，台灣優勢多、韌性強一定能在半導體產業繼續前行。
+
+美國總統川普，和台積電董事長魏哲家，一鏟一鏟揮動金鏟子，台灣時間4日共同出席，台積電美國亞利桑那州廠，第5期工程動土儀式，但不到兩週時間，台積電又傳出新布局，美國德州州長艾波特，宣布台灣護國神山，選定在當地設廠。
+
+台積電新廠將設在，德州布拉索斯郡，占地面積超過3200英畝，約392萬坪，投資規模高達226億美元，鎖定2奈米及更先進製程，用在AI高效能運算和行動裝置晶片，預計2031年啟用，宏碁董事長暨執行長陳俊聖說：「台積電它現在在亞利桑那已經相當有規模，(決定到德州設廠)這是進一步的，國際化的一個進程，那我相信台灣的企業在國際化的過程當中，也是一個持續不斷的努力。」
+
+和碩聯合科技董事長童子賢說：「網路到AI都是重要科技都要落地，所謂的落地都要找到，那個應用跟它的商業模式。」AI趨勢全球競爭，台積電積極佈局，不只技術領先還有穩固基礎，CNN專題報導指出，台灣有密集供應鏈源源不絕的人才，還有許多美國難以取代的優勢。
+
+例如從新竹科學園區，到台積電總部，開車只需要7分鐘，但從美國科技聚落矽谷，光到台積電亞利桑那州，至少需要花11個小時，而法規上也增添助力，在台灣建廠，政府通常採單一窗口集中處理，審查期約1年內，美國在各部門，都有獨立環保和建管法規，動工前還得評估保育類動物，例如沙漠陸龜等棲息狀況，時間就會拉長。
+
+宏碁董事長暨執行長陳俊聖說：「台灣的產業有相當多的優勢，有很大的韌性，讓我們的產業不斷地前行。」台積電董事長魏哲家也表示，體現市場對先進半導體的龐大需求，產業界也觀察雙管齊下，在台灣有深耕多年的完整生態系，同時貼近國際戰略據點，也為台灣科技業國際化再添關鍵拼圖。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609293084396.jpg"></div>
+
+標籤：台積電、德州、建廠
+
+
+---
+### 物流司機「暴力丟包裹」惹眾怒！　全家致歉了：已對廠商咎責求償 - 生活
+
+*2026-12-17 11:10｜華視新聞網*
+
+物流司機「暴力丟包裹」惹眾怒！ 全家致歉了：已對廠商咎責求償
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F6f%2Fda%2Fdc%2Fa2%2F6fdadca27765d0156236cca89d6bd4fd.webp&q=75" alt="圖／翻攝Threads＠wipeoutpure39"></div><p align="center"><em>圖／翻攝Threads＠wipeoutpure39</em></p>
+
+近日網上瘋傳一支影片，讓不少網購族看了超傻眼，竟是一名物流司機被拍到，在全家便利商店門口收取包裹後，數次往貨車內用力丟包裹，引發全網怒火。對此，全家官方發聲回應了。
+
+日前有網友在Threads發布影片，只見這名物流司機將貨車停靠在超商門口，一旁的推車上有著不少包裹待放進貨車，怎料，下一秒該司機竟直接將貨物用力丟進車內，數度側身大力揮臂，彷彿在投手丘上練投一樣，絲毫不在意是否造成包裹損壞。
+
+貼文曝光後，不少人也紛紛怒批，「不爽就辭職吧 為什麼要拿別人的東西出氣呢？」、「不喜歡就換工作，為什麼要拿客人的東西出氣」、「這可以投訴 終止合約」、「摔人家東西真的很沒水準」、「可以離職欸 沒必要摔別人的東西」；還有人則點名全家超商，應盡快出面回應和處置。
+
+對此，全家官方帳號也在下方留言強調，針對本次事件理解大家的擔憂，這絕非公司應有的服務品質。掌握事件後，已與包裹寄件者逐一聯繫、致歉並賠償。
+
+全家說明，經調查確認，這位運務士是委外物流公司所聘用的員工，已要求即刻禁止該名運務士執勤我方業務，並對廠商咎責求償。
+
+全家強調，日常包裹運送原則為標籤正面朝上且輕放包裹，後續將再加強要求廠商落實，感謝外界的提醒與監督。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107375.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112836.jpg&q=1"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112835.jpg"></div>
+
+標籤：司機、搬運、包裹、全家、物流
+
+
+---
+### 沈伯洋直播談「賽局理論」　籲要防範「隱形競爭者」 - 綜合
+
+*2026-12-17 11:10｜華視新聞網*
+
+沈伯洋直播談「賽局理論」 籲要防範「隱形競爭者」
+
+民進黨立委沈伯洋選後另闢戰場，化身直播主，每週直播和「小水滴」互動，本週他聊到賽局理論，當每個人的[選擇]都會互相影響時，大家如何在算計、信任和情緒之間權衡利弊，如果每個人都做出對自己最安全的選擇，結果就會不如預期。
+
+立委(民)沈伯洋說：「今天大家可以看到就是我的桌上，其實就是鋼彈的模型。」桌上滿是鋼彈模型零件，立委沈伯洋選後化身直播主，15日這晚，還和大家聊起賽局理論。
+
+立委(民)沈伯洋說：「囚徒困境賽局，每個人都會去預判說，對方可能會做什麼，然後就會在那邊想很多，大家都一起來跟你遵守這個社會，或這個課堂裡面的規則，然後他也是「假意」的跟你，但是他不用守規則，就能得到利益的時候，他就不會遵守規則了，這種人叫做隱形的競爭者。」
+
+一邊把玩鋼彈，一邊將賽局理論，結合人性和社會關係現況，沈伯洋舉例，假設4個人每人有20元，自己可以決定放0元10元20元，不管放多少下去，錢都會變成兩倍大家再均分，4人都放20元的話，80元兩倍變160元，一人可得40元，但會有人覺得，為何要把我的錢給其他人。
+
+沈伯洋認為，當每個人的選擇都會互相影響時，大家怎麼在算計，信任和情緒間權衡利弊，像在職場或課堂上搶功勞，每個人單獨看，都在做對自己最安全的選擇，結果卻讓整體變差，立委(民)沈伯洋說：「就是有一些人他是假裝跟你合作，但他最終就是要背刺你。」
+
+沈伯洋在直播中，推薦社會科學類書籍害群之人，從賽局理論談到人性攻防，沈伯洋透過獨特視角，希望大家能看懂人心。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112432.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F17%2Fde%2F82%2F13%2F17de82134f77ecabe29671e4e7b53ff9.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112336.jpg&q=75"></div>
+
+標籤：直播、沈伯洋、賽局理論
+
+
+---
+### 鄭麗文傳抵押房產發薪　趙少康疑惑：2024補助款全捐了 - 政治
+
+*2026-12-17 11:10｜華視新聞網*
+
+鄭麗文傳抵押房產發薪 趙少康疑惑：2024補助款全捐了
+
+九合一戰火剛歇，國民黨卻疑似出現財務危機，傳出為了籌措12月黨工的薪資，國民黨主席鄭麗文打算抵押個人房產、貸款2500萬元救火，只是自家人顯然不埋單，黨團幹部許宇甄喊話，當務之急應該是先檢討路線，而非由黨主席一個人扛債，而2024年代表國民黨選副總統的趙少康也質疑，當初上億補助款，一毛沒留全數捐給黨部，怎麼會錢不夠用，對此，國民黨中央回應，目前財務缺口比2千5百萬多，但鄭麗文會一肩扛起。
+
+中廣前董事長趙少康說：「我只是好奇為什麼會錢不夠。」，年關將近、國民黨先吹起寒風，傳出選後、財務吃緊，國民黨主席鄭麗文、打算抵押房產，向銀行「貸款」2500萬元、籌措黨工薪水，但他好奇、黨庫是如何見底？
+
+中廣前董事長趙少康說：「侯友宜跟我總統副總統我們拿了1億，差不多1億4千萬的補助費通通捐給黨部了，一毛都沒有自己扣下來一共10億9304萬，所以平均一年大概就是2億多，那妳現在黨部也沒有多少人薪水也不高啊。」
+
+一筆一筆攤開來算，這是2024年、總統副總統選舉費用補貼，當時由侯友宜搭檔趙少康，拿下4百67萬多票、每票補貼30元，一共進帳1億4千多萬元、全數回捐國民黨中央，再加上「不分區立委」政黨票、476萬多票，這4年任期、每票每年50元，兩筆加起來、高達10億9千多萬元。
+
+昔日銀彈充裕、如今怎麼會入不敷出？國民黨文傳會主委陳以信說：「整個輔選的過程當中可以說是子彈都用光了，那麼對於黨在未來兩個月的財務缺口，比你剛才說的數字(2500萬)還要龐大，黨主席身為主席絕對會一肩扛起。」
+
+光是國民黨中央，每個月經常性開銷、就要3千萬元，最大宗除了「黨工薪資」、人事成本之外，包含「一般業務」像文宣部門，年開銷大約1000多萬元，而「黃復興黨部」相關支出，每個月佔了5、600萬元，在鄭麗文上任後、又升格為一級單位，恐怕也讓黨務開銷、更加吃緊。
+
+眼看雜音四起、立委徐巧芯打圓場，立委(國)徐巧芯說：「我們也對於鄭麗文主席，那表達就對她的辛勞表達感謝之意，因為呢在現在這個時代裡面，那要操持一個政黨可以說是相當不容易的。」雖有自家人送暖，不過「當家才知柴米貴」，財務難題怎麼解、成為當務之急。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112819.jpg&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112817.jpg&q=1"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/2f/f3/e7/8a/2ff3e78a9258b55fac5ad16cd6c40308.webp"></div>
+
+標籤：國民黨、黨產、鄭麗文
 
 
 ---
@@ -108,9 +222,9 @@
 
 台積電德州建廠拍板！ 砸226億美元擴大海外布局
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611173102236.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611173102236.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112740.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112740.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112727.jpg&q=75"></div>
 
@@ -136,11 +250,11 @@
 
 國內的分裂一時難以彌合，以色列新政府希望與納坦雅胡和極右派切割，還要改善國外的觀感，但以色列軍隊仍持續空襲加薩，造成平民嚴重傷亡，恐怕難以讓國際社會信服。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113110837.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113110837.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611123100464.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611123100464.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610193091557.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610193091557.jpg&q=75"></div>
 
 標籤：抗議、以色列、右翼、納坦雅胡
 
@@ -166,11 +280,11 @@
 
 美國總統川普說：「過去峰會，總致力推動氣候極端主義，以及反成長議程，而這些只會摧毀你們的國家。」撇除新華社單方面發布的川習會內容，彭博社引述知情人士透露，兩人確實討論到，稀土農產品採購和晶片問題，並計畫成立一個，管理雙邊貿易的理事會，希望為延長貿易休兵預作準備。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611193102817.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193102817.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609263083141.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609263083141.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609253082895.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609253082895.jpg&q=75"></div>
 
 標籤：領袖、習近平、川普、川習
 
@@ -196,9 +310,9 @@
 
 中共國台辦發言人陳斌華說：「我對蔣先生的講話，不做評論，要和平，要發展，要交流，要合作，是兩岸同胞的共同願望。」特別用蔣先生回應蔣市長，畢竟是敏感的兩岸話題，國台辦的用詞頗耐人尋味。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/70/d9/75/4a70d97561a700ed8105ce52e5128070.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2F70%2Fd9%2F75%2F4a70d97561a700ed8105ce52e5128070.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112445.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112445.jpg&q=75"></div>
 
 標籤：主持人、陶晶瑩、雙城論壇
 
@@ -222,11 +336,11 @@
 
 ※飲酒過量，有害（礙）健康；酒後不開車，安全有保障。 《華視新聞網》提醒您，飲酒過量，有害（礙）健康，未滿十八歲禁止飲酒。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610273094397.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610273094397.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/f8/c8/45/6a/f8c8456a0a8d5d73994ea202720dc864.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff8%2Fc8%2F45%2F6a%2Ff8c8456a0a8d5d73994ea202720dc864.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202609/202609293084093.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609293084093.jpg&q=75"></div>
 
 標籤：花蓮、酒駕、科員
 
@@ -264,7 +378,7 @@
 
 *2026-12-16 12:10｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/17/de/82/13/17de82134f77ecabe29671e4e7b53ff9.webp" alt="沈伯洋直播抖內破350萬 徐巧芯：沒有違法要怎麼賺錢是他的自由"></div><p align="center"><em>沈伯洋直播抖內破350萬 徐巧芯：沒有違法要怎麼賺錢是他的自由</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F17%2Fde%2F82%2F13%2F17de82134f77ecabe29671e4e7b53ff9.webp&q=75" alt="沈伯洋直播抖內破350萬 徐巧芯：沒有違法要怎麼賺錢是他的自由"></div><p align="center"><em>沈伯洋直播抖內破350萬 徐巧芯：沒有違法要怎麼賺錢是他的自由</em></p>
 
 民進黨立委沈伯洋昨（15）日開啟「Happy ㄅ‘s Day」直播，同時在線觀看突破16萬人，抖內金額達到350萬，雙雙刷新開始直播後的記錄。對此，國民黨立委徐巧芯今（16）日表示，在觀感上每個人想法不同，就尊重大家，在沒有違法的前提下，要怎麼賺錢是他的自由。
 
@@ -278,11 +392,11 @@
 
 沈伯洋指出，他會公開告訴大家用途、用多少，並一一列舉給大家，在還沒修法之前，自己就用修法最高標準，告訴大家要怎麼這筆錢用在「善」、對社會有利的事情上。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/1b/9c/89/d1/1b9c89d140c1005f5d149e9b3fef2237.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1b%2F9c%2F89%2Fd1%2F1b9c89d140c1005f5d149e9b3fef2237.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b8/98/95/6b/b898956bf6a216fe76378300b562541a.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb8%2F98%2F95%2F6b%2Fb898956bf6a216fe76378300b562541a.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/91/6d/b6/39/916db63998b6d749b00adcc0e89ae7f9.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F91%2F6d%2Fb6%2F39%2F916db63998b6d749b00adcc0e89ae7f9.webp&q=75"></div>
 
 標籤：直播、徐巧芯、沈伯洋、抖內
 
@@ -308,7 +422,7 @@
 
 陸龜價格有高有低，後續的飼養空間，飲食和醫療照護，也都是一筆不小的開銷，業者也提醒飼養前一定要做好功課，不要一時喜歡就帶回家，最後又隨意棄養，讓牠們無家可歸。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611243104669.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611243104669.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112727.jpg&q=75"></div>
 
@@ -324,7 +438,7 @@
 
 高雄街頭驚傳隨機砍人！騎士停紅燈突遭「斧頭+鐮刀」狂砍 警火速逮凶嫌
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/69/53/eb/cf/6953ebcf4cde28b632d69192152c0b9e.webp" alt="(圖/翻攝自 @mm542306 Threads)"></div><p align="center"><em>(圖/翻攝自 @mm542306 Threads)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F69%2F53%2Feb%2Fcf%2F6953ebcf4cde28b632d69192152c0b9e.webp&q=75" alt="(圖/翻攝自 @mm542306 Threads)"></div><p align="center"><em>(圖/翻攝自 @mm542306 Threads)</em></p>
 
 高雄鳳山昨(14)日晚間10時許發生街頭隨機砍人案！一名45歲張姓男子騎車於鳳山區中山西路與中泰街口停等紅燈時，突然遭陌生男子持斧頭、鐮刀從後方狂砍後騎車逃逸，造成張男臉部、手臂多處受傷，當場血流如注，所幸送醫沒有生命危險。警方案發後不到2小時在楠梓區逮到47歲張姓凶嫌，依殺人未遂罪偵辦中。
 
@@ -336,7 +450,7 @@
 
 警方表示，張嫌過去曾有酒駕前科，被逮後不肯供出殺人動機，且語無倫次，詳細犯案動機仍待進一步調查釐清，全案朝向殺人未遂罪嫌偵辦。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112149.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112149.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112801.jpg&q=75"></div>
 
@@ -350,7 +464,7 @@
 
 雲林斗六市長選舉驗票結果出爐 尹令瑛宣布敗選：尊重司法、信任選票
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/fc/43/47/04/fc4347042cb57065f0634225d052eead.webp" alt="圖片翻攝自 尹令瑛 臉書"></div><p align="center"><em>圖片翻攝自 尹令瑛 臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F43%2F47%2F04%2Ffc4347042cb57065f0634225d052eead.webp&q=75" alt="圖片翻攝自 尹令瑛 臉書"></div><p align="center"><em>圖片翻攝自 尹令瑛 臉書</em></p>
 
 雲林縣斗六市長選舉，民進黨斗六市長候選人尹令瑛以 27 票之差，敗給國民黨斗六市長候選人黃尤美，尹令瑛向法院聲請驗票。驗票於今（16）日展開，法院派出 14 組人力針對 84 個投開票所、近 6 萬票逐一檢視，稍早結果出爐，雙方差距拉到個位數，對此，尹令瑛在社群平台中發文宣布敗選，並強調「尊重司法、信任選票」。
 
@@ -384,59 +498,37 @@
 
 賴清德籲立院各黨團加快審查進度 儘速通過總預算案
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112471.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112471.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/16/ad/f1/30/16adf1302dd2c48be1b24ceda3ac3929.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F16%2Fad%2Ff1%2F30%2F16adf1302dd2c48be1b24ceda3ac3929.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/06/14/6c/d8/06146cd8b04fcfaeaf6af871f4d46611.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F06%2F14%2F6c%2Fd8%2F06146cd8b04fcfaeaf6af871f4d46611.webp&q=75"></div>
 
 標籤：選舉、斗六、驗票
 
 
 ---
-### 美警追失竊曳引車　意外發現價值66億台幣輝達晶片 - 國際
+### 「馬德」林宸佑70萬交保生變！檢方抗告成功　高雄高分院發回更裁 - 社會
 
-*2026-12-17 10:00｜華視新聞網*
+*2026-12-17 10:40｜華視新聞網*
 
-美警追失竊曳引車 意外發現價值66億台幣輝達晶片
+「馬德」林宸佑70萬交保生變！檢方抗告成功 高雄高分院發回更裁
 
-美國警方在加州洛杉磯附近，尋獲被偷走的曳引車時，意外發現失竊的大量輝達晶片，價值高達2億美金，約新台幣66億元。
+<div align="center"><img src="https://www.cts.com.tw/data/images/2f/f3/e7/8a/2ff3e78a9258b55fac5ad16cd6c40308.webp" alt="圖/資料照"></div><p align="center"><em>圖/資料照</em></p>
 
-加州警方在15日的聲明中指出，9日接到報案，並在高速公路攔下失竊車輛，發現還有兩輛汽車尾隨，同時在另一城市也發現第二台被盜拖車，並將兩名非法入境的印度籍嫌犯逮捕。目前當局並未公布晶片型號，也沒有說明這起案件跟輝達其他貨物竊盜是否有關。
+前電視台主播兼記者「馬德」林宸佑涉共諜案，遭檢方依《反滲透法》等罪嫌起訴，求刑12年，在被羈押11月後，經歷檢方抗告，於15日重開羈押庭，將交保金額從裁定50萬提高至70萬，並增加定期向派出所報到、配戴電子腳鐶，但檢方不服二度提出抗告，如今最新結果出爐，高雄高分院上午裁定「原裁定撤銷，發回台灣橋頭地方法院」，等於馬德將再度開羈押庭。
 
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+林宸佑今年1月17日遭羈押，橋頭地方法院在12月3日裁定50萬交保，並限制住居、出境、出海；禁止接觸或騷擾本案相關證人及司法人員；禁止對外揭露、評論或發布任何與本案相關之案情，但隨後檢方就提出抗告，並於15日重開羈押庭。
 
-義西西里青年不北漂 「留鄉津貼」月領1.7萬元
+橋頭地方法院表示，經再次訊問後，認為被告有勾串、滅證及逃亡之虞，但考量累計羈押時間將近11個月，已接近羈押期限，因此審酌檢辯雙方意見及全案情節後，裁定交保金額提高至70萬，並新增定期到派出所報到、配戴電子腳鐶之處分。對此，檢方不服火速提出抗告，如今抗告成功，也讓馬德自由生變數。
 
-川習會談AI護欄與晶片合作 川普：願售中國非頂級晶片
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112092.jpg&q=75"></div>
 
-美4州檢察長聯合提告AI巨頭 要求監督高風險AI模型
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112325.jpg&q=75"></div>
 
-以軍砲彈擊中UN設施2死 敘利亞譴責公然違反國際法
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113111110.jpg&q=75"></div>
 
-今年全球至少341記者因工作被捕 中國關押最多45人
-
-美警方追捕遭竊曳引車 尋獲價值66億輝達晶片
-
-歐盟印度正式簽署FTA 20億人口自貿市場成形
-
-以軍稱誤擊敘利亞聯合國設施 4尼泊爾維和人員喪生
-
-法國重推未滿15歲社群禁令 擬最快明年4月實施
-
-歌手控「放房間戰利品消失」 澳洲警稱「非暴力」不受理
-
-Google支付10億美元和解 學校可控制AI搜尋功能
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610143089688.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112796.jpg&q=1"></div>
-
-今各地降雨機率增 基隆北海岸.宜蘭局部大雨
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112794.jpg&q=1"></div>
-
-標籤：失竊、晶片、曳引車
+標籤：共諜案、抗告、羈押庭、裁定、馬德
 
 
 ---
@@ -456,11 +548,11 @@ Google支付10億美元和解 學校可控制AI搜尋功能
 
 賈永婕也預告，商場將會有新的Line訊息，且再度由她本人現身。文末她也分享了拍攝宣傳影片的幕後花絮，自嘲喊話「休蛋！我不是只是去拍個宣傳影片嗎？為什麼腳上就多了一雙動物豹紋的靴子？這個職業傷害到底是有多可怕？」
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/69/39/7f/c1/69397fc1acf6eea6c9d69f94730007d7.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F69%2F39%2F7f%2Fc1%2F69397fc1acf6eea6c9d69f94730007d7.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612083109734.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612083109734.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/f2/8f/f6/48/f28ff648fd77e16b651002d48ff4eadc.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff2%2F8f%2Ff6%2F48%2Ff28ff648fd77e16b651002d48ff4eadc.webp&q=75"></div>
 
 標籤：賈永婕、台北101、帳號、頭貼、新計畫
 
@@ -536,11 +628,11 @@ Google支付10億美元和解 學校可控制AI搜尋功能
 
 入冬「第一波冷氣團」來襲 週日溫度一路降
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112794.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112794.jpg&q=75"></div>
 
 美4州檢察長聯合提告AI巨頭 要求監督高風險AI模型
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112795.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112795.jpg&q=75"></div>
 
 以軍砲彈擊中UN設施2死 敘利亞譴責公然違反國際法
 
@@ -700,7 +792,7 @@ Google支付10億美元和解 學校可控制AI搜尋功能
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112747.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112747.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112746.jpg&q=75"></div>
 

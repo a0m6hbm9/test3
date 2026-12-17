@@ -1,3 +1,23 @@
+### Prawn prices rise as trawlers face challenging year
+
+*2026-12-17 03:11｜Brooke Tindall and Madeline Grace*
+
+East coast prawn trawlers have had a challenging year with mixed catch rates and high fuel prices, but demand remains high despite the Christmas favourite fetching a premium.
+
+標籤：Fishing and Aquaculture Industry、Agriculture
+
+
+---
+### US jet avoided icy weather but flew into turbulence before explosive crash
+
+*2026-12-17 03:11*
+
+A private jet that nosedived into a Florida road in a crash that killed nine people had flown into severe turbulence and icy weather moments before plummeting from the sky, a safety report shows.
+
+標籤：Air Incidents
+
+
+---
 ### Apartment owners in 'stand-off' with Canberra Strata liquidators over funds access
 
 *2026-12-17 02:39｜Madeleine Rojahn*
@@ -108,7 +128,7 @@ A network of helpers stretching thousands of kilometres across Australia deliver
 
 
 ---
-### Unemployment declines slightly to 4.8pc in November as part-time jobs increase
+### Unemployment dips slightly to 4.8pc in November as part-time jobs increase
 
 *2026-12-17 00:49｜Gareth Hutchens and Daniel Ziffer*
 
@@ -225,23 +245,3 @@ The federal government is resisting advising Australians to stockpile food and m
 A source familiar with the defence medical system told the ABC about 90 per cent of prescriptions would be for weight loss and conditions associated with obesity.
 
 標籤：Defence Forces、Diet and Nutrition
-
-
----
-### Grandfather suffers backyard bashing over cigarettes and beer
-
-*2026-12-16 21:59｜Esse Deves*
-
-Eddie Smith, 71, says teenagers attacked him in his Broome backyard after he refused their demand for cigarettes and beer.
-
-標籤：Assault、Youth Crime、Police
-
-
----
-### Artist's claim he witnessed Falconio murder questioned by ex-police officer
-
-*2026-12-16 21:38｜Matt Garrick*
-
-NT Police say a purported new witness to the murder of Peter Falconio has not engaged with detectives, despite explosive claims aired in a documentary.
-
-標籤：Crime、Homicide

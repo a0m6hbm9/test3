@@ -44,13 +44,93 @@
 
 
 ---
+### 做好2027年亚太经合组织越南年的食品安全保障工作
+
+*2026-12-17*
+
+做好2027年亚太经合组织越南年的食品安全保障工作
+
+(北宁报网）越南卫生部食品安全局近日制定了2027年越南APEC年各场会议、活动和事件的食品安全保障计划，集中于APEC领导人非正式会议周以及有高层领导、国际代表和国内嘉宾参加的各项活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
+
+根据食品安全局制定的计划，食品安全保障工作须主动、协同、全面开展，并贯穿2027年APEC各项活动前、中、后各个阶段。计划要求重点对服务于APEC各项会议和活动的食品原料供应、食品生产、加工、经营及餐饮服务单位实施严格监管；主动开展监测，及早发现并及时处置食品安全风险和突发事件；充分配备人员、交通工具和设备，并制定食品中毒事件应急处置预案。
+
+在具体实施方面，计划明确要求，嘉莱、庆和、河内、岘港、顺化、胡志明市、同奈、广宁和安江等9个地方制定符合在当地举办的APEC活动的食品安全保障方案；明确各场会议、双边活动及边会举办场地，以及相关酒店、住宿单位、餐厅、饮食供应单位和食品供应单位。
+
+卫生部、食品安全局下属单位和有关地方政府在开展2027年APEC食品安全保障工作时应与安全与卫生小组、组委会及相关单位密切配合，共同制定服务于各场会议和活动的食品安全保障方案，注重于在安江省富国岛举行的2027年APEC领导人非正式会议周。
+
+根据卫生部的任务分工，成立或组建食品安全专业工作组，负责在活动组织过程中提供指导、开展检查和监督，并及时处理出现的相关问题。
+
+该计划还要求梳理相关名单，明确各项会议和活动的举办地点、与会代表和嘉宾的住宿及就餐场所，以及为APEC各项活动提供餐食、食品和饮用水的供应单位。此外，该计划还要求评估餐饮服务单位、食品加工单位、集体厨房、酒店、餐厅和食品供应商的食品安全风险。
+
+对选定为APEC提供服务的各单位的食品安全保障条件、供应能力，以及食品原料进货、加工、储存、运输和供餐等环节的管控流程进行全面排查和评估。指导相关单位建立并落实食品安全管控流程，对原料接收、初加工、加工、储存、运输及餐饮服务全过程实施安全管理。
+
+提供餐饮服务的单位应制定食品供应、人员和设备保障预案，并针对发现食品不符合安全要求的情况制定替代方案。应制定针对高风险食品、生鲜食品、即食食品、瓶装饮用水、即食冰块以及活动期间常见食品的风险监测与管控方案。
+
+根据计划，相关单位将组织培训，并为亚太经合组织活动举办地的食品安全管理、检查和监督人员提供食品安全方面的专业指导。为接待代表团的餐饮场所、酒店和餐厅的管理人员以及直接参与食品加工和业务的人员提供食品安全知识和实践方面的培训和指导。
+
+同时，指导相关单位落实食品安全管控流程，包括食品安全三步检查程序、食品留样、食品来源追溯，以及发现食品不符合安全要求时的处置措施。此外，还将在重点地方组织食品中毒事故应急处置演练或实操培训，尤其是在举办2027年APEC领导人非正式会议周的地区。
+
+关于落实路线图，食品安全保障工作分为三个阶段：筹备阶段（自2026年10月起至2027年APEC各项活动举办前）、活动举办期间的实施阶段，以及系列活动结束后的总结阶段。
+
+从筹备阶段开始，职能机构就对集体厨房、预制餐食加工单位以及为参会代表提供服务的酒店和餐厅开展食品安全风险评估。供餐单位必须制定原料供应、人员和设备保障预案，以便在发现食品不符合安全要求时及时启用替代方案。同时，专业监管力量将针对生鲜食品、即食食品、瓶装饮用水和即食冰块等高风险食品制定专项监测方案。
+
+各联合检查组将加大对原料来源的检查和后续监督力度（包括受捐赠的食品）、经营场所的卫生条件、食品安全三步检查程序的执行、食品留样情况以及食品来源追溯档案。依法严肃处理各类违法违规行为，包括吊销许可证使用资格、责令停业、召回并销毁不符合安全要求的食品等。
+
+该计划还要求各相关单位加强宣传工作，普及食品安全保障规定、食物中毒预防措施以及2027年APEC活动期间可能出现的食品安全风险。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt.jpg&q=75"></div>
+
+標籤：做好2027年亚太经合组织越南年的食品安全保障工作
+
+
+---
+### 越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
+
+*2026-12-17*
+
+越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
+
+(北宁报网）越南评估报告股份公司（Vietnam Report）12月16日公布2026年全国最具大型企业吸引力十个省市榜单，包括富寿、广宁、河内、海防、兴安、宁平、岘港、同奈、西宁和胡志明市。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
+
+越南评估报告股份公司（Vietnam Report）12月16日公布2026年全国最具大型企业吸引力十个省市榜单，包括富寿、广宁、河内、海防、兴安、宁平、岘港、同奈、西宁和胡志明市。这10个地方的2026年地区生产总值（GRDP）增速预计均达两位数，前11个月新批和增资外商直接投资（FDI）注册总额约达316亿美元。
+
+该研究基于三大类标准：2022-2026年期间入选越南最大企业500强榜单（VNR500）企业的集聚程度；2026年投资环境及吸引外资能力；对国家经济增长的贡献度。
+
+据越南评估报告股份公司报告，2026年是2026-2030年经济社会发展阶段的开局之年，年均国内生产总值（GDP）增长目标设定为10%以上。世界银行预测，2026年越南GDP增速有望达9.2%，创近三十年来新高。2026年前9个月，外资企业出口额增长29.3%，而国内企业仅增长7.3%。这一差距凸显出激发内生动力的迫切要求，其中大型企业在培育供应商网络和推动创新方面发挥核心引领作用。
+
+越南评估报告股份公司总经理武登荣表示，集聚在上述10个地方的VNR500企业占比已从2007年的82.4%升至2026年的87.8%。
+
+胡志明市和河内继续发挥双引擎作用。胡志明市共有252家企业入选VNR500，前11个月吸引外资161.2亿美元，全年GRDP预计增长10.12%。河内共有221家企业入选VNR500，GRDP预计增长10.26%，连续第四年位居全国地方创新指数（PII）榜首。
+
+随着行政机构不断完善，战略交通基础设施、国际金融中心及自由贸易区正重塑各地方的优势格局。广宁以13.19%的GRDP预计增速领跑。海防增长12.48%、兴安增长11.56%、宁平增长11.40%、岘港增长11.29%、同奈增长11.13%、西宁增长10.62%、富寿增长10.14%等。
+
+报告同时指出，富寿、广宁、海防和岘港跻身省级竞争力指数（PCI）2.0经济治理质量最佳前五名。为实现2026-2030年阶段两位数增长目标，各地方需缩短从投资承诺到实际投产的周期，疏通行政审批、能源、基础设施和人力资源瓶颈，并推动大型企业与本土供应商建立深度联结。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct2.jpg&q=75"></div>
+
+標籤：越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
+
+
+---
 ### 2027年APEC会议主办省市基本情况介绍
 
 *2026-12-17*
 
 （北宁报网）河内、广宁、岘港、庆和、嘉莱、胡志明市和安江富国等2027年APEC会议主办省市基本情况介绍。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/ct.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct.jpg&q=75"></div>
 
 位于富国经济特区APEC会议举办中心的效果图。
 
@@ -96,11 +176,11 @@
 
 随着越南迈入民族奋发图强的新纪元，安江省也迎来了新的发展机遇。依托更加广阔的发展空间、更大的发展潜力和不断完善的经济社会基础设施，该省正逐步形成一系列新的经济轴线和经济走廊，包括朱笃—龙川—芹苴轴线、富国—河仙—静边—朱笃—新州轴线、河仙—迪石—薄寮轴线，以及富国—迪石—河仙发展三角区。安江省富国特区荣幸地被选为2027年APEC会议各项正式活动的举办地。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/tang-qua.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Ftang-qua.jpg&q=75"></div>
 
 標籤：2027年APEC会议主办省市基本情况介绍
 
@@ -114,7 +194,7 @@
 
 (北宁报网）12月15日下午，“山河檄文·独立渴望——胡志明主席与《全民抗战号召书》”专题展览在河内胡志明博物馆开幕。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/ct2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct2.jpg&q=75"></div>
 
 12月15日下午，“山河檄文·独立渴望——胡志明主席与《全民抗战号召书》”专题展览在河内胡志明博物馆开幕。
 
@@ -128,7 +208,7 @@
 
 他建议文化、体育与旅游部指导胡志明博物馆加强与学校合作，针对不同年龄段学生组织参观、讲解和交流活动，同时推进历史资料数字化，让教师能够将相关资料用于课堂教学，让更多家庭和国际友人了解越南人民珍视和平与独立的历史缘由。他还希望年轻一代继承先辈的责任与担当，做好本职工作，维护团结，为建设富强、文明、幸福的国家贡献力量。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/ct3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct3.jpg&q=75"></div>
 
 第一部分以“以不变应万变（1945年9月—1946年12月）”为主题，回顾越南民主共和国成立初期面临的内忧外患以及胡志明主席和党中央领导全国人民巩固政权、开展灭饥和扫盲运动、坚决支持南方抗战，同时灵活争取和平、积极备战的历史进程。
 
@@ -140,9 +220,9 @@
 
 展览将开放至2027年4月15日。(完)
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/vh1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fvh1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/kt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
 
@@ -156,25 +236,25 @@
 
 （北宁报网）12月15日上午，北宁市青年联合会同大黄山Opera Wedding Palace活动中心配合为当地七对青年、工人和劳动者举办2026年“百年之约”集体婚礼。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/dam-cuoi-co-su-chuc-phuc-cua-gia-dinh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fdam-cuoi-co-su-chuc-phuc-cua-gia-dinh.jpg&q=75"></div>
 
 新郎郑贵龙与新娘将氏姮在集体婚礼上与双方父母合影。
 
 这是北宁市青年联合会首次与大黄山Opera Wedding Palace活动中心配合在北宁举办集体婚礼。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/trao-qua-va-giay-chung-nhan.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Ftrao-qua-va-giay-chung-nhan.jpg&q=75"></div>
 
 北宁市青年联合会领导向新郎郑维强和新娘谢芳定赠送礼物，祝贺他们新婚快乐。
 
 该活动为不同家庭条件的新人提供了举办庄重、温馨、节俭婚礼的机会，同时推广文明婚俗。这是北宁省委（现北宁市委）2026年6月24日发布的第12-DA/TU号项目的具体内容。该项目内容为2026-2030年期间在北宁省工业园区和工业集群中集结工人力量，发展工会、协会和社会政治组织。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/thuc-hien-nghi-thuc-tuoi-cay-hanh-phuc.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fthuc-hien-nghi-thuc-tuoi-cay-hanh-phuc.jpg&q=75"></div>
 
 新人们共同举行浇灌幸福树仪式，祈愿婚姻美满、情深意笃。
 
 在婚礼现场，在组委会成员、双方父母及亲友的见证下，七对新人在庄重而温馨的氛围中共同举行婚礼仪式。特别是，每对新人均获颁结婚证书，标志着他们在人生旅途中迈出了共建幸福家庭的重要一步。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/tang-qua.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Ftang-qua.jpg&q=75"></div>
 
 组委会向各对新人赠送礼物，祝贺他们新婚幸福。
 
@@ -184,9 +264,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fhon-26-nghin-nguon-dien-mat-troi-mai-nha-da-dua-vao-van-hanh.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/kt-copy-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt-copy-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/kt4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt4.jpg&q=75"></div>
 
 標籤：北宁市：举办“百年之约”集体婚礼
 
@@ -198,7 +278,7 @@
 
 （北宁报网）12月15日，北宁市委常务委员会委员、市人民委员会副主席范文盛主持与浮浪坊洲峰工业集群企业进行对话，了解企业运营情况，听取企业建议，指导解决企业遇到的困难和障碍。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/kt-copy-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt-copy-1.jpg&q=75"></div>
 
 北宁市委常务委员会委员、市人民委员会副主席范文盛主持与浮浪坊洲峰工业集群企业进行对话。
 
@@ -210,31 +290,13 @@
 
 北宁市工贸局将与建设局协调，进行实地考察，以澄清遗留问题，提供解决方案建议，并确保符合相关规定。建设局将指导完成与建设相关的法律文件；财政局将协助企业解决投资手续中的障碍。同时，将敦促投资者尽快完成相关文件，并提交职能机构审议，以便根据规定成立洲峰工业集群。投资者须于2026年12月20日前完成法律文件，作为职能机构根据规定审议和解决此事的依据。对于仍有两家企业在厂房租赁手续方面遇到困难，范文盛同志要求相关厅局、部门和机构协调，于2027年1月10日前审查、指导并彻底解决这些问题。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/kt4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt4.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fvh1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
 
 標籤：北宁市领导与洲峰工业集群的企业进行对话
-
-
----
-### 2026年前11个月越南吸引外资注册总额达 581.1 亿美元
-
-*2026-12-16*
-
-2026年前11个月越南吸引外资注册总额达 581.1 亿美元
-
-2026年12月16日 星期三 14:33
-
-（北宁报网）2026年前11个月越南吸引外资注册总额达 581.1 亿美元，其中实际到位资金预计达268亿美元，同比增长13.6%。
-
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/kt3.jpg?w=800&ssl=1&quality=65"></div>
-
-年前个月越南吸引外资注册总额达亿美元-postid460352.bbg
-
-標籤：2026年前11个月越南吸引外资注册总额达 581.1 亿美元
 
 
 ---
@@ -394,11 +456,11 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 今后，工贸行业继续与各机关、单位和地方配合加大宣传力度，动员有计划的企业尽早注册并投资安装屋顶太阳能，定期更新完成进度和装机容量，及时解决实践中的障碍。与此同时，督促各乡、坊和国立医疗机构抓紧办理好手续、安排好资源，按照所赋予的指标推进各工程建设。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/vh1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fvh1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/kt1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/sk.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
 
 標籤：北宁市2600多个屋顶太阳能电源已投入运行
 
@@ -442,7 +504,7 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/ct.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct.jpg&q=75"></div>
 
@@ -557,48 +619,6 @@ Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fqp.jpg&q=75"></div>
 
 標籤：第五区域海关分局进出口额首次突破3000亿美元大关
-
-
----
-### 越南成为中国台湾企业拓展东南亚制造业的重要目的地
-
-*2026-12-14*
-
-(北宁报网）凭借持续增长的FDI、完善的工业配套和成本优势，越南正成为中国台湾制造企业拓展东南亚市场的重要选择。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fkt.jpg&q=75"></div>
-
-越南成为中国台湾企业拓展东南亚制造业的重要目的地。
-
-随着全球企业加快供应链多元化布局，越南凭借持续增长的外商直接投资（FDI）、不断完善的工业基础设施以及广泛的自由贸易协定网络，正成为中国台湾企业拓展东南亚制造业的重要目的地。
-
-近日，第一太平戴维斯（Savills Vietnam）、越南新加坡工业园（VSIP）和 BW Industrial 联合在中国台湾台北君悦酒店举办“2027越南工业展望——台湾高管论坛”，围绕越南市场前景、投资趋势及生产基地选址等议题展开交流。
-
-第一太平戴维斯《2026年工业洞察：卓越运营》报告显示，2026年前10个月，越南注册FDI总额达548.5亿美元，同比增长74%。其中，加工制造业投资252.3亿美元，占总额约46%；计算机、电子产品及光学产品制造业新增注册FDI达79亿美元，同比增长424%，占制造业新增注册投资的54.5%。
-
-新增投资主要集中在半导体封装与测试、精密零部件、电路板、光学设备，以及人工智能服务器和数据基础设施相关产品等领域，与中国台湾企业的产业基础和技术优势具有较高契合度。
-
-越南的成本优势和市场准入条件也具有较强吸引力。2026年，越南制造业月平均工资约为355美元，低于泰国的450美元和马来西亚的855美元。截至2026年11月，越南已签署18项自由贸易协定，其中17项已经生效。
-
-中国台湾是越南重要的投资伙伴。截至2026年10月，中国台湾投资者在越南累计注册投资额约436亿美元，拥有超过3500个项目。2026年前10个月，中国台湾投资者新增注册32个制造业项目，投资总额约2.35亿美元，主要涉及电子产品、工业零部件及配套产业。
-
-从区域分布看，越南北部正成为电子制造业和配套工业的重要投资目的地。2026年前10个月，该地区新增注册制造业FDI达103.6亿美元，占全国同类投资总额的71.5%。北部六个重点工业市场2026年下半年工业用地供应总面积达12440公顷，出租率为88%，平均租金约144美元/平方米/整个租赁期限，比南部同类市场低约24%。
-
-第一太平戴维斯越南工业服务部总监兼负责人John Campbell表示，越南拥有多样化的工业地产和区位选择，但企业仍需综合考虑成本、基础设施、人力资源、运营条件及长期发展潜力。
-
-论坛上，VSIP介绍了整合工业基础设施、交通网络和企业配套服务的综合工业园区模式。VSIP广宁—太平—南定营销与客户服务部总监阮明芳表示，企业选择生产基地应着眼长远，重点考虑交通条件、人力资源及未来扩建空间。
-
-与此同时，现成厂房也成为企业投资的重要选择。数据显示，2026年前10个月分析的805个新增制造业项目中，54%涉及厂房需求。BW Industrial越南北部租赁部总监史蒂文·阮认为，现成厂房能够缩短基础设施准备时间，加快生产线投产，并根据经营需求灵活调整规模。
-
-总体来看，越南吸引外资的优势正从劳动力成本向工业配套、基础设施和综合运营能力延伸。本次论坛整合第一太平戴维斯的市场咨询、VSIP的工业园区体系、BW Industrial的厂房解决方案及Ascentium的企业咨询服务，为中国台湾制造企业在越南选择生产基地和投资模式提供参考。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fqp.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Ftt.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct.jpg&q=75"></div>
-
-標籤：越南成为中国台湾企业拓展东南亚制造业的重要目的地
 
 
 ---
@@ -896,40 +916,6 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 
 ---
-### 8930万民众接受定期健康体检和筛查
-
-*2026-12-15*
-
-(北宁报网）截至目前，全国已有约8930万民众接受了定期健康体检和筛查，覆盖率约达全国总人口的87%。这是贯彻落实全民健康保健方针取得的重要成果，同时也为构建国家健康数据库奠定了坚实基础。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fsk.jpg&q=75"></div>
-
-在越南卫生部12月14日上午召开的2027年卫生工作部署会议上，医疗就诊管理局局长何英德博士表示，截至目前，全国已有约8930万民众接受了定期健康体检和筛查，覆盖率约达全国总人口的87%。这是贯彻落实全民健康保健方针取得的重要成果，同时也为构建国家健康数据库奠定了坚实基础。
-
-据何英德博士介绍，目前越南全国共有约5万家医疗机构，其中包括约1600家医院（含1200家公立医院和400家私立医院）。整个医疗卫生系统已满足约2亿人次医保门诊就医需求以及超过2000万人次的住院治疗需求，各级医疗机构的专业技术水平日益提升。
-
-除了所取得的结果外，医疗就诊管理局局长何英德也坦诚指出了医疗卫生系统面临的困难与局限。他表示：“各地区之间的专业技术能力仍存在差距；基层医疗卫生机构尚未充分发挥应有作用；部分高水平专科医院的局部超负荷现象依然存在。”
-
-在人力资源、药品、医疗设备、财政机制、采购招标以及医保结算等方面的困难也需要继续集中力量加以解决。这些问题对进一步深化管理体制改革、优化系统组织架构以及提升各级医疗机构的运行质量提出了更高要求。
-
-步入2027年，面对人口老龄化和非传染性疾病不断增加背景下日益提高的医疗保健需求，越南卫生部医疗就诊管理局将着力完善体制机制，切实提高诊疗质量，并大力推进数字化转型，以切实保障患者的合法权益。
-
-在体制建设方面，医疗就诊管理局重点梳理并破除在诊疗服务、医疗保险、财政机制、采购及招标等实践环节中存在的堵点；大力推进简政放权、分级分权，将其与“一把手”责任制以及“六明确”（人员明确、任务明确、责任明确、权限明确、时间明确、结果明确）行动方针紧密结合。同时，该局全面实施医院高质量标准，规范专业技术流程，并加强医院感染控制，以最大限度减少医疗事故的发生。
-
-据医疗就诊管理局局长何英德介绍，衡量医疗卫生体系成效的最终标尺，在于民众能够实现疾病早发现、有效且安全的治疗以及减轻就医经济负担。整个医疗体系将朝着“以基层医疗为基础、以高精尖专科医疗为动力”的方向实现同步统筹布局；大力发展家庭医学和远程医疗，并将全民健康体检与筛查后的慢性病管理紧密结合。此外，院前急救以及发展医疗旅游等相关专项方案也将得到高效落实，以全面提升救治能力并着力打造越南医疗品牌。
-
-在推进专业技术建设和抗菌药物耐药性控制的同时，越南医疗卫生行业还通过完善电子病历、电子健康手册，以及实现各级医疗机构间检验和医学影像诊断结果的互联互通与互认，大力推进实质性数字化转型，从而减少重复检查、有效节约医疗成本。此外，医疗就诊管理局还将加强检查监督，并与社会保险机构密切配合，疏通医保结算环节的难点堵点，确保医保基金高效、可持续运行，为各级医疗机构的发展创造有利条件。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fdl.jpg&q=70"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fgd.jpg&q=75"></div>
-
-標籤：8930万民众接受定期健康体检和筛查
-
-
----
 ### 北宁市：为东胡民间画手工艺发展注入动力
 
 *2026-12-16*
@@ -1146,7 +1132,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/vh1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fvh1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Ftt.jpg&q=75"></div>
 
@@ -1179,6 +1165,24 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fvh.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fct1.jpg&q=75"></div>
+
+
+---
+### 2026年前11个月越南吸引外资注册总额达 581.1 亿美元
+
+*2026-12-16*
+
+2026年前11个月越南吸引外资注册总额达 581.1 亿美元
+
+2026年12月16日 星期三 14:33
+
+（北宁报网）2026年前11个月越南吸引外资注册总额达 581.1 亿美元，其中实际到位资金预计达268亿美元，同比增长13.6%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt3.jpg&q=75"></div>
+
+年前个月越南吸引外资注册总额达亿美元-postid460352.bbg
+
+標籤：2026年前11个月越南吸引外资注册总额达 581.1 亿美元
 
 
 ---
@@ -1432,7 +1436,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 (北宁报网）当地时间12月12日下午，越共中央总书记、国家主席苏林代表团一行抵达美国迈阿密，开始应美国总统唐纳德·J·特朗普的邀请出席2026年二十国集团（G20）峰会并开展双边活动。
 
-<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/ct.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fct.jpg&q=75"></div>
 
 越南驻美大使阮国勇和越南常驻联合国代表团团长杜雄越大使前来迈阿密国际机场，欢迎越共中央总书记、国家主席苏林。
 
@@ -1495,6 +1499,48 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F11%2Fct-copy-1.jpg&q=75"></div>
 
 標籤：越南国会主席陈青敏会见俄罗斯总统普京
+
+
+---
+### 越南成为中国台湾企业拓展东南亚制造业的重要目的地
+
+*2026-12-14*
+
+(北宁报网）凭借持续增长的FDI、完善的工业配套和成本优势，越南正成为中国台湾制造企业拓展东南亚市场的重要选择。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fkt.jpg&q=75"></div>
+
+越南成为中国台湾企业拓展东南亚制造业的重要目的地。
+
+随着全球企业加快供应链多元化布局，越南凭借持续增长的外商直接投资（FDI）、不断完善的工业基础设施以及广泛的自由贸易协定网络，正成为中国台湾企业拓展东南亚制造业的重要目的地。
+
+近日，第一太平戴维斯（Savills Vietnam）、越南新加坡工业园（VSIP）和 BW Industrial 联合在中国台湾台北君悦酒店举办“2027越南工业展望——台湾高管论坛”，围绕越南市场前景、投资趋势及生产基地选址等议题展开交流。
+
+第一太平戴维斯《2026年工业洞察：卓越运营》报告显示，2026年前10个月，越南注册FDI总额达548.5亿美元，同比增长74%。其中，加工制造业投资252.3亿美元，占总额约46%；计算机、电子产品及光学产品制造业新增注册FDI达79亿美元，同比增长424%，占制造业新增注册投资的54.5%。
+
+新增投资主要集中在半导体封装与测试、精密零部件、电路板、光学设备，以及人工智能服务器和数据基础设施相关产品等领域，与中国台湾企业的产业基础和技术优势具有较高契合度。
+
+越南的成本优势和市场准入条件也具有较强吸引力。2026年，越南制造业月平均工资约为355美元，低于泰国的450美元和马来西亚的855美元。截至2026年11月，越南已签署18项自由贸易协定，其中17项已经生效。
+
+中国台湾是越南重要的投资伙伴。截至2026年10月，中国台湾投资者在越南累计注册投资额约436亿美元，拥有超过3500个项目。2026年前10个月，中国台湾投资者新增注册32个制造业项目，投资总额约2.35亿美元，主要涉及电子产品、工业零部件及配套产业。
+
+从区域分布看，越南北部正成为电子制造业和配套工业的重要投资目的地。2026年前10个月，该地区新增注册制造业FDI达103.6亿美元，占全国同类投资总额的71.5%。北部六个重点工业市场2026年下半年工业用地供应总面积达12440公顷，出租率为88%，平均租金约144美元/平方米/整个租赁期限，比南部同类市场低约24%。
+
+第一太平戴维斯越南工业服务部总监兼负责人John Campbell表示，越南拥有多样化的工业地产和区位选择，但企业仍需综合考虑成本、基础设施、人力资源、运营条件及长期发展潜力。
+
+论坛上，VSIP介绍了整合工业基础设施、交通网络和企业配套服务的综合工业园区模式。VSIP广宁—太平—南定营销与客户服务部总监阮明芳表示，企业选择生产基地应着眼长远，重点考虑交通条件、人力资源及未来扩建空间。
+
+与此同时，现成厂房也成为企业投资的重要选择。数据显示，2026年前10个月分析的805个新增制造业项目中，54%涉及厂房需求。BW Industrial越南北部租赁部总监史蒂文·阮认为，现成厂房能够缩短基础设施准备时间，加快生产线投产，并根据经营需求灵活调整规模。
+
+总体来看，越南吸引外资的优势正从劳动力成本向工业配套、基础设施和综合运营能力延伸。本次论坛整合第一太平戴维斯的市场咨询、VSIP的工业园区体系、BW Industrial的厂房解决方案及Ascentium的企业咨询服务，为中国台湾制造企业在越南选择生产基地和投资模式提供参考。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fqp.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Ftt.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct.jpg&q=75"></div>
+
+標籤：越南成为中国台湾企业拓展东南亚制造业的重要目的地
 
 
 ---
@@ -1673,39 +1719,3 @@ MViSTA是一套连接越南、泰国、马来西亚和新加坡的国际海底�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F09%2Fxh6.jpg&q=75"></div>
 
 標籤：北宁市领导与中国深圳市电子信息产业联合会举行工作会议
-
-
----
-### 越南果蔬出口提速 力争突破100亿美元
-
-*2026-12-05*
-
-(北宁报网）据越南果蔬协会统计，2026年11月，越南果蔬出口额超过9.13亿美元，环比下降9.96%，但同比增长30.2%。2026年前十一月，果蔬出口总额超过92亿美元，同比增长18.6%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fkt.jpg&q=75"></div>
-
-越南安江省周富乡ANTESCO公司现代化冷冻芒果出口产品加工生产线。
-
-据越南果蔬协会统计，2026年11月，越南果蔬出口额超过9.13亿美元，环比下降9.96%，但同比增长30.2%。2026年前十一月，果蔬出口总额超过92亿美元，同比增长18.6%。
-
-果蔬进口额达近33亿美元，同比增长32.1%，实现贸易顺差逾59亿美元。在全球农产品市场持续波动、进口国不断提高产品质量、植物检疫、食品安全和溯源要求的背景下，这一成绩值得肯定。
-
-中国继续保持越南果蔬最大出口市场地位，其次为美国、日本、韩国和荷兰等。2026年前十月，越南对中国果蔬出口额超过54亿美元，同比增长20%；对美国出口额超过5.56亿美元，同比增长22%；对日本出口额超过2.94亿美元，同比增长12%。
-
-越南果蔬协会秘书长邓福元认为，得益于中国、亚洲、欧洲和美洲各国消费需求增长，今年最后几个月越南果蔬出口仍具有广阔的前景。
-
-增长动力主要来自热带水果需求的增加，特别是已形成出口供应链的产品。如果12月份继续保持这一增长势头，越南果蔬行业完全有望实现2026年出口额突破100亿美元的目标。
-
-从产品类别来看，榴莲出口规模继续位居全国首位。2026年前九月，榴莲出口额超过34.5亿美元，其中对中国出口约33亿美元。其次为火龙果、香蕉、椰子和芒果等。榴莲仍是出口的重要支柱，其他多种水果出口增长也展现出越南果蔬行业进一步丰富产品结构的潜力。
-
-在取得积极成果的同时，越南果蔬行业仍面临一些挑战，如部分产品对大型出口市场依赖较大、出口价格与投入成本不相匹配，以及原材料供应不稳定等。值得注意的是，许多果蔬产品的出口价格有所下降，或未能与投入成本的上涨幅度相匹配，直接影响企业和种植户的生产经营效益。
-
-越南同交出口食品股份公司（DOVECO）董事长丁高奎认为，2026年越南果蔬出口额有望达95亿至100亿美元。为拓展未来增长空间，须重点破解品种培育、原料产区建设和加工技术方面的瓶颈。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fdl1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fct3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F05%2Fct.jpg&q=75"></div>
-
-標籤：越南果蔬出口提速 力争突破100亿美元
