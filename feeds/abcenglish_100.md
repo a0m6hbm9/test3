@@ -1,3 +1,43 @@
+### Life of Indigenous cricket pioneer and Barkly health advocate celebrated
+
+*2026-12-17 01:50｜Victoria Ellis and Stewart Brash*
+
+The life of a Warumungu elder and pioneer of Indigenous cricket has been celebrated by his community after the Tennant Creek resident died on Sunday.
+
+標籤：Biography、Death and Dying
+
+
+---
+### Breaking: Former fighter pilot on way to US as part of extradition
+
+*2026-12-17 01:46｜Joanna Woodburn*
+
+The family of former United States fighter pilot Daniel Duggan, who lost a court bid to avoid extradition, says he is now on his way to the US.
+
+標籤：Foreign Affairs
+
+
+---
+### Magpies make history with AFLW head coach appointment
+
+*2026-12-17 01:40*
+
+After winning just one match in the 2026 AFLW season, Collingwood names its new senior coach.
+
+標籤：AFL Women’s、AFL、Australian Rules Football、Sport
+
+
+---
+### White-collar workers are the new face of job loss. Recovery is a mixed story
+
+*2026-12-17 01:38｜Bronwyn Herbert and Melanie Vujkovic*
+
+Retrenchments are rising and the people losing their jobs look different from a decade ago. New data shows who is exposed and how well they recover.
+
+標籤：Employment Statistics、Unemployment、Cost of Living
+
+
+---
 ### Door still shut to WA GST shake-up despite another damning report
 
 *2026-12-17 01:09｜Tom Crowley*
@@ -18,7 +58,7 @@ A network of helpers stretching thousands of kilometres across Australia deliver
 
 
 ---
-### Breaking: Unemployment declines slightly to 4.8pc in November as part-time jobs increase
+### Unemployment declines slightly to 4.8pc in November as part-time jobs increase
 
 *2026-12-17 00:49｜Gareth Hutchens and Daniel Ziffer*
 
@@ -108,7 +148,7 @@ A central Victorian couple who claimed noise from the state's largest gold mine 
 
 
 ---
-### Live: NZ openers off to steady start as Aussie quicks toil after losing toss
+### Live: Aussies turn to spin as seamers can't find early breakthrough in Adelaide
 
 *2026-12-16 23:46｜Chris De Silva, Dean Bilton, and Henry Hanson*
 
@@ -118,7 +158,7 @@ New Zealand's opening pair avoids giving Mitchell Starc a customary first-over w
 
 
 ---
-### Australians advised against stockpiling food amid rise in cyber attacks
+### Australians urged to shop normally amid rise in cyber attacks
 
 *2026-12-16 23:18｜Joshua Boscaini*
 
@@ -128,7 +168,7 @@ The federal government is resisting advising Australians to stockpile food and m
 
 
 ---
-### Defence spends $1.35m a month on GLP-1 drugs used for weight loss
+### Nearly 40pc of defence pharmaceutical spending used on GLP-1 drugs
 
 *2026-12-16 22:28｜Laura Lavelle*
 
@@ -198,50 +238,10 @@ Molly Picklum faces another test of patience as the Pipe Masters final is put on
 
 
 ---
-### Inside the briefing given to Woolworths staff as the supermarket deals with cyber attack fallout
+### Inside the briefing given to Woolworths staff as supermarket deals with cyber attack fallout
 
 *2026-12-16 20:50｜Emilia Terzon*
 
-Woolworths CEO Amanda Bardwell briefed 8,000 staff internally on Wednesday afternoon, saying the situation remained "live and dynamic".
+Woolworths CEO Amanda Bardwell briefed 8,000 staff internally yesterday afternoon, saying the situation remained "live and dynamic".
 
 標籤：Cyber Crime、Cyber Security、Supermarkets
-
-
----
-### Darwin international students at risk of going home without qualifications
-
-*2026-12-16 20:48｜Joseph Hathaway-Wilson*
-
-Sweeping visa changes and a critical shortage of professional placement opportunities could be putting dozens of Charles Darwin University international students' qualifications at risk.
-
-標籤：Migration Policy、Universities
-
-
----
-### Supreme Court to hear Trump's appeal of $129m verdict won by E Jean Carroll
-
-*2026-12-16 20:32*
-
-The US Supreme Court has agreed to review a US$83 million ($129 million) verdict against Donald Trump after a jury concluded that he defamed the writer E Jean Carroll.
-
-標籤：Law, Crime and Justice、World Politics
-
-
----
-### Race to save endangered turtles from hungry feral pigs in remote NT
-
-*2026-12-16 20:32｜Matt Brann*
-
-Indigenous ranger groups are battling to save remote populations of turtles and pelicans from large mobs of feral pigs.
-
-標籤：Pests、Agricultural Pest Control、Indigenous Peoples、Endangered and Protected Species
-
-
----
-### Live: Woolworths boss says criminal investigation is underway
-
-*2026-12-16 20:07*
-
-The supermarket chief executive says the data leak did include dates of birth. Follow live.
-
-標籤：Stock Market、Economic Trends and Indicators、Personal Finance、Cost of Living、Interest Rates

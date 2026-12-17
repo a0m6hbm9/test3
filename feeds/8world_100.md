@@ -1,3 +1,123 @@
+### 油价下跌拖累美国零售销售 消费开支仍具韧性
+
+*2026-12-17 09:36｜8world*
+
+汽油价格下跌，抑制美国的零售销售额，但消费开支依然坚挺。美国商务部公布，上个月的零售销售额按月持平。这主要是因为油价下跌，拖累了加油站的销售额。不过，服装、电子产品和体育用品零售商的销售强劲，预示着年底佳节购物季顺利起步。不包括汽车、汽油、建筑材料和食品服务在内的核心销售额增长加快到0.7%，比市场预期高。不过，联邦储备局的报告显示，同期的制造业产出出乎意料下跌0.2%，产能利用率下降到76.7%。分析认为，制造业一直受到人工智能相关投资支撑，但随着围绕人工智能融资和数据中心建设的不确定性日益增加，制造业的增长势头可能开始减弱。
+
+摘要：美国上月零售销售额按月持平，主要受汽油价格下跌拖累加油站销售。
+
+核心零售销售额增长加快至0.7%，高于市场预期，显示消费开支仍稳健。
+
+同期制造业产出意外下跌0.2%；分析认为AI投资相关不确定性可能削弱制造业动能。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_093859.png%3Fitok%3DhekqokRi&q=75" alt="尽管美国销售额下降，但消费开支依然坚挺。（图：路透社）"></div>
+
+尽管美国销售额下降，但消费开支依然坚挺。（图：路透社）
+
+汽油价格下跌，抑制美国的零售销售额，但消费开支依然坚挺。
+
+美国商务部公布，上个月的零售销售额按月持平。这主要是因为油价下跌，拖累了加油站的销售额。不过，服装、电子产品和体育用品零售商的销售强劲，预示着年底佳节购物季顺利起步。
+
+不包括汽车、汽油、建筑材料和食品服务在内的核心销售额增长加快到0.7%，比市场预期高。
+
+不过，联邦储备局的报告显示，同期的制造业产出出乎意料下跌0.2%，产能利用率下降到76.7%。
+
+分析认为，制造业一直受到人工智能相关投资支撑，但随着围绕人工智能融资和数据中心建设的不确定性日益增加，制造业的增长势头可能开始减弱。
+
+international oil price
+
+標籤：油价下跌、international oil price、consumer spending、US .消费开支
+
+
+---
+### 东京住所惊现遭肢解男婴遗体 尼泊尔籍生母疑涉案
+
+*2026-12-17 09:36｜8world*
+
+摘要：东京北区一间民宅16日发现一具遭肢解男婴遗体，遗体装在袋内并以毛毯包裹。
+
+一名20多岁尼泊尔籍女子疑为男婴生母，供称15日产子，并暗示可能涉及毁损遗体。
+
+东京警方正把案件列为涉嫌毁损尸体调查；女子今年较早前持学生签证赴日，与其他尼泊尔籍人士合住。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fcanva_62.png%3Fitok%3DIcxV691J&q=75" alt="日本东京一间民宅惊现一具遭肢解的男婴遗体，一名20多岁的尼泊尔籍女子疑为男婴的生母，并可能涉及案件。（图：共同社）"></div>
+
+日本东京一间民宅惊现一具遭肢解的男婴遗体，一名20多岁的尼泊尔籍女子疑为男婴的生母，并可能涉及案件。（图：共同社）
+
+日本东京一间民宅惊现一具遭肢解的男婴遗体，一名20多岁的尼泊尔籍女子疑为男婴的生母，并可能涉及案件。 日本共同社报道，东京警方昨天（16日）中午12点05分左右接获紧急求助电话，有人用外语要求派遣救护车到东京北区一间民宅。事发民宅位于住宅区，距离JR赤羽站约450米。 警方到场后，在一个袋子内发现一具用毛毯包裹、已遭肢解的男婴遗体。 警方透露，这名尼泊尔籍女子供称，她于星期二（15日）产下男婴，并在接受警方问话时，暗示自己可能涉及毁损男婴遗体。 这名女子今年较早时持学生签证赴日，与其他尼泊尔籍人士合住在一栋双层民宅。 屋主透露，他今年3月开始出租这栋民宅，目前至少有十名尼泊尔籍男女居住在那里。一楼的房间供单身女性居住，二楼则供已婚夫妇居住。 屋主说，他昨天上午曾到民宅打扫公共区域，当时并未发现任何异样。 警方正将这起事件列为涉嫌毁损尸体的案件展开调查。
+
+標籤：日本、Japan、肢解、婴儿、尼泊尔
+
+
+---
+### 英超： 水晶宫1比0击败桑德兰 打进半决赛
+
+*2026-12-17 09:27｜8world*
+
+英格兰足球联赛杯消息：水晶宫在复赛中，以1比0击败桑德兰，成功打进半决赛。利物浦以4比2，击退伯恩茅斯，晋升四强。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_093041.png%3Fitok%3DJpZNzv-_&q=75" alt="水晶宫在复赛中，以1比0击败桑德兰，成功打进半决赛。（图：Instagram/Crystal Palace Football Club）"></div>
+
+水晶宫在复赛中，以1比0击败桑德兰，成功打进半决赛。（图：Instagram/Crystal Palace Football Club）
+
+水晶宫在复赛中，以1比0击败桑德兰，成功打进半决赛。
+
+利物浦以4比2，击退伯恩茅斯，晋升四强。
+
+標籤：English League Cup、英格兰足球联赛杯、crystal palace、Sunderland A.F.C.
+
+
+---
+### 义顺组屋二楼单位失火 一人吸入浓烟送院
+
+*2026-12-17 09:22｜8world*
+
+义顺22街第262座组屋昨天（16日）下午发生火患，一人因吸入浓烟送院。火患发生在这栋组屋的一个二楼单位。根据Singapura Channel在Facebook发布的贴文，事发时现场冒出滚滚黑烟，组屋区内也响起紧急警报。数百名居民紧急疏散。贴文指，消防人员抵达后不久便成功扑灭火势，当局随后封锁事发区域，并进行降温检查，确保现场没有残留火种。民防部队答复《8视界新闻网》询问时表示，当局在昨天下午1点40分左右接获通报。“火患涉及一个单位厨房内炉灶上的锅子。民防部队使用一支水枪将火势扑灭。一人因吸入浓烟被送往邱德拔医院。”初步调查显示，火患相信是因无人看管烹煮所引起。民防部队指出，住宅火患最常见的三大原因分别是无人看管烹煮、电路故障，以及无人看管的明火物品。当局提醒居民，烹煮时切勿无人看管，并应定期清理炉灶、抽油烟机和烤箱，避免油脂积聚。此外，居民应避免电源插座超负荷使用，也不应让电子设备在无人看管或夜间充电。香烛和香烟等明火物品也不应无人看管，丢弃前必须确保已经完全熄灭。
+
+摘要：义顺22街第262座组屋昨天（16日）下午发生火患，涉及一个二楼单位厨房内炉灶上的锅子，一人因吸入浓烟送往邱德拔医院。
+
+民防部队下午约1时40分接获通报，并使用水枪扑灭火势。Singapura Channel在Facebook发布的贴文指，现场冒出滚滚黑烟，数百名居民紧急疏散。
+
+民防部队初步调查显示，火患相信是因无人看管烹煮所引起，并提醒居民注意烹煮安全，避免电路插座超负荷及无人看管明火物品。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_092135.png%3Fitok%3D1qpkY31s&q=75" alt="义顺22街第262座组屋昨天（16日）下午发生火患。（图：Facebook/Singapura Channel）"></div>
+
+义顺22街第262座组屋昨天（16日）下午发生火患。（图：Facebook/Singapura Channel）
+
+义顺22街第262座组屋昨天（16日）下午发生火患，一人因吸入浓烟送院。
+
+根据Singapura Channel在Facebook发布的贴文，事发时现场冒出滚滚黑烟，组屋区内也响起紧急警报。数百名居民紧急疏散。
+
+贴文指，消防人员抵达后不久便成功扑灭火势，当局随后封锁事发区域，并进行降温检查，确保现场没有残留火种。
+
+民防部队答复《8视界新闻网》询问时表示，当局在昨天下午1点40分左右接获通报。
+
+“火患涉及一个单位厨房内炉灶上的锅子。民防部队使用一支水枪将火势扑灭。一人因吸入浓烟被送往邱德拔医院。”
+
+初步调查显示，火患相信是因无人看管烹煮所引起。
+
+民防部队指出，住宅火患最常见的三大原因分别是无人看管烹煮、电路故障，以及无人看管的明火物品。
+
+当局提醒居民，烹煮时切勿无人看管，并应定期清理炉灶、抽油烟机和烤箱，避免油脂积聚。
+
+此外，居民应避免电源插座超负荷使用，也不应让电子设备在无人看管或夜间充电。香烛和香烟等明火物品也不应无人看管，丢弃前必须确保已经完全熄灭。
+
+標籤：新加坡、Singapore、火灾、义顺、冒浓烟
+
+
+---
 ### 法国拟最快明年4月 禁止未满15岁者使用社媒
 
 *2026-12-17 09:04｜8world*
@@ -338,74 +458,6 @@ Immigration and Checkpoint Authority
 
 
 ---
-### 澳洲超市伍尔沃斯遭网攻 网上服务暂停至明年
-
-*2026-12-17 07:27｜8world*
-
-摘要：遭大规模网络攻击的澳大利亚超市巨头伍尔沃斯将暂停网上服务至明年，并称会在确认安全后分阶段恢复。
-
-集团关闭配送等多个系统，导致供应延误，多家分店新鲜农产品供应中断，并为佳节期间供货受影响道歉。
-
-伍尔沃斯称储存1400万份顾客记录的数据库遭入侵，网袭已造成约1亿8000万澳元营业额损失。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F2026-12-16t054853z_1276528494_rc2t8paww5s1_rtrmadp_3_australia-cyber.jpg%3Fitok%3DvkZj6Qe2&q=75" alt="伍尔沃斯（Woolworths）将暂停网上服务直到明年。（图：路透社）"></div>
-
-伍尔沃斯（Woolworths）将暂停网上服务直到明年。（图：路透社）
-
-日前遭到大规模网络攻击的澳大利亚连锁超级市场巨头伍尔沃斯（Woolworths）将暂停网上服务直到明年。
-
-集团行政总裁巴德韦尔（Amanda Bardwell）发表声明说，集团会在确认安全后，分阶段恢复网上服务。
-
-集团也为无法在年底佳节期间正常供应商品，向顾客道歉。《澳洲广播公司》（ABC）报道，集团已经取得紧急庭令，禁止他人存取被窃取的资料。集团也正在调查黑客已把资料上载到网上的说法。
-
-集团在事发后关闭了包括配送系统在内的多个系统，导致供应延误，多家分店的新鲜农产品供应中断。
-
-根据集团向澳洲证券交易所提交的文件，遭到网袭后，集团损失了约1亿8000万澳元的营业额，其中1亿4000万元来自超市业务。
-
-伍尔沃斯上星期表示，集团一个储存1400万份顾客记录的数据库遭黑客入侵。这可能是澳洲历来规模最大的数据泄露事件之一。
-
-標籤：网络攻击、cyberattack、Woolworths、黑客侵入、澳洲
-
-
----
-### SpaceX联手博通开发AI晶片 降低对英伟达依赖
-
-*2026-12-17 07:15｜8world*
-
-摘要：据报道，SpaceX正同博通合作开发人工智能晶片，以减少对英伟达的依赖。
-
-SpaceX计划最快2028年中生产；设计完成并量产可能要到2029年。
-
-报道指晶片将外包台积电生产，不会使用SpaceX和特斯拉在得州建造的Terafab工厂。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_071512.png%3Fitok%3D9NDzRWb9&q=75" alt="2025年实验室里一个博通（Broadcom）晶片测试装置。（图：路透社）"></div>
-
-2025年实验室里一个博通（Broadcom）晶片测试装置。（图：路透社）
-
-据报道，美国富商马斯克旗下的太空探索技术公司SpaceX正同美国半导体公司博通（Broadcom）合作开发一款人工智能晶片，以减少对晶片巨头英伟达的依赖。
-
-《路透社》引述知情人士的话说，SpaceX计划最快在2028年中生产这款晶片。不过，SpaceX和博通可能要到2029年，才能完成晶片设计，并投入量产。
-
-报道说，SpaceX计划把晶片生产外包给台湾的台积电（TSMC），不会使用SpaceX和特斯拉（Tesla）正在得克萨斯州建造的晶片工厂Terafab。
-
-SpaceX、博通和英伟达还未对报道作出回应。台积电则拒绝置评。
-
-博通已崛起为英伟达最大的竞争对手之一。公司正同谷歌等大型云计算公司合作，协助设计人工智能处理器。
-
-Artificial Intelligence
-
-標籤：人工智能、Artificial Intelligence、space x、人工智能晶片
-
-
----
 ### 商店大意把锁匙留门孔 32岁男涉擅闯店铺被捕
 
 *2026-12-16 23:51｜8world*
@@ -609,58 +661,6 @@ BTS狮城演唱会门票诈骗案。（图：警方提供）
 本地近期接连发生网安事故，个人资料保护委员会表示，将对未能妥善保护系统内个人资料的机构，采取更严厉的执法行动。 当局说，近期已发布咨询通告和声明，强调加强资讯通信科技系统安全的重要性。 当局指出，资料外泄事件可能由多种因素造成，包括科技系统、安全流程或人为操作方面的弱点和漏洞，例如未及时更新安全补丁，以及未采用多重身份验证机制保护管理员账户。 根据《个人资料保护法令》，机构有义务采取合理的安全措施，保护所掌握的个人资料。 委员会强烈鼓励机构定期检讨个人资料保护政策和措施，找出漏洞并采取适当的补救措施，包括建立相关流程，确保可疑的系统日志和警报能及时得到审查和调查。 委员会强调，机构必须迅速采取行动。如果需要更多时间落实安全措施，应先让数据库离线，或尽量减少收集的资料。 机构也可参考委员会发布的资讯通信科技系统资料保护指南，以及委员会同新加坡网络安全局联合发布的有关不安全应用程序编程接口（API）所引发的资料保护风险的咨询通告，了解如何加强系统安全，防范常见的资料保护风险。
 
 標籤：个人资料保护委员会、PDPC、网络安全、cybersecurity
-
-
----
-### 监管员工不力累客户失逾22万 30年资深律师遭律师公会除名
-
-*2026-12-16 18:12｜8world*
-
-摘要：本地一名执业30年的资深律师因没有妥善监督员工，导致客户用来办理房产过户的22万5000元疑遭员工挪用。。
-
-涉事律师没有妥善监督员工，在出现利益冲突后仍继续代表客户，并试图将责任全推给经理。
-
-三司特别庭下令将这名执业30年的律师除名。女子虽已提出民事诉讼，但即使胜诉，也可能无法追回款项。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F09%2F12%2Fhigh-court-supreme-court-03-data.jpg%3Fitok%3Dq3UMjeY1&q=75" alt="新加坡高等法院。（图：CNA）"></div><p align="center"><em>新加坡高等法院。（图：CNA）</em></p>
-
-本地一名执业30年的资深律师因没有妥善监督员工，导致客户用来办理房产过户的22万5000元疑遭员工挪用，加上在出现利益冲突后仍继续代表客户，最终被吊销律师资格。
-
-根据亚洲新闻台CNA报道，三司特别庭（Court of Three Judges）昨天（15日）发表判词，下令将律师Jason Peter Dendroff从律师名册中除名，并须支付律师公会约1万6300元的讼费。
-
-Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子Anyzarina Yustajudin委托这家律师事务所处理离婚事宜。
-
-同年8月，回教法庭（Syariah Court）上诉委员会裁定，女子须将22万5000元退还到丈夫的公积金户头，之后两人共同拥有的房子就可过户到女子名下。
-
-然而，女子2019年10月去世，生前未支付这笔款项，也未完成过户手续。
-
-由于两人以联权共有方式持有房产，根据生存者取得权原则，前夫在女子去世后成为房子的唯一登记屋主。
-
-死者的女儿Nurul Hafizah Jufri和她的阿姨随后成为遗产代表，并委托律师事务所向回教法庭申请修改过户庭令，以便将房子转入死者的遗产名下，而非母亲个人名下。
-
-2019年11月底，律师事务所高级经理Mohamad Jamalludin Mohamed Shariff据称以办理房产过户为由，要求女儿支付22万5000元，声称款项将由律师事务所保管。
-
-女儿交钱后收到印有律师事务所抬头的信函。她也另外支付了1万8000元律师费和2414元代垫费用。
-
-女儿直到2022年5月才发现房子仍未过户，并多次尝试联系律师不果，直到隔年1月才见到对方。律师当时表示对这笔款项毫不知情。
-
-经理随后签署债务确认书，承诺归还22万5000元，律师则以见证人身份签名。不过，截至今年10月，这笔钱仍未追回，房子也未能转入母亲的遗产。
-
-纪律审裁庭发现，Dendroff完全放任经理处理客户事务，没有监督员工收取款项及使用律师事务所印章，导致款项疑遭挪用超过三年仍未被发现。
-
-此外，律师明知自己或律师事务所可能因此遭客户索偿，却没有告知客户双方存在利益冲突，也没有建议客户寻求独立法律意见，反而试图通过债务确认书，将责任全推给经理。
-
-经理没有履行还款承诺后，律师也没有采取行动协助客户，并继续聘用这名经理。
-
-三司特别庭指出，律师提供不实证词、推卸责任，并将自身利益凌驾于客户利益，导致客户蒙受严重经济损失。他的深厚执业背景也是加重处分的因素。
-
-女儿已对律师提出民事诉讼。由于律师未及时通知保险公司，保险公司拒绝为这起索偿提供保险保障，即使女儿最终胜诉，也可能无法追回款项。
-
-標籤：被取消律师资格、三司特别庭、lawyer、struck off
 
 
 ---
@@ -1126,6 +1126,74 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 
 ---
+### 澳洲超市伍尔沃斯遭网攻 网上服务暂停至明年
+
+*2026-12-17 07:27｜8world*
+
+摘要：遭大规模网络攻击的澳大利亚超市巨头伍尔沃斯将暂停网上服务至明年，并称会在确认安全后分阶段恢复。
+
+集团关闭配送等多个系统，导致供应延误，多家分店新鲜农产品供应中断，并为佳节期间供货受影响道歉。
+
+伍尔沃斯称储存1400万份顾客记录的数据库遭入侵，网袭已造成约1亿8000万澳元营业额损失。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F2026-12-16t054853z_1276528494_rc2t8paww5s1_rtrmadp_3_australia-cyber.jpg%3Fitok%3DvkZj6Qe2&q=75" alt="伍尔沃斯（Woolworths）将暂停网上服务直到明年。（图：路透社）"></div>
+
+伍尔沃斯（Woolworths）将暂停网上服务直到明年。（图：路透社）
+
+日前遭到大规模网络攻击的澳大利亚连锁超级市场巨头伍尔沃斯（Woolworths）将暂停网上服务直到明年。
+
+集团行政总裁巴德韦尔（Amanda Bardwell）发表声明说，集团会在确认安全后，分阶段恢复网上服务。
+
+集团也为无法在年底佳节期间正常供应商品，向顾客道歉。《澳洲广播公司》（ABC）报道，集团已经取得紧急庭令，禁止他人存取被窃取的资料。集团也正在调查黑客已把资料上载到网上的说法。
+
+集团在事发后关闭了包括配送系统在内的多个系统，导致供应延误，多家分店的新鲜农产品供应中断。
+
+根据集团向澳洲证券交易所提交的文件，遭到网袭后，集团损失了约1亿8000万澳元的营业额，其中1亿4000万元来自超市业务。
+
+伍尔沃斯上星期表示，集团一个储存1400万份顾客记录的数据库遭黑客入侵。这可能是澳洲历来规模最大的数据泄露事件之一。
+
+標籤：网络攻击、cyberattack、Woolworths、黑客侵入、澳洲
+
+
+---
+### SpaceX联手博通开发AI晶片 降低对英伟达依赖
+
+*2026-12-17 07:15｜8world*
+
+摘要：据报道，SpaceX正同博通合作开发人工智能晶片，以减少对英伟达的依赖。
+
+SpaceX计划最快2028年中生产；设计完成并量产可能要到2029年。
+
+报道指晶片将外包台积电生产，不会使用SpaceX和特斯拉在得州建造的Terafab工厂。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_071512.png%3Fitok%3D9NDzRWb9&q=75" alt="2025年实验室里一个博通（Broadcom）晶片测试装置。（图：路透社）"></div>
+
+2025年实验室里一个博通（Broadcom）晶片测试装置。（图：路透社）
+
+据报道，美国富商马斯克旗下的太空探索技术公司SpaceX正同美国半导体公司博通（Broadcom）合作开发一款人工智能晶片，以减少对晶片巨头英伟达的依赖。
+
+《路透社》引述知情人士的话说，SpaceX计划最快在2028年中生产这款晶片。不过，SpaceX和博通可能要到2029年，才能完成晶片设计，并投入量产。
+
+报道说，SpaceX计划把晶片生产外包给台湾的台积电（TSMC），不会使用SpaceX和特斯拉（Tesla）正在得克萨斯州建造的晶片工厂Terafab。
+
+SpaceX、博通和英伟达还未对报道作出回应。台积电则拒绝置评。
+
+博通已崛起为英伟达最大的竞争对手之一。公司正同谷歌等大型云计算公司合作，协助设计人工智能处理器。
+
+Artificial Intelligence
+
+標籤：人工智能、Artificial Intelligence、space x、人工智能晶片
+
+
+---
 ### 美国四州起诉多家科技巨头 要求独立审查AI模型
 
 *2026-12-17 06:55｜8world*
@@ -1345,40 +1413,6 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 希姆斯说，情报委员会的会议属于闭门执行会议，委员不得对外透露会议内容。他也表示，自己即将出任委员会主席，不会违反相关规定。
 
 標籤：黄仁勋婚外情、黄仁勋、黄乐、Alice Huang、NVIDIA
-
-
----
-### 美国纽约机场客机撞消防车事故 两名提前离岗空管员被解雇
-
-*2026-12-16 19:30｜8world*
-
-摘要：加拿大航空3月在纽约拉瓜迪亚机场与消防车相撞，两名提前离岗的空管员已被解雇。
-
-事故造成两名飞行员死亡、数十人受伤，是该机场自1992年以来首起致命事故。
-
-监察备忘录显示，事发时控制塔应有4名空管员值班，却只有2人在岗；事故仍在调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F28%2Fweb-2.png%3Fitok%3DhmnPV_ry&q=75" alt="加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）"></div>
-
-加拿大航空快运客机在拉瓜迪亚机场降落时，与一辆消防车相撞，造成两名飞行员死亡，数十人受伤。（图：路透社）
-
-美国当局表示，今年3月加拿大航空公司（Air Canada）一架客机在纽约拉瓜迪亚机场（LaGuardia Airport）和消防车相撞，，已被解雇。
-
-，是拉瓜迪亚机场自1992年以来首起致命事故。
-
-《法新社》报道，美国交通部监察长办公室星期二（15日）公布的备忘录显示，事发时机场控制塔原本应该有4名航空交通管制员值班，却只有两人在岗位上。
-
-《华尔街日报》今年8月曾报道，两名空管员在原定下班时间前约一小时就离开岗位，导致机场控制塔在人手不足的情况下运作。
-
-监控录像显示，事发时，当值的一名空管员曾紧急要求横越跑道的消防车停下，但已无法阻止相撞事故发生。
-
-美国国家运输安全委员会仍在调查这起事故。
-
-標籤：加拿大快运航空、消防车、相撞、Air Canada
 
 
 ---
@@ -2126,30 +2160,6 @@ Nscale暂停西弗吉尼亚州数据中心计划、美国议员调查英伟达�
 
 
 ---
-### 美股暴跌3%拖累亚洲股市 多地股市早盘纷纷下挫
-
-*2026-12-11 09:55｜8world*
-
-美国华尔街股市猛跌3%，拖累多个亚洲股市纷纷下挫。日本东京日经指数下挫2249点，或3.7%，闭市报5万7565点。韩国综合指数也重挫287点，或5.36%，报5064点。其中，三星电子、SK海力士等科技类股猛跌5%到7%之间。台湾加权指数也猛跌超过2000点，或5.3%，闭市报3万6814点。香港恒生指数也一度下跌530点，跌幅过后收窄。我国海峡时报指数下滑2.57%，闭市报4783点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F20%2F2026-01-20_17h48_03.png%3Fitok%3D2N_flkZy&q=75" alt="股市。（图：路透社）"></div><p align="center"><em>股市。（图：路透社）</em></p>
-
-美国华尔街股市猛跌3%，拖累多个亚洲股市纷纷下挫。
-
-日本东京日经指数下挫2249点，或3.7%，闭市报5万7565点。
-
-韩国综合指数也重挫287点，或5.36%，报5064点。其中，三星电子、SK海力士等科技类股猛跌5%到7%之间。
-
-台湾加权指数也猛跌超过2000点，或5.3%，闭市报3万6814点。
-
-香港恒生指数也一度下跌530点，跌幅过后收窄。
-
-我国海峡时报指数下滑2.57%，闭市报4783点。
-
-標籤：美国华尔街股市、亚洲股市、东京日经指数、韩国综合股价指数、台湾加权指数、海峡时报指数、asia stock market
-
-
----
 ### 西甲： 西班牙人和塞尔塔1比1打和
 
 *2026-12-15 09:57｜8world*
@@ -2351,38 +2361,6 @@ English Premier League
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
 
 標籤：世界羽毛球联合会年终总决赛、叻斯亚·森、安东森、Lakshya Sen
-
-
----
-### 羽联年终总决赛：安洗莹豪取赛季57连胜 陈雨菲取得小组赛二连胜
-
-*2026-12-10 17:34｜8world*
-
-世界羽毛球联合会年终总决赛消息：女子单打B组世界排名第一的韩国好手安洗莹在第二场小组赛中，在先输掉一局的情况下，以16比21、21比19、21比3逆转战胜日本新秀宫崎友花，取得二连胜，晋级四强形势大好。这也是安洗莹本赛季取得的57连胜。她自今年3月全英公开赛决赛输给中国的王祉怡后，至今未尝败绩。A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻取泰国的李美妙。中国另一名球员王祉怡在B组第一场小组赛失利后，今天（10日）以21比17、16比21、21比19战胜泰国的拉查诺，保住出线希望。男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
-
-摘要：韩国女单世界第一安洗莹在年终总决赛B组逆转宫崎友花，取得小组赛二连胜，晋级四强形势大好。
-
-安洗莹本赛季已57连胜，自3月全英公开赛决赛落败后未尝败绩。
-
-A组陈雨菲同样二连胜；王祉怡10日击败拉查诺，保住出线希望。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2Fscreenshot_2026-12-10_173431.png%3Fitok%3DPsUsZTNQ&q=75" alt="韩国好手安洗莹。（图：BWF）"></div><p align="center"><em>韩国好手安洗莹。（图：BWF）</em></p>
-
-女子单打B组世界排名第一的韩国好手安洗莹在第二场小组赛中，在先输掉一局的情况下，以16比21、21比19、21比3逆转战胜日本新秀宫崎友花，取得二连胜，晋级四强形势大好。
-
-这也是安洗莹本赛季取得的57连胜。她自今年3月全英公开赛决赛输给中国的王祉怡后，至今未尝败绩。
-
-A组中国的陈雨菲也取得小组赛二连胜，她以21比9、21比19，轻取泰国的李美妙。
-
-中国另一名球员王祉怡在B组第一场小组赛失利后，今天（10日）以21比17、16比21、21比19战胜泰国的拉查诺，保住出线希望。
-
-男子单打方面，印度尼西亚的法尔汉以21比12、21比16，直落两局打败中华台北的周天成，两人同样是二战一胜一负。
-
-標籤：世界羽毛球联合会年终总决赛、安洗莹、陈雨菲、BWF
 
 
 ---
@@ -3010,6 +2988,186 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 
 ---
+### AKB48前成员宫崎美穗嫁小9岁职棒球员，恋爱时间线却引发争议！
+
+*2026-12-17 09:55｜vibes by 8world*
+
+摘要：宫崎美穗12月15日宣布与长谷川真也结婚。长谷川真也受访称，两人交往约3年，且已正式登记。
+
+争议点在于，宫崎美穗2025年曾参加ABEMA恋爱真人秀，并与森长一诚配对，节目中还有过夜、泡澡和接吻画面。
+
+由于节目播出时间与“交往约3年”说法疑似重叠，引发日本网友质疑恋爱时间线；不过相关当事人尚未进一步说明。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_miho-miyazaki-shinya-hasegawa_01.jpg%3Fitok%3DHnkzxwUP&q=75"></div>
+
+（综合讯）日本女团AKB48前成员、33岁女星宫崎美穗宣布与小9岁的日本职棒球员长谷川真也结婚！男方受访时透露，两人交往约3年后修成正果，没想到这番话却意外引发争议。宫崎美穗去年曾参加恋爱真人秀，不仅与一名男模成功配对，两人还曾过夜约会、一起泡澡，甚至在浴缸内多次激吻。如今昔日亲密画面被网友翻出，令外界质疑她的恋爱时间线。
+
+宫崎美穗前天（15日）透过IG宣布婚讯，感性写道：“不会忘记对一路以来支持我们的各位的感谢之情，今后将以夫妻身份携手努力，建立一个充满笑容的温暖家庭。”
+
+据日本报道，长谷川真也受访时透露，两人交往约3年，已正式登记结婚。
+
+然而，据日媒《女性自身》报道，宫崎美穗2025年曾参加ABEMA恋爱真人秀《Love Power Kingdom～恋爱强者选举～》，当时与小她8岁的男模兼网红森长一诚擦出火花，最终成功配对。
+
+节目中，两人不仅展开过夜约会，还一起泡澡，并在浴缸内多次热吻，亲密互动一度成为节目话题。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ENT_Miho-Miyazaki_01_0.jpeg%3Fitok%3Dd3o3zr8t&q=75" alt="宫崎美穗2025年曾参加ABEMA恋爱真人秀，与小她8岁的男模兼网红森长一诚擦出火花。（图：互联网）"></div>
+
+宫崎美穗2025年曾参加ABEMA恋爱真人秀，与小她8岁的男模兼网红森长一诚擦出火花。（图：互联网）
+
+由于恋爱真人秀以参与者的真实情感及互动为卖点，加上节目播出时间与长谷川信哉所透露的交往期间有所重叠，让不少日本网友感到错愕。
+
+网友纷纷留言：“这是公开劈腿？还是交往3年是假的”、“我完全能理解上恋综也是工作，但有男友还选择参加，甚至真的接吻，实在让人难以接受。”
+
+不过，宫崎美穗与森长一诚在节目结束后，并未公开证实两人持续交往。至于她与长谷川真也确切的交往时间，以及录制节目期间的感情状态，目前也尚未获得进一步说明。
+
+宫崎美穗2007年通过AKB48第5期生选拔，隔年成为正式成员，2009年随团登上《NHK红白歌唱大赛》。
+
+2018年，她跨海参加韩国选秀节目“PRODUCE 48”，虽然最终未能获得出道资格，却一路挺进决赛，在韩国也累积不少人气。她于2022年4月正式从AKB48毕业，结束长达约14年半的偶像生涯。
+
+至于小她9岁的丈夫长谷川真也，则是日本职棒埼玉西武狮队备受期待的新生代球员，不仅获选日本国家代表队，本赛季更敲出13支全垒打，创下育成选手出身球员的单季最多全垒打纪录，被视为球队未来的明星球员之一。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：AKB48、宫崎美穗、Miho Miyazaki、Shinya Hasegawa、长谷川真也
+
+
+---
+### 韩国饶舌歌手MC梦宣布结婚，2027年1月办婚礼！
+
+*2026-12-17 09:40｜vibes by 8world*
+
+摘要：47岁韩国饶舌歌手MC梦宣布将与圈外女友结婚，婚礼预计于2027年1月在首尔一家酒店非公开举行，仅邀双方亲友出席。
+
+MC梦表示，未婚妻在他艰难时期给予极大安慰与力量，他也承诺婚后会与对方好好生活。
+
+MC梦近年接连卷入金钱纠纷、海外赌博疑云及名誉毁损争议，但已否认相关指控，并就部分风波道歉。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_mc-mong_01.jpg%3Fitok%3D12q03vxk&q=75" alt="（图：MC梦 IG）"></div><p align="center"><em>（图：MC梦 IG）</em></p>
+
+（综合讯）47岁韩国饶舌歌手MC梦（MC Mong，本名申东泫）宣布结婚！他昨天（16日）透过IG亲自向粉丝分享喜讯，透露即将与圈外女友步入婚姻，并感性感谢对方在自己经历艰难时期时，给予莫大的安慰与力量。两人预计于2027年1月在首尔一家酒店举行非公开婚礼，仅邀请双方亲友出席。
+
+MC梦昨天发文，开头便直接宣布：“大家好，梦要结婚了。”
+
+他表示，希望第一时间将这个好消息告诉粉丝，谈及即将携手共度余生的另一半，他感性写道：“正因为是在艰难时期，比任何人都给予我更多安慰与力量的那个人，我才能做出这样的选择。”
+
+对于即将展开的婚姻生活，MC梦承诺会与珍爱的人好好生活，同时透露婚礼将以非公开形式举行，希望外界体谅无法邀请太多宾客出席。
+
+他最后更甜蜜告白：“今后将与赋予我人生全新意义的她，一起迎接每个早晨。”
+
+MC梦1998年以团体People Crew成员身份出道，之后转为个人歌手，陆续推出“Circus”、“I Love U Oh Thank U”、《写给你的信》、“Home Run”及“Ice Cream”等多首热门歌曲，在韩国乐坛拥有相当高的知名度。
+
+不过，他的演艺生涯也曾历经多次争议。过去因涉嫌故意拔牙逃避兵役而一度暂停演艺活动，最终故意拔牙相关罪名获判无罪，但涉及延后入伍的相关罪名则被判有罪。
+
+近期，MC梦离开曾参与经营的经纪公司ONE HUNDRED后，又卷入与前事业伙伴车佳媛的金钱纠纷及海外赌博疑云，他已全面否认相关指控。
+
+此外，他日前也因在社交平台直播中提及演员金旻钟，引发名誉毁损争议，事后已亲自道歉，金旻钟方面也撤回告诉。
+
+如今MC梦迎来人生喜讯，除了即将步入婚姻，他也预计于明年1月23日及24日在首尔延世大学新村校区大讲堂举行个人演唱会《恶魔的才能》（暂译）。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：MC梦、MC Mong
+
+
+---
+### 杨茜尧公开婚姻底线！不怕罗子溢出轨，夫妻财政独立
+
+*2026-12-17 09:25｜vibes by 8world*
+
+摘要：杨茜尧接受查小欣访问分享婚姻观，透露夫妻当年为两名子女着想，最终决定全家改名。
+
+谈到伴侣身体或精神出轨，杨茜尧表示不会追问，但希望罗子溢若有第三者要第一时间坦白，不要让她最后才知道。
+
+杨茜尧强调婚姻中也要有生活保障，夫妻财政一向各自独立、共同分担家用；她还笑称家里电话疑因罗子溢忘记缴费，成了他外出看球赛的“借口”。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_tavia-yeung_01.jpg%3Fitok%3DGokyWFA9&q=75"></div>
+
+（综合讯）香港女星杨茜尧（前名杨怡）与老公罗子溢（前名罗仲谦）向来顾家，当初更为了两名子女的健康而决定全家改名。近日，杨茜尧接受访问时，被问到如果丈夫身体或精神出轨会如何应对，她表现得相当豁达，更霸气表示，如果老公真的有了第三者，最重要的是第一时间通知她，并确保她的生活有保障！
+
+据港媒报道，杨茜尧日前接受资深媒体人查小欣主持的网上节目《红查馆》访问，大方分享夫妻相处之道及婚姻观。
+
+谈及当年全家改名的决定，杨茜尧坦言内心曾十分挣扎，毕竟自己与丈夫都用了原来的名字多年，但为了下一代，两人最终决定连身份证上的名字也一并更改。
+
+被问到如果罗子溢身体或精神出轨，自己会如何应对，杨茜尧直言不会刻意审问对方。
+
+她认为，每个人在不同年龄都会有狂妄的欲望，并不需要刻意审问对方：“没有，我不想审问他，你出轨就出轨，无所谓，我都控制不到你，更何况审问一个男人有意思吗？我又不会吃亏，出轨辛苦的是他，更累的是他。”
+
+她更笑着透露，自己早已向丈夫表明底线，如果有一天真的有了第三者，千万不要让她成为最后一个知道的人。
+
+“我常跟他说，你将来如果要出轨，要找小三，最重要是说出来，不要我后知后觉，你要第一个（通知我）是最重要的，你说完之后我就拜拜……”
+
+除了要求对方坦诚，她也强调经济保障的重要性：“有钱要留下一些，最重要生活有保障，生活有保障没问题。”
+
+杨茜尧也透露，夫妻俩在财政上相当独立，家中的水电煤气等开支一向由两人分担。
+
+不过，她近日发现家中的固定电话无法拨通，怀疑负责缴付相关费用的罗子溢忘了交电话费。
+
+由于丈夫喜欢看足球赛事，最近又经常外出看球，查小欣随即打趣，怀疑这可能是男人的“阴谋”，借故外出看球赛。
+
+杨茜尧听后恍然大悟，笑着附和：“阴谋来的，可能是阴谋，所以出去看球赛！”
+
+她更模仿丈夫的口吻：“老婆，我出去看球赛。”理由就是家里看不到球赛，逗趣分享夫妻俩的日常生活。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_him_law_01.jpg%3Fitok%3D6RFFvTBT&q=75" alt="罗子溢送名表庆结婚10周年，杨茜尧没回礼？他一句话甜翻全场"></div><p align="center"><em>罗子溢送名表庆结婚10周年，杨茜尧没回礼？他一句话甜翻全场</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F06%2F20261006_ent_tavia-yeung-him-law_01.jpg%3Fitok%3DzIEX-Jx9&q=75" alt="杨茜尧、罗子溢庆祝结婚10周年！甜晒一家四口背影照"></div><p align="center"><em>杨茜尧、罗子溢庆祝结婚10周年！甜晒一家四口背影照</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F30%2F20260830_ent_him-law-tavia-yeung_01.jpg%3Fitok%3DhW2geWtv&q=75" alt="罗子溢、杨茜尧出席爱女幼稚园毕业礼！"></div><p align="center"><em>罗子溢、杨茜尧出席爱女幼稚园毕业礼！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F21%2F20260621_ent_law-him_tavia_yeung_01.jpg%3Fitok%3DIqud-Snd&q=75" alt="罗子溢喜晒“父亲节惊喜”，和杨茜尧隔空放闪超恩爱！"></div><p align="center"><em>罗子溢喜晒“父亲节惊喜”，和杨茜尧隔空放闪超恩爱！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F13%2F20260413_ent_tavia-yeung_him-law_01.jpg.jpg%3Fitok%3Dzq4fsEiY&q=75" alt="杨茜尧、罗子溢为爱女庆生，6岁“小珍珠”颜值完美遗传父母基因"></div><p align="center"><em>杨茜尧、罗子溢为爱女庆生，6岁“小珍珠”颜值完美遗传父母基因</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F02%2F20%2F20250220-_ent_e-news_charmaine-sheh-and-tavia-yeung.jpg%3Fitok%3D3K-z1euQ&q=75" alt="看佘诗曼、杨茜尧同框还不够！她们荧幕合体还得看……"></div><p align="center"><em>看佘诗曼、杨茜尧同框还不够！她们荧幕合体还得看……</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：杨茜尧、Tavia Yeung、罗子溢、Him Law
+
+
+---
 ### 王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展
 
 *2026-12-17 09:09｜vibes by 8world*
@@ -3375,72 +3533,6 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：Dune: Part Three、Timothée Chalamet、Zendaya、Jason Momoa、Florence Pugh
-
-
----
-### 年龄只是数字？当你出现这5种心理变化，或许是真的开始老了！
-
-*2026-12-16 18:33｜高明*
-
-摘要：判断自己“不再年轻”未必看外表，更常体现在心态转变：对新鲜事物少了冲劲，更倾向熟悉、省心的生活方式。
-
-与年轻时相比，许多人开始减少争辩和解释，把精力留给重要的人与事，也更享受平静、独处和简单日常。
-
-文中提到，若聊天更常回忆“当年”，也不再勉强融入不适合的圈子，往往意味着社交观和人生重心已逐渐成熟。
-
-所谓变老更像是生活态度的“做减法”：放下无谓消耗，留下自在从容，这也是经历沉淀后的通透。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_lifetips_5-signs-you-are-getting-older-mentally_01.jpg%3Fitok%3D4Rfx-SYi&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
-
-嘴上总说“年龄只是一个数字”，但真正让人意识到自己不再年轻的，往往不是眼角的皱纹或头上的白发，而是心态在不知不觉中转了弯。
-
-当你开始出现以下5种心理变化，或许代表你正在告别年轻时的心境：
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_lifetips_5-signs-you-are-getting-older-mentally_02.jpg%3Fitok%3DqWqWJK0P&q=75"></div>
-
-年轻时看到新科技、新潮流，总想第一时间尝鲜；如今却常下意识地想：“又要重新学？旧的方式不是挺好的吗？”这并非丧失了学习能力，而是意识到改变需要成本。比起追赶每一波浪潮，你更倾向于守住熟悉、省心的舒适圈。
-
-从前遇到误会或分歧，总想辩个水落石出，非要争出个对错；现在却越来越常在心里默念：“算了，没必要。” 你终于明白，不是所有人都需要理解自己。与其把精力耗在无谓的争执上，不如留给真正重要的人和事。
-
-年轻时总怕虚度光阴，觉得生活必须靠聚会、狂欢和认识新朋友来填满；如今快乐的标准变得极简——身体无恙、心里无事、回家能舒舒服服歇着，便是幸福。 从前的怕孤单，变成了如今的享受独处。你不再需要用外界的热闹，来证明自己活得精彩。
-
-以前聚在一起总爱畅想未来：“下次去哪玩？”“接下来有什么大计划？”不知从哪天起，开场白渐渐变成了：“我们当年……”、“还是老歌耐听。”当熟悉的老旋律轻易勾起眼眶湿润，当你开始感叹年轻人活得不一样，便说明青春已悄悄沉淀成了回忆。
-
-年轻时为了维系人脉，常硬着头皮参加无聊的饭局，甚至委屈自己去迎合别人；如今却学会了果断取舍——不合适的圈子不硬融，消耗自己的关系不强留。 社交不再追求通讯录里的数字，只求身边有两三知己，相处不累、久处不厌。
-
-所谓的“变老”，未必是身体机能的衰退，更多是生活态度的转向。
-
-年轻时我们总想为人生做加法，追逐更多可能；走过半生后，才懂得做减法——减掉无谓的争执、低质量的社交和讨好他人的疲惫。
-
-这何尝不是一种经历沉淀后的通透与成熟？毕竟，岁月带走的只是胶原蛋白，留下的却是把日子过得更从容的底气。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F17%2F20261117_ls_bodysos_science-explains-4-key-reasons-why-are-men-more_-age-resistant-than-women_01.jpg%3Fitok%3DaetfhTbN&q=75" alt="男人真的比女人更“耐老”？从科学角度看，关键在这4点！"></div><p align="center"><em>男人真的比女人更“耐老”？从科学角度看，关键在这4点！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260911_ls_bodysos_why-do-some-people-already-look-old-at-60_01.jpg%3Fitok%3DTTu6qblK&q=75" alt="60岁不能算“老” 为何有些人却已难掩老态？"></div><p align="center"><em>60岁不能算“老” 为何有些人却已难掩老态？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F24%2F20260824_ls_lifetips_4-ways-to-be-younger-with-age_01.jpg%3Fitok%3D8wpuwRHO&q=75" alt="活得有质感 4个方法让你“越老越好看”"></div><p align="center"><em>活得有质感 4个方法让你“越老越好看”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F28%2F20260528_ls_lifetips_i-am-not-the-only-one-who-has-aged_01.jpg%3Fitok%3D4PBNVD6j&q=75" alt="原来不只是我变老！经历了这一层心理变化，你终于释然了……"></div><p align="center"><em>原来不只是我变老！经历了这一层心理变化，你终于释然了……</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：老化、衰老、心理、生理年龄、心理年龄、心态、社交、社交圈子
 
 
 ---
@@ -4160,6 +4252,72 @@ Tenderfresh所有餐点均获halal认证。以上所列价格全为净价。
 
 
 ---
+### 年龄只是数字？当你出现这5种心理变化，或许是真的开始老了！
+
+*2026-12-16 18:33｜高明*
+
+摘要：判断自己“不再年轻”未必看外表，更常体现在心态转变：对新鲜事物少了冲劲，更倾向熟悉、省心的生活方式。
+
+与年轻时相比，许多人开始减少争辩和解释，把精力留给重要的人与事，也更享受平静、独处和简单日常。
+
+文中提到，若聊天更常回忆“当年”，也不再勉强融入不适合的圈子，往往意味着社交观和人生重心已逐渐成熟。
+
+所谓变老更像是生活态度的“做减法”：放下无谓消耗，留下自在从容，这也是经历沉淀后的通透。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_lifetips_5-signs-you-are-getting-older-mentally_01.jpg%3Fitok%3D4Rfx-SYi&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+
+嘴上总说“年龄只是一个数字”，但真正让人意识到自己不再年轻的，往往不是眼角的皱纹或头上的白发，而是心态在不知不觉中转了弯。
+
+当你开始出现以下5种心理变化，或许代表你正在告别年轻时的心境：
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_lifetips_5-signs-you-are-getting-older-mentally_02.jpg%3Fitok%3DqWqWJK0P&q=75"></div>
+
+年轻时看到新科技、新潮流，总想第一时间尝鲜；如今却常下意识地想：“又要重新学？旧的方式不是挺好的吗？”这并非丧失了学习能力，而是意识到改变需要成本。比起追赶每一波浪潮，你更倾向于守住熟悉、省心的舒适圈。
+
+从前遇到误会或分歧，总想辩个水落石出，非要争出个对错；现在却越来越常在心里默念：“算了，没必要。” 你终于明白，不是所有人都需要理解自己。与其把精力耗在无谓的争执上，不如留给真正重要的人和事。
+
+年轻时总怕虚度光阴，觉得生活必须靠聚会、狂欢和认识新朋友来填满；如今快乐的标准变得极简——身体无恙、心里无事、回家能舒舒服服歇着，便是幸福。 从前的怕孤单，变成了如今的享受独处。你不再需要用外界的热闹，来证明自己活得精彩。
+
+以前聚在一起总爱畅想未来：“下次去哪玩？”“接下来有什么大计划？”不知从哪天起，开场白渐渐变成了：“我们当年……”、“还是老歌耐听。”当熟悉的老旋律轻易勾起眼眶湿润，当你开始感叹年轻人活得不一样，便说明青春已悄悄沉淀成了回忆。
+
+年轻时为了维系人脉，常硬着头皮参加无聊的饭局，甚至委屈自己去迎合别人；如今却学会了果断取舍——不合适的圈子不硬融，消耗自己的关系不强留。 社交不再追求通讯录里的数字，只求身边有两三知己，相处不累、久处不厌。
+
+所谓的“变老”，未必是身体机能的衰退，更多是生活态度的转向。
+
+年轻时我们总想为人生做加法，追逐更多可能；走过半生后，才懂得做减法——减掉无谓的争执、低质量的社交和讨好他人的疲惫。
+
+这何尝不是一种经历沉淀后的通透与成熟？毕竟，岁月带走的只是胶原蛋白，留下的却是把日子过得更从容的底气。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F17%2F20261117_ls_bodysos_science-explains-4-key-reasons-why-are-men-more_-age-resistant-than-women_01.jpg%3Fitok%3DaetfhTbN&q=75" alt="男人真的比女人更“耐老”？从科学角度看，关键在这4点！"></div><p align="center"><em>男人真的比女人更“耐老”？从科学角度看，关键在这4点！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2F20260911_ls_bodysos_why-do-some-people-already-look-old-at-60_01.jpg%3Fitok%3DTTu6qblK&q=75" alt="60岁不能算“老” 为何有些人却已难掩老态？"></div><p align="center"><em>60岁不能算“老” 为何有些人却已难掩老态？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F24%2F20260824_ls_lifetips_4-ways-to-be-younger-with-age_01.jpg%3Fitok%3D8wpuwRHO&q=75" alt="活得有质感 4个方法让你“越老越好看”"></div><p align="center"><em>活得有质感 4个方法让你“越老越好看”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F28%2F20260528_ls_lifetips_i-am-not-the-only-one-who-has-aged_01.jpg%3Fitok%3D4PBNVD6j&q=75" alt="原来不只是我变老！经历了这一层心理变化，你终于释然了……"></div><p align="center"><em>原来不只是我变老！经历了这一层心理变化，你终于释然了……</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：老化、衰老、心理、生理年龄、心理年龄、心态、社交、社交圈子
+
+
+---
 ### 别认定它有害无益！碳酸饮料其实还有这些特殊用途！
 
 *2026-12-16 17:22｜vibes by 8world*
@@ -4287,571 +4445,3 @@ A. 迫不及待先夹鸡肉，先尝最精华的部分，再吃鸡饭 B. 先扒�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：quiz、心理测验、心理、心理学、性格分析、吃饭、用餐、新加坡美食
-
-
----
-### ARTBOX欢庆10周年！创意市集携手SmileyWorld打造欢乐盛会
-
-*2026-12-15 15:40｜vibes by 8world*
-
-摘要：ARTBOX明年迎来登陆新加坡10周年，以“Homecoming”为主题回归，并联手同样庆祝30周年的SmileyWorld，结合笑脸元素与联名商品增添活动亮点。
-
-活动设艺术、美食、音乐、游戏及儿童体验五大主题空间，约300个独立零售与餐饮品牌参加，多个印度尼西亚品牌及4家餐饮品牌将首次亮相。
-
-ARTBOX也邀10名创意及表演艺术工作者参与，带来现场演出、开放麦、学生影视及亲子游戏，并提供超过12万元展览空间支持公益机构和社区项目。
-
-早鸟票即日起至2027年1月31日发售，星期五$5、星期六及星期日$6；活动于2027年3月26日–28日、4月2日–4日在Singapore Expo举行。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_artbox_01.jpg%3Fitok%3DiRyaqGoC&q=75" alt="（图：ARTBOX）"></div><p align="center"><em>（图：ARTBOX）</em></p>
-
-东南亚大型创意生活节ARTBOX明年迎来登陆新加坡10周年，将以“Homecoming”（归家）为主题盛大回归，汇聚区域创意人才、独立品牌、美食商家及表演艺术工作者，邀公众一同感受艺术、娱乐与生活文化交融的魅力。
-
-为庆祝10周年，ARTBOX特别携手同样将在明年迎来30周年的国际生活品牌SmileyWorld，将标志性的笑脸元素融入活动视觉设计及现场互动体验，并推出独家联名商品，为盛会增添欢乐气息。
-
-活动延续艺术、娱乐及生活方式3大核心元素，并以校园文化及群体归属感为灵感，推出涵盖艺术、美食、音乐、游戏及儿童体验的五大主题空间，让不同年龄层及兴趣爱好的访客找到属于自己的天地。ARTBOX标志性的集装箱装置也将重新亮相，以多层式结构串联五大主题空间，搭配特别委约创作的艺术作品及装置，将展厅化为充满创意的艺术空间。
-
-本届活动将邀请10名创意及表演艺术工作者参与，同时带来现场音乐演出、开放麦表演、学生影视创作及亲子互动游戏，为新晋创意人才提供展示才华的平台。
-
-创意市集将汇聚约300个独立零售及餐饮品牌，除了时尚服饰、生活好物及街头美食，多个印度尼西亚品牌也将首次亮相新加坡ARTBOX。此外，餐饮品牌At Tea、BE MY TEA、BitterBrew Creamery及Hung Huat Cakes & Pastries也将首次参与活动。
-
-过去3年，ARTBOX累计吸引超过15万人次付费入场，并为超过400个餐饮品牌及800个零售品牌提供发展平台。欢庆10周年之际，主办方也将提供价值超过12万元的赞助展览空间，支持新加坡红十字会、新加坡行善运动及触爱社会服务等机构，并举办捐血活动及其他社区公益项目，鼓励公众传递善意。
-
-早鸟票即日起至2027年1月31日发售，星期五票价为$5，星期六及星期日为$6（未含行政费）。12岁及以下儿童可免费入场，公众也可携带宠物同游。
-
-更多活动及购票详情，可浏览官方网站： www.artbox.sg 。
-
-日期： 2027年3月26日–28日、4月2日–4日（Fri-Sun） 时间： 12pm-11pm（10pm停止入场） 地点： 新加坡博览中心（Singapore Expo）3号展厅
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：ARTBOX HOMECOMING 2027
-
-
----
-### 2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
-
-*2026-12-15 13:09｜吴淑慧*
-
-摘要：新加坡圣诞活动遍布全岛，涵盖福康宁公园、滨海湾花园、乌节路等地，结合市集、灯饰、飘雪、嘉年华与拍照装置。
-
-代表活动包括“A Christmas Story by World Christmas Market”、Christmas Wonderland，以及乌节路两大圣诞村，适合购物、亲子同游和夜间打卡。
-
-圣淘沙名胜世界、VivoCity、Marina Square等商场景点也推出巨型圣诞树、Super Mario、Monopoly等主题布置，部分免费开放，部分须购票入场。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-圣诞节即将来临，新加坡各大商场和热门景点纷纷换上节日新装！无论你喜欢逛圣诞市集、寻找独特礼物，还是想和家人朋友欣赏璀璨灯饰、拍下美美的圣诞照片，今年都有不少精彩活动值得探索。
-
-从滨海湾花园的梦幻圣诞仙境、乌节路的圣诞嘉年华，到圣淘沙名胜世界的巨型圣诞树，以及VivoCity的超级玛利欧（Super Mario）主题装置，这份圣诞游玩指南带你一次掌握新加坡的节庆好去处！
-
-想体验充满节庆气氛的圣诞市集？不妨到福康宁公园走一趟！
-
-今年的 “A Christmas Story by World Christmas Market” 将METT Singapore酒店周边及福康宁公园打造成圣诞乐园，集合购物、美食、音乐和娱乐活动，让你在绿意环绕的环境中感受圣诞魅力。
-
-最棒的是，入场免费，非常适合情侣约会、朋友聚会或一家大小出游。
-
-地点：福康宁公园（Fort Canning Park）及METT Hotel Singapore周边，入口设在Canning Walk的Carpark C，可从福康宁地铁站（Fort Canning MRT）或多美歌地铁站（Dhoby Ghaut MRT）前往。 日期：2026年12月10日至2027年1月3日 时间：5pm – 11pm（星期一至星期四）、4pm – 11pm（星期五至星期天） 官网： https://worldchristmasmarket.org 活动免费入场，也欢迎携带宠物同行，但须遵守酒店及活动场地的相关规定。
-
-每年圣诞节最令人期待的活动之一，滨海湾花园圣诞仙境（Christmas Wonderland）今年迎来第13届！
-
-今年的圣诞仙境设有超过40项节庆体验，让你沉浸在璀璨灯海、浪漫飘雪和欢乐嘉年华之中。其中最吸睛的亮点，包括高达20m的精灵树屋（Elf Treehouse），以及充满梦幻气息的意大利哥特式灯饰装置Spalliera。
-
-喜欢拍照的话，还可以在灯饰装置前欣赏“Blizzard Time”人工飘雪，感受仿佛置身欧洲冬季圣诞市集的浪漫氛围。
-
-活动也结合滨海湾花园著名的擎天树灯光音乐秀（Garden Rhapsody），让你度过难忘的圣诞夜晚。
-
-地点：Gardens by the Bay，Supertree Grove及The Meadow 日期：即日至2027年1月3日 时间：6.30pm至11pm 成人预购门票：$9、$11或$13，视日期而定 成人当天购票：$12、$14或$16，视日期而定 儿童门票（3至12岁）：$7 3岁以下儿童：免费
-
-作为“乌节圣诞大街欢”（Christmas on A Great Street）的一部分，由Kiztopia打造的The Great Christmas Village今年分别在义安城户外广场（Ngee Ann City Civic Plaza）及邵氏大厦城市广场（Shaw House Urban Plaza）登场。
-
-两个圣诞村均设有缤纷的节庆装置、嘉年华游戏和趣味体验，让大人小孩都能尽情玩乐。
-
-义安城圣诞村的最大亮点，是以Marvel “Avengers: Doomsday” 为主题的圣诞树！
-
-到了晚上，你还可以到Hitachi Santa House欣赏飘雪，在热带新加坡感受浪漫的白色圣诞节。周末也安排现场音乐表演，为圣诞村增添热闹气氛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_christmas-orchard-1.jpg%3Fitok%3DD5l8fV8_&q=75" alt="（图：活动官网）"></div><p align="center"><em>（图：活动官网）</em></p>
-
-这里同样由Kiztopia打造，以色彩缤纷的圣诞装饰、趣味游戏摊位及亲子游乐体验为主。
-
-你可以挑战各种嘉年华游戏，也可以在节庆装置前拍照打卡，感受欢乐的圣诞气氛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_lau-pa-sat-_1.jpg%3Fitok%3DiIg7oU7b&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_lau-pa-sat-_2.jpg%3Fitok%3DJKiE6j1-&q=70"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_lau-pa-sat-_4.jpg%3Fitok%3Dpe9ggVZq&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_lau-pa-sat-_3.jpg%3Fitok%3DMQ8KJLnR&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_lau-pa-sat-_5.jpg%3Fitok%3DXhHMnX8Q&q=75"></div>
-
-谁说圣诞市集只能在购物商场举办？新加坡著名地标老巴刹（Lau Pa Sat）今年也加入圣诞庆祝行列！
-
-即日至12月27日，老巴刹将举办圣诞市集，汇集本地独立品牌和手作商家，让你选购独特的圣诞礼物。市集摊商每周轮换，因此即使重复到访，也可能发现不同的惊喜。
-
-除了购物，老巴刹还设有大型圣诞树、灯饰和节庆布置。
-
-想亲手制作圣诞装饰的家庭，也可以参加12月19日及20日举行的圣诞黏土饰品工作坊。
-
-地点： Lau Pa Sat，Raffles Quay 日期：即日至12月27日 时间： 11am至8pm 圣诞工作坊： $50（1名成人及1名儿童）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_sceneca-square-_1_0.png%3Fitok%3DOmmrhqKx&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_sceneca-square-_2_0.png%3Fitok%3Dqf3VKGuB&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_sceneca-square-_1.jpeg%3Fitok%3D-QdKAUWM&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_sceneca-square-_1_1.jpg%3Fitok%3Dejpgx7UD&q=30"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_sceneca-square-_2.jpeg%3Fitok%3DKlzf5uv0&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_sceneca-square-_2_1.jpg%3Fitok%3D4k0Vu1wu&q=25"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_sceneca-square-_3.jpg%3Fitok%3DydMTprRT&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_sceneca-square-_4.jpg%3Fitok%3DK8qkT9yI&q=50"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_sceneca-square-_5.jpg%3Fitok%3DuQyTo8hO&q=55"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_sceneca-square-_6.jpg%3Fitok%3DvihsrxxJ&q=75"></div>
-
-位于丹那美拉的Sceneca Square，今年首次举办圣诞庆祝活动。
-
-其中一大亮点就是“Festive Maker's Market”，汇集本地手作品牌，售卖钩织饰品、手工首饰、天然护肤品及各种生活小物。
-
-除了逛市集，你还可以参与圣诞小游戏、欣赏魔术及杂耍表演，或与圣诞老人、姜饼人和雪人等节庆角色合照。
-
-现场也设有创意手作活动，让你制作专属圣诞纪念品。
-
-地点： Sceneca Square，Tanah Merah 日期： 2026年12月19日至20日 时间： 11am至8pm 手作活动： 须在餐饮商家消费至少$20，或零售及服务商家消费至少$40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_1_0.jpg%3Fitok%3DKPHuwIAr&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_5.jpg%3Fitok%3DOi4TjKmB&q=65"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_17.jpg%3Fitok%3DQihP9HTd&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_1.png%3Fitok%3D13Wjv-Xl&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_2.png%3Fitok%3DO9p75Xb7&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_2_0.jpg%3Fitok%3Druz8gFbI&q=45"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_3.png%3Fitok%3DBV_0mdRz&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_3_0.jpg%3Fitok%3DEHL9YmRT&q=60"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_4.jpg%3Fitok%3DnsMDRd9r&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_7.jpg%3Fitok%3DHgYbbi0l&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_6.jpg%3Fitok%3DUqxgNRkD&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_8.jpg%3Fitok%3Dn-RIY5sL&q=30"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_10.jpg%3Fitok%3D3wL0ICjj&q=70"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_11.jpg%3Fitok%3D2tAC0WmY&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_9.jpg%3Fitok%3Db1WT8o_i&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_14.jpg%3Fitok%3DQEhhZumF&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_15.jpg%3Fitok%3DurFI69kr&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_13.jpg%3Fitok%3D_4wRUG7B&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_chijmes-1_16.jpg%3Fitok%3DWtaTN7T-&q=75"></div>
-
-Capitol Singapore与CHIJMES今年推出以欧洲圣诞为灵感的节庆活动，结合圣诞市集、现场音乐表演和飘雪体验，让你沉浸在浪漫的节日气氛中。
-
-两个地点都位于政府大厦一带，很适合安排成一趟圣诞散步之旅。
-
-地点： Capitol Singapore及CHIJMES 整体节庆活动：即日至12月31日
-
-还没买齐圣诞礼物？不妨到Public Garden Christmas逛逛，寻找与众不同的节庆好物！
-
-深受文创爱好者欢迎的Public Garden圣诞市集，将于12月19日及20日在新达城会议展览中心举行。这场为期2天的市集汇集来自新加坡及亚洲各地的独立设计品牌，让你一次探索不同城市的创意作品。
-
-从手工首饰、陶瓷制品、插画文具，到服饰配件及生活杂货，市集提供各式各样的特色商品。不少参展品牌也会趁着市集推出全新设计，让喜欢发掘小众品牌的你，有机会认识来自海外的独立设计师。
-
-无论是为朋友挑选圣诞礼物，还是想奖励自己一份特别的小礼物，都可以来这里寻宝！
-
-地点：Suntec Singapore Convention & Exhibition Centre, 4楼，Hall 405及406 排队地点：3楼 日期：12月19日及20日（星期六、星期天） 时间：1pm至7pm
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_rws-weave-_1.jpg%3Fitok%3D3A6sPAMk&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_rws-weave-_2.jpg%3Fitok%3D9eMsQ2ES&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_rws-weave-_3.jpg%3Fitok%3DGM7uZUIA&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_rws-weave-_4.jpg%3Fitok%3DAE4TrHc4&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_rws-weave-_6.jpg%3Fitok%3DC7PDZeYo&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_rws-weave-_5.jpg%3Fitok%3Dye0XCaBa&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_rws-weave-_7.jpg%3Fitok%3DE4AdXkvy&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_rws-weave-_9.jpg%3Fitok%3DXf5JyH-_&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_rws-weave-_8.jpg%3Fitok%3D3oafbKEX&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_rws-weave-_10.jpg%3Fitok%3DvoZd2LaL&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_rws-weave-_11.jpg%3Fitok%3DZBFbAMjr&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_rws-weave-_12.jpg%3Fitok%3D7xnhBzCI&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_rws-weave-_13.jpg%3Fitok%3DsSxYLEX7&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_rws-weave-_14.jpg%3Fitok%3D3jVqTzdX&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_rws-weave-_15.jpg%3Fitok%3DsOrp1T8s&q=75"></div>
-
-今年圣诞节，圣淘沙名胜世界（Resorts World Sentosa）推出 “Season of Joy”圣诞庆典 ，将整个度假胜地打造成充满韩流气息的节庆乐园！
-
-来到圣淘沙名胜世界，当然少不了与巨型圣诞树拍照打卡！
-
-今年园区竖起一棵高达8m的圣诞树，搭配缤纷灯饰及巨型礼物盒装置，让你感受浓浓的节庆气氛。
-
-现场还有“Colours of our Wishes”互动装置，你可以从7种不同颜色的丝带中挑选一条，写下自己的圣诞心愿，再将丝带系在装置上。
-
-WEAVE商场也安排了现场音乐表演、圣诞颂歌、亲子娱乐活动，以及圣诞老人见面会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_oceanarium-1.jpg%3Fitok%3DL9u1nQfe&q=75"></div>
-
-想体验更多圣诞惊喜，还可以走进新加坡海洋生态馆（Singapore Oceanarium）的“Glowcean Wonderland”，探索充满梦幻色彩的海底圣诞世界。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_uss-_1.jpg%3Fitok%3D7SLI6VMn&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_uss-_2.jpg%3Fitok%3DuD-c-jAY&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_uss-_3.jpg%3Fitok%3D9c6Hku_R&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_uss-_4.jpg%3Fitok%3DDY3hQLhs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_uss-_5.jpg%3Fitok%3DP-FIiTOW&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_uss-_6.jpg%3Fitok%3DyNxZ8_98&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_uss-_7.jpg%3Fitok%3DZ53B52Fr&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_uss-_10.jpg%3Fitok%3Df_zIy4Fq&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_uss-_9.jpg%3Fitok%3DwTf14MZk&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_uss-_11.jpg%3Fitok%3DzCGyU4ic&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_uss-_12.jpg%3Fitok%3DQ8phXJZq&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_uss-_13.jpg%3Fitok%3DPYPa9tU1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_uss-_14.jpg%3Fitok%3D0gl3AL1c&q=60"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_uss-_15.jpg%3Fitok%3DBv7NqBcn&q=75"></div>
-
-新加坡环球影城（Universal Studios Singapore）则带来高达10m的糖果圣诞树，以及Hello Kitty、Kuromi等角色见面会。
-
-喜欢韩流文化的话，也可以留意海洋生态馆指定夜晚举行的K-pop无声迪斯科派对。
-
-地点： Resorts World Sentosa 日期：即日至2027年1月3日 费用： 公共区域及WEAVE无需主题乐园门票；环球影城、海洋生态馆及水上探险乐园须购票，部分特别体验另收费
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_2.jpg%3Fitok%3DCa3aW0cs&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_1.jpg%3Fitok%3DbwRMw4hl&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_3.jpg%3Fitok%3D9ysu2bGf&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_4.jpg%3Fitok%3Dv-IcAUbG&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_5.jpg%3Fitok%3D06gEz5pm&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_6.jpg%3Fitok%3Dpn9G5otX&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_7.jpg%3Fitok%3D-z0lJTmR&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_8.jpg%3Fitok%3Dpxq38xAe&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_9.jpg%3Fitok%3DaWKxEdBQ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_11.jpg%3Fitok%3DabesfWkL&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_10.jpg%3Fitok%3DxESnNCNS&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_12.jpg%3Fitok%3DYUkg6h54&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_13.jpg%3Fitok%3D5gW-v_hf&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_14.jpg%3Fitok%3DWJOpT3Yz&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_15.jpg%3Fitok%3DQ75cWaGX&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_16.jpg%3Fitok%3DK60tf99J&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_17.jpg%3Fitok%3DKoHRfry8&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_18.jpg%3Fitok%3DBYHUsMLL&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_19.jpg%3Fitok%3DBW5VhyTC&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_20.jpg%3Fitok%3DPFxl6ZeO&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_21.jpg%3Fitok%3DQ8q4bDLR&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_22.jpg%3Fitok%3DSF3ZTsHn&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_31.jpg%3Fitok%3DKF2uWXEy&q=65"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_30.jpg%3Fitok%3DzKTEmGfo&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_32.jpg%3Fitok%3DiwWmWspK&q=60"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_33.jpg%3Fitok%3DfshoGHaa&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_34.jpg%3Fitok%3DeMuzAMgG&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_35.jpg%3Fitok%3DB6uMWsx5&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_36.jpg%3Fitok%3D30-3lw19&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_37.jpg%3Fitok%3DGXysd7XH&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_38.jpg%3Fitok%3D5r4vf7kM&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_39.jpg%3Fitok%3DWLWhZjdg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_41.jpg%3Fitok%3DafwcOOdc&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_40.jpg%3Fitok%3DumGOrs9E&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_42.jpg%3Fitok%3DD4nbxrO4&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_43.jpg%3Fitok%3DD-EZ3-NG&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_24.jpg%3Fitok%3DONmB_5ON&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_23.jpg%3Fitok%3Dg0GPOM2n&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_25.jpg%3Fitok%3DFk8P6eXQ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_26.jpg%3Fitok%3DGVDO2zTy&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_27.jpg%3Fitok%3DYIB1gKlz&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_28.jpg%3Fitok%3DDWHOMFhS&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_orchardgateway-_29.jpg%3Fitok%3D4VSK6xBq&q=75"></div>
-
-可爱的Butterbear今年首次在新加坡庆祝圣诞节！
-
-乌节路商场orchardgateway化身甜蜜的圣诞村，最吸睛的装置是一座高达6.5m的粉红与红色糖果屋。糖果屋以姜饼屋和糖果店为设计灵感，周围还有10只穿上不同圣诞服装的Butterbear公仔，等着大家寻找和拍照。
-
-商场其他角落也有不同主题的圣诞布置，包括：
-
-喜欢Butterbear的粉丝，千万别错过这个充满甜蜜气息的打卡地点！
-
-地点： orchardgateway 日期： 即日至12月30日 消费奖励： 消费满$120起可兑换指定Butterbear周边礼品，数量有限
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_mario-vivocity-_1.jpg%3Fitok%3DOsZe4gzr&q=40"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_mario-vivocity-_1_1.jpg%3Fitok%3DOYppLXUp&q=55"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_mario-vivocity-_2.jpg%3Fitok%3D4sOvC1hG&q=40"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_mario-vivocity-_3.jpg%3Fitok%3D4x4fOxA5&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_mario-vivocity-_2_1.jpg%3Fitok%3DbVN26-N9&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_mario-vivocity-_4.jpg%3Fitok%3DP3hW5xCY&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_mario-vivocity-_5.jpg%3Fitok%3Dc-aFxg-v&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_mario-vivocity-_6.jpg%3Fitok%3Du6uvWyIm&q=55"></div>
-
-VivoCity今年推出 “Super Mario Holiday Power-Up” ，将经典电玩世界带到现实生活中。
-
-活动最大亮点是一座高达10m的Mario充气装置，还有6个不同主题的探索区域。
-
-你不仅能与大型角色装置合照，还可以体验Nintendo Switch 2游戏、挑战Mario Kart World，以及选购任天堂官方周边商品。
-
-现场也安排了Mario与Luigi见面会，并带来VivoCity每年备受期待的圣诞飘雪体验。
-
-无论大人还是小孩，都能在这里找回满满的童年回忆！
-
-地点： VivoCity，HarbourFront 日期： 即日至12月27日
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_marina-square-_1.jpg%3Fitok%3Dd3ZZuBPD&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_marina-square-_2.jpg%3Fitok%3DDGw_F518&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_marina-square-_4.jpg%3Fitok%3DepHJ8g3_&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_marina-square-_3.jpg%3Fitok%3DVCdIz5IS&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_marina-square-_5.jpg%3Fitok%3Dv7AldmsZ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_marina-square-_6.jpg%3Fitok%3Du8IvVRD-&q=45"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_marina-square-_7.jpg%3Fitok%3D0J7-DNuf&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_marina-square-_8.jpg%3Fitok%3DKWKz59bA&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_marina-square-_10.jpg%3Fitok%3DeYArldik&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_marina-square-_9.jpg%3Fitok%3Db-cf_n5V&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_marina-square-_12.jpg%3Fitok%3D6dvExwZU&q=30"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_marina-square-_11.jpg%3Fitok%3Dfat4LL1d&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_marina-square-_14.jpg%3Fitok%3DtWuODJ9n&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_marina-square-_13.jpg%3Fitok%3DXEdbhJww&q=50"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_marina-square-_16.jpg%3Fitok%3DXWGPYh_P&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_marina-square-_15.jpg%3Fitok%3DhA392YBG&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_marina-square-_17.jpg%3Fitok%3DHyug6DGe&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_marina-square-_18.jpg%3Fitok%3D1kLB6wMR&q=75"></div>
-
-你玩过大富翁游戏，但有试过走进真实版的大富翁棋盘吗？
-
-为庆祝开业40周年，Marina Square推出巨型Monopoly主题圣诞装置。
-
-现场设有一个11m x 11m的巨型大富翁棋盘，将商场过去和现在的标志性商店融入游戏设计。
-
-现场还有梦幻泡泡秀，为节日增添更多欢乐气氛。
-
-地点： Marina Square，2楼Central Atrium 日期： 即日至2027年1月3日 时间： 11am至9.30pm 泡泡秀： 每晚7pm、7.30pm及8pm，至12月27日
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_sentosa-sensoryscape-_1.jpg%3Fitok%3Dvykh7rf2&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_sentosa-sensoryscape-_3.jpg%3Fitok%3Dg8tB6d88&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_sentosa-sensoryscape-_2.jpg%3Fitok%3DKSySyAG9&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_sentosa-sensoryscape-_5.jpg%3Fitok%3DIaIOTZUg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_sentosa-sensoryscape-_6.jpg%3Fitok%3DmyxooLee&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_sentosa-sensoryscape-_4.jpg%3Fitok%3DbsViT6MA&q=75"></div>
-
-想远离市区的拥挤人潮，不妨到圣淘沙感受不一样的圣诞节。
-
-今年，圣淘沙心之音（Sentosa Sensoryscape）的Tactile Trellis区域设有一座9.5m高的圣诞树，为岛上的节庆活动增添亮点。
-
-你还可以在这里寄出限量版圣淘沙节庆明信片，把圣诞祝福送给亲友。
-
-很适合安排在圣淘沙一日游中，顺道拍摄圣诞照片。
-
-地点： Tactile Trellis，Sentosa Sensoryscape 日期：即日至12月31日
-
-无论是热闹的圣诞市集、可爱的卡通人物装置，还是闪闪发亮的圣诞树，新加坡今年的圣诞活动都有不少值得探索的惊喜。趁着圣诞节到来之前，约上家人朋友，一起出门感受浓浓的节日气氛吧！
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：圣诞2026、Sentosa Sensoryscape、Marina Square、monopoly、VivoCity、Super Mario、Orchardgateway、Butterbear、Resorts World Sentosa、Universal Studios Singapore
-
-
----
-### 日本旅游别再花冤枉钱！9个省钱神招，药妆还能折上折
-
-*2026-12-13 17:14｜陈宝珠*
-
-摘要：文章整理9个日本旅游省钱技巧，涵盖交通、购物、住宿和乐园玩法，提醒旅客别因买错Pass、忽略折扣或盲目跟风消费而超支。
-
-交通方面，JR Pass、地铁Pass和Green Car未必最划算，应先按行程比价；大阪、京都及东京近郊的一日优惠套票，适合跑多个景点时使用。
-
-购物时别只看爆款，药妆和电器可先比价，再查松本清、Bic Camera等游客优惠券；日本11月退税新制实施后，部分优惠仍可配合退税。
-
-住宿与玩乐方面，可考虑上野、人形町、滨松町等交通方便但房价较友善的地区；主题乐园则可先确认Single Rider，未必需要加买Fast Pass。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_japan_01.jpg%3Fitok%3DfMPMAXQi&q=60" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
-
-日本好买好逛好玩，但钱包也特别容易失守。从买错交通Pass，到药妆店漏领优惠券，有些钱花得冤自己还蒙在鼓里。这9招帮你守住荷包，把旅费花在真正值得的地方！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_japan_jr.jpg%3Fitok%3D_jrVQixa&q=75" alt="（图：Japan Rail Pass官网）"></div>
-
-（图：Japan Rail Pass官网）
-
-全国版JR Pass的7日普通车厢票价，官网购买¥50,000（约S$405），海外代理则要¥53,000（约S$430）。光在东京、大阪市区玩，通常很难回本。先用Google Maps估算车费，再比较单买车票或地区Pass，别为了回本硬把假期玩成铁路马拉松。
-
-想体验新干线，不必一上车就升级Green Car。普通车厢已有舒适座椅，省下的钱够多吃几顿好料。订票前还可上smartEX查询EX Hayatoku早鸟优惠，部分路线提前1至21天预订有折扣。
-
-东京Tokyo Subway Ticket有24、48及72小时版本，票价分别为¥1,000（约S$8）、¥1,500（约S$12）及¥2,000（约S$16）。以24小时券为例，搭6趟地铁肯定划算，但如果只搭两三趟，刷Suica或PASMO可能更省。注意，这款通票仅适用于东京Metro地铁及都营地铁，不包括JR线路，买之前先看行程。
-
-日本各地都有观光套票，买对了能省不少。例如大阪周游卡1日券¥3,500（约S$28），包含地铁及约40个景点入场；京都地铁巴士1日券¥1,100（约S$9），适合一天跑多个景点。东京近郊也有镰仓、箱根等优惠套票。不过先算好路线和搭乘次数，别为了省钱买Pass，结果反而亏了。
-
-看到小红书推荐就整篮扫货？先冷静！松本清、Sundrug、Welcia等连锁店，即使同款商品也可能有价差。热门药妆不一定比新加坡便宜，先比价再下手，免得囤了一堆还得扛回国，行李超重又多花一笔。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_japan_coupon.jpg%3Fitok%3DdubOTtWs&q=75" alt="（图：松本清官网）"></div><p align="center"><em>（图：松本清官网）</em></p>
-
-这招超容易被忽略。松本清官方游客优惠券，消费满¥10,000（约S$81）享3%折扣、满¥30,000（约S$243）享5%、满¥50,000（约S$405）享7%，还能配合退税。Bic Camera也有最高7%额外折扣，部分百货公司如高岛屋、伊势丹也提供外国游客专属优惠。结账前搜店名加上游客优惠券，几秒钟可能就省下一笔！
-
-日本11月实施退税新制后，这些优惠券仍可配合退税使用，但须留意适用商品及使用条件。
-
-松本清优惠券： https://matsumotokiyoshi.net/coupon
-
-Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/en.html
-
-以东京住宿为例，别只盯着新宿、涩谷这些热门地带，不仅房价贵，房间还可能小得怀疑人生。上野可搭Skyliner直达成田机场，而近来人气渐涨的人形町、滨松町也值得挖宝，邻近车站可搭直通列车往返羽田及成田机场。交通方便，房价也有机会更亲民，省钱不必牺牲便利。
-
-订日本酒店别只看Agoda、Booking.com，官网可能藏着更好的优惠！例如东横INN（Toyoko Inn）部分酒店推出连住优惠，第2、3晚各省¥1,000（约S$8）；连住7至29晚，最高还能享10%折扣。订房前搜搜“連泊プラン”（连住优惠），留意各项优惠的附带条件，再比较官网和订房平台价格，可能省下一笔。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ls_japan_mariokart.jpg%3Fitok%3Dq0lQOZgG&q=40" alt="（图：Universal Studios Japan）"></div>
-
-（图：Universal Studios Japan）
-
-主题乐园的快速通关票动辄加价，难道不买就得排到天荒地老？其实有窍门！大阪环球影城的Mario Kart、Harry Potter等热门设施设有Single Rider单人通道。
-
-今年1月起，东京迪士尼也将这项服务扩大至“Beauty and the Beast”、“Frozen”、“Peter Pan”等3大热门设施。只要愿意跟同伴分开坐，就有机会免费缩短排队时间。不过单人通道不一定全天开放，建议先向现场工作人员查询，再决定要不要买快速通关票，把钱花在刀口上。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：日本、旅游攻略

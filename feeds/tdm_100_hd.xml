@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-17T09:02:00+00:00</updated>
+  <updated>2026-12-17T09:55:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -75,6 +75,24 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1272657"/>
     <published>2026-12-14T14:36:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1273713</id>
+    <title>德科斯獲任命為歐洲央行下任行長</title>
+    <updated>2026-12-17T09:55:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fac84ed2bb621c5f438529f80ba9b9671.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 歐洲理事會宣布，任命現任國際清算銀行總經理、前西班牙央行行長德科斯，為歐洲央行下一任行長。
+</p>
+<p>現年 55歲的德科斯將於明年 (2027年) 2月初，接替現任行長拉加德，任期 8年，不得連任，並將於 3月主持首次貨幣政策會議。德科斯曾於 2018至 2024年擔任西班牙央行行長，去年 7月起出任國際清算銀行總經理。
+</p>
+<p>歐洲理事會同時任命法國經濟學家布納，以及德國經濟學家布倫納邁爾，出任歐洲央行執行委員會成員。布倫納邁爾將於明年 5月底接任首席經濟學家。 (歐婉姍  梁舒婷)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1273713"/>
+    <published>2026-12-17T09:55:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1273704</id>
@@ -2051,21 +2069,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1273314"/>
     <published>2026-12-16T08:48:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1273311</id>
-    <title>週末起降溫 下週一料低見9℃</title>
-    <updated>2026-12-16T19:02:09.421731+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc4500ff63446553d5dc9da54efc8aedf.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 氣象局預料受東北季風補充影響，本澳今日起至週五 (16至18日)以多雲為主及間中有雨，早晚天氣清涼，氣溫乎介 14°C至 20°C。展望一道冷鋒將於週末抵達華南沿岸，週六稍後雨勢漸轉頻密，氣溫下降，最低溫 12℃。
-</p>
-<p>氣象局預測下週初受冬季季風影響，本澳天氣寒冷，風勢頗大及天色好轉。澳門回歸紀念日 (20日)最低溫降至 10℃，下週一 (21日)進一步降至最低 9℃，冬至 (22日)回升至最低 12℃。(鄭家賜  梁舒婷)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1273311"/>
-    <published>2026-12-16T08:24:00+00:00</published>
   </entry>
 </feed>

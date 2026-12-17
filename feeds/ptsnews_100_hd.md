@@ -1,6 +1,6 @@
-### 以軍砲彈誤擊聯合國設施 釀12傷、2名維和人員死亡
+### 以軍砲彈擊中聯合國設施 釀12傷、2名維和人員死亡
 
-*2026-12-17 07:34｜更新：2026-12-17 09:15｜彭耀祖*
+*2026-12-17 07:34｜更新：2026-12-17 09:21｜彭耀祖*
 
 以色列總理艾森科特上任不到1週，就面臨棘手的外交考驗。以軍16日在敘利亞南部展開軍事行動時，一枚砲彈偏離預定目標，意外擊中聯合國設在戈蘭高地緩衝區的觀察員部隊設施，造成2名尼泊爾籍維和人員死亡、還有12人受傷。以色列方面隨即發聲明致歉，並下令徹查。敘利亞外交部則是強烈譴責以軍嚴重侵犯主權、威脅區域穩定。聯合國秘書長古提瑞斯也表達哀悼，強調維和人員不該成為戰火下的犧牲品。
 
@@ -19,6 +19,56 @@
 為了維持停火，聯合國在1974年設立「聯合國脫離接觸觀察員部隊」，簡稱UNDOF，長期在兩國之間的緩衝區巡邏監督；然而，2024年底敘利亞阿塞德政權垮台後，以軍就以邊境安全為由進駐緩衝區，使當地局勢更加敏感。
 
 以色列新總理艾森科特上任後，力圖修補與鄰國及國際社會關係，卻碰上誤擊維和部隊風波。如何在確保邊境安全，與避免區域衝突升高之間取得平衡，考驗新政府的執政智慧。
+
+
+---
+### 古提瑞斯卸任前最後記者會 批強權無視國際法
+
+*2026-12-17 07:34｜更新：2026-12-17 09:15｜靳元慶*
+
+聯合國秘書長古提瑞斯執掌聯合國10年，即將在年底卸任，16日他在任內最後一場記者會上表示，他的任期是世界最極端的10年，也把矛頭指向美俄等強權，直言大國在發動戰爭，帶頭無視國際法，只會讓全球陷入「有罪不罰」的連鎖效應，同時也對AI的快速發展感到憂心。
+
+聯合國秘書長古提瑞斯，16日在他任內最後一場記者會上直言，從他2017年上任後的這10年，是充滿動盪與極端的10年，全球經歷了二戰後最多的武裝衝突，極端氣候與疫情。
+
+古提瑞斯表示，「我們經歷了動盪的10年，我會稱之為『充滿極端的10年』，這段期間出現了自二戰後最多的武裝衝突。」
+
+現年77歲的古提瑞斯，擔任過葡萄牙總理，是聯合國第9任秘書長，也是目前為止唯一一位，擔任過國家領導人的秘書長。
+
+他在12月31日卸任前的最後一場記者會中，痛批全球資源分配嚴重失衡，各國軍事開支飆升，但用於發展與人道主義的援助卻大幅縮水。
+
+面對美國川普政府日前批評他領導無方，處理危機毫無成效，古提瑞斯直接回應，是美俄等安理會常任理事國，在破壞國際秩序。
+
+古提瑞斯說，「對於那些說聯合國必須為和平做得更多的人，我要把話說清楚，促進和平最確切的方式，就是停止發動戰爭，尊重他國主權，透過對話解決爭端，以及維護國際法。」
+
+針對美俄在加勒比海、中東跟烏克蘭等地區，無視國際法的軍事行動，古提瑞斯更譴責是國際秩序大亂的根源。
+
+古提瑞斯表示，「有罪不罰具有傳染性，當強權無視國際法時，等於給了其他人效仿的執照。」
+
+古提瑞斯也警告，AI的發展速度已遠超人類立法，正將權力從政府與人民手中奪走，集中到少數科技企業與機器身上，他呼籲必須建立全球治理機制。
+
+至於古提瑞斯的繼任人選，目前共7位候選者，但安理會16日舉行的第11輪意向投票依舊難產，聲勢最高的2位女性候選人，哥斯大黎加前副總統葛林斯潘，與阿拉伯聯合大公國外交官努賽貝，依然無法取得全部5個常任理事國的認可。
+
+由於大國之間僵持不下，目前傳出如果這7人始終無法突破常任理事國否決權，不排除最後一刻會出現黑馬折衷人選，或暫時推舉代理秘書長來度過交接空窗期。
+
+
+---
+### 中信金斥310億元併購安泰銀 「同股不同價」交易模式創首例
+
+*2026-12-17 08:41｜彭耀祖*
+
+中信金斥310億元併購安泰銀 「同股不同價」交易模式創首例
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305160%2Fconversions%2Fw8uzy1bfofnBVqMiSsMruS23wCPvjKF4ts0dx07T-cover_lg.webp&q=75"></div>
+
+金融圈再傳出重大併購案，中信金宣布，以310億元取得安泰銀行100%股權，寫下國內金融業首例「同股不同價」的交易模式。兩家銀行合併後，總資產規模將突破8.1兆，躍升國銀第一，全台分行數更將擴增到210家，位居第2。
+
+中信金總經理高麗雪說明，「未來我們跟安泰銀行合併之後，我們的分行總數將會擴增到210家，那我們的分行家數的規模，在台灣的排名會從第8名躍升到第2名。」
+
+安泰銀行總經理徐世偉則表示，「第一點也是最重要的一點，就是我們很高興可以跟中信，還有跟我們的主要股東們，共同找到一個各方都可以接受的交易架構。」
+
+中信金將以總價大約310億元、股價淨值比約0.86倍，取得安泰銀100%股權，最大股東隆力集團持有39.2%私募股權，將以每股現金8.43812元出售，其餘以每股現金20.6元、溢價近2成，取得剩餘60.8%股權；預計明（2027）年3月底、4月初送件給主管機關，最快在6月底完成交割，接著再花1年時間，進行兩間銀行的整併工作。
+
+安泰銀行工會則發聲明強調，資方事前未溝通，要求在完成員工安置計畫協商前不得送件。
 
 
 ---
@@ -2207,37 +2257,3 @@ Người thân lo lắng túc trực đợi bên ngoài khu mỏ mong sớm nh�
 ==หลินอวี้เฟิน//หัวหน้าฝ่ายสุขอนามัยอาหาร กองอนามัยจางฮว่า== การโฆษณาเกินจริงถือเป็นการละเมิด มาตรา 28 ของกฎหมายว่าด้วยความปลอดภัยและสุขอนามัยอาหาร มีโทษปรับตั้งแต่ 40,000 ถึง 4 ล้านเหรียญไต้หวัน
 
 นักโภชนาการเตือนว่า การบริโภคน้ำตาลมากเกินไปเป็นเวลานาน จะทำให้ร่างกายได้รับพลังงานเกินความต้องการและเพิ่มความเสี่ยงต่อโรคอ้วน แม้เครื่องดื่มมือเขย่าจะช่วยดับกระหาย แต่การสั่งหวาน 50% ไม่ได้หมายความว่าปริมาณน้ำตาลจะลดลงครึ่งหนึ่ง ผู้บริโภคจึงควรระมัดระวังในการเลือกซื้อ เพื่อหลีกเลี่ยงผลกระทบต่อสุขภาพในระยะยาว
-
-
----
-### เหมืองถ่านหินอินเดียระเบิด ดับ 2 ติดค้างใต้ดินอีกกว่า 50 ราย
-
-*2026-12-15 17:06｜จารุวรรณ สุทธิธนกูล*
-
-เกิดเหตุระเบิดรุนแรงภายในเหมืองถ่านหินใต้ดิน ที่รัฐเบงกอลตะวันตก ทางตะวันออกของอินเดีย เบื้องต้นมีผู้เสียชีวิตแล้ว 2 ราย และยังมีคนงานอีกกว่า 50 คน ติดค้างอยู่บริเวณชั้นที่ 32 ของเหมือง ซึ่งเต็มไปด้วยก๊าซพิษ ทั้งคาร์บอนมอนอกไซด์และมีเทน โอกาสรอดชีวิตจึงริบหรี่
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F304982%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-เมื่อช่วงเย็นวันที่ 13 ธันวาคม ตามเวลาท้องถิ่น เกิดเหตุแก๊สระเบิดในเหมืองถ่านหินใต้ดิน ทางตะวันออกของอินเดีย ครอบครัวของผู้ประสบภัยต่างรอคอยอย่างใจจดใจจ่อ หลายคนถึงกับกลั้นน้ำตาไว้ไม่อยู่ ขณะเกิดเหตุมีคนงานปฏิบัติงานอยู่ในเหมืองอย่างน้อย 58 คน เบื้องต้นคาดว่าเกิดจากการสะสมของก๊าซมีเทนระหว่างขุดถ่านหิน ล่าสุดเจ้าหน้าที่สามารถช่วยเหลือคนงานขึ้นมาได้แล้ว 5 คน ในจำนวนนี้เสียชีวิต 2 ราย ขณะที่อีกกว่า 50 คนยังคงติดค้างอยู่ ทั้งนี้ เหมืองดังกล่าวเคยเกิดเหตุระเบิดครั้งใหญ่มาแล้วเมื่อปี พ.ศ. 2501 คร่าชีวิตผู้คนอย่างน้อย 175 ศพ ก่อนเกิดโศกนาฏกรรมซ้ำรอยในครั้งนี้ ทางการอินเดียเตรียมสอบสวนว่าเข้าข่ายความประมาทเลินเล่อหรือไม่ เพื่อเอาผิดผู้เกี่ยวข้องต่อไป
-
-
----
-### Kebakaran di Taichung dan Taoyuan, sirene berbunyi sepanjang malam
-
-*2026-12-15 17:02｜Jonathan*
-
-Dua kebakaran melanda Taichung dan Taoyuan pada Senin malam! Di Fengyuan, Taichung, petugas damkar membongkar teralis balkon dan menyelamatkan sepasang pria dan wanita, serta seorang anak perempuan. Sementara di Xinwu, Taoyuan, kebakaran yang diduga akibat korsleting merenggut nyawa seorang ibu berusia 29 tahun bersama dua anaknya.
-
-Api melalap sebuah hunian di Distrik Xinwu, Taoyuan tanggal 14 malam, menyebabkan jendela bengkok dan bangunan hangus. Usai berjuang memadamkan api, petugas damkar segera menarik pita peringatan.
-
-==Tetangga== (Ayah) tentu saja panik Istri dan kedua anaknya, semuanya di dalam rumah (Ia hendak menerjang ke dalam) Menangis terus
-
-Api yang bermula dari lantai dasar bangunan empat tingkat berdinding seng ini berhasil dipadamkan dalam kurun setengah jam. Petugas berhasil menarik ibu 29 tahun dan anak 3 tahun dari lantai dua, sementara bocah 7 tahun yang terjebak di lantai satu dan dua juga berhasil diselamatkan. Namun ketiganya dinyatakan meninggal setiba di rumah sakit. Investigasi awal menunjukkan, api mungkin dipicu oleh korsleting.
-
-Di sisi lain, asap tebal membubung dari lantai dasar bangunan tingkat lima di Distrik Fengyuan, Kota Taichung tanggal 14 malam. Penghuni panik dan berhamburan, sepasang pria wanita dan anak perempuan sembilan tahun terjebak dan menunggu bantuan di balkon lantai dua. Petugas memotong teralis jendela untuk menyelamatkan korban.
-
-Lubang besar menganga di atas teralis jendela lantai dua. Banyak warga memasang teralis besi di balkon untuk menangkal penyamun. Namun, jika tidak dilengkapi pintu, hal ini malah berpotensi menghalangi upaya penyelamatan sendainya terjadi kebakaran.
-
-==Chen Yan-han // Ketua tim penyelamat medis no. 1, Biro Pemadam Kebakaran Kota Taichung== Disarankan agar jendela besi itu Diganti menjadi teralis yang dilengkapi pintu Kunci (gembok) mungkin harus ditaruh Di dekat balkon Yang tidak dapat dicungkil dari luar Atau disimpan di tempat yang mereka ketahui sendiri Namun tempat ini sebaiknya berada di sekitar area jendela besi tersebut
-
-Petugas damkar menyarankan warga yang hendak memasang teralis jendela untuk memilih desain yang dilengkapi pintu darurat dan memastikan jalur evakuasi ini senantiasa dikosongkan agar tidak menjadi rintangan saat mereka berupaya menyelamatkan diri dari kobaran api.

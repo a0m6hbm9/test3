@@ -1,3 +1,227 @@
+### 美警追失竊曳引車　意外發現價值66億台幣輝達晶片 - 國際
+
+*2026-12-17 10:00｜華視新聞網*
+
+美警追失竊曳引車 意外發現價值66億台幣輝達晶片
+
+美國警方在加州洛杉磯附近，尋獲被偷走的曳引車時，意外發現失竊的大量輝達晶片，價值高達2億美金，約新台幣66億元。
+
+加州警方在15日的聲明中指出，9日接到報案，並在高速公路攔下失竊車輛，發現還有兩輛汽車尾隨，同時在另一城市也發現第二台被盜拖車，並將兩名非法入境的印度籍嫌犯逮捕。目前當局並未公布晶片型號，也沒有說明這起案件跟輝達其他貨物竊盜是否有關。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+義西西里青年不北漂 「留鄉津貼」月領1.7萬元
+
+川習會談AI護欄與晶片合作 川普：願售中國非頂級晶片
+
+美4州檢察長聯合提告AI巨頭 要求監督高風險AI模型
+
+以軍砲彈擊中UN設施2死 敘利亞譴責公然違反國際法
+
+今年全球至少341記者因工作被捕 中國關押最多45人
+
+美警方追捕遭竊曳引車 尋獲價值66億輝達晶片
+
+歐盟印度正式簽署FTA 20億人口自貿市場成形
+
+以軍稱誤擊敘利亞聯合國設施 4尼泊爾維和人員喪生
+
+法國重推未滿15歲社群禁令 擬最快明年4月實施
+
+歌手控「放房間戰利品消失」 澳洲警稱「非暴力」不受理
+
+Google支付10億美元和解 學校可控制AI搜尋功能
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610143089688.jpg&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112796.jpg&q=75"></div>
+
+今各地降雨機率增 基隆北海岸.宜蘭局部大雨
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112794.jpg&q=75"></div>
+
+標籤：失竊、晶片、曳引車
+
+
+---
+### 今年全球至少341記者因工作被捕　中國關押最多45人 - 國際
+
+*2026-12-17 09:50｜華視新聞網*
+
+今年全球至少341記者因工作被捕 中國關押最多45人
+
+美國「保護記者委員會」指出，2026年全世界最少有341名記者遭到逮捕，並且連續六年超過300名記者被捕。
+
+委員會統計，關押記者以中國最多，有45人；以色列排行第二關押37人；第三名是俄羅斯關押31人。保護記者委員會表示，其中56%都是以間諜等反國家罪名遭到關押，顯示這些政權封鎖報導、操控輿論而動用司法。除此之外，美國、阿根廷等國家也都將媒體妖魔化，宣稱媒體是國家敵人或恐怖分子，並進一步打壓報導自由。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+美參議員追查輝達晶片是否流入中國 台灣等10國列入調查
+
+義西西里青年不北漂 「留鄉津貼」月領1.7萬元
+
+美警方追捕遭竊曳引車 尋獲價值66億輝達晶片
+
+義大利加入各國行列禁兒少使用社媒 全球狀況一覽
+
+以軍砲彈擊中UN設施2死 敘利亞譴責公然違反國際法
+
+Google支付10億美元和解 學校可控制AI搜尋功能
+
+以軍稱誤擊敘利亞聯合國設施 4尼泊爾維和人員喪生
+
+歐盟印度正式簽署FTA 20億人口自貿市場成形
+
+法國重推未滿15歲社群禁令 擬最快明年4月實施
+
+川習會談AI護欄與晶片合作 川普：願售中國非頂級晶片
+
+美4州檢察長聯合提告AI巨頭 要求監督高風險AI模型
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112796.jpg&q=75"></div>
+
+今各地降雨機率增 基隆北海岸.宜蘭局部大雨
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112794.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112795.jpg&q=75"></div>
+
+標籤：記者、保護、被捕
+
+
+---
+### 今各地降雨機率增　基隆北海岸.宜蘭局部大雨 - 氣象
+
+*2026-12-17 09:50｜華視新聞網*
+
+今各地降雨機率增 基隆北海岸.宜蘭局部大雨
+
+今(17)日東北季風稍增強，各地早晚仍偏涼，低溫約17至21度，白天氣溫跟昨天相比變化不大，北部及宜花高溫約22至25度，中南部及臺東可來到26至29度，感受較舒適溫暖；環境水氣增多，各地降雨機率提高，外出請攜帶雨具備用，特別是在基隆北海岸及宜蘭地區有短暫陣雨，並有局部大雨發生，中部以北及花東地區有局部短暫陣雨，而在南部地區也有零星下雨機會；若溫度與水氣條件配合，海拔3500公尺以上高山有零星降雪機率，前往高山請留意道路結冰及路面溼滑情形。
+
+離島天氣：澎湖陰時多雲短暫陣雨，21至24度；金門陰短暫陣雨，16至20度；馬祖陰短暫陣雨，13至15度。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+未來一週天氣變化大！週末「強冷空氣」報到 氣象署曝最冷時段
+
+挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
+
+今中南部逾30度 北.東部晚起變天轉雨降溫
+
+鋒面襲+東北季風增強 北東濕涼沿海強陣風
+
+11縣市颳8級強風！ 明回暖雨緩 週末恐探12度
+
+東北季風減弱 清晨各地仍涼 迎風面零星雨
+
+北.宜甩雨濕涼 週末挑戰「首波冷氣團」探12度
+
+今白天短暫回溫！晚起變天 明中北部.東部下雨
+
+把握今短暫好天氣！ 明降雨增 週末斷崖式降溫濕冷
+
+東北季風續影響 今迎風面濕涼.沿海強陣風
+
+入冬「第一波冷氣團」來襲 週日溫度一路降
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112794.jpg&q=75"></div>
+
+美4州檢察長聯合提告AI巨頭 要求監督高風險AI模型
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112795.jpg&q=75"></div>
+
+以軍砲彈擊中UN設施2死 敘利亞譴責公然違反國際法
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2b%2Fef%2F8e%2F23%2F2bef8e23fbcf130a3191a79a0a826416.webp&q=75"></div>
+
+101官方帳號頭貼風波未平 賈永婕再曝「明年工作」將有滿滿的董事長
+
+標籤：天氣、氣象、華視生活氣象
+
+
+---
+### 以軍砲彈擊中UN設施2死　敘利亞譴責公然違反國際法 - 國際
+
+*2026-12-17 09:45｜華視新聞網*
+
+以軍砲彈擊中UN設施2死 敘利亞譴責公然違反國際法
+
+聯合國表示，16日以色列軍方發射的砲彈，擊中敘利亞南部的一處聯合國設施，導致2名尼泊爾維和人員死亡，12人受傷。
+
+敘利亞外交部發出聲明，強烈譴責以色列攻擊觀察員部隊陣地，並指稱這已公然違反國際法，侵害到聯合國房舍與人員的安全。以色列軍方也證實這起事件，發出聲明表示是意外，感到遺憾同時也宣稱會進行徹查。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+聯合國：以色列對巴勒斯坦人犯下暴行罪風險日增
+
+以軍稱誤擊敘利亞聯合國設施 4尼泊爾維和人員喪生
+
+聯合國調查報告：美國疑在伊朗無差別攻擊平民 涉犯戰爭罪
+
+駐以色列代表李雅萍接受專訪 籲支持台灣參與聯合國
+
+哥斯大黎加禁聯合國巴勒斯坦領土特別報告員入境 人權高專關切
+
+以色列空襲鎖定哈瑪斯高層 10月7日事件週年釀5死
+
+聯合國：阿拉伯地區飢餓問題加劇 投資農業減少衝突
+
+艾爾段聯大籲重建加薩 批黑海商船遇襲不可接受
+
+伊朗總統：無意繼續交戰 是否停戰由美國決定
+
+國際刑事法院前法官獲頒諾貝爾和平獎後 美宣布制裁法院
+
+美4州檢察長聯合提告AI巨頭 要求監督高風險AI模型
+
+標籤：聯合國、敘利亞、以色列
+
+
+---
+### 美4州檢察長聯合提告AI巨頭　要求監督高風險AI模型 - 國際
+
+*2026-12-17 09:45｜華視新聞網*
+
+美4州檢察長聯合提告AI巨頭 要求監督高風險AI模型
+
+包括美國肯塔基州、新墨西哥州、新罕布夏州以及羅德島州，四個州的州檢察長組成跨黨派聯盟，對美中AI巨頭發起訴訟。
+
+對象包括OpenAI、Anthropic、谷歌(Google)、Meta、美國太空探索科技公司(SpaceX)、中國的阿里巴巴以及深度求索(SpaceX)。跨黨派聯盟要求法院發布禁令，禁止這些公司在沒有經過獨立安全監督的情況下，開發或發布高風險的AI模型。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+義大利加入各國行列禁兒少使用社媒 全球狀況一覽
+
+Google支付10億美元和解 學校可控制AI搜尋功能
+
+美警方追捕遭竊曳引車 尋獲價值66億輝達晶片
+
+以軍稱誤擊敘利亞聯合國設施 4尼泊爾維和人員喪生
+
+德州新總檢察長曾寫七龍珠配樂！ 自豪「兒讚我超酷」
+
+義西西里青年不北漂 「留鄉津貼」月領1.7萬元
+
+美參議員追查輝達晶片是否流入中國 台灣等10國列入調查
+
+以軍砲彈擊中UN設施2死 敘利亞譴責公然違反國際法
+
+法國重推未滿15歲社群禁令 擬最快明年4月實施
+
+歐盟印度正式簽署FTA 20億人口自貿市場成形
+
+川習會談AI護欄與晶片合作 川普：願售中國非頂級晶片
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112795.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2b%2Fef%2F8e%2F23%2F2bef8e23fbcf130a3191a79a0a826416.webp&q=75"></div>
+
+101官方帳號頭貼風波未平 賈永婕再曝「明年工作」將有滿滿的董事長
+
+標籤：檢察長、提告、SPACEX
+
+
+---
 ### 金正恩視察新義州蔬菜工廠　連日考察地方經濟 - 國際
 
 *2026-12-16 21:45｜華視新聞網*
@@ -38,7 +262,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112740.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112727.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112727.jpg&q=75"></div>
 
 標籤：視察、北韓、金正恩
 
@@ -148,6 +372,8 @@
 
 ※飲酒過量，有害（礙）健康；酒後不開車，安全有保障。 《華視新聞網》提醒您，飲酒過量，有害（礙）健康，未滿十八歲禁止飲酒。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fjrlzw0PZ2UY%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610273094397.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff8%2Fc8%2F45%2F6a%2Ff8c8456a0a8d5d73994ea202720dc864.webp&q=75"></div>
@@ -178,7 +404,7 @@
 
 專家表示，千層蕉其實可以食用，但果肉比較少，吃起來口感也比較澀，因此大多還是以觀賞用途為主，但這回難得在屏東萬丹成功種出千層蕉，也讓這棵特殊的香蕉樹，成為屏東萬丹的稀奇景觀。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112727.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112727.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112726.jpg&q=75"></div>
 
@@ -236,7 +462,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611243104669.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112727.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112727.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112726.jpg&q=75"></div>
 
@@ -320,6 +546,28 @@
 
 
 ---
+### 台南平均年薪77萬增幅六都第一　高科技產業飆破156萬 - 綜合
+
+*2026-12-17 10:05｜華視新聞網*
+
+台南平均年薪77萬增幅六都第一 高科技產業飆破156萬
+
+根據南市府主計處統計，114年台南市本國籍全時受僱員工平均年薪77萬元，相較前年成長5.14%，高於全國平均增幅，增幅是六都第1，不過部分市民認為是科技業拉高整體薪資水準，基層勞工薪資成長不太有感。
+
+撒上抹茶粉，將濃厚茶韻揉入麵包裡，台南這間日式貝果店，過去曾有資料號稱作為網購冠軍，年銷量超過60座台北101大樓高度，而被封為美食天堂的古都府城，像是國華街這一帶，假日也總是湧入不少遊客，人潮帶動錢潮，似乎也反映在市民的薪資表現上。
+
+根據統計，台南114年平均年薪，年增幅成為六都第1，南市府主計處指出，台南市平均年薪，由111年68.3萬元，逐年升至114年77萬元，如果跟前年113年比較，增加3.7萬元、成長5.14%，高於全國平均增幅，年增幅成為六都第1。
+
+而在受僱員工人數占比前4大主要行業中，資訊電子工業平均年薪破156萬元，再來是金屬機電工業，批發業及民生工業，展現科技產業薪資優勢，不過市民有感嗎？對部分基層勞工而言，實際收入是否跟上經濟成長，或許才是最直觀的感受。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112801.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112796.jpg&q=75"></div>
+
+標籤：台南、年薪、平均、受僱員工
+
+
+---
 ### 東京鰻魚飯登台！　蒲燒.白燒「經典雙拼」搶市場 - 綜合
 
 *2026-12-16 19:40｜華視新聞網*
@@ -348,6 +596,32 @@
 
 
 ---
+### 101官方帳號頭貼風波未平　賈永婕再曝「明年工作」將有滿滿的董事長 - 娛樂
+
+*2026-12-17 09:38｜華視新聞網*
+
+101官方帳號頭貼風波未平 賈永婕再曝「明年工作」將有滿滿的董事長
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2b%2Fef%2F8e%2F23%2F2bef8e23fbcf130a3191a79a0a826416.webp&q=75" alt="圖/翻攝賈永婕臉書"></div><p align="center"><em>圖/翻攝賈永婕臉書</em></p>
+
+台北101董事長賈永婕昨天(16日)才因出現在商場官方LINE帳號的頭貼，引發特權風波，沒想到，晚間她又發文預告大家，將再度現身官方LINE，並透露了明年的創新提案，引發網上熱議。
+
+針對商場官方LINE帳號頭貼事件，賈永婕已出面解釋，是官方宣傳影片的內容，絕非外界所指的公器私用。她表示，上週日(12/13)在101主持完聖誕公益活動後，行銷團隊告知需要她協助拍攝12/18商場會員之夜的宣傳影片，因此她就配合完成工作，後續官方帳號的頭貼也更換回明星小熊的照片。
+
+怎料，相關風波尚未平息，賈永婕昨晚又再度發文透露，團隊針對2027年的計畫提出多個創新提案，包括「董事長一日店長」、「董事長演講」、「董事長打球」、「董事長逛大街」，「董事長粉絲經濟、「董事長跳舞」等等項目，讓她都忍不住驚呼「到底要我有多忙，董事長還要被罵...但是我很榮幸，謝謝你們這麼看得起我。我是要練後空翻還有走鋼索嗎？」
+
+賈永婕也預告，商場將會有新的Line訊息，且再度由她本人現身。文末她也分享了拍攝宣傳影片的幕後花絮，自嘲喊話「休蛋！我不是只是去拍個宣傳影片嗎？為什麼腳上就多了一雙動物豹紋的靴子？這個職業傷害到底是有多可怕？」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F69%2F39%2F7f%2Fc1%2F69397fc1acf6eea6c9d69f94730007d7.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612083109734.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff2%2F8f%2Ff6%2F48%2Ff28ff648fd77e16b651002d48ff4eadc.webp&q=75"></div>
+
+標籤：賈永婕、台北101、帳號、頭貼、新計畫
+
+
+---
 ### 國票證券啟動全台愛心列車　從北到南接力送暖實踐在地共好 - 產業
 
 *2026-12-16 16:56｜華視新聞網*
@@ -362,13 +636,13 @@
 
 國票證券總經理邱榮澄、經紀事業群資深副總楊光程和收到心願禮的同學代表們合照
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe7%2F22%2F6f%2F60%2Fe7226f60409c0918452a06d7adf7dc8e.webp&q=75" alt="國票證券總經理邱榮澄、經紀事業群資深副總楊光程和收到心願禮的同學代表們合照"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe7%2F22%2F6f%2F60%2Fe7226f60409c0918452a06d7adf7dc8e.webp&q=75" alt="國票證券總經理邱榮澄、經紀事業群資深副總楊光程和收到心願禮的同學代表們合照"></div>
 
 隨著總公司從台灣頭啟動的「愛心列車」，國票證券從北到南超過25家分公司也一一投入善舉，依據不同地區的需求，與合適的公益機構合作。各地分公司接洽機構涵蓋多元社福領域，包括台北衡山基金會、台北伯大尼之家、南崁的衛生福利部北區兒童之家、桃園的景仁殘障教養院、台南麻豆普門仁愛之家，以及台東柏林老人養護中心...等，依照機構實際需要捐贈生活用品及相關物資。從台灣北部、中部、南部的兒少關懷，遠到東台灣的長者照護，以各地分公司作為愛心節點，用深耕地方的形式投入公益，讓愛心列車沿著企業服務網絡，串聯在地資源，將關懷送至台灣各個地方，真正送到有需求的族群手中。
 
 各分公司接力參與響應，以深耕地方的形式從北到南投入公益活動送給真正需要的機構團體
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff4%2F97%2F1d%2F0f%2Ff4971d0fce249c8950ea71359bf92f1d.webp&q=75" alt="各分公司接力參與響應，以深耕地方的形式從北到南投入公益活動送給真正需要的機構團體"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff4%2F97%2F1d%2F0f%2Ff4971d0fce249c8950ea71359bf92f1d.webp&q=75" alt="各分公司接力參與響應，以深耕地方的形式從北到南投入公益活動送給真正需要的機構團體"></div>
 
 國票證券【年末送暖‧在地共好】公益活動不僅是物資的募集與捐贈，更發揮據點遍布全台的優勢，建立企業與在地公益機構之間的連結。各分公司長期服務地方客戶，對所在地區的需求具有一定的熟悉度，透過主動接觸社福機構、了解服務對象的實際狀況，讓資源能夠更精準地投入需求，也鼓勵第一線同仁走出日常金融服務場域，從參與公益的過程中認識地方、關懷在地各個角落，讓國票證券各地分公司不僅只是提供金融服務的據點，更成為國票證券連結在地關懷的重要力量，同時，也讓員工成為實際推動公益的重要社會參與者。
 
@@ -381,54 +655,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F75%2F17%2F9f%2F65%2F75179f65c600100b44b74e2e9f1a7216.webp&q=75"></div>
 
 標籤：公益、國票證券
-
-
----
-### 入冬「第一波冷氣團」來襲　週日溫度一路降 - 氣象
-
-*2026-12-16 19:16｜華視新聞網*
-
-入冬「第一波冷氣團」來襲 週日溫度一路降
-
-明(17)日東北季風稍增強，各地早晚仍偏涼，低溫約17至19度，白天氣溫跟今(16)日變化不大，北部及宜花高溫約22至25度，其他地區可來到27至29度，感受較舒適溫暖；環境水氣增多，各地降雨機率高，基隆北海岸、宜蘭地區有較廣泛短暫陣雨，中部以北及花東地區有局部短暫陣雨，外出務必攜帶雨具備用，若溫度與水氣條件配合，3500公尺以上高山有零星降雪機率，前往高山請留意道路結冰及路面溼滑情形。離島天氣，澎湖陰時多雲短暫陣雨，20至24度；金門陰短暫陣雨，16至20度；馬祖陰短暫陣雨，13至15度。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
-
-今雨緩天氣穩定 北台氣溫回升高溫上看30度
-
-北.宜甩雨濕涼 週末挑戰「首波冷氣團」探12度
-
-東北季風減弱 清晨各地仍涼 迎風面零星雨
-
-今中南部逾30度 北.東部晚起變天轉雨降溫
-
-未來一週天氣變化大！週末「強冷空氣」報到 氣象署曝最冷時段
-
-把握今短暫好天氣！ 明降雨增 週末斷崖式降溫濕冷
-
-鋒面襲+東北季風增強 北東濕涼沿海強陣風
-
-11縣市颳8級強風！ 明回暖雨緩 週末恐探12度
-
-今白天短暫回溫！晚起變天 明中北部.東部下雨
-
-東北季風續影響 今迎風面濕涼.沿海強陣風
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112710.jpg&q=75"></div>
-
-南議長之爭綠分裂？ 「妃系+挺憲議員」13人退假投票
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112709.jpg&q=75"></div>
-
-美防空大腦IBCS 駐韓美軍首度進行認證演習
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112708.jpg&q=75"></div>
-
-東京鰻魚飯登台！ 蒲燒.白燒「經典雙拼」搶市場
-
-標籤：天氣、氣象、華視生活氣象
 
 
 ---
@@ -508,7 +734,7 @@
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
@@ -578,13 +804,61 @@
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112747.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112747.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112746.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
+
+
+---
+### 入冬「第一波冷氣團」來襲　週日溫度一路降 - 氣象
+
+*2026-12-16 19:16｜華視新聞網*
+
+入冬「第一波冷氣團」來襲 週日溫度一路降
+
+明(17)日東北季風稍增強，各地早晚仍偏涼，低溫約17至19度，白天氣溫跟今(16)日變化不大，北部及宜花高溫約22至25度，其他地區可來到27至29度，感受較舒適溫暖；環境水氣增多，各地降雨機率高，基隆北海岸、宜蘭地區有較廣泛短暫陣雨，中部以北及花東地區有局部短暫陣雨，外出務必攜帶雨具備用，若溫度與水氣條件配合，3500公尺以上高山有零星降雪機率，前往高山請留意道路結冰及路面溼滑情形。離島天氣，澎湖陰時多雲短暫陣雨，20至24度；金門陰短暫陣雨，16至20度；馬祖陰短暫陣雨，13至15度。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
+
+今雨緩天氣穩定 北台氣溫回升高溫上看30度
+
+北.宜甩雨濕涼 週末挑戰「首波冷氣團」探12度
+
+東北季風減弱 清晨各地仍涼 迎風面零星雨
+
+今中南部逾30度 北.東部晚起變天轉雨降溫
+
+未來一週天氣變化大！週末「強冷空氣」報到 氣象署曝最冷時段
+
+把握今短暫好天氣！ 明降雨增 週末斷崖式降溫濕冷
+
+鋒面襲+東北季風增強 北東濕涼沿海強陣風
+
+11縣市颳8級強風！ 明回暖雨緩 週末恐探12度
+
+今白天短暫回溫！晚起變天 明中北部.東部下雨
+
+東北季風續影響 今迎風面濕涼.沿海強陣風
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112710.jpg&q=75"></div>
+
+南議長之爭綠分裂？ 「妃系+挺憲議員」13人退假投票
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112709.jpg&q=75"></div>
+
+美防空大腦IBCS 駐韓美軍首度進行認證演習
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112708.jpg&q=75"></div>
+
+東京鰻魚飯登台！ 蒲燒.白燒「經典雙拼」搶市場
+
+標籤：天氣、氣象、華視生活氣象
 
 
 ---
@@ -624,7 +898,7 @@
 
 北市松信議員初選白熱化！ 藍雙姝市場碰頭冷冰冰
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 

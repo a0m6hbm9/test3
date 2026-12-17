@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-17T09:02:00+00:00</updated>
+  <updated>2026-12-17T09:55:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -75,6 +75,24 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1272657"/>
     <published>2026-12-14T14:36:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1273713</id>
+    <title>德科斯獲任命為歐洲央行下任行長</title>
+    <updated>2026-12-17T09:55:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fac84ed2bb621c5f438529f80ba9b9671.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 歐洲理事會宣布，任命現任國際清算銀行總經理、前西班牙央行行長德科斯，為歐洲央行下一任行長。
+</p>
+<p>現年 55歲的德科斯將於明年 (2027年) 2月初，接替現任行長拉加德，任期 8年，不得連任，並將於 3月主持首次貨幣政策會議。德科斯曾於 2018至 2024年擔任西班牙央行行長，去年 7月起出任國際清算銀行總經理。
+</p>
+<p>歐洲理事會同時任命法國經濟學家布納，以及德國經濟學家布倫納邁爾，出任歐洲央行執行委員會成員。布倫納邁爾將於明年 5月底接任首席經濟學家。 (歐婉姍  梁舒婷)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1273713"/>
+    <published>2026-12-17T09:55:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1273704</id>
@@ -1049,23 +1067,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1273509"/>
     <published>2026-12-16T18:07:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1273512</id>
-    <title>8社團推2活動講好紅色故事</title>
-    <updated>2026-12-16T19:02:09.421731+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd10cf8e3af70b1716596693e3cfa86a2.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8b2f4bf7cb14f91d537efb3c61bec638.jpg&q=75"/>
-</p>
-<p>(澳門電台消息)  8個社團合辦教學設計獎勵計劃和中學生徵文比賽，希望透過“教材入校+教師專訓”方式，協助教師講好紅色故事，引導青年牢記革命歷史、厚植家國情懷。
-</p>
-<p>活動籌委會主席何敬麟表示，教學設計獎勵計劃鼓勵歷史科教師深挖東江縱隊歷史，將紅色史料融入日常課堂；至於配套的歷史教師專項培訓，4間中學 10月已完成先導培訓，今次會擴展開放全澳中學參加，計劃明年(2027年) 1月開展線下集體培訓。籌委會希望透過活動搭建教研交流平台，探索適合澳門校園、貼近澳門學生的紅色教育模式，讓學生了解國家發展歷程，堅定愛國愛澳信念，積植融入家發展大局。(陳依琳  黃翠婷)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1273512"/>
-    <published>2026-12-16T18:06:00+00:00</published>
   </entry>
 </feed>

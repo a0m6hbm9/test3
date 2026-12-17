@@ -194,28 +194,6 @@ Menurut kenyataan itu, di bawah kepimpinan Hamid, PETROS berkembang menjadi anta
 
 
 ---
-### JPJ bantu pelajar baiki motosikal dalam perjalanan menduduki ujian
-
-*2026-12-16 01:57｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-18-1.png&q=75"></div>
-
-KUCHING, 16 Dis: Seorang pelajar kolej yang berdepan masalah kerosakan rantai motosikal ketika dalam perjalanan untuk menduduki ujian, semalam, dibantu anggota Jabatan Pengangkutan Jalan (JPJ) Kuching.
-
-JPJ Sarawak dalam kenyataan memaklumkan, bantuan itu diberikan anggota Unit Operasi JPJ Kuching ketika menjalankan rondaan penguatkuasaan harian di sekitar bandar raya ini.
-
-Menurut kenyataan itu, sebaik tiba di lokasi, anggota bertugas segera mengawal aliran trafik bagi memastikan keselamatan pengguna jalan raya.
-
-“Dalam masa sama, anggota lain membantu membaiki rantai motosikal berkenaan bagi membolehkan pelajar itu meneruskan perjalanan dengan selamat.
-
-“JPJ Sarawak turut mendoakan agar segala urusan pelajar berkenaan dipermudahkan dan memperoleh keputusan cemerlang dalam ujian yang didudukinya,” menurut kenyataan itu.
-
-Sementara itu, JPJ Sarawak menasihatkan penunggang motosikal supaya memastikan kenderaan masing-masing berada dalam keadaan baik dan selamat sebelum memulakan perjalanan.
-
-Pemeriksaan berkala terhadap komponen motosikal termasuk rantai, tayar, brek dan lampu penting bagi mengelakkan kerosakan, sekali gus mengurangkan risiko kemalangan jalan raya. – TVS
-
-
----
 ### Sembilu 2.0 Live In Concert himpunkan semula Awie, Ziana Zain dan Erra Fazira
 
 *2026-12-16 09:57｜Ali Toupan Rajalee*
@@ -245,6 +223,26 @@ Ziana pula berharap kehangatan sambutan terhadap Sembilu 2.0 mampu menyamai edis
 “Penerimaan peminat untuk 1.0 itu sangat memberangsangkan. Jadi, kita harap the same vibe juga yang datang, the same sokongan yang datang sebab ini merupakan yang terakhir 2.0 Sembilu, akan datang kita tak tahu lagi,” katanya.
 
 Konsert anjuran TJTM Entertainment yang sebelum ini dijadualkan berlangsung di Stadium Merdeka kini beralih lokasi ke Unifi Arena, Bukit Jalil, Kuala Lumpur, pada jam 8.30 malam. -TVS
+
+
+---
+### Sultan Brunei sampaikan perutusan tahniah kepada Abang Johari
+
+*2026-12-16 13:39｜Muqri Aziz*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-16T185647.189.png&q=75"></div>
+
+KUCHING, 16 Dis: Sultan dan Yang Di-Pertuan Negara Brunei Darussalam, Sultan Hassanal Bolkiah berkenan menyampaikan perutusan tahniah kepada Datuk Patinggi Tan Sri Abang Johari Tun Openg berikutan pelantikan semula beliau sebagai Premier Sarawak.
+
+Menurut laporan akhbar rasmi Kerajaan Brunei Darussalam, Pelita Brunei, perutusan tahniah itu dihantar pada Isnin lalu.
+
+Abang Johari mengangkat sumpah sebagai Premier Sarawak bagi penggal kedua pada 13 Disember lalu selepas Gabungan Parti Sarawak (GPS) memperoleh mandat baharu pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13.
+
+Beliau mengangkat sumpah di hadapan Yang di-Pertua Negeri Sarawak, Tun Pehin Sri Dr Wan Junaidi Tuanku Jaafar dalam Istiadat Pengurniaan Surat Pelantikan dan Angkat Sumpah Jawatan yang berlangsung di Dewan Istiadat Astana Negeri Sarawak.
+
+Pada PRU DUN Sarawak Ke-13, GPS memperoleh majoriti dua pertiga apabila memenangi 77 daripada keseluruhan 82 kerusi DUN, sekali gus membolehkan gabungan itu meneruskan pentadbiran negeri bagi penggal baharu.
+
+Abang Johari mula menerajui kerajaan negeri pada 13 Januari 2017 selepas mengambil alih kepimpinan daripada Allahyarham Pehin Sri Adenan Satem. – TVS
 
 
 ---

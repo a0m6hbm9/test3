@@ -1,3 +1,47 @@
+### 韩财政部绿皮书：出口翻番 消费趋缓
+
+*2026-12-17 10:55｜李政芸*
+
+韩联社世宗12月17日电 韩国财政经济部17日发布《最新经济动向》（绿皮书）12月刊指出，得益于出口大幅增长和投资持续增加，韩国经济保持稳健增长势头，但此前温和回暖的消费有所放缓。韩国政府连续两个月维持经济稳健增长的判断，对消费形势的评估则趋于谨慎。
+
+数据显示，韩国11月出口额同比增长100.2%，其中半导体和计算机出口分别大增265%和410%，化妆品和船舶出口各增53%和35%。三季度设备投资环比增长4.6%，同比增长10%。
+
+相比之下，内需表现明显承压。三季度民间消费环比下降0.2%。10月零售额环比下降4.2%，创2020年7月(-4.6%）以来最大降幅。进入11月，国内刷卡消费额同比增幅由上月的5.9%大幅收窄至0.7%，消费者信心指数也由105.4降至103.1。不过，访韩中国游客人数同比增长30.6%，成为拉动内需的积极因素。
+
+财政经济部指出，中东战事带来的不确定性持续，在高油价推升物价、利率上行及弱势群体就业困难等多重因素叠加下，民生负担恐进一步加重。数据显示，11月居民消费价格同比上涨2.7%，青年就业率已连续31个月下滑，降至2020年以来同期最低水平。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F06%2FPYH2026120603960001300_P4.jpg&q=75" alt="资料图片：街头水果商贩 韩联社"></div><p align="center"><em>资料图片：街头水果商贩 韩联社</em></p>
+
+lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217002500038_P1.jpg&q=75" alt="朝鲜向西部海域发射近程弹道导弹"></div><p align="center"><em>朝鲜向西部海域发射近程弹道导弹</em></p>
+
+
+---
+### 韩宪院开法官评议会讨论最高院长弹劾案
+
+*2026-12-17 10:30｜尹洪京*
+
+韩联社首尔12月17日电 韩国宪法裁判所（宪法法院）17日举行全体法官评议会，着手讨论大法院（最高法院）院长曹喜大弹劾案的争论焦点。
+
+据法律界消息，会议当天上午10时召开，包括宪院院长金尚焕在内的9名宪法法官与会。评议会是宪法法官就案件实体问题的法律依据和争议焦点交换意见的闭门会议。鉴于此次评议会在宪院受理曹喜大弹劾案后首次召开，预计将就案件审理方向展开深入讨论。
+
+此外，大法院当天上午召开由代理院长千大烨主持的例行法官会议。预计会议将审议六项议案，还可能讨论曹喜大被停职的后续应对方案，包括在代理院长体制下如何处理合议庭宣判等司法部门重要工作。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121604520001300_P4.jpg&q=75" alt="资料图片：宪法法院 韩联社"></div><p align="center"><em>资料图片：宪法法院 韩联社</em></p>
+
+韩最高院院长弹劾案首次庭前会议定于29日
+
+韩最高院长弹劾案审理下周启动 一线法官会否表态引关注
+
+韩宪院召开法官会议讨论最高法院长弹劾案审理
+
+详讯：韩国国会通过最高院院长曹喜大弹劾案
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217002500038_P1.jpg&q=75" alt="朝鲜向西部海域发射近程弹道导弹"></div><p align="center"><em>朝鲜向西部海域发射近程弹道导弹</em></p>
+
+
+---
 ### 李在明飞抵利马开启对秘鲁正式访问
 
 *2026-12-17 09:38｜尹洪京*
@@ -414,42 +458,6 @@ BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们
 
 
 ---
-### 韩政府计划到2040年淘汰燃煤发电 最多保留9台机组
-
-*2026-12-16 15:35｜张黎莉*
-
-韩联社首尔12月16日电 韩国政府正在研讨到2040年全面关闭燃煤电厂，但将仁川灵兴火电站5、6号机组等最多9台机组指定为安全保障能源，继续保留运行的方案。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216002100881_06_i_P4.jpg&q=75" alt="资料图片：仁川西区的西仁川综合火电站 韩联社"></div>
-
-资料图片：仁川西区的西仁川综合火电站 韩联社
-
-韩国政府16日在首尔麻浦区韩国中部发电公司首尔发电总部举行“煤电退出支援临时委员会会议”，并公布“煤电退出及支援路线图”。根据路线图，政府研讨上述方案。对于2033至2037年设计寿命期满的燃煤机组，政府计划将其中4至6台改建为液化天然气（LNG）发电机组，以满足半导体产业等领域不断增长的电力需求。其中至少4台将坐落于日后兴建半导体集群的首都圈和全罗道地区。
-
-路线图还提出，将采取措施为因燃煤机组关停而可能受到经济冲击的地区培育新的增长动力。政府将优先考虑发展能够利用既有发电站基础设施的能源产业作为替代产业，同时结合当地实际条件和居民接受程度，考虑引进其他产业。对于因煤电机组关停而面临失业风险的劳动者，政府将优先支持其在能源产业内部转岗就业。目前，燃煤电站从业人员约有1.5万人，关停机组并改建为LNG发电机组后，所需人员仅为该规模的38%，因此政府将在最大限度内为这些人员提供支持和保障。
-
-此外，对于配合“脱煤”政策推进的五家国有发电企业整合工作，政府计划于明年上半年确定整合后新公司的总部选址。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216002100881_04_i_P4.jpg&q=75" alt="资料图片：2025年12月31日停运的忠清南道泰安火电站1号机组（最靠右） 韩联社/韩国西部发电供图（图片严禁转载复制）"></div>
-
-资料图片：2025年12月31日停运的忠清南道泰安火电站1号机组（最靠右） 韩联社/韩国西部发电供图（图片严禁转载复制）
-
-zhanglili456@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217002500038_P1.jpg&q=75" alt="朝鲜向西部海域发射近程弹道导弹"></div><p align="center"><em>朝鲜向西部海域发射近程弹道导弹</em></p>
-
-
----
-### 股市收盘:KOSDAQ▼8.00
-
-*2026-12-16 15:33｜中文新闻组*
-
-KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217002500038_P1.jpg&q=75" alt="朝鲜向西部海域发射近程弹道导弹"></div><p align="center"><em>朝鲜向西部海域发射近程弹道导弹</em></p>
-
-
----
 ### 详讯：李在明将赴海湖庄园会晤特朗普
 
 *2026-12-16 14:54｜李政芸*
@@ -473,8 +481,6 @@ KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 经贸方面，除涵盖美国军舰和民用船舶的造船合作外，对美投资等经贸磋商及阿拉斯加液化天然气（LNG）项目投资等事宜是否会提上议程也备受关注。针对美方要求韩方追加支付76亿美元对美投资款，以及外界关于此事可能与关税税率挂钩的猜测，该官员表示，相关专家正在研判数据并筹备必要的应对举措，关税磋商仍在现有15%的税率框架内进行。（完）
 
 lizhengyun@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701810088100_P2.jpg&q=75" alt="金正恩视察军工企业"></div><p align="center"><em>金正恩视察军工企业</em></p>
 
 
 ---
@@ -518,7 +524,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701810088100_P2.jpg&q=75" alt="金正恩视察军工企业"></div><p align="center"><em>金正恩视察军工企业</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121702840088100_P2.jpg&q=75" alt="捷尼赛思G80混动版上市"></div><p align="center"><em>捷尼赛思G80混动版上市</em></p>
 
 
 ---
@@ -543,8 +549,6 @@ lizhengyun@yna.co.kr
 *2026-12-16 09:47｜边龙珠*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701810088100_P2.jpg&q=75" alt="金正恩视察军工企业"></div><p align="center"><em>金正恩视察军工企业</em></p>
 
 快讯：李在明19日将在迈阿密与特朗普举行会谈
 
@@ -596,7 +600,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701810088100_P2.jpg&q=75" alt="金正恩视察军工企业"></div><p align="center"><em>金正恩视察军工企业</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121702840088100_P2.jpg&q=75" alt="捷尼赛思G80混动版上市"></div><p align="center"><em>捷尼赛思G80混动版上市</em></p>
 
 
 ---
@@ -620,6 +624,8 @@ lizhengyun@yna.co.kr
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121702840088100_P2.jpg&q=75" alt="捷尼赛思G80混动版上市"></div><p align="center"><em>捷尼赛思G80混动版上市</em></p>
+
 
 ---
 ### 李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
@@ -635,8 +641,6 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121500630001300_P4.jpg&q=75" alt="资料图片：李在明（中） 韩联社"></div><p align="center"><em>资料图片：李在明（中） 韩联社</em></p>
 
 zhanglili456@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701810088100_P2.jpg&q=75" alt="金正恩视察军工企业"></div><p align="center"><em>金正恩视察军工企业</em></p>
 
 李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
 
@@ -664,8 +668,6 @@ zhanglili456@yna.co.kr
 
 韩国安高官魏圣洛：将力推韩美安全磋商获进展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701810088100_P2.jpg&q=75" alt="金正恩视察军工企业"></div><p align="center"><em>金正恩视察军工企业</em></p>
-
 韩联参议长人选：韩美移交战权条件已很成熟
 
 
@@ -685,6 +687,8 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121502190088100_P4.jpg&q=75" alt="当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121702840088100_P2.jpg&q=75" alt="捷尼赛思G80混动版上市"></div><p align="center"><em>捷尼赛思G80混动版上市</em></p>
 
 
 ---
@@ -707,6 +711,8 @@ zhanglili456@yna.co.kr
 韩文体部长官人选：将了解旅游业界对华业务需求
 
 韩文体部长官人选：“韩流”有望进一步拓展中国市场
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121702840088100_P2.jpg&q=75" alt="捷尼赛思G80混动版上市"></div><p align="center"><em>捷尼赛思G80混动版上市</em></p>
 
 
 ---
@@ -754,6 +760,8 @@ zhanglili456@yna.co.kr
 
 韩美国防部门当地时间7日至8日在华盛顿举行核咨商小组第七次会议，重申实现朝鲜无核化是韩美坚定不移的共同目标。 朝鲜劳动党中央委员会总务部长金与正10日发表谈话 ，对该会议结果表示抗议，并主张朝鲜的拥核地位绝对不可侵犯。 朝鲜外务省11日发表声明 ，谴责韩美重申朝鲜无核化目标。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121702840088100_P2.jpg&q=75" alt="捷尼赛思G80混动版上市"></div><p align="center"><em>捷尼赛思G80混动版上市</em></p>
+
 
 ---
 ### 金正恩就地震灾害向习近平致慰问电
@@ -772,31 +780,7 @@ zhanglili456@yna.co.kr
 
 金正恩向中国和尼泊尔领导人就山洪灾害致慰问电
 
-
----
-### 朝外务省谴责韩美核咨商小组会议重申无核化目标
-
-*2026-12-11 09:50｜朴慧润*
-
-韩联社首尔12月11日电 据朝中社11日报道，朝鲜外务省当天发表声明，抗议韩美核咨商小组（NCG）第七次会议重申“以朝鲜无核化为共同目标”，并谴责称谋求朝鲜无核化属于违宪之举，朝鲜将坚决应对敌国的违宪行为。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F30%2FPYH2026113005560004200_P4.jpg&q=75" alt="资料图片：据朝中社11月30日报道，朝鲜国务委员会委员长金正恩前一天对导弹总局旗下武器体系学院进行了现场指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
-
-资料图片：据朝中社11月30日报道，朝鲜国务委员会委员长金正恩前一天对导弹总局旗下武器体系学院进行了现场指导。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
-
-声明称，此次会议公然侵犯朝鲜宪法地位，美韩在言辞和行动上都明显暴露出与朝鲜进行核对抗的企图，构成严重挑衅，朝鲜就此予以最强烈谴责。要求朝鲜弃核，就是强迫朝鲜放弃主权、国家和宪法的最严重挑衅，也是绝不可容忍的敌对行为。
-
-声明强调，对朝鲜拥核国地位发起挑衅的任何敌对行为，都可触发朝鲜启动核威慑政策。对于敌对国的任何违宪行为，朝鲜将依据宪法和国家核武力政策法令的相关条款，采取最为强硬的应对措施。
-
-这是朝鲜连续两天就韩美核咨商小组会议结果表示抗议。 劳动党中央委员会总务部长金与正前晚发表谈话 称，朝鲜拥核国地位绝不可侵犯。韩美国防部门当地时间7日至8日在华盛顿举行核咨商小组第七次会议，重申实现朝鲜无核化是韩美坚定不移的共同目标。
-
-另外，朝鲜于9日和10日连续两天发射短程弹道导弹。朝媒通常在射弹次日会报道相关消息，但截至当天上午6时30分，朝媒未发布相关消息。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F05%2F27%2FPYH2026052701740088100_P4.jpg&q=75" alt="据朝中社5月27日报道，朝鲜导弹总局和国防科学院前一日进行了轻型多用途导弹发射系统和多管战术巡航导弹武器系统试验，国务委员会委员长金正恩到场观摩。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）"></div>
-
-据朝中社5月27日报道，朝鲜导弹总局和国防科学院前一日进行了轻型多用途导弹发射系统和多管战术巡航导弹武器系统试验，国务委员会委员长金正恩到场观摩。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701810088100_P2.jpg&q=75" alt="金正恩视察军工企业"></div><p align="center"><em>金正恩视察军工企业</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121702840088100_P2.jpg&q=75" alt="捷尼赛思G80混动版上市"></div><p align="center"><em>捷尼赛思G80混动版上市</em></p>
 
 
 ---
@@ -818,7 +802,15 @@ zhanglili456@yna.co.kr
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701810088100_P2.jpg&q=75" alt="金正恩视察军工企业"></div><p align="center"><em>金正恩视察军工企业</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121702840088100_P2.jpg&q=75" alt="捷尼赛思G80混动版上市"></div><p align="center"><em>捷尼赛思G80混动版上市</em></p>
+
+
+---
+### 股市收盘:KOSDAQ▼8.00
+
+*2026-12-16 15:33｜中文新闻组*
+
+KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 
 
 ---
@@ -836,6 +828,8 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 韩元对美元汇率报1350.0，较前一交易日下跌5.6韩元。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121702840088100_P2.jpg&q=75" alt="捷尼赛思G80混动版上市"></div><p align="center"><em>捷尼赛思G80混动版上市</em></p>
+
 15：30外汇汇率:1美元=1350.0韩元
 
 
@@ -845,6 +839,8 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 *2026-12-16 09:01｜中文新闻组*
 
 KOSPI开盘报4883.31点，较前一交易日下跌126.73点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121702840088100_P2.jpg&q=75" alt="捷尼赛思G80混动版上市"></div><p align="center"><em>捷尼赛思G80混动版上市</em></p>
 
 
 ---
@@ -870,8 +866,6 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
 详讯：韩8月同比新增就业18.4万人 失业率2%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701810088100_P2.jpg&q=75" alt="金正恩视察军工企业"></div><p align="center"><em>金正恩视察军工企业</em></p>
-
 
 ---
 ### 股市收盘:KOSDAQ▲6.35
@@ -888,6 +882,8 @@ KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
 
 KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121702840088100_P2.jpg&q=75" alt="捷尼赛思G80混动版上市"></div><p align="center"><em>捷尼赛思G80混动版上市</em></p>
+
 
 ---
 ### 15：30外汇汇率:1美元=1344.4韩元
@@ -895,6 +891,8 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 *2026-12-15 15:30｜中文新闻组*
 
 韩元对美元汇率报1344.4，较前一交易日下跌22.1韩元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121702840088100_P2.jpg&q=75" alt="捷尼赛思G80混动版上市"></div><p align="center"><em>捷尼赛思G80混动版上市</em></p>
 
 15：30外汇汇率:1美元=1344.4韩元
 
@@ -937,6 +935,8 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 韩10月外储4432亿美元 时隔两个月增加
 
 韩11月外储4492.6亿美元 创近4年7个月新高
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121702840088100_P2.jpg&q=75" alt="捷尼赛思G80混动版上市"></div><p align="center"><em>捷尼赛思G80混动版上市</em></p>
 
 
 ---
