@@ -2476,7 +2476,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 在华越南侨胞愿贡献智慧、汇聚资源助力国家发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F01%2F11-7-41-6.jpg&q=75" alt="越中鲜果供应链对接论坛为双方企业创造洽谈平台"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/01/11-7-41-6.jpg?w=800&ssl=1&quality=75" alt="越中鲜果供应链对接论坛为双方企业创造洽谈平台"></div>
 
 越中鲜果供应链对接论坛为双方企业创造洽谈平台
 

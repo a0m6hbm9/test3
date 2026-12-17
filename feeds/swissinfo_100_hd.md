@@ -1,8 +1,78 @@
+### 定义2026年的10大事件　从中东战火到AI失控疑虑
+
+*2026-12-17 06:20｜更新：2026-12-17 06:40｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92557069.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社巴黎17日电） 2026年将落幕，从中东战火、热浪与野火肆虐，到人工智慧（AI）狂潮席卷全球，以下是定义这一年的10大事件，美军突袭逮捕委内瑞拉总统马杜洛、川普在期中选举惨败均名列其中。
+
+2026年才开始3天，美军就突袭委内瑞拉首都卡拉卡斯（Caracas），逮捕委内瑞拉总统马杜洛（Nicolas Maduro），并将他与妻子押往纽约，面临贩毒和恐怖主义罪名指控。
+
+尽管外界质疑这次行动的合法性，美国总统川普（Donald Trump）仍盛赞此举证明「美国在西半球的主导地位将永远不会再受到质疑」。
+
+中东局势从年初开始就相当动荡，伊朗镇压反政府示威者，美国也在当地大举集结军力；几周后，美国与以色列联手发动攻击，击毙伊朗最高领袖哈米尼（Ali Khamenei），引爆的战火随即延烧整个中东、甚至更远的地区。
+
+伊朗随即祭出反制，封锁波斯湾能源输出的主要航道荷莫兹海峡（Strait of Hormuz），不仅推升油价，也令全球生活成本危机雪上加霜。
+
+随着2026年进入尾声，以色列迎来新总理；艾森科特（Gadi Eisenkot）在这场被视为对战争任期进行公投的关键大选中，击败长期执政的尼坦雅胡（Benjamin Netanyahu）。
+
+4名美国国家航空暨太空总署（NASA）太空人4月从佛州甘乃迪太空中心（Kennedy Space Center）升空，执行半个多世纪以来首度载人绕月飞行任务。
+
+这趟「阿提米丝2号」（Artemis II）任务将太空人送往人类史上从未抵达过的深空，带回大量天体观测资料和令人惊艳的影像，开启太空探索的新篇章。
+
+刚果民主共和国（Democratic Republic of Congo）5月宣布爆发新一波致命的伊波拉出血热疫情，疫情扩散至8个省分，多数位于民主刚果偏远的东部和东北部，边境另一侧的乌干达、肯亚和奈及利亚也相继出现通报病例。
+
+这波疫情是由伊波拉病毒中的邦迪布焦（Bundibugyo）病毒株引起，针对这种病毒株的疫苗已在11月底展开临床试验。截至12月，累计病例数已超过1.3万例、超过6400人死亡，是民主刚果史上最严重的伊波拉疫情。
+
+本届男子世界杯足球赛由美国、墨西哥和加拿大合办，参赛队伍首度扩大到48队。
+
+6、7月间长达5周的赛事经常在酷热天候下进行，民主刚果、维德角等队伍踢出令人赞叹的佳绩；不过也有一些新制度引发争议，例如常遭球迷嘘声以对的「补水暂停」（hydration breaks）。
+
+西班牙在开赛初期历经小波折后一路过关斩将，途中轻取夺冠热门的法国挺进决赛；阿根廷则在4强赛淘汰英格兰。
+
+决赛中，西班牙靠着托瑞斯（Ferran Torres）在延长赛踢进一球，捧回队史第2座世界杯冠军；但这场决赛赛后陷入混乱，失望的阿根廷球员与对手发生推挤冲突，让赛事蒙上阴影。
+
+气候变迁导致酷热高温与严重干旱，欧洲夏季接连出现破纪录的致命热浪，全欧各地通报数万起与高温相关的超额死亡案例。
+
+保险业巨头安联（Allianz）估计，光是德国，热浪造成的经济损失就约250亿欧元（约新台币8853亿元）。
+
+毁灭性野火肆虐法国与西班牙大片地区；亚洲方面，印尼野火延烧数月，烧毁350万公顷林地，有毒烟霾甚至飘散至马来西亚与新加坡，引发外交不满。
+
+8月26日，尼泊尔与中国边境一座高山冰川崩塌，引发夹带冰块、岩石与土石的海啸般洪流，在两国造成超过4070人死亡。
+
+数百名救难人员费时数周在泥泞与瓦砾中搜寻生还者，但仅少数失踪者获救。尼泊尔政府估计，灾后重建费用将高达47.8亿美元（约新台币1584亿元）。
+
+人工智慧革命在2026年加速推进，外界也愈来愈担心AI对人类未来的影响。
+
+一连串事件加深外界疑虑，包括OpenAI的自主系统多次突破限制，第一起是7月入侵广泛用于分享AI模型的平台Hugging Face。
+
+AI产业11月再受重创，晶片巨擘辉达（Nvidia）执行长黄仁勋承认婚外情，外媒报导对象是疑似中国间谍的黄乐（Alice Huang），导致辉达股价犹如坐云霄飞车；黄仁勋一度辞职，后来在川普要求下回锅。
+
+获选「时代杂志」（Time）年度风云人物的Anthropic执行长阿莫戴（Dario Amodei）表示，包括中国在内，全世界应致力于在AI发展上达成「真正全球性、可验证的暂停」。
+
+继亚洲近年出现类似运动后，以年轻人为主的抗议浪潮也撼动欧洲多国政府。年轻人要求改善教育，诉求也扩大到就业机会和生活成本上涨等更广泛的问题。
+
+法国10月爆发全国性大规模示威，随后演变成多年来最严重的暴动，数千人被捕、数百家商店遭洗劫，公共建筑也遭纵火。
+
+德国和义大利也出现规模较小的动乱；塞尔维亚长期的学运则最终推翻民族主义政府。
+
+受到川普发动中东战争推升通膨的冲击，美国选民在11月的期中选举中重挫川普所属的共和党。
+
+民主党拿下国会控制权，让川普在剩余任期沦为「跛脚鸭」。
+
+匈牙利总理奥班（Viktor Orban）4月在选举中惨败，结束这位亲俄领袖长达16年的执政；他在塞尔维亚的亲密盟友武契奇（Aleksandar Vucic）也在掌权14年后下台。
+
+巴西左派总统鲁拉（Luiz Inacio Lula da Silva）上演戏剧性逆转，击败川普盟友佛拉维欧．波索纳洛（Flavio Bolsonaro）成功连任，佛拉维欧．波索纳洛随即逃往美国。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
 ### AI冲击下　哪些工作首当其冲
 
 *2026-12-16 19:20｜更新：2026-12-16 19:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92555905.jpg%3Fver%3D5b851fef&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92555905.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎16日电） 尽管目前看来少有工作会立即面临完全消失的风险，但从法务助理、后勤人员到网页开发人员，人工智慧（AI）革命颠覆各行各业的情况益发明显。
 
@@ -62,7 +132,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 *2026-12-16 19:05｜更新：2026-12-16 19:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92555919.jpg%3Fver%3D691c1f58&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92555919.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴基斯坦奎达市16日电） 巴基斯坦军方表示，在巴国西南部瓜达尔（Gwadar）地区与分离主义武装分子驳火，造成平民10人及1名士兵丧生。
 
@@ -106,7 +176,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 尼泊尔：8月洪灾导致4627人死亡或失踪
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92554398.jpg%3Fver%3Dbfa0e6d1&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92554398.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社加德满都16日电） 尼泊尔国家灾害管理当局今天表示，8月发生的严重洪灾造成4627人死亡或失踪，修正这起被列为尼泊尔最严重自然灾害之一的伤亡数字。
 
@@ -126,7 +196,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 *2026-12-16 14:05｜更新：2026-12-16 14:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92554033.jpg%3Fver%3D0887e22f&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92554033.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社台北16日电） 台日双边经贸合作取得新进展，台湾日本关系协会会长谢长廷与日本台湾交流协会会长隅修三，今天下午在东京签署台日经济架构协议（EFA），确立经济韧性与创新、数位贸易等5大优先合作领域，双方同意加强半导体、AI等领域合作。
 
@@ -150,7 +220,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 *2026-12-16 13:20｜更新：2026-12-16 13:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92553476.jpg%3Fver%3D32482c5f&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92553476.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨16日电） 澳洲超市巨头伍尔沃斯今天表示，一起大规模网路攻击使数以百万计顾客的个人资料暴露于风险中，公司因此将暂停线上服务至明年。
 
@@ -176,7 +246,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 北韩朝黄海试射不明飞行物 南韩证实为短程弹道飞弹
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92552974.jpg%3Fver%3D75b2618e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92552974.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔16日电） 南韩军方今天表示，北韩今天朝西部外海发射数枚短程弹道飞弹，这是平壤当局连续第2周进行飞弹试射。
 
@@ -198,7 +268,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 *2026-12-16 12:20｜更新：2026-12-16 12:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92552537.jpg%3Fver%3D8b84b7d7&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92552537.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社马尼拉16日电） 菲律宾副总统萨拉．杜特蒂（Sara Duterte）弹劾案今天在参议院进行审理，控辩双方律师将于明天提出结辩，随后将由参议员就弹劾案进行投票，决定她的政治前途。
 
@@ -218,7 +288,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 *2026-12-16 11:20｜更新：2026-12-16 11:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92552056.jpg%3Fver%3D9c674d8f&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92552056.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社戈麦16日电） 美国特使魏科夫与库许纳今天抵达作为俄罗斯盟友的白俄罗斯，监督由美国斡旋的俄乌换俘行动。这是俄乌战争持续近5年来规模最大的一次战俘交换，预计将有3400多名军人获释返国。
 
@@ -240,7 +310,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 南韩军方：北韩朝黄海方向 至少发射一枚不明飞行物
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92551314.jpg%3Fver%3Dccdd678b&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92551314.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔16日电） 南韩军方表示，北韩今天朝黄海方向发射至少1枚不明飞行物。北韩前一日才宣布加强自身核武态势的计画。
 
@@ -262,7 +332,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 尽管经济预测显示，瑞士经济有望在2027年实现稳健增长，瑞士企业在招聘方面仍持谨慎态度。虽然三分之二的企业都表示难以找到合格人才，但整体就业前景预期仍处于近年来的较低水平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F0d04d631011c3819d6c01f7c37e644c0a64d98d7-92507498.jpg%3Fver%3D3ee0fed5&q=75" alt="尽管三分之二的瑞士企业表示难以招聘到合格人才，但求职者的就业前景预期仍处于近年来的低位。"></div><p align="center"><em>尽管三分之二的瑞士企业表示难以招聘到合格人才，但求职者的就业前景预期仍处于近年来的低位。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/0d04d631011c3819d6c01f7c37e644c0a64d98d7-92507498.jpg?w=1200&ssl=1&quality=75" alt="尽管三分之二的瑞士企业表示难以招聘到合格人才，但求职者的就业前景预期仍处于近年来的低位。"></div><p align="center"><em>尽管三分之二的瑞士企业表示难以招聘到合格人才，但求职者的就业前景预期仍处于近年来的低位。</em></p>
 
 尽管三分之二的瑞士企业表示难以招聘到合格人才，但求职者的就业前景预期仍处于近年来的低位。 Keystone-SDA
 
@@ -286,7 +356,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 在正式发布和新闻引用时，万宝盛华通常会使用经季节性调整后的数据。这是为了剔除天气变化、传统生产周期或公共假期等季节性因素对招聘的短期干扰，从而更真实地反映长期用工趋势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F11%2F3e9b277f595c50889be8f676902f851009b77e9b-92447231.jpg%3Fver%3Dcd1afcce&q=75" alt="就业晴雨表显示，人们越来越担心失去工作。"></div><p align="center"><em>就业晴雨表显示，人们越来越担心失去工作。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/11/3e9b277f595c50889be8f676902f851009b77e9b-92447231.jpg?w=1200&ssl=1&quality=75" alt="就业晴雨表显示，人们越来越担心失去工作。"></div><p align="center"><em>就业晴雨表显示，人们越来越担心失去工作。</em></p>
 
 此内容发布于 2026年12月01日 一项职场调研发现，员工对工作稳定性的担忧日益加剧，工作压力也持续居高不下。
 
@@ -310,7 +380,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -324,7 +394,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 *2026-12-16 07:50｜更新：2026-12-16 08:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92550061.jpg%3Fver%3Da2729cd1&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92550061.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿15日电） 「纽约时报」（The New York Times）今天引述知悉证词内容的人士报导，辉达（Nvidia）执行长黄仁勋上周在国会一场闭门听证会中承认，曾与比先前揭露更多的外籍人士发生性关系，其中包括至少1名在台湾的女性。
 
@@ -346,7 +416,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 *2026-12-16 07:05｜更新：2026-12-16 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92549934.jpg%3Fver%3D9da1a46b&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92549934.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社印度阿散索尔16日电） 印度东部一处煤矿日前发生爆炸，当局表示，随着搜救人员寻获更多遗体，死亡人数今天攀升至18人，目前仍有数十名矿工受困地下、下落不明。
 
@@ -382,7 +452,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 俄乌启动最大规模换俘 俄军仍飞弹袭基辅酿7死
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92549818.jpg%3Fver%3D7c9e0941&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92549818.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅15日电） 俄罗斯飞弹攻击造成乌克兰首都基辅至少7人丧生之际，交战双方也在邻国白俄罗斯展开大规模战俘交换，美国特使预计明天造访白俄罗斯。
 
@@ -406,7 +476,7 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 
 *2026-12-16 05:35｜更新：2026-12-16 06:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92549603.jpg%3Fver%3Dd51bf541&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92549603.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿15日电） 美国总统川普针对英国广播公司（BBC）提出的数十亿美元诽谤诉讼，预定下个月接受证词讯问（deposition）。
 
@@ -432,7 +502,7 @@ BBC已为相关剪辑方式道歉，此事导致多名高阶主管辞职，但BB
 
 *2026-12-16 05:35｜更新：2026-12-16 06:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92549589.jpg%3Fver%3D9bd05e5e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92549589.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎15日电） 科技巨头Meta、OpenAI和Anthropic今天表示，3家公司首度联手揭露一家俄罗斯公司利用人工智慧（AI）工具设下诈骗陷阱，诱骗年轻男性前往乌克兰参战。
 
@@ -476,7 +546,7 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 
 甘肃地震 日相高市在G20向习近平表达慰问
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92549560.jpg%3Fver%3Dd7c6abbc&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92549560.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社迈阿密15日电） 日相高市早苗这次出席美国G20期间，连续两天接触中国国家主席习近平。她表示，向习近平慰问甘肃省近期的地震灾情。
 
@@ -498,7 +568,7 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 
 「非核三原则」受瞩目 日本首相称坚持原则
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92549532.jpg%3Fver%3D8a207520&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92549532.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社迈阿密15日电） 日本首相高市早苗今天表示，「坚持非核三原则作为政策上的方针」。
 
@@ -518,7 +588,7 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 
 *2026-12-16 05:05｜更新：2026-12-16 05:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92549546.jpg%3Fver%3Dcd87ba5a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92549546.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社迈阿密15日电） 日相高市早苗与美国总统川普今天在美国G20场边举行领袖会谈。高市表示，已经请美方协助日本记者被俄国拘留一事。
 
@@ -538,7 +608,7 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 
 *2026-12-16 01:20｜更新：2026-12-16 01:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92549224.jpg%3Fver%3D0d76f6e2&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92549224.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社美国多罗15日电） 美国总统川普今天表示，他认为乌克兰总统泽伦斯基（Volodymyr Zelenskyy）并不想与俄罗斯达成和平协议，应该举行选举。这番言论加深外界对美欧领袖在20国集团（G20）峰会上出现重大分歧的忧虑。
 
@@ -564,7 +634,7 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 
 川普为对俄立场辩护称 盼俄乌达成和平协议
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92549210.jpg%3Fver%3D32a8d8c0&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92549210.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿15日电） 面对俄罗斯对乌克兰的战事，美国总统川普今天为自己对俄罗斯的立场辩护，表示他希望俄乌双方达成协议，并称自己与两国领导人都相处融洽。
 
@@ -584,7 +654,7 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 
 澳洲总理：AI助长网攻成全球问题 须设监管护栏
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92549143.jpg%3Fver%3Dc0fc57b5&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92549143.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社迈阿密15日电） 澳洲总理艾班尼斯今天表示，人工智慧（AI）助长的网路攻击已成为全球性问题，有必要设立监管护栏。此前，澳洲一家大型超市及其他企业遭到骇客攻击。
 
@@ -604,7 +674,7 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 
 马克宏：全球不应等到灾难发生才着手监管AI
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92549158.jpg%3Fver%3D580ec7e3&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92549158.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社迈阿密15日电） 人工智慧（AI）带来的资安风险引发国际关注，法国总统马克宏（Emmanuel Macron）今天呼吁加强AI监管。
 
@@ -620,7 +690,7 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 
 *2026-12-15 22:35｜更新：2026-12-15 23:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92549081.jpg%3Fver%3Dc3eed7cf&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92549081.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约15日电） 人工智慧（AI）晶片巨头辉达（NVIDIA）今天股价收盘下挫3.56%，收在119.22美元，较10月6日触及的高点下杀50%，市值蒸发近2.9兆美元（约新台币96兆元）。
 
@@ -640,7 +710,7 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 
 *2026-12-15 21:05｜更新：2026-12-15 21:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92548953.jpg%3Fver%3D8a12199a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92548953.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约15日电） 美国纽约联邦准备银行总裁威廉斯（John Williams）今天表示，他预估联准会2027年将进一步调高基准利率，以应对居高不下的通膨。
 
@@ -666,7 +736,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 *2026-12-15 18:20｜更新：2026-12-15 18:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92548252.jpg%3Fver%3D450bca0e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92548252.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州多罗16日电） 20国集团（G20）峰会领袖设法应付人工智慧（AI）技术迅速发展带来的潜在危害之际，美国总统川普今天称拒绝任何建立「全球主义体制」监管AI的企图。
 
@@ -694,7 +764,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 *2026-12-15 17:05｜更新：2026-12-15 17:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92547974.jpg%3Fver%3D2f7544b4&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92547974.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社美国多罗15日电） 美国总统川普今天表示，土耳其已移除一套俄罗斯防空系统，很快将能取得长期以来争取购买的F-35战机。华府先前因为安卡拉拥有这套系统，而阻止出售这款美制战机。
 
@@ -722,7 +792,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 *2026-12-15 14:35｜更新：2026-12-15 15:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92546993.jpg%3Fver%3D1e525bb0&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92546993.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷15日电） 以色列新政府今天欢迎欧盟外交政策最高代表来访，表示希望改善与欧盟恶化的关系，并对国际社会批评以色列屯垦者侵害巴勒斯坦人表达理解，并矢言采取行动遏止暴力。
 
@@ -748,7 +818,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 纽约甘乃迪机场两架飞机停机坪碰撞 3名乘客轻伤
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92546156.jpg%3Fver%3D1f18e57c&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92546156.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 (法新社纽约15日电) 纽约甘乃迪国际机场今天凌晨发生两架飞机在停机坪碰撞的事故，导致3名乘客受到轻伤。 纽约与纽泽西港口事务管理局（Port Authority of New York and New Jersey）发布简短声明指出，今天凌晨零时11分许，两架飞机的机尾在甘乃迪国际机场（John F. Kennedy International Airport）航厦停机坪发生碰撞。
 
@@ -764,7 +834,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 *2026-12-15 13:05｜更新：2026-12-15 13:46｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92546170.jpg%3Fver%3D83d07711&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92546170.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社布鲁塞尔15日电） 北大西洋公约组织（NATO）采购机构今天宣布，北约成员国德国、荷兰、西班牙及瑞典已向德国一家工厂下了新订单，采购价值26.7亿美元（约新台币884亿元）的爱国者（Patriot）防空拦截飞弹。
 
@@ -784,7 +854,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 *2026-12-15 11:20｜更新：2026-12-15 11:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92544971.jpg%3Fver%3D3091d0e5&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92544971.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社莫斯科15日电） 白俄罗斯国营通讯社报导，俄罗斯与乌克兰根据11月最新一轮直接谈判所达成协议，预计今明两天在白俄罗斯进行大规模换俘。
 
@@ -806,7 +876,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 *2026-12-15 10:20｜更新：2026-12-15 10:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92544401.jpg%3Fver%3De0024c5c&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92544401.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社波哥大15日电） 哥伦比亚右翼总统艾思普雷雅宣布，哥伦比亚已与古巴及尼加拉瓜断交，并形容两国为「专制政权」。
 
@@ -830,7 +900,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 *2026-12-15 09:20｜更新：2026-12-15 09:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92543830.jpg%3Fver%3D2dc14098&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92543830.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京15日电） 日本法院本月命令兵库县尼崎市受理一名日本人与其同性伴侣在法国的结婚证书。不过尼崎市不服，今天表示已向高等法院提出即时抗告。
 
@@ -862,7 +932,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 英相柏南：中国总理访英期间 将获英王邀请访行宫
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92543554.jpg%3Fver%3Db8f2e131&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92543554.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦14日电） 英国首相柏南今天宣布，英王查尔斯三世（King Charles III）将于中国国务院总理李强下个月访问英国期间，邀请他前往位于苏格兰的王室行宫巴尔莫勒尔堡。
 
@@ -884,7 +954,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 今年年初，Tarmed医疗计费费率体系被Tardoc医生门诊医疗服务及门诊定额计费系统取代。时近年底，据Helsana统计，截至目前，医生门诊 医疗服务成本 出现上涨，不过新收费系统的积极作用仍有体现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F57ba281c65492bf227221b5658937b30fe10f50c-92535980.jpg%3Fver%3De5b4cf3a&q=75" alt="瑞士医疗保险公司Helsana表示，医疗成本上涨超过8%。"></div><p align="center"><em>瑞士医疗保险公司Helsana表示，医疗成本上涨超过8%。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/57ba281c65492bf227221b5658937b30fe10f50c-92535980.jpg?w=1200&ssl=1&quality=75" alt="瑞士医疗保险公司Helsana表示，医疗成本上涨超过8%。"></div><p align="center"><em>瑞士医疗保险公司Helsana表示，医疗成本上涨超过8%。</em></p>
 
 瑞士医疗保险公司Helsana表示，医疗成本上涨超过8%。 Keystone-SDA
 
@@ -894,7 +964,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 据松德雷格介绍，根据新的收费体系，全科医生和儿科医生的报酬应当提高，而专科医生的报酬则将相应减少。他表示，这一调整在前两类医生报酬方面取得了明显成效。根据Helsana的数据，儿科和青少年医学领域的医疗服务费用上涨了约16%，精神科上涨了9%，全科医生的诊疗费则上涨略低于5%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F09%2F7936aa664ca6a8deef157a8d6547978e42a304b6-92137842.jpg%3Fver%3D15b867bd&q=75" alt="2027年，健康保险费预计将平均上涨5%"></div><p align="center"><em>2027年，健康保险费预计将平均上涨5%</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/09/7936aa664ca6a8deef157a8d6547978e42a304b6-92137842.jpg?w=1200&ssl=1&quality=75" alt="2027年，健康保险费预计将平均上涨5%"></div><p align="center"><em>2027年，健康保险费预计将平均上涨5%</em></p>
 
 此内容发布于 2026年09月30日 医疗保险保费预计将在2027年平均上涨5%。瑞士联邦公共卫生局9月底表示，平均每月保费将达到412瑞郎(约3300元人民币)，较上一年每月增加19.70瑞郎。
 
@@ -908,7 +978,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 这一改革的主要变化体现在医疗服务的计费方式，而不是患者获得的治疗内容。医疗保险的保障范围、免赔额及自付比例等基本规定不因改革而改变。不过，部分医疗服务的收费可能发生变化，从而影响患者的实际自付金额。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -924,7 +994,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 随着全球逐步迈入智能交通时代，自动驾驶已进入商业化加速落地的关键阶段。 瑞士 市场体量虽小，但在法规推进及公共交通落地上进展很快。瑞士再保险的研究发现，自动驾驶汽车保险理赔数量减少逾九成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F8d57c78d6be9ec42ba22146435abbe6bafe59e70-92523803.jpg%3Fver%3Df5fabb2b&q=75" alt="瑞士再保险公司：“自动驾驶汽车造成的事故减少了90%”"></div><p align="center"><em>瑞士再保险公司：“自动驾驶汽车造成的事故减少了90%”</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/8d57c78d6be9ec42ba22146435abbe6bafe59e70-92523803.jpg?w=1200&ssl=1&quality=75" alt="瑞士再保险公司：“自动驾驶汽车造成的事故减少了90%”"></div><p align="center"><em>瑞士再保险公司：“自动驾驶汽车造成的事故减少了90%”</em></p>
 
 瑞士再保险：“与人类驾驶相比，自动驾驶汽车造成的交通事故减少了90%。” Keystone-SDA
 
@@ -934,7 +1004,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 分析结果显示，与普通驾驶员驾驶的汽车相比，自动驾驶汽车涉及承保财产损失的保险索赔数量减少了93.7%，人身伤害索赔数量则减少了95.2%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2025%2F05%2Floxo.jpg%3Fver%3D1a5b3307&q=75" alt="瑞士已经在实际道路环境中测试了大约30个自动驾驶项目。"></div><p align="center"><em>瑞士已经在实际道路环境中测试了大约30个自动驾驶项目。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2025/05/loxo.jpg?w=1200&ssl=1&quality=75" alt="瑞士已经在实际道路环境中测试了大约30个自动驾驶项目。"></div><p align="center"><em>瑞士已经在实际道路环境中测试了大约30个自动驾驶项目。</em></p>
 
 此内容发布于 2025年06月07日 瑞士则从十年前就开始进行无人驾驶车辆的受控测试。近期法律的变更使测试进入快车道，自动驾驶汽车和巴士在现实环境中投入运行的可能性正不断提升，预计大约三年内有望实现。
 
@@ -950,13 +1020,13 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 瑞士再保险指出，保险公司需要加深了解这些新技术及相关风险，并据此调整风险评估模型和承保政策。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2025%2F01%2Fpostauto.jpg%3Fver%3Dea6edf57&q=75" alt="邮政巴士公司于2016年在瑞士锡永测试了首辆自动驾驶巴士。"></div><p align="center"><em>邮政巴士公司于2016年在瑞士锡永测试了首辆自动驾驶巴士。</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2025/01/postauto.jpg?w=1200&ssl=1&quality=75" alt="邮政巴士公司于2016年在瑞士锡永测试了首辆自动驾驶巴士。"></div><p align="center"><em>邮政巴士公司于2016年在瑞士锡永测试了首辆自动驾驶巴士。</em></p>
 
 此内容发布于 2025年01月17日 自动驾驶车辆由软件而非人类司机控制。2024年，由百度运营的500辆自动驾驶出租车穿行在武汉街头。从2025年3月起，瑞士也正式批准此类车辆在公路上行驶。此项新策将给瑞士带来怎样的影响呢？
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
 
 相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
 
@@ -972,7 +1042,7 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 
 双城论坛明天登场 上海副市长卢山率团抵台
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92543196.jpg%3Fver%3De2e19c31&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92543196.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社台北15日电） 台北市政府主办的「双城论坛」明天登场，上海市副市长卢山今天率团抵达松山机场，面对媒体询问均未回应，仅微笑挥手；而机场外有民众抗议。
 
@@ -981,212 +1051,6 @@ Fed发布的预测也显示，官员预估2027年至少还会升息2次。
 中国国务院台湾事务办公室发言人朱凤莲指控台北「蓄意设置重重障碍」，阻挠论坛举行。
 
 不过，台湾主管中国事务政策的大陆委员会驳斥这项指控，表示已核准约100名代表团成员来台。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 英相柏南：AI恐数周内酿重大事故
-
-*2026-12-15 06:35｜更新：2026-12-15 07:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92542644.jpg%3Fver%3D204afbcc&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社佛州多罗14日电） 英国首相柏南今天表示，英国将把制定全球人工智慧（AI）规范列为「当务之急」；他并警告，世界「可能再过几周」就会发生AI引发的危险事故。
-
-柏南（Andy Burnham）在美国佛罗里达州举行的20国集团（G20）峰会上重申，英国明年接任G20轮值主席国并争取达成国际协议时，将把AI安全置于施政最优先重心。
-
-柏南今天在峰会场边告诉包括法新社在内的媒体：「我很高兴做了这个决定，因为这件事正变得日益迫切。」
-
-他说：「我昨晚确实与AI产业的领袖人物会面，很明显，我们距离一场相当危险的事故可能只剩几个月、甚至几周。」
-
-「这正是人们的担忧，因此我们确实必须采取行动。」
-
-柏南的看法在G20峰会上获得多位欧洲领袖呼应，包括芬兰总统史塔布（Alexander Stubb）与巴西总统鲁拉（Luiz Inacio Lula da Silva）。
-
-鲁拉警告，目前缺乏AI监管无异于「灾难的温床」。
-
-然而，这使他们与峰会东道主美国总统川普立场相左；川普更倾向让创新业者自律。
-
-柏南稍早致词时警告G20领袖，若在「灾难性事件」发生之际，公众对这项技术失去信任，AI为人类带来的「惊人效益」恐将化为乌有。
-
-他指出：「我们都知道，这是全球许多人日益增长的担忧。因此英国担任轮值主席国期间，将把这件事列为当务之急。」
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 川普G20峰会金光闪闪　处处都是自家印记
-
-*2026-12-15 06:20｜更新：2026-12-15 06:50｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92542586.jpg%3Fver%3D06e106c4&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社佛州多罗14日电） 从闪闪发亮的金色雕像到印有川普品牌的瓶装水，美国总统川普今天在自家高尔夫度假村举办20国集团（G20）峰会，让各国领袖清楚知道该感谢谁的盛情款待。
-
-川普邀集来自世界各国的领袖齐聚他位于迈阿密、绿意盎然的「多罗高尔夫度假村」（Doral National golf resort），这是17年来首度在美国本土举行的G20峰会。
-
-川普在自家度假村举办峰会的安排面临愈来愈多批评，外界指控他持续模糊家族事业利益与美国总统职权之间的界线。
-
-白宫坚称，川普是以成本价出借这座占地广阔的高尔夫俱乐部，并未从中赚取任何利润。这里的普通客房每晚500美元（约新台币1.7万元）起跳，套房更超过1000美元（约新台币3.3万元）。
-
-不过，川普看来更在意的，只是在这场峰会当中烙下他个人印记。
-
-川普在美国期中选举惨败，国内威望严重受挫，如今召集G20成员国和另外约15个受邀国家的领袖齐聚，无疑是在国际舞台上大秀肌肉。
-
-在各国领袖走上红毯的迎宾处附近，矗立着1座高15英尺（4.6公尺）、贴满金箔的铜像，主角正是东道主川普本人，川普今年稍早将它安置在此，巨型雕像描绘他在2024年遇刺幸存后，神情坚毅高举拳头的模样。
-
-川普在漫长的职业生涯中，曾把自己的名字挂上摩天大楼、实境秀节目，甚至圣经上，这次在多罗高尔夫度假村也不例外。每瓶要价3美元（约新台币99元）的瓶装水上印着「川普泉水」（Trump Spring Water），连餐巾纸上也印有川普家徽。
-
-川普今天晚间还将安排巴士载送各国领袖到112公里外的海湖俱乐部（Mar-a-Lago）享用晚宴，他表示，传奇男高音波伽利（Andrea Bocelli）将在现场献唱助兴。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 毕生捍卫亚马逊雨林　巴西原民领袖拉欧尼辞世享寿94岁
-
-*2026-12-15 06:20｜更新：2026-12-15 06:51｜SWI swissinfo.ch*
-
-毕生捍卫亚马逊雨林 巴西原民领袖拉欧尼辞世享寿94岁
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92542600.jpg%3Fver%3Dae565a52&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社圣保罗14日电） 巴西原住民领袖拉欧尼．梅图克蒂雷（Raoni Metuktire，当地多称他为拉欧尼）的孙子今天告诉记者，拉欧尼今天逝世，享寿94岁。
-
-拉欧尼以倡议保护全球最大雨林闻名世界，他戴着大型木制唇盘、头戴羽毛头饰，形象鲜明。近几个月来，他饱受多种健康问题所苦。
-
-拉欧尼近年健康状况欠佳，2026年被诊断出消化系统癌症，并接受安宁照护。他日前因败血性休克、肺部感染及急性肾衰竭等并发症住院治疗，最终不治。
-
-他本月12日因肺部感染并出现肾衰竭现象住院，病情严重。
-
-拉欧尼在1970年代声名鹊起，当时巴西仍处于军事独裁统治，他积极反对兴建跨亚马逊公路。
-
-此后，他走访世界各地，与总统、教宗及王室成员会面，呼吁各界关注全球暖化。
-
-即使身体日渐衰弱，拉欧尼仍持续采取行动，捍卫原住民权利及保护亚马逊雨林。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### AI抢走不只工作　医院行政人员：一切所热爱都将消失
-
-*2026-12-15 05:20｜更新：2026-12-15 05:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92542449.jpg%3Fver%3D274bbef7&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社法国蒙圣艾尼昂14日电） 推着载满病历的手推车穿梭在法国北部一间医院的走廊上，医事行政人员布莱（Christelle Bouley）将人工智慧（AI）形容为「剧变」，担心这项技术会剥夺她热爱的工作内容。
-
-「当初我在学习这门专业时所热爱的一切，都即将消失了，」现年55岁的布莱说道。
-
-布莱对工作充满热忱，也愿意相信「协助病患」仍将是她职责的核心。她每天在卢昂（Rouen）以北蒙圣艾尼昂（Mont-Saint-Aignan）所任职医院内的医师与助产士开始看诊前，她都会先将当日病患的病历分送到妇科的各诊间。
-
-这间医院的病历目前仅部分数位化，医师仍习惯使用卡式录音机口述看诊纪录，随后再由行政人员戴着耳机、俯身踩着脚踏式录音机逐字听打成文。这座建于中世纪麻疯病院旧址上的医疗机构，彷佛停留在旧时光里。
-
-然而从明年一月起，医师将改用名为ScribIA的软体口述报告。这是院方与法国AI公司Mistral合作开发的内部程式，将完全跳过人工听打环节。
-
-「当主管告诉我们这个消息时，我哭了。这是一门正在消失的技艺，」布莱说道，尽管她也承认这套新工具能为医院节省时间。
-
-年轻时，布莱原本打算从事托育工作，却在攻读健康与社会照护职业证照期间爱上打字。
-
-「我立刻就对它产生了热情，」她不舍地回忆起当年担任泥水匠的父亲送给她的打字机。
-
-到2000年代初期，她在巴黎大区的一间医院任职，至今仍记得当时一名胸腔科医师总会叼着香菸坐在她身旁，口述着满是艰涩专业术语的医疗报告。布莱曾在实验室、诊所与大型医院历练，从不愁找不到工作。如今她所处的职业却是受AI冲击最剧烈的领域之一。
-
-这场转型绝非易事。听打工作的终结，也意味她将不再能触及病患照护的核心，无论是迎接新生命诞生的喜悦，还是面对重病的悲痛。
-
-医院管理层坚称，导入新的AI工具不会削弱病患照护中人际互动的温度，反而能让行政人员腾出更多时间协助病患。
-
-但布莱已感受到科技步步进逼的压力。如今病患无需直接联系医院，就能透过手机应用程式预约挂号，这更增添她对AI的忧虑。
-
-她说：「有时候，我们会接到病患在电话那头哭泣、陷入无助的来电。我们接纳每个人的真实状态，也必须安抚他们的情绪，有时还得请他们耐心等候，因为当他们向医师提出需求时，我们并不总能立刻给出答覆。」
-
-她还说，试想如一名孕妇不慎从楼梯摔落，直接与医院秘书通话，肯定比冷冰冰的预约应用程式来得安全。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 川习晚宴登场前　G20领袖角力AI议题
-
-*2026-12-15 04:50｜更新：2026-12-15 05:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92542406.jpg%3Fver%3D5926596d&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社迈阿密15日电） 二十国集团（G20）领袖峰会今进入第二天、也是最后一天的议程，预计将共同应对人工智慧（AI）急速发展带来的潜在风险；东道主美国总统川普则将以和中国国家主席习近平的私人晚宴为峰会画下句点。
-
-在共和党于11月期中选举惨败数周后，川普于迈阿密近郊自家高尔夫度假村接待约35位各国领袖，力图在世界舞台展现强势姿态。
-
-川普一向主张对AI采取「轻度监管」，还自行将人工智慧改称超级智慧（superintelligence）。预计他会敦促G20主要经济体及将近20个受邀国采行相关政策，加速推广AI。
-
-川普政府基本上采取让AI企业自律的方针，仅把关业者自愿送审的最先进模型。然而他的主张势必与其他G20领袖的忧虑产生碰撞；各国普遍担心，这项技术的演进速度已远超政府所能驾驭的范围。
-
-已有多位各国领袖昨天呼吁加强监管AI，芬兰总统史塔布（Alexander Stubb）便直言，这是人类必须「极度谨慎应对」的议题。就连透过视讯与会、并因俄乌战争而遭欧洲围剿的俄罗斯总统普丁，也敦促各国领袖对AI保持「严格控制」，防止军事领域出现「失控或混乱的使用」。
-
-白宫向媒体记者表示，除创新与AI之外，川普今也将针对「能源充裕」（energy abundance）议题主持会谈，并将呼吁各国「明确承诺提高能源产量，并强化能源相关产业」。
-
-川普定于15日晚间与习近平共进晚餐前先举行记者会。这场晚宴将是两人在2026年的第4度面对面会晤，外界高度关注全球前两大经济体之间脆弱的贸易休兵是否得以延长。
-
-美中领袖昨展现出截然不同的论调：川普大赞关税带来的好处，习近平则将矛头指向保护主义，强调「畅通无阻的贸易」至关重要。美国官员尚未透露即将发布任何重大宣布，但川普曾表示他预期将于1月10日到期的贸易休战协议能继续延长。
-
-随川普在2025年对贸易伙伴全面加徵关税，华府与北京曾陷入激烈关税战。双方随后同意暂时休兵，北京承诺增购美国农产品并暂缓稀土出口限制，华府则调降关税并暂停部分管制措施。一旦谈判破裂，这些具破坏性的报复措施恐将卷土重来。
-
-野村证券（Nomura）经济学家陆挺在近期的报告中说，习近平是在双边摩擦急剧升温之际抵达佛州，并点出美国国会议员加大力道立法收紧先进晶片与晶片制造设备的出口管制。不过陆挺认为，鉴于北京正忙于国内领导层改组及稳住经济成长，美中关系「全面破裂的机率相对较低」。
-
-峰会首日还见欧洲领袖群起炮轰普丁，起因是普丁在会上为俄乌战争辩护。普丁在峰会上宣称「这并非俄军对乌克兰的入侵」；但英、法、德3国领袖随即予以谴责，并呼吁结束这场「非法」战争。川普则反驳欧洲的批评，称「一个巴掌拍不响」。
-
-G20领袖14日晚间在川普的海湖庄园（Mar-a-Lago）出席晚宴，与宴者还包括SpaceX执行长马斯克（Elon Musk）、OpenAI执行长阿特曼（Sam Altman）及Anthropic执行长阿莫戴（Dario Amodei）等科技巨头。至于深陷风波的辉达（Nvidia）执行长黄仁勋则缺席这场盛会。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 川普海湖G20晚宴邀科技大老　辉达黄仁勋未出席
-
-*2026-12-15 04:35｜更新：2026-12-15 05:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92542434.jpg%3Fver%3De5f194f1&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社棕榈滩15日电） 美国总统川普（Donald Trump）今天在佛罗里达州的海湖俱乐部（Mar-a-Lago）度假庄园，举行20国集团（G20）峰会正式晚宴，款待中国国家主席习近平等各国领袖及多名美国科技业大老。
-
-应邀出席的科技领袖包括SpaceX执行长马斯克（Elon Musk）、OpenAI执行长阿特曼（Sam Altman）及Anthropic执行长阿莫戴（Dario Amodei）、Google共同创办人布林（Sergey Brin）、苹果公司（Apple）执行长库克（Tim Cook）及大数据公司帕兰泰尔（Palantir）执行长卡普（Alex Karp）。
-
-辉达（Nvidia）执行长黄仁勋则并未出席。
-
-在场宾客包括俄罗斯外交部长拉夫罗夫（Sergei Lavrov）；尽管俄罗斯仍在乌克兰发动战争，他依然受邀出席。
-
-晚宴当天稍早，出席G20峰会的欧洲领袖猛烈抨击俄罗斯总统普丁（Vladimir Putin）。川普拒绝邀请乌克兰总统泽伦斯基（Volodymyr Zelenskyy），却邀请普丁透过视讯发表谈话。
-
-川普反驳外界对普丁的批评，但在晚宴开场致词时也拿此事开玩笑。他对德国总理梅尔茨（Friedrich Merz）说：「德国的发言比其他人都强硬…你今天真的狠狠批评了某个人，对吧？」
-
-梅尔茨稍早在G20峰会上严词抨击拉夫罗夫，质问他：「你们还愿意为这场战争牺牲多少俄罗斯士兵？」
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 金正恩视察核武基地　北韩将调整核扩充规划
-
-*2026-12-15 04:35｜更新：2026-12-15 05:05｜SWI swissinfo.ch*
-
-金正恩视察核武基地 北韩将调整核扩充规划
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92542420.jpg%3Fver%3Dab01beaf&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社首尔15日电） 北韩中央通信社（KCNA）今天引述执政劳动党高阶官员报导，北韩将因应来自美国、南韩及日本日益升高的军事威胁，调整核扩充规划。
-
-北韩中央通信社报导，北韩领导人金正恩不顾美国与南韩共同要求北韩非核化的呼吁，昨天视察一处核武基地，讨论加速推动核计画。
-
-北韩执政劳动党高阶官员金正植（Kim Jong Sik）接着在北韩中央通信社今天刊出的声明表示，美国与南韩施加的压力，只是「为加速我们的核活动增添动力」。
-
-平壤当局最近连两天发射弹道飞弹，促使华府与首尔发表声明，重申推动北韩非核化的承诺。
-
-尽管联合国长期实施制裁，北韩仍持续发展核武。
 
 在 Google 上优先显示 Swissinfo
 

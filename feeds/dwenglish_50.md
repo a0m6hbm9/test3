@@ -208,6 +208,16 @@ Never before has so much cocaine been produced, consumed and seized worldwide. E
 
 
 ---
+### AfD control of eastern state tests postwar consensus in Germany
+
+*2026-12-15 22:06*
+
+Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.
+
+標籤：World
+
+
+---
 ### How Germany wants to attract more people to voluntary service
 
 *2026-12-15 19:15*
@@ -485,13 +495,3 @@ EU leaders had hoped to agree on the bloc's next budget before the end of the ye
 The election of Ulrich Siegmund of the far-right AfD to head the state government in Saxony-Anhalt has put the federal government in Berlin under pressure, widening cracks in the governing coalition.
 
 標籤：Germany
-
-
----
-### Sindarov wins World Chess Championship
-
-*2026-12-11 14:55*
-
-A hard-fought draw in the 13th game was all it took to clinch the title for the Uzbek player. Now, Sindarov has his sights set on climbing the world chess rankings.
-
-標籤：Sports

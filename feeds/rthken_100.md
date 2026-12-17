@@ -1,3 +1,57 @@
+### AI welfare push to comply with privacy laws: Chris Sun
+
+*2026-12-17 14:47*
+
+added by RTHK
+
+AI welfare push to comply with privacy laws: Chris Sun
+
+2026-12-17 HKT 14:47
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881877_1_20261217144717.jpg?w=800&ssl=1&quality=75" alt="Chris Sun says officials will continue to consult the social welfare sector to identify right-use AI cases. Photo: RTHK"></div>
+
+Chris Sun says officials will continue to consult the social welfare sector to identify right-use AI cases. Photo: RTHK
+
+The government will ensure that all projects carried out under an initiative to drive the greater use of artificial intelligence in social welfare services comply with data-privacy laws, Secretary for Labour and Welfare Chris Sun said on Thursday. The assurance came in line with Chief Executive John Lee's announcement in his Policy Address that the government would allocate HK$300 million to set up an "AI for welfare lab". Proposed applications include speech-to-text transcription and summary generation to help social workers, psychologists and other professionals keep track of service users' case histories. In response to privacy concerns raised in a Legislative Council welfare services panel meeting on Thursday, Sun stressed that organisations would not need to share sensitive information with others. "We can see the technology being used in the business sector and also being tried out in other places," he said. "It removes the need to type everything. Once social workers finish a case, a text version will be automatically generated as they speak. "That's it, and it doesn't involve the transmission of personal data or data used for AI training." Sun said AI would significantly speed up workflows and boost efficiency for social workers and other such professionals. This, he said, includes minimising the burden of heavy documentation on them and ensuring social workers can stay up to date on the latest circumstances of service users who may change addresses frequently. Sun stressed that officials would continue to consult the sector to identify right-use cases.
+
+
+---
+### Trump vetoes bill ordering more Epstein file releases
+
+*2026-12-17 14:17*
+
+added by RTHK
+
+Trump vetoes bill ordering more Epstein file releases
+
+2026-12-17 HKT 14:17
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881879_1_20261217135116.jpg?w=800&ssl=1&quality=75" alt="Republican lawmaker Thomas Massie speaks on the act on Capitol Hill as his congressional colleagues and Epstein survivors look on. File photo: Reuters"></div>
+
+Republican lawmaker Thomas Massie speaks on the act on Capitol Hill as his congressional colleagues and Epstein survivors look on. File photo: Reuters
+
+US President Donald Trump has vetoed a bill that would have forced the release of more files on sex offender Jeffrey Epstein minutes before a midnight deadline in which it would become law. The Epstein Files Transparency Act II would have automatically passed into law early on Thursday if Trump took no action, but the president's veto on Wednesday night now poses a potentially damaging showdown with lawmakers, who overwhelmingly approved the measure by 419 votes to four in the House and unanimously in the Senate. The clerk for the US House of Representatives "read a veto message from the president regarding HR185 – Epstein Files Transparency Act II," the House Daily Press Gallery said in a post on X. Democratic congresswoman Alexandria Ocasio-Cortez accused Trump of seeking to avoid scrutiny because he was named in the investigative materials. "This guy's all over the Epstein files," she said. Ocasio-Cortez said Trump faced a choice between having to "veto it in front of the entire country" or allowing it to become law without his signature. Trump has denied wrongdoing in connection with Epstein, who died in a New York jail in 2019 while awaiting trial on sex trafficking charges. The president has repeatedly dismissed congressional scrutiny of the case as a waste of time, complaining that lawmakers and the Justice Department have more important business. Despite Trump's veto, the bill could still become law if passed by a two-thirds vote of House and Senate, but time was running out before the holiday recess and the arrival of the new Congress in January. The legislation would strengthen a transparency law Trump signed in November 2025 that required the Justice Department to release records related to Epstein and his associates. Although millions of documents have since been made public, the department has withheld millions more, citing privacy concerns and legal privileges. The legislation would allow Epstein survivors, state attorneys general and members of Congress to sue over improperly withheld or redacted records, while tightening restrictions on the department's ability to invoke legal privileges. The Justice Department has warned that the measure could conflict with court orders and risk exposing victims' identities. Republican congressman Thomas Massie, who championed the legislation alongside Democrat Ro Khanna, had predicted that Trump would allow it to become law without signing it. Massie also said that Congress has time to override a veto before lawmakers adjourn. Democrats, who take control of Congress in January, have vowed to intensify investigations into Epstein's network and the administration's handling of the files. (AFP)
+
+
+---
+### Travel platforms 'must play gatekeeper over bookings'
+
+*2026-12-17 14:12*
+
+added by RTHK
+
+Travel platforms 'must play gatekeeper over bookings'
+
+2026-12-17 HKT 14:12
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881869_1_20261217141207.jpg?w=800&ssl=1&quality=75" alt="Alaina Shum says travel platforms must proactively inform customers of any changes to service changes. Photo: RTHK"></div>
+
+Alaina Shum says travel platforms must proactively inform customers of any changes to service changes. Photo: RTHK
+
+Online travel platforms have been urged to stay in close contact with suppliers and promptly update the information it passes on to customers on bookings for overseas attractions, transport passes and day tours. The call by the Consumer Council came as complaints reached almost 500 from the start of 2023 to November this year. This included one filed by a customer, Leung, who was initially told by a platform that she would be given a full refund after the attraction passes she purchased were not accepted. However, when she followed up on the refund days later, Leung was only offered a partial one as she had been told that the passes had expired. Another complainant, Ho, turned to the watchdog after he and his friends failed to gain entry to a museum in Pattaya with tickets that a service platform had claimed to be "book now, use today", with staff at the attraction informing them that the tickets were only valid two hours after completion of the purchase. Ho stressed that nowhere was the two-hour restriction specified in the product information and terms of use. Council chief executive Alaina Shum said platform operators act as a channel between consumers and service providers and that they have to shoulder the responsibility of informing customers on a proactive basis of any service changes and updates. They should, she added, also verify information and list out refund policies clearly. "They should always be gatekeepers to try to select those reliable suppliers that could offer trustful services," Shum said. "And platforms should also provide quality customer service to handle enquiries and disputes." Consumers, for their part, must also study the terms and conditions on top of the details of the travel package that they are about to purchase, Shum said. They are also urged to keep relevant communication records as evidence when discussing refunds and compensation with customer services personnel.
+
+
+---
 ### 700 organisations sign up for free AI security scans
 
 *2026-12-17 12:21*
@@ -8,7 +62,7 @@ added by RTHK
 
 2026-12-17 HKT 12:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881868_1_20261217122112.jpg&q=75" alt="Sun Dong says a single scan or system update cannot guarantee cybersecurity in the long term. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881868_1_20261217122112.jpg?w=800&ssl=1&quality=75" alt="Sun Dong says a single scan or system update cannot guarantee cybersecurity in the long term. Photo: RTHK"></div>
 
 Sun Dong says a single scan or system update cannot guarantee cybersecurity in the long term. Photo: RTHK
 
@@ -26,15 +80,11 @@ Telcos reminded to make services more elderly-friendly
 
 2026-12-17 HKT 12:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881871_1_20261217121624.jpg&q=75" alt="The Consumer Council says the elderly could turn to their families for help over mobile phone contracts. Photo: RTHK"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881871_3_20261217142159.jpg?w=800&ssl=1&quality=75" alt="The Consumer Council's Alaina Shum says the elderly could turn to their families for help over mobile phone contracts. Photo: RTHK"></div>
 
-The Consumer Council says the elderly could turn to their families for help over mobile phone contracts. Photo: RTHK
+The Consumer Council's Alaina Shum says the elderly could turn to their families for help over mobile phone contracts. Photo: RTHK
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881871_2_20261217122302.jpg&q=75" alt="The watchdog also called on service providers to be more elderly friendly, such as being more patient on phone calls. Photo: RTHK"></div>
-
-The watchdog also called on service providers to be more elderly friendly, such as being more patient on phone calls. Photo: RTHK
-
-The Consumer Council has called on telecommunications firms to step up the transparency of contract arrangements, particularly those for senior customers. Complaints about mobile-phone service contracts surpassed 2,000 since 2023, and was among the top five categories filed to the council over the past three years. About 35 percent of the cases involved consumers who are 55 or older. One of the cases involved Tin, in his 70s, who wanted to find a cheaper alternative to his HK$226 monthly mobile plan. Speaking to a sales representative over the phone, Tin said he was put on a HK$136 plan even though he had not agreed to renew his contract. Tin said he was in a noisy environment and failed to hear the details of the new plan, so he made enquiries at a shop. There, he was told that his new 50-month contract would only see the HK$136 monthly fee applied to the first 12 months, and that it would gradually increase to HK$356. The watchdog's chief executive Alaina Shum called on service providers to be more elderly friendly, such as being more patient on phone calls. "We also hope that they could actually adopt larger fonts in terms of how they would like to communicate with the elderly in writing, and also try to offer plans that are more suitable to their own needs," she said. Shum went on to say that these firms should also clearly inform customers of all relevant charges such as tunnel fees. Customers, for their part, should also identify their needs first, or turn to their families for help to find out which plan is the most suitable one. "In case of any aggressive sales tactics by the service operators, they should try to hold on themselves while not coming into contract arrangement, and they could also ask for a copy of the contract being sent to them after committing to a new service contract," Shum said. "This would really help to allow senior customers to make more informed choices before committing to any contract arrangements."
+The Consumer Council has called on telecommunications firms to step up the transparency of contract arrangements, particularly those for senior customers. Complaints about mobile-phone service contracts surpassed 2,000 annually since 2023, and was among the top five categories filed to the council over the past three years. About 35 percent of the cases involved consumers who are 55 or older. One of the cases involved Tin, in his 70s, who wanted to find a cheaper alternative to his HK$226 monthly mobile plan. Speaking to a sales representative over the phone, Tin said he was put on a HK$136 plan even though he had not agreed to renew his contract. Tin said he was in a noisy environment and failed to hear the details of the new plan, so he made enquiries at a shop. There, he was told that his new 50-month contract would only see the HK$136 monthly fee applied to the first 12 months, and that it would gradually increase to HK$356. The watchdog's chief executive Alaina Shum called on service providers to be more elderly friendly, such as being more patient on phone calls. "We also hope that they could actually adopt larger fonts in terms of how they would like to communicate with the elderly in writing, and also try to offer plans that are more suitable to their own needs," she said. Shum went on to say that these firms should also clearly inform customers of all relevant charges such as tunnel fees. Customers, for their part, should also identify their needs first, or turn to their families for help to find out which plan is the most suitable one. "In case of any aggressive sales tactics by the service operators, they should try to hold on themselves while not coming into contract arrangement, and they could also ask for a copy of the contract being sent to them after committing to a new service contract," Shum said. "This would really help to allow senior customers to make more informed choices before committing to any contract arrangements."
 
 
 ---
@@ -48,7 +98,7 @@ Kai Tak transit meeting arranged to expedite project
 
 2026-12-17 HKT 10:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881857_1_20261217100036.jpg&q=75" alt="The joint venture, Smart and Green Transit Holdings Limited, will be responsible for the financing, design, construction, operation and maintenance of the system. Photo courtesy of Information Services Department"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881857_1_20261217100036.jpg?w=800&ssl=1&quality=75" alt="The joint venture, Smart and Green Transit Holdings Limited, will be responsible for the financing, design, construction, operation and maintenance of the system. Photo courtesy of Information Services Department"></div>
 
 The joint venture, Smart and Green Transit Holdings Limited, will be responsible for the financing, design, construction, operation and maintenance of the system. Photo courtesy of Information Services Department
 
@@ -66,7 +116,7 @@ HK stocks slip as US gains lift rest of region
 
 2026-12-17 HKT 10:35
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881861_1_20261217103057.jpg&q=75" alt="The Hang Seng Index fell 114 points, or 0.52 percent, to 21,842 at the start of trading in Hong Kong on Thursday. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881861_1_20261217103057.jpg?w=800&ssl=1&quality=75" alt="The Hang Seng Index fell 114 points, or 0.52 percent, to 21,842 at the start of trading in Hong Kong on Thursday. File photo: Reuters"></div>
 
 The Hang Seng Index fell 114 points, or 0.52 percent, to 21,842 at the start of trading in Hong Kong on Thursday. File photo: Reuters
 
@@ -84,7 +134,7 @@ Stolen Nvidia chips seized after police freeway chase
 
 2026-12-17 HKT 10:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881854_1_20261217094427.jpg&q=75" alt="Amrinder Singh, 25, was arrested in connection with a stolen tractor-trailer containing Nvidia chips. Photo: Reuters via Fontana Police Department"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881854_1_20261217094427.jpg?w=800&ssl=1&quality=75" alt="Amrinder Singh, 25, was arrested in connection with a stolen tractor-trailer containing Nvidia chips. Photo: Reuters via Fontana Police Department"></div>
 
 Amrinder Singh, 25, was arrested in connection with a stolen tractor-trailer containing Nvidia chips. Photo: Reuters via Fontana Police Department
 
@@ -1927,67 +1977,5 @@ Death spurs call for stricter checks at LCSD venues
 Vincent Cheng says the LCSD could also get venue managers to carry out checks before facilities are closed to the public every day. Photo: RTHK
 
 Lawmaker Vincent Cheng on Monday called for a thorough review of how Leisure and Cultural Services Department (LCSD) venues are checked before they are closed to the public every day after a man was found dead in a locked toilet cubicle at Sham Shui Po Sports Ground, apparently only after about three days. He said the handling of the case was "not satisfactory". The LCSD said the cleaner who found the body, and was responsible for taking care of the toilet, may not have reported the case to the venue manager, hence the delay in reporting the case to authorities. However, Cheng said the public might worry that the issue wasn't just about the frontline worker, but also about whether the venue needed better overall management. "Shouldn't there actually be an overall procedure, where the LCSD venue managers also carry out checks, a procedure to make sure that when the venue closes, there's no one left inside?" he said. The fact that personal belongings had been found inside the sports ground days before the body was found, Cheng said, should have raised reasonable suspicion that someone might still be on the premises. The whole process should be reviewed, he said, including whether outsourcing contracts clearly state that contractors must check all areas and confirm no one has been left behind, as well as whether staff should double-check before locking up. In a statement issued on Sunday, the LCSD said it would introduce immediate enhancement measures, including requiring venue staff to conduct second checks before they close up for the day and to verify immediately if items such as wallets or phones have been left behind. It has also concurrently commenced a broader review of venue management guidelines, including a thorough examination of the reporting mechanism for ensuring effective communication between the LCSD's venue staff and contract security and cleansing staff. Cheng said these were short-term fixes but should be basic practices, adding that what he wanted to know was whether these steps were being adhered to before. Venue managers who are responsible for the whole site should shoulder some of the responsibility, he added, and that it should not be left to frontline workers alone.
-
-Edited by Tony Sabine
-
-
----
-### Xi calls for dialogue in solving China-EU trade issues
-
-*2026-12-14 11:48｜Tony Sabine*
-
-added by RTHK
-
-Xi calls for dialogue in solving China-EU trade issues
-
-2026-12-14 HKT 11:48
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881435_2_20261214114850.jpg&q=75" alt="President Xi Jinping said China is willing to share development opportunities with the EU and achieve a dynamic balance in trade. Photo: Xinhua"></div>
-
-President Xi Jinping said China is willing to share development opportunities with the EU and achieve a dynamic balance in trade. Photo: Xinhua
-
-President Xi Jinping on Sunday said China would always see the European Union as a partner and supported its strategic autonomy, noting that China-EU cooperation outweighs competition, and the two sides share more common ground than differences. Xi made the remarks while meeting with European Council President Antonio Costa and European Commission President Ursula von der Leyen in Miami, ahead of the G20 leaders' summit in Florida. He said that temporary difficulties and contradictions would not hinder the general trend of China-EU relations moving forward. Xi said the two sides should strengthen strategic communication, enhance political mutual trust, expand practical cooperation, properly handle differences and frictions, and work toward developing a more constructive China-EU comprehensive strategic partnership. The president noted that economic and trade cooperation is the ballast and propeller of China-EU relations, and that trade imbalances between the two sides is a problem that has emerged in the course of development, and the right way to address it is through upward balance and further development. He said China and the EU should treat trade and economic frictions in a proper way and seek mutually beneficial solutions through dialogue and consultation, adding Beijing was willing to share development opportunities with Europe and achieve dynamic balance of trade. The trade gap between the two sides grew to around one billion euros a day last year on the back of a strong wave of Chinese imports. Costa and von der Leyen welcomed progress in EU-China trade and investment talks, according to a joint statement. But "they stressed the urgent need to translate this progress into tangible and lasting results, notably on market access, a level playing field and reliable supply chains," it added. The pair also reaffirmed the EU's commitment to a "constructive" relationship with Beijing. Xi also met German Chancellor Friedrich Merz in Florida, where he called for Berlin's support in managing EU-China relations, CCTV reported. "It is hoped that the German side will promote the EU to move in the same direction as China (and) help the economic and trade cooperation between China and the EU to move upward and forward to balance," Xi told Merz. (Xinhua/AFP)
-
-Edited by Cecil Wong
-
-
----
-### Gansu quake death toll rises to 62
-
-*2026-12-14 11:14｜Cecil Wong*
-
-added by RTHK
-
-Gansu quake death toll rises to 62
-
-2026-12-14 HKT 11:14
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881430_1_20261214110857.jpg&q=75" alt="Rescue workers are battling heavy snow to reach victims of the Gansu quake. Photo: Xinhua"></div>
-
-Rescue workers are battling heavy snow to reach victims of the Gansu quake. Photo: Xinhua
-
-The death toll from a 5.8-magnitude earthquake that struck northwest China on Monday morning has risen to 62, local authorities reported, with 60 fatalities in Gansu province and two in the Ningxia Hui Autonomous Region. Rescue workers are racing to extricate people from collapsed buildings. President Xi Jinping, who is in the United States for the G20 summit, has ordered all-out rescue and disaster relief efforts to minimise casualties. He also said authorities should closely monitor seismic activity for signs of aftershocks and keep a close eye on weather conditions. The China Earthquake Networks Centre (CENC) said the 5.8-magnitude quake jolted Huining County of Baiyin City in Gansu at 5.13am. The quake was felt across several cities in Gansu, including Baiyin, Lanzhou and Dingxi. Residents said they witnessed houses collapsing or sustaining damage, as indoor lights swayed visibly. Some 900 firefighters have been deployed to the disaster area, working through heavy snow to reach the victims. Xinhua News Agency reports that several people who were trapped have been rescued. State broadcaster CCTV showed rescuers lifting one person from a pile of rubble in a village in Huining, covered by a blanket. In other footage, snow partly covers the rubble as rescuers walk through one of the areas hit by the quake. Four power lines had failed as an apparent result of the earthquake, but authorities had restored power to three lines within around half an hour, while one remains offline due to snow. The China Earthquake Administration (CEA) has activated a Level III emergency response. It ordered tighter seismic monitoring and analysis, plus timely gathering and sharing of disaster updates. Chief Executive John Lee on Monday expressed sorrow to those who lost their lives in the earthquake that struck Gansu. He also extended his sympathies to their families and wished the injured a quick recovery. Lee said relevant departments are closely monitoring the situation and maintaining communication with mainland authorities. So far, no requests for assistance from Hong Kong residents have been received. (Agencies) _____________________________
-
-Last updated: 2026-12-14 HKT 22:27
-
-Edited by Cecil Wong
-
-
----
-### HK, region up as AI faces new earnings, Lutnick tests
-
-*2026-12-14 11:02*
-
-added by RTHK
-
-HK, region up as AI faces new earnings, Lutnick tests
-
-2026-12-14 HKT 11:02
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881422_1_20261214103936.jpg&q=75" alt="The Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753 on Monday. File photo: Reuters"></div>
-
-The Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753 on Monday. File photo: Reuters
-
-Asian share markets rallied on Monday after a bounce on Wall Street offered hope for a break in the recent cycle of AI-driven selling, while a fistful of central banks meet this week with at least three expected to raise borrowing costs. In Hong Kong, the benchmark Hang Seng Index started trading for the day higher by 160 points, or 0.72 percent, at 22,388. The China enterprises index rose 60 points, or 0.79 percent, to 7,593 while the tech index was up 49 points, 1.37 percent, at 3,609. Up north, the Shanghai Composite Index inched less than one point higher to 3,630. The Shenzhen Component Index opened 69 points, or 0.65 percent, higher at 10,753 while the ChiNext Index opened 16 points, or 0.7 percent, higher at 2,333. The gains came as tech sentiment faces yet more tests in upcoming earnings from Oracle and Micron Technology while the Nvidia imbroglio gets another chapter as US Commerce Secretary Howard Lutnick testifies in Congress on Thursday. The chip giant has almost halved in value since its October peak, shedding US$2.8 trillion in market capitalisation or roughly the annual gross domestic product of Italy. "Worries grow that the AI metropolis only gets half built as the circular financing strictness and scrutiny makes for a much tougher road especially on the neoclouds," said Dan Ives, a senior managing director at Yorkville Ives. "The Lutnick hearing will either help or hurt Jensen Huang and Nvidia and likely determine the path forward for Jensen staying on as CEO or departing in early 2027." There are also likely to be plenty of headlines generated by leaders of the G20 who meet in Miami this week, with President Xi Jinping set to be feted by his US counterpart, Donald Trump, at dinner on Tuesday. Early on Monday, investors seemed to be hoping for the best as the Nikkei rose 554 points, or 0.96 percent, higher at 58,118 in Tokyo after losing almost four percent last week. It sat 1,061 points higher at one stage before noon. A closely watched survey of business by the Bank of Japan showed sentiment at major manufacturers hit its highest since 1991, despite all the angst over AI investment. In Seoul, the Kospi opened 98 points, or 1.95 percent, higher at 5,163 and was 68 points up at one stage before lunch. The European Central Bank, Bank of Japan and Bank of England are expected to raise rates by 25 basis points, though the latter is seen as a closer call than the first two. Central banks in Sweden and Norway are seen on hold. "After six years of well-above-target inflation, there is a growing urgency to finish the job, lest credibility be lost and expectations de-anchor," said Bruce Kasman, chief economist at JPMorgan. "Absent further material market disruptions, central banks look committed to higher rates in the coming months." "Our forecast sees [developed market] policy rates tightening 60 basis points by the end of the first quarter. If our growth and inflation outlook is right, we would see the risks to this as skewed towards even more hikes." (Agencies)
 
 Edited by Tony Sabine

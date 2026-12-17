@@ -1,3 +1,87 @@
+### Stray Kids发布新数字专辑
+
+*2026-12-17 15:45｜边龙珠*
+
+韩联社首尔12月17日电 据经纪公司JYP娱乐17日消息，旗下人气男团Stray Kids当天发布新数字专辑《SKZ-REPLAY 2026 Pt.2》。
+
+新专辑共收录21首歌曲，包括主打歌《Irreplaceable》、日本正规二辑收录曲《Christmas Love》韩文版、《副作用》（音乐节版）、《13》《Maybe》以及曾公开的自创歌曲。成员方灿、彰彬和铉辰参与了《Irreplaceable》词曲创作。
+
+Stray Kids正在全球31个地区举行世界巡演“RUN IT”，共53场。他们将于明年1月1日至2日在首尔高尺天空巨蛋举行世巡首尔站安可演唱会“RUN IT SEOUL SPECIAL”。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/17/ACK20261217002300881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="Stray Kids新专辑预告图 JYP娱乐供图（图片严禁转载复制）"></div>
+
+Stray Kids新专辑预告图 JYP娱乐供图（图片严禁转载复制）
+
+SKZ成员I.N推个人单曲《NO RETURN》
+
+Stray Kids世巡加场 共在31城开46场
+
+Stray Kids釜山游宣传视频播放量破千万
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div>
+
+韩今年高考6名智能设备作弊考生被禁考十年
+
+
+---
+### 股市收盘:KOSPI▲113.97
+
+*2026-12-17 15:33｜中文新闻组*
+
+KOSPI收盘报5153.66点，较前一交易日上升113.97点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div>
+
+韩今年高考6名智能设备作弊考生被禁考十年
+
+
+---
+### 股市收盘:KOSDAQ▲10.94
+
+*2026-12-17 15:33｜中文新闻组*
+
+KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div>
+
+韩今年高考6名智能设备作弊考生被禁考十年
+
+
+---
+### 15：30外汇汇率:1美元=1344.8韩元
+
+*2026-12-17 15:30｜中文新闻组*
+
+韩元对美元汇率报1344.8，较前一交易日上升5.2韩元。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div>
+
+韩今年高考6名智能设备作弊考生被禁考十年
+
+15：30外汇汇率:1美元=1344.8韩元
+
+
+---
+### 韩新任外长：望韩美元首会谈加快安全领域协商
+
+*2026-12-17 15:24｜朴慧润*
+
+韩联社首尔12月17日电 韩国新任外交部长官任雄淳17日表示，即将举行的 韩美元首会谈 将重点讨论“联合情况说明”（Joint Fact Sheet）相关安全协商等议题。
+
+任雄淳当天在仁川国际机场启程赴美国迈阿密之前接受记者采访时作出如上表述。他表示，韩美元首此次将就诸多事宜广泛交换意见，外交部将争取通过此次会谈推动联合情况说明相关协商，尤其是安全领域的磋商加快进行。
+
+对于韩国建造核潜艇以及从美方获得铀浓缩及乏燃料后处理权限等方面的协商，任雄淳表示，该协商迄今只在大致框架内举行，期待此次韩美元首会谈能为两国启动具体协商注入新的动力。对于朝美对话，他表示，韩美元首已就此广泛交换了意见，双方在韩半岛问题的目标和应对方式上已形成牢固共识。
+
+总统李在明当天上午批准任雄淳任命案 ，此前担任国家安保室第二次长的任雄淳随即被任命为外长，在未举行就职仪式的情况下就启程赴迈阿密，将陪同出席韩美元首会谈。李在明和美国总统特朗普将于当地时间18日在美国佛罗里达州海湖庄园举行会谈。（完）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121711800001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月17日，在仁川国际机场，新任外长任雄淳接受记者采访。 韩联社"></div>
+
+12月17日，在仁川国际机场，新任外长任雄淳接受记者采访。 韩联社
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div><p align="center"><em>韩今年高考6名智能设备作弊考生被禁考十年</em></p>
+
+
+---
 ### 韩今年高考6名智能设备作弊考生被禁考十年
 
 *2026-12-17 11:19｜尹洪京*
@@ -8,11 +92,11 @@
 
 本月10日，国会在全体会议上通过了《高等教育法修正案》，规定对高考重大作弊者取消当次考试成绩，并暂停其未来10年的报考资格。修正案于16日公布施行，2027学年度高考作弊考生也适用该规定。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111906440001300_P4.jpg&q=75" alt="资料图片：11月19日，在世宗市一高考考场，监考员收缴智能设备。本图片与新闻内容无关。 韩联社/联合采访团"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111906440001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：11月19日，在世宗市一高考考场，监考员收缴智能设备。本图片与新闻内容无关。 韩联社/联合采访团"></div>
 
 资料图片：11月19日，在世宗市一高考考场，监考员收缴智能设备。本图片与新闻内容无关。 韩联社/联合采访团
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div><p align="center"><em>韩美防长商定借明年初安保会议推进同盟现代化</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div><p align="center"><em>韩今年高考6名智能设备作弊考生被禁考十年</em></p>
 
 
 ---
@@ -28,11 +112,11 @@
 
 财政经济部指出，中东战事带来的不确定性持续，在高油价推升物价、利率上行及弱势群体就业困难等多重因素叠加下，民生负担恐进一步加重。数据显示，11月居民消费价格同比上涨2.7%，青年就业率已连续31个月下滑，降至2020年以来同期最低水平。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F06%2FPYH2026120603960001300_P4.jpg&q=75" alt="资料图片：街头水果商贩 韩联社"></div><p align="center"><em>资料图片：街头水果商贩 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/06/PYH2026120603960001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：街头水果商贩 韩联社"></div><p align="center"><em>资料图片：街头水果商贩 韩联社</em></p>
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div><p align="center"><em>韩美防长商定借明年初安保会议推进同盟现代化</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div><p align="center"><em>韩今年高考6名智能设备作弊考生被禁考十年</em></p>
 
 
 ---
@@ -46,7 +130,7 @@ lizhengyun@yna.co.kr
 
 此外，大法院当天上午召开由代理院长千大烨主持的例行法官会议。预计会议将审议六项议案，还可能讨论曹喜大被停职的后续应对方案，包括在代理院长体制下如何处理合议庭宣判等司法部门重要工作。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121604520001300_P4.jpg&q=75" alt="资料图片：宪法法院 韩联社"></div><p align="center"><em>资料图片：宪法法院 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121604520001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：宪法法院 韩联社"></div><p align="center"><em>资料图片：宪法法院 韩联社</em></p>
 
 韩最高院院长弹劾案首次庭前会议定于29日
 
@@ -56,9 +140,9 @@ lizhengyun@yna.co.kr
 
 详讯：韩国国会通过最高院院长曹喜大弹劾案
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div>
 
-韩美防长商定借明年初安保会议推进同盟现代化
+韩今年高考6名智能设备作弊考生被禁考十年
 
 
 ---
@@ -80,7 +164,7 @@ lizhengyun@yna.co.kr
 
 国家安保室室长魏圣洛前一日在记者会上表示，此访将寻求两国互利共赢的军工合作模式，助力韩企进军秘鲁市场。他还表示，此访将成为与秘鲁新政府明确人工智能（AI）等领域合作方向的良好契机。继今年7月的南美三国访问和9月的墨西哥访问后，此访也有助于进一步巩固韩国与中南美重要合作伙伴秘鲁的合作网络。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div><p align="center"><em>韩美防长商定借明年初安保会议推进同盟现代化</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div><p align="center"><em>韩今年高考6名智能设备作弊考生被禁考十年</em></p>
 
 
 ---
@@ -100,9 +184,9 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div>
 
-韩美防长商定借明年初安保会议推进同盟现代化
+韩今年高考6名智能设备作弊考生被禁考十年
 
 
 ---
@@ -126,7 +210,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div><p align="center"><em>韩美防长商定借明年初安保会议推进同盟现代化</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div><p align="center"><em>韩今年高考6名智能设备作弊考生被禁考十年</em></p>
 
 
 ---
@@ -136,9 +220,9 @@ lizhengyun@yna.co.kr
 
 KOSPI开盘报5192.30点，较前一交易日上升152.61点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div>
 
-韩美防长商定借明年初安保会议推进同盟现代化
+韩今年高考6名智能设备作弊考生被禁考十年
 
 
 ---
@@ -148,9 +232,9 @@ KOSPI开盘报5192.30点，较前一交易日上升152.61点。
 
 KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div>
 
-韩美防长商定借明年初安保会议推进同盟现代化
+韩今年高考6名智能设备作弊考生被禁考十年
 
 
 ---
@@ -182,9 +266,9 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 2026年12月10日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div>
 
-韩美防长商定借明年初安保会议推进同盟现代化
+韩今年高考6名智能设备作弊考生被禁考十年
 
 2026年12月17日韩国主要报纸头条新闻
 
@@ -204,7 +288,7 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 当地时间12月15日，在美国华盛顿的五角大楼，韩国国防部长官姜信哲（左排左二）和美国防长赫格塞思（右排右三）举行会谈。 华盛顿特派联合记者团（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div><p align="center"><em>韩美防长商定借明年初安保会议推进同盟现代化</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div><p align="center"><em>韩今年高考6名智能设备作弊考生被禁考十年</em></p>
 
 
 ---
@@ -236,7 +320,7 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div><p align="center"><em>韩美防长商定借明年初安保会议推进同盟现代化</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div><p align="center"><em>韩今年高考6名智能设备作弊考生被禁考十年</em></p>
 
 
 ---
@@ -280,7 +364,7 @@ zhanglili456@yna.co.kr
 
 2020年 韩国水原地方法院刑庭对“华城连环杀人案”第8起案件进行重审，判决因该案蒙冤入狱20年的尹成汝无罪。华城连环杀人案的第8起案件发生于1988年9月16日，一名13岁女初中生在京畿道华城市台安邑遭奸杀。警方于次年抓获尹成汝，认定其为凶手，法院对其判处无期徒刑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div><p align="center"><em>韩美防长商定借明年初安保会议推进同盟现代化</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div><p align="center"><em>韩今年高考6名智能设备作弊考生被禁考十年</em></p>
 
 
 ---
@@ -302,7 +386,7 @@ zhanglili456@yna.co.kr
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div><p align="center"><em>韩美防长商定借明年初安保会议推进同盟现代化</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div><p align="center"><em>韩今年高考6名智能设备作弊考生被禁考十年</em></p>
 
 
 ---
@@ -322,9 +406,9 @@ zhanglili456@yna.co.kr
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div>
 
-韩美防长商定借明年初安保会议推进同盟现代化
+韩今年高考6名智能设备作弊考生被禁考十年
 
 演员朴宝剑连续两年被评选为“年度最闪耀艺人”
 
@@ -352,35 +436,9 @@ zhanglili456@yna.co.kr
 
 详讯：朝鲜发射数枚短程弹道导弹 飞行距离超800公里
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217008900038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩今年高考6名智能设备作弊考生被禁考十年"></div>
 
-韩美防长商定借明年初安保会议推进同盟现代化
-
-
----
-### 2026年12月16日韩联社要闻简报
-
-*2026-12-16 17:00｜全寅庆*
-
-▲韩中领导人在美举行双边会晤据韩国总统府青瓦台消息，总统李在明15日在美国迈阿密同中国国家主席习近平单独会晤约16分钟，双方就韩中关系、韩半岛局势等交换意见。李在明呼吁中方继续为实...
-
-据韩国总统府青瓦台消息，总统李在明15日在美国迈阿密同中国国家主席习近平单独会晤约16分钟，双方就韩中关系、韩半岛局势等交换意见。李在明呼吁中方继续为实现韩半岛和平共处与地区稳定发挥建设性作用。
-
-韩国国家安保室长魏圣洛15日宣布，韩国总统李在明将于18日（韩国时间19日上午）在美国佛罗里达州海湖庄园同美国总统特朗普举行会谈。这将是李在明就任以来第四次举行韩美首脑会谈，距上次会谈约三个月。
-
-▲韩美防长在美举行会谈 强调推动同盟现代化
-
-韩国国防部长官姜信哲15日在美国五角大楼同美国防长赫格塞思举行会谈。双方重申韩美同盟牢不可破，强调将推动同盟现代化建设并保持高度战备态势。
-
-▲韩政府计划到2040年淘汰燃煤发电 最多保留9台机组
-
-韩国政府正在研讨到2040年全面关闭燃煤电厂，但将仁川灵兴火电站5、6号机组等最多9台机组指定为安全保障能源，继续保留运行的方案。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216003200881_01_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）同中国国家主席习近平（左三）举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
-
-当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）同中国国家主席习近平（左三）举行会晤。 韩联社/联合采访团（图片严禁转载复制）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div><p align="center"><em>韩美防长商定借明年初安保会议推进同盟现代化</em></p>
+韩今年高考6名智能设备作弊考生被禁考十年
 
 
 ---
@@ -392,61 +450,13 @@ zhanglili456@yna.co.kr
 
 资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
-韩美防长商定借明年初安保会议推进同盟现代化
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 快讯：韩联参称朝鲜向西部海域发射不明飞行器
-
-
----
-### BTS智旻向韩国地方教育厅捐款1亿韩元
-
-*2026-12-16 16:27*
-
-韩联社洪城12月16日电 韩国男团防弹少年团（BTS）成员智旻（朴智旻）向忠清南道教育厅捐赠1亿韩元（约合人民币50万元）奖学金，用于资助当地经济困难的学生。
-
-忠清南道教育厅16日表示，得益于这笔捐款，其所属的教育爱心奖学基金会计划将明年从幼儿园到高中各学段的受助学生人数从今年的334人增至433人，增幅达29.6%。教育厅方面已致信智旻表示感谢。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216003100881_02_i_P4.jpg&q=75" alt="BTS智旻 BIGHIT MUSIC、奈飞供图（图片严禁转载复制）"></div>
-
-BTS智旻 BIGHIT MUSIC、奈飞供图（图片严禁转载复制）
-
-lizhengyun@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div>
-
-韩美防长商定借明年初安保会议推进同盟现代化
-
-
----
-### 韩国四大古宫和朝鲜王陵遗址年度访客首破2000万人次
-
-*2026-12-16 16:23｜张黎莉*
-
-韩联社首尔12月16日电 韩国国家遗产厅宫陵遗址本部16日表示，截至前一天，今年以来参观景福宫、德寿宫、昌德宫、昌庆宫四大宫殿，以及宗庙和朝鲜王陵的游客累计超过2000万人次。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610850001300_P4.jpg&q=75" alt="12月16日，游客游览景福宫。 韩联社"></div><p align="center"><em>12月16日，游客游览景福宫。 韩联社</em></p>
-
-这是古宫和王陵遗址开放以来，年度访客规模首次超过2000万。去年该规模为1781万人次，鉴于即将到来的寒假和圣诞季，访客人数有望继续增加，年度参观人数将进一步刷新纪录。国家遗产厅当天在景福宫举行纪念活动，向游客们赠送了融入韩国传统文化元素的笔、徽章、钥匙扣等礼品。
-
-随着韩国古宫持续受到游客追捧，关于合理调整门票价格的讨论有望提上日程。古宫和王陵的年度访客2023年、2024年和2025年分别为1437.79万人次、1578.01万人次和1781.48万人次，连年创新高，但门票价格已连续20多年原地踏步。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610700001300_P4.jpg&q=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（左二）与游客合影留念。 韩联社"></div>
-
-12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（左二）与游客合影留念。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610710001300_P4.jpg&q=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民与游客合影留念。 韩联社"></div>
-
-12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民与游客合影留念。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610690001300_P4.jpg&q=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（右）向游客赠送纪念品。 韩联社"></div>
-
-12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（右）向游客赠送纪念品。 韩联社
-
-zhanglili456@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div><p align="center"><em>韩美防长商定借明年初安保会议推进同盟现代化</em></p>
 
 
 ---
@@ -466,9 +476,11 @@ zhanglili456@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
-韩美防长商定借明年初安保会议推进同盟现代化
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 李在明再次要求国会提交外长等三名人选听证报告
 
@@ -498,6 +510,12 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 韩美空军举行今年最后一次“双鹰”联演
@@ -515,6 +533,12 @@ lizhengyun@yna.co.kr
 韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -540,6 +564,12 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 简讯：李在明19日将在迈阿密与特朗普举行会谈
@@ -554,6 +584,12 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 简讯：李在明19日将在迈阿密与特朗普举行会谈
 
 
@@ -563,6 +599,12 @@ lizhengyun@yna.co.kr
 *2026-12-16 09:47｜边龙珠*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 快讯：李在明19日将在迈阿密与特朗普举行会谈
 
@@ -596,6 +638,12 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 李在明在G20峰会期间会晤习近平
@@ -613,6 +661,12 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121600460001300_P4.jpg&q=75"></div>
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -636,6 +690,12 @@ lizhengyun@yna.co.kr
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
@@ -651,6 +711,12 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121500630001300_P4.jpg&q=75" alt="资料图片：李在明（中） 韩联社"></div><p align="center"><em>资料图片：李在明（中） 韩联社</em></p>
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
 
@@ -678,6 +744,12 @@ zhanglili456@yna.co.kr
 
 韩国安高官魏圣洛：将力推韩美安全磋商获进展
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 韩联参议长人选：韩美移交战权条件已很成熟
 
 
@@ -697,6 +769,12 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121502190088100_P4.jpg&q=75" alt="当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -720,31 +798,11 @@ zhanglili456@yna.co.kr
 
 韩文体部长官人选：“韩流”有望进一步拓展中国市场
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
----
-### 韩行安、文体两部部长人选听证报告获国会通过
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
-*2026-12-14 11:14｜全寅庆*
-
-韩联社首尔12月14日电 韩国行政安全部长官人选韩俊镐和文化体育观光部长官人选姜由桢的人事听证报告14日在执政党共同民主党的主导下获得国会常任委员会通过。
-
-国会行政安全委员会和文化体育观光委员会当天分别召开全体会议，表决通过针对韩俊镐和姜由桢的人事听证报告。最大在野党国民力量所属议员们在两场会议上均集体离场，反对全会通过报告。
-
-在韩国，长官级（部长级）官员被提名人须经国会人事听证会，但获得任命并不需要国会同意，听证会被认为是“走形式”。须获国会同意的内阁成员只有国务总理一职。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F14%2FPYH2026121405110001300_P4.jpg&q=75" alt="12月14日，国会行政安全委员会召开全会，表决通过韩俊镐人事听证报告。国民力量议员们离开会场，以示反对。 韩联社"></div>
-
-12月14日，国会行政安全委员会召开全会，表决通过韩俊镐人事听证报告。国民力量议员们离开会场，以示反对。 韩联社
-
-韩文体部长官人选：将了解旅游业界对华业务需求
-
-韩情报机构负责人人选反驳“亲华倾向”质疑
-
-韩外长人选：基于韩美合作创造重启与朝对话条件
-
-韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
-
-韩行安、文体两部部长人选听证报告获国会通过
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -766,6 +824,12 @@ zhanglili456@yna.co.kr
 
 韩美国防部门当地时间7日至8日在华盛顿举行核咨商小组第七次会议，重申实现朝鲜无核化是韩美坚定不移的共同目标。 朝鲜劳动党中央委员会总务部长金与正10日发表谈话 ，对该会议结果表示抗议，并主张朝鲜的拥核地位绝对不可侵犯。 朝鲜外务省11日发表声明 ，谴责韩美重申朝鲜无核化目标。（完）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 详讯：韩11月同比新增就业9.4万人 失业率2%
@@ -786,6 +850,12 @@ zhanglili456@yna.co.kr
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 股市收盘:KOSDAQ▼8.00
@@ -793,6 +863,12 @@ zhanglili456@yna.co.kr
 *2026-12-16 15:33｜中文新闻组*
 
 KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -802,6 +878,12 @@ KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 
 KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 15：30外汇汇率:1美元=1350.0韩元
@@ -809,6 +891,12 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 *2026-12-16 15:31｜中文新闻组*
 
 韩元对美元汇率报1350.0，较前一交易日下跌5.6韩元。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 15：30外汇汇率:1美元=1350.0韩元
 
@@ -820,6 +908,12 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 KOSPI开盘报4883.31点，较前一交易日下跌126.73点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▼8.76
@@ -827,6 +921,12 @@ KOSPI开盘报4883.31点，较前一交易日下跌126.73点。
 *2026-12-16 09:01｜中文新闻组*
 
 KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -844,6 +944,12 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
 详讯：韩8月同比新增就业18.4万人 失业率2%
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 股市收盘:KOSDAQ▲6.35
@@ -851,6 +957,12 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 *2026-12-15 15:33｜中文新闻组*
 
 KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -860,6 +972,12 @@ KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
 
 KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 15：30外汇汇率:1美元=1344.4韩元
@@ -867,6 +985,12 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 *2026-12-15 15:30｜中文新闻组*
 
 韩元对美元汇率报1344.4，较前一交易日下跌22.1韩元。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 15：30外汇汇率:1美元=1344.4韩元
 
@@ -878,6 +1002,12 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
 KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲1.21
@@ -885,6 +1015,12 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 *2026-12-15 09:01｜中文新闻组*
 
 KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -910,45 +1046,75 @@ KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
 
 韩11月外储4492.6亿美元 创近4年7个月新高
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
 
----
-### 中国绿地集团将助力韩国济州医疗城项目重启
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
-*2026-12-14 16:24｜李政芸*
-
-韩联社济州12月14日电 韩国济州国际自由城市开发中心（JDC）14日表示，该中心11日在上海与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录（MOU），推动长期停滞的项目重回正轨。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2022%2F01%2F20%2FPYH2022012013040005600_P4.jpg&q=75" alt="资料图片：济州国际自由城市开发中心医疗服务中心 韩联社"></div>
-
-资料图片：济州国际自由城市开发中心医疗服务中心 韩联社
-
-根据备忘录，绿地集团总部将为旗下子公司绿地济州医疗城有限公司（下称“绿地济州”）的康养商业区（Wellness Mall）续建及运营提供支持。双方还将利用绿地集团的海外网络，携手吸引医疗旅游客源。
-
-此前，JDC于10月28日与绿地济州签署资产转让协议，以1480亿韩元（约合人民币7.5亿元）收购后者持有的9宗项目用地（合计约20.5万平方米）及两栋未竣工建筑。绿地济州承诺将至少50%的资产出售所得重新投入占地约3.8万平方米的康养商业区项目。
-
-济州医疗城位于济州道西归浦市，占地约154万平方米，是集医疗、休养等功能于一体的综合医疗园区。绿地济州自2017年起推动开设外资营利性医院，在韩国引发广泛争议。2019年，济州道撤销医院开设许可，项目此后长期陷入停滞。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F14%2FACK20261214002400881_01_i_P4.jpg&q=75" alt="12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）"></div>
-
-12月11日，在上海，韩国济州国际自由城市开发中心与中国绿地集团总部签署加强济州医疗城投资合作的谅解备忘录。 济州国际自由城市开发中心供图（图片严禁转载复制）
-
-lizhengyun@yna.co.kr
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
-### 股市收盘：KOSDAQ▲26.29
+### 2026年12月16日韩联社要闻简报
 
-*2026-12-14 15:33｜中文新闻组*
+*2026-12-16 17:00｜全寅庆*
 
-KOSDAQ收盘报734.17点，较前一交易日上升26.29点。
+▲韩中领导人在美举行双边会晤据韩国总统府青瓦台消息，总统李在明15日在美国迈阿密同中国国家主席习近平单独会晤约16分钟，双方就韩中关系、韩半岛局势等交换意见。李在明呼吁中方继续为实...
+
+据韩国总统府青瓦台消息，总统李在明15日在美国迈阿密同中国国家主席习近平单独会晤约16分钟，双方就韩中关系、韩半岛局势等交换意见。李在明呼吁中方继续为实现韩半岛和平共处与地区稳定发挥建设性作用。
+
+韩国国家安保室长魏圣洛15日宣布，韩国总统李在明将于18日（韩国时间19日上午）在美国佛罗里达州海湖庄园同美国总统特朗普举行会谈。这将是李在明就任以来第四次举行韩美首脑会谈，距上次会谈约三个月。
+
+▲韩美防长在美举行会谈 强调推动同盟现代化
+
+韩国国防部长官姜信哲15日在美国五角大楼同美国防长赫格塞思举行会谈。双方重申韩美同盟牢不可破，强调将推动同盟现代化建设并保持高度战备态势。
+
+▲韩政府计划到2040年淘汰燃煤发电 最多保留9台机组
+
+韩国政府正在研讨到2040年全面关闭燃煤电厂，但将仁川灵兴火电站5、6号机组等最多9台机组指定为安全保障能源，继续保留运行的方案。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216003200881_01_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）同中国国家主席习近平（左三）举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
+
+当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）同中国国家主席习近平（左三）举行会晤。 韩联社/联合采访团（图片严禁转载复制）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
-### 股市收盘：KOSPI▲66.92
+### 韩国四大古宫和朝鲜王陵遗址年度访客首破2000万人次
 
-*2026-12-14 15:32｜中文新闻组*
+*2026-12-16 16:23｜张黎莉*
 
-KOSPI收盘报5131.24点，较前一交易日上升66.92点。
+韩联社首尔12月16日电 韩国国家遗产厅宫陵遗址本部16日表示，截至前一天，今年以来参观景福宫、德寿宫、昌德宫、昌庆宫四大宫殿，以及宗庙和朝鲜王陵的游客累计超过2000万人次。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610850001300_P4.jpg&q=75" alt="12月16日，游客游览景福宫。 韩联社"></div><p align="center"><em>12月16日，游客游览景福宫。 韩联社</em></p>
+
+这是古宫和王陵遗址开放以来，年度访客规模首次超过2000万。去年该规模为1781万人次，鉴于即将到来的寒假和圣诞季，访客人数有望继续增加，年度参观人数将进一步刷新纪录。国家遗产厅当天在景福宫举行纪念活动，向游客们赠送了融入韩国传统文化元素的笔、徽章、钥匙扣等礼品。
+
+随着韩国古宫持续受到游客追捧，关于合理调整门票价格的讨论有望提上日程。古宫和王陵的年度访客2023年、2024年和2025年分别为1437.79万人次、1578.01万人次和1781.48万人次，连年创新高，但门票价格已连续20多年原地踏步。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610700001300_P4.jpg&q=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（左二）与游客合影留念。 韩联社"></div>
+
+12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（左二）与游客合影留念。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610710001300_P4.jpg&q=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民与游客合影留念。 韩联社"></div>
+
+12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民与游客合影留念。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121610690001300_P4.jpg&q=75" alt="12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（右）向游客赠送纪念品。 韩联社"></div>
+
+12月16日，在景福宫，国家遗产厅举行活动，纪念今年访问古宫和王陵的游客突破2000万人次。图为国家遗产厅厅长许民（右）向游客赠送纪念品。 韩联社
+
+zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -973,6 +1139,12 @@ KOSPI收盘报5131.24点，较前一交易日上升66.92点。
 资料图片：2025年12月31日停运的忠清南道泰安火电站1号机组（最靠右） 韩联社/韩国西部发电供图（图片严禁转载复制）
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -1003,6 +1175,12 @@ zhanglili456@yna.co.kr
 2026年12月10日韩国主要报纸头条新闻
 
 2026年12月9日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 2026年12月16日韩国主要报纸头条新闻
 
@@ -1050,6 +1228,12 @@ zhanglili456@yna.co.kr
 
 2020年 韩国佛教庆典活动“燃灯会”（Lantern Lighting Festival in the Republic of Korea）被列入联合国教科文组织《人类非物质文化遗产代表作名录》。联合国教科文组织非物质文化遗产保护政府间委员会在线举行第15次会议，并通过了有关将“燃灯会”入遗的申请。委员会评价称，燃灯会文化传统代代相传并与时俱进，展现出以包容性超越国籍、种族、宗教、残疾界限的文化多元性，并在困难时期为团结社会、攻克难关发挥重要作用。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 尹锡悦涉嫌违法接受民调案下周终审宣判
@@ -1065,6 +1249,12 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F10%2F07%2F27%2FPCM20261007000127990_P4.jpg&q=75" alt="资料图片：尹锡悦（左二）和明泰均（右一） 韩联社"></div>
 
 资料图片：尹锡悦（左二）和明泰均（右一） 韩联社
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -1094,6 +1284,12 @@ zhanglili456@yna.co.kr
 
 当地时间12月14日，在美国迈阿密特朗普国家多拉尔度假村，李在明（居中）出席G20峰会。 韩联社/联合采访团
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 旅德韩国青年勇救坠轨男子 获当地警方感谢信
@@ -1113,6 +1309,12 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215002900881_02_i_P4.jpg&q=75" alt="德国联邦警察局致函感谢崔龙贤。 崔龙贤社交平台截图（图片严禁转载复制）"></div>
 
 德国联邦警察局致函感谢崔龙贤。 崔龙贤社交平台截图（图片严禁转载复制）
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 旅德韩国青年勇救坠轨男子 获当地警方感谢信
 
@@ -1134,6 +1336,12 @@ zhanglili456@yna.co.kr
 
 资料图片：12月14日，韩国政企携手推出的全民人工智能（AI）服务平台——“大家的AI”上线庆祝活动在首尔广津区举行。 韩联社/联合采访团
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 统计：韩国去年一人户家庭占比近四成创新高
@@ -1149,6 +1357,12 @@ zhanglili456@yna.co.kr
 按地区看，一人户家庭占比在首尔最高，为40.5%。其后依次为大田（40.3%）和江原道（40.1%）等。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215002000881_01_i_P4.jpg&q=75" alt="资料图片 韩联社/韩联社TV供图"></div><p align="center"><em>资料图片 韩联社/韩联社TV供图</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -1171,6 +1385,12 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F01%2F15%2FPYH2026011511270088100_P4.jpg&q=75" alt="资料图片：1月15日，在京畿道龙仁市的爱宝乐园，“睿宝”和“辉宝”手捧竹笋大快朵颐，萌态可掬。 韩联社"></div>
 
 资料图片：1月15日，在京畿道龙仁市的爱宝乐园，“睿宝”和“辉宝”手捧竹笋大快朵颐，萌态可掬。 韩联社
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -1197,6 +1417,12 @@ zhanglili456@yna.co.kr
 2026年12月11日韩国主要报纸头条新闻
 
 2026年12月10日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 2026年12月15日韩国主要报纸头条新闻
 
@@ -1246,6 +1472,12 @@ zhanglili456@yna.co.kr
 
 2025年 韩国负责调查前总统尹锡悦等人内乱叛国案的独立检察组公布侦查结果，历时180天共对27名涉案人员提起公诉，尹锡悦等3人被批捕。
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 韩最高院院长弹劾案首次庭前会议定于29日
@@ -1263,6 +1495,12 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F14%2F32%2FPCM20261214000032990_P4.jpg&q=75" alt="资料图片：郑亨植（左）和郑桂先 韩联社"></div><p align="center"><em>资料图片：郑亨植（左）和郑桂先 韩联社</em></p>
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
 
 
 ---
@@ -1288,6 +1526,12 @@ zhanglili456@yna.co.kr
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>
+
 
 ---
 ### 韩宪院就最高院院长弹劾案首开法官会议
@@ -1307,3 +1551,9 @@ zhanglili456@yna.co.kr
 12月14日，宪法法院院长金尚焕正准备上班。 韩联社
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121716710088100_P2.jpg?w=1200&ssl=1&quality=75" alt="朝鲜驻华使馆降半旗"></div><p align="center"><em>朝鲜驻华使馆降半旗</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715240088100_P2.jpg?w=1200&ssl=1&quality=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714760088100_P2.jpg?w=1200&ssl=1&quality=75" alt="新任外长任雄淳启程赴美"></div><p align="center"><em>新任外长任雄淳启程赴美</em></p>

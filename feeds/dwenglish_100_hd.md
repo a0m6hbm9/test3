@@ -208,6 +208,16 @@ Never before has so much cocaine been produced, consumed and seized worldwide. E
 
 
 ---
+### AfD control of eastern state tests postwar consensus in Germany
+
+*2026-12-15 22:06*
+
+Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.
+
+標籤：World
+
+
+---
 ### How Germany wants to attract more people to voluntary service
 
 *2026-12-15 19:15*
@@ -785,16 +795,6 @@ In Afghanistan, Roya Karimi escaped a forced marriage. In Norway, she's built a 
 Germany has long sought to remember Nazi-era crimes to avert future atrocities. But as the far-right Alternative for Germany (AfD) gains clout, historians, survivors and minority groups warn the past is being questioned.
 
 標籤：Germany
-
-
----
-### Germany: 'White Tiger' online abuser gets over 9 years in jail
-
-*2026-12-07 10:47*
-
-A German-Iranian man has been convicted of abusing children and young people online, causing one to kill themselves.
-
-標籤：News
 
 
 ---

@@ -1,10 +1,90 @@
+### 哈尔滨濒死病猪事件持续发酵 再敲中国食品安全警钟
+
+*2026-12-17 03:23｜Jason Fang*
+
+近日，上海一家官媒发布了一篇罕见的调查报道，揭露了中国东北黑龙江省首府哈尔滨两家屠宰场宰杀并销售濒死及患病生猪的丑闻，事件再次引发公众对中国食品安全的强烈关注与不满。
+
+隶属于中国共产党上海市委的“上海报业集团”旗下的网络媒体澎湃新闻报道称，位于哈尔滨的两家私营屠宰场，从猪贩手中低价收购濒死或患病生猪。
+
+报道指称，这两家屠宰场通过伪造记录，将病猪、濒死猪谎报为健康生猪，随后将肉品销往本地及全国各地，用于人类食用或制作宠物食品。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/5fd1f8aa472b54e899f5fc6bf3e70b15?w=800&ssl=1&quality=75" alt="Pigs covered in what appear to be red spots hang from metal racks"></div><p align="center"><em>Pigs covered in what appear to be red spots hang from metal racks</em></p>
+
+据称，哈尔滨的两家私营屠宰场宰杀并出售了病猪或濒死生猪。 ( Weibo )
+
+其中一家涉事企业——哈尔滨福润食品有限公司，在今年3月曾被指定为哈尔滨市呼兰区的猪肉定点屠宰场及肉品供应商，这意味着它已获得官方批准并持有生猪屠宰许可。
+
+澎湃新闻报道指出，这些患病或濒死的生猪可能携带多种疾病。
+
+屠宰场监控摄像头拍摄的画面显示，许多生猪身上带有红色斑块和斑点，部分生猪甚至长有明显的肿瘤。
+
+澳大利亚广播公司（ABC）尚未对上述指控进行独立核实。
+
+目前，澎湃新闻的网站及其社交媒体账号上已无法找到最初的报道和视频。
+
+然而，这些涉嫌违规的行为已被广泛报道，多家官媒也进行了跟进，并在中国互联网上引发了网民的强烈抨击。
+
+有网民评论称，这或许解释了为何市场上猪肉价格如此低廉。
+
+还有网民表示，在看过视频后，再也不敢吃猪肉了。
+
+许多网民对记者及媒体机构耗时数月进行调查表示感谢，同时也质疑为何公众现在无法再查阅最初的报道和视频资料。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/b3c1a951dbef0b4a686f3565f24c1a4d?w=800&ssl=1&quality=75" alt="Pigs covered in what appear to be red spots hang from metal racks while a worker cuts them up."></div><p align="center"><em>Pigs covered in what appear to be red spots hang from metal racks while a worker cuts them up.</em></p>
+
+一些病猪身上似乎布满了红色斑块与斑点。 ( Weibo )
+
+该报道发布次日，哈尔滨市政府发表了情况通报中称，涉事责任人已被“控制”，并将依法受到严肃处理。
+
+官方表示，涉事屠宰场现场已被查封，相关调查工作仍在进行中。然而，许多网民仍在不断提出疑问，例如：这种违规操作持续了多久？由此制成了哪些产品？这些问题猪肉销往了何处？食品安全规范是否得到了有效监管？
+
+一些人甚至要求撤职哈尔滨的相关政府官员的职务。
+
+此次丑闻也再次引发了人们对食品安全的担忧。
+
+在中国，食品安全多年来一直是公众关注的焦点；而中央政府对于媒体曝光此类丑闻的态度，似乎也变得更加包容。
+
+今年8月，一位博主发布了一段视频，显示有工人在装车前，将刚采收的大白菜浸泡在一种据称含有甲醛，即一种已知致癌物的溶液中。
+
+两年前，《新京报》也曾披露，一些罐车在运输工业化学品后，未经彻底清洗便直接用于运载食用油。
+
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/852bac56a50d5b365beb3f529d7d12b3?w=800&ssl=1&quality=75" alt="A factory where freshly slaughtered pigs hang in rows."></div><p align="center"><em>A factory where freshly slaughtered pigs hang in rows.</em></p>
+
+“澎湃新闻”报道中展示的屠宰场所显得脏乱不堪。 ( Weibo )
+
+熟悉中国食品安全问题的澳大利亚兽医科学家、总部位于堪培拉的食品安全信息委员会（Food Safety Information Council）主席斯科特·克雷拉（Scott Crerar）指出，在监管与执法之间似乎出现了脱节。
+
+他说：“这篇媒体报道尤其令人担忧，因为在动物进入屠宰场之前，似乎既没有进行检验，也无法确保它们确实健康。”
+
+“在监管和质量把控方面，存在着不当操作和监管疏漏。”
+
+克雷拉博士表示，这种做法不仅对食用这些猪肉的消费者构成风险，也威胁到了中国各地的动物健康。
+
+他解释道：“动物身上存在多种人畜共患疾病。如果肉类未煮熟，或者人们在接触、加工肉类的过程中，都可能导致病原体传染给人类。”
+
+“将这些肉类运往中国其他地区，也可能导致这些动物疾病随之扩散到其他地方。”
+
+他认为，这起丑闻还可能削弱公众信心，并导致猪肉销量在相当长的一段时间内出现下滑。
+
+澳大利亚农业、渔业和林业部（Department of Agriculture, Fisheries and Forestry）发言人表示，澳大利亚仅允许从中国进口符合其进口要求的猪肉及猪肉制品，前提是这些产品已“经过充分加工，足以管控动物生物安全风险”。
+
+该发言人指出，这包括符合人类食用加工要求的特定罐装猪肉产品，以及经过有效处理的宠物饲料。
+
+该发言人还表示：“该部门密切监测全球动物疫病形势（包括疫情爆发情况），并在必要时修订进口条件，以应对经评估后生物安全风险的变化。”
+
+Government and Politics
+
+標籤：ABC中文、中国、猪肉、病猪、斌死猪、屠宰、食品安全
+
+
+---
 ### 中方称特朗普向习近平表态：愿对华出口更多芯片
 
 *2026-12-17 00:22｜Xiaoning Mo*
 
 据报特朗普释放信号，愿向中国出口更多芯片。美中两国元首在迈阿密举行私人晚宴，为一年来的高层会晤画上句号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd3d7a404c3c8d58d5b2551ff3e716847&q=75" alt="Two men in suits stand next to each other looking neutrally at the camera"></div><p align="center"><em>Two men in suits stand next to each other looking neutrally at the camera</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/d3d7a404c3c8d58d5b2551ff3e716847?w=800&ssl=1&quality=75" alt="Two men in suits stand next to each other looking neutrally at the camera"></div><p align="center"><em>Two men in suits stand next to each other looking neutrally at the camera</em></p>
 
 特朗普与习近平在迈阿密的特朗普国家多拉尔高尔夫俱乐部共进晚餐。 ( Reuters: Jonathan Ernst )
 
@@ -32,7 +112,7 @@
 
 记者事后也没有机会向任何一位领导人提问。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd71ab0322758f9ce413ba855838004c2&q=75" alt="A group of world leaders posing for a photo on the red carpet."></div><p align="center"><em>A group of world leaders posing for a photo on the red carpet.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/d71ab0322758f9ce413ba855838004c2?w=800&ssl=1&quality=75" alt="A group of world leaders posing for a photo on the red carpet."></div><p align="center"><em>A group of world leaders posing for a photo on the red carpet.</em></p>
 
 G20领导人在佛罗里达州多拉尔合影。 ( Reuters: Jonathan Ernst )
 
@@ -48,7 +128,7 @@ G20领导人在佛罗里达州多拉尔合影。 ( Reuters: Jonathan Ernst )
 
 但亚洲协会美中关系中心主任夏伟（Orville Schell）表示，他曾现场参加过三次特习峰会，但"没有任何重大问题得到解决，甚至没有得到有实质意义的讨论"。夏伟说："每次峰会的目的似乎更多是营造两人关系热络的表象，并确保下一次峰会不受干扰，而不是解决任何真正造成两国分歧的重大问题。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F542468169407059fda724475beea1eed&q=75" alt="Two men and a woman dressed in formal attire posing for a photo on the red carpet"></div><p align="center"><em>Two men and a woman dressed in formal attire posing for a photo on the red carpet</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/542468169407059fda724475beea1eed?w=800&ssl=1&quality=75" alt="Two men and a woman dressed in formal attire posing for a photo on the red carpet"></div><p align="center"><em>Two men and a woman dressed in formal attire posing for a photo on the red carpet</em></p>
 
 特朗普与夫人梅拉尼娅欢迎习近平出席G20峰会晚宴。 ( Reuters: Jonathan Ernst )
 
@@ -58,7 +138,7 @@ G20领导人在佛罗里达州多拉尔合影。 ( Reuters: Jonathan Ernst )
 
 他说：“他们设立了一个人工智能安全小组，用于通报重大事件，但除了最初的宣布之外，这一构想再无进展。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F604d7ca1d03555e155779d11fa6bc88f&q=75" alt="Two men in suits shaking hands firmly"></div><p align="center"><em>Two men in suits shaking hands firmly</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/604d7ca1d03555e155779d11fa6bc88f?w=800&ssl=1&quality=75" alt="Two men in suits shaking hands firmly"></div><p align="center"><em>Two men in suits shaking hands firmly</em></p>
 
 特朗普与习近平在G20聚焦能源领域的第二次全体会议上握手。 ( Reuters: Jonathan Ernst )
 
@@ -98,7 +178,7 @@ G20领导人在佛罗里达州多拉尔合影。 ( Reuters: Jonathan Ernst )
 
 沈易欣被控蓄意从事外国干预活动，被指“主动联系”中国国家安全部，收集香港民主活动人士、宗教领袖、澳政府官员的详细资料。他出生于中国，在澳大利亚留学并于2015年入籍，多年来在澳经营企业，曾协助中国超高净值家族和企业家移民澳大利亚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc3d483b557f5d808553356f2ac28f93e&q=75" alt="一名穿西装戴眼镜的中年男子。"></div><p align="center"><em>一名穿西装戴眼镜的中年男子。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/c3d483b557f5d808553356f2ac28f93e?w=800&ssl=1&quality=75" alt="一名穿西装戴眼镜的中年男子。"></div><p align="center"><em>一名穿西装戴眼镜的中年男子。</em></p>
 
 沈易欣被控蓄意从事外国干预活动，以及明知故犯地协助外国情报机构。 ( LinkedIn: Yixin Shen )
 
@@ -124,7 +204,7 @@ G20领导人在佛罗里达州多拉尔合影。 ( Reuters: Jonathan Ernst )
 
 一宗涉及不公平解雇的澳大利亚公平工作委员会（Fair Work）案件称，沈易欣是这家悉尼公司的老板，也被称为“Fernando”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F58d6301b68f1c80cac95f9363c00eeab&q=75" alt="A man in glasses, a pink shirt and blue tie with a man in a white shirt and blue tie."></div><p align="center"><em>A man in glasses, a pink shirt and blue tie with a man in a white shirt and blue tie.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/58d6301b68f1c80cac95f9363c00eeab?w=800&ssl=1&quality=75" alt="A man in glasses, a pink shirt and blue tie with a man in a white shirt and blue tie."></div><p align="center"><em>A man in glasses, a pink shirt and blue tie with a man in a white shirt and blue tie.</em></p>
 
 “Fernando Shen”的领英页面头像是一张与澳大利亚前总理阿博特合影。 ( LinkedIn: Fernando Shen )
 
@@ -178,7 +258,7 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 
 中国引领人形机器人产业发展，但新的出口贸易限制揭示出两个超级大国之间日益加剧的紧张关系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa028ccea96d8dfd92be178a2c0abd061&q=75" alt="从时装秀到体育赛事，人形机器人已经出现在各种场合。"></div><p align="center"><em>从时装秀到体育赛事，人形机器人已经出现在各种场合。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/a028ccea96d8dfd92be178a2c0abd061?w=800&ssl=1&quality=75" alt="从时装秀到体育赛事，人形机器人已经出现在各种场合。"></div><p align="center"><em>从时装秀到体育赛事，人形机器人已经出现在各种场合。</em></p>
 
 从时装秀到体育赛事，人形机器人已经出现在各种场合。 ( Reuters: Kim Hong-Ji )
 
@@ -204,7 +284,7 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 
 根据9月在中国举行的一场行业会议上公布的数据，五家中国企业如今合计占全球人形机器人出货量的74%。王兴兴创办的宇树科技（Unitree Robotics）是其中之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F779ab8e683482489bfa00cacdfab9248&q=75" alt="A robot dog with a gun attached to it fires into a dark doorway as a man with a gun stands to its left"></div><p align="center"><em>A robot dog with a gun attached to it fires into a dark doorway as a man with a gun stands to its left</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/779ab8e683482489bfa00cacdfab9248?w=800&ssl=1&quality=75" alt="A robot dog with a gun attached to it fires into a dark doorway as a man with a gun stands to its left"></div><p align="center"><em>A robot dog with a gun attached to it fires into a dark doorway as a man with a gun stands to its left</em></p>
 
 萨尔瓦多总统分享了一段视频，显示一只机器狗上月在海地的突袭行动中与该国军队一同开火。 ( Supplied: X: Nayib Bukele )
 
@@ -226,7 +306,7 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 
 不过她补充说这个行业仍处于早期阶段，中国出口管制带来的直接经济影响“相对有限”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff6cd3573ed43ec3c772174a432d8099b&q=75" alt="A humanoid robot stands next to a large metal cargo container on wheels"></div><p align="center"><em>A humanoid robot stands next to a large metal cargo container on wheels</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/f6cd3573ed43ec3c772174a432d8099b?w=800&ssl=1&quality=70" alt="A humanoid robot stands next to a large metal cargo container on wheels"></div><p align="center"><em>A humanoid robot stands next to a large metal cargo container on wheels</em></p>
 
 日本航空今年早些时候在东京羽田机场启动人形机器人试验，协助搬运货舱内的重型货柜。 ( Supplied: Japan Airlines )
 
@@ -242,7 +322,7 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 昆士兰科技大学机器人学教授乔纳森·罗伯茨（Jonathan Roberts）说，自动驾驶汽车、手机和智能家居设备已经能够收集敏感数据。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F094297735dbf8748fd282684e00367ca&q=75" alt="Black and white humanoid robots stand on display behind a black table"></div><p align="center"><em>Black and white humanoid robots stand on display behind a black table</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/094297735dbf8748fd282684e00367ca?w=800&ssl=1&quality=75" alt="Black and white humanoid robots stand on display behind a black table"></div><p align="center"><em>Black and white humanoid robots stand on display behind a black table</em></p>
 
 特斯拉的Optimus人形机器人似乎将成为该公司未来的关键部分。 ( Reuters: Go Nakamura )
 
@@ -268,7 +348,7 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 她说，中国能制造价格实惠的机器人，并不意味着它们能在陌生环境中可靠地完成复杂任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2158c6e349de786610c0d4a33788389d&q=75" alt="A red robot lays on a blue floor on fire with bright orange sparks coming from its body"></div><p align="center"><em>A red robot lays on a blue floor on fire with bright orange sparks coming from its body</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/2158c6e349de786610c0d4a33788389d?w=800&ssl=1&quality=75" alt="A red robot lays on a blue floor on fire with bright orange sparks coming from its body"></div><p align="center"><em>A red robot lays on a blue floor on fire with bright orange sparks coming from its body</em></p>
 
 在中国举行的2026年世界人形机器人运动会上，荣耀公司的“闪电”人形机器人在100米赛跑后起火。 ( Reuters: Tingshu Wang )
 
@@ -300,7 +380,7 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 本周，金正恩与习近平在中国举行会晤，这是这位朝鲜领导人首次对中国进行国事访问，两位领导人举行了约两个小时的会谈。这次会晤取得了什么成果？又将带来哪些变化？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fce379bb61ef1891f6ba31bfc05b0b0c2&q=75" alt="两名身穿西装、打着领带的男子在仪仗队旁沿着红地毯行走。"></div><p align="center"><em>两名身穿西装、打着领带的男子在仪仗队旁沿着红地毯行走。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/ce379bb61ef1891f6ba31bfc05b0b0c2?w=800&ssl=1&quality=75" alt="两名身穿西装、打着领带的男子在仪仗队旁沿着红地毯行走。"></div><p align="center"><em>两名身穿西装、打着领带的男子在仪仗队旁沿着红地毯行走。</em></p>
 
 习近平在北京以高规格仪仗欢迎金正恩到访。 ( Reuters: Korean Central News Agency )
 
@@ -318,7 +398,7 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 专家表示，对于金正恩而言，本周为期两天的访华行程，部分目的在于平衡朝鲜与中俄之间的关系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb5c44b481ed0b090ee2ed619e91ff869&q=75" alt="Xi Jinping and Kim Jong Un walk together along a decorated red carpet."></div><p align="center"><em>Xi Jinping and Kim Jong Un walk together along a decorated red carpet.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/b5c44b481ed0b090ee2ed619e91ff869?w=800&ssl=1&quality=75" alt="Xi Jinping and Kim Jong Un walk together along a decorated red carpet."></div><p align="center"><em>Xi Jinping and Kim Jong Un walk together along a decorated red carpet.</em></p>
 
 习近平于2026年6月8日对朝鲜平壤进行国事访问，朝中社发布。 ( Reuters: Korean Central News Agency )
 
@@ -338,7 +418,7 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 近年来，平壤通过向俄罗斯提供士兵和武器支援俄乌战争，换取经济支持，因此与俄罗斯的关系愈发密切。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F531bc2f33a9c9700783e54d23af802e4&q=75" alt="Four men walk down a pathway enclosed by a trellis with roses growing through the lattice"></div><p align="center"><em>Four men walk down a pathway enclosed by a trellis with roses growing through the lattice</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/531bc2f33a9c9700783e54d23af802e4?w=800&ssl=1&quality=75" alt="Four men walk down a pathway enclosed by a trellis with roses growing through the lattice"></div><p align="center"><em>Four men walk down a pathway enclosed by a trellis with roses growing through the lattice</em></p>
 
 普京和金正恩在朝鲜平壤锦绣山迎宾馆。 ( Reuters: KCNA/File )
 
@@ -362,7 +442,7 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 “金正恩显然是在借此大力赞扬习近平主办习近平、特朗普和普京三方峰会这一举措，”黑斯廷斯教授说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe33510f83015bab2a79683ad36b1f8a1&q=75" alt="Two women and two men stand side by side on a red carpet in front of the Chinese and North Korean flags"></div><p align="center"><em>Two women and two men stand side by side on a red carpet in front of the Chinese and North Korean flags</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/e33510f83015bab2a79683ad36b1f8a1?w=800&ssl=1&quality=75" alt="Two women and two men stand side by side on a red carpet in front of the Chinese and North Korean flags"></div><p align="center"><em>Two women and two men stand side by side on a red carpet in front of the Chinese and North Korean flags</em></p>
 
 中国国家主席习近平和夫人彭丽媛在国事访问期间欢迎朝鲜领导人金正恩及夫人李雪主。 ( CCTV via Reuters )
 
@@ -376,7 +456,7 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 他说，这反映出北京优先事项正在发生变化。当前，中国似乎将维持与平壤的密切政治关系置于推动朝鲜无核化之上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F42f5e8327b7b711214ddb9e2bc1e8312&q=75" alt="Military officials look at nuclear sub with red star on its front"></div><p align="center"><em>Military officials look at nuclear sub with red star on its front</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/42f5e8327b7b711214ddb9e2bc1e8312?w=800&ssl=1&quality=75" alt="Military officials look at nuclear sub with red star on its front"></div><p align="center"><em>Military officials look at nuclear sub with red star on its front</em></p>
 
 朝鲜领导人金正恩出席朝鲜一艘新型战术核攻击潜艇的下水仪式。 ( Reuters: KCNA news agency )
 
@@ -412,7 +492,7 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 黄仁勋重返英伟达，在中国大陆和台湾受到欢迎，而西方媒体则在继续调查美国芯片如何可能绕过出口管制，流入中国客户手中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbc82f7c99e9ee685b0c004fae96816ff&q=75" alt="退休人士沃尔特·林（Walter Lim）在温哥华与一名“黄乐”的模仿者合影，他在黄仁勋模仿大赛中夺冠。"></div><p align="center"><em>退休人士沃尔特·林（Walter Lim）在温哥华与一名“黄乐”的模仿者合影，他在黄仁勋模仿大赛中夺冠。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/bc82f7c99e9ee685b0c004fae96816ff?w=800&ssl=1&quality=75" alt="退休人士沃尔特·林（Walter Lim）在温哥华与一名“黄乐”的模仿者合影，他在黄仁勋模仿大赛中夺冠。"></div><p align="center"><em>退休人士沃尔特·林（Walter Lim）在温哥华与一名“黄乐”的模仿者合影，他在黄仁勋模仿大赛中夺冠。</em></p>
 
 退休人士沃尔特·林（Walter Lim）在温哥华与一名“黄乐”的模仿者合影，他在黄仁勋模仿大赛中夺冠。 ( Reuters: Chris Helgren )
 
@@ -434,7 +514,7 @@ Megaspeed是一家总部位于新加坡的云计算公司，也是英伟达丑�
 
 Megaspeed曾是英伟达的客户。英伟达是全球领先的美国科技公司，以设计和生产图形处理器（GPU）而闻名，其硬件和软件对人工智能发展至关重要。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2d22ecce11fc1fdb6ce2477f335f7120&q=75" alt="Two large silver cards inside a computer server with the brand Nvidia."></div><p align="center"><em>Two large silver cards inside a computer server with the brand Nvidia.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/2d22ecce11fc1fdb6ce2477f335f7120?w=800&ssl=1&quality=75" alt="Two large silver cards inside a computer server with the brand Nvidia."></div><p align="center"><em>Two large silver cards inside a computer server with the brand Nvidia.</em></p>
 
 英伟达的芯片被广泛用于开发人工智能模型。 ( Reuters: Ann Wang )
 
@@ -450,7 +530,7 @@ Megaspeed曾是英伟达的客户。英伟达是全球领先的美国科技公�
 
 英国《金融时报》的 报道 指出，一个与黄乐有关联的复杂公司网络涉嫌协助走私英伟达芯片。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa807729c96957427c1e77cd254673d1b&q=75" alt="Jensen Huang in a black leather jacket leaning over to speak with a man in a blue checked shirt, while sitting next to a woman."></div><p align="center"><em>Jensen Huang in a black leather jacket leaning over to speak with a man in a blue checked shirt, while sitting next to a woman.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/a807729c96957427c1e77cd254673d1b?w=800&ssl=1&quality=75" alt="Jensen Huang in a black leather jacket leaning over to speak with a man in a blue checked shirt, while sitting next to a woman."></div><p align="center"><em>Jensen Huang in a black leather jacket leaning over to speak with a man in a blue checked shirt, while sitting next to a woman.</em></p>
 
 据报道，黄乐在中国数据中心行业中被称为“黄仁勋的私人助理”。 ( Supplied: NetThunder/LinkedIn )
 
@@ -488,7 +568,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 尽管黄乐的名字在中国社交媒体上并未被屏蔽，但有关她涉嫌从事间谍活动的讨论却受到严格限制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3e67ba83ed31d922b1c0ea4ef9911c54&q=75" alt="Jensen, white hair and glasses and Alice, in a yellow dress hold and look at each other in dark venue, surrounded by crowds."></div><p align="center"><em>Jensen, white hair and glasses and Alice, in a yellow dress hold and look at each other in dark venue, surrounded by crowds.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/3e67ba83ed31d922b1c0ea4ef9911c54?w=800&ssl=1&quality=75" alt="Jensen, white hair and glasses and Alice, in a yellow dress hold and look at each other in dark venue, surrounded by crowds."></div><p align="center"><em>Jensen, white hair and glasses and Alice, in a yellow dress hold and look at each other in dark venue, surrounded by crowds.</em></p>
 
 在中国受到严格审查的社交媒体上，讨论焦点集中在黄乐与黄仁勋的婚外情上。 ( Reuters: Ann Wang, file photo )
 
@@ -500,7 +580,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 截至周三一早，相关话题标签在微博上的阅读量超过三亿，讨论量超过10万。约300家新闻机构，包括官方媒体新华社和央视，都报道了此事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffcbaf952a49fa0e14eb58b740294fddf&q=75" alt="A composite image of screen grabs of social media posts."></div><p align="center"><em>A composite image of screen grabs of social media posts.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/fcbaf952a49fa0e14eb58b740294fddf?w=800&ssl=1&quality=75" alt="A composite image of screen grabs of social media posts."></div><p align="center"><em>A composite image of screen grabs of social media posts.</em></p>
 
 中国社交媒体上，关于黄仁勋与黄乐之间关系的讨论相当热烈。 ( RedNote and Douyin )
 
@@ -530,7 +610,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 习近平、特朗普与普京在深圳举行历史性峰会，随后发表了一份仅有五段话的《中俄美元首和平宣言》，提出国家官员享有豁免，国际刑事法院不得滥用管辖权。宣言没有提及俄乌战争，也没有提及美国与伊朗的冲突。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3606561ce952197a47a2115ff0b4df33&q=75" alt="中美俄峰会"></div><p align="center"><em>中美俄峰会</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/3606561ce952197a47a2115ff0b4df33?w=800&ssl=1&quality=75" alt="中美俄峰会"></div><p align="center"><em>中美俄峰会</em></p>
 
 中国高度评价这次“和平峰会”，称其意义重大，影响深远，“是载入史册的标志性事件”。 ( Win McNamee/Pool via Reuters )
 
@@ -542,7 +622,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 会晤结束后，各方反应也迅速而分化。特朗普称会谈“大获成功”。普京一边炫耀外交收获，一边就克里米亚大桥再度遇袭发出强硬警告。欧洲盟友则忙于切割“雅尔塔”式的联想。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3c3e074cc8db7355a022629e71f80cf2&q=75" alt="Vladimir Putin, Xi Jinping and Donald Trump sit around a large table."></div><p align="center"><em>Vladimir Putin, Xi Jinping and Donald Trump sit around a large table.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/3c3e074cc8db7355a022629e71f80cf2?w=800&ssl=1&quality=75" alt="Vladimir Putin, Xi Jinping and Donald Trump sit around a large table."></div><p align="center"><em>Vladimir Putin, Xi Jinping and Donald Trump sit around a large table.</em></p>
 
 习近平主持三方峰会。 ( Sputnik: Vyacheslav Prokofyev via Reuters )
 
@@ -562,7 +642,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 他说习近平在“构想”上与他看法一致，“但与此同时，让一个人说‘我们有4000枚核武器，我们削减一半’，是很难做到的”。他表示会继续提这件事，“因为这件事应该做，但在心理上很难做到”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Facfe77eab015558f7c26716a40cec6fd&q=75" alt="习近平与特朗普"></div><p align="center"><em>习近平与特朗普</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/acfe77eab015558f7c26716a40cec6fd?w=800&ssl=1&quality=75" alt="习近平与特朗普"></div><p align="center"><em>习近平与特朗普</em></p>
 
 特朗普在参加三方峰会之前与习近平举行了双边会晤。 ( Mark Schiefelbein/Pool via Reuters )
 
@@ -576,7 +656,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 “美国根本不可能大规模的来降低点关税，”他说，“可能唯一能够达成一些协议的就是地区安全方面的。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2dd732581fb67bac1d5414d884aae7ae&q=75" alt="普京记者会"></div><p align="center"><em>普京记者会</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/2dd732581fb67bac1d5414d884aae7ae?w=800&ssl=1&quality=75" alt="普京记者会"></div><p align="center"><em>普京记者会</em></p>
 
 普京称特朗普总统似乎真心致力于结束乌克兰战争。 ( Reuters: Maxim Shemetov/Pool )
 
@@ -604,7 +684,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 特朗普通过电话参加了会议。他对路透社说，自己传达的信息是：“普京总统想达成协议，他们想达成协议，每个人都想达成协议，那就达成协议吧。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9d8b0ec3d8b6f06dd65c813a01590695&q=75" alt="Donald Trump and Vladimir Putin shake hands."></div><p align="center"><em>Donald Trump and Vladimir Putin shake hands.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/9d8b0ec3d8b6f06dd65c813a01590695?w=800&ssl=1&quality=75" alt="Donald Trump and Vladimir Putin shake hands."></div><p align="center"><em>Donald Trump and Vladimir Putin shake hands.</em></p>
 
 特朗普称普京为他的“朋友”。 ( Reuters: Sputnik/Vyacheslav Prokofyev )
 
@@ -624,7 +704,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 不过他在会后对记者强调，欧洲必须被纳入和谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F110b42af1a018b233a7cccbcd15e512f&q=75" alt="Donald Trump, Xi Jinping and Vladimir Putin side by side in front of their country's flag."></div><p align="center"><em>Donald Trump, Xi Jinping and Vladimir Putin side by side in front of their country's flag.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/110b42af1a018b233a7cccbcd15e512f?w=800&ssl=1&quality=75" alt="Donald Trump, Xi Jinping and Vladimir Putin side by side in front of their country's flag."></div><p align="center"><em>Donald Trump, Xi Jinping and Vladimir Putin side by side in front of their country's flag.</em></p>
 
 习近平、特朗普和普京在举行三方会晤前合影。 ( Reuters: Win McNamee )
 
@@ -654,7 +734,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 阿尔巴尼斯警告，乌克兰和中东等地的冲突正在推高通胀，加重家庭预算压力，并表示欢迎三方会晤，希望取得“符合世界利益的积极成果”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9ac69164fceb37a8553c5614da8c4491&q=75" alt="澳大利亚总理阿尔巴尼斯与中国国家主席习近平在深圳举行双边会晤。"></div><p align="center"><em>澳大利亚总理阿尔巴尼斯与中国国家主席习近平在深圳举行双边会晤。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/9ac69164fceb37a8553c5614da8c4491?w=800&ssl=1&quality=75" alt="澳大利亚总理阿尔巴尼斯与中国国家主席习近平在深圳举行双边会晤。"></div><p align="center"><em>澳大利亚总理阿尔巴尼斯与中国国家主席习近平在深圳举行双边会晤。</em></p>
 
 澳大利亚总理阿尔巴尼斯与中国国家主席习近平在深圳举行双边会晤。 ( Lintao Zhang/Pool via Reuters )
 
@@ -688,7 +768,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 一名中国外卖骑手之死，在中文社交媒体上引发了一场争论：墨尔本是否配得上“全球最宜居城市之一”的美誉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F347b245bfdc67ab5b45eeafcd443dfbc&q=75" alt="一名外卖骑手之死，再度引发了人们对墨尔本治安的讨论。"></div><p align="center"><em>一名外卖骑手之死，再度引发了人们对墨尔本治安的讨论。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/347b245bfdc67ab5b45eeafcd443dfbc?w=800&ssl=1&quality=75" alt="一名外卖骑手之死，再度引发了人们对墨尔本治安的讨论。"></div><p align="center"><em>一名外卖骑手之死，再度引发了人们对墨尔本治安的讨论。</em></p>
 
 一名外卖骑手之死，再度引发了人们对墨尔本治安的讨论。 ( ABC News: Jarrod Fankhauser )
 
@@ -706,7 +786,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 墨尔本并非第一次被称为“小哥谭”或“犯罪之都”。每当发生严重暴力袭击，这类说法常常会在社交媒体上再度浮现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F040cf680915f75b3557ce8c676c13844&q=75" alt="A memorial covered with bouquets of flowers, candles and handwritten messages."></div><p align="center"><em>A memorial covered with bouquets of flowers, candles and handwritten messages.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/040cf680915f75b3557ce8c676c13844?w=800&ssl=1&quality=70" alt="A memorial covered with bouquets of flowers, candles and handwritten messages."></div><p align="center"><em>A memorial covered with bouquets of flowers, candles and handwritten messages.</em></p>
 
 有的人将墨尔本称为“犯罪之都”。 ( ABC News: Jason Fang )
 
@@ -720,7 +800,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 他说，他把监控录像交给了警方，此后再无下文。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F997c7553923a285576093f9be23862bb&q=60" alt="A composite image showing damage to a fence and a broken copper pipe."></div><p align="center"><em>A composite image showing damage to a fence and a broken copper pipe.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/997c7553923a285576093f9be23862bb?w=800&ssl=1&quality=60" alt="A composite image showing damage to a fence and a broken copper pipe."></div><p align="center"><em>A composite image showing damage to a fence and a broken copper pipe.</em></p>
 
 杨先生位于Heidelberg West的投资房被人闯入，围栏遭到破坏，热水器的铜管零件被盗。 ( Supplied: Garrick Yang )
 
@@ -742,7 +822,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 他还说，这可能对人们是否选择在墨尔本居住、留学或投资产生相当大的影响，至少在未来一两年内如此。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2951c5a2db40db2d5136e4666b278f9e&q=75" alt="A middle-aged man wearing glasses and a suit"></div><p align="center"><em>A middle-aged man wearing glasses and a suit</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/2951c5a2db40db2d5136e4666b278f9e?w=800&ssl=1&quality=70" alt="A middle-aged man wearing glasses and a suit"></div><p align="center"><em>A middle-aged man wearing glasses and a suit</em></p>
 
 黄松山教授表示，墨尔本的城市形象可能受损，影响有意前来求学、工作或移民的人士对这座城市的看法。 ( Supplied: Sam Huang )
 
@@ -770,7 +850,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 然而，墨尔本市政府2025–26年报显示，在接受调查的人中，夜间感到安全的女性只有34%、男性只有49%，上一年分别为35%和51%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc903cb31b84a58a2d484033477704440&q=75" alt="A woman smiles as she stands on a city street."></div><p align="center"><em>A woman smiles as she stands on a city street.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/c903cb31b84a58a2d484033477704440?w=800&ssl=1&quality=75" alt="A woman smiles as she stands on a city street."></div><p align="center"><em>A woman smiles as she stands on a city street.</em></p>
 
 郭绮雯博士表示，犯罪统计数据与民众实际感受到的安全感往往存在落差。 ( Supplied: Sharon Kwok )
 
@@ -796,7 +876,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 与许多中国零工经济从业者一样，自由摄影师阿梅未来可能无法依靠养老金退休。她经常四处奔波，收入并不稳定，负担不起每月一千多元人民币的费用买齐“社会保险”体系中的所有五项保险。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Faf878b1029cbb368396336a4dd40b9d0&q=75" alt="去年中国灵活就业人员数量已超过2亿人。"></div><p align="center"><em>去年中国灵活就业人员数量已超过2亿人。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/af878b1029cbb368396336a4dd40b9d0?w=800&ssl=1&quality=75" alt="去年中国灵活就业人员数量已超过2亿人。"></div><p align="center"><em>去年中国灵活就业人员数量已超过2亿人。</em></p>
 
 去年中国灵活就业人员数量已超过2亿人。 ( AP:Andy Wong )
 
@@ -826,7 +906,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 “除非有一些福利补贴的政策[缴纳完整保险费用]。”她说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6f6aeee5a0e6eb044fe420878fba6db1&q=75" alt="A girl wearing a face mask rides on a man's shoulders as they walk along a tourist shopping street in Beijing."></div><p align="center"><em>A girl wearing a face mask rides on a man's shoulders as they walk along a tourist shopping street in Beijing.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/6f6aeee5a0e6eb044fe420878fba6db1?w=800&ssl=1&quality=75" alt="A girl wearing a face mask rides on a man's shoulders as they walk along a tourist shopping street in Beijing."></div><p align="center"><em>A girl wearing a face mask rides on a man's shoulders as they walk along a tourist shopping street in Beijing.</em></p>
 
 不少人表示，自己承担不起全部社保费用。 ( AP: Mark Schiefelbein )
 
@@ -836,7 +916,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 官方媒体《中国青年报》今年早些时候发布的一项针对1400名平台劳动者的调查显示，在35岁以下受访者中，77%表示愿意自行缴费参加社会保险。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2d8695434a6c4ff59e888031a6eb0b34&q=75" alt="2026-10-19T024538Z_1010561471_RC2XMT9Z3E14_RTRMADP_3_CHINA-ECONOMY-HOUSEPRICES"></div><p align="center"><em>2026-10-19T024538Z_1010561471_RC2XMT9Z3E14_RTRMADP_3_CHINA-ECONOMY-HOUSEPRICES</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/2d8695434a6c4ff59e888031a6eb0b34?w=800&ssl=1&quality=75" alt="2026-10-19T024538Z_1010561471_RC2XMT9Z3E14_RTRMADP_3_CHINA-ECONOMY-HOUSEPRICES"></div><p align="center"><em>2026-10-19T024538Z_1010561471_RC2XMT9Z3E14_RTRMADP_3_CHINA-ECONOMY-HOUSEPRICES</em></p>
 
 一些年轻人表示，退休年龄提高，使他们对缴纳养老保险是否划算产生了疑虑。 ( Reuters: Tingshu Wang )
 
@@ -878,7 +958,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 今年，中国为期三天的中秋节假期与10月1日至7日的“黄金周”加起来，意味着人们可以获得13天的连休。数据显示从中国飞往澳大利亚的机票预订量有所增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F26f0d1c5ca94306d1b5aba25e558e596&q=75" alt="两个人躺在沙滩上。"></div><p align="center"><em>两个人躺在沙滩上。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/26f0d1c5ca94306d1b5aba25e558e596?w=800&ssl=1&quality=75" alt="两个人躺在沙滩上。"></div><p align="center"><em>两个人躺在沙滩上。</em></p>
 
 常菲和丈夫在圣灵群岛。 ( Supplied by Fei Chang )
 
@@ -890,7 +970,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 今年，为期三天的中秋节假期与10月1日至7日的“黄金周”加起来，意味着人们可以获得13天的连休。这个假期于本周三结束
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe2d601db66cc7f9fc06ea5fd43dc79d1&q=75" alt="couple on a beach"></div><p align="center"><em>couple on a beach</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/e2d601db66cc7f9fc06ea5fd43dc79d1?w=800&ssl=1&quality=75" alt="couple on a beach"></div><p align="center"><em>couple on a beach</em></p>
 
 常女士和丈夫在悉尼海滩度假。 ( Supplied: Fei Chang )
 
@@ -904,7 +984,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 墨尔本旅行社“长城旅行社”的老板张澄（音）告诉澳大利亚广播公司（ABC），过去一周她的预订量增长很多。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4add3bc8ab70a5c05fd0088a1ebf5e06&q=75" alt="circular bay view"></div><p align="center"><em>circular bay view</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/4add3bc8ab70a5c05fd0088a1ebf5e06?w=800&ssl=1&quality=75" alt="circular bay view"></div><p align="center"><em>circular bay view</em></p>
 
 赴澳中国游客人数尚未恢复到新冠疫情前的峰值水平。 ( Supplied: Fei Chang )
 
@@ -914,7 +994,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 本周，张女士带着一群说中文的游客前往堪培拉，参观南半球规模最大的花展之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2275777653e9518a2efeac5b63453692&q=75" alt="a Chinese tourist taking a self by using the Opera House as a background"></div><p align="center"><em>a Chinese tourist taking a self by using the Opera House as a background</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/2275777653e9518a2efeac5b63453692?w=800&ssl=1&quality=75" alt="a Chinese tourist taking a self by using the Opera House as a background"></div><p align="center"><em>a Chinese tourist taking a self by using the Opera House as a background</em></p>
 
 常女士说她很惊讶看到这么多华人游客。 ( Reuters: David Gray, file )
 
@@ -946,7 +1026,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 洛伊研究院最新民调显示，澳大利亚民众对美国的信任度跌至历史新低；与此同时，对中国的信任度上升了8个百分点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa69fa3626f6bc5b2f4a186f16d444332&q=75" alt="Xi Jinping and Donald Trump walk together along the Temple of Heaven."></div><p align="center"><em>Xi Jinping and Donald Trump walk together along the Temple of Heaven.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/a69fa3626f6bc5b2f4a186f16d444332?w=800&ssl=1&quality=75" alt="Xi Jinping and Donald Trump walk together along the Temple of Heaven."></div><p align="center"><em>Xi Jinping and Donald Trump walk together along the Temple of Heaven.</em></p>
 
 澳大利亚人对美国失去信任，但对中国的信任正在增加。 ( Reuters: Brendan Smialowski )
 
@@ -976,7 +1056,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 这一比例较2024年认为美澳联盟对国家安全重要的澳大利亚人比例（83%）大幅下降，但仍远高于2007年小布什执政时期伊拉克战争期间创下的63%的历史最低纪录。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0de7e7b5b2936949bf075023b972b38d&q=75" alt="A close-up image of a man with short brown hair and blue eyes, pointing with his index finger as he looks up"></div><p align="center"><em>A close-up image of a man with short brown hair and blue eyes, pointing with his index finger as he looks up</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/0de7e7b5b2936949bf075023b972b38d?w=800&ssl=1&quality=75" alt="A close-up image of a man with short brown hair and blue eyes, pointing with his index finger as he looks up"></div><p align="center"><em>A close-up image of a man with short brown hair and blue eyes, pointing with his index finger as he looks up</em></p>
 
 万斯表示，技术性谈判将持续数周。 ( Reuters: Nathan Howard/Pool )
 
@@ -1004,7 +1084,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 万斯在返回华盛顿途中表示，技术性谈判至关重要。“我们希望为此建立一套机制，以确保有适当的政治监督，但说实话，尽管这个地方风景宜人，我也不可能在这里待上接下来的60天，”万斯对记者说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F1a5ecb835a6135a6102099700222e49c&q=75" alt="A man in thick-rimmed glasses smiles and waves from a stage."></div><p align="center"><em>A man in thick-rimmed glasses smiles and waves from a stage.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/1a5ecb835a6135a6102099700222e49c?w=800&ssl=1&quality=75" alt="A man in thick-rimmed glasses smiles and waves from a stage."></div><p align="center"><em>A man in thick-rimmed glasses smiles and waves from a stage.</em></p>
 
 安迪·伯纳姆已成为斯塔默的主要挑战者。 ( Reuters: Temilade Adelaja )
 
@@ -1042,7 +1122,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 澳大利亚国防部长马尔斯正在英国访问，然而就在双方原定举行一场重要联合媒体活动前数小时，英国国防大臣希利突然宣布辞职，令马尔斯的访问计划陷入混乱。希利在致英国首相斯塔默的一封信中指出，政府在国防开支上的投入严重不足，令他“别无选择，只能提交辞呈”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7c00c7f5f038ba5f9940f19687bc0e7f&q=75" alt="Four people standing and smiling. A member of the King's Guard can be seen in the background."></div><p align="center"><em>Four people standing and smiling. A member of the King's Guard can be seen in the background.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/7c00c7f5f038ba5f9940f19687bc0e7f?w=800&ssl=1&quality=75" alt="Four people standing and smiling. A member of the King's Guard can be seen in the background."></div><p align="center"><em>Four people standing and smiling. A member of the King's Guard can be seen in the background.</em></p>
 
 澳大利亚外长黄英贤（左二）和防长马尔斯（右一）正在英国参加一年一度的两国防长和外长会晤。 ( Pool: Kin Cheung via Reuters )
 
@@ -1060,7 +1140,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 马尔斯于周四下午晚些时候发表声明，称希利是“一位好朋友”，并表示澳英两国关系依然牢固。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb597dfdaa449bde358a7403a03f9ccfb&q=75" alt="Three men in suits walking and laughing."></div><p align="center"><em>Three men in suits walking and laughing.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/b597dfdaa449bde358a7403a03f9ccfb?w=800&ssl=1&quality=75" alt="Three men in suits walking and laughing."></div><p align="center"><em>Three men in suits walking and laughing.</em></p>
 
 美澳英三国防长两周前才在新加坡会面。 ( Reuters: Edgar Su )
 
@@ -1070,7 +1150,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 而此时奥库斯核动力潜艇计划在澳大利亚国内正面临日益严格的审视。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F52f09c3cfd521ba0379d30dcce6761c5&q=75" alt="A graphic illustration of a person in a wheelchair, an NDIS logo and a pair of scissors"></div><p align="center"><em>A graphic illustration of a person in a wheelchair, an NDIS logo and a pair of scissors</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/52f09c3cfd521ba0379d30dcce6761c5?w=800&ssl=1&quality=75" alt="A graphic illustration of a person in a wheelchair, an NDIS logo and a pair of scissors"></div><p align="center"><em>A graphic illustration of a person in a wheelchair, an NDIS logo and a pair of scissors</em></p>
 
 联邦政府大幅且快速推进NDIS改革，引发残障群体担忧。 ( ABC News: Michelle McNamara )
 
@@ -1098,7 +1178,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 电影《给阿嬷的情书》精准触及了许多观众内心最柔软的情感。然而，这种情感共鸣却似乎被赋予了额外的政治解读，甚至被质疑遭到“政治绑架”。这部与台湾无直接关联的电影也被中国当局解读为阐释了两岸“同根同源”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F91f1b391c494914234c5280154081242&q=75" alt="这部低成本小制作的电影在中国大陆全国公映后爆红。"></div><p align="center"><em>这部低成本小制作的电影在中国大陆全国公映后爆红。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/91f1b391c494914234c5280154081242?w=800&ssl=1&quality=75" alt="这部低成本小制作的电影在中国大陆全国公映后爆红。"></div><p align="center"><em>这部低成本小制作的电影在中国大陆全国公映后爆红。</em></p>
 
 这部低成本小制作的电影在中国大陆全国公映后爆红。 ( 微博 )
 
@@ -1114,7 +1194,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 “它吸引观众的是‘失去’的主题——失去的家庭、失去的感情，以及因离散、贫困等因素造成的分离；同时，它也呈现了一种持续支持国内家庭的跨境情感关系，体现了人性中的温情与历史感。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F26b0b428f496832ba072edab388ad1af&q=75" alt="给阿嬷的情书"></div><p align="center"><em>给阿嬷的情书</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/26b0b428f496832ba072edab388ad1af?w=800&ssl=1&quality=65" alt="给阿嬷的情书"></div><p align="center"><em>给阿嬷的情书</em></p>
 
 市场预测这部电影票房将超过20亿元。 ( 微博 )
 
@@ -1130,7 +1210,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 广东省文联党组书记王垂林则在观影活动总结讲话中表示，《给阿嬷的情书》成功“出圈”，关键在于扎根地域文化、讲好侨批故事，“以普通人的共情传递家国情怀”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fef284374043c8c94937bedf32ca1238a&q=75" alt="江西南昌和广东虎门的侨务及统战部门组织的观影活动。"></div><p align="center"><em>江西南昌和广东虎门的侨务及统战部门组织的观影活动。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/ef284374043c8c94937bedf32ca1238a?w=800&ssl=1&quality=75" alt="江西南昌和广东虎门的侨务及统战部门组织的观影活动。"></div><p align="center"><em>江西南昌和广东虎门的侨务及统战部门组织的观影活动。</em></p>
 
 江西南昌和广东虎门的侨务及统战部门组织的观影活动。 ( 微博 )
 
@@ -1152,7 +1232,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 她还表示，台湾民众喜爱这部电影，充分说明两岸同胞对中华文化有着共同传承和强烈共鸣，并希望未来有更多大陆电影能在台湾上映。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0104677c2b447d966b88e99031e36012&q=75" alt="中国国台办新闻发言人朱凤莲说台湾民众喜爱这部电影，充分说明两岸同胞对中华文化有着共同传承和强烈共鸣。 ( Reuters/Stringer )"></div>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/0104677c2b447d966b88e99031e36012?w=800&ssl=1&quality=75" alt="中国国台办新闻发言人朱凤莲说台湾民众喜爱这部电影，充分说明两岸同胞对中华文化有着共同传承和强烈共鸣。 ( Reuters/Stringer )"></div>
 
 中国国台办新闻发言人朱凤莲说台湾民众喜爱这部电影，充分说明两岸同胞对中华文化有着共同传承和强烈共鸣。 ( Reuters/Stringer )
 
@@ -1178,7 +1258,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 澳大利亚广播公司致信中国国务院新闻办公室请求就此做出回应，但直至截稿未收到回复。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3ca23626ecf5e01b88e21c961ecf7607&q=55" alt="专家认为，电影不应被过度政治化。"></div><p align="center"><em>专家认为，电影不应被过度政治化。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/3ca23626ecf5e01b88e21c961ecf7607?w=800&ssl=1&quality=50" alt="专家认为，电影不应被过度政治化。"></div><p align="center"><em>专家认为，电影不应被过度政治化。</em></p>
 
 专家认为，电影不应被过度政治化。 ( 微博 )
 
@@ -1194,7 +1274,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 尽管如此，大陆的抵制行动并未停止。她原本参与特别演出的陆剧《玉兰花开君再来》，随后传出遭剧组除名与删减戏份，其在大陆的商业活动也面临不确定性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9640ca3b86a9051ca5ae41300c8f0ed1&q=75" alt="Zhang Linghe poses on the red carpet"></div><p align="center"><em>Zhang Linghe poses on the red carpet</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/9640ca3b86a9051ca5ae41300c8f0ed1?w=800&ssl=1&quality=75" alt="Zhang Linghe poses on the red carpet"></div><p align="center"><em>Zhang Linghe poses on the red carpet</em></p>
 
 张凌赫主演的古装剧《逐玉》热播期间，他饰演的将军因妆容过于精致被网友戏称为“粉底液将军”。 ( Reuters: Stephane Mahe )
 
@@ -1220,7 +1300,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 下周二的联邦预算将针对负扣税、资产增值税和信托进行重大税改。对电动车的优惠也有可能会提早结束。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa52d53ed34cf23c9605c3867096b783d&q=75" alt="Jim Chalmers Anthony Albanese and Katy Gallagher__4924102b288b023a6a758034ed96da4a"></div><p align="center"><em>Jim Chalmers Anthony Albanese and Katy Gallagher__4924102b288b023a6a758034ed96da4a</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/a52d53ed34cf23c9605c3867096b783d?w=800&ssl=1&quality=75" alt="Jim Chalmers Anthony Albanese and Katy Gallagher__4924102b288b023a6a758034ed96da4a"></div><p align="center"><em>Jim Chalmers Anthony Albanese and Katy Gallagher__4924102b288b023a6a758034ed96da4a</em></p>
 
 下周的预算案将重点讨论负扣税、资本利得税和信托等方面的改革。 ( ABC News: Matt Roberts )
 
@@ -1252,7 +1332,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 但从2026/27财年预算开始，分阶段收紧该激励措施将在四年内为纳税人节省17亿澳元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F54f19961ea7433f3881ca8ab04b1ec90&q=75" alt='Signage reading "Law Courts Alice Springs" on the outside wall of a building.'></div><p align="center"><em>Signage reading "Law Courts Alice Springs" on the outside wall of a building.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/54f19961ea7433f3881ca8ab04b1ec90?w=800&ssl=1&quality=75" alt='Signage reading "Law Courts Alice Springs" on the outside wall of a building.'></div><p align="center"><em>Signage reading "Law Courts Alice Springs" on the outside wall of a building.</em></p>
 
 今天的庭审原计划进行网络直播，但由于技术问题，该计划被取消了。 ( ABC News: Hamish Harty )
 
@@ -1276,7 +1356,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 “现在是哀悼的时刻，请尊重我们的家庭，给予我们悲伤和缅怀的空间，”他上周表示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb0c41bcaefff6a7cd962ad12ffd7842d&q=75" alt="A cruise ship on the ocean"></div><p align="center"><em>A cruise ship on the ocean</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/b0c41bcaefff6a7cd962ad12ffd7842d?w=800&ssl=1&quality=75" alt="A cruise ship on the ocean"></div><p align="center"><em>A cruise ship on the ocean</em></p>
 
 “洪迪厄斯”号邮轮上疑似暴发汉塔病毒疫情。 ( Oceanwide Expeditions via AP )
 
@@ -1318,7 +1398,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 每日新鲜资讯，为您一网打尽！周一至周五ABC中文《头条》展阅愉快！今天是5月1日，星期五。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2d9f52dfebd9d69536c12e424e9390c5&q=75" alt="A person picking up a smoke canister on the street at night with crowds in the background."></div><p align="center"><em>A person picking up a smoke canister on the street at night with crowds in the background.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/2d9f52dfebd9d69536c12e424e9390c5?w=800&ssl=1&quality=75" alt="A person picking up a smoke canister on the street at night with crowds in the background."></div><p align="center"><em>A person picking up a smoke canister on the street at night with crowds in the background.</em></p>
 
 许多人高喊刘易斯需要受到“惩罚”，并指责警方包庇他，称他应该因涉嫌袭击“库曼贾伊小宝贝”而被处死。 ( ABC News: Xavier Martin/Matt Garrick )
 
@@ -1346,7 +1426,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 出于安全担忧，刘易斯现已被转移到达尔文。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3b3b39d1affbb726978d0aec40cd4bdb&q=75" alt="Young girl in pink dress does peace sign with fingers"></div><p align="center"><em>Young girl in pink dress does peace sign with fingers</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/3b3b39d1affbb726978d0aec40cd4bdb?w=800&ssl=1&quality=75" alt="Young girl in pink dress does peace sign with fingers"></div><p align="center"><em>Young girl in pink dress does peace sign with fingers</em></p>
 
 这名女童在死后被家人根据原住文化传统尊称为“库曼贾伊小宝贝”（Kumanjayi Little Baby）。 ( Supplied: NT Police Force )
 
@@ -1366,7 +1446,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 爱丽丝泉圣心天主教堂的一位发言人表示，今晚将为“库曼贾伊小宝贝”举行守夜活动，并邀请公众参加并点燃蜡烛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff11d9aa13767dd5f7ed1eac063c1dca4&q=75" alt="Two men shake hands in front of US and China flag."></div><p align="center"><em>Two men shake hands in front of US and China flag.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/f11d9aa13767dd5f7ed1eac063c1dca4?w=800&ssl=1&quality=75" alt="Two men shake hands in front of US and China flag."></div><p align="center"><em>Two men shake hands in front of US and China flag.</em></p>
 
 中国官媒表示，何立峰副总理与贝森特视频通话，进行了“坦诚、深入、建设性”的交流。 ( Reuters: EDA/Martial Trezzini )
 
@@ -1396,7 +1476,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 中国外交部长王毅也在周四与美国国务卿卢比奥通电话，王毅强调，台湾问题事关中国的核心利益，是中美关系的最大风险点。美方应信守承诺，作出正确抉择。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0d9a551ee63156fd28171e041ba16911&q=75" alt="Three ships and a small dinghy on a body of water."></div><p align="center"><em>Three ships and a small dinghy on a body of water.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/0d9a551ee63156fd28171e041ba16911?w=800&ssl=1&quality=75" alt="Three ships and a small dinghy on a body of water."></div><p align="center"><em>Three ships and a small dinghy on a body of water.</em></p>
 
 特朗普政府正寻求其他国家参与，在“冲突后”情境下组建一个国际联盟，以重新开放霍尔木兹海峡。 ( Reuters )
 
@@ -1436,7 +1516,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 澳大利亚首位被确认的原住民医生江启文，也有马来西亚华裔血统，周二他在国会举行的年度王赓武讲座上，讲述了关于他独特的身份认同和归属感的故事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa6e6eb4ad42ab3c33ecf510a2d7688e2&q=75" alt="江启文对耳部健康医学充满热忱。"></div><p align="center"><em>江启文对耳部健康医学充满热忱。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/a6e6eb4ad42ab3c33ecf510a2d7688e2?w=800&ssl=1&quality=75" alt="江启文对耳部健康医学充满热忱。"></div><p align="center"><em>江启文对耳部健康医学充满热忱。</em></p>
 
 江启文对耳部健康医学充满热忱。 ( Supplied )
 
@@ -1452,7 +1532,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 对于江医生而言，身份认同从来不是抽象的概念。它存在于他的生命中——存在于他人如何看待他，存在于他被置于何种位置，更存在于谁被允许拥有归属感。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fda66c8fd1845fd19bdea9a1cc00a08d6&q=75" alt="Professor Wang Gungwu appeared at the annual lecture where Professor Kong spoke in the Great Hall of Parliament House."></div><p align="center"><em>Professor Wang Gungwu appeared at the annual lecture where Professor Kong spoke in the Great Hall of Parliament House.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/da66c8fd1845fd19bdea9a1cc00a08d6?w=800&ssl=1&quality=75" alt="Professor Wang Gungwu appeared at the annual lecture where Professor Kong spoke in the Great Hall of Parliament House."></div><p align="center"><em>Professor Wang Gungwu appeared at the annual lecture where Professor Kong spoke in the Great Hall of Parliament House.</em></p>
 
 王赓武教授和江启文医生。 ( Supplied: National Foundation for Australia-China Relations )
 
@@ -1476,7 +1556,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 “成长过程中，有些人认为我‘太像华人’，又被另一些人认为‘不够像原住民’。校园里，我的相貌特征总让人费解。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd1194dbc52eebd58fa612dbd835f746d&q=75" alt="A man and a woman sit in a park in an old yellowed photo."></div><p align="center"><em>A man and a woman sit in a park in an old yellowed photo.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/d1194dbc52eebd58fa612dbd835f746d?w=800&ssl=1&quality=75" alt="A man and a woman sit in a park in an old yellowed photo."></div><p align="center"><em>A man and a woman sit in a park in an old yellowed photo.</em></p>
 
 江启文的父母。 ( Supplied )
 
@@ -1496,7 +1576,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 尽管他仍珍藏着家人在太平市经营面馆、烹饪与逛市集的快乐回忆，但他在童年早期习得的语言，随着他在史蒂芬港（Port Stephens）长大，被逐渐压制和遗忘。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa35d7f51ea915fb2e324687af1391acb&q=75" alt="Kelvin Kong with his father."></div><p align="center"><em>Kelvin Kong with his father.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/a35d7f51ea915fb2e324687af1391acb?w=800&ssl=1&quality=75" alt="Kelvin Kong with his father."></div><p align="center"><em>Kelvin Kong with his father.</em></p>
 
 江启文和他的父亲。 ( Supplied )
 
@@ -1514,7 +1594,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 “在和谐日（Harmony Day），孩子们会探讨不同语言和文化。这对孩子们至关重要，让他们明白自己成长的世界，与我们这代人的成长环境截然不同。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F12eef1cc6b70ddc32379e72dacf6ad20&q=75" alt="Kelvin Kong poses for a photo with his wife and children at the beach."></div><p align="center"><em>Kelvin Kong poses for a photo with his wife and children at the beach.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/12eef1cc6b70ddc32379e72dacf6ad20?w=800&ssl=1&quality=75" alt="Kelvin Kong poses for a photo with his wife and children at the beach."></div><p align="center"><em>Kelvin Kong poses for a photo with his wife and children at the beach.</em></p>
 
 江启文、妻子和孩子们。 ( Supplied )
 
@@ -1540,7 +1620,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 “Ngangkari才是我们真正的初代医生与外科医师，但西方医学体系从未承认他们的存在。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3c9dad0907b18c2619aa264157452a79&q=75" alt="Kelvin Kong takes a selfie with some colleagues in scrubs in a hospital."></div><p align="center"><em>Kelvin Kong takes a selfie with some colleagues in scrubs in a hospital.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/3c9dad0907b18c2619aa264157452a79?w=800&ssl=1&quality=75" alt="Kelvin Kong takes a selfie with some colleagues in scrubs in a hospital."></div><p align="center"><em>Kelvin Kong takes a selfie with some colleagues in scrubs in a hospital.</em></p>
 
 江启文和同事。 ( Supplied )
 
@@ -1572,13 +1652,13 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 *2025-10-30 23:28｜更新：2025-10-31 05:06｜Ning Pan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F33c769057076d8669d06e8bebdc4f38a&q=75" alt="Two people wearing possum skins pass hold a traditional object."></div><p align="center"><em>Two people wearing possum skins pass hold a traditional object.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/33c769057076d8669d06e8bebdc4f38a?w=800&ssl=1&quality=75" alt="Two people wearing possum skins pass hold a traditional object."></div><p align="center"><em>Two people wearing possum skins pass hold a traditional object.</em></p>
 
 昨晚通过的条约立法将设立一个名为Gellung Warl的原住民委员会。 ( ABC News: Dylan Anderson )
 
 每日新鲜资览精华！周一至周五ABC中文《头条》展阅愉快！今天是2025年10月31日，星期五。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fca9e853b23fb0ed63d64a07b98023ccd&q=75" alt="Xi and Carney"></div><p align="center"><em>Xi and Carney</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/ca9e853b23fb0ed63d64a07b98023ccd?w=800&ssl=1&quality=75" alt="Xi and Carney"></div><p align="center"><em>Xi and Carney</em></p>
 
 这将是2017年以来加中两国领导人首次正式会晤。 ( Reuters )
 
@@ -1608,7 +1688,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 美国财政部长贝森特代表缺席的特朗普出席了会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Feb9ae12941f1e75b7f11db0c0f9d70eb&q=75" alt="The TikTok logo with the United States and China flags surrounding it"></div><p align="center"><em>The TikTok logo with the United States and China flags surrounding it</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/eb9ae12941f1e75b7f11db0c0f9d70eb?w=800&ssl=1&quality=75" alt="The TikTok logo with the United States and China flags surrounding it"></div><p align="center"><em>The TikTok logo with the United States and China flags surrounding it</em></p>
 
 美国财政部长表示，中国已批准TikTok转让协议。 ( Reuters: Florence Lo )
 
@@ -1666,7 +1746,7 @@ Gellung Warl将通过议会设立的一项特别拨款法案获得保障，一�
 
 香港亲民主抗议运动中的部分参与者因身负刑事案底，在申请移居海外时遭遇签证困难，重建人生的道路困难重重。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fce6d6def17e0b77764402d613bcc5044&q=75" alt="许多因参与亲民主抗议活动而入狱的抗议者现已获释。"></div><p align="center"><em>许多因参与亲民主抗议活动而入狱的抗议者现已获释。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/ce6d6def17e0b77764402d613bcc5044?w=800&ssl=1&quality=75" alt="许多因参与亲民主抗议活动而入狱的抗议者现已获释。"></div><p align="center"><em>许多因参与亲民主抗议活动而入狱的抗议者现已获释。</em></p>
 
 许多因参与亲民主抗议活动而入狱的抗议者现已获释。 ( ABC News: Brant Cumming )
 
@@ -1706,7 +1786,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 如果申请人有着“重大刑事记录”，包括被判处12个月或以上监禁，就可能无法通过审查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F727e2763c379bba98559b85f8a029dc7&q=75" alt="a protester wearing a gas mask running away from police"></div><p align="center"><em>a protester wearing a gas mask running away from police</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/727e2763c379bba98559b85f8a029dc7?w=800&ssl=1&quality=75" alt="a protester wearing a gas mask running away from police"></div><p align="center"><em>a protester wearing a gas mask running away from police</em></p>
 
 香港警方表示，自2019年以来，已有超过一万人因与这些街头抗议活动有关而遭拘捕。 ( Reuters: Tyrone Siu )
 
@@ -1720,7 +1800,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 不过，该部门没有回应有关Kris个案的提问。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fee67f3a80893ec3e9f07472e3b403eb7&q=75" alt="a man in suit facing camera"></div><p align="center"><em>a man in suit facing camera</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/ee67f3a80893ec3e9f07472e3b403eb7?w=800&ssl=1&quality=75" alt="a man in suit facing camera"></div><p align="center"><em>a man in suit facing camera</em></p>
 
 沃德洛律师认为，大部分这类香港申请人不会对澳大利亚社会构成威胁。 ( Supplied )
 
@@ -1736,7 +1816,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 今年2月，澳大利亚国际人权事务特使马克·德赖弗斯（Mark Dreyfus）在联合国人权理事会上重申了这些关切。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F95e3904ad28711be44d4b19e09668d2e&q=75" alt="tourists facing HK skyline from a mountain top viewing deck"></div><p align="center"><em>tourists facing HK skyline from a mountain top viewing deck</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/95e3904ad28711be44d4b19e09668d2e?w=800&ssl=1&quality=75" alt="tourists facing HK skyline from a mountain top viewing deck"></div><p align="center"><em>tourists facing HK skyline from a mountain top viewing deck</em></p>
 
 2019年和2020年，香港爆发了多轮街头抗议活动；这些抗议最初源于对一项拟议引渡法案的反对。 ( Reuters: Tyrone Siu )
 
@@ -1762,7 +1842,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 澳大利亚贸易救济委员会发布初裁报告，认定中国进口铝制门窗存在倾销行为，宣布自10月15日起，对中国铝制门窗征收最高73.3%的临时保证金。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2675f33c694bfa27900093f17377c593&q=75" alt="一扇铝制门窗"></div><p align="center"><em>一扇铝制门窗</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/2675f33c694bfa27900093f17377c593?w=800&ssl=1&quality=75" alt="一扇铝制门窗"></div><p align="center"><em>一扇铝制门窗</em></p>
 
 委员会专员提出建议工业与创新部长对中国铝制门窗征收反倾销税。 ( ABC News: Will Hunter )
 
@@ -1798,7 +1878,7 @@ ABC就此联系了香港社会工作者注册局（Social Workers Registration B
 
 这些保证金用于确保进口商能够支付未来可能需要缴纳的反倾销和反补贴税。是否最终征税，将由澳大利亚工业与创新部长作出决定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa5d1999f8935c743bdb0a4ee444a8330&q=75" alt="Housing construction"></div><p align="center"><em>Housing construction</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/a5d1999f8935c743bdb0a4ee444a8330?w=800&ssl=1&quality=75" alt="Housing construction"></div><p align="center"><em>Housing construction</em></p>
 
 专家表示，征收临时保证金可能推高铝制门窗价格。 ( ABC News: John Gunn )
 
@@ -1844,7 +1924,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 科技让一国党得以建立自己的话语权平台。宝琳·汉森意识到一个重要的事实：当采访者刻意让她显得愚蠢或格格不入时，这反而对她产生了全新的效果，尤其是在那些同样感到格格不入的选民当中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbf96a5b223745ee23ff564dade003b36&q=75" alt="一国党领袖汉森"></div><p align="center"><em>一国党领袖汉森</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/bf96a5b223745ee23ff564dade003b36?w=800&ssl=1&quality=75" alt="一国党领袖汉森"></div><p align="center"><em>一国党领袖汉森</em></p>
 
 一国党领袖与记者发生冲突的场面，对汉森算法来说简直是莫大的诱惑。 ( ABC News: Adam Kennedy )
 
@@ -1870,7 +1950,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 在通常的新闻俱乐部午餐会上，演讲者的发言时间都会受到严格限制。但汉森却被允许继续发言。或许是因为在她演讲进行到一半时，一张班克斯风格（译者注：班克西风格指的是英国匿名街头艺术家班克斯（Banksy）的标志性创作手法，通常以声东击西的方式躲避警方的追踪）的海报缓缓展开，显然是事先准备好的，以至于惊恐万分的全国新闻记者俱乐部工作人员不得不冲上前去将其撕毁，才使得打断她变得不太可能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff475db7ddc52199f65f26a44d60c0e4a&q=75" alt="Protest banner coming down behind Pauline Hanson."></div><p align="center"><em>Protest banner coming down behind Pauline Hanson.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/f475db7ddc52199f65f26a44d60c0e4a?w=800&ssl=1&quality=75" alt="Protest banner coming down behind Pauline Hanson."></div><p align="center"><em>Protest banner coming down behind Pauline Hanson.</em></p>
 
 在汉森参议员于全国新闻记者俱乐部发表讲话时，她身后展开了一幅抗议横幅。
 
@@ -1908,7 +1988,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 “媒体都是一群自作聪明的家伙，想贬低我，”她告诉布罗伊诺夫斯基。 “但他们越是抨击我、诋毁我，我得到的公众支持就越多。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F747825ddf8bb426dd530e9d0b8519131&q=75" alt="pauline smiles at her colleagues as a cameraman films in the background."></div><p align="center"><em>pauline smiles at her colleagues as a cameraman films in the background.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/747825ddf8bb426dd530e9d0b8519131?w=800&ssl=1&quality=75" alt="pauline smiles at her colleagues as a cameraman films in the background."></div><p align="center"><em>pauline smiles at her colleagues as a cameraman films in the background.</em></p>
 
 尽管汉森称自己“30年来从未改变”，但这种说法显然不实。 ( ABC News: Adam Kennedy )
 
@@ -1958,7 +2038,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc132013c28d0f1f5e6ba2ce50d9a4293&q=75" alt="A man standing in the front of some apartment building"></div><p align="center"><em>A man standing in the front of some apartment building</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd1d1aceb73f25cfef27fb17f5f5c76a1&q=75" alt="郑丽文于去年底当选为台湾主要反对党国民党主席。"></div><p align="center"><em>郑丽文于去年底当选为台湾主要反对党国民党主席。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/d1d1aceb73f25cfef27fb17f5f5c76a1?w=800&ssl=1&quality=75" alt="郑丽文于去年底当选为台湾主要反对党国民党主席。"></div><p align="center"><em>郑丽文于去年底当选为台湾主要反对党国民党主席。</em></p>
 
 郑丽文于去年底当选为台湾主要反对党国民党主席。 ( Reuters: Ann Wang )
 
@@ -1970,7 +2050,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 而她此次访问的背景则更加复杂微妙。此行属于国民党代表团访问的一部分，其背景是两岸的官方交流自2016年以来长期冻结。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2d9c994d9466c3c99865b47f4404014b&q=75" alt="A man and woman, both dressed in suits, shake hands formally as they face the camera."></div><p align="center"><em>A man and woman, both dressed in suits, shake hands formally as they face the camera.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/2d9c994d9466c3c99865b47f4404014b?w=800&ssl=1&quality=75" alt="A man and woman, both dressed in suits, shake hands formally as they face the camera."></div><p align="center"><em>A man and woman, both dressed in suits, shake hands formally as they face the camera.</em></p>
 
 习近平在会见郑丽文时表示：“两岸同胞走近、走亲、走向统一的大势不会改变。” ( AFP: The Office of Kuomintang (KMT) )
 
@@ -1982,7 +2062,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 整体来看，这些措施更接近一个政治框架，而非单纯的技术性调整清单。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F878462b3f49d3b885bc5b793dd15e6fe&q=75" alt="A black and white photo of Richard Nixon standing on the Great Wall of China"></div><p align="center"><em>A black and white photo of Richard Nixon standing on the Great Wall of China</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/878462b3f49d3b885bc5b793dd15e6fe?w=800&ssl=1&quality=75" alt="A black and white photo of Richard Nixon standing on the Great Wall of China"></div><p align="center"><em>A black and white photo of Richard Nixon standing on the Great Wall of China</em></p>
 
 理查德·尼克松于1972年访华，改变了美中关系。 ( AP )
 
@@ -1992,7 +2072,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 其目标并非立即统一，而是逐步趋同：通过塑造激励、降低阻力，并影响台湾内部的政治氛围。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd6e14b04c1872742a8b676241e019686&q=75" alt="A close up of a Chinese man's face"></div><p align="center"><em>A close up of a Chinese man's face</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/d6e14b04c1872742a8b676241e019686?w=800&ssl=1&quality=75" alt="A close up of a Chinese man's face"></div><p align="center"><em>A close up of a Chinese man's face</em></p>
 
 郑丽文回忆称，习近平曾表示，两党曾有“非常好的机会，但没有牢牢把握住”——这是对两岸互动中错失机会的一种少见承认。 ( Reuters: Athit Perawongmetha )
 
@@ -2016,7 +2096,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 这是一种中国式的战略模糊，用于实现政治效果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ffe318862812d80b88a11d0666d92c27b&q=75" alt="A woman and a group of man visiting China"></div><p align="center"><em>A woman and a group of man visiting China</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/fe318862812d80b88a11d0666d92c27b?w=800&ssl=1&quality=75" alt="A woman and a group of man visiting China"></div><p align="center"><em>A woman and a group of man visiting China</em></p>
 
 在上海，郑丽文观看了中国外卖平台美团的一架配送无人机降落。 ( AFP: Xinhua/Xing Guangli )
 
@@ -2030,7 +2110,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 这种分歧如今已成为台湾政治竞争的核心，北京似乎正在押注这一裂痕会被进一步扩大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Febcf7024614b7143814051e0dee93c29&q=75" alt="China military drills"></div><p align="center"><em>China military drills</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/ebcf7024614b7143814051e0dee93c29?w=800&ssl=1&quality=75" alt="China military drills"></div><p align="center"><em>China military drills</em></p>
 
 中国的陆军、空军和海军在台湾周边六个区域进行了军事演习。 ( Reuters: Eastern Theatre Command/Handout )
 
@@ -2042,7 +2122,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 目标并非迫使台湾统一，而是让更紧密的融合看起来既现实又有利——尤其是对那些既警惕冲突、又不愿放弃主权的选民而言。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbe1ae06318108518979de8ec9570be4f&q=75" alt="Taiwan's President Lai Ching-te is seen posing for a photo with soldriers at Songshan airbase."></div><p align="center"><em>Taiwan's President Lai Ching-te is seen posing for a photo with soldriers at Songshan airbase.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/be1ae06318108518979de8ec9570be4f?w=800&ssl=1&quality=75" alt="Taiwan's President Lai Ching-te is seen posing for a photo with soldriers at Songshan airbase."></div><p align="center"><em>Taiwan's President Lai Ching-te is seen posing for a photo with soldriers at Songshan airbase.</em></p>
 
 赖清德（中）自称为“务实的台独工作者”，对中国采取了更强硬的立场，并将其称为“境外敌对势力”。 ( Reuters: Ann Wang )
 
@@ -2054,7 +2134,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 与北京接触可以被描述为维持和平与经济机会的一种方式，但必须在政治影响、安全以及长期自主性之间取得平衡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F26703bf8ad4eb1c49c5a5df8a0499eb2&q=75" alt="Donald Trump frowns as he looks off camera while Xi Jinping stands behind him."></div><p align="center"><em>Donald Trump frowns as he looks off camera while Xi Jinping stands behind him.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/26703bf8ad4eb1c49c5a5df8a0499eb2?w=800&ssl=1&quality=75" alt="Donald Trump frowns as he looks off camera while Xi Jinping stands behind him."></div><p align="center"><em>Donald Trump frowns as he looks off camera while Xi Jinping stands behind him.</em></p>
 
 唐纳德·特朗普将于5月再次访问中国。 ( Reuters: Damir Sagolj )
 
@@ -2066,7 +2146,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 在当今独特的地缘政治时代，这也隐含提出一个问题：台湾有哪些声音值得接触，又应在什么条件下接触？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7851532b7d88530c2a45b1cf58c39b0b&q=75" alt="Supporters raising banners at an airport."></div><p align="center"><em>Supporters raising banners at an airport.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/7851532b7d88530c2a45b1cf58c39b0b?w=800&ssl=1&quality=75" alt="Supporters raising banners at an airport."></div><p align="center"><em>Supporters raising banners at an airport.</em></p>
 
 上周郑丽文启程前往大陆前，其支持者在台北松山机场集结送行。 ( AFP: Cheng Yu-chen )
 
@@ -2080,7 +2160,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 这种努力是否能够产生效果，更多取决于台湾的回应——以及最终台湾民众如何理解这些举措。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdc6b3dd456767dfc3756468217923e8e&q=75" alt="Protesters against Cheng in Taipei"></div><p align="center"><em>Protesters against Cheng in Taipei</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/dc6b3dd456767dfc3756468217923e8e?w=800&ssl=1&quality=75" alt="Protesters against Cheng in Taipei"></div><p align="center"><em>Protesters against Cheng in Taipei</em></p>
 
 反对郑丽文的人士则就她访问大陆一事举行了抗议。 ( AFP: Cheng Yu-chen )
 
@@ -2104,7 +2184,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc132013c28d0f1f5e6ba2ce50d9a4293&q=75" alt="A man standing in the front of some apartment building"></div><p align="center"><em>A man standing in the front of some apartment building</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe622d2d3eae4b73d31c4ae663d178217&q=75" alt="一位穿西装的中老年男子。"></div><p align="center"><em>一位穿西装的中老年男子。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/e622d2d3eae4b73d31c4ae663d178217?w=800&ssl=1&quality=75" alt="一位穿西装的中老年男子。"></div><p align="center"><em>一位穿西装的中老年男子。</em></p>
 
 这些通过霍尔木兹海峡的油轮所承载的不仅仅是石油。它们还反映出伊朗与中国关系如何在现实需求推动下形成，在不断调整中得以维系，如今正面临压力的考验。 ( Reuters: Tingshu Wang )
 
@@ -2134,7 +2214,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 世界正在被重新划分——依据各国的行为方式，以及越来越多地，依据其经济站位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F04b1f645583ee7c99b9a56f110321c80&q=75" alt="Iran's Foreign Minister Abbas Araghchi"></div><p align="center"><em>Iran's Foreign Minister Abbas Araghchi</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/04b1f645583ee7c99b9a56f110321c80?w=800&ssl=1&quality=75" alt="Iran's Foreign Minister Abbas Araghchi"></div><p align="center"><em>Iran's Foreign Minister Abbas Araghchi</em></p>
 
 伊朗外交部长阿巴斯·阿拉格奇表示，“友好国家”——包括中国、印度和俄罗斯——可以通过一条指定的安全通道。 ( Reuters: Pierre Albouy )
 
@@ -2154,7 +2234,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 支撑这种关系的，并不是战争本身，而是早已存在的结构。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd0b6e73c21979112461cde8a6589e79f&q=75" alt="Two men sit smiling in the back of a car with black leather seats"></div><p align="center"><em>Two men sit smiling in the back of a car with black leather seats</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/d0b6e73c21979112461cde8a6589e79f?w=800&ssl=1&quality=75" alt="Two men sit smiling in the back of a car with black leather seats"></div><p align="center"><em>Two men sit smiling in the back of a car with black leather seats</em></p>
 
 印度和俄罗斯被伊朗允许通过一条指定的安全通道。 ( Sputnik/Grigory Sysoev/Pool via Reuters )
 
@@ -2230,7 +2310,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 中国拥有基于国籍原则的司法权限。澳大利亚则承担为受害儿童与公众争取问责的责任。两国是否能在实践中形成合力，取决于持续合作与北京是否愿意落实行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5d163b2dfad58ee1cc3ef2504f705a61&q=75" alt="一个头部被烫伤的婴儿"></div><p align="center"><em>一个头部被烫伤的婴儿</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/5d163b2dfad58ee1cc3ef2504f705a61?w=800&ssl=1&quality=75" alt="一个头部被烫伤的婴儿"></div><p align="center"><em>一个头部被烫伤的婴儿</em></p>
 
 中国驻澳大利亚大使表示，随着警方继续追查一名涉嫌于2024年向婴儿泼洒热咖啡的男子，中方将派出一个工作组前往布里斯班。 ( Supplied )
 
@@ -2250,7 +2330,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 堪培拉无法强制北京遣返嫌疑人。在缺乏有效引渡协议的情况下，澳大利亚并没有法律机制要求中国交出其公民。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3c1adec9c5c6fa5ed485924fea83422f&q=75" alt="Chinese Ambassador to Australia, Xiao Qian in Hobart"></div><p align="center"><em>Chinese Ambassador to Australia, Xiao Qian in Hobart</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/3c1adec9c5c6fa5ed485924fea83422f?w=800&ssl=1&quality=75" alt="Chinese Ambassador to Australia, Xiao Qian in Hobart"></div><p align="center"><em>Chinese Ambassador to Australia, Xiao Qian in Hobart</em></p>
 
 肖千表示，中方对这起调查“非常重视”。 ( ABC News: Maren Preuss )
 
@@ -2278,7 +2358,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 即便案件推进，透明度也将有限，受害方参与空间极小。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F045effc5f6b66b64c0e70968e056a5be&q=75" alt="A man looks up wearing a black hat, glasses and a blue long sleeve shirt."></div><p align="center"><em>A man looks up wearing a black hat, glasses and a blue long sleeve shirt.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/045effc5f6b66b64c0e70968e056a5be?w=800&ssl=1&quality=75" alt="A man looks up wearing a black hat, glasses and a blue long sleeve shirt."></div><p align="center"><em>A man looks up wearing a black hat, glasses and a blue long sleeve shirt.</em></p>
 
 随着警方继续追查一名涉嫌于2024年向婴儿泼洒热咖啡的男子，中国有关部门将派员前往布里斯班。 ( Supplied: Queensland Police )
 
@@ -2332,7 +2412,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 *2026-09-02 02:17｜Xiaoning Mo*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F36b69ad2ce5fbe935fdee7546fbd86dc&q=75" alt="COSCO 集装箱船"></div><p align="center"><em>COSCO 集装箱船</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/36b69ad2ce5fbe935fdee7546fbd86dc?w=800&ssl=1&quality=75" alt="COSCO 集装箱船"></div><p align="center"><em>COSCO 集装箱船</em></p>
 
 美国政府匿名官员称，船上配备的先进设备帮助中国收集“军事通信技术和加密技术发展”的信息。 ( Reuters: Rodrigo Garrido )
 
@@ -2368,7 +2448,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 然而，在特朗普去年10月与习近平达成为期一年的贸易战缓和协议后，该计划被搁置。该协议将于11月到期，预计两国领导人9月的会谈将讨论延长协议的可能性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdb27cfca32c78fa1dd059c566bf86623&q=75" alt="A photo of a smiling young woman with dark hair and nose ring"></div><p align="center"><em>A photo of a smiling young woman with dark hair and nose ring</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/db27cfca32c78fa1dd059c566bf86623?w=800&ssl=1&quality=75" alt="A photo of a smiling young woman with dark hair and nose ring"></div><p align="center"><em>A photo of a smiling young woman with dark hair and nose ring</em></p>
 
 澳大利亚人卡拉·塞韦里诺周末在尼泊尔获救。 ( Supplied )
 
@@ -2384,7 +2464,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 她说，很难想象他们的家人在过去几天经历了怎样的煎熬。她同时表示搜救工作仍面临严峻挑战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa3333a59dee2c57cae6439d58bdef259&q=75" alt="mud in a valley."></div><p align="center"><em>mud in a valley.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/a3333a59dee2c57cae6439d58bdef259?w=800&ssl=1&quality=75" alt="mud in a valley."></div><p align="center"><em>mud in a valley.</em></p>
 
 救援队在许多难以抵达的地区展开艰难的搜救工作。 ( Reuters: Stringer )
 
@@ -2400,7 +2480,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 澳大利亚皇家空军一架搭载人道主义援助和灾害救援物资的飞机已于昨天启程，预计当地时间今天上午10点抵达尼泊尔。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9061fd58e2e93024c8e6f2cdf053a27f&q=75" alt="Piles of evidence bags full of drugs."></div><p align="center"><em>Piles of evidence bags full of drugs.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/9061fd58e2e93024c8e6f2cdf053a27f?w=800&ssl=1&quality=75" alt="Piles of evidence bags full of drugs."></div><p align="center"><em>Piles of evidence bags full of drugs.</em></p>
 
 据澳大利亚联邦警察（AFP）称，今年以来澳大利亚已查获超过17吨可卡因和冰毒。 ( ABC News: Charlie McLean )
 
@@ -2410,7 +2490,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 澳大利亚总理阿尔巴尼斯将于今天在帕劳举行的太平洋岛国论坛上宣布这一投资计划。届时，各国领导人将批准“瓦卡·莫阿纳”（Waka Moana）倡议，旨在加强对广阔太平洋海域的监控，并协助当局拦截走私船只和“运毒潜艇”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe91636b9ca1be5b050f1542df7d24bff&q=75" alt="A narco-sub on the sand at low tide."></div><p align="center"><em>A narco-sub on the sand at low tide.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/e91636b9ca1be5b050f1542df7d24bff?w=800&ssl=1&quality=75" alt="A narco-sub on the sand at low tide."></div><p align="center"><em>A narco-sub on the sand at low tide.</em></p>
 
 一艘运毒潜艇冲上了所罗门群岛的一处海滩。 ( Foreign Correspondent: Kyle Taylor )
 
@@ -2436,7 +2516,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 澳大利亚警方近期针对犯罪网络的打击行动波及部分华人消费者，他们从中国集运的合法包裹和货物滞留在受影响的监管仓，迟迟无法清关取出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F33eaf716ea62982a0db28a1f2ec8fe1a&q=75" alt="一套橱柜打包前和打包后"></div><p align="center"><em>一套橱柜打包前和打包后</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/33eaf716ea62982a0db28a1f2ec8fe1a?w=800&ssl=1&quality=75" alt="一套橱柜打包前和打包后"></div><p align="center"><em>一套橱柜打包前和打包后</em></p>
 
 张女士担心，她的橱柜可能被扣留在受影响的仓库。 ( Supplied: Amy Zhang )
 
@@ -2448,7 +2528,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 张女士认为，负责运输她的橱柜的物流公司可能受到了澳大利亚警方近期打击涉嫌进口非法烟草和电子烟行动的影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fb8ad3ff84d9ca95f0d7b99e61dac338f&q=65" alt="A police officer checking some boxes"></div><p align="center"><em>A police officer checking some boxes</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/b8ad3ff84d9ca95f0d7b99e61dac338f?w=800&ssl=1&quality=55" alt="A police officer checking some boxes"></div><p align="center"><em>A police officer checking some boxes</em></p>
 
 多机构联合打击小组（MAST）表示，已捣毁两个犯罪网络。 ( Supplied: Australian Federal Police )
 
@@ -2468,7 +2548,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 她表示，现在完全没有头绪，不知道什么时候能够送到。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0c9bff8bf92a6347e82626ce965a13ac&q=75" alt="boxes of cigarettes"></div><p align="center"><em>boxes of cigarettes</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/0c9bff8bf92a6347e82626ce965a13ac?w=800&ssl=1&quality=65" alt="boxes of cigarettes"></div><p align="center"><em>boxes of cigarettes</em></p>
 
 警方在多次搜查行动中查获了价值超过250万澳元的非法烟草产品。 ( Supplied: Australian Federal Police )
 
@@ -2478,7 +2558,7 @@ ABF在回复ABC的声明中没有透露这家公司的名称。
 
 ABC还询问ABF，目前受影响的仓库中有多少合法包裹被扣留，以及这些货物最终将如何处理。ABF以案件已经进入司法程序为由，拒绝置评。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F68872df08931022bc583111cd41e5553&q=75" alt="Dozens of boxes piled up in a yard"></div><p align="center"><em>Dozens of boxes piled up in a yard</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/68872df08931022bc583111cd41e5553?w=800&ssl=1&quality=75" alt="Dozens of boxes piled up in a yard"></div><p align="center"><em>Dozens of boxes piled up in a yard</em></p>
 
 ABF暂停了一家物流公司的监管仓运营许可证。 ( Supplied: Australian Federal Police )
 
@@ -2490,7 +2570,7 @@ ABF暂停了一家物流公司的监管仓运营许可证。 ( Supplied: Austral
 
 游戏屋连同运费总共花费约四万元人民币（约合8300澳元）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdddaaa0fd00192fbca9e118dd8f3d9cc&q=75" alt="A cubby house before and after they were packed for shipping."></div><p align="center"><em>A cubby house before and after they were packed for shipping.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/dddaaa0fd00192fbca9e118dd8f3d9cc?w=800&ssl=1&quality=75" alt="A cubby house before and after they were packed for shipping."></div><p align="center"><em>A cubby house before and after they were packed for shipping.</em></p>
 
 赵女士说，她四岁的儿子一直盼着那座儿童游戏屋能早日送到。 ( Supplied: Mory Zhao )
 
@@ -2510,7 +2590,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 西悉尼大学（Western Sydney University）犯罪学讲师郭绮雯博士（Sharon Kwok）表示，“一站式”物流公司能够提高供应链效率，但如果供应链中的某个环节遭到犯罪活动渗透，也可能为有组织犯罪创造机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0e4dc179fb9bad68ec21b4bc4e078a1c&q=15" alt="Police officer arrests a person in black top."></div><p align="center"><em>Police officer arrests a person in black top.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/0e4dc179fb9bad68ec21b4bc4e078a1c?w=800&ssl=1&quality=25" alt="Police officer arrests a person in black top."></div><p align="center"><em>Police officer arrests a person in black top.</em></p>
 
 此次打击行动中，共有七人被起诉。 ( Supplied: Australian Federal Police )
 
@@ -2524,7 +2604,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 他说，涉及非法活动的物流公司也可能对合法经营的企业造成影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5e9aeac2a0c57f34e1956f160fc4b0ca&q=75" alt="A middle aged man"></div><p align="center"><em>A middle aged man</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/5e9aeac2a0c57f34e1956f160fc4b0ca?w=800&ssl=1&quality=75" alt="A middle aged man"></div><p align="center"><em>A middle aged man</em></p>
 
 刘先生是拼乐物流的总经理，在中澳货运行业已有十多年经验。 ( Supplied: Kevin Liu )
 
@@ -2542,7 +2622,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 澳洲政府决定优先处理境内签证申请，此举引发了一些家庭的批评，他们呼吁对境外申请人给予公平对待。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F77ab0bd9dd1adb21a61ae896993df298&q=75" alt="胡女士牵着女儿的手。"></div><p align="center"><em>胡女士牵着女儿的手。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/77ab0bd9dd1adb21a61ae896993df298?w=800&ssl=1&quality=70" alt="胡女士牵着女儿的手。"></div><p align="center"><em>胡女士牵着女儿的手。</em></p>
 
 胡女士牵着女儿的手。 ( Supplied: Amy Hu )
 
@@ -2574,7 +2654,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 胡女士表示，她觉得决策者“并不关心下一代”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0ccbbdd4e38abed175abd4166bee9b89&q=75" alt="An elderly man smiles widely as he squats to hug and play with three small children in front of an office building."></div><p align="center"><em>An elderly man smiles widely as he squats to hug and play with three small children in front of an office building.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/0ccbbdd4e38abed175abd4166bee9b89?w=800&ssl=1&quality=75" alt="An elderly man smiles widely as he squats to hug and play with three small children in front of an office building."></div><p align="center"><em>An elderly man smiles widely as he squats to hug and play with three small children in front of an office building.</em></p>
 
 旅居海外的父母在等待获得永久居留签证方面，已经面临漫长等待。 ( AP: Andy Wong )
 
@@ -2588,7 +2668,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 根据内政部网站的信息，在7月政策调整之前，今年提交的父母签证预计平均处理时间为15至33年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7b6f1c00ecdec81b0acb63c71546ceaa&q=75" alt="asia family"></div><p align="center"><em>asia family</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/7b6f1c00ecdec81b0acb63c71546ceaa?w=800&ssl=1&quality=70" alt="asia family"></div><p align="center"><em>asia family</em></p>
 
 余女士父母的签证已经等了七年。 ( Supplied: Evon Yu )
 
@@ -2638,7 +2718,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 辛格先生表示，他认为境外父母签证申请仍将与境内申请一并处理，但处理速度会比以前慢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe2ee5753d80da3d04f5a6be478bc308f&q=75" alt="Migration Agent Rajwant Singh"></div><p align="center"><em>Migration Agent Rajwant Singh</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/e2ee5753d80da3d04f5a6be478bc308f?w=800&ssl=1&quality=75" alt="Migration Agent Rajwant Singh"></div><p align="center"><em>Migration Agent Rajwant Singh</em></p>
 
 移民代理拉杰万特·辛格表示，受影响的家庭需要了解新政策的具体内容。 ( Supplied )
 
@@ -2666,7 +2746,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 *2026-05-12 05:13｜Jason Fang*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F73e0217ed9cabc73ccd1e562593fc879&q=75" alt="彩色的画面上，美元钞票从议会大厦流出"></div><p align="center"><em>彩色的画面上，美元钞票从议会大厦流出</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/73e0217ed9cabc73ccd1e562593fc879?w=800&ssl=1&quality=75" alt="彩色的画面上，美元钞票从议会大厦流出"></div><p align="center"><em>彩色的画面上，美元钞票从议会大厦流出</em></p>
 
 联邦国库部长吉姆·查默斯将于今晚提交2026-27财年预算案。 ( ABC News: Luke Tribe )
 
@@ -2698,7 +2778,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 然而就财政代价而言，仅2022-23财年，负扣税和资产增值税折扣合计令联邦预算少收约274亿澳元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F501e2c43761eb35ca9c37ae06fc41eee&q=75" alt="刘金侠是一位澳大利亚华裔注册会计师。"></div><p align="center"><em>刘金侠是一位澳大利亚华裔注册会计师。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/501e2c43761eb35ca9c37ae06fc41eee?w=800&ssl=1&quality=75" alt="刘金侠是一位澳大利亚华裔注册会计师。"></div><p align="center"><em>刘金侠是一位澳大利亚华裔注册会计师。</em></p>
 
 会计师刘金侠认为涉及税收的提案预计会引发争议，关键在于具体细节。 ( Supplied: Lucius Yin )
 
@@ -2716,7 +2796,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 在负扣税方面，工党可能选择全面废除，或限制可以负扣税的投资房数量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3b47370b9e086d16fbc5a2d51435894c&q=75" alt="Canberra Parliament House"></div><p align="center"><em>Canberra Parliament House</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/3b47370b9e086d16fbc5a2d51435894c?w=800&ssl=1&quality=75" alt="Canberra Parliament House"></div><p align="center"><em>Canberra Parliament House</em></p>
 
 在政府推出预算案后，国会两院需要予以通过才能生效。
 
@@ -2730,7 +2810,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 2019年，工党曾提议对18岁及以上受益人的信托分配收入征收最低30%的税率（部分特殊情况除外）。今年新预算案中是否将采纳类似政策也是人们关注的焦点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F943a3189c5d426088d99676fd135f0cf&q=75" alt="迪肯大学的李世基副教授"></div><p align="center"><em>迪肯大学的李世基副教授</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/943a3189c5d426088d99676fd135f0cf?w=800&ssl=1&quality=75" alt="迪肯大学的李世基副教授"></div><p align="center"><em>迪肯大学的李世基副教授</em></p>
 
 迪肯大学的李世基副教授表示澳大利亚不少投资者都经常使用负扣税和资产增值税折扣。 ( Supplied: Lucius Yin )
 
@@ -2748,7 +2828,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 李博士表示，税改看起来是开源，节流则是以收紧全国残障社会保障计划（NDIS）支出来完成的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Feeec74535e743e934d01a127adb628a2&q=75" alt='Collage of scrabble letters spelling "winners" and "losers" with blue background, two cutout people walking with dark shadows.'></div><p align="center"><em>Collage of scrabble letters spelling "winners" and "losers" with blue background, two cutout people walking with dark shadows.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/eeec74535e743e934d01a127adb628a2?w=800&ssl=1&quality=75" alt='Collage of scrabble letters spelling "winners" and "losers" with blue background, two cutout people walking with dark shadows.'></div><p align="center"><em>Collage of scrabble letters spelling "winners" and "losers" with blue background, two cutout people walking with dark shadows.</em></p>
 
 谁会是赢家与输家？
 
@@ -2766,7 +2846,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 “英文常见的‘devil's in the details’（魔鬼藏在细节中），具体改革方案究竟是什么，我们现在是不得而知的，所以影响的幅度它可以很大，也可以没有大家想象的大，” 魏先生说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7c92b1f4c3f3f0c570be6c444b32681e&q=75" alt="投资公司专业投资人魏睿昊指出，这些税务改革对华人投资人群体的影响不会小。"></div><p align="center"><em>投资公司专业投资人魏睿昊指出，这些税务改革对华人投资人群体的影响不会小。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/7c92b1f4c3f3f0c570be6c444b32681e?w=800&ssl=1&quality=75" alt="投资公司专业投资人魏睿昊指出，这些税务改革对华人投资人群体的影响不会小。"></div><p align="center"><em>投资公司专业投资人魏睿昊指出，这些税务改革对华人投资人群体的影响不会小。</em></p>
 
 魏睿昊指出，这些改革政策中信托改革的影响面是最广的。 ( Supplied: Lucius Yin )
 
@@ -2796,7 +2876,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 连月来的暗流涌动终于尘埃落定，澳大利亚自由党保守派领袖安格斯·泰勒击败该党首位女党魁苏珊·李成功当选该党新领袖。那么，安格斯·泰勒到底是一个什么样的人？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Faa0abed134625784236cd2362976ada6&q=75" alt="一名穿西装的中年男子。"></div><p align="center"><em>一名穿西装的中年男子。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/aa0abed134625784236cd2362976ada6?w=800&ssl=1&quality=75" alt="一名穿西装的中年男子。"></div><p align="center"><em>一名穿西装的中年男子。</em></p>
 
 谁是自由党新领导人安格斯·泰勒？ ( ABC News: Matt Roberts )
 
@@ -2820,7 +2900,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 泰勒曾与家人和其他投资者共同创办了多家企业，主要涉及灌溉和农业领域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F001e395a0f39b084d73776ca27ae88d6&q=75" alt="Taylor and Dutton on the floor of the lower house. Dutton, out of focus, looks at Taylor as he speaks."></div><p align="center"><em>Taylor and Dutton on the floor of the lower house. Dutton, out of focus, looks at Taylor as he speaks.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/001e395a0f39b084d73776ca27ae88d6?w=800&ssl=1&quality=75" alt="Taylor and Dutton on the floor of the lower house. Dutton, out of focus, looks at Taylor as he speaks."></div><p align="center"><em>Taylor and Dutton on the floor of the lower house. Dutton, out of focus, looks at Taylor as he speaks.</em></p>
 
 安格斯·泰勒一直是自由党保守派重要人物。 ( ABC News: Nick Haggarty )
 
@@ -2860,7 +2940,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 “太棒了。干得好。安格斯，做得好，”他用自己的官方认证议员的脸书账号在帖子下写道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fd7923198ba1ed01325e2c6b15e084b9c&q=75" alt="a facebook comment posted by angus taylor's account"></div><p align="center"><em>a facebook comment posted by angus taylor's account</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/d7923198ba1ed01325e2c6b15e084b9c?w=800&ssl=1&quality=75" alt="a facebook comment posted by angus taylor's account"></div><p align="center"><em>a facebook comment posted by angus taylor's account</em></p>
 
 安格斯·泰勒的社交媒体发帖乌龙。 ( Supplied )
 
@@ -2906,7 +2986,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 冬奥会开幕式将于当地时间2月6日（周五）晚8点举行，地点设在米兰的圣西罗奥林匹克体育场。这也是冬奥会历史上少见的在大型城市足球场举行开幕式，而非传统雪上赛区。闭幕式将于2月22日举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F17f4ce4fca24ae4b0599cfb061cb4e2b&q=75" alt="2026年米兰冬奥会将于当地时间周五拉开帷幕。"></div><p align="center"><em>2026年米兰冬奥会将于当地时间周五拉开帷幕。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/17f4ce4fca24ae4b0599cfb061cb4e2b?w=800&ssl=1&quality=75" alt="2026年米兰冬奥会将于当地时间周五拉开帷幕。"></div><p align="center"><em>2026年米兰冬奥会将于当地时间周五拉开帷幕。</em></p>
 
 2026年米兰冬奥会将于当地时间周五拉开帷幕。 ( Reuters: Denis Balibouse )
 
@@ -2916,7 +2996,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 在传统强项方面，自由式滑雪、单板滑雪、短道速滑和速度滑冰仍是关注焦点。多位在北京冬奥会和近年世界大赛中表现突出的选手，预计将再次成为全球焦点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6ca7db3b1eeb3f9b7bd18423b90f61db&q=75" alt="A woman and a man standing in the snow with an Australian flag."></div><p align="center"><em>A woman and a man standing in the snow with an Australian flag.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/6ca7db3b1eeb3f9b7bd18423b90f61db?w=800&ssl=1&quality=75" alt="A woman and a man standing in the snow with an Australian flag."></div><p align="center"><em>A woman and a man standing in the snow with an Australian flag.</em></p>
 
 马特·格雷厄姆（左）和贾卡拉·安东尼是澳大利亚代表队的旗手。 ( Getty Images: Cameron Spencer )
 
@@ -2928,7 +3008,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 与此同时， ABC体育新闻网 将在奥运会赛程期间每晚推出图文直播。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F361ba7e0a73b4d0227b4ce707d7bbd87&q=75" alt="中国队预计将在多个冰雪项目中派出较大规模代表团参赛，人数有望创历史新高。奥会外，参赛人数最多的一次。"></div><p align="center"><em>中国队预计将在多个冰雪项目中派出较大规模代表团参赛，人数有望创历史新高。奥会外，参赛人数最多的一次。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/361ba7e0a73b4d0227b4ce707d7bbd87?w=800&ssl=1&quality=75" alt="中国队预计将在多个冰雪项目中派出较大规模代表团参赛，人数有望创历史新高。奥会外，参赛人数最多的一次。"></div><p align="center"><em>中国队预计将在多个冰雪项目中派出较大规模代表团参赛，人数有望创历史新高。奥会外，参赛人数最多的一次。</em></p>
 
 中国队预计将在多个冰雪项目中派出较大规模代表团参赛，人数有望创历史新高。 ( AP: Antonio Calanni )
 
@@ -2936,7 +3016,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 赛事将通过CCTV-5、CCTV-5+及央视频等平台进行直播，并计划制作8K超高清公用信号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7650f6b62f7e04e5248d67a1db76755d&q=75" alt="为期19天的冬奥会将在意大利举行，比赛分布在多个相对分散的赛区。"></div><p align="center"><em>为期19天的冬奥会将在意大利举行，比赛分布在多个相对分散的赛区。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/7650f6b62f7e04e5248d67a1db76755d?w=800&ssl=1&quality=75" alt="为期19天的冬奥会将在意大利举行，比赛分布在多个相对分散的赛区。"></div><p align="center"><em>为期19天的冬奥会将在意大利举行，比赛分布在多个相对分散的赛区。</em></p>
 
 为期19天的冬奥会将在意大利举行，比赛分布在多个相对分散的赛区。 ( AP: Antonio Calanni )
 
@@ -2944,7 +3024,7 @@ ABC多次致电TLA，但无人接听；该公司也没有回应ABC发出的电�
 
 澳门方面，澳门广播电视股份有限公司（TDM）已获中央广播电视总台授权，确认转播2026年米兰冬奥会赛事。澳门目前没有运动员参加冬季奥运会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4fc933332e5f3b4ef5f3be1c82600f92&q=75" alt="就在冬奥会即将进入比赛阶段前，各国选手都在紧锣密鼓地集训中。"></div><p align="center"><em>就在冬奥会即将进入比赛阶段前，各国选手都在紧锣密鼓地集训中。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/4fc933332e5f3b4ef5f3be1c82600f92?w=800&ssl=1&quality=75" alt="就在冬奥会即将进入比赛阶段前，各国选手都在紧锣密鼓地集训中。"></div><p align="center"><em>就在冬奥会即将进入比赛阶段前，各国选手都在紧锣密鼓地集训中。</em></p>
 
 就在冬奥会即将进入比赛阶段前，各国选手都在紧锣密鼓地热身中。 ( Reuters: Piroschka Van De Wouw )
 
@@ -2964,7 +3044,7 @@ Winter Olympic Games
 
 2025年的最后一天，中国商务部公布对进口牛肉实施保障措施的裁定，设定新的年度进口限额，并对超出限额的部分加征55%的关税。该措施自2026年1月1日起生效，为期三年。澳大利亚政商界人士对此表示不满。那么，新规是否违背2015年签署的《中澳自由贸易协定》？专家又是如何解读这一决定的？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fef08860d3a56df67c28ee69b5735e409&q=75" alt="Chef cooking beef with China and Australian flags in the background"></div><p align="center"><em>Chef cooking beef with China and Australian flags in the background</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/ef08860d3a56df67c28ee69b5735e409?w=800&ssl=1&quality=75" alt="Chef cooking beef with China and Australian flags in the background"></div><p align="center"><em>Chef cooking beef with China and Australian flags in the background</em></p>
 
 专家认为，中国收紧牛肉进口的新政策对澳大利亚的实质影响没有人们想象得那么大。 ( Supplied: MLA/ABC Landline )
 
@@ -2978,7 +3058,7 @@ Winter Olympic Games
 
 发言人强调：“中国市场始终是开放的，我们和贸易伙伴的牛肉贸易有着广阔的合作空间。中方愿和各方共同维护好健康稳定的国际贸易环境。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F99ea5cd942ec37c2a3feff3c73dbf349&q=75" alt="澳大利亚牛肉在2024年才全面恢复出口中国。"></div><p align="center"><em>澳大利亚牛肉在2024年才全面恢复出口中国。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/99ea5cd942ec37c2a3feff3c73dbf349?w=800&ssl=1&quality=75" alt="澳大利亚牛肉在2024年才全面恢复出口中国。"></div><p align="center"><em>澳大利亚牛肉在2024年才全面恢复出口中国。</em></p>
 
 澳大利亚牛肉在2024年才全面恢复出口中国。 ( Reuters: Carlos Garcia Rawlins )
 
@@ -3010,7 +3090,7 @@ Winter Olympic Games
 
 不过，也有网友对这些措施表达了不满。“说好的自由贸易呢？牛肉自由呢？” 一位网友写道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F4f6748a75e087b77757c1fba8cde6038&q=75" alt="澳中自贸协议是于2015年正式签署的。2025年正值10周年。"></div><p align="center"><em>澳中自贸协议是于2015年正式签署的。2025年正值10周年。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/4f6748a75e087b77757c1fba8cde6038?w=800&ssl=1&quality=75" alt="澳中自贸协议是于2015年正式签署的。2025年正值10周年。"></div><p align="center"><em>澳中自贸协议是于2015年正式签署的。2025年正值10周年。</em></p>
 
 澳中两国2015年签署的自贸协议如今已走过十个年头。 ( Supplied )
 
@@ -3020,7 +3100,7 @@ Winter Olympic Games
 
 2024年，澳洲牛肉恢复对华出口。 中国海关 数据显示，当年牛肉的关税触发数量为20.224万吨，2025年为20.830万吨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fabba0abda3926967bb5b646aa82d3517&q=75" alt="过去几年，澳大利亚及美国对华牛肉出口对比图。"></div><p align="center"><em>过去几年，澳大利亚及美国对华牛肉出口对比图。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/abba0abda3926967bb5b646aa82d3517?w=800&ssl=1&quality=75" alt="过去几年，澳大利亚及美国对华牛肉出口对比图。"></div><p align="center"><em>过去几年，澳大利亚及美国对华牛肉出口对比图。</em></p>
 
 ( Reuters: Chiang Ying-ying )
 
@@ -3034,7 +3114,7 @@ Winter Olympic Games
 
 中国商务部贸易救济调查局负责人补充说，一旦进口量达到年度配额，自第三日起，将在现行税率基础上加征关税，且上一年度未使用的配额不结转至下一年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F7594110874e6e07e032c9aaac7b73e63&q=75" alt="A man wearing glasses smiles to the camera"></div><p align="center"><em>A man wearing glasses smiles to the camera</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/7594110874e6e07e032c9aaac7b73e63?w=800&ssl=1&quality=75" alt="A man wearing glasses smiles to the camera"></div><p align="center"><em>A man wearing glasses smiles to the camera</em></p>
 
 史鹤凌教授表示，澳中贸易近些年来一波三折。 ( Supplied )
 
@@ -3046,7 +3126,7 @@ Winter Olympic Games
 
 他指出，限制进口可能推高价格，但澳大利亚牛肉与巴西、阿根廷以及中国本土牛肉在定位上存在明显差异。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6cb93c30f8822d1a0ff4f148a138dc39&q=75" alt="A man in a jacket stands at Circular Quay in front of the Sydney Opera House"></div><p align="center"><em>A man in a jacket stands at Circular Quay in front of the Sydney Opera House</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/6cb93c30f8822d1a0ff4f148a138dc39?w=800&ssl=1&quality=75" alt="A man in a jacket stands at Circular Quay in front of the Sydney Opera House"></div><p align="center"><em>A man in a jacket stands at Circular Quay in front of the Sydney Opera House</em></p>
 
 蒂姆·哈科特教授认为，牛肉关税的最大输家是中国消费者。 ( ABC News: Dan Irvine )
 
@@ -3066,7 +3146,7 @@ Winter Olympic Games
 
 *2026-09-03 01:53｜Xiaoning Mo*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe76509f7260db4cf6c1b614c5bfc9e92&q=75" alt="Two men in suits shake hands. A car with a US flag on its bonnet sits in the foreground."></div><p align="center"><em>Two men in suits shake hands. A car with a US flag on its bonnet sits in the foreground.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/e76509f7260db4cf6c1b614c5bfc9e92?w=800&ssl=1&quality=75" alt="Two men in suits shake hands. A car with a US flag on its bonnet sits in the foreground."></div><p align="center"><em>Two men in suits shake hands. A car with a US flag on its bonnet sits in the foreground.</em></p>
 
 尽管澳大利亚人对特朗普总统领导下的美澳联盟的持久性感到担忧，但对这个联盟的支持依然强劲。 ( AAP: Lukas Coch )
 
@@ -3090,7 +3170,7 @@ Winter Olympic Games
 
 澳大利亚人对“奥库斯”项目的交付感到不确定，46%的人不确定澳大利亚是否会收到美国承诺的弗吉尼亚级潜艇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F36caed00ff4b156915133e5da522dd04&q=75" alt="A drone view, looking down on damaged homes at the side of a swollen river."></div><p align="center"><em>A drone view, looking down on damaged homes at the side of a swollen river.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/36caed00ff4b156915133e5da522dd04?w=800&ssl=1&quality=75" alt="A drone view, looking down on damaged homes at the side of a swollen river."></div><p align="center"><em>A drone view, looking down on damaged homes at the side of a swollen river.</em></p>
 
 无人机拍摄的尼泊尔特里苏里河沿岸山洪灾害过后的景象。 ( AP: Rajesh Kumar Singh )
 
@@ -3126,7 +3206,7 @@ Winter Olympic Games
 
 *2026-06-02 01:25｜Xiaoning Mo*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa1b67673583a85900e1d135b346ed7ec&q=75" alt="中国海警在金厦海域开展执法巡查。"></div><p align="center"><em>中国海警在金厦海域开展执法巡查。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/a1b67673583a85900e1d135b346ed7ec?w=800&ssl=1&quality=75" alt="中国海警在金厦海域开展执法巡查。"></div><p align="center"><em>中国海警在金厦海域开展执法巡查。</em></p>
 
 中国海警局称已在台湾以东海域开展了“执法”巡逻。 ( 中国海警微博 )
 
@@ -3152,7 +3232,7 @@ Winter Olympic Games
 
 “因此，我们认为这在国际法上完全不存在任何问题。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F8896536cac04afa549bfe50393318f4f&q=75" alt="林剑"></div><p align="center"><em>林剑</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/8896536cac04afa549bfe50393318f4f?w=800&ssl=1&quality=75" alt="林剑"></div><p align="center"><em>林剑</em></p>
 
 林剑称，《纽约时报》为台湾当局散布“台独”分裂谬论提供平台。 ( Reuters: Tingshu Wang )
 
@@ -3176,7 +3256,7 @@ Winter Olympic Games
 
 2020年9月，前澳大利亚广播公司（ABC）驻华记者记者比尔·博图斯（Bill Birtles）和《澳大利亚金融时报》（AFR）驻华记者迈克尔·史密斯（Michael Smith）分别遭到中国国安部的问话。后来，博图斯在澳大利亚驻华大使馆接受保护度过了四天，史密斯则在澳大利亚驻上海总领事馆接受庇护。此间，澳方外交官与中方官员协商，允许两人安全离开中国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F6944245d8d334b008099d072160ade20&q=75" alt="Smith and Birtles with their arms around each others shoulders, as they stand in the middle of Shanghai Airport's terminal"></div><p align="center"><em>Smith and Birtles with their arms around each others shoulders, as they stand in the middle of Shanghai Airport's terminal</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/6944245d8d334b008099d072160ade20?w=800&ssl=1&quality=75" alt="Smith and Birtles with their arms around each others shoulders, as they stand in the middle of Shanghai Airport's terminal"></div><p align="center"><em>Smith and Birtles with their arms around each others shoulders, as they stand in the middle of Shanghai Airport's terminal</em></p>
 
 2020年9月，AFR驻华记者迈克尔·史密斯（左）和ABC驻华记者比尔·博图斯撤离中国返回澳大利亚。 ( Supplied )
 
@@ -3240,13 +3320,13 @@ Winter Olympic Games
 
 要回答这个问题，重要的是要了解过去能给我们带来什么启示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F03bacaaf4cee6ba4632c6591257d24a8%3Fsrc&q=75" alt="A sketch of a baby sitting in a green top"></div><p align="center"><em>A sketch of a baby sitting in a green top</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/03bacaaf4cee6ba4632c6591257d24a8?w=800&ssl=1&quality=75" alt="A sketch of a baby sitting in a green top"></div><p align="center"><em>A sketch of a baby sitting in a green top</em></p>
 
 澳大利亚丰富的移民历史可以追溯到澳大利亚原住民的祖先们在北方严酷的海道上航行并成为这片大陆最初定居者的时候。
 
 五万多年前，原住民和托雷斯海峡岛民的祖先利用复杂而有规划的导航系统，从一处岛屿到另一处岛屿，最终来到澳大利亚这块“巨型大陆”。该地区被称为萨胡尔（Sahul），是由现在的新几内亚、澳大利亚大陆和塔斯马尼亚组成的巨大陆地块。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe7a0336a2e2e518d8eed13965b90ba16&q=70" alt="Black and white photograph of a woman in a long fur coat with a young child on her back"></div><p align="center"><em>Black and white photograph of a woman in a long fur coat with a young child on her back</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/e7a0336a2e2e518d8eed13965b90ba16?w=800&ssl=1&quality=75" alt="Black and white photograph of a woman in a long fur coat with a young child on her back"></div><p align="center"><em>Black and white photograph of a woman in a long fur coat with a young child on her back</em></p>
 
 1860年，南澳大利亚，一位穿着袋鼠皮斗篷的原住民妇女抱着一个孩子。 ( Wikimedia Commons: Samuel Sweet/Library of Harry Grattan-Guinness )
 
@@ -3260,7 +3340,7 @@ Winter Olympic Games
 
 学术界称其为“人口接管”（population takeover）， 与当代社会的“人口大更替”（great replacement）言论不谋而合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F703c8daaf559233e3d34fba27c770cc5%3Fsrc&q=75" alt="A sketch of a man walking in a facemask and yellow top"></div><p align="center"><em>A sketch of a man walking in a facemask and yellow top</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/703c8daaf559233e3d34fba27c770cc5?w=800&ssl=1&quality=75" alt="A sketch of a man walking in a facemask and yellow top"></div><p align="center"><em>A sketch of a man walking in a facemask and yellow top</em></p>
 
 随着以单身军人为主的殖民者人口的增长，英国在澳大利亚殖民初期的文化陷入了酗酒、耍流氓和性传播感染的泥潭。
 
@@ -3286,7 +3366,7 @@ Winter Olympic Games
 
 对那些来到这片充满机遇土地上的白人移民，高薪和有保障的就业是被强调的重点，即使原住民社区遭到边缘化并被谋杀。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F64d1e181190f1c4d46cddbe8c922f014%3Fsrc&q=50" alt="Colourful colourful image of colonial Australia with a house, man on a horse, tractor"></div><p align="center"><em>Colourful colourful image of colonial Australia with a house, man on a horse, tractor</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/64d1e181190f1c4d46cddbe8c922f014?w=800&ssl=1&quality=40" alt="Colourful colourful image of colonial Australia with a house, man on a horse, tractor"></div><p align="center"><em>Colourful colourful image of colonial Australia with a house, man on a horse, tractor</em></p>
 
 当时的目标是每年人口增长2%，作为战后重建战略的一部分。根据计划，一半的人口增长来自移民，一半来自不断增长的后殖民地人口的出生。
 
@@ -3302,7 +3382,7 @@ Winter Olympic Games
 
 不久之后，澳大利亚开始接纳来自西南欧和东欧的移民。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc35daa3cf9979dbde613102dcd006333%3Fsrc&q=75" alt="A sketch a woman with a red top"></div><p align="center"><em>A sketch a woman with a red top</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/c35daa3cf9979dbde613102dcd006333?w=800&ssl=1&quality=75" alt="A sketch a woman with a red top"></div><p align="center"><em>A sketch a woman with a red top</em></p>
 
 在继续努力促进移民的同时，养育子女的高昂费用使20世纪20年代的澳大利亚家庭处境尤为艰难。20世纪20年代澳大利亚人面临的许多问题都与当代人的担忧如出一辙，当时在1919年西班牙流感疫情后不久，生活成本压力便随之而来。
 
@@ -3310,7 +3390,7 @@ Winter Olympic Games
 
 社会对她们的期望也很高。第一次世界大战和第二次世界大战结束后，社会希望妇女通过生育来帮助战后重建的压力仍然很大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F3d2e4c0fa37fc195b90f2556eb42dd45%3Fsrc&q=75" alt="A cartoon of a large white bird running toward a woman in a red skirt. bird has baby. woman tries to hit with umberella"></div><p align="center"><em>A cartoon of a large white bird running toward a woman in a red skirt. bird has baby. woman tries to hit with umberella</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/3d2e4c0fa37fc195b90f2556eb42dd45?w=800&ssl=1&quality=75" alt="A cartoon of a large white bird running toward a woman in a red skirt. bird has baby. woman tries to hit with umberella"></div><p align="center"><em>A cartoon of a large white bird running toward a woman in a red skirt. bird has baby. woman tries to hit with umberella</em></p>
 
 一幅20世纪早期的提倡生育的宣传漫画。 ( Wikimedia Commons )
 
@@ -3340,7 +3420,7 @@ Winter Olympic Games
 
 1945年二战结束后，结婚率开始攀升。到1946年，平均生育率为3.0，1961年达到顶峰3.6，然后在婴儿潮结束时回落到平均每名妇女生育3.0个孩子。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F276a1b6bc2a8aab656704f900fc6a9ab%3Fsrc&q=75" alt="White stars on a blue background with a map of Australia and headlines promoting life in Australia"></div><p align="center"><em>White stars on a blue background with a map of Australia and headlines promoting life in Australia</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/276a1b6bc2a8aab656704f900fc6a9ab?w=800&ssl=1&quality=55" alt="White stars on a blue background with a map of Australia and headlines promoting life in Australia"></div><p align="center"><em>White stars on a blue background with a map of Australia and headlines promoting life in Australia</em></p>
 
 到1976年，出生率再次下降，低于更替率，并一直保持至今。
 
@@ -3410,11 +3490,11 @@ Winter Olympic Games
 
 编辑: Catherine Taylor
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0835d334919fc08ee2a4ec76312166de&q=75" alt="Lidia Thorpe yelling wearing a fur cloak."></div><p align="center"><em>Lidia Thorpe yelling wearing a fur cloak.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/0835d334919fc08ee2a4ec76312166de?w=800&ssl=1&quality=75" alt="Lidia Thorpe yelling wearing a fur cloak."></div><p align="center"><em>Lidia Thorpe yelling wearing a fur cloak.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc655964a84f01eab7d101965bc535fed&q=75" alt="A group of Italian internees in Australia, WWII"></div><p align="center"><em>A group of Italian internees in Australia, WWII</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/c655964a84f01eab7d101965bc535fed?w=800&ssl=1&quality=75" alt="A group of Italian internees in Australia, WWII"></div><p align="center"><em>A group of Italian internees in Australia, WWII</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe2b63437ee121e7967db40cc6a718dce&q=75" alt="Anthony Albanese frowns during a press conference."></div><p align="center"><em>Anthony Albanese frowns during a press conference.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/e2b63437ee121e7967db40cc6a718dce?w=800&ssl=1&quality=75" alt="Anthony Albanese frowns during a press conference."></div><p align="center"><em>Anthony Albanese frowns during a press conference.</em></p>
 
 Indigenous Australians
 
@@ -3430,7 +3510,7 @@ Pregnancy and Childbirth
 
 法国球星基利安·姆巴佩就一段涉及“毛泽东梗图”的旧采访公开道歉，称自己的言论“不妥”，并承认伤害了中国及世界各地华人社区的许多人。此前中国多家企业宣布终止与他的合作，中国央视已暂停转播西甲赛事以及涉及姆巴佩的所有比赛和其代言广告的播出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F012c9debc6f7e65dcee3d8ed564e2a23&q=75" alt="这场风波恰逢金球奖颁奖典礼在伦敦举行。"></div><p align="center"><em>这场风波恰逢金球奖颁奖典礼在伦敦举行。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/012c9debc6f7e65dcee3d8ed564e2a23?w=800&ssl=1&quality=75" alt="这场风波恰逢金球奖颁奖典礼在伦敦举行。"></div><p align="center"><em>这场风波恰逢金球奖颁奖典礼在伦敦举行。</em></p>
 
 这场风波恰逢金球奖颁奖典礼在伦敦举行。 ( Reuters: Juan Medina )
 
@@ -3442,7 +3522,7 @@ Pregnancy and Childbirth
 
 片段中出现一张图片显示，姆巴佩的头像被合成到似乎是中华人民共和国开国领袖毛泽东的身体上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fbd2f7752adb9ebe7b3bad835bea125a9&q=75" alt="姆巴佩在视频片段中说，他“经常和网上的朋友们用这个表情包”。"></div><p align="center"><em>姆巴佩在视频片段中说，他“经常和网上的朋友们用这个表情包”。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/bd2f7752adb9ebe7b3bad835bea125a9?w=800&ssl=1&quality=75" alt="姆巴佩在视频片段中说，他“经常和网上的朋友们用这个表情包”。"></div><p align="center"><em>姆巴佩在视频片段中说，他“经常和网上的朋友们用这个表情包”。</em></p>
 
 姆巴佩在视频片段中说，他“经常和网上的朋友们用这个表情包”。 ( Supplied: Reddit )
 
@@ -3472,7 +3552,7 @@ Pregnancy and Childbirth
 
 一名网民写道：“[他]到底说啥了？热搜上全是解约，搜不到一个他说了什么。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F38e9e5c7446b3daac0c54f0f012ff7a3&q=75" alt="A white plastic bottle with a label featuring a portrait of a man."></div><p align="center"><em>A white plastic bottle with a label featuring a portrait of a man.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/38e9e5c7446b3daac0c54f0f012ff7a3?w=800&ssl=1&quality=75" alt="A white plastic bottle with a label featuring a portrait of a man."></div><p align="center"><em>A white plastic bottle with a label featuring a portrait of a man.</em></p>
 
 东鹏饮料称，已终止与基利安·姆巴佩的合作。 ( Weibo: Yi Cheng Feng Xu )
 
@@ -3482,7 +3562,7 @@ Pregnancy and Childbirth
 
 懂球帝在声明中说：“近日，效力于皇家马德里的法国球员姆巴佩在接受采访时发表涉中国的不当言论。由于他的发言涉及对中国和中国人民的伤害，我们不能进行翻译。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Ff3fe30ca6342a4085ccedd5847ed4897&q=75" alt="A portrait of Chairman Mao with masked people in the foreground"></div><p align="center"><em>A portrait of Chairman Mao with masked people in the foreground</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/f3fe30ca6342a4085ccedd5847ed4897?w=800&ssl=1&quality=75" alt="A portrait of Chairman Mao with masked people in the foreground"></div><p align="center"><em>A portrait of Chairman Mao with masked people in the foreground</em></p>
 
 在中国，拿国家领导人开玩笑通常被视为禁忌。 ( Reuters: Tingshu Wang )
 
@@ -3492,7 +3572,7 @@ ABC查看了多个中国社交媒体平台，均找不到该采访的原始视�
 
 YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助VPN才能访问这些平台上的内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F1311dced3ee3aa2bc6aaf8c7cd15e6e6&q=75" alt="A poster with a portrait of a footballer"></div><p align="center"><em>A poster with a portrait of a footballer</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/1311dced3ee3aa2bc6aaf8c7cd15e6e6?w=800&ssl=1&quality=60" alt="A poster with a portrait of a footballer"></div><p align="center"><em>A poster with a portrait of a footballer</em></p>
 
 至少三家中国企业已终止与姆巴佩的合作。 ( Weibo: Mengniu )
 
@@ -3520,7 +3600,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 澳洲独立议员海伦·海恩斯在办公室外被汽车撞倒，目前已失去双腿，仍情况危急。一名43岁男子被控三项罪名，警方称这是一起有针对性的袭击，动机尚不明确。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F34001583035a380e5e9db4ce543ce645&q=75" alt="10月19日，联邦独立议员海伦·海恩斯在选区办公室外被汽车撞倒后受重伤。"></div><p align="center"><em>10月19日，联邦独立议员海伦·海恩斯在选区办公室外被汽车撞倒后受重伤。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/34001583035a380e5e9db4ce543ce645?w=800&ssl=1&quality=75" alt="10月19日，联邦独立议员海伦·海恩斯在选区办公室外被汽车撞倒后受重伤。"></div><p align="center"><em>10月19日，联邦独立议员海伦·海恩斯在选区办公室外被汽车撞倒后受重伤。</em></p>
 
 10月19日，联邦独立议员海伦·海恩斯在选区办公室外被汽车撞倒后受重伤。 ( ABC News: Matt Roberts )
 
@@ -3536,7 +3616,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 这起袭击在全国引发广泛震惊。海恩斯在旺加拉塔的办公室外，不断有人前来献花，当地居民和外地访客都难掩悲痛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F13809ebeeb07d134fa9be8372f25552c&q=75" alt="Flowers outside Helen Haines's electorate office"></div><p align="center"><em>Flowers outside Helen Haines's electorate office</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/13809ebeeb07d134fa9be8372f25552c?w=800&ssl=1&quality=75" alt="Flowers outside Helen Haines's electorate office"></div><p align="center"><em>Flowers outside Helen Haines's electorate office</em></p>
 
 海伦·海恩斯的选区办公室已成为社区民众表达声援的聚集地。 ( ABC News: Dallas Freedman )
 
@@ -3556,7 +3636,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 此案由维州警方牵头，联合反恐小组提供支援，成员包括维州警方、联邦警察和澳大利亚安全情报局（ASIO）。ASIO局长伯吉斯（Mike Burgess）当时说，维州警方正在查明袭击动机，包括是否出于政治动机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fa76edc00d36cfae6df3a2cfab2c96474&q=75" alt="围着警戒带的办公室"></div><p align="center"><em>围着警戒带的办公室</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/a76edc00d36cfae6df3a2cfab2c96474?w=800&ssl=1&quality=75" alt="围着警戒带的办公室"></div><p align="center"><em>围着警戒带的办公室</em></p>
 
 案发地点在海伦·海恩斯议员的办公室外。 ( ABC News: Annie Brown )
 
@@ -3566,7 +3646,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 纽金特的一名邻居对ABC说，附近居民此前多次报警，担心他的心理健康。有消息人士向ABC确认，纽金特在羁押期间已接受心理健康评估。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F901f96e9ee9024d18a844cdf7c52259e&q=75" alt="身穿跑步服的老年欧裔女性"></div><p align="center"><em>身穿跑步服的老年欧裔女性</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/901f96e9ee9024d18a844cdf7c52259e?w=800&ssl=1&quality=75" alt="身穿跑步服的老年欧裔女性"></div><p align="center"><em>身穿跑步服的老年欧裔女性</em></p>
 
 65岁的海伦·海恩斯热爱跑步等健身运动。 ( Supplied: Jaime Chubb )
 
@@ -3580,7 +3660,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 她在首次国会演讲中就主张设立强有力的联邦廉政机构。她提出的模式草案，被认为是2023年成立的国家反腐败委员会（NACC）的重要基础，她后来出任监督该机构的议会联合委员会副主席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fef1461088a33ecd8cae849f294a6c547&q=75" alt="年轻女子在摆放鲜花"></div><p align="center"><em>年轻女子在摆放鲜花</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/ef1461088a33ecd8cae849f294a6c547?w=800&ssl=1&quality=75" alt="年轻女子在摆放鲜花"></div><p align="center"><em>年轻女子在摆放鲜花</em></p>
 
 海伦·海恩斯遇袭后，民众在事发现场摆上鲜花表示慰问和支持。
 
@@ -3620,7 +3700,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 中国为AI数字人发放身份证，旨在追究相关企业的责任，确保国家监管延伸至虚拟世界。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F71a5f1adadca16fa45d9b395a3b04282&q=75" alt="中国给AI数字人颁发了首批官方身份证。"></div><p align="center"><em>中国给AI数字人颁发了首批官方身份证。</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/71a5f1adadca16fa45d9b395a3b04282?w=800&ssl=1&quality=75" alt="中国给AI数字人颁发了首批官方身份证。"></div><p align="center"><em>中国给AI数字人颁发了首批官方身份证。</em></p>
 
 中国给AI数字人颁发了首批官方身份证。 ( Douyin: Yuri )
 
@@ -3636,7 +3716,7 @@ YouTube、Instagram和Reddit在中国大陆被屏蔽，用户一般需要借助V
 
 在北京经济技术开发区的试点项目中，她也成为全国第一个拥有“数字艺人卡”的AI偶像。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9314ea168d921b7846c97649fd3310eb&q=75" alt="The image of a woman wearing large earrings and a black dress appears on a large screen behind a stage."></div><p align="center"><em>The image of a woman wearing large earrings and a black dress appears on a large screen behind a stage.</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/9314ea168d921b7846c97649fd3310eb?w=800&ssl=1&quality=75" alt="The image of a woman wearing large earrings and a black dress appears on a large screen behind a stage."></div><p align="center"><em>The image of a woman wearing large earrings and a black dress appears on a large screen behind a stage.</em></p>
 
 Yuri是中国第一个获得“数字艺人卡”的AI偶像。 ( AFP: CFoto )
 
@@ -3648,7 +3728,7 @@ Yuri是中国第一个获得“数字艺人卡”的AI偶像。 ( AFP: CFoto )
 
 支持者认为，这项举措有助于保护知识产权、遏制网络诈骗；但批评者认为，它加强了中国对于在虚拟空间开展的活动的监管。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F405ce1b7161fa31bc59b5380f2a3e76c&q=75" alt="A man poses for a photo with an AI-generated woman with pink hair"></div><p align="center"><em>A man poses for a photo with an AI-generated woman with pink hair</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/405ce1b7161fa31bc59b5380f2a3e76c?w=800&ssl=1&quality=75" alt="A man poses for a photo with an AI-generated woman with pink hair"></div><p align="center"><em>A man poses for a photo with an AI-generated woman with pink hair</em></p>
 
 在中国，超过100万家公司和数字人紧密相关。 ( Supplied: Johnsmith.ai )
 
@@ -3666,7 +3746,7 @@ Yuri在中国社交媒体有10万左右粉丝，她是中国目前最受欢迎�
 
 根据《中国数字人影响力指数报告》，其他数字人网红的声音或面部形象大多取材于真人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9860808511d573392602f419e704a4f6&q=75" alt="Screenshots of an AI digital human's social media pages"></div><p align="center"><em>Screenshots of an AI digital human's social media pages</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/9860808511d573392602f419e704a4f6?w=800&ssl=1&quality=75" alt="Screenshots of an AI digital human's social media pages"></div><p align="center"><em>Screenshots of an AI digital human's social media pages</em></p>
 
 Yuri在中国社交媒体平台拥有超过10万名粉丝。 ( Supplied: Douyin, Bilibili )
 
@@ -3686,7 +3766,7 @@ AI数字人在中国蓬勃发展的直播行业迅速走红，因为他们能够
 
 此前，一位AI演员代言隐形眼镜的广告被下架，因为网友质疑她如何能在视频中声称隐形眼镜戴起来很“舒服”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5ef655524d2cb0ba59150ac369ccb7d4&q=75" alt="Screenshots of advertisement featuring an AI digital human"></div><p align="center"><em>Screenshots of advertisement featuring an AI digital human</em></p>
+<div align="center"><img src="https://i3.wp.com/live-production.wcms.abc-cdn.net.au/5ef655524d2cb0ba59150ac369ccb7d4?w=800&ssl=1&quality=75" alt="Screenshots of advertisement featuring an AI digital human"></div><p align="center"><em>Screenshots of advertisement featuring an AI digital human</em></p>
 
 AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: Lan Jing Xin Wen )
 
@@ -3713,97 +3793,3 @@ AI演员方桃子推广隐形眼镜的广告在中国引发争议。 ( Weibo: La
 “在国家安全相关法律框架下，政府几乎可以为所欲为。”
 
 標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、人工智能、数字人、AI、AI电商
-
-
----
-### 北京禁止持有无人机 机主纷纷转移或低价出售
-
-*2026-10-12 04:29｜Xiaoning Mo*
-
-随着禁止持有和存放无人机的规定即将生效，北京市民正纷纷低价出售或把他们的无人机寄出或移出北京。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fdf6b41e430791c1c3a9f2a464e4bdf37&q=75" alt="当局要求市民将无人机移出北京或处理掉。"></div><p align="center"><em>当局要求市民将无人机移出北京或处理掉。</em></p>
-
-当局要求市民将无人机移出北京或处理掉。 ( AFP: Pedro Pardo )
-
-克里斯汀（Kristine）的弟弟买了无人机后只用了一年，北京当局就宣布，将全面禁止无人机——不只是禁止飞行，还禁止持有或存放。
-
-新规将于11月15日生效，在此之前，无人机主必须把无人机带离或者寄递出首都，或通过政府认可的回购和回收计划处理掉。
-
-违规者将被“严格依法查处”，包括没收和处以最高5000元人民币（约合1050澳元）的罚款。
-
-在北京，不少人在无人机回购点排队，但有些机主拿回的钱还不到售价的四分之一。
-
-克里斯汀的弟弟去年花了大约一万人民币（约合2000澳元）买了这台无人机，他不愿亏本卖掉，决定把它寄给在悉尼的姐姐。
-
-“他就还是挺舍不得的，但是因为有这个规定，也不得不去这么处理掉它，”克里斯汀说。为保护弟弟在北京的安全，她只愿透露名字。
-
-“他就是想自己的东西，如果能留在自己家里还挺好的。
-
-“如果他给了我，我也可以继续玩，或者给我孩子玩，还能继续发挥一些作用，但是卖掉了就彻底没有了。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F0c9ab0142d37dd3273ba980a593bed08&q=75" alt="A white DJI consumer drone."></div><p align="center"><em>A white DJI consumer drone.</em></p>
-
-张先生已将自己的无人机送到天津父母家中。 ( Supplied: Matthew Zhang )
-
-另一位北京居民马修·张（Matthew Zhang）把无人机放到了天津的父母家，打算需要用的时候再去拿。
-
-“要去拿肯定是麻烦一些，但总归还能用，”他说。
-
-中国大多数大城市都在机场、军事区、核心商业区和政府大楼等敏感区域设立了民用无人机禁飞区。
-
-但北京将是中国唯一禁止拥有无人机的城市。
-
-北京在2025年8月禁止未经批准的户外无人机飞行，今年6月 一架小型飞机撞上北京最高建筑 后，又进一步加强了安保措施。
-
-北京市政府9月宣布持有禁令时表示，此举旨在“切实筑牢首都安全防线”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F9509b46a4f24cee99b028e4ff88cf8ea&q=75" alt="A composite of three screenshots from Taobao showing a notice that the product category is restricted for sale in Beijing."></div><p align="center"><em>A composite of three screenshots from Taobao showing a notice that the product category is restricted for sale in Beijing.</em></p>
-
-淘宝已禁止向收货地址在北京的用户销售电动飞行产品，包括电动纸飞机。 ( Supplied: Taobao )
-
-新规适用于所有“无人驾驶航空器”，但似乎还延伸到遥控模型飞机、迷你遥控玩具无人机和电动遥控纸飞机。
-
-淘宝等多家中国电商平台已限制向北京的收货地址销售这些玩具。
-
-台湾国防安全研究院研究员舒孝煌博士表示，中国作为全球最大的消费级无人机生产国，却在它的首都禁止拥有无人机，这“很讽刺”。
-
-“对北京而言，安全顾虑是第一优先，”舒博士说。
-
-他表示，北京已经研发出无人机的反制系统，包括电子干扰、电子围栏，以及激光等摧毁手段。
-
-舒博士说，6月的小型飞机撞楼事件发生后，北京当局可能决定消除潜在风险，包括禁止持有无人机。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F5d563eb587ff93ecb225d96329c66cd2&q=75" alt="A woman walks past a drone store."></div><p align="center"><em>A woman walks past a drone store.</em></p>
-
-大疆是全球最大的消费级无人机制造商。 ( Reuters: Carlos Garcia Rawlins )
-
-据数据收集公司Statista称，中国企业大疆是全球领先的商用民用无人机制造商，对比全球数据，中国无人机产业的营收最高。
-
-据中国民用航空局（CAAC）数据，截至2025年底，中国注册的民用无人机总量达到近330万架，同比增长51%。
-
-无人机也是中国低空经济的主力，用于快递、农业、旅游和应急救援等。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F675276519d4d6698f82023e7e9b476b9&q=75" alt="A drone carries cargo overhead at a landslide-hit area."></div><p align="center"><em>A drone carries cargo overhead at a landslide-hit area.</em></p>
-
-无人机正越来越多地应用于救灾行动，包括今年8月西藏吉隆县发生泥石流后的救援工作。 ( Jiang Fan/Xinhua via AP )
-
-中国民航局预测，到2035年，低空经济市场规模将达到3.5万亿元人民币（约7400亿澳元）。
-
-今年3月，中国在2026年至2030年的政策路线图《“十五五”规划》中强调该产业要“健康有序”发展。
-
-位于华盛顿的亚洲协会政策研究所的中国经济研究员莉兹·C·李（Lizzi C Lee）表示，北京的禁令并不意味着中国要放弃低空经济。
-
-她特别提到，就在北京宣布无人机持有禁令的前几天，上海刚推出一条无人机专属配送航线，从一家快餐店向一个游客众多的滨江公园送餐。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2F2a15a9bd1f9cd14aeccc90e2321a4c12&q=75" alt="A drone delivers a parcel to a park."></div><p align="center"><em>A drone delivers a parcel to a park.</em></p>
-
-在深圳，一架无人机将网购商品送到一个公园的投递点。 ( AP: Ng Han Guan )
-
-李博士表示：“这里真正值得关注的是，如何在鼓励创新与管控创新带来的风险之间取得平衡。”她补充说，人形机器人和自动驾驶技术的发展也面临同样的矛盾。
-
-她说：“我认为，未来可能会出现更加明显的分区管理。”
-
-“在政治敏感的城市空域，监管和管控可能会更加严格；与此同时，无人机制造、研发以及商业应用仍会在其他地区继续发展，”她说。
-
-標籤：ABC中文、澳大利亚、澳洲、澳广、新闻、中文、无人机、中国、北京、禁止
