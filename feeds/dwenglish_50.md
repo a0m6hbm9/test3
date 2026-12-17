@@ -22,7 +22,7 @@ This week's killing of UN peacekeepers by Israeli troops highlights the need for
 
 *2026-12-17 19:15*
 
-The vote in the Senate completes the bipartisan congressional rebuke of Donald Trump, after the House had overridden his veto. The votes are a clear sign of Trump's diminished influence in Washington.
+The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto. The votes are a clear sign of Trump's diminished influence in Washington.
 
 標籤：News
 
@@ -52,7 +52,7 @@ Former German Transport Minister Andreas Scheuer has been found guilty of making
 
 *2026-12-17 15:24*
 
-The expansion of the Trump Route for International Peace and Prosperity could boost Turkish and US influence while reducing the transit leverage of Iran and Russia
+The expansion of the Trump Route for International Peace and Prosperity could boost Turkish and US influence, while reducing the transit leverage of Iran and Russia.
 
 標籤：Business
 
@@ -92,7 +92,7 @@ International companies use IT staff in Pakistan to keep labor costs low. It hel
 
 *2026-12-17 14:27*
 
-India's dependence on imported energy has become a major foreign policy and economic challenge as the conflict in the Middle East disrupts oil and gas supplies.
+India's dependence on imported energy has become a major foreign policy and economic challenge, as the conflict in the Middle East disrupts oil and gas supplies.
 
 標籤：World
 

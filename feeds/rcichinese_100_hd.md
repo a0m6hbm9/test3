@@ -1,3 +1,85 @@
+### 美國商務部長阻止英偉達芯片流入中國被斥失職，參議員：是無能，還是腐敗？
+
+*2026-12-17 21:21*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+美國商務部長盧特尼克（Howard Lutnick）強烈否認部門處理芯片流入中國有誤。 照片：Reuters / Kevin Lamarque
+
+美國商務部長盧特尼克（Howard Lutnick）強烈否認部門處理芯片流入中國有誤。
+
+照片：Reuters / Kevin Lamarque
+
+美國商務部長盧特尼克（Howard Lutnick）周四出席美國參議院銀行委員會聽證會，就英偉達（亦稱輝達，Nvidia）間諜丑聞接受質詢。 除了要為商務部在阻止芯片被運到中國問題上涉失職辯護外，盧特尼克亦提及黃樂及新加坡公司Megaspeed 在涉轉口英偉達芯片到中國一事，指相信黃樂 “很快就會被起訴”。
+
+黃樂曾任高層的新加坡云計算公司Megaspeed ，被指將英偉達（Nvidia，亦稱輝達）人工智能芯片走私至中國。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75" alt="英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。</em></p>
+
+英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與被指是中國間諜的黃樂發展婚外情，加上黃樂曾任高層的公司涉將英偉達的人工智能芯片走私到中國，令事件上升至美國國家安全問題。 照片：Reuters / CTI
+
+英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與被指是中國間諜的黃樂發展婚外情，加上黃樂曾任高層的公司涉將英偉達的人工智能芯片走私到中國，令事件上升至美國國家安全問題。
+
+公司去年被美國商務部列入禁售名單，早前美國亦 起訴一名中國商人 ，指他代表Megaspeed協助有關走私活動。
+
+除了黃樂外，盧特尼克也對康偉作出同樣預測。《華爾街日報》和路透社稱，康偉是黃樂的丈夫。
+
+民主黨參議員沃諾克（Raphael Warnock）問盧特尼克，他是否認為黃仁勛將美國國家安全置于風險之中。
+
+盧特尼克表示， 據我所知沒有 ，他認為黃仁勛不應該被起訴。
+
+盧特尼克在作證甫開場時，提及在美國建立工業供應鏈的使命，包括支撐美國在AI領域領導地位所需的先進芯片和關鍵礦產。
+
+我們正試圖打破臺灣生產所有芯片的壟斷局面，改變我們現在談論的所有芯片都是在臺灣制造、而非美國制造的現實 ，他說。
+
+如果中國攻擊臺灣，我們就麻煩了。我們需要在美國本土制造。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnvidia-jensen-huang-puces-ia-cpu-gpu-vera.jpg&q=75" alt="英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。"></div><p align="center"><em>英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。</em></p>
+
+英偉達（Nvidia）創始人兼首席執行官黃仁勛在拉斯維加斯舉行的2026年國際消費電子展上展示其新款人工智能芯片。 照片：Getty Images / PATRICK T. FALLON
+
+英偉達（Nvidia）創始人兼首席執行官黃仁勛在拉斯維加斯舉行的2026年國際消費電子展上展示其新款人工智能芯片。
+
+照片：Getty Images / PATRICK T. FALLON
+
+遲遲未將Megaspeed列入貿易黑名單
+
+在聽證會上，議員炮轟商務部行動遲緩，未有及時將Megaspeed列入實體清單（entity list，即貿易黑名單），令上十億美元的芯片流入到中國。
+
+盧特尼克辯稱，Megaspeed在去年六月已被列入英偉達的禁售名單（no-sell list），這實際上與列入 實體清單 效果相同。
+
+但參議員斯科特（Tim Scott）直言兩者大有分別。他說英偉達的禁售清單是公司內部、非公開、無強制執行力的企業政策；商務部的實體清單，則要求每一家出口商在向清單上的公司銷售產品時都必須申請許可證。
+
+事實上，商務部僅在今年11月才終于將Megaspeed列入 實體清單 。
+
+盧特尼克說，相信目前令中國獲取受限英偉達芯片的 漏洞 已被堵住。同時商務部也在制定新規則，要求芯片制造商使用類似GPS的技術，將進入中國的芯片 變磚并關閉 。
+
+委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。
+
+民主黨參議員里德（Jack Reed） 指控盧特尼克在處理芯片問題上利用職權為其前公司——目前由其兩子控制——謀利。
+
+參議員金安迪（Andy Kim）直接呼吁盧特尼克辭職，指控他逆轉國家安全政策，讓中國得以獲取受限的英偉達芯片。
+
+盧特尼克非但否認部門處理有誤，否認事件與私利有關，反指他任內，商務部已加強出口管制的執法力度。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fwarren-1.jpg&q=75" alt="美國參議員沃倫（Elizabeth Warren）。"></div><p align="center"><em>美國參議員沃倫（Elizabeth Warren）。</em></p>
+
+美國參議員沃倫（Elizabeth Warren） 照片：Radio-Canada / Raphaël Bouvier-Auclair
+
+美國參議員沃倫（Elizabeth Warren）
+
+照片：Radio-Canada / Raphaël Bouvier-Auclair
+
+參議員沃倫（Elizabeth Warren）駁斥了盧特尼克的說法，指商務部下屬的工業與安全局（Bureau of Industry and Security, BIS）放寬了對英偉達先進芯片的出口管制，使其更容易流向中國。BIS還批準向與中國國防工業有關聯的公司出口。
+
+沃倫稱，盧特尼克和BIS允許英偉達的總法律顧問修改這些出口管制規則。她還說，據報道盧特尼克曾親自介入，叫停了數十項涉及英偉達芯片的正在進行的調查。
+
+她說： 理性的人可能會問，這怎么可能發生？是無能，還是腐敗？
+
+Sarah Petz, Jeff Lagerquist et Mark Gollom de CBC News. Adaptation en chinois par Donna Chan.
+
+
+---
 ### 情報局長稱中國威脅持續，卡尼：兩國建伙伴關系，有助對中國擁有“談判籌碼”
 
 *2026-12-17 17:00*
@@ -136,6 +218,10 @@ Reuters et la Presse canadienne. Adaptation en chinois par Donna Chan.
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-10644.JPG&q=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
+
+《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
+
 由于兩人早退，塔臺內僅余另兩人負責指揮較平日更密集的航班，同時還要處理地面另一架飛機的緊急情況。
 
 
@@ -270,6 +356,8 @@ The Canadian Press et Sara Jabakhanji de CBC News. Adaptation en chinois par Don
 
 有美國官員還指控黃樂與中國情報部門有聯系。北京否認了指控，而路透社未能聯系到她作回應。
 
+《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
+
 《紐約時報》報道，消息人士并未提供婚外情發生的具體時間線，但表示黃仁勛給人的印象是這些關系并非長期保持，他所提供的細節亦寥寥無幾。
 
 根據12月1日閉門會議的記錄，黃仁勛曾告訴眾議院外交事務委員會，他 不認為 自己在2023年1月1日之后，曾與黃樂以外的任何非美國人士發生過婚外情。
@@ -345,92 +433,6 @@ Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adap
 根據航空分析公司 Cirium 的數據，事故發生當晚，拉瓜迪亞機場比平時更加繁忙，因為天氣原因造成的航班延誤，使晚上十時后的起降架次增加到原定計劃的兩倍多。
 
 The Associated Press, adaptation en chinois par Donna Chan.
-
-
----
-### 加拿大、巴西與墨西哥合作應對美國貿易攻勢
-
-*2026-12-15 22:15*
-
-巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fassets%2F16x9%2Flula-carney-sheinbaum-reunion-g20-florida.JPG&q=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。</em></p>
-
-在佛羅里達州舉行的二十國集團（G20）峰會上，總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）在三方會晤時聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。 照片：The Canadian Press / Adrian Wyld
-
-在佛羅里達州舉行的二十國集團（G20）峰會上，總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）在三方會晤時聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。
-
-照片：The Canadian Press / Adrian Wyld
-
-總理卡尼周二宣布，與巴西和墨西哥建立新的伙伴關系，聯合起來共同抵制美國的貿易攻勢。
-
-三國承諾加強經濟一體化，減少對美國的集體依賴。
-
-三國在聯合聲明中表示： 巴西、加拿大和墨西哥將共同努力，建設一個更具韌性、競爭力、可持續性和繁榮的美洲地區，為我們的人民帶來切實利益，并為美洲更強大的未來作出貢獻。
-
-除了加強全球貿易規則外，三國亦希望打擊跨國犯罪。
-
-在與巴西總統盧拉（Luiz Inácio Lula da Silva）舉行雙邊會晤時，卡尼表示與這位左翼總統在貿易、關鍵礦產、氣候變化和人權方面的合作，是他參加此次二十國集團（G20）峰會的 最大亮點 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fassets%2F16x9%2Fmark-carney.JPG&q=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。</em></p>
-
-總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）上月已曾在菲律賓馬尼拉舉行的東盟（ASEAN）峰會上會晤。 照片：The Canadian Press / Adrian Wyld
-
-總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）上月已曾在菲律賓馬尼拉舉行的東盟（ASEAN）峰會上會晤。
-
-卡尼說： 我們有共同的愿景，我們都堅信合作能帶來更有力的行動。 卡西更不按以姓示（Da Silva )稱呼別國領導人的傳統，而沿用巴西國民常用的暱稱 盧拉 （Lula）稱呼巴西總統。
-
-卡尼表示，過去一個月，加美談判幾乎沒有取得進展。
-
-此前，加拿大一直在積極尋求與南方共同市場（Mercosur）——包括阿根廷、玻利維亞、巴西、巴拉圭和烏拉圭在內的南美貿易集團——達成自由貿易協定。但卡尼表示，與該多邊集團的談判進展過于緩慢，他現在決定單獨與巴西推進談判。
-
-卡尼宣布自由貿易談判將立即啟動，此舉有望向加拿大開放巴西約2.15億人口的龐大消費市場。他表示： 盧拉和我已同意我們將加快進程。 這將成為加拿大近幾周與印度、菲律賓以及東南亞國家聯盟（ASEAN）簽署貿易協定之外的又一新進展。
-
-根據總理辦公室發布的會議紀要，三國領導人討論了包括關鍵礦產、負責任的資源開發、創新以及供應鏈韌性的三邊合作的機會。
-
-討論還涉及化肥等關鍵農業用品的問題，以及三國加強農業合作、改善糧食安全和建立更具韌性的全球糧食體系的意愿；以及推進共同的環境優先事項，例如森林保護、生物多樣性保護和海洋環境保護。
-
-盧拉明確表示，與加拿大和墨西哥——即美國外美洲的三大經濟體——達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
-
-盧拉表示，特朗普以 極其粗暴的方式 顛覆了世界貿易體系，基于 謊言和缺乏事實 的程序，對三國的商品加征繁重關稅。
-
-正如卡尼所言，加拿大與美國關系的 破裂 使其突然意識到貿易關系多元化的必要性；盧拉也表示，巴西 發現了與更多國家對話的必要性 。
-
-盧拉說： 我們不只是在為失去的東西哭泣。不，我們正在尋找新的機遇。
-
-但在建立制衡美國的新聯盟之余，卡尼在峰會期間有時也向東道主示好。
-
-盡管加美兩國領導人在G20峰會上并未舉行正式雙邊會晤，但在活動接近尾聲時，卡尼主動上前與特朗普交談，兩人進行了一番看來友好的交流。
-
-通訊社攝影師捕捉到卡尼開玩笑地從峰會領導人桌上拿走了特朗普的名牌，特朗普因而開懷大笑的瞬間。
-
-周一峰會致開幕詞時，盧拉在關于保護主義構成危害的長篇講話中，對特朗普進行了含蓄的抨擊。
-
-經濟增長取決于穩定、可預測性和信任。沒有什么比戰爭和全面加征關稅更違背這些目標的了。
-
-在同一場合中，卡尼也含沙射影地提到了特朗普的貿易戰。在加美貿易關系岌岌可危之際，他列舉了加拿大近期與其他國家簽署的一系列貿易協定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-trump-statue-or.jpg&q=75" alt="一座總統特朗普的金色雕像。"></div><p align="center"><em>一座總統特朗普的金色雕像。</em></p>
-
-在二十國集團（G20）領導人峰會的舉行地點、佛羅里達州特朗普國家多拉爾度假村（Trump National Doral）園區內，矗立了一座總統特朗普的金色雕像。 照片：Getty Images / MANDEL NGAN
-
-在二十國集團（G20）領導人峰會的舉行地點、佛羅里達州特朗普國家多拉爾度假村（Trump National Doral）園區內，矗立了一座總統特朗普的金色雕像。
-
-照片：Getty Images / MANDEL NGAN
-
-周一晚，特朗普在其私人的海湖莊園內舉行了盛大晚宴，款待盧拉、卡尼及其他世界領導人。
-
-就著自己與部分與會嘉賓的緊張關系，特朗普表示，大多數與會者都 很棒 。
-
-老實說，有幾個人我不喜歡。還有幾個人我甚至一點也不尊重。
-
-特朗普此前利用 高額關稅懲罰盧拉 ，原因是巴西政府起訴了盧拉的極右翼前任博索納羅（Jair Bolsonaro），原因是后者在2022年總統大選落敗后涉嫌策劃政變。
-
-特朗普與博索納羅在各自執政期間保持著密切關系。特朗普對巴西商品加征了高達50%的關稅，部分原因正是為了抗議這位前領導人所受到的對待。
-
-博索納羅的兒子弗拉維奧（Flávio Bolsonaro）近期在總統大選中同樣敗給了盧拉。今年在面臨欺詐和洗錢刑事起訴之際，他逃往特朗普居住的佛羅里達州。
-
-John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -573,6 +575,10 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 加拿大首都渥太華的議會山莊。 照片：FB/Rechie Valdez
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。
 
 
 ---
@@ -885,6 +891,10 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。
 
 
 ---
@@ -2254,6 +2264,10 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。
+
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2664,6 +2678,10 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-10644.JPG&q=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
+
+《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
+
 
 ---
 ### 以哈戰事
@@ -3050,6 +3068,10 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。
+
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3135,6 +3157,10 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-10644.JPG&q=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
+
+《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
 
 
 ---
@@ -3224,6 +3250,10 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 照片：Radio-Canada / WeChat
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-10644.JPG&q=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
+
+《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
+
 
 ---
 ### 【報道】經濟下行，加拿大藝術家如何面對沖擊？
@@ -3299,6 +3329,10 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 而龍燧洋淡然地說，作為藝術家個人，其實沒有什么其他辦法，很多藝術家也兼做其他職業謀生，包括他自己。
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-10644.JPG&q=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
+
+《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
 
 
 ---
@@ -3422,6 +3456,10 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。
+
 
 ---
 ### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
@@ -3511,6 +3549,10 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 他表示，今年，北美華人健康中心得到了加拿大公共衛生署和約克郡的支持，繼續就華裔老人健康狀況等做出調查和建議。
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。
 
 
 ---
@@ -4496,77 +4538,95 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。
+
 
 ---
-### 多名元首G20峰會上向普京施壓
+### 加拿大、巴西與墨西哥合作應對美國貿易攻勢
 
-*2026-12-14 22:40*
+*2026-12-15 22:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frussian-president-vladimir-putin-55970.png&q=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
 
-在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行的二十國集團（G20）峰會中，俄羅斯總統普京通過視頻連線向各國領導人在開幕式發表講話。 照片：(Yves Herman/Reuters)
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fassets%2F16x9%2Flula-carney-sheinbaum-reunion-g20-florida.JPG&q=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。</em></p>
 
-在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行的二十國集團（G20）峰會中，俄羅斯總統普京通過視頻連線向各國領導人在開幕式發表講話。
+在佛羅里達州舉行的二十國集團（G20）峰會上，總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）在三方會晤時聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。 照片：The Canadian Press / Adrian Wyld
 
-照片：(Yves Herman/Reuters)
+在佛羅里達州舉行的二十國集團（G20）峰會上，總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）在三方會晤時聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。
 
-在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+照片：The Canadian Press / Adrian Wyld
 
-普京的回應出現在首先發言的英國首相貝安德 （亦稱伯納姆，Andy Burnham）之后。貝安德表示： 只有一個人能夠立即結束流血沖突并實現永久停火，那就是普京總統。
+總理卡尼周二宣布，與巴西和墨西哥建立新的伙伴關系，聯合起來共同抵制美國的貿易攻勢。
 
-俄羅斯總統普京回應時，援引了《聯合國憲章》第一條，稱： 這不是俄羅斯軍隊入侵烏克蘭，而是出于尊重各民族行使自決權這合法權利的需要 ，暗示莫斯科希望 解放 的烏克蘭俄語群體。
+三國承諾加強經濟一體化，減少對美國的集體依賴。
 
-作為東道主，美國總統特朗普簡要談及俄烏戰爭不斷攀升的死亡人數，并提及三項短期停火協議，涵蓋圣誕節、新年以及東正教圣誕節。
+三國在聯合聲明中表示： 巴西、加拿大和墨西哥將共同努力，建設一個更具韌性、競爭力、可持續性和繁榮的美洲地區，為我們的人民帶來切實利益，并為美洲更強大的未來作出貢獻。
 
-特朗普表示看到雙方 試圖達成和平協議的跡象 。
+除了加強全球貿易規則外，三國亦希望打擊跨國犯罪。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftrump-g20.jpg&q=75" alt="特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。"></div><p align="center"><em>特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。</em></p>
+在與巴西總統盧拉（Luiz Inácio Lula da Silva）舉行雙邊會晤時，卡尼表示與這位左翼總統在貿易、關鍵礦產、氣候變化和人權方面的合作，是他參加此次二十國集團（G20）峰會的 最大亮點 。
 
-2026年二十國集團（G20）領導人峰會在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行。 照片：Getty Images / Joe Raedle
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fassets%2F16x9%2Fmark-carney.JPG&q=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。</em></p>
 
-2026年二十國集團（G20）領導人峰會在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行。
+總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）上月已曾在菲律賓馬尼拉舉行的東盟（ASEAN）峰會上會晤。 照片：The Canadian Press / Adrian Wyld
 
-照片：Getty Images / Joe Raedle
+總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）上月已曾在菲律賓馬尼拉舉行的東盟（ASEAN）峰會上會晤。
 
-盡管特朗普邀請了包括卡塔爾、哈薩克斯坦和尼日利亞等16個非G20成員國出席峰會，卻未有邀請烏克蘭總統澤連斯基。
+卡尼說： 我們有共同的愿景，我們都堅信合作能帶來更有力的行動。 卡西更不按以姓示（Da Silva )稱呼別國領導人的傳統，而沿用巴西國民常用的暱稱 盧拉 （Lula）稱呼巴西總統。
 
-至于俄羅斯總統普京就婉拒親自出席，改派外交部長拉夫羅夫（Sergey Lavrov）代表出席。
+卡尼表示，過去一個月，加美談判幾乎沒有取得進展。
 
-總理卡尼及多位歐洲領導人，則明確譴責普京的戰爭行徑。
+此前，加拿大一直在積極尋求與南方共同市場（Mercosur）——包括阿根廷、玻利維亞、巴西、巴拉圭和烏拉圭在內的南美貿易集團——達成自由貿易協定。但卡尼表示，與該多邊集團的談判進展過于緩慢，他現在決定單獨與巴西推進談判。
 
-總理卡尼直接向俄羅斯總統發聲： 請允許我直接向剛剛援引第一條的普京總統說幾句。既然你想援引《聯合國憲章》，那我們不妨看看第二條：該條款規定所有會員國，尤其是安理會常任理事國，必須優先以和平方式解決爭端，并尊重其他國家的領土完整和政治獨立。
+卡尼宣布自由貿易談判將立即啟動，此舉有望向加拿大開放巴西約2.15億人口的龐大消費市場。他表示： 盧拉和我已同意我們將加快進程。 這將成為加拿大近幾周與印度、菲律賓以及東南亞國家聯盟（ASEAN）簽署貿易協定之外的又一新進展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvladimir-poutine-mark-carney-g20-doral-videoconference.jpg&q=75" alt="加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。"></div>
+根據總理辦公室發布的會議紀要，三國領導人討論了包括關鍵礦產、負責任的資源開發、創新以及供應鏈韌性的三邊合作的機會。
 
-加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。 照片：Getty Images / Anna Moneymaker
+討論還涉及化肥等關鍵農業用品的問題，以及三國加強農業合作、改善糧食安全和建立更具韌性的全球糧食體系的意愿；以及推進共同的環境優先事項，例如森林保護、生物多樣性保護和海洋環境保護。
 
-加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。
+盧拉明確表示，與加拿大和墨西哥——即美國外美洲的三大經濟體——達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
 
-照片：Getty Images / Anna Moneymaker
+盧拉表示，特朗普以 極其粗暴的方式 顛覆了世界貿易體系，基于 謊言和缺乏事實 的程序，對三國的商品加征繁重關稅。
 
-德國總理默茨（Friedrich Merz）則直接質問拉夫羅夫： 既然你在這里，拉夫羅夫先生，我只想問您一個問題：為了這場戰爭，為了這場毫無理智的戰爭，你們還準備犧牲多少俄羅斯士兵？
+正如卡尼所言，加拿大與美國關系的 破裂 使其突然意識到貿易關系多元化的必要性；盧拉也表示，巴西 發現了與更多國家對話的必要性 。
 
-意大利總理斥入侵行為嚴重打擊全球經濟及和平
+盧拉說： 我們不只是在為失去的東西哭泣。不，我們正在尋找新的機遇。
 
-意大利總理梅洛尼（Giorgia Meloni）指責俄羅斯近年來對全球增長與和平造成了 最沉重的打擊 ，她多次強調俄羅斯的入侵行徑，并重申支持烏克蘭。
+但在建立制衡美國的新聯盟之余，卡尼在峰會期間有時也向東道主示好。
 
-她嚴厲指出： 這場入侵不僅散播了死亡與毀滅，還推高了能源價格、加劇了通貨膨脹，并威脅到全球一半人口的糧食供應。莫斯科能夠為全球增長與和平作出的最大貢獻，就是結束這場戰爭。
+盡管加美兩國領導人在G20峰會上并未舉行正式雙邊會晤，但在活動接近尾聲時，卡尼主動上前與特朗普交談，兩人進行了一番看來友好的交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-dirigeants-miami-photo-groupe.JPG&q=75" alt="美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。"></div>
+通訊社攝影師捕捉到卡尼開玩笑地從峰會領導人桌上拿走了特朗普的名牌，特朗普因而開懷大笑的瞬間。
 
-美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。 照片：Reuters / Jonathan Ernst
+周一峰會致開幕詞時，盧拉在關于保護主義構成危害的長篇講話中，對特朗普進行了含蓄的抨擊。
 
-美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。
+經濟增長取決于穩定、可預測性和信任。沒有什么比戰爭和全面加征關稅更違背這些目標的了。
 
-照片：Reuters / Jonathan Ernst
+在同一場合中，卡尼也含沙射影地提到了特朗普的貿易戰。在加美貿易關系岌岌可危之際，他列舉了加拿大近期與其他國家簽署的一系列貿易協定。
 
-普京在聲明中列出了實現和平的前提條件，包括他所謂的 確認烏克蘭領導層及其憲法法院的合法性 。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-trump-statue-or.jpg&q=75" alt="一座總統特朗普的金色雕像。"></div><p align="center"><em>一座總統特朗普的金色雕像。</em></p>
 
-美國智庫大西洋理事會（Atlantic Council）加拿大籍高級研究員博丘爾基夫（Michael Bociurkiw）表示，普京的言論表明，他正在加倍推進入侵行動： 普京已經非常明確地表明，除非烏克蘭舉行選舉，否則他不會結束這場戰爭、戰爭罪行以及大規模殺戮。
+在二十國集團（G20）領導人峰會的舉行地點、佛羅里達州特朗普國家多拉爾度假村（Trump National Doral）園區內，矗立了一座總統特朗普的金色雕像。 照片：Getty Images / MANDEL NGAN
 
-不過，博丘爾基夫認為普京對俄羅斯經濟慘淡現狀了解，加上特朗普的共和黨在中期選舉失利后渴望取得重大外交政策勝利，這兩大因素疊加在一起，為結束戰爭創造了強有力的動因。
+在二十國集團（G20）領導人峰會的舉行地點、佛羅里達州特朗普國家多拉爾度假村（Trump National Doral）園區內，矗立了一座總統特朗普的金色雕像。
 
-Mike Crawley de CBC News et Sophie-Hélène Lebeuf de Radio-Canada. Adaptation en chinois par Donna Chan.
+照片：Getty Images / MANDEL NGAN
+
+周一晚，特朗普在其私人的海湖莊園內舉行了盛大晚宴，款待盧拉、卡尼及其他世界領導人。
+
+就著自己與部分與會嘉賓的緊張關系，特朗普表示，大多數與會者都 很棒 。
+
+老實說，有幾個人我不喜歡。還有幾個人我甚至一點也不尊重。
+
+特朗普此前利用 高額關稅懲罰盧拉 ，原因是巴西政府起訴了盧拉的極右翼前任博索納羅（Jair Bolsonaro），原因是后者在2022年總統大選落敗后涉嫌策劃政變。
+
+特朗普與博索納羅在各自執政期間保持著密切關系。特朗普對巴西商品加征了高達50%的關稅，部分原因正是為了抗議這位前領導人所受到的對待。
+
+博索納羅的兒子弗拉維奧（Flávio Bolsonaro）近期在總統大選中同樣敗給了盧拉。今年在面臨欺詐和洗錢刑事起訴之際，他逃往特朗普居住的佛羅里達州。
+
+John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -4801,6 +4861,78 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 展望未來，卡思卡特認為，央行暫停加息的可能性，或會促使部分觀望中的潛在買家重新入市。由于油價下跌，11月通脹大幅降溫，經濟學家認為央行因此也沒有了繼續加息的理由。
 
 Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
+
+
+---
+### 多名元首G20峰會上向普京施壓
+
+*2026-12-14 22:40*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frussian-president-vladimir-putin-55970.png&q=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+
+在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行的二十國集團（G20）峰會中，俄羅斯總統普京通過視頻連線向各國領導人在開幕式發表講話。 照片：(Yves Herman/Reuters)
+
+在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行的二十國集團（G20）峰會中，俄羅斯總統普京通過視頻連線向各國領導人在開幕式發表講話。
+
+照片：(Yves Herman/Reuters)
+
+在美國佛羅里達州多拉爾（Doral）高爾夫俱樂部舉行的二十國集團峰會開幕式上，俄羅斯總統普京透過視頻向與會多國領導人表示，俄羅斯對烏克蘭發動的戰爭“并非入侵”。
+
+普京的回應出現在首先發言的英國首相貝安德 （亦稱伯納姆，Andy Burnham）之后。貝安德表示： 只有一個人能夠立即結束流血沖突并實現永久停火，那就是普京總統。
+
+俄羅斯總統普京回應時，援引了《聯合國憲章》第一條，稱： 這不是俄羅斯軍隊入侵烏克蘭，而是出于尊重各民族行使自決權這合法權利的需要 ，暗示莫斯科希望 解放 的烏克蘭俄語群體。
+
+作為東道主，美國總統特朗普簡要談及俄烏戰爭不斷攀升的死亡人數，并提及三項短期停火協議，涵蓋圣誕節、新年以及東正教圣誕節。
+
+特朗普表示看到雙方 試圖達成和平協議的跡象 。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftrump-g20.jpg&q=75" alt="特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。"></div><p align="center"><em>特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。</em></p>
+
+2026年二十國集團（G20）領導人峰會在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行。 照片：Getty Images / Joe Raedle
+
+2026年二十國集團（G20）領導人峰會在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行。
+
+照片：Getty Images / Joe Raedle
+
+盡管特朗普邀請了包括卡塔爾、哈薩克斯坦和尼日利亞等16個非G20成員國出席峰會，卻未有邀請烏克蘭總統澤連斯基。
+
+至于俄羅斯總統普京就婉拒親自出席，改派外交部長拉夫羅夫（Sergey Lavrov）代表出席。
+
+總理卡尼及多位歐洲領導人，則明確譴責普京的戰爭行徑。
+
+總理卡尼直接向俄羅斯總統發聲： 請允許我直接向剛剛援引第一條的普京總統說幾句。既然你想援引《聯合國憲章》，那我們不妨看看第二條：該條款規定所有會員國，尤其是安理會常任理事國，必須優先以和平方式解決爭端，并尊重其他國家的領土完整和政治獨立。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvladimir-poutine-mark-carney-g20-doral-videoconference.jpg&q=75" alt="加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。"></div>
+
+加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。 照片：Getty Images / Anna Moneymaker
+
+加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。
+
+照片：Getty Images / Anna Moneymaker
+
+德國總理默茨（Friedrich Merz）則直接質問拉夫羅夫： 既然你在這里，拉夫羅夫先生，我只想問您一個問題：為了這場戰爭，為了這場毫無理智的戰爭，你們還準備犧牲多少俄羅斯士兵？
+
+意大利總理斥入侵行為嚴重打擊全球經濟及和平
+
+意大利總理梅洛尼（Giorgia Meloni）指責俄羅斯近年來對全球增長與和平造成了 最沉重的打擊 ，她多次強調俄羅斯的入侵行徑，并重申支持烏克蘭。
+
+她嚴厲指出： 這場入侵不僅散播了死亡與毀滅，還推高了能源價格、加劇了通貨膨脹，并威脅到全球一半人口的糧食供應。莫斯科能夠為全球增長與和平作出的最大貢獻，就是結束這場戰爭。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-dirigeants-miami-photo-groupe.JPG&q=75" alt="美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。"></div>
+
+美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。 照片：Reuters / Jonathan Ernst
+
+美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。
+
+照片：Reuters / Jonathan Ernst
+
+普京在聲明中列出了實現和平的前提條件，包括他所謂的 確認烏克蘭領導層及其憲法法院的合法性 。
+
+美國智庫大西洋理事會（Atlantic Council）加拿大籍高級研究員博丘爾基夫（Michael Bociurkiw）表示，普京的言論表明，他正在加倍推進入侵行動： 普京已經非常明確地表明，除非烏克蘭舉行選舉，否則他不會結束這場戰爭、戰爭罪行以及大規模殺戮。
+
+不過，博丘爾基夫認為普京對俄羅斯經濟慘淡現狀了解，加上特朗普的共和黨在中期選舉失利后渴望取得重大外交政策勝利，這兩大因素疊加在一起，為結束戰爭創造了強有力的動因。
+
+Mike Crawley de CBC News et Sophie-Hélène Lebeuf de Radio-Canada. Adaptation en chinois par Donna Chan.
 
 
 ---
@@ -5052,6 +5184,10 @@ Peter Zimonjic de CBC News, adaptation en chinois par Donna Chan.
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-10644.JPG&q=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
+
+《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
+
 
 ---
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
@@ -5131,6 +5267,10 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
 
 照片：Radio Canada International / Samir Bendjafer
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-10644.JPG&q=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
+
+《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
 
 
 ---
@@ -5222,6 +5362,10 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。
+
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -5309,6 +5453,10 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 夏明教授認為，希望華裔在社交媒體上留意一下，是否有人刻意帶風向，動用水軍把一個國家安全，全球AI競爭的嚴肅問題，變成一個私人道德，甚至歸咎于種族的討論。
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。
 
 
 ---
@@ -5422,6 +5570,10 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-10644.JPG&q=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
+
+《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
+
 
 ---
 ### 【評論】加拿大正試圖在美中之間尋找平衡，成效如何？
@@ -5515,6 +5667,10 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。
 
 照片：Radio-Canada / Statistics Canada/CBC
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-10644.JPG&q=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
+
+《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
 
 
 ---
@@ -5752,6 +5908,10 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。
+
 
 ---
 ### 【專訪】葉銘恒進入加拿大歐洲歌唱大賽選拔終選名單：我有信心
@@ -5834,6 +5994,10 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-10644.JPG&q=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
+
+《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
+
 
 ---
 ### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”
@@ -5915,6 +6079,10 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
 
 2008年，老牛出版作品《印第安悲歌》（本人提供）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fmark-carney-10644.JPG&q=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
+
+《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
 
 
 ---
@@ -6038,6 +6206,10 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：Radio-Canada / 本人提供
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。
+
 
 ---
 ### 【報道】香港失明人士陸耀輝獲安省律師資格：為人權努力，回饋加拿大
@@ -6141,6 +6313,10 @@ Hong Kong people participate in their annual pro-democracy march to insist their
 陸耀輝在10月19日，安省律師宣誓典禮上留影。
 
 照片：Radio-Canada / 本人提供
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。
 
 
 ---
@@ -6249,3 +6425,7 @@ Hong Kong people participate in their annual pro-democracy march to insist their
 阿爾伯塔公投將在下周一（10月19日）舉行，當中的第十題是，阿爾伯塔是否應該就舉行具有約束力的獨立公投。
 
 照片：The Canadian Press / Jack Farrell
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T20:50:53+00:00</updated>
+  <updated>2026-12-17T21:21:27+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,85 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/government-and-traditional-owners-face-off-over-island-name/107507280</id>
+    <title>The battle between a colonial name and an ancient one</title>
+    <updated>2026-12-17T21:21:27+00:00</updated>
+    <author>
+      <name>Nikki Sorbello</name>
+    </author>
+    <content type="html"><![CDATA[<p>Three years ago the traditional owners of the world's largest sand island celebrated the restoration of its ancient name, K'gari. Now they're facing it being relegated to parentheses.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/government-and-traditional-owners-face-off-over-island-name/107507280"/>
+    <summary>Three years ago the traditional owners of the world's largest sand island celebrated the restoration of its ancient name, K'gari. Now they're facing it being relegated to parentheses.</summary>
+    <category term="Indigenous Australians"/>
+    <category term="Government"/>
+    <published>2026-12-17T21:21:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/redland-takes-aim-at-ormiston-college-loophole/107508462</id>
+    <title>Loophole enabled school to bulldoze koala trees unchecked, council says</title>
+    <updated>2026-12-17T21:20:15+00:00</updated>
+    <author>
+      <name>Kenji Sato</name>
+    </author>
+    <content type="html"><![CDATA[<p>A legal loophole allowed a private school to bulldoze koala habitat without any government oversight, according to Redland City Council.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/redland-takes-aim-at-ormiston-college-loophole/107508462"/>
+    <summary>A legal loophole allowed a private school to bulldoze koala habitat without any government oversight, according to Redland City Council.</summary>
+    <category term="Environmental Management"/>
+    <category term="Local Government"/>
+    <category term="Urban Development and Planning"/>
+    <category term="Animals"/>
+    <published>2026-12-17T21:20:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/ranger-capture-crocodile-fitzroy-island-attack-cairns/107514534</id>
+    <title>Crocodile captured after Fitzroy Island attack</title>
+    <updated>2026-12-17T21:18:57+00:00</updated>
+    <author>
+      <name>Sharnie Kim, Christopher Testa, and Amanda Cranston</name>
+    </author>
+    <content type="html"><![CDATA[<p>Wildlife officers capture a crocodile that attacked a woman at Fitzroy Island off Cairns, as some visitors raise questions about the adequacy of warnings about a sighting of the reptile earlier that day.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/ranger-capture-crocodile-fitzroy-island-attack-cairns/107514534"/>
+    <summary>Wildlife officers capture a crocodile that attacked a woman at Fitzroy Island off Cairns, as some visitors raise questions about the adequacy of warnings about a sighting of the reptile earlier that day.</summary>
+    <category term="Animal Attacks"/>
+    <category term="Great Barrier Reef"/>
+    <category term="Reptiles"/>
+    <published>2026-12-17T21:18:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/city-of-bayswater-walks-back-fogo-bin-system/107511828</id>
+    <title>Council winds back FOGO bins as costs soar and benefits fail to materialise</title>
+    <updated>2026-12-17T21:17:31+00:00</updated>
+    <author>
+      <name>Briana Shepherd</name>
+    </author>
+    <content type="html"><![CDATA[<p>A Perth council could become the first in the state to scrap its food waste recycling system, citing rising costs and a lack of promised benefits.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/city-of-bayswater-walks-back-fogo-bin-system/107511828"/>
+    <summary>A Perth council could become the first in the state to scrap its food waste recycling system, citing rising costs and a lack of promised benefits.</summary>
+    <category term="Recycling and Waste Management"/>
+    <category term="Local Government"/>
+    <category term="Environmental Impacts"/>
+    <category term="Urban Development and Planning"/>
+    <published>2026-12-17T21:17:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/nt-conflict-of-interest-register-auditor-general-blocked/107507884</id>
+    <title>NT government blocks auditor-general from accessing conflict register</title>
+    <updated>2026-12-17T21:00:02+00:00</updated>
+    <author>
+      <name>Jack Hislop</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Northern Territory government has blocked the Auditor-General's access to its conflict-of-interest register, raising questions about how cabinet ministers are managing their conflicts.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/nt-conflict-of-interest-register-auditor-general-blocked/107507884"/>
+    <summary>The Northern Territory government has blocked the Auditor-General's access to its conflict-of-interest register, raising questions about how cabinet ministers are managing their conflicts.</summary>
+    <category term="State and Territory Parliament"/>
+    <published>2026-12-17T21:00:02+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996</id>
     <title>Live: Antisemitism royal commission to deliver final report, one year after Bondi attack</title>
@@ -126,7 +205,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/what-happens-if-you-did-not-get-the-atar-you-need/107500088</id>
-    <title>What to do if you did not get the ATAR result you were hoping for</title>
+    <title>What happens if you did not get the ATAR score you need?</title>
     <updated>2026-12-17T19:39:49+00:00</updated>
     <author>
       <name>Mae Argent</name>
@@ -321,94 +400,5 @@
     <category term="Animals"/>
     <category term="Endangered and Protected Species"/>
     <published>2026-12-17T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/genetically-modified-purple-tomatoes-grown-sold-australia/107496818</id>
-    <title>Australia's first genetically modified purple tomatoes hit grocery shelves</title>
-    <updated>2026-12-17T18:30:00+00:00</updated>
-    <author>
-      <name>Mia Ginnivan</name>
-    </author>
-    <content type="html"><![CDATA[<p>The deep purple cherry tomatoes are the first genetically modified whole food to be approved, grown and sold in the country.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/genetically-modified-purple-tomatoes-grown-sold-australia/107496818"/>
-    <summary>The deep purple cherry tomatoes are the first genetically modified whole food to be approved, grown and sold in the country.</summary>
-    <category term="Vegetable Growing"/>
-    <category term="Human Interest"/>
-    <category term="Fruit Growing"/>
-    <category term="Agricultural Crops"/>
-    <category term="Vegetable Crops"/>
-    <category term="Science and Technology"/>
-    <published>2026-12-17T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/dec-18-news-quiz/107500978</id>
-    <title>Friday news quiz: Harry and Meghan's Christmas card, the best trashy TV and a puppy rescue</title>
-    <updated>2026-12-17T18:30:00+00:00</updated>
-    <author>
-      <name>Lincoln Archer</name>
-    </author>
-    <content type="html"><![CDATA[<p>Still waiting for your Christmas wishes from the Sussexes? Try our weekly quiz while you wait beside your mailbox.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/dec-18-news-quiz/107500978"/>
-    <summary>Still waiting for your Christmas wishes from the Sussexes? Try our weekly quiz while you wait beside your mailbox.</summary>
-    <category term="Games"/>
-    <published>2026-12-17T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-final-report-/107455064</id>
-    <title>What will and won’t be in the antisemitism royal commission’s final report</title>
-    <updated>2026-12-17T18:17:28+00:00</updated>
-    <author>
-      <name>Phoebe Pin</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Royal Commission on Antisemitism and Social Cohesion called hundreds of witnesses and received more than 20,000 submissions.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-final-report-/107455064"/>
-    <summary>The Royal Commission on Antisemitism and Social Cohesion called hundreds of witnesses and received more than 20,000 submissions.</summary>
-    <category term="Royal Commissions"/>
-    <category term="Terrorism"/>
-    <published>2026-12-17T18:17:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/unemployed-australians-jobless-stories/107498232</id>
-    <title>Fourteen Australians reveal the 'soul-suck' of being unemployed</title>
-    <updated>2026-12-17T18:00:00+00:00</updated>
-    <author>
-      <name>Margaret Burin, Jarrod Fankhauser, Joshua Byrd, Jessica Riga, and Matt Liddy</name>
-    </author>
-    <content type="html"><![CDATA[<p>What is it like to be unemployed right now? More than 100 readers told us about the "soul-sucking" reality of searching for a job.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/unemployed-australians-jobless-stories/107498232"/>
-    <summary>What is it like to be unemployed right now? More than 100 readers told us about the "soul-sucking" reality of searching for a job.</summary>
-    <category term="Unemployment"/>
-    <category term="Community and Society"/>
-    <category term="Work"/>
-    <category term="Welfare"/>
-    <category term="Economic Trends and Indicators"/>
-    <published>2026-12-17T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/how-seabirds-could-help-track-maritime-crime/107479298</id>
-    <title>Scientists tracking seabirds stumble across potential new surveillance weapon</title>
-    <updated>2026-12-17T18:00:00+00:00</updated>
-    <author>
-      <name>Dana Kirimof</name>
-    </author>
-    <content type="html"><![CDATA[<p>Researchers who planted mini audio recorders on seabirds for conservation purposes might have unlocked a new way to detect maritime crime.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/how-seabirds-could-help-track-maritime-crime/107479298"/>
-    <summary>Researchers who planted mini audio recorders on seabirds for conservation purposes might have unlocked a new way to detect maritime crime.</summary>
-    <category term="Birds"/>
-    <category term="Drugs"/>
-    <category term="Conservation"/>
-    <category term="Animals"/>
-    <category term="Organised Crime"/>
-    <category term="Espionage"/>
-    <category term="Surveillance"/>
-    <category term="Illegal Fishing"/>
-    <category term="Oceans"/>
-    <category term="Media"/>
-    <published>2026-12-17T18:00:00+00:00</published>
   </entry>
 </feed>

@@ -382,11 +382,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToX2r271BgNQXW38ErDCFGr2Zp-G3S8iMGpQz7BPqUEuw%2Fdsc-8630.jpg.webp&q=75"></div>
 
-2026年12月14日星期一 16:15
+2026年12月18日星期五 00:12
 
-越南政府总理黎明兴出席2027年医疗卫生工作部署会议【组图】
+越共中央总书记、国家主席苏林出席国家主席办公厅2027年核心任务部署会议【组图】
 
-12月14日上午，越南政府总理黎明兴在河内出席2027年医疗卫生工作部署会议。
+12月17日下午，越共中央总书记、国家主席苏林在河内出席国家主席办公厅2026年工作总结暨2027年核心任务部署会议。
 
 標籤：司法工作、黎明兴总理、'司法工作、黎明兴总理'
 

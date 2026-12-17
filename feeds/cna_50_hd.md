@@ -362,6 +362,74 @@
 
 
 ---
+### 中東油輪遇襲加劇供應疑慮　國際油價續漲
+
+*2026-12-18 05:01｜楊昭彥*
+
+（中央社休士頓17日綜合外電報導）中東油輪遇襲，再度引發市場對原油供應中斷的疑慮，國際油價今天延續前一交易日漲勢，終場上漲4%。
+
+路透社報導，布倫特原油期貨上漲3.48美元或4.04%，收在每桶89.66美元。
+
+美國西德州中級原油期貨上漲3.17美元或4.05%，收在每桶81.51美元。（編譯：）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：西德州中級原油、國際油價、布倫特原油
+
+
+---
+### 美商務部長：將發布晶片追蹤新規定　防堵走私中國
+
+*2026-12-18 04:52｜侯姿瑩*
+
+（中央社記者 侯姿瑩 華盛頓17日專電）美國商務部長盧特尼克今天到聯邦參議院針對輝達晶片出口議題作證。議員問及該如何堵住晶片走私漏洞，盧特尼克表示，正在制定一項規定，要求晶片公司在其軟體中內建類似GPS的機制，一旦晶片進入中國，就會故障並停止運轉。
+
+人工智慧（AI）晶片大廠輝達（NVIDIA）風波延燒之際，盧特尼克（Howard Lutnick）今天到參議院銀行委員會作證，共和黨、民主黨議員炮火連連，聽證會進行3個多小時才結束。
+
+盧特尼克表示，晶片走私到中國的情況「一直都在發生」，這就是商務部工業暨安全局（BIS）設有相當於聯邦調查局（FBI）單位的原因，試圖找出違法者。
+
+對於議員問及該如何堵住漏洞，盧特尼克回應表示，「我們正在制定一項規定，要求晶片公司在其軟體中內建類似全球定位系統（GPS）的機制，一旦晶片進入中國，就會故障並停止運轉」。
+
+他指出，預計未來一個月就會看到相關進展，這是商務部發想、設計，並透過跨部會合作來堵住漏洞的方法。
+
+「華爾街日報」（WSJ）報導，輝達和其他公司近幾個月已將這類軟體納入其法規遵循計畫中。
+
+此外，盧特尼克也在聽證會上表示，新加坡雲端服務業者Megaspeed有走私部分輝達先進晶片到中國，他預計該公司前高階主管黃樂（Alice Huang）很快會被起訴。
+
+黃樂先前被指控與中國情報單位有關聯，而輝達執行長黃仁勳已經公開承認曾跟這位中國籍女商人發生婚外情。（編輯：楊昭彥）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：黃樂、Megaspeed、盧特尼克、人工智慧、聯邦調查局、輝達、黃仁勳、中國
+
+
+---
 ### 長鑫存儲、DeepSeek未列黑名單　美商務部長歸咎貿易團隊
 
 *2026-12-18 04:19｜楊昭彥*
@@ -575,78 +643,6 @@ CNBC指出，美國出口管制也適用於台灣製造的輝達H200及Blackwell
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國與中國共產黨戰略競爭特別委員會、穆勒納爾、人工智慧、美國、台灣、中國共產黨
-
-
----
-### 歐洲央行如預期升息、英國意外按兵不動　歐股收高
-
-*2026-12-18 01:44｜楊昭彥*
-
-歐洲央行如預期升息、英國意外按兵不動 歐股收高
-
-（中央社倫敦17日綜合外電報導）歐洲央行今天升息1碼，一如市場普遍預期；英國央行則出人意料地按兵不動，未連續升息。上述利率決策公布後，歐股漲幅擴大，3大股市今天均收高。
-
-倫敦FTSE 100指數上漲99.64點或0.95%，報10596.25點。
-
-法蘭克福DAX指數勁揚352.14點或1.42%，報25175.51點。
-
-巴黎CAC 40指數上漲61.50點或0.77%，報8074.45點。（編譯：）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：歐洲央行、歐股、英國央行
-
-
----
-### 盧特尼克赴參院作證　稱輝達晶片流入中國、黃樂會被起訴
-
-*2026-12-17 23:19｜陳彥鈞*
-
-（中央社華盛頓17日綜合外電報導）美國商務部長盧特尼克今天到聯邦參議院就輝達公司晶片出口議題作證時語氣強硬，反駁外界指控他對於國安問題態度軟弱的說法，並宣稱Megaspeed前高階主管黃樂很快會被起訴。
-
-法新社報導，盧特尼克（Howard Lutnick）向參議院銀行委員會表示：「我要說清楚，當有人指稱我在國家安全問題上態度軟弱時，我不會默不作聲。」
-
-他說道，新加坡雲端服務業者Megaspeed有走私部分輝達（NVIDIA）先進晶片到中國，預計該公司前高階主管黃樂（Alice Huang）很快會被起訴。
-
-黃樂先前被指控與中國情報單位有關聯，而輝達執行長黃仁勳已經承認曾跟這位中國籍女商人有過婚外情。
-
-彭博（Bloomberg News）報導，盧特尼克還指出，輝達在Megaspeed問題上做了應做的事情，其禁售名單就等同於美國商務部的黑名單。
-
-他更提及，財政部長貝森特（Scott Bessent）所謂商務部拒絕把Megaspeed列入美國出口管制黑名單的說法「是錯誤的」。
-
-美國政府於今年11月下旬將Megaspeed列入貿易黑名單，禁止這家公司在未取得許可的情況下採購先進晶片。（編譯： 陳彥鈞 ）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：黃樂、Megaspeed、盧特尼克、輝達、黃仁勳、彭博、中國
 
 
 ---
@@ -992,6 +988,44 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 
 
 ---
+### 盧特尼克赴參院作證　稱輝達晶片流入中國、黃樂會被起訴
+
+*2026-12-17 23:19｜陳彥鈞*
+
+（中央社華盛頓17日綜合外電報導）美國商務部長盧特尼克今天到聯邦參議院就輝達公司晶片出口議題作證時語氣強硬，反駁外界指控他對於國安問題態度軟弱的說法，並宣稱Megaspeed前高階主管黃樂很快會被起訴。
+
+法新社報導，盧特尼克（Howard Lutnick）向參議院銀行委員會表示：「我要說清楚，當有人指稱我在國家安全問題上態度軟弱時，我不會默不作聲。」
+
+他說道，新加坡雲端服務業者Megaspeed有走私部分輝達（NVIDIA）先進晶片到中國，預計該公司前高階主管黃樂（Alice Huang）很快會被起訴。
+
+黃樂先前被指控與中國情報單位有關聯，而輝達執行長黃仁勳已經承認曾跟這位中國籍女商人有過婚外情。
+
+彭博（Bloomberg News）報導，盧特尼克還指出，輝達在Megaspeed問題上做了應做的事情，其禁售名單就等同於美國商務部的黑名單。
+
+他更提及，財政部長貝森特（Scott Bessent）所謂商務部拒絕把Megaspeed列入美國出口管制黑名單的說法「是錯誤的」。
+
+美國政府於今年11月下旬將Megaspeed列入貿易黑名單，禁止這家公司在未取得許可的情況下採購先進晶片。（編譯： 陳彥鈞 ）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：黃樂、Megaspeed、盧特尼克、輝達、黃仁勳、彭博、中國
+
+
+---
 ### 美國初領失業金人數降至18.1萬人　創1969年以來最低
 
 *2026-12-17 22:14｜陳彥鈞*
@@ -1067,42 +1101,6 @@ ECB發布聲明說：「始於3月的能源衝擊，在過去數月顯得更持�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：伊朗戰爭、聯準會、歐盟統計局、歐洲中央銀行、歐元區、聯邦準備理事會、英格蘭銀行、升息
-
-
----
-### 歐洲央行決議升息1碼至2.75%　2026年第3次上調
-
-*2026-12-17 21:20｜更新：2026-12-17 21:28｜陳彥鈞*
-
-歐洲央行決議升息1碼至2.75% 2026年第3次上調
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1080x701_wmkn_589516284632_0.jpg&q=75" alt="歐洲中央銀行（圖）17日宣布升息1碼，存款利率來到2.75%，這是今年第3次上調利率。（路透社）"></div><p align="center"><em>歐洲中央銀行（圖）17日宣布升息1碼，存款利率來到2.75%，這是今年第3次上調利率。（路透社）</em></p>
-
-（中央社法蘭克福17日綜合外電報導）歐洲中央銀行（European Central Bank）今天宣布升息1碼，存款利率來到2.75%，這是今年第3次上調利率。
-
-歐洲央行今年前兩次升息，分別是6月宣布2023年9月以來首次升息，幅度為1碼，之後在9月又宣布升息1碼至2.5%。（編譯：）1151217
-
-英國央行意外維持利率不變 保留明年2月升息空間
-
-央行升息半碼終結利率連10凍 房市管制再鬆綁
-
-美聯準會官員估2027年將再次升息 因應高通膨
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：歐洲央行、歐洲中央銀行、升息
 
 
 ---
@@ -1864,46 +1862,6 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 
 ---
-### 央行升息半碼房貸族壓力增　青安貸款利率1.9%起跳
-
-*2026-12-17 20:05｜更新：2026-12-17 21:51｜呂晏慈*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F2000x1334_wmkn_098736815058_0.jpg&q=75" alt="央行17日宣布升息半碼，牽動房貸族壓力增加。根據試算，倘若青安貸款優惠後利率足額反映，前3年利率上調至1.9%，以貸款新台幣1000萬元、年限30年計，升息之前，前3年優惠期每月付款金額約3萬5847元，升息後增至約3萬6464元，換算每月多繳約617元。（示意圖／圖取自Unsplash圖庫）"></div><p align="center"><em>央行17日宣布升息半碼，牽動房貸族壓力增加。根據試算，倘若青安貸款優惠後利率足額反映，前3年利率上調至1.9%，以貸款新台幣1000萬元、年限30年計，升息之前，前3年優惠期每月付款金額約3萬5847元，升息後增至約3萬6464元，換算每月多繳約617元。（示意圖／圖取自Unsplash圖庫）</em></p>
-
-（中央社記者 呂晏慈 台北17日電）央行今天宣布升息半碼，牽動房貸族壓力增加，倘若足額反映，青安貸款前3年優惠利率將由現行1.775%，上升至1.9%。財政部表示，依例循中華郵政調整利率，同步修正青安貸款基準利率，並函知公股銀行及發布新聞稿周知。
-
-央行理監事聯席會議今天決議升息半碼（0.125個百分點），終止利率連10凍，重貼現率由2%調升至2.125%，並自12月18日起實施。
-
-央行升息牽動房貸利率上揚，若足額反映，現行青安貸款戶前3年享優惠後利率1.775%，將增加0.125個百分點至1.9%；補貼期滿後第1年利率增至2.025%、第2年增至2.150%、第3年增至2.275%、第4年起增至2.4%。
-
-財政部說明，青安貸款利率是以中華郵政2年期定期儲金額度未達新台幣500萬元機動利率為基準利率，目前利率為1.72%；依例於中華郵政調整利率，財政部同步修正青安貸款基準利率，並函知公股銀行及發布新聞稿周知。
-
-財政部補充，另維持青安貸款利息補貼2碼，由公股銀行吸收半碼及政府補貼1.5碼，並於貸款滿3年起逐年回升半碼至原貸款利率，以降低一次性回升利率的衝擊。
-
-根據試算，倘若青安貸款優惠後利率足額反映，前3年利率上調至1.9%，以貸款新台幣1000萬元、年限30年計，升息之前，前3年優惠期每月付款金額約3萬5847元，升息後增至約3萬6464元，換算每月多繳約617元，每年多繳約7404元。
-
-另對其他非青安貸款戶的房貸族來說，以央行11月公布本國5大銀行（台銀、合庫銀、一銀、華銀及土銀）新承做購屋貸款平均利率2.312%為基準，假設房貸利率同步調升，貸款1000萬元、年限30年計，利率足額反映為2.437%，升息後每月應繳房貸將由3萬8542元增至3萬9185元，換算每月多繳643元，每年多繳7716元。（編輯：楊蘭軒）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：青安貸款、公股銀行、財政部、房貸、升息、央行、中華郵政
-
-
----
 ### 證交所再度放寬注意暨處置規定　新制12/18起實施
 
 *2026-12-17 18:59｜更新：2026-12-17 23:00｜曾仁凱*
@@ -1943,6 +1901,40 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：台灣證券交易所
+
+
+---
+### 歐洲央行如預期升息、英國意外按兵不動　歐股收高
+
+*2026-12-18 01:44｜楊昭彥*
+
+歐洲央行如預期升息、英國意外按兵不動 歐股收高
+
+（中央社倫敦17日綜合外電報導）歐洲央行今天升息1碼，一如市場普遍預期；英國央行則出人意料地按兵不動，未連續升息。上述利率決策公布後，歐股漲幅擴大，3大股市今天均收高。
+
+倫敦FTSE 100指數上漲99.64點或0.95%，報10596.25點。
+
+法蘭克福DAX指數勁揚352.14點或1.42%，報25175.51點。
+
+巴黎CAC 40指數上漲61.50點或0.77%，報8074.45點。（編譯：）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：歐洲央行、歐股、英國央行
 
 
 ---

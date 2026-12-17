@@ -1,3 +1,53 @@
+### The battle between a colonial name and an ancient one
+
+*2026-12-17 21:21｜Nikki Sorbello*
+
+Three years ago the traditional owners of the world's largest sand island celebrated the restoration of its ancient name, K'gari. Now they're facing it being relegated to parentheses.
+
+標籤：Indigenous Australians、Government
+
+
+---
+### Loophole enabled school to bulldoze koala trees unchecked, council says
+
+*2026-12-17 21:20｜Kenji Sato*
+
+A legal loophole allowed a private school to bulldoze koala habitat without any government oversight, according to Redland City Council.
+
+標籤：Environmental Management、Local Government、Urban Development and Planning、Animals
+
+
+---
+### Crocodile captured after Fitzroy Island attack
+
+*2026-12-17 21:18｜Sharnie Kim, Christopher Testa, and Amanda Cranston*
+
+Wildlife officers capture a crocodile that attacked a woman at Fitzroy Island off Cairns, as some visitors raise questions about the adequacy of warnings about a sighting of the reptile earlier that day.
+
+標籤：Animal Attacks、Great Barrier Reef、Reptiles
+
+
+---
+### Council winds back FOGO bins as costs soar and benefits fail to materialise
+
+*2026-12-17 21:17｜Briana Shepherd*
+
+A Perth council could become the first in the state to scrap its food waste recycling system, citing rising costs and a lack of promised benefits.
+
+標籤：Recycling and Waste Management、Local Government、Environmental Impacts、Urban Development and Planning
+
+
+---
+### NT government blocks auditor-general from accessing conflict register
+
+*2026-12-17 21:00｜Jack Hislop*
+
+The Northern Territory government has blocked the Auditor-General's access to its conflict-of-interest register, raising questions about how cabinet ministers are managing their conflicts.
+
+標籤：State and Territory Parliament
+
+
+---
 ### Live: Antisemitism royal commission to deliver final report, one year after Bondi attack
 
 *2026-12-17 20:50｜Joshua Boscaini and Elissa Fitzgerald*
@@ -68,7 +118,7 @@ The stadium that will catapult Tasmania's AFL dreams into reality passes a major
 
 
 ---
-### What to do if you did not get the ATAR result you were hoping for
+### What happens if you did not get the ATAR score you need?
 
 *2026-12-17 19:39｜Mae Argent*
 
@@ -195,53 +245,3 @@ Three plane trees on Westbury's main road are not expected to survive what the l
 No two days are the same at the Straddie vet clinic, but wrangling a seriously injured carpet python is an unexpected challenge.
 
 標籤：Veterinary Medicine、Animals、Endangered and Protected Species
-
-
----
-### Australia's first genetically modified purple tomatoes hit grocery shelves
-
-*2026-12-17 18:30｜Mia Ginnivan*
-
-The deep purple cherry tomatoes are the first genetically modified whole food to be approved, grown and sold in the country.
-
-標籤：Vegetable Growing、Human Interest、Fruit Growing、Agricultural Crops、Vegetable Crops、Science and Technology
-
-
----
-### Friday news quiz: Harry and Meghan's Christmas card, the best trashy TV and a puppy rescue
-
-*2026-12-17 18:30｜Lincoln Archer*
-
-Still waiting for your Christmas wishes from the Sussexes? Try our weekly quiz while you wait beside your mailbox.
-
-標籤：Games
-
-
----
-### What will and won’t be in the antisemitism royal commission’s final report
-
-*2026-12-17 18:17｜Phoebe Pin*
-
-The Royal Commission on Antisemitism and Social Cohesion called hundreds of witnesses and received more than 20,000 submissions.
-
-標籤：Royal Commissions、Terrorism
-
-
----
-### Fourteen Australians reveal the 'soul-suck' of being unemployed
-
-*2026-12-17 18:00｜Margaret Burin, Jarrod Fankhauser, Joshua Byrd, Jessica Riga, and Matt Liddy*
-
-What is it like to be unemployed right now? More than 100 readers told us about the "soul-sucking" reality of searching for a job.
-
-標籤：Unemployment、Community and Society、Work、Welfare、Economic Trends and Indicators
-
-
----
-### Scientists tracking seabirds stumble across potential new surveillance weapon
-
-*2026-12-17 18:00｜Dana Kirimof*
-
-Researchers who planted mini audio recorders on seabirds for conservation purposes might have unlocked a new way to detect maritime crime.
-
-標籤：Birds、Drugs、Conservation、Animals、Organised Crime、Espionage、Surveillance、Illegal Fishing、Oceans、Media
