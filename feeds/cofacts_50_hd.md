@@ -1,3 +1,13 @@
+### 外籍移工在台灣生小孩每日500元的安置費，應該由外籍移工自己付，不應該使用雇主繳納的就業安定費，真的非常不合理
+
+*2026-12-17 23:19｜Cofacts 真的假的（社群查核資料）*
+
+外籍移工在台灣生小孩每日500元的安置費，應該由外籍移工自己付，不應該使用雇主繳納的就業安定費，真的非常不合理
+
+外籍移工也不應該領我們勞保的生育給付，如果知道外籍移工懷孕，應該馬上將他們遣送回國，不應該在台灣生產，浪費我們的資源
+
+
+---
 ### https://youtube.com/shorts/ZwsYwdKG-To?si=r6p3z2iO6SNqsyDq
 
 *2026-12-17 22:48｜Cofacts 真的假的（社群查核資料）*
@@ -939,11 +949,3 @@ https://www.facebook.com/share/p/1DkECGWLtX/
 Green minds, sharp thoughts: How grass contact enhances cognitive performance and well-being in young adults.
 
 Journal of Behavior Therapy and Experimental Psychiatry.
-
-
----
-### https://www.threads.com/share/Ndj8L3Icp
-
-*2026-12-17 03:16｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/Ndj8L3Icp

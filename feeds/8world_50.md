@@ -1,3 +1,83 @@
+### 15岁少女嫌犯获准有条件释放 回家候审
+
+*2026-12-18 06:57｜8world*
+
+美国纽约华裔厨师梁杰财遇袭身亡案的15岁少女嫌犯获准有条件释放，回家候审。美国有线电视新闻网报道，少女的新任代表律师在当地时间星期三深夜向法庭申请释放少女，法官星期四批准申请。法官星期一曾驳回类似申请。少女的案件将由家事法庭审理。她面对企图袭击、盗用服务和三级恐吓等较轻的罪名。另外两名分别17岁和13岁的涉案少年则面对谋杀等罪名。控方早前指少女的行为引发一连串事件，最终导致梁杰财遇袭。不过，少女的代表律师否认她参与地铁车厢外发生的任何事件。法庭日前播放的闭路电视画面显示，少女曾两次走近梁杰财，但无法确定两人是否有身体接触。由于录像没有声音，也无法确定两人是否曾交谈。另外两名涉案少年的案件仍在审理中。其中，17岁少年将在成人法庭受审。他星期一否认包括二级谋杀、误杀和企图谋杀在内的13项控状，目前继续还押，案件将在明年2月8日再次过堂。另一名少年案发时年仅12岁，案件由家事法庭审理。如果罪名成立，他可被判在少年拘留所拘留最长18个月。当局可根据他在拘留期间的表现，申请逐年延长拘留期，直到他年满18岁。42岁的梁杰财上个月在纽约地铁站月台遇袭，造成脑出血和颅骨骨折，九天后伤重不治。案件引发社会对未成年人涉及暴力罪案应承担多大法律责任的讨论，也引起公众对纽约地铁治安的关注。美国多地及其他地区也有民众举行集会，要求为梁杰财讨回公道。
+
+摘要：纽约华裔厨师梁杰财遇袭身亡案中，15岁少女嫌犯获准离开拘留中心，回家候审。
+
+少女案由家事法庭审理，面对企图袭击、盗用服务和三级恐吓等较轻罪名；律师否认她参与车厢外事件。
+
+另两名涉案少年仍受审，其中17岁少年面对谋杀等13项控状并继续还押。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_070110.png?w=800&ssl=1&quality=75" alt="15岁少女嫌犯获准离开拘留中心，回家候审。（图：法新社）"></div>
+
+15岁少女嫌犯获准离开拘留中心，回家候审。（图：法新社）
+
+美国纽约华裔厨师梁杰财遇袭身亡案的15岁少女嫌犯获准有条件释放，回家候审。
+
+美国有线电视新闻网报道，少女的新任代表律师在当地时间星期三深夜向法庭申请释放少女，法官星期四批准申请。法官星期一曾驳回类似申请。
+
+少女的案件将由家事法庭审理。她面对企图袭击、盗用服务和三级恐吓等较轻的罪名。另外两名分别17岁和13岁的涉案少年则面对谋杀等罪名。
+
+控方早前指少女的行为引发一连串事件，最终导致梁杰财遇袭。不过，少女的代表律师否认她参与地铁车厢外发生的任何事件。
+
+法庭日前播放的闭路电视画面显示，少女曾两次走近梁杰财，但无法确定两人是否有身体接触。由于录像没有声音，也无法确定两人是否曾交谈。
+
+其中，17岁少年将在成人法庭受审。他星期一否认包括二级谋杀、误杀和企图谋杀在内的13项控状，目前继续还押，案件将在明年2月8日再次过堂。
+
+另一名少年案发时年仅12岁，案件由家事法庭审理。如果罪名成立，他可被判在少年拘留所拘留最长18个月。当局可根据他在拘留期间的表现，申请逐年延长拘留期，直到他年满18岁。
+
+42岁的梁杰财上个月在纽约地铁站月台遇袭，造成脑出血和颅骨骨折，九天后伤重不治。
+
+案件引发社会对未成年人涉及暴力罪案应承担多大法律责任的讨论，也引起公众对纽约地铁治安的关注。美国多地及其他地区也有民众举行集会，要求为梁杰财讨回公道。
+
+標籤：华裔厨师遇袭、15岁少女、released、获释、美国
+
+
+---
+### 美国国会通过法案 禁中国汽车进入美国市场至少15年
+
+*2026-12-18 06:49｜8world*
+
+美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。路透社报道，美国众议院以405票对7票的压倒性多数通过法案，禁止那些主要在中国设计、开发、制造或由中国供应且配备通信软件的车辆，进入美国市场。参议院前一天已一致通过法案。法案将交由总统特朗普签署生效。法案也规定，最迟在2032年将禁令扩大到中国重型货车和巴士。这是美国数十年来汽车业最重大的立法举措。法案授权美国商务部基于国家安全考量，无限期延长禁令。这意味着，中国汽车可能在未来几十年内，都无法进入全球利润最丰厚的美国汽车市场。分析认为，新政策将进一步巩固美国作为全球汽车制造商首选投资目的地的地位。不过，有业界人士担心，过度保护美国汽车业，可能削弱车商的创新动力和竞争力。
+
+摘要：美国国会通过法案，禁止主要在中国设计、开发、制造或供应且配备通信软件的车辆进入美国市场，禁令至少至2042年。
+
+参议院已一致通过，众议院以405票对7票通过；法案将交由总统特朗普签署生效。
+
+禁令最迟2032年扩大至中国重型货车和巴士；美国商务部可基于国家安全考量无限期延长。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_065204.png?w=800&ssl=1&quality=75" alt="美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。（图：美联社）"></div>
+
+美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。（图：美联社）
+
+美国国会通过法案，禁止中国汽车进入美国市场，禁令将至少持续到2042年。
+
+路透社报道，美国众议院以405票对7票的压倒性多数通过法案，禁止那些主要在中国设计、开发、制造或由中国供应且配备通信软件的车辆，进入美国市场。
+
+参议院前一天已一致通过法案。法案将交由总统特朗普签署生效。
+
+法案也规定，最迟在2032年将禁令扩大到中国重型货车和巴士。
+
+这是美国数十年来汽车业最重大的立法举措。法案授权美国商务部基于国家安全考量，无限期延长禁令。这意味着，中国汽车可能在未来几十年内，都无法进入全球利润最丰厚的美国汽车市场。
+
+分析认为，新政策将进一步巩固美国作为全球汽车制造商首选投资目的地的地位。不过，有业界人士担心，过度保护美国汽车业，可能削弱车商的创新动力和竞争力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_234515.png%3Fitok%3DT8w2O6E5&q=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
+
+標籤：中国汽车、chinese car ban、禁令、美国
+
+
+---
 ### 滨海湾跨年活动融入亚洲新兴文化 富丽敦酒店呈献灯光投影秀
 
 *2026-12-17 23:59｜8world*
@@ -26,8 +106,6 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_234515.png%3Fitok%3DGWA5DiQd&q=75" alt="美国商务部长卢特尼克。（图：路透社）"></div><p align="center"><em>美国商务部长卢特尼克。（图：路透社）</em></p>
-
 美国商务部长卢特尼克在参议院接受质询时强调，走私行为难以杜绝，并预料中国籍婚外情对象黄乐很快会被起诉。
 
 《纽约时报》报道，卢特尼克在美国参议院听证会上，就英伟达（Nvidia）以及商务部为防止晶片流入中国所采取的措施接受参议员质询，态度强硬，直言：“走私确实会发生。”
@@ -54,7 +132,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F28%2Fistock-176060450.jpg%3Fitok%3DT1UGEf7T&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/28/istock-176060450.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 警方在全岛展开为期两个星期的反诈骗执法行动，共有239人因涉嫌参与诈骗或充当钱骡，正在协助警方调查。调查显示，他们涉及超过649起诈骗案，受害者据报共损失约330万元。 警方今天（17日）发文告说，网络指挥处和七个警署的警员在12月3日至16日展开联合执法行动。共有151名男子和88名女子协助调查，年龄介于16岁至79岁。他们涉嫌欺骗、洗钱或无照提供支付服务。 有关案件主要包括电子商务诈骗、网络钓鱼诈骗、求职诈骗、冒充政府官员诈骗及投资诈骗。 欺骗罪一旦罪成，可被判坐牢最长十年及罚款；洗钱罪一旦罪成，可被判坐牢最长十年、罚款最高50万元，或两者兼施。 无照经营支付服务业务者一旦罪成，可被判罚款最高12万5000元、坐牢最长三年，或两者兼施。 警方指出，诈骗分子、诈骗团伙成员或招募人员将面对至少六下、最多24下的强制鞭刑。 协助诈骗分子清洗诈骗所得、提供手机SIM卡或Singpass登录资料的钱骡，则可能被判最多12下鞭刑。 警方提醒，任何被发现与这类罪案有关的人士都将被追究责任。
 
@@ -76,7 +154,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2021%2F11%2F08%2Fstatecourt8.jpg%3Fitok%3DQuCKJkrk&q=75" alt="一个犯罪集团被指利用移民与关卡局网上更改住址服务的系统漏洞，盗用他人Singpass账户，非法获利近66万4000元，总洗钱金额更高达150万元。（图：CNA/Jeremy Long）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=800&ssl=1&quality=75" alt="一个犯罪集团被指利用移民与关卡局网上更改住址服务的系统漏洞，盗用他人Singpass账户，非法获利近66万4000元，总洗钱金额更高达150万元。（图：CNA/Jeremy Long）"></div>
 
 一个犯罪集团被指利用移民与关卡局网上更改住址服务的系统漏洞，盗用他人Singpass账户，非法获利近66万4000元，总洗钱金额更高达150万元。（图：CNA/Jeremy Long）
 
@@ -130,7 +208,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_5.png%3Fitok%3D-JL94xrT&q=75" alt="示意图。（图：共同社）"></div><p align="center"><em>示意图。（图：共同社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web_5.png?w=800&ssl=1&quality=75" alt="示意图。（图：共同社）"></div><p align="center"><em>示意图。（图：共同社）</em></p>
 
 日本东京可能在来临的星期天（ 20 日）迎来今年冬季的首场降雪。
 
@@ -174,7 +252,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F17%2F2025-10-17_18h04_46.png%3Fitok%3Dz2n5jSYN&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 英国政府研拟推出新指引，建议家长不要给 11 岁以下的孩童使用智慧型手机。
 
@@ -208,7 +286,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_4.png%3Fitok%3D-nTl7_qq&q=75" alt="越南南部一支旅游快速反应队近日协助一个来自马来西亚的家庭，追回误付给当地德士司机的多余车资。（图：Tuoi Tre News）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web_4.png?w=800&ssl=1&quality=75" alt="越南南部一支旅游快速反应队近日协助一个来自马来西亚的家庭，追回误付给当地德士司机的多余车资。（图：Tuoi Tre News）"></div>
 
 越南南部一支旅游快速反应队近日协助一个来自马来西亚的家庭，追回误付给当地德士司机的多余车资。（图：Tuoi Tre News）
 
@@ -242,7 +320,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fdurian.jpeg%3Fitok%3DK-KcsTgI&q=75" alt="中央医院寻找第二型糖尿病志愿者吃榴梿，探讨吃榴梿对人体的影响。（图：iStock/Thai Liang Lim）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/durian.jpeg?w=800&ssl=1&quality=75" alt="中央医院寻找第二型糖尿病志愿者吃榴梿，探讨吃榴梿对人体的影响。（图：iStock/Thai Liang Lim）"></div>
 
 中央医院寻找第二型糖尿病志愿者吃榴梿，探讨吃榴梿对人体的影响。（图：iStock/Thai Liang Lim）
 
@@ -280,7 +358,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_230138.png%3Fitok%3DeseM9bk4&q=75" alt="马国首相安华。（图：马新社）"></div><p align="center"><em>马国首相安华。（图：马新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=800&ssl=1&quality=75" alt="马国首相安华。（图：马新社）"></div><p align="center"><em>马国首相安华。（图：马新社）</em></p>
 
 马来西亚首相安华指有人企图推翻政府，但因未获得多数支持而失败。受访学者和时事评论员认为，安华选择公开谈及倒政府风波，除了安抚支持者，也意在向企图倒政府的人士发出警告。不过，随着全国大选临近，类似的政治风波依然还会持续。
 
@@ -292,7 +370,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 胡逸山说：“我想，这种企图成立新政府，或者（要安华下台）促成举行新一届大选的做法，还是会持续下去。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_231313.png%3Fitok%3DiO3TtHdU&q=75" alt="马国首相安华（中）出席全国公共服务改革大会。（图：马新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_231313.png?w=800&ssl=1&quality=75" alt="马国首相安华（中）出席全国公共服务改革大会。（图：马新社）"></div>
 
 马国首相安华（中）出席全国公共服务改革大会。（图：马新社）
 
@@ -308,7 +386,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 他说，从柔佛、马六甲、森美兰和砂拉越的州选成绩，加上去年的沙巴州选成绩来看，选民对国阵和希盟的支持已出现两极化现象，部分族群和地区倾向希盟，另一部分则倾向国阵与国盟合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F27%2Fistock-1441548558.jpg%3Fitok%3DZfz3X2ie&q=75" alt="马国国阵党旗。（图：iStock）"></div><p align="center"><em>马国国阵党旗。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/27/istock-1441548558.jpg?w=800&ssl=1&quality=75" alt="马国国阵党旗。（图：iStock）"></div><p align="center"><em>马国国阵党旗。（图：iStock）</em></p>
 
 戴子豪分析，安华此次公开揭露有人企图推翻政府，可能是在影射巫统两天前召开的内部会议，而有关会议或许曾讨论撤回对安华支持的事宜。
 
@@ -322,7 +400,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 胡逸山则指出，如果东马政党的支持确实是安华政府得以继续运作的原因，这进一步凸显东马在马国政坛的地位日益重要，尤其是在维持政局稳定方面。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_231100.png%3Fitok%3D3KlHdsTs&q=75" alt="公正党巴西古当国会议员哈山卡林。（图：公正党官网）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_231100.png?w=800&ssl=1&quality=75" alt="公正党巴西古当国会议员哈山卡林。（图：公正党官网）"></div>
 
 公正党巴西古当国会议员哈山卡林。（图：公正党官网）
 
@@ -342,30 +420,6 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 
 ---
-### 俄公司用AI诱骗外国男子赴乌参战 承诺高薪后勤实则送上前线
-
-*2026-12-17 22:54｜8world*
-
-摘要：报道指一家俄罗斯软件公司利用AI招募外国男子赴乌克兰参战，却谎称工作不涉及前线。
-
-招聘行动锁定多达20个国家，并承诺优厚待遇；真正目的据称是送人上前线且不支付签约奖金。
-
-OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目前只有1人完成招聘程序。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-报道指一家俄罗斯软件公司试图利用人工智能招聘外国男士到乌克兰加入战事，承诺给予他们优渥的待遇但工作不涉及前线战事。不过招聘公司真正的目的是把这些人送往前线作战，而又不打算支付签约奖金。
-
-据报道，招聘运动共锁定多达20个国家的男士。而公司大费周章借助人工智能创建假的新闻网站、社媒账号和收据等，所幸记录显示至今只有一人被骗，完成了招聘程序。
-
-人工智能公司OpenAI称这是公司至今见到在技术层面上，最复杂的骗局。
-
-標籤：人工智能、招聘、recruitment
-
-
----
 ### 涉签证申请中作虚假申报 四名本地男子被控上庭
 
 *2026-12-17 18:43｜8world*
@@ -380,7 +434,7 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fstate-court-file_3.jpg%3Fitok%3DU7o8LIoa&q=75" alt="四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/state-court-file_3.jpg?w=800&ssl=1&quality=75" alt="四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）"></div>
 
 四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）
 
@@ -453,6 +507,8 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 他强调，绝不容忍任何针对公共交通工作人员的辱骂或暴力行为，任何作出这类行为的人都将被追究责任。
 
 “公共交通工作人员载送我们上班、上学，以及回家与家人团聚。他们也理应能够平安回家，与自己的家人团聚。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_234515.png%3Fitok%3DT8w2O6E5&q=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
 
 標籤：新捷运、巴士车长、送院、萧振祥
 
@@ -818,7 +874,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjb.jpg%3Fitok%3D7oCmIllO&q=75" alt="28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=800&ssl=1&quality=75" alt="28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）"></div>
 
 28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）
 
@@ -862,7 +918,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_161904.png%3Fitok%3DYSesU8Zr&q=75" alt="印尼国会。（图：路透社）"></div><p align="center"><em>印尼国会。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_161904.png?w=800&ssl=1&quality=75" alt="印尼国会。（图：路透社）"></div><p align="center"><em>印尼国会。（图：路透社）</em></p>
 
 印度尼西亚国会通过一项法案，让数百名死囚有机会免于被处决，其中包括近百名外国籍死囚。
 
@@ -894,7 +950,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_153854.png%3Fitok%3D5flQa1tx&q=75" alt="马国吉隆坡。（图：法新社）"></div><p align="center"><em>马国吉隆坡。（图：法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_153854.png?w=800&ssl=1&quality=75" alt="马国吉隆坡。（图：法新社）"></div><p align="center"><em>马国吉隆坡。（图：法新社）</em></p>
 
 在来临的圣诞节期间，以及明年农历新年和开斋节期间，开车经过马来西亚大道收费闸门的驾车人士，将能享有50%的过路费折扣。
 
@@ -1041,6 +1097,30 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 亨妮强调，印尼驻外大使馆随时准备协助任何希望离开俄罗斯军队回国的公民。
 
 標籤：雇佣兵、Soldier、俄乌战争、印尼
+
+
+---
+### 俄公司用AI诱骗外国男子赴乌参战 承诺高薪后勤实则送上前线
+
+*2026-12-17 22:54｜8world*
+
+摘要：报道指一家俄罗斯软件公司利用AI招募外国男子赴乌克兰参战，却谎称工作不涉及前线。
+
+招聘行动锁定多达20个国家，并承诺优厚待遇；真正目的据称是送人上前线且不支付签约奖金。
+
+OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目前只有1人完成招聘程序。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+报道指一家俄罗斯软件公司试图利用人工智能招聘外国男士到乌克兰加入战事，承诺给予他们优渥的待遇但工作不涉及前线战事。不过招聘公司真正的目的是把这些人送往前线作战，而又不打算支付签约奖金。
+
+据报道，招聘运动共锁定多达20个国家的男士。而公司大费周章借助人工智能创建假的新闻网站、社媒账号和收据等，所幸记录显示至今只有一人被骗，完成了招聘程序。
+
+人工智能公司OpenAI称这是公司至今见到在技术层面上，最复杂的骗局。
+
+標籤：人工智能、招聘、recruitment
 
 
 ---
@@ -1245,80 +1325,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 这起事件凸显网络攻击除了可能造成个人资料外泄，也可能影响企业的供应链、物流配送和日常营运。
 
 標籤：资料外泄、网络攻击、人工智能、data breach
-
-
----
-### 新西兰政府劝请国民储备至少三天必需品 应对网络攻击风险
-
-*2026-12-17 16:43｜8world*
-
-摘要：新西兰政府首次就网安威胁可能造成的干扰发出应急忠告，建议国民储备至少三天必需品。
-
-建议包括储备食水、厕纸和现金，并准备重要电话号码、充电宝和电池收音机，以防电子服务中断。
-
-澳大利亚超市巨头伍尔沃斯近期遭大规模网攻，影响网站和供应链；加拿大、英国也已发布类似应急指引。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_164314.png%3Fitok%3DtUZIroIT&q=75" alt="新西兰政府劝请国民储备至少三天的必需品。（图：路透社）"></div>
-
-新西兰政府劝请国民储备至少三天的必需品。（图：路透社）
-
-全球近期网络攻击事件频繁。继英国和加拿大之后，新西兰政府也劝请国民储备至少三天的必需品，包括食水及厕纸，以防网络安全或重大科技事件引发突发情况。
-
-当地媒体指出，这是新西兰政府首次针对如何应对网安威胁所可能造成的干扰，发出忠告。
-
-日前遭到大规模网络攻击的澳大利亚连锁超级市场巨头伍尔沃斯，在新西兰也有很多门店。这次网安事件迫使伍尔沃斯在临近圣诞节之前，关闭在澳洲的购物网站，一些门店的货架也因为供应链中断而无货可卖。
-
-除了储备食水之外，新西兰政府也建议民众留些现金，尤其是小钞和零钱，以便在电子付款系统故障时，仍能购买必需品。
-
-新西兰中央银行也建议人们拥有至少两家不同银行的银行户头，以防一家金融机构遭网络攻击时，无法使用银行服务。
-
-为确保在突发事故发生时能联系上亲友，新西兰政府也建议人们用纸和笔记录重要的电话号码，并备妥充好电的充电宝和使用电池的收音机。
-
-加拿大较早时也发布类似指引，建议民众预留一些现金，并打印地图和医疗资料，以便为严重或长时间的数码服务中断做好准备。
-
-英国则在10月推出名为“做好准备”（Be Ready）的宣传运动，鼓励各家各户储备应急物资，以应对基本服务中断的情况。
-
-標籤：网络攻击事件、必需品、cyberattacks、stockpile
-
-
----
-### 澳洲超市伍尔沃斯遭网络攻击 部分货架料持续缺货几天
-
-*2026-12-17 16:23｜8world*
-
-摘要：澳洲超市巨头伍尔沃斯遭大规模网络攻击，部分货架未来几天料继续缺货。
-
-黑客取得存有1400万份顾客资料的数据库访问权限；网上购物服务预计至少到明年才恢复。
-
-当局吁民众勿囤积；伍尔沃斯改由农场直送部分食品，警方正调查是否涉及犯罪集团使用AI工具。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2Fscreenshot_2026-12-04_160559.png%3Fitok%3D-KubUuM_&q=75" alt="澳大利亚连锁超市巨头伍尔沃斯集团。（图：路透社）"></div>
-
-澳大利亚连锁超市巨头伍尔沃斯集团。（图：路透社）
-
-澳大利亚连锁超级市场巨头 伍尔沃斯（Woolworths）遭大规模网络攻击 ，部分货架预计未来几天仍会缺货。当局呼吁民众不要囤积食品。
-
-较早前，黑客入侵伍尔沃斯的系统，取得存有1400万份顾客资料的数据库访问权限，公司随后暂停网上服务。这可能是澳洲历来规模最大的资料外泄事件之一。
-
-《法新社》报道，澳洲网络安全部长伯克（Tony Burke）表示，超市供应链目前面对压力，如果消费者购买超出实际需要的食品，可能进一步影响其他人的日常生活。
-
-伍尔沃斯的执行总裁表示，未来几天，部分货架可能继续缺货。公司必须全面检查和修复技术系统，确保安全后才能恢复服务。
-
-为了缓解供应问题，公司正安排牛奶、鸡蛋、家禽等直接从农场运往分店，绕过受影响的自动化配送中心，同时调整各州和地区之间的货物运输路线。
-
-随着圣诞节临近，澳洲农民也面对大量水果无法及时出售的问题。
-
-澳洲警方正调查这起网络攻击事件，并追查是否有犯罪集团使用人工智能工具犯案。
-
-標籤：伍尔沃斯、Woolworths、网络攻击、缺货
 
 
 ---

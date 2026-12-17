@@ -440,6 +440,30 @@ Thứ năm, 17/12/2026, 16:11
 
 
 ---
+### 美国将延长美中贸易休战协议
+
+*2026-12-11 03:50*
+
+星期五, 11/12/2026, 10:50
+
+[VOVWORLD] - 美国总统特朗普12月10日强调，在美中两国正为即将在美国举行的20国集团峰会期间的高层会晤做准备的背景下，美国将延长两国贸易休战协议。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/11.12_fms_8.jpg" alt="Image 31: 美国总统特朗普10日在华盛顿会见记者。图片来源：Reuters/Elizabeth Frantz。"></div><p align="center"><em>Image 31: 美国总统特朗普10日在华盛顿会见记者。图片来源：Reuters/Elizabeth Frantz。</em></p>
+
+美国总统特朗普10日在华盛顿会见记者。图片来源：Reuters/Elizabeth Frantz。
+
+特朗普对媒体表示，美国将继续延长现行贸易休战协议，该协议预计于2027年1月10日到期。他还表示，希望中国增加进口美国大豆和其他商品。不过，他未提及延长期限及协议具体条款。
+
+即将在美国迈阿密举行的会晤预计将是美国总统特朗普与中国国家主席习近平今年第四次面对面会晤。当前，世界两大经济体之间的贸易紧张出现加剧迹象，原因涉及美国对先进人工智能芯片的出口管制和中国工业产能过剩问题。
+
+标签:VOV / VOVWORLD / 美国 / 延长 / 贸易 / 休战 / 协议 / 中国
+
+在线收听 VOV5
+
+1. 2025/12/17 2. 各国运动员在下龙湾扬帆竞技 3. 胡志明市预计2027年建设10万套社会保障性住房 4. 陈青敏：制度先行、纪律同行、成果量化 5. 黎明兴：司法部必须在2027年有效实施3个特别重要的提案 6. 越南人口日65周年纪念集会：需要克服三大挑战 7. 陈青敏会见联合国驻越南协调员塔梅西斯 8. 欧盟与印度经过近二十年谈判正式签署自由贸易协定 9. 全国抗战80周年：越南与法国治愈历史创伤 10. 越南呼吁加强人工智能治理，服务人类与可持续发展
+
+
+---
 ### 越南国际防务展：夯实地位，促进和平
 
 *2026-12-10 07:38*
@@ -748,7 +772,7 @@ Thứ năm, 10/12/2026, 20:50
 
 展览介绍越南48种新器材，并首次为参观者设置国防、军事游戏体验区。摄影：志方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_10.12_psa_qp_anh13.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_10.12_psa_qp_anh13.jpg?w=800&ssl=1&quality=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 总面积约12万3800平方米，是三届中最大的一届，2026年越南国际防务展是介绍越南和世界国防工业成就的平台……
 
@@ -1316,7 +1340,7 @@ VOV5、丽芝
 
 1070年，李圣宗皇帝下旨建造文庙。六年后的1076年，李仁宗皇帝时期，国子监建成，成为首个正规教育中心，在越南历史中具有特殊地位。图片来源：文庙—国子监遗迹区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=65" alt="Image 3: 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。"></div><p align="center"><em>Image 3: 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/van_mieu_3.jpg?w=800&ssl=1&quality=70" alt="Image 3: 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。"></div><p align="center"><em>Image 3: 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。</em></p>
 
 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。
 
@@ -1952,7 +1976,7 @@ Thứ năm, 22/10/2026, 16:41
 
 更重要的是，规划、土地价格、补偿和安置计划等信息的公开必须与接收和处理公民建议意见的机制相辅相成。当土地相关决策得到清晰解释、贯彻执行并落实问责时，社会共识才能得到加强。国会主席陈青敏强调完善法律草案的重要性，并指出：“土地法必须精心、全面地起草、讨论。鉴于《土地法》关系到整体经济和人民生活，我们必须在本次会议上优先完成并通过《土地法》。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F22.10-tsct_am-anh_3.jpg&q=75" alt="Image 35: 10月22日的延鸿会场 图自: quochoi.vn"></div><p align="center"><em>Image 35: 10月22日的延鸿会场 图自: quochoi.vn</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/22.10-tsct_am-anh_3.jpg?w=800&ssl=1&quality=75" alt="Image 35: 10月22日的延鸿会场 图自: quochoi.vn"></div><p align="center"><em>Image 35: 10月22日的延鸿会场 图自: quochoi.vn</em></p>
 
 10月22日的延鸿会场 图自: quochoi.vn
 
@@ -1972,7 +1996,7 @@ Thứ năm, 22/10/2026, 16:41
 
 [VOVWORLD] - 越南共产党第十四届中央委员会第四次全体会议于10月8日在河内闭幕。会议讨论的内容之一，是干部队伍建设以及根本、全面革新干部工作。一切决策，只有由品质、能力、责任感都过硬的干部队伍来执行，才能真正落地见效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2F08.10-tsct-anh1.jpg&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-10/08.10-tsct-anh1.jpg?w=800&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
 
 做好干部工作、重用人才，是党的各项工作一以贯之的方针，而在当前，这一要求比以往任何时候都更加紧迫：要实现宏大的发展目标，就必须有与之相适应的干部队伍；要疏通并用好社会资源，就必须善于发现、使用和重用真正有能力的人。
 
@@ -2014,7 +2038,7 @@ Thứ năm, 10/09/2026, 14:57
 
 [VOVWORLD] - 在过去二十多年里，人数超过650万的海外越南人群体已成为国家的重要资源。除资金资源外，海外侨胞在知识、经验和国际人脉方面的资源，也正通过适当的体制和机制，准确投入到新纪元国家发展洪流中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-09%2F10.09_tsct_am_01_0.jpg&q=75" alt="Image 34"></div><p align="center"><em>Image 34</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-09/10.09_tsct_am_01_0.jpg?w=800&ssl=1&quality=75" alt="Image 34"></div><p align="center"><em>Image 34</em></p>
 
 在新阶段，问题不在于如何让海外侨胞作出更多贡献，而在于如何让有能力、有意愿贡献的人找到正确的地方、正确的需求，以及足够便利的机制，将其能力转化为国家的价值。中央第23号决议正是一个重要基础，为海外侨胞直接、实质和有效参与国家发展进程提供了机制和便利条件。
 
@@ -2104,7 +2128,7 @@ Thứ năm, 10/09/2026, 14:57
 
 [VOVWORLD] - 广宁省近期启动了一系列总投资达数万亿越盾的工业园区和产业集群基础设施项目。值得注意的是，这些项目不仅投资额巨大，更着眼于构建一个全新的产业生态系统——绿色高科技产业，以此作为推动广宁省迈向新发展阶段的驱动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fqn1.jpg&q=75" alt="Image 33: 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求"></div><p align="center"><em>Image 33: 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/qn1.jpg?w=800&ssl=1&quality=75" alt="Image 33: 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求"></div><p align="center"><em>Image 33: 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求</em></p>
 
 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求
 
@@ -2394,7 +2418,7 @@ Thứ năm, 10/09/2026, 14:57
 
 [VOVWORLD] - 越南和中国共同构建和平、稳定、尊重法律的海域
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F27.11-amc_21.jpg&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/27.11-amc_21.jpg?w=800&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
 
 11月24日至26日，越南海警与中国海警在北部湾分界线附近海域开展2026年第二次联合巡逻。越南海警派出由CSB 8004号和CSB 8002号舰船组成的巡逻编队，由越南海警第一海区司令陈文诗少将担任越方指挥长。中国海警派出由4305号和4203号舰船组成的巡逻编队，由中国海警局南海分局副局长刘天荣大校担任中方指挥长。 期间，两国海警力量进行直接磋商，就海上行动计划进行交流与协调；开展联合搜救演练；对在海上分界线附近作业的双方渔船进行检查与监控；向渔民宣传相关信息，并就海上守法的重要性开展教育引导；此外，还通过无线电通信进行了总结交流。此次联合巡逻取得了圆满成功，为建设和平、稳定且遵纪守法的海上环境做出了贡献。
 
@@ -2426,7 +2450,7 @@ Thứ năm, 10/09/2026, 14:57
 
 此外，郎一丁还希望，在当前的全球形势下，越南能够按照工业用电价格而非商业用电价格对人工智能中心收取电费，从而为人工智能基础设施投资者提供更好的体验和认知。此举，加上放宽外汇管理政策，将有助于简化流程，缩短企业清关和审批时间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F%25C3%2594ng%2520Lang%2520Nh%25E1%25BA%25A5t%2520%25C4%2590inh%2520tr%25E1%25BA%25A3%2520l%25E1%25BB%259Di%2520ph%25E1%25BB%258Fng%2520v%25E1%25BA%25A5n%2520c%25E1%25BB%25A7a%2520VOV.jpg&q=75" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/%C3%94ng%20Lang%20Nh%E1%BA%A5t%20%C4%90inh%20tr%E1%BA%A3%20l%E1%BB%9Di%20ph%E1%BB%8Fng%20v%E1%BA%A5n%20c%E1%BB%A7a%20VOV.jpg?w=800&ssl=1&quality=75" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
 
 宁波富佳实业股份有限公司董事、总经理郎一丁接受本台记者采访
 
@@ -2470,7 +2494,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 越方在北京开展推广活动 吸引中国游客
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-26.11-fm%2520sang-5-viet%2520nam-anh%25203.jpg&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq-26.11-fm%20sang-5-viet%20nam-anh%203.jpg?w=800&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
 
 11月25日，越南国家旅游局在中国北京举办越南旅游推介与商务对接活动。活动旨在介绍越南旅游目的地、产品及服务，同时在2026-2027越中旅游合作年框架下，促进两国企业合作。
 
@@ -2496,7 +2520,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 越中两国青年将开启友谊新征程
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq%252020.11%2520am%252016%2520anh%25201.jpg&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/bq%2020.11%20am%2016%20anh%201.jpg?w=800&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
 
 11月20日上午，在中国昆明，越共中央总书记、国家主席苏林会见正在中国云南省参加“青年红色研学之旅”活动的越中两国青年。此次活动是在苏林总书记、国家主席赴华出席亚太经合组织（APEC）第三十三次领导人非正式会议并开展一系列双边活动期间举行的。 “青年红色研学之旅”是一项重要活动，由习近平总书记、国家主席与苏林总书记、国家主席于2025年4月共同宣布启动。该活动旨在让两国年轻一代共同探寻双方共有的革命渊源，并传承两国之间深厚的友谊。 苏林在活动上致辞时强调，越南党、国家和人民一向将巩固和发展同中国的友好合作关系视为客观要求和战略选择，切合越南独立、自主、自强、全方位、多样化外交路线的头等优先方向。随着“红色之旅”活动在云南省圆满结束，苏林表示相信，参与活动的青年们将由此开启一段新的友谊之旅。 苏林还建议越南友好组织联合会与中国人民对外友好协会将工作重点从纯粹交流转向务实合作，形成具体产品和结果。
 
@@ -2518,7 +2542,7 @@ Thứ năm, 26/11/2026, 10:24
 
 在邮件中，大卫·米勒分享说：“我对胡志明市的增长速度印象深刻，正考虑在这里扩大长期投资。得知胡志明市刚刚公布总体规划及百年愿景，其中布局与城市轨道交通网络相连的5大发展极。你们能否更详细介绍每个发展极的功能分区，以及交通基础设施发展路线图，以便像我们这样的外国投资者把握机会？”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_4_anh_1.jpg&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_qb_tphcm_4_anh_1.jpg?w=800&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
 
 11月28日举行的“胡志明市百年愿景——为了人民的城市”研讨会。
 
@@ -2550,7 +2574,7 @@ Thứ năm, 26/11/2026, 10:24
 
 最近，我们收到了江苏省听众李坤荣对11月14日和21日北京时间二十点到二十点半的节目收听报告。李坤荣，谢谢你告知收听效果，我们也将给你寄收听证明卡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fttg_1.jpg&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/ttg_1.jpg?w=800&ssl=1&quality=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
 
 我们寄给韩春宇的明信片。上面四种咖啡分别是：（从上往下，从左往右）冰奶咖啡、椰奶咖啡、酸奶咖啡和鸡蛋咖啡。
 
@@ -2588,7 +2612,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 有听众提问：“作为一名在科技创业领域工作的年轻人，我非常关心胡志明市支持产品输出的政策。关注2026年胡志明市创新、科技和创业周，我得知胡志明市面向成为科技产品的‘首位客户’。你们能否更具体介绍这一发展方向？”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_2_anh_1.jpg&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_qb_tphcm_2_anh_1.jpg?w=800&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
 
 2026年胡志明市创新、科技和创业周开幕式。
 
@@ -2670,7 +2694,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 越南之声对外部（VOV5）最近收到来自韩国首尔投资者朴智勋（Park Ji-hoon）的提问：“我正在了解越南文化产业投资合作机会。得知胡志明市有发展电影产业的宏大计划，如建设数百公顷的影视城和让电影走入校园。请帮我寻找更多相关信息！”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_3_anh_1.jpg&q=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_qb_tphcm_3_anh_1.jpg?w=800&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
 
 11月19日举行的韩越经济合作论坛。
 
@@ -2734,7 +2758,7 @@ Thứ năm, 26/11/2026, 10:24
 
 [VOVWORLD] - 下面，我们一起阅读和分享各地朋友的来信。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fttg_1.jpg&q=75" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-10/ttg_1.jpg" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
 
 邓旭听众寄来的信。
 
@@ -3028,11 +3052,41 @@ Thứ năm, 26/11/2026, 11:24
 
 
 ---
+### 胡志明市被游客评为世界最佳购物目的地
+
+*2026-08-11 12:00*
+
+星期二, 11/08/2026, 19:00
+
+[VOVWORLD] - 越南之声对外部最近收到一位听众的来信提问，说：“我近日看到胡志明市被评为2026年世界最佳购物目的地之一的信息。你们能否更详细分享相关信息，以及国际游客在这座越南南部最大城市购物时的实际感受？”
+
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_qb_tphcm_1_anh_1.jpg?w=800&ssl=1&quality=75" alt="Image 32"></div><p align="center"><em>Image 32</em></p>
+
+胡志明市在2026年世界50个最佳旅游购物目的地中排名第16。
+
+感谢这位朋友有趣的问题。正如你所说，据国际旅游媒体《旅行与旅游世界》（Travel and Tour world）称，胡志明市在2026年世界50个最佳旅游购物目的地中排名第16。
+
+据此，《旅行与旅游世界》将胡志明市描述为东南亚最活跃的购物目的地之一。在这座城市里，传统市场、本地店铺和现代购物中心和谐共存。商品的多样、本土的文化之美以及民众的友好，正是给游客留下难忘印记的原因所在。
+
+首次来到越南的新加坡游客 Archon Wong 花了不少时间，把滨城市场、西贡广场到大型购物中心都逛了一遍。他说：“我买了不少东西，其中包括越南咖啡、零食、给家人的纪念品、衣服和一些手工艺品。我特别喜欢富有越南特色的产品，因为它们比普通纪念品更个性化，也更有意义。”
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_qb_tphcm_1_anh_2.jpg" alt="Image 33"></div><p align="center"><em>Image 33</em></p>
+
+传统与现代的交融，每件物品都与文化和人民生活相连等让胡志明市散发出强大吸引力。
+
+来自以色列的游客埃利·杜科尔斯基（Eli Dukorski）也是首次踏足胡志明市。他表达了自己特别的印象：“我在胡志明市购物，体验非常好。我去了几个购物中心，很喜欢这里的服务。气氛舒适，人们热情。我感到自在并享受每一刻。这是我第一次来亚洲，所以对我来说是一次新鲜的，但也是非常好的体验。”
+
+可以看出，传统与现代的交融，每件物品都与文化和人民生活相连，这些因素让胡志明市散发出强大吸引力，在国际购物地图上夯实了自身地位。
+
+标签:VOV / VOVWORLD / 胡志明市 / 游客 / 评为 / 世界 / 最佳 / 购物 / 目的地
+
+
+---
 ### 胡志明市-值得体验的城市
 
 *2026-03-12 10:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq_qb_tphcm_6_anh_1.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq_qb_tphcm_6_anh_1.jpg?w=800&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
 唤醒文化遗产，转化为智力资产：为胡志明市塑造文化产业特色
 
@@ -3254,7 +3308,7 @@ Thứ năm, 03/12/2026, 13:55
 
 芒青中小学校副校长杜氏寿表示，该校共有44个班级，1660多名学生，目前所有教师都已开始使用电子教案进行教学。此外，学校还在行政管理领域大力应用技术，为各项教学活动带来变革。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-30.11-6.12-vncds-anh_3.jpg&q=75" alt="Image 35: 目前，奠边省所有行政人员和教师都已接受过人工智能和技术在教学中应用方面的深入培训。"></div><p align="center"><em>Image 35: 目前，奠边省所有行政人员和教师都已接受过人工智能和技术在教学中应用方面的深入培训。</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/bq-30.11-6.12-vncds-anh_3.jpg?w=800&ssl=1&quality=75" alt="Image 35: 目前，奠边省所有行政人员和教师都已接受过人工智能和技术在教学中应用方面的深入培训。"></div><p align="center"><em>Image 35: 目前，奠边省所有行政人员和教师都已接受过人工智能和技术在教学中应用方面的深入培训。</em></p>
 
 目前，奠边省所有行政人员和教师都已接受过人工智能和技术在教学中应用方面的深入培训。
 
@@ -3428,7 +3482,7 @@ GoTrust公司董事长范俊英表示：“该模式旨在实现每次出行都�
 
 目前，公司的“士兵咖啡”品牌已获得四星级OCOP认证。此外，公司产品还同时获得了美国和欧盟的有机认证。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2F31.10-pst7-anh_2_0.jpg&q=75" alt="Image 33: 图片来源：congtycaphe15.com"></div><p align="center"><em>Image 33: 图片来源：congtycaphe15.com</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-11/31.10-pst7-anh_2_0.jpg?w=800&ssl=1&quality=75" alt="Image 33: 图片来源：congtycaphe15.com"></div><p align="center"><em>Image 33: 图片来源：congtycaphe15.com</em></p>
 
 这些认证以及区域贸易对接，正在为“士兵咖啡”品牌进入国际市场开辟更多机会。黎忠成大校说：“公司确定在这个阶段必须面向绿色经济、循环经济。这些认证就像是‘士兵咖啡’走向区域和国际市场的通行证。‘士兵咖啡’必须与西原战略地区的土地、种植区和人民紧密相连。因此，我们认为公司必须朝着生产清洁、高质量产品的方向发展。质量必须由士兵的纪律性创造，产品必须在区域层面确立品牌定位，并逐步走向世界。”
 

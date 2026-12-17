@@ -378,19 +378,9 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 ---
 ### 冀马新社新领导层强化电台电视台 · 法米要求《国家对话》走出演播厅
 
-*2026-12-17 17:45*
+*2026-12-17 17:45｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-普通新闻
-
-17/12/2026 05:45 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F701678e621f2792d3a9e605913eb50536b23af25a84d4&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F701678e621f2792d3a9e605913eb50536b23af25a84d4&q=75"></div>
 
 （布城17日马新社讯）通讯部长拿督斯里法米希望马新社在新领导层的带领下，持续强化提升马新社电视台和马新社电台等各项服务。
 
@@ -422,7 +412,7 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 法米指出，上述方式旨在确保人民更深入了解政府所推行的各项举措。
 
-KEYWORDS
+標籤：冀马新社新领导层强化电台电视台 · 法米要求《国家对话》走出演播厅、news malaysia
 
 
 ---
@@ -836,13 +826,41 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 ---
 ### 政府推“由大马制造” 议程·冀本地企业拥自主IP品牌
 
-*2026-12-14 18:50*
+*2026-12-14 18:50｜BERNAMA*
 
-|
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc1ff602820694b91db0b6372e1d457e96b1f73db2a7f7&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+（吉隆坡14日马新社讯）政府放眼通过“由马来西亚制造”（Made by Malaysia）议程推动工业转型，助力更多本地企业拥有自主知识产权（IP）、品牌和研发能力，以提升国家经济的附加值和多元化程度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+投资、贸易及工业部副部长沈志勤指出，相较于我国过去侧重组装和生产活动的“在大马制造”（Made in Malaysia），“由大马制造”则放眼推动本地工业转型，迈向由大马企业自主研发并拥有产品、技术和品牌。
+
+他说，前者一般是采用外国投入要素，辅以少量本地投入要素，最终在大马完成组装，而后者则具有更高层次的目标。
+
+“‘由大马制造’的愿景，是让本地企业迈向更高层次，拥有自主知识产权、自有品牌和自主研发能力，最终让产品真正归大马所有，并具备更高的复杂程度，而不只是引进外国技术。
+
+“目前，这些跨国企业被视为外国投资，虽然确实涉及技术转移，产品也是在大马制造，但知识产权还是归这些通常立基于海外的企业所有。”
+
+他今天在国会上议院会议问答环节，回答拿督斯里诺依娜雅上议员的附加提问，即政府是否有意为跨国企业提供税务奖掖，以鼓励这些企业承诺协助大马强化“由大马制造”议程。
+
+较早前，沈志勤回答丹斯里卢成全上议员有关如何评估“由大马制造”成效的附加提问时说，实现这个愿景是持续推进的过程，目前尚未达到预期目标，政府正致力于提升本地企业在设计、生产投入、原材料、研发和品牌建设方面的能力。
+
+他以棕油、橡胶手套和家具业为例，指出这些领域具备依托本地能力研发产品的潜力。
+
+“以橡胶手套为例，我们在大马进行研发，拥有大马品牌，生产投入和原材料等也在本地生产。
+
+“这是我们可以推动这类产品迈向‘由大马制造’的一个例子。”
+
+他谈及家具业指出，若该领域的企业能够强化研发和设计能力，并提高本地成分的使用比例，就有潜力转向“由大马制造”模式。
+
+沈志勤说，这项议程符合2030年新工业大蓝图（NIMP 2030）的第一项使命，即提高经济复杂度，鼓励工业从低附加值的组装和生产活动，转向研发、设计和知识产权开发等上游活动，以及品牌建设和市场营销等下游活动。
+
+为加强开拓国际市场的能力，大马对外贸易发展局（MATRADE）通过出口商发展计划、贸易咨询服务、贸易便利化措施和目标式奖掖支持这项议程。
+
+沈志勤说，企业在参与投贸部和旗下机构举办的出口推广计划之前，也须接受出口准备度评估工具（ERAT）的评估，以鉴定企业开拓国际市场的准备程度。
+
+此外，大马设计理事会（MRM）也肩负协助本地企业，尤其是中小型企业建立自主品牌形象、提升产品品质和竞争力的职责，并推动企业从原始设备制造（OEM）模式，转向自主品牌制造（OBM）模式。
+
+標籤：政府推“由大马制造” 议程·冀本地企业拥自主IP品牌、news malaysia
 
 
 ---
@@ -1038,19 +1056,9 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 ---
 ### 马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】
 
-*2026-12-12 09:14*
+*2026-12-12 09:14｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-国际
-
-12/12/2026 09:14 AM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -1068,7 +1076,7 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
 
-KEYWORDS
+標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
 
 ---
@@ -1338,19 +1346,9 @@ PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao�
 ---
 ### YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股
 
-*2026-12-16 15:53*
+*2026-12-16 15:53｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-商讯
-
-16/12/2026 03:53 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_825x516_23.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748
 
 董事会批准以每股 1.00 美元的价格回购 75,748 股 A 类普通股并计入库存股
 
@@ -1362,27 +1360,19 @@ PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao�
 
 YYForce Inc. 董事会主席兼首席执行官 Mike Fu 表示：“此次私下协商的股份回购体现了我们严谨的资本配置方式，以及优化股本结构的承诺。该交易符合我们为股东创造长期价值的重心。”
 
-关于 YYForce Inc.
-
 YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
 
 如需了解更多信息，请访问 https://www.yyforce.ai 。
-
-安全港声明
 
 本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括有关股份回购完成情况及时间、对公司股本预期影响以及公司资本配置目标的陈述。
 
 这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括交割条件的满足；适用法律及偿付能力要求；公司的流动性和资本需求；以及公司最新 20-F 表格年度报告“风险因素”部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。除法律要求外，公司无义务更新前瞻性陈述。
 
-投资者关系联系方式
-
 YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
 
 SOURCE: YYForce Inc.
 
---BERNAMA
-
-KEYWORDS
+標籤：YYForce Inc. (NASDAQ: YFOR) 宣布回购 75、748 股 A 类普通股、news malaysia
 
 
 ---
@@ -1520,45 +1510,21 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 ---
 ### Geekplus RoboShuttle Hyper 入围 IFOY Award 2027 决赛，彰显紧凑空间内的高吞吐能力
 
-*2026-12-11 17:52*
+*2026-12-11 17:52｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-商讯
-
-11/12/2026 05:52 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_825x516_23.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+Geekplus RoboShuttle Hyper 入围 IFOY Award 2027
 
 北京, Dec 11 (Bernama) -- 全球智能机器人领域的领导者 Geekplus (HKEX: 2590) 今日宣布，其 RoboShuttle Hyper (RS Hyper) 入围 International Intralogistics and Forklift Truck of the Year (IFOY) Award 2027 的机器人仓储系统类别决赛。作为一款采用爬升式机器人的“货箱到人”解决方案，RS Hyper 专为在有限空间内实现高吞吐量作业而设计，适用于微型运营中心 (MFC)、区域配送枢纽以及即时零售运营业务等场景。
 
 IFOY AWARD 是内部物流领域的重要国际奖项。入围产品将接受全面评估，评审内容包括技术创新性以及为客户带来的实际效益。RS Hyper 此次入围，凸显了其应对仓储生产效率、运营可靠性和空间利用效率不断增长的需求的能力。
 
-实现高吞吐量与高效运营
-
 RS Hyper 专为最大限度提高空间受限型仓库环境中的吞吐量而设计，每 1,000 平方米每小时最多可处理 6,000 个货箱，每个 Max Workstation 每小时可处理 800 多个货箱，两项指标均比行业平均水平高出 30% 以上。
 
 除了出色的吞吐能力，该系统还通过多层防坠保护机制，将最大下降距离限制在仅 50 毫米，从而有助于保障高频作业流程中的运营安全。同时，RS Hyper 采用模块化架构，可简化维护流程、加快部件更换速度，并降低长期运营成本。
 
-面向高性能自动化的工程创新
-
 RS Hyper 在高并发作业、路径密度、取货效率、运营安全和工业设计等方面实现了多项技术突破：
 
-* 高并发能力突破： 支持两台机器人在同一列货架中同时运行，最大限度提高垂直方向的吞吐量。这是目前唯一具备该能力的爬升式机器人解决方案，同时还支持相邻货架列之间的并行作业。 * 独有的双车道设计： 使机器人能够在货架下方实现无拥堵的高密度通行，将路径网络密度提升 30% 以上。 * 最大化取货效率： 采用双向、双通道和双深位配置，在实现快速料箱取货的同时，保持较高的存储密度。 * 立柱与轨道一体化结构： 采用独特的一体化结构设计，将爬升立柱与轨道整合为统一框架，从而增强整体结构刚性，并最大限度减少轨道变形。 * 独特的极简工业设计： 通过轻量化工程设计和模块化架构，在紧凑的结构中兼顾运营效率与客户体验。
-
-此次入围 IFOY 决赛，是 Geekplus 在“货箱到人”自动化领域持续创新历程中的又一重要里程碑。从最初的 RoboShuttle 于 2020 年获得 IFOY 认可，到 2025 年推出 RoboShuttle + P40 集成解决方案，Geekplus 的每一次技术进步都为仓储运营带来了新的可能。
-
-关于 Geekplus Geekplus (HKEX: 2590) 是全球智能机器人领域的领导者，致力于将机器人技术与人工智能相结合，推动仓库实现全天候自主运行。其解决方案融合了自主移动机器人、人形机器人和机器人拣选工作站，并由其 AI 驱动的软件平台 Warehouse Brain 统一协调。Geekplus 连续七年蝉联全球 AMR 市场份额第一，商业化部署已覆盖 40 多个国家和地区。
-
-媒体垂询 Bernice Zhang bernice.zhang@geekplus.com
-
-SOURCE: Geekplus --BERNAMA
-
-KEYWORDS
+標籤：彰显紧凑空间内的高吞吐能力、news malaysia
 
 
 ---

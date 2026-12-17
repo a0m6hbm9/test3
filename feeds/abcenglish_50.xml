@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T22:26:27+00:00</updated>
+  <updated>2026-12-17T23:01:38+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,40 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/grand-ridge-brewery-mirboo-north-restoration-community-hub/107474250</id>
+    <title>Couple brings regional brewery back to life as place for community to connect</title>
+    <updated>2026-12-17T23:01:38+00:00</updated>
+    <author>
+      <name>Rachael Lucas</name>
+    </author>
+    <content type="html"><![CDATA[<p>Mirboo North couple Andy and Kelly McCarthy are restoring the local brewery to preserve a much-loved tourist drawcard and employer for their town.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/grand-ridge-brewery-mirboo-north-restoration-community-hub/107474250"/>
+    <summary>Mirboo North couple Andy and Kelly McCarthy are restoring the local brewery to preserve a much-loved tourist drawcard and employer for their town.</summary>
+    <category term="Pubs, Taverns and Bars"/>
+    <category term="Small Businesses"/>
+    <category term="Hospitality Industry"/>
+    <category term="Regional Communities"/>
+    <category term="History"/>
+    <published>2026-12-17T23:01:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/dune-part-three-cheat-sheet/107507450</id>
+    <title>Underneath the space opera, Dune has always had a political warning</title>
+    <updated>2026-12-17T23:00:00+00:00</updated>
+    <author>
+      <name>Velvet Winter</name>
+    </author>
+    <content type="html"><![CDATA[<p>After almost a decade in the global Zeitgeist Denis Villeneuve's Dune trilogy is coming to a close. Here's what you need to know.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/dune-part-three-cheat-sheet/107507450"/>
+    <summary>After almost a decade in the global Zeitgeist Denis Villeneuve's Dune trilogy is coming to a close. Here's what you need to know.</summary>
+    <category term="Movies"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Books"/>
+    <published>2026-12-17T23:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/extreme-heat-tradies-work-safety-issues/107510534</id>
     <title>Extreme heat is changing how tradies work. Are safety rules keeping up?</title>
@@ -26,16 +60,16 @@
     <published>2026-12-17T22:26:27+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/man-woman-charged-with-murder-of-5-year-old-in-grafton/107515026</id>
-    <title>Man and woman charged with murder of five-year-old boy</title>
+    <id>https://www.abc.net.au/news/2026-12-18/man-woman-charged-with-alleged-murder-of-5-year-old-in-grafton/107515026</id>
+    <title>Man and woman charged with alleged murder of five-year-old boy</title>
     <updated>2026-12-17T22:10:48+00:00</updated>
     <author>
       <name>Nakita Jager</name>
     </author>
-    <content type="html"><![CDATA[<p>A 29-year-old man and 33-year-old woman will appear before bail court today, charged with the murder of a five-year-old boy.
+    <content type="html"><![CDATA[<p>A 29-year-old man and 33-year-old woman will appear before bail court today.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/man-woman-charged-with-murder-of-5-year-old-in-grafton/107515026"/>
-    <summary>A 29-year-old man and 33-year-old woman will appear before bail court today, charged with the murder of a five-year-old boy.</summary>
+    <link href="https://www.abc.net.au/news/2026-12-18/man-woman-charged-with-alleged-murder-of-5-year-old-in-grafton/107515026"/>
+    <summary>A 29-year-old man and 33-year-old woman will appear before bail court today.</summary>
     <category term="Police"/>
     <category term="Courts"/>
     <published>2026-12-17T22:10:48+00:00</published>
@@ -202,15 +236,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924</id>
-    <title>Live: Some NAB customers can't see account balance</title>
+    <title>Live: Coles says 'shop early', US markets soar</title>
     <updated>2026-12-17T20:20:21+00:00</updated>
     <author>
       <name>Jasper Wells</name>
     </author>
-    <content type="html"><![CDATA[<p>NAB is investigating an outage as some customers can't see their balance or transactions. Meanwhile, Coles has urged customers to only buy what they need.
+    <content type="html"><![CDATA[<p>Coles has urged customers to only buy what they need. Meanwhile, NAB customers have reported an outage, but it is not linked to a cyber attack.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"/>
-    <summary>NAB is investigating an outage as some customers can't see their balance or transactions. Meanwhile, Coles has urged customers to only buy what they need.</summary>
+    <summary>Coles has urged customers to only buy what they need. Meanwhile, NAB customers have reported an outage, but it is not linked to a cyber attack.</summary>
     <category term="Stock Market"/>
     <category term="Financial Markets"/>
     <category term="Currency"/>
@@ -367,39 +401,5 @@
     <summary>Northern Territory courts have seen a 65 per cent surge in care and protection applications for children compared to this time last year. Aboriginal legal groups say courts are swamped, decisions are being rushed and children are being removed without fair process.</summary>
     <category term="Children"/>
     <published>2026-12-17T19:25:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/david-jones-store-closure-prompts-questions-about-magic-cave/107513548</id>
-    <title>David Jones store closure prompts fears for 130-year-old Magic Cave</title>
-    <updated>2026-12-17T19:11:29+00:00</updated>
-    <author>
-      <name>Daniel Keane, Eva Blandis, and Bethanie Alderson</name>
-    </author>
-    <content type="html"><![CDATA[<p>The future of the 130-year-old Magic Cave is uncertain following the announcement that the David Jones outlet in Adelaide's Rundle Mall is among four more stores that will close across the country.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/david-jones-store-closure-prompts-questions-about-magic-cave/107513548"/>
-    <summary>The future of the 130-year-old Magic Cave is uncertain following the announcement that the David Jones outlet in Adelaide's Rundle Mall is among four more stores that will close across the country.</summary>
-    <category term="Christmas"/>
-    <category term="Community and Cultural Events"/>
-    <category term="Retail Industry"/>
-    <published>2026-12-17T19:11:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/historic-church-uncertain-st-andrews-mount-gambier-spire/107500640</id>
-    <title>Historic church faces uncertain future as spire crumbles</title>
-    <updated>2026-12-17T19:05:12+00:00</updated>
-    <author>
-      <name>Josh Brine, Becc Bird, and Sam Bradbrook</name>
-    </author>
-    <content type="html"><![CDATA[<p>Its congregation has been gone for nearly a year, and it is still not clear what the future holds for the 155-year-old Gothic-inspired Mount Gambier church.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/historic-church-uncertain-st-andrews-mount-gambier-spire/107500640"/>
-    <summary>Its congregation has been gone for nearly a year, and it is still not clear what the future holds for the 155-year-old Gothic-inspired Mount Gambier church.</summary>
-    <category term="Religion"/>
-    <category term="Urban Development and Planning"/>
-    <category term="Architecture"/>
-    <category term="History"/>
-    <category term="Monument and Heritage Site"/>
-    <published>2026-12-17T19:05:12+00:00</published>
   </entry>
 </feed>

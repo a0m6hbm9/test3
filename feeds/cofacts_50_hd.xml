@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-17T22:48:02.110000+00:00</updated>
+  <updated>2026-12-17T23:19:41.280000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2jlbno8vzp87t</id>
+    <title>外籍移工在台灣生小孩每日500元的安置費，應該由外籍移工自己付，不應該使用雇主繳納的就業安定費，真的非常不合理</title>
+    <updated>2026-12-17T23:19:41.280000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>外籍移工在台灣生小孩每日500元的安置費，應該由外籍移工自己付，不應該使用雇主繳納的就業安定費，真的非常不合理
+</p>
+<p>外籍移工也不應該領我們勞保的生育給付，如果知道外籍移工懷孕，應該馬上將他們遣送回國，不應該在台灣生產，浪費我們的資源
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2jlbno8vzp87t"/>
+    <summary>外籍移工在台灣生小孩每日500元的安置費，應該由外籍移工自己付，不應該使用雇主繳納的就業安定費，真的非常不合理</summary>
+    <published>2026-12-17T23:19:41.280000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/1fpgr2f4zp2oq</id>
     <title>https://youtube.com/shorts/ZwsYwdKG-To?si=r6p3z2iO6SNqsyDq</title>
@@ -1200,18 +1215,5 @@
     <link href="https://cofacts.tw/article/25qouf7vd02ai"/>
     <summary>🌱 只要摸摸草地 5 分鐘，就可能讓焦慮感下降？大自然的療癒力比想像中更貼近生活！</summary>
     <published>2026-12-17T03:45:29.319000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3ur0p065zsh46</id>
-    <title>https://www.threads.com/share/Ndj8L3Icp</title>
-    <updated>2026-12-17T03:16:37.852000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.threads.com/share/Ndj8L3Icp
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3ur0p065zsh46"/>
-    <summary>https://www.threads.com/share/Ndj8L3Icp</summary>
-    <published>2026-12-17T03:16:37.852000+00:00</published>
   </entry>
 </feed>

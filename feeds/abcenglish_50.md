@@ -1,3 +1,23 @@
+### Couple brings regional brewery back to life as place for community to connect
+
+*2026-12-17 23:01｜Rachael Lucas*
+
+Mirboo North couple Andy and Kelly McCarthy are restoring the local brewery to preserve a much-loved tourist drawcard and employer for their town.
+
+標籤：Pubs, Taverns and Bars、Small Businesses、Hospitality Industry、Regional Communities、History
+
+
+---
+### Underneath the space opera, Dune has always had a political warning
+
+*2026-12-17 23:00｜Velvet Winter*
+
+After almost a decade in the global Zeitgeist Denis Villeneuve's Dune trilogy is coming to a close. Here's what you need to know.
+
+標籤：Movies、Arts, Culture and Entertainment、Books
+
+
+---
 ### Extreme heat is changing how tradies work. Are safety rules keeping up?
 
 *2026-12-17 22:26｜Emma Jones*
@@ -8,11 +28,11 @@ For Townsville carpenter Sam Lendich, the shade offers little relief on hot, hum
 
 
 ---
-### Man and woman charged with murder of five-year-old boy
+### Man and woman charged with alleged murder of five-year-old boy
 
 *2026-12-17 22:10｜Nakita Jager*
 
-A 29-year-old man and 33-year-old woman will appear before bail court today, charged with the murder of a five-year-old boy.
+A 29-year-old man and 33-year-old woman will appear before bail court today.
 
 標籤：Police、Courts
 
@@ -118,11 +138,11 @@ The Australian Workers' Union is calling for improved accommodation standards fo
 
 
 ---
-### Live: Some NAB customers can't see account balance
+### Live: Coles says 'shop early', US markets soar
 
 *2026-12-17 20:20｜Jasper Wells*
 
-NAB is investigating an outage as some customers can't see their balance or transactions. Meanwhile, Coles has urged customers to only buy what they need.
+Coles has urged customers to only buy what they need. Meanwhile, NAB customers have reported an outage, but it is not linked to a cyber attack.
 
 標籤：Stock Market、Financial Markets、Currency、Company News、Business, Economics and Finance、Economic Trends and Indicators、Cryptocurrency
 
@@ -225,23 +245,3 @@ Amid rising regional tensions Japan's government backs away from a plan to alter
 Northern Territory courts have seen a 65 per cent surge in care and protection applications for children compared to this time last year. Aboriginal legal groups say courts are swamped, decisions are being rushed and children are being removed without fair process.
 
 標籤：Children
-
-
----
-### David Jones store closure prompts fears for 130-year-old Magic Cave
-
-*2026-12-17 19:11｜Daniel Keane, Eva Blandis, and Bethanie Alderson*
-
-The future of the 130-year-old Magic Cave is uncertain following the announcement that the David Jones outlet in Adelaide's Rundle Mall is among four more stores that will close across the country.
-
-標籤：Christmas、Community and Cultural Events、Retail Industry
-
-
----
-### Historic church faces uncertain future as spire crumbles
-
-*2026-12-17 19:05｜Josh Brine, Becc Bird, and Sam Bradbrook*
-
-Its congregation has been gone for nearly a year, and it is still not clear what the future holds for the 155-year-old Gothic-inspired Mount Gambier church.
-
-標籤：Religion、Urban Development and Planning、Architecture、History、Monument and Heritage Site

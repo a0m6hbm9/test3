@@ -1,3 +1,11 @@
+### 調查反猶太主義及社會凝聚力皇家調查委員會最終報告出爐
+
+*2026-12-18 10:02*
+
+針對去年（2025）12 月 14 日，在雪梨邦迪海灘恐擊事件所召開有關反猶太主義的皇家調查委員會，經過一年的調查後，將於今日（12 月 18 日）提交最終報告與建議。 #sbsaudiopodcast
+
+
+---
 ### SBS九點半新聞 (2026 年 12 月 18 日)
 
 *2026-12-18 09:44*
@@ -787,11 +795,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 *2026-12-07 11:00*
 
 2026 年 12 月 7 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【職‧夢‧人】一件馬卡龍燃起烘焙夢 Rita從手造四千個月餅到開班授徒
-
-*2026-12-07 11:00*
-
-甜品師文裕卿（Rita Man） 從小學時對甜品的熱愛出發，遠赴澳洲藍帶修讀甜品課程，歷經高壓廚房與賭場即時出餐的嚴苛磨練，最終在墨爾本扎根、開設店舖的故事。 #sbsaudiopodcast #sbscantonese #cantonese

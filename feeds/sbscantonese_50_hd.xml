@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-18T09:44:00+11:00</updated>
+  <updated>2026-12-18T10:02:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/royal-commissions-final-report-on-anti-semitism-and-social-cohesion-will-be-released-today/i7l93tjo1</id>
+    <title>調查反猶太主義及社會凝聚力皇家調查委員會最終報告出爐</title>
+    <updated>2026-12-18T10:02:00+11:00</updated>
+    <content type="html"><![CDATA[<p>針對去年（2025）12 月 14 日，在雪梨邦迪海灘恐擊事件所召開有關反猶太主義的皇家調查委員會，經過一年的調查後，將於今日（12 月 18 日）提交最終報告與建議。<br /><br />#sbsaudiopodcast
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/royal-commissions-final-report-on-anti-semitism-and-social-cohesion-will-be-released-today/i7l93tjo1"/>
+    <summary><![CDATA[針對去年（2025）12 月 14 日，在雪梨邦迪海灘恐擊事件所召開有關反猶太主義的皇家調查委員會，經過一年的調查後，將於今日（12 月 18 日）提交最終報告與建議。<br /><br />#sbsaudiopodcast]]></summary>
+    <published>2026-12-18T10:02:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-18122026/8o772zgg0</id>
     <title>SBS九點半新聞 (2026 年 12 月 18 日)</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/culture-360-the-thirteen-hongs-of-canton-part-2/hmt9p0jvi"/>
     <summary><![CDATA[清朝時期的廣州十三行，曾經是中國與西方世界進行貿易的重要窗口，其繁盛景象究竟如何？隨著中西貿易日益繁盛，廣州十三行的商人亦累積了龐大的財富。究竟當年廣州十三行的貿易規模有多大？十三行的商人又如何憑藉對外貿易致富？本集《文化360》，陳玉清將繼續講述廣州十三行的歷史，回顧昔日商船雲集、貨通海外的繁盛景象。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-13T10:00:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantponese-new-bulletin-20261213/008qdka39</id>
-    <title>SBS廣東話新聞（2026 年 12 月 13 日）</title>
-    <updated>2026-12-13T09:41:00+11:00</updated>
-    <content type="html"><![CDATA[<p>2026 年 12 月 13 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantponese-new-bulletin-20261213/008qdka39"/>
-    <summary><![CDATA[2026 年 12 月 13 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-13T09:41:00+11:00</published>
   </entry>
 </feed>

@@ -440,6 +440,8 @@
 
 *2026-12-18 05:00｜韩咏红*
 
+两岸的大趋势终究要受制于整体的国际形势，如何把握形势、结合本党特质与现实环境以争取政治空间，才是各政党真正无法回避的终极考验。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe3e08c65962e61130229e09e74e969776976915a80bc42bc67d5fc53dc39c9a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="台湾“九合一”地方选举落幕已超过两个星期，但选举失利的中国国民党作为台湾最大在野党，至今仍深陷内斗旋涡，党主席郑丽文面临的“逼宫”声浪不断。 （取自郑丽文脸书）"></div>
 
 台湾“九合一”地方选举落幕已超过两个星期，但选举失利的中国国民党作为台湾最大在野党，至今仍深陷内斗旋涡，党主席郑丽文面临的“逼宫”声浪不断。 （取自郑丽文脸书）
@@ -451,6 +453,8 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 外界都能看到蓝营正分裂为两派，“倒郑派”或“逼宫派”轮番炮轰党中央反省不深刻，有蓝营议员对媒体指责党中央阻挡“讲真话”，政坛还流传耳语称郑丽文准备2027年4月二次访问大陆，重新表态支持两岸统一（国民党中央已否认）。与之相反，以现任党中央核心领导层为主的“挺郑派”则反击前者破坏团结，见缝插针、制造宫廷戏码。
 
 中国官方账号再公布“翻墙”警示案例 教师传播极端内容被拘
+
+美国众议院通过中国汽车禁令 法案交特朗普签署
 
 標籤：国民党、九合一、郑丽文、民进党、中国早点、台湾、台湾政治
 
@@ -702,11 +706,73 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 
 ---
+### 美商务部长称为换取中国稀土供应 美暂停一项出口管制
+
+*2026-12-18 07:19｜联合早报*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f044f0e71cfd0db94c971643831a9ddb4f6883550011aca96b1687d1c0284c3?w=800&ssl=1&quality=75" alt="美国商务部长卢特尼克星期四（12月17日）在参议院听证会上接受两党议员质询。 （法新社）"></div><p align="center"><em>美国商务部长卢特尼克星期四（12月17日）在参议院听证会上接受两党议员质询。 （法新社）</em></p>
+
+美国商务部长卢特尼克将中国晶片出口管制出现漏洞的责任指向政府贸易团队，称贸易团队为确保中国继续供应稀土，同意暂停一项出口管制规定。
+
+综合彭博社和美国有线电视新闻网（CNN）报道，卢特尼克星期四（12月17日）在参议院银行委员会作证时说，财政部长贝森特和贸易代表格里尔负责制定对华出口管制政策，商务部则负责执行。
+
+被暂停的规定原本将出口限制自动扩大至由黑名单企业持股至少50%的关联公司。卢特尼克说，北京威胁停止供应稀土，促使贸易团队在谈判中作出让步。他也说，贸易团队曾考虑将100多家企业列入黑名单，但最终选择与北京协商，以维持关系稳定。
+
+贝森特此前指商务部拖延将涉嫌向中国转运人工智能（AI）晶片的新加坡企业超速国际列入黑名单；卢特尼克反驳称，贝森特的说法有误，并强调有关决定涉及多个部门。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a572d75cde0c95dd7ae21a98fe5b9abf68626394bfcce499cc333bd8f685e561?w=800&ssl=1&quality=75" alt="高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满"></div><p align="center"><em>高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/78634a0918a8b232f88d88952a7afa9ddd6b9c9d8b95d964568e5845743a89d9?w=800&ssl=1&quality=75" alt="习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步"></div><p align="center"><em>习特再会前中美晶片稀土摩擦不断 美贸易代表：不会因报复威胁让步</em></p>
+
+商务部早在2024年便开始调查超速国际，但直到今年11月23日才将其列入实体清单。卢特尼克辩称，英伟达在2025年已把超速国际列入内部拒售名单，两者效果相同。
+
+多名共和党议员随即反驳，指企业内部政策无法阻止其他供应商继续售货，也不能取代政府强制执行的出口限制。委员会主席斯科特表明，将传召贝森特和格里尔作证，并要求提供文件以核对证词。
+
+卢特尼克还透露，商务部早在2025年10月便预期，调查可能促成对超速国际相关人员的起诉，并已将案件移交司法部。
+
+不过，在他预告超速国际前高管黄乐很快将被起诉后，司法部长布兰奇表明，并不知悉近期会提出相关控罪，检方将在证据充分时采取行动。超速国际至今尚未被美国检方控以走私晶片罪，公司此前表示，一直遵守科技产品销售的相关法律。
+
+標籤：美国、英伟达、中国、稀土、科技
+
+
+---
+### 美共和党议员大举倒戈 推翻特朗普对爱泼斯坦法案否决
+
+*2026-12-18 07:09｜联合早报*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b8f6575f4440b3dd5f7df6223cca6a1edc2a580c70078267d8d0ac0a8d22591c?w=800&ssl=1&quality=75" alt="纽约时代广场2026年4月30日的一块电子广告牌展示特朗普（左）与爱泼斯坦（右）的照片，广告由政治倡议组织“林肯计划”付费投放。 （法新社）"></div><p align="center"><em>纽约时代广场2026年4月30日的一块电子广告牌展示特朗普（左）与爱泼斯坦（右）的照片，广告由政治倡议组织“林肯计划”付费投放。 （法新社）</em></p>
+
+美国国会以压倒性票数推翻总统特朗普对已故性犯罪者爱泼斯坦档案公开法案的否决，共和党议员大举倒戈，让特朗普遭遇第二任期以来罕见的党内挑战。特朗普回应称，没有什么需要隐瞒，也不意外国会的决定。
+
+综合彭博社和路透社报道，众议院星期四（12月17日）以415票对五票推翻否决，参议院随后以98票对通过相关决议。两院均跨过三分之二多数门槛，《爱泼斯坦档案透明法案II》因此成为法律。这是特朗普第二任期内，国会首次推翻总统否决。
+
+新法旨在加强国会去年通过、由特朗普签署的档案公开法，允许爱泼斯坦案受害者、州总检察长及国会议员起诉司法部，要求公开剩余文件，为要求公开档案提供更多法律途径。
+
+特朗普星期三深夜否决法案时称，法案会侵犯受害者隐私，并形容案件已是“旧闻”。他星期四向美国商业论坛发表讲话时则称，没有什么需要隐瞒。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a58f6722dfeb5335c0f1341eefd759fb55bbf9616aa2e1169db39e2c9a98b07b?w=800&ssl=1&quality=75" alt="美国众议院监督委员会2025年12月公布的照片显示，特朗普（左）与爱泼斯坦（中）同一名身份不明的女子交谈。（法新社）"></div><p align="center"><em>美国众议院监督委员会2025年12月公布的照片显示，特朗普（左）与爱泼斯坦（中）同一名身份不明的女子交谈。（法新社）</em></p>
+
+这次表决凸显共和党在档案公开问题上与特朗普的分歧。过去大部分时间，特朗普对党内议员拥有强大影响力，但众院这次仅有五名共和党人投票支持维持总统否决。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/74d8cf4ea6e88a1c880ccf23144877ede961d213bc4b965de6ea489cedccfd5f?w=800&ssl=1&quality=75" alt="特朗普否决爱泼斯坦案公开法案 美国会拟推翻"></div><p align="center"><em>特朗普否决爱泼斯坦案公开法案 美国会拟推翻</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F52b1e36daf5acf8df094121cb501e7931c094a6ea9b4bd027d913705a3d2f0f7&q=75" alt="特朗普称正审阅要求公开更多爱泼斯坦档案的法案"></div><p align="center"><em>特朗普称正审阅要求公开更多爱泼斯坦档案的法案</em></p>
+
+众议院议长约翰逊的立场尤其受关注，他表决前为特朗普辩护，批评法案不当，最终却投票支持推翻否决，并成为最后一名投票的议员。
+
+司法部此前已依据旧法公开约300万页文件，涉及爱泼斯坦与美国及海外政商、学术和娱乐界名人的往来。但受害者、家属及议员指，司法部仍扣留数百万页资料，部分已公开文件也被不当删节，可能是在保护与爱泼斯坦有关联的人。
+
+爱泼斯坦2019年因性贩运指控被捕，同年死于纽约狱中。特朗普与他的过往关系持续受到追问；特朗普称不知情，并表示早在爱泼斯坦2008年认罪前便已断绝来往。
+
+標籤：特朗普、国会、性侵
+
+
+---
 ### 消息：俄罗斯就乌克兰战场用核问题展开民调
 
 *2026-12-18 00:00｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa7b0c275e6599627caf54edd77827c03172adba538a59b54e16f026a550d60c1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="克里姆林宫发言人佩斯科夫星期四（12月17日）说，俄乌在年终节日期间实施的临时停火将涵盖黑海地区，前提是乌克兰不在该地区发动袭击，否则俄军将立即作出回应。9月20日，俄罗斯首都莫斯科一座炼油厂据俄方称遭乌克兰无人机袭击后起火，现场浓烟滚滚。 （路透社）"></div><p align="center"><em>克里姆林宫发言人佩斯科夫星期四（12月17日）说，俄乌在年终节日期间实施的临时停火将涵盖黑海地区，前提是乌克兰不在该地区发动袭击，否则俄军将立即作出回应。9月20日，俄罗斯首都莫斯科一座炼油厂据俄方称遭乌克兰无人机袭击后起火，现场浓烟滚滚。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a7b0c275e6599627caf54edd77827c03172adba538a59b54e16f026a550d60c1?w=800&ssl=1&quality=75" alt="克里姆林宫发言人佩斯科夫星期四（12月17日）说，俄乌在年终节日期间实施的临时停火将涵盖黑海地区，前提是乌克兰不在该地区发动袭击，否则俄军将立即作出回应。9月20日，俄罗斯首都莫斯科一座炼油厂据俄方称遭乌克兰无人机袭击后起火，现场浓烟滚滚。 （路透社）"></div><p align="center"><em>克里姆林宫发言人佩斯科夫星期四（12月17日）说，俄乌在年终节日期间实施的临时停火将涵盖黑海地区，前提是乌克兰不在该地区发动袭击，否则俄军将立即作出回应。9月20日，俄罗斯首都莫斯科一座炼油厂据俄方称遭乌克兰无人机袭击后起火，现场浓烟滚滚。 （路透社）</em></p>
 
 知情人士透露，俄罗斯政府已指示民调机构调查民众对在乌克兰战场使用核武器的态度，以便调整官方在核武问题上的对外表述。
 
@@ -718,7 +784,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 俄乌战事陷入僵局之际，外界越来越关注俄罗斯是否可能动用战术核武器来瓦解乌克兰的抵抗。俄罗斯发出的核威胁也被视为试图分化乌克兰的西方盟友，削弱它们对乌克兰的军事支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d7c71339307643e935d53ee84c043ebd6be14a289ec8253b6abecac78b222b4&q=75" alt="禁核武条约75缔约国：拥核国确保人类掌控核武防AI介入"></div><p align="center"><em>禁核武条约75缔约国：拥核国确保人类掌控核武防AI介入</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d7c71339307643e935d53ee84c043ebd6be14a289ec8253b6abecac78b222b4?w=800&ssl=1&quality=75" alt="禁核武条约75缔约国：拥核国确保人类掌控核武防AI介入"></div><p align="center"><em>禁核武条约75缔约国：拥核国确保人类掌控核武防AI介入</em></p>
 
 俄罗斯独立民调机构列瓦达中心主任沃尔科夫认为，如果当局确实进行这类民调，目的应是评估涉核言论的尺度，而非为核战争做准备。
 
@@ -738,7 +804,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-17 23:26｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f96482ec69a7bc3b093821fdeb92d4b8d1bd23e25f7da47909ea7185dc82f6f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="德国一名儿科医生在近10年间性侵70名儿童，被判处12年监禁及终身禁止行医。 （档案照片）"></div><p align="center"><em>德国一名儿科医生在近10年间性侵70名儿童，被判处12年监禁及终身禁止行医。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f96482ec69a7bc3b093821fdeb92d4b8d1bd23e25f7da47909ea7185dc82f6f?w=800&ssl=1&quality=75" alt="德国一名儿科医生在近10年间性侵70名儿童，被判处12年监禁及终身禁止行医。 （档案照片）"></div><p align="center"><em>德国一名儿科医生在近10年间性侵70名儿童，被判处12年监禁及终身禁止行医。 （档案照片）</em></p>
 
 德国一名儿科医生在近10年间性侵70名儿童，并拍摄受害者的照片及视频，被判处12年监禁及终身禁止行医。
 
@@ -750,9 +816,9 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 庭审揭露，受害者多数为男童，被告多次以进行医疗检查为幌子实施性侵，并拍摄不雅照片及视频。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b31aa77a85f64ebc1e29d3ef6588ca93ab796082b3f0ca8e61718142b70cb2d&q=75" alt="法国巴黎今年已有逾百名助教因涉性虐儿童被停职"></div><p align="center"><em>法国巴黎今年已有逾百名助教因涉性虐儿童被停职</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b31aa77a85f64ebc1e29d3ef6588ca93ab796082b3f0ca8e61718142b70cb2d?w=800&ssl=1&quality=75" alt="法国巴黎今年已有逾百名助教因涉性虐儿童被停职"></div><p align="center"><em>法国巴黎今年已有逾百名助教因涉性虐儿童被停职</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F63519833cad6a98bcb13757fbe1728f927b74df905005e2249567bba1c13a10b&q=75" alt="餐馆内性侵11岁外甥孙女 七旬舅公判监逾八年"></div><p align="center"><em>餐馆内性侵11岁外甥孙女 七旬舅公判监逾八年</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/63519833cad6a98bcb13757fbe1728f927b74df905005e2249567bba1c13a10b?w=800&ssl=1&quality=75" alt="餐馆内性侵11岁外甥孙女 七旬舅公判监逾八年"></div><p align="center"><em>餐馆内性侵11岁外甥孙女 七旬舅公判监逾八年</em></p>
 
 主审法官米勒指出，被告的行为没有任何医学上的正当理由。他的罪行严重破坏受害儿童对他人的信任，一些受害者甚至“不再相信医生”。
 
@@ -766,7 +832,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-17 23:06｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F162c8a5d990ed95fc7163c193266f1a6fbee973c2d10d3a35072a0f1bc2da6e1%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月12日，以色列前总理内坦亚胡的支持者响应他“拯救国家”的号召，在特拉维夫举行示威集会，抗议新总理艾森科特领导的政府。 （路透社）"></div><p align="center"><em>12月12日，以色列前总理内坦亚胡的支持者响应他“拯救国家”的号召，在特拉维夫举行示威集会，抗议新总理艾森科特领导的政府。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/162c8a5d990ed95fc7163c193266f1a6fbee973c2d10d3a35072a0f1bc2da6e1?w=800&ssl=1&quality=75" alt="12月12日，以色列前总理内坦亚胡的支持者响应他“拯救国家”的号召，在特拉维夫举行示威集会，抗议新总理艾森科特领导的政府。 （路透社）"></div><p align="center"><em>12月12日，以色列前总理内坦亚胡的支持者响应他“拯救国家”的号召，在特拉维夫举行示威集会，抗议新总理艾森科特领导的政府。 （路透社）</em></p>
 
 以色列前总理内坦亚胡的右翼支持者针对阿拉伯裔公民的暴力行为愈演愈烈。内坦亚胡星期四呼吁支持者立即停止暴力行为，但同时号召民众继续举行反政府示威，推翻新总理艾森科特领导的政府。
 
@@ -778,7 +844,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 内坦亚胡此前以艾森科特政府缺乏“犹太人多数支持”为由，质疑新政府的合法性。他星期四（12月17日）发声明谴责暴力行为，称这些行为严重且不可接受，损害了推翻新政府的“正当斗争”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c094ee29142a7b234b860857e6925e176addee9a3ee299df95dd6fbb1d76e27&q=75" alt="特拉维夫反新政府示威爆冲突 内坦亚胡：才刚开始"></div><p align="center"><em>特拉维夫反新政府示威爆冲突 内坦亚胡：才刚开始</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8c094ee29142a7b234b860857e6925e176addee9a3ee299df95dd6fbb1d76e27?w=800&ssl=1&quality=75" alt="特拉维夫反新政府示威爆冲突 内坦亚胡：才刚开始"></div><p align="center"><em>特拉维夫反新政府示威爆冲突 内坦亚胡：才刚开始</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fea0b50b17f250a76bafb16ab2f71bcb9f85ea2c6c986bdbca04fbda8947d7019&q=75" alt="陈广猛：艾森科特新政府能使中东进入缓和期？"></div><p align="center"><em>陈广猛：艾森科特新政府能使中东进入缓和期？</em></p>
 
@@ -798,7 +864,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-17 23:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb838f1132225979aba4d56867d7d729b48d7819a3f9dbd81192a1413c7014f52%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国商务部长卢特尼克（右一）周四（12月17日）在参议院银行委员会的听证会上，面对两党参议员们的尖锐质询时态度强硬，为自己和商务部的作为辩解。 （彭博社）"></div><p align="center"><em>美国商务部长卢特尼克（右一）周四（12月17日）在参议院银行委员会的听证会上，面对两党参议员们的尖锐质询时态度强硬，为自己和商务部的作为辩解。 （彭博社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b838f1132225979aba4d56867d7d729b48d7819a3f9dbd81192a1413c7014f52?w=800&ssl=1&quality=75" alt="美国商务部长卢特尼克（右一）周四（12月17日）在参议院银行委员会的听证会上，面对两党参议员们的尖锐质询时态度强硬，为自己和商务部的作为辩解。 （彭博社）"></div><p align="center"><em>美国商务部长卢特尼克（右一）周四（12月17日）在参议院银行委员会的听证会上，面对两党参议员们的尖锐质询时态度强硬，为自己和商务部的作为辩解。 （彭博社）</em></p>
 
 （华盛顿综合电）美国商务部长卢特尼克预计，与英伟达首席执行官黄仁勋有婚外情的超速国际（Megaspeed）前高管黄乐很快就会被起诉。
 
@@ -810,9 +876,9 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 65岁的卢特尼克领导的商务部负责监管出口与执行条规。黄仁勋事件引发震荡后，卢特尼克被指不仅对违规行为视而不见，甚至干预和阻挠相关调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb231e94dc9059301c6bf2280e067d65b3c68e2bf71243191ea1d596a04a3fad4&q=75" alt="黄仁勋认更多外籍婚外情 美审视国安风险"></div><p align="center"><em>黄仁勋认更多外籍婚外情 美审视国安风险</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b231e94dc9059301c6bf2280e067d65b3c68e2bf71243191ea1d596a04a3fad4?w=800&ssl=1&quality=75" alt="黄仁勋认更多外籍婚外情 美审视国安风险"></div><p align="center"><em>黄仁勋认更多外籍婚外情 美审视国安风险</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffee90edb9800b53cb29fb1c4c1cc6fd9a1bc99918c13e62262479ca88398af55&q=75" alt="国际特稿：迎回黄仁勋 英伟达是定风波抑或入风眼？"></div><p align="center"><em>国际特稿：迎回黄仁勋 英伟达是定风波抑或入风眼？</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fee90edb9800b53cb29fb1c4c1cc6fd9a1bc99918c13e62262479ca88398af55?w=800&ssl=1&quality=75" alt="国际特稿：迎回黄仁勋 英伟达是定风波抑或入风眼？"></div><p align="center"><em>国际特稿：迎回黄仁勋 英伟达是定风波抑或入风眼？</em></p>
 
 在对中国出售先进人工智能（AI）晶片问题上，美国鹰派主张设置更多障碍，理由是担心北京会利用这些晶片来大幅增强军事力量，并削弱美国在这一关键产业的主导地位。
 
@@ -846,7 +912,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 据当地媒体报道，受灾地区地形崎岖，部分为沼泽地带。当地一处水流通道发生异常，水流裹挟泥土和岩石涌向周边居民区。灾害发生的具体原因仍待进一步分析。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2f6e8e7d76c4533f6a9273dc68647af470fa88f6ff8ea0479a093769522eab4&q=75" alt="秘鲁暴雨引发土崩 至少15人死亡"></div><p align="center"><em>秘鲁暴雨引发土崩 至少15人死亡</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2f6e8e7d76c4533f6a9273dc68647af470fa88f6ff8ea0479a093769522eab4?w=800&ssl=1&quality=75" alt="秘鲁暴雨引发土崩 至少15人死亡"></div><p align="center"><em>秘鲁暴雨引发土崩 至少15人死亡</em></p>
 
 陆上自卫官私训身亡隐瞒逾两月 防长小泉遭国会炮轰去留成焦点
 
@@ -858,7 +924,7 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 *2026-12-17 22:41｜符祝慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2fd1d9b878ccb3722f7846bc4d75d67446b60b083b0b72cb2085a71531b2493a%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="日本防长小泉进次郎11月18日在日本横须贺的海上自卫队基地视察名取号护卫舰后下船时，自卫队队员向他敬礼。日本陆上自卫队军官私下训练后身亡，事件两个多月后才曝光，反对党国会议员怀疑军方“串供”，对小泉展开问责。 （路透社）"></div><p align="center"><em>日本防长小泉进次郎11月18日在日本横须贺的海上自卫队基地视察名取号护卫舰后下船时，自卫队队员向他敬礼。日本陆上自卫队军官私下训练后身亡，事件两个多月后才曝光，反对党国会议员怀疑军方“串供”，对小泉展开问责。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2fd1d9b878ccb3722f7846bc4d75d67446b60b083b0b72cb2085a71531b2493a?w=800&ssl=1&quality=75" alt="日本防长小泉进次郎11月18日在日本横须贺的海上自卫队基地视察名取号护卫舰后下船时，自卫队队员向他敬礼。日本陆上自卫队军官私下训练后身亡，事件两个多月后才曝光，反对党国会议员怀疑军方“串供”，对小泉展开问责。 （路透社）"></div><p align="center"><em>日本防长小泉进次郎11月18日在日本横须贺的海上自卫队基地视察名取号护卫舰后下船时，自卫队队员向他敬礼。日本陆上自卫队军官私下训练后身亡，事件两个多月后才曝光，反对党国会议员怀疑军方“串供”，对小泉展开问责。 （路透社）</em></p>
 
 日本一名陆上自卫队军官今年9月参加“非正规训练”后身亡。国防部长小泉进次郎先后三次接获报告，却迟至两个多月后媒体曝光才坦承知情。反对党议员星期四在国会委员会会议上严厉质询小泉，质疑防卫当局企图掩盖真相。
 
@@ -870,9 +936,9 @@ TVBS在选后第一周（11月30日到12月4日）进行的民调显示，受访
 
 事件于12月初曝光后，小泉直至11日仍未透露详情，随后才披露在“队员死亡次日收到报告”。他星期四进一步承认共三次接报，另两次在9月27日和10月19日，并得知所有参与者都是调查对象，包括死者在内共有六名现役自卫官。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F62521c57c62e008c3cfb86a184c38a7abac5abe5271023f762d8bd6e988eb4db&q=75" alt="日本向小学生分发防卫册子引争议 多地校方拒配合"></div><p align="center"><em>日本向小学生分发防卫册子引争议 多地校方拒配合</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/62521c57c62e008c3cfb86a184c38a7abac5abe5271023f762d8bd6e988eb4db?w=800&ssl=1&quality=75" alt="日本向小学生分发防卫册子引争议 多地校方拒配合"></div><p align="center"><em>日本向小学生分发防卫册子引争议 多地校方拒配合</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9b3ef2c1f21714a260448f59212db465b63419488edccd9af9b7bb22d656725&q=75" alt="高市赴美前夕军费增至66万亿日元 为访美送大礼"></div><p align="center"><em>高市赴美前夕军费增至66万亿日元 为访美送大礼</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d9b3ef2c1f21714a260448f59212db465b63419488edccd9af9b7bb22d656725?w=800&ssl=1&quality=75" alt="高市赴美前夕军费增至66万亿日元 为访美送大礼"></div><p align="center"><em>高市赴美前夕军费增至66万亿日元 为访美送大礼</em></p>
 
 由于事件延宕两个多月才曝光，反对党质疑军方“串供”，对小泉展开问责。
 
@@ -955,86 +1021,6 @@ TikTok发言人指责欧盟委员会出于政治考量，而非客观证据作�
 韩国国家安保室长魏圣洛在随访记者会上说，此次会晤将展现韩美元首的深厚互信，以及深化韩美同盟的坚定意愿。双方将探讨如何进一步巩固互惠的同盟关系，扩大在经贸和安全等领域的合作，让两国民众切实受惠。
 
 標籤：李在明、支持率、韩国
-
-
----
-### 特朗普：愿为AI设安全护栏 前提是习近平也这么做
-
-*2026-12-17 21:24｜李秈霓*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F580e9a6c431b19cc4ef89b69d51725e6297b9a41f88206ddeb71a1bda727ab54%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="迈阿密二十国集团（G20）领导人峰会期间，美国总统特朗普（右）无时无刻不把中国国家主席习近平（左）安排在身边，两人逗趣互动成了全场焦点。星期一（12月14日）首日会议前拍摄“全家福”大合照，特朗普让习近平紧挨着他右边谈笑风生。星期二峰会结束后，特朗普当晚再为习近平设私人晚宴，三小时饭局中谈及先进AI晶片、黄仁勋、伊朗、台湾问题、中美贸易，但对贸易休战是否延期未透露具体结论。 （法新社）"></div><p align="center"><em>迈阿密二十国集团（G20）领导人峰会期间，美国总统特朗普（右）无时无刻不把中国国家主席习近平（左）安排在身边，两人逗趣互动成了全场焦点。星期一（12月14日）首日会议前拍摄“全家福”大合照，特朗普让习近平紧挨着他右边谈笑风生。星期二峰会结束后，特朗普当晚再为习近平设私人晚宴，三小时饭局中谈及先进AI晶片、黄仁勋、伊朗、台湾问题、中美贸易，但对贸易休战是否延期未透露具体结论。 （法新社）</em></p>
-
-（西棕榈滩综合电）美国总统特朗普说，如果中国国家主席习近平也同意对人工智能（AI）模型设立安全护栏，他愿意一起这么做。至于中美是否朝延长贸易休战协议更进一步，特朗普未作任何说明。
-
-星期二（12月15日）二十国集团（G20）峰会落幕后，特朗普于晚间在佛罗里达州多拉尔庄园与习近平共进晚餐。他过后接受路透社访问时透露，自己对推出AI安全护栏持开放态度，但前提是习近平也愿意这么做。
-
-他说：“我的感觉是，如果他愿意这么做，我也会这么做，我们甚至可能一起这么做，而这应该是很多人所乐见的。”
-
-中美正竞相开发更先进的AI系统，争夺技术霸权。此次G20峰会上，中国和欧洲领导人力推更广泛合作以规范AI技术，特朗普则反对国际社会监管AI。特朗普和国会共和党人认为，监管将限制AI技术的发展，使美国企业在与中国对手的竞争中处于劣势。
-
-特朗普说，他和习近平在三小时的晚宴中主要谈论了先进AI晶片与伊朗问题。针对晶片合作，他表示愿向中国出售“非尖端晶片”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdf94885d264ec8c90d9939738c5fddb93735cf6682bd1ffe08f6554452a59ed3&q=75" alt="亚马逊微软将签署白宫超级智能协议 承诺加强AI安全监管"></div><p align="center"><em>亚马逊微软将签署白宫超级智能协议 承诺加强AI安全监管</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff43ce9e6cf6281726df50ddfbc3c19f585d385ca1b2537f1cde6fdfb40c915c&q=75" alt="“习特四会”谈晶片合作释放务实信号 台湾与地区安全成焦点"></div><p align="center"><em>“习特四会”谈晶片合作释放务实信号 台湾与地区安全成焦点</em></p>
-
-特朗普透露，他和习近平也谈到了晶片巨头英伟达首席执行官黄仁勋婚外情引发的风波，并称习近平很尊重黄仁勋。
-
-黄仁勋此前因与新加坡云计算公司超速国际（Megaspeed）前高管黄乐的婚外情短暂辞职，美方官员指黄乐与中国情报机构有联系，但中方否认。
-
-两人也对中美贸易问题进行讨论，但特朗普没透露任何细节。中美贸易休战协议明年1月10日到期，目前尚不清楚两国针对延长协议的磋商是否取得了进展。
-
-伊朗战事方面，特朗普说，习近平希望这场战争早日结束，也不希望伊朗获得核武器。
-
-至于台湾问题，特朗普说两人并未深入讨论。中方发布的通稿则说，特朗普表明“美方对台政策不变，不支持台湾地区领导人的想法和举动”。
-
-彭博社引述匿名美国官员报道，美国对半导体出口与台湾地位的政策立场都没有改变。
-
-美国财长贝森特星期三强调，美国不会向中国出售比英伟达H200更先进的AI晶片。但他也指出，随着英伟达和超微半导体（AMD）推出新一代处理器，这一限制门槛料会随之提高。
-
-美国国内要求防范AI风险的呼声日益高涨。即将在明年1月出任众议院议长的民主党籍的杰弗里斯，星期三公布一项《AI权利法案》，为新一届国会的AI政策方向提供指引，确保这项快速发展的技术始终处于人类控制之中。
-
-这份文件提出美国民众在AI时代应享有的10项权利，以保障美国人民的安全、隐私、公民权利和经济福祉。其中要求AI模型必须“透明、可问责且值得信赖”，并能在必要时关闭，以维护民众不受AI威胁的权利。
-
-文件也提出，数据中心运营商须优先聘用工会成员、对词元（token）征税并把税款用来造福美国民众、设计AI系统时必须把隐私和消费者权利置于首位等。
-
-民主党在上个月的中期选举中夺回了国会两院控制权。候任参议院情报委员会民主党主席沃纳星期三也宣布，委员会将展开为期60天的“AI冲刺”计划，为AI制定安全护栏。不过，民主党掌控的国会通过的任何法案，仍有可能遭到特朗普否决。
-
-標籤：人工智能、美国、特朗普、习近平、中国
-
-
----
-### 英国推出十年发展计划 扩大公共住房投资降低生活费
-
-*2026-12-17 21:08｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2bc2950d50dbfeab22782cc071b32e79d758887d44487b513aee543e26d8efae%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="英国首相伯纳姆星期四（12月17日）公布旨在重塑英国的十年发展蓝图，承诺加强政府对基本公共服务的管控，包括将经营不善的水务公司收归国有、扩大公共住房投资，以及以人工智能（AI）推动经济和公共服务转型。 （法新社）"></div><p align="center"><em>英国首相伯纳姆星期四（12月17日）公布旨在重塑英国的十年发展蓝图，承诺加强政府对基本公共服务的管控，包括将经营不善的水务公司收归国有、扩大公共住房投资，以及以人工智能（AI）推动经济和公共服务转型。 （法新社）</em></p>
-
-英国首相伯纳姆公布旨在重塑英国的十年发展蓝图，承诺加强政府对基本公共服务的管控，包括将经营不善的水务公司收归国有、扩大公共住房投资，以及以人工智能（AI）推动经济和公共服务转型。
-
-法新社报道，伯纳姆星期四（12月17日）在伦敦东部发表演讲，公布长达200页的“英国的希望”（Hope for Britain）发展计划。他誓言对国家进行全面改革，重拾英国2012年主办奥运会时的乐观情绪。
-
-今年7月上任的伯纳姆致力于扭转英国过去40年的新自由主义政策。他指出，英国许多地区过去数十年经历去工业化，却没有新产业填补空缺，私有化所创造的财富也未能惠及各地社区。
-
-在水务改革方面，伯纳姆形容水务行业全面私有化是“一场失败的意识形态实验”。政府明年将推出新法，允许政府接管经营状况严重且持续不佳的水务公司。
-
-住房方面，政府将进一步扩大地方当局收购不符合居住标准的私人出租房屋的权限，并取消下一轮碳捕集与封存项目，将腾出的200亿英镑（约332亿新元）资金投入社会住房建设，使相关投资总额增至600亿英镑。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fde94acc7d1299ab8b7839673d432cb3a20382337d0f00a0305bcab638096924c&q=75" alt="伯纳姆任工党党魁后首次大会演讲 誓带英国走上新道路"></div><p align="center"><em>伯纳姆任工党党魁后首次大会演讲 誓带英国走上新道路</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3f6dddeb7ed6f27e3cab49a0a7d5704c63b558ddb0a3ea00399e0ca699667ae8&q=75" alt="英国政府启动降低生活费计划 削减能源账单"></div><p align="center"><em>英国政府启动降低生活费计划 削减能源账单</em></p>
-
-伯纳姆说：“我们确实需要加强对基本公共服务的公共管控，使这些服务更有效运作、价格更为亲民，并对付费使用服务的公众更加负责。”
-
-人工智能也是这项十年发展蓝图的核心。首相办公室指出，政府将利用人工智能减轻医生、教师及警员的工作负担，让他们有更多时间直接为民众服务。
-
-伯纳姆此前说，人工智能将成为英国未来十年经济及公共服务的基础，必须以值得信赖的原则为依归。
-
-56岁的伯纳姆上任后，凭借聚焦降低生活成本及促进经济增长，带动工党民调支持率攀升。不过，高昂的借贷成本、居高不下的通货膨胀，以及美伊战争导致能源价格飙升，都严重制约政府缓解民生压力的能力。
-
-诺丁汉大学研究工党的专家菲尔丁指出，此次公布发展蓝图，是伯纳姆在现有政治势头减弱之前，进一步巩固施政成果的机会。
-
-標籤：英国、首相、人工智能、公共服务、工党、生活费
 
 
 ---
@@ -3046,11 +3032,91 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 
 ---
+### 特朗普：愿为AI设安全护栏 前提是习近平也这么做
+
+*2026-12-17 21:24｜李秈霓*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F580e9a6c431b19cc4ef89b69d51725e6297b9a41f88206ddeb71a1bda727ab54%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="迈阿密二十国集团（G20）领导人峰会期间，美国总统特朗普（右）无时无刻不把中国国家主席习近平（左）安排在身边，两人逗趣互动成了全场焦点。星期一（12月14日）首日会议前拍摄“全家福”大合照，特朗普让习近平紧挨着他右边谈笑风生。星期二峰会结束后，特朗普当晚再为习近平设私人晚宴，三小时饭局中谈及先进AI晶片、黄仁勋、伊朗、台湾问题、中美贸易，但对贸易休战是否延期未透露具体结论。 （法新社）"></div><p align="center"><em>迈阿密二十国集团（G20）领导人峰会期间，美国总统特朗普（右）无时无刻不把中国国家主席习近平（左）安排在身边，两人逗趣互动成了全场焦点。星期一（12月14日）首日会议前拍摄“全家福”大合照，特朗普让习近平紧挨着他右边谈笑风生。星期二峰会结束后，特朗普当晚再为习近平设私人晚宴，三小时饭局中谈及先进AI晶片、黄仁勋、伊朗、台湾问题、中美贸易，但对贸易休战是否延期未透露具体结论。 （法新社）</em></p>
+
+（西棕榈滩综合电）美国总统特朗普说，如果中国国家主席习近平也同意对人工智能（AI）模型设立安全护栏，他愿意一起这么做。至于中美是否朝延长贸易休战协议更进一步，特朗普未作任何说明。
+
+星期二（12月15日）二十国集团（G20）峰会落幕后，特朗普于晚间在佛罗里达州多拉尔庄园与习近平共进晚餐。他过后接受路透社访问时透露，自己对推出AI安全护栏持开放态度，但前提是习近平也愿意这么做。
+
+他说：“我的感觉是，如果他愿意这么做，我也会这么做，我们甚至可能一起这么做，而这应该是很多人所乐见的。”
+
+中美正竞相开发更先进的AI系统，争夺技术霸权。此次G20峰会上，中国和欧洲领导人力推更广泛合作以规范AI技术，特朗普则反对国际社会监管AI。特朗普和国会共和党人认为，监管将限制AI技术的发展，使美国企业在与中国对手的竞争中处于劣势。
+
+特朗普说，他和习近平在三小时的晚宴中主要谈论了先进AI晶片与伊朗问题。针对晶片合作，他表示愿向中国出售“非尖端晶片”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdf94885d264ec8c90d9939738c5fddb93735cf6682bd1ffe08f6554452a59ed3&q=75" alt="亚马逊微软将签署白宫超级智能协议 承诺加强AI安全监管"></div><p align="center"><em>亚马逊微软将签署白宫超级智能协议 承诺加强AI安全监管</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff43ce9e6cf6281726df50ddfbc3c19f585d385ca1b2537f1cde6fdfb40c915c&q=75" alt="“习特四会”谈晶片合作释放务实信号 台湾与地区安全成焦点"></div><p align="center"><em>“习特四会”谈晶片合作释放务实信号 台湾与地区安全成焦点</em></p>
+
+特朗普透露，他和习近平也谈到了晶片巨头英伟达首席执行官黄仁勋婚外情引发的风波，并称习近平很尊重黄仁勋。
+
+黄仁勋此前因与新加坡云计算公司超速国际（Megaspeed）前高管黄乐的婚外情短暂辞职，美方官员指黄乐与中国情报机构有联系，但中方否认。
+
+两人也对中美贸易问题进行讨论，但特朗普没透露任何细节。中美贸易休战协议明年1月10日到期，目前尚不清楚两国针对延长协议的磋商是否取得了进展。
+
+伊朗战事方面，特朗普说，习近平希望这场战争早日结束，也不希望伊朗获得核武器。
+
+至于台湾问题，特朗普说两人并未深入讨论。中方发布的通稿则说，特朗普表明“美方对台政策不变，不支持台湾地区领导人的想法和举动”。
+
+彭博社引述匿名美国官员报道，美国对半导体出口与台湾地位的政策立场都没有改变。
+
+美国财长贝森特星期三强调，美国不会向中国出售比英伟达H200更先进的AI晶片。但他也指出，随着英伟达和超微半导体（AMD）推出新一代处理器，这一限制门槛料会随之提高。
+
+美国国内要求防范AI风险的呼声日益高涨。即将在明年1月出任众议院议长的民主党籍的杰弗里斯，星期三公布一项《AI权利法案》，为新一届国会的AI政策方向提供指引，确保这项快速发展的技术始终处于人类控制之中。
+
+这份文件提出美国民众在AI时代应享有的10项权利，以保障美国人民的安全、隐私、公民权利和经济福祉。其中要求AI模型必须“透明、可问责且值得信赖”，并能在必要时关闭，以维护民众不受AI威胁的权利。
+
+文件也提出，数据中心运营商须优先聘用工会成员、对词元（token）征税并把税款用来造福美国民众、设计AI系统时必须把隐私和消费者权利置于首位等。
+
+民主党在上个月的中期选举中夺回了国会两院控制权。候任参议院情报委员会民主党主席沃纳星期三也宣布，委员会将展开为期60天的“AI冲刺”计划，为AI制定安全护栏。不过，民主党掌控的国会通过的任何法案，仍有可能遭到特朗普否决。
+
+標籤：人工智能、美国、特朗普、习近平、中国
+
+
+---
+### 英国推出十年发展计划 扩大公共住房投资降低生活费
+
+*2026-12-17 21:08｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2bc2950d50dbfeab22782cc071b32e79d758887d44487b513aee543e26d8efae%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="英国首相伯纳姆星期四（12月17日）公布旨在重塑英国的十年发展蓝图，承诺加强政府对基本公共服务的管控，包括将经营不善的水务公司收归国有、扩大公共住房投资，以及以人工智能（AI）推动经济和公共服务转型。 （法新社）"></div><p align="center"><em>英国首相伯纳姆星期四（12月17日）公布旨在重塑英国的十年发展蓝图，承诺加强政府对基本公共服务的管控，包括将经营不善的水务公司收归国有、扩大公共住房投资，以及以人工智能（AI）推动经济和公共服务转型。 （法新社）</em></p>
+
+英国首相伯纳姆公布旨在重塑英国的十年发展蓝图，承诺加强政府对基本公共服务的管控，包括将经营不善的水务公司收归国有、扩大公共住房投资，以及以人工智能（AI）推动经济和公共服务转型。
+
+法新社报道，伯纳姆星期四（12月17日）在伦敦东部发表演讲，公布长达200页的“英国的希望”（Hope for Britain）发展计划。他誓言对国家进行全面改革，重拾英国2012年主办奥运会时的乐观情绪。
+
+今年7月上任的伯纳姆致力于扭转英国过去40年的新自由主义政策。他指出，英国许多地区过去数十年经历去工业化，却没有新产业填补空缺，私有化所创造的财富也未能惠及各地社区。
+
+在水务改革方面，伯纳姆形容水务行业全面私有化是“一场失败的意识形态实验”。政府明年将推出新法，允许政府接管经营状况严重且持续不佳的水务公司。
+
+住房方面，政府将进一步扩大地方当局收购不符合居住标准的私人出租房屋的权限，并取消下一轮碳捕集与封存项目，将腾出的200亿英镑（约332亿新元）资金投入社会住房建设，使相关投资总额增至600亿英镑。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fde94acc7d1299ab8b7839673d432cb3a20382337d0f00a0305bcab638096924c&q=75" alt="伯纳姆任工党党魁后首次大会演讲 誓带英国走上新道路"></div><p align="center"><em>伯纳姆任工党党魁后首次大会演讲 誓带英国走上新道路</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3f6dddeb7ed6f27e3cab49a0a7d5704c63b558ddb0a3ea00399e0ca699667ae8&q=75" alt="英国政府启动降低生活费计划 削减能源账单"></div><p align="center"><em>英国政府启动降低生活费计划 削减能源账单</em></p>
+
+伯纳姆说：“我们确实需要加强对基本公共服务的公共管控，使这些服务更有效运作、价格更为亲民，并对付费使用服务的公众更加负责。”
+
+人工智能也是这项十年发展蓝图的核心。首相办公室指出，政府将利用人工智能减轻医生、教师及警员的工作负担，让他们有更多时间直接为民众服务。
+
+伯纳姆此前说，人工智能将成为英国未来十年经济及公共服务的基础，必须以值得信赖的原则为依归。
+
+56岁的伯纳姆上任后，凭借聚焦降低生活成本及促进经济增长，带动工党民调支持率攀升。不过，高昂的借贷成本、居高不下的通货膨胀，以及美伊战争导致能源价格飙升，都严重制约政府缓解民生压力的能力。
+
+诺丁汉大学研究工党的专家菲尔丁指出，此次公布发展蓝图，是伯纳姆在现有政治势头减弱之前，进一步巩固施政成果的机会。
+
+標籤：英国、首相、人工智能、公共服务、工党、生活费
+
+
+---
 ### 数码出入境系统频故障 航空业者预警圣诞通关恐大排长龙
 
 *2026-12-17 20:52｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F359bc520554c0f1f2a82a19134cc586f25b65903b26270c01cfb6eb6cc14d706%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="欧洲许多大型机场的旅客排队通关时间经常超过60至90分钟，部分机场甚至超过三小时，等候时间长得“令人无法接受”。 （路透社）"></div><p align="center"><em>欧洲许多大型机场的旅客排队通关时间经常超过60至90分钟，部分机场甚至超过三小时，等候时间长得“令人无法接受”。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/359bc520554c0f1f2a82a19134cc586f25b65903b26270c01cfb6eb6cc14d706?w=800&ssl=1&quality=75" alt="欧洲许多大型机场的旅客排队通关时间经常超过60至90分钟，部分机场甚至超过三小时，等候时间长得“令人无法接受”。 （路透社）"></div><p align="center"><em>欧洲许多大型机场的旅客排队通关时间经常超过60至90分钟，部分机场甚至超过三小时，等候时间长得“令人无法接受”。 （路透社）</em></p>
 
 （格但斯克路透电）欧洲航空业者警告，欧盟新的数码出入境系统频出故障，加上边检人手不足，欧洲机场通关延误的情况恐在圣诞假期进一步恶化，引发严重通关延误和导致旅客误机。
 
@@ -3062,9 +3128,9 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 四个组织引述世界旅行与旅游理事会的研究指出，若通关延误情况持续，欧洲可能流失多达4100万人次的国际旅客，旅游收入损失可达454亿美元（约590亿新元）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd38f29155b7918a4ddadf142a2318c602b67d7efe85e757bddc21917cc85e529&q=75" alt="亚洲火车假期怎么玩？短途长线各有玩法"></div><p align="center"><em>亚洲火车假期怎么玩？短途长线各有玩法</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d38f29155b7918a4ddadf142a2318c602b67d7efe85e757bddc21917cc85e529?w=800&ssl=1&quality=75" alt="亚洲火车假期怎么玩？短途长线各有玩法"></div><p align="center"><em>亚洲火车假期怎么玩？短途长线各有玩法</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90136339dd6d4399ffd48dfdbb0f29d09105f4b8e41522f3b9e34ab3f7eb634d&q=75" alt="欧盟分阶段启用数码出入境系统 明年4月正式全面运行"></div><p align="center"><em>欧盟分阶段启用数码出入境系统 明年4月正式全面运行</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/90136339dd6d4399ffd48dfdbb0f29d09105f4b8e41522f3b9e34ab3f7eb634d?w=800&ssl=1&quality=75" alt="欧盟分阶段启用数码出入境系统 明年4月正式全面运行"></div><p align="center"><em>欧盟分阶段启用数码出入境系统 明年4月正式全面运行</em></p>
 
 它们也警告，若不紧急采取结构性补救措施，明年夏季旅游旺季到来时，欧洲各地机场的运作将受到严重干扰。
 
@@ -3084,7 +3150,7 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 财务陷困境 洛杉矶地标“最后一家书店”恐明年1月结业
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1f16594a8ec4483e7d407bb153f06fd256eb65ae37dadaeb03df597e149657f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1f16594a8ec4483e7d407bb153f06fd256eb65ae37dadaeb03df597e149657f?w=800&ssl=1&quality=75"></div>
 
 美国洛杉矶市中心的地标“最后一家书店”（The Last Bookstore）陷入财务困境，最快可能在明年1月关门。
 
@@ -3094,11 +3160,11 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 租约到期不获续租 草根书室2027年8月底停业
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F896b1d66b8d9a1b24d412dfb9c40beab3405be61e54ad72959fb16dcd8e57a11&q=75" alt="租约到期不获续租 草根书室2027年8月底停业"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/896b1d66b8d9a1b24d412dfb9c40beab3405be61e54ad72959fb16dcd8e57a11?w=800&ssl=1&quality=75" alt="租约到期不获续租 草根书室2027年8月底停业"></div>
 
 香港“留下书舍”最后一天营业 民众不舍纷纷入店购书
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F094c8a3fa9058453b2b7053b9f2a4b5bc73bf1ebbf32aa17e669dc04dc883f33&q=75" alt="香港“留下书舍”最后一天营业 民众不舍纷纷入店购书"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/094c8a3fa9058453b2b7053b9f2a4b5bc73bf1ebbf32aa17e669dc04dc883f33?w=800&ssl=1&quality=75" alt="香港“留下书舍”最后一天营业 民众不舍纷纷入店购书"></div>
 
 数码出入境系统频故障 航空业者预警圣诞通关恐大排长龙
 
@@ -3110,7 +3176,7 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 *2026-12-17 20:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff850ff603fe68e9f91735c397f63b0de597871007069dde1fb774637b9b8187f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="意大利通过新法，禁止13岁以下儿童使用社交媒体，成为又一个为保护未成年人心理健康而限制儿童使用社媒的国家。 （路透社）"></div><p align="center"><em>意大利通过新法，禁止13岁以下儿童使用社交媒体，成为又一个为保护未成年人心理健康而限制儿童使用社媒的国家。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f850ff603fe68e9f91735c397f63b0de597871007069dde1fb774637b9b8187f?w=800&ssl=1&quality=75" alt="意大利通过新法，禁止13岁以下儿童使用社交媒体，成为又一个为保护未成年人心理健康而限制儿童使用社媒的国家。 （路透社）"></div><p align="center"><em>意大利通过新法，禁止13岁以下儿童使用社交媒体，成为又一个为保护未成年人心理健康而限制儿童使用社媒的国家。 （路透社）</em></p>
 
 意大利通过新法，禁止13岁以下儿童使用社交媒体，成为又一个为保护未成年人心理健康而限制儿童使用社媒的国家。
 
@@ -3122,9 +3188,9 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 意大利执政党意大利兄弟党资深成员兰佩利形容，新法是一个重要里程碑，将帮助数十万面对子女沉迷社媒而束手无策的家长。意大利家长协会也肯定新法，但批评落实措施的速度过于缓慢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F337987a1faf9b91a07ad44eb7f203231c83381382ed189a1178488c7d74606b5&q=75" alt="澳洲社媒禁令实施一年 仍有逾四成儿童持有社媒账号"></div><p align="center"><em>澳洲社媒禁令实施一年 仍有逾四成儿童持有社媒账号</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/337987a1faf9b91a07ad44eb7f203231c83381382ed189a1178488c7d74606b5?w=800&ssl=1&quality=75" alt="澳洲社媒禁令实施一年 仍有逾四成儿童持有社媒账号"></div><p align="center"><em>澳洲社媒禁令实施一年 仍有逾四成儿童持有社媒账号</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1ffe525a35ecf77e8714f2be57580b29d65fe3555c5d688b76c6e8b7022f6ee3&q=75" alt="英国明年5月实施社媒禁令 16岁以下儿童不得使用"></div><p align="center"><em>英国明年5月实施社媒禁令 16岁以下儿童不得使用</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1ffe525a35ecf77e8714f2be57580b29d65fe3555c5d688b76c6e8b7022f6ee3?w=800&ssl=1&quality=75" alt="英国明年5月实施社媒禁令 16岁以下儿童不得使用"></div><p align="center"><em>英国明年5月实施社媒禁令 16岁以下儿童不得使用</em></p>
 
 反对党议员则批评政府搁置一项已获得跨党派支持及欧盟认可、内容更全面的法案。中间派行动党议员帕斯托雷拉指出，新法可能遭欧洲委员会阻挠，也未充分考虑未成年人日益依赖人工智能（AI）聊天机器人的现象。
 
@@ -3140,7 +3206,7 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 *2026-12-17 20:13｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F526cbfe88d1a049afb8c856dc82f7b597e172bb6cf654598215328a2d59f31dc%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月16日，欧盟委员会主席冯德莱恩（左起）、印度总理莫迪和欧洲理事会主席科斯塔在布鲁塞尔举行的欧印领导人会晤上握手合影。 （彭博社）"></div><p align="center"><em>12月16日，欧盟委员会主席冯德莱恩（左起）、印度总理莫迪和欧洲理事会主席科斯塔在布鲁塞尔举行的欧印领导人会晤上握手合影。 （彭博社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/526cbfe88d1a049afb8c856dc82f7b597e172bb6cf654598215328a2d59f31dc?w=800&ssl=1&quality=75" alt="12月16日，欧盟委员会主席冯德莱恩（左起）、印度总理莫迪和欧洲理事会主席科斯塔在布鲁塞尔举行的欧印领导人会晤上握手合影。 （彭博社）"></div><p align="center"><em>12月16日，欧盟委员会主席冯德莱恩（左起）、印度总理莫迪和欧洲理事会主席科斯塔在布鲁塞尔举行的欧印领导人会晤上握手合影。 （彭博社）</em></p>
 
 （布鲁塞尔综合电）欧洲联盟与印度星期三正式签署历经近20年谈判达成的自由贸易协定，联手打造一个涵盖约20亿人口、占全球经济总量25%及全球贸易三分之一的庞大市场，借此增强经贸韧性，应对美国和中国带来的多重挑战。
 
@@ -3152,9 +3218,9 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 这项协定今年1月在新德里达成共识，周三签署后仍须获得欧洲议会批准方能正式生效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb&q=75" alt="G20“全家福”暗藏玄机 “特朗普光环”辉映会场"></div><p align="center"><em>G20“全家福”暗藏玄机 “特朗普光环”辉映会场</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f90882ee0fb3ccdfd41f95601dd78a7b236e3c0cf0ab9f3b301c129c9677dfb?w=800&ssl=1&quality=75" alt="G20“全家福”暗藏玄机 “特朗普光环”辉映会场"></div><p align="center"><em>G20“全家福”暗藏玄机 “特朗普光环”辉映会场</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0855d38e8cc1618c68cc27a5bd701d642a2dc10b5f2ef6dc289f4b8db50be343&q=75" alt="美国拟征新关税 多数受影响方表遗憾但盼谈判解决"></div><p align="center"><em>美国拟征新关税 多数受影响方表遗憾但盼谈判解决</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0855d38e8cc1618c68cc27a5bd701d642a2dc10b5f2ef6dc289f4b8db50be343?w=800&ssl=1&quality=75" alt="美国拟征新关税 多数受影响方表遗憾但盼谈判解决"></div><p align="center"><em>美国拟征新关税 多数受影响方表遗憾但盼谈判解决</em></p>
 
 近年来，欧盟和印度都深受美国总统特朗普发动的关税战冲击，因此积极寻求贸易伙伴多元化。中国限制关键矿产出口，也促使许多国家另寻替代供应来源。
 
@@ -3172,7 +3238,7 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 *2026-12-17 20:10｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe2304ad8d387f39714f2d2f08df465b70178c417b0a71b94ca1e2629020f7f1f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="韩国近年来逐步降低对煤炭的依赖。能源智库Ember的数据显示，煤炭在韩国发电总量中所占的比重，已从2009年的46.3%降至2025年的31.1%。图为韩国首尔街头。 （法新社）"></div><p align="center"><em>韩国近年来逐步降低对煤炭的依赖。能源智库Ember的数据显示，煤炭在韩国发电总量中所占的比重，已从2009年的46.3%降至2025年的31.1%。图为韩国首尔街头。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e2304ad8d387f39714f2d2f08df465b70178c417b0a71b94ca1e2629020f7f1f?w=800&ssl=1&quality=75" alt="韩国近年来逐步降低对煤炭的依赖。能源智库Ember的数据显示，煤炭在韩国发电总量中所占的比重，已从2009年的46.3%降至2025年的31.1%。图为韩国首尔街头。 （法新社）"></div><p align="center"><em>韩国近年来逐步降低对煤炭的依赖。能源智库Ember的数据显示，煤炭在韩国发电总量中所占的比重，已从2009年的46.3%降至2025年的31.1%。图为韩国首尔街头。 （法新社）</em></p>
 
 韩国政府为实现碳中和目标，计划在2040年前逐步淘汰国内所有60座大型燃煤发电机组，但可能保留多达九座机组作为战略备用设施，以确保能源安全及电网稳定。
 
@@ -3184,9 +3250,9 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 根据计划，韩国政府可能在2035年前将多达九座燃煤发电机组列为战略备用设施，以保障电力供应。政府也计划重新开发燃煤电厂用地，优先用于可再生能源项目、储能系统、海上风电支撑中心及数据中心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5521a96af2836d512f502310c7886ef154cf6a2e573039c961b88ce44fa87037&q=75" alt="中国碳排放料现十年来首次下降 有望提前至2028年达峰"></div><p align="center"><em>中国碳排放料现十年来首次下降 有望提前至2028年达峰</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5521a96af2836d512f502310c7886ef154cf6a2e573039c961b88ce44fa87037?w=800&ssl=1&quality=75" alt="中国碳排放料现十年来首次下降 有望提前至2028年达峰"></div><p align="center"><em>中国碳排放料现十年来首次下降 有望提前至2028年达峰</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F45831fe85a8ec60f0686c221eeb43e14a731c25e625e3e8add4777a86537ecf3&q=75" alt="COP31协议草案强调实现全球经济电气化"></div><p align="center"><em>COP31协议草案强调实现全球经济电气化</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/45831fe85a8ec60f0686c221eeb43e14a731c25e625e3e8add4777a86537ecf3?w=800&ssl=1&quality=75" alt="COP31协议草案强调实现全球经济电气化"></div><p align="center"><em>COP31协议草案强调实现全球经济电气化</em></p>
 
 韩国政府将协助燃煤发电行业的从业人员转岗就业，同时应对半导体及人工智能（AI）等产业蓬勃发展所带来的电力需求增长。
 
@@ -3198,7 +3264,7 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 *2026-12-17 19:08｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F40dd0fc78556b5ff1c7acba513014f066107caed2c14a7e5f0b54c27aa1d1b56%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="乌克兰总统泽连斯基指责美国总统特朗普偏袒俄罗斯，并驳斥特朗普指他无意结束俄乌战争的言论。泽连斯基星期三（12月16日）在比利时布鲁塞尔出席欧盟峰会，准备向欧盟领导人发表讲话。 （法新社）"></div><p align="center"><em>乌克兰总统泽连斯基指责美国总统特朗普偏袒俄罗斯，并驳斥特朗普指他无意结束俄乌战争的言论。泽连斯基星期三（12月16日）在比利时布鲁塞尔出席欧盟峰会，准备向欧盟领导人发表讲话。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/40dd0fc78556b5ff1c7acba513014f066107caed2c14a7e5f0b54c27aa1d1b56?w=800&ssl=1&quality=75" alt="乌克兰总统泽连斯基指责美国总统特朗普偏袒俄罗斯，并驳斥特朗普指他无意结束俄乌战争的言论。泽连斯基星期三（12月16日）在比利时布鲁塞尔出席欧盟峰会，准备向欧盟领导人发表讲话。 （法新社）"></div><p align="center"><em>乌克兰总统泽连斯基指责美国总统特朗普偏袒俄罗斯，并驳斥特朗普指他无意结束俄乌战争的言论。泽连斯基星期三（12月16日）在比利时布鲁塞尔出席欧盟峰会，准备向欧盟领导人发表讲话。 （法新社）</em></p>
 
 乌克兰总统泽连斯基指责美国总统特朗普偏袒俄罗斯，并驳斥特朗普指他无意结束俄乌战争的言论。与此同时，欧洲联盟通过新一轮对俄制裁措施，进一步向莫斯科施压。
 
@@ -3210,9 +3276,9 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 
 泽连斯基星期四（17日）在布鲁塞尔会晤欧盟领导人。欧盟27国领导人前一天在峰会上表达对乌克兰的支持，同意进一步推进乌克兰加入欧盟的进程，并承诺大幅减少向俄罗斯公民发放旅游签证。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe2c567b18a098949da76f599488966905eee30f3b09f7a7a8fc7dd68c455da7a&q=75" alt="欧盟力挺泽连斯基 同意全面开启乌入盟谈判"></div><p align="center"><em>欧盟力挺泽连斯基 同意全面开启乌入盟谈判</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e2c567b18a098949da76f599488966905eee30f3b09f7a7a8fc7dd68c455da7a?w=800&ssl=1&quality=75" alt="欧盟力挺泽连斯基 同意全面开启乌入盟谈判"></div><p align="center"><em>欧盟力挺泽连斯基 同意全面开启乌入盟谈判</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6eb36614d0fb3983fd199a2863cf6b8a6d548638c3b6a2a3ac2b182e128057c2&q=75" alt="G20宣言未提俄乌与伊朗战事 巴西不满遗漏气候议题拒绝支持"></div><p align="center"><em>G20宣言未提俄乌与伊朗战事 巴西不满遗漏气候议题拒绝支持</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6eb36614d0fb3983fd199a2863cf6b8a6d548638c3b6a2a3ac2b182e128057c2?w=800&ssl=1&quality=75" alt="G20宣言未提俄乌与伊朗战事 巴西不满遗漏气候议题拒绝支持"></div><p align="center"><em>G20宣言未提俄乌与伊朗战事 巴西不满遗漏气候议题拒绝支持</em></p>
 
 欧盟星期四通过第22轮对俄制裁措施，包括禁止职业运动员在欧盟境内代表俄罗斯参赛，以及制裁协助规避制裁的加密货币平台和吉尔吉斯斯坦。
 
@@ -3351,59 +3417,3 @@ SG60购物券发放给所有在2025年满21岁的新加坡公民，每人600元�
 尽管面临股市下跌和伊朗战事等挑战，贝森特仍预计今年美国经济将增长3%，与美联储官员预测的2.9%中值差不多。
 
 標籤：美国、美元、贝森特、人工智能
-
-
----
-### 野火排放激增 大气二氧化碳浓度年增幅创纪录
-
-*2026-12-17 17:20｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6aee716d88b139da59551d0b7b6e91991aa1948c5b0cc4fc7b7d822ef467934%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月5日，巴西北部帕拉州圣塔伦一个原住民村落附近的森林发生大火，冒出滚滚浓烟。大规模野火反复发生，可能使亚马逊森林逐渐被易燃的草类植物取代，进一步增加野火发生的风险。 （法新社）"></div><p align="center"><em>12月5日，巴西北部帕拉州圣塔伦一个原住民村落附近的森林发生大火，冒出滚滚浓烟。大规模野火反复发生，可能使亚马逊森林逐渐被易燃的草类植物取代，进一步增加野火发生的风险。 （法新社）</em></p>
-
-（华盛顿/伦敦综合电）最新研究显示，尽管化石燃料碳排放量相对平稳，但野火碳排放量激增，仍使2024年全球大气二氧化碳浓度增幅创下纪录。
-
-据法新社报道，美国期刊《科学进展》（Science Advances）星期三（12月16日）发表一项研究指出，2024年是全球有记录以来最热的一年，在极端高温、 强厄尔尼诺现象和北大西洋热带海域水温异常偏高 的影响下，各地野火加剧，增加的碳排放量抵消了森林砍伐减少带来的减排成效。
-
-研究发现，全球野火碳排放增量有超过一半来自南美洲热带地区，包括亚马逊河流域及周边的稀树草原和草地。这些地区的野火估计共释放了7亿6600万吨碳，是2000年有记录以来的最高水平。
-
-研究人员指出，野火与气候变化之间的恶性循环正不断加剧。气候越炎热干燥，野火就越猛烈，释放的碳又会加剧全球暖化。
-
-尽管植被重新生长时可再度吸收野火释放的碳，但大规模野火反复发生，最终可能导致森林退化，逐渐被易燃的草类植物取代，增加野火发生的风险，阻碍森林恢复，削弱亚马逊森林的储碳能力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb97c43de5b3374c5187c7d2910a28f6cb56fb317114e5f70d1868666a11d9ecb&q=75" alt="减低碳足迹 跨岛线地铁站采用低碳混凝土和低碳钢建造"></div><p align="center"><em>减低碳足迹 跨岛线地铁站采用低碳混凝土和低碳钢建造</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc8b23f738a235e79385ecc014624dac18f75e8924d7244e1c393ae06aee53b4&q=75" alt="澳洲批准大型煤矿延长开采至2045年 减排承诺再遭质疑"></div><p align="center"><em>澳洲批准大型煤矿延长开采至2045年 减排承诺再遭质疑</em></p>
-
-研究人员警告，若不大力遏制气候变化，像2024年这样野火肆虐的年份可能越来越常见。
-
-另据法新社和彭博社报道，英国气象局星期四（17日）初步估计，英国今年经历有记录以来最热的夏季后，今年几乎肯定会打破去年的纪录，成为有记录以来最热的一年。
-
-英国气象局发声明说，截至星期一（14日），英国今年平均气温为10.53摄氏度。若12月余下时间的气温与1991年至2020年12月的平均气温持平，全年平均气温将达10.24摄氏度，超越去年创下的10.10摄氏度纪录。
-
-標籤：碳排放量、野火、高温、厄尔尼诺现象、全球暖化、气候变化
-
-
----
-### 印度煤矿爆炸致33死 逾20矿工仍下落不明
-
-*2026-12-17 16:07｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F12f7f8521b263f8f8e981f8e114b704c0c58df6623efb9cda85d63fed30e6a5f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="12月16日，印度西孟加拉邦阿桑索尔市附近的奇纳库里三号煤矿发生爆炸后，搜救人员继续寻找受困井下的矿工，现场的矿工亲友神情悲切。 （路透社）"></div><p align="center"><em>12月16日，印度西孟加拉邦阿桑索尔市附近的奇纳库里三号煤矿发生爆炸后，搜救人员继续寻找受困井下的矿工，现场的矿工亲友神情悲切。 （路透社）</em></p>
-
-印度东部西孟加拉邦煤矿爆炸事故的死亡人数增至33人，仍有20多名矿工下落不明。搜救行动已进入第五天，受困矿工生还的希望越来越渺茫。
-
-印度西孟加拉邦奇纳库里（Chinakuri）煤矿星期天（12月13日）深夜因甲烷气体积聚引发爆炸，导致58名矿工受困井下。
-
-搜救队负责人班纳吉星期四（17日）告诉法新社，救援人员再发现15具遗体，使死亡人数从18人增至33人。他说：“所有遗体都已严重腐烂，目前正安排将遗体运出矿井。”
-
-包括军方人员在内的救援队伍连日来克服井下高温及有毒气体等恶劣环境，竭力搜寻失踪矿工。
-
-拥有涉事煤矿的国营企业东方煤田有限公司星期四发声明说，目前有八支救援队在井下展开行动，距离矿井入口1800米范围内的通风系统已恢复运作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F903e1028818a546db35424fa27270580a487142968a69e5c7055c6e58e246348&q=75" alt="印度东部矿难已致18人遇难 约50人被困"></div><p align="center"><em>印度东部矿难已致18人遇难 约50人被困</em></p>
-
-鉴于搜救进展缓慢，当局正研究通过钻孔向受损矿井注入惰性气体，以加快救援进度，并调动人工智能设备监测井下空气状况，协助搜救工作。
-
-随着搜救行动持续，多方对煤矿安全管理的批评声浪也越来越大。印度新工会倡议组织指责当局将国营煤矿交由私人企业运营，导致安全标准降低。
-
-標籤：印度、爆炸、煤矿

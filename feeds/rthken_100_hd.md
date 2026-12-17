@@ -1,3 +1,43 @@
+### US Congress passes Chinese car ban
+
+*2026-12-18 07:04*
+
+added by RTHK
+
+US Congress passes Chinese car ban
+
+2026-12-18 HKT 07:04
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881979_1_20261218070459.jpg?w=1200&ssl=1&quality=75" alt="The legislation effectively bans the importation of Chinese cars to the US until at least 2042. File photo: Reuters"></div>
+
+The legislation effectively bans the importation of Chinese cars to the US until at least 2042. File photo: Reuters
+
+The US House of Representatives overwhelmingly passed legislation on Thursday that would ban Chinese cars from the US market until at least 2042 over national security and job concerns, sending the most significant US auto legislation in decades to President Donald Trump. The legislation approved by the House on a 405-7 vote was unanimously approved by the Senate on Wednesday. It would allow the US Commerce Department to extend the ban indefinitely on national security grounds and could effectively keep Chinese vehicles out of the US market, the world's most profitable place to sell cars, for at least a generation. It would extend the prohibitions to Chinese heavy-duty trucks and buses by 2032. Lawmakers argue Chinese automakers could win a significant share of the US auto market, forcing domestic plant closures and imperilling US national security because the cars collect data from American drivers. Critics say the bill will keep out low-cost, high-quality electric vehicles at a time when US companies are dropping EV models. Trump said in September he would not oppose Chinese automakers building cars in the United States despite widespread opposition from US lawmakers and car companies. The White House did not immediately say if he will sign the bill. Lawmakers cited massive job losses in Europe, where Chinese automakers have gained significant market share, including Ford's announcement it would halt vehicle production at its century-old factory in Germany. The measure has prompted sharp objections from China. A change was made to the threshold where minority ownership by Chinese investors would trigger the law's requirements, clearing the way for its passage. Chinese EVs face roughly 100 percent tariffs in the United States as well. A regulation imposed by former US President Joe Biden's administration in early 2025 effectively banned most Chinese automakers from selling or building passenger vehicles in the US because they could send sensitive driver data to China. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### US commerce chief shifts blame over Nvidia chip sales
+
+*2026-12-18 06:56*
+
+added by RTHK
+
+US commerce chief shifts blame over Nvidia chip sales
+
+2026-12-18 HKT 06:56
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881959_1_20261218065631.jpg?w=1200&ssl=1&quality=75" alt="US Commerce Secretary Howard Lutnick pushed back against senators who accused him of being lax on national security. Photo: Reuters"></div>
+
+US Commerce Secretary Howard Lutnick pushed back against senators who accused him of being lax on national security. Photo: Reuters
+
+US Commerce Secretary Howard Lutnick insisted in combative testimony on Thursday that it was not his job to block Singapore-based Megaspeed from buying Nvidia's advanced artificial intelligence chips, defending himself before the Senate Banking Committee in a widening national security probe . A defiant Lutnick stood by his department's handling of Nvidia's exports and fought with senators questioning whether his family has profited from the lucrative chip sales. Under sharp questioning from Republican and Democratic senators, he repeatedly refused to take responsibility for the US Commerce Department's lag in restricting sales to Megaspeed, which was under scrutiny for allegedly diverting chips to China. A former Megaspeed executive, Alice Huang, is alleged to have ties to Chinese intelligence by some US officials and was having an affair with Nvidia CEO Jensen Huang. Beijing denies the allegations that Huang is an intelligence asset. "It’s not the secretary of commerce's job,” Lutnick said. Lutnick dismissed senators' concerns over his family's finances as “fake news” and shifted blame for the delay in blocking Megaspeed to a process that involved multiple government agencies. Pressed about US Treasury Secretary Scott Bessent’s suggestion that it was Lutnick who was stalling the Megaspeed ban, the commerce secretary denied he was the one slow-walking it. “Completely wrong," he said. "I was not the holdup.” Frustrated senators, Republicans and Democrats, appeared floored by the secretary's testimony during more than three hours of blistering questioning. Some questioned why he was still in the job. Lutnick did seem to win over one key viewer. “I thought he comported himself from what I’m hearing,” Trump said during a call-in interview with Maria Bartiromo at the America Business Forum. “He did very well today," Trump said. "And, you know, he knew his business.” Lutnick told the senators that he expected Alice Huang and an associate, Kang Wei, will be indicted “very soon” by the US Department of Justice. Attorney General Todd Blanche said later he had no knowledge of any imminent indictment. Alice Huang has not publicly commented on the matter, and Megaspeed has said she left the company last year. Beijing has rebutted claims that she was a spy, calling the allegation “unsubstantiated” and “nothing but smears against China.” The hearing was the latest in swiftly unfolding congressional probes into shipments of advanced US chips that are fuelling the AI race. The committee on Thursday requested public testimony from several members of the Nvidia board of directors, including Chairman Harvey C Jones, and transcribed interviews with others. Lutnick, a close Trump ally who was appearing under oath and threat of subpoena from the committee, drew on his past as the head of investment firm Cantor Fitzgerald. “I will not sit quietly while I’m called soft on national security. I won’t do it now. I won’t do it ever,” he said. Lutnick denies delaying a chip rule to benefit his family When Senator Elizabeth Warren, the top Democrat on the panel, asked if Lutnick had delayed a Commerce Department rule restricting China’s ability to access US chips to protect his “family’s ability to get rich” off Nvidia’s sales, Lutnick shot back. “No, no, no. Stop quoting fake news,” he said. Lutnick insisted he isn’t discussing the Commerce Department with his sons, who now run Cantor Fitzgerald, the investment bank that is central to financing the chip business. “I’ve talked no Commerce business with my sons since I was confirmed ,” Lutnick said. The committee's Republican chairman, Sen. Tim Scott of South Carolina, opened the hearing by demanding that Trump's administration turn over all documents related to the department’s handling of Nvidia. “This committee has a keen interest in finding out what you learned, when you learned it,” he told Lutnick. “Documents, emails and texts – they all have good memories.” He closed by saying the panel wants to hear next from Bessent and US Trade Representative Jamieson Greer. (AP)
+
+Edited by Cecil Wong
+
+
+---
 ### Nvidia supercharges Wall Street surge
 
 *2026-12-18 06:31*
@@ -8,7 +48,7 @@ Nvidia supercharges Wall Street surge
 
 2026-12-18 HKT 06:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881969_1_20261218055259.jpg&q=75" alt="The tech-rich Nasdaq surged more than four percent on Thursday, with Nvidia shares jumping nearly 12 percent. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881969_1_20261218055259.jpg?w=1200&ssl=1&quality=75" alt="The tech-rich Nasdaq surged more than four percent on Thursday, with Nvidia shares jumping nearly 12 percent. File photo: Reuters"></div>
 
 The tech-rich Nasdaq surged more than four percent on Thursday, with Nvidia shares jumping nearly 12 percent. File photo: Reuters
 
@@ -28,7 +68,7 @@ US Congress defies Trump, overrides Epstein veto
 
 2026-12-18 HKT 04:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881964_1_20261218035213.jpg&q=75" alt="Both the US House and Senate voted overwhelmingly to override Donald Trump's veto of a bill that will see millions more files on Jeffrey Epstein released. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881964_1_20261218035213.jpg?w=1200&ssl=1&quality=75" alt="Both the US House and Senate voted overwhelmingly to override Donald Trump's veto of a bill that will see millions more files on Jeffrey Epstein released. File photo: Reuters"></div>
 
 Both the US House and Senate voted overwhelmingly to override Donald Trump's veto of a bill that will see millions more files on Jeffrey Epstein released. File photo: Reuters
 
@@ -1941,39 +1981,3 @@ Rescuers race to reach 57 trapped in India mine
 Relatives of trapped coal miners react as they wait for updates. Photo: Reuters
 
 Rescuers in India navigated a maze of tunnels filled with toxic methane gas on Monday as they tried to reach 57 workers feared trapped after a deadly coal mine explosion. Two workers were killed, officials said, after the blast at the Chinakuri coal mine in West Bengal state on Sunday. Hundreds of people gathered at the mine on Monday, demanding news of their loved ones as disaster response teams tried to reach the workers. "We are waiting for information about those trapped inside, but authorities are avoiding us," said Simran Das, 27, whose husband was among the missing. "They are offering us food, drink and shelter. But I want to know if my husband is alive or not," she said while clutching her two-year-old son. Nearby, Sunita Devi, 60, fainted repeatedly as she waited for news of her son, Montu Tanti. The mine near the industrial city of Asansol, about 230 kilometres from the state capital Kolkata, is owned by the state-run Eastern Coalfields Limited but operated by a private company. Chief Minister Suvendu Adhikari said two employees of the private company that ran the mine had been arrested. Angry protesters ransacked the mine office, smashing furniture and throwing stones, prompting police to use batons to disperse the crowd. Police appealed over loudspeakers for calm, urging demonstrators to allow rescue teams to continue their search. "Out of the five rescued, two have died," state minister Ajay Poddar had said, although Adhikari confirmed only one. Agnimitra Paul, another state minister, said "57 people are still inside". Girish Kumar, a member of the Coal India Limited safety board, said their "chances of survival are believed to be extremely slim". "The explosion generated an intense pressure wave within the confined underground space. The force was reportedly so powerful that it damaged the drifter [drill] above, including the reinforced cement concrete structure," he said. (AFP)
-
-
----
-### LCSD vows accountability after venue death
-
-*2026-12-14 21:30*
-
-added by RTHK
-
-LCSD vows accountability after venue death
-
-2026-12-14 HKT 21:30
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881496_1_20261214204650.jpg&q=75" alt="Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK"></div>
-
-Leisure and Cultural Services Department Director Manda Chan offered her deepest condolences to the deceased’s family. Photo: RTHK
-
-The Leisure and Cultural Services Department (LCSD) on Monday said it will not outsource responsibility to others when it comes to venue management, after a 45-year-old man was found dead at one of its facilities last week. The man's body was discovered in a toilet cubicle at Sham Shui Po Sports Ground about three days after he went for a run. Speaking to reporters at an event, Manda Chan, the department's director, said that as a responsible department, the LCSD had an "unshirkable responsibility" for venue management. "We will not outsource all responsibility to others. Regarding this incident, we will shoulder our responsibility," she said. Chan said the department had immediately improved venue management in light of the issues exposed by the incident, particularly arrangements at closing time. "We will not rely solely on outsourced staff to check whether anyone is still inside the toilet. Our own staff will conduct a second inspection to ensure that all users have left the venue before we close it," she said. She added that if users leave behind personal belongings such as phones, identity cards or wallets, venue staff will now immediately check whether the owner is still on the premises and handle the situation appropriately. The department is also conducting a comprehensive review of its venue management guidelines, such as assigning staff to inspect certain facilities and to supervise communication between the LCSD and outsourced workers. Chan said an investigation is under way. If negligence is found among civil servants, it will be handled seriously in accordance with government procedures, and disciplinary action will be taken where necessary.
-
-
----
-### EU sanctions Iran Guards over fridge hacks
-
-*2026-12-14 20:52*
-
-added by RTHK
-
-EU sanctions Iran Guards over fridge hacks
-
-2026-12-14 HKT 20:52
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881497_1_20261214205300.jpg&q=75" alt="Hackers crippled refrigeration systems across Europe in October, with 700 supermarkets in France alone going offline. File photo: Reuters"></div>
-
-Hackers crippled refrigeration systems across Europe in October, with 700 supermarkets in France alone going offline. File photo: Reuters
-
-The EU on Monday imposed sanctions on a cyber unit run by Iran's Revolutionary Guards and three commanders, after hacks of supermarket fridges that hit Europe. The EU said the Shahid Kaveh unit had conducted "large-scale campaigns against industrial control systems for sabotage purposes against France and other countries". "In France, its malicious cyber activities included the recent disruption of refrigeration systems at 700 supermarkets and attacks against small hydroelectric installations, resulting in substantial stock losses, financial damage and at least 15 fires," the EU said. In addition, the 27-nation bloc also imposed asset freezes and visa bans on the head of the Guards' Electronic and Cyber Centre Hamid Reza Lashgarian, and two other officers. Hundreds of French supermarkets were hit in the October 11 and 12 cyberattacks, which raised the temperatures in their refrigerators and freezers, leading to millions of euros worth of food being thrown away. Paris pointed the finger at Iran's Islamic Revolutionary Guard Corps, accusing it of being responsible for what was the first such large-scale cyber sabotage on French territory. Tehran has dismissed the accusation as "baseless". Similar incidents were reported in at least 11 other European countries in early November. Among them was Belgium, which later also suggested Iran might have been to blame. (AFP/Reuters)

@@ -314,99 +314,11 @@
 
 
 ---
-### 美股延續反彈走勢　道瓊漲逾千點、那指收高4.1%
-
-*2026-12-18 05:36｜更新：2026-12-18 06:47｜楊昭彥*
-
-美股延續反彈走勢 道瓊漲逾千點、那指收高4.1%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F2000x1333_wmky_29945984143470_202402230005000000.jpg&q=75" alt="圖為美國紐約證券交易所。（中央社檔案照片）"></div><p align="center"><em>圖為美國紐約證券交易所。（中央社檔案照片）</em></p>
-
-（中央社紐約17日綜合外電報導）華爾街股市今天大幅攀升，延續反彈走勢，輝達（Nvidia）股價飆漲近12%，投資人樂觀認為，人工智慧（AI）概念股的賣壓已告一段落。
-
-道瓊工業指數勁揚1057.37點或2.21%，收報48973.79點。
-
-標普500指數大漲222.52點或3.19%，收在7196.60點。
-
-那斯達克綜合指數揚升971.68點或4.14%，收24420.18點。
-
-費城半導體指數勁揚810.10點或8.65%，收10180.03點。（編譯：）1151218
-
-黃仁勳婚外情涉安全風險 美商務部長：應對他進行調查
-
-美商務部長參院作證提台灣 稱中國若攻台就麻煩大了
-
-Megaspeed列黑名單時程惹議 美商務部長歸咎財長及貿易代表
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：標普500指數、那斯達克綜合指數、費城半導體指數、人工智慧、輝達、道瓊工業指數
-
-
----
-### Megaspeed列黑名單時程惹議　美商務部長歸咎財長及貿易代表
-
-*2026-12-18 06:04*
-
-（中央社華盛頓17日綜合外電報導）新加坡資料中心業者Megaspeed涉晶片採購爭議，美方上月23日將其列入貿易黑名單。美國商務部長盧特尼克今天表示，不應該將未更早把Megaspeed列入黑名單的責任歸咎商務部。
-
-彭博（Bloomberg News）報導，財政部長貝森特（Scott Bessent）上月13日接受財經媒體CNBC採訪時曾表示，財政部、貿易代表署、國務院幾個月來一直支持將Megaspeed列入實體清單，但決定權在商務部手中。實體清單要求特定美國商品的出口必須獲得專門許可證。
-
-盧特尼克（Howard Lutnick）今天在聯邦參議院銀行委員會聽證會上說：「貝森特在電視上那麼說是不對的。不是我們在拖延，你們會看到證明這一點的文件。」
-
-他還對議員們表示，總統川普（Donald Trump）的政府內「主管對中貿易政策和出口管制政策」的是貝森特和貿易代表葛里爾（Jamieson Greer），而他們兩人直到上個月初或中旬，才就Megaspeed一事達成共識。
-
-盧特尼克說：「他們當時正在與中國談貿易協議。」
-
-盧特尼克稱，對中出口管制政策是由貝森特及葛里爾負責，自己只是「協調者和執行者」。
-
-他還提到，有關是否將Megaspeed列入黑名單的跨部門表決原定9月24日舉行，但考慮到中國國家主席習近平當天訪問美國，相關單位決定延後表決。
-
-盧特尼克今天的證詞引發兩黨議員的質疑。共和黨參議員甘迺迪（John Kennedy）對盧特尼克表示：「除非有證據證明，否則我不相信川普總統、貝森特財政部長或盧比歐（Marco Rubio）國務卿曾要求你不要執行美國的出口管制法規。」
-
-即將卸任參議院銀行委員會主席的共和黨籍議員史考特（Tim Scott）表示，他將邀請貝森特和葛里爾前往國會作證。候任主席、民主黨籍參議員華倫（Elizabeth Warren）對記者表示，她還希望聽取盧比歐的證詞。
-
-根據美國商務部工業暨安全局（BIS），在負責決定是否將企業列入出口管制黑名單的「最終用戶審查委員會」（End-User Review Committee）中，財政部並無表決權。
-
-商務部、戰爭部、能源部、國務院擁有表決權，必要時可徵詢財政部的意見。BIS網站上的相關介紹並未提及貿易代表署。（編輯：楊昭彥）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：Megaspeed、葛里爾、貝森特、盧特尼克、盧比歐、美國商務部、彭博、習近平、川普
-
-
----
 ### 美兩院壓倒性推翻川普否決　艾普斯坦檔案法案過關
 
-*2026-12-18 06:00｜劉文瑜*
+*2026-12-18 06:00｜更新：2026-12-18 07:07｜劉文瑜*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x800_wmkn_104328945840_0.jpg?w=1200&ssl=1&quality=75" alt="圖為美國司法部公布的一份文件，內容提及艾普斯坦涉及的相關訴訟。（路透社）"></div><p align="center"><em>圖為美國司法部公布的一份文件，內容提及艾普斯坦涉及的相關訴訟。（路透社）</em></p>
 
 （中央社華盛頓17日綜合外電報導）美國國會議員今天以壓倒性票數推翻總統川普對一項法案的否決，要求公開更多艾普斯坦相關檔案；共和黨議員加入民主黨陣營，聯手對政治聲勢受挫的川普提出強烈譴責。
 
@@ -464,6 +376,184 @@ Megaspeed列黑名單時程惹議 美商務部長歸咎財長及貿易代表
 
 
 ---
+### 輝達風波發酵　眾院民主黨高層將矛頭指向FBI和司法部
+
+*2026-12-18 07:04*
+
+（中央社華盛頓17日綜合外電報導）美國聯邦眾議院資深民主黨籍議員拉斯金指責，輝達執行長黃仁勳與疑似為中國情報機構效力的人士有婚外情，司法部和FBI負責人卻對此事涉及的國安風險「視而不見」。
+
+彭博（Bloomberg News）報導，即將出任眾議院司法委員會主席的拉斯金（Jamie Raskin）要求司法部長布蘭希（Todd Blanche）和聯邦調查局（FBI）局長巴特爾（Kash Patel）就他們在這起醜聞中的相關行動向國會做出說明。這表明民主黨計劃在明年1月掌控參眾兩院後擴大對輝達（Nvidia）的調查。
+
+拉斯金昨天在一封信中表示：「你們沒採取任何行動來阻止美國歷史上最嚴重的國安失誤之一，隨後又公然參與掩蓋真相，試圖為總統的朋友和金主『洗脫嫌疑』，甚至連事先對他展開調查都不願費心去做。」
+
+拉斯金提到，黃仁勳曾向總統川普（Donald Trump）的就職典禮委員會捐贈100萬美元，並向其宴會廳建設捐贈2500萬美元。
+
+布蘭希一直堅稱，司法部沒有證據表明黃仁勳犯法，並稱輝達是「良好的企業公民」。
+
+司法部發言人指出，司法部已對涉嫌將伺服器違規轉運至中國的人員提出多項正式刑事指控，以此證明司法部在執行出口管制法律方面所做的努力。
+
+該發言人還說，司法部正展開數百項出口管制調查，司法部講求「事實和證據，而非政治作秀」。
+
+FBI發言人則表示，巴特爾已向參眾兩院情報委員會的兩黨領導階層通報情況，這些議員稱對「FBI採取的行動感到滿意」。
+
+不過，參眾兩院情報委員會的民主黨高層對巴特爾已就此事向他們通報情況的說法提出異議。
+
+眾議員海姆斯（Jim Himes）和參議員華納（Mark Warner）的發言人表示，兩位議員曾在與巴特爾就其他無關事項通話時，提出有關輝達的問題，目前仍有一些問題有待FBI解答。
+
+華納的通訊主管在電子郵件聲明中表示：「與FBI的說法相反，華納參議員並未對FBI處理此事的方式表示滿意。」
+
+迄今為止，美國國會的調查主要集中在黃仁勳、輝達以及負責出口管制的商務部。美國商務部長盧特尼克（Howard Lutnick）今天就此事在參議院銀行委員會作證。（編輯：楊昭彥）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：拉斯金、聯邦調查局、輝達、黃仁勳、彭博、川普、司法部
+
+
+---
+### AI資料中心需求強勁　美光預估第2季營收優於市場預期
+
+*2026-12-18 06:56｜徐睿承*
+
+（中央社波伊西市17日綜合外電報導）美國最大記憶體晶片製造商美光科技（Micron Technology）今天預測，第2季營收將優於華爾街預期，顯示人工智慧（AI）資料中心使用的記憶體晶片需求強勁。
+
+路透社報導，美光估計第2季營收將達680億美元，上下增減15億美元，倫敦證券交易所集團（LSEG）彙整分析師預估中值為676.4億美元。
+
+美光預期，調整後每股獲利為43.50美元，毛利率約87%，優於市場預測的42.22美元及86.65%。不過，美光股價在盤後交易時段下跌約2.5%。
+
+美光銷售DRAM（動態隨機存取記憶體）及NAND（快閃記憶體）晶片，隨著AI資料中心競相爭奪有限的晶片產能，這兩類記憶體晶片價格大幅飆升。目前市場的矛盾在於美光創紀錄獲利究竟反映在長期持續的供應短缺，還是已經來到景氣循環高峰，過去這類循環往往以供應過剩收場。
+
+高頻寬記憶體（HBM）是帶動成長的主要引擎。這種堆疊式DRAM晶片配置在AI加速器旁，所消耗的晶圓產能遠高於傳統晶片，進一步加劇整體市場供應緊張。
+
+美光表示，已透過協議確保2027年高頻寬記憶體絕大部分的位元供應（bit supply）都有訂單涵蓋。
+
+美光今天宣布，將投資250億美元在紐約興建晶片封裝廠，擴大美國製造布局。美光也與蘋果（Apple）擴大合作關係，雙方達成一項價值85億美元的協議，由美光供應美國製造的記憶體晶片。
+
+儘管美光獲利大幅攀升，股價仍遠低於今年6月的收盤高點。研究機構Omdia預估，隨著供應量增加，標準型DRAM價格可能從2028年開始下跌。
+
+三星電子（Samsung Electronics）與SK海力士（SK Hynix）持續調高記憶體合約價格，儘管現貨價格已經轉弱。分析師指出，這種價格走勢分歧，反映伺服器需求強勁，而現貨市場並未充分反映這類需求。
+
+三星電子表示，2027年的高頻寬記憶體產能已全數售罄；SK海力士則指出，DRAM及高頻寬記憶體訂單實際上已排滿至2029年。兩家公司都表示，供應短缺可能持續至2028年之後。
+
+資本配置也是投資人關注的焦點。美光管理階層已釋出訊號，將增加新建無塵室空間的建設支出，董事會今天也批准將股票回購計畫額度增加360億美元。（編譯： 徐睿承 ）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：高頻寬記憶體、美光科技、AI資料中心、記憶體晶片、倫敦證券交易所集團、人工智慧、蘋果、三星電子
+
+
+---
+### 川普力挺商務部長盧特尼克　肯定參院作證強硬表現
+
+*2026-12-18 06:53｜楊昭彥*
+
+（中央社華盛頓17日綜合外電報導）美國總統川普（Donald Trump）今天力挺商務部長盧特尼克（Howard Lutnick）在參議院銀行委員會作證時態度強硬的表現，稱他「為自己辯護得非常好」。
+
+政治新聞網POLITICO報導，川普在美國商業論壇接受福斯新聞節目主持人巴帝羅默（Maria Bartiromo）訪問時表示，他聽了盧特尼克在參議院銀行委員會的部分證詞，並讚揚盧特尼克的表現。
+
+但川普隨即轉而宣揚自己推動美國晶片製造業的成果。
+
+川普說：「我聽了一部分，我認為他為自己辯護得非常好。」
+
+他接著便將話題轉向晶片，稱「大家談論中國和晶片，卻沒有意識到，我正把晶片產業帶回美國」。
+
+川普被問及，面對民主黨預料將於明年展開的監督，是否會特赦盧特尼克。對此，川普並未正面回答，而是表示，他認為盧特尼克不會需要特赦。
+
+川普說：「就我所見，我實在無法想像他會需要特赦。」（編譯： 楊昭彥 ）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：盧特尼克、川普
+
+
+---
+### Megaspeed列黑名單時程惹議　美商務部長歸咎財長及貿易代表
+
+*2026-12-18 06:04*
+
+（中央社華盛頓17日綜合外電報導）新加坡資料中心業者Megaspeed涉晶片採購爭議，美方上月23日將其列入貿易黑名單。美國商務部長盧特尼克今天表示，不應該將未更早把Megaspeed列入黑名單的責任歸咎商務部。
+
+彭博（Bloomberg News）報導，財政部長貝森特（Scott Bessent）上月13日接受財經媒體CNBC採訪時曾表示，財政部、貿易代表署、國務院幾個月來一直支持將Megaspeed列入實體清單，但決定權在商務部手中。實體清單要求特定美國商品的出口必須獲得專門許可證。
+
+盧特尼克（Howard Lutnick）今天在聯邦參議院銀行委員會聽證會上說：「貝森特在電視上那麼說是不對的。不是我們在拖延，你們會看到證明這一點的文件。」
+
+他還對議員們表示，總統川普（Donald Trump）的政府內「主管對中貿易政策和出口管制政策」的是貝森特和貿易代表葛里爾（Jamieson Greer），而他們兩人直到上個月初或中旬，才就Megaspeed一事達成共識。
+
+盧特尼克說：「他們當時正在與中國談貿易協議。」
+
+盧特尼克稱，對中出口管制政策是由貝森特及葛里爾負責，自己只是「協調者和執行者」。
+
+他還提到，有關是否將Megaspeed列入黑名單的跨部門表決原定9月24日舉行，但考慮到中國國家主席習近平當天訪問美國，相關單位決定延後表決。
+
+盧特尼克今天的證詞引發兩黨議員的質疑。共和黨參議員甘迺迪（John Kennedy）對盧特尼克表示：「除非有證據證明，否則我不相信川普總統、貝森特財政部長或盧比歐（Marco Rubio）國務卿曾要求你不要執行美國的出口管制法規。」
+
+即將卸任參議院銀行委員會主席的共和黨籍議員史考特（Tim Scott）表示，他將邀請貝森特和葛里爾前往國會作證。候任主席、民主黨籍參議員華倫（Elizabeth Warren）對記者表示，她還希望聽取盧比歐的證詞。
+
+根據美國商務部工業暨安全局（BIS），在負責決定是否將企業列入出口管制黑名單的「最終用戶審查委員會」（End-User Review Committee）中，財政部並無表決權。
+
+商務部、戰爭部、能源部、國務院擁有表決權，必要時可徵詢財政部的意見。BIS網站上的相關介紹並未提及貿易代表署。（編輯：楊昭彥）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Megaspeed、葛里爾、貝森特、盧特尼克、盧比歐、美國商務部、彭博、習近平、川普
+
+
+---
 ### 盧特尼克稱黃樂可能很快會被起訴　美司法部長反駁
 
 *2026-12-18 05:49*
@@ -512,11 +602,55 @@ Megaspeed列黑名單時程惹議 美商務部長歸咎財長及貿易代表
 
 
 ---
+### 美股延續反彈走勢　道瓊漲逾千點、那指收高4.1%
+
+*2026-12-18 05:36｜更新：2026-12-18 06:47｜楊昭彥*
+
+美股延續反彈走勢 道瓊漲逾千點、那指收高4.1%
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/2000x1333_wmky_29945984143470_202402230005000000.jpg?w=1200&ssl=1&quality=75" alt="圖為美國紐約證券交易所。（中央社檔案照片）"></div><p align="center"><em>圖為美國紐約證券交易所。（中央社檔案照片）</em></p>
+
+（中央社紐約17日綜合外電報導）華爾街股市今天大幅攀升，延續反彈走勢，輝達（Nvidia）股價飆漲近12%，投資人樂觀認為，人工智慧（AI）概念股的賣壓已告一段落。
+
+道瓊工業指數勁揚1057.37點或2.21%，收報48973.79點。
+
+標普500指數大漲222.52點或3.19%，收在7196.60點。
+
+那斯達克綜合指數揚升971.68點或4.14%，收24420.18點。
+
+費城半導體指數勁揚810.10點或8.65%，收10180.03點。（編譯：）1151218
+
+黃仁勳婚外情涉安全風險 美商務部長：應對他進行調查
+
+美商務部長參院作證提台灣 稱中國若攻台就麻煩大了
+
+Megaspeed列黑名單時程惹議 美商務部長歸咎財長及貿易代表
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：標普500指數、那斯達克綜合指數、費城半導體指數、人工智慧、輝達、道瓊工業指數
+
+
+---
 ### 中東油輪遇襲加劇供應疑慮　國際油價續漲
 
 *2026-12-18 05:01｜更新：2026-12-18 06:55｜楊昭彥*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20251218%2F1920x1280_wmkn_852260119312_0.jpg&q=75" alt="國際原油示意圖。（圖取自Pixabay圖庫）"></div><p align="center"><em>國際原油示意圖。（圖取自Pixabay圖庫）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20251218/1920x1280_wmkn_852260119312_0.jpg?w=1200&ssl=1&quality=75" alt="國際原油示意圖。（圖取自Pixabay圖庫）"></div><p align="center"><em>國際原油示意圖。（圖取自Pixabay圖庫）</em></p>
 
 （中央社休士頓17日綜合外電報導）中東油輪遇襲，再度引發市場對原油供應中斷的疑慮，國際油價今天延續前一交易日漲勢，終場上漲4%。
 
@@ -539,140 +673,6 @@ Megaspeed列黑名單時程惹議 美商務部長歸咎財長及貿易代表
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：西德州中級原油、國際油價、布倫特原油
-
-
----
-### 美商務部長：將發布晶片追蹤新規定　防堵走私中國
-
-*2026-12-18 04:52｜侯姿瑩*
-
-（中央社記者 侯姿瑩 華盛頓17日專電）美國商務部長盧特尼克今天到聯邦參議院針對輝達晶片出口議題作證。議員問及該如何堵住晶片走私漏洞，盧特尼克表示，正在制定一項規定，要求晶片公司在其軟體中內建類似GPS的機制，一旦晶片進入中國，就會故障並停止運轉。
-
-人工智慧（AI）晶片大廠輝達（NVIDIA）風波延燒之際，盧特尼克（Howard Lutnick）今天到參議院銀行委員會作證，共和黨、民主黨議員炮火連連，聽證會進行3個多小時才結束。
-
-盧特尼克表示，晶片走私到中國的情況「一直都在發生」，這就是商務部工業暨安全局（BIS）設有相當於聯邦調查局（FBI）單位的原因，試圖找出違法者。
-
-對於議員問及該如何堵住漏洞，盧特尼克回應表示，「我們正在制定一項規定，要求晶片公司在其軟體中內建類似全球定位系統（GPS）的機制，一旦晶片進入中國，就會故障並停止運轉」。
-
-他指出，預計未來一個月就會看到相關進展，這是商務部發想、設計，並透過跨部會合作來堵住漏洞的方法。
-
-「華爾街日報」（WSJ）報導，輝達和其他公司近幾個月已將這類軟體納入其法規遵循計畫中。
-
-此外，盧特尼克也在聽證會上表示，新加坡雲端服務業者Megaspeed有走私部分輝達先進晶片到中國，他預計該公司前高階主管黃樂（Alice Huang）很快會被起訴。
-
-黃樂先前被指控與中國情報單位有關聯，而輝達執行長黃仁勳已經公開承認曾跟這位中國籍女商人發生婚外情。（編輯：楊昭彥）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：黃樂、Megaspeed、盧特尼克、人工智慧、聯邦調查局、輝達、黃仁勳、中國
-
-
----
-### 長鑫存儲、DeepSeek未列黑名單　美商務部長歸咎貿易團隊
-
-*2026-12-18 04:19｜楊昭彥*
-
-（中央社華盛頓17日綜合外電報導）美國商務部長盧特尼克今天告訴聯邦參議員，他沒推動將中國長鑫存儲與深度求索（DeepSeek）列入貿易黑名單的計畫，是因為川普政府的貿易團隊阻擋這些措施。
-
-路透社先前報導，商務部暫緩將DeepSeek、長鑫存儲及其他100多家被認定構成國安風險的企業列入貿易黑名單。
-
-盧特尼克（Howard Lutnick）今天到聯邦參議院銀行委員會就輝達（Nvidia）公司晶片出口議題作證。他對該委員會表示：「貿易團隊負責處理與中國的貿易關係。」
-
-根據盧特尼克的說法，無論國務院、商務部、能源部、戰爭部就增列商務部主導的貿易黑名單作何決定，包括將中國人工智慧（AI）巨擘DeepSeek及中國晶片製造商長鑫存儲列入名單的計畫，「都遭到貿易團隊否決，因為他們當時正在與中國談協議」。
-
-路透社分析，盧特尼克的最新發言顯示，他為輝達晶片被走私至中國一事卸責的對象，已從民主黨籍前總統拜登（Joe Biden），轉向美國總統川普（Donald Trump）自家的貿易團隊。
-
-不過，商務部的行動也受到川普本人對中國立場軟化掣肘。北京去年宣布限制稀土礦物出口後，川普對中國的態度轉趨和緩。稀土是全球製造業的重要原料，供應掌握在中國手中。
-
-目前美國與新加坡當局正在調查新加坡資料中心業者Megaspeed，釐清該公司是否涉嫌將輝達先進AI晶片轉運至中國。消息曝光後，盧特尼克與商務部一直遭受抨擊。
-
-輝達執行長黃仁勳也坦承與Megaspeed前執行長黃樂（Alice Huang）有婚外情。一些美國官員指稱黃樂與中國情報單位有關聯，北京則予以否認。路透社未能聯繫上黃樂取得回應。（編譯： 楊昭彥 ）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：Megaspeed、長鑫存儲、深度求索、盧特尼克、人工智慧、美國商務部、輝達、黃仁勳、拜登、川普
-
-
----
-### 英相柏南提重塑國家10年計畫　上議院改革入列
-
-*2026-12-18 03:56｜劉文瑜*
-
-（中央社倫敦17日綜合外電報導）英國首相柏南（Andy Burnham）今天公布「重塑」英國10年計畫，包括廢除現行未經選舉產生的上議院、將經營不善的自來水公司收歸國有，以及全面改革住宅政策。
-
-法新社報導，柏南承諾要為國家「注入新動力」，重現英國2012年主辦奧運時的樂觀氛圍。他表示，這項計畫將確保英國從根本上重新整頓。
-
-自今年7月上任以來，柏南領導的工黨（Labour Party）政府承諾將以一個代表英國各構成國與各地區的「參議院」來取代歷史悠久的國會上議院。
-
-參議院成員將由下一次大選的投票產生，英國下一次大選預計要到2029年才會舉行。
-
-英國上議院目前由800名「貴族」成員組成，其中大多數是由卸任首相任命的終身職。
-
-唐寧街（Downing Street）表示，這項改革將帶來「更公平、更強健的民主制度」，因為現行上議院「未經選舉產生，也無須向選民負責」。
-
-這項改革可能在國會引發曠日持久的爭論，也促使白金漢宮罕見出面表態，關切如何保留上議院現有優勢，包括議員專業經驗與對法案的審查能力。
-
-柏南提出長達200頁的「英國希望」（Hope for Britain）計畫，聲稱相關政策已有完整財源支應，但未提出具體細節。
-
-現年56歲的柏南在上任首日便承諾，將於今年底前提出這項10年計畫，並表示該計畫將有助英國實現40年來最大幅度變革。
-
-英國保守黨（Conservative Party）黨魁巴登諾克（Kemi Badenoch）批評這項計畫，說這「只不過是空想」。
-
-巴登諾克表示，這項計畫根本沒有正視英國面臨的主要問題和其嚴重程度，例如國家安全與日益膨脹的社會福利支出。她說，柏南提出的計畫不僅無法提高國防支出，也無法阻止福利支出拖垮國家。
-
-柏南提出的政策還包括增加社會住宅供給、調降火車票價，以及允許政府接管經營不善的自來水公司。他說，取消一項碳捕捉計畫可釋出200億英鎊，用於住宅政策，此外政府已編列400億英鎊改善住宅部門。
-
-在英國與歐盟（EU）關係方面，這項計畫提出幾種不同選項，包括維持現行模式，在可行範圍內改善雙邊關係、加入歐盟單一市場或關稅同盟，或尋求重新加入歐盟。政府將在下屆大選前公布優先採取的方向。
-
-柏南也宣布打算投入數十億英鎊，建立一套民眾使用時無須自付費用的社會照護制度。
-
-此外，唐寧街表示，英國將建立人工智慧（AI）自主能力，並「成為全球主要晶片製造國之一，生產AI運作所仰賴的晶片。（編譯： 劉文瑜 ）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：柏南、人工智慧、國會上議院、參議院、英國、保守黨、社會住宅、歐盟、工黨
 
 
 ---
@@ -720,7 +720,7 @@ Megaspeed列黑名單時程惹議 美商務部長歸咎財長及貿易代表
 ---
 ### 川習4會談台灣　美國務院官員：中方引述不準確
 
-*2026-12-17 22:47｜更新：2026-12-18 06:55｜侯姿瑩*
+*2026-12-17 22:47｜更新：2026-12-18 06:59｜侯姿瑩*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1024x682_wmkn_765544925316_0.jpg&q=75" alt="美國總統川普（右）15日在G20峰會落幕後，和中國國家主席習近平（左）在場邊舉行雙邊晚宴。（美聯社）"></div><p align="center"><em>美國總統川普（右）15日在G20峰會落幕後，和中國國家主席習近平（左）在場邊舉行雙邊晚宴。（美聯社）</em></p>
 
@@ -884,7 +884,7 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 ---
 ### 八大津貼調增惠及318萬人　賴總統籲速審總預算
 
-*2026-12-17 22:16｜葉素萍*
+*2026-12-17 22:16｜更新：2026-12-18 07:06｜葉素萍*
 
 （中央社記者 葉素萍 台北17日電）總統賴清德今天表示，行政院通過八大津貼及補助調增方案，預計約318萬人受惠，補發差額及調增後的給付免申請，12月底陸續入帳。他指出，距離新的一年只剩兩週，明年度總預算案仍未完成審議，呼籲朝野各黨團將人民生活放在最優先位置，儘速完成總預算審議。
 
@@ -1088,77 +1088,27 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 
 
 ---
-### 黃仁勳婚外情涉安全風險　美商務部長：應對他進行調查
+### 美商務部長：將發布晶片追蹤新規定　防堵走私中國
 
-*2026-12-18 03:52｜更新：2026-12-18 06:56｜侯姿瑩*
+*2026-12-18 04:52｜更新：2026-12-18 07:10｜侯姿瑩*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000002.jpg&q=75" alt="美國商務部長盧特尼克17日到聯邦參議院針對輝達晶片出口議題作證。中央社記者侯姿瑩華盛頓攝 115年12月18日"></div><p align="center"><em>美國商務部長盧特尼克17日到聯邦參議院針對輝達晶片出口議題作證。中央社記者侯姿瑩華盛頓攝 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/2000x1500_wmky_50766532865425_202612180002000000.jpg?w=1200&ssl=1&quality=75" alt="美國商務部長盧特尼克17日到聯邦參議院針對輝達晶片出口議題作證。中央社記者侯姿瑩華盛頓攝 115年12月18日"></div><p align="center"><em>美國商務部長盧特尼克17日到聯邦參議院針對輝達晶片出口議題作證。中央社記者侯姿瑩華盛頓攝 115年12月18日</em></p>
 
-（中央社記者 侯姿瑩 華盛頓17日專電）美國商務部長盧特尼克今天到聯邦參議院針對輝達晶片出口議題作證。議員抨擊，人工智慧（AI）晶片大廠輝達執行長黃仁勳婚外情對象涉嫌將晶片走私到中國，並質問黃仁勳是否將美國置於風險之中，盧特尼克說，應該對黃進行調查。
+（中央社記者 侯姿瑩 華盛頓17日專電）美國商務部長盧特尼克今天到聯邦參議院針對輝達晶片出口議題作證。議員問及該如何堵住晶片走私漏洞，盧特尼克表示，正在制定一項規定，要求晶片公司在其軟體中內建類似GPS的機制，一旦晶片進入中國，就會故障並停止運轉。
 
-盧特尼克（Howard Lutnick）今天到參議院銀行委員會作證，共和黨、民主黨議員炮火連連，聽證會進行3個多小時才結束。
+人工智慧（AI）晶片大廠輝達（NVIDIA）風波延燒之際，盧特尼克（Howard Lutnick）今天到參議院銀行委員會作證，共和黨、民主黨議員炮火連連，聽證會進行3個多小時才結束。
 
-面對議員質詢，盧特尼克表示，新加坡雲端服務業者Megaspeed有走私部分輝達（NVIDIA）先進晶片到中國，他預計該公司前高階主管黃樂（Alice Huang）很快會被起訴，還稱黃樂為「轉運者」（diverter）。
+盧特尼克表示，晶片走私到中國的情況「一直都在發生」，這就是商務部工業暨安全局（BIS）設有相當於聯邦調查局（FBI）單位的原因，試圖找出違法者。
 
-盧特尼克說，商務部工業暨安全局（BIS）的調查工作做得非常出色。他認為黃樂確實有參與晶片走私，預期黃樂會遭到起訴，但這部分交由司法部處理。
+對於議員問及該如何堵住漏洞，盧特尼克回應表示，「我們正在制定一項規定，要求晶片公司在其軟體中內建類似全球定位系統（GPS）的機制，一旦晶片進入中國，就會故障並停止運轉」。
 
-黃樂先前被指控與中國情報單位有關聯，而輝達執行長黃仁勳已經公開承認曾跟這位中國籍女商人發生婚外情。
+他指出，預計未來一個月就會看到相關進展，這是商務部發想、設計，並透過跨部會合作來堵住漏洞的方法。
 
-共和黨籍聯邦參議員班克斯（Jim Banks）抨擊，可能是全球最有權勢的執行長，竟然和Megaspeed前高階主管發生婚外情，她還把輝達生產、價值數十億美元的晶片非法走私到美國最大的對手中國。
+「華爾街日報」（WSJ）報導，輝達和其他公司近幾個月已將這類軟體納入其法規遵循計畫中。
 
-班克斯問道，「黃仁勳不該接受調查嗎？」盧特尼克回答，「當然」，如果有任何懷疑，就應該進行調查。
+此外，盧特尼克也在聽證會上表示，新加坡雲端服務業者Megaspeed有走私部分輝達先進晶片到中國，他預計該公司前高階主管黃樂（Alice Huang）很快會被起訴。
 
-另外，對於民主黨籍聯邦參議員羅徹斯特（Lisa Blunt Rochester）多次問及，黃仁勳是否將美國置於風險之中，盧特尼克回答，「我們應該對他進行調查」。
-
-同時，盧特尼克也強調，需要在美國製造晶片。
-
-盧特尼克在聽證會上被問及美國晶片出口管制時，屢次提到台灣。「事實上，我們現在談論的這所有晶片，都是在台灣製造，不是在美國製造」。
-
-他還說，「如果中國攻擊台灣，我們就會有大麻煩」，因此，「我們需要在美國製造（晶片），這非常重要」。（編輯：楊昭彥）1151218
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000001.jpg&q=75" alt="共和黨籍聯邦參議員班克斯（圖）17日在聯邦參議院銀行委員會聽證會上抨擊輝達執行長黃仁勳。中央社記者侯姿瑩華盛頓攝 115年12月18日"></div><p align="center"><em>共和黨籍聯邦參議員班克斯（圖）17日在聯邦參議院銀行委員會聽證會上抨擊輝達執行長黃仁勳。中央社記者侯姿瑩華盛頓攝 115年12月18日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：黃樂、Megaspeed、盧特尼克、人工智慧、輝達、黃仁勳、中國
-
-
----
-### 美商務部長參院作證提台灣　稱中國若攻台就麻煩大了
-
-*2026-12-18 03:28｜更新：2026-12-18 06:37｜楊昭彥*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x800_wmkn_032062914568_0.jpg&q=75" alt="針對輝達晶片出口議題，美國商務部長盧特尼克17日赴參院作證。（路透社）"></div><p align="center"><em>針對輝達晶片出口議題，美國商務部長盧特尼克17日赴參院作證。（路透社）</em></p>
-
-（中央社華盛頓17日綜合外電報導）美國商務部長盧特尼克今天赴參院作證時數度提到台灣，他在開場時直指輝達晶片是由台積電在台製造，又稱若中國真的攻擊台灣就麻煩大了，藉此強調晶片製造回流美國的重要性。
-
-盧特尼克（Howard Lutnick）遭兩黨國會議員批評未盡力阻止先進晶片流入中國，他今天出席聯邦參議院銀行委員會聽證會，就輝達（Nvidia）公司晶片出口議題作證。
-
-美國財經媒體CNBC報導，盧特尼克在開場發言中提到一項眾所皆知的事實，那就是輝達的圖形處理器（GPU）大多是在美國研發，實際晶片則是由台積電在台灣製造。
-
-盧特尼克說：「輝達是一家美國公司，設計出全球最頂尖的晶片。各位知道我們並未製造這些晶片，而且他們（輝達）也沒製造嗎？」
-
-盧特尼克重提總統川普（Donald Trump）為推動晶片製造回流美國所做的多項承諾，包括與台積電在亞利桑那州及德州合作、總值數千億美元的計畫與投資。
-
-CNBC指出，美國出口管制也適用於台灣製造的輝達H200及Blackwell等晶片，但盧特尼克的發言凸顯出，川普政府在半導體產業的主要目標，在於推動美國本土生產。
-
-盧特尼克表示：「這就是我們川普政府對晶片安全的定義。」
-
-他隨後在面對共和黨籍聯邦參議員克芮麥（Kevin Cramer）的問題時又說：「如果中國真的攻擊台灣，我們就麻煩大了。我們必須在美國製造。」（編譯： 楊昭彥 ）1151218
+黃樂先前被指控與中國情報單位有關聯，而輝達執行長黃仁勳已經公開承認曾跟這位中國籍女商人發生婚外情。（編輯：楊昭彥）1151218
 
 ---
 
@@ -1176,31 +1126,29 @@ CNBC指出，美國出口管制也適用於台灣製造的輝達H200及Blackwell
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：盧特尼克、美國、台積電、輝達、川普、中國
+標籤：黃樂、Megaspeed、盧特尼克、人工智慧、聯邦調查局、輝達、黃仁勳、中國
 
 
 ---
-### 川普否決艾普斯坦檔案公開法案　遭美眾院壓倒性推翻
+### 長鑫存儲、DeepSeek未列黑名單　美商務部長歸咎貿易團隊
 
-*2026-12-18 02:06｜楊昭彥*
+*2026-12-18 04:19｜楊昭彥*
 
-（中央社華盛頓17日綜合外電報導）由共和黨掌控的美國聯邦眾議院今天推翻總統川普對一項法案的否決，凸顯川普在華府的影響力下降。該法案將迫使川普政府公布更多與已故性犯罪者艾普斯坦有關的檔案。
+（中央社華盛頓17日綜合外電報導）美國商務部長盧特尼克今天告訴聯邦參議員，他沒推動將中國長鑫存儲與深度求索（DeepSeek）列入貿易黑名單的計畫，是因為川普政府的貿易團隊阻擋這些措施。
 
-路透社報導，眾議院以415票贊成、5票反對，跨過推翻總統否決所需的2/3門檻，反映共和、民主兩黨議員均大力支持。參議院共和黨領袖圖恩（John Thune）也說，參院將在眾院表決之後「盡快」進行表決。
+路透社先前報導，商務部暫緩將DeepSeek、長鑫存儲及其他100多家被認定構成國安風險的企業列入貿易黑名單。
 
-川普（Donald Trump）第2任期的頭兩年，國會對他異常順從，將支出、關稅及其他原屬國會職權範圍的權力讓給川普。今天的表決堪稱共和黨掌控的國會罕見做出反抗，也可能是眾院今年最後幾項行動之一，而民主黨將於明年1月接掌控制權。
+盧特尼克（Howard Lutnick）今天到聯邦參議院銀行委員會就輝達（Nvidia）公司晶片出口議題作證。他對該委員會表示：「貿易團隊負責處理與中國的貿易關係。」
 
-川普在社群媒體上表示，他將「一次又一次」否決這項法案。不過，美國憲法並不允許這麼做。根據憲法，國會一旦推翻總統否決，法案就會自動成為法律。
+根據盧特尼克的說法，無論國務院、商務部、能源部、戰爭部就增列商務部主導的貿易黑名單作何決定，包括將中國人工智慧（AI）巨擘DeepSeek及中國晶片製造商長鑫存儲列入名單的計畫，「都遭到貿易團隊否決，因為他們當時正在與中國談協議」。
 
-艾普斯坦（Jeffrey Epstein）的案件是國會兩黨少數能達成共識的議題之一。民主與共和黨聯手施壓，要求川普政府公布手中數以百萬頁計的艾普斯坦相關資料。
+路透社分析，盧特尼克的最新發言顯示，他為輝達晶片被走私至中國一事卸責的對象，已從民主黨籍前總統拜登（Joe Biden），轉向美國總統川普（Donald Trump）自家的貿易團隊。
 
-艾普斯坦生前是富裕金融家，在因聯邦性販運罪名被捕之前，曾與川普及其他政商名流往來數十年。他2019年在獄中候審期間死亡，死因被判定為自殺。
+不過，商務部的行動也受到川普本人對中國立場軟化掣肘。北京去年宣布限制稀土礦物出口後，川普對中國的態度轉趨和緩。稀土是全球製造業的重要原料，供應掌握在中國手中。
 
-帶頭推動強制公開檔案的共和黨眾議員馬西（Thomas Massie）在眾院辯論時質問：「我們是太監嗎？我們有任何實權嗎？還是只能認命，寫寫措辭強硬的信函而已？」
+目前美國與新加坡當局正在調查新加坡資料中心業者Megaspeed，釐清該公司是否涉嫌將輝達先進AI晶片轉運至中國。消息曝光後，盧特尼克與商務部一直遭受抨擊。
 
-眾院辯論川普的否決案之際，川普政府的商務部長盧特尼克（Howard Lutnick）正在參院銀行委員會聽證會上，面對兩黨議員的尖銳質詢。議員們不滿商務部未採取更多措施，阻止人工智慧（AI）晶片被走私至中國。
-
-路透社分析，國會大廈兩側發生的這兩起事件，凸顯出隨著民主黨即將在明年1月掌控參眾兩院，川普的政治地位正在下滑。（編譯： 楊昭彥 ）1151218
+輝達執行長黃仁勳也坦承與Megaspeed前執行長黃樂（Alice Huang）有婚外情。一些美國官員指稱黃樂與中國情報單位有關聯，北京則予以否認。路透社未能聯繫上黃樂取得回應。（編譯： 楊昭彥 ）1151218
 
 ---
 
@@ -1218,7 +1166,61 @@ CNBC指出，美國出口管制也適用於台灣製造的輝達H200及Blackwell
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：馬西、人工智慧、參議院、美國聯邦眾議院、艾普斯坦、川普
+標籤：Megaspeed、長鑫存儲、深度求索、盧特尼克、人工智慧、美國商務部、輝達、黃仁勳、拜登、川普
+
+
+---
+### 英相柏南提重塑國家10年計畫　上議院改革入列
+
+*2026-12-18 03:56｜劉文瑜*
+
+（中央社倫敦17日綜合外電報導）英國首相柏南（Andy Burnham）今天公布「重塑」英國10年計畫，包括廢除現行未經選舉產生的上議院、將經營不善的自來水公司收歸國有，以及全面改革住宅政策。
+
+法新社報導，柏南承諾要為國家「注入新動力」，重現英國2012年主辦奧運時的樂觀氛圍。他表示，這項計畫將確保英國從根本上重新整頓。
+
+自今年7月上任以來，柏南領導的工黨（Labour Party）政府承諾將以一個代表英國各構成國與各地區的「參議院」來取代歷史悠久的國會上議院。
+
+參議院成員將由下一次大選的投票產生，英國下一次大選預計要到2029年才會舉行。
+
+英國上議院目前由800名「貴族」成員組成，其中大多數是由卸任首相任命的終身職。
+
+唐寧街（Downing Street）表示，這項改革將帶來「更公平、更強健的民主制度」，因為現行上議院「未經選舉產生，也無須向選民負責」。
+
+這項改革可能在國會引發曠日持久的爭論，也促使白金漢宮罕見出面表態，關切如何保留上議院現有優勢，包括議員專業經驗與對法案的審查能力。
+
+柏南提出長達200頁的「英國希望」（Hope for Britain）計畫，聲稱相關政策已有完整財源支應，但未提出具體細節。
+
+現年56歲的柏南在上任首日便承諾，將於今年底前提出這項10年計畫，並表示該計畫將有助英國實現40年來最大幅度變革。
+
+英國保守黨（Conservative Party）黨魁巴登諾克（Kemi Badenoch）批評這項計畫，說這「只不過是空想」。
+
+巴登諾克表示，這項計畫根本沒有正視英國面臨的主要問題和其嚴重程度，例如國家安全與日益膨脹的社會福利支出。她說，柏南提出的計畫不僅無法提高國防支出，也無法阻止福利支出拖垮國家。
+
+柏南提出的政策還包括增加社會住宅供給、調降火車票價，以及允許政府接管經營不善的自來水公司。他說，取消一項碳捕捉計畫可釋出200億英鎊，用於住宅政策，此外政府已編列400億英鎊改善住宅部門。
+
+在英國與歐盟（EU）關係方面，這項計畫提出幾種不同選項，包括維持現行模式，在可行範圍內改善雙邊關係、加入歐盟單一市場或關稅同盟，或尋求重新加入歐盟。政府將在下屆大選前公布優先採取的方向。
+
+柏南也宣布打算投入數十億英鎊，建立一套民眾使用時無須自付費用的社會照護制度。
+
+此外，唐寧街表示，英國將建立人工智慧（AI）自主能力，並「成為全球主要晶片製造國之一，生產AI運作所仰賴的晶片。（編譯： 劉文瑜 ）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：柏南、人工智慧、國會上議院、參議院、英國、保守黨、社會住宅、歐盟、工黨
 
 
 ---

@@ -198,7 +198,7 @@
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -667,6 +667,8 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 日本海洋研究开发机构今年2月宣布，深海探测船“地球”号成功从南鸟岛近海水深约5600米的海底采集到含稀土的淤泥。计划通过精炼试验等，到2028年3月包括经济效益在内进行评估。高市今年6月在综合海洋政策总部会议上指示相关阁僚等称：“希望迅速推进产业规模的开发验证。”
 
 木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75" alt="Image 7: 木合塔尔 哈力木拉"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -1946,6 +1948,78 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 
 ---
+### 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？
+
+*2026-12-16 09:32*
+
+09:32, 16 12月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫在迈阿密出席二十国集团（G20）峰会第二天期间日程紧凑。托卡耶夫首先出席了关于发展“特朗普国际和平与繁荣之路”（TRIPP）交通项目的联合宣言签署仪式，随后在G20领导人峰会第二阶段会议上发表讲话，并同多位领导人举行双边会晤。
+
+在TRIPP多边宣言签署仪式上，托卡耶夫就阿塞拜疆总统伊利哈姆·阿利耶夫和亚美尼亚总理尼科尔·帕希尼扬的建设性立场表达了看法。
+
+> “我对为实现和平而迈出妥协果敢步伐的朋友们——阿塞拜疆和亚美尼亚领导人怀有崇高敬意。这是我们多年来一直期盼的。哈萨克斯坦一贯支持旨在促成两个友好国家实现和解的任何努力。我们曾多次提供平台，供两国外长开展直接谈判。”托卡耶夫说。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/3087e0b9-8965-4ad1-88e3-a507900af5ab.webp?w=800&ssl=1&quality=75" alt="Image 1: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 1: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+Фото: Ақорда
+
+托卡耶夫表示，哈萨克斯坦准备增加经由“特朗普路线”的货运量，这将为“中间走廊”的发展注入新动力。
+
+> “此外，我们还可以直接参与‘特朗普路线’的开发。我们的大型企业已准备好承担铁路和公路建设工作，同时还能供应机车车辆、铁路所需设备及建筑材料。不仅如此，如有需要，我们愿在阿斯塔纳设立区域协调办公室，统筹参与各方的工作。这一战略平台将有助于促进区域互联互通、吸引投资，并推动中亚与高加索基础设施建设。”
+
+仪式最后，托卡耶夫向美国总统唐纳德·特朗普授予了哈萨克斯坦最高国家奖章——“金鹰”勋章。托卡耶夫谈及这一勋章的寓意时表示，在哈萨克斯坦人民的认知中，雄鹰象征着自由、强大力量与崇高精神。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/8e8c0067-42a4-4582-a093-2abc99e6075e.webp?w=800&ssl=1&quality=75" alt="Image 2: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 2: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+美国总统特朗普特别强调了哈萨克斯坦和乌兹别克斯坦对这条计划于2027年正式开通的交通路线所作的贡献。
+
+> “我很高兴地宣布，哈萨克斯坦和乌兹别克斯坦这两个伟大的国家已承诺投入超过3.5亿美元，用于‘特朗普路线’沿线铁路及其他重大基础设施建设，并确保至少1100万吨的货运量。1100万吨是一个极其庞大的规模。我要感谢托卡耶夫总统和米尔济约耶夫总统作出这些重要承诺。我们将携手确保这一繁荣经济区取得成功，造福各方民众。”特朗普说。
+
+阿塞拜疆总统阿利耶夫在谈及“特朗普路线”框架下的后续合作时表示：
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/60baf33a-ca8e-482c-97ee-b719f2cfb4c6.webp?w=800&ssl=1&quality=75" alt="Image 3: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 3: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+> “我认为，为了不浪费时间，将我们即将签署的项目、这份政治宣言——即特朗普宣言转化为实际行动，应当考虑成立一个常设工作组，即某种咨询委员会。为了确保这一进程在短期内顺利推进，有必要定期召开该咨询委员会的会议，或许每年至少一次，审议与贸易、技术和政治发展相关的所有问题。”
+
+土耳其总统雷杰普·塔伊普·埃尔多安表示完全支持TRIPP倡议。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/27dc0f57-b791-4506-8add-40ceb015aab4.webp?w=800&ssl=1&quality=75" alt="Image 4: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 4: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+> “这是一个契合我们在南高加索问题上立场与愿景的项目。对此我们毫无疑问。核心目标是实现阿塞拜疆与亚美尼亚之间的持久和平，今后我们也将继续支持这一方向上的所有倡议。TRIPP项目意义重大，因为它有助于加强地区国家间的联系，这与我们推动全区域交通物流互联互通的理念高度一致。”埃尔多安说。
+
+阿塞拜疆总统阿利耶夫、亚美尼亚总理帕希尼扬、土耳其总统埃尔多安以及乌兹别克斯坦总统沙夫卡特·米尔济约耶夫出席了TRIPP仪式。
+
+托卡耶夫还在由特朗普主持的G20峰会“丰富的能源资源”专场会议上发言，向与会者阐述了哈萨克斯坦在全球能源安全问题上的立场。
+
+> “欧盟进口石油的约13%以及全球铀产量的约40%来自哈萨克斯坦。仅去年一年，哈萨克斯坦就提供了美国核电工业所需铀的28%。我们与雪佛龙、埃克森美孚、埃尼、壳牌、道达尔能源等石油巨头，以及中国和俄罗斯企业开展的长期合作清楚表明，长期投资与互信能够带来怎样的成果。”托卡耶夫说。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/2a82a174-9e2f-47eb-8e8f-9158078b6f05.webp?w=800&ssl=1&quality=75" alt="Image 5: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 5: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+谈及本国能源部门发展规划，托卡耶夫表示：
+
+> “哈萨克斯坦的目标是在2029年前确保国内储备的可靠性，并全面满足电力需求。为此，我们已启动发电厂和电网现代化改造，推广应用‘清洁煤’技术，扩大太阳能和风能利用规模，并规划建设核电站，同时也在研究小型模块化反应堆的潜力。为防范未来可能出现的核燃料短缺，我们计划建立150吨铀的国家战略储备。”
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/025e1003-07ce-43b1-92a7-49f1df3b297f.webp?w=800&ssl=1&quality=75" alt="Image 6: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 6: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+此外，托卡耶夫建议G20将水安全与能源安全作为整体性议题统筹研究，并表示哈方愿分享中亚地区积累的经验。
+
+中国、英国、日本、巴西、墨西哥、韩国等国领导人也在该场会议上发了言。
+
+托卡耶夫在G20峰会第二天会见了欧盟委员会主席乌尔苏拉·冯德莱恩，强调深化同主要经贸伙伴欧盟的战略伙伴关系。冯德莱恩指出，应稳步落实已达成的协议，为哈萨克斯坦与欧洲国家的伙伴关系充实新内涵。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/c1348808-8f07-4fa7-a410-9e97c637e0c8.webp?w=800&ssl=1&quality=75" alt="Image 7: 2027 жыл Қазақстан мен Еуропа одағының әріптестік жылы болмақ"></div><p align="center"><em>Image 7: 2027 жыл Қазақстан мен Еуропа одағының әріптестік жылы болмақ</em></p>
+
+在与法国总统埃马纽埃尔·马克龙会晤时，托卡耶夫重点谈及在能源、工业、农业、制药、人工智能及数字化领域深化合作的机遇。马克龙高度评价双边关系发展势头，认为进一步巩固合作潜力巨大。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/614671fe-1873-470d-ab91-1ae4779bad1a.webp?w=800&ssl=1&quality=75" alt="Image 8: Президенттер"></div><p align="center"><em>Image 8: Президенттер</em></p>
+
+托卡耶夫还同英国首相安迪·伯纳姆举行会晤，就能源、关键矿产、先进技术和人工智能领域的投资合作前景交换意见。会晤结束时，双方确认愿加强两国战略伙伴关系，并商定在双方方便的时候安排互访。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/b34ab7bf-8249-4ddd-af0b-1bd8ed2e8e7c.webp?w=800&ssl=1&quality=75" alt="Image 9: Энди Бёрнем"></div><p align="center"><em>Image 9: Энди Бёрнем</em></p>
+
+
+---
 ### “特朗普路线”发展联合宣言签署 托卡耶夫提出在阿斯塔纳设立区域办公室
 
 *2026-12-15 22:46*
@@ -2159,6 +2233,40 @@ Photo credit: Yuz.uz
 过去五年间，哈萨克斯坦计算机、电子及光学设备制造领域的固定资产投资额增长近两倍，从2020年的50亿坚戈增至2025年的144亿坚戈。分析人士认为，行业投资动态主要取决于新企业的投建以及现有产线的扩建。
 
 独立35年来，哈萨克斯坦实现了从最初接入互联网到研发本土数字解决方案、应用人工智能以及建设超级计算机基础设施的跨越。关于科技如何改变国家经济与民众日常生活，详见哈萨克国际通讯社相关专题报道。
+
+
+---
+### 阿克套至埃里温直飞航线正式开通 每周执飞两班
+
+*2026-12-17 10:19*
+
+10:19, 17 12月 2026
+
+（哈萨克国际通讯社讯）据哈通社驻埃里温记者报道，12月16日，哈萨克斯坦阿克套至亚美尼亚首都埃里温直飞航线开通仪式在兹瓦尔特诺茨国际机场举行。
+
+此次新航线的开通恰逢哈萨克斯坦独立日。
+
+当天13时20分，由哈萨克斯坦飞狮航空（FlyArystan）执飞的首班航班从阿克套飞抵埃里温兹瓦尔特诺茨国际机场。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/4c0552b3-e278-4697-ac73-cc739bc8759f.webp?w=800&ssl=1&quality=75" alt="Image 1: Қазақстан мен Арменияны байланыстыратын жаңа әуе бағыты ашылды"></div><p align="center"><em>Image 1: Қазақстан мен Арменияны байланыстыратын жаңа әуе бағыты ашылды</em></p>
+
+Фото: Әлихан Асқар/Kazinform
+
+哈萨克斯坦外交官、航空公司代表及机场工作人员出席了首航迎接仪式，对首班航班的乘客和机组人员表示欢迎。
+
+仪式上，与会人士指出，新航线的开通将为进一步加强两国合作、深化旅游领域交流注入新的动力。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/e3dc154c-fd96-4c6e-a82f-ae1e95028624.webp?w=800&ssl=1&quality=75" alt="Image 2: Қазақстан мен Арменияны байланыстыратын жаңа әуе бағыты ашылды"></div><p align="center"><em>Image 2: Қазақстан мен Арменияны байланыстыратын жаңа әуе бағыты ашылды</em></p>
+
+乘客们也对新航线的开通表示欢迎，认为这一航线为两国民众出行提供了更加便捷、经济的选择。
+
+> ——我们希望阿克套至埃里温的定期航班能够为两国公民出行提供更多便利，增进两国人民之间的相互了解，推动双边关系进一步发展。目前，阿拉木图至埃里温、阿斯塔纳至埃里温航线均已开通，阿克套至埃里温航线将进一步完善两国间的航空交通网络。——哈萨克斯坦驻亚美尼亚临时代办阿里汗·艾哈迈托夫（Әлихан Ахметов）表示。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/90f6af62-d95a-490a-874c-08161e5293ae.webp?w=800&ssl=1&quality=75" alt="Image 3: Қазақстан мен Арменияны байланыстыратын жаңа әуе бағыты ашылды"></div><p align="center"><em>Image 3: Қазақстан мен Арменияны байланыстыратын жаңа әуе бағыты ашылды</em></p>
+
+值得一提的是，该航线由哈萨克斯坦驻亚美尼亚大使馆倡议开通，并获得了使馆的积极支持。
+
+据航空公司介绍，阿克套至埃里温航线计划每周执飞两班，分别于周三和周五运营，机票价格为2.7万坚戈起。
 
 
 ---
@@ -2938,7 +3046,7 @@ Photo credit: Yuz.uz
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -3017,8 +3125,6 @@ Photo credit: Yuz.uz
 分析人士指出，新关税措施不仅将影响巴西出口企业，也将增加美国进口商的采购成本。美国企业可能需要以更高价格采购巴西商品，或寻找新的供应来源。而对于巴西企业而言，如何维持美国市场份额并加快开拓其他国际市场，将成为当前面临的重要挑战。
 
 木合塔尔 木拉提 编译
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -3114,11 +3220,17 @@ Photo credit: Anadolu Agency
 ---
 ### 美国连续第九晚对伊朗发动打击
 
-*2026-07-20 07:45｜达娜 努尔巴克提*
+*2026-07-20 07:45*
+
+中文
+
+* 分析
+
+07:45, 20 7月 2026
 
 （哈萨克国际通讯社讯）美国军方已开始对伊朗境内目标实施新一轮打击。美国中央司令部7月19日发布了相关消息。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261007171016im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-13/c9e22b4e-470d-4be2-8e9f-08d8f3ea2e6a.webp?w=800&quality=75" alt="США и Иран обменялись новыми ударами"></div><p align="center"><em>США и Иран обменялись новыми ударами</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-13/c9e22b4e-470d-4be2-8e9f-08d8f3ea2e6a.webp?w=800&ssl=1&quality=75" alt="Image 7: США и Иран обменялись новыми ударами"></div><p align="center"><em>Image 7: США и Иран обменялись новыми ударами</em></p>
 
 Фото: CENTCOM
 
@@ -3126,7 +3238,9 @@ Photo credit: Anadolu Agency
 
 声明称，美方希望通过此次行动进一步削弱伊朗用于袭击霍尔木兹海峡商船的军事能力。
 
-Legacy multi-author rendering via news.Authors removed
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3194,7 +3308,7 @@ Legacy multi-author rendering via news.Authors removed
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -3684,7 +3798,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
