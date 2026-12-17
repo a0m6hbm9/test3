@@ -39,6 +39,16 @@ def _load(name):
     return mod
 
 
+class UrlHostnameSafetyTests(unittest.TestCase):
+    def test_hostname_matching_rejects_embedded_domain_text(self):
+        from rss_imageopt import _hostname_matches, _url_hostname
+
+        self.assertTrue(_hostname_matches(_url_hostname("https://images.substackcdn.com/a.jpg"), "substackcdn.com"))
+        self.assertFalse(_hostname_matches(_url_hostname("https://substackcdn.com.evil.example/a.jpg"), "substackcdn.com"))
+        self.assertTrue(_hostname_matches(_url_hostname("https://cdn.googleusercontent.com/a.jpg"), "googleusercontent.com"))
+        self.assertFalse(_hostname_matches(_url_hostname("https://googleusercontent.com.evil.example/a.jpg"), "googleusercontent.com"))
+
+
 validate_feeds = _load("validate_feeds")
 
 try:
