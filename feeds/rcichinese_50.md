@@ -1,8 +1,72 @@
+### 加強密碼，怎樣做？
+
+*2026-12-17 22:49*
+
+除了密碼管理器外，雙因素或多因素身份驗證亦十分有效。專家指，這尤如為家門加上第二把鎖。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+聯邦政府正敦促加拿大人使用密碼管理器。 照片： (Dado Ruvic/Illustration/Reuters)
+
+照片： (Dado Ruvic/Illustration/Reuters)
+
+在大型網絡攻擊危機日增下 ，聯邦政府正敦促加拿大人使用密碼管理器。
+
+聯邦政府在周二發布一份 應急清單 ，協助民眾應對銀行、通信、公用事業和其他基本服務一旦中斷時的應變。
+
+專家表示，密碼管理器雖然萬全，但絕對是個好主意。
+
+安大略省倫敦市的技術分析師利維（Carmi Levy）表示，大眾在設置密碼時往往養成不良習慣，如常在多個系統上使用相同密碼、久久不更改密碼，或使用易于被猜到的密碼，如伴侶或寵物名字。
+
+他說，密碼管理器可為每個賬戶生成復雜且唯一的密碼。
+
+自己手動完成會十分耗費精力、坦白說令人厭煩的過程，沒有人愿意去做 ，利維說。所以密碼管理器這集中且易于管理的方式，解決了典型的密碼弱點。
+
+當然，你仍需為管理密碼管理器這個應用本身建立一個密碼。
+
+多倫多技術分析師科塔克（Ritesh Kotak）建議，如果把這個密碼記下來，應使用陌生人無法破譯的密碼系統。
+
+科塔克說： 密碼管理器的密碼，必須是你知道的最強的密碼。
+
+密碼管理器并非堅不可摧。最知名的管理器之一LastPass在2022年遭受了大規模數據泄露。加拿大龍頭1Password上月亦遭到攻擊，不過攻擊并未觸及存放加密密碼的保險庫。
+
+利維說，加密絕對有需要，這樣若黑客真的入侵成功， 他們看到的也只是一堆亂碼 。
+
+有人或會認為，把所有密碼都放在一個地方可能更加危險，但利維說，這雖非萬全，但仍比其他選擇要好。
+
+科塔克將這比作銀行把你的錢存放在安全的保險庫里。
+
+他說： 銀行金庫有可能被攻破嗎？當然有可能。但這比把錢藏在床墊下面，或者好幾個床墊下面要安全得多。密碼管理器也是如此。
+
+科塔克表示，近期出現加密技術被破解，使雙因素或多因素身份驗證更見其效用。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/empreinte-doigts-digitales.jpg?w=800&ssl=1&quality=75" alt="指紋。"></div><p align="center"><em>指紋。</em></p>
+
+近期出現加密技術被破解，使雙因素或多因素身份驗證更見其效用。 照片：iStock
+
+近期出現加密技術被破解，使雙因素或多因素身份驗證更見其效用。
+
+這是指增加另一層如指紋或面部識別的保護，以授予賬戶的訪問權限。那樣，即使有人設法找到你的密碼，他們仍然無法登入取得任何信息。
+
+AI公司和政府官員一直在警告，目前技術快要破解現代加密系統，因此額外的安全層成為必須。
+
+里賈納的網絡安全顧問、咨詢公司 Aleus Consulting Group創始人施密特（Brennen Schmidt）表示，選擇密碼管理器時須細心研究，以確保服務來自信譽良好的機構。
+
+他表示，把最關鍵的密碼放在管理器之外并無不可，但堅記這些密碼必須夠復雜而且你能記住。
+
+他說： 有些人不想把銀行密碼放進去，他們把密碼設置得非常復雜并記到腦中。那是永遠不會進入密碼管理器的東西。
+
+這取決于每個人對個人信息有多謹慎 、是否喜歡這樣做以及其個人面對的特定威脅。
+
+Kevin Maimann de CBC News, adaptation en chinois par Donna Chan.
+
+
+---
 ### 美國商務部長阻止英偉達芯片流入中國被斥失職，參議員：是無能，還是腐敗？
 
 *2026-12-17 21:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/howard-lutnick-temoignage-senat-nvidia.JPG?w=800&ssl=1&quality=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
 
 美國商務部長盧特尼克（Howard Lutnick）強烈否認部門處理芯片流入中國有誤。 照片：Reuters / Kevin Lamarque
 
@@ -34,7 +98,7 @@
 
 如果中國攻擊臺灣，我們就麻煩了。我們需要在美國本土制造。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnvidia-jensen-huang-puces-ia-cpu-gpu-vera.jpg&q=75" alt="英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。"></div><p align="center"><em>英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/nvidia-jensen-huang-puces-ia-cpu-gpu-vera.jpg?w=800&ssl=1&quality=75" alt="英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。"></div><p align="center"><em>英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。</em></p>
 
 英偉達（Nvidia）創始人兼首席執行官黃仁勛在拉斯維加斯舉行的2026年國際消費電子展上展示其新款人工智能芯片。 照片：Getty Images / PATRICK T. FALLON
 
@@ -60,7 +124,7 @@
 
 盧特尼克非但否認部門處理有誤，否認事件與私利有關，反指他任內，商務部已加強出口管制的執法力度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fwarren-1.jpg&q=75" alt="美國參議員沃倫（Elizabeth Warren）。"></div><p align="center"><em>美國參議員沃倫（Elizabeth Warren）。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/warren-1.jpg?w=800&ssl=1&quality=75" alt="美國參議員沃倫（Elizabeth Warren）。"></div><p align="center"><em>美國參議員沃倫（Elizabeth Warren）。</em></p>
 
 美國參議員沃倫（Elizabeth Warren） 照片：Radio-Canada / Raphaël Bouvier-Auclair
 
@@ -82,7 +146,7 @@ Sarah Petz, Jeff Lagerquist et Mark Gollom de CBC News. Adaptation en chinois pa
 
 *2026-12-17 17:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-10644.JPG&q=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mark-carney-10644.JPG?w=800&ssl=1&quality=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
 
 在記者會上被問及為何仍將對本國網絡安全構成威脅的中國視為戰略伙伴時，卡尼說加拿大以此通過對話，可擁有談判籌碼。 照片：La Presse canadienne / Adrian Wyld
 
@@ -124,7 +188,7 @@ Reuters et la Presse canadienne. Adaptation en chinois par Donna Chan.
 
 *2026-12-16 00:04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/a-girl-w-sign.jpg?w=800&ssl=1&quality=75" alt="sign"></div><p align="center"><em>sign</em></p>
 
 蒙特利爾聲援梁杰財游行中，一名女生手持“為梁杰財討回公道的牌子”。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -164,7 +228,7 @@ Reuters et la Presse canadienne. Adaptation en chinois par Donna Chan.
 
 避免 族裔中心 思維 夏明教授表示，聲援梁杰財的抗議游行中，人們打出旗幟鮮明的口號，要爭取安全的公共空間，維護地鐵安全 —— 這是每個紐約人都關注的，這就是普世價值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fxia-ming.JPG&q=75" alt="xia ming"></div><p align="center"><em>xia ming</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/xia-ming.JPG?w=800&ssl=1&quality=75" alt="xia ming"></div><p align="center"><em>xia ming</em></p>
 
 紐約城市大學政治學教授夏明在臺灣觀選。 照片：Radio-Canada / submitted by Xia Ming
 
@@ -216,6 +280,10 @@ Reuters et la Presse canadienne. Adaptation en chinois par Donna Chan.
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
+
 《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
 
 
@@ -224,7 +292,7 @@ Reuters et la Presse canadienne. Adaptation en chinois par Donna Chan.
 
 *2026-12-16 20:56*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-54410.JPG&q=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mark-carney-54410.JPG?w=800&ssl=1&quality=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
 
 總理卡尼表示，C-39號法案是其政府所提出影響力最深遠的經濟立法。 照片：Reuters / Florence Lo
 
@@ -244,7 +312,7 @@ C-39號法案自然引來原住民社區、環保組織和工會的強烈抵制�
 
 上周，數千人在渥太華舉行示威譴責法案，當時恰逢第一民族大會（Assemblée des Premières Nations）舉行特別年會。原住民社區代表甚至暫停了會議議程，加入抗議人群。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fbill-c-39.png&q=75" alt="人們舉行反對通過C-39號法案的抗議。"></div><p align="center"><em>人們舉行反對通過C-39號法案的抗議。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/bill-c-39.png?w=800&ssl=1&quality=75" alt="人們舉行反對通過C-39號法案的抗議。"></div><p align="center"><em>人們舉行反對通過C-39號法案的抗議。</em></p>
 
 上周，國會山舉行反對通過C-39號法案的抗議。 照片：(Justin Tang/The Canadian Press)
 
@@ -276,7 +344,7 @@ Patrick MacIntyre de Radio-Canada, the Canadian Press, adaptation en chinois par
 
 *2026-12-16 19:43*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fgouvernement-federal-drapeau-canada-fonctionnaires.jpg&q=75" alt="加拿大國旗。"></div><p align="center"><em>加拿大國旗。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/gouvernement-federal-drapeau-canada-fonctionnaires.jpg?w=800&ssl=1&quality=75" alt="加拿大國旗。"></div><p align="center"><em>加拿大國旗。</em></p>
 
 聯邦政府近日發布了應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。 照片：La Presse canadienne / Sean Kilpatrick
 
@@ -290,7 +358,7 @@ Patrick MacIntyre de Radio-Canada, the Canadian Press, adaptation en chinois par
 
 就 應急現金 的金額是多少，財務專家指數字各人不同。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-premiere%2F16x9%2Ffinances-personnelles-faillites-billets-argent-budget-main-generique-tum-10-11-23.jpg&q=75" alt="手上拿著紙幣。"></div><p align="center"><em>手上拿著紙幣。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-premiere/16x9/finances-personnelles-faillites-billets-argent-budget-main-generique-tum-10-11-23.jpg?w=800&ssl=1&quality=75" alt="手上拿著紙幣。"></div><p align="center"><em>手上拿著紙幣。</em></p>
 
 安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力。 照片：Radio-Canada / Jean-François Fortier
 
@@ -299,6 +367,8 @@ Patrick MacIntyre de Radio-Canada, the Canadian Press, adaptation en chinois par
 照片：Radio-Canada / Jean-François Fortier
 
 安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力，直到管理個人財務的關鍵系統恢復正常，因此每人皆不盡相同。
+
+政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
 
 滑鐵盧大學（University of Waterloo）政治學教授亨斯特拉（Daniel Henstra）表示： 政府發布這項建議的原因，是因為政府沒有能力在第一時間迅速觸達每個人，因此三天是在外部援助到達前的最短自持時間。
 
@@ -310,7 +380,7 @@ Patrick MacIntyre de Radio-Canada, the Canadian Press, adaptation en chinois par
 
 除了實用指引外，政府還于周二發布計劃，旨在加強聯邦網絡防御、保護關鍵基礎設施、促進全國范圍內的協作，并幫助加拿大民眾提升應對數字服務中斷的能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fgary-anandasangaree-nathalie-provost.JPG&q=75" alt="公共安全部長阿南達桑加里（Gary Anandasangaree）。"></div>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/gary-anandasangaree-nathalie-provost.JPG?w=800&ssl=1&quality=75" alt="公共安全部長阿南達桑加里（Gary Anandasangaree）。"></div>
 
 公共安全部長阿南達桑加里（Gary Anandasangaree）。 照片：La Presse canadienne / Adrian Wyld
 
@@ -332,7 +402,7 @@ The Canadian Press et Sara Jabakhanji de CBC News. Adaptation en chinois par Don
 
 *2026-12-16 16:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-temoingage-congres-etats-unis-26165.JPG&q=75" alt="黃仁勛。"></div><p align="center"><em>黃仁勛。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jensen-huang-temoingage-congres-etats-unis-26165.JPG?w=800&ssl=1&quality=75" alt="黃仁勛。"></div><p align="center"><em>黃仁勛。</em></p>
 
 《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。 照片：Reuters / Eric Lee
 
@@ -377,56 +447,6 @@ The Canadian Press et Sara Jabakhanji de CBC News. Adaptation en chinois par Don
 美國當局已 起訴一名中國商人 ，指控其在為Megaspeed工作期間試圖向中國走私英偉達的高性能芯片。
 
 Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adaptation en chinois par Donna Chan.
-
-
----
-### 兩加籍機師死亡事故，紐約機場兩空中交通管制員被解雇
-
-*2026-12-16 15:29*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fair-canada-laguardia.JPG&q=75" alt="調查人員在檢查與地面車輛相撞的客機。"></div><p align="center"><em>調查人員在檢查與地面車輛相撞的客機。</em></p>
-
-2026年3月23日，美國調查人員在紐約拉瓜迪亞機場（LaGuardia Airport）檢查與地面車輛相撞的加拿大航空快運（Air Canada Express）客機。 照片：Reuters / Shannon Stapleton
-
-2026年3月23日，美國調查人員在紐約拉瓜迪亞機場（LaGuardia Airport）檢查與地面車輛相撞的加拿大航空快運（Air Canada Express）客機。
-
-照片：Reuters / Shannon Stapleton
-
-今年三月紐約拉瓜迪亞機場（LaGuardia Airport）發生的加航客機撞上正穿越跑道的消防車，導致機上兩名飛行員遇難的事故，兩名空中交通管制員因在事故當晚提前一小時離開塔臺而被解雇。
-
-由于兩人早退，塔臺內僅余另兩人負責指揮較平日更密集的航班，同時還要處理地面另一架飛機的緊急情況。
-
-今年三月在拉瓜迪亞機場發生的34年來首宗致命墜機事故，一班載有72名乘客和4名機組人員的加航班機，在 降落機場時撞上跑道上一輛消防車 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcamion-pompiers-accident-avion-air-canada-laguardia.jpg&q=75" alt="與飛機相撞的消防車。"></div><p align="center"><em>與飛機相撞的消防車。</em></p>
-
-與飛機相撞的消防車，當時正前去救援另一架報告出現“異味”的客機。 照片：Getty Images / AFP / TIMOTHY A. CLARY
-
-與飛機相撞的消防車，當時正前去救援另一架報告出現“異味”的客機。
-
-照片：Getty Images / AFP / TIMOTHY A. CLARY
-
-喪生的加拿大航空飛行員為來自魁北克的福雷斯特（Antoine Forest）和來自安大略的副駕駛岡瑟（Mackenzie Gunther）。
-
-美國交通部監察長辦公室周二在一份備忘錄中宣布了解雇決定，稱這兩名沒有被公開身份的管制員，在3月22日 未等到規定班次結束便提前離開了工作設施，在事故發生時不在現場 。
-
-備忘錄稱，針對考勤卡欺詐的整體調查，另有四名工作人員也被解雇。官方未說明這四人的工作地點。
-
-美國交通部將于下月啟動對考勤卡政策的審計。
-
-這架從蒙特利爾起飛的加拿大航空CRJ900支線客機當時載有76人。事故造成39人被送往醫院，其中6人傷勢嚴重。
-
-美國國家運輸安全委員會（U.S. National Transportation Safety Board）仍在對相撞事故進行調查。除了塔臺人員配置問題外，也發現了其他幾個可能導致事故的因素。
-
-根據該委員會四月發布的初步報告顯示，與客機相撞的消防車上的消防員曾聽到空中交通管制員喊道 停下，停下，停下 ，但最初并不清楚警告是發給誰的。
-
-就在聽到 停下 的幾秒鐘前，一名管制員曾批準消防車穿越跑道，但消防車在相當于橫向交通停車標志的警示燈仍亮著時，便開始行駛。
-
-初步報告又指出，由于該消防車未安裝應答器，控制塔臺的地面監控系統無法可靠地確定其位置， 未能預測到 其與正在降落的客機之間 可能發生的沖突 ，也未發出聲音或視覺警報。
-
-根據航空分析公司 Cirium 的數據，事故發生當晚，拉瓜迪亞機場比平時更加繁忙，因為天氣原因造成的航班延誤，使晚上十時后的起降架次增加到原定計劃的兩倍多。
-
-The Associated Press, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -569,6 +589,10 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 加拿大首都渥太華的議會山莊。 照片：FB/Rechie Valdez
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+除了密碼管理器外，雙因素或多因素身份驗證亦十分有效。專家指，這尤如為家門加上第二把鎖。
 
 
 ---
@@ -881,6 +905,10 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
 
 
 ---
@@ -2250,6 +2278,10 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+除了密碼管理器外，雙因素或多因素身份驗證亦十分有效。專家指，這尤如為家門加上第二把鎖。
+
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2660,6 +2692,10 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+除了密碼管理器外，雙因素或多因素身份驗證亦十分有效。專家指，這尤如為家門加上第二把鎖。
+
 
 ---
 ### 以哈戰事
@@ -3046,6 +3082,10 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
+
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3131,6 +3171,10 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
 
 
 ---
@@ -3220,6 +3264,10 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 照片：Radio-Canada / WeChat
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
+
 
 ---
 ### 【報道】經濟下行，加拿大藝術家如何面對沖擊？
@@ -3295,6 +3343,10 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 而龍燧洋淡然地說，作為藝術家個人，其實沒有什么其他辦法，很多藝術家也兼做其他職業謀生，包括他自己。
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+除了密碼管理器外，雙因素或多因素身份驗證亦十分有效。專家指，這尤如為家門加上第二把鎖。
 
 
 ---
@@ -3418,6 +3470,10 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
+
 
 ---
 ### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
@@ -3507,6 +3563,10 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 他表示，今年，北美華人健康中心得到了加拿大公共衛生署和約克郡的支持，繼續就華裔老人健康狀況等做出調查和建議。
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+除了密碼管理器外，雙因素或多因素身份驗證亦十分有效。專家指，這尤如為家門加上第二把鎖。
 
 
 ---
@@ -3722,71 +3782,53 @@ Philip Drost de CBC News, adaptation en chinois par Donna Chan.
 
 
 ---
-### 零售業巨頭韋斯頓家族斥資1.2億，助加拿大運動員為國爭光
+### 兩加籍機師死亡事故，紐約機場兩空中交通管制員被解雇
 
-*2026-12-15 18:42*
+*2026-12-16 15:29*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fgalen-weston-investissement-sport-canadien-excellence.JPG&q=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fair-canada-laguardia.JPG&q=75" alt="調查人員在檢查與地面車輛相撞的客機。"></div><p align="center"><em>調查人員在檢查與地面車輛相撞的客機。</em></p>
 
-韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。 照片：La Presse canadienne / Sammy Kogan
+2026年3月23日，美國調查人員在紐約拉瓜迪亞機場（LaGuardia Airport）檢查與地面車輛相撞的加拿大航空快運（Air Canada Express）客機。 照片：Reuters / Shannon Stapleton
 
-韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。
+2026年3月23日，美國調查人員在紐約拉瓜迪亞機場（LaGuardia Airport）檢查與地面車輛相撞的加拿大航空快運（Air Canada Express）客機。
 
-照片：La Presse canadienne / Sammy Kogan
+照片：Reuters / Shannon Stapleton
 
-加拿大零售業巨頭Loblaws 集團的韋斯頓（Weston）家族周二承諾在未來八年，向五個冬季項目國家體育組織、加拿大籃球和欖球協會捐贈共1.227億元，以提升本國運動員在世界體壇的奪牌競爭力。
+今年三月紐約拉瓜迪亞機場（LaGuardia Airport）發生的加航客機撞上正穿越跑道的消防車，導致機上兩名飛行員遇難的事故，兩名空中交通管制員因在事故當晚提前一小時離開塔臺而被解雇。
 
-資金將分為三項獨立投資：通過加拿大奧委會向冬季運動項目撥款8310萬元、向橄欖球項目撥款2200萬元，以及向籃球項目撥款1760萬元。
+由于兩人早退，塔臺內僅余另兩人負責指揮較平日更密集的航班，同時還要處理地面另一架飛機的緊急情況。
 
-韋斯頓家族的上司公司 George Weston Limited 的業務包括零售業巨頭 Loblaw Companies Limited及房地產投資信托基金 。公司董事長韋斯頓（Galen Weston）此前已宣布，會以十億元 振興加拿大 ，今次是該承諾的其中一部分。
+今年三月在拉瓜迪亞機場發生的34年來首宗致命墜機事故，一班載有72名乘客和4名機組人員的加航班機，在 降落機場時撞上跑道上一輛消防車 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Fjeux-olympiques%2F16x9%2Ffaits-saillants-medailles-canada-olympiqes.jpg&q=75" alt="奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。"></div><p align="center"><em>奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcamion-pompiers-accident-avion-air-canada-laguardia.jpg&q=75" alt="與飛機相撞的消防車。"></div><p align="center"><em>與飛機相撞的消防車。</em></p>
 
-今年二月，奧爾德姆（Megan Oldham）在米蘭-科爾蒂納（Milan-Cortina）冬奧會自由式滑雪大跳臺項目中奪得個人首枚奧運金牌。 照片：Getty Images / Hannah Peters
+與飛機相撞的消防車，當時正前去救援另一架報告出現“異味”的客機。 照片：Getty Images / AFP / TIMOTHY A. CLARY
 
-今年二月，奧爾德姆（Megan Oldham）在米蘭-科爾蒂納（Milan-Cortina）冬奧會自由式滑雪大跳臺項目中奪得個人首枚奧運金牌。
+與飛機相撞的消防車，當時正前去救援另一架報告出現“異味”的客機。
 
-照片：Getty Images / Hannah Peters
+照片：Getty Images / AFP / TIMOTHY A. CLARY
 
-Loblaw 旗下的零售店在全國共有逾2400家店舖，包括雜貨店 Loblaws、No Frills、 Real Canadian Superstore、大統華、Maxi；以及藥房Shoppers Drug Mart、Wellwise 及 Specialty Health Network等。
+喪生的加拿大航空飛行員為來自魁北克的福雷斯特（Antoine Forest）和來自安大略的副駕駛岡瑟（Mackenzie Gunther）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Floblaw-magasin-epicerie-alimentation-supermarche.jpg&q=75" alt="Loblaws雜貨店 。"></div><p align="center"><em>Loblaws雜貨店 。</em></p>
+美國交通部監察長辦公室周二在一份備忘錄中宣布了解雇決定，稱這兩名沒有被公開身份的管制員，在3月22日 未等到規定班次結束便提前離開了工作設施，在事故發生時不在現場 。
 
-Loblaws及其名下零售店之多，在加拿大為人所知。 照片：Reuters / Chris Wattie
+備忘錄稱，針對考勤卡欺詐的整體調查，另有四名工作人員也被解雇。官方未說明這四人的工作地點。
 
-Loblaws及其名下零售店之多，在加拿大為人所知。
+美國交通部將于下月啟動對考勤卡政策的審計。
 
-照片：Reuters / Chris Wattie
+這架從蒙特利爾起飛的加拿大航空CRJ900支線客機當時載有76人。事故造成39人被送往醫院，其中6人傷勢嚴重。
 
-韋斯頓周二發布聲明時表示： 沒有什么比在國際體育賽事中取得成功，更能增強一個國家的自信心了。加拿大已經證明，自己擁有在世界舞臺上制勝的天賦與決心。
+美國國家運輸安全委員會（U.S. National Transportation Safety Board）仍在對相撞事故進行調查。除了塔臺人員配置問題外，也發現了其他幾個可能導致事故的因素。
 
-這項體育投資將通過改善基礎設施、加強教練團隊、完善醫療保障、推動裝備創新以及增加參賽機會等，以替加拿大贏得更多獎牌。
+根據該委員會四月發布的初步報告顯示，與客機相撞的消防車上的消防員曾聽到空中交通管制員喊道 停下，停下，停下 ，但最初并不清楚警告是發給誰的。
 
-近年來，加拿大籃球協會及加拿大橄欖球協會不僅在全國會員人數持續增長，還在多項重大賽事中取得了不俗成績。
+就在聽到 停下 的幾秒鐘前，一名管制員曾批準消防車穿越跑道，但消防車在相當于橫向交通停車標志的警示燈仍亮著時，便開始行駛。
 
-在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
+初步報告又指出，由于該消防車未安裝應答器，控制塔臺的地面監控系統無法可靠地確定其位置， 未能預測到 其與正在降落的客機之間 可能發生的沖突 ，也未發出聲音或視覺警報。
 
-加拿大奧委會首席執行官舒梅克（David Shoemaker）坦言： 毫無疑問，我們在米蘭-科爾蒂納冬奧會獎牌榜上的整體成績，既不是加拿大人希望看到的，也未達到我們自身的期望。 他表示正反思如何才能在2030年法國阿爾卑斯山冬奧會（French Alps）前重返冬季運動強國之列，以在2034年鹽湖城冬奧會（Salt Lake）上再現光芒。
+根據航空分析公司 Cirium 的數據，事故發生當晚，拉瓜迪亞機場比平時更加繁忙，因為天氣原因造成的航班延誤，使晚上十時后的起降架次增加到原定計劃的兩倍多。
 
-兩屆奧運會大道速滑冠軍布隆丹（Ivanie Blondin）欣喜地表示： 像這樣的投資對加拿大體育的未來至關重要，有助于確保下一代運動員獲得實現夢想所需的支持和資源。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Fjeux-olympiques%2F16x9%2Fivanie-blondin-patinage-vitesse-longue-piste.jpg&q=75" alt="加拿大速滑運動員布隆丹（Ivanie Blondin）。"></div>
-
-加拿大速滑運動員布隆丹（Ivanie Blondin）。 照片：Getty Images / AFP/DANIEL MUNOZ
-
-加拿大速滑運動員布隆丹（Ivanie Blondin）。
-
-照片：Getty Images / AFP/DANIEL MUNOZ
-
-三屆殘奧會高山滑雪獎牌得主杜埃克（Josh Dueck）說： 高水平競技體育的相關成本非常高昂，對殘障運動員而言更是如此。當我們自豪地代表加拿大登上國際賽場時，這筆投資將為我們的隊伍帶來巨大改變。
-
-加拿大殘奧委會首席執行官奧尼爾（Karen O’Neill）強調： 這筆投資是加拿大殘奧體育史上最大的一筆捐贈，它將為新一代冬季殘奧運動員提供與世界頂尖選手同場競技所需的資源、專業指導和訓練環境，助力他們脫穎而出。
-
-獲資助的五個冬季國家體育組織，涵蓋自由式滑雪（freestyle）、單板滑雪（snowboard）及殘疾人單板滑雪（para snowboard）、北歐滑雪（nordic）及殘疾人北歐滑雪（Para nordic）、高山滑雪（alpine）及殘疾人高山滑雪（Para alpine）以及速度滑冰（speed skating）。
-
-舒梅克指出，經過數據分析篩選過后，最終鎖定了這批加拿大 最具奪牌機會 的領域。他解釋說，它們要么是久經考驗的 奪牌引擎 項目、要府是距離領獎臺僅一步之遙的項目，或是需要更多投入但極具潛力的項目（如越野滑雪）。
-
-Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
+The Associated Press, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -4492,6 +4534,10 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
+
 
 ---
 ### 加拿大、巴西與墨西哥合作應對美國貿易攻勢
@@ -4772,11 +4818,79 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 
 ---
+### 零售業巨頭韋斯頓家族斥資1.2億，助加拿大運動員為國爭光
+
+*2026-12-15 18:42*
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=800&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div>
+
+韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。 照片：La Presse canadienne / Sammy Kogan
+
+韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。
+
+照片：La Presse canadienne / Sammy Kogan
+
+加拿大零售業巨頭Loblaws 集團的韋斯頓（Weston）家族周二承諾在未來八年，向五個冬季項目國家體育組織、加拿大籃球和欖球協會捐贈共1.227億元，以提升本國運動員在世界體壇的奪牌競爭力。
+
+資金將分為三項獨立投資：通過加拿大奧委會向冬季運動項目撥款8310萬元、向橄欖球項目撥款2200萬元，以及向籃球項目撥款1760萬元。
+
+韋斯頓家族的上司公司 George Weston Limited 的業務包括零售業巨頭 Loblaw Companies Limited及房地產投資信托基金 。公司董事長韋斯頓（Galen Weston）此前已宣布，會以十億元 振興加拿大 ，今次是該承諾的其中一部分。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/jeux-olympiques/16x9/faits-saillants-medailles-canada-olympiqes.jpg?w=800&ssl=1&quality=75" alt="奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。"></div><p align="center"><em>奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。</em></p>
+
+今年二月，奧爾德姆（Megan Oldham）在米蘭-科爾蒂納（Milan-Cortina）冬奧會自由式滑雪大跳臺項目中奪得個人首枚奧運金牌。 照片：Getty Images / Hannah Peters
+
+今年二月，奧爾德姆（Megan Oldham）在米蘭-科爾蒂納（Milan-Cortina）冬奧會自由式滑雪大跳臺項目中奪得個人首枚奧運金牌。
+
+照片：Getty Images / Hannah Peters
+
+Loblaw 旗下的零售店在全國共有逾2400家店舖，包括雜貨店 Loblaws、No Frills、 Real Canadian Superstore、大統華、Maxi；以及藥房Shoppers Drug Mart、Wellwise 及 Specialty Health Network等。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/loblaw-magasin-epicerie-alimentation-supermarche.jpg?w=800&ssl=1&quality=75" alt="Loblaws雜貨店 。"></div><p align="center"><em>Loblaws雜貨店 。</em></p>
+
+Loblaws及其名下零售店之多，在加拿大為人所知。 照片：Reuters / Chris Wattie
+
+Loblaws及其名下零售店之多，在加拿大為人所知。
+
+照片：Reuters / Chris Wattie
+
+韋斯頓周二發布聲明時表示： 沒有什么比在國際體育賽事中取得成功，更能增強一個國家的自信心了。加拿大已經證明，自己擁有在世界舞臺上制勝的天賦與決心。
+
+這項體育投資將通過改善基礎設施、加強教練團隊、完善醫療保障、推動裝備創新以及增加參賽機會等，以替加拿大贏得更多獎牌。
+
+近年來，加拿大籃球協會及加拿大橄欖球協會不僅在全國會員人數持續增長，還在多項重大賽事中取得了不俗成績。
+
+在2026年米蘭-科爾蒂納冬奧會（Milano-Cortina 2026 Games）上，加拿大代表團共收獲21枚獎牌，創下24年來的最低紀錄。
+
+加拿大奧委會首席執行官舒梅克（David Shoemaker）坦言： 毫無疑問，我們在米蘭-科爾蒂納冬奧會獎牌榜上的整體成績，既不是加拿大人希望看到的，也未達到我們自身的期望。 他表示正反思如何才能在2030年法國阿爾卑斯山冬奧會（French Alps）前重返冬季運動強國之列，以在2034年鹽湖城冬奧會（Salt Lake）上再現光芒。
+
+兩屆奧運會大道速滑冠軍布隆丹（Ivanie Blondin）欣喜地表示： 像這樣的投資對加拿大體育的未來至關重要，有助于確保下一代運動員獲得實現夢想所需的支持和資源。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/jeux-olympiques/16x9/ivanie-blondin-patinage-vitesse-longue-piste.jpg?w=800&ssl=1&quality=75" alt="加拿大速滑運動員布隆丹（Ivanie Blondin）。"></div>
+
+加拿大速滑運動員布隆丹（Ivanie Blondin）。 照片：Getty Images / AFP/DANIEL MUNOZ
+
+加拿大速滑運動員布隆丹（Ivanie Blondin）。
+
+照片：Getty Images / AFP/DANIEL MUNOZ
+
+三屆殘奧會高山滑雪獎牌得主杜埃克（Josh Dueck）說： 高水平競技體育的相關成本非常高昂，對殘障運動員而言更是如此。當我們自豪地代表加拿大登上國際賽場時，這筆投資將為我們的隊伍帶來巨大改變。
+
+加拿大殘奧委會首席執行官奧尼爾（Karen O’Neill）強調： 這筆投資是加拿大殘奧體育史上最大的一筆捐贈，它將為新一代冬季殘奧運動員提供與世界頂尖選手同場競技所需的資源、專業指導和訓練環境，助力他們脫穎而出。
+
+獲資助的五個冬季國家體育組織，涵蓋自由式滑雪（freestyle）、單板滑雪（snowboard）及殘疾人單板滑雪（para snowboard）、北歐滑雪（nordic）及殘疾人北歐滑雪（Para nordic）、高山滑雪（alpine）及殘疾人高山滑雪（Para alpine）以及速度滑冰（speed skating）。
+
+舒梅克指出，經過數據分析篩選過后，最終鎖定了這批加拿大 最具奪牌機會 的領域。他解釋說，它們要么是久經考驗的 奪牌引擎 項目、要府是距離領獎臺僅一步之遙的項目，或是需要更多投入但極具潛力的項目（如越野滑雪）。
+
+Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
+
+
+---
 ### 11月加拿大房屋銷售較去年同期下降8.3%，平均房價亦下跌
 
 *2026-12-15 17:02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fimmobilier-construction-saskatchewan.jpg&q=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=800&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
 
 加拿大房地產協會表示，由于加拿大央行加息，令潛在買家保持觀望，11月加拿大房屋銷售出現下滑。 照片：Radio-Canada / Édith Boisvert
 
@@ -4794,7 +4908,7 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 衡量平均房價的全國綜合房價指數在11月也有所回落。11月平均房價同比下跌2.9%，較2022年初房地產市場火熱時期低了約20%。卡思卡特預計，明年大多數市場的房價將繼續走低。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-premiere%2F16x9%2Fip-leve-tot-maison-a-vendre-pancarte-montreal.jpg&q=75" alt="蒙特利爾房屋放售。"></div><p align="center"><em>蒙特利爾房屋放售。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-premiere/16x9/ip-leve-tot-maison-a-vendre-pancarte-montreal.jpg?w=800&ssl=1&quality=75" alt="蒙特利爾房屋放售。"></div><p align="center"><em>蒙特利爾房屋放售。</em></p>
 
 與去年同期相比，蒙特利爾的房屋銷量下跌16.6%。 照片：Radio-Canada / Ivanoh Demers
 
@@ -4818,7 +4932,7 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 *2026-12-14 22:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frussian-president-vladimir-putin-55970.png&q=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=800&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
 
 在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行的二十國集團（G20）峰會中，俄羅斯總統普京通過視頻連線向各國領導人在開幕式發表講話。 照片：(Yves Herman/Reuters)
 
@@ -4836,7 +4950,7 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 特朗普表示看到雙方 試圖達成和平協議的跡象 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftrump-g20.jpg&q=75" alt="特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。"></div><p align="center"><em>特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/trump-g20.jpg?w=800&ssl=1&quality=75" alt="特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。"></div><p align="center"><em>特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。</em></p>
 
 2026年二十國集團（G20）領導人峰會在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行。 照片：Getty Images / Joe Raedle
 
@@ -4852,7 +4966,7 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 總理卡尼直接向俄羅斯總統發聲： 請允許我直接向剛剛援引第一條的普京總統說幾句。既然你想援引《聯合國憲章》，那我們不妨看看第二條：該條款規定所有會員國，尤其是安理會常任理事國，必須優先以和平方式解決爭端，并尊重其他國家的領土完整和政治獨立。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvladimir-poutine-mark-carney-g20-doral-videoconference.jpg&q=75" alt="加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。"></div>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/vladimir-poutine-mark-carney-g20-doral-videoconference.jpg?w=800&ssl=1&quality=75" alt="加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。"></div>
 
 加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。 照片：Getty Images / Anna Moneymaker
 
@@ -4868,7 +4982,7 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 她嚴厲指出： 這場入侵不僅散播了死亡與毀滅，還推高了能源價格、加劇了通貨膨脹，并威脅到全球一半人口的糧食供應。莫斯科能夠為全球增長與和平作出的最大貢獻，就是結束這場戰爭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-dirigeants-miami-photo-groupe.JPG&q=75" alt="美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。"></div>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/g20-dirigeants-miami-photo-groupe.JPG?w=800&ssl=1&quality=75" alt="美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。"></div>
 
 美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。 照片：Reuters / Jonathan Ernst
 
@@ -4892,7 +5006,7 @@ Mike Crawley de CBC News et Sophie-Hélène Lebeuf de Radio-Canada. Adaptation e
 
 在進入體育場的路上，有抗議者高喊"Dilli banega Khalistan"（德里將成為卡利斯坦），而莫迪支持者則回應“Bharat Mata ki jai”（印度圣母萬歲）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frassemblement-toronto-narendra-modi-centre-rogers.JPG&q=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/rassemblement-toronto-narendra-modi-centre-rogers.JPG?w=800&ssl=1&quality=75" alt="多倫多羅渣士中心（Rogers Centre）內的集會。"></div><p align="center"><em>多倫多羅渣士中心（Rogers Centre）內的集會。</em></p>
 
 多倫多羅杰斯中心（Rogers Centre）內的集會，慶祝印度總理莫迪（Narendra Modi）正式訪問。 照片：Radio-Canada / Evan Mitsui
 
@@ -4902,7 +5016,7 @@ Mike Crawley de CBC News et Sophie-Hélène Lebeuf de Radio-Canada. Adaptation e
 
 印度總理莫迪開啟為期兩天的加拿大訪問，尋求深化貿易關系。他在多倫多羅杰斯中心舉行大型集會，場內三萬人情緒高漲，但同時場館外示威者揮舞黃色“卡利斯坦（Khalistan）”旗幟，雙方一度出現緊張對峙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnarendra-modi-anita-anand.JPG&q=75" alt="印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。REUTERS/Arlyn McAdorey"></div><p align="center"><em>印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。REUTERS/Arlyn McAdorey</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/narendra-modi-anita-anand.JPG?w=800&ssl=1&quality=75" alt="印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。REUTERS/Arlyn McAdorey"></div><p align="center"><em>印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。REUTERS/Arlyn McAdorey</em></p>
 
 印度總理莫迪（Narendra Modi）抵達皮爾遜機場（Pearson Airport）時，受到加拿大外交部長阿南德（Anita Anand）的迎接。 照片：Reuters / Arlyn McAdorey
 
@@ -4912,7 +5026,7 @@ Mike Crawley de CBC News et Sophie-Hélène Lebeuf de Radio-Canada. Adaptation e
 
 莫迪這次訪加到達，是 與總理卡尼尋求敲定全面貿易協議 。外交部長阿南德（Anita Anand）、國際貿易部長西杜（Maninder Sidhu）及其他官員到場迎接。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmodi-centre-rogers-74355.JPG&q=75" alt="四名身穿傳統服飾的女子正望向舞臺。"></div><p align="center"><em>四名身穿傳統服飾的女子正望向舞臺。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/modi-centre-rogers-74355.JPG?w=800&ssl=1&quality=75" alt="四名身穿傳統服飾的女子正望向舞臺。"></div><p align="center"><em>四名身穿傳統服飾的女子正望向舞臺。</em></p>
 
 Nritya Spoorthy舞蹈學校的成員正在觀看演出。 照片：Reuters / Carlos Osorio
 
@@ -4924,7 +5038,7 @@ Nritya Spoorthy舞蹈學校的成員正在觀看演出。
 
 觀眾中，有人穿著印有印度三色旗和 Jai Hind （ 印度萬歲 ）字樣的 T 恤。其他人披著印度國旗或戴著藏紅花色圍巾，許多人則身著傳統印度服飾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmodi-centre-rogers-6647.JPG&q=75" alt="與會者揮舞著印度國旗。"></div><p align="center"><em>與會者揮舞著印度國旗。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/modi-centre-rogers-6647.JPG?w=800&ssl=1&quality=75" alt="與會者揮舞著印度國旗。"></div><p align="center"><em>與會者揮舞著印度國旗。</em></p>
 
 多倫多羅渣士中心（Rogers Centre），與會者揮舞著印度國旗，等待印度總理莫迪（Narendra Modi）的到來。 照片：Reuters / Carlos Osorio
 
@@ -4936,7 +5050,7 @@ Nritya Spoorthy舞蹈學校的成員正在觀看演出。
 
 在進入體育場的路上，有抗議者高喊 Dilli banega Khalistan （ 德里將成為卡利斯坦 ），而莫迪支持者則回應 Bharat Mata ki jai （ 印度圣母萬歲 ）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frassemblement-toronto-narendra-modi-4412.jpeg&q=75" alt="場館外示威者揮舞黃色“卡利斯坦（Khalistan）”旗幟。"></div>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/rassemblement-toronto-narendra-modi-4412.jpeg?w=800&ssl=1&quality=75" alt="場館外示威者揮舞黃色“卡利斯坦（Khalistan）”旗幟。"></div>
 
 場館外示威者揮舞黃色“卡利斯坦（Khalistan）”旗幟。 照片：Radio-Canada / Raphaëlle Simonnot
 
@@ -4971,56 +5085,6 @@ Nritya Spoorthy舞蹈學校的成員正在觀看演出。
 在擔任印度領導人 12 年、從政數十年后，他的光環正出現裂痕。
 
 CBC News, adaptation en chinois par Donna Chan.
-
-
----
-### 斯泰蘭蒂斯與工會及兩級政府簽署三年協議，重建布蘭普頓汽車廠
-
-*2026-12-11 15:21*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fstellantis-brampton-chrysler-34732.JPG&q=75" alt="斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。"></div>
-
-斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。 照片：Radio-Canada / Patrick Morrell
-
-斯泰蘭蒂斯（Stellantis） 在蘭普頓頓（Brampton）的汽車廠。
-
-照片：Radio-Canada / Patrick Morrell
-
-汽車制造商斯泰蘭蒂斯（Stellantis）已與聯合工人工會（Unifor）、安大略省（Ontario）政府及加拿大聯邦政府攜手簽署一項為期三年的協議，將位于安省布蘭普頓（Brampton）的汽車裝配廠重建為一個多功能工業園區。
-
-聯邦工業部長喬美蘭（Mélanie Joly）周五發聲明表示，協議 為斯泰蘭蒂斯指明了前路 ，讓員工感到安心。
-
-安省政府表示，正為該廠址探索“新的合作伙伴，使該廠可用于電動汽車、國防相關領域、車輛拆解與回收以及先進制造業。
-
-參與談判的消息人士周四向加拿大廣播公司新聞部（CBC News）證實，聯邦和省政府一直努力使該廠繼續留在斯泰蘭蒂斯手中，并叫停此前宣布的向裝甲車制造商羅謝爾（Roshel）出售工廠的計劃。
-
-2023年，布蘭普頓工廠因要改建，以生產吉普指南者（Jeep Compass）車型而停產，當時裁員超過2000人。
-
-但斯泰蘭蒂斯在2025年初又暫停了改造計劃，布蘭普頓工廠的未來一直懸而未決，直到上月，斯泰蘭蒂斯表示將把該設施出售給羅謝爾。
-
-斯泰蘭蒂斯發言人戈瑟蘭（Louann Gosselin）表示，該設施作為多功能工業和汽車園區， 將為先進制造業、電動汽車、國防相關領域以及車輛拆解與回收等領域的工人創造機會 。
-
-戈瑟蘭表示，安省和聯邦政府已同意每年提供高達1.59億元（三年總計4.77億元），以支持工人度過過渡期。其中約三分之一的資金將來自安省，其余三分之二由聯邦政府提供，未來還可能追加額外資金。
-
-布蘭普頓市長布朗（Patrick Brown）形容消息為 布蘭普頓汽車工人的好日子 。
-
-布朗說： 我贊揚喬美蘭部長和省長福特堅定立場并促成了今天的宣布。我也感謝聯合工人工會1285地方分會（Unifor Local 1285）的斡旋 。
-
-聯合工人工會全國主席佩恩（Lana Payne）表示，取消出售計劃是向前邁出的重要一步，并 證明抗爭能夠帶來改變 。
-
-數周以來，渥太華方面一直試圖阻止這筆交易，喬美蘭曾表示，如果斯泰蘭蒂斯一意孤行，將面臨 數億元 的賠付責任。
-
-11月9日，斯泰蘭蒂斯宣布將工廠出售給羅謝爾時，佩恩指責斯泰蘭蒂斯背叛了工會成員。
-
-聯邦政府此前表示，出售將違反斯泰蘭蒂斯與渥太華簽署的資助協議，該汽車制造商將因此承擔8.31億元的賠付責任。
-
-斯泰蘭蒂斯方面否認違反了資助協議，只愿意償還2400萬元當年設廠所獲的資助金額。
-
-盡管工廠出售計劃獲得了三年的暫緩期，但喬美蘭警告稱，加拿大經濟仍面臨特朗普政府的威脅。
-
-她說： 前方仍有工作要做。關稅繼續威脅著加拿大各行業，現在必須為布蘭普頓落實新的愿景。
-
-Peter Zimonjic de CBC News, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -5134,6 +5198,10 @@ Peter Zimonjic de CBC News, adaptation en chinois par Donna Chan.
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+除了密碼管理器外，雙因素或多因素身份驗證亦十分有效。專家指，這尤如為家門加上第二把鎖。
+
 
 ---
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
@@ -5213,6 +5281,10 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
 
 照片：Radio Canada International / Samir Bendjafer
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+除了密碼管理器外，雙因素或多因素身份驗證亦十分有效。專家指，這尤如為家門加上第二把鎖。
 
 
 ---
@@ -5304,6 +5376,10 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
+
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -5391,6 +5467,10 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 夏明教授認為，希望華裔在社交媒體上留意一下，是否有人刻意帶風向，動用水軍把一個國家安全，全球AI競爭的嚴肅問題，變成一個私人道德，甚至歸咎于種族的討論。
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+除了密碼管理器外，雙因素或多因素身份驗證亦十分有效。專家指，這尤如為家門加上第二把鎖。
 
 
 ---
@@ -5504,6 +5584,10 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
+
 
 ---
 ### 【評論】加拿大正試圖在美中之間尋找平衡，成效如何？
@@ -5597,6 +5681,10 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。
 
 照片：Radio-Canada / Statistics Canada/CBC
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+除了密碼管理器外，雙因素或多因素身份驗證亦十分有效。專家指，這尤如為家門加上第二把鎖。
 
 
 ---
@@ -5834,6 +5922,10 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+除了密碼管理器外，雙因素或多因素身份驗證亦十分有效。專家指，這尤如為家門加上第二把鎖。
+
 
 ---
 ### 【專訪】葉銘恒進入加拿大歐洲歌唱大賽選拔終選名單：我有信心
@@ -5916,6 +6008,10 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+除了密碼管理器外，雙因素或多因素身份驗證亦十分有效。專家指，這尤如為家門加上第二把鎖。
+
 
 ---
 ### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”
@@ -5997,6 +6093,10 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
 
 2008年，老牛出版作品《印第安悲歌》（本人提供）
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+除了密碼管理器外，雙因素或多因素身份驗證亦十分有效。專家指，這尤如為家門加上第二把鎖。
 
 
 ---
@@ -6120,6 +6220,10 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：Radio-Canada / 本人提供
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+除了密碼管理器外，雙因素或多因素身份驗證亦十分有效。專家指，這尤如為家門加上第二把鎖。
+
 
 ---
 ### 【報道】香港失明人士陸耀輝獲安省律師資格：為人權努力，回饋加拿大
@@ -6223,3 +6327,7 @@ Hong Kong people participate in their annual pro-democracy march to insist their
 陸耀輝在10月19日，安省律師宣誓典禮上留影。
 
 照片：Radio-Canada / 本人提供
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+
+政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。

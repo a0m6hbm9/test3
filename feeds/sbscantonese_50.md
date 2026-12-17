@@ -1,3 +1,11 @@
+### SBS九點半新聞 (2026 年 12 月 18 日)
+
+*2026-12-18 09:44*
+
+2026 年 12 月 18 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【環球薈報】日本獨居長者租屋難 男女對咖啡價值存差異
 
 *2026-12-17 23:09*
@@ -387,11 +395,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-13 09:41*
 
 2026 年 12 月 13 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【創業搵食GUIDE】如何安全參與公司聖誕派對？打工仔必知注意事項
-
-*2026-12-13 09:15*
-
-公司聖誕派對結束後，同事私下繼續聚會，期間如果發生意外，僱主仍然需要負責嗎？今集【創業搵食GUIDE】探討非正式聚會涉及的職場責任，以及員工應注意的事項。 #sbsaudiopodcast #sbscantonese #cantonese

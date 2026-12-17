@@ -110,6 +110,8 @@
 
 *2026-12-17*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3afecb4d4b750df508a1c67a40274f18.webp&q=75"></div>
+
 大学学者和研究人员赞扬共和国总统坚定且维护国家主权的立场
 
 2026年十二月17日 周四 18:58

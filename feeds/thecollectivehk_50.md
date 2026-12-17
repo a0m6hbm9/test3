@@ -84,7 +84,7 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 
 「佢哋話『知』，同埋都重視呢啲嘢，啲官方說話囉」。職員又對苦主說，如公司有產品要回收，正常是用電郵溝通，並表示正常會「原路退款」，「即係你用咩方法畀錢，就用返退嗰個方法退錢畀你，豐澤就咁樣回應」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261217084741im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F02%2F20260203-YIK_0804.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217084741im_/https:/thecollectivehk.com/wp-content/uploads/2026/02/20260203-YIK_0804.jpeg?w=800&quality=75"></div>
 
 個人資料私隱專員公署早前回覆，指截至 12 月11 日，就大型機構資料外洩事故接獲 94 宗查詢及119 宗投訴，當中 46 宗查詢及 68 投訴發生在 11 月1 日至 12 月11 日期間。涉及損失金額由約港幣數千元至超過 150 萬元不等。
 
@@ -110,7 +110,7 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 
 鄺港智、鄺球及鄺港傑被控謀殺及阻止合法埋葬屍體，三人均否認謀殺罪。案件本月初在高等法院審結，陪審團裁定三人謀殺罪成，其中前家翁鄺球及前大伯鄺港傑被陪審團一致裁定罪成、前夫鄺港智則被以 7:1 裁定罪成，暫委法官祁彥輝依例判處三人終身監禁。司法機構資料顯示，三被告均已就定罪及刑期提出上訴，案件暫未排期聆訊。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217192437im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/choikwong.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217192437im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/choikwong.jpeg?w=800&quality=1"></div>
 
 祁官在月初判刑時曾指，鄺球作為整個謀殺計劃背後的主要推手，聯同兩名兒子計劃殺死蔡天鳳，而兩人願意參與。控方案情指是鄺港智在車上以鎚仔攻擊蔡天鳳的頭部殺死她，再由鄺球、鄺港傑負責處理屍體，但官指在法庭眼中由誰落手殺人並無分別，因三人都有份。
 
@@ -252,8 +252,6 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 
 X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁庭競爭，另一方面未開拓小市民和中小企的調解市場，「眼見依間機構浪費納稅人錢咁長時間，我實在擔心又無奈」。記者曾以電話及電郵向一邦主席蘇紹聰查詢，截稿前未獲回覆。
 
-<div align="center"><img src="http://web.archive.org/web/20261217192437im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20260327%E4%BC%81%E6%A5%AD%E5%87%BA%E6%B5%B7-1024x683.jpeg"></div>
-
 一邦名冊上的調解員批評公司定位高不成低不就，引主席蘇紹聰（右二）曾批評郵局連年虧損，質疑一邦會否成「第二個郵局」，強調管理層要改善經營策略。（一邦相片）
 
 擁有法律背景的 Y 小姐亦曾在一邦義務接手一宗滲水案，她無使用電子設備協助調解，而是面對面洽談，經過 3 小時調解說服客戶撤回小額錢債審裁處的訴訟，雙方和解節省法律成本。她認為，一邦依賴調解員做「免費勞工」，加上疫情後網上調解需求不大，一邦的市場受眾有限。
@@ -388,7 +386,7 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261216045304im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261216045304im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：一邦、蘇紹聰、調解之都
 
@@ -458,6 +456,6 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261215192612im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261215192612im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：國際特赦組織、新疆報告

@@ -1,3 +1,11 @@
+### SBS九點半新聞 (2026 年 12 月 18 日)
+
+*2026-12-18 09:44*
+
+2026 年 12 月 18 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【環球薈報】日本獨居長者租屋難 男女對咖啡價值存差異
 
 *2026-12-17 23:09*
@@ -787,11 +795,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 *2026-12-07 11:00*
 
 甜品師文裕卿（Rita Man） 從小學時對甜品的熱愛出發，遠赴澳洲藍帶修讀甜品課程，歷經高壓廚房與賭場即時出餐的嚴苛磨練，最終在墨爾本扎根、開設店舖的故事。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【每9人1人患哮喘】澳洲哮喘死亡個案十年最多 女性佔近三份之二
-
-*2026-12-07 10:36*
-
-484 宗哮喘死亡個案中，女性佔近三份之二。全國健康調查估計，全澳有近 280 萬人有哮喘，相當於每 9 人，約有 1 人。 #sbsaudiopodcast #sbscantonese #cantonese

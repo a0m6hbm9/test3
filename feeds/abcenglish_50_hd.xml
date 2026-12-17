@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T22:10:48+00:00</updated>
+  <updated>2026-12-17T22:26:27+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/extreme-heat-tradies-work-safety-issues/107510534</id>
+    <title>Extreme heat is changing how tradies work. Are safety rules keeping up?</title>
+    <updated>2026-12-17T22:26:27+00:00</updated>
+    <author>
+      <name>Emma Jones</name>
+    </author>
+    <content type="html"><![CDATA[<p>For Townsville carpenter Sam Lendich, the shade offers little relief on hot, humid days. When does it become too hot to work?
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/extreme-heat-tradies-work-safety-issues/107510534"/>
+    <summary>For Townsville carpenter Sam Lendich, the shade offers little relief on hot, humid days. When does it become too hot to work?</summary>
+    <category term="Occupational Health and Safety"/>
+    <category term="Heatwaves"/>
+    <published>2026-12-17T22:26:27+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/man-woman-charged-with-murder-of-5-year-old-in-grafton/107515026</id>
     <title>Man and woman charged with murder of five-year-old boy</title>
@@ -153,15 +168,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996</id>
-    <title>Live: Antisemitism royal commission to deliver final report, one year after Bondi attack</title>
+    <title>Live: Governor-general receives final report from royal commission into antisemitism</title>
     <updated>2026-12-17T20:50:53+00:00</updated>
     <author>
-      <name>Joshua Boscaini and Elissa Fitzgerald</name>
+      <name>Joshua Boscaini</name>
     </author>
-    <content type="html"><![CDATA[<p>More than 340 witnesses and 20,000 submissions have informed the final report by the royal commission into antisemitism due to be released today. Follow live.
+    <content type="html"><![CDATA[<p>More than 340 witnesses and 20,000 submissions have informed the final report by the royal commission into antisemitism released today. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996"/>
-    <summary>More than 340 witnesses and 20,000 submissions have informed the final report by the royal commission into antisemitism due to be released today. Follow live.</summary>
+    <summary>More than 340 witnesses and 20,000 submissions have informed the final report by the royal commission into antisemitism released today. Follow live.</summary>
     <category term="Royal Commissions"/>
     <category term="Government and Politics"/>
     <category term="Community and Society"/>
@@ -187,15 +202,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924</id>
-    <title>Live: US markets soar with Nvidia jumping 12pc, Aussie dollar recovers</title>
+    <title>Live: Some NAB customers can't see account balance</title>
     <updated>2026-12-17T20:20:21+00:00</updated>
     <author>
       <name>Jasper Wells</name>
     </author>
-    <content type="html"><![CDATA[<p>Wall Street took an upwards turn after a week of mainly losses, and the Aussie dollar has recovered slightly to almost 65 US cents. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+    <content type="html"><![CDATA[<p>NAB is investigating an outage as some customers can't see their balance or transactions. Meanwhile, Coles has urged customers to only buy what they need.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"/>
-    <summary>Wall Street took an upwards turn after a week of mainly losses, and the Aussie dollar has recovered slightly to almost 65 US cents. Follow the day's events and insights from our business reporters on the ABC News live markets blog.</summary>
+    <summary>NAB is investigating an outage as some customers can't see their balance or transactions. Meanwhile, Coles has urged customers to only buy what they need.</summary>
     <category term="Stock Market"/>
     <category term="Financial Markets"/>
     <category term="Currency"/>
@@ -386,20 +401,5 @@
     <category term="History"/>
     <category term="Monument and Heritage Site"/>
     <published>2026-12-17T19:05:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/migrant-woman-harasser-jailed-sexual-assault-melbourne-vic/107502538</id>
-    <title>Harasser jailed, compensation ordered in 'rare' result for migrant worker</title>
-    <updated>2026-12-17T19:01:13+00:00</updated>
-    <author>
-      <name>Alexandra Alvaro</name>
-    </author>
-    <content type="html"><![CDATA[<p>Alisha's former boss, Fortunato "Frank" Bruzzese, was sentenced to five months behind bars after pleading guilty to sexual assault charges, in a "rare" result for migrant women.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/migrant-woman-harasser-jailed-sexual-assault-melbourne-vic/107502538"/>
-    <summary>Alisha's former boss, Fortunato "Frank" Bruzzese, was sentenced to five months behind bars after pleading guilty to sexual assault charges, in a "rare" result for migrant women.</summary>
-    <category term="Courts"/>
-    <category term="Sexual Offences"/>
-    <published>2026-12-17T19:01:13+00:00</published>
   </entry>
 </feed>

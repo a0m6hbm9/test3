@@ -1,3 +1,13 @@
+### Extreme heat is changing how tradies work. Are safety rules keeping up?
+
+*2026-12-17 22:26｜Emma Jones*
+
+For Townsville carpenter Sam Lendich, the shade offers little relief on hot, humid days. When does it become too hot to work?
+
+標籤：Occupational Health and Safety、Heatwaves
+
+
+---
 ### Man and woman charged with murder of five-year-old boy
 
 *2026-12-17 22:10｜Nakita Jager*
@@ -88,11 +98,11 @@ The Northern Territory government has blocked the Auditor-General's access to it
 
 
 ---
-### Live: Antisemitism royal commission to deliver final report, one year after Bondi attack
+### Live: Governor-general receives final report from royal commission into antisemitism
 
-*2026-12-17 20:50｜Joshua Boscaini and Elissa Fitzgerald*
+*2026-12-17 20:50｜Joshua Boscaini*
 
-More than 340 witnesses and 20,000 submissions have informed the final report by the royal commission into antisemitism due to be released today. Follow live.
+More than 340 witnesses and 20,000 submissions have informed the final report by the royal commission into antisemitism released today. Follow live.
 
 標籤：Royal Commissions、Government and Politics、Community and Society、Discrimination
 
@@ -108,11 +118,11 @@ The Australian Workers' Union is calling for improved accommodation standards fo
 
 
 ---
-### Live: US markets soar with Nvidia jumping 12pc, Aussie dollar recovers
+### Live: Some NAB customers can't see account balance
 
 *2026-12-17 20:20｜Jasper Wells*
 
-Wall Street took an upwards turn after a week of mainly losses, and the Aussie dollar has recovered slightly to almost 65 US cents. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+NAB is investigating an outage as some customers can't see their balance or transactions. Meanwhile, Coles has urged customers to only buy what they need.
 
 標籤：Stock Market、Financial Markets、Currency、Company News、Business, Economics and Finance、Economic Trends and Indicators、Cryptocurrency
 
@@ -235,13 +245,3 @@ The future of the 130-year-old Magic Cave is uncertain following the announcemen
 Its congregation has been gone for nearly a year, and it is still not clear what the future holds for the 155-year-old Gothic-inspired Mount Gambier church.
 
 標籤：Religion、Urban Development and Planning、Architecture、History、Monument and Heritage Site
-
-
----
-### Harasser jailed, compensation ordered in 'rare' result for migrant worker
-
-*2026-12-17 19:01｜Alexandra Alvaro*
-
-Alisha's former boss, Fortunato "Frank" Bruzzese, was sentenced to five months behind bars after pleading guilty to sexual assault charges, in a "rare" result for migrant women.
-
-標籤：Courts、Sexual Offences

@@ -1,97 +1,3 @@
-### 卢特尼克赴参议院作证　称黄乐很快会被起诉
-
-*2026-12-17 15:35｜更新：2026-12-17 16:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92562254.jpg%3Fver%3D2b55a0b0&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿17日电） 美国商务部长卢特尼克今天到联邦参议院就辉达公司晶片出口议题作证时语气强硬，反驳外界指控他对于国安问题态度软弱的说法，并宣称Megaspeed前高阶主管黄乐很快会被起诉。
-
-卢特尼克（Howard Lutnick）向参议院银行委员会表示：「我要说清楚，当有人指称我在国家安全问题上态度软弱时，我不会默不作声。」
-
-他说道，新加坡云端服务业者Megaspeed有走私部分辉达（NVIDIA）先进晶片到中国，预计该公司前高阶主管黄乐（Alice Huang）很快会被起诉。
-
-黄乐先前被指控与中国情报单位有关联，而辉达执行长黄仁勋已经承认曾跟这位中国籍女商人有过婚外情。
-
-卢特尼克还指出，辉达在Megaspeed问题上做了应做的事情，其禁售名单就等同于美国商务部的黑名单。
-
-他更提及，财政部长贝森特（Scott Bessent）所谓商务部拒绝把Megaspeed列入美国出口管制黑名单的说法「是错误的」。
-
-美国政府于今年11月下旬将Megaspeed列入贸易黑名单，禁止这家公司在未取得许可的情况下采购先进晶片。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 瑞士联邦最高法院裁定一名儿童须从瑞士返回意大利
-
-*2026-12-17 13:00｜更新：2026-12-17 14:04｜SWI swissinfo.ch*
-
-瑞士 联邦最高法院近日裁定，将一名五岁儿童送回意大利，涉及父母分居后的跨境子女监护权争议。判决再次引发对跨境家庭纠纷中父母监护权、儿童最大利益及亲子关系保护的关注。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fd1baf84c1bd3e12c133c0bce867adec44c1fb7a9-92546346.jpg%3Fver%3Da6ed3a7c&q=75" alt="联邦法院下令将一名儿童送回意大利"></div><p align="center"><em>联邦法院下令将一名儿童送回意大利</em></p>
-
-瑞士联邦最高法院裁定将一名儿童送回意大利。 Keystone-SDA
-
-这对未婚父母此前一直在意大利共同生活，直至双方分开。分居后，母亲获得了孩子的监护权，但此后曾多次未经父亲同意，带着孩子迁居国外。父亲随后在相关国家启动子女返还程序，并得到各国法院的支持。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2018%2F08%2F3925a109db3208b10097fd0f0e6aa9dd-arguing-1296392_1280-data.png%3Fver%3D266069ec&q=75" alt="silhoutte couple arguint"></div><p align="center"><em>silhoutte couple arguint</em></p>
-
-此内容发布于 2018年08月29日 虽然瑞士的跨国婚姻数量不断上升，但它们并没有因此对离婚“免疫”。跨国夫妻的失败可能性会不会更大？瑞士资讯swissinfo.ch向读者与专家提出了这个问题。
-
-在本次诉讼中，母亲向瑞士联邦最高法院提起上诉，使孩子返回意大利的程序暂时受阻。
-
-经过长时间审议，联邦最高法院最终驳回了母亲的上诉，维持下级法院的裁决，同时对判决的执行环节进行了明确和补充，完善了相关执行措施，以确保孩子在返回意大利时不会因为与母亲分离而受到伤害。值得注意的是，孩子已经有两年没有见过父亲。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
-
-相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
-
-您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
-
-请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
-
-
----
-### 英国央行维持利率不变　出乎外界预料
-
-*2026-12-17 12:50｜更新：2026-12-17 13:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92560725.jpg%3Fver%3D71ab5703&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社伦敦17日电） 英国近来能源价格下跌缓解通膨升温疑虑后，英国央行英格兰银行（BOE）今天宣布维持基准利率在4%不变，出乎外界预料。若通膨压力加剧，央行可能在明年2月政策会议决议升息。
-
-央行此举使市场大感意外，许多经济学家原先预期，央行继11月升息后，本月将再度调升基准利率1码（0.25个百分点）至4.25%。
-
-BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%不动，央行总裁贝里（Andrew Bailey）投票支持暂缓升息。 央行决策官员过去数月一直担心伊朗战事可能引发通膨升温。美国与以色列2月28日联手空袭伊朗，造成石油和天然气价格一度飙涨。
-
-不过，随着能源价格在过去几周回落，部分担忧情绪已缓解。央行指出，迹象显示中东战事推升能源价格上涨引发的连锁反应尚属有限。
-
-央行强调，若通膨压力加剧，明年2月召开决策会议时可能就会升息。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 印度东部煤矿爆炸增至33死　数十名矿工仍受困地下坑道
-
-*2026-12-17 12:50｜更新：2026-12-17 13:05｜SWI swissinfo.ch*
-
-印度东部煤矿爆炸增至33死 数十名矿工仍受困地下坑道
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92560709.jpg%3Fver%3D206b334d&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社阿散索尔17日电） 印度东部一处煤矿近日发生爆炸，救难人员今天在煤矿地底发现更多遗体后，相关当局官员表示，截至目前的死亡总数已经攀升至33人，还有数十位矿工受困地下。 法新社报导，印度东部西孟加拉邦（West Bengal）奇纳库里（Chinakuri）煤矿13日晚间在开采过程中，甲烷气体累积引发爆炸，造成58名工人受困地底深处。
-
-救难工作负责人巴纳吉（Keshab Banerjee）今天说，先前已从矿坑移出18具遗体、救出3名生还者，「搜救团队又发现15具遗体」。
-
-印度搜救团队今天在有毒气体与不断崩落碎石之中艰难救援，寻找幸存者的希望逐渐渺茫。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
 ### 菲律宾副总统萨拉．杜特蒂遭弹劾定罪　失去担任公职资格
 
 *2026-12-17 11:20｜更新：2026-12-17 11:35｜SWI swissinfo.ch*
@@ -1233,5 +1139,149 @@ Anthropic威胁情报部门主管克雷恩（Jacob Klein）表示，公司打算
 金融服务公司StoneX分析师艾克里（Cody Acree）在11日发布的报告中，将辉达目标价从270美元下修至200美元，但维持「买进」评等。
 
 根据伦敦证券交易所集团（LSEG）追踪的分析师评等，52位分析师给予辉达「买进」或「强力买进」评等，10位给予「持有」，另有2位给予「卖出」或「强力卖出」；目标价中位数为230美元。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### Fed官员估2027年将再次升息
+
+*2026-12-15 21:05｜更新：2026-12-15 21:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92548953.jpg%3Fver%3D8a12199a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社纽约15日电） 美国纽约联邦准备银行总裁威廉斯（John Williams）今天表示，他预估联准会2027年将进一步调高基准利率，以应对居高不下的通膨。
+
+威廉斯在彭博（Bloomberg）主办的一场活动中提出他对2027年的展望，谈到明年经济成长将高于趋势，更指「明年进一步紧缩政策立场将是适当之举」。
+
+威廉斯说：「我坚定致力使通膨及时且持续回落至我们设定的2%目标。这是我们的职责所在」，并强调未来的政策决策也将把最新经济数据纳入考量。
+
+联准会于美东时间9日决议升息1码（0.25个百分点），使联邦资金利率目标区间来到4.00%至4.25%，理由是通膨「位居高档」。美国通膨率已持续近6年高于Fed设定的2%目标。
+
+Fed发布的预测也显示，官员预估2027年至少还会升息2次。
+
+威廉斯在演说中观察到，2026年经济成长优于预期，主要受人工智慧（AI）投资热潮带动。
+
+美国失业率出乎预料下滑，但物价压力远比预期来得严峻，部分归因于AI基础设施建设使供应链承压，以及中东战争导致能源价格飙涨。
+
+威廉斯说道：「我预估关税和能源价格对通膨的影响最终消退。然而，AI热潮引发的定价压力，明显成为持续推动通膨的因素。AI供应链若要恢复供需平衡，可能还需要一段相当长的时间。」
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 川普G20峰会谈AI　称美国拒绝全球监管
+
+*2026-12-15 18:20｜更新：2026-12-15 18:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92548252.jpg%3Fver%3D450bca0e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社佛州多罗16日电） 20国集团（G20）峰会领袖设法应付人工智慧（AI）技术迅速发展带来的潜在危害之际，美国总统川普今天称拒绝任何建立「全球主义体制」监管AI的企图。
+
+川普（Donald Trump）在峰会中开启AI与能源议题的讨论时告诉各国领袖：「美国完全拒绝任何建立全球主义体制，以限制或过度监管『超级智慧』（SI）的企图。」
+
+川普倾向对他称为「超级智慧」的AI采取轻度监管。不过他的立场与G20其他经济体领袖及一般民众的疑虑产生冲突，外界忧心AI技术发展速度已超过人类能掌控的范围。
+
+川普今天告诉G20领袖：「我们可以各自采取行动，也可以集体行动。或者我们能和一、两个真正具备领导地位的国家合作。」
+
+英国首相柏南（Andy Burnham）昨天表示，伦敦当局把制定全球AI规则视为当务之急；英国预计明年接任G20轮值主席国。
+
+柏南示警说，全球「可能再过几周」就会发生AI引发的危险事故。
+
+其他领袖也附和柏南的看法，巴西总统鲁拉（Luiz Inacio Lula da Silva）警告说，目前缺乏监管的现状简直是「灾难的温床」。
+
+法国总统马克宏（Emmanuel Macron）指出，拥有「值得我们信赖的安全AI」至关重要，这需要建立国际监管标准。
+
+柏南稍早坦言，要使川普同意设立任何防护机制「绝对是一大挑战」。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 川普：土耳其已移除俄制系统　将速获F-35战机
+
+*2026-12-15 17:05｜更新：2026-12-15 17:40｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92547974.jpg%3Fver%3D2f7544b4&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社美国多罗15日电） 美国总统川普今天表示，土耳其已移除一套俄罗斯防空系统，很快将能取得长期以来争取购买的F-35战机。华府先前因为安卡拉拥有这套系统，而阻止出售这款美制战机。
+
+不过，法新社报导，尽管川普做出保证，这笔军售案仍须美国国会采取行动，才能排除障碍。
+
+川普在佛罗里达州举行的20国集团（G20）峰会期间，与土耳其总统艾尔段（Recep Tayyip Erdogan）会面时表示：「大家都喜欢F-35。你们完全符合资格。这些战机很快就会抵达、完成交付。」
+
+2019年，美国因安卡拉当局两年前决定采购俄制S-400防空系统，而将土耳其踢出F-35计画。华府担忧，如果土耳其将S-400整合进其防空系统，F-35的敏感资料可能有外泄到俄罗斯的风险。
+
+川普昨天表示，土耳其「必须移除S-400系统」才能获得F-35战机，而安卡拉当局已经这么做了，但他并未具体说明是哪个国家买下这套系统。
+
+不过，美国也曾因土耳其采购S-400，根据「以制裁反击美国敌人法案」（Countering America’s Adversaries Through Sanctions Act）对土耳其实施制裁，而这些制裁须由国会采取行动才能解除。
+
+美国国会将于明年1月3日重新开议，届时民主党将掌控联邦众议院与参议院，无法保证他们会批准这笔F-35军售案。
+
+美国亲密盟友以色列强烈反对向土耳其出售F-35战机。时任以色列总理尼坦雅胡（Benjamin Netanyahu）7月告诉美国有线电视新闻网（CNN），安卡拉当局若取得F-35战机，将「破坏中东的权力平衡，因为我觉得土耳其怀有侵略野心」。
+
+以色列目前是中东地区唯一操作F-35战机的国家，但华府今年稍早已批准以243亿美元对沙乌地阿拉伯出售48架F-35战机，这个局面将随之改变。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 以色列寻求与欧盟重启关系　承诺遏止屯垦者暴力
+
+*2026-12-15 14:35｜更新：2026-12-15 15:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92546993.jpg%3Fver%3D1e525bb0&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社耶路撒冷15日电） 以色列新政府今天欢迎欧盟外交政策最高代表来访，表示希望改善与欧盟恶化的关系，并对国际社会批评以色列屯垦者侵害巴勒斯坦人表达理解，并矢言采取行动遏止暴力。
+
+欧盟外交与安全政策高级代表卡拉斯（Kaja Kallas）是以色列总理艾森科特（Gadi Eisenkot）上周接替右翼前总理尼坦雅胡（Benjamin Netanyahu）后，首位访问以色列的外国政要。
+
+卡拉斯再次提起，以色列极端屯垦者在约旦河西岸（West Bank）频繁对巴勒斯坦人施暴的问题。以色列外交部长拉皮德（Yair Lapid）也承认，国际社会的相关批评具正当性。
+
+拉皮德在卡拉斯抵达时拥抱她，并指出以色列与欧盟「共享核心价值」。欧盟是以色列最大贸易伙伴，且双方拥有广泛合作协议作为合作基础。
+
+由于约旦河西岸的以色列屯垦者暴力猖獗，以及以色列在当地兴建屯垦区，一些西方国家对以色列实施特定制裁措施。这些屯垦区在国际法上为非法。
+
+卡拉斯对以色列立场出现转变表示欢迎，包括矢言遏止屯垦者暴力，以及与西班牙和爱尔兰恢复全面关系；这两个国家一直是欧盟内部向以色列施压的主要国家。
+
+卡拉斯稍晚将在约旦河西岸会见巴勒斯坦自治政府（Palestinian Authority）人士。她也说，欧盟希望与以色列合作，让更多援助物资进入加萨走廊（Gaza Strip）。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 纽约甘乃迪机场两架飞机停机坪碰撞　3名乘客轻伤
+
+*2026-12-15 13:20｜更新：2026-12-15 13:45｜SWI swissinfo.ch*
+
+纽约甘乃迪机场两架飞机停机坪碰撞 3名乘客轻伤
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92546156.jpg%3Fver%3D1f18e57c&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+(法新社纽约15日电) 纽约甘乃迪国际机场今天凌晨发生两架飞机在停机坪碰撞的事故，导致3名乘客受到轻伤。 纽约与纽泽西港口事务管理局（Port Authority of New York and New Jersey）发布简短声明指出，今天凌晨零时11分许，两架飞机的机尾在甘乃迪国际机场（John F. Kennedy International Airport）航厦停机坪发生碰撞。
+
+纽约与纽泽西港口事务管理局表示，这起事故据通报有3人受伤，但均无生命危险。两架飞机上的乘客都已下机，并搭乘接驳巴士返回航厦。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 北约国家采购近27亿美元爱国者飞弹
+
+*2026-12-15 13:05｜更新：2026-12-15 13:46｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92546170.jpg%3Fver%3D83d07711&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社布鲁塞尔15日电） 北大西洋公约组织（NATO）采购机构今天宣布，北约成员国德国、荷兰、西班牙及瑞典已向德国一家工厂下了新订单，采购价值26.7亿美元（约新台币884亿元）的爱国者（Patriot）防空拦截飞弹。
+
+北约支援采购署（NATO Support and Procurement Agency, NSPA）总经理佛克斯（Paula Folkes）表示：「这项最新采购案不仅代表北约防空与飞弹防御能力获得强化，也展现我们致力提升欧洲盟国工业产能的共同决心。」
+
+北约支援采购署并未说明这批有助击落弹道飞弹的GEM-T型拦截飞弹何时交货，但这些订单可能需要数年才能全数交付。
+
+这项消息发布之际，乌克兰正竭力抵御俄罗斯猛烈空袭，北约盟国则设法在短期内协助乌克兰补充日益短缺的美制防空武器。
+
+此外，由于美国表示将逐步卸下在欧洲传统防务上的主导角色，北约欧洲成员国也正寻求长期强化自身防空能力。
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
