@@ -380,7 +380,7 @@ ECB发布声明说：「始于3月的能源冲击，在过去数月显得更持�
 
 *2026-12-17 13:02｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社伦敦17日电） 英国近来能源价格下跌缓解通膨升温疑虑后，英国央行英格兰银行（BOE）今天宣布维持基准利率在4%不变，出乎外界预料。若通膨压力加剧，央行可能在明年2月政策会议决议升息。
 
@@ -1638,7 +1638,7 @@ G20目前共有21个正式成员（19个国家+欧盟+非盟）。本次峰会�
 
 发表时间： 01/11/2023 - 15:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdd738706-b104-11ec-8fa8-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2F000_327B9K2.jpg&q=75" alt="成蕾 2020年 资料照片."></div><p align="center"><em>成蕾 2020年 资料照片.</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/dd738706-b104-11ec-8fa8-005056a97e36/w:1024/p:16x9/000_327B9K2.jpg?w=1200&ssl=1&quality=75" alt="成蕾 2020年 资料照片."></div><p align="center"><em>成蕾 2020年 资料照片.</em></p>
 
 成蕾 2020年 资料照片. © AFP - HANDOUT
 

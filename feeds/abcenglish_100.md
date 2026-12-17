@@ -1,3 +1,43 @@
+### Greedy python ends up at island vet after biting off more than it can chew
+
+*2026-12-17 18:30｜Kirrin McKechnie and Lucy Loram*
+
+No two days are the same at the Straddie vet clinic, but wrangling a seriously injured carpet python is an unexpected challenge.
+
+標籤：Veterinary Medicine、Animals、Endangered and Protected Species
+
+
+---
+### Australia's first genetically modified purple tomatoes hit grocery shelves
+
+*2026-12-17 18:30｜Mia Ginnivan*
+
+The deep purple cherry tomatoes are the first genetically modified whole food to be approved, grown and sold in the country.
+
+標籤：Vegetable Growing、Human Interest、Fruit Growing、Agricultural Crops、Vegetable Crops、Science and Technology
+
+
+---
+### Friday news quiz: Harry and Meghan's Christmas card, the best trashy TV and a puppy rescue
+
+*2026-12-17 18:30｜Lincoln Archer*
+
+Still waiting for your Christmas wishes from the Sussexes? Try our weekly quiz while you wait beside your mailbox.
+
+標籤：Games
+
+
+---
+### What will and won’t be in the antisemitism royal commission’s final report
+
+*2026-12-17 18:17｜Phoebe Pin*
+
+The Royal Commission on Antisemitism and Social Cohesion called hundreds of witnesses and received more than 20,000 submissions.
+
+標籤：Royal Commissions、Terrorism
+
+
+---
 ### Fourteen Australians reveal the 'soul-suck' of being unemployed
 
 *2026-12-17 18:00｜Margaret Burin, Jarrod Fankhauser, Joshua Byrd, Jessica Riga, and Matt Liddy*
@@ -205,43 +245,3 @@ Australia's T20 captain Mitch Marsh could be slapped with a lifetime ban from th
 A man sentenced to 13 years in jail after hitting two Canberra boys with a stolen car he was driving while on drugs has failed to reduce his sentence.
 
 標籤：Courts、Road Accidents and Incidents
-
-
----
-### Deja vu as Albanese limps towards the end of the year
-
-*2026-12-17 06:31｜Courtney Gould*
-
-Anthony Albanese remains defiant in the face of another negative poll, the chaos and anxiety over AI, and the tensions of cost-of-living pressures.
-
-標籤：Federal Government
-
-
----
-### 'Lost' driver stopped within metres of Jetstar flight in Townsville, ATSB says
-
-*2026-12-17 06:29｜Luke Cooper*
-
-A delivery driver who twice reported being lost almost drove onto a runway at Townsville Airport and came within 25 metres of a landing Jetstar flight, safety authorities say.
-
-標籤：Air Incidents
-
-
----
-### Canberra GPs given new powers to make 'life changing' ADHD diagnosis
-
-*2026-12-17 06:27｜Lily Nothling*
-
-New reforms are making it cheaper and easier for Canberrans to be diagnosed with ADHD, allowing GPs who complete extra training to diagnose the condition and start patients on psychostimulant medication.
-
-標籤：ADHD、Diseases and Disorders
-
-
----
-### Man dies, others injured after car collides with public bus
-
-*2026-12-17 06:06｜Niki Burnside*
-
-A 79-year-old man died after a collision between a car and a bus in Canberra's north on Thursday, which saw multiple other people taken to hospital with non-life-threatening injuries.
-
-標籤：Transport Accidents and Incidents

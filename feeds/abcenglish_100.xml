@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T18:00:00+00:00</updated>
+  <updated>2026-12-17T18:30:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,70 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/straddie-vet-clinic-treats-pets-pythons-and-wildlife/107446404</id>
+    <title>Greedy python ends up at island vet after biting off more than it can chew</title>
+    <updated>2026-12-17T18:30:00+00:00</updated>
+    <author>
+      <name>Kirrin McKechnie and Lucy Loram</name>
+    </author>
+    <content type="html"><![CDATA[<p>No two days are the same at the Straddie vet clinic, but wrangling a seriously injured carpet python is an unexpected challenge.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/straddie-vet-clinic-treats-pets-pythons-and-wildlife/107446404"/>
+    <summary>No two days are the same at the Straddie vet clinic, but wrangling a seriously injured carpet python is an unexpected challenge.</summary>
+    <category term="Veterinary Medicine"/>
+    <category term="Animals"/>
+    <category term="Endangered and Protected Species"/>
+    <published>2026-12-17T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/genetically-modified-purple-tomatoes-grown-sold-australia/107496818</id>
+    <title>Australia's first genetically modified purple tomatoes hit grocery shelves</title>
+    <updated>2026-12-17T18:30:00+00:00</updated>
+    <author>
+      <name>Mia Ginnivan</name>
+    </author>
+    <content type="html"><![CDATA[<p>The deep purple cherry tomatoes are the first genetically modified whole food to be approved, grown and sold in the country.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/genetically-modified-purple-tomatoes-grown-sold-australia/107496818"/>
+    <summary>The deep purple cherry tomatoes are the first genetically modified whole food to be approved, grown and sold in the country.</summary>
+    <category term="Vegetable Growing"/>
+    <category term="Human Interest"/>
+    <category term="Fruit Growing"/>
+    <category term="Agricultural Crops"/>
+    <category term="Vegetable Crops"/>
+    <category term="Science and Technology"/>
+    <published>2026-12-17T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/dec-18-news-quiz/107500978</id>
+    <title>Friday news quiz: Harry and Meghan's Christmas card, the best trashy TV and a puppy rescue</title>
+    <updated>2026-12-17T18:30:00+00:00</updated>
+    <author>
+      <name>Lincoln Archer</name>
+    </author>
+    <content type="html"><![CDATA[<p>Still waiting for your Christmas wishes from the Sussexes? Try our weekly quiz while you wait beside your mailbox.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/dec-18-news-quiz/107500978"/>
+    <summary>Still waiting for your Christmas wishes from the Sussexes? Try our weekly quiz while you wait beside your mailbox.</summary>
+    <category term="Games"/>
+    <published>2026-12-17T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-final-report-/107455064</id>
+    <title>What will and won’t be in the antisemitism royal commission’s final report</title>
+    <updated>2026-12-17T18:17:28+00:00</updated>
+    <author>
+      <name>Phoebe Pin</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Royal Commission on Antisemitism and Social Cohesion called hundreds of witnesses and received more than 20,000 submissions.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-final-report-/107455064"/>
+    <summary>The Royal Commission on Antisemitism and Social Cohesion called hundreds of witnesses and received more than 20,000 submissions.</summary>
+    <category term="Royal Commissions"/>
+    <category term="Terrorism"/>
+    <published>2026-12-17T18:17:28+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/unemployed-australians-jobless-stories/107498232</id>
     <title>Fourteen Australians reveal the 'soul-suck' of being unemployed</title>
@@ -340,62 +404,5 @@
     <category term="Courts"/>
     <category term="Road Accidents and Incidents"/>
     <published>2026-12-17T06:31:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/albanese-confident-he-can-win-australian-public-back/107502364</id>
-    <title>Deja vu as Albanese limps towards the end of the year</title>
-    <updated>2026-12-17T06:31:12+00:00</updated>
-    <author>
-      <name>Courtney Gould</name>
-    </author>
-    <content type="html"><![CDATA[<p>Anthony Albanese remains defiant in the face of another negative poll, the chaos and anxiety over AI, and the tensions of cost-of-living pressures.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/albanese-confident-he-can-win-australian-public-back/107502364"/>
-    <summary>Anthony Albanese remains defiant in the face of another negative poll, the chaos and anxiety over AI, and the tensions of cost-of-living pressures.</summary>
-    <category term="Federal Government"/>
-    <published>2026-12-17T06:31:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/lost-driver-stopped-within-metres-of-townsville-jetstar-flight/107513444</id>
-    <title>'Lost' driver stopped within metres of Jetstar flight in Townsville, ATSB says</title>
-    <updated>2026-12-17T06:29:23+00:00</updated>
-    <author>
-      <name>Luke Cooper</name>
-    </author>
-    <content type="html"><![CDATA[<p>A delivery driver who twice reported being lost almost drove onto a runway at Townsville Airport and came within 25 metres of a landing Jetstar flight, safety authorities say.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/lost-driver-stopped-within-metres-of-townsville-jetstar-flight/107513444"/>
-    <summary>A delivery driver who twice reported being lost almost drove onto a runway at Townsville Airport and came within 25 metres of a landing Jetstar flight, safety authorities say.</summary>
-    <category term="Air Incidents"/>
-    <published>2026-12-17T06:29:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/act-general-practitioners-diagnose-adhd-prescribe-medication/107512260</id>
-    <title>Canberra GPs given new powers to make 'life changing' ADHD diagnosis</title>
-    <updated>2026-12-17T06:27:20+00:00</updated>
-    <author>
-      <name>Lily Nothling</name>
-    </author>
-    <content type="html"><![CDATA[<p>New reforms are making it cheaper and easier for Canberrans to be diagnosed with ADHD, allowing GPs who complete extra training to diagnose the condition and start patients on psychostimulant medication.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/act-general-practitioners-diagnose-adhd-prescribe-medication/107512260"/>
-    <summary>New reforms are making it cheaper and easier for Canberrans to be diagnosed with ADHD, allowing GPs who complete extra training to diagnose the condition and start patients on psychostimulant medication.</summary>
-    <category term="ADHD"/>
-    <category term="Diseases and Disorders"/>
-    <published>2026-12-17T06:27:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/man-dies-after-car-collides-with-bus-canberra-roundabout/107513386</id>
-    <title>Man dies, others injured after car collides with public bus</title>
-    <updated>2026-12-17T06:06:53+00:00</updated>
-    <author>
-      <name>Niki Burnside</name>
-    </author>
-    <content type="html"><![CDATA[<p>A 79-year-old man died after a collision between a car and a bus in Canberra's north on Thursday, which saw multiple other people taken to hospital with non-life-threatening injuries.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/man-dies-after-car-collides-with-bus-canberra-roundabout/107513386"/>
-    <summary>A 79-year-old man died after a collision between a car and a bus in Canberra's north on Thursday, which saw multiple other people taken to hospital with non-life-threatening injuries.</summary>
-    <category term="Transport Accidents and Incidents"/>
-    <published>2026-12-17T06:06:53+00:00</published>
   </entry>
 </feed>

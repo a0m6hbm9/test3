@@ -1,3 +1,17 @@
+### 普京稱歐洲渲染俄羅斯威脅論是為掩蓋自身發展問題
+
+*2026-12-18 02:27*
+
+added by RTHK
+
+普京稱歐洲渲染俄羅斯威脅論是為掩蓋自身發展問題
+
+2026-12-18 HKT 02:27
+
+俄羅斯總統普京表示，歐洲渲染「俄羅斯威脅」論調，只是為了將自身發展問題歸咎於俄羅斯，轉嫁民眾對這些問題的不滿，又指歐洲國家持續推行遏制俄羅斯的政策，是對俄採取的侵略行動。 普京星期四在莫斯科出席國防部會議時說，北約發展軍事設施以及在俄羅斯邊境附近部署打擊武器，已經成為一種系統行為，北約官方文件更是明確將俄羅斯列為長期威脅。俄羅斯充分認識到自身面臨的外部威脅，將繼續增強陸軍和海軍力量。他又說，俄羅斯武裝部隊人數的增加是對北約擴張的回應。 普京強調，戰略核力量是俄羅斯主權和安全的保障，亦是遏制對手對俄發動全面侵略的強大威懾力量。 編輯︰張萬燕
+
+
+---
 ### 俄羅斯稱打擊烏克蘭交通設施和海上船隻
 
 *2026-12-18 01:17*
@@ -138,7 +152,7 @@ added by RTHK
 
 2026-12-17 HKT 21:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881948_1_20261217220020.jpg&q=75" alt="歐洲央行將明年通脹率預測上調至3.1%，預料2029年達到2%的目標。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881948_1_20261217220020.jpg?w=1200&ssl=1&quality=75" alt="歐洲央行將明年通脹率預測上調至3.1%，預料2029年達到2%的目標。（港台圖片）"></div>
 
 歐洲央行將明年通脹率預測上調至3.1%，預料2029年達到2%的目標。（港台圖片）
 
@@ -156,7 +170,7 @@ added by RTHK
 
 2026-12-17 HKT 21:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881947_1_20261217214106.jpg&q=75" alt="「歡黎黎」和「圓嘟嘟」乘坐飛機回國。（央視新聞圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881947_1_20261217214106.jpg?w=1200&ssl=1&quality=75" alt="「歡黎黎」和「圓嘟嘟」乘坐飛機回國。（央視新聞圖片）"></div>
 
 「歡黎黎」和「圓嘟嘟」乘坐飛機回國。（央視新聞圖片）
 
@@ -174,7 +188,7 @@ added by RTHK
 
 2026-12-17 HKT 21:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881945_1_20261217211627.jpg&q=75" alt="今年首11個月，機場客運量達6千萬人次，按年升8.7%。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881945_1_20261217211627.jpg?w=1200&ssl=1&quality=75" alt="今年首11個月，機場客運量達6千萬人次，按年升8.7%。（港台圖片）"></div>
 
 今年首11個月，機場客運量達6千萬人次，按年升8.7%。（港台圖片）
 
@@ -192,7 +206,7 @@ added by RTHK
 
 2026-12-17 HKT 21:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881943_1_20261217211441.jpg&q=75" alt="小泉表示，本月8日傳媒曝光事件後，他才得知這場並非格鬥活動。（路透社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881943_1_20261217211441.jpg?w=1200&ssl=1&quality=75" alt="小泉表示，本月8日傳媒曝光事件後，他才得知這場並非格鬥活動。（路透社資料圖片）"></div>
 
 小泉表示，本月8日傳媒曝光事件後，他才得知這場並非格鬥活動。（路透社資料圖片）
 
@@ -210,13 +224,13 @@ added by RTHK
 
 2026-12-17 HKT 21:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881941_1_20261217205431.jpg&q=75" alt="國家市監總局表示，快手因為「幽靈外賣」案，被罰沒4.17億元人民幣。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881941_1_20261217205431.jpg?w=1200&ssl=1&quality=75" alt="國家市監總局表示，快手因為「幽靈外賣」案，被罰沒4.17億元人民幣。（法新社資料圖片）"></div>
 
 國家市監總局表示，快手因為「幽靈外賣」案，被罰沒4.17億元人民幣。（法新社資料圖片）
 
 國家市場監管總局表示，對於快手「幽靈外賣」案作出行政處罰，責令暫停新增網絡餐飲外賣店舖業務3個月，並處以罰沒款合共4.17億元人民幣。 市監總局表示，近期對快手開展調查，發現快手對3740家入網餐飲店舖未依法履行資質審查義務；平台企業法定代表及食品安全總監，未全面履行有關食品安全管理職責，處於罰款逾327萬元。 當局表示，將深化網絡餐飲食品安全專項治理，從嚴打擊「幽靈外賣」等食品安全違法行為。 當局今年4月針對「幽靈外賣」，對7家電商平台作出合共36億元罰款，當中，拼多多被罰逾15億元。 編輯：方嘉莉
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fnews_feature_images%2Fnews_feature_330_20230811123134.jpg&q=75" alt="透視中國經濟"></div><p align="center"><em>透視中國經濟</em></p>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/news_feature_images/news_feature_330_20230811123134.jpg?w=1200&ssl=1&quality=75" alt="透視中國經濟"></div><p align="center"><em>透視中國經濟</em></p>
 
 內地首3季經濟按年增長4.6%，第3季按年增長4....
 
@@ -232,7 +246,7 @@ added by RTHK
 
 2026-12-17 HKT 20:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881942_1_20261217205924.jpg&q=75" alt="甯漢豪早上拜訪前海管理局，就香港與前海在建築工程領域多方面合作交流意見。（發展局社交專頁）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881942_1_20261217205924.jpg?w=1200&ssl=1&quality=75" alt="甯漢豪早上拜訪前海管理局，就香港與前海在建築工程領域多方面合作交流意見。（發展局社交專頁）"></div>
 
 甯漢豪早上拜訪前海管理局，就香港與前海在建築工程領域多方面合作交流意見。（發展局社交專頁）
 
@@ -250,7 +264,7 @@ added by RTHK
 
 2026-12-17 HKT 20:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881940_1_20261217205009.jpg&q=75" alt="貝安德提出備受矚目的國家十年計劃。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881940_1_20261217205009.jpg?w=1200&ssl=1&quality=75" alt="貝安德提出備受矚目的國家十年計劃。（路透社）"></div>
 
 貝安德提出備受矚目的國家十年計劃。（路透社）
 
@@ -268,7 +282,7 @@ added by RTHK
 
 2026-12-17 HKT 20:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881938_1_20261217204336.jpg&q=75" alt="銀行公會表示，業界會密切留意利率變化，審慎管理資產負債結構，又指現時信貸風險整體可控。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881938_1_20261217204336.jpg?w=1200&ssl=1&quality=75" alt="銀行公會表示，業界會密切留意利率變化，審慎管理資產負債結構，又指現時信貸風險整體可控。（港台圖片）"></div>
 
 銀行公會表示，業界會密切留意利率變化，審慎管理資產負債結構，又指現時信貸風險整體可控。（港台圖片）
 
@@ -286,9 +300,9 @@ added by RTHK
 
 2026-12-17 HKT 20:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881937_1_20261217204116.jpg&q=75" alt="陳國基在典禮上致辭。（政府新聞處）"></div><p align="center"><em>陳國基在典禮上致辭。（政府新聞處）</em></p>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881937_1_20261217204116.jpg?w=1200&ssl=1&quality=75" alt="陳國基在典禮上致辭。（政府新聞處）"></div><p align="center"><em>陳國基在典禮上致辭。（政府新聞處）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881937_2_20261217204116.jpg&q=75" alt="陳國基（右二）參觀社區客廳設施，並與用戶交流。（政府新聞處）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881937_2_20261217204116.jpg?w=1200&ssl=1&quality=75" alt="陳國基（右二）參觀社區客廳設施，並與用戶交流。（政府新聞處）"></div>
 
 陳國基（右二）參觀社區客廳設施，並與用戶交流。（政府新聞處）
 
@@ -306,7 +320,7 @@ added by RTHK
 
 2026-12-17 HKT 20:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881935_1_20261217203403.jpg&q=75" alt="陳文說，銀行業界會採取「AI對抗AI」策略，加強異常偵測及自動攔截能力。（趙嘉駿攝）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881935_1_20261217203403.jpg?w=1200&ssl=1&quality=75" alt="陳文說，銀行業界會採取「AI對抗AI」策略，加強異常偵測及自動攔截能力。（趙嘉駿攝）"></div>
 
 陳文說，銀行業界會採取「AI對抗AI」策略，加強異常偵測及自動攔截能力。（趙嘉駿攝）
 
@@ -322,7 +336,7 @@ added by RTHK
 
 2026-12-17 HKT 20:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881934_1_20261217202430.jpg&q=75" alt="英倫銀行以5比4票通過維持利率不變，又預料最快明年2月再次加息。（法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881934_1_20261217202430.jpg?w=1200&ssl=1&quality=75" alt="英倫銀行以5比4票通過維持利率不變，又預料最快明年2月再次加息。（法新社）"></div>
 
 英倫銀行以5比4票通過維持利率不變，又預料最快明年2月再次加息。（法新社）
 
@@ -829,17 +843,3 @@ added by RTHK
 恒生指數在22000點以下徘徊，收市報21872點，跌84點。（港台圖片）
 
 港股偏軟，恒生指數在22000點以下徘徊，收市報21872點，跌84點，跌幅約0.4%，連跌3日，再創逾1年半新低，主板成交額縮減至約1504億元。 科技指數缺乏方向，收報3553點，跌2點。 公用股沽壓較大，長江基建及電能實業跌近3%或以上，中電跌逾2%。 重磅金融股個別發展，滙控跌逾1%，友邦升近1%。 編輯：方嘉莉
-
-
----
-### 檢視電視節目及廣告業務守則包括放寬廣告規管　通訊局作公眾諮詢
-
-*2026-12-17 16:01*
-
-added by RTHK
-
-檢視電視節目及廣告業務守則包括放寬廣告規管 通訊局作公眾諮詢
-
-2026-12-17 HKT 16:01
-
-通訊事務管理局今日起，就檢視電視節目和廣告標準業務守則，展開為期一個月的公眾諮詢 ，下月16日結束，目標在明年年中落實經修訂的電視業務守則 。 通訊局制訂一系列修訂建議，主要包括在符合特定規範下引入新型廣告，包括廣告彩蛋及屏幕邊緣廣告；適度放寬對廣告的規管；更新合家欣賞時間，建議由現時的下午4時至晚上8時半，延後至由5時至晚上8時半；就電視廣播材料使用人工智能訂立指導原則，以及以「原則為本」的規管框架取代較仔細規則 。 就使用AI方面，通訊局建議三個通用指導原則，包括特定節目及特定人工智能技術的相關原則，禁止在新聞、時事節目及紀實紀錄片中，使用生成式人工智能的合成或經修改內容，亦禁止真實人物的深度偽造deepfake，但不限於例如重現歷史人物或情境，或已事先取得相關人士的同意，另外亦要向觀眾就使用AI作出提示。 通訊局表示，施政報告公布會檢視電視業務守則、為廣播業拆牆鬆綁，確保規管制度與時並進，同時亦回應有意見認為應適度放寬現行規管，並優化部分標準，以推動業界健康持續發展，為觀眾提供多元化及具質素的節目，鞏固香港作為亞太廣播樞紐的地位。 編輯：陳樂謙
