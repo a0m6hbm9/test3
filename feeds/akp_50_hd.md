@@ -26,14 +26,6 @@
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -72,12 +64,6 @@
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -104,12 +90,6 @@
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -123,12 +103,6 @@
 柬新社，金边2026年12月16日 柬埔寨高龙岛（Koh Rong）在2026年全球50大最佳海滩排行榜中荣获第九名，使这一柬埔寨海岛旅游胜地跻身全球顶级海滩旅游目的地之列。 根据《2026年全球50大最佳海滩排行榜》（World’s 50 Best Beaches 2026），高龙岛排名紧随墨西哥巴兰德拉海滩（Playa Balandra）之后，并领先于泰国唐纳德鸭湾（Donald Duck Bay）。 该排行榜官方网站介绍，高龙岛海滩位于柬埔寨大陆海岸附近，拥有绵延不绝的细腻白色沙滩，以及清澈、浅水的海域。 游客可乘船前往该岛。岛上大部分海岸线尚未进行大规模开发，因此保留了宁静、悠闲的自然氛围。海滩绵延数公里，柔软的沙滩缓缓延伸至平静的碧绿海水之中。部分区域宽阔开阔，另一些区域则被茂密的热带植被环绕。 该网站指出：“海滩的广阔规模、海水的清澈程度以及较低的开发程度，使高龙岛在该地区众多游客密集的海滩中具有独特优势。” 在2026年全球50大最佳海滩排行榜中，菲律宾恩塔卢拉海滩（Entalula Beach）荣登榜首，希腊菲特里海滩（Fteri Beach）位居第二，澳大利亚沃顿海滩（Wharton Beach）排名第三。 高龙岛位于柬埔寨海岸线以外约25公里处，是柬埔寨第二大岛屿，行政上隶属于西哈努克省米特匹亚区（Mittapheap District）高龙乡（Koh Rong Commune）。
 
 中文编译：英淑萍 (IM SOPHEAP)
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -144,14 +118,6 @@
 
 中文编译：英淑萍 (IM SOPHEAP)
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -165,12 +131,6 @@
 柬新社，金边2026年12月16日 柬埔寨首相洪玛奈亲王周三表示，尽管面临多重危机交织叠加的挑战，柬埔寨经济预计在2026年实现4%的增长，2027年经济增长率预计将达到4.8%，充分展现了柬埔寨经济在复杂严峻环境下的韧性。 洪玛奈亲王在金边出席2026年柬埔寨展望会议（Cambodia Outlook Conference 2026）开幕式时发表上述讲话。本次会议以“迈向中等收入国家的柬埔寨：应对冲击、增强韧性及推动私营部门转型”为主题。 首相表示，一系列接连发生并相互交织的危机，给王国政府带来了日益复杂且前所未有的挑战。 然而，他指出，得益于政府稳健且具有针对性的政策，柬埔寨经济展现出较强的韧性，尽管外部环境困难，仍保持了正增长。 他表示，通货膨胀率虽有所上升，但仍处于可控水平；瑞尔汇率保持稳定，国际储备维持在较高且充足的水平。柬埔寨出口产品继续保持竞争力，外国直接投资（FDI）流入依然活跃，银行及金融体系基本面稳健，流动性充足。 洪玛奈亲王强调，经济韧性不仅意味着能够抵御冲击，还包括吸收冲击影响、迅速适应变化、保持经济持续增长势头，以及在经济环境改善时把握新机遇并实现复苏的能力。 他还指出，多重危机的影响正在导致“K型增长”（K-shaped growth）格局逐渐显现，反映出不同经济领域的复苏进程并不均衡。以出口为导向的产业和制造业继续保持强劲表现，而旅游业、建筑业、房地产行业以及微型、小型和中型企业（MSMEs）仍面临挑战，复苏步伐相对缓慢。 他说，为应对这一局面，王国政府已制定战略重点，将短期危机管理与中长期经济基础建设相结合。 在短期内，政府正采取双管齐下的战略，应对“K型增长”带来的影响：一方面，进一步支持具有较大发展潜力和增长势头的行业；另一方面，努力推动复苏较慢的行业恢复活力，并逐步实现复苏。 首相指出，他本人正在亲自指导旅游业应对当前挑战，支持相关企业发展，并采取措施吸引更多国际游客到访柬埔寨。 2026年柬埔寨展望会议由柬埔寨发展资源研究院（CDRI）主办，并与澳大利亚政府、技能发展基金（SDF）以及邮电部（MPTC）合作举办，活动地点为金边索卡酒店及公寓（Sokha Phnom Penh Hotel & Residence）。 本次会议通过以证据为基础的讨论和建设性的政策对话，旨在提出切实可行的政策建议，加强公共部门与私营部门之间的合作，并为实现柬埔寨长期发展愿景作出贡献，推动建设一个繁荣、具有韧性且包容性强的经济体。
 
 中文编译：英淑萍 (IM SOPHEAP)
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -200,12 +160,6 @@
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -233,12 +187,6 @@
 博物馆的标志以棕榈树为主要元素，其设计灵感来源于柬埔寨著名画家、20世纪60年代杰出视觉艺术家及现代绘画先驱涅克丁（Nhek Dim）创作的一幅磅士卑省风景画。
 
 中文编译 : 英淑萍 （ Im Sopheap ）
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -269,14 +217,6 @@
 根据移民总局的数据，2026年前11个月，柬埔寨已驱逐来自93个国家和地区的近6万名外国公民。其中，来自38个国家和地区的近2万人涉嫌参与网络诈骗活动。
 
 中文编译 : 英淑萍 （ Im Sopheap ）
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -312,12 +252,6 @@
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -342,12 +276,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -362,21 +290,13 @@ Single Featured Post
 
 中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
 柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
 
 洪森亲王支持举办更多国际活动，向国际社会展示柬埔寨沿海地区的...
 
 柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
 
 柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
-
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -404,13 +324,7 @@ Single Featured Post
 
 柬埔寨首相于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
 柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
 
 洪森亲王支持举办更多国际活动，向国际社会展示柬埔寨沿海地区的...
 
@@ -450,13 +364,7 @@ Single Featured Post
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
 柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
 
 洪森亲王支持举办更多国际活动，向国际社会展示柬埔寨沿海地区的...
 
@@ -476,21 +384,13 @@ Single Featured Post
 
 柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
 柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
 
 洪森亲王支持举办更多国际活动，向国际社会展示柬埔寨沿海地区的...
 
 柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
 
 柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
-
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -518,13 +418,7 @@ Single Featured Post
 
 图片：Hun Yuthkun & Kok Ky
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
 柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
 
 洪森亲王支持举办更多国际活动，向国际社会展示柬埔寨沿海地区的...
 
@@ -556,21 +450,13 @@ Single Featured Post
 
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
 柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
 
 洪森亲王支持举办更多国际活动，向国际社会展示柬埔寨沿海地区的...
 
 柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
 
 柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
-
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -600,21 +486,13 @@ Single Featured Post
 
 2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
 柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
 
 洪森亲王支持举办更多国际活动，向国际社会展示柬埔寨沿海地区的...
 
 柬埔寨高龙岛荣登2026年全球50大最佳海滩排行榜第九名
 
 柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
-
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -646,13 +524,7 @@ Single Featured Post
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/Nr6tXLamUfmUMEAokC81KXG3vNsVWFHuPldKWVtS.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/v2WKxCXIEIsSzVvJL25RIpb5mnbjlrpNaqwaE6Wo.jpg?w=1200&ssl=1&quality=75"></div>
-
 柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
-
-<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/17/BRMY446DNthYSpDlTiS2uWJ4I8oA9gjj6pGUAjkD.jpg?w=1200&ssl=1&quality=75"></div>
 
 洪森亲王支持举办更多国际活动，向国际社会展示柬埔寨沿海地区的...
 
@@ -660,6 +532,214 @@ Single Featured Post
 
 柬埔寨采取务实方式推进脱离最不发达国家行列，加强国内生产以避...
 
-<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 东盟重申打击非法武器贸易的承诺，并支持东盟排雷行动区域中心（ARMAC）
+
+*2026-10-22｜Agence Kampuchea Presse - AKP*
+
+Single Featured Post
+
+东盟重申打击非法武器贸易的承诺，并支持东盟排雷行动区域中心（ARMAC）
+
+东盟重申，将致力于加强区域和国际合作，预防和打击小型武器和轻武器的非法贸易，同时支持相关工作，以应对地雷及战争遗留爆炸物造成的人道主义影响。
+
+10月21日，柬埔寨常驻联合国代表兼大使谢乔（Keo Chhea）在美国纽约联合国总部举行的联合国大会第一委员会（裁军与国际安全委员会）关于“常规武器”议题的讨论中，代表东盟发表声明，强调了上述承诺。
+
+谢乔大使在声明中强调，加强信息交流与能力建设至关重要，有助于凝聚各方力量，共同预防和打击小型武器和轻武器的非法贸易。
+
+他还强调，东盟支持东盟排雷行动区域中心（ARMAC）的相关工作，以应对地雷及战争遗留爆炸物所造成的人道主义后果。
+
+中文编译: 英淑萍（Im Sopheap）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2F5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg&q=75"></div>
+
+东盟重申打击非法武器贸易的承诺，并支持东盟排雷行动区域中心（...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2Fzsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg&q=75"></div>
+
+柬埔寨首相呼吁民众相信政府维护国家领土完整的努力
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FqUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg&q=75"></div>
+
+联合国海洋法公约调解委员会同意将柬埔寨提出的建议纳入建立信任...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FMWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg&q=75"></div>
+
+普拉索昆副首相：恢复外交关系是和平解决争端的关键
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F20%2Fsiqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 柬埔寨首相呼吁民众相信政府维护国家领土完整的努力
+
+*2026-10-22｜Agence Kampuchea Presse - AKP*
+
+柬埔寨首相呼吁民众相信政府维护国家领土完整的努力
+
+柬埔寨首相洪玛奈亲王呼吁柬埔寨人民给予王国政府时间，并信任政府为解决柬泰边境问题所作出的努力。他强调，在维护国家领土完整方面，必须保持冷静，并采取审慎细致的处理方式。
+
+洪玛奈亲王于今日上午在金边索卡酒店（Sokha Phnom Penh Hotel）出席《2026—2030年微型、小型和中型企业发展国家战略》正式启动仪式时发表上述讲话。
+
+他强调，领土问题和维护国家主权是每个人都高度重视和关切的重大事项，并重申王国政府从未放弃捍卫国家领土的责任。
+
+洪玛奈亲王批评反对派政治人物翁森安（Um Sam An）在缺乏明确证据、仅凭传闻的情况下，对52号至59号界碑之间的边境地区提出指控。他表示，此类言论可能误导公众，并在柬埔寨人民之间制造猜疑与分歧。
+
+首相还提醒公众，不要轻信缺乏事实依据的信息，以免造成误解。他呼吁民众给予政府充分时间，让政府以审慎的方式继续开展工作，维护柬埔寨的领土完整。
+
+他进一步批评反对派团体，特别是在选举临近之际，指责他们通过提出指控和设置条件来谋取政治利益，并试图逃避责任，而非真正展现爱国精神。
+
+洪玛奈亲王还针对翁森安有关边境问题的言论提出质疑，询问对方为何不愿返回柬埔寨，就这一问题展开直接、面对面的辩论。
+
+中文编译: 英淑萍（Im Sopheap）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2F5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2Fzsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FqUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FMWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F20%2Fsiqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 联合国海洋法公约调解委员会同意将柬埔寨提出的建议纳入建立信任措施一揽子方案
+
+*2026-10-21｜Agence Kampuchea Presse - AKP*
+
+联合国海洋法公约调解委员会同意将柬埔寨提出的建议纳入建立信任措施一揽子方案
+
+柬新社 金边， 2026 年 10 月 21 日
+
+根据《联合国海洋法公约》（UNCLOS）设立的调解委员会已同意将柬埔寨提出的四项关键建议纳入建立信任措施一揽子方案，旨在缓解紧张局势，为和平解决柬埔寨与泰国之间的海上边界争端创造有利环境。
+
+柬埔寨副首相兼外交与国际合作部大臣普拉索昆阁下于2026年10月20日在柬埔寨国家电视台（TVK）播出的特别专访中宣布了这一成果。此前，调解委员会已在荷兰海牙举行第二次会议。
+
+这四项建议涵盖：开展建设性公共沟通、避免威胁或使用武力、将外交代表级别恢复至适当水平，以及全面落实现有协议。
+
+双方预计将避免发表可能损害谈判进程的煽动性言论，并承诺不在有关海域进行军事威胁或使用武力，以确保航行安全并保护沿海渔业社区的生计。
+
+在外交代表级别方面，柬埔寨提议将双方关系恢复至适当水平，包括让双方外交使团副团长返回各自岗位。此前，两国外交代表级别均已降至二等秘书级别。这项措施旨在维持两国政府之间的直接沟通，特别是两国总理和外交部长之间的沟通，以便通过外交途径而非军事手段解决问题。
+
+第四项建议要求双方忠实落实现有协议，尤其是停火协议以及2025年12月27日发表的《联合声明》。普拉索昆副首相强调，陆地上的紧张局势可能对海上调解进程产生负面影响。因此，尽管调解委员会的职责范围涉及海洋事务，双方仍有必要遵守与陆地问题相关的协议。
+
+双方还同意在两国海军指挥官之间建立直接热线，以便在谈判期间及时处理紧急海上事件。此外，调解委员会承认柬埔寨有权在国际舞台上发表声明，以澄清事实、维护其合法权利并纠正不实信息。
+
+针对泰国此前指责柬埔寨将自己塑造成受害者的说法，普拉索昆副首相表示：“柬埔寨没有必要扮演受害者的角色，因为我们本来就是受害者。”
+
+他强调，这些建立信任措施具有重要的法律、政治和道义意义，因为相关措施是在海牙和平宫内开展的。和平宫是国际法院（ICJ）和常设仲裁法院（PCA）的所在地。
+
+他将各方在这些国际机构面前作出的承诺，比作在佛塔内佛教僧侣面前立誓，以此强调遵守国际法和履行外交承诺的重要性。
+
+普拉索昆阁下表示，调解委员会第三次会议将于2026年11月23日至27日在马来西亚吉隆坡举行，第四次会议则计划于2027年1月下旬在海牙举行。
+
+中文编译 : 英淑萍 （ Im Sopheap ）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2F5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2Fzsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FqUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FMWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F20%2Fsiqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 普拉索昆副首相：恢复外交关系是和平解决争端的关键
+
+*2026-10-21｜Agence Kampuchea Presse - AKP*
+
+普拉索昆副首相：恢复外交关系是和平解决争端的关键
+
+柬新社 金边， 2026 年 10 月 21 日
+
+柬埔寨副首相兼外交与国际合作部大臣普拉索昆阁下强调，恢复柬埔寨与泰国之间的外交关系至关重要。他表示，加强外交代表级别将有助于两国和平解决争端、防止误解，并加强双边合作。
+
+在周二晚间由柬埔寨国家电视台（TVK）播出的特别专访中，普拉索昆阁下谈及了柬埔寨与泰国根据《联合国海洋法公约》（UNCLOS）设立的调解委员会第二次会议的成果。
+
+他表示，加强外交代表级别对两国都十分重要，因为这有助于促进两国人民之间的相互尊重与友谊。在紧张局势和冲突期间，外交关系更显重要，因为外交渠道能够帮助双方维持和平关系，通过对话而非军事手段解决争端，维护和平并防止误解。
+
+他指出，目前，柬埔寨与泰国之间的外交关系已降至二等秘书级别，这是两国之间最低级别的外交代表关系。
+
+普拉索昆阁下解释说，恢复外交关系并非一项新的倡议。去年，两国总理在吉隆坡达成一致，同意将外交关系恢复至适当级别，并责成双方外交部长共同努力，落实这一协议。
+
+经过多轮磋商，双方就各自外交使团副团长返回驻在国外交机构的日期达成一致。然而，随着紧张局势持续升级，该安排的落实工作随后受到阻碍。
+
+他补充说，今年5月，两国总理再次同意采取建立信任的措施，以恢复双边关系，其中包括让双方外交使团副团长返回各自岗位。尽管会后双方互换了外交照会，但这一安排至今仍未落实。
+
+普拉索昆阁下表示，柬埔寨始终坚信，恢复外交关系对于建立有效的沟通渠道至关重要，使两国能够通过外交手段而非军事手段解决彼此之间的问题。
+
+他表示，希望泰国既然已表明致力于外交与对话，就能将这些承诺转化为实际行动，落实两国此前达成的各项协议。
+
+中文编译 : 英淑萍 （ Im Sopheap ）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2F5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2Fzsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FqUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FMWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F20%2Fsiqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 柬埔寨与法国重申贸易合作承诺
+
+*2026-10-20｜Agence Kampuchea Presse - AKP*
+
+柬新社 金边， 2026 年 10 月 20 日
+
+2026年10月19日，柬埔寨王国商业部部长占尼莫尔阁下在巴黎与法兰西共和国负责对外贸易和经济吸引力事务的部长级代表尼古拉·福里西耶阁下举行双边会晤。双方重申，将进一步深化双边经济关系，加强贸易合作。
+
+会晤在柬埔寨国家展馆举行。占尼莫尔阁下高度评价柬埔寨与法国之间的良好关系。
+
+她表示，这是柬埔寨商业部首次组织设立柬埔寨国家展馆，并促成约30家柬埔寨企业参展，展示本国产品并寻求新的商业合作伙伴。此外，柬埔寨稻米联合会展馆也组织了12家大米出口企业参加2026年巴黎国际食品展（SIAL Paris 2026）。
+
+占尼莫尔部长确认，柬埔寨将继续参加未来几届巴黎国际食品展，以便展示更多具有发展潜力的柬埔寨产品，并在国际舞台上进一步推广柬埔寨商品。
+
+尼古拉·福里西耶阁下对占尼莫尔阁下及柬埔寨代表团出席2026年巴黎国际食品展表示热烈欢迎，并对双方在其他具有潜力的领域加强贸易合作表达了乐观态度。
+
+他还对法国与柬埔寨之间卓有成效的合作及密切关系表示感谢。
+
+巴黎国际食品展凭借其独特的展会优势，持续吸引来自全球130多个国家的约8,000家参展商、285,000名参观者以及众多潜在采购商。
+
+中文编译 : 英淑萍 （ Im Sopheap ）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2F5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F22%2Fzsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FqUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F21%2FMWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fcn.akp.gov.kh%2Fuploads%2Fposts%2F2026%2F10%2F20%2Fsiqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261024045920im_%2Fhttps%3A%2Fs04.flagcounter.com%2Fcount%2FgMTw%2Fbg_FFFCF7%2Ftxt_000000%2Fborder_3DBECC%2Fcolumns_8%2Fmaxflags_12%2Fviewers_0%2Flabels_0%2Fpageviews_1%2Fflags_0%2Fpercent_0&q=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website

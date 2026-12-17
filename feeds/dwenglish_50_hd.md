@@ -1,3 +1,13 @@
+### Is China's AI boom starting to show cracks?
+
+*2026-12-17 11:07*
+
+China is pouring billions into an AI build-out that isn't paying off, while bracing for a possible US bust. Can Beijing's low-cost AI strategy survive both?
+
+標籤：Business
+
+
+---
 ### UK's Andy Burnham unveils 10-year 'Hope for Britain' plan
 
 *2026-12-17 10:37*
@@ -38,11 +48,11 @@ Car owners in German cities can essentially "rent" a patch of public space for p
 
 
 ---
-### Nine Olympic sports fight for survival ahead of Brisbane
+### Olympics could cut 9 sports ahead of Brisbane 2032 — and add 9 others
 
 *2026-12-17 08:19*
 
-Nine Olympic sports — including field hockey, golf and equestrian — are fighting for survival as the IOC reshapes Brisbane 2032. Nine new disciplines, including cricket and flag football, could replace them.
+Nine Olympic sports — including field hockey, golf and equestrian events — could be cut as the IOC plans for Brisbane 2032. Nine new disciplines, including cricket and flag football, could replace them.
 
 標籤：Sports
 
@@ -183,16 +193,6 @@ The US has allegedly put pressure on Cuban leaders to go into exile or face mili
 *2026-12-16 16:30*
 
 Israel's military confirmed that an artillery shell hit a UN facility in southern Syria, expressing regret over the "unintended hit" that it says killed four people. Syria has called the strike a "blatant attack."
-
-標籤：News
-
-
----
-### European Union and India sign 'landmark' trade deal
-
-*2026-12-16 16:12*
-
-The agreement signed between India and the EU will regulate free trade among approximately 2 billion people, accounting for about 25% of the global GDP.
 
 標籤：News
 

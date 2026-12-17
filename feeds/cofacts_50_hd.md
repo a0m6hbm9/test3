@@ -1,3 +1,19 @@
+### https://www.facebook.com/share/r/19zWQsVvBz/
+
+*2026-12-17 11:23｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/19zWQsVvBz/
+
+
+---
+### https://www.cmoney.tw/r/64/laacog
+
+*2026-12-17 10:55｜Cofacts 真的假的（社群查核資料）*
+
+https://www.cmoney.tw/r/64/laacog
+
+
+---
 ### https://youtube.com/shorts/kfPtaaz5WKE?si=8ohllo_iPmk8Zdtc
 
 *2026-12-17 10:47｜Cofacts 真的假的（社群查核資料）*
@@ -1281,19 +1297,3 @@ https://ndntw.com/index
 *2026-12-16 14:34｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/v/1FuyLutbns/?mibextid=wwXIfr
-
-
----
-### https://www.youtube.com/shorts/Wx-5EfNWML4
-
-*2026-12-16 14:29｜Cofacts 真的假的（社群查核資料）*
-
-https://www.youtube.com/shorts/Wx-5EfNWML4
-
-
----
-### https://youtu.be/MpIfBZPbNbg?si=16wL6Vb87HgrEMZy
-
-*2026-12-16 14:24｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/MpIfBZPbNbg?si=16wL6Vb87HgrEMZy

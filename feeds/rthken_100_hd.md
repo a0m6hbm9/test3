@@ -1,3 +1,43 @@
+### New QMH clinical block to begin services on Jan 11
+
+*2026-12-17 19:12*
+
+added by RTHK
+
+New QMH clinical block to begin services on Jan 11
+
+2026-12-17 HKT 19:12
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881919_1_20261217184838.jpg&q=75" alt="Libby Lee, left, and HA chairman Chan Kin-por meet the media. Photo: RTHK"></div>
+
+Libby Lee, left, and HA chairman Chan Kin-por meet the media. Photo: RTHK
+
+The Hospital Authority (HA) said clinical services at Queen Mary Hospital will be moved to its new clinical block starting from January 11. A new emergency room at the new facility is expected to open on January 20, while all services at the new building will come into operation by the Lunar New Year, which starts on February 6. Speaking to reporters on Thursday, HA chief executive Libby Lee said authorities have completed inspections of the 28 lifts at the building. Faulty lifts at the new block had delayed the launch of the hospital's clinical services. Lee added that the new facility would become a hub for acute and critical care services on Hong Kong Island. “Following the opening of the new clinical block, Queen Mary Hospital will become the largest public hospital on Hong Kong Island,” she said. “The new building features a rooftop helipad, which can enhance the city’s air rescue network for emergency and critically ill patients while strengthening support for patients on outlying islands. “It reinforces the role of the hospital as a trauma centre.” When there is a major disaster or an incident involving a large number of injured people, the helipad can be used as an emergency landing site for rescue operations, Lee said. She also said the new facility would improve treatment for patients who suffer a stroke or chest pain. The HA hopes to cut the time required for patients to receive treatment from 100 minutes to 50 minutes.
+
+Edited by Edmond Fong
+
+
+---
+### Revamped body to keep focus on grassroots retraining
+
+*2026-12-17 18:46*
+
+added by RTHK
+
+Revamped body to keep focus on grassroots retraining
+
+2026-12-17 HKT 18:46
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881909_1_20261217184653.jpg&q=75" alt="Chris Sun joins in a group photo after the Employees Retraining Board signs a memorandum of understanding with Tencent on AI Skills+ Scheme. Photo: RTHK"></div>
+
+Chris Sun joins in a group photo after the Employees Retraining Board signs a memorandum of understanding with Tencent on AI Skills+ Scheme. Photo: RTHK
+
+The Employees Retraining Board will continue to direct its resources to supporting grassroots workers once it has been renamed Upskill Hong Kong next April, Secretary for Labour and Welfare Chris Sun said on Thursday. The renaming is part of the statutory body's official rebranding after the passage of the Employees Retraining Amendment Bill this month. Speaking at a ceremony, Sun said Upskill Hong Kong would uphold its commitment to providing training for local grassroots workers while empowering a resilient, flexible and adaptable workforce that embraces lifelong learning. "Even though we will officially be renamed Upskill Hong Kong starting April 1 next year, our primary duty will remain the same as before, helping our broad grassroots workforce transform," he said, stressing that the majority of the board's resources will still be dedicated to this segment of the labour force. "However, we can all clearly see that alongside economic transformation and continuous technological advancement, the education level of our workforce has also significantly improved." Sun stressed that the board will take on greater responsibilities in the future by catering to grassroots workers while also offering transformational training for employees who are more highly educated. As its first major initiative, Upskill Hong Kong will launch the AI Skills+ Scheme in April to equip the local workforce with practical artificial intelligence skills to navigate technological shifts in the workplace. The 18-month, two-phase scheme will offer around 100 free courses to eligible residents aged 15 or above and is expected to benefit at least 40,000 people. The first stage will feature online modules covering fundamental workplace AI knowledge. Participants who complete the core modules, pass a competency assessment and obtain an e-certificate can then enrol in the second stage. The second phase will include online courses on advanced AI knowledge, alongside face-to-face classes covering practical applications across different sectors.
+
+Edited by Edmond Fong
+
+
+---
 ### Sara Duterte ousted as VP and barred from office
 
 *2026-12-17 18:27*
@@ -8,11 +48,7 @@ Sara Duterte ousted as VP and barred from office
 
 2026-12-17 HKT 18:27
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881913_1_20261217180730.jpg?w=1200&ssl=1&quality=75" alt="A senator explains his vote in the Senate in Pasay City. Photo: Reuters"></div>
-
-A senator explains his vote in the Senate in Pasay City. Photo: Reuters
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881913_2_20261217180730.jpg?w=1200&ssl=1&quality=75" alt="Sara Duterte has described her impeachment trial as politically motivated. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881913_2_20261217180730.jpg&q=75" alt="Sara Duterte has described her impeachment trial as politically motivated. File photo: Reuters"></div>
 
 Sara Duterte has described her impeachment trial as politically motivated. File photo: Reuters
 
@@ -32,7 +68,7 @@ New subsidised flats offered at 70pc of market value
 
 2026-12-17 HKT 17:24
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881904_1_20261217170714.jpg?w=1200&ssl=1&quality=75" alt="The Housing Society says the Kai Tak project offers units with saleable areas ranging from 328 to 657 square feet. Photo courtesy of the Housing Society"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881904_1_20261217170714.jpg&q=75" alt="The Housing Society says the Kai Tak project offers units with saleable areas ranging from 328 to 657 square feet. Photo courtesy of the Housing Society"></div>
 
 The Housing Society says the Kai Tak project offers units with saleable areas ranging from 328 to 657 square feet. Photo courtesy of the Housing Society
 
@@ -50,7 +86,7 @@ HK stocks fall as mainland ends mixed on chip hopes
 
 2026-12-17 HKT 17:06
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881898_1_20261217165954.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index ended trading down 84 points, or 0.4 percent, at 21,872 in Hong Kong on Thursday. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881898_1_20261217165954.jpg&q=75" alt="The Hang Seng Index ended trading down 84 points, or 0.4 percent, at 21,872 in Hong Kong on Thursday. File photo: RTHK"></div>
 
 The Hang Seng Index ended trading down 84 points, or 0.4 percent, at 21,872 in Hong Kong on Thursday. File photo: RTHK
 
@@ -68,7 +104,7 @@ St Paul's reports eClass breach amid Shue Yan hack
 
 2026-12-17 HKT 16:48
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881897_1_20261217160316.jpg?w=1200&ssl=1&quality=75" alt="St Paul's Co-educational College says the data of 2,800 people were affected in the eClass breach. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881897_1_20261217160316.jpg&q=75" alt="St Paul's Co-educational College says the data of 2,800 people were affected in the eClass breach. File photo: RTHK"></div>
 
 St Paul's Co-educational College says the data of 2,800 people were affected in the eClass breach. File photo: RTHK
 
@@ -1941,39 +1977,3 @@ Zhang Yuzhuo says seven Chinese Academy of Engineering academicians are already 
 The head of the Chinese Academy of Engineering, Zhang Yuzhuo, on Monday said the institution would fully support the SAR in developing into an international innovation and technology centre. Zhang is one of two members of the central government's publicity delegation who visited Hong Kong to speak at a seminar on the spirit of the fifth plenary session of the 20th Central Committee of the Communist Party of China. Speaking at the seminar held by the Hong Kong government, he said Hong Kong is a major hub for technological innovation and gathering of talent. "The national 15th Five-Year Plan explicitly supports Hong Kong and Macao in establishing a hub for high-end international talent – the one included in the ‘four centres and one hub’ proposed by Hong Kong," Zhang said. "So far, seven academics of the Chinese Academy of Engineering are based in Hong Kong, while another seven foreign members also work here. "The Chinese Academy of Engineering maintains close exchanges and cooperation with Hong Kong." He expressed the institution's full support for Hong Kong to develop into an international innovation and technology centre, which could further contribute to the SAR’s integration into national development. Zhang said the Party's leadership in state-owned enterprises ensured that these companies better served the overall work of the Party and the nation, as well as the high-quality development of the economy and society. He said by the end of 2025, 90 state-owned companies had set up more than 3,000 operating units in Hong Kong.
 
 Edited by Tony Sabine
-
-
----
-### Officials urged to think out of box to deliver for HK
-
-*2026-12-14 15:16*
-
-added by RTHK
-
-Officials urged to think out of box to deliver for HK
-
-2026-12-14 HKT 15:16
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881451_1_20261214151606.jpg&q=75" alt="John Lee says more than 1,000 civil servants attended the two-and-a-half-hour long seminar on Monday. Photo: RTHK"></div>
-
-John Lee says more than 1,000 civil servants attended the two-and-a-half-hour long seminar on Monday. Photo: RTHK
-
-Chief Executive John Lee on Monday called on Hong Kong officials to step out of their comfort zone and not shy away from difficulties. His remarks came at the conclusion of a seminar on promoting the spirit of the fifth plenary session of the 20th Communist Party of China Central Committee. Calling the two-and-a-half-hour-long seminar highly instructive and inspiring, Lee said SAR officials must not take words for deeds or accomplishments and plans for implementation. The SAR government, he added, must closely apply that spirit to the SAR’s actual circumstances to constantly innovate itself and better meet residents’ demands. Enhancing the level and effectiveness of governance to improve livelihoods is part of the spirit of the plenary session, Lee noted, pointing out that the SAR had been carrying out reforms to tackle long-standing, complex and difficult issues in recent years, including passing laws on ride-hailing services as well as basic housing units. He said these laws embodied executive-led governance, making use of policy formulation and legislative proposals to ensure enhanced governance effectiveness. He noted that reform is a continuous process with no end point. “For the first time, we have formulated Hong Kong’s first five-year plan that aligns with the nation’s 15th Five-Year Plan – shifting from the past mindset of positive non-interventionism to a better combination of effective market and capable government,” Lee said. “This itself is a self-innovation, showcasing Hong Kong’s determination to proactively knowing how to change, responding to change and pursuing change.” The governance team, Lee stressed, will transform the spirit into execution ability for continuous self-improvement, knowing how to change, responding to change as well as pursuing change to resolve deeply-rooted conflicts and issues in society and the economy. It will also think outside the box and deliver tangible outcomes across various fields through more proactive ownership to allow the public to enjoy development dividends, he added. More than 1,000 people attended the seminar, with some 600 SAR officials, Executive Council members and lawmakers present at the main venue at the central government offices in Tamar, while more than 400 senior civil servants joined via a satellite venue at Sheung Wan Civic Centre. Staff across departments also watched the broadcast live at their respective offices.
-
-
----
-### Meta hit by outage for WhatsApp, Facebook, Instagram
-
-*2026-12-14 14:56*
-
-added by RTHK
-
-Meta hit by outage for WhatsApp, Facebook, Instagram
-
-2026-12-14 HKT 14:56
-
-Lawmaker Duncan Chiu speaks to Hailey Yip
-
-Some global users of Instagram, WhatsApp and other platforms run by US tech giant Meta reported service outages on Monday. The DownDetector website, which tracks reports of outages, showed a surge in users unable to access Instagram from around noon Hong Kong time on Monday. More than 32,900 users had reported problems with Instagram as of 11.36pm Eastern time on Sunday, according to Downdetector, which tracks outages by collecting status reports from several sources, including user-submitted errors. DownDetector logs for WhatsApp, Facebook and AI agent tool Muse showed a similar pattern, although outage reports for those networks appeared to have peaked. The company's site that displays the status of Meta business products said three tools – WhatsApp Business Platform, Facebook Ads Manager and Marketing application programming interface – were experiencing "high disruptions" but all others had "no known issues". "We're working to get things back to normal as quickly as possible and we apologise for any inconvenience," a Meta spokesperson told BBC. (Agencies)
-
-Edited by Altis Wong

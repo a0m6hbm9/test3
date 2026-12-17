@@ -4,7 +4,7 @@
 
 韩联社首尔12月17日电 韩国国防部17日表示，正在访美的国防部长官姜信哲16日（当地时间）访问位于夏威夷的美国太平洋司令部，并接见太平洋司令部司令塞缪尔·帕帕罗。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/17/ACK20261217003500881_03_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月16日，在美国夏威夷，姜信哲（右）和帕帕罗合影留念。 国防部供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217003500881_03_i_P4.jpg&q=75" alt="当地时间12月16日，在美国夏威夷，姜信哲（右）和帕帕罗合影留念。 国防部供图（图片严禁转载复制）"></div>
 
 当地时间12月16日，在美国夏威夷，姜信哲（右）和帕帕罗合影留念。 国防部供图（图片严禁转载复制）
 
@@ -14,11 +14,11 @@
 
 姜信哲于14日启程赴美，15日（当地时间）在美国五角大楼同美国战争部长（国防部长）皮特·赫格塞思举行会谈，两国防长就韩方从美方收回战时作战指挥权等事宜进行讨论。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/17/ACK20261217003500881_02_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月16日，在美国亚利桑那纪念馆，姜信哲（左）和帕帕罗敬礼。 国防部供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217003500881_02_i_P4.jpg&q=75" alt="当地时间12月16日，在美国亚利桑那纪念馆，姜信哲（左）和帕帕罗敬礼。 国防部供图（图片严禁转载复制）"></div>
 
 当地时间12月16日，在美国亚利桑那纪念馆，姜信哲（左）和帕帕罗敬礼。 国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
 
 
 ---
@@ -28,7 +28,7 @@
 
 韩联社首尔12月17日电 韩国国土交通部（国土部）17日发布“自动驾驶人工智能技术测试及商用化路线图”。根据路线图，韩国计划明年将自动驾驶测试城市扩至5至6座，并投入约3000辆汽车开展测试，力争缩小与中美等自动驾驶技术领先国家之间的差距。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113010330005400_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：行驶在光州的自动驾驶汽车 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F30%2FPYH2026113010330005400_P4.jpg&q=75" alt="资料图片：行驶在光州的自动驾驶汽车 韩联社"></div>
 
 资料图片：行驶在光州的自动驾驶汽车 韩联社
 
@@ -40,13 +40,13 @@
 
 国土部表示，计划通过大规模测试，争取到2029年实现自动驾驶汽车累计行驶里程超过5亿公里，以加快追赶自动驾驶技术领先国家的步伐。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/17/ACK20261217003300881_04_i_P4.jpg?w=1200&ssl=1&quality=75" alt="现代汽车·起亚12月17日表示，在光州未来汽车移动出行振兴院，与国土部等签署推动自动驾驶汽车测试和商用化的合作协议。 现代汽车·起亚供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217003300881_04_i_P4.jpg&q=75" alt="现代汽车·起亚12月17日表示，在光州未来汽车移动出行振兴院，与国土部等签署推动自动驾驶汽车测试和商用化的合作协议。 现代汽车·起亚供图（图片严禁转载复制）"></div>
 
 现代汽车·起亚12月17日表示，在光州未来汽车移动出行振兴院，与国土部等签署推动自动驾驶汽车测试和商用化的合作协议。 现代汽车·起亚供图（图片严禁转载复制）
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
 
 
 ---
@@ -68,11 +68,11 @@ zhanglili456@yna.co.kr
 
 韩国大韩航空和韩亚航空17日正式完成合并程序，以“大韩航空”为名全新启航。韩亚航空于前一天结束最后一次执飞，沿用38年的航司名称正式退出历史舞台。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121701680088100_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701680088100_P4.jpg&q=75" alt="当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
 
 
 ---
@@ -88,11 +88,11 @@ zhanglili456@yna.co.kr
 
 SC第一银行当天也在官网发布公告称，该行网上银行附加服务13日遭遇异常查询，造成236名用户个人信息泄露，包括网银用户号码和网银账号。截至目前，尚未发现相关信息被用于外部金融交易的情况。SC第一银行方面表示，公司14日得知相关情况后，随即暂停相关服务并屏蔽疑似攻击源头的IP地址。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/12/17/31/PCM20261217000031990_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：友利银行（上）和渣打韩国第一银行标志 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F17%2F31%2FPCM20261217000031990_P4.jpg&q=75" alt="资料图片：友利银行（上）和渣打韩国第一银行标志 韩联社"></div>
 
 资料图片：友利银行（上）和渣打韩国第一银行标志 韩联社
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
 
 
 ---
@@ -106,13 +106,13 @@ SC第一银行当天也在官网发布公告称，该行网上银行附加服务
 
 乙酸乙酯是核心工业溶剂，广泛应用于涂料、胶粘剂、人造革等产品的生产加工。应韩国酒精产业公司申请，贸易委员会于今年8月启动反倾销调查，调查对象包括泰兴金江化学工业有限公司、江苏索普化工股份有限公司等3家中国供应商。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/01/06/14/PCM20260106000114990_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：产业通商部 韩联社"></div><p align="center"><em>资料图片：产业通商部 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F01%2F06%2F14%2FPCM20260106000114990_P4.jpg&q=75" alt="资料图片：产业通商部 韩联社"></div><p align="center"><em>资料图片：产业通商部 韩联社</em></p>
 
 lizhengyun@yna.co.kr
 
 韩拟对自华进口PVC悬浮树脂征收最高26%反倾销税
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
 
 韩新任外长：望韩美元首会谈加快安全领域协商
 
@@ -130,7 +130,7 @@ lizhengyun@yna.co.kr
 
 Stray Kids正在全球31个地区举行世界巡演“RUN IT”，共53场。他们将于明年1月1日至2日在首尔高尺天空巨蛋举行世巡首尔站安可演唱会“RUN IT SEOUL SPECIAL”。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/17/ACK20261217002300881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="Stray Kids新专辑预告图 JYP娱乐供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217002300881_01_i_P4.jpg&q=75" alt="Stray Kids新专辑预告图 JYP娱乐供图（图片严禁转载复制）"></div>
 
 Stray Kids新专辑预告图 JYP娱乐供图（图片严禁转载复制）
 
@@ -140,7 +140,7 @@ Stray Kids世巡加场 共在31城开46场
 
 Stray Kids釜山游宣传视频播放量破千万
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
 
 韩新任外长：望韩美元首会谈加快安全领域协商
 
@@ -152,7 +152,7 @@ Stray Kids釜山游宣传视频播放量破千万
 
 KOSPI收盘报5153.66点，较前一交易日上升113.97点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
 
 韩新任外长：望韩美元首会谈加快安全领域协商
 
@@ -164,7 +164,7 @@ KOSPI收盘报5153.66点，较前一交易日上升113.97点。
 
 KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
 
 韩新任外长：望韩美元首会谈加快安全领域协商
 
@@ -176,7 +176,7 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 韩元对美元汇率报1344.8，较前一交易日上升5.2韩元。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
 
 韩新任外长：望韩美元首会谈加快安全领域协商
 
@@ -196,11 +196,11 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 总统李在明当天上午批准任雄淳任命案 ，此前担任国家安保室第二次长的任雄淳随即被任命为外长，在未举行就职仪式的情况下就启程赴迈阿密，将陪同出席韩美元首会谈。李在明和美国总统特朗普将于当地时间18日在美国佛罗里达州海湖庄园举行会谈。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121711800001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月17日，在仁川国际机场，新任外长任雄淳接受记者采访。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121711800001300_P4.jpg&q=75" alt="12月17日，在仁川国际机场，新任外长任雄淳接受记者采访。 韩联社"></div>
 
 12月17日，在仁川国际机场，新任外长任雄淳接受记者采访。 韩联社
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
 
 
 ---
@@ -214,11 +214,11 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 本月10日，国会在全体会议上通过了《高等教育法修正案》，规定对高考重大作弊者取消当次考试成绩，并暂停其未来10年的报考资格。修正案于16日公布施行，2027学年度高考作弊考生也适用该规定。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111906440001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：11月19日，在世宗市一高考考场，监考员收缴智能设备。本图片与新闻内容无关。 韩联社/联合采访团"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111906440001300_P4.jpg&q=75" alt="资料图片：11月19日，在世宗市一高考考场，监考员收缴智能设备。本图片与新闻内容无关。 韩联社/联合采访团"></div>
 
 资料图片：11月19日，在世宗市一高考考场，监考员收缴智能设备。本图片与新闻内容无关。 韩联社/联合采访团
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
 
 
 ---
@@ -234,11 +234,11 @@ KOSDAQ收盘报743.46点，较前一交易日上升10.94点。
 
 财政经济部指出，中东战事带来的不确定性持续，在高油价推升物价、利率上行及弱势群体就业困难等多重因素叠加下，民生负担恐进一步加重。数据显示，11月居民消费价格同比上涨2.7%，青年就业率已连续31个月下滑，降至2020年以来同期最低水平。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/06/PYH2026120603960001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：街头水果商贩 韩联社"></div><p align="center"><em>资料图片：街头水果商贩 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F06%2FPYH2026120603960001300_P4.jpg&q=75" alt="资料图片：街头水果商贩 韩联社"></div><p align="center"><em>资料图片：街头水果商贩 韩联社</em></p>
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
 
 
 ---
@@ -252,7 +252,7 @@ lizhengyun@yna.co.kr
 
 此外，大法院当天上午召开由代理院长千大烨主持的例行法官会议。预计会议将审议六项议案，还可能讨论曹喜大被停职的后续应对方案，包括在代理院长体制下如何处理合议庭宣判等司法部门重要工作。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121604520001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：宪法法院 韩联社"></div><p align="center"><em>资料图片：宪法法院 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121604520001300_P4.jpg&q=75" alt="资料图片：宪法法院 韩联社"></div><p align="center"><em>资料图片：宪法法院 韩联社</em></p>
 
 韩最高院院长弹劾案首次庭前会议定于29日
 
@@ -262,7 +262,7 @@ lizhengyun@yna.co.kr
 
 详讯：韩国国会通过最高院院长曹喜大弹劾案
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
 
 韩新任外长：望韩美元首会谈加快安全领域协商
 
@@ -274,19 +274,19 @@ lizhengyun@yna.co.kr
 
 韩联社利马12月16日电 韩国总统李在明在美国迈阿密结束二十国集团（G20）领导人峰会行程后，于16日飞抵秘鲁首都利马，开启对秘鲁的正式访问。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700310001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月16日，韩国总统李在明（左）和夫人金惠景乘专机抵达秘鲁利马。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700310001300_P4.jpg&q=75" alt="当地时间12月16日，韩国总统李在明（左）和夫人金惠景乘专机抵达秘鲁利马。 韩联社"></div>
 
 当地时间12月16日，韩国总统李在明（左）和夫人金惠景乘专机抵达秘鲁利马。 韩联社
 
 当天，李在明将与当地韩人韩侨举行座谈会。17日，李在明将与秘鲁总统藤森庆子举行秘鲁新政府成立以来的首场双边会谈。据悉，韩国综合产业集团HD现代会长郑基宣及军工企业相关人士陪同访秘，此访能否在韩国潜艇出口南美等军工领域取得成果备受关注。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700370001300_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月16日，韩国总统李在明（右二）和夫人金惠景（右一）乘专机抵达秘鲁利马。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700370001300_P4.jpg&q=75" alt="当地时间12月16日，韩国总统李在明（右二）和夫人金惠景（右一）乘专机抵达秘鲁利马。 韩联社"></div>
 
 当地时间12月16日，韩国总统李在明（右二）和夫人金惠景（右一）乘专机抵达秘鲁利马。 韩联社
 
 国家安保室室长魏圣洛前一日在记者会上表示，此访将寻求两国互利共赢的军工合作模式，助力韩企进军秘鲁市场。他还表示，此访将成为与秘鲁新政府明确人工智能（AI）等领域合作方向的良好契机。继今年7月的南美三国访问和9月的墨西哥访问后，此访也有助于进一步巩固韩国与中南美重要合作伙伴秘鲁的合作网络。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
 
 
 ---
@@ -300,13 +300,13 @@ lizhengyun@yna.co.kr
 
 青瓦台有关人士表示，考虑到外长缺席韩美首脑会谈有欠妥当，李在明将报告提交期限设为16日，并于期限届满后立即批准任命。预计任雄淳将出席定于韩国时间19日在美国佛罗里达州海湖庄园举行的韩美首脑会谈。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121012960001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：12月10日，任雄淳出席国会人事听证会。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121012960001300_P4.jpg&q=75" alt="资料图片：12月10日，任雄淳出席国会人事听证会。 韩联社"></div>
 
 资料图片：12月10日，任雄淳出席国会人事听证会。 韩联社
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
 
 韩新任外长：望韩美元首会谈加快安全领域协商
 
@@ -326,13 +326,13 @@ lizhengyun@yna.co.kr
 
 朝鲜常驻联合国代表金星在表决前发言，批评美国和西方国家将人权问题政治化，指责美国在国际刑事法院及人权问题上奉行双重标准。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/17/ACK20261217000300881_03_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月16日，在纽约联合国总部，朝鲜常驻联合国代表金星发言。 联合国网络直播截图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217000300881_03_i_P4.jpg&q=75" alt="当地时间12月16日，在纽约联合国总部，朝鲜常驻联合国代表金星发言。 联合国网络直播截图（图片严禁转载复制）"></div>
 
 当地时间12月16日，在纽约联合国总部，朝鲜常驻联合国代表金星发言。 联合国网络直播截图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
 
 
 ---
@@ -342,7 +342,7 @@ lizhengyun@yna.co.kr
 
 KOSPI开盘报5192.30点，较前一交易日上升152.61点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
 
 韩新任外长：望韩美元首会谈加快安全领域协商
 
@@ -354,7 +354,7 @@ KOSPI开盘报5192.30点，较前一交易日上升152.61点。
 
 KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
 
 韩新任外长：望韩美元首会谈加快安全领域协商
 
@@ -388,7 +388,7 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 2026年12月10日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div>
 
 韩新任外长：望韩美元首会谈加快安全领域协商
 
@@ -406,11 +406,11 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 韩美安保会议是两国防长讨论战权移交、延伸威慑等国防议题的例行协商机制。两位防长今年10月底在菲律宾商定12月举行双边会谈，并就明年初举行韩美安保会议达成一致。这是该会议自1998年以来时隔28年再次跨年度举行。据分析，双方在此次会谈上着力缩小在战权移交问题上的分歧。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/17/ACK20261217000100881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月15日，在美国华盛顿的五角大楼，韩国国防部长官姜信哲（左排左二）和美国防长赫格塞思（右排右三）举行会谈。 华盛顿特派联合记者团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F17%2FACK20261217000100881_01_i_P4.jpg&q=75" alt="当地时间12月15日，在美国华盛顿的五角大楼，韩国国防部长官姜信哲（左排左二）和美国防长赫格塞思（右排右三）举行会谈。 华盛顿特派联合记者团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国华盛顿的五角大楼，韩国国防部长官姜信哲（左排左二）和美国防长赫格塞思（右排右三）举行会谈。 华盛顿特派联合记者团（图片严禁转载复制）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/mpic/YH/2026/12/17/MYH20261217013300038_P1.jpg?w=1200&ssl=1&quality=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217013300038_P1.jpg&q=75" alt="韩新任外长：望韩美元首会谈加快安全领域协商"></div><p align="center"><em>韩新任外长：望韩美元首会谈加快安全领域协商</em></p>
 
 
 ---
@@ -426,13 +426,11 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 当天稍早前传出韩国总统李在明将同美国总统特朗普举行会谈的消息，因此朝鲜此次射弹引人关注。李在明将于当地时间18日在美国佛罗里达州海湖庄园同特朗普举行会谈，双方将就维护韩半岛和平与稳定的合作方案及安全事务等问题交换意见。此外，特朗普还借二十国集团（G20）领导人峰会同中国国家主席习近平举行了会谈，并商讨韩半岛问题。在此背景下，朝鲜射弹或旨在刷存在感，同时释放抗议和警告的信号。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110409050001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。图片与新闻内容无关。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110409050001300_P4.jpg&q=75" alt="资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。图片与新闻内容无关。 韩联社"></div>
 
 资料图片：11月4日，在首尔站，旅客们收看朝鲜发射不明飞行器相关新闻报道。图片与新闻内容无关。 韩联社
 
 zhanglili456@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 
 ---
@@ -440,11 +438,9 @@ zhanglili456@yna.co.kr
 
 *2026-12-16 16:56｜边龙珠*
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110409060001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F04%2FPYH2026110409060001300_P4.jpg&q=75" alt="资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社"></div>
 
 资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 快讯：韩联参称朝鲜向西部海域发射不明飞行器
 
@@ -460,13 +456,11 @@ zhanglili456@yna.co.kr
 
 国会未能在原定期限15日之前通过上述三人的听证报告。根据韩国《人事听证会法》，总统可要求国会在10天内再次提交报告。若国会逾期仍未提交，总统可直接任命相关人选。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/cms/2026/12/16/33/PCM20261216000033990_P4.jpg?w=1200&ssl=1&quality=75" alt="左起依次是康锦实、任雄淳和洪翼杓。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F16%2F33%2FPCM20261216000033990_P4.jpg&q=75" alt="左起依次是康锦实、任雄淳和洪翼杓。 韩联社"></div>
 
 左起依次是康锦实、任雄淳和洪翼杓。 韩联社
 
 lizhengyun@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 李在明再次要求国会提交外长等三名人选听证报告
 
@@ -478,7 +472,7 @@ lizhengyun@yna.co.kr
 
 韩联社迈阿密12月16日电 韩国国家安保室长魏圣洛15日在美国迈阿密举行记者会宣布，韩国总统李在明将于18日（韩国时间19日上午）在美国佛罗里达州海湖庄园同美国总统特朗普举行会谈。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/09/23/PYH2026092310060088100_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F09%2F23%2FPYH2026092310060088100_P4.jpg&q=75" alt="资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 资料图片：当地时间9月22日，在纽约，韩国总统李在明（左）同美国总统特朗普举行会谈。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -488,15 +482,13 @@ lizhengyun@yna.co.kr
 
 青瓦台高官表示，政府希望借此次会谈加快推进核动力潜艇建造、铀浓缩及乏燃料后处理权限等相关磋商，争取明年初重启工作层谈判。双方还可能谈及战时作战指挥权移交问题及朝美首脑会谈的可能性。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910300088100_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910300088100_P4.jpg&q=75" alt="资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社"></div>
 
 资料图片：当地时间11月19日，在深圳国际交流中心，韩国总统李在明（右）在亚太经合组织第三十三次领导人非正式会议合影环节与美国总统特朗普握手致意。 韩联社
 
 经贸方面，除涵盖美国军舰和民用船舶的造船合作外，对美投资等经贸磋商及阿拉斯加液化天然气（LNG）项目投资等事宜是否会提上议程也备受关注。针对美方要求韩方追加支付76亿美元对美投资款，以及外界关于此事可能与关税税率挂钩的猜测，该官员表示，相关专家正在研判数据并筹备必要的应对举措，关税磋商仍在现有15%的税率框架内进行。（完）
 
 lizhengyun@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 
 ---
@@ -510,13 +502,11 @@ lizhengyun@yna.co.kr
 
 据空军介绍，“双鹰”联演始于1991年，在韩美两国空军基地轮流举行。今年起，演习计划由每年8次减至4次，但单次参演兵力规模和战机出动架次均有所增加。由于应美方要求取消了第三次演习，今年实际共举行3次。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121603580001300_P4.jpg?w=1200&ssl=1&quality=75" alt="韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121603580001300_P4.jpg&q=75" alt="韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）"></div>
 
 韩军FA-50战机和美军F-16战机开展联合演练。 韩联社/空军供图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 
 ---
@@ -526,7 +516,7 @@ lizhengyun@yna.co.kr
 
 韩联社华盛顿12月15日电 韩国国防部长官姜信哲15日在美国五角大楼同美国防长赫格塞思举行会谈。双方在开场发言中重申韩美同盟牢不可破，强调将推动同盟现代化建设并保持高度战备态势。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216001100881_05_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国防长赫格塞思举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216001100881_05_i_P4.jpg&q=75" alt="当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国防长赫格塞思举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国防长赫格塞思举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）
 
@@ -536,13 +526,11 @@ lizhengyun@yna.co.kr
 
 赫格塞思还表示，美国国防部高度评价韩军的实力，将继续同韩方加强协作，确保韩美同盟保持高度战备态势与合理军事部署。他强调，推进韩美同盟现代化将使同盟关系空前强大且持久稳固。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216001100881_03_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）同美国防长赫格塞思（右三）举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216001100881_03_i_P4.jpg&q=75" alt="当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）同美国防长赫格塞思（右三）举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）同美国防长赫格塞思（右三）举行会谈。 韩联社/驻华盛顿韩国记者团（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 
 ---
@@ -556,9 +544,7 @@ lizhengyun@yna.co.kr
 
 魏圣洛表示，韩美两国领导人将以此前积累的合作成果为基础，推动韩美同盟朝着更加坚实、互惠的方向发展，同时讨论如何在经济、安全等各领域进一步取得两国民众能够切实感受到的实际成果。双方还将就维护韩半岛和平稳定的合作方案交换意见。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910560001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
 
 简讯：李在明19日将在迈阿密与特朗普举行会谈
 
@@ -568,9 +554,7 @@ lizhengyun@yna.co.kr
 
 *2026-12-16 09:47｜边龙珠*
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111910560001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F19%2FPYH2026111910560001300_P4.jpg&q=75" alt="资料图片：李在明（右）和特朗普 韩联社"></div><p align="center"><em>资料图片：李在明（右）和特朗普 韩联社</em></p>
 
 快讯：李在明19日将在迈阿密与特朗普举行会谈
 
@@ -582,7 +566,7 @@ lizhengyun@yna.co.kr
 
 韩联社迈阿密12月15日电 据韩国总统府青瓦台消息，韩国总统李在明15日在美国迈阿密出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平单独会晤约16分钟，就韩中关系、韩半岛局势等交换意见。李在明呼吁中方继续为实现韩半岛和平共处与地区稳定发挥建设性作用。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216000500881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216000500881_01_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）
 
@@ -592,19 +576,17 @@ lizhengyun@yna.co.kr
 
 双方一致同意以明年两国建交35周年为契机，进一步加强各领域交流，推动双边关系迈上新台阶。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216000500881_02_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216000500881_02_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）
 
 就韩半岛问题，李在明强调，维护韩半岛及东北亚地区和平稳定对韩中关系持续发展至关重要，希望中方继续为实现半岛和平共处发挥建设性作用。习近平表示，面对变乱交织的国际形势，中方始终致力于维护地区和平稳定，愿同韩方保持密切沟通协调。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121600470001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121600470001300_P4.jpg&q=75"></div>
 
 李在明会后在社交平台X发文称，当前韩半岛周边主要国家间对话日益活跃，正是推动半岛局势向好发展的良机。他还表示，韩中两国作为近邻，能够如此频繁会晤、坦诚交流，是两国关系全面恢复的重要成果。（完）
 
 lizhengyun@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 
 ---
@@ -614,17 +596,15 @@ lizhengyun@yna.co.kr
 
 韩联社迈阿密12月15日电 据韩国总统府青瓦台消息，总统李在明15日在美国迈阿密出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平单独会晤约16分钟。这是两国领导人继上月18日在深圳举行会谈后，时隔约一个月再次会面。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216000200881_03_i_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216000200881_03_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国迈阿密，韩国总统李在明（右）在出席二十国集团（G20）领导人峰会期间，同中国国家主席习近平举行会晤。 韩联社/联合采访团（图片严禁转载复制）
 
 李在明表示，维护韩半岛及东北亚和平稳定对韩中关系持续发展至关重要，并呼吁中方继续为实现韩半岛和平共处作出建设性努力。双方商定以明年韩中建交35周年为契机，加强各领域交流。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121600460001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121600460001300_P4.jpg&q=75"></div>
 
 lizhengyun@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 
 ---
@@ -634,7 +614,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月15日电 韩国空军15日表示，C-390大型运输机首次列装空军。韩军计划以此次引进的1号机为起点，在2027年底前共引进3架C-390。
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/15/ACK20261215003600881_02_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：C-390大型运输机 韩联社/空军供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215003600881_02_i_P4.jpg&q=75" alt="资料图片：C-390大型运输机 韩联社/空军供图（图片严禁转载复制）"></div>
 
 资料图片：C-390大型运输机 韩联社/空军供图（图片严禁转载复制）
 
@@ -642,13 +622,11 @@ lizhengyun@yna.co.kr
 
 空军表示，C-390列装之后，可执行兵力、物资输送和支援海外派兵及救灾抢险等任务，进一步扩大运输战力运用范围。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121518520001300_P4.jpg?w=1200&ssl=1&quality=75" alt="12月15日，在城南基地，C-390大型运输机1号机接装仪式举行。图为空军参谋总长金俊昊发表致辞。 韩联社/空军供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121518520001300_P4.jpg&q=75" alt="12月15日，在城南基地，C-390大型运输机1号机接装仪式举行。图为空军参谋总长金俊昊发表致辞。 韩联社/空军供图（图片严禁转载复制）"></div>
 
 12月15日，在城南基地，C-390大型运输机1号机接装仪式举行。图为空军参谋总长金俊昊发表致辞。 韩联社/空军供图（图片严禁转载复制）
 
 zhanglili456@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 
 ---
@@ -662,11 +640,9 @@ zhanglili456@yna.co.kr
 
 据中国地震台网中心当天消息，甘肃省前一天上午发生5.8级地震，造成至少62人死亡、142人受伤，6000多间房屋受损。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121500630001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：李在明（中） 韩联社"></div><p align="center"><em>资料图片：李在明（中） 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121500630001300_P4.jpg&q=75" alt="资料图片：李在明（中） 韩联社"></div><p align="center"><em>资料图片：李在明（中） 韩联社</em></p>
 
 zhanglili456@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 李在明就中国甘肃地震向遇难者家属和受灾民众表慰问
 
@@ -684,7 +660,7 @@ zhanglili456@yna.co.kr
 
 对于“是否认为韩美随时都可移交战权”的提问，金圭河表示，将推动韩美朝着加强同盟与联合防卫态势的方向适时移交战权。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120402450001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：12月4日，金圭河到首尔龙山区国防部大楼的听证筹备办公室上班。 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F04%2FPYH2026120402450001300_P4.jpg&q=75" alt="资料图片：12月4日，金圭河到首尔龙山区国防部大楼的听证筹备办公室上班。 韩联社"></div>
 
 资料图片：12月4日，金圭河到首尔龙山区国防部大楼的听证筹备办公室上班。 韩联社
 
@@ -693,8 +669,6 @@ zhanglili456@yna.co.kr
 韩总统府：韩美就涉朝情报共享问题保持沟通
 
 韩国安高官魏圣洛：将力推韩美安全磋商获进展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 韩联参议长人选：韩美移交战权条件已很成熟
 
@@ -712,11 +686,9 @@ zhanglili456@yna.co.kr
 
 至于“机会”，李在明表示，共享发展机会能为取得更大发展提供动力，这乃是韩国“全民发展”愿景的关键所在，并介绍了与此相关的韩国创业、AI政策。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121502190088100_P4.jpg?w=1200&ssl=1&quality=75" alt="当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F15%2FPYH2026121502190088100_P4.jpg&q=75" alt="当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月14日，在美国迈阿密，韩国总统李在明（第一排居中）出席二十国集团（G20）领导人第二十一次峰会并发言。 韩联社/联合采访团（图片严禁转载复制）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 
 ---
@@ -738,8 +710,6 @@ zhanglili456@yna.co.kr
 
 韩美国防部门当地时间7日至8日在华盛顿举行核咨商小组第七次会议，重申实现朝鲜无核化是韩美坚定不移的共同目标。 朝鲜劳动党中央委员会总务部长金与正10日发表谈话 ，对该会议结果表示抗议，并主张朝鲜的拥核地位绝对不可侵犯。 朝鲜外务省11日发表声明 ，谴责韩美重申朝鲜无核化目标。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
 
 ---
 ### 详讯：韩11月同比新增就业9.4万人 失业率2%
@@ -756,11 +726,9 @@ zhanglili456@yna.co.kr
 
 当月失业人数60.7万人，同比减少5.4万人；失业率为2%，同比下降0.2个百分点。（完）
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/11/PYH2026111113540001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F11%2FPYH2026111113540001300_P4.jpg&q=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 
 ---
@@ -792,8 +760,6 @@ zhanglili456@yna.co.kr
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
 
 ---
 ### 股市收盘:KOSDAQ▼8.00
@@ -801,8 +767,6 @@ zhanglili456@yna.co.kr
 *2026-12-16 15:33｜中文新闻组*
 
 KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 
 ---
@@ -812,8 +776,6 @@ KOSDAQ收盘报732.52点，较前一交易日下跌8.00点。
 
 KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
 
 ---
 ### 15：30外汇汇率:1美元=1350.0韩元
@@ -821,8 +783,6 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 *2026-12-16 15:31｜中文新闻组*
 
 韩元对美元汇率报1350.0，较前一交易日下跌5.6韩元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 15：30外汇汇率:1美元=1350.0韩元
 
@@ -834,8 +794,6 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 KOSPI开盘报4883.31点，较前一交易日下跌126.73点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
 
 ---
 ### 股市开盘:KOSDAQ▼8.76
@@ -844,15 +802,13 @@ KOSPI开盘报4883.31点，较前一交易日下跌126.73点。
 
 KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
 
 ---
 ### 快讯：韩11月同比新增就业9.4万人
 
 *2026-12-16 08:00｜边龙珠*
 
-<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/11/PYH2026111113540001300_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F11%2FPYH2026111113540001300_P4.jpg&q=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
 
@@ -862,8 +818,6 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 
 详讯：韩8月同比新增就业18.4万人 失业率2%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
 
 ---
 ### 股市收盘:KOSDAQ▲6.35
@@ -871,8 +825,6 @@ KOSDAQ开盘报731.76点，较前一交易日下跌8.76点。
 *2026-12-15 15:33｜中文新闻组*
 
 KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 
 ---
@@ -882,8 +834,6 @@ KOSDAQ收盘报740.52点，较前一交易日上升6.35点。
 
 KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
 
 ---
 ### 15：30外汇汇率:1美元=1344.4韩元
@@ -891,8 +841,6 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 *2026-12-15 15:30｜中文新闻组*
 
 韩元对美元汇率报1344.4，较前一交易日下跌22.1韩元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 15：30外汇汇率:1美元=1344.4韩元
 
@@ -903,8 +851,6 @@ KOSPI收盘报5010.04点，较前一交易日下跌121.20点。
 *2026-12-15 09:01｜中文新闻组*
 
 KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 
 ---
@@ -948,8 +894,6 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 
 2020年 韩国水原地方法院刑庭对“华城连环杀人案”第8起案件进行重审，判决因该案蒙冤入狱20年的尹成汝无罪。华城连环杀人案的第8起案件发生于1988年9月16日，一名13岁女初中生在京畿道华城市台安邑遭奸杀。警方于次年抓获尹成汝，认定其为凶手，法院对其判处无期徒刑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
 
 ---
 ### 2026年12月16日韩联社要闻简报
@@ -973,8 +917,6 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216003200881_01_i_P4.jpg&q=75" alt="当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）同中国国家主席习近平（左三）举行会晤。 韩联社/联合采访团（图片严禁转载复制）"></div>
 
 当地时间12月15日，在美国迈阿密，韩国总统李在明（右三）同中国国家主席习近平（左三）举行会晤。 韩联社/联合采访团（图片严禁转载复制）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 
 ---
@@ -1004,8 +946,6 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
 
 ---
 ### 韩政府计划到2040年淘汰燃煤发电 最多保留9台机组
@@ -1029,8 +969,6 @@ zhanglili456@yna.co.kr
 资料图片：2025年12月31日停运的忠清南道泰安火电站1号机组（最靠右） 韩联社/韩国西部发电供图（图片严禁转载复制）
 
 zhanglili456@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 
 ---
@@ -1061,8 +999,6 @@ zhanglili456@yna.co.kr
 2026年12月10日韩国主要报纸头条新闻
 
 2026年12月9日韩国主要报纸头条新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 2026年12月16日韩国主要报纸头条新闻
 
@@ -1110,8 +1046,6 @@ zhanglili456@yna.co.kr
 
 2020年 韩国佛教庆典活动“燃灯会”（Lantern Lighting Festival in the Republic of Korea）被列入联合国教科文组织《人类非物质文化遗产代表作名录》。联合国教科文组织非物质文化遗产保护政府间委员会在线举行第15次会议，并通过了有关将“燃灯会”入遗的申请。委员会评价称，燃灯会文化传统代代相传并与时俱进，展现出以包容性超越国籍、种族、宗教、残疾界限的文化多元性，并在困难时期为团结社会、攻克难关发挥重要作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
 
 ---
 ### 尹锡悦涉嫌违法接受民调案下周终审宣判
@@ -1127,8 +1061,6 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F10%2F07%2F27%2FPCM20261007000127990_P4.jpg&q=75" alt="资料图片：尹锡悦（左二）和明泰均（右一） 韩联社"></div>
 
 资料图片：尹锡悦（左二）和明泰均（右一） 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 
 ---
@@ -1158,8 +1090,6 @@ zhanglili456@yna.co.kr
 
 当地时间12月14日，在美国迈阿密特朗普国家多拉尔度假村，李在明（居中）出席G20峰会。 韩联社/联合采访团
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
 
 ---
 ### 旅德韩国青年勇救坠轨男子 获当地警方感谢信
@@ -1179,8 +1109,6 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215002900881_02_i_P4.jpg&q=75" alt="德国联邦警察局致函感谢崔龙贤。 崔龙贤社交平台截图（图片严禁转载复制）"></div>
 
 德国联邦警察局致函感谢崔龙贤。 崔龙贤社交平台截图（图片严禁转载复制）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 旅德韩国青年勇救坠轨男子 获当地警方感谢信
 
@@ -1202,8 +1130,6 @@ zhanglili456@yna.co.kr
 
 资料图片：12月14日，韩国政企携手推出的全民人工智能（AI）服务平台——“大家的AI”上线庆祝活动在首尔广津区举行。 韩联社/联合采访团
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
 
 ---
 ### 统计：韩国去年一人户家庭占比近四成创新高
@@ -1219,8 +1145,6 @@ zhanglili456@yna.co.kr
 按地区看，一人户家庭占比在首尔最高，为40.5%。其后依次为大田（40.3%）和江原道（40.1%）等。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F15%2FACK20261215002000881_01_i_P4.jpg&q=75" alt="资料图片 韩联社/韩联社TV供图"></div><p align="center"><em>资料图片 韩联社/韩联社TV供图</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 
 ---
@@ -1243,8 +1167,6 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F01%2F15%2FPYH2026011511270088100_P4.jpg&q=75" alt="资料图片：1月15日，在京畿道龙仁市的爱宝乐园，“睿宝”和“辉宝”手捧竹笋大快朵颐，萌态可掬。 韩联社"></div>
 
 资料图片：1月15日，在京畿道龙仁市的爱宝乐园，“睿宝”和“辉宝”手捧竹笋大快朵颐，萌态可掬。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 
 ---
@@ -1271,8 +1193,6 @@ zhanglili456@yna.co.kr
 2026年12月11日韩国主要报纸头条新闻
 
 2026年12月10日韩国主要报纸头条新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
 
 2026年12月15日韩国主要报纸头条新闻
 
@@ -1322,8 +1242,6 @@ zhanglili456@yna.co.kr
 
 2025年 韩国负责调查前总统尹锡悦等人内乱叛国案的独立检察组公布侦查结果，历时180天共对27名涉案人员提起公诉，尹锡悦等3人被批捕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>
-
 
 ---
 ### 韩最高院院长弹劾案首次庭前会议定于29日
@@ -1341,5 +1259,3 @@ zhanglili456@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F14%2F32%2FPCM20261214000032990_P4.jpg&q=75" alt="资料图片：郑亨植（左）和郑桂先 韩联社"></div><p align="center"><em>资料图片：郑亨植（左）和郑桂先 韩联社</em></p>
 
 zhanglili456@yna.co.kr
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121715240088100_P2.jpg&q=75" alt="放寒假啦！"></div><p align="center"><em>放寒假啦！</em></p>

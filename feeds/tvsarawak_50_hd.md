@@ -1,8 +1,78 @@
+### 3大马男曼谷涉毒落网 泰警起获148公斤冰毒
+
+*2026-12-17 11:18｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FTB_Polis-Thailand-Rampas-Syabu_SINAR-HARIAN.webp&q=75"></div>
+
+（曼谷17日讯）泰国警方在曼谷展开扫毒行动，逮捕3名马来西亚籍男子，并起获重达148公斤冰毒及其他涉案资产，总值估计达1900万泰铢（约230万令吉）。
+
+曼谷大都会警察局周三在官方网站发布文告指出，3名嫌犯年龄介于25岁至45岁。警方早前接获公众举报，指一批外籍男子行迹可疑，随后展开调查，并于本月13日在曼谷廊曼区将3人逮捕。
+
+警方经过一番监视后，发现这批男子经常在夜间将大型且沉重包裹，从租赁车辆搬入一处住所。
+
+“本月10日，警方进一步监视时发现，嫌犯使用另一辆租赁车辆，将大批包裹搬入有关住所。”
+
+警方随后于本月13日展开突击行动，在有关住所厨房柜台下方搜出148包冰毒，总重量约148公斤。
+
+警方也在行动中扣押两辆运动型多用途汽车（SUV）及5部手机。据悉，3名嫌犯在通译员协助下接受警方盘问时，已作出供述。
+
+经查证，3名嫌犯均为马来西亚公民，并于本月初持旅游签证入境泰国。
+
+曼谷大都会警察局指出，经与马来西亚执法单位核实，发现其中一名嫌犯曾涉及4宗刑事案件，另一名嫌犯则有多达22宗刑事案件记录，其中包括11宗毒品相关案件及1宗枪械相关案件。
+
+目前，3名嫌犯连同所有起获证物，已移交调查人员作进一步处理。
+
+泰国警方正持续深入调查，以追查该贩毒网络的其他涉案成员。
+
+
+---
+### 【空军运毒案】主嫌押回国 延扣6天助查
+
+*2026-12-17 10:53｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.56.10-PM.jpeg&q=75"></div>
+
+（吉隆坡17日讯）备受瞩目空军资产走私毒品案中的主要嫌犯，德维乌丁已被押返我国，并从今天起延扣6天，以协助警方进一步调查。
+
+今年47岁的德维乌丁，今早8时15分从印尼抵达吉隆坡国际机场，随后被武吉阿曼毒品罪案调查部人员严密押送，带往莎阿南推事庭面控。
+
+据了解，德维乌丁早前从沙巴斗湖乘船潜逃至印尼，最终在马印警方情报共享下，于12月9日在印尼北加里曼丹打拉根落网。
+
+武吉阿曼毒品罪案调查部总监拿督胡仙奥玛今日在吉隆坡国际机场第一航站楼召开记者会时指出，初步调查显示，德维乌丁并非幕后主谋，而是集团左右手，他的落网也让警方锁定了另外3名核心人物。
+
+胡仙奥玛说，这3名在逃嫌犯包括被视为集团总头目的“迈克”，以及他在沙砂左右手，即哈里依拉万（Hari Irawan）和来自砂绰号“老虎”的Thomas Then Soon Chuan。
+
+
+---
+### 长鼻猴负伤倒卧公路 救援队火速施救脱险
+
+*2026-12-17 10:39｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-9-6.png&q=75"></div>
+
+（斯里阿曼17日讯）一只雄性长鼻猴今日被发现受伤，倒卧在斯里阿曼通往泗里街的道路中央，所幸获砂森林企业机构（SFC）救援。
+
+砂森林企业机构发文告指出，该机构于今早约11时40分接获公众投报后，立即派员赶往现场展开救援行动。
+
+经初步检查，发现该只长鼻猴的左侧头部及左手均有受伤。
+
+“在木中民防部队（APM）协助下，救援人员成功将长鼻猴安全转移至笼内，随后送往木中民防部队办事处暂时安置。”
+
+砂森林企业机构特别行动队（SWAT）预计于明日（18日），将该只长鼻猴送往马当野生动物中心，接受进一步检查及治疗。
+
+砂森林企业机构也向及时提供消息的公众，以及所有参与此次救援行动的相关单位与人员表达谢意。
+
+同时，该机构提醒道路使用者，在驾驶时务必提高警惕，尤其是在靠近野生动物栖息地路段，更应谨慎驾驶。
+
+若民众发现受伤野生动物，应立即向砂森林企业机构通报，切勿擅自接触或尝试处理有关动物，以免发生意外或受伤。
+
+
+---
 ### 旧廉律路恢复通车 收尾工程料月底完成
 
 *2026-12-17 10:21｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-20-2.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-20-2.png&q=75"></div>
 
 （美里17日讯）美里旧廉律路二哩涵洞更换工程已进入收尾阶段，预计于本月底全面竣工，进一步改善当地道路交通状况。
 
@@ -26,7 +96,7 @@
 
 *2026-12-17 10:11｜Bong Yi Sien*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-21-2.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-21-2.png&q=75"></div>
 
 （古晋17日讯）砂土保党宣传主任拿督斯里阿都卡林表示，砂盟目前不倾向于支持西马任何政治阵营，而是将视第16届全国大选前的政治局势发展，再评估未来政治合作方向。
 
@@ -46,77 +116,11 @@
 
 
 ---
-### 济兴善社迎创社2周年 三庆大典传递慈善温情
-
-*2026-12-17 10:00｜Jeeridyne*
-
-（古晋17日讯）秉持“悲天悯人，崇德行善”精神，古晋德教会济兴善社将于2027年1月9日举办创社两周年庆典，并举行祭祀祈福、中医赠医施药及福利慈善布施三庆大典，以实际行动传递关爱，造福有需要的民众。
-
-在社长陈瑞兴领导下，济兴善社目前正积极展开各项筹备工作，并广邀社会贤达及热心公益人士参与，共同推动社区慈善事业。
-
-济兴善社宣教兼赠医施药筹委陈中兴今日分别礼貌拜会古晋北市行政委员薛华东及甲必丹拿督刘思乐，并移交庆典嘉宾请柬。
-
-值得一提的是，届时将邀请由台湾许国模医师率领的安康国际中医团队，携手本地医师为有需要民众提供免费中医服务，弘扬医者仁心精神。
-
-此外，有关活动也获得中发药业集团（TH Group）赞助“脱苦宝消炎镇痛风湿膏”（NEOBUN）药贴，并将于活动当天免费派发给有需要民众。
-
-薛华东与刘思乐也对济兴善社创社近两年来积极推广德教文化、关怀弱势群体，以及深入社区和甘榜举办中医义诊活动的善举给予肯定。
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-4.19.13-PM.jpeg?w=1200&ssl=1&quality=75" alt="济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。"></div><p align="center"><em>济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。</em></p>
-
-
----
-### 砂盟挺团结政府至任满 卡林：未来合作待国选后定
-
-*2026-12-17 09:50｜Jeeridyne*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-13.01.45-1.jpeg?w=1200&ssl=1&quality=75"></div>
-
-（古晋17日讯）砂盟将继续履行政治承诺，支持联邦团结政府，直至本届国会任期届满，至于未来政治合作方向，则将在届时再作评估。
-
-砂土保党宣传主任拿督斯里阿都卡林指出，砂盟立场与砂总理阿邦佐哈里此前作出的承诺一致，旨在维护国家政治稳定，确保政府行政事务顺畅运作。
-
-“既然我们此前已达成共识，同意支持团结政府，就会信守承诺，直至本届政府任期结束。至于任期届满后的安排，我们届时再作决定。”
-
-他进一步指出，随着本届国会任期届满，全国也将迎来新一届大选，而全国大选不仅涉及西马，也涵盖砂，并不排除大选于明年举行的可能性。
-
-阿都卡林今日在古晋婆罗洲文化博物馆出席砂博物馆局美好价值观文化活动后，，在记者会上回应通讯部长兼昌明政府发言人拿督斯里法米早前针对砂盟支持团结政府所发表的声明时，如是表示。
-
-他强调，维持联邦层面的政治与行政稳定，不仅是增强投资者信心的重要因素，也有助于营造良好投资环境，为国家经济持续增长及长远发展创造有利条件。
-
-
----
-### 砂新内阁料迎人事变动 完整名单最迟28日揭晓
-
-*2026-12-17 09:42｜Jeeridyne*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-23-2.png?w=1200&ssl=1&quality=75"></div>
-
-（古晋17日讯）砂新内阁料将迎来人事调整，部分部门名称也可能有所更动，完整内阁名单预计最迟于本月28日公布。
-
-不过，砂土保党宣传主任拿督斯里阿都卡林强调，目前在社交媒体上流传的新内阁名单及职务安排，并非由砂总理阿邦佐哈里正式公布的名单。
-
-“由于砂总理尚未正式公布新内阁阵容，因此现阶段我不便对网上流传的各种人事安排作出评论。”
-
-他透露，阿邦佐哈里目前正专注于筹组新内阁，砂副总理宣誓就职仪式预计于12月18日举行，而内阁部长则预计于本月28日宣誓就职。
-
-同时，他认为，除了内阁成员的人事调整，适时更动部分部门名称，也有助于为砂行政团队注入新活力。
-
-“当然，内阁成员及部门名称都会有所调整。如果一个部门沿用相同名称长达10年，或许会少了一些新鲜感，因此，我们需要适时作出改变，为内阁增添新意。”
-
-阿都卡林今日在古晋婆罗洲文化博物馆出席砂博物馆局美好价值观文化活动后，在记者会上如是表示。
-
-至于他本人及所属部门的两名副部长能否在新内阁中留任，阿都卡林表示，一切将交由砂总理决定，并尊重其人事安排。
-
-他也强调，无论自己是否获得重新委任，或继续担任内阁成员，他都将一如既往地支持阿邦佐哈里领导。
-
-
----
 ### Sultan Brunei sampaikan perutusan tahniah kepada Abang Johari
 
 *2026-12-16 13:39｜Muqri Aziz*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-16T185647.189.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-16T185647.189.png&q=75"></div>
 
 KUCHING, 16 Dis: Sultan dan Yang Di-Pertuan Negara Brunei Darussalam, Sultan Hassanal Bolkiah berkenan menyampaikan perutusan tahniah kepada Datuk Patinggi Tan Sri Abang Johari Tun Openg berikutan pelantikan semula beliau sebagai Premier Sarawak.
 
@@ -136,7 +140,7 @@ Abang Johari mula menerajui kerajaan negeri pada 13 Januari 2017 selepas mengamb
 
 *2026-12-16 11:48｜Jeeridyne*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/935887891_2558018608020327_3729522649677797355_n.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F935887891_2558018608020327_3729522649677797355_n.jpg&q=75"></div>
 
 （林梦16日讯）林梦省社会福利局（JKM）正在寻找一名遭遗弃的10天大男婴生母或近亲，以协助办理出生登记手续、确认其公民身份，并安排长期照护事宜。
 
@@ -152,41 +156,11 @@ Abang Johari mula menerajui kerajaan negeri pada 13 Januari 2017 selepas mengamb
 
 
 ---
-### 印尼警方移交主嫌 大马警方接手查案
-
-*2026-12-16 11:15｜Jeeridyne*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-16T172303.536.png?w=1200&ssl=1&quality=75"></div>
-
-（雅加达16日讯）印尼警方今日将一名涉嫌参与跨国毒品走私活动的主要嫌犯德维乌丁，正式移交大马警方，以协助马方进一步打击跨境毒品犯罪活动。
-
-这名马来西亚籍男子于本月9日在印尼北加里曼丹省打拉根落网，并于今日在印尼警察总部完成移交程序，随后被押送回国，以面对进一步的法律行动。
-
-印尼警察总长苏尤迪表示，德维被认为是马来西亚一个毒品走私集团的关键人物之一。此次成功缉捕嫌犯，得益于两国警方密切合作及有效的情报共享机制。
-
-他透露，德维于11月19日从沙巴斗湖经塞巴迪（Sebatik）取道海路进入印尼，随后藏匿于打拉根，直至警方展开执法行动将其逮捕。
-
-“这起案件反映出毒品问题是两国共同面对的挑战，我们将采取严厉行动，坚决打击跨境毒品走私集团。”
-
-苏尤迪今日在新闻发布会上指出，马印在打击毒品走私方面面对着共同挑战，尤其是来自“金三角”地区的毒品流入问题，不仅影响两国，也对其他东南亚国家构成威胁。
-
-同时，武吉阿曼毒品罪案调查部总监拿督胡仙奥玛表示，随着德维乌丁落网，相信将有助于大马警方深入追查有关集团的犯罪网络，进一步缉捕更多涉案人士。
-
-他指出，该集团相信拥有国际犯罪网络，其活动范围也涉及印尼，尤其是加里曼丹地区。
-
-胡仙奥玛形容，此次成功缉捕及移交嫌犯，充分体现马印两国警方长期以来建立的紧密合作关系，也彰显双方通过情报共享与执法协调，在短时间内采取有效行动的能力。
-
-“我相信，随着双方进一步深化合作，我们将能瓦解更多贩毒网络，缉捕更多涉案人士，并逐步朝着建立无毒品东盟区域的共同目标迈进。”
-
-他也代表大马皇家警察及大马人民，向印尼警方致以谢意，感谢对方在追踪、缉捕及移交有关通缉嫌犯过程中给予充分配合与协助。
-
-
----
 ### The Cats ikat Ho Chi Minh City 1-1
 
 *2026-12-16 13:19｜Shafik Ahmad*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-28-1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-28-1.png&q=75"></div>
 
 HO CHI MINH, 16 Dis: Kuching City FC terpaksa berpuas hati membawa pulang satu mata selepas terikat 1-1 dengan Ho Chi Minh City Police dalam aksi Kumpulan A, Kejuaraan Kelab ASEAN Shopee Cup 2026/2027 di Stadium Thong Nhat, malam tadi.
 
@@ -214,7 +188,7 @@ Kejayaan mengutip mata di gelanggang lawan itu turut memperlihatkan keyakinan Ai
 
 *2026-12-16 12:06｜Nisa Kasnoon*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2024/08/PIXX-20240825-KUCHING-TVS-ANWAR.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F08%2FPIXX-20240825-KUCHING-TVS-ANWAR.jpg&q=75"></div>
 
 KUALA LUMPUR, 16 Dis: Gabungan Parti Sarawak (GPS) dijangka terus mengekalkan sokongan terhadap Kerajaan Madani pimpinan Datuk Seri Anwar Ibrahim, mengambil kira komitmen Perdana Menteri dalam menangani beberapa isu berkepentingan Sarawak sejak menerajui kerajaan pada 2022.
 
@@ -232,11 +206,101 @@ Mengulas lanjut, Mohd. Afandi berkata, pihaknya yakin khabar angin mengenai pena
 
 
 ---
+### Jame Reis akhiri khidmat di Tatau, dilantik Ketua Polis Daerah Mukah
+
+*2026-12-16 23:49｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-7.31.55-AM.jpeg&q=75"></div>
+
+TATAU, 17 Dis: Ketua Polis Daerah Tatau, DSP Jame Reis mengakhiri perkhidmatannya di daerah itu selepas lima tahun tujuh bulan menerajui Ibu Pejabat Polis Daerah (IPD) Tatau sebelum berpindah untuk menggalas tanggungjawab baharu sebagai Ketua Polis Daerah Mukah.
+
+Perkara itu dimaklumkan pada Perhimpunan Bulanan Ketua Polis Daerah Tatau bagi Disember 2026 yang berlangsung di Dewan Terbuka IPD Tatau, semalam.
+
+Perhimpunan berkenaan turut menjadi perhimpunan bulanan terakhir beliau bersama warga kerja IPD Tatau sepanjang tempoh perkhidmatannya di daerah itu.
+
+Dalam amanat terakhirnya, Jame merakamkan penghargaan dan ucapan terima kasih kepada seluruh warga kerja IPD Tatau, ketua jabatan dan agensi serta pemimpin masyarakat atas sokongan, kerjasama dan hubungan baik yang terjalin sepanjang beliau menerajui IPD berkenaan.
+
+Beliau turut mengingatkan seluruh warga kerja IPD Tatau supaya sentiasa mengekalkan disiplin, integriti dan profesionalisme serta komitmen tinggi dalam melaksanakan tanggungjawab kepolisan demi memastikan masyarakat terus menerima perkhidmatan terbaik.
+
+Selain itu, beliau menegaskan kepentingan peranan Persatuan Keluarga Polis (PERKEP) dalam memberikan sokongan moral, dorongan dan motivasi kepada pasangan masing-masing bagi memastikan kesejahteraan keluarga serta kelancaran pelaksanaan tugas.
+
+Majlis turut menyaksikan penyampaian Sijil Penghargaan Ketua Polis Daerah Tatau kepada ketua jabatan dan agensi, pemimpin masyarakat serta warga kerja sebagai tanda pengiktirafan terhadap sumbangan dan kerjasama yang diberikan sepanjang tempoh perkhidmatannya.
+
+Jame dijadualkan meneruskan khidmat dalam pasukan Polis Diraja Malaysia (PDRM) sebagai Ketua Polis Daerah Mukah.-TVS
+
+
+---
+### 济兴善社迎创社2周年 三庆大典传递慈善温情
+
+*2026-12-17 10:00｜Jeeridyne*
+
+（古晋17日讯）秉持“悲天悯人，崇德行善”精神，古晋德教会济兴善社将于2027年1月9日举办创社两周年庆典，并举行祭祀祈福、中医赠医施药及福利慈善布施三庆大典，以实际行动传递关爱，造福有需要的民众。
+
+在社长陈瑞兴领导下，济兴善社目前正积极展开各项筹备工作，并广邀社会贤达及热心公益人士参与，共同推动社区慈善事业。
+
+济兴善社宣教兼赠医施药筹委陈中兴今日分别礼貌拜会古晋北市行政委员薛华东及甲必丹拿督刘思乐，并移交庆典嘉宾请柬。
+
+值得一提的是，届时将邀请由台湾许国模医师率领的安康国际中医团队，携手本地医师为有需要民众提供免费中医服务，弘扬医者仁心精神。
+
+此外，有关活动也获得中发药业集团（TH Group）赞助“脱苦宝消炎镇痛风湿膏”（NEOBUN）药贴，并将于活动当天免费派发给有需要民众。
+
+薛华东与刘思乐也对济兴善社创社近两年来积极推广德教文化、关怀弱势群体，以及深入社区和甘榜举办中医义诊活动的善举给予肯定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-4.19.13-PM.jpeg&q=75" alt="济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。"></div><p align="center"><em>济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。</em></p>
+
+
+---
+### 砂盟挺团结政府至任满 卡林：未来合作待国选后定
+
+*2026-12-17 09:50｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-13.01.45-1.jpeg&q=75"></div>
+
+（古晋17日讯）砂盟将继续履行政治承诺，支持联邦团结政府，直至本届国会任期届满，至于未来政治合作方向，则将在届时再作评估。
+
+砂土保党宣传主任拿督斯里阿都卡林指出，砂盟立场与砂总理阿邦佐哈里此前作出的承诺一致，旨在维护国家政治稳定，确保政府行政事务顺畅运作。
+
+“既然我们此前已达成共识，同意支持团结政府，就会信守承诺，直至本届政府任期结束。至于任期届满后的安排，我们届时再作决定。”
+
+他进一步指出，随着本届国会任期届满，全国也将迎来新一届大选，而全国大选不仅涉及西马，也涵盖砂，并不排除大选于明年举行的可能性。
+
+阿都卡林今日在古晋婆罗洲文化博物馆出席砂博物馆局美好价值观文化活动后，，在记者会上回应通讯部长兼昌明政府发言人拿督斯里法米早前针对砂盟支持团结政府所发表的声明时，如是表示。
+
+他强调，维持联邦层面的政治与行政稳定，不仅是增强投资者信心的重要因素，也有助于营造良好投资环境，为国家经济持续增长及长远发展创造有利条件。
+
+
+---
+### 砂新内阁料迎人事变动 完整名单最迟28日揭晓
+
+*2026-12-17 09:42｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-23-2.png&q=75"></div>
+
+（古晋17日讯）砂新内阁料将迎来人事调整，部分部门名称也可能有所更动，完整内阁名单预计最迟于本月28日公布。
+
+不过，砂土保党宣传主任拿督斯里阿都卡林强调，目前在社交媒体上流传的新内阁名单及职务安排，并非由砂总理阿邦佐哈里正式公布的名单。
+
+“由于砂总理尚未正式公布新内阁阵容，因此现阶段我不便对网上流传的各种人事安排作出评论。”
+
+他透露，阿邦佐哈里目前正专注于筹组新内阁，砂副总理宣誓就职仪式预计于12月18日举行，而内阁部长则预计于本月28日宣誓就职。
+
+同时，他认为，除了内阁成员的人事调整，适时更动部分部门名称，也有助于为砂行政团队注入新活力。
+
+“当然，内阁成员及部门名称都会有所调整。如果一个部门沿用相同名称长达10年，或许会少了一些新鲜感，因此，我们需要适时作出改变，为内阁增添新意。”
+
+阿都卡林今日在古晋婆罗洲文化博物馆出席砂博物馆局美好价值观文化活动后，在记者会上如是表示。
+
+至于他本人及所属部门的两名副部长能否在新内阁中留任，阿都卡林表示，一切将交由砂总理决定，并尊重其人事安排。
+
+他也强调，无论自己是否获得重新委任，或继续担任内阁成员，他都将一如既往地支持阿邦佐哈里领导。
+
+
+---
 ### 拿笃海域持械落网 7菲籍男面控多罪
 
 *2026-12-17 09:30｜Bong Yi Sien*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-11T161715.391.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-11T161715.391.jpg&q=75"></div>
 
 （拿笃17日讯）上周二在沙巴拿笃丹绒巴都附近海域持械被捕的7名菲律宾籍男子，昨日在警方严密戒备下，被押往拿笃地庭及推事庭，面对非法入境、非法持有枪械及弹药等多项控罪。
 
@@ -264,7 +328,7 @@ Mengulas lanjut, Mohd. Afandi berkata, pihaknya yakin khabar angin mengenai pena
 
 *2026-12-17 08:58｜Bong Yi Sien*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-23-3.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-23-3.png&q=75"></div>
 
 （吉隆坡17日讯）俄罗斯有意进一步加强与砂合作，其中能源、农业及教育领域，将成为双方未来重点探讨的合作方向。
 
@@ -288,7 +352,7 @@ Mengulas lanjut, Mohd. Afandi berkata, pihaknya yakin khabar angin mengenai pena
 
 *2026-12-17 08:42｜Bong Yi Sien*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-24-2.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-24-2.png&q=75"></div>
 
 （古晋17日讯）社会不应因特殊孩子自身局限而低估他们的能力，反之，应给予适当机会与支持，让他们充分发挥潜能，展现自身才华。
 
@@ -314,7 +378,7 @@ Mengulas lanjut, Mohd. Afandi berkata, pihaknya yakin khabar angin mengenai pena
 
 *2026-12-17 08:17｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-9-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-9-2.jpg&q=75"></div>
 
 （雪邦17日讯）警方正调查一名代号为“Mr G”的人士身份，此人涉嫌与印尼加里曼丹及爪哇地区的毒品走私集团有关联。
 
@@ -340,7 +404,7 @@ Devid Udin于12月9日在印尼北加里曼丹打拉根落网，随后被押返�
 
 *2026-12-17 08:11｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-11T140012.604.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-11T140012.604.png&q=75"></div>
 
 （雪邦17日讯）军方资产运毒案取得新进展，警方正追缉3名嫌犯，其中包括相信是整个贩毒集团首脑的迈克（Michael）。
 
@@ -376,7 +440,7 @@ Devid Udin于12月9日在印尼北加里曼丹打拉根落网，随后被押返�
 
 *2026-12-17 07:59｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-3.54.01-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-3.54.01-PM.jpeg&q=75"></div>
 
 （古晋17日讯）哥打圣淘沙区候任议员叶耀星今日联同砂水利灌溉局（DID）官员，前往合记路视察，针对当地频频发生积水及闪电水灾的问题展开调查。
 
@@ -402,7 +466,7 @@ Devid Udin于12月9日在印尼北加里曼丹打拉根落网，随后被押返�
 
 *2026-12-17 04:52｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-17.39.54.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-16-at-17.39.54.jpeg&q=75"></div>
 
 （古晋17日讯）商业诈骗及校园霸凌问题，成为砂警方与大马罪案防范基金会（MCPF）砂分会合作的两大重点，双方将进一步加强罪案防范工作，以提升社区安全。
 
@@ -425,29 +489,3 @@ Devid Udin于12月9日在印尼北加里曼丹打拉根落网，随后被押返�
 赛夫利占也希望大马罪案防范基金会能够发挥更积极的作用，参与策划及推行各项罪案防范活动，进一步提高民众的防范意识。
 
 他期望通过双方的紧密合作，进一步强化砂的罪案防范工作，有效遏制罪案发生，并提升各地社区的安全水平。
-
-
----
-### 百万令吉扩大护坡工程 保障山顶路5民宅安全
-
-*2026-12-17 04:45｜Jeeridyne*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-11.09.39-AM.jpeg?w=1200&ssl=1&quality=75"></div>
-
-（美里17日讯）美里山顶路斜坡防护工程目前已完成52%，整体进度符合预定施工计划，预计于2027年6月竣工。此外，该区另有5间民宅将纳入额外斜坡防护工程，预计耗资100万令吉。
-
-砂交通部长兼史纳汀区候任议员拿督斯里李景胜指出，公共工程局（JKR）目前正着手拟定额外斜坡防护工程的设计方案，预计于明年1月完成。
-
-他说，待设计方案敲定后，当局将展开招标程序，以便尽快启动相关工程。
-
-“早前与公共工程局一同巡视该区时，我们发现沿线数间民宅同样面临斜坡安全风险。因此，我已要求公共工程局展开详细勘察，以将斜坡防护工程扩大至另外5间民宅。”
-
-李景胜今日前往美里山顶路巡视斜坡防护工程进展时，如是表示。
-
-针对现有工程，李景胜指出，涉及3间民宅的斜坡防护工程仍在进行中，其中一间民宅的挡土墙尚在施工，待相关工程完成后，方可进行其余工程。
-
-“我已要求公共工程局指示承包商，在第3间民宅所在区域采取临时防护措施，以免在等待挡土墙工程完成期间，土壤持续受到侵蚀，造成进一步损坏。”
-
-他也要求承包商及时处理土壤侵蚀情况进一步恶化的区域，确保有关民宅及居民安全。
-
-公共工程局将持续监督现有工程施工进度，确保各项工程按计划推进，同时落实必要的安全防护措施。

@@ -1,3 +1,327 @@
+### 廈門翔安機場距金門僅10公里 民航局：已與中方達航管協議
+
+*2026-12-17 18:20｜更新：2026-12-17 18:20｜謝承恩*
+
+廈門翔安機場距金門僅10公里 民航局：已與中方達航管協議
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305230%2Fconversions%2F2tZ82VluwFiqyoASb5SnBmuvDFZ7xvAYLQ4utFfE-cover_lg.webp&q=75" alt="中國廈門翔安機場與金門尚義機場距離僅10公里。（圖／法新社）"></div><p align="center"><em>中國廈門翔安機場與金門尚義機場距離僅10公里。（圖／法新社）</em></p>
+
+?xml encoding="utf-8" ?
+
+中國廈門翔安機場預計明（2027）年1月21日啟用，因距離金門尚義機場僅約10公里，加上規劃24小時運作，對金廈兩地機場飛航安全均可能造成噪音影響。民航局17日表示，已與中方達成協議，未來翔安機場起降航班通過金門終端空域時，將採取高度隔離及固定飛行路徑等措施來因應。
+
+中國廈門翔安機場預計2027年1月21日啟用，由於該機場與金門尚義機場距離僅約10公里，交通部民航局17日召開記者會，說明雙方終端空域重疊對飛航安全可能造成的影響，以及相關因應措施。
+
+民航局表示，今年4月航管技術人員赴翔安機場實地考察，後續雙方在9月至11月間展開密集技術性協商，並於11月6日簽署「金門與廈門機場空中運行協調工作機制」協議，內容包含兩地機場航管協調作業，例如航空器異常、緊急事件及其他可能影響飛航安全事項聯繫、通報及協調方式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305231%2Fconversions%2F01MA1R8AT4HHGXAG7FZR9Q1P9S-webp.webp&q=75" alt="翔安機場航班穿越金門終端空域路徑示意圖。（圖／民航局提供）"></div>
+
+翔安機場航班穿越金門終端空域路徑示意圖。（圖／民航局提供）
+
+根據該協議，未來由翔安機場起降的航機通過金門機場終端空域時，將依航管作業原則，採取高度隔離及固定飛行路徑等措施，以確保飛航安全。
+
+此外，由於廈門翔安機場為24小時運作的國際機場，考量啟用後可能衍生的噪音問題，雙方也同意建立「航空噪音溝通平台」，作為常態性聯繫及協調機制。
+
+
+---
+### 台灣寬尾鳳蝶10年復育有成 林保署首度公布野外羽化影像
+
+*2026-12-17 18:15｜更新：2026-12-17 18:28｜謝承恩*
+
+林保署宜蘭分署歷經10個月架設紅外線自動相機追蹤，成功記錄3隻台灣寬尾鳳蝶幼蟲結蛹、羽化並飛向林間的過程，並於16日首度公開完整影像紀錄。宜蘭分署指出，台灣寬尾鳳蝶是瀕臨絕種的台灣特有種蝴蝶，此次紀錄到羽化影像的太平山，即為過去10年長期推動復育有成的重要棲息地。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305229%2Fconversions%2FqUkouGDYNs9AaSw0bZTnAOKrnhWAYbxjRYH91Llh-cover_lg.webp&q=75" alt="宜蘭太平山是台灣特有且瀕臨絕種的保育類「寬尾鳳蝶」的重要棲地。（圖／宜蘭分署提供）"></div><p align="center"><em>宜蘭太平山是台灣特有且瀕臨絕種的保育類「寬尾鳳蝶」的重要棲地。（圖／宜蘭分署提供）</em></p>
+
+林保署宜蘭分署透過架設紅外線自動相機方式，16日首度公開歷經10個月追蹤拍攝，捕捉到3隻台灣寬尾鳳蝶幼蟲結蛹及羽化的完整過程，也是全台首筆野外完整影像紀錄。
+
+林保署指出，台灣寬尾鳳蝶是瀕臨絕種的台灣特有種蝴蝶，宜蘭太平山為其重要棲息地，由於幼蟲結蛹越冬的位置隱密，羽化時間也難以掌握，過去難以完整記錄野外生活史。
+
+宜蘭分署自2017年起，將太平山的台灣寬尾鳳蝶棲地，列為優先關注及推動保育的重要區域，2018年進一步委託台師大徐堉峰教授及宜蘭大學陳子英教授，辦理「太平山臺灣寬尾鳳蝶棲地建置與復育計畫」，調查台灣寬尾鳳蝶族群分布、寄主植物及蜜源植物等生態資源，逐步建立棲地復育基礎。
+
+宜蘭分署說明，台灣檫樹是台灣寬尾鳳蝶幼蟲在野外唯一的寄主植物，需要充足陽光才能生長，從2019年起透過柳杉人工林疏伐作業調整林木密度，適度改善林下光照條件，促進台灣檫樹大量天然更新與生長；2026年時，再透過林保署生物多樣性保育ESG專案，在宜蘭大同鄉英士村梵梵部落，完成300餘株台灣檫樹小苗移地保存，為台灣寬尾鳳蝶創造更有利的棲息環境，逐步擴大保育能量。
+
+宜蘭分署指出，此次發布影像紀錄，不僅讓民眾見證台灣寬尾鳳蝶從結蛹到羽化的珍貴生命歷程，也呈現該分署近10年來公私協力的長期復育成果，希望藉此喚起社會大眾對台灣特有物種及森林生態保育的關注，共同守護太平山珍貴的自然資源。
+
+
+---
+### 央行宣布明起升息半碼 終結自2024年以來「連10凍」
+
+*2026-12-17 17:59｜更新：2026-12-17 18:26｜吳思嬋*
+
+台灣央行今（17）日宣布，為因應國內通膨壓力上升，加上預期明（2027）年經濟活動持續強勁，可能擴大需求面通膨壓力，決議自明（18）日起調升政策利率半碼，以防範成本上漲壓力擴散及通膨預期攀升，可能引發的第二輪通膨效應，達成促進物價穩定。這也是央行自2024年3月以來再度升息，終結先前連續10季凍結紀錄。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305223%2Fconversions%2FsLUxbacYl9jLLLFqNjAgzFd3z7k7EjjAdPihWmZI-cover_lg.webp&q=75" alt="台灣央行17日宣布調整利率， 升息半碼。（圖／資料照）"></div><p align="center"><em>台灣央行17日宣布調整利率， 升息半碼。（圖／資料照）</em></p>
+
+台灣央行今 (17) 日召開第四季理監事會議表示 ，因今（2026）年9月以來 美國聯邦準備體系(Fed) 、歐洲央行（ECB）以及日本央行（BoJ）等主要央行進一步升息，因此決定跟進升息半碼（0.125個百分點），是央行自 2024年3月以來首次升息 ，終結先前「連10凍」維持利率不變紀錄。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305232%2Fconversions%2F01MA1RMN1T3794NKBJGEKDTGJ6-webp.webp&q=75"></div>
+
+根據央行公布最新利率，重貼現率、擔保放款融通利率及短期融通利率均各調升0.125個百分點，分別由現行年息2%、2.375%及4.25%調整為2.125%、2.5%及4.375%，並自明日起開始實施。
+
+央行表示，綜合國內外經濟金融情勢，以及考量近月國內通膨壓力上升且逐漸擴及更多商品及服務類項目，加上預期明年經濟活動持續強勁，可能擴大需求面通膨壓力，為防範成本上漲壓力擴散及通膨預期攀升，可能引發第二輪通膨效應，理事會同意透過調升利率，達成促進物價穩定，協助整體經濟金融穩健發展之政策目標。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F295415%2Fconversions%2F01M2QKDA9P2AX367HQ4WR3P6MX-cover_lg.webp&q=75" alt="Fed升息我央行不跟進 宣布利率連十凍 ｜ 公視新聞 PNN"></div><p align="center"><em>Fed升息我央行不跟進 宣布利率連十凍 ｜ 公視新聞 PNN</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+
+此外，央行理事會也一致同意，調整選擇性信用管制措施，修正重點包含刪除自然人第2戶購屋貸款之貸款成數上限規定、調整4類購宅貸款成數上限、調升高價住宅認定標準，以及刪除工業區閒置土地抵押貸款等規定。
+
+
+---
+### 20 người Việt vượt biên trái phép vào Anh, có 6 trẻ vị thành niên
+
+*2026-12-17 18:08｜Tường Vy*
+
+Ngày 15/12, Cơ quan Tội phạm Quốc gia Anh (NCA) thông báo Lực lượng Biên phòng nước này vừa phát hiện 20 người Việt Nam, trong đó có 6 trẻ vị thành niên, trốn trong hai xe chở hàng cập cảng Portsmouth từ Pháp. Đây là vụ phát hiện nhóm người Việt nhập cư trái phép có quy mô lớn kể từ sau thảm kịch 39 người Việt tử vong trong container vào năm 2019.
+
+Hình ảnh được công bố cho thấy nhiều người phải chen chúc dưới các thùng bắp cải trong không gian vô cùng chật hẹp. Nhóm người vượt biên bị phát hiện vào ngày 12/12 ngay khi phương tiện cập cảng bến phà Portsmouth từ Pháp, với tổng cộng 20 người trong 2 xe, trong đó có 6 trẻ vị thành niên, hai tài xế người Romania hiện đã bị bắt giữ.
+
+Ký ức đau lòng về 39 công dân Việt Nam thiệt mạng trong thùng xe container tại Anh năm 2019 đến nay vẫn chưa nguôi ngoai. Mặc dù triển vọng kinh tế Việt Nam được đánh giá khả quan, nhưng nhiều người vẫn chọn con đường vượt biên mạo hiểm. Cái giá phải trả không chỉ là nguy cơ mất mạng trên đường vượt biên bất thành, mà còn là cạm bẫy bị cưỡng bức vào đường dây mại dâm hoặc ép tham gia các hoạt động phi pháp như trồng cần sa tại Anh.
+
+
+---
+### Bế mạc G20, ông Trump và ông Tập có cuộc gặp kéo dài 2,5 giờ
+
+*2026-12-17 18:07｜Tố Nga*
+
+Hội nghị thượng đỉnh G20 đã chính thức khép lại, trong khuôn khổ hội nghị, Tổng thống Mỹ Donald Trump và Chủ tịch Trung Quốc Tập Cận Bình đã có cuộc gặp lần thứ tư trong năm nay, với hình thức tổ chức tiệc tối riêng, kết hợp trao đổi các vấn đề cấp cao. Hai bên bày tỏ mong muốn hợp tác về an toàn AI, nhưng sau cuộc gặp vẫn chưa có kết quả đột phá nào được công bố.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305227%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Trong khuôn khổ Hội nghị Thượng đỉnh G20 do Mỹ tổ chức, Tổng thống Donald Trump và Chủ tịch Trung Quốc Tập Cận Bình đã có cuộc hội đàm lần thứ tư trong năm nay. Tối ngày 15, ông Trump đích thân đón ông Tập Cận Bình tại câu lạc bộ golf và tổ chức bữa tiệc tối riêng tư. Nhà Trắng cho biết hai bên trao đổi khoảng 2 giờ 30 phút, song không công bố chi tiết nội dung.
+
+Tổng hợp từ truyền thông quốc tế cho thấy, sau cuộc gặp, ông Trump cho biết Mỹ sẵn sàng tăng xuất khẩu chip sang Trung Quốc và hai bên nhất trí hợp tác trong lĩnh vực bán dẫn. Ông Trump nhận định nếu Mỹ đơn phương kiềm chế sự phát triển của AI, điều này có thể tạo lợi thế cạnh tranh cho Trung Quốc, song cũng không loại trừ triển vọng hai bên cùng xây dựng các quy chuẩn an toàn.
+
+Sang ngày nghị trình thứ hai, chủ đề AI được ông Tập Cận Bình đề cập cũng có nét tương đồng với phát biểu của ông Trump. Đồng thời, ông tuyên bố trong 3 năm tới sẽ triển khai 100 dự án giao lưu nhân tài khoa học công nghệ, nhằm mở rộng hợp tác quốc tế ở các lĩnh vực công nghệ mới nổi.
+
+==Chủ tịch Trung Quốc Tập Cận Bình== Hai nước Trung - Mỹ đã thiết lập cơ chế đối thoại về trí tuệ nhân tạo. Trung Quốc cũng sẵn sàng triển khai đối thoại và hợp tác với các quốc gia khác.
+
+==Tổng thống Mỹ Donald Trump== Tôi cho rằng mọi người đang giữ thái độ rất tích cực đối với siêu trí tuệ và thái độ đó ngày càng trở nên tích cực hơn.
+
+Về nội dung đàm phán, Mỹ mong muốn Trung Quốc cải thiện nguồn cung đất hiếm và khoáng sản thiết yếu, đồng thời tăng mua nông sản, thiết bị y tế và dược phẩm của Mỹ. Hai bên cũng đề xuất ưu đãi thuế quan cho khoảng 30 tỷ USD hàng hóa ở mỗi chiều. Tuy nhiên, Mỹ và Trung Quốc vẫn bất đồng về thương mại, công nghệ và năng lượng; thỏa thuận đình chiến thương mại có duy trì được lâu dài và các cam kết có đi vào thực chất hay không vẫn cần thời gian kiểm chứng.
+
+
+---
+### Nghi Lan vắng bóng cảnh săn "lộc trời" cá chình giống
+
+*2026-12-17 18:07｜Tố Nga*
+
+Hằng năm, mùa đánh bắt cá chình giống kéo dài từ tháng 11 đến hết tháng 2 năm sau. Nhưng năm nay, có thể do mùa đông ấm, lượng cá chình giống tại huyện Nghi Lan giảm mạnh, trong khi giá thu mua cũng không cao. Vì vậy hình ảnh ngư dân dựng lều san sát trên bãi biển, đổ xô đi đánh bắt để kiếm thêm thu nhập cuối năm không còn nhộn nhịp như xưa.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305226%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Cứ đến mùa đánh bắt cá chình giống hằng năm, bãi biển cạnh cửa sông Lan Dương ở huyện Nghi Lan lại phủ kín lều trại, nhiều ngư dân túc trực tại đây để tranh thủ kiếm thêm thu nhập vào dịp cuối năm.
+
+Khác hẳn khung cảnh lều trại dựng san sát dọc bãi biển mọi năm, mùa cá chình giống năm nay trở nên khá đìu hiu. Nghi do thời tiết mùa đông ấm làm biến động nguồn giống, ngư dân chia sẻ có đêm chỉ đánh bắt được vài con, số lượng sụt giảm thê thảm so với con số trên 20 con mỗi đêm như thời điểm trước.
+
+==Ông Tăng // Ngư dân== Tối hôm đó chỉ bắt được chừng đó con thôi (Một đêm chỉ bắt được 5 con) Đúng vậy Chỉ có hai ngày gần đây là khá hơn chút.
+
+Ngoài nguồn giống kém, giá cá chình giống thấp cũng khiến ngư dân không mặn mà ra khơi. Tính đến thời điểm hiện tại ở Nghi Lan, thương lái được cho là vẫn chưa công bố giá thu mua, trong khi các năm trước thường đã chốt giá từ giữa tháng 11, thậm chí còn xuất hiện thông tin mỗi con chỉ bán được 5 Đài tệ, ngang bằng mức giá của năm ngoái.
+
+==Ông Trần // Ngư dân== Hiện tại vẫn chưa ra giá mà bên ngoài đồn mỗi con chỉ có 5 đồng thôi
+
+Ngư dân cho biết, gần 3 năm nay giá cá chình giống đều không khả quan. Viện Hải dương học thuộc Chính quyền huyện Nghi Lan lý giải, nguyên nhân chủ yếu là do thị trường Nhật Bản không thiếu hụt con giống và giá thành phẩm không tăng cao, kéo theo giá nguyên liệu khó khởi sắc, khiến số lượng ngư dân đánh bắt cũng giảm mạnh.
+
+
+---
+### Phát hiện trứng gà nuôi không nhốt lồng vượt chuẩn kháng sinh
+
+*2026-12-17 18:07｜Tường Vy*
+
+Trứng gà nuôi không lồng thường được quảng bá là chú trọng phúc lợi động vật, với giá bán cao hơn trứng nuôi lồng công nghiệp vài chục Đài tệ mỗi hộp. Thế nhưng vừa qua, Cục Y tế thành phố Đài Bắc phát hiện một lô trứng loại này bán tại chuỗi siêu thị có hàm lượng kháng sinh Lincomycin vượt ngưỡng cho phép. Cơ quan chức năng đã yêu cầu thu hồi sản phẩm khỏi kệ hàng, đồng thời cơ sở vi phạm có thể đối mặt mức phạt từ 60.000 Đài tệ trở lên.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305225%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Xu hướng kinh doanh trứng gà nuôi không nhốt lồng vì phúc lợi động vật đang mở rộng tại nhiều chuỗi siêu thị ở Đài Loan. Tuy nhiên, ngày 16/12, Cục Y tế Đài Bắc công bố kết quả kiểm nghiệm, phát hiện một loại trứng gà nuôi không nhốt lồng sản xuất tại Guantian, thành phố Đài Nam, có hàm lượng kháng sinh Lincomycin lên đến 0,08 ppm, vượt mức tiêu chuẩn cho phép là 0,05 ppm. Bộ Nông nghiệp cho biết, Lincomycin là kháng sinh chủ yếu được sử dụng để điều trị các bệnh nhiễm khuẩn và bệnh đường hô hấp ở gia cầm, nhưng loại thuốc này không được phép sử dụng trong thời kỳ gà đẻ trứng. Doanh nghiệp cho biết, đã tiến hành niêm phong lô hàng, trong khi đó các đơn vị phân phối cũng lập tức thu hồi sản phẩm khỏi kệ và hỗ trợ đổi, trả cho người mua.
+
+
+---
+### Taxi không người lái đầu tiên của Hàn Quốc lăn bánh
+
+*2026-12-17 18:06｜Tố Nga*
+
+Hàn Quốc vừa chính thức đưa taxi tự lái đầu tiên vào hoạt động tại Seoul từ ngày 15/12. Nhưng trong giai đoạn đầu, trên xe vẫn có nhân viên giám sát an toàn đi cùng. Chính quyền Seoul dự kiến đưa thêm 3 xe vào hoạt động trong quý I năm sau, sau đó từng bước mở rộng phạm vi phục vụ, với mục tiêu đến trước năm 2028, dịch vụ sẽ phủ sóng các khu vực trọng điểm, trong đó có quận Gangnam.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305224%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Ghế lái hoàn toàn không có người, trong khi nhân viên an toàn ngồi ở ghế phụ để sẵn sàng xử lý tình huống phát sinh. Chiếc taxi tự lái đầu tiên của Hàn Quốc đã bắt đầu chạy thử nghiệm tại Seoul từ ngày 15, với khả năng tự vận hành trong những điều kiện nhất định mà không cần con người can thiệp. Dự án do Chính quyền thành phố Seoul triển khai, kết hợp giữa công nghệ tự lái từ một startup trong nước và dòng xe của hãng Hyundai.
+
+Trong quá trình taxi tự lái lưu thông, trung tâm điều khiển từ xa sẽ thực hiện giám sát theo thời gian thực nhằm bảo đảm vận hành. Ở giai đoạn thử nghiệm, từ 10 giờ đến 17 giờ các ngày trong tuần, người dân có thể đặt xe qua điện thoại để trải nghiệm miễn phí tại khu vực Sangam. Chính quyền thành phố dự kiến sẽ tăng lên 3 xe vào quý I năm sau và mở rộng phạm vi hoạt động ra quận Gangnam cùng khu vực trung tâm vào năm 2028. Tuy nhiên, đằng sau bước tiến công nghệ này là nỗi trăn trở không nhỏ của nhiều tài xế taxi về nguy cơ bị đe dọa sinh kế.
+
+==Ông Shin Hyung-ho // Tài xế taxi Hàn Quốc== Bây giờ dù có làm việc cả ngày chúng tôi cũng chẳng kiếm được bao nhiêu tiền. Sau khi xe tự lái đi vào hoạt động thu nhập của tài xế taxi có thể sẽ giảm xuống, mọi mặt đều sẽ vất vả hơn.
+
+Công ty xe tự lái trực thuộc tập đoàn ô tô Hàn Quốc trong tháng này đã ra mắt dịch vụ taxi không người lái thương mại tại Las Vegas; Chính quyền thành phố Seoul cũng đặt mục tiêu tích lũy 100 triệu km dữ liệu thử nghiệm đường bộ trước năm 2030 nhằm nâng cao năng lực cạnh tranh của ngành công nghiệp Hàn Quốc.
+
+
+---
+### ครบ 1 ปี สมเด็จพระพันปีหลวงเสด็จสวรรคต จัดพระราชพิธีถวายพระเพลิง
+
+*2026-12-17 17:48｜สุชาวดี ตันตารา*
+
+พระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง จัดขึ้นอย่างสมพระเกียรติ ณ พระเมรุมาศ ท้องสนามหลวง เมื่อวานนี้ โดยริ้วขบวนพระบรมราชอิสริยยศเคลื่อนออกจากพระบรมมหาราชวัง มีพระบาทสมเด็จพระเจ้าอยู่หัวและสมเด็จพระนางเจ้าฯ พระบรมราชินี เสด็จฯ ร่วมในริ้วขบวน ท่ามกลางพสกนิกรชาวไทยนับพันคนที่แต่งกายไว้ทุกข์และเดินทางมาร่วมส่งเสด็จสู่สวรรคาลัยด้วยความอาลัยยิ่ง
+
+บรรยากาศเป็นไปอย่างสง่างามและสำรวม พสกนิกรสวมชุดไว้ทุกข์จับจองพื้นที่เฝ้าฯ รับเสด็จตั้งแต่เช้าตรู่ ขบวนอัญเชิญพระบรมโกศเคลื่อนออกจากพระบรมมหาราชวังไปยังบริเวณหน้าวัดพระเชตุพนวิมลมังคลาราม ก่อนอัญเชิญขึ้นพระมหาพิชัยราชรถเพื่อเคลื่อนไปยังมณฑลพิธีพระเมรุมาศ นอกจากนี้ ยังมีพระบรมวงศานุวงศ์และบุคคลสำคัญจากกว่า 10 ประเทศเข้าร่วมถวายความอาลัย อาทิ มกุฎราชกุมารและพระชายาแห่งญี่ปุ่น สมเด็จพระราชาธิบดีและสมเด็จพระราชินีแห่งภูฏาน ทั้งนี้ สมเด็จพระบรมราชชนนี พันปีหลวงเสด็จสวรรคตเมื่อวันที่ 24 ตุลาคม 2568 สิริพระชนมพรรษา 93 พรรษา รัฐบาลประกาศไว้ทุกข์เป็นเวลา 1 ปี และปิดฉากห้วงเวลาแห่งความอาลัยลงท่ามกลางน้ำตาของพสกนิกรชาวไทย
+
+
+---
+### ปิดฉากการประชุม G20 ทรัมป์-สี พบกันครั้งที่ 4 ร่วมมื้อค่ำถกลับนาน 2.5 ชม.
+
+*2026-12-17 17:48｜จารุวรรณ สุทธิธนกูล*
+
+การประชุมสุดยอดผู้นำ G20 ที่ทั่วโลกจับตามองปิดฉากลงแล้ว โดยระหว่างการประชุม ประธานาธิบดีโดนัลด์ ทรัมป์ ของสหรัฐฯ และประธานาธิบดีสี จิ้นผิง ของจีน ได้พบหารือกันเป็นครั้งที่ 4 ในปีนี้ ผ่านงานเลี้ยงอาหารค่ำแบบส่วนตัว แม้ทั้งสองฝ่ายจะแสดงเจตจำนงที่จะร่วมมือด้านความปลอดภัยของ AI แต่ภายหลังการหารือยังไม่มีการประกาศความคืบหน้าใดๆ
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305221%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+ระหว่างการประชุมสุดยอดผู้นำกลุ่ม G20 ที่สหรัฐฯ เป็นเจ้าภาพ ประธานาธิบดีโดนัลด์ ทรัมป์ และประธานาธิบดีสี จิ้นผิง ของจีน ได้พบปะหารือกันเป็นครั้งที่ 4 ของปีนี้ โดยช่วงค่ำวันที่ 15 ธันวาคม ทรัมป์ได้ให้การต้อนรับสี จิ้นผิง ด้วยตัวเองที่สนามกอล์ฟ ก่อนจัดงานเลี้ยงอาหารค่ำแบบปิด ทำเนียบขาวเผยว่าทั้งสองฝ่ายพูดคุยกันนานราวสองชั่วโมงครึ่ง แต่ไม่ได้เปิดเผยรายละเอียด
+
+สื่อต่างประเทศหลายสำนักรายงานว่า หลังเสร็จสิ้นการประชุม ทรัมป์ระบุว่า สหรัฐฯ พร้อมเพิ่มการส่งออกชิปให้จีน และทั้งสองฝ่ายเห็นพ้องที่จะร่วมมือกันในด้านชิป โดยทรัมป์มองว่า หากสหรัฐฯ จำกัดการพัฒนา AI เพียงฝ่ายเดียว อาจทำให้จีนได้เปรียบทางการแข่งขัน แต่ก็ไม่ได้ปิดโอกาสในการร่วมกันกำหนดกรอบมาตรฐานด้านความปลอดภัย
+
+ประเด็น AI ที่สี จิ้นผิง กล่าวถึงในวันที่สองของการประชุม สอดคล้องกับถ้อยแถลงของทรัมป์ พร้อมประกาศเตรียมเปิดโครงการแลกเปลี่ยนบุคลากรด้านวิทยาศาสตร์และเทคโนโลยี 100 โครงการใน 3 ปีข้างหน้า เพื่อขยายความร่วมมือด้านเทคโนโลยีระหว่างกัน
+
+==สี จิ้นผิง // ประธานาธิบดีจีน== สหรัฐฯ และจีนได้จัดตั้งกลไกหารือด้านปัญญาประดิษฐ์ (AI) ขึ้นแล้ว และจีนยังพร้อมเปิดการหารือและความร่วมมือกับประเทศอื่นๆ ด้วยเช่นกัน
+
+==โดนัลด์ ทรัมป์ // ประธานาธิบดีสหรัฐฯ== ผมมองว่าทุกคนมีท่าทีที่เป็นบวกอย่างมากต่อ Superintelligence และก็มีท่าทีที่เป็นบวกมากขึ้นเรื่อยๆ
+
+เนื้อหาสาระของการเจรจา สหรัฐฯ ประสงค์ให้จีนปรับปรุงการสนองแร่หายากและแร่ธาตุสำคัญ พร้อมเพิ่มการจัดซื้อสินค้าเกษตร เครื่องมือแพทย์ และเภสัชภัณฑ์ ทั้งสองฝ่ายยังเสนอมาตรการสิทธิพิเศษทางศุลกากรสำหรับสินค้าฝ่ายละราว 30,000 ล้านดอลลาร์สหรัฐ อย่างไรก็ดี ทั้งสองฝ่ายยังมีความเห็นต่างด้านการค้า เทคโนโลยี และพลังงาน ส่วนการขยายระยะเวลาความตกลงระงับข้อพิพาททางการค้าและการปฏิบัติตามความร่วมมืออย่างเป็นรูปธรรม ยังคงต้องติดตามต่อไป
+
+
+---
+### ฤดูหนาวปีนี้ อากาศอุ่น คนมาจับลูกปลาไหลในอี๋หลานลดฮวบ
+
+*2026-12-17 17:47｜จารุวรรณ สุทธิธนกูล*
+
+ช่วงเดือนพฤศจิกายนถึงกุมภาพันธ์ของทุกปี เป็นฤดูจับลูกปลาไหล แต่ปีนี้คาดว่าฤดูหนาวที่อบอุ่นกว่าปกติ ส่งผลให้ปริมาณลูกปลาไหลในอี๋หลานลดลง ประกอบกับมีกระแสข่าวว่า พ่อค้าคนกลางรับซื้อในราคาไม่สูง ชาวประมงจำนวนมากจึงถอดใจ ไม่อยากออกทะเลเพื่อหารายได้พิเศษช่วงปลายปีแล้ว ทำให้บรรยากาศการจับลูกปลาไหลริมชายหาดที่เคยคึกคักซบเซา
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305220%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+เมื่อเข้าฤดูจับลูกปลาไหล ชายหาดข้างปากแม่น้ำหลานหยาง เมืองอี๋หลาน จะเต็มไปด้วยเพิงพักของชาวประมงที่มารอช้อนโบนัสก้อนใหญ่ก่อนตรุษจีน
+
+แต่ในปีนี้ ภาพความคึกคักกลับหายไป คาดว่าเป็นผลกระทบจากสภาพอากาศที่อบอุ่นผิดปกติในฤดูหนาว ทำให้ปริมาณลูกปลาไหลลดน้อยลง ชาวประมงระบุว่า บางคืนจับได้แค่ไม่กี่ตัว ต่างจากเมื่อก่อนที่คืนหนึ่งสามารถจับได้อย่างน้อย 20 กว่าตัว
+
+==คุณเจิงฯ // ชาวประมง== คืนนั้นจับได้แค่ห้าตัวเอง (คืนหนึ่งจับได้แค่ห้าตัว) ใช่ เพิ่งจะมาดีขึ้นช่วงสองวันนี้เอง
+
+นอกจากลูกปลาไหลจะน้อยแล้ว ยังลือว่าราคาไม่จูงใจทำให้ชาวประมงไม่อยากออกจับ และจนถึงขณะนี้พ่อค้าคนกลางยังไม่ประกาศราคารับซื้อ ทั้งที่เมื่อก่อนจะเริ่มประกาศตั้งแต่กลางเดือนพฤศจิกายน ขณะเดียวกันก็มีกระแสข่าวว่าอาจขายได้แค่ตัวละ 5 เหรียญไต้หวัน เท่าปีก่อน
+
+==คุณเจิงฯ // ชาวประมง== ตอนนี้ยังไม่ได้ประกาศราคารับซื้อ แถมยังลือกันว่าได้แค่ตัวละ 5 เหรียญไต้หวัน
+
+ชาวประมงระบุว่า ช่วง 3 ปีที่ผ่านมา ราคาลูกปลาไหลไม่สู้ดี ขณะที่หน่วยงานบริหารจัดการทรัพยากรทางทะเลและการประมงของอี๋หลานชี้ว่า สาเหตุหลักมาจากตลาดญี่ปุ่นไม่ขาดแคลนลูกปลาไหล ราคาปลาไหลโตเต็มวัยก็ไม่ปรับขึ้น ซึ่งทำให้ราคารับซื้อลูกปลาไหลไม่ขยับ ยอดผู้มาขอตั้งเพิงพักหาปลา จึงน้อยลง
+
+
+---
+### ไทเปสุ่มตรวจไข่ไก่เลี้ยงปล่อย พบ 1 ยี่ห้อสารตกค้างเกินมาตรฐาน
+
+*2026-12-17 17:46｜สุชาวดี ตันตารา*
+
+ไข่ไก่เลี้ยงแบบปล่อยที่เน้นสวัสดิภาพสัตว์ มีราคาสูงกว่าไข่ไก่เลี้ยงในกรงหลายสิบเหรียญไต้หวันต่อแผง ล่าสุดกองอนามัยกรุงไทเปสุ่มตรวจ พบไข่ไก่ที่วางจำหน่ายในซูเปอร์มาร์เก็ตแห่งหนึ่ง มีสารปฏิชีวนะลินโคมัยซินตกค้างเกินมาตรฐาน จึงสั่งเรียกคืนสินค้า โดยผู้ฝ่าฝืนอาจถูกปรับสูงสุด 60,000 เหรียญไต้หวัน
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305219%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+ปัจจุบันซูเปอร์มาร์เก็ตและร้านค้าปลีกหลายแห่งหันมาจำหน่ายไข่ไก่เลี้ยงแบบปล่อยเพื่อส่งเสริมสวัสดิภาพสัตว์ แต่เมื่อวานนี้ (16 ธ.ค.) กองอนามัยกรุงไทเปเปิดเผยผลสุ่มตรวจ พบไข่ไก่เลี้ยงแบบปล่อย 1 ยี่ห้อจากเขตกวนเถียน นครไถหนาน มีสารปฏิชีวนะลินโคมัยซินตกค้าง 0.08 ppm สูงกว่ามาตรฐานที่กำหนดไว้ 0.05 ppm กระทรวงเกษตรระบุว่า สารดังกล่าวใช้รักษาโรคทางเดินหายใจและการติดเชื้อแบคทีเรียในสัตว์ปีก แต่ห้ามใช้ในช่วงที่แม่ไก่ออกไข่ ขณะที่ผู้ประกอบการเผยว่าได้สั่งเก็บสินค้าและนำออกจากชั้นวางทันที พร้อมให้ผู้บริโภคคืนหรือเปลี่ยนสินค้าได้
+
+
+---
+### แท็กซี่ไร้คนขับคันแรกของเกาหลีใต้เริ่มทดลองวิ่งในโซล!
+
+*2026-12-17 17:46｜จารุวรรณ สุทธิธนกูล*
+
+แท็กซี่ไร้คนขับคันแรกของเกาหลีใต้เริ่มให้บริการอย่างเป็นทางการในกรุงโซลเมื่อวันที่ 15 ธ.ค. ที่ผ่านมา แต่ในระยะแรกยังคงมีเจ้าหน้าที่ดูแลความปลอดภัยโดยสารไปด้วย รัฐบาลกรุงโซลมีแผนเพิ่มรถให้บริการอีก 3 คันในไตรมาสแรกของปีหน้า และทยอยขยายพื้นที่ให้บริการ โดยตั้งเป้าครอบคลุมย่านสำคัญอย่างเขตคังนัมภายในปี 2028
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305218%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+เบาะคนขับว่าง แต่มีเจ้าหน้าที่คอยประกบอยู่เพื่อรับมือเหตุฉุกเฉิน แท็กซี่ไร้คนขับคันแรกของเกาหลีใต้เริ่มทดลองให้บริการในกรุงโซลเมื่อวันที่ 15 ธันวาคม โครงการนี้ผลักดันโดยรัฐบาลกรุงโซล โดยใช้ระบบขับขี่อัตโนมัติที่พัฒนาโดยสตาร์ทอัปในประเทศ ร่วมมือกับรถยนต์ฮุนไดเพื่อทดสอบบนท้องถนนจริง
+
+ขณะที่แท็กซี่ไร้คนขับวิ่งให้บริการ จะมีศูนย์ควบคุมระยะไกลคอยเฝ้าดูแบบเรียลไทม์ โดยประชาชนสามารถจองทดลองนั่งฟรีผ่านแอปมือถือ เฉพาะวันธรรมดา เวลา 10.00–17.00 น. ในย่านซังอัม ดิจิทัล มีเดีย ซิตี กรุงโซล นอกจากนี้ รัฐบาลกรุงโซลยังเตรียมเพิ่มรถเป็น 3 คันในไตรมาสแรกของปีหน้า และขยายพื้นที่ให้บริการครอบคลุมย่านคังนัมและใจกลางเมืองในปี 2028 อย่างไรก็ตาม การที่แท็กซี่ไร้คนขับออกวิ่ง ก็ทำให้คนขับแท็กซี่บางส่วนหวั่นกระทบปากท้อง
+
+==คนขับแท็กซี่ในเกาหลีใต้== ทุกวันนี้วิ่งทั้งวัน ยังหาเงินได้ไม่เท่าไหร่ พอมีรถไร้คนขับ รายได้ของคนขับแท็กซี่ก็อาจยิ่งลดลง คงลำบากขึ้นในหลายด้าน
+
+นอกจากนี้ บริษัทเทคโนโลยีขับขี่อัตโนมัติของเกาหลีใต้ ยังได้เปิดบริการแท็กซี่ไร้คนขับเชิงพาณิชย์ที่ลาสเวกัสแล้วในเดือนนี้ ขณะเดียวกัน รัฐบาลกรุงโซลก็ตั้งเป้าเก็บข้อมูลการทดสอบวิ่งบนท้องถนนให้ครบ 100 ล้านกิโลเมตรภายในปี 2030 เพื่อยกระดับขีดความสามารถในการแข่งขันของภาคอุตสาหกรรมเกาหลีใต้
+
+
+---
+### KTT G20 berakhir, Trump-Xi gelar jamuan makan malam tertutup selama 2,5 jam
+
+*2026-12-17 17:43｜Diana Lee*
+
+Konferensi Tingkat Tinggi atau KTT G20 yang mendapat sorotan dunia telah berakhir. Di sela pertemuan, Presiden AS Donald Trump dan Presiden Tiongkok Xi Jinping kembali bertemu untuk keempat kalinya tahun ini dalam sebuah jamuan makan malam pribadi. Kedua pihak menyatakan keinginan untuk menjalin kerja sama di bidang kecerdasan buatan (AI), tapi tidak ada terobosan besar yang dumumkan setelah pertemuan berakhir.
+
+Di sela KTT G20 yang diselenggarakan AS, Presiden AS Donald Trump dan Presiden Tiongkok Xi Jinpping menggelar pertemuan untuk keempat kalinya tahun ini. Pada tanggal 15 malam, Trump secara langsung menyambut Xi di sebuah klub golf, dan menggelar jamuan makan malam tertutup. Gedung Putih menyatakan, kedua pihak bertukar pendapat selama dua setengah jam, namun tidak merilis isi pembicaraan secara terperinci.
+
+Menurut laporan media asing, seusai pertemuan, Trump menyatakan AS bersedia meningkatkan ekspor cip ke Tiongkok, dan kedua negara sepakat bekerja sama di bidang cip. Trump menilai, jika AS membatasi perkembangan AI secara sepihak, Tiongkok justru berpeluang meraih keunggulan dalam persaingan. Namun, ia tidak menutup kemungkinan menyusun standar keamanan bersama.
+
+Isu AI yang diangkat Xi pada agenda hari kedua turut menanggapi pernyataan Trump, sekaligus mengumumkan bahwa Tiongkok akan menyediakan 100 program pertukaran talenta guna memperluas kerja sama global di bidang teknologi baru dalam tiga tahun ke depan.
+
+==Xi Jinping//Presiden Tiongkok== AS dan Tiongkok telah membentuk mekanisme dialog di bidang AI Tiongkok juga bersedia menjalin dialog dan kerja sama dengan negara-negara lain
+
+==Donald Trump//Presiden Amerika Serikat== Menurut saya, semua orang bersikap sangat positif terhadap kecerdasan super Dan sikap ini akan semakin positif
+
+Terkait konten negosiasi, AS berharap Tiongkok memperbaiki pasokan logam tanah jarang (LTJ) dan mineral penting serta menambah pembelian produk pertanian, peralatan medis, dan obat-obatan dari AS. Kedua pihak juga mengusulkan pengaturan keringanan tarif untuk produk senilai sekitar US$30 miliar. Namun, dalam isu perdagangan, teknologi, dan energi, masih ada perbedaan pendapat antara AS dan Tiongkok. Apakah penghentian perang perdagangan dapat diperpanjang, dan apakah kerja sama dapat diwujudkan, masih perlu diamati.
+
+
+---
+### TSMC perluas investasi di AS, akan bangun pabrik di Texas dengan teknologi 2 nm
+
+*2026-12-17 17:42｜Maidin Hindrawan*
+
+Perusahaan semikonduktor Taiwan, TSMC akan memperluas investasinya di Amerika Serikat. Selain fasilitas pabrik di negara bagian Arizona, kini TSMC dipastikan akan membangun kompleks manufaktur semikonduktor baru di Texas, yang akan mengadopsi teknologi proses 2 nanometer atau bahkan teknologi yang lebih canggih lainnya.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305216%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Baru awal bulan ini TSMC menggelar upacara peletakan batu pertama pembangunan pabrik wafer tahap kelima di Arizona. Kini, Gubernur Texas, Greg Abbott pada tanggal 15 waktu setempat mengumumkan bahwa TSMC telah menetapkan Brazos County, Texas, sebagai lokasi pembangunan kompleks manufaktur semikonduktor baru. Kompleks ini diperkirakan dibangun di lahan seluas lebih dari 3.200 acre. Untuk tahap awal, direncanakan mencakup sedikitnya satu pabrik wafer semikonduktor yang akan mengadopsi teknologi proses 2 nanometer atau lebih canggih, dan dijadwalkan mulai beroperasi pada 2031. Sementara menghadapi kekhawatiran perihal kemungkinan relokasi industri semikonduktor Taiwan ke luar negeri, Kementerian Perekonomian menegaskan bahwa produksi cip dengan teknologi 1,6 nanometer maupun 1,4 nanometer akan tetap dipertahankan di Taiwan setidaknya hingga sebelum 2030.
+
+
+---
+### Gambar "selamat pagi" yang dikirim lansia jadi penyelamat di saat genting
+
+*2026-12-17 17:42｜Diana Lee*
+
+Seorang lansia 74 tahun yang tinggal sendirian di Taichung setiap hari rutin mengirimkan gambar ucapan selamat pagi melalui LINE untuk memberitahu keluarga dan kerabat bahwa dirinya dalam keadaan baik. Namun beberapa hari lalu, pihak keluarga menemukan ia tidak mengirimkan pesan selama dua hari berturut-turut, pesan yang diterima juga tidak dibaca maupun dibalas, dan ia sudah beberapa hari tidak menghadiri aktivitas olahraga komunitas. Khawatir, polisi segera dihubungi untuk membuka pintu, hanya untuk menemukan sang lansia tergeletak di lantai dan diduga mengalami stroke. Untungnya, kondisinya telah membaik setelah dilarikan ke rumah sakit.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305215%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Polisi bersama pengurus gedung dan anggota keluarga masuk ke rumah Bapak Wang berusia 74 tahun yang hidup sendirian. Ia ditemukan tergeletak di lantai dan diduga terkena stroke, namun masih bernapas dengan lemah.
+
+Bapak Wang sudah bertahun-tahun hidup sendirian dan setiap hari rutin mengirim gambar "selamat pagi" kepada kerabat. Namun selama dua hari berturut-turut dia tidak mengirim gambar dan tidak bisa dihubungi oleh keponakan. Lembaga kesejahteraan sosial juga menemukan bahwa ia sudah beberapa hari tidak ikut olahraga, sehingga segera melapor ke perusahaan pengelola properti dan polisi.
+
+==Hsieh Wei-kang//Wakil Kepala Polsek Lifen, Cabang Wuri, Kota Taichung== Saat berkomunikasi dengan kerabat, kita yang lebih muda mengirim (gambar) (Lalu) mendapati pesan tidak dibaca, hati pasti cemas Dalam kasus ini (ditemukan anomali) Dia (pihak keluarga) melapor kepada kami Barulah bisa dalam waktu sesingkat ini Memberitahu perusahaan pengelola properti dan pihak kepolisian
+
+Biro Urusan Sosial Kota Taichung menyatakan, Bapak Wang adalah lansia yang tinggal sendirian dan terdaftar dalam program pemantauan. Pemkot menyediakan mekanisme layanan bagi setiap kasus yang terdaftar, sehingga meskipun lansia tidak sempat menekan tombol darurat, sistem akan otomatis melapor dan mengaktifkan penyelamatan jika tidak mendeteksi aktivitas dalam jangka waktu tertentu.
+
+==Zhou Hong-jun//Supervisor Pekerja Sosial, Bagian Kesejahteraan Lansia, Biro Urusan Sosial, Kota Taichung== (Saat mendeteksi anomali,) staf di pusat perawatan Akan secara proaktif menghubungi lansia untuk memastikan keselamatan mereka Jika tidak bisa dihubungi, kontak darurat akan diberitahu jika diperlukan Atau meminta polisi dan petugas damkar langsung mendatangi lokasi
+
+Mulai tahun ini, unit kesejahteraan sosial bekerja sama dengan pemerintah pusat dalam memperluas program pemantauan lansia yang tinggal sendirian. Selain melakukan pendataan komprehensif dan kunjungan lewat telepon, juga memanfaatkan layanan antar makanan setiap hari untuk memastikan kondisi lansia secara langsung. Warga di sekitar dan anggota keluarga juga diminta untuk memerhatikan kondisi lansia agar jaringan perlindungan sosial semakin optimal.
+
+
+---
+### Telur ayam bebas sangkar ditemukan mengandung residu obat melebihi batas
+
+*2026-12-17 17:41｜Maidin Hindrawan*
+
+Telur ayam yang diproduksi dengan sistem bebas sangkar dikenal sebagai produk peternakan ramah hewan, namun saat melakukan pemeriksaan acak baru-baru ini, Departemen Kesehatan Kota Taipei menemukan satu item telur yang dijual di jaringan supermarket mengandung residu obat hewan, yaitu lincomycin, melebihi batas standar. Produk tersebut telah diperintahkan untuk ditarik dari peredaran.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305214%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Sejumlah jaringan supermarket dan toko ritel besar secara bertahap beralih menjual telur ayam bebas sangkar sebagai bentuk kepedulian terhadap kesejahteraan hewan. Namun hasil pemeriksaan sampel tanggal 16 dari Departemen Kesehatan Kota Taipei menunjukkan, satu item telur bebas sangkar yang diproduksi di Guantian, Tainan, mengandung lincomycin sebesar 0,08 ppm, melampaui batas standar 0,05 ppm. Menurut Kementerian Pertanian, lincomycin adalah antibiotik yang umumnya digunakan untuk mengobati infeksi saluran pernapasan dan infeksi bakteri pada unggas, namun tidak boleh digunakan selama masa produksi telur. Pihak produsen menyatakan telah menghentikan peredaran dan menurunkan produk dari rak penjualan usai menerima hasil pemeriksaan, dan akan menyediakan layanan pengembalian atau penukaran bagi konsumen.
+
+
+---
+### Taksi tanpa pengemudi pertama Korea Selatan memulai uji coba operasional
+
+*2026-12-17 17:41｜Diana Lee*
+
+Taksi tanpa pengemudi pertama di Korea Selatan resmi memulai uji coba operasional di Seoul pada tanggal 15. Untuk tahap awal, petugas keselamatan masih akan ikut berada di dalam kendaraan. Pemerintah Kota Seoul berencana menambah taksi swakemudi menjadi 3 unit pada kuartal pertama tahun depan, dan memperluaskan jangkauannya ke pusat kota, termasuk Distrik Gangnam, pada 2028.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305213%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Kursi pengemudi kosong, sementara petugas keselamatan duduk di kursi penumpang depan untuk mengantisipasi situasi darurat. Pada tanggal 15, taksi nirawak pertama Korea Selatan memulai uji coba operasional di Seoul. Dalam kondisi tertentu, taksi ini dapat melaju sendiri tanpa campur tangan manusia. Program ini dipromosikan oleh Pemerintah Kota Seoul menggunakan sistem swakemudi yang dikembangkan oleh perusahaan lokal dan diuji di jalan raya dengan mobil Hyundai.
+
+Saat melaju, pusat kendali jarak jauh memantau kondisi taksi swakemudi secara langsung. Selama masa uji coba, warga dapat memesan lewat ponsel dan menikmati layanan gratis di kawasan Digital Media City, Sangam, Seoul, pada hari kerja pukul 10.00 hingga 17.00. Pemkot berencana menambah taksi swakemudi menjadi 3 unit pada kuartal pertama tahun depan, dan memperluaskannya ke Distrik Gangnam dan pusat kota pada 2028. Namun, kehadiran taksi nirawak juga membuat sebagian sopir taksi khawatir mata pencaharian mereka akan terdampak.
+
+==Shin Hyung-ho (transliterasi)//Sopir taksi Korea Selatan== Sekarang, meskipun bekerja seharian penuh Kami tidak menghasilkan banyak uang Setelah mobil nirawak beroperasi di jalan Pendapatan sopir taksi mungkin akan berkurang Semua aspek akan semakin sulit
+
+Perusahaan swakemudi anak usaha produsen otomotif Korea Selatan telah meluncurkan layanan komersial taksi nirawak di Las Vegas pada bulan ini. Pemkot Seoul berharap dapat mengumpulkan data uji jalan 100 juta kilometer sebelum tahun 2030 guna meningkatkan daya saing industri Korea Selatan.
+
+
+---
 ### 國民年金、老農津貼調增估318萬人受惠 發放日期追溯至今年7月
 
 *2026-12-17 15:16｜更新：2026-12-17 15:16｜洪詩宸*
@@ -98,7 +422,7 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 
 *2026-12-17 12:34｜更新：2026-12-17 16:40｜郭俊麟*
 
-台股今（17）日再延續漲勢，終場收3萬8267點，大漲1400點。因近期台股劇烈波動，國安基金第十度進場護盤，但可運用資金上限僅5000億，相較國安基金在2000年成立時，台股市值已從9兆，到現在市值破百兆，20多年來未調整規模。今（17）日在立院財委會，針對國安基金設置和管理條例修法舉行公聽會，針對規模調高至少到1兆，已有初步共職，在資金來源、進退場機制方面，則各有看法。
+台股今（17）日再延續漲勢，終場收3萬8267點、大漲1400點。因近期台股劇烈波動，國安基金第十度進場護盤，但可運用資金上限僅5000億，相較國安基金在2000年成立時，台股市值已從9兆，到現在市值破百兆，20多年來未調整規模。今（17）日在立院財委會，針對國安基金設置和管理條例修法舉行公聽會，針對規模調高至少到1兆，已有初步共職，在資金來源、進退場機制方面，則各有不同看法。
 
 週四台股加權指數延續漲勢，收盤3萬8267點、漲1400點。不過，近期台股加權指數上下震盪千點起跳，各界關注進場穩市的國安基金，從2000年成立以來，台股市值從當年的9兆，飆升到現在超過100兆元，20多年都沒調整規模，額度該如何調整。
 
@@ -208,8 +532,6 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 
 *2026-12-17 12:34｜更新：2026-12-17 13:58｜張國樑*
 
-央行宣布明起升息半碼 終結自2024年以來「連10凍」
-
 花蓮縣長選舉驗票仍落敗 張峻提選舉、當選無效之訴
 
 花蓮縣長選舉日前重新計票，國民黨籍游淑貞得票數微幅下修，但還是以238票之差擊敗無黨籍的對手張峻，因此張峻今（17）日一早前往花蓮地院，正式提出選舉無效及當選無效之訴，再到地檢署提出妨害投票、違反《選罷法》等刑事告訴。
@@ -271,8 +593,6 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 ### 《兒少權法》修法卡關半年 民團籲衛福部盡速送審草案
 
 *2026-12-17 13:49｜更新：2026-12-17 13:57｜張國樑*
-
-央行宣布明起升息半碼 終結自2024年以來「連10凍」
 
 《兒少權法》修法卡關半年 民團籲衛福部盡速送審草案
 
@@ -432,21 +752,21 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 
 位於台南市歸仁區的沙崙農場，是南科四期-沙崙生態科學園區的預定地 ，這裡也是一級保育類野生動物草鴞的重要棲地。今天(16日)上午有民間團體和民代舉辦記者會，質疑南科四期目前區外補償的規劃，未能充分反映草鴞對草生地的需求，要求南科重新檢視補償方案。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305203/conversions/TcpDqrwmoojrwFllZpsfF2HCPjxdVz0ihSsEhKyr-cover_lg.webp?w=1200&ssl=1&quality=75" alt="2026年12月16日環團與民代在立法院召開「南科四期生態補償花大錢、草鴞生態補償玩假的？」記者會。"></div><p align="center"><em>2026年12月16日環團與民代在立法院召開「南科四期生態補償花大錢、草鴞生態補償玩假的？」記者會。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305203%2Fconversions%2FTcpDqrwmoojrwFllZpsfF2HCPjxdVz0ihSsEhKyr-cover_lg.webp&q=75" alt="2026年12月16日環團與民代在立法院召開「南科四期生態補償花大錢、草鴞生態補償玩假的？」記者會。"></div><p align="center"><em>2026年12月16日環團與民代在立法院召開「南科四期生態補償花大錢、草鴞生態補償玩假的？」記者會。</em></p>
 
 想收到最新推播，加入我們的島line社群
 
 台南社大環境小組召集人黃煥彰指出，目前草鴞保育平台使用的近零淨損（NNL）評估，原有農地263公頃、林地222公頃，開發之後損失約200公頃農地、150公頃人工林。南科局最新版本，補償的農地約97公頃、人工林約141公頃，人工林是農地的1.454倍，農地補償不足。黃煥彰提出NNL換算方式不合理，他以西瓜田為例，原有118公頃，換算後補償不到30公頃，認為這隱含「人工林更值得保留，草地或農地可以犧牲的價值判斷」，他認為應照比率來做公平分配。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305204/conversions/01MA1JRB24CENHZ5WKDF4EYKTZ-webp.webp?w=1200&ssl=1&quality=75" alt="黃煥彰提出NNL換算的不合理，認為農地補償面積太少。"></div><p align="center"><em>黃煥彰提出NNL換算的不合理，認為農地補償面積太少。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305204%2Fconversions%2F01MA1JRB24CENHZ5WKDF4EYKTZ-webp.webp&q=75" alt="黃煥彰提出NNL換算的不合理，認為農地補償面積太少。"></div><p align="center"><em>黃煥彰提出NNL換算的不合理，認為農地補償面積太少。</em></p>
 
 其中南科局提出的區外補償，三座台糖農場中，又以深坑子農場與南科四期開發範圍相鄰，具備串聯成整體生態廊道的條件，但深坑子農場90%以上都是人工林，要有多少比例改為適合草鴞利用的草生地成為討論焦點。黃煥彰從現有規劃來看，認為草生地比例過低，建議應避開草鴞生態熱區開發且保留生態廊道，維持大面積草生地，提供草鴞利用。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305201/conversions/01MA1JP0V0VJ84VBQXXWM4NZWQ-webp.webp?w=1200&ssl=1&quality=75" alt="南科局局長鄭秀絨發言"></div><p align="center"><em>南科局局長鄭秀絨發言</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305201%2Fconversions%2F01MA1JP0V0VJ84VBQXXWM4NZWQ-webp.webp&q=75" alt="南科局局長鄭秀絨發言"></div><p align="center"><em>南科局局長鄭秀絨發言</em></p>
 
 ​南科管理局表示，現在深坑子農場可立即轉作草生地的面積約有21%，後續仍將進行林相及生態調查，評估是否進一步調整草生地面積，不會以目前數字作為最終規劃。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305202/conversions/01MA1JP1RWP094ZRPMM187FKKH-webp.webp?w=1200&ssl=1&quality=75" alt="南科局表示依照環團建議，將迴避產(ㄧ)-2區塊。"></div><p align="center"><em>南科局表示依照環團建議，將迴避產(ㄧ)-2區塊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305202%2Fconversions%2F01MA1JP1RWP094ZRPMM187FKKH-webp.webp&q=75" alt="南科局表示依照環團建議，將迴避產(ㄧ)-2區塊。"></div><p align="center"><em>南科局表示依照環團建議，將迴避產(ㄧ)-2區塊。</em></p>
 
 ​另外， 南科四期開發基地內已出現兩處草鴞繁殖紀錄，其中一處位在產1-2 區塊，民間團體要求南科局迴避，南科管理局局長鄭秀絨在記者會上回應，將會迴避產1-2這塊地。
 
@@ -454,13 +774,13 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 
 不過，蘋果鳥里山環境信託基金會籌備處曾瀧永提出，梅雨和颱風季節會讓滯洪池蓄水淹沒，不利草鴞利用；加上滯洪池鄰近道路，草鴞還可能面臨路殺風險，若只營造棲地、未同步處理周邊道路威脅，反而可能形成生態陷阱。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305205/conversions/01MA1JRBP68NK5J2S8FKV8KNSQ-webp.webp?w=1200&ssl=1&quality=75" alt="蘋果鳥里山環境信託基金會籌備處曾瀧永提出，若只營造棲地、未同步處理周邊道路威脅，反而可能形成生態陷阱。"></div><p align="center"><em>蘋果鳥里山環境信託基金會籌備處曾瀧永提出，若只營造棲地、未同步處理周邊道路威脅，反而可能形成生態陷阱。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305205%2Fconversions%2F01MA1JRBP68NK5J2S8FKV8KNSQ-webp.webp&q=75" alt="蘋果鳥里山環境信託基金會籌備處曾瀧永提出，若只營造棲地、未同步處理周邊道路威脅，反而可能形成生態陷阱。"></div><p align="center"><em>蘋果鳥里山環境信託基金會籌備處曾瀧永提出，若只營造棲地、未同步處理周邊道路威脅，反而可能形成生態陷阱。</em></p>
 
 ​對此，南科管理局表示NNL在國內尚未採用過，如何換算仍有討論空間，目前生態補償規劃尚未定案，將持續參考專家意見。隨著南科四期環評程序即將推進，草鴞棲地如何維持，以及生態補償能否真正落實，仍有待進一步釐清。
 
-<div align="center"><img src="https://i3.wp.com/ourisland.pts.org.tw/sites/default/files/field/image/1379-1-1s.jpg?w=1200&ssl=1&quality=75" alt="沙崙的變局~從農場到生態科學園區"></div><p align="center"><em>沙崙的變局~從農場到生態科學園區</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fourisland.pts.org.tw%2Fsites%2Fdefault%2Ffiles%2Ffield%2Fimage%2F1379-1-1s.jpg&q=75" alt="沙崙的變局~從農場到生態科學園區"></div><p align="center"><em>沙崙的變局~從農場到生態科學園區</em></p>
 
-<div align="center"><img src="https://i3.wp.com/ourisland.pts.org.tw/sites/default/files/ourisland-favicon-2020-w100.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fourisland.pts.org.tw%2Fsites%2Fdefault%2Ffiles%2Fourisland-favicon-2020-w100.png&q=75"></div>
 
 
 ---
@@ -522,11 +842,9 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 
 *2026-12-17 08:41｜彭耀祖*
 
-央行宣布明起升息半碼 終結自2024年以來「連10凍」
-
 中信金斥310億元併購安泰銀 「同股不同價」交易模式創首例
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305160/conversions/w8uzy1bfofnBVqMiSsMruS23wCPvjKF4ts0dx07T-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305160%2Fconversions%2Fw8uzy1bfofnBVqMiSsMruS23wCPvjKF4ts0dx07T-cover_lg.webp&q=75"></div>
 
 金融圈再傳出重大併購案，中信金宣布，以310億元取得安泰銀行100%股權，寫下國內金融業首例「同股不同價」的交易模式。兩家銀行合併後，總資產規模將突破8.1兆，躍升國銀第一，全台分行數更將擴增到210家，位居第2。
 
@@ -590,7 +908,7 @@ Inland Empire Cargo Theft Task Force Recovers More Than $200 Million in Stolen C
 
 日本東京的多摩動物園昨（15）日有一頭年輕灰狼脫逃，園區因此緊急關閉，幸好牠在1個小時之後就被找回來，沒有鬧出大事。而特別的是，這頭小狼的媽媽去（2025）年也曾經離家出走，母女倆都很擅長脫逃術。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305146/conversions/h14L5b7hh5Hwk8zzpkSgj42qB1KlOKiv8n74LbWR-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305146%2Fconversions%2Fh14L5b7hh5Hwk8zzpkSgj42qB1KlOKiv8n74LbWR-cover_lg.webp&q=75"></div>
 
 日本東京多摩動物園昨日傳出猛獸逃脫事件。上午約11時30分，灰狼圍欄中傳出巨響，隨後園方發現一頭8個月大的母狼鮑姆脫逃。園方緊急關閉園區，以免發生危險。
 
@@ -736,7 +1054,7 @@ G20峰會落幕前發表的「多羅宣言」，也將人工智慧列為重要�
 
 國民黨面對九合一選舉挫敗，黨主席鄭麗文持續走訪地方，舉辦選後檢討，而今（16）日中常會上，也宣布金門縣立委補選，拍板徵召前金門縣長楊鎮浯出戰。對於國民黨團呼籲能盡早推出2028人選，鄭麗文傍晚會面台中市長盧秀燕，雙方除了討論台中立委補選，也可能包含黨內整合、2028總統提名，引發關注。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305134/conversions/MaGqEF0qj1vlvh00V7mVNKCmIbhmMxAbDRveMAYE-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305134%2Fconversions%2FMaGqEF0qj1vlvh00V7mVNKCmIbhmMxAbDRveMAYE-cover_lg.webp&q=75"></div>
 
 國民黨主席鄭麗文表示，「我們今天就在中常會來完成徵召楊鎮浯的這個程序，跟我們的常會報告。」
 
@@ -842,7 +1160,7 @@ G20峰會落幕前發表的「多羅宣言」，也將人工智慧列為重要�
 
 日本再次傳出高齡「老老照護」的人倫悲歌，東京一名80歲男子，照顧已經完全失能的100歲母親長達8年，去（2025）年11月，因為母親病情突然惡化，加上自己已經罹患癌症、慢性腎臟病，妹妹也因為癌症末期無法分擔，最後男子在身心崩潰、對未來絕望下，悶死母親並報警自首。這起案件經過多次開庭後，東京地院最終判處他3年有期徒刑、緩刑4年。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305123/conversions/YwczPZgzPgM7ck95mmrTPLtYCnuKJbyGV0KWQjsZ-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305123%2Fconversions%2FYwczPZgzPgM7ck95mmrTPLtYCnuKJbyGV0KWQjsZ-cover_lg.webp&q=75"></div>
 
 從法庭速寫上，能看到80歲的男子坐著輪椅出庭，進行庭審。日本再次傳出「老老照護」的悲劇，東京有80歲男子渡部真人，在罹患慢性病同時，還得照顧已經完全失能的100歲母親，長達8年，最後在身心俱疲與對未來的絕望下，悶死母親、報警自首。
 
@@ -1032,7 +1350,7 @@ PETA亞洲善待動物組織倡議專員林婷憶指出，「有高淘汰的賽�
 
 台灣網路資訊中心公布2026年《台灣網路報告》，調查結果顯示，台灣民眾整體上網率已達93.2%，是史上首度突破9成；生成式AI使用率則達52.45%，創下首度超過半數紀錄。進一步檢視AI融入日常生活情況，有近9成民眾曾看過AI生成影片，但與此同時，民眾對自身查證新聞能力信心比例，則從去 （2025）年的57.11％下降至53.48％。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305116/conversions/04cLpBISTFpiUYQDmMPVcwjshYbMI7prTCN6yl9E-cover_lg.webp?w=1200&ssl=1&quality=75" alt="2026年《台灣網路報告》出爐，全台已有過半數民眾曾使用生成式AI。（圖／美聯社）"></div><p align="center"><em>2026年《台灣網路報告》出爐，全台已有過半數民眾曾使用生成式AI。（圖／美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305116%2Fconversions%2F04cLpBISTFpiUYQDmMPVcwjshYbMI7prTCN6yl9E-cover_lg.webp&q=75" alt="2026年《台灣網路報告》出爐，全台已有過半數民眾曾使用生成式AI。（圖／美聯社）"></div><p align="center"><em>2026年《台灣網路報告》出爐，全台已有過半數民眾曾使用生成式AI。（圖／美聯社）</em></p>
 
 台灣網路資訊中心15日公布2026年 《台灣網路報告》 ，調查結果顯示，國人整體上網率已達93.2％，是史上首度突破9成；生成式AI使用率則達52.45%，比2025年增加9.26個百分點，創下首度超過半數紀錄。
 
@@ -1068,7 +1386,7 @@ PETA亞洲善待動物組織倡議專員林婷憶指出，「有高淘汰的賽�
 
 容君當時曾經試過在網路上預約門診，一般的皮膚科、內科、外科、牙科，只要填資料基本上都可以完成掛號的手續，「但當我要掛的是精神科的時候，系統就會跳出一個框框，說明未成年需有監護人陪同才能預約。」
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305097/conversions/01M9Z31VHQ97MS6HM5VRMNA42N-webp.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305097%2Fconversions%2F01M9Z31VHQ97MS6HM5VRMNA42N-webp.webp&q=75"></div>
 
 無論是醫院的精神科、或身心科診所，常常會擋下沒有監護人陪同的未成年病患。容君也有朋友發生類似情況，後來由媽媽陪同，雖然獲得醫生問診，但當下仍有壓力，「有一些事情就是不想讓媽媽知道，因為壓力可能是來自於媽媽。」
 
@@ -1082,7 +1400,7 @@ PETA亞洲善待動物組織倡議專員林婷憶指出，「有高淘汰的賽�
 
 而《精神衛生法》雖然有規定，讓滿14歲的青少年可以自行同意治療，卻只限於電痙攣這類特殊療法，一般門診並不適用，陽明交通大學公共衛生研究所副教授雷文玫表示，美國部分州相反的是規定電痙攣需要父母同意，「我國的精神衛生法反而是在一般治療上，沒有允許兒童青少年可以自己求助。」
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305098/conversions/01M9Z31W3PTJAWY1WC4BV185JQ-webp.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305098%2Fconversions%2F01M9Z31W3PTJAWY1WC4BV185JQ-webp.webp&q=75"></div>
 
 因為這些規定，容君一直到成年後才得到醫療協助，後來因為自傷被送急診，藏了許久的祕密才隨著醫療通報，被父母知道他有看身心科，「我光是應付我自己狀況都來不及，我根本沒有其他的餘力去處理我家人對我的各種質疑、想法。」
 
@@ -1094,13 +1412,13 @@ PETA亞洲善待動物組織倡議專員林婷憶指出，「有高淘汰的賽�
 
 要打開這扇門，修法是關鍵之一。在國外已有制度讓具備成熟度的青少年自己做醫療決定。美國部分州的法院採用「成熟未成年人原則」，只要青少年足以理解治療的性質與後果，就能自己同意就醫。明尼蘇達、紐澤西州直接立法，16歲就能自己接受門診心理治療；加州更放寬到12歲，只要專業人員認為孩子夠成熟，就能自行接受門診心理諮商。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305099/conversions/01M9Z31WCBKJY87VBY7Z5XM676-webp.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305099%2Fconversions%2F01M9Z31WCBKJY87VBY7Z5XM676-webp.webp&q=75"></div>
 
 雷文玫認為，原則上醫生還是要讓父母親參與，但如果醫生判斷這個青少年夠成熟，經過勸說還是不願意讓父母知道，而且通知反而不利於兒童的利益，就賦予醫師裁量權，可以在沒有告知父母的情況下提供治療。
 
 另一個關鍵是醫療資源，全台18歲以下人口約320萬人，但專精兒少精神醫療的醫師卻不到400人。李俊宏坦言，目前各縣市兒青專科醫師的分布一定是不均勻的，「在欠缺的地方，現在還是由一般精神科醫師，負擔起這個重責大任。」
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305100/conversions/01M9Z31WJZGXZJ0GGH4HWTJXRT-webp.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305100%2Fconversions%2F01M9Z31WJZGXZJ0GGH4HWTJXRT-webp.webp&q=75"></div>
 
 在診間之外，還有其他支持系統能接住受精神疾病所苦的年輕人嗎？2012年開辦的真福之家，引進源自美國的「會所模式」，成員不叫病人，而是「會員」，和工作人員平起平坐，一起討論、決定會所大小事。每天的工作日裡，有人負責午餐料理，有人撰寫刊物、接聽電話，也有人擔任導覽；準備好了，還能透過「過渡性就業」，一步步回到校園或職場。
 
@@ -1132,7 +1450,7 @@ Thâm hụt thương mại của Mỹ đối với Việt Nam tiếp tục xu h�
 
 Gần đây, một đơn vị nước ngoài đăng tải thông tin cho biết sẽ chi trả 500 USD mỗi năm cùng dịch vụ định vị miễn phí để thu hút người dân Đài Loan lắp đặt các trạm định vị thuộc hệ thống vệ tinh GNSS. Tuy nhiên, hệ thống này bị nghi ngờ có liên quan đến tổ hợp công nghiệp quốc phòng Trung Quốc, làm dấy lên lo ngại dữ liệu thu thập được có thể được sử dụng để nâng cao độ chính xác trong các cuộc tấn công bằng tên lửa và máy bay không người lái của Trung Quốc.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305114/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305114%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Gần đây, đơn vị cung cấp dịch vụ định vị chính xác cao ở nước ngoài GEODNET đã tung quảng cáo về một thiết bị định vị toàn cầu GNSS có hình dáng giống chiếc đĩa. Theo đó, người dùng chỉ cần lắp thiết bị này lên mái nhà, là có thể nâng cao độ chính xác của tín hiệu định vị GPS quanh khu vực.
 
@@ -1154,7 +1472,7 @@ Trước nguy cơ can thiệp bầu cử có chủ đích từ Trung Quốc, C�
 
 Diễn đàn Đài Bắc – Thượng Hải đã được khai mạc vào hôm nay, với đoàn đại biểu khoảng 100 người do Phó Thị trưởng Thượng Hải Lư Sơn dẫn đầu sang thăm Đài Loan. Tuy nhiên, cùng thời điểm, hoạt động quân sự gây sức ép của Trung Quốc quanh Đài Loan vẫn tiếp diễn. Thị trưởng Đài Bắc Tưởng Vạn An nhấn mạnh, đối đầu giữa hai bờ eo biển càng giảm thì cơ hội thúc đẩy đối thoại hòa bình và cùng phát triển thông qua Diễn đàn sẽ càng được mở rộng.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305113/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305113%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Diễn đàn Thành phố Đài Bắc - Thượng Hải chính thức diễn ra vào ngày 16; nghệ sĩ Đào Tinh Oánh đảm nhận vai trò người dẫn chương trình, phá vỡ thông lệ trước đây khi người dẫn thường là các quan chức, học giả hoặc đại diện giới doanh nghiệp.
 
@@ -1168,7 +1486,7 @@ Chính quyền Thành phố Đài Bắc và Thượng Hải đã ký kết hai b
 
 Mưa sao băng Song Tử năm nay hoạt động từ ngày 4 đến ngày 20 tháng 12, với mật độ cực đại có thể lên đến 150 vệt mỗi giờ. Các khu vực Trung Nam bộ được đánh giá là những địa điểm quan sát lý tưởng nhất; tuy nhiên, tại Nam Đầu, một sinh viên đại học đã bị trượt xuống sườn dốc vào rạng sáng hôm qua khi đi ngắm mưa sao băng, rất may nạn nhân vẫn tỉnh táo và bình an sau khi được đưa đến bệnh viện.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305112/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305112%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Hòa nhịp cùng trào lưu săn mưa sao băng đợt này, nhiều gia đình đã tìm đến Công viên She-ding tại Kenting, và sử dụng chế độ tiểu hành tinh trên máy quay ghi lại trọn vẹn khoảnh khắc mưa sao băng Geminids (Song Tử) vào rạng sáng 13/12. Đến tối 14, tại khu vực bãi đỗ xe hồ Mei-nong cũng ghi nhận người dân quan sát được 3 vệt sao băng chỉ trong vòng 30 phút, ngoài ra nhiều người cũng tập trung về Qi-jin để chiêm ngưỡng hiện tượng thiên văn này.
 
@@ -1190,7 +1508,7 @@ Dù mưa sao băng dễ dàng quan sát bằng mắt thường, nhưng việc ch
 
 Hiện nay, tại Đài Loan, việc tiếp cận thuốc tránh thai bắt buộc phải thông qua thăm khám và kê đơn của bác sĩ. Bộ Y tế và Phúc lợi Đài Loan cho biết trong thời gian tới sẽ tham khảo mô hình đang được triển khai tại Nhật Bản, cho phép đồng thời việc mua thuốc theo đơn của bác sĩ và sử dụng thuốc theo hướng dẫn của dược sĩ. Dự kiến quy định pháp lý sẽ hoàn tất vào quý I năm sau, sau đó sẽ thí điểm tại một số nhà thuốc.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305111/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305111%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Trong trường hợp quan hệ tình dục không sử dụng biện pháp bảo vệ và không có ý định mang thai, chị em phụ nữ cần nhanh chóng đến cơ sở y tế để được kê đơn và sử dụng thuốc trong khoảng thời gian có hiệu quả nhằm giảm nguy cơ mang thai. Trong thời gian tới, Đài Loan dự kiến sẽ áp dụng theo mô hình của Nhật Bản để điều chỉnh quản lý thuốc tránh thai khẩn cấp theo hướng song song hai kênh: bên cạnh hình thức kê đơn của bác sĩ như hiện nay, sẽ bổ sung thí điểm cho phép dược sĩ đánh giá và hướng dẫn sử dụng thuốc. Bộ Y tế và Phúc lợi cho biết, sớm nhất trong quý I năm sau sẽ hoàn tất thủ tục pháp lý và chọn một số nhà thuốc để thí điểm. Chính sách này được kỳ vọng có thể giúp phụ nữ tiếp cận thuốc tránh thai khẩn cấp kịp thời, an toàn, chuyên nghiệp, thuận tiện và đảm bảo quyền riêng tư.
 
@@ -1222,7 +1540,7 @@ GEODNET ผู้ให้บริการระบุตำแหน่งค
 
 การประชุมไทเป-เซี่ยงไฮ้ฟอรัมเปิดฉากแล้ววันนี้ โดยมีรองผู้ว่าการนครเซี่ยงไฮ้ นำคณะผู้แทนราว 100 คนเดินทางเข้าร่วม ซึ่งระหว่างการแลกเปลี่ยนของทั้งสองฝ่าย บริเวณช่องแคบไตหวันก็ยังพบการก่อกวนจากกองทัพจีนต่อเนื่อง นายเจี่ยงว่านอัน ผู้ว่าการกรุงไทเป จึงเรียกร้องให้ลดการก่อกวน และเจรจาอย่างสันติเพื่อประโยชน์ร่วมกัน
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305109/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305109%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 เปิดฉากแล้ววันนี้ (16 ธ.ค.) สำหรับการประชุมไทเป-เซี่ยงไฮ้ฟอรัม โดยมีศิลปินหญิงเถาจิงอิ๋ง (陶晶瑩) รับหน้าที่พิธีกร ซึ่งเป็นการออกนอกกรอบเนียมปฏิบัติเดิม ที่มักจะให้เจ้าหน้าที่รัฐ นักวิชาการ หรือบุคคลในแวดวงธุรกิจเป็นผู้ดำเนินรายการ
 
@@ -1236,7 +1554,7 @@ GEODNET ผู้ให้บริการระบุตำแหน่งค
 
 ปีนี้ช่วงเวลาที่เห็นฝนดาวตกเจมินิดส์ชัดเจนคือระหว่างวันที่ 4-20 ธันวาคม และอาจมีอัตราการตกสูงสุดถึง 150 ดวงต่อชั่วโมง ซึ่งพื้นที่ภาคกลางและภาคใต้ของไต้หวันถือเป็นจุดชมดาวที่ดีที่สุด โดยเมื่อช่วงเช้ามืดวานนี้ที่เมืองหนานโถวเกิดอุบัติเหตุนักศึกษารายหนึ่งพลัดตกไหล่เขาลึก 6 เมตรขณะออกไปดูฝนดาวตก โชคดีตอนนี้ปลอดภัยแล้ว
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305108/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305108%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 ประชาชนจำนวนมากเดินทางไปชมปรากฏการณ์ฝนดาวตกเจมินิดส์ที่สวนสาธารณะเซ่อติ่ง เขตอุทยานแห่งชาติเขิ่นติง เมืองผิงตง ตั้งแต่เช้ามืดวันที่ 13 ธันวาคม ส่วนช่วงค่ำวันถัดมา ก็มีคนไปรอชมฝนดาวตกที่ลานจอดรถทะเลสาบเหม่ยหนง นครเกาสง ขณะที่บางส่วนเดินทางไปชมฝนดาวตกที่เขตฉีจิน นครเกาสง
 
@@ -1258,7 +1576,7 @@ GEODNET ผู้ให้บริการระบุตำแหน่งค
 
 ปัจจุบันการจำหน่ายยาคุมฉุกเฉินในไต้หวันต้องผ่านการตรวจวินิจฉัยจากแพทย์ก่อนจึงจะสามารถซื้อได้ ซึ่งล่าสุดกระทรวงสาธารณสุขฯ ไต้หวันเปิดเผยว่า ในอนาคตจะนำรูปแบบของประเทศญี่ปุ่นมาใช้เพื่อให้สามารถซื้อได้ทั้งแบบมีใบสั่งแพทย์และแบบให้เภสัชกรจ่ายยาโดยตรง คาดจะแก้ไขกฎระเบียบแล้วเสร็จในไตรมาสแรกของปีหน้า และจะคัดเลือกร้านขายยาบางแห่งเพื่อทดลองใช้ระบบดังกล่าว
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305107/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305107%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 หากผู้หญิงมีเพศสัมพันธ์โดยไม่ได้ป้องกันและยังไม่พร้อมตั้งครรภ์ ควรรีบไปพบแพทย์เพื่อขอใบสั่งยาและรับประทานยาคุมฉุกเฉินภายในระยะเวลาที่กำหนด เพื่อลดโอกาสการตั้งครรภ์ แต่ในอนาคตนโยบายเกี่ยวกับยาคุมฉุกเฉินเตรียมอ้างอิงของประเทศญี่ปุ่น โดยใช้สองช่องทางจำหน่ายการควบคู่กันคือ นอกจากแบบเดิมที่ต้องมีใบสั่งแพทย์แล้ว ก็จะเพิ่มช่องทางนำร่องให้เภสัชกรเป็นผู้ให้คำแนะนำและจ่ายยาได้โดยตรง ด้านกระทรวงสาธารณสุขและสวัสดิการไต้หวันย้ำว่า อย่างเร็วที่สุดภายในไตรมาสแรกของปีหน้าจะดำเนินการแก้ไขกฎหมายที่เกี่ยวข้องให้แล้วเสร็จ พร้อมคัดเลือกร้านขายยาบางแห่งทดลองนำร่องใช้งาน โดยหวังให้ผู้หญิงสามารถเข้าถึงยาคุมกำเนิดฉุกเฉินได้อย่างทันท่วงที ภายใต้สภาพแวดล้อมที่ปลอดภัย ปกป้องความเป็นส่วนตัว มีมาตรฐาน และสะดวกสบาย
 
@@ -1270,7 +1588,7 @@ GEODNET ผู้ให้บริการระบุตำแหน่งค
 
 ตั้งแต่วันที่ 15 ธ.ค. เป็นต้นมา สหรัฐอเมริกาได้ขยายขอบเขตการควบคุมใบอนุญาตส่งออกเทคโนโลยีเซมิคอนดักเตอร์ทั่วโลก ทั้งนี้ในช่วงไม่กี่ปีที่ผ่านมา อาเซียนกลายเป็นทำเลสำคัญของการตั้งศูนย์ข้อมูล ทำให้บริษัทต่างชาติเข้าถึงพลังการประมวลผล AI ขั้นสูงได้ผ่านการเช่าใช้งานระยะไกล โดยไม่ต้องครอบครองชิป นี่จึงเป็นความท้าทายสำคัญของมาตรการควบคุมการส่งออกครั้งนี้
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305106/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305106%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 เมื่อไม่นานมานี้ บริษัท Megaspeed ของสิงคโปร์ ได้จัดซื้อชิปขั้นสูงของ Nvidia ซึ่งทำให้หลายฝ่ายจับตาว่า ชิปเหล่านี้ถูกถ่ายโอนหรือส่งออกต่อไปยังบุคคลที่สามที่ไม่ได้รับอนุญาตหรือไม่ ขณะที่ทางการสหรัฐฯ เพิ่มความเข้มงวดในการควบคุมการส่งออกชิป AI ขั้นสูงมากขึ้น โดยเพิ่มกฎเกณฑ์ในการขออนุญาตส่งออกชิบไปยังมาเลเซีย สิงคโปร์ ไทย อินโดนีเซีย และบราซิล อย่างไรก็ตาม ความต้องการด้าน AI ที่เพิ่มสูงขึ้น ส่งผลให้ประเทศเอเชียตะวันออกเฉียงใต้ กลายเป็นจุดยุทธศาสตร์สำคัญที่บริษัทเทคโนโลยียักษ์ใหญ่เข้ามาตั้งศูนย์ข้อมูล
 
@@ -1312,7 +1630,7 @@ Guna menangkal Tiongkok melakukan intervensi pemilu secara terkoordinasi, NSB me
 
 Forum Kota Kembar Taipei-Shanghai digelar hari ini. Namun, di sela pertukaran antarkota yang berlangsung di Taipei ini, Tiongkok terus mengusik Taiwan lewat aktivitas jet dan kapal perang. Wali Kota Taipei, Chiang Wan-an menyatakan, semakin minim aktivitas militer lintas selat, semakin besar manfaat bersama dari dialog damai kedua kota.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305104/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305104%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Forum Kota Kembar Taipei-Shanghai yang berlangsung tanggal 16 menghadirkan entertainer Matilda Tao sebagai pewara, berbeda dari ajang sebelumnya yang menunjuk pejabat, akademisi, atau tokoh bisnis sebagai pembawa acara.
 
@@ -1326,7 +1644,7 @@ Kota Taipei dan Shanghai resmi menandatangani MoU kerja sama industri mode dan t
 
 Hujan meteor "Geminids" tahun ini berlangsung dari tanggal 4-20 Desember dan dapat disaksikan secara optimal di wilayah sentral, selatan dan Kaohsiung. Sementara itu, seorang mahasiswa di Nantou jatuh ke jurang sedalam 6 meter demi menyaksikan hujan meteor, untungnya ia tidak mengalami cedera serius.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305103/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305103%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Tanggal 13 dini hari, pemburu meteor mengunjungi Taman Sheding di Kenting untuk menyaksikan dan mengabadikan fenomena hujan meteor “Geminids” dengan perlengkapan kamera khusus. Sementara tanggal 14 malam, ada warga yang melihat tiga meteor dalam waktu setengah jam di area parkir Danau Meinong, fenomena ini bahkan dapat disaksikan di Distrik Cijin.
 
@@ -1348,7 +1666,7 @@ Tanggal 15 dini hari, seorang mahasiswa dari National Chi Nan University (NCNU) 
 
 Saat ini, pil kontrasepsi pascakoitus hanya dapat dibeli dengan resep dokter. Namun ke depannya, MOHW berencana merujuk pada metode jalur ganda yang diterapkan di Jepang, yakni memberlakukan resep dokter dan obat yang dianjurkan apoteker secara berdampingan. Uji coba akan diluncurkan tahun depan di sebagian apotek yang ditunjuk.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305102/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305102%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Bagi wanita yang melakukan hubungan seks tanpa pelindung dan ingin mencegah kehamilan diimbau segera berkonsultasi dengan dokter guna mendapatkan resep dan mengomsumsi pil kontrasepsi pascakoitus sesuai batas waktu. Namun, kebijakan pil kontrasepsi darurat ke depannya akan mengadopsi metode jalur ganda Jepang. Selain resep dokter yang berlaku saat ini, akan diluncurkan jalur uji coba obat anjuran apoteker. MOHW menegaskan, proses legalisasi rampung paling lambat kuartal pertama tahun depan dengan memilih sejumlah apotek untuk uji coba, guna memudahkan wanita memperoleh pil kontrasepsi pascakoitus dengan aman, profesional, dan privasi terjaga.
 
@@ -1360,7 +1678,7 @@ Bagi wanita yang melakukan hubungan seks tanpa pelindung dan ingin mencegah keha
 
 AS memperluas penerapan kontrol izin ekspor cip dan memasukkan lima negara termasuk Indonesia ke dalam daftar negara berisiko tinggi terkait pengalihan cip canggih. Namun belakangan ini, Asia Tenggara telah menjadi lokasi utama pendirian pusat data bagi industri teknologi. Meski tidak memperoleh cip secara langsung, perusahaan asing tetap bisa mengakses daya komputasi AI lewat metode penyewaan jarak jauh.
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305101/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305101%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Pembelian cip Nvidia kelas atas oleh korporasi Megaspeed di Singapura akhir-akhir ini memicu kecurigaan perihal pengalihan komoditas terkait dan ekspor ulang kepada pihak ketiga yang tidak berwenang. AS telah memperketat kontrol ekspor produk cip AI canggih dengan memperluas cakupan kewajiban izin ekspor pada Malaysia, Singapura, Tailan, Indonesia, dan Brasil. Namun, seiring lonjakan permintaan sektor komputasi AI dewasa ini, Asia Tenggara telah menjadi pusat logistik bagi perusahaan teknologi besar untuk mendirikan gudang data mereka.
 
@@ -1382,7 +1700,7 @@ Walau AS memperketat kontrol ekspor cip fisik, bagaimana cara mengidentifikasi p
 
 阿里山林業鐵路今（16）日宣布，全新高階列車「森里號」將於明（2027）年元旦起正式投入營運，全車共97個對號座位、不販售站票，預計每日將增開往返各1班次列車，與現行阿里山號共同提供載客服務。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305089/conversions/GovgQXkNqWkNdgedNttpzqN6jqbO0ysZKe6w4RLu-cover_lg.webp?w=1200&ssl=1&quality=75" alt="阿里山林鐵「森里號」2027年元旦起正式營運。（圖／阿里山林業鐵路及文化資產管理處）"></div><p align="center"><em>阿里山林鐵「森里號」2027年元旦起正式營運。（圖／阿里山林業鐵路及文化資產管理處）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305089%2Fconversions%2FGovgQXkNqWkNdgedNttpzqN6jqbO0ysZKe6w4RLu-cover_lg.webp&q=75" alt="阿里山林鐵「森里號」2027年元旦起正式營運。（圖／阿里山林業鐵路及文化資產管理處）"></div><p align="center"><em>阿里山林鐵「森里號」2027年元旦起正式營運。（圖／阿里山林業鐵路及文化資產管理處）</em></p>
 
 農業部林業及自然保育署阿里山林業鐵路及文化資產管理處今日公布， 全新高階列車「森里號」將從2027年1月1日起正式投入營運 ，預計每日增開嘉義至阿里山區間 往返各1班次 森里號定期列車，與阿里山號共同提供載客服務，讓每日往返定期列車班次由現行4班次增加為6班次。
 
@@ -1390,7 +1708,7 @@ Walau AS memperketat kontrol ekspor cip fisik, bagaimana cara mengidentifikasi p
 
 林鐵及文資處指出，是以鄒族語「樹林」之意譯命名為 「森里號」EVI ，蘊含從阿里山山腳向山巔致敬，兼容林業發展與觀光轉型歷程，象徵人與自然和諧共生。外觀則納入日出印象，採「林鐵黑、阿里山紅、聖光金」塗裝，全車共有97個對號座位，其中包含2席無障礙座位，不另外販售站票。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305090/conversions/01M9Z120P320RTFDH6AYYA7QVP-webp.webp?w=1200&ssl=1&quality=75" alt="森里號是阿里山林鐵首款搭載自動門及自動化旅客資訊顯示系統的新型列車。（圖／阿里山林業鐵路及文化資產管理處）"></div><p align="center"><em>森里號是阿里山林鐵首款搭載自動門及自動化旅客資訊顯示系統的新型列車。（圖／阿里山林業鐵路及文化資產管理處）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305090%2Fconversions%2F01M9Z120P320RTFDH6AYYA7QVP-webp.webp&q=75" alt="森里號是阿里山林鐵首款搭載自動門及自動化旅客資訊顯示系統的新型列車。（圖／阿里山林業鐵路及文化資產管理處）"></div><p align="center"><em>森里號是阿里山林鐵首款搭載自動門及自動化旅客資訊顯示系統的新型列車。（圖／阿里山林業鐵路及文化資產管理處）</em></p>
 
 阿里山林鐵表示，森里號列車造價約2.1億元，以1輛機關車連結5節車廂，採用符合我國及歐美環保排放標準、且動力更強的引擎，搭配轉向架懸吊系統及不同功能的減震彈簧，提升對山區路線的適應能力，符合阿里山林鐵自嘉義平原一路深入山區，沿線具有坡度、彎道及高海拔等特殊營運條件。
 
@@ -1404,7 +1722,7 @@ Walau AS memperketat kontrol ekspor cip fisik, bagaimana cara mengidentifikasi p
 
 美國FDA於15日核准首款多癌症血液檢測產品，供50歲以上民眾持醫師處方自費購買，但無論檢測結果是陽性或陰性，仍須接受進一步檢查才能確定是否罹癌。FDA強調，該檢測並不能取代大腸癌篩檢、子宮頸抹片等常規癌症篩檢，但可能有助於發現胰臟癌、卵巢癌、肝癌等尚無常規篩檢的癌症。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305086/conversions/74HrNHgazgR2KRspYRFjsSby1p202cC4nsOPSvzq-cover_lg.webp?w=1200&ssl=1&quality=75" alt="美國FDA核准首款多癌症血液檢測產品「Galleri」。（圖／Grail）"></div><p align="center"><em>美國FDA核准首款多癌症血液檢測產品「Galleri」。（圖／Grail）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305086%2Fconversions%2F74HrNHgazgR2KRspYRFjsSby1p202cC4nsOPSvzq-cover_lg.webp&q=75" alt="美國FDA核准首款多癌症血液檢測產品「Galleri」。（圖／Grail）"></div><p align="center"><em>美國FDA核准首款多癌症血液檢測產品「Galleri」。（圖／Grail）</em></p>
 
 美國生技公司Grail於15日宣布，旗下癌症血液檢測產品「Galleri」已獲美國FDA核准，成為首款經FDA核可的多癌症早期檢測產品，並已開放民眾持醫師處方自費購買，目前定價為799美元（約台幣2.6萬元）。
 
@@ -1430,7 +1748,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 交通部昨（15）日公告，修正《道路交通違規罰鍰收入分配及運用辦法》，將交通違規罰鍰收入改為全數提撥，應用於交通執法及交通安全改善，預計自明（2027）年1月1日起實施。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305085/conversions/54idP3pcknl9NxDjdb767NOyuxJoSELAfPIavT7b-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305085%2Fconversions%2F54idP3pcknl9NxDjdb767NOyuxJoSELAfPIavT7b-cover_lg.webp&q=75"></div>
 
 交通部 15日公告修正《道路交通違規罰鍰收入分配及運用辦法》第4條，針對地方政府罰鍰收入應提撥作為交通執法與交通安全改善經費比例之規定，從現行「至少12％」改為「全數提撥」，預計自明年1月1日起正式實施。
 
@@ -1448,7 +1766,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 全球高峰會G20今（16）日於美國邁阿密落幕，本次峰會主要聚焦經濟成長、能源安全和貿易等議題，並通過《多羅宣言》，與會各國中僅有巴西表態拒絕簽署。《多羅宣言》內容是什麼？巴西為什麼拒絕簽署？
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305073/conversions/yaTQGRqaS2S54oZm9hRmxYNaMUsf3Nl8qcRQNL8g-cover_lg.webp?w=1200&ssl=1&quality=75" alt="巴西宣布拒絕簽署此次G20達成的領袖協議《多羅宣言》。（圖／美聯社）"></div><p align="center"><em>巴西宣布拒絕簽署此次G20達成的領袖協議《多羅宣言》。（圖／美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305073%2Fconversions%2FyaTQGRqaS2S54oZm9hRmxYNaMUsf3Nl8qcRQNL8g-cover_lg.webp&q=75" alt="巴西宣布拒絕簽署此次G20達成的領袖協議《多羅宣言》。（圖／美聯社）"></div><p align="center"><em>巴西宣布拒絕簽署此次G20達成的領袖協議《多羅宣言》。（圖／美聯社）</em></p>
 
 在美國邁阿密舉辦的2026年G20峰會今日畫下句點，本次峰會中通過的《多羅宣言》（Doral Declaration），內容談論到經濟成長、能源安全和貿易等議題， 但並未提及烏克蘭或氣候變遷 。巴西對此表達不滿，並宣布拒絕簽署該宣言，成為此次出席峰會的成員國中唯一表態反對者。
 
@@ -1462,7 +1780,7 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 巴西總統魯拉也曾在峰會發表演說時公開批評，這是過去18年以來， G20峰會首次忽視氣候變遷問題 。針對為何拒絕簽署宣言，魯拉則表示， 不能因為該宣言是向成員國提供的 ，自己就有應該要同意的義務；但他也強調，「自己對川普沒有任何敵對情緒」。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305074/conversions/01M9YV1XTQ5BB7B3WV8MAVY983-webp.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305074%2Fconversions%2F01M9YV1XTQ5BB7B3WV8MAVY983-webp.webp&q=75"></div>
 
 主持本次G20峰會的美國總統川普表示，過去的G20峰會致力於推動氣候極端主義與反成長政策，但這次會議中，他成功團結全球各大經濟體，共同反對過度監管，支持能源生產，並擁抱超級智慧（SI）。
 
@@ -1478,9 +1796,9 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 肯定超級智慧（SI）及新興科技對提升生產力、產業競爭力及經濟成長的潛力，但同時也呼籲防範風險及確保安全的重要性。
 
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/296034/conversions/01M3733K3QGB411NSB2EDJ5VQ2-cover_lg.webp?w=1200&ssl=1&quality=75" alt="川普聯合國大會發表演說 宣布改「AI」為「SI超級智慧」 ｜ 公視新聞 PNN"></div><p align="center"><em>川普聯合國大會發表演說 宣布改「AI」為「SI超級智慧」 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F296034%2Fconversions%2F01M3733K3QGB411NSB2EDJ5VQ2-cover_lg.webp&q=75" alt="川普聯合國大會發表演說 宣布改「AI」為「SI超級智慧」 ｜ 公視新聞 PNN"></div><p align="center"><em>川普聯合國大會發表演說 宣布改「AI」為「SI超級智慧」 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://i3.wp.com/news.pts.org.tw/favicon-96.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
 呼籲各國團結打擊恐怖主義、有組織犯罪和人口販運，並譴責強迫勞動和糧食武器化；宣言也提及，包括荷姆茲海峽在內的重要航道，能否安全通行至關重要。
 
@@ -1563,8 +1881,6 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 ### 吳克群、明道出席中國文聯大會 文化部長李遠：明顯統戰行為
 
 *2026-12-16 12:34｜更新：2026-12-16 14:23｜張梓嘉*
-
-央行宣布明起升息半碼 終結自2024年以來「連10凍」
 
 吳克群、明道出席中國文聯大會 文化部長李遠：明顯統戰行為
 
@@ -1762,8 +2078,6 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 
 *2026-12-16 12:34｜更新：2026-12-16 15:22｜許家瑞*
 
-央行宣布明起升息半碼 終結自2024年以來「連10凍」
-
 肌萎病友協會盼建立本土資料 啟動計畫追蹤症狀、疾病進程
 
 罕見疾病肌肉萎縮症的病友，隨著疾病進展，面臨不同的生活及照護難題，卻往往只能自行摸索。肌萎縮症病友協會今（16）日啟動病友自然史360計畫，透過記錄症狀、疾病發展過程，建立本土生活及照護資料，作為未來長照政策改善的參考。
@@ -1889,413 +2203,3 @@ FDA強調， Galleri並不能取代乳房攝影、大腸癌篩檢、子宮頸抹
 桃園市經發局前瞻科長劉猛綜指出，「考量虎頭山是機關用地，不能設置工廠，所以在兩公頃的BOT案，我們希望民間業者透過設置研發大樓來新建。」
 
 為力拚轉型翻身，經發局啟動促參招商，文件公開閱覽至21日。全區規劃約2公頃採BOT設定地上權，交由民間開發；既有建物約3755平方公尺採OT租賃營運，另外2.34公頃則規劃為戶外綠地認養，兼顧市民未來休憩空間的保障。
-
-
----
-### 台積電赴德州建半導體園區 州長宣布批准台幣逾86億元補助
-
-*2026-12-16 12:26｜更新：2026-12-16 12:26｜謝承恩*
-
-美國德州州長艾博特15日宣布，已批准超過2.61億美元（約台幣86.5億元）補助，讓台積電在德州布拉索斯郡興建半導體製造園區，台積電預計投資226億美元，第一階段將創造超過2000個工作機會，未來「德州製造」將是一個強而有力的全球品牌。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305046/conversions/rOWlnvUZfXOww0O9ybEIpyIuj4MHugxGZlqkLJZJ-cover_lg.webp?w=1200&ssl=1&quality=75" alt="台積電砸226億美元赴德州設廠。（圖／資料照）"></div><p align="center"><em>台積電砸226億美元赴德州設廠。（圖／資料照）</em></p>
-
-美國德州州長艾博特（Greg Abbott）15日宣布， 將提供台積電超過2.61億美元補助 ，約相當於台幣86.5億元，在布拉索斯郡（Brazos County）興建半導體製造園區，整體投資金額將達226億美元（約新台幣7000億元），第一階段預計可創造2099個工作機會。
-
-根據德州州長辦公室新聞稿，補助來源包括德州企業基金（TEF）提供的3148.5萬美元，以及德州半導體創新基金（TSIF）提供的2.3億美元。此外，該園區也是德州「就業、能源、技術和創新」 (Jobs, Energy, Technology, and Innovation，JETI) 計劃下的合格專案。
-
-艾博特表示，「德州製造」（Made in Texas）是具有全球影響力的品牌，這項投資也將強化美國半導體供應鏈。 德州州長辦公室則 指出，台積電是全球最大的專業晶圓代工廠，客戶包括蘋果、輝達及高通等企業，選擇布拉索斯郡設廠，主要是考量當地商業環境、基礎設施及人才條件。
-
-德州地方電視台 KXXV報導 ，新廠規劃將採用2奈米或更先進製程技術，生產應用於AI人工智慧、高效能運算及行動裝置的先進晶片。
-
-台積電董事長暨執行長魏哲家表示，公司承諾以負責任且永續的方式在布拉索斯郡發展，促進地方社區繁榮，為後代創造長遠效益。
-
-德州另一地方電視台 KBTX報導 則提及 ，布拉索斯郡委員會已於15日通過相關協議，允許郡行政官員直接與台積電協商，但尚未核准台積電提出的郡級租稅減免申請。
-
-
----
-### 台南發現40萬年前鹹水鱷化石 台大團隊有望改寫全球最古老紀錄
-
-*2026-12-16 11:22｜更新：2026-12-16 11:22｜姜筑*
-
-台大研究團隊近期在台南發現距今40萬至80萬年前、更新世時期的鹹水鱷下顎化石，除可能是全球已知最古老的鹹水鱷化石紀錄外，更是首次證實台灣曾有「鱷科」分布，相關研究成果已於今（16）日發表於國際期刊。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305044/conversions/f3KIEd4xuaDUItltWohMUtcD8yR9ECMxVK2c5EHX-cover_lg.webp?w=1200&ssl=1&quality=75" alt="台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>台大團隊在台南發現距今40萬至80萬年前的鹹水鱷下顎化石（標本A），可能是全球最古老紀錄。（圖／取自《皇家學會開放科學》）</em></p>
-
-國際期刊英國《皇家學會開放科學》（Royal Society Open Science）16日發表 台灣大學最新研究 ，團隊在台南發現距今40萬至80萬年前（更新世時期）的 鹹水鱷 下顎化石，可能是全球已知最古老的鹹水鱷化石，更首次證實台灣曾有「鱷科（Crocodylidae）」成員及分布。
-
-台大研究團隊指出，這件化石最初是由化石收藏家侯立仁在台南發現並採集，後續捐贈給台南左鎮化石園區典藏，編號為ZFP-HO-11。研究團隊透過3D掃描、骨骼量測等方式，並比較現生和已滅絕鱷類標本，發現這件化石樣本與現生鹹水鱷高度相似。
-
-研究團隊進一步解釋，若其物種歸屬最終獲得確認，除證明台灣史前曾有大型鱷類存在外，也將打破先前在澳洲發現、距今約4萬至4.7萬年前的全球最古老鹹水鱷化石紀錄，同時也是全球目前所知最北的分布紀錄。
-
-台灣科技媒體中心邀請台大生命科學系教授蔡政修說明，鹹水鱷是現存體型最大的爬蟲類，但目前台灣並無該物種分布；過去研究也僅發現台灣曾有長吻鱷科（Gavialidae）及短吻鱷科（Alligatoridae）存在紀錄，因此該研究也代表，台灣鱷類滅絕事件同時包含3個主要鱷魚支系。
-
-蔡政修與自然科學博物館研究員張鈞翔均指出，最古老化石的發現地，並不等同於物種起源地，未來仍須結合更多印太地區的化石證據及分子演化研究，才能進一步釐清鹹水鱷的起源與擴散路徑。不過此次發現已顯示，早期鹹水鱷的分布範圍可能比過去認知更廣。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305045/conversions/01M9YDZR4ZH87M1XYB741HC6S8-webp.webp?w=1200&ssl=1&quality=75" alt="A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）"></div><p align="center"><em>A為現存鹹水鱷頭骨，圈起來處為標本ZFP-HO-11保存部位。（圖／取自《皇家學會開放科學》）</em></p>
-
-
----
-### 涉詐助理費近2千萬 北市資深議員汪志冰遭聲押
-
-*2026-12-16 10:59｜更新：2026-12-16 15:41｜洪詩宸*
-
-央行宣布明起升息半碼 終結自2024年以來「連10凍」
-
-涉詐助理費近2千萬 北市資深議員汪志冰遭聲押
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305043/conversions/kd8rbZWSOQcjAuPu4TGmVf46nXDpP6iJcJONqfl7-cover_lg.webp?w=1200&ssl=1&quality=75" alt="北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）"></div><p align="center"><em>北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，遭檢調搜索約談。（圖／資料照）</em></p>
-
-剛在此次選戰連任成功的國民黨台北市資深議員汪志冰，因涉嫌詐領助理費近2000萬元，昨（15）日遭檢調搜索約談。檢方在經過漏夜偵訊後，認定汪志冰與謝姓特助涉貪情節重大，且有串證滅證之虞，今（16）日凌晨向法院聲押兩人，汪志冰2名胞兄與其餘涉案者則分別以3至20萬元不等金額交保。
-
-剛在此次九合一大選中成功連任的國民黨籍台北市資深議員汪志冰，在就職前夕遭檢舉涉嫌以人頭詐領助理費近2000萬元，士林地檢署15日指揮調查局對汪志冰的議會研究室、服務處以及住家等10處發動搜索，並帶回汪志冰等9名被告與3名證人進行約談。
-
-在經過漏夜偵訊，檢方認定汪志冰與其謝姓特助涉貪情節重大，且有串證滅證之虞，今日凌晨向法院聲押兩人。
-
-至於同案被告中，汪志冰2名胞兄分別以新台幣10、15萬元交保，楊姓前助理、謝姓特助的丈夫及女兒均以20萬元交保，李姓前助理等其餘涉案者則分別以3至5萬元不等金額交保。
-
-
----
-### 俄烏開戰以來最大規模換俘 雙方首波各換回500人
-
-*2026-12-16 08:15｜更新：2026-12-16 09:25｜靳元慶*
-
-在美國斡旋下，俄烏15日完成首波各500人的換俘行動，本週預計高達3400多人，為近5年來最大的換俘揭開序幕，也替接下來耶誕和新年3波停火暖身。不過，為了打破和談僵局，烏克蘭總統澤倫斯基接受《路透社》專訪時攤牌，強調只要能換取停戰與西方安全保障，他願意立刻下台，而且永不參選，正面回擊俄國總統蒲亭對他總統合法性的質疑。
-
-當地時間15日下午，搭載俄烏戰俘的巴士，抵達烏克蘭跟白俄羅斯邊境，最終雙方完成人數核實後，各自換回500名戰俘，也是俄烏開戰近5年來規模最大的一次。烏克蘭這次返鄉的士兵，年齡介於27到62歲，包含重傷重病以及2022年開戰初期被俘人員。
-
-烏克蘭戰俘表示，「跟其他人一樣，我感到喜悅，一種終於回家，回到我的國家烏克蘭的喜悅。」
-
-15日是俄烏開戰後，雙方第78次的換俘行動，也是單日返鄉人數最多的一次。11月美方在阿布達比的斡旋，最終只剩下換俘行動的共識。
-
-至於換俘人數，則是在本（12）月11日美俄領袖通話時敲定，當時也敲定耶誕節到元旦的3階段停火。16日雙方將繼續進行換俘作業，預計還有超過2千人能在耶誕節前夕返鄉。
-
-俄國戰俘表示，「他們在那邊一直對我們洗腦，留在這裡吧，你們那邊現在很缺人，一回去就會直接把你們送回戰場，連下巴士的時間都不會有。」
-
-另一方面，烏克蘭總統澤倫斯基15日接受《路透社》專訪時強調，如果俄國總統蒲亭結束戰爭，西方給予烏國安全保障，他隨時可以下台，永不參選。
-
-澤倫斯基表示，「我會站出來宣布永遠不會再參選，如果和平的代價是我，我早就準備好了。」
-
-俄國總統蒲亭前一天才在G20峰會上老調重彈，強調澤倫斯基任期已過，烏國政府不具合法性，所以無法簽署和平協議。澤倫斯基這番話直接攤牌，向美歐與國際社會證明，阻礙和平的不是他的職位，而是蒲亭不願停戰。
-
-此外，針對未來的和談，俄國外長拉夫洛夫15日在G20記者會上重申，歐洲如果想加入談判，必須先釐清自身立場，認為歐洲是和談的破壞者，任何對話都必須解決莫斯科所謂的「衝突根源」，包括北約不東擴、烏克蘭中立化，以及保障俄語族群的權利等條件，而不是讓歐洲帶著預設立場上桌。
-
-
----
-### 蔣萬安以「暗戀桃花源」喻雙城 上海副市長盧山盼兩岸走更近
-
-*2026-12-16 08:23｜更新：2026-12-16 09:25｜鍾建剛*
-
-雙城論壇昨（15）晚在台北圓山大飯店舉辦歡迎晚宴，台北市長蔣萬安以舞台劇「暗戀桃花源」比喻雙城關係，希望彼此體諒理解；上海副市長盧山則強調兩岸一家親，期待上海台北越走越近。而今（2026）年雙城論壇的主題「城市的未來：前瞻創新、永續發展」，今（16）日上午將在台北晶華酒店登場。
-
-雙城論壇歡迎晚宴，15日晚間在台北圓山大飯店舉行，上海代表團與台北市府團隊齊聚一堂，台北市長蔣萬安致詞時，以經典劇作「暗戀桃花源」比喻雙城交流，希望彼此體諒、理解。
-
-蔣萬安表示，「而在戲中那一句話，放輕鬆，都讓每一位觀眾會心一笑，我也相信不管在上海在台北，遇到再難的課題都難不倒我們。」
-
-上海副市長盧山則從兩座城市的日常往來談起，提到交通便利、生活文化相似，以及青年交流與婚姻連結，認為這些互動都讓雙城關係更加緊密。
-
-盧山表示，「無論說親近還是親切，還是親戚、親情，匯成一句話，還是兩岸一家親，願我們常來常往，越走越近。」
-
-蔣萬安致贈台灣藍鵲與蝴蝶蘭瓷器，寓意福氣連綿不斷。盧山則回贈手繪琺瑯釉面磚拼貼畫，代表雙城敞開交流之門。
-
-回顧上海代表團抵台，副市長盧山15日下午抵達松山機場，面對媒體提問，盧山僅微笑揮手，沒有多談，機場外支持與抗議團體隔空較勁，一方高喊歡迎，另一方則批評雙城論壇是假交流、真統戰。
-
-台灣基進黨主席王興煥說，「雙城論壇這就是一個統戰代表團，這就是統戰論壇，我們不要掩耳盜鈴。」
-
-而盧山一下機，馬不停蹄前往民生水資源中心，以及台北市立動物園，展開兩天一夜的參訪行程，先是查看兩市先前交流的2隻小貓熊適應情形、隔著玻璃窗互動後也比小愛心合影；接著勘查未來預計赴中交換的白手長臂猿。
-
-台北市立動物園發言人曹先紹說明，「如果這一次雙城論壇，大家在經過細膩的討論，沒有其他的事項要參與進來做考慮的話，我們會盡快能夠讓動物進入檢疫，那進入檢疫以後就是1個月，所以大家可以想像在1月中之後，稍微晚一點，就有可能會到上海去。」
-
-針對上海方來訪人員位階與入境審查標準，陸委會表示，雙城論壇是地方交流活動，來賓地位是否「對等」由地方首長自行認定；同時也重申入出境許可是政府的主權行為，不需要跟任何人說明，這是世界通例。
-
-
----
-### 高為元續任清大校長再赴美覓職 調查：全校逾6成認校譽受損
-
-*2026-12-16 08:32｜鍾建剛*
-
-央行宣布明起升息半碼 終結自2024年以來「連10凍」
-
-高為元續任清大校長再赴美覓職 調查：全校逾6成認校譽受損
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305040/conversions/m6I3PpHWjUTxBxufb6kE5hyDYUrjF4rUi37SjASl-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
-
-清華大學校長高為元，在今（2026）年5月獲得續任校長後的第3天，就動身赴美、參加他校校長遴選，引發「騎驢找馬」爭議。一份針對全校教職員生的調查也在昨（15）日出爐，超過6成3的人認為，高為元這樣的舉動，對校譽造成傷害。
-
-清大校長高為元5月1日進入第2任期，但就在3天後、5月4日竟然跑到夏威夷大學參加校長決選。
-
-整起事件在7月底爆發，歷經校監會調查、中研院院士連署勸退、校務會議流會、校發會委員異動等風波後，一份針對全校2萬多人的意見調查結果在昨日公布。
-
-回收的4078份問卷，認同對校譽有傷害的人佔63%、對校務發展有負面影響的佔55%。校方則回應，希望各界對調查結果客觀看待。
-
-
----
-### 網紅直播中遭槍殺身亡 墨西哥相關暴力事件增
-
-*2026-12-15 20:59｜更新：2026-12-15 21:00｜曾惠敏*
-
-多數歹徒會避免在犯罪時留下線索，更不要說被拍下影像，但是在暴力猖獗的墨西哥卻多次發生直播間謀殺案。這週又有一名網紅正在直播賣帽子的時候，被槍手在鏡頭前殺害。警方正在追查嫌犯是否跟黑幫有關。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305030/conversions/ZN6gVsvpK5LGDGZqltRmquYEaIeGj6P5kcspHJ4E-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
-
-這是墨西哥網紅阿吉拉爾生前，為自家商店直播推銷棒球帽的最後身影，沒想到後來歹徒突然持槍闖入，他中了好幾槍倒下身亡，在他身旁有另一名男子也遭到波及受傷，
-
-瓜納華托州總檢察長巴斯克斯指出，「幸運的是，針對這2起案件，我們目前掌握的偵辦線索顯示，極有可能將這兩案全數偵破，我們有信心向民眾能拿出具體成果。」
-
-阿吉拉爾平常就會透過臉書、TikTok和Instagram做生意販賣服飾，擁有超過2萬名追隨者。警方根據現場遺留的畫面發現，案發後有人移動阿吉拉爾的軀體，並關閉鐵捲門。
-
-記者問，「針對這起網紅案，有人被捕嗎？」；巴斯克斯回應，「我們正在追查中。」
-
-這是墨西哥最新一起社群媒體名人遇害事件。今（2026）年8月，一名搞笑內容創作者加斯特倫，打扮成外送員模樣，在西納羅亞州一家速食店外直播時，遭2名共乘機車的人開槍射擊。
-
-去（2025）年5月美妝網紅馬奎斯，在哈里斯科州一家賣場直播時遭槍擊身亡。而最新案發地點瓜納華托州，正是墨西哥凶殺案最嚴重的州之一，今年到目前為止已經發生1300多起凶殺案，司法當局正在釐清是否與幫派糾紛或觸怒犯罪組織有關。
-
-
----
-### 甘肅強震搜救工作結束 逾七千災民房屋倒塌暫安置
-
-*2026-12-15 21:00｜更新：2026-12-15 21:18｜徐家仁*
-
-央行宣布明起升息半碼 終結自2024年以來「連10凍」
-
-甘肅強震搜救工作結束 逾七千災民房屋倒塌暫安置
-
-中國甘肅地震的最新消息，是搜救工作已經結束。目前已知有62人死亡、一百多人受傷，而因為大量房屋倒塌，有超過7500人流離失所。
-
-當地目前是攝氏零下十幾度冰天雪地，對救難人員和災民來說都非常艱困。失去家園的民眾當中，有少數自行投靠親戚，但其他大部分被安置在臨時帳篷或組合屋裡面。專家警告未來幾天可能還會有規模4到5的餘震，對他們又是另一波挑戰。
-
-
----
-### 歐元紙鈔改版 鳥、河流取代橋梁與門窗
-
-*2026-12-15 21:01｜更新：2026-12-15 21:18｜曾惠敏*
-
-歐元紙鈔從2002年問世以來，終於要進行首度改版。未來新鈔票的設計主軸是「河流和鳥類」，預訂在2030年正式流通。
-
-歐洲央行14日拍板定案新一代歐元紙鈔將採用「河流與鳥類」，以多元中的韌性為主題，取代沿用超過20年的虛構橋梁與門窗圖案。歐洲央行總裁拉加德特地配戴印有新版紙鈔鳥類圖案的絲巾出場介紹，讓人眼睛為之一亮。
-
-歐洲中央銀行總裁拉加德說明，「每一款設計都各有千秋，但其中一款名為『河流與鳥類』的設計格外突出，在各個族群、性別、年齡層及國家中都獲得了最為正面的迴響。」
-
-歐洲央行這項紙鈔改版計畫籌備多時，2023年鎖定「歐洲文化」及「河流與鳥類」兩大主題，並舉辦全歐盟設計競賽，共收到1200多件申請，最後有10件作品入圍，接著再參考線上票選與民意調查結果，最終由德國一對設計師搭檔脫穎而出，當2人得知獲選時雀躍不已。
-
-歐洲中央銀行總裁拉加德表示，「她一開始不敢相信，完全驚呆了。至於她的丈夫或是伴侶，總之就是陪同的人，情緒則稍微鎮定一些，至少一開始是這樣，但隨著對話繼續進行，2人完全沉浸在巨大的喜悅之中。」
-
-這套設計在5元到200元等6種面額紙鈔的正面，描繪一條河流從高山發源，經過河谷、瀑布，一路奔向大海的旅程，每種面額搭配一種不同的鳥類；紙鈔背面則印有歐洲議會、歐洲央行、歐盟法院等機構建築。
-
-各種鳥類在歐元區各國河流上空、自由飛翔的意象，強化了歐洲強調的多元自由團結與韌性的特質。拉加德也希望，透過推出新鈔，讓歐元能從美元手中，在全球舞台上爭取更大的空間。而為了提升防偽技術、兼顧環保及使用便利性，同時確保能在自動提款機正常使用，新鈔最快將在2030年上市流通。
-
-
----
-### 日本業者引進「刷臉支付」 民眾憂臉部資料遭盜用
-
-*2026-12-15 21:03｜更新：2026-12-15 21:05｜游沛駿*
-
-從現金支付到近年的行動支付，現在各國有部分業者開始引進刷臉支付系統。日本有百貨公司和企業員工餐廳也正在計畫採用，但是多數民眾還是很不放心，擔憂自己的臉部資料會被盜用。
-
-<div align="center"><img src="https://i3.wp.com/news-data.pts.org.tw/media/305033/conversions/h5NQ8mwOJnpltPmuDXLsy73D41aZ07KFwi6oePP4-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
-
-把臉靠近攝影機就出現綠色勾勾，代表支付成功，從頭到尾不需要錢包或手機，日本這家公司的員工餐廳，從今（2026）年開始進行刷臉試驗。
-
-支付服務公司主管今西正樹表示，「速度和身分認證方面仍有待改進，但我們希望透過這次實驗，將技術推廣到世界各地。」
-
-在東京池袋，也有百貨公司試圖引進這套「刷臉支付」的系統，讓付款更加方便快速。不過面對新科技，民眾是既期待，又害怕受傷害。雖然百貨公司再三表示，臉部資料不會儲存在系統裡，還可以另外設定密碼，加強防護，仍然有7成民眾表達擔憂。
-
-日本民眾指出，「會擔心臉部的資料可能被濫用。」
-
-日本民眾最害怕的情景，在其他地方恐怕已經成真。像是在中國，有一名模特兒發現自己的肖像未經授權遭到盜用，不但成了AI微短劇的角色，還被描繪成虐待動物的反派人物，讓她忿忿不平。
-
-模特兒、博主七海Christ表示，「這個角色盜用了我的臉，你可以從斑點和痣看出來，這就是我，他們未經同意盜用了我的肖像。」
-
-七海認為，短劇的製作者，很可能是利用她過去發在社群媒體上的模特兒作品，生成這些影像。她後續提告後，法院已經立案，但是許多廠商擔心惹上糾紛，紛紛取消和她的合作，讓她蒙受更大損失。AI科技雖然方便，如何確保民眾可以掌握自己的肖像個資，也是各國必須正視的議題。
-
-
----
-### 日本皇位僅限男性繼承 愛子公主支持者失望上街發聲
-
-*2026-12-15 21:05｜更新：2026-12-15 21:18｜游沛駿*
-
-日本愛子公主是德仁天皇唯一的女兒，也是最受大眾歡迎的皇室成員之一。但是就算日本國會今年通過修改皇室典範，但還是沒有讓女性也能夠繼承皇位。許多擁護愛子公主的民眾相當失望，也有人走上街頭發聲。
-
-愛子公主2022年曾說：「對於用各種方式支持我、恭賀我成年的人們，我表達由衷感謝。」
-
-露出優雅微笑，對群眾鞠躬致意。今（2026）年25歲的愛子公主，是德仁天皇和雅子皇后唯一的孩子，也廣受日本民眾愛戴。不過，礙於法規限制，皇位一旦出缺，只會由其他男性成員繼任，愛子則無法列入順位。
-
-雖然日本在今年7月修改了「皇室典範」，允許舊宮家的男系男性後裔成為皇族養子，生下來的男孩具有繼承權，卻還是沒有允許女性繼承皇位，讓許多民眾相當失望。日前有一百多名民眾高舉愛子公主的畫像，走上街頭發聲。有人質疑，為何不能直接將愛子立為王儲？
-
-示威者村上小姐表示，「天皇就代表了日本，只允許男性繼承王位，就像對全世界直言，日本認為男性優於女性。」
-
-專家指出，這次修法並未讓女性進入繼承順位，卻助長了許多人想讓愛子成為天皇的心情。
-
-立命館大學政策科學教授上久保誠人指出，「打開這扇門意義重大，甚至可以說，自民黨打開了愛子成為天皇的可能性，在這次修法後，大眾現在意識到，皇室典範是隨時可以修正的。」
-
-擁有繼承資格的皇室成員，目前只有3位，而且只有一位是德仁天皇的晚輩。有專家認為，如果一直堅持只有男性能繼承皇位，未來恐怕將面臨後繼無人的窘境。
-
-
----
-### G20聚焦關稅、AI風險 「川習四會」本週三登場
-
-*2026-12-15 19:44｜更新：2026-12-15 20:29｜翁如玫*
-
-睽違17年在美國本土舉辦的G20，雖然面臨各界批評，還是在川普自家的高爾夫球度假村與私人的海湖莊園登場。第1天川普分別與印度、越南簽署了金額龐大的貿易協議。G20全體會議也打破慣例採取全程直播，因而呈現出各國在貿易保護主義與人工智慧風險議題上的多項歧異。此外，各界也十分關注台北時間明（16）日上午G20閉幕後，緊接著登場的今（2026）年第4次川習會。
-
-在邁阿密沿海大規模封路，並在「復仇者」防空飛彈、無人機與裝甲車等重裝維安布局下，美國佛州G20首日晚宴，川普將各國領袖和代表從多羅高爾夫度假村，護送至同樣是川普個人所有的海湖莊園，由軍方人員在華麗的金色大門前列隊迎賓。多位美國科技業巨頭也受邀同場，唯有深陷風暴的黃仁勳婉拒參加。
-
-這場晚宴採非正式長桌形式外加3道式西餐，沒有致詞氣氛輕鬆，壓軸還請來義大利男高音波伽利獻唱。與美東時間14日白天長達3個多小時的全體會議上，多國領袖就關稅與烏克蘭議題與川普唱反調，呈現截然不同的氛圍。
-
-中國國家主席習近平表示，「保護主義保護不出新產業、新就業，也保護不出競爭力。」
-
-巴西總統魯拉認為，「接受各國之間的關稅歧視，就等同於將貿易武器化。」
-
-G20的第一場全體會議打破往例，全程現場直播，也將世界領袖的重要分歧攤在陽光下。不過川普也收獲豐碩，在場邊與印度、越南分別簽下貿易協定；在美印方面，印度承諾向美國採購總值約5000億美元的波音飛機等商品。
-
-美國總統川普表示，「這是非常龐大的協議，有史以來達成的最大規模貿易協議之一，金額高達5000億美元。」
-
-越南則是同意取消幾乎所有美國進口商品的關稅，並以歷來最大手筆的10億美元軍購，採購美國洛克希德馬丁公司的C-130J運輸機與塞考斯基S-92直升機。
-
-美國總統川普指出，「越南企業已簽署協議，將採購超過26億美元的美國農產品，一家主要的越南航空公司將採購超過20架波音777客機。」
-
-這場G20峰會，除了關稅貿易，也觸及全球目前最關注的AI風險。
-
-加拿大總理卡尼認為，「超級智慧與人工智慧蘊含了無數契機，但也存在核心風險，這些風險正具體出現在網路領域，我們所有人都不斷遭受攻擊。」
-
-巴西總統魯拉提到，全球人工智慧正糾纏在一張危險的交叉持股網絡中；明（2027）年將接任G20輪值主辦國的英國首相柏南也警告，AI正面臨「因災難性事件導致公眾信任喪失」的威脅，他並拋出「可信賴AI」概念，並打算邀集各國明年共同簽署《曼徹斯特協定》。
-
-
----
-### 雙城論壇明日登場 上海副市長盧山下午抵達台灣
-
-*2026-12-15 19:47｜更新：2026-12-15 20:28｜張旻儒*
-
-台北上海雙城論壇明（16）日即將登場，由上海市副市長盧山率領的主團，今（15）日下午正式抵台，面對媒體提問，盧山僅微笑揮手並未多談。松山機場外也聚集抗議與支持團體隔空較勁，一邊高喊歡迎，另一邊則舉牌抗議，批評雙城論壇是假交流、真統戰。 盧山一下機，則是立刻前往民生水資源中心，以及台北市立動物園進行參訪。
-
-由台北市副市長林奕華親自接機，上海市副市長盧山15日下午率團抵台，面帶笑容、揮手打招呼，但對於提問低調不回應。
-
-松山機場外抗議與支持團體隔空喊話表達立場，統促黨夾道高喊「歡迎」；台灣國和台灣基進則舉牌抗議高喊「台灣中國一邊一國」，批評雙城論壇是假交流、真統戰。
-
-台灣基進黨主席王興煥表示，「雙城論壇這就是一個統戰代表團，這就是統戰論壇，我們不要掩耳盜鈴。」
-
-上海市副市長盧山一下機，馬不停蹄前往民生水資源中心以及台北市立動物園，展開2天1夜的參訪行程。先是查看兩市先前交流的2隻小貓熊適應情形，隔著玻璃窗互動後也比小愛心合影；接著勘查未來預計赴中交換的白手長臂猿。
-
-台北市立動物園發言人曹先紹認為，「如果這次雙城論壇大家在經過細膩的討論，沒有其他的事項要參與進來做考慮的話，我們會盡快能夠讓動物進入檢疫。那進入檢疫之後就是1個月，所以大家可以想像在1月中之後，稍微晚一點就有可能會到上海去。」
-
-而上海團晚間7時出席在圓山大飯店舉辦的歡迎晚宴，與台北市長蔣萬安分別致詞並互贈禮物，2人如何論述兩岸城市交流，備受關注。
-
-台北市長蔣萬安說明，「晚上我們也會舉辦餐敘，交換意見，那這一次我們會針對包括時尚還有交通簽署合作備忘錄，促進相關產業的交流，那我們也會分享治理經驗。」
-
-對上海方來訪人員位階與入境審查標準，陸委會表示，雙城論壇是地方交流活動，來賓地位是否「對等」由地方首長自行認定；同時也重申，入出境許可是政府的主權行為，不需要跟任何人說明，這是世界通例。
-
-
----
-### 韓媒指警調查潛艦魚雷發射管 涉非法出口至台灣
-
-*2026-12-15 19:56｜更新：2026-12-15 20:28｜方雋淮*
-
-潛艦國造海鯤號延期交艦超過1年，現在捲入裝備走私風波。《韓國經濟新聞》報導，指南韓警方正調查韓製潛艦魚雷發射管，涉嫌非法出口到台灣。海軍回應，屬於機敏資訊，無法幫台船回應；台船對相關報導也不評論。不過，台船董事長陳政宏接受外媒《經濟學人》專訪，提到打造海鯤號必須秘密拼湊不同國家的技術與潛艦技術人員，報導也稱海鯤號將在明（2027）年1月交艦，引發關注。
-
-成功發射操雷，潛艦國造海鯤號今（2026）年5月才寫下里程碑，順利驗證戰鬥系統，從偵蒐、解算、發射到魚雷導控的作戰能力；海鯤號至今共執行26次海測，持續朝交艦目標邁進。
-
-不過韓媒《韓國經濟新聞》近期報導，指出南韓警方正調查韓製潛艦魚雷發射管涉嫌非法出口到台灣，疑似跟海鯤號有關。
-
-行政院長卓榮泰回應，「秉持國艦國造的原則，軍方對於潛艦跟其他相關船舶軍艦的製造，都委由台船或民間的船公司來製造，那麼這過程都是依照機密機敏的進行。」
-
-魚雷發射管作為潛艦的紅區裝備之一，國內缺乏研製能力，仰賴外國商源，海鯤號有無使用韓製魚雷發射管引發關注；海軍對此低調回應。
-
-海軍司令部參謀長朱惠民說明，「潛艦國造是我們海軍委台船依約來實施原型艦的建造，那它的相關設備商源其實都屬於台船的機敏資訊，那有關外媒的報導的內容我們是不予評論。」
-
-負責打造海鯤號的台船不評論相關報導。然而台船董事長陳政宏接受外媒《經濟學人》專訪，坦言面對中國壓力，許多外國政府、企業起初都對提供協助猶豫不決，台船必須秘密拼湊不同國家的技術與潛艦技術人員。軍事專家分析，現代化潛艦主要運用魚雷打擊敵方水面艦、潛艦，魚雷發射管必須做好水壓平衡與防倒灌，才能發揮潛艦戰力。
-
-全球防衛雜誌採訪主任陳國銘認為，「那魚雷發射管的構造比較複雜，第一個它的水密性，第二個就是說它在魚雷發射前要先注水。那魚雷發射出去之後，它要先補多少噸的海水來做補償，這個要經過精密的計算。」
-
-針對海鯤號延期交艦超過一年，《經濟學人》報導稱海鯤號有望明（2027）年1月交艦。陳政宏也透露，3艘後續艦規劃沿用跟首艦相同設計，直到下一批才會大幅更改。
-
-
----
-### 林宸佑涉共諜案更裁70萬交保 檢方再提抗告
-
-*2026-12-15 19:52｜更新：2026-12-15 20:27｜蔡明孝*
-
-涉入共諜案的前電視台主播「馬德」林宸佑，遭檢方具體求刑12年，橋院裁定馬德50萬元交保，檢方不服抗告，昨（14）日高雄高分院撤銷交保裁定，今（15）日重開羈押庭，裁定保證金提高到70萬元，同時增加定期向派出所報到、配戴電子腳鐶等防逃措施，不過，檢方無法認同，憂心形成國安破口，將提出抗告。
-
-悄悄在召開羈押庭前1個半小時，抵達高雄橋頭地院，前電視台主播「馬德」林宸佑遭民眾目擊與律師討論案情，本（12）月3日他以50萬元交保後，檢方抗告成功，15日上午再次召開羈押庭。
-
-橋頭地院發言人毛妍懿庭長指出，「裁定被告具保70萬元，限制住居、限制出境出海、定期報到、配戴電子腳鐶，且不得接觸相關人等，亦不得對外揭露、評論案情，本案可抗告。」
-
-今（2026）年初，林宸佑涉嫌收受中國資金吸收我國官兵洩露軍事機密，5月遭檢方具體求刑12年，橋頭地院維持交保裁定，保證金則從原本50萬元提高到70萬元，再新增「定期向派出所報到」、「配戴電子腳鐶」等防逃措施。
-
-但是，檢方無法認同，憂心防逃措施無法有效確保林宸佑到庭，也不能確實阻絕林宸佑與共犯、證人勾串、滅證及潛逃的風險，若逃到境外，甚至可能形成重大國安破口，決定抗告。
-
-政府也多次示警宗教活動在中國長期被視為統戰工具，15日上午，總統賴清德參加宗教表揚大會，再度呼籲國人非必要別去中國，也強調2024年至今，台灣宗教界累計24人在中國被關押。
-
-總統賴清德表示，「台灣的宗教是不分族群、不分黨派，但是因為這份自由，也提供中國進入台灣進行統戰滲透分化的管道，所以我要提醒我們宗教界，各位夥伴也能夠留意這一點。」
-
-避免成為統戰目標，內政部也提醒宗教團體前往中國應審慎評估必要性並完成登錄，遭遇突發狀況才能讓政府即時協助與聯繫。
-
-
----
-### 北市議員汪志冰疑涉詐領助理費 檢調搜索約談12人
-
-*2026-12-15 20:05｜更新：2026-12-15 20:27｜陳冠勳*
-
-才剛連任的台北市資深議員汪志冰，距離宣誓就職只剩10天，卻疑涉詐領助理費，今（15）日遭到約談。士檢前往她的議會研究室、服務處以及住家等10處搜索，帶回汪志冰等9名被告，以及3名證人偵訊，全案朝貪污等罪嫌偵辦。
-
-用手捂住臉、對提問不多談，被檢調帶走的正是台北市議員汪志冰助理，但汪志冰本人不在研究室裡頭。
-
-台北市議員秦慧珠表示，「這幾位助理都是汪志冰資深的助理，都被帶過去問話，所以我判斷汪志冰議員，應該也被帶走去問話了，看起來（檢調）好像來的人比上次搜索陳重文的人還多。」
-
-得知搜索消息，同黨議員秦慧珠到場關心、直呼意外，見到檢調陣仗更感到驚訝。而檢方這波行動，不僅直搗汪志冰研究室，查扣好幾箱資料，也同步前往她的住家和服務處等地搜索。
-
-汪志冰服務處附近店家認為，「早上他們就門關起來，看起來應該是那種檢調吧？就是一些人這樣。」
-
-汪志冰服務處附近店家說，「這在一區應該大家都跟她算還不錯，但是比較少看到冰冰姐本人，都是她的，算團隊。」
-
-檢方兵分多路，15日搜索10處，帶回12人約談，其中，汪志冰等9人列作被告訊問，另有3人，則是證人身分到案。士檢偵辦的整起案件，跟疑涉詐領助理費有關。
-
-長期深耕士林、北投的汪志冰，從2002年起擔任台北市議員，加上遞補就任，已經做了7屆，近年問政關注高齡福利、交通安全等議題，如今遭到調查，全案朝貪污等方向偵辦。
-
-國內不時有議員涉詐助理費，國民黨的李傅忠武涉詐977萬多元，正在一審審理，他已在開庭時認罪；曾是民進黨的陳怡君，涉貪超過455萬，一審重判7年10月，上訴二審審理中。這回才剛順利連任的汪志冰，距離宣誓就職只剩10天，卻涉入類似不法，相關案情仍待檢方釐清。
-
-
----
-### 中教大學生涉持刀恐嚇老師 中檢偵結起訴建請從重量刑
-
-*2026-12-15 20:09｜更新：2026-12-15 20:26｜王龍韜*
-
-國立台中教育大學日前發生震驚社會的持刀恐嚇事件，吳姓學生不滿教師的期末報告規定，當眾掏出美工刀走向講台恐嚇老師。台中地檢署火速偵結提起公訴。檢方建請法院從重量處7月以上有期徒刑，且不宜易科罰金；校方也在上週過過這名學生的退學處分。
-
-持刀吳姓學生說：「你報警啊，我又沒差，只要可以滅掉這個老師，我怎樣都願意啊。」
-
-11月24日國立台中教育大學吳姓學生，因不滿大一英文老師期末報告的規定，當著全班同學的面持美工刀靠近林姓老師的脖子，要求老師更改規定，還一度揚言要滅師。2名校安人員上前阻擋時，遭他持刀劃傷手部及膝蓋。
-
-持刀吳姓學生告訴記者，「拿出一個看起來像是武器的東西，讓他有種害怕的感覺，不覺得後悔。」
-
-案發後，吳姓學生被送醫治療，當天下午又返回校園。面對記者詢問，他表示不會向老師道歉，也不感到後悔。偵訊時他還透露，曾跟家人說過「有想要傷害老師的想法」。直到遭到聲押才更改應訊態度，說自己很後悔。
-
-台中地檢署襄閱主任檢察官李俊毅說明，「全案偵查終結，檢察官依強制、恐嚇等罪嫌提起公訴，求處有期徒刑7個月以上。」
-
-起訴書中，檢方引述《禮記．學記》，指出講台自古以來就是傳道授業的殿堂，然而就在吳姓學生亮出美工刀的那一刻，原本教書育人的校園瞬間淪為驚心動魄的煉獄。檢方憂心，接連的校園暴力已形成令人憂心的「破窗效應」，司法若不能嚴懲等於助長歪風，讓更多無辜教師暴露風險之中。
-
-國立台中教育大學特聘秘書長王玲玲回應，「他一定要符合我們學生獎懲的相關的規定所列的這些條款，委員也審議了，結果那就是退學的處分，這是已經核定的。從事發到現在，授課老師跟我們校方很明確的表達說，希望能夠讓他的身心先做一個安頓。」
-
-校方表示，已於12月8日召開學生事務會議，依學生獎懲相關規定，審議通過吳姓學生退學處分；更強調維護校園安全與維護師生權益的立場堅定不變。
-
-
----
-### 校事會議改革進入最後研議階段 擬留檢舉等必要調查機制
-
-*2026-12-15 20:14｜更新：2026-12-15 20:26｜謝其文*
-
-校事會議改革方案本週已進入最後研議階段，將保留檢舉案件受理認定、案件分流及必要調查機制，也將研擬重大案件調查小組成員的外聘機制。對此全教總呼籲廢除校事會議，不能只換制度外殼，更要停止司法化、刑事偵查化的調查模式，而家長團體則認為，應廣納外部調查人員。
-
-引爆教師怨氣的校事會議有望退場了嗎？教育部證實，17日將舉行諮詢會議凝聚共識，新制除了保留檢舉案件受理認定、案件分流及必要調查機制；重大案件調查小組外聘機制也將納入教評會制度。
-
-教育部國教署人事室主任曾瓊慧回應，「目前刻正朝校事會議制度退場、簡化程序及回歸學校教師評審委員會，或考核會審議之方向研議，並兼顧調查專業性及公正性。」
-
-校事會議改革方案已在最後研議。全教總呼籲廢除校事會議，不能只換制度外殼，關鍵是要停止司法化、刑事偵查化的調查思維，調查員也不應由與教育現場脫節的人擔任，應以具備實務經驗的教師為核心。
-
-全教總副理事長張瓊方指出，「他們並不是那麼的理解教學現場會發生的事情，如果是讓這些人來擔任調查員，然後又是用這樣子以法律的概念來看教育現場的話，並沒有辦法改善現在老師們的痛苦，只是換湯不換藥。」
-
-家長團體則關切不適任教師處置，重申獨立外部調查的重要性，認為調查結果並非直接宣判，過程應廣納專業的外部人員。
-
-國教盟理事長王瀚陽說明，「由校長跟校長組成的成員來去決定，那這件事它沒有辦法夠客觀，在調查過程當中可以像性平一樣，找受過一定的專業訓練、符合認證的人來做調查。」
-
-校事會議在2020年上路，2024年修正過，今（2026）年二度修正，1月刪除匿名檢舉、案件分流等。教育部統計，檢舉案件進入校事會議從82%降至22%，10月讓屬於合理管教案件直接結案，減少不必要調查。這次教育部朝退場研議，就是希望改善不當檢舉、小案大辦及學校行政負擔等問題。

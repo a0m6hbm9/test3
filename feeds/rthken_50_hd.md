@@ -1,3 +1,43 @@
+### New QMH clinical block to begin services on Jan 11
+
+*2026-12-17 19:12*
+
+added by RTHK
+
+New QMH clinical block to begin services on Jan 11
+
+2026-12-17 HKT 19:12
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881919_1_20261217184838.jpg&q=75" alt="Libby Lee, left, and HA chairman Chan Kin-por meet the media. Photo: RTHK"></div>
+
+Libby Lee, left, and HA chairman Chan Kin-por meet the media. Photo: RTHK
+
+The Hospital Authority (HA) said clinical services at Queen Mary Hospital will be moved to its new clinical block starting from January 11. A new emergency room at the new facility is expected to open on January 20, while all services at the new building will come into operation by the Lunar New Year, which starts on February 6. Speaking to reporters on Thursday, HA chief executive Libby Lee said authorities have completed inspections of the 28 lifts at the building. Faulty lifts at the new block had delayed the launch of the hospital's clinical services. Lee added that the new facility would become a hub for acute and critical care services on Hong Kong Island. “Following the opening of the new clinical block, Queen Mary Hospital will become the largest public hospital on Hong Kong Island,” she said. “The new building features a rooftop helipad, which can enhance the city’s air rescue network for emergency and critically ill patients while strengthening support for patients on outlying islands. “It reinforces the role of the hospital as a trauma centre.” When there is a major disaster or an incident involving a large number of injured people, the helipad can be used as an emergency landing site for rescue operations, Lee said. She also said the new facility would improve treatment for patients who suffer a stroke or chest pain. The HA hopes to cut the time required for patients to receive treatment from 100 minutes to 50 minutes.
+
+Edited by Edmond Fong
+
+
+---
+### Revamped body to keep focus on grassroots retraining
+
+*2026-12-17 18:46*
+
+added by RTHK
+
+Revamped body to keep focus on grassroots retraining
+
+2026-12-17 HKT 18:46
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881909_1_20261217184653.jpg&q=75" alt="Chris Sun joins in a group photo after the Employees Retraining Board signs a memorandum of understanding with Tencent on AI Skills+ Scheme. Photo: RTHK"></div>
+
+Chris Sun joins in a group photo after the Employees Retraining Board signs a memorandum of understanding with Tencent on AI Skills+ Scheme. Photo: RTHK
+
+The Employees Retraining Board will continue to direct its resources to supporting grassroots workers once it has been renamed Upskill Hong Kong next April, Secretary for Labour and Welfare Chris Sun said on Thursday. The renaming is part of the statutory body's official rebranding after the passage of the Employees Retraining Amendment Bill this month. Speaking at a ceremony, Sun said Upskill Hong Kong would uphold its commitment to providing training for local grassroots workers while empowering a resilient, flexible and adaptable workforce that embraces lifelong learning. "Even though we will officially be renamed Upskill Hong Kong starting April 1 next year, our primary duty will remain the same as before, helping our broad grassroots workforce transform," he said, stressing that the majority of the board's resources will still be dedicated to this segment of the labour force. "However, we can all clearly see that alongside economic transformation and continuous technological advancement, the education level of our workforce has also significantly improved." Sun stressed that the board will take on greater responsibilities in the future by catering to grassroots workers while also offering transformational training for employees who are more highly educated. As its first major initiative, Upskill Hong Kong will launch the AI Skills+ Scheme in April to equip the local workforce with practical artificial intelligence skills to navigate technological shifts in the workplace. The 18-month, two-phase scheme will offer around 100 free courses to eligible residents aged 15 or above and is expected to benefit at least 40,000 people. The first stage will feature online modules covering fundamental workplace AI knowledge. Participants who complete the core modules, pass a competency assessment and obtain an e-certificate can then enrol in the second stage. The second phase will include online courses on advanced AI knowledge, alongside face-to-face classes covering practical applications across different sectors.
+
+Edited by Edmond Fong
+
+
+---
 ### Sara Duterte ousted as VP and barred from office
 
 *2026-12-17 18:27*
@@ -8,11 +48,7 @@ Sara Duterte ousted as VP and barred from office
 
 2026-12-17 HKT 18:27
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881913_1_20261217180730.jpg?w=1200&ssl=1&quality=75" alt="A senator explains his vote in the Senate in Pasay City. Photo: Reuters"></div>
-
-A senator explains his vote in the Senate in Pasay City. Photo: Reuters
-
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881913_2_20261217180730.jpg?w=1200&ssl=1&quality=75" alt="Sara Duterte has described her impeachment trial as politically motivated. File photo: Reuters"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881913_2_20261217180730.jpg&q=75" alt="Sara Duterte has described her impeachment trial as politically motivated. File photo: Reuters"></div>
 
 Sara Duterte has described her impeachment trial as politically motivated. File photo: Reuters
 
@@ -32,7 +68,7 @@ New subsidised flats offered at 70pc of market value
 
 2026-12-17 HKT 17:24
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881904_1_20261217170714.jpg?w=1200&ssl=1&quality=75" alt="The Housing Society says the Kai Tak project offers units with saleable areas ranging from 328 to 657 square feet. Photo courtesy of the Housing Society"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881904_1_20261217170714.jpg&q=75" alt="The Housing Society says the Kai Tak project offers units with saleable areas ranging from 328 to 657 square feet. Photo courtesy of the Housing Society"></div>
 
 The Housing Society says the Kai Tak project offers units with saleable areas ranging from 328 to 657 square feet. Photo courtesy of the Housing Society
 
@@ -50,7 +86,7 @@ HK stocks fall as mainland ends mixed on chip hopes
 
 2026-12-17 HKT 17:06
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881898_1_20261217165954.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index ended trading down 84 points, or 0.4 percent, at 21,872 in Hong Kong on Thursday. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881898_1_20261217165954.jpg&q=75" alt="The Hang Seng Index ended trading down 84 points, or 0.4 percent, at 21,872 in Hong Kong on Thursday. File photo: RTHK"></div>
 
 The Hang Seng Index ended trading down 84 points, or 0.4 percent, at 21,872 in Hong Kong on Thursday. File photo: RTHK
 
@@ -68,7 +104,7 @@ St Paul's reports eClass breach amid Shue Yan hack
 
 2026-12-17 HKT 16:48
 
-<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881897_1_20261217160316.jpg?w=1200&ssl=1&quality=75" alt="St Paul's Co-educational College says the data of 2,800 people were affected in the eClass breach. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881897_1_20261217160316.jpg&q=75" alt="St Paul's Co-educational College says the data of 2,800 people were affected in the eClass breach. File photo: RTHK"></div>
 
 St Paul's Co-educational College says the data of 2,800 people were affected in the eClass breach. File photo: RTHK
 
@@ -945,53 +981,3 @@ Messi led Inter Miami to the Leagues Cup in 2023, the Supporters Shield title in
 Lionel Messi was named Major League Soccer's Most Valuable Player on Tuesday, winning the award for a record-breaking third consecutive time. The Inter Miami star, who also captured this season's MLS Golden Boot award after scoring a league-leading 26 goals, is the first player to win a hat-trick of MVP honours. The 39-year-old Argentine icon received just over 79 percent of votes in a ballot split between MLS players, club staff and media members, an MLS statement said. Nashville's Hany Mukhtar was second with just under 11 percent of total votes, and FC Cincinnati's Evander third with two percent. Messi has had a transformative effect on MLS since joining Miami in 2023 following his stint at Paris Saint-Germain. Outgoing MLS commissioner Don Garber told ESPN in an interview on Monday that "without Messi, MLS wouldn't be the league that it is today and has the promise to be." Paying tribute to Messi's competitive spirit, Garber told ESPN: "I'm astounded by the fact that he plays every minute of every game he plays in and believes in Major League Soccer, is the most hard-nosed competitor that I've ever seen in any sport, and he's still got some time. "I don't think any of us fully realise and comprehend what it's like to have the best player who's ever played the sport to spend years in your league wearing one of your jerseys. It's remarkable." Over the last three MLS regular seasons, the former Argentina captain, who retired from international football after this year's World Cup, has scored 75 goals with 52 assists. Messi led Inter Miami to the Leagues Cup in 2023, the Supporters Shield title in 2024 and the club's first MLS Cup crown in 2025. Inter Miami were eliminated in the first round of this season's MLS play-offs. (AFP)
 
 Edited by Cecil Wong
-
-
----
-### Russia, Ukraine swap 500 POWs in major exchange
-
-*2026-12-16 07:29*
-
-added by RTHK
-
-Russia, Ukraine swap 500 POWs in major exchange
-
-2026-12-16 HKT 07:29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881673_2_20261216073220.jpg&q=75"></div>
-
-Ukraine's POW coordination centre described the agreed exchanges as the "largest ever". Photo: Reuters
-
-Ukraine's POW coordination centre described the agreed exchanges as the "largest ever". Photo: Reuters
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881673_3_20261216073220.jpg&q=75" alt="Oleksandr Antonenko, a Ukrainian prisoner of war, kisses his daughter after he returned home. Photo: Reuters"></div>
-
-Oleksandr Antonenko, a Ukrainian prisoner of war, kisses his daughter after he returned home. Photo: Reuters
-
-Jamie Clarke reports
-
-Russia and Ukraine exchanged 500 prisoners of war each on Tuesday, both sides said, the first part of a major swap dubbed the "largest" of the almost five-year war. The prisoner swap, the first stage of which was due to take place over Tuesday and Wednesday, was brokered during direct negotiations between the warring sides in November. Russian human rights commissioner Yana Lantratova and Ukrainian counterpart Dmytro Lubinets greeted each other in Belarus ahead of the swap, video published by Russia's state TASS news agency showed. "500 Russian service members have been returned from territory controlled by the Kyiv regime," the Russian defence ministry said in a statement on the state-backed MAX social media platform. "In exchange, 500 Ukrainian Armed Forces prisoners of war were handed over." Ukrainian President Volodymyr Zelensky confirmed the swap, saying on social media that among the released were "people who are seriously ill or severely wounded. Some have been held in Russian captivity since 2022." Images he posted showed the released Ukrainians, many looking gaunt with their heads shaven and wrapped in the country's blue-and-yellow flags as they rejoiced. "The next stages should follow in the very near future," Zelensky added, thanking the United States "for its mediation". US President Donald Trump said on his Truth Social network that the exchanges would involve 1,702 prisoners from each side. Ukraine's POW coordination centre described the agreed exchanges as the "largest ever". Images published by Belarusian state media showed what appeared to be buses carrying Ukrainian POWs travelling towards the Belarusian-Ukrainian border, having been flown into Belarus earlier. The Kremlin said on Friday that Russian President Vladimir Putin proposed the pre-Christmas prisoner exchange in a phone call with Trump. The latest exchange came after Ukraine and Russia confirmed on Monday that their forces would observe a ceasefire over Christmas – both Catholic and Orthodox dates – and the New Year. AFP reporters in northern Ukraine saw families gathering in heated tents ahead of the exchange, braving cold weather, hoping to hear news about their relatives. Many had brought flags and placards featuring images of their loved ones and the dates and locations of when they went missing. Nadiia Ostapovych, a Ukrainian mother whose two sons went missing in combat, said she was holding out hope they would be returned. "They are alive. What does a mother feel? Every mother has a feeling. They are alive. We hope until the very end," she told AFP. She said she came to every prisoner swap between the two sides, in the hope she would be reunited with her sons. Since Russia launched a full-scale war against Ukraine in February 2022, the exchange of prisoners and the remains of fallen fighters have been one of the few areas of cooperation between the warring sides. Both Moscow and Kyiv have exchanged thousands of captive soldiers since the conflict began. US-led efforts to broker an end to the war, Europe's deadliest since World War II, remain deadlocked over multiple issues, including territory. Later on Tuesday a Russian ballistic missile attack on the Ukrainian capital killed at least seven people and caused heating outages, Kyiv Mayor Vitali Klitschko said. Another person was killed in a strike on the Ukrainian-held eastern city of Dnipro, the regional governor Oleksandr Ganja said. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Death toll in Indian mine disaster rises to 18
-
-*2026-12-16 07:21*
-
-added by RTHK
-
-Death toll in Indian mine disaster rises to 18
-
-2026-12-16 HKT 07:21
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881675_1_20261215235243.jpg&q=75" alt="Relatives of some of the miners who remain trapped underground have been awaiting news of their loved ones as rescue work continues. Photo: Reuters"></div>
-
-Relatives of some of the miners who remain trapped underground have been awaiting news of their loved ones as rescue work continues. Photo: Reuters
-
-The death toll from an explosion in a coal mine that trapped at least 50 miners underground in eastern India has risen to 18, officials said on Wednesday. Rescuers earlier found four bodies in the mine in eastern India, where an explosion two days ago trapped at least 50 miners. Rescue efforts have been hampered by hazardous conditions underground, damaged ventilation infrastructure and difficulties clearing debris from the mine's roadways, the officials overseeing the operation said earlier on condition of anonymity. Some rescue workers have also fallen ill during the operation, adding to the difficulties faced by the teams trying to reach the trapped miners, they said. A team from the National Disaster Response Force found the four bodies inside the mine, Suvendu Adhikari, chief minister of the eastern Indian state of West Bengal, told reporters late on Tuesday. With the location of those bodies, the toll has gone up to five after Sunday's explosion, when one person was killed. The incident has renewed scrutiny of mine safety at a time when the industry is stepping up capacity. Mine deaths in India have almost doubled since 2022, prompting a union to call for an end to privately operated mines. An army team will join rescue operations at the coal mine in Asansol, while a team of mining experts from Australia was expected to arrive in Kathmandu, Nepal's capital, late on Tuesday before travelling to the site, Adhikari said. "The hazardous gas at the site makes the operation extremely dangerous," he said. The mine, Chinakuri No. 3, is in the Raniganj coalfield. India's east, where West Bengal state is situated, is known for its vast coal deposits. Earlier, Eastern Coalfields Ltd (ECL), a subsidiary of state-run Coal India Ltd, the world's biggest coal miner, said rescue teams had established ventilation down to the mine's 27th level out of 32, without disclosing the cause of the blast. Rescuers had advanced 1,190 metres along the mine's roadways, with the trapped miners likely to be about 3,000 metres from the entrance, the officials said earlier. The distance refers to the route inside the mine, not the depth. Outside, relatives gathered near the site, sitting in groups and making phone calls to update family members on the situation. "We have been sitting here for 36 hours, but nobody is telling us anything. We have had no news of him. I will sit here on a fast until death. I will not eat anything or drink water until we hear about him," said 47-year-old Harul Lal Das, whose 27-year-old son-in-law, Amit Kumar Das, is trapped in the mine. "He was our lifeline. If he dies, we will all die. We are lifeless now. Our only hope is that he comes back alive. Only then will we come back to life," Harul Lal Das said. "The reported carbon monoxide concentration exceeding 2,000 parts per million (in the mine), against the permissible limit of 50 ppm in mine roadways, indicates an extremely hazardous atmosphere," said Varun Adhikari, a principal geologist, who has provided technical assistance in tunnelling incidents. The Chinakuri mines have had deadlier accidents in the past. An explosion at Chinakuri No. 1 and No. 2 in 1958 killed 176 miners. "This (latest) disaster is not merely an accident, but the result of gross negligence of safety and practical neglect of appropriate monitoring systems," Colliery Mazdoor Sabha of India, a trade union representing coal mine workers, said in a statement. The union called for the government to remove private developers from coal mines and scrap the revenue-sharing model, and hand all mines that private companies run under these arrangements to Coal India and its subsidiaries. (Reuters) _____________________________
-
-Last updated: 2026-12-16 HKT 11:34
-
-Edited by Tony Sabine

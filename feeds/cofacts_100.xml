@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-17T10:47:18.946000+00:00</updated>
+  <updated>2026-12-17T11:23:29.131000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2o220gnn4otkp</id>
+    <title>https://www.facebook.com/share/r/19zWQsVvBz/</title>
+    <updated>2026-12-17T11:23:29.131000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/19zWQsVvBz/
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2o220gnn4otkp"/>
+    <summary>https://www.facebook.com/share/r/19zWQsVvBz/</summary>
+    <published>2026-12-17T11:23:29.131000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/3qm3kp8hje7c</id>
+    <title>https://www.cmoney.tw/r/64/laacog</title>
+    <updated>2026-12-17T10:55:09.125000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.cmoney.tw/r/64/laacog
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3qm3kp8hje7c"/>
+    <summary>https://www.cmoney.tw/r/64/laacog</summary>
+    <published>2026-12-17T10:55:09.125000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/32z9adc83keoc</id>
     <title>https://youtube.com/shorts/kfPtaaz5WKE?si=8ohllo_iPmk8Zdtc</title>
@@ -2530,33 +2556,5 @@
     <link href="https://cofacts.tw/article/14s7znw948juw"/>
     <summary>https://youtu.be/k6yIXMqMT_I?si=E9hH1zW9M-jW5Ku4</summary>
     <published>2026-12-15T18:56:24.467000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/28s6evpyjq1nc</id>
-    <title>年轻人不买车不买房却走进了四大坑1⃣️#shorts #wealth #youtubeshorts #熱門 #财经</title>
-    <updated>2026-12-16T10:50:01.538146+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>年轻人不买车不买房却走进了四大坑1⃣️#shorts #wealth #youtubeshorts #熱門 #财经
-</p>]]></content>
-    <link href="https://cofacts.tw/article/28s6evpyjq1nc"/>
-    <summary>年轻人不买车不买房却走进了四大坑1⃣️#shorts #wealth #youtubeshorts #熱門 #财经</summary>
-    <published>2026-12-15T16:27:01.371000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3slwbfgswauuw</id>
-    <title>為確保您的個資安全，並避免因個人延誤導致帳戶遭到凍結，還請您盡快聯繫專員完成相關手續。</title>
-    <updated>2026-12-15T15:43:29.516000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>為確保您的個資安全，並避免因個人延誤導致帳戶遭到凍結，還請您盡快聯繫專員完成相關手續。
-</p>
-<p>您好，只要您配合專員那邊的作業流程，專員後續就會立即協助您完成取消作業。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3slwbfgswauuw"/>
-    <summary>為確保您的個資安全，並避免因個人延誤導致帳戶遭到凍結，還請您盡快聯繫專員完成相關手續。</summary>
-    <published>2026-12-15T15:43:29.516000+00:00</published>
   </entry>
 </feed>

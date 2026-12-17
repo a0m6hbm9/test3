@@ -1,3 +1,19 @@
+### https://www.facebook.com/share/r/19zWQsVvBz/
+
+*2026-12-17 11:23｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/19zWQsVvBz/
+
+
+---
+### https://www.cmoney.tw/r/64/laacog
+
+*2026-12-17 10:55｜Cofacts 真的假的（社群查核資料）*
+
+https://www.cmoney.tw/r/64/laacog
+
+
+---
 ### https://youtube.com/shorts/kfPtaaz5WKE?si=8ohllo_iPmk8Zdtc
 
 *2026-12-17 10:47｜Cofacts 真的假的（社群查核資料）*
@@ -2053,21 +2069,3 @@ https://www.setn.com/news/1950741
 *2026-12-15 18:56｜Cofacts 真的假的（社群查核資料）*
 
 https://youtu.be/k6yIXMqMT_I?si=E9hH1zW9M-jW5Ku4
-
-
----
-### 年轻人不买车不买房却走进了四大坑1⃣️#shorts #wealth #youtubeshorts #熱門 #财经
-
-*2026-12-15 16:27｜Cofacts 真的假的（社群查核資料）*
-
-年轻人不买车不买房却走进了四大坑1⃣️#shorts #wealth #youtubeshorts #熱門 #财经
-
-
----
-### 為確保您的個資安全，並避免因個人延誤導致帳戶遭到凍結，還請您盡快聯繫專員完成相關手續。
-
-*2026-12-15 15:43｜Cofacts 真的假的（社群查核資料）*
-
-為確保您的個資安全，並避免因個人延誤導致帳戶遭到凍結，還請您盡快聯繫專員完成相關手續。
-
-您好，只要您配合專員那邊的作業流程，專員後續就會立即協助您完成取消作業。

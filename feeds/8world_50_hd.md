@@ -1,3 +1,211 @@
+### 印度煤矿爆炸死亡升至33人 约60人失踪
+
+*2026-12-17 19:35｜8world*
+
+印度阿桑索尔一座煤矿发生爆炸，约60名矿工被困井下，累计死亡人数增至33人。路透社报道，这座煤矿于星期天（13日）发生爆炸，随着救援人员又寻获15具遗体，累计死亡人数增至33人。专家指出，涉事矿井多个区域的一氧化碳（Carbon monoxide）浓度已超过允许上限的40倍，而救援人员和当地官员则表示，搜寻到任何生还者的机会很低。当地警方也说，救援人员仍面临有毒气体和残骸的威胁，而控制气体的工作已完成约60%。八队井下施救 遗体靠DNA辨认印度联邦政府已紧急增派更多救援人员协助救援工作，一支澳大利亚的救援队也于昨晚（16日）加入行动。涉事煤矿运营者之一的东部煤田有限公司（Eastern Coalfields Ltd）说，目前有八支救援队部署在井下施救。由于罹难者遗体已腐烂，当局正通过脱氧核糖核酸（DNA）检测和血液样本，辨认已寻获的遗体。西孟加拉邦首席部长苏文杜·阿迪卡里（Suvendu Adhikari）昨晚（16日）在记者会上表示，估计约有60人因煤矿爆炸而下落不明。若失踪工人无一幸存，这场灾难可能成为印度自1995年以来最严重的煤矿事故。据报道，当时位于比哈尔邦（Bihar）的贾坎德邦（Jharkhand）一座矿井的地下区域被水淹没，导致64名矿工死亡。家属矿区苦等 工会指通风失灵仍爆破报道也指，被困矿工家属自星期天（13日）起一直在矿区等待，部分亲属则急忙确认亲人是否在已寻获并被送往医院的遗体中。全印度煤矿工人联合会（All India Coal Workers’ Federation）指称，尽管涉事矿井主通风系统已失灵约7小时，且管理层无视工人关于易燃气体的警告，仍进行爆破采煤。涉事煤矿运营者东部煤田有限公司与Innovative Mining Projects暂未对指控置评。
+
+摘要：印度阿桑索尔一座煤矿13日爆炸，约60名矿工被困，死亡人数增至33人。
+
+矿井多处一氧化碳浓度超标40倍，救援人员和地方官员称生还机会很低。
+
+印度增派救援人员，澳大利亚救援队16日晚加入；8支队伍在井下施救，遗体需脱氧核糖核酸辨认。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_2.png%3Fitok%3D06azpqYc&q=75" alt="印度阿桑索尔一座煤矿发生爆炸，约60名矿工被困井下。（图：路透社）"></div>
+
+印度阿桑索尔一座煤矿发生爆炸，约60名矿工被困井下。（图：路透社）
+
+印度阿桑索尔一座煤矿发生爆炸，约 60 名矿工被困井下，累计死亡人数增至 33 人。
+
+路透社报道，这座煤矿于星期天（ 13 日）发生爆炸，随着救援人员又寻获 15 具遗体，累计死亡人数增至 33 人。
+
+专家指出，涉事矿井多个区域的一氧化碳（ Carbon monoxide ）浓度已超过允许上限的 40 倍，而救援人员和当地官员则表示，搜寻到任何生还者的机会很低。
+
+当地警方也说，救援人员仍面临有毒气体和残骸的威胁，而控制气体的工作已完成约 60% 。
+
+印度联邦政府已紧急增派更多救援人员协助救援工作，一支澳大利亚的救援队也于昨晚（ 16 日）加入行动。
+
+涉事煤矿运营者之一的东部煤田有限公司（ Eastern Coalfields Ltd ）说，目前有八支救援队部署在井下施救。
+
+由于罹难者遗体已腐烂，当局正通过脱氧核糖核酸（ DNA ）检测和血液样本，辨认已寻获的遗体。
+
+西孟加拉邦首席部长苏文杜 · 阿迪卡里（ Suvendu Adhikari ）昨晚（ 16 日）在记者会上表示，估计约有 60 人因煤矿爆炸而下落不明。
+
+若失踪工人无一幸存，这场灾难可能成为印度自 1995 年以来最严重的煤矿事故。
+
+据报道，当时位于比哈尔邦（ Bihar ）的贾坎德邦（ Jharkhand ）一座矿井的地下区域被水淹没，导致 64 名矿工死亡。
+
+报道也指，被困矿工家属自星期天（ 13 日）起一直在矿区等待，部分亲属则急忙确认亲人是否在已寻获并被送往医院的遗体中。
+
+全印度煤矿工人联合会（ All India Coal Workers’ Federation ）指称，尽管涉事矿井主通风系统已失灵约 7 小时，且管理层无视工人关于易燃气体的警告，仍进行爆破采煤。
+
+涉事煤矿运营者东部煤田有限公司与 Innovative Mining Projects 暂未对指控置评。
+
+標籤：印度、India、煤矿场、coal mine、爆炸、blasts
+
+
+---
+### 马国男子涉地铁上触摸邻座大腿 网民指疑性骚扰惯犯
+
+*2026-12-17 19:26｜8world*
+
+摘要：吉隆坡捷运加影线一名年轻男子被指遭邻座男子触摸和捏大腿，视频上网后引发热议。
+
+多名网民声称涉事男子疑似性骚扰惯犯，常在清晨接近男学生和年轻男子。
+
+Rapid KL称，已交内部安全团队审查和监控，并呼吁受害者报警或提供资料协助调查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DLvqeXGNz&q=75" alt="马来西亚吉隆坡一名年轻男子被指在地铁上遭邻座男子不断触摸大腿，还被捏大腿。（图：中国报）"></div>
+
+马来西亚吉隆坡一名年轻男子被指在地铁上遭邻座男子不断触摸大腿，还被捏大腿。（图：中国报）
+
+马来西亚吉隆坡一名年轻男子被指在地铁上遭邻座男子不断触摸大腿，还被捏大腿。相关视频上传至社交媒体平台后引发热议，许多网民指控有关男子疑似性骚扰惯犯。
+
+马国《中国报》报道，一名网民昨天（ 16 日）在社交媒体平台发文表示，他在下班搭乘捷运加影线时，目睹事情的经过。
+
+这名网民指出，他认为有关行为已构成性骚扰，并呼吁捷运业者 Rapid KL 调查此事。
+
+另一名网民则称，他事发时也在同一辆列车上，并发现男子除了触摸年轻男子大腿还在对方腿上写字。男子在对方出声警告后，仍继续骚扰对方。
+
+他指出，被骚扰的年轻男子最终起身，并换到其他座位。这名网民也于事后向地铁辅警通报。
+
+据报道，多名网民声称，有关男子疑似是性骚扰惯犯，并常在清晨时段出现，主动接近男学生及年轻男子。
+
+有网民透露，他自己曾遇到同一名男子，并指对方不仅会在捷运加影线出现，也似乎于每天清晨 6 点搭乘轻轨大城堡线。
+
+该网民称，他曾发现男子与一名男大学生搭讪。
+
+也有网民表示，自己的儿子曾两度遇上同一名男子，并遭对方触摸与性骚扰。所幸，儿子及时推开对方的手，出声喝止并移往另一节车厢。
+
+她说，儿子第二次遇到该名男子是在今年 10 月左右，由于儿子当时感到害怕，不敢录影，只能远距离拍下对方照片，以便向当局通报。
+
+她称，在儿子离开后，该男子竟转而接近另一名小男孩。
+
+也有网民指出，自己的双胞胎孩子曾多次遇到该名男子，并表示该男子会从另一节车厢走过来，刻意坐在男性乘客、尤其是穿短裤的男性身旁，搭讪对方并不断触摸对方。
+
+Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步行动，并呼吁任何曾遭该名男子骚扰的人士向警方报案。
+
+受害者也可通过即时通信应用软件 WhatsApp 将相关资料分享给支援团队，以协助监控工作。
+
+標籤：马来西亚、Malaysia、吉隆坡、Kuala Lumpur、地铁、性骚扰、sexual harassment、惯犯
+
+
+---
+### 沙巴垃圾填埋场火患受控 亚庇烟霾显著消散
+
+*2026-12-17 19:19｜8world*
+
+摘要：沙巴卡尤马当填埋场16日发生火患，浓烟一度笼罩亚庇、斗亚兰和兵南邦。
+
+火势已受控，8.09公顷受影响；暂无伤亡，烟霾显著消散。
+
+消防员仍在扑灭剩余火点，并动用水罐车和挖掘机协助灭火。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb.png%3Fitok%3DIKdMFaGu&q=75" alt="马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）"></div>
+
+马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）
+
+马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩亚庇（ Kota Kinabalu ）、斗亚兰（ Tuaran ）以及兵南邦（ Penampang ）。据悉，火势已经受控，迄今无伤亡报告，烟霾也已显著消散。
+
+综合马国媒体《婆罗洲邮报》和《星报》报道，沙巴消防及拯救局今天（ 17 日）表示，当局于昨天（ 16 日）下午 4 点 06 分接获通报，指卡尤马当填埋场（ Kayu Madang landfill ）发生火患。
+
+当局指出，火灾影响 16.59 公顷填埋场中的 8.09 公顷。火势已经受控，但仍需扑灭剩余火点。
+
+当地消防及拯救局昨天（ 16 日）赶赴现场后发现，火势已蔓延至填埋场大片区域。
+
+据报道，在水源耗尽后，消防员难以控制火势，并向水务部门寻求协助，由水罐车提供额外水源。
+
+当局也动用外部承包商提供的挖掘机覆盖燃烧废物，以帮助扑灭剩余火点并防止火势蔓延。
+
+其中一台挖掘机在清理燃烧垃圾时，因地面不平而翻覆，所幸并未造成人员伤亡。
+
+第二天的行动涉及 18 名消防员和两名高级官员，以及两辆消防车和三辆水罐车。
+
+消防队分别来自斗亚兰、亚庇和兵南邦消防局等，并获得亚庇市政厅（ DBKK ）和民防部队人员协助。
+
+报道也指，这是该市的垃圾填埋场自 2024 年以来第三次重大火灾。
+
+標籤：马来西亚、Malaysia、沙巴、Sabah、垃圾填埋场、Landfill、火患、fire
+
+
+---
+### 旅游局：国际竞争日益激烈 要维持旅游业增长更具挑战
+
+*2026-12-17 17:58｜8world*
+
+摘要：新加坡旅游局预计，明年到访的旅客人数和旅游消费将实现温和增长，休闲娱乐活动将是推动旅游业长期增长的关键。
+
+不过当局也说，随着国际活动主办权的竞争加剧，加上旅客喜好日趋多元化，要继续维持旅游业的增长势头，可能变得更具挑战性。
+
+旅游局表示，看重的不只是活动门票收入，还包括旅客在其他体验活动方面的消费。预计休闲娱乐活动将助力我国在2040年前，将年旅游消费额提高到470亿至500亿元。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+新加坡旅游局预计，明年到访的旅客人数和旅游消费将实现温和增长，休闲娱乐活动将是推动旅游业长期增长的关键。 不过当局也说，随着国际活动主办权的竞争加剧，加上旅客喜好日趋多元化，要继续维持旅游业的增长势头，可能变得更具挑战性。 从美国歌坛天后泰勒丝、女神卡卡，到近来的韩国人气男团防弹少年团。在本地举行的这些演唱会，吸引世界各地歌迷到访狮城。 但争办大型活动竞争日益激烈，如何满足旅客多元化需求是一大挑战。 新加坡旅游局休闲旅游活动署长郭特伊说：“我们必须在全年策划丰富多元的活动，让新加坡一整年都充满活力，让旅客不只是为了大型标志性活动而来。在这些活动之外，也有充分的理由到访新加坡。” 旅游局也为明年策划多项大型活动，包括日本流行音乐组合YOASOBI在东南亚的唯一一站演出，以及迈克尔杰克逊音乐剧的区域首演等。 不过旅游局表示，看重的不只是门票收入，还包括旅客在周边商品、餐饮，以及其他体验活动方面的消费。 当局预计，休闲娱乐活动将助力我国在2040年前，将年旅游消费额提高到470亿至500亿元。
+
+標籤：新加坡旅游局、taylor swift、BTS、BTS THE CITY ARIRANG SINGAPORE
+
+
+---
+### 削巴士路线助地铁增收？ 萧振祥驳斥公交重利之说
+
+*2026-12-17 18:45｜8world*
+
+摘要：交通部长萧振祥反驳网民指政府为了追求盈利，削减与地铁线路重叠的巴士路线。他表示，新加坡公共交通业者其实都是亏损经营。
+
+有网民在部长领英（LinkedIn）留言，指新加坡政府注重盈利多于乘客的选择，部长亲自回应反驳网民观点，双方展开一来一往的唇枪舌剑。
+
+萧振祥指出，新加坡的公共交通系统是亏损运营的。除了资本开支，政府每年为巴士和地铁分别提供约10亿元的营运津贴。单就巴士而言，车资回收率（farebox ratio）约为50%，也就是说，车资收入只能承担一半的营运成本。这些数据经常公布，也都有公开记录可查。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjefferey.jpeg%3Fitok%3DWevVZbE7&q=75" alt="交通部长萧振祥11月到访伦敦和曼彻斯特，考察当地的电动巴士车队。（图：领英/萧振祥）"></div>
+
+交通部长萧振祥11月到访伦敦和曼彻斯特，考察当地的电动巴士车队。（图：领英/萧振祥）
+
+有网民指政府为了追求盈利，刻意削减与地铁线路重叠的巴士路线，交通部长萧振祥对此作出驳斥，解释有关调整是出于资源调配的考量，并表示我国公共交通系统一直处于亏损状态。
+
+萧振祥本周稍早前在职场社交平台领英（LinkedIn）分享到访英国的心得，他这次是与陆路交通管理局官员一同到访伦敦和曼彻斯特，考察当地的电动巴士车队、员工培训，以及人工智能方面的应用。
+
+有网民在他的帖文留言，指政府注重盈利多于乘客的选择。这名网民说，其他城市在地铁沿线，都会保留与地铁线路平行的巴士路线，这不仅能分散客流，也让乘客有更多出行选择。
+
+这名网民说：“就我个人而言，我宁愿搭一个小时有座位可坐的巴士，也不要搭40分钟挤得像沙丁鱼的地铁。新加坡向来把盈利放在首位，而不是乘客的便利和出行选择，所以每当开通新地铁线，当局就会取消与地铁线路重叠的巴士路线。”
+
+对此，部长在留言中直截了当地回应：“这并不正确。”
+
+这名网民随后还分享本地和海外媒体多年前的报道，指我国取消与地铁线路重叠的巴士路线，而伦敦则保留这类巴士路线，作为地铁发生故障时的备用交通安排。
+
+其他网民也加入讨论，有网民表示同意以上看法，并以滨海市区线启用后受到调整的66号巴士路线为例。
+
+萧振祥留言解释说，本地的公共交通系统是亏损营运的。除了资本开支，政府每年为巴士和地铁分别提供约10亿元的营运津贴。单就巴士而言，车资回收率（farebox ratio）约为50%，也就是说，车资收入只能承担一半的营运成本。
+
+“地铁和巴士的载客量不能相提并论。一列六节车厢的地铁列车可载1600人，一辆双层巴士则只能载约110人。换句话说，一列地铁列车的载客量，相当于15辆首尾相接、在道路上行驶的巴士。”
+
+他进一步补充，总会有人像这网民一样更喜欢乘搭巴士，不过，每当新的地铁线路开通，与地铁线路重叠的巴士服务，客流量总会下降，数据也印证了这一点。
+
+“我们必须不断作出调整，确保公共交通网络能够持续营运。其他地区也有巴士服务的需求，但我们在任何一个时期能够调配的巴士和巴士车长数量都是有限的。”
+
+其他网民也纷纷留言提供各种建议，其中一名网民认为，如果与地铁线路重叠的巴士服务客流量有所下降，或许交通部可以考虑将这些巴士服务改为快捷巴士服务，而不是直接取消有关路线。
+
+標籤：交通部长萧振祥、公共交通、亏本经营
+
+
+---
 ### 吉布提外海油轮起火 19人获救7名船员失踪
 
 *2026-12-17 18:40｜8world*
@@ -12,7 +220,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_184043.png?w=1200&ssl=1&quality=75" alt="示意图。（图：法新社）"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_184043.png%3Fitok%3DKjBqfRe4&q=75" alt="示意图。（图：法新社）"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 东非国家吉布提（Djibouti）当局表示，一艘油轮昨天（16日）在吉布提外海起火，船上26人当中，有19人获救，另外七名船员下落不明。
 
@@ -25,10 +233,6 @@
 一艘途经的帆船救起19名船员，当局正继续搜寻其余七人。
 
 吉布提位于非洲之角，地处非洲与阿拉伯半岛交汇处，并同具有重要战略意义的曼德海峡（Bab el-Mandeb Strait）毗邻。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 標籤：吉布提、油轮、起火、获救、djibouti
 
@@ -48,7 +252,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_183447.png?w=1200&ssl=1&quality=75" alt="美国总统特朗普。（图：美联社）"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_183447.png%3Fitok%3DPq15KCml&q=75" alt="美国总统特朗普。（图：美联社）"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
 
 美国总统特朗普在要求进一步公开已故富豪爱泼斯坦（Jeffrey Epstein）相关档案的法案即将自动成为法律前数分钟，行使总统否决权，引发共和党和民主党议员强烈不满。
 
@@ -59,12 +263,6 @@
 美国国会众议院已安排在美国东部时间今天（17日）上午9点，也就是新加坡时间今晚10点举行表决，寻求推翻特朗普的否决决定。
 
 有关法案早前在众议院以419票对4票获得通过，并在参议院获得一致通过。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 標籤：特朗普、爱泼斯坦、Donald Trump、Jeffrey Epstein、否决权
 
@@ -84,17 +282,11 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/robinsons-jem.JPG?w=1200&ssl=1&quality=75" alt="裕廊东Jem的罗敏申百货将在8月底结束营业。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Frobinsons-jem.JPG%3Fitok%3Do1fNnMcL&q=75" alt="裕廊东Jem的罗敏申百货将在8月底结束营业。"></div>
 
 裕廊东Jem的罗敏申百货将在8月底结束营业。
 
 百货公司罗敏申（Robinsons）负责会员奖励计划的一家第三方供应商，发生网络安全事故。部分顾客的个人资料，包括姓名、电邮地址、手机号码，以及订单信息等可能泄露。不过公司表示，顾客的支付以及财务资料没有受到影响。 罗敏申今天（17日）发电邮通知顾客，负责管理公司会员奖励计划的第三方服务供应商Yotpo，在本月11日通知公司指，可能遭到未经授权的访问涉及顾客资料，并在13日证实发生资料外泄事件。 根据评估以及目前掌握的信息，可能受影响的顾客资料包括全名、电邮地址、手机号码，以及订单和商品详情等。 罗敏申表示，公司和Yotpo都未储存顾客的付款或财务资料，因此这类资料不受影响。截至发出通知时，公司未发现顾客资料遭滥用的迹象。 罗敏申也指出，事件发生在Yotpo的系统内，公司的官方网站及内部系统并未受到影响。Yotpo则在发现事件后立即启动应急程序。 公司说：“Yotpo已经停用受影响的访问权限，并在整个系统中实施额外安全措施等。他们也在外部网络安全专家的协助下，控制住未经授权的访问活动，预计不会再发生进一步的未经授权访问。” 罗敏申提醒顾客，不法分子可能利用受影响的个人资料，冒充罗敏申、旗下R List会员奖励计划或其他机构行骗。 “这些诈骗手法可能包括发送与会员积分、奖励、促销优惠、送货或账户更新有关的虚假电邮或简讯，诱骗顾客点击恶意链接、透露个人或财务资料，或进行未经授权的付款。 公司呼吁顾客对于类似的可疑讯息保持警惕。 个人资料保护委员会（PDPC）回复《8视界新闻网》询问时表示，已知悉罗敏申海外服务供应商发生的资料外泄事件，并正联系相关方面，以了解更多详情。 新加坡网络安全局受询时也证实已知悉有关事件，并已向罗敏申提供补救措施方面的建议。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -104,7 +296,7 @@
 
 今年首三个季度，樟宜机场共查获6619起走私漏税香烟案，比去年同期增加29%。移民与关卡局和新加坡关税局加强执法合作，在今年2月到6月间侦破一系列有组织的漏税香烟走私案，12名外籍人士被捕后分别被判坐牢三到五个月，涉及逃缴的关税和消费税总额超过17万元。移民与关卡局和新加坡关税局今天（17日）发表联合文告说，今年2月，移民与关卡局人员在樟宜机场发现三名外籍旅客行为可疑，于是对他们展开进一步检查，结果在他们携带的物品中发现大量漏税香烟。三人随后被移交关税局调查。关税局将调查所得的情报同移民与关卡局的综合目标中心（Integrated Targeting Centre，简称ITC）共享，双方在今年3月锁定另一名涉嫌走私漏税香烟的入境旅客。这名旅客声称没有托运行李，但调查发现，一名同伙已领取两人的托运行李，并离开樟宜机场。两个机构通过持续调查和共享情报，在4月锁定更多涉嫌参与走私活动的旅客，并掌握相关作案手法。当局随后改进风险评估机制，在5月到6月间逮捕更多人，包括3月案件中的同伙。被捕的12人因触犯《关税法令》被控上法庭及判刑，服刑后都已被驱逐出境，并被禁止再次入境我国。涉案漏税香烟也被起获，涉及逃缴的关税和消费税总额达17万3829元。利用情报锁定高风险对象当局表示，这些执法成果彰显了移民与关卡局采取多层次边境安全措施的成效。综合目标中心利用预先取得的资料和数据分析，在旅客、车辆和货物抵境前进行风险评估，识别风险较高的对象，并在关卡展开更严格的检查。这让移民与关卡局能更有效地调配资源，侦测潜在的边境安全威胁。多个执法机构进驻中心 加强执法合作为进一步加强我国的边境安全，移民与关卡局安排多个执法机构进驻综合目标中心。这些机构在同一地点办公，有助于更及时地共享情报和协调执法行动，更有效地在关卡识别和拦截可能构成安全威胁的人员和货物。关税局今年也进驻中心，进一步加强两个机构打击漏税商品走私活动，以及侦查企图逃缴关税和消费税行为的能力。除了利用情报锁定高风险对象，移民与关卡局也依靠前线人员的警觉性和行李扫描，侦查未在抵境前风险评估中发现的走私活动。根据《关税法令》，买卖、运送、储存或持有漏税香烟等行为均属严重罪行。一旦罪成，违例者可被判罚款最高相当于逃缴关税和消费税总额的40倍，或坐牢最长六年，或两者兼施。移民与关卡局和关税局表示，将继续紧密合作，打击走私漏税香烟和其他违禁品的活动。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/changi.jpeg?w=1200&ssl=1&quality=75" alt="樟宜机场。（图：王钲扬）"></div><p align="center"><em>樟宜机场。（图：王钲扬）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fchangi.jpeg%3Fitok%3DMpEMOsMV&q=75" alt="樟宜机场。（图：王钲扬）"></div><p align="center"><em>樟宜机场。（图：王钲扬）</em></p>
 
 今年首三个季度，樟宜机场共查获6619起走私漏税香烟案，比去年同期增加29%。
 
@@ -142,10 +334,6 @@
 
 移民与关卡局和关税局表示，将继续紧密合作，打击走私漏税香烟和其他违禁品的活动。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
 標籤：樟宜机场、走私漏税香烟、移民与关卡局、新加坡关税局
 
 
@@ -164,7 +352,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="新加坡军事法庭。（图：国防部）"></div><p align="center"><em>新加坡军事法庭。（图：国防部）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fphoto_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg%3Fitok%3DdEdvCZT7&q=75" alt="新加坡军事法庭。（图：国防部）"></div><p align="center"><em>新加坡军事法庭。（图：国防部）</em></p>
 
 一名新加坡男子在履行全职国民服役期间擅离职守，以个人身份参与俄乌战争。男子被判坐牢三年六个月。
 
@@ -181,10 +369,6 @@
 如果发现有新加坡公民在外国武装冲突中参战，甚至计划参战，当局都将依法严肃处理。
 
 涉及这类罪行的国民服役人员也将面对纪律处分，包括可能在军事法庭面对提控。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 標籤：国防部、MINDEF、内政部、Ministry of Home Affairs、俄乌战争、Russia、Ukraine
 
@@ -204,7 +388,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/71238267_116314203105792_8540700707576086528_n.jpg?w=1200&ssl=1&quality=75" alt="本地啤酒线上订购及送货平台Drinkies.sg发生网络安全事故，初步估计约3万8000客户可能受到影响。(图：Facebook/Drinkies Singapore）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F71238267_116314203105792_8540700707576086528_n.jpg%3Fitok%3DIMuquwzE&q=75" alt="本地啤酒线上订购及送货平台Drinkies.sg发生网络安全事故，初步估计约3万8000客户可能受到影响。(图：Facebook/Drinkies Singapore）"></div>
 
 本地啤酒线上订购及送货平台Drinkies.sg发生网络安全事故，初步估计约3万8000客户可能受到影响。(图：Facebook/Drinkies Singapore）
 
@@ -228,18 +412,6 @@
 
 个人资料保护委员会表示，当局已知悉这起资料外泄事故，并已联系公司，以获取更多信息。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_140848.png?w=1200&ssl=1&quality=75" alt="曾兄弟旅游集团发生资料外泄事件 约8万名顾客受影响"></div><p align="center"><em>曾兄弟旅游集团发生资料外泄事件 约8万名顾客受影响</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/music_retailer_swee_lee.png?w=1200&ssl=1&quality=75" alt="乐器零售商Swee Lee服务供应商数据外泄 顾客个资遭第三方下载"></div><p align="center"><em>乐器零售商Swee Lee服务供应商数据外泄 顾客个资遭第三方下载</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/parking-sg-app.png?w=1200&ssl=1&quality=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/03/istock-2275428989.jpg?w=1200&ssl=1&quality=75" alt="樟宜机场发生网安事故 约170万乘客护照资料外泄"></div><p align="center"><em>樟宜机场发生网安事故 约170万乘客护照资料外泄</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
 標籤：啤酒、网络安全事故、个人资料外泄、cybersecurity、Asia Pacific Breweries Singapore (APB)
 
 
@@ -258,7 +430,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg%3Fitok%3DTeP7oFK-&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 荷兰当局警告，由人工智能助长的网络攻击，所引发的资料外泄事件正迅速增加，当地目前每星期发现超过500起相关事件。
 
@@ -276,47 +448,7 @@
 
 这起事件凸显网络攻击除了可能造成个人资料外泄，也可能影响企业的供应链、物流配送和日常营运。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
 標籤：资料外泄、网络攻击、人工智能、data breach
-
-
----
-### 菲律宾参议院投票通过副总统莎拉弹劾案
-
-*2026-12-17 17:22｜8world*
-
-菲律宾参议院投票通过副总统莎拉·杜特尔特的弹劾案。莎拉被指在担任副总统期间累积来源不明的财富。参议院今天经过多轮表决后，有14名参议员投票认定莎拉有罪，达到裁决的三分之二多数票门槛。这意味，被视为2028年总统热门人选的莎拉将被解除副总统职务，并将被禁止竞选公职。莎拉并未出席今天（17日）的弹劾程序。她否认有任何不当行为，并形容这场弹劾审讯是“政治迫害”。
-
-摘要：菲律宾参议院17日通过副总统莎拉·杜特尔特弹劾案，14名参议员认定她有罪，达到三分之二门槛。
-
-莎拉被指任内累积来源不明财富，将被解除副总统职务，并被禁止竞选公职。
-
-莎拉缺席弹劾程序，否认不当行为，称审讯是“政治迫害”。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾副总统莎拉出席弹劾案审讯，为自己辩护。（图：路透社）"></div>
-
-菲律宾副总统莎拉出席弹劾案审讯，为自己辩护。（图：路透社）
-
-菲律宾参议院投票通过副总统莎拉·杜特尔特的弹劾案。
-
-莎拉被指在担任副总统期间累积来源不明的财富。参议院今天经过多轮表决后，有14名参议员投票认定莎拉有罪，达到裁决的三分之二多数票门槛。
-
-这意味，被视为2028年总统热门人选的莎拉将被解除副总统职务，并将被禁止竞选公职。
-
-莎拉并未出席今天（17日）的弹劾程序。她否认有任何不当行为，并形容这场弹劾审讯是“政治迫害”。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-標籤：弹劾案、菲律宾副总统莎拉、impeachment
 
 
 ---
@@ -334,7 +466,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/yishun_accident.jpg?w=1200&ssl=1&quality=75" alt="义顺2道往坎贝拉连路方向的路段发生一起涉及罗厘和脚踏车的交通事故。（图：Facebook/Complaint Singapore）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fyishun_accident.jpg%3Fitok%3Dcfjgqgnw&q=75" alt="义顺2道往坎贝拉连路方向的路段发生一起涉及罗厘和脚踏车的交通事故。（图：Facebook/Complaint Singapore）"></div>
 
 义顺2道往坎贝拉连路方向的路段发生一起涉及罗厘和脚踏车的交通事故。（图：Facebook/Complaint Singapore）
 
@@ -350,73 +482,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 民防部队受询时也证实接到通报，并表示将一人送往邱德拔医院接受救治。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
 標籤：交通事故、accident、罗厘、lorry、脚踏车、bicycle、cyclist
-
-
----
-### 中国早产男婴肛门闭锁命危 两医生冒雪奔赴400公里救命
-
-*2026-12-17 16:41｜8world*
-
-摘要：湖北1.65公斤早产男婴先天性肛门闭锁，武汉两名医生冒雪赴400多公里外手术，成功保命。
-
-大雪增加转院风险，两院决定“患儿不动、医生动”，医生15日下午抵达十堰，当晚手术。
-
-男婴术后排便顺畅、生命体征稳定；满3个月且体重、状况达标后，将赴武汉接受肛门成形手术。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/wuhan.jpg?w=1200&ssl=1&quality=75" alt="两名武汉医生与当地医护人员组成十多人的手术团队，为男婴进行手术。（图: 极目新闻)"></div>
-
-两名武汉医生与当地医护人员组成十多人的手术团队，为男婴进行手术。（图: 极目新闻)
-
-中国湖北一名体重仅1.65公斤的早产男婴，因先天性肛门闭锁无法排出胎便，命悬一线。由于大雪增加长途转院风险，武汉两名医生冒雪乘搭高铁，赶赴400多公里外的医院为男婴动手术，成功挽救他的性命。
-
-中国媒体《极目新闻》报道，一对胎龄仅32周的双胞胎于星期一（14日）下午在湖北十堰市人民医院出生，哥哥出生后便被确诊患有先天性肛门闭锁。
-
-院方透露，男婴腹胀情况不断加剧，隔着肚皮已隐约可见肠道轮廓，若不及时治疗，恐引发感染甚至肠穿孔，危及生命。
-
-由于手术难度高，当地医护人员缺乏相关经验，院方隔天（15日）一早紧急向武汉儿童医院求助。
-
-一般情况下，武汉儿童医院会派出医疗团队，将患儿接到武汉接受手术。
-
-不过，当天两地普降大雪，部分高速公路路段通行困难，长途颠簸、温差及转运耗时，都可能危及男婴的生命。
-
-两家医院经过评估后，决定由武汉儿童医院派出新生儿外科主任医师鲁巍和麻醉科副主任医师孙志鹏，前往十堰为男婴动手术。
-
-两人接获通知后，来不及回家收拾行李，便赶搭高铁，于当天下午4点左右抵达十堰，随即赶往医院。
-
-医生检查发现，男婴的肠道轮廓已清晰可见，若再拖延手术，肠道恐有破裂风险。
-
-两名医生与当地医护人员组成十多人的手术团队，于当晚7点左右展开手术。
-
-然而，男婴刚离开保温箱，体温便迅速下降，可能影响血液循环及凝血功能，增加手术风险。
-
-医护人员立即启用保暖设备并调高室温，将手术室变成一个“大暖箱”，让男婴体温逐渐回升至安全水平。
-
-医生在手术中发现，男婴肠壁极薄，肠管因积聚大量胎便而呈墨绿色，随即进行肠道减压，并通过造瘘手术在腹壁开设临时排便通道。
-
-两名医生昨天（16日）清晨乘搭高铁返回武汉，途中仍密切跟进男婴的术后情况。
-
-得知男婴排便顺畅、生命体征稳定，两人才放下心头大石。
-
-院方表示，待男婴满三个月大、体重及身体状况达标后，将前往武汉接受肛门成形手术，以重建正常的肛门功能。
-
-目前，武汉儿童医院的专科护理团队也通过远程指导，为当地医护人员提供技术支援，持续跟进男婴的康复情况。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-標籤：中国、wuhan、早产儿、先天性疾病、手术
 
 
 ---
@@ -434,7 +500,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_150516.png?w=1200&ssl=1&quality=75" alt="本地一家保安公司Eagle I Security Services被指拖欠员工薪水。（图：Instagram/Eagle I Security Services）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_150516.png%3Fitok%3D9YyF4flR&q=75" alt="本地一家保安公司Eagle I Security Services被指拖欠员工薪水。（图：Instagram/Eagle I Security Services）"></div>
 
 本地一家保安公司Eagle I Security Services被指拖欠员工薪水。（图：Instagram/Eagle I Security Services）
 
@@ -454,55 +520,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 《8视界新闻网》已经向人力部和Eagle I Security Services发出询问，以了解更多详情。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
 標籤：保安雇员联合会、Union of Security Employees、保安公司、拖欠薪水、保安人员、劳资纠纷
-
-
----
-### 新西兰政府劝请国民储备至少三天必需品 应对网络攻击风险
-
-*2026-12-17 16:43｜8world*
-
-摘要：新西兰政府首次就网安威胁可能造成的干扰发出应急忠告，建议国民储备至少三天必需品。
-
-建议包括储备食水、厕纸和现金，并准备重要电话号码、充电宝和电池收音机，以防电子服务中断。
-
-澳大利亚超市巨头伍尔沃斯近期遭大规模网攻，影响网站和供应链；加拿大、英国也已发布类似应急指引。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_164314.png?w=1200&ssl=1&quality=75" alt="新西兰政府劝请国民储备至少三天的必需品。（图：路透社）"></div>
-
-新西兰政府劝请国民储备至少三天的必需品。（图：路透社）
-
-全球近期网络攻击事件频繁。继英国和加拿大之后，新西兰政府也劝请国民储备至少三天的必需品，包括食水及厕纸，以防网络安全或重大科技事件引发突发情况。
-
-当地媒体指出，这是新西兰政府首次针对如何应对网安威胁所可能造成的干扰，发出忠告。
-
-日前遭到大规模网络攻击的澳大利亚连锁超级市场巨头伍尔沃斯，在新西兰也有很多门店。这次网安事件迫使伍尔沃斯在临近圣诞节之前，关闭在澳洲的购物网站，一些门店的货架也因为供应链中断而无货可卖。
-
-除了储备食水之外，新西兰政府也建议民众留些现金，尤其是小钞和零钱，以便在电子付款系统故障时，仍能购买必需品。
-
-新西兰中央银行也建议人们拥有至少两家不同银行的银行户头，以防一家金融机构遭网络攻击时，无法使用银行服务。
-
-为确保在突发事故发生时能联系上亲友，新西兰政府也建议人们用纸和笔记录重要的电话号码，并备妥充好电的充电宝和使用电池的收音机。
-
-加拿大较早时也发布类似指引，建议民众预留一些现金，并打印地图和医疗资料，以便为严重或长时间的数码服务中断做好准备。
-
-英国则在10月推出名为“做好准备”（Be Ready）的宣传运动，鼓励各家各户储备应急物资，以应对基本服务中断的情况。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-標籤：网络攻击事件、必需品、cyberattacks、stockpile
 
 
 ---
@@ -510,7 +528,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 *2026-12-17 16:11｜吕思娴*
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_4.00.03_pm.jpeg?w=1200&ssl=1&quality=75" alt="韩国人气男团防弹少年团（BTS）演唱会尚未开始，体育场外已聚集上万名粉丝，热闹非凡。（图：吕思娴）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_4.00.03_pm.jpeg%3Fitok%3D7mM18myj&q=75" alt="韩国人气男团防弹少年团（BTS）演唱会尚未开始，体育场外已聚集上万名粉丝，热闹非凡。（图：吕思娴）"></div>
 
 韩国人气男团防弹少年团（BTS）演唱会尚未开始，体育场外已聚集上万名粉丝，热闹非凡。（图：吕思娴）
 
@@ -524,21 +542,15 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 嘉龙威购物广场内也特别设有粉丝交换专区（Fan Swap Zone）。下午1点多，大批粉丝聚集在这里，互相交换亲手制作的应援物和周边物品，场内外俨然成了大型粉丝交流会。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jia_8710_1.jpg?w=1200&ssl=1&quality=75" alt="嘉龙威购物广场内也特别设有粉丝交换专区（Fan Swap Zone）。（图：CNA/Mak Jia Kee）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjia_8710_1.jpg%3Fitok%3DGkeL6D2M&q=75" alt="嘉龙威购物广场内也特别设有粉丝交换专区（Fan Swap Zone）。（图：CNA/Mak Jia Kee）"></div>
 
 嘉龙威购物广场内也特别设有粉丝交换专区（Fan Swap Zone）。（图：CNA/Mak Jia Kee）
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jia_8722.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjia_8722.jpg%3Fitok%3DWjosSQp1&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jia_8715.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjia_8715.jpg%3Fitok%3DEythK4_7&q=75"></div>
 
 下午4点左右，体育场外已聚集上万名粉丝，安检入口处也排起长龙，粉丝们等候入场。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
 
 標籤：防弹少年团、BTS、演唱会
 
@@ -558,7 +570,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.41.07_pm.jpeg?w=1200&ssl=1&quality=75" alt="70多岁的本地粉丝秋慧，今天早上10点左右与女儿李淑仪及丈夫抵达体育场外。（图：吕思娴）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.41.07_pm.jpeg%3Fitok%3DCdnnDGHg&q=75" alt="70多岁的本地粉丝秋慧，今天早上10点左右与女儿李淑仪及丈夫抵达体育场外。（图：吕思娴）"></div>
 
 70多岁的本地粉丝秋慧，今天早上10点左右与女儿李淑仪及丈夫抵达体育场外。（图：吕思娴）
 
@@ -584,17 +596,17 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 她也亲手制作应援物，带到现场同其他粉丝分享。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.37_pm_3_-_copy.jpeg?w=1200&ssl=1&quality=75" alt="不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮相。（图：吕思娴）"></div><p align="center"><em>不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮相。（图：吕思娴）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.37_pm_3_-_copy.jpeg%3Fitok%3Ddy3lMy8P&q=75" alt="不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮相。（图：吕思娴）"></div><p align="center"><em>不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮相。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.37_pm_2_-_copy.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.37_pm_2_-_copy.jpeg%3Fitok%3DThyARAOy&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.36_pm_-_copy.jpeg?w=1200&ssl=1&quality=75" alt="不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮。（图：吕思娴）"></div><p align="center"><em>不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮。（图：吕思娴）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.36_pm_-_copy.jpeg%3Fitok%3DM5COnDeI&q=75" alt="不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮。（图：吕思娴）"></div><p align="center"><em>不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.37_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="有人穿着自己设计、亲手制作的应援服赴约。（图：吕思娴）"></div><p align="center"><em>有人穿着自己设计、亲手制作的应援服赴约。（图：吕思娴）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.37_pm_1.jpeg%3Fitok%3D63XEKhQi&q=75" alt="有人穿着自己设计、亲手制作的应援服赴约。（图：吕思娴）"></div><p align="center"><em>有人穿着自己设计、亲手制作的应援服赴约。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.38_pm_2_-_copy.jpeg?w=1200&ssl=1&quality=75" alt="不少粉丝为了这场演唱会精心打扮，有人穿上韩服赴约。（图：吕思娴）"></div><p align="center"><em>不少粉丝为了这场演唱会精心打扮，有人穿上韩服赴约。（图：吕思娴）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.38_pm_2_-_copy.jpeg%3Fitok%3DYONi9qoM&q=75" alt="不少粉丝为了这场演唱会精心打扮，有人穿上韩服赴约。（图：吕思娴）"></div><p align="center"><em>不少粉丝为了这场演唱会精心打扮，有人穿上韩服赴约。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.35_pm_1_-_copy.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.35_pm_1_-_copy.jpeg%3Fitok%3D8mi71Ypx&q=75"></div>
 
 据记者观察，早上10点左右，体育场外的人潮逐渐增加。有粉丝派发亲手制作的应援物，同其他歌迷分享追星的喜悦，也有上百名粉丝排队免费领取BTS主题周边物品。
 
@@ -608,23 +620,15 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 来自越南的Flora就花了一个月自制应援服。她和朋友也在应援棒的装饰上下了一番功夫，采用越南传统草帽的造型，以水钻点缀，再加上“ARMY”字样和自己喜爱的成员名字，展现家乡特色。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.36_pm_2_-_copy.jpeg?w=1200&ssl=1&quality=75" alt="有粉丝派发亲手制作的周边商品，与其他歌迷分享追星的喜悦。（图：吕思娴）"></div><p align="center"><em>有粉丝派发亲手制作的周边商品，与其他歌迷分享追星的喜悦。（图：吕思娴）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.36_pm_2_-_copy.jpeg%3Fitok%3Ds9WOR9Oi&q=75" alt="有粉丝派发亲手制作的周边商品，与其他歌迷分享追星的喜悦。（图：吕思娴）"></div><p align="center"><em>有粉丝派发亲手制作的周边商品，与其他歌迷分享追星的喜悦。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.36_pm_1_-_copy.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.36_pm_1_-_copy.jpeg%3Fitok%3Dlt6uFd_7&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.38_pm_-_copy.jpeg?w=1200&ssl=1&quality=75" alt="早上10点左右，体育场外的人潮逐渐增加。（图：吕思娴）"></div><p align="center"><em>早上10点左右，体育场外的人潮逐渐增加。（图：吕思娴）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.38_pm_-_copy.jpeg%3Fitok%3DEw_RfwYK&q=75" alt="早上10点左右，体育场外的人潮逐渐增加。（图：吕思娴）"></div><p align="center"><em>早上10点左右，体育场外的人潮逐渐增加。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.38_pm_1_-_copy.jpeg?w=1200&ssl=1&quality=75" alt="菲律宾的粉丝8点30分开始排队，准备领取三星在现场举办的BTS主题活动所派发的周边商品。（图：吕思娴）"></div><p align="center"><em>菲律宾的粉丝8点30分开始排队，准备领取三星在现场举办的BTS主题活动所派发的周边商品。（图：吕思娴）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.38_pm_1_-_copy.jpeg%3Fitok%3DmuOptp7V&q=75" alt="菲律宾的粉丝8点30分开始排队，准备领取三星在现场举办的BTS主题活动所派发的周边商品。（图：吕思娴）"></div><p align="center"><em>菲律宾的粉丝8点30分开始排队，准备领取三星在现场举办的BTS主题活动所派发的周边商品。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.37_pm_-_copy.jpeg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.37_pm_-_copy.jpeg%3Fitok%3DdTqLUmyg&q=75"></div>
 
 標籤：防弹少年团、巡回演唱会、BTS、concert
 
@@ -644,15 +648,9 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/spf_photo_man_arrested_17122026.png?w=1200&ssl=1&quality=75" alt="事发现场。(图:新加坡警察部队)"></div><p align="center"><em>事发现场。(图:新加坡警察部队)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fspf_photo_man_arrested_17122026.png%3Fitok%3DOhRXlZ90&q=75" alt="事发现场。(图:新加坡警察部队)"></div><p align="center"><em>事发现场。(图:新加坡警察部队)</em></p>
 
 一名26岁男子因涉嫌危险驾驶导致他人受伤，以及触犯其他多项涉及交通和毒品相关的罪行被警方逮捕，将在明天（18日）被控上法庭。 警方今天（17日）发文告表示，12月16日星期三晚上7点15分左右，三名交通警察在跟进一起未经授权使用车辆的案件时，在机场路朝麦波申方向、靠近后港3道的交界处发现涉案汽车。 警员立即展开追截，并示意男司机靠边停车接受检查。但男司机没有遵从指示，反而突然转向，切入其中一名警员所骑摩托车的行驶路线，导致一名警员在罗弄阿苏和后港11街的交界处摔倒。这名25岁的男警员受伤后被送院。 另外两名警员则继续追捕。其中一名警员在一名没有执勤的中央肃毒局执法人员协助下，截住一名在汽车转入后港3道前下车的女乘客。这名38岁的女乘客，随后因涉嫌触犯毒品相关罪行被捕。 涉事男司机最终在后港3道第247座组屋的停车场入口处停下车子。一名交警在涉事汽车后方停下摩托车后，男司机竟然倒车撞向警员的摩托车。 所幸警员及时在碰撞发生前下车，并在两名公众的协助下制伏男司机。这名24岁的男警员随后也被送往医院。 涉案的26岁男司机因危险驾驶导致他人受伤，同时在被吊销驾驶资格期间开车、在毒品影响下驾驶，以及触犯毒品相关罪行而被捕。 警方也在车内发现疑似受管制毒品和吸毒用具。 此外，法院也因为这名男子早前缺席聆讯，发出逮捕令。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：新加坡警察部队、危险驾驶、SPF、Hougang
 
@@ -672,7 +670,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/image_-_2026-12-17t151729.398.jpeg?w=1200&ssl=1&quality=75" alt="裕廊中学的江益恩和云锦中学的黄诗惠，在中学生涯中分别在体育和社区服务方面取得亮眼表现。（图：曾琬瑜）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fimage_-_2026-12-17t151729.398.jpeg%3Fitok%3DKsGNBzBm&q=75" alt="裕廊中学的江益恩和云锦中学的黄诗惠，在中学生涯中分别在体育和社区服务方面取得亮眼表现。（图：曾琬瑜）"></div>
 
 裕廊中学的江益恩和云锦中学的黄诗惠，在中学生涯中分别在体育和社区服务方面取得亮眼表现。（图：曾琬瑜）
 
@@ -682,89 +680,35 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 另一名来自云锦中学的考生黄诗惠，这次考取四科全A的佳绩。在老师的鼓励下走出舒适圈，成为学生理事会主席，带领超过100名学生领袖策划校园和社区活动。 她除了推动课后体育活动，也组织义工为有需要的家庭分发粮食，每次惠及约100户家庭。 她说： “最重要的是，我明白了领导者不只是安排别人做事，更重要的是为大家服务。” 黄诗惠也参与本地濒危动物豹猫的保育工作，到樟宜沿岸森林协助维护自动感应相机。 积极回馈社会的她，今年获得总统志愿服务与慈善奖的肯定。 她已通过提前招生计划，获得工艺教育学院商业行政课程的学额，希望未来能在公共部门工作。 她说：“帮助别人不一定需要做什么大事，有时候，只要愿意付出时间和关心，就能为别人带来温暖。”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
 標籤：N水准、N Levels、会考、裕廊中学、云锦中学
 
 
 ---
-### 兀兰路车祸涉及巴士与轿车 38岁男性轿车司机协助调查
+### 菲律宾参议院投票通过副总统莎拉弹劾案
 
-*2026-12-17 14:59｜8world*
+*2026-12-17 17:22｜8world*
 
-摘要：有网民在Facebook群组分享视频，指克兰芝地铁站附近发生交通意外。一辆白色轿车从侧面撞上一辆160号巴士。轿车的车头部分明显受损，几乎变形。
+菲律宾参议院投票通过副总统莎拉·杜特尔特的弹劾案。莎拉被指在担任副总统期间累积来源不明的财富。参议院今天经过多轮表决后，有14名参议员投票认定莎拉有罪，达到裁决的三分之二多数票门槛。这意味，被视为2028年总统热门人选的莎拉将被解除副总统职务，并将被禁止竞选公职。莎拉并未出席今天（17日）的弹劾程序。她否认有任何不当行为，并形容这场弹劾审讯是“政治迫害”。
 
-警方受询时表示，今天（17日）早上7点35分左右接获通报，指事故发生在兀兰路往武吉知马路上段方向的路段。车祸涉及一辆轿车和一辆新捷运巴士。
+摘要：菲律宾参议院17日通过副总统莎拉·杜特尔特弹劾案，14名参议员认定她有罪，达到三分之二门槛。
 
-民防部队则表示，事故不需要民防部队人员介入，提供协助。一名38岁的男性轿车司机目前正协助警方调查。
+莎拉被指任内累积来源不明财富，将被解除副总统职务，并被禁止竞选公职。
 
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/Untitled%20Design.jpg?w=1200&ssl=1&quality=75" alt="一辆巴士与一辆白色轿车在兀兰路发生碰撞。（图：Facebook/柔新关卡Both Checkpoint 分享站）"></div>
-
-一辆巴士与一辆白色轿车在兀兰路发生碰撞。（图：Facebook/柔新关卡Both Checkpoint 分享站）
-
-兀兰路一带今天（17日）早上发生交通意外，涉及一辆新捷运巴士和一辆轿车。38岁的轿车司机正协助警方调查。 网民在Facebook群组“柔新关卡Both Checkpoint分享站”上传的现场视频显示，一辆白色轿车从侧面撞上一辆160号巴士。轿车的车头部分明显受损，几乎变形。车子的前引擎盖几乎脱落，并掉落在路面上。 网民也表示，这起交通意外发生在克兰芝地铁站附近。 警方答复《8视界新闻网》询问时表示，今早7点35分左右接获通报，指事故发生在兀兰路往武吉知马路上段方向的路段。 车祸涉及一辆轿车和一辆巴士。一名38岁的男性轿车司机目前正协助调查。警方调查仍在进行中。 民防部队受询时也证实接获通报，但表示事故不需要民防部队人员介入，提供协助。 《8视界新闻网》已经向负责运营160号巴士的新捷运发出询问，以了解更多信息。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-標籤：新加坡、Singapore、兀兰、交通事故
-
-
----
-### 剑桥N水准会考成绩放榜 近77%普通学术源流考生符合升中五资格
-
-*2026-12-17 14:52｜8world*
-
-摘要：今年的剑桥N水准会考成绩今天（17日）放榜，76.7%的普通学术源流学校考生符合升上中五的资格。
-
-教育部和新加坡考试与评鉴局发表联合文告说，今年共有8541名普通学术源流考生和4401名普通工艺源流考生参加N水准会考。
-
-配合全面科目编班制的落实，明年起，剑桥N水准和O水准会考将由新加坡－剑桥中学教育证书考试（SEC）取代。
+莎拉缺席弹劾程序，否认不当行为，称审讯是“政治迫害”。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/18/1766058026-image.jpg?w=1200&ssl=1&quality=75" alt="剑桥N水准会考成绩放榜。（档案图）"></div><p align="center"><em>剑桥N水准会考成绩放榜。（档案图）</em></p>
+菲律宾参议院投票通过副总统莎拉·杜特尔特的弹劾案。
 
-今年的剑桥N水准会考成绩今天（17日）放榜，76.7%的普通学术源流学校考生符合升上中五的资格。
+莎拉被指在担任副总统期间累积来源不明的财富。参议院今天经过多轮表决后，有14名参议员投票认定莎拉有罪，达到裁决的三分之二多数票门槛。
 
-其中，8488名普通学术源流考生(99.4%)至少有一门科目考获五级或更好的成绩；4306名普通工艺源流考生(97.8%)则至少有一门科目考获D级或更好的成绩。 今年共有58.6%的普通学术源流考生报考O水准科目。学校将综合考量学生的N水准会考成绩和校内O水准预考成绩，评估他们是否符合升上中五或其他升学途径的资格。 今年是最后一年举行剑桥N水准和O水准会考。配合全面科目编班制的落实，明年起，这些考试将由新加坡－剑桥中学教育证书考试（SEC）取代。
+这意味，被视为2028年总统热门人选的莎拉将被解除副总统职务，并将被禁止竞选公职。
 
-普通学术源流考生如果在英文、数学和其他三门成绩最好的科目中，取得总积分19分或以下，并符合相关课程的入学条件，就可申请理工学院直接入学计划（DPP）。这意味着学生能通过工艺教育学院修读为期两年的高级国家工教局证书（Higher Nitec）课程，然后进入理工学院。他们无需参加O水准考试。
+莎拉并未出席今天（17日）的弹劾程序。她否认有任何不当行为，并形容这场弹劾审讯是“政治迫害”。
 
-在理工学院直接入学计划下，学生只要顺利完成工艺教育学院的课程，并达到最低平均积分(GPA)，就能获得相关理工学院文凭课程的学额。
-
-工艺教育学院将在2027学年提供约1200个相关学额，即日起接受申请。
-
-至于上述五门科目总积分不超过12分，并符合相关入学条件的普通学术源流考生，可申请修读为期一年的理工学院预科班（PFP）。学生上了预科班后，就可选择所属群组的专业文凭课程。
-
-五所理工学院明年将提供约2400个学额，并在明年1月O水准会考成绩放榜当天开放申请。
-
-有意申请预科班的学生，须在明年1月4日先回到中学报到，并继续上课至1月29日。
-
-至于普通工艺源流的考生，则可以到工艺教育学院修读为期三年的高级国家工教局证书课程。 教育部鼓励考生探索不同的升学和就业途径，并根据自己的兴趣和能力作出选择。有需要的考生也可向学校老师或教育与职业辅导员寻求建议。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-標籤：nlevel、N Levels、剑桥N水准会考
+標籤：弹劾案、菲律宾副总统莎拉、impeachment
 
 
 ---
@@ -782,7 +726,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjb.jpg%3Fitok%3D7oCmIllO&q=75" alt="28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）"></div>
 
 28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）
 
@@ -808,14 +752,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 再纳菲特里提醒公众遵守相关法令，切勿轻视在公共场所乱丢垃圾的行为，尤其是随手丢弃烟蒂。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
 標籤：柔佛、johor、乱丢垃圾、履行、社区服务
 
 
@@ -834,7 +770,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_161904.png?w=1200&ssl=1&quality=75" alt="印尼国会。（图：路透社）"></div><p align="center"><em>印尼国会。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_161904.png%3Fitok%3DYSesU8Zr&q=75" alt="印尼国会。（图：路透社）"></div><p align="center"><em>印尼国会。（图：路透社）</em></p>
 
 印度尼西亚国会通过一项法案，让数百名死囚有机会免于被处决，其中包括近百名外国籍死囚。
 
@@ -847,14 +783,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 法案也规定，如果死刑犯怀孕、正在哺乳、患有严重末期疾病或精神障碍，死刑执行可以延后。
 
 根据国际特赦组织印尼分会的数据，截至去年，印尼有超过500名死囚。去年有68人被判死刑，今年上半年则至少有14人，大部分涉及毒品罪行。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：印尼国会、死囚、处决
 
@@ -874,7 +802,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_153854.png?w=1200&ssl=1&quality=75" alt="马国吉隆坡。（图：法新社）"></div><p align="center"><em>马国吉隆坡。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_153854.png%3Fitok%3D5flQa1tx&q=75" alt="马国吉隆坡。（图：法新社）"></div><p align="center"><em>马国吉隆坡。（图：法新社）</em></p>
 
 在来临的圣诞节期间，以及明年农历新年和开斋节期间，开车经过马来西亚大道收费闸门的驾车人士，将能享有50%的过路费折扣。
 
@@ -885,14 +813,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 不过，从新加坡驾车入境马国的人士须注意，圣诞节过路费折扣不适用于苏丹依斯干达大厦和丹绒古邦的国际边境收费站。
 
 预计，马国政府将耗资3860万令吉，或约1200万新元，提供佳节期间的过路费折扣。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：马国大道、highway、圣诞节、农历新年、开斋节、折扣
 
@@ -917,14 +837,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 安华为全国公共服务改革大会主持开幕。（图：星报）
 
 马来西亚首相安华证实，近日确实有人企图通过所谓“戳穿屋顶”（Tebuk Atap）的方式推翻政府，但有关行动因未获得多数支持而失败。《星洲日报》报道，安华今天（17日）为全国公共服务改革大会主持开幕时指出，政府仍拥有人民赋予的委托，也还有约一年的任期，他不解为何有人企图在这个时候推翻政府。安华说，几天前再次有人企图通过“戳穿屋顶”的方式推翻政府，所幸有关政党内的大多数人都不认同这项行动。他也质疑，有关人士究竟是不认同政府推行的政策，认为政府未能充分落实施政议程，还是单纯为了争夺政权。安华说：“我们已经辛勤工作，历经各种曲折，究竟为何要推翻政府？”他指出，有关人士至今未交代企图推翻政府的原因。他强调，现任政府仍拥有人民赋予的委托，可继续推行施政议程及国家改革工作。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：马来西亚、Malaysia、推翻政府、戳穿屋顶、Tebuk Atap、安华、Anwar
 
@@ -972,22 +884,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 基于安全考量，警方没有安排他通过一般入境通道，而是直接从机场停机坪将他带走，押往警区总部接受调查。
 
-大卫乌丁今天中午被押往沙亚南法庭，警方申请延扣他六天至本月22日，以协助调查
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_194934.png%3Fitok%3DMIdD4S1x&q=75" alt="马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方"></div><p align="center"><em>马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fwhatsapp-image-2026-12-07-at-15.23.33-1.jpeg%3Fitok%3DOM_Oo3AZ&q=75" alt="涉空军运毒案主脑印尼落网 料近期移交马国警方"></div><p align="center"><em>涉空军运毒案主脑印尼落网 料近期移交马国警方</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F32ad0c64-277f-46c8-991b-adcc46496379.png%3Fitok%3D2Cr50I68&q=75" alt="涉空军运毒案主脑印尼落网 安华：将引渡回国"></div><p align="center"><em>涉空军运毒案主脑印尼落网 安华：将引渡回国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
 標籤：空军运毒、马来西亚、Malaysia、大毒枭、下属
 
 
@@ -1019,14 +915,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 马国内政部指出，目前永久安全通行证持有者的电子安全审查有效期为五年，单日通行证申请者则无须接受电子安全审查。这两项安排有必要重新评估，以加强出入境管控。
 
 检讨结果也显示，当局有必要提升扫描设备以侦测毒品和非金属物质，在闭路电视监控系统中运用人工智能分析技术，进行人工检查，以及加强各机构之间的管理协调和情报共享。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：走私毒品、drug trafficking、drugs、马来西亚
 
@@ -1063,14 +951,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 印尼驻俄罗斯和乌克兰的外交机构，目前正收集疑似卷入俄乌战争的印尼公民的资料。
 
 亨妮强调，印尼驻外大使馆随时准备协助任何希望离开俄罗斯军队回国的公民。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：雇佣兵、Soldier、俄乌战争、印尼
 
@@ -1118,14 +998,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 多名送餐员也留言分享类似经历，指自己曾因身穿工作制服而遭商家区别对待，甚至有餐饮业者不允许他们在店内等候取餐。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
 標籤：泰国、bangkok、mall、Grab、歧视、用餐
 
 
@@ -1158,133 +1030,45 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 当局也鼓励连锁酒店和旅游景点业者取得防灾准备认证，并在人流密集地区配置自身的应急人员和设备。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
 標籤：天灾、Christmas、元旦、旅游、峇厘岛
 
 
 ---
-### 邀举报SPM泄题女考生上节目惹议 马国网红再道歉
+### 新西兰政府劝请国民储备至少三天必需品 应对网络攻击风险
 
-*2026-12-17 08:58｜8world*
+*2026-12-17 16:43｜8world*
 
-摘要：马来西亚网红西西歪因邀请SPM泄题举报女学生上节目引争议，再度公开视频道歉，承认团队犯错。
+摘要：新西兰政府首次就网安威胁可能造成的干扰发出应急忠告，建议国民储备至少三天必需品。
 
-他承诺加强节目制作审核、受访者沟通，并征询更多专业意见，以保障受访者权益。
+建议包括储备食水、厕纸和现金，并准备重要电话号码、充电宝和电池收音机，以防电子服务中断。
 
-网民反应不一：有人批评他追求流量、道歉太迟，也有人肯定其促进多元族群交流的初衷。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fig.jpg%3Fitok%3D60xBpBy0&q=75" alt="马来西亚网红兼YouTuber西西歪（CCY）再次拍摄视频公开道歉。（图：CCY INSTAGRAM）"></div>
-
-马来西亚网红兼YouTuber西西歪（CCY）再次拍摄视频公开道歉。（图：CCY INSTAGRAM）
-
-马来西亚网红西西歪（Ccwhyao）因邀请一名举报马国教育文凭（SPM）考试泄题事件的女学生上节目，引发争议。他近日再次公开道歉，坦承团队犯错，并承诺加强节目制作的审核工作。
-
-继节目制作组“种族奇事团队“早前发表道歉声明后 ，西西歪近日再通过Instagram发布视频，亲自就节目对受访者及公众造成的负面影响致歉。
-
-他表示，对于这段期间收到的批评和提醒，他和团队都认真看待及反省，并会从中吸取教训，作出改变。
-
-西西歪表示，过去几年，团队一直坚持邀请不同种族的人坐在一起，讨论平日较少有机会触及的话题，为各族创造真诚交流的空间。
-
-尽管这次风波让团队有许多需要反省的地方，但促进各族相互了解的初衷不会改变。
-
-他承诺，未来将以更严谨的制作流程，继续推出多元文化内容，并将公众的意见和建议纳入考量，也欢迎大家继续监督。
-
-西西歪指出，团队将进一步完善节目制作流程，加强与受访者的沟通，同时征询更多专业人士的意见，尽可能保障每一名受访者的权益。
-
-他坦言，犯错后光靠言语并不足够，团队回馈大家的最好方式，就是把节目做得更好。
-
-有网民批评西西歪为了博取流量而忽略受访者的感受，也有人质疑他是迫于舆论压力才出面道歉。
-
-另有网民指出，虽然制作团队早前已发表道歉声明，但不解为何事隔约一个星期，西西歪才亲自拍摄视频致歉。
-
-不过，也有网民留言给予鼓励，认同他促进各族相互理解和包容的初衷，认为重要的是勇于认错，并从中吸取教训。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2Fscreenshot_2026-12-03_202750.png%3Fitok%3D5u02AiWJ&q=75" alt="【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？"></div><p align="center"><em>【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2Fscreenshot_2026-12-09_092402.png%3Fitok%3Dpbajak8_&q=75" alt="揭发SPM泄题女考生受访后再遭谩骂 制作团队下架视频道歉"></div><p align="center"><em>揭发SPM泄题女考生受访后再遭谩骂 制作团队下架视频道歉</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2Fimage_4.png%3Fitok%3D33cUjgtT&q=75" alt="马国SPM试卷外泄案 涉案教师面控后放声痛哭"></div><p align="center"><em>马国SPM试卷外泄案 涉案教师面控后放声痛哭</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-標籤：SPM考试、泄题、受访视频、道歉、网红
-
-
----
-### 疑坠跨国外汇投资骗局 11名中国人赴马追讨逾千万新元
-
-*2026-12-16 23:58｜8world*
-
-摘要：11名中国人称误信跨国外汇投资计划，合计损失5570万元人民币，并到马来西亚报案求助。
-
-事主称受影响中国民众或多达1万人；涉事公司据称以课程、推广活动和文件吸引投资，承诺每月约5.2%回酬。
-
-投资者称平台2021年9月突然关闭，无法取款；部分人负债、婚姻破裂，家庭陷困。
+澳大利亚超市巨头伍尔沃斯近期遭大规模网攻，影响网站和供应链；加拿大、英国也已发布类似应急指引。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612scam.jpg%3Fitok%3DrU3Gdhe1&q=75" alt="11名中国人到马国追讨逾千万新元损失。（图：中国报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_164314.png%3Fitok%3DtUZIroIT&q=75" alt="新西兰政府劝请国民储备至少三天的必需品。（图：路透社）"></div>
 
-11名中国人到马国追讨逾千万新元损失。（图：中国报）
+新西兰政府劝请国民储备至少三天的必需品。（图：路透社）
 
-11名中国人误信一项据称涉及马来西亚人士的跨国外汇投资计划，合计损失5570万元人民币（约1082万新元），有人因此负债累累、婚姻破裂，家庭经济陷入困境。他们近日到马国报案，希望两国执法单位联手调查事件，协助他们追回投资款项。
+全球近期网络攻击事件频繁。继英国和加拿大之后，新西兰政府也劝请国民储备至少三天的必需品，包括食水及厕纸，以防网络安全或重大科技事件引发突发情况。
 
-马国《中国报》报道，来自中国山东、江苏和安徽的11名事主，星期三（16日）在马国国际人道主义组织（MHO）总秘书希山慕丁及华裔社会公关代表胡杰良等人的安排下召开记者会，讲述各自的遭遇。
+当地媒体指出，这是新西兰政府首次针对如何应对网安威胁所可能造成的干扰，发出忠告。
 
-事主声称，受这项投资计划影响的中国民众可能多达1万人。
+日前遭到大规模网络攻击的澳大利亚连锁超级市场巨头伍尔沃斯，在新西兰也有很多门店。这次网安事件迫使伍尔沃斯在临近圣诞节之前，关闭在澳洲的购物网站，一些门店的货架也因为供应链中断而无货可卖。
 
-希山慕丁说，根据事主提供的资料，涉事公司自2014年起运作，通过开办课程、举办大型推广活动，以及展示各类执照和文件，吸引民众投资。
+除了储备食水之外，新西兰政府也建议民众留些现金，尤其是小钞和零钱，以便在电子付款系统故障时，仍能购买必需品。
 
-他说，有关计划的最低投资额为30万元人民币（约5万8270新元），并声称每月可获得约5.2%的投资回酬。
+新西兰中央银行也建议人们拥有至少两家不同银行的银行户头，以防一家金融机构遭网络攻击时，无法使用银行服务。
 
-事主指出，涉事公司曾于2019年包下八至十架飞机，邀请超过1万名中国公民飞往吉隆坡参加年会，并在当地逗留十多天。
+为确保在突发事故发生时能联系上亲友，新西兰政府也建议人们用纸和笔记录重要的电话号码，并备妥充好电的充电宝和使用电池的收音机。
 
-据称，不少人在现场热烈气氛的带动下，决定参与投资计划。
+加拿大较早时也发布类似指引，建议民众预留一些现金，并打印地图和医疗资料，以便为严重或长时间的数码服务中断做好准备。
 
-事主说，许多投资者从2021年起陆续投入资金，不料涉事公司于同年9月突然停止服务，并关闭投资平台，导致投资者无法取回款项。
+英国则在10月推出名为“做好准备”（Be Ready）的宣传运动，鼓励各家各户储备应急物资，以应对基本服务中断的情况。
 
-50多岁的李女士靠打散工维生，她于2021年投入200万元人民币（约38万8480新元），当中包括个人积蓄、儿子的结婚储蓄，以及80多岁母亲的养老金。
-
-她说，之后在一名相关人士的游说下，她再贷款800万元人民币（约155万3900新元），并抵押房屋。
-
-不料，投资平台及网站于同年9月突然关闭，导致她无法取回款项，损失及债务累计超过1000万元人民币（约194万2000新元）。
-
-李女士申诉，丈夫因不堪债主长期上门追债，于两年前与她离婚，儿子的婚事也因此告吹。
-
-她如今不仅背负巨额债务，也无力承担患有肺癌的年迈母亲的治疗费用。
-
-李女士在记者会上落泪说，事件令她患上忧郁症，也出现睡眠问题，必须靠服药才能入睡，甚至曾两度试图轻生。
-
-《8视界新闻网》提醒您：珍惜生命，请给自己一个机会。 新加坡援人协会24小时热线：1767 24小时“关怀短信“服务：9151 1767（WhatsApp）
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
-標籤：投资骗局、损失、外汇投资、中国投资者、马来西亚
+標籤：网络攻击事件、必需品、cyberattacks、stockpile
 
 
 ---
@@ -1320,14 +1104,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 澳洲警方正调查这起网络攻击事件，并追查是否有犯罪集团使用人工智能工具犯案。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
 標籤：伍尔沃斯、Woolworths、网络攻击、缺货
 
 
@@ -1352,14 +1128,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 韩国总统李在明在出席二十国集团（G20）峰会期间，收到意大利总理梅洛尼女儿的亲笔信。身为韩流音乐（K-pop）粉丝的她，特地用韩文写信，表达自己对韩国的喜爱。 韩联社报道，李在明星期二（15日）在社交媒体平台X分享这封亲笔信的照片。 照片显示，信上除了画有相信是李在明、其夫人金惠景和梅洛尼的人物画像，还有韩国和意大利的国旗。 梅洛尼的女儿吉内芙拉（Ginevra Giambruno）在信中用韩文写道：“亲爱的李在明和金惠景，你们好。我叫吉内芙拉，我很喜欢你们的国家。” 李在明透露，这封信是由梅洛尼亲手转交给他的。两国领导人目前都在美国迈阿密出席G20峰会。 他在帖文中写道：“就像韩国喜爱意大利一样，意大利也喜爱韩国。” 吉内芙拉向来喜爱韩国流行音乐。今年1月，她随母亲访问韩国时，还带着韩国女团BLACKPINK的应援棒。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
 標籤：韩国、意大利、李在明、lee jae myung、South Korea、梅洛尼
 
 
@@ -1380,7 +1148,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_135631.png?w=1200&ssl=1&quality=75" alt="韩国总统李在明的施政满意度跌破30%。（图：Korea.net）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_135631.png%3Fitok%3D4Rmp0YdJ&q=75" alt="韩国总统李在明的施政满意度跌破30%。（图：Korea.net）"></div>
 
 韩国总统李在明的施政满意度跌破30%。（图：Korea.net）
 
@@ -1393,14 +1161,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 其中一家民调机构指出，李在明的支持率下滑，是因为最高法院院长曹喜大遭弹劾，以及获委任为行政安全部长。受访者认为，这两起事件有违三权分立、民选代表为人民发声等民主价值。
 
 因深陷履历及诚信争议，任命受到批评。他过去曾形容新加坡是全球“最肮脏种族”的聚居地，并为有关言论道歉。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：李在明、lee jae myung、施政满意、支持率、韩国
 
@@ -1430,14 +1190,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 金正恩视察军工厂当天，朝鲜也向西部沿岸外的黄海发射了多枚短程弹道导弹。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
 標籤：武器、nuclear weapon、发展核武器、kim jung en、韩国
 
 
@@ -1456,19 +1208,11 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_132647.png?w=1200&ssl=1&quality=75" alt="韩亚航空的两个工会在首尔金浦国际机场举行告别仪式。（图：韩联社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_132647.png%3Fitok%3DQVl3mm80&q=75" alt="韩亚航空的两个工会在首尔金浦国际机场举行告别仪式。（图：韩联社）"></div>
 
 韩亚航空的两个工会在首尔金浦国际机场举行告别仪式。（图：韩联社）
 
 韩国韩亚航空完成最后一趟航班，为38年的独立营运历史画下句点。韩亚航空今天（17日）正式并入大韩航空，韩国长达数十年的两家全服务航空公司并立格局也宣告结束。 综合韩联社和《朝鲜商业日报》报道，韩亚航空（Asiana Airlines）最后一趟航班OZ1073从日本东京成田机场起飞，于韩国当地时间昨天（16日）晚上10点33分左右降落在仁川国际机场。 韩亚航空于1990年1月开通首条定期国际航线，目的地正是东京成田机场。时隔近37年，韩亚航空也以从成田机场飞返韩国的航班，结束独立营运。 机长通过机上广播向乘客致谢。 他说：“过去38年来，我们与韩亚航空结下了美好而珍贵的情谊。从明天起，我们将在大韩航空延续这份情谊。衷心感谢大家多年来的喜爱与支持。” 根据全球航班追踪网站Flightradar24的数据，OZ1073也是当天最多人追踪的航班。 韩亚航空的两个工会昨天也在首尔金浦国际机场举行告别仪式。 昨晚10点45分左右，工会代表在机场国际航班抵境大厅，向执飞东京羽田机场至金浦机场OZ1035航班的机组人员献上花束，以表达谢意。 韩亚航空于1988年开始营运，当时仅有两架客机，后来逐步发展成为一家大型国际航空公司，航线覆盖23个国家的60座城市。 不过，韩亚航空在冠病疫情期间陷入财务困境，最终于2024年12月被竞争对手大韩航空收购。 随着两家航空公司正式整合，韩亚航空的名称将从机场航班资讯显示屏上消失，客机标志性的多彩涂装也将逐步走入历史。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：韩亚航空、Asiana Airlines、告别仪式、大韩航空、韩国、South Korea
 
@@ -1488,7 +1232,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/japan.jpg?w=1200&ssl=1&quality=75" alt="日本熊本市一家螃蟹料理餐馆店主再发文，喊话新加坡网民尽管给一星差评。（图：matsuba60 IG)"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjapan.jpg%3Fitok%3DiaNIrVD2&q=75" alt="日本熊本市一家螃蟹料理餐馆店主再发文，喊话新加坡网民尽管给一星差评。（图：matsuba60 IG)"></div>
 
 日本熊本市一家螃蟹料理餐馆店主再发文，喊话新加坡网民尽管给一星差评。（图：matsuba60 IG)
 
@@ -1520,14 +1264,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 店主早前在Instagram发布手写告示，列举部分顾客的不当行为，并宣布拒绝接待来自新加坡、马来西亚、中国大陆和台湾的顾客。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
 標籤：日本、Japan、店主、发文、新加坡人、拒绝
 
 
@@ -1546,7 +1282,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/2026-12-07t132431z_2026760007_rc213paye9xi_rtrmadp_3_ecb-president-hearing.jpg?w=1200&ssl=1&quality=75" alt="德科斯获任命为欧洲央行行长。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F2026-12-07t132431z_2026760007_rc213paye9xi_rtrmadp_3_ecb-president-hearing.jpg%3Fitok%3DQrtjhqTN&q=75" alt="德科斯获任命为欧洲央行行长。（图：路透社）"></div>
 
 德科斯获任命为欧洲央行行长。（图：路透社）
 
@@ -1556,53 +1292,63 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 Pablo Hernández de Cos
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
 標籤：欧洲中央银行、Pablo Hernández de Cos、西班牙中央银行
 
 
 ---
-### 台积电扩大在美投资 在得州建新工厂
+### 中国早产男婴肛门闭锁命危 两医生冒雪奔赴400公里救命
 
-*2026-12-17 10:03｜8world*
+*2026-12-17 16:41｜8world*
 
-摘要：台积电将斥资226亿美元在美国得克萨斯州兴建新厂，生产先进2纳米半导体。
+摘要：湖北1.65公斤早产男婴先天性肛门闭锁，武汉两名医生冒雪赴400多公里外手术，成功保命。
 
-得州州长阿博特前天（15日）宣布新厂位于布拉索斯县；台积电今天（17日）证实已开始购地和场外作业。
+大雪增加转院风险，两院决定“患儿不动、医生动”，医生15日下午抵达十堰，当晚手术。
 
-台积电此前已在亚利桑那州投资2650亿美元设立新晶圆厂。
+男婴术后排便顺畅、生命体征稳定；满3个月且体重、状况达标后，将赴武汉接受肛门成形手术。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/2026-12-04t011344z_1252889989_rc2m0pacp695_rtrmadp_3_usa-trump-tsmc.jpg?w=1200&ssl=1&quality=75" alt="台积电在菲尼克斯的制造厂。（图：路透社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwuhan.jpg%3Fitok%3DPlQptSsN&q=75" alt="两名武汉医生与当地医护人员组成十多人的手术团队，为男婴进行手术。（图: 极目新闻)"></div>
 
-台积电在菲尼克斯的制造厂。（图：路透社）
+两名武汉医生与当地医护人员组成十多人的手术团队，为男婴进行手术。（图: 极目新闻)
 
-台湾晶片制造商台积电（TSMC）进一步扩大在美国的投资，将斥资226亿美元，在得克萨斯州兴建新工厂，生产先进2纳米半导体。得州州长阿博特（Greg Abbott）前天（15日）宣布，台积电的新厂将位于布拉索斯县（Brazos）。
+中国湖北一名体重仅1.65公斤的早产男婴，因先天性肛门闭锁无法排出胎便，命悬一线。由于大雪增加长途转院风险，武汉两名医生冒雪乘搭高铁，赶赴400多公里外的医院为男婴动手术，成功挽救他的性命。
 
-台积电今天（17日）证实这个消息时说，公司已开始在布拉索斯县购置土地，并已启动场外实体作业，向多家供应链伙伴订购半导体设备和零部件。
+中国媒体《极目新闻》报道，一对胎龄仅32周的双胞胎于星期一（14日）下午在湖北十堰市人民医院出生，哥哥出生后便被确诊患有先天性肛门闭锁。
 
-公司此前已在亚利桑那州，投资2650亿美元设立新的晶圆厂。
+院方透露，男婴腹胀情况不断加剧，隔着肚皮已隐约可见肠道轮廓，若不及时治疗，恐引发感染甚至肠穿孔，危及生命。
 
-Taiwan Semiconductor Manufacturing Co (TSMC)
+由于手术难度高，当地医护人员缺乏相关经验，院方隔天（15日）一早紧急向武汉儿童医院求助。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
+一般情况下，武汉儿童医院会派出医疗团队，将患儿接到武汉接受手术。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
+不过，当天两地普降大雪，部分高速公路路段通行困难，长途颠簸、温差及转运耗时，都可能危及男婴的生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
+两家医院经过评估后，决定由武汉儿童医院派出新生儿外科主任医师鲁巍和麻醉科副主任医师孙志鹏，前往十堰为男婴动手术。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
+两人接获通知后，来不及回家收拾行李，便赶搭高铁，于当天下午4点左右抵达十堰，随即赶往医院。
 
-標籤：台积电、扩大投资、美国
+医生检查发现，男婴的肠道轮廓已清晰可见，若再拖延手术，肠道恐有破裂风险。
+
+两名医生与当地医护人员组成十多人的手术团队，于当晚7点左右展开手术。
+
+然而，男婴刚离开保温箱，体温便迅速下降，可能影响血液循环及凝血功能，增加手术风险。
+
+医护人员立即启用保暖设备并调高室温，将手术室变成一个“大暖箱”，让男婴体温逐渐回升至安全水平。
+
+医生在手术中发现，男婴肠壁极薄，肠管因积聚大量胎便而呈墨绿色，随即进行肠道减压，并通过造瘘手术在腹壁开设临时排便通道。
+
+两名医生昨天（16日）清晨乘搭高铁返回武汉，途中仍密切跟进男婴的术后情况。
+
+得知男婴排便顺畅、生命体征稳定，两人才放下心头大石。
+
+院方表示，待男婴满三个月大、体重及身体状况达标后，将前往武汉接受肛门成形手术，以重建正常的肛门功能。
+
+目前，武汉儿童医院的专科护理团队也通过远程指导，为当地医护人员提供技术支援，持续跟进男婴的康复情况。
+
+標籤：中国、wuhan、早产儿、先天性疾病、手术
 
 
 ---
@@ -1620,7 +1366,7 @@ Taiwan Semiconductor Manufacturing Co (TSMC)
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_111122.png?w=1200&ssl=1&quality=75" alt="个人资料私隐专员公署。（图：无线新闻）"></div><p align="center"><em>个人资料私隐专员公署。（图：无线新闻）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_111122.png%3Fitok%3DpyX7rDIo&q=75" alt="个人资料私隐专员公署。（图：无线新闻）"></div><p align="center"><em>个人资料私隐专员公署。（图：无线新闻）</em></p>
 
 为应付近期接连发生的网络攻击事件，香港政府拟议规定机构在发现个人资料外泄后的48小时内，必须通知私隐监管机构和受影响人士，否则可能面对高达800万港元，约相等于133万新元的罚款。
 
@@ -1637,14 +1383,6 @@ Taiwan Semiconductor Manufacturing Co (TSMC)
 此外，企业使用自动化人工智能工具处理所收集的个人资料，也将受到监管。
 
 香港今年头11个月，共接到345起资料外泄事故的通报，年比增加53%。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：个资外泄、personal information、information leaking、网络攻击、香港
 
@@ -1664,21 +1402,13 @@ Taiwan Semiconductor Manufacturing Co (TSMC)
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_085733.png?w=1200&ssl=1&quality=75" alt="外交部副部长华春莹。（图：中新社）"></div><p align="center"><em>外交部副部长华春莹。（图：中新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_085733.png%3Fitok%3Dh-l_4Y1c&q=75" alt="外交部副部长华春莹。（图：中新社）"></div><p align="center"><em>外交部副部长华春莹。（图：中新社）</em></p>
 
 中国国务院新闻办公室公布明年的新闻发言人名录，新增多名副部长级发言人，其中包括外交部副部长华春莹。
 
 华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
 
 外交部另外三名发言人是：新闻司司长毛宁，以及副司长林剑和郭嘉昆。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：华春莹、新闻发言人、外交部、中国
 
@@ -1698,7 +1428,7 @@ Taiwan Semiconductor Manufacturing Co (TSMC)
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612china.jpg?w=1200&ssl=1&quality=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612china.jpg%3Fitok%3DOSiYvBkN&q=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
 
 单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）
 
@@ -1760,14 +1490,6 @@ Taiwan Semiconductor Manufacturing Co (TSMC)
 
 她坦言，三姐妹过去过于关注自己的生活和家庭，忽略了母亲的处境。她们不禁反思，如果当年能更坚决地劝母亲转行，并为她提供更稳定的经济支持，这场悲剧是否就有可能避免。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
 標籤：性工作、卖淫、勒毙、单亲妈妈、中国
 
 
@@ -1786,7 +1508,7 @@ Taiwan Semiconductor Manufacturing Co (TSMC)
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/taiwan.jpg?w=1200&ssl=1&quality=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Ftaiwan.jpg%3Fitok%3D-_5QsNbH&q=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
 
 台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）
 
@@ -1806,14 +1528,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 检方今天以涉嫌违反《两岸人民关系条例》为由，起诉两名台湾籍总经理叶力维和徐向纬，以及商线科技、先科技和乔富三家公司，同时通缉李婷等四人。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
 標籤：台湾、Taiwan、起诉、中国、china investor
 
 
@@ -1832,7 +1546,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/image.png?w=1200&ssl=1&quality=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fimage.png%3Fitok%3Diput5b4Q&q=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
 
 中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）
 
@@ -1854,14 +1568,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 李祥兵目前已抵达泰国寻人，并准备向中国驻泰国大使馆寻求协助。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
 標籤：河北、中国、China、Hebei
 
 
@@ -1880,7 +1586,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/p2iq6wu73rp2dnq6wrc2bg6gxe.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fp2iq6wu73rp2dnq6wrc2bg6gxe.jpg%3Fitok%3DLWbvKeLS&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 香港黄金交易所计划在荃湾设立容量达500吨的黄金仓库，并建议政府在北部都会区发展黄金产业园区，提升竞争力。
 
@@ -1891,14 +1597,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 另外，黄金交易所正研究如何以更低成本、更短时间，将黄金运往中国大陆提炼和提纯，再运回香港出售。
 
 张德熙也建议政府兴建大型黄金储存设施，让更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：黄金、Gold、Hong Kong、香港
 
@@ -1918,7 +1616,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_2.png?w=1200&ssl=1&quality=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_2.png%3Fitok%3DlOBc7tRH&q=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
 
 上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）
 
@@ -1948,14 +1646,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 双方明天（ 16 日）将举行一日城市论坛，预计签署协议，推动时尚行业及交通领域的合作。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
 標籤：中国、China、台湾、Taiwan、上海、Shanghai、论坛、forum
 
 
@@ -1974,7 +1664,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-3c77fe7e.jpg?w=1200&ssl=1&quality=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-3c77fe7e.jpg%3Fitok%3DrsHIx0Xx&q=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
 
 台湾国民党党主席郑丽文。（图：TVBS新闻）
 
@@ -1989,14 +1679,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 国民党一名党务人士今天（15日）证实，郑丽文计划以个人房产作为抵押向银行贷款，目前已向银行询问相关事宜。
 
 这名人士坦言，选举结束后，国民党的资金几乎已经耗尽。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：国民党、财务困境、薪水、郑丽文
 
@@ -2016,7 +1698,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144225.png?w=1200&ssl=1&quality=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_144225.png%3Fitok%3Dc3NEQhaT&q=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
 
 被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）
 
@@ -2029,14 +1711,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 案件经过52天审讯后，陪审团一致裁定邝球和蔡天凤的前大伯邝港杰，并以七比一的多数票，裁定前夫邝港智罪成。
 
 法官随后判处三人终身监禁。三人也承认阻止合法埋葬尸体罪，分别被判监禁三年九个月到七年。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：名媛蔡天凤碎尸案、谋杀罪、Murder、上诉、香港
 
@@ -2056,7 +1730,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/yellow_syringe_and_play_button_centered.png?w=1200&ssl=1&quality=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fyellow_syringe_and_play_button_centered.png%3Fitok%3DtAFwZsnv&q=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
 
 中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）
 
@@ -2079,14 +1753,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 酮症酸中毒是一种可能危及生命的代谢性急症。当身体无法获得足够的葡萄糖作为能量，或无法有效利用葡萄糖时，便可能转而分解脂肪供能，过程中产生大量酮体。
 
 当酮体在血液中大量积聚，导致血液酸性增加，就可能引发酮症酸中毒。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：中国、china、女子、减肥、注射、中毒
 
@@ -2117,22 +1783,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 地震发生在昨天（14日）清晨5点13分左右，震中位于白银市会宁县，震源深度约为10公里，属于浅层地震。
 
 正在美国出席二十集团峰会的中国国家主席习近平发出指示，要求各方全力做好人员搜救、伤员救治等工作，最大限度减少人员伤亡。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/936173074_3502660273240081_1973695950093093616_n.jpeg?w=1200&ssl=1&quality=75" alt="中国甘肃5.8级地震死亡人数增至61人"></div><p align="center"><em>中国甘肃5.8级地震死亡人数增至61人</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_103341.png?w=1200&ssl=1&quality=75" alt="中国甘肃5.8级地震死亡人数增至39人"></div><p align="center"><em>中国甘肃5.8级地震死亡人数增至39人</em></p>
-
-中国甘肃发生5.8级地震 习近平指示全力搜救伤员
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/screenshot_2026-12-14_105158.png?w=1200&ssl=1&quality=75" alt="中国甘肃发生5.8级地震 习近平指示全力搜救伤员"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：地震、Earthquake、GanSu、甘肃、中国
 
@@ -2170,14 +1820,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 international oil price
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
-
 標籤：油价下跌、international oil price、consumer spending、US .消费开支
 
 
@@ -2213,13 +1855,5 @@ international oil price
 服务业采购经理指数初值也跌2.1点，报51.7点。
 
 分析认为，这可能拖慢美国这一季的经济增长。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797496220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ArmenianPMvlog_vod1"></div><p align="center"><em>20261217_ArmenianPMvlog_vod1</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/23/twle-taiwan-local-elections-banner-800x275.png?w=1200&ssl=1&quality=75" alt="台湾九合一选举"></div><p align="center"><em>台湾九合一选举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F16%2F261016-asia-up-close-banner-800x275.png&q=75" alt="亚洲近距离"></div><p align="center"><em>亚洲近距离</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/260901-psti-banner-presenter-insights-v4.gif?w=1200&ssl=1&quality=75"></div>
 
 標籤：美国商业活动、business activity、放缓、美国

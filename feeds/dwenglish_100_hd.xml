@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-17T10:37:00+00:00</updated>
+  <updated>2026-12-17T11:07:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-cracks/a-80218710?maca=en-rss-en-all-1573-rdf</id>
+    <title>Is China's AI boom starting to show cracks?</title>
+    <updated>2026-12-17T11:07:00+00:00</updated>
+    <content type="html"><![CDATA[<p>China is pouring billions into an AI build-out that isn't paying off, while bracing for a possible US bust. Can Beijing's low-cost AI strategy survive both?
+</p>]]></content>
+    <link href="https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-cracks/a-80218710?maca=en-rss-en-all-1573-rdf"/>
+    <summary>China is pouring billions into an AI build-out that isn't paying off, while bracing for a possible US bust. Can Beijing's low-cost AI strategy survive both?</summary>
+    <category term="Business"/>
+    <published>2026-12-17T11:07:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/uk-s-andy-burnham-unveils-10-year-hope-for-britain-plan/a-80247438?maca=en-rss-en-all-1573-rdf</id>
     <title>UK's Andy Burnham unveils 10-year 'Hope for Britain' plan</title>
@@ -55,13 +66,13 @@
     <published>2026-12-17T08:25:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/nine-olympic-sports-fight-for-survival-ahead-of-brisbane/a-80240868?maca=en-rss-en-all-1573-rdf</id>
-    <title>Nine Olympic sports fight for survival ahead of Brisbane</title>
+    <id>https://www.dw.com/en/olympics-could-cut-9-sports-ahead-of-brisbane-2032-and-add-9-others/a-80240868?maca=en-rss-en-all-1573-rdf</id>
+    <title>Olympics could cut 9 sports ahead of Brisbane 2032 — and add 9 others</title>
     <updated>2026-12-17T08:19:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Nine Olympic sports — including field hockey, golf and equestrian — are fighting for survival as the IOC reshapes Brisbane 2032. Nine new disciplines, including cricket and flag football, could replace them.
+    <content type="html"><![CDATA[<p>Nine Olympic sports — including field hockey, golf and equestrian events — could be cut as the IOC plans for Brisbane 2032. Nine new disciplines, including cricket and flag football, could replace them.
 </p>]]></content>
-    <link href="https://www.dw.com/en/nine-olympic-sports-fight-for-survival-ahead-of-brisbane/a-80240868?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Nine Olympic sports — including field hockey, golf and equestrian — are fighting for survival as the IOC reshapes Brisbane 2032. Nine new disciplines, including cricket and flag football, could replace them.</summary>
+    <link href="https://www.dw.com/en/olympics-could-cut-9-sports-ahead-of-brisbane-2032-and-add-9-others/a-80240868?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Nine Olympic sports — including field hockey, golf and equestrian events — could be cut as the IOC plans for Brisbane 2032. Nine new disciplines, including cricket and flag football, could replace them.</summary>
     <category term="Sports"/>
     <published>2026-12-17T08:19:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary>Israel's military confirmed that an artillery shell hit a UN facility in southern Syria, expressing regret over the "unintended hit" that it says killed four people. Syria has called the strike a "blatant attack."</summary>
     <category term="News"/>
     <published>2026-12-16T16:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-rdf</id>
-    <title>European Union and India sign 'landmark' trade deal</title>
-    <updated>2026-12-16T16:12:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The agreement signed between India and the EU will regulate free trade among approximately 2 billion people, accounting for about 25% of the global GDP.
-</p>]]></content>
-    <link href="https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The agreement signed between India and the EU will regulate free trade among approximately 2 billion people, accounting for about 25% of the global GDP.</summary>
-    <category term="News"/>
-    <published>2026-12-16T16:12:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-all-1573-rdf</id>
