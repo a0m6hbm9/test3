@@ -326,6 +326,28 @@ Serban Toader (谢芦宾) , 16.09.2019, 11:40
 
 
 ---
+### 2026年12月17日
+
+*2026-12-17 14:16｜Radio România Internațional*
+
+布加勒斯特讯 罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政 […]
+
+罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政措施草案，明年公共部门职工的基本工资和各项津贴将维持在今年12月的水平，儿童津贴也将保持不变。
+
+Radio România Internațional , 17.12.2026, 16:16
+
+罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政措施草案，明年公共部门职工的基本工资和各项津贴将维持在今年12月的水平，儿童津贴也将保持不变。公共部门职工加班只能在90天内安排补休。不过，税后月收入不超过6000列伊（约合1123欧元）的公共部门职工享受的度假券面值将从800列伊（约合150欧元）提高到1000列伊（约合187欧元）。此外，领取最低工资的职工每月可享受200列伊（约合37欧元）免税额度的政策将延长至明年年中。公共部门将继续严格限制招聘，除教育、医疗等关键领域外，其他领域新招聘人数不得超过空缺岗位总数的15%。财政部预计，上述措施将使明年的财政赤字减少近90亿列伊（约合16亿8千万欧元）。据议会消息人士透露，明年的国家预算草案预计将于本周末提交议会，政府可能于下周一或周二就预算草案向议会承担责任。
+
+欧盟委员会宣布，罗马尼亚、拉脱维亚和立陶宛通过“欧洲安全行动”（SAFE）防务融资与联合采购工具获得了总额超过21亿欧元的拨款。据欧委会称，罗马尼亚获得的金额最高，达9亿9千5百万欧元。此次拨款后，2026年罗马尼亚共获得了近35亿欧元，约占其总拨款额（近168亿欧元）的20%。据罗马尼亚财政部称，通过“欧洲安全行动”计划获得的资金主要用于军事采购以及公共秩序和民防领域的项目。剩余资金将用于建设资助既可用于民用运输，也可用于军队调动的公路基础设施。
+
+周三，罗马尼亚众议院全体会议否决了针对国防部长拉杜·奥普雷亚（Radu Oprea）的简单不信任案。110名议员投了“赞成”票，106人投了“反对”票，11人弃权，9人未投票。该不信任案由罗马尼亚人团结联盟（AUR）议员发起，他们要求国防部长就包括“欧洲安全行动”（SAFE）计划在内的多项议题提供详细说明。同日，众议院全体会议还否决了题为“农业部长——承诺多，成效少” 的简单不信任案，投票结果为141票“赞成”、94票“反对”、23票“弃权”，另有11名议员未投票。该不信案由国家自由党（PNL）和拯救罗马尼亚联盟（USR）联合发起。本周一，众议院举行全体会议就此展开辩论，农业部长弗洛林·巴尔布（Florin Barbu）也出席了会议。
+
+由罗马尼亚导演克里斯蒂安·蒙吉（Cristian Mungiu）编剧并执导的电影《峡湾》（Fjord），入围了第99届奥斯卡（Oscar）金像奖“最佳国际影片”、“最佳摄影”和“最佳选角”三个奖项的短名单。第99届（2027年）奥斯卡奖提名短名单已于周二晚在美国电影艺术与科学学院官网公布。在今年参选最佳国际影片奖的100部影片中，共有15部入围短名单。同日，《峡湾》获得了西班牙戈雅奖（Goya） “最佳欧洲电影” 的提名，颁奖典礼将于2月6日举行。与此同时，该片还获得了由驻巴黎国际媒体评选的卢米埃尔奖（Lumière） “最佳国际合拍片” 的提名，最终获奖名单将于1月25日揭晓。值得指出的是，《峡湾》今年在戛纳电影节上斩获了金棕榈（Palme d’Or）奖。
+
+注意：本文版权仅属罗马尼亚国际广播电台所有，并受国家版权法保护。任何复制，引用及转载需得本电台同意，并不得超过500字，且须在文后注明文本出处及链接网页。
+
+
+---
 ### 2026年12月16日
 
 *2026-12-16 08:55｜更新：2026-12-16 16:40｜Irina Ivașcu （逸雪）*
@@ -486,7 +508,7 @@ Roxana Ribu (洛河) , 08.12.2026, 16:23
 
 布加勒斯特 每年的12月6日基督徒们庆祝圣尼古拉斯节，他是最受欢迎的圣人之一，与他相关的还有给孩子们送礼物的传 […]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FSf-Iearh-Nicolae-foto-M-Chirita-RRI.jpg&q=75" alt="2026年12月6日：新闻"></div><p align="center"><em>2026年12月6日：新闻</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/12/Sf-Iearh-Nicolae-foto-M-Chirita-RRI.jpg?w=800&ssl=1&quality=75" alt="2026年12月6日：新闻"></div><p align="center"><em>2026年12月6日：新闻</em></p>
 
 Xuebin Burican (学斌) , 06.12.2026, 19:48
 
@@ -504,7 +526,7 @@ Xuebin Burican (学斌) , 06.12.2026, 19:48
 
 布加勒斯特 据罗马尼亚国家统计局公布的数据显示，罗马尼亚零售业已连续15个月下滑。下滑始于去年8月，当时政府为 […]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2FGaudeamus-Bucuresti-foto-gaudeamus-facebook.jpg&q=75" alt="facebook.com/radioromania.gaudeamus"></div><p align="center"><em>facebook.com/radioromania.gaudeamus</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/12/Gaudeamus-Bucuresti-foto-gaudeamus-facebook.jpg?w=800&ssl=1&quality=75" alt="facebook.com/radioromania.gaudeamus"></div><p align="center"><em>facebook.com/radioromania.gaudeamus</em></p>
 
 Xuebin Burican (学斌) , 05.12.2026, 14:52
 
@@ -572,7 +594,7 @@ Irina Ivașcu （逸雪） , 02.12.2026, 10:21
 
 为庆祝12月1日罗马尼亚国庆日，传统的阅兵式在布加勒斯特举行。据罗国防部报道，超过2000名罗马尼亚士兵展示了130件装备，其中包括45架飞机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Favioane-parada-1-dec-agerpres-01dec2026.jpg&q=75" alt="Foto: Agerpres"></div><p align="center"><em>Foto: Agerpres</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/12/avioane-parada-1-dec-agerpres-01dec2026.jpg?w=800&ssl=1&quality=75" alt="Foto: Agerpres"></div><p align="center"><em>Foto: Agerpres</em></p>
 
 Roxana Ribu (洛河) , 01.12.2026, 14:07
 
@@ -710,7 +732,7 @@ Roxana Ribu (洛河) , 24.11.2026, 13:50
 
 XXX 第31届联合国气候变化大会（COP31）以失败告终，最终协议草案因未提及化石燃料而被否决。此次大会共有 […]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F11%2FMihail-Popsoi-Luca-Niculescu-PV-nov-2026-gov-ro.jpg&q=75" alt="Mihail Popșoi și Luca Niculescu / Foto: gov.ro"></div><p align="center"><em>Mihail Popșoi și Luca Niculescu / Foto: gov.ro</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/11/Mihail-Popsoi-Luca-Niculescu-PV-nov-2026-gov-ro.jpg?w=800&ssl=1&quality=75" alt="Mihail Popșoi și Luca Niculescu / Foto: gov.ro"></div><p align="center"><em>Mihail Popșoi și Luca Niculescu / Foto: gov.ro</em></p>
 
 Xuebin Burican (学斌) , 23.11.2026, 18:18
 
@@ -816,7 +838,7 @@ Roxana Ribu (洛河) , 17.11.2026, 17:29
 
 罗马尼亚总统尼库肖尔·丹周日在柬埔寨金边出席第20届法语国家峰会时表示，法语国家国际组织应通过促进商业联系来以进一步加强成员国之间的经济合作，重点在于推动可持续农业、粮食安全和可再生能源的发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F11%2FNicusor-Dan-si-Dacian-Ciolos-facebookAdministratiaPrezidentialaRO.jpg&q=75" alt="2026年11月16日"></div><p align="center"><em>2026年11月16日</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/11/Nicusor-Dan-si-Dacian-Ciolos-facebookAdministratiaPrezidentialaRO.jpg?w=800&ssl=1&quality=75" alt="2026年11月16日"></div><p align="center"><em>2026年11月16日</em></p>
 
 Nora Zainea（小玉） , 16.11.2026, 16:16
 
@@ -878,7 +900,7 @@ Nora Zainea（小玉） , 14.11.2026, 14:06
 
 布加勒斯特 罗马尼亚国家统计局的数据显示，罗马尼亚第三季度经济增长2.1%，与上一季度相比，但截至第九个月，与2025年同期相比，经济萎缩了0.3%。相比之下，2026年第二季度与第一季度相比没有变化，表明经济停滞不前。10月底，国家战略与预测委员会预测，2026年经济将萎缩0.4%，而此前的预测为增长0.1%，这意味着下调了0.5个百分点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F11%2Fnicusor-dan-conferinta-de-presa-EPC-dublin-foto-presidency-ro_16x9.jpg&q=75" alt="Predsednik Rumunije, Nikušor Dan (foto: presidency.ro)"></div><p align="center"><em>Predsednik Rumunije, Nikušor Dan (foto: presidency.ro)</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/11/nicusor-dan-conferinta-de-presa-EPC-dublin-foto-presidency-ro_16x9.jpg?w=800&ssl=1&quality=75" alt="Predsednik Rumunije, Nikušor Dan (foto: presidency.ro)"></div><p align="center"><em>Predsednik Rumunije, Nikušor Dan (foto: presidency.ro)</em></p>
 
 Xuebin Burican (学斌) , 13.11.2026, 17:45
 
@@ -931,26 +953,6 @@ Irina Ivașcu （逸雪） , 11.11.2026, 12:36
 保加利亚周三举行全国哀悼，悼念周二重大交通事故中的遇难者。当日，连接首都索非亚与布尔加斯（Burgas）市的高速公路因浓雾发生涉及86辆车的连环相撞事故，造成12人死亡、50多人受伤，伤者中包括一名罗公民。罗马尼亚驻保加利亚大使馆工作人员正密切关注事态，随时准备提供领事协助。
 
 注意：本文版权仅属罗马尼亚国际广播电台所有，并受国家版权法保护。任何复制，引用及转载需得本电台同意，并不得超过500字，且须在文后注明文本出处及链接网页。
-
-
----
-### 2026年11月10日：新闻
-
-*2026-11-10 20:17｜Roxana Ribu (洛河)*
-
-布鲁塞尔 欧盟成员国正在增加军费预算，但仍继续单独采购武器。这一情况是欧洲各国财长周一在布鲁塞尔举行的会议上讨 […]
-
-欧盟成员国正在增加军费预算，但仍继续单独采购武器。这一情况是欧洲各国财长周一在布鲁塞尔举行的会议上讨论。
-
-Roxana Ribu (洛河) , 10.11.2026, 22:17
-
-欧盟成员国正在增加军费预算，但仍继续单独采购武器。这一情况是欧洲各国财长周一在布鲁塞尔举行的会议上讨论。北约秘书长马克·吕特也出席了会议，财政部长亚历山德鲁·纳扎雷代表罗马尼亚参加了。在经济形势严峻的情况下，欧盟被迫加大国防投入，这一双重挑战促使欧盟委员会强调，必须更明智地使用国防资金。欧洲防务局的数据显示，去年仅有24%的装备采购是由欧洲国家联合完成的，而目标是至少达到40%。欧元集团主席和欧盟委员会表示，欧盟成员国如果选择进行单独采购，可能会面临支付高于联合采购价格的风险，也可能面临分别购买功能相同的装备，或者最终使用不兼容的军事系统的风险。会议期间，亚历山德鲁·纳扎雷与欧盟气候、零排放和可持续经济增长事务专员举行了双边会晤。双方讨论的内容包括罗马尼亚在巩固公共财政和可持续经济发展方面的优先事项。
-
-罗马尼亚驻上海总领事馆发布新闻稿称，罗马尼亚首次携xié国家馆和农产品与食品馆两个展馆亮相于11月5日至10日在上海举行的第九届中国国际进口博览会。这两个展馆汇聚了5家罗马尼亚企业。中国国际进口博览会是全球规模最大的旨在促进中国市场进口的年度盛会。新闻稿指出，国家馆展出了葡萄酒、化妆品、化工和服装设计等行业的企业，而农产品与食品馆则展出了肉类、乳制品、果蔬罐头和糕点等行业的企业。
-
-罗马尼亚总理卢卡·尼古列斯库本周初在布加勒斯特表示，必须通过各机构间更紧密的合作以及全社会的参与来预防和打击针对儿童的暴力行为。他还指出，儿童和青少年暴力事件往往只有在悲剧发生后才会引起公众关注。罗总理援引的一项研究显示，去年罗马尼亚约有60万儿童遭受过某种形式的暴力。这些讲话是在应对针对儿童的暴力项目闭幕式上发表的，该项目由罗马尼亚联合国儿童基金会、欧盟委员会和波兰的合作伙伴共同开展。
-
-法国政府最近启动与工会和雇主协会就提高最低工资的谈判，之后还将与学生代表举行会谈。此次会谈正值法国持续两个多月的示威浪潮之际。示威活动最初由不满教育经费不足的学生发起，随后因不满生活成本上涨而加入的工会也扩大了规模。抗议活动中暴力事件频发，当局称这是极左势力煽动的结果。然而，鉴于预算限制、在议会中缺乏多数席位，以及距离明年春季大选仅剩六个月任期，总理勒科尔努的回旋余地十分有限。
 
 
 ---

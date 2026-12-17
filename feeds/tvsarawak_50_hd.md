@@ -164,67 +164,29 @@ Beliau berkata, siasatan lanjut sedang dijalankan bagi mengenal pasti rangkaian 
 
 
 ---
-### Kumpulan gereja Jerman gesa kerajaan sekat eksport senjata ke Israel
+### 叶耀星巡合记路水灾黑区 促水利灌溉局展开评估
 
-*2026-12-16 14:41｜Bernama*
+*2026-12-17 07:59｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_3c062c2aa5011e564da578d21cadb797.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-3.54.01-PM.jpeg&q=75"></div>
 
-BERLIN, 16 Dis: Sebuah pertubuhan Jerman yang mewakili gereja Katolik dan Protestan pada Rabu menggesa kerajaan supaya menyekat eksport senjata ke Israel berikutan pelanggaran undang-undang kemanusiaan antarabangsa serta kebimbangan mengenai situasi di Gaza, lapor Anadolu Ajansi (AA).
+（古晋17日讯）哥打圣淘沙区候任议员叶耀星今日联同砂水利灌溉局（DID）官员，前往合记路视察，针对当地频频发生积水及闪电水灾的问题展开调查。
 
-“Memandangkan gencatan senjata masih rapuh, terdapat risiko peralatan ketenteraan yang dibekalkan Jerman boleh sekali lagi digunakan terhadap sasaran awam,” menurut amaran Persidangan Bersama Gereja dan Pembangunan (GKKE) dalam laporan tahunannya mengenai eksport senjata.
+此次视察主要涉及合记路第6巷与第7巷交界处，以及第9巷。当地居民此前多次反映，有关路段排水不畅，每逢豪雨便出现积水问题。
 
-Pertubuhan bukan berasaskan keuntungan yang menjalankan penyelidikan mengenai keamanan dan konflik ketenteraan itu menggesa kerajaan Jerman supaya tidak meluluskan sebarang eksport senjata ke Israel yang boleh digunakan di Semenanjung Gaza, Tebing Barat atau Lubnan, seperti komponen kereta kebal, artileri atau senjata kecil.
+视察期间，叶耀星与水利灌溉局官员检查当地现有的排水设施，并了解阻碍水流的因素。
 
-“GKKE berpandangan bahawa keadaan masih belum mengizinkan pelaksanaan semula dasar eksport senjata yang diguna pakai sebelum perang Gaza. Antara syarat yang perlu dipenuhi ialah perjanjian damai yang kukuh dan berpanjangan, peningkatan bekalan keperluan kepada penduduk awam serta kebertanggungjawaban terhadap jenayah perang,” menurut pertubuhan itu.
+叶耀星随后正式要求水利灌溉局拟定一份全面的初步评估报告，详细分析闪电水灾的根本原因、提出工程改善方案，并估算所需拨款。
 
-Pertubuhan itu mengakui tanggungjawab khusus Jerman terhadap keselamatan Israel dan memaklumkan bahawa Berlin boleh memberikan sokongan berkaitan keselamatan, sambil menegaskan bahawa Israel tetap terikat dengan undang-undang antarabangsa.
+他指出，每逢豪雨，合记路居民便饱受积水及闪电水灾困扰，不仅影响日常生活，也构成安全隐患。
 
-GKKE memaklumkan bahawa laporan bagi 2024 dan 2025 merumuskan tentera Israel melanggar peraturan utama undang-undang kemanusiaan antarabangsa yang bertujuan melindungi orang awam semasa operasi ketenteraan di Gaza. Menurut pertubuhan itu, dapatan berkenaan berdasarkan laporan yang boleh dipercayai daripada pelbagai sumber serta penilaian mahkamah dan pakar undang-undang.
+“通过水利灌溉局技术人员的实地勘察，我们能够更准确地找出排水受阻的原因。”
 
-“Meskipun gencatan senjata berkuat kuasa pada Oktober 2025, keadaan di Semenanjung Gaza masih pada tahap malapetaka.
+叶耀星表示，他已要求水利灌溉局尽快提交初步调查结果、改善工程方案及费用估算。
 
-“Seramai 2.1 juta penduduk kehilangan tempat tinggal dan terpaksa berpindah dalam wilayah itu; 1,209 lagi terkorban setakat Julai 2026; lebih separuh wilayah itu diduduki tentera Israel, manakala bantuan kemanusiaan disekat secara sistematik,” menurut laporan tahun ini.
+“待技术报告出炉后，我将与相关单位密切合作，争取所需拨款，以有效解决有关问题。”
 
-Meskipun berdepan kritikan antarabangsa yang semakin meningkat serta desakan kumpulan hak asasi manusia, kerajaan Jerman terus mengeksport senjata ke Israel dan kekal sebagai pembekal senjata kedua terbesar kepada Israel selepas Amerika Syarikat (AS).
-
-Dalam tempoh sembilan bulan pertama 2026, kerajaan campuran pimpinan Canselor Friedrich Merz meluluskan eksport ke Israel bernilai kira-kira 903 juta euro (US$976 juta), dengan jumlah keseluruhan bagi tahun ini dijangka melebihi satu bilion euro (US$1.08 bilion). -TVS
-
-
----
-### KPT tambah 3,000 tempat perakaunan di sebalik lonjakan pelajar antarabangsa
-
-*2026-12-16 14:28｜Firdaus Ismail*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-29-1.png&q=75"></div>
-
-KUALA LUMPUR, 16 Dis: Di sebalik lonjakan pelajar antarabangsa yang mencecah 175,000 orang, kerajaan terus membela pelajar tempatan apabila menambah kuota pengajian perakaunan kepada 3,000 tempat.
-
-Menteri Pendidikan Tinggi, Datuk Seri Dr Zambry Abd Kadir berkata, kuota jurusan itu dinaikkan daripada 2,000 tempat bersama sembilan bidang kritikal lain bagi mengelakkan pelajar cemerlang tercicir ke universiti awam.
-
-Menurutnya, penambahan kuota itu turut merangkumi peruntukan penuh kerajaan bagi menampung kos tenaga pengajar dan kemudahan universiti.
-
-“Apabila pelajar cemerlang gagal mendapat tempat dalam bidang perakaunan, kita tidak boleh berdiam diri kerana ia hanyalah sebahagian kecil gambaran sebenar.
-
-“Justeru, kita membawa cadangan ini kepada kerajaan dan meluluskan peningkatan daripada 2,000 kepada 3,000 tempat bagi membuka lebih banyak ruang,” katanya.
-
-Beliau berkata demikian ketika berucap pada Majlis Kementerian Pendidikan Tinggi (KPT) Bersama Media di ibu negara, hari ini.
-
-Mengulas lanjut, Zambry menegaskan dasar pengantarabangsaan pendidikan tidak akan mengorbankan akses pendidikan tinggi rakyat tempatan, khususnya keluarga berpendapatan rendah.
-
-“Sehubungan itu, semua Naib Canselor universiti awam telah diarahkan turun padang mengenal pasti pelajar pintar daripada keluarga susah tanpa mengira kaum untuk dibantu sehingga tamat pengajian.
-
-“Kemiskinan tidak mengenal rupa, bangsa atau kaum. Kita perlu membela mereka agar tiada anak-anak kita dinafikan hak ke universiti hanya kerana kekangan kewangan,” ujarnya.
-
-Dalam pada itu, Zambry memaklumkan Malaysia kini berada dalam kelompok 14 negara utama dunia (Big 14) yang menjadi tumpuan 175,000 pelajar antarabangsa dari 180 negara.
-
-Pencapaian tersebut sekali gus menjadikan sektor pendidikan tinggi sebagai instrumen penting dalam dasar diplomasi negara di persada global.
-
-Kejayaan berkenaan turut dipacu kecekapan Education Malaysia Global Services (EMGS) yang menerima pengiktirafan antarabangsa di London atas kecemerlangan menguruskan ketibaan pelajar luar negara.
-
-Sementara itu, Zambry turut berkongsi hala tuju baharu menerusi Pelan Pendidikan Tinggi Malaysia 2026–2035 serta usaha menggantikan Akta Universiti dan Kolej Universiti (AUKU) dengan akta baharu tahun hadapan.
-
-“Saya juga berharap kerjasama erat bersama pengamal media terus diperkukuh bagi menyampaikan dasar kementerian secara tepat dan mudah difahami masyarakat,” katanya.- TVS
+他也重申，将持续关注哥打圣淘沙选区内的基础设施及排水问题，确保居民反映的问题获得实际行动与妥善处理。
 
 
 ---
@@ -232,7 +194,7 @@ Sementara itu, Zambry turut berkongsi hala tuju baharu menerusi Pelan Pendidikan
 
 *2026-12-17 00:02｜Luqman Muhammad*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-8-5.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-8-5.png?w=1200&ssl=1&quality=75"></div>
 
 HO CHI MINH, 17 Dis: Kuching City FC berdepan cabaran tempoh pemulihan singkat apabila hanya mempunyai dua hari untuk membuat persiapan menjelang aksi menentang Selangor dalam saingan Liga Super, Ahad ini.
 
@@ -247,6 +209,28 @@ Menurutnya, Selangor bukan lawan mudah memandangkan pasukan itu kini berada di k
 Aidil turut berharap pemain yang tidak bersama pasukan dalam aksi di Vietnam, termasuk kapten dan penjaring terbanyak, dapat kembali menyumbang kepada pasukan dalam perlawanan akan datang.
 
 Beliau juga berharap pemain yang beraksi di Vietnam dapat menjalani proses pemulihan dengan baik bagi memastikan Kuching City mampu menampilkan persembahan terbaik menentang Selangor.
+
+
+---
+### Kuching City kekal rekod tanpa kalah di pentas ASEAN Shopee Cup
+
+*2026-12-17 00:40｜更新：2026-12-17 02:17｜Luqman Muhammad*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-17T084011.357.jpg?w=1200&ssl=1&quality=75"></div>
+
+VIETNAM, 17 Dis: Kuching City FC meneruskan rekod tanpa kalah dalam saingan Kumpulan A Kejuaraan Kelab ASEAN Shopee Cup 2026/2027 selepas terikat 1-1 dengan Ho Chi Minh City Police di Stadium Thong Nhat.
+
+Ketua Jurulatih Kuching City FC, Aidil Sharin Sahak menyifatkan kutipan satu mata di tempat lawan sebagai keputusan yang baik, mengambil kira jadual perlawanan padat serta tuntutan fizikal yang perlu dihadapi kedua-dua pasukan.
+
+Menurutnya, beliau tetap berpuas hati dengan komitmen pemain yang memberikan sepenuh usaha sehingga wisel penamat meskipun Kuching City tidak dibarisi beberapa tonggak utama termasuk kapten pasukan dan penjaring terbanyak.
+
+“Dalam pertandingan seperti ini, apabila anda beraksi di tempat lawan dan berjaya memperoleh satu mata, ia sudah menjadi keputusan yang baik.
+
+“Sudah tentu kami perlu memperbaiki prestasi, tetapi saya sangat gembira dengan usaha pemain. Mereka memberikan 100 peratus komitmen sehingga minit-minit terakhir,” katanya pada sidang media selepas perlawanan.
+
+Keputusan itu menyaksikan skuad kendalian Aidil Sharin Sahak terus mengekalkan momentum dalam kempen peringkat kumpulan meskipun berdepan cabaran beraksi di gelanggang lawan.
+
+Beliau turut berharap pasukannya dapat mengekalkan momentum positif itu dalam baki perlawanan Kumpulan A bagi meneruskan cabaran Kuching City di pentas bola sepak ASEAN. -TVS
 
 
 ---
@@ -456,37 +440,11 @@ Devid Udin于12月9日在印尼北加里曼丹打拉根落网，随后被押返�
 
 
 ---
-### 叶耀星巡合记路水灾黑区 促水利灌溉局展开评估
-
-*2026-12-17 07:59｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-3.54.01-PM.jpeg&q=75"></div>
-
-（古晋17日讯）哥打圣淘沙区候任议员叶耀星今日联同砂水利灌溉局（DID）官员，前往合记路视察，针对当地频频发生积水及闪电水灾的问题展开调查。
-
-此次视察主要涉及合记路第6巷与第7巷交界处，以及第9巷。当地居民此前多次反映，有关路段排水不畅，每逢豪雨便出现积水问题。
-
-视察期间，叶耀星与水利灌溉局官员检查当地现有的排水设施，并了解阻碍水流的因素。
-
-叶耀星随后正式要求水利灌溉局拟定一份全面的初步评估报告，详细分析闪电水灾的根本原因、提出工程改善方案，并估算所需拨款。
-
-他指出，每逢豪雨，合记路居民便饱受积水及闪电水灾困扰，不仅影响日常生活，也构成安全隐患。
-
-“通过水利灌溉局技术人员的实地勘察，我们能够更准确地找出排水受阻的原因。”
-
-叶耀星表示，他已要求水利灌溉局尽快提交初步调查结果、改善工程方案及费用估算。
-
-“待技术报告出炉后，我将与相关单位密切合作，争取所需拨款，以有效解决有关问题。”
-
-他也重申，将持续关注哥打圣淘沙选区内的基础设施及排水问题，确保居民反映的问题获得实际行动与妥善处理。
-
-
----
 ### 砂警加强跨机构合作 遏制诈骗与校园霸凌
 
 *2026-12-17 04:52｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-16-at-17.39.54.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-17.39.54.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋17日讯）商业诈骗及校园霸凌问题，成为砂警方与大马罪案防范基金会（MCPF）砂分会合作的两大重点，双方将进一步加强罪案防范工作，以提升社区安全。
 

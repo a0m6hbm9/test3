@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-17T14:00:00+00:00</updated>
+  <updated>2026-12-17T14:54:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,39 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf</id>
+    <title>ECB raises interest rates again amid Iran war energy inflation</title>
+    <updated>2026-12-17T14:54:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the "energy shock that started in March" amid the outbreak of conflict between Iran and the US.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the "energy shock that started in March" amid the outbreak of conflict between Iran and the US.</summary>
+    <category term="News"/>
+    <published>2026-12-17T14:54:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/pakistan-s-remote-workers-and-the-rights-they-never-had/a-80253549?maca=en-rss-en-all-1573-rdf</id>
+    <title>Pakistan's remote workers and the rights they never had</title>
+    <updated>2026-12-17T14:28:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Western companies rely on IT staff in Pakistan to keep labor costs low, but also because many of these workers can be fired in a heartbeat with no legal recourse.
+</p>]]></content>
+    <link href="https://www.dw.com/en/pakistan-s-remote-workers-and-the-rights-they-never-had/a-80253549?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Western companies rely on IT staff in Pakistan to keep labor costs low, but also because many of these workers can be fired in a heartbeat with no legal recourse.</summary>
+    <category term="World"/>
+    <published>2026-12-17T14:28:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-all-1573-rdf</id>
+    <title>India's energy security faces major test amid Middle East conflict</title>
+    <updated>2026-12-17T14:27:00+00:00</updated>
+    <content type="html"><![CDATA[<p>India's dependence on imported energy has become a major foreign policy and economic challenge as the conflict in the Middle East disrupts oil and gas supplies.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-all-1573-rdf"/>
+    <summary>India's dependence on imported energy has become a major foreign policy and economic challenge as the conflict in the Middle East disrupts oil and gas supplies.</summary>
+    <category term="World"/>
+    <published>2026-12-17T14:27:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russia-s-side/live-80254829?maca=en-rss-en-all-1573-rdf</id>
     <title>Ukraine: Zelenskyy in Brussels as Trump takes 'Russia's side'</title>
@@ -207,17 +240,6 @@
     <summary>So far, many employed Ukrainians have been able to obtain military deferments, but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.</summary>
     <category term="World"/>
     <published>2026-12-16T20:36:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf</id>
-    <title>US Supreme Court to hear Trump appeal in E. Jean Carroll case</title>
-    <updated>2026-12-16T19:34:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The US president was ordered to pay $83 million in damages for defaming the writer by denying her claim that he had sexually assaulted her.
-</p>]]></content>
-    <link href="https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The US president was ordered to pay $83 million in damages for defaming the writer by denying her claim that he had sexually assaulted her.</summary>
-    <category term="News"/>
-    <published>2026-12-16T19:34:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/shamonda-a-cattle-virus-has-infected-humans-for-the-first-time/a-80237807?maca=en-rss-en-all-1573-rdf</id>
@@ -814,17 +836,6 @@
     <published>2026-12-08T14:41:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf</id>
-    <title>Serbia: Muted presidential race after a political earthquake</title>
-    <updated>2026-12-08T14:36:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Just weeks after the sweeping change brought by the Student List's victory in the parliamentary election, Serbia is preparing to choose a new president — with none of the euphoria that accompanied the October poll.
-</p>]]></content>
-    <link href="https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Just weeks after the sweeping change brought by the Student List's victory in the parliamentary election, Serbia is preparing to choose a new president — with none of the euphoria that accompanied the October poll.</summary>
-    <category term="World"/>
-    <published>2026-12-08T14:36:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf</id>
     <title>Ethiopian athlete, 20, dies with husband named as suspect</title>
     <updated>2026-12-08T12:10:00+00:00</updated>
@@ -1098,16 +1109,5 @@
     <summary>Netflix has been slapped with a huge fine for a joke about the short penis of Michelangelo's David. If the film producers had lived in ancient times, their judgment of the penis's length would likely have been different.</summary>
     <category term="Culture"/>
     <published>2026-12-02T12:28:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/nba-s-€10-billion-european-bet-will-it-pay-off/a-80095886?maca=en-rss-en-all-1573-rdf</id>
-    <title>NBA's €10-billion European bet — will it pay off?</title>
-    <updated>2026-12-02T07:41:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The NBA is pushing a €10-billion plan to aid development of a European league by 2027 — but opposition from EuroLeague, skeptical economists and an unclear format raise serious doubts over its prospects.
-</p>]]></content>
-    <link href="https://www.dw.com/en/nba-s-€10-billion-european-bet-will-it-pay-off/a-80095886?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The NBA is pushing a €10-billion plan to aid development of a European league by 2027 — but opposition from EuroLeague, skeptical economists and an unclear format raise serious doubts over its prospects.</summary>
-    <category term="Sports"/>
-    <published>2026-12-02T07:41:00+00:00</published>
   </entry>
 </feed>

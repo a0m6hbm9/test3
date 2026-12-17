@@ -230,15 +230,37 @@
 
 
 ---
+### 日防相就自衛隊員遭同僚打死回應稱不逃避責任
+
+*2026-12-17 22:43｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e282a07c1d47396a53388abbf3569d51.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 日本民主黨參議員辻元清美在參議院外交防衛委員會會議上，就 1名陸上自衛隊隊員被同僚毆打死亡，追問防衛大臣小泉進次郎是否準備引咎辭職。小泉進次郎稱，他不會逃避應負的責任。
+
+日本《朝日新聞》發文指出，小泉進次郎在 9月底已知有關隊員死因存疑，在警方介入調查之下，仍未要求進一步查明情況。文章稱，小泉進次郎屬難辭其咎。(黃彩嬋 林智文)
+
+
+---
+### 國務院食安辦掛牌督辦哈爾濱銷售瀕死豬肉事件
+
+*2026-12-17 22:17｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3675769d4d233b52da416f9651a5e42c.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 國家市場監督管理總局通報，針對近日媒體反映的黑龍江省哈爾濱市屠宰銷售瀕死豬肉問題，國務院食安辦高度重視，已對事件查處掛牌督辦，責成黑龍江省徹查屠宰銷售瀕死豬肉違法違規行為，依法嚴懲重處，嚴肅追責問責，切實維護人民群眾飲食安全。農業農村部、市場監管總局已組成工作組第一時間赴當地督促指導。(黃彩嬋 林智文)
+
+
+---
 ### 粵澳社保一窗通實現灣區全覆蓋 服務澳人逾5.8萬人次
 
 *2026-12-17 21:59｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa6de914810ef6ddbb86c20083a636c0d.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a6de914810ef6ddbb86c20083a636c0d.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F39fae6c00b149163936f3fc98eafddbe.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/39fae6c00b149163936f3fc98eafddbe.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fca51f39b894fe7b66da104f9a61218b2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ca51f39b894fe7b66da104f9a61218b2.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 澳門社會保障基金與廣州、珠海等 7個大灣區內地城市社保經辦機構聯合簽署 《關於建設“粵澳社保一窗通”專窗的聯合備忘錄》，連同已投入運作的中山及江門專窗，“粵澳社保一窗通”合共 24個專窗網點全面覆蓋大灣區內地城市，標誌粵澳社保服務對接更上一台階。
 
@@ -252,15 +274,15 @@
 
 *2026-12-17 21:25｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3ff3bddae5a0be0b64e81c95c3a5d4ae.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3ff3bddae5a0be0b64e81c95c3a5d4ae.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd7e2dd9fce5c3693fcfbf1fe6aefaae0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d7e2dd9fce5c3693fcfbf1fe6aefaae0.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff82f5d2091292cfd1066e70798e18d84.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f82f5d2091292cfd1066e70798e18d84.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6199d48013695afdd49f9c5f84064e26.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6199d48013695afdd49f9c5f84064e26.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F44dabd1d1607c6036891f9eaa47cce4b.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/44dabd1d1607c6036891f9eaa47cce4b.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 工聯青年委員會舉辦座談交流活動，學習貫徹黨的二十屆五中全會精神，近 60名青年參加。
 
@@ -276,7 +298,7 @@
 
 *2026-12-17 21:03｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F673af8ee476ffd462fed19ecf9510d5d.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/673af8ee476ffd462fed19ecf9510d5d.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 醫務委員會舉行全體會議，由醫委會副主席黎啟盛主持。
 
@@ -290,7 +312,7 @@
 
 *2026-12-17 20:47｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1b29b6fefb235c6ec885183271d39a34.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1b29b6fefb235c6ec885183271d39a34.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 湖南張家界法院宣判，利用 AI造謠“張家界大峽谷玻璃橋坍塌”案件，被告人犯編造、故意傳播虛假信息罪，被依法判處有期徒刑 8個月。
 
@@ -302,7 +324,7 @@
 
 *2026-12-17 20:33｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F93d50c43f3dd16c9dbd6f2a011c19901.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/93d50c43f3dd16c9dbd6f2a011c19901.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 輕軌東線延長線 ES1站至市民公園站盾構隧道設計連建造工程的監察服務公開招標，明年 (2027年) 1月20日開標，服務期為 1,260個日曆天。
 
@@ -314,7 +336,7 @@
 
 *2026-12-17 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7b447b271997c31d7f83175535e0c254.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7b447b271997c31d7f83175535e0c254.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台專稿) 全球第一艘風帆助力甲醇雙燃料礦砂船日前在山東交付，將執行中國和巴西航線遠洋礦砂運輸任務。營運的貨運公司稱，這艘運砂船將打造綠色運力差異化優勢，保障鐵礦石運輸通道穩定。請點擊收聽鄭婉英報道。
 
@@ -324,19 +346,19 @@
 
 *2026-12-17 20:14｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa2f01b0c3113c808ca5215d703ceb9fe.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a2f01b0c3113c808ca5215d703ceb9fe.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9adf06793fb10dd1f3f83841ba9d2753.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9adf06793fb10dd1f3f83841ba9d2753.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa42e7ad444b7180ac1d30c5b065af48c.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a42e7ad444b7180ac1d30c5b065af48c.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdd1151ed3fce7c7bf95f00d8d2e1d8e2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dd1151ed3fce7c7bf95f00d8d2e1d8e2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F541f0956a58696e2c07a2b0047a0b0c4.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/541f0956a58696e2c07a2b0047a0b0c4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F12d57f8583f7124ebbbe4b04c3e63d61.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/12d57f8583f7124ebbbe4b04c3e63d61.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7defcb0066adcf664abc6a66c7b91fe9.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7defcb0066adcf664abc6a66c7b91fe9.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 澳珠開展聯合海上巡查執法行動，分別對各自管轄海域的錨泊船舶作安全排查，共出動 13艘船艇及 54人。期間澳門海事及水務局及珠方人員於十六浦對開水域發現並清理長 4,300米的違法佈放蟹籠。
 
@@ -732,46 +754,14 @@ eClass系統日前遭受惡意攻擊的事件，教育及青年發展局已與�
 
 *2026-12-17 17:29｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6fe872d95c7fc9657b10971675a454e5.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6fe872d95c7fc9657b10971675a454e5.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F256ace2af153acc8aff0486bccb63e10.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/256ace2af153acc8aff0486bccb63e10.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fafb811c0f76ebbad18c865fde3089df5.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/afb811c0f76ebbad18c865fde3089df5.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 橫琴加入中珠澳旅遊區域合作聯盟，組成“中珠澳琴旅遊區域合作聯盟”，共同推動四地聯線旅遊推廣。
 
 中山、珠海、澳門三地旅遊部門於2006年成立中珠澳旅遊區域合作聯盟，四地旅遊部門本月 (12月) 1日舉行工作會議，正式通過橫琴粵澳深度合作區正式加入聯盟。輪值主席單位、澳門特區政府旅遊局總結工作情況，並舉行聯盟旗織煥新及交接儀式，並確定橫琴深合區產業發展局擔任明年度輪值單位，同時商討明年(2027年)工作計劃。
 
 另外，澳門旅遊局昨日應邀參加珠琴聯席會議，聯合發佈 4條“珠琴澳一程多站”精品旅遊路線，進一步加強聯線旅遊推廣，提升區域旅遊競爭力。(李芬艷 葉永貞)
-
-
----
-### 立法會細則性通過2027年財政預算案
-
-*2026-12-17 17:28｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4c8f5413c9b63b3f995a349e4748d93a.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F95c87645a9a8a2f504b6b4855a0dfdae.jpeg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F33ca2469722f45030de0341c2881e49a.jpeg&q=75"></div>
-
-(澳門電台消息) 立法會全體會議細則性表決通過 2027年財政年度預算案，明年 1月 1日起生效。特區政府明年繼續實施一系列惠民措施，包括延續現金分享計劃、醫療補貼計劃、非強制性央積金的盈餘特別分配及各項津助，預計涉及 268.7億元。
-
-特區政府估算明年( 2027年)博彩毛收入 2,400億元，作為編製預算案的主要計算基礎。列席的經濟財政司司長吳惠嫻強調，有關估算基於綜合考慮國際旅客走勢、盛事經濟效應、區域協同發展及相關扶持政策等因素而審慎評定，倘未來實際收入持續疲弱而出現預算收支壓力，政府會啟動緊縮預算機制，在確保民生福利開支不受影響的情況下，要求各部門減少及暫停非必要開支。
-
-2027年財政年度預算案的預算收入 1,436.4億元，預算開支 1,429.3億元，預算結餘為7.2億元，包括中央預算結餘6.1億元，以及自治部門及機構預算結餘1.1億元。明年向逾 1,500個座位場地的表演活動恢復徵收表演印花稅，有關稅收預計約有 1.14億元。
-
-另外，明年將延續多項稅務優惠，分別是減免及退還職業稅、扣減市區房屋稅及所得補充稅，向符合法定條件的企業財資中心及投資基金管理公司提供稅務優惠等，預計涉及 54億元。(李惠珊 黃翠婷)
-
-
----
-### 本澳女子涉不法匯兌 警扣押4.3萬港元
-
-*2026-12-17 17:11｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd2acf543851e0c16f149bfbac5d2e444.jpg&q=75"></div>
-
-(澳門電台消息) 本澳女子涉嫌不法匯兌，被治安警截獲，扣押 4.3萬港元。
-
-警員週二 (15日)在新口岸海港街附近巡邏，發現 2名女子形跡可疑，上前截查，揭發嫌疑人與另一名內地女子不法匯兌，以 5,000港元兌換 4,400元人民幣，嫌疑人承認犯案，她涉嫌觸犯經營為賭博的不法匯兌罪，被移送檢察院偵辦。(黃偉昌 林智文)

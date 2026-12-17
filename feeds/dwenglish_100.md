@@ -1,3 +1,33 @@
+### ECB raises interest rates again amid Iran war energy inflation
+
+*2026-12-17 14:54*
+
+The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the "energy shock that started in March" amid the outbreak of conflict between Iran and the US.
+
+標籤：News
+
+
+---
+### Pakistan's remote workers and the rights they never had
+
+*2026-12-17 14:28*
+
+Western companies rely on IT staff in Pakistan to keep labor costs low, but also because many of these workers can be fired in a heartbeat with no legal recourse.
+
+標籤：World
+
+
+---
+### India's energy security faces major test amid Middle East conflict
+
+*2026-12-17 14:27*
+
+India's dependence on imported energy has become a major foreign policy and economic challenge as the conflict in the Middle East disrupts oil and gas supplies.
+
+標籤：World
+
+
+---
 ### Ukraine: Zelenskyy in Brussels as Trump takes 'Russia's side'
 
 *2026-12-17 14:00*
@@ -175,16 +205,6 @@ The decision is a setback for the far-right presidential front-runner ahead of n
 So far, many employed Ukrainians have been able to obtain military deferments, but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.
 
 標籤：World
-
-
----
-### US Supreme Court to hear Trump appeal in E. Jean Carroll case
-
-*2026-12-16 19:34*
-
-The US president was ordered to pay $83 million in damages for defaming the writer by denying her claim that he had sexually assaulted her.
-
-標籤：News
 
 
 ---
@@ -728,16 +748,6 @@ Amid complex restitution debates, Berlin's Humboldt Forum launches reflections o
 
 
 ---
-### Serbia: Muted presidential race after a political earthquake
-
-*2026-12-08 14:36*
-
-Just weeks after the sweeping change brought by the Student List's victory in the parliamentary election, Serbia is preparing to choose a new president — with none of the euphoria that accompanied the October poll.
-
-標籤：World
-
-
----
 ### Ethiopian athlete, 20, dies with husband named as suspect
 
 *2026-12-08 12:10*
@@ -985,13 +995,3 @@ Looksmaxxing starts with skin care and the gym. For some young men, it ends with
 Netflix has been slapped with a huge fine for a joke about the short penis of Michelangelo's David. If the film producers had lived in ancient times, their judgment of the penis's length would likely have been different.
 
 標籤：Culture
-
-
----
-### NBA's €10-billion European bet — will it pay off?
-
-*2026-12-02 07:41*
-
-The NBA is pushing a €10-billion plan to aid development of a European league by 2027 — but opposition from EuroLeague, skeptical economists and an unclear format raise serious doubts over its prospects.
-
-標籤：Sports

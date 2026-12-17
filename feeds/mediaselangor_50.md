@@ -1520,7 +1520,7 @@ Suhaila Shahrul Annuar
 
 林家全倡汤圆申请清真认证 推动中华文化走入多元社会
 
-<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/13baa2dd70612d1093f23bc35c83eb2d.jpg?w=800&ssl=1&quality=75" alt="林家全倡汤圆申请清真认证 推动中华文化走入多元社会"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F13baa2dd70612d1093f23bc35c83eb2d.jpg&q=75" alt="林家全倡汤圆申请清真认证 推动中华文化走入多元社会"></div>
 
 从物资援助到灾后清理 雪州助瓜冷灾民恢复正轨
 

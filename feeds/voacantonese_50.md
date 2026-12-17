@@ -1710,13 +1710,21 @@ RSIS的分析說，貝萊德交易規模太大、太引人注目，對地緣經�
 ---
 ### SpaceX技術問題推遲太空船發射 兩太空人繼續滯留國際太空站
 
-*2025-03-13 15:20｜美國之音*
+*2025-03-13 15:20*
 
 SpaceX技術問題推遲太空船發射 兩太空人繼續滯留國際太空站
 
-This part is for sticky navigation display
+* 美國之音
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20260607012722im_%2Fhttps%3A%2Fgdb.voanews.com%2F4c7e3c90-e57a-4c9b-07db-08dd5c8b1668_tv_w250_r1.jpg&q=75" alt="SpaceX技術問題推遲太空船發射 兩太空人繼續滯留國際太空站"></div>
+2025年3月13日
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4c7e3c90-e57a-4c9b-07db-08dd5c8b1668_tv_w1023_r0.jpg&q=75" alt="Image 8: SpaceX技術問題推遲太空船發射 兩太空人繼續滯留國際太空站"></div><p align="center"><em>Image 8: SpaceX技術問題推遲太空船發射 兩太空人繼續滯留國際太空站</em></p>
+
+* Source switch * 240p * 360p * 480p * 720p * 1080p * Auto, selected
+
+source switch Fullscreen
+
+width px height px
 
 由於技術問題，SpaceX 推遲了週三的太空船升空發射，此行原定是要替換滯留在國際太空站多個月的兩名太空人。
 
@@ -1729,12 +1737,6 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 威爾莫爾和威廉斯於去年 6 月抵達太空站，原計劃對波音公司的新型星際航線太空艙進行為期八天的試飛。
 
 但星際航線出現的多個問題，迫使太空總署決定星際航線在無人駕駛的情況下返回地球。
-
-美國太空總署兩名受困太空人在太空中渡過9個月後終於快要返回地球
-
-在最新一輪登月嘗試中 一家私人公司向月球發射登陸器
-
-標籤：國際、科技、美國、編輯推薦、SpaceX、SpaceX 獵鷹9號火箭、俄羅斯將退出國際太空站、SpaceX技術問題推遲太空船發射、SpaceX技術問題
 
 
 ---

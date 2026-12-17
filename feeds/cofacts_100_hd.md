@@ -1,3 +1,27 @@
+### https://youtube.com/shorts/EyPRWgwErGo
+
+*2026-12-17 14:37｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/EyPRWgwErGo
+
+
+---
+### https://www.facebook.com/share/v/1ESyvrj9bV/
+
+*2026-12-17 14:13｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1ESyvrj9bV/
+
+
+---
+### https://youtu.be/4jhNF5Cnlbg?si=vX4mBR3liWFMeb2e
+
+*2026-12-17 14:09｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/4jhNF5Cnlbg?si=vX4mBR3liWFMeb2e
+
+
+---
 ### https://www.facebook.com/share/r/1EUNCR2mqn/
 
 *2026-12-17 13:58｜Cofacts 真的假的（社群查核資料）*
@@ -2069,19 +2093,3 @@ https://www.facebook.com/share/v/1NEacrPfXg/
 如果你沒有授權這筆交易，表示你的 Apple ID 帳密可能外洩了，請立即聯絡 Apple 支援中心Line。
 
 支援中心Line ID：@529yvghc
-
-
----
-### https://www.facebook.com/share/v/1N7U728eXJ/
-
-*2026-12-16 06:19｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1N7U728eXJ/
-
-
----
-### https://youtube.com/shorts/h6mnI_oZdbE?si=lhKMCf-yEqR4GwAH
-
-*2026-12-16 06:09｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/h6mnI_oZdbE?si=lhKMCf-yEqR4GwAH

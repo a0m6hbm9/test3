@@ -1,71 +1,3 @@
-### 交保落空！前主播馬德涉共諜案　改裁羈押禁見 - 政治
-
-*2026-12-17 21:45｜華視新聞網*
-
-交保落空！前主播馬德涉共諜案 改裁羈押禁見
-
-電視台前主播兼記者「馬德」林宸佑涉共諜案，先前獲橋頭地院先後裁定50萬、70萬元交保，檢方不服連續提出抗告，高雄高分院今(17)日再度撤銷原裁定發回更裁，橋頭地院火速重啟羈押庭，經過近3小時的審訊，最後裁定林宸佑羈押禁見，終結「馬德」林宸佑短短14天的自由。
-
-穿戴口罩棒球外套，電視台前主播兼記者，「馬德」林宸佑，下午1點半現身橋頭地院，電視台前主播「馬德」林宸佑說：「小心小心。」有民眾上前打氣，他點頭致意，對於這次的羈押庭，他沉默不語，記者說：「有信心嗎，今天。」
-
-「馬德」林宸佑因涉共諜案，115年1月遭橋檢聲押禁見獲准，全案在5月偵結起訴，馬德被具體求刑12年，羈押近11個月，橋頭地院12月3日，裁定50萬交保，15日更審提高交保金為70萬，附加定期報到與電子腳鐐科技監控，只是檢方不服，主張國安案件具隱密性，組織性與跨境性，科技監控仍難阻絕潛逃風險，再提抗告。
-
-非本案律師李茂增說：「本案的被告本身是記者身分，人際網絡相當的綿密，所以逃亡的可能性確實是極高的。」高雄高分院12月17日發回重審，撤銷交保裁定，橋頭地院也火速重啟羈押庭，經過近3小時的審訊，認定「馬德」林宸佑，有勾串滅證及逃亡之虞，做出更裁。
-
-橋頭地院刑事發言人毛妍懿說：「裁定林宸佑具保是因為羈押期間即將屆滿，兩害權衡後不得不然之決定，經參酌上級審撤銷意旨，改裁定延長羈押並禁見。」這起涉共諜案，檢方地院交保與羈押大戰三回合，最終還是終結了馬德短短14天的自由日，遭地院裁定收押禁見。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113081.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112092.jpg&q=75"></div>
-
-標籤：羈押、共諜案、林宸佑、馬德
-
-
----
-### 俄企誘騙外國人上戰場　帳號遭美3大AI公司停權 - 國際
-
-*2026-12-17 21:20｜華視新聞網*
-
-俄企誘騙外國人上戰場 帳號遭美3大AI公司停權
-
-美國3間大型人工智慧企業宣布，一間俄羅斯IT公司濫用AI技術，誘騙外國人到烏克蘭打仗，因此把這間公司的帳號停權。
-
-Anthropic和Meta與OpenAI都在15日宣布，這間俄羅斯IT公司謊稱要招募人員參與俄國軍隊的「非戰鬥行動」，並從非洲和其他地區招募外國人，然後把招募到的人員帶到俄羅斯之後，把他們派往烏俄戰爭前線。
-
-這間公司還利用AI與社群媒體帳戶偽裝招募信，並規劃能夠避開其他國家監控的旅行路線。到目前為止，已經有190人成為招募目標，其中至少15人已進入俄羅斯。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-歐洲議會議員：歐洲建立哪些夥伴關係 北京無權置喙
-
-假職缺真參軍 科技巨頭聯手揭露俄企濫用AI設招募陷阱
-
-川普加深與澤倫斯基裂痕 俄烏戰爭搶占G20峰會焦點
-
-華沙安全論壇 林佳龍：「台灣模式」助歐洲戰略自主
-
-MI5首長：伊朗攻擊威脅升級 俄仍為頭號侵略者
-
-中國稀土管制衝擊全球 日官員：日本須守住半導體優勢
-
-烏俄緊急警報系統均遇駭 民眾收核攻擊假訊息
-
-白宮盤點G20成果 稱川普締印越貿易協議促俄烏停火
-
-英軍情六處首長示警AI威脅升高 籲西方與中國建立危機熱線
-
-俄羅斯Yandex資料中心首遭無人機攻擊 營運暫停搶修中
-
-捷克總統聯大談台海烏克蘭安全 籲中國擔責促穩定
-
-加拿大總理卡尼出席APEC峰會 透露將會晤川普
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610133089482.jpg&q=75"></div>
-
-標籤：烏克蘭、停權、俄羅斯、人工智慧、誘騙、帳號、AI
-
-
----
 ### 國會「億元男」！　顏寬恒擁69筆土地　任企業董事長 - 政治
 
 *2026-12-17 19:15｜華視新聞網*
@@ -82,7 +14,7 @@ MI5首長：伊朗攻擊威脅升級 俄仍為頭號侵略者
 
 另外，出身政治世家的國民黨立委張智倫，父親是曾被稱為「國會地王」的前立委張慶忠，張智倫申報的財產同樣相當驚人，名下共有111筆土地、27筆建物，存款超過7400萬元。從土地、存款到企業投資國會裡的億元男財力不容小覷。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612073109356.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612073109356.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113131.jpg&q=1"></div>
 
@@ -112,9 +44,9 @@ MI5首長：伊朗攻擊威脅升級 俄仍為頭號侵略者
 
 一紙索資雙方各有說法，究竟是合理監督還是政治追打，也成為這場攻防焦點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173112956.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173112956.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112866.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112866.jpg"></div>
 
 標籤：資料、任教、北大、民眾黨、沈伯洋、索資
 
@@ -132,7 +64,7 @@ MI5首長：伊朗攻擊威脅升級 俄仍為頭號侵略者
 
 《女俠俱樂部》陳亞蘭率徒弟踢館《天才衝衝衝》
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffe%2F38%2F35%2F3a%2Ffe38353a857ae53b06e23ada6a3062f6.webp&q=1" alt="《女俠俱樂部》陳亞蘭率徒弟踢館《天才衝衝衝》"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/fe/38/35/3a/fe38353a857ae53b06e23ada6a3062f6.webp" alt="《女俠俱樂部》陳亞蘭率徒弟踢館《天才衝衝衝》"></div>
 
 在「急中生字ㄅㄆㄇ（演技默契版）」單元中， 城城隊率先搶攻並抽到「台灣名人」題型， 不料卻接連幾輪節節敗退， 關鍵時刻全隊決定派出金鐘視帝莊凱勛力挽狂瀾！只見莊凱勛抽到「 ㄊ」字開頭，賣力比出塔羅占卜手勢想提示「國師唐綺陽」， 無奈演得太抽象，隊友依舊看得霧煞煞，讓全隊哀聲連連直呼「 太難了」。緊接著輪到乃乃隊上場， 歌仔戲天王陳亞蘭首次挑戰比手畫腳，面對「ㄒ」開頭且「 住在水裡的」提示，她直接神還原吃蝦子的畫面， 與隊友徐凱希心靈相通秒速答對，讓凱希興奮直呼：「 剝蝦我秒懂耶！」一旁的徐乃麟見狀也技癢難耐， 積極跳出來親自教學該如何演繹「蝦子」，逗得陳亞蘭笑回：「好！ 我第二季再來演！」
 
@@ -142,19 +74,19 @@ MI5首長：伊朗攻擊威脅升級 俄仍為頭號侵略者
 
 《女俠俱樂部》陳亞蘭(右)率徒弟莊凱勛(左)踢館《天才衝衝衝》
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2F1e%2F16%2Fcf%2F891e16cfb866326fbf90ca3dc32c4357.webp&q=1" alt="《女俠俱樂部》陳亞蘭(右)率徒弟莊凱勛(左)踢館《天才衝衝衝》"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/89/1e/16/cf/891e16cfb866326fbf90ca3dc32c4357.webp" alt="《女俠俱樂部》陳亞蘭(右)率徒弟莊凱勛(左)踢館《天才衝衝衝》"></div>
 
 最新一集除了《女俠俱樂部》三位重量級嘉賓，更邀請到何妤玟、 徐小可、蔣偉文、余秉諺、馬國弼、周宜霈、夏宇禾、香蕉、 凱蒂等人同場競賽，挑戰反應力與腦力極限。進入「天才藏頭詩」 單元，徐乃麟一開場便老調重彈笑說：「藏頭蝨就要打藥啦！」 此話一出立刻引發全場混亂，巫苡萱激動打斷並提醒觀眾留言反饋： 「我們在這單元提『頭蝨』已經 7749 次了！」 曾國城也忍不住笑問：「你為什麼對頭蝨念念不忘？」 徐乃麟則理直氣壯笑回：「因為你們這一代不知道頭蝨 …… 」 話還沒說完，籃籃和巫苡萱再度激動大喊「又來了」， 連場外工作人員都忍不住無情發聲吐槽：「沒關係讓他講吧！ 我們再剪掉！」逗趣互動再度笑翻全場。最逗趣、 最歡樂的益智綜藝就在《天才衝衝衝》，請鎖定本週六晚間 10 點華 視主頻。
 
 徐乃麟(右3)一開場便老調重彈「頭蝨」引發全場爆笑
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0b%2F27%2F7b%2Ff5%2F0b277bf535e8790f3925bfe1e09e197e.webp&q=75" alt="徐乃麟(右3)一開場便老調重彈「頭蝨」引發全場爆笑"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/0b/27/7b/f5/0b277bf535e8790f3925bfe1e09e197e.webp" alt="徐乃麟(右3)一開場便老調重彈「頭蝨」引發全場爆笑"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff5%2Ff6%2F00%2Fa1%2Ff5f600a14c14519dd8b872e2505e1fb4.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f5/f6/00/a1/f5f600a14c14519dd8b872e2505e1fb4.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F14%2F9f%2F94%2F92%2F149f94920c8c25a0ab2423e96b3d7638.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/14/9f/94/92/149f94920c8c25a0ab2423e96b3d7638.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109546.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109546.jpg"></div>
 
 標籤：天才衝衝衝、女俠俱樂部
 
@@ -188,15 +120,15 @@ MI5首長：伊朗攻擊威脅升級 俄仍為頭號侵略者
 
 東北季風續影響 今迎風面濕涼.沿海強陣風
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113130.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113130.jpg"></div>
 
 國會「億元男」！ 顏寬恒擁69筆土地 任企業董事長
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113131.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113131.jpg"></div>
 
 民眾黨發函北大要任教資料 沈伯洋：如白色恐怖
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb8%2Fa2%2Fb6%2F52%2Fb8a2b652e324e704ec67f56473a162db.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b8/a2/b6/52/b8a2b652e324e704ec67f56473a162db.webp"></div>
 
 《女俠俱樂部》陳亞蘭率徒弟踢館《天才》！ 現場走圓場、清唱歌仔戲驚豔眾人
 
@@ -222,7 +154,7 @@ MI5首長：伊朗攻擊威脅升級 俄仍為頭號侵略者
 
 精品業者強調引發警報的並非是縫入的「防偽晶片」，也不是印有條碼的「貨號卡」，一旦發覺異常別硬拆，記得帶上購買證明與皮夾，回專櫃門市求助，不用太過緊張自己嚇自己。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610043086022.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610043086022.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113096.jpg&q=1"></div>
 
@@ -246,7 +178,7 @@ MI5首長：伊朗攻擊威脅升級 俄仍為頭號侵略者
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113094.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113095.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113095.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113092.jpg&q=75"></div>
 
@@ -272,7 +204,7 @@ MI5首長：伊朗攻擊威脅升級 俄仍為頭號侵略者
 
 校方在事發後已經加強玻璃防護，也持續宣導校園安全注意事項，只是校園應該是孩子最安心的學習空間，現在卻因為受了傷，要面臨漫長的復健之路，如何避免類似事件再度發生，也成為校方必須正視的課題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193103239.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611193103239.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611183102622.jpg"></div>
 
@@ -298,7 +230,7 @@ MI5首長：伊朗攻擊威脅升級 俄仍為頭號侵略者
 
 火警發生在中午時間，鐵皮加蓋的住戶自行逃生，樓下幼兒園，7名老師50名小朋友平安撤離，接下來要休園一天整理，至於起火原因，初步判斷是電線走火，新北市永和區區長周慶珍說：「因為有很多的老舊的電線，常常自己自燃，那真正的原因，還是要等我們消防局的火災鑑定人員來鑑定。」幼兒園門前都是頂樓掉下來鐵條和碎屑，萬一砸傷人後果不堪設想，所幸當下緊急撤離師生均安。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113093.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113093.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113092.jpg&q=75"></div>
 
@@ -322,11 +254,11 @@ MI5首長：伊朗攻擊威脅升級 俄仍為頭號侵略者
 
 台中市衛生局科長游寶珠說：「立即啟動各項防疫應變措施，透過市府跨局處合作，全力防堵疫情擴散。」感染的男子還在住院治療，至於感染源是在男子住家還是在咬人狗坑步道，正在調查釐清中，目前衛生局已經將咬人狗坑步道列為疫情風險區，非必要民眾不要前往，同時全面啟動防疫措施，避免疫情擴散。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113092.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113092.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113083.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113084.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113084.jpg"></div>
 
 標籤：衛生局、病毒、發燒、疫情、茲卡病毒
 
@@ -350,11 +282,11 @@ MI5首長：伊朗攻擊威脅升級 俄仍為頭號侵略者
 
 陳其邁即將卸下市長重擔，透露想先去爬山，他和何欣純大選前並肩作戰，選後也不忘相挺，展現彼此的好交情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612033108171.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612033108171.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112893.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112893.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110085.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110085.jpg"></div>
 
 標籤：高雄市長、陳其邁、台中市長、何欣純、中山醫學大學、林欽榮、副市長
 
@@ -380,9 +312,9 @@ MI5首長：伊朗攻擊威脅升級 俄仍為頭號侵略者
 
 專家表示，千層蕉其實可以食用，但果肉比較少，吃起來口感也比較澀，因此大多還是以觀賞用途為主，但這回難得在屏東萬丹成功種出千層蕉，也讓這棵特殊的香蕉樹，成為屏東萬丹的稀奇景觀。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112727.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113190.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112726.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113189.jpg&q=1"></div>
 
 標籤：屏東、景觀、香蕉樹、萬丹、奇景
 
@@ -438,9 +370,9 @@ MI5首長：伊朗攻擊威脅升級 俄仍為頭號侵略者
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611243104669.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113189.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173113189.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113182.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173113182.jpg"></div>
 
 標籤：寵物、價格、市場、陸龜、身價
 
@@ -496,57 +428,27 @@ MI5首長：伊朗攻擊威脅升級 俄仍為頭號侵略者
 
 
 ---
-### 中搶先美定調川習四會　難掩矛盾2027更動盪 - 國際
+### 交保落空！前主播馬德涉共諜案　改裁羈押禁見 - 政治
 
-*2026-12-17 21:15｜華視新聞網*
+*2026-12-17 21:45｜華視新聞網*
 
-中搶先美定調川習四會 難掩矛盾2027更動盪
+交保落空！前主播馬德涉共諜案 改裁羈押禁見
 
-川習四會剛落幕，但引發不少討論，也就是中國再度單方公布川普對台灣問題的看法，我國外交部表示，中國又在刻意扭曲事實，搞認知作戰，強調美台保持密切聯繫，看在專家們眼裡，有的說中國每次都搶先發布會談的摘要，為了更早塑造敘事，如果美國沒進一步說明，勢必引發疑問和誤會，回顧過去三次川習會，美國向來低調處理，這次的聲明也還沒發布，相較中國老愛操作這些敏感議題。
+電視台前主播兼記者「馬德」林宸佑涉共諜案，先前獲橋頭地院先後裁定50萬、70萬元交保，檢方不服連續提出抗告，高雄高分院今(17)日再度撤銷原裁定發回更裁，橋頭地院火速重啟羈押庭，經過近3小時的審訊，最後裁定林宸佑羈押禁見，終結「馬德」林宸佑短短14天的自由。
 
-美國總統川普往中國領導人習近平，手臂這麼一拍，兩人隨即起身又是握手，沒看過美中領袖互動這麼麻吉，晚宴也是如此，美中領袖眼中彷彿只有彼此，而兩人第四度會晤，歷時近3小時落幕，2026年相處的時間，更超越歷史上任何一對美中領袖。
+穿戴口罩棒球外套，電視台前主播兼記者，「馬德」林宸佑，下午1點半現身橋頭地院，電視台前主播「馬德」林宸佑說：「小心小心。」有民眾上前打氣，他點頭致意，對於這次的羈押庭，他沉默不語，記者說：「有信心嗎，今天。」
 
-中國央視新聞片段說：「兩國元首就中美關係，及共同關心的問題深入交換意見，達成重要共識，習近平感謝川普熱情友好接待。」奈何這仍無法真正體現在兩國關係上，尤其在核心的台灣問題，中國官媒新華社報導，川普闡述了對台立場，我外交部表示，內容不過是北京慣用的認知操作，又刻意扭曲事實誤導國際社會，有關美國對台政策的認知，強調台美始終保持緊密聯繫，美國戰略與國際研究中心，專家賀博然指出，中國在川習會中多次搶先發布會談摘要，比美方更早塑造敘事，表述令人震驚，若美國沒進一步說明將引來質疑。
+「馬德」林宸佑因涉共諜案，115年1月遭橋檢聲押禁見獲准，全案在5月偵結起訴，馬德被具體求刑12年，羈押近11個月，橋頭地院12月3日，裁定50萬交保，15日更審提高交保金為70萬，附加定期報到與電子腳鐐科技監控，只是檢方不服，主張國安案件具隱密性，組織性與跨境性，科技監控仍難阻絕潛逃風險，再提抗告。
 
-The Times of India新聞片段說：「台灣仍是華盛頓與北京之間，最危險的潛在衝突引爆點。」華爾街日報引述知情人士報導，美國對台政策沒改變，川普只是重申現狀，政大國關中心研究員嚴震生也認為，若川普真如新華社所說，也不過是配合習近平政策的發言，所以中國急忙在川習四會後的發稿，不過是單方面的對台敘事。
+非本案律師李茂增說：「本案的被告本身是記者身分，人際網絡相當的綿密，所以逃亡的可能性確實是極高的。」高雄高分院12月17日發回重審，撤銷交保裁定，橋頭地院也火速重啟羈押庭，經過近3小時的審訊，認定「馬德」林宸佑，有勾串滅證及逃亡之虞，做出更裁。
 
-中國央視新聞片段說：「雙方要堅持建設性戰略穩定關係，定位不動搖，尊重彼此核心利益。」然而過去3次川習會，美方態度向來很一致，瞧瞧5月川習會，新華社說習近平警告台灣問題處理不好會有衝突，白宮會談摘要沒提台灣，9月川習會新華社又說，習近平要求美方堅持反台獨，白宮發布內容則聚焦經貿成果沒提台灣，到了川習三會，新華社又報導川普不支持台獨，白宮也沒證實川習四會了，相較美方低調謹慎處理 ，新華社似乎就愛大肆操作敏感議題。
+橋頭地院刑事發言人毛妍懿說：「裁定林宸佑具保是因為羈押期間即將屆滿，兩害權衡後不得不然之決定，經參酌上級審撤銷意旨，改裁定延長羈押並禁見。」這起涉共諜案，檢方地院交保與羈押大戰三回合，最終還是終結了馬德短短14天的自由日，遭地院裁定收押禁見。
 
-香港有線新聞片段說：「(王毅)形容邁阿密會晤，具有承前啟後的重要意義，實現今年中美元首外交成功收官，為明年兩國關係發展，打下良好基礎。」但中國總有不同解讀，外交部長王毅，就以美中關係取得重大進展總結川習四會，不過分析說，川普和習近平關係再好，歡迎排場再大，都無法掩蓋美中的深層分岐，看美方怎麼做，比聽中國怎麼說更貼近現實。
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113081.jpg"></div>
 
-美國眾議院16日已通過強化台灣防衛的豪豬法案，接著將送交總統川普簽署，內容將簡化對台軍售程序，放寬第三方對台移轉美製武器限制，同一時間，眾議院的美中戰略競爭特別委員會，也有聽證會，有議員特別提醒，委員會當初成立的跨黨派共識，正是信任中共的時代已結束，認為川普老讚賞習近平的說法很危險。
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112092.jpg"></div>
 
-民主黨眾議員克利什納穆希VS.前白宮國安顧問蘇利文說：「讓我困擾的是現任總統，一再稱習近平是偉大的領袖與朋友，不是嗎，對他在G20峰會說了好幾次，(本週G20峰會)我們看到這一幕，川普稱習近平了不起的人，接著又說我喜歡他，且我覺得他也喜歡我，我認為這種說法很危險，我不認為我們不該用這樣的方式，談論習近平。」
-
-分析認為，接下來美國國會跨黨派議員將力促對中國採取更強硬立場，美中對中國的政策，將從白宮主導轉向受國會牽制，和中國處於全面性競爭，美國的防守和進攻都不容易。
-
-標籤：習近平、G20、川普、G20峰會、川習會、打開世界之門
-
-
----
-### 公開與習會談內容　川普稱「可能實施AI安全護欄」 - 國際
-
-*2026-12-17 21:10｜華視新聞網*
-
-公開與習會談內容 川普稱「可能實施AI安全護欄」
-
-G20峰會已經結束，討論熱度依舊高漲，尤其在峰會第二天，會場攝影捕捉到多國領袖代表在美國總統川普現身前，積極與中國領導人習近平交談，而在峰會後，川普又與習近平進行今年第四度會談，他也在會後接受路透專訪公開內容，表示與習近平提到AI安全護欄，甚至暗示可能將低階晶片銷售到中國。
-
-談了快三小時美國總統川普，與中國領導人習近平今年第四度的會談究竟討論了什麼，川普在會後與路透社的專訪中全公開，不意外AI技術安全護欄，以及晶片出口等議題，是重中之重。
-
-路透標題開門見山就提到，如果中國同意，美國也對AI實施安全護欄持開放態度，川普甚至說有可能和習近平一起實施這些措施，重申他在川習會前，就已經闡明的立場，美國總統川普說：「我等等要和習近平主席，一起吃晚飯，我等等要談的，可能是最重要的議題，一個詞，『護欄』，因為你懂的，我現在就想知道，如果他們(中國)要實施護欄，我們也會實施護欄。」
-
-不過面對華府內部對擴大實施晶片出口管制，日漸高漲的呼聲，路透內文寫道，川普仍暗示願意向中國出售，技術相對落後的美國晶片，並引述川普的話表示川普說，「樂意向中國出售非尖端晶片」。
-
-就在路透16日，刊出川習四會最新報導同一天，川普又在社群上發布同意讓亞馬遜和微軟加入九月時白宮與其他科技巨頭，一起簽署的「白宮超級智慧協議」，帶領美國發展AI產業，央視引述習近平演講內容說：「中國發起成立，世界人工智能合作組織，還將建設新興技術，治理聯合研究中心，歡迎20國集團成員積極參與。」
-
-不願讓美國專美於前，習近平也在G20峰會上提到，中國今年領頭發起世界AI合作組織，還邀請G20成員積極參與，而在峰會第二天，東道主川普還未現身前，多國領導人及代表，包括最近與中國交惡的日本首相高市早苗，也都在和習近平交談，形成耐人尋味的畫面，凸顯國際社會對中國影響力的關注。
-
-今年G20峰會後發布的多羅宣言，不只提到AI創新對經濟，產業的驅動力，也進而呼籲避免不必要出口限制，才能促進全球供應鏈正常運作，同時還要確保能源安全重要性，加強打擊犯罪和維護勞工權益，及應對非洲伊波拉疫情，然而晚宴上樂聲和諧，檯面下各國盤算仍是暗潮洶湧。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112456.jpg&q=1"></div>
-
-標籤：護欄、晶片、AI、習近平、G20、川普、G20峰會
+標籤：羈押、共諜案、林宸佑、馬德
 
 
 ---
@@ -596,11 +498,11 @@ G20峰會已經結束，討論熱度依舊高漲，尤其在峰會第二天，�
 
 未來，國票證券將持續結合企業與各分公司的在地資源，深化對不同族群的關懷與支持，讓「全台愛心列車」不只傳遞年末的溫暖，更逐步累積企業與地區之間互助的關係，實踐國票證券與在地共好的永續價值！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F5c%2F44%2F2d%2F835c442dff1b05adac63c59933d4b9d6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/83/5c/44/2d/835c442dff1b05adac63c59933d4b9d6.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113036.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173113036.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ab/dc/5e/be/abdc5ebed0a2882cf2c6714e5dcdb831.webp"></div>
 
 標籤：公益、國票證券
 
@@ -628,9 +530,9 @@ G20峰會已經結束，討論熱度依舊高漲，尤其在峰會第二天，�
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113172.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113159.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173113159.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113144.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113144.jpg"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -658,9 +560,9 @@ G20峰會已經結束，討論熱度依舊高漲，尤其在峰會第二天，�
 
 從萬人空巷的曼哈頓街道，就能看出Jalen Brunson，人氣有多高。他率領尼克隊，奪下1973年以來的首座冠軍，拿到18票、擠下9票的梅西，成為第6位拿到這個獎項的NBA球員。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611293106555.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611293106555.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112909.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112909.jpg"></div>
 
 標籤：美國、職業、足球、大聯盟、梅西
 
@@ -670,23 +572,23 @@ G20峰會已經結束，討論熱度依舊高漲，尤其在峰會第二天，�
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -766,11 +668,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 泰國將收450泰銖入境費 地方觀光業者憂衝擊馬來西亞客源
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/be/6a/22/c6/be6a22c6595e8a99e68790c061a55ca6.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098709.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098709.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098708.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098708.jpg"></div>
 
 標籤：配音、教育、文化、華視新聞雜誌、台語、影片、水電、訊息
 
@@ -790,11 +692,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112747.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612163112747.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112746.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612163112746.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -816,7 +718,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113094.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113142.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113142.jpg"></div>
 
 標籤：雲林、斗六、果園、台鐵、鐵道、失火
 
@@ -858,15 +760,15 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 藍委提議每人普發1萬元「石油津貼」 主計長：先以凍漲為主
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -888,10 +790,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc6%2F0c%2Fe6%2F8b%2Fc60ce68b3e16838d00a630316e0c4052.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/c6/0c/e6/8b/c60ce68b3e16838d00a630316e0c4052.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112916.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112916.jpg"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-17T14:00:00+00:00</updated>
+  <updated>2026-12-17T14:54:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,39 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf</id>
+    <title>ECB raises interest rates again amid Iran war energy inflation</title>
+    <updated>2026-12-17T14:54:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the "energy shock that started in March" amid the outbreak of conflict between Iran and the US.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the "energy shock that started in March" amid the outbreak of conflict between Iran and the US.</summary>
+    <category term="News"/>
+    <published>2026-12-17T14:54:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/pakistan-s-remote-workers-and-the-rights-they-never-had/a-80253549?maca=en-rss-en-all-1573-rdf</id>
+    <title>Pakistan's remote workers and the rights they never had</title>
+    <updated>2026-12-17T14:28:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Western companies rely on IT staff in Pakistan to keep labor costs low, but also because many of these workers can be fired in a heartbeat with no legal recourse.
+</p>]]></content>
+    <link href="https://www.dw.com/en/pakistan-s-remote-workers-and-the-rights-they-never-had/a-80253549?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Western companies rely on IT staff in Pakistan to keep labor costs low, but also because many of these workers can be fired in a heartbeat with no legal recourse.</summary>
+    <category term="World"/>
+    <published>2026-12-17T14:28:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-all-1573-rdf</id>
+    <title>India's energy security faces major test amid Middle East conflict</title>
+    <updated>2026-12-17T14:27:00+00:00</updated>
+    <content type="html"><![CDATA[<p>India's dependence on imported energy has become a major foreign policy and economic challenge as the conflict in the Middle East disrupts oil and gas supplies.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-all-1573-rdf"/>
+    <summary>India's dependence on imported energy has become a major foreign policy and economic challenge as the conflict in the Middle East disrupts oil and gas supplies.</summary>
+    <category term="World"/>
+    <published>2026-12-17T14:27:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russia-s-side/live-80254829?maca=en-rss-en-all-1573-rdf</id>
     <title>Ukraine: Zelenskyy in Brussels as Trump takes 'Russia's side'</title>
@@ -207,17 +240,6 @@
     <summary>So far, many employed Ukrainians have been able to obtain military deferments, but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.</summary>
     <category term="World"/>
     <published>2026-12-16T20:36:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf</id>
-    <title>US Supreme Court to hear Trump appeal in E. Jean Carroll case</title>
-    <updated>2026-12-16T19:34:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The US president was ordered to pay $83 million in damages for defaming the writer by denying her claim that he had sexually assaulted her.
-</p>]]></content>
-    <link href="https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The US president was ordered to pay $83 million in damages for defaming the writer by denying her claim that he had sexually assaulted her.</summary>
-    <category term="News"/>
-    <published>2026-12-16T19:34:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/shamonda-a-cattle-virus-has-infected-humans-for-the-first-time/a-80237807?maca=en-rss-en-all-1573-rdf</id>
@@ -537,27 +559,5 @@
     <summary>Former Catalan leader Carles Puigdemont has returned to Spain after nearly a decade in exile. Hours after landing, he is already seeking to revive Catalonia's independence movement.</summary>
     <category term="News"/>
     <published>2026-12-12T09:13:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-all-1573-rdf</id>
-    <title>Nationalist gains in Germany and Spain embolden France's Le Pen and RN</title>
-    <updated>2026-12-12T08:17:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Marine Le Pen, head of the right-populist National Rally party, is topping the polls ahead of France's 2027 presidential election. What has happened to the "cordon" that prevented collaboration with the far right?
-</p>]]></content>
-    <link href="https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Marine Le Pen, head of the right-populist National Rally party, is topping the polls ahead of France's 2027 presidential election. What has happened to the "cordon" that prevented collaboration with the far right?</summary>
-    <category term="World"/>
-    <published>2026-12-12T08:17:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf</id>
-    <title>FIFA Women's World Cup draw: USA face Sweden rematch</title>
-    <updated>2026-12-11T18:36:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The United States have a chance for revenge against Sweden while holders Spain will play debutants Malawi. Hosts Brazil face an intriguing tie against North Korea and Germany face a challenge against Norway.
-</p>]]></content>
-    <link href="https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The United States have a chance for revenge against Sweden while holders Spain will play debutants Malawi. Hosts Brazil face an intriguing tie against North Korea and Germany face a challenge against Norway.</summary>
-    <category term="Sports"/>
-    <published>2026-12-11T18:36:00+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,121 @@
+### 俄公司用AI诱骗外国男子赴乌参战 承诺高薪后勤实则送上前线
+
+*2026-12-17 22:54｜8world*
+
+报道指一家俄罗斯软件公司试图利用人工智能招聘外国男士到乌克兰加入战事，承诺给予他们优渥的待遇但工作不涉及前线战事。不过招聘公司真正的目的是把这些人送往前线作战，而又不打算支付签约奖金。
+
+据报道，招聘运动共锁定多达20个国家的男士。而公司大费周章借助人工智能创建假的新闻网站、社媒账号和收据等，所幸记录显示至今只有一人被骗，完成了招聘程序。
+
+人工智能公司OpenAI称这是公司至今见到在技术层面上，最复杂的骗局。
+
+
+---
+### 涉签证申请中作虚假申报 四名本地男子被控上庭
+
+*2026-12-17 18:43｜8world*
+
+摘要：四名年龄介于33岁至43岁的新加坡男子，因涉嫌在为外国人申请签证时作出虚假申报被控上法庭，共面对43项控状。
+
+四名男子分别是3岁男子Bernard Quek Chin Heng、35岁男子Daniel Saravanan、36岁男子Muhammad Zulqiffli Bin Mohamed Hassan和43岁男子Muhammad Jamadil Bin Samsi。
+
+他们涉嫌在签证申请中，谎称自己是申请者的朋友及本地联系人。其中一人还涉嫌教唆他人作出虚假申报，另一人则涉嫌使用他人的个人电子政府密码账户提交虚假资料。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/state-court-file_3.jpg?w=800&ssl=1&quality=75" alt="四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）"></div>
+
+四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）
+
+四名年龄介于33岁至43岁的新加坡籍男子，因被指在为外国人申请签证时作出虚假申报，被控上了法庭。
+
+移民与关卡局今天（17日）发布文告表示，四名被告分别是33岁男子Bernard Quek Chin Heng、35岁男子Daniel Saravanan、36岁男子Muhammad Zulqiffli Bin Mohamed Hassan，以及43岁男子Muhammad Jamadil Bin Samsi。
+
+Bernard Quek Chin Heng被指在2023年6月至2024年1月期间，为外国人申请签证时作出虚假申报，共面对20项控状。
+
+其中，在15份签证申请中，被告被指谎称自己是申请者的朋友及本地联系人。
+
+他也被指教唆另一名被告Zulqiffli在其他五份签证申请中作出相同的虚假申报，并向对方提供外国人的个人资料，指示对方如何提交申请。
+
+Zulqiffli则面对五项控状。他被指在Quek Chin Heng的指示下，于2023年8月至9月期间，在五份签证申请中谎称自己是申请者的朋友及本地联系人。
+
+Muhammad Jamadil Bin Samsi则面对四项控状。他被指在2024年1月提交的四份签证申请中，谎称自己是申请者的朋友及本地联系人。
+
+Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请签证时作出虚假申报，共面对14项控状。
+
+其中，在九份签证申请中，他被指谎称自己是申请者的朋友及本地联系人。
+
+至于其余五份在2024年1月提交的签证申请，被告涉嫌登录另一名新加坡籍女子的个人电子政府密码（Singpass）账号，并虚假申报该女子是申请者的朋友及本地联系人。
+
+当局强调，将严厉对付任何在申请出入境准证时提供虚假资料或隐瞒重要事实的人士。
+
+在申请出入境准证时作出虚假申报者，一旦罪成可被判罚款最高4000元、监禁最长一年，或两者兼施。有关准证也可能被取消或撤销。
+
+標籤：移民与关卡局、签证、虚假申报、false declaration、visa
+
+
+---
+### 韩国央行职员示威 反对政府可能将央行总部迁出首尔
+
+*2026-12-17 22:33｜8world*
+
+韩国数百名央行职员举行抗议活动，反对政府可能将央行总部迁出首尔。抗议职员今天在总部击鼓、高喊口号，现场也摆满白色花圈。总统李在明领导的政府，计划在2031年之前，将44个政府机构迁往行政城市世宗，以缓解首尔的拥挤情况，推动地方发展。不过央行行长警告，搬迁将损害央行的独立性和国际信誉。工会则表示若政府单方面决定搬迁，他们将发动罢工。
+
+摘要：韩国数百名央行职员抗议政府可能将央行总部迁出首尔。
+
+李在明政府计划2031年前把44个政府机构迁往世宗，以缓解首尔拥挤并推动地方发展。
+
+央行行长警告搬迁将损害央行独立性和国际信誉；工会称若政府单方面决定将罢工。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+韩国数百名央行职员举行抗议活动，反对政府可能将央行总部迁出首尔。
+
+抗议职员今天在总部击鼓、高喊口号，现场也摆满白色花圈。
+
+总统李在明领导的政府，计划在2031年之前，将44个政府机构迁往行政城市世宗，以缓解首尔的拥挤情况，推动地方发展。
+
+不过央行行长警告，搬迁将损害央行的独立性和国际信誉。
+
+工会则表示若政府单方面决定搬迁，他们将发动罢工。
+
+標籤：抗议活动、韩国央行、首尔、世宗市
+
+
+---
+### 美国参议院通过法案 禁中国汽车进入市场至少至2042年
+
+*2026-12-17 19:05｜8world*
+
+摘要：美国参议院一致通过法案，拟全面禁止中国汽车进入美国市场，禁令至少持续到2042年。
+
+法案涵盖主要由中国设计、制造或供应且配备通信软件的车辆，并允许商务部以国家安全为由无限期延长禁令。
+
+众议院将表决后交由特朗普签署；中国坚决反对，称将维护中国企业合法权益。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+美国参议院一致通过一项法案，全面禁止中国汽车进入美国市场，禁令至少持续到2042年。中国表示将密切关注事态发展，并敦促美国为双边经贸关系营造良好环境。
+
+这项法案将禁止那些主要在中国设计、开发、制造或由中国供应且配备通信软件的车辆进入美国市场。法案也允许美国商务部以国家安全为由，无限期延长禁令。同时进一步限制中国企业持有美国汽车公司的股份，法案也要求最迟在2032年，针对这项禁令范围扩大到重型卡车和巴士。
+
+美国众议院将在当地时间星期四早上对法案进行最终表决，之后提交给特朗普总统签署后才能生效。
+
+中国外交部表示坚决反对这项法案，并将采取措施维护中国企业的合法权益。
+
+中国外交部发言人郭嘉昆说：“中方敦促美方尊重市场经济规律，停止泛化国家安全概念，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。”
+
+有议员表示法案将保护美国消费者，以及美国汽车行业免受中国汽车竞争。不过专家表示由于中国汽车品牌在美国市场的直接业务规模不大，而在美国销售的中国制造车型也十分有限，新措施短期内不太可能产生重大影响。
+
+標籤：美国参议院、中国汽车、US Senate、美国市场
+
+
+---
 ### 鸿海旗下鸿佰科技近百片英伟达晶片失窃 疑至少10人涉案
 
 *2026-12-17 20:54｜8world*
@@ -194,48 +312,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 
 ---
-### 沙巴垃圾填埋场火患受控 亚庇烟霾显著消散
-
-*2026-12-17 19:19｜8world*
-
-摘要：沙巴卡尤马当填埋场16日发生火患，浓烟一度笼罩亚庇、斗亚兰和兵南邦。
-
-火势已受控，8.09公顷受影响；暂无伤亡，烟霾显著消散。
-
-消防员仍在扑灭剩余火点，并动用水罐车和挖掘机协助灭火。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb.png%3Fitok%3DIKdMFaGu&q=75" alt="马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）"></div>
-
-马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）
-
-马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩亚庇（ Kota Kinabalu ）、斗亚兰（ Tuaran ）以及兵南邦（ Penampang ）。据悉，火势已经受控，迄今无伤亡报告，烟霾也已显著消散。
-
-综合马国媒体《婆罗洲邮报》和《星报》报道，沙巴消防及拯救局今天（ 17 日）表示，当局于昨天（ 16 日）下午 4 点 06 分接获通报，指卡尤马当填埋场（ Kayu Madang landfill ）发生火患。
-
-当局指出，火灾影响 16.59 公顷填埋场中的 8.09 公顷。火势已经受控，但仍需扑灭剩余火点。
-
-当地消防及拯救局昨天（ 16 日）赶赴现场后发现，火势已蔓延至填埋场大片区域。
-
-据报道，在水源耗尽后，消防员难以控制火势，并向水务部门寻求协助，由水罐车提供额外水源。
-
-当局也动用外部承包商提供的挖掘机覆盖燃烧废物，以帮助扑灭剩余火点并防止火势蔓延。
-
-其中一台挖掘机在清理燃烧垃圾时，因地面不平而翻覆，所幸并未造成人员伤亡。
-
-第二天的行动涉及 18 名消防员和两名高级官员，以及两辆消防车和三辆水罐车。
-
-消防队分别来自斗亚兰、亚庇和兵南邦消防局等，并获得亚庇市政厅（ DBKK ）和民防部队人员协助。
-
-报道也指，这是该市的垃圾填埋场自 2024 年以来第三次重大火灾。
-
-標籤：马来西亚、Malaysia、沙巴、Sabah、垃圾填埋场、Landfill、火患、fire
-
-
----
 ### 旅游局：国际竞争日益激烈 要维持旅游业增长更具挑战
 
 *2026-12-17 17:58｜8world*
@@ -302,68 +378,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 
 ---
-### 吉布提外海油轮起火 19人获救7名船员失踪
-
-*2026-12-17 18:40｜8world*
-
-摘要：一艘油轮16日在吉布提外海起火后沉没，船上26人中19人获救、7人失踪。
-
-英国海事贸易行动办公室称油轮遭不明抛射物击中；专家怀疑胡塞武装涉案，但吉布提政府说起火原因未定。
-
-涉事油轮悬挂多米尼克国旗，事发前已在吉布提港卸下石油货物，正驶往阿联酋富查伊拉。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_184043.png%3Fitok%3DKjBqfRe4&q=75" alt="示意图。（图：法新社）"></div><p align="center"><em>示意图。（图：法新社）</em></p>
-
-东非国家吉布提（Djibouti）当局表示，一艘油轮昨天（16日）在吉布提外海起火，船上26人当中，有19人获救，另外七名船员下落不明。
-
-英国海事贸易行动办公室（UKMTO）表示，油轮遭不明抛射物击中，严重受损并沉没。有海事安全专家怀疑，袭击可能是也门胡塞武装所为，但吉布提政府强调，起火原因仍未确定。
-
-《法新社》报道，涉事船只悬挂多米尼克国旗、运输油品和化学品。
-
-吉布提总统府发表声明表示，这艘油轮昨天上午已在吉布提港卸下全部石油货物，随后继续驶往阿拉伯联合酋长国的富查伊拉（Fujairah）。事故发生在距离吉布提海岸约30海里的海域。
-
-一艘途经的帆船救起19名船员，当局正继续搜寻其余七人。
-
-吉布提位于非洲之角，地处非洲与阿拉伯半岛交汇处，并同具有重要战略意义的曼德海峡（Bab el-Mandeb Strait）毗邻。
-
-標籤：吉布提、油轮、起火、获救、djibouti
-
-
----
-### 特朗普否决公开爱泼斯坦档案法案 引发两党议员强烈不满
-
-*2026-12-17 18:29｜8world*
-
-摘要：特朗普在期限届满前否决要求进一步公开爱泼斯坦档案的法案，称其“违反宪法”。
-
-特朗普称法案不会提高透明度，反会伤害受害者和无辜证人；两党议员强烈不满。
-
-众议院17日上午9点将表决是否推翻否决；法案此前在众议院419票对4票通过，参议院一致通过。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_183447.png%3Fitok%3DPq15KCml&q=75" alt="美国总统特朗普。（图：美联社）"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
-
-美国总统特朗普在要求进一步公开已故富豪爱泼斯坦（Jeffrey Epstein）相关档案的法案即将自动成为法律前数分钟，行使总统否决权，引发共和党和民主党议员强烈不满。
-
-《法新社》报道，特朗普在午夜期限届满前，否决了《爱泼斯坦档案透明法案II》，并形容有关法案“违反宪法”。
-
-特朗普通过白宫发表声明表示，这项立法不会进一步提高公众透明度，反而会伤害爱泼斯坦案的受害者和无辜证人。
-
-美国国会众议院已安排在美国东部时间今天（17日）上午9点，也就是新加坡时间今晚10点举行表决，寻求推翻特朗普的否决决定。
-
-有关法案早前在众议院以419票对4票获得通过，并在参议院获得一致通过。
-
-標籤：特朗普、爱泼斯坦、Donald Trump、Jeffrey Epstein、否决权
-
-
----
 ### 第三方服务供应商发生网安事故 罗敏申部分顾客个人资料或外泄
 
 *2026-12-17 17:48｜8world*
@@ -391,8 +405,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 *2026-12-17 17:42｜王钲扬*
 
 今年首三个季度，樟宜机场共查获6619起走私漏税香烟案，比去年同期增加29%。移民与关卡局和新加坡关税局加强执法合作，在今年2月到6月间侦破一系列有组织的漏税香烟走私案，12名外籍人士被捕后分别被判坐牢三到五个月，涉及逃缴的关税和消费税总额超过17万元。移民与关卡局和新加坡关税局今天（17日）发表联合文告说，今年2月，移民与关卡局人员在樟宜机场发现三名外籍旅客行为可疑，于是对他们展开进一步检查，结果在他们携带的物品中发现大量漏税香烟。三人随后被移交关税局调查。关税局将调查所得的情报同移民与关卡局的综合目标中心（Integrated Targeting Centre，简称ITC）共享，双方在今年3月锁定另一名涉嫌走私漏税香烟的入境旅客。这名旅客声称没有托运行李，但调查发现，一名同伙已领取两人的托运行李，并离开樟宜机场。两个机构通过持续调查和共享情报，在4月锁定更多涉嫌参与走私活动的旅客，并掌握相关作案手法。当局随后改进风险评估机制，在5月到6月间逮捕更多人，包括3月案件中的同伙。被捕的12人因触犯《关税法令》被控上法庭及判刑，服刑后都已被驱逐出境，并被禁止再次入境我国。涉案漏税香烟也被起获，涉及逃缴的关税和消费税总额达17万3829元。利用情报锁定高风险对象当局表示，这些执法成果彰显了移民与关卡局采取多层次边境安全措施的成效。综合目标中心利用预先取得的资料和数据分析，在旅客、车辆和货物抵境前进行风险评估，识别风险较高的对象，并在关卡展开更严格的检查。这让移民与关卡局能更有效地调配资源，侦测潜在的边境安全威胁。多个执法机构进驻中心 加强执法合作为进一步加强我国的边境安全，移民与关卡局安排多个执法机构进驻综合目标中心。这些机构在同一地点办公，有助于更及时地共享情报和协调执法行动，更有效地在关卡识别和拦截可能构成安全威胁的人员和货物。关税局今年也进驻中心，进一步加强两个机构打击漏税商品走私活动，以及侦查企图逃缴关税和消费税行为的能力。除了利用情报锁定高风险对象，移民与关卡局也依靠前线人员的警觉性和行李扫描，侦查未在抵境前风险评估中发现的走私活动。根据《关税法令》，买卖、运送、储存或持有漏税香烟等行为均属严重罪行。一旦罪成，违例者可被判罚款最高相当于逃缴关税和消费税总额的40倍，或坐牢最长六年，或两者兼施。移民与关卡局和关税局表示，将继续紧密合作，打击走私漏税香烟和其他违禁品的活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fchangi.jpeg%3Fitok%3DMpEMOsMV&q=75" alt="樟宜机场。（图：王钲扬）"></div><p align="center"><em>樟宜机场。（图：王钲扬）</em></p>
 
 今年首三个季度，樟宜机场共查获6619起走私漏税香烟案，比去年同期增加29%。
 
@@ -447,8 +459,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fphoto_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg%3Fitok%3DdEdvCZT7&q=70" alt="新加坡军事法庭。（图：国防部）"></div><p align="center"><em>新加坡军事法庭。（图：国防部）</em></p>
 
 一名新加坡男子在履行全职国民服役期间擅离职守，以个人身份参与俄乌战争。男子被判坐牢三年六个月。
 
@@ -540,7 +550,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fyishun_accident.jpg%3Fitok%3Dcfjgqgnw&q=75" alt="义顺2道往坎贝拉连路方向的路段发生一起涉及罗厘和脚踏车的交通事故。（图：Facebook/Complaint Singapore）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/yishun_accident.jpg?w=800&ssl=1&quality=75" alt="义顺2道往坎贝拉连路方向的路段发生一起涉及罗厘和脚踏车的交通事故。（图：Facebook/Complaint Singapore）"></div>
 
 义顺2道往坎贝拉连路方向的路段发生一起涉及罗厘和脚踏车的交通事故。（图：Facebook/Complaint Singapore）
 
@@ -574,7 +584,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_150516.png%3Fitok%3D9YyF4flR&q=75" alt="本地一家保安公司Eagle I Security Services被指拖欠员工薪水。（图：Instagram/Eagle I Security Services）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_150516.png?w=800&ssl=1&quality=75" alt="本地一家保安公司Eagle I Security Services被指拖欠员工薪水。（图：Instagram/Eagle I Security Services）"></div>
 
 本地一家保安公司Eagle I Security Services被指拖欠员工薪水。（图：Instagram/Eagle I Security Services）
 
@@ -602,7 +612,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 *2026-12-17 16:11｜吕思娴*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_4.00.03_pm.jpeg%3Fitok%3D7mM18myj&q=75" alt="韩国人气男团防弹少年团（BTS）演唱会尚未开始，体育场外已聚集上万名粉丝，热闹非凡。（图：吕思娴）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_4.00.03_pm.jpeg?w=800&ssl=1&quality=75" alt="韩国人气男团防弹少年团（BTS）演唱会尚未开始，体育场外已聚集上万名粉丝，热闹非凡。（图：吕思娴）"></div>
 
 韩国人气男团防弹少年团（BTS）演唱会尚未开始，体育场外已聚集上万名粉丝，热闹非凡。（图：吕思娴）
 
@@ -616,13 +626,13 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 嘉龙威购物广场内也特别设有粉丝交换专区（Fan Swap Zone）。下午1点多，大批粉丝聚集在这里，互相交换亲手制作的应援物和周边物品，场内外俨然成了大型粉丝交流会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjia_8710_1.jpg%3Fitok%3DGkeL6D2M&q=75" alt="嘉龙威购物广场内也特别设有粉丝交换专区（Fan Swap Zone）。（图：CNA/Mak Jia Kee）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jia_8710_1.jpg?w=800&ssl=1&quality=75" alt="嘉龙威购物广场内也特别设有粉丝交换专区（Fan Swap Zone）。（图：CNA/Mak Jia Kee）"></div>
 
 嘉龙威购物广场内也特别设有粉丝交换专区（Fan Swap Zone）。（图：CNA/Mak Jia Kee）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjia_8722.jpg%3Fitok%3DWjosSQp1&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jia_8722.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjia_8715.jpg%3Fitok%3DEythK4_7&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jia_8715.jpg?w=800&ssl=1&quality=75"></div>
 
 下午4点左右，体育场外已聚集上万名粉丝，安检入口处也排起长龙，粉丝们等候入场。
 
@@ -643,10 +653,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.41.07_pm.jpeg%3Fitok%3DCdnnDGHg&q=75" alt="70多岁的本地粉丝秋慧，今天早上10点左右与女儿李淑仪及丈夫抵达体育场外。（图：吕思娴）"></div>
-
-70多岁的本地粉丝秋慧，今天早上10点左右与女儿李淑仪及丈夫抵达体育场外。（图：吕思娴）
 
 谁说追星是年轻人的专利？韩国人气男团防弹少年团（BTS）时隔七年重返狮城，今天（17日）举行首场演唱会。不少粉丝一早就到国家体育场外领取周边物品、派发自制应援物，当中包括一名追星已有11年的本地七旬阿嫲。
 
@@ -670,17 +676,17 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 她也亲手制作应援物，带到现场同其他粉丝分享。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.37_pm_3_-_copy.jpeg%3Fitok%3Ddy3lMy8P&q=75" alt="不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮相。（图：吕思娴）"></div><p align="center"><em>不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮相。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.37_pm_3_-_copy.jpeg?w=800&ssl=1&quality=75" alt="不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮相。（图：吕思娴）"></div><p align="center"><em>不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮相。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.37_pm_2_-_copy.jpeg%3Fitok%3DThyARAOy&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.37_pm_2_-_copy.jpeg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.36_pm_-_copy.jpeg%3Fitok%3DM5COnDeI&q=75" alt="不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮。（图：吕思娴）"></div><p align="center"><em>不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.36_pm_-_copy.jpeg?w=800&ssl=1&quality=75" alt="不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮。（图：吕思娴）"></div><p align="center"><em>不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.37_pm_1.jpeg%3Fitok%3D63XEKhQi&q=75" alt="有人穿着自己设计、亲手制作的应援服赴约。（图：吕思娴）"></div><p align="center"><em>有人穿着自己设计、亲手制作的应援服赴约。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.37_pm_1.jpeg?w=800&ssl=1&quality=75" alt="有人穿着自己设计、亲手制作的应援服赴约。（图：吕思娴）"></div><p align="center"><em>有人穿着自己设计、亲手制作的应援服赴约。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.38_pm_2_-_copy.jpeg%3Fitok%3DYONi9qoM&q=75" alt="不少粉丝为了这场演唱会精心打扮，有人穿上韩服赴约。（图：吕思娴）"></div><p align="center"><em>不少粉丝为了这场演唱会精心打扮，有人穿上韩服赴约。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.38_pm_2_-_copy.jpeg?w=800&ssl=1&quality=75" alt="不少粉丝为了这场演唱会精心打扮，有人穿上韩服赴约。（图：吕思娴）"></div><p align="center"><em>不少粉丝为了这场演唱会精心打扮，有人穿上韩服赴约。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.35_pm_1_-_copy.jpeg%3Fitok%3D8mi71Ypx&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.35_pm_1_-_copy.jpeg?w=800&ssl=1&quality=75"></div>
 
 据记者观察，早上10点左右，体育场外的人潮逐渐增加。有粉丝派发亲手制作的应援物，同其他歌迷分享追星的喜悦，也有上百名粉丝排队免费领取BTS主题周边物品。
 
@@ -694,39 +700,59 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 来自越南的Flora就花了一个月自制应援服。她和朋友也在应援棒的装饰上下了一番功夫，采用越南传统草帽的造型，以水钻点缀，再加上“ARMY”字样和自己喜爱的成员名字，展现家乡特色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.36_pm_2_-_copy.jpeg%3Fitok%3Ds9WOR9Oi&q=75" alt="有粉丝派发亲手制作的周边商品，与其他歌迷分享追星的喜悦。（图：吕思娴）"></div><p align="center"><em>有粉丝派发亲手制作的周边商品，与其他歌迷分享追星的喜悦。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.36_pm_2_-_copy.jpeg?w=800&ssl=1&quality=75" alt="有粉丝派发亲手制作的周边商品，与其他歌迷分享追星的喜悦。（图：吕思娴）"></div><p align="center"><em>有粉丝派发亲手制作的周边商品，与其他歌迷分享追星的喜悦。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.36_pm_1_-_copy.jpeg%3Fitok%3Dlt6uFd_7&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.36_pm_1_-_copy.jpeg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.38_pm_-_copy.jpeg%3Fitok%3DEw_RfwYK&q=75" alt="早上10点左右，体育场外的人潮逐渐增加。（图：吕思娴）"></div><p align="center"><em>早上10点左右，体育场外的人潮逐渐增加。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.38_pm_-_copy.jpeg?w=800&ssl=1&quality=75" alt="早上10点左右，体育场外的人潮逐渐增加。（图：吕思娴）"></div><p align="center"><em>早上10点左右，体育场外的人潮逐渐增加。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.38_pm_1_-_copy.jpeg%3Fitok%3DmuOptp7V&q=75" alt="菲律宾的粉丝8点30分开始排队，准备领取三星在现场举办的BTS主题活动所派发的周边商品。（图：吕思娴）"></div><p align="center"><em>菲律宾的粉丝8点30分开始排队，准备领取三星在现场举办的BTS主题活动所派发的周边商品。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.38_pm_1_-_copy.jpeg?w=800&ssl=1&quality=75" alt="菲律宾的粉丝8点30分开始排队，准备领取三星在现场举办的BTS主题活动所派发的周边商品。（图：吕思娴）"></div><p align="center"><em>菲律宾的粉丝8点30分开始排队，准备领取三星在现场举办的BTS主题活动所派发的周边商品。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.37_pm_-_copy.jpeg%3Fitok%3DdTqLUmyg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.37_pm_-_copy.jpeg?w=800&ssl=1&quality=75"></div>
 
 標籤：防弹少年团、巡回演唱会、BTS、concert
 
 
 ---
-### 涉毒驾拒绝调查还撞伤警员 26岁男子明天被控上法庭
+### 沙巴垃圾填埋场火患受控 亚庇烟霾显著消散
 
-*2026-12-17 14:07｜8world*
+*2026-12-17 19:19｜8world*
 
-摘要：一名26岁男子因涉嫌危险驾驶导致他人受伤，以及触犯其他多项涉及交通和毒品相关的罪行被警方逮捕，将在明天（18日）被控上法庭。
+摘要：沙巴卡尤马当填埋场16日发生火患，浓烟一度笼罩亚庇、斗亚兰和兵南邦。
 
-警方发文告表示，星期三（16日）晚上追截涉未经授权使用车辆时，涉案男子拒绝停车接受检查，还撞伤两名警察，导致他们受伤。
+火势已受控，8.09公顷受影响；暂无伤亡，烟霾显著消散。
 
-涉案男子因危险驾驶导致他人受伤，同时在被吊销驾驶资格期间开车、在毒品影响下驾驶，以及触犯毒品相关罪行而被捕。另外还有一名38岁的女乘客也因涉毒被捕。
+消防员仍在扑灭剩余火点，并动用水罐车和挖掘机协助灭火。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fspf_photo_man_arrested_17122026.png%3Fitok%3DOhRXlZ90&q=75" alt="事发现场。(图:新加坡警察部队)"></div><p align="center"><em>事发现场。(图:新加坡警察部队)</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web.png?w=800&ssl=1&quality=75" alt="马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）"></div>
 
-一名26岁男子因涉嫌危险驾驶导致他人受伤，以及触犯其他多项涉及交通和毒品相关的罪行被警方逮捕，将在明天（18日）被控上法庭。 警方今天（17日）发文告表示，12月16日星期三晚上7点15分左右，三名交通警察在跟进一起未经授权使用车辆的案件时，在机场路朝麦波申方向、靠近后港3道的交界处发现涉案汽车。 警员立即展开追截，并示意男司机靠边停车接受检查。但男司机没有遵从指示，反而突然转向，切入其中一名警员所骑摩托车的行驶路线，导致一名警员在罗弄阿苏和后港11街的交界处摔倒。这名25岁的男警员受伤后被送院。 另外两名警员则继续追捕。其中一名警员在一名没有执勤的中央肃毒局执法人员协助下，截住一名在汽车转入后港3道前下车的女乘客。这名38岁的女乘客，随后因涉嫌触犯毒品相关罪行被捕。 涉事男司机最终在后港3道第247座组屋的停车场入口处停下车子。一名交警在涉事汽车后方停下摩托车后，男司机竟然倒车撞向警员的摩托车。 所幸警员及时在碰撞发生前下车，并在两名公众的协助下制伏男司机。这名24岁的男警员随后也被送往医院。 涉案的26岁男司机因危险驾驶导致他人受伤，同时在被吊销驾驶资格期间开车、在毒品影响下驾驶，以及触犯毒品相关罪行而被捕。 警方也在车内发现疑似受管制毒品和吸毒用具。 此外，法院也因为这名男子早前缺席聆讯，发出逮捕令。
+马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）
 
-標籤：新加坡警察部队、危险驾驶、SPF、Hougang
+马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩亚庇（ Kota Kinabalu ）、斗亚兰（ Tuaran ）以及兵南邦（ Penampang ）。据悉，火势已经受控，迄今无伤亡报告，烟霾也已显著消散。
+
+综合马国媒体《婆罗洲邮报》和《星报》报道，沙巴消防及拯救局今天（ 17 日）表示，当局于昨天（ 16 日）下午 4 点 06 分接获通报，指卡尤马当填埋场（ Kayu Madang landfill ）发生火患。
+
+当局指出，火灾影响 16.59 公顷填埋场中的 8.09 公顷。火势已经受控，但仍需扑灭剩余火点。
+
+当地消防及拯救局昨天（ 16 日）赶赴现场后发现，火势已蔓延至填埋场大片区域。
+
+据报道，在水源耗尽后，消防员难以控制火势，并向水务部门寻求协助，由水罐车提供额外水源。
+
+当局也动用外部承包商提供的挖掘机覆盖燃烧废物，以帮助扑灭剩余火点并防止火势蔓延。
+
+其中一台挖掘机在清理燃烧垃圾时，因地面不平而翻覆，所幸并未造成人员伤亡。
+
+第二天的行动涉及 18 名消防员和两名高级官员，以及两辆消防车和三辆水罐车。
+
+消防队分别来自斗亚兰、亚庇和兵南邦消防局等，并获得亚庇市政厅（ DBKK ）和民防部队人员协助。
+
+报道也指，这是该市的垃圾填埋场自 2024 年以来第三次重大火灾。
+
+標籤：马来西亚、Malaysia、沙巴、Sabah、垃圾填埋场、Landfill、火患、fire
 
 
 ---
@@ -771,8 +797,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjb.jpg%3Fitok%3D7oCmIllO&q=75" alt="28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）"></div>
 
 28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）
 
@@ -848,7 +872,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_153854.png%3Fitok%3D5flQa1tx&q=75" alt="马国吉隆坡。（图：法新社）"></div><p align="center"><em>马国吉隆坡。（图：法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_153854.png?w=800&ssl=1&quality=75" alt="马国吉隆坡。（图：法新社）"></div><p align="center"><em>马国吉隆坡。（图：法新社）</em></p>
 
 在来临的圣诞节期间，以及明年农历新年和开斋节期间，开车经过马来西亚大道收费闸门的驾车人士，将能享有50%的过路费折扣。
 
@@ -878,10 +902,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_141507.png%3Fitok%3DSg_rzxlp&q=75" alt="安华为全国公共服务改革大会主持开幕。（图：星报）"></div>
-
-安华为全国公共服务改革大会主持开幕。（图：星报）
-
 马来西亚首相安华证实，近日确实有人企图通过所谓“戳穿屋顶”（Tebuk Atap）的方式推翻政府，但有关行动因未获得多数支持而失败。《星洲日报》报道，安华今天（17日）为全国公共服务改革大会主持开幕时指出，政府仍拥有人民赋予的委托，也还有约一年的任期，他不解为何有人企图在这个时候推翻政府。安华说，几天前再次有人企图通过“戳穿屋顶”的方式推翻政府，所幸有关政党内的大多数人都不认同这项行动。他也质疑，有关人士究竟是不认同政府推行的政策，认为政府未能充分落实施政议程，还是单纯为了争夺政权。安华说：“我们已经辛勤工作，历经各种曲折，究竟为何要推翻政府？”他指出，有关人士至今未交代企图推翻政府的原因。他强调，现任政府仍拥有人民赋予的委托，可继续推行施政议程及国家改革工作。
 
 標籤：马来西亚、Malaysia、推翻政府、戳穿屋顶、Tebuk Atap、安华、Anwar
@@ -902,7 +922,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsabah.jpg%3Fitok%3DRQ1Ef6NS&q=75" alt="洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/sabah.jpg?w=800&ssl=1&quality=75" alt="洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）"></div>
 
 洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）
 
@@ -982,7 +1002,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_123613.png%3Fitok%3D9CtFbSQN&q=75" alt="印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_123613.png?w=800&ssl=1&quality=65" alt="印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）"></div>
 
 印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）
 
@@ -1016,7 +1036,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fgrab.jpg%3Fitok%3D5CfuUsZj&q=75" alt="泰国曼谷一名GrabFood送餐员申诉，因身穿制服在商场美食阁用餐，被要求脱下外套。（图：The Thaiger）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/grab.jpg?w=800&ssl=1&quality=75" alt="泰国曼谷一名GrabFood送餐员申诉，因身穿制服在商场美食阁用餐，被要求脱下外套。（图：The Thaiger）"></div>
 
 泰国曼谷一名GrabFood送餐员申诉，因身穿制服在商场美食阁用餐，被要求脱下外套。（图：The Thaiger）
 
@@ -1062,7 +1082,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Funname_1.jpg%3Fitok%3DPrVLKZEC&q=75" alt="11月峇厘岛水灾时，游客骑摩托车涉水而过。（图：Antara）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/unname_1.jpg?w=800&ssl=1&quality=75" alt="11月峇厘岛水灾时，游客骑摩托车涉水而过。（图：Antara）"></div>
 
 11月峇厘岛水灾时，游客骑摩托车涉水而过。（图：Antara）
 
@@ -1077,6 +1097,68 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 当局也鼓励连锁酒店和旅游景点业者取得防灾准备认证，并在人流密集地区配置自身的应急人员和设备。
 
 標籤：天灾、Christmas、元旦、旅游、峇厘岛
+
+
+---
+### 吉布提外海油轮起火 19人获救7名船员失踪
+
+*2026-12-17 18:40｜8world*
+
+摘要：一艘油轮16日在吉布提外海起火后沉没，船上26人中19人获救、7人失踪。
+
+英国海事贸易行动办公室称油轮遭不明抛射物击中；专家怀疑胡塞武装涉案，但吉布提政府说起火原因未定。
+
+涉事油轮悬挂多米尼克国旗，事发前已在吉布提港卸下石油货物，正驶往阿联酋富查伊拉。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_184043.png?w=800&ssl=1&quality=75" alt="示意图。（图：法新社）"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+
+东非国家吉布提（Djibouti）当局表示，一艘油轮昨天（16日）在吉布提外海起火，船上26人当中，有19人获救，另外七名船员下落不明。
+
+英国海事贸易行动办公室（UKMTO）表示，油轮遭不明抛射物击中，严重受损并沉没。有海事安全专家怀疑，袭击可能是也门胡塞武装所为，但吉布提政府强调，起火原因仍未确定。
+
+《法新社》报道，涉事船只悬挂多米尼克国旗、运输油品和化学品。
+
+吉布提总统府发表声明表示，这艘油轮昨天上午已在吉布提港卸下全部石油货物，随后继续驶往阿拉伯联合酋长国的富查伊拉（Fujairah）。事故发生在距离吉布提海岸约30海里的海域。
+
+一艘途经的帆船救起19名船员，当局正继续搜寻其余七人。
+
+吉布提位于非洲之角，地处非洲与阿拉伯半岛交汇处，并同具有重要战略意义的曼德海峡（Bab el-Mandeb Strait）毗邻。
+
+標籤：吉布提、油轮、起火、获救、djibouti
+
+
+---
+### 特朗普否决公开爱泼斯坦档案法案 引发两党议员强烈不满
+
+*2026-12-17 18:29｜8world*
+
+摘要：特朗普在期限届满前否决要求进一步公开爱泼斯坦档案的法案，称其“违反宪法”。
+
+特朗普称法案不会提高透明度，反会伤害受害者和无辜证人；两党议员强烈不满。
+
+众议院17日上午9点将表决是否推翻否决；法案此前在众议院419票对4票通过，参议院一致通过。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_183447.png?w=800&ssl=1&quality=75" alt="美国总统特朗普。（图：美联社）"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
+
+美国总统特朗普在要求进一步公开已故富豪爱泼斯坦（Jeffrey Epstein）相关档案的法案即将自动成为法律前数分钟，行使总统否决权，引发共和党和民主党议员强烈不满。
+
+《法新社》报道，特朗普在午夜期限届满前，否决了《爱泼斯坦档案透明法案II》，并形容有关法案“违反宪法”。
+
+特朗普通过白宫发表声明表示，这项立法不会进一步提高公众透明度，反而会伤害爱泼斯坦案的受害者和无辜证人。
+
+美国国会众议院已安排在美国东部时间今天（17日）上午9点，也就是新加坡时间今晚10点举行表决，寻求推翻特朗普的否决决定。
+
+有关法案早前在众议院以419票对4票获得通过，并在参议院获得一致通过。
+
+標籤：特朗普、爱泼斯坦、Donald Trump、Jeffrey Epstein、否决权
 
 
 ---
@@ -1273,108 +1355,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 金正恩视察军工厂当天，朝鲜也向西部沿岸外的黄海发射了多枚短程弹道导弹。
 
 標籤：武器、nuclear weapon、发展核武器、kim jung en、韩国
-
-
----
-### 韩亚航空完成最后一趟航班 并入大韩航空结束38年历史
-
-*2026-12-17 13:26｜8world*
-
-摘要：韩亚航空17日正式并入大韩航空，结束38年独立营运，也终结韩国两大全服务航空公司并立格局。
-
-最后一趟航班OZ1073于16日晚从东京成田飞抵仁川，呼应其1990年首条国际定期航线。
-
-韩亚航空疫情期间陷入财务困境，2024年12月被大韩航空收购；品牌名称和多彩涂装将逐步消失。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_132647.png%3Fitok%3DQVl3mm80&q=75" alt="韩亚航空的两个工会在首尔金浦国际机场举行告别仪式。（图：韩联社）"></div>
-
-韩亚航空的两个工会在首尔金浦国际机场举行告别仪式。（图：韩联社）
-
-韩国韩亚航空完成最后一趟航班，为38年的独立营运历史画下句点。韩亚航空今天（17日）正式并入大韩航空，韩国长达数十年的两家全服务航空公司并立格局也宣告结束。 综合韩联社和《朝鲜商业日报》报道，韩亚航空（Asiana Airlines）最后一趟航班OZ1073从日本东京成田机场起飞，于韩国当地时间昨天（16日）晚上10点33分左右降落在仁川国际机场。 韩亚航空于1990年1月开通首条定期国际航线，目的地正是东京成田机场。时隔近37年，韩亚航空也以从成田机场飞返韩国的航班，结束独立营运。 机长通过机上广播向乘客致谢。 他说：“过去38年来，我们与韩亚航空结下了美好而珍贵的情谊。从明天起，我们将在大韩航空延续这份情谊。衷心感谢大家多年来的喜爱与支持。” 根据全球航班追踪网站Flightradar24的数据，OZ1073也是当天最多人追踪的航班。 韩亚航空的两个工会昨天也在首尔金浦国际机场举行告别仪式。 昨晚10点45分左右，工会代表在机场国际航班抵境大厅，向执飞东京羽田机场至金浦机场OZ1035航班的机组人员献上花束，以表达谢意。 韩亚航空于1988年开始营运，当时仅有两架客机，后来逐步发展成为一家大型国际航空公司，航线覆盖23个国家的60座城市。 不过，韩亚航空在冠病疫情期间陷入财务困境，最终于2024年12月被竞争对手大韩航空收购。 随着两家航空公司正式整合，韩亚航空的名称将从机场航班资讯显示屏上消失，客机标志性的多彩涂装也将逐步走入历史。
-
-標籤：韩亚航空、Asiana Airlines、告别仪式、大韩航空、韩国、South Korea
-
-
----
-### 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评
-
-*2026-12-17 10:33｜8world*
-
-摘要：日本熊本市一家螃蟹料理餐馆拒接新加坡等4地顾客引争议，店主17日再发文回应。
-
-店主称事件源于4名新加坡顾客用餐前1小时取消订位，餐馆已备好食材，因此宣布拒接新加坡顾客。
-
-店主指餐馆随后遭一星差评，反呛新加坡网民尽管给差评，并称希望改善新加坡人礼仪。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjapan.jpg%3Fitok%3DiaNIrVD2&q=75" alt="日本熊本市一家螃蟹料理餐馆店主再发文，喊话新加坡网民尽管给一星差评。（图：matsuba60 IG)"></div>
-
-日本熊本市一家螃蟹料理餐馆店主再发文，喊话新加坡网民尽管给一星差评。（图：matsuba60 IG)
-
-日本熊本市一家螃蟹料理餐馆日前因宣布拒绝接待包括新加坡在内的四个国家和地区的顾客 ，引发争议。店主如今再发文回应，声称餐馆接连收到一星差评，更直接向新加坡网民喊话，尽管给餐馆一星差评。
-
-店主今天（17日）在Instagram发布手写告示，重述事件经过，指四名新加坡顾客原本预约晚上7点用餐，却在用餐时间前一小时发电邮取消订位，而餐馆当时已准备好食材。
-
-他说，自己因此感到气愤，发文宣布拒绝接待新加坡顾客，之后餐馆的谷歌评论区便接连出现一星差评。
-
-店主以“卑鄙、耍小手段“形容有关行为，并直接向新加坡网民喊话。
-
-“正在看这篇帖文的新加坡人，尽管给一星差评吧。只要给一星，外国人就不会来了，那正是我求之不得的事。”
-
-他还称，谷歌评分不过是花钱就能买到的东西，并调侃自己想成为全日本评分最低的餐馆。
-
-针对有网民指出，并非所有新加坡人都有不当行为，日本人同样也会临时取消订位，店主表示，他并非不能理解这些观点。
-
-不过，他坦言，面对临时取消订位的顾客，他无法若无其事地说：“知道了，欢迎下次再来。”
-
-他认为，正是日本人过于宽容，才让外国人得寸进尺、为所欲为。
-
-他也认为，临时取消订位的顾客可能在其他餐馆做出同样的行为，因此必须好好管教他们，不能纵容这种行为。
-
-店主表示，希望这篇帖文能让新加坡人的礼仪有所改善。
-
-针对早前发布的Instagram帖文被删除，店主强调，自己绝不会主动删除帖文，因为他一点也不觉得心虚。
-
-他也表示不会封锁网民，并称自己行事光明磊落。
-
-店主早前在Instagram发布手写告示，列举部分顾客的不当行为，并宣布拒绝接待来自新加坡、马来西亚、中国大陆和台湾的顾客。
-
-標籤：日本、Japan、店主、发文、新加坡人、拒绝
-
-
----
-### 西班牙央行前行长德科斯获任欧洲央行行长
-
-*2026-12-17 10:11｜8world*
-
-摘要：西班牙中央银行前行长德科斯正式获任命为欧洲央行行长。
-
-德科斯将在明年2月8日上任，接替任期届满的拉加德。
-
-德科斯任期八年、不得连任；他将在明年3月18日主持首次政策会议。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F2026-12-07t132431z_2026760007_rc213paye9xi_rtrmadp_3_ecb-president-hearing.jpg%3Fitok%3DQrtjhqTN&q=75" alt="德科斯获任命为欧洲央行行长。（图：路透社）"></div>
-
-德科斯获任命为欧洲央行行长。（图：路透社）
-
-西班牙中央银行前行长德科斯（Pablo Hernandez de Cos）正式获任命为欧洲央行行长。
-
-他将在明年2月8日上任，接替任期届满的现任行长拉加德（Christine Lagarde），并在明年3月18日主持首次政策会议。
-
-Pablo Hernández de Cos
-
-標籤：欧洲中央银行、Pablo Hernández de Cos、西班牙中央银行
 
 
 ---

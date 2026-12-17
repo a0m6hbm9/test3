@@ -1,40 +1,18 @@
-### 嘎顺苏海图—甘其毛都口岸跨境铁路将于2027年启动试运行
+### 诺姆勒格自然保护区发现约600只马鹿等野生动物
 
-*2026-12-16 02:58｜Myagmardulam S*
+*2026-12-17 09:10｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FDny7wzMmQlwV0QuhxbuRe122.jpg&q=75"></div>
+蒙通社乌兰巴托12月17日电，为观察和监测周边区域野生动物的迁徙活动，并开展巡查监测工作，诺姆勒格自然保护区管理局的自然保护工作人员于12月8日至11日前往阿勒坦河、德格河、乌斯泰扎嘎及希亚尔特泉水周边地区开展了实地调查。
 
-蒙通社乌兰巴托12月16日电， 随着施工人员将最后一对25米长钢轨平稳铺设就位，蒙中两国第二条跨境铁路——嘎顺苏海图至甘其毛都铁路铺轨全部完成，为全线2027年按期开通运营奠定了坚实基础。
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
-由“额尔登斯塔旺陶勒盖”股份公司出资的上述建设工程于去年5月开工。目前，项目由中国铁建大桥局、蒙古国塔旺陶拉盖铁路公司以及蒙古国国内分包企业共同完成。
+诺姆勒格自然保护区发现约600只马鹿等野生动物
 
-蒙中第二条跨境铁路线路同时铺设蒙中两国两套轨距，即1520毫米宽轨与1435毫米标准轨，钢轨、轨枕全部采用中国制造，全线铺轨总里程约33.5公里。铁路通车后，蒙中列车可直接过境，无需换轮或换装，蒙方宽轨列车可直达中国境内的甘其毛都站，中方准轨列车可直达蒙方嘎顺苏海图站，口岸通关时间将进一步压缩。
+为观察和监测周边区域野生动物的迁徙活动，并开展巡查监测工作，诺姆勒格自然保护区管理局的自然保护工作人员于12月8日至11日前往阿勒坦河、德格河、乌斯泰扎嘎及希亚尔特泉水周边地区开展了实地调查。
 
-嘎顺苏海图—甘其毛都口岸跨境铁路建成投入运营后，每年货物运输能力将达到3000万吨，有望进一步提升塔旺陶拉盖矿区群矿产品的出口能力。这对于保障蒙古国出口运输稳定、促进区域物流发展具有重要意义。
+监测期间，工作人员共发现约600只马鹿、200多只狍子以及20多只驼鹿。
 
-此外，矿业企业通过铁路直接接入铁路运输网络，可减少货物换装环节，降低运输成本和时间，同时提高出口产品的市场竞争力。按计划，铁路测试、调试及验收工作将有序开展，并于2027年4月正式启动试运行。
-
-据悉，嘎顺苏海图铁路至甘其毛都是蒙中两国继1956年扎门乌德至二连浩特铁路通车后，时隔近70年建设的第二条跨境铁路。
-
-
----
-### 蒙古匈奴墓葬中出土可能源自罗马帝国时期的玻璃杯
-
-*2026-12-15 03:40｜Myagmardulam S*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F1FMf36F4wUTXztXht1vzGimage-d3d486ed-e7fe-45e6-910b-5de1f2f7d2d8.jpeg&q=75"></div>
-
-蒙通社乌兰巴托12月15日电， 蒙韩联合考古队日前在蒙古国东北部肯特省的杜尔利格纳尔斯遗址发现了一座距今约2000年的匈奴贵族墓葬，并出土了413件文物。
-
-由韩国国立中央博物馆、蒙古国科学院考古研究所及蒙古国国家博物馆组成的联合考古队自2023年起对该墓葬进行了为期四年的发掘研究。
-
-据考古学家透露，第160号墓葬包括墓道在内，全长约73米，深达14.5米，是目前蒙古国境内发现的规模最大的匈奴墓葬。
-
-在出土的413件文物中，包括一件可能源自罗马帝国时期的玻璃杯、15件具有类似汉族丧俗风格的玉器，以及银质和水晶装饰的马具等。此外，墓中还发现了带有黄金和青铜装饰的马车残骸及其他珍贵饰品。
-
-研究人员计划通过化学分析确定这件可能追溯到罗马帝国时期的玻璃杯具体来源。同时，他们还将通过牙齿和头发的DNA检测，进一步鉴定墓主人的性别、年龄，以及其与其他墓葬中埋葬者之间是否存在亲属关系。
-
-蒙韩考古队认为，上述考古物是重要的证据，体现着在大约2000年前匈奴帝国与包括罗马帝国、汉朝和朝鲜半岛在内的众多国家和地区间有着贸易往来和文化联系。
+诺姆勒格自然保护区管理局呼吁公众，不要为了拍摄野生动物的照片或视频而驾驶车辆或使用机械设备惊扰野生动物，以免给它们造成不必要的干扰和威胁。
 
 
 ---
@@ -42,7 +20,7 @@
 
 *2026-12-17 02:47｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月17日电 ，蒙古国国家男子篮球队队长、功勋运动员沙·恩和奥德目前效力于美国NBA发展联盟（NBA G League）的奥西奥拉魔术队（Osceola Magic）。近日，该球队将特别设计款比赛球衣公开拍卖。
 
@@ -58,11 +36,129 @@
 
 
 ---
+### 苏赫巴托尔省：将把温都尔汗机场升级为国际机场
+
+*2026-12-17 09:42｜Munkhtuul Banzragch*
+
+蒙通社巴彦乌尔特12月16日电, 蒙古国计划将“温都尔汗”机场扩建为符合4C级标准的国际机场。
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+苏赫巴托尔省：将把温都尔汗机场升级为国际机场
+
+蒙古国计划将“温都尔汗”机场扩建为符合4C级标准的国际机场。
+
+在阿拉伯经济发展科威特基金会提供的无偿援助资金支持下，蒙古国肯特省温都尔汗机场国际化扩建项目正在实施。该项目计划将现有机场升级为符合4C级标准的机场，并建设配套旅客服务综合设施。
+
+目前，科威特“Nabeel Abdul-Raheem Consultants”公司与“PCDP”有限责任公司正联合承担该项目的技术经济论证及设计方案编制咨询工作。
+
+在此期间，项目团队代表与肯特省省长副职巴·温尔朝勒孟以及相关部门和机构负责人、专业人员举行了会谈。双方就项目实施所需的信息进行了交流，并就下一阶段的合作事宜交换了意见。
+
+该项目咨询服务合同将持续至2027年8月6日，合同金额为8万科威特第纳尔，按照签约时的汇率折合约9.3亿图格里克。
+
+
+---
+### 蒙俄两国签署关于实施第三热电站扩建及额金河水电站项目的合作备忘录
+
+*2026-12-17 08:27｜lkhavgadulam*
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托12月17日电 ，值此蒙古国电力系统与俄罗斯联邦电力系统并网运行50周年之际，俄罗斯联邦能源部长谢·叶·齐维廖夫率代表团正在访问蒙古国。
+
+访问期间，俄罗斯代表团于12月16日拜会了蒙古国总理和国家大呼拉尔主席，并与蒙古国能源部长、工业与矿产资源部长举行了正式会谈。
+
+此外，蒙古国能源部长巴·奈达拉与俄罗斯联邦能源部长谢·叶·齐维廖夫共同签署了合作备忘录。
+
+该备忘录明确了两国在能源领域现有及未来合作的以下主要方向：
+
+为满足乌兰巴托市日益增长的电力和热能需求，提高能源供应的可靠性，双方正着手实施第三热电站扩建改造项目，计划新增300兆瓦装机容量。
+
+根据项目规划，将在高压部分扩建一座50兆瓦机组，同时拆除中压部分现有的4座48兆瓦机组，并在原址新建两座单机容量为125兆瓦的机组。相关设计及工程研究工作也将同步开展。
+
+2026年10月15日，蒙古国“第三热电站”国有股份公司与俄罗斯“Inter RAO Export”公司签署了基本设计编制合同。双方强调，下一步需要进一步加快合同实施进度，并共同推动解决项目所需资金问题。
+
+
+---
+### 国际货币基金组织：为缓解通胀压力，蒙央行有必要进一步收紧货币政策
+
+*2026-12-17 08:09｜Myagmardulam S*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FsnG6X5sfvs3Pqw2VVN2vGNOb2RTGLSoQZM3M8I7qH.jpg&q=75"></div>
+
+蒙通社乌兰巴托12月17日电 ， 国际货币基金组织（IMF）于2026年10月8日发布的蒙古国工作组访问声明指出，鉴于通胀压力依然较大，蒙央行有必要进一步收紧货币政策。
+
+根据国际货币基金组织的数据，蒙古国2026年9月的通货膨胀率达到12.9%，超过了蒙央行设定的6%±2%的通胀目标区间。食品价格上涨以及燃油供应中断是推动通胀上升的主要因素。此外，核心通胀率持续上升，通胀预期不断增强，是加大了未来物价上涨的压力。
+
+今年8月，蒙央行将政策利率上调50个基点至12.5%，同时将商业银行法定准备金率上调50个基点至14.5%。然而，IMF提醒，实际利率下降、通胀预期及名义工资上涨导致宽松货币环境。
+
+根据IMF的预测，2026年年底蒙古国通胀率预计将维持在13%左右。到2027年年底，尽管食品和燃油价格涨幅有所放缓，但由于核心通胀上升，整体通胀率预计仍将达到8.5%左右。
+
+此外，IMF指出，2026年预算修正案和2027年预算草案中提出的减税政策、社会福利、政府工作人员工资和养老金上调，以及投资支出扩张，可能在增加预算赤字和债务负担的同时，还加剧通胀风险。
+
+因此，IMF认为，在当前高通胀压力和扩张性预算政策的背景下，蒙央行必要进一步收紧货币政策。IMF还强调，加强蒙央行的运作独立性，并尽快批准《中央银行法》修正案，是对于建立一个独立、负责和高效的中央银行体系至关重要。
+
+
+---
+### 东方省：致力于扩大交通物流领域区域合作
+
+*2026-12-17 07:59｜Myagmardulam S*
+
+蒙通社乌兰巴托12月17日电，据蒙通社驻东方省记者报道，由东方省省长沙·余勒率领的代表团在乌兰巴托出席“大图们倡议”东北亚地方合作委员会第13次会议暨物流分委员会第11次会议。
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+据蒙通社驻东方省记者报道，由东方省省长沙·余勒率领的代表团在乌兰巴托出席“大图们倡议”东北亚地方合作委员会第13次会议暨物流分委员会第11次会议。
+
+会议期间，东方省政府行政办公室区域及地方投资、政策规划司司长纳·格日勒策策格以“蒙古国东部地区及东方省交通物流发展与潜力”为题发表了演讲。她介绍了蒙古国东部地区的发展方向、交通物流领域的现状及未来发展机遇，并向国际代表就今后机遇做了介绍。
+
+“大图们倡议”旨在扩大东北亚地区的区域合作，推动经贸、交通及物流等领域交流与合作。
+
+本次会议有来自蒙古国、中国、韩国和俄罗斯的代表出席。此外，蒙古国东方、苏赫巴特尔和色楞格等省代表也出席会议。与会者就扩大区域合作、促进贸易发展以及加快交通物流领域发展等问题深入交换了意见。
+
+
+---
+### 总理签发关于支持纳税人的行政指令
+
+*2026-12-17 06:33｜lkhavgadulam*
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托12月17日电， 12月16日召开的政府例会上 总理签发关于支持纳税人的行政指令。
+
+为进一步推动税收法律法规的落实，提高税务机关向纳税人提供服务的质量和覆盖面，并加大对纳税人的支持力度，蒙古国总理签发了一项行政指令。
+
+财政部长扎·孟德赛汗介绍称，“根据该行政指令，对于小微企业经营者及企业法人，若其欠缴税款不超过1000万图格里克，将不采取冻结银行账户、强制追缴税款等措施，而是通过提供咨询和支持，帮助企业解决相关问题。同时，要求税务机关依据统一税务登记和信息数据库，识别可能产生的风险，提前向纳税人发出通知和提醒，从而减少税务监督检查的范围及次数。”
+
+此外，政府将按照《税法》的规定，允许纳税人将税款缴纳期限最长延长至24个月。对于税务欠款金额较大的企业，政府将通过制定灵活的分期偿还计划，帮助其维持正常经营活动。部长还表示，2027年年初起实施的《税法》修正案将不再设有冻结银行账户的相关规定，而是引入一项新规定，即在企业账户收到的资金流入中，保留30%的资金在账户内。
+
+
+---
+### 出口增长45%，但通货膨胀率升至14%
+
+*2026-12-17 03:44｜Myagmardulam S*
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托12月17日电， 蒙古国国家统计委员会数据政策与统计登记局局长德·奥云比勒格介绍了蒙古国主要经济指标。2026年前11个月，蒙古国外贸总额和工业总产值均有所增长，但通货膨胀率达到14%，国家预算出现1.6万亿图格里克的赤字。出口收入同比增长45.1%。
+
+今年前11个月，蒙古国与169个国家开展贸易，外贸总额达到323亿美元。其中，出口额为200亿美元，进口额为123亿美元，贸易顺差达到77亿美元。与去年同期相比，出口额增加了62亿美元，增幅45.1%。
+
+工业总产值达到73.5万亿图格里克，同比增加26.1万亿图格里克，增幅54.9%。其中，矿业和采矿产值增加24.3万亿图格里克，增幅65.2%；加工业产值增加1.4万亿图格里克，增幅19%。这两个行业的增长是推动工业总产值增长的主要因素。
+
+国家综合预算总收入及援助总额达到33.2万亿图格里克，同比增加5.6万亿图格里克，增幅20.3%。与此同时，国家预算总支出及净偿还贷款额达到30.4万亿图格里克，平衡预算赤字达1.6万亿图格里克。
+
+11月份，全国居民消费和服务价格同比上涨14%，环比上涨1.1%。其中，食品类价格上涨19.7%，非食品类价格上涨11.8%，服务类价格上涨11.4%。其中有：
+
+截至11月底，蒙古国货币供应量达到56.6万亿图格里克，同比增加11.4万亿图格里克，增幅25.2%。今年前10个月，交通运输行业累计完成货运量1.496亿吨，同比增加3510万吨，增幅30.6%。其中，公路货运量增加2340万吨，铁路货运量增加1170万吨，是推动货运总量增长的主要因素。
+
+
+---
 ### 将加强儿童健康保护领域合作
 
 *2026-12-16 09:02｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2Fme4xRNCHYKpWzZ6omfzsR11111.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FsnG6X5sfvs3Pqw2VVN2vGNOb2RTGLSoQZM3M8I7qH.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月16日电， 蒙古国卫生部长恩·巴特舒格尔于本月16日会见了联合国儿童基金会驻蒙古国代表贝特·达斯特尔，就在医疗卫生领域开展的合作成果以及未来合作方向深入交换了意见。
 
@@ -100,7 +196,7 @@
 
 *2026-12-16 08:31｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FsnG6X5sfvs3Pqw2VVN2vGNOb2RTGLSoQZM3M8I7qH.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FSidxpajuIpegmyF0UoFJ8new_3c581f126fa3d18124ab7342875956b5802ebb55.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月16日电， 据工业和矿产资源部消息，工业和矿产资源部部长贡·达木丁尼玛今日会见了俄罗斯联邦能源部长谢尔盖·叶夫根尼耶维奇·齐维列夫，双方就扩大两国石油领域合作、保障燃油供应及供应稳定性等问题交换了意见，并达成原则性共识。
 
@@ -140,7 +236,7 @@
 
 *2026-12-16 07:11｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FdJAWegD5lenw1rrK5VKp9Screenshot%2B2026-12-16%2B151001.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FsnG6X5sfvs3Pqw2VVN2vGNOb2RTGLSoQZM3M8I7qH.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月16日电， 蒙古国国家大呼拉尔副主席巴·普日布道尔吉今日会见了俄罗斯联邦能源部长谢尔盖·叶夫根尼耶维奇·齐维廖夫。
 
@@ -160,7 +256,7 @@
 
 *2026-12-16 03:33｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FMN9s5HY1rXlVtaZn7yTLode867b492983d3102204c02c9b19d7f5.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月16日电， 据国家统计总局消息，2026年1月至11月，蒙古国证券市场累计交易额达到2.0万亿图格里克，同比增加1.1万亿图格里克，增长至原来的2.3倍。
 
@@ -178,13 +274,33 @@
 
 
 ---
+### 嘎顺苏海图—甘其毛都口岸跨境铁路将于2027年启动试运行
+
+*2026-12-16 02:58｜Myagmardulam S*
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托12月16日电， 随着施工人员将最后一对25米长钢轨平稳铺设就位，蒙中两国第二条跨境铁路——嘎顺苏海图至甘其毛都铁路铺轨全部完成，为全线2027年按期开通运营奠定了坚实基础。
+
+由“额尔登斯塔旺陶勒盖”股份公司出资的上述建设工程于去年5月开工。目前，项目由中国铁建大桥局、蒙古国塔旺陶拉盖铁路公司以及蒙古国国内分包企业共同完成。
+
+蒙中第二条跨境铁路线路同时铺设蒙中两国两套轨距，即1520毫米宽轨与1435毫米标准轨，钢轨、轨枕全部采用中国制造，全线铺轨总里程约33.5公里。铁路通车后，蒙中列车可直接过境，无需换轮或换装，蒙方宽轨列车可直达中国境内的甘其毛都站，中方准轨列车可直达蒙方嘎顺苏海图站，口岸通关时间将进一步压缩。
+
+嘎顺苏海图—甘其毛都口岸跨境铁路建成投入运营后，每年货物运输能力将达到3000万吨，有望进一步提升塔旺陶拉盖矿区群矿产品的出口能力。这对于保障蒙古国出口运输稳定、促进区域物流发展具有重要意义。
+
+此外，矿业企业通过铁路直接接入铁路运输网络，可减少货物换装环节，降低运输成本和时间，同时提高出口产品的市场竞争力。按计划，铁路测试、调试及验收工作将有序开展，并于2027年4月正式启动试运行。
+
+据悉，嘎顺苏海图铁路至甘其毛都是蒙中两国继1956年扎门乌德至二连浩特铁路通车后，时隔近70年建设的第二条跨境铁路。
+
+
+---
 ### 双方讨论国防领域合作新机遇
 
 *2026-12-16 02:34｜Myagmardulam S*
 
 蒙通社乌兰巴托12月16日电，据蒙古国国防部新闻办消息，蒙韩两国国防部间第14次磋商会议于本月15日在韩国举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FsnG6X5sfvs3Pqw2VVN2vGNOb2RTGLSoQZM3M8I7qH.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 据蒙古国国防部新闻办消息，蒙韩两国国防部间第14次磋商会议于本月15日在韩国举行。蒙古国国防部行政管理局局长米·巴特呼亚格率团以及韩国国防部国际政策局副局长柳润相（音译）率团共同出席本次磋商会议。
 
@@ -194,145 +310,11 @@
 
 
 ---
-### 国际劳工组织任命蒙古国及中国事务局新任局长
-
-*2026-12-15 09:45｜Munkhtuul Banzragch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
-
-蒙通社乌兰巴托12月15日电， 国际劳工组织负责蒙古国和中国事务的局长米哈伊尔·普什金于12月15日向蒙古国外长巴·巴特策策格递交国书，并正式履新。
-
-蒙古国外长巴·巴特策策格对国际劳工组织长期以来在完善蒙古国劳动法律制度、促进体面就业方面提供的技术支持和政策援助表示感谢。
-
-她特别指出，蒙古国国家大呼拉尔已于今年10月批准了国际劳工组织第81号《劳动监察公约》和第129号《农业劳动监察公约》。此外，她表示，希望在《2023—2027年体面劳动国别计划》框架下，进一步扩大双方在职业技能培养、促进青年就业等领域的合作。
-
-米哈伊尔·普什金表示，将与蒙古国政府及有关机构保持密切合作，持续推进目前正在实施的各项项目和计划。
-
-据悉，米哈伊尔·普什金毕业于莫斯科国立大学，获哲学和政治学硕士及博士学位。他的职业生涯始于挪威劳动与社会事务部，曾担任国际劳工组织莫斯科办事处副主任，并于2024年至2026年担任国际劳工组织负责东欧和中亚国家事务的局长。
-
-
----
-### 蒙古国总理会见日本驻蒙古国大使
-
-*2026-12-15 09:27｜Myagmardulam S*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FsnG6X5sfvs3Pqw2VVN2vGNOb2RTGLSoQZM3M8I7qH.jpg&q=75"></div>
-
-蒙通社乌兰巴托12月15日电， 蒙古国总理尼·乌其日勒于本月15日会见了即将离任的日本驻蒙古国大使井川原贤。
-
-会见中，蒙古国总理对井川原贤大使为推动两国合作关系发展所作出的贡献表示衷心感谢。总理尼·乌其日勒指出，在井川原贤大使任职期间，蒙日两国“促进和平与繁荣的特别战略伙伴关系”进一步得到巩固，双方政治互信不断增强，高层及高级别对话持续深化，两国民间交流也日益扩大。
-
-双方指出，2025年，日本天皇皇后两陛下首次对蒙古国进行国事访问，成为两国关系史上的重要历史性事件。总理提到，自此次历史性访问以来，日本赴蒙旅游的人数增长了30%，并表示相信两国在贸易、投资、商业及人文领域关系今后更加得以扩大。
-
-今年9月，蒙古国总理尼·乌其日勒对日本进行正式访问，并会见了日本首相高市早苗。访问期间，双方签署并确认了关于“成吉思汗”国际机场扩建项目的《换文》及《贷款协议》。该机场最初规划的年旅客接待能力为170万人次，但2025年接待旅客达250万人次，吞吐量增长了48%。
-
-总理对日本历届政府和日本人民长期以来在巩固蒙古国民主制度、支持社会经济发展方面给予的坚定支持表示感谢。总理还表示，高度评价井川原贤大使在任期内所实施的各项项目、计划及无偿援助，以及其为深化两国关系所作出的切实贡献。
-
-
----
-### 工业领域总产值增长54.9%
-
-*2026-12-15 08:15｜lkhavgadulam*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FW12lUbhWZK82Qmm7at3MkScreenshot%2B2026-12-15%2B161526.png&q=75"></div>
-
-蒙通社乌兰巴托12月15日电，据国家统计总局消息， 根据今年前11个月的初步统计数据，蒙古国工业领域生产总值达到73.5万亿图格里克，同比增加54.9%，增幅26.1万亿图格里克。
-
-工业产值增长主要得益于采矿和采石业增长65.2%，增加24.3万亿图格里克，以及制造业增长19%，增幅1.4万亿图格里克。
-
-今年前11个月，采矿和采石业生产总值增至61.6万亿图格里克。其中，金属矿石开采业增长63.1%，增加13.1万亿图格里克；硬煤和褐煤开采业增长72.8%，增幅10.5万亿图格里克。
-
-在采矿和采石业中，褐煤、铁矿石、铜精矿（金属含量）、萤石、萤石精矿以及原煤的实物产量同比增长了4%—43.8%；而铁矿石、原油、未精炼黄金、锌精矿和银精矿的产量则下降了5.8%—33.2%。
-
-在制造业领域，金属坯料、面粉、工业酒精、液态牛奶、精梳羊绒、 水泥、石灰以及羊绒针织品等主要产品的实物产量同比增长了0.7%—38%。同时，水、饮料及果汁、白酒、阴极铜、畜肉、卷烟以及煤炭压块燃料等主要产品的产量下降了1.3%—67.9%。
-
-同期，工业产品销售额达到77.9万亿图格里克，同比增长47.6%，增幅25.1万亿图格里克。其中，采矿业销售额增长58%，增加23.7万亿图格里克，是推动销售额增长的主要因素。
-
-采矿和采石业产品销售额同比增长58%，增加23.7万亿图格里克。其中，金属矿石开采业销售额增长60.1%，增幅14.4万亿图格里克；硬煤和褐煤开采业销售额增长60.6%，增幅8.5万亿图格里克。
-
-根据今年前11个月的初步统计数据，蒙古国对国外市场的工业产品销售额达到59.7万亿图格里克，其中57.8万亿图格里克来自采矿和采石业。在矿业产品对外销售额中，煤炭占36.4%，金属矿石占59%，原油占1.6%，其他矿产开采业占3%。
-
-
----
-### 国家预算收入及援助总额达到33.2万亿图格里克
-
-*2026-12-15 06:20｜lkhavgadulam*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FsnG6X5sfvs3Pqw2VVN2vGNOb2RTGLSoQZM3M8I7qH.jpg&q=75"></div>
-
-蒙通社乌兰巴托12月15日电， 根据今年前11个月的初步执行数据，蒙古国统一预算收入及援助总额达到33.2万亿图格里克，同比增长20.3%，增幅5.6万亿图格里克。其中，平衡预算收入及援助总额达到28.8万亿图格里克，同比增长12.6%，增幅3.2万亿图格里克。
-
-国家统计局数据政策与统计登记局局长达·奥云比勒格在介绍蒙古国2026年前11个月社会经济主要指标时指出，同期，预算总支出及偿还后的净贷款额达到30.4万亿图格里克，平衡预算赤字为1.6万亿图格里克。
-
-今年前11个月，税收收入达到26.6万亿图格里克，同比增长13.2%，增幅3.1万亿图格里克。其中，增值税收入增长19.1%，增加1万亿图格里克；社会保险收入增长18.3%，增加8983亿图格里克；所得税收入增长10.2%，增加7600亿图格里克。另一方面，消费税收入下降1.7%，减少150亿图格里克。
-
-上述期间，税收收入构成为所得税占30.8%，增值税占24.2%，社会保险收入占21.8%，对外经济活动税收占6.6%，消费税占3.3%，其他各类税收、缴费及规费收入占13.3%。其中，所得税收入中，企业所得税占64.2%，个人所得税占35.8%（该比例包含退税金额）。
-
-今年前11个月，蒙古国统一预算支出及偿还后的净贷款额达到30.4万亿图格里克，同比增长11.1%，增加3万亿图格里克。支出增长主要受到商品和服务支出同比增长15%，增加1.3万亿图格里克；资本性支出增长3.7%，增加2146亿图格里克；经常性转移支付增长12.1%，增加1.3万亿图格里克影响。同期，在预算总支出中，经常性转移支付占39.3%，商品和服务支出占33.3%，资本性支出占19.8%，利息支出占4.5%，补贴占3.1%。
-
-资本性支出达到6万亿图格里克，同比增长3.7%，增幅2146亿图格里克。其中，设备购置支出增长16.5%，增幅753亿图格里克；大修支出增长9.2%，增加277亿图格里克；其他资本性支出增长24.3%，增幅1922亿图格里克。另一方面，建筑物及构筑物支出下降2.9%，减少1211亿图格里克。
-
-
----
-### 环境监测实验室通过认可
-
-*2026-12-15 04:43｜Myagmardulam S*
-
-蒙通社乌兰巴托12月15日电，j据自然环境与气候变化部消息，为了将蒙古国气象与环境监测局所属环境监测实验室纳入统一认可体系，扩大检测分析范围，增加检测指标数量，相关部门对实验室开展了认可评审工作。经此次评估，实验室认可范围内的指标数量增加了30%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG7GX1TFJNm81RFgjXPqPOUntitled.png&q=75"></div>
-
-据自然环境与气候变化部消息，为了将蒙古国气象与环境监测局所属环境监测实验室纳入统一认可体系，扩大检测分析范围，增加检测指标数量，相关部门对实验室开展了认可评审工作。经此次评估，实验室认可范围内的指标数量增加了30%。
-
-蒙古国国家认可中心评估组依据MNS ISO/IEC 17025:2018标准，对实验室的工作环境与设施条件、人力资源、工作人员技能、检测分析方法及质量管理体系进行了评估。评估结果经国家认可中心环境技术委员会会议审议后，决定将环境监测实验室纳入统一认可体系。
-
-会议决定，将相关实验室的认可有效期定为4年。这将有助于提升实验室的技术能力，扩大检测范围，增加检测指标数量，确保检测结果的准确性和可靠性，并进一步完善质量管理体系。
-
-
----
-### 蒙古国家男子篮球队世界排名上升六位
-
-*2026-12-15 04:25｜Munkhtuul Banzragch*
-
-蒙通社乌兰巴托12月15日电，国际篮球联合会（FIBA）日前公布了2026年度最后一期世界排名。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FG60B6l713nI1lm54tarSA%E5%B0%94%E6%B1%97.png&q=75"></div>
-
-国际篮球联合会（FIBA）日前公布了2026年度最后一期世界排名。
-
-为争取获得2029年男篮亚洲杯预选赛的参赛资格，蒙古国男子国家篮球队上个月在主场进行了三场比赛，并全部战胜对手。受此影响，根据FIBA最新公布的世界排名，蒙古国男子国家篮球队上升了六个名次。
-
-由此，“草原蓝狼”首次跻身世界前100名，位列第99位，创造了球队历史上的最好成绩。
-
-蒙古国国家男子篮球队于2022年11月首次进入FIBA世界排名，当时以81.8分位列世界第106位。根据FIBA公布的最新排名，蒙古国队成为世界排名上升幅度最大的五支球队之一。此外，蒙古国队在亚洲排名中也上升至第22位。
-
-目前，蒙古国队已成功跻身男篮亚洲杯预选赛的24支参赛队伍之列。接下来，球队的目标是晋级亚洲杯正赛，并将与亚洲各强队展开角逐。
-
-截至目前，FIBA尚未正式公布本届赛事的具体举办日期及赛程安排。
-
-
----
-### 蒙古人当选亚洲举重联合会执委会委员
-
-*2026-12-15 03:51｜lkhavgadulam*
-
-蒙通社乌兰巴托12月15日电，在卡塔尔首都多哈举行的亚洲举重联合会代表大会上，蒙古国举重联合会秘书长、国际举重裁判员鲁·奥德格日勒当选亚洲举重联合会执委会11名委员之一。 在执委会委员选举投票中，共...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F1FMf36F4wUTXztXht1vzGimage-d3d486ed-e7fe-45e6-910b-5de1f2f7d2d8.jpeg&q=75"></div>
-
-在卡塔尔首都多哈举行的亚洲举重联合会代表大会上，蒙古国举重联合会秘书长、国际举重裁判员鲁·奥德格日勒当选亚洲举重联合会执委会11名委员之一。
-
-在执委会委员选举投票中，共有来自43个国家的代表参加，其中39名代表投票支持鲁··奥德格日勒，获得最高票数；1名代表投了反对票，另有3张选票被认定为无效票。在此之前，鲁·奥德格日勒曾连续四年担任亚洲举重联合会技术委员会委员，同时也是国际举重联合会创新委员会委员。
-
-亚洲举重联合会执委会由来自蒙古国、日本、土库曼斯坦、中国台湾、印度尼西亚、朝鲜、东帝汶、伊朗、约旦、叙利亚和黎巴嫩的11个国家和地区代表组成。此外，卡塔尔籍人士穆罕默德·优素福·阿尔马纳将在未来四年担任亚洲举重联合会主席，沙特阿拉伯代表穆罕默德·艾哈迈德·阿尔哈比将担任秘书长。2026年至2030年期间，该联合会将设一名第一副主席和六名副主席，共同开展相关工作。
-
-
----
 ### 蒙古国迎来第100万名外国游客
 
 *2026-12-09 07:20｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FsnG6X5sfvs3Pqw2VVN2vGNOb2RTGLSoQZM3M8I7qH.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月9日电， 蒙古国首次实现了一年内接待100万名外国游客的目标。12月8日，蒙古国迎来了来自韩国的金苏众（音译），他成为蒙古国2026年度第100万名外国游客。
 
@@ -354,7 +336,7 @@
 
 蒙通社乌兰巴托12月11日电，12月4日至6日，ENJOY AI 2026全球总决赛暨横店影视AI科技嘉年华在中国浙江省横店举办，世界81个国家和地区的青少年选手通过人工智能与科技技能展开激烈角逐。代表蒙古国参加本届比赛的蒙古国第11普通教育学校的学生再创佳绩，超越以往成绩，在世界舞台上取得了历史性突破。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FsnG6X5sfvs3Pqw2VVN2vGNOb2RTGLSoQZM3M8I7qH.jpg&q=75"></div>
 
 蒙古学生在ENJOY AI 2026全球总决赛中夺得金牌
 
@@ -370,7 +352,7 @@
 
 *2026-12-01 12:12｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2F1FMf36F4wUTXztXht1vzGimage-d3d486ed-e7fe-45e6-910b-5de1f2f7d2d8.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FsnG6X5sfvs3Pqw2VVN2vGNOb2RTGLSoQZM3M8I7qH.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月1日电， 蒙古国科学院中国研究中心揭牌仪式今日在该科学院所属研究机构新综合大楼举行。
 
@@ -400,7 +382,7 @@
 
 *2026-11-30 03:47｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FsnG6X5sfvs3Pqw2VVN2vGNOb2RTGLSoQZM3M8I7qH.jpg&q=75"></div>
 
 蒙通社乌兰巴托11月30日电， 据成吉思汗国家博物馆消息，在“散落世界各地的蒙古文化遗产”项目框架下，蒙方对俄罗斯国立东方艺术博物馆收藏的蒙古艺术品进行了系统研究，并出版了《俄罗斯国立东方艺术博物馆藏蒙古艺术品》一书。
 
@@ -416,7 +398,7 @@
 
 *2026-12-14 10:01｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FsnG6X5sfvs3Pqw2VVN2vGNOb2RTGLSoQZM3M8I7qH.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月14日电， 蒙古国邮政股份有限公司正式发行了以“蒙古皮革艺术”为主题的1套8枚邮票。为纪念 “青铜鹿” 蒙古皮革艺术协会成立10周年而发行的邮票首发仪式于12月13日在“成吉思汗”国家博物馆举行。
 
@@ -434,7 +416,7 @@
 
 蒙通社乌兰巴托12月7日电，据蒙古国总统2026年1月24日签署的《关于发展和推广蒙古骆驼文化》的第11号命令，冬季骆驼文化遗产节暨第六届全国牧驼人大会将于2027年1月24日至25日在南戈壁省达兰扎德嘎德县举行。上述活动筹备工作组于12月2日在国家宫召开了会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FsnG6X5sfvs3Pqw2VVN2vGNOb2RTGLSoQZM3M8I7qH.jpg&q=75"></div>
 
 冬季骆驼文化遗产节暨第六届全国牧驼人大会将在南戈壁省举行
 
@@ -450,7 +432,7 @@
 
 *2026-12-05 06:21｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FsnG6X5sfvs3Pqw2VVN2vGNOb2RTGLSoQZM3M8I7qH.jpg&q=75"></div>
 
 蒙通社乌兰巴托12月5日电 ，为庆祝中国传统饮食文化列入联合国教科文组织人类非物质文化遗产代表作名录，12月5日，乌兰巴托中国文化中心与中国中央广播电视总台乌兰巴托记者站联合举办“中国味道”美食活动。
 
@@ -459,6 +441,44 @@
 中国驻蒙古国大使馆参赞、乌兰巴托中国文化中心主任李峙在致辞中表示，中国烹饪技艺源远流长，植根于中华文明深厚的文化底蕴。中国饮食文化讲究顺应自然规律和时令变化，注重五味调和、保持食材本味以及精准掌握烹饪火候。同时，也强调人与自然和谐共生，以及人们通过饮食表达敬意、共享美食、增进彼此情谊。
 
 据了解，12月1日，联合国教科文组织保护非物质文化遗产政府间委员会第21届常会在中国福建省厦门市举行。会议审议并通过了中国申报的“中餐：中国人民烹饪与享用食物的相关知识和实践”，将其列入联合国教科文组织人类非物质文化遗产代表作名录。
+
+
+---
+### 蒙古国家男子篮球队世界排名上升六位
+
+*2026-12-15 04:25｜Munkhtuul Banzragch*
+
+蒙通社乌兰巴托12月15日电，国际篮球联合会（FIBA）日前公布了2026年度最后一期世界排名。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FsnG6X5sfvs3Pqw2VVN2vGNOb2RTGLSoQZM3M8I7qH.jpg&q=75"></div>
+
+国际篮球联合会（FIBA）日前公布了2026年度最后一期世界排名。
+
+为争取获得2029年男篮亚洲杯预选赛的参赛资格，蒙古国男子国家篮球队上个月在主场进行了三场比赛，并全部战胜对手。受此影响，根据FIBA最新公布的世界排名，蒙古国男子国家篮球队上升了六个名次。
+
+由此，“草原蓝狼”首次跻身世界前100名，位列第99位，创造了球队历史上的最好成绩。
+
+蒙古国国家男子篮球队于2022年11月首次进入FIBA世界排名，当时以81.8分位列世界第106位。根据FIBA公布的最新排名，蒙古国队成为世界排名上升幅度最大的五支球队之一。此外，蒙古国队在亚洲排名中也上升至第22位。
+
+目前，蒙古国队已成功跻身男篮亚洲杯预选赛的24支参赛队伍之列。接下来，球队的目标是晋级亚洲杯正赛，并将与亚洲各强队展开角逐。
+
+截至目前，FIBA尚未正式公布本届赛事的具体举办日期及赛程安排。
+
+
+---
+### 蒙古人当选亚洲举重联合会执委会委员
+
+*2026-12-15 03:51｜lkhavgadulam*
+
+蒙通社乌兰巴托12月15日电，在卡塔尔首都多哈举行的亚洲举重联合会代表大会上，蒙古国举重联合会秘书长、国际举重裁判员鲁·奥德格日勒当选亚洲举重联合会执委会11名委员之一。 在执委会委员选举投票中，共...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FsnG6X5sfvs3Pqw2VVN2vGNOb2RTGLSoQZM3M8I7qH.jpg&q=75"></div>
+
+在卡塔尔首都多哈举行的亚洲举重联合会代表大会上，蒙古国举重联合会秘书长、国际举重裁判员鲁·奥德格日勒当选亚洲举重联合会执委会11名委员之一。
+
+在执委会委员选举投票中，共有来自43个国家的代表参加，其中39名代表投票支持鲁··奥德格日勒，获得最高票数；1名代表投了反对票，另有3张选票被认定为无效票。在此之前，鲁·奥德格日勒曾连续四年担任亚洲举重联合会技术委员会委员，同时也是国际举重联合会创新委员会委员。
+
+亚洲举重联合会执委会由来自蒙古国、日本、土库曼斯坦、中国台湾、印度尼西亚、朝鲜、东帝汶、伊朗、约旦、叙利亚和黎巴嫩的11个国家和地区代表组成。此外，卡塔尔籍人士穆罕默德·优素福·阿尔马纳将在未来四年担任亚洲举重联合会主席，沙特阿拉伯代表穆罕默德·艾哈迈德·阿尔哈比将担任秘书长。2026年至2030年期间，该联合会将设一名第一副主席和六名副主席，共同开展相关工作。
 
 
 ---
@@ -572,7 +592,7 @@
 
 *2026-12-11 09:53｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 我从事自然保护和旅游业工作已有20多年。在这段时间里，通过自身的工作经历，我深刻认识到自然保护工作的价值，以及将自然资源和生物多样性遗产传承给子孙后代的重要性。我所负责的主要工作是推动乌布苏湖盆地国家特别保护区的旅游业朝着生态友好、负责任的方向发展。为此，我一直致力于规划旅游线路、完善露营点布局、提高周边地区居民参与自然保护工作的积极性，以及通过旅游活动宣传和普及自然保护的重要意义。
 
@@ -592,7 +612,7 @@
 
 *2026-12-03 02:35｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月3日电， 我是一名护士。2019年春天，为了远离城市的空气污染和喧嚣，我们家搬到了布尔干省杭嘎勒县生活。我的丈夫是一名蒙古语言文学教师。我们决定搬到草原生活，最主要的原因是为了孩子们的健康。
 
@@ -614,7 +634,7 @@
 
 *2026-12-01 07:11｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月1日电， 有时候，人们会对自己选择的道路产生怀疑。我也曾一度怀疑，自己是否选择了正确的职业。然而，在世界热点地区——南苏丹执行联合国维和行动期间，担任维和部队新闻代表这一职务时，我重新意识到了自己所选择职业的价值，也再次明白了自己当初为何想成为一名记者。
 
@@ -634,7 +654,7 @@
 
 *2026-11-30 10:55｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托11月30日电， 蒙古国冒险摩托车俱乐部的五名成员近日结束了一场为期一个月的中国骑行之旅，累计行驶约14,500公里。以下为本社对该俱乐部成员、旅行家兼数学家达·乌勒吉额尔登的专访。
 
@@ -884,7 +904,7 @@
 
 *2026-12-03 09:58｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月3日电， 蒙古国与阿塞拜疆、吉尔吉斯斯坦、哈萨克斯坦、伊朗、塔吉克斯坦、土耳其和乌兹别克斯坦等国家共同申报的“传统擀毡技艺”被列入联合国教科文组织《人类非物质文化遗产代表作名录》。
 
@@ -904,7 +924,7 @@
 
 *2026-12-03 02:18｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月3日电， 蒙古国科学院考古研究所12月2日在“成吉思汗”国家博物馆举办了一场特别展览。展览以首次根据被列入联合国教科文组织《世界遗产名录》的诺彦乌拉山匈奴贵族墓葬群中出土的120余件纺织品样本为基础，向公众展示了距今约2000年的珍贵纺织文物。
 
@@ -928,7 +948,7 @@
 
 *2026-12-02 02:53｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月2日电， 联合国教科文组织保护非物质文化遗产政府间委员会第21届常会于11月30日在中国厦门开幕。
 
@@ -948,7 +968,7 @@
 
 蒙通社乌兰巴托11月29日电，“Ji Yu”舞蹈俱乐部“草原之少女”舞蹈团在国际舞蹈赛事中再创佳绩，夺得世界冠军金牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 “草原之少女”舞蹈团第三次夺得世界冠军
 
@@ -970,7 +990,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌兰巴托11月29日电，蒙古国“Royal Dance”舞团在2026年世界拉丁编排舞锦标赛中夺冠，再次荣获冠军奖杯。此次夺冠巩固了去年的优异成绩，成为两届世界冠军，提升了蒙古国在国际舞蹈体育舞台上的声誉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 “Royal Dance”舞团在世界拉丁编排舞锦标赛中夺冠
 
@@ -1194,57 +1214,83 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 
 ---
-### 支持关于向民众分配奥尤陶勒盖矿床2027年收益的法案
+### 国际劳工组织任命蒙古国及中国事务局新任局长
 
-*2026-12-15 02:39｜Munkhtuul Banzragch*
+*2026-12-15 09:45｜Munkhtuul Banzragch*
 
-蒙通社乌兰巴托12月15日电，蒙古国国家大呼拉尔蒙古人民党党团在本月14日举行的会议上，审议了关于向民众分配蒙古方从奥尤陶勒盖矿床2027年应获得的收益的法律草案，并支持将该法案列为紧急议案提交国家大呼拉尔审议。 与此同时，负责研究国有企业治理、改革及所有权政策相关问题的工作组公布了其研究意见。议员们听取了工作组的报告并发表意见，随后支持对相关法律草案进行审议。
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+蒙通社乌兰巴托12月15日电， 国际劳工组织负责蒙古国和中国事务的局长米哈伊尔·普什金于12月15日向蒙古国外长巴·巴特策策格递交国书，并正式履新。
 
-支持关于向民众分配奥尤陶勒盖矿床2027年收益的法案
+蒙古国外长巴·巴特策策格对国际劳工组织长期以来在完善蒙古国劳动法律制度、促进体面就业方面提供的技术支持和政策援助表示感谢。
 
-国家大呼拉尔蒙古人民党党团在本月14日举行的会议上，审议了关于向民众分配蒙古方从奥尤陶勒盖矿床2027年应获得的收益的法律草案，并支持将该法案列为紧急议案提交国家大呼拉尔审议。 与此同时，负责研究国有企业治理、改革及所有权政策相关问题的工作组公布了其研究意见。议员们听取了工作组的报告并发表意见，随后支持对相关法律草案进行审议。 最后，议员们提出了以下建议：
+她特别指出，蒙古国国家大呼拉尔已于今年10月批准了国际劳工组织第81号《劳动监察公约》和第129号《农业劳动监察公约》。此外，她表示，希望在《2023—2027年体面劳动国别计划》框架下，进一步扩大双方在职业技能培养、促进青年就业等领域的合作。
 
-关于投资资金的使用： 通过投资筹集的资金不应上缴国家预算，而应直接用于相关企业具有较高效益的项目及投资活动。
+米哈伊尔·普什金表示，将与蒙古国政府及有关机构保持密切合作，持续推进目前正在实施的各项项目和计划。
 
-关于能源战略性企业的国有股权： 国家在能源战略性企业中的持股比例不得低于66.7%。
-
-关于额尔登特矿业公司的股息分配： 进一步明确向公民发行优先股的相关程序，以便将额尔登特矿业公司24%的股息收益平等分配给全体公民。
+据悉，米哈伊尔·普什金毕业于莫斯科国立大学，获哲学和政治学硕士及博士学位。他的职业生涯始于挪威劳动与社会事务部，曾担任国际劳工组织莫斯科办事处副主任，并于2024年至2026年担任国际劳工组织负责东欧和中亚国家事务的局长。
 
 
 ---
-### 蒙古国队在世界记忆锦标赛中斩获66枚奖牌
+### 蒙古国总理会见日本驻蒙古国大使
 
-*2026-12-14 11:26｜lkhavgadulam*
+*2026-12-15 09:27｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
-蒙通社乌兰巴托12月14日电， 世界记忆力运动理事会于12月11日至13日在越南胡志明市举办了第35届世界锦标赛，蒙古国国家队夺得66枚奖牌和4座奖杯，并以团体总成绩荣获冠军。
+蒙通社乌兰巴托12月15日电， 蒙古国总理尼·乌其日勒于本月15日会见了即将离任的日本驻蒙古国大使井川原贤。
 
-来自25个国家的282名选手经过为期三天的激烈角逐，在考验视觉记忆和听觉记忆能力的10个比赛项目中决出优胜者。蒙古国派出44名运动员参赛，由国际裁判、教练员巴·巴桑道尔吉、欧·森格萨木丹和额·额尔登满达赫带队。蒙古国队共获得66枚奖牌，其中包括23枚金牌、19枚银牌和24枚铜牌，此外还斩获4座奖杯，在团体总成绩中取得绝对领先。
+会见中，蒙古国总理对井川原贤大使为推动两国合作关系发展所作出的贡献表示衷心感谢。总理尼·乌其日勒指出，在井川原贤大使任职期间，蒙日两国“促进和平与繁荣的特别战略伙伴关系”进一步得到巩固，双方政治互信不断增强，高层及高级别对话持续深化，两国民间交流也日益扩大。
 
-蒙古国队累计获得23,244分，这是蒙古国队第八次夺得世界记忆锦标赛团体冠军。在本届赛事的突出成绩中，国际特级大师奥·纳兰祖拉在10个比赛项目的总成绩中以8,366分位居所有参赛选手之首，成为世界记忆锦标赛双冠王。此外，蒙古国分别派出由蒙古国选手组成的蒙古国队和澳大利亚队参赛，两支队伍包揽团体总成绩世界第一名和第二名。同时，国际特级大师嘎·额尔登格日勒在五分钟“历史事件”项目中，成功记忆并准确复述170项历史事件，打破了保持七年之久的世界纪录。国际特级大师额·乌利讷朝勒孟则在五分钟“快速数字马拉松”项目中，准确记忆636位数字，刷新了保持八年之久的世界纪录。
+双方指出，2025年，日本天皇皇后两陛下首次对蒙古国进行国事访问，成为两国关系史上的重要历史性事件。总理提到，自此次历史性访问以来，日本赴蒙旅游的人数增长了30%，并表示相信两国在贸易、投资、商业及人文领域关系今后更加得以扩大。
 
-据了解，蒙古国首次派出两名选手参加老年组比赛。其中，达·钢道勒格尔获得银牌和铜牌，纳·巴特策策格获得铜牌，为蒙古国赢得了该组别历史上的首个奖牌。
+今年9月，蒙古国总理尼·乌其日勒对日本进行正式访问，并会见了日本首相高市早苗。访问期间，双方签署并确认了关于“成吉思汗”国际机场扩建项目的《换文》及《贷款协议》。该机场最初规划的年旅客接待能力为170万人次，但2025年接待旅客达250万人次，吞吐量增长了48%。
+
+总理对日本历届政府和日本人民长期以来在巩固蒙古国民主制度、支持社会经济发展方面给予的坚定支持表示感谢。总理还表示，高度评价井川原贤大使在任期内所实施的各项项目、计划及无偿援助，以及其为深化两国关系所作出的切实贡献。
 
 
 ---
-### 总理会见新加坡“SGX FX”负责人
+### 工业领域总产值增长54.9%
 
-*2026-12-14 10:53｜Munkhtuul Banzragch*
+*2026-12-15 08:15｜lkhavgadulam*
 
-蒙通社乌兰巴托12月14日电，蒙古国总理尼·乌其日勒会见了新加坡交易所外汇业务部门（SGX FX）负责人。
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+蒙通社乌兰巴托12月15日电，据国家统计总局消息， 根据今年前11个月的初步统计数据，蒙古国工业领域生产总值达到73.5万亿图格里克，同比增加54.9%，增幅26.1万亿图格里克。
 
-蒙古国总理尼·乌其日勒会见了新加坡交易所外汇业务部门（SGX FX）负责人。
+工业产值增长主要得益于采矿和采石业增长65.2%，增加24.3万亿图格里克，以及制造业增长19%，增幅1.4万亿图格里克。
 
-2026年12月1日，蒙古国中央银行、蒙古证券交易业主协会、乌兰巴托证券交易所与新加坡交易所（SGX FX）签署了合作备忘录。
+今年前11个月，采矿和采石业生产总值增至61.6万亿图格里克。其中，金属矿石开采业增长63.1%，增加13.1万亿图格里克；硬煤和褐煤开采业增长72.8%，增幅10.5万亿图格里克。
 
-各方表示，此次合作将为推动蒙古国外汇市场与国际标准接轨、维护图格里克汇率稳定、吸引外商投资以及帮助企业规避汇率波动风险创造有利条件。
+在采矿和采石业中，褐煤、铁矿石、铜精矿（金属含量）、萤石、萤石精矿以及原煤的实物产量同比增长了4%—43.8%；而铁矿石、原油、未精炼黄金、锌精矿和银精矿的产量则下降了5.8%—33.2%。
 
-与国际上享有较高声誉的证券交易所开展合作，是提升蒙古图格里克流动性、吸引投资的重要机遇。业内专家指出，新加坡证券交易所选择蒙古国作为合作对象，标志着蒙古国货币政策和金融市场逐步与国际标准接轨迈出了重要一步，同时也为蒙古企业在新加坡证券交易所和纳斯达克实现双重上市开辟了新的渠道。
+在制造业领域，金属坯料、面粉、工业酒精、液态牛奶、精梳羊绒、 水泥、石灰以及羊绒针织品等主要产品的实物产量同比增长了0.7%—38%。同时，水、饮料及果汁、白酒、阴极铜、畜肉、卷烟以及煤炭压块燃料等主要产品的产量下降了1.3%—67.9%。
+
+同期，工业产品销售额达到77.9万亿图格里克，同比增长47.6%，增幅25.1万亿图格里克。其中，采矿业销售额增长58%，增加23.7万亿图格里克，是推动销售额增长的主要因素。
+
+采矿和采石业产品销售额同比增长58%，增加23.7万亿图格里克。其中，金属矿石开采业销售额增长60.1%，增幅14.4万亿图格里克；硬煤和褐煤开采业销售额增长60.6%，增幅8.5万亿图格里克。
+
+根据今年前11个月的初步统计数据，蒙古国对国外市场的工业产品销售额达到59.7万亿图格里克，其中57.8万亿图格里克来自采矿和采石业。在矿业产品对外销售额中，煤炭占36.4%，金属矿石占59%，原油占1.6%，其他矿产开采业占3%。
+
+
+---
+### 国家预算收入及援助总额达到33.2万亿图格里克
+
+*2026-12-15 06:20｜lkhavgadulam*
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+蒙通社乌兰巴托12月15日电， 根据今年前11个月的初步执行数据，蒙古国统一预算收入及援助总额达到33.2万亿图格里克，同比增长20.3%，增幅5.6万亿图格里克。其中，平衡预算收入及援助总额达到28.8万亿图格里克，同比增长12.6%，增幅3.2万亿图格里克。
+
+国家统计局数据政策与统计登记局局长达·奥云比勒格在介绍蒙古国2026年前11个月社会经济主要指标时指出，同期，预算总支出及偿还后的净贷款额达到30.4万亿图格里克，平衡预算赤字为1.6万亿图格里克。
+
+今年前11个月，税收收入达到26.6万亿图格里克，同比增长13.2%，增幅3.1万亿图格里克。其中，增值税收入增长19.1%，增加1万亿图格里克；社会保险收入增长18.3%，增加8983亿图格里克；所得税收入增长10.2%，增加7600亿图格里克。另一方面，消费税收入下降1.7%，减少150亿图格里克。
+
+上述期间，税收收入构成为所得税占30.8%，增值税占24.2%，社会保险收入占21.8%，对外经济活动税收占6.6%，消费税占3.3%，其他各类税收、缴费及规费收入占13.3%。其中，所得税收入中，企业所得税占64.2%，个人所得税占35.8%（该比例包含退税金额）。
+
+今年前11个月，蒙古国统一预算支出及偿还后的净贷款额达到30.4万亿图格里克，同比增长11.1%，增加3万亿图格里克。支出增长主要受到商品和服务支出同比增长15%，增加1.3万亿图格里克；资本性支出增长3.7%，增加2146亿图格里克；经常性转移支付增长12.1%，增加1.3万亿图格里克影响。同期，在预算总支出中，经常性转移支付占39.3%，商品和服务支出占33.3%，资本性支出占19.8%，利息支出占4.5%，补贴占3.1%。
+
+资本性支出达到6万亿图格里克，同比增长3.7%，增幅2146亿图格里克。其中，设备购置支出增长16.5%，增幅753亿图格里克；大修支出增长9.2%，增加277亿图格里克；其他资本性支出增长24.3%，增幅1922亿图格里克。另一方面，建筑物及构筑物支出下降2.9%，减少1211亿图格里克。
 
 
 ---
@@ -1276,41 +1322,23 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 
 ---
-### 蒙俄两国签署关于实施第三热电站扩建及额金河水电站项目的合作备忘录
+### 支持关于向民众分配奥尤陶勒盖矿床2027年收益的法案
 
-*2026-12-17 08:27｜lkhavgadulam*
+*2026-12-15 02:39｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+蒙通社乌兰巴托12月15日电，蒙古国国家大呼拉尔蒙古人民党党团在本月14日举行的会议上，审议了关于向民众分配蒙古方从奥尤陶勒盖矿床2027年应获得的收益的法律草案，并支持将该法案列为紧急议案提交国家大呼拉尔审议。 与此同时，负责研究国有企业治理、改革及所有权政策相关问题的工作组公布了其研究意见。议员们听取了工作组的报告并发表意见，随后支持对相关法律草案进行审议。
 
-蒙通社乌兰巴托12月17日电 ，值此蒙古国电力系统与俄罗斯联邦电力系统并网运行50周年之际，俄罗斯联邦能源部长谢·叶·齐维廖夫率代表团正在访问蒙古国。
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
-访问期间，俄罗斯代表团于12月16日拜会了蒙古国总理和国家大呼拉尔主席，并与蒙古国能源部长、工业与矿产资源部长举行了正式会谈。
+支持关于向民众分配奥尤陶勒盖矿床2027年收益的法案
 
-此外，蒙古国能源部长巴·奈达拉与俄罗斯联邦能源部长谢·叶·齐维廖夫共同签署了合作备忘录。
+国家大呼拉尔蒙古人民党党团在本月14日举行的会议上，审议了关于向民众分配蒙古方从奥尤陶勒盖矿床2027年应获得的收益的法律草案，并支持将该法案列为紧急议案提交国家大呼拉尔审议。 与此同时，负责研究国有企业治理、改革及所有权政策相关问题的工作组公布了其研究意见。议员们听取了工作组的报告并发表意见，随后支持对相关法律草案进行审议。 最后，议员们提出了以下建议：
 
-该备忘录明确了两国在能源领域现有及未来合作的以下主要方向：
+关于投资资金的使用： 通过投资筹集的资金不应上缴国家预算，而应直接用于相关企业具有较高效益的项目及投资活动。
 
-为满足乌兰巴托市日益增长的电力和热能需求，提高能源供应的可靠性，双方正着手实施第三热电站扩建改造项目，计划新增300兆瓦装机容量。
+关于能源战略性企业的国有股权： 国家在能源战略性企业中的持股比例不得低于66.7%。
 
-根据项目规划，将在高压部分扩建一座50兆瓦机组，同时拆除中压部分现有的4座48兆瓦机组，并在原址新建两座单机容量为125兆瓦的机组。相关设计及工程研究工作也将同步开展。
-
-2026年10月15日，蒙古国“第三热电站”国有股份公司与俄罗斯“Inter RAO Export”公司签署了基本设计编制合同。双方强调，下一步需要进一步加快合同实施进度，并共同推动解决项目所需资金问题。
-
-
----
-### 总理签发关于支持纳税人的行政指令
-
-*2026-12-17 06:33｜lkhavgadulam*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
-
-蒙通社乌兰巴托12月17日电， 12月16日召开的政府例会上 总理签发关于支持纳税人的行政指令。
-
-为进一步推动税收法律法规的落实，提高税务机关向纳税人提供服务的质量和覆盖面，并加大对纳税人的支持力度，蒙古国总理签发了一项行政指令。
-
-财政部长扎·孟德赛汗介绍称，“根据该行政指令，对于小微企业经营者及企业法人，若其欠缴税款不超过1000万图格里克，将不采取冻结银行账户、强制追缴税款等措施，而是通过提供咨询和支持，帮助企业解决相关问题。同时，要求税务机关依据统一税务登记和信息数据库，识别可能产生的风险，提前向纳税人发出通知和提醒，从而减少税务监督检查的范围及次数。”
-
-此外，政府将按照《税法》的规定，允许纳税人将税款缴纳期限最长延长至24个月。对于税务欠款金额较大的企业，政府将通过制定灵活的分期偿还计划，帮助其维持正常经营活动。部长还表示，2027年年初起实施的《税法》修正案将不再设有冻结银行账户的相关规定，而是引入一项新规定，即在企业账户收到的资金流入中，保留30%的资金在账户内。
+关于额尔登特矿业公司的股息分配： 进一步明确向公民发行优先股的相关程序，以便将额尔登特矿业公司24%的股息收益平等分配给全体公民。
 
 
 ---
@@ -1318,7 +1346,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-12-14 06:51｜Munkhtuul Banzragch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙古国代表团出席联合国国际移民组织第117届理事会会议
 
@@ -1328,7 +1356,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-12-11 05:25｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月11日电， 在12月10日召开的国家大呼拉尔会议上，蒙古国总理尼·乌其日勒介绍《关于批准国有企业所有权政策》国家大呼拉尔决议案并发表讲话。
 
@@ -1354,7 +1382,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌兰巴托12月11日电，根据蒙古国总理第233号令，成立了负责巴彦660兆瓦电站项目投资谈判的工作组，由第一副总理扎·恩赫巴亚尔牵头开展工作。 12月9日，投资协议工作组首次会议在经济发展部举...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 巴彦电站660兆瓦电厂投资协议谈判正式启动
 
@@ -1376,7 +1404,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌兰巴托12月11日电，据塔斯社报道，俄罗斯联邦安全会议秘书长谢尔盖·绍伊古日前表示，发展对蒙关系是俄罗斯亚洲外交政策的优先方向，俄方愿意接受蒙古国提出的以优惠价格购买燃料的提议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 绍伊古：俄方愿接受蒙古国以优惠价格购买燃料的提议
 
@@ -1394,7 +1422,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-12-10 09:32｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月10日电， 在联合国水事会议期间，蒙古国总理尼·乌其日勒荣获全球水资源领域领导力奖。
 
@@ -1414,7 +1442,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌兰巴托12月9日电，12月7日，“战时人道主义”国际高级别会议在约旦哈希姆王国举行。蒙古国驻阿拉伯联合酋长国大使、兼驻约旦哈希姆王国大使丹·比扬巴道尔日代表蒙古国出席会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙古国出席“战时人道主义”国际高级别会议
 
@@ -1432,7 +1460,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌兰巴托12月9日电，政府会议批准了《安全——生活保障》2026-2028年跨部门综合行动计划，旨在提高公民安全生活环境标准，完善风险管理体系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 关于改善公民安全生活环境标准和风险管理的行动计划获批
 
@@ -1452,7 +1480,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 蒙通社乌兰巴托12月10日电，首届蒙中地方合作协商会议日前在乌兰巴托举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 首届蒙中地方合作协商会议日前在乌兰巴托举行。
 
@@ -1468,7 +1496,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-12-09 09:20｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月9日电， 国家大呼拉尔秘书长鲁·乌勒吉赛汗于12月9日会见了联合国人口基金（UNFPA）蒙古国事务主任娜迪娅·拉希德女士，以及该基金驻蒙古国代表处负责人杰迪普·维斯瓦斯先生。
 
@@ -1492,7 +1520,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-12-09 02:42｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月9日电，蒙古国、中国、俄罗斯于12月8日在北京举行三国安全事务高级代表会晤。蒙古国家安全委员会秘书宾阿·宾巴扎尔格勒、中共中央政治局委员、中央外办主任王毅，俄罗斯联邦安全会议秘书绍伊古出席了会晤。
 
@@ -1514,7 +1542,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-12-09 02:10｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月9日电， 据外交部新闻办消息，12月7日，蒙古国与加拿大政府间圆桌会议第十一次会议在加拿大渥太华举行。蒙古国外交部国务秘书拉·孟赫图希格率团以及加拿大外交部副部长阿伦·坦加拉杰率团共同出席会议。
 
@@ -1530,7 +1558,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-12-08 09:10｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月8日电， 国家大呼拉尔人类发展与社会政策常设委员会今天与联合国人口基金、国家统计局联合举行政策研讨会，审议了从人口学角度对青年及年轻家庭问题进行调查研究的结论，并就青年发展机遇和未来趋势进行了政策讨论。
 
@@ -1544,7 +1572,7 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 *2026-12-08 07:11｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月8日电， 据国家大呼拉尔新闻办消息，12月7日，蒙古国国家大呼拉尔主席桑·宾巴朝格特会见蒙央行、金融监管委员会、非银行金融机构协会以及相关法律草案工作组负责人，就降低贷款利率、保护消费者权益，以及减少隐性和重复收费等法律监管措施交换了意见。
 
@@ -1560,33 +1588,13 @@ Solo世界舞蹈锦标赛团体舞蹈编排项目冠军
 
 
 ---
-### 国际货币基金组织：为缓解通胀压力，蒙央行有必要进一步收紧货币政策
-
-*2026-12-17 08:09｜Myagmardulam S*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
-
-蒙通社乌兰巴托12月17日电 ， 国际货币基金组织（IMF）于2026年10月8日发布的蒙古国工作组访问声明指出，鉴于通胀压力依然较大，蒙央行有必要进一步收紧货币政策。
-
-根据国际货币基金组织的数据，蒙古国2026年9月的通货膨胀率达到12.9%，超过了蒙央行设定的6%±2%的通胀目标区间。食品价格上涨以及燃油供应中断是推动通胀上升的主要因素。此外，核心通胀率持续上升，通胀预期不断增强，是加大了未来物价上涨的压力。
-
-今年8月，蒙央行将政策利率上调50个基点至12.5%，同时将商业银行法定准备金率上调50个基点至14.5%。然而，IMF提醒，实际利率下降、通胀预期及名义工资上涨导致宽松货币环境。
-
-根据IMF的预测，2026年年底蒙古国通胀率预计将维持在13%左右。到2027年年底，尽管食品和燃油价格涨幅有所放缓，但由于核心通胀上升，整体通胀率预计仍将达到8.5%左右。
-
-此外，IMF指出，2026年预算修正案和2027年预算草案中提出的减税政策、社会福利、政府工作人员工资和养老金上调，以及投资支出扩张，可能在增加预算赤字和债务负担的同时，还加剧通胀风险。
-
-因此，IMF认为，在当前高通胀压力和扩张性预算政策的背景下，蒙央行必要进一步收紧货币政策。IMF还强调，加强蒙央行的运作独立性，并尽快批准《中央银行法》修正案，是对于建立一个独立、负责和高效的中央银行体系至关重要。
-
-
----
 ### 第一副总理兼经济与发展部长会见日本驻蒙大使率团
 
 *2026-12-02 02:03｜Myagmardulam S*
 
 蒙通社乌兰巴托12月2日电，蒙古国第一副总理兼经济与发展部长扎·恩赫巴雅尔于12月1日会见了由日本驻蒙古国大使井川原贤率领的代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 第一副总理兼经济与发展部长会见日本驻蒙大使率团
 
@@ -1908,61 +1916,39 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 
 ---
-### 苏赫巴托尔省：将把温都尔汗机场升级为国际机场
+### 环境监测实验室通过认可
 
-*2026-12-17 09:42｜Munkhtuul Banzragch*
+*2026-12-15 04:43｜Myagmardulam S*
 
-蒙通社巴彦乌尔特12月16日电, 蒙古国计划将“温都尔汗”机场扩建为符合4C级标准的国际机场。
+蒙通社乌兰巴托12月15日电，j据自然环境与气候变化部消息，为了将蒙古国气象与环境监测局所属环境监测实验室纳入统一认可体系，扩大检测分析范围，增加检测指标数量，相关部门对实验室开展了认可评审工作。经此次评估，实验室认可范围内的指标数量增加了30%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
-苏赫巴托尔省：将把温都尔汗机场升级为国际机场
+据自然环境与气候变化部消息，为了将蒙古国气象与环境监测局所属环境监测实验室纳入统一认可体系，扩大检测分析范围，增加检测指标数量，相关部门对实验室开展了认可评审工作。经此次评估，实验室认可范围内的指标数量增加了30%。
 
-蒙古国计划将“温都尔汗”机场扩建为符合4C级标准的国际机场。
+蒙古国国家认可中心评估组依据MNS ISO/IEC 17025:2018标准，对实验室的工作环境与设施条件、人力资源、工作人员技能、检测分析方法及质量管理体系进行了评估。评估结果经国家认可中心环境技术委员会会议审议后，决定将环境监测实验室纳入统一认可体系。
 
-在阿拉伯经济发展科威特基金会提供的无偿援助资金支持下，蒙古国肯特省温都尔汗机场国际化扩建项目正在实施。该项目计划将现有机场升级为符合4C级标准的机场，并建设配套旅客服务综合设施。
-
-目前，科威特“Nabeel Abdul-Raheem Consultants”公司与“PCDP”有限责任公司正联合承担该项目的技术经济论证及设计方案编制咨询工作。
-
-在此期间，项目团队代表与肯特省省长副职巴·温尔朝勒孟以及相关部门和机构负责人、专业人员举行了会谈。双方就项目实施所需的信息进行了交流，并就下一阶段的合作事宜交换了意见。
-
-该项目咨询服务合同将持续至2027年8月6日，合同金额为8万科威特第纳尔，按照签约时的汇率折合约9.3亿图格里克。
+会议决定，将相关实验室的认可有效期定为4年。这将有助于提升实验室的技术能力，扩大检测范围，增加检测指标数量，确保检测结果的准确性和可靠性，并进一步完善质量管理体系。
 
 
 ---
-### 诺姆勒格自然保护区发现约600只马鹿等野生动物
+### 蒙古匈奴墓葬中出土可能源自罗马帝国时期的玻璃杯
 
-*2026-12-17 09:10｜Munkhtuul Banzragch*
+*2026-12-15 03:40｜Myagmardulam S*
 
-蒙通社乌兰巴托12月17日电，为观察和监测周边区域野生动物的迁徙活动，并开展巡查监测工作，诺姆勒格自然保护区管理局的自然保护工作人员于12月8日至11日前往阿勒坦河、德格河、乌斯泰扎嘎及希亚尔特泉水周边地区开展了实地调查。
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+蒙通社乌兰巴托12月15日电， 蒙韩联合考古队日前在蒙古国东北部肯特省的杜尔利格纳尔斯遗址发现了一座距今约2000年的匈奴贵族墓葬，并出土了413件文物。
 
-诺姆勒格自然保护区发现约600只马鹿等野生动物
+由韩国国立中央博物馆、蒙古国科学院考古研究所及蒙古国国家博物馆组成的联合考古队自2023年起对该墓葬进行了为期四年的发掘研究。
 
-为观察和监测周边区域野生动物的迁徙活动，并开展巡查监测工作，诺姆勒格自然保护区管理局的自然保护工作人员于12月8日至11日前往阿勒坦河、德格河、乌斯泰扎嘎及希亚尔特泉水周边地区开展了实地调查。
+据考古学家透露，第160号墓葬包括墓道在内，全长约73米，深达14.5米，是目前蒙古国境内发现的规模最大的匈奴墓葬。
 
-监测期间，工作人员共发现约600只马鹿、200多只狍子以及20多只驼鹿。
+在出土的413件文物中，包括一件可能源自罗马帝国时期的玻璃杯、15件具有类似汉族丧俗风格的玉器，以及银质和水晶装饰的马具等。此外，墓中还发现了带有黄金和青铜装饰的马车残骸及其他珍贵饰品。
 
-诺姆勒格自然保护区管理局呼吁公众，不要为了拍摄野生动物的照片或视频而驾驶车辆或使用机械设备惊扰野生动物，以免给它们造成不必要的干扰和威胁。
+研究人员计划通过化学分析确定这件可能追溯到罗马帝国时期的玻璃杯具体来源。同时，他们还将通过牙齿和头发的DNA检测，进一步鉴定墓主人的性别、年龄，以及其与其他墓葬中埋葬者之间是否存在亲属关系。
 
-
----
-### 东方省：致力于扩大交通物流领域区域合作
-
-*2026-12-17 07:59｜Myagmardulam S*
-
-蒙通社乌兰巴托12月17日电，据蒙通社驻东方省记者报道，由东方省省长沙·余勒率领的代表团在乌兰巴托出席“大图们倡议”东北亚地方合作委员会第13次会议暨物流分委员会第11次会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
-
-据蒙通社驻东方省记者报道，由东方省省长沙·余勒率领的代表团在乌兰巴托出席“大图们倡议”东北亚地方合作委员会第13次会议暨物流分委员会第11次会议。
-
-会议期间，东方省政府行政办公室区域及地方投资、政策规划司司长纳·格日勒策策格以“蒙古国东部地区及东方省交通物流发展与潜力”为题发表了演讲。她介绍了蒙古国东部地区的发展方向、交通物流领域的现状及未来发展机遇，并向国际代表就今后机遇做了介绍。
-
-“大图们倡议”旨在扩大东北亚地区的区域合作，推动经贸、交通及物流等领域交流与合作。
-
-本次会议有来自蒙古国、中国、韩国和俄罗斯的代表出席。此外，蒙古国东方、苏赫巴特尔和色楞格等省代表也出席会议。与会者就扩大区域合作、促进贸易发展以及加快交通物流领域发展等问题深入交换了意见。
+蒙韩考古队认为，上述考古物是重要的证据，体现着在大约2000年前匈奴帝国与包括罗马帝国、汉朝和朝鲜半岛在内的众多国家和地区间有着贸易往来和文化联系。
 
 
 ---
@@ -1970,7 +1956,7 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 *2026-12-14 10:22｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月14日电， 据蒙古国海关总署消息，蒙古国已将公民从自由贸易区免税购买酒精饮料并携带入境的频次，从每月5次调整为每月1次。此举旨在遏制酒精饮料的倒卖行为和非法经营活动。此外，相关部门提议，应在相关法律修正案中明确规定，今后禁止在自由贸易区销售酒精饮料。
 
@@ -1988,7 +1974,7 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 *2026-12-14 10:12｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月14日电， 蒙古国第一条宽轨铁路于1940年在东方省开工建设。在诺门罕战役以及解放战争期间，即1939年至1945年间，这条铁路在保卫蒙古国独立和领土完整方面发挥了重要的战略性作用。
 
@@ -2006,7 +1992,7 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 *2026-12-14 02:35｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月14日电， 将于2026年12月14日至12月20日举行的活动目录：
 
@@ -2046,7 +2032,7 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 蒙通社乌兰巴托12月13日电，首都行政长官兼乌兰巴托市市长必·普日布达格瓦于本月12日考察了丹巴达尔扎热电站建筑工程施工现场。他向相关部门下达了指示，全力加快工程进度，并及时解决所面临的问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 首都行政长官兼乌兰巴托市市长必·普日布达格瓦于本月12日考察了丹巴达尔扎热电站建筑工程施工现场。他向相关部门下达了指示，全力加快工程进度，并及时解决所面临的问题。
 
@@ -2060,7 +2046,7 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 
 *2026-12-12 04:37｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmontsame.next.erxes.io%2Fgateway%2Fread-file%3Fkey%3Derxes-saas%2FfIurynk5XCVJfe2O9IP8aeeeee.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
 
 蒙通社乌兰巴托12月12日电， 蒙古国社会保险总局局长巴·巴特扎尔嘎勒与韩国国民年金公团理事长金成柱签署了谅解备忘录，旨在建立个人信息核实及政府机构间官方信息交换机制，以简化蒙古国公民从韩国国民年金公团领取养老金的相关手续。
 
@@ -2069,3 +2055,21 @@ RE/MAX Mongolia公司3月份销售额达到740亿图格里克，同比增长两�
 根据协定，2007年至2026年期间，蒙古国社会保险基金累计收到409亿图格里克的保险费收入。此外，韩国国民年金公团已向7,234名曾参加韩国养老保险并缴纳保险费的人员退还了共计90亿韩元的保险费。蒙古国社会保险总局表示，在此期间，曾在韩国工作和生活的蒙古国公民中，共有2.39万人参加了养老金保险。
 
 截至2026年6月30日，居住在韩国的70名蒙古国公民中，已有4人领取老年养老金，45人领取遗属养老金。目前，在蒙古国422家企业和机构工作的韩国公民共有864人，并依法缴纳社会保险费。此外，还有13名韩国公民正在领取蒙古国社会保险基金发放的老年养老金。
+
+
+---
+### 蒙古国信息开放度和可及性排名升至全球第九
+
+*2026-12-11 06:45｜Munkhtuul Banzragch*
+
+蒙通社乌兰巴托12月11日电，国际组织“开放数据观察”（Open Data Watch）每两年对全球197个国家统计机构的信息开放度和可及性进行评估。
+
+<div align="center"><img src="https://i3.wp.com/montsame.mn/cn/share-image?w=1200&ssl=1&quality=75"></div>
+
+蒙古国信息开放度和可及性排名升至全球第九
+
+国际组织“开放数据观察”（Open Data Watch）每两年对全球197个国家统计机构的信息开放度和可及性进行评估。
+
+根据2026年评估结果，蒙古国国家统计局获得84分，在全球排名中上升两位，位列第九，同时继续保持东亚地区第二名。
+
+据悉，在此前两年前的评估中，蒙古国国家统计局获得83分，位列全球第十一名、东亚地区第二名。

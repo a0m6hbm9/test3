@@ -1,3 +1,27 @@
+### https://youtube.com/shorts/EyPRWgwErGo
+
+*2026-12-17 14:37｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/EyPRWgwErGo
+
+
+---
+### https://www.facebook.com/share/v/1ESyvrj9bV/
+
+*2026-12-17 14:13｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1ESyvrj9bV/
+
+
+---
+### https://youtu.be/4jhNF5Cnlbg?si=vX4mBR3liWFMeb2e
+
+*2026-12-17 14:09｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/4jhNF5Cnlbg?si=vX4mBR3liWFMeb2e
+
+
+---
 ### https://www.facebook.com/share/r/1EUNCR2mqn/
 
 *2026-12-17 13:58｜Cofacts 真的假的（社群查核資料）*
@@ -1109,37 +1133,3 @@ https://vt.tiktok.com/ZSGuFuMbt/
 *2026-12-17 01:30｜Cofacts 真的假的（社群查核資料）*
 
 否，是有人傳給我的簡訊，我不確定是不是詐騙
-
-
----
-### https://www.youtube.com/shorts/8Wv4Djd78UI
-
-*2026-12-17 00:56｜Cofacts 真的假的（社群查核資料）*
-
-https://www.youtube.com/shorts/8Wv4Djd78UI
-
-
----
-### https://www.facebook.com/share/r/1ShHSpjRcC/
-
-*2026-12-17 00:12｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1ShHSpjRcC/
-
-
----
-### 一個簡單動作，預防阿茲海默、失智、帕金森，長輩每天都該練的接球訓練。簡單的動作就能有效避免阿茲海默症、老人癡呆，還有帕金森氏症！
-
-*2026-12-17 00:06｜Cofacts 真的假的（社群查核資料）*
-
-一個簡單動作，預防阿茲海默、失智、帕金森，長輩每天都該練的接球訓練。簡單的動作就能有效避免阿茲海默症、老人癡呆，還有帕金森氏症！
-
-我朋友的爸爸，七十一歲，被診斷出帕金森氏症前期。我在幫他查資料時發現，連續接球對手眼協調很有幫助，還可以刺激大腦，讓神經突觸重新連結。
-
-所以我把它帶進課程，結果你知道嗎？很多長輩都做得超棒，反而有些三十幾歲的年輕人，一顆都接不到！
-
-所以現在我都叫我爸媽，每天一定要練接球。接球時還可以搭配不同的腳步，順便練到心肺還有腿部的肌力。如果長輩不方便站起來，坐著接球也完全沒問題，對延緩失智，還有預防阿茲海默症、帕金森氏症都會非常有幫助。
-
-趕快分享給家裡的長輩，一起來練吧！每天接球，大腦更年輕，新店 GOODJOB 骨將，歡迎預約體驗課。
-
-GOOD JOB 骨將，預約體驗。

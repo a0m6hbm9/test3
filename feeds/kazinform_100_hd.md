@@ -168,7 +168,7 @@
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -198,7 +198,7 @@
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -279,6 +279,8 @@ Photo credit: Kazakh Transport Ministry
 哈萨克斯坦交通部指出，相关协议的落实将进一步推动“中间走廊”发展，吸引更多亚欧方向货流，并深化哈阿战略伙伴关系。
 
 达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -434,7 +436,7 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -712,6 +714,44 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 
 ---
+### 四名联合国维和人员在叙利亚南部遭以军炮击身亡
+
+*2026-12-17 14:05*
+
+中文
+
+* 分析
+
+14:05, 17 12月 2026
+
+（哈萨克国际通讯社讯）12月16日，以色列军队一枚炮弹击中联合国在戈兰高地的阵地，导致4名来自尼泊尔的维和人员身亡，另有11人受伤。联合国脱离接触观察员部队（UNDOF）向哈通社证实了上述消息。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-17/dc947e30-846f-42df-88a9-0fac757c6cf7.avif?w=1200&ssl=1&quality=75" alt="Image 6: Четыре миротворца ООН погибли при израильском обстреле на юге Сирии"></div><p align="center"><em>Image 6: Четыре миротворца ООН погибли при израильском обстреле на юге Сирии</em></p>
+
+Фото: x.com/ @UNDOF
+
+观察员部队在官方回复中表示，目前有4名伤员在以色列医院接受治疗，其余7人在法瓦尔营地的观察员部队医疗中心接受救治。回复称：
+
+> “观察员部队正密切关注伤员情况，并为其提供必要的医疗救助和支持。”
+
+联合国负责维和事务的副秘书长让-皮埃尔·拉克鲁瓦向遇难者家属致以慰问，称这一天对联合国维和部队而言是“悲剧的一天”。
+
+以色列军方承认一枚以军炮弹击中了联合国阵地，但称此次打击系无意之举。据以方初步调查结果显示，该枚炮弹偏离了预定目标。以色列国防军总参谋长埃亚勒·扎米尔已下令成立特别委员会，彻查事件经过。
+
+尼泊尔政府对本国军人遇难表示谴责，要求展开彻底调查并追究相关责任人。
+
+据叙利亚通讯社（SANA）报道，叙利亚国防部也对炮击维和阵地的行为予以谴责，称此举违反了国际法及1974年叙以部队脱离接触协议。
+
+联合国脱离接触观察员部队强调，将继续依照脱离接触协议履行授权任务，确保联合国人员安全仍是首要任务。
+
+据悉，联合国脱离接触观察员部队成立于1974年，负责监督叙利亚与以色列在戈兰高地履行脱离接触协议，成员包括哈萨克斯坦在内的多国军人。截至发稿时，观察员部队在回复哈通社询问时，尚未明确伤员中是否包含哈萨克斯坦军人。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
 ### 2032年布里斯班奥运会计划将竞赛分项由52个缩减至47个
 
 *2026-12-17 13:43*
@@ -854,7 +894,7 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1034,7 +1074,7 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -1136,7 +1176,7 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1766,7 +1806,135 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+
+
+---
+### 欧盟委员会主席：2027年将成为哈萨克斯坦与欧盟伙伴关系年
+
+*2026-12-16 10:21*
+
+中文
+
+* 分析
+
+10:21, 16 12月 2026
+
+（哈萨克国际通讯社讯）欧盟委员会主席乌尔苏拉·冯德莱恩在二十国集团（G20）峰会期间同哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫举行会谈后指出，2027年将成为哈萨克斯坦与欧盟的伙伴关系年。她表示，此次会谈富有成效。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/e059a35a-9066-4064-8d2d-f6e858a0094d.avif?w=1200&ssl=1&quality=75" alt="Image 6: 2027 жыл Қазақстан мен Еуропа одағының әріптестік жылы болмақ"></div><p align="center"><em>Image 6: 2027 жыл Қазақстан мен Еуропа одағының әріптестік жылы болмақ</em></p>
+
+Фото: Ақорда
+
+据冯德莱恩介绍，明年将围绕深化哈萨克斯坦与欧盟合作举办一系列重要活动。具体而言，双方计划于2027年春季举行欧盟—中亚峰会，并将在保加利亚瓦尔纳市召开互联互通主题峰会。
+
+此外，欧盟委员会主席还透露，她将于2027年4月访问阿斯塔纳。
+
+冯德莱恩在社交平台X上发文表示：
+
+> “我们完全有条件推动交通物流互联互通迈上新台阶，并将双方在关键原材料和清洁能源领域的伙伴关系提升至全新水平！”
+
+此前，托卡耶夫总统在 会见欧盟委员会主席 时，就进一步拓展哈萨克斯坦与欧盟全面伙伴关系深入交换了意见。
+
+达娜 努尔巴克提 编译
+
+
+---
+### 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？
+
+*2026-12-16 09:32*
+
+09:32, 16 12月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫在迈阿密出席二十国集团（G20）峰会第二天期间日程紧凑。托卡耶夫首先出席了关于发展“特朗普国际和平与繁荣之路”（TRIPP）交通项目的联合宣言签署仪式，随后在G20领导人峰会第二阶段会议上发表讲话，并同多位领导人举行双边会晤。
+
+在TRIPP多边宣言签署仪式上，托卡耶夫就阿塞拜疆总统伊利哈姆·阿利耶夫和亚美尼亚总理尼科尔·帕希尼扬的建设性立场表达了看法。
+
+> “我对为实现和平而迈出妥协果敢步伐的朋友们——阿塞拜疆和亚美尼亚领导人怀有崇高敬意。这是我们多年来一直期盼的。哈萨克斯坦一贯支持旨在促成两个友好国家实现和解的任何努力。我们曾多次提供平台，供两国外长开展直接谈判。”托卡耶夫说。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/3087e0b9-8965-4ad1-88e3-a507900af5ab.webp?w=1200&ssl=1&quality=75" alt="Image 1: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 1: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+Фото: Ақорда
+
+托卡耶夫表示，哈萨克斯坦准备增加经由“特朗普路线”的货运量，这将为“中间走廊”的发展注入新动力。
+
+> “此外，我们还可以直接参与‘特朗普路线’的开发。我们的大型企业已准备好承担铁路和公路建设工作，同时还能供应机车车辆、铁路所需设备及建筑材料。不仅如此，如有需要，我们愿在阿斯塔纳设立区域协调办公室，统筹参与各方的工作。这一战略平台将有助于促进区域互联互通、吸引投资，并推动中亚与高加索基础设施建设。”
+
+仪式最后，托卡耶夫向美国总统唐纳德·特朗普授予了哈萨克斯坦最高国家奖章——“金鹰”勋章。托卡耶夫谈及这一勋章的寓意时表示，在哈萨克斯坦人民的认知中，雄鹰象征着自由、强大力量与崇高精神。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/8e8c0067-42a4-4582-a093-2abc99e6075e.webp?w=1200&ssl=1&quality=75" alt="Image 2: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 2: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+美国总统特朗普特别强调了哈萨克斯坦和乌兹别克斯坦对这条计划于2027年正式开通的交通路线所作的贡献。
+
+> “我很高兴地宣布，哈萨克斯坦和乌兹别克斯坦这两个伟大的国家已承诺投入超过3.5亿美元，用于‘特朗普路线’沿线铁路及其他重大基础设施建设，并确保至少1100万吨的货运量。1100万吨是一个极其庞大的规模。我要感谢托卡耶夫总统和米尔济约耶夫总统作出这些重要承诺。我们将携手确保这一繁荣经济区取得成功，造福各方民众。”特朗普说。
+
+阿塞拜疆总统阿利耶夫在谈及“特朗普路线”框架下的后续合作时表示：
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/60baf33a-ca8e-482c-97ee-b719f2cfb4c6.webp?w=1200&ssl=1&quality=75" alt="Image 3: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 3: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+> “我认为，为了不浪费时间，将我们即将签署的项目、这份政治宣言——即特朗普宣言转化为实际行动，应当考虑成立一个常设工作组，即某种咨询委员会。为了确保这一进程在短期内顺利推进，有必要定期召开该咨询委员会的会议，或许每年至少一次，审议与贸易、技术和政治发展相关的所有问题。”
+
+土耳其总统雷杰普·塔伊普·埃尔多安表示完全支持TRIPP倡议。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/27dc0f57-b791-4506-8add-40ceb015aab4.webp?w=1200&ssl=1&quality=75" alt="Image 4: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 4: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+> “这是一个契合我们在南高加索问题上立场与愿景的项目。对此我们毫无疑问。核心目标是实现阿塞拜疆与亚美尼亚之间的持久和平，今后我们也将继续支持这一方向上的所有倡议。TRIPP项目意义重大，因为它有助于加强地区国家间的联系，这与我们推动全区域交通物流互联互通的理念高度一致。”埃尔多安说。
+
+阿塞拜疆总统阿利耶夫、亚美尼亚总理帕希尼扬、土耳其总统埃尔多安以及乌兹别克斯坦总统沙夫卡特·米尔济约耶夫出席了TRIPP仪式。
+
+托卡耶夫还在由特朗普主持的G20峰会“丰富的能源资源”专场会议上发言，向与会者阐述了哈萨克斯坦在全球能源安全问题上的立场。
+
+> “欧盟进口石油的约13%以及全球铀产量的约40%来自哈萨克斯坦。仅去年一年，哈萨克斯坦就提供了美国核电工业所需铀的28%。我们与雪佛龙、埃克森美孚、埃尼、壳牌、道达尔能源等石油巨头，以及中国和俄罗斯企业开展的长期合作清楚表明，长期投资与互信能够带来怎样的成果。”托卡耶夫说。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/2a82a174-9e2f-47eb-8e8f-9158078b6f05.webp?w=1200&ssl=1&quality=75" alt="Image 5: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 5: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+谈及本国能源部门发展规划，托卡耶夫表示：
+
+> “哈萨克斯坦的目标是在2029年前确保国内储备的可靠性，并全面满足电力需求。为此，我们已启动发电厂和电网现代化改造，推广应用‘清洁煤’技术，扩大太阳能和风能利用规模，并规划建设核电站，同时也在研究小型模块化反应堆的潜力。为防范未来可能出现的核燃料短缺，我们计划建立150吨铀的国家战略储备。”
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/025e1003-07ce-43b1-92a7-49f1df3b297f.webp?w=1200&ssl=1&quality=75" alt="Image 6: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？"></div><p align="center"><em>Image 6: 签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</em></p>
+
+此外，托卡耶夫建议G20将水安全与能源安全作为整体性议题统筹研究，并表示哈方愿分享中亚地区积累的经验。
+
+中国、英国、日本、巴西、墨西哥、韩国等国领导人也在该场会议上发了言。
+
+托卡耶夫在G20峰会第二天会见了欧盟委员会主席乌尔苏拉·冯德莱恩，强调深化同主要经贸伙伴欧盟的战略伙伴关系。冯德莱恩指出，应稳步落实已达成的协议，为哈萨克斯坦与欧洲国家的伙伴关系充实新内涵。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/c1348808-8f07-4fa7-a410-9e97c637e0c8.webp?w=1200&ssl=1&quality=75" alt="Image 7: 2027 жыл Қазақстан мен Еуропа одағының әріптестік жылы болмақ"></div><p align="center"><em>Image 7: 2027 жыл Қазақстан мен Еуропа одағының әріптестік жылы болмақ</em></p>
+
+在与法国总统埃马纽埃尔·马克龙会晤时，托卡耶夫重点谈及在能源、工业、农业、制药、人工智能及数字化领域深化合作的机遇。马克龙高度评价双边关系发展势头，认为进一步巩固合作潜力巨大。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/614671fe-1873-470d-ab91-1ae4779bad1a.webp?w=1200&ssl=1&quality=75" alt="Image 8: Президенттер"></div><p align="center"><em>Image 8: Президенттер</em></p>
+
+托卡耶夫还同英国首相安迪·伯纳姆举行会晤，就能源、关键矿产、先进技术和人工智能领域的投资合作前景交换意见。会晤结束时，双方确认愿加强两国战略伙伴关系，并商定在双方方便的时候安排互访。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/b34ab7bf-8249-4ddd-af0b-1bd8ed2e8e7c.webp?w=1200&ssl=1&quality=75" alt="Image 9: Энди Бёрнем"></div><p align="center"><em>Image 9: Энди Бёрнем</em></p>
+
+
+---
+### 叶尔兰·卡林主持召开世界和传统宗教领袖大会专题工作会议
+
+*2026-12-15 22:25*
+
+中文
+
+* 分析
+
+22:25, 15 12月 2026
+
+(哈萨克国际通讯社讯) 据哈萨克斯坦总统府消息，哈萨克斯坦共和国副总统叶尔兰·卡林日前主持召开专题会议，研究世界和传统宗教领袖大会框架下的重点工作。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/36c8f0bc-9785-4a0b-abd3-14abe806299e.avif?w=1200&ssl=1&quality=75" alt="Image 7: Вице-Президент РК провел совещание по вопросам работы Съезда лидеров мировых и традиционных религий"></div><p align="center"><em>Image 7: Вице-Президент РК провел совещание по вопросам работы Съезда лидеров мировых и традиционных религий</em></p>
+
+Фото: Акорда
+
+与会人员重点审议了2025年《阿斯塔纳和平宣言》以及大会秘书处第二十四次会议各项决议的落实进展，并就如何在国际舞台进一步推进国家元首在跨宗教对话领域的倡议展开讨论。
+
+会议结束时，叶尔兰·卡林要求继续同外国宗教团体及国际组织开展务实磋商，同时切实做好大会秘书处第二十五次纪念会议及第九届世界和传统宗教领袖大会的高水平筹备与举办工作。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2372,6 +2540,58 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 
 ---
+### 哈萨克斯坦投资者协会董事长：加强市场制度建设对于改善投资环境至关重要
+
+*2026-11-10 20:14*
+
+20:14, 10 11月 2026
+
+（ 哈萨克国际通讯社讯 ）哈萨克斯坦投资者协会董事会主席鲁斯塔姆·朱尔森诺夫10日在接受哈通社记者采访时表示，为提升哈萨克斯坦经济的投资吸引力，首要任务是降低公共部门在经济中的比重，强化市场机制，保护私有财产权，并确保法治。
+
+据他介绍，该协会的代表从外部视角评估了哈萨克斯坦的投资环境，并分析了国家新经济模式的重点方向。
+
+> - 我们对国家元首就经济问题所发表的全部言论和声明进行了梳理与分析。由此，哈萨克斯坦经济发展的新基础及路径已清晰呈现。我们已将这些结论系统化，并形成了书面文件。-朱尔森诺夫说。
+
+他认为，哈萨克斯坦经济面临的主要风险之一是国家参与度过高。世界银行和欧洲复兴开发银行等主要国际机构也认为这是哈萨克斯坦经济面临的一项重大挑战。
+
+> - 当前，我们面临着一个重要的抉择：是建立国家资本主义，还是发展市场经济？在我看来，国家元首在其关于经济自由化的法令中，已就这一问题给出了明确的回答。我们需要制定一项具体方案，旨在降低国家在经济中的参与比重。-他说。
+
+此外，投资者协会董事会主席还谈到了宏观经济形势。据他介绍，在参与调查的企业家中，78%的人表示，由于国家银行的紧缩货币政策，他们在获得银行融资方面面临诸多限制。
+
+在这方面，他还强调了最近几次会议中观察到的积极变化。此外，他指出，法律环境的质量和投资者对国家的信心水平在塑造投资环境方面起着决定性作用。
+
+鲁斯塔姆·朱尔森诺夫表示，该协会的代表们构建了一个特殊的“投资金字塔”，旨在阐明投资环境的关键要素。在他看来，向投资者提供的税收优惠及各类特惠政策，不应成为投资政策的主要基石。
+
+> - 每当讨论起投资环境，话题往往会迅速转向税收激励与优惠政策。然而，这些不过是一座房屋的屋顶和上层结构——显然，没有人会从屋顶开始盖房子。我们首先必须明确：我们要构建的是什么样的经济体系？那应当是一个拥有完善市场机制、具备坚实社会基础的强大国家。-他说。
+
+投资者协会负责人指出，对于任何做出投资决策的投资者而言，首要考量因素在于能否在资本投入国（即投资所在司法管辖区）内安全地开展运营。
+
+从这一视角来看，制度环境包含三个基本条件：私有产权的保护、游戏规则的稳定性，以及纠纷的公平解决。
+
+> - 对投资者而言，最关键的问题在于：其资产能否得到保护？相关规则是否保持稳定？一旦发生纠纷，能否得到公平的解决？在接受调查的企业中，有52%的企业指出，“游戏规则”变动频繁。此外，在解决纠纷时，若自身立场正确，就理应获得公平的结果——无论诉讼中的对方当事人是谁。这些都是任何投资者最核心的关切。-他说。
+
+他还指出，私营部门具备与国有部门竞争的能力。在他看来，公共部门在经济中所占份额过大，阻碍了私营企业的发展。
+
+> - 投资者关心的另一个关键问题是，国家是否会进入市场并产生“挤出效应”。因此，必须以严肃且果断的态度，着手降低国家在经济中的份额。在私营部门能够高效运作的领域，限制国家直接参与尤为重要，因为对于私营企业家而言，与国家竞争极其困难。-他说。
+
+此外，投资项目的成功实施需要将市场规模和销售机遇纳入考量。在此背景下，不仅要关注哈萨克斯坦，还应着眼于涵盖中亚及里海地区的更广阔市场。
+
+> - 如今，我们关注的不仅是哈萨克斯坦国内市场，还包括整个中亚及里海地区的市场。这是一个庞大且重要的市场，覆盖人口超过1亿。因此，这也为投资者带来了新的机遇。-朱尔森诺夫说。
+
+鲁斯塔姆·朱尔森诺夫认为，投资金字塔的下一层级应该关注项目融资和再融资的机会，以及项目实际实施所需的条件。
+
+具体而言，诸如投资者可获取的土地资源、基础设施的完备程度，以及生产要素的获取渠道等问题，都至关重要。在这方面，国家元首发布的相关法令将开展大规模基础设施建设列为优先事项。
+
+> - 必须能够为项目实施规划融资，并在必要时安排再融资。此外，还必须确保能够获取土地、基础设施和生产资源。在此背景下，国家元首关于将开展大规模建设工程作为经济发展举措之一的指示，具有重要意义。-他说。
+
+在他看来，国家支持措施应占据“投资金字塔”的顶端——这意味着税收优惠和补贴不能替代投资环境的基础要素。首先，必须建立必要的法律、制度和经济条件。
+
+最后，哈萨克斯坦投资者协会董事会主席表示支持国家元首制定新民法典的任务。
+
+> - 我们欢迎国家元首关于制定一部新《民法典》的指示。毕竟，《民法典》堪称国家的“经济宪法”。经济关系的基本原则、私有财产权的保护，以及与之相关的其他重大事项，都与这部法律文件直接相关。-他说。
+
+
+---
 ### 依托家访巡诊与早筛体系：哈萨克斯坦儿童发育特点早期发现率升21%
 
 *2026-12-17 10:45*
@@ -2405,6 +2625,52 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 卫生部还重点关注提升各地服务的清晰度与实操性，包括制定家访巡诊服务及早期干预中心的统一标准操作规程，推动从形式化检查向导师指导与支持性督导转变，并依据世界卫生组织和联合国儿童基金会（UNICEF）建议推进护士培训体系标准化。
 
 达娜 努尔巴克提 编译
+
+
+---
+### 生态部长访英拓展绿色合作 涵盖里海生态监测与甲烷减排
+
+*2026-12-17 09:34*
+
+09:34, 17 12月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦与英国计划在保护生物多样性、保障水安全、减少甲烷排放以及吸引环保项目投资等领域进一步拓展合作。
+
+上述议题在哈萨克斯坦生态和自然资源部部长阿勒别克·库安特洛夫访问伦敦期间举行的多场会谈中得到重点讨论。
+
+2026年12月15日，库安特洛夫分别会见了英国环境、食品与农村事务部（DEFRA）政务次官乔治·里德尔-卡彭特，国际金融推广机构 TheCityUK 和富达国际（Fidelity International）代表，以及欧洲复兴开发银行管理层。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/b2d9ecbf-2fc5-4c1c-b9e1-d5e1607b02f7.webp?w=1200&ssl=1&quality=75" alt="Image 1: Қазақстан Каспийді сақтау үшін Ұлыбританиямен ынтымақтастықты күшейтеді"></div><p align="center"><em>Image 1: Қазақстан Каспийді сақтау үшін Ұлыбританиямен ынтымақтастықты күшейтеді</em></p>
+
+Фото: Экология және табиғи ресурстар министрлігі
+
+探讨里海与生物多样性保护
+
+在与英国环境、食品与农村事务部代表会谈时，双方围绕恢复珍稀动物种群和保护自然生态系统展开交流，重点讨论了“金草原”（Altyn Dala）项目、恢复波斯野驴与高鼻羚羊种群，以及在历史栖息地重引入老虎等倡议。
+
+里海萎缩问题同样受到高度关注。过去25年间，里海哈萨克斯坦海域水面面积减少了约1.65万平方公里。为此，双方探讨了在海洋监测、科学数据共享及技术解决方案应用方面开展联合工作的可行性。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/e443bd2c-c901-4bcb-a6a4-bea5a42c6ed4.webp?w=1200&ssl=1&quality=75" alt="Image 2: Қазақстан Каспийді сақтау үшін Ұлыбританиямен ынтымақтастықты күшейтеді"></div><p align="center"><em>Image 2: Қазақстан Каспийді сақтау үшін Ұлыбританиямен ынтымақтастықты күшейтеді</em></p>
+
+推进环保项目投资吸引
+
+在与 TheCityUK 和富达国际代表的会谈中，各方就为哈萨克斯坦经济绿色转型引入国际资金进行了探讨，具体涉及油气设施甲烷泄漏卫星监测、煤炭行业现代化改造以及碳信用交易机制发展等方向。
+
+富达国际表示，愿就国际投资者对环保项目的相关要求向哈方提供咨询支持。会谈还强调，吸引投资需要依托公开透明的规则以及对环境成效的可靠评估。
+
+欧亚复兴开发银行关注废物处理项目
+
+在同欧洲复兴开发银行举行的会谈中，双方重点讨论了能源转型、减少甲烷排放及完善废物管理基础设施等议题。
+
+会谈还关注了在欧亚复兴开发银行支持下开发的“QaJET”公正能源转型平台。根据相关规划，该倡议旨在到2035年将可再生能源装机容量提升至20吉瓦。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-16/ea14bf84-b196-4b83-b47e-92ebfd8a3169.webp?w=1200&ssl=1&quality=75" alt="Image 3: Қазақстан Каспийді сақтау үшін Ұлыбританиямен ынтымақтастықты күшейтеді"></div><p align="center"><em>Image 3: Қазақстан Каспийді сақтау үшін Ұлыбританиямен ынтымақтастықты күшейтеді</em></p>
+
+该行对垃圾能源化利用、利用污水污泥生产沼气，以及在阿拉木图和阿斯塔纳污水处理设施发电等项目表现出融资兴趣，并建议在小城镇实施废物管理试点项目。
+
+根据2024年国家清单统计数据，哈萨克斯坦甲烷排放量约39%来自农业领域。因此，减少油气、农业和废物管理领域的排放被列为合作优先方向之一。
+
+会谈结束后，双方商定继续保持在环保与气候领域的专家沟通，计划于2027年第一季度末前与英方伙伴遴选出数个减少甲烷排放的试点项目；同时，哈方将继续与欧洲复兴开发银行推进废物管理、沼气装置建设及减排项目的融资对接。
 
 
 ---
@@ -2474,7 +2740,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2540,7 +2806,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2648,7 +2914,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2680,7 +2946,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2708,7 +2974,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2734,7 +3000,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2828,7 +3094,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2904,7 +3170,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2944,7 +3210,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3018,7 +3284,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3184,7 +3450,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3286,7 +3552,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75" alt="Image 7: 木合塔尔 木拉提"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -3402,7 +3668,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3528,7 +3794,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3556,4 +3822,4 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>

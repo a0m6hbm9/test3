@@ -190,7 +190,7 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 政府资讯传达求浅白 · 法米：明年强化沟通
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F14d1ef76c3b45aafea1688f8dd8eba916a27ca56dbd48-medium&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/14d1ef76c3b45aafea1688f8dd8eba916a27ca56dbd48-medium?w=800&ssl=1&quality=75"></div>
 
 内长：黄金投资案逮捕未结束 · 以民泰南购地警方续加强监控
 
@@ -236,7 +236,7 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 他祈愿当地居民平安，并希望任何水灾事故都不会造成财物受损和人命伤亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F14d1ef76c3b45aafea1688f8dd8eba916a27ca56dbd48-medium&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/14d1ef76c3b45aafea1688f8dd8eba916a27ca56dbd48-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：政府资讯传达求浅白 · 法米：明年强化沟通、news malaysia
 
@@ -682,7 +682,7 @@ AWING 深耕越南十年后战略焕新，推出
 
 AWING 的生态体系由四大商业解决方案构成：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F14d1ef76c3b45aafea1688f8dd8eba916a27ca56dbd48-medium&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/14d1ef76c3b45aafea1688f8dd8eba916a27ca56dbd48-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：AWING 深耕越南十年后战略焕新、推出六大解决方案生态体系、驱动业务增长、news malaysia
 

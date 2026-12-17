@@ -1,3 +1,193 @@
+### 俄公司用AI诱骗外国男子赴乌参战 承诺高薪后勤实则送上前线
+
+*2026-12-17 22:54｜8world*
+
+报道指一家俄罗斯软件公司试图利用人工智能招聘外国男士到乌克兰加入战事，承诺给予他们优渥的待遇但工作不涉及前线战事。不过招聘公司真正的目的是把这些人送往前线作战，而又不打算支付签约奖金。
+
+据报道，招聘运动共锁定多达20个国家的男士。而公司大费周章借助人工智能创建假的新闻网站、社媒账号和收据等，所幸记录显示至今只有一人被骗，完成了招聘程序。
+
+人工智能公司OpenAI称这是公司至今见到在技术层面上，最复杂的骗局。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
+
+---
+### 涉签证申请中作虚假申报 四名本地男子被控上庭
+
+*2026-12-17 18:43｜8world*
+
+摘要：四名年龄介于33岁至43岁的新加坡男子，因涉嫌在为外国人申请签证时作出虚假申报被控上法庭，共面对43项控状。
+
+四名男子分别是3岁男子Bernard Quek Chin Heng、35岁男子Daniel Saravanan、36岁男子Muhammad Zulqiffli Bin Mohamed Hassan和43岁男子Muhammad Jamadil Bin Samsi。
+
+他们涉嫌在签证申请中，谎称自己是申请者的朋友及本地联系人。其中一人还涉嫌教唆他人作出虚假申报，另一人则涉嫌使用他人的个人电子政府密码账户提交虚假资料。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/state-court-file_3.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）"></div>
+
+四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）
+
+四名年龄介于33岁至43岁的新加坡籍男子，因被指在为外国人申请签证时作出虚假申报，被控上了法庭。
+
+移民与关卡局今天（17日）发布文告表示，四名被告分别是33岁男子Bernard Quek Chin Heng、35岁男子Daniel Saravanan、36岁男子Muhammad Zulqiffli Bin Mohamed Hassan，以及43岁男子Muhammad Jamadil Bin Samsi。
+
+Bernard Quek Chin Heng被指在2023年6月至2024年1月期间，为外国人申请签证时作出虚假申报，共面对20项控状。
+
+其中，在15份签证申请中，被告被指谎称自己是申请者的朋友及本地联系人。
+
+他也被指教唆另一名被告Zulqiffli在其他五份签证申请中作出相同的虚假申报，并向对方提供外国人的个人资料，指示对方如何提交申请。
+
+Zulqiffli则面对五项控状。他被指在Quek Chin Heng的指示下，于2023年8月至9月期间，在五份签证申请中谎称自己是申请者的朋友及本地联系人。
+
+Muhammad Jamadil Bin Samsi则面对四项控状。他被指在2024年1月提交的四份签证申请中，谎称自己是申请者的朋友及本地联系人。
+
+Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请签证时作出虚假申报，共面对14项控状。
+
+其中，在九份签证申请中，他被指谎称自己是申请者的朋友及本地联系人。
+
+至于其余五份在2024年1月提交的签证申请，被告涉嫌登录另一名新加坡籍女子的个人电子政府密码（Singpass）账号，并虚假申报该女子是申请者的朋友及本地联系人。
+
+当局强调，将严厉对付任何在申请出入境准证时提供虚假资料或隐瞒重要事实的人士。
+
+在申请出入境准证时作出虚假申报者，一旦罪成可被判罚款最高4000元、监禁最长一年，或两者兼施。有关准证也可能被取消或撤销。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
+標籤：移民与关卡局、签证、虚假申报、false declaration、visa
+
+
+---
+### 韩国央行职员示威 反对政府可能将央行总部迁出首尔
+
+*2026-12-17 22:33｜8world*
+
+韩国数百名央行职员举行抗议活动，反对政府可能将央行总部迁出首尔。抗议职员今天在总部击鼓、高喊口号，现场也摆满白色花圈。总统李在明领导的政府，计划在2031年之前，将44个政府机构迁往行政城市世宗，以缓解首尔的拥挤情况，推动地方发展。不过央行行长警告，搬迁将损害央行的独立性和国际信誉。工会则表示若政府单方面决定搬迁，他们将发动罢工。
+
+摘要：韩国数百名央行职员抗议政府可能将央行总部迁出首尔。
+
+李在明政府计划2031年前把44个政府机构迁往世宗，以缓解首尔拥挤并推动地方发展。
+
+央行行长警告搬迁将损害央行独立性和国际信誉；工会称若政府单方面决定将罢工。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+韩国数百名央行职员举行抗议活动，反对政府可能将央行总部迁出首尔。
+
+抗议职员今天在总部击鼓、高喊口号，现场也摆满白色花圈。
+
+总统李在明领导的政府，计划在2031年之前，将44个政府机构迁往行政城市世宗，以缓解首尔的拥挤情况，推动地方发展。
+
+不过央行行长警告，搬迁将损害央行的独立性和国际信誉。
+
+工会则表示若政府单方面决定搬迁，他们将发动罢工。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
+標籤：抗议活动、韩国央行、首尔、世宗市
+
+
+---
+### 美国参议院通过法案 禁中国汽车进入市场至少至2042年
+
+*2026-12-17 19:05｜8world*
+
+摘要：美国参议院一致通过法案，拟全面禁止中国汽车进入美国市场，禁令至少持续到2042年。
+
+法案涵盖主要由中国设计、制造或供应且配备通信软件的车辆，并允许商务部以国家安全为由无限期延长禁令。
+
+众议院将表决后交由特朗普签署；中国坚决反对，称将维护中国企业合法权益。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+美国参议院一致通过一项法案，全面禁止中国汽车进入美国市场，禁令至少持续到2042年。中国表示将密切关注事态发展，并敦促美国为双边经贸关系营造良好环境。
+
+这项法案将禁止那些主要在中国设计、开发、制造或由中国供应且配备通信软件的车辆进入美国市场。法案也允许美国商务部以国家安全为由，无限期延长禁令。同时进一步限制中国企业持有美国汽车公司的股份，法案也要求最迟在2032年，针对这项禁令范围扩大到重型卡车和巴士。
+
+美国众议院将在当地时间星期四早上对法案进行最终表决，之后提交给特朗普总统签署后才能生效。
+
+中国外交部表示坚决反对这项法案，并将采取措施维护中国企业的合法权益。
+
+中国外交部发言人郭嘉昆说：“中方敦促美方尊重市场经济规律，停止泛化国家安全概念，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。”
+
+有议员表示法案将保护美国消费者，以及美国汽车行业免受中国汽车竞争。不过专家表示由于中国汽车品牌在美国市场的直接业务规模不大，而在美国销售的中国制造车型也十分有限，新措施短期内不太可能产生重大影响。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
+標籤：美国参议院、中国汽车、US Senate、美国市场
+
+
+---
 ### 鸿海旗下鸿佰科技近百片英伟达晶片失窃 疑至少10人涉案
 
 *2026-12-17 20:54｜8world*
@@ -25,6 +215,24 @@
 鸿海表示，因这起案件已进入司法程序，现阶段不便进一步说明，但目前营运一切正常，并未受此事件影响。
 
 据报道，当地警方接获通报，指鸿海集团旗下鸿佰科技新竹湖口厂疑似有员工在半年内偷偷运走上百片英伟达晶片，初步估计涉及金额超过新台币万元（约万新元）。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：台湾、Taiwan、鸿海集团、鸿佰科技、英伟达、晶片、中国、China、香港、Hong Kong
 
@@ -72,6 +280,24 @@
 
 “公共交通工作人员载送我们上班、上学，以及回家与家人团聚。他们也理应能够平安回家，与自己的家人团聚。”
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：新捷运、巴士车长、送院、萧振祥
 
 
@@ -93,6 +319,24 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fistock-502642453.jpg%3Fitok%3Dyv_S-zzS&q=75" alt="本地三大银行。（图：iStock）"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
 
 本地三大银行股今天（17日）齐齐走低，全日跌幅均超过2%，其中星展集团股价更是七个月来，首次跌破60元关口。本地三大银行股自11月以来均明显回落，今天进一步下跌。星展集团股价早盘一度跌至58.90元，午后跌幅有所收窄，最终收报59.56元，全日下跌1.24元或2.04%。华侨银行股价早盘一度跌至24.14元，午后有所回升，但随后再次走低，最终收报24.18元，下跌0.57元或2.30%，是三家本地银行中跌幅最大的。大华银行股价早盘一度低见33.10元左右，随后小幅回升，闭市报33.25元，下跌0.75元或2.21%。本地股市今天也整体走低，海峡时报指数闭市报4687.85点，下跌66.95点，跌幅达1.41%。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：大华银行、UOB、华侨银行、OCBC、星展银行、DBS
 
@@ -139,6 +383,24 @@
 全印度煤矿工人联合会（ All India Coal Workers’ Federation ）指称，尽管涉事矿井主通风系统已失灵约 7 小时，且管理层无视工人关于易燃气体的警告，仍进行爆破采煤。
 
 涉事煤矿运营者东部煤田有限公司与 Innovative Mining Projects 暂未对指控置评。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：印度、India、煤矿场、coal mine、爆炸、blasts
 
@@ -190,49 +452,25 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 受害者也可通过即时通信应用软件 WhatsApp 将相关资料分享给支援团队，以协助监控工作。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：马来西亚、Malaysia、吉隆坡、Kuala Lumpur、地铁、性骚扰、sexual harassment、惯犯
-
-
----
-### 沙巴垃圾填埋场火患受控 亚庇烟霾显著消散
-
-*2026-12-17 19:19｜8world*
-
-摘要：沙巴卡尤马当填埋场16日发生火患，浓烟一度笼罩亚庇、斗亚兰和兵南邦。
-
-火势已受控，8.09公顷受影响；暂无伤亡，烟霾显著消散。
-
-消防员仍在扑灭剩余火点，并动用水罐车和挖掘机协助灭火。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb.png%3Fitok%3DIKdMFaGu&q=75" alt="马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）"></div>
-
-马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）
-
-马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩亚庇（ Kota Kinabalu ）、斗亚兰（ Tuaran ）以及兵南邦（ Penampang ）。据悉，火势已经受控，迄今无伤亡报告，烟霾也已显著消散。
-
-综合马国媒体《婆罗洲邮报》和《星报》报道，沙巴消防及拯救局今天（ 17 日）表示，当局于昨天（ 16 日）下午 4 点 06 分接获通报，指卡尤马当填埋场（ Kayu Madang landfill ）发生火患。
-
-当局指出，火灾影响 16.59 公顷填埋场中的 8.09 公顷。火势已经受控，但仍需扑灭剩余火点。
-
-当地消防及拯救局昨天（ 16 日）赶赴现场后发现，火势已蔓延至填埋场大片区域。
-
-据报道，在水源耗尽后，消防员难以控制火势，并向水务部门寻求协助，由水罐车提供额外水源。
-
-当局也动用外部承包商提供的挖掘机覆盖燃烧废物，以帮助扑灭剩余火点并防止火势蔓延。
-
-其中一台挖掘机在清理燃烧垃圾时，因地面不平而翻覆，所幸并未造成人员伤亡。
-
-第二天的行动涉及 18 名消防员和两名高级官员，以及两辆消防车和三辆水罐车。
-
-消防队分别来自斗亚兰、亚庇和兵南邦消防局等，并获得亚庇市政厅（ DBKK ）和民防部队人员协助。
-
-报道也指，这是该市的垃圾填埋场自 2024 年以来第三次重大火灾。
-
-標籤：马来西亚、Malaysia、沙巴、Sabah、垃圾填埋场、Landfill、火患、fire
 
 
 ---
@@ -251,6 +489,24 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 ---
 
 新加坡旅游局预计，明年到访的旅客人数和旅游消费将实现温和增长，休闲娱乐活动将是推动旅游业长期增长的关键。 不过当局也说，随着国际活动主办权的竞争加剧，加上旅客喜好日趋多元化，要继续维持旅游业的增长势头，可能变得更具挑战性。 从美国歌坛天后泰勒丝、女神卡卡，到近来的韩国人气男团防弹少年团。在本地举行的这些演唱会，吸引世界各地歌迷到访狮城。 但争办大型活动竞争日益激烈，如何满足旅客多元化需求是一大挑战。 新加坡旅游局休闲旅游活动署长郭特伊说：“我们必须在全年策划丰富多元的活动，让新加坡一整年都充满活力，让旅客不只是为了大型标志性活动而来。在这些活动之外，也有充分的理由到访新加坡。” 旅游局也为明年策划多项大型活动，包括日本流行音乐组合YOASOBI在东南亚的唯一一站演出，以及迈克尔杰克逊音乐剧的区域首演等。 不过旅游局表示，看重的不只是门票收入，还包括旅客在周边商品、餐饮，以及其他体验活动方面的消费。 当局预计，休闲娱乐活动将助力我国在2040年前，将年旅游消费额提高到470亿至500亿元。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：新加坡旅游局、taylor swift、BTS、BTS THE CITY ARIRANG SINGAPORE
 
@@ -298,69 +554,25 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 其他网民也纷纷留言提供各种建议，其中一名网民认为，如果与地铁线路重叠的巴士服务客流量有所下降，或许交通部可以考虑将这些巴士服务改为快捷巴士服务，而不是直接取消有关路线。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：交通部长萧振祥、公共交通、亏本经营
-
-
----
-### 吉布提外海油轮起火 19人获救7名船员失踪
-
-*2026-12-17 18:40｜8world*
-
-摘要：一艘油轮16日在吉布提外海起火后沉没，船上26人中19人获救、7人失踪。
-
-英国海事贸易行动办公室称油轮遭不明抛射物击中；专家怀疑胡塞武装涉案，但吉布提政府说起火原因未定。
-
-涉事油轮悬挂多米尼克国旗，事发前已在吉布提港卸下石油货物，正驶往阿联酋富查伊拉。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_184043.png%3Fitok%3DKjBqfRe4&q=75" alt="示意图。（图：法新社）"></div><p align="center"><em>示意图。（图：法新社）</em></p>
-
-东非国家吉布提（Djibouti）当局表示，一艘油轮昨天（16日）在吉布提外海起火，船上26人当中，有19人获救，另外七名船员下落不明。
-
-英国海事贸易行动办公室（UKMTO）表示，油轮遭不明抛射物击中，严重受损并沉没。有海事安全专家怀疑，袭击可能是也门胡塞武装所为，但吉布提政府强调，起火原因仍未确定。
-
-《法新社》报道，涉事船只悬挂多米尼克国旗、运输油品和化学品。
-
-吉布提总统府发表声明表示，这艘油轮昨天上午已在吉布提港卸下全部石油货物，随后继续驶往阿拉伯联合酋长国的富查伊拉（Fujairah）。事故发生在距离吉布提海岸约30海里的海域。
-
-一艘途经的帆船救起19名船员，当局正继续搜寻其余七人。
-
-吉布提位于非洲之角，地处非洲与阿拉伯半岛交汇处，并同具有重要战略意义的曼德海峡（Bab el-Mandeb Strait）毗邻。
-
-標籤：吉布提、油轮、起火、获救、djibouti
-
-
----
-### 特朗普否决公开爱泼斯坦档案法案 引发两党议员强烈不满
-
-*2026-12-17 18:29｜8world*
-
-摘要：特朗普在期限届满前否决要求进一步公开爱泼斯坦档案的法案，称其“违反宪法”。
-
-特朗普称法案不会提高透明度，反会伤害受害者和无辜证人；两党议员强烈不满。
-
-众议院17日上午9点将表决是否推翻否决；法案此前在众议院419票对4票通过，参议院一致通过。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_183447.png%3Fitok%3DPq15KCml&q=75" alt="美国总统特朗普。（图：美联社）"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
-
-美国总统特朗普在要求进一步公开已故富豪爱泼斯坦（Jeffrey Epstein）相关档案的法案即将自动成为法律前数分钟，行使总统否决权，引发共和党和民主党议员强烈不满。
-
-《法新社》报道，特朗普在午夜期限届满前，否决了《爱泼斯坦档案透明法案II》，并形容有关法案“违反宪法”。
-
-特朗普通过白宫发表声明表示，这项立法不会进一步提高公众透明度，反而会伤害爱泼斯坦案的受害者和无辜证人。
-
-美国国会众议院已安排在美国东部时间今天（17日）上午9点，也就是新加坡时间今晚10点举行表决，寻求推翻特朗普的否决决定。
-
-有关法案早前在众议院以419票对4票获得通过，并在参议院获得一致通过。
-
-標籤：特朗普、爱泼斯坦、Donald Trump、Jeffrey Epstein、否决权
 
 
 ---
@@ -384,6 +596,24 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 百货公司罗敏申（Robinsons）负责会员奖励计划的一家第三方供应商，发生网络安全事故。部分顾客的个人资料，包括姓名、电邮地址、手机号码，以及订单信息等可能泄露。不过公司表示，顾客的支付以及财务资料没有受到影响。 罗敏申今天（17日）发电邮通知顾客，负责管理公司会员奖励计划的第三方服务供应商Yotpo，在本月11日通知公司指，可能遭到未经授权的访问涉及顾客资料，并在13日证实发生资料外泄事件。 根据评估以及目前掌握的信息，可能受影响的顾客资料包括全名、电邮地址、手机号码，以及订单和商品详情等。 罗敏申表示，公司和Yotpo都未储存顾客的付款或财务资料，因此这类资料不受影响。截至发出通知时，公司未发现顾客资料遭滥用的迹象。 罗敏申也指出，事件发生在Yotpo的系统内，公司的官方网站及内部系统并未受到影响。Yotpo则在发现事件后立即启动应急程序。 公司说：“Yotpo已经停用受影响的访问权限，并在整个系统中实施额外安全措施等。他们也在外部网络安全专家的协助下，控制住未经授权的访问活动，预计不会再发生进一步的未经授权访问。” 罗敏申提醒顾客，不法分子可能利用受影响的个人资料，冒充罗敏申、旗下R List会员奖励计划或其他机构行骗。 “这些诈骗手法可能包括发送与会员积分、奖励、促销优惠、送货或账户更新有关的虚假电邮或简讯，诱骗顾客点击恶意链接、透露个人或财务资料，或进行未经授权的付款。 公司呼吁顾客对于类似的可疑讯息保持警惕。 个人资料保护委员会（PDPC）回复《8视界新闻网》询问时表示，已知悉罗敏申海外服务供应商发生的资料外泄事件，并正联系相关方面，以了解更多详情。 新加坡网络安全局受询时也证实已知悉有关事件，并已向罗敏申提供补救措施方面的建议。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 
 ---
 ### 樟宜机场查获漏税香烟走私案增29% 12名外籍人士被判监
@@ -391,8 +621,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 *2026-12-17 17:42｜王钲扬*
 
 今年首三个季度，樟宜机场共查获6619起走私漏税香烟案，比去年同期增加29%。移民与关卡局和新加坡关税局加强执法合作，在今年2月到6月间侦破一系列有组织的漏税香烟走私案，12名外籍人士被捕后分别被判坐牢三到五个月，涉及逃缴的关税和消费税总额超过17万元。移民与关卡局和新加坡关税局今天（17日）发表联合文告说，今年2月，移民与关卡局人员在樟宜机场发现三名外籍旅客行为可疑，于是对他们展开进一步检查，结果在他们携带的物品中发现大量漏税香烟。三人随后被移交关税局调查。关税局将调查所得的情报同移民与关卡局的综合目标中心（Integrated Targeting Centre，简称ITC）共享，双方在今年3月锁定另一名涉嫌走私漏税香烟的入境旅客。这名旅客声称没有托运行李，但调查发现，一名同伙已领取两人的托运行李，并离开樟宜机场。两个机构通过持续调查和共享情报，在4月锁定更多涉嫌参与走私活动的旅客，并掌握相关作案手法。当局随后改进风险评估机制，在5月到6月间逮捕更多人，包括3月案件中的同伙。被捕的12人因触犯《关税法令》被控上法庭及判刑，服刑后都已被驱逐出境，并被禁止再次入境我国。涉案漏税香烟也被起获，涉及逃缴的关税和消费税总额达17万3829元。利用情报锁定高风险对象当局表示，这些执法成果彰显了移民与关卡局采取多层次边境安全措施的成效。综合目标中心利用预先取得的资料和数据分析，在旅客、车辆和货物抵境前进行风险评估，识别风险较高的对象，并在关卡展开更严格的检查。这让移民与关卡局能更有效地调配资源，侦测潜在的边境安全威胁。多个执法机构进驻中心 加强执法合作为进一步加强我国的边境安全，移民与关卡局安排多个执法机构进驻综合目标中心。这些机构在同一地点办公，有助于更及时地共享情报和协调执法行动，更有效地在关卡识别和拦截可能构成安全威胁的人员和货物。关税局今年也进驻中心，进一步加强两个机构打击漏税商品走私活动，以及侦查企图逃缴关税和消费税行为的能力。除了利用情报锁定高风险对象，移民与关卡局也依靠前线人员的警觉性和行李扫描，侦查未在抵境前风险评估中发现的走私活动。根据《关税法令》，买卖、运送、储存或持有漏税香烟等行为均属严重罪行。一旦罪成，违例者可被判罚款最高相当于逃缴关税和消费税总额的40倍，或坐牢最长六年，或两者兼施。移民与关卡局和关税局表示，将继续紧密合作，打击走私漏税香烟和其他违禁品的活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fchangi.jpeg%3Fitok%3DMpEMOsMV&q=75" alt="樟宜机场。（图：王钲扬）"></div><p align="center"><em>樟宜机场。（图：王钲扬）</em></p>
 
 今年首三个季度，樟宜机场共查获6619起走私漏税香烟案，比去年同期增加29%。
 
@@ -430,6 +658,24 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 移民与关卡局和关税局表示，将继续紧密合作，打击走私漏税香烟和其他违禁品的活动。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：樟宜机场、走私漏税香烟、移民与关卡局、新加坡关税局
 
 
@@ -447,8 +693,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fphoto_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg%3Fitok%3DdEdvCZT7&q=75" alt="新加坡军事法庭。（图：国防部）"></div><p align="center"><em>新加坡军事法庭。（图：国防部）</em></p>
 
 一名新加坡男子在履行全职国民服役期间擅离职守，以个人身份参与俄乌战争。男子被判坐牢三年六个月。
 
@@ -479,6 +723,24 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 如果发现有新加坡公民在外国武装冲突中参战，甚至计划参战，当局都将依法严肃处理。
 
 涉及这类罪行的国民服役人员也将面对纪律处分，包括可能在军事法庭面对提控。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：国防部、MINDEF、内政部、Ministry of Home Affairs、俄乌战争、Russia、Ukraine
 
@@ -522,6 +784,32 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 个人资料保护委员会表示，当局已知悉这起资料外泄事故，并已联系公司，以获取更多信息。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_140848.png%3Fitok%3Dy4l6hTiD&q=75" alt="曾兄弟旅游集团发生资料外泄事件 约8万名顾客受影响"></div><p align="center"><em>曾兄弟旅游集团发生资料外泄事件 约8万名顾客受影响</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fmusic_retailer_swee_lee.png%3Fitok%3DAvgUOxnd&q=75" alt="乐器零售商Swee Lee服务供应商数据外泄 顾客个资遭第三方下载"></div><p align="center"><em>乐器零售商Swee Lee服务供应商数据外泄 顾客个资遭第三方下载</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F03%2Fistock-2275428989.jpg%3Fitok%3DXroNhRnz&q=75" alt="樟宜机场发生网安事故 约170万乘客护照资料外泄"></div><p align="center"><em>樟宜机场发生网安事故 约170万乘客护照资料外泄</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：啤酒、网络安全事故、个人资料外泄、cybersecurity、Asia Pacific Breweries Singapore (APB)
 
 
@@ -540,7 +828,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fyishun_accident.jpg%3Fitok%3Dcfjgqgnw&q=75" alt="义顺2道往坎贝拉连路方向的路段发生一起涉及罗厘和脚踏车的交通事故。（图：Facebook/Complaint Singapore）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/yishun_accident.jpg?w=1200&ssl=1&quality=75" alt="义顺2道往坎贝拉连路方向的路段发生一起涉及罗厘和脚踏车的交通事故。（图：Facebook/Complaint Singapore）"></div>
 
 义顺2道往坎贝拉连路方向的路段发生一起涉及罗厘和脚踏车的交通事故。（图：Facebook/Complaint Singapore）
 
@@ -555,6 +843,24 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 “一名57岁的男性脚踏车骑士在失去意识的情况下，被送往医院。一名27岁的男性罗厘司机，则因疏忽驾驶导致他人重伤而被捕。”
 
 民防部队受询时也证实接到通报，并表示将一人送往邱德拔医院接受救治。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：交通事故、accident、罗厘、lorry、脚踏车、bicycle、cyclist
 
@@ -574,7 +880,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_150516.png%3Fitok%3D9YyF4flR&q=75" alt="本地一家保安公司Eagle I Security Services被指拖欠员工薪水。（图：Instagram/Eagle I Security Services）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_150516.png?w=1200&ssl=1&quality=75" alt="本地一家保安公司Eagle I Security Services被指拖欠员工薪水。（图：Instagram/Eagle I Security Services）"></div>
 
 本地一家保安公司Eagle I Security Services被指拖欠员工薪水。（图：Instagram/Eagle I Security Services）
 
@@ -594,6 +900,24 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 《8视界新闻网》已经向人力部和Eagle I Security Services发出询问，以了解更多详情。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：保安雇员联合会、Union of Security Employees、保安公司、拖欠薪水、保安人员、劳资纠纷
 
 
@@ -602,7 +926,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 *2026-12-17 16:11｜吕思娴*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_4.00.03_pm.jpeg%3Fitok%3D7mM18myj&q=75" alt="韩国人气男团防弹少年团（BTS）演唱会尚未开始，体育场外已聚集上万名粉丝，热闹非凡。（图：吕思娴）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_4.00.03_pm.jpeg?w=1200&ssl=1&quality=75" alt="韩国人气男团防弹少年团（BTS）演唱会尚未开始，体育场外已聚集上万名粉丝，热闹非凡。（图：吕思娴）"></div>
 
 韩国人气男团防弹少年团（BTS）演唱会尚未开始，体育场外已聚集上万名粉丝，热闹非凡。（图：吕思娴）
 
@@ -616,15 +940,33 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 嘉龙威购物广场内也特别设有粉丝交换专区（Fan Swap Zone）。下午1点多，大批粉丝聚集在这里，互相交换亲手制作的应援物和周边物品，场内外俨然成了大型粉丝交流会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjia_8710_1.jpg%3Fitok%3DGkeL6D2M&q=75" alt="嘉龙威购物广场内也特别设有粉丝交换专区（Fan Swap Zone）。（图：CNA/Mak Jia Kee）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jia_8710_1.jpg?w=1200&ssl=1&quality=75" alt="嘉龙威购物广场内也特别设有粉丝交换专区（Fan Swap Zone）。（图：CNA/Mak Jia Kee）"></div>
 
 嘉龙威购物广场内也特别设有粉丝交换专区（Fan Swap Zone）。（图：CNA/Mak Jia Kee）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjia_8722.jpg%3Fitok%3DWjosSQp1&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jia_8722.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjia_8715.jpg%3Fitok%3DEythK4_7&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jia_8715.jpg?w=1200&ssl=1&quality=75"></div>
 
 下午4点左右，体育场外已聚集上万名粉丝，安检入口处也排起长龙，粉丝们等候入场。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：防弹少年团、BTS、演唱会
 
@@ -643,10 +985,6 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.41.07_pm.jpeg%3Fitok%3DCdnnDGHg&q=75" alt="70多岁的本地粉丝秋慧，今天早上10点左右与女儿李淑仪及丈夫抵达体育场外。（图：吕思娴）"></div>
-
-70多岁的本地粉丝秋慧，今天早上10点左右与女儿李淑仪及丈夫抵达体育场外。（图：吕思娴）
 
 谁说追星是年轻人的专利？韩国人气男团防弹少年团（BTS）时隔七年重返狮城，今天（17日）举行首场演唱会。不少粉丝一早就到国家体育场外领取周边物品、派发自制应援物，当中包括一名追星已有11年的本地七旬阿嫲。
 
@@ -670,17 +1008,17 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 她也亲手制作应援物，带到现场同其他粉丝分享。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.37_pm_3_-_copy.jpeg%3Fitok%3Ddy3lMy8P&q=75" alt="不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮相。（图：吕思娴）"></div><p align="center"><em>不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮相。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.37_pm_3_-_copy.jpeg?w=1200&ssl=1&quality=75" alt="不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮相。（图：吕思娴）"></div><p align="center"><em>不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮相。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.37_pm_2_-_copy.jpeg%3Fitok%3DThyARAOy&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.37_pm_2_-_copy.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.36_pm_-_copy.jpeg%3Fitok%3DM5COnDeI&q=75" alt="不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮。（图：吕思娴）"></div><p align="center"><em>不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.36_pm_-_copy.jpeg?w=1200&ssl=1&quality=75" alt="不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮。（图：吕思娴）"></div><p align="center"><em>不少粉丝为了这场演唱会精心打扮，有人以红黑配色亮。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.37_pm_1.jpeg%3Fitok%3D63XEKhQi&q=75" alt="有人穿着自己设计、亲手制作的应援服赴约。（图：吕思娴）"></div><p align="center"><em>有人穿着自己设计、亲手制作的应援服赴约。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.37_pm_1.jpeg?w=1200&ssl=1&quality=75" alt="有人穿着自己设计、亲手制作的应援服赴约。（图：吕思娴）"></div><p align="center"><em>有人穿着自己设计、亲手制作的应援服赴约。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.38_pm_2_-_copy.jpeg%3Fitok%3DYONi9qoM&q=75" alt="不少粉丝为了这场演唱会精心打扮，有人穿上韩服赴约。（图：吕思娴）"></div><p align="center"><em>不少粉丝为了这场演唱会精心打扮，有人穿上韩服赴约。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.38_pm_2_-_copy.jpeg?w=1200&ssl=1&quality=75" alt="不少粉丝为了这场演唱会精心打扮，有人穿上韩服赴约。（图：吕思娴）"></div><p align="center"><em>不少粉丝为了这场演唱会精心打扮，有人穿上韩服赴约。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.35_pm_1_-_copy.jpeg%3Fitok%3D8mi71Ypx&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.35_pm_1_-_copy.jpeg?w=1200&ssl=1&quality=75"></div>
 
 据记者观察，早上10点左右，体育场外的人潮逐渐增加。有粉丝派发亲手制作的应援物，同其他歌迷分享追星的喜悦，也有上百名粉丝排队免费领取BTS主题周边物品。
 
@@ -694,39 +1032,95 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 来自越南的Flora就花了一个月自制应援服。她和朋友也在应援棒的装饰上下了一番功夫，采用越南传统草帽的造型，以水钻点缀，再加上“ARMY”字样和自己喜爱的成员名字，展现家乡特色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.36_pm_2_-_copy.jpeg%3Fitok%3Ds9WOR9Oi&q=75" alt="有粉丝派发亲手制作的周边商品，与其他歌迷分享追星的喜悦。（图：吕思娴）"></div><p align="center"><em>有粉丝派发亲手制作的周边商品，与其他歌迷分享追星的喜悦。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.36_pm_2_-_copy.jpeg?w=1200&ssl=1&quality=75" alt="有粉丝派发亲手制作的周边商品，与其他歌迷分享追星的喜悦。（图：吕思娴）"></div><p align="center"><em>有粉丝派发亲手制作的周边商品，与其他歌迷分享追星的喜悦。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.36_pm_1_-_copy.jpeg%3Fitok%3Dlt6uFd_7&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.36_pm_1_-_copy.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.38_pm_-_copy.jpeg%3Fitok%3DEw_RfwYK&q=75" alt="早上10点左右，体育场外的人潮逐渐增加。（图：吕思娴）"></div><p align="center"><em>早上10点左右，体育场外的人潮逐渐增加。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.38_pm_-_copy.jpeg?w=1200&ssl=1&quality=75" alt="早上10点左右，体育场外的人潮逐渐增加。（图：吕思娴）"></div><p align="center"><em>早上10点左右，体育场外的人潮逐渐增加。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.38_pm_1_-_copy.jpeg%3Fitok%3DmuOptp7V&q=75" alt="菲律宾的粉丝8点30分开始排队，准备领取三星在现场举办的BTS主题活动所派发的周边商品。（图：吕思娴）"></div><p align="center"><em>菲律宾的粉丝8点30分开始排队，准备领取三星在现场举办的BTS主题活动所派发的周边商品。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.38_pm_1_-_copy.jpeg?w=1200&ssl=1&quality=75" alt="菲律宾的粉丝8点30分开始排队，准备领取三星在现场举办的BTS主题活动所派发的周边商品。（图：吕思娴）"></div><p align="center"><em>菲律宾的粉丝8点30分开始排队，准备领取三星在现场举办的BTS主题活动所派发的周边商品。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_2.51.37_pm_-_copy.jpeg%3Fitok%3DdTqLUmyg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/whatsapp_image_2026-12-17_at_2.51.37_pm_-_copy.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：防弹少年团、巡回演唱会、BTS、concert
 
 
 ---
-### 涉毒驾拒绝调查还撞伤警员 26岁男子明天被控上法庭
+### 沙巴垃圾填埋场火患受控 亚庇烟霾显著消散
 
-*2026-12-17 14:07｜8world*
+*2026-12-17 19:19｜8world*
 
-摘要：一名26岁男子因涉嫌危险驾驶导致他人受伤，以及触犯其他多项涉及交通和毒品相关的罪行被警方逮捕，将在明天（18日）被控上法庭。
+摘要：沙巴卡尤马当填埋场16日发生火患，浓烟一度笼罩亚庇、斗亚兰和兵南邦。
 
-警方发文告表示，星期三（16日）晚上追截涉未经授权使用车辆时，涉案男子拒绝停车接受检查，还撞伤两名警察，导致他们受伤。
+火势已受控，8.09公顷受影响；暂无伤亡，烟霾显著消散。
 
-涉案男子因危险驾驶导致他人受伤，同时在被吊销驾驶资格期间开车、在毒品影响下驾驶，以及触犯毒品相关罪行而被捕。另外还有一名38岁的女乘客也因涉毒被捕。
+消防员仍在扑灭剩余火点，并动用水罐车和挖掘机协助灭火。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fspf_photo_man_arrested_17122026.png%3Fitok%3DOhRXlZ90&q=75" alt="事发现场。(图:新加坡警察部队)"></div><p align="center"><em>事发现场。(图:新加坡警察部队)</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web.png?w=1200&ssl=1&quality=75" alt="马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）"></div>
 
-一名26岁男子因涉嫌危险驾驶导致他人受伤，以及触犯其他多项涉及交通和毒品相关的罪行被警方逮捕，将在明天（18日）被控上法庭。 警方今天（17日）发文告表示，12月16日星期三晚上7点15分左右，三名交通警察在跟进一起未经授权使用车辆的案件时，在机场路朝麦波申方向、靠近后港3道的交界处发现涉案汽车。 警员立即展开追截，并示意男司机靠边停车接受检查。但男司机没有遵从指示，反而突然转向，切入其中一名警员所骑摩托车的行驶路线，导致一名警员在罗弄阿苏和后港11街的交界处摔倒。这名25岁的男警员受伤后被送院。 另外两名警员则继续追捕。其中一名警员在一名没有执勤的中央肃毒局执法人员协助下，截住一名在汽车转入后港3道前下车的女乘客。这名38岁的女乘客，随后因涉嫌触犯毒品相关罪行被捕。 涉事男司机最终在后港3道第247座组屋的停车场入口处停下车子。一名交警在涉事汽车后方停下摩托车后，男司机竟然倒车撞向警员的摩托车。 所幸警员及时在碰撞发生前下车，并在两名公众的协助下制伏男司机。这名24岁的男警员随后也被送往医院。 涉案的26岁男司机因危险驾驶导致他人受伤，同时在被吊销驾驶资格期间开车、在毒品影响下驾驶，以及触犯毒品相关罪行而被捕。 警方也在车内发现疑似受管制毒品和吸毒用具。 此外，法院也因为这名男子早前缺席聆讯，发出逮捕令。
+马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）
 
-標籤：新加坡警察部队、危险驾驶、SPF、Hougang
+马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩亚庇（ Kota Kinabalu ）、斗亚兰（ Tuaran ）以及兵南邦（ Penampang ）。据悉，火势已经受控，迄今无伤亡报告，烟霾也已显著消散。
+
+综合马国媒体《婆罗洲邮报》和《星报》报道，沙巴消防及拯救局今天（ 17 日）表示，当局于昨天（ 16 日）下午 4 点 06 分接获通报，指卡尤马当填埋场（ Kayu Madang landfill ）发生火患。
+
+当局指出，火灾影响 16.59 公顷填埋场中的 8.09 公顷。火势已经受控，但仍需扑灭剩余火点。
+
+当地消防及拯救局昨天（ 16 日）赶赴现场后发现，火势已蔓延至填埋场大片区域。
+
+据报道，在水源耗尽后，消防员难以控制火势，并向水务部门寻求协助，由水罐车提供额外水源。
+
+当局也动用外部承包商提供的挖掘机覆盖燃烧废物，以帮助扑灭剩余火点并防止火势蔓延。
+
+其中一台挖掘机在清理燃烧垃圾时，因地面不平而翻覆，所幸并未造成人员伤亡。
+
+第二天的行动涉及 18 名消防员和两名高级官员，以及两辆消防车和三辆水罐车。
+
+消防队分别来自斗亚兰、亚庇和兵南邦消防局等，并获得亚庇市政厅（ DBKK ）和民防部队人员协助。
+
+报道也指，这是该市的垃圾填埋场自 2024 年以来第三次重大火灾。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
+標籤：马来西亚、Malaysia、沙巴、Sabah、垃圾填埋场、Landfill、火患、fire
 
 
 ---
@@ -754,6 +1148,24 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 莎拉并未出席今天（17日）的弹劾程序。她否认有任何不当行为，并形容这场弹劾审讯是“政治迫害”。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：弹劾案、菲律宾副总统莎拉、impeachment
 
 
@@ -772,7 +1184,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjb.jpg%3Fitok%3D7oCmIllO&q=75" alt="28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）"></div>
 
 28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）
 
@@ -797,6 +1209,22 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 未遵守社区服务令者，可被罚款2000至1万令吉（约622至3110新元）。
 
 再纳菲特里提醒公众遵守相关法令，切勿轻视在公共场所乱丢垃圾的行为，尤其是随手丢弃烟蒂。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：柔佛、johor、乱丢垃圾、履行、社区服务
 
@@ -830,6 +1258,24 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 根据国际特赦组织印尼分会的数据，截至去年，印尼有超过500名死囚。去年有68人被判死刑，今年上半年则至少有14人，大部分涉及毒品罪行。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：印尼国会、死囚、处决
 
 
@@ -848,7 +1294,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_153854.png%3Fitok%3D5flQa1tx&q=75" alt="马国吉隆坡。（图：法新社）"></div><p align="center"><em>马国吉隆坡。（图：法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_153854.png?w=1200&ssl=1&quality=75" alt="马国吉隆坡。（图：法新社）"></div><p align="center"><em>马国吉隆坡。（图：法新社）</em></p>
 
 在来临的圣诞节期间，以及明年农历新年和开斋节期间，开车经过马来西亚大道收费闸门的驾车人士，将能享有50%的过路费折扣。
 
@@ -859,6 +1305,24 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 不过，从新加坡驾车入境马国的人士须注意，圣诞节过路费折扣不适用于苏丹依斯干达大厦和丹绒古邦的国际边境收费站。
 
 预计，马国政府将耗资3860万令吉，或约1200万新元，提供佳节期间的过路费折扣。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：马国大道、highway、圣诞节、农历新年、开斋节、折扣
 
@@ -878,11 +1342,25 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_141507.png%3Fitok%3DSg_rzxlp&q=75" alt="安华为全国公共服务改革大会主持开幕。（图：星报）"></div>
-
-安华为全国公共服务改革大会主持开幕。（图：星报）
-
 马来西亚首相安华证实，近日确实有人企图通过所谓“戳穿屋顶”（Tebuk Atap）的方式推翻政府，但有关行动因未获得多数支持而失败。《星洲日报》报道，安华今天（17日）为全国公共服务改革大会主持开幕时指出，政府仍拥有人民赋予的委托，也还有约一年的任期，他不解为何有人企图在这个时候推翻政府。安华说，几天前再次有人企图通过“戳穿屋顶”的方式推翻政府，所幸有关政党内的大多数人都不认同这项行动。他也质疑，有关人士究竟是不认同政府推行的政策，认为政府未能充分落实施政议程，还是单纯为了争夺政权。安华说：“我们已经辛勤工作，历经各种曲折，究竟为何要推翻政府？”他指出，有关人士至今未交代企图推翻政府的原因。他强调，现任政府仍拥有人民赋予的委托，可继续推行施政议程及国家改革工作。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：马来西亚、Malaysia、推翻政府、戳穿屋顶、Tebuk Atap、安华、Anwar
 
@@ -902,7 +1380,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsabah.jpg%3Fitok%3DRQ1Ef6NS&q=75" alt="洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/sabah.jpg?w=1200&ssl=1&quality=75" alt="洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）"></div>
 
 洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）
 
@@ -929,6 +1407,32 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 另一方面，早前在印度尼西亚落网的大卫乌丁，今天早上已从雅加达被押返马国。
 
 基于安全考量，警方没有安排他通过一般入境通道，而是直接从机场停机坪将他带走，押往警区总部接受调查。
+
+大卫乌丁今天中午被押往沙亚南法庭，警方申请延扣他六天至本月22日，以协助调查
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_194934.png?w=1200&ssl=1&quality=75" alt="马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方"></div><p align="center"><em>马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/whatsapp-image-2026-12-07-at-15.23.33-1.jpeg?w=1200&ssl=1&quality=75" alt="涉空军运毒案主脑印尼落网 料近期移交马国警方"></div><p align="center"><em>涉空军运毒案主脑印尼落网 料近期移交马国警方</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/32ad0c64-277f-46c8-991b-adcc46496379.png?w=1200&ssl=1&quality=75" alt="涉空军运毒案主脑印尼落网 安华：将引渡回国"></div><p align="center"><em>涉空军运毒案主脑印尼落网 安华：将引渡回国</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：空军运毒、马来西亚、Malaysia、大毒枭、下属
 
@@ -962,6 +1466,24 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 检讨结果也显示，当局有必要提升扫描设备以侦测毒品和非金属物质，在闭路电视监控系统中运用人工智能分析技术，进行人工检查，以及加强各机构之间的管理协调和情报共享。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：走私毒品、drug trafficking、drugs、马来西亚
 
 
@@ -982,7 +1504,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_123613.png%3Fitok%3D9CtFbSQN&q=75" alt="印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_123613.png?w=1200&ssl=1&quality=75" alt="印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）"></div>
 
 印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）
 
@@ -997,6 +1519,24 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 印尼驻俄罗斯和乌克兰的外交机构，目前正收集疑似卷入俄乌战争的印尼公民的资料。
 
 亨妮强调，印尼驻外大使馆随时准备协助任何希望离开俄罗斯军队回国的公民。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：雇佣兵、Soldier、俄乌战争、印尼
 
@@ -1016,7 +1556,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fgrab.jpg%3Fitok%3D5CfuUsZj&q=75" alt="泰国曼谷一名GrabFood送餐员申诉，因身穿制服在商场美食阁用餐，被要求脱下外套。（图：The Thaiger）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/grab.jpg?w=1200&ssl=1&quality=75" alt="泰国曼谷一名GrabFood送餐员申诉，因身穿制服在商场美食阁用餐，被要求脱下外套。（图：The Thaiger）"></div>
 
 泰国曼谷一名GrabFood送餐员申诉，因身穿制服在商场美食阁用餐，被要求脱下外套。（图：The Thaiger）
 
@@ -1044,6 +1584,24 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 多名送餐员也留言分享类似经历，指自己曾因身穿工作制服而遭商家区别对待，甚至有餐饮业者不允许他们在店内等候取餐。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：泰国、bangkok、mall、Grab、歧视、用餐
 
 
@@ -1062,7 +1620,7 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Funname_1.jpg%3Fitok%3DPrVLKZEC&q=75" alt="11月峇厘岛水灾时，游客骑摩托车涉水而过。（图：Antara）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/unname_1.jpg?w=1200&ssl=1&quality=75" alt="11月峇厘岛水灾时，游客骑摩托车涉水而过。（图：Antara）"></div>
 
 11月峇厘岛水灾时，游客骑摩托车涉水而过。（图：Antara）
 
@@ -1076,7 +1634,123 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 当局也鼓励连锁酒店和旅游景点业者取得防灾准备认证，并在人流密集地区配置自身的应急人员和设备。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：天灾、Christmas、元旦、旅游、峇厘岛
+
+
+---
+### 吉布提外海油轮起火 19人获救7名船员失踪
+
+*2026-12-17 18:40｜8world*
+
+摘要：一艘油轮16日在吉布提外海起火后沉没，船上26人中19人获救、7人失踪。
+
+英国海事贸易行动办公室称油轮遭不明抛射物击中；专家怀疑胡塞武装涉案，但吉布提政府说起火原因未定。
+
+涉事油轮悬挂多米尼克国旗，事发前已在吉布提港卸下石油货物，正驶往阿联酋富查伊拉。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_184043.png?w=1200&ssl=1&quality=75" alt="示意图。（图：法新社）"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+
+东非国家吉布提（Djibouti）当局表示，一艘油轮昨天（16日）在吉布提外海起火，船上26人当中，有19人获救，另外七名船员下落不明。
+
+英国海事贸易行动办公室（UKMTO）表示，油轮遭不明抛射物击中，严重受损并沉没。有海事安全专家怀疑，袭击可能是也门胡塞武装所为，但吉布提政府强调，起火原因仍未确定。
+
+《法新社》报道，涉事船只悬挂多米尼克国旗、运输油品和化学品。
+
+吉布提总统府发表声明表示，这艘油轮昨天上午已在吉布提港卸下全部石油货物，随后继续驶往阿拉伯联合酋长国的富查伊拉（Fujairah）。事故发生在距离吉布提海岸约30海里的海域。
+
+一艘途经的帆船救起19名船员，当局正继续搜寻其余七人。
+
+吉布提位于非洲之角，地处非洲与阿拉伯半岛交汇处，并同具有重要战略意义的曼德海峡（Bab el-Mandeb Strait）毗邻。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
+標籤：吉布提、油轮、起火、获救、djibouti
+
+
+---
+### 特朗普否决公开爱泼斯坦档案法案 引发两党议员强烈不满
+
+*2026-12-17 18:29｜8world*
+
+摘要：特朗普在期限届满前否决要求进一步公开爱泼斯坦档案的法案，称其“违反宪法”。
+
+特朗普称法案不会提高透明度，反会伤害受害者和无辜证人；两党议员强烈不满。
+
+众议院17日上午9点将表决是否推翻否决；法案此前在众议院419票对4票通过，参议院一致通过。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_183447.png?w=1200&ssl=1&quality=75" alt="美国总统特朗普。（图：美联社）"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
+
+美国总统特朗普在要求进一步公开已故富豪爱泼斯坦（Jeffrey Epstein）相关档案的法案即将自动成为法律前数分钟，行使总统否决权，引发共和党和民主党议员强烈不满。
+
+《法新社》报道，特朗普在午夜期限届满前，否决了《爱泼斯坦档案透明法案II》，并形容有关法案“违反宪法”。
+
+特朗普通过白宫发表声明表示，这项立法不会进一步提高公众透明度，反而会伤害爱泼斯坦案的受害者和无辜证人。
+
+美国国会众议院已安排在美国东部时间今天（17日）上午9点，也就是新加坡时间今晚10点举行表决，寻求推翻特朗普的否决决定。
+
+有关法案早前在众议院以419票对4票获得通过，并在参议院获得一致通过。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
+標籤：特朗普、爱泼斯坦、Donald Trump、Jeffrey Epstein、否决权
 
 
 ---
@@ -1111,6 +1785,24 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 荷兰大型零售集团Ahold Delhaize上个月也遭遇网络攻击，导致旗下广受欢迎的连锁超市Albert Heijn出现货架空置的情况。
 
 这起事件凸显网络攻击除了可能造成个人资料外泄，也可能影响企业的供应链、物流配送和日常营运。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：资料外泄、网络攻击、人工智能、data breach
 
@@ -1150,6 +1842,24 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 英国则在10月推出名为“做好准备”（Be Ready）的宣传运动，鼓励各家各户储备应急物资，以应对基本服务中断的情况。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：网络攻击事件、必需品、cyberattacks、stockpile
 
 
@@ -1186,6 +1896,24 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 澳洲警方正调查这起网络攻击事件，并追查是否有犯罪集团使用人工智能工具犯案。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：伍尔沃斯、Woolworths、网络攻击、缺货
 
 
@@ -1209,6 +1937,24 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 韩国总统李在明在出席二十国集团（G20）峰会期间，收到意大利总理梅洛尼女儿的亲笔信。（图：韩联社）
 
 韩国总统李在明在出席二十国集团（G20）峰会期间，收到意大利总理梅洛尼女儿的亲笔信。身为韩流音乐（K-pop）粉丝的她，特地用韩文写信，表达自己对韩国的喜爱。 韩联社报道，李在明星期二（15日）在社交媒体平台X分享这封亲笔信的照片。 照片显示，信上除了画有相信是李在明、其夫人金惠景和梅洛尼的人物画像，还有韩国和意大利的国旗。 梅洛尼的女儿吉内芙拉（Ginevra Giambruno）在信中用韩文写道：“亲爱的李在明和金惠景，你们好。我叫吉内芙拉，我很喜欢你们的国家。” 李在明透露，这封信是由梅洛尼亲手转交给他的。两国领导人目前都在美国迈阿密出席G20峰会。 他在帖文中写道：“就像韩国喜爱意大利一样，意大利也喜爱韩国。” 吉内芙拉向来喜爱韩国流行音乐。今年1月，她随母亲访问韩国时，还带着韩国女团BLACKPINK的应援棒。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：韩国、意大利、李在明、lee jae myung、South Korea、梅洛尼
 
@@ -1244,6 +1990,24 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 因深陷履历及诚信争议，任命受到批评。他过去曾形容新加坡是全球“最肮脏种族”的聚居地，并为有关言论道歉。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：李在明、lee jae myung、施政满意、支持率、韩国
 
 
@@ -1272,109 +2036,25 @@ Facebook群组Complaint Singapore发布的照片显示，一辆罗厘停在路�
 
 金正恩视察军工厂当天，朝鲜也向西部沿岸外的黄海发射了多枚短程弹道导弹。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：武器、nuclear weapon、发展核武器、kim jung en、韩国
-
-
----
-### 韩亚航空完成最后一趟航班 并入大韩航空结束38年历史
-
-*2026-12-17 13:26｜8world*
-
-摘要：韩亚航空17日正式并入大韩航空，结束38年独立营运，也终结韩国两大全服务航空公司并立格局。
-
-最后一趟航班OZ1073于16日晚从东京成田飞抵仁川，呼应其1990年首条国际定期航线。
-
-韩亚航空疫情期间陷入财务困境，2024年12月被大韩航空收购；品牌名称和多彩涂装将逐步消失。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_132647.png%3Fitok%3DQVl3mm80&q=75" alt="韩亚航空的两个工会在首尔金浦国际机场举行告别仪式。（图：韩联社）"></div>
-
-韩亚航空的两个工会在首尔金浦国际机场举行告别仪式。（图：韩联社）
-
-韩国韩亚航空完成最后一趟航班，为38年的独立营运历史画下句点。韩亚航空今天（17日）正式并入大韩航空，韩国长达数十年的两家全服务航空公司并立格局也宣告结束。 综合韩联社和《朝鲜商业日报》报道，韩亚航空（Asiana Airlines）最后一趟航班OZ1073从日本东京成田机场起飞，于韩国当地时间昨天（16日）晚上10点33分左右降落在仁川国际机场。 韩亚航空于1990年1月开通首条定期国际航线，目的地正是东京成田机场。时隔近37年，韩亚航空也以从成田机场飞返韩国的航班，结束独立营运。 机长通过机上广播向乘客致谢。 他说：“过去38年来，我们与韩亚航空结下了美好而珍贵的情谊。从明天起，我们将在大韩航空延续这份情谊。衷心感谢大家多年来的喜爱与支持。” 根据全球航班追踪网站Flightradar24的数据，OZ1073也是当天最多人追踪的航班。 韩亚航空的两个工会昨天也在首尔金浦国际机场举行告别仪式。 昨晚10点45分左右，工会代表在机场国际航班抵境大厅，向执飞东京羽田机场至金浦机场OZ1035航班的机组人员献上花束，以表达谢意。 韩亚航空于1988年开始营运，当时仅有两架客机，后来逐步发展成为一家大型国际航空公司，航线覆盖23个国家的60座城市。 不过，韩亚航空在冠病疫情期间陷入财务困境，最终于2024年12月被竞争对手大韩航空收购。 随着两家航空公司正式整合，韩亚航空的名称将从机场航班资讯显示屏上消失，客机标志性的多彩涂装也将逐步走入历史。
-
-標籤：韩亚航空、Asiana Airlines、告别仪式、大韩航空、韩国、South Korea
-
-
----
-### 拒接待食客惹议 日本餐馆店主喊话新加坡人：尽管给一星差评
-
-*2026-12-17 10:33｜8world*
-
-摘要：日本熊本市一家螃蟹料理餐馆拒接新加坡等4地顾客引争议，店主17日再发文回应。
-
-店主称事件源于4名新加坡顾客用餐前1小时取消订位，餐馆已备好食材，因此宣布拒接新加坡顾客。
-
-店主指餐馆随后遭一星差评，反呛新加坡网民尽管给差评，并称希望改善新加坡人礼仪。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjapan.jpg%3Fitok%3DiaNIrVD2&q=75" alt="日本熊本市一家螃蟹料理餐馆店主再发文，喊话新加坡网民尽管给一星差评。（图：matsuba60 IG)"></div>
-
-日本熊本市一家螃蟹料理餐馆店主再发文，喊话新加坡网民尽管给一星差评。（图：matsuba60 IG)
-
-日本熊本市一家螃蟹料理餐馆日前因宣布拒绝接待包括新加坡在内的四个国家和地区的顾客 ，引发争议。店主如今再发文回应，声称餐馆接连收到一星差评，更直接向新加坡网民喊话，尽管给餐馆一星差评。
-
-店主今天（17日）在Instagram发布手写告示，重述事件经过，指四名新加坡顾客原本预约晚上7点用餐，却在用餐时间前一小时发电邮取消订位，而餐馆当时已准备好食材。
-
-他说，自己因此感到气愤，发文宣布拒绝接待新加坡顾客，之后餐馆的谷歌评论区便接连出现一星差评。
-
-店主以“卑鄙、耍小手段“形容有关行为，并直接向新加坡网民喊话。
-
-“正在看这篇帖文的新加坡人，尽管给一星差评吧。只要给一星，外国人就不会来了，那正是我求之不得的事。”
-
-他还称，谷歌评分不过是花钱就能买到的东西，并调侃自己想成为全日本评分最低的餐馆。
-
-针对有网民指出，并非所有新加坡人都有不当行为，日本人同样也会临时取消订位，店主表示，他并非不能理解这些观点。
-
-不过，他坦言，面对临时取消订位的顾客，他无法若无其事地说：“知道了，欢迎下次再来。”
-
-他认为，正是日本人过于宽容，才让外国人得寸进尺、为所欲为。
-
-他也认为，临时取消订位的顾客可能在其他餐馆做出同样的行为，因此必须好好管教他们，不能纵容这种行为。
-
-店主表示，希望这篇帖文能让新加坡人的礼仪有所改善。
-
-针对早前发布的Instagram帖文被删除，店主强调，自己绝不会主动删除帖文，因为他一点也不觉得心虚。
-
-他也表示不会封锁网民，并称自己行事光明磊落。
-
-店主早前在Instagram发布手写告示，列举部分顾客的不当行为，并宣布拒绝接待来自新加坡、马来西亚、中国大陆和台湾的顾客。
-
-標籤：日本、Japan、店主、发文、新加坡人、拒绝
-
-
----
-### 西班牙央行前行长德科斯获任欧洲央行行长
-
-*2026-12-17 10:11｜8world*
-
-摘要：西班牙中央银行前行长德科斯正式获任命为欧洲央行行长。
-
-德科斯将在明年2月8日上任，接替任期届满的拉加德。
-
-德科斯任期八年、不得连任；他将在明年3月18日主持首次政策会议。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F2026-12-07t132431z_2026760007_rc213paye9xi_rtrmadp_3_ecb-president-hearing.jpg%3Fitok%3DQrtjhqTN&q=75" alt="德科斯获任命为欧洲央行行长。（图：路透社）"></div>
-
-德科斯获任命为欧洲央行行长。（图：路透社）
-
-西班牙中央银行前行长德科斯（Pablo Hernandez de Cos）正式获任命为欧洲央行行长。
-
-他将在明年2月8日上任，接替任期届满的现任行长拉加德（Christine Lagarde），并在明年3月18日主持首次政策会议。
-
-Pablo Hernández de Cos
-
-標籤：欧洲中央银行、Pablo Hernández de Cos、西班牙中央银行
 
 
 ---
@@ -1430,6 +2110,24 @@ Pablo Hernández de Cos
 
 目前，武汉儿童医院的专科护理团队也通过远程指导，为当地医护人员提供技术支援，持续跟进男婴的康复情况。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：中国、wuhan、早产儿、先天性疾病、手术
 
 
@@ -1466,6 +2164,24 @@ Pablo Hernández de Cos
 
 香港今年头11个月，共接到345起资料外泄事故的通报，年比增加53%。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：个资外泄、personal information、information leaking、网络攻击、香港
 
 
@@ -1491,6 +2207,24 @@ Pablo Hernández de Cos
 华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
 
 外交部另外三名发言人是：新闻司司长毛宁，以及副司长林剑和郭嘉昆。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：华春莹、新闻发言人、外交部、中国
 
@@ -1572,6 +2306,24 @@ Pablo Hernández de Cos
 
 她坦言，三姐妹过去过于关注自己的生活和家庭，忽略了母亲的处境。她们不禁反思，如果当年能更坚决地劝母亲转行，并为她提供更稳定的经济支持，这场悲剧是否就有可能避免。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：性工作、卖淫、勒毙、单亲妈妈、中国
 
 
@@ -1609,6 +2361,24 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 检方指，广州华多通过上述方式控制欢聚集团，再通过新加坡的 JOYY 公司辗转投资 6 家公司，最终由注册在英属维京群岛的 TF 公司入主 SHOPLINE 。
 
 检方今天以涉嫌违反《两岸人民关系条例》为由，起诉两名台湾籍总经理叶力维和徐向纬，以及商线科技、先科技和乔富三家公司，同时通缉李婷等四人。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：台湾、Taiwan、起诉、中国、china investor
 
@@ -1650,6 +2420,24 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 李祥兵目前已抵达泰国寻人，并准备向中国驻泰国大使馆寻求协助。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：河北、中国、China、Hebei
 
 
@@ -1679,6 +2467,24 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 另外，黄金交易所正研究如何以更低成本、更短时间，将黄金运往中国大陆提炼和提纯，再运回香港出售。
 
 张德熙也建议政府兴建大型黄金储存设施，让更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：黄金、Gold、Hong Kong、香港
 
@@ -1728,6 +2534,24 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 双方明天（ 16 日）将举行一日城市论坛，预计签署协议，推动时尚行业及交通领域的合作。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：中国、China、台湾、Taiwan、上海、Shanghai、论坛、forum
 
 
@@ -1762,6 +2586,24 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 这名人士坦言，选举结束后，国民党的资金几乎已经耗尽。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：国民党、财务困境、薪水、郑丽文
 
 
@@ -1793,6 +2635,24 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 案件经过52天审讯后，陪审团一致裁定邝球和蔡天凤的前大伯邝港杰，并以七比一的多数票，裁定前夫邝港智罪成。
 
 法官随后判处三人终身监禁。三人也承认阻止合法埋葬尸体罪，分别被判监禁三年九个月到七年。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：名媛蔡天凤碎尸案、谋杀罪、Murder、上诉、香港
 
@@ -1836,6 +2696,24 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 当酮体在血液中大量积聚，导致血液酸性增加，就可能引发酮症酸中毒。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：中国、china、女子、减肥、注射、中毒
 
 
@@ -1871,6 +2749,24 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 分析认为，制造业一直受到人工智能相关投资支撑，但随着围绕人工智能融资和数据中心建设的不确定性日益增加，制造业的增长势头可能开始减弱。
 
 international oil price
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：油价下跌、international oil price、consumer spending、US .消费开支
 
@@ -1908,6 +2804,24 @@ international oil price
 
 分析认为，这可能拖慢美国这一季的经济增长。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：美国商业活动、business activity、放缓、美国
 
 
@@ -1931,6 +2845,24 @@ international oil price
 道琼斯工商指数涨203点，报4万7916点；标准与普尔500指数升高81点，报6974点；反映科技股走势的纳斯达克指数上扬342点，报2万3449点。
 
 交易员说，半导体类股走强，以及美国总统特朗普向中国国家主席习近平表示，美国愿意对华出口更多晶片，带动科技股上涨，支持股市回升。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：股票、stock market、科技股、华尔街股市
 
@@ -1965,6 +2897,24 @@ international oil price
 另一方面，新元兑令吉的汇率，也从12月初的3.235令吉高位回落，目前徘徊在3.20令吉左右。
 
 ，新元兑令吉本月再次走高，一度创下逾一年来的新高。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：新币、SGD、人民币、Renminbi、USD、美元、ringgit、马币
 
@@ -2004,6 +2954,24 @@ international oil price
 
 她指出，系统性风险可能有限，但银行将面临融资交易减少及手续费收入下滑的冲击，而数据中心业务对业绩的巨大贡献，短期内恐怕难以完全由其他业务填补。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：华侨银行、星展银行、大华银行、晶片出口
 
 
@@ -2031,6 +2999,24 @@ international oil price
 《纽约时报》引述知情人士的消息说，黄仁勋在上一轮的闭门听证会上承认，同更多外籍女子有染，其中包括一名台湾人。不过，《路透社》报道，目前还无法证实这个消息。
 
 有分析师认为，黄仁勋继续担任英伟达首席执行官的可能性正日益降低。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：英伟达、NVIDIA、股价、shares
 
@@ -2062,6 +3048,24 @@ international oil price
 
 交易员说，市场对经济增长放缓和能源需求下降的担忧，抵消了中东航运面临的威胁，导致油价下跌。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：油价、原油价格、oil prices
 
 
@@ -2087,6 +3091,24 @@ international oil price
 交易员说，原油价格下跌，拖累能源股走低。
 
 此外，云端服务供应商甲骨文（Oracle）的收入预测超越预期，促使公司股价猛涨将近10%，未能带动受挫科技股的买盘，加上市场对人工智能投资回报的广泛担忧依然存在，使股市面对下行压力。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：stock market、全球股市、华尔街股市、美国
 
@@ -2118,6 +3140,24 @@ international oil price
 
 Producer Price Index
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：美国、生产物价、United States、Producer Price Index
 
 
@@ -2143,6 +3183,24 @@ Producer Price Index
 道琼斯工商指数下滑494点，报4万8500点；标准与普尔500指数跌82点，报6985点；反映科技股走势的纳斯达克指数滑落279点，报2万3309点。
 
 交易员说，晶片和人工智能相关类股上星期遭遇抛售后，仍面临下行压力；市场对人工智能投资热潮的担忧，以及联邦储备局加息的预期，也使市场处于守势，影响了股市的表现。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：stock market、全球股市、华尔街股市、美国
 
@@ -2192,6 +3250,24 @@ Producer Price Index
 
 他预计，澳洲央行将在较长一段时间内维持利率不变，直到明年第四季才会启动降息。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：新元、澳元、澳大利亚、SGD、AUD、Australia
 
 
@@ -2210,6 +3286,24 @@ Producer Price Index
 
 利物浦以4比2，击退伯恩茅斯，晋升四强。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：English League Cup、英格兰足球联赛杯、crystal palace、Sunderland A.F.C.
 
 
@@ -2224,6 +3318,24 @@ Producer Price Index
 
 西班牙甲组足球联赛消息：西班牙人和塞尔塔以1比1，打成平手。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：西班牙甲组足球联赛、Spanish La Liga、Espanyol
 
 
@@ -2237,6 +3349,24 @@ Producer Price Index
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_085229.png%3Fitok%3DhaaNCdnX&q=75" alt="亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）"></div>
 
 亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：Atalanta、意大利甲组足球联赛、Italian Serie A
 
@@ -2254,6 +3384,24 @@ Producer Price Index
 
 English Premier League
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：英超、英格兰超级足球联赛、English Premier League、Hull City、Tottenham
 
 
@@ -2267,6 +3415,24 @@ English Premier League
 马德里竞技队遭巴伦西亚以2比2逼和。（图：路透社）
 
 西班牙甲组足球联赛消息：马德里竞技队遭巴伦西亚以2比2逼和。拉科鲁尼亚以1比1，踢和毕尔巴鄂。皇家社会以2比0，击败赫塔费。皇家马德里队以5比0，轻取奥萨苏纳。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：西班牙甲组足球联赛、La Liga、西班牙马德里竞技队、巴伦西亚、Atlético Madrid、Valencia
 
@@ -2282,6 +3448,24 @@ English Premier League
 
 意大利甲组足球联赛消息：拉齐奥以2比1，击败罗马。国际米兰遭都灵以3比3逼和。帕尔马以1比0，击退菲奥伦蒂那。那波利和体育米兰以1比1，打成平手。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：意大利甲组足球联赛、拉齐奥、Lazio、罗马、Roma
 
 
@@ -2295,6 +3479,24 @@ English Premier League
 拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。（图：路透社）
 
 德国甲组足球联赛消息：拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。美因茨以1比4，惨败给弗赖堡。不来梅以0比3，输给莱沃库森。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：德国甲组足球联赛、拜仁慕尼黑、霍芬海姆、Bayern Munich、Bundesliga、Hoffenheim
 
@@ -2312,6 +3514,24 @@ English Premier League
 
 English Premier League
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：英格兰超级足球联赛、English Premier League、EPL、阿申纳、伯恩茅斯
 
 
@@ -2321,6 +3541,30 @@ English Premier League
 *2026-12-13 12:49｜8world*
 
 英格兰超级足球联赛消息：曼彻斯特市队以3比3，踢和切尔西。利物浦和利兹联队互交白卷。富勒姆以0比2，不敌布伦特福德。伊普斯维奇以0比3，败给纽卡斯尔。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t200004z_365694144_up1emcc1hdjn1_rtrmadp_3_soccer-england-mci-che.jpg%3Fitok%3DLl5GZ-mb&q=75" alt="曼彻斯特市队以3比3，踢和切尔西。（图：路透社）"></div>
+
+曼彻斯特市队以3比3，踢和切尔西。（图：路透社）
+
+English Premier League
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：英格兰超级足球联赛、EPL、English Premier League
 
@@ -2362,6 +3606,24 @@ English Premier League
 
 另外，马来西亚羽毛球总会长扎富睿也呼吁外界尊重苏伟译的隐私，避免过多追问细节。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
+
 標籤：Soh Wooi Yik、苏伟译、退役、羽球、马来西亚、Malaysia
 
 
@@ -2385,6 +3647,24 @@ English Premier League
 英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。（图：路透社）
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：欧洲杯足球联赛、UEFA Europa League、伯恩茅斯、比尔森胜利
 
@@ -2413,6 +3693,24 @@ English Premier League
 泰国羽坛一哥昆拉武特以21比16、21比19，直落两局战胜法国的拉尼耶，和拉尼耶同样是一胜一负，能否晋级，还要看明天最后一场小组赛的战果。安东森两战皆负，基本上已经无望出线。
 
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/2026-12-04t055234z_154783726_rc2t0pambz5k_rtrmadp_3_philippines-politics.jpg?w=1200&ssl=1&quality=75" alt="菲律宾参议院投票通过副总统莎拉弹劾案"></div><p align="center"><em>菲律宾参议院投票通过副总统莎拉弹劾案</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_141507.png?w=1200&ssl=1&quality=75" alt="安华证实有人企图推翻政府 因未获多数支持宣告失败"></div><p align="center"><em>安华证实有人企图推翻政府 因未获多数支持宣告失败</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_cgh_pulau_ubin.jpeg?w=1200&ssl=1&quality=75" alt="一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康"></div><p align="center"><em>一次偶遇促成暖心计划 社区护士登上乌敏岛守护岛民健康</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡人因乱丢垃圾 在柔佛履行社区服务令"></div><p align="center"><em>四名新加坡人因乱丢垃圾 在柔佛履行社区服务令</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：世界羽毛球联合会年终总决赛、叻斯亚·森、安东森、Lakshya Sen
 
@@ -2457,6 +3755,22 @@ English Premier League
 她透露，妈妈不时催婚，每次被催婚，她就送妈妈一只狗转移注意力。妈妈甚至希望她至少生一个孩子，她则幽默回应：“我自己就是小孩了。”
 
 温岚坦言，目前还没有做好当妈妈的准备，也没有冻卵，希望一切顺其自然。身边有朋友48岁仍能自然怀孕，也让她对未来保有期待，笑称希望能在停经前实现生育愿望。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
 
@@ -2521,6 +3835,22 @@ English Premier League
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F17%2F20260417_ent_benz-hui.jpg%3Fitok%3DEJTcM0E3&q=75" alt="许绍雄遗作父子戏，一句“我爱你”太催泪！丘梓谦揭对戏内幕"></div><p align="center"><em>许绍雄遗作父子戏，一句“我爱你”太催泪！丘梓谦揭对戏内幕</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F13%2F20260313_ent_themis.jpg%3Fitok%3D8N_Zf7VL&q=75" alt="佘诗曼化身法官守护公义，许绍雄遗作《正义女神》3月16日上线"></div><p align="center"><em>佘诗曼化身法官守护公义，许绍雄遗作《正义女神》3月16日上线</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
 
@@ -2596,7 +3926,23 @@ View this post on Instagram
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_ent_jay-chou-1.jpg%3Fitok%3DOnSqsYb0&q=75" alt="周杰伦网球赛拿亚军 幽默怪球拍：借别人的打不顺手啦"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div>
 
 圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
 
@@ -2658,6 +4004,22 @@ View this post on Instagram
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+
 ---
 
 ---
@@ -2690,6 +4052,8 @@ Dominic McLaughlin、Arabella Stanton和Alastair Stout分别饰演“Harry Potte
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="（图：HBO Max）"></div><p align="center"><em>（图：HBO Max）</em></p>
+
 “麻瓜们”，准备好一起重返魔法世界了吗？
 
 HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣诞节全球首播，全新一代魔法“铁三角”也正式亮相。最新曝光的预告片中，3名小演员互动自然又有默契，让不少网友对新版剧集充满期待。
@@ -2715,6 +4079,20 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F11%2F20250611_ent_harrypotter.jpg%3Fitok%3DuXRDKSuy&q=75" alt="“Harry Potter”原创剧集再公开9位角色演员名单！"></div><p align="center"><em>“Harry Potter”原创剧集再公开9位角色演员名单！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F31%2F20250531_ent_harrypotter.jpg%3Fitok%3Dwergqyoy&q=75" alt="“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！"></div><p align="center"><em>“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
 
 ---
 
@@ -2769,6 +4147,22 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
 
@@ -2825,6 +4219,22 @@ BARO Entertainment透过官方声明表示，为了保护边佑锡的权益，�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F10%2F20260810_ent_twice-jeongyeon_01_0.jpg%3Fitok%3DxVDllUYb&q=75" alt="TWICE定延证实不续约JYP！将成为边佑锡师妹"></div><p align="center"><em>TWICE定延证实不续约JYP！将成为边佑锡师妹</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F30%2F20260630_ent_byeon-woo-seok_01.jpg%3Fitok%3DOwSEt5ED&q=75" alt="共度浪漫之夜！边佑锡9月举办粉丝见面会 “The Secret Library”"></div><p align="center"><em>共度浪漫之夜！边佑锡9月举办粉丝见面会 “The Secret Library”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
 
@@ -2906,7 +4316,23 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ls_lifetips_quiz-when-the_bills-are-sent-ti-you_01.png%3Fitok%3DhEs1G4Jv&q=75" alt="买单时，你会看一眼总额就付钱，还是仔细核对明细？"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div>
 
 圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
 
@@ -2951,6 +4377,22 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75" alt="食谱：传统绿豆爽"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ls_food_sea-coconut-longan-snow-fungus-and-lotus-seed-dessert-recipe.jpeg%3Fitok%3DGIrjlJ8B&q=75" alt="食谱：海底椰龙眼雪耳莲子"></div><p align="center"><em>食谱：海底椰龙眼雪耳莲子</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
 
@@ -3022,7 +4464,23 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F09%2F20260609_ent_brigitte-lin-1.jpg%3Fitok%3DH-NfUBzG&q=75" alt="71岁林青霞淡妆游会昌戏剧小镇！粉丝高呼“我爱你”，她亲切回应融化全场"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div>
 
 圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
 
@@ -3078,7 +4536,23 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 另一方面，也有网友怒批乱丢烟蒂的行为缺乏公德心，指出干枯落叶本就容易起火，随手丢弃未熄灭的烟蒂，可能因一时疏忽酿成严重火灾。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div>
 
 圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
 
@@ -3141,6 +4615,22 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
 
@@ -3224,6 +4714,22 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+
 ---
 
 ---
@@ -3302,6 +4808,22 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F20%2F20240420_ent_dune2_10.jpeg%3Fitok%3DZSU6mTC0&q=75" alt="【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说"></div><p align="center"><em>【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+
 ---
 
 ---
@@ -3351,6 +4873,22 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F17%2F20260917_ent_onceuponatimeinthemiddleeast_02.jpg%3Fitok%3DGotGlcLE&q=75" alt="20260917 ent onceuponatimeinthemiddleeast 02"></div><p align="center"><em>20260917 ent onceuponatimeinthemiddleeast 02</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F15%2F20261015_ent_once-upon-a-time-me_01.jpg%3Fitok%3DV9vE8Tdg&q=75" alt="【满城三带黄金甲】《欢迎来龙餐馆》：战火、灶火，世间残酷、人间温情"></div><p align="center"><em>【满城三带黄金甲】《欢迎来龙餐馆》：战火、灶火，世间残酷、人间温情</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
 
@@ -3412,6 +4950,22 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2F20261030_ent_patrick-stewart.jpeg%3Fitok%3DgTk4x767&q=75" alt="永别了“X教授”！ 英国演员Patrick Stewart病逝，“Avengers: Doomsday”成遗作"></div><p align="center"><em>永别了“X教授”！ 英国演员Patrick Stewart病逝，“Avengers: Doomsday”成遗作</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+
 ---
 
 ---
@@ -3463,6 +5017,22 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_chen-liping-mengfm.jpg%3Fitok%3DjVdNQBms&q=75" alt="华艺节2027“历代翘楚”齐聚！陈莉萍首演音乐剧、梦FM回家开唱添亮点"></div><p align="center"><em>华艺节2027“历代翘楚”齐聚！陈莉萍首演音乐剧、梦FM回家开唱添亮点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F02%2F20251202_ent_huayi2026.jpg%3Fitok%3DBAfLqHty&q=75" alt="华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！"></div><p align="center"><em>华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
 
@@ -3538,6 +5108,22 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 日期： 12月18日（星期五） 时间： 7.30pm 地点： The Theatre at Mediacorp 票价： $208（VIP）、$158、$138、$118、$88 购票： BOOKMYSHOW.SG
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+
 ---
 
 ---
@@ -3607,6 +5193,22 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F25%2F20260925_ent_e-news_the-best-time-of-the-four-heavenly-kings_01.jpeg%3Fitok%3DSfvBVNxp&q=75" alt="回到四大天王颜值巅峰期 张学友只需一支麦克风，其他3王各有“帅”伤力！"></div><p align="center"><em>回到四大天王颜值巅峰期 张学友只需一支麦克风，其他3王各有“帅”伤力！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_ent_music_they-sing-perfectly-like-listenting-to-cd.jpeg%3Fitok%3DjRldQ67n&q=75" alt="单靠一副好嗓子还不够！这些歌手如何练成“行走的CD”？"></div><p align="center"><em>单靠一副好嗓子还不够！这些歌手如何练成“行走的CD”？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
 
@@ -3706,6 +5308,22 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F30%2F0260730_ls_food_british-hainan-moving-out-in-october_01.jpeg%3Fitok%3D4s4_PG57&q=75" alt="复古主题英式海南餐厅British Hainan营业至10月中，将另觅新据点"></div><p align="center"><em>复古主题英式海南餐厅British Hainan营业至10月中，将另觅新据点</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+
 ---
 
 ---
@@ -3761,6 +5379,22 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F27%2F20260827_ent_mat_yeung_01.jpg%3Fitok%3Dn04pcEgi&q=75" alt="已解封重新营业！杨明马来西亚烧腊店被查封原因是……"></div><p align="center"><em>已解封重新营业！杨明马来西亚烧腊店被查封原因是……</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F26%2F20260829_ent_matyeung.jpg%3Fitok%3Dw0QbbgPE&q=75" alt="新婚、烧腊店遭查封、78岁岳母离世，杨明1个月内接连经历红白事！"></div><p align="center"><em>新婚、烧腊店遭查封、78岁岳母离世，杨明1个月内接连经历红白事！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
 
@@ -3827,6 +5461,22 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ls_bodysos_knowing-it-is-unhealthy-yet-chefs-still-use-so-much_01_0.jpg%3Fitok%3D4occDblL&q=75" alt="明知道不健康，厨师为何还要下重手？"></div><p align="center"><em>明知道不健康，厨师为何还要下重手？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ls_bodysos_how-much-healthier-could-you-be-if-you-gave-up-chilli_01_0.png%3Fitok%3DasZL7SXu&q=75" alt="戒掉辣椒，能还你多少健康？"></div><p align="center"><em>戒掉辣椒，能还你多少健康？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
 
@@ -3901,6 +5551,22 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F02%2F20260702_sing-like-jay-chou-is-not-an-excuse_01.png%3Fitok%3D6me-a4gp&q=75" alt="“咬字不清”是风格？好好唱歌，别再拿周杰伦当挡箭牌！"></div><p align="center"><em>“咬字不清”是风格？好好唱歌，别再拿周杰伦当挡箭牌！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F22%2F20260522_ls_bodysos_when-my-idols-cannot-sing-anymore_01.jpg%3Fitok%3D7sUWjBfL&q=75" alt="我的偶像“不能唱了”……"></div><p align="center"><em>我的偶像“不能唱了”……</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
 
@@ -4248,6 +5914,22 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ls_dior-beauty-jeanette-aw-chantalle-ng-carrie-wong_0.jpg%3Fitok%3DbRHGfqHa&q=75" alt="Dior在滨海湾金沙打造本地最甜圣诞树！欧萱、黄思恬、黄暄婷抢先来打卡"></div><p align="center"><em>Dior在滨海湾金沙打造本地最甜圣诞树！欧萱、黄思恬、黄暄婷抢先来打卡</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+
 ---
 
 ---
@@ -4299,6 +5981,22 @@ ARTBOX也邀10名创意及表演艺术工作者参与，带来现场演出、开
 更多活动及购票详情，可浏览官方网站： www.artbox.sg 。
 
 日期： 2027年3月26日–28日、4月2日–4日（Fri-Sun） 时间： 12pm-11pm（10pm停止入场） 地点： 新加坡博览中心（Singapore Expo）3号展厅
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
 
@@ -4744,6 +6442,22 @@ VivoCity今年推出 “Super Mario Holiday Power-Up” ，将经典电玩世界
 
 无论是热闹的圣诞市集、可爱的卡通人物装置，还是闪闪发亮的圣诞树，新加坡今年的圣诞活动都有不少值得探索的惊喜。趁着圣诞节到来之前，约上家人朋友，一起出门感受浓浓的节日气氛吧！
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
+
 ---
 
 ---
@@ -4819,6 +6533,22 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_patricia-lim2.jpeg%3Fitok%3DsGPFbHjy&q=75" alt="Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力"></div><p align="center"><em>Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_game-on-dreamers.jpg%3Fitok%3DvCzbOk8y&q=75" alt="电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会"></div><p align="center"><em>电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
 
@@ -4985,6 +6715,22 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 在他看来，配乐既是一门艺术，也是一门技艺。创作者必须深入了解导演的背景、世界观和创作初衷，再融入自身的人生经历与感悟，为故事谱写贯穿始终的音乐脉络。
 
 这也是两人选择在AI时代携手创业的初衷，在科技不断革新的同时，坚守影视音乐创作中属于人的情感和温度。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797477618-image.jpg%3Fitok%3DjOHQU_pz&q=75" alt="20261217_ls_Britishhainan_vod01"></div><p align="center"><em>20261217_ls_Britishhainan_vod01</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797472847-image.jpg%3Fitok%3DIfI_tGh2&q=75" alt="20261221_ent_rebecca-xmas_vod"></div><p align="center"><em>20261221_ent_rebecca-xmas_vod</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1797396016-image.jpg%3Fitok%3DhvvWwxyC&q=75" alt="20261216_ent_BTS_cityarirangfanvillage"></div><p align="center"><em>20261216_ent_BTS_cityarirangfanvillage</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_bts-the-city_thumbnail_0.png%3Fitok%3Dzx6uuMWp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F26%2Fpodcast_website_640x360.jpg%3Fitok%3D1lMwVcVZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZjHBURIN&q=75" alt="准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
 
 ---
 

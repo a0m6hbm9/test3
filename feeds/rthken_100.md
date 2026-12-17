@@ -1,3 +1,23 @@
+### ECB raises interest rates, more hikes possible
+
+*2026-12-17 22:34*
+
+added by RTHK
+
+ECB raises interest rates, more hikes possible
+
+2026-12-17 HKT 22:34
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881949_1_20261217220534.jpg&q=75" alt="Christine Lagarde will step down as ECB president in February. Photo: Reuters"></div>
+
+Christine Lagarde will step down as ECB president in February. Photo: Reuters
+
+The European Central Bank (ECB) raised interest rates on Thursday to combat an energy price-induced inflation surge and kept the door open to further tightening with a warning that price growth could turn out to be higher, even if risks were more balanced. Inflation shot to 4 percent this autumn, twice the ECB's target, and continuing conflict in the Middle East is fuelling worries among policymakers that workers will demand more pay in compensation, creating a hard-to-break wage-price spiral. Thursday's widely telegraphed and fully priced in 25-basis-point move takes the benchmark deposit rate to 2.75 percent, a level seen high enough to at least mildly restrict economic growth and cool price pressures. "While the risks to the inflation outlook are still to the upside, they have become more balanced," the ECB said in a statement. "The risks to the growth outlook are still to the downside, particularly in the near term." The rate hike came as the ECB lifted its inflation projection for next year to 3.1 percent from 2.5 percent, indicating that any return to its 2 percent target has been pushed into 2028 from late 2027. The projections show the ECB at target in 2029, however, reducing the urgency for any follow-up move and reinforcing market bets that Pablo Hernández de Cos, who takes over from Christine Lagarde as ECB president on February 8, will preside over the next "live" meeting. "The energy shock that started in March has proved more persistent over recent months. This is expected to generate stronger inflationary pressures, especially in the near term," the ECB added. While Thursday's rate hike was fully expected, there is little consensus on the next move, as opposing forces will tug at prices in the coming months. Inflation is still likely to rise on expensive energy, while a weakening euro, low gas storage levels, and crucial wage negotiations at the start of 2027 also present upside risks. Growth is slowing, however, and energy prices have moderated from recent highs. The labour market also continues to soften, tempering some price pressures. That is why financial investors and roughly half of ECB watchers see one more hike, in March or later, before a lengthy pause, while the other half see this third move as the last in the current cycle. Lagarde is unlikely to settle the debate as she will want to avoid sending any signal in her last six weeks that would tie the hands of her successor. The key clue in Lagarde's post-decision press conference will be whether she repeats her October assessment that the "direction of travel is clear" – a hint that more rate hikes are likely. That would be a hawkish surprise that would suggest policymakers are leaning towards tightening policy further. The absence of that language would still not mean the ECB is done, however, especially since crucial wage deals, that will fundamentally shape the price outlook, remain outstanding. While most wage negotiations are just starting, surveys point to muted pay pressures and a crucial agreement between German trade union IG Metall and employers, a benchmark for industry, was unexpectedly benign. Still, workers are losing purchasing power to high inflation and policymakers fully expect them to demand compensation, potentially putting upward pressure on inflation. On the flip side, economic growth, which held up unexpectedly well this year, is now losing some of its momentum, weighed down by a deepening downturn in France and weakening private-sector growth in Germany. And while oil prices are still high, they have tumbled from recent peaks. Brent crude is now trading at US$87 per barrel, far below the US$117 level recorded in late October and also below its value at the cutoff date for the ECB's new projections, creating some downward risk for inflation. (Reuters)
+
+Edited by Edmond Fong
+
+
+---
 ### Kenneth Fok elected as new SF&OC president
 
 *2026-12-17 21:45*
@@ -1951,25 +1971,5 @@ HK, mainland markets hop up amid wait for summit talks
 The Hang Seng Index ended 104 points, or 0.5 percent, higher at 22,332 in Hong Kong on Monday. File photo: Reuters
 
 Hong Kong and mainland stocks rose on Monday after Beijing reiterated its pledge to steady markets while traders closely monitor Sino-US talks during the Group of 20 summit in Miami. The benchmark Hang Seng Index ended 104 points, or 0.5 percent, higher at 22,332 on turnover of HK$172.24 billion. The tech index rose 72 points, or two percent, to 3,632 while the China enterprises index was 54 points, or 0.7 percent, up at 7,587. Media, tech and consumption shares rose while banking and utility shares fell. On the mainland, the Shanghai Composite Index inched up three points, or 0.1 percent, to close at 3,632 on turnover of 714.43 billion yuan. The Shenzhen Component Index rose 64 points, or 0.6 percent, to 10,748 on turnover of 775.11 billion yuan while the ChiNext Index edged up five points, or 0.25 percent, to 2,322 on turnover of 333 billion yuan. Mainland markets have bounced off a 17-month low hit two weeks ago after Beijing urged state-backed "National Team" investors to step up stock buying. Although the rebound is losing steam, sentiment remains steady on the back of repeated government vows to keep the market stable. China's financial system should step up efforts to prevent and defuse financial risks, Vice Premier He Lifeng said on Friday, also calling for effective use of mechanisms to stabilise the capital market. The People's Bank of China also pledged on Friday to "resolutely" maintain financial market stability, adding it would cut interest rates and banks' required reserve ratios next year to bolster the economy. Traders are closely monitoring the Group of 20 summit in Miami, where President Xi Jinping is expected to discuss extending the US-China trade truce with his American counterpart, Donald Trump. Xi also discussed trade issues there with top EU officials as tensions simmer. China's automakers rose as investors bet on a potential easing of US restrictions against China, after Beijing summoned General Motors and other US automakers over proposed legislation restricting Chinese connected vehicles. But technology shares pulled back following strong rebounds over the past week. Information security stocks, chipmakers and big data companies were among the biggest losers on the mainland on Monday. In Tokyo, the Nikkei 225 advanced 1,118 points, or 1.94 percent, to end at 58,683 as the latest Bank of Japan's closely watched tankan survey showed business sentiment rose to its highest in more than 35 years in the December quarter and firms viewed financial conditions as loose. The broader Topix climbed 36 points, or 0.96 percent, to 3,815. In Seoul, the Kospi ended 66 points, or 1.3 percent, at 5,131, with index heavyweights SK Hynix up 2.2 percent and Samsung Electronics erasing early gains to close down 0.2 percent. (Agencies)
-
-Edited by Tony Sabine
-
-
----
-### November surge helps visitor numbers surge past 2025
-
-*2026-12-14 17:06*
-
-added by RTHK
-
-November surge helps visitor numbers surge past 2025
-
-2026-12-14 HKT 17:06
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881469_1_20261214162334.jpg&q=75" alt="The Tourism Board said cumulative visitor arrivals for the first 11 months of the year reached nearly 50.5 million. File photo: RTHK"></div>
-
-The Tourism Board said cumulative visitor arrivals for the first 11 months of the year reached nearly 50.5 million. File photo: RTHK
-
-The Hong Kong Tourism Board on Monday that visitor arrivals hit 4.65 million in November – an 11 percent increase year on year. This brought cumulative arrivals for the first 11 months of the year up 12 percent to nearly 50.5 million, which surpassed the total for all of last year, it said. Secretary for Culture, Sports and Tourism Rosanna Law has said Hong Kong hosted 49.9 million visitor arrivals last year. The board said last month's growth in arrivals was mainly driven by mainland and long-haul markets. Despite overall challenges faced in short-haul markets, individual markets still recorded growth, it said, adding that the SAR saw rising arrivals from Singapore, Malaysia and India thanks to both school and public holidays there. “A series of major concerts, sporting events and international meetings, incentives, conventions and exhibitions (Mice) events held throughout the month, together with a strong festive winter atmosphere across the city and an exciting line-up of activities, further enhanced Hong Kong’s appeal as a travel destination,” it said. The board said it would continue to attract more visitors to the city through mega events, Mice tourism and festive celebrations.
 
 Edited by Tony Sabine
