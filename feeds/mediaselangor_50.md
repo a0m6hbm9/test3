@@ -1520,7 +1520,7 @@ Suhaila Shahrul Annuar
 
 林家全倡汤圆申请清真认证 推动中华文化走入多元社会
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F13baa2dd70612d1093f23bc35c83eb2d.jpg&q=75" alt="林家全倡汤圆申请清真认证 推动中华文化走入多元社会"></div>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/13baa2dd70612d1093f23bc35c83eb2d.jpg?w=800&ssl=1&quality=75" alt="林家全倡汤圆申请清真认证 推动中华文化走入多元社会"></div>
 
 从物资援助到灾后清理 雪州助瓜冷灾民恢复正轨
 
@@ -2398,8 +2398,8 @@ MBI基金会向3区灾民 发放逾3万令吉物资
 
 <div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6c1347021ac8a431a0f6eecd66ccb11c.jpg?w=800&ssl=1&quality=70" alt="法米：内阁同意修订弃置车管理指南"></div><p align="center"><em>法米：内阁同意修订弃置车管理指南</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F8f542438bde79a10131c1038ee4eecf8.jpg&q=75" alt="太子园第三期草场焕然一新 安邦市会拨5万提升设施"></div><p align="center"><em>太子园第三期草场焕然一新 安邦市会拨5万提升设施</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/8f542438bde79a10131c1038ee4eecf8.jpg?w=800&ssl=1&quality=75" alt="太子园第三期草场焕然一新 安邦市会拨5万提升设施"></div><p align="center"><em>太子园第三期草场焕然一新 安邦市会拨5万提升设施</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F6740b94cb1f2052b49d26eee49399a12.jpg&q=75" alt="MPAJ辖区内取缔废车 发14罚单·5次充公"></div><p align="center"><em>MPAJ辖区内取缔废车 发14罚单·5次充公</em></p>
+<div align="center"><img src="https://i3.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/6740b94cb1f2052b49d26eee49399a12.jpg?w=800&ssl=1&quality=75" alt="MPAJ辖区内取缔废车 发14罚单·5次充公"></div><p align="center"><em>MPAJ辖区内取缔废车 发14罚单·5次充公</em></p>
 
 標籤：废车、黄瑞林、执法、权限、报废程序

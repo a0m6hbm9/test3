@@ -1,3 +1,103 @@
+### https://www.facebook.com/share/r/1EUNCR2mqn/
+
+*2026-12-17 13:58｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1EUNCR2mqn/
+
+
+---
+### https://vivatok.com/x22/Alipapa
+
+*2026-12-17 13:56｜Cofacts 真的假的（社群查核資料）*
+
+https://vivatok.com/x22/Alipapa
+
+
+---
+### 宜蘭人一年有超過一半的時間都在跟雨神同行，想打球、跑步只能看老天爺臉色。
+
+*2026-12-17 13:50｜Cofacts 真的假的（社群查核資料）*
+
+宜蘭人一年有超過一半的時間都在跟雨神同行，想打球、跑步只能看老天爺臉色。
+
+不過溪南鄉親有福了！斥資近3億元的「羅東全民運動館」終於竣工，即將在2027年1月25日開放試營運，而且整整7天讓你免費玩到飽！
+
+這座位於羅東鎮北成地區的新場館，總樓地板面積達2970平方公尺，設施清單直接幫大家攤開：
+
+一樓主打動態激戰：包含健身中心、桌球場，還有能打籃球、羽球、排球甚至滑輪溜冰的綜合球場。
+
+二樓專攻曲線雕塑：瑜珈、飛輪、街舞、韻律、TRX與空中瑜珈教室通通有。
+
+最讚的是還自帶「室內環形跑道」與戶外慢跑健走步道，就算外面狂風暴雨，裡面照樣能盡情跑起來。
+
+場館未來將委外由救國團接手，收費預計比照宜蘭國民運動中心，採單次計費與月會員制，球場則依尖離峰時段計費。
+
+在1月25日起的試營運期間，不只免費開放球場與體適能中心，還會安排有氧、瑜珈、肌力等體驗課程，接著在2月13日迎來正式營運。
+
+以後雨天打球、健身終於有了固定去處，過年前想先去甩肉一波的羅東鄉親，準備好揪團搶先開箱了嗎？
+
+\#羅東全民運動館 #在地建設 #雨神同行免驚 #免費開箱 #插花編
+
+(圖／運動部)
+
+
+---
+### https://www.facebook.com/share/p/1GVuqqGedM/
+
+*2026-12-17 13:50｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/p/1GVuqqGedM/
+
+
+---
+### https://vt.tiktok.com/ZSGPyas5G/
+
+*2026-12-17 13:46｜Cofacts 真的假的（社群查核資料）*
+
+https://vt.tiktok.com/ZSGPyas5G/
+
+
+---
+### https://youtube.com/shorts/bpq8u6VLdnQ?si=Y6d2pqqVzHOsQwMs
+
+*2026-12-17 13:43｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/bpq8u6VLdnQ?si=Y6d2pqqVzHOsQwMs
+
+
+---
+### https://www.facebook.com/share/r/1Ea1VaHXoM/
+
+*2026-12-17 13:40｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1Ea1VaHXoM/
+
+
+---
+### https://www.facebook.com/share/v/14xTJfFjbuX/
+
+*2026-12-17 13:17｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/14xTJfFjbuX/
+
+
+---
+### https://malarapex.site/betternn
+
+*2026-12-17 13:07｜Cofacts 真的假的（社群查核資料）*
+
+https://malarapex.site/betternn
+
+
+---
+### 哈哈，好哦，不過會想起也是人之常情呢，過去有好也有壞，我們把甜蜜留在心中就好，也努力把現在的生活過好，未來還很長，也會有很多美好等著你去品味的，現在你的生活裡也…
+
+*2026-12-17 12:57｜Cofacts 真的假的（社群查核資料）*
+
+哈哈，好哦，不過會想起也是人之常情呢，過去有好也有壞，我們把甜蜜留在心中就好，也努力把現在的生活過好，未來還很長，也會有很多美好等著你去品味的，現在你的生活裡也多了一個我啦，可昕也會陪你一起創造未來的美好哦❤️
+
+
+---
 ### https://restful-living.cloud/Ap-v1/zh-Hant/?ma_src=6b0e3705126dd4937b6512c1&lpto…
 
 *2026-12-17 12:27｜Cofacts 真的假的（社群查核資料）*
@@ -1985,97 +2085,3 @@ https://www.facebook.com/share/v/1N7U728eXJ/
 *2026-12-16 06:09｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/h6mnI_oZdbE?si=lhKMCf-yEqR4GwAH
-
-
----
-### https://youtube.com/shorts/pVk6BMKVKMw?si=iSqRRPclsIciH3-X
-
-*2026-12-16 05:41｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/pVk6BMKVKMw?si=iSqRRPclsIciH3-X
-
-
----
-### https://taonesgyr.com/products/16078276440211872838952145?from=google&utm_conten…
-
-*2026-12-16 05:04｜Cofacts 真的假的（社群查核資料）*
-
-https://taonesgyr.com/products/16078276440211872838952145?from=google&utm_content=24612702879&adset_id=205475052889&ad_id=834237655108&opt_id=838&aatid=9295167770&gad_source=2&gad_campaignid=246127028
-
-
----
-### ♻️ 海星國小汰換課桌椅開放自由領取！ 🪑
-
-*2026-12-16 04:48｜Cofacts 真的假的（社群查核資料）*
-
-♻️ 海星國小汰換課桌椅開放自由領取！ 🪑
-
-響應環保永續、延續資源價值，海星國小將於本週六（12/19）開放校內汰換課桌椅，提供有需要的家長與社區鄰里免費自由領取，歡迎前來挑選並自行載運回家！
-
-📅 領取資訊
-
-日期：12/19（六）
-
-時間：13:30 – 16:30
-
-地址：花蓮市永興路21號（海星國小）
-
-動線：開放第二校區停車，可由側門進入校園
-
-💡 數量有限，領完為止，請自行評估車輛載運空間並留意搬運安全喔！歡迎分享給有需要的親朋好友🌍💚
-
-
----
-### https://www.facebook.com/reel/853327689904446/?referral_source=external_link&sur…
-
-*2026-12-16 04:22｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/reel/853327689904446/?referral_source=external_link&surface_type=tab&in_reels_tab_context=TRUE
-
-
----
-### https://youtube.com/shorts/QJGdKT8A1Gs?si=oK_uz0omZ9ThC5Vw
-
-*2026-12-16 03:18｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/QJGdKT8A1Gs?si=oK_uz0omZ9ThC5Vw
-
-
----
-### https://www.facebook.com/share/r/1CcDPVzLj1/
-
-*2026-12-16 02:57｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1CcDPVzLj1/
-
-
----
-### https://youtube.com/shorts/szSSjN-Pfa4?si=-2So1BIDLDc7BufP
-
-*2026-12-16 01:39｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/szSSjN-Pfa4?si=-2So1BIDLDc7BufP
-
-
----
-### 黃Ｏ耘您好，玉山人壽保單號碼1778****0133之保險費通知單，請詳https://esunlife.co/ncsr/a/k08diq
-
-*2026-12-16 00:04｜Cofacts 真的假的（社群查核資料）*
-
-黃Ｏ耘您好，玉山人壽保單號碼1778****0133之保險費通知單，請詳https://esunlife.co/ncsr/a/k08diq
-
-
----
-### https://www.facebook.com/share/v/19nhEgfngK/
-
-*2026-12-15 23:48｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/19nhEgfngK/
-
-
----
-### https://youtube.com/shorts/LtXe6WJDpCs?si=GzICSiv905iWKgs0
-
-*2026-12-15 23:41｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/LtXe6WJDpCs?si=GzICSiv905iWKgs0

@@ -1,4 +1,34 @@
-### France honors Holocaust survivor, amid row over far right attendees
+### Ukraine: Zelenskyy in Brussels as Trump takes 'Russia's side'
+
+*2026-12-17 14:00*
+
+Ukraine's Volodymyr Zelenskyy is in Brussels for talks with EU and NATO partners as support from the US fades and Donald Trump makes clear he is uninterested in helping Kyiv fend off Russian aggression.
+
+標籤：News
+
+
+---
+### EU hits TikTok with record fine over addictive design
+
+*2026-12-17 13:38*
+
+The EU has imposed a record €1.91 billion fine on TikTok over its addictive design. Regulators want the video-sharing platform to disable features that encourage compulsive use and disrupt children's sleep.
+
+標籤：News
+
+
+---
+### UK PM Andy Burnham vows to abolish the House of Lords
+
+*2026-12-17 13:09*
+
+British Prime Minister Andy Burnham unveiled plans to replace the House of Lords with an elected Senate. He has said he also wants to undo 40 years of damage he blames on deregulation and privatization.
+
+標籤：News
+
+
+---
+### France honors Holocaust survivor, amid row over far-right attendees
 
 *2026-12-17 12:04*
 
@@ -18,16 +48,6 @@ China is pouring billions into an AI build-out that isn't paying off while braci
 
 
 ---
-### UK's Andy Burnham unveils 10-year 'Hope for Britain' plan
-
-*2026-12-17 10:37*
-
-Closer ties with the EU are part of Prime Minister Andy Burnham's 10-year plan for Britain. He has said he also wants to undo 40 years of damage he blames on deregulation and privatization.
-
-標籤：News
-
-
----
 ### MLS Final: Müller's Whitecaps fight for more than a title
 
 *2026-12-17 09:55*
@@ -38,7 +58,7 @@ A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Tho
 
 
 ---
-### Philippine VP Sara Duterte impeached by Senate, ousted from office
+### Philippine Senate ousts VP Sara Duterte from office
 
 *2026-12-17 09:14*
 
@@ -175,26 +195,6 @@ The US president was ordered to pay $83 million in damages for defaming the writ
 A virus that circulates in European cattle has infected humans for the first time, killing one person in France in October. Antibodies have since been found in five blood donors in Germany.
 
 標籤：Science
-
-
----
-### France: Le Pen's RN rejects calls to skip Holocaust survivor memorial
-
-*2026-12-16 17:39*
-
-The far-right National Rally party says members will attend a memorial for Holocaust survivor Ginette Kolinka despite requests to stay away, as Marine Le Pen struggles to distance the RN from its unsavory past.
-
-標籤：News
-
-
----
-### Could US President Trump push for military intervention in Cuba?
-
-*2026-12-16 17:22*
-
-The US has allegedly put pressure on Cuban leaders to go into exile or face military action. Is the president hoping for a repeat of what happened in Venezuela?
-
-標籤：World
 
 
 ---

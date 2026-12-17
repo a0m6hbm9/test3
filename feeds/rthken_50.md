@@ -1,3 +1,61 @@
+### Kenneth Fok elected as new SF&OC president
+
+*2026-12-17 21:45*
+
+added by RTHK
+
+Kenneth Fok elected as new SF&OC president
+
+2026-12-17 HKT 21:45
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881946_1_20261217213010.jpg&q=75" alt="Kenneth Fok succeeds his father as head of the Sports Federation & Olympic Committee of Hong Kong, China. Photo courtesy of SF&OC"></div>
+
+Kenneth Fok succeeds his father as head of the Sports Federation & Olympic Committee of Hong Kong, China. Photo courtesy of SF&OC
+
+Lawmaker Kenneth Fok was elected as the new president of the Sports Federation & Olympic Committee of Hong Kong, China (SF&OC) on Thursday. He succeeded his father Timothy Fok, who stepped down from the position after 28 years. Kenneth Fok said the organisation will serve as a bridge between sports associations, athletes, the government and the international community. It'll also facilitate the development of athletes, he said. Kenneth Fok represents the sports, performing arts, culture and publication constituency in Legco.
+
+Edited by Edmond Fong
+
+
+---
+### 'New Asean HK centre will boost trade'
+
+*2026-12-17 21:25*
+
+added by RTHK
+
+'New Asean HK centre will boost trade'
+
+2026-12-17 HKT 21:25
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881939_1_20261217204631.jpg&q=75" alt="Kao Kim Hourn says Hong Kong can serve as a bridge between the Chinese mainland and Asean. File photo: RTHK"></div>
+
+Kao Kim Hourn says Hong Kong can serve as a bridge between the Chinese mainland and Asean. File photo: RTHK
+
+Members of the Association of Southeast Asian Nations (Asean) believe Hong Kong's accession to the Regional Comprehensive Economic Partnership (RCEP) benefit both sides, its secretary-general Kao Kim Hourn said. Speaking at the opening ceremony of the Asean Hong Kong Economic and Trade Centre on Thursday, Kao reiterated his support for Hong Kong to join the RCEP. Kao expressed his hope that the new centre would consolidate existing free trade and investment agreements, support small and medium enterprises, as well as promote trade, investment and exchanges. He also said the new platform could draw on the SAR's strengths in finance, trade, innovation and professional services to support Asean’s digital and green transformation. Kao went on to say that Hong Kong could serve as a bridge between the Chinese mainland and Asean to boost exchanges and cooperation in tourism, education and professional fields.
+
+Edited by Edmond Fong
+
+
+---
+### Evening News on TV32 - Dec 17
+
+*2026-12-17 20:34*
+
+Top stories for Thursday, Dec 17, 2026 ...
+
+added by RTHK
+
+Evening News on TV32 - Dec 17
+
+2026-12-17 HKT 20:34
+
+- Two education institutions report data breaches as hundreds of SMEs apply for free AI-powered security scans. - Philippine senators find Vice President Sara Duterte guilty of holding unexplained wealth. - Experts say the majority of tropical coral reefs may suffer serious bleaching in the coming months.
+
+Top stories for Thursday, Dec 17, 2026
+
+
+---
 ### New QMH clinical block to begin services on Jan 11
 
 *2026-12-17 19:12*
@@ -104,9 +162,9 @@ St Paul's reports eClass breach amid Shue Yan hack
 
 2026-12-17 HKT 16:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881897_1_20261217160316.jpg&q=75" alt="St Paul's Co-educational College says the data of 2,800 people were affected in the eClass breach. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881897_1_20261217160316.jpg&q=75" alt="St Paul's Co-educational College says the data of 2,800 people was affected in the eClass breach. File photo: RTHK"></div>
 
-St Paul's Co-educational College says the data of 2,800 people were affected in the eClass breach. File photo: RTHK
+St Paul's Co-educational College says the data of 2,800 people was affected in the eClass breach. File photo: RTHK
 
 The Office of the Privacy Commissioner for Personal Data said on Thursday that the personal data of around 2,800 people at St Paul's Co-educational College was affected in a cyberattack on online school platform eClass. The city’s privacy watchdog said it was informed of the data breach on Wednesday by the school. It said preliminary investigations showed 2,800 people, including students, parents and staff, were affected in the incident. Compromised data might include the individuals’ names, phone numbers, email addresses and content, as well as photos of students, it added. The office said the school had requested eClass provide a report of the incident and an impact assessment, while activating a backup communication mechanism to maintain school operations. eClass has said it expects to resume services on Friday following the cyberattack, which affected around 50 schools in Hong Kong. Meanwhile, Shue Yan University reported yet another cyberattack, this time breaching more than 7,700 accounts in its online form system. The university said the compromised data included the names, email addresses, contact addresses and phone numbers of staff, students, their parents, admission applicants and event participants. The latest breach comes after two cyberattacks on its systems earlier this month.
 
@@ -919,65 +977,3 @@ eClass to resume services on Friday
 The cyberattack on eClass has affected home-school communication, with notices being issued on paper rather than over the platform. Image courtesy of eClass' website
 
 Online school platform eClass said it expects to resume services on Friday after a cyber attack that it says affected about 50 schools. eClass said further investigation confirmed the incident involved unauthorised access to data, and that it had contacted the schools concerned directly to explain the situation. It issued an apology, saying it fully understood the inconvenience caused by the incident and the suspension of services to schools' daily operations, learning and teaching. The company informed schools on Monday that a system had come under a malicious cyber attack, and that it had suspended all services to protect school systems and data. The outage has forced schools to fall back on older methods. Andy Li, principal of The Salvation Army Tin Ka Ping School, told an RTHK radio programme that teachers at his school had to revert to using pen and paper to take attendance. He said the bigger impact was on home-school communication, with notices being issued on paper rather than over the platform which adds to administrative work. Li said the platform, which has been in operation for many years, was originally set up to run online administrative systems and now serves as a one-stop shop for school administration, including e-notices, payments, activity sign-ups and internal communications. The school principal said the platform mainly holds students' personal data and depending on the school, may also contain learning records, parents' names and contact details and even addresses, as well as teachers' data on student attendance and reports. He said some parents had received suspicious calls, with the caller able to name the child's school and class. "Scammers have accurate information, which is what worries us most," he said, explaining that they can build a convincing story regarding specific children. Li said schools now use many different e-learning platforms from various providers, and the most important thing is risk management. "It's very hard to put all the eggs in one basket. If the system goes down, the impact on the school is big, so schools need to do risk management and have a backup plan in place," he said. He said it was still unclear whether AI was used in the attack, which could make it very different from the cyber attacks seen before, so schools should carry out risk assessments and minimise the personal data they store.
-
-
----
-### Xi willing to deepen ties with Brazil on AI, minerals
-
-*2026-12-16 10:13｜Nazvi Careem*
-
-added by RTHK
-
-Xi willing to deepen ties with Brazil on AI, minerals
-
-2026-12-16 HKT 10:13
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881722_1_20261216092045.jpg&q=75" alt="President Xi Jinping speaks at the G20 Leaders' Summit in Miami, Florida. Photo: Reuters"></div>
-
-President Xi Jinping speaks at the G20 Leaders' Summit in Miami, Florida. Photo: Reuters
-
-President Xi Jinping said on Tuesday that China is willing to deepen cooperation with Brazil in artificial intelligence (AI), critical minerals, satellite communications and finance. Xi made the remarks while meeting with Brazilian President Luiz Inacio Lula da Silva on the sidelines of the 21st G20 Summit held in Miami, the United States. He congratulated Lula again on his re-election as Brazilian president. China-Brazil relations have made leapfrog progress in recent years, evolving from a comprehensive strategic partnership to a community with a shared future, Xi said. Political mutual trust between the two countries has grown stronger, mutually beneficial cooperation has yielded more fruitful results, and the two sides have worked closely together on major issues concerning world peace and stability, he said. Consolidating and developing China-Brazil relations is the aspiration of the two peoples, a necessity for their respective development, and a shared expectation of the Global South, Xi said. The two sides should promote the building of a China-Brazil community with a shared future to new heights and open up broader prospects for all-round strategic cooperation between the two countries, he added. China stands ready to work with Brazil to continue leveraging the roles of the China-Brazil high-level coordination and cooperation commission and the synergy mechanism between the two countries' development strategies, jointly advance the implementation of a batch of long-term and directional institutional arrangements, and deepen cooperation in key areas such as AI, critical minerals, satellite communications and finance, Xi said. Noting that China-Brazil ties carry global, strategic and long-term significance, he urged both sides to continue standing firmly on the right side of history, jointly practice true multilateralism, play a greater role in safeguarding the common interests of all developing countries, and promote the development of a more just and equitable global governance system. For his part, Lula said that Brazil-China relations have made significant progress through the joint efforts of both sides. Lula said that during his new term, he is committed to further consolidating bilateral relations, strengthening cooperation in trade, finance, science and technology, AI and health, deepening people-to-people exchanges, and giving full play to the role of the Brazil-China high-level coordination and cooperation commission. Lula congratulated Xi on successfully chairing the China-Russia-US summit in Shenzhen, during which important consensus was reached on promoting sound interactions between major countries. The Brazilian side supports China in hosting the Brics "China Year" next year and stands ready to strengthen coordination and cooperation with China at the United Nations and the World Artificial Intelligence Cooperation Organization, Lula said. (Xinhua)
-
-Edited by Altis Wong
-
-
----
-### City thrash Bradford to reach English League Cup semis
-
-*2026-12-16 07:34*
-
-added by RTHK
-
-City thrash Bradford to reach English League Cup semis
-
-2026-12-16 HKT 07:34
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881707_1_20261216070735.jpg&q=75" alt="City now await Thursday's semi-final draw following the rest of the competition's quarter-final ties. Photo: Reuters"></div>
-
-City now await Thursday's semi-final draw following the rest of the competition's quarter-final ties. Photo: Reuters
-
-Manchester City eased into the League Cup semi-finals with a 5-0 rout of 10-man Bradford on Tuesday as they won for the first time in four matches. Enzo Maresca's side ran riot in a quarter-final mismatch at the Etihad Stadium and remain on course to win the tournament for a record-equalling 10th time. Nico O'Reilly gave holders City an early lead before third-tier Bradford were forced to play for 83 minutes with 10 men after Matthew Pennington's dismissal. Rico Lewis doubled City's advantage in the first half and Rayan Aït-Nouri and Rayan Cherki netted after the interval before Macaulay Gillesphey's own goal. It was a welcome result for City, who had won just two of their 10 previous games in all competitions. They trail six points behind Premier League leaders Arsenal after a turbulent spell on the pitch that matched their off-field problems as they fight against a guilty verdict for breaches of top flight financial rules. City's appeal got underway on Monday, with a verdict set to be delivered in 2027. They deny any wrongdoing but if the club are unsuccessful in the appeal they are likely to be hit with a huge points deduction that could effectively condemn them to relegation. Asked to describe City's performance, Maresca said: "Professional, serious, it's what we need. "We said before the game being a City player is something special and you have to show that always." "It's what I want and they gave me that feeling that they are ready and waiting for the moment." Maresca made eight changes as Cherki, Phil Foden and Allan formed City's attacking trio, with Erling Haaland, Enzo Fernandez and Elliot Anderson among the stars given the night off. Praising Cherki and the rest of City's understudies for seizing their chance, Maresca said: "It's the right spirit that we need from Rayan, from all of them. "It's what I want and they gave me that feeling that they are ready and waiting for the moment." Bradford, currently fifth in League One, held little interest for many City fans judging by thousands of empty seats around the Etihad. The stayaway supporters offered a glimpse into what life could be like if City are forced into the second tier, but the absentees missed their team's biggest win since a 5-0 demolition of Norwich in September. City took the lead in the third minute when Cherki's corner was missed by Bradford goalkeeper Jon McCracken and O'Reilly headed in from close range. Bradford were reduced to 10 men in the seventh minute after Pennington hauled down Antoine Semenyo to deny the City forward a goal-scoring opportunity. Despite City's numerical advantage, Jake Beesley nearly snatched a shock equaliser when he glanced wide from a corner. But Lewis effectively killed off the Bantams in the 33rd minute. Antoine Semenyo picked out Cherki and his pass reached Lewis for a clinical finish into the far corner. Bradford were restricted to just 12 percent possession in a first half that resembled a training ground practice for City. Aït-Nouri scored City's third in the 47th minute, drilling low past McCracken from Cherki's clever short free-kick. Having provided three assists, Cherki got on the scoresheet himself with a superb curler into the top corner from the edge of the area in the 51st minute. City got a fifth two minutes later when Semenyo's shot deflected off Gillesphey and whistled past the wrong-footed McCracken. In Wednesday's quarter-finals, Liverpool host Bournemouth and Crystal Palace face Sunderland, while Everton travel to Fleetwood on Thursday. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Messi named MLS Most Valuable Player for third time
-
-*2026-12-16 07:33*
-
-Lionel Messi was named Major League Soccer's Most Valuable Player on Tuesday, winning the award for a record-breaki...
-
-added by RTHK
-
-Messi named MLS Most Valuable Player for third time
-
-2026-12-16 HKT 07:33
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881674_1_20261215233803.jpg&q=75" alt="Messi led Inter Miami to the Leagues Cup in 2023, the Supporters Shield title in 2024 and the club's first MLS Cup crown in 2025. File photo: Reuters"></div>
-
-Messi led Inter Miami to the Leagues Cup in 2023, the Supporters Shield title in 2024 and the club's first MLS Cup crown in 2025. File photo: Reuters
-
-Lionel Messi was named Major League Soccer's Most Valuable Player on Tuesday, winning the award for a record-breaking third consecutive time. The Inter Miami star, who also captured this season's MLS Golden Boot award after scoring a league-leading 26 goals, is the first player to win a hat-trick of MVP honours. The 39-year-old Argentine icon received just over 79 percent of votes in a ballot split between MLS players, club staff and media members, an MLS statement said. Nashville's Hany Mukhtar was second with just under 11 percent of total votes, and FC Cincinnati's Evander third with two percent. Messi has had a transformative effect on MLS since joining Miami in 2023 following his stint at Paris Saint-Germain. Outgoing MLS commissioner Don Garber told ESPN in an interview on Monday that "without Messi, MLS wouldn't be the league that it is today and has the promise to be." Paying tribute to Messi's competitive spirit, Garber told ESPN: "I'm astounded by the fact that he plays every minute of every game he plays in and believes in Major League Soccer, is the most hard-nosed competitor that I've ever seen in any sport, and he's still got some time. "I don't think any of us fully realise and comprehend what it's like to have the best player who's ever played the sport to spend years in your league wearing one of your jerseys. It's remarkable." Over the last three MLS regular seasons, the former Argentina captain, who retired from international football after this year's World Cup, has scored 75 goals with 52 assists. Messi led Inter Miami to the Leagues Cup in 2023, the Supporters Shield title in 2024 and the club's first MLS Cup crown in 2025. Inter Miami were eliminated in the first round of this season's MLS play-offs. (AFP)
-
-Edited by Cecil Wong

@@ -1,3 +1,61 @@
+### Kenneth Fok elected as new SF&OC president
+
+*2026-12-17 21:45*
+
+added by RTHK
+
+Kenneth Fok elected as new SF&OC president
+
+2026-12-17 HKT 21:45
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881946_1_20261217213010.jpg&q=75" alt="Kenneth Fok succeeds his father as head of the Sports Federation & Olympic Committee of Hong Kong, China. Photo courtesy of SF&OC"></div>
+
+Kenneth Fok succeeds his father as head of the Sports Federation & Olympic Committee of Hong Kong, China. Photo courtesy of SF&OC
+
+Lawmaker Kenneth Fok was elected as the new president of the Sports Federation & Olympic Committee of Hong Kong, China (SF&OC) on Thursday. He succeeded his father Timothy Fok, who stepped down from the position after 28 years. Kenneth Fok said the organisation will serve as a bridge between sports associations, athletes, the government and the international community. It'll also facilitate the development of athletes, he said. Kenneth Fok represents the sports, performing arts, culture and publication constituency in Legco.
+
+Edited by Edmond Fong
+
+
+---
+### 'New Asean HK centre will boost trade'
+
+*2026-12-17 21:25*
+
+added by RTHK
+
+'New Asean HK centre will boost trade'
+
+2026-12-17 HKT 21:25
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881939_1_20261217204631.jpg&q=75" alt="Kao Kim Hourn says Hong Kong can serve as a bridge between the Chinese mainland and Asean. File photo: RTHK"></div>
+
+Kao Kim Hourn says Hong Kong can serve as a bridge between the Chinese mainland and Asean. File photo: RTHK
+
+Members of the Association of Southeast Asian Nations (Asean) believe Hong Kong's accession to the Regional Comprehensive Economic Partnership (RCEP) benefit both sides, its secretary-general Kao Kim Hourn said. Speaking at the opening ceremony of the Asean Hong Kong Economic and Trade Centre on Thursday, Kao reiterated his support for Hong Kong to join the RCEP. Kao expressed his hope that the new centre would consolidate existing free trade and investment agreements, support small and medium enterprises, as well as promote trade, investment and exchanges. He also said the new platform could draw on the SAR's strengths in finance, trade, innovation and professional services to support Asean’s digital and green transformation. Kao went on to say that Hong Kong could serve as a bridge between the Chinese mainland and Asean to boost exchanges and cooperation in tourism, education and professional fields.
+
+Edited by Edmond Fong
+
+
+---
+### Evening News on TV32 - Dec 17
+
+*2026-12-17 20:34*
+
+Top stories for Thursday, Dec 17, 2026 ...
+
+added by RTHK
+
+Evening News on TV32 - Dec 17
+
+2026-12-17 HKT 20:34
+
+- Two education institutions report data breaches as hundreds of SMEs apply for free AI-powered security scans. - Philippine senators find Vice President Sara Duterte guilty of holding unexplained wealth. - Experts say the majority of tropical coral reefs may suffer serious bleaching in the coming months.
+
+Top stories for Thursday, Dec 17, 2026
+
+
+---
 ### New QMH clinical block to begin services on Jan 11
 
 *2026-12-17 19:12*
@@ -104,9 +162,9 @@ St Paul's reports eClass breach amid Shue Yan hack
 
 2026-12-17 HKT 16:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881897_1_20261217160316.jpg&q=75" alt="St Paul's Co-educational College says the data of 2,800 people were affected in the eClass breach. File photo: RTHK"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881897_1_20261217160316.jpg&q=75" alt="St Paul's Co-educational College says the data of 2,800 people was affected in the eClass breach. File photo: RTHK"></div>
 
-St Paul's Co-educational College says the data of 2,800 people were affected in the eClass breach. File photo: RTHK
+St Paul's Co-educational College says the data of 2,800 people was affected in the eClass breach. File photo: RTHK
 
 The Office of the Privacy Commissioner for Personal Data said on Thursday that the personal data of around 2,800 people at St Paul's Co-educational College was affected in a cyberattack on online school platform eClass. The city’s privacy watchdog said it was informed of the data breach on Wednesday by the school. It said preliminary investigations showed 2,800 people, including students, parents and staff, were affected in the incident. Compromised data might include the individuals’ names, phone numbers, email addresses and content, as well as photos of students, it added. The office said the school had requested eClass provide a report of the incident and an impact assessment, while activating a backup communication mechanism to maintain school operations. eClass has said it expects to resume services on Friday following the cyberattack, which affected around 50 schools in Hong Kong. Meanwhile, Shue Yan University reported yet another cyberattack, this time breaching more than 7,700 accounts in its online form system. The university said the compromised data included the names, email addresses, contact addresses and phone numbers of staff, students, their parents, admission applicants and event participants. The latest breach comes after two cyberattacks on its systems earlier this month.
 
@@ -1913,67 +1971,5 @@ November surge helps visitor numbers surge past 2025
 The Tourism Board said cumulative visitor arrivals for the first 11 months of the year reached nearly 50.5 million. File photo: RTHK
 
 The Hong Kong Tourism Board on Monday that visitor arrivals hit 4.65 million in November – an 11 percent increase year on year. This brought cumulative arrivals for the first 11 months of the year up 12 percent to nearly 50.5 million, which surpassed the total for all of last year, it said. Secretary for Culture, Sports and Tourism Rosanna Law has said Hong Kong hosted 49.9 million visitor arrivals last year. The board said last month's growth in arrivals was mainly driven by mainland and long-haul markets. Despite overall challenges faced in short-haul markets, individual markets still recorded growth, it said, adding that the SAR saw rising arrivals from Singapore, Malaysia and India thanks to both school and public holidays there. “A series of major concerts, sporting events and international meetings, incentives, conventions and exhibitions (Mice) events held throughout the month, together with a strong festive winter atmosphere across the city and an exciting line-up of activities, further enhanced Hong Kong’s appeal as a travel destination,” it said. The board said it would continue to attract more visitors to the city through mega events, Mice tourism and festive celebrations.
-
-Edited by Tony Sabine
-
-
----
-### UK accuses Russia of cyberattack on energy sector
-
-*2026-12-14 16:49*
-
-added by RTHK
-
-UK accuses Russia of cyberattack on energy sector
-
-2026-12-14 HKT 16:49
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881472_1_20261214164941.jpg&q=75" alt="British PM Andy Burnham says his government was 'almost certain' Russia's security services launched cyber attacks on the UK energy sector. Photo: Reuters"></div>
-
-British PM Andy Burnham says his government was 'almost certain' Russia's security services launched cyber attacks on the UK energy sector. Photo: Reuters
-
-Britain on Monday accused Russia of being behind a cyberattack on Britain's energy sector in June, as it announced sanctions against Moscow's FSB security services. British Prime Minister Andy Burnham's office said in a statement the FSB "almost certainly carried out an offensive cyber-attack against a target in Britain's energy sector". The attack was "the first known of its kind by the Russian state against the UK", the statement said. The impact was "limited", it said, and at no point threatened the country's energy supply. London attributed the targeting of its energy sector to the the FSB's Centre 16. The same Russian unit was behind an offensive cyber operation against Poland's energy grid in December 2025, it added. "The UK has sanctioned FSB Centre 16 in response. The government also took immediate action following the attack, to brief energy sector CEOs on what they need to do to protect their systems," the statement said. According to the UK government Russia is continuing to target the UK, European partners and Nato allies who support Ukraine through "hybrid activity including cyber, sabotage, arson, information manipulation and targeted lethal operations". "Russian aggression doesn't stop at Ukraine's borders. This cyber-attack on our energy sector shows the lengths the Kremlin is willing to go to," Burnham said in the statement. "We will not tolerate state-backed attacks on our critical infrastructure or on our allies," he added. Moscow's embassy in London said Russia had "no plans, reasons or intentions to attack the UK". The allegations comes as warnings also grow worldwide about cybersecurity risks as advances in AI reveal vulnerabilities in online systems. (Agencies)
-
-Edited by Tony Sabine
-
-
----
-### Three injured in Tsuen Wan food facility blast
-
-*2026-12-14 16:44*
-
-added by RTHK
-
-Three injured in Tsuen Wan food facility blast
-
-2026-12-14 HKT 16:44
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881470_1_20261214163504.jpg&q=75" alt="Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. File photo: RTHK"></div>
-
-Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. File photo: RTHK
-
-Police said at least three people were taken to hospital after a suspected explosion at a food production facility in Tsuen Wan on Monday afternoon. At around 3pm, officers received reports of an explosion at 88 Kwok Shui Road. The building, Sun Fung Centre, is an industrial building that supports food production, processing and wholesale operations. Preliminary investigations suggest that someone was cooking on an induction cooker, which triggered the blaze. Three women working in the building were injured. Officers said a 42-year-old woman suffered severe burns all over her body, while a 52-year-old woman suffered burns to her leg. Both were unconscious when sent to Princess Margaret Hospital and were later transferred to Queen Mary Hospital. Meanwhile, a 63-year-old woman sprained her ankle and was conscious when she was sent to Yan Chai Hospital. Firefighters arrived at the scene and largely extinguished the blaze, though smoke could still be seen emerging from the building. A woman surnamed Cheng, who works in another unit on the same floor, said the explosion was very powerful. “Our door was completely destroyed. They are fire doors that fully comply with safety standards, yet even the door frames were wrecked,” she said. “Most of the doors on the eighth floor, where we are, were broken. The blast was so strong that even the windows and air conditioners were sent flying.” Another staff member from a different unit on the same floor, surnamed Ng, said he saw smoke billowing out. He added that one of the walls collapsed and that he saw people who had been injured. _____________________________
-
-Last updated: 2026-12-14 HKT 22:12
-
-Edited by Tony Sabine
-
-
----
-### National academy vows full support for HK's I&T push
-
-*2026-12-14 16:03*
-
-added by RTHK
-
-National academy vows full support for HK's I&T push
-
-2026-12-14 HKT 16:03
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881449_1_20261214133902.jpg&q=75" alt="Zhang Yuzhuo says seven Chinese Academy of Engineering academicians are already based in Hong Kong. Photo: RTHK"></div>
-
-Zhang Yuzhuo says seven Chinese Academy of Engineering academicians are already based in Hong Kong. Photo: RTHK
-
-The head of the Chinese Academy of Engineering, Zhang Yuzhuo, on Monday said the institution would fully support the SAR in developing into an international innovation and technology centre. Zhang is one of two members of the central government's publicity delegation who visited Hong Kong to speak at a seminar on the spirit of the fifth plenary session of the 20th Central Committee of the Communist Party of China. Speaking at the seminar held by the Hong Kong government, he said Hong Kong is a major hub for technological innovation and gathering of talent. "The national 15th Five-Year Plan explicitly supports Hong Kong and Macao in establishing a hub for high-end international talent – the one included in the ‘four centres and one hub’ proposed by Hong Kong," Zhang said. "So far, seven academics of the Chinese Academy of Engineering are based in Hong Kong, while another seven foreign members also work here. "The Chinese Academy of Engineering maintains close exchanges and cooperation with Hong Kong." He expressed the institution's full support for Hong Kong to develop into an international innovation and technology centre, which could further contribute to the SAR’s integration into national development. Zhang said the Party's leadership in state-owned enterprises ensured that these companies better served the overall work of the Party and the nation, as well as the high-quality development of the economy and society. He said by the end of 2025, 90 state-owned companies had set up more than 3,000 operating units in Hong Kong.
 
 Edited by Tony Sabine

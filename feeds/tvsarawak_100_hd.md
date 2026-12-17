@@ -116,54 +116,6 @@
 
 
 ---
-### Sultan Brunei sampaikan perutusan tahniah kepada Abang Johari
-
-*2026-12-16 13:39｜Muqri Aziz*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-16T185647.189.png&q=75"></div>
-
-KUCHING, 16 Dis: Sultan dan Yang Di-Pertuan Negara Brunei Darussalam, Sultan Hassanal Bolkiah berkenan menyampaikan perutusan tahniah kepada Datuk Patinggi Tan Sri Abang Johari Tun Openg berikutan pelantikan semula beliau sebagai Premier Sarawak.
-
-Menurut laporan akhbar rasmi Kerajaan Brunei Darussalam, Pelita Brunei, perutusan tahniah itu dihantar pada Isnin lalu.
-
-Abang Johari mengangkat sumpah sebagai Premier Sarawak bagi penggal kedua pada 13 Disember lalu selepas Gabungan Parti Sarawak (GPS) memperoleh mandat baharu pada Pilihan Raya Umum (PRU) Dewan Undangan Negeri (DUN) Sarawak Ke-13.
-
-Beliau mengangkat sumpah di hadapan Yang di-Pertua Negeri Sarawak, Tun Pehin Sri Dr Wan Junaidi Tuanku Jaafar dalam Istiadat Pengurniaan Surat Pelantikan dan Angkat Sumpah Jawatan yang berlangsung di Dewan Istiadat Astana Negeri Sarawak.
-
-Pada PRU DUN Sarawak Ke-13, GPS memperoleh majoriti dua pertiga apabila memenangi 77 daripada keseluruhan 82 kerusi DUN, sekali gus membolehkan gabungan itu meneruskan pentadbiran negeri bagi penggal baharu.
-
-Abang Johari mula menerajui kerajaan negeri pada 13 Januari 2017 selepas mengambil alih kepimpinan daripada Allahyarham Pehin Sri Adenan Satem. – TVS
-
-
----
-### The Cats ikat Ho Chi Minh City 1-1
-
-*2026-12-16 13:19｜Shafik Ahmad*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-28-1.png&q=75"></div>
-
-HO CHI MINH, 16 Dis: Kuching City FC terpaksa berpuas hati membawa pulang satu mata selepas terikat 1-1 dengan Ho Chi Minh City Police dalam aksi Kumpulan A, Kejuaraan Kelab ASEAN Shopee Cup 2026/2027 di Stadium Thong Nhat, malam tadi.
-
-Beraksi di gelanggang lawan, skuad The Cats terlebih dahulu dikejutkan dengan jaringan tuan rumah menerusi M. Olaha pada minit ke-28.
-
-Olaha bijak mengambil kesempatan daripada situasi kelam-kabut di hadapan gawang sebelum melepaskan rembatan yang menewaskan penjaga gol Kuching City, Shahril Saari.
-
-Ketinggalan satu gol menyaksikan Kuching City meningkatkan intensiti permainan dalam usaha mencari gol penyamaan, namun kedudukan 1-0 kekal sehingga tamat babak pertama.
-
-Bersambung separuh masa kedua, skuad kendalian Aidil Sharin Sahak tampil lebih agresif dengan melancarkan beberapa serangan pantas ke arah kubu pertahanan tuan rumah.
-
-Usaha itu akhirnya membuahkan hasil apabila penyerang Kuching City, Ajdin Mugajic, meledak gol penyamaan pada minit ke-64 untuk mengikat kedudukan 1-1.
-
-Jaringan tersebut menyuntik motivasi tambahan kepada skuad Hijau Putih untuk terus mengasak bagi mencari gol kemenangan.
-
-Bagaimanapun, benteng pertahanan Ho Chi Minh City Police kekal utuh bagi memastikan keputusan seri 1-1 bertahan sehingga wisel penamat.
-
-Keputusan itu menyaksikan Kuching City membawa pulang satu mata berharga dari bumi Vietnam meskipun terpaksa beraksi tanpa lapan pemain.
-
-Kejayaan mengutip mata di gelanggang lawan itu turut memperlihatkan keyakinan Aidil terhadap kemampuan pemain yang diturunkan untuk menggalas tanggungjawab dalam saingan peringkat kumpulan. — TVS
-
-
----
 ### Jame Reis akhiri khidmat di Tatau, dilantik Ketua Polis Daerah Mukah
 
 *2026-12-16 23:49｜TVS*
@@ -188,19 +140,27 @@ Jame dijadualkan meneruskan khidmat dalam pasukan Polis Diraja Malaysia (PDRM) s
 
 
 ---
-### Agong titah kerajaan terus galas tanggungjawab jaga kestabilan negara -PM Anwar
+### Lelaki 20-an ditahan, 39 kad ATM dirampas
 
-*2026-12-16 13:11｜更新：2026-12-16 13:14｜Bernama*
+*2026-12-17 00:38｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-16-at-8.37.57-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2Flogo_polis_1633594109-e1684308094497-2-768x499.jpg.jpeg&q=75"></div>
 
-KUALA LUMPUR, 16 Dis : Yang di-Pertuan Agong Sultan Ibrahim bertitah supaya kerajaan terus menggalas tanggungjawab menjaga kestabilan negara, memacu pertumbuhan ekonomi serta memperkukuh pertahanan dan keselamatan negara, kata Perdana Menteri Datuk Seri Anwar Ibrahim.
+MIRI, 17 Dis: Seorang lelaki berusia 20-an ditahan polis kerana disyaki terlibat dalam aktiviti pengeluaran wang hasil penipuan dalam talian dalam satu operasi pemantauan di Jalan Bendahara, di sini, kelmarin.
 
-Anwar berkata Sultan Ibrahim bertitah demikian ketika menerima menghadap beliau di Istana Pasir Pelangi, Johor Bahru hari ini.
+Ketua Polis Daerah Miri, ACP Mohd Farhan Lee Abdullah berkata, suspek ditahan Bahagian Siasatan Jenayah Komersil, Ibu Pejabat Polis Daerah (IPD) Miri ketika berada di hadapan sebuah premis bank dalam keadaan mencurigakan.
 
-“Menghadap Seri Paduka Baginda Yang di-Pertuan Agong Sultan Ibrahim di Istana Pasir Pelangi, Johor Bahru bagi menyembah maklum perkembangan semasa terkait kepentingan negara.
+“Hasil pemeriksaan terhadap suspek dan beg sandang yang dibawanya menemukan sebanyak 39 keping kad debit ATM daripada pelbagai institusi perbankan.
 
-“Insya-Allah, titah nasihat dan amanah Duli Tuanku akan terus saya junjung dan laksanakan demi kesejahteraan rakyat serta kepentingan negara,” kata beliau menerusi hantaran di Facebook. -TVS
+“Polis turut merampas dua telefon bimbit dan sebuah beg sandang yang dipercayai mempunyai kaitan dengan aktiviti berkenaan,” katanya dalam kenyataan hari ini.
+
+Beliau berkata, siasatan awal mendapati suspek mengaku berperanan sebagai individu yang mengeluarkan wang tunai daripada mesin ATM bank selepas menerima arahan daripada seorang ketua.
+
+“Suspek turut mengaku menerima bayaran gaji bulanan kira-kira RM1,700 bagi menjalankan tugas tersebut.
+
+“Kes disiasat mengikut Seksyen 420 Kanun Keseksaan,” katanya.
+
+Beliau berkata, siasatan lanjut sedang dijalankan bagi mengenal pasti rangkaian kegiatan berkenaan serta mengesan kemungkinan penglibatan individu lain.-TVS
 
 
 ---
@@ -229,6 +189,64 @@ GKKE memaklumkan bahawa laporan bagi 2024 dan 2025 merumuskan tentera Israel mel
 Meskipun berdepan kritikan antarabangsa yang semakin meningkat serta desakan kumpulan hak asasi manusia, kerajaan Jerman terus mengeksport senjata ke Israel dan kekal sebagai pembekal senjata kedua terbesar kepada Israel selepas Amerika Syarikat (AS).
 
 Dalam tempoh sembilan bulan pertama 2026, kerajaan campuran pimpinan Canselor Friedrich Merz meluluskan eksport ke Israel bernilai kira-kira 903 juta euro (US$976 juta), dengan jumlah keseluruhan bagi tahun ini dijangka melebihi satu bilion euro (US$1.08 bilion). -TVS
+
+
+---
+### KPT tambah 3,000 tempat perakaunan di sebalik lonjakan pelajar antarabangsa
+
+*2026-12-16 14:28｜Firdaus Ismail*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-29-1.png&q=75"></div>
+
+KUALA LUMPUR, 16 Dis: Di sebalik lonjakan pelajar antarabangsa yang mencecah 175,000 orang, kerajaan terus membela pelajar tempatan apabila menambah kuota pengajian perakaunan kepada 3,000 tempat.
+
+Menteri Pendidikan Tinggi, Datuk Seri Dr Zambry Abd Kadir berkata, kuota jurusan itu dinaikkan daripada 2,000 tempat bersama sembilan bidang kritikal lain bagi mengelakkan pelajar cemerlang tercicir ke universiti awam.
+
+Menurutnya, penambahan kuota itu turut merangkumi peruntukan penuh kerajaan bagi menampung kos tenaga pengajar dan kemudahan universiti.
+
+“Apabila pelajar cemerlang gagal mendapat tempat dalam bidang perakaunan, kita tidak boleh berdiam diri kerana ia hanyalah sebahagian kecil gambaran sebenar.
+
+“Justeru, kita membawa cadangan ini kepada kerajaan dan meluluskan peningkatan daripada 2,000 kepada 3,000 tempat bagi membuka lebih banyak ruang,” katanya.
+
+Beliau berkata demikian ketika berucap pada Majlis Kementerian Pendidikan Tinggi (KPT) Bersama Media di ibu negara, hari ini.
+
+Mengulas lanjut, Zambry menegaskan dasar pengantarabangsaan pendidikan tidak akan mengorbankan akses pendidikan tinggi rakyat tempatan, khususnya keluarga berpendapatan rendah.
+
+“Sehubungan itu, semua Naib Canselor universiti awam telah diarahkan turun padang mengenal pasti pelajar pintar daripada keluarga susah tanpa mengira kaum untuk dibantu sehingga tamat pengajian.
+
+“Kemiskinan tidak mengenal rupa, bangsa atau kaum. Kita perlu membela mereka agar tiada anak-anak kita dinafikan hak ke universiti hanya kerana kekangan kewangan,” ujarnya.
+
+Dalam pada itu, Zambry memaklumkan Malaysia kini berada dalam kelompok 14 negara utama dunia (Big 14) yang menjadi tumpuan 175,000 pelajar antarabangsa dari 180 negara.
+
+Pencapaian tersebut sekali gus menjadikan sektor pendidikan tinggi sebagai instrumen penting dalam dasar diplomasi negara di persada global.
+
+Kejayaan berkenaan turut dipacu kecekapan Education Malaysia Global Services (EMGS) yang menerima pengiktirafan antarabangsa di London atas kecemerlangan menguruskan ketibaan pelajar luar negara.
+
+Sementara itu, Zambry turut berkongsi hala tuju baharu menerusi Pelan Pendidikan Tinggi Malaysia 2026–2035 serta usaha menggantikan Akta Universiti dan Kolej Universiti (AUKU) dengan akta baharu tahun hadapan.
+
+“Saya juga berharap kerjasama erat bersama pengamal media terus diperkukuh bagi menyampaikan dasar kementerian secara tepat dan mudah difahami masyarakat,” katanya.- TVS
+
+
+---
+### Jadual padat, Aidil persiap Kuching City hadapi Selangor Ahad ini
+
+*2026-12-17 00:02｜Luqman Muhammad*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-8-5.png&q=75"></div>
+
+HO CHI MINH, 17 Dis: Kuching City FC berdepan cabaran tempoh pemulihan singkat apabila hanya mempunyai dua hari untuk membuat persiapan menjelang aksi menentang Selangor dalam saingan Liga Super, Ahad ini.
+
+Ketua jurulatihnya, Aidil Sharin Sahak berkata, jadual padat itu menuntut pemain memberikan perhatian terhadap aspek pemulihan fizikal selepas mengharungi aksi sengit menentang Ho Chi Minh City Police dalam saingan Kejuaraan Kelab ASEAN Shopee Cup 2026/2027.
+
+Menurutnya, Selangor bukan lawan mudah memandangkan pasukan itu kini berada di kedudukan teratas liga.
+
+“Kami hanya mempunyai dua hari untuk pulih sebelum menghadapi satu lagi perlawanan besar menentang Selangor, yang ketika ini berada di tangga teratas liga.
+
+“Sudah tentu kami mahu mendapatkan keputusan yang baik, lebih-lebih lagi apabila beraksi di laman sendiri,” katanya selepas perlawanan menentang Ho Chi Minh City Police di Stadium Thong Nhat.
+
+Aidil turut berharap pemain yang tidak bersama pasukan dalam aksi di Vietnam, termasuk kapten dan penjaring terbanyak, dapat kembali menyumbang kepada pasukan dalam perlawanan akan datang.
+
+Beliau juga berharap pemain yang beraksi di Vietnam dapat menjalani proses pemulihan dengan baik bagi memastikan Kuching City mampu menampilkan persembahan terbaik menentang Selangor.
 
 
 ---
@@ -347,30 +365,6 @@ Dalam tempoh sembilan bulan pertama 2026, kerajaan campuran pimpinan Canselor Fr
 其中，砂可向俄罗斯出口热带水果，而俄罗斯则可向砂供应谷物、肉类及其他农产品，以满足当地市场需求，实现优势互补。
 
 除了农业领域，拉特波夫也看好双方在能源领域的合作前景，并认为教育交流将是深化双方关系、推动长期合作的重要基础。
-
-
----
-### Lelaki 20-an ditahan, 39 kad ATM dirampas
-
-*2026-12-17 00:38｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2Flogo_polis_1633594109-e1684308094497-2-768x499.jpg.jpeg&q=75"></div>
-
-MIRI, 17 Dis: Seorang lelaki berusia 20-an ditahan polis kerana disyaki terlibat dalam aktiviti pengeluaran wang hasil penipuan dalam talian dalam satu operasi pemantauan di Jalan Bendahara, di sini, kelmarin.
-
-Ketua Polis Daerah Miri, ACP Mohd Farhan Lee Abdullah berkata, suspek ditahan Bahagian Siasatan Jenayah Komersil, Ibu Pejabat Polis Daerah (IPD) Miri ketika berada di hadapan sebuah premis bank dalam keadaan mencurigakan.
-
-“Hasil pemeriksaan terhadap suspek dan beg sandang yang dibawanya menemukan sebanyak 39 keping kad debit ATM daripada pelbagai institusi perbankan.
-
-“Polis turut merampas dua telefon bimbit dan sebuah beg sandang yang dipercayai mempunyai kaitan dengan aktiviti berkenaan,” katanya dalam kenyataan hari ini.
-
-Beliau berkata, siasatan awal mendapati suspek mengaku berperanan sebagai individu yang mengeluarkan wang tunai daripada mesin ATM bank selepas menerima arahan daripada seorang ketua.
-
-“Suspek turut mengaku menerima bayaran gaji bulanan kira-kira RM1,700 bagi menjalankan tugas tersebut.
-
-“Kes disiasat mengikut Seksyen 420 Kanun Keseksaan,” katanya.
-
-Beliau berkata, siasatan lanjut sedang dijalankan bagi mengenal pasti rangkaian kegiatan berkenaan serta mengesan kemungkinan penglibatan individu lain.-TVS
 
 
 ---
