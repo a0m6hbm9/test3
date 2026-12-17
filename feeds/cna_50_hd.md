@@ -66,7 +66,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -222,7 +222,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -311,6 +311,44 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：蘇巧慧、游盈隆、卓榮泰、立法院、民眾黨、中選會、九合一選舉
+
+
+---
+### 盧特尼克赴參院作證　稱輝達晶片流入中國、黃樂會被起訴
+
+*2026-12-17 23:19｜陳彥鈞*
+
+（中央社華盛頓17日綜合外電報導）美國商務部長盧特尼克今天到聯邦參議院就輝達公司晶片出口議題作證時語氣強硬，反駁外界指控他對於國安問題態度軟弱的說法，並宣稱Megaspeed前高階主管黃樂很快會被起訴。
+
+法新社報導，盧特尼克（Howard Lutnick）向參議院銀行委員會表示：「我要說清楚，當有人指稱我在國家安全問題上態度軟弱時，我不會默不作聲。」
+
+他說道，新加坡雲端服務業者Megaspeed有走私部分輝達（NVIDIA）先進晶片到中國，預計該公司前高階主管黃樂（Alice Huang）很快會被起訴。
+
+黃樂先前被指控與中國情報單位有關聯，而輝達執行長黃仁勳已經承認曾跟這位中國籍女商人有過婚外情。
+
+彭博（Bloomberg News）報導，盧特尼克還指出，輝達在Megaspeed問題上做了應做的事情，其禁售名單就等同於美國商務部的黑名單。
+
+他更提及，財政部長貝森特（Scott Bessent）所謂商務部拒絕把Megaspeed列入美國出口管制黑名單的說法「是錯誤的」。
+
+美國政府於今年11月下旬將Megaspeed列入貿易黑名單，禁止這家公司在未取得許可的情況下採購先進晶片。（編譯： 陳彥鈞 ）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：黃樂、Megaspeed、盧特尼克、輝達、黃仁勳、彭博、中國
 
 
 ---
@@ -448,7 +486,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -466,7 +504,7 @@
 
 *2026-12-17 22:46｜更新：2026-12-17 22:56｜賴于榛*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1350x900_wmkn_0_C20261217000203.jpg&q=75" alt="行政院長卓榮泰（圖）17日主持行政院推動轉型正義會報第9次會議，聽取民國115年第4季轉型正義業務推動進度及中正紀念堂轉型民主教育園區空間計畫等。（行政院提供）中央社記者賴于榛傳真 115年12月17日"></div><p align="center"><em>行政院長卓榮泰（圖）17日主持行政院推動轉型正義會報第9次會議，聽取民國115年第4季轉型正義業務推動進度及中正紀念堂轉型民主教育園區空間計畫等。（行政院提供）中央社記者賴于榛傳真 115年12月17日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1350x900_wmkn_0_C20261217000203.jpg?w=1200&ssl=1&quality=75" alt="行政院長卓榮泰（圖）17日主持行政院推動轉型正義會報第9次會議，聽取民國115年第4季轉型正義業務推動進度及中正紀念堂轉型民主教育園區空間計畫等。（行政院提供）中央社記者賴于榛傳真 115年12月17日"></div><p align="center"><em>行政院長卓榮泰（圖）17日主持行政院推動轉型正義會報第9次會議，聽取民國115年第4季轉型正義業務推動進度及中正紀念堂轉型民主教育園區空間計畫等。（行政院提供）中央社記者賴于榛傳真 115年12月17日</em></p>
 
 （中央社記者 賴于榛 台北17日電）行政院長卓榮泰今天主持推動轉型正義會報，並同意中正紀念堂轉型民主教育園區空間計畫。他表示，轉型不單是改變空間，更重要是改變國家面對歷史及傳承歷史的態度及方式，文化部已可展開展示、教育、推廣等作為，讓民主教育園區成為民眾反思威權統治、補課人權思潮的教室。
 
@@ -536,42 +574,6 @@
 
 
 ---
-### TPBL林庭謙繳全能數據　戰神退特攻奪2連勝
-
-*2026-12-17 22:23｜更新：2026-12-17 22:31｜陳容琛*
-
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1354x900_wmkn_0_C20261217003008.jpg?w=1200&ssl=1&quality=75" alt="台灣職業籃球大聯盟（TPBL）台北台新戰神隊17日作客新北中信特攻隊，靠著球星林庭謙（持球者）繳出27分、7籃板、6助攻的全能數據，終場以94比83搶勝。（TPBL提供）中央社記者陳容琛傳真 115年12月17日"></div><p align="center"><em>台灣職業籃球大聯盟（TPBL）台北台新戰神隊17日作客新北中信特攻隊，靠著球星林庭謙（持球者）繳出27分、7籃板、6助攻的全能數據，終場以94比83搶勝。（TPBL提供）中央社記者陳容琛傳真 115年12月17日</em></p>
-
-（中央社記者 陳容琛 台北17日電）台灣職業籃球大聯盟TPBL台北台新戰神今天靠著林庭謙繳出27分、7籃板、6助攻全能數據，搭配麥基挹注28分，終場以94比83擊敗新北中信特攻，獲得近期2連勝。
-
-甫結束3連敗低潮的戰神今天作客特攻，首節開打後在林庭謙、洋將麥基（Tyrus McGee）聯手上演飆分秀的情況下，取得領先地位，並帶著5分領先進入中場休息，易籃後林庭謙維持火燙手感，單節貢獻13分，就算特攻第4節展開反攻，戰神最後仍穩住陣腳，終場以11分之差奪勝。
-
-此役戰神攻勢集中在林庭謙、麥基身上，兩人合計拿到全隊超過一半的分數，其中林庭謙不僅貢獻全場次高27分，還外帶7籃板、6助攻、2抄截，而麥基則轟進28分、9籃板。
-
-擺脫過去3戰投籃命中率不佳的陰霾，林庭謙透露，這段期間花更多心思多看影片、重新檢視與團隊的訓練方式，不斷調整自己，得到好的效果，並強調身上沒有什麼傷勢，「這場我們更專注在防守端，執行好賽前的計畫，搭配流暢進攻，成為獲勝關鍵。」
-
-特攻球星阿巴西也表現不俗，拿到25分、5籃板、6助攻，獲得戰神總教練圖齊（Gianluca Tucci）大力讚賞，「我們在國家隊有合作經驗，我覺得他變得更穩定，不會有過大起伏，即便這場失誤比較多，但他仍控制好情緒，打得像一名老將。」（編輯：李亨山）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台灣職業籃球大聯盟TPBL、台北台新戰神、阿巴西、林庭謙
-
-
----
 ### 台灣民主歷程紀錄片歐洲3國巡迴放映　扣連當代議題
 
 *2026-12-17 22:19｜更新：2026-12-17 22:36｜陳韻聿*
@@ -618,7 +620,7 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -700,7 +702,7 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -736,7 +738,7 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -772,7 +774,7 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -940,7 +942,7 @@ ECB發布聲明說：「始於3月的能源衝擊，在過去數月顯得更持�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1120,7 +1122,7 @@ N700ST以東海道新幹線車型為基礎開發。台灣高鐵2007年通車，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1162,7 +1164,7 @@ N700ST以東海道新幹線車型為基礎開發。台灣高鐵2007年通車，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1209,48 +1211,6 @@ N700ST以東海道新幹線車型為基礎開發。台灣高鐵2007年通車，�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：信德省、車禍、交通事故、巴基斯坦
-
-
----
-### 貝森特：輝達H200是美國銷中最先進晶片　未來門檻將提高
-
-*2026-12-17 18:49｜洪啓原*
-
-（中央社華盛頓17日綜合外電報導）美國財政部長貝森特表示，美國不會向中國出售比輝達（NVIDIA）H200更先進的人工智慧（AI）晶片，但隨著輝達與超微（AMD）未來推出新一代處理器，限制門檻將提高。
-
-路透社報導，貝森特（Scott Bessent）昨天在邁阿密舉辦的「美國商業論壇」（America Business Forum）一場訪談中表示，總統川普（Donald Trump）「已一再強調，他們（指中國）不能擁有我們最好的產品，不能擁有我們最有價值的資產」。
-
-貝森特補充說，川普已對H200劃下「非常強硬的紅線」，效能較差的晶片「遠遠落後」。
-
-他指出，美國可透過向中國出售較低階的晶片，再將獲利投資開發更先進處理器，藉此維持技術領先優勢。
-
-自2022年來，華府一直試圖限制中國取得先進半導體，因擔心這類技術可能用於強化北京軍事能力。
-
-川普政府今年1月批准向中國出口輝達H200晶片，但附帶多項條件，包括限制將其用於軍事目的。
-
-輝達之後表示不再對中國出貨H200晶片，北京方面也勸阻中國企業不要購買這款產品。
-
-貝森特指出，全球97%的高價值晶片集中在台灣生產，川普正致力於將其中30%至50%產能移至美國。貝森特還說，位於亞利桑那州的大型晶圓廠將創造就業機會和強化經濟安全。
-
-此外，台積電今天宣布，計劃斥資226億美元在美國德州布拉左斯郡（Brazos County）興建和營運1座先進半導體晶圓廠，將採用2奈米製程技術，董事長暨總裁魏哲家表示，在德州的拓展是對強勁結構性市場需求和客戶持續發展需求的直接回應。（編譯： 洪啓原 ）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：布拉左斯郡、H200、貝森特、人工智慧、財政部、美國、台積電、輝達、超微、華盛頓
 
 
 ---
@@ -1302,7 +1262,7 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 *2026-12-17 21:08｜更新：2026-12-17 21:35｜李雅雯*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1199x900_wmky_0_C20261217000196.jpg&q=75" alt="中國本土箱包品牌山下有松（Songmont）備受海外消費者青睞，圖為上海淮海中路門市內部一景。中央社記者李雅雯上海攝 115年12月17日"></div><p align="center"><em>中國本土箱包品牌山下有松（Songmont）備受海外消費者青睞，圖為上海淮海中路門市內部一景。中央社記者李雅雯上海攝 115年12月17日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1199x900_wmky_0_C20261217000196.jpg?w=1200&ssl=1&quality=75" alt="中國本土箱包品牌山下有松（Songmont）備受海外消費者青睞，圖為上海淮海中路門市內部一景。中央社記者李雅雯上海攝 115年12月17日"></div><p align="center"><em>中國本土箱包品牌山下有松（Songmont）備受海外消費者青睞，圖為上海淮海中路門市內部一景。中央社記者李雅雯上海攝 115年12月17日</em></p>
 
 （中央社記者 李雅雯 上海17日電）上海官方先前公布，年度累計入境遊客破千萬人次，主要客源國為韓國。數家在地品牌表示，海外消費者在來客總數中有一定占比，會在店內配置雙語說明、英語流利的店員。
 
@@ -1310,7 +1270,7 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 海外消費者入境為在地帶來消費。中國本土獨立設計鞋履品牌PANE在上海有兩家實體門市，消費者必須排隊進入店內，等待隊伍中有不少外國遊客面孔。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1200x900_wmky_0_C20261217000198.jpg&q=75" alt="中國本土獨立設計鞋履品牌PANE備受海外消費者青睞，圖為上海淮海中路門市內部一景。中央社記者李雅雯上海攝 115年12月17日"></div><p align="center"><em>中國本土獨立設計鞋履品牌PANE備受海外消費者青睞，圖為上海淮海中路門市內部一景。中央社記者李雅雯上海攝 115年12月17日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1200x900_wmky_0_C20261217000198.jpg?w=1200&ssl=1&quality=75" alt="中國本土獨立設計鞋履品牌PANE備受海外消費者青睞，圖為上海淮海中路門市內部一景。中央社記者李雅雯上海攝 115年12月17日"></div><p align="center"><em>中國本土獨立設計鞋履品牌PANE備受海外消費者青睞，圖為上海淮海中路門市內部一景。中央社記者李雅雯上海攝 115年12月17日</em></p>
 
 PANE品牌市場總監Vera Sun對媒體表示，上海兩家實體門市海外、本土消費者平均占比約分別為40%、60%，今年11月海外遊客占比一度達45%。今年來店的海外消費者顯著增加，大多來自歐洲、亞太地區；品牌對於本土、海外市場同樣關注。
 
@@ -1326,7 +1286,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 中國經濟持續面臨內需疲軟問題。最新統計資料顯示，中國11月消費者物價指數（CPI）年增0.6%，較10月下滑0.1個百分點；11月社會消費品零售總額年增0.5%。（編輯：廖文綺）1151217
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1199x900_wmky_0_C20261217000197.jpg&q=75" alt="上海Miniso Land全球一號店位於南京東路商圈，圖為內部一景。中央社記者李雅雯上海攝 115年12月17日"></div><p align="center"><em>上海Miniso Land全球一號店位於南京東路商圈，圖為內部一景。中央社記者李雅雯上海攝 115年12月17日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1199x900_wmky_0_C20261217000197.jpg?w=1200&ssl=1&quality=75" alt="上海Miniso Land全球一號店位於南京東路商圈，圖為內部一景。中央社記者李雅雯上海攝 115年12月17日"></div><p align="center"><em>上海Miniso Land全球一號店位於南京東路商圈，圖為內部一景。中央社記者李雅雯上海攝 115年12月17日</em></p>
 
 ---
 
@@ -1334,7 +1294,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1598,7 +1558,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1616,7 +1576,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 *2026-12-17 21:42｜更新：2026-12-17 21:50｜潘姿羽*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F2000x1333_wmky_63064950573251_202612170145000000.jpg&q=75" alt="中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明調整選擇性信用管制考量因素。中央社記者王騰毅攝 115年12月17日"></div><p align="center"><em>中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明調整選擇性信用管制考量因素。中央社記者王騰毅攝 115年12月17日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/2000x1333_wmky_63064950573251_202612170145000000.jpg?w=1200&ssl=1&quality=75" alt="中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明調整選擇性信用管制考量因素。中央社記者王騰毅攝 115年12月17日"></div><p align="center"><em>中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明調整選擇性信用管制考量因素。中央社記者王騰毅攝 115年12月17日</em></p>
 
 （中央社記者 潘姿羽 台北17日電）中央銀行今天舉行第4季理監事會，決議升息半碼，符合市場預期，同時大幅鬆綁房市管制。央行升息半碼考量為何，為何一次鬆綁多項房市管制，關鍵問答帶讀者一次看懂。
 
@@ -1714,7 +1674,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1756,7 +1716,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1774,7 +1734,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 *2026-12-17 20:39｜更新：2026-12-17 20:54｜趙敏雅*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1254x1254_wmkn_309451703628_0.jpg?w=1200&ssl=1&quality=75" alt="AI技術快速演進，網路攻擊門檻與成本持續降低。數發部資安署訂定「各機關基於風險導向之弱點處置期限評估指引」，協助機關辨識關鍵弱點風險、排定處置優先順序。（圖取自資安署網頁moda.gov.tw/ACS/）"></div><p align="center"><em>AI技術快速演進，網路攻擊門檻與成本持續降低。數發部資安署訂定「各機關基於風險導向之弱點處置期限評估指引」，協助機關辨識關鍵弱點風險、排定處置優先順序。（圖取自資安署網頁moda.gov.tw/ACS/）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1254x1254_wmkn_309451703628_0.jpg&q=75" alt="AI技術快速演進，網路攻擊門檻與成本持續降低。數發部資安署訂定「各機關基於風險導向之弱點處置期限評估指引」，協助機關辨識關鍵弱點風險、排定處置優先順序。（圖取自資安署網頁moda.gov.tw/ACS/）"></div><p align="center"><em>AI技術快速演進，網路攻擊門檻與成本持續降低。數發部資安署訂定「各機關基於風險導向之弱點處置期限評估指引」，協助機關辨識關鍵弱點風險、排定處置優先順序。（圖取自資安署網頁moda.gov.tw/ACS/）</em></p>
 
 （中央社記者 趙敏雅 台北17日電）人工智慧（AI）技術快速演進，網路攻擊門檻與成本持續降低，資安弱點遭發現與利用的速度不斷提升。數發部資安署今天表示，訂定「各機關基於風險導向之弱點處置期限評估指引」，協助機關辨識關鍵弱點風險、排定處置優先順序，將防護資源優先投入高風險情境。
 
@@ -1794,7 +1754,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1812,7 +1772,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 *2026-12-17 20:12｜更新：2026-12-17 21:51｜潘姿羽*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/2000x1334_wmky_60321699420_202612170148000000.jpg?w=1200&ssl=1&quality=75" alt="中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明會中決議調升利率半碼，並回應升息考量因素。中央社記者王騰毅攝 115年12月17日"></div><p align="center"><em>中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明會中決議調升利率半碼，並回應升息考量因素。中央社記者王騰毅攝 115年12月17日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F2000x1334_wmky_60321699420_202612170148000000.jpg&q=75" alt="中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明會中決議調升利率半碼，並回應升息考量因素。中央社記者王騰毅攝 115年12月17日"></div><p align="center"><em>中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明會中決議調升利率半碼，並回應升息考量因素。中央社記者王騰毅攝 115年12月17日</em></p>
 
 （中央社記者 潘姿羽 台北17日電）中央銀行今天上修今年經濟成長率預測值至13.5%，在此高基期下，明年經濟成長仍達7.08%，比主計總處更樂觀。央行總裁楊金龍表示，近期人工智慧（AI）產業紛擾雖引發金融市場波動，但不致影響出口動能；此外，今年台灣並不符合K型經濟的情況。
 
@@ -1902,7 +1862,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 *2026-12-17 20:05｜更新：2026-12-17 21:51｜呂晏慈*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/2000x1334_wmkn_098736815058_0.jpg?w=1200&ssl=1&quality=75" alt="央行17日宣布升息半碼，牽動房貸族壓力增加。根據試算，倘若青安貸款優惠後利率足額反映，前3年利率上調至1.9%，以貸款新台幣1000萬元、年限30年計，升息之前，前3年優惠期每月付款金額約3萬5847元，升息後增至約3萬6464元，換算每月多繳約617元。（示意圖／圖取自Unsplash圖庫）"></div><p align="center"><em>央行17日宣布升息半碼，牽動房貸族壓力增加。根據試算，倘若青安貸款優惠後利率足額反映，前3年利率上調至1.9%，以貸款新台幣1000萬元、年限30年計，升息之前，前3年優惠期每月付款金額約3萬5847元，升息後增至約3萬6464元，換算每月多繳約617元。（示意圖／圖取自Unsplash圖庫）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F2000x1334_wmkn_098736815058_0.jpg&q=75" alt="央行17日宣布升息半碼，牽動房貸族壓力增加。根據試算，倘若青安貸款優惠後利率足額反映，前3年利率上調至1.9%，以貸款新台幣1000萬元、年限30年計，升息之前，前3年優惠期每月付款金額約3萬5847元，升息後增至約3萬6464元，換算每月多繳約617元。（示意圖／圖取自Unsplash圖庫）"></div><p align="center"><em>央行17日宣布升息半碼，牽動房貸族壓力增加。根據試算，倘若青安貸款優惠後利率足額反映，前3年利率上調至1.9%，以貸款新台幣1000萬元、年限30年計，升息之前，前3年優惠期每月付款金額約3萬5847元，升息後增至約3萬6464元，換算每月多繳約617元。（示意圖／圖取自Unsplash圖庫）</em></p>
 
 （中央社記者 呂晏慈 台北17日電）央行今天宣布升息半碼，牽動房貸族壓力增加，倘若足額反映，青安貸款前3年優惠利率將由現行1.775%，上升至1.9%。財政部表示，依例循中華郵政調整利率，同步修正青安貸款基準利率，並函知公股銀行及發布新聞稿周知。
 
@@ -1924,7 +1884,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1966,7 +1926,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2070,7 +2030,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2081,3 +2041,37 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：甲骨文、Anthropic、人工智慧、蘋果、美光、輝達、三星電子
+
+
+---
+### 威剛斥資1.71億元　取得撼訊250萬股私募普通股
+
+*2026-12-17 17:34｜張建中*
+
+威剛斥資1.71億元 取得撼訊250萬股私募普通股
+
+（中央社記者新竹17日電）記憶體模組廠威剛斥資新台幣1.71億元，取得顯示卡廠撼訊科技250萬股私募普通股，每股68.63元。威剛表示，這是策略發展投資。
+
+為充實營運週轉金及償還銀行借款，因應長期營運發展所需，撼訊董事會決議辦理私募增資250萬股，每股68.63元發行，洽定威剛為應募人。
+
+撼訊這次私募普通股全數由威剛認購，總金額逾1.71億元，威剛將持有撼訊約4.92%股權。
+
+威剛表示，未來雙方希望在電競、工控領域能有策略合作的空間，在全球通路布局也能有相互加乘的效果。（編輯：林淑媛）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：電競、威剛

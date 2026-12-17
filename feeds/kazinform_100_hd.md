@@ -168,7 +168,7 @@
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -198,7 +198,7 @@
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -280,7 +280,7 @@ Photo credit: Kazakh Transport Ministry
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -738,6 +738,42 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 
 ---
+### 四名联合国维和人员在叙利亚南部遭以军炮击身亡
+
+*2026-12-17 14:05*
+
+中文
+
+* 分析
+
+14:05, 17 12月 2026
+
+（哈萨克国际通讯社讯）12月16日，以色列军队一枚炮弹击中联合国在戈兰高地的阵地，导致4名来自尼泊尔的维和人员身亡，另有11人受伤。联合国脱离接触观察员部队（UNDOF）向哈通社证实了上述消息。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-17/dc947e30-846f-42df-88a9-0fac757c6cf7.avif?w=1200&ssl=1&quality=75" alt="Image 6: Четыре миротворца ООН погибли при израильском обстреле на юге Сирии"></div><p align="center"><em>Image 6: Четыре миротворца ООН погибли при израильском обстреле на юге Сирии</em></p>
+
+Фото: x.com/ @UNDOF
+
+观察员部队在官方回复中表示，目前有4名伤员在以色列医院接受治疗，其余7人在法瓦尔营地的观察员部队医疗中心接受救治。回复称：
+
+> “观察员部队正密切关注伤员情况，并为其提供必要的医疗救助和支持。”
+
+联合国负责维和事务的副秘书长让-皮埃尔·拉克鲁瓦向遇难者家属致以慰问，称这一天对联合国维和部队而言是“悲剧的一天”。
+
+以色列军方承认一枚以军炮弹击中了联合国阵地，但称此次打击系无意之举。据以方初步调查结果显示，该枚炮弹偏离了预定目标。以色列国防军总参谋长埃亚勒·扎米尔已下令成立特别委员会，彻查事件经过。
+
+尼泊尔政府对本国军人遇难表示谴责，要求展开彻底调查并追究相关责任人。
+
+据叙利亚通讯社（SANA）报道，叙利亚国防部也对炮击维和阵地的行为予以谴责，称此举违反了国际法及1974年叙以部队脱离接触协议。
+
+联合国脱离接触观察员部队强调，将继续依照脱离接触协议履行授权任务，确保联合国人员安全仍是首要任务。
+
+据悉，联合国脱离接触观察员部队成立于1974年，负责监督叙利亚与以色列在戈兰高地履行脱离接触协议，成员包括哈萨克斯坦在内的多国军人。截至发稿时，观察员部队在回复哈通社询问时，尚未明确伤员中是否包含哈萨克斯坦军人。
+
+达娜 努尔巴克提 编译
+
+
+---
 ### 美国参议院通过限制中国汽车进入美国市场的法案
 
 *2026-12-17 12:49*
@@ -936,7 +972,7 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1566,7 +1602,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1592,7 +1628,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1720,7 +1756,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1783,6 +1819,50 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 阿拉木图市政府指出，上述统计数据基于2025—2026年“TikTok应用内搜索洞察”（TikTok In-App Search Insights）及“TikTok全球标签数据”（TikTok Global Hashtag Data）的分析结果。
 
 <div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-14/692d5fb5-597d-4e7c-9072-46f91ccb2ea8.webp?w=1200&ssl=1&quality=75" alt="Image 3: 阿拉木图在TikTok旅游版图上热度攀升 城市关注度增长19%"></div><p align="center"><em>Image 3: 阿拉木图在TikTok旅游版图上热度攀升 城市关注度增长19%</em></p>
+
+
+---
+### 哈萨克斯坦电子产品产量同比增长83.6%
+
+*2026-12-17 12:34*
+
+12:34, 17 12月 2026
+
+（哈萨克国际通讯社讯）据Ranking.kz网站数据，2026年1月至10月，哈萨克斯坦计算机、电子及光学设备产值达1022亿坚戈。按价值计算同比增长23.3%，按实物量计算同比增长83.6%。
+
+哈萨克斯坦电子制造业自2024年起呈现快速增长态势：当年产值增长50%，2025年再度增长70.8%，达到创纪录的1171亿坚戈，约为2023年的2.6倍。
+
+电视机、计算机及计量仪表生产情况
+
+电视机生产成为拉动行业增长的主要动力之一。2025年，哈萨克斯坦电视机产量达13.49万台，远高于2024年的4.35万台。今年前10个月，全国共生产电视机19.13万台，约为去年同期的2.3倍。
+
+电能表产量亦保持稳步增长。2020年至2025年间，全国电能表产量增长64.6%，由25.79万台增至42.46万台；2026年1月至10月同比再增24.6%。
+
+与此同时，计算机产量持续下降。2020年哈萨克斯坦生产了5.93万台数字计算设备，2025年降至1.95万台；今年前10个月进一步下降35.6%，仅生产9300台。
+
+国产产品在国内市场的占比
+
+2026年1月至9月，哈萨克斯坦国产电子计算设备在市场总资源中的占比从1.6%升至5.1%，但国内市场仍以进口产品为主。
+
+同期，国产电视机市场占比由2.6%提升至16.2%，而国产计算机占比则由27%降至17.6%。
+
+在所统计的产品类别中，电能表是唯一实现国产产量超过进口量的品类。今年前9个月，国内共生产电能表39.77万台，进口21.7万台，国产产品占比达64.7%。分析人士指出，国家推行安装“智能”计量仪表的相关项目，有力拉动了国内需求并促进了该细分领域发展。
+
+主要生产企业
+
+据哈萨克斯坦国家统计局数据，截至2026年10月，全国从事计算机、电子及光学设备生产的企业达18家，据Ranking.kz统计，较去年同期增加64.6%；而在2020年，此类企业仅有3家。今年秋季，共有14家电子制造企业及其生产的48项产品被纳入哈萨克斯坦商品生产者名录。
+
+行业内规模较大的企业包括位于萨兰市的 Silk Road Electronics 工厂（2023年底投产）。该厂2024年生产家电18.1万台，2025年增至42.3万台；自2026年8月起，该厂开始组装三星（Samsung）电视机和洗衣机，规划年产电视机15万台。
+
+位于“阿拉套”经济特区的 DS Multimedia CA 工厂自2024年2月起投产，主要生产小米（Xiaomi）电视机。截至2026年秋季，该厂累计生产电视机逾25万台。
+
+另一家行业骨干企业是位于阿拉木图的“赛曼公司”（Сайман）有限责任公司，其申报的电能表年产能高达80万台。
+
+行业投资
+
+过去五年间，哈萨克斯坦计算机、电子及光学设备制造领域的固定资产投资额增长近两倍，从2020年的50亿坚戈增至2025年的144亿坚戈。分析人士认为，行业投资动态主要取决于新企业的投建以及现有产线的扩建。
+
+独立35年来，哈萨克斯坦实现了从最初接入互联网到研发本土数字解决方案、应用人工智能以及建设超级计算机基础设施的跨越。关于科技如何改变国家经济与民众日常生活，详见哈萨克国际通讯社相关专题报道。
 
 
 ---
@@ -2362,7 +2442,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2440,7 +2520,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2728,7 +2808,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2760,7 +2840,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2788,7 +2868,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2880,6 +2960,34 @@ Legacy multi-author rendering via news.Authors removed
 
 
 ---
+### 坚戈汇率走强：交易所美元兑坚戈汇率跌至467.52
+
+*2026-12-15 19:54*
+
+中文
+
+* 分析
+
+19:54, 15 12月 2026
+
+(哈萨克国际通讯社讯) 根据哈萨克斯坦证券交易所（KASE）最新交易结果，美元兑坚戈汇率出现回落。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-15/2e3a1ca0-8a26-4786-8d99-9a0f4beff266.avif?w=1200&ssl=1&quality=75" alt="Image 6: 坚戈汇率走强：交易所美元兑坚戈汇率跌至467.52"></div><p align="center"><em>Image 6: 坚戈汇率走强：交易所美元兑坚戈汇率跌至467.52</em></p>
+
+Фото: Kazinform
+
+日间交易时段结束后，美元加权平均汇率下跌2.95坚戈，报1美元兑467.52坚戈。哈萨克斯坦国家银行公布的官方汇率为1美元兑470.41坚戈。
+
+据汇率监测平台Kurs.kz数据，截至目前，首都阿斯塔纳各货币兑换点的外汇牌价分别为：美元买入价465.00坚戈、卖出价472.00坚戈；欧元买入价501.00坚戈、卖出价511.00坚戈；俄罗斯卢布买入价5.35坚戈、卖出价5.55坚戈；人民币买入价68.53坚戈、卖出价72.18坚戈。
+
+在阿拉木图，各货币兑换点的美元平均买入价为467.32坚戈、卖出价为469.41坚戈；欧元报价区间为500.71至505.03坚戈；卢布报价区间为5.38至5.50坚戈；人民币买入价为69.10坚戈、卖出价为71.77坚戈。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
 ### 央行拟修订进出口外汇管制规则 进一步简化企业与银行对接流程
 
 *2026-12-15 16:50*
@@ -2912,7 +3020,7 @@ Legacy multi-author rendering via news.Authors removed
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2952,7 +3060,7 @@ Legacy multi-author rendering via news.Authors removed
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2988,7 +3096,7 @@ Legacy multi-author rendering via news.Authors removed
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3118,7 +3226,7 @@ Legacy multi-author rendering via news.Authors removed
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3336,7 +3444,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3462,7 +3570,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3490,4 +3598,4 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>

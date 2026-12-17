@@ -150,7 +150,7 @@
 
 越南国会主席陈青敏12月17日下午在国会大厦会见印度尼西亚驻越南特命全权大使亚当·穆拉瓦尔曼·图吉奥（Adam Mulawarman Tugio）。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzPUjlNgQOAPd_R_Lw33J8mMlY1nlW-_oEBdr5w9n6T3XHkO3i02eaoDnB-9VyY4dbg/chuyengia.jpg.avif" alt="澳大利亚学者卡尔·塞耶。（受访者供图）"></div><p align="center"><em>澳大利亚学者卡尔·塞耶。（受访者供图）</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzPUjlNgQOAPd_R_Lw33J8mMlY1nlW-_oEBdr5w9n6T3XHkO3i02eaoDnB-9VyY4dbg/chuyengia.jpg.avif?w=800&ssl=1&quality=75" alt="澳大利亚学者卡尔·塞耶。（受访者供图）"></div><p align="center"><em>澳大利亚学者卡尔·塞耶。（受访者供图）</em></p>
 
 越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
 
@@ -380,9 +380,9 @@
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQRK1FUYgf_LHaGVD14gb_5EeQ7eLTZ5qgOcH71XJjh1u/10.jpg.avif?w=800&ssl=1&quality=75" alt="《人民报》社总编辑在会上发表讲话。"></div><p align="center"><em>《人民报》社总编辑在会上发表讲话。</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQdur35VQ-3906W2ZODlPWIceQ7eLTZ5qgOcH71XJjh1u/11.jpg.avif" alt="陈锦秀同志以及各位代表实现按钮仪式，为《人民报》各专网和项目揭幕。"></div><p align="center"><em>陈锦秀同志以及各位代表实现按钮仪式，为《人民报》各专网和项目揭幕。</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQdur35VQ-3906W2ZODlPWIceQ7eLTZ5qgOcH71XJjh1u/11.jpg.avif?w=800&ssl=1&quality=1" alt="陈锦秀同志以及各位代表实现按钮仪式，为《人民报》各专网和项目揭幕。"></div><p align="center"><em>陈锦秀同志以及各位代表实现按钮仪式，为《人民报》各专网和项目揭幕。</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQbwVzvohr6tFTpIQWIz4DbUeQ7eLTZ5qgOcH71XJjh1u/12.jpg.avif" alt="陈锦秀同志在会上发表讲话。"></div><p align="center"><em>陈锦秀同志在会上发表讲话。</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQbwVzvohr6tFTpIQWIz4DbUeQ7eLTZ5qgOcH71XJjh1u/12.jpg.avif?w=800&ssl=1&quality=75" alt="陈锦秀同志在会上发表讲话。"></div><p align="center"><em>陈锦秀同志在会上发表讲话。</em></p>
 
 <div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQWhWiBj7e9-G6vZMA5G__CrNhzPcqQPeQV1ee9pvhpyf/13-3517.jpg.avif?w=800&ssl=1&quality=75"></div>
 
@@ -1366,7 +1366,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 柬埔寨与美国12月16日在金边举行第五次公私对话，重点围绕扩大双边投资、精简贸易法规以及通过加强执法合作来应对网络诈骗等问题展开探讨。
 
-<div align="center"><img src="https://i3.wp.com/cdn.nhandan.vn/assets/web/styles/img/share_fb.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
 
 越通社驻柬埔寨记者报道，柬埔寨副首相孙占托（Sun Chanthol）强调，柬美两国经贸关系日益发展，同时指出柬埔寨是首个与华盛顿签署《互惠贸易协定》（ART）的国家。他表示，柬方正优先发展高附加值领域，其中包括医疗设备和器械制造，旨在彰显其作为美国可靠供应链伙伴的地位。
 

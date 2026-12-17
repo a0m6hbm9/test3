@@ -600,6 +600,572 @@ E-mail: enews@rthk.gov.hk
 
 
 ---
+### Kenneth Fok elected as new SF&OC president
+
+*2026-12-17*
+
+* Apps
+
+A A A
+
+Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
+
+Search
+
+Can search within past 12 months
+
+2026-12-17 HKT 21:45
+
+Share this story
+
+* Kenneth Fok succeeds his father as head of the Sports Federation & Olympic Committee of Hong Kong, China. Photo courtesy of SF&OC
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881946_1_20261217213010.jpg&q=75" alt="Image 15: Kenneth Fok succeeds his father as head of the Sports Federation & Olympic Committee of Hong Kong, China. Photo courtesy of SF&OC"></div><p align="center"><em>Image 15: Kenneth Fok succeeds his father as head of the Sports Federation & Olympic Committee of Hong Kong, China. Photo courtesy of SF&OC</em></p>
+
+Lawmaker Kenneth Fok was elected as the new president of the Sports Federation & Olympic Committee of Hong Kong, China (SF&OC) on Thursday.
+
+He succeeded his father Timothy Fok, who stepped down from the position after 28 years.
+
+Kenneth Fok said the organisation will serve as a bridge between sports associations, athletes, the government and the international community.
+
+It'll also facilitate the development of athletes, he said.
+
+Kenneth Fok represents the sports, performing arts, culture and publication constituency in Legco.
+
+_Edited by Edmond Fong_
+
+* All * Local * Greater China * World News * Finance * Sport
+
+2026-12-17 HKT 22:34
+
+2026-12-17 HKT 21:25
+
+2026-12-17 HKT 20:34
+
+2026-12-17 HKT 19:12
+
+2026-12-17 HKT 18:46
+
+2026-12-17 HKT 18:27
+
+2026-12-17 HKT 17:24
+
+2026-12-17 HKT 17:06
+
+2026-12-17 HKT 16:48
+
+2026-12-17 HKT 16:02
+
+2026-12-17 HKT 15:56
+
+2026-12-17 HKT 14:47
+
+2026-12-17 HKT 14:17
+
+2026-12-17 HKT 14:12
+
+2026-12-17 HKT 12:21
+
+2026-12-17 HKT 12:16
+
+2026-12-17 HKT 10:48
+
+2026-12-17 HKT 10:35
+
+2026-12-17 HKT 10:10
+
+2026-12-17 HKT 08:17
+
+2026-12-17 HKT 08:07
+
+2026-12-17 HKT 07:50
+
+2026-12-17 HKT 07:47
+
+2026-12-17 HKT 07:42
+
+2026-12-17 HKT 07:40
+
+2026-12-17 HKT 07:37
+
+2026-12-17 HKT 07:35
+
+2026-12-17 HKT 07:24
+
+2026-12-17 HKT 07:12
+
+2026-12-17 HKT 07:02
+
+2026-12-17 HKT 06:39
+
+2026-12-17 HKT 06:30
+
+2026-12-16 HKT 22:26
+
+2026-12-16 HKT 21:35
+
+2026-12-16 HKT 21:01
+
+2026-12-16 HKT 20:48
+
+2026-12-16 HKT 19:22
+
+2026-12-16 HKT 17:48
+
+2026-12-16 HKT 17:40
+
+2026-12-16 HKT 17:26
+
+2026-12-16 HKT 16:57
+
+2026-12-16 HKT 16:47
+
+2026-12-16 HKT 16:15
+
+2026-12-16 HKT 16:07
+
+2026-12-16 HKT 15:17
+
+2026-12-16 HKT 13:55
+
+2026-12-16 HKT 12:57
+
+2026-12-16 HKT 11:52
+
+2026-12-16 HKT 11:11
+
+2026-12-16 HKT 10:57
+
+2026-12-16 HKT 10:13
+
+2026-12-16 HKT 07:34
+
+2026-12-16 HKT 07:33
+
+2026-12-16 HKT 07:29
+
+2026-12-16 HKT 07:21
+
+2026-12-16 HKT 07:09
+
+2026-12-16 HKT 07:03
+
+2026-12-16 HKT 06:46
+
+2026-12-16 HKT 06:34
+
+2026-12-15 HKT 21:13
+
+2026-12-15 HKT 18:46
+
+2026-12-15 HKT 18:25
+
+2026-12-15 HKT 16:58
+
+2026-12-15 HKT 16:45
+
+2026-12-15 HKT 16:33
+
+2026-12-15 HKT 16:32
+
+2026-12-15 HKT 16:11
+
+2026-12-15 HKT 15:24
+
+2026-12-15 HKT 13:47
+
+2026-12-15 HKT 13:20
+
+2026-12-15 HKT 12:25
+
+2026-12-15 HKT 12:22
+
+2026-12-15 HKT 11:24
+
+2026-12-15 HKT 09:06
+
+2026-12-14 HKT 21:30
+
+2026-12-14 HKT 20:32
+
+2026-12-14 HKT 17:06
+
+2026-12-14 HKT 16:44
+
+2026-12-14 HKT 16:03
+
+2026-12-14 HKT 15:16
+
+2026-12-14 HKT 14:56
+
+2026-12-14 HKT 13:23
+
+2026-12-14 HKT 12:35
+
+2026-12-14 HKT 12:20
+
+2026-12-14 HKT 11:55
+
+2026-12-13 HKT 20:28
+
+2026-12-13 HKT 16:33
+
+2026-12-13 HKT 15:32
+
+2026-12-13 HKT 14:25
+
+2026-12-13 HKT 12:26
+
+2026-12-13 HKT 12:18
+
+2026-12-12 HKT 20:45
+
+2026-12-12 HKT 19:15
+
+2026-12-12 HKT 17:48
+
+2026-12-12 HKT 16:45
+
+2026-12-15 HKT 22:30
+
+2026-12-15 HKT 15:50
+
+2026-12-15 HKT 13:27
+
+2026-12-15 HKT 12:21
+
+2026-12-15 HKT 06:48
+
+2026-12-14 HKT 11:48
+
+2026-12-14 HKT 11:14
+
+2026-12-14 HKT 09:18
+
+2026-12-14 HKT 06:26
+
+2026-12-13 HKT 16:18
+
+2026-12-12 HKT 23:20
+
+2026-12-12 HKT 15:06
+
+2026-12-11 HKT 15:50
+
+2026-12-11 HKT 14:22
+
+2026-12-10 HKT 22:51
+
+2026-12-10 HKT 21:32
+
+2026-12-10 HKT 18:04
+
+2026-12-10 HKT 17:36
+
+2026-12-10 HKT 16:40
+
+2026-12-10 HKT 14:18
+
+2026-12-10 HKT 07:33
+
+2026-12-09 HKT 19:26
+
+2026-12-09 HKT 12:07
+
+2026-12-08 HKT 13:01
+
+2026-12-08 HKT 12:04
+
+2026-12-08 HKT 09:35
+
+2026-12-08 HKT 07:02
+
+2026-12-07 HKT 17:58
+
+2026-12-07 HKT 15:38
+
+2026-12-07 HKT 14:22
+
+2026-12-06 HKT 21:26
+
+2026-12-05 HKT 22:12
+
+2026-12-05 HKT 18:23
+
+2026-12-05 HKT 11:01
+
+2026-12-04 HKT 16:19
+
+2026-12-04 HKT 15:04
+
+2026-12-04 HKT 08:13
+
+2026-12-03 HKT 12:50
+
+2026-12-03 HKT 07:55
+
+2026-12-02 HKT 22:36
+
+2026-12-02 HKT 17:39
+
+2026-12-01 HKT 23:09
+
+2026-12-01 HKT 18:00
+
+2026-12-01 HKT 15:50
+
+2026-12-01 HKT 15:04
+
+2026-12-01 HKT 07:41
+
+2026-12-15 HKT 21:04
+
+2026-12-15 HKT 13:10
+
+2026-12-15 HKT 12:31
+
+2026-12-15 HKT 08:13
+
+2026-12-15 HKT 08:06
+
+2026-12-15 HKT 08:03
+
+2026-12-15 HKT 07:41
+
+2026-12-15 HKT 07:33
+
+2026-12-15 HKT 07:19
+
+2026-12-15 HKT 07:09
+
+2026-12-14 HKT 22:42
+
+2026-12-14 HKT 20:52
+
+2026-12-14 HKT 16:49
+
+2026-12-14 HKT 13:40
+
+2026-12-14 HKT 13:32
+
+2026-12-14 HKT 07:39
+
+2026-12-14 HKT 07:32
+
+2026-12-14 HKT 07:17
+
+2026-12-14 HKT 07:08
+
+2026-12-14 HKT 06:54
+
+2026-12-14 HKT 06:42
+
+2026-12-13 HKT 20:42
+
+2026-12-13 HKT 11:30
+
+2026-12-13 HKT 11:22
+
+2026-12-13 HKT 09:11
+
+2026-12-13 HKT 07:56
+
+2026-12-12 HKT 21:14
+
+2026-12-12 HKT 19:42
+
+2026-12-12 HKT 15:19
+
+2026-12-15 HKT 17:07
+
+2026-12-15 HKT 11:01
+
+2026-12-15 HKT 06:31
+
+2026-12-14 HKT 17:12
+
+2026-12-14 HKT 11:02
+
+2026-12-12 HKT 06:18
+
+2026-12-11 HKT 17:02
+
+2026-12-11 HKT 11:01
+
+2026-12-11 HKT 07:13
+
+2026-12-11 HKT 06:52
+
+2026-12-11 HKT 06:38
+
+2026-12-10 HKT 18:13
+
+2026-12-10 HKT 17:12
+
+2026-12-10 HKT 16:53
+
+2026-12-10 HKT 15:29
+
+2026-12-10 HKT 11:19
+
+2026-12-10 HKT 10:49
+
+2026-12-10 HKT 07:44
+
+2026-12-10 HKT 07:20
+
+2026-12-10 HKT 06:43
+
+2026-12-10 HKT 06:30
+
+2026-12-09 HKT 16:50
+
+2026-12-09 HKT 10:51
+
+2026-12-09 HKT 06:41
+
+2026-12-09 HKT 06:29
+
+2026-12-08 HKT 16:59
+
+2026-12-08 HKT 10:44
+
+2026-12-08 HKT 06:34
+
+2026-12-07 HKT 20:57
+
+2026-12-07 HKT 17:28
+
+2026-12-07 HKT 10:46
+
+2026-12-06 HKT 10:23
+
+2026-12-05 HKT 07:09
+
+2026-12-04 HKT 22:11
+
+2026-12-04 HKT 17:26
+
+2026-12-04 HKT 10:48
+
+2026-12-04 HKT 08:19
+
+2026-12-04 HKT 07:39
+
+2026-12-03 HKT 17:33
+
+2026-12-03 HKT 11:05
+
+2026-12-03 HKT 06:36
+
+2026-12-02 HKT 17:17
+
+2026-12-15 HKT 07:45
+
+2026-12-15 HKT 07:43
+
+2026-12-14 HKT 10:19
+
+2026-12-14 HKT 07:41
+
+2026-12-14 HKT 07:25
+
+2026-12-13 HKT 07:47
+
+2026-12-12 HKT 15:28
+
+2026-12-12 HKT 12:06
+
+2026-12-12 HKT 06:21
+
+2026-12-11 HKT 08:02
+
+2026-12-11 HKT 07:41
+
+2026-12-11 HKT 07:16
+
+2026-12-11 HKT 07:15
+
+2026-12-10 HKT 07:57
+
+2026-12-10 HKT 07:53
+
+2026-12-09 HKT 08:05
+
+2026-12-09 HKT 07:54
+
+2026-12-08 HKT 13:21
+
+2026-12-08 HKT 07:39
+
+2026-12-07 HKT 10:13
+
+2026-12-07 HKT 08:12
+
+2026-12-07 HKT 08:01
+
+2026-12-07 HKT 07:55
+
+2026-12-07 HKT 07:45
+
+2026-12-06 HKT 06:43
+
+2026-12-05 HKT 23:09
+
+2026-12-05 HKT 16:35
+
+2026-12-04 HKT 08:16
+
+2026-12-04 HKT 08:15
+
+2026-12-04 HKT 08:14
+
+2026-12-03 HKT 07:35
+
+2026-12-03 HKT 07:22
+
+2026-12-02 HKT 11:06
+
+2026-12-02 HKT 07:33
+
+2026-12-01 HKT 12:53
+
+2026-12-01 HKT 08:08
+
+2026-12-01 HKT 08:02
+
+2026-11-30 HKT 09:12
+
+2026-11-30 HKT 08:25
+
+2026-11-30 HKT 08:24
+
+2026-11-30 HKT 08:22
+
+2026-11-29 HKT 23:02
+
+2026-11-29 HKT 21:44
+
+2026-11-29 HKT 09:26
+
+2026-11-29 HKT 08:31
+
+2026-11-29 HKT 07:58
+
+2026-11-28 HKT 15:51
+
+2026-11-28 HKT 08:33
+
+2026-11-27 HKT 07:25
+
+2026-11-27 HKT 07:20
+
+© rthk.hk
+
+E-mail: enews@rthk.gov.hk
+
+
+---
 ### 'New Asean HK centre will boost trade'
 
 *2026-12-17*
@@ -609,6 +1175,12 @@ E-mail: enews@rthk.gov.hk
 A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
+
+2026.12.17 Thursday
+
+21°C 88%
+
+<div align="center"><img src="https://i3.wp.com/d28gfsrd1pujc.cloudfront.net/frontend_images/mod_sp_weather/images/weather_62.png?w=1200&ssl=1&quality=75" alt="Image 7: Light Rain"></div><p align="center"><em>Image 7: Light Rain</em></p>
 
 Search
 
@@ -1176,6 +1748,12 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.17 Thursday
+
+21°C 88%
+
+<div align="center"><img src="https://i3.wp.com/d28gfsrd1pujc.cloudfront.net/frontend_images/mod_sp_weather/images/weather_62.png?w=1200&ssl=1&quality=75" alt="Image 7: Light Rain"></div><p align="center"><em>Image 7: Light Rain</em></p>
+
 Search
 
 Can search within past 12 months
@@ -1184,7 +1762,7 @@ Can search within past 12 months
 
 Share this story
 
-* Video 1 Error loading media: File could not be played 00:00 00:00 00:00 00:00
+* Video 2 Error loading media: File could not be played 00:00 00:00 00:00 00:00
 
 Top stories for Thursday, Dec 17, 2026
 
@@ -1726,6 +2304,582 @@ E-mail: enews@rthk.gov.hk
 
 
 ---
+### New QMH clinical block to begin services on Jan 11
+
+*2026-12-17*
+
+* Apps
+
+A A A
+
+Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
+
+Search
+
+Can search within past 12 months
+
+2026-12-17 HKT 19:12
+
+Share this story
+
+* Libby Lee, left, and HA chairman Chan Kin-por meet the media. Photo: RTHK
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881919_1_20261217184838.jpg&q=75" alt="Image 15: Libby Lee, left, and HA chairman Chan Kin-por meet the media. Photo: RTHK"></div><p align="center"><em>Image 15: Libby Lee, left, and HA chairman Chan Kin-por meet the media. Photo: RTHK</em></p>
+
+The Hospital Authority (HA) said clinical services at Queen Mary Hospital will be moved to its new clinical block starting from January 11.
+
+A new emergency room at the new facility is expected to open on January 20, while all services at the new building will come into operation by the Lunar New Year, which starts on February 6.
+
+Speaking to reporters on Thursday, HA chief executive Libby Lee said authorities have completed inspections of the 28 lifts at the building.
+
+Faulty lifts at the new block had delayed the launch of the hospital's clinical services.
+
+Lee added that the new facility would become a hub for acute and critical care services on Hong Kong Island.
+
+“Following the opening of the new clinical block, Queen Mary Hospital will become the largest public hospital on Hong Kong Island,” she said.
+
+“The new building features a rooftop helipad, which can enhance the city’s air rescue network for emergency and critically ill patients while strengthening support for patients on outlying islands.
+
+“It reinforces the role of the hospital as a trauma centre.”
+
+When there is a major disaster or an incident involving a large number of injured people, the helipad can be used as an emergency landing site for rescue operations, Lee said.
+
+She also said the new facility would improve treatment for patients who suffer a stroke or chest pain. The HA hopes to cut the time required for patients to receive treatment from 100 minutes to 50 minutes.
+
+_Edited by Edmond Fong_
+
+* All * Local * Greater China * World News * Finance * Sport
+
+2026-12-17 HKT 22:34
+
+2026-12-17 HKT 21:45
+
+2026-12-17 HKT 21:25
+
+2026-12-17 HKT 20:34
+
+2026-12-17 HKT 18:46
+
+2026-12-17 HKT 18:27
+
+2026-12-17 HKT 17:24
+
+2026-12-17 HKT 17:06
+
+2026-12-17 HKT 16:48
+
+2026-12-17 HKT 16:02
+
+2026-12-17 HKT 15:56
+
+2026-12-17 HKT 14:47
+
+2026-12-17 HKT 14:17
+
+2026-12-17 HKT 14:12
+
+2026-12-17 HKT 12:21
+
+2026-12-17 HKT 12:16
+
+2026-12-17 HKT 10:48
+
+2026-12-17 HKT 10:35
+
+2026-12-17 HKT 10:10
+
+2026-12-17 HKT 08:17
+
+2026-12-17 HKT 08:07
+
+2026-12-17 HKT 07:50
+
+2026-12-17 HKT 07:47
+
+2026-12-17 HKT 07:42
+
+2026-12-17 HKT 07:40
+
+2026-12-17 HKT 07:37
+
+2026-12-17 HKT 07:35
+
+2026-12-17 HKT 07:24
+
+2026-12-17 HKT 07:12
+
+2026-12-17 HKT 07:02
+
+2026-12-17 HKT 06:39
+
+2026-12-17 HKT 06:30
+
+2026-12-16 HKT 22:26
+
+2026-12-16 HKT 21:35
+
+2026-12-16 HKT 21:01
+
+2026-12-16 HKT 20:48
+
+2026-12-16 HKT 19:22
+
+2026-12-16 HKT 17:48
+
+2026-12-16 HKT 17:40
+
+2026-12-16 HKT 17:26
+
+2026-12-16 HKT 16:57
+
+2026-12-16 HKT 16:47
+
+2026-12-16 HKT 16:15
+
+2026-12-16 HKT 16:07
+
+2026-12-16 HKT 15:17
+
+2026-12-16 HKT 13:55
+
+2026-12-16 HKT 12:57
+
+2026-12-16 HKT 11:52
+
+2026-12-16 HKT 11:11
+
+2026-12-16 HKT 10:57
+
+2026-12-16 HKT 10:13
+
+2026-12-16 HKT 07:34
+
+2026-12-16 HKT 07:33
+
+2026-12-16 HKT 07:29
+
+2026-12-16 HKT 07:21
+
+2026-12-16 HKT 07:09
+
+2026-12-16 HKT 07:03
+
+2026-12-16 HKT 06:46
+
+2026-12-16 HKT 06:34
+
+2026-12-15 HKT 21:13
+
+2026-12-15 HKT 18:46
+
+2026-12-15 HKT 18:25
+
+2026-12-15 HKT 16:58
+
+2026-12-15 HKT 16:45
+
+2026-12-15 HKT 16:33
+
+2026-12-15 HKT 16:32
+
+2026-12-15 HKT 16:11
+
+2026-12-15 HKT 15:24
+
+2026-12-15 HKT 13:47
+
+2026-12-15 HKT 13:20
+
+2026-12-15 HKT 12:25
+
+2026-12-15 HKT 12:22
+
+2026-12-15 HKT 11:24
+
+2026-12-15 HKT 09:06
+
+2026-12-14 HKT 21:30
+
+2026-12-14 HKT 20:32
+
+2026-12-14 HKT 17:06
+
+2026-12-14 HKT 16:44
+
+2026-12-14 HKT 16:03
+
+2026-12-14 HKT 15:16
+
+2026-12-14 HKT 14:56
+
+2026-12-14 HKT 13:23
+
+2026-12-14 HKT 12:35
+
+2026-12-14 HKT 12:20
+
+2026-12-14 HKT 11:55
+
+2026-12-13 HKT 20:28
+
+2026-12-13 HKT 16:33
+
+2026-12-13 HKT 15:32
+
+2026-12-13 HKT 14:25
+
+2026-12-13 HKT 12:26
+
+2026-12-13 HKT 12:18
+
+2026-12-12 HKT 20:45
+
+2026-12-12 HKT 19:15
+
+2026-12-12 HKT 17:48
+
+2026-12-12 HKT 16:45
+
+2026-12-15 HKT 22:30
+
+2026-12-15 HKT 15:50
+
+2026-12-15 HKT 13:27
+
+2026-12-15 HKT 12:21
+
+2026-12-15 HKT 06:48
+
+2026-12-14 HKT 11:48
+
+2026-12-14 HKT 11:14
+
+2026-12-14 HKT 09:18
+
+2026-12-14 HKT 06:26
+
+2026-12-13 HKT 16:18
+
+2026-12-12 HKT 23:20
+
+2026-12-12 HKT 15:06
+
+2026-12-11 HKT 15:50
+
+2026-12-11 HKT 14:22
+
+2026-12-10 HKT 22:51
+
+2026-12-10 HKT 21:32
+
+2026-12-10 HKT 18:04
+
+2026-12-10 HKT 17:36
+
+2026-12-10 HKT 16:40
+
+2026-12-10 HKT 14:18
+
+2026-12-10 HKT 07:33
+
+2026-12-09 HKT 19:26
+
+2026-12-09 HKT 12:07
+
+2026-12-08 HKT 13:01
+
+2026-12-08 HKT 12:04
+
+2026-12-08 HKT 09:35
+
+2026-12-08 HKT 07:02
+
+2026-12-07 HKT 17:58
+
+2026-12-07 HKT 15:38
+
+2026-12-07 HKT 14:22
+
+2026-12-06 HKT 21:26
+
+2026-12-05 HKT 22:12
+
+2026-12-05 HKT 18:23
+
+2026-12-05 HKT 11:01
+
+2026-12-04 HKT 16:19
+
+2026-12-04 HKT 15:04
+
+2026-12-04 HKT 08:13
+
+2026-12-03 HKT 12:50
+
+2026-12-03 HKT 07:55
+
+2026-12-02 HKT 22:36
+
+2026-12-02 HKT 17:39
+
+2026-12-01 HKT 23:09
+
+2026-12-01 HKT 18:00
+
+2026-12-01 HKT 15:50
+
+2026-12-01 HKT 15:04
+
+2026-12-01 HKT 07:41
+
+2026-12-15 HKT 21:04
+
+2026-12-15 HKT 13:10
+
+2026-12-15 HKT 12:31
+
+2026-12-15 HKT 08:13
+
+2026-12-15 HKT 08:06
+
+2026-12-15 HKT 08:03
+
+2026-12-15 HKT 07:41
+
+2026-12-15 HKT 07:33
+
+2026-12-15 HKT 07:19
+
+2026-12-15 HKT 07:09
+
+2026-12-14 HKT 22:42
+
+2026-12-14 HKT 20:52
+
+2026-12-14 HKT 16:49
+
+2026-12-14 HKT 13:40
+
+2026-12-14 HKT 13:32
+
+2026-12-14 HKT 07:39
+
+2026-12-14 HKT 07:32
+
+2026-12-14 HKT 07:17
+
+2026-12-14 HKT 07:08
+
+2026-12-14 HKT 06:54
+
+2026-12-14 HKT 06:42
+
+2026-12-13 HKT 20:42
+
+2026-12-13 HKT 11:30
+
+2026-12-13 HKT 11:22
+
+2026-12-13 HKT 09:11
+
+2026-12-13 HKT 07:56
+
+2026-12-12 HKT 21:14
+
+2026-12-12 HKT 19:42
+
+2026-12-12 HKT 15:19
+
+2026-12-15 HKT 17:07
+
+2026-12-15 HKT 11:01
+
+2026-12-15 HKT 06:31
+
+2026-12-14 HKT 17:12
+
+2026-12-14 HKT 11:02
+
+2026-12-12 HKT 06:18
+
+2026-12-11 HKT 17:02
+
+2026-12-11 HKT 11:01
+
+2026-12-11 HKT 07:13
+
+2026-12-11 HKT 06:52
+
+2026-12-11 HKT 06:38
+
+2026-12-10 HKT 18:13
+
+2026-12-10 HKT 17:12
+
+2026-12-10 HKT 16:53
+
+2026-12-10 HKT 15:29
+
+2026-12-10 HKT 11:19
+
+2026-12-10 HKT 10:49
+
+2026-12-10 HKT 07:44
+
+2026-12-10 HKT 07:20
+
+2026-12-10 HKT 06:43
+
+2026-12-10 HKT 06:30
+
+2026-12-09 HKT 16:50
+
+2026-12-09 HKT 10:51
+
+2026-12-09 HKT 06:41
+
+2026-12-09 HKT 06:29
+
+2026-12-08 HKT 16:59
+
+2026-12-08 HKT 10:44
+
+2026-12-08 HKT 06:34
+
+2026-12-07 HKT 20:57
+
+2026-12-07 HKT 17:28
+
+2026-12-07 HKT 10:46
+
+2026-12-06 HKT 10:23
+
+2026-12-05 HKT 07:09
+
+2026-12-04 HKT 22:11
+
+2026-12-04 HKT 17:26
+
+2026-12-04 HKT 10:48
+
+2026-12-04 HKT 08:19
+
+2026-12-04 HKT 07:39
+
+2026-12-03 HKT 17:33
+
+2026-12-03 HKT 11:05
+
+2026-12-03 HKT 06:36
+
+2026-12-02 HKT 17:17
+
+2026-12-15 HKT 07:45
+
+2026-12-15 HKT 07:43
+
+2026-12-14 HKT 10:19
+
+2026-12-14 HKT 07:41
+
+2026-12-14 HKT 07:25
+
+2026-12-13 HKT 07:47
+
+2026-12-12 HKT 15:28
+
+2026-12-12 HKT 12:06
+
+2026-12-12 HKT 06:21
+
+2026-12-11 HKT 08:02
+
+2026-12-11 HKT 07:41
+
+2026-12-11 HKT 07:16
+
+2026-12-11 HKT 07:15
+
+2026-12-10 HKT 07:57
+
+2026-12-10 HKT 07:53
+
+2026-12-09 HKT 08:05
+
+2026-12-09 HKT 07:54
+
+2026-12-08 HKT 13:21
+
+2026-12-08 HKT 07:39
+
+2026-12-07 HKT 10:13
+
+2026-12-07 HKT 08:12
+
+2026-12-07 HKT 08:01
+
+2026-12-07 HKT 07:55
+
+2026-12-07 HKT 07:45
+
+2026-12-06 HKT 06:43
+
+2026-12-05 HKT 23:09
+
+2026-12-05 HKT 16:35
+
+2026-12-04 HKT 08:16
+
+2026-12-04 HKT 08:15
+
+2026-12-04 HKT 08:14
+
+2026-12-03 HKT 07:35
+
+2026-12-03 HKT 07:22
+
+2026-12-02 HKT 11:06
+
+2026-12-02 HKT 07:33
+
+2026-12-01 HKT 12:53
+
+2026-12-01 HKT 08:08
+
+2026-12-01 HKT 08:02
+
+2026-11-30 HKT 09:12
+
+2026-11-30 HKT 08:25
+
+2026-11-30 HKT 08:24
+
+2026-11-30 HKT 08:22
+
+2026-11-29 HKT 23:02
+
+2026-11-29 HKT 21:44
+
+2026-11-29 HKT 09:26
+
+2026-11-29 HKT 08:31
+
+2026-11-29 HKT 07:58
+
+2026-11-28 HKT 15:51
+
+2026-11-28 HKT 08:33
+
+2026-11-27 HKT 07:25
+
+2026-11-27 HKT 07:20
+
+© rthk.hk
+
+E-mail: enews@rthk.gov.hk
+
+
+---
 ### Revamped body to keep focus on grassroots retraining
 
 *2026-12-17*
@@ -1735,6 +2889,12 @@ E-mail: enews@rthk.gov.hk
 A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
+
+2026.12.17 Thursday
+
+21°C 88%
+
+<div align="center"><img src="https://i3.wp.com/d28gfsrd1pujc.cloudfront.net/frontend_images/mod_sp_weather/images/weather_62.png?w=1200&ssl=1&quality=75" alt="Image 7: Light Rain"></div><p align="center"><em>Image 7: Light Rain</em></p>
 
 Search
 
@@ -2313,6 +3473,12 @@ E-mail: enews@rthk.gov.hk
 A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
+
+2026.12.17 Thursday
+
+21°C 88%
+
+<div align="center"><img src="https://i3.wp.com/d28gfsrd1pujc.cloudfront.net/frontend_images/mod_sp_weather/images/weather_62.png?w=1200&ssl=1&quality=75" alt="Image 7: Light Rain"></div><p align="center"><em>Image 7: Light Rain</em></p>
 
 Search
 
@@ -2910,6 +4076,12 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.17 Thursday
+
+21°C 88%
+
+<div align="center"><img src="https://i3.wp.com/d28gfsrd1pujc.cloudfront.net/frontend_images/mod_sp_weather/images/weather_62.png?w=1200&ssl=1&quality=75" alt="Image 7: Light Rain"></div><p align="center"><em>Image 7: Light Rain</em></p>
+
 Search
 
 Can search within past 12 months
@@ -3487,6 +4659,12 @@ E-mail: enews@rthk.gov.hk
 A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
+
+2026.12.17 Thursday
+
+21°C 88%
+
+<div align="center"><img src="https://i3.wp.com/d28gfsrd1pujc.cloudfront.net/frontend_images/mod_sp_weather/images/weather_62.png?w=1200&ssl=1&quality=75" alt="Image 7: Light Rain"></div><p align="center"><em>Image 7: Light Rain</em></p>
 
 Search
 
@@ -4070,6 +5248,12 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.17 Thursday
+
+21°C 88%
+
+<div align="center"><img src="https://i3.wp.com/d28gfsrd1pujc.cloudfront.net/frontend_images/mod_sp_weather/images/weather_62.png?w=1200&ssl=1&quality=75" alt="Image 7: Light Rain"></div><p align="center"><em>Image 7: Light Rain</em></p>
+
 Search
 
 Can search within past 12 months
@@ -4636,13 +5820,19 @@ E-mail: enews@rthk.gov.hk
 ---
 ### China sets up hubs to monitor spacecraft
 
-*2026-12-17 15:27*
+*2026-12-17*
 
 * Apps
 
 A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
+
+2026.12.17 Thursday
+
+21°C 88%
+
+<div align="center"><img src="https://i3.wp.com/d28gfsrd1pujc.cloudfront.net/frontend_images/mod_sp_weather/images/weather_62.png?w=1200&ssl=1&quality=75" alt="Image 7: Light Rain"></div><p align="center"><em>Image 7: Light Rain</em></p>
 
 Search
 
@@ -5215,6 +6405,12 @@ E-mail: enews@rthk.gov.hk
 A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
+
+2026.12.17 Thursday
+
+21°C 88%
+
+<div align="center"><img src="https://i3.wp.com/d28gfsrd1pujc.cloudfront.net/frontend_images/mod_sp_weather/images/weather_62.png?w=1200&ssl=1&quality=75" alt="Image 7: Light Rain"></div><p align="center"><em>Image 7: Light Rain</em></p>
 
 Search
 
@@ -5804,6 +7000,12 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.17 Thursday
+
+21°C 88%
+
+<div align="center"><img src="https://i3.wp.com/d28gfsrd1pujc.cloudfront.net/frontend_images/mod_sp_weather/images/weather_62.png?w=1200&ssl=1&quality=75" alt="Image 7: Light Rain"></div><p align="center"><em>Image 7: Light Rain</em></p>
+
 Search
 
 Can search within past 12 months
@@ -6379,6 +7581,12 @@ E-mail: enews@rthk.gov.hk
 A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
+
+2026.12.17 Thursday
+
+21°C 88%
+
+<div align="center"><img src="https://i3.wp.com/d28gfsrd1pujc.cloudfront.net/frontend_images/mod_sp_weather/images/weather_62.png?w=1200&ssl=1&quality=75" alt="Image 7: Light Rain"></div><p align="center"><em>Image 7: Light Rain</em></p>
 
 Search
 
@@ -6968,6 +8176,12 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.17 Thursday
+
+21°C 88%
+
+<div align="center"><img src="https://i3.wp.com/d28gfsrd1pujc.cloudfront.net/frontend_images/mod_sp_weather/images/weather_62.png?w=1200&ssl=1&quality=75" alt="Image 7: Light Rain"></div><p align="center"><em>Image 7: Light Rain</em></p>
+
 Search
 
 Can search within past 12 months
@@ -7548,6 +8762,12 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.17 Thursday
+
+21°C 88%
+
+<div align="center"><img src="https://i3.wp.com/d28gfsrd1pujc.cloudfront.net/frontend_images/mod_sp_weather/images/weather_62.png?w=1200&ssl=1&quality=75" alt="Image 7: Light Rain"></div><p align="center"><em>Image 7: Light Rain</em></p>
+
 Search
 
 Can search within past 12 months
@@ -8121,6 +9341,12 @@ E-mail: enews@rthk.gov.hk
 A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
+
+2026.12.17 Thursday
+
+21°C 88%
+
+<div align="center"><img src="https://i3.wp.com/d28gfsrd1pujc.cloudfront.net/frontend_images/mod_sp_weather/images/weather_62.png?w=1200&ssl=1&quality=75" alt="Image 7: Light Rain"></div><p align="center"><em>Image 7: Light Rain</em></p>
 
 Search
 
@@ -10436,6 +11662,584 @@ E-mail: enews@rthk.gov.hk
 
 
 ---
+### France wants April 1 start for kids social media ban
+
+*2026-12-17*
+
+* Apps
+
+A A A
+
+Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
+
+Search
+
+Can search within past 12 months
+
+2026-12-17 HKT 07:40
+
+Share this story
+
+* The govt has reworked its proposal in a second attempt to introduce such a ban after an earlier version was struck down by the Constitutional Council. Image: AFP
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881820_1_20261217024039.jpg&q=75" alt="Image 15: The govt has reworked its proposal in a second attempt to introduce such a ban after an earlier version was struck down by the Constitutional Council. Image: AFP"></div><p align="center"><em>Image 15: The govt has reworked its proposal in a second attempt to introduce such a ban after an earlier version was struck down by the Constitutional Council. Image: AFP</em></p>
+
+The French government wants a ban on social media for under-15s to take effect as early as April 1, the presidency said on Wednesday.
+
+The government of President Emmanuel Macron, who has championed the ban as a flagship reform of his final term in office, was set to present its draft legislation in a cabinet meeting on Thursday.
+
+"We're aiming for implementation on April 1," the Élysée said, which would see it take effect before Macron steps down.
+
+The bill is due to be debated in the National Assembly, the lower house of parliament, during the week of January 18, before moving to the Senate.
+
+The government has reworked its proposal in a second attempt to introduce such a ban after an earlier version, approved by parliament, was struck down by the Constitutional Council over the summer.
+
+The new bill defines which social media platforms would be covered by the ban according to the features they offer.
+
+These include "automatic video playback, the ability to scroll indefinitely, interactions with accounts not previously approved by the user, recommendations of other accounts not followed by the user," or unsolicited notifications intended "to regain users' attention," the Élysée said.
+
+Platforms would only need to have one of these features to fall under the ban.
+
+The government also plans to introduce a strict ban for children under 13, while allowing teenagers aged 13 to 15 to use social media with parental consent.
+
+The European Commission, which is working towards an EU-wide ban on social media for younger users through legislation known as the "Kids Act," said on Monday it would allow France to pursue its own legislation in parallel.
+
+The French bill will include a sunset clause, meaning it would cease to apply once the Kids Act comes into force, the presidency said. (AFP)
+
+_Edited by Cecil Wong_
+
+* All * Local * Greater China * World News * Finance * Sport
+
+2026-12-17 HKT 22:34
+
+2026-12-17 HKT 21:45
+
+2026-12-17 HKT 21:25
+
+2026-12-17 HKT 20:34
+
+2026-12-17 HKT 19:12
+
+2026-12-17 HKT 18:46
+
+2026-12-17 HKT 18:27
+
+2026-12-17 HKT 17:24
+
+2026-12-17 HKT 17:06
+
+2026-12-17 HKT 16:48
+
+2026-12-17 HKT 16:02
+
+2026-12-17 HKT 15:56
+
+2026-12-17 HKT 14:47
+
+2026-12-17 HKT 14:17
+
+2026-12-17 HKT 14:12
+
+2026-12-17 HKT 12:21
+
+2026-12-17 HKT 12:16
+
+2026-12-17 HKT 10:48
+
+2026-12-17 HKT 10:35
+
+2026-12-17 HKT 10:10
+
+2026-12-17 HKT 08:17
+
+2026-12-17 HKT 08:07
+
+2026-12-17 HKT 07:50
+
+2026-12-17 HKT 07:47
+
+2026-12-17 HKT 07:42
+
+2026-12-17 HKT 07:37
+
+2026-12-17 HKT 07:35
+
+2026-12-17 HKT 07:24
+
+2026-12-17 HKT 07:12
+
+2026-12-17 HKT 07:02
+
+2026-12-17 HKT 06:39
+
+2026-12-17 HKT 06:30
+
+2026-12-16 HKT 22:26
+
+2026-12-16 HKT 21:35
+
+2026-12-16 HKT 21:01
+
+2026-12-16 HKT 20:48
+
+2026-12-16 HKT 19:22
+
+2026-12-16 HKT 17:48
+
+2026-12-16 HKT 17:40
+
+2026-12-16 HKT 17:26
+
+2026-12-16 HKT 16:57
+
+2026-12-16 HKT 16:47
+
+2026-12-16 HKT 16:15
+
+2026-12-16 HKT 16:07
+
+2026-12-16 HKT 15:17
+
+2026-12-16 HKT 13:55
+
+2026-12-16 HKT 12:57
+
+2026-12-16 HKT 11:52
+
+2026-12-16 HKT 11:11
+
+2026-12-16 HKT 10:57
+
+2026-12-16 HKT 10:13
+
+2026-12-16 HKT 07:34
+
+2026-12-16 HKT 07:33
+
+2026-12-16 HKT 07:29
+
+2026-12-16 HKT 07:21
+
+2026-12-16 HKT 07:09
+
+2026-12-16 HKT 07:03
+
+2026-12-16 HKT 06:46
+
+2026-12-16 HKT 06:34
+
+2026-12-15 HKT 21:13
+
+2026-12-15 HKT 18:46
+
+2026-12-15 HKT 18:25
+
+2026-12-15 HKT 16:58
+
+2026-12-15 HKT 16:45
+
+2026-12-15 HKT 16:33
+
+2026-12-15 HKT 16:32
+
+2026-12-15 HKT 16:11
+
+2026-12-15 HKT 15:24
+
+2026-12-15 HKT 13:47
+
+2026-12-15 HKT 13:20
+
+2026-12-15 HKT 12:25
+
+2026-12-15 HKT 12:22
+
+2026-12-15 HKT 11:24
+
+2026-12-15 HKT 09:06
+
+2026-12-14 HKT 21:30
+
+2026-12-14 HKT 20:32
+
+2026-12-14 HKT 17:06
+
+2026-12-14 HKT 16:44
+
+2026-12-14 HKT 16:03
+
+2026-12-14 HKT 15:16
+
+2026-12-14 HKT 14:56
+
+2026-12-14 HKT 13:23
+
+2026-12-14 HKT 12:35
+
+2026-12-14 HKT 12:20
+
+2026-12-14 HKT 11:55
+
+2026-12-13 HKT 20:28
+
+2026-12-13 HKT 16:33
+
+2026-12-13 HKT 15:32
+
+2026-12-13 HKT 14:25
+
+2026-12-13 HKT 12:26
+
+2026-12-13 HKT 12:18
+
+2026-12-12 HKT 20:45
+
+2026-12-12 HKT 19:15
+
+2026-12-12 HKT 17:48
+
+2026-12-12 HKT 16:45
+
+2026-12-15 HKT 22:30
+
+2026-12-15 HKT 15:50
+
+2026-12-15 HKT 13:27
+
+2026-12-15 HKT 12:21
+
+2026-12-15 HKT 06:48
+
+2026-12-14 HKT 11:48
+
+2026-12-14 HKT 11:14
+
+2026-12-14 HKT 09:18
+
+2026-12-14 HKT 06:26
+
+2026-12-13 HKT 16:18
+
+2026-12-12 HKT 23:20
+
+2026-12-12 HKT 15:06
+
+2026-12-11 HKT 15:50
+
+2026-12-11 HKT 14:22
+
+2026-12-10 HKT 22:51
+
+2026-12-10 HKT 21:32
+
+2026-12-10 HKT 18:04
+
+2026-12-10 HKT 17:36
+
+2026-12-10 HKT 16:40
+
+2026-12-10 HKT 14:18
+
+2026-12-10 HKT 07:33
+
+2026-12-09 HKT 19:26
+
+2026-12-09 HKT 12:07
+
+2026-12-08 HKT 13:01
+
+2026-12-08 HKT 12:04
+
+2026-12-08 HKT 09:35
+
+2026-12-08 HKT 07:02
+
+2026-12-07 HKT 17:58
+
+2026-12-07 HKT 15:38
+
+2026-12-07 HKT 14:22
+
+2026-12-06 HKT 21:26
+
+2026-12-05 HKT 22:12
+
+2026-12-05 HKT 18:23
+
+2026-12-05 HKT 11:01
+
+2026-12-04 HKT 16:19
+
+2026-12-04 HKT 15:04
+
+2026-12-04 HKT 08:13
+
+2026-12-03 HKT 12:50
+
+2026-12-03 HKT 07:55
+
+2026-12-02 HKT 22:36
+
+2026-12-02 HKT 17:39
+
+2026-12-01 HKT 23:09
+
+2026-12-01 HKT 18:00
+
+2026-12-01 HKT 15:50
+
+2026-12-01 HKT 15:04
+
+2026-12-01 HKT 07:41
+
+2026-12-15 HKT 21:04
+
+2026-12-15 HKT 13:10
+
+2026-12-15 HKT 12:31
+
+2026-12-15 HKT 08:13
+
+2026-12-15 HKT 08:06
+
+2026-12-15 HKT 08:03
+
+2026-12-15 HKT 07:41
+
+2026-12-15 HKT 07:33
+
+2026-12-15 HKT 07:19
+
+2026-12-15 HKT 07:09
+
+2026-12-14 HKT 22:42
+
+2026-12-14 HKT 20:52
+
+2026-12-14 HKT 16:49
+
+2026-12-14 HKT 13:40
+
+2026-12-14 HKT 13:32
+
+2026-12-14 HKT 07:39
+
+2026-12-14 HKT 07:32
+
+2026-12-14 HKT 07:17
+
+2026-12-14 HKT 07:08
+
+2026-12-14 HKT 06:54
+
+2026-12-14 HKT 06:42
+
+2026-12-13 HKT 20:42
+
+2026-12-13 HKT 11:30
+
+2026-12-13 HKT 11:22
+
+2026-12-13 HKT 09:11
+
+2026-12-13 HKT 07:56
+
+2026-12-12 HKT 21:14
+
+2026-12-12 HKT 19:42
+
+2026-12-12 HKT 15:19
+
+2026-12-15 HKT 17:07
+
+2026-12-15 HKT 11:01
+
+2026-12-15 HKT 06:31
+
+2026-12-14 HKT 17:12
+
+2026-12-14 HKT 11:02
+
+2026-12-12 HKT 06:18
+
+2026-12-11 HKT 17:02
+
+2026-12-11 HKT 11:01
+
+2026-12-11 HKT 07:13
+
+2026-12-11 HKT 06:52
+
+2026-12-11 HKT 06:38
+
+2026-12-10 HKT 18:13
+
+2026-12-10 HKT 17:12
+
+2026-12-10 HKT 16:53
+
+2026-12-10 HKT 15:29
+
+2026-12-10 HKT 11:19
+
+2026-12-10 HKT 10:49
+
+2026-12-10 HKT 07:44
+
+2026-12-10 HKT 07:20
+
+2026-12-10 HKT 06:43
+
+2026-12-10 HKT 06:30
+
+2026-12-09 HKT 16:50
+
+2026-12-09 HKT 10:51
+
+2026-12-09 HKT 06:41
+
+2026-12-09 HKT 06:29
+
+2026-12-08 HKT 16:59
+
+2026-12-08 HKT 10:44
+
+2026-12-08 HKT 06:34
+
+2026-12-07 HKT 20:57
+
+2026-12-07 HKT 17:28
+
+2026-12-07 HKT 10:46
+
+2026-12-06 HKT 10:23
+
+2026-12-05 HKT 07:09
+
+2026-12-04 HKT 22:11
+
+2026-12-04 HKT 17:26
+
+2026-12-04 HKT 10:48
+
+2026-12-04 HKT 08:19
+
+2026-12-04 HKT 07:39
+
+2026-12-03 HKT 17:33
+
+2026-12-03 HKT 11:05
+
+2026-12-03 HKT 06:36
+
+2026-12-02 HKT 17:17
+
+2026-12-15 HKT 07:45
+
+2026-12-15 HKT 07:43
+
+2026-12-14 HKT 10:19
+
+2026-12-14 HKT 07:41
+
+2026-12-14 HKT 07:25
+
+2026-12-13 HKT 07:47
+
+2026-12-12 HKT 15:28
+
+2026-12-12 HKT 12:06
+
+2026-12-12 HKT 06:21
+
+2026-12-11 HKT 08:02
+
+2026-12-11 HKT 07:41
+
+2026-12-11 HKT 07:16
+
+2026-12-11 HKT 07:15
+
+2026-12-10 HKT 07:57
+
+2026-12-10 HKT 07:53
+
+2026-12-09 HKT 08:05
+
+2026-12-09 HKT 07:54
+
+2026-12-08 HKT 13:21
+
+2026-12-08 HKT 07:39
+
+2026-12-07 HKT 10:13
+
+2026-12-07 HKT 08:12
+
+2026-12-07 HKT 08:01
+
+2026-12-07 HKT 07:55
+
+2026-12-07 HKT 07:45
+
+2026-12-06 HKT 06:43
+
+2026-12-05 HKT 23:09
+
+2026-12-05 HKT 16:35
+
+2026-12-04 HKT 08:16
+
+2026-12-04 HKT 08:15
+
+2026-12-04 HKT 08:14
+
+2026-12-03 HKT 07:35
+
+2026-12-03 HKT 07:22
+
+2026-12-02 HKT 11:06
+
+2026-12-02 HKT 07:33
+
+2026-12-01 HKT 12:53
+
+2026-12-01 HKT 08:08
+
+2026-12-01 HKT 08:02
+
+2026-11-30 HKT 09:12
+
+2026-11-30 HKT 08:25
+
+2026-11-30 HKT 08:24
+
+2026-11-30 HKT 08:22
+
+2026-11-29 HKT 23:02
+
+2026-11-29 HKT 21:44
+
+2026-11-29 HKT 09:26
+
+2026-11-29 HKT 08:31
+
+2026-11-29 HKT 07:58
+
+2026-11-28 HKT 15:51
+
+2026-11-28 HKT 08:33
+
+2026-11-27 HKT 07:25
+
+2026-11-27 HKT 07:20
+
+© rthk.hk
+
+E-mail: enews@rthk.gov.hk
+
+
+---
 ### EU, India formally sign 'mother of all' trade deals
 
 *2026-12-17*
@@ -11155,6 +12959,1180 @@ _Edited by Cecil Wong_
 2026-12-16 HKT 16:57
 
 2026-12-16 HKT 16:47
+
+2026-12-16 HKT 16:15
+
+2026-12-16 HKT 16:07
+
+2026-12-16 HKT 15:17
+
+2026-12-16 HKT 13:55
+
+2026-12-16 HKT 12:57
+
+2026-12-16 HKT 11:52
+
+2026-12-16 HKT 11:11
+
+2026-12-16 HKT 10:57
+
+2026-12-16 HKT 10:13
+
+2026-12-16 HKT 07:34
+
+2026-12-16 HKT 07:33
+
+2026-12-16 HKT 07:29
+
+2026-12-16 HKT 07:21
+
+2026-12-16 HKT 07:09
+
+2026-12-16 HKT 07:03
+
+2026-12-16 HKT 06:46
+
+2026-12-16 HKT 06:34
+
+2026-12-15 HKT 21:13
+
+2026-12-15 HKT 18:46
+
+2026-12-15 HKT 18:25
+
+2026-12-15 HKT 16:58
+
+2026-12-15 HKT 16:45
+
+2026-12-15 HKT 16:33
+
+2026-12-15 HKT 16:32
+
+2026-12-15 HKT 16:11
+
+2026-12-15 HKT 15:24
+
+2026-12-15 HKT 13:47
+
+2026-12-15 HKT 13:20
+
+2026-12-15 HKT 12:25
+
+2026-12-15 HKT 12:22
+
+2026-12-15 HKT 11:24
+
+2026-12-15 HKT 09:06
+
+2026-12-14 HKT 21:30
+
+2026-12-14 HKT 20:32
+
+2026-12-14 HKT 17:06
+
+2026-12-14 HKT 16:44
+
+2026-12-14 HKT 16:03
+
+2026-12-14 HKT 15:16
+
+2026-12-14 HKT 14:56
+
+2026-12-14 HKT 13:23
+
+2026-12-14 HKT 12:35
+
+2026-12-14 HKT 12:20
+
+2026-12-14 HKT 11:55
+
+2026-12-13 HKT 20:28
+
+2026-12-13 HKT 16:33
+
+2026-12-13 HKT 15:32
+
+2026-12-13 HKT 14:25
+
+2026-12-13 HKT 12:26
+
+2026-12-13 HKT 12:18
+
+2026-12-12 HKT 20:45
+
+2026-12-12 HKT 19:15
+
+2026-12-12 HKT 17:48
+
+2026-12-12 HKT 16:45
+
+2026-12-15 HKT 22:30
+
+2026-12-15 HKT 15:50
+
+2026-12-15 HKT 13:27
+
+2026-12-15 HKT 12:21
+
+2026-12-15 HKT 06:48
+
+2026-12-14 HKT 11:48
+
+2026-12-14 HKT 11:14
+
+2026-12-14 HKT 09:18
+
+2026-12-14 HKT 06:26
+
+2026-12-13 HKT 16:18
+
+2026-12-12 HKT 23:20
+
+2026-12-12 HKT 15:06
+
+2026-12-11 HKT 15:50
+
+2026-12-11 HKT 14:22
+
+2026-12-10 HKT 22:51
+
+2026-12-10 HKT 21:32
+
+2026-12-10 HKT 18:04
+
+2026-12-10 HKT 17:36
+
+2026-12-10 HKT 16:40
+
+2026-12-10 HKT 14:18
+
+2026-12-10 HKT 07:33
+
+2026-12-09 HKT 19:26
+
+2026-12-09 HKT 12:07
+
+2026-12-08 HKT 13:01
+
+2026-12-08 HKT 12:04
+
+2026-12-08 HKT 09:35
+
+2026-12-08 HKT 07:02
+
+2026-12-07 HKT 17:58
+
+2026-12-07 HKT 15:38
+
+2026-12-07 HKT 14:22
+
+2026-12-06 HKT 21:26
+
+2026-12-05 HKT 22:12
+
+2026-12-05 HKT 18:23
+
+2026-12-05 HKT 11:01
+
+2026-12-04 HKT 16:19
+
+2026-12-04 HKT 15:04
+
+2026-12-04 HKT 08:13
+
+2026-12-03 HKT 12:50
+
+2026-12-03 HKT 07:55
+
+2026-12-02 HKT 22:36
+
+2026-12-02 HKT 17:39
+
+2026-12-01 HKT 23:09
+
+2026-12-01 HKT 18:00
+
+2026-12-01 HKT 15:50
+
+2026-12-01 HKT 15:04
+
+2026-12-01 HKT 07:41
+
+2026-12-15 HKT 21:04
+
+2026-12-15 HKT 13:10
+
+2026-12-15 HKT 12:31
+
+2026-12-15 HKT 08:13
+
+2026-12-15 HKT 08:06
+
+2026-12-15 HKT 08:03
+
+2026-12-15 HKT 07:41
+
+2026-12-15 HKT 07:33
+
+2026-12-15 HKT 07:19
+
+2026-12-15 HKT 07:09
+
+2026-12-14 HKT 22:42
+
+2026-12-14 HKT 20:52
+
+2026-12-14 HKT 16:49
+
+2026-12-14 HKT 13:40
+
+2026-12-14 HKT 13:32
+
+2026-12-14 HKT 07:39
+
+2026-12-14 HKT 07:32
+
+2026-12-14 HKT 07:17
+
+2026-12-14 HKT 07:08
+
+2026-12-14 HKT 06:54
+
+2026-12-14 HKT 06:42
+
+2026-12-13 HKT 20:42
+
+2026-12-13 HKT 11:30
+
+2026-12-13 HKT 11:22
+
+2026-12-13 HKT 09:11
+
+2026-12-13 HKT 07:56
+
+2026-12-12 HKT 21:14
+
+2026-12-12 HKT 19:42
+
+2026-12-12 HKT 15:19
+
+2026-12-15 HKT 17:07
+
+2026-12-15 HKT 11:01
+
+2026-12-15 HKT 06:31
+
+2026-12-14 HKT 17:12
+
+2026-12-14 HKT 11:02
+
+2026-12-12 HKT 06:18
+
+2026-12-11 HKT 17:02
+
+2026-12-11 HKT 11:01
+
+2026-12-11 HKT 07:13
+
+2026-12-11 HKT 06:52
+
+2026-12-11 HKT 06:38
+
+2026-12-10 HKT 18:13
+
+2026-12-10 HKT 17:12
+
+2026-12-10 HKT 16:53
+
+2026-12-10 HKT 15:29
+
+2026-12-10 HKT 11:19
+
+2026-12-10 HKT 10:49
+
+2026-12-10 HKT 07:44
+
+2026-12-10 HKT 07:20
+
+2026-12-10 HKT 06:43
+
+2026-12-10 HKT 06:30
+
+2026-12-09 HKT 16:50
+
+2026-12-09 HKT 10:51
+
+2026-12-09 HKT 06:41
+
+2026-12-09 HKT 06:29
+
+2026-12-08 HKT 16:59
+
+2026-12-08 HKT 10:44
+
+2026-12-08 HKT 06:34
+
+2026-12-07 HKT 20:57
+
+2026-12-07 HKT 17:28
+
+2026-12-07 HKT 10:46
+
+2026-12-06 HKT 10:23
+
+2026-12-05 HKT 07:09
+
+2026-12-04 HKT 22:11
+
+2026-12-04 HKT 17:26
+
+2026-12-04 HKT 10:48
+
+2026-12-04 HKT 08:19
+
+2026-12-04 HKT 07:39
+
+2026-12-03 HKT 17:33
+
+2026-12-03 HKT 11:05
+
+2026-12-03 HKT 06:36
+
+2026-12-02 HKT 17:17
+
+2026-12-15 HKT 07:45
+
+2026-12-15 HKT 07:43
+
+2026-12-14 HKT 10:19
+
+2026-12-14 HKT 07:41
+
+2026-12-14 HKT 07:25
+
+2026-12-13 HKT 07:47
+
+2026-12-12 HKT 15:28
+
+2026-12-12 HKT 12:06
+
+2026-12-12 HKT 06:21
+
+2026-12-11 HKT 08:02
+
+2026-12-11 HKT 07:41
+
+2026-12-11 HKT 07:16
+
+2026-12-11 HKT 07:15
+
+2026-12-10 HKT 07:57
+
+2026-12-10 HKT 07:53
+
+2026-12-09 HKT 08:05
+
+2026-12-09 HKT 07:54
+
+2026-12-08 HKT 13:21
+
+2026-12-08 HKT 07:39
+
+2026-12-07 HKT 10:13
+
+2026-12-07 HKT 08:12
+
+2026-12-07 HKT 08:01
+
+2026-12-07 HKT 07:55
+
+2026-12-07 HKT 07:45
+
+2026-12-06 HKT 06:43
+
+2026-12-05 HKT 23:09
+
+2026-12-05 HKT 16:35
+
+2026-12-04 HKT 08:16
+
+2026-12-04 HKT 08:15
+
+2026-12-04 HKT 08:14
+
+2026-12-03 HKT 07:35
+
+2026-12-03 HKT 07:22
+
+2026-12-02 HKT 11:06
+
+2026-12-02 HKT 07:33
+
+2026-12-01 HKT 12:53
+
+2026-12-01 HKT 08:08
+
+2026-12-01 HKT 08:02
+
+2026-11-30 HKT 09:12
+
+2026-11-30 HKT 08:25
+
+2026-11-30 HKT 08:24
+
+2026-11-30 HKT 08:22
+
+2026-11-29 HKT 23:02
+
+2026-11-29 HKT 21:44
+
+2026-11-29 HKT 09:26
+
+2026-11-29 HKT 08:31
+
+2026-11-29 HKT 07:58
+
+2026-11-28 HKT 15:51
+
+2026-11-28 HKT 08:33
+
+2026-11-27 HKT 07:25
+
+2026-11-27 HKT 07:20
+
+© rthk.hk
+
+E-mail: enews@rthk.gov.hk
+
+
+---
+### HK$3.3b Kai Tak transit system tender awarded
+
+*2026-12-16*
+
+* Apps
+
+A A A
+
+Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
+
+Search
+
+Can search within past 12 months
+
+2026-12-16 HKT 19:22
+
+Share this story
+
+* Roger Lee says a ride from the cruise terminal to Kai Tak MTR Station will cost about HK$6. Photo: RTHK
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881780_1_20261216191941.jpg&q=75" alt="Image 15: Roger Lee says a ride from the cruise terminal to Kai Tak MTR Station will cost about HK$6. Photo: RTHK"></div><p align="center"><em>Image 15: Roger Lee says a ride from the cruise terminal to Kai Tak MTR Station will cost about HK$6. Photo: RTHK</em></p>
+
+A joint venture between Sun Hung Kai Properties and Transport International Holdings, the parent company of Kowloon Motor Bus, has been awarded a HK$3.3 billion tender for the Kai Tak Smart and Green Mass Transit System.
+
+Spanning about 3.5 kilometres, the transit system will feature six elevated stations linking Kai Tak Cruise Terminal and Kai Tak MTR Station.
+
+It's expected to begin operations in 2031.
+
+The joint venture, Smart & Green Transit Holdings Limited, will be responsible for the financing, design, construction, operation and maintenance of the system.
+
+A ride from the cruise terminal to Kai Tak MTR Station will cost about HK$6, it said.
+
+The government signed a provisional agreement with the joint venture on Wednesday.
+
+Authorities will grant property development rights for three sites – one residential and two commercial plots – along the route to provide financial support for the project.
+
+Transport International Holdings managing director Roger Lee, who also serves as chief executive of the joint venture, said trains could run every two to five minutes during peak hours.
+
+"At the beginning, we will run with three-compartment trains. Each compartment can carry about 60 to 70 people, so each train can carry about 180 to 200 people. Service frequency can reach two to five minutes during peak hours and five to 10 minutes during non-peak hours," he said.
+
+The transit system will run from 6am to 1am daily.
+
+Lee also stressed the need to boost non-ticket revenue and attract more passengers early on.
+
+Secretary for Transport and Logistics Mable Chan said the government has three expectations for the winning consortium: to meticulously refine the project design to ensure maximum convenience for passengers; to maintain safe, high-quality and efficient construction progress; and to create synergy with other public transport services in the district.
+
+The minister added that the government will play a supervisory role and closely monitor both construction and operations.
+
+_Edited by Edmond Fong_
+
+* All * Local * Greater China * World News * Finance * Sport
+
+2026-12-17 HKT 22:34
+
+2026-12-17 HKT 21:45
+
+2026-12-17 HKT 21:25
+
+2026-12-17 HKT 20:34
+
+2026-12-17 HKT 19:12
+
+2026-12-17 HKT 18:46
+
+2026-12-17 HKT 18:27
+
+2026-12-17 HKT 17:24
+
+2026-12-17 HKT 17:06
+
+2026-12-17 HKT 16:48
+
+2026-12-17 HKT 16:02
+
+2026-12-17 HKT 15:56
+
+2026-12-17 HKT 14:47
+
+2026-12-17 HKT 14:17
+
+2026-12-17 HKT 14:12
+
+2026-12-17 HKT 12:21
+
+2026-12-17 HKT 12:16
+
+2026-12-17 HKT 10:48
+
+2026-12-17 HKT 10:35
+
+2026-12-17 HKT 10:10
+
+2026-12-17 HKT 08:17
+
+2026-12-17 HKT 08:07
+
+2026-12-17 HKT 07:50
+
+2026-12-17 HKT 07:47
+
+2026-12-17 HKT 07:42
+
+2026-12-17 HKT 07:40
+
+2026-12-17 HKT 07:37
+
+2026-12-17 HKT 07:35
+
+2026-12-17 HKT 07:24
+
+2026-12-17 HKT 07:12
+
+2026-12-17 HKT 07:02
+
+2026-12-17 HKT 06:39
+
+2026-12-17 HKT 06:30
+
+2026-12-16 HKT 22:26
+
+2026-12-16 HKT 21:35
+
+2026-12-16 HKT 21:01
+
+2026-12-16 HKT 20:48
+
+2026-12-16 HKT 17:48
+
+2026-12-16 HKT 17:40
+
+2026-12-16 HKT 17:26
+
+2026-12-16 HKT 16:57
+
+2026-12-16 HKT 16:47
+
+2026-12-16 HKT 16:15
+
+2026-12-16 HKT 16:07
+
+2026-12-16 HKT 15:17
+
+2026-12-16 HKT 13:55
+
+2026-12-16 HKT 12:57
+
+2026-12-16 HKT 11:52
+
+2026-12-16 HKT 11:11
+
+2026-12-16 HKT 10:57
+
+2026-12-16 HKT 10:13
+
+2026-12-16 HKT 07:34
+
+2026-12-16 HKT 07:33
+
+2026-12-16 HKT 07:29
+
+2026-12-16 HKT 07:21
+
+2026-12-16 HKT 07:09
+
+2026-12-16 HKT 07:03
+
+2026-12-16 HKT 06:46
+
+2026-12-16 HKT 06:34
+
+2026-12-15 HKT 21:13
+
+2026-12-15 HKT 18:46
+
+2026-12-15 HKT 18:25
+
+2026-12-15 HKT 16:58
+
+2026-12-15 HKT 16:45
+
+2026-12-15 HKT 16:33
+
+2026-12-15 HKT 16:32
+
+2026-12-15 HKT 16:11
+
+2026-12-15 HKT 15:24
+
+2026-12-15 HKT 13:47
+
+2026-12-15 HKT 13:20
+
+2026-12-15 HKT 12:25
+
+2026-12-15 HKT 12:22
+
+2026-12-15 HKT 11:24
+
+2026-12-15 HKT 09:06
+
+2026-12-14 HKT 21:30
+
+2026-12-14 HKT 20:32
+
+2026-12-14 HKT 17:06
+
+2026-12-14 HKT 16:44
+
+2026-12-14 HKT 16:03
+
+2026-12-14 HKT 15:16
+
+2026-12-14 HKT 14:56
+
+2026-12-14 HKT 13:23
+
+2026-12-14 HKT 12:35
+
+2026-12-14 HKT 12:20
+
+2026-12-14 HKT 11:55
+
+2026-12-13 HKT 20:28
+
+2026-12-13 HKT 16:33
+
+2026-12-13 HKT 15:32
+
+2026-12-13 HKT 14:25
+
+2026-12-13 HKT 12:26
+
+2026-12-13 HKT 12:18
+
+2026-12-12 HKT 20:45
+
+2026-12-12 HKT 19:15
+
+2026-12-12 HKT 17:48
+
+2026-12-12 HKT 16:45
+
+2026-12-15 HKT 22:30
+
+2026-12-15 HKT 15:50
+
+2026-12-15 HKT 13:27
+
+2026-12-15 HKT 12:21
+
+2026-12-15 HKT 06:48
+
+2026-12-14 HKT 11:48
+
+2026-12-14 HKT 11:14
+
+2026-12-14 HKT 09:18
+
+2026-12-14 HKT 06:26
+
+2026-12-13 HKT 16:18
+
+2026-12-12 HKT 23:20
+
+2026-12-12 HKT 15:06
+
+2026-12-11 HKT 15:50
+
+2026-12-11 HKT 14:22
+
+2026-12-10 HKT 22:51
+
+2026-12-10 HKT 21:32
+
+2026-12-10 HKT 18:04
+
+2026-12-10 HKT 17:36
+
+2026-12-10 HKT 16:40
+
+2026-12-10 HKT 14:18
+
+2026-12-10 HKT 07:33
+
+2026-12-09 HKT 19:26
+
+2026-12-09 HKT 12:07
+
+2026-12-08 HKT 13:01
+
+2026-12-08 HKT 12:04
+
+2026-12-08 HKT 09:35
+
+2026-12-08 HKT 07:02
+
+2026-12-07 HKT 17:58
+
+2026-12-07 HKT 15:38
+
+2026-12-07 HKT 14:22
+
+2026-12-06 HKT 21:26
+
+2026-12-05 HKT 22:12
+
+2026-12-05 HKT 18:23
+
+2026-12-05 HKT 11:01
+
+2026-12-04 HKT 16:19
+
+2026-12-04 HKT 15:04
+
+2026-12-04 HKT 08:13
+
+2026-12-03 HKT 12:50
+
+2026-12-03 HKT 07:55
+
+2026-12-02 HKT 22:36
+
+2026-12-02 HKT 17:39
+
+2026-12-01 HKT 23:09
+
+2026-12-01 HKT 18:00
+
+2026-12-01 HKT 15:50
+
+2026-12-01 HKT 15:04
+
+2026-12-01 HKT 07:41
+
+2026-12-15 HKT 21:04
+
+2026-12-15 HKT 13:10
+
+2026-12-15 HKT 12:31
+
+2026-12-15 HKT 08:13
+
+2026-12-15 HKT 08:06
+
+2026-12-15 HKT 08:03
+
+2026-12-15 HKT 07:41
+
+2026-12-15 HKT 07:33
+
+2026-12-15 HKT 07:19
+
+2026-12-15 HKT 07:09
+
+2026-12-14 HKT 22:42
+
+2026-12-14 HKT 20:52
+
+2026-12-14 HKT 16:49
+
+2026-12-14 HKT 13:40
+
+2026-12-14 HKT 13:32
+
+2026-12-14 HKT 07:39
+
+2026-12-14 HKT 07:32
+
+2026-12-14 HKT 07:17
+
+2026-12-14 HKT 07:08
+
+2026-12-14 HKT 06:54
+
+2026-12-14 HKT 06:42
+
+2026-12-13 HKT 20:42
+
+2026-12-13 HKT 11:30
+
+2026-12-13 HKT 11:22
+
+2026-12-13 HKT 09:11
+
+2026-12-13 HKT 07:56
+
+2026-12-12 HKT 21:14
+
+2026-12-12 HKT 19:42
+
+2026-12-12 HKT 15:19
+
+2026-12-15 HKT 17:07
+
+2026-12-15 HKT 11:01
+
+2026-12-15 HKT 06:31
+
+2026-12-14 HKT 17:12
+
+2026-12-14 HKT 11:02
+
+2026-12-12 HKT 06:18
+
+2026-12-11 HKT 17:02
+
+2026-12-11 HKT 11:01
+
+2026-12-11 HKT 07:13
+
+2026-12-11 HKT 06:52
+
+2026-12-11 HKT 06:38
+
+2026-12-10 HKT 18:13
+
+2026-12-10 HKT 17:12
+
+2026-12-10 HKT 16:53
+
+2026-12-10 HKT 15:29
+
+2026-12-10 HKT 11:19
+
+2026-12-10 HKT 10:49
+
+2026-12-10 HKT 07:44
+
+2026-12-10 HKT 07:20
+
+2026-12-10 HKT 06:43
+
+2026-12-10 HKT 06:30
+
+2026-12-09 HKT 16:50
+
+2026-12-09 HKT 10:51
+
+2026-12-09 HKT 06:41
+
+2026-12-09 HKT 06:29
+
+2026-12-08 HKT 16:59
+
+2026-12-08 HKT 10:44
+
+2026-12-08 HKT 06:34
+
+2026-12-07 HKT 20:57
+
+2026-12-07 HKT 17:28
+
+2026-12-07 HKT 10:46
+
+2026-12-06 HKT 10:23
+
+2026-12-05 HKT 07:09
+
+2026-12-04 HKT 22:11
+
+2026-12-04 HKT 17:26
+
+2026-12-04 HKT 10:48
+
+2026-12-04 HKT 08:19
+
+2026-12-04 HKT 07:39
+
+2026-12-03 HKT 17:33
+
+2026-12-03 HKT 11:05
+
+2026-12-03 HKT 06:36
+
+2026-12-02 HKT 17:17
+
+2026-12-15 HKT 07:45
+
+2026-12-15 HKT 07:43
+
+2026-12-14 HKT 10:19
+
+2026-12-14 HKT 07:41
+
+2026-12-14 HKT 07:25
+
+2026-12-13 HKT 07:47
+
+2026-12-12 HKT 15:28
+
+2026-12-12 HKT 12:06
+
+2026-12-12 HKT 06:21
+
+2026-12-11 HKT 08:02
+
+2026-12-11 HKT 07:41
+
+2026-12-11 HKT 07:16
+
+2026-12-11 HKT 07:15
+
+2026-12-10 HKT 07:57
+
+2026-12-10 HKT 07:53
+
+2026-12-09 HKT 08:05
+
+2026-12-09 HKT 07:54
+
+2026-12-08 HKT 13:21
+
+2026-12-08 HKT 07:39
+
+2026-12-07 HKT 10:13
+
+2026-12-07 HKT 08:12
+
+2026-12-07 HKT 08:01
+
+2026-12-07 HKT 07:55
+
+2026-12-07 HKT 07:45
+
+2026-12-06 HKT 06:43
+
+2026-12-05 HKT 23:09
+
+2026-12-05 HKT 16:35
+
+2026-12-04 HKT 08:16
+
+2026-12-04 HKT 08:15
+
+2026-12-04 HKT 08:14
+
+2026-12-03 HKT 07:35
+
+2026-12-03 HKT 07:22
+
+2026-12-02 HKT 11:06
+
+2026-12-02 HKT 07:33
+
+2026-12-01 HKT 12:53
+
+2026-12-01 HKT 08:08
+
+2026-12-01 HKT 08:02
+
+2026-11-30 HKT 09:12
+
+2026-11-30 HKT 08:25
+
+2026-11-30 HKT 08:24
+
+2026-11-30 HKT 08:22
+
+2026-11-29 HKT 23:02
+
+2026-11-29 HKT 21:44
+
+2026-11-29 HKT 09:26
+
+2026-11-29 HKT 08:31
+
+2026-11-29 HKT 07:58
+
+2026-11-28 HKT 15:51
+
+2026-11-28 HKT 08:33
+
+2026-11-27 HKT 07:25
+
+2026-11-27 HKT 07:20
+
+© rthk.hk
+
+E-mail: enews@rthk.gov.hk
+
+
+---
+### Govt proposes sweeping privacy law overhaul
+
+*2026-12-16*
+
+* Apps
+
+A A A
+
+Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
+
+Search
+
+Can search within past 12 months
+
+2026-12-16 HKT 16:47
+
+Share this story
+
+* Video 2 Error loading media: File could not be played 00:00 00:00 00:00 00:00
+
+The government has proposed a major overhaul of the Personal Data (Privacy) Ordinance, including mandatory reporting in the case of a breach within 48 hours, direct regulation of data processors and administrative fines of up to HK$8 million.
+
+The Constitutional and Mainland Affairs Bureau and the Office of the Privacy Commissioner for Personal Data set out six proposed directions in a paper submitted to the Legislative Council's Panel on Constitutional Affairs.
+
+The moves come amid a sharp rise in data breaches in Hong Kong. The privacy commissioner received 203 breach notifications in 2024, rising to 246 in 2025 and 345 in the first 11 months of 2026.
+
+It also said some breaches were followed by customers receiving suspected scam calls, showing leaked personal data could be used for "precision fraud".
+
+A single breach in October triggered 55 criminal reports involving claimed losses of HK$11 million, the paper said, adding that existing penalties are disproportionate to the risks and damages and lack deterrence.
+
+Reporting is currently voluntary, and some data users notified the privacy commissioner and affected parties only days – or in the worst cases, more than four months – after a breach, the paper said.
+
+The government proposed a mandatory mechanism requiring data users to notify the commissioner and affected subjects within a specified time of becoming aware of a breach, which it suggests should be 48 hours.
+
+Data processors would also have to notify data users without undue delay, to meet the 48-hour deadline.
+
+The government also proposed requiring data users to draw up clear personal data retention policies specifying a maximum retention period or criteria for determining the length of the period, and to inform data subjects of the policy at or before collection.
+
+Officials also proposed regulating data processors directly.
+
+Currently, they are only regulated indirectly through contractual requirements imposed by data users.
+
+Under the government proposal, the privacy commissioner will have the powers to issue practical guidance, conduct inspections and investigations, obtain information, issue enforcement notices and impose fines.
+
+Many large breaches in recent years have involved third-party IT or cloud service providers or outsourcing arrangements, the paper noted, and the mainland, the EU and Singapore already regulate processors directly.
+
+The proposed overhaul also includes the introduction of maximum administrative fines of HK$8 million for breaching the mandatory reporting requirement or the data protection principles.
+
+The government will also review penalties for other offences, including providing false or misleading information in data access or correction requests and obstructing the commissioner, and will consider adjusting the penalty for failing to comply with an enforcement notice.
+
+As AI becomes more widespread, the government proposed requiring data users to clearly inform data subjects before collecting their data that it will be used in automated decision-making.
+
+The government also proposed clarifying the definition of "personal data" to cover data relating to an "identifiable" person, as well as an "identified" person.
+
+The current definition, drafted before the internet became widespread, does not account for online data such as cookies, geolocation data, IP addresses or mobile device identifiers, which can be used to identify users.
+
+The proposed raft of measures will be discussed in Legco later and the government said it will proceed with drafting work promptly, with a view to implementing the amendments as soon as possible.
+
+_Edited by Edmond Fong_
+
+* All * Local * Greater China * World News * Finance * Sport
+
+2026-12-17 HKT 22:34
+
+2026-12-17 HKT 21:45
+
+2026-12-17 HKT 21:25
+
+2026-12-17 HKT 20:34
+
+2026-12-17 HKT 19:12
+
+2026-12-17 HKT 18:46
+
+2026-12-17 HKT 18:27
+
+2026-12-17 HKT 17:24
+
+2026-12-17 HKT 17:06
+
+2026-12-17 HKT 16:48
+
+2026-12-17 HKT 16:02
+
+2026-12-17 HKT 15:56
+
+2026-12-17 HKT 14:47
+
+2026-12-17 HKT 14:17
+
+2026-12-17 HKT 14:12
+
+2026-12-17 HKT 12:21
+
+2026-12-17 HKT 12:16
+
+2026-12-17 HKT 10:48
+
+2026-12-17 HKT 10:35
+
+2026-12-17 HKT 10:10
+
+2026-12-17 HKT 08:17
+
+2026-12-17 HKT 08:07
+
+2026-12-17 HKT 07:50
+
+2026-12-17 HKT 07:47
+
+2026-12-17 HKT 07:42
+
+2026-12-17 HKT 07:40
+
+2026-12-17 HKT 07:37
+
+2026-12-17 HKT 07:35
+
+2026-12-17 HKT 07:24
+
+2026-12-17 HKT 07:12
+
+2026-12-17 HKT 07:02
+
+2026-12-17 HKT 06:39
+
+2026-12-17 HKT 06:30
+
+2026-12-16 HKT 22:26
+
+2026-12-16 HKT 21:35
+
+2026-12-16 HKT 21:01
+
+2026-12-16 HKT 20:48
+
+2026-12-16 HKT 19:22
+
+2026-12-16 HKT 17:48
+
+2026-12-16 HKT 17:40
+
+2026-12-16 HKT 17:26
+
+2026-12-16 HKT 16:57
 
 2026-12-16 HKT 16:15
 
@@ -14080,6 +17058,12 @@ A A A
 
 Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
 
+2026.12.17 Thursday
+
+21°C 88%
+
+<div align="center"><img src="https://i3.wp.com/d28gfsrd1pujc.cloudfront.net/frontend_images/mod_sp_weather/images/weather_62.png?w=1200&ssl=1&quality=75" alt="Image 7: Light Rain"></div><p align="center"><em>Image 7: Light Rain</em></p>
+
 Search
 
 Can search within past 12 months
@@ -15013,6 +17997,590 @@ _Edited by Cecil Wong_
 2026-12-15 HKT 07:09
 
 2026-12-14 HKT 22:42
+
+2026-12-14 HKT 20:52
+
+2026-12-14 HKT 16:49
+
+2026-12-14 HKT 13:40
+
+2026-12-14 HKT 13:32
+
+2026-12-14 HKT 07:39
+
+2026-12-14 HKT 07:32
+
+2026-12-14 HKT 07:17
+
+2026-12-14 HKT 07:08
+
+2026-12-14 HKT 06:54
+
+2026-12-14 HKT 06:42
+
+2026-12-13 HKT 20:42
+
+2026-12-13 HKT 11:30
+
+2026-12-13 HKT 11:22
+
+2026-12-13 HKT 09:11
+
+2026-12-13 HKT 07:56
+
+2026-12-12 HKT 21:14
+
+2026-12-12 HKT 19:42
+
+2026-12-12 HKT 15:19
+
+2026-12-15 HKT 17:07
+
+2026-12-15 HKT 11:01
+
+2026-12-15 HKT 06:31
+
+2026-12-14 HKT 17:12
+
+2026-12-14 HKT 11:02
+
+2026-12-12 HKT 06:18
+
+2026-12-11 HKT 17:02
+
+2026-12-11 HKT 11:01
+
+2026-12-11 HKT 07:13
+
+2026-12-11 HKT 06:52
+
+2026-12-11 HKT 06:38
+
+2026-12-10 HKT 18:13
+
+2026-12-10 HKT 17:12
+
+2026-12-10 HKT 16:53
+
+2026-12-10 HKT 15:29
+
+2026-12-10 HKT 11:19
+
+2026-12-10 HKT 10:49
+
+2026-12-10 HKT 07:44
+
+2026-12-10 HKT 07:20
+
+2026-12-10 HKT 06:43
+
+2026-12-10 HKT 06:30
+
+2026-12-09 HKT 16:50
+
+2026-12-09 HKT 10:51
+
+2026-12-09 HKT 06:41
+
+2026-12-09 HKT 06:29
+
+2026-12-08 HKT 16:59
+
+2026-12-08 HKT 10:44
+
+2026-12-08 HKT 06:34
+
+2026-12-07 HKT 20:57
+
+2026-12-07 HKT 17:28
+
+2026-12-07 HKT 10:46
+
+2026-12-06 HKT 10:23
+
+2026-12-05 HKT 07:09
+
+2026-12-04 HKT 22:11
+
+2026-12-04 HKT 17:26
+
+2026-12-04 HKT 10:48
+
+2026-12-04 HKT 08:19
+
+2026-12-04 HKT 07:39
+
+2026-12-03 HKT 17:33
+
+2026-12-03 HKT 11:05
+
+2026-12-03 HKT 06:36
+
+2026-12-02 HKT 17:17
+
+2026-12-15 HKT 07:45
+
+2026-12-15 HKT 07:43
+
+2026-12-14 HKT 10:19
+
+2026-12-14 HKT 07:41
+
+2026-12-14 HKT 07:25
+
+2026-12-13 HKT 07:47
+
+2026-12-12 HKT 15:28
+
+2026-12-12 HKT 12:06
+
+2026-12-12 HKT 06:21
+
+2026-12-11 HKT 08:02
+
+2026-12-11 HKT 07:41
+
+2026-12-11 HKT 07:16
+
+2026-12-11 HKT 07:15
+
+2026-12-10 HKT 07:57
+
+2026-12-10 HKT 07:53
+
+2026-12-09 HKT 08:05
+
+2026-12-09 HKT 07:54
+
+2026-12-08 HKT 13:21
+
+2026-12-08 HKT 07:39
+
+2026-12-07 HKT 10:13
+
+2026-12-07 HKT 08:12
+
+2026-12-07 HKT 08:01
+
+2026-12-07 HKT 07:55
+
+2026-12-07 HKT 07:45
+
+2026-12-06 HKT 06:43
+
+2026-12-05 HKT 23:09
+
+2026-12-05 HKT 16:35
+
+2026-12-04 HKT 08:16
+
+2026-12-04 HKT 08:15
+
+2026-12-04 HKT 08:14
+
+2026-12-03 HKT 07:35
+
+2026-12-03 HKT 07:22
+
+2026-12-02 HKT 11:06
+
+2026-12-02 HKT 07:33
+
+2026-12-01 HKT 12:53
+
+2026-12-01 HKT 08:08
+
+2026-12-01 HKT 08:02
+
+2026-11-30 HKT 09:12
+
+2026-11-30 HKT 08:25
+
+2026-11-30 HKT 08:24
+
+2026-11-30 HKT 08:22
+
+2026-11-29 HKT 23:02
+
+2026-11-29 HKT 21:44
+
+2026-11-29 HKT 09:26
+
+2026-11-29 HKT 08:31
+
+2026-11-29 HKT 07:58
+
+2026-11-28 HKT 15:51
+
+2026-11-28 HKT 08:33
+
+2026-11-27 HKT 07:25
+
+2026-11-27 HKT 07:20
+
+© rthk.hk
+
+E-mail: enews@rthk.gov.hk
+
+
+---
+### Rescuers race to reach 57 trapped in India mine
+
+*2026-12-14*
+
+* Apps
+
+A A A
+
+Menu * News Homepage * Latest News * Video Gallery * News Programmes * Photo Gallery * News Bulletins * News Archive * Send To RTHK News * Error * News Archive * Live Video News
+
+Search
+
+Can search within past 12 months
+
+2026-12-14 HKT 22:42
+
+Share this story
+
+* Relatives of trapped coal miners react as they wait for updates. Photo: Reuters
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881505_1_20261214224235.jpg&q=75" alt="Image 15: Relatives of trapped coal miners react as they wait for updates. Photo: Reuters"></div><p align="center"><em>Image 15: Relatives of trapped coal miners react as they wait for updates. Photo: Reuters</em></p>
+
+Rescuers in India navigated a maze of tunnels filled with toxic methane gas on Monday as they tried to reach 57 workers feared trapped after a deadly coal mine explosion.
+
+Two workers were killed, officials said, after the blast at the Chinakuri coal mine in West Bengal state on Sunday.
+
+Hundreds of people gathered at the mine on Monday, demanding news of their loved ones as disaster response teams tried to reach the workers.
+
+"We are waiting for information about those trapped inside, but authorities are avoiding us," said Simran Das, 27, whose husband was among the missing.
+
+"They are offering us food, drink and shelter. But I want to know if my husband is alive or not," she said while clutching her two-year-old son.
+
+Nearby, Sunita Devi, 60, fainted repeatedly as she waited for news of her son, Montu Tanti.
+
+The mine near the industrial city of Asansol, about 230 kilometres from the state capital Kolkata, is owned by the state-run Eastern Coalfields Limited but operated by a private company.
+
+Chief Minister Suvendu Adhikari said two employees of the private company that ran the mine had been arrested.
+
+Angry protesters ransacked the mine office, smashing furniture and throwing stones, prompting police to use batons to disperse the crowd.
+
+Police appealed over loudspeakers for calm, urging demonstrators to allow rescue teams to continue their search.
+
+"Out of the five rescued, two have died," state minister Ajay Poddar had said, although Adhikari confirmed only one.
+
+Agnimitra Paul, another state minister, said "57 people are still inside".
+
+Girish Kumar, a member of the Coal India Limited safety board, said their "chances of survival are believed to be extremely slim".
+
+"The explosion generated an intense pressure wave within the confined underground space. The force was reportedly so powerful that it damaged the drifter [drill] above, including the reinforced cement concrete structure," he said. (AFP)
+
+_Edited by Aaron Tam_
+
+* All * Local * Greater China * World News * Finance * Sport
+
+2026-12-17 HKT 22:34
+
+2026-12-17 HKT 21:45
+
+2026-12-17 HKT 21:25
+
+2026-12-17 HKT 20:34
+
+2026-12-17 HKT 19:12
+
+2026-12-17 HKT 18:46
+
+2026-12-17 HKT 18:27
+
+2026-12-17 HKT 17:24
+
+2026-12-17 HKT 17:06
+
+2026-12-17 HKT 16:48
+
+2026-12-17 HKT 16:02
+
+2026-12-17 HKT 15:56
+
+2026-12-17 HKT 14:47
+
+2026-12-17 HKT 14:17
+
+2026-12-17 HKT 14:12
+
+2026-12-17 HKT 12:21
+
+2026-12-17 HKT 12:16
+
+2026-12-17 HKT 10:48
+
+2026-12-17 HKT 10:35
+
+2026-12-17 HKT 10:10
+
+2026-12-17 HKT 08:17
+
+2026-12-17 HKT 08:07
+
+2026-12-17 HKT 07:50
+
+2026-12-17 HKT 07:47
+
+2026-12-17 HKT 07:42
+
+2026-12-17 HKT 07:40
+
+2026-12-17 HKT 07:37
+
+2026-12-17 HKT 07:35
+
+2026-12-17 HKT 07:24
+
+2026-12-17 HKT 07:12
+
+2026-12-17 HKT 07:02
+
+2026-12-17 HKT 06:39
+
+2026-12-17 HKT 06:30
+
+2026-12-16 HKT 22:26
+
+2026-12-16 HKT 21:35
+
+2026-12-16 HKT 21:01
+
+2026-12-16 HKT 20:48
+
+2026-12-16 HKT 19:22
+
+2026-12-16 HKT 17:48
+
+2026-12-16 HKT 17:40
+
+2026-12-16 HKT 17:26
+
+2026-12-16 HKT 16:57
+
+2026-12-16 HKT 16:47
+
+2026-12-16 HKT 16:15
+
+2026-12-16 HKT 16:07
+
+2026-12-16 HKT 15:17
+
+2026-12-16 HKT 13:55
+
+2026-12-16 HKT 12:57
+
+2026-12-16 HKT 11:52
+
+2026-12-16 HKT 11:11
+
+2026-12-16 HKT 10:57
+
+2026-12-16 HKT 10:13
+
+2026-12-16 HKT 07:34
+
+2026-12-16 HKT 07:33
+
+2026-12-16 HKT 07:29
+
+2026-12-16 HKT 07:21
+
+2026-12-16 HKT 07:09
+
+2026-12-16 HKT 07:03
+
+2026-12-16 HKT 06:46
+
+2026-12-16 HKT 06:34
+
+2026-12-15 HKT 21:13
+
+2026-12-15 HKT 18:46
+
+2026-12-15 HKT 18:25
+
+2026-12-15 HKT 16:58
+
+2026-12-15 HKT 16:45
+
+2026-12-15 HKT 16:33
+
+2026-12-15 HKT 16:32
+
+2026-12-15 HKT 16:11
+
+2026-12-15 HKT 15:24
+
+2026-12-15 HKT 13:47
+
+2026-12-15 HKT 13:20
+
+2026-12-15 HKT 12:25
+
+2026-12-15 HKT 12:22
+
+2026-12-15 HKT 11:24
+
+2026-12-15 HKT 09:06
+
+2026-12-14 HKT 21:30
+
+2026-12-14 HKT 20:32
+
+2026-12-14 HKT 17:06
+
+2026-12-14 HKT 16:44
+
+2026-12-14 HKT 16:03
+
+2026-12-14 HKT 15:16
+
+2026-12-14 HKT 14:56
+
+2026-12-14 HKT 13:23
+
+2026-12-14 HKT 12:35
+
+2026-12-14 HKT 12:20
+
+2026-12-14 HKT 11:55
+
+2026-12-13 HKT 20:28
+
+2026-12-13 HKT 16:33
+
+2026-12-13 HKT 15:32
+
+2026-12-13 HKT 14:25
+
+2026-12-13 HKT 12:26
+
+2026-12-13 HKT 12:18
+
+2026-12-12 HKT 20:45
+
+2026-12-12 HKT 19:15
+
+2026-12-12 HKT 17:48
+
+2026-12-12 HKT 16:45
+
+2026-12-15 HKT 22:30
+
+2026-12-15 HKT 15:50
+
+2026-12-15 HKT 13:27
+
+2026-12-15 HKT 12:21
+
+2026-12-15 HKT 06:48
+
+2026-12-14 HKT 11:48
+
+2026-12-14 HKT 11:14
+
+2026-12-14 HKT 09:18
+
+2026-12-14 HKT 06:26
+
+2026-12-13 HKT 16:18
+
+2026-12-12 HKT 23:20
+
+2026-12-12 HKT 15:06
+
+2026-12-11 HKT 15:50
+
+2026-12-11 HKT 14:22
+
+2026-12-10 HKT 22:51
+
+2026-12-10 HKT 21:32
+
+2026-12-10 HKT 18:04
+
+2026-12-10 HKT 17:36
+
+2026-12-10 HKT 16:40
+
+2026-12-10 HKT 14:18
+
+2026-12-10 HKT 07:33
+
+2026-12-09 HKT 19:26
+
+2026-12-09 HKT 12:07
+
+2026-12-08 HKT 13:01
+
+2026-12-08 HKT 12:04
+
+2026-12-08 HKT 09:35
+
+2026-12-08 HKT 07:02
+
+2026-12-07 HKT 17:58
+
+2026-12-07 HKT 15:38
+
+2026-12-07 HKT 14:22
+
+2026-12-06 HKT 21:26
+
+2026-12-05 HKT 22:12
+
+2026-12-05 HKT 18:23
+
+2026-12-05 HKT 11:01
+
+2026-12-04 HKT 16:19
+
+2026-12-04 HKT 15:04
+
+2026-12-04 HKT 08:13
+
+2026-12-03 HKT 12:50
+
+2026-12-03 HKT 07:55
+
+2026-12-02 HKT 22:36
+
+2026-12-02 HKT 17:39
+
+2026-12-01 HKT 23:09
+
+2026-12-01 HKT 18:00
+
+2026-12-01 HKT 15:50
+
+2026-12-01 HKT 15:04
+
+2026-12-01 HKT 07:41
+
+2026-12-15 HKT 21:04
+
+2026-12-15 HKT 13:10
+
+2026-12-15 HKT 12:31
+
+2026-12-15 HKT 08:13
+
+2026-12-15 HKT 08:06
+
+2026-12-15 HKT 08:03
+
+2026-12-15 HKT 07:41
+
+2026-12-15 HKT 07:33
+
+2026-12-15 HKT 07:19
+
+2026-12-15 HKT 07:09
 
 2026-12-14 HKT 20:52
 

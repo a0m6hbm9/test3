@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-17T15:13:34.921000+00:00</updated>
+  <updated>2026-12-17T15:49:27.841000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,37 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/33rbqoe5elg1g</id>
+    <title>艾多美諾麗果發酵液</title>
+    <updated>2026-12-17T15:49:27.841000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>艾多美諾麗果發酵液
+</p>
+<p>2000多年前，南太平洋原住民意外發現諾麗果有極佳的保健與醫療功效。
+</p>
+<p>✅調節免疫力
+</p>
+<p>包括減緩過敏症狀、免疫太強造成的皮膚問題。
+</p>
+<p>✅抗菌、抗發炎、止痛
+</p>
+<p>能幫助對抗自由基，啟動身體自癒力，活化體內蛋白質
+</p>
+<p>✅幫助睡眠
+</p>
+<p>諾麗果能刺激身體分泌褪黑激素
+</p>
+<p>幫助舒緩情緒、放鬆肌肉神經
+</p>
+<p>如果你有免疫、睡眠、發炎相關的問題，一定要嘗試艾多美諾麗果，會讓你有意想不到的結果噢！
+</p>]]></content>
+    <link href="https://cofacts.tw/article/33rbqoe5elg1g"/>
+    <summary>艾多美諾麗果發酵液</summary>
+    <published>2026-12-17T15:49:27.841000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/2bk6geh4tgg8t</id>
     <title>這不是每個夥伴都會遇到的問題 主要是因為銀行金管會現在審核比較嚴格 ! 這些情況應該只會發生一次 因為流通是必要的 之後就不會再有類似的問題了</title>
@@ -2553,20 +2584,5 @@
     <link href="https://cofacts.tw/article/49fs31bkz5bf"/>
     <summary>【Apple ID 安全狀態對比】</summary>
     <published>2026-12-16T08:46:26.869000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/20mvazpi51m1r</id>
-    <title>(詐騙宣導)</title>
-    <updated>2026-12-16T08:20:18.671000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>(詐騙宣導)
-</p>
-<p>根據媒體報導及內政部示警，近期詐騙集團鎖定iPhone使用者，假冒Apple發送「帳號安全警示」iMessage訊息，謊稱民眾購買高達9萬元的Nintendo eShop禮物卡或Apple禮品卡，並要求加入客服LINE取消交易。這是詐騙集團的新手法，Apple不會要求用戶透過LINE處理異常交易，切勿上當。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/20mvazpi51m1r"/>
-    <summary>(詐騙宣導)</summary>
-    <published>2026-12-16T08:20:18.671000+00:00</published>
   </entry>
 </feed>

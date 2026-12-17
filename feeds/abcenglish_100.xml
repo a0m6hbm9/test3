@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T12:15:34+00:00</updated>
+  <updated>2026-12-17T15:49:13+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/epstein-vote-override-veto/107514596</id>
+    <title>Trump refuses to back down over Epstein bill as Congress mounts rare challenge</title>
+    <updated>2026-12-17T15:49:13+00:00</updated>
+    <content type="html"><![CDATA[<p>The US president is vowing to block a measure by US congress that the constitution says cannot be stopped, setting up yet another high-stakes showdown over the deceased sex offender.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/epstein-vote-override-veto/107514596"/>
+    <summary>The US president is vowing to block a measure by US congress that the constitution says cannot be stopped, setting up yet another high-stakes showdown over the deceased sex offender.</summary>
+    <category term="World Politics"/>
+    <category term="Law, Crime and Justice"/>
+    <published>2026-12-17T15:49:13+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502</id>
     <title>EU fines TikTok $3 billion over harmful addictive designs</title>
@@ -368,19 +380,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-17T05:00:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/woman-attacked-by-crocodile-at-fitzroy-island-off-cairns/107513304</id>
-    <title>Woman bitten by crocodile at Fitzroy Island off Cairns</title>
-    <updated>2026-12-17T04:59:35+00:00</updated>
-    <author>
-      <name>Sharnie Kim</name>
-    </author>
-    <content type="html"><![CDATA[<p>A woman is being taken to hospital after being bitten by a crocodile just before 1pm today.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/woman-attacked-by-crocodile-at-fitzroy-island-off-cairns/107513304"/>
-    <summary>A woman is being taken to hospital after being bitten by a crocodile just before 1pm today.</summary>
-    <category term="Animal Attacks"/>
-    <published>2026-12-17T04:59:35+00:00</published>
   </entry>
 </feed>

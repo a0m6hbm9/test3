@@ -1,3 +1,13 @@
+### US Congress overrides Trump veto of Epstein bill
+
+*2026-12-17 15:50*
+
+Donald Trump has vowed to veto the legislation "again and again," even though that is not possible under the US Constitution.
+
+標籤：News
+
+
+---
 ### What Trump's TRIPP trade corridor means for Russia, Turkey and Iran
 
 *2026-12-17 15:24*
@@ -158,7 +168,7 @@ Per a media report, Chancellor Merz wants to remove protected status from more S
 
 
 ---
-### Between hope and regret: South African refugees in the US
+### South African refugees in US live between hope and regret
 
 *2026-12-17 07:28*
 
@@ -183,16 +193,6 @@ Trump reportedly called the transparency bill unconstitutional and said it "woul
 *2026-12-17 04:07*
 
 Two men have been arrested in connection with the haul uncovered near Los Angeles earlier in December. It's not the first time an Nvidia chip shipment has gone missing in California.
-
-標籤：News
-
-
----
-### Security Council continues to be in deadlock over next UN chief
-
-*2026-12-17 03:41*
-
-The UN Security Council could not agree on a candidate to lead the United Nations for an 11th time. The clock is ticking for Council members to prevent a vacuum as Secretary-General Antonio Guterres leaves in two weeks.
 
 標籤：News
 

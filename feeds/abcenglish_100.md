@@ -1,3 +1,13 @@
+### Trump refuses to back down over Epstein bill as Congress mounts rare challenge
+
+*2026-12-17 15:49*
+
+The US president is vowing to block a measure by US congress that the constitution says cannot be stopped, setting up yet another high-stakes showdown over the deceased sex offender.
+
+標籤：World Politics、Law, Crime and Justice
+
+
+---
 ### EU fines TikTok $3 billion over harmful addictive designs
 
 *2026-12-17 12:15*
@@ -235,13 +245,3 @@ Cyber experts warn more hacks of health providers are inevitable unless organisa
 After asking curators to lean towards more batter-friendly pitches for this summer, Cricket Australia chief executive Todd Greenberg says the Perth surface was not lively enough.
 
 標籤：Cricket、Sport
-
-
----
-### Woman bitten by crocodile at Fitzroy Island off Cairns
-
-*2026-12-17 04:59｜Sharnie Kim*
-
-A woman is being taken to hospital after being bitten by a crocodile just before 1pm today.
-
-標籤：Animal Attacks
