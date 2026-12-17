@@ -340,32 +340,6 @@ Meanwhile, it has not been revealed what the leaders discussed regarding possibl
 
 
 ---
-### NYT: Nvidia CEO admitted to more relationships
-
-*2026-12-16 19:24*
-
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92675_E0000282666_L.jpg?w=800&ssl=1&quality=75"></div>
-
-The New York Times is reporting that Nvidia CEO Jensen Huang has admitted to intimate relationships with more foreign women than he previously acknowledged.
-
-The report says lawmakers are examining whether the remarks contradict his earlier congressional testimony.
-
-The revelation came on Tuesday that Huang confessed to the relationships during a closed-door hearing last week with the House Intelligence Committee.
-
-He reportedly acknowledged relationships with a woman in Taiwan and at least one other foreign woman.
-
-Under earlier questioning at another House committee, Huang denied having any intimate relationships with foreign nationals since 2023 other than Alice Huang. She is suspected of having ties with Chinese intelligence.
-
-The Times says a spokesperson for the Nvidia CEO argues his testimony was consistent.
-
-But it cites the view of a law professor that Jensen Huang could face charges of perjury.
-
-He resigned as CEO last month over the scandal. But he was reinstated less than two weeks later.
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-
----
 ### A 'white Christmas' in Bangkok
 
 *2026-12-17 21:09*
@@ -636,7 +610,7 @@ They also want the firms to devote at least 10 percent of their computing power 
 
 For some injured Ukrainian soldiers, leaving the battlefield means their struggles have just begun. Physical and psychological wounds from combat can be debilitating. But an effort to heal them is underway that gives these fighters a new mission: reaching the peak of Africa's highest mountain. The documentary "Second Wind" follows wounded warriors as they attempt to scale Mount Kilimanjaro. Their journey is part of a movement to help veterans rebuild their lives through the challenge and community of sport.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261210de89817_E0000265811_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89817_E0000265811_L.jpg?w=800&ssl=1&quality=75"></div>
 
 The documentary records five Ukrainian soldiers injured in the war as they climb Kilimanjaro, which reaches 5,895 meters above sea level. It's an arduous ascent even for experienced climbers in peak shape. Among the participants taking on the challenge are one soldier who was severely wounded in combat and four others with prosthetic legs.
 
@@ -708,7 +682,7 @@ Tashiro Kyoko Anchor NHK World
 
 The vacant desks are a telltale sign. So are the morning rollcalls punctuated by silence. About 4 percent of children at elementary and junior high school age in Japan are absentees. The reasons they don't attend are often highly complex, but support is growing for these young stayaways and their parents.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261208de88187_E0000252982_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261208de88187_E0000252982_L.jpg?w=800&ssl=1&quality=75"></div>
 
 "I think kids who are absent from school don't really like adults who act too much like grown-ups," says a 15-year-old boy in Tokyo who stopped attending school five years ago. He has struggled with sleep, and relies on medication to prevent him from waking up. But he has since returned to class, and even chosen a high school for next year.
 
@@ -782,7 +756,7 @@ Migita Chiyo NHK World Executive Producer
 
 The students at a school in Singapore have gone big and bold to celebrate 60 years of diplomatic ties with Japan. They've transformed a campus wall into a dazzling mural with the help of globe-trotting artist Miyazaki Kensuke.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261130de83980_E0000228726_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228726_L.jpg?w=800&ssl=1&quality=70"></div>
 
 Miyazaki loves bringing people together through art. And at the Japanese School Singapore, he has done exactly that. In November, hundreds of brush-toting children let their imaginations run wild on an outdoor wall. The students painted the flowers of both countries -- cherry blossoms for Japan and orchids for Singapore -- as part of Miyazaki's long-running mural project titled "Over the Wall." The idea has taken him around the world. He has visited more than 10 countries including Kenya, Ukraine and Papua New Guinea.
 
@@ -810,7 +784,7 @@ Hirata Miyu NHK World Correspondent
 
 The Japanese government is planning to revise the country's three key national security documents by the end of 2026. The move has prompted discussions within the ruling coalition on a range of security issues, as well as pushback from some opposition parties. One of the major points of debate is the Three Non-Nuclear Principles, which state the country shall not possess, produce or permit the introduction of nuclear weapons.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261126de82127_E0000216915_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261126de82127_E0000216915_L.jpg?w=800&ssl=1&quality=75"></div>
 
 The key national security documents are the National Security Strategy, the National Defense Strategy and the Defense Buildup Program, which outline the government's basic policies on national security and defense. The documents were adopted in 2022. The revision had originally been scheduled for 2027. But after Prime Minister Takaichi Sanae took office in October 2025, she brought the timetable forward. She said in her first policy speech at the Diet: "It is necessary for Japan to fundamentally strengthen its defense capabilities. We will begin deliberations with the aim of revising the three security documents by the end of next year."
 
@@ -918,7 +892,7 @@ Video: Shuri Castle: Rebuilding the symbol of Okinawa https://www3.nhk.or.jp/nhk
 
 Government officials held a ceremony in Okinawa Prefecture on Sunday to mark the reconstruction of Shuri Castle's main hall.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261122de79804_E0000200743_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261122de79804_E0000200743_L.jpg?w=800&ssl=1&quality=75"></div>
 
 The castle is a centuries-old historic landmark that attracts many tourists throughout Japan and around the world. But in October 2019, a fire burned down the structure and other buildings. Efforts to rebuild it kicked off in November 2022. The main hall will open to the public at noon on Monday. To mark the completion of the restoration effort, the Cabinet Office's Okinawa General Bureau held the ceremony at the "Unaa," the plaza in front of the hall. Attendees included national and prefectural government officials, as well as those involved in the reconstruction effort. Japanese Chief Cabinet Secretary Kihara Minoru delivered remarks. He said, "Not only is Shuri Castle the pride of the people of Okinawa, it is also where people from Japan and overseas come to experience Okinawa's tradition and culture." He added, "This is therefore crucially important to the history and cultural heritage of Japan. With this latest restoration of the main hall, together with the people of Okinawa, we intend to further tourism and regional development." Okinawa Governor Koja Genta also spoke. He said: "The fire came as a tremendous shock to the people of Okinawa. Seven years later, as we mark this milestone in the restoration of the main hall, I am deeply moved and truly delighted. He added: "We would never have reached this day without the support of people in Okinawa and throughout Japan, as well as from around the world. We are also deeply grateful for the swift and extraordinary efforts made by the national government. I would like to express my heartfelt appreciation to everyone who made this day possible."
 
@@ -1046,7 +1020,7 @@ Chinese President Xi Jinping personally greeted his US counterpart Donald Trump 
 
 A summit scheduled for Thursday between the leaders of the US, China and Russia has drawn a response from officials in Ukraine. They say no decision about the conflict in their country can be made without them.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78156_E0000191004_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78156_E0000191004_L.jpg?w=800&ssl=1&quality=75"></div>
 
 The talks are expected to take place on the sidelines of the APEC forum in Shenzhen, China. US President Donald Trump, Russian President Vladimir Putin and Chinese President Xi Jinping will attend. On Wednesday, Ukrainian Foreign Minister Andrii Sybiha expressed concern about any security guarantees that may be decided. He said, "Whatever topics are discussed at this meeting, all sides must understand that no decisions can be made without Ukraine." Sybiha also urged Trump and Xi to use their influence on Putin. He said: "The tone should be different: pressure. Pressure on Putin. And they have the leverage to apply this pressure so that this war ends. Because that is in the global interest and in the interest of these countries: restoring stability, restoring a just and lasting peace on the European continent." He added that Trump and Xi should make sure Putin is not left with the "false impression" that major powers are once again dividing the world into "spheres of influence."
 
@@ -1094,7 +1068,7 @@ Omuro Natsumi NHK World Correspondent
 
 The world's eyes are laser focused on southeastern China for a meeting between President Xi Jinping and his US counterpart Donald Trump. The talks take place on the sidelines of the Asia-Pacific Economic Cooperation leaders' summit in Shenzhen, and they come at a crucial time for bilateral ties.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261117de76922_E0000183368_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000183368_L.jpg?w=800&ssl=1&quality=75"></div>
 
 Xi and Trump will meet on Thursday. Doi Kenichi, a senior research fellow at the Institute of Geoeconomics in Tokyo, says trade and economic friction will be high on the agenda.
 
@@ -1158,7 +1132,7 @@ Igarashi Jun NHK World Correspondent
 
 Nvidia's CEO Jensen Huang has resigned. He stepped down after the AI chip giant was rocked by reports that he had affairs with a suspected Chinese spy and a senior Nvidia executive.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261112de75089_E0000170385_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261112de75089_E0000170385_L.jpg?w=800&ssl=1&quality=75"></div>
 
 The firm issued a statement announcing his resignation as CEO and from the board of directors on Thursday. The New York Times reported last month that he had a relationship with a woman, who was an executive at a data center company based in Singapore, and had ties to Beijing's intelligence service. Nvidia has named its chief financial officer, Colette Kress, as interim CEO. Huang has been the biggest name behind the AI boom. He co-founded the company and helped turn it into the world's leading AI chipmaker. He also has maintained close ties with US President Donald Trump, taking part in efforts to expand AI deals. Trump reportedly had been warned about Huang's relationship with the Chinese woman, but did not take action. The news sent Nvidia's shares plunging. They fell as much as 14 percent in early trading. Huang has been regarded as "irreplaceable," but he had not named a clear successor, and this has sparked investors' concerns about the company's leadership.
 

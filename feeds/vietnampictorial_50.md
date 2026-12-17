@@ -2386,7 +2386,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 越南评估报告股份公司（Vietnam Report）12月16日公布2026年全国最具大型企业吸引力十个省市榜单，包括富寿、广宁、河内、海防、兴安、宁平、岘港、同奈、西宁和胡志明市。这10个地方的2026年地区生产总值（GRDP）增速预计均达两位数，前11个月新批和增资外商直接投资（FDI）注册总额约达316亿美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F616-7-54-17.png&q=75" alt="线上购物：助力越南商品跨越地理空间阻隔"></div><p align="center"><em>线上购物：助力越南商品跨越地理空间阻隔</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-7-54-17.png?w=800&ssl=1&quality=1" alt="线上购物：助力越南商品跨越地理空间阻隔"></div><p align="center"><em>线上购物：助力越南商品跨越地理空间阻隔</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F114-22-19-54.png&q=75" alt="弘扬林海特色，向世界罗布斯塔咖啡之都目标迈进"></div>
 

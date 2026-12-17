@@ -312,6 +312,30 @@ Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026. AP Phot
 
 
 ---
+### 卢特尼克赴参议院作证　称黄乐很快会被起诉
+
+*2026-12-17 16:04｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社华盛顿17日电） 美国商务部长卢特尼克今天到联邦参议院就辉达公司晶片出口议题作证时语气强硬，反驳外界指控他对于国安问题态度软弱的说法，并宣称Megaspeed前高阶主管黄乐很快会被起诉。
+
+发表时间： 17/12/2026 - 17:04
+
+卢特尼克（Howard Lutnick）向参议院银行委员会表示：「我要说清楚，当有人指称我在国家安全问题上态度软弱时，我不会默不作声。」
+
+他说道，新加坡云端服务业者Megaspeed有走私部分辉达（NVIDIA）先进晶片到中国，预计该公司前高阶主管黄乐（Alice Huang）很快会被起诉。
+
+黄乐先前被指控与中国情报单位有关联，而辉达执行长黄仁勋已经承认曾跟这位中国籍女商人有过婚外情。
+
+卢特尼克还指出，辉达在Megaspeed问题上做了应做的事情，其禁售名单就等同于美国商务部的黑名单。
+
+他更提及，财政部长贝森特（Scott Bessent）所谓商务部拒绝把Megaspeed列入美国出口管制黑名单的说法「是错误的」。
+
+美国政府于今年11月下旬将Megaspeed列入贸易黑名单，禁止这家公司在未取得许可的情况下采购先进晶片。
+
+
+---
 ### TikTok忽视成瘾性危害　欧盟重罚680亿元
 
 *2026-12-17 15:02｜RFI - 法国国际广播电台*
@@ -336,7 +360,7 @@ TikTok忽视成瘾性危害 欧盟重罚680亿元
 
 *2026-12-17 14:32｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社法兰克福17日电） 欧洲中央银行（ECB）今天一如外界预期宣布升息1码（25个基点），使基准存款利率达到2.75%，这是ECB今年最后一次升息。央行强调持续紧盯通膨压力。
 
@@ -380,7 +404,7 @@ ECB发布声明说：「始于3月的能源冲击，在过去数月显得更持�
 
 *2026-12-17 13:02｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社伦敦17日电） 英国近来能源价格下跌缓解通膨升温疑虑后，英国央行英格兰银行（BOE）今天宣布维持基准利率在4%不变，出乎外界预料。若通膨压力加剧，央行可能在明年2月政策会议决议升息。
 
@@ -393,26 +417,6 @@ BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%�
 不过，随着能源价格在过去几周回落，部分担忧情绪已缓解。央行指出，迹象显示中东战事推升能源价格上涨引发的连锁反应尚属有限。
 
 央行强调，若通膨压力加剧，明年2月召开决策会议时可能就会升息。
-
-
----
-### 印度东部煤矿爆炸增至33死　数十名矿工仍受困地下坑道
-
-*2026-12-17 13:02｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-印度东部煤矿爆炸增至33死 数十名矿工仍受困地下坑道
-
-（法新社阿散索尔17日电） 印度东部一处煤矿近日发生爆炸，救难人员今天在煤矿地底发现更多遗体后，相关当局官员表示，截至目前的死亡总数已经攀升至33人，还有数十位矿工受困地下。 法新社报导，印度东部西孟加拉邦（West Bengal）奇纳库里（Chinakuri）煤矿13日晚间在开采过程中，甲烷气体累积引发爆炸，造成58名工人受困地底深处。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-救难工作负责人巴纳吉（Keshab Banerjee）今天说，先前已从矿坑移出18具遗体、救出3名生还者，「搜救团队又发现15具遗体」。
-
-印度搜救团队今天在有毒气体与不断崩落碎石之中艰难救援，寻找幸存者的希望逐渐渺茫。
 
 
 ---
@@ -1638,7 +1642,7 @@ G20目前共有21个正式成员（19个国家+欧盟+非盟）。本次峰会�
 
 发表时间： 01/11/2023 - 15:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdd738706-b104-11ec-8fa8-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2F000_327B9K2.jpg&q=75" alt="成蕾 2020年 资料照片."></div><p align="center"><em>成蕾 2020年 资料照片.</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/dd738706-b104-11ec-8fa8-005056a97e36/w:1024/p:16x9/000_327B9K2.jpg?w=1200&ssl=1&quality=75" alt="成蕾 2020年 资料照片."></div><p align="center"><em>成蕾 2020年 资料照片.</em></p>
 
 成蕾 2020年 资料照片. © AFP - HANDOUT
 

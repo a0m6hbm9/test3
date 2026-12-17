@@ -340,73 +340,67 @@
 
 
 ---
-### 会议讨论了苏尔汉河地区全面发展的优先事项
+### 乌兹别克斯坦国家银行推出人民币兑换服务
 
-*2026-02-27 15:10｜Sherzod Isayev*
+*2025-06-02 14:28｜Sherzod Isayev*
 
-沙夫卡特·米尔济约耶夫总统召开会议，讨论苏尔汉河州社会经济发展问题。
+自2025年6月1日起，乌兹别克斯坦共和国与中华人民共和国之间的免签证协议生效，允许两国公民免签证旅行，停留时间最长为30天。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F24%2F15%2F43%2FeiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg&q=75" alt="在安集延，确保经济增长和人民福祉的优先任务已经确定"></div>
-
-在安集延，确保经济增长和人民福祉的优先任务已经确定
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2021/12/17/09/51/SdXSer1vMGjkHRpmvtsWRJ0o2aCt7HQY_low.jpg?w=1200&ssl=1&quality=75" alt="企业家可能被允许开展货币兑换服务"></div><p align="center"><em>企业家可能被允许开展货币兑换服务</em></p>
 
 
 ---
-### 共同努力，变革咸海地区的水资源治理
+### 乌兹别克斯坦总统抵达美国
 
-*2026-03-02 14:05｜Sherzod Isayev*
+*2026-12-12 06:00｜Sherzod Isayev*
 
-在水资源部举行的签约仪式标志着联合国开发计划署新的里程碑式项目“加强咸海地区水资源治理和应对气候变化的能力”正式启动。
+乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫携夫人抵达迈阿密市进行工作访问。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F22%2F19%2F33%2Fegqj8wO8NN7fpOv0jkxN2FQI1bIWQFVr_low.jpg&q=75" alt="乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话"></div>
-
-乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/02/18/09/51/jRhyUX9lmQjSvNQ03IUR4fqBeMHCtfid_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦共和国总统到达华盛顿"></div><p align="center"><em>乌兹别克斯坦共和国总统到达华盛顿</em></p>
 
 
 ---
-### 马尔代夫148年来首次遭遇热带气旋
+### 中国地震造成至少61人死亡
 
-*2026-12-11 11:20｜Sherzod Isayev*
+*2026-12-14 14:24｜Sherzod Isayev*
 
-马尔代夫群岛预计将出现强烈热带风暴。这可能是自1878年以来袭击该群岛的最强气旋。气象学家预计最糟糕的情况将出现在12月11日。
+中国西北部发生5.8级地震，造成至少61人死亡。这场自然灾害对甘肃省居民点造成了严重破坏。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F05%2F07%2F06%2F06%2FeGVxZ6UMkByrjHGs6bPoXAwvaqF3zhJu_low.jpg&q=75" alt="马尔代夫前总统在该国首都爆炸中受伤"></div><p align="center"><em>马尔代夫前总统在该国首都爆炸中受伤</em></p>
-
-
----
-### 我国总统祝贺贾沃希尔·辛达罗夫取得历史性胜利
-
-*2026-12-11 08:20｜Sherzod Isayev*
-
-沙夫卡特·米尔济约耶夫总统今天夜间与国际象棋世界冠军、我国同胞贾沃希尔·辛达罗夫进行了电话交谈。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F10%2Fd70e53d487a5b31e09985f8e184bbe48_low.jpg&q=75" alt="贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军"></div>
-
-贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/16/ba610a0ddf2183746a55c613eadf425a_low.webp?w=1200&ssl=1&quality=75" alt="中国再次发生地震：62人死亡"></div><p align="center"><em>中国再次发生地震：62人死亡</em></p>
 
 
 ---
-### 在布哈拉地区，与会者讨论了改革的成效和未来的优先事项
+### 俄罗斯空军基地遭到大规模袭击
 
-*2026-04-02 16:36｜Sherzod Isayev*
+*2025-06-02 08:30｜Sherzod Isayev*
 
-沙夫卡特·米尔济约耶夫总统召开会议，讨论布哈拉地区正在实施的改革的成效、该地区经济潜力的有效利用以及未来的优先事项。
+6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F24%2F15%2F43%2FeiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg&q=75" alt="在安集延，确保经济增长和人民福祉的优先任务已经确定"></div>
-
-在安集延，确保经济增长和人民福祉的优先任务已经确定
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/09/21/12/36/U1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg?w=1200&ssl=1&quality=75" alt="基辅是否加大了对莫斯科的攻势？"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
 
 
 ---
-### 乌兹别克斯坦共和国人口统计指标（数据）
+### 废物处理项目介绍
 
-*2026-01-28 11:15｜Sherzod Isayev*
+*2025-08-14 20:15｜Sherzod Isayev*
 
-根据国家统计委员会的数据，截至2026年1月1日，乌兹别克斯坦共和国的主要人口统计指标如下：
+8月14日，总统沙夫卡特·米尔济约耶夫听取了关于扩大废物回收利用措施的报告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F03%2F20%2F08%2FqmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg&q=75" alt="乌兹别克斯坦国内生产总值达到1072.7万亿苏姆"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/05/14/13/51/fbG8SEae3eGC4Rx931KA7YFkMbqWwRWi_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦将建立一个高科技产业集群，用于处理工业废料"></div>
 
-乌兹别克斯坦国内生产总值达到1072.7万亿苏姆
+乌兹别克斯坦将建立一个高科技产业集群，用于处理工业废料
+
+
+---
+### 《经济学人》公布2027年预测
+
+*2026-11-18 16:15｜Sherzod Isayev*
+
+英国《经济学人》杂志出版了传统的年度特刊，汇总了对2027年将发生的重要全球事件的预测。
+
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2025/04/25/12/53/Cyz3FrugdWT9p8NRmKGhxkdN7lWfbk0U_low.jpg?w=1200&ssl=1&quality=75" alt="《经济学人》提醒我们距离特朗普任期结束还有多少天"></div>
+
+《经济学人》提醒我们距离特朗普任期结束还有多少天
 
 
 ---
@@ -512,23 +506,13 @@
 
 
 ---
-### 乌兹别克斯坦总统抵达美国
-
-*2026-12-12 06:00｜Sherzod Isayev*
-
-乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫携夫人抵达迈阿密市进行工作访问。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F18%2F09%2F51%2FjRhyUX9lmQjSvNQ03IUR4fqBeMHCtfid_low.jpg&q=75" alt="乌兹别克斯坦共和国总统到达华盛顿"></div><p align="center"><em>乌兹别克斯坦共和国总统到达华盛顿</em></p>
-
-
----
 ### 阿塞拜疆总统祝贺我国领导人
 
 *2026-12-12 02:30｜Sherzod Isayev*
 
 值此我国同胞贾沃希尔·辛达罗夫夺得国际象棋世界冠军称号之际，阿塞拜疆共和国总统伊利哈姆·阿利耶夫向乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫发来贺信。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F11%2F5762e87009e1be167a440e168a017d02_low.jpg&q=75" alt="我国总统祝贺贾沃希尔·辛达罗夫取得历史性胜利"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/11/5762e87009e1be167a440e168a017d02_low.jpg?w=1200&ssl=1&quality=75" alt="我国总统祝贺贾沃希尔·辛达罗夫取得历史性胜利"></div>
 
 我国总统祝贺贾沃希尔·辛达罗夫取得历史性胜利
 
@@ -540,7 +524,7 @@
 
 吉尔吉斯共和国总统萨德尔·扎帕罗夫就我国同胞贾沃希尔·辛达罗夫在国际象棋世界冠军争夺战中的历史性胜利向乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫发来贺信。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F06%2F10%2F19%2F26%2FI2p8AEdzfEpGabQyNZeb6tdf8CoJaeLh_low.jpg&q=75" alt="乌兹别克斯坦总统强调扩大与吉尔吉斯斯坦务实合作的重要性"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2025/06/10/19/26/I2p8AEdzfEpGabQyNZeb6tdf8CoJaeLh_low.jpg?w=1200&ssl=1&quality=75" alt="乌兹别克斯坦总统强调扩大与吉尔吉斯斯坦务实合作的重要性"></div>
 
 乌兹别克斯坦总统强调扩大与吉尔吉斯斯坦务实合作的重要性
 
@@ -552,7 +536,7 @@
 
 在乌兹别克斯坦共和国旅游委员会与我国驻巴基斯坦大使馆合作下，为在国外广泛宣传乌兹别克斯坦旅游潜力，正在组织巴基斯坦纳格什班迪教团领袖和大型学者对我国进行考察访问。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F01%2F23%2F15%2F32%2FVBwo6gjEvlV1BXyPuda5sw5bdS5YNpB5_low.png&q=75" alt="2025年乌兹别克斯坦和巴基斯坦之间的旅游互访量将大幅增长"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2026/01/23/15/32/VBwo6gjEvlV1BXyPuda5sw5bdS5YNpB5_low.png?w=1200&ssl=1&quality=75" alt="2025年乌兹别克斯坦和巴基斯坦之间的旅游互访量将大幅增长"></div>
 
 2025年乌兹别克斯坦和巴基斯坦之间的旅游互访量将大幅增长
 
@@ -564,4 +548,16 @@
 
 在近期开展的监督检查中，全国各地的建筑、住房和饮用水设施发现了违反生态规定的行为。数百项工程被叫停，并下达了整改要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F04%2F08%2F14%2F34%2FB72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg&q=75" alt="在乌兹别克斯坦，绿地减少了不到 8%"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2021/04/08/14/34/B72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg?w=1200&ssl=1&quality=75" alt="在乌兹别克斯坦，绿地减少了不到 8%"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>
+
+
+---
+### 将扩大欧洲和中亚国家在保障性别平等方面的工作
+
+*2026-12-02 12:11｜Sherzod Isayev*
+
+参议院与联合国妇女署合作，在联合国妇女地位委员会第71届会议筹备框架内举行了一场在线次区域活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F25%2F09%2F11%2FKSkCGJ7WFgIGlZxCpijC6typbwAwyIky_low.jpg&q=75" alt="联合国妇女署驻乌兹别克斯坦办事处的设立，将国际合作提升到了一个新的水平"></div>
+
+联合国妇女署驻乌兹别克斯坦办事处的设立，将国际合作提升到了一个新的水平

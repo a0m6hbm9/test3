@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-18T02:06:00+08:00</updated>
+  <updated>2026-12-18T03:28:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -440,6 +440,58 @@
     <published>2026-12-15T17:38:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612180005.aspx</id>
+    <title>美商務部長參院作證提台灣　稱中國若攻台就麻煩大了</title>
+    <updated>2026-12-18T03:28:00+08:00</updated>
+    <author>
+      <name>楊昭彥</name>
+    </author>
+    <content type="html"><![CDATA[<p>（中央社華盛頓17日綜合外電報導）美國商務部長盧特尼克今天赴參院作證時數度提到台灣，他在開場時直指輝達晶片是由台積電在台製造，又稱若中國真的攻擊台灣就麻煩大了，藉此強調晶片製造回流美國的重要性。
+</p>
+<p>盧特尼克（Howard Lutnick）遭兩黨國會議員批評未盡力阻止先進晶片流入中國，他今天出席聯邦參議院銀行委員會聽證會，就輝達（Nvidia）公司晶片出口議題作證。
+</p>
+<p>美國財經媒體CNBC報導，盧特尼克在開場發言中提到一項眾所皆知的事實，那就是輝達的圖形處理器（GPU）大多是在美國研發，實際晶片則是由台積電在台灣製造。
+</p>
+<p>盧特尼克說：「輝達是一家美國公司，設計出全球最頂尖的晶片。各位知道我們並未製造這些晶片，而且他們（輝達）也沒製造嗎？」
+</p>
+<p>盧特尼克重提總統川普（Donald Trump）為推動晶片製造回流美國所做的多項承諾，包括與台積電在亞利桑那州及德州合作、總值數千億美元的計畫與投資。
+</p>
+<p>CNBC指出，美國出口管制也適用於台灣製造的輝達H200及Blackwell等晶片，但盧特尼克的發言凸顯出，川普政府在半導體產業的主要目標，在於推動美國本土生產。
+</p>
+<p>盧特尼克表示：「這就是我們川普政府對晶片安全的定義。」
+</p>
+<p>他隨後在面對共和黨籍聯邦參議員克芮麥（Kevin Cramer）的問題時又說：「如果中國真的攻擊台灣，我們就麻煩大了。我們必須在美國製造。」（編譯： 楊昭彥 ）1151218
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612180005.aspx"/>
+    <summary>美國商務部長盧特尼克今天赴參院作證時數度提到台灣，他在開場時直指輝達晶片是由台積電在台製造，又稱若中國真的攻擊台灣就麻煩大了，藉此強調晶片製造回流美國的重要性。</summary>
+    <category term="盧特尼克"/>
+    <category term="美國"/>
+    <category term="台積電"/>
+    <category term="輝達"/>
+    <category term="川普"/>
+    <category term="中國"/>
+    <published>2026-12-18T03:28:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612180004.aspx</id>
     <title>川普否決艾普斯坦檔案公開法案　遭美眾院壓倒性推翻</title>
     <updated>2026-12-17T18:06:00+00:00</updated>
@@ -740,54 +792,6 @@
     <category term="台北地檢署"/>
     <category term="加密貨幣"/>
     <published>2026-12-17T23:00:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/acn/202612170377.aspx</id>
-    <title>哈爾濱病豬屠宰流向多省市風波延燒 中國國務院食安辦掛牌督辦</title>
-    <updated>2026-12-17T14:55:00+00:00</updated>
-    <author>
-      <name>張淑伶</name>
-    </author>
-    <content type="html"><![CDATA[<p>（中央社記者 張淑伶 北京17日電）陸媒日前揭露黑龍江省哈爾濱市屠宰銷售瀕死豬肉，而且這些豬肉流入多省市，隨後這篇報導被撤。官方今天通報，中國國務院食安辦高度重視此事，已對該起事件查處掛牌督辦，將依法嚴懲重處。
-</p>
-<p>11日，澎湃新聞發布歷時3個月的暗訪調查報導，揭露哈爾濱兩家生豬定點屠宰企業涉嫌長期收購、屠宰瀕死病豬。調查發現，涉事肉品不僅流向哈爾濱本地，還銷往吉林、山東等地。
-</p>
-<p>媒體披露的交易記錄顯示，今年8月18日至12月1日，僅哈爾濱福潤食品有限公司發往山東3家企業的豬胴體就累計達917.4噸，其中一家是寵物食品加工企業。
-</p>
-<p>而在相關的影片中，這些疑似病豬全身有明顯紅斑，或者長出肉瘤，但透過假的耳標，仍然進入正規公司屠宰、分割，甚至拿到肉品品質檢驗合格證明，然後流向市場。媒體隨機購買的豬下水送檢後，檢出有豬繁殖與呼吸綜合症病毒感染。
-</p>
-<p>12日，哈爾濱市聯合調查組通報，已控制相關責任人，查封有關現場，案件正在深入調查。山東臨沂、莒縣也已成立調查組，對相關企業展開調查取證和溯源排查。
-</p>
-<p>這篇報導引發民眾強烈關注後下架，但相關討論未完全消弭。南方都市報日前刊文質問：問題肉能一路流出屠宰場，顯然不只是某個環節出了疏漏。
-</p>
-<p>新華社報導，中國國家市場監督管理總局17日晚間通報，針對近日媒體反映的黑龍江省哈爾濱市屠宰銷售瀕死豬肉問題，國務院食安辦高度重視，已對該起事件查處掛牌督辦，責成黑龍江省徹查屠宰銷售瀕死豬肉違法違規行為，依法嚴懲重處，嚴肅追責問責。（編輯：廖文綺）1151217
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/acn/202612170377.aspx"/>
-    <summary>陸媒日前揭露黑龍江省哈爾濱市屠宰銷售瀕死豬肉，而且這些豬肉流入多省市，隨後這篇報導被撤。官方今天通報，中國國務院食安辦高度重視此事，已對該起事件查處掛牌督辦，將依法嚴懲重處。</summary>
-    <category term="黑龍江省"/>
-    <category term="哈爾濱市"/>
-    <category term="國家市場監督管理總局"/>
-    <category term="中國國務院"/>
-    <published>2026-12-17T22:55:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612170375.aspx</id>
@@ -1595,60 +1599,6 @@
     <published>2026-12-17T20:25:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612170336.aspx</id>
-    <title>印度東部煤礦爆炸增至33死　數十名礦工仍受困</title>
-    <updated>2026-12-17T12:32:00+00:00</updated>
-    <author>
-      <name>高照芬</name>
-    </author>
-    <content type="html"><![CDATA[<p>印度東部煤礦爆炸增至33死 數十名礦工仍受困
-</p>
-<p align="center"><img alt="印度東部一處煤礦近日發生爆炸，搜救團隊在有毒氣體與不斷崩落碎石之中艱難救援。（路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F960x681_wmkn_707618097997_0.jpg&q=75"/>
-</p>
-<p align="center"><em>印度東部一處煤礦近日發生爆炸，搜救團隊在有毒氣體與不斷崩落碎石之中艱難救援。（路透社）</em>
-</p>
-<p>（中央社阿散索爾17日綜合外電報導）印度東部一處煤礦近日發生爆炸，相關當局官員表示，截至目前的死亡總數已經攀升至33人，還有數十位礦工受困地下。
-</p>
-<p>路透社報導，印度東部西孟加拉邦（West Bengal）奇納庫里（Chinakuri）煤礦13日晚間在開採過程中，甲烷氣體累積引發爆炸。
-</p>
-<p>印度搜救團隊今天在有毒氣體與不斷崩落碎石之中艱難救援，尋找倖存者的希望逐漸渺茫。
-</p>
-<p>專家指出，礦坑多處的一氧化碳濃度已超過允許上限40倍。
-</p>
-<p>救援人員和官員也私下告訴路透社，找到倖存者的機率很低。（譯者：/核稿：陳彥鈞）1151217
-</p>
-<p>印度東部煤礦爆炸增至18死 數十人受困地下[影]
-</p>
-<p>印度東部煤礦驚爆已知2死 約50人受困搜救困難
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
-</p>
-<p align="center"><img alt="google news" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"/>
-</p>
-<p align="center"><em>google news</em>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612170336.aspx"/>
-    <summary>印度東部一處煤礦近日發生爆炸，相關當局官員表示，截至目前的死亡總數已經攀升至33人，還有數十位礦工受困地下。</summary>
-    <category term="西孟加拉邦"/>
-    <category term="甲烷"/>
-    <published>2026-12-17T19:59:00+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.cna.com.tw/news/acn/202612170363.aspx</id>
     <title>中國青年失業率連3月下降　BBC紀錄片揭數據外求職困境爆紅</title>
     <updated>2026-12-17T16:39:45.946496+00:00</updated>
@@ -1704,6 +1654,54 @@
     <category term="英國廣播公司"/>
     <category term="中國國家統計局"/>
     <published>2026-12-17T21:51:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/acn/202612170377.aspx</id>
+    <title>哈爾濱病豬屠宰流向多省市風波延燒 中國國務院食安辦掛牌督辦</title>
+    <updated>2026-12-17T14:55:00+00:00</updated>
+    <author>
+      <name>張淑伶</name>
+    </author>
+    <content type="html"><![CDATA[<p>（中央社記者 張淑伶 北京17日電）陸媒日前揭露黑龍江省哈爾濱市屠宰銷售瀕死豬肉，而且這些豬肉流入多省市，隨後這篇報導被撤。官方今天通報，中國國務院食安辦高度重視此事，已對該起事件查處掛牌督辦，將依法嚴懲重處。
+</p>
+<p>11日，澎湃新聞發布歷時3個月的暗訪調查報導，揭露哈爾濱兩家生豬定點屠宰企業涉嫌長期收購、屠宰瀕死病豬。調查發現，涉事肉品不僅流向哈爾濱本地，還銷往吉林、山東等地。
+</p>
+<p>媒體披露的交易記錄顯示，今年8月18日至12月1日，僅哈爾濱福潤食品有限公司發往山東3家企業的豬胴體就累計達917.4噸，其中一家是寵物食品加工企業。
+</p>
+<p>而在相關的影片中，這些疑似病豬全身有明顯紅斑，或者長出肉瘤，但透過假的耳標，仍然進入正規公司屠宰、分割，甚至拿到肉品品質檢驗合格證明，然後流向市場。媒體隨機購買的豬下水送檢後，檢出有豬繁殖與呼吸綜合症病毒感染。
+</p>
+<p>12日，哈爾濱市聯合調查組通報，已控制相關責任人，查封有關現場，案件正在深入調查。山東臨沂、莒縣也已成立調查組，對相關企業展開調查取證和溯源排查。
+</p>
+<p>這篇報導引發民眾強烈關注後下架，但相關討論未完全消弭。南方都市報日前刊文質問：問題肉能一路流出屠宰場，顯然不只是某個環節出了疏漏。
+</p>
+<p>新華社報導，中國國家市場監督管理總局17日晚間通報，針對近日媒體反映的黑龍江省哈爾濱市屠宰銷售瀕死豬肉問題，國務院食安辦高度重視，已對該起事件查處掛牌督辦，責成黑龍江省徹查屠宰銷售瀕死豬肉違法違規行為，依法嚴懲重處，嚴肅追責問責。（編輯：廖文綺）1151217
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img alt="iOS App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img alt="Android App下載" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/acn/202612170377.aspx"/>
+    <summary>陸媒日前揭露黑龍江省哈爾濱市屠宰銷售瀕死豬肉，而且這些豬肉流入多省市，隨後這篇報導被撤。官方今天通報，中國國務院食安辦高度重視此事，已對該起事件查處掛牌督辦，將依法嚴懲重處。</summary>
+    <category term="黑龍江省"/>
+    <category term="哈爾濱市"/>
+    <category term="國家市場監督管理總局"/>
+    <category term="中國國務院"/>
+    <published>2026-12-17T22:55:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612170356.aspx</id>

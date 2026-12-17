@@ -74,6 +74,36 @@
 
 
 ---
+### 為「馬德案」互槓！　鄭銘謙：不要插嘴　高金枝：你說謊 - 政治
+
+*2026-12-17 17:55｜華視新聞網*
+
+為「馬德案」互槓！ 鄭銘謙：不要插嘴 高金枝：你說謊
+
+持續帶您關心前主播馬德的共諜案，今(17)日在立法院司法委員會意外讓法務部長鄭銘謙與司法院祕書長高金枝互槓，主要就是針對案件是否該讓國民法官參與審理，院檢雙方主管機關有不同觀點。兩人明明站在備詢台同一邊卻唇槍舌戰，讓對面的民進黨立委張雅琳也數度笑出來。
+
+法務部長鄭銘謙說：「你不要插嘴。」司法院祕書長高金枝說：「因為你都說謊話。」質詢台上火藥味濃，但仔細看唇槍舌劍的兩人，竟然站在同一邊，分別是法務部長鄭銘謙，跟司法院祕書長高金枝，究竟為了什麼事？
+
+司法院祕書長高金枝VS.立委(民)張雅琳說：「共諜案的馬德竟然，一開始是直接就釋放了，不知道法官為什麼做這樣裁定，他就是依法裁定。」原來是前主播馬德林宸佑的案子，因為涉嫌違反反滲透法與貪污治罪條例等罪嫌遭起訴，雖然並沒有真的涉及國安法，但這起案件還是被認為與國家安全有重大相關。
+
+司法院祕書長高金枝VS.立委(民)張雅琳說：「我們要如何提高我們的法官的國安意識呢，(馬德)這部分沒有國安喔，他是另外六個被告才是涉及到國安。」不僅對國安的理解有模糊空間，這案子是否讓國民法官參與審理，更讓代表院檢雙方的主管機關當場互槓。
+
+司法院祕書長高金枝說：「不是說看到卷面寫國安，那它就一定是國安，所以這個協商程序是在進行的喔，有理由沒有證據。」法務部長鄭銘謙說：「顯不適當的理由我們已經講得非常的清楚，五月申請到目前十二月都還沒裁定。」
+
+爭議點就在對國民法官法第六條第一項第五款，其他有事實足認行國民參與審判顯不適當，法院得依職權或當事人、辯護人、輔佐人之聲請，聽取意見後裁定不行國民參與審判，鄭銘謙認為，國安案件不適合讓國民參審要立法排除，高金枝則回應國安案件排除與否可討論修法。
+
+廣義的國安案件怎麼審引起討論，看看外國案例，前美國海軍士官的魏金超的間諜案，審理過程中有陪審團參與，採用參審制的德國，先前另類選擇黨前助理郭建涉入間諜案，審理過程中並沒有參審員，即便各國法規不盡相同，但國安問題看來是遍布全球，面對這嚴肅課題，政府如何因應並健全制度備受關注。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113081.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173112966.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/74/f9/79/86/74f97986369aa90790d827e2615dbdbc.webp"></div>
+
+標籤：質詢、高金枝、共諜、國民法官、鄭銘謙、林宸佑、馬德
+
+
+---
 ### 「香蕉界101」果實逾百串垂地　千層蕉奇景吸睛 - 生活
 
 *2026-12-15 19:50｜華視新聞網*
@@ -96,7 +126,7 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113190.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113189.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173113189.jpg"></div>
 
 標籤：屏東、景觀、香蕉樹、萬丹、奇景
 
@@ -124,11 +154,11 @@
 
 民眾如需前往，應做好防蚊措施，如穿著淺色長袖衣褲、皮膚裸露處塗抹政府機關核可的防蚊藥劑、住在有紗窗、紗門或空調的房舍等。自流行地區返國後，無論是否出現疑似症狀，男性在3個月內及女性在2個月內均應使用保險套，採取安全性行為，或避免性行為，男性之性伴侶若為孕婦，則性行為時應戴保險套或避免性行為至性伴侶分娩。另請落實自主防蚊措施至少3週，暫緩捐血至少1個月。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdc%2F6e%2F8f%2F08%2Fdc6e8f0837597ba31592a6665ed4d24e.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/dc/6e/8f/08/dc6e8f0837597ba31592a6665ed4d24e.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc6%2F0c%2Fe6%2F8b%2Fc60ce68b3e16838d00a630316e0c4052.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/c6/0c/e6/8b/c60ce68b3e16838d00a630316e0c4052.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173112933.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173112933.jpg"></div>
 
 標籤：蚊子、台中、防蚊、疾管署、茲卡病毒、咬人狗坑
 
@@ -146,29 +176,29 @@
 
 《女俠俱樂部》陳亞蘭率徒弟踢館《天才衝衝衝》
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffe%2F38%2F35%2F3a%2Ffe38353a857ae53b06e23ada6a3062f6.webp&q=1" alt="《女俠俱樂部》陳亞蘭率徒弟踢館《天才衝衝衝》"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/fe/38/35/3a/fe38353a857ae53b06e23ada6a3062f6.webp" alt="《女俠俱樂部》陳亞蘭率徒弟踢館《天才衝衝衝》"></div>
 
 在「急中生字ㄅㄆㄇ（演技默契版）」單元中， 城城隊率先搶攻並抽到「台灣名人」題型， 不料卻接連幾輪節節敗退， 關鍵時刻全隊決定派出金鐘視帝莊凱勛力挽狂瀾！只見莊凱勛抽到「 ㄊ」字開頭，賣力比出塔羅占卜手勢想提示「國師唐綺陽」， 無奈演得太抽象，隊友依舊看得霧煞煞，讓全隊哀聲連連直呼「 太難了」。緊接著輪到乃乃隊上場， 歌仔戲天王陳亞蘭首次挑戰比手畫腳，面對「ㄒ」開頭且「 住在水裡的」提示，她直接神還原吃蝦子的畫面， 與隊友徐凱希心靈相通秒速答對，讓凱希興奮直呼：「 剝蝦我秒懂耶！」一旁的徐乃麟見狀也技癢難耐， 積極跳出來親自教學該如何演繹「蝦子」，逗得陳亞蘭笑回：「好！ 我第二季再來演！」
 
 莊凱勛(右)與Dora謝雨芝(左)錄影現場大秀歌仔戲基本功
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb5%2F69%2F7e%2F51%2Fb5697e516fccfcbe10167fd804ef474e.webp&q=1" alt="莊凱勛(右)與Dora謝雨芝(左)錄影現場大秀歌仔戲基本功"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b5/69/7e/51/b5697e516fccfcbe10167fd804ef474e.webp" alt="莊凱勛(右)與Dora謝雨芝(左)錄影現場大秀歌仔戲基本功"></div>
 
 《女俠俱樂部》陳亞蘭(右)率徒弟莊凱勛(左)踢館《天才衝衝衝》
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2F1e%2F16%2Fcf%2F891e16cfb866326fbf90ca3dc32c4357.webp&q=1" alt="《女俠俱樂部》陳亞蘭(右)率徒弟莊凱勛(左)踢館《天才衝衝衝》"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/89/1e/16/cf/891e16cfb866326fbf90ca3dc32c4357.webp" alt="《女俠俱樂部》陳亞蘭(右)率徒弟莊凱勛(左)踢館《天才衝衝衝》"></div>
 
 最新一集除了《女俠俱樂部》三位重量級嘉賓，更邀請到何妤玟、 徐小可、蔣偉文、余秉諺、馬國弼、周宜霈、夏宇禾、香蕉、 凱蒂等人同場競賽，挑戰反應力與腦力極限。進入「天才藏頭詩」 單元，徐乃麟一開場便老調重彈笑說：「藏頭蝨就要打藥啦！」 此話一出立刻引發全場混亂，巫苡萱激動打斷並提醒觀眾留言反饋： 「我們在這單元提『頭蝨』已經 7749 次了！」 曾國城也忍不住笑問：「你為什麼對頭蝨念念不忘？」 徐乃麟則理直氣壯笑回：「因為你們這一代不知道頭蝨 …… 」 話還沒說完，籃籃和巫苡萱再度激動大喊「又來了」， 連場外工作人員都忍不住無情發聲吐槽：「沒關係讓他講吧！ 我們再剪掉！」逗趣互動再度笑翻全場。最逗趣、 最歡樂的益智綜藝就在《天才衝衝衝》，請鎖定本週六晚間 10 點華 視主頻。
 
 徐乃麟(右3)一開場便老調重彈「頭蝨」引發全場爆笑
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0b%2F27%2F7b%2Ff5%2F0b277bf535e8790f3925bfe1e09e197e.webp&q=75" alt="徐乃麟(右3)一開場便老調重彈「頭蝨」引發全場爆笑"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/0b/27/7b/f5/0b277bf535e8790f3925bfe1e09e197e.webp" alt="徐乃麟(右3)一開場便老調重彈「頭蝨」引發全場爆笑"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff5%2Ff6%2F00%2Fa1%2Ff5f600a14c14519dd8b872e2505e1fb4.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f5/f6/00/a1/f5f600a14c14519dd8b872e2505e1fb4.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F14%2F9f%2F94%2F92%2F149f94920c8c25a0ab2423e96b3d7638.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/14/9f/94/92/149f94920c8c25a0ab2423e96b3d7638.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109546.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109546.jpg"></div>
 
 標籤：天才衝衝衝、女俠俱樂部
 
@@ -238,11 +268,11 @@
 
 東北季風續影響 今迎風面濕涼.沿海強陣風
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113130.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113130.jpg"></div>
 
 國會「億元男」！ 顏寬恒擁69筆土地 任企業董事長
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113131.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113131.jpg&q=1"></div>
 
 民眾黨發函北大要任教資料 沈伯洋：如白色恐怖
 
@@ -274,11 +304,11 @@
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113172.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113172.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113159.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173113159.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113144.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113144.jpg"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -306,9 +336,9 @@
 
 從萬人空巷的曼哈頓街道，就能看出Jalen Brunson，人氣有多高。他率領尼克隊，奪下1973年以來的首座冠軍，拿到18票、擠下9票的梅西，成為第6位拿到這個獎項的NBA球員。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611293106555.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611293106555.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112909.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112909.jpg"></div>
 
 標籤：美國、職業、足球、大聯盟、梅西
 
@@ -318,25 +348,25 @@
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp" alt="放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113209.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173113209.jpg"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -416,11 +446,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 泰國將收450泰銖入境費 地方觀光業者憂衝擊馬來西亞客源
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/be/6a/22/c6/be6a22c6595e8a99e68790c061a55ca6.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098709.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098709.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098708.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098708.jpg"></div>
 
 標籤：配音、教育、文化、華視新聞雜誌、台語、影片、水電、訊息
 
@@ -440,11 +470,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113209.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173113209.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113206.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173113206.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -466,7 +496,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113094.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113142.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113142.jpg"></div>
 
 標籤：雲林、斗六、果園、台鐵、鐵道、失火
 
@@ -508,15 +538,15 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 藍委提議每人普發1萬元「石油津貼」 主計長：先以凍漲為主
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -538,10 +568,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc6%2F0c%2Fe6%2F8b%2Fc60ce68b3e16838d00a630316e0c4052.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112916.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112916.jpg"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

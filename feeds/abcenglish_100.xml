@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T18:43:53+00:00</updated>
+  <updated>2026-12-17T19:39:49+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,145 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/what-happens-if-you-did-not-get-the-atar-you-need/107500088</id>
+    <title>What to do if you did not get the ATAR result you were hoping for</title>
+    <updated>2026-12-17T19:39:49+00:00</updated>
+    <author>
+      <name>Mae Argent</name>
+    </author>
+    <content type="html"><![CDATA[<p>While for some students ATAR may not be important, for others it is a requirement for their desired degree. Here's what you can do if you did not get the score you need.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/what-happens-if-you-did-not-get-the-atar-you-need/107500088"/>
+    <summary>While for some students ATAR may not be important, for others it is a requirement for their desired degree. Here's what you can do if you did not get the score you need.</summary>
+    <category term="Higher Education"/>
+    <published>2026-12-17T19:39:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/cricket-australia-new-zealand-second-test-adelaide-oval-day-two/107514876</id>
+    <title>Aussies back 'freak of nature' Starc against NZ despite injury scare</title>
+    <updated>2026-12-17T19:38:45+00:00</updated>
+    <content type="html"><![CDATA[<p>Australia will again pin its hopes on Mitchell Starc to crack New Zealand, despite the veteran quick collapsing to the turf on day one in Adelaide.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/cricket-australia-new-zealand-second-test-adelaide-oval-day-two/107514876"/>
+    <summary>Australia will again pin its hopes on Mitchell Starc to crack New Zealand, despite the veteran quick collapsing to the turf on day one in Adelaide.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-17T19:38:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/byron-cancer-fraud-victim-scam-fundraiser-gofundme/107498630</id>
+    <title>Scammers use teen's cancer videos for fake fundraiser</title>
+    <updated>2026-12-17T19:36:22+00:00</updated>
+    <author>
+      <name>Elloise Farrow-Smith</name>
+    </author>
+    <content type="html"><![CDATA[<p>Cybercriminals have reused videos from a legitimate fundraising campaign for a teenager with brain cancer to redirect tens of thousands of dollars in donations to a scam page.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/byron-cancer-fraud-victim-scam-fundraiser-gofundme/107498630"/>
+    <summary>Cybercriminals have reused videos from a legitimate fundraising campaign for a teenager with brain cancer to redirect tens of thousands of dollars in donations to a scam page.</summary>
+    <category term="Scams and Fraud"/>
+    <category term="Cancer"/>
+    <category term="Brain Tumour"/>
+    <category term="Young People"/>
+    <published>2026-12-17T19:36:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/st-kilda-three-vehicle-collision/107514854</id>
+    <title>Man dies in St Kilda three-car collision, pedestrian dies in south-west Victoria</title>
+    <updated>2026-12-17T19:33:14+00:00</updated>
+    <author>
+      <name>Alex Sinnott</name>
+    </author>
+    <content type="html"><![CDATA[<p>A man has died in a three-car collision in Melbourne's inner suburbs while a pedestrian has died in a separate incident in south-west Victoria.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/st-kilda-three-vehicle-collision/107514854"/>
+    <summary>A man has died in a three-car collision in Melbourne's inner suburbs while a pedestrian has died in a separate incident in south-west Victoria.</summary>
+    <category term="Accidents and Emergency Incidents"/>
+    <published>2026-12-17T19:33:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/japan-shelves-plans-to-alter-nuclear-ban/107499178</id>
+    <title>Japan drops controversial plan to alter strict nuclear weapons ban</title>
+    <updated>2026-12-17T19:28:12+00:00</updated>
+    <author>
+      <name>Natalie Whiting</name>
+    </author>
+    <content type="html"><![CDATA[<p>Amid rising regional tensions Japan's government backs away from a plan to alter laws so US nuclear-armed ships could make port calls.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/japan-shelves-plans-to-alter-nuclear-ban/107499178"/>
+    <summary>Amid rising regional tensions Japan's government backs away from a plan to alter laws so US nuclear-armed ships could make port calls.</summary>
+    <category term="Nuclear Weapons"/>
+    <category term="Unrest, Conflict and War"/>
+    <category term="World Politics"/>
+    <category term="Defence and National Security"/>
+    <published>2026-12-17T19:28:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/nt-child-protection-court-lodgements-surge-65-per-cent/107506246</id>
+    <title>Warnings of rushed decisions, swamped courts amid NT child protection surge</title>
+    <updated>2026-12-17T19:25:57+00:00</updated>
+    <author>
+      <name>Carly Williams</name>
+    </author>
+    <content type="html"><![CDATA[<p>Northern Territory courts have seen a 65 per cent surge in care and protection applications for children compared to this time last year. Aboriginal legal groups say courts are swamped, decisions are being rushed and children are being removed without fair process.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/nt-child-protection-court-lodgements-surge-65-per-cent/107506246"/>
+    <summary>Northern Territory courts have seen a 65 per cent surge in care and protection applications for children compared to this time last year. Aboriginal legal groups say courts are swamped, decisions are being rushed and children are being removed without fair process.</summary>
+    <category term="Children"/>
+    <published>2026-12-17T19:25:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/david-jones-store-closure-prompts-questions-about-magic-cave/107513548</id>
+    <title>David Jones store closure prompts fears for 130-year-old Magic Cave</title>
+    <updated>2026-12-17T19:11:29+00:00</updated>
+    <author>
+      <name>Daniel Keane, Eva Blandis, and Bethanie Alderson</name>
+    </author>
+    <content type="html"><![CDATA[<p>The future of the 130-year-old Magic Cave is uncertain following the announcement that the David Jones outlet in Adelaide's Rundle Mall is among four more stores that will close across the country.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/david-jones-store-closure-prompts-questions-about-magic-cave/107513548"/>
+    <summary>The future of the 130-year-old Magic Cave is uncertain following the announcement that the David Jones outlet in Adelaide's Rundle Mall is among four more stores that will close across the country.</summary>
+    <category term="Christmas"/>
+    <category term="Community and Cultural Events"/>
+    <category term="Retail Industry"/>
+    <published>2026-12-17T19:11:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/historic-church-uncertain-st-andrews-mount-gambier-spire/107500640</id>
+    <title>Historic church faces uncertain future as spire crumbles</title>
+    <updated>2026-12-17T19:05:12+00:00</updated>
+    <author>
+      <name>Josh Brine, Becc Bird, and Sam Bradbrook</name>
+    </author>
+    <content type="html"><![CDATA[<p>Its congregation has been gone for nearly a year, and it is still not clear what the future holds for the 155-year-old Gothic-inspired Mount Gambier church.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/historic-church-uncertain-st-andrews-mount-gambier-spire/107500640"/>
+    <summary>Its congregation has been gone for nearly a year, and it is still not clear what the future holds for the 155-year-old Gothic-inspired Mount Gambier church.</summary>
+    <category term="Religion"/>
+    <category term="Urban Development and Planning"/>
+    <category term="Architecture"/>
+    <category term="History"/>
+    <category term="Monument and Heritage Site"/>
+    <published>2026-12-17T19:05:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/migrant-woman-harasser-jailed-sexual-assault-melbourne-vic/107502538</id>
+    <title>Harasser jailed, compensation ordered in 'rare' result for migrant worker</title>
+    <updated>2026-12-17T19:01:13+00:00</updated>
+    <author>
+      <name>Alexandra Alvaro</name>
+    </author>
+    <content type="html"><![CDATA[<p>Alisha's former boss, Fortunato "Frank" Bruzzese, was sentenced to five months behind bars after pleading guilty to sexual assault charges, in a "rare" result for migrant women.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/migrant-woman-harasser-jailed-sexual-assault-melbourne-vic/107502538"/>
+    <summary>Alisha's former boss, Fortunato "Frank" Bruzzese, was sentenced to five months behind bars after pleading guilty to sexual assault charges, in a "rare" result for migrant women.</summary>
+    <category term="Courts"/>
+    <category term="Sexual Offences"/>
+    <published>2026-12-17T19:01:13+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-18/satellites-show-chinas-mega-hydro-facility-yarlung-tsangpo/107500860</id>
-    <title>High in the Himalayas, China’s next mega hydro facility takes shape</title>
+    <title>High in the Himalayas, China's next mega hydro facility takes shape</title>
     <updated>2026-12-17T18:43:53+00:00</updated>
     <author>
       <name>Mark Doman and Katia Shatoba</name>
@@ -138,20 +275,6 @@
     <published>2026-12-17T18:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/what-will-2027-look-like-for-albanese-taylor-hanson/107511186</id>
-    <title>Not even AI can tell us what 2027 will hold for Albanese, Taylor and Hanson</title>
-    <updated>2026-12-17T18:00:00+00:00</updated>
-    <author>
-      <name>Michelle Grattan</name>
-    </author>
-    <content type="html"><![CDATA[<p>As Christmas looms, the PM is deeply unpopular, Taylor is daring to hope and Hanson is still terrifying the major parties.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/what-will-2027-look-like-for-albanese-taylor-hanson/107511186"/>
-    <summary>As Christmas looms, the PM is deeply unpopular, Taylor is daring to hope and Hanson is still terrifying the major parties.</summary>
-    <category term="Federal Government"/>
-    <published>2026-12-17T18:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-18/more-than-half-of-public-housing-evictions-in-wa-indigenous/107460648</id>
     <title>More than half of public housing evictions in WA are Indigenous tenants</title>
     <updated>2026-12-17T18:00:00+00:00</updated>
@@ -168,21 +291,6 @@
     <published>2026-12-17T18:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/global-leaders-on-ai-regulation-g20-summit-warnings/107510384</id>
-    <title>World leaders deliver dire AI warnings in push for global regulation</title>
-    <updated>2026-12-17T18:00:00+00:00</updated>
-    <author>
-      <name>Annika Burgess</name>
-    </author>
-    <content type="html"><![CDATA[<p>The US rejected global AI guardrails but these world leaders are alarmed by the risks to humanity if the technology goes unregulated.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/global-leaders-on-ai-regulation-g20-summit-warnings/107510384"/>
-    <summary>The US rejected global AI guardrails but these world leaders are alarmed by the risks to humanity if the technology goes unregulated.</summary>
-    <category term="AI"/>
-    <category term="World Politics"/>
-    <published>2026-12-17T18:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-18/uk-police-probe-death-of-sydney-man-luke-favaloro/107445168</id>
     <title>UK police not probing death of 35yo Sydney man 'seriously', inquest told</title>
     <updated>2026-12-17T18:00:00+00:00</updated>
@@ -194,23 +302,6 @@
     <link href="https://www.abc.net.au/news/2026-12-18/uk-police-probe-death-of-sydney-man-luke-favaloro/107445168"/>
     <summary>The father of Australian man Luke Favaloro, who was found dead at his London home more than seven months ago, tells a coronial inquest he has lost faith in the police investigation.</summary>
     <category term="Police"/>
-    <published>2026-12-17T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394</id>
-    <title>Coles' November breach believed to be first known AI-assisted hack</title>
-    <updated>2026-12-17T18:00:00+00:00</updated>
-    <author>
-      <name>Cam Wilson</name>
-    </author>
-    <content type="html"><![CDATA[<p>A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"/>
-    <summary>A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.</summary>
-    <category term="Cyber Security"/>
-    <category term="Supermarkets"/>
-    <category term="Cyber Crime"/>
-    <category term="AI"/>
     <published>2026-12-17T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -237,8 +328,54 @@
     <published>2026-12-17T18:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394</id>
+    <title>Australia's first known AI-assisted hack hit Coles harder than reported</title>
+    <updated>2026-12-17T18:00:00+00:00</updated>
+    <author>
+      <name>Cam Wilson</name>
+    </author>
+    <content type="html"><![CDATA[<p>A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"/>
+    <summary>A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.</summary>
+    <category term="Cyber Security"/>
+    <category term="Supermarkets"/>
+    <category term="Cyber Crime"/>
+    <category term="AI"/>
+    <published>2026-12-17T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/what-will-2027-look-like-for-albanese-taylor-hanson/107511186</id>
+    <title>Not even AI can tell us what 2027 will hold for Albanese, Taylor and Hanson</title>
+    <updated>2026-12-17T18:00:00+00:00</updated>
+    <author>
+      <name>Michelle Grattan</name>
+    </author>
+    <content type="html"><![CDATA[<p>As Christmas looms, the PM is deeply unpopular, Taylor is daring to hope and Hanson is still terrifying the major parties.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/what-will-2027-look-like-for-albanese-taylor-hanson/107511186"/>
+    <summary>As Christmas looms, the PM is deeply unpopular, Taylor is daring to hope and Hanson is still terrifying the major parties.</summary>
+    <category term="Federal Government"/>
+    <published>2026-12-17T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/global-leaders-on-ai-regulation-g20-summit-warnings/107510384</id>
+    <title>World leaders warn of AI 'catastrophe' within months</title>
+    <updated>2026-12-17T18:00:00+00:00</updated>
+    <author>
+      <name>Annika Burgess</name>
+    </author>
+    <content type="html"><![CDATA[<p>The US rejected global AI guardrails but these world leaders are alarmed by the risks to humanity if the technology goes unregulated.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/global-leaders-on-ai-regulation-g20-summit-warnings/107510384"/>
+    <summary>The US rejected global AI guardrails but these world leaders are alarmed by the risks to humanity if the technology goes unregulated.</summary>
+    <category term="AI"/>
+    <category term="World Politics"/>
+    <published>2026-12-17T18:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-18/burnham-plans-to-abolish-house-of-lords/107514810</id>
-    <title>UK PM Andy Burnham unveils plan to abolish unelected House of Lords</title>
+    <title>Burnham unveils plan to abolish unelected House of Lords</title>
     <updated>2026-12-17T17:00:04+00:00</updated>
     <content type="html"><![CDATA[<p>The UK's upper chamber, which comprises unelected political appointees, experts and Church of England bishops, could be replaced by an elected senate.
 </p>]]></content>
@@ -262,150 +399,5 @@
     <summary>At least 33 bodies have been recovered from the coal mine in West Bengal but the dangerous operation to retrieve miners still trapped underground continues.</summary>
     <category term="Mining Accidents and Incidents"/>
     <published>2026-12-17T16:35:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/epstein-vote-override-veto/107514596</id>
-    <title>US House overrides Trump veto of Epstein bill, as president digs in</title>
-    <updated>2026-12-17T15:49:13+00:00</updated>
-    <author>
-      <name>Thomas Morgan</name>
-    </author>
-    <content type="html"><![CDATA[<p>The US president is vowing to block a measure by US congress that the constitution says cannot be stopped, setting up yet another high-stakes showdown over the deceased sex offender.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/epstein-vote-override-veto/107514596"/>
-    <summary>The US president is vowing to block a measure by US congress that the constitution says cannot be stopped, setting up yet another high-stakes showdown over the deceased sex offender.</summary>
-    <category term="World Politics"/>
-    <category term="Law, Crime and Justice"/>
-    <published>2026-12-17T15:49:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502</id>
-    <title>EU fines TikTok $3 billion over harmful addictive designs</title>
-    <updated>2026-12-17T12:15:34+00:00</updated>
-    <content type="html"><![CDATA[<p>The European Commission singled out TikTok design features such as the infinite scroll, auto play, short videos and highly personalised feeds.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502"/>
-    <summary>The European Commission singled out TikTok design features such as the infinite scroll, auto play, short videos and highly personalised feeds.</summary>
-    <category term="Social Media"/>
-    <category term="Consumer Protection"/>
-    <category term="Internet Culture"/>
-    <category term="Business and Industry Regulation"/>
-    <published>2026-12-17T12:15:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/kalani-brooks-assault-charge-country-football/107514326</id>
-    <title>Country footy player admits coward punching opponent</title>
-    <updated>2026-12-17T10:00:24+00:00</updated>
-    <author>
-      <name>Gabrielle Becerra Mellet</name>
-    </author>
-    <content type="html"><![CDATA[<p>Kalani Brooks has pleaded guilty to assault occasioning bodily harm over the on-field attack, which also left him with a mammoth 32-week suspension.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/kalani-brooks-assault-charge-country-football/107514326"/>
-    <summary>Kalani Brooks has pleaded guilty to assault occasioning bodily harm over the on-field attack, which also left him with a mammoth 32-week suspension.</summary>
-    <category term="Assault"/>
-    <category term="Courts"/>
-    <published>2026-12-17T10:00:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/pfas-forever-chemicals-fish-warning-townsville-queensland/107510224</id>
-    <title>Seafood from popular fishing spots too contaminated to eat, doctors warn</title>
-    <updated>2026-12-17T09:34:36+00:00</updated>
-    <author>
-      <name>Chloe Chomicki and Emily Anderson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Residents of Australia's largest defence city are being warned that seafood from some popular fishing spots is contaminated with PFAS.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/pfas-forever-chemicals-fish-warning-townsville-queensland/107510224"/>
-    <summary>Residents of Australia's largest defence city are being warned that seafood from some popular fishing spots is contaminated with PFAS.</summary>
-    <category term="Water Pollution"/>
-    <category term="Fishing and Aquaculture Industry"/>
-    <category term="Environmental Health"/>
-    <category term="Defence Forces"/>
-    <published>2026-12-17T09:34:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604</id>
-    <title>Philippines Senate convicts vice-president over unexplained wealth</title>
-    <updated>2026-12-17T09:15:11+00:00</updated>
-    <author>
-      <name>Tim Swanston</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Philippines Senate has convicted Vice-President Sara Duterte, crushing her bid to become president in 2028.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"/>
-    <summary>The Philippines Senate has convicted Vice-President Sara Duterte, crushing her bid to become president in 2028.</summary>
-    <category term="Courts"/>
-    <category term="World Politics"/>
-    <published>2026-12-17T09:15:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/australia-new-zealand-second-test-day-one-analysis/107514280</id>
-    <title>Carey's keeping elevates Australia when its bowling couldn't in Adelaide</title>
-    <updated>2026-12-17T08:47:14+00:00</updated>
-    <author>
-      <name>Russell Jackson</name>
-    </author>
-    <content type="html"><![CDATA[<p>On another day of hard graft for the Australian bowling unit, Alex Carey shows that wicketkeepers can be difference-makers too.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/australia-new-zealand-second-test-day-one-analysis/107514280"/>
-    <summary>On another day of hard graft for the Australian bowling unit, Alex Carey shows that wicketkeepers can be difference-makers too.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-17T08:47:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/whalers-way-rocket-site-on-eyre-peninsula-set-for-take-off-/107512282</id>
-    <title>Controversial Whalers Way rocket site on Eyre Peninsula set for take-off</title>
-    <updated>2026-12-17T08:20:26+00:00</updated>
-    <author>
-      <name>Jodie Hamilton</name>
-    </author>
-    <content type="html"><![CDATA[<p>Controversial Whalers Way rocket site on Eyre Peninsula approved and could deliver 1,400 jobs to the state despite opposition from environmentalists, surfers and bird enthusiasts.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/whalers-way-rocket-site-on-eyre-peninsula-set-for-take-off-/107512282"/>
-    <summary>Controversial Whalers Way rocket site on Eyre Peninsula approved and could deliver 1,400 jobs to the state despite opposition from environmentalists, surfers and bird enthusiasts.</summary>
-    <category term="Space"/>
-    <category term="Space Exploration"/>
-    <category term="Spacecraft"/>
-    <category term="Environmental Impacts"/>
-    <category term="Environment"/>
-    <category term="Birds"/>
-    <category term="Animals"/>
-    <category term="Nature Reserves"/>
-    <category term="Nature"/>
-    <category term="Regional Development and Planning"/>
-    <published>2026-12-17T08:20:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/forrest-wa-weirs-dismissed-over-fears-for-sacred-serpent/107513646</id>
-    <title>Billionaire suffers renewed setback over plans to alter Pilbara river</title>
-    <updated>2026-12-17T08:20:04+00:00</updated>
-    <author>
-      <name>Alistair Bates</name>
-    </author>
-    <content type="html"><![CDATA[<p>A tribunal has knocked back the most recent bid by the mining billionaire to alter the Ashburton River on his holdings at Minderoo Station in the Pilbara.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/forrest-wa-weirs-dismissed-over-fears-for-sacred-serpent/107513646"/>
-    <summary>A tribunal has knocked back the most recent bid by the mining billionaire to alter the Ashburton River on his holdings at Minderoo Station in the Pilbara.</summary>
-    <category term="Indigenous Culture"/>
-    <category term="Beef Cattle Farming"/>
-    <category term="Rivers"/>
-    <published>2026-12-17T08:20:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/australia-new-zealand-adelaide-oval-test-day-one-quick-hits/107511074</id>
-    <title>Quick hits: NZ skipper forgets his teammate's name and Carey clips an umpire</title>
-    <updated>2026-12-17T08:02:28+00:00</updated>
-    <author>
-      <name>Jon Healy</name>
-    </author>
-    <content type="html"><![CDATA[<p>New Zealand makes enough changes to confuse captain Tom Latham, while Alex Carey blindsides an umpire with his throw and Mitchell Starc loses his radar. Here are the quick hits from day one of the second trans-Tasman Test in Adelaide.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/australia-new-zealand-adelaide-oval-test-day-one-quick-hits/107511074"/>
-    <summary>New Zealand makes enough changes to confuse captain Tom Latham, while Alex Carey blindsides an umpire with his throw and Mitchell Starc loses his radar. Here are the quick hits from day one of the second trans-Tasman Test in Adelaide.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-17T08:02:28+00:00</published>
   </entry>
 </feed>

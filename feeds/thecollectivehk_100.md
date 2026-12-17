@@ -104,21 +104,21 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 ---
 ### 蔡天鳳案｜鄺港傑上訴　謀殺罪成三父子皆上訴
 
-*2026-12-17 13:23｜更新：2026-12-17 13:25｜集誌社記者*
+*2026-12-17 13:23｜更新：2026-12-17 15:32｜集誌社記者*
 
 28 歲女模特兒、譚仔米線創辦人媳婦蔡天鳳 2023 年被殺害並碎屍案，她的前夫鄺港智、前家翁鄺球及前大伯鄺港傑早前被裁定謀殺罪成。繼鄺球、鄺港智日前提出上訴後，鄺港傑亦已就定罪及刑期提上訴，司法機構網頁暫未顯示相關排期聆訊。
 
 鄺港智、鄺球及鄺港傑被控謀殺及阻止合法埋葬屍體，三人均否認謀殺罪。案件本月初在高等法院審結，陪審團裁定三人謀殺罪成，其中前家翁鄺球及前大伯鄺港傑被陪審團一致裁定罪成、前夫鄺港智則被以 7:1 裁定罪成，暫委法官祁彥輝依例判處三人終身監禁。司法機構資料顯示，三被告均已就定罪及刑期提出上訴，案件暫未排期聆訊。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217053007im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/choikwong.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217192437im_/https:/thecollectivehk.com/wp-content/uploads/2026/11/choikwong.jpeg?w=800&quality=75"></div>
 
 祁官在月初判刑時曾指，鄺球作為整個謀殺計劃背後的主要推手，聯同兩名兒子計劃殺死蔡天鳳，而兩人願意參與。控方案情指是鄺港智在車上以鎚仔攻擊蔡天鳳的頭部殺死她，再由鄺球、鄺港傑負責處理屍體，但官指在法庭眼中由誰落手殺人並無分別，因三人都有份。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217053007im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.55.21-2.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217192437im_/https:/thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.55.21-2.jpeg?w=800&quality=75"></div>
 
 雙方同意案情顯示鄺港傑在案發前購買該鎚仔、索帶、膠箱、手套等，其中膠箱最終被鄺球及鄺港傑用以搬運蔡天鳳的屍體。鄺港傑作供時解釋鎚仔、索帶、繩索等是打算用以協助父親在龍尾村新居架設圍欄，多次強調自己在案發當日跟從鄺球指示行事；又曾形容自己與蔡天鳳情同兄妹。
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217053007im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Screenshot-2026-10-21-at-1.02.04-PM.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217192437im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Screenshot-2026-10-21-at-1.02.04-PM.jpeg?w=800&quality=75"></div>
 
 官在判刑時指是鄺球計劃肢解、叫鄺港傑買工具，令到肢解計劃付諸實行，鄺港傑協助購買的物品用於肢解或放置屍體，以及掩蓋殘肢被煮時的氣味、清理單位。官稱不認為他有親身參與肢解、亦沒有提議肢解，但有做其父鄺球想他做的事，例如在肢解房間鋪帆布及清潔工作。鄺港傑就阻止合法埋葬屍體罪被判囚五年半，與終身監禁同期執行。
 
@@ -232,6 +232,8 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 
 政府投入逾 1.6 億元營運的「一邦國際網上仲調中心」， KPI 不達標、收入不如預期 ，《集誌社》訪問其名冊上的調解員，拆解「死因」。 6 名受訪調解員中，有 4 人加入名冊近兩年仍「零接案」；曾接案的調解員則批評，一邦沒開拓商業市場，依靠調解員「義務」處理街坊滲水糾紛，質疑其定位「高不成、低不就」難自負盈虧，「唔知會唔會成為第二個郵局？」 有知情人士指業界流傳律政司或許「一邦」開刀，內部亦擔心用盡資助後就要結業。專門研究爭議解決的英國學者易知恩表示，從有限的業績數據來看，一邦營運似乎不太成功，看來「工作不夠積極」，建議管理層加強宣傳免浪費公帑。一邦則指，新冠疫情令平台發展受影響，而線上爭議解決在港屬「嶄新服務」，培養用家習慣需時，形容近年「發展軌跡持續向上」。
 
+<div align="center"><img src="http://web.archive.org/web/20261217192437im_/https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00151-1024x683.jpeg"></div>
+
 港府近年大力推動香港成「調解之都」，如撥款逾 4.6 億元將舊灣仔警署改建為國際調解院。較鮮為人認知的是，政府亦撥款逾 1.6 億元支持調解平台「一邦」的營運。
 
 獲 1.6 億元公帑資助、成立已 9 年「一邦」多個調解、仲裁項目 KPI 不達標，機構近年不再公布接案數字，稱要考慮多元指標，又強調截至今處理超過 100 宗免費滲水調解案。公司調解和仲裁平台投入運作第 7 年，一邦名冊上現有近 200 名調解員，《集誌社》早前隨機致電 31 名在履歷附上電話的調解員，其中 6 人願意匿名受訪；6 人中，有 4 人從未透過一邦接案、只有兩人曾處理包括義務性質的少量案件。
@@ -241,6 +243,8 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 具仲裁法學碩士學歷的 X 女士，在 2023 年成為一邦調解員，她表示至今僅獲一邦分派個位數字的調解案件，當中包括義務處理滲水糾紛，以及收費的商業調解案；她同是一邦的仲裁員，但未曾接手過仲裁案。X 表示，滲水案本應線上洽談，但她親自登門找當事人，「不斷聽佢呻」；起初僵持不下的客戶和鄰居，經調解後願意簽和解協議、「一個仙都唔使畀」。X 引述客戶其後向政府部門寫感謝信，稱讚調解有用。
 
 她透露，在另一宗收費的調解案，一邦給予 5000 港元作為 4 小時調解經費、即平均每小時 1250 元，較市價每小時約 3000 元低近六成，自己是「捱義氣幫手」。她認為，一邦有條件取代坊間良莠不齊的調解中心，但若調解員繼續做義工或「食友情價」，而一邦接案量維持不變，相信難自負盈虧。
+
+<div align="center"><img src="http://web.archive.org/web/20261217192437im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20261012-%E7%B0%A1%E6%A8%B8%E6%88%BF%E8%AA%BF%E8%A7%A3%E5%B9%B3%E5%8F%B0-edited-1024x683.jpeg"></div>
 
 繼推出滲漏義務調解服務，一邦今年 10 月推計劃免費調解涉簡樸房的糾紛。有調解員指一邦依賴調解員做「免費勞工」。（一邦相片）
 
@@ -252,6 +256,8 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 
 X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁庭競爭，另一方面未開拓小市民和中小企的調解市場，「眼見依間機構浪費納稅人錢咁長時間，我實在擔心又無奈」。記者曾以電話及電郵向一邦主席蘇紹聰查詢，截稿前未獲回覆。
 
+<div align="center"><img src="http://web.archive.org/web/20261217192437im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20260327%E4%BC%81%E6%A5%AD%E5%87%BA%E6%B5%B7-1024x683.jpeg"></div>
+
 一邦名冊上的調解員批評公司定位高不成低不就，引主席蘇紹聰（右二）曾批評郵局連年虧損，質疑一邦會否成「第二個郵局」，強調管理層要改善經營策略。（一邦相片）
 
 擁有法律背景的 Y 小姐亦曾在一邦義務接手一宗滲水案，她無使用電子設備協助調解，而是面對面洽談，經過 3 小時調解說服客戶撤回小額錢債審裁處的訴訟，雙方和解節省法律成本。她認為，一邦依賴調解員做「免費勞工」，加上疫情後網上調解需求不大，一邦的市場受眾有限。
@@ -261,6 +267,8 @@ X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁
 調解資歷較淺的 B 先生，曾於 2025 年參與一邦線上調解員培訓課程，是第二屆受訓學員。他形容一邦平台提供即時翻譯、電子簽名系統等配套，「非常專業」，但定位不及其他機構、如如專責金錢爭議的金融糾紛調解中心（FDRC）清晰。
 
 本身已在 FDRC、土地審裁處調解員名冊上的 C 先生，指兩個平台每年分發約一至兩宗調解案，唯獨一邦從未派案；具測量業背景的他表示，建築工程合約常常列明，由測量師學會調解員解決分歧，網上調解並不適用，或因此不符一邦的客源。
+
+<div align="center"><img src="http://web.archive.org/web/20261217192437im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20251212%E9%AB%94%E8%82%B2%E7%88%AD%E8%AD%B0%E5%B9%B3%E5%8F%B0-1024x683.jpeg"></div>
 
 一邦成立已八年，「業務」五花八門，涵蓋網上調解和仲裁、推「法律科技」服務等，今年為政府推動的「體育爭議解決先導計劃」提供基建和技術支援，有業界人士認為其定位不清晰。（一邦相片）
 
@@ -294,7 +302,7 @@ X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261216115925im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217192437im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
 
 標籤：一邦、調解之都
 
@@ -318,7 +326,7 @@ X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261216085053im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261216085053im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=60"></div>
 
 標籤：SaveLily事件
 
@@ -386,7 +394,7 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261216045304im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261216045304im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=70"></div>
 
 標籤：一邦、蘇紹聰、調解之都
 
@@ -408,7 +416,7 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261216044753im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217192438im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=1"></div>
 
 標籤：上訴、蔡天鳳案、鄺港智
 
@@ -456,6 +464,6 @@ KPI 不達標，自 2024 年以來，律政司回覆議員查詢時，更不再�
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261215192612im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fweb.archive.org%2Fweb%2F20261215192612im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 標籤：國際特赦組織、新疆報告

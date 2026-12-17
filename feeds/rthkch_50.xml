@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-18T02:27:00+08:00</updated>
+  <updated>2026-12-18T03:20:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -10,6 +10,26 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1881963-20261218.htm</id>
+    <title>英國計劃推動立法以民選參議院取代國會上議院</title>
+    <updated>2026-12-18T03:20:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>英國計劃推動立法以民選參議院取代國會上議院
+</p>
+<p>2026-12-18 HKT 03:20
+</p>
+<p align="center"><img alt="貝安德公布名為「英國希望」的十年發展計劃。（路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881963_1_20261218023854.jpg&q=75"/>
+</p>
+<p>貝安德公布名為「英國希望」的十年發展計劃。（路透社）
+</p>
+<p>英國首相貝安德宣布，英國政府將推動立法，以一個由各地區民選代表組成的參議院，取代現有的主要由終身及世襲貴族組成的國會上議院，根據下一次英國大選的投票結果產生參議院成員。 貝安德星期四在國會下議院公布名為「英國希望」的十年發展計劃，指計劃目的是提高公共服務效率，讓地方擁有更多決策權，減輕民眾負擔，為英國經濟增長創造條件。他說，在全國各地及所有民眾在國會獲得平等代表前，他不會停步。 保守黨批評計劃是破壞憲政，上議院議長警告，新方案可能會令兩個民選議院爭奪主導權。英王查理斯三世發言人表示，王室將與政府商討，如何在改革中保障上議院現有優勢。 編輯︰張萬燕
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1881963-20261218.htm"/>
+    <summary>英國首相貝安德宣布，英國政府將推動立法，以一個由各地區民選代表組成的參議院，取代現有的主要由終身及世襲貴族組成的國會上議院，根據下一次英國大選的投票結果產生參議院成員。 貝安德星期四在國會下議院公布名為「英國希望」的十年發展計劃，指計劃目的...</summary>
+    <published>2026-12-18T03:20:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1881962-20261218.htm</id>
     <title>普京稱歐洲渲染俄羅斯威脅論是為掩蓋自身發展問題</title>
@@ -967,23 +987,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1881900-20261217.htm"/>
     <summary>美國總統特朗普否決一項要求強制公開更多與已故富商愛潑斯坦案相關文件的法案。 白宮發表聲明，特朗普形容法案違憲，指司法部已經在不侵犯受害者私隱的前提下，公布了所有可公布的愛潑斯坦文件，又指法案會分散打擊犯罪的資源。 美國傳媒指出，特朗普的否決...</summary>
     <published>2026-12-17T16:37:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1881899-20261217.htm</id>
-    <title>恒指收市跌84點　公用股跌幅較大</title>
-    <updated>2026-12-17T11:40:16.080486+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>2026-12-17 HKT 16:36
-</p>
-<p align="center"><img alt="恒生指數在22000點以下徘徊，收市報21872點，跌84點。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881899_1_20261217163017.jpg&q=30"/>
-</p>
-<p>恒生指數在22000點以下徘徊，收市報21872點，跌84點。（港台圖片）
-</p>
-<p>港股偏軟，恒生指數在22000點以下徘徊，收市報21872點，跌84點，跌幅約0.4%，連跌3日，再創逾1年半新低，主板成交額縮減至約1504億元。 科技指數缺乏方向，收報3553點，跌2點。 公用股沽壓較大，長江基建及電能實業跌近3%或以上，中電跌逾2%。 重磅金融股個別發展，滙控跌逾1%，友邦升近1%。 編輯：方嘉莉
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1881899-20261217.htm"/>
-    <summary>港股偏軟，恒生指數在22000點以下徘徊，收市報21872點，跌84點，跌幅約0.4%，連跌3日，再創逾1年半新低，主板成交額縮減至約1504億元。 科技指數缺乏方向，收報3553點，跌2點。 公用股沽壓較大，長江基建及電能實業跌近3%或以...</summary>
-    <published>2026-12-17T16:36:00+08:00</published>
   </entry>
 </feed>

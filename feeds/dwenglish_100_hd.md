@@ -1,3 +1,23 @@
+### Israel-Syria security deal in high demand, but details still unclear
+
+*2026-12-17 19:32*
+
+This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.
+
+標籤：World
+
+
+---
+### US Congress overrides Trump's veto of Epstein files bill
+
+*2026-12-17 19:15*
+
+The vote in the Senate completes the bipartisan congressional rebuke of Donald Trump, after the House had overridden his veto. The votes are a clear sign of Trump's diminished influence in Washington.
+
+標籤：News
+
+
+---
 ### How much power does Germany's first AfD state premier have?
 
 *2026-12-17 17:18*
@@ -15,16 +35,6 @@ The AfD's Ulrich Siegmund is the first far-right head of government in Germany s
 Former German Transport Minister Andreas Scheuer has been found guilty of making false statements in connection with a failed scheme to charge foreign motorists highway tolls.
 
 標籤：Germany
-
-
----
-### US Congress overrides Trump's veto of Epstein files bill
-
-*2026-12-17 16:43*
-
-The vote in the Senate completes the bipartisan congressional rebuke of Donald Trump, after the House had overridden his veto. The votes are a clear sign of Trump's diminished influence in Washington.
-
-標籤：News
 
 
 ---
@@ -185,16 +195,6 @@ A dense fog cut visibility across Delhi, with the weather office warning of dens
 Per a media report, Chancellor Merz wants to remove protected status from more Syrian women and children. Elsewhere, the Bavarian state premier is having an audience with Pope Leo. DW has more.
 
 標籤：News
-
-
----
-### South African refugees in US live between hope and regret
-
-*2026-12-17 07:28*
-
-The US Refugee Admissions Program has drawn great controversy over the admission of white Afrikaners from South Africa. While some have chosen to return home, others are happy to press on with their new lives in the US.
-
-標籤：World
 
 
 ---

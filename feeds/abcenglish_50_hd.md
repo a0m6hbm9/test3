@@ -1,4 +1,94 @@
-### High in the Himalayas, China’s next mega hydro facility takes shape
+### What to do if you did not get the ATAR result you were hoping for
+
+*2026-12-17 19:39｜Mae Argent*
+
+While for some students ATAR may not be important, for others it is a requirement for their desired degree. Here's what you can do if you did not get the score you need.
+
+標籤：Higher Education
+
+
+---
+### Aussies back 'freak of nature' Starc against NZ despite injury scare
+
+*2026-12-17 19:38*
+
+Australia will again pin its hopes on Mitchell Starc to crack New Zealand, despite the veteran quick collapsing to the turf on day one in Adelaide.
+
+標籤：Cricket、Sport
+
+
+---
+### Scammers use teen's cancer videos for fake fundraiser
+
+*2026-12-17 19:36｜Elloise Farrow-Smith*
+
+Cybercriminals have reused videos from a legitimate fundraising campaign for a teenager with brain cancer to redirect tens of thousands of dollars in donations to a scam page.
+
+標籤：Scams and Fraud、Cancer、Brain Tumour、Young People
+
+
+---
+### Man dies in St Kilda three-car collision, pedestrian dies in south-west Victoria
+
+*2026-12-17 19:33｜Alex Sinnott*
+
+A man has died in a three-car collision in Melbourne's inner suburbs while a pedestrian has died in a separate incident in south-west Victoria.
+
+標籤：Accidents and Emergency Incidents
+
+
+---
+### Japan drops controversial plan to alter strict nuclear weapons ban
+
+*2026-12-17 19:28｜Natalie Whiting*
+
+Amid rising regional tensions Japan's government backs away from a plan to alter laws so US nuclear-armed ships could make port calls.
+
+標籤：Nuclear Weapons、Unrest, Conflict and War、World Politics、Defence and National Security
+
+
+---
+### Warnings of rushed decisions, swamped courts amid NT child protection surge
+
+*2026-12-17 19:25｜Carly Williams*
+
+Northern Territory courts have seen a 65 per cent surge in care and protection applications for children compared to this time last year. Aboriginal legal groups say courts are swamped, decisions are being rushed and children are being removed without fair process.
+
+標籤：Children
+
+
+---
+### David Jones store closure prompts fears for 130-year-old Magic Cave
+
+*2026-12-17 19:11｜Daniel Keane, Eva Blandis, and Bethanie Alderson*
+
+The future of the 130-year-old Magic Cave is uncertain following the announcement that the David Jones outlet in Adelaide's Rundle Mall is among four more stores that will close across the country.
+
+標籤：Christmas、Community and Cultural Events、Retail Industry
+
+
+---
+### Historic church faces uncertain future as spire crumbles
+
+*2026-12-17 19:05｜Josh Brine, Becc Bird, and Sam Bradbrook*
+
+Its congregation has been gone for nearly a year, and it is still not clear what the future holds for the 155-year-old Gothic-inspired Mount Gambier church.
+
+標籤：Religion、Urban Development and Planning、Architecture、History、Monument and Heritage Site
+
+
+---
+### Harasser jailed, compensation ordered in 'rare' result for migrant worker
+
+*2026-12-17 19:01｜Alexandra Alvaro*
+
+Alisha's former boss, Fortunato "Frank" Bruzzese, was sentenced to five months behind bars after pleading guilty to sexual assault charges, in a "rare" result for migrant women.
+
+標籤：Courts、Sexual Offences
+
+
+---
+### High in the Himalayas, China's next mega hydro facility takes shape
 
 *2026-12-17 18:43｜Mark Doman and Katia Shatoba*
 
@@ -78,16 +168,6 @@ What is it like to be unemployed right now? More than 100 readers told us about 
 
 
 ---
-### Not even AI can tell us what 2027 will hold for Albanese, Taylor and Hanson
-
-*2026-12-17 18:00｜Michelle Grattan*
-
-As Christmas looms, the PM is deeply unpopular, Taylor is daring to hope and Hanson is still terrifying the major parties.
-
-標籤：Federal Government
-
-
----
 ### More than half of public housing evictions in WA are Indigenous tenants
 
 *2026-12-17 18:00｜Ahmed Yussuf*
@@ -95,16 +175,6 @@ As Christmas looms, the PM is deeply unpopular, Taylor is daring to hope and Han
 New data shows more than half of all public housing evictions in Western Australia between 2018–2019 and 2023–2024 were Aboriginal and Torres Strait Islander households.
 
 標籤：Social Housing、Indigenous Australians、Housing Policy
-
-
----
-### World leaders deliver dire AI warnings in push for global regulation
-
-*2026-12-17 18:00｜Annika Burgess*
-
-The US rejected global AI guardrails but these world leaders are alarmed by the risks to humanity if the technology goes unregulated.
-
-標籤：AI、World Politics
 
 
 ---
@@ -118,16 +188,6 @@ The father of Australian man Luke Favaloro, who was found dead at his London hom
 
 
 ---
-### Coles' November breach believed to be first known AI-assisted hack
-
-*2026-12-17 18:00｜Cam Wilson*
-
-A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.
-
-標籤：Cyber Security、Supermarkets、Cyber Crime、AI
-
-
----
 ### Scientists tracking seabirds stumble across potential new surveillance weapon
 
 *2026-12-17 18:00｜Dana Kirimof*
@@ -138,7 +198,37 @@ Researchers who planted mini audio recorders on seabirds for conservation purpos
 
 
 ---
-### UK PM Andy Burnham unveils plan to abolish unelected House of Lords
+### Australia's first known AI-assisted hack hit Coles harder than reported
+
+*2026-12-17 18:00｜Cam Wilson*
+
+A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.
+
+標籤：Cyber Security、Supermarkets、Cyber Crime、AI
+
+
+---
+### Not even AI can tell us what 2027 will hold for Albanese, Taylor and Hanson
+
+*2026-12-17 18:00｜Michelle Grattan*
+
+As Christmas looms, the PM is deeply unpopular, Taylor is daring to hope and Hanson is still terrifying the major parties.
+
+標籤：Federal Government
+
+
+---
+### World leaders warn of AI 'catastrophe' within months
+
+*2026-12-17 18:00｜Annika Burgess*
+
+The US rejected global AI guardrails but these world leaders are alarmed by the risks to humanity if the technology goes unregulated.
+
+標籤：AI、World Politics
+
+
+---
+### Burnham unveils plan to abolish unelected House of Lords
 
 *2026-12-17 17:00*
 
@@ -155,93 +245,3 @@ The UK's upper chamber, which comprises unelected political appointees, experts 
 At least 33 bodies have been recovered from the coal mine in West Bengal but the dangerous operation to retrieve miners still trapped underground continues.
 
 標籤：Mining Accidents and Incidents
-
-
----
-### US House overrides Trump veto of Epstein bill, as president digs in
-
-*2026-12-17 15:49｜Thomas Morgan*
-
-The US president is vowing to block a measure by US congress that the constitution says cannot be stopped, setting up yet another high-stakes showdown over the deceased sex offender.
-
-標籤：World Politics、Law, Crime and Justice
-
-
----
-### EU fines TikTok $3 billion over harmful addictive designs
-
-*2026-12-17 12:15*
-
-The European Commission singled out TikTok design features such as the infinite scroll, auto play, short videos and highly personalised feeds.
-
-標籤：Social Media、Consumer Protection、Internet Culture、Business and Industry Regulation
-
-
----
-### Country footy player admits coward punching opponent
-
-*2026-12-17 10:00｜Gabrielle Becerra Mellet*
-
-Kalani Brooks has pleaded guilty to assault occasioning bodily harm over the on-field attack, which also left him with a mammoth 32-week suspension.
-
-標籤：Assault、Courts
-
-
----
-### Seafood from popular fishing spots too contaminated to eat, doctors warn
-
-*2026-12-17 09:34｜Chloe Chomicki and Emily Anderson*
-
-Residents of Australia's largest defence city are being warned that seafood from some popular fishing spots is contaminated with PFAS.
-
-標籤：Water Pollution、Fishing and Aquaculture Industry、Environmental Health、Defence Forces
-
-
----
-### Philippines Senate convicts vice-president over unexplained wealth
-
-*2026-12-17 09:15｜Tim Swanston*
-
-The Philippines Senate has convicted Vice-President Sara Duterte, crushing her bid to become president in 2028.
-
-標籤：Courts、World Politics
-
-
----
-### Carey's keeping elevates Australia when its bowling couldn't in Adelaide
-
-*2026-12-17 08:47｜Russell Jackson*
-
-On another day of hard graft for the Australian bowling unit, Alex Carey shows that wicketkeepers can be difference-makers too.
-
-標籤：Cricket、Sport
-
-
----
-### Controversial Whalers Way rocket site on Eyre Peninsula set for take-off
-
-*2026-12-17 08:20｜Jodie Hamilton*
-
-Controversial Whalers Way rocket site on Eyre Peninsula approved and could deliver 1,400 jobs to the state despite opposition from environmentalists, surfers and bird enthusiasts.
-
-標籤：Space、Space Exploration、Spacecraft、Environmental Impacts、Environment、Birds、Animals、Nature Reserves、Nature、Regional Development and Planning
-
-
----
-### Billionaire suffers renewed setback over plans to alter Pilbara river
-
-*2026-12-17 08:20｜Alistair Bates*
-
-A tribunal has knocked back the most recent bid by the mining billionaire to alter the Ashburton River on his holdings at Minderoo Station in the Pilbara.
-
-標籤：Indigenous Culture、Beef Cattle Farming、Rivers
-
-
----
-### Quick hits: NZ skipper forgets his teammate's name and Carey clips an umpire
-
-*2026-12-17 08:02｜Jon Healy*
-
-New Zealand makes enough changes to confuse captain Tom Latham, while Alex Carey blindsides an umpire with his throw and Mitchell Starc loses his radar. Here are the quick hits from day one of the second trans-Tasman Test in Adelaide.
-
-標籤：Cricket、Sport
