@@ -1329,6 +1329,15 @@ class RetryBackoffTests(unittest.TestCase):
 
 
 class ModifyImageUrlTests(unittest.TestCase):
+    def test_blogger_segment_validation_handles_repeated_hyphens_linearly(self):
+        import rss_imageopt
+
+        self.assertTrue(rss_imageopt._is_blogger_segment("h120"))
+        self.assertTrue(rss_imageopt._is_blogger_segment("w120-h120-c"))
+        self.assertTrue(rss_imageopt._is_blogger_segment("h0-" + "-" * 500))
+        self.assertFalse(rss_imageopt._is_blogger_segment("h0-!"))
+        self.assertFalse(rss_imageopt._is_blogger_segment("photo"))
+
     def test_we_flag_preserved_for_hd_width(self):
         # parse_qs 會丟 blank 參數 we；舊碼只修 w=800，HD(w=1200) URL 失去「唔放大」
         import rss_imageopt
