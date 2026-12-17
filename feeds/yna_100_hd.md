@@ -136,7 +136,9 @@ lizhengyun@yna.co.kr
 
 KOSPI开盘报5192.30点，较前一交易日上升152.61点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217002500038_P1.jpg&q=75" alt="朝鲜向西部海域发射近程弹道导弹"></div><p align="center"><em>朝鲜向西部海域发射近程弹道导弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div>
+
+韩美防长商定借明年初安保会议推进同盟现代化
 
 
 ---
@@ -146,7 +148,9 @@ KOSPI开盘报5192.30点，较前一交易日上升152.61点。
 
 KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217002500038_P1.jpg&q=75" alt="朝鲜向西部海域发射近程弹道导弹"></div><p align="center"><em>朝鲜向西部海域发射近程弹道导弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div>
+
+韩美防长商定借明年初安保会议推进同盟现代化
 
 
 ---
@@ -178,7 +182,9 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 2026年12月10日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217002500038_P1.jpg&q=75" alt="朝鲜向西部海域发射近程弹道导弹"></div><p align="center"><em>朝鲜向西部海域发射近程弹道导弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div>
+
+韩美防长商定借明年初安保会议推进同盟现代化
 
 2026年12月17日韩国主要报纸头条新闻
 
@@ -198,7 +204,7 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 当地时间12月15日，在美国华盛顿的五角大楼，韩国国防部长官姜信哲（左排左二）和美国防长赫格塞思（右排右三）举行会谈。 华盛顿特派联合记者团（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217002500038_P1.jpg&q=75" alt="朝鲜向西部海域发射近程弹道导弹"></div><p align="center"><em>朝鲜向西部海域发射近程弹道导弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div><p align="center"><em>韩美防长商定借明年初安保会议推进同盟现代化</em></p>
 
 
 ---
@@ -230,7 +236,7 @@ KOSDAQ开盘报741.91点，较前一交易日上升9.39点。
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217002500038_P1.jpg&q=75" alt="朝鲜向西部海域发射近程弹道导弹"></div><p align="center"><em>朝鲜向西部海域发射近程弹道导弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div><p align="center"><em>韩美防长商定借明年初安保会议推进同盟现代化</em></p>
 
 
 ---
@@ -274,7 +280,7 @@ zhanglili456@yna.co.kr
 
 2020年 韩国水原地方法院刑庭对“华城连环杀人案”第8起案件进行重审，判决因该案蒙冤入狱20年的尹成汝无罪。华城连环杀人案的第8起案件发生于1988年9月16日，一名13岁女初中生在京畿道华城市台安邑遭奸杀。警方于次年抓获尹成汝，认定其为凶手，法院对其判处无期徒刑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217002500038_P1.jpg&q=75" alt="朝鲜向西部海域发射近程弹道导弹"></div><p align="center"><em>朝鲜向西部海域发射近程弹道导弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div><p align="center"><em>韩美防长商定借明年初安保会议推进同盟现代化</em></p>
 
 
 ---
@@ -296,7 +302,7 @@ zhanglili456@yna.co.kr
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217002500038_P1.jpg&q=75" alt="朝鲜向西部海域发射近程弹道导弹"></div><p align="center"><em>朝鲜向西部海域发射近程弹道导弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div><p align="center"><em>韩美防长商定借明年初安保会议推进同盟现代化</em></p>
 
 
 ---
@@ -316,7 +322,9 @@ zhanglili456@yna.co.kr
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217002500038_P1.jpg&q=75" alt="朝鲜向西部海域发射近程弹道导弹"></div><p align="center"><em>朝鲜向西部海域发射近程弹道导弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div>
+
+韩美防长商定借明年初安保会议推进同盟现代化
 
 演员朴宝剑连续两年被评选为“年度最闪耀艺人”
 
@@ -344,7 +352,9 @@ zhanglili456@yna.co.kr
 
 详讯：朝鲜发射数枚短程弹道导弹 飞行距离超800公里
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217002500038_P1.jpg&q=75" alt="朝鲜向西部海域发射近程弹道导弹"></div><p align="center"><em>朝鲜向西部海域发射近程弹道导弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div>
+
+韩美防长商定借明年初安保会议推进同盟现代化
 
 
 ---
@@ -382,7 +392,9 @@ zhanglili456@yna.co.kr
 
 资料图片：11月4日，在首尔火车站候车室，市民收看有关朝鲜发射导弹的新闻报道。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217002500038_P1.jpg&q=75" alt="朝鲜向西部海域发射近程弹道导弹"></div><p align="center"><em>朝鲜向西部海域发射近程弹道导弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div>
+
+韩美防长商定借明年初安保会议推进同盟现代化
 
 快讯：韩联参称朝鲜向西部海域发射不明飞行器
 
@@ -402,7 +414,9 @@ BTS智旻 BIGHIT MUSIC、奈飞供图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217002500038_P1.jpg&q=75" alt="朝鲜向西部海域发射近程弹道导弹"></div><p align="center"><em>朝鲜向西部海域发射近程弹道导弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div>
+
+韩美防长商定借明年初安保会议推进同盟现代化
 
 
 ---
@@ -432,7 +446,7 @@ lizhengyun@yna.co.kr
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217002500038_P1.jpg&q=75" alt="朝鲜向西部海域发射近程弹道导弹"></div><p align="center"><em>朝鲜向西部海域发射近程弹道导弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div><p align="center"><em>韩美防长商定借明年初安保会议推进同盟现代化</em></p>
 
 
 ---
@@ -452,7 +466,9 @@ zhanglili456@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217002500038_P1.jpg&q=75" alt="朝鲜向西部海域发射近程弹道导弹"></div><p align="center"><em>朝鲜向西部海域发射近程弹道导弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F17%2FMYH20261217000900038_P1.jpg&q=75" alt="韩美防长商定借明年初安保会议推进同盟现代化"></div>
+
+韩美防长商定借明年初安保会议推进同盟现代化
 
 李在明再次要求国会提交外长等三名人选听证报告
 
@@ -794,6 +810,8 @@ KOSPI收盘报5039.69点，较前一交易日上升29.65点。
 
 韩元对美元汇率报1350.0，较前一交易日下跌5.6韩元。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261217%2Fck_339_20261217105506_P2.jpg&q=75" alt="大韩航空新启航"></div><p align="center"><em>大韩航空新启航</em></p>
+
 15：30外汇汇率:1美元=1350.0韩元
 
 
@@ -869,6 +887,8 @@ KOSPI开盘报5105.12点，较前一交易日下跌26.12点。
 *2026-12-15 09:01｜中文新闻组*
 
 KOSDAQ开盘报735.38点，较前一交易日上升1.21点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261217%2Fck_339_20261217105506_P2.jpg&q=75" alt="大韩航空新启航"></div><p align="center"><em>大韩航空新启航</em></p>
 
 
 ---
@@ -1291,3 +1311,5 @@ zhanglili456@yna.co.kr
 12月14日，宪法法院院长金尚焕正准备上班。 韩联社
 
 zhanglili456@yna.co.kr
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Ftemplate%2Fck%2F20261217%2Fck_339_20261217105506_P2.jpg&q=75" alt="大韩航空新启航"></div><p align="center"><em>大韩航空新启航</em></p>

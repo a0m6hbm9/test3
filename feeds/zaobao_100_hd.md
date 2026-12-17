@@ -1,10 +1,80 @@
+### 抗癌路上不孤单 乳癌幸存者助病友活出精彩
+
+*2026-12-17 10:53｜李嘉敏*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2da22f7b5a36ca905bd8e1419b925f2830bec76e94dcff4925f7e9efd8cf0704?w=1200&ssl=1&quality=75" alt="64岁的吴梅兰2010年确诊乳腺癌，一度难以接受，陷入人生低谷。在新加坡防癌协会的帮助下，她重拾信心，积极面对生活，如今也通过防癌协会帮助其他癌症患者恢复生活的信心。 （周国威摄）"></div><p align="center"><em>64岁的吴梅兰2010年确诊乳腺癌，一度难以接受，陷入人生低谷。在新加坡防癌协会的帮助下，她重拾信心，积极面对生活，如今也通过防癌协会帮助其他癌症患者恢复生活的信心。 （周国威摄）</em></p>
+
+抗癌十余年，64岁的吴梅兰如今利用退休后的时间，为其他癌症幸存者组织徒步活动，也带领他们结伴出国旅游，鼓励他们走出困境，重新享受生活。
+
+2010年，吴梅兰察觉胸部出现异常，经检查后确诊患上乳腺癌。一时间难以接受患癌事实的她，忍不住在车里痛哭。“和许多癌症患者一样，我当时也问自己：为什么偏偏是我？”
+
+确诊后，吴梅兰才得知姑姑和表姐也曾患上乳腺癌，但她们过去从未向她提起。她怀疑自己患癌或与家族遗传有关，得知家中也有人经历过抗癌历程，让她感到她并非孤身作战。
+
+化疗带来的副作用让吴梅兰苦不堪言，她食欲不振，看到食物就觉得恶心。最令她难以接受的，是头发脱落。
+
+“当时的我很在意自己的外表，一想到会失去头发，就无法接受。我鼓起很大的勇气，才去接受化疗。”
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3edfa71da859f47b668a2e0f237f8beae3e0b07289dadedf6682406de8a4d65e?w=1200&ssl=1&quality=75" alt="男子骑车百日抵达葡萄牙 望能为老挝儿童筹款"></div><p align="center"><em>男子骑车百日抵达葡萄牙 望能为老挝儿童筹款</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90debe717a37af59b496e07e8aeae6fba2e3ce220bdafc491d6a997a63a3fd3c&q=75" alt="当记忆褪色 她用“红登记”助失智长者回溯旧时光"></div><p align="center"><em>当记忆褪色 她用“红登记”助失智长者回溯旧时光</em></p>
+
+经过半年的化疗、25次放射治疗，以及长达10年的口服药物治疗，吴梅兰终于结束癌症治疗。
+
+抗癌期间，吴梅兰积极参加新加坡防癌协会的互助小组聚会，也报名参加尊巴舞、歌唱、瑜伽和舞蹈等课程，不仅结识许多朋友，也让生活变得更加充实。这让她萌生回馈社会的念头。
+
+她在冠病疫情期间开始组织晨走活动，参与人数逐渐增加。“从最初的两个人，到三个人、五个人，如今已有约20人参与。”
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/209ba02111244d75d631e89370615cffd2781844c956628710c536cd5d93c59b?w=1200&ssl=1&quality=75" alt="吴梅兰（左一）在冠病疫情期间开始组织晨走活动，鼓励其他癌症幸存者积极面对生活，结伴分享困扰。（受访者提供）"></div><p align="center"><em>吴梅兰（左一）在冠病疫情期间开始组织晨走活动，鼓励其他癌症幸存者积极面对生活，结伴分享困扰。（受访者提供）</em></p>
+
+除了组织徒步活动，她也带领癌症幸存者结伴出国旅游。曾亲身经历抗癌路上的彷徨无助，吴梅兰深知病友相互扶持的重要。“我知道他们需要有人支持。”
+
+吴梅兰去年获选为“为生命接力”（Relay For Life）的全球希望英雄“Global Heroes of Hope”，表彰她积极为癌症群体带来正面改变。
+
+她受访时鼓励癌症幸存者敞开心扉，主动与他人交流。
+
+“不要羞于告诉别人自己曾经患癌。走出舒适圈，多认识不同的人，与他人分享她的抗癌经历，也有助于纾解内心的压力。”
+
+標籤：癌症、乳癌、新加坡防癌协会、街访街坊
+
+
+---
+### 兀兰关卡为大型电单车开辟专属车道
+
+*2026-12-17 10:38｜联合早报*
+
+兀兰关卡开辟专属车道，方便较大型的电单车出入境。
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/eadd849765fb0b45e5c0f28d206765a568748af02431c3c3e422e3b9ea711f0f?w=1200&ssl=1&quality=75" alt="移民与关卡局在兀兰关卡为较大型的电单车设置专用车道。大型电单车在入境时可使用第80号柜台，出境则可用第72号柜台。 （档案照片）"></div>
+
+移民与关卡局在兀兰关卡为较大型的电单车设置专用车道。大型电单车在入境时可使用第80号柜台，出境则可用第72号柜台。 （档案照片）
+
+开辟专属车道，方便较大型的电单车出入境。
+
+根据星期三（12月16日）发布的脸书视频，大型电单车在入境时可使用第80号柜台，出境则可用第72号柜台。
+
+兀兰关卡共设有70个电单车出入境通道。一般电单车长约两米，宽约70公分至90公分；大型电单车如巡航型或旅行电单车则可长达2.6米，宽约90公分至1米。
+
+学校假期新马陆路关卡料迎车龙 四贴士帮你策划出行
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/a2bc30c9b80caeb1287214627b4d24cd04d2212226f90e586c1eabe59a7f5a67?w=1200&ssl=1&quality=75" alt="学校假期新马陆路关卡料迎车龙 四贴士帮你策划出行"></div>
+
+兀兰关卡10月15日起开放指定汽车通道 电单车骑士可刷脸通关
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f0537b7c07b300b87fa9d76c179478b89fd02eeb8cae69708f0aae8ffad4d5ba?w=1200&ssl=1&quality=75" alt="兀兰关卡10月15日起开放指定汽车通道 电单车骑士可刷脸通关"></div>
+
+店家钥匙忘拔成“入门券” 32岁男子涉破门行窃被捕
+
+標籤：兀兰关卡、电单车、新加坡移民与关卡局
+
+
+---
 ### 店家钥匙忘拔成“入门券” 32岁男子涉破门行窃被捕
 
 *2026-12-17 09:13｜何家炜*
 
 店家钥匙忘拔成“入门券” 32岁男子涉破门行窃被捕
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F99f0ed5cd2330877ad2baf3855a1d6c410da44523d9f4c256a420b64a8e4a111%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="初步调查显示，涉案男子发现店铺的钥匙插在锁孔内，于是趁机闯入店内。 （示意图／iStock）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/99f0ed5cd2330877ad2baf3855a1d6c410da44523d9f4c256a420b64a8e4a111?w=1200&ssl=1&quality=75" alt="初步调查显示，涉案男子发现店铺的钥匙插在锁孔内，于是趁机闯入店内。 （示意图／iStock）"></div>
 
 初步调查显示，涉案男子发现店铺的钥匙插在锁孔内，于是趁机闯入店内。 （示意图／iStock）
 
@@ -18,11 +88,11 @@
 
 下午入境晚上破门 34岁中国籍男子押回现场重组
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fde02bf71a3eefd2e1b67843e85e735921e4212de9f31e1a5cc29bbbfe27954e8&q=75" alt="下午入境晚上破门 34岁中国籍男子押回现场重组"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/de02bf71a3eefd2e1b67843e85e735921e4212de9f31e1a5cc29bbbfe27954e8?w=1200&ssl=1&quality=75" alt="下午入境晚上破门 34岁中国籍男子押回现场重组"></div>
 
 潜寺庙图偷钱疑见电眼急逃 36岁中国籍男子离境时落网
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F45a658bdb642941643a12e4d2cfb576d1c758310699aa561f51cf5c8e29c309d&q=75" alt="潜寺庙图偷钱疑见电眼急逃 36岁中国籍男子离境时落网"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/45a658bdb642941643a12e4d2cfb576d1c758310699aa561f51cf5c8e29c309d?w=1200&ssl=1&quality=75" alt="潜寺庙图偷钱疑见电眼急逃 36岁中国籍男子离境时落网"></div>
 
 男子将于星期四（17日）被控上法庭。根据《刑事法典》第451节条文，破门行窃一旦罪成，可被判坐牢最长10年，以及罚款。
 
@@ -40,7 +110,7 @@ BTS演唱会未开唱骗子先下手 警方接逾188起诈骗案涉款17.5万元
 
 *2026-12-17 08:50｜何家炜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fffb7441e41f6bc0c412c0da95fb3192a21568b2e2dd8427468c7d495fe4dc900%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="新加坡警察部队星期三（12月16日）晚上发文告说，自今年6月1日以来，当局已接获至少188起涉及BTS“ARIRANG”世界巡回演唱会门票的诈骗案。 （小红书截图）"></div><p align="center"><em>新加坡警察部队星期三（12月16日）晚上发文告说，自今年6月1日以来，当局已接获至少188起涉及BTS“ARIRANG”世界巡回演唱会门票的诈骗案。 （小红书截图）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffb7441e41f6bc0c412c0da95fb3192a21568b2e2dd8427468c7d495fe4dc900?w=1200&ssl=1&quality=75" alt="新加坡警察部队星期三（12月16日）晚上发文告说，自今年6月1日以来，当局已接获至少188起涉及BTS“ARIRANG”世界巡回演唱会门票的诈骗案。 （小红书截图）"></div><p align="center"><em>新加坡警察部队星期三（12月16日）晚上发文告说，自今年6月1日以来，当局已接获至少188起涉及BTS“ARIRANG”世界巡回演唱会门票的诈骗案。 （小红书截图）</em></p>
 
 偶像还未登台，骗子已抢先“表演”。韩国人气男团 防弹少年团 （BTS）即将在新加坡举行演唱会，有骗子利用歌迷求票心切的心理，假扮同好博取信任，甚至疑似盗用他人社交媒体账号兜售门票。过去半年多，警方已接获至少188起相关诈骗案，损失金额至少17万5000元。
 
@@ -52,9 +122,9 @@ BTS演唱会未开唱骗子先下手 警方接逾188起诈骗案涉款17.5万元
 
 《联合早报》记者在社交媒体平台上发现，早在今年6月，就陆续有歌迷发文分享购买BTS新加坡演唱会门票时受骗的经历，一些骗子更疑似利用歌迷之间的信任下手。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8f9a853fe3a57d63a36d8a4af72e6a57b741d7a4d1460fdac7067bddbc40b866&q=75" alt="BTS重返狮城掀消费热潮 料吸引逾10万海外旅客"></div><p align="center"><em>BTS重返狮城掀消费热潮 料吸引逾10万海外旅客</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8f9a853fe3a57d63a36d8a4af72e6a57b741d7a4d1460fdac7067bddbc40b866?w=1200&ssl=1&quality=75" alt="BTS重返狮城掀消费热潮 料吸引逾10万海外旅客"></div><p align="center"><em>BTS重返狮城掀消费热潮 料吸引逾10万海外旅客</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd2a7491846ed45e3578802732ba1d9dd4f75056da097487f83c630070adb097a&q=75" alt="BTS狮城演唱会清查黄牛票再补售 消协支持并促业者加快落实安全电子票"></div><p align="center"><em>BTS狮城演唱会清查黄牛票再补售 消协支持并促业者加快落实安全电子票</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d2a7491846ed45e3578802732ba1d9dd4f75056da097487f83c630070adb097a?w=1200&ssl=1&quality=75" alt="BTS狮城演唱会清查黄牛票再补售 消协支持并促业者加快落实安全电子票"></div><p align="center"><em>BTS狮城演唱会清查黄牛票再补售 消协支持并促业者加快落实安全电子票</em></p>
 
 一名网民6月12日发文说，由于急于确认门票，又误以为对方与自己喜欢同一名偶像，因此放下戒心，一步步落入圈套。
 
@@ -72,7 +142,7 @@ BTS演唱会未开唱骗子先下手 警方接逾188起诈骗案涉款17.5万元
 
 警方目前正与旋转拍卖（Carousell）平台密切合作，下架涉及转售BTS演唱会门票的诈骗账号及贴文。根据相关平台的政策，Facebook Marketplace和TikTok Shop都不允许出售演唱会门票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff10c9010107c822879a3e78d78c67859e693dee49f97636c9a8ccde3c1892bd3&q=75" alt="警方公布的诈骗贴文示例则显示，有骗子在X平台声称以450元出售两张12月22日场次的门票，不仅附上购票记录截图，还声称可将门票转移至买家的Ticketmaster账户。（新加坡警察部队提供）"></div><p align="center"><em>警方公布的诈骗贴文示例则显示，有骗子在X平台声称以450元出售两张12月22日场次的门票，不仅附上购票记录截图，还声称可将门票转移至买家的Ticketmaster账户。（新加坡警察部队提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/f10c9010107c822879a3e78d78c67859e693dee49f97636c9a8ccde3c1892bd3?w=1200&ssl=1&quality=75" alt="警方公布的诈骗贴文示例则显示，有骗子在X平台声称以450元出售两张12月22日场次的门票，不仅附上购票记录截图，还声称可将门票转移至买家的Ticketmaster账户。（新加坡警察部队提供）"></div><p align="center"><em>警方公布的诈骗贴文示例则显示，有骗子在X平台声称以450元出售两张12月22日场次的门票，不仅附上购票记录截图，还声称可将门票转移至买家的Ticketmaster账户。（新加坡警察部队提供）</em></p>
 
 警方强调，公众只应通过获授权的售票平台Ticketmaster购买门票。根据平台条款，演唱会门票不得转售，持转售门票的人士一旦被发现，将被拒绝入场，也无法获得退款。
 
@@ -100,7 +170,7 @@ BTS演唱会未开唱骗子先下手 警方接逾188起诈骗案涉款17.5万元
 
 卡尼则在四眼会议前说，加方和新方一年多前开始进行非常细致的讨论，他和黄总理也在全球不同地方会面时持续跟进，包括11月在中国深圳举行的亚太经合组织领导人非正式会议场边。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F269d8d9cf089a9d7fcd5f60b78f9816895d29a52fd9dc83bed02fc2df6c02523&q=75" alt="黄循财总理访加拿大 两国交换经济伙伴框架深化合作"></div><p align="center"><em>黄循财总理访加拿大 两国交换经济伙伴框架深化合作</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/269d8d9cf089a9d7fcd5f60b78f9816895d29a52fd9dc83bed02fc2df6c02523?w=1200&ssl=1&quality=75" alt="黄循财总理访加拿大 两国交换经济伙伴框架深化合作"></div><p align="center"><em>黄循财总理访加拿大 两国交换经济伙伴框架深化合作</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F389036b5873c5dae928f804035d2379ce6de370e3f8b9f5b47aa13f2ab7a4dd1&q=75" alt="黄循财总理美国G20发言：须加速用AI促增长 改善人民生活"></div><p align="center"><em>黄循财总理美国G20发言：须加速用AI促增长 改善人民生活</em></p>
 
@@ -325,98 +395,6 @@ Fortinet新加坡和文莱区主管黄晓慧说，机构的当务之急是对人
 印尼前总统 佐科 的长子吉布兰因海外学历争议面临弹劾压力，于11月12日宣布辞职。此前，印尼法院作出的裁决，使他在2024年竞选副总统时的学历是否符合法定参选资格受质疑。
 
 標籤：颜金勇、印尼、新印关系、外交部、印度尼西亚
-
-
----
-### 本地湿性黄斑病变恐引发眼底大出血 专家：及早筛查勿把视力模糊当老化
-
-*2026-12-16 21:03｜杨漾*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ed7072a8e5642685d5615336085b623758d3f06a20a371e50bef0d3227d376c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="戴荣泉（左）右眼原先患上干性老年黄斑病变，后来演变为息肉状脉络膜血管病变（PCV），导致视力模糊，无法通过驾驶体检。他的主治医生吴伟强副助理教授（右）估计，约一成的干性老年黄斑病变患者会发展为湿性，但若及时治疗，仍有望维持良好视力。 （萧紫薇摄）"></div><p align="center"><em>戴荣泉（左）右眼原先患上干性老年黄斑病变，后来演变为息肉状脉络膜血管病变（PCV），导致视力模糊，无法通过驾驶体检。他的主治医生吴伟强副助理教授（右）估计，约一成的干性老年黄斑病变患者会发展为湿性，但若及时治疗，仍有望维持良好视力。 （萧紫薇摄）</em></p>
-
-湿性眼部老年黄斑病变可严重损伤年长者视力，较不为人知的是，当中四成病例甚至会演变为一种特殊的眼底血管病变，导致眼底大出血。但由于初期不会引发疼痛，患者往往发病却不自知，直至视力严重受损才紧急求医。
-
-本地一支科研团队过去一年把眼部扫描仪器带入社区，为60岁以上居民筛查早期迹象，争取10年内将本地因老年黄斑病变导致的失明率，降低两成。
-
-老年黄斑病变（Age-Related Macular Degeneration，简称AMD）、晚期糖尿病视网膜病变、青光眼这三种眼疾状况，并列为本地年长者三大不可逆转的视力丧失主因；息肉状脉络膜血管病变（Polypoidal Choroidal Vasculopathy，简称PCV），则是湿性老年黄斑病变的一个重要亚型。
-
-国立健保集团 眼科中心（陈笃生医院）高级眼科顾问医生及研究主任吴伟强客座助理教授受访时指出，亚洲尤其东亚地区的老年黄斑病变新病例当中，PCV约占四五成，医学界因此也将之称为“亚洲型湿性老年黄斑病变”。
-
-吴伟强解释，一般湿性老年黄斑病变，是在视网膜下方长出异常的新生血管并发生渗漏或出血。但PCV患者的异常血管还会形成类似气球状的囊泡；这些囊泡一旦破裂，便会在视网膜下方引发大面积出血。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F601b76cc8f41a141e1758544062c61785e963f1bc280f89283ae3572069af637&q=75" alt="国大医院眼科与风湿科联手 跨学科攻克复杂葡萄膜炎"></div><p align="center"><em>国大医院眼科与风湿科联手 跨学科攻克复杂葡萄膜炎</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8adf52d12c92afe3c6cba51c9dd528cff0282da622523331b7a8dfc8a350ee9f&q=75" alt="配合世界视觉日 逾400名友诺士居民获免费眼科检查"></div><p align="center"><em>配合世界视觉日 逾400名友诺士居民获免费眼科检查</em></p>
-
-“出血本身通常不会引起疼痛，但患者可能会突然感到中心视力模糊，或视野中央被黑影遮挡。”
-
-由于PCV在发病初期与典型的湿性老年黄斑病变症状极为相似，医生必须借助断层扫描等专业影像检查，才能确诊病因。
-
-吴伟强补充说，一些年长患者以为视力模糊是因 白内障 所致，经检查才发现同时患有湿性老年黄斑病变或PCV。
-
-“针对这类情况，我们通常会先治疗视网膜病变，待病情稳定后再进行白内障手术，因为视网膜病变更为紧迫，而白内障通常发展比较慢。”
-
-为提升老年黄斑病变和PCV的早期检测率与治疗水平， 新加坡全国眼科中心 视网膜科主任兼高级顾问医生张翠明教授带领团队，在2018年至2024年间开展全球首个大规模针对亚洲群体的老年黄斑病变的研究。
-
-团队随后于2024年再获全国医学研究理事会拨出2500万元研究津贴，进行第二阶段研究，为期五年，范围涵盖社区检测、视力恢复、病理分析及治疗创新四大方向。
-
-张翠明受访时透露，团队过去一年走访多所民众俱乐部及一家社区医院，专为超过60岁却没在眼科中心接受定期检查的本地居民进行扫描，希望能捕捉无症状的早期患病迹象。
-
-至今有近150人参与这项社区研究，其中约有半数参与者的眼部影像显示轻微异常。研究团队还需跟进检查，才能了解这些异常影像是否与老年黄斑病变有关。
-
-接下来，研究团队计划将社区扫描范围扩大到1000人至1500人，并继续追踪，以厘清哪些早期迹象与病情恶化相关，进而建立更高效的社区筛查机制。
-
-张翠明提醒，PCV无法通过照镜子察觉，也无痛感，影响范围多集中在中央视力。也因为病情早期对周边视力的影响较小，因此容易忽视。
-
-她也说，由于视力往往能靠一只健全的眼睛独撑，患者难以察觉到单眼视力其实已受影响，她因此建议人们定期自行测试单眼视力。
-
-“早期常见的前兆包括视线扭曲，例如将直线看成曲线或波浪状。病情一旦恶化，可能出现遮挡中央视野的暗点，或视力明显下降。若出现这些视力变化，患者应尽快找眼科医生检查。”
-
-73岁的戴荣泉因视力模糊求医，确诊为干性老年黄斑病变。后来发现右眼视网膜出现积液，进一步检查后确诊PCV。
-
-大多数老年黄斑病变病例主要是细胞老化所致，属干性病变，不至于出现液体渗漏或出血。只有约一成的干性病例会发展为湿性。不过，戴荣泉接受治疗三年来，整体视力维持良好。
-
-相比之下，71岁的彭姓患者则经历一场“险情”。她几年前眼睛不适，一味用眼药水缓解，直到有一天闭上右眼，才惊觉左眼一片漆黑。
-
-她受访时说，原来健康的右眼一直在制造“假象”，让她以为自己的视力没问题，但不知左眼早已严重出血。确诊后，她开始接受眼内注药治疗。
-
-“我的左眼视力后来严重受损，影响了行动，除了不能开车，走路和上下楼梯都挺危险。我想提醒其他年长者，平时养成单边轮流测试眼睛的习惯，如果发现直线变弯、视线模糊或有暗点黑影，就得马上找专科医生检查。”
-
-標籤：新加坡全国眼科中心、国立健保集团、健康、身体检查、白内障
-
-
----
-### 两度驾游艇闯实弹射击区 男子判罚款3500元
-
-*2026-12-16 20:53｜黄诗雨*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3b3895b0069bb4caa1fa1a068a6e8bac87b10dc3e2b26c0c69298cad684b7af7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="被告郭伟德在短短七个月内，两次驾驶游艇闯南部岛屿实弹射击区，星期三（12月16日）被判罚款3500元。 （海峡时报）"></div><p align="center"><em>被告郭伟德在短短七个月内，两次驾驶游艇闯南部岛屿实弹射击区，星期三（12月16日）被判罚款3500元。 （海峡时报）</em></p>
-
-一名48岁男子在短短七个月内，两次驾驶游艇擅闯南部岛屿实弹射击区，被判罚款3500元。
-
-被告郭伟德（48岁，译音）星期三（12月16日）在国家法院承认两项抵触《军事演习（射击场）条例》的控状。
-
-案情显示，被告在案发期间负责驾驶名为“Artemis 1”的新加坡注册游艇。
-
-2025年12月19日下午约2时52分，被告在未经当局允许下，驾驶“Artemis 1”驶入南部岛屿实弹射击区的边界处，并停留在有关海域钓鱼。
-
-游艇一直停留到同日下午约4时，才被警察海岸卫队的巡逻艇截查，并被要求驶离该处。当时，游艇上除了被告还有两名同游者。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b60e928c8ee6169f55634e319b780915a13a9c56a2c58b58ba2c234a2b6ebfc&q=75" alt="涉两度驾游艇闯入南部岛屿实弹射击区 47岁男子被控"></div><p align="center"><em>涉两度驾游艇闯入南部岛屿实弹射击区 47岁男子被控</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa14c19cdfe220ea3ac5192d5a1464b849637034f617bafbb372546dce24ff0de&q=75" alt="三国民服役人员联手恶整同僚 各判短期拘留14天"></div><p align="center"><em>三国民服役人员联手恶整同僚 各判短期拘留14天</em></p>
-
-2026年2月9日，被告因上述违法行为接获警告，被明确告知不得再次进入南部岛屿实弹射击区。
-
-然而，被告并未汲取教训。2026年7月10日，他再次驾驶游艇驶入南部岛屿实弹射击区的边界处钓鱼，当时船上还有另外三人同行。
-
-当天下午约5时04分，警察海岸卫队发现被告的游艇行踪，随即派巡逻艇前去截查。
-
-被告发现巡逻艇靠近后，立即驾驶游艇驶离，企图逃避执法人员侦查。警察海岸卫队人员追上被告游艇，并核实船上共四人的身份。
-
-控方指出，被告在首次违例后已接获警告，却仍在警告期限内二度违例，并在发现巡逻艇后试图逃离，促请法官判处他3500元罚款。
-
-標籤：法庭新闻、警察部队
 
 
 ---
@@ -728,11 +706,43 @@ Fortinet新加坡和文莱区主管黄晓慧说，机构的当务之急是对人
 
 
 ---
+### 亚马逊微软将签署白宫超级智能协议 承诺加强AI安全监管
+
+*2026-12-17 10:53｜联合早报*
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/4f85ebe80de8fd65aa0e2edb10280ed49c730a57a99d914d3055f853db9aaa61?w=1200&ssl=1&quality=75" alt="亚马逊首席全球事务和法律官扎波尔斯基说，公司支持这项协议，因为协议强调加强内部管控、独立评估和监督，与亚马逊现有的做法一致。 （路透社）"></div><p align="center"><em>亚马逊首席全球事务和法律官扎波尔斯基说，公司支持这项协议，因为协议强调加强内部管控、独立评估和监督，与亚马逊现有的做法一致。 （路透社）</em></p>
+
+美国总统 特朗普 说，亚马逊和微软将签署白宫提出的超级智能协议，承诺加强 人工智能 （AI）安全管理。
+
+这项协议已获 英伟达 和 OpenAI 等科技公司签署。协议虽然不具法律约束力，但特朗普称具有“道德约束力”。
+
+特朗普星期三（12月16日）在社交媒体平台Truth Social发文说，超级智能领域的从业人员、企业，以及消费者、公共利益团体、关键基础设施供应商和宗教组织之间，必须加强协调，以确保美国继续在超级智能领域保持全球领先地位，同时保障美国民众安全。
+
+他也说，许多人认为，超级智能带来的影响甚至可能超过工业革命和互联网。
+
+亚马逊首席全球事务和法律官扎波尔斯基说，公司支持这项协议，因为协议强调加强内部管控、独立评估和监督，与亚马逊现有的做法一致。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e066f3c0dd12957e0c0a6568aab7b82197e8b713b18bf4e515408e157d32c79&q=75" alt="美国五州起诉中美AI巨头 要求叫停高风险研发"></div><p align="center"><em>美国五州起诉中美AI巨头 要求叫停高风险研发</em></p>
+
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c316feee89447971dbe380c6d92ac9ae1059fd6a617f30b8916a55d6ae0f8f75?w=1200&ssl=1&quality=75" alt="美国众议院民主党支持加强AI监管 主张强制安全测试"></div><p align="center"><em>美国众议院民主党支持加强AI监管 主张强制安全测试</em></p>
+
+微软尚未回应。协议要求企业建立四层管控机制，其中包括聘请外部审计师或评估人员，独立检查企业的人工智能管控和监测系统是否按预期运作。
+
+企业也须建立内部机制，监测人工智能模型在训练和部署期间的能力与行为一致性，尤其要关注网络安全、生物安全和化学威胁等领域，确保模型不会以非预期的方式入侵或访问技术系统。
+
+路透社与益普索今年9月17日至20日进行的全国民调显示，约73%的受访者担心人工智能企业没有充分防范人工智能可能对社会造成的严重危害；55%的受访者认为，放慢人工智能发展速度是好事。
+
+特朗普今年9月签署一项行政命令，要求联邦机构进行转型，以更准确地反映这项快速发展技术的潜力。
+
+標籤：亚马逊、微软、AI、人工智能、科技、OpenAI、特朗普、特朗普政府、英伟达
+
+
+---
 ### 加拿大情报局称面临俄中伊安全威胁 却未提印度
 
 *2026-12-17 10:07｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe61475e2d33325d4ed3c229b8e684cf70e26cd6071a8a058c3dfe44edb9bf55e%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="加拿大安全情报局局长丹尼尔·罗杰斯（右）与加拿大总理卡尼12月10日在加拿大安大略省渥太华的安全情报局大楼出席记者会。 （彭博社）"></div><p align="center"><em>加拿大安全情报局局长丹尼尔·罗杰斯（右）与加拿大总理卡尼12月10日在加拿大安大略省渥太华的安全情报局大楼出席记者会。 （彭博社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e61475e2d33325d4ed3c229b8e684cf70e26cd6071a8a058c3dfe44edb9bf55e?w=1200&ssl=1&quality=75" alt="加拿大安全情报局局长丹尼尔·罗杰斯（右）与加拿大总理卡尼12月10日在加拿大安大略省渥太华的安全情报局大楼出席记者会。 （彭博社）"></div><p align="center"><em>加拿大安全情报局局长丹尼尔·罗杰斯（右）与加拿大总理卡尼12月10日在加拿大安大略省渥太华的安全情报局大楼出席记者会。 （彭博社）</em></p>
 
 加拿大情报机构负责人星期三说，加拿大正面临来自俄罗斯、中国和伊朗日益增加的安全威胁，但未提及印度。此前，加拿大前总理特鲁多曾指控印度参与2023年暗杀一名加拿大锡克教分离主义人士的行动。
 
@@ -746,7 +756,7 @@ Fortinet新加坡和文莱区主管黄晓慧说，机构的当务之急是对人
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffae08d751e25c6c3749ab8cda912c29636c7c6854999e56dfd94703082adba4a&q=75" alt="巴加墨达成合作协议 格里尔：不动摇美护己贸易方针"></div><p align="center"><em>巴加墨达成合作协议 格里尔：不动摇美护己贸易方针</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb44f1c74951d64f0c6cc8810c99c6076670b2e4888093fb9f2e31ab492e33da6&q=75" alt="加拿大印度达成贸易协议 逾95%双边贸易将减免关税"></div><p align="center"><em>加拿大印度达成贸易协议 逾95%双边贸易将减免关税</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b44f1c74951d64f0c6cc8810c99c6076670b2e4888093fb9f2e31ab492e33da6?w=1200&ssl=1&quality=75" alt="加拿大印度达成贸易协议 逾95%双边贸易将减免关税"></div><p align="center"><em>加拿大印度达成贸易协议 逾95%双边贸易将减免关税</em></p>
 
 罗杰斯说，情报局正加强对经济安全的关注，因为“加拿大的成功使它成为一个引人注目的目标”。他也透露，情报局协助拦截并查获一家加拿大公司准备运往俄罗斯的通信技术，阻止这些技术被俄方用于战争，但没有透露公司名称。
 
@@ -770,7 +780,7 @@ Fortinet新加坡和文莱区主管黄晓慧说，机构的当务之急是对人
 
 *2026-12-17 09:41｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F53078eca70dba4d3cb5ec95a65f2ad134fcb6917d4b9c1c7fe2f1c97b2f8d929%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="图为德国劳工部长胡贝图斯 ·海尔2025年4月30日在柏林总理府出席内阁会议。 （路透社档案照片）"></div><p align="center"><em>图为德国劳工部长胡贝图斯 ·海尔2025年4月30日在柏林总理府出席内阁会议。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/53078eca70dba4d3cb5ec95a65f2ad134fcb6917d4b9c1c7fe2f1c97b2f8d929?w=1200&ssl=1&quality=75" alt="图为德国劳工部长胡贝图斯 ·海尔2025年4月30日在柏林总理府出席内阁会议。 （路透社档案照片）"></div><p align="center"><em>图为德国劳工部长胡贝图斯 ·海尔2025年4月30日在柏林总理府出席内阁会议。 （路透社档案照片）</em></p>
 
 德国 中左翼社会民主党星期三提名前劳工部长海尔（Hubertus Heil）与梅克伦堡-前波美拉尼亚州州长施韦西格（Manuela Schwesig）搭档竞选党联合主席。虽然提名过程一度面对党内阻力，但最终获得通过。
 
@@ -782,9 +792,9 @@ Fortinet新加坡和文莱区主管黄晓慧说，机构的当务之急是对人
 
 出席星期三晚间党执行委员会会议的人士透露，克林贝伊尔支持提名海尔，并强调党内团结的重要性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1dc10153c8a065b314bd95da719ef655011bf9fbf9caaa751a52cbc852195f23&q=75" alt="德国二战后极右翼首次执政一州 默茨称“深刻转折点”"></div><p align="center"><em>德国二战后极右翼首次执政一州 默茨称“深刻转折点”</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1dc10153c8a065b314bd95da719ef655011bf9fbf9caaa751a52cbc852195f23?w=1200&ssl=1&quality=75" alt="德国二战后极右翼首次执政一州 默茨称“深刻转折点”"></div><p align="center"><em>德国二战后极右翼首次执政一州 默茨称“深刻转折点”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8cd0d24a357e51635dd566a2b5557c1ca4b7e6ac08df47b1e9f0648bb366827&q=75" alt="德国选择党首次夺得州政府领导权"></div><p align="center"><em>德国选择党首次夺得州政府领导权</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b8cd0d24a357e51635dd566a2b5557c1ca4b7e6ac08df47b1e9f0648bb366827?w=1200&ssl=1&quality=75" alt="德国选择党首次夺得州政府领导权"></div><p align="center"><em>德国选择党首次夺得州政府领导权</em></p>
 
 不过，海尔起初并未获得广泛支持，尤其是来自北莱茵-威斯特法伦州党组织的支持有限。这个州将在明年4月举行选举。
 
@@ -802,7 +812,7 @@ Fortinet新加坡和文莱区主管黄晓慧说，机构的当务之急是对人
 
 *2026-12-17 08:48｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9e8d9b2092ab91e5302b504bda0af99e020971e819ca6607d6159477afc0fd3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国众议院民主党领袖杰弗里斯12月15日（星期二）在美国华盛顿国会大厦出席一尊雕像揭幕仪式。 （彭博社）"></div><p align="center"><em>美国众议院民主党领袖杰弗里斯12月15日（星期二）在美国华盛顿国会大厦出席一尊雕像揭幕仪式。 （彭博社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e9e8d9b2092ab91e5302b504bda0af99e020971e819ca6607d6159477afc0fd3?w=1200&ssl=1&quality=75" alt="美国众议院民主党领袖杰弗里斯12月15日（星期二）在美国华盛顿国会大厦出席一尊雕像揭幕仪式。 （彭博社）"></div><p align="center"><em>美国众议院民主党领袖杰弗里斯12月15日（星期二）在美国华盛顿国会大厦出席一尊雕像揭幕仪式。 （彭博社）</em></p>
 
 美国 众议院民主党领袖杰弗里斯星期三说，他支持对人工智能（AI）模型进行强制性独立安全测试，并禁止企业利用AI和个人数据对消费者实行差别定价。这些原则将成为民主党明年推动人工智能立法的依据。
 
@@ -814,9 +824,9 @@ Fortinet新加坡和文莱区主管黄晓慧说，机构的当务之急是对人
 
 杰弗里斯办公室说，众议院预计将在第120届国会初期，就是否认可这10项原则进行表决。众议院民主党人也计划举行人工智能专题听证会，必要时动用传票权要求证人作证，并推动相关法案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef1292c6e52edc4a628f7795b683b10fad22f10a58d589a69e7597b0802186b2&q=75" alt="穆罕默德·A·埃里安：英伟达风波不会很快平息"></div><p align="center"><em>穆罕默德·A·埃里安：英伟达风波不会很快平息</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef1292c6e52edc4a628f7795b683b10fad22f10a58d589a69e7597b0802186b2?w=1200&ssl=1&quality=75" alt="穆罕默德·A·埃里安：英伟达风波不会很快平息"></div><p align="center"><em>穆罕默德·A·埃里安：英伟达风波不会很快平息</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F360a841da5df09bc5e173916e32c322ed2095a60bad9e94dfff1c58dff066c85&q=75" alt="Anthropic洽谈筹资170亿美元 拟向英伟达购买晶片"></div><p align="center"><em>Anthropic洽谈筹资170亿美元 拟向英伟达购买晶片</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/360a841da5df09bc5e173916e32c322ed2095a60bad9e94dfff1c58dff066c85?w=1200&ssl=1&quality=75" alt="Anthropic洽谈筹资170亿美元 拟向英伟达购买晶片"></div><p align="center"><em>Anthropic洽谈筹资170亿美元 拟向英伟达购买晶片</em></p>
 
 这套原则也针对数据中心迅速扩张引发的争议。民主党主张，数据中心运营商应优先聘用工会工人，并按照行业标准支付工资。
 
@@ -1032,33 +1042,37 @@ OpenAI基金会生命科学与疾病治疗事务主管特雷费森说：“我�
 
 
 ---
-### 胡塞武装指沙特发动空袭 造成至少15人死亡
+### 国际油价大涨4%后延续涨势 海湾多艘油轮遇袭
 
-*2026-12-17 00:10｜联合早报*
+*2026-12-17 10:47｜联合早报*
 
-胡塞武装指沙特发动空袭 造成至少15人死亡
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ff795f4112ed4920251215b05e493e402867bb367e6c007cca10949dd5c52a6?w=1200&ssl=1&quality=75" alt="国际能源署预计，明年全球原油供应将比需求每天多出250万桶，低于此前预测的380万桶。 （法新社）"></div><p align="center"><em>国际能源署预计，明年全球原油供应将比需求每天多出250万桶，低于此前预测的380万桶。 （法新社）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86935f4335ed74606939e0e5cad72c763c0b0f89817b69db887ca4e18befde13%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="也门胡塞武装说，安置贝都因人和流离失所者的帐篷遭到沙特阿拉伯空袭，造成至少15人死亡，包括九名儿童。 （路透社）"></div>
+海湾地区多艘油轮遇袭，加上美国原油库存意外下降，推动国际 油价 星期三（12月16日）上涨超过4%后，星期四（17日）延续涨势。
 
-也门胡塞武装说，安置贝都因人和流离失所者的帐篷遭到沙特阿拉伯空袭，造成至少15人死亡，包括九名儿童。 （路透社）
+截至新加坡时间星期四上午9时23分，布伦特原油期货上涨0.50％，报每桶86.61美元（112.92新元）；美国西得克萨斯中质原油（WTI）期货上涨0.66％，报每桶78.86美元。
 
-也门胡塞武装星期三（12月16日）说，安置贝都因人和流离失所者的帐篷遭到空袭，造成至少15人死亡，包括九名儿童。胡塞武装指责沙特阿拉伯发动袭击。
+此前，受美元走强和供应过剩预期拖累，两大基准油价曾在星期二（15日）触及四个月低点，但随后反弹。
 
-法新社报道，据胡塞武装控制的萨巴通讯社报道，胡塞武装卫生部门发表声明说，“沙特敌军空军”袭击了贝都因人和流离失所者居住的帐篷，造成15名也门公民死亡，包括九名儿童和五名妇女。
+路透社星期三引述伊朗国家媒体报道， 伊朗革命卫队说 ，霍尔木兹海峡有四艘油轮爆炸起火。其中两艘在海峡东段进行船对船原油转运时爆炸，另两艘在海峡西段触及水雷后发生剧烈爆炸。
 
-胡塞武装说，袭击发生在也门西南部达利阿省由胡塞武装控制的拜特海达里（Beit al-Haidari）地区。胡塞武装此前在也门西南部发动大规模攻势。
+同日，伊拉克安全和港口官员说，两艘在巴士拉港附近装载燃料的油轮遭无人机袭击，其中一艘起火，两艘船的船员均已撤离。伊拉克石油部一名人士说，另有一艘运载伊拉克原油的油轮在距离巴士拉港口逾185公里的海域遇袭。
 
-胡塞再袭沙特首都 利雅得市中心传巨大爆炸
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5ee822a4a4d89c9c6ec0dbb238e863c2e9bde5962b50e706f76f1a028f2eb10?w=1200&ssl=1&quality=75" alt="霍尔木兹海峡冲突升级推高油价 朝每桶96美元攀升"></div><p align="center"><em>霍尔木兹海峡冲突升级推高油价 朝每桶96美元攀升</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c47606b8dbe9e9bb9ac90a172fb28a0e345ff5baa76374e0bfde7ac96d63f15&q=75" alt="胡塞再袭沙特首都 利雅得市中心传巨大爆炸"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/d7e144ce4c3beabd94dacc92f77d21caa749dbf12dd9eedfd9603ed9b30b8997?w=1200&ssl=1&quality=75" alt="明年全球原油料供过于求 摩根士丹利下调油价预测至95美元"></div><p align="center"><em>明年全球原油料供过于求 摩根士丹利下调油价预测至95美元</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4888c7adfde9a6a99cb773df357eafc50643140a7108fea61a31232754844d54&q=75" alt="也门战略重镇塔伊兹战事升级 逾百人死亡"></div><p align="center"><em>也门战略重镇塔伊兹战事升级 逾百人死亡</em></p>
+英国海事贸易行动办公室也通报，一艘油轮在沙特阿拉伯拉斯海夫吉以东海域遭不明投射物击中，机舱起火。
 
-英国批准希思罗机场上调乘客费 引航空业者不满
+美国能源信息署的数据显示，截至12月11日的一周，美国原油库存减少210万桶，降至4亿2250万桶。路透社调查的分析师原先预计，库存将增加86万桶。
 
-边“破冰”边“取暖” 高市G20奔走会习特
+国际能源署 预计，明年全球原油供应将比需求每天多出250万桶，低于此前预测的380万桶。
 
-標籤：胡塞武装、沙特阿拉伯
+需求方面，印度11月原油进口量环比下降约16％，为8月以来最低水平。路透社根据官方数据计算，中国11月原油加工量同比下降，而原油进口大增，推高了库存增量，这加剧市场中国原油需求疲弱的担忧。
+
+高盛认为，霍尔木兹海峡航运受阻可能推动各国扩大能源投资，以拓宽供应来源。高盛预计，到2028年底，绕过霍尔木兹海峡的石油管道输送能力将相当于战前海湾石油出口量的80％。
+
+標籤：油价、原油期货、原油价格
 
 
 ---
@@ -1066,7 +1080,7 @@ OpenAI基金会生命科学与疾病治疗事务主管特雷费森说：“我�
 
 *2026-12-17 10:28｜李涛*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7fed767152d12a2852f607c71b721f3e30d9cbe0c16cc56fed5b61fdb66e1084%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="花旗集团的报告说，由于财富管理业务恢复常态、利率上升导致贷款需求降温，以及东南亚数据中心领域面临不利因素，都可能给银行盈利带来风险。 （档案照片）"></div><p align="center"><em>花旗集团的报告说，由于财富管理业务恢复常态、利率上升导致贷款需求降温，以及东南亚数据中心领域面临不利因素，都可能给银行盈利带来风险。 （档案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/7fed767152d12a2852f607c71b721f3e30d9cbe0c16cc56fed5b61fdb66e1084?w=1200&ssl=1&quality=75" alt="花旗集团的报告说，由于财富管理业务恢复常态、利率上升导致贷款需求降温，以及东南亚数据中心领域面临不利因素，都可能给银行盈利带来风险。 （档案照片）"></div><p align="center"><em>花旗集团的报告说，由于财富管理业务恢复常态、利率上升导致贷款需求降温，以及东南亚数据中心领域面临不利因素，都可能给银行盈利带来风险。 （档案照片）</em></p>
 
 花旗集团 （Citigroup）基于财富管理业务放缓和贷款需求减弱可能给盈利带来风险，将 星展集团 （DBS）的股票评级从“买入”下调至“中性”。花旗也下调星展集团的盈利预测，将目标价从78元下调至63元，降幅约19.2%。
 
@@ -1078,9 +1092,9 @@ OpenAI基金会生命科学与疾病治疗事务主管特雷费森说：“我�
 
 网络安全方面，新加坡金融管理局在星展银行2022年发生 数码服务中断事件 后，对银行施加额外的营运风险加权资产要求，开创了监管先例，也凸显相关风险。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fda1a733306d989e5db697a419c2def9f768260c0b6d4c247095914bf7ad7eb11&q=75" alt="新加坡股市星期四开市跌0.67% 星展集团跌破60元"></div><p align="center"><em>新加坡股市星期四开市跌0.67% 星展集团跌破60元</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/da1a733306d989e5db697a419c2def9f768260c0b6d4c247095914bf7ad7eb11?w=1200&ssl=1&quality=75" alt="新加坡股市星期四开市跌0.67% 星展集团跌破60元"></div><p align="center"><em>新加坡股市星期四开市跌0.67% 星展集团跌破60元</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0035a9ff2b17fd5d46a349ff059913f8a30fcd897c571d878605d72929e4f06e&q=75" alt="加息预期与AI融资风险夹击 三大银行股跌近4%至5%"></div><p align="center"><em>加息预期与AI融资风险夹击 三大银行股跌近4%至5%</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/0035a9ff2b17fd5d46a349ff059913f8a30fcd897c571d878605d72929e4f06e?w=1200&ssl=1&quality=75" alt="加息预期与AI融资风险夹击 三大银行股跌近4%至5%"></div><p align="center"><em>加息预期与AI融资风险夹击 三大银行股跌近4%至5%</em></p>
 
 花旗也维持对新加坡银行股“减持”评级，并维持对华侨银行（OCBC）和大华银行（UOB）的“卖出”评级。
 
@@ -1098,7 +1112,7 @@ OpenAI基金会生命科学与疾病治疗事务主管特雷费森说：“我�
 
 新加坡股市星期四开市跌0.67% 星展集团跌破60元
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c77b36c1ba70c9278a58621be897de10e4ec84c04e7a83498b53f10dd9f1f5b%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="新加坡海峡时报指数开市跌31.77点或0.67%，报4723.03点。 （档案照片）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/9c77b36c1ba70c9278a58621be897de10e4ec84c04e7a83498b53f10dd9f1f5b?w=1200&ssl=1&quality=75" alt="新加坡海峡时报指数开市跌31.77点或0.67%，报4723.03点。 （档案照片）"></div>
 
 新加坡海峡时报指数开市跌31.77点或0.67%，报4723.03点。 （档案照片）
 
@@ -1114,9 +1128,11 @@ OpenAI基金会生命科学与疾病治疗事务主管特雷费森说：“我�
 
 亚太股市普遍承压 海指星期三微跌0.1%至4754.80点
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352&q=75" alt="亚太股市普遍承压 海指星期三微跌0.1%至4754.80点"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352?w=1200&ssl=1&quality=75" alt="亚太股市普遍承压 海指星期三微跌0.1%至4754.80点"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F307cb16c0dcfc78ac3b1aa297c80047ac6aacaa3805b5bcc9fadb1cf6bf665cd&q=75" alt="星期四可关注股票"></div><p align="center"><em>星期四可关注股票</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/307cb16c0dcfc78ac3b1aa297c80047ac6aacaa3805b5bcc9fadb1cf6bf665cd?w=1200&ssl=1&quality=75" alt="星期四可关注股票"></div><p align="center"><em>星期四可关注股票</em></p>
+
+花旗下调展望和目标价 星展股价周四一度跌破59元
 
 標籤：股市、新加坡股市、股价、海峡时报指数
 
@@ -1126,7 +1142,7 @@ OpenAI基金会生命科学与疾病治疗事务主管特雷费森说：“我�
 
 *2026-12-17 08:35｜李涛*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F59dd86c0e22588fc905bc694f35e946efa79b45fd7b0136e4af9967b8401999f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/59dd86c0e22588fc905bc694f35e946efa79b45fd7b0136e4af9967b8401999f?w=1200&ssl=1&quality=75"></div>
 
 美国科技股经历数周抛售后，市场对人工智能（AI）领域的投资信心回升，推动美国股市星期三（12月16日）大幅上涨。
 
@@ -1138,9 +1154,9 @@ OpenAI基金会生命科学与疾病治疗事务主管特雷费森说：“我�
 
 新加坡 海峡时报指数 星期三收于4754.80点，下跌4.72点或0.1%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352&q=75" alt="亚太股市普遍承压 海指星期三微跌0.1%至4754.80点"></div><p align="center"><em>亚太股市普遍承压 海指星期三微跌0.1%至4754.80点</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c7f7905b2b26a6203b641e40052dc8c356480099003d5c67f5d24b6e566e352?w=1200&ssl=1&quality=75" alt="亚太股市普遍承压 海指星期三微跌0.1%至4754.80点"></div><p align="center"><em>亚太股市普遍承压 海指星期三微跌0.1%至4754.80点</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb734dfcef5826fb793e48c2b5356b034e05acac615dd87b633dc3dc3de29ce52&q=75" alt="星展：海指明年底可升至5550点 股市崩盘概率达25%"></div><p align="center"><em>星展：海指明年底可升至5550点 股市崩盘概率达25%</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b734dfcef5826fb793e48c2b5356b034e05acac615dd87b633dc3dc3de29ce52?w=1200&ssl=1&quality=75" alt="星展：海指明年底可升至5550点 股市崩盘概率达25%"></div><p align="center"><em>星展：海指明年底可升至5550点 股市崩盘概率达25%</em></p>
 
 1） 新科工程 （ST Engineering）获得美国得克萨斯州交通部颁发总值1亿2300万美元的合同，为当地提供全州公路收费系统整合和维护服务。
 
@@ -1172,7 +1188,7 @@ OpenAI基金会生命科学与疾病治疗事务主管特雷费森说：“我�
 
 新加坡11月非石油国内出口增28.3% 非电子出口下跌
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2bb5de0147bed6042b50d71d2fe542cac7619679ec573b75bbc2ca638686ec3%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="11月电子产品国内出口同比大增149.2%，高于10月的73.7%，主要由集成电路、磁盘媒体产品和个人电脑带动。 （吴先邦摄）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2bb5de0147bed6042b50d71d2fe542cac7619679ec573b75bbc2ca638686ec3?w=1200&ssl=1&quality=75" alt="11月电子产品国内出口同比大增149.2%，高于10月的73.7%，主要由集成电路、磁盘媒体产品和个人电脑带动。 （吴先邦摄）"></div>
 
 11月电子产品国内出口同比大增149.2%，高于10月的73.7%，主要由集成电路、磁盘媒体产品和个人电脑带动。 （吴先邦摄）
 
@@ -1188,11 +1204,11 @@ OpenAI基金会生命科学与疾病治疗事务主管特雷费森说：“我�
 
 10月非石油出口劲增79.8%创50年最高 分析师：有隐忧
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffd03d0c7bf3d6a586083f9e256d90b840129392ae66fc782782619d28df9a85a&q=75" alt="10月非石油出口劲增79.8%创50年最高 分析师：有隐忧"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fd03d0c7bf3d6a586083f9e256d90b840129392ae66fc782782619d28df9a85a?w=1200&ssl=1&quality=75" alt="10月非石油出口劲增79.8%创50年最高 分析师：有隐忧"></div>
 
 新加坡全年非石油国内出口预测 大幅上调至增长14%至16%
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffaa0370cfe6481558638d79d2dfd063277b848cb5dbde3dbca0c157d927a22e4&q=75" alt="新加坡全年非石油国内出口预测 大幅上调至增长14%至16%"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/faa0370cfe6481558638d79d2dfd063277b848cb5dbde3dbca0c157d927a22e4?w=1200&ssl=1&quality=75" alt="新加坡全年非石油国内出口预测 大幅上调至增长14%至16%"></div>
 
 知情人士：长江和记旗下屈臣氏计划年底前提交IPO申请
 
@@ -1204,7 +1220,7 @@ OpenAI基金会生命科学与疾病治疗事务主管特雷费森说：“我�
 
 *2026-12-16 23:38｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ea7781fe43573fb79998541c034b582d54d846f90ff174869e8596da0a0afab%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="屈臣氏集团官网显示，它是全球最大的健康与美容零售商之一，在31个市场拥有超过1万7000家门店，其中包括英国的Superdrug连锁店和德国的Rossmann药店。 （海峡时报）"></div><p align="center"><em>屈臣氏集团官网显示，它是全球最大的健康与美容零售商之一，在31个市场拥有超过1万7000家门店，其中包括英国的Superdrug连锁店和德国的Rossmann药店。 （海峡时报）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/6ea7781fe43573fb79998541c034b582d54d846f90ff174869e8596da0a0afab?w=1200&ssl=1&quality=75" alt="屈臣氏集团官网显示，它是全球最大的健康与美容零售商之一，在31个市场拥有超过1万7000家门店，其中包括英国的Superdrug连锁店和德国的Rossmann药店。 （海峡时报）"></div><p align="center"><em>屈臣氏集团官网显示，它是全球最大的健康与美容零售商之一，在31个市场拥有超过1万7000家门店，其中包括英国的Superdrug连锁店和德国的Rossmann药店。 （海峡时报）</em></p>
 
 据知情人士透露，长江和记实业有限公司（CK Hutchison Holdings Ltd.）旗下的零售业务 屈臣氏 集团（A.S. Watson Group），计划在今年底前提交在香港和伦敦两地 上市 的申请。
 
@@ -1232,7 +1248,7 @@ OpenAI基金会生命科学与疾病治疗事务主管特雷费森说：“我�
 
 *2026-12-16 21:48｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffbc83c985f1fc1a363fd9f5d409b374629492e856da439eb1185682743d20a99%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="衡量美元兑一篮子六种货币汇率的美元指数上涨0.4%至106.28，创下自2025年3月以来的最高水平。自上周美联储会议以来，这个指数已累计上涨约1.3%。 （路透社）"></div><p align="center"><em>衡量美元兑一篮子六种货币汇率的美元指数上涨0.4%至106.28，创下自2025年3月以来的最高水平。自上周美联储会议以来，这个指数已累计上涨约1.3%。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/fbc83c985f1fc1a363fd9f5d409b374629492e856da439eb1185682743d20a99?w=1200&ssl=1&quality=75" alt="衡量美元兑一篮子六种货币汇率的美元指数上涨0.4%至106.28，创下自2025年3月以来的最高水平。自上周美联储会议以来，这个指数已累计上涨约1.3%。 （路透社）"></div><p align="center"><em>衡量美元兑一篮子六种货币汇率的美元指数上涨0.4%至106.28，创下自2025年3月以来的最高水平。自上周美联储会议以来，这个指数已累计上涨约1.3%。 （路透社）</em></p>
 
 美元 汇率星期三（12月16日）升至21个月高点，与此同时，瑞典克朗下滑。此前，瑞典中央银行（Riksbank）拉开了本周一系列央行政策决策的序幕。
 
@@ -1244,9 +1260,9 @@ OpenAI基金会生命科学与疾病治疗事务主管特雷费森说：“我�
 
 三菱日联（MUFG）全球市场（欧洲、中东和非洲地区）兼国际证券研究主管哈尔彭尼（Derek Halpenny）说：“联邦公开市场委员会（FOMC）成员的言论基调非常明确且一致，除非出现重大变化，否则很难说服FOMC在明年1月的下一次会议上不采取紧缩行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5283292078e1eec178735ef96804e2330e505c658bdcb46e6910adc3b5cb4b70&q=75" alt="通胀受控与美国加息压力 新元兑美元写逾一年新低"></div><p align="center"><em>通胀受控与美国加息压力 新元兑美元写逾一年新低</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5283292078e1eec178735ef96804e2330e505c658bdcb46e6910adc3b5cb4b70?w=1200&ssl=1&quality=75" alt="通胀受控与美国加息压力 新元兑美元写逾一年新低"></div><p align="center"><em>通胀受控与美国加息压力 新元兑美元写逾一年新低</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97a7be1d3b925d0f7792beb5f6f60bb0150238812b628b8e28fa68a5c29af182&q=75" alt="美元指数维持21个月高位 市场关注本周多地央行决策"></div><p align="center"><em>美元指数维持21个月高位 市场关注本周多地央行决策</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/97a7be1d3b925d0f7792beb5f6f60bb0150238812b628b8e28fa68a5c29af182?w=1200&ssl=1&quality=75" alt="美元指数维持21个月高位 市场关注本周多地央行决策"></div><p align="center"><em>美元指数维持21个月高位 市场关注本周多地央行决策</em></p>
 
 “若要FOMC决定不加息，经济数据走弱或股市出现进一步显著下跌，是两个可能促成这一转变的关键变量。”
 
@@ -1270,7 +1286,7 @@ OpenAI基金会生命科学与疾病治疗事务主管特雷费森说：“我�
 
 *2026-12-16 20:59｜王阳发*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcfc3d791bbf6aebdb1ee5d8291097f0d7832a2ce37ee0307255721bc7f8ab784%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="丰树工业信托的管理公司星期三宣布这项消息时说，2308万元的售价是通过内部“邀请买家出价”竞价程序确定，买家将以现金支付。 （海峡时报）"></div><p align="center"><em>丰树工业信托的管理公司星期三宣布这项消息时说，2308万元的售价是通过内部“邀请买家出价”竞价程序确定，买家将以现金支付。 （海峡时报）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cfc3d791bbf6aebdb1ee5d8291097f0d7832a2ce37ee0307255721bc7f8ab784?w=1200&ssl=1&quality=75" alt="丰树工业信托的管理公司星期三宣布这项消息时说，2308万元的售价是通过内部“邀请买家出价”竞价程序确定，买家将以现金支付。 （海峡时报）"></div><p align="center"><em>丰树工业信托的管理公司星期三宣布这项消息时说，2308万元的售价是通过内部“邀请买家出价”竞价程序确定，买家将以现金支付。 （海峡时报）</em></p>
 
 丰树工业信托 （Mapletree Industrial Trust）星期三（12月16日）签约，以2308万元脱售兀兰环道26号工业房地产（26 Woodlands Loop）给第三方买家。交易预计将于2027年上半年完成。
 
@@ -1282,9 +1298,9 @@ OpenAI基金会生命科学与疾病治疗事务主管特雷费森说：“我�
 
 管理公司总裁思民（Anand Tze Ming Chandran）说：“凭借资产脱售与后续置换举措的势头，我们正通过这个拟议资产脱售，积极优化投资组合，以降低空置风险。此外，这个拟议资产脱售还将腾出更多的举债空间，助力我们把握各类投资机遇，从而为单位持有人提供长期增长前景。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fae440022a3668ce20e2c2ce5b7ba8a23066025887d8b355386c57bae4c3edb53&q=75" alt="胜科工业与道达尔能源合资 在新加坡开展液化天然气加注业务"></div><p align="center"><em>胜科工业与道达尔能源合资 在新加坡开展液化天然气加注业务</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ae440022a3668ce20e2c2ce5b7ba8a23066025887d8b355386c57bae4c3edb53?w=1200&ssl=1&quality=75" alt="胜科工业与道达尔能源合资 在新加坡开展液化天然气加注业务"></div><p align="center"><em>胜科工业与道达尔能源合资 在新加坡开展液化天然气加注业务</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b7f279684440bcde763795f005ff10191f5b533ce904b564d6181eb9af59042&q=75" alt="丰树工业信托第二季每单位派息跌6.6%至2.97分"></div><p align="center"><em>丰树工业信托第二季每单位派息跌6.6%至2.97分</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b7f279684440bcde763795f005ff10191f5b533ce904b564d6181eb9af59042?w=1200&ssl=1&quality=75" alt="丰树工业信托第二季每单位派息跌6.6%至2.97分"></div><p align="center"><em>丰树工业信托第二季每单位派息跌6.6%至2.97分</em></p>
 
 这个拟议资产脱售所得款项净额，可用于偿还债务及满足营运资金需求。
 
@@ -1300,7 +1316,7 @@ OpenAI基金会生命科学与疾病治疗事务主管特雷费森说：“我�
 
 美收紧晶片限制或冲击区域数据中心融资 新加坡三大银行称对业务影响有限
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c75c38bd566fc9d59717e957117604e3a1618664baf69b083b81f23d59da88c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="三家新加坡银行近年来积极参与区域数据中心融资业务。根据彭博社汇编的数据，自2023年以来，星展、大华和华侨分别录得40、35和32宗业务。 （彭博社）"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5c75c38bd566fc9d59717e957117604e3a1618664baf69b083b81f23d59da88c?w=1200&ssl=1&quality=75" alt="三家新加坡银行近年来积极参与区域数据中心融资业务。根据彭博社汇编的数据，自2023年以来，星展、大华和华侨分别录得40、35和32宗业务。 （彭博社）"></div>
 
 三家新加坡银行近年来积极参与区域数据中心融资业务。根据彭博社汇编的数据，自2023年以来，星展、大华和华侨分别录得40、35和32宗业务。 （彭博社）
 
@@ -1322,7 +1338,7 @@ Silicon Box携手联华电子 推动PLP方案商业化
 
 *2026-12-16 20:14｜王阳发*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5b735c00b6fdd07adc5e5e15dc18b19bdf82a2abad8c68ed9e0829230e0997f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="这项合作正值半导体行业加快采用先进封装技术之际，双方希望借此满足人工智能基础设施日益增长的性能需求。 （商业时报）"></div><p align="center"><em>这项合作正值半导体行业加快采用先进封装技术之际，双方希望借此满足人工智能基础设施日益增长的性能需求。 （商业时报）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5b735c00b6fdd07adc5e5e15dc18b19bdf82a2abad8c68ed9e0829230e0997f?w=1200&ssl=1&quality=75" alt="这项合作正值半导体行业加快采用先进封装技术之际，双方希望借此满足人工智能基础设施日益增长的性能需求。 （商业时报）"></div><p align="center"><em>这项合作正值半导体行业加快采用先进封装技术之际，双方希望借此满足人工智能基础设施日益增长的性能需求。 （商业时报）</em></p>
 
 新加坡 晶片 封装厂Silicon Box与 台湾联华电子 （UMC，下称联电）合作，推动面板级封装技术（panel-level packaging）的商业化应用。
 
@@ -1334,69 +1350,13 @@ Silicon Box携手联华电子 推动PLP方案商业化
 
 随着人工智能和高性能计算（HPC）工作负载的增长，市场对先进封装的需求已超过了现有的制造产能。先进封装是能够实现计算单元、高带宽内存（HBM）及电源管理组件高密度集成的封装技术。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe652e924410aed20bba3e91fdc4a8e6a339b253cd3f8097753085228f97ff9cb&q=75" alt="分析：美国收紧晶片出口 或影响新加坡银行数据中心融资业务"></div><p align="center"><em>分析：美国收紧晶片出口 或影响新加坡银行数据中心融资业务</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/e652e924410aed20bba3e91fdc4a8e6a339b253cd3f8097753085228f97ff9cb?w=1200&ssl=1&quality=75" alt="分析：美国收紧晶片出口 或影响新加坡银行数据中心融资业务"></div><p align="center"><em>分析：美国收紧晶片出口 或影响新加坡银行数据中心融资业务</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93f6328066f05a89be43fbf3540d4accac8017a6e6c94a901026a551959d736f&q=75" alt="董事长涉转运英伟达晶片被控后辞职 利通电子周三跌停"></div><p align="center"><em>董事长涉转运英伟达晶片被控后辞职 利通电子周三跌停</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/93f6328066f05a89be43fbf3540d4accac8017a6e6c94a901026a551959d736f?w=1200&ssl=1&quality=75" alt="董事长涉转运英伟达晶片被控后辞职 利通电子周三跌停"></div><p align="center"><em>董事长涉转运英伟达晶片被控后辞职 利通电子周三跌停</em></p>
 
 Silicon Box与联电这次携手，目的在于解决当前半导体供应链在封装环节所面对的瓶颈问题。
 
 標籤：晶片、新加坡、半导体、人工智能
-
-
----
-### 周三美市盘前走高聚 焦辉瑞的2027年财务展望报告
-
-*2026-12-16 19:45｜李可爱*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd06549f7d2948577e8497d6244b8a8fca6527736101fa52e09724f8ebfcc9593%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-美国华尔街股市主要股指期货在星期三（12月16日）走高，半导体和人工智能（AI）类股领涨。市场也正密切关注在稍后公布的美国11月份零售销售数据，以评估消费者的韧性。
-
-在7时截稿时，标准与普尔500指数期货上升33.60点或0.49%，报6927.10点；以科技股为主的纳斯达克100指数期货起218.00点或0.85%，报25946.50点；重量级的道琼斯指数期货也升高52.20点，报47766.00点。
-
-美国股市在隔夜（星期二）收跌。尽管云服务巨头甲骨文（Oracle）因发布了超出预期的业绩预测而股价大涨，但这并没有推动受挫的科技股出现广泛的买盘。与此同时，油价下跌也拖累了能源股的表现。
-
-甲骨文股价在隔夜飙升9.9%，成为标准与普尔500指数中表现最好的股票，也创下该股自11月23日以来的最大单日涨幅。之前甲骨文公布了出色的财报，并宣布与Alphabet旗下的谷歌，以及科技巨头Meta Platforms达成了总额420亿美元的新合同。然而，AI相关的个别股的涨幅有限，反映市场对新兴技术投资回报及融资问题的持续担忧。
-
-标准与普尔500指数隔夜下跌91.12点，闭市报6893.46点。道琼斯指数则跌786.04点，闭市报47713.51点。纳斯达克100指数也退低0.86%或223.15点，最后以25728.48点收市。
-
-美国股市隔夜的交易一般，交易所的总成交量是192亿7000万股，与过去20天的197亿8000万股平均成交量相差不远。
-
-社交媒体上目前热烈讨论着Anthropic可能推出的一款名为“Fable Next”的最新模型，推动Anthropic股价在今晚盘前上涨3.51%，截稿时报133.75美元。其他与AI相关的股票也普遍走高。在截稿时，SK海力士（SK Hynix）、美光科技（Micron Technology）以及超威半导体（AMD）都上涨大约3%。
-
-电动车制造商特斯拉（Tesla）的无人驾驶技术在欧洲获得一项关键批准。欧盟是在隔夜投票批准了特斯拉的“全自动驾驶”（FSD）辅助驾驶产品，为特斯拉的辅助驾驶软件与服务开辟了新的市场。特斯拉股价在今晚盘前上升1.21%，截稿时报370.60美元。
-
-波音公司（Boeing）隔夜在西雅图完成了西南航空（Southwest Airlines）的首架737 MAX 7飞机交货行动。波音公司的737 MAX 7飞机经历了长期延期交货困境，因此这次的交货行动对该公司而言是一个重要突破。西南航空是MAX 7到目前为止的最大客户，总共订购了267架该型飞机。波音公司股价在今晚盘前上升0.21%，截稿时报150.46美元。
-
-星期三下文我们来看看制药巨头辉瑞（Pfizer）的2027年全年财务展望报告。今晚盘前该股退低0.26%，截稿时报26.53美元。
-
-盘前活跃股按序：英伟达（Nvidia）、闪迪（SanDisk）、IREN Ltd、英特尔（Intel）和BitMine Immersion Technologies。截稿时，除了BitMine Immersion Technologies股价下跌之外，其他四只活跃股的股价全部上升。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f09ce7605c9b94740cc106b21d58dd82432ee68dc15ea80177344d2fbb99d38&q=75" alt="节流有助缓冲盈利压力，但辉瑞要如期走出低谷，还得靠已上市的抗癌药扩大销售，以及减重药按计划推进。（路透社）"></div><p align="center"><em>节流有助缓冲盈利压力，但辉瑞要如期走出低谷，还得靠已上市的抗癌药扩大销售，以及减重药按计划推进。（路透社）</em></p>
-
-制药巨头 辉瑞 在隔夜盘前发布了2027年全年财务展望报告。辉瑞预计，新上市及通过收购取得的药品，在明年的营业额（按固定汇率计算）可增长约20%。与此同时，集团旗下的多款畅销药品也将陆续失去独家销售权，单是这个项目就会拖累明年营业额约50亿美元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb617b4bbfa24c75819c2b3a326117e3a8b474fb21fb3e11d37e20c84a726e952&q=75" alt="更多策略师大幅下调美股明年底目标位 标普500指数最低7000点"></div><p align="center"><em>更多策略师大幅下调美股明年底目标位 标普500指数最低7000点</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb99ed7ff316eb6eb06f840f6bd792ed245082437438c27ab66e94e69b9ce342&q=75" alt="汇丰控股将减记85亿美元权益 因会计处理方式变更"></div><p align="center"><em>汇丰控股将减记85亿美元权益 因会计处理方式变更</em></p>
-
-这家美国制药巨头在公布比市场预期逊色的2027年全年预测之后，股价在隔夜下跌了4.90%，闭市报26.59美元。
-
-辉瑞高管预计，2027年营业额应该会介于580亿美元至610亿美元，调整后的每股盈利则预料会在2.70美元至2.90美元之间。按预测中值计算，辉瑞的营业额和每股盈利将分别比今年下降约5.6%和6.7%。根据FactSet收集到的分析师平均预测，分析师原本预计辉瑞明年营业额会有605亿7000万美元，调整后的每股盈利会是2.93美元。换言之，辉瑞明年的盈利预测即使达到上限，也低过市场平均预期。
-
-另外，刚刚在11月间，辉瑞曾凭抗凝血药Eliquis和抗癌药Padcev的强劲需求，交出超出预期的季度业绩。第三季营业额达到165亿8000万美元，调整后的每股盈利是0.87美元，双双超过LSEG分析师预测的158亿7000万美元营业额和0.73美元每股盈利。辉瑞高管在隔夜维持2026年620亿美元至640亿美元的营业额预测，以及2.95美元至3.05美元的调整后每股盈利预测不变。
-
-在谈到辉瑞的药物时，Eliquis正好说明该集团目前面临的难题。这款抗凝血药是今年业绩主力，但随着它在日本和欧盟的专利期先后届满，辉瑞财务总监盖冈（Cécile Guegan）预计，Eliquis在美国以外市场的销售，将成为明年“专利到期冲击”的最大来源。集团旗下的抗癌药Ibrance和Xtandi，也将在2027年陆续失去美国市场的独家销售权。之后，辉瑞将面对价格较低的仿制药竞争。
-
-辉瑞的这种压力会一直延续到2028年。高管们说，在2028年，Eliquis也将失去美国市场的独家销售权。他们预计，药品失去独家销售权对2028年营业额造成的同比冲击将达到约75亿美元。由于部分受影响药品的盈利率较高，盖冈预计，2028年的调整后毛利率会比2027年低几个百分点。除此之外，冠病产品收入走弱、药价和汇率，全都会给明年的业绩带来额外压力。
-
-辉瑞在过去几年斥资430亿美元收购抗癌药公司Seagen，又以约100亿美元收购减重药研发商Metsera；来自Seagen的Padcev抗癌药已带动辉瑞第三季度业绩增长，减重业务则还需要时间。
-
-辉瑞董事长兼首席执行官布拉（Albert Bourla）隔夜说，集团将会极力争取让旗下的减重候选药berobenatide在2028年获有关当局批准。他认为，辉瑞有望从2029年起开始恢复增长。高管们也预计，2028年将是集团营业额和盈利的低谷。
-
-辉瑞高管们也说，2027年调整后的研发开支将介于110亿美元至120亿美元之间，按中值计算会比今年略增一些。该集团也计划在2027年至2029年再节省25亿美元的净开支，并把明年首季股息维持在每股0.43美元。
-
-標籤：今晚美市看什么、美国股市、美市、美股
 
 
 ---
@@ -2068,17 +2028,109 @@ Silicon Box与联电这次携手，目的在于解决当前半导体供应链在
 
 
 ---
+### 本地湿性黄斑病变恐引发眼底大出血 专家：及早筛查勿把视力模糊当老化
+
+*2026-12-16 21:03｜杨漾*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ed7072a8e5642685d5615336085b623758d3f06a20a371e50bef0d3227d376c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="戴荣泉（左）右眼原先患上干性老年黄斑病变，后来演变为息肉状脉络膜血管病变（PCV），导致视力模糊，无法通过驾驶体检。他的主治医生吴伟强副助理教授（右）估计，约一成的干性老年黄斑病变患者会发展为湿性，但若及时治疗，仍有望维持良好视力。 （萧紫薇摄）"></div><p align="center"><em>戴荣泉（左）右眼原先患上干性老年黄斑病变，后来演变为息肉状脉络膜血管病变（PCV），导致视力模糊，无法通过驾驶体检。他的主治医生吴伟强副助理教授（右）估计，约一成的干性老年黄斑病变患者会发展为湿性，但若及时治疗，仍有望维持良好视力。 （萧紫薇摄）</em></p>
+
+湿性眼部老年黄斑病变可严重损伤年长者视力，较不为人知的是，当中四成病例甚至会演变为一种特殊的眼底血管病变，导致眼底大出血。但由于初期不会引发疼痛，患者往往发病却不自知，直至视力严重受损才紧急求医。
+
+本地一支科研团队过去一年把眼部扫描仪器带入社区，为60岁以上居民筛查早期迹象，争取10年内将本地因老年黄斑病变导致的失明率，降低两成。
+
+老年黄斑病变（Age-Related Macular Degeneration，简称AMD）、晚期糖尿病视网膜病变、青光眼这三种眼疾状况，并列为本地年长者三大不可逆转的视力丧失主因；息肉状脉络膜血管病变（Polypoidal Choroidal Vasculopathy，简称PCV），则是湿性老年黄斑病变的一个重要亚型。
+
+国立健保集团 眼科中心（陈笃生医院）高级眼科顾问医生及研究主任吴伟强客座助理教授受访时指出，亚洲尤其东亚地区的老年黄斑病变新病例当中，PCV约占四五成，医学界因此也将之称为“亚洲型湿性老年黄斑病变”。
+
+吴伟强解释，一般湿性老年黄斑病变，是在视网膜下方长出异常的新生血管并发生渗漏或出血。但PCV患者的异常血管还会形成类似气球状的囊泡；这些囊泡一旦破裂，便会在视网膜下方引发大面积出血。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F601b76cc8f41a141e1758544062c61785e963f1bc280f89283ae3572069af637&q=75" alt="国大医院眼科与风湿科联手 跨学科攻克复杂葡萄膜炎"></div><p align="center"><em>国大医院眼科与风湿科联手 跨学科攻克复杂葡萄膜炎</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8adf52d12c92afe3c6cba51c9dd528cff0282da622523331b7a8dfc8a350ee9f&q=75" alt="配合世界视觉日 逾400名友诺士居民获免费眼科检查"></div><p align="center"><em>配合世界视觉日 逾400名友诺士居民获免费眼科检查</em></p>
+
+“出血本身通常不会引起疼痛，但患者可能会突然感到中心视力模糊，或视野中央被黑影遮挡。”
+
+由于PCV在发病初期与典型的湿性老年黄斑病变症状极为相似，医生必须借助断层扫描等专业影像检查，才能确诊病因。
+
+吴伟强补充说，一些年长患者以为视力模糊是因 白内障 所致，经检查才发现同时患有湿性老年黄斑病变或PCV。
+
+“针对这类情况，我们通常会先治疗视网膜病变，待病情稳定后再进行白内障手术，因为视网膜病变更为紧迫，而白内障通常发展比较慢。”
+
+为提升老年黄斑病变和PCV的早期检测率与治疗水平， 新加坡全国眼科中心 视网膜科主任兼高级顾问医生张翠明教授带领团队，在2018年至2024年间开展全球首个大规模针对亚洲群体的老年黄斑病变的研究。
+
+团队随后于2024年再获全国医学研究理事会拨出2500万元研究津贴，进行第二阶段研究，为期五年，范围涵盖社区检测、视力恢复、病理分析及治疗创新四大方向。
+
+张翠明受访时透露，团队过去一年走访多所民众俱乐部及一家社区医院，专为超过60岁却没在眼科中心接受定期检查的本地居民进行扫描，希望能捕捉无症状的早期患病迹象。
+
+至今有近150人参与这项社区研究，其中约有半数参与者的眼部影像显示轻微异常。研究团队还需跟进检查，才能了解这些异常影像是否与老年黄斑病变有关。
+
+接下来，研究团队计划将社区扫描范围扩大到1000人至1500人，并继续追踪，以厘清哪些早期迹象与病情恶化相关，进而建立更高效的社区筛查机制。
+
+张翠明提醒，PCV无法通过照镜子察觉，也无痛感，影响范围多集中在中央视力。也因为病情早期对周边视力的影响较小，因此容易忽视。
+
+她也说，由于视力往往能靠一只健全的眼睛独撑，患者难以察觉到单眼视力其实已受影响，她因此建议人们定期自行测试单眼视力。
+
+“早期常见的前兆包括视线扭曲，例如将直线看成曲线或波浪状。病情一旦恶化，可能出现遮挡中央视野的暗点，或视力明显下降。若出现这些视力变化，患者应尽快找眼科医生检查。”
+
+73岁的戴荣泉因视力模糊求医，确诊为干性老年黄斑病变。后来发现右眼视网膜出现积液，进一步检查后确诊PCV。
+
+大多数老年黄斑病变病例主要是细胞老化所致，属干性病变，不至于出现液体渗漏或出血。只有约一成的干性病例会发展为湿性。不过，戴荣泉接受治疗三年来，整体视力维持良好。
+
+相比之下，71岁的彭姓患者则经历一场“险情”。她几年前眼睛不适，一味用眼药水缓解，直到有一天闭上右眼，才惊觉左眼一片漆黑。
+
+她受访时说，原来健康的右眼一直在制造“假象”，让她以为自己的视力没问题，但不知左眼早已严重出血。确诊后，她开始接受眼内注药治疗。
+
+“我的左眼视力后来严重受损，影响了行动，除了不能开车，走路和上下楼梯都挺危险。我想提醒其他年长者，平时养成单边轮流测试眼睛的习惯，如果发现直线变弯、视线模糊或有暗点黑影，就得马上找专科医生检查。”
+
+標籤：新加坡全国眼科中心、国立健保集团、健康、身体检查、白内障
+
+
+---
+### 两度驾游艇闯实弹射击区 男子判罚款3500元
+
+*2026-12-16 20:53｜黄诗雨*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3b3895b0069bb4caa1fa1a068a6e8bac87b10dc3e2b26c0c69298cad684b7af7%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="被告郭伟德在短短七个月内，两次驾驶游艇闯南部岛屿实弹射击区，星期三（12月16日）被判罚款3500元。 （海峡时报）"></div><p align="center"><em>被告郭伟德在短短七个月内，两次驾驶游艇闯南部岛屿实弹射击区，星期三（12月16日）被判罚款3500元。 （海峡时报）</em></p>
+
+一名48岁男子在短短七个月内，两次驾驶游艇擅闯南部岛屿实弹射击区，被判罚款3500元。
+
+被告郭伟德（48岁，译音）星期三（12月16日）在国家法院承认两项抵触《军事演习（射击场）条例》的控状。
+
+案情显示，被告在案发期间负责驾驶名为“Artemis 1”的新加坡注册游艇。
+
+2025年12月19日下午约2时52分，被告在未经当局允许下，驾驶“Artemis 1”驶入南部岛屿实弹射击区的边界处，并停留在有关海域钓鱼。
+
+游艇一直停留到同日下午约4时，才被警察海岸卫队的巡逻艇截查，并被要求驶离该处。当时，游艇上除了被告还有两名同游者。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b60e928c8ee6169f55634e319b780915a13a9c56a2c58b58ba2c234a2b6ebfc&q=75" alt="涉两度驾游艇闯入南部岛屿实弹射击区 47岁男子被控"></div><p align="center"><em>涉两度驾游艇闯入南部岛屿实弹射击区 47岁男子被控</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa14c19cdfe220ea3ac5192d5a1464b849637034f617bafbb372546dce24ff0de&q=75" alt="三国民服役人员联手恶整同僚 各判短期拘留14天"></div><p align="center"><em>三国民服役人员联手恶整同僚 各判短期拘留14天</em></p>
+
+2026年2月9日，被告因上述违法行为接获警告，被明确告知不得再次进入南部岛屿实弹射击区。
+
+然而，被告并未汲取教训。2026年7月10日，他再次驾驶游艇驶入南部岛屿实弹射击区的边界处钓鱼，当时船上还有另外三人同行。
+
+当天下午约5时04分，警察海岸卫队发现被告的游艇行踪，随即派巡逻艇前去截查。
+
+被告发现巡逻艇靠近后，立即驾驶游艇驶离，企图逃避执法人员侦查。警察海岸卫队人员追上被告游艇，并核实船上共四人的身份。
+
+控方指出，被告在首次违例后已接获警告，却仍在警告期限内二度违例，并在发现巡逻艇后试图逃离，促请法官判处他3500元罚款。
+
+標籤：法庭新闻、警察部队
+
+
+---
 ### 爱情有多甜钱包说了算？近八成本地单身者：宁爱低薪储蓄者 不选高薪月光族
 
 *2026-12-16 19:39｜黄银川*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96179d76bba6d0fe67b57be97b016fbd61b13d280954a0e57c989588f1dab9a4%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="调查发现，每10人当中，近八人宁可选择收入较低、但懂得规划开销和储蓄的对象约会交往，也不爱收入高但花钱随性的人。 （何家俊摄）"></div><p align="center"><em>调查发现，每10人当中，近八人宁可选择收入较低、但懂得规划开销和储蓄的对象约会交往，也不爱收入高但花钱随性的人。 （何家俊摄）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/96179d76bba6d0fe67b57be97b016fbd61b13d280954a0e57c989588f1dab9a4?w=1200&ssl=1&quality=75" alt="调查发现，每10人当中，近八人宁可选择收入较低、但懂得规划开销和储蓄的对象约会交往，也不爱收入高但花钱随性的人。 （何家俊摄）"></div><p align="center"><em>调查发现，每10人当中，近八人宁可选择收入较低、但懂得规划开销和储蓄的对象约会交往，也不爱收入高但花钱随性的人。 （何家俊摄）</em></p>
 
 爱情与钱包哪个更重要？爱情的模样，在多大程度上由钱包说了算？本地一项 调查 显示， 财务状况 与理财习惯，已成单身者约会寻找长期交往对象的重要条件之一，不过有近八成受访的单身者，宁与年收入6万5000元懂得储蓄者交往，也不愿选择一年赚32万5000元却挥霍成性者。
 
 约会应用Coffee Meets Bagel与财富管理平台智安投（Endowus）今年9月24日至10月5日展开调查：“金钱如何形塑爱情”，访问新加坡Coffee Meets Bagel的单身用户，男女比例各占一半，受访者年龄都至少25岁，当中超过八成介于25岁至44岁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F12149199ec92f8eb7a8808aa773dd6ee68d909ef7986f1fbe21ba04b35c0ebb5&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/12149199ec92f8eb7a8808aa773dd6ee68d909ef7986f1fbe21ba04b35c0ebb5?w=1200&ssl=1&quality=75"></div>
 
 调查探讨财务期望、生活费上涨和金钱等相关话题，如何影响现代人择偶约会与长期伴侣关系。
 
@@ -2086,9 +2138,9 @@ Silicon Box与联电这次携手，目的在于解决当前半导体供应链在
 
 58%受访者也认为，他们如今比起五年前更在乎潜在伴侣的财务状况。按性别区分的话，70%女性与46%男性如今比过去更重视这个条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef8ad1fe04f8ad7c1d8296896fcf89820bf2d1edcbc1ccdd8dadc9e4af6406dd&q=75" alt="政府相亲平台牵线“姐弟配” 相差14岁未开聊就告吹"></div><p align="center"><em>政府相亲平台牵线“姐弟配” 相差14岁未开聊就告吹</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef8ad1fe04f8ad7c1d8296896fcf89820bf2d1edcbc1ccdd8dadc9e4af6406dd?w=1200&ssl=1&quality=75" alt="政府相亲平台牵线“姐弟配” 相差14岁未开聊就告吹"></div><p align="center"><em>政府相亲平台牵线“姐弟配” 相差14岁未开聊就告吹</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faaaa00fff95e0f33e2386331ebeb375f6a2be2069f6ab417c032e8b32febc580&q=75" alt="本地年轻人单身趋势加剧 育有子女家庭占比再下滑"></div><p align="center"><em>本地年轻人单身趋势加剧 育有子女家庭占比再下滑</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/aaaa00fff95e0f33e2386331ebeb375f6a2be2069f6ab417c032e8b32febc580?w=1200&ssl=1&quality=75" alt="本地年轻人单身趋势加剧 育有子女家庭占比再下滑"></div><p align="center"><em>本地年轻人单身趋势加剧 育有子女家庭占比再下滑</em></p>
 
 调查数据也总结出情侣在维系感情时与金钱相关的种种指标。23%受访者曾因金钱问题结束一段关系，或一度考虑分手。其中，17%曾因此分手，另有6%一度接近分手。
 
@@ -2128,7 +2180,7 @@ Endowus新加坡客户顾问部董事总经理及主管钟思雯说，共同累�
 
 *2026-12-16 19:00｜陆佳丽*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F276f6b9d0a163dc9733c0476419c8c1d6dc8f7ffe34fcfb1b3851f9b3e3c0b35%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="数国执法机构在12月2日至4日于曼谷展开第五次联合执法行动，这些机构共享涉及40个诈骗中心的线索，并确认已逮捕涉及36起网络诈骗案件的50人。 （泰国皇家警察提供）"></div><p align="center"><em>数国执法机构在12月2日至4日于曼谷展开第五次联合执法行动，这些机构共享涉及40个诈骗中心的线索，并确认已逮捕涉及36起网络诈骗案件的50人。 （泰国皇家警察提供）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/276f6b9d0a163dc9733c0476419c8c1d6dc8f7ffe34fcfb1b3851f9b3e3c0b35?w=1200&ssl=1&quality=75" alt="数国执法机构在12月2日至4日于曼谷展开第五次联合执法行动，这些机构共享涉及40个诈骗中心的线索，并确认已逮捕涉及36起网络诈骗案件的50人。 （泰国皇家警察提供）"></div><p align="center"><em>数国执法机构在12月2日至4日于曼谷展开第五次联合执法行动，这些机构共享涉及40个诈骗中心的线索，并确认已逮捕涉及36起网络诈骗案件的50人。 （泰国皇家警察提供）</em></p>
 
 网络科技巨头 Meta 在12月初的第五次跨国联合执法行动中，关闭了24万5000个疑似与 诈骗 团伙有关的账号，其中逾2万1700个账号是借助我国警方提供的情报后封禁。参与行动的还有泰国皇家警察部队、美国联邦调查局及其他国家的执法单位。
 
@@ -2140,9 +2192,9 @@ Endowus新加坡客户顾问部董事总经理及主管钟思雯说，共同累�
 
 新加坡警方在答复《联合早报》询问时证实，确实有为Meta这次的行动提供了支援。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcedf42e61f3f26af7ca665edec94f774c9e11ff63e8b748f123daa7e7e98e0a5&q=75" alt="WhatsApp防止诈骗新功能 系统识别可疑信息会暂停对话发警示"></div><p align="center"><em>WhatsApp防止诈骗新功能 系统识别可疑信息会暂停对话发警示</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/cedf42e61f3f26af7ca665edec94f774c9e11ff63e8b748f123daa7e7e98e0a5?w=1200&ssl=1&quality=75" alt="WhatsApp防止诈骗新功能 系统识别可疑信息会暂停对话发警示"></div><p align="center"><em>WhatsApp防止诈骗新功能 系统识别可疑信息会暂停对话发警示</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F691f08573f40949cf29f4a7607fa296d929e286ed5f9266b2348764fdedce629&q=75" alt="警方出台三大线上反诈守则 违规平台最高拟罚千万元"></div><p align="center"><em>警方出台三大线上反诈守则 违规平台最高拟罚千万元</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/691f08573f40949cf29f4a7607fa296d929e286ed5f9266b2348764fdedce629?w=1200&ssl=1&quality=75" alt="警方出台三大线上反诈守则 违规平台最高拟罚千万元"></div><p align="center"><em>警方出台三大线上反诈守则 违规平台最高拟罚千万元</em></p>
 
 新加坡警察部队刑事侦查局助理局长（网络罪案署）江雨阳副助理警察总监在文告中说：“执法机构与行业伙伴之间有效合作，可让诈骗集团承担应有的后果。新加坡警察部队期待继续与业界合作，侦测和打击诈骗集团活动，将诈骗犯罪分子绳之以法。”
 
@@ -2539,70 +2591,6 @@ Swee Lee说，公司于上星期五（11日）首次发现一家服务供应商�
 公司指出，服务供应商已阻止未经授权的访问，并在外部网络安全专家的协助下监控其系统。此外，他们还更换系统的访问密钥，防止进一步的未经授权访问。
 
 標籤：网络攻击、网络安全、资料外泄、曾兄弟旅行社、个人资料、个人资料保护委员会
-
-
----
-### 妇猝逝遗爱人间 捐献肝肾救两人
-
-*2026-12-16 14:38｜李高乐*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Ffe4b147301706d3d41baebb13ff1c134a44069e6b196382457608070d9e66079%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="儿子在母亲离世一年后，讲述她遗爱人间的事迹。 （庄耿闻摄）"></div><p align="center"><em>儿子在母亲离世一年后，讲述她遗爱人间的事迹。 （庄耿闻摄）</em></p>
-
-六旬妇因动脉瘤突发昏迷，最终不幸脑死。家属悲恸之余，决定捐出肝脏、肾脏、眼角膜、心脏瓣膜、髂血管和皮肤，遗爱人间。近期，六旬妇的肾脏与肝脏已成功移植，挽救了他人生命，儿子倍感欣慰。
-
-遗爱人间的是一名60岁妇女，她于去年11月在新山亲戚家中突然倒下，紧急送回新加坡中央医院抢救后仍回天乏术。
-
-不愿透露姓名的儿子（32岁）接受《新明日报》访问时说，母亲因动脉瘤陷入昏迷，最终宣布脑死；当医生宣布母亲脑死之际，也询问了家属意愿，是否愿意捐出母亲的器官。
-
-“我和妹妹当时同意捐出母亲的器官。母亲生前没有任何病痛，平常也很照顾自己。”
-
-事后，在母亲的丧礼上，有一名医生还亲自将感谢状交到儿子手中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fddb5bd0936393c03a8530dd1049545da7dd3ec65792b7548919454618ef7b93f&q=75" alt="本地首名活体子宫移植受赠者顺利产女"></div><p align="center"><em>本地首名活体子宫移植受赠者顺利产女</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F30344cc764f967b98f80447a884954f16dc332b5db9fdfdcd699a1a9d81234f4&q=75" alt="24岁泰拳手赛后昏迷离世捐器官遗爱人间 父母盼悲剧不再重演"></div><p align="center"><em>24岁泰拳手赛后昏迷离世捐器官遗爱人间 父母盼悲剧不再重演</em></p>
-
-这张感谢状由全国器官移植组（NOTU）发出，感谢妇女于2025年11月26日捐赠器官和组织的慷慨行为。感谢状也提到，妇女捐赠了肝脏、肾脏、眼角膜、心脏瓣膜、髂血管和皮肤。
-
-事隔超过一年，儿子没料到上周会收到全国器官移植组的感谢信函，指母亲的肝脏与肾脏已成功救治了两名病患。
-
-内容提到，他母亲的肝脏让一位66岁的妇女重获新生，对方原先患有胆管炎，并伴有长期严重的肝功能衰竭。等待了近四个月后重获新生，66岁妇女如今能够与丈夫和孩子们共度更多时光。
-
-此外，母亲的一对肾脏则移植到一名65岁的男子身上，对方患有慢性肾小球肾炎，并洗肾超过12年。这次移植让他获得了重新度过充实生活的机会。
-
-全国器官移植组也透露，母亲的眼角膜、髂血管和心脏瓣膜目前正在组织库中进行处理，未来将用于协助其他病患的手术。
-
-完整报道，请翻阅2026年12月16日的《新明日报》。
-
-標籤：民生民声、器官移植
-
-
----
-### 确保沿路U转更安全 武吉知马路上段部分路段车速限制下调
-
-*2026-12-16 14:34｜联合早报*
-
-确保沿路U转更安全 武吉知马路上段部分路段车速限制下调
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc34f8a83c33594f8100ec1f0409d760c9729fb852dcd362c856a9146cc3e50f6%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="荷兰—武吉知马集选区负责基层事务的议员沈颖（外交部兼内政部第二部长）说，相关机构后决定，12月17日起下调武吉知马路上段谦道地铁站驶向海希德路之间的路段车速，最高车速限制从原来的时速70公里下调至时速60公里。 （取自沈颖脸书）"></div>
-
-荷兰—武吉知马集选区负责基层事务的议员沈颖（外交部兼内政部第二部长）说，相关机构后决定，12月17日起下调武吉知马路上段谦道地铁站驶向海希德路之间的路段车速，最高车速限制从原来的时速70公里下调至时速60公里。 （取自沈颖脸书）
-
-从星期四（12月17日）起，武吉知马路上段从谦道地铁站朝海希德路行驶的路段，最高车速限制将从每小时70公里下调至每小时60公里。这是为了确保沿路U转更安全。
-
-负责基层事务的议员（外交部兼内政部第二部长），星期三（16日）在脸书发文说，这一带居民经常反映公路安全隐患，包括武吉知马路上段沿路U转开往海希德（Hindhede）方向不时引发交通事故或险些发生交通事故。
-
-她说，相关机构研究后决定，12月17日起将武吉知马路上段上述路段的车速限制，下调至每小时60公里。根据她附上的图解，具体减速的是介于谦道（Hume）地铁站至左转进入海希德路（Hindhede Road）之间的路段。沈颖吁请所有公路使用者以安全为先。
-
-降车速优化步行路线 裕廊东24街“安行街道” 料明年完工
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51e8fbecaa2945a59dd02d7784874aaf0108f18440ab2c69d1da409d549268d8&q=75" alt="降车速优化步行路线 裕廊东24街“安行街道” 料明年完工"></div>
-
-交警加强打击酒驾力度 明年3月起收紧酒测标准
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac5dd07b6fc3368c4e4d7bb15f223d8fe6a5a584e52e4816f5da2e9b7e3558e6&q=75" alt="交警加强打击酒驾力度 明年3月起收紧酒测标准"></div>
-
-標籤：公路安全、武吉知马、沈颖
 
 
 ---
@@ -3084,6 +3072,36 @@ Aivres则曾向总部位于新加坡的云服务商超速国际（Megaspeed）�
 
 
 ---
+### 胡塞武装指沙特发动空袭 造成至少15人死亡
+
+*2026-12-17 00:10｜联合早报*
+
+胡塞武装指沙特发动空袭 造成至少15人死亡
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F86935f4335ed74606939e0e5cad72c763c0b0f89817b69db887ca4e18befde13%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="也门胡塞武装说，安置贝都因人和流离失所者的帐篷遭到沙特阿拉伯空袭，造成至少15人死亡，包括九名儿童。 （路透社）"></div>
+
+也门胡塞武装说，安置贝都因人和流离失所者的帐篷遭到沙特阿拉伯空袭，造成至少15人死亡，包括九名儿童。 （路透社）
+
+也门胡塞武装星期三（12月16日）说，安置贝都因人和流离失所者的帐篷遭到空袭，造成至少15人死亡，包括九名儿童。胡塞武装指责沙特阿拉伯发动袭击。
+
+法新社报道，据胡塞武装控制的萨巴通讯社报道，胡塞武装卫生部门发表声明说，“沙特敌军空军”袭击了贝都因人和流离失所者居住的帐篷，造成15名也门公民死亡，包括九名儿童和五名妇女。
+
+胡塞武装说，袭击发生在也门西南部达利阿省由胡塞武装控制的拜特海达里（Beit al-Haidari）地区。胡塞武装此前在也门西南部发动大规模攻势。
+
+胡塞再袭沙特首都 利雅得市中心传巨大爆炸
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c47606b8dbe9e9bb9ac90a172fb28a0e345ff5baa76374e0bfde7ac96d63f15&q=75" alt="胡塞再袭沙特首都 利雅得市中心传巨大爆炸"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4888c7adfde9a6a99cb773df357eafc50643140a7108fea61a31232754844d54&q=75" alt="也门战略重镇塔伊兹战事升级 逾百人死亡"></div><p align="center"><em>也门战略重镇塔伊兹战事升级 逾百人死亡</em></p>
+
+英国批准希思罗机场上调乘客费 引航空业者不满
+
+边“破冰”边“取暖” 高市G20奔走会习特
+
+標籤：胡塞武装、沙特阿拉伯
+
+
+---
 ### 英国批准希思罗机场上调乘客费 引航空业者不满
 
 *2026-12-16 22:11｜联合早报*
@@ -3116,7 +3134,7 @@ Aivres则曾向总部位于新加坡的云服务商超速国际（Megaspeed）�
 
 *2026-12-16 21:46｜海珂娴*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5458b7caf14a215fc0f20dcb38573782fe8717e33ae702fac44f2083f21ad76f%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国总统特朗普（前右）形容二十国集团（G20）迈阿密峰会达成的《多拉尔宣言》是一项非凡成果。图为特朗普星期二（12月15日）出席峰会一场有关能源供应的全体会议时，通过译员与中国国家主席习近平（前左）和外交部长王毅（后左）交谈。 （法新社）"></div><p align="center"><em>美国总统特朗普（前右）形容二十国集团（G20）迈阿密峰会达成的《多拉尔宣言》是一项非凡成果。图为特朗普星期二（12月15日）出席峰会一场有关能源供应的全体会议时，通过译员与中国国家主席习近平（前左）和外交部长王毅（后左）交谈。 （法新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/5458b7caf14a215fc0f20dcb38573782fe8717e33ae702fac44f2083f21ad76f?w=1200&ssl=1&quality=75" alt="美国总统特朗普（前右）形容二十国集团（G20）迈阿密峰会达成的《多拉尔宣言》是一项非凡成果。图为特朗普星期二（12月15日）出席峰会一场有关能源供应的全体会议时，通过译员与中国国家主席习近平（前左）和外交部长王毅（后左）交谈。 （法新社）"></div><p align="center"><em>美国总统特朗普（前右）形容二十国集团（G20）迈阿密峰会达成的《多拉尔宣言》是一项非凡成果。图为特朗普星期二（12月15日）出席峰会一场有关能源供应的全体会议时，通过译员与中国国家主席习近平（前左）和外交部长王毅（后左）交谈。 （法新社）</em></p>
 
 （华盛顿综合电）二十国集团迈阿密峰会落幕，峰会联合宣言对俄乌和伊朗战争两大热点议题均未直接点名，令欧洲国家表达遗憾与不满。宣言也未涉及气候变化和能源转型等议题，巴西成为唯一拒绝签署宣言的与会成员国。
 
@@ -3130,7 +3148,7 @@ Aivres则曾向总部位于新加坡的云服务商超速国际（Megaspeed）�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F57e66389aa12e8e1f2647edf0e418b76f33f0facd86f7812476193a28e4bffb0&q=75" alt="美国主场受冷落 G20领导人绕开特朗普"></div><p align="center"><em>美国主场受冷落 G20领导人绕开特朗普</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8d9b1883c6602821db594060eedbd4d284908512ff71242c4a729cbfb8854834&q=75" alt="打破闭门传统全程直播 G20成外交真人秀"></div><p align="center"><em>打破闭门传统全程直播 G20成外交真人秀</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/8d9b1883c6602821db594060eedbd4d284908512ff71242c4a729cbfb8854834?w=1200&ssl=1&quality=75" alt="打破闭门传统全程直播 G20成外交真人秀"></div><p align="center"><em>打破闭门传统全程直播 G20成外交真人秀</em></p>
 
 巴西外交部发表声明说，宣言遗漏了气候变化、能源转型、可再生能源和可持续发展等巴西认为至关重要的议题，也包含一些巴西无法认同的内容。巴西政府因此不承认这份文件是G20领导人宣言。
 
@@ -3168,7 +3186,7 @@ Aivres则曾向总部位于新加坡的云服务商超速国际（Megaspeed）�
 
 *2026-12-16 21:13｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F45a8942251471036075e40ae49c520662bd646e75b15d31695ace58b7925d74c%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="美国五个州要求法院颁布禁令，禁止中美多个AI巨头在缺乏独立安全监督的情况下开发或发布高风险AI模型。 （路透社）"></div><p align="center"><em>美国五个州要求法院颁布禁令，禁止中美多个AI巨头在缺乏独立安全监督的情况下开发或发布高风险AI模型。 （路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/45a8942251471036075e40ae49c520662bd646e75b15d31695ace58b7925d74c?w=1200&ssl=1&quality=75" alt="美国五个州要求法院颁布禁令，禁止中美多个AI巨头在缺乏独立安全监督的情况下开发或发布高风险AI模型。 （路透社）"></div><p align="center"><em>美国五个州要求法院颁布禁令，禁止中美多个AI巨头在缺乏独立安全监督的情况下开发或发布高风险AI模型。 （路透社）</em></p>
 
 路透社查阅的一份起诉书显示，美国五个州已对多家中美人工智能（AI）巨头提起诉讼，寻求法院颁布禁令，阻止这些企业开发和发布被指对儿童及公共安全构成不可接受风险的AI系统。
 
@@ -3182,7 +3200,7 @@ Aivres则曾向总部位于新加坡的云服务商超速国际（Megaspeed）�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F389036b5873c5dae928f804035d2379ce6de370e3f8b9f5b47aa13f2ab7a4dd1&q=75" alt="黄循财总理美国G20发言：须加速用AI促增长 改善人民生活"></div><p align="center"><em>黄循财总理美国G20发言：须加速用AI促增长 改善人民生活</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd34e9c0161e00afde5b4f183cc2a885b83b5789ebda92846b81142d0a3ba6a5&q=75" alt="AI技术加微软漏洞 美国至少80政府机构遭遇网攻"></div><p align="center"><em>AI技术加微软漏洞 美国至少80政府机构遭遇网攻</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd34e9c0161e00afde5b4f183cc2a885b83b5789ebda92846b81142d0a3ba6a5?w=1200&ssl=1&quality=75" alt="AI技术加微软漏洞 美国至少80政府机构遭遇网攻"></div><p align="center"><em>AI技术加微软漏洞 美国至少80政府机构遭遇网攻</em></p>
 
 五州在起诉书中指控，这些企业目前的做法违反有关妨害公众利益的法律，并构成“异常危险活动”。
 
@@ -3469,35 +3487,3 @@ G20峰会第二天，摄像机在主会场捕捉到了意味深长的一幕：�
 美国纽约机场致命碰撞 两空管员提前下班遭解雇
 
 標籤：朝鲜、韩国、朝鲜核计划
-
-
----
-### 韩国央行行长：总部迁离首尔将损害央行独立性
-
-*2026-12-16 17:18｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F379234d2d75485abdb946a50d14c041f1a17fc52193ff6ba804c32577bf665da%3Fo%3Dzbimg%26oloc%3Dse&q=75" alt="韩国李在明政府今年10月公布计划，拟在2031年之前将44个政府机构迁往世宗市，但上个月将搬迁名单缩减至31个机构。 （路透社）"></div><p align="center"><em>韩国李在明政府今年10月公布计划，拟在2031年之前将44个政府机构迁往世宗市，但上个月将搬迁名单缩减至31个机构。 （路透社）</em></p>
-
-韩国中央银行行长申铉松星期三（12月16日）警告，将央行总部迁离首尔，将削弱央行的独立性，并损害韩国的国家信誉。
-
-路透社报道，申铉松发表上述言论之际，韩国总统李在明正加快推进地方分权计划，将政府机构迁往首尔以南约120公里的世宗市。
-
-申铉松在发给央行员工的声明中说：“韩国央行并非行政机关。”
-
-声明说：“中央银行体系的运作，有赖于国内外对央行能够独立于政治和行政体系制定及执行政策的信任。”
-
-“若忽视这一根本机制，依据政府指令迁移央行总部，不仅会削弱国内外对韩国中央银行体系的信心，也会对韩国的主权信用产生负面影响。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F365777f2209d6fa2c0b3ae2b1feaa8117a891d2e873b6976816f6a64c0aea109&q=75" alt="韩国央行报告：AI对韩青年就业构成风险"></div><p align="center"><em>韩国央行报告：AI对韩青年就业构成风险</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33a140e2d94d56da651a4109430e88283fdda0a2066583df7902eb10b49f7da0&q=75" alt="韩国央行三年半来首次加息25个基点 应对高通胀与韩元贬值"></div><p align="center"><em>韩国央行三年半来首次加息25个基点 应对高通胀与韩元贬值</em></p>
-
-韩国国土交通部发言人说，该部门不对个别机构的搬迁计划置评。
-
-申铉松将据报拟议中的搬迁比作“将心脏从身体中剥离”，强调央行必须留在拥有核心支付和结算基础设施的金融中心，并以德国法兰克福和澳大利亚悉尼为例。
-
-申铉松也警告，在外部风险加剧之际，不应扰乱央行的运作。他指出，美国联邦储备局的货币紧缩立场引发全球经济波动，人工智能和半导体领域面临不确定性，金融基础设施面对的网络安全威胁也日益加剧。
-
-李在明政府今年10月公布计划，拟在2031年之前将44个政府机构迁往世宗市，但上个月将搬迁名单缩减至31个机构。
-
-標籤：韩国、央行

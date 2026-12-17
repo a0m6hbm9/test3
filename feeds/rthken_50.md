@@ -1,3 +1,39 @@
+### Kai Tak transit meeting arranged to expedite project
+
+*2026-12-17 10:48*
+
+added by RTHK
+
+Kai Tak transit meeting arranged to expedite project
+
+2026-12-17 HKT 10:48
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881857_1_20261217100036.jpg?w=800&ssl=1&quality=75" alt="The joint venture, Smart and Green Transit Holdings Limited, will be responsible for the financing, design, construction, operation and maintenance of the system. Photo courtesy of Information Services Department"></div>
+
+The joint venture, Smart and Green Transit Holdings Limited, will be responsible for the financing, design, construction, operation and maintenance of the system. Photo courtesy of Information Services Department
+
+A project manager at the government department overseeing the Kai Tak transit scheme said a working meeting with the contractor had already been arranged to speed up the process. The Civil Engineering and Development Department's Michael Leung’s comments came as authorities signed a provisional agreement with Smart and Green Transit Holdings Limited (SGT), a joint venture between Sun Hung Kai Properties and Transport International Holdings, after SGT was awarded the HK$3.3 billion Kai Tak Smart and Green Mass Transit System project. The transit system will feature six elevated stations linking the cruise terminal and Kai Tak MTR Station, with operations expected to begin in 2031. Speaking on an RTHK radio programme, Leung said several procedural steps remained before the formal project agreement could be signed. "The Land-based Mass Transit Systems Bill is being considered by the Legislative Council. In other words, the bill will of course regulate this and also future smart and green systems," he said. "Going forward, we already signed a provisional agreement on Wednesday. After the Legislative Council considers the legislation and the Executive Council grants the franchise, the project agreement will be formally signed." Once the working meeting takes place, Leung said the contractor will proceed to design work, which will then go through statutory and consultation processes involving the District Council and the Harbourfront Commission. "We hope our design will be optimised and strengthened to be people-oriented. The timeframe from 2027 to 2030 is actually quite tight. Besides building the system, we need to reserve time for trial operation," he said. "For all these trial runs, perhaps we need to leave half a year or nine months to ensure that all systems operate normally and safely before they are opened to the public." Leung said the line will adopt the Autonomous Rail Rapid Transit system supplied by the CRRC Group, which has considerable experience on the mainland. He added that the company’s technical proposal includes using prefabricated components and electromechanical parts made off-site and delivered to the site for assembly "like building blocks". The aim, he said, is to speed up progress, improve quality and safety, and reduce the impact on residents. Leung noted that earlier visits to stakeholders produced suggestions that the system be extended to other important facilities, such as Kai Tak Hospital. The contractor has therefore been required to reserve space in the design for future extension, though Leung stressed that completing the main line is the priority at the moment.
+
+
+---
+### HK stocks slip as US gains lift rest of region
+
+*2026-12-17 10:35*
+
+added by RTHK
+
+HK stocks slip as US gains lift rest of region
+
+2026-12-17 HKT 10:35
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881861_1_20261217103057.jpg?w=800&ssl=1&quality=75" alt="The Hang Seng Index fell 114 points, or 0.52 percent, to 21,842 at the start of trading in Hong Kong on Thursday. File photo: Reuters"></div>
+
+The Hang Seng Index fell 114 points, or 0.52 percent, to 21,842 at the start of trading in Hong Kong on Thursday. File photo: Reuters
+
+Stocks rose at the start of trading in Asia on Thursday as a rally in US equities overnight lifted regional shares, as traders counted down to several expected interest rate hikes from global central banks. In Hong Kong, the benchmark Hang Seng Index started trading for the day down 114 points, or 0.52 percent, at 21,842. The tech index slipped nine points, or 0.27 percent, to 3,547 while the China Enterprises Index fell 30 points, or 0.4 percent, to 7,457. Up north, the benchmark Shanghai Composite Index opened up five points, or 0.15 percent, at 3,627. The Shenzhen Component Index was 47 points, or 0.44 percent, higher at 10,853 while the ChiNext Index was up 15 points, or 0.67 percent, at 2,375. In Tokyo, the Nikkei opened 492 points, or 0.84 percent, higher at 58,525 before piling on the gains to be 1,421 points up at one stage before noon. In Seoul, the Kospi started 152 points, or 3.02 percent, up at 5,192 before pulling back to be 94 points higher at one stage before lunch. "The bounce on Wall Street ought to support beleaguered Asian stock markets today, which have been weighed down by the deflating AI trade," said Kyle Rodda, senior market analyst at Capital.com in Melbourne. "The markets are far from out of the woods yet," he added. "There’s not been the sort of circuit-breaker – a story to really flip or shift the narrative – you’d typically expect to turn the trend." The opening market gains came ahead of interest rate decisions by the European Central Bank and the Bank of England later. Both are expected to hike interest rates by 25 basis points, though the UK central bank's decision is more uncertain after Wednesday's inflation data fell below estimates, while the European decision is seen as a lock. (Agencies)
+
+
+---
 ### Stolen Nvidia chips seized after police freeway chase
 
 *2026-12-17 10:10*
@@ -8,7 +44,7 @@ Stolen Nvidia chips seized after police freeway chase
 
 2026-12-17 HKT 10:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881854_1_20261217094427.jpg&q=75" alt="Amrinder Singh, 25, was arrested in connection with a stolen tractor-trailer containing Nvidia chips. Photo: Reuters via Fontana Police Department"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881854_1_20261217094427.jpg?w=800&ssl=1&quality=75" alt="Amrinder Singh, 25, was arrested in connection with a stolen tractor-trailer containing Nvidia chips. Photo: Reuters via Fontana Police Department"></div>
 
 Amrinder Singh, 25, was arrested in connection with a stolen tractor-trailer containing Nvidia chips. Photo: Reuters via Fontana Police Department
 
@@ -28,7 +64,7 @@ US Senate passes Chinese car ban through 2042
 
 2026-12-17 HKT 08:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881842_1_20261217081730.jpg&q=75" alt="China has said it strongly opposes the bill that, if enacted, would keep Chinese vehicles out of the US until at least 2042. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881842_1_20261217081730.jpg?w=800&ssl=1&quality=75" alt="China has said it strongly opposes the bill that, if enacted, would keep Chinese vehicles out of the US until at least 2042. File photo: Reuters"></div>
 
 China has said it strongly opposes the bill that, if enacted, would keep Chinese vehicles out of the US until at least 2042. File photo: Reuters
 
@@ -48,7 +84,7 @@ NBA to add expansion teams in Vegas, Seattle: report
 
 2026-12-17 HKT 08:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881840_1_20261217075117.jpg&q=75" alt="NBA commissioner Adam Silver has said he's hopeful that the league will be expanding to Las Vegas and Seattle. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881840_1_20261217075117.jpg?w=800&ssl=1&quality=75" alt="NBA commissioner Adam Silver has said he's hopeful that the league will be expanding to Las Vegas and Seattle. File photo: Reuters"></div>
 
 NBA commissioner Adam Silver has said he's hopeful that the league will be expanding to Las Vegas and Seattle. File photo: Reuters
 
@@ -70,7 +106,7 @@ Liverpool's young guns fire Reds into League Cup semis
 
 2026-12-17 HKT 07:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881839_1_20261217074327.jpg&q=75" alt="James McConnell scored his first senior Liverpool goal in a 4-2 win over Bournemouth at Anfield. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881839_1_20261217074327.jpg?w=800&ssl=1&quality=75" alt="James McConnell scored his first senior Liverpool goal in a 4-2 win over Bournemouth at Anfield. Photo: Reuters"></div>
 
 James McConnell scored his first senior Liverpool goal in a 4-2 win over Bournemouth at Anfield. Photo: Reuters
 
@@ -90,7 +126,7 @@ PSG see off Sundowns to retain Intercontinental Cup
 
 2026-12-17 HKT 07:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881837_1_20261217073657.jpg&q=75" alt="PSG retained the Intercontinental Cup with a 2-0 win at the Ahmad bin Ali Stadium in Qatar. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881837_1_20261217073657.jpg?w=800&ssl=1&quality=75" alt="PSG retained the Intercontinental Cup with a 2-0 win at the Ahmad bin Ali Stadium in Qatar. Photo: Reuters"></div>
 
 PSG retained the Intercontinental Cup with a 2-0 win at the Ahmad bin Ali Stadium in Qatar. Photo: Reuters
 
@@ -110,7 +146,7 @@ Six 2030 World Cup hosts to qualify automatically
 
 2026-12-17 HKT 07:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881821_1_20261217025052.jpg&q=75" alt="Conmebol President Paraguayan Alejandro Dominguez celebrates the ratification of Argentina, Paraguay, and Uruguay as host countries. Photo: AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881821_1_20261217025052.jpg?w=800&ssl=1&quality=75" alt="Conmebol President Paraguayan Alejandro Dominguez celebrates the ratification of Argentina, Paraguay, and Uruguay as host countries. Photo: AFP"></div>
 
 Conmebol President Paraguayan Alejandro Dominguez celebrates the ratification of Argentina, Paraguay, and Uruguay as host countries. Photo: AFP
 
@@ -130,7 +166,7 @@ France wants April 1 start for kids social media ban
 
 2026-12-17 HKT 07:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881820_1_20261217024039.jpg&q=75" alt="The govt has reworked its proposal in a second attempt to introduce such a ban after an earlier version was struck down by the Constitutional Council. Image: AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881820_1_20261217024039.jpg?w=800&ssl=1&quality=75" alt="The govt has reworked its proposal in a second attempt to introduce such a ban after an earlier version was struck down by the Constitutional Council. Image: AFP"></div>
 
 The govt has reworked its proposal in a second attempt to introduce such a ban after an earlier version was struck down by the Constitutional Council. Image: AFP
 
@@ -150,7 +186,7 @@ Newcastle announce plans to build brand new stadium
 
 2026-12-17 HKT 07:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881811_1_20261217002243.jpg&q=75" alt="Moving from St James Park to a new stadium would allow Newcastle to accommodate at least 14,000 more fans. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881811_1_20261217002243.jpg?w=800&ssl=1&quality=75" alt="Moving from St James Park to a new stadium would allow Newcastle to accommodate at least 14,000 more fans. File photo: Reuters"></div>
 
 Moving from St James Park to a new stadium would allow Newcastle to accommodate at least 14,000 more fans. File photo: Reuters
 
@@ -170,7 +206,7 @@ EU, India formally sign 'mother of all' trade deals
 
 2026-12-17 HKT 07:35
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881812_1_20261217003114.jpg&q=75" alt="European Council President Antonio Costa, Indian Prime Minister Narendra Modi and European Commission President Ursula von der Leyen attended a signing ceremony in Brussels. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881812_1_20261217003114.jpg?w=800&ssl=1&quality=75" alt="European Council President Antonio Costa, Indian Prime Minister Narendra Modi and European Commission President Ursula von der Leyen attended a signing ceremony in Brussels. Photo: Reuters"></div>
 
 European Council President Antonio Costa, Indian Prime Minister Narendra Modi and European Commission President Ursula von der Leyen attended a signing ceremony in Brussels. Photo: Reuters
 
@@ -190,7 +226,7 @@ UN remains deadlocked on a successor to Guterres
 
 2026-12-17 HKT 07:24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881836_1_20261217072435.jpg&q=75" alt="The UN Security Council has until December 31 to avoid a power vacuum as Secretary-General António Guterres steps down after a decade in office. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881836_1_20261217072435.jpg?w=800&ssl=1&quality=75" alt="The UN Security Council has until December 31 to avoid a power vacuum as Secretary-General António Guterres steps down after a decade in office. File photo: Reuters"></div>
 
 The UN Security Council has until December 31 to avoid a power vacuum as Secretary-General António Guterres steps down after a decade in office. File photo: Reuters
 
@@ -967,47 +1003,3 @@ Employers have been urged to pay their workers more to match rising costs. Photo
 Federation chairman and lawmaker Lam Chun-sing speaks to Marcus Lum
 
 A survey by one of the largest trade unions in Hong Kong on Tuesday recommended an average pay rise of at least four percent for workers, slightly higher than 3.5 percent a year earlier. The survey, conducted by the Federation of Hong Kong & Kowloon Labour Unions between June and September this year, collected data from 1,080 workers. The federation’s chairman Lam Chun-sing said the recommendation was made in view of a rising consumer price index and economic growth after weighing a basket of factors. He said that the consumer price index has continued to rise steadily, with electricity, gas and water up by 12.7 percent year on year, miscellaneous services up by five percent, and transport increasing by 4.5 percent in October. "As you can see in the price index, some of the items, for example, the transportation costs is much higher than four percent or five percent," Lam said. "We hope that a salary increase by four percent that not only to catch up the inflation rate, but can improve the living standards of the employees." He also noted wide variations across sectors, with transport recording the strongest average pay rise of 3.05 percent for 2025-26, while services saw an increase of 1.28 percent and catering was up only 0.43 percent. With Hong Kong's economy growing by 5.1 percent in the first three quarters of this year and full-year growth forecast at 4.8 percent, Lam said he expects pay conditions in the private sector to improve further so workers can share the “fruits of economic success”. The union also urged the government and business sector to step up targeted AI training and productivity support to foster a virtuous cycle of economic transformation and better pay.
-
-
----
-### Kwong Kau appeals against murder conviction
-
-*2026-12-15 16:45*
-
-Abby Choi’s former father-in-law has appealed against his murder conviction. Kwong Kau, along with Choi’s ex...
-
-added by RTHK
-
-Kwong Kau appeals against murder conviction
-
-2026-12-15 HKT 16:45
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881617_1_20261215162400.jpg&q=75" alt="The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK"></div>
-
-The High Court sentenced the trio to life imprisonment earlier this month for the murder of Abby Choi. File photo: RTHK
-
-Abby Choi’s former father-in-law has appealed against his murder conviction. Kwong Kau, along with Choi’s ex-husband Alex and former brother-in-law Anthony, were sentenced to life imprisonment after they were found guilty of murdering the social influencer in 2023 by an eight-member jury at the High Court earlier this month. His two sons have not filed an appeal. The trio were also jailed for preventing the lawful burial of Choi's body, served concurrently with the life sentences. Meanwhile, in handing down the reasons for granting legal aid for the three defendants ahead of the trial, judge Judianna Barnes noted the proceedings – which were scheduled to last 45 days – would have taken much longer if they were unrepresented. “The three defendants are clearly laymen who can hardly be expected to embark on their defence properly,” the judge wrote. “There are procedural matters which are complicated and beyond the grasp of these defendants.”
-
-Edited by Edmond Fong
-
-
----
-### International commerce chamber set on HK finance hub
-
-*2026-12-15 16:33*
-
-The world's largest business organisation, representing more than 45 million companies across over 170 countries, i...
-
-added by RTHK
-
-International commerce chamber set on HK finance hub
-
-2026-12-15 HKT 16:33
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881616_1_20261215163338.jpg&q=75" alt="Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK"></div>
-
-Eddie Yue and ICC secretary-general John Denton (right) hold up copies of the agreement. Photo: RTHK
-
-The world's largest business organisation, representing more than 45 million companies across over 170 countries, is set to establish a dedicated global trade and finance hub in Hong Kong. The initiative is part of a bilateral agreement signed between the International Chamber of Commerce (ICC) and the Hong Kong Monetary Authority (HKMA) to deepen collaboration on trade finance. HKMA chief executive Eddie Yue said the new hub offers significant benefits both internationally and locally. "From a global perspective, the hub will strengthen the ICC's capacity to develop and maintain international trade finance rules and standards," he said. "With Asia playing an increasingly important role in global trade, bringing more regional perspective and practical market experience into this process will help ensure that these standards remain relevant. "For Hong Kong, having the hub here will bring our financial community closer to the ICC's global network and expertise as well. "This will help our industry keep pace with international developments, facilitate the adoption of global standards, and also support the further modernisation of trade finance in Hong Kong." ICC secretary-general, John Denton, said the establishment of the hub could help narrow a US$2.7 trillion global trade finance gap, referring to the shortfall between what businesses may seek in funding and what lenders approve. "Our aim is to bridge that gap to ensure that US$2.7 trillion gap, which actually is making it impossible for so many good businesses to prosper, to get finance, to drive trade, to actually enable their families and their communities to be as prosperous as they can, is actually met," he said. "We have to build the rules, we have to lower the cost, we actually have to make it available to all those businesses, and that's what we want to do so we can bridge that gap, and that'll be a key part, I think, underlying why we're pulling this whole hub together and placing it in Hong Kong." Under the agreement, the HKMA will work with the ICC and industry associations to help local firms adopt ICC trade finance rules and standards, while supporting the ICC Global Banking Commission in developing practical global rules. Hong Kong will also host the ICC's flagship summit on global digital trade and finance next year, alongside the annual meeting of the ICC Global Banking Commission. In addition, the HKMA, the ICC and the Asia Global Institute of the University of Hong Kong will launch a multi-year research programme on global trade developments. The HKMA and ICC also agreed to boost capacity building through fellowship programmes and pursue closer cooperation in sustainable trade finance, market intelligence, and emerging technologies such as tokenisation and digital money.
-
-Edited by Tony Sabine

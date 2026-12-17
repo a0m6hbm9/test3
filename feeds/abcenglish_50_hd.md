@@ -1,3 +1,13 @@
+### Apartment owners in 'stand-off' with Canberra Strata liquidators over funds access
+
+*2026-12-17 02:39｜Madeleine Rojahn*
+
+The owners of Canberra apartment complexes have been blocked from accessing bank accounts after a major strata manager collapsed, leaving them unable to pay gardeners, cleaners and other subcontractors.
+
+標籤：Real Estate Industry
+
+
+---
 ### Council reveals 'high levels' of pool chlorine faded bathers, caused rashes
 
 *2026-12-17 02:18｜Sandy Powell*
@@ -20,7 +30,7 @@ SA Premier Peter Malinauskas has handed the operation of the redeveloped North A
 ---
 ### Hundreds rally as men charged over alleged schoolies bashing face court
 
-*2026-12-17 02:04｜Gemma Sapwell*
+*2026-12-17 02:04｜Gemma Sapwell and Tara Cassidy*
 
 A father whose son who remains on life support after an alleged group bashing on the Gold Coast addresses a rally calling for harsher penalties for violent crime.
 
@@ -68,7 +78,7 @@ The Tasmania Devils turn to an Adelaide Crows great ahead of their debut season,
 
 
 ---
-### White-collar workers are the new face of job loss. Recovery is a mixed story
+### Retrenchments are hitting office workers. Can they bounce back?
 
 *2026-12-17 01:38｜Bronwyn Herbert and Melanie Vujkovic*
 
@@ -128,7 +138,7 @@ Victoria's crime rate has decreased by four per cent, according to new data from
 
 
 ---
-### New analysis predicts WA will have enough gas until 2037
+### Decade-long gas surplus predicted for resource-rich WA
 
 *2026-12-17 00:37｜Keane Bourke and Daniel Mercer*
 
@@ -235,13 +245,3 @@ Eddie Smith, 71, says teenagers attacked him in his Broome backyard after he ref
 NT Police say a purported new witness to the murder of Peter Falconio has not engaged with detectives, despite explosive claims aired in a documentary.
 
 標籤：Crime、Homicide
-
-
----
-### Regional school shows how to successfully tackle a literacy crisis
-
-*2026-12-16 21:35｜Wade Stephens*
-
-A school on the Victoria-New South Wales border has achieved significant literacy improvements through a new program, and it is having huge flow-on effects.
-
-標籤：Public Schools、Access To Education

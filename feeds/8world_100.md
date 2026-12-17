@@ -2330,6 +2330,10 @@ English Premier League
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
+
 （综合讯） 曾参演多部本地电视剧的李博翔，近日卷入感情风波，遭爆背着歌手女友王欣晨偷吃成人展模特儿，更被爆料指， 以不雅视频威胁前女友 对外宣称两人已经分手，引发热议。昨天（16日）晚上，双方先后发表声明，证实已结束长达5年的恋情，并否认涉及恐吓及胁迫。李博翔也透露，未来工作重心将长期放在新加坡，暂时没有回台湾发展的打算。
 
 李博翔发声明交代两人的感情状况，透露自己早在今年9月便向王欣晨提出分手，10月起转来新加坡发展事业，每月仅短暂回台湾几天。
@@ -2391,6 +2395,8 @@ English Premier League
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DbNh75mtp&q=75"></div>
 
 （综合讯）52岁香港男星刘恺威自2018年与中国大陆女星 杨幂 离婚后，感情生活一直备受关注。早前他大方认爱小20岁的模特儿兼艺人黎纪君，女方昨天（16日）在恋情曝光后首度出席公开活动，大方分享恋爱细节。她透露两人交往未满3个月，却几乎天天见面，不仅已经见过男方父母，也曾与刘恺威的女儿打招呼，更甜赞对方是“110分好男友”！
 
@@ -2454,6 +2460,10 @@ MC梦近年接连卷入金钱纠纷、海外赌博疑云及名誉毁损争议，
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_danny-lee_01.jpg%3Fitok%3DfP3MBZtQ&q=75" alt="王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展"></div><p align="center"><em>王欣晨、李博翔再发声明证实5年情断，双双否认私密视频威胁指控！男方将长期在新加坡发展</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
+
 （综合讯）47岁韩国饶舌歌手MC梦（MC Mong，本名申东泫）宣布结婚！他昨天（16日）透过IG亲自向粉丝分享喜讯，透露即将与圈外女友步入婚姻，并感性感谢对方在自己经历艰难时期时，给予莫大的安慰与力量。两人预计于2027年1月在首尔一家酒店举行非公开婚礼，仅邀请双方亲友出席。
 
 MC梦昨天发文，开头便直接宣布：“大家好，梦要结婚了。”
@@ -2487,6 +2497,64 @@ MC梦1998年以团体People Crew成员身份出道，之后转为个人歌手，
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：MC梦、MC Mong
+
+
+---
+### 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
+
+*2026-12-17 10:20｜vibes by 8world*
+
+“麻瓜们”，准备好一起重返魔法世界了吗？HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣诞节全球首播，全新一代魔法“铁三角”也正式亮相。最新曝光的预告片中，3名小演员互动自然又有默契，让不少网友对新版剧集充满期待。改编自英国作家J.K. Rowling广受全球读者喜爱的系列小说，“Harry Potter”电影系列多年来风靡全球，成为不少观众心目中的经典。如今以8集电视剧形式重新演绎，自宣布开拍以来便备受关注。新版影集由Francesca Gardiner担任编剧及执行制作人，Mark Mylod则负责执导多集剧情，并兼任执行制作人。新一代魔法“铁三角”分别由Dominic McLaughlin饰演“Harry Potter”、Arabella Stanton饰演“Hermione Granger”，以及Alastair Stout饰演“Ron Weasley”。其他演员还包括John Lithgow饰演“Albus Dumbledore”、Janet McTeer饰演“Minerva McGonagall”、Paapa Essiedu饰演“Severus Snape”，以及Nick Frost饰演“Rubeus Hagrid”等。剧集每集约1小时，于12月25日圣诞节全球首播，HBO Max将于4pm一次上线两集。后续集数则从2027年1月4日至2月8日，每周日9am上线。
+
+摘要：HBO原创剧集“Harry Potter and the Philosopher's Stone”定于12月25日圣诞节全球首播，最新预告同步曝光，新版魔法“铁三角”正式亮相。
+
+Dominic McLaughlin、Arabella Stanton和Alastair Stout分别饰演“Harry Potter”、“Hermione Granger”与“Ron Weasley”，3人互动自然，引发关注。
+
+新系列共8集，每集约1小时，HBO Max将于圣诞当天4pm上线两集，后续从2027年1月4日至2月8日每周日9am更新一集。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+“麻瓜们”，准备好一起重返魔法世界了吗？
+
+HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣诞节全球首播，全新一代魔法“铁三角”也正式亮相。最新曝光的预告片中，3名小演员互动自然又有默契，让不少网友对新版剧集充满期待。
+
+改编自英国作家J.K. Rowling广受全球读者喜爱的系列小说，“Harry Potter”电影系列多年来风靡全球，成为不少观众心目中的经典。如今以8集电视剧形式重新演绎，自宣布开拍以来便备受关注。
+
+新版影集由Francesca Gardiner担任编剧及执行制作人，Mark Mylod则负责执导多集剧情，并兼任执行制作人。
+
+新一代魔法“铁三角”分别由Dominic McLaughlin饰演“Harry Potter”、Arabella Stanton饰演“Hermione Granger”，以及Alastair Stout饰演“Ron Weasley”。
+
+其他演员还包括John Lithgow饰演“Albus Dumbledore”、Janet McTeer饰演“Minerva McGonagall”、Paapa Essiedu饰演“Severus Snape”，以及Nick Frost饰演“Rubeus Hagrid”等。
+
+剧集每集约1小时，于12月25日圣诞节全球首播，HBO Max将于4pm一次上线两集。后续集数则从2027年1月4日至2月8日，每周日9am上线。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/26/20260326_ent_harry-potter3.jpg?w=800&ssl=1&quality=75" alt="“Harry Potter”电视剧预告片曝光，圣诞节就要开播！"></div><p align="center"><em>“Harry Potter”电视剧预告片曝光，圣诞节就要开播！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/09/20260909_ent_harrypotter.jpg?w=800&ssl=1&quality=75" alt="剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！"></div><p align="center"><em>剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/10/20260310_ent_harry-potter-series.jpg?w=800&ssl=1&quality=70" alt="“Harry Potter”电视剧开拍爆霸凌风波！童星互殴被高层赶出剧组"></div><p align="center"><em>“Harry Potter”电视剧开拍爆霸凌风波！童星互殴被高层赶出剧组</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/16/20250716_ent_harrypotter_01.jpg?w=800&ssl=1&quality=75" alt="“Harry Potter”剧集版英国开拍，主角造型剧照曝光！"></div><p align="center"><em>“Harry Potter”剧集版英国开拍，主角造型剧照曝光！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/11/20250611_ent_harrypotter.jpg?w=800&ssl=1&quality=75" alt="“Harry Potter”原创剧集再公开9位角色演员名单！"></div><p align="center"><em>“Harry Potter”原创剧集再公开9位角色演员名单！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/05/31/20250531_ent_harrypotter.jpg?w=800&ssl=1&quality=75" alt="“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！"></div><p align="center"><em>“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Harry Potter、哈利波特、HBO、Harry Potter and the Philosopher's Stone、圣诞2026
 
 
 ---
@@ -2836,54 +2904,6 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 
 ---
-### 妻子直播亲曝定居计划，五月天玛莎也将移居英国？
-
-*2026-12-16 17:58｜vibes by 8world*
-
-摘要：五月天玛莎的妻子Vicky直播透露，计划明年带孩子赴英国念书，最快2月底出发，若来不及则延至7月，并表明将定居英国。
-
-Vicky表示因自己从小在英国长大，希望孩子接受当地教育，不会刻意要求名校；玛莎是否同行，将按工作安排协调。
-
-Vicky早已在英国置产，也筹划未来在当地开店发展事业。针对玛莎是否跟进移居，相信音乐回应：“私事暂不回应，谢谢关心”。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_masa.jpeg%3Fitok%3DVLDnAOnb&q=75"></div>
-
-（综合讯）台湾天团五月天贝斯手玛莎的老婆Vicky（谢苇怡）今天（16日）透过小红书直播透露，明年将带着孩子赴英国念书，最快2月底出发，甚至直言“就定居英国了”。由于先前传出她已在伦敦置产，玛莎是否也将跟进移民？所属相信音乐回应了！
-
-Vicky在直播中透露，圣诞节及农历年假期都会留给家人，主要是为了安排孩子到英国就学，预计明年2月底出发，如果时间来不及，也可能延至7月。
-
-谈到选择英国的原因，她表示自己从小在英国长大，因此希望孩子也能接受英国教育，未来孩子可能要等到学校放假才能回台湾。
-
-至于是否会要求孩子进入名校，她则表示不会刻意鞭策，希望孩子按照自己的步调成长。面对粉丝好奇玛莎是否也会同行，Vicky透露：“先生没工作就陪我们，有工作就飞回来”，夫妻俩将配合工作安排调整生活。
-
-除了孩子教育，Vicky也透露自己早已规划在英国发展事业，希望未来能在当地开店，坦言：“再过几年就要退休，想趁退休前实现这个愿望，家人都很支持”，因此决定提早带孩子前往英国，为新生活做准备。
-
-事实上，Vicky先前就曾承认在英国置产，过去更传出购入一栋能远眺泰晤士河的伦敦别墅，如今她亲口证实举家移居计画，也让先前的伦敦置产消息再度受到关注。不过，搬到英国生活是否等同正式申请移民，目前Vicky并未进一步透露相关细节。
-
-值得一提的是，五月天吉他手石头过去也曾赴英国留学，对英国文化相当喜爱，从妻子狗狗的社群平台上，也能看见一家人在伦敦生活的日常，去年更曾传出低调移居英国，当时所属相信音乐并未对外说明。
-
-如今玛莎的妻子Vicky也宣布带著孩子定居英国，外界自然关注玛莎未来是否会逐步将生活重心转往当地，甚至申请移民。对此，玛莎所属相信音乐回应：“私事暂不回应，谢谢关心”，并未进一步说明玛莎未来的居住安排。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：五月天、玛莎
-
-
----
 ### “Avengers: Doomsday”重磅登场，导演Russo兄弟公开亲笔信呼吁“别剧透”！
 
 *2026-12-16 12:51｜vibes by 8world*
@@ -2944,6 +2964,82 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 
 
 ---
+### 老来才学唱歌，白交学费了吗？
+
+*2026-12-17 10:33｜高明*
+
+60岁才开始学唱歌，真的还有用吗？即便是知名歌手，很多到了这个年纪，高音越来越吃力，甚至需要降Key演唱，不少人难免怀疑：年纪这么大才找老师学唱歌，是不是白花钱？其实，答案恰恰相反。只要方法正确，60岁后学唱歌依然能改善发声、提升音质，关键是别再一味追求年轻时的高音。
+
+摘要：60岁后学唱歌不算晚。虽然年龄增长会影响声带弹性和呼吸力量，但普通人未必有长期用嗓损耗，仍可通过训练改善发声与音质。
+
+声乐训练重点在于放松喉部、加强共鸣与气息控制，并找到适合自己的音域，不必执着挑战年轻时的高音。
+
+想让学费花得值得，应找懂中老年教学和科学发声的老师，从音准、节奏、呼吸等基础练起，若持续沙哑或喉痛应先停练。
+
+学唱歌不只为了好听，也能帮助中老年人丰富生活、调节情绪，并增加社交互动。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_hawick-lau-christy-lai_01.jpg%3Fitok%3DLMdbLVzd&q=75" alt="自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居"></div><p align="center"><em>自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_bodysos_never-too-old-to-learn-singing_01.jpg?w=800&ssl=1&quality=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+
+即便是知名歌手，很多到了这个年纪，高音越来越吃力，甚至需要降Key演唱，不少人难免怀疑：年纪这么大才找老师学唱歌，是不是白花钱？
+
+只要方法正确，60岁后学唱歌依然能改善发声、提升音质，关键是别再一味追求年轻时的高音。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ls_bodysos_never-too-old-to-learn-singing_02.jpg?w=800&ssl=1&quality=75"></div>
+
+随着年龄增长，声带的弹性、厚度及闭合能力可能发生变化，加上呼吸肌肉力量逐渐下降，都会影响发声表现。这也是部分资深歌手需要降低歌曲调性的原因。
+
+不过，职业歌手长期巡演、频繁演唱及不当发声方式，也可能造成声带疲劳或损伤。
+
+相比之下，普通人如果没有长期过度用嗓的经历，声带未必有明显职业性损耗。因此，60岁才开始学唱歌，并不代表已经错过最佳时机。
+
+声乐训练不能让老化的声带重新变回年轻状态，却能帮助改善发声技巧，让声音更稳定、更省力。
+
+减少喉咙用力：学会放松下巴、颈部及喉部肌肉，避免唱高音时一味用力挤压。
+
+改善声音共鸣：通过口腔、咽腔等共鸣训练，让声音更加圆润、饱满，不必靠大声喊唱。
+
+加强气息控制：学习协调呼吸与发声，让长音更稳定，减少唱到一半气息不足的问题。
+
+找到适合自己的音域：不必执着于年轻时的高音，选择适合年龄和声带条件的调性，中低音同样可以唱出韵味。
+
+首先，老师一定要选对。尽量找有中老年声乐教学经验、懂得科学发声的老师，而不是一味要求学生练高音、追求音量的教练。
+
+其次，不要急着挑战高难度歌曲。初期应把重点放在音准、节奏、呼吸、咬字及发声稳定度上。
+
+最后，练习必须循序渐进。如果出现持续声音沙哑、喉咙疼痛或发声困难，应暂停练习并寻求耳鼻喉科评估，不要硬撑。
+
+唱歌需要记忆歌词、旋律和节奏，也需要集中注意力及协调呼吸，对丰富日常生活、调节情绪和增加社交机会都有帮助。
+
+当然，唱歌不能保证预防失智或治疗呼吸系统疾病，但作为一种身心活动，确实值得中老年人尝试。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/02/20260702_sing-like-jay-chou-is-not-an-excuse_01.png?w=800&ssl=1&quality=75" alt="“咬字不清”是风格？好好唱歌，别再拿周杰伦当挡箭牌！"></div><p align="center"><em>“咬字不清”是风格？好好唱歌，别再拿周杰伦当挡箭牌！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/22/20260522_ls_bodysos_when-my-idols-cannot-sing-anymore_01.jpg?w=800&ssl=1&quality=75" alt="我的偶像“不能唱了”……"></div><p align="center"><em>我的偶像“不能唱了”……</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：唱歌、声带、嗓音、身体退化、老化、老年人、养生
+
+
+---
 ### AKB48前成员宫崎美穗嫁小9岁职棒球员，恋爱时间线却引发争议！
 
 *2026-12-17 09:55｜vibes by 8world*
@@ -2958,7 +3054,7 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_miho-miyazaki-shinya-hasegawa_01.jpg%3Fitok%3DHnkzxwUP&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_miho-miyazaki-shinya-hasegawa_01.jpg?w=800&ssl=1&quality=75"></div>
 
 （综合讯）日本女团AKB48前成员、33岁女星宫崎美穗宣布与小9岁的日本职棒球员长谷川真也结婚！男方受访时透露，两人交往约3年后修成正果，没想到这番话却意外引发争议。宫崎美穗去年曾参加恋爱真人秀，不仅与一名男模成功配对，两人还曾过夜约会、一起泡澡，甚至在浴缸内多次激吻。如今昔日亲密画面被网友翻出，令外界质疑她的恋爱时间线。
 
@@ -2970,7 +3066,7 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 
 节目中，两人不仅展开过夜约会，还一起泡澡，并在浴缸内多次热吻，亲密互动一度成为节目话题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ENT_Miho-Miyazaki_01_0.jpeg%3Fitok%3Dd3o3zr8t&q=75" alt="宫崎美穗2025年曾参加ABEMA恋爱真人秀，与小她8岁的男模兼网红森长一诚擦出火花。（图：互联网）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ENT_Miho-Miyazaki_01_0.jpeg?w=800&ssl=1&quality=75" alt="宫崎美穗2025年曾参加ABEMA恋爱真人秀，与小她8岁的男模兼网红森长一诚擦出火花。（图：互联网）"></div>
 
 宫崎美穗2025年曾参加ABEMA恋爱真人秀，与小她8岁的男模兼网红森长一诚擦出火花。（图：互联网）
 
@@ -3092,7 +3188,7 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_e-news_can-banned-celebrities-return-in-2027_01.jpeg%3Fitok%3DhGQJT26_&q=75" alt="范冰冰（右）借道海外，赵薇处境微妙。（图：互联网）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_e-news_can-banned-celebrities-return-in-2027_01.jpeg?w=800&ssl=1&quality=75" alt="范冰冰（右）借道海外，赵薇处境微妙。（图：互联网）"></div>
 
 范冰冰（右）借道海外，赵薇处境微妙。（图：互联网）
 
@@ -3104,7 +3200,7 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 
 在广电监管要求严格把关、压实平台与资本责任的环境下，制作方与广告商对风险的规避，远比大众想象中谨慎。因此，讨论“劣迹艺人”在2027年的复出前景，必须把“中国以外市场活动”与“重返中国大陆主流荧幕”彻底分开来看。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_e-news_can-banned-celebrities-return-in-2027_02.jpeg%3Fitok%3DxW0viZio&q=75" alt="张哲瀚转攻海外音乐市场。（图：互联网）"></div><p align="center"><em>张哲瀚转攻海外音乐市场。（图：互联网）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_e-news_can-banned-celebrities-return-in-2027_02.jpeg?w=800&ssl=1&quality=75" alt="张哲瀚转攻海外音乐市场。（图：互联网）"></div><p align="center"><em>张哲瀚转攻海外音乐市场。（图：互联网）</em></p>
 
 如果把“翻身”定义为重新接戏、发歌、办演唱会，部分艺人其实早已跳出中国市场，在海外或港台地区寻找新的发展空间。
 
@@ -3124,7 +3220,7 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 
 2027年她能否真正回归，仍需观察是否有正式的新项目落地，以及相关平台和制作方的态度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_e-news_can-banned-celebrities-return-in-2027_03.jpeg%3Fitok%3DH1RTknRZ&q=75" alt="郑爽先是因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。同年，她又因代孕及相关家庭争议引发巨大舆论风波，演艺事业尽毁。（图：互联网）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_e-news_can-banned-celebrities-return-in-2027_03.jpeg?w=800&ssl=1&quality=75" alt="郑爽先是因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。同年，她又因代孕及相关家庭争议引发巨大舆论风波，演艺事业尽毁。（图：互联网）"></div>
 
 郑爽先是因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。同年，她又因代孕及相关家庭争议引发巨大舆论风波，演艺事业尽毁。（图：互联网）
 
@@ -3156,11 +3252,11 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 
 说到底，艺人能否翻身，不只是看粉丝是否还在支持，更要看相关问题是否得到妥善处理，以及市场是否愿意重新接纳。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F14%2F20260914_ent_e-news_why-are-celebrities-so-determined-to-keep-their-kids-out-of-the-spotlight_01.jpg%3Fitok%3D2o2ZBE9e&q=75" alt="坚决不让孩子露脸 明星们到底在怕些什么？"></div><p align="center"><em>坚决不让孩子露脸 明星们到底在怕些什么？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/14/20260914_ent_e-news_why-are-celebrities-so-determined-to-keep-their-kids-out-of-the-spotlight_01.jpg?w=800&ssl=1&quality=75" alt="坚决不让孩子露脸 明星们到底在怕些什么？"></div><p align="center"><em>坚决不让孩子露脸 明星们到底在怕些什么？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F06%2F20260106_ent_e-nerws_fan-bing-bing_01.jpg%3Fitok%3Dg4cbZ1o0&q=75" alt="顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？"></div><p align="center"><em>顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/06/20260106_ent_e-nerws_fan-bing-bing_01.jpg?w=800&ssl=1&quality=75" alt="顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？"></div><p align="center"><em>顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F24%2F20260624_ent_e-news_in-a-stars-shadow-shortcut_-or-shackles_01.jpeg%3Fitok%3DSQVPHGaK&q=75" alt="从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？"></div><p align="center"><em>从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/24/20260624_ent_e-news_in-a-stars-shadow-shortcut_-or-shackles_01.jpeg?w=800&ssl=1&quality=75" alt="从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？"></div><p align="center"><em>从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？</em></p>
 
 ---
 
@@ -3214,11 +3310,11 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 
 View this post on Instagram
 
+准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
+
 圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
 
 2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！
-
-Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神助攻！
 
 ---
 
@@ -3233,84 +3329,6 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：Popu Lady
-
-
----
-### “Dune: Part Three” 史诗终章谱写权力与宿命的悲歌
-
-*2026-12-16 19:46｜林家豪*
-
-摘要：《Dune: Part Three》为“Dune”系列收官，故事设定在“Paul”登上帝位近20年后，聚焦他从流亡王子变成令人畏惧的皇帝。
-
-“Paul”与“Irulan公主”维持政治婚姻，却与“Chani”渐行渐远；影片借这段破裂感情，带出权力、信仰与宿命交织下的沉重代价。
-
-Denis Villeneuve延续系列震撼影像风格，沙漠战争与沙虫场面仍具大银幕气势；不过政治、宗教与情感线并行，也让部分剧情显得仓促。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_01.jpg%3Fitok%3DOGP_Oind&q=75" alt="20261216 ent dunepart3 01"></div><p align="center"><em>20261216 ent dunepart3 01</em></p>
-
-（图：Warner Bros.）
-
-改编自经典科幻小说的“Dune”系列电影迎来最终章“Dune: Part Three”，为这段横跨权力、信仰、宿命与爱情的科幻史诗画下句点。电影延续前两部令人叹为观止的视觉美学，却以更阴郁、悲凉的基调，揭示至高权力背后的残酷代价，以及个人在命运洪流中的挣扎与无奈。
-
-“Paul”（Timothée Chalamet饰）夺取帝国统治权的近20年后。昔日背负家族血仇的流亡王子，如今已成为发动无数战争、令人畏惧的皇帝。
-
-他与“Irulan公主”（Florence Pugh饰）维持政治婚姻，与挚爱“Chani”（Zendaya饰）的关系却逐渐走向决裂。面对政治阴谋、背叛与帝国崩塌的幻象，“Paul”不得不直面至高权力所带来的沉重代价。
-
-Timothée Chalamet演绎出“Paul”从意气风发的少年蜕变为冷酷帝王后的孤独与偏执，在强势的外表下隐藏着对挚爱的眷恋与无奈。
-
-Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展现内心的挣扎。两人从昔日并肩作战的恋人走向对立，情感张力依旧，却少了前两部那份细腻动人的情感铺垫。
-
-“Paul”和“Chani”明明深爱彼此，却因各自的坚持而渐行渐远，这段无法善终的爱情，也为电影增添了几分苍凉与悲怆。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_05.jpg%3Fitok%3DZTpvxqj7&q=75" alt="（图：Warner Bros.）"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_07.jpg%3Fitok%3DHlC_-KWZ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_08.jpg%3Fitok%3D1_VjfXnC&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_06.jpg%3Fitok%3DjG22HZnW&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_03.jpg%3Fitok%3DwOr-nHYU&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_04.jpg%3Fitok%3Dp4DoVQOp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_02.jpg%3Fitok%3DQmk2-0ut&q=75"></div>
-
-导演Denis Villeneuve的影像掌控力依旧令人折服。从浩瀚无垠的沙漠、气势磅礴的军团交锋，到飞行舰队与沙虫冲锋，搭配极具压迫感的配乐，每一帧都彰显大银幕电影的独特魅力。
-
-遗憾的是，电影试图同时处理政治阴谋、宗教信仰、权力反思与人物情感，反而让部分情节显得仓促。
-
-而近20年的时间跨度，也因男女主角依然年轻的外貌而稍显违和。Jason Momoa饰演的Duncan以全新身份回归，却缺乏足够铺垫；Robert Pattinson凭借难以捉摸的演出为影片增添亮点，可惜部分配角仍受限于剧本发挥空间。
-
-“Dune: Part Three”最具野心之处，在于它拒绝以英雄凯旋的方式结束故事，却也未能完全释放悲剧应有的情感力量。
-
-尽管如此，这依然是一部值得走进IMAX影厅欣赏的科幻巨制。或许，当银幕上再次出现一望无际的荒芜沙丘，我们才恍然明白，那不仅是沙漠行星的风景，更是男主角“Paul”内心世界的写照。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3.jpg%3Fitok%3Dt066pmNm&q=65"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_01.jpg%3Fitok%3DIt_y4gZR&q=75" alt="“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头"></div><p align="center"><em>“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F20%2F20240420_ent_dune2_10.jpeg%3Fitok%3DZSU6mTC0&q=75" alt="【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说"></div><p align="center"><em>【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：Dune: Part Three、Timothée Chalamet、Zendaya、Jason Momoa、Florence Pugh
 
 
 ---
@@ -3346,11 +3364,11 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_pandamart.png%3Fitok%3Dw5YQ-qyS&q=75" alt="（图：foodpanda）"></div><p align="center"><em>（图：foodpanda）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/19/20261019_ent_bts_01.jpg?w=800&ssl=1&quality=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_03.jpg?w=800&ssl=1&quality=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_0.jpg?w=800&ssl=1&quality=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
@@ -3498,11 +3516,11 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_0.jpg?w=800&ssl=1&quality=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/10/20261110_ls_bts-the-city-arirang-singapore_03.jpg?w=800&ssl=1&quality=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ent_bts_01.jpg%3Fitok%3DDnNk6I4F&q=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/19/20261019_ent_bts_01.jpg?w=800&ssl=1&quality=75" alt="全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动"></div><p align="center"><em>全岛变身BTS粉丝乐园！新加坡12月迎东南亚独家“BTS THE CITY ARIRANG”活动</em></p>
 
 ---
 
@@ -3517,6 +3535,84 @@ ARMY最关注的官方应援棒当然也没有缺席！现场售卖BTS第4代官
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：BTS、防弹少年团、BTS THE CITY ARIRANG SINGAPORE、BTS POP-UP ARIRANG、BTS热浪
+
+
+---
+### “Dune: Part Three” 史诗终章谱写权力与宿命的悲歌
+
+*2026-12-16 19:46｜林家豪*
+
+摘要：《Dune: Part Three》为“Dune”系列收官，故事设定在“Paul”登上帝位近20年后，聚焦他从流亡王子变成令人畏惧的皇帝。
+
+“Paul”与“Irulan公主”维持政治婚姻，却与“Chani”渐行渐远；影片借这段破裂感情，带出权力、信仰与宿命交织下的沉重代价。
+
+Denis Villeneuve延续系列震撼影像风格，沙漠战争与沙虫场面仍具大银幕气势；不过政治、宗教与情感线并行，也让部分剧情显得仓促。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_01.jpg%3Fitok%3DOGP_Oind&q=75" alt="20261216 ent dunepart3 01"></div><p align="center"><em>20261216 ent dunepart3 01</em></p>
+
+（图：Warner Bros.）
+
+改编自经典科幻小说的“Dune”系列电影迎来最终章“Dune: Part Three”，为这段横跨权力、信仰、宿命与爱情的科幻史诗画下句点。电影延续前两部令人叹为观止的视觉美学，却以更阴郁、悲凉的基调，揭示至高权力背后的残酷代价，以及个人在命运洪流中的挣扎与无奈。
+
+“Paul”（Timothée Chalamet饰）夺取帝国统治权的近20年后。昔日背负家族血仇的流亡王子，如今已成为发动无数战争、令人畏惧的皇帝。
+
+他与“Irulan公主”（Florence Pugh饰）维持政治婚姻，与挚爱“Chani”（Zendaya饰）的关系却逐渐走向决裂。面对政治阴谋、背叛与帝国崩塌的幻象，“Paul”不得不直面至高权力所带来的沉重代价。
+
+Timothée Chalamet演绎出“Paul”从意气风发的少年蜕变为冷酷帝王后的孤独与偏执，在强势的外表下隐藏着对挚爱的眷恋与无奈。
+
+Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展现内心的挣扎。两人从昔日并肩作战的恋人走向对立，情感张力依旧，却少了前两部那份细腻动人的情感铺垫。
+
+“Paul”和“Chani”明明深爱彼此，却因各自的坚持而渐行渐远，这段无法善终的爱情，也为电影增添了几分苍凉与悲怆。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_05.jpg%3Fitok%3DZTpvxqj7&q=75" alt="（图：Warner Bros.）"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_07.jpg%3Fitok%3DHlC_-KWZ&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_08.jpg%3Fitok%3D1_VjfXnC&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_06.jpg%3Fitok%3DjG22HZnW&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_03.jpg%3Fitok%3DwOr-nHYU&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_04.jpg%3Fitok%3Dp4DoVQOp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_02.jpg%3Fitok%3DQmk2-0ut&q=75"></div>
+
+导演Denis Villeneuve的影像掌控力依旧令人折服。从浩瀚无垠的沙漠、气势磅礴的军团交锋，到飞行舰队与沙虫冲锋，搭配极具压迫感的配乐，每一帧都彰显大银幕电影的独特魅力。
+
+遗憾的是，电影试图同时处理政治阴谋、宗教信仰、权力反思与人物情感，反而让部分情节显得仓促。
+
+而近20年的时间跨度，也因男女主角依然年轻的外貌而稍显违和。Jason Momoa饰演的Duncan以全新身份回归，却缺乏足够铺垫；Robert Pattinson凭借难以捉摸的演出为影片增添亮点，可惜部分配角仍受限于剧本发挥空间。
+
+“Dune: Part Three”最具野心之处，在于它拒绝以英雄凯旋的方式结束故事，却也未能完全释放悲剧应有的情感力量。
+
+尽管如此，这依然是一部值得走进IMAX影厅欣赏的科幻巨制。或许，当银幕上再次出现一望无际的荒芜沙丘，我们才恍然明白，那不仅是沙漠行星的风景，更是男主角“Paul”内心世界的写照。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3.jpg%3Fitok%3Dt066pmNm&q=65"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_01.jpg%3Fitok%3DIt_y4gZR&q=75" alt="“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头"></div><p align="center"><em>“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F20%2F20240420_ent_dune2_10.jpeg%3Fitok%3DZSU6mTC0&q=75" alt="【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说"></div><p align="center"><em>【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Dune: Part Three、Timothée Chalamet、Zendaya、Jason Momoa、Florence Pugh
 
 
 ---
@@ -4125,88 +4221,6 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：碳酸饮料、汽水、气泡水、苏打水、饮品、饮料、饮食健康、不健康食物
-
-
----
-### 一盘海南鸡饭，测出你的处事风格和生活节奏！
-
-*2026-12-15 15:30｜高明*
-
-摘要：以海南鸡饭“第一勺先吃哪里”为题，设计一则轻松性格测试，借用餐顺序观察个人习惯与处事节奏。
-
-选A、B、C、D分别对应行动派、规划派、平衡派、体验派，反映抓重点、重铺垫、讲协调与重细节等倾向。
-
-主打趣味解读，从吃法延伸到面对诱惑、安排优先级和生活掌控方式。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_lifetips_quiz_eating-a-plate-of-chicken-ricec_01.png%3Fitok%3DOo95iFJC&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
-
-一盘海南鸡饭端上桌——鸡肉滑嫩多汁；鸡饭油润飘香，旁边还卧着几片清爽黄瓜与灵魂辣椒酱。 面对这盘国民美食，你的“第一勺”会伸向哪里？
-
-A. 迫不及待先夹鸡肉，先尝最精华的部分，再吃鸡饭 B. 先扒几口香喷喷的鸡饭，把鲜嫩鸡肉留到最后才吃 C. 一口鸡肉、一口鸡饭，讲究荤素搭配、交替着吃 D. 先蘸满辣椒酱与姜蓉，或把酱汁淋在饭上拌匀才动口
-
-看似无意识的用餐顺序，其实悄悄暴露了你面对诱惑、安排优先级与掌控生活节奏的性格底色。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_lifetips_quiz_eating-a-plate-of-chicken-ricec_02.jpg%3Fitok%3DxSaROuIs&q=75" alt="（图：Pexels)"></div><p align="center"><em>（图：Pexels)</em></p>
-
-对你而言，最美味的鸡肉就该趁热享用，好东西绝不拖延。
-
-你是个目标感极强的人，做事懂得抓大放小、直奔主题，习惯第一时间解决最关键的任务，不喜欢在枝节上浪费时间。
-
-面对喜欢的人或事，你倾向于及时行乐、主动出击，不会把期待无限期延后。
-
-习惯一开场就全力冲刺、享受高潮，有时容易让后续显得平淡，偶尔放慢脚步，更能品出过程中的层次感。
-
-你习惯先用香气十足的鸡饭垫底，把最期待的滑嫩鸡肉留到最后完美收尾。
-
-你非常有耐心，相信“好酒沉瓮底”，享受一步步累积期待的过程，也善于为自己制造生活里的仪式感。
-
-在工作和生活中，你喜欢先理清脉络、打好基础，再处理核心部分，是个让人放心的节奏掌控者。
-
-凡事习惯把最好的留到最后，有时会因为过度克制而错过当下的快乐——小心饭吃太饱，最后反而尝不出鸡肉的鲜美哦！
-
-一口鸡肉配一口鸡饭，两者在口中交融出的滋味，才是你眼中的完美体验。
-
-你不喜欢走极端，懂得在工作与生活、付出与享受之间寻找最佳平衡点，看重的是整体的协调感而非单一亮点。
-
-你不被死板的规则束缚，懂得根据当下的环境和心情随时调整步伐，拥有极强的适应力与包容度。
-
-这种不偏不倚的性格让你在群体中相处起来格外舒服，既懂得享受当下，也不会让身边的人感到压力。
-
-对你来说，没有灵魂辣椒酱、姜蓉和黑酱油的鸡饭是没有灵魂的，仪式感必须到位。
-
-你对生活品质有自己的坚持，细节控特质明显，认为只要前期准备充分，结果自然水到渠成。
-
-你懂得把不同元素组合出1+1>2的效果，在团队中往往是那个最懂协调、能把大家优势发挥出来的关键人物。
-
-有时过于执着于“完美配置”，容易在准备阶段耗费太多心思，偶尔随性一点也会有意想不到的惊喜。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_lifetips_quiz_will-you_queue-for-a-newly-open-restaurant_01.jpg%3Fitok%3DcJOl7lQt&q=75" alt="一家人气新餐厅开张了，你会……"></div><p align="center"><em>一家人气新餐厅开张了，你会……</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ls_lifetips_quiz-how-fussy-are-you_when-ordering-food_01.jpg%3Fitok%3DzvCHJlo9&q=75" alt="从打包食物，看穿你内心隐藏的“掌控欲”与“安全感”！"></div><p align="center"><em>从打包食物，看穿你内心隐藏的“掌控欲”与“安全感”！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ls_lifetips_quiz-when-the_bills-are-sent-ti-you_01.png%3Fitok%3DhEs1G4Jv&q=75" alt="买单时，你会看一眼总额就付钱，还是仔细核对明细？"></div><p align="center"><em>买单时，你会看一眼总额就付钱，还是仔细核对明细？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F23%2F20260723_ls_lifetips_quiz-when-you-want-to-dine-at-a-restaurant.jpg%3Fitok%3DWZOERDgt&q=75" alt="吃饭先订位，还是说走就走？两种习惯暴露不同性格"></div><p align="center"><em>吃饭先订位，还是说走就走？两种习惯暴露不同性格</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：quiz、心理测验、心理、心理学、性格分析、吃饭、用餐、新加坡美食
 
 
 ---

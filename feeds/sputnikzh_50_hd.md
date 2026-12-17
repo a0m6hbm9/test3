@@ -12,7 +12,7 @@
 
 普京在G20峰会发言中表示，俄罗斯愿意与乌克兰、美国和欧洲就解决议题开展合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F06%2F02%2F1071631639_0%3A410%3A3072%3A1639_1920x0_80_0_0_c132e9bb62a863a758ced460503006f7.jpg.webp&q=75" alt="俄罗斯总统新闻秘书佩斯科夫 - 俄罗斯卫星通讯社, 1920, 05.12.2026"></div><p align="center"><em>俄罗斯总统新闻秘书佩斯科夫 - 俄罗斯卫星通讯社, 1920, 05.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F06%2F02%2F1071631639_0%3A410%3A3072%3A1639_1920x0_80_0_0_0404f493684e32ba0c890cf07c3822d5.jpg&q=75" alt="俄罗斯总统新闻秘书佩斯科夫 - 俄罗斯卫星通讯社, 1920, 05.12.2026"></div><p align="center"><em>俄罗斯总统新闻秘书佩斯科夫 - 俄罗斯卫星通讯社, 1920, 05.12.2026</em></p>
 
 俄总统新闻秘书：欧洲方面尚未确认是否愿意赴俄澄清谈判立场
 

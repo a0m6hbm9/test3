@@ -318,11 +318,9 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 ---
 ### 胡志明市统一潮剧团成立50周年
 
-*2026-12-17 08:02｜趣儿 图/文*
+*2026-12-17 08:02｜更新：2026-12-17 10:00｜趣儿 图/文*
 
 值胡志明市统一潮剧团成立50周年（1976—2026年）之际，经市少数民族文学艺术协会领导同意，该剧团于12月16日晚在温莎大酒店举行庆典联欢晚宴。胡志明市市委宣教处副主任丁氏清水、市民族与宗教厅副厅长曾福禄、市少数民族文学艺术协会主席张四妹、各部门领导、堤岸坊代表、各华人会馆代表、嘉宾及剧团艺人出席。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8824-653-7303.jpeg&q=75" alt="胡志明市统一潮剧团成立50周年庆典上，嘉宾合影留念。"></div><p align="center"><em>胡志明市统一潮剧团成立50周年庆典上，嘉宾合影留念。</em></p>
 
 当晚，统一粤潮剧团团长陈映舒和统一潮剧团团长林宝雄分别以越文和华文介绍剧团的成立背景及50年来的发展历程。南方解放后，在胡志明市人委会指导及市文体厅直接领导下，统一剧团于1976年底正式成立，设下潮剧团和粤剧团。2016年，该团正式划归胡志明市少数民族文学艺术协会直接管理。成立以来，该剧团一直得到该协会的关心、支持和指导。该协会每年拨款支持剧团举行1至2场推广演出，并向市文化体育厅提议，每年资助剧团10场演出经费。
 
@@ -396,13 +394,47 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 
 ---
+### 西贡银庭——打造难忘的年终聚餐空间
+
+*2026-12-17 09:55*
+
+2026年岁末，迎来节庆与年终聚餐的旺季，胡志明市西贡银庭餐厅以丰富多样的美食体系和私密典雅的VIP包间，成为值得考虑的用餐之选亦是年终聚餐一站式解决方案。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084555-4304-5909.png?w=800&ssl=1&quality=75" alt="西贡银庭——打造难忘的年终聚餐空间"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
+
+岁末之际，市中心的年终聚餐、家庭聚会及旅游接待需求持续攀升。企业客户与三代同堂的家庭，往往希望寻觅交通便利、私密性好，且菜式丰富、老少皆宜的用餐空间。 西贡银庭座落于繁华的崛起街，空间层次分明。除融合古典与现代中式建筑风格的大堂外，餐厅还设有温馨雅致、隔音良好的 VIP包间，可灵活满足家庭聚会、中型公司宴请乃至隆重商务接待的不同需求。
+
+餐厅的亮点，在于同时兼具两大菜系：传统粤菜与潮州鲜牛肉火锅。粤菜方面，宴席菜单汇聚脆皮烧鸭、蚝油焖鲍鱼、手工点心及锅气十足的热炒等名菜。今年节庆季更推出"三味精华"系列，包括鸡油菌炒凤尾大虾、川味蒜泥火箭鱿鱼及黑松露荔浦香芋扣肉，为宴席增添新意。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084600-6745-8251.png?w=800&ssl=1&quality=75" alt="Screenshot 2026-12-17 084600.png"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
+
+二楼现代风格的用餐空间，则是潮州鲜牛肉火锅爱好者的聚会之地，设有可为每位宾客提供独立锅具的 VIP包间。潮州火锅讲究食材的原味鲜美，牛肉按单现切，搭配以牛骨、甘蔗、白萝卜、胡萝卜及香草慢火熬煮八小时的清甜汤底。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084604-597-6556.png?w=800&ssl=1&quality=70" alt="Screenshot 2026-12-17 084604.png"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
+
+预订生日宴专享优惠: 通过热线或线上渠道预订生日宴，且人数达2位及以上，每位宾客均可获赠寿包寓意吉祥，祝愿健康平安。
+
+预订 VIP包间办生日宴的宾客还可享受简约精致的布置服务，节省筹备时间。
+
+凭借空间、食材与服务的全面用心，西贡银庭将继续作为胡志明市中心中华美食的代表之选，陪伴宾客度过岁末佳节。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084558-8247-4909.png?w=800&ssl=1&quality=75" alt="Screenshot 2026-12-17 084558.png"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
+
+西贡银庭是胡志明市中心历史悠久的中华餐厅，以传统粤菜、手工点心及潮州手切鲜牛肉火锅闻名。
+
+地址：胡志明市西贡坊崛起街52-54-56号
+
+標籤：西贡银庭、中华餐厅、传统粤菜、手工点心及潮州手切鲜牛肉火锅闻名、手工点心、潮州手切鲜牛肉、鲜牛肉火锅、火锅闻名、预订生日宴、寿包寓意吉祥
+
+
+---
 ### 未来3天高温持续加剧
 
 *2026-12-17 09:35｜志仁*
 
 南部气象水文台警告，今天及未来两天，高温天气将略有加剧。这被视为本轮高温天气的高峰期，最高气温可达36摄氏度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8966-9121-541.jpeg&q=75" alt="胡志明市持续高温 最高气温达36至37摄氏度"></div><p align="center"><em>胡志明市持续高温 最高气温达36至37摄氏度</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8966-9121-541.jpeg?w=800&ssl=1&quality=75" alt="胡志明市持续高温 最高气温达36至37摄氏度"></div><p align="center"><em>胡志明市持续高温 最高气温达36至37摄氏度</em></p>
 
 12月中旬这轮高温天气将于今天起至未来两天进入高峰期。原因是具有干燥、炎热特征的副热带高压将继续增强，其高压轴正位于南部地区及中部南区上空。这是导致当地高温天气加剧的因素，尤其是南部东区和胡志明市。
 
@@ -426,7 +458,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 12月17日，胡志明市公安厅表示，近日逮捕了5名通缉犯，其中一人潜逃近30年，另一人为外籍人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8965-5909-6891.jpeg&q=75" alt="4名刚被警方逮捕的通缉犯。警方供图。"></div><p align="center"><em>4名刚被警方逮捕的通缉犯。警方供图。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8965-5909-6891.jpeg?w=800&ssl=1&quality=75" alt="4名刚被警方逮捕的通缉犯。警方供图。"></div><p align="center"><em>4名刚被警方逮捕的通缉犯。警方供图。</em></p>
 
 落实公安部领导关于开展打击、镇压犯罪高峰行动，确保2027年丁未年春节期间社会秩序治安的指示，胡志明市公安厅指示调查警察机关办公室（PC01）加强核查、追捕及劝导通缉犯投案自首，从而成功逮捕5名通缉犯。
 
@@ -452,7 +484,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 12月16日晚，胡志明市卫生厅表示，目前已有1103万6751名居民接受定期健康检查，占常住和暂住登记总人口的90.4%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_17%2F1000009957-522-3116-5859-6209.jpg&q=75" alt="黎文越医院医生为居民进行健康检查（图片：医院供图）"></div><p align="center"><em>黎文越医院医生为居民进行健康检查（图片：医院供图）</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_17/1000009957-522-3116-5859-6209.jpg?w=800&ssl=1&quality=75" alt="黎文越医院医生为居民进行健康检查（图片：医院供图）"></div><p align="center"><em>黎文越医院医生为居民进行健康检查（图片：医院供图）</em></p>
 
 按具体人群分析，学生群体的健康检查覆盖率最高，达到93.5%，已有242万7675名学生接受检查；劳动者群体覆盖率为70.10%，共有315万4576人参加检查；大学生及学员群体覆盖率为53.83%，共有32万6617人接受检查。
 
@@ -569,34 +601,6 @@ LNS International Corporation总经理阮氏金玄（Jolie Nguyễn）接受越�
 总体来看，ART协定谈判成果的价值，最终取决于正式承诺的落实以及越南将市场机遇转化为投资、出口和产业竞争力的能力。对其成效的评估，应立足越南国际经济一体化进程和长期发展目标，坚持客观、全面，避免脱离实际作出片面解读。
 
 標籤：越南、2027年亚太经合组织（APEC）年、越韩企业家与投资者协会、越韩专家与知识分子协会、美国、韩国、《越美对等、公平和平衡贸易协定》（ART）、党中央总书记、国家主席
-
-
----
-### 2027年邦美蜀咖啡节扩大体验空间
-
-*2026-12-16 21:06*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2Fpotal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-1-4879-6908.jpg&q=75" alt="12月15日在胡志明市举行的第十届邦美蜀咖啡节宣传活动。图自越通社"></div><p align="center"><em>12月15日在胡志明市举行的第十届邦美蜀咖啡节宣传活动。图自越通社</em></p>
-
-据越通社报道，2027年第十届邦美蜀咖啡节将在更广阔空间举办，连接各原料区、村寨、高原旅游点与沿海地区。
-
-今年咖啡节以“邦美蜀——世界罗布斯塔咖啡之都”为主题，预计吸引游客130万人次。
-
-德乐省文化、体育和旅游厅厅长、咖啡节组委会常务委员陈鸿进在12月15日于胡志明市举行的第十届邦美蜀咖啡节宣传活动上表示，该活动旨在宣传邦美蜀咖啡品牌、发展精品咖啡、促进咖啡和农产品加工投资；致敬咖啡种植者、加工者和经营者，介绍各民族文化和刺激旅游需求。
-
-今年咖啡节还与纪念邦美蜀胜利52周年（1975年3月10日—2027年3月10日）和富安解放52周年（1975年4月1日—2027年4月1日）活动相结合。约25项活动按三大内容组展开，包括宣传推广、咖啡节后留下的工程项目和产品以及系列相关活动和响应计划。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaeUupy9Oi8jWjT8_Eui17a7Y4Jh9U6ZbK8aKJx26NkPVx3ydfi0RiCOYjABFemz3p5e01kh15lUDpF0mn4wTXW8199ZSVPz_Gk3TXHw4JL2omUS_GgDS-QJbF1RI1k7dVB1pavkZgrXXEM-LQk8KToxbulznWIKrMqcDTL__OdVB05CJ2AGcdqDPQna1yBWqjg%2Fvnanet_potal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-2.jpg.avif&q=75" alt="第十届邦美蜀咖啡节宣传活动期间举行的产品展示活动。图自越通社"></div><p align="center"><em>第十届邦美蜀咖啡节宣传活动期间举行的产品展示活动。图自越通社</em></p>
-
-活动于2027年3月6日至4月4日进入高峰期。新看点是首次在合并后的全省范围内扩大节庆空间。
-
-德乐省人委会副主席、咖啡节组委会副主任Y Nhuân Byă表示，今年咖啡节新看点是以邦美蜀为中心，连接原料区、村寨、湖泊、森林和沿海地区。每个地方选择符合优势的活动，同时建设连接体验线路。咖啡节有烘焙、冲泡、品尝咖啡、农场体验、美食和社区文化等实践活动。创新创造、智慧咖啡种植、溯源、绿色生产和深加工等主题活动也将举行。
-
-游客服务工作将大力应用数字技术，包括统一识别系统、活动日程、数字地图、旅游线路信息、二维码、AI聊天机器人和“德乐咖啡护照”等。组委会将公开日程、服务价格、承载量和联系单位，便于游客选择体验。
-
-咖啡节期间还举办专业的贸易投资促进活动，以提高咖啡价值、扩大国际合作，其中最突出的是“邦美蜀——世界罗布斯塔之都”国际会议及咖啡深加工投资促进会、咖啡专业展销会、咖啡行业创新创意空间、越南精品咖啡周和罗布斯塔咖啡师比赛等。
-
-標籤：邦美蜀、咖啡节、世界罗布斯塔咖啡之都、德乐省、陈鸿进、西贡解放日报
 
 
 ---
@@ -892,51 +896,31 @@ LNS International Corporation总经理阮氏金玄（Jolie Nguyễn）接受越�
 
 
 ---
-### 胡志明市公安厅启动春节打击镇压罪犯高峰行动
+### 2027年邦美蜀咖啡节扩大体验空间
 
-*2026-12-15 11:12｜更新：2026-12-15 14:23｜阮新*
+*2026-12-16 21:06*
 
-12月15日上午，胡志明市公安厅举行治安复杂区域整治暨2027丁未年春节严厉打击、镇压各类罪犯高峰行动出征仪式。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2Fpotal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-1-4879-6908.jpg&q=75" alt="12月15日在胡志明市举行的第十届邦美蜀咖啡节宣传活动。图自越通社"></div><p align="center"><em>12月15日在胡志明市举行的第十届邦美蜀咖啡节宣传活动。图自越通社</em></p>
 
-党中央委员、胡志明市市委副书记、市人委会主席黎国峰出席并作指导讲话；胡志明市市委常务处委员、市公安厅厅长梅煌中将主持仪式。
+据越通社报道，2027年第十届邦美蜀咖啡节将在更广阔空间举办，连接各原料区、村寨、高原旅游点与沿海地区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fanh-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-17-506-5899-9718-9237.jpg&q=75" alt="各单位整装出征。图：阮新"></div><p align="center"><em>各单位整装出征。图：阮新</em></p>
+今年咖啡节以“邦美蜀——世界罗布斯塔咖啡之都”为主题，预计吸引游客130万人次。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2F1-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-1-7489-1403-1763-2010.jpg&q=75" alt="1-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-1-7489-1403.jpg"></div><p align="center"><em>1-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-1-7489-1403.jpg</em></p>
+德乐省文化、体育和旅游厅厅长、咖啡节组委会常务委员陈鸿进在12月15日于胡志明市举行的第十届邦美蜀咖啡节宣传活动上表示，该活动旨在宣传邦美蜀咖啡品牌、发展精品咖啡、促进咖啡和农产品加工投资；致敬咖啡种植者、加工者和经营者，介绍各民族文化和刺激旅游需求。
 
-﻿胡志明市公安厅出征开展春节打击罪犯高峰行动。图：胡志明市公安厅
+今年咖啡节还与纪念邦美蜀胜利52周年（1975年3月10日—2027年3月10日）和富安解放52周年（1975年4月1日—2027年4月1日）活动相结合。约25项活动按三大内容组展开，包括宣传推广、咖啡节后留下的工程项目和产品以及系列相关活动和响应计划。
 
-在斯次出征行动中，胡志明市公安厅在16个小辖区部署40个工作组，专门执行治安复杂区域的转化整治任务。与此同时，公安在西贡坊白腾码头公园及头顿坊星晨—滨亭港区域同步举行水路警务巡防出征仪式。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaeUupy9Oi8jWjT8_Eui17a7Y4Jh9U6ZbK8aKJx26NkPVx3ydfi0RiCOYjABFemz3p5e01kh15lUDpF0mn4wTXW8199ZSVPz_Gk3TXHw4JL2omUS_GgDS-QJbF1RI1k7dVB1pavkZgrXXEM-LQk8KToxbulznWIKrMqcDTL__OdVB05CJ2AGcdqDPQna1yBWqjg%2Fvnanet_potal-tp-ho-chi-minh-chuoi-su-kien-quang-ba-va-cong-bo-chu-de-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027-9222187-2.jpg.avif&q=75" alt="第十届邦美蜀咖啡节宣传活动期间举行的产品展示活动。图自越通社"></div><p align="center"><em>第十届邦美蜀咖啡节宣传活动期间举行的产品展示活动。图自越通社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2F2-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-23-1969-6016-4216-7536.jpg&q=75" alt="2-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-23-1969-6016.jpg"></div><p align="center"><em>2-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-23-1969-6016.jpg</em></p>
+活动于2027年3月6日至4月4日进入高峰期。新看点是首次在合并后的全省范围内扩大节庆空间。
 
-﻿胡志明市人委会主席黎国峰在出征仪式上致辞。图：阮新
+德乐省人委会副主席、咖啡节组委会副主任Y Nhuân Byă表示，今年咖啡节新看点是以邦美蜀为中心，连接原料区、村寨、湖泊、森林和沿海地区。每个地方选择符合优势的活动，同时建设连接体验线路。咖啡节有烘焙、冲泡、品尝咖啡、农场体验、美食和社区文化等实践活动。创新创造、智慧咖啡种植、溯源、绿色生产和深加工等主题活动也将举行。
 
-梅煌中将要求，在为期两个月的高峰行动期内，全市公安必须以更高的目标、更大的力度和更果断的措施扎实推进各项工作。各单位要最大限度集中警力与装备，坚决打击各类违法犯罪活动，力争在高峰行动期间即完成2027年全年工作指标的至少35%。
+游客服务工作将大力应用数字技术，包括统一识别系统、活动日程、数字地图、旅游线路信息、二维码、AI聊天机器人和“德乐咖啡护照”等。组委会将公开日程、服务价格、承载量和联系单位，便于游客选择体验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2F3-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-1-9358-8280-9875-6697.jpg&q=75" alt="3-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-1-9358-8280.jpg"></div><p align="center"><em>3-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-1-9358-8280.jpg</em></p>
+咖啡节期间还举办专业的贸易投资促进活动，以提高咖啡价值、扩大国际合作，其中最突出的是“邦美蜀——世界罗布斯塔之都”国际会议及咖啡深加工投资促进会、咖啡专业展销会、咖啡行业创新创意空间、越南精品咖啡周和罗布斯塔咖啡师比赛等。
 
-T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图：胡志明市公安厅
-
-全市各级公安单位、地方公安机关要大力发扬“最纪律、最忠诚、最亲民”的“三最”竞赛精神，紧密结合“主动、创新、专业、高效”的行动方针。
-
-其中，着重从基层源头解决复杂的社会治安隐患，将其与建设“无毒辖区”紧密结合；主动发现、及时遏制并严厉打击各类刑事犯罪与社会弊端现象，全力保障重点目标以及各节日庆典、迎春贺岁活动的绝对安全。
-
-胡志明市人委会主席黎国峰在仪式上致辞时充分肯定并表彰了市公安力量过去一段时期在维护社会秩序治安方面作出的突出贡献。他对市公安厅开展此次增派力量整治重点复杂区域的高峰行动，并将其与“力争到2030年把胡志明市建设成为无毒城市”目标相结合的做法给予高度评价。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2F4-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-22-4303-2709-5136-6307.jpg&q=75" alt="4-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-22-4303-2709.jpg"></div><p align="center"><em>4-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-22-4303-2709.jpg</em></p>
-
-﻿参加出征仪式的胡志明市公安厅力量。图：阮新
-
-黎国峰同志要求胡志明市公安厅抓紧对各辖区治安形势进行全面梳理与评估，精准锁定存在潜在复杂因素的重点区域、线路、地段和突出问题，集中力量加以整治。各厅、部门、祖国阵线及各社政团体要与公安力量密切配合，同步落实保障和改善民生及犯罪预防综合措施，充分发挥整个政治体系的强大合力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2F5-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-20-6822-323-8049-1223.jpg&q=75" alt="5-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-20-6822-323.jpg"></div><p align="center"><em>5-cong-an-tphcm-thuc-hien-cao-diem-tan-cong-toi-pham-tet-nguyen-dan-20-6822-323.jpg</em></p>
-
-启动仪式结束后，梅煌中将随即下达出征命令，各警力同步奔赴一线执行任务。
-
-与此同时，在全市168个坊、乡及昆岛特区，基层公安也同步举行出征仪式，展现主动防范、严厉打击和镇压各类罪犯、从基层一线筑牢社会治安防线的坚定决心。
-
-標籤：胡志明市、市公安厅、168个坊、乡及昆仑岛特区、黎国峰、市人委会主席、梅煌中将、2027丁未年春节、严厉打击、镇压各类罪犯高峰行动
+標籤：邦美蜀、咖啡节、世界罗布斯塔咖啡之都、德乐省、陈鸿进、西贡解放日报
 
 
 ---
@@ -1164,28 +1148,6 @@ T﻿胡志明市公安厅厅长梅煌中将在出征仪式上发表讲话。图�
 
 
 ---
-### 美国—东盟商务理事会欢迎越美贸易谈判取得进展
-
-*2026-12-16 19:01*
-
-据越通社报道，美国—东盟商务理事会（USABC）12月15日发表声明，欢迎越南和美国签署关于基本完成《互惠、公平与平衡贸易协定》（ART）谈判的联合声明，肯定这是两国经济、贸易关系中的重要里程碑。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_16%2Fpotal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-475-865.jpg&q=75" alt="越南党中央总书记、国家主席苏林与美国总统唐纳德·J·特朗普及各位代表合影。图自越通社"></div><p align="center"><em>越南党中央总书记、国家主席苏林与美国总统唐纳德·J·特朗普及各位代表合影。图自越通社</em></p>
-
-USABC表示，美越经济关系是美国私营部门增长最快的贸易伙伴关系之一。目前，越南位列美国全球前五大双向贸易伙伴。更重要的是，这一关系有助于美国消费者和企业以更实惠成本获得商品，同时增强美国多个领域全球供应链的抗风险能力。
-
-USABC董事会主席、华平（Warburg Pincus）投资集团首席执行官杰弗里·珀尔曼（Jeffrey Perlman）评价，美国总统唐纳德·特朗普与越南党中央总书记、国家主席苏林签署联合声明，发出关于越美经济关系长期战略和商业重要性的强烈信号。他表示希望继续与两国伙伴合作，扩大贸易和投资。
-
-USABC总裁兼首席执行官布莱恩·麦克菲特斯（Brian McFeeters）强调，鉴于越南明年将位列世界增长最快经济体组的前景，完成对等贸易协定继续是成员企业的头等优先。美国企业界期待该协定将扩大市场准入，为企业、农民和美国劳动者增添经营机会，同时充分发挥双边经济关系潜力。
-
-USABC肯定将继续与两国政府密切配合，推动协定完成和成功实施，从而为两国共同利益巩固双边经济关系。
-
-USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美元，在全球雇用超过1450万名劳动者。
-
-標籤：越南、党中央总书记、国家主席、苏林、美国、总统、唐纳德·特朗普、美国—东盟商务理事会（USABC）、《互惠、公平与平衡贸易协定》（ART）
-
-
----
 ### 胡志明市向重号荣军赠送价值10亿元存折
 
 *2026-12-16 18:59｜更新：2026-12-16 18:59｜芳鸾*
@@ -1326,20 +1288,6 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 
 ---
-### 招聘信息 —— 2026年11月
-
-*2026-12-02 15:07*
-
-敬请读者关注招聘信息，欢迎有意者查询及应征。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_09_28%2Fscreenshot-2026-09-28-083207-9676-564.png&q=75" alt="西贡三十载 粤菜精髓传"></div><p align="center"><em>西贡三十载 粤菜精髓传</em></p>
-
-西贡银庭承袭三十余载粤菜精髓 — “品鉴鲜萃顶级火锅” 焕新启幕
-
-標籤：招聘信息、招聘、信息、TUYEN
-
-
----
 ### 印度东部矿难遇难人数升至18人
 
 *2026-12-16 13:51*
@@ -1400,7 +1348,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 值四面佛诞之际，胡志明市头顿崇正天后宫理事会于12月16日配合地方政府举行一年一度的“岁末慈善发放爱心物资活动”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_16%2Fimg-8788-4907-7184.jpeg&q=50" alt="头顿崇正天后宫理事会向贫困户派发爱心物资。"></div><p align="center"><em>头顿崇正天后宫理事会向贫困户派发爱心物资。</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_16/img-8788-4907-7184.jpeg?w=800&ssl=1&quality=65" alt="头顿崇正天后宫理事会向贫困户派发爱心物资。"></div><p align="center"><em>头顿崇正天后宫理事会向贫困户派发爱心物资。</em></p>
 
 当天，头顿崇正天后宫理监事会成员、顾问及诸位热心善信向当地贫困家庭、残疾人士及视障者派发200份礼物。每份礼物价值约30万元，包括10公斤大米、蛋面、酱油、白糖和食用油。
 
@@ -1804,7 +1752,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 *2026-12-15 20:02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_15%2Fpotal-ngay-viet-nam-e28093-eu-2026-phat-huy-gia-tri-di-san-vi-phat-trien-ben-vung-9861-8821-6227.jpg&q=75" alt="各位代表合影。图自越通社"></div><p align="center"><em>各位代表合影。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_15/potal-ngay-viet-nam-e28093-eu-2026-phat-huy-gia-tri-di-san-vi-phat-trien-ben-vung-9861-8821-6227.jpg?w=800&ssl=1&quality=75" alt="各位代表合影。图自越通社"></div><p align="center"><em>各位代表合影。图自越通社</em></p>
 
 据越通社报道，12月15日，越南外交部同欧盟驻越南代表团在河内共同举办题为“弘扬遗产价值 促进可持续发展”的2026年“越南—欧盟日”活动。
 
@@ -1816,7 +1764,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 黎氏秋姮副部长强调，保护和弘扬遗产不仅在于留存过去的珍贵价值，更是一项肩负使命、面向未来创造新价值的时代机遇。遗产保护也是越南与欧洲开展合作的潜在领域，双方可进一步加强经验交流，在遗产保护、可持续旅游发展、文化产业、绿色转型以及科技赋能遗产管理与推广等方面推动更多务实倡议落地见效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5gaIqUjVDbaIra8wi08ulhMF5XrYFUr8oOtNalyQjxSQQK8iNlIKJQRlTW74ixlEOyLM71L2kvG-z5v2YcmLrqf3p-nphg3KadLnUkmMuMquyHmuXYXfnEPeQcuNVe60I_c1To_0Yfy2BZx2qRX5alU%2Fvnanet_potal-ngay-viet-nam-e28093-eu-2026-phat-huy-gia-tri-di-san-vi-phat-trien-ben-vung-9222065.jpg.avif&q=75" alt="黎氏秋姮副部长与各位代表体验陶瓷制品的拉坯成型工序。图自越通社"></div><p align="center"><em>黎氏秋姮副部长与各位代表体验陶瓷制品的拉坯成型工序。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5gaIqUjVDbaIra8wi08ulhMF5XrYFUr8oOtNalyQjxSQQK8iNlIKJQRlTW74ixlEOyLM71L2kvG-z5v2YcmLrqf3p-nphg3KadLnUkmMuMquyHmuXYXfnEPeQcuNVe60I_c1To_0Yfy2BZx2qRX5alU/vnanet_potal-ngay-viet-nam-e28093-eu-2026-phat-huy-gia-tri-di-san-vi-phat-trien-ben-vung-9222065.jpg.avif?w=800&ssl=1&quality=75" alt="黎氏秋姮副部长与各位代表体验陶瓷制品的拉坯成型工序。图自越通社"></div><p align="center"><em>黎氏秋姮副部长与各位代表体验陶瓷制品的拉坯成型工序。图自越通社</em></p>
 
 活动期间，黎氏秋姮副部长与各位代表在钵场民间艺人的指导下，亲身体验了陶瓷制品的拉坯成型工序。通过每一道细致入微的操作，代表们切身感受到传统手工艺的精巧匠心与深厚功力，更加深刻地领悟到历代手工艺人薪火相传、精心守护的文化价值。此次活动有力促进了民间交流与民心相通，进一步增进了越南与欧盟各成员国之间的相互理解与传统友谊。
 
@@ -1834,7 +1782,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 *2026-12-15 01:22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_14%2Fpotal-van-hoa-viet-nam-toa-sang-tai-le-hoi-ngoai-giao-la-haye-1131-4580.jpg&q=75" alt="荷兰越南人协会的文艺节目《越南豪气》。图自越通社"></div><p align="center"><em>荷兰越南人协会的文艺节目《越南豪气》。图自越通社</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_14/potal-van-hoa-viet-nam-toa-sang-tai-le-hoi-ngoai-giao-la-haye-1131-4580.jpg?w=800&ssl=1&quality=75" alt="荷兰越南人协会的文艺节目《越南豪气》。图自越通社"></div><p align="center"><em>荷兰越南人协会的文艺节目《越南豪气》。图自越通社</em></p>
 
 据越通社报道，越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429号决定。
 
@@ -1848,7 +1796,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 拓展国际合作伙伴，携手宣传推广越南国家形象与风土人情
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_14%2Fpotal-le-hoi-viet-nam-tai-nhat-ban-2026-1-6492-3235.jpg&q=75" alt="potal-le-hoi-viet-nam-tai-nhat-ban-2026-1.jpg"></div><p align="center"><em>potal-le-hoi-viet-nam-tai-nhat-ban-2026-1.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_14/potal-le-hoi-viet-nam-tai-nhat-ban-2026-1-6492-3235.jpg?w=800&ssl=1&quality=75" alt="potal-le-hoi-viet-nam-tai-nhat-ban-2026-1.jpg"></div><p align="center"><em>potal-le-hoi-viet-nam-tai-nhat-ban-2026-1.jpg</em></p>
 
 2026年日本“越南节”开幕式上的欢迎文艺演出。图自越通社
 
@@ -1872,13 +1820,13 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 据越通社报道，当前，全球马戏艺术正经历显著转型。过去，马戏演出通常围绕单一技巧展示进行节目编排；如今，众多演出团体选择将马戏与戏剧、音乐、科技及其他表演形式相融合，不仅丰富了演员的艺术表现力，拓宽了观众的观赏体验，也为演艺市场开辟了新的发展方向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fxiec-tre-1-9251-8997.jpg&q=75" alt="马戏剧目《我的村庄》（Làng tôi）堪称新马戏发展的一座里程碑。图自 Lune Production"></div><p align="center"><em>马戏剧目《我的村庄》（Làng tôi）堪称新马戏发展的一座里程碑。图自 Lune Production</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_13/xiec-tre-1-9251-8997.jpg?w=800&ssl=1&quality=75" alt="马戏剧目《我的村庄》（Làng tôi）堪称新马戏发展的一座里程碑。图自 Lune Production"></div><p align="center"><em>马戏剧目《我的村庄》（Làng tôi）堪称新马戏发展的一座里程碑。图自 Lune Production</em></p>
 
 20世纪70年代在法国开展的探索实践，为20世纪80年代末兴起的“新马戏”潮流奠定了基础，也为当代马戏的发展开辟了道路。传统马戏往往突出杂技翻腾、抛接或空中飞人等单项技艺，而新马戏则将这些技艺融于同一舞台，让表演、舞蹈与音乐共同服务于叙事或主题表达。这一编排模式从欧洲起步，逐步得到世界各地的广泛接纳。
 
 编排方式的革新也伴随着对科技与题材的积极探索。在德国，龙卡利马戏团（Roncalli）运用全息三维投影技术在舞台上重现大象、骏马等动物形象，取代了真动物表演。在比利时，Circumstances艺术团直接从演员自身经历中汲取创作素材，例如由53至67岁演员出演的剧目《辉煌之躯》（Glorious Bodies），便以身体随岁月发生的自然变化为核心主题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2F2-xiec-tre-5594-1903.jpg&q=75" alt="2-xiec-tre.jpg"></div><p align="center"><em>2-xiec-tre.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_13/2-xiec-tre-5594-1903.jpg?w=800&ssl=1&quality=75" alt="2-xiec-tre.jpg"></div><p align="center"><em>2-xiec-tre.jpg</em></p>
 
 马戏剧目《我的村庄》源于21世纪00年代中期的艺术探索，巧妙运用竹子既作为攀爬、翻腾的杂技道具，又搭建出越南北部乡村的舞台意境。图自Vietnam+
 
@@ -1886,7 +1834,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 在越南，马戏剧目《我的村庄》（Làng tôi）堪称新马戏发展的一座里程碑。该剧源于21世纪00年代中期的艺术探索，巧妙运用竹子既作为攀爬、翻腾的杂技道具，又搭建出越南北部乡村的舞台意境；在舞台之上，杂技动作与音乐水乳交融，生动再现了当地民众的劳作与生活节奏。这一编排理念随后在《À Ố秀》（À Ố show）和《Teh Dar》（格贺族语意为“围成圆圈”）中得到进一步延续与升华——前者展现越南南部从乡村到都市的变迁律动，后者则将高空杂技与传统民族乐器演奏相结合，勾勒出西原地区独特的文化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_13%2Fxiec-tre-3-7143-1114.jpg&q=75" alt="xiec-tre-3.jpg"></div><p align="center"><em>xiec-tre-3.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_13/xiec-tre-3-7143-1114.jpg?w=800&ssl=1&quality=75" alt="xiec-tre-3.jpg"></div><p align="center"><em>xiec-tre-3.jpg</em></p>
 
 2012年成立于胡志明市的艺术企业Lune Production不仅推动《我的村庄》走向国际舞台（该剧在2009—2012年间于海外演出逾300场），还制作了《À Ố秀》和《Teh Dar》，开展常态化演出并组织多部作品赴海外巡演。据越南文体与旅游部统计，2015—2017年间，《À Ố秀》演出近200场，吸引国际观众逾15万人次；结束欧洲巡演后，《Teh Dar》受邀参加了在中国香港举办的“亚艺无疆”艺术节。
 
@@ -1902,7 +1850,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 陈美珍（证件姓名：Trần Mỹ Trân），37岁，与父母在胡志明市芽皮乡第八邑陶师绩街296号租房居住，每月房租及水电费约250万元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_15%2Fimg-5339-8950-3841.jpeg&q=75" alt="陈美珍患肾病，盼社会帮助。求助者供图"></div><p align="center"><em>陈美珍患肾病，盼社会帮助。求助者供图</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_15/img-5339-8950-3841.jpeg?w=800&ssl=1&quality=75" alt="陈美珍患肾病，盼社会帮助。求助者供图"></div><p align="center"><em>陈美珍患肾病，盼社会帮助。求助者供图</em></p>
 
 2021年，陈美珍在西原工作期间，某天突然出现心悸、心跳异常等症状，于是前往医院检查，结果发现患有心脏病及肾病。当时正值新冠疫情期间，她只能依靠药物控制病情。疫情过后，她便来到胡志明市与父母同住，同时继续接受治疗。当时，她的肾病进入晚期。
 
@@ -1936,7 +1884,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 自2026年12月07日至2026年12月11日，本报社会慈善工作组收到以下热心读者捐赠给各单位与个人的善款如下 (恕不称呼):
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_03_02%2Ftrai-tim-tu-thien-3981-6970-894-8760-2532-3342-2627-7199-8218-6078.jpg&q=75" alt="捐赠善款传递爱心"></div><p align="center"><em>捐赠善款传递爱心</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bwvvopqi/2026_03_02/trai-tim-tu-thien-3981-6970-894-8760-2532-3342-2627-7199-8218-6078.jpg?w=800&ssl=1&quality=75" alt="捐赠善款传递爱心"></div><p align="center"><em>捐赠善款传递爱心</em></p>
 
 捐给丁晋发 : 许福麟 200万元；Lâm Kim Hòa 、郭燕玲、诗敏-诗意、宝珊 各100万元；伟成合家-福名氏、全兴隆 各50万元；滴水、声电发、梁普自 各40万元；李文丽、Công ty Tân Vĩnh Lợi、黄宅、Thái Minh Hưng、Kitty-定慧(回向已故先姐) 各 30万元；Đào Vương-Viên Mỹ Bình 25万元；张汝慧-傅振兴、陈坚强、宗惠琼、陈玉桂、陈彩虹、为善乐 各20万元；迥向已故父母、福名氏 (编号950) 各15万元；钟秀娴、标哥、福名氏 (编号953)、梁宅、刘进喜、朱荣利、郑馨振、朱德志、仲玲、大梅姐、陈宅、陈宅-许宅 各10万元；合共1265万元。
 
@@ -1973,20 +1921,6 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 各位如通过转账方式捐助，请在备注中注明受助者的越文姓名，以方便我们核对跟进，避免遗漏或误会。感谢您的爱心与配合！
 
 標籤：社会慈善工作组、人人为大家、本报社会慈善工作、热心读者、捐赠善款、热心人士、慈善活动、大家为人人、捐款献爱心、西贡解放日报
-
-
----
-### 泰国政府将向外国游客收取旅游入境费
-
-*2026-12-15 21:10*
-
-据新华社报道，泰国政府官网12月15日发布公告称，泰国内阁会议已批准向外国游客征收旅游入境费。泰国政府将向通过所有渠道入境泰国的外国游客收取每人450泰铢（1美元约合34泰铢）费用。游客30天内如多次出入境只需缴纳一次费用，同时可享受旅游保险。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_09_11%2Fkhach-du-lich-tham-hoi-an-4197-3216.jpeg&q=70" alt="国际游客参观会安古镇。"></div><p align="center"><em>国际游客参观会安古镇。</em></p>
-
-越南瞄准吸引5000万人次国际游客、创汇900亿美元目标
-
-標籤：泰国政府、外国游客、旅游入境费、泰国内阁会议、旅游保险、出入境、王室公告、航空口岸、陆路口岸、水路口岸
 
 
 ---
@@ -2440,7 +2374,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，乌克兰总统泽连斯基12月11日晚说，他与美国总统特朗普进行了一次“重要通话”，乌方支持特朗普提出的“节日停火”，同时敦促美方持续对乌提供援助，尤其是“爱国者”防空系统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_11_26%2Fscreenshot-2026-08-27-142833-9605-876-1775-8998.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_11_26/screenshot-2026-08-27-142833-9605-876-1775-8998.png?w=800&ssl=1&quality=75"></div>
 
 泽连斯基在社交媒体发文说，双方通话超过50分钟，乌克兰对外情报局局长乌梅罗夫以及美国国务卿鲁比奥、总统特使威特科夫、特朗普的女婿库什纳等也参与通话。
 
@@ -2466,7 +2400,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，美国多个州的政府网站近期遭到网络攻击，美国马里兰州州长韦斯·穆尔12月11日宣布该州进入紧急状态。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_11_26%2Fscreenshot-2026-08-27-142833-9605-876-1775-8998.png&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_11_26/screenshot-2026-08-27-142833-9605-876-1775-8998.png?w=800&ssl=1&quality=75"></div>
 
 穆尔当天在社交媒体上发文说，在遭到网络攻击后，马里兰州临时关停了失业救济网站，以保护民众的数据安全；他已签署紧急状态令，以便该州能够迅速调整相关规定、调动州内资源并启动各机构的应急预案。
 
@@ -2872,7 +2806,7 @@ quangcaohoavan09@gmail.com;
 
 据国家气象水文预报中心消息，目前冷空气已影响北部各省和清化省。北部山区部分地区气温已降至11摄氏度以下。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_16%2F1k9uqad7p-8s14a0-4903-9885-6854-5518.jpeg&q=75" alt="预计即将到来的冷空气可能导致大范围严寒，并伴有冰冻风险。资料图"></div><p align="center"><em>预计即将到来的冷空气可能导致大范围严寒，并伴有冰冻风险。资料图</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_16/1k9uqad7p-8s14a0-4903-9885-6854-5518.jpeg?w=800&ssl=1&quality=75" alt="预计即将到来的冷空气可能导致大范围严寒，并伴有冰冻风险。资料图"></div><p align="center"><em>预计即将到来的冷空气可能导致大范围严寒，并伴有冰冻风险。资料图</em></p>
 
 预计从12月19日夜间至22日，北部和清化省将继续出现大范围寒冷天气，山区将出现严寒。日平均气温普遍为11至13摄氏度。高山地区部分地方气温可能降至8摄氏度以下，有出现冰冻和霜冻的风险。
 
@@ -2894,7 +2828,7 @@ quangcaohoavan09@gmail.com;
 
 越南公路局12月15日表示，已就推迟若干高速公路线的陆路使用服务价格上调期限一事与各投资商完成谈判。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_16%2F1000038246-4830-9018-6966-7740.jpg&q=75" alt="车辆在法云—曳桥高速公路上行驶。资料图片"></div><p align="center"><em>车辆在法云—曳桥高速公路上行驶。资料图片</em></p>
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_16/1000038246-4830-9018-6966-7740.jpg?w=800&ssl=1&quality=75" alt="车辆在法云—曳桥高速公路上行驶。资料图片"></div><p align="center"><em>车辆在法云—曳桥高速公路上行驶。资料图片</em></p>
 
 据越南公路局表示，近期，若干投资商及项目企业对采用BOT合同模式投资建设的高速公路提出建议或发出通知，拟于2026年底、2027年初调整公路使用服务价格。这些高速公路包括：法云—曳桥、河内—海防、演州-跃滩、芽庄—甘林和甘林—永好。
 
@@ -2913,3 +2847,81 @@ quangcaohoavan09@gmail.com;
 至于演州—跃滩和芽庄—甘林两条高速公路，越南公路局正继续与投资商举行会议、进行谈判，以商定合适的调价时间，并将尽早公布正式信息。
 
 標籤：越南公路局、高速公路、服务费、投资商、BOT合同、项目企业、价格调整、财务方案、投资回收、货物运输
+
+
+---
+### 确保2027年春节假期和年初节庆活动期间交通秩序与安全
+
+*2026-12-16 09:44｜林原*
+
+12月15日，政府常务副总理范家足签发政府总理关于确保2027年元旦、丁未年春节假期及年初各项节庆活动期间的交通秩序与安全的第79号《电文》。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_16%2F2aoborjhy1l9r86en9prlytci353q1jvpr3vbvty-477-8755-1098-2095.jpg&q=75" alt="2026年春节胡志明市阮惠花街。图：黄朝"></div><p align="center"><em>2026年春节胡志明市阮惠花街。图：黄朝</em></p>
+
+政府总理在公电中要求公安部最大限度调动力量、车辆和业务技术设备，有效利用监控系统、数据库和交通指挥调度中心，以在陆路、铁路和水路开展巡逻、检查，及时发现并严肃查处违法行为；集中于交通事故和交通堵塞风险较高的地区、路段、时段和人群。
+
+在陆路方面，政府总理要求集中管控客运、货运、摩托车及轻型摩托车运输活动；严厉处理直接导致交通事故的违法行为，如酒驾、毒驾违规，超速行驶，违反避让、超车、停车规定，不按规定车道、道路行驶，超载、超限、超员，擅自改装车厢以及其他违法行为。
+
+政府总理指导公安部在节假日期间经常、连续开展酒驾检查和处理工作，做到“无禁区、无例外”。
+
+公安部主持，并与建设部、各省市人委会及相关机关配合核查，科学且合理地疏导交通；研究灵活的交通组织方案，包括在具备安全条件时根据车流方向调整车道，关注收费站、高速公路、重点国道、 通道及大型交通枢纽，尤其是河内市和胡志明市区域，确保交通安全、畅通。
+
+建设部加强对客运、货运经营活动的管理和检查，尤其是合同客车、固定线路客车及建筑材料运输车辆；及时发现并处理变相经营、违规接送乘客以及其他违法行为。
+
+各省、市人委会主席获责任直接指导辖区内交通秩序与安全保障工作，根据实际情况制定并组织实施交通保障方案，尤其是重点路段和地区、通道、汽车站、火车站、港口、旅游景点及节庆活动举办场所；避免出现长时间交通拥堵、特别严重的交通事故以及复杂的治安情况等。
+
+政府总理要求各部委、部门和地方维持并公开确保交通秩序与安全的热线电话号码；部署有权限的干部全天候值班，及时接收和处理各组织、个人的反映与建议。
+
+標籤：交通事故、交通拥堵、酒驾、毒驾、超速行驶、交通枢纽、交通秩序与安全、第79号《电文》、违法行为
+
+
+---
+### 携手环保 共建绿色、清洁、美丽胡志明市
+
+*2026-12-15 17:38｜文明*
+
+12月15日，党中央委员、胡志明市市委副书记、市越南祖国阵线委员会主席阮福禄主持了关于推动2026-2030年阶段“全民携手保护环境，为绿色、清洁、美丽胡志明市”竞赛运动协调计划的会议。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_15/2aoborjfim2czbrcf6e8d0k2vhj2pjnzw8z6b7pk-7117-5282.jpg?w=800&ssl=1&quality=75" alt="阮福禄副书记作会议结论致辞。图：文明"></div><p align="center"><em>阮福禄副书记作会议结论致辞。图：文明</em></p>
+
+胡志明市市委副书记、市越南祖国阵线委员会主席阮福禄作会议结论致辞时对胡志明市越南祖国阵线、各政治-社会组织以及各厅、部门配合，良好落实若干环保任务，为建设绿色、清洁、美丽的城市作出贡献予以认可。
+
+在取得成果的同时，阮福禄副书记指出，部分工作尚未取得预期成效。为克服这些不足，他强调，各项环保措施必须从基层到市级全面、有力、同步地推进。
+
+同时建议，具体化“党领导、国家管理、人民当家作主”的机制，以加强推进2026-2030年阶段“全民携手保护环境，为绿色、清洁、美丽胡志明市”竞赛运动的协调计划。
+
+对于各地方，阮福禄副书记要求核查公共土地储备，选择适宜地块种植绿树、建设服务民众的公园；加大都市整饬力度，维护环境卫生，动员民众捐献土地以拓宽巷道等。
+
+各单位、地方注重在居民区、机关、学校、宗教单位及公共区域建设环保工程、推广环保模式。其中，大力实施“种植100万棵绿树”计划和“繁花之城”运动。
+
+继续建设、维护、提高“大团结树园”、“友谊树园”、绿色道路、花卉道路等工程的质量，并推广依托居民社群的环保模式。
+
+阮福禄副书记强调，要加强技术应用，推动环保任务管理和落实成效跟踪工作中的数字化转型。
+
+標籤：保护环境、绿色、清洁、美丽、竞赛运动、越南祖国阵线、政治社会组织、环保措施、党领导、国家管理
+
+
+---
+### 胡志明市：2026年投入逾140亿元关怀困难老年人
+
+*2026-12-15 17:08｜竹江*
+
+12月15日，胡志明市老年人协会召开会议，总结2026年协会工作，并部署2027年工作方向和任务。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_15/dsc4816-3510-2261-2241-9062.jpeg?w=800&ssl=1&quality=75" alt="胡志明市越南祖国阵线委员会副主席范明俊在会议上向在“年高德劭—光辉榜样”竞赛运动中取得出色成绩的集体颁发奖状。图：竹江"></div><p align="center"><em>胡志明市越南祖国阵线委员会副主席范明俊在会议上向在“年高德劭—光辉榜样”竞赛运动中取得出色成绩的集体颁发奖状。图：竹江</em></p>
+
+据报告显示，胡志明市目前约有110万名老年人，其中超过93万7000人是老年人协会会员。
+
+2026年，各级协会配合组织为近47万7000人次提供定期健康检查，并为54万4000人建立初级健康档案；同时动员各方资源，关爱帮扶逾6万5000名生活困难的老年人，总经费超过140亿元。
+
+全市目前有效维持587个互助型代际俱乐部，约有2万8000名成员，基金总额达173亿元。此外，35个老年人日间照护示范模式和社区活动中心也已投入运行，有助于拓展老年人的交流空间，提供健康照护并丰富其精神生活。
+
+<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cadlprjwp/2026_12_15/dsc4867-5156-840.jpeg.webp?w=800&ssl=1&quality=75" alt="表彰互助型代际俱乐部"></div><p align="center"><em>表彰互助型代际俱乐部</em></p>
+
+2027年，胡志明市老年人协会计划新成立至少60个互助型代际俱乐部；完成全市100%的乡、坊和特区老年人协会组建工作，并召开协会代表大会。
+
+协会还将推动银发经济发展，应用数字化转型，并通过社会化方式动员资源，投资养老机构和社区日间照护点。
+
+值此之际，胡志明市老年人协会表彰了在2026年“年高德劭—光辉榜样”竞赛运动中取得出色成绩的15个集体、30名个人，以及20个互助型代际俱乐部。
+
+標籤：胡志明市、老年人协会、互助型代际俱乐部、初级健康档案、银发经济、年高德劭—光辉榜样、西贡解放日报

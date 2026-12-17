@@ -36,7 +36,9 @@
 
 这项民调根据年龄层、族群、性别及州选区，采用分层随机抽样方式进行，经费由默迪卡民调中心通过内部筹措。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff0b5f869ea1161785a82114b9af2165c6b225d7c12bd9-medium&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffbf4599bba6340f4055d37308f47293f6b22695a0f454-medium&q=75"></div>
 
 標籤：民调：安华支持率上升至56%·57%受访者满意联邦政府表现、news malaysia
 
@@ -69,6 +71,8 @@
 他也提醒大道使用者遵守车速限制、保持安全车距，并在旅途中充分休息。
 
 他希望这项举措能鼓励人民善用学校假期及年终假期，与家人一同度假，进而促进多元种族社会的团结、凝聚力及和谐。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：圣诞节农历新年过路费减半·南达：两佳节各享两天优惠、news malaysia
 
@@ -107,6 +111,8 @@
 卫生部呼吁家长、教育机构、社区、医疗从业员、业界，以及所有执法机构各司其职防范电子烟的使用，尤其需关注年轻一代，并举报任何违法销售或促销活动。
 
 该部指出，该部将继续加强852号法令的执法力度及跨机构合作，以确保有效管制吸烟产品，保障公共卫生、防止尼古丁成瘾及遏制电子烟装置遭滥用。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：防范利用电子烟吸食违禁物质·卫生部明年元旦禁售瓶装烟油、news malaysia
 
@@ -156,6 +162,8 @@
 
 诺韩琪拉现为电视组主任，曾在视听组（现为马新社电视）、财经新闻组及全国新闻组服务。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：阿鲁拉祖任马新社总执行长·哈丽娜明年元旦接任总编辑、news malaysia
 
 
@@ -193,6 +201,8 @@
 截至目前，共有29人已被捕，包括9名空军军人、2名监狱人员及1名关税局官员。
 
 执法当局在此案起获的毒品估计重达1136公斤，价值5688万令吉，而被扣押的资产价值77万8700令吉。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：空军基地运毒案：大卫乌丁已移交大马警方、news malaysia
 
@@ -233,6 +243,8 @@
 他指出，研究工作必须考量所有相关层面，涵盖该计划的技术及执行方面，包括合约相关事项、法律及廉正，以确保顺利落实。
 
 政府在10月30日与中国进出口银行（CEXIM）签署重组贷款协议，把50亿令吉融资用于推行NPWSS，以满足北霹雳及槟城居民的用水需求，同时支持农业和工业发展。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：东铁拟经兰斗班让延伸至泰边境·法米：州政府须建车站周边设施、news malaysia
 
@@ -282,6 +294,8 @@
 
 “从1991年的见习记者，到后来的总编辑，如今掌舵马新社。这35年的历程见证了拿督对国家新闻事业的奉献。祝拿督顺利履行新的委托！”
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：公立大专无线网络计划近尾声·张念群：预计本月底全面完工、news malaysia
 
 
@@ -312,6 +326,8 @@
 
 年满18岁及以上的大马公民，通过大马卡获得一次性100令吉SARA，并用大马卡在全国指定的超市及杂货店，购买获批准产品组别的基本必需品。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：130万人未动用一次性SARA · 财政部提醒余额不能带至明年、news malaysia
 
 
@@ -341,6 +357,8 @@
 “可归还的款项总额胥视调查结果、成功追踪到的款项去向及余额，以及法庭的裁决。”
 
 NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包括追踪及拦截受害者的资金流向，民众可通过24小时运作的997热线联络该中心。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：内政部：NSRC归还1502万予网诈受害者、news malaysia
 
@@ -402,6 +420,8 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 努鲁阿菲达是已故资深记者AR卡马鲁丁的女儿，她于2023年10月缔造历史，成为马新社首名女总编辑，并从2024年2月起担任总执行长。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：阿鲁拉祖接任马新社总执行长·法米冀兼顾永续经营与公信力、news malaysia
 
 
@@ -434,7 +454,7 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 根据媒体上周四的报道，警方在对有关黄金投资计划展开调查后，已逮捕12人及冻结总额超过318万令吉的34个银行户头。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff0b5f869ea1161785a82114b9af2165c6b225d7c12bd9-medium&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：黄金投资案：警接113宗投报 · 捕3名代理助查、news malaysia
 
@@ -472,6 +492,8 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 她也说，有多个事项须获研究，包括随着时代变迁而被视为过时的法令，是否仍然适用。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：社媒平台明年推年龄验证·通讯委会将展开合规审计、news malaysia
 
 
@@ -499,6 +521,8 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 截至目前，共有29人已被捕，包括9名空军军人、2名监狱人员及1名关税局官员。
 
 执法当局在此案起获的毒品估计重达1136公斤，价值5688万令吉，而被扣押的资产价值77万8700令吉。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：空军基地运毒案：警方援引有组织犯罪条文查主谋、news malaysia
 
@@ -540,7 +564,9 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff0b5f869ea1161785a82114b9af2165c6b225d7c12bd9-medium&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffbf4599bba6340f4055d37308f47293f6b22695a0f454-medium&q=75"></div>
 
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
@@ -590,6 +616,8 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
 
@@ -614,13 +642,61 @@ NSRC成立于2022年10月，负责对网络金融诈骗协调迅速行动，包�
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
+MIMOS研发转为市场导向 · 科技创新须解决实际问题
+
 7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓
 
 民调：安华支持率上升至56%·57%受访者满意联邦政府表现
 
-黄金投资案：警接113宗投报 · 捕3名代理助查
-
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
+
+
+---
+### MIMOS研发转为市场导向 · 科技创新须解决实际问题
+
+*2026-12-17 10:40｜BERNAMA*
+
+MIMOS研发转为市场导向 · 科技创新须
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡17日马新社讯）大马微电子系统有限公司（MIMOS）正进行战略转型，从以科技为中心的研究与开发（R&D）模式，转向以市场为导向的模式，确保其创新成果能解决工业界及公众面对的实际问题。
+
+MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免研究人员开发出仅满足自身需求的技术，即只达到实验室环境中的技术目标，却无法为最终用户带来实际价值。
+
+他早前接受马新社专访时说，过去研究人员往往根据自身的假设开发技术，却没有向业界利益相关者了解实际应用需求，导致研究成果往往无法满足市场需求。
+
+他说，在MIMOS主席兼集团总执行长沙阿苏克力博士的愿景推动下，这项转型也旨在让该机构摆脱完全依赖公共资金的模式，转型为具备财务自给能力的实体。
+
+“MIMOS目前实施的新方针，是从以研发为主导转向以市场为导向。我们正致力于改变研究人员的思维模式，让他们不再只专注于自己的构想，而是采取全面方针，解决业界所提出的问题。”
+
+哈兹安说，研究人员在新框架下必须从项目建议书的初期阶段，便与潜在用户接洽，包括各部门、政府机构及业界人士，以清楚了解营运方面的挑战，并取得市场承诺。
+
+为缩小实验室研究与商业化之间的差距，MIMOS成立一个专门单位，即战略财富资产队（SWAT）。
+
+这个由内部及外部专家组成的单位，负责在开发技术方案之前，找出业界真正面对的痛点，该单位也评估现有技术的市场潜力，并根据业界需求，配对合适的资金来源，包括政府拨款、私人领域投资及风险投资。
+
+哈兹安说，为协助微型及中小型企业满足全球买家的要求，MIMOS在第12大马计划下推行两项主要计划，以应对全球买家日益重视品质及生产流程透明度，而非低廉价格的趋势。
+
+这两项计划分别是工业4.0技术加速计划（I4TAP），重点推动工厂采用自动化及物联网（IoT）技术；以及工业4.0研发加速计划（I4RDAP），集合本地大学，根据微型及中小企面对的实际挑战，开发专门解决方案。
+
+哈兹安也重点介绍MIMOS通过以用户需求为导向的方针所开发的3项具有重大影响力的本地创新成果，即INSPECTRA、SMART LOCKUP，以及无试剂血液检测与生命体征分析仪（REVA）。
+
+他解释，INSPECTRA采用近红外光谱（NIR）技术，在棕油厂实时监测毛棕油品质，无需等待人工实验室检测结果。
+
+至于SMART LOCKUP则是与大马皇家警察部队合作开发，采用人工智能（AI）视频分析技术，侦测扣留者的攻击行为。
+
+在医疗领域，REVA可在约10秒内进行非侵入式血红素筛查，使用者只需将拇指放在仪器上，无需以针筒抽取血液。
+
+哈兹安也呼吁公务员、政府机构及微型及中小企，不必等到掌握全面的科技专业知识后才与MIMOS接洽，而应主动分享实际营运所面对的挑战，以便开发适当的科技解决方案。
+
+“研究的成功不能单凭专利、原型或已完成项目的数量来衡量。真正的成功在于科技获得实际应用，为人民生活带来正面改变、提升工业竞争力，以及建设国家能力。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffbf4599bba6340f4055d37308f47293f6b22695a0f454-medium&q=75"></div>
+
+標籤：MIMOS研发转为市场导向 · 科技创新须解决实际问题、news malaysia
 
 
 ---
@@ -630,7 +706,7 @@ RelatedNews Recommended
 
 税收局：停用纸本CP55表格·明年7月起M
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2748acefd84951674bac42796e7fe045e7c3ef749e1b&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/e2748acefd84951674bac42796e7fe045e7c3ef749e1b?w=1200&ssl=1&quality=75"></div>
 
 （布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
 
@@ -652,41 +728,9 @@ RelatedNews Recommended
 
 它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
-
-
----
-### KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
-
-*2026-12-15 17:29｜BERNAMA*
-
-KTMB明年放眼110趟专列包车·跨境路线
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78&q=75"></div>
-
-（吉隆坡15日马新社讯）马来亚铁道公司（KTMB）放眼明年提供110趟特别列车及包车服务，并计划将跨境路线延伸至泰国素叻他尼（Surat Thani）。
-
-KTMB总执行长拿督阿兹兰沙指出，这项目标涵盖42趟MySawasdee跨境特别列车、26趟国内特别列车及42趟特别包车。
-
-他今日在2026年KTM包车展示活动的记者会上说，素叻他尼路线将从现有的新山至泰国合艾路线延伸，预料最快下个月或农历新年前投入运作，需视天气情况而定。
-
-他指出，特别包车服务不仅开放予旅行社，个人或家庭也可预订，每节车厢的最低乘客人数为4至12人。
-
-“这个列车也提供不同的旅程体验，并备有各种设施，包括卧铺、会议室、用餐区，以及室内足球空间、卡拉OK及电子游戏等娱乐设施。”
-
-阿兹兰沙说，这次的活动是首度举办，旨在感谢自2022年服务推出以来给予支持的客户，同时向社会大众介绍列车设施。
-
-KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载送超过8万5000名乘客，包括带来超过250万令吉收入的116趟特别包车、124趟跨境特别列车及100趟国内特别列车。
-
-迈入2027年，KTMB计划扩大国内游览特别列车网络，并重现怀旧的列车服务特色，以此打造铁路旅游产品。
-
-此外，阿兹兰沙提到，KTMB也通过资讯科技、分销及餐饮业务，加强非票务收入来源。
-
-“我们放眼非票务收入占KTMB集团总收入的至少20%。”
-
-谈及定时客运列车与货运列车共用轨道运能，他说，KTMB正重新编排路线，并投资运能管理系统，以在不影响日常运作的情况下，平衡供需。
-
-標籤：KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼、news malaysia
 
 
 ---
@@ -886,6 +930,8 @@ PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao�
 
 注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：第 21 届 PropertyGuru 亚洲不动产奖总决赛、树立了横跨 13 个多元且富有弹性的市场的卓越地产标准、news malaysia
 
 
@@ -917,6 +963,8 @@ YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综�
 YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
 
 SOURCE: YYForce Inc.
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：YYForce Inc. (NASDAQ: YFOR) 宣布回购 75、748 股 A 类普通股、news malaysia
 
@@ -950,7 +998,45 @@ SOURCE: YYForce Inc.
 
 至于历史（试卷1）和商业（试卷2）的重考日期为1月13日；生物（试卷1和试卷2）则是1月18日。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：【SPM泄题】警方已向40人录供·调查仍进行中、news malaysia
+
+
+---
+### KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
+
+*2026-12-15 17:29｜BERNAMA*
+
+KTMB明年放眼110趟专列包车·跨境路线
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78&q=75"></div>
+
+（吉隆坡15日马新社讯）马来亚铁道公司（KTMB）放眼明年提供110趟特别列车及包车服务，并计划将跨境路线延伸至泰国素叻他尼（Surat Thani）。
+
+KTMB总执行长拿督阿兹兰沙指出，这项目标涵盖42趟MySawasdee跨境特别列车、26趟国内特别列车及42趟特别包车。
+
+他今日在2026年KTM包车展示活动的记者会上说，素叻他尼路线将从现有的新山至泰国合艾路线延伸，预料最快下个月或农历新年前投入运作，需视天气情况而定。
+
+他指出，特别包车服务不仅开放予旅行社，个人或家庭也可预订，每节车厢的最低乘客人数为4至12人。
+
+“这个列车也提供不同的旅程体验，并备有各种设施，包括卧铺、会议室、用餐区，以及室内足球空间、卡拉OK及电子游戏等娱乐设施。”
+
+阿兹兰沙说，这次的活动是首度举办，旨在感谢自2022年服务推出以来给予支持的客户，同时向社会大众介绍列车设施。
+
+KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载送超过8万5000名乘客，包括带来超过250万令吉收入的116趟特别包车、124趟跨境特别列车及100趟国内特别列车。
+
+迈入2027年，KTMB计划扩大国内游览特别列车网络，并重现怀旧的列车服务特色，以此打造铁路旅游产品。
+
+此外，阿兹兰沙提到，KTMB也通过资讯科技、分销及餐饮业务，加强非票务收入来源。
+
+“我们放眼非票务收入占KTMB集团总收入的至少20%。”
+
+谈及定时客运列车与货运列车共用轨道运能，他说，KTMB正重新编排路线，并投资运能管理系统，以在不影响日常运作的情况下，平衡供需。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼、news malaysia
 
 
 ---
@@ -958,7 +1044,7 @@ SOURCE: YYForce Inc.
 
 *2026-12-14 17:38｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F85db4b63218ebbd80b600131d71ea4576b1f86010ed50&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/85db4b63218ebbd80b600131d71ea4576b1f86010ed50?w=1200&ssl=1&quality=75"></div>
 
 （哥打峇鲁14日马新社讯）经济部长阿克玛纳斯鲁拉说，东海岸铁路（ECRL）项目具备为吉兰丹中小企业家创造更多开拓州外市场机会的潜力，从而减少他们对当地市场的依赖。
 
@@ -988,6 +1074,8 @@ SOURCE: YYForce Inc.
 
 东铁每周一至周四每天提供12个班次，两个方向各有6趟；周五至周日则增加至每天16个班次，两个方向各有8趟，运营时间从早上6时至午夜12时。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场、news malaysia
 
 
@@ -996,7 +1084,7 @@ SOURCE: YYForce Inc.
 
 *2026-12-14 18:50｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc1ff602820694b91db0b6372e1d457e96b1f73db2a7f7&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/c1ff602820694b91db0b6372e1d457e96b1f73db2a7f7?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡14日马新社讯）政府放眼通过“由马来西亚制造”（Made by Malaysia）议程推动工业转型，助力更多本地企业拥有自主知识产权（IP）、品牌和研发能力，以提升国家经济的附加值和多元化程度。
 
@@ -1028,6 +1116,8 @@ SOURCE: YYForce Inc.
 
 此外，大马设计理事会（MRM）也肩负协助本地企业，尤其是中小型企业建立自主品牌形象、提升产品品质和竞争力的职责，并推动企业从原始设备制造（OEM）模式，转向自主品牌制造（OBM）模式。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：政府推“由大马制造” 议程·冀本地企业拥自主IP品牌、news malaysia
 
 
@@ -1036,7 +1126,7 @@ SOURCE: YYForce Inc.
 
 *2026-12-11 12:54｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/2337327f5e27e3ecae231eed3d7793ad6b1b7f5df3ee1?w=1200&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）塔吉克斯坦有意在伊斯兰金融、数码经济、互联互通、培训及高等教育交流方面，扩大与马来西亚的合作。
 
@@ -1058,6 +1148,8 @@ SOURCE: YYForce Inc.
 
 双方互换的照会涵盖外交培训、能源合作、投资保护、避免双重征税及数码转型等重点领域。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：安华拉赫蒙敲定合作方向 · 冀明上半年落实议定事项、news malaysia
 
 
@@ -1066,7 +1158,7 @@ SOURCE: YYForce Inc.
 
 *2026-12-11 10:28｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/63f74ae6740f97943f10fe2be5f9f3d96b1b5fc004477?w=1200&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华今日在首相署，与塔吉克斯坦总统拉赫蒙举行四眼会谈。
 
@@ -1088,6 +1180,8 @@ SOURCE: YYForce Inc.
 
 大马对塔吉克斯坦的出口总额为7190万令吉（1690万美元），进口额则为10万令吉（3万1000美元）。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：安华与塔总统拉赫蒙四眼会谈 · 探讨能源矿产及数码领域合作、news malaysia
 
 
@@ -1096,7 +1190,7 @@ SOURCE: YYForce Inc.
 
 *2026-12-10 15:50｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/f4546bbaf74bc1612c9f3fbbc8854f2c6b1a59c4d0a85?w=1200&ssl=1&quality=75"></div>
 
 （亚罗士打10日马新社讯）鉴于慕达农业发展局（MADA）管辖范围的限制，加上有必要保护国家稻田，政府原则上同意研究开放吉打亚罗士打周边更多土地，供住宅及工业发展用途。
 
@@ -1122,6 +1216,8 @@ SOURCE: YYForce Inc.
 
 出席者包括青年及体育部长道菲佐哈里医生、政府首席秘书丹斯里三苏阿兹里、公共服务局总监拿督阿都哈林等人。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：政府研究开放亚罗士打周边土地 · 安华：外资对居林科技园兴趣浓、news malaysia
 
 
@@ -1130,7 +1226,7 @@ SOURCE: YYForce Inc.
 
 *2026-12-10 12:38｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F72544f073a030aebbce248f64e5c88c362b7ed5911e52&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/72544f073a030aebbce248f64e5c88c362b7ed5911e52?w=1200&ssl=1&quality=75"></div>
 
 （布城10日马新社讯）经济部长阿克玛指出，马来西亚不能安于半导体业的现有优势，反而必须进一步巩固在产业链中的地位，包括自主研发晶片，以应对国际产业竞争。
 
@@ -1166,47 +1262,9 @@ SOURCE: YYForce Inc.
 
 他表明，经济部将继续推动经济结构转型，以解决可能导致我国发展落后的制约因素。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：阿克玛：不能安于下游优势 · 大马须推动自主研发晶片、news malaysia
-
-
----
-### 第二财长：SJKP自2008年批近13万份申请
-
-*2026-12-09 19:13｜BERNAMA*
-
-第二财长：SJKP自2008年批近13万份申请
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9c98be7104b2e81d2e59ec8fc8c763e7649a65a73fe3f&q=75"></div>
-
-（吉隆坡9日马新社讯）房屋信贷担保计划（SJKP）自2008年开始运作以来，截至今年10月已在全国批准近13万份房屋融资申请，总额达318亿3000万令吉。
-
-第二财长拿督斯里阿米尔韩沙指出，彭亨录得接近1万份获批准融资，总额为20亿令吉。
-
-他说：“尤其是在彭亨的经济增长区，即关丹、淡马鲁及文冬，截至今年11月30日一共批准1514份申请，数额为3亿8072万令吉；相较之下，去年全年则批准1323份申请，涉及3亿2262万令吉。”
-
-他今天在国会上议院总结2027年供应法案辩论时，这么说。
-
-关于扩大融资资格评估方式的建议，阿米尔韩沙说，其实SJKP早已拥有该机制。
-
-“没有固定薪水单的申请者，包括小商商家、小贩、自雇人士及零工经济工作者，可通过提供替代文件，例如至少6个月的银行月结单，证明其收入及偿还融资的能力。
-
-“此外，申请者也可提供土著信托基金（ASB）、朝圣基金局或雇员公积金局的存款记录，以及其他支持文件，例如数码平台交易记录、商业执照、发票及销售收据。”
-
-提到中小微型企业的合规成本，阿米尔韩沙说，政府从今年9月1日起，电子发票的营业额门槛从100万令吉提高至300万令吉，从而惠及超过110万名商家。
-
-“年收入或销售额低于300万令吉的商家，符合豁免电子发票的资格，惟须符合内陆税收局设定的条件。
-
-“至于仍须开出电子发票的第4阶段纳税人，获得宽限期至2027年12月31日，他们可每月提呈合并电子发票，不会被罚款，但须遵守所规定的条件。”
-
-针对退还多缴的税款，阿米尔韩沙说，截至今年11月30日，371万宗案件已完成退税，总额达213亿5000万令吉；至于仍在等待退税的人数，已从去年年底的逾100万人，减少至约55万6000人。
-
-他也说，政府正在缩小进口与本地商品之间的税务待遇差距，并确保海外平台遵守注册及电子发票的规定，以便本地商家与外国电子商务平台得以公平竞争。
-
-“从2024年1月1日起，带入我国且在网上以不超过500令吉价格售卖的商品，一律被征收10%海外低价商品销售税（LVGT）。
-
-“对于LVGT，在12个月内销往大马的低价商品总额超过50万令吉的卖家，必须向大马皇家关税局注册。此义务也涵盖在LVGT条例之下，被视为卖家的平台营运商。”
-
-標籤：第二财长：SJKP自2008年批近13万份申请、news malaysia
 
 
 ---
@@ -1226,11 +1284,13 @@ SOURCE: YYForce Inc.
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
+MIMOS研发转为市场导向 · 科技创新须解决实际问题
+
 7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓
 
 民调：安华支持率上升至56%·57%受访者满意联邦政府表现
-
-黄金投资案：警接113宗投报 · 捕3名代理助查
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -1261,6 +1321,8 @@ RelatedNews Recommended
 安华昨日在联合记者会上说，应拉赫蒙邀请，他计划于明年初对塔吉克展开正式回访。
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：拉赫蒙结束访问离马、news malaysia
 
@@ -1302,6 +1364,8 @@ RelatedNews Recommended
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
 
@@ -1327,6 +1391,8 @@ RelatedNews Recommended
 他也呼吁两国善用拉赫蒙丰富的区域领导经验，造福国际社会更广泛范围。
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
@@ -1364,6 +1430,8 @@ RelatedNews Recommended
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
 
@@ -1391,6 +1459,8 @@ RelatedNews Recommended
 军方同时起获多支枪械和其他装备，包括M16步枪、IWI Galil ACE-N 22步枪、M4榴弹发射器、3支手枪、手枪弹匣、3件防弹背心和一把巴冷刀。
 
 沙巴警察总监拿督维克多桑乔斯说，上述7名菲律宾公民被延扣4天至本星期日，警方援引1960年军火法令第8（a）条文，即在没有合法军火执照或准证的情况下，持有、保管、控制、携带或使用军火或弹药罪行，调查此案。
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：7菲律宾持械分子闯入沙沿海 · 防长：武装部队加强巡逻管制、news malaysia
 
@@ -1442,6 +1512,8 @@ NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable 
 
 媒体联系方式：Rhiannon Pacheco，NetBox Labs press@netboxlabs.com
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：NetBox Labs 获得 8、500 万美元 C 轮融资、助力企业应对 Ai 发展带来的网络管理挑战、吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资、news malaysia
 
 
@@ -1478,11 +1550,13 @@ SOURCE: Dorsett Kai Tak, Hong Kong --BERNAMA
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
+MIMOS研发转为市场导向 · 科技创新须解决实际问题
+
 7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓
 
 民调：安华支持率上升至56%·57%受访者满意联邦政府表现
-
-黄金投资案：警接113宗投报 · 捕3名代理助查
 
 標籤：香港启德帝盛酒店荣获2025 香港环境卓越大奖铜奖、news malaysia
 
@@ -1518,11 +1592,13 @@ SOURCE: Space42 PLC --BERNAMA
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
+MIMOS研发转为市场导向 · 科技创新须解决实际问题
+
 7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓
 
 民调：安华支持率上升至56%·57%受访者满意联邦政府表现
-
-黄金投资案：警接113宗投报 · 捕3名代理助查
 
 標籤：Space42 与 Viasat 携手成立 Equatys、news malaysia
 
@@ -1543,6 +1619,8 @@ RS Hyper 专为最大限度提高空间受限型仓库环境中的吞吐量而�
 除了出色的吞吐能力，该系统还通过多层防坠保护机制，将最大下降距离限制在仅 50 毫米，从而有助于保障高频作业流程中的运营安全。同时，RS Hyper 采用模块化架构，可简化维护流程、加快部件更换速度，并降低长期运营成本。
 
 RS Hyper 在高并发作业、路径密度、取货效率、运营安全和工业设计等方面实现了多项技术突破：
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：彰显紧凑空间内的高吞吐能力、news malaysia
 
@@ -1566,11 +1644,13 @@ SOURCE: Denodo Technologies Inc. (“Denodo”)
 
 RelatedNews Recommended
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
+MIMOS研发转为市场导向 · 科技创新须解决实际问题
+
 7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓
 
 民调：安华支持率上升至56%·57%受访者满意联邦政府表现
-
-黄金投资案：警接113宗投报 · 捕3名代理助查
 
 標籤：news malaysia
 
@@ -1620,6 +1700,8 @@ MDP 是 Nearhuman 的第二款产品，此前其第一款产品车载 AI 安全�
 
 SOURCE: Nearhuman Ltd
 
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：Nearhuman 推出 MDP、以便于 AI 智能体操控联网硬件、news malaysia
 
 
@@ -1649,5 +1731,7 @@ Hong Ye Group Pte. Ltd. 是一家总部位于新加坡的清洁及设施服务�
 投资者关系部 电子邮箱：ir@yyforce.ai 官网： https://www.yyforce.ai
 
 SOURCE: YYForce Inc.
+
+<div align="center"><img src="https://i3.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：news malaysia

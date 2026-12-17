@@ -1,3 +1,39 @@
+### Kai Tak transit meeting arranged to expedite project
+
+*2026-12-17 10:48*
+
+added by RTHK
+
+Kai Tak transit meeting arranged to expedite project
+
+2026-12-17 HKT 10:48
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881857_1_20261217100036.jpg?w=800&ssl=1&quality=75" alt="The joint venture, Smart and Green Transit Holdings Limited, will be responsible for the financing, design, construction, operation and maintenance of the system. Photo courtesy of Information Services Department"></div>
+
+The joint venture, Smart and Green Transit Holdings Limited, will be responsible for the financing, design, construction, operation and maintenance of the system. Photo courtesy of Information Services Department
+
+A project manager at the government department overseeing the Kai Tak transit scheme said a working meeting with the contractor had already been arranged to speed up the process. The Civil Engineering and Development Department's Michael Leung’s comments came as authorities signed a provisional agreement with Smart and Green Transit Holdings Limited (SGT), a joint venture between Sun Hung Kai Properties and Transport International Holdings, after SGT was awarded the HK$3.3 billion Kai Tak Smart and Green Mass Transit System project. The transit system will feature six elevated stations linking the cruise terminal and Kai Tak MTR Station, with operations expected to begin in 2031. Speaking on an RTHK radio programme, Leung said several procedural steps remained before the formal project agreement could be signed. "The Land-based Mass Transit Systems Bill is being considered by the Legislative Council. In other words, the bill will of course regulate this and also future smart and green systems," he said. "Going forward, we already signed a provisional agreement on Wednesday. After the Legislative Council considers the legislation and the Executive Council grants the franchise, the project agreement will be formally signed." Once the working meeting takes place, Leung said the contractor will proceed to design work, which will then go through statutory and consultation processes involving the District Council and the Harbourfront Commission. "We hope our design will be optimised and strengthened to be people-oriented. The timeframe from 2027 to 2030 is actually quite tight. Besides building the system, we need to reserve time for trial operation," he said. "For all these trial runs, perhaps we need to leave half a year or nine months to ensure that all systems operate normally and safely before they are opened to the public." Leung said the line will adopt the Autonomous Rail Rapid Transit system supplied by the CRRC Group, which has considerable experience on the mainland. He added that the company’s technical proposal includes using prefabricated components and electromechanical parts made off-site and delivered to the site for assembly "like building blocks". The aim, he said, is to speed up progress, improve quality and safety, and reduce the impact on residents. Leung noted that earlier visits to stakeholders produced suggestions that the system be extended to other important facilities, such as Kai Tak Hospital. The contractor has therefore been required to reserve space in the design for future extension, though Leung stressed that completing the main line is the priority at the moment.
+
+
+---
+### HK stocks slip as US gains lift rest of region
+
+*2026-12-17 10:35*
+
+added by RTHK
+
+HK stocks slip as US gains lift rest of region
+
+2026-12-17 HKT 10:35
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881861_1_20261217103057.jpg?w=800&ssl=1&quality=75" alt="The Hang Seng Index fell 114 points, or 0.52 percent, to 21,842 at the start of trading in Hong Kong on Thursday. File photo: Reuters"></div>
+
+The Hang Seng Index fell 114 points, or 0.52 percent, to 21,842 at the start of trading in Hong Kong on Thursday. File photo: Reuters
+
+Stocks rose at the start of trading in Asia on Thursday as a rally in US equities overnight lifted regional shares, as traders counted down to several expected interest rate hikes from global central banks. In Hong Kong, the benchmark Hang Seng Index started trading for the day down 114 points, or 0.52 percent, at 21,842. The tech index slipped nine points, or 0.27 percent, to 3,547 while the China Enterprises Index fell 30 points, or 0.4 percent, to 7,457. Up north, the benchmark Shanghai Composite Index opened up five points, or 0.15 percent, at 3,627. The Shenzhen Component Index was 47 points, or 0.44 percent, higher at 10,853 while the ChiNext Index was up 15 points, or 0.67 percent, at 2,375. In Tokyo, the Nikkei opened 492 points, or 0.84 percent, higher at 58,525 before piling on the gains to be 1,421 points up at one stage before noon. In Seoul, the Kospi started 152 points, or 3.02 percent, up at 5,192 before pulling back to be 94 points higher at one stage before lunch. "The bounce on Wall Street ought to support beleaguered Asian stock markets today, which have been weighed down by the deflating AI trade," said Kyle Rodda, senior market analyst at Capital.com in Melbourne. "The markets are far from out of the woods yet," he added. "There’s not been the sort of circuit-breaker – a story to really flip or shift the narrative – you’d typically expect to turn the trend." The opening market gains came ahead of interest rate decisions by the European Central Bank and the Bank of England later. Both are expected to hike interest rates by 25 basis points, though the UK central bank's decision is more uncertain after Wednesday's inflation data fell below estimates, while the European decision is seen as a lock. (Agencies)
+
+
+---
 ### Stolen Nvidia chips seized after police freeway chase
 
 *2026-12-17 10:10*
@@ -8,7 +44,7 @@ Stolen Nvidia chips seized after police freeway chase
 
 2026-12-17 HKT 10:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881854_1_20261217094427.jpg&q=75" alt="Amrinder Singh, 25, was arrested in connection with a stolen tractor-trailer containing Nvidia chips. Photo: Reuters via Fontana Police Department"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881854_1_20261217094427.jpg?w=800&ssl=1&quality=75" alt="Amrinder Singh, 25, was arrested in connection with a stolen tractor-trailer containing Nvidia chips. Photo: Reuters via Fontana Police Department"></div>
 
 Amrinder Singh, 25, was arrested in connection with a stolen tractor-trailer containing Nvidia chips. Photo: Reuters via Fontana Police Department
 
@@ -28,7 +64,7 @@ US Senate passes Chinese car ban through 2042
 
 2026-12-17 HKT 08:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881842_1_20261217081730.jpg&q=75" alt="China has said it strongly opposes the bill that, if enacted, would keep Chinese vehicles out of the US until at least 2042. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881842_1_20261217081730.jpg?w=800&ssl=1&quality=75" alt="China has said it strongly opposes the bill that, if enacted, would keep Chinese vehicles out of the US until at least 2042. File photo: Reuters"></div>
 
 China has said it strongly opposes the bill that, if enacted, would keep Chinese vehicles out of the US until at least 2042. File photo: Reuters
 
@@ -48,7 +84,7 @@ NBA to add expansion teams in Vegas, Seattle: report
 
 2026-12-17 HKT 08:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881840_1_20261217075117.jpg&q=75" alt="NBA commissioner Adam Silver has said he's hopeful that the league will be expanding to Las Vegas and Seattle. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881840_1_20261217075117.jpg?w=800&ssl=1&quality=75" alt="NBA commissioner Adam Silver has said he's hopeful that the league will be expanding to Las Vegas and Seattle. File photo: Reuters"></div>
 
 NBA commissioner Adam Silver has said he's hopeful that the league will be expanding to Las Vegas and Seattle. File photo: Reuters
 
@@ -70,7 +106,7 @@ Liverpool's young guns fire Reds into League Cup semis
 
 2026-12-17 HKT 07:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881839_1_20261217074327.jpg&q=75" alt="James McConnell scored his first senior Liverpool goal in a 4-2 win over Bournemouth at Anfield. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881839_1_20261217074327.jpg?w=800&ssl=1&quality=75" alt="James McConnell scored his first senior Liverpool goal in a 4-2 win over Bournemouth at Anfield. Photo: Reuters"></div>
 
 James McConnell scored his first senior Liverpool goal in a 4-2 win over Bournemouth at Anfield. Photo: Reuters
 
@@ -90,7 +126,7 @@ PSG see off Sundowns to retain Intercontinental Cup
 
 2026-12-17 HKT 07:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881837_1_20261217073657.jpg&q=75" alt="PSG retained the Intercontinental Cup with a 2-0 win at the Ahmad bin Ali Stadium in Qatar. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881837_1_20261217073657.jpg?w=800&ssl=1&quality=75" alt="PSG retained the Intercontinental Cup with a 2-0 win at the Ahmad bin Ali Stadium in Qatar. Photo: Reuters"></div>
 
 PSG retained the Intercontinental Cup with a 2-0 win at the Ahmad bin Ali Stadium in Qatar. Photo: Reuters
 
@@ -110,7 +146,7 @@ Six 2030 World Cup hosts to qualify automatically
 
 2026-12-17 HKT 07:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881821_1_20261217025052.jpg&q=75" alt="Conmebol President Paraguayan Alejandro Dominguez celebrates the ratification of Argentina, Paraguay, and Uruguay as host countries. Photo: AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881821_1_20261217025052.jpg?w=800&ssl=1&quality=75" alt="Conmebol President Paraguayan Alejandro Dominguez celebrates the ratification of Argentina, Paraguay, and Uruguay as host countries. Photo: AFP"></div>
 
 Conmebol President Paraguayan Alejandro Dominguez celebrates the ratification of Argentina, Paraguay, and Uruguay as host countries. Photo: AFP
 
@@ -130,7 +166,7 @@ France wants April 1 start for kids social media ban
 
 2026-12-17 HKT 07:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881820_1_20261217024039.jpg&q=75" alt="The govt has reworked its proposal in a second attempt to introduce such a ban after an earlier version was struck down by the Constitutional Council. Image: AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881820_1_20261217024039.jpg?w=800&ssl=1&quality=75" alt="The govt has reworked its proposal in a second attempt to introduce such a ban after an earlier version was struck down by the Constitutional Council. Image: AFP"></div>
 
 The govt has reworked its proposal in a second attempt to introduce such a ban after an earlier version was struck down by the Constitutional Council. Image: AFP
 
@@ -150,7 +186,7 @@ Newcastle announce plans to build brand new stadium
 
 2026-12-17 HKT 07:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881811_1_20261217002243.jpg&q=75" alt="Moving from St James Park to a new stadium would allow Newcastle to accommodate at least 14,000 more fans. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881811_1_20261217002243.jpg?w=800&ssl=1&quality=75" alt="Moving from St James Park to a new stadium would allow Newcastle to accommodate at least 14,000 more fans. File photo: Reuters"></div>
 
 Moving from St James Park to a new stadium would allow Newcastle to accommodate at least 14,000 more fans. File photo: Reuters
 
@@ -170,7 +206,7 @@ EU, India formally sign 'mother of all' trade deals
 
 2026-12-17 HKT 07:35
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881812_1_20261217003114.jpg&q=75" alt="European Council President Antonio Costa, Indian Prime Minister Narendra Modi and European Commission President Ursula von der Leyen attended a signing ceremony in Brussels. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881812_1_20261217003114.jpg?w=800&ssl=1&quality=75" alt="European Council President Antonio Costa, Indian Prime Minister Narendra Modi and European Commission President Ursula von der Leyen attended a signing ceremony in Brussels. Photo: Reuters"></div>
 
 European Council President Antonio Costa, Indian Prime Minister Narendra Modi and European Commission President Ursula von der Leyen attended a signing ceremony in Brussels. Photo: Reuters
 
@@ -190,7 +226,7 @@ UN remains deadlocked on a successor to Guterres
 
 2026-12-17 HKT 07:24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881836_1_20261217072435.jpg&q=75" alt="The UN Security Council has until December 31 to avoid a power vacuum as Secretary-General António Guterres steps down after a decade in office. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881836_1_20261217072435.jpg?w=800&ssl=1&quality=75" alt="The UN Security Council has until December 31 to avoid a power vacuum as Secretary-General António Guterres steps down after a decade in office. File photo: Reuters"></div>
 
 The UN Security Council has until December 31 to avoid a power vacuum as Secretary-General António Guterres steps down after a decade in office. File photo: Reuters
 
@@ -1959,45 +1995,5 @@ Rescue efforts are underway at the quake-hit Huining County of Baiyin City in Ga
 At least 14 people were killed and 66 others injured after a magnitude 5.8 earthquake struck the northwestern province of Gansu, leaving some residents trapped in collapsed buildings. President Xi Jinping, who's in Miami to attend the G20 summit, ordered "all-out rescue efforts" to minimise casualties. He also said rescue supplies should be urgently allocated, and that affected residents should be properly resettled to ensure they're protected from the cold winter weather. A Level III national emergency response has been activated, and more than 920 personnel, 200 vehicles, and 26 rescue dogs have been dispatched to the area to assist in rescue operations. According to the China Earthquake Networks Centre (CENC), the quake jolted Huining County in Baiyin City at 5.13am at a depth of 10 kilometres. Multiple witnesses said the quake had caused houses to collapse or sustain damage, leaving some people trapped. A Xinhua News Agency report said two people were killed and another injured in Xiji County in the neighbouring Ningxia Hui Autonomous Region, some 37 kilometres away from the quake's epicentre. Premier Li Qiang has ordered a comprehensive and rapid assessment of the situation. He stressed the need to stay on guard against possible aftershocks. (Reporting by Xinhua) _____________________________
 
 Last updated: 2026-12-14 HKT 10:21
-
-Edited by Cecil Wong
-
-
----
-### Real Madrid rout Osasuna to stay in title fight
-
-*2026-12-14 07:41*
-
-added by RTHK
-
-Real Madrid rout Osasuna to stay in title fight
-
-2026-12-14 HKT 07:41
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881400_1_20261214073744.jpg&q=75" alt="Real Madrid crushed Osasuna 5-0 to remain eight points behind leaders Barcelona. Photo: Reuters"></div>
-
-Real Madrid crushed Osasuna 5-0 to remain eight points behind leaders Barcelona. Photo: Reuters
-
-Real Madrid demolished Osasuna 5-0 on Sunday to avoid losing ground on La Liga leaders Barcelona, who are eight points clear at the top. The champions had stretched that lead to 11 points on Saturday by crushing Malaga 6-0 but Jose Mourinho's side eased to a similar landslide victory with goals from Kylian Mbappé, Bernardo Silva, Arda Guler, Vinicius Junior and Carlos Espi. Los Blancos hit four in a win at Arsenal in the Champions League on Wednesday and followed that up with another high-scoring outing back in the Spanish capital. Winger Vinicius, who has struggled to find his best form this season, started on the left for Real Madrid with record signing Yan Diomandé rested, and scored the goal of the night with a long-range blast. "It was spectacular, the truth is Vini had a great game, I'm really happy for him... and it was an amazing goal," Espi told Real Madrid TV. Madrid came out of the blocks quickly and Osasuna goalkeeper Sergio Herrera made a good save to deny Silva. Mourinho's team played at a fast pace and won a penalty when Mbappé hit the deck in the box after being pushed by Jorge Herrando. The French superstar drove it beyond Herrera's dive to put Madrid ahead. "We know where we are and the penalties they whistle for Madrid, and we can't do anything... if the referee blows for it and VAR doesn't say anything," Osasuna midfielder Jon Moncayola told DAZN. The hosts continued to apply heavy pressure as Osasuna, 12th, battled to stay afloat at the Santiago Bernabeu. Jude Bellingham appealed for another penalty after he was shoved in the area by Diego Rico, but it was not given. Valentin Rosier lashed narrowly wide of the top corner on a rare Osasuna foray forward before the interval. Madrid extended their lead in the 51st minute through Silva from close range after a good move involving Vinicius, Bellingham and Mbappé. The latter pulled the ball back for Guler, who diverted it into Silva's path to finish. Eduardo Camavinga curled a shot inches wide of Herrera's post with the goalkeeper at full stretch as Madrid tried to kill off the match. At the other end Aimar Oroz's low effort beat Thibaut Courtois and the upright, and Madrid fans applauded Vinicius for tracking back to defend, something he has not always done. Guler rattled home Madrid's third goal from the edge of the box in the 69th minute after Bellingham fed him. Vinicius should have extended the lead but kicked air instead of ball after Guler's cross found him well placed to score. The Brazilian winger did not have to wait long to make amends in spectacular fashion, rifling into the top corner from outside the area for Madrid's fourth. Substitute Espi capped the victory by adding the fifth late on, initially flagged offside but corrected after a VAR review. Ferland Mendy made a return from a long-term thigh injury as a late substitute, making his first appearance since May. "Everyone in this squad has to chip in, I'm very happy for him (that he is back)," added Espi. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### 'Six Million Dollar Man' star Lee Majors dies
-
-*2026-12-14 07:39*
-
-added by RTHK
-
-'Six Million Dollar Man' star Lee Majors dies
-
-2026-12-14 HKT 07:39
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881402_1_20261214073938.jpg&q=75" alt='Lee Majors was one of the biggest stars in 1970s US television with the action series "The Six Million Dollar Man". File photo: Reuters'></div>
-
-Lee Majors was one of the biggest stars in 1970s US television with the action series "The Six Million Dollar Man". File photo: Reuters
-
-US actor Lee Majors, who starred in the 1970s cult television series "The Six Million Dollar Man," has died. He was 87. Majors, who also played the title character in the action series "The Fall Guy," died "peacefully" on Saturday, his wife Faith Majors told People magazine. The actor began his Hollywood career in the 1960s and appeared in several television shows before starring in three "The Six Million Dollar Man" TV movies in 1973. The films paved the way for a series that ran for five seasons, earning Majors a Golden Globe nomination for his portrayal of test pilot Steve Austin, who nearly lost his life in a crash. The crash cost the character an arm and an eye, and crushed both his legs, but as the famous voice-over at the start of each episode insisted: "Gentlemen, we can rebuild him. We have the technology." His bionic replacements provided superhuman strength, speed and vision that he deployed in his new role as an American secret agent. Majors estimated he did about 85 percent of his own stunt work. "Sometimes I think fondly of it, then a lot of times I think, 'Boy, that was a lot of hard work. They ran my butt off!'" he said in a 2015 interview. Majors continued to play the superhuman hero in the spinoff "The Bionic Woman," alongside Lindsay Wagner, and TV mashups of the two shows. Wagner on Sunday paid tribute to her former co-star, writing that they grew especially close as they travelled and appeared together at fan conventions. "I'd look over and see Lee smiling, chatting and enjoying his time with fans. Then he'd turn to me and ask, 'When's lunch?'" Wagner wrote in a post on Facebook. "That's the Lee I'll remember." Other tributes kept pouring in. Actor William Shatner, who guest-starred in an episode of "The Six Million Dollar Man," said he mourned Majors's death. "He was a good man and a true professional; someone who carried himself with quiet strength and never needed the spotlight to prove it," Shatner wrote in a post on X. Between 1981 and 1986, Majors starred as stuntman and bounty hunter Colt Seavers in the TV series "The Fall Guy." The show was rebooted as a movie in 2024 with Ryan Gosling in the role – Majors made a cameo as a police officer. He also acted in dozens of films across many genres, including the 1967 western "Will Penny" with Charlton Heston. Majors largely retreated from public life after "The Fall Guy" and later made appearances on TV shows such as "Weeds" and "Community." He starred in the British crime action movie "Renegades" in 2022, playing a retired Green beret soldier avenging a murder. Majors was born Harvey Lee Yeary on April 23, 1939, in Michigan and was orphaned before he was two years old. He was raised by his aunt and uncle in Kentucky and dreamed of becoming a professional football player before a back injury ended his college career. When he turned to acting, he adopted the stage surname Majors to honour one of his childhood heroes, Tennessee football star Johnny Majors. He made his screen debut as Joan Crawford's cheating and quickly murdered husband in the 1964 horror movie "Strait-Jacket." Majors was married four times, including to "Charlie's Angels" star Farrah Fawcett from 1973 to 1982. (AFP)
 
 Edited by Cecil Wong
