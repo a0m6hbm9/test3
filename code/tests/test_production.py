@@ -10,12 +10,26 @@ import re
 import sys
 import tempfile
 import unittest
+import urllib.parse
 from unittest import mock
 
 CODE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, CODE_DIR)
 
 from feed_clean import atomic_write_text, clean_article_html, md_url_encode  # noqa: E402
+
+
+def _url_hostname(url):
+    try:
+        return (urllib.parse.urlsplit(url).hostname or "").lower()
+    except (TypeError, ValueError):
+        return ""
+
+
+def _hostname_matches(host, domain):
+    host = (host or "").lower()
+    domain = (domain or "").lower()
+    return bool(host) and (host == domain or host.endswith("." + domain))
 
 
 def _load(name):
@@ -156,7 +170,8 @@ class PhotonFallbackTests(unittest.TestCase):
 
             async def head(self, url, **kw):
                 self.calls.append(url)
-                if "i3.wp.com" in url and "wsrv" not in url.split("?")[0]:
+                host = _url_hostname(url)
+                if _hostname_matches(host, "i3.wp.com") and "wsrv" not in url.split("?")[0]:
                     return Resp(200, 50000)
                 return Resp(403, 0)
 
@@ -198,7 +213,7 @@ class DdgDirectTests(unittest.TestCase):
 
         class FakeClient:
             async def head(self, url, **kw):
-                if "duckduckgo.com" in url:
+                if _hostname_matches(_url_hostname(url), "duckduckgo.com"):
                     return Resp(200, 50000)
                 return Resp(403, 0)
 
@@ -241,7 +256,7 @@ class ImageLoggingTests(unittest.TestCase):
 
         class FakeClient:
             async def head(self, url, **kw):
-                if "duckduckgo.com" in url:
+                if _hostname_matches(_url_hostname(url), "duckduckgo.com"):
                     return Resp(200, 50000)
                 return Resp(403, 0)
 
@@ -286,7 +301,7 @@ class ImageLoggingTests(unittest.TestCase):
 
         class FakeClient:
             async def head(self, url, **kw):
-                if "duckduckgo.com" in url:
+                if _hostname_matches(_url_hostname(url), "duckduckgo.com"):
                     return Resp(200, 50000)
                 return Resp(403, 0)
 
@@ -418,7 +433,9 @@ class ModeFetchTests(unittest.TestCase):
 
         class FakeC:
             async def get(self, url, headers=None, **kw):
-                if "thewitnesshk.com" in url and url.rstrip("/").endswith("thewitnesshk.com"):
+                host = _url_hostname(url)
+                path = urllib.parse.urlsplit(url).path
+                if _hostname_matches(host, "thewitnesshk.com") and path in ("", "/"):
                     return ModeFetchTests._Resp(html)
                 return ModeFetchTests._Resp(rss)
 
@@ -1446,7 +1463,8 @@ class EmptyUserAgentsGuardTests(unittest.TestCase):
 
         class FakeC:
             async def head(self, url, timeout=None, follow_redirects=None, headers=None):
-                if "wsrv.nl" in url or "i3.wp.com" in url or "duckduckgo" in url:
+                host = _url_hostname(url)
+                if host in ("wsrv.nl", "i3.wp.com") or _hostname_matches(host, "duckduckgo.com"):
                     return Resp(404)
                 raise RuntimeError("origin down")
 
