@@ -38,8 +38,6 @@
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
@@ -92,8 +90,6 @@
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
@@ -131,8 +127,6 @@
 电话：+33 1 45 68 17 29
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
@@ -188,8 +182,6 @@
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
@@ -231,8 +223,6 @@
 电话：+33 1 45 68 17 29
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
@@ -318,8 +308,6 @@
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
@@ -376,8 +364,6 @@
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
@@ -412,11 +398,7 @@
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F0000000000000000000_0.png.webp%3Fitok%3D70921aXf%26width%3D289%26height%3D192&q=75" alt="第三届让文化遗产“活”起来微视频征集公告"></div><p align="center"><em>第三届让文化遗产“活”起来微视频征集公告</em></p>
 
@@ -454,11 +436,7 @@
 
 随着全民信息计划进入新时代，杭州对话表明，包容的数字未来有赖于实用工具、知识共享与伙伴合作，让每个社群都能在塑造影响自身生活的技术方面拥有发言权。
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F0000000000000000000_0.png.webp%3Fitok%3D70921aXf%26width%3D289%26height%3D192&q=75" alt="第三届让文化遗产“活”起来微视频征集公告"></div><p align="center"><em>第三届让文化遗产“活”起来微视频征集公告</em></p>
 
@@ -487,10 +465,6 @@
 2026 年 12 月 7 日至 8 日，教科文组织将在北京召开国际专家磋商会，为拟设立的 “ 联合国教科文组织全球残障知识库 ” 提供建议。会议将探讨知识库如何帮助残障人士组织、政策制定者和实践工作者分享研究证据与实践经验，推动政策和公共服务的改善。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F0000000000000000000_0.png.webp%3Fitok%3D70921aXf%26width%3D289%26height%3D192&q=75" alt="第三届让文化遗产“活”起来微视频征集公告"></div><p align="center"><em>第三届让文化遗产“活”起来微视频征集公告</em></p>
 
@@ -521,8 +495,6 @@
 五天里，学员们向资深传承人学手艺，也彼此分享经验、分工合作。来自不同代际、不同文化背景的人们在交流中相互学习。正如联合国教科文组织 2003 年《保护非物质文化遗产公约》所指出的，非物质文化遗产 “ 世代相传 ” ，并在社区和群体与自然、历史的互动中 “ 被不断地再创造 ” 。对 “ 忘不了的味道 ” 项目而言，这次训练营将饮食记忆的记录与分享延伸到了传统技艺的学习与实践。饮食故事所承载的记忆，也由此与延续这些传统的人、知识和技艺联系起来。人们在日常生活中不断实践、传授这些技艺，让饮食传统得以延续，也让它随着一代代人的生活不断丰富和发展。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F0000000000000000000_0.png.webp%3Fitok%3D70921aXf%26width%3D289%26height%3D192&q=75" alt="第三届让文化遗产“活”起来微视频征集公告"></div><p align="center"><em>第三届让文化遗产“活”起来微视频征集公告</em></p>
 
@@ -646,10 +618,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 科技赋能生态保护，青年共创可持续未来 ——联合国教科文组织—比亚迪“追光者计划第三季”首站活动在黑龙江成功举办
@@ -721,12 +689,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 在结营仪式的成果交流与总结环节，联合国教科文组织东亚地区办事处协调和特别项目官穆建新教授、黑龙江省林业和草原局自然教育办公室主任王久伟、东北林业大学郭晓瑞教授以及比亚迪集团品牌及公关处品牌副总监鞠飞分别从可持续发展教育、生物多样性保护、自然教育实践和社会公众参与等角度，对三个青年小组的学习成果进行了点评与交流，充分肯定了学员在生态科学知识学习、现代保护技术认知、团队协作及青年行动倡议等方面的积极表现。随后，四位点评专家分别为各青年小组学员颁发了活动参与证书，以表彰他们在三天生态研学中的积极参与和学习成果，并鼓励青年将此次研学收获转化为持续关注自然、传播科学知识和参与生态保护的实际行动。
 
 展望未来，联合国教科文组织将继续携手各方合作伙伴，充分发挥科学、教育与技术创新的协同作用，促进生态保护知识传播与青年能力建设，鼓励更多青年从科学认知走向实际行动，共同推动生物多样性保护与人与自然和谐共生。让科技成为守护自然的力量，让青年成为可持续未来的创造者。
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -800,10 +762,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 艺术走向行动：教科文组织在2026年香港文化与可持续发展会议上推动气候创意与文化遗产交流
@@ -868,10 +826,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 联合国教科文组织“创意城市”设计论坛在上海探讨以人为本的人工智能与设计实践
@@ -896,10 +850,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 以社区为中心的AI创新助力非遗保护与传承
@@ -915,10 +865,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 本次研讨会再次重申了一个核心信息： 人工智能应当协助社区按照自身的意愿让遗产保持生机，而不是取代作为遗产核心的人、知识与社会关系 。推动这一路径需要遗产实践者、传承社区、研究人员、技术开发人员以及公共机构之间的紧密合作，以确保科技创新能够为活态遗产的保护作出积极而有意义的贡献。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -943,10 +889,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 政策论坛、实地研学与学生共创培训共同构成一套完整、多层次的活动体系。论坛搭建高级别国际对话平台，系列活动深化亚非青年之间的人文交流。展望未来，教科文组织将继续携手编程猫，在教师培训、校际交流与青年创新项目方面开展合作，持续推动亚非地区数字教育长效普惠发展。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 標籤：信息与传播
 
@@ -1084,10 +1026,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 联合国教科文组织东亚地区办事处与中国水科院在吐鲁番成功举办第六届水文化国际研讨会
@@ -1116,11 +1054,11 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 “水文化国际研讨会”是中国水利水电科学研究院倡议并与联合国教科文组织东亚地区办事处联合主办的水文化领域学术交流活动， 2021 年至今已连续举办六届，成为具有全球影响力的水文化学术交流品牌活动。会议的成功举办是贯彻落实习近平文化思想以及关于治水重要论述的具体实践，是积极推动构建人类命运共同体的务实举措。会议将进一步推动全球水文化交流与合作，展现新时代中国水利事业以文化塑魂、以文明立基的战略担当，为推进全球水文化共建共享、促进人水和谐共生注入新动能。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设"></div><p align="center"><em>联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75" alt="非遗即时尚：项目成果展览呈现非遗的当代设计新表达"></div><p align="center"><em>非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
+
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -1196,10 +1134,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 2026年“丝绸之路青年之眼”国际摄影大赛获奖者揭晓
@@ -1221,10 +1155,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 中国北京和平花园博物馆 中国北京市朝阳区霄云路 18 号
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -1320,10 +1250,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 標籤：暴力
 
 
@@ -1347,10 +1273,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 电话：+33 1 45 68 15 24
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -1418,8 +1340,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
@@ -1456,10 +1376,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 技能引领我们：技术培训如何点亮青年人生
@@ -1482,15 +1398,17 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 “技能引领我们”不仅是一句口号，而是一条从培训到就业、从就业到收入的完整链条。随着科特迪瓦、加纳、尼日利亚、塞拉利昂境内越来越多的教育机构加入这一行列，更多年轻人将掌握实用技能，不仅为自己创造事业，也能惠及家人和社区。
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设"></div><p align="center"><em>联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75" alt="非遗即时尚：项目成果展览呈现非遗的当代设计新表达"></div><p align="center"><em>非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
+
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=1200&ssl=1&quality=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
 
@@ -1511,10 +1429,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 双方还将共同开展倡导和公众意识提升活动，交流知识和良好实践，并参与重要国际纪念活动。联合国教科文组织东亚地区办事处担任联合国中国残障主题组主席，双方将依托这一机制，进一步促进联合国系统内以及与其他相关利益攸关方之间的对话与知识交流。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 標籤：信息与传播
 
@@ -1566,11 +1480,11 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 电子邮箱：training@whitr-ap.org
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设"></div><p align="center"><em>联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75" alt="非遗即时尚：项目成果展览呈现非遗的当代设计新表达"></div><p align="center"><em>非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
+
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -1589,10 +1503,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 自 2024 年项目启动以来，该项目在中国、日本、蒙古国和韩国开展了系统性的能力建设活动，覆盖 20 余所学校，超过 300 名学生参与了基于遗产的实践性学习。反馈表明，通过非遗体验式学习，学生展现出更强的文化意识，教学质量亦有所提升。作为该项目的重要成果之一，《 非遗进课堂：教师指南 》为教师提供了将非遗融入日常教学的实用指导和参考资料。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -1613,10 +1523,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 “ 联合国教科文组织 — 俄罗斯门捷列夫国际基础科学奖 ” 于 2019 年根据 联合国教科文组织执行局的一项决定设立 ，旨在延续 “ 化学元素周期表国际年 ” 的成果，致力于促进科学进步、科学普及和国际合作。该奖项旨在纪念 “ 元素周期表之父 ” 德米特里 · 伊万诺维奇 · 门捷列夫的卓越贡献，他的研究成果为现代化学、物理学及其他学科奠定了基础。该奖项每年授予两人，以表彰其具有变革性社会经济影响的突破性发现或杰出创新。获奖者由七位杰出科学家组成的国际评审团提名。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -1656,10 +1562,6 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 学习型城市建设背景下社区善治研讨暨城市社区学习中心（CLC）能力建设第三期项目推进会在巴中顺利举行
@@ -1682,10 +1584,6 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 联合国教科文组织在济州论坛上倡导非遗与艺术赋能可持续发展
@@ -1703,10 +1601,6 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 通过开展上述活动，教科文组织继续将文化置于推动可持续发展议程的核心 ，通过促进非遗教育和艺术实践应对气候变化，赋能青年人群共创可持续未来。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -1764,10 +1658,6 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 標籤：信息与传播
 
 
@@ -1782,11 +1672,11 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 注：“植物园教育国际日”是在 2025 年于首尔举行的国际植物园教育大会（ ICEBG ）上，由韩国国立树木园与国际植物园保护联盟（ BGCI ）共同发起设立的。该纪念日旨在确认植物园教育在全球范围内的核心重要性，并推动其在全球范围内提升环保意识与促成环保行动。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设"></div><p align="center"><em>联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75" alt="非遗即时尚：项目成果展览呈现非遗的当代设计新表达"></div><p align="center"><em>非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
+
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -1809,10 +1699,6 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 展览于 2026 年 6 月 12 日至 28 日在北京 798CUBE 免费向公众开放。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -1837,8 +1723,6 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 "伊泰普保护项目"（Itaipu Preserva Project）更进一步，积极重建失去的森林。该项目覆盖近3000公顷，是巴拉圭规模最大的本土森林恢复工程。已种植400万株树木，涵盖约100种本土和果树物种，其中许多是受威胁物种。树苗主要来自伊泰普双边水电站自有苗圃——该地区最大的同类设施，每年培育120万株本地植物，并供应给全国各地的土著社区和环境教育项目。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
@@ -1888,10 +1772,6 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 教科文组织支持女性养蜂，守护生物多样性未来
@@ -1928,13 +1808,11 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=1200&ssl=1&quality=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
 
@@ -2144,7 +2022,7 @@ UNESCO Office in Beijing
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=1200&ssl=1&quality=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
 
@@ -2184,10 +2062,6 @@ UNESCO Office in Beijing
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 2026中关村论坛年会——国际科技组织发展与全球科技治理论坛
@@ -2207,10 +2081,6 @@ UNESCO Office in Beijing
 此次论坛的成功举办，不仅为国际科技组织发展与全球科技治理搭建了高水平交流合作平台，也进一步展示了朝阳区在推动国际科技组织集聚发展、深化科技开放合作方面的积极探索和阶段性成效。下一步，朝阳区将结合 “ 科技百园 ” 工作，拓展应用场景和发展空间，提供更加丰富的合作机会，持续吸引全球科技组织、科创企业和领军人才走进朝阳、深耕朝阳，为北京（京津冀）国际科技创新中心建设注入动能，为完善全球科技治理体系增添中国智慧、贡献新质力量。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -2236,10 +2106,6 @@ UNESCO Office in Beijing
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 陈群教授获任教科文组织教育助理总干事
@@ -2255,10 +2121,6 @@ UNESCO Office in Beijing
 陈群教授将加入联合国教科文组织的新一届高级管理团队，协助总干事推动教育体系转型，落实公平包容优质的教育，同时帮助全球学习者掌握最先进的技能，以造福人类、促进世界和平。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -2283,10 +2145,6 @@ UNESCO Office in Beijing
 通过汇聚公共部门、文化领域与科技领域的多元主体，本届论坛再次强调，人工智能与文化之间的关系应通过协同合作加以塑造。联合国教科文组织与 ICCSD 将继续携手各方合作伙伴，推动对话，深化合作，促进务实行动，确保技术创新更好服务于包容且可持续的文化未来。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -2344,10 +2202,6 @@ UNESCO Office in Beijing
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 標籤：信息与传播
 
 
@@ -2380,10 +2234,6 @@ UNESCO Office in Beijing
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 水数据助力性别平等
@@ -2411,8 +2261,6 @@ UNESCO Office in Beijing
 浏览我们关于当今重大挑战的报告：气候变化、生物多样性、海洋、科技和可持续发展
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
@@ -2445,10 +2293,6 @@ UNESCO Office in Beijing
 根据其职责和联合国安全理事会第1738号（2006年）、第2222号（2015年）、第2601号（2021年）决议，教科文组织进一步重申各方保护学校、学生、教育人员，及记者、媒体专业人员和相关人员的义务。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 標籤：信息与传播
 
@@ -2523,8 +2367,6 @@ UNESCO Office in Beijing
 教科文组织对非洲10国女性企业家的一项调查揭示了她们进入数字世界的重重障碍：70%的人难以获得启动资金，许多人缺乏专利与正规注册指导，导致发展局限于本土市场。随着各行业加速数字化，性别鸿沟日益凸显，在人工智能领域尤为严重。女性和女童使用数字工具开展基本活动的概率比男性低25%，编程技能掌握度低4倍，信息通信技术专利注册率更是相差13倍。因此，保障女性全面参与不仅是经济要务，更关乎其人权保障、机会平等，以及在日益塑造社会主流技术中的公平话语权。这关乎所有人的正义。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
@@ -2618,13 +2460,9 @@ Region: Europe and North America
 
 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div>
-
 2026IYF南京篇——青年主导的文化遗产与人工智能创新
 
 2026IYF长沙篇——青年创作者运用人工智能重构遗产表达
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div>
 
 推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办
 
@@ -2662,21 +2500,19 @@ Region: Asia and the Pacific
 
 Region: Europe and North America
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设"></div>
+
+联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75" alt="非遗即时尚：项目成果展览呈现非遗的当代设计新表达"></div>
+
+非遗即时尚：项目成果展览呈现非遗的当代设计新表达
+
 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div>
 
 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div>
-
-2026IYF南京篇——青年主导的文化遗产与人工智能创新
-
-2026IYF长沙篇——青年创作者运用人工智能重构遗产表达
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div>
-
-推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办
 
 標籤：信息与传播
 
@@ -2709,8 +2545,6 @@ Region: Europe and North America
 尼亚孔迪同样深信这一愿景，并认为这至关重要。“世界将变得更加美好，”她说，如果有更多女性参与科学。“当我们向学生展示女性可以在科学事业上取得成功时，她们会受到更大的鼓舞去效仿。”
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
@@ -2777,10 +2611,6 @@ Region: Europe and North America
 官方网站：heritap.whitr-ap.org
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -2900,10 +2730,6 @@ Region: Europe and North America
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 教科文组织项目助当地社区，守护干城章嘉峰生物多样性
@@ -2936,13 +2762,11 @@ Region: Europe and North America
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=1200&ssl=1&quality=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75" alt="信息就是生命线：支持灾区记者"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75" alt="守护国家记忆之声"></div><p align="center"><em>守护国家记忆之声</em></p>
 
@@ -2977,10 +2801,6 @@ Region: Europe and North America
 此次农村 CLC 能力建设项目总结会的举办为农村 CLC 从业者提供了交流互学的平台，深化了项目点之间的合作，提升了管理者的专业能力，为 CLC 在乡村可持续发展中发挥更大作用奠定了基础。未来，农村 CLC 将继续激发内生动力、加强多方协同，为乡村振兴和农村可持续发展贡献更坚实力量。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -3082,10 +2902,6 @@ Region: Europe and North America
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 標籤：信息与传播
 
 
@@ -3107,10 +2923,6 @@ Region: Europe and North America
 IYF 南京以“理论 + 实践 + 成果 ” 的活动设计，为全球青年搭建了文化交流与创新实践的平台，既强化了跨文化理解，也为文化遗产保护与传承凝聚了青春力量。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -3196,10 +3008,6 @@ IYF 南京以“理论 + 实践 + 成果 ” 的活动设计，为全球青年�
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 標籤：科学、技术、工程、数学、妇女与科学
 
 
@@ -3238,10 +3046,6 @@ Mitra 女士还简要介绍了《联合国残障包容战略》的框架，而�
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 標籤：信息与传播
 
 
@@ -3263,8 +3067,6 @@ Mitra 女士还简要介绍了《联合国残障包容战略》的框架，而�
 该议题简报探讨了如何在多个层面充分利用全球图书馆网络，以推动数字包容目标的实现，包括促进数字公共产品（如开放教育资源 OER 和开放获取学术交流）的传播。它为政策制定者及政府、机构和社区等其他相关方提供了实用参考，帮助他们将图书馆置于数字政策的重要地位，确保数字化转型的成果普惠且以人为本。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 標籤：信息与传播
 
@@ -3332,10 +3134,6 @@ IYF 殷切期盼全球青年以数字创新为抓手，突破遗产保护的时�
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 比鲁尼奖：2025年获奖者揭晓
@@ -3368,10 +3166,6 @@ IYF 殷切期盼全球青年以数字创新为抓手，突破遗产保护的时�
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 教科文组织培训肯尼亚教师，激励未来科学家
@@ -3401,8 +3195,6 @@ IYF 殷切期盼全球青年以数字创新为抓手，突破遗产保护的时�
 培训聚焦探究式与实操性学习，使我能够培养学生批判性思维与解决问题能力，最终打造更具活力的以学生为中心的课堂。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
@@ -3440,8 +3232,6 @@ IYF 殷切期盼全球青年以数字创新为抓手，突破遗产保护的时�
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
@@ -3471,10 +3261,6 @@ IYF 殷切期盼全球青年以数字创新为抓手，突破遗产保护的时�
 继 2025年世界文化政策与可持续发展会议 成功落幕，与会各国重申其对文化主导可持续发展的承诺后，创意城市将积极响应教科文组织号召，将文化确立为全球公共产品。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -3512,8 +3298,6 @@ In April 2011, UNESCO launched the Portuguese edition of the GHA through a two-w
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75" alt="教育领导层中的性别差距有多大？"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
@@ -3542,10 +3326,6 @@ In April 2011, UNESCO launched the Portuguese edition of the GHA through a two-w
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 2025年世界文化政策与可持续发展会议：教科文组织呼吁强化文化政策和艺术家保障
@@ -3573,8 +3353,6 @@ In April 2011, UNESCO launched the Portuguese edition of the GHA through a two-w
 文化不仅是经济增长的引擎，更是基本人权，在促进身份认同、社会融合、韧性方面发挥关键作用。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
@@ -3606,11 +3384,11 @@ In April 2011, UNESCO launched the Portuguese edition of the GHA through a two-w
 
 在丝绸之路历史名城、文化重镇敦煌，论坛向全球传递明确信号：文化遗产保护与创意产业战略发展这两个目标彼此赋能 , 相得益彰；二者协同发展，必将催生创新活力，滋养可持续旅游，并深化文明间的对话互鉴。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FDSC02231_0.JPG%3Fitok%3DVwy5z8Dt%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设"></div><p align="center"><em>联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F1.%2520cover_1.jpg.webp%3Fitok%3DRfT7wM6Q%26width%3D289%26height%3D192&q=75" alt="非遗即时尚：项目成果展览呈现非遗的当代设计新表达"></div><p align="center"><em>非遗即时尚：项目成果展览呈现非遗的当代设计新表达</em></p>
+
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -3676,10 +3454,6 @@ In April 2011, UNESCO launched the Portuguese edition of the GHA through a two-w
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 第七届联合国教科文组织“丝绸之路青年之眼” 摄影大赛结果揭晓
@@ -3716,10 +3490,6 @@ In April 2011, UNESCO launched the Portuguese edition of the GHA through a two-w
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 教科文组织助力维姆比生物圈保护区，南非河流成社区早期预警系统
@@ -3749,8 +3519,6 @@ In April 2011, UNESCO launched the Portuguese edition of the GHA through a two-w
 第5届世界生物圈保护区大会 期间，新生物圈保护区将获提名，为全球环境目标做出贡献。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75" alt="在教育中选择使用科技前，需要思考的四个问题"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
 
@@ -3794,10 +3562,6 @@ In April 2011, UNESCO launched the Portuguese edition of the GHA through a two-w
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
 
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
-
 
 ---
 ### 推进信息作为公共产品：全民信息计划助力WSIS+20回顾和2025互联网治理论坛
@@ -3827,10 +3591,6 @@ In April 2011, UNESCO launched the Portuguese edition of the GHA through a two-w
 全民信息计划作为 IGF 衡量数字包容性动态联盟 的创始成员，也是 IGF 有意义数字访问政策网络 (PNMA) 的成员，还参与了互联网治理论坛 (IGF) 2025 年多项主要会议，包括 服务于互联网治理的动态联盟： IGF 过去和未来的成功案例 、 PNMA 概念组合如何有效地为 WSIS+20 进程和 GDC 实施做出贡献 ，以及开放论坛 通过分段监测推进数字包容性 。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---
@@ -3873,10 +3633,6 @@ In April 2011, UNESCO launched the Portuguese edition of the GHA through a two-w
 本次活动是全球智慧教育大会的主题活动之一。为期五天的工作坊全面深化了中国与东南亚各国在职业教育与乡村教育与发展领域的政策对话、学术研讨与实践交流。活动通过推动学习互鉴与能力建设，加强伙伴关系与网络协同，不仅为乡村可持续发展注入新动能，也为加快实现联合国 2030 年可持续发展目标贡献智慧与力量。
 
 <div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=1200&ssl=1&quality=75" alt="联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来"></div><p align="center"><em>联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/41_0.jpg.webp?w=1200&ssl=1&quality=75" alt="2026IYF南京篇——青年主导的文化遗产与人工智能创新"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/Participants%20at%20the%20workshop%20opening%20ceremony%20%C2%A9%20Quanzhou%20Municipal%20Bureau%20of%20Commerce_0.jpg.webp?w=1200&ssl=1&quality=75" alt="推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办"></div><p align="center"><em>推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办</em></p>
 
 
 ---

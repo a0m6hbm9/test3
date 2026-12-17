@@ -1,3 +1,33 @@
+### High in the Himalayas, China’s next mega hydro facility takes shape
+
+*2026-12-17 18:43｜Mark Doman and Katia Shatoba*
+
+Using new satellite images, drone footage and expert interviews, ABC News pieces together one of the clearest pictures to date of what for years has been a highly secretive energy project.
+
+標籤：Hydro Energy、World Politics
+
+
+---
+### Baby delivered in Gaza after mother's death remains in critical condition
+
+*2026-12-17 18:39｜Matthew Doran and Cherine Yazbeck*
+
+A baby delivered by emergency C-section in Gaza after his mother was killed in what local authorities said was an Israeli air strike remains in a critical condition in hospital, with fears he has suffered brain damage.
+
+標籤：Unrest, Conflict and War、World Politics
+
+
+---
+### Historic trees in Tasmanian town intentionally poisoned, council fears
+
+*2026-12-17 18:36｜Hayden Smith*
+
+Three plane trees on Westbury's main road are not expected to survive what the local council says was a "suspected deliberate poisoning".
+
+標籤：Trees、Crime
+
+
+---
 ### Greedy python ends up at island vet after biting off more than it can chew
 
 *2026-12-17 18:30｜Kirrin McKechnie and Lucy Loram*
@@ -215,33 +245,3 @@ A tribunal has knocked back the most recent bid by the mining billionaire to alt
 New Zealand makes enough changes to confuse captain Tom Latham, while Alex Carey blindsides an umpire with his throw and Mitchell Starc loses his radar. Here are the quick hits from day one of the second trans-Tasman Test in Adelaide.
 
 標籤：Cricket、Sport
-
-
----
-### Assisted living facility fined after food, hygiene and license breaches
-
-*2026-12-17 07:54｜Sam Bradbrook*
-
-A court has heard residents at a supported living facility were given inadequate food and lived in dirty conditions while its operator was running the facility without an approved manager.
-
-標籤：Disability Access、Aged Care
-
-
----
-### Mitch Marsh and others facing lifetime ban from IPL
-
-*2026-12-17 06:58*
-
-Australia's T20 captain Mitch Marsh could be slapped with a lifetime ban from the Indian Premier League after signing with a rival Pakistani competition.
-
-標籤：Cricket、Sport
-
-
----
-### Drug-fuelled driver who struck schoolboys has sentence appeal dismissed
-
-*2026-12-17 06:31｜Harry Frost*
-
-A man sentenced to 13 years in jail after hitting two Canberra boys with a stolen car he was driving while on drugs has failed to reduce his sentence.
-
-標籤：Courts、Road Accidents and Incidents

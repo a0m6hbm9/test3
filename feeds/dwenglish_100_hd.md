@@ -18,11 +18,11 @@ Former German Transport Minister Andreas Scheuer has been found guilty of making
 
 
 ---
-### US House overrides Trump veto of Epstein bill
+### US Congress overrides Trump's veto of Epstein files bill
 
 *2026-12-17 16:43*
 
-The move by the Republican-controlled House is an extraordinary rebuke of Donald Trump. The US president has vowed to veto the legislation "again and again," even though that is not possible under the US Constitution.
+The vote in the Senate completes the bipartisan congressional rebuke of Donald Trump, after the House had overridden his veto. The votes are a clear sign of Trump's diminished influence in Washington.
 
 標籤：News
 

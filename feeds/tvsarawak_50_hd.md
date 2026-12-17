@@ -116,30 +116,6 @@
 
 
 ---
-### Jame Reis akhiri khidmat di Tatau, dilantik Ketua Polis Daerah Mukah
-
-*2026-12-16 23:49｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-7.31.55-AM.jpeg&q=75"></div>
-
-TATAU, 17 Dis: Ketua Polis Daerah Tatau, DSP Jame Reis mengakhiri perkhidmatannya di daerah itu selepas lima tahun tujuh bulan menerajui Ibu Pejabat Polis Daerah (IPD) Tatau sebelum berpindah untuk menggalas tanggungjawab baharu sebagai Ketua Polis Daerah Mukah.
-
-Perkara itu dimaklumkan pada Perhimpunan Bulanan Ketua Polis Daerah Tatau bagi Disember 2026 yang berlangsung di Dewan Terbuka IPD Tatau, semalam.
-
-Perhimpunan berkenaan turut menjadi perhimpunan bulanan terakhir beliau bersama warga kerja IPD Tatau sepanjang tempoh perkhidmatannya di daerah itu.
-
-Dalam amanat terakhirnya, Jame merakamkan penghargaan dan ucapan terima kasih kepada seluruh warga kerja IPD Tatau, ketua jabatan dan agensi serta pemimpin masyarakat atas sokongan, kerjasama dan hubungan baik yang terjalin sepanjang beliau menerajui IPD berkenaan.
-
-Beliau turut mengingatkan seluruh warga kerja IPD Tatau supaya sentiasa mengekalkan disiplin, integriti dan profesionalisme serta komitmen tinggi dalam melaksanakan tanggungjawab kepolisan demi memastikan masyarakat terus menerima perkhidmatan terbaik.
-
-Selain itu, beliau menegaskan kepentingan peranan Persatuan Keluarga Polis (PERKEP) dalam memberikan sokongan moral, dorongan dan motivasi kepada pasangan masing-masing bagi memastikan kesejahteraan keluarga serta kelancaran pelaksanaan tugas.
-
-Majlis turut menyaksikan penyampaian Sijil Penghargaan Ketua Polis Daerah Tatau kepada ketua jabatan dan agensi, pemimpin masyarakat serta warga kerja sebagai tanda pengiktirafan terhadap sumbangan dan kerjasama yang diberikan sepanjang tempoh perkhidmatannya.
-
-Jame dijadualkan meneruskan khidmat dalam pasukan Polis Diraja Malaysia (PDRM) sebagai Ketua Polis Daerah Mukah.-TVS
-
-
----
 ### 叶耀星巡合记路水灾黑区 促水利灌溉局展开评估
 
 *2026-12-17 07:59｜Siaw Yan*
@@ -163,6 +139,30 @@ Jame dijadualkan meneruskan khidmat dalam pasukan Polis Diraja Malaysia (PDRM) s
 “待技术报告出炉后，我将与相关单位密切合作，争取所需拨款，以有效解决有关问题。”
 
 他也重申，将持续关注哥打圣淘沙选区内的基础设施及排水问题，确保居民反映的问题获得实际行动与妥善处理。
+
+
+---
+### Jame Reis akhiri khidmat di Tatau, dilantik Ketua Polis Daerah Mukah
+
+*2026-12-16 23:49｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-7.31.55-AM.jpeg&q=75"></div>
+
+TATAU, 17 Dis: Ketua Polis Daerah Tatau, DSP Jame Reis mengakhiri perkhidmatannya di daerah itu selepas lima tahun tujuh bulan menerajui Ibu Pejabat Polis Daerah (IPD) Tatau sebelum berpindah untuk menggalas tanggungjawab baharu sebagai Ketua Polis Daerah Mukah.
+
+Perkara itu dimaklumkan pada Perhimpunan Bulanan Ketua Polis Daerah Tatau bagi Disember 2026 yang berlangsung di Dewan Terbuka IPD Tatau, semalam.
+
+Perhimpunan berkenaan turut menjadi perhimpunan bulanan terakhir beliau bersama warga kerja IPD Tatau sepanjang tempoh perkhidmatannya di daerah itu.
+
+Dalam amanat terakhirnya, Jame merakamkan penghargaan dan ucapan terima kasih kepada seluruh warga kerja IPD Tatau, ketua jabatan dan agensi serta pemimpin masyarakat atas sokongan, kerjasama dan hubungan baik yang terjalin sepanjang beliau menerajui IPD berkenaan.
+
+Beliau turut mengingatkan seluruh warga kerja IPD Tatau supaya sentiasa mengekalkan disiplin, integriti dan profesionalisme serta komitmen tinggi dalam melaksanakan tanggungjawab kepolisan demi memastikan masyarakat terus menerima perkhidmatan terbaik.
+
+Selain itu, beliau menegaskan kepentingan peranan Persatuan Keluarga Polis (PERKEP) dalam memberikan sokongan moral, dorongan dan motivasi kepada pasangan masing-masing bagi memastikan kesejahteraan keluarga serta kelancaran pelaksanaan tugas.
+
+Majlis turut menyaksikan penyampaian Sijil Penghargaan Ketua Polis Daerah Tatau kepada ketua jabatan dan agensi, pemimpin masyarakat serta warga kerja sebagai tanda pengiktirafan terhadap sumbangan dan kerjasama yang diberikan sepanjang tempoh perkhidmatannya.
+
+Jame dijadualkan meneruskan khidmat dalam pasukan Polis Diraja Malaysia (PDRM) sebagai Ketua Polis Daerah Mukah.-TVS
 
 
 ---

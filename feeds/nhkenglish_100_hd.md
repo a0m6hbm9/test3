@@ -314,7 +314,7 @@ Takaichi said Tokyo wants to continue dialogue with Beijing in an effort to prot
 
 *2026-12-16 19:29*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92667_E0000282339_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92667_E0000282339_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 US President Donald Trump and Chinese President Xi Jinping have held their fourth bilateral summit meeting this year. China's Foreign Ministry says the two leaders exchanged views on issues related to Taiwan as well as the situations involving Japan and the Korean Peninsula.
 
@@ -344,7 +344,7 @@ Meanwhile, it has not been revealed what the leaders discussed regarding possibl
 
 *2026-12-16 19:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261216de92675_E0000282666_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261216de92675_E0000282666_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The New York Times is reporting that Nvidia CEO Jensen Huang has admitted to intimate relationships with more foreign women than he previously acknowledged.
 
@@ -472,7 +472,7 @@ Meanwhile, South Korea's military reported that North Korea launched projectiles
 
 Thailand, a major rice-producing country, has a long tradition of making a fermented rice wine known as sato. Once part of everyday rural life, sato nearly disappeared due to tighter regulations. Recent reforms have helped a new generation of brewers revive the centuries-old drink, reintroducing it to the country and bringing it around the world.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de92153_E0000280722_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de92153_E0000280722_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 In one of Bangkok's trendiest neighborhoods, the Michelin-listed restaurant Electric Sheep is introducing diners to the fermented sticky rice wine that was once rare on urban menus. Some customers come specifically to try sato. Others, who are unaware of it, give it a try. One remarked, "It's a locally made drink that I am really not familiar with, but it tasted very delicious."
 
@@ -508,7 +508,7 @@ Mitsui Shoko NHK World Correspondent
 
 Sudan faces one of the worst humanitarian crises in modern times. Fighting has displaced millions of people, but they now suffer from a severe lack of international aid. The president of Doctors Without Borders Japan recently spoke to NHK World about the "unimaginable" conditions at three refugee camps she visited in Chad.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261215de91593_E0000276461_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261215de91593_E0000276461_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The armed conflict erupted in April 2023 between Sudan's military and the paramilitary Rapid Support Forces. The United Nations Refugee Agency says more than 11 million people have since fled their homes. The figure includes four million who escaped across the border.
 
@@ -534,7 +534,7 @@ Takemura Tomomasa NHK World Correspondent
 
 A new tech trend is capturing the imagination of young people, especially women. It involves making one-of-a-kind miniature computers customized to their creator’s tastes and needs.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261210de89526_E0000273654_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261210de89526_E0000273654_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 A crowd of young women gathered in Manhattan, New York. They are focused on wiring up electronic components like microcontrollers, display screens and circuit boards.
 
@@ -740,7 +740,7 @@ Katsumata Chieko NHK World Correspondent
 
 Imagine witnessing a nuclear bomb explode. Tanaka Terumi knows firsthand what happens when it does. At 94, the co-chair of Japanese atomic bomb survivors group Nihon Hidankyo is going all out to warn the world of the insanity of using nuclear weapons.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261204de86072_E0000241762_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261204de86072_E0000241762_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 For decades now, Tanaka has dedicated himself to speaking out on the catastrophic consequences.
 
@@ -782,7 +782,7 @@ Migita Chiyo NHK World Executive Producer
 
 The students at a school in Singapore have gone big and bold to celebrate 60 years of diplomatic ties with Japan. They've transformed a campus wall into a dazzling mural with the help of globe-trotting artist Miyazaki Kensuke.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261130de83980_E0000228726_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261130de83980_E0000228726_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Miyazaki loves bringing people together through art. And at the Japanese School Singapore, he has done exactly that. In November, hundreds of brush-toting children let their imaginations run wild on an outdoor wall. The students painted the flowers of both countries -- cherry blossoms for Japan and orchids for Singapore -- as part of Miyazaki's long-running mural project titled "Over the Wall." The idea has taken him around the world. He has visited more than 10 countries including Kenya, Ukraine and Papua New Guinea.
 
@@ -810,7 +810,7 @@ Hirata Miyu NHK World Correspondent
 
 The Japanese government is planning to revise the country's three key national security documents by the end of 2026. The move has prompted discussions within the ruling coalition on a range of security issues, as well as pushback from some opposition parties. One of the major points of debate is the Three Non-Nuclear Principles, which state the country shall not possess, produce or permit the introduction of nuclear weapons.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261126de82127_E0000216915_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261126de82127_E0000216915_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The key national security documents are the National Security Strategy, the National Defense Strategy and the Defense Buildup Program, which outline the government's basic policies on national security and defense. The documents were adopted in 2022. The revision had originally been scheduled for 2027. But after Prime Minister Takaichi Sanae took office in October 2025, she brought the timetable forward. She said in her first policy speech at the Diet: "It is necessary for Japan to fundamentally strengthen its defense capabilities. We will begin deliberations with the aim of revising the three security documents by the end of next year."
 
@@ -854,7 +854,7 @@ Oikawa Jun NHK World Senior Political Correspondent
 
 Character goods and sparkling toy accessories from Japan's Heisei era of the 1990s and 2000s are making a comeback. Leading the nostalgia-driven "Heisei Girl" trend are women buying products that bring back happy childhood memories. The phenomenon is driving sales, ranging from capsule toys costing just a few hundred yen to luxury jewelry worth thousands of dollars.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261124de80329_E0000208481_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261124de80329_E0000208481_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Pendant accessories sold in sets with chocolate came out at the end of the 1970s. The joy of opening the box and finding which design you got thrilled young girls across Japan. With a stone in the middle of plastic and sold for less than two dollars, these "candy store jewels" are charming women once again.
 
@@ -918,7 +918,7 @@ Video: Shuri Castle: Rebuilding the symbol of Okinawa https://www3.nhk.or.jp/nhk
 
 Government officials held a ceremony in Okinawa Prefecture on Sunday to mark the reconstruction of Shuri Castle's main hall.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261122de79804_E0000200743_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261122de79804_E0000200743_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The castle is a centuries-old historic landmark that attracts many tourists throughout Japan and around the world. But in October 2019, a fire burned down the structure and other buildings. Efforts to rebuild it kicked off in November 2022. The main hall will open to the public at noon on Monday. To mark the completion of the restoration effort, the Cabinet Office's Okinawa General Bureau held the ceremony at the "Unaa," the plaza in front of the hall. Attendees included national and prefectural government officials, as well as those involved in the reconstruction effort. Japanese Chief Cabinet Secretary Kihara Minoru delivered remarks. He said, "Not only is Shuri Castle the pride of the people of Okinawa, it is also where people from Japan and overseas come to experience Okinawa's tradition and culture." He added, "This is therefore crucially important to the history and cultural heritage of Japan. With this latest restoration of the main hall, together with the people of Okinawa, we intend to further tourism and regional development." Okinawa Governor Koja Genta also spoke. He said: "The fire came as a tremendous shock to the people of Okinawa. Seven years later, as we mark this milestone in the restoration of the main hall, I am deeply moved and truly delighted. He added: "We would never have reached this day without the support of people in Okinawa and throughout Japan, as well as from around the world. We are also deeply grateful for the swift and extraordinary efforts made by the national government. I would like to express my heartfelt appreciation to everyone who made this day possible."
 
@@ -1032,7 +1032,7 @@ Endo Yuka NHK World Correspondent
 
 Asia-Pacific Economic Cooperation summit is underway in the Chinese tech hub of Shenzhen, and China warmly welcomed world leaders. But it gave a different reception to the Japanese Prime Minister Takaichi Sanae.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261119de78158_E0000190937_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261119de78158_E0000190937_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Chinese President Xi Jinping personally greeted his US counterpart Donald Trump at the airport on Wednesday, where he received the red carpet treatment. It is rare for Xi to welcome a leader in this way. Other leaders were also greeted with pageantry and cheering crowds, but Takaichi did not receive the same treatment when she arrived. The Chinese leader hosted a banquet in the evening. He and his wife Peng Liyuan welcomed Takaichi and shook hands. Takaichi appeared to say a few words, but Xi apparently did not reply. It was her first contact with the Chinese leader since she commented last year on a possible contingency over Taiwan. Ties between Tokyo and Beijing have been strained since then. Global attention is focused on the first ever trilateral meeting between the United States, China and Russia set for Thursday. At an earlier photo session, Xi and his wife stood in between Trump and Russian President Vladimir Putin. Putin says that he expects significant, potentially far-reaching benefits from the meeting. A spokesperson for China's Foreign Ministry says they are expected to discuss important issues related to global peace. But he did not mention an agenda or expected outcomes.
 
@@ -1094,7 +1094,7 @@ Omuro Natsumi NHK World Correspondent
 
 The world's eyes are laser focused on southeastern China for a meeting between President Xi Jinping and his US counterpart Donald Trump. The talks take place on the sidelines of the Asia-Pacific Economic Cooperation leaders' summit in Shenzhen, and they come at a crucial time for bilateral ties.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261117de76922_E0000183368_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261117de76922_E0000183368_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 Xi and Trump will meet on Thursday. Doi Kenichi, a senior research fellow at the Institute of Geoeconomics in Tokyo, says trade and economic friction will be high on the agenda.
 
@@ -1158,7 +1158,7 @@ Igarashi Jun NHK World Correspondent
 
 Nvidia's CEO Jensen Huang has resigned. He stepped down after the AI chip giant was rocked by reports that he had affairs with a suspected Chinese spy and a senior Nvidia executive.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fwww3.nhk.or.jp%2Fnhkworld%2Fupld%2Fthumbnails%2Fnews%2F20261112de75089_E0000170385_L.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261112de75089_E0000170385_L.jpg?w=1200&ssl=1&quality=75"></div>
 
 The firm issued a statement announcing his resignation as CEO and from the board of directors on Thursday. The New York Times reported last month that he had a relationship with a woman, who was an executive at a data center company based in Singapore, and had ties to Beijing's intelligence service. Nvidia has named its chief financial officer, Colette Kress, as interim CEO. Huang has been the biggest name behind the AI boom. He co-founded the company and helped turn it into the world's leading AI chipmaker. He also has maintained close ties with US President Donald Trump, taking part in efforts to expand AI deals. Trump reportedly had been warned about Huang's relationship with the Chinese woman, but did not take action. The news sent Nvidia's shares plunging. They fell as much as 14 percent in early trading. Huang has been regarded as "irreplaceable," but he had not named a clear successor, and this has sparked investors' concerns about the company's leadership.
 

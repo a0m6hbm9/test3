@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T18:30:00+00:00</updated>
+  <updated>2026-12-17T18:43:53+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,51 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/satellites-show-chinas-mega-hydro-facility-yarlung-tsangpo/107500860</id>
+    <title>High in the Himalayas, China’s next mega hydro facility takes shape</title>
+    <updated>2026-12-17T18:43:53+00:00</updated>
+    <author>
+      <name>Mark Doman and Katia Shatoba</name>
+    </author>
+    <content type="html"><![CDATA[<p>Using new satellite images, drone footage and expert interviews, ABC News pieces together one of the clearest pictures to date of what for years has been a highly secretive energy project.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/satellites-show-chinas-mega-hydro-facility-yarlung-tsangpo/107500860"/>
+    <summary>Using new satellite images, drone footage and expert interviews, ABC News pieces together one of the clearest pictures to date of what for years has been a highly secretive energy project.</summary>
+    <category term="Hydro Energy"/>
+    <category term="World Politics"/>
+    <published>2026-12-17T18:43:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/baby-born-in-gaza-after-mother-s-death-in-critical-condition/107511100</id>
+    <title>Baby delivered in Gaza after mother's death remains in critical condition</title>
+    <updated>2026-12-17T18:39:28+00:00</updated>
+    <author>
+      <name>Matthew Doran and Cherine Yazbeck</name>
+    </author>
+    <content type="html"><![CDATA[<p>A baby delivered by emergency C-section in Gaza after his mother was killed in what local authorities said was an Israeli air strike remains in a critical condition in hospital, with fears he has suffered brain damage.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/baby-born-in-gaza-after-mother-s-death-in-critical-condition/107511100"/>
+    <summary>A baby delivered by emergency C-section in Gaza after his mother was killed in what local authorities said was an Israeli air strike remains in a critical condition in hospital, with fears he has suffered brain damage.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <category term="World Politics"/>
+    <published>2026-12-17T18:39:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/westbury-plane-trees-suspected-deliberate-poisoning/107510790</id>
+    <title>Historic trees in Tasmanian town intentionally poisoned, council fears</title>
+    <updated>2026-12-17T18:36:49+00:00</updated>
+    <author>
+      <name>Hayden Smith</name>
+    </author>
+    <content type="html"><![CDATA[<p>Three plane trees on Westbury's main road are not expected to survive what the local council says was a "suspected deliberate poisoning".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/westbury-plane-trees-suspected-deliberate-poisoning/107510790"/>
+    <summary>Three plane trees on Westbury's main road are not expected to survive what the local council says was a "suspected deliberate poisoning".</summary>
+    <category term="Trees"/>
+    <category term="Crime"/>
+    <published>2026-12-17T18:36:49+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/straddie-vet-clinic-treats-pets-pythons-and-wildlife/107446404</id>
     <title>Greedy python ends up at island vet after biting off more than it can chew</title>
@@ -362,47 +407,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-17T08:02:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/lambert-living-assisted-living-compliance-breaches/107190860</id>
-    <title>Assisted living facility fined after food, hygiene and license breaches</title>
-    <updated>2026-12-17T07:54:51+00:00</updated>
-    <author>
-      <name>Sam Bradbrook</name>
-    </author>
-    <content type="html"><![CDATA[<p>A court has heard residents at a supported living facility were given inadequate food and lived in dirty conditions while its operator was running the facility without an approved manager.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/lambert-living-assisted-living-compliance-breaches/107190860"/>
-    <summary>A court has heard residents at a supported living facility were given inadequate food and lived in dirty conditions while its operator was running the facility without an approved manager.</summary>
-    <category term="Disability Access"/>
-    <category term="Aged Care"/>
-    <published>2026-12-17T07:54:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/mitch-marsh-facing-lifetime-ipl-ban-liam-marsh-marco-jansen/107513986</id>
-    <title>Mitch Marsh and others facing lifetime ban from IPL</title>
-    <updated>2026-12-17T06:58:30+00:00</updated>
-    <content type="html"><![CDATA[<p>Australia's T20 captain Mitch Marsh could be slapped with a lifetime ban from the Indian Premier League after signing with a rival Pakistani competition.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/mitch-marsh-facing-lifetime-ipl-ban-liam-marsh-marco-jansen/107513986"/>
-    <summary>Australia's T20 captain Mitch Marsh could be slapped with a lifetime ban from the Indian Premier League after signing with a rival Pakistani competition.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-17T06:58:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/driver-jailed-over-schoolboys-appeal-dismissed/107513424</id>
-    <title>Drug-fuelled driver who struck schoolboys has sentence appeal dismissed</title>
-    <updated>2026-12-17T06:31:31+00:00</updated>
-    <author>
-      <name>Harry Frost</name>
-    </author>
-    <content type="html"><![CDATA[<p>A man sentenced to 13 years in jail after hitting two Canberra boys with a stolen car he was driving while on drugs has failed to reduce his sentence.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/driver-jailed-over-schoolboys-appeal-dismissed/107513424"/>
-    <summary>A man sentenced to 13 years in jail after hitting two Canberra boys with a stolen car he was driving while on drugs has failed to reduce his sentence.</summary>
-    <category term="Courts"/>
-    <category term="Road Accidents and Incidents"/>
-    <published>2026-12-17T06:31:31+00:00</published>
   </entry>
 </feed>

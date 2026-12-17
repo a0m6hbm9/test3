@@ -418,19 +418,9 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 ---
 ### 建筑业职安条例暂采审慎执法 · 人资部：宽限至明年6月30日
 
-*2026-12-17 13:00*
+*2026-12-17 13:00｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://i3.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://i3.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-普通新闻
-
-17/12/2026 01:00 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc488e0c7477c2b9223dfbce619293e295eb67e0923515&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc488e0c7477c2b9223dfbce619293e295eb67e0923515&q=75"></div>
 
 （布城17日马新社讯）人力资源部同意在明年6月30日前采取审慎执法，以让建筑业者，尤其是工程项目业主和设计人员，有更充裕的时间做好准备，确保符合职业安全与卫生法规。
 
@@ -446,7 +436,7 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 她指出，人资部将通过职安局，持续加强与大马建筑师协会和建筑业利益相关方的合作，确保有关条例的执行达到预期目标，即营造更安全的工作环境。
 
-KEYWORDS
+標籤：建筑业职安条例暂采审慎执法 · 人资部：宽限至明年6月30日、news malaysia
 
 
 ---
@@ -576,19 +566,11 @@ KEYWORDS
 ---
 ### 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 
-*2026-12-14 16:23*
+*2026-12-14 16:23｜BERNAMA*
 
-|
+加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 
-<div align="center"><img src="https://i3.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://i3.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-国际
-
-14/12/2026 04:23 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
 
 （吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
 
@@ -600,7 +582,15 @@ KEYWORDS
 
 安华肯定马丁在创立二十国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
 
-KEYWORDS
+RelatedNews Recommended
+
+AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
+
+砂盟挺团结政府至任期届满 · 阿都卡林：政治稳定利招资
+
+政府资讯传达求浅白 · 法米：明年强化沟通
+
+標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
 
 ---
@@ -700,21 +690,13 @@ AWING 的生态体系由四大商业解决方案构成：
 ---
 ### 国际关注度大幅攀升，昭示阿根廷新机遇
 
-*2026-12-17 11:26*
-
-商讯
-
-17/12/2026 11:26 AM
-
-<div align="center"><img src="https://i3.wp.com/bernama.com/man/assets/img/img_825x516_23.jpg?w=800&ssl=1&quality=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+*2026-12-17 11:26｜BERNAMA*
 
 伦敦, Dec 17 (Bernama) -- 国际居留与公民身份咨询机构 Henley & Partners 已在布宜诺斯艾利斯开设新办事处；2026 年 1 月至 11 月， 阿根廷 在该机构全球咨询量中位列第三，仅次于 葡萄牙 和 澳大利亚 。新办事处将帮助具有跨境流动能力的投资者和企业家对接当地专业资源、发掘当地机遇，同时协助阿根廷家庭了解已有的国际 居留 与 公民身份 选项。
 
 该机构自有数据显示，10 月有关阿根廷的咨询量较 9 月激增 131%，凸显国际投资者对该国关注度的大幅上升。这一数字反映的是对一项尚未开放的公民身份选项的初步兴趣，而非正式申请、经核实的迁居计划或资金承诺。
 
 Henley 在全球设有 70 多家办事处 ，已为逾 3 万名客户提供服务，并为这些交流带来全球视角。其 政府咨询业务 涵盖 20 多项委托，已在全球协助吸引逾 150 亿美元外国直接投资。就该机构提供咨询的各国居留与公民身份 选项 而言，2026 年 1 月至 11 月，该机构收到来自 115 个以上不同国籍人士的申请，涉及 50 多个项目，其中美国籍申请人的数量最多。
-
-全球对企业家财富的竞逐
 
 更宏观的背景是，各国政府正加紧争取私人资本背后的企业家和企业。在地缘政治局势紧张、经济前景不明朗的背景下，该机构发现，寻求备选方案的家庭对阿根廷及其邻国乌拉圭、智利和巴拉圭的兴趣日益浓厚；这些家庭希望拥有第二居所，或在形势变化时能够灵活迁居。
 
@@ -726,27 +708,15 @@ Henley & Partners 管理合伙人兼政府咨询业务主管 Philippe Amarante �
 
 国际先例可供参考。据 葡萄牙移民与边境事务局 (SEF) 统计，2012 年 10 月至 2023 年 9 月，该国投资者居留项目录得 73.2 亿欧元投资。与此同时， 新西兰移民局 (Immigration New Zealand) 报告称，2025 年 4 月至 2026 年 11 月，其 Active Investor Plus Visa 项下承诺投资额达 32.3 亿新西兰元。
 
-将国际关注转化为本地机遇
-
 Henley & Partners 拉丁美洲董事总经理 Michel Soler 提到，布宜诺斯艾利斯办事处的设立，是该机构为加强在拉美主要市场布局而作出的深思熟虑的战略决策。他表示：“资本可以迅速跨境流动；信任的建立则需要更长时间。国际客户需要在当地找到可以信赖的人，阿根廷家庭也理应拥有同等机会，获取海外发展机遇。我们相信，未来几年，对第二居所以及在区域内灵活迁居的需求将持续增长。我们来这里不只是开设一个办事处，更是为了打开大门——而且是双向的。”
 
 布宜诺斯艾利斯办事处由 Belén Gutiérrez Eguía 领导，于 12 月 15 日举行一场不对外开放的合作伙伴招待会，庆祝办事处启用，并将与阿根廷银行、法律、税务和商业领域的专业人士密切合作。“国际网络的实力，取决于它在本地建立的关系。阿根廷拥有专业能力、创业活力和机遇；我们的角色是把这些优势与国际关注衔接起来。但牵线搭桥只是起点——真正的价值在于我们携手共创的成果。”
 
-媒体联络
-
-如需了解更多信息，请联系：
-
-Sarah Nicklin
-
-集团公共关系与传播主管
-
 sarah.nicklin@henleyglobal.com
-
-+27 72 464 8965
 
 SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
 
---BERNAMA
+標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia
 
 
 ---
@@ -851,6 +821,46 @@ KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载
 东铁每周一至周四每天提供12个班次，两个方向各有6趟；周五至周日则增加至每天16个班次，两个方向各有8趟，运营时间从早上6时至午夜12时。
 
 標籤：东铁扩大丹州中小企业商机 · 阿克玛：减少依赖当地市场、news malaysia
+
+
+---
+### 政府推“由大马制造” 议程·冀本地企业拥自主IP品牌
+
+*2026-12-14 18:50｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc1ff602820694b91db0b6372e1d457e96b1f73db2a7f7&q=75"></div>
+
+（吉隆坡14日马新社讯）政府放眼通过“由马来西亚制造”（Made by Malaysia）议程推动工业转型，助力更多本地企业拥有自主知识产权（IP）、品牌和研发能力，以提升国家经济的附加值和多元化程度。
+
+投资、贸易及工业部副部长沈志勤指出，相较于我国过去侧重组装和生产活动的“在大马制造”（Made in Malaysia），“由大马制造”则放眼推动本地工业转型，迈向由大马企业自主研发并拥有产品、技术和品牌。
+
+他说，前者一般是采用外国投入要素，辅以少量本地投入要素，最终在大马完成组装，而后者则具有更高层次的目标。
+
+“‘由大马制造’的愿景，是让本地企业迈向更高层次，拥有自主知识产权、自有品牌和自主研发能力，最终让产品真正归大马所有，并具备更高的复杂程度，而不只是引进外国技术。
+
+“目前，这些跨国企业被视为外国投资，虽然确实涉及技术转移，产品也是在大马制造，但知识产权还是归这些通常立基于海外的企业所有。”
+
+他今天在国会上议院会议问答环节，回答拿督斯里诺依娜雅上议员的附加提问，即政府是否有意为跨国企业提供税务奖掖，以鼓励这些企业承诺协助大马强化“由大马制造”议程。
+
+较早前，沈志勤回答丹斯里卢成全上议员有关如何评估“由大马制造”成效的附加提问时说，实现这个愿景是持续推进的过程，目前尚未达到预期目标，政府正致力于提升本地企业在设计、生产投入、原材料、研发和品牌建设方面的能力。
+
+他以棕油、橡胶手套和家具业为例，指出这些领域具备依托本地能力研发产品的潜力。
+
+“以橡胶手套为例，我们在大马进行研发，拥有大马品牌，生产投入和原材料等也在本地生产。
+
+“这是我们可以推动这类产品迈向‘由大马制造’的一个例子。”
+
+他谈及家具业指出，若该领域的企业能够强化研发和设计能力，并提高本地成分的使用比例，就有潜力转向“由大马制造”模式。
+
+沈志勤说，这项议程符合2030年新工业大蓝图（NIMP 2030）的第一项使命，即提高经济复杂度，鼓励工业从低附加值的组装和生产活动，转向研发、设计和知识产权开发等上游活动，以及品牌建设和市场营销等下游活动。
+
+为加强开拓国际市场的能力，大马对外贸易发展局（MATRADE）通过出口商发展计划、贸易咨询服务、贸易便利化措施和目标式奖掖支持这项议程。
+
+沈志勤说，企业在参与投贸部和旗下机构举办的出口推广计划之前，也须接受出口准备度评估工具（ERAT）的评估，以鉴定企业开拓国际市场的准备程度。
+
+此外，大马设计理事会（MRM）也肩负协助本地企业，尤其是中小型企业建立自主品牌形象、提升产品品质和竞争力的职责，并推动企业从原始设备制造（OEM）模式，转向自主品牌制造（OBM）模式。
+
+標籤：政府推“由大马制造” 议程·冀本地企业拥自主IP品牌、news malaysia
 
 
 ---
@@ -1072,19 +1082,9 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 ---
 ### 安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克
 
-*2026-12-11 12:47*
+*2026-12-11 12:47｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://i3.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75" alt="Image 1: BERNAMA"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://i3.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75" alt="Image 3: BERNAMA"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-国际
-
-11/12/2026 12:47 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -1112,7 +1112,7 @@ AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系�
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
 
-KEYWORDS
+標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
 
 ---
@@ -1378,15 +1378,15 @@ SOURCE: YYForce Inc.
 ---
 ### NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
 
-*2026-12-15 15:48*
+*2026-12-15 15:48｜BERNAMA*
+
+NetBox Labs 获得 8,500 万美元 C 轮融资，
 
 随着 AI 对网络和数据中心的需求日益增加，新一轮战略投资将进一步推动基础设施智能化与自动化发展
 
 纽约, Dec 15 (Bernama) -- 用于建模和管理网络及数据中心的开源平台 NetBox 的开发公司 NetBox Labs 今日宣布，已完成超过 8,500 万美元的 C 轮融资，本轮融资由 Lead Edge Capital 领投。 新加入的战略投资方包括 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro Ventures 及 Cisco Investments。 现有投资方 IBM Ventures、Notable Capital 和 Sorenson Capital 也参与了本轮融资，使公司的累计融资总额达到 1.4 亿美元。
 
 此次融资正值 AI 对支撑全球经济运行的基础设施带来前所未有的压力之际。 随着网络规模不断扩大、互联程度日益加深，任何一处配置错误都可能产生连锁反应，进而影响企业和消费者日常依赖的各类服务。 与此同时，企业和云服务提供商正在高速扩建数据中心、增加网络连接，其团队却难以实时跟进。 然而，目前大多数基础设施仍依赖电子表格和各种彼此割裂的工具进行管理，许多变更仍需人工完成。 NetBox Labs 为运维人员提供统一、准确的技术环境记录，全面呈现每一台设备、每一条连接及其依赖关系；同时提供基于这些数据构建的自动化工具和 AI 智能体，使其能够直接依据这些记录执行操作，并通过必要的变更治理机制，确保自动化和 AI 技术能够帮助企业在安全状态下扩大规模。
-
-IT 支出与现代化升级成为全球优先事项
 
 此次融资恰逢 Gartner® 预测全球 IT 支出到 2030 年将超过 8.9 万亿美元之际*。
 
@@ -1399,8 +1399,6 @@ NetBox Labs 在企业市场与 AI 基础设施领域的快速增长
 NetBox Labs 曾帮助 Arm 将数据中心接入所需时间缩短 92%；其客户还包括 CoreWeave、JPMorgan Chase 及 Kaiser Permanente。 目前全球 90% 的领先新型云服务提供商都在使用 NetBox，预计到 2030 年，NetBox Labs 平台将为新增的 100 吉瓦数据中心容量提供支持。
 
 公司将利用本轮融资进一步拓展其基础设施智能平台、扩大商业业务规模、加大对 NetBox 开源社区的投入，并拓展全球合作伙伴网络
-
-获得基础设施生态系统各方战略投资者支持
 
 本轮战略投资方包括开源智能体可观测性领域的领先企业 Grafana Labs、由能源技术领导者 Schneider Electric 支持的 SE Ventures、在 AI 领域积极布局的基础设施企业 Cisco 的旗下投资机构 Cisco Investments、企业技术与 AI 巨头 IBM、全球媒体与科技公司 Comcast 旗下的风险投资机构 Comcast Ventures，以及全球系统集成商 Wipro，充分体现了 NetBox Labs 在整个技术基础设施行业中的广泛影响力。
 
@@ -1418,17 +1416,13 @@ Lead Edge Capital 创始人兼管理合伙人 Mitchell Green 表示：“从企�
 
 Gartner 是 Gartner, Inc. 和/或其附属公司的商标。
 
-关于 NetBox Labs
-
 NetBox Labs 致力于简化全球最严苛的技术环境中整个基础设施生命周期的管理方式。 作为 NetBox 的商业化运营方，NetBox Labs 依托这一十余年来深受全球逾 10,000 家组织信赖的开源基础设施记录系统，为人类团队和 AI 智能体简化基础设施的采购、建模、部署与管理流程。Arm、CoreWeave、JPMorgan Chase、及 Kaiser Permanente 等头部企业均依托 NetBox Labs 管理对其业务至关重要的网络与基础设施。
 
 NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable Capital、NGP、Flybridge、Deviation Capital 和 Sorenson Capital 的投资支持，以及 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro Ventures、IBM Ventures 和 Cisco Investments 的战略投资。 访问 netboxlabs.com 。
 
 媒体联系方式：Rhiannon Pacheco，NetBox Labs press@netboxlabs.com
 
-SOURCE: NetBox Labs
-
---BERNAMA
+標籤：NetBox Labs 获得 8、500 万美元 C 轮融资、助力企业应对 Ai 发展带来的网络管理挑战、吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资、news malaysia
 
 
 ---
@@ -1536,42 +1530,26 @@ RS Hyper 在高并发作业、路径密度、取货效率、运营安全和工�
 ---
 ### Denodo 荣获 AWS Financial Services Technology Competency 认证
 
-*2026-12-11 16:07*
+*2026-12-11 16:07｜BERNAMA*
+
+Denodo 荣获 AWS Financial Services Technology Competency 认证
+
+公司 Denodo 宣布，其已获得 Amazon Web Services (AWS) Financial Services Technology Competency 认证。该认证认定 Denodo 为 AWS 合作伙伴，具备经证实的技术专长和客户成功经验，能够为金融服务机构提供支持。 IDC 的 Stewart Bond 表示：“金融服务机构正在加速推进云、数据和 AI 项目，同时还必须满足安全、治理、监管合规和运营韧性方面的严格要求。AWS 可提供支持这一转型所需的基础设施与 AI 服务，而 Denodo 则可帮助各机构连接分散的企业信息，并通过受治理的数据服务提供这些信息。这些能力相辅相成，因为成功的 AI 项目不仅依赖于强大的技术，还依赖于对可信信息的获取，以及支持可靠决策所需的业务背景。” 银行、保险公司、资本市场公司及支付服务提供商正在对技术环境进行现代化改造，同时维持对安全、治理、合规及运营韧性的严格要求。支撑这些举措所需的信息涵盖核心银行与核心保险平台、数字银行渠道、保单与理赔系统、交易与风险应用、数据湖仓、SaaS 服务以及外部信息提供商。在不引入非必要的数据副本或碎片化管控的前提下，如何使这些信息可用于业务决策和 AI，已成为一项关键课题。 Denodo 通过逻辑数据管理方法，帮助金融机构在这些环境中实现信息的访问、集成与治理。Denodo 可与 AWS 服务协同工作，为分析应用和 AI 系统提供可复用、受治理的数据服务及相关业务背景，同时使各机构能够在现有投资基础上继续发展。 “金融机构需要的不仅仅是更多数据或更多的 AI 能力。他们需要的是能够在复杂环境中安全、一致地使用的可信业务信息，”Denodo 执行副总裁 Suresh Chandrasekaran 表示。“获得 AWS Financial Services Technology Competency 认证，体现了我们在这一要求严苛的行业中所具备的技术专长、领域知识和客户成功经验。我们帮助金融机构将分散的信息连接起来，建立分析与 AI 所需的业务背景，支持更明智的决策，同时维护其必需的治理与管控。” Denodo 在 AWS 及其他企业环境（包括本地系统和第三方云平台）中提供受治理的信息访问与语义层。在采用 Amazon Bedrock 的架构中，该层通过设计得当的检索与应用集成，帮助 AI 智能体获取相关的企业信息。对于使用 Amazon SageMaker 构建和运营机器学习工作流的团队，受治理的数据服务可支持其访问选定的企业信息，以用于分析和模型工作流。 这一方法不要求将所有数据源整合到新的存储库中，而是允许机构在适当情况下采用逻辑访问方式，同时结合现有数据平台和必要的物理数据迁移。可复用的访问、共享的业务定义以及一致的策略可以减少重复的集成工作，帮助机构更高效地拓展分析与 AI 用例。 AWS Financial Services Technology Competency 认证旨在认可符合相关技术验证要求，并在金融服务领域取得客户成功的 AWS 合作伙伴。Denodo 与金融机构的合作涵盖银行、保险、资本市场及相关应用场景。 AWS Competency Program 可帮助客户找到具备专业技术能力且已取得客户成功成果的 AWS 合作伙伴。AWS Financial Services Technology Competency 旨在认可能够在金融机构应对不断变化的业务、技术、客户及监管要求时为其提供支持的 AWS 合作伙伴。 Denodo 为 AI 数据层厂商。屡获殊荣的 Denodo 平台为可信赖的智能体和应用提供支持，将企业数据转化为可靠的洞察，助力数据分析与自助式服务。全球各地的组织将 Denodo 与其数据湖仓结合使用，从而在极短时间内提供满足 AI 和业务需求的数据，实现洞察速度最高提升 4 倍、投资回报率达 345%，以及性能提升 10 倍。 pr@denodo.com
 
 该认证彰显了 Denodo 的技术专长及其在金融服务领域的客户成功经验，可帮助金融机构将受治理的企业数据与业务背景引入 AWS 的 AI 与分析项目中
 
-加利福尼亚州帕洛阿尔托, Dec 11 (Bernama) -- AI 数据层 公司 Denodo 宣布，其已获得 Amazon Web Services (AWS) Financial Services Technology Competency 认证。该认证认定 Denodo 为 AWS 合作伙伴，具备经证实的技术专长和客户成功经验，能够为金融服务机构提供支持。
-
-IDC 的 Stewart Bond 表示：“金融服务机构正在加速推进云、数据和 AI 项目，同时还必须满足安全、治理、监管合规和运营韧性方面的严格要求。AWS 可提供支持这一转型所需的基础设施与 AI 服务，而 Denodo 则可帮助各机构连接分散的企业信息，并通过受治理的数据服务提供这些信息。这些能力相辅相成，因为成功的 AI 项目不仅依赖于强大的技术，还依赖于对可信信息的获取，以及支持可靠决策所需的业务背景。”
-
-银行、保险公司、资本市场公司及支付服务提供商正在对技术环境进行现代化改造，同时维持对安全、治理、合规及运营韧性的严格要求。支撑这些举措所需的信息涵盖核心银行与核心保险平台、数字银行渠道、保单与理赔系统、交易与风险应用、数据湖仓、SaaS 服务以及外部信息提供商。在不引入非必要的数据副本或碎片化管控的前提下，如何使这些信息可用于业务决策和 AI，已成为一项关键课题。
-
-Denodo 通过逻辑数据管理方法，帮助金融机构在这些环境中实现信息的访问、集成与治理。Denodo 可与 AWS 服务协同工作，为分析应用和 AI 系统提供可复用、受治理的数据服务及相关业务背景，同时使各机构能够在现有投资基础上继续发展。
-
-“金融机构需要的不仅仅是更多数据或更多的 AI 能力。他们需要的是能够在复杂环境中安全、一致地使用的可信业务信息，”Denodo 执行副总裁 Suresh Chandrasekaran 表示。“获得 AWS Financial Services Technology Competency 认证，体现了我们在这一要求严苛的行业中所具备的技术专长、领域知识和客户成功经验。我们帮助金融机构将分散的信息连接起来，建立分析与 AI 所需的业务背景，支持更明智的决策，同时维护其必需的治理与管控。”
-
-Denodo 如何补充 AWS 服务
-
-Denodo 在 AWS 及其他企业环境（包括本地系统和第三方云平台）中提供受治理的信息访问与语义层。在采用 Amazon Bedrock 的架构中，该层通过设计得当的检索与应用集成，帮助 AI 智能体获取相关的企业信息。对于使用 Amazon SageMaker 构建和运营机器学习工作流的团队，受治理的数据服务可支持其访问选定的企业信息，以用于分析和模型工作流。
-
-这一方法不要求将所有数据源整合到新的存储库中，而是允许机构在适当情况下采用逻辑访问方式，同时结合现有数据平台和必要的物理数据迁移。可复用的访问、共享的业务定义以及一致的策略可以减少重复的集成工作，帮助机构更高效地拓展分析与 AI 用例。
-
-获得认证，彰显金融服务领域经验
-
-AWS Financial Services Technology Competency 认证旨在认可符合相关技术验证要求，并在金融服务领域取得客户成功的 AWS 合作伙伴。Denodo 与金融机构的合作涵盖银行、保险、资本市场及相关应用场景。
+加利福尼亚州帕洛阿尔托, Dec 11 (Bernama) --
 
 关于 AWS Financial Services Technology Competency
 
-AWS Competency Program 可帮助客户找到具备专业技术能力且已取得客户成功成果的 AWS 合作伙伴。AWS Financial Services Technology Competency 旨在认可能够在金融机构应对不断变化的业务、技术、客户及监管要求时为其提供支持的 AWS 合作伙伴。
-
-关于 Denodo
-
-Denodo 为 AI 数据层厂商。屡获殊荣的 Denodo 平台为可信赖的智能体和应用提供支持，将企业数据转化为可靠的洞察，助力数据分析与自助式服务。全球各地的组织将 Denodo 与其数据湖仓结合使用，从而在极短时间内提供满足 AI 和业务需求的数据，实现洞察速度最高提升 4 倍、投资回报率达 345%，以及性能提升 10 倍。
-
-媒体联系人
-
-pr@denodo.com
-
 SOURCE: Denodo Technologies Inc. (“Denodo”)
 
---BERNAMA
+RelatedNews Recommended
+
+AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
+
+砂盟挺团结政府至任期届满 · 阿都卡林：政治稳定利招资
+
+政府资讯传达求浅白 · 法米：明年强化沟通
+
+標籤：news malaysia
