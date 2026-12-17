@@ -74,7 +74,22 @@ _TRANSFORM_SEG_RE = re.compile(r"^(?:s--[^/]+--)$")
 _CLOUDINARY_VERSION_RE = re.compile(r"^v\d+$", re.IGNORECASE)
 _THUMBOR_SEG_RE = re.compile(r"^(?:unsafe|smart|fit-in|filters:.+)$", re.IGNORECASE)
 _SIZE_SEG_RE = re.compile(r"^\d{1,5}x\d{1,5}$", re.IGNORECASE)
-_BLOGGER_SEG_RE = re.compile(r"^(?:s\d+|[wh]\d+(?:-[wh]\d+)*(?:-[a-z0-9-]+)*)$", re.IGNORECASE)
+def _is_blogger_segment(value):
+    """Validate Blogger image-size segments without ambiguous regular-expression backtracking."""
+    if len(value) >= 2 and value[0] == "s" and value[1:].isascii() and value[1:].isdigit():
+        return True
+    if len(value) < 2 or value[0] not in ("w", "h"):
+        return False
+    pos = 1
+    while pos < len(value) and value[pos].isascii() and value[pos].isdigit():
+        pos += 1
+    if pos == 1:
+        return False
+    if pos == len(value):
+        return True
+    if value[pos] != "-":
+        return False
+    return all(ch == "-" or (ch.isascii() and ch.isalnum()) for ch in value[pos:])
 _WP_SIZE_FILE_RE = re.compile(r"^(.+?)-\d{2,5}x\d{2,5}(\.(?:jpe?g|png|webp|gif|avif))$", re.IGNORECASE)
 _WP_SCALED_FILE_RE = re.compile(r"^(.+?)-scaled(\.(?:jpe?g|png|webp|gif|avif))$", re.IGNORECASE)
 _SPATIE_FILE_RE = re.compile(r"^(.+?)-[a-z][a-z0-9_]*(\.(?:jpe?g|png|webp|gif|avif))$", re.IGNORECASE)
@@ -238,7 +253,7 @@ def strip_image_transforms(url):
             i += 1
             continue
         if is_blogger:
-            if _BLOGGER_SEG_RE.match(low):
+            if _is_blogger_segment(low):
                 i += 1
                 continue
             if "=" in seg:
