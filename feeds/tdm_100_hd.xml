@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-17T23:42:00+00:00</updated>
+  <updated>2026-12-18T06:07:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -243,6 +243,28 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1273908"/>
     <published>2026-12-17T19:33:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1274115</id>
+    <title>治安警上週檢控77宗行人違規</title>
+    <updated>2026-12-18T06:07:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4b79eed6e43ba8e2e25a9b8f72d16790.jpg&q=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbbd340d243c2ca19cb9fdededdac57c6.jpg&q=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe33d3edd1007b025daa4a566bf8e71a9.jpg&q=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2061375fc2c9f21c2b29743b3076f5a3.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 治安警上週一至週日 (7至13日) 在各區共檢控 77宗行人違規。
+</p>
+<p>治安警呼籲使用行人過路設施橫過車行道，切勿胡亂橫過馬路或作出阻礙交通的行為，若違反《道路交通法》規定，可被科處 300元罰款。駕駛者行車時亦應時刻留意路面狀況，共建安全道路環境。 (何嘉敏  歐婉姍)<br/>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1274115"/>
+    <published>2026-12-18T06:07:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1274112</id>
@@ -1982,23 +2004,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1273722"/>
     <published>2026-12-17T10:05:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1273713</id>
-    <title>德科斯獲任命為歐洲央行下任行長</title>
-    <updated>2026-12-17T16:41:58.576814+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fac84ed2bb621c5f438529f80ba9b9671.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 歐洲理事會宣布，任命現任國際清算銀行總經理、前西班牙央行行長德科斯，為歐洲央行下一任行長。
-</p>
-<p>現年 55歲的德科斯將於明年 (2027年) 2月初，接替現任行長拉加德，任期 8年，不得連任，並將於 3月主持首次貨幣政策會議。德科斯曾於 2018至 2024年擔任西班牙央行行長，去年 7月起出任國際清算銀行總經理。
-</p>
-<p>歐洲理事會同時任命法國經濟學家布納，以及德國經濟學家布倫納邁爾，出任歐洲央行執行委員會成員。布倫納邁爾將於明年 5月底接任首席經濟學家。 (歐婉姍  梁舒婷)<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1273713"/>
-    <published>2026-12-17T09:55:00+00:00</published>
   </entry>
 </feed>

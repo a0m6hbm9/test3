@@ -1,3 +1,43 @@
+### Man and woman charged with murder of five-year-old boy
+
+*2026-12-17 22:10｜Nakita Jager*
+
+A 29-year-old man and 33-year-old woman will appear before bail court today, charged with the murder of a five-year-old boy.
+
+標籤：Police、Courts
+
+
+---
+### Archaeologist warns additional 375,000 rock images damaged by Pilbara industry
+
+*2026-12-17 22:04｜Alistair Bates*
+
+Ken Mulvaney has spent four decades researching the ancient rock art of Murujuga. He says a $30 million government study of the damage by heavy industry got it wrong.
+
+標籤：Mining Environmental Issues、Environmental Impacts、Oil and Gas
+
+
+---
+### Victorian council's decision to stop aged care services labelled 'cowardly'
+
+*2026-12-17 21:43｜Margaret Paul*
+
+More than 50 Victorian local governments have pulled out of offering aged care services in the past five years.
+
+標籤：Aged Care、Local Government
+
+
+---
+### One month on, local MP wants answers on major power outage
+
+*2026-12-17 21:39｜Jodie Hamilton*
+
+One month on, questions remain about how three new electricity towers failed, leaving 24,000 customers without power.
+
+標籤：Electricity Production and Distribution、Extreme Weather Events、Agriculture
+
+
+---
 ### The battle between a colonial name and an ancient one
 
 *2026-12-17 21:21｜Nikki Sorbello*
@@ -205,43 +245,3 @@ Its congregation has been gone for nearly a year, and it is still not clear what
 Alisha's former boss, Fortunato "Frank" Bruzzese, was sentenced to five months behind bars after pleading guilty to sexual assault charges, in a "rare" result for migrant women.
 
 標籤：Courts、Sexual Offences
-
-
----
-### High in the Himalayas, China's next mega hydro facility takes shape
-
-*2026-12-17 18:43｜Mark Doman and Katia Shatoba*
-
-Using new satellite images, drone footage and expert interviews, ABC News pieces together one of the clearest pictures to date of what for years has been a highly secretive energy project.
-
-標籤：Hydro Energy、World Politics
-
-
----
-### Gaza baby delivered with shrapnel wounds remains in critical condition
-
-*2026-12-17 18:39｜Matthew Doran and Cherine Yazbeck*
-
-A baby delivered by emergency C-section in Gaza after his mother was killed in what local authorities said was an Israeli air strike remains in a critical condition in hospital, with fears he has suffered brain damage.
-
-標籤：Unrest, Conflict and War、World Politics
-
-
----
-### Historic trees in Tasmanian town intentionally poisoned, council fears
-
-*2026-12-17 18:36｜Hayden Smith*
-
-Three plane trees on Westbury's main road are not expected to survive what the local council says was a "suspected deliberate poisoning".
-
-標籤：Trees、Crime
-
-
----
-### Greedy python ends up at island vet after biting off more than it can chew
-
-*2026-12-17 18:30｜Kirrin McKechnie and Lucy Loram*
-
-No two days are the same at the Straddie vet clinic, but wrangling a seriously injured carpet python is an unexpected challenge.
-
-標籤：Veterinary Medicine、Animals、Endangered and Protected Species

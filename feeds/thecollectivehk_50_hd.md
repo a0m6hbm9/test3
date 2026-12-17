@@ -252,6 +252,8 @@ AI 再彈出第二次認證，這次彈出花旗銀行，網頁有一堆花旗�
 
 X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁庭競爭，另一方面未開拓小市民和中小企的調解市場，「眼見依間機構浪費納稅人錢咁長時間，我實在擔心又無奈」。記者曾以電話及電郵向一邦主席蘇紹聰查詢，截稿前未獲回覆。
 
+<div align="center"><img src="http://web.archive.org/web/20261217192437im_/https://thecollectivehk.com/wp-content/uploads/2026/12/20260327%E4%BC%81%E6%A5%AD%E5%87%BA%E6%B5%B7-1024x683.jpeg"></div>
+
 一邦名冊上的調解員批評公司定位高不成低不就，引主席蘇紹聰（右二）曾批評郵局連年虧損，質疑一邦會否成「第二個郵局」，強調管理層要改善經營策略。（一邦相片）
 
 擁有法律背景的 Y 小姐亦曾在一邦義務接手一宗滲水案，她無使用電子設備協助調解，而是面對面洽談，經過 3 小時調解說服客戶撤回小額錢債審裁處的訴訟，雙方和解節省法律成本。她認為，一邦依賴調解員做「免費勞工」，加上疫情後網上調解需求不大，一邦的市場受眾有限。
@@ -294,7 +296,7 @@ X 形容一邦定位「高不成、低不就」，一方面未能與大型仲裁
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261216115925im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261217192437im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
 
 標籤：一邦、調解之都
 

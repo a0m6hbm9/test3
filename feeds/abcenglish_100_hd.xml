@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T21:21:27+00:00</updated>
+  <updated>2026-12-17T22:10:48+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,68 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/man-woman-charged-with-murder-of-5-year-old-in-grafton/107515026</id>
+    <title>Man and woman charged with murder of five-year-old boy</title>
+    <updated>2026-12-17T22:10:48+00:00</updated>
+    <author>
+      <name>Nakita Jager</name>
+    </author>
+    <content type="html"><![CDATA[<p>A 29-year-old man and 33-year-old woman will appear before bail court today, charged with the murder of a five-year-old boy.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/man-woman-charged-with-murder-of-5-year-old-in-grafton/107515026"/>
+    <summary>A 29-year-old man and 33-year-old woman will appear before bail court today, charged with the murder of a five-year-old boy.</summary>
+    <category term="Police"/>
+    <category term="Courts"/>
+    <published>2026-12-17T22:10:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/archeologist-warns-rock-carvings-impacted-industrial-emissions/107514338</id>
+    <title>Archaeologist warns additional 375,000 rock images damaged by Pilbara industry</title>
+    <updated>2026-12-17T22:04:18+00:00</updated>
+    <author>
+      <name>Alistair Bates</name>
+    </author>
+    <content type="html"><![CDATA[<p>Ken Mulvaney has spent four decades researching the ancient rock art of Murujuga. He says a $30 million government study of the damage by heavy industry got it wrong.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/archeologist-warns-rock-carvings-impacted-industrial-emissions/107514338"/>
+    <summary>Ken Mulvaney has spent four decades researching the ancient rock art of Murujuga. He says a $30 million government study of the damage by heavy industry got it wrong.</summary>
+    <category term="Mining Environmental Issues"/>
+    <category term="Environmental Impacts"/>
+    <category term="Oil and Gas"/>
+    <published>2026-12-17T22:04:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/melton-aged-care-services-stopped-federal-reform/107512776</id>
+    <title>Victorian council's decision to stop aged care services labelled 'cowardly'</title>
+    <updated>2026-12-17T21:43:50+00:00</updated>
+    <author>
+      <name>Margaret Paul</name>
+    </author>
+    <content type="html"><![CDATA[<p>More than 50 Victorian local governments have pulled out of offering aged care services in the past five years.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/melton-aged-care-services-stopped-federal-reform/107512776"/>
+    <summary>More than 50 Victorian local governments have pulled out of offering aged care services in the past five years.</summary>
+    <category term="Aged Care"/>
+    <category term="Local Government"/>
+    <published>2026-12-17T21:43:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/eyre-peninsula-power-outage-report/107507284</id>
+    <title>One month on, local MP wants answers on major power outage</title>
+    <updated>2026-12-17T21:39:34+00:00</updated>
+    <author>
+      <name>Jodie Hamilton</name>
+    </author>
+    <content type="html"><![CDATA[<p>One month on, questions remain about how three new electricity towers failed, leaving 24,000 customers without power.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/eyre-peninsula-power-outage-report/107507284"/>
+    <summary>One month on, questions remain about how three new electricity towers failed, leaving 24,000 customers without power.</summary>
+    <category term="Electricity Production and Distribution"/>
+    <category term="Extreme Weather Events"/>
+    <category term="Agriculture"/>
+    <published>2026-12-17T21:39:34+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/government-and-traditional-owners-face-off-over-island-name/107507280</id>
     <title>The battle between a colonial name and an ancient one</title>
@@ -339,66 +401,5 @@
     <category term="Courts"/>
     <category term="Sexual Offences"/>
     <published>2026-12-17T19:01:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/satellites-show-chinas-mega-hydro-facility-yarlung-tsangpo/107500860</id>
-    <title>High in the Himalayas, China's next mega hydro facility takes shape</title>
-    <updated>2026-12-17T18:43:53+00:00</updated>
-    <author>
-      <name>Mark Doman and Katia Shatoba</name>
-    </author>
-    <content type="html"><![CDATA[<p>Using new satellite images, drone footage and expert interviews, ABC News pieces together one of the clearest pictures to date of what for years has been a highly secretive energy project.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/satellites-show-chinas-mega-hydro-facility-yarlung-tsangpo/107500860"/>
-    <summary>Using new satellite images, drone footage and expert interviews, ABC News pieces together one of the clearest pictures to date of what for years has been a highly secretive energy project.</summary>
-    <category term="Hydro Energy"/>
-    <category term="World Politics"/>
-    <published>2026-12-17T18:43:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/baby-born-in-gaza-after-mother-s-death-in-critical-condition/107511100</id>
-    <title>Gaza baby delivered with shrapnel wounds remains in critical condition</title>
-    <updated>2026-12-17T18:39:28+00:00</updated>
-    <author>
-      <name>Matthew Doran and Cherine Yazbeck</name>
-    </author>
-    <content type="html"><![CDATA[<p>A baby delivered by emergency C-section in Gaza after his mother was killed in what local authorities said was an Israeli air strike remains in a critical condition in hospital, with fears he has suffered brain damage.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/baby-born-in-gaza-after-mother-s-death-in-critical-condition/107511100"/>
-    <summary>A baby delivered by emergency C-section in Gaza after his mother was killed in what local authorities said was an Israeli air strike remains in a critical condition in hospital, with fears he has suffered brain damage.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <category term="World Politics"/>
-    <published>2026-12-17T18:39:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/westbury-plane-trees-suspected-deliberate-poisoning/107510790</id>
-    <title>Historic trees in Tasmanian town intentionally poisoned, council fears</title>
-    <updated>2026-12-17T18:36:49+00:00</updated>
-    <author>
-      <name>Hayden Smith</name>
-    </author>
-    <content type="html"><![CDATA[<p>Three plane trees on Westbury's main road are not expected to survive what the local council says was a "suspected deliberate poisoning".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/westbury-plane-trees-suspected-deliberate-poisoning/107510790"/>
-    <summary>Three plane trees on Westbury's main road are not expected to survive what the local council says was a "suspected deliberate poisoning".</summary>
-    <category term="Trees"/>
-    <category term="Crime"/>
-    <published>2026-12-17T18:36:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/straddie-vet-clinic-treats-pets-pythons-and-wildlife/107446404</id>
-    <title>Greedy python ends up at island vet after biting off more than it can chew</title>
-    <updated>2026-12-17T18:30:00+00:00</updated>
-    <author>
-      <name>Kirrin McKechnie and Lucy Loram</name>
-    </author>
-    <content type="html"><![CDATA[<p>No two days are the same at the Straddie vet clinic, but wrangling a seriously injured carpet python is an unexpected challenge.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/straddie-vet-clinic-treats-pets-pythons-and-wildlife/107446404"/>
-    <summary>No two days are the same at the Straddie vet clinic, but wrangling a seriously injured carpet python is an unexpected challenge.</summary>
-    <category term="Veterinary Medicine"/>
-    <category term="Animals"/>
-    <category term="Endangered and Protected Species"/>
-    <published>2026-12-17T18:30:00+00:00</published>
   </entry>
 </feed>

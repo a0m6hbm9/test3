@@ -350,16 +350,6 @@
 
 
 ---
-### 乌兹别克斯坦总统抵达美国
-
-*2026-12-12 06:00｜Sherzod Isayev*
-
-乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫携夫人抵达迈阿密市进行工作访问。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F18%2F09%2F51%2FjRhyUX9lmQjSvNQ03IUR4fqBeMHCtfid_low.jpg&q=75" alt="乌兹别克斯坦共和国总统到达华盛顿"></div><p align="center"><em>乌兹别克斯坦共和国总统到达华盛顿</em></p>
-
-
----
 ### 俄罗斯空军基地遭到大规模袭击
 
 *2025-06-02 08:30｜Sherzod Isayev*
@@ -367,6 +357,16 @@
 6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F21%2F12%2F36%2FU1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg&q=75" alt="基辅是否加大了对莫斯科的攻势？"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
+
+
+---
+### 乌兹别克斯坦总统抵达美国
+
+*2026-12-12 06:00｜Sherzod Isayev*
+
+乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫携夫人抵达迈阿密市进行工作访问。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F18%2F09%2F51%2FjRhyUX9lmQjSvNQ03IUR4fqBeMHCtfid_low.jpg&q=75" alt="乌兹别克斯坦共和国总统到达华盛顿"></div><p align="center"><em>乌兹别克斯坦共和国总统到达华盛顿</em></p>
 
 
 ---
@@ -380,6 +380,18 @@
 
 
 ---
+### 共同努力，变革咸海地区的水资源治理
+
+*2026-03-02 14:05｜Sherzod Isayev*
+
+在水资源部举行的签约仪式标志着联合国开发计划署新的里程碑式项目“加强咸海地区水资源治理和应对气候变化的能力”正式启动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F22%2F19%2F33%2Fegqj8wO8NN7fpOv0jkxN2FQI1bIWQFVr_low.jpg&q=75" alt="乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话"></div>
+
+乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话
+
+
+---
 ### 废物处理项目介绍
 
 *2025-08-14 20:15｜Sherzod Isayev*
@@ -389,18 +401,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F14%2F13%2F51%2FfbG8SEae3eGC4Rx931KA7YFkMbqWwRWi_low.jpg&q=75" alt="乌兹别克斯坦将建立一个高科技产业集群，用于处理工业废料"></div>
 
 乌兹别克斯坦将建立一个高科技产业集群，用于处理工业废料
-
-
----
-### 《经济学人》公布2027年预测
-
-*2026-11-18 16:15｜Sherzod Isayev*
-
-英国《经济学人》杂志出版了传统的年度特刊，汇总了对2027年将发生的重要全球事件的预测。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F04%2F25%2F12%2F53%2FCyz3FrugdWT9p8NRmKGhxkdN7lWfbk0U_low.jpg&q=75" alt="《经济学人》提醒我们距离特朗普任期结束还有多少天"></div>
-
-《经济学人》提醒我们距离特朗普任期结束还有多少天
 
 
 ---

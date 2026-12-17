@@ -182,6 +182,24 @@
 
 
 ---
+### 治安警上週檢控77宗行人違規
+
+*2026-12-18 06:07｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4b79eed6e43ba8e2e25a9b8f72d16790.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbbd340d243c2ca19cb9fdededdac57c6.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe33d3edd1007b025daa4a566bf8e71a9.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2061375fc2c9f21c2b29743b3076f5a3.jpg&q=75"></div>
+
+(澳門電台消息) 治安警上週一至週日 (7至13日) 在各區共檢控 77宗行人違規。
+
+治安警呼籲使用行人過路設施橫過車行道，切勿胡亂橫過馬路或作出阻礙交通的行為，若違反《道路交通法》規定，可被科處 300元罰款。駕駛者行車時亦應時刻留意路面狀況，共建安全道路環境。 (何嘉敏 歐婉姍)
+
+
+---
 ### 菲副總統律師團隊稱可能就彈劾向最高院上訴
 
 *2026-12-17 23:42｜澳廣視 TDM（澳門廣播電視）*
@@ -1485,17 +1503,3 @@ Woolworths本月 (12月) 兩度遭黑客攻擊，據報約 1,400萬名澳洲客�
 新會港國際碼頭船舶計劃經理黃淼：“此次從烏干達進口的咖啡豆，是新會港首次進口的一個新起點，同時也是打造江門咖啡豆以後的雙通道常態化的通道。”
 
 目前新會咖啡烘焙產業年產能超過五千噸，佔江門全市一半以上。當地將以貿易帶動烘焙加工與器具製造業發展，為江門打造粵港澳大灣區咖啡產業核心城市提供支撐。
-
-
----
-### 德科斯獲任命為歐洲央行下任行長
-
-*2026-12-17 09:55｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fac84ed2bb621c5f438529f80ba9b9671.jpg&q=75"></div>
-
-(澳門電台消息) 歐洲理事會宣布，任命現任國際清算銀行總經理、前西班牙央行行長德科斯，為歐洲央行下一任行長。
-
-現年 55歲的德科斯將於明年 (2027年) 2月初，接替現任行長拉加德，任期 8年，不得連任，並將於 3月主持首次貨幣政策會議。德科斯曾於 2018至 2024年擔任西班牙央行行長，去年 7月起出任國際清算銀行總經理。
-
-歐洲理事會同時任命法國經濟學家布納，以及德國經濟學家布倫納邁爾，出任歐洲央行執行委員會成員。布倫納邁爾將於明年 5月底接任首席經濟學家。 (歐婉姍 梁舒婷)
