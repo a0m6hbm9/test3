@@ -1,3 +1,23 @@
+### Breaking: Philippines Senate convicts vice-president over unexplained wealth
+
+*2026-12-17 09:15｜Tim Swanston*
+
+The Philippines Senate has convicted Vice-President Sara Duterte, crushing her bid to become president in 2028.
+
+標籤：Courts、World Politics
+
+
+---
+### Carey's keeping elevates Australia when its bowling couldn't in Adelaide
+
+*2026-12-17 08:47｜Russell Jackson*
+
+On another day of hard graft for the Australian bowling unit, Alex Carey shows that wicketkeepers can be difference-makers too.
+
+標籤：Cricket、Sport
+
+
+---
 ### Controversial Whalers Way rocket site on Eyre Peninsula set for take-off
 
 *2026-12-17 08:20｜Jodie Hamilton*
@@ -225,23 +245,3 @@ Newcastle are set to lose Jacob Saifiti in free agency but the Knights are also 
 Apostle Alexi Broikos, the youngest offender arrested as part of Operation Ironside, has been jailed for distributing encrypted devices to Comanchero members.
 
 標籤：Courts
-
-
----
-### Shop workers stunned as thieves walk out with $1k worth of perfume
-
-*2026-12-17 04:46*
-
-The pair could be seen openly filling up bags of perfume right in front of staff.
-
-標籤：Crime、Crime Prevention、Retail Industry
-
-
----
-### SA students renovate housing trust property to learn trade skills
-
-*2026-12-17 04:39｜Clem Stanley*
-
-Year 11 students in Whyalla renovate a property for the SA Housing Trust, learning trades in the process.
-
-標籤：Apprenticeships、Work、Construction and Real Estate Industry

@@ -1,3 +1,13 @@
+### Philippine VP Sara Duterte impeached by Senate, ousted from office
+
+*2026-12-17 09:14*
+
+Vice President Sara Duterte faced impeachment over alleged accumulation of unexplained wealth. The move makes Duterte ineligible to be the next president of the Philippines.
+
+標籤：News
+
+
+---
 ### Why German cities want drivers to pay more for parking
 
 *2026-12-17 08:25*
@@ -985,13 +995,3 @@ Netflix has been slapped with a huge fine for a joke about the short penis of Mi
 The NBA is pushing a €10-billion plan to aid development of a European league by 2027 — but opposition from EuroLeague, skeptical economists and an unclear format raise serious doubts over its prospects.
 
 標籤：Sports
-
-
----
-### Warren Buffett: Oracle of Omaha dies
-
-*2026-12-02 00:26*
-
-US business magnate Warren Buffett was one of the world's most successful investors. His fans loved him for his inspiring quotes and fondly called him the "Oracle of Omaha." Buffett died at the age of 96.
-
-標籤：Business

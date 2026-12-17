@@ -4,6 +4,12 @@
 
 吳克群出席中國文聯 政院：若違法且傷害台灣不會寬容 【江芮敏／苗栗市四縣腔】藝人吳克群以「正式代表」身分出席中國文聯、中國作協全國代表大會，引發爭議。行政院今天表示，吳克群行為如果違法且傷害中華民國台灣，政府不樂見也不會寬容，會依法裁處；陸委會也表示，此案正進行跨部會協商討論，會有適當處理。行政院發言人李慧芝今天表示，...
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-5b79b6d2ffa8ab0447316d67e4f660ca.webp&q=75"></div>
 
 【江芮敏／苗栗市四縣腔】藝人吳克群以「正式代表」身分出席中國文聯、中國作協全國代表大會，引發爭議。行政院今天表示，吳克群行為如果違法且傷害中華民國台灣，政府不樂見也不會寬容，會依法裁處；陸委會也表示，此案正進行跨部會協商討論，會有適當處理。行政院發言人李慧芝今天表示，台灣是自由民主的國家，政府也支持健康有序的交流，但如果有違反兩岸人民關係條例的行為，特別是還傷害中華民國台灣，政府不樂見也不會寬容，相關機關都會依法裁處。陸委會文教處副處長陳威豪說明，依照「兩岸人民關係條例」第33條規定，民眾不可以擔任經公告禁止所列的中國大陸黨政軍跟具政治性的機關團體職務或成員，吳克群案牽涉的中國文聯、作協2個單位都明文在禁止公告中，列於禁止擔任的中國大陸具政治性機關團體。李靜慧強調，台灣是法治國家，任何人如果有違反法令的行為，不論身分是什麼，就是依法辦理。 (中央社)
@@ -100,6 +106,12 @@
 
 115年下半年電價不調整 經部支持民生電價凍漲至117年1月 【宋涵葳／臺中東勢大埔腔】經濟部昨天召開今年第3次電價費率審議會，考量立法院日前已通過台電撥補711億元，決議115年下半年電價不調整，維持平均電價為每度3.7823元（未稅），即住宅用電每度2.89元（含稅），工業用電每度4.27元（含稅）。針對立法院通過...
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-a2eb6435cbf72e653f5064d05b37d4ab.webp&q=75"></div>
 
 【宋涵葳／臺中東勢大埔腔】經濟部昨天召開今年第3次電價費率審議會，考量立法院日前已通過台電撥補711億元，決議115年下半年電價不調整，維持平均電價為每度3.7823元（未稅），即住宅用電每度2.89元（含稅），工業用電每度4.27元（含稅）。針對立法院通過撥補的主決議，要求117年1月前，保障民生用電不漲價，經濟部表示已承諾支持，未來也將於明年2次的電價審議委員會中表達此立場。 針對未來油價是否再調漲，經濟部次長賴建信指出，今年95無鉛汽油最高點為每公升33.9元，希望明年油價不會高於今年最高值。 (中央社)
@@ -123,6 +135,12 @@
 ### 【易誤解】川普與習近平在G20期間談台灣？點名賴清德？混淆中方轉述與川普的公開發言
 
 *2026-12-17 04:00｜MyGoPen事實查證網站*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1797433082023.webp&q=75"></div>
 
@@ -219,6 +237,12 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 *2026-12-16 18:05｜朱品諭*
 
 高雄跨年晚會31日登場 周邊道路交通管制 【朱品諭／高雄美濃四縣腔】市府交通局新聞稿說明，配合「2027年高雄跨年晚會」在夢時代前時代大道舉行，21日上午6時起，時代大道將階段性封閉進行交通管制，活動晚會當日，復興四路（含）以南、舊凱旋四路（含）以北、中山三路（不含）以西、成功二路（含）以東的道路，自下午3時起將啟動分...
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-88bf5643581da7f6885ada045e0d0525.webp&q=75"></div>
 
@@ -337,6 +361,8 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 ### 解決新竹塞車！經國大橋將增匝道、汽機車分流　拚2029年8月完工
 
 *2026-12-15 17:33｜廖文琪*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-1-2.webp&q=75"></div>
 
@@ -580,6 +606,12 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 *2026-12-14 18:29｜蔡依璇*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1-2.webp&q=75"></div>
 
 【生活中心／綜合報導】客家電視台推出全新運動實境節目《人生撞走 MAP ME OUT》，以「定向越野」為主題，集結金牌國手林郁婷、文姿云、羅嘉翎，以及楊一展、黃河、曹佑寧、夏騰宏、賈斯汀等9位選手，在禁用導航的情況下，僅憑地圖與指北針尋找目標，考驗體力、判斷力與團隊默契。節目深入台灣山海及客庄秘境，記錄選手在挑戰中突破自我、探索在地文化，預計明年播出。
@@ -607,6 +639,12 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 ### 《野蓮鳥歸來吔》畫下美濃野蓮田共好　水雉從「害鳥」變生態明星
 
 *2026-12-14 14:53｜蔡依璇*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1-1.webp&q=75"></div>
 
@@ -648,6 +686,10 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 
 *2026-12-14 08:11｜更新：2026-12-14 18:58｜李宥妍*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-2026-1.webp&q=75"></div>
 
 【李宥妍／台北報導】《吳濁流全集》問世，《文訊》出版社13日邀請政治大學台灣文學研究所特聘教授吳佩珍、作家朱宥勳在台北紀州庵文學森林對談，提及鐵血詩人吳濁流在創作中看重「記錄歷史事件」更勝文學成就的取捨，並帶領參與者從私人書簡看吳老與台灣文學之母鍾肇政的互動及其背後時代意義。
@@ -681,6 +723,12 @@ Wong, D. T. K. (2021). Sustaining the Hakka Chinese identity in Sabah: The role 
 ### 【錯誤】川普下令將梁傑財案涉案3名青少年的父母驅逐出境？虛構內容！訊息源自X假資訊帳號
 
 *2026-12-16 04:00｜MyGoPen事實查證網站*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1797330091424.webp&q=75"></div>
 
@@ -728,6 +776,12 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 *2026-12-15 18:46｜更新：2026-12-15 18:47｜李宥妍*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797324143.webp&q=75"></div>
 
 【生活中心／綜合報導】歲末迎新，農業部林業及自然保育署嘉義分署將於12月25日至27日、明年1月1日至3日舉辦「2026繽紛綠聖誕－森林祝福卡」活動，邀請民眾走進鰲鼓濕地生態展示館，運用紙材及常見植物等自然素材，親手製作獨具特色的森林祝福卡，為耶誕節增添自然氣息。
@@ -751,6 +805,12 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 ### 【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習
 
 *2026-12-15 04:00｜MyGoPen事實查證網站*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1797242021322.webp&q=75"></div>
 
@@ -792,6 +852,10 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 *2026-12-14 19:39｜蔡依璇*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1184345-0.webp&q=75"></div>
 
 【生活中心／綜合報導】毛茸茸的新同學報到！桃園市龜山區大湖非營利幼兒園認養米克斯犬「英雄」，成為桃園市首家推動校園犬認養的幼兒園，並在桃園市動物保護處協助下設置雙層門及圍籬等設施，打造專屬寵物活動空間，讓孩子透過日常互動學習尊重生命、關懷動物。
@@ -809,6 +873,12 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 ### 【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符
 
 *2026-12-12 04:00｜MyGoPen事實查證網站*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1796999789200.webp&q=75"></div>
 
@@ -872,6 +942,12 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 *2026-12-11 18:36｜簡琬真*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796985308.webp&q=75"></div>
 
 【生活中心／綜合報導】全民防災意識提升，經濟部產業發展署、台灣設計研究院今（11）天共同發表全新「台灣全民安全包」，採橘黑雙款的輕量化設計，配有隨身小包、救護巾、反光條、口哨等物品，於18日起開放全家、全聯、萬家福3大通路預購，原定價1080元，若搭配通路折扣，有機會降至千元以下。
@@ -914,6 +990,12 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 *2026-12-11 16:12｜更新：2026-12-11 20:16｜莊勝鴻*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796975292.webp&q=75"></div>
 
 【莊勝鴻／屏東報導】客家公共傳播基金會與屏東科技大學客家文化產業研究所、客家產業研究中心，及台灣師範大學文學院客語與客家文化教學研究中心，今天共同簽署「學術合作交流備忘錄」，客傳會董事長宋廷棟表示，屏科大及台師大在客家發展上都有卓著貢獻，這次簽約象徵各方展開產學合作的意願，兩校不僅能成為客傳會在學術上的後盾，客傳會也能成為學生實習合作的場域，讓客家發展能更深入都會及傳統客庄。
@@ -954,6 +1036,12 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 *2026-12-11 14:25｜廖文琪*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-1-2.webp&q=75"></div>
 
 【生活中心／綜合報導】國產的紅肉火龍果自2024年外銷日本，從17公噸成長至第2年24公噸， 農業部 再與日本茨城縣笠間台灣辦事處合作推廣優質果品，在笠間市小學試辦紅龍果供餐活動，結合介紹台灣水果 食農教育 ，盼拓展日本消費族群。
@@ -984,6 +1072,10 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 
 *2026-12-14 19:28｜蔡依璇*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-t-0.webp&q=75"></div>
 
 【生活中心／綜合報導】文化總會製作的春節特別節目《2027 WE ARE 我們的除夕夜》宣布回歸，迎接開播五週年，今年規劃10大主題單元，延續跨界共演特色，更加碼攜手總統府、中華職棒大聯盟推出國家級聯名周邊「羊年限定聯名帽T」，即日起於「台灣狼」網站開賣，節目則將於2027年2月5日晚間8時播出。
@@ -1011,6 +1103,12 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 ### 林生祥開唱揪淺堤、9m88、Leo王　高雄場將端「塵封隱藏歌單」
 
 *2026-12-11 17:55｜李宥妍*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-1-5.webp&q=75"></div>
 
@@ -1055,6 +1153,12 @@ MyGoPen 於 12 月 15 日發布的 查核報告 ，提到過 「@jimmieX07」經
 ### 動漫神曲製造機來了！日本天團FLOW攜TRASH高雄跨年開唱
 
 *2026-12-09 19:00｜簡琬真*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-1-4.webp&q=75"></div>
 
@@ -1104,6 +1208,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 竹縣經國大橋交通改善工程動土 預計118年8月完工 【戴君儒／新竹竹北海陸腔】新竹縣經國大橋交通改善工程今天舉行動土典禮，將增設匝道、汽機車道及人行自行車共用道，改善竹北與新竹市間交通壅塞問題，預計民國118年8月完工。新竹縣政府表示，經國大橋交通改善工程為縣府十大交通建設之一，工程已於今年11月16日申報開工。新竹縣...
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-6c0f84f6d9788eeabc93ef9c25131c68.webp&q=75"></div>
 
 【戴君儒／新竹竹北海陸腔】新竹縣經國大橋交通改善工程今天舉行動土典禮，將增設匝道、汽機車道及人行自行車共用道，改善竹北與新竹市間交通壅塞問題，預計民國118年8月完工。新竹縣政府表示，經國大橋交通改善工程為縣府十大交通建設之一，工程已於今年11月16日申報開工。新竹縣長楊文科說，經國大橋改善工程將串聯竹北興隆路及台68線快速道路，配合已施工的台1線替代道路，完善新竹縣市交通路網，改善科學園區通勤及區域交通問題。（中央社）
@@ -1128,6 +1238,10 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-12-01 12:09｜洪藝晅*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796098156.webp&q=75"></div>
 
 【生活中心／綜合報導】飛機上禁紙菸及電子煙已行之多年，但對「加熱菸」卻無明確規範，為確保航空器飛航及緊急逃生安全，從今天（12月1日）起，「加熱菸」於航空器上全程禁止使用；「電子煙」則維持全程禁止使用之規定，違規者依《民用航空法》第102條規定，處5年以下有期徒刑、拘役或新台幣15萬元以下罰金；致重傷者，處3年以上10年以下有期徒刑；因而致人於死者，處無期徒刑或7年以上有期徒刑。
@@ -1151,6 +1265,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 ### 羅肇錦引史料證孫中山是客家人　揭「硬頸」一詞由貶轉褒歷程
 
 *2026-12-14 14:50｜更新：2026-12-15 13:35｜蔡兆程*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-file-1797230616.webp&q=75"></div>
 
@@ -1186,6 +1306,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-12-01 11:35｜蔡依璇*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796096096.webp&q=75"></div>
 
 【客庄中心／綜合報導】新竹縣敬老卡及愛心卡再擴大使用範圍，今（1）天起新增30家農會（直銷站）、105家藥局及21家醫療院所，合計156處據點可使用敬老卡及愛心卡點數折抵，涵蓋農產品採購、保健用品及醫療掛號費，預計近10萬名長者及身障朋友受惠。
@@ -1209,6 +1335,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 *2026-12-16 16:05｜王于郡*
 
 皮克斯世界巡迴展登陸高雄 13大展間彷彿走進電影 【王于郡／南投四縣腔】「MUNDO PIXAR皮克斯世界巡迴展」今天（16日）在高雄舉行開幕典禮，皮克斯特許經營創意總監Jay Ward等人到高雄，以致敬「天外奇蹟」經典動畫電影場景的繽紛氣球禮盒揭幕儀式，為巡迴展台灣站揭開序幕。 展覽由國外原展覽製作團隊與台灣團隊共同...
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-cebf0c9d38f553f0b5f1a65e36b2d13a.webp&q=75"></div>
 
@@ -1241,6 +1373,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 ### 客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長
 
 *2026-12-11 18:47｜莊勝鴻*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796984924.webp&q=75"></div>
 
@@ -1284,6 +1422,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-12-11 17:52｜廖文琪*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-1-4.webp&q=75"></div>
 
 【生活中心／新竹報導】 新竹縣 政府今日起開放 敬老 卡、 愛心卡 「委託代買」申請，符合資格者備妥文件至戶籍所在地公所或縣府一樓聯合服務中心送件，審核通過取得專屬防偽貼紙，即可委託親友持卡至簽約合作通路採購、健保就醫時使用點數，讓長輩與身障者安全用卡，生活更為便利。
@@ -1314,6 +1458,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-12-15 18:02｜廖文琪*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797321979-e1797322679615.webp&q=75"></div>
 
 【客庄中心／綜合報導】 花蓮縣 政府今年「客家技藝人才培訓」，舉辦「客家釀醃曬」系列課程，嚴選花蓮在地物產與 縱谷 農產，將泥火山豆腐乳、鳳梨釀醬、客家 鹹豬肉 及 紅糟 肉等古早味製成10道傳統料理，透過手作發酵體驗，傳承先民惜物的 食農 智慧，更讓無添加的道地好味道融入日常餐桌。
@@ -1340,6 +1490,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-12-09 11:25｜蔡依璇*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-file-1796786723.webp&q=75"></div>
 
 【客庄中心／綜合報導】睽違16年重返苗栗的2027台灣燈會將以迪士尼動畫電影《動物方城市》（Zootopia）打造主題親子燈區，更規劃模擬車道讓大小朋友駕駛主題電動車穿梭其中，走入動畫世界；中央燈區主燈「昂首飛揚」以台灣長鬃山羊為主角並呼應羊年、兩座副燈分別為象徵苗栗生態的石虎「貓裏尋光」以及結合媽祖信仰與白海豚的「豚躍逐浪」。
@@ -1365,6 +1521,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 ### 桃園客家文化館整修19日重新開館　邀FEniX、羅文裕、黃子軒嗨唱
 
 *2026-12-09 17:16｜更新：2026-12-10 14:04｜蔡依璇*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-202619-fenix-1.webp&q=75"></div>
 
@@ -1400,6 +1562,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-12-02 18:02｜簡琬真*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-02-12.webp&q=75"></div>
 
 【客庄中心／綜合報導】花蓮人運動新去處！在花蓮市區斥資3億所建造的花蓮縣全民運動館，日前迎來開幕營運，全館為地上4層樓建築，設有溫水游泳池、體適能中心、幼兒空間、韻律教室、銀髮族與身心障礙者友善健身器材等，收費方式為泳池全票每次110元，體適能中心全票每小時60元等，營業時間也從今（2）起正式改為早上6時至晚間20時止。
@@ -1428,6 +1596,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-12-14 19:39｜更新：2026-12-15 16:30｜李宥妍*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-0-1.webp&q=75"></div>
 
 【李宥妍／桃園報導】桃園市政府客家事務局與萬能科技大學合作，今（14）天發布5道以客家粄食研發的營養午餐菜單，包括段木香菇米篩目（米苔目）、海味菜頭粄湯等，希望不同族群的年輕學子在校園內每日的午餐體驗，都有機會接觸、進而喜愛客家美食。
@@ -1451,6 +1625,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 ### 捷報！百年客庄節慶獲國際肯定　頭份四月八奪美國MUSE創意金獎
 
 *2026-12-10 17:46｜廖文琪*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-muse-1.webp&q=75"></div>
 
@@ -1484,6 +1664,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-12-10 18:04｜蔡依璇*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-file-1796897054.webp&q=75"></div>
 
 【生活中心／綜合報導】苗栗縣山邊媽祖宮將於本週六（12日）前往新北淡水，舉辦「大台北懷古贊境之旅」遶境參香活動。隊伍將以徒步方式行經淡水老街及周邊道路，全程約2.1公里，並前往參拜龍山寺、清水巖及福佑宮3間宮廟，活動期間部分路段也將開放信眾鑽轎腳。適逢假日預期將吸引大批信眾及遊客前往，淡水警分局宣布，當日下午1時至晚間7時將實施彈性交通管制，呼籲用路人提前改道，並多加利用大眾運輸工具。
@@ -1506,6 +1692,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-12-07 17:15｜簡琬真*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-218.webp&q=75"></div>
 
 【客庄中心／綜合報導】新竹縣孩子的放電新樂園！竹北市公所將占地約6600平方公尺的西區蓮花公園，改造成竹北首座森林特色公園，保留原有健康喬木，結合地形設置各式遊具，其中樹屋溜滑梯高約2層樓、長18公尺，為新竹縣最長滑梯。
@@ -1527,6 +1719,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 ### 搶救腦中風就打119！醫師：觀望、自駕送醫都是NG行為
 
 *2026-12-09 18:11｜簡琬真*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-fb.webp&q=75"></div>
 
@@ -1559,6 +1757,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 ### 淡江大橋通車後首場跨年　「20:27」施放13分14秒超廣角煙火
 
 *2026-12-07 17:42｜簡琬真*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-1-4.webp&q=75"></div>
 
@@ -1608,6 +1812,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-12-04 20:02｜更新：2026-12-05 20:02｜簡琬真*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75"></div>
 
 【簡琬真／新北報導】「從小和阿公、阿嬤、爸爸、媽媽都是講客語長大的，客家文化已經刻入身體裡。」月初才剛上任的 客家委員會 政務副主任委員徐佩鈴，今（4）天出席活動「2026後生行世界客家實習計畫」成果分享會，除了肯定青年赴海外交流，也分享個人在客委會的期待與展望。她表示，以前待在文化局、觀光局、教育局所有的經歷，好像都是為今天做準備，希望帶著這些經驗，在客委會深耕文化及觀光事務。
@@ -1631,6 +1841,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 ### 2024年不分區立委名單出爐　藍綠白囊括34席次
 
 *2024-01-16 18:39｜更新：2024-01-17 17:07｜蘇佑昇*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2-%25E8%2597%258D%25E7%25B6%25A0%25E7%2599%25BD%25E5%259B%258A%25E6%258B%25AC34%25E5%25B8%25AD%25E6%25AC%25A1-jpg.webp&q=75"></div>
 
@@ -1661,6 +1877,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 ### 台灣客社等20民團駁「兩岸和平倡議」　嚴正譴責：假和平，真統戰！
 
 *2026-11-20 20:31｜洪藝晅*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-20-1-6.webp&q=75"></div>
 
@@ -1718,6 +1940,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-01-12 18:31｜更新：2026-01-15 10:48｜李台源*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-12-1-8.webp&q=75"></div>
 
 【李台源、范修語／台北報導】財團法人客家公共傳播基金會（客傳會）今（12）天召開第三屆董事會第一次會議，會議中全體董事一致推選來自高雄美濃的資深文化工作者宋廷棟擔任董事長。宋廷棟致詞時強調，客傳會雖與客家委員會、客家電視台分屬三個單位，但「We are one」，客家語言文化面對各方挑戰，大家同一條戰線，期許未來分工合作，讓客家傳播光榮路更加光明。
@@ -1756,6 +1984,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-12-10 15:31｜蔡依璇*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75"></div>
 
 【生活中心／綜合報導】內政部統計，截至今年11月底，台灣人口數為2319萬7511人，總人口數較10月減少6489人，人口連續35個月負成長；11月新生兒為7923人，較10月減少112人，今年1至11月的新生兒共8萬5404人。
@@ -1787,6 +2021,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 ### 520新內閣／古秀妃投身客家逾30年　豐富實務歷練成出線關鍵
 
 *2024-04-19 11:56｜更新：2024-04-19 11:56｜要聞中心*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F04%2Fhakkanews.tw-2024-04-19_11-56-42_263823-jpg.webp&q=75"></div>
 
@@ -1822,6 +2062,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-08-21 12:28｜莊勝鴻*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-21-0.webp&q=75"></div>
 
 【要聞中心/綜合報導】2020年爆發的前太平洋流通投資公司負責人李恒隆，為爭奪SOGO百貨經營權行賄立委案，台灣高等法院二審今天改判現任立委陳超明、前立委徐永明無罪，前立委蘇震清、廖國棟涉案部分高院駁回上訴，仍判有期徒刑10年、8年6月，可上訴。
@@ -1843,6 +2089,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 ### 雲林縣長今驗票！查驗35萬張選票　160名警力戒備、估一週出爐
 
 *2026-12-07 14:07｜洪藝晅*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75"></div>
 
@@ -1874,6 +2126,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-12-11 14:55｜簡琬真*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796972130.webp&q=75"></div>
 
 【要聞中心／綜合報導】國軍明年教召名單出爐，近期掀起新一波資格查詢熱潮。國防部今（11）天表示，在維持現行召訓天數、召訓次數及召集年限不變前提下，將每2年施訓1次，調整為為1年1次「固定編組、連訓4年、每次14天」，強化常、後備部隊戰力銜接。
@@ -1899,6 +2157,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 ### 從金曲歌王激推到唯一全手工　「美濃粄條地圖」帶你直攻在地人私藏名單
 
 *2026-02-17 10:00｜蔡依璇*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-12-20261.webp&q=75"></div>
 
@@ -1990,6 +2254,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2022-03-24 11:45｜更新：2022-03-28 09:08｜生活中心*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F03%2Fhakka-eat-02-07-jpeg-webp.webp&q=75"></div>
 
 【生活中心/綜合報導】清明連假將至，客委會最近推出桐花時節的春遊網站「2022客庄小旅行：有閒來尞」，介紹全台客庄的新鮮事、新玩法及各地美食，其中，針對即將到來的傳統節日客家人的傳統粄食，網站上也有詳細推薦，除了一般人熟知的客家粢粑、菜包外，客家人再清明節必吃的艾粄更是美味珍品，大家可趁連假到客庄嚐嚐各式美味。
@@ -2031,6 +2301,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 ### 六堆客家美食／不是豆腐的「花生豆腐」　只要銅板價
 
 *2025-03-20 10:47｜更新：2025-03-20 11:00｜章倩萍*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-19-1.webp&q=75"></div>
 
@@ -2094,6 +2370,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-02-20 10:00｜朱愷元*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-12-20261-1.webp&q=75"></div>
 
 【朱愷元、李宥妍／南投報導】南投水里鄉不僅是通往日月潭、玉山的交通要道，更是全台聞名的「肉圓重鎮」之一，每到過年期間，水里街頭總能見到大排長龍的景象，這裡的肉圓不僅皮Q肉實，更有一種獨特的「洗碗湯」吃法。這次特別深入採訪水里最具代表性的三家肉圓店——「謝家」、「董家」與「田家」，一探各家門道，讓春節尋味之旅不踩雷！
@@ -2145,6 +2427,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 ### 「地獄罐頭」台中原客版！實測試吃魚豬醃生肉　臭酸撲鼻超美味
 
 *2022-07-14 12:22｜更新：2024-12-25 21:37｜玩樂中心*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F07%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2_%25E5%259C%25B0%25E7%258D%2584%25E7%25BD%2590%25E9%25A0%25AD_2080_4.jpg&q=75"></div>
 
@@ -2215,6 +2503,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 ### 台三線客家美食／堅守四代百年豆香　「豆腐只吃這家」
 
 *2025-03-18 14:56｜更新：2026-12-15 12:26｜蔡依璇*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-18-10-3.webp&q=75"></div>
 
@@ -2322,6 +2616,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2026-10-20 15:48｜洪藝晅*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-20-file-1792482476.webp&q=75"></div>
 
 【洪藝晅、鍾惠欣／屏東報導】「在台灣的時間，比在我的家鄉還更久。」一邊擀著麵團，一邊道出落地生根近三十年的南國歲月。54歲、來自中國廣東梅縣的丘瑞平是「阿萍早餐店」的老闆，來買早餐的顧客不分男女老少，總是熟悉地喊她一聲「阿萍」。
@@ -2414,6 +2714,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 文／梁芸齊 坐落於新竹縣峨眉鄉的悅鄉田園，沿著台三線拐進赤柯山農路即可抵達，能在此邊遠眺新竹五峰山，邊吃著全系列的苦茶油料理。悅鄉田園創辦人黃守仁為人好客、風趣，就連主廚葉曼青也是朋友帶來用餐後才認識的，因理念契合，三不五時會來餐廳調整菜餚的風味、指導菜色。後來2位討論後，將經典料理調整成現代口味的《算盤子》，並融入這...
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2_%25E5%2590%2583%25E5%2596%259D%25E5%258F%25B0%25E4%25B8%2589%25E7%25B7%259A_%25E7%25AE%2597%25E7%259B%25A4%25E5%25AD%2590-jpg.webp&q=75"></div>
 
 坐落於新竹縣峨眉鄉的悅鄉田園，沿著台三線拐進赤柯山農路即可抵達，能在此邊遠眺新竹五峰山，邊吃著全系列的苦茶油料理。悅鄉田園創辦人黃守仁為人好客、風趣，就連主廚葉曼青也是朋友帶來用餐後才認識的，因理念契合，三不五時會來餐廳調整菜餚的風味、指導菜色。後來2位討論後，將經典料理調整成現代口味的《算盤子》，並融入這次浪漫台三線藝術季的實驗廚房菜單裡。
@@ -2441,6 +2747,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 ### 客家粽隊／端午吃什麼粽？米粽、粄粽、鹼粽風味特色一次看
 
 *2024-06-07 15:29｜更新：2026-06-03 14:27｜生活中心*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_14-44-28_854086-jpg.webp&q=75"></div>
 
@@ -2496,6 +2808,12 @@ TRASH也透露，此次特別安排與FLOW攜手合作，當台灣金曲搖滾�
 
 *2024-09-05 14:43｜范修語*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F09%2Fhakkanews.tw-2024-09-05_14-25-47_453175-jpg.webp&q=75"></div>
 
 【宋佩遙、范修語／苗栗報導】出爐嘍！苗栗市幸福餅店第二代的黃家豪（Marcus）端著一盤剛出爐的「小肚臍一口凸」，現場眾人直接被排列整齊的小肚臍餅可愛爆擊，能一口吃下的大小，讓人不自覺地一口接一口。國外返鄉的Marcus，傳承爸爸40多年好手藝，讓苗栗這份經典伴手禮繼續溫暖每一位顧客的心。
@@ -2535,6 +2853,12 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 ### 金鐘61／大家都是偉大工作者！客家金鐘狂掃37項入圍　最小僅9歲
 
 *2026-10-15 22:30｜更新：2026-10-19 11:32｜簡琬真*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 【簡琬真、廖晟文／台北報導】第61屆金鐘獎客家作品共16件、橫掃37項入圍，今客家委員會舉行茶會集結廣播、戲劇、節目入圍者交流齊聚，包含大家所知得熟面孔演員，及年僅9歲的小小新演員龍步晞。客委會副主委廖育珮盛讚，「大家都是影視音的偉大工作者」，自己小時候是看歌仔戲、布袋戲學的閩南語，現在聽到後生人分享也是因為看客家電視台、聽客家廣播電台才學會客語，甚至不是客家人，所以在座都是客家傳承的文藝復興幕後功臣。
 
@@ -2608,6 +2932,12 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2026-10-06 19:29｜更新：2026-10-06 19:33｜簡琬真*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 【簡琬真、范修語、廖晟文／台北報導】客家公共傳播基金會（客傳會）、原住民族文化事業基金會（原文會）發起「交陪學母語 台灣一家親」倡議，今（6）天在台北華山文創園區舉行啟動器者會，除了三金主持人陳明珠、荒野基金會創辦人徐仁修、遠流出版公司董事長王榮文出席力挺，現場也有原住民、客語等多元音樂演出，客家公共傳播基金會董事長宋廷棟表示，台灣民主化至今已30年，「希望大家能跨族群學習對方的母語，一起用民間的力量，打造母語共和國。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-06-fan09564.webp&q=75" alt="客家公共傳播基金會董事長宋廷棟表示，發起這項運動是希望鼓勵大家，透過族群相互學習母語文化，跨出交流的第一步。范修語攝"></div><p align="center"><em>客家公共傳播基金會董事長宋廷棟表示，發起這項運動是希望鼓勵大家，透過族群相互學習母語文化，跨出交流的第一步。范修語攝</em></p>
@@ -2634,7 +2964,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-06-fan09638.webp&q=75" alt="記者會特別安排交陪奉茶對談，金鐘廣播主持人陳明珠主持（左）擔任座談主持，與荒野基金會創辦人徐仁修（中）、遠流出版公司董事長王榮文（右）分享諺語及個人經驗。范修語攝"></div><p align="center"><em>記者會特別安排交陪奉茶對談，金鐘廣播主持人陳明珠主持（左）擔任座談主持，與荒野基金會創辦人徐仁修（中）、遠流出版公司董事長王榮文（右）分享諺語及個人經驗。范修語攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-04-0-5.webp&q=75" alt="聽到哪句，你就可秒辨識他是客家人？"></div><p align="center"><em>聽到哪句，你就可秒辨識他是客家人？</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-04-0-5.webp?w=1200&ssl=1&quality=75" alt="聽到哪句，你就可秒辨識他是客家人？"></div><p align="center"><em>聽到哪句，你就可秒辨識他是客家人？</em></p>
 
 除了對談活動，現場更邀請今年榮獲第14屆世界合唱大賽三面金牌的「尼布恩合唱團」，到場演繹《布農組曲》，以世界級的多聲部和聲，展現原鄉與自然共生的生命力。
 
@@ -2655,6 +2985,12 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 ### 總統府前開市！「大FUN凱道」客庄市場百位兒童挑戰獨自買菜
 
 *2026-09-19 20:18｜更新：2026-09-23 08:57｜簡琬真*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 【簡琬真、廖晟文／台北報導】客庄市場搬上凱道啦！今天總統府及凱達格蘭大道化身孩子的週末遊樂園「大FUN凱道」，打造屬於孩童的二手市集、球類運動、書物導讀、戲水區及泡泡池等基地，即使大熱天仍有許多爸媽帶孩子到場「放電」大玩特玩。其中，場場爆滿的「客庄市場好好玩」活動共吸引120位孩童挑戰獨自買菜，孩子分享「很開心可以自己買東西、選喜歡的菜。」也有家長表示，孩子在採買過程中獲得成就感，未來也很願意一起到市場買菜。
 
@@ -2691,6 +3027,12 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 ### 客聲獎／李穎珍抱Podcast、廣播雙獎　「感謝投入客家的每個人」
 
 *2026-09-12 22:00｜更新：2026-09-14 11:31｜蔡依璇*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 【蔡依璇、廖晟文／台北報導】被視為廣播金鐘前哨戰的「客聲獎」今（12）天揭曉13項大獎，今年獲獎者呈現客家創作者的跨世代接力，從錄製2分鐘音檔得花費數小時的客語新手，到從事廣播60年的資深媒體人，所有得獎人在頒獎台上享受屬於他們的榮耀時刻！其中以Podcast、廣播雙棲入圍的李穎珍今天一口氣抱回雙獎，她激動表示，「非常開心看到這麼多創作者，一起為客家努力！」
 
@@ -2800,6 +3142,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-08-31 19:43｜更新：2026-09-01 09:56｜蔡依璇*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 【蔡依璇、洪藝晅、廖晟文／新竹報導】新竹縣新埔褒忠亭義民廟今（31）日下午舉行 放水燈 儀式，遶境隊伍帶著水燈排抵達褒忠橋旁的鳳山溪河畔，值年爐主、法師與信眾齊聚焚香、誦經、祈福，隨後將36座承載祈願的水燈緩緩推入水中，一盞盞水燈在波光粼粼的溪面上，隨點點火光順流而下，寄託著對先民與無主孤魂的追思，也祈求地方平安，並為明天登場的義民祭大典揭開序幕。
 
 「放水燈」是義民祭重要的傳統科儀之一，透過水燈引領水路孤魂循著燈火登岸，前往褒忠亭接受普渡、享用祭品。今年由大茅埔聯庄輪值，範圍涵蓋新竹縣新埔鎮巨埔、照門、鹿鳴、新北、清水、東平里及桃園市龍潭區三和、三水里等8個里。
@@ -2868,6 +3216,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-08-28 16:32｜更新：2026-08-28 18:15｜蔡依璇*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 【蔡依璇、范修語／台北報導】「市場是匯聚各種文化的地方，不只有食物，還有人與人之間的互動。」客家委員會將在9月19日「大FUN凱道」活動把客庄市場搬到總統府前廣場。客委會主委古秀妃今（28）天在宣傳記者會上化身攤販老闆與小小客人互動，幽默地喊出「玉米一根1元」、「喜歡就帶回家！」同時帶著小朋友用客語唸出菜名「包粟（bauˊ xiugˋ）」、「吊菜仔（diau coi eˋ）」，邊逛邊認識客家飲食文化。
 
 「我喜歡吃玉米！」「我要買茄子！」小客人們圍在迷你客庄市場前，你一言我一語、東看看西看看，從滿桌來自客庄產地的新鮮農產挑選喜歡的蔬菜；古秀妃則穿上圍裙、拿起麥克風吆喝，賣力替活動宣傳，歡迎小客人來買菜，認識最美味與優質的食材。
@@ -2903,6 +3257,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ### 林生祥30週年邀百合花、雷光夏助陣　經典重現《大佛普拉斯》、《陽光普照》
 
 *2026-08-24 12:43｜更新：2026-09-12 23:21｜簡琬真*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 【簡琬真／台北報導】金曲歌王林生祥出道30週年，舉辦2場「人生如電」大型演唱會，上週五在台北南港Legacy TERA舉行的台北場，邀請音樂詩人雷光夏、百合花樂團、演員莊凱勛、陳竹昇、張耀仁及頂尖爵士樂手助陣，更大篇幅演出《大佛普拉斯》、《陽光普照》、《都市開基祖》、《丟包阿公到我家》等經典電影配樂，林生祥也在演唱前受訪表示，就算音樂做了30年，心情一樣很緊張，這次主題人生如電，感受時間就像電一樣走很快，像電影鏡頭一下就轉過去。
 
@@ -2960,6 +3320,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-08-17 20:06｜更新：2026-08-19 09:46｜簡琬真*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 【簡琬真、朱愷元／桃園報導】桃園市府今年在桃園海岸舉辦地景藝術節，未料，位於新屋石滬故事館旁、全長8.7公尺高的大型巨人藝術裝置「夕陽是誰的」，日前卻發生基座遭海浪嚴重掏沙情形。《客新聞》今（17）實際走訪現場，發現該作品腳部基座已被海浪掏空約一個成人高，剩下腐蝕的鋼筋裸露，還拉上黃色封鎖線；對此，桃園市政府文化局回應，每天都會派員前去檢查確認作品本身安全，並無發現任何異狀。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-17-2-1.webp&q=75" alt="桃園地景藝術節大型巨人藝術裝置「夕陽是誰的」，現正面臨基座遭海浪嚴重掏沙情形。朱愷元攝"></div><p align="center"><em>桃園地景藝術節大型巨人藝術裝置「夕陽是誰的」，現正面臨基座遭海浪嚴重掏沙情形。朱愷元攝</em></p>
@@ -2994,7 +3360,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-17-15.webp&q=75" alt="特別前來觀賞的萬能科技大學教授蔡元謙表示，掏空並不影響觀賞，仍是目前為止最精彩的作品。朱愷元攝"></div><p align="center"><em>特別前來觀賞的萬能科技大學教授蔡元謙表示，掏空並不影響觀賞，仍是目前為止最精彩的作品。朱愷元攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-04-0-5.webp&q=75" alt="聽到哪句，你就可秒辨識他是客家人？"></div><p align="center"><em>聽到哪句，你就可秒辨識他是客家人？</em></p>
+<div align="center"><img src="https://i3.wp.com/gcs.hakkanews.tw/2026/08/2026-08-04-0-5.webp?w=1200&ssl=1&quality=75" alt="聽到哪句，你就可秒辨識他是客家人？"></div><p align="center"><em>聽到哪句，你就可秒辨識他是客家人？</em></p>
 
 文化局強調，該作品本身很堅固，會發生基座遭掏空應是受到年度大潮影響，海沙被大潮帶走的效果加劇；另文化局也表示，因作品本身結構很穩定，若運用人工填沙補填，會較為耗時、耗能。文化局也於官網公告表示，經主辦單位與藝術團隊現場評估，目前作品整體結構仍屬穩固，暫無傾倒疑慮，並提醒旅客保持安全距離、留意通行路況，及注意潮汐及海象變化。
 
@@ -3007,6 +3373,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ### 全球唯一！巴西僑胞集資蓋「客家緣樓」　養生村不分族群都能住
 
 *2026-08-16 09:22｜更新：2026-08-19 09:49｜李台源*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 【李台源、范修語／巴西聖保羅報導】南美洲客家鄉親集資興建的「客家緣樓」，在巴西當地時間14日正式剪綵落成。這座地上3層，地下設有停車場的圓形建築，最多可提供250人入住。出席剪綵的客家委員會主委古秀妃表示，客家鄉親出錢出力，集眾人的智慧與力量自主興建緣樓，完全沒有仰賴政府資助，展現客家團結精神；同場出席典禮的聖保羅州議員，對於這座養生村能夠在人口高齡化的現在，不分族群照顧到當地長者，同樣表示高度肯定。
 
@@ -3062,6 +3434,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-08-11 12:41｜更新：2026-08-12 09:30｜李台源*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 【李台源、范修語／巴拉圭東方市報導】巴拉圭邊境城市東方市的華人餐館，今（10）天夜晚響起熱烈的客語聲。客家委員會主委古秀妃出訪我國友邦巴拉圭，拜會當地台灣客家社團，當地僑胞舉辦「客家之夜」熱情歡迎。古秀妃表示，賴總統相當重視客家文化，客家鄉親不只在巴拉圭打拚，更用行動回饋當地社會，成為台灣國民外交的重要一份子，藉由此次到訪，她要向所有僑胞致上最高敬意。
 
 巴拉圭是地球上距離台灣最遙遠的國家，距離台灣約2萬公里，是台灣的「對蹠（ㄓˊ）點」。換句話說，台灣與巴拉圭這兩點，可由一條穿越地心的直線相連。其中，東方市的巴拉圭第二大城，也是巴拉圭最多台灣人的城市，早年更有「小台灣」的稱號。
@@ -3108,6 +3486,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-12-15 18:51｜廖文琪*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75"></div>
 
 【客庄中心／桃園報導】「《漢獅古影、客家風華》葉佳水傳習成果展」12日起在 桃園 龍潭 武德殿登場，展出至明年2月28日，葉佳水2022年獲公告為桃園市傳統工藝「獅頭製作」保存者，此次展覽集結3年的傳習計畫成果，展出 方口獅 、青頭獅及台灣少見的客家貔貅獅等30件作品，讓民眾深入認識傳統獅頭工藝及武獅文化內涵。
@@ -3142,6 +3526,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-12-15 12:14｜更新：2026-12-15 12:17｜林映臻*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-1-1.webp&q=75"></div>
 
 【林映臻／新北報導】客家委員會「2026後生行世界客家實習計畫」由青年自行組隊提案赴海外實習，其中「客不容緩」團隊前往馬來西亞檳城實習21天，實地走訪客家公會、廟宇及聚落，他們將田野觀察整理為網站及「檳城客跡之旅」三折頁，利用安排好的古蹟與客跡巡禮路線，讓遊客能更便利、更深度的認識檳城客家。
@@ -3173,6 +3563,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ### 到大阪教𪹚龍、赴雪梨訪移民　27後生跨足七國傳遞客家文化
 
 *2026-12-14 18:37｜更新：2026-12-15 12:17｜林映臻*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1-3.webp&q=75"></div>
 
@@ -3208,6 +3604,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-12-15 12:15｜更新：2026-12-15 12:19｜李台源*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-20261114-1.webp&q=75"></div>
 
 【要聞中心／綜合報導】國軍教育召集自明年起調整為「1年1次、每次14天」，行政院長卓榮泰今天表示，國防部會詳細的對外說明，他並要求國防部，對於應該受到召集的各種對象，應該在公平隨機的機制上，讓大家有均等公平的機會，不要偏頗。
@@ -3238,6 +3640,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-12-10 18:22｜簡琬真*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-47.webp&q=75"></div>
 
 【要聞中心／綜合報導】「面對一再想把我們推向孤立的北風，台灣人反而把自由與民主抱得更緊。」今（10）天迎來世界人權日，同時也是美麗島事件47週年，副總統蕭美琴以寓言故事《北風與太陽》比擬兩岸處境，她表示，相信凜冽的北風颳不掉我們的外衣，只有太陽的亮光能帶來溫暖。
@@ -3261,6 +3669,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ### 世界人權日頒獎藏人學者嘉洛　賴清德強調「民主沒有回頭路」
 
 *2026-12-10 14:49｜簡琬真*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-1.webp&q=75"></div>
 
@@ -3302,6 +3716,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-11-27 14:42｜洪藝晅*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-27-1-1.webp&q=75"></div>
 
 【要聞中心／綜合報導】九合一選舉與公投將於明天（28日）投、開票，中選會主委游盈隆提醒，所有候選人造勢活動須在今天晚間10時前結束，28日零時起，不得在通訊軟體、社群媒體等，為任何候選人從事競選或助選活動。中選會提醒，投票須攜帶身分證、印章、投票通知單等「投票三寶」，年滿18歲的國民有公民投票權，年滿20歲有選舉權與公投權。
@@ -3337,6 +3757,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ### 六都選前之夜一次看！張善政改開12HR直播　黃世杰熱鬧辦「前夜祭」
 
 *2026-11-26 22:09｜更新：2026-11-27 09:15｜簡琬真*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-5.webp&q=75"></div>
 
@@ -3402,6 +3828,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-11-26 17:37｜洪藝晅*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-03-ncc-3.webp&q=75"></div>
 
 【要聞中心／綜合報導】選戰進入最終倒數，近期有民眾收到來自境外號碼的拜票來電，行政院打詐中心今（26）天提醒，民眾若接到顯示為境外門號的不明來電，皆潛藏個資外洩與詐騙風險，接聽前需檢視號碼開頭與語音警示，且對方在通話中進一步索取姓名等個資或驗證碼，極可能為詐騙情蒐； 防範可疑電話應直接掛斷、開啟攔截、撥打165。
@@ -3431,6 +3863,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ### 選戰倒數！沈伯洋取消選前之夜　蔣萬安說願讓市府路
 
 *2026-11-26 15:56｜簡琬真*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-1.webp&q=75"></div>
 
@@ -3472,6 +3910,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-11-25 19:26｜簡琬真*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-6.webp&q=75"></div>
 
 【簡琬真／綜合報導】選戰倒數3天！桃園市雙方陣營今（25）天針對埤塘光電、吸毒除罪化等議題交戰，國民黨候選人張善政質疑，「個人任內拒絕了六口埤塘光電，黃世杰先生，你拒絕過哪一口？」民進黨候選人黃世杰強調，「再次重申『絕不推動』埤塘光電！」此外，黃世杰將於明（26）晚在中壢舉辦「南桃園大團杰！」造勢晚會；張善政則是27日選在觀音進行聯合大團結晚會。
@@ -3510,6 +3954,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-10-21 17:59｜廖晟文*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 【廖晟文、范修語、馮容潔／桃園龜山報導】前陣子亞運賽事精彩，台灣選手也在國際舞台上大放異彩，展現堅強實力。你喜歡運動嗎？你覺得天賦和努力，哪一個比較重要？這次《客新聞》街訪節目《不要怕說出來》來到桃園龜山的國立體育大學，由主持人容潔隨機訪問大學生，聊聊他們對天賦與努力的看法，沒想到意外聽見不少體育生的甘苦談，容潔也趁著街訪和同學們交流生活中的客語。
 
 體育推廣系大一同學認為，天賦比努力更重要。他分享，自己小時候覺得跳芭蕾舞很可愛，因此開始學習，卻在練習過程中，逐漸發現自己和有天賦的人的差距。在意識到自己沒天賦後，他最後選擇放棄。他無奈地說：「你沒有天份的話，一直努力的話，就等於說你努力錯方向了！」
@@ -3530,6 +3980,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-09-04 15:10｜廖晟文*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 【廖晟文、朱愷元、馮容潔／新北板橋報導】現在外食選擇五花八門又方便，自己煮雖然耗時，但能控制食材來源、掌握烹調方式。你喜歡外食，還是自己煮呢？這次《客新聞》街訪節目《不要怕說出來》來到新北板橋黃石市場周圍，由主持人容潔訪問民眾的看法，也和大家交流生活中的客語。
 
 一對母女分享，平常比較喜歡在家裡煮，因為自己比較喜歡吃青菜，外食常常不知道要吃什麼。不少民眾也認為，因為家裡有家人和小孩，自己煮可以更好地控制食材來源和調味，相較於外食，吃得更健康也更安心。
@@ -3547,6 +4003,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ### 不要怕說出來／現金VS刷卡　刷兩萬只為買這個？
 
 *2026-08-24 19:06｜更新：2026-08-25 10:34｜廖晟文*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 【廖晟文、范修語、馮容潔／台北圓山報導】現在交易、支付方式越來越多元，你是現金派，還是刷卡派？這次《客新聞》街訪節目《不要怕說出來》來到台北圓山，由主持人容潔訪問民眾。除了現金、刷卡的選擇，容潔也和大家聊客語，問問大家會哪些客語詞彙，以及如果要學一句客家話，最想學什麼，和民眾開啟有趣的語言交流。
 
@@ -3578,6 +4040,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-08-11 17:55｜更新：2026-08-11 17:57｜朱愷元*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 【朱愷元、范修語／新竹新埔報導】近年國內旅遊住宿與消費價格居高不下，「國旅太貴」的話題持續引發廣泛討論。客新聞街訪團隊深入新竹縣新埔鎮的新埔市場，針對在地鄉親與遊客進行隨機街訪，詢問「喜歡在臺灣玩還是出國玩？」 隨即引發兩派民眾熱烈討論。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-11-file-1786441927.webp&q=75" alt="剛從韓國回來年底即將前往日本的受訪者指出，既然花費差不多，不如選擇出國看異國風光。范修語攝"></div><p align="center"><em>剛從韓國回來年底即將前往日本的受訪者指出，既然花費差不多，不如選擇出國看異國風光。范修語攝</em></p>
@@ -3603,6 +4071,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ### 不要怕說出來／租房VS買房你選哪個？苗栗人不住鳥籠「我有四間屋！」
 
 *2026-07-27 10:59｜更新：2026-07-27 11:11｜廖晟文*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 【廖晟文、范修語、馮容潔／苗栗報導】隨著房價居高不下，買房對許多人來說似乎愈來愈遙不可及。究竟該選擇租房生活，還是努力存錢買房？這次客新聞街訪節目《不要怕說出來》走進苗栗南苗市場，由主持人容潔訪問民眾的想法。沒想到，除了聽見各種不同觀點，街訪過程中還頻頻被熱情的攤商和居民請吃東西，讓這場街訪意外充滿濃濃的人情味。
 
@@ -3631,6 +4105,12 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 ### 這客語用得到／放假計畫第一步就破功　「調作息」變成「看日出」！？
 
 *2026-07-17 16:52｜更新：2026-07-17 17:57｜朱愷元*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 這客語用得到／放假計畫第一步就破功 「調作息」變成「看日出」！？
 
@@ -3740,6 +4220,12 @@ A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】
 
 *2026-07-08 16:00｜更新：2026-07-20 14:49｜廖晟文*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 【廖晟文、朱愷元、馮容潔／新竹竹東報導】近年來，隨著人們愈來愈重視生活與工作間的平衡，是否應該「週休三日」也成為民眾熱烈討論的話題。這次客新聞街訪節目《不要怕說出來》，前往新竹竹東市場，由主持人容潔詢問民眾對於週休三日的看法，並進一步了解，如果實施週休三日但月薪打八折，大家是否仍願意接受。街訪結果顯示，竹東民眾的看法相當兩極，年長者認為休兩天就很夠了，而年輕受訪者則認為多一天休假能出去玩，有更多的時間休息或從事娛樂活動，較傾向多休一日。
 
 在竹東市場賣菜的阿姨認為，維持現行週休二日就已經足夠。她笑著表示，如果改成週休三天，大家放假都跑出去玩，就沒人來市場買菜了，生意勢必受到影響。她幽默地說：「不行啦！放那麼多天沒賺錢啦！」
@@ -3766,6 +4252,12 @@ A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】
 
 *2026-06-29 19:02｜范修語*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 【范修語／苗栗頭份報導】近期受颱風、鋒面及西南風影響，全台各地降下驚人雨量，這次客新聞街訪節目 《不要怕說出來》 ，前往苗栗頭份，由主持人 容潔 詢問大家下雨天最討厭什麼。有夫妻分享騎機車時突然下起暴雨，雖然不喜歡淋雨，但老公擋在前方勉強能夠撐回家。而在頭份市場攤商們都表示下雨天客人減少，有人直接不出攤在家睡覺，也有人硬著頭皮希望能賺回租金。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-29-0610-0002.webp&q=75" alt="甜蜜夫妻表示騎車遇到下雨還好有老公擋在前面。客新聞"></div><p align="center"><em>甜蜜夫妻表示騎車遇到下雨還好有老公擋在前面。客新聞</em></p>
@@ -3783,6 +4275,12 @@ A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】
 ### 客新聞街訪／「孝親費」 爸媽主動公定價　婚後「自動斷供」掀熱議
 
 *2026-06-12 19:02｜更新：2026-06-12 19:03｜朱愷元*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 【朱愷元、馮容潔／臺北報導】畢業出社會後，到底該不該給家裡「孝親費」？要給多少才算合理？這一直是大眾熱烈討論的魔王級話題。客新聞主持人容潔這次到臺北信義區街頭訪問，針對不同世代的民眾進行隨機街訪，揭露了現代年輕人在面對孝親費時的真實心聲與各種無奈 ，與父母對自己小孩未來的期待。
 
@@ -3824,6 +4322,12 @@ A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】
 
 *2026-05-29 20:01｜范修語*
 
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
+
 【范修語／桃園報導】客新聞街訪節目 《不要怕說出來》 前往中央大學尋找客家人，並詢問同學們在學校住 宿舍 或是租房子的有趣故事。同學分享之前住雙人宿舍時，室友因為一些原因而中途搬離宿舍，等到自己也離開那間宿舍之後，才輾轉得知那位室友在睡覺時，一直聽到一個聲音說：「這裡是我的位置！」因而搬離。 容潔 馬上全身起雞皮疙瘩，同學表示還好是搬走後才知道，不然自己也會非常害怕。
 
 《客新聞》團隊以客語突襲民眾，測試客語能否在各個地區通行，並拍攝一系列《不要怕說出來》街訪影片，尋找客語使用者、後生人（年輕人），試圖找回客家認同，將客家推向主流。
@@ -3847,6 +4351,12 @@ A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】
 ### 酒釀龍蝦、柿餅鵝湯上桌！煙波滿月樓頂級客家菜 12/1 開吃
 
 *2026-11-26 16:19｜更新：2026-11-26 16:19｜蔡依璇*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-2026-12-1-1-0.webp&q=75"></div>
 
@@ -3889,6 +4399,12 @@ A-Lin獻聲台北101跨年煙火 賈永婕狂推「一定要聽」【影】
 ### 跟著愛豆吃！6間BTS高雄美食地圖：老江紅茶牛奶、銘邦港園、方師傅都上榜
 
 *2026-11-23 17:21｜洪藝晅*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-23-2026-6bts.webp&q=75"></div>
 
@@ -3935,6 +4451,12 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 ### 旅展客家館藏小農故事　南投青農靠「人工授粉」種出奇特木鱉果
 
 *2026-11-06 20:57｜李宥妍*
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75" alt="客新聞 LINE 官方帳號 好友大募集"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i3.wp.com/hakkanews.tw/wp-content/uploads/2024/12/hakkanews.tw-2024-12-25_15-05-18_343562.webp?w=1200&ssl=1&quality=75" alt="講客廣播電臺"></div><p align="center"><em>講客廣播電臺</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75"></div>
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T08:20:26+00:00</updated>
+  <updated>2026-12-17T09:15:11+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,36 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604</id>
+    <title>Breaking: Philippines Senate convicts vice-president over unexplained wealth</title>
+    <updated>2026-12-17T09:15:11+00:00</updated>
+    <author>
+      <name>Tim Swanston</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Philippines Senate has convicted Vice-President Sara Duterte, crushing her bid to become president in 2028.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"/>
+    <summary>The Philippines Senate has convicted Vice-President Sara Duterte, crushing her bid to become president in 2028.</summary>
+    <category term="Courts"/>
+    <category term="World Politics"/>
+    <published>2026-12-17T09:15:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/australia-new-zealand-second-test-day-one-analysis/107514280</id>
+    <title>Carey's keeping elevates Australia when its bowling couldn't in Adelaide</title>
+    <updated>2026-12-17T08:47:14+00:00</updated>
+    <author>
+      <name>Russell Jackson</name>
+    </author>
+    <content type="html"><![CDATA[<p>On another day of hard graft for the Australian bowling unit, Alex Carey shows that wicketkeepers can be difference-makers too.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/australia-new-zealand-second-test-day-one-analysis/107514280"/>
+    <summary>On another day of hard graft for the Australian bowling unit, Alex Carey shows that wicketkeepers can be difference-makers too.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-17T08:47:14+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/whalers-way-rocket-site-on-eyre-peninsula-set-for-take-off-/107512282</id>
     <title>Controversial Whalers Way rocket site on Eyre Peninsula set for take-off</title>
@@ -348,34 +378,5 @@
     <summary>Apostle Alexi Broikos, the youngest offender arrested as part of Operation Ironside, has been jailed for distributing encrypted devices to Comanchero members.</summary>
     <category term="Courts"/>
     <published>2026-12-17T04:51:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/merrylands-pharmacy-shoplifters-video/107513004</id>
-    <title>Shop workers stunned as thieves walk out with $1k worth of perfume</title>
-    <updated>2026-12-17T04:46:07+00:00</updated>
-    <content type="html"><![CDATA[<p>The pair could be seen openly filling up bags of perfume right in front of staff.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/merrylands-pharmacy-shoplifters-video/107513004"/>
-    <summary>The pair could be seen openly filling up bags of perfume right in front of staff.</summary>
-    <category term="Crime"/>
-    <category term="Crime Prevention"/>
-    <category term="Retail Industry"/>
-    <published>2026-12-17T04:46:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/whyalla-students-constructing-house/107510076</id>
-    <title>SA students renovate housing trust property to learn trade skills</title>
-    <updated>2026-12-17T04:39:28+00:00</updated>
-    <author>
-      <name>Clem Stanley</name>
-    </author>
-    <content type="html"><![CDATA[<p>Year 11 students in Whyalla renovate a property for the SA Housing Trust, learning trades in the process.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/whyalla-students-constructing-house/107510076"/>
-    <summary>Year 11 students in Whyalla renovate a property for the SA Housing Trust, learning trades in the process.</summary>
-    <category term="Apprenticeships"/>
-    <category term="Work"/>
-    <category term="Construction and Real Estate Industry"/>
-    <published>2026-12-17T04:39:28+00:00</published>
   </entry>
 </feed>

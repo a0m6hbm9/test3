@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www3.nhk.or.jp/nhkworld/zh/</id>
   <title>NHK WORLD-JAPAN 中文新聞</title>
-  <updated>2026-12-17T15:12:41+09:00</updated>
+  <updated>2026-12-17T18:00:51+09:00</updated>
   <author>
     <name>NHK WORLD-JAPAN 中文新聞</name>
   </author>
@@ -105,6 +105,34 @@
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
     <published>2026-12-17T13:53:19+09:00</published>
+  </entry>
+  <entry>
+    <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261217de92795/</id>
+    <title>警方以涉嫌傷害罪逮捕「私人訓練」的前自衛隊員等5人</title>
+    <updated>2026-12-17T18:00:51+09:00</updated>
+    <content type="html"><![CDATA[<p>關於一名日本陸上自衛隊隊員在參加一場以「私人訓練」為名的集會後身亡的事件，本台NHK採訪與調查相關的人員了解到，警方以涉嫌傷害罪，逮捕了此次集會主辦者、現任某公司社長的前陸上自衛隊隊員等共5人。
+</p>
+<p>今年9月，一名隸屬於陸上自衛隊弘前駐屯地的男性3等陸尉參加一場以「私人訓練」為名，在長野縣松本市的山中舉行的集會後身亡。
+</p>
+<p>這場「私人訓練」由一名現任某公司社長的前陸上自衛隊隊員主辦。4名現役自衛隊隊員擔任「教官」，包括身亡的3等陸尉在內的兩人作為「受訓者」參加。鑒於該3等陸尉全身發現多處傷痕，疑似由鞭子和竹劍所致，警方對此展開了詳細調查。
+</p>
+<p>據相關人員透露，經調查，警方認為主辦該活動的前陸上自衛隊隊員以及擔任教官的現役隊員共5人涉嫌對身亡的3等陸尉施暴並使其受傷，以涉嫌傷害罪逮捕了這5人。在接受非強制詢問調查時，擔任教官的自衛隊員等表示，進行「私人訓練」的原因是「為了鍛鍊精神」。
+</p>
+<p>警方正在就施暴與死亡之間的因果關係等進行調查。
+</p>]]></content>
+    <link href="https://www3.nhk.or.jp/nhkworld/zt/news/20261217de92795/"/>
+    <summary>關於一名日本陸上自衛隊隊員在參加一場以「私人訓練」為名的集會後身亡的事件，本台NHK採訪與調查相關的人員了解到，警方以涉嫌傷害罪，逮捕了此次集會主辦者、現任某公司社長的前陸上自衛隊隊員等共5人。</summary>
+    <category term="News"/>
+    <category term="Japan"/>
+    <category term="Asia"/>
+    <category term="World"/>
+    <category term="Nuclear"/>
+    <category term="Biz"/>
+    <category term="Tech"/>
+    <category term="NHK"/>
+    <category term="Japan Broadcasting Corporation"/>
+    <category term="Public Broadcaster"/>
+    <published>2026-12-17T18:00:51+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261216_ML06/</id>
@@ -269,7 +297,7 @@
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261216_ML01/</id>
     <title>東京都豐島區研議 丟棄行李箱將開罰</title>
-    <updated>2026-12-17T06:12:41+00:00</updated>
+    <updated>2026-12-17T18:00:51+09:00</updated>
     <content type="html"><![CDATA[<p>由於觀光客任意丟棄行李箱的問題層出不窮，東京都豐島區計畫從2027年7月開始，針對在路邊等任意丟棄的人徵收罰款。
 </p>
 <p>豐島區的池袋站周邊等地區，因為飯店及民宿林立，陸續出現疑似廢棄行李箱被任意丟棄的情況，光是從7月到9月的3個月之間，就回收了約60個。
@@ -292,12 +320,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-17T15:12:41+09:00</published>
+    <published>2026-12-17T18:00:51+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261216_ML03/</id>
     <title>石川縣金澤市的醫院 為台灣遊客提供洗腎治療</title>
-    <updated>2026-12-17T06:12:41+00:00</updated>
+    <updated>2026-12-17T18:00:51+09:00</updated>
     <content type="html"><![CDATA[<p>隨著造訪石川縣的外國遊客越來越多，金澤市的醫院也開始為海外觀光客，以團體模式提供洗腎患者血液透析的治療。
 </p>
 <p>位於金澤市的金澤西醫院，12月15日收治了19名從台灣前往金澤觀光的洗腎患者。
@@ -318,12 +346,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-17T15:12:41+09:00</published>
+    <published>2026-12-17T18:00:51+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261216_ML02/</id>
     <title>台灣旅行社業者與福島縣相關人士商談 盼擴大吸引遊客</title>
-    <updated>2026-12-17T06:12:41+00:00</updated>
+    <updated>2026-12-17T18:00:51+09:00</updated>
     <content type="html"><![CDATA[<p>為了進一步吸引台灣遊客前往福島縣，日前在福島市舉辦了一場活動，由台灣的旅行社與福島縣的觀光設施，以及地方政府等相關負責人，針對開發新的旅行商品進行商談。
 </p>
 <p>日本政府統計，2025年福島縣的外國人住宿旅客人數為35萬9730人，其中又以有定期包機航班直飛的台灣旅客最多。
@@ -346,7 +374,7 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-17T15:12:41+09:00</published>
+    <published>2026-12-17T18:00:51+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261215_RS11/</id>
@@ -443,7 +471,7 @@
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261215_ML01/</id>
     <title>「秋田犬之里」4月至11月入館遊客 台灣人最多</title>
-    <updated>2026-12-17T06:12:41+00:00</updated>
+    <updated>2026-12-17T18:00:51+09:00</updated>
     <content type="html"><![CDATA[<p>秋田縣大館市的觀光設施「秋田犬之里」，截至11月底為止，2026年度的入館人次約達17萬7000人次，較去年同期增加了1萬3000多人次。
 </p>
 <p>秋田犬在日本國內外越來越受歡迎，大館市為了傳達秋田犬的魅力，在JR大館站前興建觀光設施「秋田犬之里」。
@@ -464,12 +492,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-17T15:12:41+09:00</published>
+    <published>2026-12-17T18:00:51+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261215de91567/</id>
     <title>「嵐」當選日本2026年「年度漢字」</title>
-    <updated>2026-12-17T06:12:41+00:00</updated>
+    <updated>2026-12-17T18:00:51+09:00</updated>
     <content type="html"><![CDATA[<p>反映日本今年一年世態民情的「年度漢字」於京都清水寺揭曉，「嵐」字當選。
 </p>
 <p>總部位於京都市的「日本漢字能力檢定協會」每年都會公開募集反映當年世態民情的漢字，得票最多的漢字為當年的「年度漢字」。
@@ -490,7 +518,7 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-17T15:12:41+09:00</published>
+    <published>2026-12-17T18:00:51+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261214_ML02/</id>
@@ -725,7 +753,7 @@
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261214_RS17/</id>
     <title>中國甘肅省發生規模5.8地震 已有61人罹難</title>
-    <updated>2026-12-17T06:12:41+00:00</updated>
+    <updated>2026-12-17T18:00:51+09:00</updated>
     <content type="html"><![CDATA[<p>12月14日清晨，中國內陸地區甘肅省發生規模5.8地震，目前已確認61人死亡，政府正在進行救援行動。
 </p>
 <p>據中國國營媒體報導，北京時間14日清晨5時過後，中國內陸地區的甘肅省白銀市發生了規模5.8地震。截至目前，已經造成61人罹難，其中包括甘肅省59人、鄰近的寧夏回族自治區2人。
@@ -748,12 +776,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-17T15:12:41+09:00</published>
+    <published>2026-12-17T18:00:51+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261214_ML02/</id>
     <title>小猴子「Punch」驟逝 多家海外媒體報導</title>
-    <updated>2026-12-17T06:12:41+00:00</updated>
+    <updated>2026-12-17T18:00:51+09:00</updated>
     <content type="html"><![CDATA[<p>因將絨毛玩具當作母親而受到矚目的日本獼猴Punch，在12月11日過世。千葉縣市川市動植物園於12日上午設立獻花台，許多人對牠突然離世表示哀悼。
 </p>
 <p>一位從東京都來訪的50多歲女性說： 「看到牠小小的身軀努力融入猴群的樣子，讓我獲得了勇氣。」
@@ -780,12 +808,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-17T15:12:41+09:00</published>
+    <published>2026-12-17T18:00:51+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261214_ML03/</id>
     <title>鳥取米子往返台灣航線2027年春季起增為每週3班</title>
-    <updated>2026-12-17T06:12:41+00:00</updated>
+    <updated>2026-12-17T18:00:51+09:00</updated>
     <content type="html"><![CDATA[<p>12月11日，針對連結日本鳥取縣米子與台灣的定期航班，鳥取縣知事平井伸治與台灣航空公司董事長舉行視訊會議，決定2027年4月起將增班為每週3個往返航班。
 </p>
 <p>鳥取縣知事平井伸治與「台灣虎航」董事長黃世惠於11日進行線上會議，就連結米子與台灣的台北（桃園）航線交換意見。
@@ -810,7 +838,7 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-17T15:12:41+09:00</published>
+    <published>2026-12-17T18:00:51+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261213de90960/</id>
@@ -1091,7 +1119,7 @@
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261212_ML01/</id>
     <title>日本隊總教練井口資仁展望2027年3月對台灣交流賽</title>
-    <updated>2026-12-17T06:12:41+00:00</updated>
+    <updated>2026-12-17T18:00:51+09:00</updated>
     <content type="html"><![CDATA[<p>針對2027年3月將於台灣舉行的日本隊與台灣隊的棒球國際交流賽，日本隊總教練井口資仁表示，目前已有數名美國職棒大聯盟的日籍球員表達參賽意願，未來將與球員們溝通並推進名單遴選作業。
 </p>
 <p>日本與台灣的棒球代表隊，為促進亞洲棒壇進一步發展，預定於2027年3月6日及7日在台北舉行交流賽，井口總教練於12月13日出席了在台北舉辦的記者會。
@@ -1112,7 +1140,7 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-17T15:12:41+09:00</published>
+    <published>2026-12-17T18:00:51+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261211de90478/</id>
@@ -1204,34 +1232,6 @@
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261211_ML02/"/>
     <summary>针对美国半导体巨头英伟达公司的尖端半导体通过违规途径落入中国之手的嫌疑，该公司表示将加强有关应对措施，例如，保留提供给部分客户的半导体的所有权，从而确保能够随时掌握半导体所在位置及使用者信息。</summary>
-    <category term="News"/>
-    <category term="Japan"/>
-    <category term="Asia"/>
-    <category term="World"/>
-    <category term="Nuclear"/>
-    <category term="Biz"/>
-    <category term="Tech"/>
-    <category term="NHK"/>
-    <category term="Japan Broadcasting Corporation"/>
-    <category term="Public Broadcaster"/>
-    <published>2026-12-17T13:53:19+09:00</published>
-  </entry>
-  <entry>
-    <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261211_ML01/</id>
-    <title>生活问答 寒冬来临！防火基础知识②取暖器使用注意事项</title>
-    <updated>2026-12-17T04:53:19+00:00</updated>
-    <content type="html"><![CDATA[<p>空气干燥的这一时期很容易发生火灾。很多火灾是由取暖器等家电引起的，有时还会引发危及生命的重大事故。本系列为您介绍如何预防家电起火、引发火灾。本期谈谈使用取暖器时的注意事项。
-</p>
-<p>使用暖炉或暖风机等取暖器时，请不要在附近放置易燃物品。临睡前或外出前，请务必切断电源。如果家里有小孩或宠物，则需格外小心，因为他们如果接触取暖器可能会被烫伤。另外，他们也可能做出一些意想不到的事情，例如将易燃物品放在取暖器附近，这可能导致火灾。您可以采取一些措施来降低这些风险，例如在取暖器周围设置安全围栏，防止他们靠近。必要时，安全起见，最好不使用取暖器。
-</p>
-<p>使用扫地机器人时也需多加小心，因为它可能会碰到取暖器，使其与易燃物品接触、造成火灾。
-</p>
-<p>新款的取暖器增加了过热保护及倾倒断电等各种防火安全功能，但是也不要过分依赖这些功能，还是要注意安全使用取暖器。
-</p>
-<p>（以上是截至2026年12月8日的信息）
-</p>]]></content>
-    <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261211_ML01/"/>
-    <summary>空气干燥的这一时期很容易发生火灾。很多火灾是由取暖器等家电引起的，有时还会引发危及生命的重大事故。本系列为您介绍如何预防家电起火、引发火灾。本期谈谈使用取暖器时的注意事项。</summary>
     <category term="News"/>
     <category term="Japan"/>
     <category term="Asia"/>

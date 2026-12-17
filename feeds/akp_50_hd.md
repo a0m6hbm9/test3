@@ -8,6 +8,10 @@
 
 中文编译：英淑萍 (IM SOPHEAP)
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/Vd36leSTZI61B4tukn0TXPgbiPXqOzRHXYpBU2tq.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -91,6 +95,10 @@
 博物馆的标志以棕榈树为主要元素，其设计灵感来源于柬埔寨著名画家、20世纪60年代杰出视觉艺术家及现代绘画先驱涅克丁（Nhek Dim）创作的一幅磅士卑省风景画。
 
 中文编译 : 英淑萍 （ Im Sopheap ）
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/Vd36leSTZI61B4tukn0TXPgbiPXqOzRHXYpBU2tq.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -214,6 +222,10 @@
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/Vd36leSTZI61B4tukn0TXPgbiPXqOzRHXYpBU2tq.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -294,7 +306,11 @@ Single Featured Post
 
 柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/Vd36leSTZI61B4tukn0TXPgbiPXqOzRHXYpBU2tq.jpg?w=1200&ssl=1&quality=75"></div>
+
 柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
+
+<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -329,6 +345,8 @@ Single Featured Post
 洪玛奈总理：柬埔寨2026年经济增长4%，预计2027年增长4.8%
 
 柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
+
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/Vd36leSTZI61B4tukn0TXPgbiPXqOzRHXYpBU2tq.jpg?w=1200&ssl=1&quality=75"></div>
 
 柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
 
@@ -394,7 +412,11 @@ Single Featured Post
 
 柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/Vd36leSTZI61B4tukn0TXPgbiPXqOzRHXYpBU2tq.jpg?w=1200&ssl=1&quality=75"></div>
+
 柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
+
+<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -464,7 +486,11 @@ Single Featured Post
 
 柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/Vd36leSTZI61B4tukn0TXPgbiPXqOzRHXYpBU2tq.jpg?w=1200&ssl=1&quality=75"></div>
+
 柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
+
+<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -502,7 +528,11 @@ Single Featured Post
 
 柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/Vd36leSTZI61B4tukn0TXPgbiPXqOzRHXYpBU2tq.jpg?w=1200&ssl=1&quality=75"></div>
+
 柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
+
+<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -542,6 +572,10 @@ Single Featured Post
 
 柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
 
+<div align="center"><img src="https://i3.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/15/Vd36leSTZI61B4tukn0TXPgbiPXqOzRHXYpBU2tq.jpg?w=1200&ssl=1&quality=75"></div>
+
 柬埔寨现代艺术博物馆 Sar Museum 在暹粒省正式开馆
+
+<div align="center"><img src="https://i3.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website

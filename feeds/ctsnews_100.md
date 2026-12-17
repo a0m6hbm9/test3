@@ -1,54 +1,120 @@
-### 賴清德國防大學演說「2學員台下嘻笑」遭點名起立　總統府：高度重視軍紀 - 政治
+### 日本栃木熱氣球大賽　讀風向.操控技術成焦點 - 國際
 
-*2026-12-17 16:10｜華視新聞網*
+*2026-12-17 17:05｜華視新聞網*
 
-賴清德國防大學演說「2學員台下嘻笑」遭點名起立 總統府：高度重視軍紀
+日本栃木熱氣球大賽 讀風向.操控技術成焦點
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F99%2Fbf%2F48%2F31%2F99bf4831824cb720e8d15ee8616f9a00.webp&q=1" alt="(圖/資料照片)"></div><p align="center"><em>(圖/資料照片)</em></p>
+日本這個月在栃木縣舉辦熱氣球大賽，參賽選手要控制熱氣球，靠近並將沙袋丟到指定的位置。不過熱氣球沒有辦法左右移動，只能靠風吹，能否準確地看出不同高度的風向並控制熱氣球，就成為展現技術的要點。
 
-總統賴清德今(17)日上午在國防大學演講時，有兩位海軍學員在台下訕笑引起賴清德注意，並點名2人詢問「你們在笑什麼？」接著更問國防大學校長唐華上將如何處置，場面一度尷尬。對此，總統府發言人郭雅慧表示，總統身為三軍統帥，高度重視軍紀，期勉每一位幹部都能以身作則，展現軍人應有的紀律與榮譽。
+熱氣球接連升空，場面相當壯觀，民眾說：「乘著風接連起飛，非常令人感動且興奮。」位於日本栃木群馬茨城埼玉4縣邊境的渡良瀨游水地，近日聚集了大量熱氣球，不過舉行的不是慶典，而是比賽。
 
-根據《中時新聞網》報導，賴清德今上午到桃園八德國防大學，勗勉國軍軍官深造教育，現場約800位來自陸海空學院等上校級以上幹部學員。不過，就在賴清德致詞時提到政府提升國軍待遇時，台下2名坐在前排的海軍指參班學員低頭交談且發出笑聲。
+參賽選手拿著沙袋在熱氣球靠近地板上的標記時丟上去，比誰丟得靠近，看上去相當簡單，但困難之處在於熱氣球並沒有辦法自由移動，競技委員長 副島弘壯說：「改變高度靠不同風向的風，能多正確地接近目標地點，大家就在比這個。」
 
-由於聲量過大，引起賴清德注意，他停下致詞並點名2人起立，問「我在講話你們也在講話，你們在笑什麼？」學員則當場否認，賴清德又點名旁邊另一名學員起立，詢問是否聽見笑聲，學員則未回答。接著總統又點名校長唐華起立，詢問如何處置？唐華嚴肅回答：「報告總統，我們會再秉公處理。」
+熱氣球只能靠火爐控制高度，透過不同高度風向不同的風來改變前進方向，面對變化莫測的風，必須要靠在地面上的隊友提供資訊，或是參考其他熱氣球的動靜。選手說：「稍微提升高度修正方向，看不到啊。」能多準確的靠近目標地點，就是選手操控實力的最佳體現。
 
-賴清德隨後也緩和氣氛，表示自己知道第三位被叫起來的學員沒有笑，如果被點名的2人當下願意承認，他會原諒，後續就交由校方處理。據傳，有陪同的國防部官員表示，賴清德在離開國防大學前，表示不希望因演講插曲影響兩位學員發展，請校長不要處罰兩位學員。
+選手 藤田雄大說：「能多善用風，要如何讀出風向，什麼情況會讓自己變得很危險，一邊察覺這些一邊飛非常有趣。」甚至還有人會壓低高度飛過觀眾席服務粉絲，除此之外，熱氣球在清晨起飛，以及夜晚點燈的美景也都是看點之一。
 
-針對此事，總統府發言人郭雅慧回應，總統身為三軍統帥，今天出席國防大學勗勉國軍軍官深造教育，除了重視國軍官兵保護國家的安全責任，總統也表達高度重視軍紀。國防大學肩負培育國軍高階幹部的重責，總統期勉每一位幹部都能以身作則，展現軍人應有的紀律與榮譽。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611203103480.jpg&q=1"></div>
-
-標籤：賴清德、海軍、三軍統帥、國防大學
+標籤：日本、熱氣球、比賽、栃木縣
 
 
 ---
-### 模擬遊戲「體驗手搖飲店員」爆紅！反擊摸魚同事、奧客　網嗨：好紓壓 - 生活
+### Doncic如入無人之境！　首節轟31分刷隊史新高 - 運動
 
-*2026-12-17 15:57｜華視新聞網*
+*2026-12-17 17:00｜華視新聞網*
 
-模擬遊戲「體驗手搖飲店員」爆紅！反擊摸魚同事、奧客 網嗨：好紓壓
+Doncic如入無人之境！ 首節轟31分刷隊史新高
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb6%2F02%2Fbc%2F31%2Fb602bc31f3b9f0f0d37a5f79d8e3bdee.webp&q=1" alt="圖／翻攝遊戲網頁"></div><p align="center"><em>圖／翻攝遊戲網頁</em></p>
+美國職籃NBA，洛杉磯湖人當家球星東契奇(Luka Doncic)在缺席兩場比賽後，今(17)日對上明尼蘇達灰狼滿血回歸！他剛開賽就進入「飆分模式」，15次出手有11次命中，光是在第一節就已經轟下了31分，刷新隊史單節「個人得分新高」！湖人也在他的帶領下，以121比118獲勝。
 
-近日一名網友自行開發了一款免費網頁遊戲，以台灣手搖飲店為背景，讓玩家體驗手搖店的忙碌日常，更設定玩家身旁出現一名摸魚同事「阿哲」，不僅不幫忙接單、搖飲料等工作，還會一直說話刺激玩家，而玩家則可以拿飲料或手邊東西反擊他，讓遊戲玩下來相當紓壓，引發網上熱議。
+因為右小腿挫傷缺席了兩場比賽，湖人當家王牌Luka Doncic吃飽飽睡好好，在明尼蘇達重返陣線，開賽就展現火燙的手感。賽事主播說：「Doncic觀察防守後，飆進三分球，光靠Luka一個人，湖人就7比0領先，大家小心了。」主播提醒大家小心了，這話可不是亂說，因為Doncic回歸後，如入無人之境，第一節根本怎麼投怎麼進。
 
-遊戲開發者為Sam Aoteman，他透露，是使用 GPT 6.3 Astra協助做出這款叫《55男 一人手搖飲生存模擬器》的免費遊戲，主要讓玩家能從頭體驗接單、製作、封裝和出杯等手搖店流程，不但在一開店就要想辦法消化33位排隊顧客，還要忍受身旁不願幫忙的同事「阿哲」，相當考驗玩家耐力。
+賽事主播說：「McDaniels緊貼著Doncic不讓他接球，Doncic擺脫後再次出手，又進了，噢吼吼，Doncic目前攻下18分，三分球5投4中。」灰狼已經很會防守了，Jaden McDaniels整個人都要黏上去，還是守不住這位D77。
 
-根據遊戲設定，阿哲會有在一旁挖鼻孔、滑手機，不一起參與工作 等超雷行徑，玩家則得獨自忍受高強度體力活，倘若不慎出錯，就可能面臨訂單越積越多的慘況，而玩家也並非不能反擊，像是面對雷隊友阿哲或者奧客，也可以透過丟擲操作，將飲料直接撥到阿哲或奧客身上。
+Doncic手感真的太燙，才短短12分鐘，他的FIELD GOAL 15投11中，三分球投進7顆，第一節就轟進了31分。賽事主播說：「湖人隊有最後一波進攻，Doncic能夠挑戰生涯首度在單節攻下30分嗎，他要挑戰的是31分，而且他做到了。」
 
-或者玩家也能指派工作給阿哲，只是阿哲只會配合15秒，又再度回到偷懶狀態。此外，有趣的還有，遊戲甚至還設有自動離職等9種不同結局，讓不少人直呼超級紓壓。
+洛杉磯湖人球星Luka Doncic說：「感覺很特別，回到這，我有很多美好的回憶，不過主要還是因為雙腿比較有力吧，前兩場比賽沒打所以今天(12/17)出手怎麼投怎麼進。」
 
-許多人玩過紛紛表示，「超好玩」、「丟奧客這功能，現實怎麼還沒更新」、「可以新增打阿哲功能嗎」、「超好笑！履歷以後可以寫在55嵐打工過嗎」、「只有店長來的時候，裝忙做一杯，其他時候都一直忙著丟阿哲」、「我一直潑阿哲飲料超好笑 喔對沒拿杯子有bug 但可以丟他跟自動離職還不錯爽」、「快笑死」。
+Luka Doncic這31分，刷新湖人隊史單節個人得分新高，也是他生涯單節的最高得分。有如神助的「紫金大軍」，第一節大幅領先19分，卻在比賽後段，被灰狼苦苦追趕，D77也遭遇嚴防、手感急速降溫，還好湖人這邊，有「鄉村曼巴」適時跳出來接管比賽，Luka Doncic全場轟下42分，搭配Austin Reaves35分10籃板，幫助球隊以121比118驚險氣走灰狼。
 
-開發人也表示，完全沒想到遊戲會突然爆紅，本來只是想做個可以把珍奶丟到客人臉上的遊戲，不想因此給現實中的店家添麻煩，所以決定改名為「55男」，唯一沒變的是阿哲還在挖鼻孔，若有興趣想玩的人，無須另外下載遊戲，只要前往網站就能體驗，且支援手機和PC網頁。
+標籤：NBA、灰狼、美國職籃、湖人、東契奇、Doncic
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F99%2Fbf%2F48%2F31%2F99bf4831824cb720e8d15ee8616f9a00.webp&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173112995.jpg"></div>
+---
+### 澳洲超市龍頭遇「駭」　網購停到明年　貨架空蕩蕩！ - 國際
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/82/2a/0c/35/822a0c35d87dc5bacab3da29d6ddca09.webp"></div>
+*2026-12-17 17:00｜華視新聞網*
 
-標籤：遊戲、網友、免費、手搖飲店
+澳洲超市龍頭遇「駭」 網購停到明年 貨架空蕩蕩！
+
+耶誕節將至，許多民眾忙著準備慶祝活動與大餐，然而澳洲超市巨頭Woolworths，這個月8日起遭到大規模網路攻擊，嚴重衝擊商品供應，部分門市貨架空蕩蕩。這家公司宣布，線上購物網站2027年前都無法使用，許多當地民眾採買受影響，也對這樣的狀況感到憂心。
+
+原本應該是耶誕節前忙碌的購物旺季，超市貨架上卻不見往日滿滿的生鮮商品，澳洲民眾說：「老實講，我覺得這很令人傷心。」、「蔬菜水果區完全空了。」澳洲超市巨頭Woolworths近期遭到大規模網路攻擊，物流與配送系統大亂，儘管實體超市仍維持正常營運，但部分門市貨架卻空蕩蕩，商品供應明顯受到衝擊，超市方面16日更宣布，線上購物網站2027年前都無法使用，這也意味著今年耶誕節與新年期間民眾無法利用線上平台採買。
+
+澳洲全國農民聯盟執行長 Michael Guerin說：「沒有比這更糟糕的時機了。」根據了解，駭客攻擊已經造成這家超市巨頭1.8億澳幣的損失，相當於台幣38億元，Woolworths股價也一路暴跌，光是過去一週就下跌了11%。
+
+同樣受害的還有農產品供應商，由於超市無法正常接收貨物，農民現金流受影響，蔬菜水果也面臨滯銷腐壞的危機，澳洲記者說：「像木瓜這類易腐農產品，昆士蘭極北地區的農民不得不設法，將遭取消的訂單轉售出去。」
+
+大規模網路攻擊，也讓1千多萬筆顧客會員資料暴露在風險中，澳洲廣播公司報導，Woolworths已取得緊急法院命令，禁止他人存取遭竊資料，待確認系統安全無虞，才會分階段重啟，不過Woolworths目前仍未公布，系統恢復的具體時間表，後續影響恐怕還會持續一段時間。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611033096792.jpg"></div>
+
+標籤：澳洲、農民、駭客、超市、網購、個資、資安
+
+
+---
+### 居六都之冠! 高雄12月再減債25億 陳其邁任內減債480億元 - 地方
+
+*2026-12-17 16:56｜華視新聞網*
+
+居六都之冠! 高雄12月再減債25億 陳其邁任內減債480億元
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/83/5c/44/2d/835c442dff1b05adac63c59933d4b9d6.webp" alt="圖/ 資料照"></div><p align="center"><em>圖/ 資料照</em></p>
+
+高雄市政府財政局今（17）日表示，市長陳其邁上任後，積極推動城市轉型及重大建設。截至今(115)年11月已減債455億元，12月將再償還25億元，累計減債金額達480億元，居六都之冠；今年減債230億元，更創下高雄市單一年度減債金額歷史新高。
+
+財政局長表示，市府在推動財政健全的同時，積極促進產業轉型升級，建構科技S廊帶產業鏈，引進台積電等國際指標企業投資設廠，累計投資總額已逾2.7兆元，持續擴大城市產業規模及經濟發展動能。此外，市府善用民間資源加速城市建設，促參招商累計民間投資金額突破3,400億元，居六都第一，並連續4年榮獲財政部招商卓越獎，展現公私協力推動城市發展的成果。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/91/93/b7/55/9193b7551cbd5bb3203cf7f767cb4411.webp" alt="圖/ 高雄財政局"></div><p align="center"><em>圖/ 高雄財政局</em></p>
+
+市府積極推動軌道建設，捷運四線齊發、輕軌成圓，並透過演唱會經濟及高雄聖誕生活節、冬日遊樂園等多元活動，持續提升城市觀光吸引力，帶動人潮、錢潮及在地消費，促使高雄市自有財源連續5年突破千億元，為市政建設提供穩定財源。財政結構日益健全，也讓高雄在2026年《遠見》縣市總體暨永續競爭力調查中，於「地方財政」項目勇奪六都第一。
+
+財政局長強調，減債與創收成果得來不易，仰賴市府各局處及基層同仁齊心協力、辛勤付出。未來市府將持續透過多元管道積極開源，強化財政韌性，在維持財政穩健的同時，妥善支應各項重大建設需求，為高雄的長遠發展打下更穩固的根基。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+嘉中師糾正高一生遭嗆 學生聚集以行動支持師長
+
+高雄12月再減債25億 陳其邁任內累計減債480億
+
+防禽流感 北市：監測檢體2700餘件陰性籲勿接觸餵食
+
+六龜高中設牛津英語考場 山城學子就近取得認證
+
+南投縣政府獲捐280萬元 助弱勢喪葬、兒少教育
+
+因應1月流感高峰 彰縣衛生局寄明信片提醒打疫苗
+
+台東正副議長選情明朗 藍推「陳饒配」、綠投自己
+
+侯友宜視察新店建設、瑠公圳整治 民眾喊「選總統」
+
+明華園「烏龍天下」衛武營登場 孫翠鳳、倪安東演繹商戰
+
+首例本土茲卡病毒現蹤台中 市府已完成化學防治
+
+台南安平港區德陽艦進水傾斜 破損原因待釐清
+
+台北馬拉松12/20開跑 交管禁人車通行
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173113036.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/ab/dc/5e/be/abdc5ebed0a2882cf2c6714e5dcdb831.webp"></div>
+
+冷空氣升級！挑戰強烈大陸冷氣團 「這2天」全台急凍
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173113028.jpg"></div>
+
+標籤：高雄、陳其邁、減債
 
 
 ---
@@ -68,11 +134,11 @@
 
 由於石虎活動範圍，與人類生活圈大幅重疊，穿越道路也成了生存的一大威脅，達文西好不容易熬過救援及野放訓練，卻在重獲自由短短3個月後，命喪車輪下，讓不少保育人士深感不捨與遺憾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fcd%2F36%2F37%2F79%2Fcd3637795ab05655175594f985e81722.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/cd/36/37/79/cd3637795ab05655175594f985e81722.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc8%2F27%2Fc8%2F21%2Fc827c8212e73a087c924de1f5c73a3ce.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/c8/27/c8/21/c827c8212e73a087c924de1f5c73a3ce.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff6%2F47%2F9a%2F95%2Ff6479a95110b9ff9960583c8a4759fa1.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f6/47/9a/95/f6479a95110b9ff9960583c8a4759fa1.webp"></div>
 
 標籤：野放、石虎、保育人員
 
@@ -94,9 +160,9 @@
 
 CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過類似事件，也被她的行車記錄器記錄下來。」不過家屬依舊是氣憤難平，亞裔女子丈夫說：「持傘不見得就該死，對吧，不管到底發生了什麼糾紛。」警方強調，事發時這名涉案人員處於下班狀態，並未執行公務，目前案件正在調查中，還沒有人被逮捕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612133111572.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612133111572.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612133111501.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111501.jpg"></div>
 
 標籤：槍殺案、叫囂、亞裔
 
@@ -120,9 +186,9 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 春美歌劇團演員孫凱琳說：「喜歡春美團的風格的就會來看春美團，那如果喜歡明華園他們風格的人也會去看他們。」台上歌仔戲唱的精彩、台下信眾看得入迷，搭配精緻宴王造景，讓這場百年建醮盛典，展現傳統民俗魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112892.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112892.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112890.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112890.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112889.jpg&q=1"></div>
 
@@ -146,11 +212,11 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 開幕式現場，眾星雲集搶先開箱，超逼真場景，1比1完美呈現在眼前，彷彿置身在皮克斯世界，各種經典動畫，邀請民眾一起重溫童年回憶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611293106580.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611293106580.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611273105851.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610293095088.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610293095088.jpg"></div>
 
 標籤：高雄市長、陳其邁、賴瑞隆
 
@@ -176,7 +242,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612033108231.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611243104650.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611243104650.jpg"></div>
 
 標籤：李四川、新北市、黃國昌
 
@@ -200,7 +266,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112889.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112887.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112887.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112888.jpg"></div>
 
@@ -224,7 +290,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 針對人熊衝突情境，現場也示範無線電追蹤、防熊噴霧及驅離槍操作，屏東分署也提醒民眾，進入山區記得攜帶熊鈴製造聲音，降低與黑熊相遇，也將持續結合部落巡守，強化黑熊監測及通報機制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112887.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112887.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/41/a4/a5/14/41a4a514212efd52417600503d08d5b5.webp"></div>
 
@@ -300,11 +366,11 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 南投縣警察局交通隊長張瑞忠說：「同時我們針對這些以上的違停車輛，我們將統一移置到昆陽停車場。」不過民眾可別為了省停車費，就把車違停路邊，警方依法違停可罰900元，違規臨停則是300到600元，一旦遭到拖吊還得多付600元拖吊費，保管費則是汽車一天100元，機車一天50元，警方也強調將加強取締及拖吊，避免違停亂象加劇，與管理單位各自出招，希望加快車位周轉率，紓解合歡山長期以來的交通壅塞問題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611063098055.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611063098055.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611013096102.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611013096102.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F26%2Fa1%2Fed%2Ffc26a1edf10105139b742c6b62856fd6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/fc/26/a1/ed/fc26a1edf10105139b742c6b62856fd6.webp"></div>
 
 標籤：武嶺、停車費、違停
 
@@ -332,7 +398,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112878.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112879.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112879.jpg"></div>
 
 標籤：股市、台股、財政委員會、國安基金
 
@@ -356,11 +422,11 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 為了防止民眾搶購囤貨，有連鎖賣場祭出限購政策，像是全聯限購4盒好市多限購1盒，農業部預估蛋價2027年1月中旬後回穩，也預計在明年增加進口兩萬隻雞，提升雞蛋產能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109236.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109236.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112878.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112877.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112877.jpg"></div>
 
 標籤：雞蛋、價格、限購
 
@@ -372,7 +438,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 失聯移工七年來首度減6,752人! 勞動部：跨部會聯防合作
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F8a%2F2a%2F0f%2F88%2F8a2a0f885f66253e1b19141c94b18f42.webp&q=1" alt="圖/ 勞動部"></div><p align="center"><em>圖/ 勞動部</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/8a/2a/0f/88/8a2a0f885f66253e1b19141c94b18f42.webp" alt="圖/ 勞動部"></div><p align="center"><em>圖/ 勞動部</em></p>
 
 勞動部今(17)日公布最新統計，在台失聯移工人數去年12月達9萬4000人，今年開始逐月下降，截至11月底已減少6,752人，為近七年來首度由增轉減，減少幅度也是最大。
 
@@ -408,7 +474,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 塩埕天后宮建醮大典 縮小百倍重現遶境盛況
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611243104815.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611243104815.jpg"></div>
 
 標籤：失聯、合作、減少、勞動部、移工
 
@@ -434,9 +500,9 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 專家表示，千層蕉其實可以食用，但果肉比較少，吃起來口感也比較澀，因此大多還是以觀賞用途為主，但這回難得在屏東萬丹成功種出千層蕉，也讓這棵特殊的香蕉樹，成為屏東萬丹的稀奇景觀。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112727.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112727.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112726.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112726.jpg"></div>
 
 標籤：屏東、景觀、香蕉樹、萬丹、奇景
 
@@ -446,7 +512,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 *2026-12-16 12:10｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F17%2Fde%2F82%2F13%2F17de82134f77ecabe29671e4e7b53ff9.webp&q=75" alt="沈伯洋直播抖內破350萬 徐巧芯：沒有違法要怎麼賺錢是他的自由"></div><p align="center"><em>沈伯洋直播抖內破350萬 徐巧芯：沒有違法要怎麼賺錢是他的自由</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/17/de/82/13/17de82134f77ecabe29671e4e7b53ff9.webp" alt="沈伯洋直播抖內破350萬 徐巧芯：沒有違法要怎麼賺錢是他的自由"></div><p align="center"><em>沈伯洋直播抖內破350萬 徐巧芯：沒有違法要怎麼賺錢是他的自由</em></p>
 
 民進黨立委沈伯洋昨（15）日開啟「Happy ㄅ‘s Day」直播，同時在線觀看突破16萬人，抖內金額達到350萬，雙雙刷新開始直播後的記錄。對此，國民黨立委徐巧芯今（16）日表示，在觀感上每個人想法不同，就尊重大家，在沒有違法的前提下，要怎麼賺錢是他的自由。
 
@@ -460,11 +526,11 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 沈伯洋指出，他會公開告訴大家用途、用多少，並一一列舉給大家，在還沒修法之前，自己就用修法最高標準，告訴大家要怎麼這筆錢用在「善」、對社會有利的事情上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1b%2F9c%2F89%2Fd1%2F1b9c89d140c1005f5d149e9b3fef2237.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1b/9c/89/d1/1b9c89d140c1005f5d149e9b3fef2237.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb8%2F98%2F95%2F6b%2Fb898956bf6a216fe76378300b562541a.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b8/98/95/6b/b898956bf6a216fe76378300b562541a.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F91%2F6d%2Fb6%2F39%2F916db63998b6d749b00adcc0e89ae7f9.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/91/6d/b6/39/916db63998b6d749b00adcc0e89ae7f9.webp"></div>
 
 標籤：直播、徐巧芯、沈伯洋、抖內
 
@@ -490,7 +556,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 陸龜價格有高有低，後續的飼養空間，飲食和醫療照護，也都是一筆不小的開銷，業者也提醒飼養前一定要做好功課，不要一時喜歡就帶回家，最後又隨意棄養，讓牠們無家可歸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611243104669.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611243104669.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112727.jpg&q=75"></div>
 
@@ -506,7 +572,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 雲林斗六市長選舉驗票結果出爐 尹令瑛宣布敗選：尊重司法、信任選票
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffc%2F43%2F47%2F04%2Ffc4347042cb57065f0634225d052eead.webp&q=75" alt="圖片翻攝自 尹令瑛 臉書"></div><p align="center"><em>圖片翻攝自 尹令瑛 臉書</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/fc/43/47/04/fc4347042cb57065f0634225d052eead.webp" alt="圖片翻攝自 尹令瑛 臉書"></div><p align="center"><em>圖片翻攝自 尹令瑛 臉書</em></p>
 
 雲林縣斗六市長選舉，民進黨斗六市長候選人尹令瑛以 27 票之差，敗給國民黨斗六市長候選人黃尤美，尹令瑛向法院聲請驗票。驗票於今（16）日展開，法院派出 14 組人力針對 84 個投開票所、近 6 萬票逐一檢視，稍早結果出爐，雙方差距拉到個位數，對此，尹令瑛在社群平台中發文宣布敗選，並強調「尊重司法、信任選票」。
 
@@ -540,11 +606,11 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 花蓮縣長選舉地院今驗票 張峻委任8名律師到場
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112471.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112471.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F16%2Fad%2Ff1%2F30%2F16adf1302dd2c48be1b24ceda3ac3929.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/16/ad/f1/30/16adf1302dd2c48be1b24ceda3ac3929.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F06%2F14%2F6c%2Fd8%2F06146cd8b04fcfaeaf6af871f4d46611.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/06/14/6c/d8/06146cd8b04fcfaeaf6af871f4d46611.webp"></div>
 
 標籤：選舉、斗六、驗票
 
@@ -556,7 +622,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 台南百年古蹟知事官邸生活館明年三月結束營業 即日起全館商品大優惠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F6b%2F38%2F75%2F8c%2F6b38758c0847228fd5932cd97d86b0ef.webp&q=1" alt="台南知事官邸生活館明年三月底結束營業"></div><p align="center"><em>台南知事官邸生活館明年三月底結束營業</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/6b/38/75/8c/6b38758c0847228fd5932cd97d86b0ef.webp" alt="台南知事官邸生活館明年三月底結束營業"></div><p align="center"><em>台南知事官邸生活館明年三月底結束營業</em></p>
 
 雖然挺過了疫情，但附近地下道封閉，交通衝擊等等因素，有最浪漫古蹟封號的台南知事官邸，宣布明年三月底結束營運。館方自即日起至熄燈日止，全面展開「感恩告別特惠」，除了館內精選文創商品、家具選物、藝術展品特賣優惠外，更釋出活動與館內設備，邀請所有市民與喜愛官邸的朋友把握最後機會帶走屬於知事官邸的生活美學記憶，開放同業與創業者整批議價，希望讓美學設備在其他地方繼續發揮價值。
 
@@ -578,17 +644,71 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/df/c6/36/6c/dfc6366cead59b3837e0f996a6435a81.webp" alt="近七年來，台南知事官邸生活館舉辦多場藝文活動"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F84%2F5b%2Fd8%2F4f%2F845bd84fa791b67da82007b22facdcd9.webp&q=75" alt="館內展覽空間也有不定期藝術策展"></div><p align="center"><em>館內展覽空間也有不定期藝術策展</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/84/5b/d8/4f/845bd84fa791b67da82007b22facdcd9.webp" alt="館內展覽空間也有不定期藝術策展"></div><p align="center"><em>館內展覽空間也有不定期藝術策展</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa8%2F19%2F3e%2Fc8%2Fa8193ec8a0d245b7c54766b6b5e94b0c.webp&q=75" alt="即日起至明年三月底館方舉辦展品特賣會"></div><p align="center"><em>即日起至明年三月底館方舉辦展品特賣會</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/a8/19/3e/c8/a8193ec8a0d245b7c54766b6b5e94b0c.webp" alt="即日起至明年三月底館方舉辦展品特賣會"></div><p align="center"><em>即日起至明年三月底館方舉辦展品特賣會</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612163112553.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612163112553.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F66%2Fb0%2Fa4%2F4d%2F66b0a44d8d28aeac7260b8d17ede8c0d.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/66/b0/a4/4d/66b0a44d8d28aeac7260b8d17ede8c0d.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2F44%2Fd3%2F03%2Fac44d30307a9c26b292c3afbddb1709b.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/44/d3/03/ac44d30307a9c26b292c3afbddb1709b.webp"></div>
 
 標籤：文創、台南知事官邸
+
+
+---
+### 冷空氣升級！挑戰強烈大陸冷氣團　「這2天」全台急凍 - 氣象
+
+*2026-12-17 16:50｜華視新聞網*
+
+冷空氣升級！挑戰強烈大陸冷氣團 「這2天」全台急凍
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/ab/dc/5e/be/abdc5ebed0a2882cf2c6714e5dcdb831.webp" alt="(圖/資料照片)"></div><p align="center"><em>(圖/資料照片)</em></p>
+
+首波冷氣團將至！中央氣象署表示，本週六(19日)晚間鋒面通過及冷空氣南下，可能會來到大陸冷氣團或強烈大陸冷氣團等級，各地氣溫明顯下降，中部以北及宜蘭、花蓮地區低溫降到12度；南部及台東17至18度，並且將持續影響到下週二(22日)清晨，記得做好保暖準備。
+
+氣象署表示，明(18)日東北季風稍減弱，各地氣溫回升，早晚天氣仍較涼，北部、東半部地區、恆春半島及金門、馬祖有局部短暫雨，中南部山區及澎湖有零星短暫雨，其他地區為多雲到晴。
+
+19日白天鋒面接近，各地降雨機率升高，北部、花東地區及恆春半島有局部陣雨機率，不過白天各地高溫都還在25度左右，中南部及台東約28至30度，但到了晚上鋒面通過及冷空氣南下影響，各地氣溫將明顯下降。
+
+氣象署指出，這波冷空氣預估將達到大陸冷氣團或強烈大陸冷氣團等級，19(六)晚起至21(一)低溫預測中部以北及宜蘭、花蓮12至15度，南部及台東17至18度，澎湖17至20度，金門13度，馬祖12度。
+
+降雨方面，19日晚至20日清晨北部地區有短暫陣雨，並有局部較大雨勢發生的機率，其他地區有局部短暫陣雨，20日白天起北部、東半部地區、恆春半島及中南部山區有局部短暫雨，其他地區為局部短暫雨後多雲。
+
+21日則逐漸轉乾冷，到了22日大陸冷氣團或強烈大陸冷氣團逐漸減弱，白天起氣溫回升，不過氣象署提醒，21日晚間到22日清晨各地氣溫仍低，尤其中部地區受到輻射冷卻影響，溫度會再更低一些，務必做好保暖準備。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/f1/fe/58/8f/f1fe588f24078fc0c37f5c68e317296f.webp"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F99%2Fbf%2F48%2F31%2F99bf4831824cb720e8d15ee8616f9a00.webp&q=1"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173113003.jpg"></div>
+
+標籤：天氣、冷氣團、降溫、氣象
+
+
+---
+### 賴清德國防大學演說「2學員台下嘻笑」遭點名起立　總統府：高度重視軍紀 - 政治
+
+*2026-12-17 16:10｜華視新聞網*
+
+賴清德國防大學演說「2學員台下嘻笑」遭點名起立 總統府：高度重視軍紀
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F99%2Fbf%2F48%2F31%2F99bf4831824cb720e8d15ee8616f9a00.webp&q=1" alt="(圖/資料照片)"></div><p align="center"><em>(圖/資料照片)</em></p>
+
+總統賴清德今(17)日上午在國防大學演講時，有兩位海軍學員在台下訕笑引起賴清德注意，並點名2人詢問「你們在笑什麼？」接著更問國防大學校長唐華上將如何處置，場面一度尷尬。對此，總統府發言人郭雅慧表示，總統身為三軍統帥，高度重視軍紀，期勉每一位幹部都能以身作則，展現軍人應有的紀律與榮譽。
+
+根據《中時新聞網》報導，賴清德今上午到桃園八德國防大學，勗勉國軍軍官深造教育，現場約800位來自陸海空學院等上校級以上幹部學員。不過，就在賴清德致詞時提到政府提升國軍待遇時，台下2名坐在前排的海軍指參班學員低頭交談且發出笑聲。
+
+由於聲量過大，引起賴清德注意，他停下致詞並點名2人起立，問「我在講話你們也在講話，你們在笑什麼？」學員則當場否認，賴清德又點名旁邊另一名學員起立，詢問是否聽見笑聲，學員則未回答。接著總統又點名校長唐華起立，詢問如何處置？唐華嚴肅回答：「報告總統，我們會再秉公處理。」
+
+賴清德隨後也緩和氣氛，表示自己知道第三位被叫起來的學員沒有笑，如果被點名的2人當下願意承認，他會原諒，後續就交由校方處理。據傳，有陪同的國防部官員表示，賴清德在離開國防大學前，表示不希望因演講插曲影響兩位學員發展，請校長不要處罰兩位學員。
+
+針對此事，總統府發言人郭雅慧回應，總統身為三軍統帥，今天出席國防大學勗勉國軍軍官深造教育，除了重視國軍官兵保護國家的安全責任，總統也表達高度重視軍紀。國防大學肩負培育國軍高階幹部的重責，總統期勉每一位幹部都能以身作則，展現軍人應有的紀律與榮譽。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611203103480.jpg"></div>
+
+標籤：賴清德、海軍、三軍統帥、國防大學
 
 
 ---
@@ -632,7 +752,7 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 塩埕天后宮建醮大典 縮小百倍重現遶境盛況
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F99%2Fbf%2F48%2F31%2F99bf4831824cb720e8d15ee8616f9a00.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/99/bf/48/31/99bf4831824cb720e8d15ee8616f9a00.webp"></div>
 
 賴清德國防大學演說「2學員台下嘻笑」遭點名起立 總統府：高度重視軍紀
 
@@ -674,11 +794,11 @@ CNN記者說：「在記者會上，警方表示，奎恩三年前也發生過�
 
 未來，國票證券將持續結合企業與各分公司的在地資源，深化對不同族群的關懷與支持，讓「全台愛心列車」不只傳遞年末的溫暖，更逐步累積企業與地區之間互助的關係，實踐國票證券與在地共好的永續價值！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff2%2Ff1%2Ffa%2F30%2Ff2f1fa3052b73872565b0b42ee26e293.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/83/5c/44/2d/835c442dff1b05adac63c59933d4b9d6.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112599.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173113036.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F75%2F17%2F9f%2F65%2F75179f65c600100b44b74e2e9f1a7216.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ab/dc/5e/be/abdc5ebed0a2882cf2c6714e5dcdb831.webp"></div>
 
 標籤：公益、國票證券
 
@@ -706,53 +826,33 @@ C羅續拚紀錄！ 艾納斯客場踢館費哈「反客為主」
 
 
 ---
-### 今各地降雨機率增　基隆北海岸.宜蘭局部大雨 - 氣象
+### 模擬遊戲「體驗手搖飲店員」爆紅！反擊摸魚同事、奧客　網嗨：好紓壓 - 生活
 
-*2026-12-17 12:40｜華視新聞網*
+*2026-12-17 15:57｜華視新聞網*
 
-今各地降雨機率增 基隆北海岸.宜蘭局部大雨
+模擬遊戲「體驗手搖飲店員」爆紅！反擊摸魚同事、奧客 網嗨：好紓壓
 
-今天受到東北季風增強影響，全台有雨，氣象署針對新北跟基隆發布大雨特報，另外，週日也將迎來入冬後首波「大陸冷氣團」，更會斷崖式降溫，最新氣象資訊交給氣象主播孫宇莉。
+<div align="center"><img src="https://www.cts.com.tw/data/images/b6/02/bc/31/b602bc31f3b9f0f0d37a5f79d8e3bdee.webp" alt="圖／翻攝遊戲網頁"></div><p align="center"><em>圖／翻攝遊戲網頁</em></p>
 
-今(17)日東北季風稍增強，各地早晚仍偏涼，低溫約17至21度，白天北部及宜花稍涼，高溫約22至25度，中南部及臺東可來到26至29度，感受較舒適溫暖；環境水氣增多，各地降雨機率提高，外出請攜帶雨具備用，特別是在基隆北海岸及宜蘭地區有短暫陣雨，並有局部大雨發生，中部以北及花東地區有局部短暫陣雨，而在南部地區也有零星下雨機會；若溫度與水氣條件配合，海拔3500公尺以上高山有零星降雪機率，前往高山請留意道路結冰及路面溼滑情形。
+近日一名網友自行開發了一款免費網頁遊戲，以台灣手搖飲店為背景，讓玩家體驗手搖店的忙碌日常，更設定玩家身旁出現一名摸魚同事「阿哲」，不僅不幫忙接單、搖飲料等工作，還會一直說話刺激玩家，而玩家則可以拿飲料或手邊東西反擊他，讓遊戲玩下來相當紓壓，引發網上熱議。
 
-離島天氣：澎湖陰時多雲短暫陣雨，21至24度；金門陰短暫陣雨，26至20度；馬祖陰短暫陣雨，13至15度。
+遊戲開發者為Sam Aoteman，他透露，是使用 GPT 6.3 Astra協助做出這款叫《55男 一人手搖飲生存模擬器》的免費遊戲，主要讓玩家能從頭體驗接單、製作、封裝和出杯等手搖店流程，不但在一開店就要想辦法消化33位排隊顧客，還要忍受身旁不願幫忙的同事「阿哲」，相當考驗玩家耐力。
 
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+根據遊戲設定，阿哲會有在一旁挖鼻孔、滑手機，不一起參與工作 等超雷行徑，玩家則得獨自忍受高強度體力活，倘若不慎出錯，就可能面臨訂單越積越多的慘況，而玩家也並非不能反擊，像是面對雷隊友阿哲或者奧客，也可以透過丟擲操作，將飲料直接撥到阿哲或奧客身上。
 
-今白天短暫回溫！晚起變天 明中北部.東部下雨
+或者玩家也能指派工作給阿哲，只是阿哲只會配合15秒，又再度回到偷懶狀態。此外，有趣的還有，遊戲甚至還設有自動離職等9種不同結局，讓不少人直呼超級紓壓。
 
-東北季風續影響 今迎風面濕涼.沿海強陣風
+許多人玩過紛紛表示，「超好玩」、「丟奧客這功能，現實怎麼還沒更新」、「可以新增打阿哲功能嗎」、「超好笑！履歷以後可以寫在55嵐打工過嗎」、「只有店長來的時候，裝忙做一杯，其他時候都一直忙著丟阿哲」、「我一直潑阿哲飲料超好笑 喔對沒拿杯子有bug 但可以丟他跟自動離職還不錯爽」、「快笑死」。
 
-鋒面襲+東北季風增強 北東濕涼沿海強陣風
+開發人也表示，完全沒想到遊戲會突然爆紅，本來只是想做個可以把珍奶丟到客人臉上的遊戲，不想因此給現實中的店家添麻煩，所以決定改名為「55男」，唯一沒變的是阿哲還在挖鼻孔，若有興趣想玩的人，無須另外下載遊戲，只要前往網站就能體驗，且支援手機和PC網頁。
 
-入冬「第一波冷氣團」來襲 週日溫度一路降
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F99%2Fbf%2F48%2F31%2F99bf4831824cb720e8d15ee8616f9a00.webp&q=1"></div>
 
-北.宜甩雨濕涼 週末挑戰「首波冷氣團」探12度
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173112995.jpg"></div>
 
-未來一週天氣變化大！週末「強冷空氣」報到 氣象署曝最冷時段
+<div align="center"><img src="https://www.cts.com.tw/data/images/82/2a/0c/35/822a0c35d87dc5bacab3da29d6ddca09.webp"></div>
 
-東北季風減弱 清晨各地仍涼 迎風面零星雨
-
-挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
-
-11縣市颳8級強風！ 明回暖雨緩 週末恐探12度
-
-把握今短暫好天氣！ 明降雨增 週末斷崖式降溫濕冷
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112877.jpg&q=75"></div>
-
-正副議長「藍白合」破局？ 陳炳甫：原則以藍人選為主
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112879.jpg&q=75"></div>
-
-「大港開唱」房價漲？飯店1晚1.5萬 觀光局將開罰
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112878.jpg"></div>
-
-手搖飲放9小時「半價賣」驚發酸 業者歉：人員疏失
-
-標籤：天氣、氣象、華視生活氣象
+標籤：遊戲、網友、免費、手搖飲店
 
 
 ---
@@ -936,6 +1036,56 @@ C羅續拚紀錄！ 艾納斯客場踢館費哈「反客為主」
 
 
 ---
+### 今各地降雨機率增　基隆北海岸.宜蘭局部大雨 - 氣象
+
+*2026-12-17 12:40｜華視新聞網*
+
+今各地降雨機率增 基隆北海岸.宜蘭局部大雨
+
+今天受到東北季風增強影響，全台有雨，氣象署針對新北跟基隆發布大雨特報，另外，週日也將迎來入冬後首波「大陸冷氣團」，更會斷崖式降溫，最新氣象資訊交給氣象主播孫宇莉。
+
+今(17)日東北季風稍增強，各地早晚仍偏涼，低溫約17至21度，白天北部及宜花稍涼，高溫約22至25度，中南部及臺東可來到26至29度，感受較舒適溫暖；環境水氣增多，各地降雨機率提高，外出請攜帶雨具備用，特別是在基隆北海岸及宜蘭地區有短暫陣雨，並有局部大雨發生，中部以北及花東地區有局部短暫陣雨，而在南部地區也有零星下雨機會；若溫度與水氣條件配合，海拔3500公尺以上高山有零星降雪機率，前往高山請留意道路結冰及路面溼滑情形。
+
+離島天氣：澎湖陰時多雲短暫陣雨，21至24度；金門陰短暫陣雨，26至20度；馬祖陰短暫陣雨，13至15度。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+今白天短暫回溫！晚起變天 明中北部.東部下雨
+
+東北季風續影響 今迎風面濕涼.沿海強陣風
+
+鋒面襲+東北季風增強 北東濕涼沿海強陣風
+
+入冬「第一波冷氣團」來襲 週日溫度一路降
+
+北.宜甩雨濕涼 週末挑戰「首波冷氣團」探12度
+
+未來一週天氣變化大！週末「強冷空氣」報到 氣象署曝最冷時段
+
+東北季風減弱 清晨各地仍涼 迎風面零星雨
+
+挑戰入冬首波冷氣團！ 週末有感降溫「低溫下探12度」
+
+11縣市颳8級強風！ 明回暖雨緩 週末恐探12度
+
+把握今短暫好天氣！ 明降雨增 週末斷崖式降溫濕冷
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112877.jpg"></div>
+
+正副議長「藍白合」破局？ 陳炳甫：原則以藍人選為主
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112879.jpg"></div>
+
+「大港開唱」房價漲？飯店1晚1.5萬 觀光局將開罰
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112878.jpg"></div>
+
+手搖飲放9小時「半價賣」驚發酸 業者歉：人員疏失
+
+標籤：天氣、氣象、華視生活氣象
+
+
+---
 ### 藍委籲普發石油津貼1萬　主計長：油價凍漲優先 - 綜合
 
 *2026-04-14 08:45｜華視新聞網*
@@ -972,15 +1122,15 @@ C羅續拚紀錄！ 艾納斯客場踢館費哈「反客為主」
 
 北市松信議員初選白熱化！ 藍雙姝市場碰頭冷冰冰
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -1002,10 +1152,10 @@ C羅續拚紀錄！ 艾納斯客場踢館費哈「反客為主」
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc6%2F0c%2Fe6%2F8b%2Fc60ce68b3e16838d00a630316e0c4052.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/c6/0c/e6/8b/c60ce68b3e16838d00a630316e0c4052.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112916.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112916.jpg"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

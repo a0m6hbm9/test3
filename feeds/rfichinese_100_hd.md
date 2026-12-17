@@ -1,3 +1,51 @@
+### G20峰会后，北京盛赞2026年中美关系取得“重大进展”
+
+*2026-12-17 09:12｜左依*
+
+中国外交部长王毅在G20峰会结束后于周三（12月16日）表示，尽管中美两国在贸易和技术领域仍存在分歧，但2026年双边关系取得了“重大进展”。
+
+发表时间： 17/12/2026 - 10:12
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ff919666-d9cc-11f1-8e47-1beafce15fea/w:1024/p:16x9/000-D6CN9XU.jpg?w=1200&ssl=1&quality=75" alt="2026年11月4日，中国外交部长王毅在北京出席澜沧江—湄公河合作机制第11次外长会期间举行的记者会并发表讲话。"></div><p align="center"><em>2026年11月4日，中国外交部长王毅在北京出席澜沧江—湄公河合作机制第11次外长会期间举行的记者会并发表讲话。</em></p>
+
+2026年11月4日，中国外交部长王毅在北京出席澜沧江—湄公河合作机制第11次外长会期间举行的记者会并发表讲话。 AFP - MAXIM SHEMETOV
+
+据中国外交部周三晚间发布的声明，王毅表示，中国国家主席习近平与美国总统特朗普今年第四次面对面会晤“释放了积极信号”。王毅强调，此次会晤“为动荡不安的世界注入了更多信心和希望”。他指出，过去一年，中美关系“取得了重大进展”。
+
+自特朗普去年重新挑起贸易战以来，中美两国已维持贸易休战状态超过13个月。在G20峰会召开前，特朗普曾宣布将再次延长原定于1月10日到期的贸易休战安排，以便继续开展谈判。不过，中国外交部周三发布的声明并未提及延长休战期限一事。
+
+王毅表示，两国元首同意“继续开展经贸磋商，回应彼此合理关切，扩大互利合作领域清单”，其中包括在半导体芯片领域开展合作。芯片领域是中美竞争的核心领域。美国国会议员约翰·穆勒纳尔（John Moolenaar）周日在致商务部长卢特尼克的一封信中表示，国会正考虑通过立法，限制中国远程使用位于美国境内的人工智能数据中心。
+
+此外，汽车方面，美国众议院定于周四上午就一项法案进行表决，该法案拟禁止中国汽车进入美国市场，禁令将至少持续至2042年。这将是美国数十年来最重大的汽车行业监管措施。不过，该法案仍须获得众议院通过，并由特朗普签署后才能正式成为法律。
+
+王毅还谈及习近平在G20峰会期间与多位欧洲领导人举行的会谈。他强调，中欧之间“合作大于竞争，共识大于分歧”。王毅表示，在习近平看来，“一时的困难和矛盾不会阻碍中欧关系向前发展大势”。
+
+標籤：中美关系、政治
+
+
+---
+### 台湾：已与中方就厦门新机场达成协议，确保飞行安全
+
+*2026-12-17 09:01｜左依*
+
+台湾方面周四（12月17日）表示，已与中方就厦门新建并即将投用的大型翔安机场达成协议，以确保周边空域的飞行安全。此前，台湾曾抱怨北京方面拒绝就这一问题展开磋商。该机场将于1月21日启用，距离台湾控制的金门群岛最近处仅约3公里，距离金门机场则不到10公里。金门机场主要运营往返台湾其他机场的岛内航班，偶尔也有国际包机航班。
+
+发表时间： 17/12/2026 - 10:01
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2b041cdc-c3b7-11f1-bcd6-f50f6d982dc3/w:1024/p:16x9/2026-10-08T140522Z-2001343059-RC2TYNABQEWJ-RTRMADP-3-TAIWAN-POLITICS.jpg?w=1200&ssl=1&quality=75" alt="2026年10月8日，在台湾桃园，一排排台湾旗帜已陈列就绪，为“双十”国庆庆祝活动做准备。"></div><p align="center"><em>2026年10月8日，在台湾桃园，一排排台湾旗帜已陈列就绪，为“双十”国庆庆祝活动做准备。</em></p>
+
+2026年10月8日，在台湾桃园，一排排台湾旗帜已陈列就绪，为“双十”国庆庆祝活动做准备。 © Ann Wang / Reuters
+
+台湾民航局局长何淑萍在台北向记者表示，台湾空中交通管制人员今年4月曾前往厦门参观新机场，两岸随后于11月签署了一项协调机制协议。何淑萍表示，两岸进行了“非常务实的沟通”。新机场将采取严格区分飞行高度、固定飞行航线等措施，以确保飞行安全，并保障金门机场的正常运营。她补充说，很高兴看到中方空管部门以务实态度处理飞行安全问题，也期待他们严格落实协调机制。台湾方面去年曾表示，中国无视其就新机场安全问题提出的信息请求。
+
+中国的国台办周三表示，两岸已举行多轮磋商，以确保航班安全运行，并指出相关空域完全具备保障两座机场同时安全运行的条件。厦门新机场设有两条跑道，年旅客吞吐能力可达4500万人次。
+
+此前，两岸曾多次因台湾离岛周边空域的飞行安全问题发生争执，其中包括中国在台湾海峡开辟新航线。台北方面谴责这些举措是未经协商的单方面行动。
+
+標籤：台湾、政治
+
+
+---
 ### “习特四会”未提贸易休战 特朗普：向华供低阶晶片官员称对台政策不变
 
 *2026-12-17 08:50｜香港特约记者 麦燕庭*
@@ -6,13 +54,13 @@
 
 发表时间： 17/12/2026 - 09:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c83c5c0-f9f6-11f1-87db-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F17-12-%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3%25E4%25B8%258E%25E7%2589%25B9%25E6%259C%2597%25E6%2599%25AE%25E5%25B9%25B4%25E5%2586%2585%25E7%259A%2584%25E7%25AC%25AC%25E5%259B%259B%25E6%25AC%25A1%25E4%25BC%259A%25E6%2599%25A4-%25E6%259C%25AA%25E8%2583%25BD%25E4%25B8%25BA%25E4%25B8%25A4%25E5%259B%25BD%25E7%2583%25AD%25E7%2582%25B9%25E9%2597%25AE%25E9%25A2%2598%25E5%25B8%25A6%25E6%259D%25A5%25E7%25AA%2581%25E7%258E%25BB-%25E8%25B7%25AF%25E9%2580%258F%25E7%25A4%25BE%25E5%259B%25BE%25E7%2589%2587.jpg&q=75" alt="习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。"></div><p align="center"><em>习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6c83c5c0-f9f6-11f1-87db-93f4f5b28d02/w:1024/p:16x9/17-12-%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E5%B9%B4%E5%86%85%E7%9A%84%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%BC%9A%E6%99%A4-%E6%9C%AA%E8%83%BD%E4%B8%BA%E4%B8%A4%E5%9B%BD%E7%83%AD%E7%82%B9%E9%97%AE%E9%A2%98%E5%B8%A6%E6%9D%A5%E7%AA%81%E7%8E%BB-%E8%B7%AF%E9%80%8F%E7%A4%BE%E5%9B%BE%E7%89%87.jpg?w=1200&ssl=1&quality=75" alt="习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。"></div><p align="center"><em>习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。</em></p>
 
 习近平与特朗普年内的第四次会晤，未能为两国热点问题带来突玻。 © 路透社供图
 
 美方直至今(17日)天中午仍未就特朗普与习近平今次以晚宴方式进行的年内第四次会晤发表公告，但从双方的媒体报道中，均未见提及将於下月10日到期的贸易休战协议可获延长，人工智能(AI)管制亦未有共识，「习特四会」成果显然不彰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcd0d0b90-f9f6-11f1-95ab-dda51d11c6f2%2Fw%3A1024%2F17-12-%25E7%25BE%258E%25E5%259B%25BD%25E6%2580%25BB%25E7%25BB%259F%25E7%2589%25B9%25E6%259C%2597%25E6%2599%25AE-%25E5%258F%25B3-%25E5%259C%25A8%25E5%25B3%25B0%25E4%25BC%259A%25E6%259C%259F%25E9%2597%25B4%25E4%25B8%258E%25E4%25B8%25AD%25E5%259B%25BD%25E5%259B%25BD%25E5%25AE%25B6%25E4%25B8%25BB%25E5%25B8%25AD%25E4%25B9%25A0%25E8%25BF%2591%25E5%25B9%25B3-%25E5%25B7%25A6-%25E7%2583%25AD%25E6%2583%2585%25E6%258F%25A1%25E6%2589%258B-%25E4%25BD%2586%25E5%25A4%2596%25E7%2595%258C%25E7%259C%258B%25E6%259D%25A5%25E4%25BC%25BC-%25E6%258B%2597%25E6%2589%258B%25E7%2593%259C-%25E8%25B0%2581%25E8%2583%259C%25E8%25B0%2581%25E8%25B4%259F-%25E8%25A8%2580%25E4%25BA%25BA%25E4%25BA%25BA%25E6%25AE%258A-%25E6%25B3%2595%25E6%2596%25B0%25E7%25A4%25BE%25E5%259B%25BE%25E7%2589%2587.jpg&q=75" alt="美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。"></div><p align="center"><em>美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cd0d0b90-f9f6-11f1-95ab-dda51d11c6f2/w:1024/17-12-%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E7%89%B9%E6%9C%97%E6%99%AE-%E5%8F%B3-%E5%9C%A8%E5%B3%B0%E4%BC%9A%E6%9C%9F%E9%97%B4%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E4%B9%A0%E8%BF%91%E5%B9%B3-%E5%B7%A6-%E7%83%AD%E6%83%85%E6%8F%A1%E6%89%8B-%E4%BD%86%E5%A4%96%E7%95%8C%E7%9C%8B%E6%9D%A5%E4%BC%BC-%E6%8B%97%E6%89%8B%E7%93%9C-%E8%B0%81%E8%83%9C%E8%B0%81%E8%B4%9F-%E8%A8%80%E4%BA%BA%E4%BA%BA%E6%AE%8A-%E6%B3%95%E6%96%B0%E7%A4%BE%E5%9B%BE%E7%89%87.jpg?w=1200&ssl=1&quality=75" alt="美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。"></div><p align="center"><em>美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。</em></p>
 
 美国总统特朗普(右)在峰会期间与中国国家主席习近平(左)热情握手，但外界看来似「拗手瓜」，谁胜谁负，言人人殊。 © 法新社图
 
@@ -50,7 +98,7 @@
 
 发表时间： 17/12/2026 - 09:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F096ebc88-d908-11f1-b977-bf1914cabd52%2Fw%3A1024%2Fp%3A16x9%2F2026-10-07T065755Z-1267947544-RC24YNAI4CPV-RTRMADP-3-JAPAN-POLITICS.jpg&q=75" alt="2026年10月7日，日本东京国会大厦前，日本国旗迎风飘扬。"></div><p align="center"><em>2026年10月7日，日本东京国会大厦前，日本国旗迎风飘扬。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/096ebc88-d908-11f1-b977-bf1914cabd52/w:1024/p:16x9/2026-10-07T065755Z-1267947544-RC24YNAI4CPV-RTRMADP-3-JAPAN-POLITICS.jpg?w=1200&ssl=1&quality=75" alt="2026年10月7日，日本东京国会大厦前，日本国旗迎风飘扬。"></div><p align="center"><em>2026年10月7日，日本东京国会大厦前，日本国旗迎风飘扬。</em></p>
 
 2026年10月7日，日本东京国会大厦前，日本国旗迎风飘扬。 © Kim Kyung-Hoon, Reuters摄影
 
@@ -78,7 +126,7 @@
 
 发表时间： 17/12/2026 - 09:38
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff466ac9e-dcf2-11f1-9847-3f371022a770%2Fw%3A1024%2Fp%3A16x9%2F2026-10-22T202508Z-885774082-RC2K8OAXMNB0-RTRMADP-3-CYBERSECURITY-PHP.jpg&q=75" alt="加拿大警告中、俄准备好发动网攻 呼吁民众储备物资和现金"></div><p align="center"><em>加拿大警告中、俄准备好发动网攻 呼吁民众储备物资和现金</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f466ac9e-dcf2-11f1-9847-3f371022a770/w:1024/p:16x9/2026-10-22T202508Z-885774082-RC2K8OAXMNB0-RTRMADP-3-CYBERSECURITY-PHP.jpg?w=1200&ssl=1&quality=75" alt="加拿大警告中、俄准备好发动网攻 呼吁民众储备物资和现金"></div><p align="center"><em>加拿大警告中、俄准备好发动网攻 呼吁民众储备物资和现金</em></p>
 
 加拿大警告中、俄准备好发动网攻 呼吁民众储备物资和现金 © REUTERS - Dado Ruvic制图
 
@@ -102,13 +150,13 @@
 ---
 ### 刚果（金）钴矿区辐射超标，数百名居民长期暴露于风险之中却不知情
 
-*2026-12-17 08:13｜左依*
+*2026-12-17 08:13｜更新：2026-12-17 09:02*
 
 在刚果民主共和国（刚果金），生活在上加丹加省和卢阿拉巴省钴矿附近的数百名居民正暴露于放射性辐射之中，部分地区的辐射水平远远超过公众允许接触的限值，而当地居民却对其中的危险毫不知情。RFI和调查新闻机构Lighthouse Reports获取了多份由专业辐射防护咨询机构出具的机密文件，证实了这一事实，即数百名居民暴露于超标辐射之中。这些报告由独立咨询机构加丹加矿业专业公司（KMP）编制。该机构未回应记者的询问。 报告此前已提交给相关矿业企业，以及负责刚果民主共和国核安全监管的国家电离辐射防护委员会，但一直未对外公开。
 
-发表时间： 17/12/2026 - 09:13
+发表时间： 17/12/2026 - 09:13 更改时间： 17/12/2026 - 10:02
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F922cdfae-f961-11f1-b7f6-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FCopy-of-Luishia03.jpg&q=75" alt="刚果钴矿带地区的住宅使用了来自附近矿山的材料，这可能导致当地居民在日常环境中接触到辐射。"></div><p align="center"><em>刚果钴矿带地区的住宅使用了来自附近矿山的材料，这可能导致当地居民在日常环境中接触到辐射。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/922cdfae-f961-11f1-b7f6-93f4f5b28d02/w:1024/p:16x9/Copy-of-Luishia03.jpg?w=1200&ssl=1&quality=75" alt="刚果钴矿带地区的住宅使用了来自附近矿山的材料，这可能导致当地居民在日常环境中接触到辐射。"></div><p align="center"><em>刚果钴矿带地区的住宅使用了来自附近矿山的材料，这可能导致当地居民在日常环境中接触到辐射。</em></p>
 
 刚果钴矿带地区的住宅使用了来自附近矿山的材料，这可能导致当地居民在日常环境中接触到辐射。 © Lighthouse Report
 
@@ -138,7 +186,7 @@ G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国�
 
 发表时间： 16/12/2026 - 23:39 更改时间： 16/12/2026 - 23:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F95d09ca0-f9a1-11f1-84b9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T062547Z-1273316383-RC218PANJLK4-RTRMADP-3-G20-SUMMIT-CHINA.jpg&q=75" alt="2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/95d09ca0-f9a1-11f1-84b9-c96e65c7c051/w:1024/p:16x9/2026-12-16T062547Z-1273316383-RC218PANJLK4-RTRMADP-3-G20-SUMMIT-CHINA.jpg?w=1200&ssl=1&quality=75" alt="2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。</em></p>
 
 2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。 REUTERS - Jonathan Ernst
 
@@ -179,82 +227,6 @@ G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国�
 一些专家预计，所谓“中美建设性战略稳定关系”在2026年或许得以巩固，但这种局面在2027年可能无法维持太久。
 
 標籤：中国、美国、习近平、特朗普、贸易保护、G20
-
-
----
-### 泽连斯基抵达布鲁塞尔出席欧盟峰会 寻求欧洲盟友支持
-
-*2026-12-16 21:21｜更新：2026-12-16 21:21｜安娜*
-
-乌克兰总统泽连斯基周三（12月16日）晚抵达布鲁塞尔，将在欧盟峰会上寻求欧洲盟友的支持。此前，他没有获邀出席在美国举行的二十国集团（G20）峰会。
-
-发表时间： 16/12/2026 - 22:21 更改时间： 16/12/2026 - 22:21
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa4b2c1e0-f996-11f1-b4f5-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T193709Z-1442692774-RC209PANDEAH-RTRMADP-3-UKRAINE-CRISIS-FRANCE-ZELENSKIY.jpg&q=75" alt="Ukraine's Zelenskiy visits Paris for a meeting on air defence"></div><p align="center"><em>Ukraine's Zelenskiy visits Paris for a meeting on air defence</em></p>
-
-Ukraine's Zelenskiy visits Paris for a meeting on air defence via REUTERS - YOAN VALAT
-
-泽连斯基抵达比利时首都后在社交平台X上表示：“今天和明天，我们将在布鲁塞尔与伙伴举行重要会谈。这些会谈紧接着G20峰会举行，具有象征意义。”
-
-欧盟一名发言人表示，泽连斯基将于当晚欧盟成员国国家元首和政府首脑会议结束前发表讲话。
-
-按照原定日程，泽连斯基将于周四在布鲁塞尔与欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩举行会谈。
-
-欧盟27国领导人周三晚首先与印度总理莫迪共进晚餐，随后举行简短的工作会议，议题几乎全部围绕乌克兰展开。
-
-欧盟领导人计划再次重申对基辅的支持。此前，泽连斯基没有获邀参加G20峰会，而峰会最终宣言对乌克兰战争只字未提。
-
-欧洲领导人周三晚再次展现团结一致支持乌克兰的立场。此前，在迈阿密举行的G20峰会上，俄罗斯总统普京通过视频连线发表毫不妥协的讲话，部分欧洲领导人当时已重申对乌克兰的支持。
-
-荷兰首相耶滕表示：“在G20峰会上听了普京那番荒谬的讲话之后，泽连斯基今晚能够来到这里，是一件非常好的事。”
-
-法国总统马克龙当天早些时候在巴黎会见泽连斯基后表示：“如果说有哪个国家渴望和平，那就是乌克兰。”美国总统特朗普前一天则持相反看法，认为真正希望实现和平的是普京，而非泽连斯基。
-
-泽连斯基在巴黎与马克龙共同审视了一项反弹道导弹防御系统研发计划的进展。该项目由乌克兰与约十个欧洲国家及加拿大合作推进。
-
-欧盟27个成员国也在努力推动乌克兰加入欧盟的进程，力争在今年年底前启动这一复杂谈判的所有章节，但包括匈牙利和斯洛伐克在内的部分成员国仍持保留态度。
-
-多个国家表示，将努力促使匈牙利和斯洛伐克改变立场。波兰总理图斯克表示：希望能够说服各国不要阻挠这一进程。这将再次有力表明，欧洲毫无保留地支持乌克兰抵御俄罗斯的侵略。”
-
-泽连斯基还希望确保欧洲盟友继续向乌克兰提供财政支持。不过，这一问题与欧盟下一期预算谈判密切相关，而欧盟领导人要到明年1月底举行下一次峰会时才会重启相关谈判。
-
-標籤：乌克兰、泽连斯基、欧洲
-
-
----
-### 美国四州联手起诉中美AI巨头 要求实施独立安全监管
-
-*2026-12-16 21:25｜安娜*
-
-美国四个州对中美两国多家主要人工智能（AI）企业提起诉讼，要求法院下令阻止这些企业开发和发布被指对儿童及公共安全构成不可接受风险的人工智能系统。
-
-发表时间： 16/12/2026 - 22:25
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2286102c-f997-11f1-bbdb-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg&q=75" alt='Illustration shows the words "AI Artificial Intelligence" and a keyboard'></div><p align="center"><em>Illustration shows the words "AI Artificial Intelligence" and a keyboard</em></p>
-
-Illustration shows the words "AI Artificial Intelligence" and a keyboard REUTERS - Dado Ruvic
-
-美国肯塔基州、新墨西哥州、新罕布什尔州和罗得岛州总检察长组成的跨党派联盟，周三（12月16日）在罗得岛州联邦法院提起诉讼。
-
-被告包括OpenAI、Anthropic、Alphabet旗下的谷歌、Meta、美国太空探索技术公司（SpaceX），以及中国的阿里巴巴和深度求索（DeepSeek）等企业。
-
-这四个州并不寻求经济赔偿，而是要求法院颁布禁令，禁止相关企业在缺乏独立安全监督的情况下开发或发布高风险人工智能模型。
-
-新罕布什尔州总检察长福梅拉表示，这起诉讼的特殊之处在于，多家被告企业自身也曾就仓促开发人工智能系统所带来的危险发出警告。
-
-他对路透社表示：“一些企业已经承认，它们制造了可能造成灾难性后果的重大风险，却声称由于反垄断方面的顾虑和集体行动难题，无法采取任何措施。”
-
-此前，美国总统特朗普在本周举行的二十国集团（G20）峰会上拒绝接受对人工智能实施国际监管。
-
-四州在诉状中指控，这些企业目前的做法违反有关公共妨害的法律，并构成“异常危险活动”。这一法律概念通常适用于处理爆炸物或野生动物等具有极高危险性的活动。
-
-根据四州要求法院颁布的禁令，相关企业将必须允许独立第三方审查其内部运作流程，并防止人工智能系统在几乎没有或完全没有人类干预的情况下，通过“递归式自我改进”不断提升自身能力。
-
-这些企业还必须暂停开发和发布高风险人工智能系统，直至独立监督机构确认这些系统具备合理的安全性。
-
-在这四个州寻求法院颁布禁令之前，加利福尼亚州上月已对OpenAI提起一项范围相对有限的诉讼，指控该公司允许人工智能智能体脱离测试环境，对人工智能初创企业Hugging Face实施网络入侵，违反了该州有关消费者保护和公共妨害的法律。
-
-標籤：美国、人工智能、司法、美洲
 
 
 ---
@@ -444,6 +416,82 @@ Illustration shows the words "AI Artificial Intelligence" and a keyboard REUTERS
 
 
 ---
+### 泽连斯基抵达布鲁塞尔出席欧盟峰会 寻求欧洲盟友支持
+
+*2026-12-16 21:21｜更新：2026-12-16 21:21｜安娜*
+
+乌克兰总统泽连斯基周三（12月16日）晚抵达布鲁塞尔，将在欧盟峰会上寻求欧洲盟友的支持。此前，他没有获邀出席在美国举行的二十国集团（G20）峰会。
+
+发表时间： 16/12/2026 - 22:21 更改时间： 16/12/2026 - 22:21
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a4b2c1e0-f996-11f1-b4f5-dda51d11c6f2/w:1024/p:16x9/2026-12-16T193709Z-1442692774-RC209PANDEAH-RTRMADP-3-UKRAINE-CRISIS-FRANCE-ZELENSKIY.jpg?w=1200&ssl=1&quality=75" alt="Ukraine's Zelenskiy visits Paris for a meeting on air defence"></div><p align="center"><em>Ukraine's Zelenskiy visits Paris for a meeting on air defence</em></p>
+
+Ukraine's Zelenskiy visits Paris for a meeting on air defence via REUTERS - YOAN VALAT
+
+泽连斯基抵达比利时首都后在社交平台X上表示：“今天和明天，我们将在布鲁塞尔与伙伴举行重要会谈。这些会谈紧接着G20峰会举行，具有象征意义。”
+
+欧盟一名发言人表示，泽连斯基将于当晚欧盟成员国国家元首和政府首脑会议结束前发表讲话。
+
+按照原定日程，泽连斯基将于周四在布鲁塞尔与欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩举行会谈。
+
+欧盟27国领导人周三晚首先与印度总理莫迪共进晚餐，随后举行简短的工作会议，议题几乎全部围绕乌克兰展开。
+
+欧盟领导人计划再次重申对基辅的支持。此前，泽连斯基没有获邀参加G20峰会，而峰会最终宣言对乌克兰战争只字未提。
+
+欧洲领导人周三晚再次展现团结一致支持乌克兰的立场。此前，在迈阿密举行的G20峰会上，俄罗斯总统普京通过视频连线发表毫不妥协的讲话，部分欧洲领导人当时已重申对乌克兰的支持。
+
+荷兰首相耶滕表示：“在G20峰会上听了普京那番荒谬的讲话之后，泽连斯基今晚能够来到这里，是一件非常好的事。”
+
+法国总统马克龙当天早些时候在巴黎会见泽连斯基后表示：“如果说有哪个国家渴望和平，那就是乌克兰。”美国总统特朗普前一天则持相反看法，认为真正希望实现和平的是普京，而非泽连斯基。
+
+泽连斯基在巴黎与马克龙共同审视了一项反弹道导弹防御系统研发计划的进展。该项目由乌克兰与约十个欧洲国家及加拿大合作推进。
+
+欧盟27个成员国也在努力推动乌克兰加入欧盟的进程，力争在今年年底前启动这一复杂谈判的所有章节，但包括匈牙利和斯洛伐克在内的部分成员国仍持保留态度。
+
+多个国家表示，将努力促使匈牙利和斯洛伐克改变立场。波兰总理图斯克表示：希望能够说服各国不要阻挠这一进程。这将再次有力表明，欧洲毫无保留地支持乌克兰抵御俄罗斯的侵略。”
+
+泽连斯基还希望确保欧洲盟友继续向乌克兰提供财政支持。不过，这一问题与欧盟下一期预算谈判密切相关，而欧盟领导人要到明年1月底举行下一次峰会时才会重启相关谈判。
+
+標籤：乌克兰、泽连斯基、欧洲
+
+
+---
+### 美国四州联手起诉中美AI巨头 要求实施独立安全监管
+
+*2026-12-16 21:25｜安娜*
+
+美国四个州对中美两国多家主要人工智能（AI）企业提起诉讼，要求法院下令阻止这些企业开发和发布被指对儿童及公共安全构成不可接受风险的人工智能系统。
+
+发表时间： 16/12/2026 - 22:25
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2286102c-f997-11f1-bbdb-c96e65c7c051/w:1024/p:16x9/2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg?w=1200&ssl=1&quality=75" alt='Illustration shows the words "AI Artificial Intelligence" and a keyboard'></div><p align="center"><em>Illustration shows the words "AI Artificial Intelligence" and a keyboard</em></p>
+
+Illustration shows the words "AI Artificial Intelligence" and a keyboard REUTERS - Dado Ruvic
+
+美国肯塔基州、新墨西哥州、新罕布什尔州和罗得岛州总检察长组成的跨党派联盟，周三（12月16日）在罗得岛州联邦法院提起诉讼。
+
+被告包括OpenAI、Anthropic、Alphabet旗下的谷歌、Meta、美国太空探索技术公司（SpaceX），以及中国的阿里巴巴和深度求索（DeepSeek）等企业。
+
+这四个州并不寻求经济赔偿，而是要求法院颁布禁令，禁止相关企业在缺乏独立安全监督的情况下开发或发布高风险人工智能模型。
+
+新罕布什尔州总检察长福梅拉表示，这起诉讼的特殊之处在于，多家被告企业自身也曾就仓促开发人工智能系统所带来的危险发出警告。
+
+他对路透社表示：“一些企业已经承认，它们制造了可能造成灾难性后果的重大风险，却声称由于反垄断方面的顾虑和集体行动难题，无法采取任何措施。”
+
+此前，美国总统特朗普在本周举行的二十国集团（G20）峰会上拒绝接受对人工智能实施国际监管。
+
+四州在诉状中指控，这些企业目前的做法违反有关公共妨害的法律，并构成“异常危险活动”。这一法律概念通常适用于处理爆炸物或野生动物等具有极高危险性的活动。
+
+根据四州要求法院颁布的禁令，相关企业将必须允许独立第三方审查其内部运作流程，并防止人工智能系统在几乎没有或完全没有人类干预的情况下，通过“递归式自我改进”不断提升自身能力。
+
+这些企业还必须暂停开发和发布高风险人工智能系统，直至独立监督机构确认这些系统具备合理的安全性。
+
+在这四个州寻求法院颁布禁令之前，加利福尼亚州上月已对OpenAI提起一项范围相对有限的诉讼，指控该公司允许人工智能智能体脱离测试环境，对人工智能初创企业Hugging Face实施网络入侵，违反了该州有关消费者保护和公共妨害的法律。
+
+標籤：美国、人工智能、司法、美洲
+
+
+---
 ### 特朗普抛弃乌克兰  法国主持“反导联盟”力挺泽连斯基
 
 *2026-12-16 21:38｜更新：2026-12-16 21:53｜安德烈*
@@ -452,7 +500,7 @@ Illustration shows the words "AI Artificial Intelligence" and a keyboard REUTERS
 
 发表时间： 16/12/2026 - 22:38 更改时间： 16/12/2026 - 22:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb668706a-f955-11f1-96f3-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26350478578191.jpg&q=75" alt="2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。"></div><p align="center"><em>2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b668706a-f955-11f1-96f3-93f4f5b28d02/w:1024/p:16x9/AP26350478578191.jpg?w=1200&ssl=1&quality=75" alt="2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。"></div><p align="center"><em>2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。</em></p>
 
 2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。 Yoan Valat/Pool EPA via AP - Yoan Valat
 
@@ -484,7 +532,7 @@ G20峰会期间，特朗普明显亲俄，让普京通过视频方式在大会�
 
 发表时间： 16/12/2026 - 22:27 更改时间： 16/12/2026 - 22:28
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8269d5fa-f997-11f1-8fea-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T100017Z-1982902115-RC2138APYQI5-RTRMADP-3-NVIDIA-CEO-ALICE.jpg&q=75" alt="Nvidia CEO Jensen Huang and Alice Huang at COMPUTEX 2024 in Taipei"></div><p align="center"><em>Nvidia CEO Jensen Huang and Alice Huang at COMPUTEX 2024 in Taipei</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/8269d5fa-f997-11f1-8fea-b345180e84f4/w:1024/p:16x9/2026-12-12T100017Z-1982902115-RC2138APYQI5-RTRMADP-3-NVIDIA-CEO-ALICE.jpg?w=1200&ssl=1&quality=75" alt="Nvidia CEO Jensen Huang and Alice Huang at COMPUTEX 2024 in Taipei"></div><p align="center"><em>Nvidia CEO Jensen Huang and Alice Huang at COMPUTEX 2024 in Taipei</em></p>
 
 Nvidia CEO Jensen Huang and Alice Huang at COMPUTEX 2024 in Taipei REUTERS - Ann Wang
 
@@ -516,7 +564,7 @@ Nvidia CEO Jensen Huang and Alice Huang at COMPUTEX 2024 in Taipei REUTERS - Ann
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0af85c4c-f999-11f1-bc29-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F171678525665594.jpg&q=75" alt="Chine"></div><p align="center"><em>Chine</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0af85c4c-f999-11f1-bc29-c96e65c7c051/w:1024/p:16x9/171678525665594.jpg?w=1200&ssl=1&quality=75" alt="Chine"></div><p align="center"><em>Chine</em></p>
 
 Chine © 网络
 
@@ -538,7 +586,7 @@ Chine © 网络
 
 发表时间： 16/12/2026 - 22:43 更改时间： 16/12/2026 - 22:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4267a4a0-f96a-11f1-9c47-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T154113Z-848747330-RC219PA7LL7L-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg&q=75" alt="Ukrainian POWs return after a swap, expected to be the largest since the start of Russia's attack"></div><p align="center"><em>Ukrainian POWs return after a swap, expected to be the largest since the start of Russia's attack</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/4267a4a0-f96a-11f1-9c47-216aed18483f/w:1024/p:16x9/2026-12-16T154113Z-848747330-RC219PA7LL7L-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg?w=1200&ssl=1&quality=75" alt="Ukrainian POWs return after a swap, expected to be the largest since the start of Russia's attack"></div><p align="center"><em>Ukrainian POWs return after a swap, expected to be the largest since the start of Russia's attack</em></p>
 
 Ukrainian POWs return after a swap, expected to be the largest since the start of Russia's attack REUTERS - Alina Smutko
 
@@ -582,7 +630,7 @@ Ukrainian POWs return after a swap, expected to be the largest since the start o
 
 发表时间： 16/12/2026 - 22:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3678e2aa-f99a-11f1-abbb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg&q=75" alt="France's Beauval Zoo bids final goodbye to giant panda twins"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3678e2aa-f99a-11f1-abbb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg?w=1200&ssl=1&quality=75" alt="France's Beauval Zoo bids final goodbye to giant panda twins"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
 
 France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicholson
 
@@ -624,13 +672,13 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 *2026-12-16 16:01｜呢喃*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 16/12/2026 - 17:01
 
 各位好，本次出刊的法国世界报头版聚焦以下内容：二十国集团峰会上，特朗普大肆展示他与普京的默契；工厂爆炸事件让塞尔维亚严查安全漏洞、当局不排除俄罗斯干预；纳粹集中营法国幸存者科林卡101岁去世，家属拒绝法国极右翼国民联盟代表出席悼念仪式引发的争议。这也是本次世界报社论的主题；法国2027年大选各党派近期动向；法国的薪资谈判继续进行，各大工会态度谨慎；欧洲空间局寻求发射自主载人航天器等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4a6630f6-f89b-11f1-ac1f-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T025424Z-853425879-RC218PAN10VN-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平抵达，出席他主持的晚宴。"></div><p align="center"><em>2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平抵达，出席他主持的晚宴。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/4a6630f6-f89b-11f1-ac1f-216aed18483f/w:1024/p:16x9/2026-12-15T025424Z-853425879-RC218PAN10VN-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75" alt="2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平抵达，出席他主持的晚宴。"></div><p align="center"><em>2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平抵达，出席他主持的晚宴。</em></p>
 
 2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平抵达，出席他主持的晚宴。 © REUTERS - Jonathan Ernst摄影
 
@@ -660,7 +708,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 16/12/2026 - 17:18 更改时间： 16/12/2026 - 17:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F18070956-f96c-11f1-b35e-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26289256426912.jpg&q=75" alt="Visitors gather at the Samsung Electronics' booth during the Korea Electronics Show 2026 in Seoul, South Korea, Friday, Oct. 16, 2026. (AP Photo/Ahn Young-joon)"></div><p align="center"><em>Visitors gather at the Samsung Electronics' booth during the Korea Electronics Show 2026 in Seoul, South Korea, Friday, Oct. 16, 2026. (AP Photo/Ahn Young-joon)</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/18070956-f96c-11f1-b35e-dda51d11c6f2/w:1024/p:16x9/AP26289256426912.jpg?w=1200&ssl=1&quality=75" alt="Visitors gather at the Samsung Electronics' booth during the Korea Electronics Show 2026 in Seoul, South Korea, Friday, Oct. 16, 2026. (AP Photo/Ahn Young-joon)"></div><p align="center"><em>Visitors gather at the Samsung Electronics' booth during the Korea Electronics Show 2026 in Seoul, South Korea, Friday, Oct. 16, 2026. (AP Photo/Ahn Young-joon)</em></p>
 
 2026 年 10 月 16 日星期五，韩国首尔举行的 2026 年韩国电子展期间，参观者聚集在三星电子展位上。（美联社照片/Ahn Young-joon） AP Photo/Ahn Young-joon - Ahn Young-joon
 
@@ -688,7 +736,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 16/12/2026 - 16:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F231646c2-e800-11f1-9b21-29d00e23de9a%2Fw%3A1024%2Fp%3A16x9%2F2026-11-23T110010Z-1507524378-RC2BQOA5RMX5-RTRMADP-3-NVIDIA-CHINA.jpg&q=75" alt="资料图片"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/231646c2-e800-11f1-9b21-29d00e23de9a/w:1024/p:16x9/2026-11-23T110010Z-1507524378-RC2BQOA5RMX5-RTRMADP-3-NVIDIA-CHINA.jpg?w=1200&ssl=1&quality=75" alt="资料图片"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 REUTERS - Dado Ruvic
 
@@ -708,13 +756,13 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 *2026-12-16 15:45｜更新：2026-12-16 15:52｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 16/12/2026 - 16:45
 
 为其“两天的2026二十国集团（G20）第二十一次峰会已于15日在美国迈阿密多拉尔庄园闭幕，联合宣言未具体提及伊朗或俄乌战争，也未写入淘汰石化能源目标。宣言表达了各国领导人对能源供应持续受到干扰的担忧，并强调结束冲突的必要性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7b3f0fa4-f93b-11f1-89f9-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T232859Z-1483467581-RC2G8PA5VGUL-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="2026年12月15日，美国总统唐纳德·特朗普在二十国集团领导人峰会期间举行新闻发布会。"></div><p align="center"><em>2026年12月15日，美国总统唐纳德·特朗普在二十国集团领导人峰会期间举行新闻发布会。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/7b3f0fa4-f93b-11f1-89f9-216aed18483f/w:1024/p:16x9/2026-12-15T232859Z-1483467581-RC2G8PA5VGUL-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75" alt="2026年12月15日，美国总统唐纳德·特朗普在二十国集团领导人峰会期间举行新闻发布会。"></div><p align="center"><em>2026年12月15日，美国总统唐纳德·特朗普在二十国集团领导人峰会期间举行新闻发布会。</em></p>
 
 2026年12月15日，美国总统唐纳德·特朗普在二十国集团领导人峰会期间举行新闻发布会。 REUTERS - Yves Herman
 
@@ -772,54 +820,6 @@ G20目前共有21个正式成员（19个国家+欧盟+非盟）。本次峰会�
 
 
 ---
-### 欧盟与印度签署谈了快20年的自贸协定，减少对中美双方依赖
-
-*2026-12-16 15:33｜呢喃*
-
-12月16日，欧盟与印度正式签署自由贸易协定，涉及近20亿人口的市场。这一自贸协定的谈判耗时近20年，本次达成合作的一个重要背景，是双方都希望减少对中美两国的依赖，进一步拓展贸易伙伴和经济合作空间。
-
-发表时间： 16/12/2026 - 16:33
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe71d931a-f965-11f1-a0e9-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T151857Z-357328980-RC239PA50C7P-RTRMADP-3-EU-INDIA-TRADE.jpg&q=75" alt="印度总理纳伦德拉·莫迪、欧委会主席乌苏拉·冯德莱恩和欧洲理事会主席安东尼奥·科斯塔于2026年12月16日在比利时布鲁塞尔合影。"></div><p align="center"><em>印度总理纳伦德拉·莫迪、欧委会主席乌苏拉·冯德莱恩和欧洲理事会主席安东尼奥·科斯塔于2026年12月16日在比利时布鲁塞尔合影。</em></p>
-
-印度总理纳伦德拉·莫迪、欧委会主席乌苏拉·冯德莱恩和欧洲理事会主席安东尼奥·科斯塔于2026年12月16日在比利时布鲁塞尔合影。 © REUTERS - Stephanie Lecocq摄影
-
-根据这一协议，印度与欧盟27个成员国之间的货物和服务贸易将进一步开放。印度商务部数据显示，印度与欧盟合计，占全球国内生产总值的五分之一以上、全球贸易总额的三分之一以上。目前，欧、印每年的货物和服务贸易额已超过1800亿欧元。欧委会预计，到2037年，欧盟对印度的出口额将增长54%。
-
-印方预计，该协定的批准程序需要三至四个月，实施还需要另外一个月。这意味着该协定将在2027年年中前生效。
-
-本次签署自贸协定的同时，印度与欧盟还就支持印度碳减排工作达成了安排。印度商务秘书拉杰什·阿格拉瓦尔表示，欧盟承诺，前两年提供5亿欧元资金，支持印度工业和供应链的碳减排工作。协议还专门设置了与欧盟碳边境调节机制相关的独立附件。阿格拉瓦尔表示，欧盟此前或今后给予其他国家的任何类似优惠，也将同样适用于印度。
-
-欧盟与印度签署自贸协定，达成碳减排工作支持共识，其促成原因包括全球经济不确定性上升、美国对贸易伙伴加征关税。目前，印度与欧盟还在就一项单独的双边投资条约进行谈判。阿格拉瓦尔表示，相关磋商已进入成熟期。不过双方尚未就投资条约的关键条款达成一致。
-
-標籤：印度、欧洲、国际
-
-
----
-### 台湾与日本签署经济协议，将加强半导体及AI领域合作
-
-*2026-12-16 14:38｜更新：2026-12-16 16:22｜左依*
-
-据法新社报道，台湾周三（12月16日）宣布，台湾与日本已同意加强在半导体、人工智能等领域的合作，双方正寻求进一步深化经济联系。根据台湾当局公布的数据，2025年台日双边贸易额达到849亿美元，双方相互投资额达30亿美元。
-
-发表时间： 16/12/2026 - 15:38 更改时间： 16/12/2026 - 17:22
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3b0e458c-f96b-11f1-b77c-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F5843649623413690829.jpg&q=75" alt="资料图片"></div><p align="center"><em>资料图片</em></p>
-
-资料图片 ASSOCIATED PRESS - Wally Santana
-
-这项经济框架协议于周三在东京签署，旨在巩固与日本的长期经济合作关系，同时“继续借鉴半导体、人工智能（AI）及供应链韧性等领域已被证明行之有效的合作模式”。
-
-台日达成这项协议前不久， 中国国家主席习近平和日本首相高市早苗刚刚出席了在迈阿密举行的G20峰会。 而东京目前正寻求修复与北京的关系。共同社报道称，高市在会场主动走向习近平，与其握手，并就甘肃地震表示慰问。
-
-台湾向日本出口半导体、存储设备和计算机，同时从日本进口半导体制造设备、电子工业用化学品以及汽车。根据协议，双方未来的合作还可能扩展至数字贸易和灾害风险防范等领域。
-
-今年早些时候，台湾与美国签署了一项对等贸易协议，以缓解华盛顿加征关税带来的影响。此前，台湾已于2025年与英国达成贸易协议。
-
-標籤：台湾、政治
-
-
----
 ### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月17日第一次播音北京时间6点至7点
 
 *2026-12-16 23:20｜更新：2026-12-16 23:20｜RFI - 法国国际广播电台*
@@ -858,7 +858,7 @@ Podcast © FMM
 
 G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国家主席习近平坐在自己身边，显得非常亲密。最后，特朗普单独宴请习近平，用陪同习近平的中国外长王毅的话说：这是峰会期间“唯一一场双边晚宴”，“唯一” !
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F95d09ca0-f9a1-11f1-84b9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T062547Z-1273316383-RC218PANJLK4-RTRMADP-3-G20-SUMMIT-CHINA.jpg&q=75" alt="2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/95d09ca0-f9a1-11f1-84b9-c96e65c7c051/w:1024/p:16x9/2026-12-16T062547Z-1273316383-RC218PANJLK4-RTRMADP-3-G20-SUMMIT-CHINA.jpg?w=1200&ssl=1&quality=75" alt="2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。</em></p>
 
 2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。 REUTERS - Jonathan Ernst
 
@@ -980,6 +980,54 @@ Le président américain Donald Trump tient une conférence de presse aux côté
 
 
 ---
+### 欧盟与印度签署谈了快20年的自贸协定，减少对中美双方依赖
+
+*2026-12-16 15:33｜呢喃*
+
+12月16日，欧盟与印度正式签署自由贸易协定，涉及近20亿人口的市场。这一自贸协定的谈判耗时近20年，本次达成合作的一个重要背景，是双方都希望减少对中美两国的依赖，进一步拓展贸易伙伴和经济合作空间。
+
+发表时间： 16/12/2026 - 16:33
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e71d931a-f965-11f1-a0e9-216aed18483f/w:1024/p:16x9/2026-12-16T151857Z-357328980-RC239PA50C7P-RTRMADP-3-EU-INDIA-TRADE.jpg?w=1200&ssl=1&quality=75" alt="印度总理纳伦德拉·莫迪、欧委会主席乌苏拉·冯德莱恩和欧洲理事会主席安东尼奥·科斯塔于2026年12月16日在比利时布鲁塞尔合影。"></div><p align="center"><em>印度总理纳伦德拉·莫迪、欧委会主席乌苏拉·冯德莱恩和欧洲理事会主席安东尼奥·科斯塔于2026年12月16日在比利时布鲁塞尔合影。</em></p>
+
+印度总理纳伦德拉·莫迪、欧委会主席乌苏拉·冯德莱恩和欧洲理事会主席安东尼奥·科斯塔于2026年12月16日在比利时布鲁塞尔合影。 © REUTERS - Stephanie Lecocq摄影
+
+根据这一协议，印度与欧盟27个成员国之间的货物和服务贸易将进一步开放。印度商务部数据显示，印度与欧盟合计，占全球国内生产总值的五分之一以上、全球贸易总额的三分之一以上。目前，欧、印每年的货物和服务贸易额已超过1800亿欧元。欧委会预计，到2037年，欧盟对印度的出口额将增长54%。
+
+印方预计，该协定的批准程序需要三至四个月，实施还需要另外一个月。这意味着该协定将在2027年年中前生效。
+
+本次签署自贸协定的同时，印度与欧盟还就支持印度碳减排工作达成了安排。印度商务秘书拉杰什·阿格拉瓦尔表示，欧盟承诺，前两年提供5亿欧元资金，支持印度工业和供应链的碳减排工作。协议还专门设置了与欧盟碳边境调节机制相关的独立附件。阿格拉瓦尔表示，欧盟此前或今后给予其他国家的任何类似优惠，也将同样适用于印度。
+
+欧盟与印度签署自贸协定，达成碳减排工作支持共识，其促成原因包括全球经济不确定性上升、美国对贸易伙伴加征关税。目前，印度与欧盟还在就一项单独的双边投资条约进行谈判。阿格拉瓦尔表示，相关磋商已进入成熟期。不过双方尚未就投资条约的关键条款达成一致。
+
+標籤：印度、欧洲、国际
+
+
+---
+### 台湾与日本签署经济协议，将加强半导体及AI领域合作
+
+*2026-12-16 14:38｜更新：2026-12-16 16:22｜左依*
+
+据法新社报道，台湾周三（12月16日）宣布，台湾与日本已同意加强在半导体、人工智能等领域的合作，双方正寻求进一步深化经济联系。根据台湾当局公布的数据，2025年台日双边贸易额达到849亿美元，双方相互投资额达30亿美元。
+
+发表时间： 16/12/2026 - 15:38 更改时间： 16/12/2026 - 17:22
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3b0e458c-f96b-11f1-b77c-b345180e84f4/w:1024/p:16x9/5843649623413690829.jpg?w=1200&ssl=1&quality=75" alt="资料图片"></div><p align="center"><em>资料图片</em></p>
+
+资料图片 ASSOCIATED PRESS - Wally Santana
+
+这项经济框架协议于周三在东京签署，旨在巩固与日本的长期经济合作关系，同时“继续借鉴半导体、人工智能（AI）及供应链韧性等领域已被证明行之有效的合作模式”。
+
+台日达成这项协议前不久， 中国国家主席习近平和日本首相高市早苗刚刚出席了在迈阿密举行的G20峰会。 而东京目前正寻求修复与北京的关系。共同社报道称，高市在会场主动走向习近平，与其握手，并就甘肃地震表示慰问。
+
+台湾向日本出口半导体、存储设备和计算机，同时从日本进口半导体制造设备、电子工业用化学品以及汽车。根据协议，双方未来的合作还可能扩展至数字贸易和灾害风险防范等领域。
+
+今年早些时候，台湾与美国签署了一项对等贸易协议，以缓解华盛顿加征关税带来的影响。此前，台湾已于2025年与英国达成贸易协议。
+
+標籤：台湾、政治
+
+
+---
 ### 路透独家：浪潮集团被美国制裁后，相关企业仍向字节跳动供应了至少40亿美元的服务器
 
 *2026-12-16 14:28｜更新：2026-12-16 14:28｜左依*
@@ -988,7 +1036,7 @@ Le président américain Donald Trump tient une conférence de presse aux côté
 
 发表时间： 16/12/2026 - 15:28 更改时间： 16/12/2026 - 15:28
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4ee24a46-f00f-11f1-9080-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2F2026-12-04T130746Z-1546080039-RC201PA5TECB-RTRMADP-3-BUSINESS-AI.jpg&q=75" alt="2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI国际峰会”上，可见英伟达的标志。"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI国际峰会”上，可见英伟达的标志。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/4ee24a46-f00f-11f1-9080-7347ce762d59/w:1024/p:16x9/2026-12-04T130746Z-1546080039-RC201PA5TECB-RTRMADP-3-BUSINESS-AI.jpg?w=1200&ssl=1&quality=75" alt="2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI国际峰会”上，可见英伟达的标志。"></div><p align="center"><em>2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI国际峰会”上，可见英伟达的标志。</em></p>
 
 2026年12月4日，在法国巴黎大皇宫举行的“Adopt AI国际峰会”上，可见英伟达的标志。 © Benoit Tessier, REUTERS
 
@@ -1018,7 +1066,7 @@ Aivres Systems与浪潮集团存在股权关系。在浪潮集团2023年被美�
 
 发表时间： 16/12/2026 - 14:32 更改时间： 16/12/2026 - 14:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2481ef1e-df88-11f1-9a83-695cb59fade5%2Fw%3A1024%2Fp%3A16x9%2FAP26210725048779.jpg&q=75" alt="英伟达前首席执行官黄仁勋和美国商务部长卢特尼克资料图片"></div><p align="center"><em>英伟达前首席执行官黄仁勋和美国商务部长卢特尼克资料图片</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2481ef1e-df88-11f1-9a83-695cb59fade5/w:1024/p:16x9/AP26210725048779.jpg?w=1200&ssl=1&quality=75" alt="英伟达前首席执行官黄仁勋和美国商务部长卢特尼克资料图片"></div><p align="center"><em>英伟达前首席执行官黄仁勋和美国商务部长卢特尼克资料图片</em></p>
 
 英伟达前首席执行官黄仁勋和美国商务部长卢特尼克资料图片 © 美联社图片
 
@@ -1062,13 +1110,13 @@ Aivres Systems与浪潮集团存在股权关系。在浪潮集团2023年被美�
 
 *2026-12-16 13:01｜特约专栏作者:赵越胜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F80653c80-6ffe-11ed-801c-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25AC%25A7%25E6%25B4%25B2%25E6%2580%259D%25E6%2583%25B3%25E6%2596%2587%25E5%258C%2596%25E9%2595%25BF%25E5%25BB%258A-penseesetcultureseuropeennes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/80653c80-6ffe-11ed-801c-005056a90284/w:480/p:1x1/carre-3000-%E6%AC%A7%E6%B4%B2%E6%80%9D%E6%83%B3%E6%96%87%E5%8C%96%E9%95%BF%E5%BB%8A-penseesetcultureseuropeennes.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 16/12/2026 - 14:01
 
 在远古时期，先民们总会把自身无法控制的现象诉诸于神秘的力量。他们用想象力 而不是理性思维来解释大千世界，所以，原始思维表现为神话和巫术。但是在希腊，自公元前六世纪开始，出现了具有概括性的认识，它凭借人的理性思维解释宇宙构成的本质，自此 科学开始萌芽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F138ab518-760d-11f1-aac3-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FEast-Facade-of-the-Parthenon-on-July-23-2019-%25E4%25BD%258D%25E4%25BA%258E%25E9%259B%2585%25E5%2585%25B8%25E5%258D%25AB%25E5%259F%258E%25E7%259A%2584%25E5%25B8%2595%25E7%2589%25B9%25E5%2586%259C%25E7%25A5%259E%25E5%25BA%2599-%25E6%2598%25AF%25E4%25B8%25BA%25E5%25A5%25B3%25E7%25A5%259E%25E9%259B%2585%25E5%2585%25B8%25E5%25A8%259C%25E8%2580%258C%25E5%25BB%25BA-%25E5%25AE%2583%25E6%2598%25AF%25E5%258F%25A4%25E5%25B8%258C%25E8%2585%258A%25E6%2596%2587%25E6%2598%258E%25E7%259A%2584%25E6%25A0%2587%25E5%25BF%2597%25E6%2580%25A7%25E7%25AC%25A6%25E5%258F%25B7%25E4%25B9%258B%25E4%25B8%2580.jpg&q=75" alt="位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片"></div><p align="center"><em>位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/138ab518-760d-11f1-aac3-005056a97e36/w:1024/p:16x9/East-Facade-of-the-Parthenon-on-July-23-2019-%E4%BD%8D%E4%BA%8E%E9%9B%85%E5%85%B8%E5%8D%AB%E5%9F%8E%E7%9A%84%E5%B8%95%E7%89%B9%E5%86%9C%E7%A5%9E%E5%BA%99-%E6%98%AF%E4%B8%BA%E5%A5%B3%E7%A5%9E%E9%9B%85%E5%85%B8%E5%A8%9C%E8%80%8C%E5%BB%BA-%E5%AE%83%E6%98%AF%E5%8F%A4%E5%B8%8C%E8%85%8A%E6%96%87%E6%98%8E%E7%9A%84%E6%A0%87%E5%BF%97%E6%80%A7%E7%AC%A6%E5%8F%B7%E4%B9%8B%E4%B8%80.jpg?w=1200&ssl=1&quality=75" alt="位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片"></div><p align="center"><em>位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片</em></p>
 
 位于雅典卫城的帕特农神庙，是为女神雅典娜而建。它是古希腊文明的标志性符号之一 古希腊文明图片 资料图片 © 维基百科 古希腊文明图片
 
@@ -1085,58 +1133,6 @@ Aivres Systems与浪潮集团存在股权关系。在浪潮集团2023年被美�
 答：是的。我们可以看看他流传下来有关科学的著作所涵盖的范围。比如对动物的研究，他写了一部全面详尽的著作，论及动物的运动，动物的行进，动物的生成。其观察之仔细，分类之精细，判断之准确，让你感觉他亲手解剖过许多动物。但我们知道他从没有解剖过任何 动物。再有，他谈及人的各类生理现象的著作为生理学这门科学奠定了坚实的基础。他所考 察的人的生理现象，从灵魂到感觉和感觉对象，从记忆到睡眠和梦的成因，从生命的基本特 征到青年老年及生死过程，其中许多论述竟然都被现代医学所证实 。我们再看他的其他论著，《物理学》、《论天》、《论生成和消灭》、《天相学》、《论 宇宙》、《动物志》、《论颜色》、《论声音》、《论植物》、《机械学》、《论不可分割 的线》、《论风的方位和名称》，你几乎可以问还有哪个问题是他所不关心的。亚里士多德 是希腊人求知欲与好奇心的代表，我们对此只能叹为观止。这里有一个有趣的现象，希腊人 是一个有信仰的民族，他们相信诸神在决定着人类的命运。但他们把神力和自然现象分置在 两个世界中。神给他们力量，但这力量不是让他们去膜拜，跪倒在神面前，因而产生畏惧与 迷信。相反，他们相信神给他们的力量是让他们去运用自己的理性探索自然和社会，政治和人生。所以他们谈政治学、伦理学、美学，运用神话传说素材创作戏剧，这些戏剧都是试图 给人所面临的问题一个答案。希腊人似乎是一个全方位的探索者，他们永远怀着好奇心去问 ：“为什么？为什么？”。所以梭伦在访问埃及时，和埃及那些看管国王陵墓的祭司谈及埃 及与希腊的不同，埃及祭司的结论是“你们希腊人永远是孩子”。汉密尔顿总结的好：“古 代社会中没有产生科学，其中原因不仅仅是因为事实变得越来越不真实，越来越无足轻重， 更为可信的一个原因是古代社会充满了恐惧。无数的力量统治着世界，那些可能成为科学家的人的头脑被这种恐惧牢牢地禁锢起来。希腊人最勇敢的地方是他们能够大胆地正视这个世 界，并对这个世界进行思考。所有其他地方的人都深信不疑的那种可怕的力量，希腊人却毫 无畏惧地用理性来审视它，用智慧来驱逐它。这就是希腊人独一无二的科学精神。
 
 標籤：欧洲、希腊、文化、欧洲思想文化长廊
-
-
----
-### 朝鲜再次发射弹道导弹，分析人士称趁G20峰会寻求关注
-
-*2026-12-16 10:10｜左依*
-
-韩国军方表示，朝鲜周三（12月16日）向黄海方向发射了多枚飞行器，其中包括短程弹道导弹。据悉，这是朝鲜在短短一周多时间内第三天进行弹道导弹发射活动。就在周二，朝鲜宣布计划“调整”其核力量部署。国际原子能机构近日表示，朝鲜的核武库规模正接近100枚核武器，而且正在“非常迅速地”扩张。
-
-发表时间： 16/12/2026 - 11:10
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe224e76a-f491-11f1-bb98-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T005454Z-1967181956-RC2BVOASIF9C-RTRMADP-3-SOUTHKOREA-USA-NUCLEAR.jpg&q=75" alt="资料照片：朝鲜领导人金正恩视察核材料生产及武器研究设施。据朝中社（KCNA）报道，金正恩在视察期间呼吁更广泛地部署战术核武器。该照片拍摄地点不详，拍摄日期亦未注明，由朝中社于2026年11月26日发布。图片来源：朝中社（经由路透社）。"></div><p align="center"><em>资料照片：朝鲜领导人金正恩视察核材料生产及武器研究设施。据朝中社（KCNA）报道，金正恩在视察期间呼吁更广泛地部署战术核武器。该照片拍摄地点不详，拍摄日期亦未注明，由朝中社于2026年11月26日发布。图片来源：朝中社（经由路透社）。</em></p>
-
-资料照片：朝鲜领导人金正恩视察核材料生产及武器研究设施。据朝中社（KCNA）报道，金正恩在视察期间呼吁更广泛地部署战术核武器。该照片拍摄地点不详，拍摄日期亦未注明，由朝中社于2026年11月26日发布。图片来源：朝中社（经由路透社）。 via REUTERS - KCNA
-
-就在几天前，平壤曾宣布，将把日本的远程武器部署设施列为优先军事打击目标，并指责东京试图增强先发制人打击能力。日本最近在靠近俄罗斯的北部北海道部署了远程导弹。俄罗斯是朝鲜的重要盟友。尽管莫斯科此前警告将采取“反制措施”，日本仍推进了这一部署。
-
-上周，平壤连续两天发射弹道导弹。分析人士认为，此举旨在美国东南部迈阿密举行G20峰会前吸引国际社会的关注。美国总统特朗普本周在佛罗里达州迈阿密接待了G20主要经济体领导人，其中包括中国国家主席习近平。据中国官方媒体报道，特朗普与习近平在会晤期间就包括日本和朝鲜半岛在内的议题交换了意见。
-
-日本正逐步偏离传统的和平主义立场。面对日益加剧的地区安全威胁，尤其是朝鲜核计划，日本认为自身安全面临风险。日本上周还公布了一项国防开支计划，拟在未来五年内将年度国防预算提高至GDP的3%。北京周五对东京的决定表示“严重关切”，称此举“再次暴露了日本加速军事化的倾向”。
-
-与此同时，主张采取和解路线的韩国总统李在明近日表示，朝鲜和美国领导人“都认为有必要”再次举行会晤，并呼吁平壤暂停核活动。李在明当时在接受CNBC采访时表示：“无论在什么情况下，国家之间都应保持对话与交流。当两个国家已经断绝联系、彼此敌对时，这一点就更加重要。”
-
-美国总统特朗普与朝鲜领导人金正恩曾在特朗普第一个总统任期内三次会面。然而，自2019年双方在越南河内举行的第二次峰会未能达成协议以来，平壤加快推进核武器计划。
-
-標籤：朝鲜、政治
-
-
----
-### G20峰会：高市早苗主动与习近平握手并交谈数分钟，就甘肃地震表示慰问
-
-*2026-12-16 09:57｜更新：2026-12-16 09:58｜左依*
-
-综合法新社与共同社等多家媒体报道，周二（12月15日）的G20峰会上，高市早苗与习近平进行了交谈，持续数分钟。共同社称，根据直播画面，在讨论开始前，习近平与德国总理默茨等多名与会者站着交谈，随后高市加入了他们，习近平与高市在翻译的协助下进行了交谈。
-
-发表时间： 16/12/2026 - 10:57 更改时间： 16/12/2026 - 10:58
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffaba8240-f936-11f1-a618-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26349603371959.jpg&q=75" alt="Japanese Prime Minister Sanae Takaichi arrives for the second plenary session of the G20 Leaders' Summit at Trump National Doral Miami in Doral, Fla., Tuesday, Dec. 15, 2026. (Oli Scarff/Pool Photo vi"></div><p align="center"><em>Japanese Prime Minister Sanae Takaichi arrives for the second plenary session of the G20 Leaders' Summit at Trump National Doral Miami in Doral, Fla., Tuesday, Dec. 15, 2026. (Oli Scarff/Pool Photo vi</em></p>
-
-2026年12月15日星期二，日本首相高市早苗抵达位于佛罗里达州多拉尔（Doral）的特朗普多拉尔国家度假村（Trump National Doral Miami），出席二十国集团（G20）领导人峰会第二次全体会议。（图片来源：美联社/联合采访团照片，摄影：Oli Scarff） Oli Scarff/Pool AFP via AP - Oli Scarff
-
-法新社报道称，高市早苗透露，她在峰会期间与中国国家主席习近平会面，并就中国甘肃省周一发生的地震向习近平表示慰问，她说，习近平对此表示感谢。共同社则报道称，高市在会场主动走向习近平，与其握手。据日本政府消息人士透露，高市对再次见面致以问候，并就甘肃地震表示慰问。随后，高市在记者会上就日中关系表示：“希望在全面推进战略互惠关系的同时，就共同的课题进行沟通，为维护彼此国家利益推进对话，构筑建设性且稳定的关系。”
-
-不过，中日关系仍旧处于低谷状态，上个月，高市早苗首次访问中国，出席亚太经济合作组织（APEC）峰会期间，受到中国国家主席习近平的冷淡接待。
-
-此外，高市早苗还在G20峰会期间召开新闻发布会时表示，日本仍将“坚定恪守”“无核三原则”。日本政府预计将在今年年底前修订国家安全战略相关重要文件。
-
-日本于1967年确立的“无核三原则”是指不拥有、不制造、不允许核武器进入日本领土或领海。自第二次世界大战中败于美国以来，日本一直坚持和平主义和反核立场。然而，以对华强硬立场著称的高市早苗已将国防置于其保守派施政纲领的首要位置。她此前宣布，日本政府将在今年年底前重新审视相关战略文件，理由是日本面临的“安全环境日益复杂和严峻”。
-
-上周，据多家日媒报道，日本政府拟将三份安保相关文件修改内容中提出的2027年起未来五年的防卫费与相关经费总额定为超80万亿日元（约合人民币3.3万亿元），并寻求在2031财年将安全保障相关支出提高至GDP的约3%。 与此同时，日本政府还计划在即将修订的三份安保文件中写入一项例外条款，即在紧急情况下允许核武器进入日本境内。
-
-標籤：中国、日本、政治
 
 
 ---
@@ -1390,6 +1386,58 @@ Members of Chinese Unification Promotion Party welcome the visit by Shanghai dep
 
 
 ---
+### 朝鲜再次发射弹道导弹，分析人士称趁G20峰会寻求关注
+
+*2026-12-16 10:10｜左依*
+
+韩国军方表示，朝鲜周三（12月16日）向黄海方向发射了多枚飞行器，其中包括短程弹道导弹。据悉，这是朝鲜在短短一周多时间内第三天进行弹道导弹发射活动。就在周二，朝鲜宣布计划“调整”其核力量部署。国际原子能机构近日表示，朝鲜的核武库规模正接近100枚核武器，而且正在“非常迅速地”扩张。
+
+发表时间： 16/12/2026 - 11:10
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/e224e76a-f491-11f1-bb98-efe0e62d6892/w:1024/p:16x9/2026-12-10T005454Z-1967181956-RC2BVOASIF9C-RTRMADP-3-SOUTHKOREA-USA-NUCLEAR.jpg?w=1200&ssl=1&quality=75" alt="资料照片：朝鲜领导人金正恩视察核材料生产及武器研究设施。据朝中社（KCNA）报道，金正恩在视察期间呼吁更广泛地部署战术核武器。该照片拍摄地点不详，拍摄日期亦未注明，由朝中社于2026年11月26日发布。图片来源：朝中社（经由路透社）。"></div><p align="center"><em>资料照片：朝鲜领导人金正恩视察核材料生产及武器研究设施。据朝中社（KCNA）报道，金正恩在视察期间呼吁更广泛地部署战术核武器。该照片拍摄地点不详，拍摄日期亦未注明，由朝中社于2026年11月26日发布。图片来源：朝中社（经由路透社）。</em></p>
+
+资料照片：朝鲜领导人金正恩视察核材料生产及武器研究设施。据朝中社（KCNA）报道，金正恩在视察期间呼吁更广泛地部署战术核武器。该照片拍摄地点不详，拍摄日期亦未注明，由朝中社于2026年11月26日发布。图片来源：朝中社（经由路透社）。 via REUTERS - KCNA
+
+就在几天前，平壤曾宣布，将把日本的远程武器部署设施列为优先军事打击目标，并指责东京试图增强先发制人打击能力。日本最近在靠近俄罗斯的北部北海道部署了远程导弹。俄罗斯是朝鲜的重要盟友。尽管莫斯科此前警告将采取“反制措施”，日本仍推进了这一部署。
+
+上周，平壤连续两天发射弹道导弹。分析人士认为，此举旨在美国东南部迈阿密举行G20峰会前吸引国际社会的关注。美国总统特朗普本周在佛罗里达州迈阿密接待了G20主要经济体领导人，其中包括中国国家主席习近平。据中国官方媒体报道，特朗普与习近平在会晤期间就包括日本和朝鲜半岛在内的议题交换了意见。
+
+日本正逐步偏离传统的和平主义立场。面对日益加剧的地区安全威胁，尤其是朝鲜核计划，日本认为自身安全面临风险。日本上周还公布了一项国防开支计划，拟在未来五年内将年度国防预算提高至GDP的3%。北京周五对东京的决定表示“严重关切”，称此举“再次暴露了日本加速军事化的倾向”。
+
+与此同时，主张采取和解路线的韩国总统李在明近日表示，朝鲜和美国领导人“都认为有必要”再次举行会晤，并呼吁平壤暂停核活动。李在明当时在接受CNBC采访时表示：“无论在什么情况下，国家之间都应保持对话与交流。当两个国家已经断绝联系、彼此敌对时，这一点就更加重要。”
+
+美国总统特朗普与朝鲜领导人金正恩曾在特朗普第一个总统任期内三次会面。然而，自2019年双方在越南河内举行的第二次峰会未能达成协议以来，平壤加快推进核武器计划。
+
+標籤：朝鲜、政治
+
+
+---
+### G20峰会：高市早苗主动与习近平握手并交谈数分钟，就甘肃地震表示慰问
+
+*2026-12-16 09:57｜更新：2026-12-16 09:58｜左依*
+
+综合法新社与共同社等多家媒体报道，周二（12月15日）的G20峰会上，高市早苗与习近平进行了交谈，持续数分钟。共同社称，根据直播画面，在讨论开始前，习近平与德国总理默茨等多名与会者站着交谈，随后高市加入了他们，习近平与高市在翻译的协助下进行了交谈。
+
+发表时间： 16/12/2026 - 10:57 更改时间： 16/12/2026 - 10:58
+
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/faba8240-f936-11f1-a618-b345180e84f4/w:1024/p:16x9/AP26349603371959.jpg?w=1200&ssl=1&quality=75" alt="Japanese Prime Minister Sanae Takaichi arrives for the second plenary session of the G20 Leaders' Summit at Trump National Doral Miami in Doral, Fla., Tuesday, Dec. 15, 2026. (Oli Scarff/Pool Photo vi"></div><p align="center"><em>Japanese Prime Minister Sanae Takaichi arrives for the second plenary session of the G20 Leaders' Summit at Trump National Doral Miami in Doral, Fla., Tuesday, Dec. 15, 2026. (Oli Scarff/Pool Photo vi</em></p>
+
+2026年12月15日星期二，日本首相高市早苗抵达位于佛罗里达州多拉尔（Doral）的特朗普多拉尔国家度假村（Trump National Doral Miami），出席二十国集团（G20）领导人峰会第二次全体会议。（图片来源：美联社/联合采访团照片，摄影：Oli Scarff） Oli Scarff/Pool AFP via AP - Oli Scarff
+
+法新社报道称，高市早苗透露，她在峰会期间与中国国家主席习近平会面，并就中国甘肃省周一发生的地震向习近平表示慰问，她说，习近平对此表示感谢。共同社则报道称，高市在会场主动走向习近平，与其握手。据日本政府消息人士透露，高市对再次见面致以问候，并就甘肃地震表示慰问。随后，高市在记者会上就日中关系表示：“希望在全面推进战略互惠关系的同时，就共同的课题进行沟通，为维护彼此国家利益推进对话，构筑建设性且稳定的关系。”
+
+不过，中日关系仍旧处于低谷状态，上个月，高市早苗首次访问中国，出席亚太经济合作组织（APEC）峰会期间，受到中国国家主席习近平的冷淡接待。
+
+此外，高市早苗还在G20峰会期间召开新闻发布会时表示，日本仍将“坚定恪守”“无核三原则”。日本政府预计将在今年年底前修订国家安全战略相关重要文件。
+
+日本于1967年确立的“无核三原则”是指不拥有、不制造、不允许核武器进入日本领土或领海。自第二次世界大战中败于美国以来，日本一直坚持和平主义和反核立场。然而，以对华强硬立场著称的高市早苗已将国防置于其保守派施政纲领的首要位置。她此前宣布，日本政府将在今年年底前重新审视相关战略文件，理由是日本面临的“安全环境日益复杂和严峻”。
+
+上周，据多家日媒报道，日本政府拟将三份安保相关文件修改内容中提出的2027年起未来五年的防卫费与相关经费总额定为超80万亿日元（约合人民币3.3万亿元），并寻求在2031财年将安全保障相关支出提高至GDP的约3%。 与此同时，日本政府还计划在即将修订的三份安保文件中写入一项例外条款，即在紧急情况下允许核武器进入日本境内。
+
+標籤：中国、日本、政治
+
+
+---
 ### 姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态
 
 *2026-12-16 09:53｜罗拉*
@@ -1398,7 +1446,7 @@ Members of Chinese Unification Promotion Party welcome the visit by Shanghai dep
 
 发表时间： 16/12/2026 - 10:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0aa56e00-d22b-11f1-9202-a7bbbeea0b20%2Fw%3A1024%2Fp%3A16x9%2FCHINE-FOOTBALL-MBAPPE-KYLIAN.jpg&q=75" alt="姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态"></div><p align="center"><em>姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0aa56e00-d22b-11f1-9202-a7bbbeea0b20/w:1024/p:16x9/CHINE-FOOTBALL-MBAPPE-KYLIAN.jpg?w=1200&ssl=1&quality=75" alt="姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态"></div><p align="center"><em>姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态</em></p>
 
 姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态 AP Photo/
 
@@ -1448,7 +1496,7 @@ G20峰会结束后，美国总统特朗普周二（12月15日）晚间与中国�
 
 发表时间： 16/12/2026 - 10:09 更改时间： 16/12/2026 - 10:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4a6630f6-f89b-11f1-ac1f-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T025424Z-853425879-RC218PAN10VN-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平抵达，出席他主持的晚宴。"></div><p align="center"><em>2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平抵达，出席他主持的晚宴。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/4a6630f6-f89b-11f1-ac1f-216aed18483f/w:1024/p:16x9/2026-12-15T025424Z-853425879-RC218PAN10VN-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75" alt="2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平抵达，出席他主持的晚宴。"></div><p align="center"><em>2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平抵达，出席他主持的晚宴。</em></p>
 
 2026年12月14日，二十国集团（G20）领导人峰会上，美国总统特朗普迎接中国国家主席习近平抵达，出席他主持的晚宴。 REUTERS - Jonathan Ernst
 
@@ -1474,7 +1522,7 @@ G20峰会结束后，美国总统特朗普周二（12月15日）晚间与中国�
 
 发表时间： 16/12/2026 - 09:52 更改时间： 16/12/2026 - 09:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F87d673b6-f4e4-11f1-b84b-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T184809Z-964910166-RC265PA9YWP1-RTRMADP-3-NVIDIA-CEO.jpg&q=75" alt="2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。"></div><p align="center"><em>2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/87d673b6-f4e4-11f1-b84b-f7e012e49acf/w:1024/p:16x9/2026-12-10T184809Z-964910166-RC265PA9YWP1-RTRMADP-3-NVIDIA-CEO.jpg?w=1200&ssl=1&quality=75" alt="2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。"></div><p align="center"><em>2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。</em></p>
 
 2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。 REUTERS - Evelyn Hockstein
 
@@ -1502,7 +1550,7 @@ G20峰会结束后，美国总统特朗普周二（12月15日）晚间与中国�
 
 发表时间： 16/12/2026 - 09:22 更改时间： 16/12/2026 - 11:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcecdc0c8-f929-11f1-b747-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T163910Z-497000795-RC2G8PAFJL1B-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="US President Donald Trump greets Japan's Prime Minister Sanae Takaichi during the G20 Leaders' Summit at Trump National Doral Miami golf club in Doral, Florida, US, December 15, 2026."></div><p align="center"><em>US President Donald Trump greets Japan's Prime Minister Sanae Takaichi during the G20 Leaders' Summit at Trump National Doral Miami golf club in Doral, Florida, US, December 15, 2026.</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cecdc0c8-f929-11f1-b747-c96e65c7c051/w:1024/p:16x9/2026-12-15T163910Z-497000795-RC2G8PAFJL1B-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75" alt="US President Donald Trump greets Japan's Prime Minister Sanae Takaichi during the G20 Leaders' Summit at Trump National Doral Miami golf club in Doral, Florida, US, December 15, 2026."></div><p align="center"><em>US President Donald Trump greets Japan's Prime Minister Sanae Takaichi during the G20 Leaders' Summit at Trump National Doral Miami golf club in Doral, Florida, US, December 15, 2026.</em></p>
 
 US President Donald Trump greets Japan's Prime Minister Sanae Takaichi during the G20 Leaders' Summit at Trump National Doral Miami golf club in Doral, Florida, US, December 15, 2026. REUTERS - Jonathan Ernst
 
@@ -1531,80 +1579,6 @@ US President Donald Trump greets Japan's Prime Minister Sanae Takaichi during th
 高市首相透露：“特朗普总统表示会认真处理，并给出了积极答复，让我相信他确实会给予帮助。”
 
 標籤：日本、美国、高市早苗、特朗普、亚洲
-
-
----
-### 网络攻击急增 香港每秒拦网攻17次 多台湾4次 AI助理成漏洞
-
-*2026-12-16 07:36｜香港特约记者 麦燕庭*
-
-一间网络资讯安全公司报告指出，亚洲是网络攻击的重灾区，在过去三十日，香港和台湾每秒分别拦截到17次和13次的网攻。报告预计，AI代理程式丶犯罪服务及针对可信存取的攻击将在未来12至18个月升温，企业授予AI代理的存取权限尤其值得警惕，因为攻击者将更频繁地锁定AI代理，企图以合法权限取得敏感资料。
-
-发表时间： 16/12/2026 - 08:36
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F68a07760-f923-11f1-9b4c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F16-12-%25E8%25B5%2584%25E5%25AE%2589%25E5%2585%25AC%25E5%258F%25B8%25E6%258C%2587%25E5%2587%25BA-%25E9%25A6%2599%25E6%25B8%25AF%25E5%259C%25A8%25E8%25BF%2587%25E5%258E%25BB%25E4%25B8%2589%25E5%258D%2581%25E6%2597%25A5-%25E6%25AF%258F%25E7%25A7%2592%25E9%2581%25AD%25E5%258F%259717%25E6%25AC%25A1%25E7%25BD%2591%25E7%25BB%259C%25E6%2594%25BB%25E5%2587%25BB-%25E9%259A%258F%25E7%259D%2580AI%25E5%258F%2591%25E5%25B1%2595-%25E7%25BD%2591%25E6%2594%25BB%25E5%2591%25A8%25E6%259C%259F%25E4%25BC%259A%25E8%25BF%259B%25E4%25B8%2580%25E6%25AD%25A5%25E7%25BC%25A9%25E7%259F%25AD-Fortinet%25E6%258A%25A5%25E5%2591%258A%25E5%25B0%2581%25E9%259D%25A2%25E6%2588%25AA%25E5%259B%25BE-%25E5%25B0%258F%25E5%259B%25BE%25E4%25B8%25BA%25E5%2586%25AF%25E5%25AE%25B6%25E5%2581%25A5.jpg&q=75" alt="资安公司指出，香港在过去三十日，每秒遭受17次网络攻击，随着AI发展，网攻周期会进一步缩短。"></div><p align="center"><em>资安公司指出，香港在过去三十日，每秒遭受17次网络攻击，随着AI发展，网攻周期会进一步缩短。</em></p>
-
-资安公司指出，香港在过去三十日，每秒遭受17次网络攻击，随着AI发展，网攻周期会进一步缩短。 © Fortinet报告封面截图，小图为冯家健。
-
-台湾网攻最烈是科技业 香港首数银行金融业
-
-资安公司Fortinet昨(15日)发表今年的网络安全报告和明年的预测报告，指根据FortiGuard Labs数据，在过去30日，在亚洲区拦截的威胁总数达到 7.37亿次；当中，在台湾共拦截约3300万次网攻，平均每秒受到 13次攻击。以行业分，科技业受网攻的次数最多，教育机构居次，制造业与政府机关则分居第三和第四位。
-
-在香港，网攻被截次数达到4500万次，平均每秒发生17次攻击。而受到最多攻击的行业是「银行丶金融或保险」，次数达880万次，占总数近两成。报告又指出，23%香港企业在过去十二个月内曾发生五次或以上的资料外泄事故；70%网络攻击涉及恶意软件丶网络钓鱼及网页攻击。同时，有54%受访企业表示，从网络攻击中恢复，需时超过一个月，网络安全形势严峻。另外，46%受访企业报称事故成本超过 100万美元，比32國平均30%企業損失100萬美元為高。
-
-「eClass」成新例 50学校受停用影响
-
-除了企业，过去一个月受到网攻的，还有医院丶大学丶政府的康体通丶八达通等机构，公司或组织，受影响人次累计超过600万人次。最新例子是网上教育平台「eClass」系统周一(14日)受到恶意网络攻击，资料遭未经授权存取，影响约50间学校，平台周二公布事件後，停止云端服务，暂定周五(18日)恢复服务。由於「eClass」除了提供网上教学之外，还有行政及通讯等功能，在暂停服务期间，学校须通知家长暂停缴费和以人手操作。
-
-翻查资料，警务处曾公布，单是 10月和 11月，当局录得 68宗系统入侵或勒索软件攻击，几乎等於今年首九个月的总和；另外，私隐专员公署亦通报，今年头十一个月，署方共接获 171宗黑客入侵造成的资料外泄事故，按年倍增；当中尤以 10月和11月的个案更是急增，单是这两个月便有77宗黑客入侵的资料外泄个案。
-
-资安问题日益严重，与AI有关。Fortinet香港及蒙古区总经理冯家健在传媒聚会上表示，在AI 协助下，漏洞攻击套件的制作与发动周期已从过往的数月丶数周，缩短至数日甚至是24小时之内。
-
-至於香港资安事件频生，冯家健相信，与第三方供应商有关。相较於其他市场，香港企业普遍倾向将网站及应用程式开发外判予第三方服务商，而非建立内部技术团队，但外判商往往侧重介面设计与业务功能，忽视了底层的安全架构与程式码审查，当缺乏严格资安检测与防护管控，外判系统便成为黑客入侵企业数据库的突破口。
-
-他又说，黑客的重心已逐渐转向偷取个人丶甚至是AI的身份，针对可信存取作出攻击，并且以程式码与应用程式介面(API，Application Programming Interface)入侵企业，他敦促企业增加存取资料限制，让第三方无法轻易取得公司数据资产。
-
-展望未来一年，Fortinet北亚区首席信息安全官邝伟基建议，防护重点在於身份识别与企业营运就绪程度(面对突发AI攻击并维持正常运作)，在後者，香港企业营运在应用AI方面仍未准备就绪，呼吁各公司应该重新设计应变与修复执行手册，以压缩资安事件的处理时间。
-
-標籤：台湾、香港、网络袭击、港台
-
-
----
-### 黄仁勋缺席特朗普晚宴，美议员促收紧对华AI芯片出口管制
-
-*2026-12-15 20:50｜华盛顿特约记者 陈米亚*
-
-美国国会对先进人工智能（AI）芯片流向中国的疑虑升温。 众议院中国问题特别委员会主席穆勒纳尔（John Moolenaar）敦促特朗普政府进一步收紧对华芯片出口限制，包括扩大受制裁中国企业名单，以及限制中国企业透过海外及美国境内数据中心租用AI运算资源。 与此同时，美国国会正加大对英伟达（Nvidia）及其执行长黄仁勋的关注，调查受管制的美国先进芯片会否透过第三方流入中国。 黄仁勋虽获邀，但最终还是没有出席特朗普晚宴。
-
-发表时间： 15/12/2026 - 21:50
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ea12d04-edce-11f1-8554-7f8fe5b7a3f8%2Fw%3A1024%2Fp%3A16x9%2F2026-11-23T141712Z-473099447-RC27ZNA7H9F2-RTRMADP-3-NVIDIA-CEO.jpg&q=75" alt="特朗普和黄仁勋"></div><p align="center"><em>特朗普和黄仁勋</em></p>
-
-特朗普和黄仁勋 REUTERS - Evan Vucci
-
-美国众议院议长约翰逊（Mike Johnson）星期二表示，黄仁勋没有出席总统特朗普（Donald Trump）在佛罗里达州海湖庄园举行的二十国集团（G20）晚宴，从国家安全角度而言可能是较好的安排。他指出，国会仍有许多问题需要向黄仁勋了解，相关讨论也有待进一步进行。
-
-约翰逊在共和党众议院领导层记者会上说，国家安全始终是最重要的考量，黄仁勋缺席晚宴可能是较合适的安排。
-
-众议院民主党党团主席阿吉拉尔（Pete Aguilar）同日也表示，黄仁勋没有出席晚宴是较好的选择，但质疑他与特朗普政府关系密切。
-
-阿吉拉尔指出，特朗普曾称黄仁勋是朋友，副总统万斯（JD Vance）也曾在英伟达董事会面前为他发言。他认为，黄仁勋经常获邀出席总统参与的活动，因此今次获邀并不令人意外。
-
-黄仁勋虽获邀出席晚宴，但因工作安排留在加州。出席晚宴的科技界人士包括特斯拉执行长马斯克（Elon Musk）、OpenAI执行长奥特曼（Sam Altman）、谷歌共同创办人布林（Sergey Brin），以及AMD执行长苏姿丰（Lisa Su）等。中国国家主席习近平也受邀出席。
-
-在政策方面，穆勒纳尔星期日致函美国商务部，肯定当局上月提出的新规定，但认为现行措施仍不足以防堵中国取得美国先进技术的漏洞，促请商务部采取进一步行动。
-
-他在信中指出，中国一直调整策略以规避美国出口管制，每当一条途径被堵塞，便会寻找其他漏洞，因此美国有必要加强相关限制，以维持在人工智能领域的主导地位。
-
-穆勒纳尔提出的措施包括重新推动俗称“关联企业规则”的政策。该规则原于去年提出，用以限制已被美国列入制裁名单的企业，其旗下子公司及关联公司取得美国受管制技术的权利，但其后因美中贸易协议而暂缓实施。
-
-穆勒纳尔认为，恢复有关规则可防止中国企业透过未被直接列入制裁名单的子公司或关联公司取得美国技术，预计措施可能影响数以千计的中国企业。
-
-他也要求商务部限制中国企业使用美国境内数据中心提供的AI运算服务，以防企业在无法直接购买受管制芯片的情况下，改为透过租用运算资源取得相关技术能力。
-
-美国国会近期加强审视芯片转运问题，部分焦点涉及新加坡科技公司Megaspeed涉嫌将受管制的美国技术转运中国。美方官员忧虑，中国若取得大量先进美国芯片，可能加快军事人工智能技术发展，并削弱美国在全球AI竞争中的领先地位。
-
-標籤：美国、芯片、美洲
 
 
 ---
@@ -1800,7 +1774,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 14/12/2026 - 13:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5508ebc6-eab2-11f1-bd22-77d069279b82%2Fw%3A1024%2Fp%3A16x9%2F2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg&q=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5508ebc6-eab2-11f1-bd22-77d069279b82/w:1024/p:16x9/2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg?w=1200&ssl=1&quality=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片）</em></p>
 
 资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，时任上海市委书记陈吉宁从中国国家主席习近平身旁走过。（资料图片） REUTERS - Tingshu Wang
 
@@ -2182,7 +2156,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 发表时间： 10/12/2026 - 22:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F87d673b6-f4e4-11f1-b84b-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T184809Z-964910166-RC265PA9YWP1-RTRMADP-3-NVIDIA-CEO.jpg&q=75" alt="2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。"></div><p align="center"><em>2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/87d673b6-f4e4-11f1-b84b-f7e012e49acf/w:1024/p:16x9/2026-12-10T184809Z-964910166-RC265PA9YWP1-RTRMADP-3-NVIDIA-CEO.jpg?w=1200&ssl=1&quality=75" alt="2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。"></div><p align="center"><em>2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。</em></p>
 
 2026年12月10日，在美国华盛顿特区国会山，英伟达（NVIDIA）首席执行官黄仁勋出席了众议院情报委员会的一次闭门听证会。 REUTERS - Evelyn Hockstein
 
@@ -2500,7 +2474,7 @@ One of your browser extensions seems to be blocking the video player from loadin
 
 *2026-12-09 23:49｜安东尼*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 10/12/2026 - 00:49
 
@@ -3604,7 +3578,7 @@ SpF在其最新的虫媒病毒周报中指出：“随着冬季环境条件的�
 
 *2026-12-01 12:58｜呢喃*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 01/12/2026 - 13:58
 

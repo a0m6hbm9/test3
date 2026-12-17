@@ -1,3 +1,13 @@
+### Philippine VP Sara Duterte impeached by Senate, ousted from office
+
+*2026-12-17 09:14*
+
+Vice President Sara Duterte faced impeachment over alleged accumulation of unexplained wealth. The move makes Duterte ineligible to be the next president of the Philippines.
+
+標籤：News
+
+
+---
 ### Why German cities want drivers to pay more for parking
 
 *2026-12-17 08:25*
@@ -485,13 +495,3 @@ Marine Le Pen, head of the right-populist National Rally party, is topping the p
 The United States have a chance for revenge against Sweden while holders Spain will play debutants Malawi. Hosts Brazil face an intriguing tie against North Korea and Germany face a challenge against Norway.
 
 標籤：Sports
-
-
----
-### EU's delayed budget showdown puts Ukraine support in 'limbo'
-
-*2026-12-11 16:56*
-
-EU leaders had hoped to agree on the bloc's next budget before the end of the year. Now negotiations have been pushed back again, raising questions over Europe's spending priorities and future support for Ukraine.
-
-標籤：World

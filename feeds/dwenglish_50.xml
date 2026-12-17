@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-17T08:25:00+00:00</updated>
+  <updated>2026-12-17T09:14:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-rdf</id>
+    <title>Philippine VP Sara Duterte impeached by Senate, ousted from office</title>
+    <updated>2026-12-17T09:14:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Vice President Sara Duterte faced impeachment over alleged accumulation of unexplained wealth. The move makes Duterte ineligible to be the next president of the Philippines.
+</p>]]></content>
+    <link href="https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Vice President Sara Duterte faced impeachment over alleged accumulation of unexplained wealth. The move makes Duterte ineligible to be the next president of the Philippines.</summary>
+    <category term="News"/>
+    <published>2026-12-17T09:14:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/why-german-cities-want-drivers-to-pay-more-for-parking/a-80242520?maca=en-rss-en-all-1573-rdf</id>
     <title>Why German cities want drivers to pay more for parking</title>
@@ -548,16 +559,5 @@
     <summary>The United States have a chance for revenge against Sweden while holders Spain will play debutants Malawi. Hosts Brazil face an intriguing tie against North Korea and Germany face a challenge against Norway.</summary>
     <category term="Sports"/>
     <published>2026-12-11T18:36:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-all-1573-rdf</id>
-    <title>EU's delayed budget showdown puts Ukraine support in 'limbo'</title>
-    <updated>2026-12-11T16:56:00+00:00</updated>
-    <content type="html"><![CDATA[<p>EU leaders had hoped to agree on the bloc's next budget before the end of the year. Now negotiations have been pushed back again, raising questions over Europe's spending priorities and future support for Ukraine.
-</p>]]></content>
-    <link href="https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-all-1573-rdf"/>
-    <summary>EU leaders had hoped to agree on the bloc's next budget before the end of the year. Now negotiations have been pushed back again, raising questions over Europe's spending priorities and future support for Ukraine.</summary>
-    <category term="World"/>
-    <published>2026-12-11T16:56:00+00:00</published>
   </entry>
 </feed>

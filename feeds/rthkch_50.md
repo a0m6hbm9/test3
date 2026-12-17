@@ -1,3 +1,113 @@
+### 菲律賓參議院通過彈劾副總統莎拉
+
+*2026-12-17 17:14*
+
+added by RTHK
+
+2026-12-17 HKT 17:14
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881906_1_20261217171426.jpg?w=800&ssl=1&quality=75" alt="菲律賓參議院彈劾法庭，表決通過對副總統莎拉的彈劾案。（路透社）"></div>
+
+菲律賓參議院彈劾法庭，表決通過對副總統莎拉的彈劾案。（路透社）
+
+菲律賓參議院彈劾法庭，表決通過對副總統莎拉的彈劾案。 根據憲法，彈劾定罪需要獲得出席議員三分二多數通過，在當日出席的20名參議員當中，至少14人投下有罪票，意味彈劾案罪名成立。 莎拉是前總統杜特爾特的長女，今年2月宣布將會參加2028年總統選舉。彈劾案通過，令莎拉面臨喪失擔任公職的資格，意味她無法競逐總統寶座。 今年5月，眾議院通過針對莎拉的四項彈劾指控，參議院7月宣布啟動彈劾審判，並舉行聽證會，檢方在10月宣布撤回彈劾案四項指控中的其中三項，保留對莎拉擁有來源不明財富的指控，以加快彈劾流程。莎拉本月4日首次出席聽證會，並否認指控。 編輯：許敬軒
+
+
+---
+### 李家超與東帝汶總理會面　期待兩地加強合作促進雙邊貿易投資
+
+*2026-12-17 17:11*
+
+added by RTHK
+
+李家超與東帝汶總理會面 期待兩地加強合作促進雙邊貿易投資
+
+2026-12-17 HKT 17:11
+
+行政長官李家超在禮賓府與東帝汶總理夏納納會面。 李家超說，香港一直很重視與東盟的關係，祝賀東帝汶去年正式成為東盟成員國，是香港拓展區域合作的新夥伴，期待兩地進一步加強合作，促進雙邊貿易投資，共同推動區域經濟繁榮，互惠共贏。他表示，香港特區政府積極落實《香港第一個五年規劃》，持續開拓東盟和「一帶一路」國家等新興市場，發掘新增長點。 李家超說，香港會繼續發揮「超級聯繫人」和「超級增值人」角色，助力企業「走出去」，將國際資本引進來。 他歡迎東帝汶的企業，利用香港簡單低稅制、匯聚全球人才、高度國際化營商環境等優勢，開拓內地龐大市場，攜手開創商機。另外，香港擁有五間世界百強大學，正積極發展北都大學城，他鼓勵更多東帝汶學生來港升學，進一步推動兩地人文交流，促進民心相通。 編輯：譚佩貞
+
+
+---
+### 積金局擬推出6項降收費措施　冀助計劃成員增添收益
+
+*2026-12-17 17:07*
+
+added by RTHK
+
+積金局擬推出6項降收費措施 冀助計劃成員增添收益
+
+2026-12-17 HKT 17:07
+
+積金局建議推出6項減低收費的措施，協助打工仔累積更多強積金，預計相關措施落實後，可以讓計劃成員到退休時強積金的估算金額增加近兩成。 建議措施包括持續減低「積金易」行政費，預計減至2030/31年度的0.21%、「成員服務費」設上限為0.4%、下調「預設投資策略」收費上限、強積金保守基金設收費上限等。積金局表示，強積金收費預計會由「積金易」推出前的1.44%，推算於2030至31年度減至0.8%，減幅44%。 積金局主席劉麥嘉軒表示，相關建議措施有待立法後實施，計劃明年首季起與業界等持份者溝通，並與政府商討立法細節和時間表，期望措施可盡快落實執行，以惠及打工仔。她表示，強積金受託人要以計劃成員利益為先，有責任兼顧收費幅度，以至對打工仔的退休儲備影響，他們亦清楚社會對減低收費的期望，有信心會獲業界共識。 另外，首階段強積金「全自由行」下周一實施，劉麥嘉軒形容已準備就緒，當局早前已交代第二階段措施，計劃明年中將修例方案提交立法會。 被問及近期持續出現網絡攻擊，劉麥嘉軒表示，在保障個人資料及資訊安全、確保「積金易」平台運作暢順穩妥，一直是積金局的首要任務，已落實多項措施包括加密重要資料，會持續監察情況及不斷檢討及提高措施，會預留足夠資源作系統防護，以應付不斷演變的網絡安全挑戰。 編輯：陳樂謙
+
+
+---
+### 聖誕佳節將至　衞生防護中心籲市民提防冬季常見或旅遊相關傳染病
+
+*2026-12-17 16:58*
+
+added by RTHK
+
+聖誕佳節將至 衞生防護中心籲市民提防冬季常見或旅遊相關傳染病
+
+2026-12-17 HKT 16:58
+
+聖誕及新年假期將至，衞生防護中心提醒市民，要提防各種在冬季較常見或旅遊相關的傳染病，包括本地流感活躍程度仍高於基線水平，自11月底呈回升跡象，令現時的流感季節與明年初有機會出現的流感季節重疊，加上日本、韓國、美國、加拿大、英國等人熱門外遊目的地，流感活躍程度正持續上升或已處於較高水平，中心提醒仍未接種本年度季節性流感疫苗的市民，應盡快接種。 中心最新監測數據顯示，本港急性腸胃炎的整體活躍程度近期上升。常引致急性腸胃炎的諾如病毒一般在冬季較活躍，酒店、遊樂設施及郵輪等人流密集的地方，更有較高機會引致大規模爆發。中心建議市民經常保持雙手清潔，安排食物到會或火鍋，必須徹底清潔並煮熟後方可食用；使用不同筷子夾取生熟食物，以免交叉污染。 另外，美國、墨西哥及玻利維亞，因麻疹病毒在當地連續傳播一年以上而失去世衞「消除麻疹」認證地位。美國今年至今錄得8000宗個案，創下35年來新高；日本和新加坡今年的麻疹個案數字亦顯著上升。市民若計劃前往出現麻疹爆發或高發病率地方，應及早檢視疫苗接種紀錄及病歷。若出現發燒、皮膚出現紅疹、眼紅等病徵，應戴外科口罩並求診。 至於蚊傳疾病，世衞資料顯示，截至今年10月，全球共錄得約300萬宗登革熱個案和超過2000宗相關死亡個案，馬來西亞有逾8萬宗。中心提醒，市民從受影響地區返港後，應繼續使用昆蟲驅避劑至少14日。若有發燒等，應盡快求醫。 編輯：譚佩貞
+
+
+---
+### 本港9月至11月失業率維持3.8%　就業不足率輕微下跌
+
+*2026-12-17 16:50*
+
+added by RTHK
+
+本港9月至11月失業率維持3.8% 就業不足率輕微下跌
+
+2026-12-17 HKT 16:50
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881901_1_20261217170149.jpg?w=800&ssl=1&quality=75" alt="政府統計處表示，今年9月至11月經季節性調整的失業率為3.8%。（港台圖片）"></div>
+
+政府統計處表示，今年9月至11月經季節性調整的失業率為3.8%。（港台圖片）
+
+本港最新失業率為3.8%，就業不足率則下跌，最新為1.9%。 政府統計處表示，今年9月至11月經季節性調整的失業率為3.8%，與8月至10月的數字相同。就業不足率由8月至10月的2%，微跌0.1個百分點，至9月至11月的1.9%。 各行業的失業率變動不一，下跌主要見於運輸業；上升則主要見於樓房裝飾、修葺及保養業。就業不足率方面，下跌主要見於餐飲服務活動業。 總就業人數為365萬3600人，與8月至10月的數字大致相若。失業人數由大約15萬人下跌至14萬5900人，減少約4600人。同期的就業不足人數由7萬4400人下跌至7萬2400人，減少約2000人。 勞工及福利局局長孫玉菡表示，勞工市場大致維持穩定。本地經濟繼續穩健擴張應會為整體勞工需求提供支持。政府將繼續密切監察人工智能應用，以及各項外圍不確定因素對企業招聘意欲的潛在影響，為求職者提供適切支援。 編輯：譚佩貞
+
+
+---
+### 特朗普否決要求強制公開更多愛潑斯坦案文件的法案
+
+*2026-12-17 16:37*
+
+added by RTHK
+
+特朗普否決要求強制公開更多愛潑斯坦案文件的法案
+
+2026-12-17 HKT 16:37
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881900_1_20261217163718.jpg?w=800&ssl=1&quality=75" alt="特朗普指，司法部已經在不侵犯受害者私隱的前提下，公布了所有可公布的愛潑斯坦文件。（路透社資料圖片）"></div>
+
+特朗普指，司法部已經在不侵犯受害者私隱的前提下，公布了所有可公布的愛潑斯坦文件。（路透社資料圖片）
+
+美國總統特朗普否決一項要求強制公開更多與已故富商愛潑斯坦案相關文件的法案。 白宮發表聲明，特朗普形容法案違憲，指司法部已經在不侵犯受害者私隱的前提下，公布了所有可公布的愛潑斯坦文件，又指法案會分散打擊犯罪的資源。 美國傳媒指出，特朗普的否決可能不會維持太久，因為眾議院將會著手推翻特朗普的否決，參議院亦可能迅速跟進，從而確保法案成為法律。 愛潑斯坦2008年因為教唆未成年人賣淫被定罪，2019年7月再因為涉嫌性犯罪被捕，同年8月死於獄中，被判定為自殺，但死因受到質疑。由於牽涉歐美政商界等眾多人物，案件引起廣泛輿論。 編輯：許敬軒
+
+
+---
+### 恒指收市跌84點　公用股跌幅較大
+
+*2026-12-17 16:36*
+
+added by RTHK
+
+2026-12-17 HKT 16:36
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881899_1_20261217163017.jpg?w=800&ssl=1&quality=40" alt="恒生指數在22000點以下徘徊，收市報21872點，跌84點。（港台圖片）"></div>
+
+恒生指數在22000點以下徘徊，收市報21872點，跌84點。（港台圖片）
+
+港股偏軟，恒生指數在22000點以下徘徊，收市報21872點，跌84點，跌幅約0.4%，連跌3日，再創逾1年半新低，主板成交額縮減至約1504億元。 科技指數缺乏方向，收報3553點，跌2點。 公用股沽壓較大，長江基建及電能實業跌近3%或以上，中電跌逾2%。 重磅金融股個別發展，滙控跌逾1%，友邦升近1%。 編輯：方嘉莉
+
+
+---
 ### 檢視電視節目及廣告業務守則包括放寬廣告規管　通訊局作公眾諮詢
 
 *2026-12-17 16:01*
@@ -8,11 +118,11 @@ added by RTHK
 
 2026-12-17 HKT 16:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881896_1_20261217161044.jpg&q=75" alt="通訊局表示，施政報告公布時提到會檢視電視業務守則、為廣播業拆牆鬆綁，確保規管制度與時並進。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881896_1_20261217161044.jpg?w=800&ssl=1&quality=75" alt="通訊局表示，施政報告公布時提到會檢視電視業務守則、為廣播業拆牆鬆綁，確保規管制度與時並進。（港台圖片）"></div>
 
 通訊局表示，施政報告公布時提到會檢視電視業務守則、為廣播業拆牆鬆綁，確保規管制度與時並進。（港台圖片）
 
-通訊事務管理局今日起，就檢視電視節目和廣告標準業務守則，展開為期一個月的公眾諮詢 ，下月16日結束，目標在明年年中落實經修訂的電視業務守則 。 通訊局制訂一系列修訂建議，主要包括在符合特定規範下引入新型廣告，包括廣告彩蛋及屏幕邊緣廣告；適度放寬對廣告的規管；更新合家欣賞時間，建議由現時的下午4時至晚上8時半，延後至由5時至晚上8時半；就電視廣播材料使用人工智能訂立指導原則，以及以「原則為本」的規管框架取代較仔細規則 。 通訊局表示，施政報告公布會檢視電視業務守則、為廣播業拆牆鬆綁，確保規管制度與時並進，同時亦回應有意見認為應適度放寬現行規管，並優化部分標準，以推動業界健康持續發展，為觀眾提供多元化及具質素的節目，鞏固香港作為亞太廣播樞紐的地位。 就使用AI方面，通訊局建議三個通用指導原則，包括特定節目及特定人工智能技術的相關原則，禁止在新聞、時事節目及紀實紀錄片中，使用生成式人工智能的合成或經修改內容，亦禁止真實人物的深度偽造deepfake，但不限於例如重現歷史人物或情境，或已事先取得相關人士的同意，另外亦要向觀眾就使用AI作出提示。 編輯：陳樂謙
+通訊事務管理局今日起，就檢視電視節目和廣告標準業務守則，展開為期一個月的公眾諮詢 ，下月16日結束，目標在明年年中落實經修訂的電視業務守則 。 通訊局制訂一系列修訂建議，主要包括在符合特定規範下引入新型廣告，包括廣告彩蛋及屏幕邊緣廣告；適度放寬對廣告的規管；更新合家欣賞時間，建議由現時的下午4時至晚上8時半，延後至由5時至晚上8時半；就電視廣播材料使用人工智能訂立指導原則，以及以「原則為本」的規管框架取代較仔細規則 。 就使用AI方面，通訊局建議三個通用指導原則，包括特定節目及特定人工智能技術的相關原則，禁止在新聞、時事節目及紀實紀錄片中，使用生成式人工智能的合成或經修改內容，亦禁止真實人物的深度偽造deepfake，但不限於例如重現歷史人物或情境，或已事先取得相關人士的同意，另外亦要向觀眾就使用AI作出提示。 通訊局表示，施政報告公布會檢視電視業務守則、為廣播業拆牆鬆綁，確保規管制度與時並進，同時亦回應有意見認為應適度放寬現行規管，並優化部分標準，以推動業界健康持續發展，為觀眾提供多元化及具質素的節目，鞏固香港作為亞太廣播樞紐的地位。 編輯：陳樂謙
 
 
 ---
@@ -26,15 +136,15 @@ added by RTHK
 
 2026-12-17 HKT 15:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881895_1_20261217160852.jpg&q=75" alt="這是其中一款外置充電器被指有過熱及引致燒傷的潛在危險。（政府新聞處）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881895_1_20261217160852.jpg?w=800&ssl=1&quality=75" alt="這是其中一款外置充電器被指有過熱及引致燒傷的潛在危險。（政府新聞處）"></div>
 
 這是其中一款外置充電器被指有過熱及引致燒傷的潛在危險。（政府新聞處）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881895_2_20261217160852.jpg&q=75" alt="海關提醒市民留意存在過熱及引致燒傷危險的其中一款外置充電器。（政府新聞處）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881895_2_20261217160852.jpg?w=800&ssl=1&quality=75" alt="海關提醒市民留意存在過熱及引致燒傷危險的其中一款外置充電器。（政府新聞處）"></div>
 
 海關提醒市民留意存在過熱及引致燒傷危險的其中一款外置充電器。（政府新聞處）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881895_3_20261217160852.jpg&q=75" alt="海關呼籲市民停用的其中一款外置充電器。（政府新聞處）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881895_3_20261217160852.jpg?w=800&ssl=1&quality=75" alt="海關呼籲市民停用的其中一款外置充電器。（政府新聞處）"></div>
 
 海關呼籲市民停用的其中一款外置充電器。（政府新聞處）
 
@@ -52,7 +162,7 @@ added by RTHK
 
 2026-12-17 HKT 15:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881894_1_20261217154516.jpg&q=75" alt="澤連斯基說，特朗普的說法表明他站在俄羅斯一邊。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881894_1_20261217154516.jpg?w=800&ssl=1&quality=75" alt="澤連斯基說，特朗普的說法表明他站在俄羅斯一邊。（路透社）"></div>
 
 澤連斯基說，特朗普的說法表明他站在俄羅斯一邊。（路透社）
 
@@ -70,7 +180,7 @@ added by RTHK
 
 2026-12-17 HKT 15:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881892_1_20261217154130.jpg&q=70" alt="商務部表示，中美雙方加強分歧管控、擴大互利合作，找到妥善解決雙方關切的辦法。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881892_1_20261217154130.jpg?w=800&ssl=1&quality=60" alt="商務部表示，中美雙方加強分歧管控、擴大互利合作，找到妥善解決雙方關切的辦法。（港台圖片）"></div>
 
 商務部表示，中美雙方加強分歧管控、擴大互利合作，找到妥善解決雙方關切的辦法。（港台圖片）
 
@@ -88,7 +198,7 @@ added by RTHK
 
 2026-12-17 HKT 15:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881890_1_20261217154336.jpg&q=75" alt="旅發局表示，中環及尖沙咀冬日小鎮光影表演，將於平安夜及聖誕期間延長至凌晨。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881890_1_20261217154336.jpg?w=800&ssl=1&quality=75" alt="旅發局表示，中環及尖沙咀冬日小鎮光影表演，將於平安夜及聖誕期間延長至凌晨。（港台圖片）"></div>
 
 旅發局表示，中環及尖沙咀冬日小鎮光影表演，將於平安夜及聖誕期間延長至凌晨。（港台圖片）
 
@@ -104,7 +214,7 @@ added by RTHK
 
 2026-12-17 HKT 15:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881888_1_20261217150153.jpg&q=75" alt="菲律賓央行指標利率加至5.75厘，連續5次加息。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881888_1_20261217150153.jpg?w=800&ssl=1&quality=75" alt="菲律賓央行指標利率加至5.75厘，連續5次加息。（法新社資料圖片）"></div>
 
 菲律賓央行指標利率加至5.75厘，連續5次加息。（法新社資料圖片）
 
@@ -122,7 +232,7 @@ added by RTHK
 
 2026-12-17 HKT 15:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881889_1_20261217150809.jpg&q=75" alt="上證指數高開低走，早段最多升0.3%，收報3616點，跌6點，跌幅約0.2%。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881889_1_20261217150809.jpg?w=800&ssl=1&quality=75" alt="上證指數高開低走，早段最多升0.3%，收報3616點，跌6點，跌幅約0.2%。（港台圖片）"></div>
 
 上證指數高開低走，早段最多升0.3%，收報3616點，跌6點，跌幅約0.2%。（港台圖片）
 
@@ -140,7 +250,7 @@ added by RTHK
 
 2026-12-17 HKT 15:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881887_1_20261217150149.jpg&q=75" alt="天文台最新預測周一市區最低10度 高地及新界部分地區嚴寒"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881887_1_20261217150149.jpg?w=800&ssl=1&quality=75" alt="天文台最新預測周一市區最低10度 高地及新界部分地區嚴寒"></div>
 
 天文台預料，一道冷鋒會在星期六橫過華南沿岸，屆時氣溫顯著下降及有雨，受隨後的強烈冬季季候風影響，下周初華南寒冷、天晴及乾燥。 天文台最新預測，星期日及星期一早晚寒冷，周日市區最低氣溫11度，周一更只有10度，高地及新界部分地區嚴寒。 隨著季候風稍為緩和，下周中期氣溫回升，但早上仍然相當清涼，受東北季候風持續影響，下周後期早晚仍然清涼。 編輯：許敬軒
 
@@ -154,7 +264,7 @@ added by RTHK
 
 2026-12-17 HKT 14:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881886_1_20261217143558.jpg&q=75" alt="首爾綜合指數收報5153點，升幅約2.3%，連升兩日。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881886_1_20261217143558.jpg?w=800&ssl=1&quality=75" alt="首爾綜合指數收報5153點，升幅約2.3%，連升兩日。（法新社資料圖片）"></div>
 
 首爾綜合指數收報5153點，升幅約2.3%，連升兩日。（法新社資料圖片）
 
@@ -170,7 +280,7 @@ added by RTHK
 
 2026-12-17 HKT 14:36
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881885_1_20261217143356.jpg&q=75" alt="日經指數收報59765點，升幅約3%，創1星期收市新高。（日本交易所圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881885_1_20261217143356.jpg?w=800&ssl=1&quality=75" alt="日經指數收報59765點，升幅約3%，創1星期收市新高。（日本交易所圖片）"></div>
 
 日經指數收報59765點，升幅約3%，創1星期收市新高。（日本交易所圖片）
 
@@ -188,7 +298,7 @@ added by RTHK
 
 2026-12-17 HKT 14:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881884_1_20261217154724.jpg&q=75" alt="習近平早前在邁阿密出席二十國集團領導人峰會。（新華社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881884_1_20261217154724.jpg?w=800&ssl=1&quality=75" alt="習近平早前在邁阿密出席二十國集團領導人峰會。（新華社資料圖片）"></div>
 
 習近平早前在邁阿密出席二十國集團領導人峰會。（新華社資料圖片）
 
@@ -204,7 +314,7 @@ added by RTHK
 
 2026-12-17 HKT 14:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881882_1_20261217141225.jpg&q=75" alt="加權指數重上38000點以上，收報38267點，升1400點，升幅3.8%。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881882_1_20261217141225.jpg?w=800&ssl=1&quality=75" alt="加權指數重上38000點以上，收報38267點，升1400點，升幅3.8%。（港台圖片）"></div>
 
 加權指數重上38000點以上，收報38267點，升1400點，升幅3.8%。（港台圖片）
 
@@ -222,7 +332,7 @@ added by RTHK
 
 2026-12-17 HKT 14:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881883_1_20261217143118.jpg&q=75" alt="歐振興（中）認為港交所可優先考慮增設夜間交易時段，以配合北美和歐洲投資者交易。（趙嘉駿攝）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881883_1_20261217143118.jpg?w=800&ssl=1&quality=75" alt="歐振興（中）認為港交所可優先考慮增設夜間交易時段，以配合北美和歐洲投資者交易。（趙嘉駿攝）"></div>
 
 歐振興（中）認為港交所可優先考慮增設夜間交易時段，以配合北美和歐洲投資者交易。（趙嘉駿攝）
 
@@ -240,7 +350,7 @@ added by RTHK
 
 2026-12-17 HKT 13:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881881_1_20261217153704.jpg&q=75" alt="初步資料顯示，事故影響約2800名人士，包括學生、家長和教職員的個人資料。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881881_1_20261217153704.jpg?w=800&ssl=1&quality=75" alt="初步資料顯示，事故影響約2800名人士，包括學生、家長和教職員的個人資料。（港台圖片）"></div>
 
 初步資料顯示，事故影響約2800名人士，包括學生、家長和教職員的個人資料。（港台圖片）
 
@@ -258,7 +368,7 @@ added by RTHK
 
 2026-12-17 HKT 13:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881880_1_20261217143517.jpg&q=75" alt="德勤預料港交所全年IPO融資額約4200億元，穩守全球第二。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881880_1_20261217143517.jpg?w=800&ssl=1&quality=75" alt="德勤預料港交所全年IPO融資額約4200億元，穩守全球第二。（港台圖片）"></div>
 
 德勤預料港交所全年IPO融資額約4200億元，穩守全球第二。（港台圖片）
 
@@ -274,7 +384,7 @@ added by RTHK
 
 2026-12-17 HKT 13:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881876_1_20261217130537.jpg&q=75" alt="恒指較早時報21902點，跌54點，跌幅0.25%。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881876_1_20261217130537.jpg?w=800&ssl=1&quality=75" alt="恒指較早時報21902點，跌54點，跌幅0.25%。（港台圖片）"></div>
 
 恒指較早時報21902點，跌54點，跌幅0.25%。（港台圖片）
 
@@ -290,7 +400,7 @@ added by RTHK
 
 2026-12-17 HKT 12:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881873_1_20261217124506.jpg&q=75" alt="盧楚仁稱美國明年或只加息1次，有跡象美國通脹回落，經濟增長放緩。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881873_1_20261217124506.jpg?w=800&ssl=1&quality=75" alt="盧楚仁稱美國明年或只加息1次，有跡象美國通脹回落，經濟增長放緩。（港台圖片）"></div>
 
 盧楚仁稱美國明年或只加息1次，有跡象美國通脹回落，經濟增長放緩。（港台圖片）
 
@@ -308,7 +418,7 @@ added by RTHK
 
 2026-12-17 HKT 12:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881875_1_20261217140457.jpg&q=75" alt="新增的安老院位於廣州、佛山、深圳、肇慶、惠州和江門，社署說，為有意於大灣區養老的香港長者提供更多選擇。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881875_1_20261217140457.jpg?w=800&ssl=1&quality=75" alt="新增的安老院位於廣州、佛山、深圳、肇慶、惠州和江門，社署說，為有意於大灣區養老的香港長者提供更多選擇。（港台圖片）"></div>
 
 新增的安老院位於廣州、佛山、深圳、肇慶、惠州和江門，社署說，為有意於大灣區養老的香港長者提供更多選擇。（港台圖片）
 
@@ -326,7 +436,7 @@ added by RTHK
 
 2026-12-17 HKT 12:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881874_1_20261217140429.jpg&q=75" alt="樹仁大學已即時按既定機制處理情況，包括通報個人資料私隱專員公署，同時向警方備案，並委託獨立專家協助加強校內資訊安全。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881874_1_20261217140429.jpg?w=800&ssl=1&quality=75" alt="樹仁大學已即時按既定機制處理情況，包括通報個人資料私隱專員公署，同時向警方備案，並委託獨立專家協助加強校內資訊安全。（港台圖片）"></div>
 
 樹仁大學已即時按既定機制處理情況，包括通報個人資料私隱專員公署，同時向警方備案，並委託獨立專家協助加強校內資訊安全。（港台圖片）
 
@@ -344,11 +454,11 @@ added by RTHK
 
 2026-12-17 HKT 12:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881872_1_20261217125756.jpg&q=75" alt="「灝然」單位實用面積介乎302至703平方呎，提供一房至三房戶型。（房協提供）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881872_1_20261217125756.jpg?w=800&ssl=1&quality=75" alt="「灝然」單位實用面積介乎302至703平方呎，提供一房至三房戶型。（房協提供）"></div>
 
 「灝然」單位實用面積介乎302至703平方呎，提供一房至三房戶型。（房協提供）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881872_2_20261217125756.jpg&q=75" alt="「翱然」單位實用面積4介乎328至657平方呎，提供一房至三房戶型。（房協提供）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881872_2_20261217125756.jpg?w=800&ssl=1&quality=75" alt="「翱然」單位實用面積4介乎328至657平方呎，提供一房至三房戶型。（房協提供）"></div>
 
 「翱然」單位實用面積4介乎328至657平方呎，提供一房至三房戶型。（房協提供）
 
@@ -366,7 +476,7 @@ added by RTHK
 
 2026-12-17 HKT 12:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881870_1_20261217121031.jpg&q=75" alt="恒指中午收報21916點，跌39點，成交額近800億元。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881870_1_20261217121031.jpg?w=800&ssl=1&quality=75" alt="恒指中午收報21916點，跌39點，成交額近800億元。（港台圖片）"></div>
 
 恒指中午收報21916點，跌39點，成交額近800億元。（港台圖片）
 
@@ -384,15 +494,15 @@ added by RTHK
 
 2026-12-17 HKT 12:03
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881864_1_20261217111518.jpg&q=75" alt="梁松光表示，科技100指數槓反產品上市為本地市場生態系統注入更多活力。（羅煒皓攝）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881864_1_20261217111518.jpg?w=800&ssl=1&quality=75" alt="梁松光表示，科技100指數槓反產品上市為本地市場生態系統注入更多活力。（羅煒皓攝）"></div>
 
 梁松光表示，科技100指數槓反產品上市為本地市場生態系統注入更多活力。（羅煒皓攝）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881864_2_20261217111518.jpg&q=75" alt="范岳表示，期望做好工具配套後，與合作夥伴將中國科技資產的定價與配置留在香港。（羅煒皓攝）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881864_2_20261217111518.jpg?w=800&ssl=1&quality=75" alt="范岳表示，期望做好工具配套後，與合作夥伴將中國科技資產的定價與配置留在香港。（羅煒皓攝）"></div>
 
 范岳表示，期望做好工具配套後，與合作夥伴將中國科技資產的定價與配置留在香港。（羅煒皓攝）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881864_3_20261217111518.jpg&q=75" alt="譚智樂指，科技100指數槓反產品有助增強指數流動性，增加市場對指數短線部署的參與度。（羅煒皓攝）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881864_3_20261217111518.jpg?w=800&ssl=1&quality=75" alt="譚智樂指，科技100指數槓反產品有助增強指數流動性，增加市場對指數短線部署的參與度。（羅煒皓攝）"></div>
 
 譚智樂指，科技100指數槓反產品有助增強指數流動性，增加市場對指數短線部署的參與度。（羅煒皓攝）
 
@@ -400,25 +510,25 @@ added by RTHK
 
 
 ---
-### 港珠澳大橋香港口岸將推出「智通行」先導計劃　郭俊峯視察測試情
+### 港珠澳大橋香港口岸將推出「智通行」先導計劃　郭俊峯視察測試
 
 *2026-12-17 11:40*
 
 added by RTHK
 
-港珠澳大橋香港口岸將推出「智通行」先導計劃 郭俊峯視察測試情
+港珠澳大橋香港口岸將推出「智通行」先導計劃 郭俊峯視察測試
 
 2026-12-17 HKT 11:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881867_1_20261217145310.jpg&q=75" alt="全新系統結合人工智能與容貌識別技術，合資格的跨境私家車旅客毋須出示證件便能過關。（入境處）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881867_1_20261217145310.jpg?w=800&ssl=1&quality=75" alt="全新系統結合人工智能與容貌識別技術，合資格的跨境私家車旅客毋須出示證件便能過關。（入境處）"></div>
 
 全新系統結合人工智能與容貌識別技術，合資格的跨境私家車旅客毋須出示證件便能過關。（入境處）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881867_2_20261217145310.jpg&q=75" alt="郭俊峯聯同蔡志遠，日前實地視察「智通行」系統及最新測試情況。（入境處）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881867_2_20261217145310.jpg?w=800&ssl=1&quality=75" alt="郭俊峯聯同蔡志遠，日前實地視察「智通行」系統及最新測試情況。（入境處）"></div>
 
 郭俊峯聯同蔡志遠，日前實地視察「智通行」系統及最新測試情況。（入境處）
 
-入境處即將在港珠澳大橋香港口岸推出嶄新的「智通行」(AUTOS) 先導計劃，進一步提升乘坐私家車過關旅客的通關體驗。這套全新系統結合人工智能與容貌識別技術，合資格的跨境私家車旅客毋須出示證件便能過關。 入境處處長郭俊峯聯同副處長蔡志遠，日前實地視察「智通行」系統及最新測試情況。兩人就系統運作流程給予指示及意見，務求令新服務正式投入運作時達到最佳狀態。 入境處正全力作推出系統前最後準備，啟用日期有待公布。 編輯：鍾慧儀
+入境處即將在港珠澳大橋香港口岸推出嶄新的「智通行」(AUTOS) 先導計劃，進一步提升乘坐私家車過關旅客的通關體驗。這套全新系統結合人工智能與容貌識別技術，合資格的跨境私家車旅客毋須出示證件便能過關。 入境處處長郭俊峯聯同副處長蔡志遠，日前實地視察「智通行」系統及最新測試情況。兩人就系統運作流程給予指示及意見，務求令新服務正式投入運作時達到最佳狀態。 入境處正全力進行推出系統前最後準備，啟用日期有待公布。 編輯：鍾慧儀
 
 
 ---
@@ -432,7 +542,7 @@ added by RTHK
 
 2026-12-17 HKT 11:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881866_1_20261217113719.jpg&q=75" alt="上證指數半日收報3617點，跌4點，跌幅0.12%。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881866_1_20261217113719.jpg?w=800&ssl=1&quality=75" alt="上證指數半日收報3617點，跌4點，跌幅0.12%。（港台圖片）"></div>
 
 上證指數半日收報3617點，跌4點，跌幅0.12%。（港台圖片）
 
@@ -450,7 +560,7 @@ added by RTHK
 
 2026-12-17 HKT 11:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881865_1_20261217113021.jpg&q=75" alt="新世界發展與華潤置地（海外）合作發展的元朗南二期住宅項目已完成補地價並正式動工。（公司圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881865_1_20261217113021.jpg?w=800&ssl=1&quality=75" alt="新世界發展與華潤置地（海外）合作發展的元朗南二期住宅項目已完成補地價並正式動工。（公司圖片）"></div>
 
 新世界發展與華潤置地（海外）合作發展的元朗南二期住宅項目已完成補地價並正式動工。（公司圖片）
 
@@ -480,7 +590,7 @@ added by RTHK
 
 2026-12-17 HKT 10:36
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881862_1_20261217103433.jpg&q=75" alt="日經指數半日報59525點，升1491點，升幅2.57%。（日本交易所圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881862_1_20261217103433.jpg?w=800&ssl=1&quality=75" alt="日經指數半日報59525點，升1491點，升幅2.57%。（日本交易所圖片）"></div>
 
 日經指數半日報59525點，升1491點，升幅2.57%。（日本交易所圖片）
 
@@ -498,7 +608,7 @@ added by RTHK
 
 2026-12-17 HKT 10:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881860_1_20261217102127.jpg&q=75" alt="陳紹雄說，今次啟德項目在發展得較成熟的地區加建綠色集體運輸，是很大挑戰，但有信心可達到預期效果。"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881860_1_20261217102127.jpg?w=800&ssl=1&quality=75" alt="陳紹雄說，今次啟德項目在發展得較成熟的地區加建綠色集體運輸，是很大挑戰，但有信心可達到預期效果。"></div>
 
 陳紹雄說，今次啟德項目在發展得較成熟的地區加建綠色集體運輸，是很大挑戰，但有信心可達到預期效果。
 
@@ -572,7 +682,7 @@ added by RTHK
 
 2026-12-17 HKT 09:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881856_1_20261217101259.jpg&q=75" alt="報道指今次是數十年來美國最重大的汽車立法。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881856_1_20261217101259.jpg?w=800&ssl=1&quality=75" alt="報道指今次是數十年來美國最重大的汽車立法。（法新社資料圖片）"></div>
 
 報道指今次是數十年來美國最重大的汽車立法。（法新社資料圖片）
 
@@ -588,7 +698,7 @@ added by RTHK
 
 2026-12-17 HKT 09:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881852_1_20261217094036.jpg&q=75" alt="上證指數較早時報3628點，升6點，升幅0.19%。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881852_1_20261217094036.jpg?w=800&ssl=1&quality=75" alt="上證指數較早時報3628點，升6點，升幅0.19%。（港台圖片）"></div>
 
 上證指數較早時報3628點，升6點，升幅0.19%。（港台圖片）
 
@@ -618,7 +728,7 @@ added by RTHK
 
 2026-12-17 HKT 09:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881849_1_20261217093349.jpg&q=75" alt="德科斯明年2月8日就任歐洲央行總裁，並於3月18日主持首次政策會議。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881849_1_20261217093349.jpg?w=800&ssl=1&quality=75" alt="德科斯明年2月8日就任歐洲央行總裁，並於3月18日主持首次政策會議。（法新社資料圖片）"></div>
 
 德科斯明年2月8日就任歐洲央行總裁，並於3月18日主持首次政策會議。（法新社資料圖片）
 
@@ -634,7 +744,7 @@ added by RTHK
 
 2026-12-17 HKT 09:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881851_1_20261217092502.jpg&q=30" alt="恒指競價時段報21842點，跌114點，跌幅0.52%。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881851_1_20261217092502.jpg?w=800&ssl=1&quality=40" alt="恒指競價時段報21842點，跌114點，跌幅0.52%。（港台圖片）"></div>
 
 恒指競價時段報21842點，跌114點，跌幅0.52%。（港台圖片）
 
@@ -650,7 +760,7 @@ added by RTHK
 
 2026-12-17 HKT 09:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881850_1_20261217091853.jpg&q=75" alt="人民幣中間價報6.7087兌1美元，較上日中間價下跌。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881850_1_20261217091853.jpg?w=800&ssl=1&quality=75" alt="人民幣中間價報6.7087兌1美元，較上日中間價下跌。（港台圖片）"></div>
 
 人民幣中間價報6.7087兌1美元，較上日中間價下跌。（港台圖片）
 
@@ -666,7 +776,7 @@ added by RTHK
 
 2026-12-17 HKT 09:12
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881843_1_20261217081905.jpg&q=75" alt="首爾綜合指數較早時報5129點，升90點，升幅1.79%。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881843_1_20261217081905.jpg?w=800&ssl=1&quality=75" alt="首爾綜合指數較早時報5129點，升90點，升幅1.79%。（法新社資料圖片）"></div>
 
 首爾綜合指數較早時報5129點，升90點，升幅1.79%。（法新社資料圖片）
 
@@ -682,7 +792,7 @@ added by RTHK
 
 2026-12-17 HKT 09:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881841_1_20261217081709.jpg&q=75" alt="日經指數較早時報59044點，升1011點，升幅1.74%。（日本交易所圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881841_1_20261217081709.jpg?w=800&ssl=1&quality=75" alt="日經指數較早時報59044點，升1011點，升幅1.74%。（日本交易所圖片）"></div>
 
 日經指數較早時報59044點，升1011點，升幅1.74%。（日本交易所圖片）
 
@@ -698,7 +808,7 @@ added by RTHK
 
 2026-12-17 HKT 09:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881846_1_20261217090616.jpg&q=75" alt="加權指數較早時報37954點，升1087點，升幅2.95%。（港台圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881846_1_20261217090616.jpg?w=800&ssl=1&quality=75" alt="加權指數較早時報37954點，升1087點，升幅2.95%。（港台圖片）"></div>
 
 加權指數較早時報37954點，升1087點，升幅2.95%。（港台圖片）
 
@@ -716,7 +826,7 @@ added by RTHK
 
 2026-12-17 HKT 08:36
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881844_1_20261217100933.jpg&q=75" alt="特朗普說晚宴期間與習近平討論有關人工智能安全護欄的問題。（路透社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881844_1_20261217100933.jpg?w=800&ssl=1&quality=75" alt="特朗普說晚宴期間與習近平討論有關人工智能安全護欄的問題。（路透社資料圖片）"></div>
 
 特朗普說晚宴期間與習近平討論有關人工智能安全護欄的問題。（路透社資料圖片）
 
@@ -734,130 +844,8 @@ added by RTHK
 
 2026-12-17 HKT 07:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881838_1_20261217073922.jpg&q=75" alt="鮑曼表示，將通脹率降至2%目標仍是重中之重，又指聯儲局必須隨著形勢的演變作出反應。（新華社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881838_1_20261217073922.jpg?w=800&ssl=1&quality=75" alt="鮑曼表示，將通脹率降至2%目標仍是重中之重，又指聯儲局必須隨著形勢的演變作出反應。（新華社資料圖片）"></div>
 
 鮑曼表示，將通脹率降至2%目標仍是重中之重，又指聯儲局必須隨著形勢的演變作出反應。（新華社資料圖片）
 
 美國聯儲局負責監管事務的副主席鮑曼表示，即將公布的數據，將影響她對未來幾次政策會議需要採取何種政策行動的看法，而將通脹率降至2%的目標，仍是重中之重。 她認為，美國的通脹仍處於高位，又指價格壓力不能進一步加劇，亦不能更廣泛地蔓延至整個經濟，預計隨著能源價格下降，通脹壓力將有所緩和。 她又認為，聯儲局必須隨著形勢的演變，作出相應反應，而經濟增長動能一直增強，就業市場亦有所改善，不過科技行業及人工智能基礎設施建設目前面臨多種風險，數據中心建設為經濟前景和金融穩定帶來風險，又擔心可能會看到股票大幅回調、私募融資成本急劇上升，以及信貸獲取渠道收窄。 她說，正在關注貨幣政策收緊如何影響科技行業投資。 編輯：李意琴
-
-
----
-### 港股美國預託證券普遍向下
-
-*2026-12-17 06:57*
-
-added by RTHK
-
-2026-12-17 HKT 06:57
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881833_1_20261217065710.jpg&q=75" alt="港股美國預託證券普遍向下。（法新社資料圖片）"></div>
-
-港股美國預託證券普遍向下。（法新社資料圖片）
-
-港股美國預託證券(ADR)普遍向下。 滙控ADR較本港昨日收市價跌近2%，友邦及建行ADR跌近1%。 美團、阿里巴巴及小米ADR跌近1%或以上。 聯想集團ADR升逾1%。 編輯：李意琴
-
-
----
-### 《環看天下》：美國會通過法案　擬為超音速客機陸上飛行解禁
-
-*2026-12-17 06:49*
-
-added by RTHK
-
-《環看天下》：美國會通過法案 擬為超音速客機陸上飛行解禁
-
-2026-12-17 HKT 06:49
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881832_1_20261217155425.jpg&q=75" alt="兩院日前通過《超音速航空現代化法案》。（法新社資料圖片）"></div>
-
-兩院日前通過《超音速航空現代化法案》。（法新社資料圖片）
-
-美國國會參眾兩院日前通過《超音速航空現代化法案》，計劃解除一項已經實施50多年的禁令，重新容許部分飛機，在美國陸地上空以超音速飛行，前提是對地面產生的噪音水平不超標。 有分析估計，美國有意為超音速客機重返商業市場鋪路。 民用超音速飛行自「和諧式」客機在2003年退役後，一直絕跡全球民航市場。除了經營條件的局限，飛行期間對地面造成巨大噪音，亦是一大原因。美國多間廠商近年持續積極研發相對靜音的超音速飛行技術，部分實驗機型亦相繼試飛。 編輯：方潤南
-
-
----
-### 英格蘭聯賽盃利物浦挫般尼茅夫　水晶宮勝新特蘭
-
-*2026-12-17 06:40*
-
-added by RTHK
-
-英格蘭聯賽盃利物浦挫般尼茅夫 水晶宮勝新特蘭
-
-2026-12-17 HKT 06:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881831_1_20261217072219.jpg&q=75" alt="麥干尼爾在36分鐘為利物浦建功。（路透社）"></div>
-
-麥干尼爾在36分鐘為利物浦建功。（路透社）
-
-英格蘭聯賽盃，利物浦4:2擊敗般尼茅夫。主隊上半場攻入兩球，分別是麥干尼爾在36分鐘，以及蒙路斯在40分鐘建功。 換邊後，蒙路斯在50分鐘個人再下一城，協助利物浦以三球遙遙領先。隊友約尼在58分鐘射成4:0。般尼茅夫之後連追兩球，入球的分別是迪迪亞基迪及艾里，但無礙利物浦勝出。 水晶宮一球小勝新特蘭，添巴在上半場42分鐘，一箭定江山。 編輯：羅宇光
-
-
----
-### 以軍於敘利亞南部誤擊聯合國哨所造成維和人員傷亡　敘利亞譴責
-
-*2026-12-17 06:28*
-
-added by RTHK
-
-以軍於敘利亞南部誤擊聯合國哨所造成維和人員傷亡 敘利亞譴責
-
-2026-12-17 HKT 06:28
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881823_1_20261217045605.jpg&q=75" alt="以方人員陪同受傷的聯合國維和部隊人員到醫院。（路透社）"></div>
-
-以方人員陪同受傷的聯合國維和部隊人員到醫院。（路透社）
-
-以色列表示，以軍在敘利亞南部發射的一枚炮彈偏離預定目標，擊中聯合國哨所，造成聯合國維和人員傷亡，以色列新任總理艾森科特下令調查事件。 以色列外交部證實有尼泊爾籍聯合國人員在事件中喪生，正與聯合國協調，外長拉皮德與尼泊爾外長通電話致以慰問。 敘利亞過渡政府強烈譴責事件，批評是公然違反國際法，危及聯合國人員安全，呼籲國際社會制止以色列的侵犯行為，確保以軍撤出敘利亞領土，防止局勢進一步升級。 編輯：盧曉珊
-
-
----
-### 美元指數突破106　交易員料美國下月加息機率近83%
-
-*2026-12-17 06:28*
-
-added by RTHK
-
-美元指數突破106 交易員料美國下月加息機率近83%
-
-2026-12-17 HKT 06:28
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881830_1_20261217062407.jpg&q=75" alt="美元指數升穿106，較早時報106.59，市場預期聯儲局明年將進一步加息。（港台圖片）"></div>
-
-美元指數升穿106，較早時報106.59，市場預期聯儲局明年將進一步加息。（港台圖片）
-
-美元指數升穿106，較早時報106.59，升0.72%。聯儲局官員的鷹派言論，令市場預期明年將進一步加息。利率期貨顯示，交易員預計聯儲局下月加息0.25厘的機會接近83%。 紐約聯儲銀行總裁威廉姆斯表示，明年有必要提高借貸成本，並預測將通脹降至目標水平所需的時間會較預期更長。聯儲局負責監管事務的副主席鮑曼亦提到，需要防止通脹進一步蔓延。 歐元兌美元報1.066美元，下跌0.9%，逼近2025年3月以來的新低。歐元區12月商業活動擴張速度是6個月來最慢。 英鎊兌美元報1.274美元，下跌0.75%。美元兌日圓上升0.28%至162.24日圓。 編輯：李意琴
-
-
----
-### 道指升202點　納指高收近1.5%　美光升近8%
-
-*2026-12-17 06:14*
-
-added by RTHK
-
-道指升202點 納指高收近1.5% 美光升近8%
-
-2026-12-17 HKT 06:14
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881829_1_20261217070039.jpg&q=75" alt="美股3大指數全線高收。（法新社資料圖片）"></div>
-
-美股3大指數全線高收。（法新社資料圖片）
-
-美股反彈，3大指數全線高收。半導體股強勢，推動大市向上，而最新公布的經濟數據，令市場維持對聯儲局下月加息的預期。 道瓊斯指數收報47916點，升202點，升幅0.43%。納斯達克指數收報23448點，升342點，升幅1.48%。標準普爾500指數收報6974點，升80點，升幅1.17%。 費城半導體指數急升約6%，其中美光科技與蘋果公司簽署85億美元協議，將生產美國製造的存儲晶片，消息刺激美光急升近8%，蘋果股價則偏軟。另外，Nvidia升逾3%，高通升近8%。其他大型科技股走勢分化。Meta升3.1%，亞馬遜偏軟。 近期受壓的銀行股亦回穩，KBW地區銀行指數升0.5%，結束12個交易日跌勢。 編輯：李意琴
-
-
----
-### 金價跌逾1%至近3%
-
-*2026-12-17 06:08*
-
-added by RTHK
-
-2026-12-17 HKT 06:08
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881827_1_20261217055618.jpg&q=75" alt="現貨金較早時報每盎司3638.5美元，跌1.8%，受到美元持續偏強影響。（法新社資料圖片）"></div>
-
-現貨金較早時報每盎司3638.5美元，跌1.8%，受到美元持續偏強影響。（法新社資料圖片）
-
-金價跌超過1%至近3%。受到美元持續偏強影響，而聯儲局官員的鷹派言論，亦進一步強化市場對下月再次加息的預期。 現貨金較早時報每盎司3638.5美元，跌1.8%，觸及約兩星期低位。 紐約期金2月合約收報每盎司3638.8美元，跌2.7%。 編輯：李意琴
