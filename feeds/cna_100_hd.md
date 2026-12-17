@@ -314,6 +314,106 @@
 
 
 ---
+### 英相柏南提重塑國家10年計畫　上議院改革入列
+
+*2026-12-18 03:56｜劉文瑜*
+
+（中央社倫敦17日綜合外電報導）英國首相柏南（Andy Burnham）今天公布「重塑」英國10年計畫，包括廢除現行未經選舉產生的上議院、將經營不善的自來水公司收歸國有，以及全面改革住宅政策。
+
+法新社報導，柏南承諾要為國家「注入新動力」，重現英國2012年主辦奧運時的樂觀氛圍。他表示，這項計畫將確保英國從根本上重新整頓。
+
+自今年7月上任以來，柏南領導的工黨（Labour Party）政府承諾將以一個代表英國各構成國與各地區的「參議院」來取代歷史悠久的國會上議院。
+
+參議院成員將由下一次大選的投票產生，英國下一次大選預計要到2029年才會舉行。
+
+英國上議院目前由800名「貴族」成員組成，其中大多數是由卸任首相任命的終身職。
+
+唐寧街（Downing Street）表示，這項改革將帶來「更公平、更強健的民主制度」，因為現行上議院「未經選舉產生，也無須向選民負責」。
+
+這項改革可能在國會引發曠日持久的爭論，也促使白金漢宮罕見出面表態，關切如何保留上議院現有優勢，包括議員專業經驗與對法案的審查能力。
+
+柏南提出長達200頁的「英國希望」（Hope for Britain）計畫，聲稱相關政策已有完整財源支應，但未提出具體細節。
+
+現年56歲的柏南在上任首日便承諾，將於今年底前提出這項10年計畫，並表示該計畫將有助英國實現40年來最大幅度變革。
+
+英國保守黨（Conservative Party）黨魁巴登諾克（Kemi Badenoch）批評這項計畫，說這「只不過是空想」。
+
+巴登諾克表示，這項計畫根本沒有正視英國面臨的主要問題和其嚴重程度，例如國家安全與日益膨脹的社會福利支出。她說，柏南提出的計畫不僅無法提高國防支出，也無法阻止福利支出拖垮國家。
+
+柏南提出的政策還包括增加社會住宅供給、調降火車票價，以及允許政府接管經營不善的自來水公司。他說，取消一項碳捕捉計畫可釋出200億英鎊，用於住宅政策，此外政府已編列400億英鎊改善住宅部門。
+
+在英國與歐盟（EU）關係方面，這項計畫提出幾種不同選項，包括維持現行模式，在可行範圍內改善雙邊關係、加入歐盟單一市場或關稅同盟，或尋求重新加入歐盟。政府將在下屆大選前公布優先採取的方向。
+
+柏南也宣布打算投入數十億英鎊，建立一套民眾使用時無須自付費用的社會照護制度。
+
+此外，唐寧街表示，英國將建立人工智慧（AI）自主能力，並「成為全球主要晶片製造國之一，生產AI運作所仰賴的晶片。（編譯： 劉文瑜 ）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：柏南、人工智慧、國會上議院、參議院、英國、保守黨、社會住宅、歐盟、工黨
+
+
+---
+### 黃仁勳婚外情涉安全風險　美商務部長：應對他進行調查
+
+*2026-12-18 03:52｜侯姿瑩*
+
+（中央社記者 侯姿瑩 華盛頓17日專電）美國商務部長盧特尼克今天到聯邦參議院針對輝達晶片出口議題作證。議員抨擊，人工智慧（AI）晶片大廠輝達執行長黃仁勳婚外情對象涉嫌將晶片走私到中國，並質問黃仁勳是否將美國置於風險之中，盧特尼克說，應該對黃進行調查。
+
+盧特尼克（Howard Lutnick）今天到參議院銀行委員會作證，共和黨、民主黨議員炮火連連，聽證會進行3個多小時才結束。
+
+面對議員質詢，盧特尼克表示，新加坡雲端服務業者Megaspeed有走私部分輝達（NVIDIA）先進晶片到中國，他預計該公司前高階主管黃樂（Alice Huang）很快會被起訴，還稱黃樂為「轉運者」（diverter）。
+
+盧特尼克說，商務部工業暨安全局（BIS）的調查工作做得非常出色。他認為黃樂確實有參與晶片走私，預期黃樂會遭到起訴，但這部分交由司法部處理。
+
+黃樂先前被指控與中國情報單位有關聯，而輝達執行長黃仁勳已經公開承認曾跟這位中國籍女商人發生婚外情。
+
+共和黨籍聯邦參議員班克斯（Jim Banks）抨擊，可能是全球最有權勢的執行長，竟然和Megaspeed前高階主管發生婚外情，她還把輝達生產、價值數十億美元的晶片非法走私到美國最大的對手中國。
+
+班克斯問道，「黃仁勳不該接受調查嗎？」盧特尼克回答，「當然」，如果有任何懷疑，就應該進行調查。
+
+另外，對於民主黨籍聯邦參議員羅徹斯特（Lisa Blunt Rochester）多次問及，黃仁勳是否將美國置於風險之中，盧特尼克回答，「我們應該對他進行調查」。
+
+同時，盧特尼克也強調，需要在美國製造晶片。
+
+盧特尼克在聽證會上被問及美國晶片出口管制時，屢次提到台灣。「事實上，我們現在談論的這所有晶片，都是在台灣製造，不是在美國製造」。
+
+他還說，「如果中國攻擊台灣，我們就會有大麻煩」，因此，「我們需要在美國製造（晶片），這非常重要」。（編輯：楊昭彥）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：黃樂、Megaspeed、盧特尼克、人工智慧、輝達、黃仁勳、中國
+
+
+---
 ### 美商務部長參院作證提台灣　稱中國若攻台就麻煩大了
 
 *2026-12-18 03:28｜楊昭彥*
@@ -505,80 +605,6 @@ CNBC指出，美國出口管制也適用於台灣製造的輝達H200及Blackwell
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：黃樂、Megaspeed、盧特尼克、輝達、黃仁勳、彭博、中國
-
-
----
-### 晶片類股繼續反攻　美股開盤上揚
-
-*2026-12-17 23:07｜張正芊*
-
-（中央社紐約17日綜合外電報導）美國晶片股走出近期賣壓、帶動大盤上攻延續至第2天，美國股市今天開盤走揚。投資人同時關注美國商務部長盧特尼克（Howard Lutnick）繼續在美國聯邦參議院銀行委員會的作證。
-
-道瓊工業指數開盤上漲313.8點或0.65%，報48230.27點。
-
-標準普爾500指數開盤揚升81.4點或1.17%，報7055.47點。
-
-那斯達克指數開盤勁揚432.6點或1.85%，報23881.124點。（編譯：）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：那斯達克指數、盧特尼克、道瓊工業指數、開盤、美國股市
-
-
----
-### 拓荒數碼：陳鵬宇已非登記負責人　全力配合調查
-
-*2026-12-17 23:00｜高華謙*
-
-（中央社記者 高華謙 台北17日電）媒體報導，加密貨幣交易所拓荒數碼科技公司（ZONE Wallet）今天遭檢調搜索。拓荒數碼表示，陳鵬宇是公司前任董事長，但目前已非公司登記負責人，媒體報導情事是陳鵬宇個人行為，公司未參與、也未授權，將全力配合調查。
-
-加密貨幣交易所拓荒數碼科技公司（ZONE Wallet）14日公告，因業務營運規劃調整，將停止相關營運作業。媒體報導，台北地檢署今天指揮調查局兵分24路搜索，並依約談營運幹部與業務等12人到案，陳鵬宇離境未歸。
-
-拓荒數碼今天發表聲明指出，陳鵬宇是公司前任董事長，但目前已非公司登記負責人，負責人變更登記業已依法完成。陳鵬宇雖仍持有公司部分股份，但其間接持股比例未達20%，且未透過任何協議、委託或其他安排取得公司的實際控制權或對公司經營管理產生重大影響。
-
-拓荒數碼表示，公司現階段經營管理及各項業務決策，都由現行經營團隊依公司組織架構及內部管理制度獨立執行。
-
-拓荒數碼指出，媒體報導所指相關情事，是陳鵬宇個人行為，並非公司業務，公司未參與、也未授權。相關事實應以司法機關及主管機關調查結果為準，公司不另作評論，並將全力配合調查。
-
-拓荒數碼表示，一向重視法令遵循及洗錢防制相關法規要求，並依適用法令及主管機關規範，建立內部控制、客戶審查、交易監控及風險管理機制，持續落實相關管理與查核作業。對於任何涉及違法或不當交易情況，都秉持依法處理及配合調查立場，依法履行相關法定義務。
-
-拓荒數碼指出，尊重司法機關依法行使職權，若有司法機關或主管機關依法要求提供資料或進行調查，將依法配合，並以客觀事實及相關紀錄釐清各項疑義。另針對媒體報導或其他對外傳述，如與客觀事實不符，或足以損害公司商譽及合法權益，將依法蒐集相關事證，並保留採取必要法律行動及追究相關法律責任權利。
-
-拓荒數碼說，經審慎評估，14日已對外公告啟動中止營運計畫，並將依適用法令及主管機關要求，循序辦理各項業務終止作業。中止營運期間，公司仍由現行經營團隊負責，持續履行各項法定義務。客戶資產取回流程，可至ZONE Wallet官網幫助中心查詢。
-
-拓荒數碼呼籲，各界在相關事實尚待司法程序釐清前，應以客觀、審慎的態度看待相關資訊，避免未經查證的訊息造成不必要誤解。（編輯：張良知）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：調查局、台北地檢署、加密貨幣
 
 
 ---
@@ -1076,119 +1102,13 @@ BOE貨幣政策委員會（MPC）以5票比4票決議維持基準利率在4.0%�
 
 
 ---
-### TikTok忽視成癮性設計危害　遭歐盟重罰680億元
-
-*2026-12-17 20:31｜更新：2026-12-17 21:22｜吳柏緯*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F899x600_wmkn_661838934330_0.jpg&q=75" alt="歐盟執委會宣布對TikTok開罰19.1億歐元（約新台幣680億元），理由是違反「數位服務法」相關規定，忽視成癮性設計對使用者身心健康造成有害影響。（路透社）"></div><p align="center"><em>歐盟執委會宣布對TikTok開罰19.1億歐元（約新台幣680億元），理由是違反「數位服務法」相關規定，忽視成癮性設計對使用者身心健康造成有害影響。（路透社）</em></p>
-
-（中央社記者 吳柏緯 布魯塞爾17日專電）歐盟執委會今天宣布對TikTok開罰19.1億歐元（約新台幣680億元），理由是違反「數位服務法」相關規定，忽視成癮性設計對使用者身心健康造成有害影響。調查顯示，15%的未成年使用者每天花在平台上的時間超過4小時。
-
-歐盟執委會今天發布新聞稿指出，TikTok的多項設計，包含無限捲動、自動播放、短影音及高度個人化的推薦動態牆，強化了使用者過度且強迫性的使用行為，使許多人很難停止使用並脫離。
-
-新聞稿提到，TikTok未能評估其服務設計對使用者健康所構成的嚴重風險，已違反了「數位服務法」中，要求超大型線上平台盡職評估相關系統性風險的義務。
-
-歐盟執委會進一步表示，TikTok憑藉成癮性設計抓住使用者的注意力，進而導致使用者對平台出現過度與強迫性使用情形。公開資料顯示，使用者每天可輕易觀看超過500部影片，15%的未成年使用者每天花在平台上的時間超過4小時。
-
-此外，TikTok未能採取合理、合乎比例且有效的措施，以緩解成癮性設計所衍生的風險。抑制過度使用的工具，並無法有效協助使用者管理在平台上的時間。研究顯示，29%的13至17歲未成年人花在TikTok上的時間遠超乎預期，且經常在夜間登入，對睡眠造成負面影響。
-
-歐盟執委會稱，TikTok必須透過有效措施，緩解其設計對使用者身心健康的風險，藉此停止違規行為。
-
-在考量違規行為的性質與嚴重程度後，歐盟執委會宣布對TikTok開罰19.1億歐元。
-
-依據「數位服務法」規定，歐盟執委會強調，TikTok必須在2027年5月底前向歐盟執委會提交行動計畫，詳列相關補救措施。若TikTok未能遵守今天的裁定，後續可能會面臨按期罰款。
-
-歐盟執委會依據「數位服務法」對TikTok啟動的正式調查程序始於2024年2月19日，目的是評估TikTok是否在多個領域中，違反數位服務法相關規範。（編輯：陳慧萍）1151217
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：數位服務法、歐盟執委會、TikTok
-
-
----
-### 台灣高鐵東京簽約增購N700ST　58組車隊估增逾7成運能
-
-*2026-12-17 20:25｜更新：2026-12-17 20:36｜戴雅真*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1447x900_wmky_0_C20261217000185.jpg&q=75" alt="台灣高鐵17日在東京與日立東芝Supreme聯盟簽約，以約新台幣249億4100萬元增購12組N700ST新世代列車，預計2028年起陸續交付。與會嘉賓合影。中央社記者戴雅真東京攝 115年12月17日"></div><p align="center"><em>台灣高鐵17日在東京與日立東芝Supreme聯盟簽約，以約新台幣249億4100萬元增購12組N700ST新世代列車，預計2028年起陸續交付。與會嘉賓合影。中央社記者戴雅真東京攝 115年12月17日</em></p>
-
-（中央社記者 戴雅真 東京17日專電）台灣高鐵今天在東京與日立東芝Supreme聯盟簽約，以約新台幣249億4100萬元增購12組N700ST新世代列車，預計2028年起陸續交付。台灣高鐵董事長史哲表示，兩批共24組新車將自明年7月1日起陸續上線，2030年底全部到位。車隊增至58組後，運能將大幅提高7成以上。
-
-簽約典禮在東京新大谷飯店舉行，由交通部長陳世凱與JR東海會長金子慎見證。台灣高鐵董事長史哲與日方代表簽署車輛供應、安裝兩項合約，以及追加購車選擇權行使通知書。
-
-出席典禮的台方來賓包括駐日代表李逸洋、台灣日本關係協會會長謝長廷。日方來賓包括前國土交通大臣、眾議員金子恭之，日本台灣友好議會聯盟會長、眾議員古屋圭司，日本台灣交流協會會長隅修三、國際高速鐵道協會理事長宿利正史，以及日本前首相安倍晉三夫人、社會貢獻支援財團會長安倍昭惠。
-
-●首批12組可增約25%尖峰運能 史哲談票價稱新車上路後再說
-
-史哲致詞時表示，台灣高鐵今年日均旅運量即將突破23萬4000人次，相較JR東海的日均運量約50萬人次、擁有131組列車。台灣高鐵的日均運量約一半，目前只有34組列車。他笑說，「我可能是全台灣最不敢搭高鐵的人。因為每次搭車，都一直被民眾詢問，到底什麼時候新車要上路。」
-
-史哲說，24組新車將自明年7月1日起，每隔3個月陸續投入營運，預計2030年底全數上線。首批12組列車到位後，尖峰時段運能可望提高約25%，民眾屆時就會有很強烈的感受。
-
-他指出，等58組列車車隊完全成型，整體運能預估較目前提高7成以上，尖峰時段最快可望每5分鐘發出一班車，有助紓解連假等尖峰時段的搭車需求。
-
-史哲說，經過20年營運，高鐵已成為民眾日常交通及人才、產業流通的重要動脈。在日方協助下，台灣高鐵已具備自主維修能力，雙方也從技術輸出走向技術合作。他強調，「安全是承諾，準點是信任。」
-
-媒體追問新車上路前是否會調整票價，史哲表示，會先讓旅客感受新車服務與運能提升，再向民眾說明整體成本如何計算。
-
-談到是否還會增購列車，史哲表示，高鐵宜蘭北延已核定，屏東南延仍在核定程序中，兩條延伸線完成後，營運里程將由約350公里增至約450公里，屆時也需要日方提供技術規劃與指導，台日在軌道產業上的合作只會愈來愈深。
-
-●新車以東海道新幹線車型為基礎 上線適逢台灣高鐵通車20週年
-
-N700ST以東海道新幹線車型為基礎開發。台灣高鐵2007年通車，路線連接台北與高雄，全長約350公里，是日本新幹線技術首度外銷的案例。2023年訂購的首組N700ST今年7月從日本出貨，8月抵達高雄。
-
-陳世凱致詞時表示，新車上週已完成首次全線測試。他以「列車是靠著專業打造，合作是靠著信任累積」形容台日合作，明年上線適逢台灣高鐵通車20週年，他也邀請日方合作夥伴屆時來台搭乘。
-
-古屋圭司表示，他曾赴山口縣出席新型列車交付活動，今年10月赴台灣參加國慶活動時，也曾到高雄的車輛基地，視察甫抵達台灣的新列車。這次台灣高鐵再增購12組新型列車，旅運人次也屢創新高。從這些變化，他感受到台灣經濟的活力，以及台灣如何放眼未來、在世界經濟中發揮帶動作用。
-
-隅修三則說，台灣高鐵串起南北一日生活圈，也支撐半導體與人工智慧（AI）等產業發展，2025年旅運量達8207萬人次，創歷史新高。在運輸需求持續成長之際，這次能如此迅速完成追加購車合約的簽署，意義深遠。
-
-謝長廷表示，高鐵縮短了台灣南北的距離，也拉近了台日的心理距離，台灣的營運成果讓日本新幹線技術獲得更多國際肯定，形成「善的循環」。李逸洋則期待，台日將鐵道合作累積的互信延伸至人工智慧、半導體、次世代通訊及新能源等領域。
-
-安倍昭惠說，她每次到高雄都會搭高鐵，搭乘時感受到台灣對列車的珍惜。史哲日前送她一只用列車座椅布料製成的提袋，她說下次搭高鐵想帶著它，也盼繼續為台日交流盡力。（編輯：陳承功）1151217
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1200x900_wmky_0_C20261217000184.jpg&q=75" alt="台灣高鐵17日在東京與日立東芝Supreme聯盟簽約，以約新台幣249億4100萬元增購12組N700ST新世代列車。台灣高鐵董事長史哲（左）與日立製作所執行役專務馬利諾（Giuseppe Marino）互贈禮品。中央社記者戴雅真東京攝 115年12月17日"></div><p align="center"><em>台灣高鐵17日在東京與日立東芝Supreme聯盟簽約，以約新台幣249億4100萬元增購12組N700ST新世代列車。台灣高鐵董事長史哲（左）與日立製作所執行役專務馬利諾（Giuseppe Marino）互贈禮品。中央社記者戴雅真東京攝 115年12月17日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：N700ST、人工智慧、東海道新幹線、台灣高鐵、東京、安倍晉三、史哲
-
-
----
 ### 中國青年失業率連3月下降　BBC紀錄片揭數據外求職困境爆紅
 
 *2026-12-17 21:51｜更新：2026-12-17 22:12｜廖文綺*
 
 （中央社台北17日電）中國國家統計局今天公布，11月中國大陸16至24歲青年失業率為16.7%，連續3個月下降。雖然官方數據好轉，但實際青年就業問題依然嚴峻，BBC近日推出紀錄片「上岸」，呈現中國青年求職困境，引發大量中國及海外網友關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261023%2F2000x1333_wmky_8822524809146_202608240135000000.jpg&q=75" alt="中國國家統計局17日公布，11月中國大陸16至24歲青年失業率為16.7%，連續3個月下降。（中央社檔案照片）"></div><p align="center"><em>中國國家統計局17日公布，11月中國大陸16至24歲青年失業率為16.7%，連續3個月下降。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261023/2000x1333_wmky_8822524809146_202608240135000000.jpg?w=1200&ssl=1&quality=75" alt="中國國家統計局17日公布，11月中國大陸16至24歲青年失業率為16.7%，連續3個月下降。（中央社檔案照片）"></div><p align="center"><em>中國國家統計局17日公布，11月中國大陸16至24歲青年失業率為16.7%，連續3個月下降。（中央社檔案照片）</em></p>
 
 中國國家統計局網站今天公布11月份分年齡組失業率數據，全國城鎮不包含在校生的16至24歲勞動力失業率為16.7%，較上月下降0.5個百分點；25至29歲勞動力失業率為7.4%，較上月上升0.1個百分點；30至59歲勞動力失業率為3.9%，與上月持平。
 
@@ -1582,7 +1502,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 *2026-12-17 21:42｜更新：2026-12-17 21:50｜潘姿羽*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F2000x1333_wmky_63064950573251_202612170145000000.jpg&q=75" alt="中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明調整選擇性信用管制考量因素。中央社記者王騰毅攝 115年12月17日"></div><p align="center"><em>中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明調整選擇性信用管制考量因素。中央社記者王騰毅攝 115年12月17日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/2000x1333_wmky_63064950573251_202612170145000000.jpg?w=1200&ssl=1&quality=75" alt="中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明調整選擇性信用管制考量因素。中央社記者王騰毅攝 115年12月17日"></div><p align="center"><em>中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明調整選擇性信用管制考量因素。中央社記者王騰毅攝 115年12月17日</em></p>
 
 （中央社記者 潘姿羽 台北17日電）中央銀行今天舉行第4季理監事會，決議升息半碼，符合市場預期，同時大幅鬆綁房市管制。央行升息半碼考量為何，為何一次鬆綁多項房市管制，關鍵問答帶讀者一次看懂。
 
@@ -1657,6 +1577,48 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：房市管制、人工智慧、科技股、貶值、央行理監事會、台股、楊金龍、新台幣、升息、中央銀行
+
+
+---
+### 拓荒數碼：陳鵬宇已非登記負責人　全力配合調查
+
+*2026-12-17 23:00｜高華謙*
+
+（中央社記者 高華謙 台北17日電）媒體報導，加密貨幣交易所拓荒數碼科技公司（ZONE Wallet）今天遭檢調搜索。拓荒數碼表示，陳鵬宇是公司前任董事長，但目前已非公司登記負責人，媒體報導情事是陳鵬宇個人行為，公司未參與、也未授權，將全力配合調查。
+
+加密貨幣交易所拓荒數碼科技公司（ZONE Wallet）14日公告，因業務營運規劃調整，將停止相關營運作業。媒體報導，台北地檢署今天指揮調查局兵分24路搜索，並依約談營運幹部與業務等12人到案，陳鵬宇離境未歸。
+
+拓荒數碼今天發表聲明指出，陳鵬宇是公司前任董事長，但目前已非公司登記負責人，負責人變更登記業已依法完成。陳鵬宇雖仍持有公司部分股份，但其間接持股比例未達20%，且未透過任何協議、委託或其他安排取得公司的實際控制權或對公司經營管理產生重大影響。
+
+拓荒數碼表示，公司現階段經營管理及各項業務決策，都由現行經營團隊依公司組織架構及內部管理制度獨立執行。
+
+拓荒數碼指出，媒體報導所指相關情事，是陳鵬宇個人行為，並非公司業務，公司未參與、也未授權。相關事實應以司法機關及主管機關調查結果為準，公司不另作評論，並將全力配合調查。
+
+拓荒數碼表示，一向重視法令遵循及洗錢防制相關法規要求，並依適用法令及主管機關規範，建立內部控制、客戶審查、交易監控及風險管理機制，持續落實相關管理與查核作業。對於任何涉及違法或不當交易情況，都秉持依法處理及配合調查立場，依法履行相關法定義務。
+
+拓荒數碼指出，尊重司法機關依法行使職權，若有司法機關或主管機關依法要求提供資料或進行調查，將依法配合，並以客觀事實及相關紀錄釐清各項疑義。另針對媒體報導或其他對外傳述，如與客觀事實不符，或足以損害公司商譽及合法權益，將依法蒐集相關事證，並保留採取必要法律行動及追究相關法律責任權利。
+
+拓荒數碼說，經審慎評估，14日已對外公告啟動中止營運計畫，並將依適用法令及主管機關要求，循序辦理各項業務終止作業。中止營運期間，公司仍由現行經營團隊負責，持續履行各項法定義務。客戶資產取回流程，可至ZONE Wallet官網幫助中心查詢。
+
+拓荒數碼呼籲，各界在相關事實尚待司法程序釐清前，應以客觀、審慎的態度看待相關資訊，避免未經查證的訊息造成不必要誤解。（編輯：張良知）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：調查局、台北地檢署、加密貨幣
 
 
 ---
@@ -1977,6 +1939,38 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：台灣證券交易所
+
+
+---
+### 晶片類股繼續反攻　美股開盤上揚
+
+*2026-12-17 23:07｜張正芊*
+
+（中央社紐約17日綜合外電報導）美國晶片股走出近期賣壓、帶動大盤上攻延續至第2天，美國股市今天開盤走揚。投資人同時關注美國商務部長盧特尼克（Howard Lutnick）繼續在美國聯邦參議院銀行委員會的作證。
+
+道瓊工業指數開盤上漲313.8點或0.65%，報48230.27點。
+
+標準普爾500指數開盤揚升81.4點或1.17%，報7055.47點。
+
+那斯達克指數開盤勁揚432.6點或1.85%，報23881.124點。（編譯：）1151217
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：那斯達克指數、盧特尼克、道瓊工業指數、開盤、美國股市
 
 
 ---

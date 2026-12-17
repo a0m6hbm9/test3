@@ -2070,7 +2070,7 @@ NBA总裁萧华（Silver）上周在NBA杯决赛期间说：“我们在拉斯�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1cb6989ca88d57e53b335a0f09e6e0a5ccea3bd540630cf87e60b1f70314ed87&q=75" alt="明年NBA全明星赛 沿用美国队对世界队赛制"></div><p align="center"><em>明年NBA全明星赛 沿用美国队对世界队赛制</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23ede8581e4b43f37e7565deaf268f2c8d1bd93aa39bfd598e41d36bc84256ea&q=75" alt="利拉德否认小腿再现血栓 称已获多名专科医生批准复出"></div><p align="center"><em>利拉德否认小腿再现血栓 称已获多名专科医生批准复出</em></p>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/23ede8581e4b43f37e7565deaf268f2c8d1bd93aa39bfd598e41d36bc84256ea?w=1200&ssl=1&quality=75" alt="利拉德否认小腿再现血栓 称已获多名专科医生批准复出"></div><p align="center"><em>利拉德否认小腿再现血栓 称已获多名专科医生批准复出</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F593e971f0892ce2fc629662adc363e1f0a9c15cdfad49a2b09cfccb7699258f3&q=75" alt="NBA总裁萧华说，希望能在拉斯维加斯和西雅图增设NBA队伍。（法新社）"></div><p align="center"><em>NBA总裁萧华说，希望能在拉斯维加斯和西雅图增设NBA队伍。（法新社）</em></p>
 

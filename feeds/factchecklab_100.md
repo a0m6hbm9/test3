@@ -2450,7 +2450,7 @@ Facebook用戶「張原禎」在7月22日亦有發佈相同宣稱，未有附上
 
 在Google搜尋網傳圖片中的句子並檢視新聞結果，並未發現任何顯示奧卡西奧·科爾特斯曾發表有關言論的報導。 [5] 結果中包含大量社交媒體帖文，可見在X、Instagram及Facebook上均有獲認證用戶的帖文顯示相同宣稱，並配上不同照片。這些帖文最早發佈於2026年4月，合共獲得近40萬個讚好及逾3萬次分享。 [6-8]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX-LarryJones.png&q=75" alt="圖5-7：X用戶「🇺🇸 Larry 🇺🇸」、Instagram用戶「Patrick W. Cutler」及Facebook用戶「Terrence K Williams」帖文截圖。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX-LarryJones.png&q=1" alt="圖5-7：X用戶「🇺🇸 Larry 🇺🇸」、Instagram用戶「Patrick W. Cutler」及Facebook用戶「Terrence K Williams」帖文截圖。"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FInstagram-patrickwcutler_official.png&q=75"></div>
 

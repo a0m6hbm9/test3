@@ -1,3 +1,33 @@
+### McIlroy comes close to hitting 150-yard hole-in-one with putter
+
+*2026-12-17 20:08*
+
+Rory McIlroy's golfing talent never ceases to amaze, but the Masters champion has astonished even himself with his latest shot of genius.
+
+標籤：Golf、Sport
+
+
+---
+### Republicans chastise Trump's commerce secretary over Nvidia scandal
+
+*2026-12-17 19:55｜Brad Ryan*
+
+Senators reject key parts of Howard Lutnick's testimony on AI chip smuggling, with one responding to his evidence by saying: "Anybody with a brain above a single cell organism knows that's not true."
+
+標籤：World Politics、AI Ethics
+
+
+---
+### Hobart stadium signing today won't be the last word on the build
+
+*2026-12-17 19:53｜Josh Duggan*
+
+The stadium that will catapult Tasmania's AFL dreams into reality passes a major milestone today, with the signing of the construction contract. But the club that was set to unite the state has divided it like never before.
+
+標籤：State and Territory Government、State and Territory Parliament、Infrastructure
+
+
+---
 ### What to do if you did not get the ATAR result you were hoping for
 
 *2026-12-17 19:39｜Mae Argent*
@@ -98,7 +128,7 @@ Using new satellite images, drone footage and expert interviews, ABC News pieces
 
 
 ---
-### Baby delivered in Gaza after mother's death remains in critical condition
+### Gaza baby delivered with shrapnel wounds remains in critical condition
 
 *2026-12-17 18:39｜Matthew Doran and Cherine Yazbeck*
 
@@ -168,26 +198,6 @@ What is it like to be unemployed right now? More than 100 readers told us about 
 
 
 ---
-### More than half of public housing evictions in WA are Indigenous tenants
-
-*2026-12-17 18:00｜Ahmed Yussuf*
-
-New data shows more than half of all public housing evictions in Western Australia between 2018–2019 and 2023–2024 were Aboriginal and Torres Strait Islander households.
-
-標籤：Social Housing、Indigenous Australians、Housing Policy
-
-
----
-### UK police not probing death of 35yo Sydney man 'seriously', inquest told
-
-*2026-12-17 18:00｜Riley Stuart*
-
-The father of Australian man Luke Favaloro, who was found dead at his London home more than seven months ago, tells a coronial inquest he has lost faith in the police investigation.
-
-標籤：Police
-
-
----
 ### Scientists tracking seabirds stumble across potential new surveillance weapon
 
 *2026-12-17 18:00｜Dana Kirimof*
@@ -228,20 +238,10 @@ The US rejected global AI guardrails but these world leaders are alarmed by the 
 
 
 ---
-### Burnham unveils plan to abolish unelected House of Lords
+### Most tenants evicted from public housing in WA are Indigenous
 
-*2026-12-17 17:00*
+*2026-12-17 18:00｜Ahmed Yussuf*
 
-The UK's upper chamber, which comprises unelected political appointees, experts and Church of England bishops, could be replaced by an elected senate.
+New data shows more than half of all public housing evictions in Western Australia between 2018–2019 and 2023–2024 were Aboriginal and Torres Strait Islander households.
 
-標籤：World Politics、Constitution、Parliament
-
-
----
-### Australian rescuer fears Pike River mining disaster repeat in India
-
-*2026-12-17 16:35｜Claire Campbell*
-
-At least 33 bodies have been recovered from the coal mine in West Bengal but the dangerous operation to retrieve miners still trapped underground continues.
-
-標籤：Mining Accidents and Incidents
+標籤：Social Housing、Indigenous Australians、Housing Policy

@@ -296,7 +296,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-22-43-39.png&q=75" alt="越南国会主席陈青敏会见澳大利亚驻越南大使吉莉安·伯德"></div><p align="center"><em>越南国会主席陈青敏会见澳大利亚驻越南大使吉莉安·伯德</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-22-43-43.png&q=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=1200&ssl=1&quality=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-22-43-42.png&q=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
@@ -402,11 +402,11 @@
 
 越南国会主席陈青敏会见澳大利亚驻越南大使吉莉安·伯德
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-22-43-43.png&q=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=1200&ssl=1&quality=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div>
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-22-43-42.png&q=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -670,7 +670,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-22-43-42.png&q=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -742,7 +742,7 @@
 
 2027年越南APEC年标志与识别系统紧扣“共建自立自强、创新创意与共同繁荣的新纪元”主题，以越南莲花形象为灵感，是民族文化认同、APEC合作精神与地区发展愿景的和谐结合，传达APEC年主题。该标志设计深刻体现APEC合作精神，即推动亚太地区团结、自强、经济联通与共同繁荣；同时完整反映一个文化底蕴深厚、创新进取、奋发崛起的越南形象。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=1200&ssl=1&quality=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-22-43-43.png&q=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div>
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
@@ -822,7 +822,7 @@
 
 越南国会主席陈青敏会见澳大利亚驻越南大使吉莉安·伯德
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-22-43-42.png&q=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -972,7 +972,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-22-43-42.png&q=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -1034,7 +1034,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-22-43-42.png&q=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -1094,7 +1094,7 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=1200&ssl=1&quality=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-22-43-42.png&q=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-22-43-38.png&q=75" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使</em></p>
 
@@ -1142,7 +1142,7 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=1200&ssl=1&quality=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-22-43-42.png&q=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-22-43-38.png&q=75" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使</em></p>
 
@@ -1196,7 +1196,7 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=1200&ssl=1&quality=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-22-43-42.png&q=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-22-43-38.png&q=75" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使</em></p>
 
@@ -1248,7 +1248,7 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=1200&ssl=1&quality=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-22-43-42.png&q=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-22-43-38.png&q=75" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使</em></p>
 
@@ -1316,7 +1316,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-22-43-42.png&q=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -1378,7 +1378,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-22-43-42.png&q=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 

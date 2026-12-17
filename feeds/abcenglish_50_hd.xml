@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T19:39:49+00:00</updated>
+  <updated>2026-12-17T20:08:14+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,49 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/rory-mcilory-almost-hits-hole-in-one-with-putter-donald-trump/107514956</id>
+    <title>McIlroy comes close to hitting 150-yard hole-in-one with putter</title>
+    <updated>2026-12-17T20:08:14+00:00</updated>
+    <content type="html"><![CDATA[<p>Rory McIlroy's golfing talent never ceases to amaze, but the Masters champion has astonished even himself with his latest shot of genius.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/rory-mcilory-almost-hits-hole-in-one-with-putter-donald-trump/107514956"/>
+    <summary>Rory McIlroy's golfing talent never ceases to amaze, but the Masters champion has astonished even himself with his latest shot of genius.</summary>
+    <category term="Golf"/>
+    <category term="Sport"/>
+    <published>2026-12-17T20:08:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/howard-lutnick-gives-evidence-at-nvidia-hearing-congress/107141342</id>
+    <title>Republicans chastise Trump's commerce secretary over Nvidia scandal</title>
+    <updated>2026-12-17T19:55:36+00:00</updated>
+    <author>
+      <name>Brad Ryan</name>
+    </author>
+    <content type="html"><![CDATA[<p>Senators reject key parts of Howard Lutnick's testimony on AI chip smuggling, with one responding to his evidence by saying: "Anybody with a brain above a single cell organism knows that's not true."
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/howard-lutnick-gives-evidence-at-nvidia-hearing-congress/107141342"/>
+    <summary>Senators reject key parts of Howard Lutnick's testimony on AI chip smuggling, with one responding to his evidence by saying: "Anybody with a brain above a single cell organism knows that's not true."</summary>
+    <category term="World Politics"/>
+    <category term="AI Ethics"/>
+    <published>2026-12-17T19:55:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/hobart-macquarie-point-stadium-signing-analysis/107511742</id>
+    <title>Hobart stadium signing today won't be the last word on the build</title>
+    <updated>2026-12-17T19:53:29+00:00</updated>
+    <author>
+      <name>Josh Duggan</name>
+    </author>
+    <content type="html"><![CDATA[<p>The stadium that will catapult Tasmania's AFL dreams into reality passes a major milestone today, with the signing of the construction contract. But the club that was set to unite the state has divided it like never before.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/hobart-macquarie-point-stadium-signing-analysis/107511742"/>
+    <summary>The stadium that will catapult Tasmania's AFL dreams into reality passes a major milestone today, with the signing of the construction contract. But the club that was set to unite the state has divided it like never before.</summary>
+    <category term="State and Territory Government"/>
+    <category term="State and Territory Parliament"/>
+    <category term="Infrastructure"/>
+    <published>2026-12-17T19:53:29+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/what-happens-if-you-did-not-get-the-atar-you-need/107500088</id>
     <title>What to do if you did not get the ATAR result you were hoping for</title>
@@ -164,7 +207,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/baby-born-in-gaza-after-mother-s-death-in-critical-condition/107511100</id>
-    <title>Baby delivered in Gaza after mother's death remains in critical condition</title>
+    <title>Gaza baby delivered with shrapnel wounds remains in critical condition</title>
     <updated>2026-12-17T18:39:28+00:00</updated>
     <author>
       <name>Matthew Doran and Cherine Yazbeck</name>
@@ -275,36 +318,6 @@
     <published>2026-12-17T18:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/more-than-half-of-public-housing-evictions-in-wa-indigenous/107460648</id>
-    <title>More than half of public housing evictions in WA are Indigenous tenants</title>
-    <updated>2026-12-17T18:00:00+00:00</updated>
-    <author>
-      <name>Ahmed Yussuf</name>
-    </author>
-    <content type="html"><![CDATA[<p>New data shows more than half of all public housing evictions in Western Australia between 2018–2019 and 2023–2024 were Aboriginal and Torres Strait Islander households.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/more-than-half-of-public-housing-evictions-in-wa-indigenous/107460648"/>
-    <summary>New data shows more than half of all public housing evictions in Western Australia between 2018–2019 and 2023–2024 were Aboriginal and Torres Strait Islander households.</summary>
-    <category term="Social Housing"/>
-    <category term="Indigenous Australians"/>
-    <category term="Housing Policy"/>
-    <published>2026-12-17T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/uk-police-probe-death-of-sydney-man-luke-favaloro/107445168</id>
-    <title>UK police not probing death of 35yo Sydney man 'seriously', inquest told</title>
-    <updated>2026-12-17T18:00:00+00:00</updated>
-    <author>
-      <name>Riley Stuart</name>
-    </author>
-    <content type="html"><![CDATA[<p>The father of Australian man Luke Favaloro, who was found dead at his London home more than seven months ago, tells a coronial inquest he has lost faith in the police investigation.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/uk-police-probe-death-of-sydney-man-luke-favaloro/107445168"/>
-    <summary>The father of Australian man Luke Favaloro, who was found dead at his London home more than seven months ago, tells a coronial inquest he has lost faith in the police investigation.</summary>
-    <category term="Police"/>
-    <published>2026-12-17T18:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-18/how-seabirds-could-help-track-maritime-crime/107479298</id>
     <title>Scientists tracking seabirds stumble across potential new surveillance weapon</title>
     <updated>2026-12-17T18:00:00+00:00</updated>
@@ -374,30 +387,19 @@
     <published>2026-12-17T18:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/burnham-plans-to-abolish-house-of-lords/107514810</id>
-    <title>Burnham unveils plan to abolish unelected House of Lords</title>
-    <updated>2026-12-17T17:00:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The UK's upper chamber, which comprises unelected political appointees, experts and Church of England bishops, could be replaced by an elected senate.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/burnham-plans-to-abolish-house-of-lords/107514810"/>
-    <summary>The UK's upper chamber, which comprises unelected political appointees, experts and Church of England bishops, could be replaced by an elected senate.</summary>
-    <category term="World Politics"/>
-    <category term="Constitution"/>
-    <category term="Parliament"/>
-    <published>2026-12-17T17:00:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/australian-fears-pike-river-mining-disaster-repeat-in-india/107514758</id>
-    <title>Australian rescuer fears Pike River mining disaster repeat in India</title>
-    <updated>2026-12-17T16:35:12+00:00</updated>
+    <id>https://www.abc.net.au/news/2026-12-18/more-than-half-of-public-housing-evictions-in-wa-indigenous/107460648</id>
+    <title>Most tenants evicted from public housing in WA are Indigenous</title>
+    <updated>2026-12-17T18:00:00+00:00</updated>
     <author>
-      <name>Claire Campbell</name>
+      <name>Ahmed Yussuf</name>
     </author>
-    <content type="html"><![CDATA[<p>At least 33 bodies have been recovered from the coal mine in West Bengal but the dangerous operation to retrieve miners still trapped underground continues.
+    <content type="html"><![CDATA[<p>New data shows more than half of all public housing evictions in Western Australia between 2018–2019 and 2023–2024 were Aboriginal and Torres Strait Islander households.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/australian-fears-pike-river-mining-disaster-repeat-in-india/107514758"/>
-    <summary>At least 33 bodies have been recovered from the coal mine in West Bengal but the dangerous operation to retrieve miners still trapped underground continues.</summary>
-    <category term="Mining Accidents and Incidents"/>
-    <published>2026-12-17T16:35:12+00:00</published>
+    <link href="https://www.abc.net.au/news/2026-12-18/more-than-half-of-public-housing-evictions-in-wa-indigenous/107460648"/>
+    <summary>New data shows more than half of all public housing evictions in Western Australia between 2018–2019 and 2023–2024 were Aboriginal and Torres Strait Islander households.</summary>
+    <category term="Social Housing"/>
+    <category term="Indigenous Australians"/>
+    <category term="Housing Policy"/>
+    <published>2026-12-17T18:00:00+00:00</published>
   </entry>
 </feed>

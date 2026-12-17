@@ -312,11 +312,31 @@ Donald Trump au sommet du G20 à Doral en Floride, le 15 décembre 2026. AP Phot
 
 
 ---
+### 欧股收高
+
+*2026-12-17 18:04｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社伦敦17日电） 欧洲央行今天升息1码，一如市场普遍预期；英国央行则出人意料地按兵不动，未连续升息。上述利率决策公布后，欧股涨幅扩大，3大股市今天均收高。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+伦敦FTSE 100指数上涨99.64点或0.95%，报10596.25点。
+
+法兰克福DAX指数劲扬352.14点或1.42%，报25175.51点。
+
+巴黎CAC 40指数上涨61.50点或0.77%，报8074.45点。
+
+
+---
 ### 卢特尼克赴参议院作证　称黄乐很快会被起诉
 
 *2026-12-17 16:04｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社华盛顿17日电） 美国商务部长卢特尼克今天到联邦参议院就辉达公司晶片出口议题作证时语气强硬，反驳外界指控他对于国安问题态度软弱的说法，并宣称Megaspeed前高阶主管黄乐很快会被起诉。
 
@@ -360,7 +380,7 @@ TikTok忽视成瘾性危害 欧盟重罚680亿元
 
 *2026-12-17 14:32｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社法兰克福17日电） 欧洲中央银行（ECB）今天一如外界预期宣布升息1码（25个基点），使基准存款利率达到2.75%，这是ECB今年最后一次升息。央行强调持续紧盯通膨压力。
 
@@ -397,26 +417,6 @@ ECB发布声明说：「始于3月的能源冲击，在过去数月显得更持�
 以便在搜索结果中优先显示 RFI 的内容。
 
 欧洲央行今年前两次升息，分别是6月宣布2023年9月以来首次升息，幅度为1码，之后在9月又宣布升息1码至2.5%。
-
-
----
-### 英国央行维持利率不变　出乎外界预料
-
-*2026-12-17 13:02｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社伦敦17日电） 英国近来能源价格下跌缓解通膨升温疑虑后，英国央行英格兰银行（BOE）今天宣布维持基准利率在4%不变，出乎外界预料。若通膨压力加剧，央行可能在明年2月政策会议决议升息。
-
-发表时间： 17/12/2026 - 14:02
-
-央行此举使市场大感意外，许多经济学家原先预期，央行继11月升息后，本月将再度调升基准利率1码（0.25个百分点）至4.25%。
-
-BOE货币政策委员会（MPC）以5票比4票决议维持基准利率在4.0%不动，央行总裁贝里（Andrew Bailey）投票支持暂缓升息。 央行决策官员过去数月一直担心伊朗战事可能引发通膨升温。美国与以色列2月28日联手空袭伊朗，造成石油和天然气价格一度飙涨。
-
-不过，随着能源价格在过去几周回落，部分担忧情绪已缓解。央行指出，迹象显示中东战事推升能源价格上涨引发的连锁反应尚属有限。
-
-央行强调，若通膨压力加剧，明年2月召开决策会议时可能就会升息。
 
 
 ---
