@@ -168,7 +168,7 @@
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -198,7 +198,7 @@
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -280,7 +280,7 @@ Photo credit: Kazakh Transport Ministry
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -972,7 +972,7 @@ G20峰会期间，哈萨克斯坦副总理兼人工智能与数字发展部部�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1602,7 +1602,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1628,7 +1628,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -1756,7 +1756,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2442,7 +2442,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2484,6 +2484,8 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
 
 ---
 ### 依托家访巡诊与早筛体系：哈萨克斯坦儿童发育特点早期发现率升21%
@@ -2520,7 +2522,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2808,7 +2810,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2840,7 +2842,7 @@ CESI公司的主要任务包括开展跨境电力输送模拟分析，以及制�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2868,7 +2870,7 @@ Photo credit: Anadolu Agency
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -2984,7 +2986,7 @@ Legacy multi-author rendering via news.Authors removed
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3020,7 +3022,83 @@ Legacy multi-author rendering via news.Authors removed
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
+### 哈萨克斯坦前11个月零售贸易额突破26万亿坚戈
+
+*2026-12-15 07:45*
+
+中文
+
+* 分析
+
+07:45, 15 12月 2026
+
+（哈萨克国际通讯社讯）据哈萨克斯坦国家统计局数据，2026年1—11月，哈萨克斯坦零售贸易额达到26.3万亿坚戈，较去年同期增长5%。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-10-16/7fa43b7a-5afc-4478-9f10-08c960d39d4b.avif?w=1200&ssl=1&quality=75" alt="Image 6: Почти 70% розничных продаж Жамбылской области приходится на Тараз"></div><p align="center"><em>Image 6: Почти 70% розничных продаж Жамбылской области приходится на Тараз</em></p>
+
+Фото: Kazinform / ИИ
+
+数据显示，今年前11个月，全国商品贸易总额同比增长6.3%，而2025年同期增速为8.8%。从行业结构看，批发贸易仍占据主导地位，占比达67%，零售贸易占比为32.5%。
+
+报告期内，商业企业商品销售额同比增长3%，个体经营者（包括集贸市场商户）销售额增长8.4%。
+
+从所有制结构来看，私营企业贡献了零售商品流转总额的绝大部分，占比达90.2%（约23.8万亿坚戈）；外资企业占比9.8%（约2.6万亿坚戈）。
+
+与此同时，食品类商品销售增速显著快于非食品类商品，前者同比增长12.2%，后者增长1.3%。尽管如此，非食品类商品在零售贸易结构中仍占主导，比重达64.4%，食品类商品占比为35.6%。
+
+从地区分布看，零售贸易额占全国比重最高的地区依次为：阿拉木图市（33.3%）、阿斯塔纳市（14.6%）、卡拉干达州（6.9%）、奇姆肯特市（5.2%）和东哈萨克斯坦州（5%）。由此可见，阿拉木图与阿斯塔纳两市合计贡献了全国近一半的零售商品流转额。
+
+截至12月1日，纳入统计的商业企业商品库存总额约为1.8万亿坚戈，可满足64天的销售周转需求。
+
+批发贸易方面，2026年1—11月全国批发贸易额达到54.2万亿坚戈，较2025年同期增长6.9%。在批发商品流转结构中，非食品类商品及生产技术用途产品占据绝对主力，比重达80.5%。
+
+按地区划分，阿拉木图市以占全国35.4%的份额稳居批发贸易首位，其次为阿斯塔纳市（15.7%）、阿特劳州（12.5%）、奇姆肯特市（6.4%）和卡拉干达州（5.6%）。
+
+国家统计局数据同时显示，今年批发与零售贸易增速均有所放缓。去年1—11月，全国批发和零售贸易同比增速分别为9.4%和7.3%，而今年同期分别回落至6.9%和5%。
+
+达娜 努尔巴克提 编译
+
+
+---
+### 哈萨克斯坦前11个月交通运输与仓储服务业增长7.1%
+
+*2026-12-14 20:45*
+
+中文
+
+* 分析
+
+20:45, 14 12月 2026
+
+（哈萨克国际通讯社讯）据哈萨克斯坦国家统计局数据，2026年1—11月，哈萨克斯坦交通运输与仓储服务业总规模较去年同期增长7.1%，客运与货运指标均保持增长态势。
+
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-14/edcefb15-c379-475a-8a79-c27023ea8639.avif?w=1200&ssl=1&quality=75" alt="Image 6: транспорт"></div><p align="center"><em>Image 6: транспорт</em></p>
+
+Фото: Kazinform/ИИ
+
+数据显示，今年前11个月，哈萨克斯坦累计完成货物运输量8.786亿吨，同比增长0.6%；货物周转量增长0.3%，达到4751亿吨公里。
+
+客运领域表现更为亮眼。年初以来，全国累计完成旅客出行超过18亿人次，同比增长2.5%；旅客周转量同比大幅增长8%。
+
+从不同运输方式来看，各项指标呈现分化态势。前11个月，航空运输累计运送旅客1500万人次，同比增长5.2%；公路及城市公共交通客运量同比增长2.5%。
+
+相比之下，铁路运输客运量同比下降3.7%，为1720万人次；铁路货运量同样小幅回落1%，至3.094亿吨。
+
+在货运细分领域，内河水运增长最为显著，货运量同比增至1.6倍，达到32.13万吨；公路货运量增长3.9%；而管道运输和海上运输货运量则分别下降1.9%和0.7%。
+
+从各地区表现来看，库斯塔奈州以58.9%的旅客周转量同比增速领跑全国；阿拉木图市（增长25%）、奇姆肯特市（增长21.4%）以及阿拉木图州（增长16.3%）也均实现较快增长。
+
+与此同时，部分地区出现下滑趋势，其中阿特劳州旅客周转量下降30%，乌勒套州下降16.3%，东哈萨克斯坦州下降14.6%。
+
+在货物周转量增速方面，杰特苏州（增长10.7%）、阿拜州（增长7.2%）和克孜勒奥尔达州（增长6.8%）位居前列；巴甫洛达尔州则下降14.3%，降幅最为明显。
+
+首都阿斯塔纳报告期内货物周转量同比增长2.9%，旅客周转量则基本与去年同期持平，微增0.1%。
+
+达娜 努尔巴克提 编译
 
 
 ---
@@ -3060,7 +3138,7 @@ Legacy multi-author rendering via news.Authors removed
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3096,7 +3174,7 @@ Legacy multi-author rendering via news.Authors removed
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3226,7 +3304,7 @@ Legacy multi-author rendering via news.Authors removed
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3444,7 +3522,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3570,7 +3648,7 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 8: 达娜 努尔巴克提"></div><p align="center"><em>Image 8: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3598,4 +3676,4 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 达娜 努尔巴克提 编译
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+<div align="center"><img src="https://i3.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75" alt="Image 7: 达娜 努尔巴克提"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>

@@ -26,6 +26,8 @@
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_234515.png%3Fitok%3DGWA5DiQd&q=75" alt="美国商务部长卢特尼克。（图：路透社）"></div><p align="center"><em>美国商务部长卢特尼克。（图：路透社）</em></p>
+
 美国商务部长卢特尼克在参议院接受质询时强调，走私行为难以杜绝，并预料中国籍婚外情对象黄乐很快会被起诉。
 
 《纽约时报》报道，卢特尼克在美国参议院听证会上，就英伟达（Nvidia）以及商务部为防止晶片流入中国所采取的措施接受参议员质询，态度强硬，直言：“走私确实会发生。”
@@ -52,7 +54,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/28/istock-176060450.jpg?w=800&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F28%2Fistock-176060450.jpg%3Fitok%3DT1UGEf7T&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 警方在全岛展开为期两个星期的反诈骗执法行动，共有239人因涉嫌参与诈骗或充当钱骡，正在协助警方调查。调查显示，他们涉及超过649起诈骗案，受害者据报共损失约330万元。 警方今天（17日）发文告说，网络指挥处和七个警署的警员在12月3日至16日展开联合执法行动。共有151名男子和88名女子协助调查，年龄介于16岁至79岁。他们涉嫌欺骗、洗钱或无照提供支付服务。 有关案件主要包括电子商务诈骗、网络钓鱼诈骗、求职诈骗、冒充政府官员诈骗及投资诈骗。 欺骗罪一旦罪成，可被判坐牢最长十年及罚款；洗钱罪一旦罪成，可被判坐牢最长十年、罚款最高50万元，或两者兼施。 无照经营支付服务业务者一旦罪成，可被判罚款最高12万5000元、坐牢最长三年，或两者兼施。 警方指出，诈骗分子、诈骗团伙成员或招募人员将面对至少六下、最多24下的强制鞭刑。 协助诈骗分子清洗诈骗所得、提供手机SIM卡或Singpass登录资料的钱骡，则可能被判最多12下鞭刑。 警方提醒，任何被发现与这类罪案有关的人士都将被追究责任。
 
@@ -73,6 +75,8 @@
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2021%2F11%2F08%2Fstatecourt8.jpg%3Fitok%3DQuCKJkrk&q=75" alt="一个犯罪集团被指利用移民与关卡局网上更改住址服务的系统漏洞，盗用他人Singpass账户，非法获利近66万4000元，总洗钱金额更高达150万元。（图：CNA/Jeremy Long）"></div>
 
 一个犯罪集团被指利用移民与关卡局网上更改住址服务的系统漏洞，盗用他人Singpass账户，非法获利近66万4000元，总洗钱金额更高达150万元。（图：CNA/Jeremy Long）
 
@@ -126,7 +130,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web_5.png?w=800&ssl=1&quality=75" alt="示意图。（图：共同社）"></div><p align="center"><em>示意图。（图：共同社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_5.png%3Fitok%3D-JL94xrT&q=75" alt="示意图。（图：共同社）"></div><p align="center"><em>示意图。（图：共同社）</em></p>
 
 日本东京可能在来临的星期天（ 20 日）迎来今年冬季的首场降雪。
 
@@ -170,6 +174,8 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F17%2F2025-10-17_18h04_46.png%3Fitok%3Dz2n5jSYN&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
 英国政府研拟推出新指引，建议家长不要给 11 岁以下的孩童使用智慧型手机。
 
 路透社报道，英国首相伯纳姆称，智能手机令人上瘾，也是孩童与父母之间发生冲突的来源。
@@ -202,7 +208,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web_4.png?w=800&ssl=1&quality=75" alt="越南南部一支旅游快速反应队近日协助一个来自马来西亚的家庭，追回误付给当地德士司机的多余车资。（图：Tuoi Tre News）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_4.png%3Fitok%3D-nTl7_qq&q=75" alt="越南南部一支旅游快速反应队近日协助一个来自马来西亚的家庭，追回误付给当地德士司机的多余车资。（图：Tuoi Tre News）"></div>
 
 越南南部一支旅游快速反应队近日协助一个来自马来西亚的家庭，追回误付给当地德士司机的多余车资。（图：Tuoi Tre News）
 
@@ -236,7 +242,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/durian.jpeg?w=800&ssl=1&quality=75" alt="中央医院寻找第二型糖尿病志愿者吃榴梿，探讨吃榴梿对人体的影响。（图：iStock/Thai Liang Lim）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fdurian.jpeg%3Fitok%3DK-KcsTgI&q=75" alt="中央医院寻找第二型糖尿病志愿者吃榴梿，探讨吃榴梿对人体的影响。（图：iStock/Thai Liang Lim）"></div>
 
 中央医院寻找第二型糖尿病志愿者吃榴梿，探讨吃榴梿对人体的影响。（图：iStock/Thai Liang Lim）
 
@@ -274,6 +280,8 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_230138.png%3Fitok%3DeseM9bk4&q=75" alt="马国首相安华。（图：马新社）"></div><p align="center"><em>马国首相安华。（图：马新社）</em></p>
+
 马来西亚首相安华指有人企图推翻政府，但因未获得多数支持而失败。受访学者和时事评论员认为，安华选择公开谈及倒政府风波，除了安抚支持者，也意在向企图倒政府的人士发出警告。不过，随着全国大选临近，类似的政治风波依然还会持续。
 
 安华今天（17日）为马国全国公共服务改革大会主持开幕时表示，几天前再次有人企图通过 “戳穿屋顶” （Tebuk Atap）的方式推翻政府。他质疑，有关人士究竟是不认同政府推行的政策，还是单纯为了争夺政权。
@@ -284,7 +292,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 胡逸山说：“我想，这种企图成立新政府，或者（要安华下台）促成举行新一届大选的做法，还是会持续下去。”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_231313.png?w=800&ssl=1&quality=75" alt="马国首相安华（中）出席全国公共服务改革大会。（图：马新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_231313.png%3Fitok%3DiO3TtHdU&q=75" alt="马国首相安华（中）出席全国公共服务改革大会。（图：马新社）"></div>
 
 马国首相安华（中）出席全国公共服务改革大会。（图：马新社）
 
@@ -300,7 +308,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 他说，从柔佛、马六甲、森美兰和砂拉越的州选成绩，加上去年的沙巴州选成绩来看，选民对国阵和希盟的支持已出现两极化现象，部分族群和地区倾向希盟，另一部分则倾向国阵与国盟合作。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/27/istock-1441548558.jpg?w=800&ssl=1&quality=75" alt="马国国阵党旗。（图：iStock）"></div><p align="center"><em>马国国阵党旗。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F27%2Fistock-1441548558.jpg%3Fitok%3DZfz3X2ie&q=75" alt="马国国阵党旗。（图：iStock）"></div><p align="center"><em>马国国阵党旗。（图：iStock）</em></p>
 
 戴子豪分析，安华此次公开揭露有人企图推翻政府，可能是在影射巫统两天前召开的内部会议，而有关会议或许曾讨论撤回对安华支持的事宜。
 
@@ -314,7 +322,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 胡逸山则指出，如果东马政党的支持确实是安华政府得以继续运作的原因，这进一步凸显东马在马国政坛的地位日益重要，尤其是在维持政局稳定方面。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_231100.png?w=800&ssl=1&quality=75" alt="公正党巴西古当国会议员哈山卡林。（图：公正党官网）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_231100.png%3Fitok%3D3KlHdsTs&q=75" alt="公正党巴西古当国会议员哈山卡林。（图：公正党官网）"></div>
 
 公正党巴西古当国会议员哈山卡林。（图：公正党官网）
 
@@ -372,7 +380,7 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/state-court-file_3.jpg?w=800&ssl=1&quality=75" alt="四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fstate-court-file_3.jpg%3Fitok%3DU7o8LIoa&q=75" alt="四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）"></div>
 
 四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）
 
@@ -418,7 +426,7 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/sbs_bus_captain.jpeg?w=800&ssl=1&quality=75" alt="新捷运的女巴士车长被乘客袭击。（图：fb/新捷运）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3DD-uSUrvo&q=75" alt="新捷运的女巴士车长被乘客袭击。（图：fb/新捷运）"></div>
 
 新捷运的女巴士车长被乘客袭击。（图：fb/新捷运）
 
@@ -484,7 +492,7 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jefferey.jpeg?w=800&ssl=1&quality=75" alt="交通部长萧振祥11月到访伦敦和曼彻斯特，考察当地的电动巴士车队。（图：领英/萧振祥）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjefferey.jpeg%3Fitok%3DWevVZbE7&q=75" alt="交通部长萧振祥11月到访伦敦和曼彻斯特，考察当地的电动巴士车队。（图：领英/萧振祥）"></div>
 
 交通部长萧振祥11月到访伦敦和曼彻斯特，考察当地的电动巴士车队。（图：领英/萧振祥）
 
@@ -688,7 +696,7 @@ Rapid KL称，已交内部安全团队审查和监控，并呼吁受害者报警
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web_1.png?w=800&ssl=1&quality=75" alt="马来西亚吉隆坡一名年轻男子被指在地铁上遭邻座男子不断触摸大腿，还被捏大腿。（图：中国报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DLvqeXGNz&q=75" alt="马来西亚吉隆坡一名年轻男子被指在地铁上遭邻座男子不断触摸大腿，还被捏大腿。（图：中国报）"></div>
 
 马来西亚吉隆坡一名年轻男子被指在地铁上遭邻座男子不断触摸大腿，还被捏大腿。（图：中国报）
 
@@ -740,7 +748,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web.png?w=800&ssl=1&quality=75" alt="马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb.png%3Fitok%3DIKdMFaGu&q=75" alt="马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）"></div>
 
 马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）
 
@@ -810,7 +818,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=800&ssl=1&quality=75" alt="28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjb.jpg%3Fitok%3D7oCmIllO&q=75" alt="28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）"></div>
 
 28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）
 
@@ -886,7 +894,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_153854.png?w=800&ssl=1&quality=75" alt="马国吉隆坡。（图：法新社）"></div><p align="center"><em>马国吉隆坡。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_153854.png%3Fitok%3D5flQa1tx&q=75" alt="马国吉隆坡。（图：法新社）"></div><p align="center"><em>马国吉隆坡。（图：法新社）</em></p>
 
 在来临的圣诞节期间，以及明年农历新年和开斋节期间，开车经过马来西亚大道收费闸门的驾车人士，将能享有50%的过路费折扣。
 
@@ -936,7 +944,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/sabah.jpg?w=800&ssl=1&quality=75" alt="洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsabah.jpg%3Fitok%3DRQ1Ef6NS&q=75" alt="洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）"></div>
 
 洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）
 
@@ -1016,7 +1024,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_123613.png?w=800&ssl=1&quality=70" alt="印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_123613.png%3Fitok%3D9CtFbSQN&q=75" alt="印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）"></div>
 
 印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）
 
@@ -1822,7 +1830,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/istock-502642453.jpg?w=800&ssl=1&quality=75" alt="本地三大银行。（图：iStock）"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fistock-502642453.jpg%3Fitok%3Dyv_S-zzS&q=75" alt="本地三大银行。（图：iStock）"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
 
 本地三大银行股今天（17日）齐齐走低，全日跌幅均超过2%，其中星展集团股价更是七个月来，首次跌破60元关口。本地三大银行股自11月以来均明显回落，今天进一步下跌。星展集团股价早盘一度跌至58.90元，午后跌幅有所收窄，最终收报59.56元，全日下跌1.24元或2.04%。华侨银行股价早盘一度跌至24.14元，午后有所回升，但随后再次走低，最终收报24.18元，下跌0.57元或2.30%，是三家本地银行中跌幅最大的。大华银行股价早盘一度低见33.10元左右，随后小幅回升，闭市报33.25元，下跌0.75元或2.21%。本地股市今天也整体走低，海峡时报指数闭市报4687.85点，下跌66.95点，跌幅达1.41%。
 
@@ -2422,8 +2430,6 @@ English Premier League
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3DWfVdr1st&q=75"></div>
-
 （综合讯）温岚时隔10年推出全新华语专辑《特有．种》，今天（17日）举行发片记者会，除了首度演唱新歌《去远方走走》，也首度完整分享今年5月因败血症休克、一度入住加护病房（ICU）长达11天的惊险经历。经历生死关头后，她更加珍惜身边的人，也大方认定男友雷诺是可以托付终身的对象。
 
 温岚透露，今年5月原定前往上海开唱，当时为了演出节食及密集排练，加上饮水不足及习惯性憋尿，身体最终出现严重状况，因肾结石相关问题引发败血症。
@@ -2449,8 +2455,6 @@ English Premier League
 她透露，妈妈不时催婚，每次被催婚，她就送妈妈一只狗转移注意力。妈妈甚至希望她至少生一个孩子，她则幽默回应：“我自己就是小孩了。”
 
 温岚坦言，目前还没有做好当妈妈的准备，也没有冻卵，希望一切顺其自然。身边有朋友48岁仍能自然怀孕，也让她对未来保有期待，笑称希望能在停经前实现生育愿望。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 ---
 
@@ -2481,8 +2485,6 @@ English Premier League
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
 
 （综合讯）香港TVB“万千星辉颁奖典礼2026”昨天（16日）公布16个奖项的10强入围名单。已故资深演员许绍雄凭生前最后一部剧集《正义女神》入围“最佳男配角”，女儿 许惠菁 得知消息后，感性发文为亡父拉票，盼爸爸再获演技肯定！
 
@@ -2551,8 +2553,6 @@ English Premier League
 ---
 
 温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div>
 
 许绍雄遗作入围TVB“最佳男配角”，女儿发文拉票！
 
@@ -2630,8 +2630,6 @@ View this post on Instagram
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg%3Fitok%3DUncG5jDl&q=75" alt="（图：艺人社交媒体）"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
@@ -2657,8 +2655,6 @@ View this post on Instagram
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 ---
 
@@ -2692,8 +2688,6 @@ Dominic McLaughlin、Arabella Stanton和Alastair Stout分别饰演“Harry Potte
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
-
 “麻瓜们”，准备好一起重返魔法世界了吗？
 
 HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣诞节全球首播，全新一代魔法“铁三角”也正式亮相。最新曝光的预告片中，3名小演员互动自然又有默契，让不少网友对新版剧集充满期待。
@@ -2719,8 +2713,6 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F11%2F20250611_ent_harrypotter.jpg%3Fitok%3DuXRDKSuy&q=75" alt="“Harry Potter”原创剧集再公开9位角色演员名单！"></div><p align="center"><em>“Harry Potter”原创剧集再公开9位角色演员名单！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F31%2F20250531_ent_harrypotter.jpg%3Fitok%3Dwergqyoy&q=75" alt="“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！"></div><p align="center"><em>“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 ---
 
@@ -2752,8 +2744,6 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3D805JfpGM&q=75"></div>
 
 （综合讯）韩国天团 BTS（防弹少年团）今天（17日）正式在狮城开唱 ，成员趁着演出前的空档四处趴趴走，从品尝美食到逛街、欣赏艺术展，尽情体验本地风情。继早前有成员被拍到光顾韩国餐馆后，J-Hope和V昨天又被粉丝目击在滨海湾金沙逛街，晚上更与Jungkook一同现身老巴刹吃沙爹，让巧遇偶像的粉丝惊喜不已！
@@ -2777,8 +2767,6 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 ---
 
@@ -2809,8 +2797,6 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_byeon-woo-seok_01.jpg%3Fitok%3DGKEyq_fG&q=75"></div>
 
@@ -2871,8 +2857,6 @@ BARO Entertainment透过官方声明表示，为了保护边佑锡的权益，�
 ---
 
 温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div>
 
 许绍雄遗作入围TVB“最佳男配角”，女儿发文拉票！
 
@@ -3073,8 +3057,6 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 ---
 
 温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div>
 
 许绍雄遗作入围TVB“最佳男配角”，女儿发文拉票！
 
@@ -3752,7 +3734,7 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_matyeung.jpg%3Fitok%3DqpErky0X&q=75" alt="（图：丰六道 FB）"></div><p align="center"><em>（图：丰六道 FB）</em></p>
 

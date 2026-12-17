@@ -3684,7 +3684,7 @@ At the international level, democracies are being weakened by the asymmetry betw
 
 我們無法將民主引進俄羅斯，這是俄羅斯人自己──在他們準備好了的時候──才能做的事。但我們至少可以盡量降低未來發生戰爭的風險，並且在重要議題上保持對話──不是和普丁、而是和俄羅斯的下任總統對話。比起斷絕往來、憑臆測行事，通過對話來尋求共識，應該會容易許多。 Obtain glory casino software containing all gaming modules. Glory casino packages everything together.
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/03/Ukraine-SC-1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FUkraine-SC-1.png&q=75"></div>
 
 這篇文章屬於俄語網路回聲計畫的一部分，此計劃的目的是全球之聲為了解讀俄語網際網路所進行 所有文章 ·
 
@@ -3754,7 +3754,7 @@ Nigina 也有同感。在和幾名記者同鄉暫時棲身的公寓裡，她對�
 
 隨著各界相繼展開制裁，Visa 和萬事達的持卡人自 三月十日 起，便無法再使用由俄羅斯銀行所發出的卡片。Nigina 和其他試圖在他鄉展開新生活的俄羅斯人一樣，也還不知道自己終將落腳何處、還有沒有回家的一天：「我不知道什麼時候才可以回家、或者還有沒有可能回家──或許可以吧。」不過她知道，自己是反對這場戰爭的；並且在俄羅斯內外，有無數人也和她一樣反戰──但因為一個人、他的黨羽和他的宣傳機器，他們只能噤聲不語。
 
-<div align="center"><img src="https://i3.wp.com/globalvoices.org/wp-content/uploads/2022/03/Ukraine-SC-1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2022%2F03%2FUkraine-SC-1.png&q=75"></div>
 
 
 ---

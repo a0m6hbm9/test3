@@ -336,7 +336,7 @@ TikTok忽视成瘾性危害 欧盟重罚680亿元
 
 *2026-12-17 14:32｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社法兰克福17日电） 欧洲中央银行（ECB）今天一如外界预期宣布升息1码（25个基点），使基准存款利率达到2.75%，这是ECB今年最后一次升息。央行强调持续紧盯通膨压力。
 
@@ -380,7 +380,7 @@ ECB发布声明说：「始于3月的能源冲击，在过去数月显得更持�
 
 *2026-12-17 13:02｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社伦敦17日电） 英国近来能源价格下跌缓解通膨升温疑虑后，英国央行英格兰银行（BOE）今天宣布维持基准利率在4%不变，出乎外界预料。若通膨压力加剧，央行可能在明年2月政策会议决议升息。
 

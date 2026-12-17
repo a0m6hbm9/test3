@@ -2,15 +2,15 @@
 
 *2026-12-17 11:08｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/31c6a2bdea1ba48821eb1df23078e7f3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F31c6a2bdea1ba48821eb1df23078e7f3.jpg&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f0087059bf991efa07cc8b6e0327a209.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6e5d5d0bddb67b891f64337193a0e141.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6e5d5d0bddb67b891f64337193a0e141.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3a6fb3d2c31311929f0f30f9b1403a82.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3a6fb3d2c31311929f0f30f9b1403a82.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2fa47dab1986bd910029e1b826b3ff18.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2fa47dab1986bd910029e1b826b3ff18.jpg&q=75"></div>
 
 (澳門電台消息) 鄰近馬場北大馬路灘塗整治區周邊行車及行人天橋建造工程公開開標，預計明年 (2027年)第 2季動工。公共建設局共收到 7份標書，經開標程序後，所有標書獲接納，工程造價介乎 4.68億元至 4.96億元，總施工期均為 608工作天。
 
@@ -44,11 +44,11 @@
 
 *2026-12-17 21:59｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a6de914810ef6ddbb86c20083a636c0d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa6de914810ef6ddbb86c20083a636c0d.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/39fae6c00b149163936f3fc98eafddbe.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F39fae6c00b149163936f3fc98eafddbe.jpg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ca51f39b894fe7b66da104f9a61218b2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fca51f39b894fe7b66da104f9a61218b2.jpg&q=75"></div>
 
 (澳門電台消息) 澳門社會保障基金與廣州、珠海等 7個大灣區內地城市社保經辦機構聯合簽署 《關於建設“粵澳社保一窗通”專窗的聯合備忘錄》，連同已投入運作的中山及江門專窗，“粵澳社保一窗通”合共 24個專窗網點全面覆蓋大灣區內地城市，標誌粵澳社保服務對接更上一台階。
 
@@ -152,7 +152,7 @@
 
 *2026-12-14 14:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/95c71bfb93f333d58f144f04458a8556.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F95c71bfb93f333d58f144f04458a8556.png&q=75"></div>
 
 係瞓唔好定情緒警號？打破標籤快求助！
 
@@ -186,7 +186,7 @@
 
 *2026-12-17 23:42｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/23ee23eada11bc9357c06d4e0a43a2ae.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F23ee23eada11bc9357c06d4e0a43a2ae.jpg&q=75"></div>
 
 (澳門電台消息) 菲律賓參議院彈劾法庭宣布，副總統莎拉被彈劾後，莎拉律師團隊召開發布會表示，尊重彈劾法庭決定，但主張彈劾定罪門檻應基於菲律賓憲法規定的參議院全體成員的三分之二，即16票。 律師團隊表示，莎拉尚未決定下一步行動，呼籲各方保持冷靜。律師團隊還說，莎拉可能向最高法院上訴，證明參議院存在嚴重濫用裁量權行為。
 
@@ -256,7 +256,7 @@
 
 *2026-12-17 22:43｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e282a07c1d47396a53388abbf3569d51.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe282a07c1d47396a53388abbf3569d51.jpg&q=75"></div>
 
 (澳門電台消息) 日本民主黨參議員辻元清美在參議院外交防衛委員會會議上，就 1名陸上自衛隊隊員被同僚毆打死亡，追問防衛大臣小泉進次郎是否準備引咎辭職。小泉進次郎稱，他不會逃避應負的責任。
 
@@ -268,7 +268,7 @@
 
 *2026-12-17 22:17｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3675769d4d233b52da416f9651a5e42c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3675769d4d233b52da416f9651a5e42c.jpg&q=75"></div>
 
 (澳門電台消息) 國家市場監督管理總局通報，針對近日媒體反映的黑龍江省哈爾濱市屠宰銷售瀕死豬肉問題，國務院食安辦高度重視，已對事件查處掛牌督辦，責成黑龍江省徹查屠宰銷售瀕死豬肉違法違規行為，依法嚴懲重處，嚴肅追責問責，切實維護人民群眾飲食安全。農業農村部、市場監管總局已組成工作組第一時間赴當地督促指導。(黃彩嬋 林智文)
 
@@ -316,7 +316,7 @@
 
 *2026-12-17 20:47｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b9e62030f99ce4d1af9660f247605e44.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9e62030f99ce4d1af9660f247605e44.jpg&q=75"></div>
 
 (澳門電台消息) 湖南張家界法院宣判，利用 AI造謠“張家界大峽谷玻璃橋坍塌”案件，被告人犯編造、故意傳播虛假信息罪，被依法判處有期徒刑 8個月。
 

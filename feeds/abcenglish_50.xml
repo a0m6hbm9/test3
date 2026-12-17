@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T15:49:13+00:00</updated>
+  <updated>2026-12-17T16:35:12+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,9 +11,26 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/australian-fears-pike-river-mining-disaster-repeat-in-india/107514758</id>
+    <title>Australian rescuer fears Pike River mining disaster repeat in India</title>
+    <updated>2026-12-17T16:35:12+00:00</updated>
+    <author>
+      <name>Claire Campbell</name>
+    </author>
+    <content type="html"><![CDATA[<p>At least 33 bodies have been recovered from the coal mine in West Bengal but the dangerous operation to retrieve miners still trapped underground continues.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/australian-fears-pike-river-mining-disaster-repeat-in-india/107514758"/>
+    <summary>At least 33 bodies have been recovered from the coal mine in West Bengal but the dangerous operation to retrieve miners still trapped underground continues.</summary>
+    <category term="Mining Accidents and Incidents"/>
+    <published>2026-12-17T16:35:12+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-18/epstein-vote-override-veto/107514596</id>
     <title>Trump refuses to back down over Epstein bill as Congress mounts rare challenge</title>
     <updated>2026-12-17T15:49:13+00:00</updated>
+    <author>
+      <name>Thomas Morgan</name>
+    </author>
     <content type="html"><![CDATA[<p>The US president is vowing to block a measure by US congress that the constitution says cannot be stopped, setting up yet another high-stakes showdown over the deceased sex offender.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-18/epstein-vote-override-veto/107514596"/>
@@ -365,20 +382,5 @@
     <category term="Cyber Security"/>
     <category term="Health"/>
     <published>2026-12-17T05:08:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/todd-greenberg-australia-new-zealand-test-pitches/107512388</id>
-    <title>Cricket Australia boss disappointed by Perth pitch after call for less lively decks</title>
-    <updated>2026-12-17T05:00:36+00:00</updated>
-    <author>
-      <name>Jon Healy</name>
-    </author>
-    <content type="html"><![CDATA[<p>After asking curators to lean towards more batter-friendly pitches for this summer, Cricket Australia chief executive Todd Greenberg says the Perth surface was not lively enough.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/todd-greenberg-australia-new-zealand-test-pitches/107512388"/>
-    <summary>After asking curators to lean towards more batter-friendly pitches for this summer, Cricket Australia chief executive Todd Greenberg says the Perth surface was not lively enough.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-17T05:00:36+00:00</published>
   </entry>
 </feed>

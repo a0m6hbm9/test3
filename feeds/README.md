@@ -107,7 +107,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：Public domain（僅限 VOA 原創內容）及公眾
 - 轉載條件 Reuse terms：VOA 原創報導屬美國公共領域（public domain）；AP、路透社、AFP 等第三方通訊社素材除外，本轉載只轉文字。
 - 公帑資助聲明 Public-funding statement：VOA 由美國國會撥款（USAGM）資助、章程保障編輯獨立；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-17 15:04 UTC
+- 最新文章時間 Latest article：2026-12-17 12:46 UTC
 - 訂閱 Subscribe：[XML 50篇](voachinese_50.xml)｜[MD 50篇](voachinese_50.md)｜[XML 50篇高清 HD](voachinese_50_hd.xml)｜[MD 50篇高清 HD](voachinese_50_hd.md)｜[XML 100篇](voachinese_100.xml)｜[MD 100篇](voachinese_100.md)｜[XML 100篇高清 HD](voachinese_100_hd.xml)｜[MD 100篇高清 HD](voachinese_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.voacantonese.com.ico" width="20" height="20"> 美国之音粤语网 VOA Cantonese
@@ -151,7 +151,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬香港電台（RTHK）所有及公眾
 - 轉載條件 Reuse terms：香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-17 18:32 UTC
+- 最新文章時間 Latest article：2026-12-18 00:18 UTC
 - 訂閱 Subscribe：[XML 50篇](rthkch_50.xml)｜[MD 50篇](rthkch_50.md)｜[XML 50篇高清 HD](rthkch_50_hd.xml)｜[MD 50篇高清 HD](rthkch_50_hd.md)｜[XML 100篇](rthkch_100.xml)｜[MD 100篇](rthkch_100.md)｜[XML 100篇高清 HD](rthkch_100_hd.xml)｜[MD 100篇高清 HD](rthkch_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico" width="20" height="20"> RTHK English News (Hong Kong public broadcaster)
@@ -160,7 +160,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾
 - 轉載條件 Reuse terms：RTHK is Hong Kong SAR Government fully-funded public broadcaster; this feed attributes RTHK and links to originals, for information only.
 - 公帑資助聲明 Public-funding statement：RTHK is fully funded by Hong Kong taxpayers; this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-17 00:00 UTC
+- 最新文章時間 Latest article：2026-12-17 22:34 UTC
 - 訂閱 Subscribe：[XML 50篇](rthken_50.xml)｜[MD 50篇](rthken_50.md)｜[XML 50篇高清 HD](rthken_50_hd.xml)｜[MD 50篇高清 HD](rthken_50_hd.md)｜[XML 100篇](rthken_100.xml)｜[MD 100篇](rthken_100.md)｜[XML 100篇高清 HD](rthken_100_hd.xml)｜[MD 100篇高清 HD](rthken_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/news.pts.org.tw.ico" width="20" height="20"> 公視新聞網 PTS News
@@ -313,7 +313,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件 Reuse terms：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明 Public-funding statement：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-17 15:49 UTC
+- 最新文章時間 Latest article：2026-12-17 16:35 UTC
 - 訂閱 Subscribe：[XML 50篇](abcenglish_50.xml)｜[MD 50篇](abcenglish_50.md)｜[XML 50篇高清 HD](abcenglish_50_hd.xml)｜[MD 50篇高清 HD](abcenglish_50_hd.md)｜[XML 100篇](abcenglish_100.xml)｜[MD 100篇](abcenglish_100.md)｜[XML 100篇高清 HD](abcenglish_100_hd.xml)｜[MD 100篇高清 HD](abcenglish_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/cn.yna.co.kr.ico" width="20" height="20"> 韓聯社中文網 Yonhap News（韓國國家通訊社）
@@ -349,7 +349,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬新報業媒體信託（SPH Media Trust）所有
 - 轉載條件 Reuse terms：聯合早報由新加坡政府資助之新報業媒體信託出版；須註明出處 聯合早報並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：聯合早報所屬新報業媒體信託獲新加坡政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-17 22:57 UTC
+- 最新文章時間 Latest article：2026-12-18 00:28 UTC
 - 訂閱 Subscribe：[XML 50篇](zaobao_50.xml)｜[MD 50篇](zaobao_50.md)｜[XML 50篇高清 HD](zaobao_50_hd.xml)｜[MD 50篇高清 HD](zaobao_50_hd.md)｜[XML 100篇](zaobao_100.xml)｜[MD 100篇](zaobao_100.md)｜[XML 100篇高清 HD](zaobao_100_hd.xml)｜[MD 100篇高清 HD](zaobao_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.redants.sg.ico" width="20" height="20"> 紅螞蟻 RedAnts（新報業媒體信託 SPH Media）
@@ -439,7 +439,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬蒙古國家通訊社（MONTSAME）所有
 - 轉載條件 Reuse terms：蒙通社為蒙古國家通訊社（政府公帑）；須註明出處 蒙通社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：蒙通社（MONTSAME）由蒙古國政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-17 09:42 UTC
+- 最新文章時間 Latest article：2026-12-17 06:33 UTC
 - 訂閱 Subscribe：[XML 50篇](montsame_50.xml)｜[MD 50篇](montsame_50.md)｜[XML 50篇高清 HD](montsame_50_hd.xml)｜[MD 50篇高清 HD](montsame_50_hd.md)｜[XML 100篇](montsame_100.xml)｜[MD 100篇](montsame_100.md)｜[XML 100篇高清 HD](montsame_100_hd.xml)｜[MD 100篇高清 HD](montsame_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/cn.kabar.kg.ico" width="20" height="20"> 卡巴爾國家通訊社中文 Kabar（吉爾吉斯）
@@ -682,7 +682,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬 RT 中國（TV-Novosti）及公眾
 - 轉載條件 Reuse terms：RT 中國為俄羅斯聯邦政府全額資助對外媒體 TV-Novosti 旗下；須註明出處 RT 中國並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：RT 中國由俄羅斯聯邦政府公帑全額資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-17 22:50 UTC
+- 最新文章時間 Latest article：2026-12-18 00:33 UTC
 - 訂閱 Subscribe：[XML 50篇](rtchina_50.xml)｜[MD 50篇](rtchina_50.md)｜[XML 50篇高清 HD](rtchina_50_hd.xml)｜[MD 50篇高清 HD](rtchina_50_hd.md)｜[XML 100篇](rtchina_100.xml)｜[MD 100篇](rtchina_100.md)｜[XML 100篇高清 HD](rtchina_100_hd.xml)｜[MD 100篇高清 HD](rtchina_100_hd.md)
 
 ## <img src="https://external-content.duckduckgo.com/ip3/www.rfi.fr.ico" width="20" height="20"> 法廣 RFI 華語（France Médias Monde）

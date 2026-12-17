@@ -178,7 +178,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 据越通社报道，在全球经济增长放缓的背景下，越南为2027 APEC年提出了主题和三项优先事项，以提升生产率为重点，并获得各成员高度共识。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/potal-apec-2027-hon-15500-ky-su-cong-nhan-lam-viec-xuyen-le-tren-dai-cong-truong-phu-quoc-4930-289.jpg?w=1200&ssl=1&quality=75" alt="服务2027年APEC会议的工程。图自越通社"></div><p align="center"><em>服务2027年APEC会议的工程。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2Fpotal-apec-2027-hon-15500-ky-su-cong-nhan-lam-viec-xuyen-le-tren-dai-cong-truong-phu-quoc-4930-289.jpg&q=75" alt="服务2027年APEC会议的工程。图自越通社"></div><p align="center"><em>服务2027年APEC会议的工程。图自越通社</em></p>
 
 党中央总书记、国家主席苏林在美国迈阿密举行的二十国集团（G20）领导人峰会关于“增长和去监管”议题全体会议上发表讲话时明确指出，作为2027 APEC东道主，越南确定首要优先事项是通过结构性改革和改善营商环境、数字化转型与科技创新、人力资源开发以及扶持私营经济来提升生产率。这一信息是在嘉莱省归仁举行的2027年APEC非正式高官会议（ISOM）仅数日后发出的，当时各成员经济体代表就越南提出的主题和三项优先事项进行了讨论并达成高度共识。
 
@@ -188,7 +188,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 围绕这一合作重点，苏林总书记、国家主席建议推动数字经济、银发经济、太空经济、低空经济等新经济模式；增强经济体和供应链抵御各类动荡的韧性；同时保障知识畅通流动，推动安全、多元的新技术供应链，并让发展中国家深入参与。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-7322-5019.jpg?w=1200&ssl=1&quality=75" alt="potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-.jpg"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-7322-5019.jpg&q=75" alt="potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-.jpg"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-phien-thao-luan-so-2-hoi-nghi-thuong-dinh-g20-.jpg</em></p>
 
 苏林总书记、国家主席出席二十国集团（G20）领导人峰会。图自越通社
 
@@ -208,7 +208,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 据越通社报道，12月17日下午，国家主席办公厅在河内举行2026年工作总结暨2027年任务部署会议。党中央总书记、国家主席苏林出席会议并发表讲话。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/potal-tong-bi-thu-chu-tich-nuoc-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-van-phong-chu-tich-nuoc-6150-3863.jpg?w=1200&ssl=1&quality=75" alt="党中央总书记、国家主席苏林出席会议并发表讲话。图自越通社"></div><p align="center"><em>党中央总书记、国家主席苏林出席会议并发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2Fpotal-tong-bi-thu-chu-tich-nuoc-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-van-phong-chu-tich-nuoc-6150-3863.jpg&q=75" alt="党中央总书记、国家主席苏林出席会议并发表讲话。图自越通社"></div><p align="center"><em>党中央总书记、国家主席苏林出席会议并发表讲话。图自越通社</em></p>
 
 党中央总书记、国家主席苏林对国家主席办公厅党委、领导集体以及全体干部、公务员和职工出色完成2026年工作任务给予肯定，同时指出了需要解决的不足之处。他强调，2027年是加快贯彻落实党“十四大”《决议》的关键一年，要求将各项重大方针、决策制度化，及时破解组织实施过程中遇到的障碍。
 
@@ -234,7 +234,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 *2026-12-17 20:25*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/pho-thu-tuong-nguyen-van-thang-2852-2629.jpg?w=1200&ssl=1&quality=75" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪。图自《政府报》"></div><p align="center"><em>越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪。图自《政府报》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Fpho-thu-tuong-nguyen-van-thang-2852-2629.jpg&q=75" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪。图自《政府报》"></div><p align="center"><em>越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪。图自《政府报》</em></p>
 
 据越通社报道，12月17日，政府副总理阮文胜在政府驻地会见了三星（越南）公司总经理罗基洪（Na Ki Hong）。
 
@@ -258,7 +258,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 据越通社報道，12月17日下午，国会主席陈青敏在国会大厦会见了工作任期结束前来辞行拜会的联合国驻越南协调员宝琳·塔梅西斯（Pauline Tamesis）。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-1-4961-9308.jpg?w=1200&ssl=1&quality=75" alt="国会主席陈青敏会见联合国驻越南协调员宝琳·塔梅西斯"></div><p align="center"><em>国会主席陈青敏会见联合国驻越南协调员宝琳·塔梅西斯</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-1-4961-9308.jpg&q=75" alt="国会主席陈青敏会见联合国驻越南协调员宝琳·塔梅西斯"></div><p align="center"><em>国会主席陈青敏会见联合国驻越南协调员宝琳·塔梅西斯</em></p>
 
 国会主席陈青敏祝贺宝琳·塔梅西斯协调员在任期内出色完成工作任务，为联合国与越南的合作关系留下了诸多美好印记，特别是在巩固和发展越南与联合国之间互信、高效的伙伴关系方面作出了重要贡献。
 
@@ -266,7 +266,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 联合国驻越南协调员宝琳·塔梅西斯感谢国会主席陈青敏对联合国为越南社经发展所作贡献的肯定。她认为，取得这些成果离不开越南国会、政府以及有关部委对联合国驻越南各机构活动以及她本人履行常驻协调员职责给予的大力支持。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-2-9193-8811.jpg?w=1200&ssl=1&quality=75" alt="potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-2.jpg"></div><p align="center"><em>potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-2-9193-8811.jpg&q=75" alt="potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-2.jpg"></div><p align="center"><em>potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-2.jpg</em></p>
 
 会见现场。图自越通社
 
@@ -290,7 +290,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 释慧功和尚慈悲为怀，常与龙华寺护法会和善信积极护持佛寺、修缮寺院。他一向心系弱势群体，每逢盂蘭及岁暮，都会组织关怀活动，向残疾人士、病患、视障人士及孤寡长者送上慰问与援助；同时为贫困家庭捐建温情屋，每当各地发生天灾人祸，他也总是积极发动寺庙、护法会、各善信及企业单位及时伸出援手。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_17/img-6033-4720-4655.jpeg?w=1200&ssl=1&quality=75" alt="胡志明市民族与宗教厅厅长林廷胜向释慧功和尚颁发二等劳动勋章。龙华寺供图"></div><p align="center"><em>胡志明市民族与宗教厅厅长林廷胜向释慧功和尚颁发二等劳动勋章。龙华寺供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_17%2Fimg-6033-4720-4655.jpeg&q=75" alt="胡志明市民族与宗教厅厅长林廷胜向释慧功和尚颁发二等劳动勋章。龙华寺供图"></div><p align="center"><em>胡志明市民族与宗教厅厅长林廷胜向释慧功和尚颁发二等劳动勋章。龙华寺供图</em></p>
 
 尤其令人敬佩的是，2020年新冠肺炎疫情肆虐期间，面对严峻的防疫形势，他仍与各界携手投入抗疫工作，积极筹集口罩、医疗器材、防护服、检测试剂及粮食等防疫和生活物资，总值高达38亿元。更难能可贵的是，他不顾个人安危，亲自前往各地派发物资，为受困民众送去及时的关怀与温暖。
 
@@ -306,7 +306,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 *2026-12-17 21:12*
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/potal-hoi-an-ancient-town-a-renowned-world-heritage-3763730-6092-6681.jpg?w=1200&ssl=1&quality=75" alt="岘港市会安的一角。图自越通社"></div><p align="center"><em>岘港市会安的一角。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Fpotal-hoi-an-ancient-town-a-renowned-world-heritage-3763730-6092-6681.jpg&q=75" alt="岘港市会安的一角。图自越通社"></div><p align="center"><em>岘港市会安的一角。图自越通社</em></p>
 
 据越通社报道，岘港市会安入选安可达（Agoda）为新婚夫妇推荐的亚洲六大浪漫目的地。这座古镇近期也迎来了一家国际度假品牌的入驻，推出面向婚庆旅游的特色产品。
 
@@ -330,13 +330,13 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 12月17日下午，胡志明市市委举行2026年胡志明市辖区保卫党思想根基、驳斥错误及敌对观点工作的市级演练活动。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/dong-chi-nguyen-van-duoc-5907-6028.jpg?w=1200&ssl=1&quality=75" alt="阮文得同志与出席演练活动的代表。图：越勇"></div><p align="center"><em>阮文得同志与出席演练活动的代表。图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Fdong-chi-nguyen-van-duoc-5907-6028.jpg&q=75" alt="阮文得同志与出席演练活动的代表。图：越勇"></div><p align="center"><em>阮文得同志与出席演练活动的代表。图：越勇</em></p>
 
 党中央委员、胡志明市市委常务副书记、市委第35号指委会主任兼演练指挥委员会主任阮文得主持演练活动。
 
 胡志明市市委常务副书记阮文得在演练活动上发表讲话时强调，此次演练具有重要意义，旨在提升各级党委的领导、指导能力，以及各级第35号指委会的参谋和组织实施能力。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/dong-chi-nguyen-van-duoc-1-3328-801.jpg?w=1200&ssl=1&quality=75" alt="dong-chi-nguyen-van-duoc-1.jpg"></div><p align="center"><em>dong-chi-nguyen-van-duoc-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Fdong-chi-nguyen-van-duoc-1-3328-801.jpg&q=75" alt="dong-chi-nguyen-van-duoc-1.jpg"></div><p align="center"><em>dong-chi-nguyen-van-duoc-1.jpg</em></p>
 
 阮文得同志在演练上发表指导讲话。图：越勇
 
@@ -360,11 +360,11 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 12月17日，胡志明市祖国阵线及各团体党委以“民运能手——连接军民情谊”为主题隆重举行了溯源行程活动，旨在庆祝越南人民军建军82周年（1944年12月22日—2026年12月22日）暨全民国防日37周年（1989年12月22日—2026年12月22日）纪念。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/anh-dsc5173-6458-5385-5252-1131.jpeg?w=1200&ssl=1&quality=75" alt="胡志明市市委副书记阮福禄向海军第二区干部、战士及学习成绩优异的干部、战士子弟赠送慰问礼品。"></div><p align="center"><em>胡志明市市委副书记阮福禄向海军第二区干部、战士及学习成绩优异的干部、战士子弟赠送慰问礼品。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2Fanh-dsc5173-6458-5385-5252-1131.jpeg&q=75" alt="胡志明市市委副书记阮福禄向海军第二区干部、战士及学习成绩优异的干部、战士子弟赠送慰问礼品。"></div><p align="center"><em>胡志明市市委副书记阮福禄向海军第二区干部、战士及学习成绩优异的干部、战士子弟赠送慰问礼品。</em></p>
 
 党中央委员、胡志明市市委副书记、市越南祖国阵线委员会主席阮福禄，各机关、单位领导代表以及100名“民运能手”模范代表参加活动。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/1-danghuong-9020-6755-6965-9185.jpeg?w=1200&ssl=1&quality=75" alt="1-danghuong-9020-6755.jpeg"></div><p align="center"><em>1-danghuong-9020-6755.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2F1-danghuong-9020-6755-6965-9185.jpeg&q=75" alt="1-danghuong-9020-6755.jpeg"></div><p align="center"><em>1-danghuong-9020-6755.jpeg</em></p>
 
 ﻿与会代表在武氏六烈士英雄纪念碑前敬香。
 
@@ -372,7 +372,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 随后，代表团已前往明淡山历史遗迹区敬香，实地参观了解当地军民的光荣革命斗争传统。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/2-npl-3089-3610-2367-2009.jpeg?w=1200&ssl=1&quality=75" alt="2- npl-3089-3610.jpeg"></div><p align="center"><em>2- npl-3089-3610.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2F2-npl-3089-3610-2367-2009.jpeg&q=75" alt="2- npl-3089-3610.jpeg"></div><p align="center"><em>2- npl-3089-3610.jpeg</em></p>
 
 ﻿胡志明市市委副书记阮福禄在武氏六烈士英雄纪念碑前敬香。
 
@@ -380,7 +380,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 阮福禄同志在交流活动上致辞时，重温了胡志明主席关于“民运能手工作做得好，一切事情都能成功”的教诲。他建议各位代表继续深入基层、贴近群众，认真倾听并尊重人民群众的意见；大力推广优秀模式与高效做法，使民运工作真正成为紧密连接党、政府、人民群众与武装力量的坚实桥梁。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/3-dsc5154-6404-7741-892-8265.jpeg?w=1200&ssl=1&quality=75" alt="3-dsc5154-6404-7741.jpeg"></div><p align="center"><em>3-dsc5154-6404-7741.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2F3-dsc5154-6404-7741-892-8265.jpeg&q=75" alt="3-dsc5154-6404-7741.jpeg"></div><p align="center"><em>3-dsc5154-6404-7741.jpeg</em></p>
 
 ﻿胡志明市代表团捐赠2亿元，辅助该营升级改造学习与生活室。
 
@@ -396,7 +396,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 据越通社报道，12月17日上午，越日创新空间（Viet Nam - Japan Innovation Hub）在河内和乐高科技园区的国家创新中心（NIC）正式启用，为两国企业、科研人员和技术合作伙伴搭建合作平台，共同开展技术研发、测试和成果商业化。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/potal-ket-noi-doi-moi-sang-tao-viet-nam-nhat-ban-2026-1-8578-7885.jpg?w=1200&ssl=1&quality=75" alt="各位代表在国家创新中心（NIC）举行越南—日本创新空间（Viet Nam - Japan Innovation Hub）启动仪式。图：越通社"></div><p align="center"><em>各位代表在国家创新中心（NIC）举行越南—日本创新空间（Viet Nam - Japan Innovation Hub）启动仪式。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2Fpotal-ket-noi-doi-moi-sang-tao-viet-nam-nhat-ban-2026-1-8578-7885.jpg&q=75" alt="各位代表在国家创新中心（NIC）举行越南—日本创新空间（Viet Nam - Japan Innovation Hub）启动仪式。图：越通社"></div><p align="center"><em>各位代表在国家创新中心（NIC）举行越南—日本创新空间（Viet Nam - Japan Innovation Hub）启动仪式。图：越通社</em></p>
 
 该空间是在日本政府资助、联合国开发计划署（UNDP）与国家创新中心联合实施的“提升国家创新中心创新支持能力”项目框架下建设的，包括人工智能与机械实验室（AI & Mechanics Lab）和无人机原型制作与测试实验室（UAV Prototype Lab），为技术研发和测试提供基础设施。
 
@@ -406,7 +406,7 @@ G20是全球经济治理的重要平台，各成员国通过这一机制加强�
 
 联合国开发计划署驻越南副常驻代表弗朗切斯卡·纳尔迪尼（Francesca Nardini）指出，企业创新和提升竞争力离不开知识、技术、资金及合作伙伴的支持。联合国开发计划署希望继续与越南合作，完善创新生态系统，推动越日商业合作，助力实现可持续发展目标。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/potal-ket-noi-doi-moi-sang-tao-viet-nam-nhat-ban-2026-2-9303-3951.jpg?w=1200&ssl=1&quality=75" alt="potal-ket-noi-doi-moi-sang-tao-viet-nam-nhat-ban-2026-2.jpg"></div><p align="center"><em>potal-ket-noi-doi-moi-sang-tao-viet-nam-nhat-ban-2026-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2Fpotal-ket-noi-doi-moi-sang-tao-viet-nam-nhat-ban-2026-2-9303-3951.jpg&q=75" alt="potal-ket-noi-doi-moi-sang-tao-viet-nam-nhat-ban-2026-2.jpg"></div><p align="center"><em>potal-ket-noi-doi-moi-sang-tao-viet-nam-nhat-ban-2026-2.jpg</em></p>
 
 国家创新中心副主任黄忠孝。图自越通社
 
@@ -540,7 +540,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 他们包括高文荣（46岁，实际负责公司经营管理）、丁文俊、范氏蓉、刘文成、刘明通和陈文强。其中，高文荣已被暂时羁押，其余5人被禁止离开居住地。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/khoi-to-6-nguoi-mua-ban-hoa-don-665-ty-dong-6359-7278.jpg?w=1200&ssl=1&quality=75" alt="khoi-to-6-nguoi-mua-ban-hoa-don-665-ty-dong.jpg"></div><p align="center"><em>khoi-to-6-nguoi-mua-ban-hoa-don-665-ty-dong.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Fkhoi-to-6-nguoi-mua-ban-hoa-don-665-ty-dong-6359-7278.jpg&q=75" alt="khoi-to-6-nguoi-mua-ban-hoa-don-665-ty-dong.jpg"></div><p align="center"><em>khoi-to-6-nguoi-mua-ban-hoa-don-665-ty-dong.jpg</em></p>
 
 胡志明市公安机关起诉并羁押高文荣。图：胡志明市公安
 
@@ -550,7 +550,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 按照高文荣的指示，丁文俊联系刘文成，提出购买虚开发票。刘文成利用自己名下的企业法人资格，并雇用陈文强以名义负责人身份注册另外5家公司开具发票。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/khoi-to-6-nguoi-mua-ban-hoa-don-665-ty-dong-1-5405-9032.jpg?w=1200&ssl=1&quality=75" alt="khoi-to-6-nguoi-mua-ban-hoa-don-665-ty-dong-1.jpg"></div><p align="center"><em>khoi-to-6-nguoi-mua-ban-hoa-don-665-ty-dong-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Fkhoi-to-6-nguoi-mua-ban-hoa-don-665-ty-dong-1-5405-9032.jpg&q=75" alt="khoi-to-6-nguoi-mua-ban-hoa-don-665-ty-dong-1.jpg"></div><p align="center"><em>khoi-to-6-nguoi-mua-ban-hoa-don-665-ty-dong-1.jpg</em></p>
 
 公安力量查获的涉案物证。图：胡志明市公安
 
@@ -628,7 +628,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 按行政区域统计（不包括正式劳动者和武装力量人员），168个坊、乡和特区中，有144个的健康检查覆盖率达到95%以上；21个地方处于80%至95%之间。目前仅有3个地方的覆盖率低于80%，分别为富盛坊（69.2%）、平洲乡（71.6%）和芹耶乡（74.9%）。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_17/1000009957-522-3116-5859-6209.jpg?w=1200&ssl=1&quality=75" alt="黎文越医院医生为居民进行健康检查（图片：医院供图）"></div><p align="center"><em>黎文越医院医生为居民进行健康检查（图片：医院供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_17%2F1000009957-522-3116-5859-6209.jpg&q=75" alt="黎文越医院医生为居民进行健康检查（图片：医院供图）"></div><p align="center"><em>黎文越医院医生为居民进行健康检查（图片：医院供图）</em></p>
 
 胡志明市卫生厅厅长曾志尚副教授、博士、医生表示，在今年剩余的两周内，卫生部门将同步实施三大重点措施，力争实现100%居民接受健康检查的目标。其中包括：确保工作进度和专业质量，要求各医疗机构主动与大学、职业教育机构及企业密切配合，按照计划组织健康检查，确保检查安全和专业质量。
 
@@ -810,7 +810,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 12月17日，胡志明市公安厅通报称，通过掌握基层治安动态，平治东坊公安机关与刑警科配合对平治东坊2号乡路一间住房进行行政检查时，发现一名2013年出生的女童全身有多处烫伤及淤青伤痕。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/hanh-ha-nguoi-khac-tphcm-1-9632-8608-3080-5089.jpg?w=1200&ssl=1&quality=75" alt="公安机关对相关涉案人进行甄别审查，进一步厘清各自涉案情节。图：胡志明市公安机关提供"></div><p align="center"><em>公安机关对相关涉案人进行甄别审查，进一步厘清各自涉案情节。图：胡志明市公安机关提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2Fhanh-ha-nguoi-khac-tphcm-1-9632-8608-3080-5089.jpg&q=75" alt="公安机关对相关涉案人进行甄别审查，进一步厘清各自涉案情节。图：胡志明市公安机关提供"></div><p align="center"><em>公安机关对相关涉案人进行甄别审查，进一步厘清各自涉案情节。图：胡志明市公安机关提供</em></p>
 
 职能力量迅速将受害女童送往医院急救，并将当时在屋内的相关人带回公安机关录案。
 
@@ -832,7 +832,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 12月17日，胡志明市公安厅在政兴坊公共服务供应中心举行了面向毒品犯罪高风险群体的政策宣传、普及、职业指导与就业盛会。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/anh-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-01-410-7254-2375-6530.jpg?w=1200&ssl=1&quality=75" alt="胡志明市公安厅在现场展示各类非法吸食毒品工具。图：阮新"></div><p align="center"><em>胡志明市公安厅在现场展示各类非法吸食毒品工具。图：阮新</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2Fanh-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-01-410-7254-2375-6530.jpg&q=75" alt="胡志明市公安厅在现场展示各类非法吸食毒品工具。图：阮新"></div><p align="center"><em>胡志明市公安厅在现场展示各类非法吸食毒品工具。图：阮新</em></p>
 
 斯次活动得到了各厅、部门、团体、职技培训单位以及约30家企业的积极配合与参与。
 
@@ -840,7 +840,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 截至2026年12月4日，全市共有9483名处于戒毒康复后管理阶段的人、2529名瘾君子以及1231名非法使用毒品的人。其中，缺乏就业岗位、缺少职业技能、缺乏生产经营启动资金以及自卑心理，是阻碍他们重返社会的主要障碍。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457-7130-7288.jpg?w=1200&ssl=1&quality=75" alt="1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457.jpg"></div><p align="center"><em>1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2F1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457-7130-7288.jpg&q=75" alt="1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457.jpg"></div><p align="center"><em>1-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-0-252-3457.jpg</em></p>
 
 胡志明市公安厅举办就业盛会，为戒毒康复者提供辅助条件。图：阮新
 
@@ -852,7 +852,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 此外，胡志明市社会政策银行也在现场提供信贷咨询，详细指导相关人按照政府总理2026年3月3日颁布的关于戒毒康复者信贷辅助政策的第08号《决定》办理贷款手续与审核申请条件。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297-1802-1232.jpg?w=1200&ssl=1&quality=75" alt="2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297.jpg"></div><p align="center"><em>2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2F2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297-1802-1232.jpg&q=75" alt="2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297.jpg"></div><p align="center"><em>2-cung-tao-sinh-ke-ho-tro-nguoi-tai-hoa-nhap-tu-co-so-5467-8297.jpg</em></p>
 
 ﻿众多回归社会者在现场了解职业培训与求职就业机会。图：阮新
 
@@ -870,7 +870,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 12月17日上午，越南胡志明市佛教教会理事会举行2026年佛事工作总结会议，部署2027年活动方向，以及迎接国家主席一等劳动勋章。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/trao-huan-chuong-ld-4374-7169.jpg?w=1200&ssl=1&quality=75" alt="胡志明市民族与宗教厅厅长林廷胜向越南胡志明市佛教教会理事会集体颁发国家主席授予的一等劳动勋章。图：秋怀"></div><p align="center"><em>胡志明市民族与宗教厅厅长林廷胜向越南胡志明市佛教教会理事会集体颁发国家主席授予的一等劳动勋章。图：秋怀</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Ftrao-huan-chuong-ld-4374-7169.jpg&q=75" alt="胡志明市民族与宗教厅厅长林廷胜向越南胡志明市佛教教会理事会集体颁发国家主席授予的一等劳动勋章。图：秋怀"></div><p align="center"><em>胡志明市民族与宗教厅厅长林廷胜向越南胡志明市佛教教会理事会集体颁发国家主席授予的一等劳动勋章。图：秋怀</em></p>
 
 胡志明市民族与宗教厅厅长林廷胜在会上致辞时，充分肯定市内各位高僧大德、佛教教会理事会以及僧尼、佛教徒在2026年所作出的贡献。
 
@@ -882,7 +882,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 此外，各宗教场所应继续做好社会民生工作，大力推动建设胡志明文化空间。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/trao-huan-chuong-ld-1-6955-5646.jpg?w=1200&ssl=1&quality=75" alt="trao-huan-chuong-LD-1.jpg"></div><p align="center"><em>trao-huan-chuong-LD-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Ftrao-huan-chuong-ld-1-6955-5646.jpg&q=75" alt="trao-huan-chuong-LD-1.jpg"></div><p align="center"><em>trao-huan-chuong-LD-1.jpg</em></p>
 
 释丽庄和尚在会议开幕式上致辞。图：秋怀
 
@@ -890,11 +890,11 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 值此，另有1名个人获颁二等劳动勋章，2名个人获颁民族大团结勋章，3名个人获政府总理奖状。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/trao-huan-chuong-ld-2-8385-1391.jpg?w=1200&ssl=1&quality=75" alt="trao-huan-chuong-LD-2.jpg"></div><p align="center"><em>trao-huan-chuong-LD-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Ftrao-huan-chuong-ld-2-8385-1391.jpg&q=75" alt="trao-huan-chuong-LD-2.jpg"></div><p align="center"><em>trao-huan-chuong-LD-2.jpg</em></p>
 
 僧尼、佛教徒出席会议。图：越勇
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_17/trao-huan-chuong-ld-3-5253-4699.jpg?w=1200&ssl=1&quality=75" alt="trao-huan-chuong-LD-3.jpg"></div><p align="center"><em>trao-huan-chuong-LD-3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_17%2Ftrao-huan-chuong-ld-3-5253-4699.jpg&q=75" alt="trao-huan-chuong-LD-3.jpg"></div><p align="center"><em>trao-huan-chuong-LD-3.jpg</em></p>
 
 胡志明市民族与宗教厅厅长林廷胜向永严寺住持释青峰上座颁发政府总理奖状。图：越勇
 
@@ -908,7 +908,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 12月17日，越南胡志明市国际金融中心（VIFC-HCMC）运营机构与胡志明市日本商会（JCCH）举行会晤，就该中心的发展方向、运行机制及合作机遇进行信息通报与交流。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_17/2-385-2452-1518-2647.jpg?w=1200&ssl=1&quality=75" alt="胡志明市人委会副主席、越南胡志明市国际金融中心运营机构主席张明辉武在工作会议上发言。图：廷余"></div><p align="center"><em>胡志明市人委会副主席、越南胡志明市国际金融中心运营机构主席张明辉武在工作会议上发言。图：廷余</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_17%2F2-385-2452-1518-2647.jpg&q=75" alt="胡志明市人委会副主席、越南胡志明市国际金融中心运营机构主席张明辉武在工作会议上发言。图：廷余"></div><p align="center"><em>胡志明市人委会副主席、越南胡志明市国际金融中心运营机构主席张明辉武在工作会议上发言。图：廷余</em></p>
 
 胡志明市人委会副主席、越南胡志明市国际金融中心运营机构主席张明辉武在会上致辞时表示，此次会晤旨在全面介绍相关信息、解答疑问，并认真倾听日本企业界围绕参与越南胡志明市国际金融中心建设运营所提出的意见与建议。
 
@@ -932,7 +932,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 12月17日，胡志明市隆长坊公安机关与有关单位配合，调查导致T.M.K.（20岁）死亡的火灾原因。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8993-8745-8950.jpeg?w=1200&ssl=1&quality=75" alt="Xa_hoi"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8993-8745-8950.jpeg&q=75" alt="Xa_hoi"></div><p align="center"><em>Xa_hoi</em></p>
 
 隆长坊火灾现场。图片：建文
 
@@ -940,7 +940,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 居民发现火情后立即呼救，并尝试灭火，但未能成功。火势迅速蔓延至邻近房屋。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8992-9910-9773.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8992-9910-9773.jpeg&q=75"></div>
 
 南康居民区发生火灾的临时住房。图片：建文
 
@@ -958,7 +958,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 12月17日上午，由党中央委员、胡志明市市委副书记、市越南祖国阵线委员会主席阮福禄率领的胡志明市市委、市人民议会、市人委会及市越南祖国阵线委员会代表团走访巴地主教府（胡志明市巴地坊）并祝贺圣诞节。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8989-3570-5515.jpeg?w=1200&ssl=1&quality=75" alt="Xa_hoi"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8989-3570-5515.jpeg&q=75" alt="Xa_hoi"></div><p align="center"><em>Xa_hoi</em></p>
 
 市委副书记阮福禄在巴地主教府与阮鸿山主教及各位神父亲切交谈。
 
@@ -966,7 +966,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 走访巴地教区主教阮鸿山及各位神父时，阮福禄同志表示，市领导走访宗教场所及宗教界代表人士并致以节日祝贺，体现了市委、市政府对各宗教信众的责任、关怀、尊重与密切联系。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8990-2173-9733.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8990-2173-9733.jpeg&q=75"></div>
 
 市委副书记阮福禄代表市领导向阮鸿山主教及各位神父祝贺圣诞节。
 
@@ -974,7 +974,7 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 阮福禄副书记希望阮鸿山主教及各位神父继续动员天主教教友发扬团结精神，做到爱国爱教，积极参与社区公益活动，共同建设文明、现代、情义的胡志明市。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_17/img-8991-9168-2124.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_17%2Fimg-8991-9168-2124.jpeg&q=75"></div>
 
 .胡志明市市委、市人民议会、市人委会及市越南祖国阵线委员会工作代表团走访巴地主教府，向阮鸿山主教及各位神父祝贺圣诞节。
 
@@ -1152,7 +1152,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 胡志明市人委会刚向胡志明市教育与培训厅以及各坊、乡、特区人委会发文，通知本市教育与培训部门2027年丁未年春节放假安排。
 
-<div align="center"><img src="https://i3.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_17/z7480231961056-2bc0058d9b25e397ec2233c31c21c5ff-7183-4021-439-4973.jpg?w=1200&ssl=1&quality=75" alt="胡志明市滨城坊阮攸初中学校学生了解传统春节。资料图"></div><p align="center"><em>胡志明市滨城坊阮攸初中学校学生了解传统春节。资料图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_17%2Fz7480231961056-2bc0058d9b25e397ec2233c31c21c5ff-7183-4021-439-4973.jpg&q=75" alt="胡志明市滨城坊阮攸初中学校学生了解传统春节。资料图"></div><p align="center"><em>胡志明市滨城坊阮攸初中学校学生了解传统春节。资料图</em></p>
 
 据此，胡志明市人委会同意胡志明市教育与培训厅关于全市幼儿园、普通教育及成人教育机构儿童、学生、学员、职工和劳工2027年丁未年春节放假时间的建议。
 

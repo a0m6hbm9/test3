@@ -8,26 +8,6 @@
 
 公众也可以上网提交对明年的愿望，获选寄语将在滨海湾一带展示。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：跨年倒数、滨海湾、Marina Bay、countdown
 
 
@@ -46,7 +26,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美国商务部长卢特尼克。（图：路透社）"></div><p align="center"><em>美国商务部长卢特尼克。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_234515.png%3Fitok%3DGWA5DiQd&q=75" alt="美国商务部长卢特尼克。（图：路透社）"></div><p align="center"><em>美国商务部长卢特尼克。（图：路透社）</em></p>
 
 美国商务部长卢特尼克在参议院接受质询时强调，走私行为难以杜绝，并预料中国籍婚外情对象黄乐很快会被起诉。
 
@@ -55,36 +35,6 @@
 卢特尼克也表示，他预计英伟达总裁黄仁勋过去的一名中国籍婚外情对象黄乐将“很快、很快”受到起诉。这名女子涉嫌为中国情报部门效力。
 
 ，而超速国际被指将英伟达的高端晶片转运到中国。
-
-卢特尼克被指无视其他政府官员发出关于英伟达同新加坡企业超速国际之间有联系的警告
-
-美国纽约州总检察长调查英伟达 关注黄仁勋与中国女商人关系
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797485158-image.jpg?w=1200&ssl=1&quality=75" alt="美国纽约州总检察长调查英伟达 关注黄仁勋与中国女商人关系"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/0712nvidia.jpg?w=1200&ssl=1&quality=75" alt="纽约州总检察长对英伟达展开调查"></div><p align="center"><em>纽约州总检察长对英伟达展开调查</em></p>
-
-黄仁勋国会闭门听证再爆料 承认与斯洛文尼亚籍女子有染
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612jensen.jpeg?w=1200&ssl=1&quality=75" alt="黄仁勋国会闭门听证再爆料 承认与斯洛文尼亚籍女子有染"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：卢特尼克、黄仁勋婚外情、黄仁勋、Jensen Huang、Alice Huang、英伟达、NVIDIA、黄乐
 
@@ -104,29 +54,9 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/28/istock-176060450.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F28%2Fistock-176060450.jpg%3Fitok%3DT1UGEf7T&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 警方在全岛展开为期两个星期的反诈骗执法行动，共有239人因涉嫌参与诈骗或充当钱骡，正在协助警方调查。调查显示，他们涉及超过649起诈骗案，受害者据报共损失约330万元。 警方今天（17日）发文告说，网络指挥处和七个警署的警员在12月3日至16日展开联合执法行动。共有151名男子和88名女子协助调查，年龄介于16岁至79岁。他们涉嫌欺骗、洗钱或无照提供支付服务。 有关案件主要包括电子商务诈骗、网络钓鱼诈骗、求职诈骗、冒充政府官员诈骗及投资诈骗。 欺骗罪一旦罪成，可被判坐牢最长十年及罚款；洗钱罪一旦罪成，可被判坐牢最长十年、罚款最高50万元，或两者兼施。 无照经营支付服务业务者一旦罪成，可被判罚款最高12万5000元、坐牢最长三年，或两者兼施。 警方指出，诈骗分子、诈骗团伙成员或招募人员将面对至少六下、最多24下的强制鞭刑。 协助诈骗分子清洗诈骗所得、提供手机SIM卡或Singpass登录资料的钱骡，则可能被判最多12下鞭刑。 警方提醒，任何被发现与这类罪案有关的人士都将被追究责任。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：新加坡警察部队、SPF、钱骡、money mules、诈骗、scam
 
@@ -146,7 +76,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="一个犯罪集团被指利用移民与关卡局网上更改住址服务的系统漏洞，盗用他人Singpass账户，非法获利近66万4000元，总洗钱金额更高达150万元。（图：CNA/Jeremy Long）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2021%2F11%2F08%2Fstatecourt8.jpg%3Fitok%3DQuCKJkrk&q=75" alt="一个犯罪集团被指利用移民与关卡局网上更改住址服务的系统漏洞，盗用他人Singpass账户，非法获利近66万4000元，总洗钱金额更高达150万元。（图：CNA/Jeremy Long）"></div>
 
 一个犯罪集团被指利用移民与关卡局网上更改住址服务的系统漏洞，盗用他人Singpass账户，非法获利近66万4000元，总洗钱金额更高达150万元。（图：CNA/Jeremy Long）
 
@@ -180,24 +110,6 @@
 
 法官认为，刑罚必须反映被告罪行的严重程度，并起到阻吓作用，最终判处他坐牢约八年九个月。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：移民关卡局、Immigration & Checkpoints Authority、singpass、洗钱
 
 
@@ -218,7 +130,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web_5.png?w=1200&ssl=1&quality=75" alt="示意图。（图：共同社）"></div><p align="center"><em>示意图。（图：共同社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_5.png%3Fitok%3D-JL94xrT&q=75" alt="示意图。（图：共同社）"></div><p align="center"><em>示意图。（图：共同社）</em></p>
 
 日本东京可能在来临的星期天（ 20 日）迎来今年冬季的首场降雪。
 
@@ -242,26 +154,6 @@
 
 Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地区的内陆和山区尤其可能因降雪而出现交通受阻的情况，并敦促居民在周末来临之际关注最新天气信息。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：日本、Japan、东京、Tokyo、冬季、winter temperature、降雪、snow
 
 
@@ -282,7 +174,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F17%2F2025-10-17_18h04_46.png%3Fitok%3Dz2n5jSYN&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 英国政府研拟推出新指引，建议家长不要给 11 岁以下的孩童使用智慧型手机。
 
@@ -297,24 +189,6 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 在英格兰，政府已发布指导，鼓励学校在整个上学日禁止使用手机，这与全球趋势一致。
 
 联合国教科文组织今年 3 月发布的《全球教育监测报告》显示，全球超过一半国家已对校园使用手机实施全国性限制，高于 2023 年的不到四分之一。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：英国、United Kingdom、孩童、children、智慧型手机、smartphone
 
@@ -334,7 +208,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web_4.png?w=1200&ssl=1&quality=75" alt="越南南部一支旅游快速反应队近日协助一个来自马来西亚的家庭，追回误付给当地德士司机的多余车资。（图：Tuoi Tre News）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_4.png%3Fitok%3D-nTl7_qq&q=75" alt="越南南部一支旅游快速反应队近日协助一个来自马来西亚的家庭，追回误付给当地德士司机的多余车资。（图：Tuoi Tre News）"></div>
 
 越南南部一支旅游快速反应队近日协助一个来自马来西亚的家庭，追回误付给当地德士司机的多余车资。（图：Tuoi Tre News）
 
@@ -349,26 +223,6 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 报道指出，这支旅游快速反应队于今年 2 月成立，全天候受理游客的投诉和通报，并根据情况及时派员到现场提供协助，协调解决涉及价格、服务质量、公共安全与秩序，以及游客安全等问题。
 
 今年以来，富国已接待近 1000 万人次的游客，其中包括 240 多万人次的国际游客，旅游收入超过 55 万亿越南盾（约 27 亿 4120 万新元）。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：越南、Vietnam、旅游、马来西亚、Malaysia、车资
 
@@ -388,7 +242,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/durian.jpeg?w=1200&ssl=1&quality=75" alt="中央医院寻找第二型糖尿病志愿者吃榴梿，探讨吃榴梿对人体的影响。（图：iStock/Thai Liang Lim）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fdurian.jpeg%3Fitok%3DK-KcsTgI&q=75" alt="中央医院寻找第二型糖尿病志愿者吃榴梿，探讨吃榴梿对人体的影响。（图：iStock/Thai Liang Lim）"></div>
 
 中央医院寻找第二型糖尿病志愿者吃榴梿，探讨吃榴梿对人体的影响。（图：iStock/Thai Liang Lim）
 
@@ -408,26 +262,6 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 “如果因为两个星期的测试，结果导致糖尿病的病情变严重，那么谁来负责？”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：新加坡中央医院、糖尿病患者、榴梿
 
 
@@ -446,7 +280,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="马国首相安华。（图：马新社）"></div><p align="center"><em>马国首相安华。（图：马新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_230138.png%3Fitok%3DeseM9bk4&q=75" alt="马国首相安华。（图：马新社）"></div><p align="center"><em>马国首相安华。（图：马新社）</em></p>
 
 马来西亚首相安华指有人企图推翻政府，但因未获得多数支持而失败。受访学者和时事评论员认为，安华选择公开谈及倒政府风波，除了安抚支持者，也意在向企图倒政府的人士发出警告。不过，随着全国大选临近，类似的政治风波依然还会持续。
 
@@ -458,7 +292,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 胡逸山说：“我想，这种企图成立新政府，或者（要安华下台）促成举行新一届大选的做法，还是会持续下去。”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_231313.png?w=1200&ssl=1&quality=75" alt="马国首相安华（中）出席全国公共服务改革大会。（图：马新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_231313.png%3Fitok%3DiO3TtHdU&q=75" alt="马国首相安华（中）出席全国公共服务改革大会。（图：马新社）"></div>
 
 马国首相安华（中）出席全国公共服务改革大会。（图：马新社）
 
@@ -474,7 +308,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 他说，从柔佛、马六甲、森美兰和砂拉越的州选成绩，加上去年的沙巴州选成绩来看，选民对国阵和希盟的支持已出现两极化现象，部分族群和地区倾向希盟，另一部分则倾向国阵与国盟合作。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/27/istock-1441548558.jpg?w=1200&ssl=1&quality=75" alt="马国国阵党旗。（图：iStock）"></div><p align="center"><em>马国国阵党旗。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F27%2Fistock-1441548558.jpg%3Fitok%3DZfz3X2ie&q=75" alt="马国国阵党旗。（图：iStock）"></div><p align="center"><em>马国国阵党旗。（图：iStock）</em></p>
 
 戴子豪分析，安华此次公开揭露有人企图推翻政府，可能是在影射巫统两天前召开的内部会议，而有关会议或许曾讨论撤回对安华支持的事宜。
 
@@ -488,7 +322,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 胡逸山则指出，如果东马政党的支持确实是安华政府得以继续运作的原因，这进一步凸显东马在马国政坛的地位日益重要，尤其是在维持政局稳定方面。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_231100.png?w=1200&ssl=1&quality=75" alt="公正党巴西古当国会议员哈山卡林。（图：公正党官网）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_231100.png%3Fitok%3D3KlHdsTs&q=75" alt="公正党巴西古当国会议员哈山卡林。（图：公正党官网）"></div>
 
 公正党巴西古当国会议员哈山卡林。（图：公正党官网）
 
@@ -503,24 +337,6 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 对于提前举行大选的可能性，胡逸山认为，安华政府的任期只剩大约一年，现在举行大选或等到一年后才举行大选，结果其实不会有太大差别。
 
 他预计，来届全国大选，各政党可能选择与志同道合的政党合作，也可能各自上阵，待选举结果出炉后，再以各自赢得的国会议席作为谈判筹码，商讨如何组织下一届联合政府。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：安华、戳穿屋顶、Tebuk Atap、推翻
 
@@ -546,26 +362,6 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 
 人工智能公司OpenAI称这是公司至今见到在技术层面上，最复杂的骗局。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：人工智能、招聘、recruitment
 
 
@@ -584,7 +380,7 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/state-court-file_3.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fstate-court-file_3.jpg%3Fitok%3DU7o8LIoa&q=75" alt="四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）"></div>
 
 四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）
 
@@ -612,26 +408,6 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 在申请出入境准证时作出虚假申报者，一旦罪成可被判罚款最高4000元、监禁最长一年，或两者兼施。有关准证也可能被取消或撤销。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：移民与关卡局、签证、虚假申报、false declaration、visa
 
 
@@ -650,7 +426,7 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/sbs_bus_captain.jpeg?w=1200&ssl=1&quality=75" alt="新捷运的女巴士车长被乘客袭击。（图：fb/新捷运）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3DD-uSUrvo&q=75" alt="新捷运的女巴士车长被乘客袭击。（图：fb/新捷运）"></div>
 
 新捷运的女巴士车长被乘客袭击。（图：fb/新捷运）
 
@@ -678,26 +454,6 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 “公共交通工作人员载送我们上班、上学，以及回家与家人团聚。他们也理应能够平安回家，与自己的家人团聚。”
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：新捷运、巴士车长、送院、萧振祥
 
 
@@ -718,26 +474,6 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 新加坡旅游局预计，明年到访的旅客人数和旅游消费将实现温和增长，休闲娱乐活动将是推动旅游业长期增长的关键。 不过当局也说，随着国际活动主办权的竞争加剧，加上旅客喜好日趋多元化，要继续维持旅游业的增长势头，可能变得更具挑战性。 从美国歌坛天后泰勒丝、女神卡卡，到近来的韩国人气男团防弹少年团。在本地举行的这些演唱会，吸引世界各地歌迷到访狮城。 但争办大型活动竞争日益激烈，如何满足旅客多元化需求是一大挑战。 新加坡旅游局休闲旅游活动署长郭特伊说：“我们必须在全年策划丰富多元的活动，让新加坡一整年都充满活力，让旅客不只是为了大型标志性活动而来。在这些活动之外，也有充分的理由到访新加坡。” 旅游局也为明年策划多项大型活动，包括日本流行音乐组合YOASOBI在东南亚的唯一一站演出，以及迈克尔杰克逊音乐剧的区域首演等。 不过旅游局表示，看重的不只是门票收入，还包括旅客在周边商品、餐饮，以及其他体验活动方面的消费。 当局预计，休闲娱乐活动将助力我国在2040年前，将年旅游消费额提高到470亿至500亿元。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：新加坡旅游局、taylor swift、BTS、BTS THE CITY ARIRANG SINGAPORE
 
 
@@ -756,7 +492,7 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jefferey.jpeg?w=1200&ssl=1&quality=75" alt="交通部长萧振祥11月到访伦敦和曼彻斯特，考察当地的电动巴士车队。（图：领英/萧振祥）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjefferey.jpeg%3Fitok%3DWevVZbE7&q=75" alt="交通部长萧振祥11月到访伦敦和曼彻斯特，考察当地的电动巴士车队。（图：领英/萧振祥）"></div>
 
 交通部长萧振祥11月到访伦敦和曼彻斯特，考察当地的电动巴士车队。（图：领英/萧振祥）
 
@@ -784,26 +520,6 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 其他网民也纷纷留言提供各种建议，其中一名网民认为，如果与地铁线路重叠的巴士服务客流量有所下降，或许交通部可以考虑将这些巴士服务改为快捷巴士服务，而不是直接取消有关路线。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：交通部长萧振祥、公共交通、亏本经营
 
 
@@ -827,26 +543,6 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 裕廊东Jem的罗敏申百货将在8月底结束营业。
 
 百货公司罗敏申（Robinsons）负责会员奖励计划的一家第三方供应商，发生网络安全事故。部分顾客的个人资料，包括姓名、电邮地址、手机号码，以及订单信息等可能泄露。不过公司表示，顾客的支付以及财务资料没有受到影响。 罗敏申今天（17日）发电邮通知顾客，负责管理公司会员奖励计划的第三方服务供应商Yotpo，在本月11日通知公司指，可能遭到未经授权的访问涉及顾客资料，并在13日证实发生资料外泄事件。 根据评估以及目前掌握的信息，可能受影响的顾客资料包括全名、电邮地址、手机号码，以及订单和商品详情等。 罗敏申表示，公司和Yotpo都未储存顾客的付款或财务资料，因此这类资料不受影响。截至发出通知时，公司未发现顾客资料遭滥用的迹象。 罗敏申也指出，事件发生在Yotpo的系统内，公司的官方网站及内部系统并未受到影响。Yotpo则在发现事件后立即启动应急程序。 公司说：“Yotpo已经停用受影响的访问权限，并在整个系统中实施额外安全措施等。他们也在外部网络安全专家的协助下，控制住未经授权的访问活动，预计不会再发生进一步的未经授权访问。” 罗敏申提醒顾客，不法分子可能利用受影响的个人资料，冒充罗敏申、旗下R List会员奖励计划或其他机构行骗。 “这些诈骗手法可能包括发送与会员积分、奖励、促销优惠、送货或账户更新有关的虚假电邮或简讯，诱骗顾客点击恶意链接、透露个人或财务资料，或进行未经授权的付款。 公司呼吁顾客对于类似的可疑讯息保持警惕。 个人资料保护委员会（PDPC）回复《8视界新闻网》询问时表示，已知悉罗敏申海外服务供应商发生的资料外泄事件，并正联系相关方面，以了解更多详情。 新加坡网络安全局受询时也证实已知悉有关事件，并已向罗敏申提供补救措施方面的建议。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 
 ---
@@ -891,26 +587,6 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 根据《关税法令》，买卖、运送、储存或持有漏税香烟等行为均属严重罪行。一旦罪成，违例者可被判罚款最高相当于逃缴关税和消费税总额的40倍，或坐牢最长六年，或两者兼施。
 
 移民与关卡局和关税局表示，将继续紧密合作，打击走私漏税香烟和其他违禁品的活动。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：樟宜机场、走私漏税香烟、移民与关卡局、新加坡关税局
 
@@ -960,26 +636,6 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 涉及这类罪行的国民服役人员也将面对纪律处分，包括可能在军事法庭面对提控。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：国防部、MINDEF、内政部、Ministry of Home Affairs、俄乌战争、Russia、Ukraine
 
 
@@ -1022,34 +678,6 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 个人资料保护委员会表示，当局已知悉这起资料外泄事故，并已联系公司，以获取更多信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_140848.png%3Fitok%3Dy4l6hTiD&q=75" alt="曾兄弟旅游集团发生资料外泄事件 约8万名顾客受影响"></div><p align="center"><em>曾兄弟旅游集团发生资料外泄事件 约8万名顾客受影响</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fmusic_retailer_swee_lee.png%3Fitok%3DAvgUOxnd&q=75" alt="乐器零售商Swee Lee服务供应商数据外泄 顾客个资遭第三方下载"></div><p align="center"><em>乐器零售商Swee Lee服务供应商数据外泄 顾客个资遭第三方下载</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F03%2Fistock-2275428989.jpg%3Fitok%3DXroNhRnz&q=75" alt="樟宜机场发生网安事故 约170万乘客护照资料外泄"></div><p align="center"><em>樟宜机场发生网安事故 约170万乘客护照资料外泄</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：啤酒、网络安全事故、个人资料外泄、cybersecurity、Asia Pacific Breweries Singapore (APB)
 
 
@@ -1068,7 +696,7 @@ Rapid KL称，已交内部安全团队审查和监控，并呼吁受害者报警
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web_1.png?w=1200&ssl=1&quality=75" alt="马来西亚吉隆坡一名年轻男子被指在地铁上遭邻座男子不断触摸大腿，还被捏大腿。（图：中国报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_1.png%3Fitok%3DLvqeXGNz&q=75" alt="马来西亚吉隆坡一名年轻男子被指在地铁上遭邻座男子不断触摸大腿，还被捏大腿。（图：中国报）"></div>
 
 马来西亚吉隆坡一名年轻男子被指在地铁上遭邻座男子不断触摸大腿，还被捏大腿。（图：中国报）
 
@@ -1102,26 +730,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 有多名网民留言称，涉事男子患有自闭症。《8视界新闻网》已向有关机构查询，以进一步了解情况。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：马来西亚、Malaysia、吉隆坡、Kuala Lumpur、地铁、性骚扰、sexual harassment、惯犯
 
 
@@ -1140,7 +748,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web.png?w=1200&ssl=1&quality=75" alt="马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb.png%3Fitok%3DIKdMFaGu&q=75" alt="马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）"></div>
 
 马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）
 
@@ -1163,26 +771,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 消防队分别来自斗亚兰、亚庇和兵南邦消防局等，并获得亚庇市政厅（ DBKK ）和民防部队人员协助。
 
 报道也指，这是该市的垃圾填埋场自 2024 年以来第三次重大火灾。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：马来西亚、Malaysia、沙巴、Sabah、垃圾填埋场、Landfill、火患、fire
 
@@ -1212,26 +800,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 莎拉并未出席今天（17日）的弹劾程序。她否认有任何不当行为，并形容这场弹劾审讯是“政治迫害”。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：弹劾案、菲律宾副总统莎拉、impeachment
 
 
@@ -1250,7 +818,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/jb.jpg?w=1200&ssl=1&quality=75" alt="28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fjb.jpg%3Fitok%3D7oCmIllO&q=75" alt="28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）"></div>
 
 28名违规者因乱丢垃圾而被判履行社区服务令。（图：柔佛州固体废料管理及公共卫生机构）
 
@@ -1275,26 +843,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 未遵守社区服务令者，可被罚款2000至1万令吉（约622至3110新元）。
 
 再纳菲特里提醒公众遵守相关法令，切勿轻视在公共场所乱丢垃圾的行为，尤其是随手丢弃烟蒂。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：柔佛、johor、乱丢垃圾、履行、社区服务
 
@@ -1328,26 +876,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 根据国际特赦组织印尼分会的数据，截至去年，印尼有超过500名死囚。去年有68人被判死刑，今年上半年则至少有14人，大部分涉及毒品罪行。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：印尼国会、死囚、处决
 
 
@@ -1366,7 +894,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_153854.png?w=1200&ssl=1&quality=75" alt="马国吉隆坡。（图：法新社）"></div><p align="center"><em>马国吉隆坡。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_153854.png%3Fitok%3D5flQa1tx&q=75" alt="马国吉隆坡。（图：法新社）"></div><p align="center"><em>马国吉隆坡。（图：法新社）</em></p>
 
 在来临的圣诞节期间，以及明年农历新年和开斋节期间，开车经过马来西亚大道收费闸门的驾车人士，将能享有50%的过路费折扣。
 
@@ -1377,26 +905,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 不过，从新加坡驾车入境马国的人士须注意，圣诞节过路费折扣不适用于苏丹依斯干达大厦和丹绒古邦的国际边境收费站。
 
 预计，马国政府将耗资3860万令吉，或约1200万新元，提供佳节期间的过路费折扣。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：马国大道、highway、圣诞节、农历新年、开斋节、折扣
 
@@ -1418,26 +926,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 马来西亚首相安华证实，近日确实有人企图通过所谓“戳穿屋顶”（Tebuk Atap）的方式推翻政府，但有关行动因未获得多数支持而失败。《星洲日报》报道，安华今天（17日）为全国公共服务改革大会主持开幕时指出，政府仍拥有人民赋予的委托，也还有约一年的任期，他不解为何有人企图在这个时候推翻政府。安华说，几天前再次有人企图通过“戳穿屋顶”的方式推翻政府，所幸有关政党内的大多数人都不认同这项行动。他也质疑，有关人士究竟是不认同政府推行的政策，认为政府未能充分落实施政议程，还是单纯为了争夺政权。安华说：“我们已经辛勤工作，历经各种曲折，究竟为何要推翻政府？”他指出，有关人士至今未交代企图推翻政府的原因。他强调，现任政府仍拥有人民赋予的委托，可继续推行施政议程及国家改革工作。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：马来西亚、Malaysia、推翻政府、戳穿屋顶、Tebuk Atap、安华、Anwar
 
 
@@ -1456,7 +944,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/sabah.jpg?w=1200&ssl=1&quality=75" alt="洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsabah.jpg%3Fitok%3DRQ1Ef6NS&q=75" alt="洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）"></div>
 
 洪瑜顺曾涉及沙巴历来最大宗毒品案。（图：星洲日报）
 
@@ -1483,34 +971,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 另一方面，早前在印度尼西亚落网的大卫乌丁，今天早上已从雅加达被押返马国。
 
 基于安全考量，警方没有安排他通过一般入境通道，而是直接从机场停机坪将他带走，押往警区总部接受调查。
-
-大卫乌丁今天中午被押往沙亚南法庭，警方申请延扣他六天至本月22日，以协助调查
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_194934.png?w=1200&ssl=1&quality=75" alt="马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方"></div><p align="center"><em>马国空军运毒案主嫌落网 印尼警方移交大卫乌丁给马国警方</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/whatsapp-image-2026-12-07-at-15.23.33-1.jpeg?w=1200&ssl=1&quality=75" alt="涉空军运毒案主脑印尼落网 料近期移交马国警方"></div><p align="center"><em>涉空军运毒案主脑印尼落网 料近期移交马国警方</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/10/32ad0c64-277f-46c8-991b-adcc46496379.png?w=1200&ssl=1&quality=75" alt="涉空军运毒案主脑印尼落网 安华：将引渡回国"></div><p align="center"><em>涉空军运毒案主脑印尼落网 安华：将引渡回国</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：空军运毒、马来西亚、Malaysia、大毒枭、下属
 
@@ -1544,26 +1004,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 检讨结果也显示，当局有必要提升扫描设备以侦测毒品和非金属物质，在闭路电视监控系统中运用人工智能分析技术，进行人工检查，以及加强各机构之间的管理协调和情报共享。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：走私毒品、drug trafficking、drugs、马来西亚
 
 
@@ -1584,7 +1024,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_123613.png?w=1200&ssl=1&quality=75" alt="印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_123613.png%3Fitok%3D9CtFbSQN&q=75" alt="印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）"></div>
 
 印尼外交部公民保护司司长亨妮·哈米达。（图：安塔拉通讯社）
 
@@ -1599,26 +1039,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 印尼驻俄罗斯和乌克兰的外交机构，目前正收集疑似卷入俄乌战争的印尼公民的资料。
 
 亨妮强调，印尼驻外大使馆随时准备协助任何希望离开俄罗斯军队回国的公民。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：雇佣兵、Soldier、俄乌战争、印尼
 
@@ -1650,26 +1070,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 工会则表示若政府单方面决定搬迁，他们将发动罢工。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：抗议活动、韩国央行、首尔、世宗市
 
 
@@ -1699,26 +1099,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 中国外交部发言人郭嘉昆说：“中方敦促美方尊重市场经济规律，停止泛化国家安全概念，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。”
 
 有议员表示法案将保护美国消费者，以及美国汽车行业免受中国汽车竞争。不过专家表示由于中国汽车品牌在美国市场的直接业务规模不大，而在美国销售的中国制造车型也十分有限，新措施短期内不太可能产生重大影响。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：美国参议院、中国汽车、US Senate、美国市场
 
@@ -1766,26 +1146,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 涉事煤矿运营者东部煤田有限公司与 Innovative Mining Projects 暂未对指控置评。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：印度、India、煤矿场、coal mine、爆炸、blasts
 
 
@@ -1818,26 +1178,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 吉布提位于非洲之角，地处非洲与阿拉伯半岛交汇处，并同具有重要战略意义的曼德海峡（Bab el-Mandeb Strait）毗邻。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：吉布提、油轮、起火、获救、djibouti
 
 
@@ -1867,26 +1207,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 美国国会众议院已安排在美国东部时间今天（17日）上午9点，也就是新加坡时间今晚10点举行表决，寻求推翻特朗普的否决决定。
 
 有关法案早前在众议院以419票对4票获得通过，并在参议院获得一致通过。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：特朗普、爱泼斯坦、Donald Trump、Jeffrey Epstein、否决权
 
@@ -1923,26 +1243,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 荷兰大型零售集团Ahold Delhaize上个月也遭遇网络攻击，导致旗下广受欢迎的连锁超市Albert Heijn出现货架空置的情况。
 
 这起事件凸显网络攻击除了可能造成个人资料外泄，也可能影响企业的供应链、物流配送和日常营运。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：资料外泄、网络攻击、人工智能、data breach
 
@@ -1982,26 +1282,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 英国则在10月推出名为“做好准备”（Be Ready）的宣传运动，鼓励各家各户储备应急物资，以应对基本服务中断的情况。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：网络攻击事件、必需品、cyberattacks、stockpile
 
 
@@ -2038,26 +1318,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 澳洲警方正调查这起网络攻击事件，并追查是否有犯罪集团使用人工智能工具犯案。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：伍尔沃斯、Woolworths、网络攻击、缺货
 
 
@@ -2089,26 +1349,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 鸿海表示，因这起案件已进入司法程序，现阶段不便进一步说明，但目前营运一切正常，并未受此事件影响。
 
 据报道，当地警方接获通报，指鸿海集团旗下鸿佰科技新竹湖口厂疑似有员工在半年内偷偷运走上百片英伟达晶片，初步估计涉及金额超过新台币万元（约万新元）。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：台湾、Taiwan、鸿海集团、鸿佰科技、英伟达、晶片、中国、China、香港、Hong Kong
 
@@ -2166,26 +1406,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 目前，武汉儿童医院的专科护理团队也通过远程指导，为当地医护人员提供技术支援，持续跟进男婴的康复情况。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：中国、wuhan、早产儿、先天性疾病、手术
 
 
@@ -2222,26 +1442,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 香港今年头11个月，共接到345起资料外泄事故的通报，年比增加53%。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：个资外泄、personal information、information leaking、网络攻击、香港
 
 
@@ -2267,26 +1467,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
 
 外交部另外三名发言人是：新闻司司长毛宁，以及副司长林剑和郭嘉昆。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：华春莹、新闻发言人、外交部、中国
 
@@ -2368,26 +1548,6 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 她坦言，三姐妹过去过于关注自己的生活和家庭，忽略了母亲的处境。她们不禁反思，如果当年能更坚决地劝母亲转行，并为她提供更稳定的经济支持，这场悲剧是否就有可能避免。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：性工作、卖淫、勒毙、单亲妈妈、中国
 
 
@@ -2425,26 +1585,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 检方指，广州华多通过上述方式控制欢聚集团，再通过新加坡的 JOYY 公司辗转投资 6 家公司，最终由注册在英属维京群岛的 TF 公司入主 SHOPLINE 。
 
 检方今天以涉嫌违反《两岸人民关系条例》为由，起诉两名台湾籍总经理叶力维和徐向纬，以及商线科技、先科技和乔富三家公司，同时通缉李婷等四人。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：台湾、Taiwan、起诉、中国、china investor
 
@@ -2486,26 +1626,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 李祥兵目前已抵达泰国寻人，并准备向中国驻泰国大使馆寻求协助。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：河北、中国、China、Hebei
 
 
@@ -2535,26 +1655,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 另外，黄金交易所正研究如何以更低成本、更短时间，将黄金运往中国大陆提炼和提纯，再运回香港出售。
 
 张德熙也建议政府兴建大型黄金储存设施，让更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：黄金、Gold、Hong Kong、香港
 
@@ -2604,26 +1704,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 双方明天（ 16 日）将举行一日城市论坛，预计签署协议，推动时尚行业及交通领域的合作。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：中国、China、台湾、Taiwan、上海、Shanghai、论坛、forum
 
 
@@ -2658,26 +1738,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 这名人士坦言，选举结束后，国民党的资金几乎已经耗尽。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：国民党、财务困境、薪水、郑丽文
 
 
@@ -2709,26 +1769,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 案件经过52天审讯后，陪审团一致裁定邝球和蔡天凤的前大伯邝港杰，并以七比一的多数票，裁定前夫邝港智罪成。
 
 法官随后判处三人终身监禁。三人也承认阻止合法埋葬尸体罪，分别被判监禁三年九个月到七年。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：名媛蔡天凤碎尸案、谋杀罪、Murder、上诉、香港
 
@@ -2772,26 +1812,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 当酮体在血液中大量积聚，导致血液酸性增加，就可能引发酮症酸中毒。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：中国、china、女子、减肥、注射、中毒
 
 
@@ -2810,29 +1830,9 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/istock-502642453.jpg?w=1200&ssl=1&quality=75" alt="本地三大银行。（图：iStock）"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fistock-502642453.jpg%3Fitok%3Dyv_S-zzS&q=75" alt="本地三大银行。（图：iStock）"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
 
 本地三大银行股今天（17日）齐齐走低，全日跌幅均超过2%，其中星展集团股价更是七个月来，首次跌破60元关口。本地三大银行股自11月以来均明显回落，今天进一步下跌。星展集团股价早盘一度跌至58.90元，午后跌幅有所收窄，最终收报59.56元，全日下跌1.24元或2.04%。华侨银行股价早盘一度跌至24.14元，午后有所回升，但随后再次走低，最终收报24.18元，下跌0.57元或2.30%，是三家本地银行中跌幅最大的。大华银行股价早盘一度低见33.10元左右，随后小幅回升，闭市报33.25元，下跌0.75元或2.21%。本地股市今天也整体走低，海峡时报指数闭市报4687.85点，下跌66.95点，跌幅达1.41%。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：大华银行、UOB、华侨银行、OCBC、星展银行、DBS
 
@@ -2870,26 +1870,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 international oil price
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：油价下跌、international oil price、consumer spending、US .消费开支
 
 
@@ -2926,26 +1906,6 @@ international oil price
 
 分析认为，这可能拖慢美国这一季的经济增长。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：美国商业活动、business activity、放缓、美国
 
 
@@ -2969,26 +1929,6 @@ international oil price
 道琼斯工商指数涨203点，报4万7916点；标准与普尔500指数升高81点，报6974点；反映科技股走势的纳斯达克指数上扬342点，报2万3449点。
 
 交易员说，半导体类股走强，以及美国总统特朗普向中国国家主席习近平表示，美国愿意对华出口更多晶片，带动科技股上涨，支持股市回升。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：股票、stock market、科技股、华尔街股市
 
@@ -3023,26 +1963,6 @@ international oil price
 另一方面，新元兑令吉的汇率，也从12月初的3.235令吉高位回落，目前徘徊在3.20令吉左右。
 
 ，新元兑令吉本月再次走高，一度创下逾一年来的新高。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：新币、SGD、人民币、Renminbi、USD、美元、ringgit、马币
 
@@ -3082,26 +2002,6 @@ international oil price
 
 她指出，系统性风险可能有限，但银行将面临融资交易减少及手续费收入下滑的冲击，而数据中心业务对业绩的巨大贡献，短期内恐怕难以完全由其他业务填补。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：华侨银行、星展银行、大华银行、晶片出口
 
 
@@ -3129,26 +2029,6 @@ international oil price
 《纽约时报》引述知情人士的消息说，黄仁勋在上一轮的闭门听证会上承认，同更多外籍女子有染，其中包括一名台湾人。不过，《路透社》报道，目前还无法证实这个消息。
 
 有分析师认为，黄仁勋继续担任英伟达首席执行官的可能性正日益降低。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：英伟达、NVIDIA、股价、shares
 
@@ -3180,26 +2060,6 @@ international oil price
 
 交易员说，市场对经济增长放缓和能源需求下降的担忧，抵消了中东航运面临的威胁，导致油价下跌。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：油价、原油价格、oil prices
 
 
@@ -3225,26 +2085,6 @@ international oil price
 交易员说，原油价格下跌，拖累能源股走低。
 
 此外，云端服务供应商甲骨文（Oracle）的收入预测超越预期，促使公司股价猛涨将近10%，未能带动受挫科技股的买盘，加上市场对人工智能投资回报的广泛担忧依然存在，使股市面对下行压力。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：stock market、全球股市、华尔街股市、美国
 
@@ -3276,26 +2116,6 @@ international oil price
 
 Producer Price Index
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：美国、生产物价、United States、Producer Price Index
 
 
@@ -3321,26 +2141,6 @@ Producer Price Index
 道琼斯工商指数下滑494点，报4万8500点；标准与普尔500指数跌82点，报6985点；反映科技股走势的纳斯达克指数滑落279点，报2万3309点。
 
 交易员说，晶片和人工智能相关类股上星期遭遇抛售后，仍面临下行压力；市场对人工智能投资热潮的担忧，以及联邦储备局加息的预期，也使市场处于守势，影响了股市的表现。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：stock market、全球股市、华尔街股市、美国
 
@@ -3390,26 +2190,6 @@ Producer Price Index
 
 他预计，澳洲央行将在较长一段时间内维持利率不变，直到明年第四季才会启动降息。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：新元、澳元、澳大利亚、SGD、AUD、Australia
 
 
@@ -3428,26 +2208,6 @@ Producer Price Index
 
 利物浦以4比2，击退伯恩茅斯，晋升四强。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：English League Cup、英格兰足球联赛杯、crystal palace、Sunderland A.F.C.
 
 
@@ -3462,26 +2222,6 @@ Producer Price Index
 
 西班牙甲组足球联赛消息：西班牙人和塞尔塔以1比1，打成平手。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：西班牙甲组足球联赛、Spanish La Liga、Espanyol
 
 
@@ -3495,26 +2235,6 @@ Producer Price Index
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_085229.png%3Fitok%3DhaaNCdnX&q=75" alt="亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）"></div>
 
 亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：Atalanta、意大利甲组足球联赛、Italian Serie A
 
@@ -3532,26 +2252,6 @@ Producer Price Index
 
 English Premier League
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：英超、英格兰超级足球联赛、English Premier League、Hull City、Tottenham
 
 
@@ -3565,26 +2265,6 @@ English Premier League
 马德里竞技队遭巴伦西亚以2比2逼和。（图：路透社）
 
 西班牙甲组足球联赛消息：马德里竞技队遭巴伦西亚以2比2逼和。拉科鲁尼亚以1比1，踢和毕尔巴鄂。皇家社会以2比0，击败赫塔费。皇家马德里队以5比0，轻取奥萨苏纳。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：西班牙甲组足球联赛、La Liga、西班牙马德里竞技队、巴伦西亚、Atlético Madrid、Valencia
 
@@ -3600,26 +2280,6 @@ English Premier League
 
 意大利甲组足球联赛消息：拉齐奥以2比1，击败罗马。国际米兰遭都灵以3比3逼和。帕尔马以1比0，击退菲奥伦蒂那。那波利和体育米兰以1比1，打成平手。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：意大利甲组足球联赛、拉齐奥、Lazio、罗马、Roma
 
 
@@ -3633,26 +2293,6 @@ English Premier League
 拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。（图：路透社）
 
 德国甲组足球联赛消息：拜仁慕尼黑在客场以1比3，败给霍芬海姆，遭遇本赛季德甲联赛首场败仗，在积分榜上的排名滑落到第四。美因茨以1比4，惨败给弗赖堡。不来梅以0比3，输给莱沃库森。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：德国甲组足球联赛、拜仁慕尼黑、霍芬海姆、Bayern Munich、Bundesliga、Hoffenheim
 
@@ -3670,26 +2310,6 @@ English Premier League
 
 English Premier League
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：英格兰超级足球联赛、English Premier League、EPL、阿申纳、伯恩茅斯
 
 
@@ -3699,32 +2319,6 @@ English Premier League
 *2026-12-13 12:49｜8world*
 
 英格兰超级足球联赛消息：曼彻斯特市队以3比3，踢和切尔西。利物浦和利兹联队互交白卷。富勒姆以0比2，不敌布伦特福德。伊普斯维奇以0比3，败给纽卡斯尔。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F2026-12-12t200004z_365694144_up1emcc1hdjn1_rtrmadp_3_soccer-england-mci-che.jpg%3Fitok%3DLl5GZ-mb&q=75" alt="曼彻斯特市队以3比3，踢和切尔西。（图：路透社）"></div>
-
-曼彻斯特市队以3比3，踢和切尔西。（图：路透社）
-
-English Premier League
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：英格兰超级足球联赛、EPL、English Premier League
 
@@ -3766,26 +2360,6 @@ English Premier League
 
 另外，马来西亚羽毛球总会长扎富睿也呼吁外界尊重苏伟译的隐私，避免过多追问细节。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：Soh Wooi Yik、苏伟译、退役、羽球、马来西亚、Malaysia
 
 
@@ -3809,26 +2383,6 @@ English Premier League
 英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。（图：路透社）
 
 欧洲杯足球联赛消息：英格兰伯恩茅斯在第六轮比赛中爆冷，以2比3败给捷克比尔森胜利队，终结五连胜，从积分榜榜首滑落到第四位。客场作战的意大利尤文图斯则以5比1，狂胜以色列贝尔谢巴工人队，跃升榜首。德国莱沃库森以4比0，气走土耳其贝西克塔斯。葡萄牙本菲卡以6比1，轻取希腊OFI克里特。意大利体育米兰以3比0，击败英格兰桑德兰。比利时安德莱赫特以1比4，不敌德国霍芬海姆。波兰比亚韦斯托克雅盖隆队以2比2，同英格兰水晶宫打成平手。法国马赛也以1比1，同西班牙塞尔塔握手言和。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
 
 標籤：欧洲杯足球联赛、UEFA Europa League、伯恩茅斯、比尔森胜利
 
@@ -3858,26 +2412,6 @@ English Premier League
 
 女子单打方面，赛会头号种子、日本的山口茜以21比17、21比12，直落两局战胜印度的前世界冠军辛德胡，和同样取得二连胜的中国选手陈雨菲一起提前出线，两人明天将争夺小组盟主资格。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797521128-image.jpg?w=1200&ssl=1&quality=75" alt="261217_woodlands custom widens lane"></div><p align="center"><em>261217_woodlands custom widens lane</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797509720-image.jpg?w=1200&ssl=1&quality=75" alt="261217_man smuggle 4 birds into Singapore"></div><p align="center"><em>261217_man smuggle 4 birds into Singapore</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797505210-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/photo_1_-_the_saf_court_martial_centre_at_kranji_camp_ii.jpg?w=1200&ssl=1&quality=75" alt="服役期间擅离职守赴乌参战 本地男子遭判监三年半"></div><p align="center"><em>服役期间擅离职守赴乌参战 本地男子遭判监三年半</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美商务部长称晶片走私难以杜绝 黄乐料很快被起诉"></div><p align="center"><em>美商务部长称晶片走私难以杜绝 黄乐料很快被起诉</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_230138.png?w=1200&ssl=1&quality=75" alt="安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演"></div><p align="center"><em>安华公开指有人企图推翻政府 学者：类似政治风波恐陆续上演</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/1797330325-image.jpg?w=1200&ssl=1&quality=75" alt="前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立"></div><p align="center"><em>前线追踪 | 八年坚持到峇淡岛做义工 助弱势少年自立</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月"></div><p align="center"><em>用移民局系统漏洞盗Singpass 犯罪集团31岁主谋判监八年九个月</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="英国研拟建议家长 勿让11岁以下孩童使用智能手机"></div><p align="center"><em>英国研拟建议家长 勿让11岁以下孩童使用智能手机</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/vlcsnap-2026-12-17-22h09m12s221.png?w=1200&ssl=1&quality=75" alt="狮城有约 | 电动车陷价格战 汽车业下一步拼什么？"></div><p align="center"><em>狮城有约 | 电动车陷价格战 汽车业下一步拼什么？</em></p>
-
 標籤：世界羽毛球联合会年终总决赛、叻斯亚·森、安东森、Lakshya Sen
 
 
@@ -3895,8 +2429,6 @@ English Premier League
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
 
 （综合讯）温岚时隔10年推出全新华语专辑《特有．种》，今天（17日）举行发片记者会，除了首度演唱新歌《去远方走走》，也首度完整分享今年5月因败血症休克、一度入住加护病房（ICU）长达11天的惊险经历。经历生死关头后，她更加珍惜身边的人，也大方认定男友雷诺是可以托付终身的对象。
 
@@ -3923,12 +2455,6 @@ English Premier League
 她透露，妈妈不时催婚，每次被催婚，她就送妈妈一只狗转移注意力。妈妈甚至希望她至少生一个孩子，她则幽默回应：“我自己就是小孩了。”
 
 温岚坦言，目前还没有做好当妈妈的准备，也没有冻卵，希望一切顺其自然。身边有朋友48岁仍能自然怀孕，也让她对未来保有期待，笑称希望能在停经前实现生育愿望。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 ---
 
@@ -3959,8 +2485,6 @@ English Premier League
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
 
 （综合讯）香港TVB“万千星辉颁奖典礼2026”昨天（16日）公布16个奖项的10强入围名单。已故资深演员许绍雄凭生前最后一部剧集《正义女神》入围“最佳男配角”，女儿 许惠菁 得知消息后，感性发文为亡父拉票，盼爸爸再获演技肯定！
 
@@ -3996,12 +2520,6 @@ English Premier League
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F13%2F20260313_ent_themis.jpg%3Fitok%3D8N_Zf7VL&q=75" alt="佘诗曼化身法官守护公义，许绍雄遗作《正义女神》3月16日上线"></div><p align="center"><em>佘诗曼化身法官守护公义，许绍雄遗作《正义女神》3月16日上线</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
 ---
 
 ---
@@ -4035,8 +2553,6 @@ English Premier League
 ---
 
 温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div>
 
 许绍雄遗作入围TVB“最佳男配角”，女儿发文拉票！
 
@@ -4078,12 +2594,6 @@ View this post on Instagram
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_ent_jay-chou-1.jpg%3Fitok%3DOnSqsYb0&q=75" alt="周杰伦网球赛拿亚军 幽默怪球拍：借别人的打不顺手啦"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
 
 圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
@@ -4120,8 +2630,6 @@ View this post on Instagram
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg%3Fitok%3DUncG5jDl&q=75" alt="（图：艺人社交媒体）"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
@@ -4147,12 +2655,6 @@ View this post on Instagram
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 ---
 
@@ -4186,8 +2688,6 @@ Dominic McLaughlin、Arabella Stanton和Alastair Stout分别饰演“Harry Potte
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
-
 “麻瓜们”，准备好一起重返魔法世界了吗？
 
 HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣诞节全球首播，全新一代魔法“铁三角”也正式亮相。最新曝光的预告片中，3名小演员互动自然又有默契，让不少网友对新版剧集充满期待。
@@ -4213,12 +2713,6 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F11%2F20250611_ent_harrypotter.jpg%3Fitok%3DuXRDKSuy&q=75" alt="“Harry Potter”原创剧集再公开9位角色演员名单！"></div><p align="center"><em>“Harry Potter”原创剧集再公开9位角色演员名单！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F31%2F20250531_ent_harrypotter.jpg%3Fitok%3Dwergqyoy&q=75" alt="“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！"></div><p align="center"><em>“Harry Potter”剧集3主角出炉，J. K. Rowling这样评价！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 ---
 
@@ -4250,8 +2744,6 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3D805JfpGM&q=75"></div>
 
 （综合讯）韩国天团 BTS（防弹少年团）今天（17日）正式在狮城开唱 ，成员趁着演出前的空档四处趴趴走，从品尝美食到逛街、欣赏艺术展，尽情体验本地风情。继早前有成员被拍到光顾韩国餐馆后，J-Hope和V昨天又被粉丝目击在滨海湾金沙逛街，晚上更与Jungkook一同现身老巴刹吃沙爹，让巧遇偶像的粉丝惊喜不已！
@@ -4275,12 +2767,6 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 ---
 
@@ -4312,8 +2798,6 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_byeon-woo-seok_01.jpg%3Fitok%3DGKEyq_fG&q=75"></div>
 
 （综合讯） 韩国男星边佑锡2024年凭韩剧“Lovely Runner”（《背着善宰跑》）爆红，人气急升的同时，却也频频遭到网络酸民散布不实消息及恶意攻击。所属经纪公司BARO Entertainment今天（17日）公开最新法律行动进展，透露部分涉嫌发布恶意帖文的网友已被移送检察机关，相关刑事程序正在进行中，公司更强硬表态，绝不接受任何和解或宽恕！
@@ -4339,12 +2823,6 @@ BARO Entertainment透过官方声明表示，为了保护边佑锡的权益，�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F10%2F20260810_ent_twice-jeongyeon_01_0.jpg%3Fitok%3DxVDllUYb&q=75" alt="TWICE定延证实不续约JYP！将成为边佑锡师妹"></div><p align="center"><em>TWICE定延证实不续约JYP！将成为边佑锡师妹</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F30%2F20260630_ent_byeon-woo-seok_01.jpg%3Fitok%3DOwSEt5ED&q=75" alt="共度浪漫之夜！边佑锡9月举办粉丝见面会 “The Secret Library”"></div><p align="center"><em>共度浪漫之夜！边佑锡9月举办粉丝见面会 “The Secret Library”</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 ---
 
@@ -4379,8 +2857,6 @@ BARO Entertainment透过官方声明表示，为了保护边佑锡的权益，�
 ---
 
 温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div>
 
 许绍雄遗作入围TVB“最佳男配角”，女儿发文拉票！
 
@@ -4428,12 +2904,6 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F03%2F20261103_ls_lifetips_quiz-when-the_bills-are-sent-ti-you_01.png%3Fitok%3DhEs1G4Jv&q=75" alt="买单时，你会看一眼总额就付钱，还是仔细核对明细？"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
 
 圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
@@ -4462,8 +2932,6 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 材料：木薯/500g番薯/400g小西米/100g清水/1300ml椰糖/130g盐/半茶匙椰奶/200ml淡奶/200ml做法：1. 木薯去皮，彻底清除外皮及表面的粉红色或紫色部分，切成大小均匀的小块。2. 番薯去皮，切成适中的滚刀块。3. 小西米用清水快速冲洗，沥干备用。4. 锅中加入清水，放入木薯块，开大火煮至沸腾后，转中小火继续煮约20分钟。加入番薯块，继续煮至木薯完全熟透、番薯软糯。5. 将小西米加入锅中，轻轻搅拌，避免西米沉底粘锅。继续煮约10分钟，期间适当搅拌。当西米外层逐渐透明、中心只剩少许白点时，即可关火。盖上锅盖焖约5分钟至西米熟透。6. 加入椰糖，再加入盐，轻轻搅拌，让椰糖完全融化。7. 倒入椰奶，再加入淡奶，轻轻搅拌均匀。转小火加热，让各种味道充分融合，加热至锅边微微冒小泡即可。8. 刚煮好的木薯甜汤可即刻享用。冷吃的话，可放凉后装入密封容器，冷藏保存。享用前加入少许冷开水或冰块调整浓稠度，即可。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261517_ls_food_cassava-and-sweet-potato-sago-dessert-with-coconut-milk-recipe.jpeg%3Fitok%3DbpnFMwFK&q=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
@@ -4481,12 +2949,6 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_food_traditional-mung-bean-dessert-recipe.jpeg%3Fitok%3DE91gICKJ&q=75" alt="食谱：传统绿豆爽"></div><p align="center"><em>食谱：传统绿豆爽</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ls_food_sea-coconut-longan-snow-fungus-and-lotus-seed-dessert-recipe.jpeg%3Fitok%3DGIrjlJ8B&q=75" alt="食谱：海底椰龙眼雪耳莲子"></div><p align="center"><em>食谱：海底椰龙眼雪耳莲子</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 ---
 
@@ -4521,8 +2983,6 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 ---
 
 温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div>
 
 许绍雄遗作入围TVB“最佳男配角”，女儿发文拉票！
 
@@ -4559,12 +3019,6 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 71岁林青霞淡妆游会昌戏剧小镇！粉丝高呼“我爱你”，她亲切回应融化全场
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F09%2F20260609_ent_brigitte-lin-1.jpg%3Fitok%3DH-NfUBzG&q=75" alt="71岁林青霞淡妆游会昌戏剧小镇！粉丝高呼“我爱你”，她亲切回应融化全场"></div>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
 
@@ -4604,8 +3058,6 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div>
-
 许绍雄遗作入围TVB“最佳男配角”，女儿发文拉票！
 
 上次连球都没碰到……周杰伦再获澳网邀请，发文问网友：该不该再战？
@@ -4623,12 +3075,6 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 视频曝光后，不少网友纷纷称赞张诚元的热心举动，留言大赞：“人帅心也善”、“真的太有正义感了。”
 
 另一方面，也有网友怒批乱丢烟蒂的行为缺乏公德心，指出干枯落叶本就容易起火，随手丢弃未熄灭的烟蒂，可能因一时疏忽酿成严重火灾。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
 
@@ -4666,8 +3112,6 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3DAtH-sDVJ&q=75"></div>
 
 ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备准备好了吗？还没入手官方荧光棒的粉丝，现在动动手指就能轻松搞定！
@@ -4695,12 +3139,6 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 ---
 
@@ -4733,8 +3171,6 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -4786,12 +3222,6 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
 ---
 
 ---
@@ -4821,8 +3251,6 @@ Denis Villeneuve延续系列震撼影像风格，沙漠战争与沙虫场面仍�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -4872,12 +3300,6 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F20%2F20240420_ent_dune2_10.jpeg%3Fitok%3DZSU6mTC0&q=75" alt="【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说"></div><p align="center"><em>【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
 ---
 
 ---
@@ -4908,8 +3330,6 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F17%2F20260917_ent_onceuponatimeinthemiddleeast_03.jpg%3Fitok%3DzMYBf1vw&q=75" alt="20260917 ent onceuponatimeinthemiddleeast 03"></div><p align="center"><em>20260917 ent onceuponatimeinthemiddleeast 03</em></p>
 
 （综合讯）美国影艺学院于美西时间昨天（15日）公布第99届奥斯卡金像奖12个奖项的初选名单，其中备受瞩目的“最佳国际影片”15强正式出炉。由名导文牧野执导、沈腾与蒋奇明主演的《欢迎来龙餐馆》成功突围，成为本届15强中唯一一部华语电影。由本地导演 陈哲艺 执导、代表新加坡角逐该奖项的《 我们不是陌生人 》，则遗憾止步。
@@ -4929,12 +3349,6 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F17%2F20260917_ent_onceuponatimeinthemiddleeast_02.jpg%3Fitok%3DGotGlcLE&q=75" alt="20260917 ent onceuponatimeinthemiddleeast 02"></div><p align="center"><em>20260917 ent onceuponatimeinthemiddleeast 02</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F15%2F20261015_ent_once-upon-a-time-me_01.jpg%3Fitok%3DV9vE8Tdg&q=75" alt="【满城三带黄金甲】《欢迎来龙餐馆》：战火、灶火，世间残酷、人间温情"></div><p align="center"><em>【满城三带黄金甲】《欢迎来龙餐馆》：战火、灶火，世间残酷、人间温情</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 ---
 
@@ -4966,8 +3380,6 @@ Russo兄弟透露，“Avengers: Doomsday”部分重要桥段已保密多年，
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_therussobrothers.jpg%3Fitok%3DGhRbYh-Q&q=75" alt="（图：The Russo Brothers IG）"></div>
 
 （图：The Russo Brothers IG）
@@ -4997,12 +3409,6 @@ Russo兄弟在公开的信件中，首先回顾了7年前“ Avengers: Endgame�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ent_avengers-doomsday_01.jpg%3Fitok%3D3xT5DLIQ&q=75" alt="“Avengers: Doomsday”4分钟彩蛋抢先看！“Avengers: Endgame”加码版登陆Disney+"></div><p align="center"><em>“Avengers: Doomsday”4分钟彩蛋抢先看！“Avengers: Endgame”加码版登陆Disney+</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2F20261030_ent_patrick-stewart.jpeg%3Fitok%3DgTk4x767&q=75" alt="永别了“X教授”！ 英国演员Patrick Stewart病逝，“Avengers: Doomsday”成遗作"></div><p align="center"><em>永别了“X教授”！ 英国演员Patrick Stewart病逝，“Avengers: Doomsday”成遗作</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 ---
 
@@ -5036,8 +3442,6 @@ J.Sheon自2017年凭《街巷》崭露头角，随后以《巷子内》《结果
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DpfnGlSF_&q=75" alt="（图：J.Sheon IG）"></div><p align="center"><em>（图：J.Sheon IG）</em></p>
 
 由滨海艺术中心呈献的第25届华艺节，将于2027年2月19日至28日登场，以10天的精彩节目欢庆农历新年。适逢火羊年，华艺节2027汇聚多位堪称华人艺术界“历代翘楚”（Greatest Of All Time，简称G.O.A.T.）的艺术家，既有观众熟悉的老朋友，也有首次亮相的新面孔，带来戏剧、音乐、舞蹈及传统艺术等多元节目。
@@ -5057,12 +3461,6 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_chen-liping-mengfm.jpg%3Fitok%3DjVdNQBms&q=75" alt="华艺节2027“历代翘楚”齐聚！陈莉萍首演音乐剧、梦FM回家开唱添亮点"></div><p align="center"><em>华艺节2027“历代翘楚”齐聚！陈莉萍首演音乐剧、梦FM回家开唱添亮点</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F02%2F20251202_ent_huayi2026.jpg%3Fitok%3DBAfLqHty&q=75" alt="华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！"></div><p align="center"><em>华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 ---
 
@@ -5095,8 +3493,6 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
@@ -5140,12 +3536,6 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 日期： 12月18日（星期五） 时间： 7.30pm 地点： The Theatre at Mediacorp 票价： $208（VIP）、$158、$138、$118、$88 购票： BOOKMYSHOW.SG
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
 ---
 
 ---
@@ -5179,8 +3569,6 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -5218,12 +3606,6 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261104_ent_music_they-sing-perfectly-like-listenting-to-cd.jpeg%3Fitok%3DjRldQ67n&q=75" alt="单靠一副好嗓子还不够！这些歌手如何练成“行走的CD”？"></div><p align="center"><em>单靠一副好嗓子还不够！这些歌手如何练成“行走的CD”？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
 ---
 
 ---
@@ -5257,8 +3639,6 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -5324,12 +3704,6 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F30%2F0260730_ls_food_british-hainan-moving-out-in-october_01.jpeg%3Fitok%3D4s4_PG57&q=75" alt="复古主题英式海南餐厅British Hainan营业至10月中，将另觅新据点"></div><p align="center"><em>复古主题英式海南餐厅British Hainan营业至10月中，将另觅新据点</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
 ---
 
 ---
@@ -5360,8 +3734,6 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_matyeung.jpg%3Fitok%3DqpErky0X&q=75" alt="（图：丰六道 FB）"></div><p align="center"><em>（图：丰六道 FB）</em></p>
@@ -5387,12 +3759,6 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F27%2F20260827_ent_mat_yeung_01.jpg%3Fitok%3Dn04pcEgi&q=75" alt="已解封重新营业！杨明马来西亚烧腊店被查封原因是……"></div><p align="center"><em>已解封重新营业！杨明马来西亚烧腊店被查封原因是……</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F26%2F20260829_ent_matyeung.jpg%3Fitok%3Dw0QbbgPE&q=75" alt="新婚、烧腊店遭查封、78岁岳母离世，杨明1个月内接连经历红白事！"></div><p align="center"><em>新婚、烧腊店遭查封、78岁岳母离世，杨明1个月内接连经历红白事！</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 ---
 
@@ -5425,8 +3791,6 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -5462,12 +3826,6 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ls_bodysos_how-much-healthier-could-you-be-if-you-gave-up-chilli_01_0.png%3Fitok%3DasZL7SXu&q=75" alt="戒掉辣椒，能还你多少健康？"></div><p align="center"><em>戒掉辣椒，能还你多少健康？</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
 ---
 
 ---
@@ -5501,8 +3859,6 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -5544,12 +3900,6 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F22%2F20260522_ls_bodysos_when-my-idols-cannot-sing-anymore_01.jpg%3Fitok%3D7sUWjBfL&q=75" alt="我的偶像“不能唱了”……"></div><p align="center"><em>我的偶像“不能唱了”……</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
 ---
 
 ---
@@ -5581,8 +3931,6 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -5898,12 +4246,6 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ls_dior-beauty-jeanette-aw-chantalle-ng-carrie-wong_0.jpg%3Fitok%3DbRHGfqHa&q=75" alt="Dior在滨海湾金沙打造本地最甜圣诞树！欧萱、黄思恬、黄暄婷抢先来打卡"></div><p align="center"><em>Dior在滨海湾金沙打造本地最甜圣诞树！欧萱、黄思恬、黄暄婷抢先来打卡</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
 ---
 
 ---
@@ -5936,8 +4278,6 @@ ARTBOX也邀10名创意及表演艺术工作者参与，带来现场演出、开
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_artbox_01.jpg%3Fitok%3DiRyaqGoC&q=75" alt="（图：ARTBOX）"></div><p align="center"><em>（图：ARTBOX）</em></p>
 
 东南亚大型创意生活节ARTBOX明年迎来登陆新加坡10周年，将以“Homecoming”（归家）为主题盛大回归，汇聚区域创意人才、独立品牌、美食商家及表演艺术工作者，邀公众一同感受艺术、娱乐与生活文化交融的魅力。
@@ -5957,12 +4297,6 @@ ARTBOX也邀10名创意及表演艺术工作者参与，带来现场演出、开
 更多活动及购票详情，可浏览官方网站： www.artbox.sg 。
 
 日期： 2027年3月26日–28日、4月2日–4日（Fri-Sun） 时间： 12pm-11pm（10pm停止入场） 地点： 新加坡博览中心（Singapore Expo）3号展厅
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 ---
 
@@ -5993,8 +4327,6 @@ ARTBOX也邀10名创意及表演艺术工作者参与，带来现场演出、开
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -6410,12 +4742,6 @@ VivoCity今年推出 “Super Mario Holiday Power-Up” ，将经典电玩世界
 
 无论是热闹的圣诞市集、可爱的卡通人物装置，还是闪闪发亮的圣诞树，新加坡今年的圣诞活动都有不少值得探索的惊喜。趁着圣诞节到来之前，约上家人朋友，一起出门感受浓浓的节日气氛吧！
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
 ---
 
 ---
@@ -6447,8 +4773,6 @@ Akairi鼓励想尝试的人“Just do it”，可先从喜欢的角色和基础�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 
@@ -6494,12 +4818,6 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_game-on-dreamers.jpg%3Fitok%3DvCzbOk8y&q=75" alt="电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会"></div><p align="center"><em>电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
-
 ---
 
 ---
@@ -6531,8 +4849,6 @@ Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_landy_wen_01.jpg%3Fitok%3D-rTz972o&q=75" alt="温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气"></div><p align="center"><em>温岚首揭败血症休克惊险经历！入住ICU梦见亡父打气</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75"></div>
 
@@ -6667,12 +4983,6 @@ Sulwyn则认为，影视配乐的核心在于叙事与情感，这恰恰是AI难
 在他看来，配乐既是一门艺术，也是一门技艺。创作者必须深入了解导演的背景、世界观和创作初衷，再融入自身的人生经历与感悟，为故事谱写贯穿始终的音乐脉络。
 
 这也是两人选择在AI时代携手创业的初衷，在科技不断革新的同时，坚守影视音乐创作中属于人的情感和温度。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797520220-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_bts-review_vod_01"></div><p align="center"><em>20261217_ent_bts-review_vod_01</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/1797519315-image.jpg?w=1200&ssl=1&quality=75" alt="20261217_ent_BTS-concert"></div><p align="center"><em>20261217_ent_BTS-concert</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797502548-image.jpg%3Fitok%3DW_oGXKGL&q=75" alt="20261216_why-so-serious-podcast_ep219"></div><p align="center"><em>20261216_why-so-serious-podcast_ep219</em></p>
 
 ---
 

@@ -108,15 +108,15 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=800&ssl=1&quality=1" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-22-43-38.png?w=800&ssl=1&quality=1" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/117-22-43-36.png?w=800&ssl=1&quality=70" alt="越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议"></div><p align="center"><em>越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
@@ -170,7 +170,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -178,7 +178,7 @@
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -186,13 +186,13 @@
 
 越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
@@ -298,15 +298,15 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=800&ssl=1&quality=1" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-22-43-38.png?w=800&ssl=1&quality=1" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/117-22-43-36.png?w=800&ssl=1&quality=70" alt="越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议"></div><p align="center"><em>越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
@@ -406,7 +406,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -414,7 +414,7 @@
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -670,7 +670,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -678,7 +678,7 @@
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -696,11 +696,11 @@
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -746,7 +746,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -754,7 +754,7 @@
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -766,7 +766,7 @@
 
 国会主席陈青敏：不让实践等体制 不让体制等国会
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
@@ -822,7 +822,7 @@
 
 越南国会主席陈青敏会见澳大利亚驻越南大使吉莉安·伯德
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -830,7 +830,7 @@
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -842,13 +842,13 @@
 
 国会主席陈青敏：不让实践等体制 不让体制等国会
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
@@ -906,7 +906,7 @@
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -920,7 +920,7 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
@@ -928,7 +928,7 @@
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -972,11 +972,11 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -988,13 +988,13 @@
 
 国会主席陈青敏：不让实践等体制 不让体制等国会
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
@@ -1034,7 +1034,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -1052,7 +1052,7 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
@@ -1060,7 +1060,7 @@
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1094,21 +1094,21 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=800&ssl=1&quality=1" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-22-43-38.png?w=800&ssl=1&quality=1" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div><p align="center"><em>国会主席陈青敏：不让实践等体制 不让体制等国会</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1142,17 +1142,17 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=800&ssl=1&quality=1" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-22-43-38.png?w=800&ssl=1&quality=1" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/117-22-43-36.png?w=800&ssl=1&quality=70" alt="越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议"></div><p align="center"><em>越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
@@ -1196,19 +1196,19 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=800&ssl=1&quality=1" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-22-43-38.png?w=800&ssl=1&quality=1" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/117-22-43-36.png?w=800&ssl=1&quality=70" alt="越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议"></div><p align="center"><em>越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
@@ -1248,19 +1248,19 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=800&ssl=1&quality=1" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-22-43-38.png?w=800&ssl=1&quality=1" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/117-22-43-36.png?w=800&ssl=1&quality=70" alt="越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议"></div><p align="center"><em>越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
@@ -1316,7 +1316,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -1324,7 +1324,7 @@
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -1334,7 +1334,7 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
@@ -1342,7 +1342,7 @@
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1378,7 +1378,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -1386,7 +1386,7 @@
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -1394,17 +1394,17 @@
 
 越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1462,7 +1462,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -1470,7 +1470,7 @@
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -1480,7 +1480,7 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
@@ -1488,7 +1488,7 @@
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -2686,19 +2686,19 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=800&ssl=1&quality=1" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-22-43-38.png?w=800&ssl=1&quality=1" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/117-22-43-36.png?w=800&ssl=1&quality=70" alt="越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议"></div><p align="center"><em>越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=800&ssl=1&quality=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
@@ -2752,7 +2752,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -2760,7 +2760,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -2770,7 +2770,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
@@ -2778,7 +2778,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -2822,7 +2822,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -2830,7 +2830,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=800&ssl=1&quality=65" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -2840,7 +2840,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
@@ -2848,7 +2848,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=800&ssl=1&quality=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 

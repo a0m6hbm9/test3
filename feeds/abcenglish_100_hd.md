@@ -1,6 +1,16 @@
+### Australian rescuer fears Pike River mining disaster repeat in India
+
+*2026-12-17 16:35｜Claire Campbell*
+
+At least 33 bodies have been recovered from the coal mine in West Bengal but the dangerous operation to retrieve miners still trapped underground continues.
+
+標籤：Mining Accidents and Incidents
+
+
+---
 ### Trump refuses to back down over Epstein bill as Congress mounts rare challenge
 
-*2026-12-17 15:49*
+*2026-12-17 15:49｜Thomas Morgan*
 
 The US president is vowing to block a measure by US congress that the constitution says cannot be stopped, setting up yet another high-stakes showdown over the deceased sex offender.
 
@@ -235,13 +245,3 @@ US President Donald Trump has vetoed legislation that would require the Justice 
 Cyber experts warn more hacks of health providers are inevitable unless organisations change the way they approach data security.
 
 標籤：Cyber Crime、Cyber Security、Health
-
-
----
-### Cricket Australia boss disappointed by Perth pitch after call for less lively decks
-
-*2026-12-17 05:00｜Jon Healy*
-
-After asking curators to lean towards more batter-friendly pitches for this summer, Cricket Australia chief executive Todd Greenberg says the Perth surface was not lively enough.
-
-標籤：Cricket、Sport

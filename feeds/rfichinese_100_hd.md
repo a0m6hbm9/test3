@@ -336,7 +336,7 @@ TikTok忽视成瘾性危害 欧盟重罚680亿元
 
 *2026-12-17 14:32｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社法兰克福17日电） 欧洲中央银行（ECB）今天一如外界预期宣布升息1码（25个基点），使基准存款利率达到2.75%，这是ECB今年最后一次升息。央行强调持续紧盯通膨压力。
 
@@ -380,7 +380,7 @@ ECB发布声明说：「始于3月的能源冲击，在过去数月显得更持�
 
 *2026-12-17 13:02｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社伦敦17日电） 英国近来能源价格下跌缓解通膨升温疑虑后，英国央行英格兰银行（BOE）今天宣布维持基准利率在4%不变，出乎外界预料。若通膨压力加剧，央行可能在明年2月政策会议决议升息。
 
@@ -2198,7 +2198,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 周六出版的法国各大全国性报纸的头版头条主要关注法国国内新闻。《退休、工作、住房：代际之战》是右派费加罗报关注的重点，指出半个世纪以来，法国年轻人的贫困率翻了一番，而退休人员的贫困率却下降了三分之二。总理勒科尔努刚刚宣布了一项“代际协议”。该报称：法国年轻人指责长辈让他们背上了沉重的债务，购买力也日益下降。而老年人则反驳说，自己当年既无享受现代生活的舒适，也无法环游世界，更无法获得新的社会福利。在年轻的劳动者和婴儿潮一代之间，一场代际之战正在激烈上演。随着总统大选的临近，候选人将无法回避关于代际财富公平分配的根本性辩论。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5508ebc6-eab2-11f1-bd22-77d069279b82/w:1024/p:16x9/2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg?w=1200&ssl=1&quality=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5508ebc6-eab2-11f1-bd22-77d069279b82%2Fw%3A1024%2Fp%3A16x9%2F2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg&q=75" alt="资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
 
 资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。 REUTERS - Tingshu Wang
 

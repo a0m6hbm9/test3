@@ -108,11 +108,11 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=1200&ssl=1&quality=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-22-43-38.png?w=1200&ssl=1&quality=75" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/117-22-43-36.png?w=1200&ssl=1&quality=75" alt="越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议"></div><p align="center"><em>越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议</em></p>
 
@@ -170,7 +170,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -178,7 +178,7 @@
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -298,11 +298,11 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=1200&ssl=1&quality=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-22-43-38.png?w=1200&ssl=1&quality=75" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/117-22-43-36.png?w=1200&ssl=1&quality=75" alt="越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议"></div><p align="center"><em>越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议</em></p>
 
@@ -406,7 +406,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -414,7 +414,7 @@
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -670,7 +670,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -678,7 +678,7 @@
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -746,7 +746,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -754,7 +754,7 @@
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -822,7 +822,7 @@
 
 越南国会主席陈青敏会见澳大利亚驻越南大使吉莉安·伯德
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -830,7 +830,7 @@
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -906,7 +906,7 @@
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -972,11 +972,11 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -1034,7 +1034,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -1094,11 +1094,11 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=1200&ssl=1&quality=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-22-43-38.png?w=1200&ssl=1&quality=75" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=1200&ssl=1&quality=75" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div><p align="center"><em>国会主席陈青敏：不让实践等体制 不让体制等国会</em></p>
 
@@ -1142,11 +1142,11 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=1200&ssl=1&quality=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-22-43-38.png?w=1200&ssl=1&quality=75" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/117-22-43-36.png?w=1200&ssl=1&quality=75" alt="越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议"></div><p align="center"><em>越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议</em></p>
 
@@ -1196,11 +1196,11 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=1200&ssl=1&quality=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-22-43-38.png?w=1200&ssl=1&quality=75" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/117-22-43-36.png?w=1200&ssl=1&quality=75" alt="越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议"></div><p align="center"><em>越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议</em></p>
 
@@ -1248,11 +1248,11 @@
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=1200&ssl=1&quality=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-22-43-38.png?w=1200&ssl=1&quality=75" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/117-22-43-36.png?w=1200&ssl=1&quality=75" alt="越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议"></div><p align="center"><em>越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议</em></p>
 
@@ -1316,7 +1316,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -1324,7 +1324,7 @@
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -1378,7 +1378,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -1386,7 +1386,7 @@
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -1462,7 +1462,7 @@
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -1470,7 +1470,7 @@
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -2686,11 +2686,11 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-22-43-43.png?w=1200&ssl=1&quality=75" alt="鼓励美国俄勒冈州企业扩大在越南的投资经营规模"></div><p align="center"><em>鼓励美国俄勒冈州企业扩大在越南的投资经营规模</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div><p align="center"><em>越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-22-43-38.png?w=1200&ssl=1&quality=75" alt="越南国会主席陈青敏会见印度尼西亚驻越南大使"></div><p align="center"><em>越南国会主席陈青敏会见印度尼西亚驻越南大使</em></p>
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div><p align="center"><em>推动文化产业和旅游业发展的数字平台与创新举措</em></p>
 
 <div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/117-22-43-36.png?w=1200&ssl=1&quality=75" alt="越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议"></div><p align="center"><em>越共中央书记处常务书记陈锦秀出席《人民报》2027年工作部署会议</em></p>
 
@@ -2752,7 +2752,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -2760,7 +2760,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 
@@ -2822,7 +2822,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 鼓励美国俄勒冈州企业扩大在越南的投资经营规模
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/417-22-43-42.png" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-22-43-42.png?w=1200&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅"></div>
 
 越共中央总书记、国家主席苏林：建设精、简、强、专业、务实、高效的国家主席办公厅
 
@@ -2830,7 +2830,7 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
-<div align="center"><img src="https://imagevietnam.vnanet.vn//MediaUpload/Thumb/2026/12/17/617-22-43-47.png" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-22-43-47.png?w=1200&ssl=1&quality=75" alt="推动文化产业和旅游业发展的数字平台与创新举措"></div>
 
 推动文化产业和旅游业发展的数字平台与创新举措
 

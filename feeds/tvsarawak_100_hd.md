@@ -140,30 +140,6 @@ Jame dijadualkan meneruskan khidmat dalam pasukan Polis Diraja Malaysia (PDRM) s
 
 
 ---
-### Lelaki 20-an ditahan, 39 kad ATM dirampas
-
-*2026-12-17 00:38｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2Flogo_polis_1633594109-e1684308094497-2-768x499.jpg.jpeg&q=75"></div>
-
-MIRI, 17 Dis: Seorang lelaki berusia 20-an ditahan polis kerana disyaki terlibat dalam aktiviti pengeluaran wang hasil penipuan dalam talian dalam satu operasi pemantauan di Jalan Bendahara, di sini, kelmarin.
-
-Ketua Polis Daerah Miri, ACP Mohd Farhan Lee Abdullah berkata, suspek ditahan Bahagian Siasatan Jenayah Komersil, Ibu Pejabat Polis Daerah (IPD) Miri ketika berada di hadapan sebuah premis bank dalam keadaan mencurigakan.
-
-“Hasil pemeriksaan terhadap suspek dan beg sandang yang dibawanya menemukan sebanyak 39 keping kad debit ATM daripada pelbagai institusi perbankan.
-
-“Polis turut merampas dua telefon bimbit dan sebuah beg sandang yang dipercayai mempunyai kaitan dengan aktiviti berkenaan,” katanya dalam kenyataan hari ini.
-
-Beliau berkata, siasatan awal mendapati suspek mengaku berperanan sebagai individu yang mengeluarkan wang tunai daripada mesin ATM bank selepas menerima arahan daripada seorang ketua.
-
-“Suspek turut mengaku menerima bayaran gaji bulanan kira-kira RM1,700 bagi menjalankan tugas tersebut.
-
-“Kes disiasat mengikut Seksyen 420 Kanun Keseksaan,” katanya.
-
-Beliau berkata, siasatan lanjut sedang dijalankan bagi mengenal pasti rangkaian kegiatan berkenaan serta mengesan kemungkinan penglibatan individu lain.-TVS
-
-
----
 ### 叶耀星巡合记路水灾黑区 促水利灌溉局展开评估
 
 *2026-12-17 07:59｜Siaw Yan*
@@ -190,25 +166,27 @@ Beliau berkata, siasatan lanjut sedang dijalankan bagi mengenal pasti rangkaian 
 
 
 ---
-### Kuching City kekal rekod tanpa kalah di pentas ASEAN Shopee Cup
+### Lelaki 20-an ditahan, 39 kad ATM dirampas
 
-*2026-12-17 00:40｜更新：2026-12-17 02:17｜Luqman Muhammad*
+*2026-12-17 00:38｜TVS*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-17T084011.357.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2Flogo_polis_1633594109-e1684308094497-2-768x499.jpg.jpeg&q=75"></div>
 
-VIETNAM, 17 Dis: Kuching City FC meneruskan rekod tanpa kalah dalam saingan Kumpulan A Kejuaraan Kelab ASEAN Shopee Cup 2026/2027 selepas terikat 1-1 dengan Ho Chi Minh City Police di Stadium Thong Nhat.
+MIRI, 17 Dis: Seorang lelaki berusia 20-an ditahan polis kerana disyaki terlibat dalam aktiviti pengeluaran wang hasil penipuan dalam talian dalam satu operasi pemantauan di Jalan Bendahara, di sini, kelmarin.
 
-Ketua Jurulatih Kuching City FC, Aidil Sharin Sahak menyifatkan kutipan satu mata di tempat lawan sebagai keputusan yang baik, mengambil kira jadual perlawanan padat serta tuntutan fizikal yang perlu dihadapi kedua-dua pasukan.
+Ketua Polis Daerah Miri, ACP Mohd Farhan Lee Abdullah berkata, suspek ditahan Bahagian Siasatan Jenayah Komersil, Ibu Pejabat Polis Daerah (IPD) Miri ketika berada di hadapan sebuah premis bank dalam keadaan mencurigakan.
 
-Menurutnya, beliau tetap berpuas hati dengan komitmen pemain yang memberikan sepenuh usaha sehingga wisel penamat meskipun Kuching City tidak dibarisi beberapa tonggak utama termasuk kapten pasukan dan penjaring terbanyak.
+“Hasil pemeriksaan terhadap suspek dan beg sandang yang dibawanya menemukan sebanyak 39 keping kad debit ATM daripada pelbagai institusi perbankan.
 
-“Dalam pertandingan seperti ini, apabila anda beraksi di tempat lawan dan berjaya memperoleh satu mata, ia sudah menjadi keputusan yang baik.
+“Polis turut merampas dua telefon bimbit dan sebuah beg sandang yang dipercayai mempunyai kaitan dengan aktiviti berkenaan,” katanya dalam kenyataan hari ini.
 
-“Sudah tentu kami perlu memperbaiki prestasi, tetapi saya sangat gembira dengan usaha pemain. Mereka memberikan 100 peratus komitmen sehingga minit-minit terakhir,” katanya pada sidang media selepas perlawanan.
+Beliau berkata, siasatan awal mendapati suspek mengaku berperanan sebagai individu yang mengeluarkan wang tunai daripada mesin ATM bank selepas menerima arahan daripada seorang ketua.
 
-Keputusan itu menyaksikan skuad kendalian Aidil Sharin Sahak terus mengekalkan momentum dalam kempen peringkat kumpulan meskipun berdepan cabaran beraksi di gelanggang lawan.
+“Suspek turut mengaku menerima bayaran gaji bulanan kira-kira RM1,700 bagi menjalankan tugas tersebut.
 
-Beliau turut berharap pasukannya dapat mengekalkan momentum positif itu dalam baki perlawanan Kumpulan A bagi meneruskan cabaran Kuching City di pentas bola sepak ASEAN. -TVS
+“Kes disiasat mengikut Seksyen 420 Kanun Keseksaan,” katanya.
+
+Beliau berkata, siasatan lanjut sedang dijalankan bagi mengenal pasti rangkaian kegiatan berkenaan serta mengesan kemungkinan penglibatan individu lain.-TVS
 
 
 ---
@@ -231,6 +209,28 @@ Menurutnya, Selangor bukan lawan mudah memandangkan pasukan itu kini berada di k
 Aidil turut berharap pemain yang tidak bersama pasukan dalam aksi di Vietnam, termasuk kapten dan penjaring terbanyak, dapat kembali menyumbang kepada pasukan dalam perlawanan akan datang.
 
 Beliau juga berharap pemain yang beraksi di Vietnam dapat menjalani proses pemulihan dengan baik bagi memastikan Kuching City mampu menampilkan persembahan terbaik menentang Selangor.
+
+
+---
+### Kuching City kekal rekod tanpa kalah di pentas ASEAN Shopee Cup
+
+*2026-12-17 00:40｜更新：2026-12-17 02:17｜Luqman Muhammad*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-17T084011.357.jpg&q=75"></div>
+
+VIETNAM, 17 Dis: Kuching City FC meneruskan rekod tanpa kalah dalam saingan Kumpulan A Kejuaraan Kelab ASEAN Shopee Cup 2026/2027 selepas terikat 1-1 dengan Ho Chi Minh City Police di Stadium Thong Nhat.
+
+Ketua Jurulatih Kuching City FC, Aidil Sharin Sahak menyifatkan kutipan satu mata di tempat lawan sebagai keputusan yang baik, mengambil kira jadual perlawanan padat serta tuntutan fizikal yang perlu dihadapi kedua-dua pasukan.
+
+Menurutnya, beliau tetap berpuas hati dengan komitmen pemain yang memberikan sepenuh usaha sehingga wisel penamat meskipun Kuching City tidak dibarisi beberapa tonggak utama termasuk kapten pasukan dan penjaring terbanyak.
+
+“Dalam pertandingan seperti ini, apabila anda beraksi di tempat lawan dan berjaya memperoleh satu mata, ia sudah menjadi keputusan yang baik.
+
+“Sudah tentu kami perlu memperbaiki prestasi, tetapi saya sangat gembira dengan usaha pemain. Mereka memberikan 100 peratus komitmen sehingga minit-minit terakhir,” katanya pada sidang media selepas perlawanan.
+
+Keputusan itu menyaksikan skuad kendalian Aidil Sharin Sahak terus mengekalkan momentum dalam kempen peringkat kumpulan meskipun berdepan cabaran beraksi di gelanggang lawan.
+
+Beliau turut berharap pasukannya dapat mengekalkan momentum positif itu dalam baki perlawanan Kumpulan A bagi meneruskan cabaran Kuching City di pentas bola sepak ASEAN. -TVS
 
 
 ---
@@ -444,7 +444,7 @@ Devid Udin于12月9日在印尼北加里曼丹打拉根落网，随后被押返�
 
 *2026-12-17 04:52｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-17.39.54.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-16-at-17.39.54.jpeg&q=75"></div>
 
 （古晋17日讯）商业诈骗及校园霸凌问题，成为砂警方与大马罪案防范基金会（MCPF）砂分会合作的两大重点，双方将进一步加强罪案防范工作，以提升社区安全。
 

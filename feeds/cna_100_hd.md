@@ -66,7 +66,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -222,7 +222,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -338,7 +338,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -486,7 +486,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -504,7 +504,7 @@
 
 *2026-12-17 22:46｜更新：2026-12-17 22:56｜賴于榛*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1350x900_wmkn_0_C20261217000203.jpg?w=1200&ssl=1&quality=75" alt="行政院長卓榮泰（圖）17日主持行政院推動轉型正義會報第9次會議，聽取民國115年第4季轉型正義業務推動進度及中正紀念堂轉型民主教育園區空間計畫等。（行政院提供）中央社記者賴于榛傳真 115年12月17日"></div><p align="center"><em>行政院長卓榮泰（圖）17日主持行政院推動轉型正義會報第9次會議，聽取民國115年第4季轉型正義業務推動進度及中正紀念堂轉型民主教育園區空間計畫等。（行政院提供）中央社記者賴于榛傳真 115年12月17日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1350x900_wmkn_0_C20261217000203.jpg&q=75" alt="行政院長卓榮泰（圖）17日主持行政院推動轉型正義會報第9次會議，聽取民國115年第4季轉型正義業務推動進度及中正紀念堂轉型民主教育園區空間計畫等。（行政院提供）中央社記者賴于榛傳真 115年12月17日"></div><p align="center"><em>行政院長卓榮泰（圖）17日主持行政院推動轉型正義會報第9次會議，聽取民國115年第4季轉型正義業務推動進度及中正紀念堂轉型民主教育園區空間計畫等。（行政院提供）中央社記者賴于榛傳真 115年12月17日</em></p>
 
 （中央社記者 賴于榛 台北17日電）行政院長卓榮泰今天主持推動轉型正義會報，並同意中正紀念堂轉型民主教育園區空間計畫。他表示，轉型不單是改變空間，更重要是改變國家面對歷史及傳承歷史的態度及方式，文化部已可展開展示、教育、推廣等作為，讓民主教育園區成為民眾反思威權統治、補課人權思潮的教室。
 
@@ -578,7 +578,7 @@
 
 *2026-12-17 22:19｜更新：2026-12-17 22:36｜陳韻聿*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/849x1200_wmkn_0_C20261217003009.jpg?w=1200&ssl=1&quality=75" alt="呈現台灣民主轉型歷程的兩部紀錄片，導演黃子明的「幕後吶喊」和鍾宜杰的「民主之眼」，近日結束巡迴英、德和捷克等歐洲3國的放映座談會，扣連當代國際議題，引發迴響。圖為活動現場英國朴茨茅斯大學張貼的海報。（黃子明提供）中央社記者陳韻聿倫敦傳真 115年12月17日"></div><p align="center"><em>呈現台灣民主轉型歷程的兩部紀錄片，導演黃子明的「幕後吶喊」和鍾宜杰的「民主之眼」，近日結束巡迴英、德和捷克等歐洲3國的放映座談會，扣連當代國際議題，引發迴響。圖為活動現場英國朴茨茅斯大學張貼的海報。（黃子明提供）中央社記者陳韻聿倫敦傳真 115年12月17日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F849x1200_wmkn_0_C20261217003009.jpg&q=75" alt="呈現台灣民主轉型歷程的兩部紀錄片，導演黃子明的「幕後吶喊」和鍾宜杰的「民主之眼」，近日結束巡迴英、德和捷克等歐洲3國的放映座談會，扣連當代國際議題，引發迴響。圖為活動現場英國朴茨茅斯大學張貼的海報。（黃子明提供）中央社記者陳韻聿倫敦傳真 115年12月17日"></div><p align="center"><em>呈現台灣民主轉型歷程的兩部紀錄片，導演黃子明的「幕後吶喊」和鍾宜杰的「民主之眼」，近日結束巡迴英、德和捷克等歐洲3國的放映座談會，扣連當代國際議題，引發迴響。圖為活動現場英國朴茨茅斯大學張貼的海報。（黃子明提供）中央社記者陳韻聿倫敦傳真 115年12月17日</em></p>
 
 （中央社記者 陳韻聿 倫敦17日專電）導演黃子明採訪黨外雜誌人士和調查局人員的紀錄片「幕後吶喊」，以及鍾宜杰採訪台灣9位走過戒嚴、解嚴到民主轉型時期的攝影家紀錄片「民主之眼」，近日結束巡迴英、德和捷克等歐洲3國，總計在8所大學舉行的放映座談會。
 
@@ -608,11 +608,11 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 
 江雅綺談及數位科技和AI發展如何對捍衛自由民主構成挑戰，以及台灣對抗境外勢力資訊戰的經驗。她提到社群媒體為了獲利，往往試圖讓使用者上癮，而平台的商業模式也影響內容的產出、傳播以及被引導出的使用者需求，這些因素容易導致假新聞或錯假訊息加速擴散。（編輯：陳承功）1151217
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1598x900_wmkn_0_C20261217000201.jpg?w=1200&ssl=1&quality=75" alt="導演鍾宜杰（右1）的紀錄片「民主之眼」採訪台灣9位走過戒嚴、解嚴到民主轉型時期的攝影家。圖為他12月在德國圖賓根大學出席放映會座談。（黃子明提供）中央社記者陳韻聿倫敦傳真 115年12月17日"></div><p align="center"><em>導演鍾宜杰（右1）的紀錄片「民主之眼」採訪台灣9位走過戒嚴、解嚴到民主轉型時期的攝影家。圖為他12月在德國圖賓根大學出席放映會座談。（黃子明提供）中央社記者陳韻聿倫敦傳真 115年12月17日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1598x900_wmkn_0_C20261217000201.jpg&q=75" alt="導演鍾宜杰（右1）的紀錄片「民主之眼」採訪台灣9位走過戒嚴、解嚴到民主轉型時期的攝影家。圖為他12月在德國圖賓根大學出席放映會座談。（黃子明提供）中央社記者陳韻聿倫敦傳真 115年12月17日"></div><p align="center"><em>導演鍾宜杰（右1）的紀錄片「民主之眼」採訪台灣9位走過戒嚴、解嚴到民主轉型時期的攝影家。圖為他12月在德國圖賓根大學出席放映會座談。（黃子明提供）中央社記者陳韻聿倫敦傳真 115年12月17日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1598x900_wmkn_0_C20261217000202.jpg?w=1200&ssl=1&quality=75" alt="駐英國副代表江雅綺（螢幕左方）接受英國朴茨茅斯大學副教授Isabelle Cockel預錄採訪，向朴茨茅斯大學師生與民眾分享台灣對抗資訊戰的經驗。（黃子明提供）中央社記者陳韻聿倫敦傳真 115年12月17日"></div><p align="center"><em>駐英國副代表江雅綺（螢幕左方）接受英國朴茨茅斯大學副教授Isabelle Cockel預錄採訪，向朴茨茅斯大學師生與民眾分享台灣對抗資訊戰的經驗。（黃子明提供）中央社記者陳韻聿倫敦傳真 115年12月17日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1598x900_wmkn_0_C20261217000202.jpg&q=75" alt="駐英國副代表江雅綺（螢幕左方）接受英國朴茨茅斯大學副教授Isabelle Cockel預錄採訪，向朴茨茅斯大學師生與民眾分享台灣對抗資訊戰的經驗。（黃子明提供）中央社記者陳韻聿倫敦傳真 115年12月17日"></div><p align="center"><em>駐英國副代表江雅綺（螢幕左方）接受英國朴茨茅斯大學副教授Isabelle Cockel預錄採訪，向朴茨茅斯大學師生與民眾分享台灣對抗資訊戰的經驗。（黃子明提供）中央社記者陳韻聿倫敦傳真 115年12月17日</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1200x900_wmkn_0_C20261217000200.jpg?w=1200&ssl=1&quality=75" alt="台灣資深新聞攝影記者黃子明近日在歐洲結束個人紀實攝影作品在英、德和捷克等歐洲3國的巡迴展。（Isabelle Cockel提供）中央社記者陳韻聿倫敦傳真 115年12月17日"></div><p align="center"><em>台灣資深新聞攝影記者黃子明近日在歐洲結束個人紀實攝影作品在英、德和捷克等歐洲3國的巡迴展。（Isabelle Cockel提供）中央社記者陳韻聿倫敦傳真 115年12月17日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1200x900_wmkn_0_C20261217000200.jpg&q=75" alt="台灣資深新聞攝影記者黃子明近日在歐洲結束個人紀實攝影作品在英、德和捷克等歐洲3國的巡迴展。（Isabelle Cockel提供）中央社記者陳韻聿倫敦傳真 115年12月17日"></div><p align="center"><em>台灣資深新聞攝影記者黃子明近日在歐洲結束個人紀實攝影作品在英、德和捷克等歐洲3國的巡迴展。（Isabelle Cockel提供）中央社記者陳韻聿倫敦傳真 115年12月17日</em></p>
 
 ---
 
@@ -620,7 +620,7 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -676,7 +676,7 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 
 *2026-12-17 21:52｜更新：2026-12-17 22:02｜賴于榛*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/2000x1434_wmky_4294232963415_202610210117000000.jpg?w=1200&ssl=1&quality=75" alt="公平交易委員會目前2名委員出缺，3名現任委員任期也將屆，行政院今天提出蔡文禎、陳和全、辛志中、李師榮及王明禮等5人名單，並提名蔡文禎為主委。圖為公平會外觀。（中央社檔案照片）"></div><p align="center"><em>公平交易委員會目前2名委員出缺，3名現任委員任期也將屆，行政院今天提出蔡文禎、陳和全、辛志中、李師榮及王明禮等5人名單，並提名蔡文禎為主委。圖為公平會外觀。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F2000x1434_wmky_4294232963415_202610210117000000.jpg&q=75" alt="公平交易委員會目前2名委員出缺，3名現任委員任期也將屆，行政院今天提出蔡文禎、陳和全、辛志中、李師榮及王明禮等5人名單，並提名蔡文禎為主委。圖為公平會外觀。（中央社檔案照片）"></div><p align="center"><em>公平交易委員會目前2名委員出缺，3名現任委員任期也將屆，行政院今天提出蔡文禎、陳和全、辛志中、李師榮及王明禮等5人名單，並提名蔡文禎為主委。圖為公平會外觀。（中央社檔案照片）</em></p>
 
 （中央社記者 賴于榛 台北17日電）公平交易委員會目前2名委員出缺，3名現任委員任期也將屆，行政院今天提出蔡文禎、陳和全、辛志中、李師榮及王明禮等5人名單，並提名蔡文禎為主委。政院指出，5人具備法律、經濟等不同領域的專業背景，學經歷完整，期盼立法院儘早依程序完成審查，讓公平會人事順利銜接。
 
@@ -702,7 +702,7 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -720,7 +720,7 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 
 *2026-12-17 21:49｜更新：2026-12-17 22:26｜葉素萍*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/2000x1592_wmky_5115853893493_202610080081000000.jpg?w=1200&ssl=1&quality=75" alt="總統賴清德。（中央社檔案照片）"></div><p align="center"><em>總統賴清德。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F2000x1592_wmky_5115853893493_202610080081000000.jpg&q=75" alt="總統賴清德。（中央社檔案照片）"></div><p align="center"><em>總統賴清德。（中央社檔案照片）</em></p>
 
 （中央社記者 葉素萍 台北17日電）總統賴清德今天赴國防大學勗勉國軍軍官深造教育，演講中因學員交談發笑一度中斷致詞。賴總統晚間透過社群平台Threads表示，身為三軍統帥，除了重視國軍官兵保護國家的安全責任，更認為貫徹軍紀相當重要，期勉每一位幹部都能以身作則，展現軍人應有的紀律與榮譽。
 
@@ -738,7 +738,7 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -774,7 +774,7 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -844,7 +844,7 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 
 *2026-12-17 21:07｜更新：2026-12-17 22:30｜吳書緯*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1200x900_wmky_770865103875_202502270205000000.jpg?w=1200&ssl=1&quality=75" alt="圖為考試院外觀。（中央社檔案照片）"></div><p align="center"><em>圖為考試院外觀。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1200x900_wmky_770865103875_202502270205000000.jpg&q=75" alt="圖為考試院外觀。（中央社檔案照片）"></div><p align="center"><em>圖為考試院外觀。（中央社檔案照片）</em></p>
 
 （中央社記者 吳書緯 台北17日電）考選部今天表示，民國116年起將實施4項考選新措施，包括高普考文化行政類科應試科目命題大綱修正、國安特考刪除身高限制、第二次專技高考護理師考試改採電腦化測驗、防範AI智慧眼鏡舞弊等，持續擴大數位應試服務及強化試場安全防弊。
 
@@ -882,7 +882,7 @@ AI技術有助提升惡意宣傳的效率。值得一提的是，惡意宣傳未
 
 *2026-12-17 21:57｜更新：2026-12-17 22:04｜洪啓原*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1024x682_wmkn_907813144143_0.jpg?w=1200&ssl=1&quality=75" alt="歐洲中央銀行（ECB）17日一如外界預期宣布升息1碼，使基準存款利率達到2.75%。（美聯社）"></div><p align="center"><em>歐洲中央銀行（ECB）17日一如外界預期宣布升息1碼，使基準存款利率達到2.75%。（美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1024x682_wmkn_907813144143_0.jpg&q=75" alt="歐洲中央銀行（ECB）17日一如外界預期宣布升息1碼，使基準存款利率達到2.75%。（美聯社）"></div><p align="center"><em>歐洲中央銀行（ECB）17日一如外界預期宣布升息1碼，使基準存款利率達到2.75%。（美聯社）</em></p>
 
 （中央社法蘭克福17日綜合外電報導）歐洲中央銀行（ECB）今天一如外界預期宣布升息1碼（25個基點），使基準存款利率達到2.75%，這是ECB今年最後一次升息。央行強調持續緊盯通膨壓力。
 
@@ -942,7 +942,7 @@ ECB發布聲明說：「始於3月的能源衝擊，在過去數月顯得更持�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1122,7 +1122,7 @@ N700ST以東海道新幹線車型為基礎開發。台灣高鐵2007年通車，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1164,7 +1164,7 @@ N700ST以東海道新幹線車型為基礎開發。台灣高鐵2007年通車，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1220,7 +1220,7 @@ N700ST以東海道新幹線車型為基礎開發。台灣高鐵2007年通車，�
 
 （中央社台北17日電）中國國家統計局今天公布，11月中國大陸16至24歲青年失業率為16.7%，連續3個月下降。雖然官方數據好轉，但實際青年就業問題依然嚴峻，BBC近日推出紀錄片「上岸」，呈現中國青年求職困境，引發大量中國及海外網友關注。
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261023/2000x1333_wmky_8822524809146_202608240135000000.jpg?w=1200&ssl=1&quality=75" alt="中國國家統計局17日公布，11月中國大陸16至24歲青年失業率為16.7%，連續3個月下降。（中央社檔案照片）"></div><p align="center"><em>中國國家統計局17日公布，11月中國大陸16至24歲青年失業率為16.7%，連續3個月下降。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261023%2F2000x1333_wmky_8822524809146_202608240135000000.jpg&q=75" alt="中國國家統計局17日公布，11月中國大陸16至24歲青年失業率為16.7%，連續3個月下降。（中央社檔案照片）"></div><p align="center"><em>中國國家統計局17日公布，11月中國大陸16至24歲青年失業率為16.7%，連續3個月下降。（中央社檔案照片）</em></p>
 
 中國國家統計局網站今天公布11月份分年齡組失業率數據，全國城鎮不包含在校生的16至24歲勞動力失業率為16.7%，較上月下降0.5個百分點；25至29歲勞動力失業率為7.4%，較上月上升0.1個百分點；30至59歲勞動力失業率為3.9%，與上月持平。
 
@@ -1262,7 +1262,7 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 *2026-12-17 21:08｜更新：2026-12-17 21:35｜李雅雯*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1199x900_wmky_0_C20261217000196.jpg?w=1200&ssl=1&quality=75" alt="中國本土箱包品牌山下有松（Songmont）備受海外消費者青睞，圖為上海淮海中路門市內部一景。中央社記者李雅雯上海攝 115年12月17日"></div><p align="center"><em>中國本土箱包品牌山下有松（Songmont）備受海外消費者青睞，圖為上海淮海中路門市內部一景。中央社記者李雅雯上海攝 115年12月17日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1199x900_wmky_0_C20261217000196.jpg&q=75" alt="中國本土箱包品牌山下有松（Songmont）備受海外消費者青睞，圖為上海淮海中路門市內部一景。中央社記者李雅雯上海攝 115年12月17日"></div><p align="center"><em>中國本土箱包品牌山下有松（Songmont）備受海外消費者青睞，圖為上海淮海中路門市內部一景。中央社記者李雅雯上海攝 115年12月17日</em></p>
 
 （中央社記者 李雅雯 上海17日電）上海官方先前公布，年度累計入境遊客破千萬人次，主要客源國為韓國。數家在地品牌表示，海外消費者在來客總數中有一定占比，會在店內配置雙語說明、英語流利的店員。
 
@@ -1270,7 +1270,7 @@ BBC紀錄兩位中國畢業生求職過程，22歲的小張畢業即失業，在
 
 海外消費者入境為在地帶來消費。中國本土獨立設計鞋履品牌PANE在上海有兩家實體門市，消費者必須排隊進入店內，等待隊伍中有不少外國遊客面孔。
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1200x900_wmky_0_C20261217000198.jpg?w=1200&ssl=1&quality=75" alt="中國本土獨立設計鞋履品牌PANE備受海外消費者青睞，圖為上海淮海中路門市內部一景。中央社記者李雅雯上海攝 115年12月17日"></div><p align="center"><em>中國本土獨立設計鞋履品牌PANE備受海外消費者青睞，圖為上海淮海中路門市內部一景。中央社記者李雅雯上海攝 115年12月17日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1200x900_wmky_0_C20261217000198.jpg&q=75" alt="中國本土獨立設計鞋履品牌PANE備受海外消費者青睞，圖為上海淮海中路門市內部一景。中央社記者李雅雯上海攝 115年12月17日"></div><p align="center"><em>中國本土獨立設計鞋履品牌PANE備受海外消費者青睞，圖為上海淮海中路門市內部一景。中央社記者李雅雯上海攝 115年12月17日</em></p>
 
 PANE品牌市場總監Vera Sun對媒體表示，上海兩家實體門市海外、本土消費者平均占比約分別為40%、60%，今年11月海外遊客占比一度達45%。今年來店的海外消費者顯著增加，大多來自歐洲、亞太地區；品牌對於本土、海外市場同樣關注。
 
@@ -1286,7 +1286,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 中國經濟持續面臨內需疲軟問題。最新統計資料顯示，中國11月消費者物價指數（CPI）年增0.6%，較10月下滑0.1個百分點；11月社會消費品零售總額年增0.5%。（編輯：廖文綺）1151217
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1199x900_wmky_0_C20261217000197.jpg?w=1200&ssl=1&quality=75" alt="上海Miniso Land全球一號店位於南京東路商圈，圖為內部一景。中央社記者李雅雯上海攝 115年12月17日"></div><p align="center"><em>上海Miniso Land全球一號店位於南京東路商圈，圖為內部一景。中央社記者李雅雯上海攝 115年12月17日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1199x900_wmky_0_C20261217000197.jpg&q=75" alt="上海Miniso Land全球一號店位於南京東路商圈，圖為內部一景。中央社記者李雅雯上海攝 115年12月17日"></div><p align="center"><em>上海Miniso Land全球一號店位於南京東路商圈，圖為內部一景。中央社記者李雅雯上海攝 115年12月17日</em></p>
 
 ---
 
@@ -1294,7 +1294,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1558,7 +1558,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1576,7 +1576,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 *2026-12-17 21:42｜更新：2026-12-17 21:50｜潘姿羽*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/2000x1333_wmky_63064950573251_202612170145000000.jpg?w=1200&ssl=1&quality=75" alt="中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明調整選擇性信用管制考量因素。中央社記者王騰毅攝 115年12月17日"></div><p align="center"><em>中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明調整選擇性信用管制考量因素。中央社記者王騰毅攝 115年12月17日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F2000x1333_wmky_63064950573251_202612170145000000.jpg&q=75" alt="中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明調整選擇性信用管制考量因素。中央社記者王騰毅攝 115年12月17日"></div><p align="center"><em>中央銀行17日舉行理監事聯席會議，會後由總裁楊金龍（圖）說明調整選擇性信用管制考量因素。中央社記者王騰毅攝 115年12月17日</em></p>
 
 （中央社記者 潘姿羽 台北17日電）中央銀行今天舉行第4季理監事會，決議升息半碼，符合市場預期，同時大幅鬆綁房市管制。央行升息半碼考量為何，為何一次鬆綁多項房市管制，關鍵問答帶讀者一次看懂。
 
@@ -1674,7 +1674,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1716,7 +1716,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1754,7 +1754,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1884,7 +1884,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -1902,7 +1902,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 *2026-12-17 18:59｜更新：2026-12-17 23:00｜曾仁凱*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1200x800_wmky_529754114771_202601160015000000.jpg?w=1200&ssl=1&quality=75" alt="圖為台灣證交所大型電子看板顯示即時盤勢。 （中央社檔案照片）"></div><p align="center"><em>圖為台灣證交所大型電子看板顯示即時盤勢。 （中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1200x800_wmky_529754114771_202601160015000000.jpg&q=75" alt="圖為台灣證交所大型電子看板顯示即時盤勢。 （中央社檔案照片）"></div><p align="center"><em>圖為台灣證交所大型電子看板顯示即時盤勢。 （中央社檔案照片）</em></p>
 
 （中央社記者 曾仁凱 台北17日電）台灣證券交易所今天公告，再度修正注意暨處置規定，調整公布注意資訊第1款的漲跌幅及差幅標準，並增訂彈性實施處置權限之規定，新制自12月18日起實施。
 
@@ -1926,7 +1926,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2030,7 +2030,7 @@ Miniso Land全球一號店營運經理楊慶對媒體指出，目前店內本土
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2290,7 +2290,7 @@ Counterpoint Research分析師MS．黃（MS Hwang）指出，「晶棧」在2018
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2308,7 +2308,7 @@ Counterpoint Research分析師MS．黃（MS Hwang）指出，「晶棧」在2018
 
 *2026-12-17 11:43｜更新：2026-12-17 11:54｜盧映孜*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260611/1280x758_wmkn_315157090927_0.jpg?w=1200&ssl=1&quality=75" alt="SpaceX執行長馬斯克。（路透社）"></div><p align="center"><em>SpaceX執行長馬斯克。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260611%2F1280x758_wmkn_315157090927_0.jpg&q=75" alt="SpaceX執行長馬斯克。（路透社）"></div><p align="center"><em>SpaceX執行長馬斯克。（路透社）</em></p>
 
 （中央社舊金山16日綜合外電報導）路透社引述兩名知情人士說法報導，美國太空探索科技公司（SpaceX）正與博通合作開發AI晶片，並計劃委由台積電代工製造。SpaceX執行長馬斯克隨後否認這項報導。
 
@@ -2328,7 +2328,7 @@ SpaceX、博通與輝達未立即回覆置評請求。台積電則婉拒置評�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2346,7 +2346,7 @@ SpaceX、博通與輝達未立即回覆置評請求。台積電則婉拒置評�
 
 *2026-12-17 11:11｜更新：2026-12-17 14:56｜魯鋼駿*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1350x900_wmkn_0_C20261217000060.jpg?w=1200&ssl=1&quality=75" alt="國立清華大學光電工程研究所教授楊尚達（左2）、助理教授陳柏翰（右）、博士後研究員盧志軒（左）與紐西蘭威靈頓維多利亞大學博士陳鎧（右2）等人，組成跨國研究團隊，共同開發超快二維電子光譜平台，可記錄電子與能量在分子或材料中的瞬間變化。（清大提供）中央社記者魯鋼駿傳真 115年12月17日"></div><p align="center"><em>國立清華大學光電工程研究所教授楊尚達（左2）、助理教授陳柏翰（右）、博士後研究員盧志軒（左）與紐西蘭威靈頓維多利亞大學博士陳鎧（右2）等人，組成跨國研究團隊，共同開發超快二維電子光譜平台，可記錄電子與能量在分子或材料中的瞬間變化。（清大提供）中央社記者魯鋼駿傳真 115年12月17日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1350x900_wmkn_0_C20261217000060.jpg&q=75" alt="國立清華大學光電工程研究所教授楊尚達（左2）、助理教授陳柏翰（右）、博士後研究員盧志軒（左）與紐西蘭威靈頓維多利亞大學博士陳鎧（右2）等人，組成跨國研究團隊，共同開發超快二維電子光譜平台，可記錄電子與能量在分子或材料中的瞬間變化。（清大提供）中央社記者魯鋼駿傳真 115年12月17日"></div><p align="center"><em>國立清華大學光電工程研究所教授楊尚達（左2）、助理教授陳柏翰（右）、博士後研究員盧志軒（左）與紐西蘭威靈頓維多利亞大學博士陳鎧（右2）等人，組成跨國研究團隊，共同開發超快二維電子光譜平台，可記錄電子與能量在分子或材料中的瞬間變化。（清大提供）中央社記者魯鋼駿傳真 115年12月17日</em></p>
 
 （中央社記者 魯鋼駿 新竹市17日電）國立清華大學與新加坡、紐西蘭研究團隊合作，開發分子世界「超高速攝影機」，透過持續時間僅3.7飛秒的雷射脈衝，捕捉分子吸光後的能量變化，研究成果已刊登於國際期刊。
 
@@ -2370,7 +2370,7 @@ SpaceX、博通與輝達未立即回覆置評請求。台積電則婉拒置評�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2388,7 +2388,7 @@ SpaceX、博通與輝達未立即回覆置評請求。台積電則婉拒置評�
 
 *2026-12-17 09:40｜更新：2026-12-17 09:50｜徐睿承*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20251031/1755x1275_wmky_324751186076_0.jpg?w=1200&ssl=1&quality=75" alt="亞馬遜公司標誌。（中央社檔案照片）"></div><p align="center"><em>亞馬遜公司標誌。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20251031%2F1755x1275_wmky_324751186076_0.jpg&q=75" alt="亞馬遜公司標誌。（中央社檔案照片）"></div><p align="center"><em>亞馬遜公司標誌。（中央社檔案照片）</em></p>
 
 （中央社華盛頓16日綜合外電報導）美國總統川普今天指出，他已同意讓亞馬遜（Amazon）與微軟（Microsoft）加入「白宮超級智慧協議」（White House Accord on Super Intelligence）。這項協議由川普今年9月與多家科技大廠共同簽署。
 
@@ -2416,7 +2416,7 @@ SpaceX、博通與輝達未立即回覆置評請求。台積電則婉拒置評�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2434,7 +2434,7 @@ SpaceX、博通與輝達未立即回覆置評請求。台積電則婉拒置評�
 
 *2026-12-17 08:31｜更新：2026-12-17 12:14｜張曉雯*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261201/2000x1333_wmkn_27245558114133_0.jpg?w=1200&ssl=1&quality=75" alt="示意圖。（圖取自Unsplash圖庫）"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261201%2F2000x1333_wmkn_27245558114133_0.jpg&q=75" alt="示意圖。（圖取自Unsplash圖庫）"></div><p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em></p>
 
 （中央社舊金山16日綜合外電報導）兩名知情人士透露，科技大亨馬斯克旗下的太空探索科技公司（SpaceX）正與博通合作開發一款AI晶片，並計劃委由台積電代工製造，此舉可能降低SpaceX對輝達的依賴。
 
@@ -2470,7 +2470,7 @@ SpaceX本月與私募資產管理集團阿波羅全球管理公司（Apollo Glob
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2488,7 +2488,7 @@ SpaceX本月與私募資產管理集團阿波羅全球管理公司（Apollo Glob
 
 *2026-12-16 04:56｜更新：2026-12-16 07:31｜張曉雯*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/2000x1333_wmky_61856316890656_202604190031000000.jpg?w=1200&ssl=1&quality=75" alt="紐約時報授權Google在旗下AI產品與服務中使用內容。（中央社檔案照片）"></div><p align="center"><em>紐約時報授權Google在旗下AI產品與服務中使用內容。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F2000x1333_wmky_61856316890656_202604190031000000.jpg&q=75" alt="紐約時報授權Google在旗下AI產品與服務中使用內容。（中央社檔案照片）"></div><p align="center"><em>紐約時報授權Google在旗下AI產品與服務中使用內容。（中央社檔案照片）</em></p>
 
 （中央社紐約15日綜合外電報導）「紐約時報」今天表示，根據雙方擴大後的授權協議，將允許谷歌（Google）在旗下人工智慧（AI）產品與服務中使用紐時內容。
 
@@ -2530,7 +2530,7 @@ Google今年10月表示，已與400多家出版商合作，其中包括美國有
 
 *2026-12-15 18:55｜更新：2026-12-15 19:16｜楊啟芳*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261215/829x1200_wmky_0_C20261215000159.jpg?w=1200&ssl=1&quality=75" alt="韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日"></div><p align="center"><em>韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261215%2F829x1200_wmky_0_C20261215000159.jpg&q=75" alt="韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日"></div><p align="center"><em>韓國政府攜手3家民間企業打造的「全民AI」15日正式上線，其中，Kakao的「全民AI Talk Talk博士」可透過通訊軟體KakaoTalk，以如同聊天的方式使用，回答使用者提問，並支援KTX車票查詢及預訂等功能。中央社記者楊啟芳首爾攝 115年12月15日</em></p>
 
 （中央社記者 楊啟芳 首爾15日專電）韓國政府攜手3家民間企業打造的「全民AI」今天正式上線，由SKT、Kakao及KT分別提供服務，能協助處理訂購車票、申請證明文件等日常事務。總統李在明也表示，這是韓國AI重要里程碑。
 
@@ -2588,7 +2588,7 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2726,7 +2726,7 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 *2026-12-17 19:30｜更新：2026-12-17 20:06｜沈佩瑤*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1347x900_wmkn_0_C20261217000174.jpg?w=1200&ssl=1&quality=75" alt="衛生福利部所屬醫院與雙和醫院組「7星聯盟」戰隊，17日在桃園醫院辦聯合會議，串聯7家醫院啟動跨院合作，提升醫療服務量能與照護韌性。（衛福部附屬醫療及社會福利機構管理會提供）中央社記者沈佩瑤傳真 115年12月17日"></div><p align="center"><em>衛生福利部所屬醫院與雙和醫院組「7星聯盟」戰隊，17日在桃園醫院辦聯合會議，串聯7家醫院啟動跨院合作，提升醫療服務量能與照護韌性。（衛福部附屬醫療及社會福利機構管理會提供）中央社記者沈佩瑤傳真 115年12月17日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1347x900_wmkn_0_C20261217000174.jpg&q=75" alt="衛生福利部所屬醫院與雙和醫院組「7星聯盟」戰隊，17日在桃園醫院辦聯合會議，串聯7家醫院啟動跨院合作，提升醫療服務量能與照護韌性。（衛福部附屬醫療及社會福利機構管理會提供）中央社記者沈佩瑤傳真 115年12月17日"></div><p align="center"><em>衛生福利部所屬醫院與雙和醫院組「7星聯盟」戰隊，17日在桃園醫院辦聯合會議，串聯7家醫院啟動跨院合作，提升醫療服務量能與照護韌性。（衛福部附屬醫療及社會福利機構管理會提供）中央社記者沈佩瑤傳真 115年12月17日</em></p>
 
 （中央社記者 沈佩瑤 台北17日電）為落實「健康台灣深耕計畫」，衛生福利部所屬醫院與雙和醫院組「7星聯盟」戰隊今天在桃園醫院辦聯合會議，串聯7家醫院啟動跨院合作，提升醫療服務量能與照護韌性。
 
@@ -2806,7 +2806,7 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 *2026-12-17 18:06｜更新：2026-12-17 20:30｜余曉涵*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1200x800_wmky_348258291648_202610150126000000.jpg?w=1200&ssl=1&quality=75" alt="圖為台灣觀光協會榮譽會長葉菊蘭。（中央社檔案照片）"></div><p align="center"><em>圖為台灣觀光協會榮譽會長葉菊蘭。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1200x800_wmky_348258291648_202610150126000000.jpg&q=75" alt="圖為台灣觀光協會榮譽會長葉菊蘭。（中央社檔案照片）"></div><p align="center"><em>圖為台灣觀光協會榮譽會長葉菊蘭。（中央社檔案照片）</em></p>
 
 （中央社記者 余曉涵 台北17日電）台灣觀光協會今年成立70週年，台灣觀光協會榮譽會長葉菊蘭今天表示，2036年全球觀光產業的經濟貢獻預計達17.1兆美元，未來10年新增近8900萬個工作機會。
 
@@ -2826,7 +2826,7 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -2892,7 +2892,7 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 *2026-12-17 22:02｜更新：2026-12-17 22:12｜洪學廣*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/2000x1460_wmky_57843025085757_202612170080000000.jpg?w=1200&ssl=1&quality=75" alt="曾任中天記者的林宸佑涉共諜案12月初獲新台幣50萬元交保，橋院15日更裁仍交保，橋檢不服再提抗告成功。高雄高分院17日上午撤銷發回後，橋頭地方法院下午再開羈押訊問庭。林宸佑（左）不發一語、再度赴橋頭地院。中央社記者董俊志攝 115年12月17日"></div><p align="center"><em>曾任中天記者的林宸佑涉共諜案12月初獲新台幣50萬元交保，橋院15日更裁仍交保，橋檢不服再提抗告成功。高雄高分院17日上午撤銷發回後，橋頭地方法院下午再開羈押訊問庭。林宸佑（左）不發一語、再度赴橋頭地院。中央社記者董俊志攝 115年12月17日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F2000x1460_wmky_57843025085757_202612170080000000.jpg&q=75" alt="曾任中天記者的林宸佑涉共諜案12月初獲新台幣50萬元交保，橋院15日更裁仍交保，橋檢不服再提抗告成功。高雄高分院17日上午撤銷發回後，橋頭地方法院下午再開羈押訊問庭。林宸佑（左）不發一語、再度赴橋頭地院。中央社記者董俊志攝 115年12月17日"></div><p align="center"><em>曾任中天記者的林宸佑涉共諜案12月初獲新台幣50萬元交保，橋院15日更裁仍交保，橋檢不服再提抗告成功。高雄高分院17日上午撤銷發回後，橋頭地方法院下午再開羈押訊問庭。林宸佑（左）不發一語、再度赴橋頭地院。中央社記者董俊志攝 115年12月17日</em></p>
 
 （中央社記者 洪學廣 高雄17日電）曾任中天記者的林宸佑涉共諜案遭橋院更裁羈押禁見，院方更指相關文書鑑定未完成，偵查不完備就起訴；橋檢則回應起訴前已掌握主要犯罪證據，並非須待鑑定程序完成才可起訴。
 
@@ -2964,7 +2964,7 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3002,7 +3002,7 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3112,7 +3112,7 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3150,7 +3150,7 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3224,7 +3224,7 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3312,7 +3312,7 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3430,7 +3430,7 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3468,7 +3468,7 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3580,7 +3580,7 @@ KT的「全民AI Ieum Cube」透過涵蓋房地產、金融、教育、福利、
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3622,7 +3622,7 @@ ONE ART Taipei藝術展會今年2度攜手台南市政府文化局合作，導�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3658,7 +3658,7 @@ ONE ART Taipei藝術展會今年2度攜手台南市政府文化局合作，導�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3736,7 +3736,7 @@ ONE ART Taipei藝術展會今年2度攜手台南市政府文化局合作，導�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3860,7 +3860,7 @@ ONE ART Taipei藝術展會今年2度攜手台南市政府文化局合作，導�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3936,7 +3936,7 @@ ONE ART Taipei藝術展會今年2度攜手台南市政府文化局合作，導�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/website/img/google-news.png?w=1200&ssl=1&quality=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -3954,7 +3954,7 @@ ONE ART Taipei藝術展會今年2度攜手台南市政府文化局合作，導�
 
 *2026-12-17 22:23｜更新：2026-12-17 22:31｜陳容琛*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1354x900_wmkn_0_C20261217003008.jpg?w=1200&ssl=1&quality=75" alt="台灣職業籃球大聯盟（TPBL）台北台新戰神隊17日作客新北中信特攻隊，靠著球星林庭謙（持球者）繳出27分、7籃板、6助攻的全能數據，終場以94比83搶勝。（TPBL提供）中央社記者陳容琛傳真 115年12月17日"></div><p align="center"><em>台灣職業籃球大聯盟（TPBL）台北台新戰神隊17日作客新北中信特攻隊，靠著球星林庭謙（持球者）繳出27分、7籃板、6助攻的全能數據，終場以94比83搶勝。（TPBL提供）中央社記者陳容琛傳真 115年12月17日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1354x900_wmkn_0_C20261217003008.jpg&q=75" alt="台灣職業籃球大聯盟（TPBL）台北台新戰神隊17日作客新北中信特攻隊，靠著球星林庭謙（持球者）繳出27分、7籃板、6助攻的全能數據，終場以94比83搶勝。（TPBL提供）中央社記者陳容琛傳真 115年12月17日"></div><p align="center"><em>台灣職業籃球大聯盟（TPBL）台北台新戰神隊17日作客新北中信特攻隊，靠著球星林庭謙（持球者）繳出27分、7籃板、6助攻的全能數據，終場以94比83搶勝。（TPBL提供）中央社記者陳容琛傳真 115年12月17日</em></p>
 
 （中央社記者 陳容琛 台北17日電）台灣職業籃球大聯盟TPBL台北台新戰神今天靠著林庭謙繳出27分、7籃板、6助攻全能數據，搭配麥基挹注28分，終場以94比83擊敗新北中信特攻，獲得近期2連勝。
 
@@ -4028,7 +4028,7 @@ ONE ART Taipei藝術展會今年2度攜手台南市政府文化局合作，導�
 
 *2026-12-17 19:42｜更新：2026-12-17 20:56｜蘇志畬*
 
-<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261217/1350x900_wmkn_0_C20261217000191.jpg?w=1200&ssl=1&quality=75" alt="中華職業棒球大聯盟富邦悍將隊球員岳少華（後左）及董子恩（後中）16日應邀擔任球芽基金宜蘭地區年度頒獎嘉賓，與小球員分享棒球心路歷程。（球芽基金提供）中央社記者蘇志畬傳真 115年12月17日"></div><p align="center"><em>中華職業棒球大聯盟富邦悍將隊球員岳少華（後左）及董子恩（後中）16日應邀擔任球芽基金宜蘭地區年度頒獎嘉賓，與小球員分享棒球心路歷程。（球芽基金提供）中央社記者蘇志畬傳真 115年12月17日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261217%2F1350x900_wmkn_0_C20261217000191.jpg&q=75" alt="中華職業棒球大聯盟富邦悍將隊球員岳少華（後左）及董子恩（後中）16日應邀擔任球芽基金宜蘭地區年度頒獎嘉賓，與小球員分享棒球心路歷程。（球芽基金提供）中央社記者蘇志畬傳真 115年12月17日"></div><p align="center"><em>中華職業棒球大聯盟富邦悍將隊球員岳少華（後左）及董子恩（後中）16日應邀擔任球芽基金宜蘭地區年度頒獎嘉賓，與小球員分享棒球心路歷程。（球芽基金提供）中央社記者蘇志畬傳真 115年12月17日</em></p>
 
 （中央社記者 蘇志畬 台北17日電）球芽基金昨日前往宜蘭縣舉辦年度頒獎活動，同為宜蘭出身的中華職棒球員董子恩、岳少華返鄉，走訪馬賽國小、寒溪國小和竹林國小，為獲得閱讀獎學金的孩子加油。
 

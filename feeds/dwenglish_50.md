@@ -2,7 +2,7 @@
 
 *2026-12-17 15:50*
 
-Donald Trump has vowed to veto the legislation "again and again," even though that is not possible under the US Constitution.
+The move by the Republican-controlled House is an extraordinary rebuke of Donald Trump. He has vowed to veto the legislation "again and again," even though that is not possible under the US Constitution.
 
 標籤：News
 
@@ -62,7 +62,7 @@ India's dependence on imported energy has become a major foreign policy and econ
 
 *2026-12-17 14:00*
 
-Ukraine's Volodymyr Zelenskyy is in Brussels for talks with EU and NATO partners as support from the US fades and Donald Trump makes clear he is uninterested in helping Kyiv fend off Russian aggression.
+Ukraine's Volodymyr Zelenskyy is in Brussels for talks with EU and NATO partners as support from the US fades and Donald Trump makes clear he is uninterested in helping Kyiv fend off Russian aggression. DW has more.
 
 標籤：News
 

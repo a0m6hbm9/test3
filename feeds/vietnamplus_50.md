@@ -4,7 +4,7 @@
 
 越通社河内——12月17日下午，《人民报》在河内举行2026年工作总结暨2027年工作部署会议。越共中央政治局委员、中央书记处常务书记、中央党机关党委书记陈锦秀出席会议并发表指导讲话。 出席会议的还有越共中央委员、中央办公厅副主任邓庆全，中央各部委、机关领导代表；中央委员、《人民报》党委书记、总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明。 在报告2026年工作成果时，黎国明指出，《人民报》紧跟中央政治局、书记处以及越共中央总书记、国家主席的领导和指导，主动制定宣传计划，在报纸、新闻网、专题网站和数字平台上同步开展信息传播。报道内容确保符合政治方向，及时、准确，并将时事信息与分析、评论、政论、数据新闻及多媒体产品相结合。 围绕越共十四大开展常态化和专题宣传，推动决议落地实施，《人民报》已刊发2000多件新闻作品，并推出有7种语言的“越南共产党——第十四次全国代表大会”信息专网。此外，该报还加强专题栏目和专版建设，宣传政治局的战略性决议、两位数增长目标、第十六届国会代表和各级人民议会代表选举，以及两级地方政府体制的运行情况。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbatmhw_a9gGo7sw9tWR7dlmt023yrYAVQnniSugjh34q41IU-49dieCGKjEOHs9_uBmMHr7qKUCX59ynD8Q4I2-2kzfsow0UlWOPuIHmng70CME_QLveQWxI9DZ4uZxBWuk2pYnT-tN6wad3HPwKWvHccGfpNsMy1-8H1Yxy-BCBM/vnanet_potal-thuong-truc-ban-bi-thu-tran-cam-tu-du-hoi-nghi-trien-khai-cong-tac-nam-2027-bao-nhan-dan-9226696.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-thuong-truc-ban-bi-thu-tran-cam-tu-du-hoi-nghi-trien-khai-cong-tac-nam-2027-bao-nhan-dan-9226696.jpg"></div><p align="center"><em>vnanet_potal-thuong-truc-ban-bi-thu-tran-cam-tu-du-hoi-nghi-trien-khai-cong-tac-nam-2027-bao-nhan-dan-9226696.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbatmhw_a9gGo7sw9tWR7dlmt023yrYAVQnniSugjh34q41IU-49dieCGKjEOHs9_uBmMHr7qKUCX59ynD8Q4I2-2kzfsow0UlWOPuIHmng70CME_QLveQWxI9DZ4uZxBWuk2pYnT-tN6wad3HPwKWvHccGfpNsMy1-8H1Yxy-BCBM%2Fvnanet_potal-thuong-truc-ban-bi-thu-tran-cam-tu-du-hoi-nghi-trien-khai-cong-tac-nam-2027-bao-nhan-dan-9226696.jpg.avif&q=75" alt="vnanet_potal-thuong-truc-ban-bi-thu-tran-cam-tu-du-hoi-nghi-trien-khai-cong-tac-nam-2027-bao-nhan-dan-9226696.jpg"></div><p align="center"><em>vnanet_potal-thuong-truc-ban-bi-thu-tran-cam-tu-du-hoi-nghi-trien-khai-cong-tac-nam-2027-bao-nhan-dan-9226696.jpg</em></p>
 
 越共中央书记处常务书记陈锦秀与各位代表按下按钮，为《人民报》各专网和项目揭幕。图自越通社
 
@@ -20,7 +20,7 @@
 
 越通社河内——12月17日下午，越南国会主席陈青敏在国会大厦会见了工作任期结束前来辞行拜会的联合国驻越南协调员宝琳·塔梅西斯（Pauline Tamesis）。 国会主席陈青敏祝贺宝琳·塔梅西斯在任期内出色完成工作任务，为联合国与越南的合作关系留下了诸多美好印记，特别是在巩固和发展越南与联合国之间互信、高效的伙伴关系方面作出了重要贡献。 国会主席陈青敏高度评价宝琳·塔梅西斯在实施联合国与越南2022—2026年战略合作框架过程中发挥的积极协调作用和敬业精神，并强调，在充满变动的背景下，联合国始终与越南保持密切合作，在经济社会复苏、提高公共服务质量、保障社会民生、应对气候变化以及帮助民众克服自然灾害后果等方面提供支持。越南国会衷心感谢联合国驻越南各机构在立法、监督以及决定国家重大问题等工作中发挥的咨询和支持作用。 联合国驻越南协调员宝琳·塔梅西斯感谢国会主席陈青敏对联合国为越南经济社会发展所作贡献的肯定。她认为，取得这些成果离不开越南国会、政府以及有关部委对联合国驻越南各机构活动以及她本人履行常驻协调员职责给予的大力支持。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbatmhw_a9gGo7sw9tWR7dlmtA02pEmDMMPMt97d50LR88mSyOrsgcetCSB-yBfasQktwony3KAfRgwP5c1OpyBribQkDX8daEJ8F688OLV0NjqZi548vJFzBvq0xLmbdiOs1r_KmfqxoFYl3OnD327BVkj023qNhsokvr7adC0ZfK/vnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-9226890.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-9226890.jpg"></div><p align="center"><em>vnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-9226890.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbatmhw_a9gGo7sw9tWR7dlmtA02pEmDMMPMt97d50LR88mSyOrsgcetCSB-yBfasQktwony3KAfRgwP5c1OpyBribQkDX8daEJ8F688OLV0NjqZi548vJFzBvq0xLmbdiOs1r_KmfqxoFYl3OnD327BVkj023qNhsokvr7adC0ZfK%2Fvnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-9226890.jpg.avif&q=75" alt="vnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-9226890.jpg"></div><p align="center"><em>vnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-9226890.jpg</em></p>
 
 会见现场。图自越通社
 
@@ -36,13 +36,13 @@
 
 越通社高平省——12月17日下午，越南政府副总理胡国勇在政府驻地会见了正在河内及北部部分省份开展学习交流活动的高平省少数民族代表团。 胡国勇对会见代表高平省1000多名德高望重人士的56名代表表示高兴，并强调，高平省自古以来就是祖国的边陲前沿，是国家的骄傲。多年来，高平省党委、政府和各族人民为发展经济社会、改善人民生活作出了积极努力。 胡国勇对高平省2026年取得的成果给予肯定，强调这些成就离不开德高望重人士、党支部书记、村长及基层干部队伍的重要贡献。这支力量为推动经济社会发展、巩固全民大团结、维护社会治安秩序及保卫国家边境主权发挥了积极作用。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2_xj73G-FLL5LO_4IfqbsFGhkoCOSHg6TqQMQnLmH74DIrMtEr9AG-u556EriTig6sZwO0fS4INNqJhXa9o46pcNlHLnrIkvSlr9Ul29AeDfd3NWnZLkuL7LmXpYU0yMXgUTdzwzaSF4riYD7AyhzKnZLxAhKqgrfBNACuK8pExN/vnanet_potal-pho-thu-tuong-ho-quoc-dung-gap-mat-doan-dai-bieu-dan-toc-thieu-so-tieu-bieu-tinh-cao-bang-9227094.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-pho-thu-tuong-ho-quoc-dung-gap-mat-doan-dai-bieu-dan-toc-thieu-so-tieu-bieu-tinh-cao-bang-9227094.jpg"></div><p align="center"><em>vnanet_potal-pho-thu-tuong-ho-quoc-dung-gap-mat-doan-dai-bieu-dan-toc-thieu-so-tieu-bieu-tinh-cao-bang-9227094.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2_xj73G-FLL5LO_4IfqbsFGhkoCOSHg6TqQMQnLmH74DIrMtEr9AG-u556EriTig6sZwO0fS4INNqJhXa9o46pcNlHLnrIkvSlr9Ul29AeDfd3NWnZLkuL7LmXpYU0yMXgUTdzwzaSF4riYD7AyhzKnZLxAhKqgrfBNACuK8pExN%2Fvnanet_potal-pho-thu-tuong-ho-quoc-dung-gap-mat-doan-dai-bieu-dan-toc-thieu-so-tieu-bieu-tinh-cao-bang-9227094.jpg.avif&q=75" alt="vnanet_potal-pho-thu-tuong-ho-quoc-dung-gap-mat-doan-dai-bieu-dan-toc-thieu-so-tieu-bieu-tinh-cao-bang-9227094.jpg"></div><p align="center"><em>vnanet_potal-pho-thu-tuong-ho-quoc-dung-gap-mat-doan-dai-bieu-dan-toc-thieu-so-tieu-bieu-tinh-cao-bang-9227094.jpg</em></p>
 
 越南政府副总理胡国勇发表讲话。图自越通社
 
 胡国勇建议高平省继续发扬传统，解决不足之处，同步落实经济社会发展措施，提升各族同胞生活水平。高平省需巩固全民大团结，发挥德高望重人士和基层干部的作用；聚焦可持续减贫，有效开发口岸经济、特色农业、林业经济、生态服务、社区旅游以及文化历史旅游潜力。 胡国勇指出，高平省要重点解决少数民族同胞在住房用地、生产用地和生活用水的三大基本需求，力争到2030年基本解决上述问题。同时，加强生计扶持、技术培训和科技成果转移，为同胞发展生产、增加收入创造条件。 胡国勇同时要求高平省继续保护和弘扬各民族文化特色，并将文化保护与可持续旅游发展相结合，提升当地农产品价值，创造生计并提高收入；提升教育质量，加大校舍和教学设施投入；保障卫生院的基本医疗服务、设备及药品供应等。 在国防安全方面，他要求高平省继续维护边境主权，将全民国防阵势与人民安全阵势、民心阵势相结合；发挥同胞在护边护界中的作用，建设和平、友好、合作与发展的边界线。各级党委、政府、基层干部和德高望重人士要主动防范和打击走私、毒品犯罪、人口贩卖和非法出入境行为；坚决同利用民族、宗教问题破坏大团结的活动作斗争。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2_xj73G-FLL5LO_4IfqbsFGhkoCOSHg6TqQMQnLmH74DIrMtEr9AG-u556EriTig6sZwO0fS4INNqJhXa9o46pcNlHLnrIkvSlr9Ul29AeDfd3NWnZLkuL7LmXpYU0yMXgUTdzwzaSF4riYD7AyhzKm1QAE5rklVQhZJApxkmmD1/vnanet_potal-pho-thu-tuong-ho-quoc-dung-gap-mat-doan-dai-bieu-dan-toc-thieu-so-tieu-bieu-tinh-cao-bang-9227102.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-pho-thu-tuong-ho-quoc-dung-gap-mat-doan-dai-bieu-dan-toc-thieu-so-tieu-bieu-tinh-cao-bang-9227102.jpg"></div><p align="center"><em>vnanet_potal-pho-thu-tuong-ho-quoc-dung-gap-mat-doan-dai-bieu-dan-toc-thieu-so-tieu-bieu-tinh-cao-bang-9227102.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2_xj73G-FLL5LO_4IfqbsFGhkoCOSHg6TqQMQnLmH74DIrMtEr9AG-u556EriTig6sZwO0fS4INNqJhXa9o46pcNlHLnrIkvSlr9Ul29AeDfd3NWnZLkuL7LmXpYU0yMXgUTdzwzaSF4riYD7AyhzKm1QAE5rklVQhZJApxkmmD1%2Fvnanet_potal-pho-thu-tuong-ho-quoc-dung-gap-mat-doan-dai-bieu-dan-toc-thieu-so-tieu-bieu-tinh-cao-bang-9227102.jpg.avif&q=75" alt="vnanet_potal-pho-thu-tuong-ho-quoc-dung-gap-mat-doan-dai-bieu-dan-toc-thieu-so-tieu-bieu-tinh-cao-bang-9227102.jpg"></div><p align="center"><em>vnanet_potal-pho-thu-tuong-ho-quoc-dung-gap-mat-doan-dai-bieu-dan-toc-thieu-so-tieu-bieu-tinh-cao-bang-9227102.jpg</em></p>
 
 高平省三金乡南进村党支部书记——瑶族代表邓氏垂发表讲话。图自越通社
 
@@ -56,7 +56,7 @@
 
 *2026-12-17 20:48｜更新：2026-12-17 21:28｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYGJbRV057cmBBzwiix-v9eW9rty2xqnHjhijRT-HS3IOLlfB_1gAgDXi6zqPYtKjh5KBaNh-yjZhpgAtE77Jis1Qqm8vxY51vmCNaNVkkir-BPBaGgo9p8u0VozdfRhzPs/vnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dai-su-australia-tai-viet-nam-9227069.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYGJbRV057cmBBzwiix-v9eW9rty2xqnHjhijRT-HS3IOLlfB_1gAgDXi6zqPYtKjh5KBaNh-yjZhpgAtE77Jis1Qqm8vxY51vmCNaNVkkir-BPBaGgo9p8u0VozdfRhzPs%2Fvnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dai-su-australia-tai-viet-nam-9227069.jpg.webp&q=75"></div>
 
 越通社河内——12月17日下午，越南国会主席陈青敏在国会大厦会见了澳大利亚驻越南特命全权大使吉莉安·伯德（Gillian Bird）。 会见中，国会主席陈青敏高度评价伯德大使为推动越澳两国全面战略伙伴关系发展作出的积极贡献，并祝愿伯德大使在越南履职期间取得更多成就。 对于双方已完成2024—2027年全面战略伙伴关系行动计划96%的内容，国会主席陈青敏表示高兴，并建议伯德大使继续通过保持高层交流与接触以及两国立法机构之间的交流，推动政治互信；加强在区域和国际多边议会论坛上的协调与相互支持。 在2026年前11个月双边进出口额超过150亿美元、呈现积极增长势头的背景下，国会主席陈青敏强调，越南国会正逐步完善法律体系，为人民和企业参与经济社会发展创造便利，同时也为包括澳大利亚企业在内的外国企业营造有利条件。 国会主席陈青敏建议双方继续推动经济、贸易和投资合作取得突破，同时促进教育、文化合作和民间交流。国会主席对此予以高度评价，并建议澳大利亚驻河内大使馆和澳大利亚驻胡志明市总领事馆继续提供便利，及时处理签证申请。 伯德大使感谢国会主席拨冗会见，并对越南取得的发展成就、国会在国家重大问题立法工作中不断加强创新、支持私营企业以及与国际伙伴开展法律咨询合作等方面留下深刻印象。 伯德大使对过去五年双边贸易额翻了一番表示欣慰；感谢越南为澳大利亚在多个领域实施各项官方发展援助（ODA）项目和计划提供便利，特别是在九龙江三角洲地区和芹苴市。借此机会，伯德大使还感谢越南方面近期审议对部分澳大利亚公民予以特赦、减轻死刑判决的事宜，并在领事事务方面提供便利。 伯德大使赞同国会主席提出的方向，并表示将继续与越南各委员会、部委、行业和地方密切配合，推动各领域合作。 伯德大使表示，澳大利亚众议院议长和参议院议长特别希望尽早迎接越南国会主席及国会高级代表团访问澳大利亚，进一步加强政治互信和两国立法机构之间的合作。国会主席陈青敏接受邀请，并建议双方在适当时间安排访问事宜。（完）
 
@@ -70,7 +70,7 @@
 
 越通社河内——12月17日上午，越共中央政治局委员、国会主席陈青敏在国会大厦主持召开国会各机关和国会办公厅2026年工作总结暨2027年重点任务部署会议。 2026年，在任期交替、机构边重组边运行、面临诸多困难和前所未有任务的背景下，国会仍取得了多项突出成果。其中，有史以来规模最大的一届国会代表选举成功举行，选民投票率达99.7%，足额选出500名国会代表。通过3次会议，国会共通过62部法律和64项决议；全面审查43701份法律文件，并立即处理了6415份文件。与此同时，监督和民愿工作从理念向行动转变。特别是，国会不断创新工作方式，数字化转型更加务实，“数字扫盲运动——数字国会”提前3个月收官。国会地位不断提升，越南首次国会大选80周年和首部宪法颁布80周年等纪念活动隆重举行。 秉持“行动、自律、突破”精神，陈青敏提出了有关体制、监督、业务、数字化、对外、干部、自律等2027年七项重点任务。 第一，在体制方面，陈青敏要求严格执行2027年立法计划和第64号计划；做好2028年立法计划准备工作；处理全面审查后发现的交叉重叠文件；实施《2013年宪法总结方案》。 第二，监督工作必须一追到底，决策必须准确到位。陈青敏建议认真落实第96号结论和第370号计划；有效开展关于机构精简重组后的公共资产、社会保险和食品安全等3项专项监督；在国会2次会议和国会常务委员会2次会议上开展质询活动。将工作重心转向预警、预防。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tNmhw_a9gGo7sw9tWR7dlmtA02pEmDMMPMt97d50LR88nVh62wbqpyaP3mNnpADpO-hFe4hhMdxP6Lu7Ib4AKw-EsfE1DqyDfvbaM3Q4RjHUko5AIfqPXBk-OGvzK3mh83zmXCEbvB9P7Oawd8wIFUCD5jlJ9RFXDAOGKYUjgPr6s5h0oUfOnGhBZYYcHd2Hi0J2noTfQma-QYJD08hmWcE/vnanet_potal-chu-tich-quoc-hoi-chu-tri-giao-ban-ve-trien-khai-phuong-huong-nhiem-vu-trong-tam-cac-co-quan-cua-quoc-hoi-nam-2027-9225657.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-chu-tich-quoc-hoi-chu-tri-giao-ban-ve-trien-khai-phuong-huong-nhiem-vu-trong-tam-cac-co-quan-cua-quoc-hoi-nam-2027-9225657.jpg"></div><p align="center"><em>vnanet_potal-chu-tich-quoc-hoi-chu-tri-giao-ban-ve-trien-khai-phuong-huong-nhiem-vu-trong-tam-cac-co-quan-cua-quoc-hoi-nam-2027-9225657.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tNmhw_a9gGo7sw9tWR7dlmtA02pEmDMMPMt97d50LR88nVh62wbqpyaP3mNnpADpO-hFe4hhMdxP6Lu7Ib4AKw-EsfE1DqyDfvbaM3Q4RjHUko5AIfqPXBk-OGvzK3mh83zmXCEbvB9P7Oawd8wIFUCD5jlJ9RFXDAOGKYUjgPr6s5h0oUfOnGhBZYYcHd2Hi0J2noTfQma-QYJD08hmWcE%2Fvnanet_potal-chu-tich-quoc-hoi-chu-tri-giao-ban-ve-trien-khai-phuong-huong-nhiem-vu-trong-tam-cac-co-quan-cua-quoc-hoi-nam-2027-9225657.jpg.avif&q=75" alt="vnanet_potal-chu-tich-quoc-hoi-chu-tri-giao-ban-ve-trien-khai-phuong-huong-nhiem-vu-trong-tam-cac-co-quan-cua-quoc-hoi-nam-2027-9225657.jpg"></div><p align="center"><em>vnanet_potal-chu-tich-quoc-hoi-chu-tri-giao-ban-ve-trien-khai-phuong-huong-nhiem-vu-trong-tam-cac-co-quan-cua-quoc-hoi-nam-2027-9225657.jpg</em></p>
 
 越南国会主席陈青敏在会上发表讲话。图自越通社
 
@@ -84,7 +84,7 @@
 
 *2026-12-17 21:26｜更新：2026-12-17 21:37｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0SR3QB5FiUkHZ5DeZsTW4IIKOToYeUe6elgnqQ-weBFGW-8OSiuS_BnXkm8xiza0OyKN3hjkP4kZ8IIXQ-M8SPjswcIJPnKGyfKo_KKE6OJr0Fz2hImq0MmCeAfUncXPZB4nYBe2VcmYbb0AVqsVrw/vnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dai-su-indonesia-tai-viet-nam-9227134.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0SR3QB5FiUkHZ5DeZsTW4IIKOToYeUe6elgnqQ-weBFGW-8OSiuS_BnXkm8xiza0OyKN3hjkP4kZ8IIXQ-M8SPjswcIJPnKGyfKo_KKE6OJr0Fz2hImq0MmCeAfUncXPZB4nYBe2VcmYbb0AVqsVrw%2Fvnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dai-su-indonesia-tai-viet-nam-9227134.jpg.webp&q=75"></div>
 
 越通社河内——12月17日下午，越南国会主席陈青敏在越南国会大厦会见了印度尼西亚驻越南特命全权大使亚当·穆拉瓦尔曼·图吉奥（Adam Mulawarman Tugio）。 越南国会主席陈青敏欢迎亚当·图吉奥赴越履新，并相信凭借丰富的经验和广博的知识，亚当·穆拉瓦尔曼·图吉奥大使将为推动双边关系发展作出积极贡献。 国会主席陈青敏对越南与印尼传统友谊和全面战略伙伴关系持续强劲发展感到高兴。他评价称，经济合作继续是两国关系中的亮点，尤其是2026年前11个月双边贸易额达到182.5亿美元，已超过双方此前设定的2028年前达到180亿美元的目标。2026年，印度尼西亚企业对越投资17.4亿美元，与此同时，越南多家大型集团也已在印尼开展投资。国会主席建议双方继续有效推动国防、安全、科学技术、海洋合作、旅游等其他领域的合作。 关于议会合作，国会主席陈青敏建议双方在2023年8月签署的合作协议基础上，加强各级代表团及专门机构之间的互访交流，分享在立法、监督和决定国家重大问题方面的经验；同时介绍越南国会已于2026年6月成立越南与印尼友好议员小组，建议双方推进议员特别是青年议员之间的交流活动。 亚当·图吉奥强调印度尼西亚政府高度重视由胡志明主席与苏加诺（Sukarno）总统奠定基础、经两国历代领导人和人民精心培育的传统友谊和全面战略伙伴关系。亚当·图吉奥感谢越南国会及有关部委近年来给予的支持，其中包括配合印尼驻越南大使馆在广宁举办“2026年相约印尼”等重要活动，为拓展两国部委间关系和促进企业对接作出了贡献。 亚当·图吉奥高度评价越南航空公司的活力，其中包括越捷航空公司（Vietjet Air）即将开通岘港至雅加达的直飞航线，为便利经贸往来和促进旅游业发展作出贡献。他表示，印度尼西亚愿同越南分享经验，支持越南发展清真产业，以满足印度尼西亚市场需求并参与全球清真经济。（完）
 
@@ -96,7 +96,7 @@
 
 *2026-12-17 20:38｜更新：2026-12-17 20:51｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0SR3QB5FiUkHZ5DeZsTW4IgHs2tYm9u98TAuY732G7Uj0Z6-Xw4x1jqRr77FV1VQH7YrTwMpJBTetIXdOMuK28Si-9CXBDe5keTJc3cdDSZul-zHo1AE1Dnv9iC0cLIj4sCGwOJvI8D-gzmFVmT5JlMxgmJRudD56ObazDC2ti2g/vnanet_potal-tong-bi-thu-chu-tich-nuoc-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-van-phong-chu-tich-nuoc-9227239.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0SR3QB5FiUkHZ5DeZsTW4IgHs2tYm9u98TAuY732G7Uj0Z6-Xw4x1jqRr77FV1VQH7YrTwMpJBTetIXdOMuK28Si-9CXBDe5keTJc3cdDSZul-zHo1AE1Dnv9iC0cLIj4sCGwOJvI8D-gzmFVmT5JlMxgmJRudD56ObazDC2ti2g%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-van-phong-chu-tich-nuoc-9227239.jpg.webp&q=75"></div>
 
 越通社河内——12月17日下午，越南国家主席办公厅在河内举行2026年工作总结暨2027年任务部署会议。越共中央总书记、国家主席苏林出席会议并发表讲话。 越共中央总书记、国家主席苏林对越南国家主席办公厅党委、领导集体以及全体干部、公务员和职工出色完成2026年工作任务给予肯定，同时指出了需要解决的不足之处。他强调，2027年是加快贯彻落实越共十四大决议的关键一年，要求将各项重大方针、决策制度化，及时破解组织实施过程中遇到的障碍。 越共中央总书记、国家主席的许多决策直接关系到国家、民族利益以及人民的合法权益。因此，国家主席办公厅提出的每项建议都必须具备坚实的政治、法律和实践依据。建设精、简、强、专业、务实、高效 的国家主席办公厅，必须是贯穿2027年全年乃至整个任期的总体方向。健全组织机构、建设干部队伍和创新工作方式，都必须着眼于提升参谋和服务质量。 他要求国家主席办公厅进一步提高向总书记、国家主席和国家副主席建言献策的质量；密切配合越共中央办公厅、总书记办公厅及有关机构，明确每项任务的牵头单位和责任分工，确保工作统一、顺畅、符合权限。 国家主席办公厅必须主动研究并提出属于国家主席职责权限范围内的事项；继续梳理并建议完善有关国家主席制度的法律法规；确保国家主席命令、决定草案的法律质量和可行性；提升研究和战略预测能力，及时就属于国家主席及国防与安全委员会权限范围内的事项提供参谋处置建议。 越共中央总书记、国家主席苏林强调，国家主席办公厅要进一步提高服务对内、对外活动的专业化水平。在对外工作方面，办公厅要同越南外交部密切配合，做好内容、日程筹备及国际来宾接待服务工作。2027年的重点是周密筹备各项重要工作会议、访问活动以及总书记、国家主席主持2027年亚太经合组织（APEC）领导人会议周的相关事宜。 他同时要求国家主席办公厅党委和办公厅主任直接指导制定组织机构调整与干部队伍重组方案，按照越共中央政治局的主张确定至2031年的年度精简编制路线图。 同时，办公厅需加强党的领导，建设一支立场坚定、廉洁奉公、业务精湛、绝对忠诚于党、祖国和人民的干部队伍；严守发言纪律，保护国家秘密。参谋干部要专业过硬、有担当、有主见；服务人员要尽心尽责、举止规范。 越共中央总书记、国家主席苏林要求2027年工作计划按照“明确人员、明确任务、明确责任、明确权限、明确时间、明确结果”的方向细化各项任务；发扬团结奉献精神，把国家主席办公厅建设得更加坚强有力，助力国家领导人圆满履行党、国家和人民赋予的重任。（完）
 
@@ -108,7 +108,7 @@
 
 *2026-12-17 21:59｜更新：2026-12-17 22:25｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYHuz9tdD0uXGGgiE-cCI_rK5d2iW_A2m-_NpcpEuzn8Sw/minh-hang.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYHuz9tdD0uXGGgiE-cCI_rK5d2iW_A2m-_NpcpEuzn8Sw%2Fminh-hang.jpg.webp&q=75"></div>
 
 越通社河内——12月17日下午，越南外交部副部长阮明姮在外交部总部会见了12月14日至18日对越南进行工作访问的美国俄勒冈州贸易促进代表团。代表团由俄勒冈州众议院经济发展、小企业和贸易委员会主席丹尼尔· 阮（Daniel Nguyễn）众议员率领。 阮明姮欢迎丹尼尔· 阮再次访问越南，高度评价丹尼尔· 阮以及俄勒冈州各机构和企业对推动越美关系总体发展、促进越南与俄勒冈州合作所给予的关注和作出的积极贡献。 阮明姮对越美全面战略伙伴关系取得积极进展，特别是越共中央总书记、国家主席苏林日前赴美国出席二十国集团（G20）领导人峰会并开展双边活动期间取得成果表示高兴。两国签署关于结束《互惠、公平和平衡贸易协定》（ART）谈判的联合声明，为两国经济、贸易和投资关系开辟了新的发展空间，也为双方地方和企业创造了更多合作机会。 在越南迈入以高增长目标为导向的新发展阶段的背景下，阮明姮建议双方继续加强代表团互访，推动城市间交流对接，鼓励俄勒冈州企业扩大在越南的投资和经营，有效落实已签署的合作协议，积极研究新的合作机遇，重点加强双方具有优势和需求的领域合作，包括贸易、投资、海港、物流、科技、创新、农业、教育和培训等。 阮明姮表示，越南已正式承担2027年亚太经合组织（APEC）东道主职责，并转达邀请，希望代表团以及俄勒冈州各机构和企业参加2027年APEC框架内的各项活动，以推动并寻找与越南开展新的合作机会。 丹尼尔· 阮感谢阮明姮拨冗会见，并对越南经济社会发展成就、越美关系取得的进展以及越南实现经济两位数增长目标的决心留下深刻印象；并强调，俄勒冈州重视越南，希望与越南扩大长期、务实合作。 丹尼尔· 阮表示，此次访问有众多来自俄勒冈州立法机构、经济发展机构、波特兰港以及企业界的代表参加，体现出该州对越南发展潜力和双方合作机遇日益关注。他强调，俄勒冈州希望从2027年起将对越关系提升至新的高度，并在地方合作、经济、贸易、投资、物流、供应链、农业、教育和培训以及民间交流等领域取得具体成果。 丹尼尔· 阮说，俄勒冈州近日获得联邦政府批准的一笔资金支持，用于发展该州半导体生态系统，从而为俄勒冈州与越南在这一战略领域开展合作创造机遇。在文化合作和民间交流方面，该众议员表示，俄勒冈州立法机构已安排预算，支持成立俄勒冈州越裔美国人文化中心，为保护、弘扬和推广越南传统文化价值提供空间。 阮明姮强调，越南外交部愿意提供支持、创造便利条件，帮助俄勒冈州加强与越南各部委、地方和企业的联系，为推动越美全面战略伙伴关系不断深入、务实、高效发展作出贡献。（完）
 
@@ -120,7 +120,7 @@
 
 *2026-12-17 22:05｜更新：2026-12-17 22:18｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0SR3QB5FiUkHZ5DeZsTW4I2zgQUCcgQGr3JIG9Dhiu8aaa2L_U1lNyxJtDVBk2nJEan3et6jxOjNCAQSaiTlF333zf56a1x1v6MO_z19SvC-IYNjeAYpKbaDtQsE2pjACdLA1hq1qCF_hU3Ao6xtl7/vnanet_potal-xe-dien-giai-phap-chuyen-doi-xanh-trong-phat-trien-giao-thong-hien-dai-ben-vung-8661460.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0SR3QB5FiUkHZ5DeZsTW4I2zgQUCcgQGr3JIG9Dhiu8aaa2L_U1lNyxJtDVBk2nJEan3et6jxOjNCAQSaiTlF333zf56a1x1v6MO_z19SvC-IYNjeAYpKbaDtQsE2pjACdLA1hq1qCF_hU3Ao6xtl7%2Fvnanet_potal-xe-dien-giai-phap-chuyen-doi-xanh-trong-phat-trien-giao-thong-hien-dai-ben-vung-8661460.jpg.webp&q=75"></div>
 
 越通社河内——2026年，越南汽车市场呈现出三大显著变化：汽车销量规模持续扩大，品牌间竞争日趋激烈，产品结构向电动化方向转变。 汽车专家、Otofun论坛管理员成黎表示，2026年市场主要有三大看点：消费规模持续扩大、品牌间竞争愈发激烈以及产品结构向绿色节能方向转型。值得关注的是，中国汽车品牌的深度参与正对长期在越南占据优势地位的日系、韩系和美系车企形成更大压力。特别是2026年，一家中国汽车品牌在越南投资建设的首座汽车制造厂正式竣工，体现出中国车企在越布局从进口分销向投资生产延伸的趋势。 与此同时，产品结构在动力技术方面日益多元化。除燃油车外，纯电动车、混合动力车以及增程式电动车（REEV）不断增多。比亚迪（BYD）越南公司首席执行官武明力透露，2026年前10个月初步数据显示，越南汽车市场同比增长约23%；新能源汽车占据51%的市场份额，高于传统汽车的49%。其中，纯电动车和混合动力车增长超过70%，插电式混合动力车（PHEV）更是增长超过170%。 业内专家认为，鼓励绿色转型的政策、多元化的产品供应以及价格竞争是支撑购买力的重要因素。众多车企推出的优惠、降价以及最高可达100%的车辆登记费补贴等优惠降低了购车成本，而新设计与新技术也进一步带动了购车和换车需求。 根据越南汽车制造商协会（VAMA）、VinFast以及现代成功最新公布的数据，截至2026年11月底，上述三方累计销量达600286辆。其中，VAMA达337587辆，VinFast达220028辆，现代成功达42671辆。上述数据仅反映这三大企业集团的销售情况，尚未涵盖全市场总量。 汽车专家世达预测，在年末降价促销及购置税补贴政策的推动下，2026年全年越南汽车市场总销量在保守情景下可达约65万辆，在乐观情景下有望接近70万辆。 2027年，成黎预计越南汽车市场销量有望较2026年增长约15%至20%。其中，SUV、城市跨界车（Crossover）以及纯电、混动、增程等电动化车型被认为具有较强的市场吸引力。节能车型凭借较低的运营成本，在营运交通客户群体中也具备拓展潜力。 除购买力外，充电基础设施仍是制约纯电动车和增程式电动车普及的挑战。成黎认为，相关基础设施网络需要进一步协调、完善，才能让消费者安心选择和使用电动化车型。明年另一项值得关注的竞争趋势是售后服务。承诺长期投资、拥有完善保修和保养体系的品牌，将在留住客户方面占据优势。 预计2027年越南汽车市场将继续扩大，并加速向节能车型转型。然而，实际增长空间仍将在很大程度上取决于市场购买力、利率水平、电动车配套基础设施以及各品牌的长期竞争力。（完）
 
@@ -134,7 +134,7 @@
 
 应美国总统唐纳德·特朗普邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
 
-<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/KiF903reL6w/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FKiF903reL6w%2Fhqdefault.jpg&q=75"></div>
 
 越南外交部长黎怀忠表示，此访期间，越共中央总书记、国家主席苏林发表了重要讲话，其关于新阶段战略方向的内容获得高度评价，包括增长与体制改革、创新、科学技术和国际合作并行；同时强调，作为2027年APEC东道主，越南将与国际社会共同打造新增长动力。
 
@@ -158,7 +158,7 @@
 
 *2026-12-17 21:01｜更新：2026-12-17 21:35｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0SR3QB5FiUkHZ5DeZsTW4Incvt_dlJdiDSYQd2WGv5ABl45Q7-cC0ngMupH7fTuUM_YC4iusFhzeBLxQfzZyScZASWL0g26QarcsxoYm2Zoti8OQe-I65Mh56BoSqVzbM/vnanet_potal-dai-su-nguyen-thanh-le-trinh-quoc-thu-len-tong-thong-grudia-9226899.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0SR3QB5FiUkHZ5DeZsTW4Incvt_dlJdiDSYQd2WGv5ABl45Q7-cC0ngMupH7fTuUM_YC4iusFhzeBLxQfzZyScZASWL0g26QarcsxoYm2Zoti8OQe-I65Mh56BoSqVzbM%2Fvnanet_potal-dai-su-nguyen-thanh-le-trinh-quoc-thu-len-tong-thong-grudia-9226899.jpg.webp&q=75"></div>
 
 越通社河内——据越通社驻东欧记者报道，12月15日，越南驻格鲁吉亚特命全权大使阮成黎在格鲁吉亚首都第比利斯总统府向格鲁吉亚总统米哈伊尔·卡韦拉什维利（Mikheil Kavelashvili）递交国书正本。 卡韦拉什维利在仪式上发表讲话时，向23个国家的特命全权大使及无任所大使介绍了格鲁吉亚经济社会发展情况以及对外方针政策。他表示，希望各位大使充分发挥桥梁纽带作用，推动格鲁吉亚同各国的友好合作关系，同时为促进各国之间的联系、维护和平、实现繁荣和共同利益作出贡献。 此前，12月14日，阮成黎同格鲁吉亚外交部副部长亚历山大·赫夫蒂西亚什维利（Alexander Khvtisiashvili）举行工作会谈，就双边关系交换意见。2025年，越南与格鲁吉亚双边贸易额超过1.92亿美元。阮成黎表示，越南在扩大对格鲁吉亚出口咖啡、腰果、胡椒和水产品方面仍有较大空间，而格鲁吉亚的葡萄酒及特色农产品在越南市场同样具备良好潜力。此外，农产品加工保鲜、基础设施建设及物流服务合作也为两国企业发挥各自优势提供了机遇。 2027年，越南与格鲁吉亚将迎来建交35周年（1992年6月30日—2027年6月30日）。在传统友谊以及过去30多年合作成果的基础上，这一重要节点将成为推动越格关系迈入新发展阶段的有力开端。（完）
 
@@ -172,7 +172,7 @@
 
 越通社河内——弘扬遗产价值、推动文化产业发展、拓展创意空间以及加强国际交流，正为越南文化发展注入新的动力。近年来的一系列重大方针与亮眼活动体现了越南努力将文化转化为内生资源，使其为经济增长作出贡献，同时提升国家吸引力和地位的努力。 文化提升国家软实力 越南政府副总理范氏清茶于12月7日在2026年文化产业和旅游业发展情况总结暨2027年任务部署会议上发言强调，必须实现强有力转变，将这两大领域培育成为各地乃至全国的新增长引擎。2026年，越南在体制机制建设方面取得积极进展，文化产业初步实现将文化资源转化为经济价值，旅游业实现强劲增长，越南作为旅游目的地的竞争力和地位得到提升。然而，当前发展规模仍与巨大潜力不相匹配，产品与品牌竞争力有待增强，价值链联动尚不够紧密，资源投入与基础设施建设仍存在一定局限。 2027年被确立为贯彻落实越共中央关于文化发展的第80-NQ/TW号决议和关于旅游业发展的第26-NQ/TW号决议的突破之年。据此，越南文化产业力争实现12%以上的增长，全面完成国家级遗产和国家级特别遗产的数字化工作；旅游业设定接待国际游客2800万至2900万人次、国内游客1.55亿人次的目标。到2030年，文化产业对国内生产总值（GDP）的贡献率力争达到7%。尤为重要的是，2027 APEC“越南年”被确定为宣传国家形象、吸引投资、开发特色产品以及提升越南旅游国际地位的重大契机。会议还强调，要着力构建高附加值产品链条，推动文化产业与旅游业、遗产保护以及科技应用和数字化转型深度融合。 在充分挖掘国内文化资源的同时，扩大国际合作、使文化成为服务国家发展的桥梁与重要资源同样是一项战略导向。12月11日，范氏清茶签署第2429/QĐ-TTg号决定，正式批准《至2035年文化外交战略及2045年愿景》，取代2021年颁布的旧版战略。新战略旨在构建专业化、重点突出、务实高效的文化外交体系；发挥越南文化和越南人民的力量，增进相互了解、巩固互信、拓展国际友人和合作伙伴网络，进而全面提升国家软实力、国际地位与声誉。 值得关注的是，新时期文化外交不仅聚焦于宣传国家形象，更直接服务于经济社会发展大局。通过对外交往活动，越南将积极促进本土企业、艺术家及各类创意主体与国际伙伴对接，拓宽海外市场，为文化产业各领域吸引资金、知识、技术和人力资源。同时，越南也高度重视遗产保护与价值弘扬领域的国际合作，将其与教育、可持续旅游和社区生计相结合。 到2045年，越南力争在国家软实力指数排名中跻身东盟前三强及全球前30强行列。大力发展文化产业与旅游业、全面推进文化外交这两大战略方向，充分彰显了越南将文化培育成内生资源的坚定决心，既为经济增长作出直接贡献，又塑造独特的国家魅力并不断提升国家在国际舞台上的地位。 文化朝着创新、数字化与国际融合方向迈进 2026年是文化艺术活动丰富多彩的一年，举办了多项规模较大、影响广泛、意义突出的活动，反映了文化生活的变化，以及越南弘扬传统价值、推动创新和融入国际社会所作出的努力。回顾一年来的文化艺术活动，12月11日，越南文化、体育与旅游部公布了《2026年文化、体育和旅游十大代表性事件》。这些事件从15项候选事件中产生，评选依据包括新闻媒体代表现场投票和公众网络投票。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D23HWshsfPEkJZpPiEsq1pg53Us7ri442OVsyE7wy9pfzQXWSm1o6mVYtbwPPkQ93t5hkDNkJlGtE7wO97OL1l7tNTqjS4GcNVlvYfc7UDKzO5d2iW_A2m-_NpcpEuzn8Sw/vnanet_vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem-9064792.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem-9064792.jpg"></div><p align="center"><em>vnanet_vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem-9064792.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D23HWshsfPEkJZpPiEsq1pg53Us7ri442OVsyE7wy9pfzQXWSm1o6mVYtbwPPkQ93t5hkDNkJlGtE7wO97OL1l7tNTqjS4GcNVlvYfc7UDKzO5d2iW_A2m-_NpcpEuzn8Sw%2Fvnanet_vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem-9064792.jpg.avif&q=75" alt="vnanet_vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem-9064792.jpg"></div><p align="center"><em>vnanet_vna-potal-sac-mau-nam-chau-hoi-tu-ben-ho-hoan-kiem-9064792.jpg</em></p>
 
 展示灵感源自越南传统美术和纹样的奥黛设计作品。图自越通社
 
@@ -188,7 +188,7 @@
 
 2027年越南APEC年标志与识别系统紧扣“共建自立自强、创新创意与共同繁荣的新纪元”主题，以越南莲花形象为灵感，是民族文化认同、APEC合作精神与地区发展愿景的和谐结合，传达APEC年主题。该标志设计深刻体现APEC合作精神，即推动亚太地区团结、自强、经济联通与共同繁荣；同时完整反映一个文化底蕴深厚、创新进取、奋发崛起的越南形象。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw/90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif?w=800&ssl=1&quality=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F3gKAfAVw-DtKLT3vQZxV-cHtbPmcuLmZaSzd8Eur1XjlGTLs4XmXrk5rZShaUEyuTm4PQUknumJGTy224W4iKyX9UiQNnoPaT6DNl2bXk-tutivicRVDk3mVIirxi-5PaNM6gI7GOlfbpmcszzPFQw%2F90a0-nbae18dt-top-10-91ibbc4e1bfn-lbd-tb0bbe1a5t-thbae19bi-dbbc3c3c4e19bi.png.avif&q=75" alt="岘港入选全球十大圣诞与新年理想旅游目的地"></div>
 
 岘港入选全球十大圣诞与新年理想旅游目的地
 
@@ -204,7 +204,7 @@
 
 第33届APEC领导人会议周落下帷幕，亚太经合组织的协调火炬正式移交给越南。这不仅是越南第三次承担这一重大使命，更标志着经过近三十年融入国际社会后，越南对外地位实现强劲转变。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/aKHCXZ2q30qCZSQEcXpLdZaodBfqOoiGwKErx-Rj3gOFKg7vo885sJZ3EX0NJqis/apec-ava.jpg.avif?w=800&ssl=1&quality=75" alt="一周要闻: 越共中央总书记、国家主席苏林率团赴华出席APEC会议"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FaKHCXZ2q30qCZSQEcXpLdZaodBfqOoiGwKErx-Rj3gOFKg7vo885sJZ3EX0NJqis%2Fapec-ava.jpg.avif&q=75" alt="一周要闻: 越共中央总书记、国家主席苏林率团赴华出席APEC会议"></div>
 
 一周要闻: 越共中央总书记、国家主席苏林率团赴华出席APEC会议
 
@@ -220,7 +220,7 @@
 
 本周，2026年第三届越南国际防务展在河内嘉林机场举行，吸引众多企业、组织和国际军事代表团参加。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/hsBD5bBjuqtEspIxhI-wzy-wTSIQRm1YHADwooHqIUeehAktCbdpOaoFFTd5Iyhy/images.jpg.avif?w=800&ssl=1&quality=75" alt="富国岛：从“玉岛”到国际盛会举办地"></div><p align="center"><em>富国岛：从“玉岛”到国际盛会举办地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FhsBD5bBjuqtEspIxhI-wzy-wTSIQRm1YHADwooHqIUeehAktCbdpOaoFFTd5Iyhy%2Fimages.jpg.avif&q=75" alt="富国岛：从“玉岛”到国际盛会举办地"></div><p align="center"><em>富国岛：从“玉岛”到国际盛会举办地</em></p>
 
 在越南西南部海域，有一座风光旖旎的岛屿。这里碧海蓝天，白沙绵延，热带风光令人流连忘返。它曾以理想度假胜地的形象为人熟知，如今，正朝着更广阔的国际舞台迈进。这就是被誉为越南“珍珠岛”的富国岛。从一个备受游客青睐的海滨度假胜地，到各国领导人和国际宾客汇聚的盛会举办地，富国岛正在经历怎样的转变？2027年APEC又将为这座“珍珠岛”带来哪些新的发展机遇？
 
@@ -378,7 +378,7 @@
 
 越南向巴拿马提供5万美元紧急人道主义援助
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/C7MMHZ450-pVN3JsF5JXip5SLjz-nj4sxC3XIAvSrrbQNSCpkPHdVt1-x1HtD-oYlf8nTqLWei805HNeEZgysC73TVuQ-5rpiDmfcjrL8_BVulbfBmqW5PPDAfOfds29U26a8y4vw4QMNYXY75o9_w/vnanet_potal-hoi-thao-quoc-te-huong-toi-55-nam-quan-he-viet-nam-an-do-9225202.jpg.avif?w=800&ssl=1&quality=75" alt="研讨会现场。图自越通社"></div><p align="center"><em>研讨会现场。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FC7MMHZ450-pVN3JsF5JXip5SLjz-nj4sxC3XIAvSrrbQNSCpkPHdVt1-x1HtD-oYlf8nTqLWei805HNeEZgysC73TVuQ-5rpiDmfcjrL8_BVulbfBmqW5PPDAfOfds29U26a8y4vw4QMNYXY75o9_w%2Fvnanet_potal-hoi-thao-quoc-te-huong-toi-55-nam-quan-he-viet-nam-an-do-9225202.jpg.avif&q=75" alt="研讨会现场。图自越通社"></div><p align="center"><em>研讨会现场。图自越通社</em></p>
 
 越印建交55周年：迈向增强型全面战略伙伴关系
 
@@ -406,7 +406,7 @@
 
 2026年11月17日上午，在赴中国出席第三十三届亚太经合组织（APEC）领导人会议周并开展双边活动期间，越共中央总书记、国家主席苏林在深圳市与中共中央总书记、国家主席习近平举行会谈。
 
-<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/7_b_A2A-7C7DBYWDqXzOSgKMo7wloVZAr6oYlXInC0nyiw6-8f7wXCpisBagXStR4Juu7ZxBtERL6A6Hx6xKqARsAho7h67AikLyaYvFl3ZR6GS-g4SxqT7SvVDyAGYllurd_TrMvkId8s9_HtPIuwpLWPVisrsQ468aCQNtUFdCdp6E30JmvkGCQ9PIZlnB/vnanet_vnannet-potal-tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-du-tuan-le-cap-cao-apec-33-9158876.jpg.avif?w=800&ssl=1&quality=75" alt="越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F7_b_A2A-7C7DBYWDqXzOSgKMo7wloVZAr6oYlXInC0nyiw6-8f7wXCpisBagXStR4Juu7ZxBtERL6A6Hx6xKqARsAho7h67AikLyaYvFl3ZR6GS-g4SxqT7SvVDyAGYllurd_TrMvkId8s9_HtPIuwpLWPVisrsQ468aCQNtUFdCdp6E30JmvkGCQ9PIZlnB%2Fvnanet_vnannet-potal-tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-du-tuan-le-cap-cao-apec-33-9158876.jpg.avif&q=75" alt="越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动"></div>
 
 越共中央总书记、国家主席苏林启程出席2026年APEC领导人会议周并在中国开展双边活动
 
