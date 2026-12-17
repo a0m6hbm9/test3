@@ -36,13 +36,13 @@
 
 电话：+33 1 45 68 14 22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/MC42022-10-12_11-40-54%20%281%29%201.jpg.webp?w=1200&ssl=1&quality=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2024-11/hub_safety_of_journalists_1900x800.jpg.webp?w=1200&ssl=1&quality=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75" alt="教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FDSC04455.jpg.webp%3Fitok%3DCBngtMlP%26width%3D289%26height%3D192&q=75" alt="教宗良十四世在教科文组织强力呼吁和平与人的尊严"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/DSC04455.jpg.webp?w=1200&ssl=1&quality=75" alt="教宗良十四世在教科文组织强力呼吁和平与人的尊严"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
 
 
 ---
@@ -86,13 +86,13 @@
 
 电话：+33 1 45 68 15 24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?w=1200&ssl=1&quality=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2024-11/hub_safety_of_journalists_1900x800.jpg.webp?w=1200&ssl=1&quality=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75" alt="教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FDSC04455.jpg.webp%3Fitok%3DCBngtMlP%26width%3D289%26height%3D192&q=75" alt="教宗良十四世在教科文组织强力呼吁和平与人的尊严"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/DSC04455.jpg.webp?w=1200&ssl=1&quality=75" alt="教宗良十四世在教科文组织强力呼吁和平与人的尊严"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
 
 
 ---
@@ -122,13 +122,13 @@
 
 电话：+33 1 45 68 17 29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?w=1200&ssl=1&quality=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/MC42022-10-12_11-40-54%20%281%29%201.jpg.webp?w=1200&ssl=1&quality=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75" alt="教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FDSC04455.jpg.webp%3Fitok%3DCBngtMlP%26width%3D289%26height%3D192&q=75" alt="教宗良十四世在教科文组织强力呼吁和平与人的尊严"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/DSC04455.jpg.webp?w=1200&ssl=1&quality=75" alt="教宗良十四世在教科文组织强力呼吁和平与人的尊严"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
 
 標籤：信息与传播
 
@@ -174,13 +174,13 @@
 
 电话：+33 1 45 68 15 24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?w=1200&ssl=1&quality=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/MC42022-10-12_11-40-54%20%281%29%201.jpg.webp?w=1200&ssl=1&quality=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2024-11/hub_safety_of_journalists_1900x800.jpg.webp?w=1200&ssl=1&quality=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FDSC04455.jpg.webp%3Fitok%3DCBngtMlP%26width%3D289%26height%3D192&q=75" alt="教宗良十四世在教科文组织强力呼吁和平与人的尊严"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/DSC04455.jpg.webp?w=1200&ssl=1&quality=75" alt="教宗良十四世在教科文组织强力呼吁和平与人的尊严"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
 
 
 ---
@@ -214,11 +214,11 @@
 
 电话：+33 1 45 68 17 29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?w=1200&ssl=1&quality=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/MC42022-10-12_11-40-54%20%281%29%201.jpg.webp?w=1200&ssl=1&quality=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2024-11/hub_safety_of_journalists_1900x800.jpg.webp?w=1200&ssl=1&quality=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75" alt="教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
 
@@ -254,11 +254,11 @@
 
 电话：+33 1 45 68 17 29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?w=1200&ssl=1&quality=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/MC42022-10-12_11-40-54%20%281%29%201.jpg.webp?w=1200&ssl=1&quality=75" alt="教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2024-11/hub_safety_of_journalists_1900x800.jpg.webp?w=1200&ssl=1&quality=75" alt="6/7记者遇害案未司法解决， 打击有罪不罚现倒退"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75" alt="教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
 
@@ -376,7 +376,7 @@
 
 2026 年 12 月 7 日至 8 日，教科文组织将在北京召开国际专家磋商会，为拟设立的 “ 联合国教科文组织全球残障知识库 ” 提供建议。会议将探讨知识库如何帮助残障人士组织、政策制定者和实践工作者分享研究证据与实践经验，推动政策和公共服务的改善。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?w=1200&ssl=1&quality=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F0000000000000000000_0.png.webp%3Fitok%3D70921aXf%26width%3D289%26height%3D192&q=75" alt="第三届让文化遗产“活”起来微视频征集公告"></div><p align="center"><em>第三届让文化遗产“活”起来微视频征集公告</em></p>
 
@@ -414,7 +414,7 @@
 
 随着全民信息计划进入新时代，杭州对话表明，包容的数字未来有赖于实用工具、知识共享与伙伴合作，让每个社群都能在塑造影响自身生活的技术方面拥有发言权。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+<div align="center"><img src="https://i3.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/17528.webp?w=1200&ssl=1&quality=75" alt="教科文组织《非物质文化遗产名录》新添60项非遗"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2F0000000000000000000_0.png.webp%3Fitok%3D70921aXf%26width%3D289%26height%3D192&q=75" alt="第三届让文化遗产“活”起来微视频征集公告"></div><p align="center"><em>第三届让文化遗产“活”起来微视频征集公告</em></p>
 

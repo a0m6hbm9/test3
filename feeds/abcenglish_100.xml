@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T00:13:20+00:00</updated>
+  <updated>2026-12-17T00:49:42+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,100 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572</id>
+    <title>Breaking: Unemployment declines slightly to 4.8pc in November as part-time jobs increase</title>
+    <updated>2026-12-17T00:49:42+00:00</updated>
+    <author>
+      <name>Gareth Hutchens and Daniel Ziffer</name>
+    </author>
+    <content type="html"><![CDATA[<p>Australia's unemployment rate has declined slightly to 4.8 per cent in November from 4.9 per cent in October, in seasonally adjusted terms.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572"/>
+    <summary>Australia's unemployment rate has declined slightly to 4.8 per cent in November from 4.9 per cent in October, in seasonally adjusted terms.</summary>
+    <category term="Unemployment"/>
+    <category term="Employment Statistics"/>
+    <category term="Economic Trends and Indicators"/>
+    <category term="Economic Growth"/>
+    <category term="Inflation"/>
+    <category term="Interest Rates"/>
+    <published>2026-12-17T00:49:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/sam-wood-pleads-guilty-to-strangling-and-assault/107510018</id>
+    <title>Breaking: Sam Wood pleads guilty to strangling his wife</title>
+    <updated>2026-12-17T00:45:09+00:00</updated>
+    <author>
+      <name>Owen Jacques</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Melbourne entrepreneur has been in custody since being arrested and charged with two offences on the Sunshine Coast.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/sam-wood-pleads-guilty-to-strangling-and-assault/107510018"/>
+    <summary>The Melbourne entrepreneur has been in custody since being arrested and charged with two offences on the Sunshine Coast.</summary>
+    <category term="Courts"/>
+    <category term="Domestic Violence"/>
+    <published>2026-12-17T00:45:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/victorian-crime-statistics-retail/107510130</id>
+    <title>Crime in Victoria drops but retail offences rise, according to new data</title>
+    <updated>2026-12-17T00:39:20+00:00</updated>
+    <author>
+      <name>Olivia Jenkins</name>
+    </author>
+    <content type="html"><![CDATA[<p>Victoria's crime rate has decreased by four per cent, according to new data from the Crime Statistics Agency but Victoria Police says overall offending levels remain too high.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/victorian-crime-statistics-retail/107510130"/>
+    <summary>Victoria's crime rate has decreased by four per cent, according to new data from the Crime Statistics Agency but Victoria Police says overall offending levels remain too high.</summary>
+    <category term="Crime"/>
+    <published>2026-12-17T00:39:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/new-aemo-analysis-predicts-wa-gas-surplus-until-2037/107508368</id>
+    <title>New analysis predicts WA will have enough gas until 2037</title>
+    <updated>2026-12-17T00:37:11+00:00</updated>
+    <author>
+      <name>Keane Bourke and Daniel Mercer</name>
+    </author>
+    <content type="html"><![CDATA[<p>The AEMO prediction comes after last year's analysis forecast a shortfall by 2030, and is driven by more gas supply coming online alongside renewables use.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/new-aemo-analysis-predicts-wa-gas-surplus-until-2037/107508368"/>
+    <summary>The AEMO prediction comes after last year's analysis forecast a shortfall by 2030, and is driven by more gas supply coming online alongside renewables use.</summary>
+    <category term="Oil and Gas"/>
+    <category term="Energy Industry"/>
+    <category term="State and Territory Government"/>
+    <category term="State and Territory Parliament"/>
+    <category term="Government and Politics"/>
+    <published>2026-12-17T00:37:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/qld-apology-wrong-body-buried-logan-hospital/107510974</id>
+    <title>Breaking: Wrong body buried after man died in Logan Hospital</title>
+    <updated>2026-12-17T00:33:30+00:00</updated>
+    <author>
+      <name>Jessica Black</name>
+    </author>
+    <content type="html"><![CDATA[<p>The man died at Logan Hospital and was prepared for burial, but another person was put into his grave at Mt Gravatt Cemetery in Brisbane's south.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/qld-apology-wrong-body-buried-logan-hospital/107510974"/>
+    <summary>The man died at Logan Hospital and was prepared for burial, but another person was put into his grave at Mt Gravatt Cemetery in Brisbane's south.</summary>
+    <category term="Healthcare Facilities"/>
+    <published>2026-12-17T00:33:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/residents-evacuated-after-shots-fired-in-south-burnett/107510800</id>
+    <title>Breaking: Residents evacuated in South Burnett town after shots fired</title>
+    <updated>2026-12-17T00:28:20+00:00</updated>
+    <author>
+      <name>Aisling Brennan</name>
+    </author>
+    <content type="html"><![CDATA[<p>Police were called following reports of a man firing shots and making threats at a property about 50 kilometres north of Kingaroy.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/residents-evacuated-after-shots-fired-in-south-burnett/107510800"/>
+    <summary>Police were called following reports of a man firing shots and making threats at a property about 50 kilometres north of Kingaroy.</summary>
+    <category term="Public Emergencies"/>
+    <published>2026-12-17T00:28:20+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/tasmanian-government-websites-outage-parks-treasury/107510636</id>
     <title>Several Tasmanian government websites go offline</title>
@@ -286,97 +380,5 @@
     <category term="Sport"/>
     <category term="Twenty20"/>
     <published>2026-12-16T19:42:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/qld-byron-haddow-death-inquest-bali-pool/107503346</id>
-    <title>Family's search for answers after 23yo's body returned from Bali without heart</title>
-    <updated>2026-12-16T19:36:26+00:00</updated>
-    <author>
-      <name>Jordan Bissell, Claudia Williams, and Lottie Twyford</name>
-    </author>
-    <content type="html"><![CDATA[<p>After three days of evidence, his family says they are "none the wiser" about what happened, while the coroner is due to hand down his findings in the coming months.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/qld-byron-haddow-death-inquest-bali-pool/107503346"/>
-    <summary>After three days of evidence, his family says they are "none the wiser" about what happened, while the coroner is due to hand down his findings in the coming months.</summary>
-    <category term="Courts"/>
-    <published>2026-12-16T19:36:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/opposition-greens-demand-better-privacy-protections-cyber-hacks/107508914</id>
-    <title>Opposition and Greens criticise Labor for being too slow to protect data</title>
-    <updated>2026-12-16T19:29:23+00:00</updated>
-    <author>
-      <name>Evelyn Manfield</name>
-    </author>
-    <content type="html"><![CDATA[<p>As Australians grapple with an onslaught of cyber breaches, the federal opposition and Greens argue the government has been too slow to act on privacy reforms.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/opposition-greens-demand-better-privacy-protections-cyber-hacks/107508914"/>
-    <summary>As Australians grapple with an onslaught of cyber breaches, the federal opposition and Greens argue the government has been too slow to act on privacy reforms.</summary>
-    <category term="Data Privacy"/>
-    <category term="Federal Parliament"/>
-    <category term="Government Policy"/>
-    <category term="Cyber Security"/>
-    <category term="Cyber Crime"/>
-    <published>2026-12-16T19:29:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/bondi-terror-attack-royal-commission-antisemitism-final-report/107399158</id>
-    <title>The ordinary men and women who spoke up to combat hate</title>
-    <updated>2026-12-16T19:29:08+00:00</updated>
-    <author>
-      <name>Victoria Pengilley and Phoebe Pin</name>
-    </author>
-    <content type="html"><![CDATA[<p>As the Royal Commission on Antisemitism and Social Cohesion prepares to deliver its final report, those who gave evidence reflect on what it has achieved and whether it will lead to lasting change.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/bondi-terror-attack-royal-commission-antisemitism-final-report/107399158"/>
-    <summary>As the Royal Commission on Antisemitism and Social Cohesion prepares to deliver its final report, those who gave evidence reflect on what it has achieved and whether it will lead to lasting change.</summary>
-    <category term="Royal Commissions"/>
-    <published>2026-12-16T19:29:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/vic-cemetery-theft-campbellfield-melbourne/107509704</id>
-    <title>Dozens of plaques stolen from Melbourne cemetery</title>
-    <updated>2026-12-16T19:06:56+00:00</updated>
-    <content type="html"><![CDATA[<p>Police say the plaques are worth about $40,000, but are "irreplaceable" for grieving families.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/vic-cemetery-theft-campbellfield-melbourne/107509704"/>
-    <summary>Police say the plaques are worth about $40,000, but are "irreplaceable" for grieving families.</summary>
-    <category term="Crime"/>
-    <published>2026-12-16T19:06:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/adelaide-oval-beer-politics-spill-into-golf-course/107507162</id>
-    <title>Adelaide Oval beer backlash spills into golf course controversy</title>
-    <updated>2026-12-16T19:05:27+00:00</updated>
-    <author>
-      <name>Thomas Kelsall</name>
-    </author>
-    <content type="html"><![CDATA[<p>By handing over the North Adelaide Golf Course to Adelaide Oval's management, along with a $103 million loan, the Malinauskas government has opened itself up to a range of new accusations – and waded into the fraught politics of Adelaide Oval beer prices.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/adelaide-oval-beer-politics-spill-into-golf-course/107507162"/>
-    <summary>By handing over the North Adelaide Golf Course to Adelaide Oval's management, along with a $103 million loan, the Malinauskas government has opened itself up to a range of new accusations – and waded into the fraught politics of Adelaide Oval beer prices.</summary>
-    <category term="State and Territory Government"/>
-    <category term="Golf"/>
-    <category term="Infrastructure"/>
-    <category term="Urban Development and Planning"/>
-    <category term="Protests and Demonstrations"/>
-    <published>2026-12-16T19:05:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/quiz-christmas-books-trivia/107504952</id>
-    <title>Buzzers ready! It's time for the Christmas books quiz</title>
-    <updated>2026-12-16T18:30:00+00:00</updated>
-    <author>
-      <name>Nicola Heath</name>
-    </author>
-    <content type="html"><![CDATA[<p>The festive season is upon us! Get in the Christmas spirit with our Yuletide literary quiz.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/quiz-christmas-books-trivia/107504952"/>
-    <summary>The festive season is upon us! Get in the Christmas spirit with our Yuletide literary quiz.</summary>
-    <category term="Books"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <category term="Fiction"/>
-    <category term="Kids Books"/>
-    <published>2026-12-16T18:30:00+00:00</published>
   </entry>
 </feed>

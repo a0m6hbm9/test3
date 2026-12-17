@@ -1,3 +1,17 @@
+### 特朗普指與習近平討論人工智能護欄　稱「非頂級晶片」方面願合作
+
+*2026-12-17 08:36*
+
+added by RTHK
+
+特朗普指與習近平討論人工智能護欄 稱「非頂級晶片」方面願合作
+
+2026-12-17 HKT 08:36
+
+美國總統特朗普說，在晚宴期間與中國國家主席習近平討論有關人工智能安全護欄的問題。 特朗普接受路透社電話訪問時表示，習近平傾向採取一些措施，為人工智能設置安全護欄，兩國將決定共同、還是分別採取行動，如果習近平採取有關措施，他亦想這麼做。 被問到晶片領域的合作時，特朗普說在非頂級晶片方面，美方非常願意合作。他又說與習近平談及Nvidia行政總裁黄仁勳的風波，中方覺得事件令人遺憾，習近平是非常尊重黄仁勳。 特朗普指晚宴期間，與習近平無過多討論台灣，涉及朝鮮問題的討論亦非常簡短，這個並非主要談論議題。他形容不會共晉了3個小時晚餐，卻無發生一些非常好的事情，或沒有產生一些良好的感受。特朗普又說兩人討論了貿易問題，但他無詳細說明。 編輯：羅宇光
+
+
+---
 ### 聯儲局鮑曼：降通脹仍是重中之重　關注政策收緊對科技業投資影響
 
 *2026-12-17 07:49*
@@ -8,7 +22,7 @@ added by RTHK
 
 2026-12-17 HKT 07:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881838_1_20261217073922.jpg&q=75" alt="鮑曼表示，將通脹率降至2%目標仍是重中之重，又指聯儲局必須隨著形勢的演變作出反應。（新華社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881838_1_20261217073922.jpg?w=800&ssl=1&quality=75" alt="鮑曼表示，將通脹率降至2%目標仍是重中之重，又指聯儲局必須隨著形勢的演變作出反應。（新華社資料圖片）"></div>
 
 鮑曼表示，將通脹率降至2%目標仍是重中之重，又指聯儲局必須隨著形勢的演變作出反應。（新華社資料圖片）
 
@@ -24,7 +38,7 @@ added by RTHK
 
 2026-12-17 HKT 06:57
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881833_1_20261217065710.jpg&q=75" alt="港股美國預託證券普遍向下。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881833_1_20261217065710.jpg?w=800&ssl=1&quality=75" alt="港股美國預託證券普遍向下。（法新社資料圖片）"></div>
 
 港股美國預託證券普遍向下。（法新社資料圖片）
 
@@ -40,7 +54,7 @@ added by RTHK
 
 2026-12-17 HKT 06:49
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881832_1_20261217064951.jpg&q=75" alt="塞爾維亞當局表示，搜救隊繼續檢查受爆炸波及的巴里奇區域，確保沒有危險。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881832_1_20261217064951.jpg?w=800&ssl=1&quality=75" alt="塞爾維亞當局表示，搜救隊繼續檢查受爆炸波及的巴里奇區域，確保沒有危險。（路透社）"></div>
 
 塞爾維亞當局表示，搜救隊繼續檢查受爆炸波及的巴里奇區域，確保沒有危險。（路透社）
 
@@ -58,7 +72,7 @@ added by RTHK
 
 2026-12-17 HKT 06:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881831_1_20261217072219.jpg&q=75" alt="麥干尼爾在36分鐘為利物浦建功。（路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881831_1_20261217072219.jpg?w=800&ssl=1&quality=75" alt="麥干尼爾在36分鐘為利物浦建功。（路透社）"></div>
 
 麥干尼爾在36分鐘為利物浦建功。（路透社）
 
@@ -112,7 +126,7 @@ added by RTHK
 
 2026-12-17 HKT 06:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881829_1_20261217070039.jpg&q=75" alt="美股3大指數全線高收。（法新社資料圖片）"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881829_1_20261217070039.jpg?w=800&ssl=1&quality=75" alt="美股3大指數全線高收。（法新社資料圖片）"></div>
 
 美股3大指數全線高收。（法新社資料圖片）
 
@@ -831,21 +845,3 @@ added by RTHK
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881773_1_20261216170531.jpg&q=75" alt="天文台料周六氣溫顯著下降 周日和周一早晚市區最低約11度"></div>
 
 天文台表示，受東北季候風持續影響，未來一兩日廣東沿岸早晚清涼，同時一道廣闊雲帶會為該區帶來幾陣雨。預料一道冷鋒會在星期六橫過華南沿岸，該區氣溫顯著下降及有雨。隨後的強烈冬季季候風會在下周初為華南帶來寒冷及乾燥的天氣。 天文台預測，星期六日間氣溫顯著下降，星期日及星期一早晚寒冷，市區最低氣溫11度左右，新界再低幾度。隨著季候風稍為緩和，下周中期廣東氣溫回升，但早上仍然清涼。 編輯：許敬軒
-
-
----
-### 運輸署：港珠澳大橋珠海口岸往香港方向車輛通關廣場現時非常繁忙
-
-*2026-12-16 17:03*
-
-added by RTHK
-
-運輸署：港珠澳大橋珠海口岸往香港方向車輛通關廣場現時非常繁忙
-
-2026-12-16 HKT 17:03
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881772_1_20261216171237.jpg&q=75" alt="港珠澳大橋珠海口岸往香港方向的車輛通關廣場，現時非常繁忙，運輸署呼籲計劃駕駛私家車返港的市民，妥善規劃行程。（新華社資料圖片）"></div>
-
-港珠澳大橋珠海口岸往香港方向的車輛通關廣場，現時非常繁忙，運輸署呼籲計劃駕駛私家車返港的市民，妥善規劃行程。（新華社資料圖片）
-
-運輸署公布，根據珠海方面資訊，港珠澳大橋珠海口岸往香港方向的車輛通關廣場，現時非常繁忙，呼籲計劃駕駛私家車返港的市民，妥善規劃行程，預留充裕交通時間，輪候時保持忍讓。 署方表示，市民可於開始行程前透過「港珠澳大橋珠海口岸」或「珠海發布」微信公眾號內的「大橋口岸實時通關」服務，查詢大橋珠海口岸的車輛實時通關情況，市民亦可考慮乘搭金巴返港。 編輯：李俊傑

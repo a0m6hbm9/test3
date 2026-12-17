@@ -1,3 +1,63 @@
+### Breaking: Unemployment declines slightly to 4.8pc in November as part-time jobs increase
+
+*2026-12-17 00:49｜Gareth Hutchens and Daniel Ziffer*
+
+Australia's unemployment rate has declined slightly to 4.8 per cent in November from 4.9 per cent in October, in seasonally adjusted terms.
+
+標籤：Unemployment、Employment Statistics、Economic Trends and Indicators、Economic Growth、Inflation、Interest Rates
+
+
+---
+### Breaking: Sam Wood pleads guilty to strangling his wife
+
+*2026-12-17 00:45｜Owen Jacques*
+
+The Melbourne entrepreneur has been in custody since being arrested and charged with two offences on the Sunshine Coast.
+
+標籤：Courts、Domestic Violence
+
+
+---
+### Crime in Victoria drops but retail offences rise, according to new data
+
+*2026-12-17 00:39｜Olivia Jenkins*
+
+Victoria's crime rate has decreased by four per cent, according to new data from the Crime Statistics Agency but Victoria Police says overall offending levels remain too high.
+
+標籤：Crime
+
+
+---
+### New analysis predicts WA will have enough gas until 2037
+
+*2026-12-17 00:37｜Keane Bourke and Daniel Mercer*
+
+The AEMO prediction comes after last year's analysis forecast a shortfall by 2030, and is driven by more gas supply coming online alongside renewables use.
+
+標籤：Oil and Gas、Energy Industry、State and Territory Government、State and Territory Parliament、Government and Politics
+
+
+---
+### Breaking: Wrong body buried after man died in Logan Hospital
+
+*2026-12-17 00:33｜Jessica Black*
+
+The man died at Logan Hospital and was prepared for burial, but another person was put into his grave at Mt Gravatt Cemetery in Brisbane's south.
+
+標籤：Healthcare Facilities
+
+
+---
+### Breaking: Residents evacuated in South Burnett town after shots fired
+
+*2026-12-17 00:28｜Aisling Brennan*
+
+Police were called following reports of a man firing shots and making threats at a property about 50 kilometres north of Kingaroy.
+
+標籤：Public Emergencies
+
+
+---
 ### Several Tasmanian government websites go offline
 
 *2026-12-17 00:13*
@@ -185,63 +245,3 @@ There have been nine confirmed cases in Mornington Island and Doomadgee, but hea
 Mahli Beardman scoops a handsome payday after the promising young Australian quick bowler found himself the subject of a bidding war at the Indian Premier League auction.
 
 標籤：Cricket、Sport、Twenty20
-
-
----
-### Family's search for answers after 23yo's body returned from Bali without heart
-
-*2026-12-16 19:36｜Jordan Bissell, Claudia Williams, and Lottie Twyford*
-
-After three days of evidence, his family says they are "none the wiser" about what happened, while the coroner is due to hand down his findings in the coming months.
-
-標籤：Courts
-
-
----
-### Opposition and Greens criticise Labor for being too slow to protect data
-
-*2026-12-16 19:29｜Evelyn Manfield*
-
-As Australians grapple with an onslaught of cyber breaches, the federal opposition and Greens argue the government has been too slow to act on privacy reforms.
-
-標籤：Data Privacy、Federal Parliament、Government Policy、Cyber Security、Cyber Crime
-
-
----
-### The ordinary men and women who spoke up to combat hate
-
-*2026-12-16 19:29｜Victoria Pengilley and Phoebe Pin*
-
-As the Royal Commission on Antisemitism and Social Cohesion prepares to deliver its final report, those who gave evidence reflect on what it has achieved and whether it will lead to lasting change.
-
-標籤：Royal Commissions
-
-
----
-### Dozens of plaques stolen from Melbourne cemetery
-
-*2026-12-16 19:06*
-
-Police say the plaques are worth about $40,000, but are "irreplaceable" for grieving families.
-
-標籤：Crime
-
-
----
-### Adelaide Oval beer backlash spills into golf course controversy
-
-*2026-12-16 19:05｜Thomas Kelsall*
-
-By handing over the North Adelaide Golf Course to Adelaide Oval's management, along with a $103 million loan, the Malinauskas government has opened itself up to a range of new accusations – and waded into the fraught politics of Adelaide Oval beer prices.
-
-標籤：State and Territory Government、Golf、Infrastructure、Urban Development and Planning、Protests and Demonstrations
-
-
----
-### Buzzers ready! It's time for the Christmas books quiz
-
-*2026-12-16 18:30｜Nicola Heath*
-
-The festive season is upon us! Get in the Christmas spirit with our Yuletide literary quiz.
-
-標籤：Books、Arts, Culture and Entertainment、Fiction、Kids Books

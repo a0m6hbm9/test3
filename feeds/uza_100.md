@@ -360,6 +360,18 @@ U-20亚洲杯将于2027年3月24日至4月10日在中国杭州举行。由贾莫
 
 
 ---
+### 我国总统祝贺贾沃希尔·辛达罗夫取得历史性胜利
+
+*2026-12-11 08:20｜Sherzod Isayev*
+
+沙夫卡特·米尔济约耶夫总统今天夜间与国际象棋世界冠军、我国同胞贾沃希尔·辛达罗夫进行了电话交谈。
+
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/10/d70e53d487a5b31e09985f8e184bbe48_low.jpg?w=800&ssl=1&quality=75" alt="贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军"></div>
+
+贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军
+
+
+---
 ### 在布哈拉地区，与会者讨论了改革的成效和未来的优先事项
 
 *2026-04-02 16:36｜Sherzod Isayev*
@@ -369,18 +381,6 @@ U-20亚洲杯将于2027年3月24日至4月10日在中国杭州举行。由贾莫
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F24%2F15%2F43%2FeiYmVf1AFP4l0WqnqOgwlhynfG1wfrUu_low.jpg&q=75" alt="在安集延，确保经济增长和人民福祉的优先任务已经确定"></div>
 
 在安集延，确保经济增长和人民福祉的优先任务已经确定
-
-
----
-### 我国总统祝贺贾沃希尔·辛达罗夫取得历史性胜利
-
-*2026-12-11 08:20｜Sherzod Isayev*
-
-沙夫卡特·米尔济约耶夫总统今天夜间与国际象棋世界冠军、我国同胞贾沃希尔·辛达罗夫进行了电话交谈。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F10%2Fd70e53d487a5b31e09985f8e184bbe48_low.jpg&q=75" alt="贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军"></div>
-
-贾沃希尔·辛达罗夫夺得国际象棋王冠，成为第19位世界冠军
 
 
 ---

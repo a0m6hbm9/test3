@@ -1,3 +1,43 @@
+### US Senate passes Chinese car ban through 2042
+
+*2026-12-17 08:17*
+
+added by RTHK
+
+US Senate passes Chinese car ban through 2042
+
+2026-12-17 HKT 08:17
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881842_1_20261217081730.jpg?w=800&ssl=1&quality=75" alt="China has said it strongly opposes the bill that, if enacted, would keep Chinese vehicles out of the US until at least 2042. File photo: Reuters"></div>
+
+China has said it strongly opposes the bill that, if enacted, would keep Chinese vehicles out of the US until at least 2042. File photo: Reuters
+
+The US Senate on Wednesday unanimously passed legislation that would ban Chinese cars until at least 2042 in the United States, the most significant auto legislation in decades. A change was made to the threshold where minority ownership by Chinese investors would trigger the law's requirements clearing passage. The US House could vote as soon as later on Wednesday on the bill and send it to US President Donald Trump for his signature. The legislation would allow the US Commerce Department to extend the ban indefinitely on national security grounds and could effectively keep Chinese vehicles out of the US market, the world's most profitable place to sell cars, for at least a generation. "If Chinese vehicles come into the US artificially subsidised, it will be an extinction-level event for this industry," said US Senator Elissa Slotkin, a Michigan Democrat. Legislation approved by the Senate Commerce Committee in July would ban companies with more than 15 percent ownership by Chinese entities from selling vehicles in the US, even if the vehicles were made elsewhere. That measure could have barred sales from Mercedes-Benz, senators said. ⁠The previous version would have applied until 2029 to automakers with 20 percent or more Chinese ownership and as of 2030 would have applied to automakers with 15 percent or more, but ⁠the Commerce Department could waive that provision for specific automakers. The revised version would apply until 2029 to automakers with 25 percent or more Chinese ownership and then drop to 20 percent, two sources told Reuters. Mercedes-Benz has just under 20 percent Chinese ownership. State-owned Chinese automaker BAIC Group owns nearly 10 percent of Mercedes-Benz, as does ⁠Chinese automaker Geely's Chair Li Shufu. The automaker has endorsed the bill. China said on Saturday it had summoned General Motors and other US automakers over proposed legislation. China said it strongly opposed the US bill and had sought details from the automakers, urging them to help safeguard global automotive supply chains. Trump said in September he would not oppose Chinese automakers building cars in the United States despite widespread opposition from US lawmakers and car companies. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### NBA to add expansion teams in Vegas, Seattle: report
+
+*2026-12-17 08:07*
+
+added by RTHK
+
+NBA to add expansion teams in Vegas, Seattle: report
+
+2026-12-17 HKT 08:07
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881840_1_20261217075117.jpg?w=800&ssl=1&quality=75" alt="NBA commissioner Adam Silver has said he's hopeful that the league will be expanding to Las Vegas and Seattle. File photo: Reuters"></div>
+
+NBA commissioner Adam Silver has said he's hopeful that the league will be expanding to Las Vegas and Seattle. File photo: Reuters
+
+NBA team owners are expected to award expansion teams to Las Vegas and Seattle after hearing presentations from prospective ownership groups from those cities, ESPN reported on Wednesday. Citing unnamed sources, the report said the Las Vegas team is expected to go to Walmart heiress Nancy Walton Laurie and her husband Bill Laurie for US$13 billion – US$10.5 billion for the club plus US$2.5 billion for a new arena. The Seattle team is expected to be awarded for US$8 billion to Samantha Holloway, owner of the NHL Seattle Kraken, and play in the same new arena the hockey team calls home. NBA owners will vote next week to approve to the Las Vegas team with the league working to finalise the Seattle deal into early next year, according to the report. NBA commissioner Adam Silver said at last Friday's NBA Cup final that "we have made tremendous progress with both Las Vegas and Seattle... and I'm hopeful that we're ultimately going to be expanding to both of those cities." Silver said the Seattle arena was "essentially NBA ready" while he had been looking last week at potential NBA arena sites in Las Vegas for the "multi-year project" of site selection, arena design, legal approvals and the start of construction. The teams would be targeted to join the NBA for the 2029-30 campaign, Silver said. That would give the NBA a total of 32 teams and, with both new teams in the western United States, would require some measure of realignment for balance, with either Memphis or Minnesota moving to the Eastern Conference to have 16 clubs in each conference. Silver, however, did not rule out a greater shakeup of NBA divisions. "It's an opportunity to take a step back and really think about what the best way is to present the competition," Silver said. The Seattle SuperSonics were added as an NBA expansion team in 1967 and won an NBA title in 1979. They returned to the NBA Finals in 1996 but lost to the Michael Jordan-led Chicago Bulls. In 2006, after being unable to obtain assurances of renovation for their home arena, the Sonics' owners sold the club to Oklahoma businessman Clay Bennett for US$350 million. The same arena, with renovations, would be the club's new home after being reworked for the expansion NHL Kraken's debut in 2021. In April 2008, club owners approved moving the team to Oklahoma City, where it was renamed the Thunder. In 2013, a Seattle group made a pitch to relocate the Sacramento Kings to Seattle, but team owners voted against the move and Indian-born businessman Vivek Ranadive saved the club for the California capital. Silver has said the new Seattle team would take the SuperSonics name and history of the former club with the blessings of Bennett and the Thunder. "I don't think there's any opportunity in the history of sports quite like this where you have a multi-generational fan base that already exists. We can all even picture the green and yellow, the SuperSonics name is out there," Silver said. "I've talked directly to Clay Bennett and Oklahoma City, which is more than willing to return that history to the community and knows that, and strongly feels that, would be the right thing to do," Silver said. "I'm looking at my basketball operations folks to understand exactly how that works. But yes, the notion is and I've said (Bennett) wants to make that contribution. I think it's important for him as well that the Sonic heritage be kept together." Las Vegas has been a hotbed for clubs with the NHL arriving in 2017, the NFL Raiders relocating from Oakland in 2020 and Major League Baseball's former Oakland A's awaiting the opening of a new Vegas ballpark in 2028. (AFP)
+
+Edited by Cecil Wong
+
+
+---
 ### Liverpool's young guns fire Reds into League Cup semis
 
 *2026-12-17 07:50*
@@ -10,7 +50,7 @@ Liverpool's young guns fire Reds into League Cup semis
 
 2026-12-17 HKT 07:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881839_1_20261217074327.jpg&q=75" alt="James McConnell scored his first senior Liverpool goal in a 4-2 win over Bournemouth at Anfield. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881839_1_20261217074327.jpg?w=800&ssl=1&quality=75" alt="James McConnell scored his first senior Liverpool goal in a 4-2 win over Bournemouth at Anfield. Photo: Reuters"></div>
 
 James McConnell scored his first senior Liverpool goal in a 4-2 win over Bournemouth at Anfield. Photo: Reuters
 
@@ -30,7 +70,7 @@ PSG see off Sundowns to retain Intercontinental Cup
 
 2026-12-17 HKT 07:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881837_1_20261217073657.jpg&q=75" alt="PSG retained the Intercontinental Cup with a 2-0 win at the Ahmad bin Ali Stadium in Qatar. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881837_1_20261217073657.jpg?w=800&ssl=1&quality=75" alt="PSG retained the Intercontinental Cup with a 2-0 win at the Ahmad bin Ali Stadium in Qatar. Photo: Reuters"></div>
 
 PSG retained the Intercontinental Cup with a 2-0 win at the Ahmad bin Ali Stadium in Qatar. Photo: Reuters
 
@@ -50,7 +90,7 @@ Six 2030 World Cup hosts to qualify automatically
 
 2026-12-17 HKT 07:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881821_1_20261217025052.jpg&q=75" alt="Conmebol President Paraguayan Alejandro Dominguez celebrates the ratification of Argentina, Paraguay, and Uruguay as host countries. Photo: AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881821_1_20261217025052.jpg?w=800&ssl=1&quality=75" alt="Conmebol President Paraguayan Alejandro Dominguez celebrates the ratification of Argentina, Paraguay, and Uruguay as host countries. Photo: AFP"></div>
 
 Conmebol President Paraguayan Alejandro Dominguez celebrates the ratification of Argentina, Paraguay, and Uruguay as host countries. Photo: AFP
 
@@ -70,7 +110,7 @@ France wants April 1 start for kids social media ban
 
 2026-12-17 HKT 07:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881820_1_20261217024039.jpg&q=75" alt="The govt has reworked its proposal in a second attempt to introduce such a ban after an earlier version was struck down by the Constitutional Council. Image: AFP"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881820_1_20261217024039.jpg?w=800&ssl=1&quality=75" alt="The govt has reworked its proposal in a second attempt to introduce such a ban after an earlier version was struck down by the Constitutional Council. Image: AFP"></div>
 
 The govt has reworked its proposal in a second attempt to introduce such a ban after an earlier version was struck down by the Constitutional Council. Image: AFP
 
@@ -90,7 +130,7 @@ Newcastle announce plans to build brand new stadium
 
 2026-12-17 HKT 07:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881811_1_20261217002243.jpg&q=75" alt="Moving from St James Park to a new stadium would allow Newcastle to accommodate at least 14,000 more fans. File photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881811_1_20261217002243.jpg?w=800&ssl=1&quality=75" alt="Moving from St James Park to a new stadium would allow Newcastle to accommodate at least 14,000 more fans. File photo: Reuters"></div>
 
 Moving from St James Park to a new stadium would allow Newcastle to accommodate at least 14,000 more fans. File photo: Reuters
 
@@ -110,7 +150,7 @@ EU, India formally sign 'mother of all' trade deals
 
 2026-12-17 HKT 07:35
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881812_1_20261217003114.jpg&q=75" alt="European Council President Antonio Costa, Indian Prime Minister Narendra Modi and European Commission President Ursula von der Leyen attended a signing ceremony in Brussels. Photo: Reuters"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1881812_1_20261217003114.jpg?w=800&ssl=1&quality=75" alt="European Council President Antonio Costa, Indian Prime Minister Narendra Modi and European Commission President Ursula von der Leyen attended a signing ceremony in Brussels. Photo: Reuters"></div>
 
 European Council President Antonio Costa, Indian Prime Minister Narendra Modi and European Commission President Ursula von der Leyen attended a signing ceremony in Brussels. Photo: Reuters
 
@@ -194,6 +234,8 @@ Israeli strike kills four UN peacekeepers in Syria
 
 Israeli soldiers helped transport people injured in the shelling to Israel for treatment. Photo: AFP
 
+Jamie Clarke reports
+
 At least four Nepalese peacekeepers were killed and several were injured when a shell fired by the Israeli military hit a United Nations facility in southern Syria on Wednesday. UN peacekeeping chief Jean-Pierre Lacroix said the peacekeepers were members of the UN Disengagement Observer Force, which is deployed in the buffer zone in the Israeli-occupied Golan Heights. The Israeli military confirmed that an artillery shell fired during a military operation in the security zone in southern Syria had "inadvertently" struck a UN facility, but did not give any details of casualties. "I want to express my profound sorrow and my deep condolences to the families and colleagues of the two Nepalese peacekeepers were killed early this morning when their position in the Golan was struck by fire from the Israeli Defense Forces," UN Secretary-General Antonio Guterres said in a statement. Syria "condemns, in the strongest terms, the targeting by Israeli occupation forces of a position belonging to the UNDOF near Mount Hermon in the south of the country," the Syrian foreign ministry said in a statement. The attack was "a flagrant violation of international law and a blatant assault on the sanctity of United Nations premises and the safety of their personnel," it said. Since the fall of longtime Syrian leader Bashar al-Assad in December 2024, Israel has established a de facto security zone in southern Syria, where its forces regularly conduct patrols, set up checkpoints and carry out searches and raids in villages. Syria has repeatedly called on Israel's military to withdraw to the buffer zone separating Syria from the Israeli-occupied Golan Heights. Israel has cited security concerns to justify its military operations inside Syria. The Israeli military expressed regret over what it said was an unintended strike, while Israeli Prime Minister Gadi Eisenkot ordered an investigation into the incident. It said several of the injured personnel were receiving medical treatment at hospitals in Israel after they were evacuated into Israeli territory following the attack. It said later on Wednesday that an initial inquiry determined that a reserve artillery battery operating under a brigade fired a shell that "deviated from its intended target and struck the UN post". It did not give details on the target. UNDOF was established in 1974 to supervise the disengagement of Israeli and Syrian forces, maintain the ceasefire and monitor the area of separation and the ceasefire line between the two countries. Nepal is the largest contributor among the 13 countries providing troops to the force, with more than 240 uniformed personnel. Israeli Foreign Minister Yair Lapid called his Nepalese counterpart to express his condolences to the families of those killed, a ministry statement said. Israel's ambassador to the United Nations, Danny Danon, also expressed regret over the incident, saying Israel was working with UN officials to assist with medical treatment and evacuation efforts. The European Union said it welcomed Israel’s announcement of an investigation into the death of the UN peacekeepers. "The EU takes note of the acknowledgment by the Israeli government that the shelling of a UN facility was accidental. We welcome that the Israeli government has ordered a full investigation into the incident," spokesman Anouar El Anouni posted online, adding the bloc was "saddened" by the deaths. (Agencies)
 
 Edited by Cecil Wong
@@ -233,6 +275,8 @@ Russia, Ukraine continue largest prisoner swap yet
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881800_1_20261216222609.jpg&q=75" alt="Ukrainian POWs return to their country after the prisoner exchange. Photo: Reuters"></div>
 
 Ukrainian POWs return to their country after the prisoner exchange. Photo: Reuters
+
+Jamie Clarke reports
 
 Russia and Ukraine exchanged 502 prisoners from each side on Wednesday in a deal overseen by US envoys, officials said, bringing the total released in two days to just over 2,000 – the biggest such swap of the nearly 5-year-old war. Russia’s ambassador to Belarus, Boris Gryzlov, said Moscow and Kyiv plan to conduct another exchange before the end of the year. US mediators Steve Witkoff and Jared Kushner went to a snowy Belarus border crossing for the exchange and depicted it as a sign of progress towards peace. Witkoff told reporters that he hoped that prisoner exchanges will help “build trust” between Russia and Ukraine. However, while this week’s exchanges are one of the few tangible achievements of the peace efforts, the agreement did little to remove major obstacles to a peace settlement as both sides remain far apart in their demands. Russia and Ukraine have been negotiating prisoner exchanges throughout the war, and the main significance of the latest operation is the number of captured soldiers involved. Exchanges are one of the few areas in which the two sides have been able to reach agreement. Unlike more contentious issues, such as territorial concessions, they have never required parties to bridge fundamentally opposing positions. It was the first publicly reported trip to Belarus by Witkoff and Kushner, who are mediating talks between Moscow and Kyiv on behalf of US President Donald Trump. Belarus borders Russia and Ukraine. The envoys disembarked from their plane hours after Russian drones and missiles killed 12 people in Ukraine from late Tuesday to early Wednesday. “President Trump wanted us to be here today to make sure everything went smoothly,” Kushner said at Homel airport in Belarus. Trump “really believes that this whole region has a very, very bright future if we’re able to end this war, which is why he’s been working so hard,” Kushner told reporters. Witkoff said he hoped the prisoner swap would “change some lives and people's perceptions”. Trump is “pushing relentlessly for peace”, he said. Ukrainian POWs arrived at Homel airport on three aircraft and were then taken in 11 buses and 16 ambulances to the Nova Huta border crossing between Belarus and Ukraine, according to Belarusian authorities. With little progress in the talks, Trump has increasingly soured on Ukrainian President Volodymyr Zelenskyy while recently calling Russian President Vladimir Putin a friend. Trump said on Tuesday that his “gut” tells him that Zelenskyy does not want a deal to end the war with Moscow while he believes Putin does. Zelenskyy, for his part, has complained that the Pentagon is not delivering to Ukraine paid-for Patriot missiles that could stop Russia’s ballistic missiles and that SpaceX’s military-grade version of the Starlink satellite internet service, which is the backbone of Ukraine’s drone operations and communication, isn’t working properly. Zelenskyy met on Wednesday in Paris with French President Emmanuel Macron, aiming to secure backing, financing and industrial know-how for a new missile-defence system to help defend Ukraine. (AP)
 
@@ -493,6 +537,8 @@ Lai Chi Chong emergency alert test on Jan 6
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881746_1_20261216134813.jpg&q=75" alt="Authorities said the test location was chosen in the relatively remote Lai Chi Chong area to minimise the impact on the general public while still achieving publicity awareness. Photo: RTHK"></div>
 
 Authorities said the test location was chosen in the relatively remote Lai Chi Chong area to minimise the impact on the general public while still achieving publicity awareness. Photo: RTHK
+
+Noel Tai speaks to Hailey Yip
 
 The government will conduct a one-off emergency alert system (EAS) test in the vicinity of Lai Chi Chong in Sai Kung at 1pm on January 6. During the test, people in Lai Chi Chong, Sham Chung, Nam Shan Tung, Tai Mei Tuk and surrounding areas will receive a text message on their mobile phones, accompanied by a 10-second alarm and vibration. The EAS, launched in 2020, allows government departments to disseminate important real-time messages to mobile phone users during emergencies such as extreme weather events, major public safety incidents or large-scale public health emergencies. Noel Tai, assistant secretary of the Security Bureau, said the system was enhanced in February to support alerts on either a territory-wide or regional basis, covering one or more of Hong Kong’s 18 districts. She added that the administrative processing time needed to issue an alert had been shortened from an hour to about 15 minutes. Authorities said the test location was chosen in the relatively remote Lai Chi Chong area to minimise the impact on the general public while still achieving publicity awareness. According to Tai, members of the Civil Aid Service, care teams and other relevant personnel have already begun contacting residents and villagers in the area to explain the test in advance, and notices have been posted nearby for potential hikers. “Many countries or places will conduct this type of test for the emergency alert system, or [an] equivalent type of system, and under these circumstances they will conduct it whether on an annual basis or on an irregular basis based on [necessity]," she said. "They will also clearly mention that it is for testing purposes only. So Hong Kong’s practice [for] the coming test is consistent with the practice [seen] worldwide.” Asked whether the test would be regularised, Tai said the government had been conducting ongoing internal tests on a regular basis and would review the results of the upcoming test. "If it is required and we consider there is a necessity, we will definitely consider holding this type of test at another location," she said. "The running of this test for this time is concerned many collaboration in between different departments and also it will cause some effect to the citizens as well." She added that feedback and materials collected from the test, including public response, would be used for future publicity.
 
@@ -1953,51 +1999,5 @@ Australians mark one year since Bondi Beach shooting
 Australian lifesavers gather on Bondi Beach to mark the first anniversary of a mass shooting that targeted a Hanukkah celebration. Photo: Reuters
 
 Flags flew at half-mast as rescuers gathered to pay tribute at the world-famous Bondi Beach on Monday, one year since gunmen opened fire at a Hanukkah festival in Australia's worst mass shooting in decades. Last year's attack, allegedly by a father and son, was one of the worst on Jews worldwide since the October 7, 2023, killings by Hamas in Israel. Fifteen people were killed – including a 10-year-old girl and elderly Holocaust survivors – and dozens were wounded. An elderly woman became the 16th victim last month, dying from complications linked to her wounds. One year on and the shooting still stirs widespread anger over the failure to shield Jewish Australians from harm. "There's still an element of disbelief," Alex Ryvchin of the Executive Council of Australian Jewry said. "In our hearts you still can't quite believe it happened." On Friday, a high-powered royal commission tasked with investigating the shooting will lay down its final report – likely reigniting debate over antisemitism, tolerance and what the security services could have done to prevent the attack. Flags flew at half-mast at dawn Monday on Bondi Beach, where hundreds of surf lifesavers – whose members are credited with rescuing dozens of people in the immediate aftermath of the shooting – gathered in a moment of unity. Lifesavers embraced and stood arm in arm before taking to the sea, oars raised in tribute to those who lost their lives a year ago. Later in the day, "A Moment for Bondi" will see communities hold a minute of silence at 6.42 pm local time – the moment the first shots rang out. The minute of silence is expected to be observed nationally. One year since the shootings, the country's spy agency warned there is a persistent threat to Jewish people in Australia and a risk of "copycat" attacks. One of the alleged gunmen, Sajid Akram, was shot and killed by police during the assault. His son Naveed, an Australian-born citizen who remains in prison, has been charged with terrorism and multiple counts of murder and attempted murder. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Man U misery continues as Arsenal end winless run
-
-*2026-12-14 07:25*
-
-Manchester United's miserable season hit a new low in a 2-1 defeat against relegation rivals Crystal Palace, while...
-
-added by RTHK
-
-Man U misery continues as Arsenal end winless run
-
-2026-12-14 HKT 07:25
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881397_1_20261214072005.jpg&q=75" alt="Manchester United plunged deeper into relegation after falling to Crystal Palace in a bottom of the table clash. Photo: Reuters"></div>
-
-Manchester United plunged deeper into relegation after falling to Crystal Palace in a bottom of the table clash. Photo: Reuters
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881397_2_20261214072005.jpg&q=75" alt="Arsenal ended a six-match winless streak across all competitions with a 4-1 home victory over Bournemouth. Photo: Reuters"></div>
-
-Arsenal ended a six-match winless streak across all competitions with a 4-1 home victory over Bournemouth. Photo: Reuters
-
-Manchester United's miserable season hit a new low in a 2-1 defeat against relegation rivals Crystal Palace, while Premier League leaders Arsenal pummelled Bournemouth 4-1 to end their winless run on Sunday. United were beaten for the fourth time in Mauricio Pochettino's seven games in charge as Palace forward Jean-Philippe Mateta struck twice at Selhurst Park. Last weekend's game against Coventry – United's first league victory since August – was delayed by over 90 minutes after protesting fans refused to let the team bus leave the training ground to travel to Old Trafford. That was embarrassing enough for the 20-time English champions, but losing to bottom-of-the-table Palace is the nadir of United's troubled campaign, which saw Michael Carrick sacked in November. United are languishing in 19th place, two points from safety and above Palace only on goal difference as they struggle to avoid relegation for the first time since 1974. Pochettino's moribund team wasted a series of early chances, with Joshua Zirkzee guilty of an especially bad miss. Palace made United pay in the 35th minute when Yeremy Pino picked out Dario Osorio's run and he crossed for Mateta to poke home on the stretch from six yards. United have conceded in each of their last 18 matches in all competitions, their longest run without a clean sheet since a streak of 22 that ended in February 1964. Their defensive woes surfaced again in the 59th minute as Ayden Heaven made a horrendous mistake, dozing in possession before being robbed by Osorio, who teed up Mateta for a powerful finish from 12 yards. Bryan Mbeumo reduced the deficit with a tap-in after 81 minutes, but it was too late to save crisis-torn United. It doesn't get any easier for United next weekend when they travel to champions Arsenal. "We need to believe. Today we didn't win because we were not clinical enough but I think the team was much better than Palace," Pochettino said. "In football that doesn't count. You need to be clinical and score more goals than the opponent." Arsenal went into their game against Bournemouth without a victory in six games in all competitions, a run that culminated in a sobering 4-2 home defeat by Real Madrid in midweek. But Kai Havertz and captain Martin Odegaard scored penalties and further goals from Bruno Guimaraes and Odegaard underlined Arsenal's dominance. "I think the result is a consequence of what happened in the last few days, the defeat we had against Real Madrid," Gunners boss Mikel Arteta said. "We knew the reason it happened and that's big credit to the players. They took ownership and really wanted to do something." Havertz put Arsenal ahead from the penalty spot in the ninth minute after Christos Tzolis was tripped by Tyler Adams. Bournemouth were level in the 32nd minute, courtesy of a diving header by defender James Hill. Arsenal were handed another penalty early in the second half after a VAR review, with Adams again the culprit, this time for a foul on Riccardo Calafiori. Odegaard slammed the spot-kick low into the bottom corner. Guimaraes poked home from close range for the third and Odegaard fired low past Djordje Petrovic to seal the rout. Arsenal, trying to win successive English titles for the first time since the 1930s, are six points clear of second-placed Manchester City, who drew 3-3 with Chelsea on Saturday. Brighton broke their top-flight scoring drought, seeing off Everton 2-1 at the Amex Stadium to climb above Liverpool to third place. Pascal Gross and Charalampos Kostoulas netted for Brighton and Tyler Dibling's first goal for Everton couldn't stop the Seagulls earning their first league win since November 8. Aston Villa humbled Midlands rivals Coventry 6-0 on their own turf in the late afternoon kick-off. Nicolas Jackson scored a hat-trick, substitute Alysson found the net twice and Johan Manzambi was also on the scoresheet. Sunderland and Nottingham Forest shared a 2-2 draw at the Stadium of Light. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Former Canadian PM Paul Martin dies at 88
-
-*2026-12-14 07:17*
-
-added by RTHK
-
-Former Canadian PM Paul Martin dies at 88
-
-2026-12-14 HKT 07:17
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881395_1_20261214071756.jpg&q=75" alt="Martin was one of the key figures in the move to create the Group of 20 nations in 1999. File photo: Reuters"></div>
-
-Martin was one of the key figures in the move to create the Group of 20 nations in 1999. File photo: Reuters
-
-Former Canadian Prime Minister Paul Martin, who eliminated the country’s federal deficit as finance minister and helped create the Group of 20, has died. He was 88. Martin died of natural causes at 2.30 pm ET on Sunday, surrounded by his family, said Lucie Santoro, a spokesperson for the Martin Family Initiative, a non-profit organisation founded by the former prime minister. "With deep sadness, we wish to confirm the passing of our father, Canada's twenty-first prime minister," a statement from his family said. "Together, we said our goodbyes as a family alongside our mother Sheila, his loved and loving wife of 61 years," it said. A private ceremony will be held for the family and public arrangements will be shared in due course, the statement said. Martin succeeded fellow Liberal Jean Chrétien in December 2003 after a feud that divided their party. He served just over two years as prime minister, and his government legalised same-sex marriage nationwide in 2005. As finance minister, Martin took on a federal deficit that stood at nearly 6 percent of Canada’s economy in 1993. The country posted its first surplus in nearly three decades in 1997-98. “Much of the fiscal strength Canada relies on today rests on foundations Paul Martin helped lay,” Prime Minister Mark Carney said in a statement. Chrétien defeated Martin for the Liberal leadership in 1990 and later made him finance minister. Their feud divided the party before Martin succeeded Chrétien. Martin ordered a public inquiry into a scandal over federal spending to promote Canadian unity in Quebec. The Liberals lost their parliamentary majority in 2004 and were defeated by Stephen Harper’s Conservatives in 2006. Martin helped launch the G20 in 1999 as a forum for finance ministers and central bankers from industrialised and emerging economies and served as its first chair. The group began meeting at the leaders’ level during the 2008 global financial crisis. Martin ran Canada Steamship Lines before entering Parliament in 1988. He is survived by his wife, Sheila, and their three sons. (Agencies)
 
 Edited by Cecil Wong

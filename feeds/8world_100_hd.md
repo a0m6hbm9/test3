@@ -1,3 +1,137 @@
+### 以军炮弹偏离击中联合国设备 四名维和人员死亡
+
+*2026-12-17 08:40｜8world*
+
+摘要：以色列军方炮弹在叙利亚南部偏离目标，击中联合国哨所，造成至少四名尼泊尔籍维和人员死亡、数人受伤。
+
+死者属部署在以色列占领的戈兰高原缓冲区的联合国脱离接触观察员部队。
+
+叙利亚谴责以军违反国际法并促撤出缓冲区；以军称事件属意外，已下令彻查并协助伤者撤离救治。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_084213.png?w=1200&ssl=1&quality=75" alt="当局将伤者送往医院。（图：法新社）"></div><p align="center"><em>当局将伤者送往医院。（图：法新社）</em></p>
+
+以色列军方在叙利亚南部发射的炮弹偏离预定目标，击中联合国哨所，造成至少四名尼泊尔籍维和人员死亡，数人受伤。
+
+负责维和事务的联合国副秘书长拉克鲁瓦（Jean-Pierre Lacroix）说，死者是部署在以色列占领的戈兰高原（Golan Heights）的缓冲区的联合国脱离接触观察员部队（UN Disengagement Observer Force）成员。
+
+叙利亚外交部强烈谴责以军公然违反国际法，危及联合国人员的安全，呼吁以军撤出缓冲区。
+
+以军形容，这是“意外袭击”事件，并对此表示遗憾。总理艾森科特（Gadi Eisenkot）已下令彻查事件。外长拉皮德（Yair Lapid）也致电尼泊尔外长，向死者家属表达慰问。
+
+以色列驻联合国大使达农（Danny Danon）说，以方正同联合国人员合作，协助撤离和救治伤者。
+
+標籤：炮弹、死亡、peacemaker、以色列、叙利亚
+
+
+---
+### 纽约州总检察长对英伟达展开调查
+
+*2026-12-17 08:28｜8world*
+
+据报道，美国纽约州总检察长詹姆斯已对陷入争议的晶片巨头英伟达展开调查。包括《法新社》在内的多家媒体报道，民主党籍的詹姆斯试图查明英伟达董事会的管理层对首席执行官黄仁勋与中国女商人黄乐之间的关系，究竟知道多少。《美国有线电视新闻网》（CNN）报道，调查工作从上个月开始。詹姆斯的办公室正要求调取英伟达董事会、管理层、高管自2023年1月1日以来，同白宫之间的所有通讯记录。调查人员也正寻求取得来自美国商务部、司法部和国务院的相关通讯记录。不过，詹姆斯的办公室拒绝对报道置评。较早前，加利福尼亚州总检察长邦塔也对英伟达展开调查。邦塔上个月表示，英伟达董事会和公司首席执行官的行为，引发了明显的警示信号，包括可能误导投资者，促使他的办公室展开调查。
+
+摘要：据报道，纽约州总检察长詹姆斯已对英伟达展开调查。
+
+调查聚焦英伟达董事会管理层对黄仁勋与中国女商人黄乐关系的知情程度。
+
+报道称调查上月开始，正索取英伟达自2023年1月1日以来同白宫及美国多个部门的通讯记录。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/0712nvidia.jpg?w=1200&ssl=1&quality=75" alt="纽约州检察长将对英伟达展开调查。（图：法新社）"></div>
+
+纽约州检察长将对英伟达展开调查。（图：法新社）
+
+据报道，美国纽约州总检察长詹姆斯已对陷入争议的晶片巨头英伟达展开调查。
+
+包括《法新社》在内的多家媒体报道，民主党籍的詹姆斯试图查明英伟达董事会的管理层对首席执行官黄仁勋与中国女商人黄乐之间的关系，究竟知道多少。
+
+《美国有线电视新闻网》（CNN）报道，调查工作从上个月开始。詹姆斯的办公室正要求调取英伟达董事会、管理层、高管自2023年1月1日以来，同白宫之间的所有通讯记录。调查人员也正寻求取得来自美国商务部、司法部和国务院的相关通讯记录。
+
+较早前，加利福尼亚州总检察长邦塔也对英伟达展开调查。
+
+邦塔上个月表示，英伟达董事会和公司首席执行官的行为，引发了明显的警示信号，包括可能误导投资者，促使他的办公室展开调查。
+
+標籤：黄仁勋婚外情、NVIDIA、英伟达、调查、美国
+
+
+---
+### 我国11月份非石油国内出口增长放缓
+
+*2026-12-17 08:24｜8world*
+
+摘要：我国11月份的非石油国内出口增长28.3%，增幅较前个月的79.8%有所放缓；今年首11个月的非石油国内出口增长33%。
+
+在人工智能相关需求持续强劲的带动下，11月份的电子产品出口大增149.2%，高于前个月73.7%的增幅；非电子产品出口则萎缩10.2%，扭转前个月81.9%的增幅。
+
+十大出口市场中，我国对韩国、台湾和中国大陆的出口取得增长，对欧盟和美国的出口则萎缩；我国11月份的总贸易额同比增长53%。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/01/istock-2234001191.jpg?w=1200&ssl=1&quality=75" alt="新加坡港口。（图：iStock）"></div><p align="center"><em>新加坡港口。（图：iStock）</em></p>
+
+受电子产品出口推动，我国11月份的非石油国内出口增长28.3%，连续15个月扩张，不过增幅较前个月的79.8%有所放缓。今年首11个月，我国非石油国内出口增幅达33%。
+
+新加坡企业发展局今早（17日）公布的数据显示，在人工智能相关需求持续强劲的带动下，11月份的电子产品出口暴涨149.2%，增幅高于10月份的73.7%。增长主要由集成电路、磁盘媒体产品以及个人电脑出口所带动。
+
+非电子产品出口则受到药品、船舶结构件和泵类产品出口下滑的影响，从前个月增长81.9%转为萎缩10.2%。
+
+十大出口市场方面，我国对韩国、台湾以及中国大陆的出口取得增长；对欧盟和美国的出口则萎缩。
+
+另外，非石油转口延续10月份的涨势，在上个月扩张56.8%。
+
+在进出口增加的带动下，我国上个月的总贸易额同比增长53%，高于前个月的50.6%。
+
+標籤：非石油国内出口、NODX、出口、exports、imports、新加坡企业发展局、电子产品、非电子产品、总贸易额
+
+
+---
+### 特朗普不排除设AI安全护栏 前提是中国跟进
+
+*2026-12-17 08:14｜8world*
+
+摘要：特朗普表示愿为人工智能模型设安全护栏，但前提是中国也愿意采取相关措施。
+
+特朗普称习近平倾向为人工智能制定护栏；美中将决定共同、各自或是否采取行动。
+
+双方也谈及晶片、伊朗和贸易；贸易休战协议下月10日到期，是否延长仍不明朗。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/ap26349106846108.jpg?w=1200&ssl=1&quality=75" alt="统特朗普表示，对人工智能模型设定安全护栏持开放态度，但前提是中国也愿意这么做。（图：路透社）"></div>
+
+统特朗普表示，对人工智能模型设定安全护栏持开放态度，但前提是中国也愿意这么做。（图：路透社）
+
+美国总统特朗普表示，对人工智能模型设定安全护栏持开放态度，但前提是中国也愿意这么做。
+
+特朗普在同中国国家主席习近平共进晚宴后，接受《路透社》访问时说，习近平倾向采取一些行动，为人工智能制定安全护栏，并表示美中两国将决定要共同采取行动，还是各自实施相关措施、或是否要采取这些措施。
+
+他说，如果习近平愿意实施相关措施，他也会跟进。
+
+当被问及两国在晶片领域合作的可能性时，特朗普说，对于非顶尖晶片，美方非常乐意合作。
+
+在伊朗问题方面，特朗普说，习近平希望伊朗战事结束，同时也不希望伊朗拥有核武器。
+
+特朗普也说，中国确实曾向伊朗购买石油，但中国现在找到其他石油进口来源地，包括美国。
+
+特朗普表示，双方也讨论了贸易问题，但没有透露细节，因此目前仍不清楚，美中两国是否在延长贸易休战协议方面取得进展。协议将在下个月10日到期。
+
+此外，特朗普也同习近平讨论了晶片巨头英伟达创办人黄仁勋的事件，并非常简短地讨论了朝鲜问题。
+
+標籤：人工智能、Artificial Intelligence、安全护栏、特朗普、Donald Trump
+
+
+---
 ### 兀兰关卡设较宽摩托车通道 方便大型摩托车骑士通关
 
 *2026-12-17 07:46｜8world*
@@ -264,58 +398,6 @@ Artificial Intelligence
 
 
 ---
-### 疑坠跨国外汇投资骗局 11名中国人赴马追讨逾千万新元
-
-*2026-12-16 23:58｜8world*
-
-摘要：11名中国人称误信跨国外汇投资计划，合计损失5570万元人民币，并到马来西亚报案求助。
-
-事主称受影响中国民众或多达1万人；涉事公司据称以课程、推广活动和文件吸引投资，承诺每月约5.2%回酬。
-
-投资者称平台2021年9月突然关闭，无法取款；部分人负债、婚姻破裂，家庭陷困。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612scam.jpg%3Fitok%3DrU3Gdhe1&q=75" alt="11名中国人到马国追讨逾千万新元损失。（图：中国报）"></div>
-
-11名中国人到马国追讨逾千万新元损失。（图：中国报）
-
-11名中国人误信一项据称涉及马来西亚人士的跨国外汇投资计划，合计损失5570万元人民币（约1082万新元），有人因此负债累累、婚姻破裂，家庭经济陷入困境。他们近日到马国报案，希望两国执法单位联手调查事件，协助他们追回投资款项。
-
-马国《中国报》报道，来自中国山东、江苏和安徽的11名事主，星期三（16日）在马国国际人道主义组织（MHO）总秘书希山慕丁及华裔社会公关代表胡杰良等人的安排下召开记者会，讲述各自的遭遇。
-
-事主声称，受这项投资计划影响的中国民众可能多达1万人。
-
-希山慕丁说，根据事主提供的资料，涉事公司自2014年起运作，通过开办课程、举办大型推广活动，以及展示各类执照和文件，吸引民众投资。
-
-他说，有关计划的最低投资额为30万元人民币（约5万8270新元），并声称每月可获得约5.2%的投资回酬。
-
-事主指出，涉事公司曾于2019年包下八至十架飞机，邀请超过1万名中国公民飞往吉隆坡参加年会，并在当地逗留十多天。
-
-据称，不少人在现场热烈气氛的带动下，决定参与投资计划。
-
-事主说，许多投资者从2021年起陆续投入资金，不料涉事公司于同年9月突然停止服务，并关闭投资平台，导致投资者无法取回款项。
-
-50多岁的李女士靠打散工维生，她于2021年投入200万元人民币（约38万8480新元），当中包括个人积蓄、儿子的结婚储蓄，以及80多岁母亲的养老金。
-
-她说，之后在一名相关人士的游说下，她再贷款800万元人民币（约155万3900新元），并抵押房屋。
-
-不料，投资平台及网站于同年9月突然关闭，导致她无法取回款项，损失及债务累计超过1000万元人民币（约194万2000新元）。
-
-李女士申诉，丈夫因不堪债主长期上门追债，于两年前与她离婚，儿子的婚事也因此告吹。
-
-她如今不仅背负巨额债务，也无力承担患有肺癌的年迈母亲的治疗费用。
-
-李女士在记者会上落泪说，事件令她患上忧郁症，也出现睡眠问题，必须靠服药才能入睡，甚至曾两度试图轻生。
-
-《8视界新闻网》提醒您：珍惜生命，请给自己一个机会。 新加坡援人协会24小时热线：1767 24小时“关怀短信“服务：9151 1767（WhatsApp）
-
-標籤：投资骗局、损失、外汇投资、中国投资者、马来西亚
-
-
----
 ### 商店大意把锁匙留门孔 32岁男涉擅闯店铺被捕
 
 *2026-12-16 23:51｜8world*
@@ -478,7 +560,7 @@ BTS狮城演唱会门票诈骗案。（图：警方提供）
 
 *2026-12-16 20:37｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Findonesia_vice_president_re-election-8.jpg%3Fitok%3DRGwdMUvy&q=75" alt="印度尼西亚副总统阿姆兰（Andi Amran Sulaiman，左二）于12月11日宣誓就任。总统普拉博沃（右二）见证宣誓。（图：CNA/Ridhwan Siregar）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/indonesia_vice_president_re-election-8.jpg?w=1200&ssl=1&quality=75" alt="印度尼西亚副总统阿姆兰（Andi Amran Sulaiman，左二）于12月11日宣誓就任。总统普拉博沃（右二）见证宣誓。（图：CNA/Ridhwan Siregar）"></div>
 
 印度尼西亚副总统阿姆兰（Andi Amran Sulaiman，左二）于12月11日宣誓就任。总统普拉博沃（右二）见证宣誓。（图：CNA/Ridhwan Siregar）
 
@@ -574,35 +656,55 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 
 ---
-### 调查：近半本地受访企业 曾遭网络攻击或网安事故
+### 疑坠跨国外汇投资骗局 11名中国人赴马追讨逾千万新元
 
-*2026-12-16 20:17｜8world*
+*2026-12-16 23:58｜8world*
 
-摘要：一项调查显示，近半数受访本地企业高管表示，所属企业过去一年曾遭遇网络攻击或发生网络安全事故。
+摘要：11名中国人称误信跨国外汇投资计划，合计损失5570万元人民币，并到马来西亚报案求助。
 
-只有38%的本地受访者表示，所属企业为所有已识别的高风险岗位和业务职能提供针对性的网络安全培训，比率在六个受访市场中是最低的。
+事主称受影响中国民众或多达1万人；涉事公司据称以课程、推广活动和文件吸引投资，承诺每月约5.2%回酬。
 
-负责调查的机构认为，这反映我国最需要对网络威胁保持警惕的专业人员，其网络安全意识与其他发达市场相比仍然偏低。
+投资者称平台2021年9月突然关闭，无法取款；部分人负债、婚姻破裂，家庭陷困。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2Fistock-177836560.jpg%3Fitok%3DJgryWp1Q&q=75" alt="新加坡民众。（图：iStock）"></div><p align="center"><em>新加坡民众。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612scam.jpg%3Fitok%3DrU3Gdhe1&q=75" alt="11名中国人到马国追讨逾千万新元损失。（图：中国报）"></div>
 
-一项调查显示，近半数受访本地企业高管表示，所属企业过去一年曾遭遇网络攻击或发生网络安全事故。 不过，尽管人工智能使网络攻击手法更难识别，但只有不到四成本地受访者表示，所属企业已为所有已识别的高风险岗位和业务职能提供针对性网安培训。 保险集团QBE昨天（15日）公布的调查结果显示，49%的本地受访企业高管表示，所属企业过去12个月曾遭遇网络攻击或网络安全事件。当中，八成认为自己所属的部门或业务职能曾成为直接攻击的目标。 在所属部门或业务职能遭到攻击的受访者当中，半数从事资讯科技、科技及网络安全相关工作，两成是企业高层或董事会成员，16%从事财务、会计及薪资管理工作。 这项由市场研究机构Opinium Research展开的调查，共访问新加坡、澳大利亚、加拿大、瑞典、英国和美国六个市场的2500名企业决策者，其中250人来自新加坡。 认为特定部门或业务职能是主要攻击目标的本地受访者中，42%认为不法分子试图通过这些部门或业务职能获取客户资料。同样比例的受访者认为，不法分子企图获取财务资料，并通过付款、发票及财务审批流程骗取钱财。 另有36%怀疑不法分子企图获取员工的敏感资料，29%认为不法分子试图借此入侵企业其他部门。
+11名中国人到马国追讨逾千万新元损失。（图：中国报）
 
-本地受访者指出，过去一年变得更常见的网络攻击手法包括网络钓鱼电邮和简讯（58%）、恶意软件（46%）、利用人工智能生成或高仿语音进行诈骗（40%），以及勒索软件（30%）。 四成受访者认为，人工智能使网络钓鱼攻击更难识别，另有37%认为，人工智能也使辨识伪造视频和语音通话的难度有所增加。 尽管企业面对网络安全的风险，但只有48%的本地受访者表示，所属企业已正式记录哪些岗位、业务职能或部门最容易成为不法分子入侵企业系统的突破口。澳大利亚和美国在这方面的比率则分别是54%和53%。 此外，只有38%的本地受访者表示，所属企业为所有已识别的高风险岗位和业务职能提供针对性的网络安全培训，比率在六个受访市场中是最低的。 QBE指出，这反映我国最需要对网络威胁保持警惕的专业人员，其网络安全意识与其他发达市场相比仍然偏低。 QBE亚洲区域网络安全负责人萨姆·罗素维克（Sam Russell-Vick）指出，不法分子利用人工智能技术，只需短短几秒就能策划针对企业内部安全漏洞的攻击。而企业网络安全意识不足，会进一步增加遭受攻击的风险。 他说，调查结果为在这方面表现落后的企业敲响警钟，这些企业必须立即采取多项措施加强网络安全防御，包括购买网络安全保险。
+11名中国人误信一项据称涉及马来西亚人士的跨国外汇投资计划，合计损失5570万元人民币（约1082万新元），有人因此负债累累、婚姻破裂，家庭经济陷入困境。他们近日到马国报案，希望两国执法单位联手调查事件，协助他们追回投资款项。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fparking-sg-app.png%3Fitok%3DzoepH6Op&q=75" alt="Parking.sg网安事故 黑客尝试入侵多达254次"></div><p align="center"><em>Parking.sg网安事故 黑客尝试入侵多达254次</em></p>
+马国《中国报》报道，来自中国山东、江苏和安徽的11名事主，星期三（16日）在马国国际人道主义组织（MHO）总秘书希山慕丁及华裔社会公关代表胡杰良等人的安排下召开记者会，讲述各自的遭遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg%3Fitok%3Da8gQz-H-&q=75" alt="【一文看懂】全球网安事故频发 人工智能是否成了黑客的帮凶？"></div><p align="center"><em>【一文看懂】全球网安事故频发 人工智能是否成了黑客的帮凶？</em></p>
+事主声称，受这项投资计划影响的中国民众可能多达1万人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2Fai_cyber_security.png%3Fitok%3Dyqvn-1Qp&q=75" alt="网络安全事故大增 网安局设沙盒环境借助AI加强防御"></div><p align="center"><em>网络安全事故大增 网安局设沙盒环境借助AI加强防御</em></p>
+希山慕丁说，根据事主提供的资料，涉事公司自2014年起运作，通过开办课程、举办大型推广活动，以及展示各类执照和文件，吸引民众投资。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F12%2F06%2Fistock-1312488680_0_1.jpg%3Fitok%3DgpOnEhpu&q=75" alt="近两个月内六机构爆网安危机 专家：医疗资料是黑客“金矿”"></div><p align="center"><em>近两个月内六机构爆网安危机 专家：医疗资料是黑客“金矿”</em></p>
+他说，有关计划的最低投资额为30万元人民币（约5万8270新元），并声称每月可获得约5.2%的投资回酬。
 
-標籤：网络安全事故、cyber security、QBE、保险集团、网络攻击
+事主指出，涉事公司曾于2019年包下八至十架飞机，邀请超过1万名中国公民飞往吉隆坡参加年会，并在当地逗留十多天。
+
+据称，不少人在现场热烈气氛的带动下，决定参与投资计划。
+
+事主说，许多投资者从2021年起陆续投入资金，不料涉事公司于同年9月突然停止服务，并关闭投资平台，导致投资者无法取回款项。
+
+50多岁的李女士靠打散工维生，她于2021年投入200万元人民币（约38万8480新元），当中包括个人积蓄、儿子的结婚储蓄，以及80多岁母亲的养老金。
+
+她说，之后在一名相关人士的游说下，她再贷款800万元人民币（约155万3900新元），并抵押房屋。
+
+不料，投资平台及网站于同年9月突然关闭，导致她无法取回款项，损失及债务累计超过1000万元人民币（约194万2000新元）。
+
+李女士申诉，丈夫因不堪债主长期上门追债，于两年前与她离婚，儿子的婚事也因此告吹。
+
+她如今不仅背负巨额债务，也无力承担患有肺癌的年迈母亲的治疗费用。
+
+李女士在记者会上落泪说，事件令她患上忧郁症，也出现睡眠问题，必须靠服药才能入睡，甚至曾两度试图轻生。
+
+《8视界新闻网》提醒您：珍惜生命，请给自己一个机会。 新加坡援人协会24小时热线：1767 24小时“关怀短信“服务：9151 1767（WhatsApp）
+
+標籤：投资骗局、损失、外汇投资、中国投资者、马来西亚
 
 
 ---
@@ -620,7 +722,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F930415787_1525037166390085_1224294550265225019_n.jpg%3Fitok%3DzGI4DVcS&q=75" alt="安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/930415787_1525037166390085_1224294550265225019_n.jpg?w=1200&ssl=1&quality=75" alt="安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）"></div>
 
 安华前往新山巴西柏兰宜王宫，觐见苏丹依布拉欣。（图：Facebook / Anwar Ibrahim）
 
@@ -658,7 +760,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_194934.png%3Fitok%3DXIs2uKVz&q=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/screenshot_2026-12-16_194934.png?w=1200&ssl=1&quality=75" alt="大卫乌丁。（图：马国警方）"></div><p align="center"><em>大卫乌丁。（图：马国警方）</em></p>
 
 印度尼西亚警方将马来西亚空军运毒案主嫌犯大卫乌丁移交给马国警方。
 
@@ -1272,183 +1374,29 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 
 ---
-### 英国政府拟向每户家庭征费 助英国广播公司缓解财务压力
+### 中国外交部副部长华春莹 再出任新闻发言人
 
-*2026-12-16 18:04｜8world*
+*2026-12-17 08:59｜8world*
 
-摘要：英国政府拟议从2028年起向每户家庭征收150英镑费用，以支付英国广播公司运营成本。
+摘要：中国国务院新闻办公室公布明年新闻发言人名录，新增多名副部长级发言人。
 
-现行制度只要求观看电视节目或直播串流者缴付每年180英镑执照费；只看Netflix等点播串流者无需付费。
+外交部副部长华春莹时隔一年重回发言人名录。
 
-方案须获国会通过；保守党批评等同向每户征税，美国政府也指将损害美国串流媒体业利益。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_180447.png%3Fitok%3DiyS3DNYB&q=75" alt="英国广播公司。（图：路透社）"></div><p align="center"><em>英国广播公司。（图：路透社）</em></p>
-
-英国政府拟议向当地每一户家庭收费，以支付英国广播公司的运营成本，协助减轻这家公共媒体机构的严峻成本压力。
-
-目前，只有观看电视节目，包括其他频道或串流服务平台实况转播节目的英国民众，必须支付每年180英镑的执照费。只观看奈飞（Netflix）等平台串流节目的民众则不必付费。
-
-英国首相伯纳姆说，在改革计划下，他领导的政府拟议改向所有家庭征收150英镑的费用。他表示，这意味，英国民众将支付较低的执照费。
-
-如果有关建议获得国会通过，新收费将从2028年起生效。
-
-不过，新收费预计将引起政治争议，在野的保守党党魁巴德诺赫（Kemi Badenoch）已经发声，形容新收费等于“向每户家庭征税”。
-
-美国政府也批评这项措施，认为这将损害美国串流媒体业巨头的利益。
-
-標籤：英国广播公司、BBC、财务压力、运营成本、households
-
-
----
-### G20峰会落幕 美中贸易分歧未解 俄罗斯淡化外交孤立处境
-
-*2026-12-16 17:09｜8world*
-
-摘要：G20佛州峰会落幕；俄罗斯虽遭多国批评，仍借普京视讯发言和外交互动淡化孤立。
-
-特朗普高规格接待习近平，两人今年第四次会晤，但美中贸易、科技和安全分歧仍未解决。
-
-美中仅维持脆弱贸易休战，延长协议未定；AI监管合作也未见新协议。
-
-巴西、墨西哥和加拿大宣布深化贸易、投资和关键矿产合作，制衡美国贸易压力。
+华春莹曾任外交部发言人14年，是外交部任职时间最长的新闻发言人。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-二十国集团（G20）领导人峰会在美国佛罗里达州落幕。俄罗斯虽然受到多国外交抨击，但借此争取外交空间，淡化遭国际孤立的处境。美国总统特朗普则高规格接待中国国家主席习近平，两人举行今年第四次会晤，但美中两国的贸易分歧仍未解决。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_085733.png?w=1200&ssl=1&quality=75" alt="外交部副部长华春莹。（图：中新社）"></div><p align="center"><em>外交部副部长华春莹。（图：中新社）</em></p>
 
-路透社梳理了本届峰会的五大看点，包括俄罗斯的外交处境、美中贸易关系、人工智能监管、特朗普的外交风格，以及其他国家在美国贸易压力下寻求加强合作的动向。
+中国国务院新闻办公室公布明年的新闻发言人名录，新增多名副部长级发言人，其中包括外交部副部长华春莹。
 
-俄罗斯在本周的峰会上受到多国外交抨击，但克里姆林宫或许仍会将这次峰会视为一次宣传上的胜利。
+华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
 
-俄罗斯总统普京虽然没有亲赴佛罗里达州，但应特朗普邀请，通过视讯向峰会发表讲话，获得直接向全球主要经济体领导人表达立场的机会。这也是莫斯科长期以来希望争取的外交平台。
+外交部另外三名发言人是：新闻司司长张毛宁，以及副司长林剑和郭嘉昆。
 
-普京星期一（14日）在视讯讲话中为俄罗斯在乌克兰的军事行动辩护，否认这是入侵行动，并声称自己愿意寻求和平。
-
-不过，欧洲领导人反驳了普京的说法。德国总理默茨（Friedrich Merz）指出，只有俄罗斯才能结束这场自2022年俄军全面入侵乌克兰以来持续至今的流血冲突。
-
-当其他领导人开始批评俄罗斯时，普京已不再出现在视讯画面中。不过，率领俄罗斯代表团出席峰会的外交部长拉夫罗夫（Sergei Lavrov）仍留在会场。克里姆林宫过后表示，普京听取了部分其他领导人的发言。
-
-尽管俄罗斯在会上受到批评，但对莫斯科而言，峰会期间展现的外交互动或许比这些批评更具意义。
-
-俄罗斯官方媒体及外交机构在社交媒体上发布拉夫罗夫星期一晚出席招待会的照片。照片显示，他与美国国务卿鲁比奥、副总统万斯，以及主导和平谈判的美国特使威特科夫（Steve Witkoff）交谈，气氛看似融洽。
-
-美国有线电视新闻网（CNN）星期二询问威特科夫是否认为俄罗斯入侵了乌克兰，他拒绝回答。
-
-特朗普的盟友、亿万富翁马斯克（Elon Musk）也被拍到与拉夫罗夫交谈。乌克兰此前申诉，近几个月来，马斯克旗下太空探索科技公司（SpaceX）向乌克兰提供的卫星服务受到限制。
-
-俄罗斯驻肯尼亚大使馆在社交媒体平台X发布有关照片时，还以讽刺口吻配文写道：“俄罗斯正在被孤立“，并附上一个“云中脸“表情符号。
-
-尽管出席峰会的是二十国集团领导人，但对特朗普而言，美国和中国似乎才是峰会的两大主角。
-
-特朗普以贵宾规格接待习近平，亲自在红地毯上迎接他。两人星期一晚并肩步入晚宴会场，峰会全体会议期间，习近平也获安排坐在特朗普右侧。
-
-两人星期二晚共进晚餐，这是他们今年第四次举行双边会晤。
-
-不过，特朗普着重个人外交的做法，至今只取得有限成果。美中两国在贸易、科技及安全等领域的分歧，仍远未解决。
-
-两国目前取得的主要成果，是维持一项仍然脆弱的贸易休战协议。这项协议原定明年1月到期。特朗普在佛罗里达州会晤前宣布，协议将获得延长，中国也将购买更多农产品。
-
-美国贸易代表格里尔（Jamieson Greer）告诉路透社，两国领导人未必会在晚餐会晤后宣布延长协议，但双方仍有时间达成共识。
-
-格里尔也说，特朗普将向中方提出改善关键矿产供应的问题，以满足高科技产业的需求。
-
-美国华盛顿智库战略与国际研究中心专家甘思德（Scott Kennedy）认为，特朗普的做法在很大程度上让北京受益。
-
-他说，无论是在贸易、科技还是投资领域，中国都没有比以往更加孤立。相反，在许多人眼中，尤其是美国盟友看来，美国已成为一个重要的不稳定因素。
-
-特朗普与习近平在峰会上重申愿意在人工智能监管方面展开合作，但对于这两个全球人工智能强国将如何就相关技术的监管规则达成共识，双方并未透露太多具体信息。
-
-特朗普过去多次反对监管先进人工智能模型的开发与应用。他星期二表示，人工智能或许需要“一定程度的监管“，但拒绝接受国际监督。
-
-他说，美国“完全反对任何试图建立全球主义机制，以限制或过度监管超级智能的做法“。
-
-特朗普过后在记者会上声称，美国已就人工智能的未来促成“全球共识“，但没有提供相关证据。
-
-习近平则重申中国愿意与美国合作，但没有宣布两国达成任何新协议。
-
-他也重点介绍了由中国主导、数十个国家参与的人工智能联盟。这是北京扩大自身在全球人工智能治理领域影响力的举措之一。
-
-美国也已推出与之竞争的倡议。路透社今年8月曾报道，特朗普政府正准备告知各国，不得同时参与美中两国主导的倡议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612g20b.jpg%3Fitok%3D0kLa8eUt&q=75" alt="在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）"></div>
-
-在二十国集团领导人峰会首日晚宴上，特朗普、习近平和德国总理默茨在波切利表演结束后鼓掌致意。（图：路透社）
-
-在各国领导人对战争、贸易和气候变化等课题存在分歧之际，特朗普通过豪华款待、个人外交及即兴发言，为峰会打上鲜明的个人烙印。
-
-他邀请各国领导人前往距离峰会地点约105公里、位于海滨的海湖庄园（Mar-a-Lago），出席星期一晚的晚宴，并安排意大利男高音歌唱家安德烈·波切利（Andrea Bocelli）献唱，赢得习近平的高度赞扬。
-
-特朗普在晚宴上也抛开外交客套，告诉在场领导人，他们当中的大多数人都是“了不起的人“，但随即补充说：“有几个人我不喜欢。我必须坦白告诉你们，有几个人我甚至一点都不尊重。”
-
-尽管欧洲国家对俄罗斯入侵乌克兰深感不安，特朗普仍为普京提供在峰会上发表讲话的平台。他也安排习近平坐在自己身旁，多次轻拍习近平的手臂，并与他交谈。
-
-特朗普不拘一格的风格也体现在峰会议程安排上。
-
-星期一的首场会议上，特朗普让每名领导人都有机会发言，导致会议持续3小时40分钟，促使他呼吁各国领导人缩短发言时间。
-
-会议结束后，他经过记者身边时，还故意压低声音开玩笑说：“希望这场会议还算有趣。”
-
-星期二，特朗普因与记者长时间交谈，迟了一个多小时才出席另一场会议。期间，他还带记者参观自己在宴会厅内搭建的白宫椭圆形办公室复制版。
-
-为了追回时间，他下令直接在峰会会议桌上供应午餐，过后还夸耀这一安排节省了90分钟。
-
-巴西、墨西哥和加拿大领导人星期二也在特朗普的高尔夫球度假村举行小型峰会，宣布建立新的战略伙伴关系，以深化贸易和投资联系，并加强关键矿产供应链，借此制衡美国的影响力。
-
-三个国家均受到特朗普贸易措施的冲击。巴西总统卢拉（Luiz Inacio Lula da Silva）、加拿大总理卡尼（Mark Carney）和墨西哥总统辛鲍姆（Claudia Sheinbaum）举行会谈后，宣布上述合作计划。
-
-鉴于巴西拥有全球第二大稀土储量，仅次于中国，这项合作可能为三国日后与华盛顿展开贸易谈判增添新的筹码。
-
-当被问及三边协议是否会影响美国寻找中国以外的关键矿产供应来源时，格里尔告诉记者，他“一点也不担心“。特朗普在记者会上面对类似问题时，则避而不答。
-
-此外，巴西总统卢拉也拒绝签署G20领导人联合宣言，使特朗普未能如愿取得一份各方达成共识的声明。
-
-卢拉也没有出席特朗普在海湖庄园举办的盛大晚宴。他向记者开玩笑说：“我不喜欢打领结。”
-
-卢拉说，自己选择准备G20峰会发言稿，并提早休息。他还表示：“完全没有任何问题。”
-
-標籤：二十国集团峰会、G20 summit、特朗普、习近平、普京、俄罗斯
-
-
----
-### 韩国军方：朝鲜向半岛西部海域发射多枚飞行器 包括近程弹道导弹
-
-*2026-12-16 16:50｜8world*
-
-韩国军方表示，朝鲜向朝鲜半岛西部海域发射了包括近程弹道导弹在内的多枚飞行器。《韩国联合通讯社》引述韩国联合参谋本部的消息报道，韩军今天（16日）下午4点20，发现朝鲜从平安北道定州郡一带，向朝鲜半岛西部海域方向发射多枚飞行器。韩国军方表示，韩国和美国情报部门已从朝鲜发射初期阶段就进行追踪，并保持信息共享。韩军将基于稳固的韩美联防态势，严密关注朝鲜各种动向。这是朝鲜时隔六天，再次发射弹道导弹，也是今年以来的第21次。朝鲜上个星期四（10日），从平壤一带向东部海域发射多枚短程弹道导弹，飞行距离超过900公里。朝鲜昨天（15日）才表示，计划重新调整扩充核武器的目标，以应对美国、韩国和日本日益加剧的军事威胁。不过，朝鲜并没有公布具体调整措施。
-
-摘要：朝鲜16日下午向朝鲜半岛西部海域发射多枚飞行器，包括近程弹道导弹。
-
-韩军称韩美情报部门从发射初期追踪并共享信息，正严密关注朝鲜动向。
-
-这是朝鲜六天内再次发射弹道导弹，也是今年第21次；朝鲜15日称将调整扩充核武器目标。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fscreenshot_2026-12-16_165044.png%3Fitok%3Dj5bGRJJo&q=75" alt="朝鲜发射不明飞行物的相关新闻。（图：法新社）"></div>
-
-朝鲜发射不明飞行物的相关新闻。（图：法新社）
-
-韩国军方表示，朝鲜向朝鲜半岛西部海域发射了包括近程弹道导弹在内的多枚飞行器。
-
-《韩国联合通讯社》引述韩国联合参谋本部的消息报道，韩军今天（16日）下午4点20，发现朝鲜从平安北道定州郡一带，向朝鲜半岛西部海域方向发射多枚飞行器。
-
-韩国军方表示，韩国和美国情报部门已从朝鲜发射初期阶段就进行追踪，并保持信息共享。韩军将基于稳固的韩美联防态势，严密关注朝鲜各种动向。
-
-这是朝鲜时隔六天，再次发射弹道导弹，也是今年以来的第21次。
-
-朝鲜上个星期四（10日），从平壤一带向东部海域发射多枚短程弹道导弹，飞行距离超过900公里。
-
-朝鲜昨天（15日）才表示，计划重新调整扩充核武器的目标，以应对美国、韩国和日本日益加剧的军事威胁。不过，朝鲜并没有公布具体调整措施。
-
-標籤：韩国军方、不明飞行物
+標籤：华春莹、新闻发言人、外交部、中国
 
 
 ---
@@ -1466,7 +1414,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612china.jpg%3Fitok%3DOSiYvBkN&q=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612china.jpg?w=1200&ssl=1&quality=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
 
 单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）
 
@@ -1546,7 +1494,7 @@ Dendroff经营自己的律师事务所J P Dendroff & Co。2017年4月，女子An
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Ftaiwan.jpg%3Fitok%3D-_5QsNbH&q=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/taiwan.jpg?w=1200&ssl=1&quality=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
 
 台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）
 
@@ -1584,7 +1532,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fimage.png%3Fitok%3Diput5b4Q&q=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/image.png?w=1200&ssl=1&quality=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
 
 中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）
 
@@ -1624,7 +1572,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fp2iq6wu73rp2dnq6wrc2bg6gxe.jpg%3Fitok%3DLWbvKeLS&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/p2iq6wu73rp2dnq6wrc2bg6gxe.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 香港黄金交易所计划在荃湾设立容量达500吨的黄金仓库，并建议政府在北部都会区发展黄金产业园区，提升竞争力。
 
@@ -1654,7 +1602,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_2.png%3Fitok%3DlOBc7tRH&q=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_2.png?w=1200&ssl=1&quality=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
 
 上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）
 
@@ -1702,7 +1650,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fimage-3c77fe7e.jpg%3Fitok%3DrsHIx0Xx&q=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/image-3c77fe7e.jpg?w=1200&ssl=1&quality=75" alt="台湾国民党党主席郑丽文。（图：TVBS新闻）"></div>
 
 台湾国民党党主席郑丽文。（图：TVBS新闻）
 
@@ -1736,7 +1684,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_144225.png%3Fitok%3Dc3NEQhaT&q=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/screenshot_2026-12-15_144225.png?w=1200&ssl=1&quality=75" alt="被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）"></div>
 
 被判谋杀罪成、终身监禁的蔡天凤前家翁邝球（中）不服裁决，已提出上诉。（图：星岛头条）
 
@@ -1768,7 +1716,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fyellow_syringe_and_play_button_centered.png%3Fitok%3DtAFwZsnv&q=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/yellow_syringe_and_play_button_centered.png?w=1200&ssl=1&quality=75" alt="中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）"></div>
 
 中国一名体重不到50公斤的女子向朋友购买 “减肥针“，自行加倍剂量注射。（图：潇湘晨报）
 
@@ -1840,7 +1788,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1412hk.jpeg%3Fitok%3DnegbyaaH&q=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1412hk.jpeg?w=1200&ssl=1&quality=75" alt="爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）"></div>
 
 爆炸发生后，工厦严重受损，其中一名女伤者被送院抢救。（图：香港01）
 
@@ -1864,7 +1812,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F1c886d13-1224-443c-beef-d688ee916b48.png%3Fitok%3DHKRY5r2x&q=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/14/1c886d13-1224-443c-beef-d688ee916b48.png?w=1200&ssl=1&quality=75" alt="（示意图：iStock)"></div><p align="center"><em>（示意图：iStock)</em></p>
 
 中国一名男子年轻时入狱，出狱后与妻子离婚，三十多年来未抚养子女，如今中风瘫痪，起诉三名子女要求支付赡养费，法院最终判每人每月支付800元人民币（约148新元）。
 
@@ -1879,50 +1827,6 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 法院不采纳长子的抗辩，最终裁定三名子女在每月25日前，各支付800元人民币（约148新元）赡养费。
 
 標籤：中国男子、入狱、离婚、中风瘫痪、赡养费、起诉、抗辩
-
-
----
-### 中国富豪不再钟爱名牌 奢侈品巨头面临销售压力
-
-*2026-12-14 17:14｜8world*
-
-摘要：中国富裕消费者减少购买欧洲奢侈品牌，转向旅游体验、低调消费和本土品牌，令奢侈品巨头在华销售承压。
-
-古驰亚太区年度销售额较2021年高峰跌58%；BNP Paribas估计其最近一季对中国客户全球销售额跌19%。
-
-调查显示逾六成中国富裕消费者计划增加投资及财富管理支出，逾四成增旅游消费，仅约四分之一增服装和皮具开销。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2Fimage_20261214171315_306_2.jpg%3Fitok%3DJMrrzWDc&q=75" alt="中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）"></div>
-
-中国富裕消费者已逐渐减少购买欧洲奢侈品牌。（图：iStock）
-
-据报道，中国富裕消费者已逐渐减少购买古驰（Gucci）、路易威登（Louis Vuitton）等欧洲奢侈品牌，转而追求旅游体验、低调消费及本土品牌，令奢侈品巨头在中国市场面临销售压力。
-
-英国媒体《金融时报》（Financial Times）报道指出，中国消费者的消费观念正在改变，过去购买名牌是彰显身份的方式，如今不少人认为生活体验比昂贵的手袋和鞋子更重要。
-
-一位过去曾对品牌有强烈渴望的62岁中国设计师是其中一个例子。该设计师年轻时会从上海前往香港疯狂购物，甚至远赴欧洲，本身就积累了数百双鞋和一系列奢侈包。
-
-但现在，他感觉中国人不再像以前那样需要这些东西了，”这位老人说。“对我来说，现在体验更重要。”
-
-报道指出，意大利的古驰品牌，在亚太区的年度销售额自2021年高峰以来，下跌了58%，至18亿欧元（约27亿新元）。
-
-为赢回消费者，古驰近期调低部分产品的价格，但仍未能扭转颓势。据 BNP Paribas 估计， Gucci 在最近一个季度向中国客户的全球销售额下降了19%。
-
-路易威登和迪奥（Dior）所属的路威酩轩集团（LVMH），旗下时装及皮具部门第三季在中国的销售额，也估计下跌16%。
-
-咨询公司 Altiant 最近对约150名富裕中国消费者进行的一项调查发现，超过六成受访中国富裕消费者，计划增加投资及财富管理支出，超过四成打算增加旅游消费，只有约四分之一准备增加服装和皮具开销。
-
-与此同时，低调奢华（Quiet Luxury）趋势兴起，消费者更重视品质，不再看重醒目的品牌标志。
-
-不过，香奈儿（Chanel）仍表现亮眼，新设计师马修·布拉齐（Matthieu Blazy）带动品牌热度。
-
-报道指出，中国奢侈品市场第三季整体销售额估计下跌约一成。
-
-標籤：欧洲奢侈品牌、Gucci、路易威登、迪奥、财富管理、销售下跌
 
 
 ---
@@ -3098,6 +3002,70 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 
 ---
+### 自曝已见过家长！刘恺威小20岁女友首谈恋情，几乎天天见面但否认同居
+
+*2026-12-17 08:48｜vibes by 8world*
+
+摘要：黎纪君在恋情曝光后首度公开受访，透露与刘恺威交往未满3个月，却几乎天天见面，每周还会一起打3、4次球。
+
+黎纪君已与刘恺威父母吃饭，也曾和他与杨幂的女儿“小糯米”打招呼；她表示暂未同居，现阶段也没有结婚计划。
+
+黎纪君称刘恺威贴心陪她看医生、懂得照顾情绪，直赞对方是“110分好男友”；两人也愿意尝试情侣档合作。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_hawick-lau-christy-lai_01.jpg?w=1200&ssl=1&quality=75"></div>
+
+（综合讯）52岁香港男星刘恺威自2018年与中国大陆女星 杨幂 离婚后，感情生活一直备受关注。早前他大方认爱小20岁的模特儿兼艺人黎纪君，女方昨天（16日）在恋情曝光后首度出席公开活动，大方分享恋爱细节。她透露两人交往未满3个月，却几乎天天见面，不仅已经见过男方父母，也曾与刘恺威的女儿打招呼，更甜赞对方是“110分好男友”！
+
+据港媒报道，黎纪君与刘恺威恋情曝光后，不时在社交平台高调放闪，感情相当甜蜜。
+
+黎纪君昨天出席活动，嗓音沙哑，她解释自己已经病了一段时间，所幸男友非常贴心，不仅介绍耳鼻喉科医生，还亲自陪她看诊，最终发现是喉咙受到细菌感染，导致声带严重肿胀。
+
+谈到热恋中的相处模式，黎纪君笑言，两人拥有不少共同兴趣，每星期会一起打3、4次球，基本上一星期见足7天，不过她否认两人已经同居。
+
+黎纪君大方透露，自己已经与刘恺威的父母吃过饭，大赞两位长辈十分亲切。
+
+被问到是否见过刘恺威与杨幂所生的女儿“小糯米”，她透露，刘恺威每天都会与女儿通电话，自己也曾有机会跟她打招呼，形容她乖巧懂事，但不希望过多谈论小朋友的事情。
+
+至于两人是否已有结婚计划，黎纪君笑说：“现在还早，我们恋爱没满3个月，有好消息再告诉大家。”
+
+她也坦言，完全不介意刘恺威已经为人父，反而因此看见男友充满父爱的一面。
+
+除了是个好爸爸，黎纪君也大赞刘恺威很懂得照顾及接纳她的情绪，早前更为她庆祝生日，让她十分感动，直言对方是“110分好男友”。
+
+谈及未来是否有机会与刘恺威以情侣档形式工作，黎纪君表示持开放态度，若有合适机会也愿意尝试。
+
+她不担心两人一起工作会发生争执，因为平时沟通良好。即使男友未来需要长时间到中国大陆工作，她也不担心影响感情，甜笑表示自己可以前往探班。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/08/20261108_ent_yang-mi-hawick-lau_01.jpg?w=1200&ssl=1&quality=75" alt="杨幂、刘恺威12岁女儿证实赴英念书"></div><p align="center"><em>杨幂、刘恺威12岁女儿证实赴英念书</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/22/20261022_ent_e-news_hawick-lau-and-christy_lai-sweetly-show-off-their-love-while-playing-sports_01.png?w=1200&ssl=1&quality=75" alt="刘恺威认爱黎纪君 打球也放闪！"></div><p align="center"><em>刘恺威认爱黎纪君 打球也放闪！</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/20/20261020_ent_hawick-lau-christy-lai-1.jpg?w=1200&ssl=1&quality=75" alt="52岁刘恺威恋上小20岁黎纪君！女方7月才分手，火速谱新恋曲"></div><p align="center"><em>52岁刘恺威恋上小20岁黎纪君！女方7月才分手，火速谱新恋曲</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/20/20260620_ent_hawicklau_laudan.jpg?w=1200&ssl=1&quality=75" alt="证实刘恺威和小8岁女星分手，刘丹帮儿招亲"></div><p align="center"><em>证实刘恺威和小8岁女星分手，刘丹帮儿招亲</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/08/20260408_ent_yang-mi-hawick-lau_01.jpg?w=1200&ssl=1&quality=75" alt="刘恺威、李晓峰惊传分手，与杨幂昔日婚姻再成焦点"></div><p align="center"><em>刘恺威、李晓峰惊传分手，与杨幂昔日婚姻再成焦点</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：刘恺威、Hawick Lau、Christy Lai、黎纪君
+
+
+---
 ### 2027年，中国“劣迹艺人”翻身有望？
 
 *2026-12-16 23:14｜高明*
@@ -3118,7 +3086,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_e-news_can-banned-celebrities-return-in-2027_01.jpeg%3Fitok%3DhGQJT26_&q=75" alt="范冰冰（右）借道海外，赵薇处境微妙。（图：互联网）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_e-news_can-banned-celebrities-return-in-2027_01.jpeg?w=1200&ssl=1&quality=75" alt="范冰冰（右）借道海外，赵薇处境微妙。（图：互联网）"></div>
 
 范冰冰（右）借道海外，赵薇处境微妙。（图：互联网）
 
@@ -3130,7 +3098,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 在广电监管要求严格把关、压实平台与资本责任的环境下，制作方与广告商对风险的规避，远比大众想象中谨慎。因此，讨论“劣迹艺人”在2027年的复出前景，必须把“中国以外市场活动”与“重返中国大陆主流荧幕”彻底分开来看。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_e-news_can-banned-celebrities-return-in-2027_02.jpeg%3Fitok%3DxW0viZio&q=75" alt="张哲瀚转攻海外音乐市场。（图：互联网）"></div><p align="center"><em>张哲瀚转攻海外音乐市场。（图：互联网）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_e-news_can-banned-celebrities-return-in-2027_02.jpeg?w=1200&ssl=1&quality=75" alt="张哲瀚转攻海外音乐市场。（图：互联网）"></div><p align="center"><em>张哲瀚转攻海外音乐市场。（图：互联网）</em></p>
 
 如果把“翻身”定义为重新接戏、发歌、办演唱会，部分艺人其实早已跳出中国市场，在海外或港台地区寻找新的发展空间。
 
@@ -3150,7 +3118,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 2027年她能否真正回归，仍需观察是否有正式的新项目落地，以及相关平台和制作方的态度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_e-news_can-banned-celebrities-return-in-2027_03.jpeg%3Fitok%3DH1RTknRZ&q=75" alt="郑爽先是因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。同年，她又因代孕及相关家庭争议引发巨大舆论风波，演艺事业尽毁。（图：互联网）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_e-news_can-banned-celebrities-return-in-2027_03.jpeg?w=1200&ssl=1&quality=75" alt="郑爽先是因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。同年，她又因代孕及相关家庭争议引发巨大舆论风波，演艺事业尽毁。（图：互联网）"></div>
 
 郑爽先是因偷逃税款，被税务机关追缴税款、加收滞纳金并处罚款。同年，她又因代孕及相关家庭争议引发巨大舆论风波，演艺事业尽毁。（图：互联网）
 
@@ -3182,11 +3150,11 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 说到底，艺人能否翻身，不只是看粉丝是否还在支持，更要看相关问题是否得到妥善处理，以及市场是否愿意重新接纳。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F14%2F20260914_ent_e-news_why-are-celebrities-so-determined-to-keep-their-kids-out-of-the-spotlight_01.jpg%3Fitok%3D2o2ZBE9e&q=75" alt="坚决不让孩子露脸 明星们到底在怕些什么？"></div><p align="center"><em>坚决不让孩子露脸 明星们到底在怕些什么？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/14/20260914_ent_e-news_why-are-celebrities-so-determined-to-keep-their-kids-out-of-the-spotlight_01.jpg?w=1200&ssl=1&quality=75" alt="坚决不让孩子露脸 明星们到底在怕些什么？"></div><p align="center"><em>坚决不让孩子露脸 明星们到底在怕些什么？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F06%2F20260106_ent_e-nerws_fan-bing-bing_01.jpg%3Fitok%3Dg4cbZ1o0&q=75" alt="顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？"></div><p align="center"><em>顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/06/20260106_ent_e-nerws_fan-bing-bing_01.jpg?w=1200&ssl=1&quality=75" alt="顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？"></div><p align="center"><em>顶流环伺，舞台早已换装 范冰冰还有机会“回归”主流娱乐圈吗？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F24%2F20260624_ent_e-news_in-a-stars-shadow-shortcut_-or-shackles_01.jpeg%3Fitok%3DSQVPHGaK&q=75" alt="从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？"></div><p align="center"><em>从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/24/20260624_ent_e-news_in-a-stars-shadow-shortcut_-or-shackles_01.jpeg?w=1200&ssl=1&quality=75" alt="从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？"></div><p align="center"><em>从“小巩俐”到“小周迅”，与巨星沾上边的新人，到底是捷径还是枷锁？</em></p>
 
 ---
 
@@ -3226,7 +3194,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 妻子直播亲曝定居计划，五月天玛莎也将移居英国？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_populady.jpeg%3Fitok%3DL8XLHd-3&q=75" alt="（图：洪诗FB）"></div><p align="center"><em>（图：洪诗FB）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_populady.jpeg?w=1200&ssl=1&quality=75" alt="（图：洪诗FB）"></div><p align="center"><em>（图：洪诗FB）</em></p>
 
 （综合讯）台湾女子团体Popu Lady由洪诗、大元、宝儿、庭瑄、宇珊组成，在2012年正式出道。虽然团员在2019年起陆续结束与经纪公司华研的合约，维持“单飞不解散”的状态，但私底下团员感情依旧亲密。
 
@@ -3236,7 +3204,7 @@ Tenderfresh圣诞盛宴 单人套餐由$19.90起，外带系列居家派对神�
 
 事后宝儿也转发大元的该则限时动态，亲自解释当时情绪激动的原因，感性表示“我最爱的洪，在人生转弯处救赎我的她，一直这么温暖”，更在文中喊话宣布洪诗就是世界上最美好的女子，并甜喊自己一定是她的礼物，展现团内成员的绝佳交情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_populady_01.png%3Fitok%3D_PEHI_iM&q=75" alt="（图：宝儿IG截图）"></div><p align="center"><em>（图：宝儿IG截图）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_populady_01.png?w=1200&ssl=1&quality=75" alt="（图：宝儿IG截图）"></div><p align="center"><em>（图：宝儿IG截图）</em></p>
 
 View this post on Instagram
 
@@ -3276,7 +3244,7 @@ Denis Villeneuve延续系列震撼影像风格，沙漠战争与沙虫场面仍�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_01.jpg%3Fitok%3DOGP_Oind&q=75" alt="20261216 ent dunepart3 01"></div><p align="center"><em>20261216 ent dunepart3 01</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_01.jpg?w=1200&ssl=1&quality=75" alt="20261216 ent dunepart3 01"></div><p align="center"><em>20261216 ent dunepart3 01</em></p>
 
 （图：Warner Bros.）
 
@@ -3292,19 +3260,19 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 “Paul”和“Chani”明明深爱彼此，却因各自的坚持而渐行渐远，这段无法善终的爱情，也为电影增添了几分苍凉与悲怆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_05.jpg%3Fitok%3DZTpvxqj7&q=75" alt="（图：Warner Bros.）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_05.jpg?w=1200&ssl=1&quality=75" alt="（图：Warner Bros.）"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_07.jpg%3Fitok%3DHlC_-KWZ&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_07.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_08.jpg%3Fitok%3D1_VjfXnC&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_08.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_06.jpg%3Fitok%3DjG22HZnW&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_06.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_03.jpg%3Fitok%3DwOr-nHYU&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_03.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_04.jpg%3Fitok%3Dp4DoVQOp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_04.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3_02.jpg%3Fitok%3DQmk2-0ut&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3_02.jpg?w=1200&ssl=1&quality=75"></div>
 
 导演Denis Villeneuve的影像掌控力依旧令人折服。从浩瀚无垠的沙漠、气势磅礴的军团交锋，到飞行舰队与沙虫冲锋，搭配极具压迫感的配乐，每一帧都彰显大银幕电影的独特魅力。
 
@@ -3316,11 +3284,11 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 
 尽管如此，这依然是一部值得走进IMAX影厅欣赏的科幻巨制。或许，当银幕上再次出现一望无际的荒芜沙丘，我们才恍然明白，那不仅是沙漠行星的风景，更是男主角“Paul”内心世界的写照。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_dunepart3.jpg%3Fitok%3Dt066pmNm&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_dunepart3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ent_dune_01.jpg%3Fitok%3DIt_y4gZR&q=75" alt="“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头"></div><p align="center"><em>“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/20261204_ent_dune_01.jpg?w=1200&ssl=1&quality=75" alt="“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头"></div><p align="center"><em>“Dune”迎最终章！Timothée Chalamet拍告别戏感触多、Zendaya沙漠跳舞吃尽苦头</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F20%2F20240420_ent_dune2_10.jpeg%3Fitok%3DZSU6mTC0&q=75" alt="【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说"></div><p align="center"><em>【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/20/20240420_ent_dune2_10.jpeg?w=1200&ssl=1&quality=75" alt="【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说"></div><p align="center"><em>【满城三带黄金甲】“Dune: Part Two”：非原著党的观影如是说</em></p>
 
 ---
 
@@ -3353,8 +3321,6 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwhatsapp_image_2026-12-17_at_8.08.29_am.jpeg%3Fitok%3DelMk9_Wq&q=75" alt="兀兰关卡设较宽摩托车通道 方便大型摩托车骑士通关"></div><p align="center"><em>兀兰关卡设较宽摩托车通道 方便大型摩托车骑士通关</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3463,54 +3429,6 @@ Zendaya则赋予“Chani”更多坚毅与决绝，在爱情与信念之间展�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：王晶、Wong Jing、周星驰、Stephen Chow
-
-
----
-### 别认定它有害无益！碳酸饮料其实还有这些特殊用途！
-
-*2026-12-16 17:22｜vibes by 8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_01.jpg%3Fitok%3DUXKPGpul&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
-
-在许多人眼中，碳酸饮料几乎与“不健康”画上等号。长期狂喝含糖汽水确实会带来肥胖与蛀牙风险，但碳酸饮料并非全是甜汽水，其中也包括无糖气泡水、苏打水、以及气泡茶或咖啡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_04.jpg%3Fitok%3DEbMycNja&q=75"></div>
-
-我们常把碳酸饮料和甜味汽水混为一谈，实际上前者泛指所有含二氧化碳的气泡饮品，成分大不相同。无糖气泡水仅含水与二氧化碳，零糖零热量；苏打水含有碳酸氢钠，部分带微咸味；而甜味汽水则加入了大量糖分、代糖与酸味剂。选购时别只看瓶身的“清爽”字眼，翻看营养标签上的糖分、热量与钠含量才是关键。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_02.jpg%3Fitok%3D4uEj8fXz&q=75"></div>
-
-碳酸饮料绝非保健品，但只要分清种类、喝对时机，它们在特定场景下也能发挥实际作用。
-
-对于觉得白开水寡淡无味的人来说，仅含水与二氧化碳的无糖气泡水就是最佳替身，绵密刺激的爽口感能增加日常饮水意愿，帮你顺理成章戒掉高糖汽水，佐餐解腻也毫无负担。而大家避之唯恐不及的普通含糖汽水，在突发低血糖、身边又没有葡萄糖片时，反而是极佳的救急补糖水——低血糖时可饮用含约15g糖分的普通汽水快速升糖，15分钟后再测血糖（切记必须喝含糖款，零卡汽水无效，且患者意识不清时切勿强行灌饮）。
-
-此外，在长跑、骑行等长时间耐力运动中，含糖汽水能比固体食物更快补充碳水能量，部分可乐含有的咖啡因还能短暂提神，只是气泡易引起运动胃胀且缺乏电解质，不能取代专业运动饮料。
-
-更冷门的是，医学上甚至曾利用可乐的酸性特性，配合内窥镜辅助溶解因空腹吃大量柿子等形成的“植物性胃结石”，但这属于严格评估下的临床手段，绝不代表日常喝可乐能“刮油”或助消化，肠胃不适切勿自行模仿。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_03.jpg%3Fitok%3DVuhTnzKC&q=75"></div>
-
-碳酸饮料再有特殊用途，也并非人人适合。容易胃胀气或胃酸反流的人喝了会增加胃内压力，加重打嗝与烧心；控糖与糖尿病患者日常应严格避开含糖汽水；牙齿敏感或易蛀牙者需警惕汽水中的酸味剂与糖分酸蚀牙釉质；而腹泻或脱水时，汽水的高糖与低电解质比例会加重肠胃负担，此时应饮用口服补液盐（ORS），切勿用汽水替代。
-
-碳酸饮料并非洪水猛兽，关键在于分清成分、量力而行。日常想过气泡瘾，优先挑选配料表只有“水与二氧化碳”的无糖气泡水，偶尔用含糖汽水调节心情也无妨，但千万别把汽水当水喝，更不要拿来治小病。若想真正维持健康，一杯平淡的白开水永远是最可靠的首选。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F27%2F20260727_ls_bodysos_is-coke-really-harmful.png%3Fitok%3DG-PykqP8&q=75" alt="可乐虽说“不健康”，但喝对了也能发挥效益！"></div><p align="center"><em>可乐虽说“不健康”，但喝对了也能发挥效益！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F01%2F20241001_ls_bodysos_dirty-soda_01.jpg%3Fitok%3DFSDLmPyh&q=75" alt="Dirty Soda有多“脏”？美国人都为之风靡"></div><p align="center"><em>Dirty Soda有多“脏”？美国人都为之风靡</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：碳酸饮料、汽水、气泡水、苏打水、饮品、饮料、饮食健康、不健康食物
 
 
 ---
@@ -4230,6 +4148,54 @@ Tenderfresh所有餐点均获halal认证。以上所列价格全为净价。
 
 
 ---
+### 别认定它有害无益！碳酸饮料其实还有这些特殊用途！
+
+*2026-12-16 17:22｜vibes by 8world*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_01.jpg%3Fitok%3DUXKPGpul&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
+
+在许多人眼中，碳酸饮料几乎与“不健康”画上等号。长期狂喝含糖汽水确实会带来肥胖与蛀牙风险，但碳酸饮料并非全是甜汽水，其中也包括无糖气泡水、苏打水、以及气泡茶或咖啡。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_04.jpg%3Fitok%3DEbMycNja&q=75"></div>
+
+我们常把碳酸饮料和甜味汽水混为一谈，实际上前者泛指所有含二氧化碳的气泡饮品，成分大不相同。无糖气泡水仅含水与二氧化碳，零糖零热量；苏打水含有碳酸氢钠，部分带微咸味；而甜味汽水则加入了大量糖分、代糖与酸味剂。选购时别只看瓶身的“清爽”字眼，翻看营养标签上的糖分、热量与钠含量才是关键。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_02.jpg%3Fitok%3D4uEj8fXz&q=75"></div>
+
+碳酸饮料绝非保健品，但只要分清种类、喝对时机，它们在特定场景下也能发挥实际作用。
+
+对于觉得白开水寡淡无味的人来说，仅含水与二氧化碳的无糖气泡水就是最佳替身，绵密刺激的爽口感能增加日常饮水意愿，帮你顺理成章戒掉高糖汽水，佐餐解腻也毫无负担。而大家避之唯恐不及的普通含糖汽水，在突发低血糖、身边又没有葡萄糖片时，反而是极佳的救急补糖水——低血糖时可饮用含约15g糖分的普通汽水快速升糖，15分钟后再测血糖（切记必须喝含糖款，零卡汽水无效，且患者意识不清时切勿强行灌饮）。
+
+此外，在长跑、骑行等长时间耐力运动中，含糖汽水能比固体食物更快补充碳水能量，部分可乐含有的咖啡因还能短暂提神，只是气泡易引起运动胃胀且缺乏电解质，不能取代专业运动饮料。
+
+更冷门的是，医学上甚至曾利用可乐的酸性特性，配合内窥镜辅助溶解因空腹吃大量柿子等形成的“植物性胃结石”，但这属于严格评估下的临床手段，绝不代表日常喝可乐能“刮油”或助消化，肠胃不适切勿自行模仿。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_bodysos_carbonated-drinks-are-more-than-just-a-treat_03.jpg%3Fitok%3DVuhTnzKC&q=75"></div>
+
+碳酸饮料再有特殊用途，也并非人人适合。容易胃胀气或胃酸反流的人喝了会增加胃内压力，加重打嗝与烧心；控糖与糖尿病患者日常应严格避开含糖汽水；牙齿敏感或易蛀牙者需警惕汽水中的酸味剂与糖分酸蚀牙釉质；而腹泻或脱水时，汽水的高糖与低电解质比例会加重肠胃负担，此时应饮用口服补液盐（ORS），切勿用汽水替代。
+
+碳酸饮料并非洪水猛兽，关键在于分清成分、量力而行。日常想过气泡瘾，优先挑选配料表只有“水与二氧化碳”的无糖气泡水，偶尔用含糖汽水调节心情也无妨，但千万别把汽水当水喝，更不要拿来治小病。若想真正维持健康，一杯平淡的白开水永远是最可靠的首选。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F27%2F20260727_ls_bodysos_is-coke-really-harmful.png%3Fitok%3DG-PykqP8&q=75" alt="可乐虽说“不健康”，但喝对了也能发挥效益！"></div><p align="center"><em>可乐虽说“不健康”，但喝对了也能发挥效益！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F01%2F20241001_ls_bodysos_dirty-soda_01.jpg%3Fitok%3DFSDLmPyh&q=75" alt="Dirty Soda有多“脏”？美国人都为之风靡"></div><p align="center"><em>Dirty Soda有多“脏”？美国人都为之风靡</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：碳酸饮料、汽水、气泡水、苏打水、饮品、饮料、饮食健康、不健康食物
+
+
+---
 ### 一盘海南鸡饭，测出你的处事风格和生活节奏！
 
 *2026-12-15 15:30｜高明*
@@ -4877,79 +4843,3 @@ Bic Camera优惠券： https://livejapan.com/public/operation/coupon/biccamera/e
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：日本、旅游攻略
-
-
----
-### 13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
-
-*2026-12-09 12:15｜陈秋如*
-
-摘要：本地cosplayer Akairi拥有超过15年经验，这次以亲手制作的初音未来造型受访。她因喜爱角色背后的音乐与创作文化，持续投入cosplay。
-
-Akairi 13岁开始接触cosplay，初期曾担心被路人嘲笑、偷拍，家人也有顾虑；但随着经验累积，她逐渐建立自信，也获得家人理解与支持。
-
-Akairi曾向民众俱乐部的阿姨学习缝纫，挑战自制服装与道具，并乐在其中。她也指出网购普及后，更多人更容易入门cosplay。
-
-Akairi鼓励想尝试的人“Just do it”，可先从喜欢的角色和基础装扮开始，重点是勇敢跨出第一步，享受兴趣带来的快乐。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_01.jpg%3Fitok%3DsDsk4NF0&q=75"></div>
-
-Cosplay – 角色扮演，是动漫或游戏迷将对角色的热爱化为现实的一种方式。他们的出现总引来好奇的眼光：试想在平日沉闷的环境中，突然出现一位跨次元、从2D世界走入3D世界的角色，是不是相当惊喜呢？而在这兴趣背后，是一群默默为爱发电的人。即将于本周亮相Game On, Dreamers!（G.O.D）的本地cosplayer Akairi向vibes分享，自己如何从cosplay找到自信。
-
-顶着一头重约1.2kg的绿色双马尾假发，穿上亲手缝制的兔子服装，拥有超过15年cosplay经验的Akairi，为这次访问化身为自己最喜欢的角色初音未来（Hatsune Miku）。
-
-初音未来是Crypton以Yamaha的VOCALOID语音合成引擎为基础，所开发的虚拟歌手。她能代替真人歌手演唱，协助音乐人在创作时将自行编写的旋律和歌词转化为歌声。苍绿色的双马尾是她最具辨识度的标志。
-
-Akairi喜欢初音未来，不仅因为她的音乐，更因为世界各地有无数音乐人和画家为她创作歌曲、画作及服装。这份来自不同创作者的热爱深深打动了Akairi。
-
-Akairi从13岁开始接触日本动漫，她在好友的介绍和陪伴下踏入cosplay的世界，第一次扮演的是日本动漫《家庭教师 HITMAN REBORN!》中的一名男性角色。为了还原角色复杂的棕色发型，她用上了大量定型喷雾和发胶。虽然觉得过程十分有趣，但第一次装扮成动漫角色出门时，她的心情却难免忐忑。
-
-Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网，引来他人的议论。另外，家人起初对她的兴趣也有所顾虑，认为年纪尚轻的她应该将更多心思放在学业上。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_02.jpg%3Fitok%3DPFdNtvWm&q=75"></div>
-
-不过随着cosplay经验的累积，她逐渐学会不过于在意别人的看法，“我又没有做什么错事或者违法的事情……如果他们想讲，就让他们讲吧”。家人的态度也随着时间推移逐渐改变。她透露之前飞往沙特阿拉伯参加比赛，自己为了准备比赛道具把家里弄得乱七八糟，但家人也愿意包容，以自己的方式默默支持她追求兴趣。
-
-对Akairi而言，cosplay不仅是穿上喜欢的角色服装，更是一个发挥创意、挑战自己的过程。她回忆起到民众俱乐部向年长的阿姨们学习缝纫的过程，原本教她制作裙子、裤子和普通衬衫的阿姨们，在看到她想制作的动漫角色服装时，也不禁对那些特别的设计感到新奇。
-
-她曾亲手制作一件缀满大型花朵的蓬蓬裙，其中约一半的花朵都是她用纸张或布料制作的。由于裙子的底部采用铁丝搭建结构，加上服装造型特别，她甚至需要两个人协助才能穿上。尽管制作过程充满挑战，她却乐在其中。
-
-拥有超过15年cosplay经验的Akairi，也见证了这个兴趣圈子的变化。她指出以前电商仍未普及，许多cosplayer需要自己制作服装，或请裁缝代劳，再自行修改钮扣、领子等细节。但如今无论是假发、服装还是道具，都能轻易在网上买到，让更多有兴趣的人能够踏入这个世界。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_03.jpg%3Fitok%3DwDIZb7Ze&q=75"></div>
-
-在动漫展上，她经常看到其他cosplayer用心装扮自己喜欢的角色，并与志同道合的人交流，分享对动漫、游戏和角色的喜爱。对于越来越多人加入这个行列，她乐见其成。
-
-对于那些想尝试Cosplay，却因为害羞或缺乏自信而迟迟不敢行动的人，Akairi给出的建议很简单：Just do it。
-
-她认为最重要的是勇敢踏出第一步，接下来的事情便会慢慢变得自然。初学者不必一开始就挑战复杂的服装制作，可以先选一个自己喜欢的角色，购买假发和服装，再逐步尝试。当真正穿上喜欢的角色服装时，或许就能体会到其中的乐趣。
-
-从担心被人嘲笑，到如今能够穿着亲手制作的服装出国参赛，Akairi在这些年为cosplay种下一颗颗名为“热爱”的种子，已绽放成绚丽的花朵，让她收获了勇敢做自己的底气。
-
-或许兴趣本该如此：不为迎合他人的眼光，只为忠于自己内心。
-
-日期： 12月11日至13日（Fri-Sun） 时间： 10am – 10pm 地点： 滨海湾金沙会展中心B2 Hall D, E, F 票价： 日间票（10am – 5pm）$35起、夜间票（6pm – 10pm）$20起、全天票$53起、3日通行证$150 官网： www.gameondreamers.com
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_patricia-lim2.jpeg%3Fitok%3DsGPFbHjy&q=75" alt="Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力"></div><p align="center"><em>Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_game-on-dreamers.jpg%3Fitok%3DvCzbOk8y&q=75" alt="电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会"></div><p align="center"><em>电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：Game On、Dreamers!、G.O.D、Akairi

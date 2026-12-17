@@ -1,3 +1,13 @@
+### EU appoints de Cos new head of European Central Bank
+
+*2026-12-17 00:38*
+
+Spanish economist Pablo Hernandez de Cos will replace the departing Christine Lagarde as ECB president in February. De Cos is considered an advocate of a relatively loose monetary policy with lower interest rates.
+
+標籤：News
+
+
+---
 ### France's top court rejects Marine Le Pen appeal in embezzlement case
 
 *2026-12-16 22:42*
@@ -185,16 +195,6 @@ The new AfD government in Saxony-Anhalt has got its first vote through the state
 Never before has so much cocaine been produced, consumed and seized worldwide. Europe's major cities face rising trafficking and drug abuse on the streets. Policymakers are struggling to find solutions.
 
 標籤：World
-
-
----
-### US: ICE agent who killed Alex Pretti charged with murder
-
-*2026-12-16 05:47*
-
-Pretti's killing prompted a nationwide outcry. He was one of several people killed by immigration and border patrol agents during President Trump's "Operation Metro Surge."
-
-標籤：News
 
 
 ---

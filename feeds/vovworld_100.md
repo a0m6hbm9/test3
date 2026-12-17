@@ -594,43 +594,7 @@ B俄罗斯联邦人权事务专员亚娜·兰特拉托娃图片来源： TASS。
 
 在线收听 VOV5
 
-1. 2026/12/16 2. 促进越韩务实合作 3. 美国-东盟商务理事会欢迎越美贸易谈判取得进展 4. 越南祖国阵线中央委员会主席就中国地震致慰问信 5. 政府总理呼吁以科技为驱动力 力争到2027年实现农林渔业出口额达800亿美元 6. 二十国集团峰会优先考虑能源和技术 7. 150多件历史实物再现全国抗战豪气 8. 越美企业座谈：对接资本、技术和市场，促进共同繁荣 9. 俄乌启动大规模换俘行动，第一阶段双方各接收500人 10. 中国甘肃地震：严寒来临前紧急救援居民
-
-
----
-### 全球经济努力应对各种冲击
-
-*2026-12-11 07:12*
-
-星期五, 11/12/2026, 14:12
-
-[VOVWORLD] - 中东冲突引发的能源冲击，以及人工智能（AI）技术投资浪潮是2026年主导全球经济的主要因素，与此同时，主要经济体之间的贸易冲突和关税问题得到了一定程度的控制。
-
-在2026年全球经济展望年终报告中，主要经济和金融机构预测2026年全球经济增长率为3.1%至3.2%，低于2025年，但可以避免衰退风险。
-
-韧性非凡
-
-经济合作与发展组织（OECD）于12月4日发布了最新的经济展望报告，预测今年全球经济将增长3.2%，高于今年9月预测的2.9%。此前，在泰国曼谷举行的国际货币基金组织（IMF）和世界银行（WB）秋季会议上，IMF预测今年全球经济增长率为3.1%。尽管OECD和IMF的预测数据均低于2025年3.5%的增长，但在全球地缘政治局势持续动荡的背景下，维持目前的增长率已被视为一项重大成就。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/11.12%20tsqt%20am%20anh%202.jpg" alt="Image 32: 战略要道霍尔木兹海峡被封锁对许多经济体造成了重大影响，尤其是亚太地区 <br> 图自: Reuters/Dado Ruvic"></div><p align="center"><em>Image 32: 战略要道霍尔木兹海峡被封锁对许多经济体造成了重大影响，尤其是亚太地区 &lt;br> 图自: Reuters/Dado Ruvic</em></p>
-
-战略要道霍尔木兹海峡被封锁对许多经济体造成了重大影响，尤其是亚太地区 图自: Reuters/Dado Ruvic
-
-2026年2月底，美国、以色列和伊朗之间爆发的冲突造成了历史上最大的能源冲击。战略要道霍尔木兹海峡被封锁，该海峡是全球约20%原油和液化天然气出口的通道，此次冲突对许多经济体造成了重大影响，尤其是亚太地区。
-
-国际货币基金组织总裁克里斯塔利娜·格奥尔基耶娃警告称，能源供应冲击、地缘政治不稳定以及人工智能投资浪潮带来的短期通胀压力，在中短期内仍然是全球经济面临的重大风险因素。
-
-人工智能变数
-
-与2025年类似，2026年全球经济增长的最大驱动力之一是许多经济体对人工智能应用的投资激增和推广。尽管中东冲突延宕，但今年人工智能领域的巨额投资浪潮仍在持续，这股浪潮是支撑发达经济体（尤其是美国）保持增长势头的最大支柱。经合组织的数据也显示，人工智能每年可为经合组织成员国的多要素生产率增长贡献0.2至0.6个百分点。然而，在带来积极影响的同时，人工智能也发出了日益令人担忧的信号。国际货币基金组织和经合组织都承认，科技股过度集中的风险正以惊人的速度增加，经合组织认为，人工智能股票的剧烈回调是目前威胁全球金融稳定的最危险因素。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2F11.12%2520tsqt%2520am%2520anh%25201.JPG&q=75" alt="Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号"></div><p align="center"><em>Image 33: 在带来积极影响的同时，人工智能也发出了日益令人担忧的信号</em></p>
-
-在带来积极影响的同时，人工智能也发出了日益令人担忧的信号
-
-除了“人工智能变数”之外，其他一些传统因素也可能对2027年全球经济增长前景产生重大影响，其中包括创纪录的公共债务水平。世界银行的研究表明，新兴和发展中经济体（EMDEs）的借贷成本正呈指数级增长，严重削弱了它们应对新风险的能力。此外，尽管波动性低于2025年，但贸易碎片化和关税对抗的风险依然很高，因为美国、中国和欧盟等主要经济体之间的经贸关系仍不稳固。（完）
-
-标签:VOV / VOVWORLD / 全球 / 经济 / 努力 / 应对 / 各种 / 冲击
+1. 越南西宁省第11区人民法院通知书 2. 2026/12/16 3. 促进越韩务实合作 4. 美国-东盟商务理事会欢迎越美贸易谈判取得进展 5. 越南祖国阵线中央委员会主席就中国地震致慰问信 6. 政府总理呼吁以科技为驱动力 力争到2027年实现农林渔业出口额达800亿美元 7. 二十国集团峰会优先考虑能源和技术 8. 150多件历史实物再现全国抗战豪气 9. 越美企业座谈：对接资本、技术和市场，促进共同繁荣 10. 俄乌启动大规模换俘行动，第一阶段双方各接收500人
 
 
 ---
@@ -694,6 +658,38 @@ Thứ năm, 10/12/2026, 18:38
 
 
 ---
+### 2026年越南国际防务展揭幕
+
+*2026-12-10 03:43*
+
+Thứ năm, 10/12/2026, 10:43
+
+[VOVWORLD] - 2026年越南国际防务展揭幕
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/bq_10.12_fms_2.jpg" alt="Image 31"></div><p align="center"><em>Image 31</em></p>
+
+12月10日上午，2026年越南国际防务展在河内嘉林机场开幕。以“和平、友谊、合作促发展”为主题的本届展会是重要的防务外交活动，旨在彰显越南和平、以自卫为导向的国防政策，同时增进与国际伙伴之间的相互了解和信任。 2026年越南国际防务展总占地面积近12.4万平方米，较2024年增加约2.4万平方米。来自44个国家的80个国际代表团报名参会，其中包括9个由部长级官员率领的代表团。这是越南第三次举办国际防务展。越南人民军总政治局宣训局副局长阮春水少将表示：“本届展会在规模、内容及组织形式上均有诸多创新。除了展示越南及其他国家先进的国防技术与装备外，展会还将举办丰富多彩的活动，包括研讨会、专题讨论、实地演练、现场演示以及企业商务交流对接会。从而促进专业经验交流、深化合作、推动技术交流，并为国内外国防机构、相关单位及企业拓展合作伙伴关系创造机遇”。 2026年越南国际防务展于12月10日至13日在河内嘉林机场举行。其中，12月12日和13日将向公众开放。
+
+标签:VOV / VOVWORLD / 2026年 / 越南 / 国际 / 防务展 / 揭幕
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default_watermark/public/2026-12/bq_16.12_fms_3_0.jpg" alt="Image 32: bq_16.12_fms_3"></div><p align="center"><em>Image 32: bq_16.12_fms_3</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/16.12_am_19_0.jpg" alt="Image 33: 16.12_am_19"></div><p align="center"><em>Image 33: 16.12_am_19</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/16.12-am-14.jpg" alt="Image 34: 越南祖国阵线中央委员会主席就中国地震致慰问信"></div><p align="center"><em>Image 34: 越南祖国阵线中央委员会主席就中国地震致慰问信</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/bq-16.12-am-23-anh-2.jpg" alt="Image 35: 政府总理呼吁以科技为驱动力 力争到2027年实现农林渔业出口额达800亿美元"></div><p align="center"><em>Image 35: 政府总理呼吁以科技为驱动力 力争到2027年实现农林渔业出口额达800亿美元</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default_watermark/public/2026-12/bq_16.12_tsct_fm_anh_2_0.jpeg" alt="Image 36: bq_16.12_tsct_fm_anh_2"></div><p align="center"><em>Image 36: bq_16.12_tsct_fm_anh_2</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/16.12_fms_10_anh_1_0.jpg" alt="Image 37: 16.12_fms_10_anh_1"></div><p align="center"><em>Image 37: 16.12_fms_10_anh_1</em></p>
+
+在线收听 VOV5
+
+1. 促进越韩务实合作 2. 美国-东盟商务理事会欢迎越美贸易谈判取得进展 3. 越南祖国阵线中央委员会主席就中国地震致慰问信 4. 政府总理呼吁以科技为驱动力 力争到2027年实现农林渔业出口额达800亿美元 5. 二十国集团峰会优先考虑能源和技术 6. 150多件历史实物再现全国抗战豪气 7. 越美企业座谈：对接资本、技术和市场，促进共同繁荣 8. 俄乌启动大规模换俘行动，第一阶段双方各接收500人 9. 中国甘肃地震：严寒来临前紧急救援居民 10. G20峰会通过《多拉尔宣言》，强调合作促进全球经济增长
+
+
+---
 ### 中国女副教授和她的越南河粉店
 
 *2026-12-09 02:22*
@@ -714,7 +710,7 @@ Thứ năm, 10/12/2026, 18:38
 
 在线收听 VOV5
 
-1. 150多件历史实物再现全国抗战豪气 2. 越美企业座谈：对接资本、技术和市场，促进共同繁荣 3. 俄乌启动大规模换俘行动，第一阶段双方各接收500人 4. 中国甘肃地震：严寒来临前紧急救援居民 5. G20峰会通过《多拉尔宣言》，强调合作促进全球经济增长 6. 2027亚太经合组织越南年：连接知识、共创未来的机会 7. 在黎氏莲公园又归集14具烈士遗骸 8. 越美公平、对等和平衡贸易协定带来更多合作机会，提升出口价值 9. 苏林圆满结束在美国的工作行程 10. 苏林在G20峰会期间会见各国领导人
+1. 越南西宁省第11区人民法院通知书 2. 2026/12/16 3. 促进越韩务实合作 4. 美国-东盟商务理事会欢迎越美贸易谈判取得进展 5. 越南祖国阵线中央委员会主席就中国地震致慰问信 6. 政府总理呼吁以科技为驱动力 力争到2027年实现农林渔业出口额达800亿美元 7. 二十国集团峰会优先考虑能源和技术 8. 150多件历史实物再现全国抗战豪气 9. 越美企业座谈：对接资本、技术和市场，促进共同繁荣 10. 俄乌启动大规模换俘行动，第一阶段双方各接收500人
 
 
 ---
@@ -730,7 +726,7 @@ Thứ năm, 10/12/2026, 14:38
 
 以“和平·友好·合作共促发展”为主题，2026年越南国际防务展不仅展示军事成就，还为各伙伴对话和对接搭建平台。
 
-<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-12/10.12_tsct_am_anh_1.jpg?w=800&ssl=1&quality=75" alt="Image 33: 2026年越南国际防务展开幕式。"></div><p align="center"><em>Image 33: 2026年越南国际防务展开幕式。</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/10.12_tsct_am_anh_1.jpg" alt="Image 33: 2026年越南国际防务展开幕式。"></div><p align="center"><em>Image 33: 2026年越南国际防务展开幕式。</em></p>
 
 2026年越南国际防务展开幕式。
 
@@ -765,6 +761,42 @@ Thứ năm, 10/12/2026, 14:38
 从介绍产品到对接、合作，防务展为越南国防工业提高能力，接触新知识和新技术增添机会。由此，展会不仅有助于推广国家形象，还能扩大国际合作空间，为实现建设自主、现代化国防工业的目标，也为保卫祖国和维护和平、稳定环境作出切实贡献。
 
 标签:VOV / VOVWORLD / 越南 / 国际 / 防务 / 夯实 / 地位 / 促进 / 和平 / 防务展
+
+
+---
+### 美国将延长美中贸易休战协议
+
+*2026-12-11 03:50*
+
+星期五, 11/12/2026, 10:50
+
+[VOVWORLD] - 美国总统特朗普12月10日强调，在美中两国正为即将在美国举行的20国集团峰会期间的高层会晤做准备的背景下，美国将延长两国贸易休战协议。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/11.12_fms_8.jpg" alt="Image 31: 美国总统特朗普10日在华盛顿会见记者。图片来源：Reuters/Elizabeth Frantz。"></div><p align="center"><em>Image 31: 美国总统特朗普10日在华盛顿会见记者。图片来源：Reuters/Elizabeth Frantz。</em></p>
+
+美国总统特朗普10日在华盛顿会见记者。图片来源：Reuters/Elizabeth Frantz。
+
+特朗普对媒体表示，美国将继续延长现行贸易休战协议，该协议预计于2027年1月10日到期。他还表示，希望中国增加进口美国大豆和其他商品。不过，他未提及延长期限及协议具体条款。
+
+即将在美国迈阿密举行的会晤预计将是美国总统特朗普与中国国家主席习近平今年第四次面对面会晤。当前，世界两大经济体之间的贸易紧张出现加剧迹象，原因涉及美国对先进人工智能芯片的出口管制和中国工业产能过剩问题。
+
+标签:VOV / VOVWORLD / 美国 / 延长 / 贸易 / 休战 / 协议 / 中国
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default_watermark/public/2026-12/bq_16.12_fms_3_0.jpg" alt="Image 32: bq_16.12_fms_3"></div><p align="center"><em>Image 32: bq_16.12_fms_3</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/16.12_am_19_0.jpg" alt="Image 33: 16.12_am_19"></div><p align="center"><em>Image 33: 16.12_am_19</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/16.12-am-14.jpg" alt="Image 34: 越南祖国阵线中央委员会主席就中国地震致慰问信"></div><p align="center"><em>Image 34: 越南祖国阵线中央委员会主席就中国地震致慰问信</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/bq-16.12-am-23-anh-2.jpg" alt="Image 35: 政府总理呼吁以科技为驱动力 力争到2027年实现农林渔业出口额达800亿美元"></div><p align="center"><em>Image 35: 政府总理呼吁以科技为驱动力 力争到2027年实现农林渔业出口额达800亿美元</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default_watermark/public/2026-12/bq_16.12_tsct_fm_anh_2_0.jpeg" alt="Image 36: bq_16.12_tsct_fm_anh_2"></div><p align="center"><em>Image 36: bq_16.12_tsct_fm_anh_2</em></p>
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/16.12_fms_10_anh_1_0.jpg" alt="Image 37: 16.12_fms_10_anh_1"></div><p align="center"><em>Image 37: 16.12_fms_10_anh_1</em></p>
+
+在线收听 VOV5
+
+1. 越南西宁省第11区人民法院通知书 2. 2026/12/16 3. 促进越韩务实合作 4. 美国-东盟商务理事会欢迎越美贸易谈判取得进展 5. 越南祖国阵线中央委员会主席就中国地震致慰问信 6. 政府总理呼吁以科技为驱动力 力争到2027年实现农林渔业出口额达800亿美元 7. 二十国集团峰会优先考虑能源和技术 8. 150多件历史实物再现全国抗战豪气 9. 越美企业座谈：对接资本、技术和市场，促进共同繁荣 10. 俄乌启动大规模换俘行动，第一阶段双方各接收500人
 
 
 ---
@@ -1284,7 +1316,7 @@ VOV5、丽芝
 
 除传统艺术外，许多当代文化创意活动也丰富了越南文化日的面貌。民族文化元素与新艺术语言的结合开辟多种接触方式，符合现代公众喜好。摄影：水仙。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/ngay_vh_10.jpg" alt="Image 10: 数字技术也为保存、介绍和推广遗产工作提供新方式。各项互动、放映和多媒体体验活动帮助公众以更直观、更生动方式接触文化价值。图片来源：越通社。"></div><p align="center"><em>Image 10: 数字技术也为保存、介绍和推广遗产工作提供新方式。各项互动、放映和多媒体体验活动帮助公众以更直观、更生动方式接触文化价值。图片来源：越通社。</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/styles/large/public/2026-11/ngay_vh_10.jpg?w=800&ssl=1&quality=75" alt="Image 10: 数字技术也为保存、介绍和推广遗产工作提供新方式。各项互动、放映和多媒体体验活动帮助公众以更直观、更生动方式接触文化价值。图片来源：越通社。"></div><p align="center"><em>Image 10: 数字技术也为保存、介绍和推广遗产工作提供新方式。各项互动、放映和多媒体体验活动帮助公众以更直观、更生动方式接触文化价值。图片来源：越通社。</em></p>
 
 数字技术也为保存、介绍和推广遗产工作提供新方式。各项互动、放映和多媒体体验活动帮助公众以更直观、更生动方式接触文化价值。图片来源：越通社。
 
@@ -3594,7 +3626,7 @@ GoTrust公司董事长范俊英表示：“该模式旨在实现每次出行都�
 
 <div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/world/Uploaded/bichthuan/2022_05_04/quoctelaodong_XXMJ.jpg?w=800&ssl=1&quality=75" alt="Image 30: 一组歌颂劳动者的时代金曲"></div><p align="center"><em>Image 30: 一组歌颂劳动者的时代金曲</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2Fworld%2FUploaded%2Fbichthuan%2F2023_10_18%2Fsong-huong-1065822_DUMY.jpg&q=75" alt="Image 31: 歌颂顺化的抒情歌曲"></div><p align="center"><em>Image 31: 歌颂顺化的抒情歌曲</em></p>
+<div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/world/Uploaded/bichthuan/2023_10_18/song-huong-1065822_DUMY.jpg?w=800&ssl=1&quality=75" alt="Image 31: 歌颂顺化的抒情歌曲"></div><p align="center"><em>Image 31: 歌颂顺化的抒情歌曲</em></p>
 
 <div align="center"><img src="https://i3.wp.com/vovworld.vn/sites/default/files/2026-08/images%20%289%29.jpg?w=800&ssl=1&quality=75" alt="Image 32: 四月与季节更迭的旋律"></div><p align="center"><em>Image 32: 四月与季节更迭的旋律</em></p>
 
