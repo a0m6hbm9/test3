@@ -102,19 +102,19 @@
 
 * 新加坡总理黄循财与越共中央总书记、国家主席苏林会晤中分享了日前访问越南、出席两国总理年度会晤以及参加越新工业园区（VSIP）成立30周年纪念仪式的丰硕成果；高度评价两国在战略思维与战略愿景方面拥有诸多契合点；同时表示希望在2027年两国分别担任亚太经合组织（APEC）和东盟（ASEAN）轮值主席国期间加强密切协调与配合。 两国领导人重申，下定决心继续保持双边关系的强劲发展势头，持续维护两国高层之间的经常性接触，以便及时就推动双边关系的举措深入交换意见，推动越南与新加坡全面战略伙伴关系日益走深走实，成为助力两国在新阶段成功实现各自发展目标的重要动力。 * 同俄罗斯外交部长谢尔盖·维克托罗维奇·拉夫罗夫（Sergey Viktorovich Lavrov）交谈时，越共中央总书记、国家主席苏林高度评价双方在不断推动越俄全面战略伙伴关系发展方面取得的丰硕成果。俄外长拉夫罗夫强调，苏林总书记、国家主席于2026年9月对俄罗斯联邦进行的国事访问，是越俄传统友谊与全面战略伙伴关系的新里程碑；并重申越南始终是俄罗斯联邦在亚太地区政策中值得信赖的优先伙伴。 在各场会见中，各国领导人均对越南成功签署关于结束越南与美国对等、公平与平衡贸易协定（ART）谈判的联合声明感到高兴并致以热烈祝贺。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div><p align="center"><em>越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div><p align="center"><em>国会主席陈青敏：不让实践等体制 不让体制等国会</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div><p align="center"><em>越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div><p align="center"><em>越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div><p align="center"><em>越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div><p align="center"><em>全民抗战80周年：越法跨越历史分歧 携手走向未来</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div><p align="center"><em>政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div><p align="center"><em>越南向巴拿马提供5万美元紧急人道主义援助</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div><p align="center"><em>越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div><p align="center"><em>越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div><p align="center"><em>外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div><p align="center"><em>2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -158,33 +158,33 @@
 
 值此机会，苏林总书记、国家主席诚挚邀请特朗普总统对越南进行国事访问并出席2027年亚太经合组织（APEC）领导人会议，同时欢迎美国企业赴越考察，积极寻找投资经营合作机遇。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div>
 
-越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩
+国会主席陈青敏：不让实践等体制 不让体制等国会
 
-越南国会主席陈青敏12月16日下午在国会大厦会见了正对越南进行工作访问的韩国国会气候、能源、环境和劳动委员会委员长金正浩（Kim Jung Ho）一行。
+12月17日上午，越共中央政治局委员、国会主席陈青敏在国会大厦主持召开国会各机关和国会办公厅2026年工作总结暨2027年重点任务部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div>
+越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用
 
-越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div>
 
-越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议
+全民抗战80周年：越法跨越历史分歧 携手走向未来
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div>
 
-政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用
+越南向巴拿马提供5万美元紧急人道主义援助
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div>
 
-越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
+越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div>
 
-外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
+2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -292,21 +292,21 @@
 
 会见Carlyle Aviation Partners公司董事长亚历山大·拉斯纳瓦德（Alexander Rasnavad）时，苏林高度评价该公司在国际航空金融领域积累的丰富经验，特别是在融资渠道对接、航空资产管理以及为航空公司提供灵活融资方案等方面的专业优势。 亚历山大·拉斯纳瓦德介绍，越南是Carlyle Aviation Partners的重要市场。该公司已成为Sovico集团旗下Vietjet航空公司的航空金融合作伙伴。此前，双方借越南高层领导人互访之机公布了多项合作文件，旨在为Vietjet机队扩充和现代化建设提供融资支持。 Carlyle Aviation Partners希望进一步探索在越南拓展航空金融产品和业务的机会，包括参与越南国际金融中心建设。 苏林总书记、国家主席指出，越南高度重视吸引资金实力雄厚、管理经验丰富、具有长期合作意愿的投资者，并将航空、物流、金融等现代服务业及相关基础设施列为重点发展领域。随着越南不断加大航空基础设施建设投入，航空机队扩充与现代化、航空发动机、技术服务以及航空产业生态系统建设对长期资金和多元化融资方案的需求也日益增加。 苏林建议Carlyle Aviation Partners与Vietjet进一步加强协作，推动已签署的合作协议落地见效，并及时向越方通报协议执行进展、实施过程中遇到的困难及相应解决方案。他强调，双方合作不能停留在签署文件层面，而应切实转化为具体成果，为航空机队发展、运营能力提升和经营效益改善提供有力支持。 苏林重申，越南欢迎符合越南法律规定、契合市场需求、有助于发展本国金融市场的各类投资合作模式。越南始终重视与能够在越南稳定、长期开展业务的国际投资者合作，并致力于营造便利、透明的营商环境。苏林希望Carlyle Aviation Partners继续深入了解越南市场，积极拓展在越业务，与越南企业建立长期、稳定、可持续的合作关系。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div><p align="center"><em>越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div><p align="center"><em>国会主席陈青敏：不让实践等体制 不让体制等国会</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div><p align="center"><em>越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div><p align="center"><em>越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div><p align="center"><em>越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div><p align="center"><em>全民抗战80周年：越法跨越历史分歧 携手走向未来</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div><p align="center"><em>政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div><p align="center"><em>越南向巴拿马提供5万美元紧急人道主义援助</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div><p align="center"><em>越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div><p align="center"><em>越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div><p align="center"><em>外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div><p align="center"><em>2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
@@ -394,33 +394,33 @@
 
 越共中央总书记、国家主席苏林率领越南高级代表团出席由全球规模最大的20个经济体组成的合作机制——二十国集团（G20）峰会，是越南在新的发展阶段贯彻落实对外路线的重要举措，旨在进一步发挥国家作用、提升国际地位，并为解决国际社会共同关切的问题作出积极、负责任的贡献。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div>
 
-越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩
+国会主席陈青敏：不让实践等体制 不让体制等国会
 
-越南国会主席陈青敏12月16日下午在国会大厦会见了正对越南进行工作访问的韩国国会气候、能源、环境和劳动委员会委员长金正浩（Kim Jung Ho）一行。
+12月17日上午，越共中央政治局委员、国会主席陈青敏在国会大厦主持召开国会各机关和国会办公厅2026年工作总结暨2027年重点任务部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div>
+越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用
 
-越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div>
 
-越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议
+全民抗战80周年：越法跨越历史分歧 携手走向未来
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div>
 
-政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用
+越南向巴拿马提供5万美元紧急人道主义援助
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div>
 
-越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
+越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div>
 
-外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
+2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -652,6 +652,544 @@
 
 
 ---
+### 国会主席陈青敏：不让实践等体制 不让体制等国会
+
+*2026-12-17 07:29｜vietnam.vnanet.vn*
+
+12月17日上午，越共中央政治局委员、国会主席陈青敏在国会大厦主持召开国会各机关和国会办公厅2026年工作总结暨2027年重点任务部署会议。
+
+2026年，在任期交替、机构边重组边运行、面临诸多困难和前所未有任务的背景下，国会仍取得了多项突出成果。其中，有史以来规模最大的一届国会代表选举成功举行，选民投票率达99.7%，足额选出500名国会代表。通过3次会议，国会共通过62部法律和64项决议；全面审查43701份法律文件，并立即处理了6415份文件。与此同时，监督和民愿工作从理念向行动转变。特别是，国会不断创新工作方式，数字化转型更加务实，“数字扫盲运动——数字国会”提前3个月收官。国会地位不断提升，越南首次国会大选80周年和首部宪法颁布80周年等纪念活动隆重举行。 秉持“行动、自律、突破”精神，陈青敏提出了有关体制、监督、业务、数字化、对外、干部、自律等2027年七项重点任务。 第一，在体制方面，陈青敏要求严格执行2027年立法计划和第64号计划；做好2028年立法计划准备工作；处理全面审查后发现的交叉重叠文件；实施《2013年宪法总结方案》。 第二，监督工作必须一追到底，决策必须准确到位。陈青敏建议认真落实第96号结论和第370号计划；有效开展关于机构精简重组后的公共资产、社会保险和食品安全等3项专项监督；在国会2次会议和国会常务委员会2次会议上开展质询活动。将工作重心转向预警、预防。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tNmhw_a9gGo7sw9tWR7dlmtA02pEmDMMPMt97d50LR88nVh62wbqpyaP3mNnpADpO-hFe4hhMdxP6Lu7Ib4AKw-EsfE1DqyDfvbaM3Q4RjHUko5AIfqPXBk-OGvzK3mh83zmXCEbvB9P7Oawd8wIFUCD5jlJ9RFXDAOGKYUjgPr6s5h0oUfOnGhBZYYcHd2Hi0J2noTfQma-QYJD08hmWcE/vnanet_potal-chu-tich-quoc-hoi-chu-tri-giao-ban-ve-trien-khai-phuong-huong-nhiem-vu-trong-tam-cac-co-quan-cua-quoc-hoi-nam-2027-9225657.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-chu-tich-quoc-hoi-chu-tri-giao-ban-ve-trien-khai-phuong-huong-nhiem-vu-trong-tam-cac-co-quan-cua-quoc-hoi-nam-2027-9225657.jpg"></div><p align="center"><em>vnanet_potal-chu-tich-quoc-hoi-chu-tri-giao-ban-ve-trien-khai-phuong-huong-nhiem-vu-trong-tam-cac-co-quan-cua-quoc-hoi-nam-2027-9225657.jpg</em></p>
+
+越南国会主席陈青敏在会上发表讲话。图自越通社
+
+第三，陈青敏强调，提前做好国会第3次会议、第4次会议以及国会常务委员会会议的筹备工作。 第四，在数字化转型方面，陈青敏要求尽早颁布数字架构框架；完善共享数据库；实现核心业务流程与党务系统、政府系统互联互通，与各级人民议会联通。 第五，对外工作必须积极主动、信息明确、务求实效。陈青敏强调，要紧扣第06号决议和2027 APEC“越南年”；为第8次越欧议会对话、同老挝国会的各项交流活动做好筹备等。 第六，在干部工作方面，严格执行第107号结论，负责人要对数据和岗位配置结果负责任。关键绩效指标（KPI）考核不仅看进度，更要看质量，对表现突出者予以表彰，对置身事外、消极怠工者点名通报。 第七，在纪律作风方面，陈青敏明确指出，谁的任务谁负责到底；坚决保护为共同利益敢想、敢干、敢担当的干部。 陈青敏还提出了从现在起至2月底绝不能延期的5个时间节点：总结数字化转型和“数字扫盲——数字国会” 运动；完成对每名干部、公务员的KPI考核评价；召开国会常务委员会第10次会议并公布文件全面审查结果；实施《法律规范性文件颁布法》；全面落实《人工智能法》合规要求。（完）
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div><p align="center"><em>越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div><p align="center"><em>全民抗战80周年：越法跨越历史分歧 携手走向未来</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div><p align="center"><em>越南向巴拿马提供5万美元紧急人道主义援助</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div><p align="center"><em>越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div><p align="center"><em>2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/917-19-22-15.png?w=800&ssl=1&quality=1" alt="越印建交55周年：迈向增强型全面战略伙伴关系"></div><p align="center"><em>越印建交55周年：迈向增强型全面战略伙伴关系</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
+
+標籤：国会主席陈青敏：不让实践等体制 不让体制等国会
+
+
+---
+### 越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用
+
+*2026-12-17 07:29｜vietnam.vnanet.vn*
+
+12月17日下午，越南政府副总理胡国勇在政府驻地会见了正在河内及北部部分省份开展学习交流活动的高平省少数民族代表团。
+
+胡国勇对会见代表高平省1000多名德高望重人士的56名代表表示高兴，并强调，高平省自古以来就是祖国的边陲前沿，是国家的骄傲。多年来，高平省党委、政府和各族人民为发展经济社会、改善人民生活作出了积极努力。 胡国勇对高平省2026年取得的成果给予肯定，强调这些成就离不开德高望重人士、党支部书记、村长及基层干部队伍的重要贡献。这支力量为推动经济社会发展、巩固全民大团结、维护社会治安秩序及保卫国家边境主权发挥了积极作用。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2_xj73G-FLL5LO_4IfqbsFGhkoCOSHg6TqQMQnLmH74DIrMtEr9AG-u556EriTig6sZwO0fS4INNqJhXa9o46pcNlHLnrIkvSlr9Ul29AeDfd3NWnZLkuL7LmXpYU0yMXgUTdzwzaSF4riYD7AyhzKnZLxAhKqgrfBNACuK8pExN/vnanet_potal-pho-thu-tuong-ho-quoc-dung-gap-mat-doan-dai-bieu-dan-toc-thieu-so-tieu-bieu-tinh-cao-bang-9227094.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-pho-thu-tuong-ho-quoc-dung-gap-mat-doan-dai-bieu-dan-toc-thieu-so-tieu-bieu-tinh-cao-bang-9227094.jpg"></div><p align="center"><em>vnanet_potal-pho-thu-tuong-ho-quoc-dung-gap-mat-doan-dai-bieu-dan-toc-thieu-so-tieu-bieu-tinh-cao-bang-9227094.jpg</em></p>
+
+越南政府副总理胡国勇发表讲话。图自越通社
+
+胡国勇建议高平省继续发扬传统，解决不足之处，同步落实经济社会发展措施，提升各族同胞生活水平。高平省需巩固全民大团结，发挥德高望重人士和基层干部的作用；聚焦可持续减贫，有效开发口岸经济、特色农业、林业经济、生态服务、社区旅游以及文化历史旅游潜力。 胡国勇指出，高平省要重点解决少数民族同胞在住房用地、生产用地和生活用水的三大基本需求，力争到2030年基本解决上述问题。同时，加强生计扶持、技术培训和科技成果转移，为同胞发展生产、增加收入创造条件。 胡国勇同时要求高平省继续保护和弘扬各民族文化特色，并将文化保护与可持续旅游发展相结合，提升当地农产品价值，创造生计并提高收入；提升教育质量，加大校舍和教学设施投入；保障卫生院的基本医疗服务、设备及药品供应等。 在国防安全方面，他要求高平省继续维护边境主权，将全民国防阵势与人民安全阵势、民心阵势相结合；发挥同胞在护边护界中的作用，建设和平、友好、合作与发展的边界线。各级党委、政府、基层干部和德高望重人士要主动防范和打击走私、毒品犯罪、人口贩卖和非法出入境行为；坚决同利用民族、宗教问题破坏大团结的活动作斗争。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2_xj73G-FLL5LO_4IfqbsFGhkoCOSHg6TqQMQnLmH74DIrMtEr9AG-u556EriTig6sZwO0fS4INNqJhXa9o46pcNlHLnrIkvSlr9Ul29AeDfd3NWnZLkuL7LmXpYU0yMXgUTdzwzaSF4riYD7AyhzKm1QAE5rklVQhZJApxkmmD1/vnanet_potal-pho-thu-tuong-ho-quoc-dung-gap-mat-doan-dai-bieu-dan-toc-thieu-so-tieu-bieu-tinh-cao-bang-9227102.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-pho-thu-tuong-ho-quoc-dung-gap-mat-doan-dai-bieu-dan-toc-thieu-so-tieu-bieu-tinh-cao-bang-9227102.jpg"></div><p align="center"><em>vnanet_potal-pho-thu-tuong-ho-quoc-dung-gap-mat-doan-dai-bieu-dan-toc-thieu-so-tieu-bieu-tinh-cao-bang-9227102.jpg</em></p>
+
+高平省三金乡南进村党支部书记——瑶族代表邓氏垂发表讲话。图自越通社
+
+胡国勇重申，越南党和国家始终将民族工作和民族政策确立为长期战略任务。政府将继续指导越南民族与宗教部、各部委和地方有效实施2026—2035年阶段国家目标计划；完善机制和实施细则，高效利用资源，化解困难，为高平省发挥潜力、实现快速可持续发展创造条件 高平省委副书记、越南祖国阵线高平省委员会主席武鸿光表示，高平省希望继续得到中央在重点交通基础设施投资和口岸经济发展方面的支持；制定特殊机制，吸引投资进入农林产品深加工和遗产旅游领域；提升人力资源质量，创造生计，实现可持续减贫，完善针对人口较少的少数民族群众的培训和招聘政策。 今后，高平省将继续加强团结，创新思维，强化各级党委和政府的责任；高效管理使用投资资源，全面及时落实民族政策，切实改善人民生活。（完）
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div><p align="center"><em>国会主席陈青敏：不让实践等体制 不让体制等国会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div><p align="center"><em>全民抗战80周年：越法跨越历史分歧 携手走向未来</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div><p align="center"><em>越南向巴拿马提供5万美元紧急人道主义援助</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div><p align="center"><em>越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div><p align="center"><em>2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/917-19-22-15.png?w=800&ssl=1&quality=1" alt="越印建交55周年：迈向增强型全面战略伙伴关系"></div><p align="center"><em>越印建交55周年：迈向增强型全面战略伙伴关系</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
+
+標籤：越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用
+
+
+---
+### 越日创新空间正式启用 助力两国创新合作
+
+*2026-12-17 07:28｜vietnam.vnanet.vn*
+
+17日上午，越日创新空间（Viet Nam - Japan Innovation Hub）在河内和乐高科技园区的国家创新中心（NIC）正式启用，为两国企业、科研人员和技术合作伙伴搭建合作平台，共同开展技术研发、测试和成果商业化。
+
+该空间是在日本政府资助、联合国开发计划署（UNDP）与国家创新中心联合实施的“提升国家创新中心创新支持能力”项目框架下建设的，包括人工智能与机械实验室（AI & Mechanics Lab）和无人机原型制作与测试实验室（UAV Prototype Lab），为技术研发和测试提供基础设施。 国家创新中心副主任黄忠孝表示，该空间的启用标志着项目取得重要成果，也开启了两国合作新阶段。未来，这里将成为连接日本企业与越南初创企业的桥梁，推动科研与企业需求对接，促进创新成果转化。 日本驻越南大使伊藤直树表示，希望两国企业和初创公司充分利用这一平台，拓展合作网络，通过具体合作取得务实成果，进一步深化创新合作，促进经济可持续增长。 联合国开发计划署驻越南副常驻代表弗朗切斯卡·纳尔迪尼（Francesca Nardini）指出，企业创新和提升竞争力离不开知识、技术、资金及合作伙伴的支持。联合国开发计划署希望继续与越南合作，完善创新生态系统，推动越日商业合作，助力实现可持续发展目标。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp3nDjXYjMIOTP6Cc-nopYoIQL1K9Vgi1sP-2LehBlFlaqI5pMxO0rsDtmWGEE64EtEigNsWX7hOPayfl59Dqmioh-_y8CwDEN_f3hLeo3rXzQnaehN9CZr5BgkPTyGZZwQ/vnanet_vna-potal-ket-noi-doi-moi-sang-tao-viet-nam-nhat-ban-2026-9226073.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_vna-potal-ket-noi-doi-moi-sang-tao-viet-nam-nhat-ban-2026-9226073.jpg"></div><p align="center"><em>vnanet_vna-potal-ket-noi-doi-moi-sang-tao-viet-nam-nhat-ban-2026-9226073.jpg</em></p>
+
+国家创新中心副主任黄忠孝 图自越通社
+
+在日本政府资助及联合国开发计划署与国家创新中心的共同推动下，该项目已促成182项高质量合作对接，40家企业接受能力提升培训，其中22家获得深度咨询服务，200多名公职人员接受创新领域专业培训。 在技术合作方面，项目推动企业间签署20多份合作谅解备忘录，促成27项科研成果商业化合作，并与日本伙伴实施21个试点项目。此外，项目还完善了国家创新基金运行机制方案，并提交财政部审议。 人工智能和无人机实验室将助力推动技术从实验室走向市场。目前，初创企业正围绕医疗保健、可持续农业、智能制造和清洁能源等领域开发创新解决方案。越日创新空间将整合两国科研、技术和商业资源，为企业提供专业支持、研发测试设施及市场合作渠道，推动技术研发与商业化。 LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、初创公司和研究人员提供交流、测试和共同开发解决方案的平台，促进技术、人才与市场对接，加快创新成果商业化。
+
+活动期间，创新发明与技术解决方案电子目录（IP E-Catalogue）正式发布，为科研人员与企业搭建技术应用和商业化对接渠道。国家创新中心、越南国家航天中心（VNSC）和越日大学（VJU）签署合作谅解备忘录，加强科研、人才培养和技术开发合作。两国企业、投资者及合作伙伴还围绕市场拓展、研发合作和技术商业化开展商务对接。
+
+越日创新空间旨在将越南的科研和技术优势与日本的专业知识、资源及市场相结合，推动双方联合研发、技术测试和创新成果商业化，成为两国长期创新合作的重要平台。（完）
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div><p align="center"><em>国会主席陈青敏：不让实践等体制 不让体制等国会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div><p align="center"><em>越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div><p align="center"><em>全民抗战80周年：越法跨越历史分歧 携手走向未来</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div><p align="center"><em>越南向巴拿马提供5万美元紧急人道主义援助</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div><p align="center"><em>越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div><p align="center"><em>2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/917-19-22-15.png?w=800&ssl=1&quality=1" alt="越印建交55周年：迈向增强型全面战略伙伴关系"></div><p align="center"><em>越印建交55周年：迈向增强型全面战略伙伴关系</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
+
+標籤：越日创新空间正式启用 助力两国创新合作
+
+
+---
+### 全民抗战80周年：越法跨越历史分歧 携手走向未来
+
+*2026-12-17 07:28｜vietnam.vnanet.vn*
+
+全民抗战80周年：越法跨越历史分歧 携手走向未来
+
+法国历史学家让-马克·勒佩奇（Jean-Marc Le Page）认为，共同的历史应成为拉近越法两国距离的重要纽带，因为两国人民之间的共同点远比曾经使双方产生隔阂的战争更加重要。
+
+在纪念1946年12月19日越南全民抗战80周年之际，勒佩奇接受越通社驻巴黎记者采访时指出，1945年至1946年战争的爆发，根源在于法国当局对形势的严重误判，未能认识到越南人民争取民族独立和国家统一的坚定意志。
+
+第二次世界大战结束后，法国临时政府决心恢复在印度支那的地位和主权。尽管不主张完全恢复战前殖民统治制度，但法国仍拒绝接受越南独立和国家统一的要求。
+
+与此同时，日本1945年发动政变推翻法国在印度支那的统治机构，八月革命期间法国基本置身事外，导致其对当地政治局势严重缺乏了解。
+
+勒佩奇指出，法国当时的情报机构人员和资源有限，活动主要集中在城市，缺乏深入农村的情报网络。这导致法国决策层严重误判形势，既没有认识到越南人民深厚的民族意识和统一国家的强烈愿望，也低估了胡志明主席和越盟在民众中的影响力。
+
+法国还曾试图利用越南民主共和国领导层内部可能存在的不同意见制造分裂，却忽视了越南党内严明的纪律和团结，最终未能得逞。
+
+谈及双方谈判陷入僵局的原因，勒佩奇认为，法国并非不了解越南方面的诉求，而是始终拒绝接受独立和国家统一这两项基本要求。双方对1945年3月24日法国政府声明的理解截然不同：法国将其视为不可逾越的底线，越南方面则认为这只是谈判的起点。此外，南部地区当时仍是法国殖民地，其地位变更也受到法国国内政治分歧的制约。
+
+对于1946年12月19日全民抗战的爆发，勒佩奇指出，战火蔓延至越南北部并非法国当局始料未及，因为南部和中部自1945年9月起已持续发生武装冲突。
+
+他认为，法国虽然在军事力量上具有一定优势，却仍沿用殖民主义思维，将“平定局势”作为首要目标，试图通过削弱越盟、使其脱离民众来控制局势，却未能认识到政治组织和群众动员的重要作用。
+
+回顾1945年至1954年印度支那战争，勒佩奇认为，这场战争逐渐从殖民战争演变为冷战的一个战场，但其最初爆发的根源在于法国拒绝承认越南人民争取独立和国家统一的愿望。等到法国认识到这一点时，已经为时已晚。此后，法国试图通过扶持越南另一政治力量推动冲突“越南化”，并逐步将反共作为首要目标，但最终仍未能摆脱战争，付出了巨大的人力和财力代价，以失败告终。
+
+谈及这段历史对当今越法关系的意义，勒佩奇强调，共同的历史不应成为两国关系的隔阂，而应成为增进理解、拉近彼此距离的重要纽带。越南和法国应携手面向未来，同时正视共同经历的历史，通过加强交流与接触，推动两国关系不断向前发展。（完）
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div>
+
+国会主席陈青敏：不让实践等体制 不让体制等国会
+
+12月17日上午，越共中央政治局委员、国会主席陈青敏在国会大厦主持召开国会各机关和国会办公厅2026年工作总结暨2027年重点任务部署会议。
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div>
+
+越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div>
+
+越南向巴拿马提供5万美元紧急人道主义援助
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div>
+
+越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div>
+
+2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/917-19-22-15.png?w=800&ssl=1&quality=1" alt="越印建交55周年：迈向增强型全面战略伙伴关系"></div>
+
+越印建交55周年：迈向增强型全面战略伙伴关系
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+
+促进创新教育 建设人力资源服务可持续发展
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+
+越南国家主席梁强会见中共中央军委副主席张又侠
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
+
+標籤：全民抗战80周年：越法跨越历史分歧 携手走向未来
+
+
+---
+### 越南向巴拿马提供5万美元紧急人道主义援助
+
+*2026-12-17 07:27｜vietnam.vnanet.vn*
+
+越南向巴拿马提供5万美元紧急人道主义援助
+
+为体现两国人民之间的传统友好情谊和团结互助精神，越南决定向巴拿马提供5万美元紧急人道主义援助，支持巴拿马政府和人民开展灾后恢复工作，帮助受灾地区民众早日恢复正常生活。(完)
+
+2026年10月9日，巴拿马发生地震，造成人员伤亡和财产损失。
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div>
+
+国会主席陈青敏：不让实践等体制 不让体制等国会
+
+12月17日上午，越共中央政治局委员、国会主席陈青敏在国会大厦主持召开国会各机关和国会办公厅2026年工作总结暨2027年重点任务部署会议。
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div>
+
+越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div>
+
+全民抗战80周年：越法跨越历史分歧 携手走向未来
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div>
+
+越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div>
+
+2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/917-19-22-15.png?w=800&ssl=1&quality=1" alt="越印建交55周年：迈向增强型全面战略伙伴关系"></div>
+
+越印建交55周年：迈向增强型全面战略伙伴关系
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+
+促进创新教育 建设人力资源服务可持续发展
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+
+越南国家主席梁强会见中共中央军委副主席张又侠
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
+
+標籤：越南向巴拿马提供5万美元紧急人道主义援助
+
+
+---
+### 越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
+
+*2026-12-17 07:27｜vietnam.vnanet.vn*
+
+越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
+
+12月17日，越南政府副总理阮文胜在政府驻地会见了三星（越南）公司总经理罗基洪（Na Ki Hong）。
+
+会见中，阮文胜高度评价三星集团多年来所取得的成就，以及在发展工业、生产、出口和创造就业方面所作出的切实贡献。在越成功投资18余年，充分证明三星对越南的战略信心是正确的。越南已逐步确立地位，成为三星价值链中至关重要的生产基地。阮文胜希望三星不仅将越南视为集团的“生产基地”，更将其打造为“技术与创新基地”。
+
+三星（越南）公司总经理罗基洪感谢越南政府、政府总理以及阮文胜副总理本人一贯关心、支持并积极协助三星解决在越投资、生产和经营过程中遇到的困难与障碍。罗基洪表示，三星今年推出的战略智能手机系列受到全球市场消费者的积极反响，从而有力推动了在越各工厂产量的显著增长。 截至今年11月底，三星（越南）公司的营收和出口额同比均实现两位数增长。三星在越投资活动保持稳定增长势头，截至2025年底累计投资总额达240亿美元。
+
+罗基洪期待越南在2026年实现两位数的经济增长目标，并重申三星将继续努力为越南的共同发展作出贡献。
+
+阮文胜副总理指出，2026年对越南而言是成功的一年，各项经济社会发展指标均达到预期，这一成果离不开包括三星（越南）公司在内的外企的贡献。阮文胜表示，越南正迈入新的发展阶段，目标是实现基于科技、创新和数字化转型的快速可持续发展，因此新阶段对吸引和利用外资也提出了更高要求。越南正从以吸引资金为主转向发展战略性投资平台；从吸引单一项目转向按产业集群、价值链和创新生态系统吸引投资；更加注重质量、效益、技术、附加值以及对经济体的辐射带动作用。
+
+因此，阮文胜重申，越南政府愿与三星同行，在法律框架内为其创造最大限度的便利条件，希望三星不仅是大型投资者，更成为共建伙伴，与越南一道提升高端工业能力并更深度参与全球价值链。（完）
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div>
+
+国会主席陈青敏：不让实践等体制 不让体制等国会
+
+12月17日上午，越共中央政治局委员、国会主席陈青敏在国会大厦主持召开国会各机关和国会办公厅2026年工作总结暨2027年重点任务部署会议。
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div>
+
+越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div>
+
+全民抗战80周年：越法跨越历史分歧 携手走向未来
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div>
+
+越南向巴拿马提供5万美元紧急人道主义援助
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div>
+
+2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/917-19-22-15.png?w=800&ssl=1&quality=1" alt="越印建交55周年：迈向增强型全面战略伙伴关系"></div>
+
+越印建交55周年：迈向增强型全面战略伙伴关系
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+
+促进创新教育 建设人力资源服务可持续发展
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+
+越南国家主席梁强会见中共中央军委副主席张又侠
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
+
+標籤：越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
+
+
+---
+### 2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作
+
+*2026-12-17 07:27｜vietnam.vnanet.vn*
+
+面向越南将于2027年主办亚太经合组织（APEC）领导人会议这一盛事，中国澳门特别行政区工商界及各贸易促进协会正积极拓展对接渠道，寻求与越南市场在投资及文化旅游领域的交流合作机遇。
+
+接受越通社驻香港、澳门记者采访时，澳门-越南（亚太）旅游商务交流促进会会长、澳门中国-欧洲经贸交流协会会长兼马来西亚-澳门商会创始人赵文豪（Raymond Chio）表示，越南将担任2027年亚太经合组织（APEC）东道主，岘港、胡志明市、河内和富国岛等重点举办地正对区域工商界产生强大吸引力。 赵文豪高度评价越南的发展速度以及稳定安全的社会环境，并认为越南与澳门在旅游领域中具有高度互补优势，为双边合作开辟了广阔空间。 据赵文豪介绍，澳门是国际知名的休闲度假及会展（MICE）中心，而越南则拥有得天独厚的自然风光、优美的海岸线以及全年舒适的气候，对国际游客尤其是东北亚地区游客极具吸引力。 今后，该协会计划组织多个企业考察团赴河内、胡志明市、岘港和北宁等地进行实地调研，旨在拓展旅游、活动举办及住宿基础设施投资等领域的合作。 特别是，该协会将大力推广“一程多站”旅游模式，引导中国内地及国际游客经由澳门前往越南旅游。 另一方面，凭借每年约4000万人次的客流量，澳门是向国际市场推广越南商品与品牌的理想“门户”。目前，赵文豪已直接将越南腰果、咖啡、猫屎咖啡及天然果干等产品进口至澳门市场。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5tmhw_a9gGo7sw9tWR7dlmvpbUQmIZ3-wVdsbsF2_mDz4Qsf2I4ztBEfcQoHgr_I-LcxJfmpkXUWbzLoHkXju4Nn3y4T-VDOra9HLD5fXuFyvR27GMLaWNo7lD5XyNXxOVYUbJoc5Pq_iErNSGYqGFO6w7oKiEfmOEdd5JJFVXwS5d2iW_A2m-_NpcpEuzn8Sw/vnanet_potal-apec-2027-doanh-nghiep-macau-trung-quoc-ky-vong-mo-rong-hop-tac-kinh-te-du-lich-voi-viet-nam-9224362-1.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-apec-2027-doanh-nghiep-macau-trung-quoc-ky-vong-mo-rong-hop-tac-kinh-te-du-lich-voi-viet-nam-9224362-1.jpg"></div><p align="center"><em>vnanet_potal-apec-2027-doanh-nghiep-macau-trung-quoc-ky-vong-mo-rong-hop-tac-kinh-te-du-lich-voi-viet-nam-9224362-1.jpg</em></p>
+
+澳门越南人协会主席杨忠德。图自越通社
+
+据澳门越南人协会主席杨忠德介绍，当地众多企业正主动寻求在贸易、餐饮和演艺等领域赴越投资的合作机遇。因此，2027年APEC会议将成为吸引全球跨国集团赴越的重要推动力，为澳门企业在明年加大对越重大项目投资力度注入强劲动力。 从艺商结合的视角出发，中国香港电影演员刘锡贤（Lau Shek Yin）在上月赴胡志明市考察腰果加工厂和咖啡连锁店后，对越南消费市场的蓬勃活力表示印象深刻。 在亲眼目睹了旺盛的市场购买力以及越南本土咖啡特许经营连锁品牌的规范化发展后，他认为越南正蕴藏着巨大的增长潜力。 刘锡贤强调了澳门与越南之间的契合度，期待双方在2027年这一关键之年开展更深层次的合作，近期将优先推进在澳门开设越南咖啡专门店模式，以触达国际游客及粤港澳大湾区市场。（完）
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div><p align="center"><em>国会主席陈青敏：不让实践等体制 不让体制等国会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div><p align="center"><em>越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div><p align="center"><em>全民抗战80周年：越法跨越历史分歧 携手走向未来</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div><p align="center"><em>越南向巴拿马提供5万美元紧急人道主义援助</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div><p align="center"><em>越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/917-19-22-15.png?w=800&ssl=1&quality=1" alt="越印建交55周年：迈向增强型全面战略伙伴关系"></div><p align="center"><em>越印建交55周年：迈向增强型全面战略伙伴关系</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
+
+標籤：2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作
+
+
+---
+### 越印建交55周年：迈向增强型全面战略伙伴关系
+
+*2026-12-17 07:26｜vietnam.vnanet.vn*
+
+越印建交55周年：迈向增强型全面战略伙伴关系
+
+值此越印建交55周年（1972—2027年）即将到来之际，12月16日，越南研究中心与印度基金会（India Foundation）联合举办了题为“越印关系：迈向增强型全面战略伙伴关系”的国际研讨会。
+
+印度人民党（BJP）全国副主席拉姆·马达夫博士、越南驻印度大使郑明孟、印度基金会代表索努·特里维迪博士、德里大学高级教授雷卡·萨克塞纳以及双方多名学者和演讲嘉宾出席了活动。
+
+索努·特里维迪博士在开幕致辞中表示，印度将越南视为“东向行动政策”中的重要因素，以及“共同全面推进跨地区安全与增长”(MAHASAGAR) 的愿景中的关键伙伴。越南也加入了印度的“印度洋-太平洋倡议”（IPOI）。此外，两国同处全球经济增长最快的经济体行列，正致力于深度融入区域和全球价值链。
+
+她认为，越共中央总书记、国家主席苏林于今年5月访印期间两国将关系提升为增强型全面战略伙伴关系，体现了这两个“全球南方”重要发声国家之间深度的战略契合，两国正朝着成为发达国家的目标迈进。
+
+郑明孟大使在作主旨发言时明确指出，两国关系建立在政治互信和目标互补的基础之上，正朝着“将战略互信转化为战略联通”和“将传统友谊转化为务实高效的伙伴关系”的方向推进。
+
+郑明孟提出了6个优先合作领域，包括：保持经常性高层接触；推动经贸关系迈上新台阶；将科技与创新打造成双边关系新动力；深化防务与安全合作；加强面向自由、开放、包容、以规则为基础的印太地区合作；夯实人文和社会基础。
+
+与会代表重点围绕5个议题展开讨论，包括：防务与海上安全；贸易与供应链韧性；战略矿产与新兴技术；小多边机制与多边合作；文化纽带与人文交流。
+
+拉姆·马达夫博士在总结发言中重申，印度将越南视为“东向行动政策”的支柱之一，并希望通过这一关系同东盟各国开展合作，以维护印太地区的和平、稳定、自由与包容。
+
+他认为，双边合作空间依然巨大，正通过贸易、防务、关键矿产、电子产品和旅游等领域不断拓展。他预计2027年将是两国的重要里程碑之年，并表示希望印越不仅加强高层交往，还进一步推动企业间合作以及民间交往。（完）
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div>
+
+国会主席陈青敏：不让实践等体制 不让体制等国会
+
+12月17日上午，越共中央政治局委员、国会主席陈青敏在国会大厦主持召开国会各机关和国会办公厅2026年工作总结暨2027年重点任务部署会议。
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div>
+
+越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div>
+
+全民抗战80周年：越法跨越历史分歧 携手走向未来
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div>
+
+越南向巴拿马提供5万美元紧急人道主义援助
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div>
+
+越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div>
+
+2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+
+促进创新教育 建设人力资源服务可持续发展
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
+
+越南国家主席梁强会见中共中央军委副主席张又侠
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
+
+標籤：越印建交55周年：迈向增强型全面战略伙伴关系
+
+
+---
+### 越南国会主席陈青敏会见联合国驻越南协调员宝琳·塔梅西斯
+
+*2026-12-17 07:26｜vietnam.vnanet.vn*
+
+12月17日下午，越南国会主席陈青敏在国会大厦会见了工作任期结束前来辞行拜会的联合国驻越南协调员宝琳·塔梅西斯（Pauline Tamesis）。
+
+国会主席陈青敏祝贺宝琳·塔梅西斯在任期内出色完成工作任务，为联合国与越南的合作关系留下了诸多美好印记，特别是在巩固和发展越南与联合国之间互信、高效的伙伴关系方面作出了重要贡献。 国会主席陈青敏高度评价宝琳·塔梅西斯在实施联合国与越南2022—2026年战略合作框架过程中发挥的积极协调作用和敬业精神，并强调，在充满变动的背景下，联合国始终与越南保持密切合作，在经济社会复苏、提高公共服务质量、保障社会民生、应对气候变化以及帮助民众克服自然灾害后果等方面提供支持。越南国会衷心感谢联合国驻越南各机构在立法、监督以及决定国家重大问题等工作中发挥的咨询和支持作用。 联合国驻越南协调员宝琳·塔梅西斯感谢国会主席陈青敏对联合国为越南经济社会发展所作贡献的肯定。她认为，取得这些成果离不开越南国会、政府以及有关部委对联合国驻越南各机构活动以及她本人履行常驻协调员职责给予的大力支持。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbatmhw_a9gGo7sw9tWR7dlmtA02pEmDMMPMt97d50LR88mSyOrsgcetCSB-yBfasQktwony3KAfRgwP5c1OpyBribQkDX8daEJ8F688OLV0NjqZi548vJFzBvq0xLmbdiOs1r_KmfqxoFYl3OnD327BVkj023qNhsokvr7adC0ZfK/vnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-9226890.jpg.avif?w=800&ssl=1&quality=75" alt="vnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-9226890.jpg"></div><p align="center"><em>vnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-9226890.jpg</em></p>
+
+会见现场。图自越通社
+
+宝琳·塔梅西斯表示，越南与联合国2022—2026年五年可持续发展战略合作框架以及即将实施的2027—2031年五年合作框架，均以双方共同优先事项以及越南政府和联合国的需求为基础制定，并与人类发展、经济转型、数字化转型、应对气候变化、环境保护和灾后恢复等领域紧密衔接。 国会主席陈青敏赞同宝琳·塔梅西斯的观点，同时高度评价联合国在完善体制机制、推动数字化转型和绿色转型、促进性别平等以及落实可持续发展目标（SDGs）等方面提供的政策咨询意见。通过这些合作，越南在多边论坛，特别是在联合国和各国议会联盟（IPU）中的地位以及积极、负责任的贡献日益提升。 国会主席陈青敏强调，越南即将进入新的发展阶段，并将于2027年迎来加入联合国50周年。2027—2031年可持续发展合作框架对于越南迈入新时代——两位数增长时代具有十分重要的意义。 国会主席陈青敏相信，凭借对越南的深入了解，无论身处何种岗位，宝琳·塔梅西斯女士都将继续成为越南亲密的朋友，成为越南与联合国及国际社会之间的有效桥梁；继续分享越南的发展成果，展现一个充满活力、勇于创新、自力更生、自强不息并愿与世界各国携手同行的越南形象。（完）
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div><p align="center"><em>国会主席陈青敏：不让实践等体制 不让体制等国会</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div><p align="center"><em>越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div><p align="center"><em>全民抗战80周年：越法跨越历史分歧 携手走向未来</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div><p align="center"><em>越南向巴拿马提供5万美元紧急人道主义援助</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div><p align="center"><em>越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div><p align="center"><em>2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
+
+標籤：越南国会主席陈青敏会见联合国驻越南协调员宝琳·塔梅西斯
+
+
+---
 ### 越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩
 
 *2026-12-17 07:47｜vietnam.vnanet.vn*
@@ -670,31 +1208,33 @@
 
 金正浩表示希望两国扩大在水资源管理、人工智能应用等领域的合作，推进南北高速铁路、宁顺2号核电站等大型基础设施项目，尤其是能源领域项目。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div>
 
-12月16日晚，越南新闻工作者协会在河内同中华全国新闻工作者协会举行会谈，旨在评估近期合作成果，交流两国新闻事业情况，并围绕“数字时代的越中新闻交流”这一主题展开探讨。
+国会主席陈青敏：不让实践等体制 不让体制等国会
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div>
+12月17日上午，越共中央政治局委员、国会主席陈青敏在国会大厦主持召开国会各机关和国会办公厅2026年工作总结暨2027年重点任务部署会议。
 
-越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div>
+越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用
 
-越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div>
 
-政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用
+全民抗战80周年：越法跨越历史分歧 携手走向未来
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div>
 
-越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
+越南向巴拿马提供5万美元紧急人道主义援助
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div>
 
-外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
+越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F316-19-36-1.png&q=75" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div>
+
+2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -738,37 +1278,37 @@
 
 谈及新闻机构改革与调整，阮德利表示，越南已在全国范围内推进新闻机构精简整合，以适应新的组织模式，对规模较小、职能重叠的机构进行合并或重组，同时集中力量打造主力新闻机构。他还高度评价中国报业集团特别是地方报业集团的模式，认为其在构建报业联合体、开展多媒体内容生产和发展现代传播平台方面具有借鉴意义。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div>
 
-越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩
+国会主席陈青敏：不让实践等体制 不让体制等国会
 
-越南国会主席陈青敏12月16日下午在国会大厦会见了正对越南进行工作访问的韩国国会气候、能源、环境和劳动委员会委员长金正浩（Kim Jung Ho）一行。
+12月17日上午，越共中央政治局委员、国会主席陈青敏在国会大厦主持召开国会各机关和国会办公厅2026年工作总结暨2027年重点任务部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div>
 
-越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
+越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
 
-越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div>
+全民抗战80周年：越法跨越历史分歧 携手走向未来
 
-政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div>
+越南向巴拿马提供5万美元紧急人道主义援助
 
-越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
+越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
 
-外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F316-19-36-1.png&q=75" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
+2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
@@ -810,35 +1350,37 @@
 
 报告同时指出，富寿、广宁、海防和岘港跻身省级竞争力指数（PCI）2.0经济治理质量最佳前五名。为实现2026—2030年阶段两位数增长目标，各地方需缩短从投资承诺到实际投产的周期，疏通行政审批、能源、基础设施和人力资源瓶颈，并推动大型企业与本土供应商建立深度联结。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div>
 
-越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩
+国会主席陈青敏：不让实践等体制 不让体制等国会
 
-越南国会主席陈青敏12月16日下午在国会大厦会见了正对越南进行工作访问的韩国国会气候、能源、环境和劳动委员会委员长金正浩（Kim Jung Ho）一行。
+12月17日上午，越共中央政治局委员、国会主席陈青敏在国会大厦主持召开国会各机关和国会办公厅2026年工作总结暨2027年重点任务部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div>
+越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用
 
-越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div>
 
-政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用
+全民抗战80周年：越法跨越历史分歧 携手走向未来
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div>
 
-越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
+越南向巴拿马提供5万美元紧急人道主义援助
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div>
 
-外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
+越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F316-19-36-1.png&q=75" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div>
+
+2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
@@ -857,562 +1399,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
 
 標籤：越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
-
-
----
-### 越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议
-
-*2026-12-17 07:47｜vietnam.vnanet.vn*
-
-越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议
-
-12月16日下午在国会大厦，越共中央政治局委员、国会党委书记、国会主席陈青敏出席了国会办公厅2026年工作总结暨2027年工作任务部署会议。
-
-2026年，国会办公厅配合组织并做好2026—2031年任期第十六届国会代表和各级人民议会代表选举、3次国会会议、17次国会常务委员会会议、国会主席及各位国会副主席的600多项活动以及其他多项重要外交活动的保障服务工作。
-
-选举保障工作同步推进，确保安全、准确进行；选举信息管理系统实现与3320个乡、坊在线联网，运行平稳。3次国会会议提前统筹筹备，组织方式实现多项创新，助力国会审议通过62部法律和64项决议。
-
-2026年的一项突出成果是创新指导调控方式，朝着以具体任务、产出成果和实际成效为导向的工作管理方向迈进。国会办公厅将任务跟踪纳入电子公文与运行管理系统，由此使任务按期完成率从2025年的80.7%提升至2026年的100%，实现任务零逾期。
-
-国会常务副主席杜文战在会上发表讲话时，充分肯定国会办公厅2026年取得的各项成果，并建议国会办公厅严明纪律规矩，推动各项任务一抓到底；提升战略参谋工作水平，结合工作岗位大胆调整优化队伍结构，大力推进放权分权，全面转向按工作岗位和产出成果管理。此外，他还建议在建设数字国会方面实现突破，高质量完成百日行动计划，立即部署实施《数字国会架构》2.0版，加快建设共享数据，推动人工智能（AI）应用于立法、监督和汇总选民意见，并同步做好网络安全保障。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div>
-
-越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩
-
-越南国会主席陈青敏12月16日下午在国会大厦会见了正对越南进行工作访问的韩国国会气候、能源、环境和劳动委员会委员长金正浩（Kim Jung Ho）一行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div>
-
-越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div>
-
-政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div>
-
-越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
-
-外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F316-19-36-1.png&q=75" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
-
-促进创新教育 建设人力资源服务可持续发展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
-
-越南国家主席梁强会见中共中央军委副主席张又侠
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
-
-標籤：越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议
-
-
----
-### 政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用
-
-*2026-12-17 07:47｜vietnam.vnanet.vn*
-
-12月16日下午，越南政府总理黎明兴在河内出席了2026年工作总结暨推进科技发展、创新与数字化转型，推动农业与环境部门增长的2027年任务部署会议。
-
-彰显农业的“压舱石”作用 会议报告显示，2026年全行业保持积极增长势头，农林水产品出口额创历史新高。2026年该行业国内生产总值（GDP）预计增长4%以上，超额完成政府年初下达的3.7%及调整后的4%增长目标；农林水产品出口总额预计达750亿美元，超出742亿美元的既定目标，贸易顺差逾210亿美元。上述成果持续彰显了农业的“压舱石”作用，为国家经济增长、粮食安全及贸易收支平衡作出了积极贡献。 2027年，农业与环境部确定了推动行业朝着现代化、高效、绿色和可持续方向发展的目标；着力提升增长质量与竞争力，保障粮食安全和水资源安全，提高民众收入与生活品质；疏通并节约、高效利用资源要素，保护生态环境，维护自然与生物多样性，主动应对自然灾害与气候变化；在执法组织实施、国家管理效能、科学技术、创新、数字化转型及发展资源调动等方面实现实质性转变，为圆满完成2027年经济社会发展目标作出积极贡献。 政府总理黎明兴在会议上发表指导性讲话时强调，农业与环境部门不仅是国民经济的“压舱石”，还在确保经济快速可持续发展、维护社会稳定以及改善民众特别是农民生活方面发挥着至关重要的作用。2026年农业部门取得的丰硕成果，为国家经济增长作出了切实贡献，进一步巩固了宏观经济稳定基础并有效保障了社会民生。 黎明兴总理指出，在国家制定新发展阶段实现两位数增长目标的背景下，农业与环境部门需要更加全面、深刻地认识自身肩负的使命与责任。 谈及保障国家粮食安全，同时为地区及世界粮食安全作出贡献的问题时，黎明兴总理强调，这不仅是一个经济问题，还有助于提升和巩固越南在国际舞台上的信誉与地位。水稻种植面积的调整必须经过审慎测算，确保留足稻米生产所需的必要土地资源，因为耕地一旦改变用途，日后要恢复水稻种植面积将面临极大困难。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5oXEEQYQf3wV3eOX2sYxzJYaFBU2oPbWf6oh4FvHhNuV%2Fvnanet_pm-tour.jpg.avif&q=75" alt="vnanet_pm-tour.jpg"></div><p align="center"><em>vnanet_pm-tour.jpg</em></p>
-
-黎明兴总理参观农业与环境领域产品展区。图自越通社
-
-加快农业结构向绿色生态、循环高效方向调整 关于2027年的重点任务，政府总理黎明兴基本赞同农业与环境部提出的目标、任务及解决方案；要求2027年全行业力争实现4%以上的增长目标，农林水产品出口总额力争达到780亿至800亿美元。在落实好本部门各项指标的同时，还需为国家疏通并高效发挥土地及其他资源要素潜力作出积极贡献，助力建设海洋强国、提升国民经济竞争力、大力创新增长模式并不断提高人民群众的生活品质。 黎明兴总理要求农业与环境部高度重视党建工作，将党建工作与行业建设紧密结合，持续加强该部党委的全面领导；大力创新思维与领导调控方式，以最终实效为衡量标尺，切实提升下设单位及各地方的组织执行力和责任担当；着力完善体制机制，疏通并高效发挥各类资源要素潜力，特别是土地与自然资源；大刀阔斧创新增长模式，加快农业结构向绿色生态、循环高效方向调整，以科学技术为内生动力，优先发展良种技术、生物技术、保鲜与深加工、自动化、人工智能，以及致力于减排、环境污染治理和生态系统修复的相关技术。 黎明兴总理相信，凭借2026年奠定的坚实基础和取得的优异成绩，整个农业与环境部门必将继续出色完成并超额实现国会和政府下达的各项指标。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div><p align="center"><em>越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div><p align="center"><em>越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div><p align="center"><em>越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div><p align="center"><em>越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div><p align="center"><em>外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F316-19-36-1.png&q=75" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
-
-標籤：政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用
-
-
----
-### 越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
-
-*2026-12-17 07:47｜vietnam.vnanet.vn*
-
-美国时间12月14日下午（即越南时间12月15日凌晨），越共中央总书记、国家主席苏林同美国总统唐纳德·特朗普在迈阿密共同签署了《关于结束越南与美国对等、公平与平衡贸易协定（ART）谈判的联合声明》，开启了两国经贸关系发展新阶段。
-
-趁此机会，越通社记者采访了澳大利亚学者卡尔·塞耶（Carl Thayer）、中国专家张建平以及在越经商的俄罗斯企业家安东·谢尔盖耶维奇（Anton Sergeyevich），听取他们对该协定所带来机遇与挑战的看法。 澳大利亚新南威尔士大学澳大利亚国防学院教授卡尔·塞耶表示，美越宣布基本完成《对等、公平与平衡贸易协定》谈判，是双边关系发展进程中的重要一步，表明两国政府能够通过谈判解决棘手的经济问题并取得务实成果。 该协定有望为贸易和投资构建更加清晰的框架，涵盖市场准入、数字贸易及供应链合作等领域，从而惠及越南出口企业、吸引美国投资，同时为美国企业促进在越发展开辟新机遇。所获得的利益将取决于协定的最终文本内容及具体落实方式。 《对等、公平与平衡贸易协定》还有助于巩固两国互信。当双方切实履行承诺、保持坦诚沟通并通过磋商解决分歧时，互信便会不断深化。若能做到这一点，该协定将有助于构建更加稳定的经济关系，并进一步巩固越美全面战略伙伴关系。 然而，ART并非两国伙伴关系的全部内涵。该协定的长远价值，将取决于经济合作能否与科技、教育、医疗卫生以及地区和全球性议题等领域的持续深入合作齐头并进。 宣布基本完成谈判是一个重要的开端，而接下来的挑战在于如何将这一成果转化为切实高效的合作，为双方带来实实在在的利益。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5klVA5twSN1OG6C3VX3Nt3Bg6OHSmX0nd-VHUpb-TnyZRhytWMHDzrSIZHKJlHe3hNv_tnRG_6ed_Bxz-uG_IoA%2F2aoborjtqjy3dd1ogxhne9i4qhedzw6ztv1ai4c8.jpg.avif&q=75" alt="2aoborjtqjy3dd1ogxhne9i4qhedzw6ztv1ai4c8.jpg"></div><p align="center"><em>2aoborjtqjy3dd1ogxhne9i4qhedzw6ztv1ai4c8.jpg</em></p>
-
-中国社会经济系统分析研究会常务理事张建平。受访者供图
-
-中国社会经济系统分析研究会常务理事张建平指出，越南目前正处于加快推进工业化的阶段，劳动力资源的比较优势较为突出。对越南而言，对美贸易在其经济发展中具有至关重要的意义。越南是东南亚人口规模约1亿、人均GDP达到5000美元、经济正处于上升期的发展中经济体。
-
-这一举措有助于稳定市场，稳定越南对美出口预期，同时对巩固越美全面战略伙伴关系、推动双边贸易发展和经贸合作具有重要意义。
-
-越南目前正从“三来一补”，即来料加工、来件装配、来样加工和补偿贸易等传统方式，加快推进工业化进程。随着美越经贸合作不断深化，越南有望逐步从低成本组装基地向全球供应链和价值链中高端环节转型。
-
-美国是越南第七大贸易伙伴。越南深度融入高科技和电子产品价值链，将有助于提升其国际议价能力和区域经济地位。
-
-然而，从以加工组装和加工贸易为主，转向全球价值链中高端环节，越南作为发展中国家仍面临诸多艰巨的压力和挑战，特别是在提升人力资源素质、改善营商环境和增强自主创新能力等方面，挑战十分严峻。这一转型取决于越南自身的艰苦努力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5ttKg88Uzk8W7zsaxc1CxJXfycUt43qHAdIgflLaMnur9e3-tk8b_huvw4iM0ZypfUHidgF7ZVyZhtvQBWqxWvA%2F9d32ba8e-b301-4cc7-aaf7-f58312a69979.jpg.avif&q=75" alt="9d32ba8e-b301-4cc7-aaf7-f58312a69979.jpg"></div><p align="center"><em>9d32ba8e-b301-4cc7-aaf7-f58312a69979.jpg</em></p>
-
-俄罗斯Lao Viet Foods有限责任公司营销发展总监安东·谢尔盖耶维奇。受访者供图
-
-俄罗斯Lao Viet Foods有限责任公司营销发展总监安东·谢尔盖耶维奇（Anton Sergeyevich）认为，《对等、公平与平衡贸易协定》（ART）不仅能为美国企业开辟新机遇，也惠及在越运营的广大国际工商界。越南扩大市场准入、对美国绝大多数工业品和农产品削减关税，以及破除部分非关税壁垒等举措，将有力促进贸易往来、增强市场活力并注入新的增长动力。随着贸易程序更加透明便捷、物流基础设施不断完善以及管理标准持续提升，其他外资企业同样能够从中受益。 然而，也应理清越南给予美国商品的关税优惠并不会自动适用于俄罗斯或其他国家的企业。企业仍须主动提升自身竞争力、改善产品质量、满足国际标准并积极适应贸易政策的变化。 谢尔盖耶维奇强调，俄罗斯企业将在越南发展商品生产、加工并向国际市场出口迎来巨大机遇，原因是越南拥有优越的地理位置、广泛的自由贸易协定（FTA）网络，以及日益壮大的劳动力队伍和不断提升的生产能力。 然而，他也指出，自2026年7月底以来，绝大多数输美越南商品需依据“301条款”缴纳12.5%的附加关税，而《对等、公平与平衡贸易协定》（ART）框架下的最终税率尚未公布，这使得出口商难以精确核算来年的合同成本。 谢尔盖耶维奇认为，越南拓展与美国及其他伙伴的经济合作，将有助于巩固其在全球供应链中的地位。对俄罗斯而言，越南不仅是一个消费市场，更是开展生产投资、加工制造及拓展出口业务的重要基地。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div><p align="center"><em>越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div><p align="center"><em>越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div><p align="center"><em>越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div><p align="center"><em>政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div><p align="center"><em>外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F316-19-36-1.png&q=75" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
-
-標籤：越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
-
-
----
-### 外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
-
-*2026-12-16 07:39｜vietnam.vnanet.vn*
-
-外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
-
-应美国总统唐纳德·特朗普（Donald Trump）邀请，越共中央总书记、国家主席苏林率越南高级代表团于12月12日至15日赴美国出席二十国集团（G20）峰会并开展双边活动的行程已圆满结束。值此机会，越共中央政治局委员、外交部长黎怀忠就此次工作访问成果接受了媒体记者采访。
-
-黎怀忠表示，本届二十国集团峰会在世界局势快速、复杂且难以预料地演变，全球经济面临诸多挑战的同时也涌现出新机遇与新增长动力的背景下举行。峰会已取得了一系列重要成果，旨在寻求疏通资源渠道、提高生产率以及增强世界经济应对快速复杂变化适应能力的解决方案。
-
-越共中央总书记、国家主席苏林在峰会上发表了重要讲话并获得各方高度评价，特别是关于新阶段G20合作的战略方向。这涉及增长与体制改革、创新相结合的问题，其中他阐述了越南对当前全球经济增长重大议题的方向、思路和观点。在增长问题上，越共中央总书记、国家主席苏林明确指出，实现增长需要具备体制、创新、科学技术、国际合作等多项关键要素，因此G20的作用在于如何加强协调，为这些要素创造最佳条件。他还重申了越南的承诺：作为2027年亚太经合组织（APEC）领导人会议东道主，越南愿同G20各成员及国际社会一道推动对话、加强合作，积极参与共同努力，为所有经济体、民众和企业的切实利益培育新动力、开启新增长周期。
-
-会上，越共中央总书记、国家主席苏林及越南高级代表团分享了越南近年来在经济社会发展和国际经济一体化方面取得显著成就，特别是今年经济增速有望突破10%的看法与经验。各国不仅高度评价越南通过具体数据体现的发展成果，更对越南的路线和方针给予高度评价。
-
-在双边层面，越共中央总书记、国家主席苏林与特朗普总统共同签署了越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明，为越美经济关系开辟了新的发展空间。今年适逢越美首份贸易协定《越美双边贸易协定》（BTA）生效25周年。在融入国际经济进程中，《越美双边贸易协定》以及越南与各伙伴签署的双边、多边贸易协定为越南经济一体化创造了十分有利的条件。签署结束谈判联合声明，为推动越美全面战略伙伴关系发展创造了条件。
-
-访问期间，越共中央总书记、国家主席苏林会见了30余家正计划或已经同越南开展贸易、投资、科技合作的美国大型领军企业，为将双边关系转化为服务经济社会发展的实质性资源创造了新条件，而会见活动恰逢两国宣布结束ART协定谈判之际进行，更显重要意义。
-
-借此机会，越共中央总书记、国家主席苏林还会见了出席二十国集团领导人峰会的各国代表团团长，就双边合作方向以及为包括G20在内的多边机制运作作出贡献进行了交流。本届G20峰会的主题与越南提出的2027 APEC“越南年”主题——“共建自立自强、创新创意与共同繁荣的新纪元”高度契合。因此，这也成为推动G20相关活动与2027 APEC“越南年”重要议程相衔接的重要筹备步骤。
-
-越共中央总书记、国家主席苏林出席2026年二十国集团峰会，进一步重申了越南主动、积极全面深入融入国际社会的方针；展现了越南在多边机制中的作用、责任与积极贡献，从而有助于推动对话、加强国际合作并携手应对全球经济挑战。在对美关系方面，越共中央总书记、国家主席此次在美国开展双边活动取得了多项突出成果，为在新发展阶段确立里程碑并为越美关系注入新动力作出了贡献。
-
-黎怀忠表示，今后越南将在各方面做好充分准备，在越美互利共赢的基础上认真落实该协定。越南将继续落实越美两国地方和企业之间已有的项目与协议，不仅推动经济领域的合作，还进一步巩固政治互信与国际合作，以造福两国人民，并为地区的和平、合作与发展做出贡献。
-
-越南将认真落实苏林在本届二十国集团峰会各场会晤中同各国国家元首和政府首脑达成的协议与承诺，以及各部委负责人同各国相关机构及部委领导人达成的共识，充分发挥越南所参与的各项合作机制以及G20经验对越南发展进程的积极作用。特别是在筹备和有效发挥2027 APEC“越南年”东道主作用的过程中，越南需要争取包括G20在内的多边机制及国际伙伴对越南的重视，并充分利用彼此之间的共同点。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div>
-
-越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩
-
-越南国会主席陈青敏12月16日下午在国会大厦会见了正对越南进行工作访问的韩国国会气候、能源、环境和劳动委员会委员长金正浩（Kim Jung Ho）一行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div>
-
-越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div>
-
-越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div>
-
-政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div>
-
-越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F316-19-36-1.png&q=75" alt="越南内务部与国际伙伴举行政策对话"></div><p align="center"><em>越南内务部与国际伙伴举行政策对话</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
-
-促进创新教育 建设人力资源服务可持续发展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
-
-越南国家主席梁强会见中共中央军委副主席张又侠
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
-
-標籤：外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
-
-
----
-### 越南内务部与国际伙伴举行政策对话
-
-*2026-12-16 07:39｜vietnam.vnanet.vn*
-
-以“加强国际合作，推动数字时代现代治理、高效劳动力市场和包容性发展”为主题的2026年越南内务部与国际伙伴政策对话会于16日上午举行。
-
-会议由内务部副部长武战胜主持，联合国常驻越南协调员波琳·塔梅西斯(Pauline Tamesis)及国内外100余名代表通过线上线下方式参会。 此次对话旨在加强内务部与国际组织、发展伙伴、外交机构、企业协会及国际专家的政策交流，推动越南内务领域改革发展重点与国际经验、专业知识及资源有效对接，探索新阶段务实合作机遇。 武战胜表示，2026年是越南落实越共十四大决议和2026—2030年经济社会发展五年规划的开局之年。新发展阶段对完善体制、深化机构改革、创新国家治理方式，以及推动科技创新和数字化转型提出了更高要求。 他指出，随着机构调整、治理方式改革、进一步下放管理权限和两级地方政府模式的实施，国家行政体系正经历深刻变化。在劳动就业领域，提高就业质量、劳动生产率和劳动者技能，增强其适应能力等十分重要。为此，越南需要完善制度和政策执行机制，建设专业化、现代化、廉洁高效、服务人民和企业的公务体系，同时培养适应市场变化的高素质人才。 在科技、人工智能和数字化转型加速发展的背景下，借鉴国际先进治理经验并结合越南实际加以运用，将有助于提高政策质量和国家治理效能。 联合国驻越南协调员宝琳·塔梅西斯表示，多年来，联合国系统一直在行政改革、公共服务改善和地方治理现代化；促进体面就业和包容性劳动力市场，涵盖技能培训、市场信息、社会保险及安全、公平的劳务移民；推动性别平等和青年发展，鼓励妇女和青年积极参与改革进程等三个领域支持越南内务部工作。 她高度评价越南内务部积极借鉴国际经验、结合本国实际推进改革的做法，并指出，2027—2031年新一轮合作框架将重点关注建设现代化、数字化、值得信赖的治理体系；打造适应人工智能时代的劳动力市场；促进包容性发展三个方向。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp32xabtTbDtnp9ERgt4NBLCNbk1oEieB5oJxiRdEPvuQ23w-h6Ms6OmHzl-3nIfiHtIhX0CADBy9UM4s_nxmKMMnyfeP2Kc93Fk_PQcjesTpNYpr1noK_cwJBAyfjcvznA%2Fvnanet_potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-9223482.jpg.avif&q=75" alt="vnanet_potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-9223482.jpg"></div><p align="center"><em>vnanet_potal-bo-noi-vu-doi-thoai-voi-cac-doi-tac-quoc-te-nam-2026-9223482.jpg</em></p>
-
-内务部副部长武战胜主持，联合国常驻越南协调员波琳·塔梅西斯(Pauline Tamesis) 主持会议 图自越通社
-
-她强调，数字化转型应使公共服务更加便捷、高效，惠及包括偏远地区在内的所有民众，同时保障个人数据和公民权利。目前，越南仍有63%的劳动者 属非正规就业 。加强技能培训、社会保障和劳动力市场数据建设，将有助于提高劳动生产率，推动越南实现2045年成为高收入国家的目标。 会上，内务部介绍了2026年重点工作成果及2027—2030年发展方向，并通报了国际合作与国际融入情况。各发展伙伴则围绕联合国驻越南机构2027—2031年合作方向、劳动领域制度建设、国际融入、移民治理、人类发展、性别平等以及妇女和青年经济赋权等议题交换意见。 与会各方还讨论了越澳双边发展合作、技能培训、气候变化适应及2027年亚太经合组织（APEC）会议相关合作倡议，探讨如何将越南发展需求与各伙伴的优势和支持能力相结合，推动务实合作项目落地。 会议期间举行了两场专题讨论，分别聚焦数字化转型和机构改革背景下的公共治理效能提升以及可持续、包容性劳动力市场建设。 与会代表围绕公共治理现代化、行政改革和服务效能提升交流经验，探讨推动治理方式从注重程序转向更加注重实际成效和服务质量。同时，会议重点讨论了人工智能对劳动力市场的影响及其带来的机遇与挑战，以及如何通过政策创新、人才培养和提高劳动生产率，增强劳动者适应技术变革的能力。(完)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div><p align="center"><em>越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div><p align="center"><em>越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div><p align="center"><em>越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div><p align="center"><em>政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div><p align="center"><em>越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div><p align="center"><em>外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
-
-標籤：越南内务部与国际伙伴举行政策对话
-
-
----
-### 越美企业座谈会：连接资金、技术和市场，促进共同繁荣
-
-*2026-12-16 07:39｜vietnam.vnanet.vn*
-
-越美企业座谈会：连接资金、技术和市场，促进共同繁荣
-
-当地时间12月15日，在美国迈阿密，值此越共中央总书记、国家主席苏林赴美工作访问并出席二十国集团（G20）领导人峰会之际，越南财政部长吴文俊主持题为“连接资金、技术和市场，促进共同繁荣”的越美企业座谈会。
-
-据越通社记者从迈阿密发回的报道，座谈会由越南财政部与国际谅解商业理事会（BCIU）、King & Spalding律师事务所和苹果集团联合举办，吸引多个部委、地方领导，越南典型企业，以及美国集团、金融机构、投资基金和投资贸易促进机构代表参加。
-
-吴文俊在开幕致辞中表示，越美全面战略伙伴关系正为促进经济、贸易和投资合作务实、平衡、可持续和互利发展创造有利基础。2026年前11个月，双边贸易额突破2000亿美元。越南吸引FDI 资金581.1亿美元，同比增长72.5%。面向2045年成为高收入发达国家目标，越南积极推进体制革新、发展战略基础设施、提高人力资源质量并推动科学技术、创新创意、数字化转型。
-
-吴文俊期待美国企业不仅扩大在越生产经营，还参与创建新经济产业、新价值链和长期增长动力，聚焦双向金融与投资；高科技与创新创意；基础设施、能源和物流，将技术与长期资金动员和风险管理解决方案相结合。
-
-苹果集团代表在座谈会上发言，祝贺越南经济贸易取得的突出成就，欢迎两国签署对等税收协定，为投资、贸易合作增添动力。此外，苹果高度评价越南在税收、海关、风险控制和改善营商环境方面的改革努力，肯定越南已成为全球生产中心，同时表示愿扩大投资、推动绿色清洁生产，并在全球供应链中与越南科技企业界开展更紧密的合作。
-
-讨论环节中，代表们深入交流新合作机会和模式、解决投资障碍以及从2027年开展具体计划、项目的可能性。许多意见集中于巨大能源需求和美国的支持潜力（包括可再生能源与和平利用核能），建议支持Meta技术项目、海关改革—数字化、财政政策、修改《投资法》和承包商税务制度，以及迈阿密和佛罗里达州在吸引三方投资和拓展拉美、加勒比市场中的桥梁作用。
-
-关于今后路线图，吴文俊建议加强两国企业与佛罗里达、迈阿密和美洲伙伴对接，研究连接美国投资者与国家创新中心（NIC）、国际金融中心和越南科技社群的计划。
-
-吴文俊还建议利用2027 APEC“越南年”、世界贸易中心协会全球商业论坛（预计2027年4月在越南举行）以及佛罗里达企业代表团预计2028年初访越，推动可行项目。
-
-此前，吴文俊与苹果集团亚太区执行总监迈克·奥吉尔和代表卡罗琳·吴举行工作会谈。双方就苹果在越南活动情况、为投资、经营、进出口创造便利的解决方案以及扩大研发合作、提高供应链能力方向交换了意见。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div>
-
-越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩
-
-越南国会主席陈青敏12月16日下午在国会大厦会见了正对越南进行工作访问的韩国国会气候、能源、环境和劳动委员会委员长金正浩（Kim Jung Ho）一行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div>
-
-越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div>
-
-越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div>
-
-政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div>
-
-越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
-
-外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
-
-促进创新教育 建设人力资源服务可持续发展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
-
-越南国家主席梁强会见中共中央军委副主席张又侠
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
-
-標籤：越美企业座谈会：连接资金、技术和市场、促进共同繁荣
-
-
----
-### 越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
-
-*2026-12-16 07:39｜vietnam.vnanet.vn*
-
-越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
-
-获悉2026年12月14日中国甘肃省白银市会宁县发生严重地震，造成人员伤亡和财产重大损失，越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀代表越南祖国阵线中央委员会致信中共中央政治局常委、全国政协主席王沪宁表示慰问。
-
-慰问信中写道：“我谨代表越南祖国阵线中央委员会并以个人名义，向您并通过您向中国全国政协、遇难者和伤者家属以及受灾地区人民转达诚挚的慰问和深切的哀悼。”
-
-裴氏明怀指出，发扬越中两国的优良友好传统以及越南祖国阵线与中国全国政协之间的密切合作关系，越南人民始终关心、同情并分担中国人民正在经历的困难和损失。
-
-她表示，相信在中共中央总书记、国家主席习近平的英明领导下，在中国政府及时有效的指导和管理下，在中国人民齐心协力以及中国全国政协积极参与下，受灾地区人民一定能够克服困难，开展震后恢复重建工作，逐步恢复生产，早日恢复正常生活。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div>
-
-越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩
-
-越南国会主席陈青敏12月16日下午在国会大厦会见了正对越南进行工作访问的韩国国会气候、能源、环境和劳动委员会委员长金正浩（Kim Jung Ho）一行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div>
-
-越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div>
-
-越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div>
-
-政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div>
-
-越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
-
-外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
-
-促进创新教育 建设人力资源服务可持续发展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
-
-越南国家主席梁强会见中共中央军委副主席张又侠
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
-
-標籤：越南祖国阵线中央委员会主席致信慰问中国地震灾区受影响家庭
-
-
----
-### 美国—东盟商务理事会欢迎越美贸易谈判取得进展
-
-*2026-12-16 07:39｜vietnam.vnanet.vn*
-
-美国—东盟商务理事会欢迎越美贸易谈判取得进展
-
-美国—东盟商务理事会（USABC）15日发表声明，欢迎越南和美国签署关于基本完成《互惠、公平与平衡贸易协定》（ART）谈判的联合声明，肯定这是两国经济、贸易关系中的重要里程碑。
-
-USABC表示，美越经济关系是美国私营部门增长最快的贸易伙伴关系之一。目前，越南位列美国全球前五大双向贸易伙伴。更重要的是，这一关系有助于美国消费者和企业以更实惠成本获得商品，同时增强美国多个领域全球供应链的抗风险能力。
-
-USABC董事会主席、华平（Warburg Pincus）投资集团首席执行官杰弗里·珀尔曼（Jeffrey Perlman）评价，美国总统唐纳德·特朗普与越共中央总书记、国家主席苏林签署联合声明，发出关于越美经济关系长期战略和商业重要性的强烈信号。他表示希望继续与两国伙伴合作，扩大贸易和投资。
-
-USABC总裁兼首席执行官布莱恩·麦克菲特斯（Brian McFeeters）强调，鉴于越南明年将位列世界增长最快经济体组的前景，完成对等贸易协定继续是成员企业的头等优先。美国企业界期待该协定将扩大市场准入，为企业、农民和美国劳动者增添经营机会，同时充分发挥双边经济关系潜力。
-
-USABC肯定将继续与两国政府密切配合，推动协定完成和成功实施，从而为两国共同利益巩固双边经济关系。
-
-USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美元，在全球雇用超过1450万名劳动者。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div>
-
-越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩
-
-越南国会主席陈青敏12月16日下午在国会大厦会见了正对越南进行工作访问的韩国国会气候、能源、环境和劳动委员会委员长金正浩（Kim Jung Ho）一行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div>
-
-越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div>
-
-越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div>
-
-政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div>
-
-越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
-
-外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
-
-促进创新教育 建设人力资源服务可持续发展
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div>
-
-越南国家主席梁强会见中共中央军委副主席张又侠
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
-
-標籤：美国—东盟商务理事会欢迎越美贸易谈判取得进展
-
-
----
-### 越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
-
-*2026-12-16 07:39｜vietnam.vnanet.vn*
-
-据越通社特派记者报道，越共中央总书记、国家主席苏林在美国佛罗里达州迈阿密市出席二十国集团（G20）领导人峰会期间，于当地时间12月15日会见了美国总统唐纳德·特朗普。
-
-越共中央总书记、国家主席苏林感谢美国邀请越南出席2026年G20峰会，祝贺美国成功担任G20轮值主席国，高度评价美国在经济增长、创新和共同繁荣方面提出的倡议和优先事项，并强调越南愿为国际社会的共同努力作出积极、负责任的贡献。 越共中央总书记、国家主席苏林高度评价特朗普总统本人为两国关系发展所发挥的作用和作出的贡献，强调越南高度重视对美关系，希望继续推动两国全面战略伙伴关系不断向更深层次、更务实、更有效和可持续的方向发展。
-
-两国领导人一致认为，关于完成互惠、公平和平衡贸易协定（ART）谈判的联合声明是双边经贸关系中的重要里程碑；双方同意尽早完成签署和有效实施该协定所需的各项手续。 特朗普总统对苏林总书记、国家主席出席G20峰会表示欢迎，表达了对越南国家和人民的喜爱，高度评价越南经济社会发展取得的成就以及国际地位的不断提升。 特朗普总统高度评价越南为推动双边经贸关系发展所展现的诚意和作出的切实努力，欢迎两国企业达成大额合同和协议，并相信完成ART协定谈判将为双方开辟更多新的合作机遇。 借此机会，苏林总书记、国家主席再次诚挚邀请特朗普总统及夫人访问越南，出席在富国举行的2027年亚太经合组织（APEC）领导人会议周，并希望美国支持越南成功举办2027 APEC“越南年”。特朗普总统感谢邀请，表示支持越南成功举办2027 APEC“越南年”，并希望早日再次访问越南。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div><p align="center"><em>越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div><p align="center"><em>越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div><p align="center"><em>越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div><p align="center"><em>政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div><p align="center"><em>越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div><p align="center"><em>外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75" alt="越南国家主席梁强会见中共中央军委副主席张又侠"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75" alt="河内市张灯结彩庆祝八月革命和九·二国庆"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F28.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2FJP.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FAdv%2F2021%2F11%2F16%2Fadv-2.jpg&q=75"></div>
-
-標籤：越共中央总书记、国家主席苏林会见美国总统唐纳德·特朗普
 
 
 ---
@@ -1448,37 +1434,37 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 对于出境前检测结果未呈阴性的人员：从入境口岸到居住地的过程中，尽可能减少沿途停车；避免与周围的人密切接触。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div>
 
-越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩
+国会主席陈青敏：不让实践等体制 不让体制等国会
 
-越南国会主席陈青敏12月16日下午在国会大厦会见了正对越南进行工作访问的韩国国会气候、能源、环境和劳动委员会委员长金正浩（Kim Jung Ho）一行。
+12月17日上午，越共中央政治局委员、国会主席陈青敏在国会大厦主持召开国会各机关和国会办公厅2026年工作总结暨2027年重点任务部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div>
+越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用
 
-越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div>
 
-越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议
+全民抗战80周年：越法跨越历史分歧 携手走向未来
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div>
 
-政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用
+越南向巴拿马提供5万美元紧急人道主义援助
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div>
 
-越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
+越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div>
 
-外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
+2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
@@ -1880,7 +1866,7 @@ USABC成立于1984年，目前有180多家成员企业，总营收近7万亿美�
 
 特别是，庆祝越南文化日特别文艺演出《越南万千风采》吸引约5万名观众，有助于宣传首都河内形象，丰富游客的旅游体验。 打造世界一流特色旅游目的地 越南文化体育与旅游业力争2027年接待国际游客2800万至2900万人次，国内游客1.55亿人次，旅游总收入约达1230万亿越盾。 值得关注的是，越南旅游部门计划培育15家具有强大品牌影响力的旅游集团和总公司，发挥河内、胡志明市和岘港三大增长极的作用，同时推动安江省富国成为新的增长极，着力将其打造成为世界一流的特色旅游目的地。 为实现上述目标，越南文化、体育与旅游部将重点完善法律体系，为企业和地方有效开发各类资源创造便利条件；同时，推动重点任务从增加活动和景点数量转向提升游客体验质量、品牌价值和可持续经济效益。 另一方面，优先打造多元化旅游产品，包括演艺与遗产、电影与旅游目的地、音乐与节庆活动相结合的产品，以及美食旅游、夜间旅游和会奖旅游（MICE）产品。旅游推广和宣传活动也将朝着专业化、重点化方向推进，加强市场研究和数据应用，为需求预测和政策制定提供依据等。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F11%2F811-7-50-51.png&q=75" alt="加大旅游推广力度 深挖越印旅游合作潜力"></div><p align="center"><em>加大旅游推广力度 深挖越印旅游合作潜力</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/11/811-7-50-51.png?w=800&ssl=1&quality=1" alt="加大旅游推广力度 深挖越印旅游合作潜力"></div><p align="center"><em>加大旅游推广力度 深挖越印旅游合作潜力</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F09%2F59-8-22-14.jpg&q=75" alt="越南在韩国大力推进旅游推介与商贸对接"></div><p align="center"><em>越南在韩国大力推进旅游推介与商贸对接</em></p>
 
@@ -2334,7 +2320,7 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 越南评估报告股份公司（Vietnam Report）12月16日公布2026年全国最具大型企业吸引力十个省市榜单，包括富寿、广宁、河内、海防、兴安、宁平、岘港、同奈、西宁和胡志明市。这10个地方的2026年地区生产总值（GRDP）增速预计均达两位数，前11个月新批和增资外商直接投资（FDI）注册总额约达316亿美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F616-7-54-17.png&q=75" alt="线上购物：助力越南商品跨越地理空间阻隔"></div><p align="center"><em>线上购物：助力越南商品跨越地理空间阻隔</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/616-7-54-17.png?w=800&ssl=1&quality=1" alt="线上购物：助力越南商品跨越地理空间阻隔"></div><p align="center"><em>线上购物：助力越南商品跨越地理空间阻隔</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F114-22-19-54.png&q=75" alt="弘扬林海特色，向世界罗布斯塔咖啡之都目标迈进"></div>
 
@@ -2628,21 +2614,21 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 明天（2026年10月7日），中央委员会将按照议程继续召开会议。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div><p align="center"><em>越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div><p align="center"><em>国会主席陈青敏：不让实践等体制 不让体制等国会</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div><p align="center"><em>越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div><p align="center"><em>越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div><p align="center"><em>越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div><p align="center"><em>全民抗战80周年：越法跨越历史分歧 携手走向未来</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div><p align="center"><em>政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div><p align="center"><em>越南向巴拿马提供5万美元紧急人道主义援助</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div><p align="center"><em>越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div><p align="center"><em>越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div><p align="center"><em>外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div><p align="center"><em>2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
@@ -2688,37 +2674,37 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 文章强调，越南在多边论坛特别是APEC框架内组织筹办、积极参与和提出倡议是老挝推进区域一体化进程和拓展对外关系的宝贵经验教训。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div>
 
-越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩
+国会主席陈青敏：不让实践等体制 不让体制等国会
 
-越南国会主席陈青敏12月16日下午在国会大厦会见了正对越南进行工作访问的韩国国会气候、能源、环境和劳动委员会委员长金正浩（Kim Jung Ho）一行。
+12月17日上午，越共中央政治局委员、国会主席陈青敏在国会大厦主持召开国会各机关和国会办公厅2026年工作总结暨2027年重点任务部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div>
+越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用
 
-越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div>
 
-越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议
+全民抗战80周年：越法跨越历史分歧 携手走向未来
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div>
 
-政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用
+越南向巴拿马提供5万美元紧急人道主义援助
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div>
 
-越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
+越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div>
 
-外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
+2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 
@@ -2758,37 +2744,37 @@ Hiroumi Hamajima眼中的越南团队凝聚的力量
 
 论坛还围绕完善政策和数字基础设施、发展战略技术、应用人工智能、保障能源安全及推动电子商务绿色可持续发展等议题展开讨论，提出支持中小企业和地方特色产品拓展数字市场、破解数字化转型瓶颈等建议。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-7-44-7.png&q=75" alt="越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-19-22-3.png?w=800&ssl=1&quality=1" alt="国会主席陈青敏：不让实践等体制 不让体制等国会"></div>
 
-越南国会主席陈青敏会见韩国国会气候、能源、环境和劳动委员会委员长金正浩
+国会主席陈青敏：不让实践等体制 不让体制等国会
 
-越南国会主席陈青敏12月16日下午在国会大厦会见了正对越南进行工作访问的韩国国会气候、能源、环境和劳动委员会委员长金正浩（Kim Jung Ho）一行。
+12月17日上午，越共中央政治局委员、国会主席陈青敏在国会大厦主持召开国会各机关和国会办公厅2026年工作总结暨2027年重点任务部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F517-7-44-19.png&q=75" alt="越中新闻工作者共议数字时代的新闻报道"></div><p align="center"><em>越中新闻工作者共议数字时代的新闻报道</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-19-22-5.png?w=800&ssl=1&quality=1" alt="越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F417-7-44-12.png&q=75" alt="越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单"></div>
+越南政府副总理胡国勇：发挥德高望重人士在建设家乡、保卫祖国边疆中的作用
 
-越南评估报告股份公司公布2026年全国最具大型企业吸引力十个省市榜单
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/417-19-22-6.png?w=800&ssl=1&quality=1" alt="越日创新空间正式启用 助力两国创新合作"></div><p align="center"><em>越日创新空间正式启用 助力两国创新合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F617-7-44-20.png&q=75" alt="越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/617-19-22-10.png?w=800&ssl=1&quality=1" alt="全民抗战80周年：越法跨越历史分歧 携手走向未来"></div>
 
-越南国会主席陈青敏出席国会办公厅2027年任务工作部署会议
+全民抗战80周年：越法跨越历史分歧 携手走向未来
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-7-44-10.png&q=75" alt="政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/717-19-22-11.png?w=800&ssl=1&quality=1" alt="越南向巴拿马提供5万美元紧急人道主义援助"></div>
 
-政府总理黎明兴：农业与环境部门对实现快速可持续发展发挥重要作用
+越南向巴拿马提供5万美元紧急人道主义援助
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-44-9.png&q=75" alt="越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/517-19-22-8.png?w=800&ssl=1&quality=1" alt="越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪"></div>
 
-越美结束《对等、公平与平衡贸易协定》谈判：新机遇伴随着提升内生动力新要求
+越南政府副总理阮文胜会见三星（越南）公司总经理罗基洪
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F416-19-36-3.png&q=75" alt="外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/817-19-22-13.png?w=800&ssl=1&quality=1" alt="2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作"></div>
 
-外交部长黎怀忠：越南重申主动、积极全面深入融入国际社会的方针
+2027年APEC：中国澳门企业期待拓展与越南的经济与旅游合作
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2022/04/15/vna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg?w=800&ssl=1&quality=75" alt="越南入境人员防疫规定"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
+<div align="center"><img src="https://i3.wp.com/vietnam.vnanet.vn/chinese/Images/no-zh-cn.jpg?w=800&ssl=1&quality=75" alt="促进创新教育 建设人力资源服务可持续发展"></div>
 
 促进创新教育 建设人力资源服务可持续发展
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-17T18:30:00+11:00</updated>
+  <updated>2026-12-17T23:09:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/japans-elderly-renters-face-difficulties-while-men-and-women-value-coffee-differently/19ptq30z0</id>
+    <title>【環球薈報】日本獨居長者租屋難 男女對咖啡價值存差異</title>
+    <updated>2026-12-17T23:09:00+11:00</updated>
+    <content type="html"><![CDATA[<p>大家都知道，日本人瑞比較多，其實日本也是全球人口老化問題相當嚴重的國家之一。不過，長者雖然愈來愈多，如果是獨居的單身長者，要在日本租屋，原來絕不容易。<br /><br />#<br>
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/japans-elderly-renters-face-difficulties-while-men-and-women-value-coffee-differently/19ptq30z0"/>
+    <summary><![CDATA[大家都知道，日本人瑞比較多，其實日本也是全球人口老化問題相當嚴重的國家之一。不過，長者雖然愈來愈多，如果是獨居的單身長者，要在日本租屋，原來絕不容易。<br /><br />#<br>]]></summary>
+    <published>2026-12-17T23:09:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261217-sbscantonese-nightly-news/332e72du7</id>
     <title>SBS 晚間新聞 (2026 年 12 月 17 日)</title>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-registered-484-asthma-deaths-in-2025-the-highest-count-in-a-decade/d8a1ky8s4"/>
     <summary><![CDATA[484 宗哮喘死亡個案中，女性佔近三份之二。全國健康調查估計，全澳有近 280 萬人有哮喘，相當於每 9 人，約有 1 人。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-07T10:36:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-07122026/5nopvrmdq</id>
-    <title>SBS九點半新聞 (2026 年 12 月 7 日)</title>
-    <updated>2026-12-07T09:47:00+11:00</updated>
-    <content type="html"><![CDATA[<p>2026 年 12 月 7 日 SBS 廣東話節目九點半新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-930news-07122026/5nopvrmdq"/>
-    <summary><![CDATA[2026 年 12 月 7 日 SBS 廣東話節目九點半新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-07T09:47:00+11:00</published>
   </entry>
 </feed>

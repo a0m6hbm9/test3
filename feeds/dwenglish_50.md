@@ -1,8 +1,18 @@
-### Is China's AI boom starting to show cracks?
+### France honors Holocaust survivor, amid row over far right attendees
+
+*2026-12-17 12:04*
+
+A national tribute honoring Holocaust survivor Ginette Kolinka has divided France, with the far-right National Rally (RN) insisting members attend and her family calling RN's presence "an outrage to her memory."
+
+標籤：News
+
+
+---
+### Is China's AI boom starting to show signs of being a bubble?
 
 *2026-12-17 11:07*
 
-China is pouring billions into an AI build-out that isn't paying off, while bracing for a possible US bust. Can Beijing's low-cost AI strategy survive both?
+China is pouring billions into an AI build-out that isn't paying off while bracing for a possible US bust. Can China's low-cost AI strategy survive?
 
 標籤：Business
 
@@ -185,16 +195,6 @@ The far-right National Rally party says members will attend a memorial for Holoc
 The US has allegedly put pressure on Cuban leaders to go into exile or face military action. Is the president hoping for a repeat of what happened in Venezuela?
 
 標籤：World
-
-
----
-### Several UN peacekeepers from Nepal killed in Israeli strike in Syria
-
-*2026-12-16 16:30*
-
-Israel's military confirmed that an artillery shell hit a UN facility in southern Syria, expressing regret over the "unintended hit" that it says killed four people. Syria has called the strike a "blatant attack."
-
-標籤：News
 
 
 ---

@@ -1,3 +1,13 @@
+### EU fines TikTok $3 billion over harmful addictive designs
+
+*2026-12-17 12:15*
+
+The European Commission singled out TikTok design features such as the infinite scroll, auto play, short videos and highly personalised feeds.
+
+標籤：Social Media、Consumer Protection、Internet Culture、Business and Industry Regulation
+
+
+---
 ### Country footy player admits coward punching opponent
 
 *2026-12-17 10:00｜Gabrielle Becerra Mellet*
@@ -235,13 +245,3 @@ After asking curators to lean towards more batter-friendly pitches for this summ
 A woman is being taken to hospital after being bitten by a crocodile just before 1pm today.
 
 標籤：Animal Attacks
-
-
----
-### Former Home and Away actor refused bail on rape and torture charges
-
-*2026-12-17 04:55｜Arianna Levy*
-
-Dan Ewing appeared before Brisbane Magistrates Court on Thursday morning in prison greens after being arrested on Wednesday night.
-
-標籤：Sexual Offences

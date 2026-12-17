@@ -1,174 +1,20 @@
-### 菲副總統薩拉遭彈劾下台　兩大家族鬥爭仍未歇 - 國際
+### 鴻佰百片輝達晶片遭竊　鴻海：報案解僱　營運正常 - 綜合
 
-*2026-12-17 19:45｜華視新聞網*
+*2026-12-17 20:45｜華視新聞網*
 
-菲副總統薩拉遭彈劾下台 兩大家族鬥爭仍未歇
+鴻佰百片輝達晶片遭竊 鴻海：報案解僱 營運正常
 
-菲律賓政壇迎來重大變局！副總統薩拉杜特蒂17日遭參議院彈劾定罪，不只被解除副總統職務，更被終身禁止擔任公職。這也意味著，原本在2028年總統大選民調中一路領先的薩拉，如今確定失去參選資格。繼前總統老杜特蒂遭移送荷蘭海牙受審後，杜特蒂家族的政治勢力再遭重創，菲律賓杜特蒂和馬可仕兩大政治家族的權力鬥爭，也因此進入了新的階段。
+鴻海旗下「鴻佰科技」新竹湖口廠，被爆出近百片輝達晶片失竊，價值超過新台幣2千萬元，疑似至少10名主管與員工涉案，並將晶片銷往香港與中國；鴻海稍早回應，已第一時間報案並解僱涉案人員，強調營運正常不受影響。
 
-菲律賓前參議院議長朱比瑞說：「我在此投票認定副總統薩拉杜特蒂有罪。」前參議院議長朱比瑞，投下關鍵的第14張有罪票，菲律賓副總統薩拉的彈劾案，確定跨過定罪門檻，馬尼拉街頭一早就湧現，大批示威民眾，甚至有人扮成企圖，偷走耶誕節的鬼靈精要求薩拉下台。
+鴻佰科技是鴻海集團在AI伺服器與雲端基礎設施領域，最核心的製造與研發主力之一，卻被爆出公司有內鬼的訊息，鴻佰科技新竹湖口廠，疑似至少10名主管與員工涉案，有近百片甚至上百片輝達晶片失竊，更將晶片銷往香港與中國，公司初估失竊金額超過新台幣2千萬元，挑起市場的敏感神經。
 
-菲律賓並肩黨主席 Rafaela David說：「如果他們已經從我們手中偷走數百萬，那麼年輕人的訴求就是，別連我們的耶誕節也一起偷走，我們希望參議員能送給我們一份好禮物。」
+雲報政經產業研究院副社長柴煥欣說：「輝達的人工智慧伺服器的晶片，無論是H100，或者是說，像現在的，GB200 GB300，價格大概是落在一百萬元新台幣，到兩百萬元新台幣之間的區間，如果這樣的一個事件所被盜取的晶片，(推論)不是所謂的人工智慧伺服器的晶片，而是其他的晶片。」
 
-控方指控薩拉與丈夫在2022到2025年間，累積約新台幣4億2千萬元，未申報的資產收入，而薩拉丈夫旗下關聯企業，甚至曾收到來自中國及香港的匯款，總額約新台幣1億6500萬元，引發菲律賓國安當局介入調查。
+目前全案正在調查中，鴻海集團緊急發聲明回應，公司已在發現異常後，第一時間主動向警方報案，並全力配合調查，相關涉案人員亦已解僱，並同步強化內部管理，及安全管控機制，全案已進入司法程序，目前公司營運一切正常，沒受此事件影響。
 
-菲律賓副總統薩拉杜特蒂(2026.12.04)說：「我是這起彈劾案的被彈劾人。」這場彈劾風暴自然也牽動著菲律賓兩大政治家族的權力鬥爭，現任總統小馬可仕，原先和杜特蒂家族是政治盟友，但小馬可仕上台後積極拉攏美國，薩拉卻主張與中國維持良好關係，眼看雙方分歧越來越大，薩拉2024年辭去教育部長職務，父親老杜特蒂隔年又因掃毒政策，遭到逮捕並移送荷蘭海牙受審，如今薩拉又面臨彈劾下台，杜特蒂家族的政治勢力再遭重創。
+新竹地檢署發言人黃振倫說：「本案業經本署檢察官指揮，新竹縣政府警察局，及調查站積極偵辦中，其餘事項因涉及偵查不公開，暫不便對外說明。」輝達近期深陷晶片走私與違規轉運風暴，市場風聲鶴唳，台灣科技大廠也傳內鬼，但案情究竟如何還有待檢警調查釐清。
 
-薩拉支持者Onie Bayona說：「我們看到的是司法程序遭到干預，副總統薩拉受到憲法保障的，正當法律程序權利也遭到剝奪。」而原本在2028年總統大選民調中，一路領先的薩拉，如今不只副總統寶座不保，甚至就此斷送總統之路，但菲律賓兩大家族的權力鬥爭，恐怕還遠遠沒有落幕。
-
-標籤：菲律賓、副總統、彈劾、薩拉杜特蒂
-
-
----
-### 鐵道旁竄火！台鐵急改單向雙線通行　環局要追查 - 生活
-
-*2026-12-17 19:40｜華視新聞網*
-
-鐵道旁竄火！台鐵急改單向雙線通行 環局要追查
-
-雲林斗六一處果園，今(17)日上午發生火警，竄出熊熊火舌和大量濃煙，因為起火點距離鐵軌只有大約50公尺，台鐵緊急進行軌道管制，火車只能走單向一邊的軌道，靠近大火的軌道禁止通行，經過消防人員灌救，約30分鐘才將火勢撲滅，由於起火點相當靠近鐵軌，不僅濃煙阻擋列車駕駛視線範圍，火勢蔓延還可能會燒到電纜，影響整列火車上的乘客安全，環保局已經到場蒐證，要追查是誰涉嫌燃燒雜草，引起火警。
-
-鐵道旁的這處果園燒起來了，植物竄出熊熊火光，還有大片濃煙向上冒，起火地點就在鐵軌旁邊，火車經過這處路段放慢速度，消防局獲報火速出動，因為距離鐵軌只有大約50公尺，消防人員不敢大意，迅速佈水線要去滅火，台鐵緊急進行軌道管制，火車只能走單向一邊的軌道，靠近大火的軌道，禁止通行，民眾說：「很危險啊，但是不曾看過誰燒的。」
-
-事發就在17日將近11點，雲林斗六這處果園，民眾PO文說，斗六石榴這邊又有人在燒東西，大火竄出，火車經過幾乎要被火舌波及，濃煙也不停燻過車體，雲林縣消防局斗六消防分隊長何建樺說：「果樹起火燃燒，燃燒面積約2000平方公尺，因為起火地點緊鄰鐵道，台鐵人員也協助將列車進行管制，顧及我們搶救人員的安全。」
-
-消防人員花了大約30分鐘，將火勢撲滅，因為起火的地方離鐵軌太近，濃煙阻擋列車駕駛視線範圍，火勢蔓延也可能會燒到電纜，影響整列火車上的乘客安全，環保局人員，已經到場拍照蒐證，還要進一步追查燒東西的民眾。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113094.jpg&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113142.jpg"></div>
-
-標籤：雲林、斗六、果園、台鐵、鐵道、失火
-
-
----
-### 吃鍋迎新年！　爆炒鍋.限定龍蝦配煙火美景吸睛 - 生活
-
-*2026-12-17 19:40｜華視新聞網*
-
-吃鍋迎新年！ 爆炒鍋.限定龍蝦配煙火美景吸睛
-
-大家想好跨年要去哪裡看煙火了嗎？信義區、大巨蛋周邊店家有著地利之便，煙火成為跨年夜亮點之一，當然美食也不能少。有火鍋品牌趁機推出爆炒鍋或是只有跨年夜限定的龍蝦，煙火第一排，邊吃邊看美景。另外也有業者特地延長營業時間，讓大家跟三五好友跨完年還能續攤，享受新年第一頓美食。
-
-多種食材放入鍋中翻炒，文蛤也來參一咖，淋上酒點火炙香後倒入高湯，還會加入起司打造濃郁湯底，主廚就在桌邊為你服務，火鍋品牌搶攻耶誕跨年檔期，推出期間限定的「爆炒鍋」，有鹹香烏魚子或是黑松露奶油，特色鍋底要讓你吃飽喝足，從店裡走出去沒幾步就能看到台北101，讓你跨年夜視覺味覺雙重享受。
-
-一整桌擺滿滿只有和牛還不夠看，還有跨年夜限定鮮美龍蝦，手中忙著涮肉嘴巴忙著吃美食，眼睛也忙著看美景，窗邊看出去台北101就在眼前，跨年夜欣賞火樹銀花不想人擠人，得先拚手速搶訂位，信義區台北大巨蛋周邊店家，有地利之便，火鍋品牌除了推耶誕跨年檔期限定餐點，煙火美景也成為能吸引人的亮點。
-
-民眾說：「剛剛完全沒有想到說，跨年坐在這邊會什麼感覺，現在想起來真的是......，會很好啊，我還邊夾肉邊看煙火，是有吸引力的安排，而且可以，還可以特別一點，稍微拉高一下價格，應該大家也會選擇來。」、「不錯啊，至少不用人擠人，如果訂得到位的話。」、「我覺得在餐廳內就可以看到的話這是最大的(吸引)，因為這樣的情況下，像我是比較怕冷的，或是怕比較人擠人，感覺上會讓我覺得比較有舒適感，然後可以邊吃著東西，很舒服，(吃一吃出來看的話這種也OK嗎)，也OK，也OK，也是不錯的。」
-
-而跨完年想續攤也不用愁，大巨蛋周邊有店家延長營業時間，片片牛肉做出應景擺盤，套餐組合和牛豬肉海鮮通通有，海陸需求一次滿足，三五好友聚會，邁入2027年的第一天，就有大餐與煙火美景相陪。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109830.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610113088462.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113143.jpg&q=1"></div>
-
-標籤：101、煙火、跨年、火鍋、龍蝦
-
-
----
-### 大里最閃亮的姐！　「阿腰姐」騎車高歌　一唱逾40年 - 綜合
-
-*2026-12-17 19:30｜華視新聞網*
-
-大里最閃亮的姐！ 「阿腰姐」騎車高歌 一唱逾40年
-
-台中大里街頭有一位相當特別的地方人物，69歲的阿腰姐，總是騎著裝飾的閃亮亮的機車，沿街大唱台語老歌，一唱就是40多年！過去她騎著三輪車賣古早味小吃，靠著歌聲招攬生意，今年更跨足政壇參選里長，雖然落選，但她不排除下屆再戰，落選沒影響她唱歌興致，依舊天天騎上路唱歌。
-
-騎著用金蔥條裝飾的機車，身穿雨衣對著固定在龍頭上的麥克風，大唱台語老歌，嘹亮歌聲透過車前置物籃裡的喇叭，沿街放送，當事人阿腰姐說：「我現在這個年紀唱歌就好了，不然要幹嘛，但如果要做歌星我就沒辦法了，昨天有一個人跟著我到南投，跟我整路一直採訪我。」
-
-頂著招牌半屏山髮型，騎車的就是這位69歲游姓阿嬤，人稱阿腰姐，穿梭在台中大里街頭，邊騎邊唱一唱就是40多年，在地居民無論老少都對她相當熟悉，在地居民說：「是覺得很有趣啦，因為她唱歌也是很有節奏，習慣了啦。」台中市議員林碧秀說：「她以前都騎三輪車，這幾天也都還在唱。」在地居民說：「每天這樣唱歌心情也會愉快，這樣人也會比較長壽。」
-
-阿腰姐過去騎著三輪摩托車，販售古早味小吃，靠著歌聲沿路招攬生意，今年她放下餐飲工作，投入里長選戰，卻沒放下唱歌的興趣，三輪車換成機車，繼續在大街小巷開唱，當事人阿腰姐說：「很有可能再選，政見我的政見，就是做善事而已啦。」
-
-雖然這回選舉失利，但阿腰姐並不氣餒，還有意下屆再戰，從沿街叫賣到參選里長，40多年來不變的是對唱歌的熱愛，也讓她的歌聲成為大里街頭的特色之一。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113111130.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc1%2F50%2F61%2Fc0%2Fc15061c09421208eaf2f98964b2beb52.webp&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F72%2F07%2Fbc%2Fe4%2F7207bce4922ed4695a2d2bea1db1186f.webp&q=75"></div>
-
-標籤：台中、唱歌、里長、大里、阿腰姐
-
-
----
-### 台股大漲1400點！　多家電子傳產利多漲停 - 財經
-
-*2026-12-17 19:25｜華視新聞網*
-
-台股大漲1400點！ 多家電子傳產利多漲停
-
-台股今(17)日終場大漲1400點，漲幅3.8%，站回3萬8千點關卡。上市櫃公司更有123家攻上漲停板。今天領軍的除了電子族群之外，傳產也有重大利多消息，自行車大廠巨大集團宣布，美國海關暨邊境保護局（CBP）已撤除對巨大集團，台灣製造廠所發布的暫扣令，即日起，巨大台灣廠區生產的所有自行車、零配件及相關產品，皆可全面恢復正常出口至美國市場，等了15個月終於解禁，當中付出的努力更是外銷導向的傳產業者，未來都要面對的課題。
-
-台股17日絕地大反攻，自行車雙雄更是滿血復活，巨大跳空漲停鎖死，美利達大漲超過7%，背後原因正是等了好久的利多消息。像這樣一台高階空氣力學競賽公路車，頂級款上看40多萬，這類高階車種被禁了15個月，如今終於能恢復由台灣輸往美國，美國海關16日宣布，解除對巨大台灣廠的進口限制，從整車到零配件都能恢復正常出口美國，巨大看好明年業績，至少因此恢復3%~5%。
-
-這張重新進入美國市場的門票，得來可不容易，為了消除美方強迫勞動疑慮，這場解禁之戰甚至帶動整個自行車產業改革，擁有700多家會員的自行車公會，發起供應鏈人權盡職調查，參與企業占自行車出口產值超過八成，不少未遭美方點名的業者也主動退還移工仲介費，公會甚至走進移工教會，直接傾聽勞工的聲音，這場產業集體改革最終獲得美國海關肯定。
-
-台灣的傳統產業高度仰賴出口，過去拚的是品質、成本，這幾年還得拚減碳，如今更要從移工招募，到上下游供應鏈的人權管理，全面接軌國際標準，才能避免遭遇突如其來的政策禁令。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113133.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113134.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113130.jpg&q=75"></div>
-
-標籤：股票、台股、捷安特、出口、漲停
-
-
----
-### 台南小內閣　陳致中接研考會主委.洪忠修掌農業局 - 政治
-
-*2026-12-17 19:20｜華視新聞網*
-
-台南小內閣 陳致中接研考會主委.洪忠修掌農業局
-
-準台南市長陳亭妃今(17)日再公布「小內閣」人事，延攬現任凱達格蘭基金會執行長、前總統陳水扁兒子陳致中出任研考會主委，陳亭妃說第一時間是徵詢陳致中本人意願，相信他應該有跟家人討論，陳致中則表示自己公僕起點是高雄，但有機會回故鄉台南服務，是很大的榮幸，爸爸也站在鼓勵角度，至於農業局長一職，陳亭妃延攬前台農發董事長洪忠修出任。
-
-準台南市長陳亭妃，17日公布新一波小內閣新人事，前高雄市議員也是前總統陳水扁兒子陳致中，出任研考會主委，前台農發董事長洪忠修出任農業局長，三人開心握手，展現團結打拚信心，準台南市長陳亭妃說：「未來我期許他可以做很多不一樣的一個，扮演我們諮詢的角色，我相信致中應該有去跟爸爸討論過，但是我第一時間是徵詢致中。」
-
-陳亭妃說看中陳致中，曾三度當選高雄市議員，認為他熟悉地方民意及議會運作，又是現任凱達格蘭基金會，新台灣國策智庫執行長，具備政策研究與智庫整合經驗，因此邀請他加入新的市府團隊，準台南市研考會主委陳致中說：「公僕的起點在高雄但是台南是自己的故鄉，所以有機會為故鄉服務，打拚，我想這是我很大的榮幸，做這個研考會的工作他(父親)都是鼓勵勉勵。」
-
-陳致中接下挑戰，其實他的政治路一路走來有風有雨，2023年因洗錢案遭判刑1年定讞，但未褫奪公權，市議員一職依地制法解職，也因「公職人員選罷法」新增的排黑條款，犯洗錢防制法判決確定者不得參選，他無法再選公職，不過擔任一般公務人員不在此限，這次陳致中回鄉服務，公僕生涯再次展開，表現如何備受外界關注。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173112926.jpg&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612173112954.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611293106510.jpg&q=1"></div>
-
-標籤：台南市長、陳致中、農業局、陳亭妃、研考會、洪忠修
-
-
----
-### 盧秀燕桃園還願牛煦庭相挺　藍2028布局添想像 - 政治
-
-*2026-12-17 19:20｜華視新聞網*
-
-盧秀燕桃園還願牛煦庭相挺 藍2028布局添想像
-
-盧秀燕2028動向備受關注，桃園行程再添政治想像！今(17)日她受邀到桃園宮廟還願，和立委牛煦庭合體，牛煦庭當場祝福她未來心想事成，外界解讀是否有意挺盧。儘管牛煦庭否認選邊站，但就在前一天，40名國民黨立委才聯署要求明年3月前完成總統提名，希望總統候選人掌握不分區立委提名權。盧秀燕公開呼籲黨中央聽進立委意見，藍營2028提名之爭，檯面下角力持續升溫。
-
-要兌現去年大罷免過關後的還願承諾，台中市長盧秀燕17日應國民黨立委牛煦庭的邀請連跑兩間桃園宮廟，其中在這間桃園鎮撫宮，桃園鎮撫宮廟方VS.台中市長盧秀燕說：「市長喔，盧秀燕市長，可以更爬一層樓，好不好，好。」
-
-台中市長盧秀燕說：「做人要有信用，對人有信用，對神明也要更有信用。」全程用台語致詞盧秀燕這句話，有沒有刻意影射誰，尤其是昨(16)日才和國民黨主席鄭麗文在台中會面，就算盧秀燕對挑戰2028大位，還沒正面回應但牛煦庭這句話。
-
-立委(國)牛煦庭說：「國泰民安，我們也祝福盧市長，未來心想事成。」加上牛煦庭現在還是國民黨發言人一職，難不成已經選邊站，立委(國)牛煦庭說：「這個天王天后等級的，這個厲害的政治明星要來造訪我的選區，這地方也高興，我也高興，我不認為這件事有什麼選邊站的問題，這個基層期待看到的是大家頭角崢嶸，勇於表態。」
-
-相對於牛煦庭的大方合體，桃園市長張善政則另有行程低調沒現身，畢竟為了2028黨內早已砲聲隆隆。16日立法院國民黨團，一共40位國民黨立委連署發出聯合聲明，除了要求中央明年3月前推出總統候選人，也期盼由總統候選人，決定不分區立委提名名單及排序。
-
-不過這些職權全部所屬黨中央，鄭麗文提名權恐遭架空，國民黨文傳會主委陳以信說：「至於總統候選人的權責，以及不分區立委的提名，國民黨有既定的制度，大家都應該尊重黨的制度，制度不能因人而設，因人而廢。」
-
-台中市長盧秀燕說：「也希望黨中央聽進他們的意見，能夠重視他們的意見。」和立委們站在同一陣線，話裡話外是否也暗示黨中央該加快腳步，隨著時間倒數黨內焦慮情緒持續悶燒。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/f6/fd/77/85/f6fd778550904f800ccd7df768def63f.webp"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107370.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113134.jpg&q=75"></div>
-
-標籤：總統、國民黨、盧秀燕、還願、提名、牛煦庭
+標籤：晶片、鴻海、輝達
 
 
 ---
@@ -190,7 +36,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612073109356.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113131.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113131.jpg&q=1"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/b8/a2/b6/52/b8a2b652e324e704ec67f56473a162db.webp"></div>
 
@@ -220,7 +66,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173112956.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112866.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112866.jpg&q=1"></div>
 
 標籤：資料、任教、北大、民眾黨、沈伯洋、索資
 
@@ -238,7 +84,7 @@
 
 《女俠俱樂部》陳亞蘭率徒弟踢館《天才衝衝衝》
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffe%2F38%2F35%2F3a%2Ffe38353a857ae53b06e23ada6a3062f6.webp&q=1" alt="《女俠俱樂部》陳亞蘭率徒弟踢館《天才衝衝衝》"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/fe/38/35/3a/fe38353a857ae53b06e23ada6a3062f6.webp" alt="《女俠俱樂部》陳亞蘭率徒弟踢館《天才衝衝衝》"></div>
 
 在「急中生字ㄅㄆㄇ（演技默契版）」單元中， 城城隊率先搶攻並抽到「台灣名人」題型， 不料卻接連幾輪節節敗退， 關鍵時刻全隊決定派出金鐘視帝莊凱勛力挽狂瀾！只見莊凱勛抽到「 ㄊ」字開頭，賣力比出塔羅占卜手勢想提示「國師唐綺陽」， 無奈演得太抽象，隊友依舊看得霧煞煞，讓全隊哀聲連連直呼「 太難了」。緊接著輪到乃乃隊上場， 歌仔戲天王陳亞蘭首次挑戰比手畫腳，面對「ㄒ」開頭且「 住在水裡的」提示，她直接神還原吃蝦子的畫面， 與隊友徐凱希心靈相通秒速答對，讓凱希興奮直呼：「 剝蝦我秒懂耶！」一旁的徐乃麟見狀也技癢難耐， 積極跳出來親自教學該如何演繹「蝦子」，逗得陳亞蘭笑回：「好！ 我第二季再來演！」
 
@@ -248,19 +94,19 @@
 
 《女俠俱樂部》陳亞蘭(右)率徒弟莊凱勛(左)踢館《天才衝衝衝》
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2F1e%2F16%2Fcf%2F891e16cfb866326fbf90ca3dc32c4357.webp&q=1" alt="《女俠俱樂部》陳亞蘭(右)率徒弟莊凱勛(左)踢館《天才衝衝衝》"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/89/1e/16/cf/891e16cfb866326fbf90ca3dc32c4357.webp" alt="《女俠俱樂部》陳亞蘭(右)率徒弟莊凱勛(左)踢館《天才衝衝衝》"></div>
 
 最新一集除了《女俠俱樂部》三位重量級嘉賓，更邀請到何妤玟、 徐小可、蔣偉文、余秉諺、馬國弼、周宜霈、夏宇禾、香蕉、 凱蒂等人同場競賽，挑戰反應力與腦力極限。進入「天才藏頭詩」 單元，徐乃麟一開場便老調重彈笑說：「藏頭蝨就要打藥啦！」 此話一出立刻引發全場混亂，巫苡萱激動打斷並提醒觀眾留言反饋： 「我們在這單元提『頭蝨』已經 7749 次了！」 曾國城也忍不住笑問：「你為什麼對頭蝨念念不忘？」 徐乃麟則理直氣壯笑回：「因為你們這一代不知道頭蝨 …… 」 話還沒說完，籃籃和巫苡萱再度激動大喊「又來了」， 連場外工作人員都忍不住無情發聲吐槽：「沒關係讓他講吧！ 我們再剪掉！」逗趣互動再度笑翻全場。最逗趣、 最歡樂的益智綜藝就在《天才衝衝衝》，請鎖定本週六晚間 10 點華 視主頻。
 
 徐乃麟(右3)一開場便老調重彈「頭蝨」引發全場爆笑
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0b%2F27%2F7b%2Ff5%2F0b277bf535e8790f3925bfe1e09e197e.webp&q=1" alt="徐乃麟(右3)一開場便老調重彈「頭蝨」引發全場爆笑"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0b%2F27%2F7b%2Ff5%2F0b277bf535e8790f3925bfe1e09e197e.webp&q=75" alt="徐乃麟(右3)一開場便老調重彈「頭蝨」引發全場爆笑"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff5%2Ff6%2F00%2Fa1%2Ff5f600a14c14519dd8b872e2505e1fb4.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F14%2F9f%2F94%2F92%2F149f94920c8c25a0ab2423e96b3d7638.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109546.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109546.jpg&q=75"></div>
 
 標籤：天才衝衝衝、女俠俱樂部
 
@@ -294,11 +140,11 @@
 
 東北季風續影響 今迎風面濕涼.沿海強陣風
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113130.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113130.jpg"></div>
 
 國會「億元男」！ 顏寬恒擁69筆土地 任企業董事長
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113131.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113131.jpg&q=1"></div>
 
 民眾黨發函北大要任教資料 沈伯洋：如白色恐怖
 
@@ -330,7 +176,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610043086022.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113096.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113096.jpg&q=1"></div>
 
 標籤：精品、防盜、警報聲、感應片
 
@@ -352,9 +198,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113094.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113095.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113095.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113092.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113092.jpg&q=1"></div>
 
 標籤：公車、傾斜、車門、脫落
 
@@ -380,9 +226,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193103239.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611183102622.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611183102622.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113096.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113096.jpg&q=1"></div>
 
 標籤：校園、學童、基隆市、玻璃、割傷
 
@@ -404,9 +250,9 @@
 
 火警發生在中午時間，鐵皮加蓋的住戶自行逃生，樓下幼兒園，7名老師50名小朋友平安撤離，接下來要休園一天整理，至於起火原因，初步判斷是電線走火，新北市永和區區長周慶珍說：「因為有很多的老舊的電線，常常自己自燃，那真正的原因，還是要等我們消防局的火災鑑定人員來鑑定。」幼兒園門前都是頂樓掉下來鐵條和碎屑，萬一砸傷人後果不堪設想，所幸當下緊急撤離師生均安。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113093.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113093.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113092.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113092.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113083.jpg&q=1"></div>
 
@@ -428,7 +274,7 @@
 
 台中市衛生局科長游寶珠說：「立即啟動各項防疫應變措施，透過市府跨局處合作，全力防堵疫情擴散。」感染的男子還在住院治療，至於感染源是在男子住家還是在咬人狗坑步道，正在調查釐清中，目前衛生局已經將咬人狗坑步道列為疫情風險區，非必要民眾不要前往，同時全面啟動防疫措施，避免疫情擴散。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113092.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113092.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113083.jpg&q=1"></div>
 
@@ -456,11 +302,11 @@
 
 陳其邁即將卸下市長重擔，透露想先去爬山，他和何欣純大選前並肩作戰，選後也不忘相挺，展現彼此的好交情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612033108171.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612033108171.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112893.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612093110085.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110085.jpg&q=75"></div>
 
 標籤：高雄市長、陳其邁、台中市長、何欣純、中山醫學大學、林欽榮、副市長
 
@@ -602,6 +448,76 @@
 
 
 ---
+### 台南小內閣　陳致中接研考會主委.洪忠修掌農業局 - 政治
+
+*2026-12-17 19:20｜華視新聞網*
+
+台南小內閣 陳致中接研考會主委.洪忠修掌農業局
+
+準台南市長陳亭妃今(17)日再公布「小內閣」人事，延攬現任凱達格蘭基金會執行長、前總統陳水扁兒子陳致中出任研考會主委，陳亭妃說第一時間是徵詢陳致中本人意願，相信他應該有跟家人討論，陳致中則表示自己公僕起點是高雄，但有機會回故鄉台南服務，是很大的榮幸，爸爸也站在鼓勵角度，至於農業局長一職，陳亭妃延攬前台農發董事長洪忠修出任。
+
+準台南市長陳亭妃，17日公布新一波小內閣新人事，前高雄市議員也是前總統陳水扁兒子陳致中，出任研考會主委，前台農發董事長洪忠修出任農業局長，三人開心握手，展現團結打拚信心，準台南市長陳亭妃說：「未來我期許他可以做很多不一樣的一個，扮演我們諮詢的角色，我相信致中應該有去跟爸爸討論過，但是我第一時間是徵詢致中。」
+
+陳亭妃說看中陳致中，曾三度當選高雄市議員，認為他熟悉地方民意及議會運作，又是現任凱達格蘭基金會，新台灣國策智庫執行長，具備政策研究與智庫整合經驗，因此邀請他加入新的市府團隊，準台南市研考會主委陳致中說：「公僕的起點在高雄但是台南是自己的故鄉，所以有機會為故鄉服務，打拚，我想這是我很大的榮幸，做這個研考會的工作他(父親)都是鼓勵勉勵。」
+
+陳致中接下挑戰，其實他的政治路一路走來有風有雨，2023年因洗錢案遭判刑1年定讞，但未褫奪公權，市議員一職依地制法解職，也因「公職人員選罷法」新增的排黑條款，犯洗錢防制法判決確定者不得參選，他無法再選公職，不過擔任一般公務人員不在此限，這次陳致中回鄉服務，公僕生涯再次展開，表現如何備受外界關注。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173112926.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173112954.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611293106510.jpg&q=1"></div>
+
+標籤：台南市長、陳致中、農業局、陳亭妃、研考會、洪忠修
+
+
+---
+### 台股大漲1400點！　多家電子傳產利多漲停 - 財經
+
+*2026-12-17 19:25｜華視新聞網*
+
+台股大漲1400點！ 多家電子傳產利多漲停
+
+台股今(17)日終場大漲1400點，漲幅3.8%，站回3萬8千點關卡。上市櫃公司更有123家攻上漲停板。今天領軍的除了電子族群之外，傳產也有重大利多消息，自行車大廠巨大集團宣布，美國海關暨邊境保護局（CBP）已撤除對巨大集團，台灣製造廠所發布的暫扣令，即日起，巨大台灣廠區生產的所有自行車、零配件及相關產品，皆可全面恢復正常出口至美國市場，等了15個月終於解禁，當中付出的努力更是外銷導向的傳產業者，未來都要面對的課題。
+
+台股17日絕地大反攻，自行車雙雄更是滿血復活，巨大跳空漲停鎖死，美利達大漲超過7%，背後原因正是等了好久的利多消息。像這樣一台高階空氣力學競賽公路車，頂級款上看40多萬，這類高階車種被禁了15個月，如今終於能恢復由台灣輸往美國，美國海關16日宣布，解除對巨大台灣廠的進口限制，從整車到零配件都能恢復正常出口美國，巨大看好明年業績，至少因此恢復3%~5%。
+
+這張重新進入美國市場的門票，得來可不容易，為了消除美方強迫勞動疑慮，這場解禁之戰甚至帶動整個自行車產業改革，擁有700多家會員的自行車公會，發起供應鏈人權盡職調查，參與企業占自行車出口產值超過八成，不少未遭美方點名的業者也主動退還移工仲介費，公會甚至走進移工教會，直接傾聽勞工的聲音，這場產業集體改革最終獲得美國海關肯定。
+
+台灣的傳統產業高度仰賴出口，過去拚的是品質、成本，這幾年還得拚減碳，如今更要從移工招募，到上下游供應鏈的人權管理，全面接軌國際標準，才能避免遭遇突如其來的政策禁令。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113133.jpg&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113134.jpg&q=1"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173113130.jpg"></div>
+
+標籤：股票、台股、捷安特、出口、漲停
+
+
+---
+### 菲副總統薩拉遭彈劾下台　兩大家族鬥爭仍未歇 - 國際
+
+*2026-12-17 19:45｜華視新聞網*
+
+菲副總統薩拉遭彈劾下台 兩大家族鬥爭仍未歇
+
+菲律賓政壇迎來重大變局！副總統薩拉杜特蒂17日遭參議院彈劾定罪，不只被解除副總統職務，更被終身禁止擔任公職。這也意味著，原本在2028年總統大選民調中一路領先的薩拉，如今確定失去參選資格。繼前總統老杜特蒂遭移送荷蘭海牙受審後，杜特蒂家族的政治勢力再遭重創，菲律賓杜特蒂和馬可仕兩大政治家族的權力鬥爭，也因此進入了新的階段。
+
+菲律賓前參議院議長朱比瑞說：「我在此投票認定副總統薩拉杜特蒂有罪。」前參議院議長朱比瑞，投下關鍵的第14張有罪票，菲律賓副總統薩拉的彈劾案，確定跨過定罪門檻，馬尼拉街頭一早就湧現，大批示威民眾，甚至有人扮成企圖，偷走耶誕節的鬼靈精要求薩拉下台。
+
+菲律賓並肩黨主席 Rafaela David說：「如果他們已經從我們手中偷走數百萬，那麼年輕人的訴求就是，別連我們的耶誕節也一起偷走，我們希望參議員能送給我們一份好禮物。」
+
+控方指控薩拉與丈夫在2022到2025年間，累積約新台幣4億2千萬元，未申報的資產收入，而薩拉丈夫旗下關聯企業，甚至曾收到來自中國及香港的匯款，總額約新台幣1億6500萬元，引發菲律賓國安當局介入調查。
+
+菲律賓副總統薩拉杜特蒂(2026.12.04)說：「我是這起彈劾案的被彈劾人。」這場彈劾風暴自然也牽動著菲律賓兩大政治家族的權力鬥爭，現任總統小馬可仕，原先和杜特蒂家族是政治盟友，但小馬可仕上台後積極拉攏美國，薩拉卻主張與中國維持良好關係，眼看雙方分歧越來越大，薩拉2024年辭去教育部長職務，父親老杜特蒂隔年又因掃毒政策，遭到逮捕並移送荷蘭海牙受審，如今薩拉又面臨彈劾下台，杜特蒂家族的政治勢力再遭重創。
+
+薩拉支持者Onie Bayona說：「我們看到的是司法程序遭到干預，副總統薩拉受到憲法保障的，正當法律程序權利也遭到剝奪。」而原本在2028年總統大選民調中，一路領先的薩拉，如今不只副總統寶座不保，甚至就此斷送總統之路，但菲律賓兩大家族的權力鬥爭，恐怕還遠遠沒有落幕。
+
+標籤：菲律賓、副總統、彈劾、薩拉杜特蒂
+
+
+---
 ### 國票證券啟動全台愛心列車　從北到南接力送暖實踐在地共好 - 產業
 
 *2026-12-16 16:56｜華視新聞網*
@@ -628,13 +544,35 @@
 
 未來，國票證券將持續結合企業與各分公司的在地資源，深化對不同族群的關懷與支持，讓「全台愛心列車」不只傳遞年末的溫暖，更逐步累積企業與地區之間互助的關係，實踐國票證券與在地共好的永續價值！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F5c%2F44%2F2d%2F835c442dff1b05adac63c59933d4b9d6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/83/5c/44/2d/835c442dff1b05adac63c59933d4b9d6.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113036.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
 
 標籤：公益、國票證券
+
+
+---
+### 鐵道旁竄火！台鐵急改單向雙線通行　環局要追查 - 生活
+
+*2026-12-17 19:40｜華視新聞網*
+
+鐵道旁竄火！台鐵急改單向雙線通行 環局要追查
+
+雲林斗六一處果園，今(17)日上午發生火警，竄出熊熊火舌和大量濃煙，因為起火點距離鐵軌只有大約50公尺，台鐵緊急進行軌道管制，火車只能走單向一邊的軌道，靠近大火的軌道禁止通行，經過消防人員灌救，約30分鐘才將火勢撲滅，由於起火點相當靠近鐵軌，不僅濃煙阻擋列車駕駛視線範圍，火勢蔓延還可能會燒到電纜，影響整列火車上的乘客安全，環保局已經到場蒐證，要追查是誰涉嫌燃燒雜草，引起火警。
+
+鐵道旁的這處果園燒起來了，植物竄出熊熊火光，還有大片濃煙向上冒，起火地點就在鐵軌旁邊，火車經過這處路段放慢速度，消防局獲報火速出動，因為距離鐵軌只有大約50公尺，消防人員不敢大意，迅速佈水線要去滅火，台鐵緊急進行軌道管制，火車只能走單向一邊的軌道，靠近大火的軌道，禁止通行，民眾說：「很危險啊，但是不曾看過誰燒的。」
+
+事發就在17日將近11點，雲林斗六這處果園，民眾PO文說，斗六石榴這邊又有人在燒東西，大火竄出，火車經過幾乎要被火舌波及，濃煙也不停燻過車體，雲林縣消防局斗六消防分隊長何建樺說：「果樹起火燃燒，燃燒面積約2000平方公尺，因為起火地點緊鄰鐵道，台鐵人員也協助將列車進行管制，顧及我們搶救人員的安全。」
+
+消防人員花了大約30分鐘，將火勢撲滅，因為起火的地方離鐵軌太近，濃煙阻擋列車駕駛視線範圍，火勢蔓延也可能會燒到電纜，影響整列火車上的乘客安全，環保局人員，已經到場拍照蒐證，還要進一步追查燒東西的民眾。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113094.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113142.jpg&q=1"></div>
+
+標籤：雲林、斗六、果園、台鐵、鐵道、失火
 
 
 ---
@@ -798,11 +736,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 泰國將收450泰銖入境費 地方觀光業者憂衝擊馬來西亞客源
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/be/6a/22/c6/be6a22c6595e8a99e68790c061a55ca6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098709.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098709.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098708.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098708.jpg&q=75"></div>
 
 標籤：配音、教育、文化、華視新聞雜誌、台語、影片、水電、訊息
 
@@ -829,30 +767,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112746.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
-
-
----
-### 台積電德州建廠拍板！　砸226億美元擴大海外布局 - 國際
-
-*2026-12-17 11:15｜華視新聞網*
-
-台積電德州建廠拍板！ 砸226億美元擴大海外布局
-
-台積電海外布局再擴大！美國德州州長艾波特宣布，台積電斥資226億美元，在德州布拉索斯.郡設廠，預計2031年啟用。對此，宏碁董事長陳俊聖表示，台灣優勢多、韌性強一定能在半導體產業繼續前行。
-
-美國總統川普，和台積電董事長魏哲家，一鏟一鏟揮動金鏟子，台灣時間4日共同出席，台積電美國亞利桑那州廠，第5期工程動土儀式，但不到兩週時間，台積電又傳出新布局，美國德州州長艾波特，宣布台灣護國神山，選定在當地設廠。
-
-台積電新廠將設在，德州布拉索斯郡，占地面積超過3200英畝，約392萬坪，投資規模高達226億美元，鎖定2奈米及更先進製程，用在AI高效能運算和行動裝置晶片，預計2031年啟用，宏碁董事長暨執行長陳俊聖說：「台積電它現在在亞利桑那已經相當有規模，(決定到德州設廠)這是進一步的，國際化的一個進程，那我相信台灣的企業在國際化的過程當中，也是一個持續不斷的努力。」
-
-和碩聯合科技董事長童子賢說：「網路到AI都是重要科技都要落地，所謂的落地都要找到，那個應用跟它的商業模式。」AI趨勢全球競爭，台積電積極佈局，不只技術領先還有穩固基礎，CNN專題報導指出，台灣有密集供應鏈源源不絕的人才，還有許多美國難以取代的優勢。
-
-例如從新竹科學園區，到台積電總部，開車只需要7分鐘，但從美國科技聚落矽谷，光到台積電亞利桑那州，至少需要花11個小時，而法規上也增添助力，在台灣建廠，政府通常採單一窗口集中處理，審查期約1年內，美國在各部門，都有獨立環保和建管法規，動工前還得評估保育類動物，例如沙漠陸龜等棲息狀況，時間就會拉長。
-
-宏碁董事長暨執行長陳俊聖說：「台灣的產業有相當多的優勢，有很大的韌性，讓我們的產業不斷地前行。」台積電董事長魏哲家也表示，體現市場對先進半導體的龐大需求，產業界也觀察雙管齊下，在台灣有深耕多年的完整生態系，同時貼近國際戰略據點，也為台灣科技業國際化再添關鍵拼圖。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609293084396.jpg&q=75"></div>
-
-標籤：台積電、德州、建廠
 
 
 ---
@@ -924,7 +838,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/c6/0c/e6/8b/c60ce68b3e16838d00a630316e0c4052.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc6%2F0c%2Fe6%2F8b%2Fc60ce68b3e16838d00a630316e0c4052.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112916.jpg&q=75"></div>
 

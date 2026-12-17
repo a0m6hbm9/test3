@@ -1,3 +1,53 @@
+### https://restful-living.cloud/Ap-v1/zh-Hant/?ma_src=6b0e3705126dd4937b6512c1&lpto…
+
+*2026-12-17 12:27｜Cofacts 真的假的（社群查核資料）*
+
+https://restful-living.cloud/Ap-v1/zh-Hant/?ma_src=6b0e3705126dd4937b6512c1&lptoken=1790970b5198217083bc&cep=N4Igdgpg7g%2BgFgSwC4wQExALhAVgIYBsaAjAEZoCcAtACwAMBAZrTQMYDMVpNEAHFRV4UATDkZ1hrYnhogANCABuC
+
+
+---
+### 我為你準備了一份聖誕驚喜 🎄
+
+*2026-12-17 12:26｜Cofacts 真的假的（社群查核資料）*
+
+我為你準備了一份聖誕驚喜 🎄
+
+點一下星星吧 👇
+
+
+---
+### https://www.facebook.com/share/p/1DAUSJBkSV/?mibextid=wwXIfr
+
+*2026-12-17 12:01｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/p/1DAUSJBkSV/?mibextid=wwXIfr
+
+
+---
+### 強烈建議大家把這二隻電話號碼存到自己的手機通訊錄裡
+
+*2026-12-17 11:38｜Cofacts 真的假的（社群查核資料）*
+
+強烈建議大家把這二隻電話號碼存到自己的手機通訊錄裡
+
+法務部調查局:
+
+電話: 0800-007-007
+
+國家NCC專線:
+
+電話: 0800-177-177
+
+
+---
+### https://youtu.be/c8qx_x2cw1Y?si=-QsmyNQlocs-BcXj
+
+*2026-12-17 11:37｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/c8qx_x2cw1Y?si=-QsmyNQlocs-BcXj
+
+
+---
 ### https://www.facebook.com/share/r/19zWQsVvBz/
 
 *2026-12-17 11:23｜Cofacts 真的假的（社群查核資料）*
@@ -1245,55 +1295,3 @@ https://ticket.sheng-dong.com.tw/booking/shengdongadmin/event/6ab3a631b8308d64a8
 Apple Store客服中心 LINE：https://page.line.me/008ltzpv
 
 Apple Store客服中心 LINE ID ：@008ltzpv
-
-
----
-### https://www.tiktok.com/@user9776692268344/video/7717230673177627924?_r=1&u_code=…
-
-*2026-12-16 15:02｜Cofacts 真的假的（社群查核資料）*
-
-https://www.tiktok.com/@user9776692268344/video/7717230673177627924?_r=1&u_code=-1®ion=TW&mid=7717230793269070593&preview_pb=0&sharer_language=zh-Hant&_d=f27h3bjmfl73mg&share_item_id
-
-
----
-### https://youtu.be/G-j2evIy6mM?is=v-6xMrRZWNhOcQLh
-
-*2026-12-16 14:51｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/G-j2evIy6mM?is=v-6xMrRZWNhOcQLh
-
-
----
-### https://ndntw.com/index
-
-*2026-12-16 14:49｜Cofacts 真的假的（社群查核資料）*
-
-https://ndntw.com/index
-
-
----
-### 您好，我們偵測到您的 Apple ID 有一筆未成功的購買嘗試，看起來像是未經授權的行為。
-
-*2026-12-16 14:37｜Cofacts 真的假的（社群查核資料）*
-
-您好，我們偵測到您的 Apple ID 有一筆未成功的購買嘗試，看起來像是未經授權的行為。
-
-具體訂單資訊是：
-
-2026/12/16 嘗試購買 30 張 Nintendo eShop 禮物卡 3000 元，總金額 NT$ 90,000。目前狀態為等待付款，交易已被系統攔截。
-
-因為這次交易跟您的消費習慣不符且登入裝置異常，為了帳號ID的安全並避免被鎖定，請在 2026/12/16 23:59 前聯絡 Apple 支援中心處理。
-
-⚠️ 如果這筆購買確實是您操作的，請不要再手動嘗試付款，系統會自動從綁定的信用卡／簽帳金融卡扣款並寄出禮物卡。
-
-⚠️ 如果並非您本人授權，您的 Apple ID 帳密可能已經外洩，請立即聯絡 Apple 支援中心Line。
-
-支援中心Line ID：@640kifeb
-
-
----
-### https://www.facebook.com/share/v/1FuyLutbns/?mibextid=wwXIfr
-
-*2026-12-16 14:34｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1FuyLutbns/?mibextid=wwXIfr

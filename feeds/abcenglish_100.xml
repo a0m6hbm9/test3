@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-17T10:00:24+00:00</updated>
+  <updated>2026-12-17T12:15:34+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502</id>
+    <title>EU fines TikTok $3 billion over harmful addictive designs</title>
+    <updated>2026-12-17T12:15:34+00:00</updated>
+    <content type="html"><![CDATA[<p>The European Commission singled out TikTok design features such as the infinite scroll, auto play, short videos and highly personalised feeds.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502"/>
+    <summary>The European Commission singled out TikTok design features such as the infinite scroll, auto play, short videos and highly personalised feeds.</summary>
+    <category term="Social Media"/>
+    <category term="Consumer Protection"/>
+    <category term="Internet Culture"/>
+    <category term="Business and Industry Regulation"/>
+    <published>2026-12-17T12:15:34+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-17/kalani-brooks-assault-charge-country-football/107514326</id>
     <title>Country footy player admits coward punching opponent</title>
@@ -368,19 +382,5 @@
     <summary>A woman is being taken to hospital after being bitten by a crocodile just before 1pm today.</summary>
     <category term="Animal Attacks"/>
     <published>2026-12-17T04:59:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-17/home-and-away-actor-daniel-ewing-refused-bail-rape-charges/107513284</id>
-    <title>Former Home and Away actor refused bail on rape and torture charges</title>
-    <updated>2026-12-17T04:55:11+00:00</updated>
-    <author>
-      <name>Arianna Levy</name>
-    </author>
-    <content type="html"><![CDATA[<p>Dan Ewing appeared before Brisbane Magistrates Court on Thursday morning in prison greens after being arrested on Wednesday night.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-17/home-and-away-actor-daniel-ewing-refused-bail-rape-charges/107513284"/>
-    <summary>Dan Ewing appeared before Brisbane Magistrates Court on Thursday morning in prison greens after being arrested on Wednesday night.</summary>
-    <category term="Sexual Offences"/>
-    <published>2026-12-17T04:55:11+00:00</published>
   </entry>
 </feed>

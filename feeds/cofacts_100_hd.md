@@ -1,3 +1,53 @@
+### https://restful-living.cloud/Ap-v1/zh-Hant/?ma_src=6b0e3705126dd4937b6512c1&lpto…
+
+*2026-12-17 12:27｜Cofacts 真的假的（社群查核資料）*
+
+https://restful-living.cloud/Ap-v1/zh-Hant/?ma_src=6b0e3705126dd4937b6512c1&lptoken=1790970b5198217083bc&cep=N4Igdgpg7g%2BgFgSwC4wQExALhAVgIYBsaAjAEZoCcAtACwAMBAZrTQMYDMVpNEAHFRV4UATDkZ1hrYnhogANCABuC
+
+
+---
+### 我為你準備了一份聖誕驚喜 🎄
+
+*2026-12-17 12:26｜Cofacts 真的假的（社群查核資料）*
+
+我為你準備了一份聖誕驚喜 🎄
+
+點一下星星吧 👇
+
+
+---
+### https://www.facebook.com/share/p/1DAUSJBkSV/?mibextid=wwXIfr
+
+*2026-12-17 12:01｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/p/1DAUSJBkSV/?mibextid=wwXIfr
+
+
+---
+### 強烈建議大家把這二隻電話號碼存到自己的手機通訊錄裡
+
+*2026-12-17 11:38｜Cofacts 真的假的（社群查核資料）*
+
+強烈建議大家把這二隻電話號碼存到自己的手機通訊錄裡
+
+法務部調查局:
+
+電話: 0800-007-007
+
+國家NCC專線:
+
+電話: 0800-177-177
+
+
+---
+### https://youtu.be/c8qx_x2cw1Y?si=-QsmyNQlocs-BcXj
+
+*2026-12-17 11:37｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/c8qx_x2cw1Y?si=-QsmyNQlocs-BcXj
+
+
+---
 ### https://www.facebook.com/share/r/19zWQsVvBz/
 
 *2026-12-17 11:23｜Cofacts 真的假的（社群查核資料）*
@@ -2029,43 +2079,3 @@ https://www.facebook.com/share/v/19nhEgfngK/
 *2026-12-15 23:41｜Cofacts 真的假的（社群查核資料）*
 
 https://youtube.com/shorts/LtXe6WJDpCs?si=GzICSiv905iWKgs0
-
-
----
-### https://youtube.com/shorts/0g48IFOqqnw?si=v2iMlaZsijjQITZ7
-
-*2026-12-15 22:45｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/0g48IFOqqnw?si=v2iMlaZsijjQITZ7
-
-
----
-### https://www.facebook.com/share/r/1EZCnEtca1/?mibextid=wwXIfr
-
-*2026-12-15 22:27｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1EZCnEtca1/?mibextid=wwXIfr
-
-
----
-### https://youtu.be/Akk_GZfBsOE?si=XpVRKgxdrAw7XIeS
-
-*2026-12-15 22:12｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/Akk_GZfBsOE?si=XpVRKgxdrAw7XIeS
-
-
----
-### https://www.setn.com/news/1950741
-
-*2026-12-15 20:16｜Cofacts 真的假的（社群查核資料）*
-
-https://www.setn.com/news/1950741
-
-
----
-### https://youtu.be/k6yIXMqMT_I?si=E9hH1zW9M-jW5Ku4
-
-*2026-12-15 18:56｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/k6yIXMqMT_I?si=E9hH1zW9M-jW5Ku4

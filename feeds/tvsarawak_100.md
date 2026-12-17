@@ -136,26 +136,6 @@ Abang Johari mula menerajui kerajaan negeri pada 13 Januari 2017 selepas mengamb
 
 
 ---
-### 老越男婴遭人遗弃 福利局寻生母近亲
-
-*2026-12-16 11:48｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F935887891_2558018608020327_3729522649677797355_n.jpg&q=65"></div>
-
-（林梦16日讯）林梦省社会福利局（JKM）正在寻找一名遭遗弃的10天大男婴生母或近亲，以协助办理出生登记手续、确认其公民身份，并安排长期照护事宜。
-
-这名男婴于本月6日，在老越达密路（Jalan Lawas Damit）甘榜加雅拉玛（Kampung Gaya Lama）一间没有门牌号码的住家外被发现，身旁留有一张纸条，注明男婴为伦巴旺族（Lun Bawang）。
-
-林梦省社会福利局指出，寻找男婴生母或近亲，对于完善其出生登记手续、核实公民身份，以及安排未来长期照护至关重要。
-
-该局也强调，所有提供的资料及知情人士身份均将受到严格保密。
-
-目前，该名男婴已根据法庭昨日（15日）发出为期一个月的临时照护令，接受妥善照护。
-
-林梦省社会福利局呼吁，任何知情人士或男婴亲属，可联系林梦省社会福利局官员朱吉安娜（Jujiana Jouyah Jubang），联络号码为016-8025580或085-211930，或亲自前往林梦省社会福利局办事处提供相关资料。
-
-
----
 ### The Cats ikat Ho Chi Minh City 1-1
 
 *2026-12-16 13:19｜Shafik Ahmad*
@@ -184,28 +164,6 @@ Kejayaan mengutip mata di gelanggang lawan itu turut memperlihatkan keyakinan Ai
 
 
 ---
-### GPS dijangka kekal sokong Kerajaan Madani, komitmen Anwar jadi pertimbangan – Penganalisis
-
-*2026-12-16 12:06｜Nisa Kasnoon*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F08%2FPIXX-20240825-KUCHING-TVS-ANWAR.jpg&q=75"></div>
-
-KUALA LUMPUR, 16 Dis: Gabungan Parti Sarawak (GPS) dijangka terus mengekalkan sokongan terhadap Kerajaan Madani pimpinan Datuk Seri Anwar Ibrahim, mengambil kira komitmen Perdana Menteri dalam menangani beberapa isu berkepentingan Sarawak sejak menerajui kerajaan pada 2022.
-
-Profesor Undang-Undang dan Hubungan Antarabangsa Universiti Sultan Zainal Abidin (UniSZA), Prof. Dr. Mohd Afandi Salleh berpandangan, GPS berkemungkinan mengambil pendekatan untuk memanfaatkan baki tempoh pentadbiran Kerajaan Madani sehingga hujung 2027 bagi meneruskan rundingan berhubung tuntutan dan kepentingan wilayah itu.
-
-“Isu-isu seperti MA63 dan pertikaian antara Petronas dan Petros pastinya memerlukan komitmen Perdana Menteri untuk diselesaikan secara rundingan yang lebih matang. Dalam hal ini hanya Anwar Ibrahim sahaja yang berpotensi untuk menyelesaikan sebahagian besar dari tuntutan GPS ini dengan penuh berhemah tanpa berat sebelah.
-
-“Sekiranya GPS memilih untuk tarik sokongan seperti yang digembar-gemburkan di media sosial, bukankah GPS berada dalam kedudukan yang tidak menguntungkan kerana kerajaan selepas Anwar kemungkinan tidak mahu tunduk kepada permintaan GPS selepas ini,” jelas beliau.
-
-Sebelum ini, Pengarah Komunikasi Pakatan Harapan (PH), Datuk Seri Fahmi Fadzil berkata, PH menegaskan komitmen GPS dan Gabungan Rakyat Sabah (GRS) yang kekal jelas dan kukuh terhadap kepimpinan Perdana Menteri Anwar Ibrahim dalam kerajaan perpaduan.
-
-Fahmi berkata, setakat ini tiada perubahan dari segi komitmen dua gabungan berkenaan terhadap perdana menteri.
-
-Mengulas lanjut, Mohd. Afandi berkata, pihaknya yakin khabar angin mengenai penarikan sokongan tersebut tidak akan berlaku kerana GPS lebih mengenali Anwar dan sumbangannya kepada rakyat Sarawak. Malah, Anwar juga dilihat antara faktor yang memudahkan kemenangan besar GPS dalam PRU DUN Sarawak baru-baru ini. – TVS
-
-
----
 ### Jame Reis akhiri khidmat di Tatau, dilantik Ketua Polis Daerah Mukah
 
 *2026-12-16 23:49｜TVS*
@@ -227,6 +185,50 @@ Selain itu, beliau menegaskan kepentingan peranan Persatuan Keluarga Polis (PERK
 Majlis turut menyaksikan penyampaian Sijil Penghargaan Ketua Polis Daerah Tatau kepada ketua jabatan dan agensi, pemimpin masyarakat serta warga kerja sebagai tanda pengiktirafan terhadap sumbangan dan kerjasama yang diberikan sepanjang tempoh perkhidmatannya.
 
 Jame dijadualkan meneruskan khidmat dalam pasukan Polis Diraja Malaysia (PDRM) sebagai Ketua Polis Daerah Mukah.-TVS
+
+
+---
+### Agong titah kerajaan terus galas tanggungjawab jaga kestabilan negara -PM Anwar
+
+*2026-12-16 13:11｜更新：2026-12-16 13:14｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-16-at-8.37.57-PM.jpeg&q=75"></div>
+
+KUALA LUMPUR, 16 Dis : Yang di-Pertuan Agong Sultan Ibrahim bertitah supaya kerajaan terus menggalas tanggungjawab menjaga kestabilan negara, memacu pertumbuhan ekonomi serta memperkukuh pertahanan dan keselamatan negara, kata Perdana Menteri Datuk Seri Anwar Ibrahim.
+
+Anwar berkata Sultan Ibrahim bertitah demikian ketika menerima menghadap beliau di Istana Pasir Pelangi, Johor Bahru hari ini.
+
+“Menghadap Seri Paduka Baginda Yang di-Pertuan Agong Sultan Ibrahim di Istana Pasir Pelangi, Johor Bahru bagi menyembah maklum perkembangan semasa terkait kepentingan negara.
+
+“Insya-Allah, titah nasihat dan amanah Duli Tuanku akan terus saya junjung dan laksanakan demi kesejahteraan rakyat serta kepentingan negara,” kata beliau menerusi hantaran di Facebook. -TVS
+
+
+---
+### Kumpulan gereja Jerman gesa kerajaan sekat eksport senjata ke Israel
+
+*2026-12-16 14:41｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fthumbs_b_c_3c062c2aa5011e564da578d21cadb797.webp&q=75"></div>
+
+BERLIN, 16 Dis: Sebuah pertubuhan Jerman yang mewakili gereja Katolik dan Protestan pada Rabu menggesa kerajaan supaya menyekat eksport senjata ke Israel berikutan pelanggaran undang-undang kemanusiaan antarabangsa serta kebimbangan mengenai situasi di Gaza, lapor Anadolu Ajansi (AA).
+
+“Memandangkan gencatan senjata masih rapuh, terdapat risiko peralatan ketenteraan yang dibekalkan Jerman boleh sekali lagi digunakan terhadap sasaran awam,” menurut amaran Persidangan Bersama Gereja dan Pembangunan (GKKE) dalam laporan tahunannya mengenai eksport senjata.
+
+Pertubuhan bukan berasaskan keuntungan yang menjalankan penyelidikan mengenai keamanan dan konflik ketenteraan itu menggesa kerajaan Jerman supaya tidak meluluskan sebarang eksport senjata ke Israel yang boleh digunakan di Semenanjung Gaza, Tebing Barat atau Lubnan, seperti komponen kereta kebal, artileri atau senjata kecil.
+
+“GKKE berpandangan bahawa keadaan masih belum mengizinkan pelaksanaan semula dasar eksport senjata yang diguna pakai sebelum perang Gaza. Antara syarat yang perlu dipenuhi ialah perjanjian damai yang kukuh dan berpanjangan, peningkatan bekalan keperluan kepada penduduk awam serta kebertanggungjawaban terhadap jenayah perang,” menurut pertubuhan itu.
+
+Pertubuhan itu mengakui tanggungjawab khusus Jerman terhadap keselamatan Israel dan memaklumkan bahawa Berlin boleh memberikan sokongan berkaitan keselamatan, sambil menegaskan bahawa Israel tetap terikat dengan undang-undang antarabangsa.
+
+GKKE memaklumkan bahawa laporan bagi 2024 dan 2025 merumuskan tentera Israel melanggar peraturan utama undang-undang kemanusiaan antarabangsa yang bertujuan melindungi orang awam semasa operasi ketenteraan di Gaza. Menurut pertubuhan itu, dapatan berkenaan berdasarkan laporan yang boleh dipercayai daripada pelbagai sumber serta penilaian mahkamah dan pakar undang-undang.
+
+“Meskipun gencatan senjata berkuat kuasa pada Oktober 2025, keadaan di Semenanjung Gaza masih pada tahap malapetaka.
+
+“Seramai 2.1 juta penduduk kehilangan tempat tinggal dan terpaksa berpindah dalam wilayah itu; 1,209 lagi terkorban setakat Julai 2026; lebih separuh wilayah itu diduduki tentera Israel, manakala bantuan kemanusiaan disekat secara sistematik,” menurut laporan tahun ini.
+
+Meskipun berdepan kritikan antarabangsa yang semakin meningkat serta desakan kumpulan hak asasi manusia, kerajaan Jerman terus mengeksport senjata ke Israel dan kekal sebagai pembekal senjata kedua terbesar kepada Israel selepas Amerika Syarikat (AS).
+
+Dalam tempoh sembilan bulan pertama 2026, kerajaan campuran pimpinan Canselor Friedrich Merz meluluskan eksport ke Israel bernilai kira-kira 903 juta euro (US$976 juta), dengan jumlah keseluruhan bagi tahun ini dijangka melebihi satu bilion euro (US$1.08 bilion). -TVS
 
 
 ---
@@ -345,6 +347,30 @@ Jame dijadualkan meneruskan khidmat dalam pasukan Polis Diraja Malaysia (PDRM) s
 其中，砂可向俄罗斯出口热带水果，而俄罗斯则可向砂供应谷物、肉类及其他农产品，以满足当地市场需求，实现优势互补。
 
 除了农业领域，拉特波夫也看好双方在能源领域的合作前景，并认为教育交流将是深化双方关系、推动长期合作的重要基础。
+
+
+---
+### Lelaki 20-an ditahan, 39 kad ATM dirampas
+
+*2026-12-17 00:38｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2Flogo_polis_1633594109-e1684308094497-2-768x499.jpg.jpeg&q=75"></div>
+
+MIRI, 17 Dis: Seorang lelaki berusia 20-an ditahan polis kerana disyaki terlibat dalam aktiviti pengeluaran wang hasil penipuan dalam talian dalam satu operasi pemantauan di Jalan Bendahara, di sini, kelmarin.
+
+Ketua Polis Daerah Miri, ACP Mohd Farhan Lee Abdullah berkata, suspek ditahan Bahagian Siasatan Jenayah Komersil, Ibu Pejabat Polis Daerah (IPD) Miri ketika berada di hadapan sebuah premis bank dalam keadaan mencurigakan.
+
+“Hasil pemeriksaan terhadap suspek dan beg sandang yang dibawanya menemukan sebanyak 39 keping kad debit ATM daripada pelbagai institusi perbankan.
+
+“Polis turut merampas dua telefon bimbit dan sebuah beg sandang yang dipercayai mempunyai kaitan dengan aktiviti berkenaan,” katanya dalam kenyataan hari ini.
+
+Beliau berkata, siasatan awal mendapati suspek mengaku berperanan sebagai individu yang mengeluarkan wang tunai daripada mesin ATM bank selepas menerima arahan daripada seorang ketua.
+
+“Suspek turut mengaku menerima bayaran gaji bulanan kira-kira RM1,700 bagi menjalankan tugas tersebut.
+
+“Kes disiasat mengikut Seksyen 420 Kanun Keseksaan,” katanya.
+
+Beliau berkata, siasatan lanjut sedang dijalankan bagi mengenal pasti rangkaian kegiatan berkenaan serta mengesan kemungkinan penglibatan individu lain.-TVS
 
 
 ---
