@@ -1,3 +1,11 @@
+### Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
+
+*2026-12-18 22:41*
+
+The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.
+
+
+---
 ### Britain can't be a 'museum state', says Burnham on Lords plans
 
 *2026-12-18 16:03*
@@ -54,11 +62,11 @@ Polly Weitzman featured in a 1971 clip that has gone viral after the answers she
 
 
 ---
-### Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto
+### Grooming gangs made victims 'dig their own graves', inquiry told
 
-*2026-12-18 02:38*
+*2026-12-18 22:46*
 
-Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.
+Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.
 
 
 ---
@@ -70,11 +78,11 @@ Train services were temporarily suspended, Russia's transport ministry said, but
 
 
 ---
-### Justin Timberlake tells documentary he was abused as a toddler
+### Rihanna says her 'spirit just fell out of my body' during shooting at her house
 
-*2026-12-18 12:49*
+*2026-12-18 20:23*
 
-A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
+In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.
 
 
 ---
@@ -150,6 +158,14 @@ Chris Brain was convicted of rape and indecent assaults against 11 women in his 
 
 
 ---
+### Justin Timberlake tells documentary he was abused as a toddler
+
+*2026-12-18 12:49*
+
+A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
+
+
+---
 ### Fresh talks on future of Chagos Islands set for new year
 
 *2026-12-18 19:50*
@@ -179,14 +195,6 @@ The 35-year-old was diagnosed with a complete heart block and was at very high r
 *2026-12-18 10:22*
 
 The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.
-
-
----
-### Huge demand for Grand Theft Auto VI drives up shop sales
-
-*2026-12-18 10:28*
-
-Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.
 
 
 ---
@@ -230,6 +238,14 @@ While England's performance on day one of the first Test against South Africa wa
 
 
 ---
+### Russell leads Bath to record away win at Newcastle
+
+*2026-12-18 22:27*
+
+Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.
+
+
+---
 ### Nyoni - the teenage midfielder who saved Liverpool a fortune
 
 *2026-12-18 17:19*
@@ -246,24 +262,8 @@ BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World 
 
 
 ---
-### Diaz and Upamecano earn Bayern win over Werder Bremen
-
-*2026-12-18 21:46*
-
-Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.
-
-
----
-### Why Arsenal spent £850k to make Cushing head coach
-
-*2026-12-18 17:00*
-
-Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.
-
-
----
-### Debutant Coates, 20, beats two-time winner Wright
+### Van Gerwen through and Coates beats Wright
 
 *2026-12-18 21:14*
 
-Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.
+Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.

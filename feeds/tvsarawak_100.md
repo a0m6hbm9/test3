@@ -132,6 +132,34 @@
 
 
 ---
+### 特殊群体圣诞市集 古晋华利广场温馨登场
+
+*2026-12-18 08:08｜Siaw Yan*
+
+（古晋18日讯）古晋特殊群体潜能发展协会2026年圣诞市集于12月16日至20日，在古晋华利购物广场举行，透过展售特殊群体亲手制作的手工艺品及创意产品，让更多公众认识他们的才华与潜能。
+
+该协会顾问拿督沈坚石发文告指出，这项年度活动不仅为特殊群体提供展示才华的平台，也让他们有机会与公众交流，从中获得肯定与鼓励。
+
+他表示，市集展售的产品包括手工艺品、绘画作品、手提袋、纪念品及其他创意作品，每件作品都体现了创作者的努力与个人特色。
+
+“对特殊群体而言，每一件作品都是努力与付出的成果，而每一笔销售也是对他们劳动成果的肯定。”
+
+沈坚石也感谢华利集团长期以来对特殊群体的支持，并再次为圣诞市集提供场地及展示平台。
+
+他指出，这项合作不仅体现企业履行社会责任的精神，也展现企业与社区携手推动社会共融的重要意义。
+
+通过展示及销售创意产品，特殊群体不仅能够发挥所长、培养技能及建立自信，也能凭借自身努力获得收入，逐步迈向独立自主的生活。
+
+沈坚石呼吁公众及工商界人士踊跃前往参观市集，欣赏特殊群体的创作，并通过购买相关产品，给予他们实际的支持与鼓励。
+
+他强调，真正共融的社会，应让每个人都有机会发挥自身能力、参与社会活动，并为社区作出贡献。
+
+他也表示，协会未来将继续加强与华利集团及其他企业伙伴的合作，为特殊群体提供更多培训、技能发展及参与经济活动的机会，共同建设一个更加包容、关爱与和谐的砂拉越。
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-4.00.42-PM.jpeg?w=800&ssl=1&quality=75" alt="古晋特殊群体潜能发展协会展示的商品。"></div><p align="center"><em>古晋特殊群体潜能发展协会展示的商品。</em></p>
+
+
+---
 ### Jumlah perwakilan Sabah, Sarawak di Parlimen akan ditambah - PM
 
 *2026-12-17 23:17｜更新：2026-12-17 23:17｜Bernama*
@@ -165,34 +193,6 @@ Perdana Menteri berkata kerajaan telah meningkatkan peruntukan itu secara berper
 Anwar, yang juga Menteri Kewangan, berkata Sabah masih berdepan cabaran pembangunan yang besar termasuk permohonan berkaitan bekalan elektrik dan keperluan infrastruktur lain, yang turut diberi perhatian oleh Kerajaan Persekutuan.
 
 Beliau berkata hak untuk menerima 40 peratus hasil negeri itu perlu dibincangkan dalam konteks lebih luas, mengambil kira keperluan pembangunan Sabah dan bantuan yang disalurkan oleh Kerajaan Persekutuan. -TVS
-
-
----
-### 特殊群体圣诞市集 古晋华利广场温馨登场
-
-*2026-12-18 08:08｜Siaw Yan*
-
-（古晋18日讯）古晋特殊群体潜能发展协会2026年圣诞市集于12月16日至20日，在古晋华利购物广场举行，透过展售特殊群体亲手制作的手工艺品及创意产品，让更多公众认识他们的才华与潜能。
-
-该协会顾问拿督沈坚石发文告指出，这项年度活动不仅为特殊群体提供展示才华的平台，也让他们有机会与公众交流，从中获得肯定与鼓励。
-
-他表示，市集展售的产品包括手工艺品、绘画作品、手提袋、纪念品及其他创意作品，每件作品都体现了创作者的努力与个人特色。
-
-“对特殊群体而言，每一件作品都是努力与付出的成果，而每一笔销售也是对他们劳动成果的肯定。”
-
-沈坚石也感谢华利集团长期以来对特殊群体的支持，并再次为圣诞市集提供场地及展示平台。
-
-他指出，这项合作不仅体现企业履行社会责任的精神，也展现企业与社区携手推动社会共融的重要意义。
-
-通过展示及销售创意产品，特殊群体不仅能够发挥所长、培养技能及建立自信，也能凭借自身努力获得收入，逐步迈向独立自主的生活。
-
-沈坚石呼吁公众及工商界人士踊跃前往参观市集，欣赏特殊群体的创作，并通过购买相关产品，给予他们实际的支持与鼓励。
-
-他强调，真正共融的社会，应让每个人都有机会发挥自身能力、参与社会活动，并为社区作出贡献。
-
-他也表示，协会未来将继续加强与华利集团及其他企业伙伴的合作，为特殊群体提供更多培训、技能发展及参与经济活动的机会，共同建设一个更加包容、关爱与和谐的砂拉越。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-4.00.42-PM.jpeg&q=75" alt="古晋特殊群体潜能发展协会展示的商品。"></div><p align="center"><em>古晋特殊群体潜能发展协会展示的商品。</em></p>
 
 
 ---

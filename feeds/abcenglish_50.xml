@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T21:51:00+00:00</updated>
+  <updated>2026-12-18T22:39:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,81 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/mango-sticky-rice-season-fruits/107516180</id>
+    <title>It's mango sticky rice time as summer fruit, rice harvest line up</title>
+    <updated>2026-12-18T22:39:00+00:00</updated>
+    <author>
+      <name>Fiona Broom</name>
+    </author>
+    <content type="html"><![CDATA[<p>They are two simple ingredients but they come together to make one of the world's greatest desserts, mango sticky rice.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/mango-sticky-rice-season-fruits/107516180"/>
+    <summary>They are two simple ingredients but they come together to make one of the world's greatest desserts, mango sticky rice.</summary>
+    <category term="Fruit Growing"/>
+    <category term="Food and Drink"/>
+    <published>2026-12-18T22:39:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640</id>
+    <title>Kmart becomes latest to reveal customer data breach via third party</title>
+    <updated>2026-12-18T22:35:45+00:00</updated>
+    <author>
+      <name>Brianna Morris-Grant</name>
+    </author>
+    <content type="html"><![CDATA[<p>The retail giant issues a notice to customers confirming their data has been accessed following a cybersecurity breach at third-party provider Yotpo.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640"/>
+    <summary>The retail giant issues a notice to customers confirming their data has been accessed following a cybersecurity breach at third-party provider Yotpo.</summary>
+    <category term="Cyber Security"/>
+    <category term="Business, Economics and Finance"/>
+    <category term="Consumer Protection"/>
+    <published>2026-12-18T22:35:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620</id>
+    <title>'Megaquake' advisory in Japan after magnitude-7.2 tremor off Hokkaido</title>
+    <updated>2026-12-18T22:34:31+00:00</updated>
+    <content type="html"><![CDATA[<p>Officials say the chance of a magnitude-8 tremor occurring within one week has risen to 1 per cent following Friday's earthquake.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620"/>
+    <summary>Officials say the chance of a magnitude-8 tremor occurring within one week has risen to 1 per cent following Friday's earthquake.</summary>
+    <category term="Earthquakes"/>
+    <published>2026-12-18T22:34:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/sydney-st-james-station-100th-anniversary-abandoned-tunnels-open/107508686</id>
+    <title>'Backbreaking work': Sydney underground train network celebrates 100 years</title>
+    <updated>2026-12-18T22:04:43+00:00</updated>
+    <author>
+      <name>Shannon Corvo</name>
+    </author>
+    <content type="html"><![CDATA[<p>The "massive engineering feat" constructed with horse and carts opened to low fanfare, but is now part of everyday life.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/sydney-st-james-station-100th-anniversary-abandoned-tunnels-open/107508686"/>
+    <summary>The "massive engineering feat" constructed with horse and carts opened to low fanfare, but is now part of everyday life.</summary>
+    <category term="History"/>
+    <category term="Public Transport"/>
+    <category term="Rail Transport Industry"/>
+    <category term="Industrial Design"/>
+    <category term="Human Interest"/>
+    <published>2026-12-18T22:04:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/brother-of-marilyn-wallman-appears-as-court-advocate/107510294</id>
+    <title>Rex Wallman wants to know what happened to his sister 54 years ago</title>
+    <updated>2026-12-18T22:03:07+00:00</updated>
+    <author>
+      <name>Bryn Wakefield</name>
+    </author>
+    <content type="html"><![CDATA[<p>From builder to court advocate, a scared boy grew up and now he's the one asking questions about what happened to his sister.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/brother-of-marilyn-wallman-appears-as-court-advocate/107510294"/>
+    <summary>From builder to court advocate, a scared boy grew up and now he's the one asking questions about what happened to his sister.</summary>
+    <category term="Courts"/>
+    <category term="Missing Person"/>
+    <published>2026-12-18T22:03:07+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/northern-pacific-seastar-tasmanian-waters-invasive/107496178</id>
     <title>Hobart students pull invasive starfish from local waterway</title>
@@ -61,15 +136,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/luigi-mangione-sentenced-stalking-intent-to-kill-brian-thompson/107509682</id>
-    <title>Breaking: Luigi Mangione jailed for more than 35 years for stalking healthcare CEO</title>
+    <title>Luigi Mangione jailed for 35 years for stalking CEO before killing</title>
     <updated>2026-12-18T21:32:48+00:00</updated>
     <author>
       <name>Lauren Day</name>
     </author>
-    <content type="html"><![CDATA[<p>Luigi Mangione, the young American who rose to global infamy after he killed a health insurance executive on a New York footpath, is sentenced to more than 35 years' prison for stalking offences.
+    <content type="html"><![CDATA[<p>Luigi Mangione, who rose to global infamy after he killed a health insurance executive on a New York footpath, is jailed for federal stalking offences but still faces a state murder trial next year.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-19/luigi-mangione-sentenced-stalking-intent-to-kill-brian-thompson/107509682"/>
-    <summary>Luigi Mangione, the young American who rose to global infamy after he killed a health insurance executive on a New York footpath, is sentenced to more than 35 years' prison for stalking offences.</summary>
+    <summary>Luigi Mangione, who rose to global infamy after he killed a health insurance executive on a New York footpath, is jailed for federal stalking offences but still faces a state murder trial next year.</summary>
     <category term="Homicide"/>
     <category term="Courts"/>
     <published>2026-12-18T21:32:48+00:00</published>
@@ -105,7 +180,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/macquarie-point-stadium-costs-what-we-know/107515808</id>
-    <title>The cost of the Hobart stadium: The knowns and unknowns</title>
+    <title>The known and unknown costs of Hobart's stadium project</title>
     <updated>2026-12-18T21:09:45+00:00</updated>
     <author>
       <name>Adam Holmes</name>
@@ -272,7 +347,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/myalgic-encephalomyelitis-chronic-fatigue-syndrome-mecfs-burden/107506766</id>
-    <title>After decades of disbelief, ME/CFS has new numbers to back its case</title>
+    <title>'Unbearable' illness doubted for decades has new data to back its case</title>
     <updated>2026-12-18T19:09:48+00:00</updated>
     <author>
       <name>Evan Young</name>
@@ -317,78 +392,5 @@
     <category term="Courts"/>
     <category term="Media Industry"/>
     <published>2026-12-18T19:07:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/maternity-and-miscarriage-care-in-remote-aboriginal-communities/107501756</id>
-    <title>The women who travel vast distances for pregnancy care, leaving kids behind</title>
-    <updated>2026-12-18T19:07:28+00:00</updated>
-    <author>
-      <name>Brooke Fryer, Tahnee Jash, and Richard Mockler</name>
-    </author>
-    <content type="html"><![CDATA[<p>For women in the most remote parts of the country, accessing pregnancy care can mean travelling hundreds of kilometres from home, often leaving family behind.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/maternity-and-miscarriage-care-in-remote-aboriginal-communities/107501756"/>
-    <summary>For women in the most remote parts of the country, accessing pregnancy care can mean travelling hundreds of kilometres from home, often leaving family behind.</summary>
-    <category term="Pregnancy and Childbirth"/>
-    <category term="Rural and Remote Communities"/>
-    <category term="Indigenous Australians"/>
-    <published>2026-12-18T19:07:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/justin-timberlake-sexually-abused/107519496</id>
-    <title>Justin Timberlake reveals he was sexually abused as a toddler</title>
-    <updated>2026-12-18T18:58:32+00:00</updated>
-    <content type="html"><![CDATA[<p>The pop star tells a new documentary about his career that he was abused at a daycare centre when he was three years old.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/justin-timberlake-sexually-abused/107519496"/>
-    <summary>The pop star tells a new documentary about his career that he was abused at a daycare centre when he was three years old.</summary>
-    <category term="Child Sexual Abuse"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <published>2026-12-18T18:58:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/abc-5050-quiz/107475980</id>
-    <title>ABC 50/50 quiz: Live Aid, Psycho, Medusa and dogs playing poker</title>
-    <updated>2026-12-18T18:30:00+00:00</updated>
-    <author>
-      <name>Lincoln Archer</name>
-    </author>
-    <content type="html"><![CDATA[<p>Each question in the ABC 50/50 quiz has only two options: one is right, the other is wrong. But be warned: we might try to trick you.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/abc-5050-quiz/107475980"/>
-    <summary>Each question in the ABC 50/50 quiz has only two options: one is right, the other is wrong. But be warned: we might try to trick you.</summary>
-    <category term="Games"/>
-    <published>2026-12-18T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/honeysuckle-creek-tracking-station-apollo-11-moon-landing-role/107455494</id>
-    <title>Moon landing technician too busy to notice 'one small step for man'</title>
-    <updated>2026-12-18T18:30:00+00:00</updated>
-    <author>
-      <name>Brooke Chandler and Grace Crivellaro</name>
-    </author>
-    <content type="html"><![CDATA[<p>One of the last living technicians of NASA's Apollo 11 mission says he was more impressed with the "out of this world" technology he was using than the moon landing itself.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/honeysuckle-creek-tracking-station-apollo-11-moon-landing-role/107455494"/>
-    <summary>One of the last living technicians of NASA's Apollo 11 mission says he was more impressed with the "out of this world" technology he was using than the moon landing itself.</summary>
-    <category term="Space"/>
-    <category term="History"/>
-    <category term="Space Exploration"/>
-    <category term="Technology"/>
-    <published>2026-12-18T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/why-people-behave-badly-at-airports/106909324</id>
-    <title>How the 'no-man's land' of airports influences our behaviour</title>
-    <updated>2026-12-18T18:30:00+00:00</updated>
-    <author>
-      <name>Kellie Scott</name>
-    </author>
-    <content type="html"><![CDATA[<p>Rude and frustrating behaviour that wouldn't normally fly in everyday life can seem rife in airports and on planes. And experts say there is a reason for that.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/why-people-behave-badly-at-airports/106909324"/>
-    <summary>Rude and frustrating behaviour that wouldn't normally fly in everyday life can seem rife in airports and on planes. And experts say there is a reason for that.</summary>
-    <category term="Travel and Tourism"/>
-    <published>2026-12-18T18:30:00+00:00</published>
   </entry>
 </feed>

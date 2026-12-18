@@ -1,3 +1,53 @@
+### It's mango sticky rice time as summer fruit, rice harvest line up
+
+*2026-12-18 22:39｜Fiona Broom*
+
+They are two simple ingredients but they come together to make one of the world's greatest desserts, mango sticky rice.
+
+標籤：Fruit Growing、Food and Drink
+
+
+---
+### Kmart becomes latest to reveal customer data breach via third party
+
+*2026-12-18 22:35｜Brianna Morris-Grant*
+
+The retail giant issues a notice to customers confirming their data has been accessed following a cybersecurity breach at third-party provider Yotpo.
+
+標籤：Cyber Security、Business, Economics and Finance、Consumer Protection
+
+
+---
+### 'Megaquake' advisory in Japan after magnitude-7.2 tremor off Hokkaido
+
+*2026-12-18 22:34*
+
+Officials say the chance of a magnitude-8 tremor occurring within one week has risen to 1 per cent following Friday's earthquake.
+
+標籤：Earthquakes
+
+
+---
+### 'Backbreaking work': Sydney underground train network celebrates 100 years
+
+*2026-12-18 22:04｜Shannon Corvo*
+
+The "massive engineering feat" constructed with horse and carts opened to low fanfare, but is now part of everyday life.
+
+標籤：History、Public Transport、Rail Transport Industry、Industrial Design、Human Interest
+
+
+---
+### Rex Wallman wants to know what happened to his sister 54 years ago
+
+*2026-12-18 22:03｜Bryn Wakefield*
+
+From builder to court advocate, a scared boy grew up and now he's the one asking questions about what happened to his sister.
+
+標籤：Courts、Missing Person
+
+
+---
 ### Hobart students pull invasive starfish from local waterway
 
 *2026-12-18 21:51｜Bec Pridham*
@@ -28,11 +78,11 @@ Fresh food that otherwise would go to waste because it cannot get to Woolworths 
 
 
 ---
-### Breaking: Luigi Mangione jailed for more than 35 years for stalking healthcare CEO
+### Luigi Mangione jailed for 35 years for stalking CEO before killing
 
 *2026-12-18 21:32｜Lauren Day*
 
-Luigi Mangione, the young American who rose to global infamy after he killed a health insurance executive on a New York footpath, is sentenced to more than 35 years' prison for stalking offences.
+Luigi Mangione, who rose to global infamy after he killed a health insurance executive on a New York footpath, is jailed for federal stalking offences but still faces a state murder trial next year.
 
 標籤：Homicide、Courts
 
@@ -58,7 +108,7 @@ The minister is accused of consulting only himself after releasing a two-page le
 
 
 ---
-### The cost of the Hobart stadium: The knowns and unknowns
+### The known and unknown costs of Hobart's stadium project
 
 *2026-12-18 21:09｜Adam Holmes*
 
@@ -168,7 +218,7 @@ The conviction of outspoken Vice-President Sara Duterte will have big consequenc
 
 
 ---
-### After decades of disbelief, ME/CFS has new numbers to back its case
+### 'Unbearable' illness doubted for decades has new data to back its case
 
 *2026-12-18 19:09｜Evan Young*
 
@@ -195,53 +245,3 @@ A five-month-old baby who was not given a CT scan at a regional Victorian hospit
 The Alan Jones trial across 82 days of hearings heard from five male complainants, who alleged indecent assault and sexual touching from the veteran broadcaster.
 
 標籤：Courts、Media Industry
-
-
----
-### The women who travel vast distances for pregnancy care, leaving kids behind
-
-*2026-12-18 19:07｜Brooke Fryer, Tahnee Jash, and Richard Mockler*
-
-For women in the most remote parts of the country, accessing pregnancy care can mean travelling hundreds of kilometres from home, often leaving family behind.
-
-標籤：Pregnancy and Childbirth、Rural and Remote Communities、Indigenous Australians
-
-
----
-### Justin Timberlake reveals he was sexually abused as a toddler
-
-*2026-12-18 18:58*
-
-The pop star tells a new documentary about his career that he was abused at a daycare centre when he was three years old.
-
-標籤：Child Sexual Abuse、Arts, Culture and Entertainment
-
-
----
-### ABC 50/50 quiz: Live Aid, Psycho, Medusa and dogs playing poker
-
-*2026-12-18 18:30｜Lincoln Archer*
-
-Each question in the ABC 50/50 quiz has only two options: one is right, the other is wrong. But be warned: we might try to trick you.
-
-標籤：Games
-
-
----
-### Moon landing technician too busy to notice 'one small step for man'
-
-*2026-12-18 18:30｜Brooke Chandler and Grace Crivellaro*
-
-One of the last living technicians of NASA's Apollo 11 mission says he was more impressed with the "out of this world" technology he was using than the moon landing itself.
-
-標籤：Space、History、Space Exploration、Technology
-
-
----
-### How the 'no-man's land' of airports influences our behaviour
-
-*2026-12-18 18:30｜Kellie Scott*
-
-Rude and frustrating behaviour that wouldn't normally fly in everyday life can seem rife in airports and on planes. And experts say there is a reason for that.
-
-標籤：Travel and Tourism

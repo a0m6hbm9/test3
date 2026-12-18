@@ -112,11 +112,23 @@
 
 
 ---
+### 馬六甲街地鋪火警疑涉拖把電線短路
+
+*2026-12-19 06:11｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/937b0fb1a9205fda1a56e4e820748763.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 馬六甲街有地鋪起火冒煙，消防懷疑拖把電線短路引致，沒人受傷或疏散。
+
+火警昨晚 (18日) 約 11時發生，消防接報到澳門國際中心的地鋪，店內閣樓房間有煙及少量明火，經開喉撲滅，交由警員及店鋪負責人跟進。 (何嘉敏 歐婉姍)
+
+
+---
 ### 中方堅決反對日通過新版安保三文件
 
 *2026-12-18 23:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fce3855e1051e50823d4b0f34e4c632c9.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ce3855e1051e50823d4b0f34e4c632c9.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 外交部發言人就日本政府通過新版“安保三文件”答記者問，指出日本將防衛費增幅提到戰後最高，強化進攻性軍事力量，以“安保”為幌子擴軍備武，嚴重背離日方承諾的“專守防衛”原則，嚴重違背日方應遵守的國際義務，嚴重挑戰戰後國際秩序，嚴重威脅地區和平穩定。相關文件還罔顧事實，炒作所謂“中國威脅”，妄稱中國為“最大戰略挑戰”，中方強烈不滿、堅決反對，已向日方提出嚴正交涉。
 
@@ -238,13 +250,13 @@
 
 *2026-12-18 23:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3239846d3b0bafd2238500960c496b72.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3239846d3b0bafd2238500960c496b72.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe94df3fd90144b81c1e9112657d578ee.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e94df3fd90144b81c1e9112657d578ee.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb8d3bbebca5fc8039f0bebbd3b8862fc.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b8d3bbebca5fc8039f0bebbd3b8862fc.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F31855f40f698eef3c12d5dc7beafdf25.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/31855f40f698eef3c12d5dc7beafdf25.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 澳門原創劇場 《崗頂望角》舉行開幕儀式及專場首演。
 
@@ -472,15 +484,15 @@
 
 *2026-12-18 19:01｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F282dd4366f4666ca5c801e749c8098b6.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/282dd4366f4666ca5c801e749c8098b6.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F43d14bce48b85a561c2df3425df5ef4d.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/43d14bce48b85a561c2df3425df5ef4d.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff9fa362cdfd91eda035259713c1ae42f.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f9fa362cdfd91eda035259713c1ae42f.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8dd4c2760d0360d4847d414634b0a5c3.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8dd4c2760d0360d4847d414634b0a5c3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1fc33b09122e649a209547b4916a108f.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1fc33b09122e649a209547b4916a108f.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 琴澳建築業技能培訓基地合作框架協議簽約暨聯合掛牌儀式在橫琴舉行，雙方將推進“一體化培訓、一次考核、結果互認”，為兩地建築從業人員跨境就業提供資質支撐。
 
@@ -592,23 +604,23 @@
 
 *2026-12-18 17:53｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7268f9ca97d6dc0416430f3234e62909.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7268f9ca97d6dc0416430f3234e62909.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6d4cf819ae884f08918b276046474e59.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6d4cf819ae884f08918b276046474e59.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F893c2466475d3fca77d966576f9b3e66.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/893c2466475d3fca77d966576f9b3e66.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5865b7ad42d8972beae91a36f2f24700.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5865b7ad42d8972beae91a36f2f24700.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5565ddc2c3d6ae91aafee68d495241a6.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5565ddc2c3d6ae91aafee68d495241a6.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F59281aa71755e8b3bb6e8d597e5f8352.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/59281aa71755e8b3bb6e8d597e5f8352.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F380e17ace60729058e1b4bb828f61b3e.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/380e17ace60729058e1b4bb828f61b3e.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0c47b0ddf6a7d15a9927234297f464b6.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0c47b0ddf6a7d15a9927234297f464b6.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb348abcd82cfb32f6e05d9da0fcc9a10.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b348abcd82cfb32f6e05d9da0fcc9a10.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 位於新城 A區東啟大廈 2樓的東啟圖書館啟用，社會文化司司長柯嵐主持開幕儀式。
 
@@ -704,7 +716,7 @@
 
 *2026-12-18 17:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2894823e727c657828bd9b250f0e5ee7.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2894823e727c657828bd9b250f0e5ee7.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 初級法院表示，關於嫌犯區錦新被起訴觸犯國安法等犯罪的案件，初級法院刑事法庭已於 11月 6日作出一審有罪裁判。檢察院及嫌犯區錦新分別就相關裁決向初級法院提起上訴。
 
@@ -729,13 +741,3 @@
 奧林匹克體育中心臨時停車場改建為多用途運動空間相關工作，預計明年開展。
 
 文化體育局回覆議員李靜儀書面質詢時指，相關運動空間計劃設置籃球場、五人足球場、匹克球場等，同時兼顧不同年齡層的需求，打造多元化的運動環境。又引述交通事務局表示，現時有多條巴士線及輕軌途經該區，並會針對大型活動加密班次，周邊已有黑橋街及松樹尾公共停車場，便利居民出行。
-
-
----
-### 11月綜合消費物價指數按年升1.49%
-
-*2026-12-18 16:51｜澳廣視 TDM（澳門廣播電視）*
-
-11月綜合消費物價指數按年上升1.49%，按月上升0.11%。
-
-統計暨普查局資料顯示，至今年11月為止的十二個月，綜合消費物價平均指數較一年前同期上升1.17%。食物及非酒精飲品大類的價格指數按年上升1.17%，主要是外出用膳及外賣收費上揚；汽油售價調升，亦帶動運輸大類錄得5.78%的升幅；而煙酒大類則下跌1.22%。

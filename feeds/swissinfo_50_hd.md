@@ -1,8 +1,34 @@
+### 美民主党新国会锁定AI监管　与川普科技政策分歧浮现
+
+*2026-12-18 21:50｜更新：2026-12-18 22:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570410.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿18日电） 美国联邦参议院民主党领袖舒默（Chuck Schumer）今天承诺，民主党将致力于降低一般美国民众的生活成本、遏止普遍不受欢迎的伊朗战争，并对人工智慧（AI）设下限制，同时公布新一届国会的施政优先事项。
+
+舒默与其他参议院民主党议员共同召开记者会表示：「再过16天，各位，这届国会就不再为川普工作，而是开始为美国人民工作。」
+
+他说：「我们将以一些简单且具实质影响力的法案展开新一届国会，这些法案应能迅速通过国会两院，向美国民众证明，我们有能力迅速交出成果。」
+
+舒默指出：「如果一项法案需要超过一句话才能向劳工家庭解释它能带来什么好处，那么这项法案就还没准备好。」
+
+他表示，民主党的主要目标包括降低生活成本、遏止贪腐、限制对伊朗的战争、推动美国移民暨海关执法局（ICE）非军事化，以及为人工智慧（AI）设立防护规范。他强调，AI监管「必须是我们的最高优先事项」。
+
+川普坚决捍卫对伊朗开战的决定，认为这是阻止德黑兰取得核武的必要措施，同时反对对AI发展施加限制。这些立场预料将使共和党政府与民主党在这些议题与其他政策上正面交锋。
+
+民主党在11月期中选举中于参众两院取得大幅优势，被视为选民对川普所属共和党的严厉打击。
+
+川普与副总统范斯（JD Vance）将选举失利归咎于伊朗战争不得民心。美国与以色列于2月底对伊朗发动战争，导致美国物价大幅上涨，尤其是燃料价格。（编译：徐睿承）
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
 ### 美参院通过跨党派农业法案　食品补助改革延后2年实施
 
 *2026-12-18 18:35｜更新：2026-12-18 19:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92570167.jpg%3Fver%3Da117a816&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92570167.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿18日电） 美国联邦参议院今天以压倒性票数通过一项跨党派农业法案，将农业相关计画延长5年，并将食品补助制度部分改革延后2年实施，以减轻低收入家庭负担。这项法案已送交总统川普签署。
 
@@ -30,7 +56,7 @@
 
 *2026-12-18 15:05｜更新：2026-12-18 15:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92569211.jpg%3Fver%3D971ab701&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92569211.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约18日电） 中国移民厨师梁杰财最近在纽约地铁遇害，引发社区强烈不满，北京当局也予以谴责，纽约今天起举行一系列梁杰财丧葬仪式，民众大排长龙进入殡仪馆，馆外则有人留下各式花束。
 
@@ -54,7 +80,7 @@
 
 以色列新总理：哈玛斯仍未瓦解 以军将续留加萨
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92568770.jpg%3Fver%3D26bc49a7&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92568770.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷18日电） 以色列新总理艾森科特（Gadi Eisenkot）今天表示，以军在「可预见的未来」将继续留在加萨，这场历时3年的大规模战争仍未实现瓦解哈玛斯（Hamas）的目标。
 

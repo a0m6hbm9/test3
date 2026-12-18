@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-18T21:46:09+00:00</updated>
+  <updated>2026-12-18T22:46:45+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO</title>
+    <updated>2026-12-18T22:41:40+00:00</updated>
+    <content type="html"><![CDATA[<p>The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.</summary>
+    <published>2026-12-18T22:41:40+00:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Britain can't be a 'museum state', says Burnham on Lords plans</title>
@@ -81,14 +91,14 @@
     <published>2026-12-18T19:55:02+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto</title>
-    <updated>2026-12-18T02:38:57+00:00</updated>
-    <content type="html"><![CDATA[<p>Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Grooming gangs made victims 'dig their own graves', inquiry told</title>
+    <updated>2026-12-18T22:46:45+00:00</updated>
+    <content type="html"><![CDATA[<p>Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.</summary>
-    <published>2026-12-18T02:38:57+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.</summary>
+    <published>2026-12-18T22:46:45+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss]]></id>
@@ -101,14 +111,14 @@
     <published>2026-12-18T21:45:15+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Justin Timberlake tells documentary he was abused as a toddler</title>
-    <updated>2026-12-18T12:49:23+00:00</updated>
-    <content type="html"><![CDATA[<p>A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Rihanna says her 'spirit just fell out of my body' during shooting at her house</title>
+    <updated>2026-12-18T20:23:54+00:00</updated>
+    <content type="html"><![CDATA[<p>In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.</summary>
-    <published>2026-12-18T12:49:23+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.</summary>
+    <published>2026-12-18T20:23:54+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss]]></id>
@@ -201,6 +211,16 @@
     <published>2026-12-18T13:55:05+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Justin Timberlake tells documentary he was abused as a toddler</title>
+    <updated>2026-12-18T12:49:23+00:00</updated>
+    <content type="html"><![CDATA[<p>A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.</summary>
+    <published>2026-12-18T12:49:23+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Fresh talks on future of Chagos Islands set for new year</title>
     <updated>2026-12-18T19:50:41+00:00</updated>
@@ -239,16 +259,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.</summary>
     <published>2026-12-18T10:22:03+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Huge demand for Grand Theft Auto VI drives up shop sales</title>
-    <updated>2026-12-18T10:28:56+00:00</updated>
-    <content type="html"><![CDATA[<p>Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.</summary>
-    <published>2026-12-18T10:28:56+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss]]></id>
@@ -301,6 +311,16 @@
     <published>2026-12-18T19:41:25+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Russell leads Bath to record away win at Newcastle</title>
+    <updated>2026-12-18T22:27:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.</summary>
+    <published>2026-12-18T22:27:36+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Nyoni - the teenage midfielder who saved Liverpool a fortune</title>
     <updated>2026-12-18T17:19:03+00:00</updated>
@@ -321,33 +341,13 @@
     <published>2026-12-18T20:14:31+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Diaz and Upamecano earn Bayern win over Werder Bremen</title>
-    <updated>2026-12-18T21:46:09+00:00</updated>
-    <content type="html"><![CDATA[<p>Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.</summary>
-    <published>2026-12-18T21:46:09+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Why Arsenal spent £850k to make Cushing head coach</title>
-    <updated>2026-12-18T17:00:07+00:00</updated>
-    <content type="html"><![CDATA[<p>Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.</summary>
-    <published>2026-12-18T17:00:07+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Debutant Coates, 20, beats two-time winner Wright</title>
+    <title>Van Gerwen through and Coates beats Wright</title>
     <updated>2026-12-18T21:14:45+00:00</updated>
-    <content type="html"><![CDATA[<p>Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.
+    <content type="html"><![CDATA[<p>Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.</summary>
+    <summary>Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.</summary>
     <published>2026-12-18T21:14:45+00:00</published>
   </entry>
 </feed>
