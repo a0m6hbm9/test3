@@ -24,7 +24,7 @@ Concerns had been raised by relatives about the welfare of the 82-year-old Briti
 ---
 ### Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride
 
-*2026-12-18 20:00*
+*2026-12-18 21:12*
 
 Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.
 
@@ -256,7 +256,7 @@ Arsenal Women appoint Nick Cushing as their new head coach after buying out his 
 ---
 ### Debutant Coates, 20, beats two-time winner Wright
 
-*2026-12-18 18:26*
+*2026-12-18 21:14*
 
 Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.
 

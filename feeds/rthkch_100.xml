@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-19T04:11:00+08:00</updated>
+  <updated>2026-12-19T04:52:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,27 @@
   <icon>https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882104-20261219.htm</id>
+    <title>塞爾維亞軍工廠爆炸事故增至16人死亡</title>
+    <updated>2026-12-19T04:52:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>2026-12-19 HKT 04:52
+</p>
+<p align="center"><img alt="居民在修復因爆炸受損的房屋。（路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882104_1_20261219014114.jpg&q=75"/>
+</p>
+<p align="center"><em>居民在修復因爆炸受損的房屋。（路透社）</em>
+</p>
+<p>塞爾維亞內務部表示，首都貝爾格萊德附近巴里奇地區軍工廠爆炸事故增至16人死亡，遇難者包括一名消防救援人員和15名民眾。 位於貝爾格萊德西南郊巴里奇地區的「第一火花」軍工廠上星期六凌晨發生爆炸，現場明火在剛過去的星期三撲滅。當局說，爆炸造成超過1700人受傷，周邊居民被迫疏散，累計投入979名人員參與救援。 有關部門正協調事故善後工作，包括評估受損建築安全狀況、安置受災居民及保障疏散居民安全回家等。歐盟委員會主席馮德萊恩日前到訪塞爾維亞，宣布歐盟將調動6000萬歐元資金，幫助塞爾維亞展開災後恢復工作。 編輯︰張萬燕
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882104-20261219.htm"/>
+    <summary>塞爾維亞內務部表示，首都貝爾格萊德附近巴里奇地區軍工廠爆炸事故增至16人死亡，遇難者包括一名消防救援人員和15名民眾。 位於貝爾格萊德西南郊巴里奇地區的「第一火花」軍工廠上星期六凌晨發生爆炸，現場明火在剛過去的星期三撲滅。當局說，爆炸造成超...</summary>
+    <published>2026-12-19T04:52:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882103-20261219.htm</id>
     <title>王毅同塔吉克外長會談　稱願深化合作構建更緊密命運共同體</title>
-    <updated>2026-12-19T04:11:00+08:00</updated>
+    <updated>2026-12-18T20:11:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>王毅同塔吉克外長會談 稱願深化合作構建更緊密命運共同體
@@ -33,7 +51,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882102-20261219.htm</id>
     <title>克里米亞大橋遇襲後部分恢復通行</title>
-    <updated>2026-12-19T03:55:00+08:00</updated>
+    <updated>2026-12-18T19:55:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 03:55
@@ -91,7 +109,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882100-20261219.htm</id>
     <title>俄羅斯指日本正推進新一輪軍事化　稱會全面評估「安保三文件」</title>
-    <updated>2026-12-19T01:28:00+08:00</updated>
+    <updated>2026-12-18T17:28:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>俄羅斯指日本正推進新一輪軍事化 稱會全面評估「安保三文件」
@@ -1905,25 +1923,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1881976-20261218.htm"/>
     <summary>港股美國預託證券(ADR)個別發展。 滙控ADR較本港昨日收市價升逾1%。港交所及友邦ADR分別升逾0.4%及0.6%。 內銀股方面，工行靠穩，但建行偏軟。 小米、阿里巴巴及美團都下跌，但跌幅有限。 編輯：李意琴</summary>
     <published>2026-12-18T06:30:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1881975-20261218.htm</id>
-    <title>美元指數回軟　英倫銀行意外維持利率不變　英鎊表現波動</title>
-    <updated>2026-12-18T20:27:42.755392+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>美元指數回軟 英倫銀行意外維持利率不變 英鎊表現波動
-</p>
-<p>2026-12-18 HKT 06:29
-</p>
-<p align="center"><img alt="英倫銀行出乎意料維持利率不變，英鎊表現較波動。（新華社資料圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881975_1_20261218062008.jpg&q=75"/>
-</p>
-<p>英倫銀行出乎意料維持利率不變，英鎊表現較波動。（新華社資料圖片）
-</p>
-<p>美元指數由21個月高位回軟，較早時報106.05。 英倫銀行出乎意料維持利率不變，英鎊表現較波動，兌美元曾下跌0.6%，創20個月新低，但隨後轉升，最新報1.2774美元，上升約0.1%。 美元兌日圓跌0.4%，報161.52日圓。日本央行今日公布議息結果，預料會加息。 歐元兌美元上升0.55%，報1.072美元。 編輯：李意琴
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1881975-20261218.htm"/>
-    <summary>美元指數由21個月高位回軟，較早時報106.05。 英倫銀行出乎意料維持利率不變，英鎊表現較波動，兌美元曾下跌0.6%，創20個月新低，但隨後轉升，最新報1.2774美元，上升約0.1%。 美元兌日圓跌0.4%，報161.52日圓。日本央行...</summary>
-    <published>2026-12-18T06:29:00+08:00</published>
   </entry>
 </feed>

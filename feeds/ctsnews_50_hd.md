@@ -72,7 +72,7 @@
 
 CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610093087882.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610093087882.jpg&q=75"></div>
 
 標籤：日本、軍事、防衛
 
@@ -150,7 +150,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 嘉義國際管樂節「踩街嘉年華」12/19登場！ 49支隊伍走上嘉義市街頭
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F57%2F28%2F5e%2Ff9%2F57285ef973f5620eab99ddcd2fb56733.webp&q=1" alt="2025年踩街嘉年華。(圖/翻攝自 2026嘉義市國際管樂節官網)"></div><p align="center"><em>2025年踩街嘉年華。(圖/翻攝自 2026嘉義市國際管樂節官網)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F57%2F28%2F5e%2Ff9%2F57285ef973f5620eab99ddcd2fb56733.webp&q=75" alt="2025年踩街嘉年華。(圖/翻攝自 2026嘉義市國際管樂節官網)"></div><p align="center"><em>2025年踩街嘉年華。(圖/翻攝自 2026嘉義市國際管樂節官網)</em></p>
 
 「2026嘉義市國際管樂節」於今(18)日熱鬧展開，邀集國內外優秀團隊及音樂家帶來多元演出。而年度重頭戲「踩街嘉年華」將於明(19)日下午2時起正式登場，由49支隊伍吹著管樂、揮舞旗幟、變換隊形，走上嘉義市街頭！其中亮點包括日本八王子高校吹奏樂部將以百人大編制來嘉演出，帶來全日本金獎團隊的演奏與隊形變化。
 
@@ -192,9 +192,9 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 立委(眾)洪毓祥說：「如果普發1萬可以，為什麼普發2萬就不行，(政院)情勒立法院，綁架總預算，我也很明白國民黨怕被罵，怕流失選票。」普發1萬搶先過關，後續總預算怎麼審，朝野角力正要開始。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611183102653.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611183102653.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5b%2F0d%2F62%2F72%2F5b0d62720999b3f6921b0c70a88ec7eb.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5b%2F0d%2F62%2F72%2F5b0d62720999b3f6921b0c70a88ec7eb.webp&q=1"></div>
 
 標籤：立法院、三讀、總預算、財政部、普發
 
@@ -386,7 +386,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 鼓山輪渡站新貌！ 陳其邁卸任前巡禮 民眾搶簽名
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113547.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113547.jpg&q=75"></div>
 
 涉詐領助理費 彰化5連霸議員白玉如遭聲押
 
@@ -490,7 +490,7 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113619.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113619.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -600,7 +600,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113619.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113619.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113603.jpg&q=75"></div>
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-19T04:11:00+08:00</updated>
+  <updated>2026-12-19T04:52:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,27 @@
   <icon>https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882104-20261219.htm</id>
+    <title>塞爾維亞軍工廠爆炸事故增至16人死亡</title>
+    <updated>2026-12-19T04:52:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>2026-12-19 HKT 04:52
+</p>
+<p align="center"><img alt="居民在修復因爆炸受損的房屋。（路透社）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882104_1_20261219014114.jpg&q=75"/>
+</p>
+<p align="center"><em>居民在修復因爆炸受損的房屋。（路透社）</em>
+</p>
+<p>塞爾維亞內務部表示，首都貝爾格萊德附近巴里奇地區軍工廠爆炸事故增至16人死亡，遇難者包括一名消防救援人員和15名民眾。 位於貝爾格萊德西南郊巴里奇地區的「第一火花」軍工廠上星期六凌晨發生爆炸，現場明火在剛過去的星期三撲滅。當局說，爆炸造成超過1700人受傷，周邊居民被迫疏散，累計投入979名人員參與救援。 有關部門正協調事故善後工作，包括評估受損建築安全狀況、安置受災居民及保障疏散居民安全回家等。歐盟委員會主席馮德萊恩日前到訪塞爾維亞，宣布歐盟將調動6000萬歐元資金，幫助塞爾維亞展開災後恢復工作。 編輯︰張萬燕
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882104-20261219.htm"/>
+    <summary>塞爾維亞內務部表示，首都貝爾格萊德附近巴里奇地區軍工廠爆炸事故增至16人死亡，遇難者包括一名消防救援人員和15名民眾。 位於貝爾格萊德西南郊巴里奇地區的「第一火花」軍工廠上星期六凌晨發生爆炸，現場明火在剛過去的星期三撲滅。當局說，爆炸造成超...</summary>
+    <published>2026-12-19T04:52:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882103-20261219.htm</id>
     <title>王毅同塔吉克外長會談　稱願深化合作構建更緊密命運共同體</title>
-    <updated>2026-12-19T04:11:00+08:00</updated>
+    <updated>2026-12-18T20:11:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>王毅同塔吉克外長會談 稱願深化合作構建更緊密命運共同體
@@ -33,7 +51,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882102-20261219.htm</id>
     <title>克里米亞大橋遇襲後部分恢復通行</title>
-    <updated>2026-12-19T03:55:00+08:00</updated>
+    <updated>2026-12-18T19:55:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>2026-12-19 HKT 03:55
@@ -91,7 +109,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882100-20261219.htm</id>
     <title>俄羅斯指日本正推進新一輪軍事化　稱會全面評估「安保三文件」</title>
-    <updated>2026-12-19T01:28:00+08:00</updated>
+    <updated>2026-12-18T17:28:00+00:00</updated>
     <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
 </p>
 <p>俄羅斯指日本正推進新一輪軍事化 稱會全面評估「安保三文件」
@@ -963,25 +981,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882046-20261218.htm"/>
     <summary>海關打擊在業務過程中提供侵權卡拉OK歌曲予顧客使用的違法活動中，拘捕3名男女。行動中檢獲19套預載有懷疑侵權卡拉OK歌曲的播放裝置、1台載有懷疑盜版電子遊戲的遊戲機和1批影音器材，估計市值共約60萬元。 海關早前根據情報分析，在版權擁有人協...</summary>
     <published>2026-12-18T15:25:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882043-20261218.htm</id>
-    <title>私隱專員公署：私隱條例修訂建議獲兩個諮詢委員會一致支持</title>
-    <updated>2026-12-18T20:27:42.755392+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>私隱專員公署：私隱條例修訂建議獲兩個諮詢委員會一致支持
-</p>
-<p>2026-12-18 HKT 15:18
-</p>
-<p align="center"><img alt="公署稱私隱條例修訂建議獲兩個諮詢委員會一致支持。（港台圖片）" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882043_1_20261218161517.jpg&q=75"/>
-</p>
-<p>公署稱私隱條例修訂建議獲兩個諮詢委員會一致支持。（港台圖片）
-</p>
-<p>個人資料私隱專員公署就建議修訂私隱條例，以應對個人資料私隱和安全挑戰的擬議方向，諮詢個人資料諮詢委員會及科技發展常務委員會，並獲兩個委員會一致支持。 有關修例的方向，包括設立強制性個人資料外洩通報機制、要求資料使用者制訂個人資料保留時限政策、直接規管資料處理者、引入行政罰款制度並加強條例下一些刑事罰則、規管自動化決策以及釐清個人資料的定義。 個人資料私隱專員鍾麗玲感謝兩個委員會委員提出的寶貴意見，並對有關建議表示支持。在制訂修例建議的具體細節時，會充分考慮各委員意見。她說，隨著數碼科技急速發展，全球各地的網絡攻擊風險加劇，加上香港近年的資料外洩事故個案不斷增加，在加強個人資料私隱保障及數據安全治理，完善監管機制，採取措施應對挑戰已是刻不容緩。 她相信有關修訂將有助進一步加強保障市民的個人資料私隱，減低資料外洩的風險。 編輯：黃佩珊
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882043-20261218.htm"/>
-    <summary>個人資料私隱專員公署就建議修訂私隱條例，以應對個人資料私隱和安全挑戰的擬議方向，諮詢個人資料諮詢委員會及科技發展常務委員會，並獲兩個委員會一致支持。 有關修例的方向，包括設立強制性個人資料外洩通報機制、要求資料使用者制訂個人資料保留時限政策...</summary>
-    <published>2026-12-18T15:18:00+08:00</published>
   </entry>
 </feed>

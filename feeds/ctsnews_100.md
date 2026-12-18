@@ -72,7 +72,7 @@
 
 CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610093087882.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610093087882.jpg&q=75"></div>
 
 標籤：日本、軍事、防衛
 
@@ -154,7 +154,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 「2026嘉義市國際管樂節」於今(18)日熱鬧展開，邀集國內外優秀團隊及音樂家帶來多元演出。而年度重頭戲「踩街嘉年華」將於明(19)日下午2時起正式登場，由49支隊伍吹著管樂、揮舞旗幟、變換隊形，走上嘉義市街頭！其中亮點包括日本八王子高校吹奏樂部將以百人大編制來嘉演出，帶來全日本金獎團隊的演奏與隊形變化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F81%2F47%2F97%2F2e%2F8147972ea32b466e337a02dae529936d.webp&q=75" alt="(圖/翻攝自 嘉義市政府文化局 臉書)"></div><p align="center"><em>(圖/翻攝自 嘉義市政府文化局 臉書)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F81%2F47%2F97%2F2e%2F8147972ea32b466e337a02dae529936d.webp&q=1" alt="(圖/翻攝自 嘉義市政府文化局 臉書)"></div><p align="center"><em>(圖/翻攝自 嘉義市政府文化局 臉書)</em></p>
 
 「2026嘉義市國際管樂節」將於12月18日至2027年1月1日熱鬧展開，今年以「全嘉一起飛，Let's Play in Chiayi」為主題，邀集來自11國的16組團隊及5位音樂大師參與，帶來吹奏樂、爵士樂及行進樂等多元演出。
 
@@ -166,7 +166,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109225.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611013096177.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611013096177.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610103088275.jpg&q=75"></div>
 
@@ -194,7 +194,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611183102653.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5b%2F0d%2F62%2F72%2F5b0d62720999b3f6921b0c70a88ec7eb.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5b%2F0d%2F62%2F72%2F5b0d62720999b3f6921b0c70a88ec7eb.webp&q=1"></div>
 
 標籤：立法院、三讀、總預算、財政部、普發
 
@@ -210,7 +210,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 冷空氣逐漸移動至台灣附近，中央氣象署指出，鋒面將於明(19)日晚間通過台灣，緊接著後方冷空氣南下，週日(20日)晚間至下週一(21日)清晨是這波冷空氣最低溫時段，中部以北低溫約11至12度，南部及東半部13至16度，澎湖16度，金門10度，馬祖9度。氣象署提醒，空曠地區受到輻射冷卻影響，氣溫可能更低來到10度以下。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdb%2F7d%2Fb2%2F66%2Fdb7db2667ee6171a03a32069e782047a.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdb%2F7d%2Fb2%2F66%2Fdb7db2667ee6171a03a32069e782047a.webp&q=75"></div>
 
 氣象署科長林伯東表示，明日鋒面逐漸接近，部分地區開始轉雨，白天北部、東半部地區及恆春半島有局部短暫陣雨，而其他地區亦有零星短暫陣雨。到了晚上鋒面逐漸通過，台灣各地都有降雨機會，中部以北地區可能出現較大雨勢。
 
@@ -344,7 +344,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113550.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113546.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113546.jpg&q=75"></div>
 
 標籤：公益、國票證券
 

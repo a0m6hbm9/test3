@@ -1,3 +1,73 @@
+### Former billionaire Nathan Tinkler's coal comeback rejected
+
+*2026-12-18 21:15｜Alex Turner-Cohen*
+
+Nathan Tinkler's plans to buy back in to a Hunter Valley mining project have been thwarted, but another potential buyer is circling.
+
+標籤：Coal
+
+
+---
+### Qld health minister accused of being 'tricky' on voluntary assisted dying review
+
+*2026-12-18 21:09｜Janelle Miles*
+
+The minister is accused of consulting only himself after releasing a two-page letter to the Clerk of Parliament on his review of the legislation.
+
+標籤：Euthanasia、State and Territory Government
+
+
+---
+### The cost of the Hobart stadium: The knowns and unknowns
+
+*2026-12-18 21:09｜Adam Holmes*
+
+Hobart's Macquarie Point stadium contract has been signed, but there are still plenty of unknowns over funding, interest and the broader impact.
+
+標籤：Infrastructure、State and Territory Government
+
+
+---
+### Gun control row rumbles on despite royal commission vindicating PM's stance
+
+*2026-12-18 21:09｜Jake Evans*
+
+A stalled gun buyback scheme introduced in the wake of last year's terror attack at Bondi has been supported by royal commissioner Virginia Bell, who offered pointed remarks for critics.
+
+標籤：Royal Commissions、Gun Control、Federal Government、Government and Politics、Federal Parliament、Terrorism
+
+
+---
+### LNP's 'code' to One Nation voters dressed up as community consultation
+
+*2026-12-18 21:06｜Alex Brewster*
+
+A proposal to rename K'gari may have exposed a Queensland LNP government keen to head off One Nation, writes Alex Brewster.
+
+標籤：State and Territory Government
+
+
+---
+### Canberrans are being generous ahead of holidays despite rising costs
+
+*2026-12-18 21:06｜Annabel Whitehouse*
+
+With soaring cost of living engulfing the ACT, many charities are struggling to meet the demand of those in need during the holidays, but insist Canberrans are still being generous this festive season.
+
+標籤：Charities、Cost of Living、Christmas
+
+
+---
+### Rubbish strike to hit bin collections across Victoria ahead of Christmas
+
+*2026-12-18 20:59｜Danielle Pope*
+
+Hundreds of Cleanaway workers are expected to walk off the job on Monday morning, throwing bin collection into chaos.
+
+標籤：Industrial Relations、Wages and Benefits、Recycling and Waste Management、Unions
+
+
+---
 ### Murdered NSW woman's loved ones question slow police response
 
 *2026-12-18 20:30｜Hannah Ross*
@@ -175,73 +245,3 @@ The Vue de monde founder upped stumps in Melbourne to start again in Byron Bay, 
 After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.
 
 標籤：Nuclear Weapons、International Organisations、World Politics
-
-
----
-### As Australia reckons with antisemitism, the political fallout continues
-
-*2026-12-18 18:00｜Clare Armstrong*
-
-Last December, Anthony Albanese didn't want a royal commission. Now the opposition is the one finding fault. Can the parties find any unity on the issue of antisemitism?
-
-標籤：Royal Commissions、Government and Politics
-
-
----
-### Survivors, families hope royal commission findings steer Australia forward
-
-*2026-12-18 18:00*
-
-Rabbi Yehoram Ulman has shared the prayer he has for his grandson, whose father was killed during the Bondi terror attack.
-
-標籤：Royal Commissions、Terrorism、Religion、Judaism
-
-
----
-### Security veterans reject Bondi inquiry's 'no intelligence failure'
-
-*2026-12-18 18:00｜Olivia Caisley*
-
-Former national security and policing leaders challenge the royal commission's finding that an intelligence failure did not stop agencies from preventing the massacre, branding the verdict "mystifying".
-
-標籤：Security Intelligence、Terrorism、Police、Royal Commissions、Federal Government
-
-
----
-### UK PM Burnham denies rift with King Charles over House of Lords overhaul
-
-*2026-12-18 16:21*
-
-In a rare intervention, Buckingham Palace has raised concerns over Andy Burnham's plan to replace the unelected House of Lords with an elected body before the next election.
-
-標籤：World Politics、Royalty
-
-
----
-### Ukraine targets Crimean bridge, one week before Christmas ceasefire
-
-*2026-12-18 11:46*
-
-Crimea's Moscow-installed governor says Ukraine has attacked the Kerch Bridge, which links the Russian-annexed Crimean Peninsula to mainland Russia.
-
-標籤：Unrest, Conflict and War
-
-
----
-### Parklands protesters promise to return 'with a vengeance'
-
-*2026-12-18 10:34*
-
-More than a thousand people opposed to the cutting down of trees in Adelaide's parklands gather on the steps of SA parliament, with the city's parklands association saying the movement is "not going away".
-
-標籤：Urban Development and Planning、Environmental Policy、Golf
-
-
----
-### Kiwi tail's awkward shapes enough to heap more pain on Aussie bowlers
-
-*2026-12-18 09:04｜Russell Jackson*
-
-Australia looked to be having a rare genuinely good day in Adelaide before some new but strangely familiar foes brought them to heel.
-
-標籤：Cricket、Sport

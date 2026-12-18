@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T20:30:00+00:00</updated>
+  <updated>2026-12-18T21:15:31+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,116 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/dartbrook-mine-liquidated-creditors-reject-tinkler-rescue-bid/107500878</id>
+    <title>Former billionaire Nathan Tinkler's coal comeback rejected</title>
+    <updated>2026-12-18T21:15:31+00:00</updated>
+    <author>
+      <name>Alex Turner-Cohen</name>
+    </author>
+    <content type="html"><![CDATA[<p>Nathan Tinkler's plans to buy back in to a Hunter Valley mining project have been thwarted, but another potential buyer is circling.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/dartbrook-mine-liquidated-creditors-reject-tinkler-rescue-bid/107500878"/>
+    <summary>Nathan Tinkler's plans to buy back in to a Hunter Valley mining project have been thwarted, but another potential buyer is circling.</summary>
+    <category term="Coal"/>
+    <published>2026-12-18T21:15:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/qld-voluntary-assisted-dying-review/107517824</id>
+    <title>Qld health minister accused of being 'tricky' on voluntary assisted dying review</title>
+    <updated>2026-12-18T21:09:53+00:00</updated>
+    <author>
+      <name>Janelle Miles</name>
+    </author>
+    <content type="html"><![CDATA[<p>The minister is accused of consulting only himself after releasing a two-page letter to the Clerk of Parliament on his review of the legislation.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/qld-voluntary-assisted-dying-review/107517824"/>
+    <summary>The minister is accused of consulting only himself after releasing a two-page letter to the Clerk of Parliament on his review of the legislation.</summary>
+    <category term="Euthanasia"/>
+    <category term="State and Territory Government"/>
+    <published>2026-12-18T21:09:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/macquarie-point-stadium-costs-what-we-know/107515808</id>
+    <title>The cost of the Hobart stadium: The knowns and unknowns</title>
+    <updated>2026-12-18T21:09:45+00:00</updated>
+    <author>
+      <name>Adam Holmes</name>
+    </author>
+    <content type="html"><![CDATA[<p>Hobart's Macquarie Point stadium contract has been signed, but there are still plenty of unknowns over funding, interest and the broader impact.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/macquarie-point-stadium-costs-what-we-know/107515808"/>
+    <summary>Hobart's Macquarie Point stadium contract has been signed, but there are still plenty of unknowns over funding, interest and the broader impact.</summary>
+    <category term="Infrastructure"/>
+    <category term="State and Territory Government"/>
+    <published>2026-12-18T21:09:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/royal-commission-vindicates-albanese-gun-buyback-push/107517144</id>
+    <title>Gun control row rumbles on despite royal commission vindicating PM's stance</title>
+    <updated>2026-12-18T21:09:19+00:00</updated>
+    <author>
+      <name>Jake Evans</name>
+    </author>
+    <content type="html"><![CDATA[<p>A stalled gun buyback scheme introduced in the wake of last year's terror attack at Bondi has been supported by royal commissioner Virginia Bell, who offered pointed remarks for critics.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/royal-commission-vindicates-albanese-gun-buyback-push/107517144"/>
+    <summary>A stalled gun buyback scheme introduced in the wake of last year's terror attack at Bondi has been supported by royal commissioner Virginia Bell, who offered pointed remarks for critics.</summary>
+    <category term="Royal Commissions"/>
+    <category term="Gun Control"/>
+    <category term="Federal Government"/>
+    <category term="Government and Politics"/>
+    <category term="Federal Parliament"/>
+    <category term="Terrorism"/>
+    <published>2026-12-18T21:09:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/kgari-fraser-island-naming-lnp-one-nation-voters/107512052</id>
+    <title>LNP's 'code' to One Nation voters dressed up as community consultation</title>
+    <updated>2026-12-18T21:06:55+00:00</updated>
+    <author>
+      <name>Alex Brewster</name>
+    </author>
+    <content type="html"><![CDATA[<p>A proposal to rename K'gari may have exposed a Queensland LNP government keen to head off One Nation, writes Alex Brewster.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/kgari-fraser-island-naming-lnp-one-nation-voters/107512052"/>
+    <summary>A proposal to rename K'gari may have exposed a Queensland LNP government keen to head off One Nation, writes Alex Brewster.</summary>
+    <category term="State and Territory Government"/>
+    <published>2026-12-18T21:06:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/rampant-cost-of-living-creating-higher-demand-for-act-charities/107484644</id>
+    <title>Canberrans are being generous ahead of holidays despite rising costs</title>
+    <updated>2026-12-18T21:06:31+00:00</updated>
+    <author>
+      <name>Annabel Whitehouse</name>
+    </author>
+    <content type="html"><![CDATA[<p>With soaring cost of living engulfing the ACT, many charities are struggling to meet the demand of those in need during the holidays, but insist Canberrans are still being generous this festive season.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/rampant-cost-of-living-creating-higher-demand-for-act-charities/107484644"/>
+    <summary>With soaring cost of living engulfing the ACT, many charities are struggling to meet the demand of those in need during the holidays, but insist Canberrans are still being generous this festive season.</summary>
+    <category term="Charities"/>
+    <category term="Cost of Living"/>
+    <category term="Christmas"/>
+    <published>2026-12-18T21:06:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/cleanaway-rubbish-strike-to-hit-bin-collections/107372064</id>
+    <title>Rubbish strike to hit bin collections across Victoria ahead of Christmas</title>
+    <updated>2026-12-18T20:59:42+00:00</updated>
+    <author>
+      <name>Danielle Pope</name>
+    </author>
+    <content type="html"><![CDATA[<p>Hundreds of Cleanaway workers are expected to walk off the job on Monday morning, throwing bin collection into chaos.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/cleanaway-rubbish-strike-to-hit-bin-collections/107372064"/>
+    <summary>Hundreds of Cleanaway workers are expected to walk off the job on Monday morning, throwing bin collection into chaos.</summary>
+    <category term="Industrial Relations"/>
+    <category term="Wages and Benefits"/>
+    <category term="Recycling and Waste Management"/>
+    <category term="Unions"/>
+    <published>2026-12-18T20:59:42+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/murder-sentence-as-pressure-mounts-for-critical-incident-answers/107484040</id>
     <title>Murdered NSW woman's loved ones question slow police response</title>
@@ -280,103 +390,5 @@
     <category term="International Organisations"/>
     <category term="World Politics"/>
     <published>2026-12-18T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/bondi-and-royal-commission-upended-australian-politics/107518812</id>
-    <title>As Australia reckons with antisemitism, the political fallout continues</title>
-    <updated>2026-12-18T18:00:00+00:00</updated>
-    <author>
-      <name>Clare Armstrong</name>
-    </author>
-    <content type="html"><![CDATA[<p>Last December, Anthony Albanese didn't want a royal commission. Now the opposition is the one finding fault. Can the parties find any unity on the issue of antisemitism?
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/bondi-and-royal-commission-upended-australian-politics/107518812"/>
-    <summary>Last December, Anthony Albanese didn't want a royal commission. Now the opposition is the one finding fault. Can the parties find any unity on the issue of antisemitism?</summary>
-    <category term="Royal Commissions"/>
-    <category term="Government and Politics"/>
-    <published>2026-12-18T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/antisemitism-royal-commission-survivors-family-react/107519030</id>
-    <title>Survivors, families hope royal commission findings steer Australia forward</title>
-    <updated>2026-12-18T18:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Rabbi Yehoram Ulman has shared the prayer he has for his grandson, whose father was killed during the Bondi terror attack.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/antisemitism-royal-commission-survivors-family-react/107519030"/>
-    <summary>Rabbi Yehoram Ulman has shared the prayer he has for his grandson, whose father was killed during the Bondi terror attack.</summary>
-    <category term="Royal Commissions"/>
-    <category term="Terrorism"/>
-    <category term="Religion"/>
-    <category term="Judaism"/>
-    <published>2026-12-18T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772</id>
-    <title>Security veterans reject Bondi inquiry's 'no intelligence failure'</title>
-    <updated>2026-12-18T18:00:00+00:00</updated>
-    <author>
-      <name>Olivia Caisley</name>
-    </author>
-    <content type="html"><![CDATA[<p>Former national security and policing leaders challenge the royal commission's finding that an intelligence failure did not stop agencies from preventing the massacre, branding the verdict "mystifying".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772"/>
-    <summary>Former national security and policing leaders challenge the royal commission's finding that an intelligence failure did not stop agencies from preventing the massacre, branding the verdict "mystifying".</summary>
-    <category term="Security Intelligence"/>
-    <category term="Terrorism"/>
-    <category term="Police"/>
-    <category term="Royal Commissions"/>
-    <category term="Federal Government"/>
-    <published>2026-12-18T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/andy-burnham-denies-rift-with-king-charles/107519446</id>
-    <title>UK PM Burnham denies rift with King Charles over House of Lords overhaul</title>
-    <updated>2026-12-18T16:21:26+00:00</updated>
-    <content type="html"><![CDATA[<p>In a rare intervention, Buckingham Palace has raised concerns over Andy Burnham's plan to replace the unelected House of Lords with an elected body before the next election.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/andy-burnham-denies-rift-with-king-charles/107519446"/>
-    <summary>In a rare intervention, Buckingham Palace has raised concerns over Andy Burnham's plan to replace the unelected House of Lords with an elected body before the next election.</summary>
-    <category term="World Politics"/>
-    <category term="Royalty"/>
-    <published>2026-12-18T16:21:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/ukraine-strikes-crimean-bridge-according-to-russian-officials/107519126</id>
-    <title>Ukraine targets Crimean bridge, one week before Christmas ceasefire</title>
-    <updated>2026-12-18T11:46:47+00:00</updated>
-    <content type="html"><![CDATA[<p>Crimea's Moscow-installed governor says Ukraine has attacked the Kerch Bridge, which links the Russian-annexed Crimean Peninsula to mainland Russia.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/ukraine-strikes-crimean-bridge-according-to-russian-officials/107519126"/>
-    <summary>Crimea's Moscow-installed governor says Ukraine has attacked the Kerch Bridge, which links the Russian-annexed Crimean Peninsula to mainland Russia.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-18T11:46:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/parklands-protesters-gather-on-steps-of-sa-parliament/107519032</id>
-    <title>Parklands protesters promise to return 'with a vengeance'</title>
-    <updated>2026-12-18T10:34:37+00:00</updated>
-    <content type="html"><![CDATA[<p>More than a thousand people opposed to the cutting down of trees in Adelaide's parklands gather on the steps of SA parliament, with the city's parklands association saying the movement is "not going away".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/parklands-protesters-gather-on-steps-of-sa-parliament/107519032"/>
-    <summary>More than a thousand people opposed to the cutting down of trees in Adelaide's parklands gather on the steps of SA parliament, with the city's parklands association saying the movement is "not going away".</summary>
-    <category term="Urban Development and Planning"/>
-    <category term="Environmental Policy"/>
-    <category term="Golf"/>
-    <published>2026-12-18T10:34:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/duffy-smith-nz-partnership-hurts-australia-day-two-adelaide-test/107519038</id>
-    <title>Kiwi tail's awkward shapes enough to heap more pain on Aussie bowlers</title>
-    <updated>2026-12-18T09:04:02+00:00</updated>
-    <author>
-      <name>Russell Jackson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australia looked to be having a rare genuinely good day in Adelaide before some new but strangely familiar foes brought them to heel.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/duffy-smith-nz-partnership-hurts-australia-day-two-adelaide-test/107519038"/>
-    <summary>Australia looked to be having a rare genuinely good day in Adelaide before some new but strangely familiar foes brought them to heel.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-18T09:04:02+00:00</published>
   </entry>
 </feed>
