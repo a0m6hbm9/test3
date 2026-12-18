@@ -2448,6 +2448,8 @@ English Premier League
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
 ---
 
 ---
@@ -2508,6 +2510,8 @@ BTS的知名度，早已不限于K-pop圈。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
 ---
 
 ---
@@ -2555,6 +2559,8 @@ BTS的知名度，早已不限于K-pop圈。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F22%2F20260422_ent_darren-wang-muxuan.jpg%3Fitok%3DMohFPy0z&q=75" alt="王大陆和女友找黑白两道查个资，各被判监6个月！"></div><p align="center"><em>王大陆和女友找黑白两道查个资，各被判监6个月！</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -2605,6 +2611,8 @@ BTS的知名度，早已不限于K-pop圈。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F17%2F20251017_ent_rong-zishan-5.jpg%3Fitok%3DWfFv9ThS&q=75" alt="《隐秘的角落》荣梓杉遭控劈腿施暴 与前女友现身警局"></div><p align="center"><em>《隐秘的角落》荣梓杉遭控劈腿施暴 与前女友现身警局</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -2686,6 +2694,8 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
 ---
 
 ---
@@ -2754,6 +2764,8 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
 ---
 
 ---
@@ -2808,6 +2820,8 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
 ---
 
 ---
@@ -2858,6 +2872,8 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
 ---
 
 ---
@@ -2907,6 +2923,8 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F09%2F20260909_ent_harrypotter.jpg%3Fitok%3DCYT4Ofv6&q=75" alt="剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！"></div><p align="center"><em>剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -2964,6 +2982,8 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
 ---
 
 ---
@@ -3010,6 +3030,8 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
 ---
 
 ---
@@ -3055,6 +3077,8 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 日期： 12月20日（星期日） 时间： 11am-1pm（10.30am开始健身操） 地点： 新加坡海南会馆（47 Beach Rd, #06 01 Kheng Chiu Building, Singapore 189683） 入场免费
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -3115,6 +3139,8 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 今晚的醉花林，朱海君不仅将用她极具穿透力的金曲嗓音回报久等的歌迷，也将唱出历经风雨后，那份更加从容与坚定的生命力量。
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -3196,6 +3222,8 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
 ---
 
 ---
@@ -3248,9 +3276,11 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_03.jpg%3Fitok%3DAdP6hZIr&q=75" alt="BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地"></div><p align="center"><em>BTS主题活动12月登陆新加坡！Orchard Central、Clarke Quay Central变身打卡圣地</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=1200&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -3306,13 +3336,15 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F10%2F20261110_ls_bts-the-city-arirang-singapore_0.jpg%3Fitok%3D3AH1fshs&q=75" alt="BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看"></div><p align="center"><em>BTS旋风12月席卷狮城！无人机派对、烟花秀……全岛主题活动一次看</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=1200&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -3394,9 +3426,11 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/24/20261124_ls_travel_bts_arirang_mandai.jpg?w=1200&ssl=1&quality=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -3516,6 +3550,8 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
 ---
 
 ---
@@ -3580,6 +3616,8 @@ HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
 ---
 
 ---
@@ -3640,6 +3678,8 @@ HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
 ---
 
 ---
@@ -3693,6 +3733,8 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F02%2F20251202_ent_huayi2026.jpg%3Fitok%3DBAfLqHty&q=75" alt="华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！"></div><p align="center"><em>华艺节2026公布节目内容，插班生、黄宣、Crispy脆乐团、惘闻乐队轮番开唱！</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -3770,6 +3812,8 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
 ---
 
 ---
@@ -3842,6 +3886,8 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
 ---
 
 ---
@@ -3883,6 +3929,8 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ls_food_sea-coconut-longan-snow-fungus-and-lotus-seed-dessert-recipe.jpeg%3Fitok%3DGIrjlJ8B&q=75" alt="食谱：海底椰龙眼雪耳莲子"></div><p align="center"><em>食谱：海底椰龙眼雪耳莲子</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -3984,6 +4032,8 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
 ---
 
 ---
@@ -4041,6 +4091,8 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F26%2F20260829_ent_matyeung.jpg%3Fitok%3Dw0QbbgPE&q=75" alt="新婚、烧腊店遭查封、78岁岳母离世，杨明1个月内接连经历红白事！"></div><p align="center"><em>新婚、烧腊店遭查封、78岁岳母离世，杨明1个月内接连经历红白事！</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -4124,6 +4176,8 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
+
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
 
 圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
@@ -4197,6 +4251,8 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ls_bodysos_how-much-healthier-could-you-be-if-you-gave-up-chilli_01_0.png%3Fitok%3DasZL7SXu&q=75" alt="戒掉辣椒，能还你多少健康？"></div><p align="center"><em>戒掉辣椒，能还你多少健康？</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 
@@ -4273,6 +4329,8 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F22%2F20260522_ls_bodysos_when-my-idols-cannot-sing-anymore_01.jpg%3Fitok%3D7sUWjBfL&q=75" alt="我的偶像“不能唱了”……"></div><p align="center"><em>我的偶像“不能唱了”……</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797609310-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_ENT_Bestards"></div><p align="center"><em>20261218_ENT_Bestards</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F11%2Flunch-gogogo-indent_0.jpg%3Fitok%3DnA_UJXXs&q=75"></div>
 
 ---
 

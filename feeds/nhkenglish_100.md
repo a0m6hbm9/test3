@@ -2,7 +2,7 @@
 
 *2026-12-19 01:38*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94106_E0000291620_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94106_E0000291549_L.jpg?w=800&ssl=1&quality=75"></div>
 
 JMA large quake advisory
 
@@ -16,7 +16,7 @@ The Japan Meteorological Agency says the possibility of a large earthquake has i
 
 *2026-12-18 22:16*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de94028_E0000291549_L.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de94028_E0000291620_L.jpg?w=800&ssl=1&quality=75"></div>
 
 The Japan Meteorological Agency says a magnitude 7.2 earthquake struck off eastern Hokkaido at around 9:55 p.m. on Friday. It measured upper 5 on the Japanese intensity scale of 0 to 7 in the hardest-hit areas.
 

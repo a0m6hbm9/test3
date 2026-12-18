@@ -184,7 +184,7 @@
 
 他强调，公众必须保持警惕，但企业和公共机构也须负起责任妥善保护公众交托的个人资料。他也呼吁公众与亲友分享这些防诈信息。如果公众不确定对方是否骗子，可在回复信息或付款前，拨打ScamShield反诈热线1799查明真伪。
 
-<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/be94a714d143763959b044e3c634d27ca50c0bf519cc9ebacbe455e66b5d4217?w=800&ssl=1&quality=25"></div>
+<div align="center"><img src="https://i3.wp.com/cassette.sphdigital.com.sg/image/zaobao/be94a714d143763959b044e3c634d27ca50c0bf519cc9ebacbe455e66b5d4217?w=800&ssl=1&quality=20"></div>
 
 陈杰豪提醒公众，接到涉及个人资料、交易或付款的要求时，应通过官方渠道独立核实，不要直接点击信息中的链接，也切勿拨打对方提供的电话号码。
 

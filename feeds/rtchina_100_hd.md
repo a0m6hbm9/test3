@@ -858,7 +858,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 俄罗斯提议与美国共同设立一支用于乌克兰重建的投资基金。这一提议背后有着战略考量。然而，鉴于俄罗斯资产遭到冻结以及西方实施的制裁，这项提议可能成为一个让莫斯科付出高昂代价的陷阱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b23eeabaa1183784c0a4e66.png&q=75" alt="莫斯科向华盛顿提出共同重建乌克兰"></div><p align="center"><em>莫斯科向华盛顿提出共同重建乌克兰</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b23eeabaa1183784c0a4e66.png?w=1200&ssl=1&quality=75" alt="莫斯科向华盛顿提出共同重建乌克兰"></div><p align="center"><em>莫斯科向华盛顿提出共同重建乌克兰</em></p>
 
 在佛罗里达州举行的二十国集团（G20）峰会期间，俄罗斯直接投资基金负责人、俄罗斯总统特别代表基里尔·德米特里耶夫向华盛顿提出了一项值得关注的建议。俄罗斯和美国可以共同设立一支投资基金，在军事行动结束后，重建乌克兰战争波及的地区，包括该国东部和西部地区。
 
@@ -1254,7 +1254,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 渥太华计划首次建立自己的对外情报体系，并加强情报工作的独立性。在加拿大将俄罗斯视为安全威胁之际，莫斯科警告加拿大政府的对抗性政策可能带来的后果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22b96d9d546d64870c5178.png&q=75" alt="加拿大扩建对外情报体系——剑指俄罗斯？"></div><p align="center"><em>加拿大扩建对外情报体系——剑指俄罗斯？</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22b96d9d546d64870c5178.png?w=1200&ssl=1&quality=75" alt="加拿大扩建对外情报体系——剑指俄罗斯？"></div><p align="center"><em>加拿大扩建对外情报体系——剑指俄罗斯？</em></p>
 
 加拿大希望今后能够更加独立地搜集有关外国政治、经济和地缘政治发展的情报。加拿大总理马克·卡尼宣布，将扩大本国的对外情报搜集能力。相关能力最初将在加拿大国内情报机构——加拿大安全情报局内部发展。从长远来看，这可能演变为一个仿照美国中央情报局或英国军情六处建立的独立机构。
 

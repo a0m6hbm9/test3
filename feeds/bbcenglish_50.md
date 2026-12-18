@@ -22,27 +22,11 @@ Concerns had been raised by relatives about the welfare of the 82-year-old Briti
 
 
 ---
-### Trump says he has 'nothing to hide' after Congress overrides Epstein files veto
-
-*2026-12-18 16:43*
-
-The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal "attack".
-
-
----
-### Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down
+### Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto
 
 *2026-12-18 02:38*
 
 Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.
-
-
----
-### Schoolgirl from viral BBC clip now senior lawyer with an OBE
-
-*2026-12-18 12:28*
-
-Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.
 
 
 ---
@@ -54,11 +38,19 @@ Train services were temporarily suspended, Russia's transport ministry said, but
 
 
 ---
-### Huge demand for Grand Theft Auto VI drives up shop sales
+### Schoolgirl from viral BBC clip now senior lawyer with an OBE
 
-*2026-12-18 10:28*
+*2026-12-18 12:28*
 
-Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.
+Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.
+
+
+---
+### Glasgow Carnival evacuated after people injured on ride
+
+*2026-12-18 17:39*
+
+Police said people had been asked to leave the Scottish Event Campus to allow emergency services access.
 
 
 ---
@@ -67,6 +59,22 @@ Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% 
 *2026-12-18 12:49*
 
 A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
+
+
+---
+### Huge demand for Grand Theft Auto VI drives up shop sales
+
+*2026-12-18 10:28*
+
+Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.
+
+
+---
+### Afghan men jailed for train sex attack on girl, 14
+
+*2026-12-18 17:45*
+
+Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.
 
 
 ---
@@ -182,14 +190,6 @@ The studio's boss Hakan Abrak said the game will be a continuation of First Ligh
 
 
 ---
-### 'Cult' priest who abused congregation members jailed
-
-*2026-12-18 13:55*
-
-Chris Brain was convicted of rape and indecent assaults against 11 women in his congregation.
-
-
----
 ### Download now
 
 *2025-04-30 14:04*
@@ -214,6 +214,22 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
+### Why Arsenal spent £850k to make Cushing head coach
+
+*2026-12-18 17:00*
+
+Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.
+
+
+---
+### Nyoni - the teenage midfielder who saved Liverpool a fortune
+
+*2026-12-18 17:19*
+
+Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the "perfect goal" and working under Andoni Iraola.
+
+
+---
 ### Football regulator opens investigation into Hull City
 
 *2026-12-18 16:40*
@@ -224,25 +240,9 @@ The independent football regulator begins an investigation into a potential brea
 ---
 ### Debutant Coates, 20, beats two-time winner Wright
 
-*2026-12-18 16:31*
+*2026-12-18 17:26*
 
 Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.
-
-
----
-### Pochettino happy with Rashford talks over nightclub appearance
-
-*2026-12-18 11:52*
-
-Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.
-
-
----
-### The vulnerability of Liverpool's new cult hero
-
-*2026-12-18 09:15*
-
-Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.
 
 
 ---
@@ -254,8 +254,8 @@ Ferrari fire Matteo Togninalli from his position as head of track engineering.
 
 
 ---
-### England full-back Furbank out with second head injury of season
+### 'Bring on relegation' - why some Man Utd fans want the drop
 
-*2026-12-18 14:01*
+*2026-12-18 08:13*
 
-Harelquins are without England full-back George Furbank because of a head injury, among this weekend's Prem teams.
+Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?

@@ -96,6 +96,48 @@ Déclaration conjointe de Downing Street et du Palais de l’Élysée.
 
 
 ---
+### 【錯誤】網傳移工失聯不算曠職、雇主不能解約的圖卡？不實說法！符合要件可終止契約
+
+*2026-12-19*
+
+原始謠傳版本： 並流傳這樣的圖卡： 查證解釋： 資料來源：勞動部 - 勞動部 - 勞動部勞動法令查詢系統 - 全國法規資料庫 - 勞動力發展署 - 延伸閱讀：
+
+（1）《勞基法》適用的勞工，不分國籍，無正當理由連續曠工三日，雇主得不經預告終止契約，並非自動被開除。（2）家庭看護工、家庭幫傭不適用《勞基法》，但依家事類勞動契約約定，無正當理由連續曠職三日以上，雇主也可不經預告終止契約。（3）終止契約、通報失聯及遞補是不同程序。不能把遞補等待期解讀成雇主不能解約。
+
+網傳圖卡稱「移工失聯不能解除契約」，還說台灣人曠職三天就會被開除。經查，產業移工與同樣適用《勞基法》的本國勞工，符合無正當理由曠工的要件時，雇主均可依法終止契約；家庭看護工、家庭幫傭則依勞動契約辦理。終止契約、通報失聯及申請遞補是不同程序，網傳說法錯誤。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjkRpeFBiN68B3Zopofz7DBPNZLwO_rQCMuqvavV0p_xhZVJ0Qe3RGgkMl-wdB3IFp4DdDSkOj5uR7zRG5ShyphenhyphenT695C7QWpJYHUNypkl1V5up84EvDoH8xj0vAKBeJeVoFBom-mVi3blYB31fYH9hqG46XbMKA18o8vdoT1odLAViC7-YgBaoqckFLH5S7Q%2Fs1600%2Fsocial-cover-1797612500916.png&q=75"></div>
+
+移工失聯不算曠職也不能解約，反觀本國勞工三天就被炒！勞動部這樣規定合理嗎？ #勞動部 #洪申翰 #移工 #勞基法 #勞工權益 #台灣新聞 #時事 #熱門話題 #社會新聞 #職場
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjYPvdwqgK6EuqGqNZKs8xbJdrY4i1kH6nTnxT_YIbC8zUgyIsyNJ8nv2hcG890JsGyuLOoB2tOoD6NvPr9B497ZWRLJ6HOZ9ufsW0p8gYV8kumhOHtX-E8a5EDH5rSpT_-DvQsaFVvBrf02ysS1q9bKoYFFPtYMl-xDGWZ53sG5sMuf80We9lYHLj92Ss%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-19%2520%25E5%2587%258C%25E6%2599%25A812.33.30-stamped.png&q=75"></div>
+
+網傳社群圖卡以勞動部長洪申翰的照片搭配文字，稱「移工失聯不能解除契約」，並把「失聯不算是曠職」歸為洪申翰的發言。勞動部在 ，。 （1）與同樣適用《勞基法》的本國勞工一樣，依 ，無正當理由連續曠工三日，或一個月內曠工達六日，雇主得不經預告終止契約。「得」是雇主可以依法終止，不是第三天一到就自動解僱。（2）家庭看護工、家庭幫傭不適用《勞基法》。勞動部指出，依家事類勞動契約約定，若無正當理由連續曠職三日以上，雇主得不經預告提前終止。個案仍須核對契約與缺勤事實，不能只憑暫時聯絡不上就認定已符合要件。 依 與，移工在應工作日連續曠職三日且失去聯繫，雇主應自符合要件的次日起三日內依法書面通報，聘僱許可則由主管機關依法處理。這是行政程序，不等於勞動契約自動終止。同法第 58 條另訂遞補條件。以家庭看護工在具備法定條件的情況下行蹤不明為例，通常須達一個月仍未查獲，才可依法申請遞補；這不是雇主須等一個月才能終止契約，也不宜把家庭看護工的遞補條件一概套到家庭幫傭。 針對同期討論的新北家庭幫傭爭議，勞動部 該案並非失聯，當時仍在勞資爭議處理中。這是對個案事實的說明，不是說移工無故缺勤都不算曠職，也不能據此認定圖卡所指是部長的原話。 網傳「移工失聯不能解除契約」的說法錯誤。符合要件時，雇主可依《勞基法》終止產業移工的契約，或依家事類勞動契約約定終止家事移工的契約。能不能終止契約，和主管機關何時廢止許可、雇主何時得申請遞補，應分開判斷。
+
+產業及家事移工發生曠職、行蹤不明等情形時，雇主可依適用法令或勞動契約行使終止權，並無「移工失聯一律不能解約」的規定
+
+曠職三日能否終止契約，差別在適用規範，不在國籍
+
+《勞動基準法》第 12 條第 1 項第 6 款
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgz14ay02TMLClNo5ThWIMXXG880bnmOMwJI160W5Pamsld6YXhMh82meHYl-KiiqWCf2BwxoBchSE4fDM4fx4w-TId81zJ-QVSIxKGKZhMJZ-gX_nqbqBHF5ahdpd4pl_O5g3EuB07snOcfFdPkztJrU-OlEN_KN9eGnQ3O-oZmKoWc3AF4J0R9qwk3Dw%2Fs1600%2F%25E9%2599%2584%25E5%259C%2596_-%25E9%2587%258D%25E8%25A6%2581%25E6%25BE%2584%25E6%25B8%2585%25E5%2585%25AC%25E5%2591%258A-%25E7%25B6%25B2%25E5%2582%25B3-%25E7%25A7%25BB%25E5%25B7%25A5%25E5%25A4%25B1%25E8%2581%25AF%25E9%259B%2587%25E4%25B8%25BB%25E4%25B8%258D%25E8%2583%25BD%25E8%25A7%25A3%25E9%2599%25A4%25E5%25A5%2591%25E7%25B4%2584-%25E5%258B%259E%25E5%258B%2595%25E9%2583%25A8%25E5%259A%25B4%25E6%25AD%25A3%25E6%25BE%2584%25E6%25B8%2585-%25E6%25AD%25A4%25E7%2582%25BA%25E9%258C%25AF%25E8%25AA%25A4%25E8%25A8%258A%25E6%2581%25AF-%25E9%259B%2587%25E4%25B8%25BB%25E4%25BE%259D%25E6%25B3%2595%25E5%258F%25AF%25E7%25B5%2582%25E6%25AD%25A2%25E5%258B%259E%25E5%258B%2595%25E5%25A5%2591%25E7%25B4%2584.png&q=75"></div>
+
+通報失聯、廢止聘僱許可與申請遞補，是不同程序
+
+《就業服務法》第 56 條、第 73 條
+
+新北家庭幫傭個案，不是所有失聯案件的通則
+
+12 月 18 日：移工失聯，雇主依法可終止勞動契約
+
+12 月 16 日：家庭幫傭個案及遞補空窗期說明
+
+【誤導】網傳勞動部「一站式服務」教壞移工？欺負雇主鼓勵逃跑？曲解描述！實為法令與權益講習
+
+【易誤解】網傳9名移工吸毒撥打1955拒離境？吃住全民買單？時序、細節皆與事實不符
+
+
+---
 ### 【誤導】長榮開通印度直航，桃園移民署擠滿辦簽證？偷開放印度移工？混淆航線開通與移工政策
 
 *2026-12-17*
@@ -4063,45 +4105,3 @@ Pneumonia of undetermined etiology - Russian Federation
 從「不良事件」，到「不良反應」或是「副作用」，必須經由科學證據或是專家判定
 
 【誤導】FDA敗訴？輝瑞被迫公開疫苗數據？副作用上千種？曲解不良事件通報
-
-
----
-### 【易誤解】親人過世有4筆錢可申請？5年後就不能再領？影片夾雜誤導資訊！出自內容農場頻道
-
-*2026-10-14*
-
-原始謠傳版本： 並在社群平台流傳： 查證解釋： 資料來源：Money 錢 - 旺得富 - 我的 E 政府 - 勞動部勞工保險局 - 勞動部勞工保險局 - 延伸閱讀：
-
-（1）網傳影片出自 YouTube 農場頻道，影片把勞保與國保的權益混為一談，又將同性質的津貼分開談論，容易造成誤解。 （2）建議民眾想了解「勞工過世有哪些錢可領」等相關議題，應直接洽詢勞保局，避免接收來路不明的資訊。
-
-網傳「親人過世 4 筆錢可領」的影片及訊息，內容聲稱在台灣，親人過世後有 4 筆錢可以領，但很多人會疏忽忘記，超過 5 年後就不能再領了。經查證，網傳影片出自 YouTube 農場頻道，影片提到勞工保險與國民年金保險中，有關喪葬津貼與遺屬年金等規定，內容雖有部分正確，但影片卻把同性質的補貼分開討論，又把不同性質的保險放在一起比較，民眾聽完只會更加混亂，並非優良的資訊獲取管道，建議民眾想了解勞工過世後有哪些津貼可領，應直接向勞保局詢問，避免在網路上接收來路不明的資訊，反而造成誤解。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhUnalkDmcOBxTubcql_3_mpOh80kCfLGPhZm5Y5qVjtUZBu10JOnGQV0kPWVRRrpYYHsyuGm3uc54Z3RjU2b5wapaB2SejlcIktOTb1RGuYOVLrKYVg3ZADCmQvbrLhmXUJZ6Z2Tb7TVyqC2mL1qZyEESexOlGR2g4V6sYfyY_pemgO0g9Cx7cgXLbtro%2Fs1600%2Fsocial-cover-1791969731174.png&q=75"></div>
-
-網傳親人過世有 4 筆錢 5 年內沒領就作廢？
-
-只有5年！親人走後這4筆錢沒領就作廢：最後一筆最多人不知道
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhjAGkP4RAqE7iAawr1ikGJZEdaSHiClDvnHgcn3loVuZMTvhFyJUcp80rJXIbxUasaT3bzuKSfsl10pwnVlMhbnDt4aJrYkWhS50hEbSr0IT0eyDv1hDgTdmoUjCWOyxig89Smf9vsRcXff72w0DAItKJ0VtpuL3Q3URLQNRBVHYShKuIN5TKYqWwzml0%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-MyGoPen 檢視網傳訊息所附連結，可以找到 YouTube 頻道「養生時光」於 2026 年 9 月 3 日發布的影片，經檢視後，確認即為網傳影片原始出處。「養生時光」屬於典型的農場頻道，自 2017 年 2 月 26 日創立以來，發布過 467 部影片，早期都是 AI 假醫生影片，近期則圍繞養生健康與退休規劃等議題，不過這些影片內容，並非完全正確，。 以「4 筆錢作廢、只有 5 年」等關鍵字進行搜索，可以找到雜誌於 2019 年 8 月 20 日發布的文章，提到勞工突然離世，家人有 4 筆錢可以擇領；於 2025 年 6 月 12 日也發布過類似的文章，提到勞工本人過世後，遺屬可以領 4 種津貼、補助及給付，且喪葬津貼要在死亡翌日起 5 年內提出申請。上述可知，有關「勞工過世有哪些津貼可領」的討論已流傳多年，；影片中提及的規定，也大多施行多年。傳言提到的 4 種津貼補助，分別為：（1）喪葬津貼、（2）遺屬年金、（3）遺屬津貼、（4）家屬死亡給付。第（1）筆錢（喪葬津貼）可參考「我的 E 政府」於 2024 年 12 月 19 日發布的文章，無論是勞保、國保還是農保，申請期限皆為自死亡翌日起 5 年內。至於給付標準，則依被保險人投保薪資、是否為職災、有無遺屬等因素而有所不同。 網傳影片提到的第（2）及（3）筆錢，應區分為國保及勞保 2 個不同類別，國保並沒有「遺屬津貼」，只有「遺屬年金」，相關規定可參考勞動部勞工保險局「」的請領資格說明；則有分遺屬年金跟遺屬津貼，在本人死亡給付中，應擇一領取。至於第（4）筆錢提到的「家屬死亡給付」，同樣是勞保有、國保沒有的制度，只要被保險人在保險期間，父母、配偶或子女死亡時，可以請領喪葬津貼，喪葬津貼與「本人死亡給付」相同，都是按其家屬死亡之當月（含）起前 6 個月之被保險人平均月投保薪資。上述可知，網傳影片內容長度將近 30 分鐘，提及的內容非但不會協助民眾釐清，反而是鬼打牆，把同類型的津貼混在一起，又把不同性質的保險一併討論，例如。總結來說，網傳影片是 YouTube 農場頻道，利用 AI 東拼西湊出來的資料，內容真假參雜，建議民眾想了解勞工過世後有哪些津貼可以請領，應直接洽詢勞保局，不要在網路上搜尋來路不明的影片，看完後反而有更多疑問，網傳訊息容易讓民眾誤解。
-
-且影片使用來源不明的畫面、AI 旁白配音，再搭配聳動標題，在中老年族群間散播恐慌，並非優質的資訊獲取管道
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiUHxZAu-7d-DfnBAU8AkULOZRGZ6tlUvPBynpzOeXQzpUeSWMPyEvNxpWJPIaMTn781DWbg8YjlksJJxz2byCdINIlWIyrJ-8RepqaB5A5CP0GdsPBcfuvCOdK0BKrxNOtNkdC1P0Zs2q26Xzx5nYpoztbUgvmMwzEefQtJD2GIUGcHZpdH72LtfzFpZ0%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-網傳影片只是將過去的報導，利用 AI 整理後製成影片，並非新內容
-
-《處理身後事，帶您看喪葬津貼及補助有哪些？》
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiPs7Mi5T-nKFwck0wlQIYoR1ua4KHeCNDryuxjOYTkDcNMrp7QQAvwbuF24oDenkRGW1eBf1KT8G9NY7BvS5XWSs-CcRrb-Z9V7x7hCrk54zMBf2RCQTZd1E3F1B9TGRp16TVWhc3lzJfLZZw-HDk8v7d_nsphwbPnHO8pa4tDyKJyy1OUvOXKaeF37Tg%2Fs1600%2Fimage.jpeg&q=75"></div>
-
-第（1）點跟第（4）點都是在談論喪葬津貼，第（2）點跟第（3）點須區分勞保與國保，不能混為一談
-
-辛苦一輩子，他擔心萬一突然離世，家人怎麼辦…？ 一張表 看懂「年金、津貼」，4 筆錢 親屬可擇領！
-
-勞工過世遺屬有4筆錢可領！「這1種」常忽略 2.4萬戶百萬退休金被充公
-
-處理身後事，帶您看喪葬津貼及補助有哪些？
-
-【錯誤】網傳銀行不會告訴你的3項資訊？開設聯名帳戶？農場頻道影片！內容多與台灣實際情況不符

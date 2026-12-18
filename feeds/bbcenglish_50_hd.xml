@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-18T16:43:38+00:00</updated>
+  <updated>2026-12-18T17:45:00+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -41,34 +41,14 @@
     <published>2026-12-18T16:29:25+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Trump says he has 'nothing to hide' after Congress overrides Epstein files veto</title>
-    <updated>2026-12-18T16:43:38+00:00</updated>
-    <content type="html"><![CDATA[<p>The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal "attack".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal "attack".</summary>
-    <published>2026-12-18T16:43:38+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down</title>
+    <title>Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto</title>
     <updated>2026-12-18T02:38:57+00:00</updated>
     <content type="html"><![CDATA[<p>Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.</summary>
     <published>2026-12-18T02:38:57+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Schoolgirl from viral BBC clip now senior lawyer with an OBE</title>
-    <updated>2026-12-18T12:28:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.</summary>
-    <published>2026-12-18T12:28:24+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss]]></id>
@@ -81,14 +61,24 @@
     <published>2026-12-18T15:16:26+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Huge demand for Grand Theft Auto VI drives up shop sales</title>
-    <updated>2026-12-18T10:28:56+00:00</updated>
-    <content type="html"><![CDATA[<p>Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Schoolgirl from viral BBC clip now senior lawyer with an OBE</title>
+    <updated>2026-12-18T12:28:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.</summary>
-    <published>2026-12-18T10:28:56+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.</summary>
+    <published>2026-12-18T12:28:24+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Glasgow Carnival evacuated after people injured on ride</title>
+    <updated>2026-12-18T17:39:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Police said people had been asked to leave the Scottish Event Campus to allow emergency services access.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Police said people had been asked to leave the Scottish Event Campus to allow emergency services access.</summary>
+    <published>2026-12-18T17:39:49+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss]]></id>
@@ -99,6 +89,26 @@
     <link href="https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.</summary>
     <published>2026-12-18T12:49:23+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Huge demand for Grand Theft Auto VI drives up shop sales</title>
+    <updated>2026-12-18T10:28:56+00:00</updated>
+    <content type="html"><![CDATA[<p>Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.</summary>
+    <published>2026-12-18T10:28:56+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Afghan men jailed for train sex attack on girl, 14</title>
+    <updated>2026-12-18T17:45:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.</summary>
+    <published>2026-12-18T17:45:00+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss]]></id>
@@ -241,16 +251,6 @@
     <published>2026-12-18T14:00:56+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cx4gnn7re64go?at_medium=RSS&at_campaign=rss]]></id>
-    <title>'Cult' priest who abused congregation members jailed</title>
-    <updated>2026-12-18T13:55:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Chris Brain was convicted of rape and indecent assaults against 11 women in his congregation.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cx4gnn7re64go?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Chris Brain was convicted of rape and indecent assaults against 11 women in his congregation.</summary>
-    <published>2026-12-18T13:55:05+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Download now</title>
     <updated>2025-04-30T14:04:28+00:00</updated>
@@ -281,6 +281,26 @@
     <published>2026-12-11T23:18:20+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Why Arsenal spent £850k to make Cushing head coach</title>
+    <updated>2026-12-18T17:00:07+00:00</updated>
+    <content type="html"><![CDATA[<p>Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.</summary>
+    <published>2026-12-18T17:00:07+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Nyoni - the teenage midfielder who saved Liverpool a fortune</title>
+    <updated>2026-12-18T17:19:03+00:00</updated>
+    <content type="html"><![CDATA[<p>Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the "perfect goal" and working under Andoni Iraola.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the "perfect goal" and working under Andoni Iraola.</summary>
+    <published>2026-12-18T17:19:03+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Football regulator opens investigation into Hull City</title>
     <updated>2026-12-18T16:40:25+00:00</updated>
@@ -293,32 +313,12 @@
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Debutant Coates, 20, beats two-time winner Wright</title>
-    <updated>2026-12-18T16:31:59+00:00</updated>
+    <updated>2026-12-18T17:26:57+00:00</updated>
     <content type="html"><![CDATA[<p>Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.</summary>
-    <published>2026-12-18T16:31:59+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Pochettino happy with Rashford talks over nightclub appearance</title>
-    <updated>2026-12-18T11:52:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.</summary>
-    <published>2026-12-18T11:52:33+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss]]></id>
-    <title>The vulnerability of Liverpool's new cult hero</title>
-    <updated>2026-12-18T09:15:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.</summary>
-    <published>2026-12-18T09:15:33+00:00</published>
+    <published>2026-12-18T17:26:57+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss]]></id>
@@ -331,13 +331,13 @@
     <published>2026-12-18T10:23:24+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>England full-back Furbank out with second head injury of season</title>
-    <updated>2026-12-18T14:01:45+00:00</updated>
-    <content type="html"><![CDATA[<p>Harelquins are without England full-back George Furbank because of a head injury, among this weekend's Prem teams.
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>'Bring on relegation' - why some Man Utd fans want the drop</title>
+    <updated>2026-12-18T08:13:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Harelquins are without England full-back George Furbank because of a head injury, among this weekend's Prem teams.</summary>
-    <published>2026-12-18T14:01:45+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?</summary>
+    <published>2026-12-18T08:13:49+00:00</published>
   </entry>
 </feed>

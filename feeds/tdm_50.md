@@ -334,7 +334,7 @@
 
 <div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3437a2f1a0077d587da7e0ca3c9d9d49.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/28734b1cdc92367d5530501ea93f17ac.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/28734b1cdc92367d5530501ea93f17ac.jpg?w=800&ssl=1&quality=70"></div>
 
 (澳門電台消息) 澳門中華文化藝術發展協會主辦，澳門廣播電視股份有限公司媒體支持的第 5屆“金蓮花開”澳門原創音樂會，在澳門綜藝二館舉行，今屆以 “五載蓮綻・經典留韻・原創和鳴”為主題，分為 3大篇章，帶來 20多首音樂作品。
 
@@ -386,7 +386,7 @@
 
 *2026-12-18 20:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1a1651a174528168c1186df5d4030ddf.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1a1651a174528168c1186df5d4030ddf.jpg?w=800&ssl=1&quality=70"></div>
 
 <div align="center"><img src="https://i3.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b3d729446f949ca2a0205d390dde8d8e.jpg?w=800&ssl=1&quality=55"></div>
 

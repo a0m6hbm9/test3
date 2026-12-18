@@ -220,27 +220,31 @@ Operasi turut mendapat bantuan lima anggota polis dan dua petugas KKM.
 
 
 ---
-### Abdul Karim cadang Lembaga Pengurusan Penyu Sarawak distruktur semula
+### 特殊群体圣诞市集 古晋华利广场温馨登场
 
-*2026-12-17 23:47｜TVS*
+*2026-12-18 08:08｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-07.23.41.jpeg&q=75"></div>
+（古晋18日讯）古晋特殊群体潜能发展协会2026年圣诞市集于12月16日至20日，在古晋华利购物广场举行，透过展售特殊群体亲手制作的手工艺品及创意产品，让更多公众认识他们的才华与潜能。
 
-KUCHING, 18 Dis: Lembaga Pengurusan Penyu Sarawak dicadang distruktur semula berikutan kekangan bidang kuasa untuk mengambil tindakan terhadap individu yang mengambil dan menjual telur penyu.
+该协会顾问拿督沈坚石发文告指出，这项年度活动不仅为特殊群体提供展示才华的平台，也让他们有机会与公众交流，从中获得肯定与鼓励。
 
-Menteri Pelancongan, Industri Kreatif dan Seni Persembahan Sarawak, Dato Sri Abdul Karim Rahman Hamzah, berkata lembaga itu ketika ini masih bergantung kepada agensi lain dalam melaksanakan penguatkuasaan undang-undang berkaitan pemuliharaan penyu.
+他表示，市集展售的产品包括手工艺品、绘画作品、手提袋、纪念品及其他创意作品，每件作品都体现了创作者的努力与个人特色。
 
-“Satu kelemahan yang saya lihat yang tidak ada pada Lembaga Pengurusan Penyu adalah dari segi penguatkuasaan.
+“对特殊群体而言，每一件作品都是努力与付出的成果，而每一笔销售也是对他们劳动成果的肯定。”
 
-“Sekiranya ada individu yang ditangkap mengambil dan menjual telur penyu, pihak lembaga masih terpaksa merujuk kepada badan yang lain,” katanya ketika berucap pada Majlis Apresiasi Lembaga Pengurusan Penyu di sini, malam tadi.
+沈坚石也感谢华利集团长期以来对特殊群体的支持，并再次为圣诞市集提供场地及展示平台。
 
-Abdul Karim berkata, beliau mencadangkan supaya satu bengkel diadakan bagi mengkaji semula fungsi dan bidang kuasa lembaga itu, termasuk kemungkinan meletakkan pengurusan penyu di bawah Sarawak Forestry Corporation (SFC).
+他指出，这项合作不仅体现企业履行社会责任的精神，也展现企业与社区携手推动社会共融的重要意义。
 
-Katanya, ordinan dan undang-undang berkaitan juga perlu dikaji semula dengan kerjasama Pejabat Peguam Besar Negeri Sarawak bagi memperkukuh aspek penguatkuasaan.
+通过展示及销售创意产品，特殊群体不仅能够发挥所长、培养技能及建立自信，也能凭借自身努力获得收入，逐步迈向独立自主的生活。
 
-Bagaimanapun, beliau menegaskan cadangan itu bukan bertujuan mengetepikan peranan lembaga berkenaan, sebaliknya memastikan kepakaran dan pengalaman petugas sedia ada terus dimanfaatkan.
+沈坚石呼吁公众及工商界人士踊跃前往参观市集，欣赏特殊群体的创作，并通过购买相关产品，给予他们实际的支持与鼓励。
 
-Katanya, kebajikan serta hak petugas termasuk gaji perlu dipelihara sekiranya penstrukturan semula itu dilaksanakan.
+他强调，真正共融的社会，应让每个人都有机会发挥自身能力、参与社会活动，并为社区作出贡献。
+
+他也表示，协会未来将继续加强与华利集团及其他企业伙伴的合作，为特殊群体提供更多培训、技能发展及参与经济活动的机会，共同建设一个更加包容、关爱与和谐的砂拉越。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-4.00.42-PM.jpeg&q=75" alt="古晋特殊群体潜能发展协会展示的商品。"></div><p align="center"><em>古晋特殊群体潜能发展协会展示的商品。</em></p>
 
 
 ---
@@ -294,34 +298,6 @@ Beliau turut menasihatkan orang ramai supaya menyemak kesahihan tawaran pekerjaa
 
 
 ---
-### 特殊群体圣诞市集 古晋华利广场温馨登场
-
-*2026-12-18 08:08｜Siaw Yan*
-
-（古晋18日讯）古晋特殊群体潜能发展协会2026年圣诞市集于12月16日至20日，在古晋华利购物广场举行，透过展售特殊群体亲手制作的手工艺品及创意产品，让更多公众认识他们的才华与潜能。
-
-该协会顾问拿督沈坚石发文告指出，这项年度活动不仅为特殊群体提供展示才华的平台，也让他们有机会与公众交流，从中获得肯定与鼓励。
-
-他表示，市集展售的产品包括手工艺品、绘画作品、手提袋、纪念品及其他创意作品，每件作品都体现了创作者的努力与个人特色。
-
-“对特殊群体而言，每一件作品都是努力与付出的成果，而每一笔销售也是对他们劳动成果的肯定。”
-
-沈坚石也感谢华利集团长期以来对特殊群体的支持，并再次为圣诞市集提供场地及展示平台。
-
-他指出，这项合作不仅体现企业履行社会责任的精神，也展现企业与社区携手推动社会共融的重要意义。
-
-通过展示及销售创意产品，特殊群体不仅能够发挥所长、培养技能及建立自信，也能凭借自身努力获得收入，逐步迈向独立自主的生活。
-
-沈坚石呼吁公众及工商界人士踊跃前往参观市集，欣赏特殊群体的创作，并通过购买相关产品，给予他们实际的支持与鼓励。
-
-他强调，真正共融的社会，应让每个人都有机会发挥自身能力、参与社会活动，并为社区作出贡献。
-
-他也表示，协会未来将继续加强与华利集团及其他企业伙伴的合作，为特殊群体提供更多培训、技能发展及参与经济活动的机会，共同建设一个更加包容、关爱与和谐的砂拉越。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-4.00.42-PM.jpeg&q=75" alt="古晋特殊群体潜能发展协会展示的商品。"></div><p align="center"><em>古晋特殊群体潜能发展协会展示的商品。</em></p>
-
-
----
 ### 赛夫丁：停止制造政治动荡 专注解决民生问题
 
 *2026-12-18 07:38｜Siaw Yan*
@@ -372,7 +348,7 @@ Beliau turut menasihatkan orang ramai supaya menyemak kesahihan tawaran pekerjaa
 
 *2026-12-18 07:20｜更新：2026-12-18 08:15｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-12.34.44-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-12.34.44-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋18日讯）砂拉越三名副总理， 拿督阿玛道格拉斯、拿督阿玛阿旺登雅及拿督阿玛沈桂贤，获重新委任，在新一届砂政府继续担任副总理职务。三人今早，在砂元首敦旺朱乃迪面前宣誓就职，并签署委任状。
 
@@ -387,6 +363,30 @@ Beliau turut menasihatkan orang ramai supaya menyemak kesahihan tawaran pekerjaa
 至于石角区候任议员沈桂贤，是在2021年12月30日 获委任为砂副首长，并于2022年1月4日正式宣誓就职。
 
 他当时的受委，是为了填补已故丹斯里詹玛欣离世后留下的副首长空缺，同时让砂华社及砂人联党重返砂内阁的最高领导层。
+
+
+---
+### Abdul Karim cadang Lembaga Pengurusan Penyu Sarawak distruktur semula
+
+*2026-12-17 23:47｜TVS*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-07.23.41.jpeg?w=800&ssl=1&quality=75"></div>
+
+KUCHING, 18 Dis: Lembaga Pengurusan Penyu Sarawak dicadang distruktur semula berikutan kekangan bidang kuasa untuk mengambil tindakan terhadap individu yang mengambil dan menjual telur penyu.
+
+Menteri Pelancongan, Industri Kreatif dan Seni Persembahan Sarawak, Dato Sri Abdul Karim Rahman Hamzah, berkata lembaga itu ketika ini masih bergantung kepada agensi lain dalam melaksanakan penguatkuasaan undang-undang berkaitan pemuliharaan penyu.
+
+“Satu kelemahan yang saya lihat yang tidak ada pada Lembaga Pengurusan Penyu adalah dari segi penguatkuasaan.
+
+“Sekiranya ada individu yang ditangkap mengambil dan menjual telur penyu, pihak lembaga masih terpaksa merujuk kepada badan yang lain,” katanya ketika berucap pada Majlis Apresiasi Lembaga Pengurusan Penyu di sini, malam tadi.
+
+Abdul Karim berkata, beliau mencadangkan supaya satu bengkel diadakan bagi mengkaji semula fungsi dan bidang kuasa lembaga itu, termasuk kemungkinan meletakkan pengurusan penyu di bawah Sarawak Forestry Corporation (SFC).
+
+Katanya, ordinan dan undang-undang berkaitan juga perlu dikaji semula dengan kerjasama Pejabat Peguam Besar Negeri Sarawak bagi memperkukuh aspek penguatkuasaan.
+
+Bagaimanapun, beliau menegaskan cadangan itu bukan bertujuan mengetepikan peranan lembaga berkenaan, sebaliknya memastikan kepakaran dan pengalaman petugas sedia ada terus dimanfaatkan.
+
+Katanya, kebajikan serta hak petugas termasuk gaji perlu dipelihara sekiranya penstrukturan semula itu dilaksanakan.
 
 
 ---

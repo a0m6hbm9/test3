@@ -316,48 +316,6 @@
 
 
 ---
-### 事後避孕藥試辦雙軌制　線上取碼到指定藥局服用
-
-*2026-12-18 22:56｜更新：2026-12-18 23:05｜沈佩瑤*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_956937464039_202507140110000000.jpg&q=75" alt="圖為衛生福利部食品藥物管理署。（中央社檔案照片）"></div><p align="center"><em>圖為衛生福利部食品藥物管理署。（中央社檔案照片）</em></p>
-
-（中央社記者 沈佩瑤 台北18日電）事後避孕藥將試辦「處方、指示」雙軌制，且僅開放「Levonorgestrel 1.5 mg」，藥廠申請後核發具附款限制的指示藥許可證，民眾線上取得QR碼到指定藥局當場服用。
-
-雙軌制預計2027年第1季試辦，衛生福利部次長林靜儀今天說，試辦「不是隨便你賣」、「還沒有要改類」，會擇點有條件販售並事後追蹤。
-
-衛福部食品藥物管理署晚間發布新聞稿表示，試辦計畫採「雙軌用藥模式」，於現行法規架構下維持原處方藥許可證及管理方式，另核發具附款限制的指示藥許可證，限定藥品僅得供應給符合試辦資格指定藥局，並於試辦計畫範圍內使用，同時要求藥商留存相關運銷紀錄。
-
-食藥署藥品組長林意筑接受媒體訪問表示，試辦藥品限定單一成分與劑量「Levonorgestrel 1.5 mg」。
-
-配套措施方面，林意筑說，試辦藥局藥師須完成資格認定與教育訓練，具備保障隱私諮詢空間，提供用藥評估與衛教服務，並與醫療院所建立合作轉介機制，協助有進一步醫療需求者就醫。
-
-購買流程部分，林意筑表示，規劃建置線上資訊系統，提供民眾用藥初步評估及就醫引導，符合用藥條件者可持系統產生QR Code到試辦藥局，由藥師專業評估、提供藥品及用藥衛教，並完成給藥紀錄，且系統建置將兼顧資料保護及民眾隱私。
-
-至於QR Code是否可能被截圖代領，林意筑說，日本在試辦期間及後續全面開放轉類時，規定民眾須「在藥局當場服用」防代領，台灣也朝這方向研議。試辦期仍在草擬確認，如果成效良好，不排除比照國外經驗提早結束。
-
-食藥署說，正積極研議相關法制作業及配套措施，預計2027年第1季公布試辦計畫，未來將依執行成效滾動檢討，兼顧民眾緊急避孕需求與用藥安全。（編輯：李明宗）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：事後避孕藥、林意筑、食品藥物管理署、衛生福利部、林靜儀
-
-
----
 ### 美光財測未滿足市場期待　早盤重挫逾10%
 
 *2026-12-19｜陳正健*
@@ -544,6 +502,48 @@
 
 
 ---
+### 事後避孕藥試辦雙軌制　線上取碼到指定藥局服用
+
+*2026-12-18 22:56｜更新：2026-12-18 23:05｜沈佩瑤*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_956937464039_202507140110000000.jpg?w=800&ssl=1&quality=75" alt="圖為衛生福利部食品藥物管理署。（中央社檔案照片）"></div><p align="center"><em>圖為衛生福利部食品藥物管理署。（中央社檔案照片）</em></p>
+
+（中央社記者 沈佩瑤 台北18日電）事後避孕藥將試辦「處方、指示」雙軌制，且僅開放「Levonorgestrel 1.5 mg」，藥廠申請後核發具附款限制的指示藥許可證，民眾線上取得QR碼到指定藥局當場服用。
+
+雙軌制預計2027年第1季試辦，衛生福利部次長林靜儀今天說，試辦「不是隨便你賣」、「還沒有要改類」，會擇點有條件販售並事後追蹤。
+
+衛福部食品藥物管理署晚間發布新聞稿表示，試辦計畫採「雙軌用藥模式」，於現行法規架構下維持原處方藥許可證及管理方式，另核發具附款限制的指示藥許可證，限定藥品僅得供應給符合試辦資格指定藥局，並於試辦計畫範圍內使用，同時要求藥商留存相關運銷紀錄。
+
+食藥署藥品組長林意筑接受媒體訪問表示，試辦藥品限定單一成分與劑量「Levonorgestrel 1.5 mg」。
+
+配套措施方面，林意筑說，試辦藥局藥師須完成資格認定與教育訓練，具備保障隱私諮詢空間，提供用藥評估與衛教服務，並與醫療院所建立合作轉介機制，協助有進一步醫療需求者就醫。
+
+購買流程部分，林意筑表示，規劃建置線上資訊系統，提供民眾用藥初步評估及就醫引導，符合用藥條件者可持系統產生QR Code到試辦藥局，由藥師專業評估、提供藥品及用藥衛教，並完成給藥紀錄，且系統建置將兼顧資料保護及民眾隱私。
+
+至於QR Code是否可能被截圖代領，林意筑說，日本在試辦期間及後續全面開放轉類時，規定民眾須「在藥局當場服用」防代領，台灣也朝這方向研議。試辦期仍在草擬確認，如果成效良好，不排除比照國外經驗提早結束。
+
+食藥署說，正積極研議相關法制作業及配套措施，預計2027年第1季公布試辦計畫，未來將依執行成效滾動檢討，兼顧民眾緊急避孕需求與用藥安全。（編輯：李明宗）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：事後避孕藥、林意筑、食品藥物管理署、衛生福利部、林靜儀
+
+
+---
 ### 楊勇緯本季最終戰　世界柔道大師賽銅牌戰惜敗
 
 *2026-12-18 22:43｜陳容琛*
@@ -578,51 +578,11 @@
 
 
 ---
-### 「酷寒戰士」賽巴斯汀史坦演完川普後　將演澤倫斯基傳記電影
-
-*2026-12-18 22:27｜陳正健*
-
-（中央社洛杉磯17日綜合外電報導）根據美國娛樂媒體「好萊塢報導」，在漫威電影宇宙中飾演「酷寒戰士」的男星賽巴斯汀史坦（Sebastian Stan）將在新片中扮演烏克蘭總統澤倫斯基。
-
-「好萊塢報導」（The Hollywood Reporter）指出，賽巴斯汀史坦已與導演克雷格吉勒斯皮（Craig Gillespie）合作，籌拍一部由他飾演澤倫斯基（Volodymyr Zelenskyy）的電影。
-
-這部電影由製片公司Rideback開發並負責製作，改編自「時代雜誌」（Time）記者舒斯特（Simon Shuster）撰寫的傳記著作「表演者」（The Showman）。
-
-「表演者」探討澤倫斯基如何在2022年俄羅斯入侵烏克蘭期間，轉變成一名戰時領袖。
-
-賽巴斯汀史坦在漫威電影宇宙（MCU）中飾演巴奇巴恩斯（Bucky Barnes）/酷寒戰士（Winter Soldier）而走紅全球。
-
-他的相關演出始於2011年電影「美國隊長」（Captain America: The First Avenger），並在之後主演2021年迷你影集「獵鷹與酷寒戰士」（The Falcon and the Winter Soldier）。
-
-賽巴斯汀史坦近期也參與「復仇者聯盟：末日崛起」（Avengers: Doomsday）的演出。
-
-2024年，賽巴斯汀史坦曾在劇情片「狂人法則」（The Apprentice）中飾演美國總統川普而飽受批評。（編譯： 陳正健 ）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：澤倫斯基、電影、川普
-
-
----
 ### 宜陽軍艦火警上士殉職　賴總統要求查明原因檢討工安
 
 *2026-12-18 20:14｜更新：2026-12-18 20:24｜葉素萍*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1701x900_wmkn_0_C20261218000187.jpg&q=75" alt="停泊在宜蘭蘇澳軍港待修的「宜陽軍艦」（舷號939）18日發生船艙冒煙，張姓上士為救火殉職。（讀者提供）中央社記者沈如峰宜蘭縣傳真 115年12月18日"></div><p align="center"><em>停泊在宜蘭蘇澳軍港待修的「宜陽軍艦」（舷號939）18日發生船艙冒煙，張姓上士為救火殉職。（讀者提供）中央社記者沈如峰宜蘭縣傳真 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1701x900_wmkn_0_C20261218000187.jpg?w=800&ssl=1&quality=75" alt="停泊在宜蘭蘇澳軍港待修的「宜陽軍艦」（舷號939）18日發生船艙冒煙，張姓上士為救火殉職。（讀者提供）中央社記者沈如峰宜蘭縣傳真 115年12月18日"></div><p align="center"><em>停泊在宜蘭蘇澳軍港待修的「宜陽軍艦」（舷號939）18日發生船艙冒煙，張姓上士為救火殉職。（讀者提供）中央社記者沈如峰宜蘭縣傳真 115年12月18日</em></p>
 
 （中央社記者 葉素萍 、吳書緯台北18日電）宜陽軍艦今天維修時發生火警，張姓上士為救火不幸殉職。總統賴清德晚間表達哀痛與不捨，並表示已指示國防部與海軍全力協助家屬治喪與撫卹，並要求查明原因、檢討工安，避免憾事重演。
 
@@ -1078,7 +1038,7 @@
 
 以色列新總理：以軍將續留加薩 哈瑪斯仍未瓦解
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F895x600_wmkn_87846431579_0.jpg&q=75" alt="以色列新總理艾森科特18日表示，以軍在「可預見的未來」將繼續留在加薩。（路透社）"></div><p align="center"><em>以色列新總理艾森科特18日表示，以軍在「可預見的未來」將繼續留在加薩。（路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/895x600_wmkn_87846431579_0.jpg?w=800&ssl=1&quality=75" alt="以色列新總理艾森科特18日表示，以軍在「可預見的未來」將繼續留在加薩。（路透社）"></div><p align="center"><em>以色列新總理艾森科特18日表示，以軍在「可預見的未來」將繼續留在加薩。（路透社）</em></p>
 
 （中央社耶路撒冷18日綜合外電報導）以色列新總理艾森科特（Gadi Eisenkot）今天表示，以軍在「可預見的未來」將繼續留在加薩，這場歷時3年的大規模戰爭仍未實現瓦解哈瑪斯（Hamas）的目標。
 
@@ -1112,7 +1072,7 @@
 
 *2026-12-18 21:14｜更新：2026-12-18 21:50｜戴雅真*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1047x704_wmkn_494545400301_0.jpg&q=75" alt="日本北海道東方外海18日晚間發生規模7.2地震。（圖取自日本氣象廳網頁jma.go.jp）"></div><p align="center"><em>日本北海道東方外海18日晚間發生規模7.2地震。（圖取自日本氣象廳網頁jma.go.jp）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1047x704_wmkn_494545400301_0.jpg?w=800&ssl=1&quality=75" alt="日本北海道東方外海18日晚間發生規模7.2地震。（圖取自日本氣象廳網頁jma.go.jp）"></div><p align="center"><em>日本北海道東方外海18日晚間發生規模7.2地震。（圖取自日本氣象廳網頁jma.go.jp）</em></p>
 
 （中央社記者 戴雅真 東京18日專電）日本北海道東方外海今天晚間發生規模7.2地震，震源深度40公里，北海道別海町觀測到最大震度5強，搖晃範圍遍及北海道、東北及關東部分地區。日本氣象廳指出，日本沿岸可能出現些微海面變動，但無須擔心海嘯造成災害。
 
@@ -1190,7 +1150,7 @@
 
 *2026-12-18 20:49｜更新：2026-12-18 21:13｜戴雅真*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F2000x1333_wmkn_36505657807150_0.jpg&q=75" alt="日本國旗。（圖取自Unsplash圖庫）"></div><p align="center"><em>日本國旗。（圖取自Unsplash圖庫）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/2000x1333_wmkn_36505657807150_0.jpg?w=800&ssl=1&quality=75" alt="日本國旗。（圖取自Unsplash圖庫）"></div><p align="center"><em>日本國旗。（圖取自Unsplash圖庫）</em></p>
 
 （中央社記者 戴雅真 東京18日專電）日本政府今天通過新版「國家安全保障戰略」等安保3文書，除了維持「非核三原則」、仍將中國定位為「前所未有的最大戰略挑戰」，也強調與美國深化包括核武在內的嚇阻合作，並針對中國在台灣周邊軍事活動及實戰能力的提升加強警戒。
 
@@ -1260,7 +1220,7 @@
 
 *2026-12-18 19:53｜更新：2026-12-18 20:06｜李雅雯*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000176.jpg&q=75" alt="滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000176.jpg?w=800&ssl=1&quality=75" alt="滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
 （中央社記者 李雅雯 昆山18日電）滬士電子、昆山瑪冀電子等在中國的台資企業規劃赴港上市。主要原因在於，海外客戶投資A股的難度較高，赴港上市有助於吸引海外資金，配合海外客戶投資需求走。
 
@@ -1284,9 +1244,9 @@
 
 公開資料顯示，目前在中國上市的台資企業計有67家。（編輯：廖文綺）1151218
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000177.jpg&q=75" alt="昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000177.jpg?w=800&ssl=1&quality=75" alt="昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000178.jpg&q=75" alt="「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000178.jpg?w=800&ssl=1&quality=75" alt="「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
 ---
 
@@ -1606,7 +1566,7 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 *2026-12-18 20:46｜更新：2026-12-18 21:01｜江明晏*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1350x900_wmkn_0_C20261218000195.jpg&q=75" alt="台航18日舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等共逾300人出席。（台航提供） 中央社記者江明晏傳真 115年12月18日"></div><p align="center"><em>台航18日舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等共逾300人出席。（台航提供） 中央社記者江明晏傳真 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1350x900_wmkn_0_C20261218000195.jpg?w=800&ssl=1&quality=75" alt="台航18日舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等共逾300人出席。（台航提供） 中央社記者江明晏傳真 115年12月18日"></div><p align="center"><em>台航18日舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等共逾300人出席。（台航提供） 中央社記者江明晏傳真 115年12月18日</em></p>
 
 （中央社記者 江明晏 台北18日電）台航創立80週年，歷經航運市場起伏，業務逐步拓展至散裝航運、中油代營油輪等，目前擁有23艘散裝船，2026年第2季已有兩艘4萬載重噸級散裝新船交付，另有兩艘6.4萬載重噸級新船，預計於2028年交付。
 
@@ -1646,7 +1606,7 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 *2026-12-18 19:27｜更新：2026-12-18 21:01｜江明晏*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1598x900_wmky_0_C20261218000196.jpg&q=75" alt="台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日"></div><p align="center"><em>台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1598x900_wmky_0_C20261218000196.jpg?w=800&ssl=1&quality=75" alt="台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日"></div><p align="center"><em>台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日</em></p>
 
 （中央社記者 江明晏 台北18日電）台灣智慧機器人應用聯盟（TIRAA）今天宣告成立，聯盟會長、華碩共同執行長胡書賓在致詞中表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐；針對近期美國收緊晶片出口管制，胡書賓則強調華碩「合規合法」。
 
@@ -1688,7 +1648,7 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 *2026-12-18 19:22｜更新：2026-12-18 19:46｜呂晏慈*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x800_wmky_965354133483_202402010054000000.jpg&q=75" alt="央行決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。（中央社檔案照片）"></div><p align="center"><em>央行決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x800_wmky_965354133483_202402010054000000.jpg?w=800&ssl=1&quality=75" alt="央行決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。（中央社檔案照片）"></div><p align="center"><em>央行決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。（中央社檔案照片）</em></p>
 
 （中央社記者 呂晏慈 台北18日電）中央銀行理監事會昨天決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。其中，台灣銀行宣布將自今年12月21日起，足額調升新台幣各天期一般存款及新台幣500萬元以上定期存款及定期儲蓄存款牌告利率。
 
@@ -1794,7 +1754,7 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 
 *2026-12-18 17:37｜更新：2026-12-18 21:50｜潘姿羽*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x800_wmky_16115514145_202501090195000000.jpg&q=75" alt="股匯齊揚。（中央社檔案照片）"></div><p align="center"><em>股匯齊揚。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x800_wmky_16115514145_202501090195000000.jpg?w=800&ssl=1&quality=75" alt="股匯齊揚。（中央社檔案照片）"></div><p align="center"><em>股匯齊揚。（中央社檔案照片）</em></p>
 
 （中央社記者 潘姿羽 台北18日電）國際美元自高檔回落，加上台股延續反彈行情，出口商也積極拋匯，帶動新台幣匯率翻揚，新台幣兌美元今天收盤收33.105元，小升1.5分，台北及元太外匯市場總成交金額放大至27.91億美元。
 
@@ -1910,7 +1870,7 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 
 ● 越南：越央行美元中心匯率創新高 越南盾貶值壓力升
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F800x600_wmkn_505933135552_0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261208/800x600_wmkn_505933135552_0.jpg?w=800&ssl=1&quality=75"></div>
 
 越南：越央行美元中心匯率創新高 越南盾貶值壓力升
 
@@ -1992,7 +1952,7 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 
 *2026-12-18 18:59｜更新：2026-12-18 21:24｜曾仁凱*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_749340457382_202611260091000000.jpg&q=75" alt="圖為富邦投信董事長黃昭棠為了富邦台50（006208）分割案，向投資人催票 。（中央社檔案照片）"></div><p align="center"><em>圖為富邦投信董事長黃昭棠為了富邦台50（006208）分割案，向投資人催票 。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_749340457382_202611260091000000.jpg?w=800&ssl=1&quality=75" alt="圖為富邦投信董事長黃昭棠為了富邦台50（006208）分割案，向投資人催票 。（中央社檔案照片）"></div><p align="center"><em>圖為富邦投信董事長黃昭棠為了富邦台50（006208）分割案，向投資人催票 。（中央社檔案照片）</em></p>
 
 （中央社記者 曾仁凱 台北18日電）熱門市值型ETF富邦台50（006208）今天召開受益人會議，正式通過分割案，預計採取「1拆6」分割，以今天收盤價202.55元來看，每張價格由約20.2萬元降到約3.37萬元，可大幅降低投資門檻。
 
@@ -2055,3 +2015,33 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：竣邦-KY、越南、Ltd.
+
+
+---
+### 東協財經／金居通過馬來西亞銅箔廠投資計畫　上限130億元
+
+*2026-12-18 20:25*
+
+掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
+
+（中央社台北18日電）銅箔廠金居今天表示，董事會決議通過馬來西亞銅箔廠投資計畫，預計投資金額約新台幣130億元內，投資日期為2027年第1季至2029年第4季。
+
+金居指出，因應全球人工智慧產業蓬勃發展、高速運算及高速傳輸相關應用產品對高階低粗糙度銅箔（HVLP）需求持續成長，將擴充生產規模、完善全球產能布局及提升國際市場競爭力，擬於馬來西亞吉打州居林工業區籌建銅箔廠。
+
+金居說明，資金來源為自有資金及外部籌資。1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：馬來西亞、金居

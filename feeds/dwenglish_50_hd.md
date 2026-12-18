@@ -1,3 +1,13 @@
+### Germany calls for 'safe sea routes' amid Ukraine, Iran wars
+
+*2026-12-18 17:33*
+
+German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb.
+
+標籤：News
+
+
+---
 ### France drops 'conjugal duty' from civil code
 
 *2026-12-18 16:29*
@@ -183,16 +193,6 @@ US Southern Command said it carried out a "lethal strike" on a vessel "operating
 *2026-12-18 04:09*
 
 The antisemitism probe found that there were no intelligence failures before the Hanukkah massacre at Australia's Bondi Beach last year.
-
-標籤：News
-
-
----
-### New York: 15-year-old girl bailed in Jacky Liang murder case
-
-*2026-12-18 01:52*
-
-A girl suspected of involvement in the death of Chinese cook Liang Jiecai has been released, pending trial. The teen is not accused of murder but of attempted assault, menacing and not paying for the subway.
 
 標籤：News
 
