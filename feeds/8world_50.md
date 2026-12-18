@@ -1,3 +1,165 @@
+### 试图带动机上乘客齐喊BTS成员名字 印度女子举动引议
+
+*2026-12-18 16:48｜8world*
+
+摘要：一名印度女子在班加罗尔飞往新加坡的航班上，试图带领乘客喊BTS应援口号，现场反应冷淡。
+
+她将视频上传Instagram后引发热议，多数网民批评举动尴尬且欠缺对其他乘客的考虑。
+
+一些BTS粉丝也认为，飞机不适合高喊应援口号，并强调并非所有乘客都是粉丝。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_4.45.35_pm.png%3Fitok%3D22wZhJ1o&q=75" alt="女子在机上试图带动其他乘客进行防弹少年团（BTS）应援口号。（图：Instagram）"></div>
+
+女子在机上试图带动其他乘客进行防弹少年团（BTS）应援口号。（图：Instagram）
+
+一名印度女子在从印度班加罗尔（Bengaluru）飞往新加坡的航班上，试图带动同机其他乘客，应援齐喊韩国天团防弹少年团（BTS）成员名字，但周围的乘客似乎不感兴趣，导致现场陷入尴尬境地。
+
+有关视频在社交媒体上引起网民热议，多数网民觉得她的举动令人尴尬，同时也缺乏对其他人的考虑。
+
+据《今日印度》（India Today）报道，这名飞往新加坡参加BTS演唱会的米娜（Meena）女子，在自己的Instagram上，分享她在飞机上带动其他乘客进行防弹少年团（BTS）应援口号的视频。
+
+在视频中，可以看到该女子在自己的座位上，热情地邀请其他在场乘客，一起喊应援口号。她说：“女士们、先生们，我们要来喊BTS的应援口号。请加入我们！站起来！” 当她没有得到回应时，便说：“来吧！”
+
+乘客们再次没有给予反应时，她便改变策略表示：“好吧，那我们就坐着喊吧。谁要开始？” 后来几位乘客疑似叫她开始，她便开始将各个成员的名字喊了一遍。
+
+她在帖文中附上的文字写道：“谁说坐飞机就一定要保持安静？ARMY们（防弹少年团的粉丝）搭乘同一航班时，这就不再仅仅是一次飞行了，而是起飞前的BTS演唱会！从陌生人变成歌友，只需一声应援，整个机舱瞬间就变成了一个大家庭！BTS把我们聚在了一起。”
+
+视频引起网民的批评！一些防弹少年团的粉丝留言表示，此举令人尴尬，也觉得飞机并非进行此类活动的场所。
+
+一名自称BTS的粉丝说，凡事都有时间和地点，粉丝不应该在飞机上随意高喊。
+
+也有网民表示，并不是所有的乘客都是粉丝，他们不该被要求参与其中。其中一名自称是粉丝的网民表示：“作为ARMY，我们还是别这么做了吧。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3D4LFWppyb&q=75" alt="马国巫统重申支持团结政府直到国会解散 否认曾讨论退出"></div><p align="center"><em>马国巫统重申支持团结政府直到国会解散 否认曾讨论退出</em></p>
+
+標籤：BTS 防弹少年团、BTS、粉丝
+
+
+---
+### 夜店不慎撞到人惹祸 吉隆坡母子遭20多人围殴抢劫
+
+*2026-12-18 16:03｜8world*
+
+摘要：一对华族母子12月6日凌晨在吉隆坡夜店外遭20多人围殴并抢走逾15万5000令吉财物。
+
+事件疑因厕所外碰撞引发争执；母子、儿子的2名友人受瘀伤和擦伤，其中一人后脑受伤。
+
+警方已逮捕4名嫌犯，按蓄意伤人和刑事恐吓调查，仍追查其他涉案者。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F14%2Fgroup_fighting.jpg%3Fitok%3DYDutuSEc&q=65" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+一对华族母子在吉隆坡一家夜店与人发生争执，离开时遭20多人围殴，随身总值超过15万5000令吉（约4万6753新元）的现金、金饰及名牌物品被抢。
+
+《中国报》报道，事件发生于12月6日大约凌晨12点，地点位于敦拉萨路一间娱乐场所。
+
+据了解，49岁妇女与23岁儿子在厕所外不慎与一名男子碰撞，双方随后起争执。对方随后竟纠集多人折返，对母子及儿子的两名友人动手。
+
+四人分别蒙受瘀伤及擦伤，其中有人后脑受伤。混乱期间，歹徒还抢走4万5000令吉现金（约1万4000新元）、三个名牌包及卡片夹、一条131克金项链和一条卡地亚金手链，损失估计超过15万5000令吉。
+
+事后，母子一家据称持续接到骚扰电话，妇女甚至接获自称是警方D7组人员的来电，要求她撤销报案。
+
+旺沙玛朱警区主任安纳斯助理总监证实，警方已逮捕四名嫌犯，并援引刑事法典第条文（蓄意伤人）及第条文（刑事恐吓）调查，另有涉案者仍在追查中。
+
+马国巫统重申支持团结政府直到国会解散 否认曾讨论退出
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3D4LFWppyb&q=75" alt="马国巫统重申支持团结政府直到国会解散 否认曾讨论退出"></div>
+
+標籤：殴打、beaten up、夜店、娱乐场所、围殴、抢走
+
+
+---
+### 高通证实全球裁员 未透露受影响员工人数
+
+*2026-12-18 16:59｜8world*
+
+摘要：美国晶片制造商高通证实全球裁员，但未透露受影响人数。
+
+监管文件显示，高通预计裁退去年收购的英国企业Alphawave约5%员工，已调整原先不大幅裁员的计划。
+
+高通业务受消费电子需求疲弱、苹果相关收入下降等压力影响；第四季度智能手机晶片销售额低于预期。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_165946.png%3Fitok%3DGfUKJI1y&q=75" alt="美国晶片制造商高通。（图：路透社)"></div><p align="center"><em>美国晶片制造商高通。（图：路透社)</em></p>
+
+美国晶片制造商高通（Qualcomm）证实在全球裁员，但没有透露受影响员工人数。
+
+高通今天（18日）向伦敦证券交易所提交的监管文件显示，公司预计裁退去年收购的英国企业Alphawave约5%的员工。
+
+高通原本估计收购公司后不会大幅裁员，但已调整计划。
+
+《路透社》早在今年10月报道，高通计划在年度员工绩效评估后，展开全球裁员行动。
+
+今年以来，由于存储晶片价格大涨，影响消费电子产品需求，公司业务面临压力。
+
+高通上个月公布的第四季度智能手机晶片销售额低于市场预期，主要受到需求疲弱，以及苹果相关业务收入下降影响。
+
+高通股价今年以来累计下跌大约1.78%。
+
+马国巫统重申支持团结政府直到国会解散 否认曾讨论退出
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3D4LFWppyb&q=75" alt="马国巫统重申支持团结政府直到国会解散 否认曾讨论退出"></div>
+
+標籤：高通、qualcomm、裁员、job cuts
+
+
+---
+### 人工智能助长黑客攻击 专家：全球网络安全进入“混乱时期”
+
+*2026-12-18 16:25｜8world*
+
+摘要：11月初以来全球网络攻击激增，专家指AI正加快攻击速度并扩大规模。
+
+新型AI工具Artex被指可能助长攻势，让低技术黑客几乎自动发动攻击；下架后仍有版本流传。
+
+专家称漏洞修复速度赶不上攻击，建议机构更新系统、修补漏洞、启用多重身份验证并监测异常。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F21%2Fscreenshot_2026-11-21_075107.png%3Fitok%3DytAQN-45&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+全球网络攻击事件自11月初以来激增，专家指出，人工智能加快黑客攻击速度及扩大攻击规模，全球网络安全已进入“混乱时期”。
+
+英国广播公司（BBC）报道，网络安全公司Horizon3首席执行官安塔尼（Snehal Antani）指出，过去30天，网络攻击的数量和速度明显增加。
+
+他说，以往技术娴熟的黑客需要数天甚至数周才能完成的攻击，如今仅需数小时。
+
+一名参与英国高层网络安全会议的人员形容，抵御这类网络攻击，犹如“与章鱼搏斗”。
+
+报道指出，近期网络攻击激增，可能与一款名为Artex的新型人工智能工具有关。
+
+这款工具让技术水平较低的黑客，也能在几乎无需人工监督的情况下，自动发动网络攻击。
+
+软件原本旨在协助网络安全专家加强系统防护，却遭犯罪分子滥用。
+
+尽管开发者已于今年10月将软件下架，但相关版本及数十款类似程序仍在网上流传。
+
+包括欧盟委员会及英国就业与养老金部在内的多个机构，都将近期遭遇的网络攻击形容为人工智能辅助攻击，但并非所有事件都涉及先进的人工智能工具。
+
+网络安全公司Xbow创办人兼首席执行官德穆尔（Oege de Moor）指出，随着攻击工具越来越容易取得，加上大量软件存在安全漏洞，各机构修复漏洞的速度已赶不上黑客发现漏洞的速度。
+
+专家建议，各机构应及时更新系统、修复安全漏洞、采用多重身份验证，并密切监测异常活动。
+
+英国国家网络安全中心负责人认为，长远而言，人工智能有望提升网络安全防御能力，但未来一段时间仍将面临严峻挑战。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3D4LFWppyb&q=75" alt="马国巫统重申支持团结政府直到国会解散 否认曾讨论退出"></div><p align="center"><em>马国巫统重申支持团结政府直到国会解散 否认曾讨论退出</em></p>
+
+標籤：AI 人工智能、黑客入侵、Internet、网络安全、漏洞
+
+
+---
 ### 马国巫统重申支持团结政府直到国会解散 否认曾讨论退出
 
 *2026-12-18 16:45｜8world*
@@ -12,7 +174,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_164546.png?w=800&ssl=1&quality=75" alt="马来西亚巫统旗帜。（图：CNA/Fadza Ishak）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3Dn0wVmRLn&q=75" alt="马来西亚巫统旗帜。（图：CNA/Fadza Ishak）"></div>
 
 马来西亚巫统旗帜。（图：CNA/Fadza Ishak）
 
@@ -46,7 +208,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_3.24.23_pm.png?w=800&ssl=1&quality=75" alt="印度煎饼、炒粿条、海南鸡饭。（图：TasteAtlas）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_3.24.23_pm.png%3Fitok%3DcKA4IZoa&q=75" alt="印度煎饼、炒粿条、海南鸡饭。（图：TasteAtlas）"></div>
 
 印度煎饼、炒粿条、海南鸡饭。（图：TasteAtlas）
 
@@ -84,7 +246,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_163020.png?w=800&ssl=1&quality=75" alt="美军在加勒比海对一艘船只发动致命打击。（图：SOUTHCOM）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_163020.png%3Fitok%3DLtDo1xiq&q=75" alt="美军在加勒比海对一艘船只发动致命打击。（图：SOUTHCOM）"></div>
 
 美军在加勒比海对一艘船只发动致命打击。（图：SOUTHCOM）
 
@@ -114,7 +276,11 @@
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F11%2F07%2Fistock-1014582602.jpg%3Fitok%3Dv4217DWG&q=75" alt="新加坡旅游业。（图：iStock）"></div><p align="center"><em>新加坡旅游业。（图：iStock）</em></p>
+
 六家本地旅行社因为没有按规定，提交经审计的财务报表或年度业务资料申报表，被暂停旅行社执照。旅游局表示，在暂停业务期间，这六家旅行社不得接受任何新的旅游订单，但仍须履行对现有客户的义务。 旅游局今天（18日）在网站发声明表示，六家被暂停执照的旅行社是： 1. Broadway Travel & Tours Pte Ltd 2. Desaru Fruit Farm Tour & Travel 3. Dream Holidays DMC Pte. Ltd 4. Global LZ Group Pte. Ltd 5. Super Nice Express Pte. Ltd 6. Travel Buddy Holidays Pte. Ltd 这六家旅行社在执照被暂停期间，不能接受新的旅游预订，但仍须履行对现有客户的义务。旅行社的暂停营业处分，将持续到它们提交所需文件，或最长六个月，以较早者为准。 根据《2017年旅行社条例》，持牌旅行社必须在财政年结束后的六个月内，提交经审计的财务报表和年度业务资料申报表。 旅游局强调，严正看待旅行社的违规行为，并将毫不犹豫采取必要行动，以维护我国旅游业的声誉。任何旅行社如果在执照被暂停期间接受新的预订，将面对执法行动。 公众可通过旅游局的旅游相关用户系统（Travel Related Users’ System，TRUST）网站，查询本地持牌旅行社的名单。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3D4LFWppyb&q=75" alt="马国巫统重申支持团结政府直到国会解散 否认曾讨论退出"></div><p align="center"><em>马国巫统重申支持团结政府直到国会解散 否认曾讨论退出</em></p>
 
 標籤：旅行社、新加坡旅游局
 
@@ -134,7 +300,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/03/01/000_339d2pf.jpg?w=800&ssl=1&quality=75" alt="受访人力资源专家预计，今年私人企业员工的平均花红有望高于去年。（图：法新社）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F03%2F01%2F000_339d2pf.jpg%3Fitok%3Dbcta7guL&q=75" alt="受访人力资源专家预计，今年私人企业员工的平均花红有望高于去年。（图：法新社）"></div>
 
 受访人力资源专家预计，今年私人企业员工的平均花红有望高于去年。（图：法新社）
 
@@ -182,6 +348,8 @@
 
 按行业来看，公用事业及天然资源业有72%的受访雇主计划发放超过一个月的花红，制造业则有65%，两者均高于整体的53%。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3D4LFWppyb&q=75" alt="马国巫统重申支持团结政府直到国会解散 否认曾讨论退出"></div><p align="center"><em>马国巫统重申支持团结政府直到国会解散 否认曾讨论退出</em></p>
+
 標籤：年底花红、bonus、year end bonus、分红
 
 
@@ -200,7 +368,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/combined_16_9.jpg?w=800&ssl=1&quality=75" alt="马国八岁马来男童游成都，凭借华语能力帮家人点餐、问路及讨价还价。（图：星洲日报）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fcombined_16_9.jpg%3Fitok%3DZfV8IMwS&q=75" alt="马国八岁马来男童游成都，凭借华语能力帮家人点餐、问路及讨价还价。（图：星洲日报）"></div>
 
 马国八岁马来男童游成都，凭借华语能力帮家人点餐、问路及讨价还价。（图：星洲日报）
 
@@ -242,7 +410,7 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_153458.png?w=800&ssl=1&quality=75" alt="前年在淡滨尼引发连环车祸，造成二死八伤的45岁男司机，继早前被判刑后，涉案轿车如今也被法庭下令充公。（图：亚洲新闻台/Raydza Rahman/Calvin Oh）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_153458.png%3Fitok%3D99YAXe8b&q=75" alt="前年在淡滨尼引发连环车祸，造成二死八伤的45岁男司机，继早前被判刑后，涉案轿车如今也被法庭下令充公。（图：亚洲新闻台/Raydza Rahman/Calvin Oh）"></div>
 
 前年在淡滨尼引发连环车祸，造成二死八伤的45岁男司机，继早前被判刑后，涉案轿车如今也被法庭下令充公。（图：亚洲新闻台/Raydza Rahman/Calvin Oh）
 
@@ -264,7 +432,9 @@
 
 被告今年10月5日被判坐牢12年9个月，以及终身吊销驾照。这是近年来本地致命交通事故案件中，被判处的最长监禁刑期之一。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/05/screenshot_2026-10-05_144420.png?w=800&ssl=1&quality=75" alt="淡滨尼连环车祸致二死 司机判监逾12年终身禁驾"></div><p align="center"><em>淡滨尼连环车祸致二死 司机判监逾12年终身禁驾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2Fscreenshot_2026-10-05_144420.png%3Fitok%3DDM56JAIs&q=75" alt="淡滨尼连环车祸致二死 司机判监逾12年终身禁驾"></div><p align="center"><em>淡滨尼连环车祸致二死 司机判监逾12年终身禁驾</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3D4LFWppyb&q=75" alt="马国巫统重申支持团结政府直到国会解散 否认曾讨论退出"></div><p align="center"><em>马国巫统重申支持团结政府直到国会解散 否认曾讨论退出</em></p>
 
 標籤：致命车祸
 
@@ -284,229 +454,13 @@
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/spf_photo_man_arrested_17122026.png?w=800&ssl=1&quality=75" alt="事发现场。(图:新加坡警察部队)"></div><p align="center"><em>事发现场。(图:新加坡警察部队)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fspf_photo_man_arrested_17122026.png%3Fitok%3DOhRXlZ90&q=75" alt="事发现场。(图:新加坡警察部队)"></div><p align="center"><em>事发现场。(图:新加坡警察部队)</em></p>
 
 一名26岁本地男子因为涉嫌危险驾驶，从大成一带逃避交通警察的追捕，一直到后港一带，还导致两名交警受伤，今天（18日）被控上法庭，共面对六项控状。 亚洲新闻台CNA报道，被告Sern Kai Lun Bryan面对四项交通相关控状，包括危险驾驶导致他人受伤、在吊销驾照期间开车、在没有有效汽车保险的情况下开车，以及不遵从警员指示停车。 另外，被告也面对两项毒品相关控状，包括涉嫌吸食冰毒，以及持有一包相信是重量不超过7.4克的冰毒。 根据法庭文件，被告涉嫌在后港一带多次闯红灯，并撞上一辆交警摩托车，导致警员受伤。 另外，被告其实早在今年8月11日，就被禁止驾驶任何交通工具，至到2028年8月10日。 《8视界新闻网》 早前根据警方文告报道 ，三名交警星期三（16日）傍晚7点15分左右，在跟进一起未经授权使用车辆的案件时，发现涉事汽车，并示意司机停车接受检查。 不过被告拒绝就范，还开车致伤警员，随后继续逃跑。最终停下车子后，还倒车导致另外一名警员受伤。两名警员随后送往医院接受治疗。
 
 被告也曾在今年10月30日被控。他涉嫌在10月27日晚上8点23分开车时，在榜鹅中路撞倒一名手持停车指示牌的33岁建筑工地交通指挥员。 在危险驾驶导致他人受伤的控状下，一旦罪成，可被罚款最高1万元或监禁最多两年，或两者兼施。 至于吊销驾照期间开车的刑罚，则是罚款1万元、监禁最多三年或两者兼施。 另外，不遵从警员指示停车的罪名成立的话，也可面对最多三个月监禁，或罚款1000元或两者兼施。
 
 標籤：危险驾驶、交通警察、后港、大成
-
-
----
-### 韩国拟加重黑客犯罪刑罚 最高刑期延长一倍
-
-*2026-12-18 15:28｜8world*
-
-摘要：韩国拟加重黑客犯罪刑罚，最高刑期从五年延至十年；攻击关键资讯基础设施最高可判20年。
-
-今年首11个月，韩国通报1508起个人资料外泄案件，是去年全年逾3倍。
-
-新措施也将处罚黑客工具交易、加强没收犯罪所得；隐瞒或伪造证据企业可罚最高营业收入3%。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F04%2F28%2Fhacker.png%3Fitok%3DIYg5Qxul&q=75" alt="韩国加重对黑客的刑罚。（图：iStock）"></div>
-
-韩国加重对黑客的刑罚。（图：iStock）
-
-为应对日益严重的网络安全威胁，韩国政府计划加重黑客犯罪的刑罚，将最高刑期延长一倍。
-
-《路透社》报道，韩国政府的初步数据显示，今年首11个月，当地共通报1508起个人资料外泄案件，是去年全年447起的三倍以上。
-
-有鉴于此，韩国政府计划将黑客犯罪的最高刑期从五年延长到十年。针对电信和金融系统等关键资讯基础设施发动网络攻击的罪行，最高刑期也将延长一倍，达到20年。
-
-此外，当局也计划对制造、出售或出租黑客攻击工具的行为实施处罚，并加强追查和没收网络犯罪所得。
-
-与此同时，在网络攻击调查期间隐瞒、销毁或伪造证据的企业，可能面临最高相当于营业收入3%的罚款。当局也将为举报者提供奖励。
-
-当局也计划利用自主研发的人工智能技术，侦测系统漏洞和加强网络防御能力。有关技术将从明年1月起投入使用，初期将用于保护关键基础设施，最终版本预计在明年7月推出，并计划开放给私人企业使用。
-
-韩国多家企业和公共机构近期接连遭到网络攻击，包括SK电讯、电子商务公司Coupang和多家主要银行。电池制造商LG新能源这个月遭到网络攻击后，也一度暂停全球多家工厂的生产。
-
-標籤：网络安全、cyberattack、网络攻击、黑客、韩国
-
-
----
-### 涉嫌泄露SPM考题三名男教师申请保释 怡保高庭下周一审理
-
-*2026-12-18 15:24｜8world*
-
-涉嫌泄露马来西亚教育文凭（SPM）考题的三名男教师不满地方法庭拒绝让他们保释的决定，向怡保高等法庭提出申请，寻求保释候审。高庭定下星期一（21日）下午2点半审理保释申请。三人在本月7日在怡保地方法庭面控，当时都不认罪。法庭不准他们保释，随后被送往监狱扣押。《星洲网》报道，涉案教师阿里瓦拉甘、安班南丹和莫哈末阿扎哈今早（18日）9点抵达怡保高庭，提出检讨申请，寻求保释候审。高庭法官裁定辩方提出的检讨申请符合法律程序，因此同意审理有关保释申请。三名教师涉嫌在今年11月，非法持有数学、历史等六科的考卷，违反《官方机密法令》。一旦罪名成立，被告可被判坐牢一到七年。
-
-摘要：3名涉嫌泄露马来西亚SPM考题的男教师申请保释候审，怡保高庭定21日下午2点半审理。
-
-3人本月7日在怡保地方法庭面控时不认罪，但被拒保释并还押监狱。
-
-他们涉嫌11月非法持有数学、历史等6科考卷，若罪成可判监1至7年。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F25e180bd-056d-4177-b9d1-aae54b5841d2.png%3Fitok%3DMrjL8TGE&q=75" alt="涉嫌泄露马来西亚教育文凭（SPM）考题的三名男教师。（图：星洲网）"></div>
-
-涉嫌泄露马来西亚教育文凭（SPM）考题的三名男教师。（图：星洲网）
-
-不满地方法庭拒绝让他们保释的决定，向怡保高等法庭提出申请，寻求保释候审。高庭定下星期一（21日）下午2点半审理保释申请。
-
-涉嫌泄露马来西亚教育文凭（SPM）考题的三名男教师
-
-三人在本月7日在怡保地方法庭面控，当时都不认罪。法庭不准他们保释，随后被送往监狱扣押。
-
-《星洲网》报道，涉案教师阿里瓦拉甘、安班南丹和莫哈末阿扎哈今早（18日）9点抵达怡保高庭，提出检讨申请，寻求保释候审。
-
-高庭法官裁定辩方提出的检讨申请符合法律程序，因此同意审理有关保释申请。
-
-三名教师涉嫌在今年11月，非法持有数学、历史等六科的考卷，违反《官方机密法令》。一旦罪名成立，被告可被判坐牢一到七年。
-
-邀举报SPM泄题女考生上节目惹议 马国网红再道歉
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fig.jpg%3Fitok%3DqngbM4jW&q=75" alt="邀举报SPM泄题女考生上节目惹议 马国网红再道歉"></div>
-
-【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2Fscreenshot_2026-12-03_202750.png%3Fitok%3D5u02AiWJ&q=75" alt="【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？"></div>
-
-標籤：SPM、男教师、保释、不认罪
-
-
----
-### 泰国拟允许15岁及以上未成年人 自行开账户投资股票
-
-*2026-12-18 15:11｜8world*
-
-摘要：泰国考虑允许15岁及以上未成年人无需家长同意，自行开设证券交易账户投资股票。
-
-提案旨在吸引年轻投资者、培养储蓄投资习惯，并扩大长期投资者群体。
-
-未成年人投资证券种类和年投资额将受限，每年不超过12万泰铢；开户前须通过风险评估和投资知识测试。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_151404.png%3Fitok%3DFzH4Oe3F&q=75" alt="泰国政府考虑让未成年人开账户投资股票。（图：彭博社）"></div>
-
-泰国政府考虑让未成年人开账户投资股票。（图：彭博社）
-
-泰国考虑放宽规定，允许15岁及以上的未成年人，无须家长同意，就能自行开设证券交易账户，进行股票投资。
-
-泰国《民族报》报道，这项建议是泰国资本市场法律改革的一部分，目的是吸引年轻投资者，鼓励他们及早培养储蓄和投资习惯，同时扩大当地的长期投资者群体。
-
-根据提案，青少年可投资的证券种类将受到限制，以降低投资风险，每年的投资额也不能超过12万泰铢、约等于4500多新元。
-
-年轻投资者在开户或开始投资前，也必须接受投资风险评估和投资知识测试。
-
-除了吸引年轻投资者，当局也希望简化企业重组程序，鼓励科技和新经济企业通过股市筹集资金。
-
-securities trading accounts
-
-標籤：投资交易、securities trading accounts、投资理财、泰国
-
-
----
-### 中学分配结果出炉 多所中学截分点降一分入学门槛提高
-
-*2026-12-18 15:12｜8world*
-
-摘要：中学分配结果今天（18日）出炉，多所中学的直通车课程和第三分配组别入学截分点比去年降低一分，意味着入学门槛有所提高。
-
-截分点降低的学校包括莱佛士学院、英华自主中学、德明政府中学、立化中学和维多利亚学校等，其中莱佛士学院直通车课程的截分点从6分降至5分。
-
-教育部表示，入学截分点反映各校最后一名获录取学生的成绩。若多名同分学生竞争最后一个学额，将依次根据公民身份、择校顺序及电脑抽签决定录取结果。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2F1777978822-image.jpg%3Fitok%3DcqnNP4mm&q=75" alt="针对高温天气影响全国校际运动会的提问，教育部表示已制定具体措施，包括安排学生补充水分和休息。"></div>
-
-针对高温天气影响全国校际运动会的提问，教育部表示已制定具体措施，包括安排学生补充水分和休息。
-
-中学分配结果今天（18日）出炉，不少中学的入学截分点（Cut-off points，简称COP）比去年减少一分，意味着入学门槛有所提高。有几所中学的截分点甚至减少两分。 根据教育部在网站上载的各校收生积分范围，直通车计划课程（Integrated Programme）和第三分配组别（Posting Group 3）入学截分点比去年减少一分的学校包括：安德逊中学、英华自主中学、中正中学（总校）、德明政府中学、南桥中学、莱佛士学院、立化中学、维多利亚学校等。 安德逊中学第三分配组别的截分点从11分降低到10分；英华自主中学的直通车课程从去年的7分降低到今年的6分，第三分配组别则从8分降低到7分。中正中学（总校）从10分降到9分；德明政府中学从8分降到7分；南桥中学从11分降到10分；莱佛士学院直通车课程从6分降到5分；立化中学从9分降至8分；维多利亚学校的直通车和第三分配组别课程的截分点则分别从8分降到7分，以及9分降到8分。 入学截分点比去年减少两分的学校则包括：克信女子中学、俊源中学和思源中学。 克信女子中学第三分配组别的截分点从13分降到11分；俊源中学从21分降到19分；思源中学从22分降到20分。 教育部表示，中一入学截分点反映的是根据中学分配结果，学校录取的最后一名学生的成绩。截分点越低，代表入学门槛越高。 当局说，截分点每年可能相差几分，取决于该届学生的整体成绩和择校倾向等因素，并非所有达到截分点的学生都能被分配到该所学校，因为当多名学生的成绩相同时，部分学生可能在同分竞争的筛选过程中落选。 教育部表示，学生选择学校时，应按顺序排列心仪的学校。当有同样成绩的学生在争取最后一个学额时，当局就会根据其他标准来定夺，包括学生的公民身份和选择学校的优先排序，最后再由电脑进行抽签。
-
-標籤：中学分配结果、教育部
-
-
----
-### 受网上招聘诱骗 16名新加坡人涉贩毒在海外被捕
-
-*2026-12-18 13:20｜8world*
-
-摘要：今年2月到11月期间，共有16名新加坡人被网上招聘广告诱骗，因涉嫌贩毒在马来西亚和柬埔寨被捕，目前仍被扣留在当地。
-
-新加坡中央肃毒局表示，当局从他们携带的包裹中，起获超过470公斤大麻。
-
-肃毒局提醒公众，慎防以免费机票和住宿为诱饵的海外工作机会，切勿替他人携带自己未确认内容的行李或包裹。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fwhatsapp_image_2026-12-18_at_1.20.24_pm.jpeg%3Fitok%3DvhN8mTj6&q=75" alt="用于招募新加坡人到海外担任运毒者的网上招聘广告示例。（图：新加坡中央肃毒局）"></div>
-
-用于招募新加坡人到海外担任运毒者的网上招聘广告示例。（图：新加坡中央肃毒局）
-
-今年2月到11月期间，共有16名新加坡人被网上招聘广告诱骗，因涉嫌贩毒在马来西亚和柬埔寨被捕，目前仍被扣留在当地。
-
-新加坡中央肃毒局（CNB）今天（18日）发文告表示，当局从他们携带的包裹中起获超过470公斤大麻。
-
-调查发现，这些人是通过社交媒体，或经朋友及熟人介绍，接触到相关“工作机会”。对方声称会提供免费机票和住宿，要求他们代第三方跨境运送物品。
-
-他们受指示离开新加坡后，在途经邻国的机场领取包裹，再前往英国，将包裹交给一名身份不明的人士。
-
-然而，这些看似诱人的工作机会，实际上是跨国贩毒集团精心策划的骗局，目的是利用新加坡人充当运毒者，将毒品跨境运送。
-
-肃毒局目前正与相关外国执法机构合作，继续调查这个贩毒集团。
-
-肃毒局情报司司长Ng Khai Song助理警察总监提醒公众，即使工作机会是由朋友或熟人介绍，也不应携带未亲自确认内容的行李或物品，以免在不知情的情况下沦为国际贩毒集团的运毒者。
-
-肃毒局也呼吁公众提高警惕，慎防看似诱人的免费旅游或海外工作机会，尤其是涉及替他人运送行李、包裹或其他物品的工作。
-
-当局强调，任何人若被发现携带受管制毒品，都将依法处理。贩毒在各国都是严重罪行，触犯相关法律的人将面对严厉的法律后果。
-
-公众若接到这类工作邀约，应拒绝接受，并可拨打肃毒局热线1800 325 6666，举报任何涉嫌毒品活动。
-
-標籤：贩毒、毒品、运毒、drugs
-
-
----
-### 圣诞节和元旦假期 兀兰和大士关卡料持续拥堵
-
-*2026-12-18 14:54｜8world*
-
-摘要：移民与关卡局预计，从下个星期四（24日）到明年1月4日，兀兰和大士关卡将持续出现交通拥堵的情况。
-
-年底学校假期的第一个星期，共有超过380万人次通过兀兰和大士关卡，交通繁忙时段的驾车通关等候时间长达三小时。
-
-当局鼓励旅客避开繁忙时段出行、考虑乘搭跨境巴士，并使用二维码加快通关速度。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2Fscreenshot-2026-11-05-163724.png%3Fitok%3DYcaIvh25&q=75" alt="兀兰关卡。（图：CNA/Ooi Boon Keong）"></div>
-
-兀兰关卡。（图：CNA/Ooi Boon Keong）
-
-来临的圣诞节和元旦假期适逢年底学校假期，移民与关卡局预计从下个星期四（24日）到明年1月4日，兀兰和大士关卡将持续出现交通拥堵的情况。
-
-移民与关卡局今天（18日）发文告表示，在年底学校假期的第一个星期，也就是上个月20到26日期间，共有超过380万人次通过兀兰和大士关卡。其中，11月20日的通关人次最多，超过了57万4000人次。
-
-那一周里，在高峰时段，由于往马来西亚方向的车龙回堵，驾车通关的等候时间长达三小时。
-
-当局鼓励旅客提前规划行程，尽量选择在清晨或深夜等非繁忙时段出行，并在出发前查看关卡的交通情况。旅客也可考虑乘搭跨境巴士，以避开交通拥堵。
-
-当局也强烈鼓励旅客使用MyICA手机应用程序生成的二维码通关，以加快通关速度。
-
-自二维码和人脸识别等新通关概念（New Clearance Concept）落实以来，离境高峰时段的通关处理量增加超过35%，相等于每小时可多处理7600名旅客。
-
-当局提醒驾车人士保持耐心，不要插队。被发现插队的司机将被要求掉头，重新排队。当局也将严厉对付违反交通法规或不遵从关卡人员指示的驾车人士。
-
-標籤：移民与关卡局、关卡、陆路关卡、兀兰关卡、大士关卡、通关人次
 
 
 ---
@@ -524,9 +478,11 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/03/28/whatsapp_image_2023-03-28_at_8.22.01_pm.jpeg?w=800&ssl=1&quality=75" alt="掌掴示意图。（图：iStock）"></div><p align="center"><em>掌掴示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F03%2F28%2Fwhatsapp_image_2023-03-28_at_8.22.01_pm.jpeg%3Fitok%3DcaXD9Iiu&q=75" alt="掌掴示意图。（图：iStock）"></div><p align="center"><em>掌掴示意图。（图：iStock）</em></p>
 
 13岁少年疑因踢球时与同伴发生碰撞，引起对方不满，结果遭对方父母掌掴和脚踢，导致嘴唇受伤流血。少年的父母事后愤而报警。 警方证实接获报案，调查正在进行中。 这起事件发生在上周四（10日）傍晚6点到7点之间，地点是裕廊西42街第550座组屋附近的球场。 受伤少年的父亲接受《8视界新闻网》访问时说，儿子当天傍晚骑脚踏车来到事发地点，看到一群年纪相仿的男生正在踢足球，于是加入了他们，期间与其中一名男生发生碰撞。 “踢球时难免会有一些身体接触，一名男生开始做出粗鲁的动作，我儿子也以同样的方式回应。” 那名男生随后离开了球场，儿子也前往快餐店买食物。怎料，儿子还没来得及点餐，就接到对方父母的来电，要他返回球场见面。 据少年的父亲叙述，儿子骑脚车回去球场后，坐在脚车上和男生母亲谈话。那名母亲起初心平气和，说着说着却突然猛拉儿子的脚车，导致脚车倒下，还打了儿子一巴掌。 对方父亲随后上前，往儿子的大腿踢了一脚，还一连掌掴他三次，导致他的嘴唇受伤流血。 儿子哭着逃离现场，随后和母亲视频通话。当时就在妻子身旁的父亲看到儿子受伤哭泣，立即乘车赶去找儿子，但已不见对方父母的踪影。 夫妻俩对此感到非常气愤，带儿子看医生后，也前往警局报案。 “身为父母，我们想要了解事发经过，确保事情能够被妥善处理。我们并非要和对方对峙、争吵或还击，只是想要知道真相、谁该负责，还儿子一个公道。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3D4LFWppyb&q=75" alt="马国巫统重申支持团结政府直到国会解散 否认曾讨论退出"></div><p align="center"><em>马国巫统重申支持团结政府直到国会解散 否认曾讨论退出</em></p>
 
 標籤：掌掴、碰撞
 
@@ -546,9 +502,13 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/04/iras_building.png?w=800&ssl=1&quality=75" alt="国内税务局大楼（图：国内税务局）"></div><p align="center"><em>国内税务局大楼（图：国内税务局）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F04%2Firas_building.png%3Fitok%3DC8IqTwxj&q=75" alt="国内税务局大楼（图：国内税务局）"></div><p align="center"><em>国内税务局大楼（图：国内税务局）</em></p>
 
 国内税务局（IRAS）提醒屋主留意2027年房地产税账单，并最迟在明年1月31日缴税，以免因逾期付款而被罚款5%。税务局今天（18日）在Facebook发文提醒屋主准时缴税。根据税务局官网资料，屋主从这个月起将陆续收到房地产税账单。接获手机短信或电邮通知的屋主，可上网查看和核对账单。当局也鼓励屋主通过银行自动转账（GIRO）缴税，以确保准时付款。面对经济困难、无法一次过缴清税款的屋主，可通过myTax Portal申请银行自动转账或较长的分期付款计划。税务局，政府将在2027年，为自住组屋和私宅屋主分别提供15%和10%的一次性房地产税回扣，其中私宅回扣顶限为100元。回扣将自动从应缴税款中扣除。另外，符合条件的65岁及以上退休屋主也可申请长达24个月的分期付款计划。
+
+中学分配结果出炉 多所中学截分点降一分入学门槛提高
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2F1777978822-image.jpg%3Fitok%3Dm70kDQgM&q=75" alt="中学分配结果出炉 多所中学截分点降一分入学门槛提高"></div>
 
 標籤：房地产税、房地产税回扣、IRAS、国内税务局
 
@@ -650,6 +610,8 @@ securities trading accounts
 
 另外两人因持有漏税烟草产品，接获销案罚款通知。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2F1777978822-image.jpg%3Fitok%3Dm70kDQgM&q=75" alt="中学分配结果出炉 多所中学截分点降一分入学门槛提高"></div><p align="center"><em>中学分配结果出炉 多所中学截分点降一分入学门槛提高</em></p>
+
 標籤：新加坡警察部队、SPF、执法行动、enforcement ops、毒品、赌博
 
 
@@ -688,7 +650,41 @@ securities trading accounts
 
 警方表示，33岁的罗厘司机正在协助调查，案件调查仍在进行中。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2F1777978822-image.jpg%3Fitok%3Dm70kDQgM&q=75" alt="中学分配结果出炉 多所中学截分点降一分入学门槛提高"></div><p align="center"><em>中学分配结果出炉 多所中学截分点降一分入学门槛提高</em></p>
+
 標籤：严重车祸、武吉知马快速公路、BKE、accident
+
+
+---
+### 泰国拟允许15岁及以上未成年人 自行开账户投资股票
+
+*2026-12-18 15:11｜8world*
+
+摘要：泰国考虑允许15岁及以上未成年人无需家长同意，自行开设证券交易账户投资股票。
+
+提案旨在吸引年轻投资者、培养储蓄投资习惯，并扩大长期投资者群体。
+
+未成年人投资证券种类和年投资额将受限，每年不超过12万泰铢；开户前须通过风险评估和投资知识测试。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_151404.png%3Fitok%3DFzH4Oe3F&q=75" alt="泰国政府考虑让未成年人开账户投资股票。（图：彭博社）"></div>
+
+泰国政府考虑让未成年人开账户投资股票。（图：彭博社）
+
+泰国考虑放宽规定，允许15岁及以上的未成年人，无须家长同意，就能自行开设证券交易账户，进行股票投资。
+
+泰国《民族报》报道，这项建议是泰国资本市场法律改革的一部分，目的是吸引年轻投资者，鼓励他们及早培养储蓄和投资习惯，同时扩大当地的长期投资者群体。
+
+根据提案，青少年可投资的证券种类将受到限制，以降低投资风险，每年的投资额也不能超过12万泰铢、约等于4500多新元。
+
+年轻投资者在开户或开始投资前，也必须接受投资风险评估和投资知识测试。
+
+除了吸引年轻投资者，当局也希望简化企业重组程序，鼓励科技和新经济企业通过股市筹集资金。
+
+標籤：投资交易、securities trading accounts、投资理财、泰国
 
 
 ---
@@ -716,111 +712,11 @@ securities trading accounts
 
 莎拉因涉及来源不明的财富，被参议院弹劾法庭裁定有罪，被解除副总统职务，并终身不得担任公职。这也使原本被视为2028年总统热门人选的她失去参选资格。
 
+中学分配结果出炉 多所中学截分点降一分入学门槛提高
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2F1777978822-image.jpg%3Fitok%3Dm70kDQgM&q=75" alt="中学分配结果出炉 多所中学截分点降一分入学门槛提高"></div>
+
 標籤：弹劾、impeachment、莎拉、Sara Duterte、菲律宾
-
-
----
-### 称旨在平衡收支 马国TNG明年征手续费计划照跑
-
-*2026-12-18 13:36｜8world*
-
-摘要：马来西亚一触即通数字公司明年起按计划向商家征收0.5%交易手续费。
-
-公司称收费不是为牟利，而是结束7年豁免，让业务收支平衡。
-
-费用将用于支付交易转接、基础设施、网络安全和员工薪资等营运开支。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_134136.png%3Fitok%3DTwOSs9Mw&q=75" alt="一触即通数字公司表示，将按原定计划从明年起，向商家征收0.5%的交易手续费。（图：新海峡时报）"></div>
-
-一触即通数字公司表示，将按原定计划从明年起，向商家征收0.5%的交易手续费。（图：新海峡时报）
-
-马来西亚一触即通数字公司（TNG Digital）表示，将按原定计划从明年起，向商家征收0.5%的交易手续费，并指这并非为了从中牟利，而是想让业务达到收支平衡。
-
-马国媒体报道，公司首席执行员倪翔同马国财政部副部长刘镇东举行媒体汇报会时说，过去七年公司一直豁免这项费用，但私人企业难以长期提供免费服务，因此决定开始收费。
-
-他指出，公司所收取的费用将用来支付全国支付网络的交易转接费，以及基础设施、网络安全、员工薪资等营运开支。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_133621.png%3Fitok%3D0Y_DeBYh&q=75" alt="倪翔（右）同马国财政部副部长刘镇东召开记者会。（图：星洲日报）"></div>
-
-倪翔（右）同马国财政部副部长刘镇东召开记者会。（图：星洲日报）
-
-倪翔也指出，随着马国推行全国统一二维码，消费者可通过不同支付应用程序扫描同一个二维码付款，商家也可自由选择服务商。
-
-刘镇东则表示，当局非常重视网络安全，但这笔开支必须有人承担，一触即通数字公司无法动用用户的资金，因此需要通过收费等方式承担这笔开支。
-
-標籤：TNG、touch and go、一触即通卡、手续费、马来西亚
-
-
----
-### 泰少女花五新元穿耳洞软骨受感染 耳朵恐变形
-
-*2026-12-18 11:30｜8world*
-
-摘要：泰国武里南府14岁少女在水灯节市集花140泰铢穿耳洞后，出现肿胀、疼痛和软骨感染。
-
-医生9日为她切开伤口排脓；17日复诊时告知感染可能导致耳朵畸形。
-
-少女仍疼痛、影响睡眠和日常活动，须每天到医院清洗伤口；家属呼吁注意穿耳洞场所卫生和安全。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_9.44.00_am.png%3Fitok%3DttunVy_6&q=75" alt="少女的耳朵在穿耳洞后的三、四天开始肿胀及疼痛。（图：The Thaiger/《泰叻报》）"></div>
-
-少女的耳朵在穿耳洞后的三、四天开始肿胀及疼痛。（图：The Thaiger/《泰叻报》）
-
-泰国武里南府（Buriram）一名14岁少女，在水灯节市集以140泰铢（约5.35新元）穿耳洞，却出现肿胀、疼痛及软骨感染，面临耳朵畸形风险。
-
-据泰国媒体《The Thaiger》报道，这名14岁少女，是在上个月22日在一个水灯节活动的一个摊位，花费140泰铢在左耳中间穿了个耳洞，费用包括耳钉在内。
-
-据少女32岁的阿姨表示，当时少女要求表姐妹陪她去穿耳洞，但遭到阿姨拒绝后，便独自前往该摊位穿耳洞。
-
-三、四天后，少女的耳朵开始肿胀和疼痛。少女阿姨便带她到武里南市区的一家穿耳洞店取下耳环，当时伤口已经有类似脓液的分泌物。
-
-在家人的陪同下，少女本月7日到一家诊所就诊，发现伤口内有脓液积聚。她过后被送往医院接受治疗，医生于9日为她切开伤口排脓。
-
-少女昨天（17日）复诊时，被医生告知，她的耳朵软骨已经受到感染，情况或导致耳朵畸形。
-
-目前，少女仍感到疼痛，影响了她的日常活动及睡眠。此外，她必须每天到医院清洗伤口。
-
-少女的阿姨想借此呼吁家长及年轻人，在选择穿耳洞的店时，需留意环境卫生、器具清洁及安全标准，不要为了方便或价格便宜而忽视感染风险。
-
-標籤：穿耳洞、感染、软骨、泰国
-
-
----
-### 马国大选日期未定 安华：开斋节后随时可能举行大选
-
-*2026-12-18 09:19｜8world*
-
-摘要：马来西亚首相安华说，尚未决定第16届全国大选何时举行。
-
-开斋节、国庆日或明年东运会结束后，都可能是大选时机。
-
-安华表示，将权衡可能影响国内政治氛围的因素后再决定。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_091025.png%3Fitok%3DuuWmEzPF&q=75" alt="安华表示，明年开斋节后随时可能举行大选。（图：星洲日报）"></div>
-
-安华表示，明年开斋节后随时可能举行大选。（图：星洲日报）
-
-马来西亚首相安华表示，他还未决定何时举行第16届全国大选，开斋节、国庆日或明年东运会结束后，都可能是举行大选的时机。
-
-马国媒体报道，安华昨晚（18日）同国内外媒体总编辑举行年终汇报会时，被问及全国大选会在明年东运会之前还是之后举行。
-
-安华回应说，开斋节、国庆日和东运会结束后，都是可能举行大选的时机。
-
-他说，他将权衡各种可能影响国内政治氛围的因素再作出决定。
-
-標籤：大选、General Election、马来西亚全国大选、Anwar Ibrahim、安华
 
 
 ---
@@ -853,6 +749,20 @@ securities trading accounts
 报道指出，这支旅游快速反应队于今年 2 月成立，全天候受理游客的投诉和通报，并根据情况及时派员到现场提供协助，协调解决涉及价格、服务质量、公共安全与秩序，以及游客安全等问题。
 
 今年以来，富国已接待近 1000 万人次的游客，其中包括 240 多万人次的国际游客，旅游收入超过 55 万亿越南盾（约 27 亿 4120 万新元）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>20261217_LeeJaeMyungGift_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmddi_02_1.jpeg%3Fitok%3DCMVKFvOH&q=75" alt="黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇"></div><p align="center"><em>黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3Dq04E0qV1&q=75" alt="15岁少女嫌犯获准有条件释放 回家候审"></div><p align="center"><em>15岁少女嫌犯获准有条件释放 回家候审</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_091025.png%3Fitok%3DDEtr95c1&q=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Ffemale_bus_captain_assaulted.png%3Fitok%3DrcGIVzUK&q=75" alt="女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责"></div><p align="center"><em>女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Flhl_new_2.jpeg%3Fitok%3DYvAe71XG&q=75" alt="BTS时隔七年返新掀热潮 李资政也加入ARMY？"></div><p align="center"><em>BTS时隔七年返新掀热潮 李资政也加入ARMY？</em></p>
 
 標籤：越南、Vietnam、旅游、马来西亚、Malaysia、车资
 
@@ -930,6 +840,20 @@ securities trading accounts
 
 他预计，来届全国大选，各政党可能选择与志同道合的政党合作，也可能各自上阵，待选举结果出炉后，再以各自赢得的国会议席作为谈判筹码，商讨如何组织下一届联合政府。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>20261217_LeeJaeMyungGift_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmddi_02_1.jpeg%3Fitok%3DCMVKFvOH&q=75" alt="黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇"></div><p align="center"><em>黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3Dq04E0qV1&q=75" alt="15岁少女嫌犯获准有条件释放 回家候审"></div><p align="center"><em>15岁少女嫌犯获准有条件释放 回家候审</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_091025.png%3Fitok%3DDEtr95c1&q=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Ffemale_bus_captain_assaulted.png%3Fitok%3DrcGIVzUK&q=75" alt="女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责"></div><p align="center"><em>女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Flhl_new_2.jpeg%3Fitok%3DYvAe71XG&q=75" alt="BTS时隔七年返新掀热潮 李资政也加入ARMY？"></div><p align="center"><em>BTS时隔七年返新掀热潮 李资政也加入ARMY？</em></p>
+
 標籤：安华、戳穿屋顶、Tebuk Atap、推翻
 
 
@@ -982,6 +906,20 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 有多名网民留言称，涉事男子患有自闭症。《8视界新闻网》已向有关机构查询，以进一步了解情况。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>20261217_LeeJaeMyungGift_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmddi_02_1.jpeg%3Fitok%3DCMVKFvOH&q=75" alt="黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇"></div><p align="center"><em>黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3Dq04E0qV1&q=75" alt="15岁少女嫌犯获准有条件释放 回家候审"></div><p align="center"><em>15岁少女嫌犯获准有条件释放 回家候审</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_091025.png%3Fitok%3DDEtr95c1&q=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Ffemale_bus_captain_assaulted.png%3Fitok%3DrcGIVzUK&q=75" alt="女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责"></div><p align="center"><em>女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Flhl_new_2.jpeg%3Fitok%3DYvAe71XG&q=75" alt="BTS时隔七年返新掀热潮 李资政也加入ARMY？"></div><p align="center"><em>BTS时隔七年返新掀热潮 李资政也加入ARMY？</em></p>
+
 標籤：马来西亚、Malaysia、吉隆坡、Kuala Lumpur、地铁、性骚扰、sexual harassment、惯犯
 
 
@@ -1024,7 +962,59 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 报道也指，这是该市的垃圾填埋场自 2024 年以来第三次重大火灾。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>20261217_LeeJaeMyungGift_vod1</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmddi_02_1.jpeg%3Fitok%3DCMVKFvOH&q=75" alt="黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇"></div><p align="center"><em>黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3Dq04E0qV1&q=75" alt="15岁少女嫌犯获准有条件释放 回家候审"></div><p align="center"><em>15岁少女嫌犯获准有条件释放 回家候审</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_091025.png%3Fitok%3DDEtr95c1&q=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Ffemale_bus_captain_assaulted.png%3Fitok%3DrcGIVzUK&q=75" alt="女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责"></div><p align="center"><em>女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Flhl_new_2.jpeg%3Fitok%3DYvAe71XG&q=75" alt="BTS时隔七年返新掀热潮 李资政也加入ARMY？"></div><p align="center"><em>BTS时隔七年返新掀热潮 李资政也加入ARMY？</em></p>
+
 標籤：马来西亚、Malaysia、沙巴、Sabah、垃圾填埋场、Landfill、火患、fire
+
+
+---
+### 韩国拟加重黑客犯罪刑罚 最高刑期延长一倍
+
+*2026-12-18 15:28｜8world*
+
+摘要：韩国拟加重黑客犯罪刑罚，最高刑期从五年延至十年；攻击关键资讯基础设施最高可判20年。
+
+今年首11个月，韩国通报1508起个人资料外泄案件，是去年全年逾3倍。
+
+新措施也将处罚黑客工具交易、加强没收犯罪所得；隐瞒或伪造证据企业可罚最高营业收入3%。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F04%2F28%2Fhacker.png%3Fitok%3DIYg5Qxul&q=75" alt="韩国加重对黑客的刑罚。（图：iStock）"></div>
+
+韩国加重对黑客的刑罚。（图：iStock）
+
+为应对日益严重的网络安全威胁，韩国政府计划加重黑客犯罪的刑罚，将最高刑期延长一倍。
+
+《路透社》报道，韩国政府的初步数据显示，今年首11个月，当地共通报1508起个人资料外泄案件，是去年全年447起的三倍以上。
+
+有鉴于此，韩国政府计划将黑客犯罪的最高刑期从五年延长到十年。针对电信和金融系统等关键资讯基础设施发动网络攻击的罪行，最高刑期也将延长一倍，达到20年。
+
+此外，当局也计划对制造、出售或出租黑客攻击工具的行为实施处罚，并加强追查和没收网络犯罪所得。
+
+与此同时，在网络攻击调查期间隐瞒、销毁或伪造证据的企业，可能面临最高相当于营业收入3%的罚款。当局也将为举报者提供奖励。
+
+当局也计划利用自主研发的人工智能技术，侦测系统漏洞和加强网络防御能力。有关技术将从明年1月起投入使用，初期将用于保护关键基础设施，最终版本预计在明年7月推出，并计划开放给私人企业使用。
+
+韩国多家企业和公共机构近期接连遭到网络攻击，包括SK电讯、电子商务公司Coupang和多家主要银行。电池制造商LG新能源这个月遭到网络攻击后，也一度暂停全球多家工厂的生产。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3D4LFWppyb&q=75" alt="马国巫统重申支持团结政府直到国会解散 否认曾讨论退出"></div><p align="center"><em>马国巫统重申支持团结政府直到国会解散 否认曾讨论退出</em></p>
+
+標籤：网络安全、cyberattack、网络攻击、黑客、韩国
 
 
 ---
@@ -1096,7 +1086,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_12.55.33_pm.png?w=800&ssl=1&quality=75" alt="梁杰财。（图：《侨报网》）"></div><p align="center"><em>梁杰财。（图：《侨报网》）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_12.55.33_pm.png%3Fitok%3DZ4cljtIy&q=75" alt="梁杰财。（图：《侨报网》）"></div><p align="center"><em>梁杰财。（图：《侨报网》）</em></p>
 
 在美国地铁上遭暴力攻击致死的华裔厨师梁杰财，将在美国时间星期五（18日）早上举行葬礼，其中早上8点（新加坡时间星期五晚上9点）到11点将开放给民众公祭和吊唁。
 
@@ -1929,3 +1919,97 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
 
 標籤：华尔街股市、Wall Street stock、stock market、美国
+
+
+---
+### 本地三大银行股跌逾2% 星展半年多来首跌破60元
+
+*2026-12-17 18:45｜8world*
+
+摘要：本地三大银行股今天齐齐走低，全日跌幅均超过2%，其中星展集团股价更是七个月来，首次跌破60元关口。
+
+华侨银行股价下跌2.30%，是三家本地银行中跌幅最大的；大华银行股价则下跌2.21%。
+
+本地股市整体走低，海峡时报指数闭市报4687.85点，下跌66.95点或1.41%。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fistock-502642453.jpg%3Fitok%3Dyv_S-zzS&q=75" alt="本地三大银行。（图：iStock）"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
+
+本地三大银行股今天（17日）齐齐走低，全日跌幅均超过2%，其中星展集团股价更是七个月来，首次跌破60元关口。本地三大银行股自11月以来均明显回落，今天进一步下跌。星展集团股价早盘一度跌至58.90元，午后跌幅有所收窄，最终收报59.56元，全日下跌1.24元或2.04%。华侨银行股价早盘一度跌至24.14元，午后有所回升，但随后再次走低，最终收报24.18元，下跌0.57元或2.30%，是三家本地银行中跌幅最大的。大华银行股价早盘一度低见33.10元左右，随后小幅回升，闭市报33.25元，下跌0.75元或2.21%。本地股市今天也整体走低，海峡时报指数闭市报4687.85点，下跌66.95点，跌幅达1.41%。
+
+標籤：大华银行、UOB、华侨银行、OCBC、星展银行、DBS
+
+
+---
+### 油价下跌拖累美国零售销售 消费开支仍具韧性
+
+*2026-12-17 09:36｜8world*
+
+汽油价格下跌，抑制美国的零售销售额，但消费开支依然坚挺。美国商务部公布，上个月的零售销售额按月持平。这主要是因为油价下跌，拖累了加油站的销售额。不过，服装、电子产品和体育用品零售商的销售强劲，预示着年底佳节购物季顺利起步。不包括汽车、汽油、建筑材料和食品服务在内的核心销售额增长加快到0.7%，比市场预期高。不过，联邦储备局的报告显示，同期的制造业产出出乎意料下跌0.2%，产能利用率下降到76.7%。分析认为，制造业一直受到人工智能相关投资支撑，但随着围绕人工智能融资和数据中心建设的不确定性日益增加，制造业的增长势头可能开始减弱。
+
+摘要：美国上月零售销售额按月持平，主要受汽油价格下跌拖累加油站销售。
+
+核心零售销售额增长加快至0.7%，高于市场预期，显示消费开支仍稳健。
+
+同期制造业产出意外下跌0.2%；分析认为AI投资相关不确定性可能削弱制造业动能。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_093859.png%3Fitok%3DhekqokRi&q=75" alt="尽管美国销售额下降，但消费开支依然坚挺。（图：路透社）"></div>
+
+尽管美国销售额下降，但消费开支依然坚挺。（图：路透社）
+
+汽油价格下跌，抑制美国的零售销售额，但消费开支依然坚挺。
+
+美国商务部公布，上个月的零售销售额按月持平。这主要是因为油价下跌，拖累了加油站的销售额。不过，服装、电子产品和体育用品零售商的销售强劲，预示着年底佳节购物季顺利起步。
+
+不包括汽车、汽油、建筑材料和食品服务在内的核心销售额增长加快到0.7%，比市场预期高。
+
+不过，联邦储备局的报告显示，同期的制造业产出出乎意料下跌0.2%，产能利用率下降到76.7%。
+
+分析认为，制造业一直受到人工智能相关投资支撑，但随着围绕人工智能融资和数据中心建设的不确定性日益增加，制造业的增长势头可能开始减弱。
+
+international oil price
+
+標籤：油价下跌、international oil price、consumer spending、US .消费开支
+
+
+---
+### 美国商业活动增长显著放缓
+
+*2026-12-17 08:06｜8world*
+
+美国的商业活动增长显著放缓。标普全球公布，这个月结合制造和服务业的综合采购经理指数初值按月下滑2.4点，报51.3点，创下九个月来的新低，但仍处于50点以上的扩张区间。新订单分项指数也跌1.2点，报52.8点。通货膨胀压力持续，投入物价指数上升0.9点，报62.1点。根据报道，制造和服务业的增长都放缓。制造业采购经理指数初值跌1.6点，报52.2点。其中，工厂产出分项指数19个月来首次萎缩，报49.2点，滑落了3.9点。服务业采购经理指数初值也跌2.1点，报51.7点。分析认为，这可能拖慢美国这一季的经济增长。
+
+摘要：美国商业活动增长显著放缓，标普全球综合采购经理指数初值跌至51.3，创9个月新低但仍处扩张区间。
+
+制造业和服务业增长双双放缓；工厂产出19个月来首次萎缩。
+
+通胀压力持续，投入物价指数升至62.1；分析认为或拖慢美国本季经济增长。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_080536.png%3Fitok%3DALUHFJNp&q=75" alt="美国的商业活动增长显著放缓。（图：路透社）"></div>
+
+美国的商业活动增长显著放缓。（图：路透社）
+
+标普全球公布，这个月结合制造和服务业的综合采购经理指数初值按月下滑2.4点，报51.3点，创下九个月来的新低，但仍处于50点以上的扩张区间。
+
+新订单分项指数也跌1.2点，报52.8点。
+
+通货膨胀压力持续，投入物价指数上升0.9点，报62.1点。
+
+制造业采购经理指数初值跌1.6点，报52.2点。其中，工厂产出分项指数19个月来首次萎缩，报49.2点，滑落了3.9点。
+
+服务业采购经理指数初值也跌2.1点，报51.7点。
+
+分析认为，这可能拖慢美国这一季的经济增长。
+
+標籤：美国商业活动、business activity、放缓、美国

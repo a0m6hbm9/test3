@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-18T16:06:00+08:00</updated>
+  <updated>2026-12-18T16:52:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/news.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882055-20261218.htm</id>
+    <title>IShowSpeed surpasses 64m subscribers in HK</title>
+    <updated>2026-12-18T16:52:00+08:00</updated>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>IShowSpeed surpasses 64m subscribers in HK
+</p>
+<p>2026-12-18 HKT 16:52
+</p>
+<p align="center"><img alt="IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream" loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882055_1_20261218163833.jpg&q=75"/>
+</p>
+<p>IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream
+</p>
+<p>American YouTuber IShowSpeed surpassed 64 million subscribers during his livestream in Hong Kong on Friday. Born Darren Watkins Jr, the 21-year-old online personality was in the city as part of his second Asian tour. He began streaming around noon, exploring Hong Kong from a ride on the Aqua Luna to a visit to fortune tellers on Temple Street. "To be honest, next time I'm going to learn Cantonese ... I'm going to learn more languages when I come come back. I promise you all," he said. At around 3.15pm, he reached 64 million subscribers and celebrated with fans by doing a backflip. In the afternoon, he visited the old Yau Ma Tei police station with his brother before taking a helicopter tour around Hong Kong Island. "I love my Hong Kong fans...the support you all give me is unmatchable," he said. Throughout the livestream, IShowSpeed was greeted by local stars, including Cantopop group Grasshopper, singer Gareth.T and actor Tony Hung.
+</p>
+<p>Edited by Tony Sabine
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882055-20261218.htm"/>
+    <summary>American YouTuber IShowSpeed surpassed 64 million subscribers during his livestream in Hong Kong on Friday. Born Darren...</summary>
+    <published>2026-12-18T16:52:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882039-20261218.htm</id>
     <title>IShowSpeed livestreams HK on second Asian tour</title>
@@ -2222,27 +2244,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1881599-20261215.htm"/>
     <summary>The number of incidents affecting ships along the Strait of Hormuz has increased despite the recent ease of overall tens...</summary>
     <published>2026-12-15T15:24:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1881586-20261215.htm</id>
-    <title>eClass system goes offline after 'malicious attack'</title>
-    <updated>2026-12-17T16:36:07.784997+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>eClass system goes offline after 'malicious attack'
-</p>
-<p>2026-12-15 HKT 13:47
-</p>
-<p align="center"><img alt="An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable." loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881586_1_20261215121544.jpg&q=75"/>
-</p>
-<p>An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable.
-</p>
-<p>An online electronic learning and school administration platform used by institutions and parents has suffered abnormal connectivity problems, with some campuses issuing notices to say the system is having issues on Tuesday. Some parents who tried to log in on Tuesday morning were unable to do so, getting instead screen messages stating that the server could not be connected and to try again later. One school posted a notice on its website saying the eClass system had a security problem. The notice said a malicious attack was found on Monday and that, after further investigation and a risk assessment, more time was needed for security checks and related work in order to safeguard school systems and data. The school said it would switch to paper-based roll calls instead of using the system. Other schools also told parents that the system was down and would be suspended for the whole of Tuesday. In response, the Education Bureau said it was highly concerned about the outage, saying it had immediately reached out to the software developer to find out the latest progress. It also urged the supplier to carry out a thorough and full investigation of the security loopholes and to report to as well as seek help from government departments immediately when necessary. The platform is a commercial service provided by a private organisation that is procured and used by schools according to their own needs, it said. The bureau said it is maintaining close communication with schools, reminding them to take urgent measures to plug security loopholes and to activate school-based contingency mechanisms, flexibly using other channels to keep in touch with parents and handle daily school affairs, and to make flexible arrangements where necessary.
-</p>
-<p>Edited by Edmond Fong
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1881586-20261215.htm"/>
-    <summary>An online electronic learning and school administration platform used by institutions and parents has suffered abnormal...</summary>
-    <published>2026-12-15T13:47:00+08:00</published>
   </entry>
 </feed>

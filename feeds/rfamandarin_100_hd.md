@@ -1390,6 +1390,36 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 
 
 ---
+### Radio Free Asia
+
+*2026-11-01*
+
+Sections
+
+Sections Sections
+
+Search
+
+Close
+
+* * *
+
+* Cambodia * China * Laos * Myanmar * North Korea * Tibet * Uyghur * Vietnam * Pacific * South China Sea * Environment * Asia Fact Check Lab * Cartoon * Special report * Video * Opinion * About RFA Show About RFA sub sections
+
+Our apologies... the page you're looking for could not be found on our system. If you followed a link or typed the URL correctly the content may have been moved, deleted or temporarily retracted. Please click the "back" button in your browser or go to our homepage . You may also use our search or archive to find RFA content by topic or date.
+
+* Podcast
+
+* Address Radio Free Asia 1050 Connecticut Ave NW Suite 500 Washington, DC 20036 USA
+
+* Email contact@rfa.org
+
+© 2026 Radio Free Asia
+
+- [x]
+
+
+---
 ### 藏人学者：中共政权恐以操弄”观湖”程序，介入达赖喇嘛转世
 
 *2026-11-22 06:32｜记者李志德*
@@ -1674,7 +1704,7 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 ---
 ### 人权工作者：以”有罪推定”原则对抗跨国镇压
 
-*2026-10-12 16:38｜记者：李潼*
+*2026-10-12 16:38*
 
 曾经遭中国政府以「颠覆国家政权罪」判刑五年的台湾人权工作者李明哲周日(11日)在一场发表会上主张，中国政府经常通过外国民间人士执行暴力威胁及跨国镇压行动。面对这种情况，民主国家或许应该改采「有罪推定」的司法原则，以对抗跨国镇压行动。
 
@@ -1683,6 +1713,8 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 11日上午的柏林场上，李明哲指出，在台湾已有流亡香港人权工作者经营的拳馆遭泼漆、批评中国政府的媒体人士遭攻击，以及台湾民选公职人员与检察官遭中国官方通缉等案例。他指出，中国往往透过民间人士执行威胁，使幕后责任难以追查；相关事件又可能伴随网路谣言和资讯操弄，削弱政府公信力、制造社会分歧，并让受到威胁的人权工作者陷入孤立。
 
 李明哲说，民主国家不能只以一般民间交流的逻辑理解中国相关活动，而应认识中国政府对企业、社会组织及资讯的高度控制。
+
+--- 台湾人权工作者李明哲呼吁民主国家或许应该改采「有罪推定」的司法原则，以对抗跨国镇压行动。 (小旺莱文化协会提供)
 
 李明哲认为，对于有利于中国的犯罪或不法行为，应考虑采取「有罪推定」的思路，除非相关人士愿意依照民主社会的透明标准公开资讯，证明其行动与中国政府无关，否则应假设其受到中国政府控制。他主张，台湾及其他民主国家需要重新思考现有法律架构，如何有效因应中国透过民间人士执行跨国镇压的特殊情况。
 
@@ -1697,8 +1729,6 @@ Mii表示，她目前没有遇到歧视，反而日本朋友还担心她会因�
 他亦指出，华人民主书院举办活动时曾发现有人到场偷拍与监视参与者；根据组织后续查证，部分事件涉及来自中国及香港的委托，透过台湾征信业者执行。书院在筹办六四纪念活动时，也曾接获包括随机杀人及炸弹攻击在内的恐吓讯息。2022年在台湾以3D列印重建的丹麦艺术家高志活《耻辱柱》，同年亦遭喷漆破坏。
 
 蔡智豪呼吁欧洲各界持续关注香港政治囚犯与遭受迫害者，在与中国及香港当局往来时提出人权议题，并建立可信任的求助、法律、心理及安全支持管道。他强调：「保障安全的责任，不能只依靠当事人的勇气。」
-
-標籤：china
 
 
 ---

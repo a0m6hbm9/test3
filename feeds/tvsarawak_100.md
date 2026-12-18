@@ -1,8 +1,42 @@
+### 安华：乌克兰现网袭据点 我国将加强网络防御
+
+*2026-12-18 09:12｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-KL-BERNAMA-ANWARIBRAHIM-01.jpg&q=75"></div>
+
+（吉隆坡18日讯）首相拿督斯里安华透露，乌克兰被侦测为近期针对大马发动网络攻击的据点之一。
+
+不过，他指出，由于网络攻击的据点不断转移，因此难以追查攻击的真正来源。
+
+安华表示，网络安全威胁日益严峻，我国必须进一步提升安全部队及国家网络防御系统的应对能力。
+
+“由于难以追查网络攻击的实际来源，我已在今天召开的国家安全理事会（MKN）特别会议上作出指示，要求进一步提升安全部队及国家防御系统的能力，以应对高强度的网络攻击。”
+
+他也要求所有政府机构、金融机构及私人企业共同加强网络防御能力，以应对我国日益严峻的网络安全威胁。
+
+安华今日在安邦一所清真寺完成周五祈祷后，接受媒体访问时，针对我国近期遭遇的一系列网络攻击事件，如是表示。
+
+针对网络攻击是否导致政府资料外泄，也是财政部长的安华并未排除有关可能性，但强调目前整体情况仍受到控制。
+
+“若说完全没有资料外泄，并不正确。不过，目前整体情况仍受控。我已要求相关机构向民众说明哪些资料外泄、出现哪些问题，以及哪些领域受到重点攻击。”
+
+他也要求安全部队、大马武装部队网络安全单位、国家安全理事会、国家网络安全机构（NACSA）及内政部，向公众发布相关资讯。
+
+安华强调，有关措施至关重要，因为目前网络攻击的相关资讯似乎未能充分传达给民众，而这些威胁不仅可能导致政府机构运作瘫痪，更可能危及国家安全。
+
+每月录数万起网络攻击 政府成功抵御大部分攻击
+
+安华进一步指出，我国每月侦测到数万起针对银行与金融机构、政府机构及部门，以及私人企业的网络攻击，政府迄今已成功抵御其中大部分攻击。
+
+他也提醒民众，在进行任何可疑的线上交易前，务必先向相关权威机构查证，以免蒙受损失。
+
+
+---
 ### 济兴善社周日施医赠药 免费中医义诊惠及社区
 
 *2026-12-18 08:52｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-4.34.26-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-4.34.26-PM.jpeg&q=75"></div>
 
 （古晋18日讯）配合药圣李时珍仙师神诞，古晋德教会济兴善社将于本月20日（星期日）上午9时至中午12时，在位于福州第一路的社址举办免费中医义诊及施医赠药活动，欢迎各族有需要的民众前往接受服务。
 
@@ -42,7 +76,7 @@
 
 他也表示，协会未来将继续加强与华利集团及其他企业伙伴的合作，为特殊群体提供更多培训、技能发展及参与经济活动的机会，共同建设一个更加包容、关爱与和谐的砂拉越。
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-4.00.42-PM.jpeg?w=800&ssl=1&quality=75" alt="古晋特殊群体潜能发展协会展示的商品。"></div><p align="center"><em>古晋特殊群体潜能发展协会展示的商品。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-4.00.42-PM.jpeg&q=75" alt="古晋特殊群体潜能发展协会展示的商品。"></div><p align="center"><em>古晋特殊群体潜能发展协会展示的商品。</em></p>
 
 
 ---
@@ -50,7 +84,7 @@
 
 *2026-12-18 07:38｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/02/WATERMARK-TVS-DO-NOT-DELETE-43.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F02%2FWATERMARK-TVS-DO-NOT-DELETE-43.png&q=75"></div>
 
 （哥打峇鲁18日讯）内政部长拿督斯里赛夫丁表示，任何企图引发政治动荡的行为都应立即停止，政府各方应专注于协助人民及解决民生问题。
 
@@ -72,7 +106,7 @@
 
 *2026-12-18 07:33｜更新：2026-12-18 07:59｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-KUCHING-WILFREDYAP.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-KUCHING-WILFREDYAP.jpg&q=75"></div>
 
 （古晋18日讯）为改善哥打圣淘沙7哩地区的排水系统及缓解闪电水灾问题，7哩古晋游骑兵营路（Jalan Kuching Ranger Depot）部分路段的第二期排水系统提升工程正式迈入落实阶段，工程耗资30万令吉。
 
@@ -89,28 +123,6 @@
 叶耀星表示，他将继续与相关政府部门及机构紧密合作，掌握当地基础设施需求，并跟进直接惠及哥打圣淘沙居民的发展项目。
 
 他也重申，将持续推动哥打圣淘沙的发展，通过务实的解决方案，为当地社区带来实质改善，并以服务人民、问责及持续发展为优先。
-
-
----
-### 砂3副总理获续任 今正式宣誓就职
-
-*2026-12-18 07:20｜更新：2026-12-18 08:15｜Bong Yi Sien*
-
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-12.34.44-PM.jpeg?w=800&ssl=1&quality=75"></div>
-
-（古晋18日讯）砂拉越三名副总理， 拿督阿玛道格拉斯、拿督阿玛阿旺登雅及拿督阿玛沈桂贤，获重新委任，在新一届砂政府继续担任副总理职务。三人今早，在砂元首敦旺朱乃迪面前宣誓就职，并签署委任状。
-
-宣誓就职及签署委任状仪式 于今天早上10时15分，在砂元首府举行，砂总理拿督巴丁宜丹斯里阿邦佐哈里也在场见证了这场仪式。
-
-三名副总理在宣誓后，分别签署委任状，正式展开新届任期，延续他们在砂政府最高领导层德职务。
-
-回顾三人过往的从政履历，武吉沙班区议员道格拉斯早在2016年5月13日，即已故前砂首长阿德南沙登执政时期，便受委出任砂副首长，也是三人中资历最深者。
-
-武吉沙里区议员阿旺登雅则是在2017年1月13日阿邦佐哈里接任砂首长职后，于同年5月6日的砂内阁改组中，受委为砂副首长。
-
-至于石角区候任议员沈桂贤，是在2021年12月30日 获委任为砂副首长，并于2022年1月4日正式宣誓就职。
-
-他当时的受委，是为了填补已故丹斯里詹玛欣离世后留下的副首长空缺，同时让砂华社及砂人联党重返砂内阁的最高领导层。
 
 
 ---
@@ -234,11 +246,33 @@ Pang berharap lebih banyak pertubuhan bukan kerajaan (NGO), syarikat swasta dan 
 
 
 ---
+### 砂3副总理获续任 今正式宣誓就职
+
+*2026-12-18 07:20｜更新：2026-12-18 08:15｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-12.34.44-PM.jpeg&q=75"></div>
+
+（古晋18日讯）砂拉越三名副总理， 拿督阿玛道格拉斯、拿督阿玛阿旺登雅及拿督阿玛沈桂贤，获重新委任，在新一届砂政府继续担任副总理职务。三人今早，在砂元首敦旺朱乃迪面前宣誓就职，并签署委任状。
+
+宣誓就职及签署委任状仪式 于今天早上10时15分，在砂元首府举行，砂总理拿督巴丁宜丹斯里阿邦佐哈里也在场见证了这场仪式。
+
+三名副总理在宣誓后，分别签署委任状，正式展开新届任期，延续他们在砂政府最高领导层德职务。
+
+回顾三人过往的从政履历，武吉沙班区议员道格拉斯早在2016年5月13日，即已故前砂首长阿德南沙登执政时期，便受委出任砂副首长，也是三人中资历最深者。
+
+武吉沙里区议员阿旺登雅则是在2017年1月13日阿邦佐哈里接任砂首长职后，于同年5月6日的砂内阁改组中，受委为砂副首长。
+
+至于石角区候任议员沈桂贤，是在2021年12月30日 获委任为砂副首长，并于2022年1月4日正式宣誓就职。
+
+他当时的受委，是为了填补已故丹斯里詹玛欣离世后留下的副首长空缺，同时让砂华社及砂人联党重返砂内阁的最高领导层。
+
+
+---
 ### 安华：第二财长是否委任仍待定
 
 *2026-12-18 07:13｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-18T072251.558.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-18T072251.558.jpg&q=75"></div>
 
 （布城18日讯）首相拿督斯里安华表示，他仍在考虑是否委任新的第二财政部长，以接替于本月11日任期届满的拿督斯里阿米尔韩查。
 
@@ -262,7 +296,7 @@ Pang berharap lebih banyak pertubuhan bukan kerajaan (NGO), syarikat swasta dan 
 
 *2026-12-18 07:07｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/972154053_1210578601656173_6413793194078965826_n.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F972154053_1210578601656173_6413793194078965826_n.jpeg&q=75"></div>
 
 （布城18日讯）首相拿督斯里安华要求继续调查涉嫌“企业黑手党”的活动，并将已采取及尚未落实的行动进展，向内阁汇报。
 
@@ -296,7 +330,7 @@ Pang berharap lebih banyak pertubuhan bukan kerajaan (NGO), syarikat swasta dan 
 
 *2026-12-18 07:01｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-18T070951.093.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-18T070951.093.jpg&q=75"></div>
 
 （布城18日讯）首相拿督斯里安华表示，砂天然气分配的政策问题已获解决，而国油公司（PETRONAS）与砂石油公司（PETROS）仍在就商业事宜进行谈判。
 
@@ -324,7 +358,7 @@ Pang berharap lebih banyak pertubuhan bukan kerajaan (NGO), syarikat swasta dan 
 
 *2026-12-18 06:56｜更新：2026-12-18 06:58｜Siaw Yan*
 
-<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/01/PIXX-20260117-KL-BERNAMA-PARLIMEN-MALAYSIA.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F01%2FPIXX-20260117-KL-BERNAMA-PARLIMEN-MALAYSIA.jpg&q=75"></div>
 
 （布城18日讯）首相拿督斯里安华表示，政府致力于增加国会议席，同时提高砂拉越和沙巴在国会的代表比例，预计明年将展开相关修正案的讨论。
 

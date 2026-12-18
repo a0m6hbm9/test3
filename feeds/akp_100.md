@@ -1,3 +1,31 @@
+### “柬埔寨制造”的这一年
+
+*2026-12-18｜Agence Kampuchea Presse - AKP*
+
+柬新社 金边，2026年12月18日 一批柬埔寨鲜榴莲从产地出发，经公路运抵老挝，再转乘中老铁路进入中国，全程最快约5天。走海运，这段路需要15至20天。今年6月，柬埔寨农产品经老挝转运中国的通道正式开通。
+
+这一年，柬埔寨产品加快走向海外，也在国内市场扩大份额。今年2月，商业部启动“#MadeInCambodia”国货运动，参与超市每月拿出一周集中推广本土产品。截至8月，参与门店已超过700家。据行业代表估计，国货目前约占国内市场的30%，而20年前仅为2%。
+
+泰柬边境冲突也加速了这一变化。冲突激发了民众的民族认同感和本土消费意识，带动支持国货的风潮。据柬埔寨海关官员年初介绍，泰国消费品进口下降约六成，被禁商品进口降至零，部分泰国品牌饮料、牛奶也因消费者抵制而面临销售困难。
+
+洪玛奈首相提出，希望未来10年柬埔寨本土产品占超市商品的80%，进口商品降至20%。他同时呼吁发展日用品制造和农工业加工，让更多本土原料在国内加工后再出口。
+
+农业出口继续扩大。今年1至11月，柬埔寨大米出口约120万吨，创历史新高。2025年，柬埔寨“Phka Rumduol”香米第七次获得“世界最佳大米”称号。今年1至7月，柬埔寨对华鲜榴莲出口5738吨，接近2025年全年的40倍。香蕉、腰果等农产品出口也保持增长。
+
+制造业正向更多领域延伸。柬埔寨目前共有15个汽车组装项目，其中10家已投产，累计投资近2.48亿美元，创造2774个就业岗位。丰田Fortuner和Hilux已在柬组装生产；今年9月，广汽集团与本地合作伙伴TH汽车制造公司在磅清扬省的组装工厂正式投产，设计年产能约1万辆。12月，雪佛兰生产线也在同一工厂启用，在柬组装的汽车品牌更加多样。这些工厂主要面向国内市场，逐步替代部分整车进口。洪玛奈首相还敦促组装厂与本土企业合作生产零部件，减少对进口零件的依赖。
+
+轮胎、电子元件、自行车等工业产品出口持续增长。江苏通用科技、万力轮胎等中资企业已在柬投资设厂。其中，万力轮胎位于新巴域经济特区的工厂今年1月落成，是该公司海外扩张的重要一步。传统服装、鞋类产业继续发挥出口支撑作用，新兴制造业则进一步丰富了出口产品种类。
+
+2026年前11个月，柬埔寨国际贸易总额达到695.4亿美元，同比增长20.3%，已超过2025年全年；出口额为329.4亿美元，同比增长20.6%。
+
+过去很长一段时间，“Made in Cambodia”多是缝在衣服内侧的一个标签。这一年，它出现在国内超市的货架上，出现在发往中国、菲律宾、欧美的集装箱里，也出现在本地组装下线的汽车上。2029年，柬埔寨将告别最不发达国家身份，“柬埔寨制造”正在成为这个国家新的名片。
+
+——文/柬埔寨国家通讯社（AKP）特约记者 宋姝君
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
 ### 中国最高政治顾问将于下周对柬埔寨进行正式友好访问
 
 *2026-12-18｜Agence Kampuchea Presse - AKP*
@@ -214,34 +242,6 @@
 
 
 ---
-### 柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
-
-*2026-12-15｜Agence Kampuchea Presse - AKP*
-
-柬埔寨将于2027年1月主办第50届东盟-日本青年交流计划（SSEAYP）
-
-柬新社 金边， 2026 年 12 月 15 日
-
-柬埔寨正积极筹备迎接第50届“东盟-日本青年交流计划”（Ship for Southeast Asian and Japanese Youth Program，简称 SSEAYP）。柬埔寨将于2027年1月14日至16日作为该计划的停靠国，在西哈努克省和金边市接待参与代表团。
-
-本届活动以“团结一心，共庆第50届 SSEAYP”（The 50th SSEAYP in Unity）为主题，旨在通过经验与文化交流以及青年领导力培养，加强东盟成员国与日本青年之间的友谊、团结、相互理解与合作。
-
-为做好活动筹备工作，确保媒体对这一盛事进行广泛报道，柬埔寨新闻部部长涅比克特拉阁下（H.E. Neth Pheaktra）于12月14日在新闻部主持召开了新闻宣传工作说明会。
-
-柬埔寨教育、青年与体育部青年总局局长斯罗伊索切女士阁下（H.E. Ms. Sroy Socheat）及其他相关官员出席了会议。
-
-主办这一具有重要里程碑意义的活动，将为柬埔寨提供重要机遇，向国际参与者展示国家的和平与稳定、社会经济发展成果、旅游潜力、丰富的文化遗产，以及柬埔寨人民热情友好的待客之道。
-
-此外，该活动预计也将进一步提升柬埔寨在区域及国际层面的形象与声誉。
-
-柬埔寨热烈欢迎来自东盟各国及日本的青年代表团来到“奇迹王国”（Kingdom of Wonder）。
-
-中文编译 : 英淑萍 （ Im Sopheap ）
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-
----
 ### 柬中高度评价排雷合作成果 续深化民生与安全领域协作
 
 *2026-02-12｜Agence Kampuchea Presse - AKP*
@@ -266,6 +266,216 @@
 
 
 ---
+### 东盟重申打击非法武器贸易的承诺，并支持东盟排雷行动区域中心（ARMAC）
+
+*2026-10-22｜Agence Kampuchea Presse - AKP*
+
+Single Featured Post
+
+东盟重申打击非法武器贸易的承诺，并支持东盟排雷行动区域中心（ARMAC）
+
+东盟重申，将致力于加强区域和国际合作，预防和打击小型武器和轻武器的非法贸易，同时支持相关工作，以应对地雷及战争遗留爆炸物造成的人道主义影响。
+
+10月21日，柬埔寨常驻联合国代表兼大使谢乔（Keo Chhea）在美国纽约联合国总部举行的联合国大会第一委员会（裁军与国际安全委员会）关于“常规武器”议题的讨论中，代表东盟发表声明，强调了上述承诺。
+
+谢乔大使在声明中强调，加强信息交流与能力建设至关重要，有助于凝聚各方力量，共同预防和打击小型武器和轻武器的非法贸易。
+
+他还强调，东盟支持东盟排雷行动区域中心（ARMAC）的相关工作，以应对地雷及战争遗留爆炸物所造成的人道主义后果。
+
+中文编译: 英淑萍（Im Sopheap）
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg?w=800&quality=75"></div>
+
+东盟重申打击非法武器贸易的承诺，并支持东盟排雷行动区域中心（...
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/zsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg?w=800&quality=75"></div>
+
+柬埔寨首相呼吁民众相信政府维护国家领土完整的努力
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/qUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg?w=800&quality=75"></div>
+
+联合国海洋法公约调解委员会同意将柬埔寨提出的建议纳入建立信任...
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/MWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg?w=800&quality=75"></div>
+
+普拉索昆副首相：恢复外交关系是和平解决争端的关键
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/20/siqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 柬埔寨首相呼吁民众相信政府维护国家领土完整的努力
+
+*2026-10-22｜Agence Kampuchea Presse - AKP*
+
+柬埔寨首相呼吁民众相信政府维护国家领土完整的努力
+
+柬埔寨首相洪玛奈亲王呼吁柬埔寨人民给予王国政府时间，并信任政府为解决柬泰边境问题所作出的努力。他强调，在维护国家领土完整方面，必须保持冷静，并采取审慎细致的处理方式。
+
+洪玛奈亲王于今日上午在金边索卡酒店（Sokha Phnom Penh Hotel）出席《2026—2030年微型、小型和中型企业发展国家战略》正式启动仪式时发表上述讲话。
+
+他强调，领土问题和维护国家主权是每个人都高度重视和关切的重大事项，并重申王国政府从未放弃捍卫国家领土的责任。
+
+洪玛奈亲王批评反对派政治人物翁森安（Um Sam An）在缺乏明确证据、仅凭传闻的情况下，对52号至59号界碑之间的边境地区提出指控。他表示，此类言论可能误导公众，并在柬埔寨人民之间制造猜疑与分歧。
+
+首相还提醒公众，不要轻信缺乏事实依据的信息，以免造成误解。他呼吁民众给予政府充分时间，让政府以审慎的方式继续开展工作，维护柬埔寨的领土完整。
+
+他进一步批评反对派团体，特别是在选举临近之际，指责他们通过提出指控和设置条件来谋取政治利益，并试图逃避责任，而非真正展现爱国精神。
+
+洪玛奈亲王还针对翁森安有关边境问题的言论提出质疑，询问对方为何不愿返回柬埔寨，就这一问题展开直接、面对面的辩论。
+
+中文编译: 英淑萍（Im Sopheap）
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/zsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/qUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/MWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/20/siqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 联合国海洋法公约调解委员会同意将柬埔寨提出的建议纳入建立信任措施一揽子方案
+
+*2026-10-21｜Agence Kampuchea Presse - AKP*
+
+联合国海洋法公约调解委员会同意将柬埔寨提出的建议纳入建立信任措施一揽子方案
+
+柬新社 金边， 2026 年 10 月 21 日
+
+根据《联合国海洋法公约》（UNCLOS）设立的调解委员会已同意将柬埔寨提出的四项关键建议纳入建立信任措施一揽子方案，旨在缓解紧张局势，为和平解决柬埔寨与泰国之间的海上边界争端创造有利环境。
+
+柬埔寨副首相兼外交与国际合作部大臣普拉索昆阁下于2026年10月20日在柬埔寨国家电视台（TVK）播出的特别专访中宣布了这一成果。此前，调解委员会已在荷兰海牙举行第二次会议。
+
+这四项建议涵盖：开展建设性公共沟通、避免威胁或使用武力、将外交代表级别恢复至适当水平，以及全面落实现有协议。
+
+双方预计将避免发表可能损害谈判进程的煽动性言论，并承诺不在有关海域进行军事威胁或使用武力，以确保航行安全并保护沿海渔业社区的生计。
+
+在外交代表级别方面，柬埔寨提议将双方关系恢复至适当水平，包括让双方外交使团副团长返回各自岗位。此前，两国外交代表级别均已降至二等秘书级别。这项措施旨在维持两国政府之间的直接沟通，特别是两国总理和外交部长之间的沟通，以便通过外交途径而非军事手段解决问题。
+
+第四项建议要求双方忠实落实现有协议，尤其是停火协议以及2025年12月27日发表的《联合声明》。普拉索昆副首相强调，陆地上的紧张局势可能对海上调解进程产生负面影响。因此，尽管调解委员会的职责范围涉及海洋事务，双方仍有必要遵守与陆地问题相关的协议。
+
+双方还同意在两国海军指挥官之间建立直接热线，以便在谈判期间及时处理紧急海上事件。此外，调解委员会承认柬埔寨有权在国际舞台上发表声明，以澄清事实、维护其合法权利并纠正不实信息。
+
+针对泰国此前指责柬埔寨将自己塑造成受害者的说法，普拉索昆副首相表示：“柬埔寨没有必要扮演受害者的角色，因为我们本来就是受害者。”
+
+他强调，这些建立信任措施具有重要的法律、政治和道义意义，因为相关措施是在海牙和平宫内开展的。和平宫是国际法院（ICJ）和常设仲裁法院（PCA）的所在地。
+
+他将各方在这些国际机构面前作出的承诺，比作在佛塔内佛教僧侣面前立誓，以此强调遵守国际法和履行外交承诺的重要性。
+
+普拉索昆阁下表示，调解委员会第三次会议将于2026年11月23日至27日在马来西亚吉隆坡举行，第四次会议则计划于2027年1月下旬在海牙举行。
+
+中文编译 : 英淑萍 （ Im Sopheap ）
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/zsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/qUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/MWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/20/siqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 普拉索昆副首相：恢复外交关系是和平解决争端的关键
+
+*2026-10-21｜Agence Kampuchea Presse - AKP*
+
+普拉索昆副首相：恢复外交关系是和平解决争端的关键
+
+柬新社 金边， 2026 年 10 月 21 日
+
+柬埔寨副首相兼外交与国际合作部大臣普拉索昆阁下强调，恢复柬埔寨与泰国之间的外交关系至关重要。他表示，加强外交代表级别将有助于两国和平解决争端、防止误解，并加强双边合作。
+
+在周二晚间由柬埔寨国家电视台（TVK）播出的特别专访中，普拉索昆阁下谈及了柬埔寨与泰国根据《联合国海洋法公约》（UNCLOS）设立的调解委员会第二次会议的成果。
+
+他表示，加强外交代表级别对两国都十分重要，因为这有助于促进两国人民之间的相互尊重与友谊。在紧张局势和冲突期间，外交关系更显重要，因为外交渠道能够帮助双方维持和平关系，通过对话而非军事手段解决争端，维护和平并防止误解。
+
+他指出，目前，柬埔寨与泰国之间的外交关系已降至二等秘书级别，这是两国之间最低级别的外交代表关系。
+
+普拉索昆阁下解释说，恢复外交关系并非一项新的倡议。去年，两国总理在吉隆坡达成一致，同意将外交关系恢复至适当级别，并责成双方外交部长共同努力，落实这一协议。
+
+经过多轮磋商，双方就各自外交使团副团长返回驻在国外交机构的日期达成一致。然而，随着紧张局势持续升级，该安排的落实工作随后受到阻碍。
+
+他补充说，今年5月，两国总理再次同意采取建立信任的措施，以恢复双边关系，其中包括让双方外交使团副团长返回各自岗位。尽管会后双方互换了外交照会，但这一安排至今仍未落实。
+
+普拉索昆阁下表示，柬埔寨始终坚信，恢复外交关系对于建立有效的沟通渠道至关重要，使两国能够通过外交手段而非军事手段解决彼此之间的问题。
+
+他表示，希望泰国既然已表明致力于外交与对话，就能将这些承诺转化为实际行动，落实两国此前达成的各项协议。
+
+中文编译 : 英淑萍 （ Im Sopheap ）
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/zsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/qUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/MWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/20/siqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 柬埔寨与法国重申贸易合作承诺
+
+*2026-10-20｜Agence Kampuchea Presse - AKP*
+
+柬新社 金边， 2026 年 10 月 20 日
+
+2026年10月19日，柬埔寨王国商业部部长占尼莫尔阁下在巴黎与法兰西共和国负责对外贸易和经济吸引力事务的部长级代表尼古拉·福里西耶阁下举行双边会晤。双方重申，将进一步深化双边经济关系，加强贸易合作。
+
+会晤在柬埔寨国家展馆举行。占尼莫尔阁下高度评价柬埔寨与法国之间的良好关系。
+
+她表示，这是柬埔寨商业部首次组织设立柬埔寨国家展馆，并促成约30家柬埔寨企业参展，展示本国产品并寻求新的商业合作伙伴。此外，柬埔寨稻米联合会展馆也组织了12家大米出口企业参加2026年巴黎国际食品展（SIAL Paris 2026）。
+
+占尼莫尔部长确认，柬埔寨将继续参加未来几届巴黎国际食品展，以便展示更多具有发展潜力的柬埔寨产品，并在国际舞台上进一步推广柬埔寨商品。
+
+尼古拉·福里西耶阁下对占尼莫尔阁下及柬埔寨代表团出席2026年巴黎国际食品展表示热烈欢迎，并对双方在其他具有潜力的领域加强贸易合作表达了乐观态度。
+
+他还对法国与柬埔寨之间卓有成效的合作及密切关系表示感谢。
+
+巴黎国际食品展凭借其独特的展会优势，持续吸引来自全球130多个国家的约8,000家参展商、285,000名参观者以及众多潜在采购商。
+
+中文编译 : 英淑萍 （ Im Sopheap ）
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/zsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/qUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/MWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/20/siqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/web.archive.org/web/20261024045920im_/https:/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
 ### 汪文斌大使向2108户流离失所家庭提供援助物资
 
 *2026-04-12｜Agence Kampuchea Presse - AKP*
@@ -281,8 +491,6 @@ Single Featured Post
 柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停...
 
 世界最美海湾俱乐部高度赞赏与柬埔寨的合作
-
-柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -315,8 +523,6 @@ Single Featured Post
 柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停...
 
 世界最美海湾俱乐部高度赞赏与柬埔寨的合作
-
-柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -356,8 +562,6 @@ Single Featured Post
 
 世界最美海湾俱乐部高度赞赏与柬埔寨的合作
 
-柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -375,8 +579,6 @@ Single Featured Post
 柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停...
 
 世界最美海湾俱乐部高度赞赏与柬埔寨的合作
-
-柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -410,8 +612,6 @@ Single Featured Post
 
 世界最美海湾俱乐部高度赞赏与柬埔寨的合作
 
-柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -441,8 +641,6 @@ Single Featured Post
 柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停...
 
 世界最美海湾俱乐部高度赞赏与柬埔寨的合作
-
-柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -477,8 +675,6 @@ Single Featured Post
 柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停...
 
 世界最美海湾俱乐部高度赞赏与柬埔寨的合作
-
-柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -515,7 +711,5 @@ Single Featured Post
 柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停...
 
 世界最美海湾俱乐部高度赞赏与柬埔寨的合作
-
-柬埔寨严厉打击1,018处涉嫌网络诈骗窝点，逮捕逾32,000名嫌疑人
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website

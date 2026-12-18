@@ -22,6 +22,8 @@
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5f2%2Flive%2Fafc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp&q=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75" alt="一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
 圖像加註文字， 羅伯特·伊薩博克是肯尼亞大學生和玩家，他說他白天上課，晚上打遊戲，收入可觀。
@@ -170,6 +172,8 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 少女案件的下一次聆訊定於1月11日舉行。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5f2%2Flive%2Fafc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp&q=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
+
 另外兩名涉嫌施襲者分別是17歲和13歲的少年，兩人均被控謀殺罪。
 
 17歲的少年已被確認為奈扎亞·加迪斯特（Naizaya Gaddist）。他的律師曾試圖將案件轉交量刑較輕的家事法庭審理，但未能成功，因此他將以成年人身份受審。他已否認控罪。
@@ -277,6 +281,8 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 近兩年來，參眾兩院的共和黨人一直努力推進這位美國總統的政策議程——減稅、大幅增加移民執法經費，以及批准他的政府官員與司法任命。
 
 與此同時，特朗普的黨友在立法監督上一直輕描淡寫。當政府官員出席國會委員會作證時，他們通常可以指望共和黨多數給予友善接待。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5f2%2Flive%2Fafc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp&q=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
 
 在參議院銀行委員會的聽證會上，商務部長霍華德·盧特尼克（Howard Lutnick）——特朗普最親密的朋友與盟友之一——因美國先進電腦晶片出口政策，遭到民主黨與共和黨兩黨議員嚴加詰問。
 
@@ -605,6 +611,8 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 *2026-12-17 06:51｜伊奧內·威爾斯 （ Ione Wells）*
 
 在上週一場美國國會機密聽證會中，輝達黃仁勳坦承，發生婚外性關係的數量超出先前說法，涉及多國女性，包含一名台灣女性。該公司與晶片出口監管問題也再度受質疑。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5f2%2Flive%2Fafc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp&q=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
 
 圖像加註文字， 《紐約時報》與路透社均引述熟悉證詞的消息人士報導，黃仁勳承認曾與多位外籍人士發生性關係。一名熟悉程序的消息人士向BBC證實，這些報導屬實。
 
@@ -2808,6 +2816,8 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5f2%2Flive%2Fafc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp&q=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
+
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2e34%2Flive%2Fdbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp&q=75" alt="餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。"></div><p align="center"><em>餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。</em></p>
@@ -2931,6 +2941,8 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 當莉迪雅還是胎兒時，她在母親的子宮內發育時吸收了另一枚受精卵的細胞，也就是所謂的「消失雙胞胎」。
 
 其中一些細胞想必已在她的生殖系統內定居，包括卵巢。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff5f2%2Flive%2Fafc53d00-f98d-11f1-9271-195d8410df2e.jpg.webp&q=75" alt="英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。"></div><p align="center"><em>英偉達執行長黃仁勳在上週出席眾議院情報委員會閉門聽證會後離開。</em></p>
 
 親子鑑定之所以未能確認她是孩子的生母，是因為從基因鑑定的結果來看，莉迪雅其實是孩子們的姨母。
 

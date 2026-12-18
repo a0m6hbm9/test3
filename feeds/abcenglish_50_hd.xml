@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T08:34:08+00:00</updated>
+  <updated>2026-12-18T09:04:02+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/duffy-smith-nz-partnership-hurts-australia-day-two-adelaide-test/107519038</id>
+    <title>Kiwi tail's awkward shapes enough to heap more pain on Aussie bowlers</title>
+    <updated>2026-12-18T09:04:02+00:00</updated>
+    <author>
+      <name>Russell Jackson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Australia looked to be having a rare genuinely good day in Adelaide before some new but strangely familiar foes brought them to heel.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/duffy-smith-nz-partnership-hurts-australia-day-two-adelaide-test/107519038"/>
+    <summary>Australia looked to be having a rare genuinely good day in Adelaide before some new but strangely familiar foes brought them to heel.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-18T09:04:02+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-2/107516586</id>
     <title>Quick hits: Another Smudge spectacular as Latham gives him a life</title>
@@ -261,7 +276,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/elizabeth-holmes-files-motion-to-vacate-fraud-conviction/107517146</id>
-    <title>Elizabeth Holmes seeks to overturn Theranos fraud conviction</title>
+    <title>Elizabeth Holmes files motion to be released from prison</title>
     <updated>2026-12-18T05:13:21+00:00</updated>
     <author>
       <name>Audrey Courty</name>
@@ -358,21 +373,5 @@
     <category term="World Politics"/>
     <category term="History"/>
     <published>2026-12-18T04:43:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/jack-bowd-guilty-newell-highway-fatal-crash/107299416</id>
-    <title>Man found guilty over 140kph highway crash that killed four people</title>
-    <updated>2026-12-18T04:42:38+00:00</updated>
-    <author>
-      <name>Zaarkacha Marlan</name>
-    </author>
-    <content type="html"><![CDATA[<p>A District Court judge finds Jack Bowd, 25, was driving a speeding ute that crashed head-on into a van on the Newell Highway south of Dubbo, killing four people.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/jack-bowd-guilty-newell-highway-fatal-crash/107299416"/>
-    <summary>A District Court judge finds Jack Bowd, 25, was driving a speeding ute that crashed head-on into a van on the Newell Highway south of Dubbo, killing four people.</summary>
-    <category term="Courts"/>
-    <category term="Road Accidents and Incidents"/>
-    <category term="Police"/>
-    <published>2026-12-18T04:42:38+00:00</published>
   </entry>
 </feed>

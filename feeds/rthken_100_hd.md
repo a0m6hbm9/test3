@@ -1,3 +1,23 @@
+### IShowSpeed surpasses 64m subscribers in HK
+
+*2026-12-18 16:52*
+
+added by RTHK
+
+IShowSpeed surpasses 64m subscribers in HK
+
+2026-12-18 HKT 16:52
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882055_1_20261218163833.jpg&q=75" alt="IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream"></div>
+
+IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream
+
+American YouTuber IShowSpeed surpassed 64 million subscribers during his livestream in Hong Kong on Friday. Born Darren Watkins Jr, the 21-year-old online personality was in the city as part of his second Asian tour. He began streaming around noon, exploring Hong Kong from a ride on the Aqua Luna to a visit to fortune tellers on Temple Street. "To be honest, next time I'm going to learn Cantonese ... I'm going to learn more languages when I come come back. I promise you all," he said. At around 3.15pm, he reached 64 million subscribers and celebrated with fans by doing a backflip. In the afternoon, he visited the old Yau Ma Tei police station with his brother before taking a helicopter tour around Hong Kong Island. "I love my Hong Kong fans...the support you all give me is unmatchable," he said. Throughout the livestream, IShowSpeed was greeted by local stars, including Cantopop group Grasshopper, singer Gareth.T and actor Tony Hung.
+
+Edited by Tony Sabine
+
+
+---
 ### IShowSpeed livestreams HK on second Asian tour
 
 *2026-12-18 16:06*
@@ -1979,23 +1999,3 @@ John Denholm (third left) says the Strait of Hormuz has become more dangerous th
 The number of incidents affecting ships along the Strait of Hormuz has increased despite the recent ease of overall tensions in the Middle East, according to the International Chamber of Shipping (ICS). ICS chairman John Denholm on Tuesday said the situation for traffic through the Bab el-Mandeb – the strait at the mouth of the Red Rea – had improved, even though the Hormuz strait had become more dangerous than it had been during the summer. "Against that, Bab el-Mandeb has really opened up. I think unless you’re one of the nationalities that the Houthis are targeting, it’s pretty safe for you to go through Bab el-Mandeb, and we are seeing a huge amount of increased traffic going through the Suez Canal again, which is effectively that artery returning to normality,” he said. “I think Hormuz hasn’t become easier, but actually Bab el-Mandeb has become easier. That has a huge impact on reducing the amount of tonne miles [that ships need to sail] and increasing the efficiency of shipping.” He expressed hope there would be a peaceful resolution to the war that broke out in February, when US and Israeli forces attacked Iran, adding that the conflict has put sea farers and the marine environment at risk. Separately, Denholm expects Hong Kong to take on a new role in leading the green revolution and decarbonisation within the shipping sector due to its ability to supply green fuel to vessels. It comes as the government is working to turn the city into a high-quality green maritime fuel bunkering and trading centre. It aims to establish five green shipping and energy corridors by 2030 as unveiled in its inaugural five-year plan. “Availability of fuels is one of the big impediments to decarbonisation,” Denholm said. “Through China’s development of hydrogen, in bulk and in volume, Hong Kong is going to be one of the few places, one of the leaders in producing modern green fuels, and that is therefore going to be central to the revolution in decarbonisation.” He described the SAR as "strategically, ideally placed on the mouth of a great river with a great seaport on the main trade route", which will go from strength to strength under the government's support for the shipping sector.
 
 Edited by Tony Sabine
-
-
----
-### eClass system goes offline after 'malicious attack'
-
-*2026-12-15 13:47*
-
-added by RTHK
-
-eClass system goes offline after 'malicious attack'
-
-2026-12-15 HKT 13:47
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881586_1_20261215121544.jpg&q=75" alt="An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable."></div>
-
-An online photo shows a school laying out in a message to readers the reasons the eClass system is unavailable.
-
-An online electronic learning and school administration platform used by institutions and parents has suffered abnormal connectivity problems, with some campuses issuing notices to say the system is having issues on Tuesday. Some parents who tried to log in on Tuesday morning were unable to do so, getting instead screen messages stating that the server could not be connected and to try again later. One school posted a notice on its website saying the eClass system had a security problem. The notice said a malicious attack was found on Monday and that, after further investigation and a risk assessment, more time was needed for security checks and related work in order to safeguard school systems and data. The school said it would switch to paper-based roll calls instead of using the system. Other schools also told parents that the system was down and would be suspended for the whole of Tuesday. In response, the Education Bureau said it was highly concerned about the outage, saying it had immediately reached out to the software developer to find out the latest progress. It also urged the supplier to carry out a thorough and full investigation of the security loopholes and to report to as well as seek help from government departments immediately when necessary. The platform is a commercial service provided by a private organisation that is procured and used by schools according to their own needs, it said. The bureau said it is maintaining close communication with schools, reminding them to take urgent measures to plug security loopholes and to activate school-based contingency mechanisms, flexibly using other channels to keep in touch with parents and handle daily school affairs, and to make flexible arrangements where necessary.
-
-Edited by Edmond Fong

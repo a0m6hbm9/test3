@@ -1,3 +1,13 @@
+### Kiwi tail's awkward shapes enough to heap more pain on Aussie bowlers
+
+*2026-12-18 09:04｜Russell Jackson*
+
+Australia looked to be having a rare genuinely good day in Adelaide before some new but strangely familiar foes brought them to heel.
+
+標籤：Cricket、Sport
+
+
+---
 ### Quick hits: Another Smudge spectacular as Latham gives him a life
 
 *2026-12-18 08:34*
@@ -168,7 +178,7 @@ Domestic violence advocates say non-fatal strangulation is a "warning sign" for 
 
 
 ---
-### Elizabeth Holmes seeks to overturn Theranos fraud conviction
+### Elizabeth Holmes files motion to be released from prison
 
 *2026-12-18 05:13｜Audrey Courty*
 
@@ -235,13 +245,3 @@ A new report says the rising cost of houses in regional Victoria is not matching
 The comments were among newly declassified files which also include reactions to Vladimir Putin becoming Russia's acting president in 1999.
 
 標籤：Unrest, Conflict and War、World Politics、History
-
-
----
-### Man found guilty over 140kph highway crash that killed four people
-
-*2026-12-18 04:42｜Zaarkacha Marlan*
-
-A District Court judge finds Jack Bowd, 25, was driving a speeding ute that crashed head-on into a van on the Newell Highway south of Dubbo, killing four people.
-
-標籤：Courts、Road Accidents and Incidents、Police

@@ -1,3 +1,23 @@
+### IShowSpeed surpasses 64m subscribers in HK
+
+*2026-12-18 16:52*
+
+added by RTHK
+
+IShowSpeed surpasses 64m subscribers in HK
+
+2026-12-18 HKT 16:52
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882055_1_20261218163833.jpg&q=75" alt="IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream"></div>
+
+IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream
+
+American YouTuber IShowSpeed surpassed 64 million subscribers during his livestream in Hong Kong on Friday. Born Darren Watkins Jr, the 21-year-old online personality was in the city as part of his second Asian tour. He began streaming around noon, exploring Hong Kong from a ride on the Aqua Luna to a visit to fortune tellers on Temple Street. "To be honest, next time I'm going to learn Cantonese ... I'm going to learn more languages when I come come back. I promise you all," he said. At around 3.15pm, he reached 64 million subscribers and celebrated with fans by doing a backflip. In the afternoon, he visited the old Yau Ma Tei police station with his brother before taking a helicopter tour around Hong Kong Island. "I love my Hong Kong fans...the support you all give me is unmatchable," he said. Throughout the livestream, IShowSpeed was greeted by local stars, including Cantopop group Grasshopper, singer Gareth.T and actor Tony Hung.
+
+Edited by Tony Sabine
+
+
+---
 ### IShowSpeed livestreams HK on second Asian tour
 
 *2026-12-18 16:06*
@@ -969,25 +989,5 @@ Liverpool's young guns fire Reds into League Cup semis
 James McConnell scored his first senior Liverpool goal in a 4-2 win over Bournemouth at Anfield. Photo: Reuters
 
 Liverpool's youngsters showed their misfiring senior team-mates how it should be done on Wednesday, demonstrating a clinical edge to overcome Bournemouth 4-2 and join Manchester City in the League Cup semi-finals. Andoni Iraola made seven changes against his former side, resting Dominik Szoboszlai, Florian Wirtz, Cody Gakpo and Alexander Isak, after his team had scored just once in three games. The changes paid off handsomely as the Reds romped into a 4-0 lead courtesy of James McConnell's opener, an impressive double from Victor Munoz and Trey Nyoni's dazzling solo effort. Bournemouth pulled two goals back to set nerves jangling among home fans but 10-time League Cup winners Liverpool saw the game out and join City and Crystal Palace in the last four. "Happy because we are in the semi-finals and with the performance. I think until 4-0, we played well," Iraola told ITV. "We know it is always difficult against Bournemouth, but I think we have had very, very good minutes today and also have been more clinical than we were against Porto and Leeds, where we had more or less the same chances and we couldn't score." Bournemouth boss Marco Rose made multiple changes of his own as the Cherries hunted their first-ever win at Anfield, and his team bossed possession in the early stages against an untidy home team. Liverpool gradually found their feet and were rewarded when 22-year-old midfielder McConnell found the bottom corner with a first-time shot that went in off the post in the 36th minute. Bournemouth's defence failed to deal adequately with Jeremie Frimpong's cross and was a suggestion of handball from Munoz as the ball made its way to McConnell but VAR is not in operation at this stage of the competition. Liverpool capitalised on their momentum to double their lead just four minutes later. McConnell released Munoz, who charged forward, shrugging off the attentions of defender Bafode Diakite before finishing confidently. Bournemouth made a triple substitution at half-time in an attempt to turn the tide, bringing on Amine Adli, Antonio Silva and Justin Kluivert. But Munoz, 23, scored his second of the night after another rampaging run five minutes after the restart. Midfielder Nyoni, 19, then joined the party, dancing through the Bournemouth defence before rolling the ball into the corner. It appeared to be job done for Liverpool but Bournemouth had other ideas, pulling two goals back through Diakite and Adli. The visitors had further chances but failed to take them, slipping to a fourth straight defeat. Bournemouth are now winless in five matches in all competitions after an impressive 11-match winning run before that. Palace beat Sunderland 1-0 in Wednesday's other clash between two Premier League strugglers. Quinten Timber scored the only goal of the game shortly before half-time, firing an unstoppable effort into the bottom corner. City beat third-tier Bradford 5-0 on Tuesday while Arsenal's conquerors, Fleetwood, host Everton on Thursday, hunting another Premier League scalp. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### PSG see off Sundowns to retain Intercontinental Cup
-
-*2026-12-17 07:47*
-
-added by RTHK
-
-PSG see off Sundowns to retain Intercontinental Cup
-
-2026-12-17 HKT 07:47
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881837_1_20261217073657.jpg&q=75" alt="PSG retained the Intercontinental Cup with a 2-0 win at the Ahmad bin Ali Stadium in Qatar. Photo: Reuters"></div>
-
-PSG retained the Intercontinental Cup with a 2-0 win at the Ahmad bin Ali Stadium in Qatar. Photo: Reuters
-
-Paris Saint-Germain beat South Africans Mamelodi Sundowns 2-0 on Wednesday to claim their second successive Fifa Intercontinental Cup. Ferran Torres's 10th goal of the season since arriving from Barcelona and a late Quentin Ndjantou strike were enough to ensure Luis Enrique's Champions League winners held onto their title in Doha. As European champions, PSG advanced directly to the title-match of the competition, which is played in a similar format to the old Club World Cup. Luis Enrique opted for a strong starting XI, featuring a midfield trio of Vitinha, Joao Neves and Warren Zaïre-Emery, as well as star forward Ousmane Dembélé and defensive stalwarts Marquinhos and Achraf Hakimi. CAF Champions League winners Mamelodi claimed their spot in the Intercontinental Cup with a penalty shoot-out victory over Copa Libertadores champions Palmeiras of Brazil on Saturday. After a 0-0 draw between the champions of Africa and South America, Sundowns goalkeeper Ronwen Williams saved two spot-kicks to make Mamelodi the first representatives of their continent in the final since Raja Casablanca in 2013. The South African shot-stopper was again between the sticks against PSG behind a solid team, which also included star midfielder Teboho Mokoena. PSG dominated the ball in the opening half at the Ahmad bin Ali Stadium but struggled to break down the determined Sundowns. The break came for the French champions just shy of the interval as Torres tapped in on 44 minutes following slick build-up play around the box by Nuno Mendes and Senny Mayulu. With the South Africans now breached, PSG pressed forward and Mayulu saw a snapshot fly wide before Dembélé appealed in vain for a penalty right on the stroke of half-time after a collision between the former Ballon d'Or winner and Mokoena inside the Mamelodi box. Neves shaved the post in the second period, while PSG goalkeeper Matvey Safonov denied Thabang Matuludi from distance as the tie rumbled towards its conclusion. Ndjantou then sealed the win for PSG inside the final three minutes as the 19-year-old substitute beat Williams at the near post with a low shot. (AFP)
 
 Edited by Cecil Wong

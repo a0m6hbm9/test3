@@ -1,3 +1,83 @@
+### Sindikat penipuan pakai motor tarik uang, 16 warga Vietnam-Taiwan diproses
+
+*2026-12-18 17:06｜Shantina*
+
+Biro Investigasi Kriminal baru-baru ini membongkar sindikat penipuan, yang mendaftarkan motor atas nama PMA untuk dipakai menarik dana hasil kejahatan. Polisi menangkap 16 orang, mencakup pemasok motor dan kurir asal Vietnam, serta menyita 300 STNK. Sebagian motor bahkan masih tercatat atas nama PMA yang sudah meninggalkan Taiwan. Hal ini sebenarnya sudah diperingatkan legislator dua tahun yang lalu, namun kini kembali mencuat.
+
+Sejumlah polisi menaiki tangga menuju kantor warga Vietnam bermarga Li di Taichung untuk menggeledah. Di lokasi lain, tim khusus berpencar untuk menggeledah setiap sudut kendaraan tersangka utama dengan teliti.
+
+Polisi menyita sekitar 300 STNK dan puluhan motor di luar asrama pria bermarga Li, 25 tahun, yang diduga memakai nama pekerja migran Vietnam yang telah pulang untuk dimanfaatkan sindikat penipuan.
+
+==Hsieh Yu-lin // Kepala Unit 2, Korps Investigasi IV, Biro Investigasi Kriminal (CIB)== Berdasarkan pemeriksaan awal, terdapat lebih dari 20 korban Dengan total kerugian finansial diperkirakan mencapai NT$1 juta
+
+Li diketahui menjual motor bekas ke warga Vietnam dengan selisih NT$2.000-3.000 atau menyewakannya ke sindikat, serta merekrut pekerja migran atau pelajar Vietnam sebagai kurir ATM. Sepuluh warga Vietnam dan tujuh warga Taiwan telah diamankan.
+
+Penghapusan kewajiban surat persetujuan majikan sejak 2022 memberi kesetaraan bagi pekerja migran membeli kendaraan, tetapi membuka celah pengawasan. Sejak 2024, legislator sudah memperingatkan soal oknum memakai nama pekerja migran untuk mendaftarkan banyak motor, yang bahkan mencapai puluhan motor atas satu nama. Ketidaksesuaian data pemilik dan pengendara menghambat pelacakan kasus kecelakaan maupun penipuan, terutama jika pemilik sudah meninggalkan Taiwan, serta mempersulit klaim ganti rugi. Hak pekerja migran dalam membeli kendaraan memang patut dilindungi. Untuk mencegah oknum tidak bertanggung jawab memanfaatkan nama pekerja migran untuk mendaftarkan kendaraan, kini pemerintah dituntut menata pengawasan yang efektif tanpa membatasi hak pekerja migran.
+
+
+---
+### Bank sentral naikkan suku bunga 0,125 poin persentase, rediskonto jadi 2,125%
+
+*2026-12-18 17:06｜Diana Lee*
+
+Bank Sentral Taiwan akhirnya menaikkan suku bunga sebesar 0,125 poin persentase setelah 10 kali berturut-turut mempertahankannya, dalam dua setengah tahun, sehingga suku bunga rediskonto menjadi 2,125%. Pertimbangan utama adalah tekanan inflasi dalam negeri yang naik belakangan ini, sekaligus merevisi proyeksi IHK Taiwan tahun ini menjadi 2,07 persen, dan laju pertumbuhan PDB menjadi 13,5 persen.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305339%2Fcover.jpg&q=75"></div>
+
+Rapat dewan direksi Bank Sentral kuartal keempat memutuskan menaikkan suku bunga sebesar 0,125 poin persentase, sehingga suku bunga rediskonto naik menjadi 2,125%. Langkah preventif ini diambil untuk mencegah lonjakan biaya memicu inflasi putaran kedua, sekaligus menaikkan proyeksi pertumbuhan ekonomi tahun ini menjadi 13,5%, dan IHK menjadi 2,07%. Namun, Bank Sentral menekankan hal ini bukan berarti Taiwan memasuki siklus kenaikan suku bunga, dan ke depannya akan memantau perkembangan inflasi setiap kuartal. Terkait pelemahan dolar Taiwan belakangan ini, Bank Sentral menilai hal ini terutama dipicu oleh aksi ambil untung investor asing, bukan perbedaan suku bunga. Jika gejolak nilai tukar tidak terkendali, Bank Sentral akan turun tangan untuk menjaga stabilitas pasar.
+
+
+---
+### Tak dukung pemimpin Taiwan? Trump bantah pernyataan Tiongkok
+
+*2026-12-18 17:05｜Shantina*
+
+Usai pertemuan keempat Trump dan Xi, pihak Tiongkok mengklaim bahwa "Trump tidak mendukung gagasan dan tindakan pemimpin wilayah Taiwan." Namun, Kementerian Luar Negeri AS membantah bahwa klaim tersebut tidak akurat, serta menegaskan kembali bahwa kebijakan AS terhadap Taiwan tidak berubah. MAC juga menyebutkan bahwa pemerintah Tiongkok kerap melebih-lebihkan, atau memelintir pernyataan, serta menekankan Taiwan-AS tetap menjalin komunikasi erat.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305338%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Tiongkok mengklaim Trump tak mendukung pemimpin Taiwan setelah pertemuan keempatnya dengan Xi Jinping. Namun, Trump membantah dengan menyebut isu Taiwan nyaris tak dibahas, sementara AS menegaskan kutipan Beijing keliru dan menegaskan kebijakan terhadap Taiwan tidak berubah.
+
+Kementerian Luar Negeri Taiwan (MOFA) membantah klaim Tiongkok, sementara Dewan Urusan Daratan (MAC) menilai Beijing memelintir pernyataan Trump.
+
+==Shen Yu-chung// Wakil Menteri Dewan Urusan Daratan (MAC)== Kami juga memperhatikan bahwa Dalam pernyataan Gedung Putih dan sejumlah pejabat terkait Secara khusus menyebutkan Mereka menentang tindakan sepihak yang mengubah status quo Jadi menurut saya, jika mengikuti penafsiran berlebihan Kantor Berita Xinhua Atau Kementerian Luar Negeri Tiongkok Pernyataan tersebut bisa diterjemahkan menjadi Amerika Serikat menentang segala pandangan, niat, maupun tindakan Pemimpin Tiongkok yang ingin mengubah status quo
+
+Bandara Xiang’an Xiamen yang berjarak 10 kilometer dari Kinmen dijadwalkan beroperasi Januari depan. Wakil Menteri MAC Shen Yu-zhong menyebut jalur dan ketinggian terbang sudah disepakati. Namun usulan “penggunaan bersama” masih rencana sepihak Tiongkok.
+
+Shen menegaskan komunikasi lintas selat tetap diperlukan. Urusan kesejahteraan warga tak perlu selalu dikaitkan dengan Konsensus 1992, seperti kesepakatan keselamatan penerbangan kali ini. Ia menegaskan bahwa berbagai persoalan yang dihadapi oleh kedua pihak pada dasarnya tidak seharusnya terganggu oleh persyaratan atau prasyarat politik.
+
+
+---
+### Siswa SMA 1 dituding memaki wali kelas, ratusan siswa beri dukungan kepada guru
+
+*2026-12-18 17:05｜Diana Lee*
+
+Seorang siswa SMA kelas satu di Chiayi diduga melontarkan kata tidak sopan kepada wali kelasnya, hingga membuat siswa lain geram. Ratusan siswa berkumpul di sekolah untuk menyerukan anti-perundungan. Pihak sekolah mengapresiasi kepedulian siswa, namun mengimbau agar siswa yang bersalah diberi kesempatan memperbaiki diri, serta tidak dihakimi secara publik atau dikucilkan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305337%2Fcover.jpg&q=75"></div>
+
+Ratusan siswa di sebuah SMA di Chiayi berkumpul di sekolah tanggal 17 siang untuk membela wali kelas. Guru tersebut dikenal tekun mengajar, ramah dan sangat disukai siswa. Namun ia diduga mendapat ucapan tidak pantas dari seorang siswa SMA satu saat jam istirahat siang, sehingga memicu kekecewaan siswa lain yang menyerukan anti-perundungan. Siswa terkait kemudian mengunggah permintaan maaf di medsos. Pihak sekolah mengapresiasi kepedulian siswa, namun mengimbau agar jangan melakukan penghakiman publik atau pengucilan terhadap siswa tersebut. Sementara itu, serikat guru menyatakan insiden ini menyoroti lemahnya kewenangan pendisiplinan guru, yang khawatir dan serba salah, sehingga justru siswa lain yang turun tangan dan membela.
+
+
+---
+### Picu kecanduan, TikTok didenda Uni Eropa sebasar 1,91 miliar euro
+
+*2026-12-18 17:05｜Shantina*
+
+Uni Eropa menjatuhkan denda sebesar hampir 68 miliar dolar Taiwan terhadap TikTok, tertinggi sejak UU Layanan Digital diberlakukan. Uni Eropa menilai fitur platform seperti gulir tanpa batas dan pemutaran video otomatis mudah memicu kecanduan. TikTok diminta membatasi fitur adiktif, serta melarang anak di bawah umur menggunakan platform tersebut pada malam hari. Namun, TikTok menyatakan keberatan dan akan mengajukan banding.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305336%2Fcover.jpg&q=75"></div>
+
+Uni Eropa menjatuhkan denda 1,91 miliar euro kepada TikTok pada tanggal 17 atas pelanggaran Undang-Undang Layanan Digital, menyamai rekor denda tertinggi. Komisi Eropa menilai fitur yang memicu kecanduan seperti gulir tanpa batas, putar otomatis, notifikasi berulang hingga rekomendasi personal membuat pengguna sulit berhenti. Kondisi ini dinilai membahayakan kesehatan fisik dan mental, terutama bagi anak-anak dan remaja.
+
+==Thomas Regnier // Juru Bicara Komisi Eropa== Di Eropa, 15 persen anak di bawah umur Menghabiskan lebih dari 4 jam sehari menggunakan TikTok (Jika diakumulasikan) ini setara dengan 10 tahun lebih dalam hidup mereka Dampaknya sangat serius, antara lain Kurang tidur, kecemasan, depresi, kesepian Serta menurunkan rasa percaya diri, dan ini hanya sebagiannya saja
+
+Uni Eropa juga meminta TikTok mengubah desain platform, termasuk mematikan fitur pemicu kecanduan seperti gulir tanpa batas, menyediakan pengingat istirahat efektif, serta mencegah akses anak dan remaja pada malam hari, atau menghadapi denda tambahan.
+
+Denda ini menjadi yang terbesar sejak Undang-Undang Layanan Digital berlaku pada 2023. Sebelumnya, X didenda pada Desember tahun lalu terkait verifikasi berbayar dan transparansi iklan, disusul penilaian awal terhadap Facebook dan Instagram milik Meta pada Juli lalu atas dugaan fitur pemicu kecanduan. Langkah ini diharapkan mendorong platform global memperhatikan dampak desainnya. Namun, TikTok menolak tegas putusan tersebut karena dianggap tak berdasar bukti objektif dan akan mengajukan banding.
+
+
+---
 ### 美商務部長赴國會談輝達案 聽證會發言重點一次看
 
 *2026-12-18 14:03｜更新：2026-12-18 14:03｜吳思嬋*
@@ -242,11 +322,9 @@
 ---
 ### 涉機密是否適用國民法官參審？ 院檢機關為馬德案持續交鋒
 
-*2026-12-18 12:34｜更新：2026-12-18 15:30｜莊志成*
+*2026-12-18 12:34｜更新：2026-12-18 16:59｜莊志成*
 
 前電視台主播「馬德」林宸佑涉共諜案遭收押，但全案該不該從國民法官參審改採一般審理，卻引起法務部長鄭銘謙和司法院祕書長高金枝在立法院爆發激烈口角，連一審的院檢機關橋頭地檢署和橋頭地院，也不斷隔空交火。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305313%2Fconversions%2Fp7EJcosrrb7Ut18XzrfLsjjI06NNKew0gyeKQaiG-cover_lg.webp&q=75"></div>
 
 前電視台主播「馬德」林宸佑涉共諜案遭起訴，歷經多次交保、撤銷與更裁，如今遭到收押禁見。只不過這起案件意外引發法務部長鄭銘謙與司法院祕書長高金枝在立法院激烈交鋒。
 
@@ -266,11 +344,9 @@
 ---
 ### 帳戶盜轉、個資外洩事件頻傳 金融科技展聚焦AI反制防詐
 
-*2026-12-18 15:41｜更新：2026-12-18 15:57｜許家瑞*
+*2026-12-18 15:41｜更新：2026-12-18 16:59｜許家瑞*
 
 2026年下半年陸續傳出數起金控資安事件，18日台北金融科技展各大金控秀出AI變革的成果，同時更聚焦討論如何應對防詐課題。有金控公司提出「AI反制AI」，要善用AI工具搶先防禦、修復系統弱點；也有企業強調，早就在民眾驗證端做出努力，以2階段的驗證保障安全。行政院副院長鄭麗君也表示，已經請各部會組成因應小組全力協助金融體系，先行補住漏洞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305314%2Fconversions%2FHZ1WYahQtsMMfHHMWjQMiXZ2NMRrTPozxyKYzSRn-cover_lg.webp&q=75"></div>
 
 撥打客服電話，輸入正確資料後馬上接通，不過電話另一頭不是真人，而是可以流利對話的AI客服。
 
@@ -294,11 +370,9 @@
 ---
 ### 逾6成民眾曾向AI求助心理困擾 諮商師：僅適合提供初步支持
 
-*2026-12-18 15:45｜更新：2026-12-18 15:58｜應磊奇*
+*2026-12-18 15:45｜更新：2026-12-18 16:58｜應磊奇*
 
 心情不好時有不少人會找AI求助，根據諮商心理師公會全聯會最新調查，超過6成受訪者曾用AI查詢心理困擾相關資訊，但有4成5也擔憂會有個資外洩的問題。專家對此表示，民眾可先向AI尋求初步支持，但強調AI無法取代專業心理諮商，若心理困擾嚴重仍應找醫療專業人員協助。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305315%2Fconversions%2FSFmGkYMwqn7obsSqfiCsYy5zFxt1DYE9oWYWFssk-cover_lg.webp&q=75"></div>
 
 這個月初高雄有1名國中生不明原因從校內高樓墜落，不幸身亡；無獨有偶，這個月中旬台中也有1名國中生下課時從校舍4樓墜落，送醫不治死亡。對此兒福聯盟曾調查顯示，全台有2成青少年曾出現自殺意念，且近半數選擇向生成式AI傾訴。不過諮商心理師提醒，AI缺乏臨床判斷與安全機制，很可能無法接住真正需要幫助的人。
 
@@ -314,11 +388,9 @@
 ---
 ### 古坑棋山國小打造科技溫室 模擬環境控制克服極端氣候
 
-*2026-12-18 15:50｜更新：2026-12-18 15:59｜王威雄*
+*2026-12-18 15:50｜更新：2026-12-18 16:57｜王威雄*
 
 古坑棋山國小打造科技溫室 模擬環境控制克服極端氣候
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305316%2Fconversions%2FkTKVRfepqPfr8WoPzBqGjVXTuNe6DtWoUe309rOd-cover_lg.webp&q=75"></div>
 
 雲林縣是農業大縣，為了讓學生對現代科技農業更進一步認識，古坑棋山國小活化學校空地打造溫室，並導入結合溫濕度感測、光照監控與自動澆灌與排風系統等，以植物照顧模組融入校園資訊課程，讓學生透過精準數據學習環境變因與農業發展，來克服極端氣候。
 
@@ -331,6 +403,28 @@
 古坑棋山國小校長陳登曜說明，「環境控制系統裡面，最根本基本知識架構就是植物照護模組，分別建置在我們5年級、6年級的校定資訊課程裡面。」
 
 校方就說，雲林縣屬於農業大縣，但面對極端氣候如何克服，透過植物照護模組結合實際食農場域，未來還會將回收雨水循環利用，讓學校的溫室成為永續生態有機農園。
+
+
+---
+### 搜救犬Wilson疑遭毆打致死 花蓮議員提案重啟內部調查
+
+*2026-12-18 16:17｜更新：2026-12-18 16:57｜溫嘉楷*
+
+花蓮搜救犬Wilson死亡案，經調查發現疑似是遭曾姓領犬員毆打致死後，外界對於花蓮縣消防局的誠信也產生質疑。花蓮縣議會今（18）日就有議員提案，要求縣府政風處必須重啟調查是否有長官涉嫌隱匿真相，也要求將消防局長吳兆遠移送懲戒法院。
+
+花蓮縣議會18日進入二、三讀議程，議員在臨時動議上提案，建請花蓮縣政府針對搜救犬Wilson死亡案，立即責成政風處重啟內部行政調查，並將消防局長吳兆遠正式移送懲戒法院審理。
+
+花蓮縣議員楊華美指出，「局處首長可以對議會說謊，可以縱容下屬偽造文書，或者他直接唆使偽造文書？而且完全不必負任何政治或行政責任，要求縣府立即將消防局局長移送懲戒法院。」
+
+消防局長吳兆遠今天則是沒有到場，議員痛批案情逆轉後，局長非但沒有留守崗位檢討，反而選在開議期間請假出國旅遊，而縣府也未予以阻止，根本蔑視議會監督權力。
+
+花蓮縣議員張美慧表示，「謊話連篇到現在，這次的議會還可以不來，新的縣長12月25日要宣誓上任，我是真的很擔心，同一個治理的方式、用同一批人，那花蓮縣真的是沒有一個好的未來。」
+
+Wilson死因從高空墜樓案情逆轉成疑似遭毆打致死，當初的調查報告究竟如何簽核過關？有無長官授意或施壓掩蓋？議員們要求政風處必須重啟調查，並限期向議會專案報告。
+
+花蓮縣政府政風處副處長吳冠儁回應，「目前這個案子因為已經在司法調查之中，相關的事證都已經掌握在地檢署以及檢調單位手上，我們如果說議會通過這樣的決議後，我們政風處當然是尊重並配合辦理。」
+
+議長當場裁示通過提案，但縣府秘書長彭偉族則是表示，全案目前還在司法調查階段，必須要等調查結果出爐後才會決定如何處置。
 
 
 ---
@@ -355,6 +449,48 @@
 律師林瓊嘉指出，「將觸犯《刑法》洩漏秘密罪、《個人資料保護法》，洩漏敏感資訊及醫療規定最重可處5年以下有期徒刑。」
 
 律師表示，除了刑事責任，當事人還可能面臨停業或廢止執照等行政處分，並須承擔病患提出的民事賠償請求。台中市衛生局強調，後續若查出院方督導不周，同樣可依違反《醫療法》，最高可處25萬元罰鍰，並將持續要求醫療機構落實人員管理與保密義務。
+
+
+---
+### 宜蘭陽交大醫院2期大樓上梁 擬設東部首座醫療直升機停機坪
+
+*2026-12-18 16:26｜更新：2026-12-18 16:57｜林敬倫*
+
+宜蘭陽明交大醫院2期醫療大樓興建工程基地18日舉行上梁典禮，更為東部首座醫療用直升機停機坪封頂，希望明（2027）年9月完工後，為生命搶下最寶貴黃金時間。準宜蘭縣長林國漳也出席典禮，針對外界關心的小內閣人事，他表示預計21日或22日公布第一波，他上任後的元旦升旗典禮則確認停辦，改為壯圍迎曙光活動。
+
+在熱鬧的鼓聲中，宜蘭陽明交大醫院2期醫療大樓興建工程基地上梁典禮18日熱鬧揭幕，更為東部首座醫療用直升機停機坪封頂，希望明年9月完工後能透過直升機及時支援重大傷患、加速轉院速度，為生命搶下最寶貴黃金時間。
+
+陽明交大醫院長黃志賢表示，「停機坪的設立對我們的急難救助、器官移植的工作推展非常重要。」
+
+陽明交大醫院2期工程總經費將近60億元，完工後全院總床數將擴增至近900床，手術室增至18間，能有效擴大宜蘭醫療量能，讓陽明交大醫院朝向醫療中心級照護的目標邁進；準宜蘭縣長林國漳也出席上梁典禮。
+
+宜蘭針對外界關注的小內閣人事案，林國漳表示，預計21日或22日公布第一波，待上任後再做後續的調整。
+
+準宜蘭縣長林國漳回應，「小內閣的部分其實我們都一直徵詢當中，也大概快有一個初步的結果，比較詳細的部分我想還是留待下禮拜會陸續的公布。」
+
+林國漳上任後的首場重大活動就是元旦升旗典禮，目前已經確定停辦，改為到壯圍沙丘迎曙光活動。他認為各縣市、鄉鎮都有辦元旦升旗，其實國旗已經存在大家心中，因此改為迎曙光，元旦當天還有淨灘活動，期盼讓大家更了解宜蘭，以及傳達對環保立縣的堅持。
+
+
+---
+### 男腹痛就醫驗出罕見雙重闌尾 醫：臨床發生率僅十萬分之四
+
+*2026-12-18 16:40｜更新：2026-12-18 16:56｜王龍韜*
+
+人體通常只有1條闌尾，但台中一名54歲民眾因為腹痛就醫，意外發現自己天生有2條闌尾。醫師表示，這種先天性消化道異常相當罕見，在臨床發生率只有十萬分之四，患者平時通常沒有症狀，往往要等到其中1條闌尾發炎才有機會被診斷出來。
+
+台中一名54歲吳姓男子，日前喝酒看電視後半夜突然腹部劇烈絞痛，忍痛2天才就醫，經過電腦斷層檢查發現大腸附近疑似有腫瘤，進一步安排大腸鏡檢查。
+
+患者吳先生表示，「早上來掛一般外科門診，做完X光斷層過後醫生幫我轉直腸大腸科，做大腸鏡確定有個腫瘤。」
+
+醫師在闌尾附近看到發炎，還出現類似癌化的現象，一度擔心是有惡性腫瘤，因此建議患者手術切除。
+
+李綜合醫院大腸直腸外科主治醫師曾禹康指出，「原本應該是在闌尾的地方，多了一包很像膿瘍的東西，以及它的外面又多了一些原本不應該存在的組織在這邊。」
+
+醫師使用微創腹腔內視鏡把右側大腸半結腸切除，術後病理報告出爐，發現吳先生罹患的並不是闌尾癌，而是極為罕見的先天性異常「雙重闌尾」。
+
+李綜合醫院大腸直腸外科主治醫師曾禹康說明，「胚胎在演化的時候可能出現一些問題，這是一個非常罕見的疾病，平時其實他沒有症狀不會被發現，只是因為剛好他那陣子闌尾有發炎有破掉，被我們診斷出來有一個非常罕見的疾病，這個大概發生率不到0.004%。」
+
+醫師表示，雙重闌尾是一種罕見的先天性消化道異常，臨床上出現機率只有十萬分之四，患者平時通常沒有明顯症狀，因此不容易被發現，直到其中1條闌尾發炎，才可能出現腹痛等類似急性闌尾炎的症狀；這次手術也將2條闌尾一併切除，避免未來再次發炎。
 
 
 ---
@@ -961,143 +1097,3 @@ Google沒有承認相關指控，但同意讓全球中小學自行選擇是否�
 根據該協議，未來由翔安機場起降的航機通過金門機場終端空域時，將依航管作業原則，採取高度隔離及固定飛行路徑等措施，以確保飛航安全。
 
 此外，由於廈門翔安機場為24小時運作的國際機場，考量啟用後可能衍生的噪音問題，雙方也同意建立「航空噪音溝通平台」，作為常態性聯繫及協調機制。
-
-
----
-### 台灣寬尾鳳蝶10年復育有成 林保署首度公布野外羽化影像
-
-*2026-12-17 18:15｜更新：2026-12-17 18:28｜謝承恩*
-
-林保署宜蘭分署歷經10個月架設紅外線自動相機追蹤，成功記錄3隻台灣寬尾鳳蝶幼蟲結蛹、羽化並飛向林間的過程，並於16日首度公開完整影像紀錄。宜蘭分署指出，台灣寬尾鳳蝶是瀕臨絕種的台灣特有種蝴蝶，此次紀錄到羽化影像的太平山，即為過去10年長期推動復育有成的重要棲息地。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305229%2Fconversions%2FqUkouGDYNs9AaSw0bZTnAOKrnhWAYbxjRYH91Llh-cover_lg.webp&q=75" alt="宜蘭太平山是台灣特有且瀕臨絕種的保育類「寬尾鳳蝶」的重要棲地。（圖／宜蘭分署提供）"></div><p align="center"><em>宜蘭太平山是台灣特有且瀕臨絕種的保育類「寬尾鳳蝶」的重要棲地。（圖／宜蘭分署提供）</em></p>
-
-林保署宜蘭分署透過架設紅外線自動相機方式，16日首度公開歷經10個月追蹤拍攝，捕捉到3隻台灣寬尾鳳蝶幼蟲結蛹及羽化的完整過程，也是全台首筆野外完整影像紀錄。
-
-林保署指出，台灣寬尾鳳蝶是瀕臨絕種的台灣特有種蝴蝶，宜蘭太平山為其重要棲息地，由於幼蟲結蛹越冬的位置隱密，羽化時間也難以掌握，過去難以完整記錄野外生活史。
-
-宜蘭分署自2017年起，將太平山的台灣寬尾鳳蝶棲地，列為優先關注及推動保育的重要區域，2018年進一步委託台師大徐堉峰教授及宜蘭大學陳子英教授，辦理「太平山臺灣寬尾鳳蝶棲地建置與復育計畫」，調查台灣寬尾鳳蝶族群分布、寄主植物及蜜源植物等生態資源，逐步建立棲地復育基礎。
-
-宜蘭分署說明，台灣檫樹是台灣寬尾鳳蝶幼蟲在野外唯一的寄主植物，需要充足陽光才能生長，從2019年起透過柳杉人工林疏伐作業調整林木密度，適度改善林下光照條件，促進台灣檫樹大量天然更新與生長；2026年時，再透過林保署生物多樣性保育ESG專案，在宜蘭大同鄉英士村梵梵部落，完成300餘株台灣檫樹小苗移地保存，為台灣寬尾鳳蝶創造更有利的棲息環境，逐步擴大保育能量。
-
-宜蘭分署指出，此次發布影像紀錄，不僅讓民眾見證台灣寬尾鳳蝶從結蛹到羽化的珍貴生命歷程，也呈現該分署近10年來公私協力的長期復育成果，希望藉此喚起社會大眾對台灣特有物種及森林生態保育的關注，共同守護太平山珍貴的自然資源。
-
-
----
-### 央行宣布明起升息半碼 終結自2024年以來「連10凍」
-
-*2026-12-17 17:59｜更新：2026-12-17 18:26｜吳思嬋*
-
-台灣央行今（17）日宣布，為因應國內通膨壓力上升，加上預期明（2027）年經濟活動持續強勁，可能擴大需求面通膨壓力，決議自明（18）日起調升政策利率半碼，以防範成本上漲壓力擴散及通膨預期攀升，可能引發的第二輪通膨效應，達成促進物價穩定。這也是央行自2024年3月以來再度升息，終結先前連續10季凍結紀錄。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305223%2Fconversions%2FsLUxbacYl9jLLLFqNjAgzFd3z7k7EjjAdPihWmZI-cover_lg.webp&q=75" alt="台灣央行17日宣布調整利率， 升息半碼。（圖／資料照）"></div><p align="center"><em>台灣央行17日宣布調整利率， 升息半碼。（圖／資料照）</em></p>
-
-台灣央行今 (17) 日召開第四季理監事會議表示 ，因今（2026）年9月以來 美國聯邦準備體系(Fed) 、歐洲央行（ECB）以及日本央行（BoJ）等主要央行進一步升息，因此決定跟進升息半碼（0.125個百分點），是央行自 2024年3月以來首次升息 ，終結先前「連10凍」維持利率不變紀錄。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305232%2Fconversions%2F01MA1RMN1T3794NKBJGEKDTGJ6-webp.webp&q=75"></div>
-
-根據央行公布最新利率，重貼現率、擔保放款融通利率及短期融通利率均各調升0.125個百分點，分別由現行年息2%、2.375%及4.25%調整為2.125%、2.5%及4.375%，並自明日起開始實施。
-
-央行表示，綜合國內外經濟金融情勢，以及考量近月國內通膨壓力上升且逐漸擴及更多商品及服務類項目，加上預期明年經濟活動持續強勁，可能擴大需求面通膨壓力，為防範成本上漲壓力擴散及通膨預期攀升，可能引發第二輪通膨效應，理事會同意透過調升利率，達成促進物價穩定，協助整體經濟金融穩健發展之政策目標。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F295415%2Fconversions%2F01M2QKDA9P2AX367HQ4WR3P6MX-cover_lg.webp&q=75" alt="Fed升息我央行不跟進 宣布利率連十凍 ｜ 公視新聞 PNN"></div><p align="center"><em>Fed升息我央行不跟進 宣布利率連十凍 ｜ 公視新聞 PNN</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
-
-此外，央行理事會也一致同意，調整選擇性信用管制措施，修正重點包含刪除自然人第2戶購屋貸款之貸款成數上限規定、調整4類購宅貸款成數上限、調升高價住宅認定標準，以及刪除工業區閒置土地抵押貸款等規定。
-
-
----
-### 20 người Việt vượt biên trái phép vào Anh, có 6 trẻ vị thành niên
-
-*2026-12-17 18:08｜Tường Vy*
-
-Ngày 15/12, Cơ quan Tội phạm Quốc gia Anh (NCA) thông báo Lực lượng Biên phòng nước này vừa phát hiện 20 người Việt Nam, trong đó có 6 trẻ vị thành niên, trốn trong hai xe chở hàng cập cảng Portsmouth từ Pháp. Đây là vụ phát hiện nhóm người Việt nhập cư trái phép có quy mô lớn kể từ sau thảm kịch 39 người Việt tử vong trong container vào năm 2019.
-
-Hình ảnh được công bố cho thấy nhiều người phải chen chúc dưới các thùng bắp cải trong không gian vô cùng chật hẹp. Nhóm người vượt biên bị phát hiện vào ngày 12/12 ngay khi phương tiện cập cảng bến phà Portsmouth từ Pháp, với tổng cộng 20 người trong 2 xe, trong đó có 6 trẻ vị thành niên, hai tài xế người Romania hiện đã bị bắt giữ.
-
-Ký ức đau lòng về 39 công dân Việt Nam thiệt mạng trong thùng xe container tại Anh năm 2019 đến nay vẫn chưa nguôi ngoai. Mặc dù triển vọng kinh tế Việt Nam được đánh giá khả quan, nhưng nhiều người vẫn chọn con đường vượt biên mạo hiểm. Cái giá phải trả không chỉ là nguy cơ mất mạng trên đường vượt biên bất thành, mà còn là cạm bẫy bị cưỡng bức vào đường dây mại dâm hoặc ép tham gia các hoạt động phi pháp như trồng cần sa tại Anh.
-
-
----
-### Bế mạc G20, ông Trump và ông Tập có cuộc gặp kéo dài 2,5 giờ
-
-*2026-12-17 18:07｜Tố Nga*
-
-Hội nghị thượng đỉnh G20 đã chính thức khép lại, trong khuôn khổ hội nghị, Tổng thống Mỹ Donald Trump và Chủ tịch Trung Quốc Tập Cận Bình đã có cuộc gặp lần thứ tư trong năm nay, với hình thức tổ chức tiệc tối riêng, kết hợp trao đổi các vấn đề cấp cao. Hai bên bày tỏ mong muốn hợp tác về an toàn AI, nhưng sau cuộc gặp vẫn chưa có kết quả đột phá nào được công bố.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305227%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Trong khuôn khổ Hội nghị Thượng đỉnh G20 do Mỹ tổ chức, Tổng thống Donald Trump và Chủ tịch Trung Quốc Tập Cận Bình đã có cuộc hội đàm lần thứ tư trong năm nay. Tối ngày 15, ông Trump đích thân đón ông Tập Cận Bình tại câu lạc bộ golf và tổ chức bữa tiệc tối riêng tư. Nhà Trắng cho biết hai bên trao đổi khoảng 2 giờ 30 phút, song không công bố chi tiết nội dung.
-
-Tổng hợp từ truyền thông quốc tế cho thấy, sau cuộc gặp, ông Trump cho biết Mỹ sẵn sàng tăng xuất khẩu chip sang Trung Quốc và hai bên nhất trí hợp tác trong lĩnh vực bán dẫn. Ông Trump nhận định nếu Mỹ đơn phương kiềm chế sự phát triển của AI, điều này có thể tạo lợi thế cạnh tranh cho Trung Quốc, song cũng không loại trừ triển vọng hai bên cùng xây dựng các quy chuẩn an toàn.
-
-Sang ngày nghị trình thứ hai, chủ đề AI được ông Tập Cận Bình đề cập cũng có nét tương đồng với phát biểu của ông Trump. Đồng thời, ông tuyên bố trong 3 năm tới sẽ triển khai 100 dự án giao lưu nhân tài khoa học công nghệ, nhằm mở rộng hợp tác quốc tế ở các lĩnh vực công nghệ mới nổi.
-
-==Chủ tịch Trung Quốc Tập Cận Bình== Hai nước Trung - Mỹ đã thiết lập cơ chế đối thoại về trí tuệ nhân tạo. Trung Quốc cũng sẵn sàng triển khai đối thoại và hợp tác với các quốc gia khác.
-
-==Tổng thống Mỹ Donald Trump== Tôi cho rằng mọi người đang giữ thái độ rất tích cực đối với siêu trí tuệ và thái độ đó ngày càng trở nên tích cực hơn.
-
-Về nội dung đàm phán, Mỹ mong muốn Trung Quốc cải thiện nguồn cung đất hiếm và khoáng sản thiết yếu, đồng thời tăng mua nông sản, thiết bị y tế và dược phẩm của Mỹ. Hai bên cũng đề xuất ưu đãi thuế quan cho khoảng 30 tỷ USD hàng hóa ở mỗi chiều. Tuy nhiên, Mỹ và Trung Quốc vẫn bất đồng về thương mại, công nghệ và năng lượng; thỏa thuận đình chiến thương mại có duy trì được lâu dài và các cam kết có đi vào thực chất hay không vẫn cần thời gian kiểm chứng.
-
-
----
-### Nghi Lan vắng bóng cảnh săn "lộc trời" cá chình giống
-
-*2026-12-17 18:07｜Tố Nga*
-
-Hằng năm, mùa đánh bắt cá chình giống kéo dài từ tháng 11 đến hết tháng 2 năm sau. Nhưng năm nay, có thể do mùa đông ấm, lượng cá chình giống tại huyện Nghi Lan giảm mạnh, trong khi giá thu mua cũng không cao. Vì vậy hình ảnh ngư dân dựng lều san sát trên bãi biển, đổ xô đi đánh bắt để kiếm thêm thu nhập cuối năm không còn nhộn nhịp như xưa.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305226%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Cứ đến mùa đánh bắt cá chình giống hằng năm, bãi biển cạnh cửa sông Lan Dương ở huyện Nghi Lan lại phủ kín lều trại, nhiều ngư dân túc trực tại đây để tranh thủ kiếm thêm thu nhập vào dịp cuối năm.
-
-Khác hẳn khung cảnh lều trại dựng san sát dọc bãi biển mọi năm, mùa cá chình giống năm nay trở nên khá đìu hiu. Nghi do thời tiết mùa đông ấm làm biến động nguồn giống, ngư dân chia sẻ có đêm chỉ đánh bắt được vài con, số lượng sụt giảm thê thảm so với con số trên 20 con mỗi đêm như thời điểm trước.
-
-==Ông Tăng // Ngư dân== Tối hôm đó chỉ bắt được chừng đó con thôi (Một đêm chỉ bắt được 5 con) Đúng vậy Chỉ có hai ngày gần đây là khá hơn chút.
-
-Ngoài nguồn giống kém, giá cá chình giống thấp cũng khiến ngư dân không mặn mà ra khơi. Tính đến thời điểm hiện tại ở Nghi Lan, thương lái được cho là vẫn chưa công bố giá thu mua, trong khi các năm trước thường đã chốt giá từ giữa tháng 11, thậm chí còn xuất hiện thông tin mỗi con chỉ bán được 5 Đài tệ, ngang bằng mức giá của năm ngoái.
-
-==Ông Trần // Ngư dân== Hiện tại vẫn chưa ra giá mà bên ngoài đồn mỗi con chỉ có 5 đồng thôi
-
-Ngư dân cho biết, gần 3 năm nay giá cá chình giống đều không khả quan. Viện Hải dương học thuộc Chính quyền huyện Nghi Lan lý giải, nguyên nhân chủ yếu là do thị trường Nhật Bản không thiếu hụt con giống và giá thành phẩm không tăng cao, kéo theo giá nguyên liệu khó khởi sắc, khiến số lượng ngư dân đánh bắt cũng giảm mạnh.
-
-
----
-### Phát hiện trứng gà nuôi không nhốt lồng vượt chuẩn kháng sinh
-
-*2026-12-17 18:07｜Tường Vy*
-
-Trứng gà nuôi không lồng thường được quảng bá là chú trọng phúc lợi động vật, với giá bán cao hơn trứng nuôi lồng công nghiệp vài chục Đài tệ mỗi hộp. Thế nhưng vừa qua, Cục Y tế thành phố Đài Bắc phát hiện một lô trứng loại này bán tại chuỗi siêu thị có hàm lượng kháng sinh Lincomycin vượt ngưỡng cho phép. Cơ quan chức năng đã yêu cầu thu hồi sản phẩm khỏi kệ hàng, đồng thời cơ sở vi phạm có thể đối mặt mức phạt từ 60.000 Đài tệ trở lên.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305225%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Xu hướng kinh doanh trứng gà nuôi không nhốt lồng vì phúc lợi động vật đang mở rộng tại nhiều chuỗi siêu thị ở Đài Loan. Tuy nhiên, ngày 16/12, Cục Y tế Đài Bắc công bố kết quả kiểm nghiệm, phát hiện một loại trứng gà nuôi không nhốt lồng sản xuất tại Guantian, thành phố Đài Nam, có hàm lượng kháng sinh Lincomycin lên đến 0,08 ppm, vượt mức tiêu chuẩn cho phép là 0,05 ppm. Bộ Nông nghiệp cho biết, Lincomycin là kháng sinh chủ yếu được sử dụng để điều trị các bệnh nhiễm khuẩn và bệnh đường hô hấp ở gia cầm, nhưng loại thuốc này không được phép sử dụng trong thời kỳ gà đẻ trứng. Doanh nghiệp cho biết, đã tiến hành niêm phong lô hàng, trong khi đó các đơn vị phân phối cũng lập tức thu hồi sản phẩm khỏi kệ và hỗ trợ đổi, trả cho người mua.
-
-
----
-### Taxi không người lái đầu tiên của Hàn Quốc lăn bánh
-
-*2026-12-17 18:06｜Tố Nga*
-
-Hàn Quốc vừa chính thức đưa taxi tự lái đầu tiên vào hoạt động tại Seoul từ ngày 15/12. Nhưng trong giai đoạn đầu, trên xe vẫn có nhân viên giám sát an toàn đi cùng. Chính quyền Seoul dự kiến đưa thêm 3 xe vào hoạt động trong quý I năm sau, sau đó từng bước mở rộng phạm vi phục vụ, với mục tiêu đến trước năm 2028, dịch vụ sẽ phủ sóng các khu vực trọng điểm, trong đó có quận Gangnam.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305224%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Ghế lái hoàn toàn không có người, trong khi nhân viên an toàn ngồi ở ghế phụ để sẵn sàng xử lý tình huống phát sinh. Chiếc taxi tự lái đầu tiên của Hàn Quốc đã bắt đầu chạy thử nghiệm tại Seoul từ ngày 15, với khả năng tự vận hành trong những điều kiện nhất định mà không cần con người can thiệp. Dự án do Chính quyền thành phố Seoul triển khai, kết hợp giữa công nghệ tự lái từ một startup trong nước và dòng xe của hãng Hyundai.
-
-Trong quá trình taxi tự lái lưu thông, trung tâm điều khiển từ xa sẽ thực hiện giám sát theo thời gian thực nhằm bảo đảm vận hành. Ở giai đoạn thử nghiệm, từ 10 giờ đến 17 giờ các ngày trong tuần, người dân có thể đặt xe qua điện thoại để trải nghiệm miễn phí tại khu vực Sangam. Chính quyền thành phố dự kiến sẽ tăng lên 3 xe vào quý I năm sau và mở rộng phạm vi hoạt động ra quận Gangnam cùng khu vực trung tâm vào năm 2028. Tuy nhiên, đằng sau bước tiến công nghệ này là nỗi trăn trở không nhỏ của nhiều tài xế taxi về nguy cơ bị đe dọa sinh kế.
-
-==Ông Shin Hyung-ho // Tài xế taxi Hàn Quốc== Bây giờ dù có làm việc cả ngày chúng tôi cũng chẳng kiếm được bao nhiêu tiền. Sau khi xe tự lái đi vào hoạt động thu nhập của tài xế taxi có thể sẽ giảm xuống, mọi mặt đều sẽ vất vả hơn.
-
-Công ty xe tự lái trực thuộc tập đoàn ô tô Hàn Quốc trong tháng này đã ra mắt dịch vụ taxi không người lái thương mại tại Las Vegas; Chính quyền thành phố Seoul cũng đặt mục tiêu tích lũy 100 triệu km dữ liệu thử nghiệm đường bộ trước năm 2030 nhằm nâng cao năng lực cạnh tranh của ngành công nghiệp Hàn Quốc.
-
-
----
-### ครบ 1 ปี สมเด็จพระพันปีหลวงเสด็จสวรรคต จัดพระราชพิธีถวายพระเพลิง
-
-*2026-12-17 17:48｜สุชาวดี ตันตารา*
-
-พระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง จัดขึ้นอย่างสมพระเกียรติ ณ พระเมรุมาศ ท้องสนามหลวง เมื่อวานนี้ โดยริ้วขบวนพระบรมราชอิสริยยศเคลื่อนออกจากพระบรมมหาราชวัง มีพระบาทสมเด็จพระเจ้าอยู่หัวและสมเด็จพระนางเจ้าฯ พระบรมราชินี เสด็จฯ ร่วมในริ้วขบวน ท่ามกลางพสกนิกรชาวไทยนับพันคนที่แต่งกายไว้ทุกข์และเดินทางมาร่วมส่งเสด็จสู่สวรรคาลัยด้วยความอาลัยยิ่ง
-
-บรรยากาศเป็นไปอย่างสง่างามและสำรวม พสกนิกรสวมชุดไว้ทุกข์จับจองพื้นที่เฝ้าฯ รับเสด็จตั้งแต่เช้าตรู่ ขบวนอัญเชิญพระบรมโกศเคลื่อนออกจากพระบรมมหาราชวังไปยังบริเวณหน้าวัดพระเชตุพนวิมลมังคลาราม ก่อนอัญเชิญขึ้นพระมหาพิชัยราชรถเพื่อเคลื่อนไปยังมณฑลพิธีพระเมรุมาศ นอกจากนี้ ยังมีพระบรมวงศานุวงศ์และบุคคลสำคัญจากกว่า 10 ประเทศเข้าร่วมถวายความอาลัย อาทิ มกุฎราชกุมารและพระชายาแห่งญี่ปุ่น สมเด็จพระราชาธิบดีและสมเด็จพระราชินีแห่งภูฏาน ทั้งนี้ สมเด็จพระบรมราชชนนี พันปีหลวงเสด็จสวรรคตเมื่อวันที่ 24 ตุลาคม 2568 สิริพระชนมพรรษา 93 พรรษา รัฐบาลประกาศไว้ทุกข์เป็นเวลา 1 ปี และปิดฉากห้วงเวลาแห่งความอาลัยลงท่ามกลางน้ำตาของพสกนิกรชาวไทย
