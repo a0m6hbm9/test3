@@ -538,77 +538,35 @@
 
 
 ---
-### 扎帕罗夫：吉尔吉斯斯坦电力短缺达40亿千瓦时
+### 塔兰特·马梅托夫：“阿拉套度假区”将全年吸引游客到吉尔吉斯斯坦
 
-*2026-12-14 15:33*
+*2026-12-02 15:17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__YlWKx5q.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__qMMTZuU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-扎帕罗夫：吉尔吉斯斯坦电力短缺达40亿千瓦时
+塔兰特·马梅托夫：“阿拉套度假区”将全年吸引游客到吉尔吉斯斯坦
 
-吉尔吉斯斯坦总统萨德尔·扎帕罗夫12月14日在卡拉-克钦热电厂建设奠基胶囊安放仪式上表示，2026年吉尔吉斯斯坦电力短缺达40亿千瓦时。
+吉尔吉斯斯坦最高议会议员塔兰特·马梅托夫在项目一期开业仪式上向卡巴尔通讯社表示，山地滑雪场“阿拉套度假区”将成为吸引外国游客、推广吉尔吉斯斯坦旅游潜力和发展国家经济的重要动力。
 
-（比什凯克，12月14日，卡巴尔通讯社）
+据他介绍，该综合体主要特点之一是规模大且能够四季运营。
 
-据他介绍，为弥补电力缺口，国家不得不从邻国购电。
+该议员表示：“‘阿拉套度假区’这样的旅游中心开业，我们深感自豪。我们坚信，未来它将吸引大量游客到吉尔吉斯斯坦，并在全世界推广我国。”
 
-扎帕罗夫解释说：“但必须考虑，邻国也在发展：那里在建设新企业、人口增长、电力需求上升。它们冬季用电也达到峰值，给能源系统造成负荷。高峰时段它们不仅无法向我们供电，自己还在大城市实施限制。因此在我们电力需求特别高的时段，无法从邻国进口电力。因此能源部门不得不在用电高峰时段临时限制消费功率。”
+他强调，综合体滑雪道总长将达到250公里。同时，度假区不仅面向冬季休闲，还将在春、夏、秋三季接待游客。
 
-然而，他指出，靠进口电力和实施临时限制永远无法解决这个问题。
+马梅托夫认为，这将增加全年旅游客流，让外国宾客了解吉尔吉斯斯坦自然风光，并为旅游业发展创造额外机会。
 
-国家元首强调：“因此我们竭尽全力并开展具体工作，消除短缺原因并增加额外发电。希望未来几年我们将从能源进口国转变为能源出口国，而且出口绿色能源。”
+该议员还指出，旅游业是国家关键经济潜力之一，项目实施将对经济发展作出重要贡献。
 
+他最后说：“我相信，正在建设的‘阿拉套度假区’将达到国际标准和世界水平。祝贺大家这一盛事，祝愿项目取得成功！”
 
----
-### 欧亚经济联盟农工综合体合作项目或获额外财政支持
+朱马别科夫：“阿拉套度假区”将为各地区旅游业发展开辟新机遇
 
-*2026-12-11 13:30*
+“阿拉套度假区”开业活动将由3000名内务部人员保障安全
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__D4dCnRF.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+“阿拉套度假区”在日尔加兰举行盛大开业活动——图片报道
 
-欧亚经济联盟农工综合体合作项目或获额外财政支持
-
-据吉尔吉斯斯坦内阁消息，吉尔吉斯斯坦内阁总理阿德尔别克·卡瑟马利耶夫在莫斯科举行的欧亚政府间理事会例行会议上表示，欧亚经济联盟正在研究将合作项目财政支持机制扩展至农工综合体的可能性。
-
-（比什凯克，12月11日，卡巴尔通讯社）
-
-据他介绍，有效利用金融工具对发展伙伴关系和落实联盟国家联合倡议十分必要。
-
-卡瑟马利耶夫指出：“我们将支持合作项目机制扩展至农工综合体并为此修改相关规定视为重要步骤之一。”
-
-此外，卡瑟马利耶夫通报，欧亚经济联盟正在积极筹备启动共同电力市场。
-
-他强调，联盟国家的联合决定不仅应作出，还应在实践中有效落实，确保其经济可持续发展。
-
-吉议会委员会批准修改欧亚经济联盟协议以支持农业合作
-
-吉尔吉斯斯坦与欧亚经济联盟国家相互贸易增长1.3%
-
-
----
-### 吉尔吉斯斯坦议长马尔伦·马马塔利耶夫在莫斯科会见俄罗斯总统弗拉基米尔·普京
-
-*2026-12-03 12:21*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ECs4war.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-（比什凯克，12月3日，卡巴尔通讯社） 据吉尔吉斯斯坦最高议会新闻处消息，12月2日，最高议会议长马尔伦·马马塔利耶夫在莫斯科会见了俄罗斯联邦总统弗拉基米尔·普京。集体安全条约组织（集安组织）成员国议会议长也参加了会见。
-
-双方讨论了双边和多边关系发展，包括扩大集安组织框架内合作。
-
-弗拉基米尔·普京指出，吉尔吉斯斯坦总统萨德尔·扎帕罗夫特别重视数字化问题以及国家在该方向开展的工作。
-
-马尔伦·马马塔利耶夫则强调，最高层和高层接触为双边合作发展提供重要动力。
-
-他说：“按照两国元首设定的节奏，议会间关系已达到全新水平。我想强调，我作为议长的首次正式访问正是对俄罗斯联邦进行的。”
-
-对此，议长指出俄罗斯联邦会议国家杜马主席维亚切斯拉夫·沃洛金为发展和加强两国议会间联系作出重大贡献。
-
-此外，马尔伦·马马塔利耶夫强调集安组织议会大会理事会会议框架内的工作富有成效，指出就现实问题和大会进一步发展前景交换意见十分重要。
-
-他表示相信，讨论中提出的方法和建议将为加强组织成员国之间的伙伴关系和同盟关系提供动力。
-
-会见结束时，马尔伦·马马塔利耶夫感谢弗拉基米尔·普京在传统友好和建设性氛围中进行的富有内容和成效的交谈。
+比什凯克设立观看著名“阿拉套度假区”开业直播区
 
 
 ---
@@ -646,7 +604,7 @@
 
 *2026-12-18 08:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__lPPyx5v.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__lPPyx5v.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月17日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦文化领域拨款从2020年的22.33亿索姆增至2026年的100亿索姆，这一时期拨款额增长超过四倍。近些年文化领域工作数据证明了这一点。
 
@@ -680,7 +638,7 @@
 
 *2026-12-17 15:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__1ebqOLy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__1ebqOLy.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 据比什凯克市政府消息，12月18日和19日18:00至19:00，阿拉套广场将为市民和首都宾客举办节日音乐会。
 
@@ -724,7 +682,7 @@
 
 *2026-12-17 08:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__ppC9LdH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__ppC9LdH.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦选手在塔什干亚洲击剑杯赛上夺得历史性金牌
 
@@ -1202,7 +1160,7 @@
 
 *2026-12-18 14:52｜更新：2026-12-18 14:53*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__TAvrXpB.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__TAvrXpB.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 吉尔吉斯斯坦与西班牙将联合培养旅游业人才
 
@@ -1432,7 +1390,7 @@
 
 *2026-12-18 08:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__FkRUFC6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/cn.kabar.kg/media/images/image__FkRUFC6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=1200&ssl=1&quality=75"></div>
 
 （比什凯克，12月17日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦外交部长热恩别克·库卢巴耶夫与抵达吉尔吉斯斯坦进行正式访问的阿曼外交部长巴德尔·阿尔布赛迪会谈中，地区和国际议程现实问题占相当大篇幅。库卢巴耶夫在与媒体代表共同发言时作出上述表示。
 

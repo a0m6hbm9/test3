@@ -748,7 +748,7 @@ US Commerce Secretary Lutnick testifies before a Senate Banking Committee hearin
 
 *2026-12-18 15:21｜林兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 16:21
 
@@ -2004,7 +2004,7 @@ G20峰会期间，特朗普明显亲俄，让普京通过视频方式在大会�
 
 *2026-12-16 10:55｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 16/12/2026 - 11:55
 
@@ -2080,7 +2080,7 @@ Le président américain Donald Trump tient une conférence de presse aux côté
 
 *2026-12-15 14:43｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 15/12/2026 - 15:43
 
@@ -2264,7 +2264,7 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 *2026-12-14 12:11｜罗拉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 14/12/2026 - 13:11
 
@@ -2534,7 +2534,7 @@ Le président Donald Trump participe à une réunion avec le ministre saoudien d
 
 *2026-12-12 13:41｜艾娃*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 12/12/2026 - 14:41
 
@@ -3594,7 +3594,7 @@ CNews否认相关指控，表示市长的言论属于诽谤，损害频道记者
 
 *2026-12-04 12:37｜瑞迪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 04/12/2026 - 13:37
 

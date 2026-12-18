@@ -1,3 +1,13 @@
+### At least 15 people drown after boat capsizes off Italy's Lampedusa
+
+*2026-12-18 15:35*
+
+The victims were on a boat carrying about 50 people when it left Libya on Wednesday. The drownings, which pushed this year's Mediterranean death toll to nearly 2,000, happened on International Migrants Day.
+
+標籤：News
+
+
+---
 ### Berlin Christmas market terror attack ten years on: Lessons learned
 
 *2026-12-18 14:59*
@@ -142,7 +152,7 @@ Three people have been arrested, and the rescue chief says hope of finding survi
 
 *2026-12-18 06:39*
 
-After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States (AES). But can Europe succeed in its attempt at achieving rapprochement?
+After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States. But can Europe succeed in its attempt at achieving rapprochement?
 
 標籤：World
 
@@ -793,16 +803,6 @@ The AfD has become the first far-right party to lead a German state since WWII. 
 *2026-12-08 18:16*
 
 As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to the Middle East can be read as a great symbol for his long career. His message was that trust-building and rule of law must be pursued.
-
-標籤：Germany
-
-
----
-### AfD in charge: What will change in Saxony-Anhalt?
-
-*2026-12-08 14:48*
-
-The small eastern state of Saxony-Anhalt is now making history as the AfD takes over the government. Here's what the far-right party has in store.
 
 標籤：Germany
 

@@ -1,3 +1,149 @@
+### 泰国20岁女学生遭勒毙砸头惨死
+
+*2026-12-18 23:07｜8world*
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/whatsapp_image_2026-12-18_at_23.06.55.jpeg?w=1200&ssl=1&quality=75" alt="泰国20岁女学生惨遭虐杀。（图：KhaoSod/Prasit Tangprasert）"></div>
+
+泰国20岁女学生惨遭虐杀。（图：KhaoSod/Prasit Tangprasert）
+
+泰国呵叻府一名20岁女学生在住处遭人残忍杀害，其头部有多处伤口，颈部也留下疑似被勒的痕迹。
+
+標籤：谋杀、murder、虐杀、勒颈、砸破头、strangled、hit in the head、death、少女、20岁
+
+
+---
+### 受美国限晶措施冲击 本地三大银行市值蒸发570亿元
+
+*2026-12-18 23:18｜8world*
+
+摘要：美国收紧晶片出口限制，引发市场对本地银行数据中心贷款风险的担忧，三大银行的市值自11月中旬以来共蒸发440亿美元（约570亿新元）。
+
+银行股大幅下挫，导致海峡时报指数濒临熊市，有分析师认为抛售压力可能持续到明年初。
+
+不过，也有分析师认为，相关贷款风险仍在可控范围内，银行股下跌反而带来投资机会。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/08/screenshot_2026-10-08_230848.png?w=1200&ssl=1&quality=75" alt="本地三大银行 。（图：CNA/Jeremy Long）"></div>
+
+本地三大银行 。（图：CNA/Jeremy Long）
+
+美国收紧晶片出口限制，引发投资者的担心，特别是本地银行向东南亚数据中心开发商发放贷款的风险。三大银行市值自11月中旬以来，已蒸发超过570亿元。
+
+自11月18日以来，星展集团股价已下跌约11.41%、华侨银行下跌约11.17%、大华银行下跌约7.25%。
+
+三大银行股价齐齐下滑，这也导致海峡时报指数濒临熊市。
+
+今天（18日）闭市时，三大银行股价起落参半。星展集团下跌0.44%，报59.30元；华侨银行上涨0.66%，报24.34元；大华银行上涨0.78%，报33.51元。
+
+根据彭博社的报道，本地三大银行此前是东南亚数据中心蓬勃发展的主要受惠者，也是为数据中心相关企业牵头安排最多银团贷款的银行。
+
+花旗集团分析师指出，从2024年1月至2026年8月的高峰，本地银行股的市盈率上涨超过一倍。 如今银行股遭抛售，标志着过去的强劲走势出现逆转。
+
+分析师也认为，随着投资者重新评估银行的盈利前景，抛售压力可能持续到明年初。
+
+不过，摩根士丹利（Morgan Stanley）分析师认为，美国晶片出口限制对东南亚和香港银行构成的风险仍在可控范围内。
+
+数据显示，数据中心贷款占星展银行和大华银行贷款总额的比重不到2%，华侨银行则约为3%。
+
+华侨银行表示，绝大部分数据中心相关风险敞口涉及美国超大规模云服务供应商。星展银行则预计，正在筹备的融资项目不会受到显著影响。
+
+不过，摩根大通认为，随着股息收益率提高，风险与回报的关系也变得更具吸引力，这轮抛售带来了投资机会。
+
+標籤：星展银行、DBS、大华银行、UOB、华侨银行、OCBC、市值蒸发
+
+
+---
+### 拒接待外国食客惹议 日本餐馆店主称收死亡恐吓
+
+*2026-12-18 23:43｜8world*
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1812japan.jpeg?w=1200&ssl=1&quality=75" alt="店主在社媒发文称接到死亡恐吓。（图：Instagram/ @matsuba60）"></div>
+
+店主在社媒发文称接到死亡恐吓。（图：Instagram/ @matsuba60）
+
+近期因表示拒绝接待部分外国游客而引发争议的日本熊本市螃蟹料理餐馆店主，在社媒发帖称收到死亡恐吓，并表示对方扬言要杀害他。
+
+標籤：熊本市、拒绝招待、死亡恐吓、报警、Kumamoto
+
+
+---
+### 武吉知马快速公路发生车祸 两人送院男司机助查
+
+*2026-12-18 22:36｜8world*
+
+摘要：武吉知马快速公路朝兀兰方向发生涉及两辆轿车的交通事故，两人送院。
+
+网传视频显示，一辆灰色轿车横在最右侧车道，车头冲上分界堤，车尾明显受损。
+
+民防部队证实，33岁男轿车司机和33岁女乘客在意识清醒的情况下被送往医院。男司机正在协助警方调查，案件仍在调查中。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_223414.png?w=1200&ssl=1&quality=75" alt="武吉知马快速公路（BKE）朝兀兰方向今天(18日）晚上约7点25分发生一起交通事故。（图：Facebook/柔新关卡Both Checkpoint分享站）"></div>
+
+武吉知马快速公路（BKE）朝兀兰方向今天(18日）晚上约7点25分发生一起交通事故。（图：Facebook/柔新关卡Both Checkpoint分享站）
+
+武吉知马快速公路今天（18日）晚间发生涉及两辆轿车的交通事故，导致一男一女送院，33岁男轿车司机正在协助警方调查。
+
+警方答复《8视界新闻网》询问时表示，今晚约7点25分接获通报，指武吉知马快速公路（BKE）朝兀兰方向发生一起交通事故，涉及两辆轿车。
+
+警方说：“一名33岁男轿车司机和一名33岁女乘客在意识清醒的情况下被送往医院。”
+
+民防部队受询时也证实接获通报，并表示将两人送往兀兰医院。
+
+网民在Facebook群组“柔新关卡Both Checkpoint分享站”上传的视频显示，一辆灰色轿车横在最右侧车道，车头冲上道路中间的分界堤，车尾也明显受损，后保险杠变形。地面散落着不少玻璃和金属碎片。
+
+在灰色轿车前方不远处还停着一辆深蓝色轿车。
+
+警方表示，33岁的男轿车司机正在协助调查，调查工作仍在进行中。
+
+標籤：BKE、woodlands、accident、武吉知马快速公路、车祸、送院
+
+
+---
+### 比利时两囚锯断牢房铁栏 用床单制绳越狱
+
+*2026-12-18 21:44｜8world*
+
+摘要：比利时西部蒙斯一所监狱18日证实发生越狱，两名囚犯涉嫌锯断窗户铁栏，用床单绳索逃出。
+
+监狱当局已展开追捕；两名逃犯分别因盗窃、贩毒和毒品罪行服刑。
+
+此前一名女囚也趁家属探访逃狱，接连事件引发对比利时监狱保安的关注。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_9.44.01_pm.png?w=1200&ssl=1&quality=75" alt="两名囚犯锯断牢房铁栏，将床单制作成绳索越狱。（图：路透社）"></div>
+
+两名囚犯锯断牢房铁栏，将床单制作成绳索越狱。（图：路透社）
+
+比利时西部蒙斯一所监狱发生越狱事件，两名囚犯涉嫌锯断牢房窗户铁栏，并将床单绑成绳索，从窗户逃出。
+
+法新社报道，监狱当局今天（18日）证实事件，并表示已展开追捕行动。
+
+监狱发言人表示，狱警早上点名时，发现两名囚犯不在牢房内。初步调查显示，两人在凌晨时分锯断牢房铁栏，再利用床单制成绳索，从面向街道的窗户逃走。
+
+两名逃犯分别是28岁法国籍男子M.S.，他因盗窃及贩毒被判监六年，以及因毒品罪行被判监五年的
+
+当地媒体公布的照片显示，监狱外墙垂挂着一条由白色床单绑成的绳索
+
+在这之前，44岁女囚兰奇尼（Jessica Lancini）趁无人监督的家属探访时，与女儿交换衣服后逃狱。警方怀疑她与37岁伴侣比莱尔·埃尔阿拉斯（Bilel El Arrass）一同逃离，对方当时也来探访。
+
+警方后来在比利时南部库万找到两人逃跑时使用的休旅车，怀疑他们已经离境。
+
+比利时监狱长期面对人满为患的问题，囚犯居住条件也屡被非政府组织批评。接连发生的越狱事件，再度引发外界对当地监狱保安措施的关注。
+
+標籤：比利时、belgium、越狱、jail break、锯断、saw through、栏杆
+
+
+---
 ### 遇骗子就施“闪身步” 移民局借魔性舞步教公众防诈骗
 
 *2026-12-18 22:57｜8world*
@@ -8,9 +154,9 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fwhatsapp_image_2026-12-18_at_11.03.47_pm.jpeg%3Fitok%3DL2qfZpAi&q=75" alt="移民与关卡局发布一个轻松视频，融入“闪身步”等网络流行舞步，宣传防诈骗意识。（视频截图：Facebook/移民yu关卡局）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/whatsapp_image_2026-12-18_at_11.03.47_pm.jpeg?w=1200&ssl=1&quality=75" alt="移民与关卡局发布一个轻松视频，融入“闪身步”等网络流行舞步，宣传防诈骗意识。（视频截图：Facebook/移民与关卡局）"></div>
 
-移民与关卡局发布一个轻松视频，融入“闪身步”等网络流行舞步，宣传防诈骗意识。（视频截图：Facebook/移民yu关卡局）
+移民与关卡局发布一个轻松视频，融入“闪身步”等网络流行舞步，宣传防诈骗意识。（视频截图：Facebook/移民与关卡局）
 
 移民与关卡局借助网络爆红的魔性舞步，以轻松有趣的方式，教公众识别永久居民申请的骗局。
 
@@ -60,7 +206,7 @@
 
 *2026-12-18 23:02｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3D3kEjCs05&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/mers.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国西北部新疆维吾尔自治区通报三起中东呼吸综合征（MERS）确诊病例，其中一名79岁老妇死亡。这也是中国自2015年以来，再度通报中东呼吸综合征确诊病例。路透社报道，乌鲁木齐市疾病预防控制中心今天（18日）发布声明说，自11月30日起，当地陆续发现三名肺炎患者，并于昨天（17日）确认他们感染中东呼吸综合征。当局指出，截至目前，没有出现新增病例，所有密切接触者在监测期间也没有发现异常。**另两人病情好转乌鲁木齐市疾病预防控制中心说，其中的79岁女患者本身患有严重基础疾病，她随后出现多种严重并发症，最终不治。另外两名患者，其中一名54岁男子已康复，另一名83岁老妇的病情则有所好转。当局表示，自11月30日以来，乌鲁木齐已展开全面风险筛查，并加强监测及评估工作。据报道，中国国家疾病预防控制局尚未回应有关患者的感染途径，以及这起病例是否涉及境外输入的询问。根据中国疾病预防控制中心网站资料，中国上一次对外通报中东呼吸综合征确诊病例是在2015年，当时广东省发现一起境外输入病例，患者是一名韩国男子，与韩国当年的疫情有关。中东呼吸综合征于2012年首次被发现，是一种由冠状病毒引起、可能致命的呼吸道疾病。患者可能出现发烧、咳嗽及呼吸急促等症状，并经常并发肺炎。世界卫生组织数据显示，全球至今通报超过2600起经实验室确诊的人类感染病例，约37%通报病例患者死亡。不过，世卫提醒，这个比例可能高估实际感染者的死亡率，因为部分症状轻微或没有出现症状的感染者，可能未被发现。
 
@@ -112,7 +258,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F03%2Fistock-2203060736.jpg%3Fitok%3DUcsD4AqO&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/03/istock-2203060736.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 日本北海道东部岸外发生7.2级地震，目前没有接到人命伤亡或财物损失的报告，当局也没有发出海啸预警。
 
@@ -120,7 +266,7 @@
 
 日本中央政府在社交平台X发文表示，相关政府部门和机构正相互协调，并将全力应对。
 
-日本是全球地震活动最频繁的国家之一，每年通常发生数百次地震，约占全球地震总数的百分之18。
+日本是全球地震活动最频繁的国家之一，每年通常发生数百次地震，约占全球地震总数的18%。
 
 2011年，日本曾发生9级海底大地震，引发严重海啸，造成约1万8500人死亡或失踪，并导致福岛核电站发生严重核事故。
 
@@ -208,7 +354,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2FScreenshot%25202026-12-18%2520231121.png%3Fitok%3DyTaKEiCu&q=75" alt="新捷运的女巴士车长被乘客袭击。（图：全国职工总会）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/Screenshot%202026-12-18%20231121.png?w=1200&ssl=1&quality=75" alt="新捷运的女巴士车长被乘客袭击。（图：全国职工总会）"></div>
 
 新捷运的女巴士车长被乘客袭击。（图：全国职工总会）
 
@@ -262,7 +408,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_221411.png%3Fitok%3D2TNHcrRL&q=75" alt="明才园位于武吉知马一带。（图：谷歌地图）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_221411.png?w=1200&ssl=1&quality=75" alt="明才园位于武吉知马一带。（图：谷歌地图）"></div>
 
 明才园位于武吉知马一带。（图：谷歌地图）
 
@@ -366,7 +512,7 @@ Linus则表示，一起打电玩让他和祖父有更多交流的机会，两人
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F6.jpg%3Fitok%3DAeE4GoH9&q=75" alt="国际文凭高中课程会考成绩今天（18日）放榜。（图：新加坡艺术学院）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/6.jpg?w=1200&ssl=1&quality=75" alt="国际文凭高中课程会考成绩今天（18日）放榜。（图：新加坡艺术学院）"></div>
 
 国际文凭高中课程会考成绩今天（18日）放榜。（图：新加坡艺术学院）
 
@@ -386,7 +532,7 @@ Linus则表示，一起打电玩让他和祖父有更多交流的机会，两人
 
 去年开始修读IB课程的24名学生运动员当中，有14人获准将修读年限从两年延长至三年。他们都曾代表我国参加国际赛事，其中五人还参加了今年的亚运会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Faj6a9253.jpg%3Fitok%3DkQHGMhkT&q=75" alt="新加坡体育学校今年共有14名学生运动员完成IB专业文凭课程。（图：新加坡体育学校）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/aj6a9253.jpg?w=1200&ssl=1&quality=75" alt="新加坡体育学校今年共有14名学生运动员完成IB专业文凭课程。（图：新加坡体育学校）"></div>
 
 新加坡体育学校今年共有14名学生运动员完成IB专业文凭课程。（图：新加坡体育学校）
 
@@ -400,7 +546,7 @@ Linus则表示，一起打电玩让他和祖父有更多交流的机会，两人
 
 如今顺利完成IB课程的她，计划修读医科，实现儿时梦想。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fib_results_ssp_pt_2_0.jpeg%3Fitok%3DrkHWH1YL&q=75" alt="新加坡体育学校毕业生、英式篮球员Nina Joseph。"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/ib_results_ssp_pt_2_0.jpeg?w=1200&ssl=1&quality=75" alt="新加坡体育学校毕业生、英式篮球员Nina Joseph。"></div>
 
 新加坡体育学校毕业生、英式篮球员Nina Joseph。
 
@@ -408,7 +554,7 @@ Linus则表示，一起打电玩让他和祖父有更多交流的机会，两人
 
 超过半数修读IB专业文凭课程的学生考获38分或以上，修读职业教育证书课程的学生也取得亮眼成绩。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1_0.jpg%3Fitok%3DRXSUom6x&q=75" alt="新加坡艺术学院（SOTA）今年共有167名学生完成IB课程，整体及格率达100%。（图：新加坡艺术学院）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1_0.jpg?w=1200&ssl=1&quality=75" alt="新加坡艺术学院（SOTA）今年共有167名学生完成IB课程，整体及格率达100%。（图：新加坡艺术学院）"></div>
 
 新加坡艺术学院（SOTA）今年共有167名学生完成IB课程，整体及格率达100%。（图：新加坡艺术学院）
 
@@ -424,7 +570,7 @@ Linus则表示，一起打电玩让他和祖父有更多交流的机会，两人
 
 “我希望他们的康复过程能比我当时更加顺利。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fib_results_day_pt_1.jpeg%3Fitok%3DR-2dRL9g&q=75" alt="新加坡艺术学院学生熊梓宁。"></div><p align="center"><em>新加坡艺术学院学生熊梓宁。</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/ib_results_day_pt_1.jpeg?w=1200&ssl=1&quality=75" alt="新加坡艺术学院学生熊梓宁。"></div><p align="center"><em>新加坡艺术学院学生熊梓宁。</em></p>
 
 標籤：international Baccalaureate、国际文凭高中课程、成绩放榜、Singapore Sports School、SOTA
 
@@ -486,7 +632,7 @@ Linus则表示，一起打电玩让他和祖父有更多交流的机会，两人
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fbus.jpeg%3Fitok%3DkaymrxGL&q=75" alt="本地新的电动巴士后方有电子显示屏。（图：陆路交通管理局）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/bus.jpeg?w=1200&ssl=1&quality=75" alt="本地新的电动巴士后方有电子显示屏。（图：陆路交通管理局）"></div>
 
 本地新的电动巴士后方有电子显示屏。（图：陆路交通管理局）
 
@@ -524,7 +670,7 @@ Linus则表示，一起打电玩让他和祖父有更多交流的机会，两人
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Flim_sim_hee_0.jpg%3Fitok%3Dx9LWclRV&q=75" alt="81岁的Lim Sim Hee12月3日去世，她生前曾住在实龙岗北1道第125座组屋。（图：新加坡警察部队）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/lim_sim_hee_0.jpg?w=1200&ssl=1&quality=75" alt="81岁的Lim Sim Hee12月3日去世，她生前曾住在实龙岗北1道第125座组屋。（图：新加坡警察部队）"></div>
 
 81岁的Lim Sim Hee12月3日去世，她生前曾住在实龙岗北1道第125座组屋。（图：新加坡警察部队）
 
@@ -554,7 +700,7 @@ singapore police force
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Finstarem%2520and%2520amaze%2520card.jpg%3Fitok%3DhxEnwJAT&q=75" alt="跨境支付平台Instarem及旗下amaze多币种支付卡。（图：Instagram/Instarem）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="跨境支付平台Instarem及旗下amaze多币种支付卡。（图：Instagram/Instarem）"></div>
 
 跨境支付平台Instarem及旗下amaze多币种支付卡。（图：Instagram/Instarem）
 
@@ -585,46 +731,6 @@ Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网�
 有疑问的客户可电邮customerservice@instarem.com。客服渠道将在公司结束Instarem个人客户业务后继续开放，直到公司全面履行对客户的义务为止。
 
 標籤：InstaReM、Amaze、电子钱包、退款、网络安全
-
-
----
-### 榜鹅海岸站首设三角钢琴 盼借用音乐拉近彼此距离
-
-*2026-12-18 17:34｜8world*
-
-摘要：榜鹅海岸地铁站增设三角钢琴，是新捷运在Share the Joy of Music计划下推出的首架三角钢琴。
-
-副总理颜金勇为钢琴主持启用仪式，希望通过音乐促进居民交流，加强社区联系。
-
-新捷运也举办科技展览，展示人工智能虚拟助手及协助视障搭客出行的导航工具。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpiano_at_pungool.jpeg%3Fitok%3D8TquuqXM&q=75" alt="艺术家为观众带来不一样的视听体验。（图：Facebook/新捷运）"></div>
-
-艺术家为观众带来不一样的视听体验。（图：Facebook/新捷运）
-
-榜鹅海岸地铁站迎来一台钢琴，而且不是普通钢琴，而是一台气派非凡的三角钢琴，让搭客有机会一展琴艺，也希望通过音乐拉近居民之间的距离。 这台二手钢琴是新捷运在Share the Joy of Music计划下推出的首台三角钢琴。也是榜鹅集选区议员的副总理兼能源、贸易及工业部部长 (贸易）颜金勇日前为钢琴主持启用仪式。 颜金勇今天（18日）在Facebook分享当天活动的视频，并表示：“这个新设施为居民提供另一个聚集和交流的场所，也有助于通过这些不经意的相遇，加强社区联系。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fcommuters_play_piano.jpg%3Fitok%3DcaJUAkZ5&q=75" alt="公众弹琴献唱，通过音乐交流。（图：Facebook/新捷运）"></div>
-
-公众弹琴献唱，通过音乐交流。（图：Facebook/新捷运）
-
-启用仪式当天，除了钢琴演奏，也有艺术家运用扩展现实（XR）技术，将数码艺术融入现场演奏，为观众带来不一样的视听体验。现场也有公众弹琴献唱，通过音乐交流。 新捷运也在Facebook贴文说，这台二手钢琴将在社区“开启新的篇章”，并希望通过音乐，让每天擦肩而过的搭客有更多机会交流。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fexhibition.jpeg%3Fitok%3D-ty4TndD&q=75" alt="新捷运举办的Commute with Tech展览。"></div>
-
-新捷运举办的Commute with Tech展览。
-
-配合榜鹅数码园区开幕及榜鹅海岸数码村成立一周年，新捷运也举办Commute with Tech展览，展示如何利用科技改善搭客的日常出行体验。
-
-展出的科技包括人工智能虚拟助手AIVA和SiLViA，以及协助视障搭客独立出行的导航工具Waymap-SG。
-
-颜金勇也参观了展览，并表示期待部分科技方案未来能够落实。
-
-標籤：榜鹅海岸、Punggol Coast、颜金勇、Gan Kim Yong、SBS、新捷运
 
 
 ---
@@ -976,34 +1082,6 @@ securities trading accounts
 
 
 ---
-### 菲前副总统莎拉称弹劾结果不意外 指自己未向政客低头
-
-*2026-12-18 14:29｜8world*
-
-摘要：菲律宾前副总统莎拉·杜特尔特因来源不明财富案被参议院弹劾法庭定罪，遭解除职务并终身不得任公职。
-
-莎拉首次回应称不意外，已接受结果，并否认曾游说参议员或向政客低头。
-
-她表示未鼓励支持者抗议，目前未考虑2028年总统选举；父亲杜特尔特已知悉裁决。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-被罢免的菲律宾前副总统莎拉·杜特尔特表示，对弹劾案表决结果并不感到意外，并指自己没有为争取支持而游说参议员或向政客低头。
-
-《路透社》报道，莎拉在家乡达沃市出席弥撒时，首次回应裁决时表示，她已经接受结果，也没有鼓励支持者抗议或拒绝接受裁决。她也感谢支持者，并表示还没有同律师交谈。
-
-莎拉也强调，自己如今只是普通公民，目前没有考虑2028年的总统选举。
-
-她也透露，正在国际刑事法院接受审讯的父亲、菲律宾前总统杜特尔特，已经得知她被定罪的消息。
-
-莎拉因涉及来源不明的财富，被参议院弹劾法庭裁定有罪，被解除副总统职务，并终身不得担任公职。这也使原本被视为2028年总统热门人选的她失去参选资格。
-
-標籤：弹劾、impeachment、莎拉、Sara Duterte、菲律宾
-
-
----
 ### 西班牙接连发生网络攻击 支付平台税务局等多个机构受影响
 
 *2026-12-18 20:36｜8world*
@@ -1018,7 +1096,7 @@ securities trading accounts
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F20260713_cyberattack.jpg%3Fitok%3DZrBO73Dx&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/13/20260713_cyberattack.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 西班牙近日接连发生多起网络攻击事件，受影响机构包括支付平台Redsys、国家税务局、国家器官移植组织、机场运营商Aena，以及内政部属下负责安全事务信息和通讯系统的部门。
 
@@ -1158,7 +1236,7 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_163020.png%3Fitok%3DLtDo1xiq&q=75" alt="美军在加勒比海对一艘船只发动致命打击。（图：SOUTHCOM）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_163020.png?w=1200&ssl=1&quality=75" alt="美军在加勒比海对一艘船只发动致命打击。（图：SOUTHCOM）"></div>
 
 美军在加勒比海对一艘船只发动致命打击。（图：SOUTHCOM）
 
@@ -1207,66 +1285,6 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 韩国多家企业和公共机构近期接连遭到网络攻击，包括SK电讯、电子商务公司Coupang和多家主要银行。电池制造商LG新能源这个月遭到网络攻击后，也一度暂停全球多家工厂的生产。
 
 標籤：网络安全、cyberattack、网络攻击、黑客、韩国
-
-
----
-### 英国首相提重塑英国十年计划 提议上议院改为民选
-
-*2026-12-18 14:00｜8world*
-
-英国首相伯纳姆提出重塑英国的十年计划，其中备受关注的，是废除未经选举产生的英国上议院，并改为民选。
-
-在野的保守党党魁巴德诺赫形容，这更像是伯纳姆的圣诞愿望清单，同时破坏宪政。
-
-白金汉宫罕见发声明表示，王室正同政府讨论改革的具体细节和方案。
-
-伯纳姆提出的英国希望十年计划，涵盖加强公共服务、住房，人工智能、英国同欧盟的关系，还有上议院等多个领域。
-
-伯纳姆在长达200页的计划中，主张应该以民选参议院，来取代现有的英国上议院，参议院选举可同下一届大选一并举行。
-
-英国上议院由大约800名成员组成，当中大多数由首相根据政党或独立委员会的建议终身任命。要求全面改革上议院的呼声在数十年来不时出现。
-
-批评者长期认为，上议院架构臃肿而且缺乏民主性。YouGov两年前展开的一项民调显示，有超过五成的受访者支持，成立一个民选的上议院。
-
-上议院议长认为伯纳姆的计划在未来可能导致两个民选议院争夺主导权，增加政治僵局的风险。英国最迟需在2029年举行下一届选举。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1797602748-image.jpg%3Fitok%3DdzBmajNY&q=75" alt="前线追踪 | 确诊癌症不忘圣诞约定 盼新一代义工延续善举"></div><p align="center"><em>前线追踪 | 确诊癌症不忘圣诞约定 盼新一代义工延续善举</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--QGm2GVXl--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F18%2Ffl_ep38_vt1_jb_8w_thumbnail_-_jaslyn_ng.jpg%3Fitok%3D4PVd1f-7&q=75" alt="前线追踪 | 深夜探访新山流浪汉 她碰到什么挑战？"></div><p align="center"><em>前线追踪 | 深夜探访新山流浪汉 她碰到什么挑战？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--5mEPAjih--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F18%2Ffl_ep38_vt2_batam_8w_thumbnail_-_jaslyn_ng.jpg%3Fitok%3DKobwccQG&q=75" alt="前线追踪 | 另类跳蚤市场 受益者用积分换取物资"></div><p align="center"><em>前线追踪 | 另类跳蚤市场 受益者用积分换取物资</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fvlcsnap-2026-12-18-21h09m59s670.png%3Fitok%3Dm0an1KT6&q=75" alt="狮城有约 | 年底聚会邀约多 拒绝与相聚都有学问"></div><p align="center"><em>狮城有约 | 年底聚会邀约多 拒绝与相聚都有学问</em></p>
-
-標籤：十年计划、重塑计划、Andy Burnham、英国首相、英国
-
-
----
-### 卢旺达预计明年中 接收欧盟五国首批庇护申请被拒移民
-
-*2026-12-18 14:05｜8world*
-
-发布： 18 Dec 2026 14:54
-
-非洲国家卢旺达预计，将在明年中开始接收来自欧盟五国首批庇护申请遭驳回的移民。不过这项遣返计划引起人权组织反弹，担忧移民的人权可能受到侵犯。
-
-卢旺达内政部长比鲁塔，星期四在记者会上表示，卢旺达同德国、丹麦、奥地利，荷兰和希腊计划在明年1月签署合作备忘录，之后再分别签署双边协议。卢旺达预计明年中开始，以试点方式接收首批移民，但并未确定具体人数。
-
-参与计划的欧洲五国11月时宣布，将把已经用尽所有申请庇护途径，但都被驳回的移民转送到卢旺达。移民可以选择返回原籍国或留在卢旺达。
-
-希腊政府这个月初曾透露，首批行动预计将在明年4月启动。这也是欧盟强制遣返和加强遏止非法移民行动的一部分。
-
-不过计划招来人权组织批评，指卢旺达长期存在打压异见人士，限制政治自由等问题，遭遣返的移民可能遭受不当对待。
-
-前线追踪 | 确诊癌症不忘圣诞约定 盼新一代义工延续善举
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1797602748-image.jpg%3Fitok%3DdzBmajNY&q=75" alt="前线追踪 | 确诊癌症不忘圣诞约定 盼新一代义工延续善举"></div>
-
-前线追踪 | 深夜探访新山流浪汉 她碰到什么挑战？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--QGm2GVXl--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F18%2Ffl_ep38_vt1_jb_8w_thumbnail_-_jaslyn_ng.jpg%3Fitok%3D4PVd1f-7&q=75" alt="前线追踪 | 深夜探访新山流浪汉 她碰到什么挑战？"></div>
-
-標籤：移民、immigrants、非法移民、卢旺达难民、卢旺达
 
 
 ---
@@ -1328,7 +1346,7 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_3.png%3Fitok%3D5ztx7_z5&q=75" alt="台湾科技集团鸿海。（图：中央社）"></div><p align="center"><em>台湾科技集团鸿海。（图：中央社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web_3.png?w=1200&ssl=1&quality=75" alt="台湾科技集团鸿海。（图：中央社）"></div><p align="center"><em>台湾科技集团鸿海。（图：中央社）</em></p>
 
 台湾科技集团鸿海旗下的鸿佰科技新竹湖口厂有近百片英伟达（）晶片失窃，疑似至少名主管与员工涉案，晶片疑似被销往香港与中国大陆。
 
@@ -1358,7 +1376,7 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fwuhan.jpg%3Fitok%3DPlQptSsN&q=75" alt="两名武汉医生与当地医护人员组成十多人的手术团队，为男婴进行手术。（图: 极目新闻)"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/wuhan.jpg?w=1200&ssl=1&quality=75" alt="两名武汉医生与当地医护人员组成十多人的手术团队，为男婴进行手术。（图: 极目新闻)"></div>
 
 两名武汉医生与当地医护人员组成十多人的手术团队，为男婴进行手术。（图: 极目新闻)
 
@@ -1414,7 +1432,7 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_111122.png%3Fitok%3DpyX7rDIo&q=75" alt="个人资料私隐专员公署。（图：无线新闻）"></div><p align="center"><em>个人资料私隐专员公署。（图：无线新闻）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_111122.png?w=1200&ssl=1&quality=75" alt="个人资料私隐专员公署。（图：无线新闻）"></div><p align="center"><em>个人资料私隐专员公署。（图：无线新闻）</em></p>
 
 为应付近期接连发生的网络攻击事件，香港政府拟议规定机构在发现个人资料外泄后的48小时内，必须通知私隐监管机构和受影响人士，否则可能面对高达800万港元，约相等于133万新元的罚款。
 
@@ -1450,7 +1468,7 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_085733.png%3Fitok%3Dh-l_4Y1c&q=75" alt="外交部副部长华春莹。（图：中新社）"></div><p align="center"><em>外交部副部长华春莹。（图：中新社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_085733.png?w=1200&ssl=1&quality=75" alt="外交部副部长华春莹。（图：中新社）"></div><p align="center"><em>外交部副部长华春莹。（图：中新社）</em></p>
 
 中国国务院新闻办公室公布明年的新闻发言人名录，新增多名副部长级发言人，其中包括外交部副部长华春莹。
 
@@ -1476,7 +1494,7 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F1612china.jpg%3Fitok%3DOSiYvBkN&q=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/1612china.jpg?w=1200&ssl=1&quality=75" alt="单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）"></div>
 
 单亲妈妈李芳（化名）卖淫逾20年供三名女儿深造，遇害前已经买了一套房屋预备退休后享清福。（图：南方周末）
 
@@ -1556,7 +1574,7 @@ Redsys高管西奥迪娅（Sonia Ciordia）在社交媒体发文表示，攻击�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Ftaiwan.jpg%3Fitok%3D-_5QsNbH&q=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/taiwan.jpg?w=1200&ssl=1&quality=75" alt="台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）"></div>
 
 台湾商线科技前总经理叶力维涉嫌违反《两岸人民关系条例》案遭起诉。（图：ETtoday新闻云）
 
@@ -1594,7 +1612,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2Fimage.png%3Fitok%3Diput5b4Q&q=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/image.png?w=1200&ssl=1&quality=75" alt="中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）"></div>
 
 中国河北一名35岁男子赴泰国洽谈业务后失联半个月，至今下落不明。（图：香港01）
 
@@ -1634,7 +1652,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fp2iq6wu73rp2dnq6wrc2bg6gxe.jpg%3Fitok%3DLWbvKeLS&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/p2iq6wu73rp2dnq6wrc2bg6gxe.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 香港黄金交易所计划在荃湾设立容量达500吨的黄金仓库，并建议政府在北部都会区发展黄金产业园区，提升竞争力。
 
@@ -1664,7 +1682,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fweb_2.png%3Fitok%3DlOBc7tRH&q=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/web_2.png?w=1200&ssl=1&quality=75" alt="上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）"></div>
 
 上海副市长卢山及其他中国大陆官员罕见访问台湾。（图：法新社）
 
@@ -1712,7 +1730,7 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_185645.png%3Fitok%3DYEfg7x-Q&q=75" alt="位于丹戎巴葛路38号的店屋，是8M房地产在这宗5亿元交易中收购的房地产之一。（图：8M房地产）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_185645.png?w=1200&ssl=1&quality=75" alt="位于丹戎巴葛路38号的店屋，是8M房地产在这宗5亿元交易中收购的房地产之一。（图：8M房地产）"></div>
 
 位于丹戎巴葛路38号的店屋，是8M房地产在这宗5亿元交易中收购的房地产之一。（图：8M房地产）
 
@@ -1746,7 +1764,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fistock-2300345891.jpg%3Fitok%3DrRW1897L&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/istock-2300345891.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 外资撤出泰国股市，加上旅游业放缓，导致泰铢汇率承压，跌至20个月新低。 中国游客减少、外国资金撤离泰国股市，加上美泰货币政策走向不同，泰铢兑美元汇率持续承压，创下20个月新低。 彭博社报道，泰铢近期跌势加剧，今天（18日）一度下滑0.3%，至1美元兑34.159泰铢，刷新2025年4月以来的20个月最低纪录，在亚洲主要货币中表现垫底。 今年迄今，泰铢累计跌幅已超过7%。 新元兑泰铢今天也走强，从早盘26.14一路探高到26.27泰铢，目前约处于26.26水平。
 
@@ -2028,36 +2046,6 @@ international oil price
 
 
 ---
-### 国际原油价格滑落 创四个月新低
-
-*2026-12-16 06:54｜8world*
-
-国际原油价格滑落近2%，创下四个月来的新低。在欧美隔夜市场，伦敦布伦特原油期货每桶跌1.61美元，报83.17美元；美国西得克萨斯州中质原油期货跌1.44美元，报76.08美元。交易员说，市场对经济增长放缓和能源需求下降的担忧，抵消了中东航运面临的威胁，导致油价下跌。
-
-摘要：国际原油价格滑落近2%，创4个月新低。
-
-欧美隔夜市场，布伦特原油期货报每桶83.17美元；美国西得州中质原油期货报76.08美元。
-
-交易员指，市场对经济放缓和能源需求下降的担忧，抵消中东航运威胁影响。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F30%2Fscreenshot_2026-10-30_111010.png%3Fitok%3Dcv_DcTS-&q=75" alt="欧洲11个国家承诺释放石油储备。（图：美联社）"></div>
-
-欧洲11个国家承诺释放石油储备。（图：美联社）
-
-国际原油价格滑落近2%，创下四个月来的新低。
-
-在欧美隔夜市场，伦敦布伦特原油期货每桶跌1.61美元，报83.17美元；美国西得克萨斯州中质原油期货跌1.44美元，报76.08美元。
-
-交易员说，市场对经济增长放缓和能源需求下降的担忧，抵消了中东航运面临的威胁，导致油价下跌。
-
-標籤：油价、原油价格、oil prices
-
-
----
 ### 皇马因姆巴佩涉华言论被封杀 西甲主席：有信心年底前解决
 
 *2026-12-18 18:49｜8world*
@@ -2296,7 +2284,11 @@ English Premier League
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg%3Fitok%3DmbT0ynLx&q=75" alt="（图：艺人社交媒体）"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 《才华横溢出新秀2024》夫妻档马䲰娗、沈少豐（曾用名：沈伟洋）今天（18日）透过IG发布联合声明，宣布两人“婚姻无效”。虽然不再是夫妻，但两人依旧是好朋友，也会继续为彼此加油打气。
 

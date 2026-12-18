@@ -350,16 +350,6 @@
 
 
 ---
-### 乌兹别克斯坦国家银行推出人民币兑换服务
-
-*2025-06-02 14:28｜Sherzod Isayev*
-
-自2025年6月1日起，乌兹别克斯坦共和国与中华人民共和国之间的免签证协议生效，允许两国公民免签证旅行，停留时间最长为30天。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F12%2F17%2F09%2F51%2FSdXSer1vMGjkHRpmvtsWRJ0o2aCt7HQY_low.jpg&q=75" alt="企业家可能被允许开展货币兑换服务"></div><p align="center"><em>企业家可能被允许开展货币兑换服务</em></p>
-
-
----
 ### 乌兹别克斯坦总统抵达美国
 
 *2026-12-12 06:00｜Sherzod Isayev*
@@ -370,13 +360,13 @@
 
 
 ---
-### 中国地震造成至少61人死亡
+### 乌兹别克斯坦国家银行推出人民币兑换服务
 
-*2026-12-14 14:24｜Sherzod Isayev*
+*2025-06-02 14:28｜Sherzod Isayev*
 
-中国西北部发生5.8级地震，造成至少61人死亡。这场自然灾害对甘肃省居民点造成了严重破坏。
+自2025年6月1日起，乌兹别克斯坦共和国与中华人民共和国之间的免签证协议生效，允许两国公民免签证旅行，停留时间最长为30天。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F16%2Fba610a0ddf2183746a55c613eadf425a_low.webp&q=75" alt="中国再次发生地震：62人死亡"></div><p align="center"><em>中国再次发生地震：62人死亡</em></p>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/2021/12/17/09/51/SdXSer1vMGjkHRpmvtsWRJ0o2aCt7HQY_low.jpg?w=1200&ssl=1&quality=75" alt="企业家可能被允许开展货币兑换服务"></div><p align="center"><em>企业家可能被允许开展货币兑换服务</em></p>
 
 
 ---
@@ -389,6 +379,16 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F14%2F20346279fd5499da90afafdde567d6eb_low.jpg&q=75" alt="乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题"></div>
 
 乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题
+
+
+---
+### 中国地震造成至少61人死亡
+
+*2026-12-14 14:24｜Sherzod Isayev*
+
+中国西北部发生5.8级地震，造成至少61人死亡。这场自然灾害对甘肃省居民点造成了严重破坏。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F16%2Fba610a0ddf2183746a55c613eadf425a_low.webp&q=75" alt="中国再次发生地震：62人死亡"></div><p align="center"><em>中国再次发生地震：62人死亡</em></p>
 
 
 ---

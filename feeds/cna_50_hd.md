@@ -358,6 +358,80 @@
 
 
 ---
+### 北海道規模7.2地震　日本呼籲未來1週警戒
+
+*2026-12-18 23:44｜戴雅真*
+
+（中央社記者 戴雅真 東京19日專電）日本北海道東方外海18日晚間9時55分發生規模7.2地震，北海道別海町觀測到最大震度5強。日本氣象廳與防災廳19日凌晨發布「北海道、三陸外海後續地震注意情報」，呼籲北海道、東北及關東地區共7道縣、182個市町村，未來1週留意可能發生更大規模地震。
+
+日本氣象廳指出，這起地震震源深度約40公里，日本沿岸海面可能出現輕微變動，預計不會造成災害。
+
+氣象廳與防災廳19日凌晨0時15分發布注意情報，指出發生更大規模地震的可能性較平時升高。這是繼2025年12月及今年4月後，日本第3度發布。
+
+日本當局未要求居民預先撤離，但呼籲民眾重新確認家具是否固定、備妥緊急避難用品，並維持可立即撤離的準備。若1週內未發生地震，當局將結束這次警戒呼籲。
+
+各地震度方面，北海道別海町觀測到震度5強，根室市、清里町、濱中町、中標津町及標津町震度5弱。北海道函館市、釧路市及斜里町，青森縣八戶市及東通村，以及岩手縣盛岡市等地觀測到震度4。
+
+日本原子力規制委員會表示，東北電力位於青森縣東通村的東通核電廠未發現因地震造成的異常。（編輯：陳正健）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：北海道、日本氣象廳
+
+
+---
+### 彭博：盧比歐傾向不參選2028總統　考量川普聲望及與范斯交情
+
+*2026-12-18 23:41*
+
+（中央社華盛頓18日綜合外電報導）知情人士透露，美國國務卿盧比歐目前傾向不投入2028年總統大選，原因包括現任總統川普的任期接近尾聲時，共和黨候選人恐面臨艱困選情；以及顧慮到他和副總統范斯的交情。
+
+彭博（Bloomberg News）報導，美國國家廣播公司新聞網（NBC News）和美國選情預測網站「決策台總部」（Decision Desk HQ）最近所做的民調顯示，盧比歐（Marco Rubio）獲得的共和黨選民支持度與范斯（JD Vance）幾乎不分軒輊。
+
+此外根據消息人士說法，親以色列的美國政治捐獻金主因認為范斯對以色列的支持度不夠，而正在力勸盧比歐參選2028年總統。
+
+盧比歐最近也在社群媒體平台X發布1支影片，看起來偏向以美國民眾為受眾帶有競選風格的宣傳片。他之前的幾場演說，包括在希臘的1場，語氣都像是充滿抱負的國家元首。
+
+然而知情人士表示，盧比歐和幕僚仍在考慮他是否在2028年參選。令他可能打消念頭的原因之一，是擔心目前不受歡迎的川普（Donald Trump）在任期即將結束時的社會氣氛，恐令共和黨候選人選情艱困；若現年55歲的盧比歐等到2032年再參選，政治環境可能更有利。
+
+盧比歐的另個考量是，他不太願意挑戰在聯邦參議員時期的好友范斯。盧比歐在2016年便有過與川普競逐共和黨總統提名的經驗，若這次再和范斯在黨內初選激烈廝殺，可能不利他日後再戰。
+
+不過知情人士也說，盧比歐尚未做出最後決定，若川普力促他參選，可能改變他的想法。（編譯：張正芊）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：范斯、美國總統大選、盧比歐、美國國家廣播公司新聞網、共和黨、彭博、川普
+
+
+---
 ### 沙丘3電影服裝靈感來自達賴喇嘛　中國試映場取消
 
 *2026-12-18 23:20｜廖文綺*
@@ -512,7 +586,7 @@
 
 *2026-12-18 22:24｜更新：2026-12-18 22:36｜王心妤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1349x900_wmkn_0_C20261218000207.jpg&q=75" alt="歌手田馥甄（圖）18日在台北小巨蛋舉行「要去什麼地方」第4場演唱會，她自稱是領隊，要用歌聲帶著歌迷去旅遊。（何樂音樂提供）中央社記者王心妤傳真 115年12月18日"></div><p align="center"><em>歌手田馥甄（圖）18日在台北小巨蛋舉行「要去什麼地方」第4場演唱會，她自稱是領隊，要用歌聲帶著歌迷去旅遊。（何樂音樂提供）中央社記者王心妤傳真 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1349x900_wmkn_0_C20261218000207.jpg?w=1200&ssl=1&quality=75" alt="歌手田馥甄（圖）18日在台北小巨蛋舉行「要去什麼地方」第4場演唱會，她自稱是領隊，要用歌聲帶著歌迷去旅遊。（何樂音樂提供）中央社記者王心妤傳真 115年12月18日"></div><p align="center"><em>歌手田馥甄（圖）18日在台北小巨蛋舉行「要去什麼地方」第4場演唱會，她自稱是領隊，要用歌聲帶著歌迷去旅遊。（何樂音樂提供）中央社記者王心妤傳真 115年12月18日</em></p>
 
 （中央社記者 王心妤 台北18日電）歌手田馥甄今晚在台北小巨蛋「要去什麼地方」第4場演唱會，自稱是領隊，用歌聲帶歌迷旅遊，希望歌迷沒拿螢光棒，騰出雙手鼓掌。她笑說，掌聲熱烈，星期五的團果然不一樣。
 
@@ -524,7 +598,7 @@
 
 田馥甄換上水洗寬衫，以新造型演唱「魔鬼中的天使」、「你就不要想起我」、「無人知曉」，讓歌迷聽得如癡如醉。演唱會以新歌「果」壓軸，螢幕引用波斯詩人魯米（Rumi）的詩作，「在是非對錯的想法之外，還有一片原野。我會在那裡與你相遇。」活動在靜謐氣氛中劃下句點。（編輯：管中維）1151218
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1349x900_wmkn_0_C20261218000208.jpg&q=75" alt="歌后田馥甄（圖）18日晚間在台北小巨蛋舉辦第4場「要去什麼地方」演唱會，她笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」（何樂音樂提供）中央社記者王心妤傳真 115年12月18日"></div><p align="center"><em>歌后田馥甄（圖）18日晚間在台北小巨蛋舉辦第4場「要去什麼地方」演唱會，她笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」（何樂音樂提供）中央社記者王心妤傳真 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1349x900_wmkn_0_C20261218000208.jpg?w=1200&ssl=1&quality=75" alt="歌后田馥甄（圖）18日晚間在台北小巨蛋舉辦第4場「要去什麼地方」演唱會，她笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」（何樂音樂提供）中央社記者王心妤傳真 115年12月18日"></div><p align="center"><em>歌后田馥甄（圖）18日晚間在台北小巨蛋舉辦第4場「要去什麼地方」演唱會，她笑說，今晚的掌聲很熱烈，「星期五的團果然不一樣，這就是Friday的感覺！」（何樂音樂提供）中央社記者王心妤傳真 115年12月18日</em></p>
 
 ---
 
@@ -543,86 +617,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：田馥甄、台北小巨蛋
-
-
----
-### 南早：美中俄峰會爭辯二戰表述 美建議稱中華民國
-
-*2026-12-18 22:13｜廖文綺*
-
-（中央社台北18日電）港媒揭露，11月在深圳舉行的美中俄三方會談，對二戰歷史表述出現爭論，美國建議使用各國當時的國名，即「中華民國」與「蘇聯」。3國在核武管制方面態度也不一致。顯示美中俄在全球重要議題上仍存在巨大分歧。
-
-美中俄元首11月19日在深圳舉行歷史性三方會談，會後發表「和平宣言」，對推動聯合國改革、能源穩定與防止核擴散等方面達成共識。
-
-香港南華早報17日引述3名知情人士報導，在會談前的協商過程，三方激烈爭論。
-
-知情人士指出，中國官員提議在領袖聲明中加入3國在第二次世界大戰期間聯手對抗日本的內容。美國官員則反對這項提議，並表示若納入這段文字，聲明也須另列條款，要求伊朗放棄核武。
-
-據知情人士表示，華府還提議，在涉及第二次世界大戰的表述中，應使用各國當時的國名，即「中華民國」與「蘇聯」，但遭北京拒絕。
-
-中國國家主席習近平9月訪問華府時，中美發布的聯合聲明中提到，中美「是二戰盟友，並肩作戰贏得戰爭勝利」。陸委會當時多次強調，二戰期間真正與美國並肩作戰的是中華民國，中華民國才是美國盟友。
-
-最後和平宣言中沒有出現關於二戰歷史相關表述。但習近平在總結講話時提到，「3國都記得二戰期間並肩作戰的歷史」。俄羅斯總統普丁（Vladimir Putin）也提到，3國因「二戰戰勝國身分」而團結在一起。
-
-川普則未提及二戰，他強調3國共同應對其他國家擴散核武的威脅至關重要，並表示，「這正是我們在伊朗採取的行動…我們絕不能讓伊朗擁有核武」。
-
-知情人士指出，北京則不願在會中討論核武管制，但較願意討論關於降低核風險、防止誤判的機制。
-
-知情人士還透露，日本官員曾就中美聲明提及二戰一事向華府表達關切，並敦促美方避免類似情況再次發生。但即使日本沒有介入，美國國務院也會反對納入相關內容。
-
-知情人士說：「（美國國務院）了解北京試圖在東京方面採取的伎倆，以及北京與（日本首相）高市之間的爭端」。（編輯： 廖文綺 /馮昭）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：美中俄峰會、普丁、蘇聯、第二次世界大戰、核武、伊朗、習近平、深圳、川普
-
-
----
-### 今彩539第115305期　頭獎4注中獎
-
-*2026-12-18 22:06*
-
-今彩539第115305期 頭獎4注中獎
-
-（中央社台北18日電）今彩539第115305期開獎，中獎號碼16、06、03、09、21；派彩結果，頭獎4注中獎，每注獎金新台幣600萬元。
-
-3星彩中獎號碼992，壹獎52注中獎，每注獎金5000元。
-
-4星彩中獎號碼7543，壹獎1注中獎，每注獎金5萬元。
-
-實際中獎獎號及派彩內容，以台彩公司公布為準。1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台彩公司、今彩539、4星彩、3星彩
 
 
 ---
@@ -1264,97 +1258,11 @@
 
 
 ---
-### 日本送酵母升空挑戰宇宙釀酒　盼太空啤酒商品化
-
-*2026-12-18 20:34｜更新：2026-12-18 21:35｜洪培英*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1080x708_wmkn_195328210988_0.jpg&q=75" alt="日本正嘗試在太空釀造啤酒，並期望有朝一日將其商品化。圖為「伊勢角屋」釀酒廠展示的啤酒。（路透社）"></div><p align="center"><em>日本正嘗試在太空釀造啤酒，並期望有朝一日將其商品化。圖為「伊勢角屋」釀酒廠展示的啤酒。（路透社）</em></p>
-
-（中央社伊勢18日綜合外電報導）日本正嘗試在太空釀造啤酒，並期望有朝一日將其商品化。國際太空站（ISS）一名太空人上週轉開一個塑膠瓶的瓶蓋，接著搖晃瓶身，展開日本首款太空釀造啤酒的製作過程。
-
-路透社報導，在地面上，日本太空機構位於東部城市筑波的設施內，幾名技術人員聚集在螢幕前，透過專線連線觀看關鍵第一步：釋出5個特製瓶罐瓶蓋中的酵母，讓酵母與瓶內液體混合。
-
-這項計畫由名古屋電機工程承包商「高砂電氣」（Takasago Electric）發起，該公司與精釀啤酒廠「伊勢角屋」（Isekado）合作，於上月將麥芽汁及酵母送上國際太空站。這兩者是釀造任何啤酒都不可或缺的關鍵原料。
-
-在太空軌道上釀酒與地球上的做法截然不同，太空沒有重力產生的自然對流，即讓酵母與營養物質在啤酒發酵過程中持續混合的液體流動，因此需要太空人不時搖晃瓶子。
-
-兩週後，這些瓶子將被放進冰箱停止發酵，等到明年5月左右運回地球。這番努力的成果呢？5個塑膠瓶中，將有總共約有100毫升還不能算是真正啤酒的液體。
-
-待這些樣本返回地球，研究人員將取出在太空軌道上開始生長的酵母，並用來釀造一款名為「太空培育酵母艾爾啤酒」（Space-grown Yeast Ale）的產品。
-
-高砂電氣與伊勢角屋希望未來能將這款啤酒推向商業市場，但目前尚未決定售價及生產批量。（編譯： 洪培英 ）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：國際太空站
-
-
----
-### CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
-
-*2026-12-18 19:35｜更新：2026-12-18 19:59｜張正芊*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F960x640_wmkn_113615120680_0.jpg&q=75" alt="CNN引述3名美國現任官員及1名熟悉相關討論的美國前官員報導，美方正在為可能對古巴採取軍事行動進行高層級規劃。（路透社）"></div><p align="center"><em>CNN引述3名美國現任官員及1名熟悉相關討論的美國前官員報導，美方正在為可能對古巴採取軍事行動進行高層級規劃。（路透社）</em></p>
-
-（中央社華盛頓18日綜合外電報導）美國有線電視新聞網（CNN）引述3名美國現任官員及1名熟悉相關討論的美國前官員報導，美方正在為可能對古巴採取軍事行動進行高層級規劃，但這類行動的目標和時間點仍不明。
-
-根據消息人士說法，美國戰爭部長赫格塞斯（Pete Hegseth）的幕僚長布里亞（Ricky Buria）本週主持1場會議，討論對位於加勒比海的古巴採取軍事行動相關事宜，與會者包括美軍南方司令部（US Southern Command）司令杜諾文（Frank Donovan）和美國聯合特種作戰司令部（Joint Special Operations Command）司令布拉加（Jonathan Braga）。
-
-消息人士透露，至今相關軍事規劃，很大程度仰賴動用特種作戰部隊，但這也可能隨著行動目標變動而有所改變。
-
-CNN向五角大廈尋求置評，1名官員回覆說：「基於作戰安全，我們不會對假設情況或未來行動做出揣測。」
-
-報導指出，美軍目前在加勒比海部署的火力，與其去年出動逮捕委內瑞拉前總統馬杜洛（Nicolas Maduro）夫妻之前的規模相比，仍遠不如。當時在接近行動前的部署高峰，美國海軍現役部署艦艇中有10%多位在南方司令部轄區。
-
-不過，2名美國前官員告訴CNN，若對古巴行動的目標是像對馬杜洛那樣，只是要將國家領導階層帶離，沒必要在加勒比海有之前同樣大規模的美軍部署。
-
-由於古巴位於美國佛羅里達州以南僅約144公里處，距離很近，美軍南方司令部和其支援部隊可依靠美國在佛州、墨西哥灣（Gulf of Mexico）沿岸、波多黎各及關達那摩灣（Guantanamo Bay）的部隊和基地。
-
-CNN分析FlightRadar24和Airframes.io上的飛航資料後也發現，過去3個月美軍在關達那摩灣降落的C-130和C-17等運輸機架次增加，其中9月中旬至11月中旬平均每2週約1架，到了過去1個月已增至每週2架。
-
-美國川普（Donald Trump）政府尋求古巴現任共產政府下台，已有數名美方官員多次提到可能對這個島國動武。美國也持續對古巴施加嚴密的經濟和能源壓力，過去1年間不斷升級制裁。
-
-另有1名熟悉相關討論的消息人士告訴CNN，川普政府還考慮過1個施壓手段，也就是在關達那摩舉行軍事演習。（編譯：張正芊）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：赫格塞斯、馬杜洛、古巴、加勒比海、川普
-
-
----
 ### 赴港上市　台資企業：跟著海外客戶需求走
 
 *2026-12-18 19:53｜更新：2026-12-18 20:06｜李雅雯*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000176.jpg&q=75" alt="滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000176.jpg?w=1200&ssl=1&quality=75" alt="滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>滬士電子股份有限公司副總經理李明貴18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
 （中央社記者 李雅雯 昆山18日電）滬士電子、昆山瑪冀電子等在中國的台資企業規劃赴港上市。主要原因在於，海外客戶投資A股的難度較高，赴港上市有助於吸引海外資金，配合海外客戶投資需求走。
 
@@ -1378,9 +1286,9 @@ CNN分析FlightRadar24和Airframes.io上的飛航資料後也發現，過去3個
 
 公開資料顯示，目前在中國上市的台資企業計有67家。（編輯：廖文綺）1151218
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000177.jpg&q=75" alt="昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000177.jpg?w=1200&ssl=1&quality=75" alt="昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>昆山瑪冀電子股份有限公司董事長趙宜泰18日出席在江蘇昆山舉辦的「台資企業上市政策說明會」。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000178.jpg&q=75" alt="「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000178.jpg?w=1200&ssl=1&quality=75" alt="「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日"></div><p align="center"><em>「台資企業上市政策說明會」18日在中國江蘇昆山舉辦。中央社記者李雅雯昆山攝 115年12月18日</em></p>
 
 ---
 
@@ -1399,6 +1307,52 @@ CNN分析FlightRadar24和Airframes.io上的飛航資料後也發現，過去3個
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、證監會、港交所、國台辦、香港、台商、台企聯、中國國務院
+
+
+---
+### 南早：美中俄峰會爭辯二戰表述 美建議稱中華民國
+
+*2026-12-18 22:13｜廖文綺*
+
+（中央社台北18日電）港媒揭露，11月在深圳舉行的美中俄三方會談，對二戰歷史表述出現爭論，美國建議使用各國當時的國名，即「中華民國」與「蘇聯」。3國在核武管制方面態度也不一致。顯示美中俄在全球重要議題上仍存在巨大分歧。
+
+美中俄元首11月19日在深圳舉行歷史性三方會談，會後發表「和平宣言」，對推動聯合國改革、能源穩定與防止核擴散等方面達成共識。
+
+香港南華早報17日引述3名知情人士報導，在會談前的協商過程，三方激烈爭論。
+
+知情人士指出，中國官員提議在領袖聲明中加入3國在第二次世界大戰期間聯手對抗日本的內容。美國官員則反對這項提議，並表示若納入這段文字，聲明也須另列條款，要求伊朗放棄核武。
+
+據知情人士表示，華府還提議，在涉及第二次世界大戰的表述中，應使用各國當時的國名，即「中華民國」與「蘇聯」，但遭北京拒絕。
+
+中國國家主席習近平9月訪問華府時，中美發布的聯合聲明中提到，中美「是二戰盟友，並肩作戰贏得戰爭勝利」。陸委會當時多次強調，二戰期間真正與美國並肩作戰的是中華民國，中華民國才是美國盟友。
+
+最後和平宣言中沒有出現關於二戰歷史相關表述。但習近平在總結講話時提到，「3國都記得二戰期間並肩作戰的歷史」。俄羅斯總統普丁（Vladimir Putin）也提到，3國因「二戰戰勝國身分」而團結在一起。
+
+川普則未提及二戰，他強調3國共同應對其他國家擴散核武的威脅至關重要，並表示，「這正是我們在伊朗採取的行動…我們絕不能讓伊朗擁有核武」。
+
+知情人士指出，北京則不願在會中討論核武管制，但較願意討論關於降低核風險、防止誤判的機制。
+
+知情人士還透露，日本官員曾就中美聲明提及二戰一事向華府表達關切，並敦促美方避免類似情況再次發生。但即使日本沒有介入，美國國務院也會反對納入相關內容。
+
+知情人士說：「（美國國務院）了解北京試圖在東京方面採取的伎倆，以及北京與（日本首相）高市之間的爭端」。（編輯： 廖文綺 /馮昭）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美中俄峰會、普丁、蘇聯、第二次世界大戰、核武、伊朗、習近平、深圳、川普
 
 
 ---
@@ -1604,7 +1558,7 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 *2026-12-18 13:35｜更新：2026-12-18 22:36｜呂佳蓉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000209.jpg&q=75" alt="中華亞太菁英交流協會18日在台北舉辦「G20川習再會－美中角力與台海新局」座談會。圖為與會者（左起）：台北海洋科技大學通識教育中心助理教授吳瑟致、國立中興大學國際政治研究所教授譚偉恩、台北醫學大學通識中心副主任張國城、陸委會副主委沈有忠、國立金門大學國際暨大陸事務學系系主任盧政鋒、國際法學者林廷輝。中央社記者呂佳蓉攝 115年12月18日"></div><p align="center"><em>中華亞太菁英交流協會18日在台北舉辦「G20川習再會－美中角力與台海新局」座談會。圖為與會者（左起）：台北海洋科技大學通識教育中心助理教授吳瑟致、國立中興大學國際政治研究所教授譚偉恩、台北醫學大學通識中心副主任張國城、陸委會副主委沈有忠、國立金門大學國際暨大陸事務學系系主任盧政鋒、國際法學者林廷輝。中央社記者呂佳蓉攝 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000209.jpg?w=1200&ssl=1&quality=75" alt="中華亞太菁英交流協會18日在台北舉辦「G20川習再會－美中角力與台海新局」座談會。圖為與會者（左起）：台北海洋科技大學通識教育中心助理教授吳瑟致、國立中興大學國際政治研究所教授譚偉恩、台北醫學大學通識中心副主任張國城、陸委會副主委沈有忠、國立金門大學國際暨大陸事務學系系主任盧政鋒、國際法學者林廷輝。中央社記者呂佳蓉攝 115年12月18日"></div><p align="center"><em>中華亞太菁英交流協會18日在台北舉辦「G20川習再會－美中角力與台海新局」座談會。圖為與會者（左起）：台北海洋科技大學通識教育中心助理教授吳瑟致、國立中興大學國際政治研究所教授譚偉恩、台北醫學大學通識中心副主任張國城、陸委會副主委沈有忠、國立金門大學國際暨大陸事務學系系主任盧政鋒、國際法學者林廷輝。中央社記者呂佳蓉攝 115年12月18日</em></p>
 
 （中央社記者 呂佳蓉 台北18日電）川習四會於美國邁阿密當地時間15日晚間舉行。學者分析指出，這場川習會是一場「風險管控大於實質突破」的高層外交，並且認為2027年美中關係的競爭強度應該還會升高。
 
@@ -2071,3 +2025,35 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：台灣50指數、黃昭棠、元大台灣50、富邦投信
+
+
+---
+### 東協財經／竣邦-KY增資越南1.15億元　擬建廠購置設備
+
+*2026-12-18 20:27*
+
+機能布料廠竣邦-KY今天代子公司J&B Vietnam Holding Ltd.公告董事會決議現金增資越南子公司J&B Textile Vietnam Co., Ltd.，總金額350萬美元（約新台幣1.15億元）。
+
+掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
+
+（中央社台北18日電）機能布料廠竣邦-KY今天代子公司J&B Vietnam Holding Ltd.公告董事會決議現金增資越南子公司J&B Textile Vietnam Co., Ltd.，總金額350萬美元（約新台幣1.15億元）。
+
+竣邦-KY表示，此次交易目的為興建廠房及設備購置所需資金。
+
+竣邦-KY持續推進越南布局，越南織染2廠今年7月動工後，目前工程進度順利，預計2027年3月完成廠房建置，目標2027年第4季投產；已提前展開品牌合作與訂單洽談，產能建置與市場開發同步進行中。1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：竣邦-KY、越南、Ltd.

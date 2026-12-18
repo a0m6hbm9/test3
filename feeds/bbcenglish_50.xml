@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-18T15:20:54+00:00</updated>
+  <updated>2026-12-18T16:04:32+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Britain can't be a 'museum state', says Burnham on Lords plans</title>
-    <updated>2026-12-18T14:47:37+00:00</updated>
+    <updated>2026-12-18T16:03:19+00:00</updated>
     <content type="html"><![CDATA[<p>The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a "distraction".
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a "distraction".</summary>
-    <published>2026-12-18T14:47:37+00:00</published>
+    <published>2026-12-18T16:03:19+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss]]></id>
@@ -29,6 +29,16 @@
     <link href="https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The prime minister's 10-year plan, announced on Thursday, prompted a rare response from Buckingham Palace.</summary>
     <published>2026-12-18T13:00:09+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Sir Ranulph Fiennes' wife has power of suspended over 'welfare concerns'</title>
+    <updated>2026-12-18T16:04:32+00:00</updated>
+    <content type="html"><![CDATA[<p>Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.</summary>
+    <published>2026-12-18T16:04:32+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss]]></id>
@@ -51,16 +61,6 @@
     <published>2026-12-18T02:38:57+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Ukraine strikes Russian bridge to Crimea, Russia says</title>
-    <updated>2026-12-18T15:16:26+00:00</updated>
-    <content type="html"><![CDATA[<p>Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.</summary>
-    <published>2026-12-18T15:16:26+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Schoolgirl from viral BBC clip now senior lawyer with an OBE</title>
     <updated>2026-12-18T12:28:24+00:00</updated>
@@ -69,6 +69,16 @@
     <link href="https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.</summary>
     <published>2026-12-18T12:28:24+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Ukraine strikes Russian bridge to Crimea, Russia says</title>
+    <updated>2026-12-18T15:16:26+00:00</updated>
+    <content type="html"><![CDATA[<p>Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.</summary>
+    <published>2026-12-18T15:16:26+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss]]></id>
@@ -89,16 +99,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.</summary>
     <published>2026-12-18T12:49:23+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>German states back commission to assess possible ban on far-right AfD</title>
-    <updated>2026-12-18T14:01:45+00:00</updated>
-    <content type="html"><![CDATA[<p>Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.</summary>
-    <published>2026-12-18T14:01:45+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss]]></id>
@@ -162,7 +162,7 @@
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>'We're tackling mental health, not crime': Why police want to stop answering these 999 calls</title>
+    <title>The 999 calls police say they shouldn't be answering</title>
     <updated>2026-12-18T05:58:59+00:00</updated>
     <content type="html"><![CDATA[<p>Police Scotland says officers are spending too much time responding to mental health emergencies.
 </p>]]></content>
@@ -193,12 +193,32 @@
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss]]></id>
     <title>Boy detained for 15 years for school murder attempt</title>
-    <updated>2026-12-18T15:20:50+00:00</updated>
-    <content type="html"><![CDATA[<p>The boy, who is 16, had a hatred of women and was obsessed with killers, his trial heard.
+    <updated>2026-12-18T15:43:40+00:00</updated>
+    <content type="html"><![CDATA[<p>The boy, who is 16, had a hatred of women and was obsessed with killers, his trial hears.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>The boy, who is 16, had a hatred of women and was obsessed with killers, his trial heard.</summary>
-    <published>2026-12-18T15:20:50+00:00</published>
+    <summary>The boy, who is 16, had a hatred of women and was obsessed with killers, his trial hears.</summary>
+    <published>2026-12-18T15:43:40+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>German states back commission to assess possible ban on far-right AfD</title>
+    <updated>2026-12-18T15:51:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.</summary>
+    <published>2026-12-18T15:51:58+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Roger becomes first chimp to get pacemaker, sanctuary says</title>
+    <updated>2026-12-18T15:46:31+00:00</updated>
+    <content type="html"><![CDATA[<p>The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.</summary>
+    <published>2026-12-18T15:46:31+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss]]></id>
@@ -211,16 +231,6 @@
     <published>2026-12-18T14:43:54+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss]]></id>
-    <title>At least 14 migrants dead as dinghy hits rocks off Italian island</title>
-    <updated>2026-12-18T11:57:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.</summary>
-    <published>2026-12-18T11:57:00+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss]]></id>
     <title>007 will return - James Bond game sequel revealed to be in the works</title>
     <updated>2026-12-18T14:00:56+00:00</updated>
@@ -229,16 +239,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>The studio's boss Hakan Abrak said the game will be a continuation of First Light in "many ways".</summary>
     <published>2026-12-18T14:00:56+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss]]></id>
-    <title>UK's first plastic wet wipes ban begins in Wales but enforcement is limited</title>
-    <updated>2026-12-18T06:03:26+00:00</updated>
-    <content type="html"><![CDATA[<p>Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.</summary>
-    <published>2026-12-18T06:03:26+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/cx4gnn7re64go?at_medium=RSS&at_campaign=rss]]></id>
@@ -271,16 +271,6 @@
     <published>2025-04-30T14:04:28+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://www.bbc.co.uk/iplayer/episode/m0035y8g?at_mid=T9sTMMg6eG&at_campaign=Flood_Ready_Are_We_Prepared_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035y8g&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Flood_Ready_Are_We_Prepared_news_rail&at_bbc_team=BBC&at_creation=News]]></id>
-    <title>Flood Ready: Are We Prepared?</title>
-    <updated>2026-12-14T23:10:33+00:00</updated>
-    <content type="html"><![CDATA[<p>England's flood future: the communities adapting to increasingly extreme weather.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/iplayer/episode/m0035y8g?at_mid=T9sTMMg6eG&amp;at_campaign=Flood_Ready_Are_We_Prepared_news_rail&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0035y8g&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Flood_Ready_Are_We_Prepared_news_rail&amp;at_bbc_team=BBC&amp;at_creation=News"/>
-    <summary>England's flood future: the communities adapting to increasingly extreme weather.</summary>
-    <published>2026-12-14T23:10:33+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://www.bbc.co.uk/iplayer/episode/m001gn7t?at_mid=vucThtNA0B&at_campaign=The_Boy_the_Mole_the_Fox_and_the_Horse&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m001gn7t&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Boy_the_Mole_the_Fox_and_the_Horse&at_bbc_team=BBC]]></id>
     <title>A heartwarming tale of friendship, kindness and courage</title>
     <updated>2023-12-24T17:00:00+00:00</updated>
@@ -299,6 +289,16 @@
     <link href="https://www.bbc.co.uk/iplayer/episode/m00359jb?at_mid=O6k2YyDNkx&amp;at_campaign=Gladiator_II&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m00359jb&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Gladiator_II&amp;at_bbc_team=BBC"/>
     <summary>A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory</summary>
     <published>2026-12-11T23:18:20+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Superb England take charge of first Test in SA</title>
+    <updated>2026-12-18T15:48:04+00:00</updated>
+    <content type="html"><![CDATA[<p>England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.</summary>
+    <published>2026-12-18T15:48:04+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss]]></id>
@@ -349,5 +349,15 @@
     <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Harelquins are without England full-back George Furbank because of a head injury, among this weekend's Prem teams.</summary>
     <published>2026-12-18T14:01:45+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Brazil striker Endrick wants to leave Real Madrid</title>
+    <updated>2026-12-18T08:02:40+00:00</updated>
+    <content type="html"><![CDATA[<p>Striker Endrick, who has started only two game for Real Madrid this season, says: "I hope to leave in January or late December so I can play again."
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Striker Endrick, who has started only two game for Real Madrid this season, says: "I hope to leave in January or late December so I can play again."</summary>
+    <published>2026-12-18T08:02:40+00:00</published>
   </entry>
 </feed>

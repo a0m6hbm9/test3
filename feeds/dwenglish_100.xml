@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-18T14:59:00+00:00</updated>
+  <updated>2026-12-18T15:35:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/at-least-15-people-drown-after-boat-capsizes-off-italy-s-lampedusa/a-80262717?maca=en-rss-en-all-1573-rdf</id>
+    <title>At least 15 people drown after boat capsizes off Italy's Lampedusa</title>
+    <updated>2026-12-18T15:35:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The victims were on a boat carrying about 50 people when it left Libya on Wednesday. The drownings, which pushed this year's Mediterranean death toll to nearly 2,000, happened on International Migrants Day.
+</p>]]></content>
+    <link href="https://www.dw.com/en/at-least-15-people-drown-after-boat-capsizes-off-italy-s-lampedusa/a-80262717?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The victims were on a boat carrying about 50 people when it left Libya on Wednesday. The drownings, which pushed this year's Mediterranean death toll to nearly 2,000, happened on International Migrants Day.</summary>
+    <category term="News"/>
+    <published>2026-12-18T15:35:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/berlin-christmas-market-terror-attack-ten-years-on-lessons-learned/a-80261988?maca=en-rss-en-all-1573-rdf</id>
     <title>Berlin Christmas market terror attack ten years on: Lessons learned</title>
@@ -168,10 +179,10 @@
     <id>https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135?maca=en-rss-en-all-1573-rdf</id>
     <title>A reset of diplomatic ties between the EU and the Sahel?</title>
     <updated>2026-12-18T06:39:00+00:00</updated>
-    <content type="html"><![CDATA[<p>After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States (AES). But can Europe succeed in its attempt at achieving rapprochement?
+    <content type="html"><![CDATA[<p>After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States. But can Europe succeed in its attempt at achieving rapprochement?
 </p>]]></content>
     <link href="https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135?maca=en-rss-en-all-1573-rdf"/>
-    <summary>After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States (AES). But can Europe succeed in its attempt at achieving rapprochement?</summary>
+    <summary>After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States. But can Europe succeed in its attempt at achieving rapprochement?</summary>
     <category term="World"/>
     <published>2026-12-18T06:39:00+00:00</published>
   </entry>
@@ -889,17 +900,6 @@
     <summary>As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to the Middle East can be read as a great symbol for his long career. His message was that trust-building and rule of law must be pursued.</summary>
     <category term="Germany"/>
     <published>2026-12-08T18:16:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/afd-in-charge-what-will-change-in-saxony-anhalt/a-80164897?maca=en-rss-en-all-1573-rdf</id>
-    <title>AfD in charge: What will change in Saxony-Anhalt?</title>
-    <updated>2026-12-08T14:48:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The small eastern state of Saxony-Anhalt is now making history as the AfD takes over the government. Here's what the far-right party has in store.
-</p>]]></content>
-    <link href="https://www.dw.com/en/afd-in-charge-what-will-change-in-saxony-anhalt/a-80164897?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The small eastern state of Saxony-Anhalt is now making history as the AfD takes over the government. Here's what the far-right party has in store.</summary>
-    <category term="Germany"/>
-    <published>2026-12-08T14:48:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/who-owns-what-humboldt-forum-explores-responsibility-issues/a-80158150?maca=en-rss-en-all-1573-rdf</id>

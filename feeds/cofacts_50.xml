@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-18T15:26:32.239000+00:00</updated>
+  <updated>2026-12-18T15:50:19.434000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,48 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2k7fcudnqun5u</id>
+    <title>【台灣Pay 風險核對提醒】檢測異常IP登錄的訂單，目前待扣款請您確認</title>
+    <updated>2026-12-18T15:50:19.434000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>【台灣Pay 風險核對提醒】檢測異常IP登錄的訂單，目前待扣款請您確認
+</p>
+<p>日期：2026/12/17   13:30:37
+</p>
+<p>商城名稱：Coupang 酷澎
+</p>
+<p>虛擬物品：Nintendo eShop Card / 遊戲點卡NT$ 7000x5組
+</p>
+<p>總計金額：NT$35,000
+</p>
+<p>狀態：等待確認扣款中
+</p>
+<p>若為本人正常購買，請勿重複手動付款，系統將依綁定的「信用卡／簽帳金融卡」自動扣款並安排寄出使用的序號條碼。
+</p>
+<p>如果您並未授權此筆交易，您帳號密碼可能已經外洩，請於今日12點前聯繫台灣pay 線上支援團隊辦理異常登記與款項凍結。
+</p>
+<p>支援團隊LINE客服ID :@235abkkx
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2k7fcudnqun5u"/>
+    <summary>【台灣Pay 風險核對提醒】檢測異常IP登錄的訂單，目前待扣款請您確認</summary>
+    <published>2026-12-18T15:50:19.434000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/1oirdtae7fpol</id>
+    <title><![CDATA[https://www.storm.mg/lifestyle/11192013?utm_source=threads&utm_medium=stormmedia…]]></title>
+    <updated>2026-12-18T15:46:32.579000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://www.storm.mg/lifestyle/11192013?utm_source=threads&utm_medium=stormmedia_post&utm_campaign=261218
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1oirdtae7fpol"/>
+    <summary><![CDATA[https://www.storm.mg/lifestyle/11192013?utm_source=threads&utm_medium=stormmedia_post&utm_campaign=261218]]></summary>
+    <published>2026-12-18T15:46:32.579000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/3kf4nrloijtz4</id>
     <title>https://youtu.be/fZ2p8zACv2A</title>
@@ -1529,31 +1571,5 @@
     <link href="https://cofacts.tw/article/3c0yyoghqytn3"/>
     <summary>網路交易金額TWD 2,588.00，認證密碼[502891]於5分鐘內有效，卡號末四碼9999，提醒您勿將密碼提供任何人以防有心人士。</summary>
     <published>2026-12-18T02:42:46.080000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/18idbqfbvsjw5</id>
-    <title>https://www.facebook.com/share/r/19c3A4RDZD/</title>
-    <updated>2026-12-18T02:26:54.740000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.facebook.com/share/r/19c3A4RDZD/
-</p>]]></content>
-    <link href="https://cofacts.tw/article/18idbqfbvsjw5"/>
-    <summary>https://www.facebook.com/share/r/19c3A4RDZD/</summary>
-    <published>2026-12-18T02:26:54.740000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2s1irst8x36kj</id>
-    <title><![CDATA[https://line.rkjkkj1.cn/play/?course_id=19&ref=111111]]></title>
-    <updated>2026-12-18T02:26:12.369000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://line.rkjkkj1.cn/play/?course_id=19&ref=111111
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2s1irst8x36kj"/>
-    <summary><![CDATA[https://line.rkjkkj1.cn/play/?course_id=19&ref=111111]]></summary>
-    <published>2026-12-18T02:26:12.369000+00:00</published>
   </entry>
 </feed>

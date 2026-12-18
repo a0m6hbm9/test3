@@ -1,3 +1,35 @@
+### 【台灣Pay 風險核對提醒】檢測異常IP登錄的訂單，目前待扣款請您確認
+
+*2026-12-18 15:50｜Cofacts 真的假的（社群查核資料）*
+
+【台灣Pay 風險核對提醒】檢測異常IP登錄的訂單，目前待扣款請您確認
+
+日期：2026/12/17 13:30:37
+
+商城名稱：Coupang 酷澎
+
+虛擬物品：Nintendo eShop Card / 遊戲點卡NT$ 7000x5組
+
+總計金額：NT$35,000
+
+狀態：等待確認扣款中
+
+若為本人正常購買，請勿重複手動付款，系統將依綁定的「信用卡／簽帳金融卡」自動扣款並安排寄出使用的序號條碼。
+
+如果您並未授權此筆交易，您帳號密碼可能已經外洩，請於今日12點前聯繫台灣pay 線上支援團隊辦理異常登記與款項凍結。
+
+支援團隊LINE客服ID :@235abkkx
+
+
+---
+### https://www.storm.mg/lifestyle/11192013?utm_source=threads&utm_medium=stormmedia…
+
+*2026-12-18 15:46｜Cofacts 真的假的（社群查核資料）*
+
+https://www.storm.mg/lifestyle/11192013?utm_source=threads&utm_medium=stormmedia_post&utm_campaign=261218
+
+
+---
 ### https://youtu.be/fZ2p8zACv2A
 
 *2026-12-18 15:26｜Cofacts 真的假的（社群查核資料）*
@@ -1273,19 +1305,3 @@ https://youtube.com/shorts/Jh3DWVsB_g0?si=VgB_EHJUDxphELQr
 若對此筆交易有疑慮請點此連結
 
 以上是詐騙嗎？
-
-
----
-### https://www.facebook.com/share/r/19c3A4RDZD/
-
-*2026-12-18 02:26｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/19c3A4RDZD/
-
-
----
-### https://line.rkjkkj1.cn/play/?course_id=19&ref=111111
-
-*2026-12-18 02:26｜Cofacts 真的假的（社群查核資料）*
-
-https://line.rkjkkj1.cn/play/?course_id=19&ref=111111

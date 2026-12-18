@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-18T14:59:00+00:00</updated>
+  <updated>2026-12-18T15:35:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/at-least-15-people-drown-after-boat-capsizes-off-italy-s-lampedusa/a-80262717?maca=en-rss-en-all-1573-rdf</id>
+    <title>At least 15 people drown after boat capsizes off Italy's Lampedusa</title>
+    <updated>2026-12-18T15:35:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The victims were on a boat carrying about 50 people when it left Libya on Wednesday. The drownings, which pushed this year's Mediterranean death toll to nearly 2,000, happened on International Migrants Day.
+</p>]]></content>
+    <link href="https://www.dw.com/en/at-least-15-people-drown-after-boat-capsizes-off-italy-s-lampedusa/a-80262717?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The victims were on a boat carrying about 50 people when it left Libya on Wednesday. The drownings, which pushed this year's Mediterranean death toll to nearly 2,000, happened on International Migrants Day.</summary>
+    <category term="News"/>
+    <published>2026-12-18T15:35:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/berlin-christmas-market-terror-attack-ten-years-on-lessons-learned/a-80261988?maca=en-rss-en-all-1573-rdf</id>
     <title>Berlin Christmas market terror attack ten years on: Lessons learned</title>
@@ -168,10 +179,10 @@
     <id>https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135?maca=en-rss-en-all-1573-rdf</id>
     <title>A reset of diplomatic ties between the EU and the Sahel?</title>
     <updated>2026-12-18T06:39:00+00:00</updated>
-    <content type="html"><![CDATA[<p>After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States (AES). But can Europe succeed in its attempt at achieving rapprochement?
+    <content type="html"><![CDATA[<p>After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States. But can Europe succeed in its attempt at achieving rapprochement?
 </p>]]></content>
     <link href="https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135?maca=en-rss-en-all-1573-rdf"/>
-    <summary>After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States (AES). But can Europe succeed in its attempt at achieving rapprochement?</summary>
+    <summary>After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States. But can Europe succeed in its attempt at achieving rapprochement?</summary>
     <category term="World"/>
     <published>2026-12-18T06:39:00+00:00</published>
   </entry>
@@ -548,16 +559,5 @@
     <summary>As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.</summary>
     <category term="News"/>
     <published>2026-12-13T19:29:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany news: Anti-AfD protests take place nationwide</title>
-    <updated>2026-12-13T08:27:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Mass nationwide protests have taken place in response to the Saxony-Anhalt legislature's election of a far-right state premier on Tuesday. The number of mpox infections in Germany is on the rise again.
-</p>]]></content>
-    <link href="https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Mass nationwide protests have taken place in response to the Saxony-Anhalt legislature's election of a far-right state premier on Tuesday. The number of mpox infections in Germany is on the rise again.</summary>
-    <category term="News"/>
-    <published>2026-12-13T08:27:00+00:00</published>
   </entry>
 </feed>

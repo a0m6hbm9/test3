@@ -1,3 +1,13 @@
+### At least 15 people drown after boat capsizes off Italy's Lampedusa
+
+*2026-12-18 15:35*
+
+The victims were on a boat carrying about 50 people when it left Libya on Wednesday. The drownings, which pushed this year's Mediterranean death toll to nearly 2,000, happened on International Migrants Day.
+
+標籤：News
+
+
+---
 ### Berlin Christmas market terror attack ten years on: Lessons learned
 
 *2026-12-18 14:59*
@@ -142,7 +152,7 @@ Three people have been arrested, and the rescue chief says hope of finding survi
 
 *2026-12-18 06:39*
 
-After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States (AES). But can Europe succeed in its attempt at achieving rapprochement?
+After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States. But can Europe succeed in its attempt at achieving rapprochement?
 
 標籤：World
 
@@ -483,15 +493,5 @@ Why does Germany prohibit organ donation after circulatory death? Countries like
 *2026-12-13 19:29*
 
 As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.
-
-標籤：News
-
-
----
-### Germany news: Anti-AfD protests take place nationwide
-
-*2026-12-13 08:27*
-
-Mass nationwide protests have taken place in response to the Saxony-Anhalt legislature's election of a far-right state premier on Tuesday. The number of mpox infections in Germany is on the rise again.
 
 標籤：News

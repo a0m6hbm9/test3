@@ -2,99 +2,17 @@
 
 *2026-12-18 18:29*
 
-Friday, 18 December 2026
-
-奥尔洛夫斯基谈全白俄罗斯人民大会：民间外交和直接民主的独特机制
-
-全白俄罗斯人民大会代表：国家为每个人的发展创造条件
-
-俄外交部：俄罗斯密切关注全白俄罗斯人民大会的决定
-
-阿贝尔斯卡娅谈改善人口形势：“这是每个人、每个群体共同的责任”
-
-国家旅游署建立对话平台以发展和支持旅游业
-
-分析人士：2027年对新德里的高层访问可为白俄罗斯与印度关系注入动力
-
-政治学家谈马克龙与伯纳姆通话记录：此前已在官方声明中得到证实
-
-白俄罗斯如何开启五年周期？图尔钦总结2026年并列举主要数据
-
-全白俄罗斯人民大会代表谈白俄罗斯各地区如何开启高科技心脏外科新时代
-
-白俄罗斯与俄罗斯在明斯克举行外交部间人权问题磋商
-
-政治学家：白俄罗斯国家模式核心历经几代仍未改变
-
-全白俄罗斯人民大会选举七名最高法院新法官
-
-卢卡申科责成研究发展学校初级军事训练物质基础
-
-康德拉托维奇：白俄罗斯在高科技医疗救助方面不落后于世界任何国家
-
-卢卡申科向全白俄罗斯人民大会参与者发出嘱托：为我们的人民而奋斗
-
-全白俄罗斯人民大会首次选举中央选举委员会主席和委员
-
-奥莉加·丘普里斯当选白俄罗斯宪法法院法官
-
-雷任科夫：总统的和平议程提升白俄罗斯形象并为经济开辟机遇
-
-卢卡申科谈五年规划落实：必须以严格的执行纪律为首
-
-倚重无人机、电子战和国产装备：全白俄罗斯人民大会代表谈白俄罗斯军队装备
-
-卢卡申科责成落实在阿曼建设白俄罗斯旅游综合体的项目
-
-图尔钦：白俄罗斯民众支持国家社会经济政策
-
-卢卡申科承诺研究明斯克及更多地区的住房价格问题
-
-卢卡申科支持制定2030年前国家城市建设政策的提议
-
-“必须加强这项工作”：卢卡申科谈白俄罗斯医疗设备生产
-
-卢卡申科要求不要将资金“死锁”在黄金外汇储备中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797600602_50369_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797600602_50369_big.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
 白通社明斯克12月18日电 白通社从国家海关委员会新闻处获悉，全白俄罗斯人民大会代表、国家海关委员会主席弗拉基米尔·奥尔洛夫斯基表示，全白俄罗斯人民大会是民间外交和直接民主的独特机制，使我们不仅能够观察历史，还能亲手书写历史。
 
 海关机关代表团参加了第七届全白俄罗斯人民大会第三次会议的工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FMGUK0656_rezultat0656.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FMGUK0656_rezultat0656.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 弗拉基米尔·奥尔洛夫斯基说：“这是民间外交和直接民主的独特机制，使我们不仅能够观察历史，还能亲手书写历史。我们通过确定白俄罗斯未来数十年命运的战略文件。我们工作的主要价值在于，在社会经济发展规划的每个数字背后，我们看到的是活生生的人、他的家庭、他安宁的明天。我们在这里是为了给子孙后代保住我们强大独立的土地。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797600501_50368_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797598350_50366_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797598392_50365_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797598371_50364_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797596387_50363_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797596178_50362_medium.jpg&q=75"></div>
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-noindex /noindex /noindex
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
-
-卢卡申科谈全白俄罗斯人民大会议程：有经济就会有国防和社会发展
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
+订阅我们：
 
 
 ---
@@ -102,59 +20,7 @@ noindex /noindex /noindex
 
 *2026-12-18 18:01*
 
-Friday, 18 December 2026
-
-全白俄罗斯人民大会代表：国家为每个人的发展创造条件
-
-俄外交部：俄罗斯密切关注全白俄罗斯人民大会的决定
-
-阿贝尔斯卡娅谈改善人口形势：“这是每个人、每个群体共同的责任”
-
-国家旅游署建立对话平台以发展和支持旅游业
-
-分析人士：2027年对新德里的高层访问可为白俄罗斯与印度关系注入动力
-
-政治学家谈马克龙与伯纳姆通话记录：此前已在官方声明中得到证实
-
-白俄罗斯如何开启五年周期？图尔钦总结2026年并列举主要数据
-
-全白俄罗斯人民大会代表谈白俄罗斯各地区如何开启高科技心脏外科新时代
-
-白俄罗斯与俄罗斯在明斯克举行外交部间人权问题磋商
-
-政治学家：白俄罗斯国家模式核心历经几代仍未改变
-
-全白俄罗斯人民大会选举七名最高法院新法官
-
-卢卡申科责成研究发展学校初级军事训练物质基础
-
-康德拉托维奇：白俄罗斯在高科技医疗救助方面不落后于世界任何国家
-
-卢卡申科向全白俄罗斯人民大会参与者发出嘱托：为我们的人民而奋斗
-
-全白俄罗斯人民大会首次选举中央选举委员会主席和委员
-
-奥莉加·丘普里斯当选白俄罗斯宪法法院法官
-
-雷任科夫：总统的和平议程提升白俄罗斯形象并为经济开辟机遇
-
-卢卡申科谈五年规划落实：必须以严格的执行纪律为首
-
-倚重无人机、电子战和国产装备：全白俄罗斯人民大会代表谈白俄罗斯军队装备
-
-卢卡申科责成落实在阿曼建设白俄罗斯旅游综合体的项目
-
-图尔钦：白俄罗斯民众支持国家社会经济政策
-
-卢卡申科承诺研究明斯克及更多地区的住房价格问题
-
-卢卡申科支持制定2030年前国家城市建设政策的提议
-
-“必须加强这项工作”：卢卡申科谈白俄罗斯医疗设备生产
-
-卢卡申科要求不要将资金“死锁”在黄金外汇储备中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797600501_50368_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797600501_50368_big.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
 白通社明斯克12月18日电 白通社记者报道，第七届全白俄罗斯人民大会代表、明斯克市人民代表苏维埃主席阿尔乔姆·楚兰向记者表示，白俄罗斯国家为每个人的发展创造必要条件。
 
@@ -162,39 +28,11 @@ Friday, 18 December 2026
 
 咨文还高度重视国内议程问题。阿尔乔姆·楚兰指出：“人应当明白，国家为每个人的发展创造条件：接受教育、建立体面事业、创办自己的企业。如果有人需要帮助，他不会独自面对自己的困难。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_3812_rezultat3812-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_3812_rezultat3812-1.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 第七届全白俄罗斯人民大会第三次会议于12月17日至18日在明斯克共和国宫举行。会议第一天的核心事件是白俄罗斯总统、第七届全白俄罗斯人民大会主席亚历山大·卢卡申科向人民和议会发表咨文。第二天，总理亚历山大·图尔钦就2026年执行白俄罗斯五年社会经济发展规划情况作报告。随后解决了宪法法院和最高法院的人事问题。此外，全白俄罗斯人民大会会议上首次选举了中央选举委员会组成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797598350_50366_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797598392_50365_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797598371_50364_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797596387_50363_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797596178_50362_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797592699_50360_medium.jpg&q=75"></div>
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-noindex /noindex /noindex
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
-
-卢卡申科谈全白俄罗斯人民大会议程：有经济就会有国防和社会发展
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
+订阅我们：
 
 
 ---
@@ -202,61 +40,7 @@ noindex /noindex /noindex
 
 *2026-12-18 17:26*
 
-Friday, 18 December 2026
-
-奥尔洛夫斯基谈全白俄罗斯人民大会：民间外交和直接民主的独特机制
-
-全白俄罗斯人民大会代表：国家为每个人的发展创造条件
-
-俄外交部：俄罗斯密切关注全白俄罗斯人民大会的决定
-
-阿贝尔斯卡娅谈改善人口形势：“这是每个人、每个群体共同的责任”
-
-国家旅游署建立对话平台以发展和支持旅游业
-
-分析人士：2027年对新德里的高层访问可为白俄罗斯与印度关系注入动力
-
-政治学家谈马克龙与伯纳姆通话记录：此前已在官方声明中得到证实
-
-白俄罗斯如何开启五年周期？图尔钦总结2026年并列举主要数据
-
-全白俄罗斯人民大会代表谈白俄罗斯各地区如何开启高科技心脏外科新时代
-
-白俄罗斯与俄罗斯在明斯克举行外交部间人权问题磋商
-
-政治学家：白俄罗斯国家模式核心历经几代仍未改变
-
-全白俄罗斯人民大会选举七名最高法院新法官
-
-卢卡申科责成研究发展学校初级军事训练物质基础
-
-康德拉托维奇：白俄罗斯在高科技医疗救助方面不落后于世界任何国家
-
-卢卡申科向全白俄罗斯人民大会参与者发出嘱托：为我们的人民而奋斗
-
-全白俄罗斯人民大会首次选举中央选举委员会主席和委员
-
-奥莉加·丘普里斯当选白俄罗斯宪法法院法官
-
-雷任科夫：总统的和平议程提升白俄罗斯形象并为经济开辟机遇
-
-卢卡申科谈五年规划落实：必须以严格的执行纪律为首
-
-倚重无人机、电子战和国产装备：全白俄罗斯人民大会代表谈白俄罗斯军队装备
-
-卢卡申科责成落实在阿曼建设白俄罗斯旅游综合体的项目
-
-图尔钦：白俄罗斯民众支持国家社会经济政策
-
-卢卡申科承诺研究明斯克及更多地区的住房价格问题
-
-卢卡申科支持制定2030年前国家城市建设政策的提议
-
-“必须加强这项工作”：卢卡申科谈白俄罗斯医疗设备生产
-
-卢卡申科要求不要将资金“死锁”在黄金外汇储备中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797601402_50367_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797601402_50367_big.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
 白通社莫斯科12月18日电 白通社记者报道，俄罗斯外交部发言人玛丽亚·扎哈罗娃在记者会上表示，俄罗斯密切关注全白俄罗斯人民大会的决定。
 
@@ -266,45 +50,9 @@ Friday, 18 December 2026
 
 她补充说，最高国务委员会会议还将批准2027至2029年联盟国家条约成员国对外政策协调行动规划，该规划于11月25日在戈梅利举行的白俄罗斯和俄罗斯外交部部务委员会联席会议上通过。玛丽亚·扎哈罗娃指出：“这份文件自1996年以来一直是两国外交部几乎所有部门间协作和多边平台协调的行动指南，也是制定对主要国际问题共同方针的有效工具。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F870-1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-20-21-22-23-24-25-26-27-28-29-30-31-32-33-34-35-36-37-38-39-40-41-42-43-44-45-46-47-48-49-50-51-52.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F870-1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-20-21-22-23-24-25-26-27-28-29-30-31-32-33-34-35-36-37-38-39-40-41-42-43-44-45-46-47-48-49-50-51-52.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797591982_50359_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797586618_50345_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797577896_50312_medium.jpg&q=75"></div>
-
-美国代表在白俄罗斯会晤中向基辅代表团转交新的和平建议
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797575441_50310_medium.jpg&q=75"></div>
-
-中国外交官：中国愿与白俄罗斯共同扩大互利合作
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797493359_50230_medium.jpg&q=75"></div>
-
-乌克兰女记者评论库什纳参与白俄罗斯人道主义任务
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797492186_50227_medium.jpg&q=75"></div>
-
-《每日镜报》：白俄罗斯是俄乌人道主义问题上的不变调解者
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-noindex /noindex /noindex
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
-
-卢卡申科谈全白俄罗斯人民大会议程：有经济就会有国防和社会发展
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
+订阅我们：
 
 
 ---
@@ -312,57 +60,7 @@ noindex /noindex /noindex
 
 *2026-12-18 17:00*
 
-Friday, 18 December 2026
-
-阿贝尔斯卡娅谈改善人口形势：“这是每个人、每个群体共同的责任”
-
-国家旅游署建立对话平台以发展和支持旅游业
-
-分析人士：2027年对新德里的高层访问可为白俄罗斯与印度关系注入动力
-
-政治学家谈马克龙与伯纳姆通话记录：此前已在官方声明中得到证实
-
-白俄罗斯如何开启五年周期？图尔钦总结2026年并列举主要数据
-
-全白俄罗斯人民大会代表谈白俄罗斯各地区如何开启高科技心脏外科新时代
-
-白俄罗斯与俄罗斯在明斯克举行外交部间人权问题磋商
-
-政治学家：白俄罗斯国家模式核心历经几代仍未改变
-
-全白俄罗斯人民大会选举七名最高法院新法官
-
-卢卡申科责成研究发展学校初级军事训练物质基础
-
-康德拉托维奇：白俄罗斯在高科技医疗救助方面不落后于世界任何国家
-
-卢卡申科向全白俄罗斯人民大会参与者发出嘱托：为我们的人民而奋斗
-
-全白俄罗斯人民大会首次选举中央选举委员会主席和委员
-
-奥莉加·丘普里斯当选白俄罗斯宪法法院法官
-
-雷任科夫：总统的和平议程提升白俄罗斯形象并为经济开辟机遇
-
-卢卡申科谈五年规划落实：必须以严格的执行纪律为首
-
-倚重无人机、电子战和国产装备：全白俄罗斯人民大会代表谈白俄罗斯军队装备
-
-卢卡申科责成落实在阿曼建设白俄罗斯旅游综合体的项目
-
-图尔钦：白俄罗斯民众支持国家社会经济政策
-
-卢卡申科承诺研究明斯克及更多地区的住房价格问题
-
-卢卡申科支持制定2030年前国家城市建设政策的提议
-
-“必须加强这项工作”：卢卡申科谈白俄罗斯医疗设备生产
-
-卢卡申科要求不要将资金“死锁”在黄金外汇储备中
-
-“酒店要整顿好”：卢卡申科提醒密集发展旅游业的任务
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797598350_50366_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797598350_50366_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月18日电 白通社记者报道，共和国院教育、科学、文化和社会发展常设委员会副主席、总统事务管理局共和国临床医学中心总医师伊琳娜·阿别利斯卡娅表示，为改善国家人口形势，正在各级持续寻找新工具和新机会。
 
@@ -378,35 +76,7 @@ Friday, 18 December 2026
 
 总统事务管理局共和国临床医学中心总医师还通报，中心集体感到高兴和自豪的是，中心早在2023年就达到了2026至2030年“民族健康”国家规划中反映的目标指标。她说：“因此我们为自己制定新的、更高的参数，必须达到。”她补充说，中心与共和国其他机构一样是火车头，不仅应被看齐，还应帮助全国各地区同行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797598392_50365_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797598371_50364_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797596387_50363_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797596178_50362_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797592699_50360_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797590986_50358_medium.jpg&q=75"></div>
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-noindex /noindex /noindex
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
-
-卢卡申科谈全白俄罗斯人民大会议程：有经济就会有国防和社会发展
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
+订阅我们：
 
 
 ---
@@ -414,57 +84,7 @@ noindex /noindex /noindex
 
 *2026-12-18 16:30*
 
-Friday, 18 December 2026
-
-国家旅游署建立对话平台以发展和支持旅游业
-
-分析人士：2027年对新德里的高层访问可为白俄罗斯与印度关系注入动力
-
-政治学家谈马克龙与伯纳姆通话记录：此前已在官方声明中得到证实
-
-白俄罗斯如何开启五年周期？图尔钦总结2026年并列举主要数据
-
-全白俄罗斯人民大会代表谈白俄罗斯各地区如何开启高科技心脏外科新时代
-
-白俄罗斯与俄罗斯在明斯克举行外交部间人权问题磋商
-
-政治学家：白俄罗斯国家模式核心历经几代仍未改变
-
-全白俄罗斯人民大会选举七名最高法院新法官
-
-卢卡申科责成研究发展学校初级军事训练物质基础
-
-康德拉托维奇：白俄罗斯在高科技医疗救助方面不落后于世界任何国家
-
-卢卡申科向全白俄罗斯人民大会参与者发出嘱托：为我们的人民而奋斗
-
-全白俄罗斯人民大会首次选举中央选举委员会主席和委员
-
-奥莉加·丘普里斯当选白俄罗斯宪法法院法官
-
-雷任科夫：总统的和平议程提升白俄罗斯形象并为经济开辟机遇
-
-卢卡申科谈五年规划落实：必须以严格的执行纪律为首
-
-倚重无人机、电子战和国产装备：全白俄罗斯人民大会代表谈白俄罗斯军队装备
-
-卢卡申科责成落实在阿曼建设白俄罗斯旅游综合体的项目
-
-图尔钦：白俄罗斯民众支持国家社会经济政策
-
-卢卡申科承诺研究明斯克及更多地区的住房价格问题
-
-卢卡申科支持制定2030年前国家城市建设政策的提议
-
-“必须加强这项工作”：卢卡申科谈白俄罗斯医疗设备生产
-
-卢卡申科要求不要将资金“死锁”在黄金外汇储备中
-
-“酒店要整顿好”：卢卡申科提醒密集发展旅游业的任务
-
-木材加工、石油化工、机械制造、农工综合体：图尔钦列举最重大投资项目
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797598392_50365_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797598392_50365_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月18日电 白通社从国家旅游署获悉，国家旅游署将组建一个咨询机构，汇聚旅游业代表、专家和国家机关，以综合发展和支持旅游业。
 
@@ -474,93 +94,15 @@ Friday, 18 December 2026
 
 此外，理事会成员将对监管机构准备的文件草案进行专家鉴定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797598371_50364_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797596387_50363_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797596178_50362_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797592699_50360_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797590986_50358_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797590104_50356_medium.jpg&q=75"></div>
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-noindex /noindex /noindex
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
-
-卢卡申科谈全白俄罗斯人民大会议程：有经济就会有国防和社会发展
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
+订阅我们：
 
 
 ---
 ### 分析人士：2027年对新德里的高层访问可为白俄罗斯与印度关系注入动力
 
-*2026-12-18 16:00｜更新：2026-12-18 16:18*
+*2026-12-18 16:00*
 
-Friday, 18 December 2026
-
-分析人士：2027年对新德里的高层访问可为白俄罗斯与印度关系注入动力
-
-政治学家谈马克龙与伯纳姆通话记录：此前已在官方声明中得到证实
-
-白俄罗斯如何开启五年周期？图尔钦总结2026年并列举主要数据
-
-全白俄罗斯人民大会代表谈白俄罗斯各地区如何开启高科技心脏外科新时代
-
-白俄罗斯与俄罗斯在明斯克举行外交部间人权问题磋商
-
-政治学家：白俄罗斯国家模式核心历经几代仍未改变
-
-全白俄罗斯人民大会选举七名最高法院新法官
-
-卢卡申科责成研究发展学校初级军事训练物质基础
-
-康德拉托维奇：白俄罗斯在高科技医疗救助方面不落后于世界任何国家
-
-卢卡申科向全白俄罗斯人民大会参与者发出嘱托：为我们的人民而奋斗
-
-全白俄罗斯人民大会首次选举中央选举委员会主席和委员
-
-奥莉加·丘普里斯当选白俄罗斯宪法法院法官
-
-雷任科夫：总统的和平议程提升白俄罗斯形象并为经济开辟机遇
-
-卢卡申科谈五年规划落实：必须以严格的执行纪律为首
-
-倚重无人机、电子战和国产装备：全白俄罗斯人民大会代表谈白俄罗斯军队装备
-
-卢卡申科责成落实在阿曼建设白俄罗斯旅游综合体的项目
-
-图尔钦：白俄罗斯民众支持国家社会经济政策
-
-卢卡申科承诺研究明斯克及更多地区的住房价格问题
-
-卢卡申科支持制定2030年前国家城市建设政策的提议
-
-“必须加强这项工作”：卢卡申科谈白俄罗斯医疗设备生产
-
-卢卡申科要求不要将资金“死锁”在黄金外汇储备中
-
-“酒店要整顿好”：卢卡申科提醒密集发展旅游业的任务
-
-木材加工、石油化工、机械制造、农工综合体：图尔钦列举最重大投资项目
-
-白俄罗斯一年建成和改造公路超过4800公里
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797598371_50364_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797598371_50364_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月18日电 白通社记者报道，白俄罗斯战略研究所分析人士、上合组织和金砖国家研究中心主任尤里·亚尔莫林斯基在与白通社记者交谈时表示，白俄罗斯与印度关系的发展应因2027年对新德里的高层访问而获得长期动力。
 
@@ -572,35 +114,7 @@ Friday, 18 December 2026
 
 这位分析人士最后说：“将印度方向确定为对外方向的国家优先事项之一，证实了白俄罗斯战略研究所聚焦这一方向的合理性。在自2021年实施的‘亚洲大博弈2.0’项目框架内，该研究所持续积累这一方向的专家潜力，形成必要的研究基础和方法工具，以支持白俄罗斯与印度战略伙伴关系新阶段。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797596387_50363_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797596178_50362_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797592699_50360_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797590986_50358_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797590104_50356_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797589215_50353_medium.jpg&q=75"></div>
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-noindex /noindex /noindex
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
-
-卢卡申科谈全白俄罗斯人民大会议程：有经济就会有国防和社会发展
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
+订阅我们：
 
 
 ---
@@ -608,55 +122,7 @@ noindex /noindex /noindex
 
 *2026-12-18 15:42*
 
-Friday, 18 December 2026
-
-政治学家谈马克龙与伯纳姆通话记录：此前已在官方声明中得到证实
-
-白俄罗斯如何开启五年周期？图尔钦总结2026年并列举主要数据
-
-全白俄罗斯人民大会代表谈白俄罗斯各地区如何开启高科技心脏外科新时代
-
-白俄罗斯与俄罗斯在明斯克举行外交部间人权问题磋商
-
-政治学家：白俄罗斯国家模式核心历经几代仍未改变
-
-全白俄罗斯人民大会选举七名最高法院新法官
-
-卢卡申科责成研究发展学校初级军事训练物质基础
-
-康德拉托维奇：白俄罗斯在高科技医疗救助方面不落后于世界任何国家
-
-卢卡申科向全白俄罗斯人民大会参与者发出嘱托：为我们的人民而奋斗
-
-全白俄罗斯人民大会首次选举中央选举委员会主席和委员
-
-奥莉加·丘普里斯当选白俄罗斯宪法法院法官
-
-雷任科夫：总统的和平议程提升白俄罗斯形象并为经济开辟机遇
-
-卢卡申科谈五年规划落实：必须以严格的执行纪律为首
-
-倚重无人机、电子战和国产装备：全白俄罗斯人民大会代表谈白俄罗斯军队装备
-
-卢卡申科责成落实在阿曼建设白俄罗斯旅游综合体的项目
-
-图尔钦：白俄罗斯民众支持国家社会经济政策
-
-卢卡申科承诺研究明斯克及更多地区的住房价格问题
-
-卢卡申科支持制定2030年前国家城市建设政策的提议
-
-“必须加强这项工作”：卢卡申科谈白俄罗斯医疗设备生产
-
-卢卡申科要求不要将资金“死锁”在黄金外汇储备中
-
-“酒店要整顿好”：卢卡申科提醒密集发展旅游业的任务
-
-木材加工、石油化工、机械制造、农工综合体：图尔钦列举最重大投资项目
-
-白俄罗斯一年建成和改造公路超过4800公里
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797596387_50363_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797596387_50363_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月17日电 白通社报道，政治学家彼得·彼得罗夫斯基在白通社《主题》项目中表示，法国总统埃马纽埃尔·马克龙与英国首相安迪·伯纳姆通话记录中的表态，此前已由其他欧洲政客在官方层面说过。
 
@@ -666,93 +132,15 @@ Friday, 18 December 2026
 
 就此，这位政治学家强调，欧洲国家的军事化也不表明它们准备好进行和平谈判。彼得·彼得罗夫斯基指出：“波兰的军事预算是白俄罗斯的35倍。这恰恰表明谁在真正进行军事化、在地区积累武器、在领土上布雷。波兰、立陶宛外长和一些北约将军发表的话，说得客气点，是机会主义的。例如，威胁加里宁格勒州，声称他们应准备好应对俄罗斯的进攻，尽管并不存在任何进攻集团。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797596178_50362_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797592699_50360_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797590986_50358_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797590104_50356_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797589215_50353_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797588582_50350_medium.jpg&q=75"></div>
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-noindex /noindex /noindex
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
-
-卢卡申科谈全白俄罗斯人民大会议程：有经济就会有国防和社会发展
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-"如果说2000年代电力不足，那么今天已有储备"：白俄罗斯核电站总经理谈能源领域变化
+订阅我们：
 
 
 ---
 ### “这不是父母的过错”心理学家谈儿童恐惧
 
-*2026-12-18 15:14｜更新：2026-12-18 15:16*
+*2026-12-18 15:14*
 
-Friday, 18 December 2026
-
-白俄罗斯如何开启五年周期？图尔钦总结2026年并列举主要数据
-
-全白俄罗斯人民大会代表谈白俄罗斯各地区如何开启高科技心脏外科新时代
-
-白俄罗斯与俄罗斯在明斯克举行外交部间人权问题磋商
-
-政治学家：白俄罗斯国家模式核心历经几代仍未改变
-
-全白俄罗斯人民大会选举七名最高法院新法官
-
-卢卡申科责成研究发展学校初级军事训练物质基础
-
-康德拉托维奇：白俄罗斯在高科技医疗救助方面不落后于世界任何国家
-
-卢卡申科向全白俄罗斯人民大会参与者发出嘱托：为我们的人民而奋斗
-
-全白俄罗斯人民大会首次选举中央选举委员会主席和委员
-
-奥莉加·丘普里斯当选白俄罗斯宪法法院法官
-
-雷任科夫：总统的和平议程提升白俄罗斯形象并为经济开辟机遇
-
-卢卡申科谈五年规划落实：必须以严格的执行纪律为首
-
-倚重无人机、电子战和国产装备：全白俄罗斯人民大会代表谈白俄罗斯军队装备
-
-卢卡申科责成落实在阿曼建设白俄罗斯旅游综合体的项目
-
-图尔钦：白俄罗斯民众支持国家社会经济政策
-
-卢卡申科承诺研究明斯克及更多地区的住房价格问题
-
-卢卡申科支持制定2030年前国家城市建设政策的提议
-
-“必须加强这项工作”：卢卡申科谈白俄罗斯医疗设备生产
-
-卢卡申科要求不要将资金“死锁”在黄金外汇储备中
-
-“酒店要整顿好”：卢卡申科提醒密集发展旅游业的任务
-
-木材加工、石油化工、机械制造、农工综合体：图尔钦列举最重大投资项目
-
-白俄罗斯一年建成和改造公路超过4800公里
-
-卢卡申科获承诺2027年初展示国产挤奶机器人
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797596178_50362_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797596178_50362_big.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
 白通社明斯克12月18日电 白通社报道，儿童的恐惧从何而来？成年人的焦虑会传递给孩子吗？什么是顿悟，认知排练有什么益处？心理学家帕维尔·济格曼托维奇在白通社《主题·心理学》项目中谈了这些问题。
 
@@ -776,109 +164,29 @@ Friday, 18 December 2026
 
 答：这可以纠正。需要两张纸和一套铅笔。我们说：“画出你害怕的东西。”第一张纸上孩子画自己的恐惧，这至少对三四岁、已经会画画、有语言世界图景的孩子有效；更小的孩子只需要度过这个时期。然后我们拿第二张纸说：“现在画出你如何战胜这个恐惧。”孩子的画里可以有剑、坦克，什么都行。我们不评论、不控制，他怎么画就怎么画。如果孩子想不出来，我们不催促、不干预。他需要自己应对。我就是这样处理大孩子怕水的问题，他不再怕水了。也可以用这种方法处理床下、柜子里的怪物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797592699_50360_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797590986_50358_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797590104_50356_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797589215_50353_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797588582_50350_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797589952_50354_medium.jpg&q=75"></div>
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-noindex /noindex /noindex
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
-
-卢卡申科谈全白俄罗斯人民大会议程：有经济就会有国防和社会发展
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-"如果说2000年代电力不足，那么今天已有储备"：白俄罗斯核电站总经理谈能源领域变化
+订阅我们：
 
 
 ---
 ### 白俄罗斯如何开启五年周期？图尔钦总结2026年并列举主要数据
 
-*2026-12-18 14:58｜更新：2026-12-18 16:01*
-
-Friday, 18 December 2026
-
-分析人士：2027年对新德里的高层访问可为白俄罗斯与印度关系注入动力
-
-政治学家谈马克龙与伯纳姆通话记录：此前已在官方声明中得到证实
-
-白俄罗斯如何开启五年周期？图尔钦总结2026年并列举主要数据
-
-全白俄罗斯人民大会代表谈白俄罗斯各地区如何开启高科技心脏外科新时代
-
-白俄罗斯与俄罗斯在明斯克举行外交部间人权问题磋商
-
-政治学家：白俄罗斯国家模式核心历经几代仍未改变
-
-全白俄罗斯人民大会选举七名最高法院新法官
-
-卢卡申科责成研究发展学校初级军事训练物质基础
-
-康德拉托维奇：白俄罗斯在高科技医疗救助方面不落后于世界任何国家
-
-卢卡申科向全白俄罗斯人民大会参与者发出嘱托：为我们的人民而奋斗
-
-全白俄罗斯人民大会首次选举中央选举委员会主席和委员
-
-奥莉加·丘普里斯当选白俄罗斯宪法法院法官
-
-雷任科夫：总统的和平议程提升白俄罗斯形象并为经济开辟机遇
-
-卢卡申科谈五年规划落实：必须以严格的执行纪律为首
-
-倚重无人机、电子战和国产装备：全白俄罗斯人民大会代表谈白俄罗斯军队装备
-
-卢卡申科责成落实在阿曼建设白俄罗斯旅游综合体的项目
-
-图尔钦：白俄罗斯民众支持国家社会经济政策
-
-卢卡申科承诺研究明斯克及更多地区的住房价格问题
-
-卢卡申科支持制定2030年前国家城市建设政策的提议
-
-“必须加强这项工作”：卢卡申科谈白俄罗斯医疗设备生产
-
-卢卡申科要求不要将资金“死锁”在黄金外汇储备中
-
-“酒店要整顿好”：卢卡申科提醒密集发展旅游业的任务
-
-木材加工、石油化工、机械制造、农工综合体：图尔钦列举最重大投资项目
-
-白俄罗斯一年建成和改造公路超过4800公里
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797595146_50361_big.jpg&q=75"></div>
+*2026-12-18 14:58*
 
 白通社明斯克12月18日电 白通社记者报道，总理亚历山大·图尔钦在第七届全白俄罗斯人民大会第三次会议上介绍2026年白俄罗斯2026至2030年社会经济发展规划执行成果。
 
-，国债偿付高峰。亚历山大·图尔钦说：“政府做了大量工作优化预算支出、削减未来支付。通过与俄方积极互动，达成了最优的贷款服务利率。预计年底外债总额将减少22%，其占国内生产总值比重将下降6个百分点。”
+2026年经济运行条件
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_7434_rezultat7434.jpg&q=75"></div>
+第一 ，国债偿付高峰。亚历山大·图尔钦说：“政府做了大量工作优化预算支出、削减未来支付。通过与俄方积极互动，达成了最优的贷款服务利率。预计年底外债总额将减少22%，其占国内生产总值比重将下降6个百分点。”
 
-制裁限制。这位总理指出：“我们经济仍有近一半处于制裁之下。这包括工业、石油加工、木材加工、化肥生产企业，以及交通组织和金融部门。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_7434_rezultat7434.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-物流仍有困难。白俄罗斯产品经布良斯克方向和经新罗西斯克港运输存在严重限制。出口货物已转向俄罗斯波罗的海港口。
+第二， 制裁限制。这位总理指出：“我们经济仍有近一半处于制裁之下。这包括工业、石油加工、木材加工、化肥生产企业，以及交通组织和金融部门。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_5983_rezultat5983_rezultat5983.jpg&q=75"></div>
+第三， 物流仍有困难。白俄罗斯产品经布良斯克方向和经新罗西斯克港运输存在严重限制。出口货物已转向俄罗斯波罗的海港口。
 
-在地缘政治不稳定背景下，国际机构记录世界经济放缓至疫情以来最低值（2.5%至3.3%）。白俄罗斯主要贸易伙伴俄罗斯联邦的经济活动也在下降。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_5983_rezultat5983_rezultat5983.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+第四， 在地缘政治不稳定背景下，国际机构记录世界经济放缓至疫情以来最低值（2.5%至3.3%）。白俄罗斯主要贸易伙伴俄罗斯联邦的经济活动也在下降。
 
 这位政府首脑强调：“尽管如此，即使在这些条件下，我国经济仍取得不错成果。”
 
@@ -888,17 +196,17 @@ Friday, 18 December 2026
 
 银行对经济发展的融资支持在增长。今年前11个月投资融资超过80亿卢布，比2025年同期增长近0.5倍。开发了广泛的信贷产品系列，条件相当优惠，年利率不超过7%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FST1_0583_rezultat0583.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FST1_0583_rezultat0583.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
 2026年白俄罗斯商品和服务出口将增长近12%，达到585亿美元。亚历山大·图尔钦补充说：“据我们评估，我们将比今年计划多挣42亿美元。”
 
 食品出口供货将达约120亿美元。服务出口收入预计显著增长。交通服务年出口额估计为58亿美元，信息技术部门23亿美元，旅游行业约18亿美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_6830_rezultat6830_rezultat6830_rezultat6830.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_6830_rezultat6830_rezultat6830_rezultat6830.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 白俄罗斯通胀处于七年最低水平，为5.5%。尽管存在包括产品销售在内的所有困难，实体经济总体盈利。外汇市场稳定。国家所有社会义务均及时全额履行。消费市场供应充足，没有短缺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_5912_rezultat5912_rezultat5912.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_5912_rezultat5912_rezultat5912.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
 全国平均工资超过3000卢布，预算部门超过2300卢布。白俄罗斯养老金实际增长近10%，将达到约1100卢布。
 
@@ -906,11 +214,15 @@ Friday, 18 December 2026
 
 优惠贷款计划“购买国产商品”继续实施。2026年居民通过该计划购买了超过4亿卢布的国产商品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_0205_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_0205_result.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+当前五年计划的优先方向
 
 全白俄罗斯人民大会去年12月通过决定，批准了2026至2030年白俄罗斯社会经济发展规划。亚历山大·图尔钦说：“这是一份活的、运转的文件，我们以全国对话‘未来形象’中研究的白俄罗斯人期望为基础。文件依据的关键原则是所承诺事项的可实现性。”
 
 规划确定了五年计划七个优先方向：国家人口安全、发展人的潜力、创造优质便利的生活环境、提高竞争力、加速技术发展、强大地区、巩固防御能力、实现旅游潜力。每个方向都有政府领导层中的协调人。具体任务由部长和州执行委员会主席个人负责。为实现既定任务，全国部署实施20个国家规划和17个行业规划以及7个地区发展计划。
+
+工业和农工综合体最重要的投资项目
 
 亚历山大·图尔钦强调：“实体经济中正在实施1000多个商业投资项目，其中包括五年计划确定的35个最大项目。今年将投入约90亿卢布，创造2000多个新就业岗位。大多数项目是高技术项目，面向出口和进口替代。”
 
@@ -920,9 +232,9 @@ Friday, 18 December 2026
 
 机械制造领域正在对别拉斯进行大规模现代化改造，更新180多台设备并扩大更大载重自卸车生产；在“别尔吉”建设新的冲压车间，产能达到每年12万辆，并在国内实现汽车车身生产本地化；明斯克拖拉机厂启动大功率拖拉机批量生产，超过500马力，目前是独联体最强大的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FGOR_5856_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FGOR_5856_result.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FGOR_6726_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FGOR_6726_result.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 农工综合体也在继续大规模投资，各对象总投资估计约100亿卢布。现代化奶牛商品综合体正在积极建设。上一个五年计划建了400多个此类设施，本五年计划计划建约100个。这位政府首脑指出：“这样就将解决把全部奶牛群转为现代饲养技术的任务。”
 
@@ -936,6 +248,8 @@ Friday, 18 December 2026
 
 这位总理最后说：“实施投资项目将保障五年计划一系列关键优先方向的完成。”
 
+为人父母和养育子女的舒适条件
+
 亚历山大·图尔钦指出，今年工作结果显示，国家人口安全的一系列指标仍处于“红区”。同时政府正在采取必要措施和行动克服负面人口趋势。
 
 关于为为人父母和养育子女创造更舒适条件，这位总理指出，正在发展跨区妇女健康、计划生育咨询中心网络。他解释说：“这是一种新的工作形式，按一站式原则整合先进诊断、治疗方法和心理支持。”
@@ -943,6 +257,8 @@ Friday, 18 December 2026
 这位总理还指出了其他措施。例如，家庭资本根据预算能力提高到3.55万卢布。扩大了免费试管婴儿项目。仅今年就有600多名白俄罗斯人出生。亚历山大·图尔钦指出，在这些看似干巴巴的数字背后，是获得了为人父母幸福的家庭。
 
 此外，这位总理指出，正在完善育儿津贴支付方法，并补充说，计划将其数额与父母休产假前的官方工资挂钩。
+
+各地区可及的医疗卫生
 
 为提高各地区医疗卫生可及性，跨区专科医疗中心网络即将形成。据这位总理说，已有16个此类中心运营。未来两年将在列奇察和格卢博科耶再开设两个。所有中心都配备高技术设备。
 
@@ -952,9 +268,13 @@ Friday, 18 December 2026
 
 此外，正在系统性解决所有医疗机构人员完全配备问题。为此根本重组了国家订单结构。这位总理通报，2026年医科大学预算名额招生增加760人。同时医科大学定向生占比为45%至80%。
 
+社会养老院网络
+
 据亚历山大·图尔钦说，高度重视改善需要帮助的老年人尤其是独居老人的生活安置条件。正在采取措施最大限度满足社会服务需求，包括扩大社会养老院网络。
 
 亚历山大·图尔钦说：“我们明白，靠预算快速解决这个任务不现实。因此政府在该领域形成了公私伙伴关系机制。”作为成果，他指出今年持证私营社会养老院数量从25家增加到39家。
+
+白俄罗斯教育体系按经济需求转型
 
 亚历山大·图尔钦指出，整个教育体系正按照经济需求转型，主要重点是工程技术专业和工人专业。
 
@@ -965,6 +285,8 @@ Friday, 18 December 2026
 亚历山大·图尔钦说：“从2027年9月起，学院将开始培养最有前景方向的专家，包括机器人技术、无人系统、人工智能等。学院大门将向所有有才华的白俄罗斯人敞开，不论教育水平和年龄。而且将为每位学生和学员制定个性化方案。”
 
 这位总理通报，2026年用于教育设施建设和改造的拨款超过4.5亿卢布。结果是全国又有9000多名儿童和学生将在现代舒适条件下接受培养和教育。
+
+住房建设
 
 2026年全国将交付约400万平方米住房，符合计划，即4万套住宅和公寓，其中包括6000套多子女家庭公寓。
 
@@ -980,6 +302,8 @@ Friday, 18 December 2026
 
 这位总理补充说：“近期我们将把这些建议提交国家元首。”
 
+交通领域发展
+
 亚历山大·图尔钦指出，公路事业是五年计划基础设施规划的重要组成部分。今年建成和改造公共公路4800公里、桥梁设施96座。为此拨款约25亿卢布。
 
 亚历山大·图尔钦说：“主要工程量在关键共和国级干线公路上：M3、M10、P46、P122和P28公路。从区中心到农业城镇的公路完善路面问题已完全解决。”
@@ -988,15 +312,21 @@ Friday, 18 December 2026
 
 “白俄罗斯航空”机队补充了三架大容量波音737。飞行地域在扩大：开通了远东国家、东南亚、马尔代夫和斯里兰卡的新航线。
 
+数字解决方案
+
 正在引进现代移动通信技术和数字解决方案。2026年5G网络在所有州中心运行。投入运营436个基站，改善了通信质量，数据传输速度提高近1.5倍。
 
 亚历山大·图尔钦介绍：“正在解决提高农村地区通信质量的任务。那里建了700多个4G基站。所有农村居民点这一技术的数据传输速度提高了近2倍。”
 
 全国共有1万多个现代4G和5G移动通信基站。
 
+“手机里的电子政府”倡议正在持续落实。
+
 计划为公民推行数字证件。这将允许在需要证件获取医疗、保险、银行服务的地方，直接通过手机出示护照、驾驶证和其他身份证件数据。亚历山大·图尔钦指出：“目前正在完成相关法律、技术和组织问题的研究。”
 
 同时正在推进高频生活场景数字化。明年就将实现足不出户办理驾驶证。可通过手机提交申请，证件将邮寄送达。这位总理补充说：“此后计划以同样方式数字化与孩子出生、购车等相关的行政程序。”
+
+旅游潜力
 
 这位总理单独谈到最后一个优先方向的落实，即实现旅游潜力。
 
@@ -1010,7 +340,11 @@ Friday, 18 December 2026
 
 今年已交付16个旅游基础设施对象，包括格罗德诺更新后的酒店、平斯克区“斯维塔诺克”疗养院楼、卡梅涅茨区“格式”公园酒店等。酒店和疗养院床位增加870个。
 
+明年计划再完成约20个项目。
+
 亚历山大·图尔钦介绍：“结果表明所选路线的正确性和前景。实际上今年前10个月外国人在我国消费约15亿美元。预计全年旅游在GDP中占比将提高到2.6%。”
+
+居民支持和前景任务
 
 国家社会经济政策得到居民支持，也得到社会学研究结果证实。根据白俄罗斯国家科学院社会学研究所调查，公民对国家生活的满意度总体在提高。今天超过86%公民正面评价自己的生活状况，并满怀信心展望未来。
 
@@ -1020,37 +354,7 @@ Friday, 18 December 2026
 
 亚历山大·图尔钦总结说：“政府看到解决既定任务的途径，理解责任的深度，并将尽一切力量无条件完成。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797584721_50339_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797584487_50337_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797584190_50335_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797583799_50333_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797584020_50334_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797582787_50325_medium.jpg&q=75"></div>
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-noindex /noindex /noindex
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
-
-卢卡申科谈全白俄罗斯人民大会议程：有经济就会有国防和社会发展
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-"如果说2000年代电力不足，那么今天已有储备"：白俄罗斯核电站总经理谈能源领域变化
+订阅我们：
 
 
 ---
@@ -1122,55 +426,7 @@ noindex /noindex /noindex
 
 *2026-12-18 13:54*
 
-Friday, 18 December 2026
-
-政治学家：白俄罗斯国家模式核心历经几代仍未改变
-
-全白俄罗斯人民大会选举七名最高法院新法官
-
-卢卡申科责成研究发展学校初级军事训练物质基础
-
-康德拉托维奇：白俄罗斯在高科技医疗救助方面不落后于世界任何国家
-
-卢卡申科向全白俄罗斯人民大会参与者发出嘱托：为我们的人民而奋斗
-
-全白俄罗斯人民大会首次选举中央选举委员会主席和委员
-
-奥莉加·丘普里斯当选白俄罗斯宪法法院法官
-
-雷任科夫：总统的和平议程提升白俄罗斯形象并为经济开辟机遇
-
-卢卡申科谈五年规划落实：必须以严格的执行纪律为首
-
-倚重无人机、电子战和国产装备：全白俄罗斯人民大会代表谈白俄罗斯军队装备
-
-卢卡申科责成落实在阿曼建设白俄罗斯旅游综合体的项目
-
-图尔钦：白俄罗斯民众支持国家社会经济政策
-
-卢卡申科承诺研究明斯克及更多地区的住房价格问题
-
-卢卡申科支持制定2030年前国家城市建设政策的提议
-
-“必须加强这项工作”：卢卡申科谈白俄罗斯医疗设备生产
-
-卢卡申科要求不要将资金“死锁”在黄金外汇储备中
-
-“酒店要整顿好”：卢卡申科提醒密集发展旅游业的任务
-
-木材加工、石油化工、机械制造、农工综合体：图尔钦列举最重大投资项目
-
-白俄罗斯一年建成和改造公路超过4800公里
-
-卢卡申科获承诺2027年初展示国产挤奶机器人
-
-白俄罗斯教育体系正按经济需求转型：重点在哪里？
-
-图尔钦介绍为提高各地区医疗服务可及性所采取的措施
-
-卢卡申科向全白俄罗斯人民大会代表转达普京的亲切问候
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797590104_50356_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797590104_50356_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月18日电 白通社报道。白俄罗斯国家科学院社会学、哲学和政治学研究所政治学中心主任瓦连京·斯塔里切诺克在白俄罗斯STV电视台节目中表示，尽管几代人已经更替，但自第一次全白俄罗斯人民大会以来，白俄罗斯国家模式的目标设定和发展核心始终未变。
 
@@ -1182,39 +438,7 @@ Friday, 18 December 2026
 
 同时，正如这位政治学家所强调的，今天出现了更加积极进取的取向。专家解释说："'时代选择了我们'这一口号本身已经不只是呼吁一切依靠国家，而且是信号，表明人们自己应当发挥主动性。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797589215_50353_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797588582_50350_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797589952_50354_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797589012_50351_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797585369_50340_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797585996_50336_medium.jpg&q=75"></div>
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-白俄罗斯全年国内生产总值将达约1110亿美元
-
-noindex /noindex /noindex
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科谈全白俄罗斯人民大会议程：有经济就会有国防和社会发展
-
-白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-"如果说2000年代电力不足，那么今天已有储备"：白俄罗斯核电站总经理谈能源领域变化
+订阅我们：
 
 
 ---
@@ -1222,193 +446,37 @@ noindex /noindex /noindex
 
 *2026-12-18 13:44*
 
-Friday, 18 December 2026
-
-全白俄罗斯人民大会选举七名最高法院新法官
-
-卢卡申科责成研究发展学校初级军事训练物质基础
-
-康德拉托维奇：白俄罗斯在高科技医疗救助方面不落后于世界任何国家
-
-卢卡申科向全白俄罗斯人民大会参与者发出嘱托：为我们的人民而奋斗
-
-全白俄罗斯人民大会首次选举中央选举委员会主席和委员
-
-奥莉加·丘普里斯当选白俄罗斯宪法法院法官
-
-雷任科夫：总统的和平议程提升白俄罗斯形象并为经济开辟机遇
-
-卢卡申科谈五年规划落实：各层级必须严守执行纪律
-
-倚重无人机、电子战和国产装备：全白俄罗斯人民大会代表谈白俄罗斯军队装备
-
-卢卡申科责成落实在阿曼建设白俄罗斯旅游综合体的项目
-
-图尔钦：白俄罗斯民众支持国家社会经济政策
-
-卢卡申科承诺研究明斯克及更多地区的住房价格问题
-
-卢卡申科支持制定2030年前国家城市建设政策的提议
-
-“必须加强这项工作”：卢卡申科谈白俄罗斯医疗设备生产
-
-卢卡申科要求不要将资金“死锁”在黄金外汇储备中
-
-“酒店要整顿好”：卢卡申科提醒密集发展旅游业的任务
-
-木材加工、石油化工、机械制造、农工综合体：图尔钦列举最重大投资项目
-
-白俄罗斯一年建成和改造公路超过4800公里
-
-卢卡申科获承诺2027年初展示国产挤奶机器人
-
-白俄罗斯教育体系正按经济需求转型：重点在哪里？
-
-图尔钦介绍为提高各地区医疗服务可及性所采取的措施
-
-卢卡申科向全白俄罗斯人民大会代表转达普京的亲切问候
-
-白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797589215_50353_big.jpg&q=75"></div>
-
-因辞职，最高法院法官拉伊萨·科佐列佐娃、伊戈尔·米利托、因娜·齐西克被免去职务。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797589215_50353_big.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
 白通社明斯克12月18日电 白通社报道。在第七届全白俄罗斯人民大会第三次会议上，经公开投票一致通过，选举产生了七名白俄罗斯最高法院新法官。
 
 当选最高法院法官的包括：戈梅利州经济法院法官塔季扬娜·巴特拉科娃、明斯克州法院法官叶连娜·古里耶娃、莫吉廖夫州法院法官维奥莱塔·扎克热夫斯卡娅、布列斯特州法院法官薇拉·马尔金娜、布列斯特市列宁区法院院长拉里萨·纳扎连科、明斯克州法院法官维亚切斯拉夫·图列伊科。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797588582_50350_medium.jpg&q=75"></div>
+因辞职，最高法院法官拉伊萨·科佐列佐娃、伊戈尔·米利托、因娜·齐西克被免去职务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797589952_50354_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797589012_50351_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797585369_50340_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797585996_50336_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797583641_50331_medium.jpg&q=75"></div>
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-白俄罗斯全年国内生产总值将达约1110亿美元
-
-noindex /noindex /noindex
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科谈全白俄罗斯人民大会议程：有经济就会有国防和社会发展
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-"如果说2000年代电力不足，那么今天已有储备"：白俄罗斯核电站总经理谈能源领域变化
+订阅我们：
 
 
 ---
 ### 卢卡申科责成研究发展学校初级军事训练物质基础
 
-*2026-12-18 13:38｜更新：2026-12-18 13:53*
+*2026-12-18 13:38*
 
-Friday, 18 December 2026
-
-全白俄罗斯人民大会选举七名最高法院新法官
-
-卢卡申科责成研究发展学校初级军事训练物质基础
-
-康德拉托维奇：白俄罗斯在高科技医疗救助方面不落后于世界任何国家
-
-卢卡申科向全白俄罗斯人民大会参与者发出嘱托：为我们的人民而奋斗
-
-全白俄罗斯人民大会首次选举中央选举委员会主席和委员
-
-奥莉加·丘普里斯当选白俄罗斯宪法法院法官
-
-雷任科夫：总统的和平议程提升白俄罗斯形象并为经济开辟机遇
-
-卢卡申科谈五年规划落实：必须以严格的执行纪律为首
-
-倚重无人机、电子战和国产装备：全白俄罗斯人民大会代表谈白俄罗斯军队装备
-
-卢卡申科责成落实在阿曼建设白俄罗斯旅游综合体的项目
-
-图尔钦：白俄罗斯民众支持国家社会经济政策
-
-卢卡申科承诺研究明斯克及更多地区的住房价格问题
-
-卢卡申科支持制定2030年前国家城市建设政策的提议
-
-“必须加强这项工作”：卢卡申科谈白俄罗斯医疗设备生产
-
-卢卡申科要求不要将资金“死锁”在黄金外汇储备中
-
-“酒店要整顿好”：卢卡申科提醒密集发展旅游业的任务
-
-木材加工、石油化工、机械制造、农工综合体：图尔钦列举最重大投资项目
-
-白俄罗斯一年建成和改造公路超过4800公里
-
-卢卡申科获承诺2027年初展示国产挤奶机器人
-
-白俄罗斯教育体系正按经济需求转型：重点在哪里？
-
-图尔钦介绍为提高各地区医疗服务可及性所采取的措施
-
-卢卡申科向全白俄罗斯人民大会代表转达普京的亲切问候
-
-白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797591186_50357_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797591186_50357_big.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 白通社明斯克12月18日电 白通社记者报道，白俄罗斯总统亚历山大·卢卡申科在第七届全白俄罗斯人民大会第三次会议上责成研究发展学校初级军事训练的物质基础。
 
 “白俄罗斯阿富汗战争老兵联盟”社会团体理事会主席瓦列里·盖杜克维奇向国家元首提出这一问题。谈到学校初级军事训练，瓦列里·盖杜克维奇指出，他有时收到关于教育机构缺乏相应物质基础的诉求，包括挂图、书籍、武器样品等。他询问这个问题可以如何解决。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FST3_1686_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FST3_1686_result.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F0605_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F0605_result.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 亚历山大·卢卡申科责成安全会议国务秘书亚历山大·沃尔福维奇研究此事。总统强调：“我担心的是我们引入了、做了些什么，但基础不存在。一扔就忘了：‘唉，不用了。’很可能需要。需要看看那里需要做什么。瓦列里，您也参与这个问题。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_1298_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_1298_result.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797590394_50355_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797590450_50352_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797588261_50349_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797588079_50348_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797588323_50347_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797587167_50346_medium.jpg&q=75"></div>
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-白俄罗斯全年国内生产总值将达约1110亿美元
-
-noindex /noindex /noindex
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科谈全白俄罗斯人民大会议程：有经济就会有国防和社会发展
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-"如果说2000年代电力不足，那么今天已有储备"：白俄罗斯核电站总经理谈能源领域变化
+订阅我们：
 
 
 ---
@@ -1416,53 +484,7 @@ noindex /noindex /noindex
 
 *2026-12-18 13:36*
 
-Friday, 18 December 2026
-
-康德拉托维奇：白俄罗斯在高科技医疗救助方面不落后于世界任何国家
-
-卢卡申科向全白俄罗斯人民大会参与者发出嘱托：为我们的人民而奋斗
-
-全白俄罗斯人民大会首次选举中央选举委员会主席和委员
-
-奥莉加·丘普里斯当选白俄罗斯宪法法院法官
-
-雷任科夫：总统的和平议程提升白俄罗斯形象并为经济开辟机遇
-
-卢卡申科谈五年规划落实：各层级必须严守执行纪律
-
-倚重无人机、电子战和国产装备：全白俄罗斯人民大会代表谈白俄罗斯军队装备
-
-卢卡申科责成落实在阿曼建设白俄罗斯旅游综合体的项目
-
-图尔钦：白俄罗斯民众支持国家社会经济政策
-
-卢卡申科承诺研究明斯克及更多地区的住房价格问题
-
-卢卡申科支持制定2030年前国家城市建设政策的提议
-
-“必须加强这项工作”：卢卡申科谈白俄罗斯医疗设备生产
-
-卢卡申科要求不要将资金“死锁”在黄金外汇储备中
-
-“酒店要整顿好”：卢卡申科提醒密集发展旅游业的任务
-
-木材加工、石油化工、机械制造、农工综合体：图尔钦列举最重大投资项目
-
-白俄罗斯一年建成和改造公路超过4800公里
-
-卢卡申科获承诺2027年初展示国产挤奶机器人
-
-白俄罗斯教育体系正按经济需求转型：重点在哪里？
-
-图尔钦介绍为提高各地区医疗服务可及性所采取的措施
-
-卢卡申科向全白俄罗斯人民大会代表转达普京的亲切问候
-
-白俄罗斯为人父母和育儿条件日益舒适：采取了哪些措施？
-
-白俄罗斯2027年计划建成约90万平方米租赁住房
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797588582_50350_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797588582_50350_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月18日电 白通社报道。明斯克市临床肿瘤中心主任、共和国院议员、第七届全白俄罗斯人民大会代表维克托·康德拉托维奇在白俄罗斯STV电视台节目中表示，白俄罗斯无论是在首都还是在各地区，高科技医疗救助水平都不落后于世界任何国家。
 
@@ -1474,41 +496,7 @@ Friday, 18 December 2026
 
 据这位主任认为，今天医疗保健首先应重视预防方向以及公民自身对健康的责任。他解释说："如果我们跟在发病率后面追，是追不上的。筛查规划、体检制度不仅能在早期发现疾病，还能发现疾病的前兆，及时控制这些症状和综合征，防止发展成复杂的、晚期的疾病。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797589952_50354_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797589012_50351_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797585369_50340_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797585996_50336_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797583641_50331_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797583679_50332_medium.jpg&q=75"></div>
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-卢卡申科谈全白俄罗斯人民大会议程：有经济就会有国防和社会发展
-
-白俄罗斯全年国内生产总值将达约1110亿美元
-
-noindex /noindex /noindex
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-"如果说2000年代电力不足，那么今天已有储备"：白俄罗斯核电站总经理谈能源领域变化
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
+订阅我们：
 
 
 ---
