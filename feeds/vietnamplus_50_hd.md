@@ -130,13 +130,29 @@
 
 
 ---
+### 挖掘海洋旅游潜力与优势 拓展经济增长空间
+
+*2026-12-19 06:00｜Vietnam+ (VietnamPlus)*
+
+越通社河内 ——温暖、多晴的气候以及基础设施和各类服务的发展，正为越南许多沿海目的地扩大客源市场、摆脱对季节的依赖以及提高旅游经济效益创造了条件。 每年最后几个月和次年年初，是越南南部许多沿海地区发挥温暖、多晴气候优势的时期，有利于吸引有休闲、避寒和体验娱乐活动需求的游客。 自然条件和客源市场优势 据财政部统计局数据显示，2026年前11个月，越南接待国际游客近2156万人次，同比增长12.6%。仅11月，国际游客到访量达202万人次，环比增长8.9%。 除自然条件优势外，行政单位调整、合并也为许多地方旅游活动开辟新发展空间。 胡志明市与平阳和巴地—头顿合并后，成为旅游发展空间拓展的地方之一。 占湖、头顿、龙海、平洲和昆岛等目的地构成自然资源、景观和文化多样的旅游空间。除贸易、服务、文化和会议旅游优势外，该地方生态旅游、海滨和海岛度假产品不断增加。 据胡志明市旅游局，2026年，该市预计接待国际游客超过1130万人次和国内游客5250万人次。旅游收入估计达365万亿越盾（折合人民币960.5亿元），超出既定指标。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaUHXHovuvnzOmORQtF-v0q8zw9BAQtdVSdvJE7cKhMzJYwNUt39k7DiGL2q_zYNILT1xmIogs2I5_ZtlAc-ZG6g/vnanet_potal-du-lich-bien-hue-but-pha-dip-le-8728174.jpg.avif?w=1200&ssl=1&quality=75" alt="vnanet_potal-du-lich-bien-hue-but-pha-dip-le-8728174.jpg"></div><p align="center"><em>vnanet_potal-du-lich-bien-hue-but-pha-dip-le-8728174.jpg</em></p>
+
+岘港市顺安海滩。图自越通社
+
+港口系统优势以及与国内外旅游线路连接能力为吸引更多游客创造条件，推动贸易、运输、美食、购物和娱乐活动。 将自然优势转化为经济价值 为发挥气候和自然条件优势，各沿海地方不断努力提高游客接待能力、多样化产品并发展能够在一年中不同时期满足游客需求的服务系统。 胡志明市人民委员会副主席阮功荣认为，世界旅游正强劲转移，游客日益寻求高质量、多样且富有特色的度假体验。 “在住宿、娱乐、贸易和服务方面同步发展的大型旅游综合体在提高目的地竞争力、推动经济增长、吸引投资和扩大国际交流合作中发挥特别重要作用。”阮功荣强调。 据胡志明市领导表示，吸引投资进入占湖沿海地区（此前属巴地—头顿省）正逐步完善旅游基础设施系统、多样化产品并提高目的地竞争力，如总投资42.3亿美元的The Grand Hồ Tràm项目，投入运营Ixora Grand度假区，提高住宿能力并满足游客多样需求。 VinaCapital集团总经理兼创始股东唐林表示，旅游综合体现有3200名员工，并正继续扩大35公顷。一年中多个时期维持经营活动的能力为稳定就业、收入以及为地方企业、经营户和民众扩大参与旅游供应链机会创造了条件。 为提高旅游经济效益，该市领导建议住宿设施同步发展娱乐类型、海上体育活动、艺术表演、节庆、美食、购物和夜间服务，以丰富游客体验和刺激消费。（完）
+
+標籤：海洋旅游、旅游、海洋经济、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
 ### 越通社举办图片展纪念全国抗战80周年
 
 *2026-12-18 22:32｜更新：2026-12-18 22:33｜Vietnam+ (VietnamPlus)*
 
 80年前，面对法国殖民者的侵略野心，胡志明主席发表《全国抗战号召书》，号召全国人民奋起保卫民族独立。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fc-G80zgWeRs%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/c-G80zgWeRs/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 为纪念全国抗战80周年，12月18日下午，越南通讯社在河内文庙—国子监国家特别遗迹区举办“全国抗战80周年——胡志明时代的号召永远回响”图片展。
 
@@ -168,7 +184,7 @@
 
 12月18日，越南高平省里国乡与中国广西壮族自治区崇左市及大新县政府在854—855号界碑区域联合举行货物通关仪式，正式启用越南里板—中国硕龙双边口岸所属的板孔（Bản Khoòng）—岩应通道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F9i7xFqc31J0%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/9i7xFqc31J0/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 板孔—岩应通道投入运营，对于扩大贸易往来、推动越南高平与中国广西之间的经济合作具有重要意义。新通道将为市场对接提供便利，拓宽当地农产品，特别是原料甘蔗的销路，同时为贸易、服务和运输等领域的合作拓展空间。
 
@@ -186,7 +202,7 @@
 
 *2026-12-18 21:34｜更新：2026-12-18 21:52｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jli62UJrnw8naoM66ubK3-o%2Fviet-my.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jli62UJrnw8naoM66ubK3-o/viet-my.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——12月18日下午，越南工贸部副部长梁黄泰在工贸部驻地与由美国俄勒冈州众议院经济发展、小企业和贸易委员会主席丹尼尔· 阮（Daniel Nguyễn）众议员率领的俄勒冈州贸易促进代表团举行工作会谈。 会见中，梁黄泰强调，越美全面战略伙伴关系正呈现积极发展态势。特别是两国近期签署关于结束《互惠、公平和平衡贸易协定》（ART）内容谈判的联合声明，这是一个重要里程碑，为两国企业界和地方合作注入了新动力并开辟新机遇。 梁黄泰高度评价越南与俄勒冈州经济之间的合作潜力与互补性，并建议双方继续加强企业对接，推进贸易与投资促进活动，有效挖掘农产品、食品、木材及木制品、加工制造业、半导体产业和高科技等彼此具有优势和需求领域的合作潜力。 此外，梁黄泰希望双方加强在供应链发展、辅助工业、高素质人力资源培训、港口联通和物流服务等领域的合作，从而助力提升企业竞争力，推动双边贸易关系朝着稳定、和谐、可持续方向发展。 梁黄泰还建议俄勒冈州各贸易促进机构、组织及企业积极参与由越南工贸部主办的贸易对接活动，其中包括2027年越南国际商品供应链对接系列活动（Viet Nam International Sourcing），以寻找合作伙伴、拓展市场并促进在越经营与投资合作机遇。 丹尼尔· 阮表示，俄勒冈州希望继续扩大与越南的长期务实合作，充分发挥该州在半导体产业、高科技、农业、木材加工、港口和物流等领域的优势。 此次会谈为双方加强交流、推动落实既有合作内容以及寻找新合作机遇提供了良机，有助于推动越南与俄勒冈州之间的经贸投资关系日益深广、务实和高效发展，为越美全面战略伙伴关系作出积极贡献。（完）
 
@@ -198,31 +214,11 @@
 
 *2026-12-18 20:57｜更新：2026-12-18 21:27｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JlG3-E5MqnxDXkLM9-aquWxUFRuBQ5cWmv7ReCRj1t8BxMRgiCFW_cvFMeD7Q7SU5ivvE4z4-ubrvuR-Q3Ud2uIekC7Vn1Qd9mY5t3Hi05CbBGHdemXD_JCsL6xCNPNr9jpuZopud-o_mQVrKAmTZFA%2Fvnanet_potal-30-nam-quan-he-viet-nam-ireland-chia-se-kinh-nghiem-ve-phat-trien-kinh-te-9230044.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JlG3-E5MqnxDXkLM9-aquWxUFRuBQ5cWmv7ReCRj1t8BxMRgiCFW_cvFMeD7Q7SU5ivvE4z4-ubrvuR-Q3Ud2uIekC7Vn1Qd9mY5t3Hi05CbBGHdemXD_JCsL6xCNPNr9jpuZopud-o_mQVrKAmTZFA/vnanet_potal-30-nam-quan-he-viet-nam-ireland-chia-se-kinh-nghiem-ve-phat-trien-kinh-te-9230044.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——12月18日下午，值此越南与爱尔兰建交30周年（1996—2026年）之际，胡志明国家政治学院同爱尔兰驻越南大使馆在河内联合举办“越爱关系30年：经济发展经验分享”国际学术研讨会。 越共中央委员、胡志明国家政治学院常务副院长黎海平与爱尔兰驻越大使迪尔德丽·尼·法鲁因（Deirdre Ní Fhallúin）共同主持研讨会。 黎海平致开幕辞时强调，越南与爱尔兰虽然地理相隔遥远，但在历史、文化、争取民族独立的斗争传统以及对和平、自主和发展的渴望等方面有着诸多相似之处，为两国友谊、互信与合作奠定了坚实基础。 黎海平指出，两国关系正发生质的转变，从发展合作转向共同发展伙伴关系，为双方迈向新的合作框架创造了基础。 迪尔德丽·尼·法鲁因提及双方可加强合作的主要领域，包括支持偏远地区少数民族社区、适应气候变化、解决中部各省遗留炸弹地雷和爆炸物问题、粮食体系转型、高等教育、营养和治理等。 胡志明国家政治学院代表在研讨会上围绕打造具有全球竞争力的经济产业、培育本土供应商、高效使用投资支持基金、以成效衡量政策以及爱尔兰在吸引外商直接投资（FDI）和技术转让方面的经验等议题进行讨论。 爱尔兰驻越南大使馆发展合作处处长埃德尔·克里宾（Edel Cribbin）表示，两国关系拥有20年发展合作的坚实基础，爱尔兰将继续秉持团结原则，优先支持排雷工作、适应气候变化以及孕产妇和新生儿健康护理等领域。 黎海平发表总结讲话时强调，过去三十年为越爱两国扩大和提升合作水平奠定了牢固基础。 黎海平认为，知识、科技和人的发展应成为两国合作的重要支柱；在越南—欧盟关系已提升为全面战略伙伴关系、爱尔兰正担任欧洲联盟理事会轮值主席国的背景下，应充分发挥爱尔兰在越欧关系中的桥梁作用以及越南在爱尔兰—东盟关系中的桥梁作用。 黎海平建议胡志明国家政治学院各专业单位完善服务于政策参谋咨询的科研成果，加强同爱尔兰合作伙伴的学术交流与联合研究活动。（完）
 
 標籤：越南、爱尔兰、建交、胡志明国家政治学院、越爱关系30年、经济发展经验、国际学术研讨会、融入国际、CPTPP、NQ 59
-
-
----
-### 越南将在新加坡和泰国举办系列文化交流活动
-
-*2026-12-18 19:37｜更新：2026-12-18 20:17｜Vietnam+ (VietnamPlus)*
-
-越通社河内——据越南外交部消息，2026年12月20日至23日，越南将与新加坡、泰国联合举办系列文化外交活动，通过美术、时装和美食展示越南文化特色，促进人文交流，增进双边友好关系。 在新加坡，南洋艺术学院将举办“越南美术：革新40年（1986—2026）”展览，展出40件绘画和雕塑作品，汇集不同世代越南艺术家的创作，展现越南革新40年来的社会变迁、民族文化特色和艺术创新成果。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp-6dmIcbpmHYXa8_Dyqz2Yvl7T2XYO5q7zDW_tmKOWai1oHKZ97eHXQjXAmJPJcVstcAD2ZwRvXjgMPHgqzCGDiuDtFOcWBmFY6AuiI_s53t%2Fvnanet_potal-quang-ba-hoi-hoa-viet-nam-tai-singapore-8654861.jpg.avif&q=75" alt="vnanet_potal-quang-ba-hoi-hoa-viet-nam-tai-singapore-8654861.jpg"></div><p align="center"><em>vnanet_potal-quang-ba-hoi-hoa-viet-nam-tai-singapore-8654861.jpg</em></p>
-
-丙午年腊月二十八日下午，众多民众和游客选择在还剑湖周边区域游玩。图：越通社
-
-在泰国，值此越泰建交50周年（1976—2026年）之际，越南将举办“遗产丝线：编织友谊”时装秀和“越南河粉：遗产之旅”美食节，通过时装和美食展现两国文化特色与共同价值，促进民间交流，增进两国友谊。
-
-此次活动是落实越共中央政治局关于发展越南文化的第80号决议和《至2035年文化外交战略、展望2045年》的具体举措，旨在发挥文化软实力，向国际社会展现一个文化底蕴深厚、充满活力、富有创新精神并积极融入国际社会的越南。
-
-越共中央总书记、国家主席苏林夫人吴芳璃将出席在新加坡和泰国举行的系列活动。此次活动将进一步增进越南与新加坡、泰国人民之间的相互了解和友谊，推动三国全面战略伙伴关系不断深入发展。（完）
-
-標籤：越南文化外交、新加坡、泰国、越南美术、革新40年、越泰建交50周年、遗产丝线、越南河粉、文化交流、人文交流
 
 
 ---
@@ -288,11 +284,31 @@
 
 
 ---
+### 越南将在新加坡和泰国举办系列文化交流活动
+
+*2026-12-18 19:37｜更新：2026-12-18 20:17｜Vietnam+ (VietnamPlus)*
+
+越通社河内——据越南外交部消息，2026年12月20日至23日，越南将与新加坡、泰国联合举办系列文化外交活动，通过美术、时装和美食展示越南文化特色，促进人文交流，增进双边友好关系。 在新加坡，南洋艺术学院将举办“越南美术：革新40年（1986—2026）”展览，展出40件绘画和雕塑作品，汇集不同世代越南艺术家的创作，展现越南革新40年来的社会变迁、民族文化特色和艺术创新成果。
+
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp-6dmIcbpmHYXa8_Dyqz2Yvl7T2XYO5q7zDW_tmKOWai1oHKZ97eHXQjXAmJPJcVstcAD2ZwRvXjgMPHgqzCGDiuDtFOcWBmFY6AuiI_s53t/vnanet_potal-quang-ba-hoi-hoa-viet-nam-tai-singapore-8654861.jpg.avif?w=1200&ssl=1&quality=75" alt="vnanet_potal-quang-ba-hoi-hoa-viet-nam-tai-singapore-8654861.jpg"></div><p align="center"><em>vnanet_potal-quang-ba-hoi-hoa-viet-nam-tai-singapore-8654861.jpg</em></p>
+
+丙午年腊月二十八日下午，众多民众和游客选择在还剑湖周边区域游玩。图：越通社
+
+在泰国，值此越泰建交50周年（1976—2026年）之际，越南将举办“遗产丝线：编织友谊”时装秀和“越南河粉：遗产之旅”美食节，通过时装和美食展现两国文化特色与共同价值，促进民间交流，增进两国友谊。
+
+此次活动是落实越共中央政治局关于发展越南文化的第80号决议和《至2035年文化外交战略、展望2045年》的具体举措，旨在发挥文化软实力，向国际社会展现一个文化底蕴深厚、充满活力、富有创新精神并积极融入国际社会的越南。
+
+越共中央总书记、国家主席苏林夫人吴芳璃将出席在新加坡和泰国举行的系列活动。此次活动将进一步增进越南与新加坡、泰国人民之间的相互了解和友谊，推动三国全面战略伙伴关系不断深入发展。（完）
+
+標籤：越南文化外交、新加坡、泰国、越南美术、革新40年、越泰建交50周年、遗产丝线、越南河粉、文化交流、人文交流
+
+
+---
 ### MB在新加坡开设代表处 加强国际投资对接
 
 *2026-12-18 19:35｜更新：2026-12-18 20:05｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JlG3-E5MqnxDXkLM9-aquWxRP4X0Us9gkbZoyMAaWDaQ6NgA5W3xHq7c_p_dTp8PBx5736uYMQCreCiajkT5aLmM33ON9ZII50RR24EU5ch65IaenyEddRT1JBGcVMLzIo%2Fvnanet_potal-ngan-hang-mb-khai-truong-van-phong-dai-dien-tai-singapore-9229983.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JlG3-E5MqnxDXkLM9-aquWxRP4X0Us9gkbZoyMAaWDaQ6NgA5W3xHq7c_p_dTp8PBx5736uYMQCreCiajkT5aLmM33ON9ZII50RR24EU5ch65IaenyEddRT1JBGcVMLzIo/vnanet_potal-ngan-hang-mb-khai-truong-van-phong-dai-dien-tai-singapore-9229983.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——据越通社驻新加坡记者报道，12月18日，越南军队股份商业银行（MB）正式在新加坡开设代表处，标志着该行在拓展国际市场布局、加强与全球金融机构和投资者对接并促进越新贸易投资合作战略上迈出新步伐。 MB董事长刘忠泰在揭牌仪式上强调，MB驻新加坡代表处将聚焦三大重点任务，包括巩固与现有合作伙伴的关系并拓展新合作伙伴网络；与国际标准接轨，提升财务、技术与治理能力；主动寻找、对接并把握双边合作机遇。他表示，MB的目标不仅是扩大国际业务网络，更致力于成为连接越南、新加坡与全球投资者的桥梁，创造更多合作共赢机会。 越南驻新加坡大使陈福英认为，2025年3月双边关系提升为全面战略伙伴关系以及2026年8月首次越新战略对话的举行，为两国在贸易、投资、金融、科技、创新和培训等领域开辟了广阔合作空间。在这一进程中，企业界在将两国领导人作出的承诺转化为具体成果、为双方带来实实在在利益方面发挥着重要作用。他透露，近年来越新经贸合作持续取得积极成果。预计2026年双边贸易额首次突破500亿新加坡元（逾380亿美元）大关。新加坡继续稳居对越最大外资来源国行列。 陈福英评价称，MB在新加坡设立代表处还反映了越南企业的成熟度、竞争力以及走向国际市场的雄心。他相信MB驻新加坡代表处将成为两国企业界之间的桥梁，并重申，越南驻新加坡大使馆愿为在新加坡开展业务的越南企业提供支持、创造便利条件并同行协作。 越南国家银行国家外汇储备管理局副局长吕氏秋贤评价说，MB在新加坡拓展布局是越南银行业融入国际社会进程中的重要一步。为构建现代、透明、安全且具有国际竞争力的银行体系，越南各家银行需要主动对接全球主要金融中心，加强与先进国际标准接轨。 谈及合作前景时，MB驻新加坡代表处首席代表杰奎琳·亚历克西斯·汤（Jacqueline Alexis Thng）表示，越南经济的增长潜力与新加坡在金融和国际互联互通方面的优势相结合正创造诸多双向投资机遇。MB代表处的开设是进一步有效挖掘两国经济互补优势、促进两国企业与投资者合作的良好开端。 MB是胡志明市越南国际金融中心的七家创始成员之一。2026年10月29日，MB董事会已批准在该中心设立全资国际银行的计划。MB驻新加坡代表处有望助力MB进一步拓展合作伙伴网络、加强与投资者对接，并汲取国际金融市场发展经验。（完）
 
@@ -304,7 +320,7 @@
 
 *2026-12-18 19:05｜更新：2026-12-18 19:29｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qGXIOgRcfXjV6vmuZU0It6LFVeIvTGTDqAAoyp5b2sWUYMKwVdWur3oPAefxu5BkhIivGWzuVxTOOB8_7fR90uLXlPoFguCUD-g6T0psRtYetEh5HxhmDjpmWVa_Tb6XkXl3aJb8Dab782lykS7OfxL%2Fvnanet_potal-chu-tich-nuoc-du-chuong-trinh-nghe-thuat-dac-biet-xuan-que-huong-2026-8581349.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt6oU7Slm_qX8nHJkvxFi6qGXIOgRcfXjV6vmuZU0It6LFVeIvTGTDqAAoyp5b2sWUYMKwVdWur3oPAefxu5BkhIivGWzuVxTOOB8_7fR90uLXlPoFguCUD-g6T0psRtYetEh5HxhmDjpmWVa_Tb6XkXl3aJb8Dab782lykS7OfxL/vnanet_potal-chu-tich-nuoc-du-chuong-trinh-nghe-thuat-dac-biet-xuan-que-huong-2026-8581349.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——据海外越南人国家委员会消息，外交部海外越南人国家委员会将联合有关部门举办2027年“家乡之春”活动，活动定于2027年1月30日（丙午年腊月二十三）在河内举行。
 
@@ -405,26 +421,6 @@
 ·为迎接第十一届大叻花卉节，众多市民和游客前往林同省各花卉展示与艺术展览空间参观赏花。从国际蝴蝶兰展到春香湖畔及大叻市中心的绚丽微景观，斑斓花海营造出热烈的节庆氛围，展现了当地花卉产业的丰富性与多样性。 全文 ·12月18日上午，胡志明市重大节日纪念活动组委会在支棱公园举行纪念全国抗战日80周年（1946年12月19日—2026年12月19日）图片展开幕式。 全文 （完）
 
 標籤：越通社简讯、下午茶、CPTPP、NQ 59、HNNG 33_2、NQ10
-
-
----
-### 越南政府副总理范氏清茶出席安江省237具烈士遗骸追悼安葬仪式
-
-*2026-12-18 16:12｜更新：2026-12-18 16:32｜Vietnam+ (VietnamPlus)*
-
-越通社安江省——12月18日上午，安江省政府在泰山坊得婆坡（Dốc Bà Đắc）陵园隆重举行237具烈士遗骸瞻仰、追悼与安葬仪式。这批遗骸系2026—2027年旱季第26期搜寻归集、在柬埔寨及国内各战争时期牺牲的越南志愿军和专家烈士遗骸。 越共中央书记处书记、政府副总理、烈士遗骸搜寻归集与身份确认国家指导委员会（515指导委员会）主任范氏清茶，国防部副部长阮文熊上将，各部委、安江省代表及当地群众出席仪式。 仪式上，范氏清茶副总理与各位代表敬献花圈和上香，深切缅怀为祖国独立自由及履行崇高国际义务而英勇牺牲的烈士们。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVEZwqGTJVhRm8nnOiNL5ajFpxOnZ9IqLMiS5cOVpXEOlMuY5r8vsrIZ3o3uVLj_RjxOjFUnHiFqOpLp3emKt1aQ3jCCYi6iBoYdHs-1N4oVF3DschTKWwCt6r4njSFeCnoNxXWbQzdEFs8__cnn4e-6ysA1OH6SGGWtWJGHsLa-9n1wT1HORt0-UfhmcuNu6qQ%2Fvnanet_potal-pho-thu-tuong-pham-thi-thanh-tra-du-le-truy-dieu-an-tang-237-hai-cot-liet-si-tai-tinh-an-giang-9228445-2.jpg.avif&q=75" alt="vnanet_potal-pho-thu-tuong-pham-thi-thanh-tra-du-le-truy-dieu-an-tang-237-hai-cot-liet-si-tai-tinh-an-giang-9228445-2.jpg"></div><p align="center"><em>vnanet_potal-pho-thu-tuong-pham-thi-thanh-tra-du-le-truy-dieu-an-tang-237-hai-cot-liet-si-tai-tinh-an-giang-9228445-2.jpg</em></p>
-
-自2026—2027年旱季第26期开始至2026年12月10日，搜寻归集队已搜寻237具烈士遗骸，其中1具烈士遗骸已确认身份。图自越通社
-
-安江省人民委员会主席胡文孟表示，越南党和国家始终高度重视烈士遗骸搜寻、归集与身份鉴定工作。2001年至今，搜寻归集力量累计找到7058具烈士遗骸，其中在柬埔寨4486具、在省内2572具；已确认588名烈士身份（含在柬埔寨归集的368名和在安江省内归集的220名）。
-
-2026年，各力量就搜寻归集了257具烈士遗骸。响应500个昼夜行动，自2026—2027年旱季第26期开始至2026年12月10日，搜寻归集队已搜寻237具烈士遗骸，其中1具烈士遗骸已确认身份。
-
-胡文蒙强调，安江省将继续妥善照顾革命有功者及烈士家属生活，持续搜寻仍长眠在昔日战场的烈士；同时感谢越柬两国政府、武装力量及人民长期以来的支持与协助。 值此机会，范氏清茶一行看望慰问了烈士家属及执行烈士遗骸搜寻归集任务的各有关力量。（完）
-
-標籤：越南政府副总理范氏清茶、安江省、烈士遗骸、追悼、安葬仪式、500 ngày đêm、Liệt sĩ
 
 
 ---
@@ -702,27 +698,11 @@
 
 
 ---
-### 大叻跻身圣诞节和元旦假期亚洲最具性价比旅游目的地榜单
-
-*2026-12-17 09:08｜更新：2026-12-17 09:24｜Vietnam+ (VietnamPlus)*
-
-越通社河内——以每晚129万越南盾的平均房价，大叻在圣诞节和元旦假期亚洲最具性价比的旅游目的地排行榜中位列第四。这座“万花之城”不仅以凉爽宜人的气候、五彩缤纷的花园吸引游客，还拥有众多承载着岁月印记、充满法式建筑风格的建筑群。 据数字旅游平台安可达（Agoda）发布的《2027年亚洲旅行脉搏报告》（2027 Asia Travel Pulse），价格是游客选择住宿时的首要考量因素之一，32%的受访亚洲游客将价格作为首选因素，在越南这一比例高达37%。 今年年底假期期间，大叻、沙坝和河内成为越南最具性价比的三大旅游目的地，平均每晚房价分别为129万越盾（约合人民币330元）、193.4万越盾（约合人民币495元）和203.7万越盾（约合人民币536元）。 坐落于广袤高原之上的大叻以气候凉爽、湖景如画、繁花似锦以及充满岁月韵味的法式建筑深受游客喜爱。2026年12月20日至2027年1月3日，大叻花卉节将正式回归。届时，整座城市将花团锦簇、乐声悠扬，盛情迎接游客共度圣诞、喜迎新年。 来到沙坝时，游客可以徒步探访少数民族村寨与风景秀丽的芒花谷，并游览太阳世界番西邦传奇景区（Sun World Fansipan Legend）——据安可达数据显示，该景区是2026年上半年越南预订量最高的旅游景区。 今年圣诞季，沙坝还将推出圣诞主题装饰、文艺演出以及多项丰富多彩的冬季特色活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tNmhw_a9gGo7sw9tWR7dlmsfVB8idovL_kY9OXnb6xLvk3oUUFiN0loqkab7puB_qq6wMGrDysAaeqqKl27pVp_gLdE_a9hVHCwYjSeNfuRMQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-ha-noi-khong-khi-ron-rang-truoc-giang-sinh-2025-8478140.jpg.avif&q=75" alt="vnanet_potal-ha-noi-khong-khi-ron-rang-truoc-giang-sinh-2025-8478140.jpg"></div><p align="center"><em>vnanet_potal-ha-noi-khong-khi-ron-rang-truoc-giang-sinh-2025-8478140.jpg</em></p>
-
-河内行马街张灯结彩喜迎圣诞。图自越通社
-
-首都河内则将历史、文化与美食融为一体。游客可以欣赏传统水上木偶戏艺术，参加小型美食体验团，品尝街头特色小吃，并顺道打卡著名的“火车街”。 印度尼西亚的三宝垄（Semarang）、泰国的合艾（Hat Yai）以及印度的普里（Puri）跻身亚洲最具性价比旅游目的地榜单三强。（完）
-
-標籤：大叻、圣诞节、元旦假期、亚洲最具性价比的旅游目的地排行榜、旅游目的地、文化、旅游、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
-
-
----
 ### 越南共同主持2026年防范流行病国际日专题讨论会
 
 *2026-12-18 16:51｜更新：2026-12-18 16:58｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-IE6-zh_epy2Xfaeu2lO-tmxUF9peZ353hxsgfSOYmX%2Flogo.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-IE6-zh_epy2Xfaeu2lO-tmxUF9peZ353hxsgfSOYmX/logo.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社纽约——越南常驻联合国代表团与亚美尼亚、文莱、马来西亚常驻联合国代表团以及世界卫生组织（WHO）和联合国基金会日前在美国纽约共同举办专题讨论会，纪念防范流行病国际日（12月27日）。出席讨论会的有各国大使及代表团代表、联合国经社部主管政策协调的助理秘书长比约格·桑德谢尔（Bjørg Sandkjær）、大流行防范和应对独立小组成员迈克尔·卡扎奇金（Michel Kazatchkine）以及联合国部分机构代表。 据越通社驻纽约记者报道，越南常驻联合国代表团团长杜雄越大使在开幕致辞中表示，COVID-19疫情带来的教训表明，疾病预防工作至关重要，特别是提前做好准备、整个政治体系积极参与以及弘扬国际团结精神，这些经验至今仍具有重要价值，尤其是在多种传染病仍在世界各地持续蔓延的背景下。大使高度评价联合国过去一年取得的成果，其中包括联合国大会于2026年10月通过关于预防、准备和应对流行病的政治宣言，确认将加强卫生体系、加大疾病预防投入以及开展协调合作以确保紧急援助资源作为优先事项。 与会代表高度评价越南提出设立国际防范流行病日的倡议，认为尽管已有有效疫苗，但世界许多地区仍有传染病肆虐，因此今年的纪念活动具有切实意义。多国代表和卫生领域专家强调，应将疾病预防支出视为对人民健康和经济稳定的长期投资。COVID-19疫情的经验表明，紧急状态结束后，各方的关注度和资金支持往往会减少。一些代表建议，应将疾病预防工作纳入年度计划和预算，以维持疫苗接种、疾病监测，并为民众从预防阶段开始参与创造条件。 各国强调国际团结精神以及多边合作在分享经验、动员资源和支持发展中国家方面的作用。从长远来看，一些代表赞成预先就资金来源和拨款条件达成一致，以便各国在疫情暴发时能够立即获得援助；同时建议研究全球公共投资模式，即各国根据自身能力作出贡献，并根据实际需求获取资源。 2020年12月，在COVID-19疫情期间，联合国大会协商一致通过第75/27号决议，确定每年12月27日为国际防范流行病日，旨在提高认识、分享经验并推动该领域的国际合作。这一倡议由越南与加拿大、尼日尔、圣文森特和格林纳丁斯、塞内加尔和西班牙共同提出，共有114个国家共同发起该决议草案。（完）
 
@@ -779,3 +759,15 @@
 越通社广治省——12月6日晚，2026年越南长山国际越野拉力短道赛（Petrolimex XCR Sprint Cup Vietnam 2026 - Trường Sơn Rally）组委会在广治省举行闭幕式暨颁奖典礼，表彰取得优异成绩的车队和运动员。 在这项首次在越南举办的国际标准拉力短道赛上，泰国车队包揽汽车组前三名，展现出强劲实力；越南车手吴登科及其搭档表现亮眼，最终获得总成绩第八名。 在汽车组方面，泰国Isuzu Suphan Trane Titanium Yokohama Nexter Racing Team车队以37分44秒的总成绩夺得总冠军，亚军和季军同样由泰国车队摘得。由车手吴登科和领航员阮怀南组成的越南Redline 108 Racing车队以42分43秒的总成绩位列第八，并顺利完成全部9个特殊赛段，未出现任何受罚情况。 这一成绩标志着越南车手在逐步适应国际赛事标准、参与国际赛事方面迈出了令人鼓舞的一步。 在摩托车组方面，越南车手阮春添和阮光容分别夺得ADV组和Big ADV组冠军。 车手吴登科表示，希望长山国际越野拉力赛能够在越南每年定期举办，为国内运动员提供切磋交流、提升专业水平的平台，为越南车手进一步征战国际赛事创造条件。 赛事组委会副主任阮青海表示，按照国际标准举办该项赛事有助于越南车手熟悉通用竞赛规则，逐步融入世界赛车运动体系。 2026年越南长山国际越野拉力短道赛于12月2日至6日在广治省举行，隶属日本创办并拥有版权的XCR系列赛事，共吸引包括11支国际车队和5支越南车队在内的16支汽车车队以及34名摩托车手同场竞技。 国际拉力短道赛首次在越南成功举办，不仅为推动越南赛车运动向专业化方向发展奠定基础，还为吸引体育领域投资创造契机，同时向国际友人推介广治省的形象与旅游潜力，助力迎接2027年广治国家旅游年。（完）
 
 標籤：越南车手、国际拉力短道赛、2026年越南长山国际越野拉力短道赛、Nghị quyết 72、Sức khỏe、NQ 72
+
+
+---
+### 国际足联主席吉安尼·因凡蒂诺承诺全面支持越南足球发展
+
+*2026-12-03 11:31｜更新：2026-12-03 12:25｜Vietnam+ (VietnamPlus)*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIYKxeTGK4fIiJQ6jP0FUTuQ%2Ffifa.png.webp&q=75"></div>
+
+越通社河内——国际足联（FIFA）主席吉安尼·因凡蒂诺（Gianni Infantino）重申将继续陪伴并支持越南足球发展，同时同意研究关于在越南南部地区投资建设一座青少年足球学院的提议。 当地时间12月1日，国际足联主席吉安尼·因凡蒂诺在国际足联竞赛委员会会议召开前夕，会见了越南足球协会（VFF）主席陈国俊。陈国俊此次以该委员会委员的身份出席相关会议。 吉安尼·因凡蒂诺强调了越南足球发展前景。他在个人社交媒体主页上表示，2026年8月的越南之行让他切身感受到了越南民众对足球的热爱，以及越南在发展这项运动上的巨大潜力与坚定决心。 这一议题的核心重点在于推动青少年足球人才培养体系的建设。国际足联（FIFA）主席高度评价越南青少年足球训练中心与PVF足球俱乐部的硬件设施，并表示，国际足联同意研究制定在越南南部地区投资建设一座青少年足球学院的方案。若该项目得以实施，将有助于进一步拓展人才培养网络，为发掘和培养后备人才创造条件，同时提升各级国家队的球员输送质量。 国际足联领导强调，越南政府与越南足球协会（VFF）在发展方向上的协同一致与高度统一，是推动足球事业发展的重要基石。他还对越南足协主席陈国俊为越南足球作出的贡献表示感谢，并重申国际足联将继续给予全面支持，在足球发展进程中与越南足协保持密切协作。（完）
+
+標籤：VFF、国际足联主席吉安尼·因凡蒂诺、越南足球协会、足球发展、Nghị quyết 72、Sức khỏe、NQ 72

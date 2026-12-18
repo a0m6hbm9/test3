@@ -1,3 +1,13 @@
+### Distance stars cap breakout seasons with Aus Athletics awards
+
+*2026-12-18 23:09*
+
+Rose Davies and Cameron Myers add major Australian Athletics awards to cap off their outstanding 2026 seasons.
+
+標籤：Athletics、Sport
+
+
+---
 ### It's mango sticky rice time as summer fruit, rice harvest line up
 
 *2026-12-18 22:39｜Fiona Broom*
@@ -138,7 +148,7 @@ A proposal to rename K'gari may have exposed a Queensland LNP government keen to
 
 
 ---
-### Canberrans are being generous ahead of holidays despite rising costs
+### Canberrans can't afford to donate their normal contributions this festive season
 
 *2026-12-18 21:06｜Annabel Whitehouse*
 
@@ -235,13 +245,3 @@ ME/CFS sufferers have fought disbelief for decades. Advocates hope a new study c
 A five-month-old baby who was not given a CT scan at a regional Victorian hospital after falling off a coffee table later needed emergency brain surgery to relieve pressure from extensive bleeding from the injury.
 
 標籤：Healthcare Facilities、Infant Health、Health Administration
-
-
----
-### Judge deliberates Alan Jones ruling as 82-day trial concludes
-
-*2026-12-18 19:07｜Isobel Roe*
-
-The Alan Jones trial across 82 days of hearings heard from five male complainants, who alleged indecent assault and sexual touching from the veteran broadcaster.
-
-標籤：Courts、Media Industry

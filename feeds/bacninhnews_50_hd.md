@@ -64,13 +64,51 @@
 
 
 ---
+### 越南工业地产迎来新一轮增长浪潮
+
+*2026-12-19*
+
+(北宁报网）工业领域的蓬勃发展浪潮将推动2027年越南经济增长率达到11%。随着外国直接投资（FDI）资金流入，以及物流基础设施体系不断完善，这一增长前景正为越南国内工业地产市场奠定基础。
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt1-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+据世邦魏理仕（Cushman & Wakefield）发布的《2027年亚太地区工业地产展望报告》（APAC Outlook 2027）预测，工业领域的蓬勃发展浪潮将推动2027年越南经济增长率达到11%。随着外国直接投资（FDI）资金流入，以及物流基础设施体系不断完善，这一增长前景正为越南国内工业地产市场奠定基础。
+
+根据世邦魏理仕越南公司发布的2026年第三季度越南房地产市场最新报告，预计2026年至2028年期间，越南北部工业地产供应量将继续增加。市场预计将新增约8577公顷工业园区用地、近96.5万平方米现成厂房以及约69.2万平方米现成仓库，主要集中在北宁市和海防市。同时，凭借土地储备充足、成本具有竞争力以及互联互通基础设施日益完善等优势，工业发展活动正向兴安省、宁平省和富寿省扩展。
+
+在越南南部，预计2026年至2028年期间，市场将新增约5254公顷工业园区用地和128万平方米现成厂房，并在2030年前新增68.1万平方米现成仓库。截至2026年第三季度，仓库出租率达到93.7%，其中胡志明市高达99.1%。预计新增供应将满足市场现有需求。
+
+此外，隆城国际机场、滨禄—隆城高速公路和三号环城路等重点基础设施项目有望改善区域互联互通能力，从而为货物运输和配送活动提供支持。
+
+与亚太地区（APAC）许多市场供应量下降的趋势相比，越南工业地产仍处于扩张阶段。然而，随着租户日益重视运营效率和物业标准，供应规模已不再是唯一优势。项目质量以及满足企业需求的能力，将在吸引租户方面发挥越来越重要的作用。
+
+世邦魏理仕越南公司办公楼及工业地产租赁部副总监章国端女士认为，尽管亚太地区部分市场的供应量正逐渐收缩，但越南到2030年仍有新增供应的空间。这为市场提前满足企业扩张需求创造了机遇，同时也对产品质量提出了更高要求。
+
+在亚太地区，世邦魏理仕表示，与人工智能（AI）相关产品的出口正成为亚太地区经济的重要增长动力之一。报告显示，来自中国台湾、韩国、中国和东南亚的半导体出口活动正在推动该地区的贸易和商业投资。
+
+除AI之外，国内消费、基础设施投资和生产扩张也继续推动亚太地区工业地产市场发展，帮助印度和东南亚等部分主要经济体保持较高增长，且增长态势比该地区整体水平更加稳定。
+
+由于需求持续保持积极态势，预计亚太地区工业地产市场的空置率将继续下降。根据报告的基准情景，整个地区的空置率将从2025年的10.4%降至2028年的7.2%。这一趋势有望为租金在调整阶段后恢复创造条件。
+
+尽管整体前景积极，市场仍面临三大主要风险：能源价格波动、关税政策，以及受人工智能相关预期影响而出现的股市调整可能性。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt2.jpg&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dl2.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dong-chi-dao-thanh-truong-tang-qua-truong-doan-cong-tac.jpg?w=1200&ssl=1&quality=75"></div>
+
+標籤：越南工业地产迎来新一轮增长浪潮
+
+
+---
 ### 内生动力创造越南农林水产品出口新纪录
 
 *2026-12-18*
 
 (北宁报网）在大国战略竞争日益激烈、地缘政治冲突长期持续并导致供应链中断、生产成本上升和贸易风险加大的背景下，2026年越南农林水产品出口活动仍创下新纪录。生产标准化、价值链透明化以及主动适应市场的转变，正为该行业奠定基础，使其朝着政府总理指示的2027年出口额780亿至800亿美元目标迈进。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt2.jpg?w=1200&ssl=1&quality=75"></div>
 
 在大国战略竞争日益激烈、地缘政治冲突长期持续并导致供应链中断、生产成本上升和贸易风险加大的背景下，2026年越南农林水产品出口活动仍创下新纪录。生产标准化、价值链透明化以及主动适应市场的转变，正为该行业奠定基础，使其朝着政府总理指示的2027年出口额780亿至800亿美元目标迈进。
 
@@ -108,7 +146,7 @@
 
 (北宁报网）凭借每晚平均房价仅为129万越南盾，大叻在圣诞节和元旦假期亚洲最具性价比旅游目的地榜单中位列第四。这座“万花之城”不仅以凉爽宜人的气候、姹紫嫣红的花园吸引游客，还拥有众多承载岁月印记的法国建筑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdl2.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dl2.jpg?w=1200&ssl=1&quality=75"></div>
 
 大叻跻身圣诞节和元旦假期亚洲最具性价比旅游目的地榜单
 
@@ -152,13 +190,13 @@
 
 （北宁报网）北宁市委常委、市人民委员会副主席陶清长12月18日上午礼节性会见以《中国日报》文教部主任李文莎为团长的中华全国新闻工作者协会代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fquang-canh-buoi-tiep-don.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/quang-canh-buoi-tiep-don.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南新闻工作者协会代表、北宁市新闻工作者协会代表以及若干有关机构和单位的代表参加会见。
 
 北宁市人民委员会副主席陶清长在介绍当地发展概况时表示，北宁市面积超过4700平方公里，人口规模约400万人。2026年地区生产总值（GRDP）增速预计达12.67%，位居全国第二；进出口总额预计达2592.3亿美元，较2025年增长43.2%，走在全国前列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdong-chi-dao-thanh-truong-tang-qua-truong-doan-cong-tac.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dong-chi-dao-thanh-truong-tang-qua-truong-doan-cong-tac.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁市人民委员会副主席陶清长向李文莎女士赠送东湖民间画。
 
@@ -166,7 +204,7 @@
 
 本市发展成果取决于中资企业的积极贡献。目前，中国对北宁的投资项目数为1689个，高居首位，注册投资总额近126.3亿美元，在对北宁市投资的47个国家和地区中排名第三，仅次于韩国和新加坡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fba-ly-van-sa-tang-qua-dong-chi-dao-thanh-truong.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ba-ly-van-sa-tang-qua-dong-chi-dao-thanh-truong.jpg?w=1200&ssl=1&quality=75"></div>
 
 李文莎女士向北宁市人民委员会副主席陶清长赠送纪念品。
 
@@ -176,7 +214,7 @@
 
 北宁市希望今后两国新闻媒体机构和新闻工作者协会继续加强业务交流、共享有关数字化转型、人工智能应用、多媒体新闻发展的经验，同时加大各自国家和地方风土人情、经济潜力及合作机遇宣传与推介力度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fcac-dai-bieu-chup-anh-luu-niem.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/cac-dai-bieu-chup-anh-luu-niem.jpg?w=1200&ssl=1&quality=75"></div>
 
 中华全国新闻工作者协会与陶清长同志及与会代表合影留念。
 
@@ -233,24 +271,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt1.jpg&q=75"></div>
 
 標籤：进出口总额突破1万亿美元大关 越南巩固贸易地位
-
-
----
-### “500昼夜行动”第二阶段2027年目标任务
-
-*2026-12-18*
-
-“500昼夜行动”第二阶段2027年目标任务
-
-2026年12月18日 星期五 09:10
-
-(北宁报网）2027年，越南将继续开展烈士遗骸搜寻和归集工作，完成已实施排雷作业区域的烈士遗骸搜寻和归集任务，并加快烈士遗骸样本DNA鉴定进度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct2.jpg&q=75"></div>
-
-昼夜行动第二阶段年目标任务-postid460488.bbg
-
-標籤：“500昼夜行动”第二阶段2027年目标任务
 
 
 ---
@@ -710,52 +730,6 @@
 
 
 ---
-### Vinachem与美国Tireco Inc.签署战略合作备忘录
-
-*2026-12-16*
-
-Vinachem与美国Tireco Inc.签署战略合作备忘录
-
-(北宁报网）越南化工集团（Vinachem）与美国Tireco Inc.集团签署战略合作备忘录，标志着两家企业的合作关系迈上新台阶。以双方在橡胶工业领域的合作为基础，此次协议有望为该集团多个行业领域开拓进入美国市场的机会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
-
-在越共中央总书记、国家主席苏林及两国高级领导人的共同见证下，越南化工集团成员委员会主席冯光协与Tireco Inc.集团董事长Robert Liu交换战略合作备忘录。
-
-12月14日，越南化工集团领导人表示，此次签约仪式在越美合作文件及商业合同签署仪式上举行。这是越共中央总书记、国家主席苏林赴美国出席2026年二十国集团（G20）峰会并开展双边工作访问期间的一项重要活动。
-
-根据备忘录，Vinachem与Tireco Inc.建立长期战略合作伙伴关系，旨在拓展市场、提升竞争力并提高合作附加值。在第一阶段，双方将重点围绕工业橡胶领域开展合作。Vinachem及其成员单位将向Tireco Inc.供应轮胎产品，由Tireco Inc.在美国市场进行商业分销。
-
-橡胶工业是Vinachem的主要生产领域之一，汇聚了多家发展历史悠久、生产能力规模较大的企业，如南方橡胶工业股份公司（Casumina）、岘港橡胶股份公司（DRC）、金星橡胶股份公司（SRC）。这些企业拥有丰富的产品系列，涵盖汽车轮胎、摩托车轮胎、特种轮胎以及全钢子午线轮胎等，能够满足国内市场和出口市场的多样化需求。
-
-美国是全球最大的轮胎消费市场之一，同时对技术标准、安全、质量和产品溯源提出了严格要求。持续巩固并逐步扩大在这一市场的业务布局，是衡量越南轮胎生产企业国际竞争力的重要标准。
-
-Vinachem领导人强调：“这也是Vinachem发挥引领作用、开拓市场，为成员企业更深入参与全球供应链铺平道路的重要举措。本次备忘录的一大亮点是，Vinachem与Tireco Inc.的合作范围将从现有业务领域进一步拓展，同时着眼于与高新技术和绿色经济相关的新领域。
-
-在Vinachem正大力推动增长模式转型，发展技术含量和附加值更高的工业领域，并逐步深入参与全球经济新价值链的背景下，这一发展方向具有重要的战略意义。”
-
-Vinachem领导人还表示，凭借企业涵盖多个行业的生产基础，包括化肥、基础化学品、橡胶制品、电池、蓄电池及消费化学品等，与一家在北美市场开发方面拥有丰富经验的合作伙伴建立合作关系，有望创造更多商业对接机会，帮助企业接触新的合作伙伴，并推动未来投资与技术合作。
-
-特别是在集团正着力发展高新技术化学品、新材料和能源储存技术等领域的背景下，主动在发达经济体建立合作伙伴网络，对集团的长远发展战略具有重要意义。
-
-因此，此次签约的价值不仅在于巩固现有合作关系，更在于以传统合作伙伴为基础，拓展新的合作关系，为Vinachem的产品、技术和业务领域进一步深入开拓美国及北美市场创造条件。
-
-越南化工集团成员委员会主席冯光协强调：“Vinachem在越共中央总书记、国家主席苏林对美国进行高级别工作访问期间与Tireco Inc.签署战略合作协议，具有特殊意义。这体现了国有企业的主动作为，将对外活动和经济外交带来的机遇转化为切实可行的合作项目，使其与企业和国家的发展目标紧密结合。”
-
-Vinachem领导人还强调，此次合作也是具体落实越共中央政治局2026年1月6日关于发展国有经济的第79-NQ/TW号决议精神的重要举措，旨在发挥国有经济集团在关键行业和领域的先锋引领作用，提升竞争力，主动拓展区域和国际市场。
-
-Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员单位——南方橡胶工业股份公司（Casumina）超过10年的贸易合作基础之上。目前，Tireco Inc.是Casumina在美国市场最大的合作伙伴之一。仅2026年，Casumina就向Tireco出口了100多万条子午线轮胎，销售额超过1.2万亿越南盾。越南品牌高端乘用车轮胎Advenza也已进入美国市场。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct.jpg&q=75"></div>
-
-標籤：Vinachem与美国Tireco Inc.签署战略合作备忘录
-
-
----
 ### 2026年Food Africa：为越南农产品企业打开北非市场大门
 
 *2026-12-16*
@@ -1206,7 +1180,7 @@ Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fsk.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：北宁市体育代表团在第十届全运会上迎来金牌大丰收
 
@@ -1220,7 +1194,7 @@ Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河
 
 (北宁报网）2026年芽庄午夜马拉松赛12月12日晚在庆和省芽庄坊4月2日广场开幕。本次赛事由庆和省人民委员会主办，庆和报与广播电视台，文化、体育与旅游厅、省公安厅，芽庄坊人民委员会和北芽庄坊人民委员会协办。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
 运动员在2026年芽庄午夜马拉松赛中率先冲线。
 
@@ -1262,11 +1236,29 @@ Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河
 
 目前，老街省文化、体育和旅游厅正与各部门、地方和中方配合完善相关工作，如审查路线、基础设施、安全保障、交通秩序、医疗和搜救方案、运动员出入境手续等。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/vh.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F13%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/13/ct1.jpg?w=1200&ssl=1&quality=75"></div>
+
+
+---
+### “500昼夜行动”第二阶段2027年目标任务
+
+*2026-12-18*
+
+“500昼夜行动”第二阶段2027年目标任务
+
+2026年12月18日 星期五 09:10
+
+(北宁报网）2027年，越南将继续开展烈士遗骸搜寻和归集工作，完成已实施排雷作业区域的烈士遗骸搜寻和归集任务，并加快烈士遗骸样本DNA鉴定进度。
+
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ct2.jpg?w=1200&ssl=1&quality=75"></div>
+
+昼夜行动第二阶段年目标任务-postid460488.bbg
+
+標籤：“500昼夜行动”第二阶段2027年目标任务
 
 
 ---
@@ -1596,13 +1588,59 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 经过三届举办，越南国际防务展的国际影响力和合作平台作用不断提升，已成为越南与各国开展防务对话、增进互信、拓展合作的重要桥梁，也为推动技术转让、促进国防贸易、拓展研发合作创造了有利条件。展会进一步彰显了越南坚持独立自主、奉行多边化、多样化外交政策的坚定立场，展现了一个热爱和平、积极融入国际社会、勇于承担国际责任的国家形象。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/14/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fvh1.jpg&q=75"></div>
 
 標籤：越南2026年国际防务展圆满闭幕 参观人数近70万人次
+
+
+---
+### Vinachem与美国Tireco Inc.签署战略合作备忘录
+
+*2026-12-16*
+
+Vinachem与美国Tireco Inc.签署战略合作备忘录
+
+(北宁报网）越南化工集团（Vinachem）与美国Tireco Inc.集团签署战略合作备忘录，标志着两家企业的合作关系迈上新台阶。以双方在橡胶工业领域的合作为基础，此次协议有望为该集团多个行业领域开拓进入美国市场的机会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
+
+在越共中央总书记、国家主席苏林及两国高级领导人的共同见证下，越南化工集团成员委员会主席冯光协与Tireco Inc.集团董事长Robert Liu交换战略合作备忘录。
+
+12月14日，越南化工集团领导人表示，此次签约仪式在越美合作文件及商业合同签署仪式上举行。这是越共中央总书记、国家主席苏林赴美国出席2026年二十国集团（G20）峰会并开展双边工作访问期间的一项重要活动。
+
+根据备忘录，Vinachem与Tireco Inc.建立长期战略合作伙伴关系，旨在拓展市场、提升竞争力并提高合作附加值。在第一阶段，双方将重点围绕工业橡胶领域开展合作。Vinachem及其成员单位将向Tireco Inc.供应轮胎产品，由Tireco Inc.在美国市场进行商业分销。
+
+橡胶工业是Vinachem的主要生产领域之一，汇聚了多家发展历史悠久、生产能力规模较大的企业，如南方橡胶工业股份公司（Casumina）、岘港橡胶股份公司（DRC）、金星橡胶股份公司（SRC）。这些企业拥有丰富的产品系列，涵盖汽车轮胎、摩托车轮胎、特种轮胎以及全钢子午线轮胎等，能够满足国内市场和出口市场的多样化需求。
+
+美国是全球最大的轮胎消费市场之一，同时对技术标准、安全、质量和产品溯源提出了严格要求。持续巩固并逐步扩大在这一市场的业务布局，是衡量越南轮胎生产企业国际竞争力的重要标准。
+
+Vinachem领导人强调：“这也是Vinachem发挥引领作用、开拓市场，为成员企业更深入参与全球供应链铺平道路的重要举措。本次备忘录的一大亮点是，Vinachem与Tireco Inc.的合作范围将从现有业务领域进一步拓展，同时着眼于与高新技术和绿色经济相关的新领域。
+
+在Vinachem正大力推动增长模式转型，发展技术含量和附加值更高的工业领域，并逐步深入参与全球经济新价值链的背景下，这一发展方向具有重要的战略意义。”
+
+Vinachem领导人还表示，凭借企业涵盖多个行业的生产基础，包括化肥、基础化学品、橡胶制品、电池、蓄电池及消费化学品等，与一家在北美市场开发方面拥有丰富经验的合作伙伴建立合作关系，有望创造更多商业对接机会，帮助企业接触新的合作伙伴，并推动未来投资与技术合作。
+
+特别是在集团正着力发展高新技术化学品、新材料和能源储存技术等领域的背景下，主动在发达经济体建立合作伙伴网络，对集团的长远发展战略具有重要意义。
+
+因此，此次签约的价值不仅在于巩固现有合作关系，更在于以传统合作伙伴为基础，拓展新的合作关系，为Vinachem的产品、技术和业务领域进一步深入开拓美国及北美市场创造条件。
+
+越南化工集团成员委员会主席冯光协强调：“Vinachem在越共中央总书记、国家主席苏林对美国进行高级别工作访问期间与Tireco Inc.签署战略合作协议，具有特殊意义。这体现了国有企业的主动作为，将对外活动和经济外交带来的机遇转化为切实可行的合作项目，使其与企业和国家的发展目标紧密结合。”
+
+Vinachem领导人还强调，此次合作也是具体落实越共中央政治局2026年1月6日关于发展国有经济的第79-NQ/TW号决议精神的重要举措，旨在发挥国有经济集团在关键行业和领域的先锋引领作用，提升竞争力，主动拓展区域和国际市场。
+
+Tireco Inc.与Vinachem之间的合作关系建立在Tireco Inc.与Vinachem成员单位——南方橡胶工业股份公司（Casumina）超过10年的贸易合作基础之上。目前，Tireco Inc.是Casumina在美国市场最大的合作伙伴之一。仅2026年，Casumina就向Tireco出口了100多万条子午线轮胎，销售额超过1.2万亿越南盾。越南品牌高端乘用车轮胎Advenza也已进入美国市场。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fsk.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fct.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct.jpg&q=75"></div>
+
+標籤：Vinachem与美国Tireco Inc.签署战略合作备忘录
 
 
 ---
@@ -1648,7 +1686,7 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 
 (北宁报网）在国际贸易持续波动的背景下，实现出口市场多样化、有效利用自由贸易协定（FTA）并拓展合作伙伴网络正成为胡志明市乃至全国企业面临的迫切要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F15%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/15/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 各家企业正在胡志明市贸易投资促进中心展厅展示其产品。
 
@@ -1683,33 +1721,3 @@ G20峰会：越共中央总书记、国家主席苏林会见各国领导人
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fxh.jpg&q=75"></div>
 
 標籤：充分利用自贸协定、拓展出口市场
-
-
----
-### 第五区域海关分局进出口额首次突破3000亿美元大关
-
-*2026-12-14*
-
-第五区域海关分局进出口额首次突破3000亿美元大关
-
-（北宁报网）第五区域海关分局进出口额首次突破3000亿美元，国家预算收入达201.35亿越盾，彰显了北宁市和太原省的生产与贸易活力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fct7.jpg&q=75"></div>
-
-吴新凤同志和阮成明同志受托向成绩突出的个人颁发政府总理奖状。
-
-2026年，第五区域海关分局同步实施了贸易便利化、国家预算收入管理、风险管理、数字化转型、海关监管、后续稽查和队伍建设等各项措施；大力推进行政审批改革和海关业务现代化；加强与企业的对话和直接沟通，及时为企业排忧解难。
-
-得益于此，该单位管理区域内的进出口活动强劲增长。截至12月9日，进出口总额达3007.6亿美元，首次突破3000亿美元大关（继2025年首次突破2000亿美元之后），使该单位管理区域在全国进出口总额中位居第一。
-
-其中，进口额达1460.7亿美元，出口额达1546.9亿美元（同比增长36%）。北宁市进出口规模增长39.38%。国家预算收入达201.35亿越盾，超过法令指标的24%，超过奋斗目标11%，同比增长31%。
-
-值此之际，第五区域海关分局举行了仪式，标记着进出口额突破3000亿美元的纪录；同时表彰了典型进出口企业。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fsk.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fkt.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F14%2Fqp.jpg&q=75"></div>
-
-標籤：第五区域海关分局进出口额首次突破3000亿美元大关

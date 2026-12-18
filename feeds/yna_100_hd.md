@@ -1,3 +1,49 @@
+### 一周韩娱：《可能的爱》横扫北美影评 SKZ携新辑回归
+
+*2026-12-19 08:00｜尹洪京*
+
+韩联社首尔12月19日电 【要闻回顾】韩片《可能的爱》狂揽北美两大影评人协会奖项；Stray Kids发布新数字专辑；BIGBANG世巡东京站演出圆满落幕；演员朴宝剑连续两年被评选为“年度最闪耀艺人”。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_06_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片 韩联社"></div><p align="center"><em>资料图片 韩联社</em></p>
+
+▲韩片《可能的爱》狂揽北美两大影评人协会奖项
+
+韩国导演李沧东执导的新片《可能的爱》14日（当地时间）荣膺纽约在线影评人协会奖（NYFCO）三冠王。
+
+综合当地媒体报道，《可能的爱》荣获NYFCO最佳剧本奖和最佳国际影片奖，领衔主演全度妍获得最佳女主角奖。这是全度妍继获得纽约影评人协会奖和洛杉矶影评人协会奖后，再次摘得影评人协会颁发的表演类奖项。
+
+在此之前，该片荣膺美国波士顿影评人协会的年度最佳外语片奖。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_01_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：李沧东（左）和全度妍 韩联社"></div><p align="center"><em>资料图片：李沧东（左）和全度妍 韩联社</em></p>
+
+据经纪公司JYP娱乐17日消息，旗下人气男团Stray Kids当天发布新数字专辑《SKZ-REPLAY 2026 Pt.2》。
+
+新专辑共收录21首歌曲，包括主打歌《Irreplaceable》、日本正规二辑收录曲《Christmas Love》韩文版、《副作用》（音乐节版）、《13》、《Maybe》以及曾公开的自创歌曲。成员方灿、彰彬和铉辰参与了《Irreplaceable》词曲创作。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_03_i_P4.jpg?w=1200&ssl=1&quality=75" alt="Stray Kids新专辑预告图 JYP娱乐供图（图片严禁转载复制）"></div>
+
+Stray Kids新专辑预告图 JYP娱乐供图（图片严禁转载复制）
+
+据经纪公司YG娱乐16日消息，男团BIGBANG于13日至15日在日本东京巨蛋举办演唱会，共吸引16.5万人次捧场。
+
+这是BIGBANG纪念出道20周年世界巡演“XX : COSMOS”的东京站演出，此次他们时隔9年再次登上东京巨蛋舞台。他们还将于本月26日至27日在瑞穗PayPay福冈巨蛋举行演唱会，为日本四大巨蛋演出画上句号。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_05_i_P4.jpg?w=1200&ssl=1&quality=75" alt="BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）"></div>
+
+BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
+
+▲演员朴宝剑连续两年被评选为“年度最闪耀艺人”
+
+韩国演员朴宝剑连续两年被评选为“2026年度最闪耀艺人”。
+
+韩国盖洛普自11月12日至12月2日，面向除济州外的全国1753名13周岁以上民众进行了关于“今年表现最活跃艺人”的问卷调查，并于16日公布调查结果。结果显示，选择朴宝剑的受访者最多，占11.6%。朴宝剑去年凭借奈飞（Netflix）剧集《苦尽柑来遇见你》获评第一，今年虽未推出新的影视作品，但仍成功守住榜首位置，连续两年成为最闪耀艺人。
+
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_02_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：朴宝剑 韩联社"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
+
+
+---
 ### 2026年12月19日韩国历史上的今天
 
 *2026-12-19 00:00｜尹洪京*
@@ -126,7 +172,7 @@ zhanglili456@yna.co.kr
 
 国防部国际政策官代办柳润相（音）当天在国防部大楼召见驻韩防卫驻在官（航空自卫队自卫官）永吉健志，就日本在《国家安全保障战略》中将韩国固有领土独岛称为“两国之间的争端地区”一事表示抗议。国防部阐明，独岛在历史、地理和国际法上均为韩国固有领土，国防部今后也将坚决应对任何有损独岛主权的企图。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121816990050400_P4.jpg&q=75" alt="12月18日，因日本在新版“安保三文件”中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121816990050400_P4.jpg?w=1200&ssl=1&quality=75" alt="12月18日，因日本在新版“安保三文件”中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社"></div>
 
 12月18日，因日本在新版“安保三文件”中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社
 
@@ -136,7 +182,7 @@ zhanglili456@yna.co.kr
 
 另外，新版文件还正式表明将讨论引进核动力潜艇，并决定将至2031年财年，把国防预算扩至国内生产总值（GDP）的3%，大力扩军备武。国防部就此表示，日本的防卫安全政策应坚持和平宪法精神，朝着有利于地区和平与稳定的方向推进。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F18%2FPYH2026121816970050400_P4.jpg&q=75" alt="12月18日，因日本在新版安保三文件中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121816970050400_P4.jpg?w=1200&ssl=1&quality=75" alt="12月18日，因日本在新版安保三文件中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社"></div>
 
 12月18日，因日本在新版安保三文件中主张独岛主权，日本驻韩武官永吉健志被韩国国防部召见。 韩联社
 
@@ -156,7 +202,7 @@ zhanglili456@yna.co.kr
 
 大韩贸易投资振兴公社（KOTRA）18日发布一份报告，介绍对2015年至2025年中国自韩国进口结构变化的分析结果。据报告，近10年来，中国自韩国进口额从2015年的1703.5亿美元增至2025年的1833.9亿美元，增长7.7%，其中半导体进口额大增60.4%。这显示中国自韩进口重点正转向高新技术产业所需的核心材料和零部件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002700881_02_i_P4.jpg&q=75" alt="资料图片：京畿道平泽港 韩联社"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002700881_02_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：京畿道平泽港 韩联社"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
 
 ▲韩政府决定为首个对美投资项目追加汇款76亿美元
 
@@ -180,7 +226,7 @@ zhanglili456@yna.co.kr
 
 韩联社首尔12月18日电 据韩国流行音乐排行榜“Circle Chart”18日消息，今年前11个月K-POP唱片累计销量达1.0093亿张，时隔3年再次突破1亿张大关。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002500881_07_i_P4.jpg&q=75" alt="图为首尔明洞的一家K-POP周边商店 韩联社"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002500881_07_i_P4.jpg?w=1200&ssl=1&quality=75" alt="图为首尔明洞的一家K-POP周边商店 韩联社"></div>
 
 图为首尔明洞的一家K-POP周边商店 韩联社
 
@@ -190,13 +236,13 @@ K-POP唱片销量于2023年达到1.1908亿张，2024年和2025年分别降至983
 
 Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载音乐的平台专辑（Platform Album）销量增加推高整体唱片销量。今年黑胶唱片销量为144万张，同比增加1.6倍。平台专辑销量从2020年的84.8万张增至2025年的1813万张，增幅约为21倍，今年前11个月累计销量已超过去年全年水平，达1962万张。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002500881_05_i_P4.jpg&q=75" alt="2023年至2026年唱片（左起）、黑胶唱片、平台专辑销量走势 Circle Chart供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002500881_05_i_P4.jpg?w=1200&ssl=1&quality=75" alt="2023年至2026年唱片（左起）、黑胶唱片、平台专辑销量走势 Circle Chart供图（图片严禁转载复制）"></div>
 
 2023年至2026年唱片（左起）、黑胶唱片、平台专辑销量走势 Circle Chart供图（图片严禁转载复制）
 
 另据韩国内容振兴院发布的一项调查结果，消费者购买唱片的首要理由是出于收藏意愿。曾购买过黑胶唱片、平台专辑的受访者比例分别为8.8%和19.7%。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002500881_06_i_P4.jpg&q=75" alt="2026年1至11月K—POP专辑累计销量排行榜 Circle Chart供图（图片严禁转载复制）"></div>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002500881_06_i_P4.jpg?w=1200&ssl=1&quality=75" alt="2026年1至11月K—POP专辑累计销量排行榜 Circle Chart供图（图片严禁转载复制）"></div>
 
 2026年1至11月K—POP专辑累计销量排行榜 Circle Chart供图（图片严禁转载复制）
 
@@ -216,7 +262,7 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 
 另值得一提的是，近10年来中国自韩重点进口品从成品转为材料和零部件。单看电池，成品进口额从10.62亿美元减少至4.08亿美元，但材料进口额从4.26亿美元增至33.58亿美元，增幅约为8倍。显示器成品进口额也减少，但相关材料及零部件进口额从11.08亿美元增至25.98亿美元。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218002600881_02_i_P4.jpg&q=75" alt="资料图片：京畿道平泽港 韩联社"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
+<div align="center"><img src="https://i3.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218002600881_02_i_P4.jpg?w=1200&ssl=1&quality=75" alt="资料图片：京畿道平泽港 韩联社"></div><p align="center"><em>资料图片：京畿道平泽港 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
 
@@ -459,18 +505,6 @@ lizhengyun@yna.co.kr
 当地时间12月17日，在秘鲁总统府，李在明（右）和藤森庆子在欢迎仪式上握手致意。 韩联社/联合记者团（图片严禁转载复制）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div><p align="center"><em>韩美元首将迎近一年半四度会晤 或主谈安全议题</em></p>
-
-
----
-### 股市开盘:KOSPI▼8.09
-
-*2026-12-18 09:01｜中文新闻组*
-
-KOSPI开盘报5145.57点，较前一交易日下跌8.09点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F18%2FMYH20261218008600038_P1.jpg&q=75" alt="韩美元首将迎近一年半四度会晤 或主谈安全议题"></div>
-
-韩美元首将迎近一年半四度会晤 或主谈安全议题
 
 
 ---
@@ -769,6 +803,14 @@ lizhengyun@yna.co.kr
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F11%2FPYH2026111113540001300_P4.jpg&q=75" alt="资料图片：首尔一所大学的招聘信息公告栏 韩联社"></div>
 
 资料图片：首尔一所大学的招聘信息公告栏 韩联社
+
+
+---
+### 股市开盘:KOSPI▼8.09
+
+*2026-12-18 09:01｜中文新闻组*
+
+KOSPI开盘报5145.57点，较前一交易日下跌8.09点。
 
 
 ---

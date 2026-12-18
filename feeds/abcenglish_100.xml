@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T22:39:00+00:00</updated>
+  <updated>2026-12-18T23:09:33+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/rose-davies-cameron-myers-australian-athletics-2026-awards/107519660</id>
+    <title>Distance stars cap breakout seasons with Aus Athletics awards</title>
+    <updated>2026-12-18T23:09:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Rose Davies and Cameron Myers add major Australian Athletics awards to cap off their outstanding 2026 seasons.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/rose-davies-cameron-myers-australian-athletics-2026-awards/107519660"/>
+    <summary>Rose Davies and Cameron Myers add major Australian Athletics awards to cap off their outstanding 2026 seasons.</summary>
+    <category term="Athletics"/>
+    <category term="Sport"/>
+    <published>2026-12-18T23:09:33+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/mango-sticky-rice-season-fruits/107516180</id>
     <title>It's mango sticky rice time as summer fruit, rice harvest line up</title>
@@ -228,7 +240,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/rampant-cost-of-living-creating-higher-demand-for-act-charities/107484644</id>
-    <title>Canberrans are being generous ahead of holidays despite rising costs</title>
+    <title>Canberrans can't afford to donate their normal contributions this festive season</title>
     <updated>2026-12-18T21:06:31+00:00</updated>
     <author>
       <name>Annabel Whitehouse</name>
@@ -377,20 +389,5 @@
     <category term="Infant Health"/>
     <category term="Health Administration"/>
     <published>2026-12-18T19:08:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/nsw-sydney-alan-jones-criminal-court-trial-concludes/107510142</id>
-    <title>Judge deliberates Alan Jones ruling as 82-day trial concludes</title>
-    <updated>2026-12-18T19:07:58+00:00</updated>
-    <author>
-      <name>Isobel Roe</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Alan Jones trial across 82 days of hearings heard from five male complainants, who alleged indecent assault and sexual touching from the veteran broadcaster.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/nsw-sydney-alan-jones-criminal-court-trial-concludes/107510142"/>
-    <summary>The Alan Jones trial across 82 days of hearings heard from five male complainants, who alleged indecent assault and sexual touching from the veteran broadcaster.</summary>
-    <category term="Courts"/>
-    <category term="Media Industry"/>
-    <published>2026-12-18T19:07:58+00:00</published>
   </entry>
 </feed>

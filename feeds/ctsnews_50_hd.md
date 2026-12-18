@@ -240,9 +240,9 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/47/84/fd/c0/4784fdc0b83e71414e6fcb431eb2d398.webp" alt="《女俠俱樂部》黃西田女兒黃露瑤（左）入會，與王彩樺（右）體驗極限擺盪。（圖片提供：尊鵬國際股份有限公司）"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff5%2Ff6%2F00%2Fa1%2Ff5f600a14c14519dd8b872e2505e1fb4.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/f5/f6/00/a1/f5f600a14c14519dd8b872e2505e1fb4.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F14%2F9f%2F94%2F92%2F149f94920c8c25a0ab2423e96b3d7638.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/14/9f/94/92/149f94920c8c25a0ab2423e96b3d7638.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/c6/9a/40/b8/c69a40b8042150c3c89fb35699c5f6a3.webp"></div>
 

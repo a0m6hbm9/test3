@@ -102,19 +102,19 @@ Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's 
 
 
 ---
+### Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto
+
+*2026-12-18 02:38*
+
+Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.
+
+
+---
 ### Why some cyclists run red lights - and what could stop them
 
 *2026-12-18 00:01*
 
 What the evidence tell us about how best to tackle it - including a potential role for behavioural science.
-
-
----
-### Tragedy of a social media moderator in Spain and her family's fight for justice
-
-*2026-12-18 00:34*
-
-Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.
 
 
 ---
@@ -240,7 +240,7 @@ While England's performance on day one of the first Test against South Africa wa
 ---
 ### Russell leads Bath to record away win at Newcastle
 
-*2026-12-18 22:27*
+*2026-12-18 23:07*
 
 Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.
 

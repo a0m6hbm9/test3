@@ -1,30 +1,40 @@
-### M7.2 quake off Hokkaido, northern Japan
+### Large earthquake advisory issued in Japan
 
 *2026-12-18 22:16*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de94028_E0000291620_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261218de94028_E0000291790_L.jpg?w=1200&ssl=1&quality=75"></div>
 
-The Japan Meteorological Agency says a magnitude 7.2 earthquake struck off eastern Hokkaido at around 9:55 p.m. on Friday. It measured upper 5 on the Japanese intensity scale of 0 to 7 in the hardest-hit areas.
+Authorities say the possibility of a large earthquake has risen in northern and eastern Japan. They have issued an advisory following a magnitude 7.4 quake in Hokkaido on Friday night. People are urged to be alert in the coming days.
 
-The agency says there may be signs of small changes in the sea level.
+This is the third time such an advisory has been issued, following others this April and December last year.
 
-Tremors were recorded throughout northern Japan. The quake had an intensity of upper 5 in Betsukai Town, eastern Hokkaido.
+The Japan Meteorological Agency says the chance of a large quake has increased along the Japan Trench and the Chishima Trench. Residents in seven prefectures across northern and eastern Japan are urged to prepare and stay alert.
 
-Local police say there have been no reports of damage. Hokkaido Electric Power says there are no signs of abnormalities at the Tomari Nuclear Power Plant in western Hokkaido. The facility is offline.
+Friday's quake measured upper 5 on the Japanese intensity scale of 0 to 7 in the hardest-hit areas, including Betsukai Town in eastern Hokkaido. Tremors were recorded across a wide area. Local police say there were no reports of damage.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
 
 ---
-### JMA large quake advisory
+### Explainer: Japan's latest earthquake advisory
 
 *2026-12-19 01:38*
 
-<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94106_E0000291549_L.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94106_E0000291620_L.jpg?w=1200&ssl=1&quality=75"></div>
 
-JMA large quake advisory
+The Japan Meteorological Agency has issued an advisory for a possible large earthquake off the coast of Hokkaido and Sanriku. The announcement came after a strong quake struck Hokkaido on Friday evening.
 
-The Japan Meteorological Agency says the possibility of a large earthquake has increased in northern Japan and the Kanto region following a strong quake in Hokkaido on Friday evening.
+The measure translates into English as "Off the Coast of Hokkaido and Sanriku Subsequent Earthquake Advisory." Authorities issue it after a quake of at least magnitude 7 in the Chishima Trench and the Japan Trench off Japan's northeastern coast and surrounding areas.
+
+People are urged to check evacuation routes and the locations of shelters, and have emergency supplies ready in bags. They are also advised to secure their furniture and stockpile essentials such as food, water and toilet kits.
+
+The government says the advisory does not mean a large quake will definitely occur, nor are people required to evacuate. Officials say the measure will likely last one week. It covers 182 municipalities in Hokkaido, Aomori, Iwate, Miyagi, Fukushima, Ibaraki and Chiba prefectures.
+
+Officials say those areas could see tsunami of 3 meters or more if a large quake occurred, and tremors measuring lower 6 or higher on the Japanese intensity scale of 0 to 7.
+
+Worldwide, there is said to be a 1-in-100 chance of a magnitude 8 earthquake coming after a magnitude 7 quake. The possibility of a magnitude 9 quake is even slimmer.
+
+The government says subsequent earthquake advisories will likely be issued once every two years on average, based on past records.
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 

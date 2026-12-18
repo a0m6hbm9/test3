@@ -74,7 +74,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-team-22161.jpg&q=75" alt="a group"></div><p align="center"><em>a group</em></p>
 
-政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
+判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
 
 
 ---
@@ -190,7 +190,47 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
 
-政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
+判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+
+
+---
+### 紐約街頭槍殺醫療保險高層，被告被判監35年
+
+*2026-12-18 23:11*
+
+判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/luigi-mangione-43324.jpg?w=800&ssl=1&quality=75" alt="曼吉奧內（Luigi Mangione）出庭。"></div><p align="center"><em>曼吉奧內（Luigi Mangione）出庭。</em></p>
+
+曼吉奧內（Luigi Mangione）因2024年在紐約槍殺美國最大醫療保險公司的行政總裁，被判監35年。 照片：Associated Press / Seth Wenig
+
+曼吉奧內（Luigi Mangione）因2024年在紐約槍殺美國最大醫療保險公司的行政總裁，被判監35年。
+
+照片：Associated Press / Seth Wenig
+
+因2024年12月在紐約曼哈頓街上把美國最大醫療保險公司的行政總裁槍殺，被告曼吉奧內（Luigi Mangione）今日被判監35年。
+
+聯邦法官加內特（Margaret Garnett）判刑時表示： 一個文明社會無法容忍——更不用說為之歡呼——一個人因為自己的工作或信仰而被陌生人槍殺。
+
+判刑前曼吉奧內發言，表示自己是在一種 扭曲的邏輯 的驅使下，殺死聯合健康保險（UnitedHealthCare）首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+
+他在向受害者家屬道歉前說道： 認為我是英雄、而湯普森是惡棍的想法完全是錯誤的。
+
+死者遺孀亦向法庭陳情，含淚說道： 兇手殺死的不是一個象征。他殺死的是布萊恩。
+
+死者的兄弟馬克·湯普森（Mark Thompson）則表示： 兇手不是一個有缺陷的醫療系統的受害者。這是一起意識形態謀殺，是一個自戀、被寵壞的小子所為，他不知道該如何面對人生路上遇到的那一點點挫折。
+
+50歲的湯普森案發時時正站在紐約中城希爾頓酒店（New York Hilton Midtown）入口前，被戴著面具、手持裝有消音器手槍的曼吉奧內從背后向他連開三槍。曼吉奧內隨后徒步逃離現場。警方數天后 在賓夕法尼亞州一家麥當勞餐廳將他拘捕 。
+
+曼吉奧內稱案發前不久開始受慢性背痛的困擾，并對美國醫療系統產生了強烈的敵意。
+
+他決定除掉聯合健康保險的首席執行官，以此報復那些在他看來靠犧牲病人利益而攫取巨額利潤的美國大型醫療保險公司。他隨后對導致他人死亡的跟蹤騷擾指控表示認罪。
+
+意外的是，其行為 贏得不少人支持 ，許多同樣對美國私人醫療保險的不公感到憤怒的美國人對此表示同情。
+
+曼吉奧內的司法訴訟尚未結束。明年二月，他還必須在紐約州法院出庭面臨分開起訴的謀殺罪指控。他仍然可能面臨終身監禁的命運。
+
+Radio-Canada, avec les informations de l'Agence France-Presse, de Reuters, du New York Times et de CNN. Adaptation en chinois par Donna Chan.
 
 
 ---
@@ -198,7 +238,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 *2026-12-17 22:49*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fleaked-password.png&q=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
 
 聯邦政府正敦促加拿大人使用密碼管理器。 照片： (Dado Ruvic/Illustration/Reuters)
 
@@ -234,7 +274,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 科塔克表示，近期出現加密技術被破解，使雙因素或多因素身份驗證更見其效用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fempreinte-doigts-digitales.jpg&q=75" alt="指紋。"></div><p align="center"><em>指紋。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/empreinte-doigts-digitales.jpg?w=800&ssl=1&quality=75" alt="指紋。"></div><p align="center"><em>指紋。</em></p>
 
 近期出現加密技術被破解，使雙因素或多因素身份驗證更見其效用。 照片：iStock
 
@@ -260,7 +300,7 @@ Kevin Maimann de CBC News, adaptation en chinois par Donna Chan.
 
 *2026-12-17 21:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/howard-lutnick-temoignage-senat-nvidia.JPG?w=800&ssl=1&quality=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
 
 美國商務部長盧特尼克（Howard Lutnick）強烈否認部門處理芯片流入中國有誤。 照片：Reuters / Kevin Lamarque
 
@@ -272,7 +312,7 @@ Kevin Maimann de CBC News, adaptation en chinois par Donna Chan.
 
 黃樂曾任高層的新加坡云計算公司Megaspeed ，被指將英偉達（Nvidia，亦稱輝達）人工智能芯片走私至中國。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75" alt="英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alice-huang-jensen-megaspeed-nvidia.png?w=800&ssl=1&quality=75" alt="英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。</em></p>
 
 英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與被指是中國間諜的黃樂發展婚外情，加上黃樂曾任高層的公司涉將英偉達的人工智能芯片走私到中國，令事件上升至美國國家安全問題。 照片：Reuters / CTI
 
@@ -292,7 +332,7 @@ Kevin Maimann de CBC News, adaptation en chinois par Donna Chan.
 
 如果中國攻擊臺灣，我們就麻煩了。我們需要在美國本土制造。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnvidia-jensen-huang-puces-ia-cpu-gpu-vera.jpg&q=75" alt="英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。"></div><p align="center"><em>英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/nvidia-jensen-huang-puces-ia-cpu-gpu-vera.jpg?w=800&ssl=1&quality=75" alt="英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。"></div><p align="center"><em>英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。</em></p>
 
 英偉達（Nvidia）創始人兼首席執行官黃仁勛在拉斯維加斯舉行的2026年國際消費電子展上展示其新款人工智能芯片。 照片：Getty Images / PATRICK T. FALLON
 
@@ -318,7 +358,7 @@ Kevin Maimann de CBC News, adaptation en chinois par Donna Chan.
 
 盧特尼克非但否認部門處理有誤，否認事件與私利有關，反指他任內，商務部已加強出口管制的執法力度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fwarren-1.jpg&q=75" alt="美國參議員沃倫（Elizabeth Warren）。"></div><p align="center"><em>美國參議員沃倫（Elizabeth Warren）。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/warren-1.jpg?w=800&ssl=1&quality=75" alt="美國參議員沃倫（Elizabeth Warren）。"></div><p align="center"><em>美國參議員沃倫（Elizabeth Warren）。</em></p>
 
 美國參議員沃倫（Elizabeth Warren） 照片：Radio-Canada / Raphaël Bouvier-Auclair
 
@@ -340,7 +380,7 @@ Sarah Petz, Jeff Lagerquist et Mark Gollom de CBC News. Adaptation en chinois pa
 
 *2026-12-17 17:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-10644.JPG&q=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mark-carney-10644.JPG?w=800&ssl=1&quality=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
 
 在記者會上被問及為何仍將對本國網絡安全構成威脅的中國視為戰略伙伴時，卡尼說加拿大以此通過對話，可擁有談判籌碼。 照片：La Presse canadienne / Adrian Wyld
 
@@ -433,58 +473,6 @@ Reuters et la Presse canadienne. Adaptation en chinois par Donna Chan.
 就在幾周前， 加拿大全球事務部的在線出口管制系統遭到入侵 ，約4600名個人和機構以及約12.5萬份文件受到影響。政府表示此次攻擊是其在聯邦系統中偵測到的更廣泛未經授權活動的一部分，這些入侵行為似乎是由使用 AI 輔助工具的惡意行為者所為。
 
 The Canadian Press et Sara Jabakhanji de CBC News. Adaptation en chinois par Donna Chan.
-
-
----
-### 消息：黃仁勛向美國議員披露更多婚外情
-
-*2026-12-16 16:12*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-temoingage-congres-etats-unis-26165.JPG&q=75" alt="黃仁勛。"></div><p align="center"><em>黃仁勛。</em></p>
-
-《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。 照片：Reuters / Eric Lee
-
-《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
-
-照片：Reuters / Eric Lee
-
-兩名熟悉證詞的消息人士向路透社透露，英偉達（亦稱輝達, Nvidia）首席執行官黃仁勛上周在閉門的國會聽證會上承認，自己曾與多名外籍人士發生婚外情。
-
-幾周前，美國總統特朗普和副總統萬斯（JD Vance）曾向英偉達董事會施壓，令黃仁勛的首席執行官職務得以復職。最新披露的信息，或會加劇外界對黃仁勛是否適合繼續領導英偉達的審查。
-
-自從與黃樂（Alice Huang）以及英偉達醫療保健業務副總裁鮑威爾（Kimberly Powell）的婚外情曝光后，黃仁勛于今年11月辭職。路透社隨后援引兩名知情人士的話報道稱，黃仁勛還曾與另一名英偉達員工有過親密關系。
-
-黃樂曾擔任新加坡的英偉達客戶Megaspeed的首席執行官，而美國和新加坡當局正就該公司涉嫌向中國走私英偉達芯片一事展開調查，兩人的婚外情因而引起廣泛關注。
-
-有美國官員還指控黃樂與中國情報部門有聯系。北京否認了指控，而路透社未能聯系到她作回應。
-
-《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
-
-《紐約時報》報道，消息人士并未提供婚外情發生的具體時間線，但表示黃仁勛給人的印象是這些關系并非長期保持，他所提供的細節亦寥寥無幾。
-
-根據12月1日閉門會議的記錄，黃仁勛曾告訴眾議院外交事務委員會，他 不認為 自己在2023年1月1日之后，曾與黃樂以外的任何非美國人士發生過婚外情。
-
-官員一直在審查其言論是否前后矛盾，這或會導致嚴重法律后果。
-
-此次聽證會是黃仁勛在短短一周多的時間里第三次接受美國國會議員的質詢。
-
-知情人士透露，參議院銀行委員會的議員正準備就商務部長盧特尼克（Howard Lutnick）與英偉達的密切關系、其對涉嫌芯片走私事件的處理方式，以及商務部是否忽視了有關其出口管制正被規避的警告進行質詢。
-
-拜登政府時期的前商務部官員拉斯凱（Lorand Laskai）周一在社交平臺X上發文稱： 盧特尼克上任后，廢除了本可以阻止英偉達向東南亞中國空殼公司出售芯片的規定。
-
-特朗普的行為也可能受到審查。他持有英偉達的股票，而英偉達也有捐款資助特朗普建造其心儀的白宮新宴會廳。
-
-康涅狄格州民主黨參議員布盧門撒爾（Richard Blumenthal）上周表示，英偉達在2025年底決定將對白宮宴會廳的捐款從500萬美元提高到2500萬美元，這讓人對政府隨后批準其向中國出售芯片的決定產生了嚴重質疑。
-
-英偉達在上周的季度文件中承認，該公司正接受多個州調查。
-
-美國司法部長布蘭奇（Todd Blanche）今年11月表示，聯邦調查局正在調查黃樂是否為中國間諜。
-
-12月6日，布蘭奇表示沒有證據表明黃仁勛構成國家安全風險。他說，司法部認為英偉達是一個 良好的企業公民 。
-
-美國當局已 起訴一名中國商人 ，指控其在為Megaspeed工作期間試圖向中國走私英偉達的高性能芯片。
-
-Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adaptation en chinois par Donna Chan.
 
 
 ---
@@ -939,6 +927,8 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
+
+判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
 
 
 ---
@@ -2308,6 +2298,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
+判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -3104,6 +3096,8 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
+判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+
 
 ---
 ### 【評論】夏明：聲援梁杰財，爭取普世價值，避免“族裔中心”思維
@@ -3289,6 +3283,8 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
+
+判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
 
 
 ---
@@ -4512,89 +4508,55 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 
 ---
-### 加拿大、巴西與墨西哥合作應對美國貿易攻勢
+### 消息：黃仁勛向美國議員披露更多婚外情
 
-*2026-12-15 22:15*
+*2026-12-16 16:12*
 
-巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-temoingage-congres-etats-unis-26165.JPG&q=75" alt="黃仁勛。"></div><p align="center"><em>黃仁勛。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fassets%2F16x9%2Flula-carney-sheinbaum-reunion-g20-florida.JPG&q=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。</em></p>
+《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。 照片：Reuters / Eric Lee
 
-在佛羅里達州舉行的二十國集團（G20）峰會上，總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）在三方會晤時聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。 照片：The Canadian Press / Adrian Wyld
+《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
 
-在佛羅里達州舉行的二十國集團（G20）峰會上，總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）在三方會晤時聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。
+照片：Reuters / Eric Lee
 
-照片：The Canadian Press / Adrian Wyld
+兩名熟悉證詞的消息人士向路透社透露，英偉達（亦稱輝達, Nvidia）首席執行官黃仁勛上周在閉門的國會聽證會上承認，自己曾與多名外籍人士發生婚外情。
 
-總理卡尼周二宣布，與巴西和墨西哥建立新的伙伴關系，聯合起來共同抵制美國的貿易攻勢。
+幾周前，美國總統特朗普和副總統萬斯（JD Vance）曾向英偉達董事會施壓，令黃仁勛的首席執行官職務得以復職。最新披露的信息，或會加劇外界對黃仁勛是否適合繼續領導英偉達的審查。
 
-三國承諾加強經濟一體化，減少對美國的集體依賴。
+自從與黃樂（Alice Huang）以及英偉達醫療保健業務副總裁鮑威爾（Kimberly Powell）的婚外情曝光后，黃仁勛于今年11月辭職。路透社隨后援引兩名知情人士的話報道稱，黃仁勛還曾與另一名英偉達員工有過親密關系。
 
-三國在聯合聲明中表示： 巴西、加拿大和墨西哥將共同努力，建設一個更具韌性、競爭力、可持續性和繁榮的美洲地區，為我們的人民帶來切實利益，并為美洲更強大的未來作出貢獻。
+黃樂曾擔任新加坡的英偉達客戶Megaspeed的首席執行官，而美國和新加坡當局正就該公司涉嫌向中國走私英偉達芯片一事展開調查，兩人的婚外情因而引起廣泛關注。
 
-除了加強全球貿易規則外，三國亦希望打擊跨國犯罪。
+有美國官員還指控黃樂與中國情報部門有聯系。北京否認了指控，而路透社未能聯系到她作回應。
 
-在與巴西總統盧拉（Luiz Inácio Lula da Silva）舉行雙邊會晤時，卡尼表示與這位左翼總統在貿易、關鍵礦產、氣候變化和人權方面的合作，是他參加此次二十國集團（G20）峰會的 最大亮點 。
+《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fassets%2F16x9%2Fmark-carney.JPG&q=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。</em></p>
+《紐約時報》報道，消息人士并未提供婚外情發生的具體時間線，但表示黃仁勛給人的印象是這些關系并非長期保持，他所提供的細節亦寥寥無幾。
 
-總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）上月已曾在菲律賓馬尼拉舉行的東盟（ASEAN）峰會上會晤。 照片：The Canadian Press / Adrian Wyld
+根據12月1日閉門會議的記錄，黃仁勛曾告訴眾議院外交事務委員會，他 不認為 自己在2023年1月1日之后，曾與黃樂以外的任何非美國人士發生過婚外情。
 
-總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）上月已曾在菲律賓馬尼拉舉行的東盟（ASEAN）峰會上會晤。
+官員一直在審查其言論是否前后矛盾，這或會導致嚴重法律后果。
 
-卡尼說： 我們有共同的愿景，我們都堅信合作能帶來更有力的行動。 卡西更不按以姓示（Da Silva )稱呼別國領導人的傳統，而沿用巴西國民常用的暱稱 盧拉 （Lula）稱呼巴西總統。
+此次聽證會是黃仁勛在短短一周多的時間里第三次接受美國國會議員的質詢。
 
-卡尼表示，過去一個月，加美談判幾乎沒有取得進展。
+知情人士透露，參議院銀行委員會的議員正準備就商務部長盧特尼克（Howard Lutnick）與英偉達的密切關系、其對涉嫌芯片走私事件的處理方式，以及商務部是否忽視了有關其出口管制正被規避的警告進行質詢。
 
-此前，加拿大一直在積極尋求與南方共同市場（Mercosur）——包括阿根廷、玻利維亞、巴西、巴拉圭和烏拉圭在內的南美貿易集團——達成自由貿易協定。但卡尼表示，與該多邊集團的談判進展過于緩慢，他現在決定單獨與巴西推進談判。
+拜登政府時期的前商務部官員拉斯凱（Lorand Laskai）周一在社交平臺X上發文稱： 盧特尼克上任后，廢除了本可以阻止英偉達向東南亞中國空殼公司出售芯片的規定。
 
-卡尼宣布自由貿易談判將立即啟動，此舉有望向加拿大開放巴西約2.15億人口的龐大消費市場。他表示： 盧拉和我已同意我們將加快進程。 這將成為加拿大近幾周與印度、菲律賓以及東南亞國家聯盟（ASEAN）簽署貿易協定之外的又一新進展。
+特朗普的行為也可能受到審查。他持有英偉達的股票，而英偉達也有捐款資助特朗普建造其心儀的白宮新宴會廳。
 
-根據總理辦公室發布的會議紀要，三國領導人討論了包括關鍵礦產、負責任的資源開發、創新以及供應鏈韌性的三邊合作的機會。
+康涅狄格州民主黨參議員布盧門撒爾（Richard Blumenthal）上周表示，英偉達在2025年底決定將對白宮宴會廳的捐款從500萬美元提高到2500萬美元，這讓人對政府隨后批準其向中國出售芯片的決定產生了嚴重質疑。
 
-討論還涉及化肥等關鍵農業用品的問題，以及三國加強農業合作、改善糧食安全和建立更具韌性的全球糧食體系的意愿；以及推進共同的環境優先事項，例如森林保護、生物多樣性保護和海洋環境保護。
+英偉達在上周的季度文件中承認，該公司正接受多個州調查。
 
-盧拉明確表示，與加拿大和墨西哥——即美國外美洲的三大經濟體——達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+美國司法部長布蘭奇（Todd Blanche）今年11月表示，聯邦調查局正在調查黃樂是否為中國間諜。
 
-盧拉表示，特朗普以 極其粗暴的方式 顛覆了世界貿易體系，基于 謊言和缺乏事實 的程序，對三國的商品加征繁重關稅。
+12月6日，布蘭奇表示沒有證據表明黃仁勛構成國家安全風險。他說，司法部認為英偉達是一個 良好的企業公民 。
 
-正如卡尼所言，加拿大與美國關系的 破裂 使其突然意識到貿易關系多元化的必要性；盧拉也表示，巴西 發現了與更多國家對話的必要性 。
+美國當局已 起訴一名中國商人 ，指控其在為Megaspeed工作期間試圖向中國走私英偉達的高性能芯片。
 
-盧拉說： 我們不只是在為失去的東西哭泣。不，我們正在尋找新的機遇。
-
-但在建立制衡美國的新聯盟之余，卡尼在峰會期間有時也向東道主示好。
-
-盡管加美兩國領導人在G20峰會上并未舉行正式雙邊會晤，但在活動接近尾聲時，卡尼主動上前與特朗普交談，兩人進行了一番看來友好的交流。
-
-通訊社攝影師捕捉到卡尼開玩笑地從峰會領導人桌上拿走了特朗普的名牌，特朗普因而開懷大笑的瞬間。
-
-周一峰會致開幕詞時，盧拉在關于保護主義構成危害的長篇講話中，對特朗普進行了含蓄的抨擊。
-
-經濟增長取決于穩定、可預測性和信任。沒有什么比戰爭和全面加征關稅更違背這些目標的了。
-
-在同一場合中，卡尼也含沙射影地提到了特朗普的貿易戰。在加美貿易關系岌岌可危之際，他列舉了加拿大近期與其他國家簽署的一系列貿易協定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-trump-statue-or.jpg&q=75" alt="一座總統特朗普的金色雕像。"></div><p align="center"><em>一座總統特朗普的金色雕像。</em></p>
-
-在二十國集團（G20）領導人峰會的舉行地點、佛羅里達州特朗普國家多拉爾度假村（Trump National Doral）園區內，矗立了一座總統特朗普的金色雕像。 照片：Getty Images / MANDEL NGAN
-
-在二十國集團（G20）領導人峰會的舉行地點、佛羅里達州特朗普國家多拉爾度假村（Trump National Doral）園區內，矗立了一座總統特朗普的金色雕像。
-
-照片：Getty Images / MANDEL NGAN
-
-周一晚，特朗普在其私人的海湖莊園內舉行了盛大晚宴，款待盧拉、卡尼及其他世界領導人。
-
-就著自己與部分與會嘉賓的緊張關系，特朗普表示，大多數與會者都 很棒 。
-
-老實說，有幾個人我不喜歡。還有幾個人我甚至一點也不尊重。
-
-特朗普此前利用 高額關稅懲罰盧拉 ，原因是巴西政府起訴了盧拉的極右翼前任博索納羅（Jair Bolsonaro），原因是后者在2022年總統大選落敗后涉嫌策劃政變。
-
-特朗普與博索納羅在各自執政期間保持著密切關系。特朗普對巴西商品加征了高達50%的關稅，部分原因正是為了抗議這位前領導人所受到的對待。
-
-博索納羅的兒子弗拉維奧（Flávio Bolsonaro）近期在總統大選中同樣敗給了盧拉。今年在面臨欺詐和洗錢刑事起訴之際，他逃往特朗普居住的佛羅里達州。
-
-John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par Donna Chan.
+Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adaptation en chinois par Donna Chan.
 
 
 ---
@@ -4790,6 +4752,92 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 
 ---
+### 加拿大、巴西與墨西哥合作應對美國貿易攻勢
+
+*2026-12-15 22:15*
+
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fassets%2F16x9%2Flula-carney-sheinbaum-reunion-g20-florida.JPG&q=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。</em></p>
+
+在佛羅里達州舉行的二十國集團（G20）峰會上，總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）在三方會晤時聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。 照片：The Canadian Press / Adrian Wyld
+
+在佛羅里達州舉行的二十國集團（G20）峰會上，總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）在三方會晤時聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。
+
+照片：The Canadian Press / Adrian Wyld
+
+總理卡尼周二宣布，與巴西和墨西哥建立新的伙伴關系，聯合起來共同抵制美國的貿易攻勢。
+
+三國承諾加強經濟一體化，減少對美國的集體依賴。
+
+三國在聯合聲明中表示： 巴西、加拿大和墨西哥將共同努力，建設一個更具韌性、競爭力、可持續性和繁榮的美洲地區，為我們的人民帶來切實利益，并為美洲更強大的未來作出貢獻。
+
+除了加強全球貿易規則外，三國亦希望打擊跨國犯罪。
+
+在與巴西總統盧拉（Luiz Inácio Lula da Silva）舉行雙邊會晤時，卡尼表示與這位左翼總統在貿易、關鍵礦產、氣候變化和人權方面的合作，是他參加此次二十國集團（G20）峰會的 最大亮點 。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fassets%2F16x9%2Fmark-carney.JPG&q=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。</em></p>
+
+總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）上月已曾在菲律賓馬尼拉舉行的東盟（ASEAN）峰會上會晤。 照片：The Canadian Press / Adrian Wyld
+
+總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）上月已曾在菲律賓馬尼拉舉行的東盟（ASEAN）峰會上會晤。
+
+卡尼說： 我們有共同的愿景，我們都堅信合作能帶來更有力的行動。 卡西更不按以姓示（Da Silva )稱呼別國領導人的傳統，而沿用巴西國民常用的暱稱 盧拉 （Lula）稱呼巴西總統。
+
+卡尼表示，過去一個月，加美談判幾乎沒有取得進展。
+
+此前，加拿大一直在積極尋求與南方共同市場（Mercosur）——包括阿根廷、玻利維亞、巴西、巴拉圭和烏拉圭在內的南美貿易集團——達成自由貿易協定。但卡尼表示，與該多邊集團的談判進展過于緩慢，他現在決定單獨與巴西推進談判。
+
+卡尼宣布自由貿易談判將立即啟動，此舉有望向加拿大開放巴西約2.15億人口的龐大消費市場。他表示： 盧拉和我已同意我們將加快進程。 這將成為加拿大近幾周與印度、菲律賓以及東南亞國家聯盟（ASEAN）簽署貿易協定之外的又一新進展。
+
+根據總理辦公室發布的會議紀要，三國領導人討論了包括關鍵礦產、負責任的資源開發、創新以及供應鏈韌性的三邊合作的機會。
+
+討論還涉及化肥等關鍵農業用品的問題，以及三國加強農業合作、改善糧食安全和建立更具韌性的全球糧食體系的意愿；以及推進共同的環境優先事項，例如森林保護、生物多樣性保護和海洋環境保護。
+
+盧拉明確表示，與加拿大和墨西哥——即美國外美洲的三大經濟體——達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
+
+盧拉表示，特朗普以 極其粗暴的方式 顛覆了世界貿易體系，基于 謊言和缺乏事實 的程序，對三國的商品加征繁重關稅。
+
+正如卡尼所言，加拿大與美國關系的 破裂 使其突然意識到貿易關系多元化的必要性；盧拉也表示，巴西 發現了與更多國家對話的必要性 。
+
+盧拉說： 我們不只是在為失去的東西哭泣。不，我們正在尋找新的機遇。
+
+但在建立制衡美國的新聯盟之余，卡尼在峰會期間有時也向東道主示好。
+
+盡管加美兩國領導人在G20峰會上并未舉行正式雙邊會晤，但在活動接近尾聲時，卡尼主動上前與特朗普交談，兩人進行了一番看來友好的交流。
+
+通訊社攝影師捕捉到卡尼開玩笑地從峰會領導人桌上拿走了特朗普的名牌，特朗普因而開懷大笑的瞬間。
+
+周一峰會致開幕詞時，盧拉在關于保護主義構成危害的長篇講話中，對特朗普進行了含蓄的抨擊。
+
+經濟增長取決于穩定、可預測性和信任。沒有什么比戰爭和全面加征關稅更違背這些目標的了。
+
+在同一場合中，卡尼也含沙射影地提到了特朗普的貿易戰。在加美貿易關系岌岌可危之際，他列舉了加拿大近期與其他國家簽署的一系列貿易協定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-trump-statue-or.jpg&q=75" alt="一座總統特朗普的金色雕像。"></div><p align="center"><em>一座總統特朗普的金色雕像。</em></p>
+
+在二十國集團（G20）領導人峰會的舉行地點、佛羅里達州特朗普國家多拉爾度假村（Trump National Doral）園區內，矗立了一座總統特朗普的金色雕像。 照片：Getty Images / MANDEL NGAN
+
+在二十國集團（G20）領導人峰會的舉行地點、佛羅里達州特朗普國家多拉爾度假村（Trump National Doral）園區內，矗立了一座總統特朗普的金色雕像。
+
+照片：Getty Images / MANDEL NGAN
+
+周一晚，特朗普在其私人的海湖莊園內舉行了盛大晚宴，款待盧拉、卡尼及其他世界領導人。
+
+就著自己與部分與會嘉賓的緊張關系，特朗普表示，大多數與會者都 很棒 。
+
+老實說，有幾個人我不喜歡。還有幾個人我甚至一點也不尊重。
+
+特朗普此前利用 高額關稅懲罰盧拉 ，原因是巴西政府起訴了盧拉的極右翼前任博索納羅（Jair Bolsonaro），原因是后者在2022年總統大選落敗后涉嫌策劃政變。
+
+特朗普與博索納羅在各自執政期間保持著密切關系。特朗普對巴西商品加征了高達50%的關稅，部分原因正是為了抗議這位前領導人所受到的對待。
+
+博索納羅的兒子弗拉維奧（Flávio Bolsonaro）近期在總統大選中同樣敗給了盧拉。今年在面臨欺詐和洗錢刑事起訴之際，他逃往特朗普居住的佛羅里達州。
+
+John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par Donna Chan.
+
+
+---
 ### 零售業巨頭韋斯頓家族斥資1.2億，助加拿大運動員為國爭光
 
 *2026-12-15 18:42*
@@ -4980,7 +5028,7 @@ Mike Crawley de CBC News et Sophie-Hélène Lebeuf de Radio-Canada. Adaptation e
 
 Dr. Yoo: 我總是鼓勵更多的醫生使用社交媒體，與大眾分享他們的醫學常識和認知，意識到社交媒體的重要作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fpeizhong-wang.jpeg&q=75" alt="a man"></div><p align="center"><em>a man</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/peizhong-wang.jpeg?w=800&ssl=1&quality=75" alt="a man"></div><p align="center"><em>a man</em></p>
 
 加拿大華裔公共衛生專家王培忠教授榮獲2025年的“杰出移民貢獻獎”。 照片：Radio-Canada / Samir Bendjafer
 
@@ -5036,7 +5084,7 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他也在考慮，如果有政府資金支持，也會請有自媒體經驗的人來做醫學傳播短片等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvaccination-38078.jpg&q=75" alt="Un enfant se fait vacciner."></div><p align="center"><em>Un enfant se fait vacciner.</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/vaccination-38078.jpg?w=800&ssl=1&quality=75" alt="Un enfant se fait vacciner."></div><p align="center"><em>Un enfant se fait vacciner.</em></p>
 
 全加拿大的衛生部門開始接種流感以及新冠疫苗。 照片：Reuters / Hannah Beier
 
@@ -5059,6 +5107,8 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 他表示，今年，北美華人健康中心得到了加拿大公共衛生署和約克郡的支持，繼續就華裔老人健康狀況等做出調查和建議。
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
+
+判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
 
 
 ---
@@ -5171,6 +5221,8 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 最后，他表示，平權會與華越柬寮法律援助中心會繼續與加拿大穆斯林全國委員會以及社區伙伴合作。此外，如果公眾有任何需求或咨詢，或者亞裔和華人社區希望通過我們發聲、討論公共議題，我們肯定會繼續合作。
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
+
+判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
 
 
 ---
@@ -5376,7 +5428,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 紐約城市大學政治學教授夏明對加廣中文表示，黃仁勛辭職又很快復職事件最具爭議的是，他明顯涉及到了美國國家安全問題，比如，他是否違反了美國的禁令、出口管制，在和黃樂存在親密關系期間，是否涉及泄密，這些都是未知。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75" alt="Alice Huang regarde Jensen Huang dans un lieu public."></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alice-huang-jensen-megaspeed-nvidia.png?w=800&ssl=1&quality=75" alt="Alice Huang regarde Jensen Huang dans un lieu public."></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
 
 2025年5月，黃仁勛與其出軌對象，被疑為中國間諜的黃樂（Alice Huang)在臺北一家餐廳。 照片：Reuters / CTI
 
@@ -5872,6 +5924,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
+判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+
 
 ---
 ### 【專訪】葉銘恒進入加拿大歐洲歌唱大賽選拔終選名單：我有信心
@@ -5954,6 +6008,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
+判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+
 
 ---
 ### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”
@@ -6035,6 +6091,8 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
 
 2008年，老牛出版作品《印第安悲歌》（本人提供）
+
+判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
 
 
 ---
@@ -6155,109 +6213,5 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 張力文與團隊從今年夏天開始呼吁華人插上加拿大國旗，反對獨立公投，支持留在加拿大。 照片：Radio-Canada / 本人提供
 
 張力文與團隊從今年夏天開始呼吁華人插上加拿大國旗，反對獨立公投，支持留在加拿大。
-
-照片：Radio-Canada / 本人提供
-
-
----
-### 【報道】香港失明人士陸耀輝獲安省律師資格：為人權努力，回饋加拿大
-
-*2026-10-20 20:51*
-
-陸耀輝：很多人覺得收留我們這些難民，尤其是殘障的難民，會給社會帶來很大負擔。但我覺得，只要給予機會，我們也能回饋社會。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjoy-luk-2.jpeg&q=75" alt="Joy Luk"></div><p align="center"><em>Joy Luk</em></p>
-
-來自香港的失明律師陸耀輝（Joy Luk）在昨天（10月19日）正式獲得加拿大安大略省律師資格。 照片：Radio-Canada / TADC 提供
-
-來自香港的失明律師陸耀輝（Joy Luk）在昨天（10月19日）正式獲得加拿大安大略省律師資格。
-
-照片：Radio-Canada / TADC 提供
-
-周一（10月19日），來自香港的失明人士陸耀輝（Joy Luk）正式取得了在加拿大安大略省執牌的律師資格 — 這距她離開香港還不到五年時間。
-
-在接受加廣中文采訪時，她剛剛結束了律師宣誓儀式回到家中。
-
-她表示，在香港她已經取得了律師資格。但這一次意義格外重大，作為一個難民、少數族裔、一個視障人士，能夠第一次考律師資格就通過，與210多位新律師一起宣誓，有點喜出望外，但也覺得非常自豪。
-
-作為離散港人中的一員，她了解港人遭遇各種艱難，以及心理的困惑，希望自己的例子能給更多人帶來鼓勵。
-
-她幽默表示，很多人覺得前途、生活很黑暗，覺得這個世界很黑暗 —— 你們只是 覺得 黑暗，而她是真正處于黑暗之中，連面前下一步、下一秒是平地還是樓梯都不知道，但都感覺不能放棄。人生當然會有失落沮喪的時候，只要保持著初衷，不放棄，有理想和愿望就嘗試做。做不成，至少也嘗試過了，對吧？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjoy-luk-group.jpg&q=75" alt="Joy luk group"></div><p align="center"><em>Joy luk group</em></p>
-
-視障人士律師陸耀輝（左二）與她的“親友團”在宣誓儀式上。 照片：Radio-Canada / 本人提供
-
-視障人士律師陸耀輝（左二）與她的“親友團”在宣誓儀式上。
-
-照片：Radio-Canada / 本人提供
-
-陸耀輝是香港第一位視障人士律師。2019年 反送中 抗議活動中，時常能夠看到她的身影。
-
-現在回想起，她表示，自己很多精神創傷來自抗議活動的經歷。
-
-視障人士幾乎所有的記憶都是靠聲音，很多聲音，比如救護車的聲音，現在還會令她擔驚受怕，會做噩夢，那些夢境又是沒有畫面的，只有聲音。
-
-2021年，她決定離開生她養她的香港。當年12月，在多倫多支聯會等人權組織協助下抵達加拿大，并申請了政治難民。
-
-她表示，在香港有家人，生活上有工人姐姐做飯。來到這里，從冰天雪地開始，一個人住，又不會做飯，心情真的很失落、很孤獨，不知道怎么面對。
-
-她告訴記者，自己有嚴重的抑郁等癥狀。去年，她甚至因為心理問題住院五個月，到今年二月才出院，那時候離六月份的律師資格兩科考試只有三個月了。
-
-因為安省律師資格考試有時間的限制，三年內必須考取。而且，去年，她已經報名，并繳納了兩千多加幣的考試費用，實在不想浪費。
-
-她形容是開啟了 地獄式 的備考模式，也希望通過備考轉移一下自己的注意力，專注些別的事情。
-
-她介紹，視障人士的律師資格考試是依靠聽力，需要不停地用讀屏軟件聽回考試涵蓋的內容，自己唯有花更多時間，反復去聽，吃飯、去廁所、沖涼都在聽著。有時候，做夢都在聽那些判例，好痛苦，更覺得 昏天黑地 。但法律文本是很復雜的，不真正進入你的腦子是不行的 — 考試最重要是你能不能在腦子里找到那些答案。
-
-她覺得，備考過程中，加拿大的稅法對她尤為困難。普通人一眼能看到的公式，她要聽上五六行才能了解全貌。同時，一些計算的公式、圖表對視障人士是很難的。后來，她需要借助AI，用語音形容那些圖紙。
-
-考試當天，一科大約是160個選擇題，兩科就是320題。陸耀輝連續坐了五、六個小時，聽題目答卷，真的很累，耳朵都聽得嗡嗡響。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ffive-demends-hk.jpg&q=75"></div>
-
-Hong Kong people participate in their annual pro-democracy march to insist their five demands be matched by the government in Hong Kong, Wednesday, Jan. 1, 2020. The five demands include democratic elections for Hong Kong's leader and legislature and a demand for a probe of police behavior during the six months of continuous protests. Placards read, " give demands, not one less"(AP Photo/Vincent Yu)
-
-2020年一月一日，香港民眾上街抗議，提出“五大訴求、缺一不可”。 照片：The Associated Press / Vincent Yu
-
-2020年一月一日，香港民眾上街抗議，提出“五大訴求、缺一不可”。
-
-照片：The Associated Press / Vincent Yu
-
-還是在幼兒園時期，陸耀輝就希望成為一名律師。
-
-她說，小時候，住在香港比較偏遠的地方，有一些迷信的人對她和家人說話很不客氣。
-
-比如，有個人對她媽媽說，你（前世）做了什么惡，還是你女兒做了什么惡，所以，她一生下來就是盲的？
-
-當時只有三、四歲的陸耀輝反駁說，我不知道我和我媽媽（前世）是否做了惡，但我知道，你現在就是在作惡。
-
-因為失明，她從小就覺得，法律很有用，人要學會保護自己，順理成章地一定要利用法律來保護自己，希望社會更加公平。
-
-碰巧，她還看了一部香港劇集，講述律師生涯的，令她心生向往，原來做律師可以這樣，可以爭取得自己應得的東西。
-
-但當時的老師給她潑冷水，說： 你是個盲人，你看不到文件，也看不到證人，你怎么做啊？
-
-她回答說，我不知道，但我只是想一想，想一想也不行嗎？
-
-結果，慢慢地，因為自己喜歡，就朝著這個方向去走了。
-
-她在香港大學修讀法學學士，然后讀了法學專業證書，接著又讀了人權法碩士。最終，在2010年取得了律師資格，創造了香港的歷史。
-
-目前，她已經在多倫多當地一家律師事務所找到一份兼職。
-
-她說，在昨天（19號）之前，我是法律助理，從明天開始，我就是兼職律師了 —— 能夠重新回到熱愛的律師崗位，已經超過了她的預期。
-
-她所在的律所主要是做民事訴訟，不過，以后她的執業范圍可以更廣泛，她對移民法和人權法等都感興趣，希望未來可以做一些人權的工作。而她本身有移民的經歷，希望可以幫助更多有需要的人。
-
-她更表示，今后會不忘初心，繼續在加拿大參與推進香港和中國民主的活動，因為她離開的初衷就是想做更多事，幫助香港，現在，自己享受到了 免于恐懼的自由 ，就要做出回報。
-
-最后，她說，很多人對抗爭可能感到累了、疲憊了，但我們不是因為看到希望才去堅持，而是堅持下去，希望才會到來。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjoy-luk-3.jpg&q=75"></div>
-
-陸耀輝在10月19日，安省律師宣誓典禮上留影。 照片：Radio-Canada / 本人提供
-
-陸耀輝在10月19日，安省律師宣誓典禮上留影。
 
 照片：Radio-Canada / 本人提供

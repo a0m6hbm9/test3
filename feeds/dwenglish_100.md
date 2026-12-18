@@ -1,4 +1,4 @@
-### Luigi Mangione gets 35 years in prison over healthcare CEO killing
+### Luigi Mangione sentenced to 35 years over healthcare CEO killing
 
 *2026-12-18 21:30*
 

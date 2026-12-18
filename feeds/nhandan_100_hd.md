@@ -1852,13 +1852,15 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-18 20:45｜Nhan Dan Online*
 
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1643.33点和239.75点。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToCMdrpLQZ9gearWUkzNGoOnJJN6TZHDGJFtfbzr6bYEA%2Fchung-khoan.png.webp&q=75"></div>
 
-2026年12月18日星期五 20:45
+2026年12月09日星期三 09:02
 
-12月18日越南证券市场数据一览 【图表新闻】
+越南外汇和黄金市场的相关信息【图表新闻】
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1643.33点和239.75点。
+2026年12月9日上午，越南国家银行所公布的越盾对美元的中心汇率为25694。
 
 標籤：越南证券市场、'越南证券市场'
 
@@ -1888,11 +1890,11 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrjWqp8mz2jxKZ87FlptFYdCTQ07hJm7V9Ht19EoZ7JsQ%2Fbase64.png.webp&q=75"></div>
 
-2026年12月11日星期五 10:24
+2026年12月18日星期五 20:45
 
-越南外汇和黄金市场的相关信息【图表新闻】
+12月18日越南证券市场数据一览 【图表新闻】
 
-2026年12月11日上午，越南国家银行所公布的越盾对美元的中心汇率为25689。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1643.33点和239.75点。
 
 標籤：失踪烈士遗骸、500个昼夜行动、'失踪烈士遗骸、500个昼夜行动'
 

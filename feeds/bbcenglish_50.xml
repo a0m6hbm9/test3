@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-18T22:46:45+00:00</updated>
+  <updated>2026-12-18T23:07:20+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -141,6 +141,16 @@
     <published>2026-12-18T11:35:17+00:00</published>
   </entry>
   <entry>
+    <id><![CDATA[https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss]]></id>
+    <title>Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto</title>
+    <updated>2026-12-18T02:38:57+00:00</updated>
+    <content type="html"><![CDATA[<p>Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&amp;at_campaign=rss"/>
+    <summary>Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.</summary>
+    <published>2026-12-18T02:38:57+00:00</published>
+  </entry>
+  <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Why some cyclists run red lights - and what could stop them</title>
     <updated>2026-12-18T00:01:55+00:00</updated>
@@ -149,16 +159,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>What the evidence tell us about how best to tackle it - including a potential role for behavioural science.</summary>
     <published>2026-12-18T00:01:55+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss]]></id>
-    <title>Tragedy of a social media moderator in Spain and her family's fight for justice</title>
-    <updated>2026-12-18T00:34:48+00:00</updated>
-    <content type="html"><![CDATA[<p>Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&amp;at_campaign=rss"/>
-    <summary>Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.</summary>
-    <published>2026-12-18T00:34:48+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/news/articles/c9e8553ee4zdo?at_medium=RSS&at_campaign=rss]]></id>
@@ -313,12 +313,12 @@
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss]]></id>
     <title>Russell leads Bath to record away win at Newcastle</title>
-    <updated>2026-12-18T22:27:36+00:00</updated>
+    <updated>2026-12-18T23:07:20+00:00</updated>
     <content type="html"><![CDATA[<p>Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&amp;at_campaign=rss"/>
     <summary>Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.</summary>
-    <published>2026-12-18T22:27:36+00:00</published>
+    <published>2026-12-18T23:07:20+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss]]></id>

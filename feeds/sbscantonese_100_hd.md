@@ -1,3 +1,19 @@
+### 獨遊薩摩亞 為何Mavis在酒店門外苦等兩小時？
+
+*2026-12-19 10:14*
+
+被譽為「世界邊緣」兼全球最早日出的南太平洋島國薩摩亞 (Samoa)，市區基建比想像中先進，但澳洲港人咖啡師李越芙 (Mavis) 遇上差點要「出街瞓」的驚險經歷。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS廣東話新聞 (2026 年 12 月 19 日)
+
+*2026-12-19 10:12*
+
+2026 年 12 月 19 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS晚間新聞 (2026 年 12 月 18 日)
 
 *2026-12-18 18:58*
@@ -779,19 +795,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 *2026-12-08 12:46*
 
 白內障是常見的眼睛疾病，患者因眼睛內的晶狀體逐漸混濁，導致視力模糊，影響日常生活。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【經濟前景黯淡未至衰退】失業率料升至5.25% GDP增長放緩
-
-*2026-12-08 12:00*
-
-財長將公布年中經濟及財政展望。面對外界要求政府削減開支、紓緩通脹壓力，查默斯承諾推出 100 項節省開支措施，其中 6 項預計每項可節省至少 10 億元。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞（2026 年 12 月 8 日）
-
-*2026-12-08 11:00*
-
-2026 年 12 月 8 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

@@ -160,77 +160,11 @@
 
 
 ---
-### Jumlah perwakilan Sabah, Sarawak di Parlimen akan ditambah - PM
-
-*2026-12-17 23:17｜更新：2026-12-17 23:17｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F01%2FPIXX-20260117-KL-BERNAMA-PARLIMEN-MALAYSIA.jpg&q=75"></div>
-
-PUTRAJAYA, 18 Dis: Kerajaan komited untuk menambah jumlah kerusi Parlimen serta meningkatkan jumlah perwakilan dari Sabah dan Sarawak, dengan perbincangan mengenai cadangan pindaan itu dijangka bermula tahun depan, kata Perdana Menteri Datuk Seri Anwar Ibrahim.
-
-Beliau berkata sebarang penambahan kerusi Parlimen perlu turut mengambil kira peningkatan nisbah perwakilan bagi kedua-dua negeri namun usaha merealisasikan tuntutan Sabah dan Sarawak berkaitan perkara itu memerlukan rundingan lanjut serta konsensus semua pihak.
-
-“Ya, jumlah kerusi akan ditambah dan nisbah perwakilan juga akan dipertingkat namun untuk mencapai nisbah satu pertiga, saya berpandangan perkara itu perlu dibincang dan konsensus perlu diperoleh,” katanya pada sesi Imbasan 2026 Bersama Dengan Ketua Pengarang Media Tempatan dan Antarabangsa di sini pada Khamis.
-
-Turut hadir Ketua Pegawai Eksekutif Pertubuhan Berita Nasional Malaysia Datuk Arul Rajoo Durar Raj dan Timbalan Ketua Pengarang Perkhidmatan Berita Ekonomi agensi itu, Harlina Samson.
-
-Anwar berkata pindaan terhadap Perlembagaan Persekutuan bagi membolehkan perubahan dalam kerusi perwakilan itu memerlukan sokongan majoriti dua pertiga Ahli Parlimen.
-
-Beliau berkata kerajaan perlu mengadakan libat urus dengan parti politik dan pihak berkepentingan lain bagi mendapatkan sokongan yang diperlukan sebelum meneruskan cadangan pindaan Perlembagaan itu.
-
-Perdana Menteri juga berkata perbincangan berhubung perkara itu boleh dimulakan tahun depan memandangkan proses perlembagaan bagi meminda peruntukan berkaitan jumlah kerusi Parlimen hanya boleh dimulakan pada 2027.
-
-Pada 11 Sept lepas, Anwar berkata kerajaan bersetuju menambah nisbah perwakilan Sabah dan Sarawak di Parlimen melebihi kadar sedia ada selaras dengan semangat Perjanjian Malaysia 1963 (MA63).
-
-Mengulas mengenai hak Sabah untuk menerima 40 peratus daripada hasil yang diperoleh daripada negeri itu, beliau berkata kerajaan kekal komited terhadap ketetapan berkenaan dan telah meningkatkan bayaran interim kepada RM1.5 bilion.
-
-Beliau berkata bayaran itu bersifat sementara dan tidak seharusnya dianggap sebagai penyelesaian muktamad.
-
-“Kita perlu berpegang pada ketetapan itu… ia bukan penyelesaian muktamad, sebab itulah ia dinamakan sebagai aturan interim atau sementara,” katanya.
-
-Perdana Menteri berkata kerajaan telah meningkatkan peruntukan itu secara berperingkat daripada RM200 juta kepada RM400 juta, RM700 juta dan seterusnya RM1.5 bilion selain menyalurkan bantuan tambahan kepada Sabah bagi memenuhi keperluan pembangunan negeri berkenaan.
-
-Anwar, yang juga Menteri Kewangan, berkata Sabah masih berdepan cabaran pembangunan yang besar termasuk permohonan berkaitan bekalan elektrik dan keperluan infrastruktur lain, yang turut diberi perhatian oleh Kerajaan Persekutuan.
-
-Beliau berkata hak untuk menerima 40 peratus hasil negeri itu perlu dibincangkan dalam konteks lebih luas, mengambil kira keperluan pembangunan Sabah dan bantuan yang disalurkan oleh Kerajaan Persekutuan. -TVS
-
-
----
-### Isu agihan gas di Sarawak selesai - PM Anwar
-
-*2026-12-17 23:10｜更新：2026-12-17 23:51｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-18T070951.093.jpg&q=75"></div>
-
-PUTRAJAYA, 18 Dis: Isu dasar berkaitan pengagihan gas di Sarawak telah selesai manakala rundingan Petroliam Nasional Bhd (Petronas) dan Petroleum Sarawak Bhd (Petros) mengenai perkara komersial masih dijalankan, kata Perdana Menteri Datuk Seri Anwar Ibrahim.
-
-Anwar yang juga Menteri Kewangan berkata pendirian Sarawak berhubung pengagihan gas hiliran, termasuk kawalan negeri itu terhadap sektor berkenaan telah dimuktamadkan.
-
-Pada masa sama, beliau berkata obligasi kontrak sedia ada yang berkaitan dengan aktiviti huluan turut selesai.
-
-“Perkara berkaitan aktiviti huluan, khususnya mengenai obligasi kontrak sedia ada juga sudah selesai.
-
-“Apa yang belum (selesai) adalah keputusan komersial,” kata beliau ketika ditanya mengenai isu membabitkan pertikaian pengagihan gas di Sarawak dengan kerajaan Persekutuan.
-
-Perdana Menteri berkata demikian pada sesi Taklimat Imbasan 2026 Bersama Ketua-Ketua Pengarang Media Tempatan dan Antarabangsa di sini, pada Khamis.
-
-Menjelaskan selanjutnya, Anwar berkata Petros dan Petronas juga sedang merangka satu mekanisme bagi menyelesaikan perkara komersial berkaitan, malah rundingan itu berjalan lancar.
-
-Beliau berharap perkara berkenaan dapat diselessaikan menjelang akhir tahun ini dan kedua-dua pihak boleh diberi tempoh selama beberapa minggu lagi jika keadaan memerlukan.
-
-Rundingan itu, kata Anwar, bertujuan melindungi kepentingan negara serta negeri dan menekankan bahawa Perjanjian Malaysia 1963 (MA63) adalah satu komitmen nasional dan bukan sekadar isu yang melibatkan Sarawak.
-
-Beliau turut merujuk kepada penyerahan Pelabuhan Bintulu kepada Sarawak yang melibatkan pembayaran berjumlah RM1.8 bilion dan menjadi contoh pelaksanaan komitmen di bawah MA63.
-
-Perdana Menteri berkata Kerajaan Persekutuan mengiktiraf peranan dan keupayaan Sarawak, namun pada masa sama tidak akan berkompromi dalam soal berkaitan Perlembagaan dan kepentingan nasional Malaysia. -TVS
-
-
----
 ### Lelaki maut selepas tercampak dari pikap di Jalan Gedong
 
 *2026-12-18 03:27｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-18T103748.373.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-18T103748.373.jpg?w=800&ssl=1&quality=70"></div>
 
 SERIAN, 18 Dis: Seorang lelaki berusia 38 tahun maut selepas tercampak keluar dari pikap dalam kemalangan kendiri di Jalan Gedong dekat sini, hari ini.
 
@@ -252,7 +186,7 @@ Operasi turut mendapat bantuan lima anggota polis dan dua petugas KKM.
 
 *2026-12-18 06:27｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_1272.jpeg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/IMG_1272.jpeg?w=800&ssl=1&quality=75"></div>
 
 LIMBANG, 18 Dis: Seorang wanita antara enam individu ditahan dalam Ops Tapis Khas yang dijalankan Jabatan Siasatan Jenayah Narkotik (JSJN) Sarawak di daerah ini selama tiga hari, bermula Selasa lalu.
 
@@ -267,6 +201,62 @@ Katanya, kejayaan operasi itu hasil risikan berterusan polis serta kerjasama ora
 Beliau menegaskan polis tidak akan berkompromi dengan mana-mana pihak yang terbabit dalam kegiatan pengedaran dan pemilikan dadah, termasuk mereka yang melindungi kegiatan berkenaan.
 
 Orang ramai yang mempunyai maklumat berkaitan kegiatan dadah diminta menghubungi Ibu Pejabat Polis Daerah (IPD) Limbang di talian 085-211466 atau talian hotline 24 jam JSJN Sarawak di 017-5929211, selain menyalurkan maklumat kepada balai polis berhampiran.
+
+
+---
+### Usahawan Sabah, Sarawak meriahkan Festival Kraf Johor 2026
+
+*2026-12-18 10:05｜TVS*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-JOHOR-TVS-KRAF.jpg?w=800&ssl=1&quality=70"></div>
+
+JOHOR BAHRU, 18 Dis: Penyertaan usahawan dari Sabah dan Sarawak memeriahkan Festival Kraf Johor (FKJ) tahun ini menerusi pelbagai produk kraf yang dibawa khas dari kedua-dua negeri itu.
+
+Pengarah Perbadanan Kemajuan Kraftangan Malaysia (Kraftangan Malaysia) Cawangan Johor, Noor Azima Mohd Alwi berkata, penyertaan itu memberi ruang kepada usahawan dari kedua-dua negeri memperkenalkan hasil kraf masing-masing kepada pengunjung festival.
+
+“Setiap tahun kita membawa kelainan, terutama dari segi penghasilan produk usahawan tempatan yang kreatif, inovatif dan unik. Penyertaan dari Sabah dan Sarawak juga antara yang memeriahkan festival ini,” katanya ketika ditemui TVS di lokasi festival itu, pada Jumaat.
+
+Noor Azima berkata, penganjuran FKJ pada musim cuti persekolahan hujung tahun turut menyasarkan kehadiran pengunjung dari seluruh negara, khususnya mereka yang bercuti di Johor.
+
+Selain jualan produk kraf, beliau berkata pengunjung turut berpeluang menyertai pelbagai aktiviti antaranya Pameran Jom Masuk IKN, persembahan kesenian, program pengembangan ilmu serta permainan tradisional seperti congkak, dam aji, kercang, gasing dan chapteh.
+
+“Festival itu turut menampilkan pertandingan seni dan kraf termasuk ukiran kayu kreatif, fesyen batik, sulaman benang, gubahan bunga pahar serta paluan irama kompang.
+
+“Antara pengisian lain ialah pameran “Ini Kraf Malaysia” yang mengetengahkan produk kraf baharu beridentitikan negeri, selain koleksi TEMU TAMU untuk industri hospitaliti merangkumi perabot, linen, aksesori ruang bilik dan kelengkapan lain,” katanya.
+
+FKJ 2026 yang berlangsung selama 12 hari bermula 17 hingga 28 Disember di Padang Akasia, Angsana Johor Bahru Mall, menghimpunkan 220 usahawan serta 30 wakil komuniti kraf baharu dari seluruh negara. – TVS
+
+
+---
+### Sarawak tambah zon waktu solat kepada 12 mulai 1 Januari
+
+*2026-12-18 07:48｜更新：2026-12-18 07:57｜Connie Grace*
+
+KUCHING, 18 Dis: Sarawak akan melaksanakan pembahagian 12 zon waktu solat berkuat kuasa 1 Januari 2027, berbanding sembilan zon ketika ini, bagi memastikan ketepatan waktu solat berdasarkan kedudukan geografi dan ketinggian sesuatu kawasan.
+
+Yang Dipertua Majlis Islam Sarawak (MIS), Datuk Misnu Taha berkata, ketetapan itu dibuat susulan keputusan Mesyuarat Jawatankuasa Fatwa Sarawak pada 6 Mei lalu dan Mesyuarat Majlis Islam Sarawak pada 22 September lalu.
+
+“Berdasarkan keputusan Mesyuarat Jawatankuasa Fatwa Sarawak Bilangan 46 pada 6 Mei 2026 dan Mesyuarat Majlis Islam Sarawak Bilangan 2 Tahun 2026 pada 22 September 2026, dimaklumkan bahawa zon waktu solat baharu negeri Sarawak akan berkuat kuasa pada 1 Januari 2027,” katanya ketika mengumumkan pelaksanaan zon waktu solat baharu Sarawak, di sini, hari ini.
+
+Misnu berkata, orang ramai diminta menyemak zon dan jadual waktu solat terkini bagi kawasan masing-masing menerusi laman web rasmi Jabatan Mufti Sarawak.
+
+Pengurusan masjid dan surau di seluruh Sarawak turut diminta menyebarkan maklumat mengenai perubahan itu kepada ahli kariah masing-masing, manakala penerbit bahan bercetak serta penyedia kandungan digital perlu mengemas kini jadual waktu solat selaras dengan ketetapan baharu berkenaan.
+
+Orang ramai yang memerlukan maklumat lanjut boleh menghubungi Bahagian Falak, Jabatan Mufti Sarawak menerusi talian 082-507 155.
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-ZONWAKTUSOLATSARAWAK.jpg?w=800&ssl=1&quality=60"></div>
+
+Sementara itu, Mufti Sarawak, Datu Khalidi Ibrahim berkata, penambahan tiga zon waktu solat itu mengambil kira keluasan geografi Sarawak serta perbezaan ketinggian antara kawasan.
+
+Katanya, zon sedia ada, khususnya zon satu, dua dan tiga, meliputi kawasan terlalu luas sehingga perbezaan waktu antara lokasi paling barat dengan paling timur melebihi had empat minit yang ditetapkan di peringkat kebangsaan.
+
+“Perbezaan waktu di sesetengah kawasan boleh mencecah antara lapan hingga 12 minit. Faktor kedua pula melibatkan altitud atau ketinggian sesuatu tempat, seperti di kawasan Bario dan Ba’kelalan,” katanya.
+
+Beliau berkata, kedua-dua kawasan berkenaan kini diletakkan dalam zon khusus berikutan faktor ketinggian yang turut mempengaruhi pengiraan waktu solat.
+
+Bagaimanapun, katanya, pelaksanaan pembahagian zon baharu itu tidak membabitkan perubahan waktu solat di seluruh Sarawak.
+
+“Waktu solat tidak berubah secara keseluruhan. Hanya zon-zon yang terlibat dengan penetapan semula sahaja akan mengalami perubahan waktu solat,” katanya.
 
 
 ---
@@ -420,7 +410,7 @@ Orang ramai yang mempunyai maklumat berkaitan kegiatan dadah diminta menghubungi
 
 *2026-12-18 07:01｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-18T070951.093.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-18T070951.093.jpg?w=800&ssl=1&quality=75"></div>
 
 （布城18日讯）首相拿督斯里安华表示，砂天然气分配的政策问题已获解决，而国油公司（PETRONAS）与砂石油公司（PETROS）仍在就商业事宜进行谈判。
 

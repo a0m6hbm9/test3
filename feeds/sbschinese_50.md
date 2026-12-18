@@ -208,7 +208,7 @@ The Sydney hearings to the Royal Commission on Antisemitism and Social Cohesion,
 
 Published 19 December 2026 9:32 am
 
-Updated 9 min ago, 9:44 am
+Updated 39 min ago, 9:44 am
 
 在听证会期间，委员会听取了一些犹太社区成员的意见。他们担心澳大利亚广播公司ABC和特别广播服务公司SBS在报道以色列与哈马斯之间的战争时存在偏见。
 
