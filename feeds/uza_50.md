@@ -380,27 +380,27 @@
 
 
 ---
+### 共同努力，变革咸海地区的水资源治理
+
+*2026-03-02 14:05｜Sherzod Isayev*
+
+在水资源部举行的签约仪式标志着联合国开发计划署新的里程碑式项目“加强咸海地区水资源治理和应对气候变化的能力”正式启动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F22%2F19%2F33%2Fegqj8wO8NN7fpOv0jkxN2FQI1bIWQFVr_low.jpg&q=75" alt="乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话"></div>
+
+乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在拯救咸海国际基金会创始国元首理事会会议上的讲话
+
+
+---
 ### 乌兹别克斯坦与美国：将发展水电领域合作
 
 *2026-12-15 16:08｜Sherzod Isayev*
 
 乌兹别克斯坦在吸引外国投资进入水电领域和扩大国际合作方面正达成新的协议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F14%2F20346279fd5499da90afafdde567d6eb_low.jpg&q=75" alt="乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题"></div>
+<div align="center"><img src="https://i3.wp.com/cdn.uza.uz/files/2026/12/14/20346279fd5499da90afafdde567d6eb_low.jpg?w=800&ssl=1&quality=75" alt="乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题"></div>
 
 乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题
-
-
----
-### 《经济学人》公布2027年预测
-
-*2026-11-18 16:15｜Sherzod Isayev*
-
-英国《经济学人》杂志出版了传统的年度特刊，汇总了对2027年将发生的重要全球事件的预测。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F04%2F25%2F12%2F53%2FCyz3FrugdWT9p8NRmKGhxkdN7lWfbk0U_low.jpg&q=75" alt="《经济学人》提醒我们距离特朗普任期结束还有多少天"></div>
-
-《经济学人》提醒我们距离特朗普任期结束还有多少天
 
 
 ---

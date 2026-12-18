@@ -62,7 +62,7 @@
 
 在强调两国佛教渊源时，吉安·布尚先生表示，去年越南人民热情迎请来自印度的佛舍利，是两国共同遗产的生动见证。今年7月，佛陀首次说法之地——鹿野苑（Sarnath）佛教遗址被联合国教科文组织列入《世界遗产名录》，使印度的世界遗产总数增至45处。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBRR2-jwWy0l-yp-ggZ-A8e/ando.jpg.avif?w=1200&ssl=1&quality=75" alt="ando.jpg"></div><p align="center"><em>ando.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyBRR2-jwWy0l-yp-ggZ-A8e/ando.jpg.avif" alt="ando.jpg"></div><p align="center"><em>ando.jpg</em></p>
 
 活动现场。（秋兰 摄）
 
@@ -100,7 +100,7 @@
 
 越共中央总书记、越南社会主义共和国主席苏林和越南高级代表团圆满结束了应美利坚合众国总统唐纳德·特朗普邀请赴美出席2026年二十国集团（G20）领导人峰会并开展双边活动的访问。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw49spPwXuU29FA-I50kWvcpxqExYLX5SRkqeXc0LvSA7A/261217a01.png.webp"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw49spPwXuU29FA-I50kWvcpxqExYLX5SRkqeXc0LvSA7A/261217a01.png.webp?w=1200&ssl=1&quality=75"></div>
 
 此访在国际友人心中留下了深刻印象，展现了一个不断奋发进取、弘扬合作与团结精神、积极融入国际社会，为全球和平、繁荣与可持续发展作出贡献的越南。通过此次访问取得的成果，越南的外交能力、国际声望和地位进一步提升，为成功举办2027年亚太经合组织（APEC）“越南年”创造了有利条件。
 
@@ -142,19 +142,19 @@
 
 越共中央书记处书记、国家副主席武氏映春出席会议。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5kpO7TDRR6PxT9F2Vf6fH0/02.jpg.avif?w=1200&ssl=1&quality=75" alt="02.jpg"></div><p align="center"><em>02.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5kpO7TDRR6PxT9F2Vf6fH0/02.jpg.avif" alt="02.jpg"></div><p align="center"><em>02.jpg</em></p>
 
 国家主席办公厅2026年工作总结暨2027年核心任务部署会议现场。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5srt8-TLMTbAeDPYM-cMI-/03.jpg.avif" alt="03.jpg"></div><p align="center"><em>03.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5srt8-TLMTbAeDPYM-cMI-/03.jpg.avif?w=1200&ssl=1&quality=75" alt="03.jpg"></div><p align="center"><em>03.jpg</em></p>
 
 越共中央委员、国家主席办公厅主任黎庆海在会上发表讲话。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5usMX3bwEXvvBiB3Pa6ytL/04.jpg.avif" alt="04.jpg"></div><p align="center"><em>04.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh5usMX3bwEXvvBiB3Pa6ytL/04.jpg.avif?w=1200&ssl=1&quality=75" alt="04.jpg"></div><p align="center"><em>04.jpg</em></p>
 
 国家主席办公厅法律司司长阮越德在会上作报告。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh6x2FQK_DtZ-1ROPZ6611jV/05.jpg.avif" alt="05.jpg"></div><p align="center"><em>05.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh6x2FQK_DtZ-1ROPZ6611jV/05.jpg.avif?w=1200&ssl=1&quality=75" alt="05.jpg"></div><p align="center"><em>05.jpg</em></p>
 
 国家主席办公厅对外司司长阮武河黎在会上作报告。
 
@@ -168,7 +168,7 @@
 
 国家副主席武氏映春向优秀集体和个人授予一级独立勋章和二级、三级劳动勋章。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh4DtA8fUJSR4x6jt0xjMAwL/09.jpg.avif" alt="09.jpg"></div><p align="center"><em>09.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrEz9kWjUa78GHKDrX2FJbh4DtA8fUJSR4x6jt0xjMAwL/09.jpg.avif?w=1200&ssl=1&quality=75" alt="09.jpg"></div><p align="center"><em>09.jpg</em></p>
 
 国家副主席武氏映春向国家主席办公厅授予政府总理的奖状。
 
@@ -206,7 +206,7 @@
 
 12月17日下午，越南国会主席陈青敏在国会大厦会见了印度尼西亚驻越南特命全权大使亚当·穆拉瓦尔曼·图吉奥（Adam Mulawarman Tugio）。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2JGotVKNcaitfoYrCs6zUUHkO3i02eaoDnB-9VyY4dbg/01-6516.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2JGotVKNcaitfoYrCs6zUUHkO3i02eaoDnB-9VyY4dbg/01-6516.jpg.webp"></div>
 
 越南国会主席陈青敏欢迎亚当·图吉奥赴越履新，并相信凭借丰富的经验和广博的知识，亚当·穆拉瓦尔曼·图吉奥大使将为推动双边关系发展作出积极贡献。
 
@@ -238,7 +238,7 @@
 
 中央书记处常务书记陈锦秀指出，越共十四大确定，国家进入新的发展阶段，对创新发展模式、完善体制机制、提升国家治理能力和深度融入国际社会提出了很高要求。在世界形势快速变化、错综复杂，数字技术和人工智能迅猛发展、网络空间竞争日趋激烈的背景下，党的新闻媒体机构必须在思想观念和活动方式上进行全面革新，同时保持政治定力，维护作为党和国家主要、可靠信息来源的公信力，发挥思想文化阵线主力军的作用。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfGhWiBj7e9-G6vZMA5G__CoeQ7eLTZ5qgOcH71XJjh1u/13.jpg.avif" alt="13.jpg"></div><p align="center"><em>13.jpg</em></p>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfGhWiBj7e9-G6vZMA5G__CoeQ7eLTZ5qgOcH71XJjh1u/13.jpg.avif?w=1200&ssl=1&quality=75" alt="13.jpg"></div><p align="center"><em>13.jpg</em></p>
 
 中央书记处常务书记陈锦秀在会上发表讲话。
 
@@ -320,7 +320,7 @@
 
 越南国会主席陈青敏12月17日下午在国会大厦会见了澳大利亚驻越南特命全权大使吉莉安·伯德（Gillian Bird）。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULeJH9V6Gn0oWVb7vsAu6gOctpb2Ofwm8Sob2CFCg6XZQ/20261217-dsc.jpg.webp"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULeJH9V6Gn0oWVb7vsAu6gOctpb2Ofwm8Sob2CFCg6XZQ/20261217-dsc.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 据越通社报道，会见中，国会主席陈青敏高度评价伯德大使为推动越澳两国全面战略伙伴关系发展作出的积极贡献，并祝愿伯德大使在越南履职期间取得更多成就。
 
@@ -582,7 +582,7 @@ T2航站楼：结构和基础建设项目已基本完成；机电系统和自动
 
 越南驻格鲁吉亚特命全权大使阮成黎12月15日在格鲁吉亚首都第比利斯总统府向格鲁吉亚总统米哈伊尔·卡韦拉什维利（Mikheil Kavelashvili）递交国书正本。
 
-<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUI3givXQzZEKOgDHtFpW_wKS1Hcw5HDo3LBOaB-I1k5A_2b_NSMEwnSEJ97M4hdO6Z5evQLKI4VKpyWwkxhxEnqSINKeH_sHgUmCTIVPxf9fg/dai-su-nguyen-thanh-le-trinh-quoc-thu-len-tong-thong-grudia.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUI3givXQzZEKOgDHtFpW_wKS1Hcw5HDo3LBOaB-I1k5A_2b_NSMEwnSEJ97M4hdO6Z5evQLKI4VKpyWwkxhxEnqSINKeH_sHgUmCTIVPxf9fg/dai-su-nguyen-thanh-le-trinh-quoc-thu-len-tong-thong-grudia.jpg.webp"></div>
 
 据越通社驻东欧记者报道，卡韦拉什维利在仪式上发表讲话时，向23个国家的特命全权大使及无任所大使介绍了格鲁吉亚经济社会发展情况以及对外方针政策。他表示，希望各位大使充分发挥桥梁纽带作用，推动格鲁吉亚同各国的友好合作关系，同时为促进各国之间的联系、维护和平、实现繁荣和共同利益作出贡献。
 
@@ -764,7 +764,7 @@ T2航站楼：结构和基础建设项目已基本完成；机电系统和自动
 
 岘港市会安入选安可达（Agoda）为新婚夫妇推荐的亚洲六大浪漫目的地。这座古镇近期也迎来了一家国际度假品牌的入驻，推出面向婚庆旅游的特色产品。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUL4jy2mR3VcGJh_I_-4pqmGSK2VnqqYETX1ubD1sOqEq6QpNUTXwnc3_YHeYBVO3ek/december-local-story.jpg.webp"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUL4jy2mR3VcGJh_I_-4pqmGSK2VnqqYETX1ubD1sOqEq6QpNUTXwnc3_YHeYBVO3ek/december-local-story.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 据越通社报道，12月15日，在线旅游平台安可达公布了面向计划于2027年春季度蜜月的新婚夫妇的六大理想目的地榜单。越南共有会安、大叻和富国三个代表入选，与日本京都、印度尼西亚巴厘岛和泰国清迈并列。
 
@@ -786,7 +786,7 @@ T2航站楼：结构和基础建设项目已基本完成；机电系统和自动
 
 法国历史学家让-马克·勒佩奇（Jean-Marc Le Page）认为，共同的历史应成为拉近越法两国距离的重要纽带，因为两国人民之间的共同点远比曾经使双方产生隔阂的战争更加重要。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0H0sg-PYDM8nv9zuAjeszzHkO3i02eaoDnB-9VyY4dbg/19-5867.jpg.webp"></div>
+<div align="center"><img src="https://i3.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0H0sg-PYDM8nv9zuAjeszzHkO3i02eaoDnB-9VyY4dbg/19-5867.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 在纪念1946年12月19日越南全民抗战80周年之际，勒佩奇接受越通社驻巴黎记者采访时指出，1945年至1946年战争的爆发，根源在于法国当局对形势的严重误判，未能认识到越南人民争取民族独立和国家统一的坚定意志。
 

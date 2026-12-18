@@ -232,7 +232,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 消息人士補充，這是回應共和黨眾議員埃莉斯·斯特凡尼克（Elise Stefanik）的提問。她問黃仁勳曾與來自多少國家的女性發生性關係。BBC已聯繫斯特凡尼克辦公室求證。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9ab2%2Flive%2F35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png.webp?w=800&ssl=1&quality=1" alt="三位肯尼亞年輕男子坐在一張白色桌子旁玩手機。右邊的男子身穿白色T恤，中間的男子身穿深藍色上衣，左邊的男子則穿著迷彩圖案上衣。"></div><p align="center"><em>三位肯尼亞年輕男子坐在一張白色桌子旁玩手機。右邊的男子身穿白色T恤，中間的男子身穿深藍色上衣，左邊的男子則穿著迷彩圖案上衣。</em></p>
 
 據BBC了解，這個問題在現場引起強烈反應，但黃仁勳並未提供太多細節。在場有人推測，他可能不清楚委員會已掌握哪些資訊，因此回答得相當謹慎。
 
@@ -302,7 +302,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 她說，當她告訴布朗，自己想跟他談談中國之行時，布朗邀請她到他的辦公室，並威脅要殺死她。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9ab2%2Flive%2F35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png.webp?w=800&ssl=1&quality=1" alt="三位肯尼亞年輕男子坐在一張白色桌子旁玩手機。右邊的男子身穿白色T恤，中間的男子身穿深藍色上衣，左邊的男子則穿著迷彩圖案上衣。"></div><p align="center"><em>三位肯尼亞年輕男子坐在一張白色桌子旁玩手機。右邊的男子身穿白色T恤，中間的男子身穿深藍色上衣，左邊的男子則穿著迷彩圖案上衣。</em></p>
 
 她寫道：「到了這個時候，我身上已經沾了不少市長的口水。」
 
@@ -828,7 +828,7 @@ BBC在徵收和追繳現行電視牌照費方面，本來就面對不少問題�
 
 其中一些細胞想必已在她的生殖系統內定居，包括卵巢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9ab2%2Flive%2F35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png.webp?w=800&ssl=1&quality=1" alt="三位肯尼亞年輕男子坐在一張白色桌子旁玩手機。右邊的男子身穿白色T恤，中間的男子身穿深藍色上衣，左邊的男子則穿著迷彩圖案上衣。"></div><p align="center"><em>三位肯尼亞年輕男子坐在一張白色桌子旁玩手機。右邊的男子身穿白色T恤，中間的男子身穿深藍色上衣，左邊的男子則穿著迷彩圖案上衣。</em></p>
 
 親子鑑定之所以未能確認她是孩子的生母，是因為從基因鑑定的結果來看，莉迪雅其實是孩子們的姨母。
 
@@ -1086,7 +1086,7 @@ Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長�
 
 競爭對手OpenAI的行政總裁薩姆·奧爾特曼（Sam Altman）也表示，他相信奇點已非常接近。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9ab2%2Flive%2F35f727a0-f93c-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo"></div><p align="center"><em>A camerawoman operating a TV camera in silhouette in a TV studio against an orange/yellow screen with a BBC logo</em></p>
+<div align="center"><img src="https://i3.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png.webp?w=800&ssl=1&quality=1" alt="三位肯尼亞年輕男子坐在一張白色桌子旁玩手機。右邊的男子身穿白色T恤，中間的男子身穿深藍色上衣，左邊的男子則穿著迷彩圖案上衣。"></div><p align="center"><em>三位肯尼亞年輕男子坐在一張白色桌子旁玩手機。右邊的男子身穿白色T恤，中間的男子身穿深藍色上衣，左邊的男子則穿著迷彩圖案上衣。</em></p>
 
 不過，也有人認為這些言論只是企業為旗下產品製造的營銷噱頭。
 

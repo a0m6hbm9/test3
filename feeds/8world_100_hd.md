@@ -1,3 +1,41 @@
+### 调查报告出炉 指警力部署和枪械执照审批存不足
+
+*2026-12-18 10:53｜8world*
+
+摘要：澳洲皇家委员会调查悉尼邦迪海滩枪击案，认为无足够依据认定情报疏漏，但警方部署和枪械执照审批有不足。
+
+报告提出74项建议，包括提升警队应对突发袭击能力，并为刑事情报系统开发数据分析和AI工具。
+
+总理阿尔巴尼斯原则上支持所有建议；枪击案造成16死57伤，嫌犯面对谋杀和恐怖主义等78项控状。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/2026-12-14t065303z_2053932177_rc2h7pa8m23a_rtrmadp_3_australia-crime-bondi.jpg?w=1200&ssl=1&quality=75" alt="民众在本月14日献上献花哀悼遇难者。（图：路透社）"></div>
+
+民众在本月14日献上献花哀悼遇难者。（图：路透社）
+
+澳大利亚皇家委员会调查去年悉尼邦迪海滩枪击案后指出，没有足够依据认定情报工作出现疏漏，但警方在警力部署和枪械执照审批方面存在不足。
+
+《路透社》报道，皇家委员会今天（18日）公布长达1000页的调查报告，指警方在枪械执照审批和公共活动保安方面存在缺失。
+
+委员会提出74项建议，包括要求澳洲各地警队加强应对突发袭击的能力，并优先拨款，为全国刑事情报系统开发先进的数据分析和人工智能工具。
+
+委员会也建议加强警员应对反犹太主义的培训，并投入足够资源，保护犹太社群的宗教场所、学校、文化设施和公共活动，同时加强社区支援工作。
+
+澳洲总理阿尔巴尼斯表示，政府原则上支持委员会提出的所有建议，并将征询犹太社群的意见，制定更全面的应对措施。
+
+阿尔巴尼斯强调，无论反犹太主义源自极左翼、极右翼还是其他极端主义势力，都必须根除。调查报告清楚显示，当局必须采取更多行动，全国上下也必须共同努力。
+
+去年12月14日发生的枪击案造成16人死亡、57人受伤，引发社会要求加强打击反犹太主义的呼声。
+
+澳洲政府今年1月成立皇家委员会，调查这起枪击案。当局指涉嫌干案的一对父子受到极端组织伊斯兰国的影响。目前仍在押的嫌犯面对谋杀和干犯恐怖主义行为等78项控状。
+
+標籤：邦迪海滩枪击案、gun shooting、枪击、Bondi Beach、澳洲
+
+
+---
 ### 白沙住家堆满杂物又遇火患 义工团体吁公众伸援手
 
 *2026-12-18 09:11｜8world*
@@ -12,7 +50,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir%2520ris%2520hdb%2520fire%2520hoarding.jpg%3Fitok%3DK_GDN3OQ&q=75" alt="白沙一个囤积大量杂物的组屋单位，大约两周前发生火患，导致住家不适合居住。（图：Facebook/茂桥中学社动）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/pasir%20ris%20hdb%20fire%20hoarding.jpg?w=1200&ssl=1&quality=75" alt="白沙一个囤积大量杂物的组屋单位，大约两周前发生火患，导致住家不适合居住。（图：Facebook/茂桥中学社动）"></div>
 
 白沙一个囤积大量杂物的组屋单位，大约两周前发生火患，导致住家不适合居住。（图：Facebook/茂桥中学社动）
 
@@ -22,17 +60,17 @@
 
 义工组织说，两周前的火患火势不大，主要波及厨房，但已经导致住家不宜居住。加上屋内囤积大量物品，增加了清理工作的难度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir_ris_hdb_fire_hoarding_6.jpg%3Fitok%3DsCX6VT4R&q=75" alt="住家囤积大量物品。（图：Facebook/茂桥中学社动）"></div><p align="center"><em>住家囤积大量物品。（图：Facebook/茂桥中学社动）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/pasir_ris_hdb_fire_hoarding_6.jpg?w=1200&ssl=1&quality=75" alt="住家囤积大量物品。（图：Facebook/茂桥中学社动）"></div><p align="center"><em>住家囤积大量物品。（图：Facebook/茂桥中学社动）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir_ris_hdb_fire_hoarding_1.jpg%3Fitok%3DqgPp39nm&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/pasir_ris_hdb_fire_hoarding_1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir_ris_hdb_fire_hoarding_5.jpg%3Fitok%3DyWb_A7oe&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/pasir_ris_hdb_fire_hoarding_5.jpg?w=1200&ssl=1&quality=75"></div>
 
 组织上传的多张照片显示 ，屋内堆满大大小小的物品，包括纸箱、生活用品和电器等等。部分杂物几乎已经堆到天花板。
 
 而受火患影响的厨房，天花板和橱柜都被熏黑，部分柜门也已脱落或变形。一些物品也有明显的烧焦痕迹。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir_ris_hdb_fire_hoarding_black_walls.jpg%3Fitok%3D3EiKxwiM&q=75" alt="住家大约两周前发生火患，天花板和墙壁被熏黑。（图：Facebook/茂桥中学社动）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/pasir_ris_hdb_fire_hoarding_black_walls.jpg?w=1200&ssl=1&quality=75" alt="住家大约两周前发生火患，天花板和墙壁被熏黑。（图：Facebook/茂桥中学社动）"></div>
 
 住家大约两周前发生火患，天花板和墙壁被熏黑。（图：Facebook/茂桥中学社动）
 
@@ -60,7 +98,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F08%2Fezgif.com-webp-to-jpg-converter_9.jpg%3Fitok%3De0lkV3cg&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/08/ezgif.com-webp-to-jpg-converter_9.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 胜科工业（Sembcorp Industries）宣布新的发电投资项目和长期购电协议，进一步扩大在新加坡的能源业务，同时支持我国先进制造业和数码产业的发展。其中，新发电项目投资额预计高达25亿新元。 胜科工业今天（18日）发文告宣布，集团持有50%实际股权的联营公司圣诺哥能源（Senoko Energy）将在新加坡经济发展局的支持下，在我国北部现有的发电站增建两台联合循环燃气轮机组（Combined-Cycle Gas Turbine，简称CCGT）。 两台发电机组预计在2030年投入商业运作，并将增加大约1000兆瓦的发电容量。 新增的发电容量将为高耗能行业，尤其是半导体行业提供可靠的电力供应，进一步巩固我国作为先进制造业枢纽的地位。 项目预计由圣诺哥能源自行筹措资金，无需股东额外注资，但仍须获得相关监管部门批准，并满足其他先决条件。
 
@@ -84,7 +122,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_091025.png%3Fitok%3DuuWmEzPF&q=75" alt="安华表示，明年开斋节后随时可能举行大选。（图：星洲日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="安华表示，明年开斋节后随时可能举行大选。（图：星洲日报）"></div>
 
 安华表示，明年开斋节后随时可能举行大选。（图：星洲日报）
 
@@ -114,7 +152,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F2026-12-17t164638z_397006420_rc2r9papov7u_rtrmadp_3_canada-singapore.jpg%3Fitok%3DWODY9o83&q=75" alt="卡尼警告，网络攻击可能导致一些城市暂时与外界失联，民众须做好应急准备。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/2026-12-17t164638z_397006420_rc2r9papov7u_rtrmadp_3_canada-singapore.jpg?w=1200&ssl=1&quality=75" alt="卡尼警告，网络攻击可能导致一些城市暂时与外界失联，民众须做好应急准备。（图：路透社）"></div>
 
 卡尼警告，网络攻击可能导致一些城市暂时与外界失联，民众须做好应急准备。（图：路透社）
 
@@ -154,7 +192,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_083351.png%3Fitok%3DJuzNK7mD&q=75" alt="据报道，美国国务院因为面临“潜在的安全事故”，紧急将部分系统下线。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_083351.png?w=1200&ssl=1&quality=75" alt="据报道，美国国务院因为面临“潜在的安全事故”，紧急将部分系统下线。（图：路透社）"></div>
 
 据报道，美国国务院因为面临“潜在的安全事故”，紧急将部分系统下线。（图：路透社）
 
@@ -167,8 +205,6 @@
 国务院发言人皮戈特（Tommy Pigott）接受福克斯新闻节目访问时说，全球各地都有人在设法入侵每个政府和企业的系统，国务院也一直在适应新的威胁。
 
 如果美国国务院证实被黑客入侵，这将是国务院两个星期内第二次被报道受网络攻击。本月较早时，美国全国广播公司NBC曾报道，美国大使馆使用的一个美国国务院付款工具被入侵。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：安全事故、cyberattack、网络攻击、美国
 
@@ -240,6 +276,8 @@
 
 有媒体认为，布兰奇的言论是特朗普政府阻挡有关法案的策略之一。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：爱泼斯坦风波、Jeffrey Epstein、性丑闻、特朗普、Donald Trump
 
 
@@ -291,8 +329,6 @@
 女巴士车长因提醒男乘客付车资而遭到对方拳打，全国交通工友联合会（NTWU）严厉谴责这起事件，强调绝不容忍任何针对公共交通从业人员的暴力行为。 全国交通工友联合会也在昨天（17日）的Facebook发文中表示，他们对这起事件深感不安。那本来是女车长的平凡工作日，却以疼痛收场。 “这样的行为绝不可接受，也不应被容忍。” 联合会重申，巴士车长尽心为乘客提供服务，确保我国公共交通顺畅运作，理应受到尊重，安全也应得到保障。这是所有劳动者在工作场所都应享有的基本权益。 “我们呼吁所有乘客以耐心、友善和尊重的态度对待交通从业人员。任何不满或意见分歧，都不能成为辱骂他人或施暴的理由。” 《8视界新闻网》早前报道，一名新捷运女车长提醒男乘客支付车资，没想到却遭对方辱骂和袭击，导致眼睛肿胀、牙齿缺了一角。女车长当时没有还手，而是立即联系控制中心寻求协助，警员到场后将涉事男乘客逮捕。 交通部长萧振祥也对此感到气愤，表示绝不容忍任何对公交人员的暴力行为，将对施暴者追究责任。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3DftMPXWV7&q=75" alt="女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：新捷运、新捷运巴士车长、女性巴士车长、公共交通从业员
 
@@ -364,6 +400,8 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 在这之前，黄总理也同加拿大总督阿尔伯进行会晤。总理说两人重申了新加坡和加拿大对国际法、多边主义以及以规则为基础的国际秩序的共同承诺。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：总理黄循财、加拿大总理卡尼、Mark Carney
 
 
@@ -398,11 +436,9 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F28%2Fistock-176060450.jpg%3Fitok%3DT1UGEf7T&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/28/istock-176060450.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 警方在全岛展开为期两个星期的反诈骗执法行动，共有239人因涉嫌参与诈骗或充当钱骡，正在协助警方调查。调查显示，他们涉及超过649起诈骗案，受害者据报共损失约330万元。 警方今天（17日）发文告说，网络指挥处和七个警署的警员在12月3日至16日展开联合执法行动。共有151名男子和88名女子协助调查，年龄介于16岁至79岁。他们涉嫌欺骗、洗钱或无照提供支付服务。 有关案件主要包括电子商务诈骗、网络钓鱼诈骗、求职诈骗、冒充政府官员诈骗及投资诈骗。 欺骗罪一旦罪成，可被判坐牢最长十年及罚款；洗钱罪一旦罪成，可被判坐牢最长十年、罚款最高50万元，或两者兼施。 无照经营支付服务业务者一旦罪成，可被判罚款最高12万5000元、坐牢最长三年，或两者兼施。 警方指出，诈骗分子、诈骗团伙成员或招募人员将面对至少六下、最多24下的强制鞭刑。 协助诈骗分子清洗诈骗所得、提供手机SIM卡或Singpass登录资料的钱骡，则可能被判最多12下鞭刑。 警方提醒，任何被发现与这类罪案有关的人士都将被追究责任。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：新加坡警察部队、SPF、钱骡、money mules、诈骗、scam
 
@@ -422,7 +458,7 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2021%2F11%2F08%2Fstatecourt8.jpg%3Fitok%3DQuCKJkrk&q=75" alt="一个犯罪集团被指利用移民与关卡局网上更改住址服务的系统漏洞，盗用他人Singpass账户，非法获利近66万4000元，总洗钱金额更高达150万元。（图：CNA/Jeremy Long）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="一个犯罪集团被指利用移民与关卡局网上更改住址服务的系统漏洞，盗用他人Singpass账户，非法获利近66万4000元，总洗钱金额更高达150万元。（图：CNA/Jeremy Long）"></div>
 
 一个犯罪集团被指利用移民与关卡局网上更改住址服务的系统漏洞，盗用他人Singpass账户，非法获利近66万4000元，总洗钱金额更高达150万元。（图：CNA/Jeremy Long）
 
@@ -494,6 +530,8 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 “如果因为两个星期的测试，结果导致糖尿病的病情变严重，那么谁来负责？”
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：新加坡中央医院、糖尿病患者、榴梿
 
 
@@ -512,7 +550,7 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fstate-court-file_3.jpg%3Fitok%3DU7o8LIoa&q=75" alt="四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/state-court-file_3.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）"></div>
 
 四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）
 
@@ -624,6 +662,8 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 今年以来，富国已接待近 1000 万人次的游客，其中包括 240 多万人次的国际游客，旅游收入超过 55 万亿越南盾（约 27 亿 4120 万新元）。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：越南、Vietnam、旅游、马来西亚、Malaysia、车资
 
 
@@ -699,6 +739,8 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 对于提前举行大选的可能性，胡逸山认为，安华政府的任期只剩大约一年，现在举行大选或等到一年后才举行大选，结果其实不会有太大差别。
 
 他预计，来届全国大选，各政党可能选择与志同道合的政党合作，也可能各自上阵，待选举结果出炉后，再以各自赢得的国会议席作为谈判筹码，商讨如何组织下一届联合政府。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：安华、戳穿屋顶、Tebuk Atap、推翻
 
@@ -871,6 +913,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 未遵守社区服务令者，可被罚款2000至1万令吉（约622至3110新元）。
 
 再纳菲特里提醒公众遵守相关法令，切勿轻视在公共场所乱丢垃圾的行为，尤其是随手丢弃烟蒂。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：柔佛、johor、乱丢垃圾、履行、社区服务
 
@@ -1116,6 +1160,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 案件引发社会对未成年人涉及暴力罪案应承担多大法律责任的讨论，也引起公众对纽约地铁治安的关注。美国多地及其他地区也有民众举行集会，要求为梁杰财讨回公道。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：华裔厨师遇袭、15岁少女、released、获释、美国
 
 
@@ -1172,7 +1218,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_234515.png%3Fitok%3DGWA5DiQd&q=75" alt="美国商务部长卢特尼克。（图：路透社）"></div><p align="center"><em>美国商务部长卢特尼克。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美国商务部长卢特尼克。（图：路透社）"></div><p align="center"><em>美国商务部长卢特尼克。（图：路透社）</em></p>
 
 美国商务部长卢特尼克在参议院接受质询时强调，走私行为难以杜绝，并预料中国籍婚外情对象黄乐很快会被起诉。
 
@@ -1202,7 +1248,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_5.png%3Fitok%3D-JL94xrT&q=75" alt="示意图。（图：共同社）"></div><p align="center"><em>示意图。（图：共同社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web_5.png?w=1200&ssl=1&quality=75" alt="示意图。（图：共同社）"></div><p align="center"><em>示意图。（图：共同社）</em></p>
 
 日本东京可能在来临的星期天（ 20 日）迎来今年冬季的首场降雪。
 
@@ -1248,7 +1294,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F17%2F2025-10-17_18h04_46.png%3Fitok%3Dz2n5jSYN&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 英国政府研拟推出新指引，建议家长不要给 11 岁以下的孩童使用智慧型手机。
 
@@ -1293,38 +1339,6 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：人工智能、招聘、recruitment
-
-
----
-### 韩国央行职员示威 反对政府可能将央行总部迁出首尔
-
-*2026-12-17 22:33｜8world*
-
-韩国数百名央行职员举行抗议活动，反对政府可能将央行总部迁出首尔。抗议职员今天在总部击鼓、高喊口号，现场也摆满白色花圈。总统李在明领导的政府，计划在2031年之前，将44个政府机构迁往行政城市世宗，以缓解首尔的拥挤情况，推动地方发展。不过央行行长警告，搬迁将损害央行的独立性和国际信誉。工会则表示若政府单方面决定搬迁，他们将发动罢工。
-
-摘要：韩国数百名央行职员抗议政府可能将央行总部迁出首尔。
-
-李在明政府计划2031年前把44个政府机构迁往世宗，以缓解首尔拥挤并推动地方发展。
-
-央行行长警告搬迁将损害央行独立性和国际信誉；工会称若政府单方面决定将罢工。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-韩国数百名央行职员举行抗议活动，反对政府可能将央行总部迁出首尔。
-
-抗议职员今天在总部击鼓、高喊口号，现场也摆满白色花圈。
-
-总统李在明领导的政府，计划在2031年之前，将44个政府机构迁往行政城市世宗，以缓解首尔的拥挤情况，推动地方发展。
-
-不过央行行长警告，搬迁将损害央行的独立性和国际信誉。
-
-工会则表示若政府单方面决定搬迁，他们将发动罢工。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
-標籤：抗议活动、韩国央行、首尔、世宗市
 
 
 ---
@@ -2640,7 +2654,7 @@ Natureland Plus也推出高压氧治疗、红光热石墨烯胶囊和生物能�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_natureland-plus-_1.jpg?w=1200&ssl=1&quality=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
 
@@ -2724,7 +2738,7 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_1.jpg?w=1200&ssl=1&quality=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
 
@@ -2838,6 +2852,90 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 
 ---
+### 歌手艾薇想当打女，霸气喊话：钱少没关系，我一定接！
+
+*2026-12-18 10:46｜林家豪*
+
+摘要：艾薇在音乐上已尝试多种风格，现阶段想跨界拍戏，尤其想挑战卧底、杀手或警察等动作角色，直言即使片酬不高也愿意接演。
+
+艾薇希望有机会与王识贤合作，饰演对方女儿，连台语剧也愿意尝试，继续朝武打女星梦迈进。
+
+艾薇与小3岁的吳霏感情稳定，并组成“iF”一起发展音乐；两人经历磨合后合作更顺，也暂时不急着结婚。
+
+谈到老板邱锋泽，艾薇形容对方私下比荧幕上更放得开，像哥哥般没有距离感，也很愿意支持和倾听旗下艺人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_ivylee_01.jpg?w=1200&ssl=1&quality=75" alt="（图：艾薇IG）"></div><p align="center"><em>（图：艾薇IG）</em></p>
+
+在台湾发展演艺事业的马来西亚女歌手艾薇，不只拥有爆发力十足的唱功，还有一个武打女星梦！她自认身手不凡，渴望跨界挑战动作戏。
+
+艾薇接受vibes专访时透露，从R&B、抒情歌曲到摇滚及唱跳，她已尝试过多种音乐风格，现阶段更希望在音乐之外寻求突破，尤其钟情动作戏，想挑战卧底、杀手或警察等角色。
+
+艾薇对自己的身手相当有信心，更迫不及待想一圆武打女星梦，直言只要有机会出演动作戏，即使片酬不高也愿意接演。她更主动向影视圈喊话：“钱少没关系，我一定接！有人要找我拍戏吗？我很厉害打的哦！”
+
+艾薇还有一个演戏心愿，就是与台湾演员王识贤合作，饰演对方的女儿，甚至不介意挑战台语剧。王识贤早前担任她的演唱会嘉宾，两人曾在台上演出一小段戏，让她过足戏瘾。
+
+“这样就圆了我自己的梦，也圆了我爸爸的梦。但我相信吸引力法则，我一直想、一直想，我觉得有一天一定会成功的。”
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_ivylee_02.jpg?w=1200&ssl=1&quality=75"></div>
+
+艾薇与小3岁的男友吳霏交往多年，感情始终甜蜜，两人更从情侣变成音乐搭档，组成双人组合“iF”，携手在音乐路上探索更多可能性。
+
+艾薇透露，他和吳霏都是射手座，性格直接又有主见，早在组成组合之前，平时就难免发生争执。
+
+两人没有固定由谁先让步，而是视情况而定。“看那个事情谁错，如果我错的话，我就说对不起；他错的话，他就说对不起。但我比较少错，哈哈！”
+
+虽然交往多年，但艾薇笑称两人还没有“老夫老妻”的感觉，成为工作伙伴后，反而发现彼此还有不少需要磨合的地方。
+
+艾薇坦言，两人在组合成立初期经历了一个月的磨合期，尤其在工作节奏和沟通方式上有所不同。
+
+她自认个性较急，想到什么就会立即提出，希望对方尽快执行，吳霏则需要一些时间消化和思考。为了让合作更加顺利，两人都愿意为对方作出调整，而这段磨合过程也让彼此的感情进一步升温。
+
+尽管感情稳定，两人现阶段并不急于步入人生的下一阶段。艾薇透露，成家可能还需要等上几年，笑言：“因为吳霏小我3岁啦，他还很年轻，是千禧年出生的。”
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_ivylee_03.jpg?w=1200&ssl=1&quality=75"></div>
+
+艾薇与身为老板的本地歌手邱锋泽私交甚笃。她形容，尽管对方是乐坛大前辈，却从未让她感到有距离感。“其实我们跟锋泽哥的相处不像跟老板的相处，比较像是一个哥哥。”
+
+她更爆料：“他私底下比在荧幕上疯很多，是一个很疯狂的人，但可能一般人看不出来。他要跟你非常熟悉、关系很亲近，才会展现自己幼稚的一面。”
+
+艾薇也大赞邱锋泽是个十分支持旗下艺人的老板，不仅给予艺人支持，也愿意认真聆听大家的想法和需求。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/01/20261101_ent_singlang.jpg?w=1200&ssl=1&quality=75" alt="20261101 ent singlang"></div><p align="center"><em>20261101 ent singlang</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/04/21/20250421_ent_ivylee.jpg?w=1200&ssl=1&quality=75" alt="“唱跳歌姬”重返舞台，艾薇推出第3张专辑《当大人》"></div><p align="center"><em>“唱跳歌姬”重返舞台，艾薇推出第3张专辑《当大人》</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/30/20241030_ent_ivy-lee-1.jpg?w=1200&ssl=1&quality=75" alt="艾薇台上滑倒摔破头"></div><p align="center"><em>艾薇台上滑倒摔破头</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/09/11/20240911_ent_e-news_ivy-lee.jpg?w=1200&ssl=1&quality=75" alt="阿公过世 马国歌手艾薇悲痛不舍"></div><p align="center"><em>阿公过世 马国歌手艾薇悲痛不舍</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：艾薇、Ivy Lee
+
+
+---
 ### 认爱“美术系欧巴”金忠宰3年情断 郑恩彩证实分手！
 
 *2026-12-18 10:00｜vibes by 8world*
@@ -2848,7 +2946,7 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_jung-eun-chae-kim-chung-jae-1.jpg%3Fitok%3DYiVB8a78&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_jung-eun-chae-kim-chung-jae-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）韩星郑恩彩与金忠宰的3年恋情，画下句点。韩媒昨天（17日）爆料，两人因工作行程繁忙，感情逐渐疏远，最终决定结束这段关系。郑恩彩所属经纪公司今天（18日）也证实消息，表示双方决定以互相支持的好同事身分继续相处。
 
@@ -2862,13 +2960,13 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 至于金忠宰，则是网漫作家兼艺人旗安84的好友，2017年透过综艺节目《我独自生活》打开知名度，凭借俊俏外貌及温柔性格获得大批观众喜爱，更有“美术系欧巴”的昵称，之后与经纪公司Speeker签约，持续活跃于设计及演艺领域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F05%2F20260805_ent_flex-x-cop-2_01.jpg%3Fitok%3DThkKwRlU&q=75" alt="“Flex X Cop 2”安普贤、郑恩彩全新搭档升级！豪华装备成最大看点"></div><p align="center"><em>“Flex X Cop 2”安普贤、郑恩彩全新搭档升级！豪华装备成最大看点</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/05/20260805_ent_flex-x-cop-2_01.jpg?w=1200&ssl=1&quality=75" alt="“Flex X Cop 2”安普贤、郑恩彩全新搭档升级！豪华装备成最大看点"></div><p align="center"><em>“Flex X Cop 2”安普贤、郑恩彩全新搭档升级！豪华装备成最大看点</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F12%2F04%2F20241204_ent_korea-martial-law-the-trunk-1.jpg%3Fitok%3Dvd5zVLi8&q=75" alt="孔刘、金秀贤、郑恩彩、徐玄振等的行程，因“最短命戒严”而乱了套！"></div><p align="center"><em>孔刘、金秀贤、郑恩彩、徐玄振等的行程，因“最短命戒严”而乱了套！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/12/04/20241204_ent_korea-martial-law-the-trunk-1.jpg?w=1200&ssl=1&quality=75" alt="孔刘、金秀贤、郑恩彩、徐玄振等的行程，因“最短命戒严”而乱了套！"></div><p align="center"><em>孔刘、金秀贤、郑恩彩、徐玄振等的行程，因“最短命戒严”而乱了套！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F21%2F20240321_ent_jung-eun-chae-kim-chung-jae_01.jpg%3Fitok%3DKshOPO4l&q=75" alt="韩国女星郑恩彩认爱艺术家金忠宰！"></div><p align="center"><em>韩国女星郑恩彩认爱艺术家金忠宰！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/21/20240321_ent_jung-eun-chae-kim-chung-jae_01.jpg?w=1200&ssl=1&quality=75" alt="韩国女星郑恩彩认爱艺术家金忠宰！"></div><p align="center"><em>韩国女星郑恩彩认爱艺术家金忠宰！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F20200418_ENT_The-King-Eternal-Monarch-Jung-Eun-Chae-12.jpg%3Fitok%3DtD2f-xrB&q=75" alt="与李敏镐近距离咬耳朵 “最美女总理” 郑恩彩钻石耳环超抢镜"></div><p align="center"><em>与李敏镐近距离咬耳朵 “最美女总理” 郑恩彩钻石耳环超抢镜</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/20200418_ENT_The-King-Eternal-Monarch-Jung-Eun-Chae-12.jpg?w=1200&ssl=1&quality=75" alt="与李敏镐近距离咬耳朵 “最美女总理” 郑恩彩钻石耳环超抢镜"></div><p align="center"><em>与李敏镐近距离咬耳朵 “最美女总理” 郑恩彩钻石耳环超抢镜</em></p>
 
 ---
 
@@ -2906,7 +3004,7 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_mayday-ashin-1.jpg%3Fitok%3D4xNaPORF&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mayday-ashin-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）演唱会最后，全场唱起生日快乐歌，阿信许愿，4位五月天团员送上的花篮上，有两个牌子写着：“一场够吗”、“每个孤单天亮、你都一个人唱，再唱、再唱、再唱、再唱……”。
 
@@ -2924,13 +3022,13 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 三年202场，个人演唱会才刚唱完一场，巡演传闻就已经跑在前面，花篮都在问“一场够吗”，阿信这上瘾的程度，看来一时半刻停不下来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_ashin_concert_01.jpeg%3Fitok%3D2G7JcB24&q=75" alt="阿信首场个人演唱会突发意外，吉他手踩空坠台送医！"></div><p align="center"><em>阿信首场个人演唱会突发意外，吉他手踩空坠台送医！</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ent_ashin_concert_01.jpeg?w=1200&ssl=1&quality=75" alt="阿信首场个人演唱会突发意外，吉他手踩空坠台送医！"></div><p align="center"><em>阿信首场个人演唱会突发意外，吉他手踩空坠台送医！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ent_fforever-1.jpg%3Fitok%3DXVRI0Y43&q=75" alt="言承旭、吴建豪、周渝民相隔1年重返大巨蛋 阿信：跟你们唱《流星雨》此生无憾"></div><p align="center"><em>言承旭、吴建豪、周渝民相隔1年重返大巨蛋 阿信：跟你们唱《流星雨》此生无憾</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/29/20261129_ent_fforever-1.jpg?w=1200&ssl=1&quality=75" alt="言承旭、吴建豪、周渝民相隔1年重返大巨蛋 阿信：跟你们唱《流星雨》此生无憾"></div><p align="center"><em>言承旭、吴建豪、周渝民相隔1年重返大巨蛋 阿信：跟你们唱《流星雨》此生无憾</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_ashin.jpg%3Fitok%3D7rjpD0y9&q=75" alt="五月天阿信生日开个唱门票秒杀！粉丝敲碗加场，相信音乐回应了"></div><p align="center"><em>五月天阿信生日开个唱门票秒杀！粉丝敲碗加场，相信音乐回应了</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/26/20261126_ent_ashin.jpg?w=1200&ssl=1&quality=75" alt="五月天阿信生日开个唱门票秒杀！粉丝敲碗加场，相信音乐回应了"></div><p align="center"><em>五月天阿信生日开个唱门票秒杀！粉丝敲碗加场，相信音乐回应了</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ent_ashin_01.png%3Fitok%3D1xSXEYCH&q=75" alt="五月天休团中，主唱阿信发布个人新歌《棠棣赋》"></div><p align="center"><em>五月天休团中，主唱阿信发布个人新歌《棠棣赋》</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/18/20261118_ent_ashin_01.png?w=1200&ssl=1&quality=75" alt="五月天休团中，主唱阿信发布个人新歌《棠棣赋》"></div><p align="center"><em>五月天休团中，主唱阿信发布个人新歌《棠棣赋》</em></p>
 
 ---
 
@@ -2972,7 +3070,7 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_01.jpeg?w=1200&ssl=1&quality=75" alt="（图：梁文福、许南盛提供）"></div><p align="center"><em>（图：梁文福、许南盛提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_01.jpeg%3Fitok%3DvMLkvWsL&q=75" alt="（图：梁文福、许南盛提供）"></div><p align="center"><em>（图：梁文福、许南盛提供）</em></p>
 
 有些重逢，需要岁月的铺垫；有些歌，必须走过一段共同的生命历程，才唱得出其中的深意。
 
@@ -2980,7 +3078,7 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 这次合作，也让两人重新回望：在这个四面环海的岛国长大，岛——究竟在他们生命里留下了什么？
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_02.jpeg?w=1200&ssl=1&quality=75" alt="（图：《星期二特写：海岛岁月》提供）"></div><p align="center"><em>（图：《星期二特写：海岛岁月》提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_02.jpeg%3Fitok%3DA933AHmb&q=75" alt="（图：《星期二特写：海岛岁月》提供）"></div><p align="center"><em>（图：《星期二特写：海岛岁月》提供）</em></p>
 
 在此之前，梁文福也曾受邀为《星期二特写》的《星洲头家》系列谱写主题歌《头家》（张泛主唱）。说起来， 他和新传媒的缘分由来已久。从电视剧《青春123》、《生活歌手》、《悲欢岁月》等，到台歌《看电视》，对他而言，为电视写歌，与当年新谣时期纯粹抒发自我的方式截然不同。
 
@@ -2998,7 +3096,7 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 因此他懂得，《海岛岁月》呈现的不只是地理上的岛屿，更是一种不同的生活节奏与存在方式。每一座离岛都有自己的历史、生态与角色——有人在岛上生活，有人投身研究、环保与保育，默默维系着海洋的生命力。在梁文福眼中，这些都是珍贵的守护。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_03.jpeg?w=1200&ssl=1&quality=75" alt="（图：梁文福提供）"></div><p align="center"><em>（图：梁文福提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_03.jpeg%3Fitok%3DhlaJ2U_I&q=75" alt="（图：梁文福提供）"></div><p align="center"><em>（图：梁文福提供）</em></p>
 
 作为在岛国长大的文人，梁文福并不把岛视作与世隔绝的孤地，而是被大海拥抱着的一片土地。主题曲的核心歌词便问道：“如果没有大海，岛会是什么？若不经岁月，我又是什么？”
 
@@ -3012,7 +3110,7 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 假设《海·岛·岁月》需要的是一把女声，他会想到歌声带有文艺气息的 黄譓赪 。谈及当年唱过自己作品的黄譓赪，他怀有一份温柔的惦念。曾是新谣中坚分子的她，如今淡出公众视野、过着自己选择的生活，梁文福既尊重，也觉得黄譓赪与离岛有种微妙的相似——虽在本岛之外，却依然是新加坡的一部分；虽不再站在聚光灯下，却依然是新谣时代的一部分，也是大家珍惜的朋友。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_04.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_04.jpeg%3Fitok%3DUi--xkTp&q=75"></div>
 
 如果说梁文福眼中的岛，是大海怀抱里的土地，那么许南盛对岛的感受，则多了一份亲身经历过的距离与归属。
 
@@ -3024,7 +3122,7 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 这正是他理解的主题曲精神：像一声轻柔的呼唤，邀请忙碌的人们暂时抽离，放慢脚步，重新看清身边的人与风景。离岛与本岛只隔着一片海，时间却仿佛慢了下来，让人在离开喧嚣后，重新发现熟悉的一切有多么珍贵。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_05.jpeg?w=1200&ssl=1&quality=75" alt="（图：许南盛提供）"></div><p align="center"><em>（图：许南盛提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_05.jpeg%3Fitok%3D5c42r94h&q=75" alt="（图：许南盛提供）"></div><p align="center"><em>（图：许南盛提供）</em></p>
 
 除了演唱主题曲，许南盛也接下了这个纪录片系列的旁白任务。
 
@@ -3050,9 +3148,9 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 6集《星期二特写：海岛岁月》将在2027年1月5日启播。主题曲《海·岛·岁月》今天（12月18日）9.50am在CAPITAL 958首播。歌曲MV同日起于新传媒8频道、meWATCH、YouTube播出。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/28/20260328_ent_capital958.jpg?w=1200&ssl=1&quality=75" alt="新谣小组“地下铁”有机会再合体？刘瑞政向这位“关键组员”喊话！"></div><p align="center"><em>新谣小组“地下铁”有机会再合体？刘瑞政向这位“关键组员”喊话！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F28%2F20260328_ent_capital958.jpg%3Fitok%3DTriQnfAw&q=75" alt="新谣小组“地下铁”有机会再合体？刘瑞政向这位“关键组员”喊话！"></div><p align="center"><em>新谣小组“地下铁”有机会再合体？刘瑞政向这位“关键组员”喊话！</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261211_ent_tv_tr-tides-of-our-islands_theme-song_03.jpeg?w=1200&ssl=1&quality=75" alt="时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲"></div><p align="center"><em>时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261211_ent_tv_tr-tides-of-our-islands_theme-song_03.jpeg%3Fitok%3D8qvIxhby&q=75" alt="时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲"></div><p align="center"><em>时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲</em></p>
 
 ---
 
@@ -3082,7 +3180,7 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261217_ent_tvhighlights_01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_01.jpg%3Fitok%3DOuSVLA6_&q=75"></div>
 
 微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。
 
@@ -3092,7 +3190,7 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 现已在 Mediacorp Microdrama TikTok 上线；12月24日，星期四，mewatch及 Mediacorp Drama YouTube 上线。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261217_ent_tvhighlights_04.jpg?w=1200&ssl=1&quality=75" alt="（图：Netflix）"></div><p align="center"><em>（图：Netflix）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_04.jpg%3Fitok%3DJXhkBF9h&q=75" alt="（图：Netflix）"></div><p align="center"><em>（图：Netflix）</em></p>
 
 从巴黎街头到意大利浪漫之旅，Netflix人气剧集“Emily in Paris”陪伴观众走过多段精彩的爱情与职场故事，如今将迎来第6季最终篇章！Lily Collins再度回归，Emily不仅将与Gabriel在希腊重逢，Mindy的三角恋、Sylvie的职场挑战也将迎来新发展，加上希腊、摩纳哥等梦幻场景与令人期待的时尚造型。
 
@@ -3102,7 +3200,7 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 12月24日，星期四，Netflix上线。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261217_ent_tvhighlights_02.jpg?w=1200&ssl=1&quality=75" alt="（图：HBO Max）"></div><p align="center"><em>（图：HBO Max）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_02.jpg%3Fitok%3DwrKuGw5O&q=75" alt="（图：HBO Max）"></div><p align="center"><em>（图：HBO Max）</em></p>
 
 HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全球首播，由Dominic McLaughlin饰演“Harry”、Arabella Stanton饰演“Hermione”，以及Alastair Stout饰演“Ron”。
 
@@ -3112,7 +3210,7 @@ HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全�
 
 12月25日，星期五，4pm，HBO频道（Singtel Ch 420；Starhub Ch 601）及HBO Max上线首两集。首两集播出后，剧集将于2027年1月4日至2月8日，每周9am在HBO及HBO Max推出新一集。
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261217_ent_tvhighlights_03.jpg?w=1200&ssl=1&quality=75" alt="（图：Disney+）"></div><p align="center"><em>（图：Disney+）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_03.jpg%3Fitok%3D3Ryi1qWw&q=75" alt="（图：Disney+）"></div><p align="center"><em>（图：Disney+）</em></p>
 
 改编自日本超人气手游的“Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw”，延续首季的好口碑，全新8集故事正式展开，熟悉角色与全新挑战即将登场，带领观众再度踏入充满魔法与阴谋的神秘仙境。
 
@@ -3158,7 +3256,7 @@ HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3D805JfpGM&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_bts_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）韩国天团 BTS（防弹少年团）今天（17日）正式在狮城开唱 ，成员趁着演出前的空档四处趴趴走，从品尝美食到逛街、欣赏艺术展，尽情体验本地风情。继早前有成员被拍到光顾韩国餐馆后，J-Hope和V昨天又被粉丝目击在滨海湾金沙逛街，晚上更与Jungkook一同现身老巴刹吃沙爹，让巧遇偶像的粉丝惊喜不已！
 
@@ -3170,7 +3268,7 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 
 从高雄夜市吃到新加坡老巴刹，BTS成员的巡演之旅可谓美食、观光两不误。继沙爹之后，不知还有哪些狮城美食会成功俘虏他们的味蕾？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg%3Fitok%3DbZWrRJVG&q=75" alt="“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命"></div><p align="center"><em>“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_bts_oggang_chenshucheng_zhuhouren_richardlow.jpg?w=1200&ssl=1&quality=75" alt="“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命"></div><p align="center"><em>“三健客”也是ARMY！陈澍城、刘谦益、朱厚任公开BTS本命</em></p>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/13/20261213_ent_bts-1.jpg?w=1200&ssl=1&quality=75" alt="62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球"></div><p align="center"><em>62场、382万张票、10.6亿新元 BTS“ARIRANG”巡演单场平均收入称霸全球</em></p>
 
@@ -3244,9 +3342,9 @@ ARMY看过来！韩国天团BTS即将在新加坡演出4晚，你的应援装备
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts.jpeg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=1200&ssl=1&quality=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
 ---
 
@@ -3286,7 +3384,7 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ls_bts-_1.jpg%3Fitok%3DKH-dG75n&q=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
 
@@ -3330,9 +3428,9 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_lisa_j_hope_jungkok_01.jpg%3Fitok%3D9xN9e1yF&q=75" alt="Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国"></div><p align="center"><em>Lisa惊喜现身BTS曼谷演唱会！台下害羞捂脸，后台惊喜同框J-Hope、柾国</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts_02_0.jpg%3Fitok%3DbCp45H9j&q=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts_02_0.jpg?w=1200&ssl=1&quality=75" alt="圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空"></div><p align="center"><em>圣淘沙变身BTS主题乐园！ 1500架无人机点亮夜空</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F05%2F20261205_ent_bts.jpeg%3Fitok%3DKcHaPb3w&q=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/05/20261205_ent_bts.jpeg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有"></div><p align="center"><em>BTS“ARIRANG”旗舰快闪店登陆狮城！应援棒、服饰、收藏品应有尽有</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F24%2F20261124_ls_travel_bts_arirang_mandai.jpg%3Fitok%3DnAm3J7Xp&q=75" alt="BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食"></div><p align="center"><em>BTS热潮席卷万态野生动物世界！限定体验打卡、买周边、享美食</em></p>
 
@@ -3349,58 +3447,6 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：BTS、防弹少年团、The Kallang、BTS热浪
-
-
----
-### “Avengers: Doomsday”负评狂洗 导演Joe Russo喊话粉丝：看过再评价
-
-*2026-12-18 07:45｜vibes by 8world*
-
-摘要：Joe Russo在伦敦放映活动回应“Avengers: Doomsday”负评，称作品本来就不是“安全牌”，并呼吁观众先亲自看完再判断，避免剧透。
-
-Joe Russo以“Avengers: Infinity War”当年争议为例，指真正让人记住的作品往往会引发讨论，这次回归也是拍给粉丝看的。
-
-Joe Russo透露“Avengers: Secret Wars”预计3周后开拍；“Avengers: Doomsday”核心探讨的是，人愿意为所爱之人牺牲到什么程度。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_bts-arirang_01.jpg?w=1200&ssl=1&quality=75" alt="BTS“ARIRANG”新加坡站：不负盛名，不负热爱"></div><p align="center"><em>BTS“ARIRANG”新加坡站：不负盛名，不负热爱</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_darren-wang-2.jpg?w=1200&ssl=1&quality=75" alt="王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的"></div><p align="center"><em>王大陆遭疯传判死刑 凌晨发文报平安：我在北京挺好的</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_avengers-doomsday-1.jpg?w=1200&ssl=1&quality=75"></div>
-
-（综合讯）漫威年度巨作“Avengers: Doomsday”上映后评价两极，负评一波一波洗上来，导演Joe Russo在伦敦放映活动上终于开口回应。他没有说负评不成立，只说了一件事：这部电影本来就不是“安全牌”。他喊话粉丝把手机收起来、不要爆雷，你们可以生气、可以争论，但请亲自做出自己的判断，因为这部电影本来就是拍给你们这些粉丝看的。
-
-Joe Russo在活动致词时说，与弟弟两人回归，不是为了拍一部安全牌的电影，观众也不会想看“安全牌”，因为那样的作品不会让人记得好几天、几周甚至好几年。他也提到，2018年“Avengers: Infinity War”上映时，曾有人认为他们“毁了Avengers”；但一年后“Avengers: Endgame”上映，观众仍热烈支持，并迎来故事的戏剧性结局。所以他直喊：“生气吧、争论吧、投入其中”，电影就是为了粉丝而拍。负评先来，判断后到，这种顺序，罗素显然不陌生。
-
-Joe Russo也透露“Avengers: Secret Wars”预计3周后开拍，并称“Avengers: Doomsday”探讨的是“你愿意为所爱的人牺牲到什么程度？”这个问题。换句话说，电影要讲的从来不是安全的东西，而是一个难回答的问题。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ent_therussobrothers.jpg?w=1200&ssl=1&quality=75" alt="“Avengers: Doomsday”重磅登场，导演Russo兄弟公开亲笔信呼吁“别剧透”！"></div><p align="center"><em>“Avengers: Doomsday”重磅登场，导演Russo兄弟公开亲笔信呼吁“别剧透”！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_avengers-doomsday_16.jpg%3Fitok%3DVFyqXnhY&q=75" alt="“Avengers: Doomsday” 毁灭是为了新的开始"></div><p align="center"><em>“Avengers: Doomsday” 毁灭是为了新的开始</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F13%2F20261213_ent_simu-liu-1.jpg%3Fitok%3DYaz_XbNp&q=75" alt="刘思慕宣传“Avengers: Doomsday”不忘发声 沉痛悼念华裔主厨梁杰财：每个人都该有平安回家的权利"></div><p align="center"><em>刘思慕宣传“Avengers: Doomsday”不忘发声 沉痛悼念华裔主厨梁杰财：每个人都该有平安回家的权利</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2F20261113_ent_avengers-doomsday_01.jpg%3Fitok%3D3xT5DLIQ&q=75" alt="“Avengers: Doomsday”4分钟彩蛋抢先看！“Avengers: Endgame”加码版登陆Disney+"></div><p align="center"><em>“Avengers: Doomsday”4分钟彩蛋抢先看！“Avengers: Endgame”加码版登陆Disney+</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75" alt="订阅电邮简报"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75" alt="下载《8视界》应用程序"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75" alt="加入Telegram群组"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：Avengers: Doomsday、Joe Russo
 
 
 ---
@@ -4160,7 +4206,7 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_wicked-culture-2027-1.jpg?w=1200&ssl=1&quality=75" alt="（图：主办方提供）"></div><p align="center"><em>（图：主办方提供）</em></p>
 
@@ -4226,7 +4272,7 @@ Wicked Culture 2027一日票$30，三日票$75，一张票可通行室内外区�
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_mark-zuckerberg-1.jpg?w=1200&ssl=1&quality=75" alt="终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网"></div><p align="center"><em>终于等到儿子！Mark Zuckerberg四度当爸 一句“Welcome baby Leo”闪翻全网</em></p>
 
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_lv-hong-kong-1.jpeg?w=1200&ssl=1&quality=75" alt="（图：商家提供）"></div><p align="center"><em>（图：商家提供）</em></p>
 

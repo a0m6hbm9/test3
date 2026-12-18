@@ -1970,7 +1970,7 @@
 
 文化活动增强旅游目的地吸引力 据越南文化体育与旅游部报告，2026年前11月，越南接待国际游客约达2160万人次，同比增长12.5%，完成全年目标的86.4%；国内游客1.42亿人次，增长8.8%，完成计划的94.6%。旅游总收入预计超过1万亿越盾，同比增长11%，完成既定目标的91.2%。
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/12/1012-8-44-1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/12/1012-8-44-1.png?w=800&ssl=1&quality=70"></div>
 
 越南文化体育与旅游部副部长阮辉勇表示，凭借丰富的文化和自然资源、不断提升的服务质量，越南旅游品牌的国际影响力持续增强。2026年，越南被世界旅游大奖（World Travel Awards）评选为“亚洲最佳旅游目的地和亚洲最佳遗产旅游目的地”，知名美食指南书籍《米其林指南》（Guide Michelin）则遴选出越南193家餐厅。这些优势为越南吸引高消费客群创造了有利条件。 在全国旅游业持续发展的背景下，河内凭借一系列融合文化、遗产资源和大型艺术活动的旅游产品，进一步彰显其吸引力。2026年11月，河内接待游客约302万人次，同比增长17.8%。前11月，接待游客累计达3355万人次，其中国际游客857万人次，国内游客2498万人次；旅游总收入达139.18万亿越盾。 河内市文化体育与旅游局副局长陈忠孝表示，以挖掘遗产价值和城市空间为基础的系列文化、艺术及娱乐活动，是吸引游客的重要动力。11月举办的重点活动包括2026年河内创意设计节、第八届河内国际电影节和2026年河内国际美食文化节等。
 
@@ -2020,7 +2020,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F12%2F1012-8-44-1.png&q=75" alt="越南旅游业力争在2027年实现新突破"></div><p align="center"><em>越南旅游业力争在2027年实现新突破</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F09%2F59-8-22-14.jpg&q=75" alt="越南在韩国大力推进旅游推介与商贸对接"></div><p align="center"><em>越南在韩国大力推进旅游推介与商贸对接</em></p>
+<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/09/59-8-22-14.jpg?w=800&ssl=1&quality=75" alt="越南在韩国大力推进旅游推介与商贸对接"></div><p align="center"><em>越南在韩国大力推进旅游推介与商贸对接</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F08%2F18-8-8-15.jpeg&q=75" alt="越南与马尔代夫合作迎来新机遇"></div><p align="center"><em>越南与马尔代夫合作迎来新机遇</em></p>
 

@@ -958,7 +958,7 @@
 
 *2026-12-12 16:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261207010617-bc1bfa88e3f692ac3d1fa70ab1ea6236-mobile.jpg&q=75" alt="單人自由移動式VR作品《雲在兩千米》於北師美術館展出。（攝影／謝佩穎）"></div><p align="center"><em>單人自由移動式VR作品《雲在兩千米》於北師美術館展出。（攝影／謝佩穎）</em></p>
 
@@ -1576,7 +1576,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 台灣以最密集、最嚴苛的海上賽鴿競翔聞名，卻沒有主管機關與法律規範。動保團體的抗議與賽鴿團體的沉默，多年來如平行線。禁止海上賽鴿公投2024年底被中選會駁回後，此事能有更多對話空間嗎？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75" alt="The Reporter Logo"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241231160921-a89c80eaec2f5373e9afaf65fac156b9-mobile.jpg&q=75"></div>
 

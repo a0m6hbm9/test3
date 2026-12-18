@@ -278,6 +278,10 @@ Reuters et la Presse canadienne. Adaptation en chinois par Donna Chan.
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
+
 政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
 
 
@@ -295,6 +299,8 @@ Reuters et la Presse canadienne. Adaptation en chinois par Donna Chan.
 照片：Reuters / Florence Lo
 
 以加快推動重大項目推進速度為目標的C-39號法案，周三在參議院獲得通過，預計將在年底前正式生效。
+
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
 
 卡尼：其政府所提出影響力最深遠的經濟立法
 
@@ -583,6 +589,10 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 加拿大首都渥太華的議會山莊。 照片：FB/Rechie Valdez
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
 
 
 ---
@@ -895,6 +905,10 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=800&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
+
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
 
 
 ---
@@ -2264,6 +2278,10 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
+
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2674,6 +2692,10 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
+
 
 ---
 ### 以哈戰事
@@ -3060,6 +3082,10 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=800&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
+
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
+
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3145,6 +3171,10 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
 
 
 ---
@@ -3234,6 +3264,10 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 照片：Radio-Canada / WeChat
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
+
 
 ---
 ### 【報道】經濟下行，加拿大藝術家如何面對沖擊？
@@ -3309,6 +3343,10 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 而龍燧洋淡然地說，作為藝術家個人，其實沒有什么其他辦法，很多藝術家也兼做其他職業謀生，包括他自己。
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
 
 
 ---
@@ -3432,6 +3470,10 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
+
 
 ---
 ### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
@@ -3521,6 +3563,10 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 他表示，今年，北美華人健康中心得到了加拿大公共衛生署和約克郡的支持，繼續就華裔老人健康狀況等做出調查和建議。
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
 
 
 ---
@@ -4488,6 +4534,10 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=800&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
+
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
+
 
 ---
 ### 加拿大、巴西與墨西哥合作應對美國貿易攻勢
@@ -5038,13 +5088,133 @@ CBC News, adaptation en chinois par Donna Chan.
 
 
 ---
+### 【報道】四位麥吉爾大學生的獲獎發明：讓失聲病人重新發聲
+
+*2026-12-18 03:18*
+
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=800&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
+
+在獲得Cartesia AI挑戰最佳應用獎之后，無聲之聲團隊合影，郭大年（Frank Guo)）(左二)，Thai Tran（左三），王樂瑄（Austin Wang）（右三）、Evan Liu（右二）合影。 照片：Radio-Canada / Thai Tran 提供/ Silent Voice
+
+在獲得Cartesia AI挑戰最佳應用獎之后，無聲之聲團隊合影，郭大年（Frank Guo)）(左二)，Thai Tran（左三），王樂瑄（Austin Wang）（右三）、Evan Liu（右二）合影。
+
+照片：Radio-Canada / Thai Tran 提供/ Silent Voice
+
+今年十月底，在著名科技馬拉松競賽Cal Hacks上，來自麥吉爾大學的四名亞裔學生用36小時，完成了“無聲之聲，Slient Voice”這個項目。而且，得到了全場第二名的好成績，同時還拿下了 Cartesia 最佳應用獎。
+
+他們把這個發明命名為 無聲之聲 ，利用肌電傳感器（EMG）、實時識別語音，利用聲音克隆，幫助那些失去發聲能力的喉癌患者用自己的原聲實時通話。
+
+四位年輕學生是來自麥吉爾大學電子與計算機工程專業學生。他們分別是王樂瑄（Austin Wong）、Thai Tran、郭大年(Frank Guo )、以及Evan Liu。
+
+本周四，四位發明者中的三位接受了加廣中文的專訪，描述他們的設計，以及36小時內完成設計的緊張過程。
+
+郭大年表示，這個項目的靈感來自他看到的一段Neuralink視頻。那段視頻展示了如何通過手術，讓一位漸凍癥（ALS）患者重新發出聲音，非常感人。
+
+在入選Call Hacks時，他們主要的設想是，在36小時內，能夠借助數碼和工程技術做出一個接近那個效果的發明 —— 當然，病人不用開刀。
+
+在他們自己的網站上，有一段演示視頻。王樂瑄帶著四塊感應器，面對電腦，只需要做出發聲的口型， 就會自動把肌肉和口腔的運動轉化為聲音，傳遞出去。
+
+希望制造可負擔設備，造福更多人 三人介紹說，從比賽結束到現在，除了忙碌功課考試，他們一直在推進下一步的計劃。
+
+Thai Tran介紹說，這些電極本身只需要20加元，非常便宜，希望重點照顧到經濟條件沒那么好的，低收入階層的人群。
+
+目前，他們也同時在完善這項新技術，設想是未來甚至不再需要在臉上貼電極就能實現同樣的功能 —— 只需要通過攝像頭配合面部傳感器來捕捉面部動作即可。
+
+而且，在Cal Hacks上獲獎之后，他們獲得了極大的關注度，很多真正受過全喉切除術影響的人，或者他們的家人，都主動聯系了他們，表達支持，令他們覺得溫暖而鼓舞。
+
+按照他們的統計，全球有近 19 萬人被診斷出患有喉癌，而目前已有超過 50 萬人在沒有聲帶的情況下生活。
+
+Tran介紹說，計劃在1月份開始訪談真正面臨這一困境的患者，然后根據反饋進行產品迭代。同時，我們也在申請政府資助，并向投資人尋求融資。
+
+他還介紹說，在此之后，這款產品更廣泛的愿景是服務于任何需要在不發出聲音的情況下說話的人。比如在圖書館里，你可以無聲地接打電話，諸如此類的應用場景還有很多，用途非常多。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-6.jpg?w=800&ssl=1&quality=75" alt="space"></div><p align="center"><em>space</em></p>
+
+Cal Hacks今年的比賽現場。 照片：Radio-Canada / Thai Tran / Silent Voice Team
+
+照片：Radio-Canada / Thai Tran / Silent Voice Team
+
+Cal Hacks：最著名的科技創造馬拉松 談論起現場比賽的情景，無聲之聲團隊成員依然很興奮。
+
+Cal Hacks是由加州大學伯克利分校（UC Berkeley）主辦的全球大型科技發明馬拉松比賽。核心形式是在36小時內極限組隊開發軟件或硬件原型，并面向硅谷一線科技企業與風投機構進行路演評比。
+
+自2014年開始創辦以來，它在科技領域年輕人中享有盛譽。
+
+今年，這項比賽吸引了來自全球各地近 2,000 名高校開發者現場參與，地點是在舊金山美術館。
+
+郭大年表示，當他們走進巨大的比賽場地，身邊不時出現美國常春藤大學的隊伍。
+
+他形容說，我們看到哈佛、斯坦福、耶魯、麻省理工，有些團隊穿著統一的帶著學校名字的隊服。
+
+他就小聲給隊友們加油，大家穩住，我們可以的。
+
+比賽從晚間7點開始，連續36小時。主辦方在中間準備準備了能量飲料和食品，參賽者還可以自帶睡袋。
+
+王樂瑄回憶說，整個比賽過程中，他從來沒覺得完不成。但他們面臨的技術任務風險非常高。因為他們必須設計自己的定制機器學習模型，然后需要在 GPU 上進行訓練。而模型訓練就需要大概10個小時，但比賽總共只有36個小時。
+
+所以，他們決定在第一晚回酒店睡了大概六個小時，讓模型在后臺訓練。
+
+醒來后發現它居然跑通了！這挺順利的。但如果當時沒跑通，我們就得臨時更換創意、改做別的東西，因為我們根本沒有時間去修復模型再重新訓練。所以風險很大，但好在成功了。
+
+接下來的十幾個小時里，他們需要不斷解決唇讀的準確率問題，實時傳達的速度，如何加入情緒識別等細節。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-team-5.jpg?w=800&ssl=1&quality=75" alt="two men"></div><p align="center"><em>two men</em></p>
+
+現場忙碌中的王樂瑄，左，和郭大年。 照片：Radio-Canada / Thai Tran / Silent Voice Team
+
+郭大年回憶說，有時候我正對著電腦打字，整個人就像慢動作一樣往下倒，Austin 就會喊： 不！Frank，醒醒！ ，然后遞給我一罐能量飲料。
+
+因為太勞累，Thai Tran一度暈倒了，面色慘白，被送去了急診室 —— 兩個小時之后才回來。
+
+到了早上9點，他們提交所有內容：不僅包括項目本身，還得拍一個演示視頻，同時還要準備路演（pitching），也就是現場演講展示。
+
+等到最后的頒獎時刻，四個人累得要睡過去了。
+
+郭大年說，在念到第三名的時候，自己有些失望，想著 好吧 ，然后，聽到了自己隊伍得名字。
+
+他們形容，會場大屏幕上顯示出他們的臉，他們連慶祝的力氣都沒有了，每個人半張著嘴，因為太驚訝。
+
+他們都認為，過程確實非常瘋狂，但即便這么累，它依然是人生中最棒的體驗。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-2.jpg?w=800&ssl=1&quality=75"></div>
+
+Thai Tran在給王樂瑄連接感應器。 照片：Radio-Canada / Thai Tran 提供/ Silent Voice
+
+Thai Tran在給王樂瑄連接感應器。
+
+需要整個社區支持 王樂瑄出生成長在蒙特利爾西島，目前是 在這個團隊中負責SVR-1 肌肉模型開發、多模態讀取器融合、演示發言人
+
+Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項目經理，負責肌電（EMG）硬件設備搭建。
+
+郭大年來自溫哥華，在團隊中負責Cartesia 語音合成、Twilio 通話集成、控制面板開發。
+
+另一位成員Evan Liu 因為正值期末考試而無法接受采訪，而他在團隊的任務是實時唇讀（Auto-AVSR 優化）、Claude 預測模塊開發。
+
+三位學生告訴記者，父母都是移民，也沒有什么工程或是計算機背景，只是放心讓孩子們自己去探索。
+
+采訪結束之際，三位很有禮貌地感謝記者的采訪，并且告訴記者，每次采訪報道之后，都會有更多的機會和愿意幫助我們的人找到我們。這非常關鍵。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-team.jpg?w=800&ssl=1&quality=75" alt="Silent voice"></div><p align="center"><em>Silent voice</em></p>
+
+無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。 照片：Radio-Canada / Thai Tran / Silent Voice Team
+
+無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
+
+
+---
 ### 【評論】最高法就世俗法案裁決 律師：但書條款解讀引發侵蝕少數族裔權利擔憂
 
 *2026-12-01 22:47*
 
 平權會主席陳緯安：歸根結底，我們最擔憂是它帶來的影響，這項法案制造了“二等公民”身份。如果將第 33 條但書條款視為絕對的擋箭牌，少數族裔和宗教群體將再次面臨國家層面合法化歧視的風險。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fbill-21-court-challenge.png&q=75" alt="People take part in a demonstration following a Superior Court ruling on Bill 21, Quebec's secularism law, in Montreal on Tuesday, April 20, 2021."></div><p align="center"><em>People take part in a demonstration following a Superior Court ruling on Bill 21, Quebec's secularism law, in Montreal on Tuesday, April 20, 2021.</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/bill-21-court-challenge.png?w=800&ssl=1&quality=75" alt="People take part in a demonstration following a Superior Court ruling on Bill 21, Quebec's secularism law, in Montreal on Tuesday, April 20, 2021."></div><p align="center"><em>People take part in a demonstration following a Superior Court ruling on Bill 21, Quebec's secularism law, in Montreal on Tuesday, April 20, 2021.</em></p>
 
 2021年四月，蒙特利爾有人聚集，抗議第21號法案，也稱”世俗主義法案“。 照片：(Paul Chiasson/The Canadian Press)
 
@@ -5060,7 +5230,7 @@ CBC News, adaptation en chinois par Donna Chan.
 
 平權會會長陳緯安（Ryan Chan）接受加廣專訪時表示，在最高法院就這項法案辯論時，他曾作為這兩間機構的法律代表在最高法院法官面前陳詞，表達對這一法案侵害少數族裔權益的擔心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fryan-chan.jpg&q=75" alt="a man"></div><p align="center"><em>a man</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/ryan-chan.jpg?w=800&ssl=1&quality=75" alt="a man"></div><p align="center"><em>a man</em></p>
 
 加拿大華裔人權會（CCNC-SJ）會長陳緯安（Ryan Chan)。 照片：Radio-Canada / 本人提供
 
@@ -5084,7 +5254,7 @@ CBC News, adaptation en chinois par Donna Chan.
 
 但它不適用于民主權利（第3–5條）、遷徙與居留權（第6條）、官方語言以及少數族裔語言權利（第16–23條）及性別平等保障（第28條）等條款。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fbill-21.jpg&q=75" alt="Bill 21"></div><p align="center"><em>Bill 21</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/bill-21.jpg?w=800&ssl=1&quality=75" alt="Bill 21"></div><p align="center"><em>Bill 21</em></p>
 
 魁北克省世俗化法禁止的部分宗教服飾。（Radio-Canada） 照片：Radio-Canada
 
@@ -5110,7 +5280,7 @@ CBC News, adaptation en chinois par Donna Chan.
 
 這項審議也涉及但書條款。從理論上講，法院必須遵循既有先例。但最終是否會再次出現意見嚴重分歧的判決，是否有機會對第33條進行重新考量，我們拭目以待。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpaul-st-pierre-plamondon-pspp-45701.JPG&q=75" alt="Paul St-Pierre Plamondon parle en conférence de presse devant deux drapeaux du Québec."></div><p align="center"><em>Paul St-Pierre Plamondon parle en conférence de presse devant deux drapeaux du Québec.</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/paul-st-pierre-plamondon-pspp-45701.JPG?w=800&ssl=1&quality=75" alt="Paul St-Pierre Plamondon parle en conférence de presse devant deux drapeaux du Québec."></div><p align="center"><em>Paul St-Pierre Plamondon parle en conférence de presse devant deux drapeaux du Québec.</em></p>
 
 魁北克省長帕拉蒙東（Paul St-Pierre Plamondon）稱，最高法院針對魁省第21號法案的裁定是”世俗主義的勝利“。 照片：The Canadian Press / Jacques Boissinot
 
@@ -5148,6 +5318,10 @@ CBC News, adaptation en chinois par Donna Chan.
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
+
 
 ---
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
@@ -5156,7 +5330,7 @@ CBC News, adaptation en chinois par Donna Chan.
 
 因為巨大的不確定性，大批申請者再次陷入焦慮。下周六（12月五日），他們將在省移民部抗議，希望省政府盡快恢復這一項目，也呼吁聯邦政府協助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fpeq-may-22-3.JPG&q=75" alt="PEQ May 22"></div><p align="center"><em>PEQ May 22</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/peq-may-22-3.JPG?w=800&ssl=1&quality=75" alt="PEQ May 22"></div><p align="center"><em>PEQ May 22</em></p>
 
 魁北克省政府在6月12日期限前公布了重啟PEQ項目的細則，移民顧問稱，幾家歡樂幾家愁。 照片：Radio-Canada / 憨憨攝影
 
@@ -5178,7 +5352,7 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 
 他擔憂的是，上屆政府已經說明，這一項目恢復至 2028 年為止，那么，還要等待多長時間才能等到第二輪申請？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fyannick-yang.png&q=75" alt="a man"></div><p align="center"><em>a man</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/yannick-yang.png?w=800&ssl=1&quality=75" alt="a man"></div><p align="center"><em>a man</em></p>
 
 加拿大以及魁北克省執牌移民顧問楊峰（Yannick Yang).(本人提供） 照片：Radio-Canada
 
@@ -5204,7 +5378,7 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 
 憨憨表示，魁省的工會和商會很多站在他們一邊，因為他們缺乏勞動力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fassemblee-nationale-assermentations-conseil-des-ministres-pq-sur-la-photo-catherine-gentilcore-le-21-octobre-2026_21102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat0139.jpg&q=75" alt="assnat0139"></div><p align="center"><em>assnat0139</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/transit/16x9/assemblee-nationale-assermentations-conseil-des-ministres-pq-sur-la-photo-catherine-gentilcore-le-21-octobre-2026_21102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat0139.jpg?w=800&ssl=1&quality=75" alt="assnat0139"></div><p align="center"><em>assnat0139</em></p>
 
 魁北克政府的新任移民部長凱瑟琳·讓蒂爾科爾（Catherine Gentilcore）。 照片：Radio-Canada / Sylvain Roy Roussel
 
@@ -5222,11 +5396,15 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 
 他稱，現在最模糊的地方就是政府不承諾什么時候重開，而是說，那是上一屆政府的承諾，這就有點在踢皮球了。如果拖到 2028 年，那很多人就不符合要求了。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpeq-quebec-immigration-etudiants-travailleurs-60418.JPG&q=75" alt="Des personnes tenant des pancartes dans la rue."></div><p align="center"><em>Des personnes tenant des pancartes dans la rue.</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/peq-quebec-immigration-etudiants-travailleurs-60418.JPG?w=800&ssl=1&quality=75" alt="Des personnes tenant des pancartes dans la rue."></div><p align="center"><em>Des personnes tenant des pancartes dans la rue.</em></p>
 
 PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
 
 照片：Radio Canada International / Samir Bendjafer
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=800&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
+
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
 
 
 ---
@@ -5236,7 +5414,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 自1996年的陳水扁，民進黨已經有近三十年沒有主政臺北。“臺北市長選舉結果可能影響臺灣未來政治生態而格外引人注目”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fshen-and-jiang.JPG&q=75" alt="Shen and chiang"></div><p align="center"><em>Shen and chiang</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/shen-and-jiang.JPG?w=800&ssl=1&quality=75" alt="Shen and chiang"></div><p align="center"><em>Shen and chiang</em></p>
 
 2026年臺北市長選舉兩位候選人，國民黨候選人蔣萬安（右）以及民進黨候選人沈伯洋在造勢現場。 照片：Radio-Canada / Yan Liang/RCI/AP Photo/Chiang Ying-ying
 
@@ -5270,7 +5448,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 而即便沈伯洋輸掉了這場選舉，他也是打了一場非常漂亮的選中，他給蔣萬安和國民黨帶來了強勁的挑戰，
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpuma-shen-taiwan-taipei-mayor-maire-election.JPG&q=75" alt="Campaign billboards for Puma Shen, the ruling Democratic Progressive Party's candidate for Taipei mayor, are displayed above a street crossing in Taipei, Taiwan, November 5, 2026. REUTERS/Ann Wang"></div><p align="center"><em>Campaign billboards for Puma Shen, the ruling Democratic Progressive Party's candidate for Taipei mayor, are displayed above a street crossing in Taipei, Taiwan, November 5, 2026. REUTERS/Ann Wang</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/puma-shen-taiwan-taipei-mayor-maire-election.JPG?w=800&ssl=1&quality=75" alt="Campaign billboards for Puma Shen, the ruling Democratic Progressive Party's candidate for Taipei mayor, are displayed above a street crossing in Taipei, Taiwan, November 5, 2026. REUTERS/Ann Wang"></div><p align="center"><em>Campaign billboards for Puma Shen, the ruling Democratic Progressive Party's candidate for Taipei mayor, are displayed above a street crossing in Taipei, Taiwan, November 5, 2026. REUTERS/Ann Wang</em></p>
 
 臺北市長選舉，民眾從巨型沈伯洋競選廣告牌下走過。 照片：Reuters / Ann Wang
 
@@ -5312,11 +5490,15 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 兩位專家一致認為，無論哪位勝出，他們都在臺灣政壇留下了印記，會對臺灣未來產生影響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftaipei-mayor-chiang-wan-an-taiwan-election-maire.JPG&q=75" alt="Taipei Mayor Chiang Wan-an, who is seeking re-election, greets supporters at a morning market during a campaign event in Taipei, Taiwan, November 15, 2026. REUTERS/Ann Wang"></div><p align="center"><em>Taipei Mayor Chiang Wan-an, who is seeking re-election, greets supporters at a morning market during a campaign event in Taipei, Taiwan, November 15, 2026. REUTERS/Ann Wang</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/taipei-mayor-chiang-wan-an-taiwan-election-maire.JPG?w=800&ssl=1&quality=75" alt="Taipei Mayor Chiang Wan-an, who is seeking re-election, greets supporters at a morning market during a campaign event in Taipei, Taiwan, November 15, 2026. REUTERS/Ann Wang"></div><p align="center"><em>Taipei Mayor Chiang Wan-an, who is seeking re-election, greets supporters at a morning market during a campaign event in Taipei, Taiwan, November 15, 2026. REUTERS/Ann Wang</em></p>
 
 國民黨候選人蔣萬安與民眾互動。 照片：Reuters / Ann Wang
 
 照片：Reuters / Ann Wang
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=800&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
+
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
 
 
 ---
@@ -5328,7 +5510,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 專家：我們需要留意，隨著黃仁勛的回歸，他支持的對華芯片銷售是否會繼續；特朗普或許只是借用黃仁勛復職，股市上升，來掩蓋他的政府忽視國家安全的丑聞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-trump-55021.jpg&q=75" alt="President Donald Trump, right, presents the National Medal of Science to Nvidia CEO Jensen Huang during an event at the U.S. Institute of Peace, Thursday, Oct. 8, 2026, in Washington. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump, right, presents the National Medal of Science to Nvidia CEO Jensen Huang during an event at the U.S. Institute of Peace, Thursday, Oct. 8, 2026, in Washington. (AP Photo/Julia Demaree Nikhinson)</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jensen-huang-trump-55021.jpg?w=800&ssl=1&quality=75" alt="President Donald Trump, right, presents the National Medal of Science to Nvidia CEO Jensen Huang during an event at the U.S. Institute of Peace, Thursday, Oct. 8, 2026, in Washington. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump, right, presents the National Medal of Science to Nvidia CEO Jensen Huang during an event at the U.S. Institute of Peace, Thursday, Oct. 8, 2026, in Washington. (AP Photo/Julia Demaree Nikhinson)</em></p>
 
 2026年10月8日，美國總統特朗普向黃仁勛等頒發“國家科學獎章”。 照片：ap photo/julia demaree nikhinson / Julia Demaree Nikhinson
 
@@ -5370,7 +5552,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 實際上，特朗普的做法已經引發美國政壇參眾兩院跨黨派更加激烈的公開批評，指責他沒有意識到國家安全的重要性，并公開干預一家上市公司，涉嫌股市操縱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-nvidia-espionnage-chine-relation-extraconjugale.JPG&q=75" alt="Nvidia CEO Jensen Huang gestures on the day of the Invest in Germany Summit in Berlin, Germany, October 19, 2026. REUTERS/Lisi Niesner"></div><p align="center"><em>Nvidia CEO Jensen Huang gestures on the day of the Invest in Germany Summit in Berlin, Germany, October 19, 2026. REUTERS/Lisi Niesner</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jensen-huang-nvidia-espionnage-chine-relation-extraconjugale.JPG?w=800&ssl=1&quality=75" alt="Nvidia CEO Jensen Huang gestures on the day of the Invest in Germany Summit in Berlin, Germany, October 19, 2026. REUTERS/Lisi Niesner"></div><p align="center"><em>Nvidia CEO Jensen Huang gestures on the day of the Invest in Germany Summit in Berlin, Germany, October 19, 2026. REUTERS/Lisi Niesner</em></p>
 
 一手創辦英偉達公司并擔任CEO三十多年的黃仁勛，過去半個月，經歷離職又復職的戲劇性遭遇。 照片：Reuters / Lisi Niesner
 
@@ -5406,6 +5588,10 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=800&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
+
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
+
 
 ---
 ### 【報道】CARI圣勞倫移民中心：為新移民提供安居的第一站
@@ -5414,7 +5600,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 副總監舒納德：希望新移民們可以了解，當你遇到各類困難時，我們在你們身后，這是一場雙向奔赴，就像一個大家庭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fran-yiqiao-wang-li.jpeg&q=75" alt="two people"></div><p align="center"><em>two people</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/ran-yiqiao-wang-li.jpeg?w=800&ssl=1&quality=75" alt="two people"></div><p align="center"><em>two people</em></p>
 
 CARI圣勞倫移民中心兩位融入顧問，冉夷僑（左）和王麗。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -5448,7 +5634,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 倆人介紹說，每一位融入顧問的專長是不一樣的，遇到個案，大家會相互協助，以達到最好的協助新移民效果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjocelyn-chouinard.jpeg&q=75" alt="a man"></div><p align="center"><em>a man</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jocelyn-chouinard.jpeg?w=800&ssl=1&quality=75" alt="a man"></div><p align="center"><em>a man</em></p>
 
 圣勞倫移民服務中心副總監喬斯林·舒納德( Jocelyn Chouinard) 。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -5478,7 +5664,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 他稱，CARI圣勞倫的獨特之處在于，從創立之初，他們就意識到，不能向所有人提供 一刀切 單一服務，因為各種不同背景的人群有他們不同的實際需求。而且，中心必須踐行現在常說的 公平、多元與包容 （EDI）理念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcari-st-laurent.jpeg&q=75" alt="building"></div><p align="center"><em>building</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/cari-st-laurent.jpeg?w=800&ssl=1&quality=75" alt="building"></div><p align="center"><em>building</em></p>
 
 蒙特利爾最大的新移民服務中心之一，CARI圣勞倫移民接待中心。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -5512,11 +5698,15 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 能夠幫助別人，從中得到快樂和滿足，冉夷僑笑稱，這可能就是網路上說的 用愛發電 吧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsiiq-2026-88686.jpeg&q=75" alt="SIIG2026"></div><p align="center"><em>SIIG2026</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/siiq-2026-88686.jpeg?w=800&ssl=1&quality=75" alt="SIIG2026"></div><p align="center"><em>SIIG2026</em></p>
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。 照片：Radio-Canada / Yan Liang / RCI
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
 
 
 ---
@@ -5526,7 +5716,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 納吉布拉：加中貿易回暖是一個必要的選擇，但它伴隨著許多潛在的陷阱，我們必須妥善應對，而且，前方依然挑戰重重。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcarney-xi-chine-relations.JPG&q=75" alt="Le Premier ministre Mark Carney rencontre le président chinois Xi Jinping à la résidence d'État de Kylin Villa, à Shenzhen, ce mardi 17 novembre 2026."></div><p align="center"><em>Le Premier ministre Mark Carney rencontre le président chinois Xi Jinping à la résidence d'État de Kylin Villa, à Shenzhen, ce mardi 17 novembre 2026.</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/carney-xi-chine-relations.JPG?w=800&ssl=1&quality=75" alt="Le Premier ministre Mark Carney rencontre le président chinois Xi Jinping à la résidence d'État de Kylin Villa, à Shenzhen, ce mardi 17 novembre 2026."></div><p align="center"><em>Le Premier ministre Mark Carney rencontre le président chinois Xi Jinping à la résidence d'État de Kylin Villa, à Shenzhen, ce mardi 17 novembre 2026.</em></p>
 
 星期二（11月17日）加拿大總理卡尼與中國國家主席習近平在深圳會面。 照片：La Presse canadienne / Adrian Wyld
 
@@ -5550,7 +5740,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 數字顯示，過去兩年中，加拿大出口中國產品總值增長了60%，這被視為卡尼恢復與北京關系的直接成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmark-carney-ferdinand-marcos-asean.png&q=75" alt="Prime Minister Mark Carney at si Philippine President Ferdinand Marcos Jr."></div><p align="center"><em>Prime Minister Mark Carney at si Philippine President Ferdinand Marcos Jr.</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mark-carney-ferdinand-marcos-asean.png?w=800&ssl=1&quality=75" alt="Prime Minister Mark Carney at si Philippine President Ferdinand Marcos Jr."></div><p align="center"><em>Prime Minister Mark Carney at si Philippine President Ferdinand Marcos Jr.</em></p>
 
 在抵達中國前，總理馬克卡尼參加了東盟峰會（ASEAN），并與菲律賓簽署了貿易協議。圖為卡尼與菲律賓總統小馬科斯（Ferdinand Marcos Jr. ）在峰會上。 照片：La Presse canadienne / Adrian Wyld
 
@@ -5566,7 +5756,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 但在今天卡尼辦公室聲明中，僅僅提及了與中國的貿易成果，并沒有說明人權、外國干預等議題是否是會談內容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fvina-nadjibulla.png&q=75" alt="Vina Nadjibulla"></div><p align="center"><em>Vina Nadjibulla</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/vina-nadjibulla.png?w=800&ssl=1&quality=1" alt="Vina Nadjibulla"></div><p align="center"><em>Vina Nadjibulla</em></p>
 
 亞太基金會研究副總裁維娜.納吉布拉（Vina Nadjibulla）。 照片：Radio-Canada / APF Canada
 
@@ -5582,7 +5772,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 總理卡尼此前曾明確表示，與中國經濟合作中，不會涉及人工智能、關鍵礦產、國防等領域，因為 安全威脅顯而易見 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fandy-wu-44285.jpg&q=75" alt="卡爾加里加中商會名譽會長、資深建筑工程師武航（Andy Wu)。（本人提供）"></div>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/andy-wu-44285.jpg?w=800&ssl=1&quality=75" alt="卡爾加里加中商會名譽會長、資深建筑工程師武航（Andy Wu)。（本人提供）"></div>
 
 卡爾加里加中商會名譽會長、資深建筑工程師武航（Andy Wu)。（本人提供） 照片：Radio-Canada
 
@@ -5604,13 +5794,17 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 同時，他認為，加拿大和美國那種很親密的，同宗同源、文化價值觀很接近的關系，還真不是一兩個國家元首能夠徹底打破的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fchat-q3-canada-to-china.JPG&q=75" alt="chat"></div><p align="center"><em>chat</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/chat-q3-canada-to-china.JPG?w=800&ssl=1&quality=75" alt="chat"></div><p align="center"><em>chat</em></p>
 
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。 照片：Radio-Canada / Statistics Canada/CBC
 
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。
 
 照片：Radio-Canada / Statistics Canada/CBC
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=800&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
+
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
 
 
 ---
@@ -5620,7 +5814,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 哈珀令人驚喜地以粵語開頭：加拿大道歉。二十年后，負責政府平反人頭稅事務的杰森.肯尼稱，回想那一幕，依然讓我眼睛濕潤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjason-kenney-58402.jpg&q=75" alt="Alberta United Conservative Party Leader Jason Kenney is seen in downtown Vancouver, Monday, March 5 2018. THE CANADIAN PRESS/Jonathan Hayward"></div><p align="center"><em>Alberta United Conservative Party Leader Jason Kenney is seen in downtown Vancouver, Monday, March 5 2018. THE CANADIAN PRESS/Jonathan Hayward</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jason-kenney-58402.jpg?w=800&ssl=1&quality=75" alt="Alberta United Conservative Party Leader Jason Kenney is seen in downtown Vancouver, Monday, March 5 2018. THE CANADIAN PRESS/Jonathan Hayward"></div><p align="center"><em>Alberta United Conservative Party Leader Jason Kenney is seen in downtown Vancouver, Monday, March 5 2018. THE CANADIAN PRESS/Jonathan Hayward</em></p>
 
 哈珀政府時期的政府秘書、多元文化部長杰森,肯尼（Jason Kenney）負責就華裔人頭稅磋商上。平反的社區咨詢與 照片：The Canadian Press / JONATHAN HAYWARD
 
@@ -5690,55 +5884,55 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加拿大人頭稅平反20周年圖片特輯，感謝 姚永安 提供珍貴資料
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1000%2Fv1%2Fici-info%2F1x1%2F060623-ming-pao-56994.JPG&q=75" alt="060623"></div><p align="center"><em>060623</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/060623-ming-pao-56994.JPG?w=800&ssl=1&quality=70" alt="060623"></div><p align="center"><em>060623</em></p>
 
 2006年6月23日的《明報》頭版，報道保守黨總理哈珀在渥太華議會正式就人頭稅向華裔社區道歉，開場使用粵語：加拿大道歉。
 
 照片：Radio-Canada / Gabriel Yiu提供
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1000%2Fv1%2Fici-info%2F1x1%2F051125-china-times.JPG&q=75" alt="051125"></div><p align="center"><em>051125</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/051125-china-times.JPG?w=800&ssl=1&quality=70" alt="051125"></div><p align="center"><em>051125</em></p>
 
 2005年11月25日，《環球華報》頭版，介紹華聯會與平權會在政府解決人頭稅原則性協議的態度迥異。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1000%2Fv1%2Fici-info%2F1x1%2F051127-singtao.JPG&q=75" alt="051127"></div><p align="center"><em>051127</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/051127-singtao.JPG?w=800&ssl=1&quality=70" alt="051127"></div><p align="center"><em>051127</em></p>
 
 2005年11月27日，《星島日報》報道，華裔社區在是否接受政府有關人頭稅原則性協議上立場針鋒相對。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1000%2Fv1%2Fici-info%2F1x1%2F051128-singtao.JPG&q=75" alt="051128"></div><p align="center"><em>051128</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/051128-singtao.JPG?w=800&ssl=1&quality=75" alt="051128"></div><p align="center"><em>051128</em></p>
 
 2005年11月28日，星島日報報道華聯會主持成立的“加拿大華人社區基金”籌備委員會秘密舉行會以，討論如何使用政府撥款。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1000%2Fv1%2Fici-info%2F1x1%2F051119-world-news.JPG&q=75" alt="051119"></div><p align="center"><em>051119</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/051119-world-news.JPG?w=800&ssl=1&quality=75" alt="051119"></div><p align="center"><em>051119</em></p>
 
 2005年11月19日，世界日報報道，在是否接受自由黨馬丁政府的協議上，平權會與華聯會意見分歧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1000%2Fv1%2Fici-info%2F1x1%2F051202-singtao.JPG&q=75" alt="051202"></div><p align="center"><em>051202</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/051202-singtao.JPG?w=800&ssl=1&quality=65" alt="051202"></div><p align="center"><em>051202</em></p>
 
 2005年12月2日，星島日報大篇幅報道平反人頭稅爭議成為大選議題。
 
 照片：Radio-Canada / Gabriel Yiu 提供
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1000%2Fv1%2Fici-info%2F1x1%2F051214-world-news.JPG&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/051214-world-news.JPG?w=800&ssl=1&quality=75"></div>
 
 2005年12月2日，世界日報報道姚永安與陳卓愉辯論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1000%2Fv1%2Fici-info%2F1x1%2F051229-ming-pao.JPG&q=75" alt="051229"></div><p align="center"><em>051229</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/051229-ming-pao.JPG?w=800&ssl=1&quality=75" alt="051229"></div><p align="center"><em>051229</em></p>
 
 2005年12月29日，馬丁就人頭稅問題態度開始轉變。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1000%2Fv1%2Fici-info%2F1x1%2F060106-mingpao.JPG&q=75" alt="060106"></div><p align="center"><em>060106</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/060106-mingpao.JPG?w=800&ssl=1&quality=75" alt="060106"></div><p align="center"><em>060106</em></p>
 
 2006年1月6日，明報報道，馬丁在接受中文傳媒訪問時，對人頭稅表示遺憾。而保守黨也改口。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1000%2Fv1%2Fici-info%2F1x1%2F0622-singtao.JPG&q=75" alt="0622 singtao"></div><p align="center"><em>0622 singtao</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/0622-singtao.JPG?w=800&ssl=1&quality=75" alt="0622 singtao"></div><p align="center"><em>0622 singtao</em></p>
 
 2006年6月22日，星島日報報道總理哈珀正式就人頭稅向華裔社區道歉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1000%2Fv1%2Fici-info%2F1x1%2F060623-world-news.JPG&q=75" alt="0623 world news"></div><p align="center"><em>0623 world news</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/060623-world-news.JPG?w=800&ssl=1&quality=70" alt="0623 world news"></div><p align="center"><em>0623 world news</em></p>
 
 2006年6月23日，《世界日報》報道溫哥華800華裔人士聚集，觀看總理哈珀正式道歉直播，“淚中帶笑”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1000%2Fv1%2Fici-info%2F1x1%2F0623-china-time.JPG&q=70" alt="0623"></div><p align="center"><em>0623</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/0623-china-time.JPG?w=800&ssl=1&quality=65" alt="0623"></div><p align="center"><em>0623</em></p>
 
 2006年6月23日，《環球華報》報道政府就人頭稅正式向華裔社區道歉。
 
@@ -5792,7 +5986,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 但我特別記得，見過一位華裔老奶奶，當時在溫哥華東區士達孔拿（Strathcona）的社區中心，她大概有102歲了。她一句英語都不會說，是一位瘦小滄桑但依然非常硬朗的老人。當我問她，經歷過這一切后，希望得到什么時，她通過臺山話翻譯對我說（笑），大概意思是，她只想要 一根很長的面條 。我理解的意譯就是，她希望能夠吃飽肚子，希望生活安穩。她用的比喻——我想中文里很多表達都和食物有關，對吧？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fredress-headtax-1.jpg&q=75" alt="Amy Go"></div><p align="center"><em>Amy Go</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/redress-headtax-1.jpg?w=800&ssl=1&quality=75" alt="Amy Go"></div><p align="center"><em>Amy Go</em></p>
 
 2006年，聯邦政府宣布就華裔人頭稅道歉平反之際，幾位華裔活動人士留影。前排左一為伍素屏，右一為吳婷婷，中為現任多倫多市長鄒至惠。 照片：Radio-Canada / Submitted by Amy Go
 
@@ -5838,7 +6032,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 后來，他上臺講的時候，發音雖然不算完美，但也足夠好了，對吧？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fstephen-harper-89772.jpg&q=75" alt="Prime Minister Stephen Harper shares a laugh with Chinese head tax survivor James Pon in Ottawa Thursday, June 22, 2006 during a ceremony announcing the government's official apology. Pon is holding the last spike of the Canadian Pacific Railrway that thousands of Chinese immigrants worked on. The head tax was imposed on Chinese immigrants to Canada from 1885 to 1923 and was a considerable hardship at the time.(CP PHOTO/Tom Hanson)"></div><p align="center"><em>Prime Minister Stephen Harper shares a laugh with Chinese head tax survivor James Pon in Ottawa Thursday, June 22, 2006 during a ceremony announcing the government's official apology. Pon is holding the last spike of the Canadian Pacific Railrway that thousands of Chinese immigrants worked on. The head tax was imposed on Chinese immigrants to Canada from 1885 to 1923 and was a considerable hardship at the time.(CP PHOTO/Tom Hanson)</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/stephen-harper-89772.jpg?w=800&ssl=1&quality=75" alt="Prime Minister Stephen Harper shares a laugh with Chinese head tax survivor James Pon in Ottawa Thursday, June 22, 2006 during a ceremony announcing the government's official apology. Pon is holding the last spike of the Canadian Pacific Railrway that thousands of Chinese immigrants worked on. The head tax was imposed on Chinese immigrants to Canada from 1885 to 1923 and was a considerable hardship at the time.(CP PHOTO/Tom Hanson)"></div><p align="center"><em>Prime Minister Stephen Harper shares a laugh with Chinese head tax survivor James Pon in Ottawa Thursday, June 22, 2006 during a ceremony announcing the government's official apology. Pon is holding the last spike of the Canadian Pacific Railrway that thousands of Chinese immigrants worked on. The head tax was imposed on Chinese immigrants to Canada from 1885 to 1923 and was a considerable hardship at the time.(CP PHOTO/Tom Hanson)</em></p>
 
 2006年6月22日，時任總理哈珀在平反人頭稅記者會后，與James PON交談。 照片：The Canadian Press / Tom Hanson
 
@@ -5848,6 +6042,10 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
+
 
 ---
 ### 【專訪】葉銘恒進入加拿大歐洲歌唱大賽選拔終選名單：我有信心
@@ -5856,7 +6054,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 明年，加拿大將首次正式派歌手參加歐歌賽（Eurovision），選拔賽終選名單上的五位音樂人中包括了華裔混血音樂人葉銘恒（Tyler Shaw）。他是否能贏得更多加拿大人的心呢？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ftyler-shaw-91711.jpg&q=75" alt="a singer"></div><p align="center"><em>a singer</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/tyler-shaw-91711.jpg?w=800&ssl=1&quality=75" alt="a singer"></div><p align="center"><em>a singer</em></p>
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）進入加拿大歐洲歌唱大賽（Eurovision）選拔賽終選名單。 照片：Radio-Canada / CBC / Eurovision
 
@@ -5904,7 +6102,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 他提到，韓裔歌手南允道（Eric Nam）是他非常欣賞的歌手。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Feurovision-12503.jpg&q=75" alt="5 people"></div><p align="center"><em>5 people</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/eurovision-12503.jpg?w=800&ssl=1&quality=75" alt="5 people"></div><p align="center"><em>5 people</em></p>
 
 歐洲歌唱大賽加拿大選拔賽終選名單上的五位歌手，從左至右，新不倫瑞克省阿卡迪亞音樂人Josiane (Josiane Comeau), 來自蒙特利爾的R&B音樂人Rêve (Briannah Donolo)、渥太華的另類音樂人Talk (Nicholas Durocher)、葉銘恒、以及魁北克的創作型歌手William Cloutier。 照片：Radio-Canada / CBC / Eurovision
 
@@ -5924,11 +6122,15 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 他說，我必須保持自信，因為如果你自己都不自信，就等于在向世界傳達你并不想爭取這個機會。我抱著這樣的心態：既然你想去，那就當成你一定會去，以那種充沛的能量去前進。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftayler-shaw-2.jpg&q=75" alt="singer"></div><p align="center"><em>singer</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/tayler-shaw-2.jpg?w=800&ssl=1&quality=75" alt="singer"></div><p align="center"><em>singer</em></p>
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。 照片：Radio-Canada / CBC / Eurovision
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=800&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
+
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。
 
 
 ---
@@ -5940,7 +6142,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 老牛：我在這個行業三十多年，當然不希望石油行業沒落。但如果看一個國家的未來，目前投資清潔能源、環保的大方向是對的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Falberta-drilling-rig.JPG&q=75" alt="An oil drilling rig operates surrounded by canola and hay fields near Cremona, Alta., Monday, July 12, 2021. THE CANADIAN PRESS/Jeff McIntosh"></div><p align="center"><em>An oil drilling rig operates surrounded by canola and hay fields near Cremona, Alta., Monday, July 12, 2021. THE CANADIAN PRESS/Jeff McIntosh</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/alberta-drilling-rig.JPG?w=800&ssl=1&quality=75" alt="An oil drilling rig operates surrounded by canola and hay fields near Cremona, Alta., Monday, July 12, 2021. THE CANADIAN PRESS/Jeff McIntosh"></div><p align="center"><em>An oil drilling rig operates surrounded by canola and hay fields near Cremona, Alta., Monday, July 12, 2021. THE CANADIAN PRESS/Jeff McIntosh</em></p>
 
 在艾省克雷莫納（Cremona）附近，一座石油鉆井平臺正在作業，周圍環繞著油菜田和干草地。 照片：The Canadian Press / Jeff McIntosh
 
@@ -5956,7 +6158,7 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 
 他認為，公投能夠舉行，實際上是艾省人這些年來是憋了一肚子火的總爆發，他們對聯邦政府是很不滿的。他們這么大一個省，對國家貢獻這么大，但是在聯邦層面他們的話語權比較弱，對過去多年政府的能源政策也很不滿意，覺得受到了打壓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsteven-nue-2.jpg&q=75" alt="老牛接受本臺專訪。"></div><p align="center"><em>老牛接受本臺專訪。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/steven-nue-2.jpg?w=800&ssl=1&quality=75" alt="老牛接受本臺專訪。"></div><p align="center"><em>老牛接受本臺專訪。</em></p>
 
 老牛接受本臺專訪。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -5982,7 +6184,7 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 
 他們認為，艾伯塔省如果希望繼續以能源業領先的話，是時候考慮多元化生產，包括清潔能源生產，未雨綢繆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falberta-vote.JPG&q=75" alt="Voters at a downtown Edmonton polling station are pictured on Tuesday, Oct. 13, 2016. People were waiting for up to an hour to cast their ballots as the advanced polls for the Alberta referendum opened today. THE CANADIAN PRESS/Jack Farrell"></div><p align="center"><em>Voters at a downtown Edmonton polling station are pictured on Tuesday, Oct. 13, 2016. People were waiting for up to an hour to cast their ballots as the advanced polls for the Alberta referendum opened today. THE CANADIAN PRESS/Jack Farrell</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alberta-vote.JPG?w=800&ssl=1&quality=75" alt="Voters at a downtown Edmonton polling station are pictured on Tuesday, Oct. 13, 2016. People were waiting for up to an hour to cast their ballots as the advanced polls for the Alberta referendum opened today. THE CANADIAN PRESS/Jack Farrell"></div><p align="center"><em>Voters at a downtown Edmonton polling station are pictured on Tuesday, Oct. 13, 2016. People were waiting for up to an hour to cast their ballots as the advanced polls for the Alberta referendum opened today. THE CANADIAN PRESS/Jack Farrell</em></p>
 
 阿爾伯塔公投將在下周一（10月19日）舉行，圖為提前投票的民眾。 照片：The Canadian Press / Jack Farrell
 
@@ -6006,11 +6208,15 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 
 他還認為，75%的艾省人投了留在加拿大，很大一部分人有很直覺的愛國主義，對加拿大人身份的認同和自豪，理性的成分真可能比那25%的人少。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fbook.png&q=75" alt="2008年，老牛出版作品《印第安悲歌》（本人提供）"></div>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/book.png?w=800&ssl=1&quality=75" alt="2008年，老牛出版作品《印第安悲歌》（本人提供）"></div>
 
 2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
 
 2008年，老牛出版作品《印第安悲歌》（本人提供）
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=800&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
 
 
 ---
@@ -6020,7 +6226,7 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 
 侯秉東：作為第四代艾省省民，我很欣慰，艾省人明確拒絕了分裂。石清：我不相信加拿大的政府，但我相信它的民主憲政體制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fessentiels-info%2F16x9%2Falberta-referendum-federalistes.JPG&q=75" alt="Rassemblement de gens qui brandissent des drapeaux du Canada."></div><p align="center"><em>Rassemblement de gens qui brandissent des drapeaux du Canada.</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/essentiels-info/16x9/alberta-referendum-federalistes.JPG?w=800&ssl=1&quality=75" alt="Rassemblement de gens qui brandissent des drapeaux du Canada."></div><p align="center"><em>Rassemblement de gens qui brandissent des drapeaux du Canada.</em></p>
 
 支持留在加拿大的艾伯塔省民在公投結果出來后慶祝。 照片：La Presse canadienne / James Maclennan
 
@@ -6046,7 +6252,7 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 
 本次公投，有近200萬艾省人投票，投票率高達84%。而艾省上一次省選的投票率是60.5% 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjeffrey-rath-separatiste-alberta-referendum.JPG&q=75" alt="Jeffrey Rath, un des organisateurs du mouvement séparatiste en Alberta, parle aux médias après les résultats préliminaires du référendum à Edmonton le 19 octobre 2026."></div><p align="center"><em>Jeffrey Rath, un des organisateurs du mouvement séparatiste en Alberta, parle aux médias après les résultats préliminaires du référendum à Edmonton le 19 octobre 2026.</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jeffrey-rath-separatiste-alberta-referendum.JPG?w=800&ssl=1&quality=75" alt="Jeffrey Rath, un des organisateurs du mouvement séparatiste en Alberta, parle aux médias après les résultats préliminaires du référendum à Edmonton le 19 octobre 2026."></div><p align="center"><em>Jeffrey Rath, un des organisateurs du mouvement séparatiste en Alberta, parle aux médias après les résultats préliminaires du référendum à Edmonton le 19 octobre 2026.</em></p>
 
 主張獨立的艾伯塔繁榮項目（Alberta Prosperity Project）聯合創始人拉斯（Jeffrey Rath）。 照片：Radio-Canada / Kory Siegers
 
@@ -6058,7 +6264,7 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 
 公投前，在紅鹿市居住的石清預測，過半數的艾省人會投票支持舉行獨立公投，但獨立公投本身不會獲得通過。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fjoseph-shi-2.JPEG&q=75" alt="Joseph Shi"></div><p align="center"><em>Joseph Shi</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/joseph-shi-2.JPEG?w=800&ssl=1&quality=65" alt="Joseph Shi"></div><p align="center"><em>Joseph Shi</em></p>
 
 住在艾伯塔省紅鹿市的社區活躍人士石清（Joseph Shi). 照片：Radio-Canada / 本人提供
 
@@ -6094,7 +6300,7 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 
 他估計，黨內的硬核獨立派大約只有十來個百分點。這個數字應該不會對史密斯帶來太大沖擊。但是，史密斯對此也不能掉以輕心，她一方面要跟聯邦政府積極溝通，為阿省爭取更多權益，包括在移民方面有更多自主權；另一方面，她也要安撫黨內決絕獨立派。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fprofessor-houlden.jpeg&q=75" alt="阿爾伯達大學中國研究所名譽所長侯秉東教授(Gordon Houlden）。"></div><p align="center"><em>阿爾伯達大學中國研究所名譽所長侯秉東教授(Gordon Houlden）。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/professor-houlden.jpeg?w=800&ssl=1&quality=75" alt="阿爾伯達大學中國研究所名譽所長侯秉東教授(Gordon Houlden）。"></div><p align="center"><em>阿爾伯達大學中國研究所名譽所長侯秉東教授(Gordon Houlden）。</em></p>
 
 阿爾伯達大學中國研究所名譽所長、政治學教授侯秉東(Gordon Houlden）。 照片：Radio-Canada / submitted by Professor Houlden
 
@@ -6126,7 +6332,7 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 他認為，總理卡尼可以在移民方面做一些事情來撫平艾伯達省及其他地方的情緒，但像參議院改革、允許省份退出聯邦項目同時保留資金等議題，要么不符合聯邦政府的利益，要么在政治上太難達成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fraymond-chang.jpg&q=75" alt="Raymond Chang"></div><p align="center"><em>Raymond Chang</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/raymond-chang.jpg?w=800&ssl=1&quality=75" alt="Raymond Chang"></div><p align="center"><em>Raymond Chang</em></p>
 
 張力文與團隊從今年夏天開始呼吁華人插上加拿大國旗，反對獨立公投，支持留在加拿大。 照片：Radio-Canada / 本人提供
 
@@ -6134,106 +6340,6 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：Radio-Canada / 本人提供
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=800&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
 
----
-### 【報道】香港失明人士陸耀輝獲安省律師資格：為人權努力，回饋加拿大
-
-*2026-10-20 20:51*
-
-陸耀輝：很多人覺得收留我們這些難民，尤其是殘障的難民，會給社會帶來很大負擔。但我覺得，只要給予機會，我們也能回饋社會。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjoy-luk-2.jpeg&q=75" alt="Joy Luk"></div><p align="center"><em>Joy Luk</em></p>
-
-來自香港的失明律師陸耀輝（Joy Luk）在昨天（10月19日）正式獲得加拿大安大略省律師資格。 照片：Radio-Canada / TADC 提供
-
-來自香港的失明律師陸耀輝（Joy Luk）在昨天（10月19日）正式獲得加拿大安大略省律師資格。
-
-照片：Radio-Canada / TADC 提供
-
-周一（10月19日），來自香港的失明人士陸耀輝（Joy Luk）正式取得了在加拿大安大略省執牌的律師資格 — 這距她離開香港還不到五年時間。
-
-在接受加廣中文采訪時，她剛剛結束了律師宣誓儀式回到家中。
-
-她表示，在香港她已經取得了律師資格。但這一次意義格外重大，作為一個難民、少數族裔、一個視障人士，能夠第一次考律師資格就通過，與210多位新律師一起宣誓，有點喜出望外，但也覺得非常自豪。
-
-作為離散港人中的一員，她了解港人遭遇各種艱難，以及心理的困惑，希望自己的例子能給更多人帶來鼓勵。
-
-她幽默表示，很多人覺得前途、生活很黑暗，覺得這個世界很黑暗 —— 你們只是 覺得 黑暗，而她是真正處于黑暗之中，連面前下一步、下一秒是平地還是樓梯都不知道，但都感覺不能放棄。人生當然會有失落沮喪的時候，只要保持著初衷，不放棄，有理想和愿望就嘗試做。做不成，至少也嘗試過了，對吧？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjoy-luk-group.jpg&q=75" alt="Joy luk group"></div><p align="center"><em>Joy luk group</em></p>
-
-視障人士律師陸耀輝（左二）與她的“親友團”在宣誓儀式上。 照片：Radio-Canada / 本人提供
-
-視障人士律師陸耀輝（左二）與她的“親友團”在宣誓儀式上。
-
-照片：Radio-Canada / 本人提供
-
-陸耀輝是香港第一位視障人士律師。2019年 反送中 抗議活動中，時常能夠看到她的身影。
-
-現在回想起，她表示，自己很多精神創傷來自抗議活動的經歷。
-
-視障人士幾乎所有的記憶都是靠聲音，很多聲音，比如救護車的聲音，現在還會令她擔驚受怕，會做噩夢，那些夢境又是沒有畫面的，只有聲音。
-
-2021年，她決定離開生她養她的香港。當年12月，在多倫多支聯會等人權組織協助下抵達加拿大，并申請了政治難民。
-
-她表示，在香港有家人，生活上有工人姐姐做飯。來到這里，從冰天雪地開始，一個人住，又不會做飯，心情真的很失落、很孤獨，不知道怎么面對。
-
-她告訴記者，自己有嚴重的抑郁等癥狀。去年，她甚至因為心理問題住院五個月，到今年二月才出院，那時候離六月份的律師資格兩科考試只有三個月了。
-
-因為安省律師資格考試有時間的限制，三年內必須考取。而且，去年，她已經報名，并繳納了兩千多加幣的考試費用，實在不想浪費。
-
-她形容是開啟了 地獄式 的備考模式，也希望通過備考轉移一下自己的注意力，專注些別的事情。
-
-她介紹，視障人士的律師資格考試是依靠聽力，需要不停地用讀屏軟件聽回考試涵蓋的內容，自己唯有花更多時間，反復去聽，吃飯、去廁所、沖涼都在聽著。有時候，做夢都在聽那些判例，好痛苦，更覺得 昏天黑地 。但法律文本是很復雜的，不真正進入你的腦子是不行的 — 考試最重要是你能不能在腦子里找到那些答案。
-
-她覺得，備考過程中，加拿大的稅法對她尤為困難。普通人一眼能看到的公式，她要聽上五六行才能了解全貌。同時，一些計算的公式、圖表對視障人士是很難的。后來，她需要借助AI，用語音形容那些圖紙。
-
-考試當天，一科大約是160個選擇題，兩科就是320題。陸耀輝連續坐了五、六個小時，聽題目答卷，真的很累，耳朵都聽得嗡嗡響。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ffive-demends-hk.jpg&q=75"></div>
-
-Hong Kong people participate in their annual pro-democracy march to insist their five demands be matched by the government in Hong Kong, Wednesday, Jan. 1, 2020. The five demands include democratic elections for Hong Kong's leader and legislature and a demand for a probe of police behavior during the six months of continuous protests. Placards read, " give demands, not one less"(AP Photo/Vincent Yu)
-
-2020年一月一日，香港民眾上街抗議，提出“五大訴求、缺一不可”。 照片：The Associated Press / Vincent Yu
-
-2020年一月一日，香港民眾上街抗議，提出“五大訴求、缺一不可”。
-
-照片：The Associated Press / Vincent Yu
-
-還是在幼兒園時期，陸耀輝就希望成為一名律師。
-
-她說，小時候，住在香港比較偏遠的地方，有一些迷信的人對她和家人說話很不客氣。
-
-比如，有個人對她媽媽說，你（前世）做了什么惡，還是你女兒做了什么惡，所以，她一生下來就是盲的？
-
-當時只有三、四歲的陸耀輝反駁說，我不知道我和我媽媽（前世）是否做了惡，但我知道，你現在就是在作惡。
-
-因為失明，她從小就覺得，法律很有用，人要學會保護自己，順理成章地一定要利用法律來保護自己，希望社會更加公平。
-
-碰巧，她還看了一部香港劇集，講述律師生涯的，令她心生向往，原來做律師可以這樣，可以爭取得自己應得的東西。
-
-但當時的老師給她潑冷水，說： 你是個盲人，你看不到文件，也看不到證人，你怎么做啊？
-
-她回答說，我不知道，但我只是想一想，想一想也不行嗎？
-
-結果，慢慢地，因為自己喜歡，就朝著這個方向去走了。
-
-她在香港大學修讀法學學士，然后讀了法學專業證書，接著又讀了人權法碩士。最終，在2010年取得了律師資格，創造了香港的歷史。
-
-目前，她已經在多倫多當地一家律師事務所找到一份兼職。
-
-她說，在昨天（19號）之前，我是法律助理，從明天開始，我就是兼職律師了 —— 能夠重新回到熱愛的律師崗位，已經超過了她的預期。
-
-她所在的律所主要是做民事訴訟，不過，以后她的執業范圍可以更廣泛，她對移民法和人權法等都感興趣，希望未來可以做一些人權的工作。而她本身有移民的經歷，希望可以幫助更多有需要的人。
-
-她更表示，今后會不忘初心，繼續在加拿大參與推進香港和中國民主的活動，因為她離開的初衷就是想做更多事，幫助香港，現在，自己享受到了 免于恐懼的自由 ，就要做出回報。
-
-最后，她說，很多人對抗爭可能感到累了、疲憊了，但我們不是因為看到希望才去堅持，而是堅持下去，希望才會到來。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjoy-luk-3.jpg&q=75"></div>
-
-陸耀輝在10月19日，安省律師宣誓典禮上留影。 照片：Radio-Canada / 本人提供
-
-陸耀輝在10月19日，安省律師宣誓典禮上留影。
-
-照片：Radio-Canada / 本人提供
+在黑客馬拉松的36小時比賽里，他們打造出了無聲之聲（Slient Voice）。他們希望未來產品”可負擔、易獲取“，造福更多人；也謙遜表示，“打造出一款好產品、做成一件大事，需要整個社區的支持“。

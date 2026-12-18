@@ -1,8 +1,8 @@
-### 昆州放寬「死火燈」使用規定
+### 多州假期實施雙倍扣分 一地改例加強道路安全
 
 *2026-12-18 13:13*
 
-昆州放寬「死火燈」使用規定，以提高道路安全。 #sbsaudiopodcast #sbscantonese #cantonese
+聖誕新年假期來臨，多地對交通違例實施雙倍扣分。另外，昆州放寬「死火燈」使用規定，以提高道路安全。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---

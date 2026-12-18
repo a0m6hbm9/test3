@@ -1,3 +1,41 @@
+### 调查报告出炉 指警力部署和枪械执照审批存不足
+
+*2026-12-18 10:53｜8world*
+
+摘要：澳洲皇家委员会调查悉尼邦迪海滩枪击案，认为无足够依据认定情报疏漏，但警方部署和枪械执照审批有不足。
+
+报告提出74项建议，包括提升警队应对突发袭击能力，并为刑事情报系统开发数据分析和AI工具。
+
+总理阿尔巴尼斯原则上支持所有建议；枪击案造成16死57伤，嫌犯面对谋杀和恐怖主义等78项控状。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/2026-12-14t065303z_2053932177_rc2h7pa8m23a_rtrmadp_3_australia-crime-bondi.jpg?w=1200&ssl=1&quality=75" alt="民众在本月14日献上献花哀悼遇难者。（图：路透社）"></div>
+
+民众在本月14日献上献花哀悼遇难者。（图：路透社）
+
+澳大利亚皇家委员会调查去年悉尼邦迪海滩枪击案后指出，没有足够依据认定情报工作出现疏漏，但警方在警力部署和枪械执照审批方面存在不足。
+
+《路透社》报道，皇家委员会今天（18日）公布长达1000页的调查报告，指警方在枪械执照审批和公共活动保安方面存在缺失。
+
+委员会提出74项建议，包括要求澳洲各地警队加强应对突发袭击的能力，并优先拨款，为全国刑事情报系统开发先进的数据分析和人工智能工具。
+
+委员会也建议加强警员应对反犹太主义的培训，并投入足够资源，保护犹太社群的宗教场所、学校、文化设施和公共活动，同时加强社区支援工作。
+
+澳洲总理阿尔巴尼斯表示，政府原则上支持委员会提出的所有建议，并将征询犹太社群的意见，制定更全面的应对措施。
+
+阿尔巴尼斯强调，无论反犹太主义源自极左翼、极右翼还是其他极端主义势力，都必须根除。调查报告清楚显示，当局必须采取更多行动，全国上下也必须共同努力。
+
+去年12月14日发生的枪击案造成16人死亡、57人受伤，引发社会要求加强打击反犹太主义的呼声。
+
+澳洲政府今年1月成立皇家委员会，调查这起枪击案。当局指涉嫌干案的一对父子受到极端组织伊斯兰国的影响。目前仍在押的嫌犯面对谋杀和干犯恐怖主义行为等78项控状。
+
+標籤：邦迪海滩枪击案、gun shooting、枪击、Bondi Beach、澳洲
+
+
+---
 ### 白沙住家堆满杂物又遇火患 义工团体吁公众伸援手
 
 *2026-12-18 09:11｜8world*
@@ -12,7 +50,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir%2520ris%2520hdb%2520fire%2520hoarding.jpg%3Fitok%3DK_GDN3OQ&q=75" alt="白沙一个囤积大量杂物的组屋单位，大约两周前发生火患，导致住家不适合居住。（图：Facebook/茂桥中学社动）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/pasir%20ris%20hdb%20fire%20hoarding.jpg?w=1200&ssl=1&quality=75" alt="白沙一个囤积大量杂物的组屋单位，大约两周前发生火患，导致住家不适合居住。（图：Facebook/茂桥中学社动）"></div>
 
 白沙一个囤积大量杂物的组屋单位，大约两周前发生火患，导致住家不适合居住。（图：Facebook/茂桥中学社动）
 
@@ -22,17 +60,17 @@
 
 义工组织说，两周前的火患火势不大，主要波及厨房，但已经导致住家不宜居住。加上屋内囤积大量物品，增加了清理工作的难度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir_ris_hdb_fire_hoarding_6.jpg%3Fitok%3DsCX6VT4R&q=75" alt="住家囤积大量物品。（图：Facebook/茂桥中学社动）"></div><p align="center"><em>住家囤积大量物品。（图：Facebook/茂桥中学社动）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/pasir_ris_hdb_fire_hoarding_6.jpg?w=1200&ssl=1&quality=75" alt="住家囤积大量物品。（图：Facebook/茂桥中学社动）"></div><p align="center"><em>住家囤积大量物品。（图：Facebook/茂桥中学社动）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir_ris_hdb_fire_hoarding_1.jpg%3Fitok%3DqgPp39nm&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/pasir_ris_hdb_fire_hoarding_1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir_ris_hdb_fire_hoarding_5.jpg%3Fitok%3DyWb_A7oe&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/pasir_ris_hdb_fire_hoarding_5.jpg?w=1200&ssl=1&quality=75"></div>
 
 组织上传的多张照片显示 ，屋内堆满大大小小的物品，包括纸箱、生活用品和电器等等。部分杂物几乎已经堆到天花板。
 
 而受火患影响的厨房，天花板和橱柜都被熏黑，部分柜门也已脱落或变形。一些物品也有明显的烧焦痕迹。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fpasir_ris_hdb_fire_hoarding_black_walls.jpg%3Fitok%3D3EiKxwiM&q=75" alt="住家大约两周前发生火患，天花板和墙壁被熏黑。（图：Facebook/茂桥中学社动）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/pasir_ris_hdb_fire_hoarding_black_walls.jpg?w=1200&ssl=1&quality=75" alt="住家大约两周前发生火患，天花板和墙壁被熏黑。（图：Facebook/茂桥中学社动）"></div>
 
 住家大约两周前发生火患，天花板和墙壁被熏黑。（图：Facebook/茂桥中学社动）
 
@@ -60,7 +98,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F08%2Fezgif.com-webp-to-jpg-converter_9.jpg%3Fitok%3De0lkV3cg&q=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/08/ezgif.com-webp-to-jpg-converter_9.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：路透社）"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 胜科工业（Sembcorp Industries）宣布新的发电投资项目和长期购电协议，进一步扩大在新加坡的能源业务，同时支持我国先进制造业和数码产业的发展。其中，新发电项目投资额预计高达25亿新元。 胜科工业今天（18日）发文告宣布，集团持有50%实际股权的联营公司圣诺哥能源（Senoko Energy）将在新加坡经济发展局的支持下，在我国北部现有的发电站增建两台联合循环燃气轮机组（Combined-Cycle Gas Turbine，简称CCGT）。 两台发电机组预计在2030年投入商业运作，并将增加大约1000兆瓦的发电容量。 新增的发电容量将为高耗能行业，尤其是半导体行业提供可靠的电力供应，进一步巩固我国作为先进制造业枢纽的地位。 项目预计由圣诺哥能源自行筹措资金，无需股东额外注资，但仍须获得相关监管部门批准，并满足其他先决条件。
 
@@ -84,7 +122,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_091025.png%3Fitok%3DuuWmEzPF&q=75" alt="安华表示，明年开斋节后随时可能举行大选。（图：星洲日报）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="安华表示，明年开斋节后随时可能举行大选。（图：星洲日报）"></div>
 
 安华表示，明年开斋节后随时可能举行大选。（图：星洲日报）
 
@@ -114,7 +152,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F2026-12-17t164638z_397006420_rc2r9papov7u_rtrmadp_3_canada-singapore.jpg%3Fitok%3DWODY9o83&q=75" alt="卡尼警告，网络攻击可能导致一些城市暂时与外界失联，民众须做好应急准备。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/2026-12-17t164638z_397006420_rc2r9papov7u_rtrmadp_3_canada-singapore.jpg?w=1200&ssl=1&quality=75" alt="卡尼警告，网络攻击可能导致一些城市暂时与外界失联，民众须做好应急准备。（图：路透社）"></div>
 
 卡尼警告，网络攻击可能导致一些城市暂时与外界失联，民众须做好应急准备。（图：路透社）
 
@@ -154,7 +192,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_083351.png%3Fitok%3DJuzNK7mD&q=75" alt="据报道，美国国务院因为面临“潜在的安全事故”，紧急将部分系统下线。（图：路透社）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_083351.png?w=1200&ssl=1&quality=75" alt="据报道，美国国务院因为面临“潜在的安全事故”，紧急将部分系统下线。（图：路透社）"></div>
 
 据报道，美国国务院因为面临“潜在的安全事故”，紧急将部分系统下线。（图：路透社）
 
@@ -167,8 +205,6 @@
 国务院发言人皮戈特（Tommy Pigott）接受福克斯新闻节目访问时说，全球各地都有人在设法入侵每个政府和企业的系统，国务院也一直在适应新的威胁。
 
 如果美国国务院证实被黑客入侵，这将是国务院两个星期内第二次被报道受网络攻击。本月较早时，美国全国广播公司NBC曾报道，美国大使馆使用的一个美国国务院付款工具被入侵。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：安全事故、cyberattack、网络攻击、美国
 
@@ -240,6 +276,8 @@
 
 有媒体认为，布兰奇的言论是特朗普政府阻挡有关法案的策略之一。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：爱泼斯坦风波、Jeffrey Epstein、性丑闻、特朗普、Donald Trump
 
 
@@ -291,8 +329,6 @@
 女巴士车长因提醒男乘客付车资而遭到对方拳打，全国交通工友联合会（NTWU）严厉谴责这起事件，强调绝不容忍任何针对公共交通从业人员的暴力行为。 全国交通工友联合会也在昨天（17日）的Facebook发文中表示，他们对这起事件深感不安。那本来是女车长的平凡工作日，却以疼痛收场。 “这样的行为绝不可接受，也不应被容忍。” 联合会重申，巴士车长尽心为乘客提供服务，确保我国公共交通顺畅运作，理应受到尊重，安全也应得到保障。这是所有劳动者在工作场所都应享有的基本权益。 “我们呼吁所有乘客以耐心、友善和尊重的态度对待交通从业人员。任何不满或意见分歧，都不能成为辱骂他人或施暴的理由。” 《8视界新闻网》早前报道，一名新捷运女车长提醒男乘客支付车资，没想到却遭对方辱骂和袭击，导致眼睛肿胀、牙齿缺了一角。女车长当时没有还手，而是立即联系控制中心寻求协助，警员到场后将涉事男乘客逮捕。 交通部长萧振祥也对此感到气愤，表示绝不容忍任何对公交人员的暴力行为，将对施暴者追究责任。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fsbs_bus_captain.jpeg%3Fitok%3DftMPXWV7&q=75" alt="女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗"></div><p align="center"><em>女车长提醒乘客要付车资 被打到眼肿牙缺送院治疗</em></p>
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：新捷运、新捷运巴士车长、女性巴士车长、公共交通从业员
 
@@ -364,6 +400,8 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 在这之前，黄总理也同加拿大总督阿尔伯进行会晤。总理说两人重申了新加坡和加拿大对国际法、多边主义以及以规则为基础的国际秩序的共同承诺。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：总理黄循财、加拿大总理卡尼、Mark Carney
 
 
@@ -398,11 +436,9 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F28%2Fistock-176060450.jpg%3Fitok%3DT1UGEf7T&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/28/istock-176060450.jpg?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 警方在全岛展开为期两个星期的反诈骗执法行动，共有239人因涉嫌参与诈骗或充当钱骡，正在协助警方调查。调查显示，他们涉及超过649起诈骗案，受害者据报共损失约330万元。 警方今天（17日）发文告说，网络指挥处和七个警署的警员在12月3日至16日展开联合执法行动。共有151名男子和88名女子协助调查，年龄介于16岁至79岁。他们涉嫌欺骗、洗钱或无照提供支付服务。 有关案件主要包括电子商务诈骗、网络钓鱼诈骗、求职诈骗、冒充政府官员诈骗及投资诈骗。 欺骗罪一旦罪成，可被判坐牢最长十年及罚款；洗钱罪一旦罪成，可被判坐牢最长十年、罚款最高50万元，或两者兼施。 无照经营支付服务业务者一旦罪成，可被判罚款最高12万5000元、坐牢最长三年，或两者兼施。 警方指出，诈骗分子、诈骗团伙成员或招募人员将面对至少六下、最多24下的强制鞭刑。 协助诈骗分子清洗诈骗所得、提供手机SIM卡或Singpass登录资料的钱骡，则可能被判最多12下鞭刑。 警方提醒，任何被发现与这类罪案有关的人士都将被追究责任。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：新加坡警察部队、SPF、钱骡、money mules、诈骗、scam
 
@@ -422,7 +458,7 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2021%2F11%2F08%2Fstatecourt8.jpg%3Fitok%3DQuCKJkrk&q=75" alt="一个犯罪集团被指利用移民与关卡局网上更改住址服务的系统漏洞，盗用他人Singpass账户，非法获利近66万4000元，总洗钱金额更高达150万元。（图：CNA/Jeremy Long）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/08/statecourt8.jpg?w=1200&ssl=1&quality=75" alt="一个犯罪集团被指利用移民与关卡局网上更改住址服务的系统漏洞，盗用他人Singpass账户，非法获利近66万4000元，总洗钱金额更高达150万元。（图：CNA/Jeremy Long）"></div>
 
 一个犯罪集团被指利用移民与关卡局网上更改住址服务的系统漏洞，盗用他人Singpass账户，非法获利近66万4000元，总洗钱金额更高达150万元。（图：CNA/Jeremy Long）
 
@@ -494,6 +530,8 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 “如果因为两个星期的测试，结果导致糖尿病的病情变严重，那么谁来负责？”
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：新加坡中央医院、糖尿病患者、榴梿
 
 
@@ -512,7 +550,7 @@ ScamShield昨天（17日）发布诈骗警示指出，骗子在交易过程中�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fstate-court-file_3.jpg%3Fitok%3DU7o8LIoa&q=75" alt="四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/state-court-file_3.jpg?w=1200&ssl=1&quality=75" alt="四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）"></div>
 
 四名新加坡籍男子因涉嫌在为外国人申请签证时作出虚假申报，被控上法庭。（图：档案照）
 
@@ -624,6 +662,8 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 
 今年以来，富国已接待近 1000 万人次的游客，其中包括 240 多万人次的国际游客，旅游收入超过 55 万亿越南盾（约 27 亿 4120 万新元）。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：越南、Vietnam、旅游、马来西亚、Malaysia、车资
 
 
@@ -699,6 +739,8 @@ Daniel Saravanan也被指在2024年1月至2025年9月期间，为外国人申请
 对于提前举行大选的可能性，胡逸山认为，安华政府的任期只剩大约一年，现在举行大选或等到一年后才举行大选，结果其实不会有太大差别。
 
 他预计，来届全国大选，各政党可能选择与志同道合的政党合作，也可能各自上阵，待选举结果出炉后，再以各自赢得的国会议席作为谈判筹码，商讨如何组织下一届联合政府。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：安华、戳穿屋顶、Tebuk Atap、推翻
 
@@ -871,6 +913,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 未遵守社区服务令者，可被罚款2000至1万令吉（约622至3110新元）。
 
 再纳菲特里提醒公众遵守相关法令，切勿轻视在公共场所乱丢垃圾的行为，尤其是随手丢弃烟蒂。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：柔佛、johor、乱丢垃圾、履行、社区服务
 
@@ -1116,6 +1160,8 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 案件引发社会对未成年人涉及暴力罪案应承担多大法律责任的讨论，也引起公众对纽约地铁治安的关注。美国多地及其他地区也有民众举行集会，要求为梁杰财讨回公道。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
+
 標籤：华裔厨师遇袭、15岁少女、released、获释、美国
 
 
@@ -1172,7 +1218,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_234515.png%3Fitok%3DGWA5DiQd&q=75" alt="美国商务部长卢特尼克。（图：路透社）"></div><p align="center"><em>美国商务部长卢特尼克。（图：路透社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_234515.png?w=1200&ssl=1&quality=75" alt="美国商务部长卢特尼克。（图：路透社）"></div><p align="center"><em>美国商务部长卢特尼克。（图：路透社）</em></p>
 
 美国商务部长卢特尼克在参议院接受质询时强调，走私行为难以杜绝，并预料中国籍婚外情对象黄乐很快会被起诉。
 
@@ -1202,7 +1248,7 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb_5.png%3Fitok%3D-JL94xrT&q=75" alt="示意图。（图：共同社）"></div><p align="center"><em>示意图。（图：共同社）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/web_5.png?w=1200&ssl=1&quality=75" alt="示意图。（图：共同社）"></div><p align="center"><em>示意图。（图：共同社）</em></p>
 
 日本东京可能在来临的星期天（ 20 日）迎来今年冬季的首场降雪。
 
@@ -1248,7 +1294,7 @@ Weathernews 警告，从关东甲信地区（ Kanto-Koshin ）到日本东北地
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F17%2F2025-10-17_18h04_46.png%3Fitok%3Dz2n5jSYN&q=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/17/2025-10-17_18h04_46.png?w=1200&ssl=1&quality=75" alt="示意图。（图：iStock）"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 英国政府研拟推出新指引，建议家长不要给 11 岁以下的孩童使用智慧型手机。
 
@@ -1293,38 +1339,6 @@ OpenAI称这是其至今见过技术层面最复杂的骗局；记录显示目�
 <div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
 
 標籤：人工智能、招聘、recruitment
-
-
----
-### 韩国央行职员示威 反对政府可能将央行总部迁出首尔
-
-*2026-12-17 22:33｜8world*
-
-韩国数百名央行职员举行抗议活动，反对政府可能将央行总部迁出首尔。抗议职员今天在总部击鼓、高喊口号，现场也摆满白色花圈。总统李在明领导的政府，计划在2031年之前，将44个政府机构迁往行政城市世宗，以缓解首尔的拥挤情况，推动地方发展。不过央行行长警告，搬迁将损害央行的独立性和国际信誉。工会则表示若政府单方面决定搬迁，他们将发动罢工。
-
-摘要：韩国数百名央行职员抗议政府可能将央行总部迁出首尔。
-
-李在明政府计划2031年前把44个政府机构迁往世宗，以缓解首尔拥挤并推动地方发展。
-
-央行行长警告搬迁将损害央行独立性和国际信誉；工会称若政府单方面决定将罢工。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-韩国数百名央行职员举行抗议活动，反对政府可能将央行总部迁出首尔。
-
-抗议职员今天在总部击鼓、高喊口号，现场也摆满白色花圈。
-
-总统李在明领导的政府，计划在2031年之前，将44个政府机构迁往行政城市世宗，以缓解首尔的拥挤情况，推动地方发展。
-
-不过央行行长警告，搬迁将损害央行的独立性和国际信誉。
-
-工会则表示若政府单方面决定搬迁，他们将发动罢工。
-
-<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
-標籤：抗议活动、韩国央行、首尔、世宗市
 
 
 ---

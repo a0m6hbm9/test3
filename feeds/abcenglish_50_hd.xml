@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T02:31:41+00:00</updated>
+  <updated>2026-12-18T02:48:09+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,15 +11,45 @@
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/new-victorian-coalition-mp-accused-of-grooming-teenagers/107515956</id>
-    <title>New Victorian MP accused of grooming teenagers</title>
+    <id>https://www.abc.net.au/news/2026-12-18/yumbah-aquaculture-dutton-way-abalone-farm-land-sale/107515966</id>
+    <title>Site of controversial proposed abalone farm in Victoria to be sold</title>
+    <updated>2026-12-18T02:48:09+00:00</updated>
+    <author>
+      <name>Laura Mayers</name>
+    </author>
+    <content type="html"><![CDATA[<p>An aquaculture company will sell land earmarked for an abalone farm, a proposal which sparked an eight-year battle with nearby residents.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/yumbah-aquaculture-dutton-way-abalone-farm-land-sale/107515966"/>
+    <summary>An aquaculture company will sell land earmarked for an abalone farm, a proposal which sparked an eight-year battle with nearby residents.</summary>
+    <category term="Regional Development and Planning"/>
+    <category term="Fishing and Aquaculture Industry"/>
+    <published>2026-12-18T02:48:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/homicide-squad-investigate-port-macquarie-man-balcony-fall-death/107511230</id>
+    <title>Coroner refers balcony fall death to unsolved homicide squad</title>
+    <updated>2026-12-18T02:45:46+00:00</updated>
+    <author>
+      <name>Nakita Jager</name>
+    </author>
+    <content type="html"><![CDATA[<p>The NSW Police unsolved homicide team will investigate the death of a Steven Rausch, whose body was found in a garden bed a floor below his Port Macquarie unit.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/homicide-squad-investigate-port-macquarie-man-balcony-fall-death/107511230"/>
+    <summary>The NSW Police unsolved homicide team will investigate the death of a Steven Rausch, whose body was found in a garden bed a floor below his Port Macquarie unit.</summary>
+    <category term="Homicide"/>
+    <category term="Courts"/>
+    <published>2026-12-18T02:45:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/new-victorian-coalition-mp-accused-of-grooming-teenager/107515956</id>
+    <title>New Victorian MP accused of grooming teenager</title>
     <updated>2026-12-18T02:31:41+00:00</updated>
     <author>
       <name>Richard Willingham</name>
     </author>
     <content type="html"><![CDATA[<p>Victoria's new government says it will not comment on allegations of grooming made against a newly elected Liberal MP.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/new-victorian-coalition-mp-accused-of-grooming-teenagers/107515956"/>
+    <link href="https://www.abc.net.au/news/2026-12-18/new-victorian-coalition-mp-accused-of-grooming-teenager/107515956"/>
     <summary>Victoria's new government says it will not comment on allegations of grooming made against a newly elected Liberal MP.</summary>
     <category term="State and Territory Parliament"/>
     <category term="Liberals"/>
@@ -44,7 +74,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/historical-sex-charges-brisbane-doctor/107516756</id>
-    <title>Breaking: Former Brisbane doctor charged with 172 additional sexual assault offences</title>
+    <title>Former Brisbane doctor charged with 172 additional sexual assault offences</title>
     <updated>2026-12-18T02:17:15+00:00</updated>
     <author>
       <name>Eden Gillespie</name>
@@ -135,7 +165,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/house-of-lords-to-be-abolished-in-government-proposal/107515122</id>
-    <title>King Charles makes rare intervention over UK PM's plan to abolish House of Lords</title>
+    <title>King Charles makes rare intervention over UK PM's House of Lords plan</title>
     <updated>2026-12-18T00:47:40+00:00</updated>
     <author>
       <name>Georgie Hewson</name>
@@ -364,38 +394,5 @@
     <category term="Indigenous Australians"/>
     <category term="Government"/>
     <published>2026-12-17T21:21:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/redland-takes-aim-at-ormiston-college-loophole/107508462</id>
-    <title>Loophole enabled school to bulldoze koala trees unchecked, council says</title>
-    <updated>2026-12-17T21:20:15+00:00</updated>
-    <author>
-      <name>Kenji Sato</name>
-    </author>
-    <content type="html"><![CDATA[<p>A legal loophole allowed a private school to bulldoze koala habitat without any government oversight, according to Redland City Council.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/redland-takes-aim-at-ormiston-college-loophole/107508462"/>
-    <summary>A legal loophole allowed a private school to bulldoze koala habitat without any government oversight, according to Redland City Council.</summary>
-    <category term="Environmental Management"/>
-    <category term="Local Government"/>
-    <category term="Urban Development and Planning"/>
-    <category term="Animals"/>
-    <published>2026-12-17T21:20:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/ranger-capture-crocodile-fitzroy-island-attack-cairns/107514534</id>
-    <title>Crocodile captured after Fitzroy Island attack</title>
-    <updated>2026-12-17T21:18:57+00:00</updated>
-    <author>
-      <name>Sharnie Kim, Christopher Testa, and Amanda Cranston</name>
-    </author>
-    <content type="html"><![CDATA[<p>Wildlife officers capture a crocodile that attacked a woman at Fitzroy Island off Cairns, as some visitors raise questions about the adequacy of warnings about a sighting of the reptile earlier that day.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/ranger-capture-crocodile-fitzroy-island-attack-cairns/107514534"/>
-    <summary>Wildlife officers capture a crocodile that attacked a woman at Fitzroy Island off Cairns, as some visitors raise questions about the adequacy of warnings about a sighting of the reptile earlier that day.</summary>
-    <category term="Animal Attacks"/>
-    <category term="Great Barrier Reef"/>
-    <category term="Reptiles"/>
-    <published>2026-12-17T21:18:57+00:00</published>
   </entry>
 </feed>

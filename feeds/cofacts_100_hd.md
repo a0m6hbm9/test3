@@ -1,3 +1,25 @@
+### 我是八位家事移工的雇主！我因為需要人力所以花錢請移工，結果付了各項手續費+勞健保安定基金費，還要包吃包住（都是額外的花費），還要供一座所謂“無薪”的大神在家，然…
+
+*2026-12-18 02:47｜Cofacts 真的假的（社群查核資料）*
+
+我是八位家事移工的雇主！我因為需要人力所以花錢請移工，結果付了各項手續費+勞健保安定基金費，還要包吃包住（都是額外的花費），還要供一座所謂“無薪”的大神在家，然後求助無門！
+
+試問是逼我們這些雇主去死一死還是把要照顧的家人都殺了？
+
+
+---
+### 網路交易金額TWD 2,588.00，認證密碼[502891]於5分鐘內有效，卡號末四碼9999，提醒您勿將密碼提供任何人以防有心人士。
+
+*2026-12-18 02:42｜Cofacts 真的假的（社群查核資料）*
+
+網路交易金額TWD 2,588.00，認證密碼[502891]於5分鐘內有效，卡號末四碼9999，提醒您勿將密碼提供任何人以防有心人士。
+
+若對此筆交易有疑慮請點此連結
+
+以上是詐騙嗎？
+
+
+---
 ### https://www.facebook.com/share/r/19c3A4RDZD/
 
 *2026-12-18 02:26｜Cofacts 真的假的（社群查核資料）*
@@ -2105,19 +2127,3 @@ https://www.facebook.com/share/r/1MAGhGEzKx/?mibextid=wwXIfr
 *2026-12-16 13:54｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/r/1KKti2Qzrn/
-
-
----
-### https://youtube.com/shorts/ZwsYwdKG-To?si=Lo1jXh97DRkIf-ba
-
-*2026-12-16 13:53｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/ZwsYwdKG-To?si=Lo1jXh97DRkIf-ba
-
-
----
-### https://www.threads.com/share/GdIeoRv_S
-
-*2026-12-16 13:52｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/GdIeoRv_S

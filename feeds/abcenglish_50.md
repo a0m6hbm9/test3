@@ -1,4 +1,24 @@
-### New Victorian MP accused of grooming teenagers
+### Site of controversial proposed abalone farm in Victoria to be sold
+
+*2026-12-18 02:48｜Laura Mayers*
+
+An aquaculture company will sell land earmarked for an abalone farm, a proposal which sparked an eight-year battle with nearby residents.
+
+標籤：Regional Development and Planning、Fishing and Aquaculture Industry
+
+
+---
+### Coroner refers balcony fall death to unsolved homicide squad
+
+*2026-12-18 02:45｜Nakita Jager*
+
+The NSW Police unsolved homicide team will investigate the death of a Steven Rausch, whose body was found in a garden bed a floor below his Port Macquarie unit.
+
+標籤：Homicide、Courts
+
+
+---
+### New Victorian MP accused of grooming teenager
 
 *2026-12-18 02:31｜Richard Willingham*
 
@@ -18,7 +38,7 @@ An Adelaide woman "didn't know how to react" when she discovered a snake in her 
 
 
 ---
-### Breaking: Former Brisbane doctor charged with 172 additional sexual assault offences
+### Former Brisbane doctor charged with 172 additional sexual assault offences
 
 *2026-12-18 02:17｜Eden Gillespie*
 
@@ -78,7 +98,7 @@ Police arrested the 35-year-old after her mother was found unresponsive in an Ea
 
 
 ---
-### King Charles makes rare intervention over UK PM's plan to abolish House of Lords
+### King Charles makes rare intervention over UK PM's House of Lords plan
 
 *2026-12-18 00:47｜Georgie Hewson*
 
@@ -225,23 +245,3 @@ One month on, questions remain about how three new electricity towers failed, le
 Three years ago the traditional owners of the world's largest sand island celebrated the restoration of its ancient name, K'gari. Now they're facing it being relegated to parentheses.
 
 標籤：Indigenous Australians、Government
-
-
----
-### Loophole enabled school to bulldoze koala trees unchecked, council says
-
-*2026-12-17 21:20｜Kenji Sato*
-
-A legal loophole allowed a private school to bulldoze koala habitat without any government oversight, according to Redland City Council.
-
-標籤：Environmental Management、Local Government、Urban Development and Planning、Animals
-
-
----
-### Crocodile captured after Fitzroy Island attack
-
-*2026-12-17 21:18｜Sharnie Kim, Christopher Testa, and Amanda Cranston*
-
-Wildlife officers capture a crocodile that attacked a woman at Fitzroy Island off Cairns, as some visitors raise questions about the adequacy of warnings about a sighting of the reptile earlier that day.
-
-標籤：Animal Attacks、Great Barrier Reef、Reptiles

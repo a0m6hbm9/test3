@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-18T02:26:54.740000+00:00</updated>
+  <updated>2026-12-18T02:47:06.680000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,38 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/8tyj27wk094g</id>
+    <title>我是八位家事移工的雇主！我因為需要人力所以花錢請移工，結果付了各項手續費+勞健保安定基金費，還要包吃包住（都是額外的花費），還要供一座所謂“無薪”的大神在家，然…</title>
+    <updated>2026-12-18T02:47:06.680000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>我是八位家事移工的雇主！我因為需要人力所以花錢請移工，結果付了各項手續費+勞健保安定基金費，還要包吃包住（都是額外的花費），還要供一座所謂“無薪”的大神在家，然後求助無門！
+</p>
+<p>試問是逼我們這些雇主去死一死還是把要照顧的家人都殺了？
+</p>]]></content>
+    <link href="https://cofacts.tw/article/8tyj27wk094g"/>
+    <summary>我是八位家事移工的雇主！我因為需要人力所以花錢請移工，結果付了各項手續費+勞健保安定基金費，還要包吃包住（都是額外的花費），還要供一座所謂“無薪”的大神在家，然後求助無門！</summary>
+    <published>2026-12-18T02:47:06.680000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/3c0yyoghqytn3</id>
+    <title>網路交易金額TWD 2,588.00，認證密碼[502891]於5分鐘內有效，卡號末四碼9999，提醒您勿將密碼提供任何人以防有心人士。</title>
+    <updated>2026-12-18T02:42:46.080000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>網路交易金額TWD 2,588.00，認證密碼[502891]於5分鐘內有效，卡號末四碼9999，提醒您勿將密碼提供任何人以防有心人士。
+</p>
+<p>若對此筆交易有疑慮請點此連結
+</p>
+<p>以上是詐騙嗎？
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3c0yyoghqytn3"/>
+    <summary>網路交易金額TWD 2,588.00，認證密碼[502891]於5分鐘內有效，卡號末四碼9999，提醒您勿將密碼提供任何人以防有心人士。</summary>
+    <published>2026-12-18T02:42:46.080000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/18idbqfbvsjw5</id>
     <title>https://www.facebook.com/share/r/19c3A4RDZD/</title>
@@ -2602,31 +2634,5 @@
     <link href="https://cofacts.tw/article/2yvfzbdy9j32b"/>
     <summary>https://www.facebook.com/share/r/1KKti2Qzrn/</summary>
     <published>2026-12-16T13:54:07.479000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1lm8qvr2b22os</id>
-    <title>https://youtube.com/shorts/ZwsYwdKG-To?si=Lo1jXh97DRkIf-ba</title>
-    <updated>2026-12-16T13:53:28.489000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://youtube.com/shorts/ZwsYwdKG-To?si=Lo1jXh97DRkIf-ba
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1lm8qvr2b22os"/>
-    <summary>https://youtube.com/shorts/ZwsYwdKG-To?si=Lo1jXh97DRkIf-ba</summary>
-    <published>2026-12-16T13:53:28.489000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/1wovph58z8h91</id>
-    <title>https://www.threads.com/share/GdIeoRv_S</title>
-    <updated>2026-12-16T13:52:26.733000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>https://www.threads.com/share/GdIeoRv_S
-</p>]]></content>
-    <link href="https://cofacts.tw/article/1wovph58z8h91"/>
-    <summary>https://www.threads.com/share/GdIeoRv_S</summary>
-    <published>2026-12-16T13:52:26.733000+00:00</published>
   </entry>
 </feed>
