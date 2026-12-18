@@ -1,8 +1,8 @@
-### What'll happen with Epstein files after Congress overrides Trump veto?
+### What will happen to Epstein files after Congress overrides Trump veto?
 
 *2026-12-18 19:17*
 
-In a historic vote, the US Congress overturned the president's veto of the Epstein Files Transparence Act II, which has now gone into effect. What's next?
+In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?
 
 標籤：World
 

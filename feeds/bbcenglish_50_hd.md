@@ -16,7 +16,7 @@ Andy Burnham faces a huge challenge to get his Lords plan through - a row with t
 ---
 ### Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'
 
-*2026-12-18 19:08*
+*2026-12-18 20:19*
 
 Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.
 
@@ -24,17 +24,17 @@ Concerns had been raised by relatives about the welfare of the 82-year-old Briti
 ---
 ### Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride
 
-*2026-12-18 19:51*
+*2026-12-18 20:00*
 
 Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.
 
 
 ---
-### Ukraine strikes Russian bridge to Crimea, Russia says
+### Government publishes data on foreign national convictions after legal challenge
 
-*2026-12-18 18:22*
+*2026-12-18 19:55*
 
-Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
+The department warned the data has "considerable limitations" and should not be used to compare offending rates between nationalities.
 
 
 ---
@@ -46,6 +46,14 @@ Polly Weitzman featured in a 1971 clip that has gone viral after the answers she
 
 
 ---
+### Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial
+
+*2026-12-18 19:55*
+
+"We are standing here, not because of hatred but because of love," his cousin told the crowd, which included immigrants and people who'd never met "Jacky".
+
+
+---
 ### Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto
 
 *2026-12-18 02:38*
@@ -54,19 +62,11 @@ Between a fierce rebuke on a Epstein bill and his commerce secretary being grill
 
 
 ---
-### Afghan men jailed for train sex attack on girl, 14
+### Ukraine strikes Russian bridge to Crimea, Russia says
 
-*2026-12-18 18:04*
+*2026-12-18 18:22*
 
-Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.
-
-
----
-### Huge demand for Grand Theft Auto VI drives up shop sales
-
-*2026-12-18 10:28*
-
-Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.
+Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
 
 
 ---
@@ -150,6 +150,22 @@ Chris Brain was convicted of rape and indecent assaults against 11 women in his 
 
 
 ---
+### Fresh talks on future of Chagos Islands set for new year
+
+*2026-12-18 19:50*
+
+Officials from the UK and Mauritius met this week as they seek to find a "diplomatic solution".
+
+
+---
+### Afghan men jailed for train sex attack on girl, 14
+
+*2026-12-18 18:04*
+
+Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.
+
+
+---
 ### Roger becomes first chimp to get pacemaker, sanctuary says
 
 *2026-12-18 15:46*
@@ -166,27 +182,19 @@ The BBC News correspondent underwent a rare bilateral eye evisceration surgery e
 
 
 ---
+### Huge demand for Grand Theft Auto VI drives up shop sales
+
+*2026-12-18 10:28*
+
+Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.
+
+
+---
 ### US man who faced nine execution dates told by judge he can walk free from court
 
 *2026-12-18 14:43*
 
 Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.
-
-
----
-### Superb England take charge of first Test in SA
-
-*2026-12-18 15:48*
-
-England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.
-
-
----
-### Boy detained for 15 years for school murder attempt
-
-*2026-12-18 16:09*
-
-The boy, who is 16, had a hatred of women and was obsessed with killers, his trial hears.
 
 
 ---
@@ -222,14 +230,6 @@ While England's performance on day one of the first Test against South Africa wa
 
 
 ---
-### Why Arsenal spent £850k to make Cushing head coach
-
-*2026-12-18 17:00*
-
-Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.
-
-
----
 ### Nyoni - the teenage midfielder who saved Liverpool a fortune
 
 *2026-12-18 17:19*
@@ -240,9 +240,17 @@ Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own 
 ---
 ### The future is now? Breaking down Netflix's £3.1bn World Cup swoop
 
-*2026-12-18 18:24*
+*2026-12-18 20:14*
 
 BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.
+
+
+---
+### Why Arsenal spent £850k to make Cushing head coach
+
+*2026-12-18 17:00*
+
+Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.
 
 
 ---
@@ -259,11 +267,3 @@ Debutant Henry Coates produces a scintillating display to beat two-time winner P
 *2026-12-18 16:40*
 
 The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.
-
-
----
-### Dujardin secures double triumph in London
-
-*2026-12-18 18:45*
-
-Three-time Olympic champion Charlotte Dujardin makes it two wins in two days as she rides Brave Heart to victory in the dressage World Cup freestyle event at the London International Horse Show.

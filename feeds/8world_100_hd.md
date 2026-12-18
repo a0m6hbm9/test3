@@ -2418,6 +2418,8 @@ BTS的知名度，早已不限于K-pop圈。
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
+
 （综合讯）网络上突然疯传王大陆遭判死刑，消息离谱到不少网友都吓了一跳。面对这波传闻，王大陆今天（18日）1.19am突然在微博发文，简短写下：“我在北京挺好的”，疑似亲自报平安，也被外界解读为间接回应死刑传闻。一句话，没有解释，没有反驳，就是告诉大家人还好好的。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_darren-wang-1.jpg%3Fitok%3DWlC2kOa4&q=75"></div>
@@ -2463,6 +2465,8 @@ BTS的知名度，早已不限于K-pop圈。
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_rong-zishan-2.jpg%3Fitok%3D-Ie3FiP_&q=75"></div>
 
@@ -2708,6 +2712,8 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tiffany-chen-1.jpg%3Fitok%3DrVE-BxTK&q=75"></div>
 
 （综合讯）向华强夫妇为什么没去 霍启山的婚礼 ？这个问题在网上转了好几天，向太终于自己开口了。她前天（16日）在直播中被问及缺席原因，直言自己已经厌倦合照环节：“我对拍照已经厌烦了，就没有去。”她还指婚礼酒会属于流动式社交聚会，并非传统坐席婚宴：“而且他们那个流水席，几千人去，没有坐下来吃的，只是一个酒会。所以我只是远远地祝福他们两个，就不去蹭了。”
@@ -2804,6 +2810,8 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_park-bogum-1.jpg%3Fitok%3DW84sUEUr&q=75"></div>
 
 （综合讯）韩国盖洛普（Gallup Korea）日前公布“2026年最活跃电视演员”调查结果，朴宝剑以11.6%的支持率夺冠，连续2年登顶，同时也是他第三度登上榜首。更特别的是，他今年并没有新剧集推出，却还是把第一名守住了。这项调查于11月12日至12月2日进行，访问全韩国（济州岛除外）1753名13岁以上民众，询问他们今年表现最出色的演员，受访者最多可选出两人。
@@ -2858,6 +2866,8 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_shinee-jonghyun-1.jpg%3Fitok%3DvFXcy4FW&q=75"></div>
 
 （综合讯）9年了，每到12月18日，那个用歌声温暖人心的身影，还是会被想起。SHINee成员钟铉（Jonghyun）于2017年12月18日离世，团体官方社交媒体今天（18日）准时发文，晒出钟铉生前的舞台照。
@@ -2901,6 +2911,8 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_culture_singapore-hainan-hwee-kuan-healthy-happy-sunday.jpeg%3Fitok%3DAxSBo8KH&q=75" alt="（图：李雨函FB、互联网）"></div><p align="center"><em>（图：李雨函FB、互联网）</em></p>
 
@@ -2947,6 +2959,8 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3005,6 +3019,8 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -3082,6 +3098,8 @@ Natureland每年提供超过80万次按摩服务，这次把对顾客偏好的�
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_bts_01.jpg%3Fitok%3D805JfpGM&q=75"></div>
 
 （综合讯）韩国天团 BTS（防弹少年团）今天（17日）正式在狮城开唱 ，成员趁着演出前的空档四处趴趴走，从品尝美食到逛街、欣赏艺术展，尽情体验本地风情。继早前有成员被拍到光顾韩国餐馆后，J-Hope和V昨天又被粉丝目击在滨海湾金沙逛街，晚上更与Jungkook一同现身老巴刹吃沙爹，让巧遇偶像的粉丝惊喜不已！
@@ -3137,6 +3155,8 @@ BTS成员12月14日晚抵达新加坡，将于今晚、19日、20日及22日在�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_bts-official-lightsticks.png%3Fitok%3DAtH-sDVJ&q=75"></div>
 
@@ -3197,6 +3217,8 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3279,6 +3301,8 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3386,6 +3410,8 @@ Stadium Riverside Walk开放“The Kallang Feel Alive Zone”，设有应援练�
 
 我的哥哥是海王微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。冠馨考入哥哥所在的大学后，因冠霆的情债遭混混围堵，幸得建筑系另一位系草刘康盛（杨言饰）出手相救，两人逐渐萌生情愫。然而，冠霆发现康盛的前女友竟是与自己暧昧中的郑依依（吕佳颖饰），怀疑康盛接近妹妹是为了报复自己。冠馨不顾哥哥反对，坚持追求爱情；康盛却在报复过程中动了真情，而依依既想得到冠霆的承诺，又不甘心康盛移情别恋，4人因此陷入错综复杂的情感纠葛。现已在Mediacorp Microdrama TikTok上线；12月24日，星期四，mewatch及Mediacorp Drama YouTube上线。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_01.jpg%3Fitok%3DOuSVLA6_&q=75"></div>
 
 微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。
@@ -3458,6 +3484,8 @@ Dominic McLaughlin、Arabella Stanton和Alastair Stout分别饰演“Harry Potte
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
+
 “麻瓜们”，准备好一起重返魔法世界了吗？
 
 HBO原创剧集“Harry Potter and the Philosopher's Stone”将于12月25日圣诞节全球首播，全新一代魔法“铁三角”也正式亮相。最新曝光的预告片中，3名小演员互动自然又有默契，让不少网友对新版剧集充满期待。
@@ -3516,6 +3544,8 @@ J.Sheon自2017年凭《街巷》崭露头角，随后以《巷子内》《结果
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_jsheon_01.jpg%3Fitok%3DpfnGlSF_&q=75" alt="（图：J.Sheon IG）"></div><p align="center"><em>（图：J.Sheon IG）</em></p>
 
 由滨海艺术中心呈献的第25届华艺节，将于2027年2月19日至28日登场，以10天的精彩节目欢庆农历新年。适逢火羊年，华艺节2027汇聚多位堪称华人艺术界“历代翘楚”（Greatest Of All Time，简称G.O.A.T.）的艺术家，既有观众熟悉的老朋友，也有首次亮相的新面孔，带来戏剧、音乐、舞蹈及传统艺术等多元节目。
@@ -3567,6 +3597,8 @@ J.Sheon于2017年推出首张个人专辑《街巷》，凭借融合R&B、嘻哈
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
@@ -3644,6 +3676,8 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ent_music_three-generations-of-cantopop-legends-who-reigns-supreme_01.jpeg%3Fitok%3DD-rS1IrY&q=75"></div>
@@ -3702,6 +3736,8 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 
 材料：木薯/500g番薯/400g小西米/100g清水/1300ml椰糖/130g盐/半茶匙椰奶/200ml淡奶/200ml做法：1. 木薯去皮，彻底清除外皮及表面的粉红色或紫色部分，切成大小均匀的小块。2. 番薯去皮，切成适中的滚刀块。3. 小西米用清水快速冲洗，沥干备用。4. 锅中加入清水，放入木薯块，开大火煮至沸腾后，转中小火继续煮约20分钟。加入番薯块，继续煮至木薯完全熟透、番薯软糯。5. 将小西米加入锅中，轻轻搅拌，避免西米沉底粘锅。继续煮约10分钟，期间适当搅拌。当西米外层逐渐透明、中心只剩少许白点时，即可关火。盖上锅盖焖约5分钟至西米熟透。6. 加入椰糖，再加入盐，轻轻搅拌，让椰糖完全融化。7. 倒入椰奶，再加入淡奶，轻轻搅拌均匀。转小火加热，让各种味道充分融合，加热至锅边微微冒小泡即可。8. 刚煮好的木薯甜汤可即刻享用。冷吃的话，可放凉后装入密封容器，冷藏保存。享用前加入少许冷开水或冰块调整浓稠度，即可。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261517_ls_food_cassava-and-sweet-potato-sago-dessert-with-coconut-milk-recipe.jpeg%3Fitok%3DbpnFMwFK&q=75" alt="（食谱、图：Mr. Peter Cooking Show FB）"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
@@ -3753,6 +3789,8 @@ MBTI 中的 “F” 人阿哲选了新专辑中的《相似形》： “ 我们�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -3848,6 +3886,8 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ent_matyeung.jpg%3Fitok%3DqpErky0X&q=75" alt="（图：丰六道 FB）"></div><p align="center"><em>（图：丰六道 FB）</em></p>
@@ -3907,6 +3947,8 @@ British Hainan Heritage Kobi Diam 地址：71 Seng Poh Rd, #01-49, Singapore 160
 ---
 
 马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div>
 
 BTS“ARIRANG”新加坡站：不负盛名，不负热爱
 
@@ -3992,6 +4034,8 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 
 ---
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ls_bodysos_never-trusr-your-tongue_on-taste_01.jpg%3Fitok%3D5y6nFc4v&q=75" alt="（图：Pexels）"></div><p align="center"><em>（图：Pexels）</em></p>
@@ -4059,6 +4103,8 @@ A. 拧开盖子直接对嘴喝B. 习惯先找个杯子倒出来
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_gladys-bay-and-marcus-sim-annulled-marriage-1.jpg?w=1200&ssl=1&quality=75" alt="马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友"></div><p align="center"><em>马䲰娗、沈少豐宣布“婚姻无效” 结束夫妻关系，但仍是好友</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 

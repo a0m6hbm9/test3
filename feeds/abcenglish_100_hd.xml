@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T19:30:00+00:00</updated>
+  <updated>2026-12-18T20:14:22+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,33 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/australia-sri-lanka-odi-rained-out-medical-emergency/107519542</id>
+    <title>Australia and Sri Lanka medicos help collapsed groundskeeper at rained-out ODI</title>
+    <updated>2026-12-18T20:14:22+00:00</updated>
+    <content type="html"><![CDATA[<p>A member of the ground staff in Dambulla is assisted by Australia and Sri Lanka team staff after collapsing on the field during a rained-out second ODI.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/australia-sri-lanka-odi-rained-out-medical-emergency/107519542"/>
+    <summary>A member of the ground staff in Dambulla is assisted by Australia and Sri Lanka team staff after collapsing on the field during a rained-out second ODI.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-18T20:14:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/showers-storms-qld-this-weekend-low-chance-tropical-low/107516994</id>
+    <title>Rain cools off Queensland this weekend, uncertainty around tropical low</title>
+    <updated>2026-12-18T20:00:00+00:00</updated>
+    <author>
+      <name>Hannah Walsh</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Bureau of Meteorology says to rethink your beach plans this weekend as most of Queensland can expect scattered showers and storms.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/showers-storms-qld-this-weekend-low-chance-tropical-low/107516994"/>
+    <summary>The Bureau of Meteorology says to rethink your beach plans this weekend as most of Queensland can expect scattered showers and storms.</summary>
+    <category term="Weather"/>
+    <category term="Weather Forecasts"/>
+    <published>2026-12-18T20:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/sales-of-no-or-low-alcohol-wine-increase-christmas/107510606</id>
     <title>Wine drinkers rethink their festive pour as low-alcohol options gain popularity</title>
@@ -90,7 +117,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/nsw-sydney-alan-jones-criminal-court-trial-concludes/107510142</id>
-    <title>Jones feels '100 per cent' as he awaits judgement</title>
+    <title>Judge deliberates Alan Jones ruling as 82-day trial concludes</title>
     <updated>2026-12-18T19:07:58+00:00</updated>
     <author>
       <name>Isobel Roe</name>
@@ -195,21 +222,6 @@
     <published>2026-12-18T18:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050</id>
-    <title>Severe heatwave brewing for southern Australia before Christmas</title>
-    <updated>2026-12-18T18:00:00+00:00</updated>
-    <author>
-      <name>Tom Saunders</name>
-    </author>
-    <content type="html"><![CDATA[<p>Another heatwave is forecast to descend across Australia's southern states in the lead-up to Christmas.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050"/>
-    <summary>Another heatwave is forecast to descend across Australia's southern states in the lead-up to Christmas.</summary>
-    <category term="Weather"/>
-    <category term="Weather Forecasts"/>
-    <published>2026-12-18T18:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-19/antisemitism-royal-commission-survivors-family-react/107519030</id>
     <title>Survivors, families hope royal commission findings steer Australia forward</title>
     <updated>2026-12-18T18:00:00+00:00</updated>
@@ -221,23 +233,6 @@
     <category term="Terrorism"/>
     <category term="Religion"/>
     <category term="Judaism"/>
-    <published>2026-12-18T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/the-interview-shannon-bennett-pressure-cooker/107515304</id>
-    <title>Chef Shannon Bennett says fine dining is an 'easy target'</title>
-    <updated>2026-12-18T18:00:00+00:00</updated>
-    <author>
-      <name>Velvet Winter</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Vue de monde founder upped stumps in Melbourne to start again in Byron Bay, but the journey hasn't been without its bumps.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/the-interview-shannon-bennett-pressure-cooker/107515304"/>
-    <summary>The Vue de monde founder upped stumps in Melbourne to start again in Byron Bay, but the journey hasn't been without its bumps.</summary>
-    <category term="Documentaries"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <category term="Television"/>
-    <category term="Food and Drink"/>
     <published>2026-12-18T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -256,8 +251,24 @@
     <published>2026-12-18T18:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/trump-policies-impact-united-nations/107515246</id>
+    <title>'Disinterest and ignorance' could be the biggest threats to global stability</title>
+    <updated>2026-12-18T18:00:00+00:00</updated>
+    <author>
+      <name>Laura Tingle</name>
+    </author>
+    <content type="html"><![CDATA[<p>After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/trump-policies-impact-united-nations/107515246"/>
+    <summary>After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.</summary>
+    <category term="Nuclear Weapons"/>
+    <category term="International Organisations"/>
+    <category term="World Politics"/>
+    <published>2026-12-18T18:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-19/microsoft-global-cto-ai-risk-to-encryption/107517424</id>
-    <title>Microsoft warns world is 'not ready' if AI breaks encryption safeguards</title>
+    <title>Fears AI will crack encryption prompts urgent warning from Microsoft</title>
     <updated>2026-12-18T18:00:00+00:00</updated>
     <author>
       <name>Cam Wilson</name>
@@ -272,19 +283,35 @@
     <published>2026-12-18T18:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-19/trump-policies-impact-united-nations/107515246</id>
-    <title>'Disinterest and ignorance' could be the biggest threats to global stability</title>
+    <id>https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050</id>
+    <title>Severe heatwave brewing for southern Australia before Christmas</title>
     <updated>2026-12-18T18:00:00+00:00</updated>
     <author>
-      <name>Laura Tingle</name>
+      <name>Tom Saunders</name>
     </author>
-    <content type="html"><![CDATA[<p>After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.
+    <content type="html"><![CDATA[<p>Another heatwave is forecast to descend across Australia's southern states in the lead-up to Christmas.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-19/trump-policies-impact-united-nations/107515246"/>
-    <summary>After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.</summary>
-    <category term="Nuclear Weapons"/>
-    <category term="International Organisations"/>
-    <category term="World Politics"/>
+    <link href="https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050"/>
+    <summary>Another heatwave is forecast to descend across Australia's southern states in the lead-up to Christmas.</summary>
+    <category term="Weather"/>
+    <category term="Weather Forecasts"/>
+    <published>2026-12-18T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/the-interview-shannon-bennett-pressure-cooker/107515304</id>
+    <title>Chef Shannon Bennett on haters, elitism and $10 coffees</title>
+    <updated>2026-12-18T18:00:00+00:00</updated>
+    <author>
+      <name>Velvet Winter</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Vue de monde founder upped stumps in Melbourne to start again in Byron Bay, but the journey hasn't been without its bumps.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/the-interview-shannon-bennett-pressure-cooker/107515304"/>
+    <summary>The Vue de monde founder upped stumps in Melbourne to start again in Byron Bay, but the journey hasn't been without its bumps.</summary>
+    <category term="Documentaries"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Television"/>
+    <category term="Food and Drink"/>
     <published>2026-12-18T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -349,33 +376,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-18T08:34:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/property-group-seeks-buyer-for-david-jones-rundle-mall-store/107518724</id>
-    <title>Landlord seeks to keep Rundle Mall's David Jones store open</title>
-    <updated>2026-12-18T08:10:54+00:00</updated>
-    <content type="html"><![CDATA[<p>Property investor Precision Group says it is hopeful of securing a future for the David Jones outlet in Adelaide's Rundle Mall, which is among stores across the country slated for closure.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/property-group-seeks-buyer-for-david-jones-rundle-mall-store/107518724"/>
-    <summary>Property investor Precision Group says it is hopeful of securing a future for the David Jones outlet in Adelaide's Rundle Mall, which is among stores across the country slated for closure.</summary>
-    <category term="Retail Industry"/>
-    <published>2026-12-18T08:10:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942</id>
-    <title>Nearly 5,000 people affected by AMP Bank cyber attack</title>
-    <updated>2026-12-18T07:58:55+00:00</updated>
-    <author>
-      <name>Nassim Khadem and Yiying Li</name>
-    </author>
-    <content type="html"><![CDATA[<p>Financial services giant AMP Bank is the latest victim of Australian businesses targeted by cybercriminals, with the data of nearly 5,000 people leaked.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942"/>
-    <summary>Financial services giant AMP Bank is the latest victim of Australian businesses targeted by cybercriminals, with the data of nearly 5,000 people leaked.</summary>
-    <category term="Cyber Security"/>
-    <category term="Banking"/>
-    <category term="Credit and Lending"/>
-    <category term="Consumer Protection"/>
-    <published>2026-12-18T07:58:55+00:00</published>
   </entry>
 </feed>

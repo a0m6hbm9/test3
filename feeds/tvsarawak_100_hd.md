@@ -248,33 +248,35 @@ Operasi turut mendapat bantuan lima anggota polis dan dua petugas KKM.
 
 
 ---
-### Tiga wanita Bangladesh diselamatkan selepas dikurung, dipaksa melacur
+### Sarawak tambah zon waktu solat kepada 12 mulai 1 Januari
 
-*2026-12-17 23:40｜TVS*
+*2026-12-18 07:48｜更新：2026-12-18 07:57｜Connie Grace*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-07.33.50.jpeg&q=75"></div>
+KUCHING, 18 Dis: Sarawak akan melaksanakan pembahagian 12 zon waktu solat berkuat kuasa 1 Januari 2027, berbanding sembilan zon ketika ini, bagi memastikan ketepatan waktu solat berdasarkan kedudukan geografi dan ketinggian sesuatu kawasan.
 
-JOHOR BAHRU, 18 Dis: Tiga wanita warga Bangladesh yang ditawarkan pekerjaan sebagai pembantu rumah di Malaysia diselamatkan selepas dipercayai menjadi mangsa sindiket pemerdagangan orang yang memaksa mereka menjalankan kegiatan pelacuran.
+Yang Dipertua Majlis Islam Sarawak (MIS), Datuk Misnu Taha berkata, ketetapan itu dibuat susulan keputusan Mesyuarat Jawatankuasa Fatwa Sarawak pada 6 Mei lalu dan Mesyuarat Majlis Islam Sarawak pada 22 September lalu.
 
-Mangsa berusia antara 19 hingga 32 tahun itu diselamatkan dalam operasi Jabatan Siasatan Jenayah (JSJ) Kontinjen Johor yang turut membawa kepada penahanan empat lelaki warga Bangladesh berusia antara 28 hingga 38 tahun.
+“Berdasarkan keputusan Mesyuarat Jawatankuasa Fatwa Sarawak Bilangan 46 pada 6 Mei 2026 dan Mesyuarat Majlis Islam Sarawak Bilangan 2 Tahun 2026 pada 22 September 2026, dimaklumkan bahawa zon waktu solat baharu negeri Sarawak akan berkuat kuasa pada 1 Januari 2027,” katanya ketika mengumumkan pelaksanaan zon waktu solat baharu Sarawak, di sini, hari ini.
 
-Ketua Polis Johor, Datuk Ab Rahaman Arsad berkata, siasatan mendapati sindiket berkenaan memperdaya mangsa dengan tawaran pekerjaan sebagai pembantu rumah, selain menguruskan dokumen perjalanan dan tiket penerbangan mereka ke Malaysia.
+Misnu berkata, orang ramai diminta menyemak zon dan jadual waktu solat terkini bagi kawasan masing-masing menerusi laman web rasmi Jabatan Mufti Sarawak.
 
-“Bagaimanapun, sebaik tiba di negara ini, kesemua mangsa dibawa ke sebuah rumah di kawasan ladang ternakan sebelum dikurung dan dipaksa melacur,” katanya dalam kenyataan semalam.
+Pengurusan masjid dan surau di seluruh Sarawak turut diminta menyebarkan maklumat mengenai perubahan itu kepada ahli kariah masing-masing, manakala penerbit bahan bercetak serta penyedia kandungan digital perlu mengemas kini jadual waktu solat selaras dengan ketetapan baharu berkenaan.
 
-Beliau berkata, polis turut merampas 34 keping kondom, lapan telefon bimbit pelbagai jenama, tujuh pasport dan wang tunai RM1,440.
+Orang ramai yang memerlukan maklumat lanjut boleh menghubungi Bahagian Falak, Jabatan Mufti Sarawak menerusi talian 082-507 155.
 
-Ab Rahaman berkata, kertas siasatan telah dilengkapkan dan dirujuk kepada Pejabat Timbalan Pendakwa Raya Negeri Johor sebelum arahan pertuduhan dikeluarkan.
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261218-ZONWAKTUSOLATSARAWAK.jpg?w=1200&ssl=1&quality=75"></div>
 
-Menurutnya, keempat-empat suspek akan didakwa mengikut Seksyen 12 Akta Antipemerdagangan Orang dan Antipenyeludupan Migran 2007 (ATIPSOM).
+Sementara itu, Mufti Sarawak, Datu Khalidi Ibrahim berkata, penambahan tiga zon waktu solat itu mengambil kira keluasan geografi Sarawak serta perbezaan ketinggian antara kawasan.
 
-“Dua daripada suspek turut berdepan pertuduhan tambahan mengikut Seksyen 15(1)(c) Akta Imigresen 1959/63, manakala seorang lagi menghadapi pertuduhan tambahan mengikut Seksyen 6(1)(c) akta yang sama.
+Katanya, zon sedia ada, khususnya zon satu, dua dan tiga, meliputi kawasan terlalu luas sehingga perbezaan waktu antara lokasi paling barat dengan paling timur melebihi had empat minit yang ditetapkan di peringkat kebangsaan.
 
-“Kesemua suspek dihadapkan ke Mahkamah Sesyen Pengerang hari ini bagi menghadapi pertuduhan berkenaan,” katanya.
+“Perbezaan waktu di sesetengah kawasan boleh mencecah antara lapan hingga 12 minit. Faktor kedua pula melibatkan altitud atau ketinggian sesuatu tempat, seperti di kawasan Bario dan Ba’kelalan,” katanya.
 
-Dalam pada itu, Ab Rahaman berkata, polis akan terus mempergiat usaha membanteras kegiatan pemerdagangan orang dan mengambil tindakan terhadap semua pihak yang terbabit, termasuk mereka yang bersubahat atau membantu kegiatan berkenaan.
+Beliau berkata, kedua-dua kawasan berkenaan kini diletakkan dalam zon khusus berikutan faktor ketinggian yang turut mempengaruhi pengiraan waktu solat.
 
-Beliau turut menasihatkan orang ramai supaya menyemak kesahihan tawaran pekerjaan, khususnya di luar negara, bagi mengelakkan diri daripada menjadi mangsa eksploitasi.- TVS
+Bagaimanapun, katanya, pelaksanaan pembahagian zon baharu itu tidak membabitkan perubahan waktu solat di seluruh Sarawak.
+
+“Waktu solat tidak berubah secara keseluruhan. Hanya zon-zon yang terlibat dengan penetapan semula sahaja akan mengalami perubahan waktu solat,” katanya.
 
 
 ---

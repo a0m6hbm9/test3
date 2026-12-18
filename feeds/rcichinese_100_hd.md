@@ -74,7 +74,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-team-22161.jpg&q=75" alt="a group"></div><p align="center"><em>a group</em></p>
 
-”我相信，亞裔與非裔社區有共同的目標，在反對暴力、維護治安、及反對族群撕裂上達成了共識，但如何達到這個目標，方式各有不同“
+政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
 
 
 ---
@@ -190,7 +190,9 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
 
-”我相信，亞裔與非裔社區有共同的目標，在反對暴力、維護治安、及反對族群撕裂上達成了共識，但如何達到這個目標，方式各有不同“
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
+
+政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
 
 
 ---
@@ -378,157 +380,113 @@ Reuters et la Presse canadienne. Adaptation en chinois par Donna Chan.
 
 
 ---
-### 【評論】夏明：聲援梁杰財，爭取普世價值，避免“族裔中心”思維
+### 大型網絡攻擊危機日增，聯邦政府推出應急清單
 
-*2026-12-16 00:04*
+*2026-12-16 19:43*
 
-”我相信，亞裔與非裔社區有共同的目標，在反對暴力、維護治安、及反對族群撕裂上達成了共識，但如何達到這個目標，方式各有不同“
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/gouvernement-federal-drapeau-canada-fonctionnaires.jpg?w=1200&ssl=1&quality=75" alt="加拿大國旗。"></div><p align="center"><em>加拿大國旗。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
+聯邦政府近日發布了應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。 照片：La Presse canadienne / Sean Kilpatrick
 
-蒙特利爾聲援梁杰財游行中，一名女生手持“為梁杰財討回公道的牌子”。 照片：Radio-Canada / Yan Liang / RCI
+聯邦政府近日發布了應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。
 
-蒙特利爾聲援梁杰財游行中，一名女生手持“為梁杰財討回公道的牌子”。
+照片：La Presse canadienne / Sean Kilpatrick
 
-照片：Radio-Canada / Yan Liang / RCI
+隨著人工智能（AI）驅動的網絡攻擊日益頻繁，聯邦政府發布了旨在保護政府網絡和關鍵基礎設施的新版網絡行動計劃，并同步推出應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。
 
-上周六（12月12日），全球至少85個城市舉行了聲援紐約被毆致死的廚師梁杰財（Jacky Liang)集會，提出為他討回公道、反亞裔歧視、呼吁注重公眾安全等訴求。
+應急清單幫助各家庭應對銀行、通信、公用事業及其他基本服務可能出現的中斷：
 
-三名青少年在紐約地鐵襲擊梁杰財，導致42歲的他在昏迷九天后于12月4日死亡。
+就 應急現金 的金額是多少，財務專家指數字各人不同。
 
-紐約城市大學政治學教授夏明接受加廣中文采訪時表示，自己就在紐約上班，時常坐地鐵 —— 因為它快速方便，是普通市民最可行的通勤選擇。
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-premiere/16x9/finances-personnelles-faillites-billets-argent-budget-main-generique-tum-10-11-23.jpg?w=1200&ssl=1&quality=75" alt="手上拿著紙幣。"></div><p align="center"><em>手上拿著紙幣。</em></p>
 
-他表示，梁杰財2022年來到紐約，一直勤懇工作，卻遭如此飛來橫禍，非常令人痛心。人們為他發聲是希望案件得到公正審理，改善紐約的地鐵環境和安全。
+安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力。 照片：Radio-Canada / Jean-François Fortier
 
-他提醒大家，紐約是一個大熔爐，多族裔移民社區生活在一起，一起為共同的目標努力，才符合所有人的利益。
+安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力。
 
-（12月12日，蒙特利爾聲援梁杰財游行，吸引大批民眾）
+照片：Radio-Canada / Jean-François Fortier
 
-夏明認為，在梁杰財遇害事件發生后，社交媒體上迅速出現不少歧視非洲裔群體的發言 —— 這需要我們每個人明辨是非，在任何族裔里，種族主義的、暴力犯罪的都是少數，這樣把兩個少數族裔對立是非常不可取的。
+安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力，直到管理個人財務的關鍵系統恢復正常，因此每人皆不盡相同。
 
-他還舉例說，前不久，在日本，發生了一名中國留學生把日本19歲女生簗瀨遙被推下鐵軌，致其被火車撞死的慘劇。如果有日本人宣揚，所有中國人都是暴力份子，中國人會怎么想？
+政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
 
-目前，紐約檢方的梁杰財遇害案的起訴書中，沒有涉及種族仇恨。而從流傳出的各種信息中，也沒有指向種族仇恨。
+滑鐵盧大學（University of Waterloo）政治學教授亨斯特拉（Daniel Henstra）表示： 政府發布這項建議的原因，是因為政府沒有能力在第一時間迅速觸達每個人，因此三天是在外部援助到達前的最短自持時間。
 
-上周，布魯克林最高法院一名法官裁定，案中年紀最大的被告、17歲的加迪斯特（Naizaya Gaddist） 應以成年人接受審判。
+亨斯特拉建議在家里存放最高100元的現金以備不時之需： 即便我說的只是100元……但在生活成本高企的危機之中，這對部分家庭來說，與額外囤積食物都會有些吃力。
 
-他稱，檢方已出示足夠證據表明加迪斯特對梁杰財造成了嚴重身體傷害，其案件不應移交家庭法院按兒童標準審理。 隨后，大陪審團以二級謀殺罪和過失殺人罪等起訴了加迪斯特。
+更重要的建議是，務必確保這些現金都是小面額的。因為你得設想一下去本地商店買東西的場景：當時商家正試圖改用現金交易，他們手頭不會有太多現鈔來為你找零大面額紙幣。
 
-本周一，加迪斯特的代表律師在法庭辯稱，他對于13項指控完全不認罪。
+利維表示，最新的指引引發了廣泛擔憂，但如果這種擔憂能讓民眾變得更加謹慎、為這類突發狀況做好準備，這并不是一件壞事。
 
-案發時12歲，但現在已滿13歲的另一名被告目前在布魯克林家庭法院面臨二級謀殺和非預謀殺人指控。
+除了實用指引外，政府還于周二發布計劃，旨在加強聯邦網絡防御、保護關鍵基礎設施、促進全國范圍內的協作，并幫助加拿大民眾提升應對數字服務中斷的能力。
 
-第三名被告是一名15歲女孩，她被控企圖襲擊和威脅。周一下午，她在布魯克林家庭法院出庭時，法官駁回了其律師的保釋請求。她預計將于周四再次出庭，評估是否符合了保釋條件。
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/gary-anandasangaree-nathalie-provost.JPG?w=1200&ssl=1&quality=75" alt="公共安全部長阿南達桑加里（Gary Anandasangaree）。"></div>
 
-有法律分析人士稱，針對青少年的刑事犯罪，紐約強調保護未成年人身份，但針對特定嚴重暴力罪行仍保留重罪追責與較高刑期，屬于發達國家中比較嚴苛的了。紐約曾有將16歲犯罪青少年以成年人來審判的先例。
+公共安全部長阿南達桑加里（Gary Anandasangaree）。 照片：La Presse canadienne / Adrian Wyld
 
-避免 族裔中心 思維 夏明教授表示，聲援梁杰財的抗議游行中，人們打出旗幟鮮明的口號，要爭取安全的公共空間，維護地鐵安全 —— 這是每個紐約人都關注的，這就是普世價值。
+公共安全部長阿南達桑加里（Gary Anandasangaree）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fxia-ming.JPG&q=75" alt="xia ming"></div><p align="center"><em>xia ming</em></p>
+照片：La Presse canadienne / Adrian Wyld
 
-紐約城市大學政治學教授夏明在臺灣觀選。 照片：Radio-Canada / submitted by Xia Ming
+公共安全部長阿南達桑加里（Gary Anandasangaree）周二介紹政府網絡防御計劃時表示： 我們今天要告訴加拿大民眾的是，這些威脅不僅針對加拿大，也正席卷世界許多其他地區。
 
-照片：Radio-Canada / submitted by Xia Ming
+他補充說： 這些威脅正在不斷演變，且十分復雜。 他還指出，政府多年來一直在努力加強對此類威脅的防御。
 
-但他認為，我們同時要避免一種 族裔中心 的思維 —— 把種族放在最重要的位置，可能會把一樁治安案件扭曲為非裔社區仇視亞裔，甚至可能在口無遮攔的情況下，被真正的種族主義者 當槍使 。
+就在幾周前， 加拿大全球事務部的在線出口管制系統遭到入侵 ，約4600名個人和機構以及約12.5萬份文件受到影響。政府表示此次攻擊是其在聯邦系統中偵測到的更廣泛未經授權活動的一部分，這些入侵行為似乎是由使用 AI 輔助工具的惡意行為者所為。
 
-夏明表示，當我們看到一個事件，尤其是很多細節尚未披露的情況下，需要先冷靜思考一下，這到底是個社會治安事件呢，還是一種種族仇恨呢，是針對個人的個人行為，還是針對族群的。
-
-在上周六聲援梁杰財的游行中，紐約的亞裔和非裔政治人物也站在一起，表明社區團結。
-
-當天，美國知名非裔民權領袖阿爾·夏普頓牧師（Rev. Al Sharpton）在哈林區 全國行動網絡，National Action Network 總部主持了聲援活動。他公開表示 全社會必須團結起來，與正在哀悼的亞裔社區站在一起 。
-
-紐約州非裔的總檢察長詹姆斯（Letitia James）和華裔聯邦議員孟昭文（Grace Meng）等亞裔政治人物 一起出席了這次活動。
-
-詹姆斯在活動中，呼吁少數族裔社區不要被外部仇恨言論挑撥離間，強調非裔和亞裔紐約人同樣依賴地鐵通勤、同樣渴望安全回家。
-
-孟昭文強調，自己在國會一直呼吁撥款用于預防仇恨犯罪、公共安全和暴力干預，并表示作為亞裔紐約客，深知夜晚搭乘地鐵祈禱平安回家的沉重感，強調人人都有平安回家的權利。
-
-（蒙特利爾抗議現場Nancy女士接受訪問）
-
-公共安全是個長期問題 紐約地鐵以及其他公共空間的安全問題不是一個新問題了。
-
-從歷史數據看，紐約犯罪率在九零年代后的三十年來持續下降，從 高危城市 逐步轉變為美國大城市中相對安全的代表之一。
-
-今年，紐約重大犯罪案件數字比去年下降了6.2%，但值得注意的是，地鐵暴力有所上升。
-
-這次聲援梁杰財紐約市游行中，布魯克林華裔市議員莊文怡（Susan Zhuang）以及許多華人社區代表和草根民眾，強烈要求在地鐵大幅增派警力、推動立法，以加重公共交通犯罪刑罰。
-
-然而，許多非裔民權組織及部分亞裔進步派團體認為，單純增派警力和將未成年人成人化起訴無法從根源解決暴力，反而會導致有色人種青少年遭到過度執法。
-
-他們的主張是把更多資金投入到社區青少年心理與教育項目中，從根本上緩解暴力來源。
-
-夏明教授認為，亞裔和非裔在反對暴力、維護治安、及反對族群撕裂上達成了共識，但在如何實現地鐵安全上，雙方的措施非常不同。
-
-梁杰財事件發生后，紐約市長曼達尼（Zohran Mamdani ）邀請了二十多個亞裔團體舉行了 社區安全圓桌會議 ，希望傾聽華裔社區在事件后的不安焦慮和訴求。
-
-之后，曼達尼表示，警察局正在向地鐵系統增派100名警員，應對安全擔憂。而紐約州長凱西·霍格爾（Kathy Hochul ）也表示，她正在擴大國民警衛隊在地鐵中的部署，并鼓勵市長增派更多警員。
-
-按照統計，紐約大約有130萬亞裔美國人，約占全市人口的15%。在疫情期間及之后，針對亞裔的仇恨犯罪上升。
-
-【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
-
-族裔聯手更加強大 梁杰財案的審理目前才剛剛開始，隨著案件審理進程，肯定還會有不同的焦點議題引發持續討論。
-
-夏明表示，如果把事件看作是一個治安事件，承認它涉及對青少年的教育引導等議題，再有紐約地鐵站內許多隨機暴力是因為無家可歸者、癮君子、以及精神疾病困擾人群 —— 這更需要政府社區協調綜合治理。
-
-夏明形容，華裔在多數時候埋頭做自己的事情，吃苦耐勞，但除了唐人街和自己的活動范圍，其他就覺得和他無關了，有一種局外人的感覺。
-
-他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
+The Canadian Press et Sara Jabakhanji de CBC News. Adaptation en chinois par Donna Chan.
 
 
 ---
-### 卡尼具爭議的重大項目法案獲參議院通過
+### 消息：黃仁勛向美國議員披露更多婚外情
 
-*2026-12-16 20:56*
+*2026-12-16 16:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-54410.JPG&q=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jensen-huang-temoingage-congres-etats-unis-26165.JPG?w=1200&ssl=1&quality=75" alt="黃仁勛。"></div><p align="center"><em>黃仁勛。</em></p>
 
-總理卡尼表示，C-39號法案是其政府所提出影響力最深遠的經濟立法。 照片：Reuters / Florence Lo
+《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。 照片：Reuters / Eric Lee
 
-總理卡尼表示，C-39號法案是其政府所提出影響力最深遠的經濟立法。
+《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
 
-照片：Reuters / Florence Lo
+照片：Reuters / Eric Lee
 
-以加快推動重大項目推進速度為目標的C-39號法案，周三在參議院獲得通過，預計將在年底前正式生效。
+兩名熟悉證詞的消息人士向路透社透露，英偉達（亦稱輝達, Nvidia）首席執行官黃仁勛上周在閉門的國會聽證會上承認，自己曾與多名外籍人士發生婚外情。
 
-參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
+幾周前，美國總統特朗普和副總統萬斯（JD Vance）曾向英偉達董事會施壓，令黃仁勛的首席執行官職務得以復職。最新披露的信息，或會加劇外界對黃仁勛是否適合繼續領導英偉達的審查。
 
-卡尼：其政府所提出影響力最深遠的經濟立法
+自從與黃樂（Alice Huang）以及英偉達醫療保健業務副總裁鮑威爾（Kimberly Powell）的婚外情曝光后，黃仁勛于今年11月辭職。路透社隨后援引兩名知情人士的話報道稱，黃仁勛還曾與另一名英偉達員工有過親密關系。
 
-名為《建設強大加拿大法案》（Building Canada Strong Act）的C-39號法案，旨在加快所謂 具有國家利益的項目 的開工建設，讓工程在咨詢原住民、環保法規及工會罷工權等要求上 走快線 。
+黃樂曾擔任新加坡的英偉達客戶Megaspeed的首席執行官，而美國和新加坡當局正就該公司涉嫌向中國走私英偉達芯片一事展開調查，兩人的婚外情因而引起廣泛關注。
 
-在卡尼看來，法案有助政府解決加拿大的一大頑疾——即聯邦政府在工程建設決策上的拖延低效。
+有美國官員還指控黃樂與中國情報部門有聯系。北京否認了指控，而路透社未能聯系到她作回應。
 
-C-39號法案自然引來原住民社區、環保組織和工會的強烈抵制。
+《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
 
-上周，數千人在渥太華舉行示威譴責法案，當時恰逢第一民族大會（Assemblée des Premières Nations）舉行特別年會。原住民社區代表甚至暫停了會議議程，加入抗議人群。
+《紐約時報》報道，消息人士并未提供婚外情發生的具體時間線，但表示黃仁勛給人的印象是這些關系并非長期保持，他所提供的細節亦寥寥無幾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fbill-c-39.png&q=75" alt="人們舉行反對通過C-39號法案的抗議。"></div><p align="center"><em>人們舉行反對通過C-39號法案的抗議。</em></p>
+根據12月1日閉門會議的記錄，黃仁勛曾告訴眾議院外交事務委員會，他 不認為 自己在2023年1月1日之后，曾與黃樂以外的任何非美國人士發生過婚外情。
 
-上周，國會山舉行反對通過C-39號法案的抗議。 照片：(Justin Tang/The Canadian Press)
+官員一直在審查其言論是否前后矛盾，這或會導致嚴重法律后果。
 
-上周，國會山舉行反對通過C-39號法案的抗議。
+此次聽證會是黃仁勛在短短一周多的時間里第三次接受美國國會議員的質詢。
 
-照片：(Justin Tang/The Canadian Press)
+知情人士透露，參議院銀行委員會的議員正準備就商務部長盧特尼克（Howard Lutnick）與英偉達的密切關系、其對涉嫌芯片走私事件的處理方式，以及商務部是否忽視了有關其出口管制正被規避的警告進行質詢。
 
-原住民領袖痛批，監管松綁將使政府得以在部分基礎設施項目中繞開 必須征詢原住民社區意見 的法定義務。
+拜登政府時期的前商務部官員拉斯凱（Lorand Laskai）周一在社交平臺X上發文稱： 盧特尼克上任后，廢除了本可以阻止英偉達向東南亞中國空殼公司出售芯片的規定。
 
-環保人士則認為，大幅壓縮的審批時限將導致項目無法滿足現行環保法規的要求。由于環境影響評估與聯邦審批步驟將同步進行，且所謂 具國家利益項目 被設定為期一年的審批期限，環境部甚至可能在環境評估結果出爐之前，就批準項目開展前期施工。
+特朗普的行為也可能受到審查。他持有英偉達的股票，而英偉達也有捐款資助特朗普建造其心儀的白宮新宴會廳。
 
-C-39號法案還修訂了《加拿大勞工法》，以限制勞資糾紛。如果政府認為罷工或停工損害國家利益，便 有權強行終止這些行動 。
+康涅狄格州民主黨參議員布盧門撒爾（Richard Blumenthal）上周表示，英偉達在2025年底決定將對白宮宴會廳的捐款從500萬美元提高到2500萬美元，這讓人對政府隨后批準其向中國出售芯片的決定產生了嚴重質疑。
 
-工會方面對此大表憤怒，但卡尼認為，當前與華盛頓之間的關稅戰，使這項龐大的法案成為必然之舉。
+英偉達在上周的季度文件中承認，該公司正接受多個州調查。
 
-自秋季會期伊始提出，自由黨通過安排馬拉松式委員會會議以及限制辯論時間，推動該法案在眾議院快速過關。
+美國司法部長布蘭奇（Todd Blanche）今年11月表示，聯邦調查局正在調查黃樂是否為中國間諜。
 
-反對黨國會議員表示，C-39法案在國會的審議時間如此倉促，顯示出對民主程序缺乏尊重。
+12月6日，布蘭奇表示沒有證據表明黃仁勛構成國家安全風險。他說，司法部認為英偉達是一個 良好的企業公民 。
 
-據稱法案在自由黨內部亦 引發了分歧 ，但在眾議院表決時，沒有任何自由黨議員投下反對票。
+美國當局已 起訴一名中國商人 ，指控其在為Megaspeed工作期間試圖向中國走私英偉達的高性能芯片。
 
-參議院委員會于周五和周一對法案進行了逐條審議，盡管部分參議員極力主張重新引入五年日落條款（即使法案有效期限定為五年，期滿后須重新提交議會表決），但委員會最終仍未經修正通過了該法案。
-
-Patrick MacIntyre de Radio-Canada, the Canadian Press, adaptation en chinois par Donna Chan.
+Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adaptation en chinois par Donna Chan.
 
 
 ---
@@ -671,6 +629,8 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 加拿大首都渥太華的議會山莊。 照片：FB/Rechie Valdez
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
 
 
 ---
@@ -983,6 +943,8 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
 
 
 ---
@@ -2352,6 +2314,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
+
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2762,6 +2726,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
+
 
 ---
 ### 以哈戰事
@@ -3148,6 +3114,110 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
+
+
+---
+### 【評論】夏明：聲援梁杰財，爭取普世價值，避免“族裔中心”思維
+
+*2026-12-16 00:04*
+
+”我相信，亞裔與非裔社區有共同的目標，在反對暴力、維護治安、及反對族群撕裂上達成了共識，但如何達到這個目標，方式各有不同“
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
+
+蒙特利爾聲援梁杰財游行中，一名女生手持“為梁杰財討回公道的牌子”。 照片：Radio-Canada / Yan Liang / RCI
+
+蒙特利爾聲援梁杰財游行中，一名女生手持“為梁杰財討回公道的牌子”。
+
+照片：Radio-Canada / Yan Liang / RCI
+
+上周六（12月12日），全球至少85個城市舉行了聲援紐約被毆致死的廚師梁杰財（Jacky Liang)集會，提出為他討回公道、反亞裔歧視、呼吁注重公眾安全等訴求。
+
+三名青少年在紐約地鐵襲擊梁杰財，導致42歲的他在昏迷九天后于12月4日死亡。
+
+紐約城市大學政治學教授夏明接受加廣中文采訪時表示，自己就在紐約上班，時常坐地鐵 —— 因為它快速方便，是普通市民最可行的通勤選擇。
+
+他表示，梁杰財2022年來到紐約，一直勤懇工作，卻遭如此飛來橫禍，非常令人痛心。人們為他發聲是希望案件得到公正審理，改善紐約的地鐵環境和安全。
+
+他提醒大家，紐約是一個大熔爐，多族裔移民社區生活在一起，一起為共同的目標努力，才符合所有人的利益。
+
+（12月12日，蒙特利爾聲援梁杰財游行，吸引大批民眾）
+
+夏明認為，在梁杰財遇害事件發生后，社交媒體上迅速出現不少歧視非洲裔群體的發言 —— 這需要我們每個人明辨是非，在任何族裔里，種族主義的、暴力犯罪的都是少數，這樣把兩個少數族裔對立是非常不可取的。
+
+他還舉例說，前不久，在日本，發生了一名中國留學生把日本19歲女生簗瀨遙被推下鐵軌，致其被火車撞死的慘劇。如果有日本人宣揚，所有中國人都是暴力份子，中國人會怎么想？
+
+目前，紐約檢方的梁杰財遇害案的起訴書中，沒有涉及種族仇恨。而從流傳出的各種信息中，也沒有指向種族仇恨。
+
+上周，布魯克林最高法院一名法官裁定，案中年紀最大的被告、17歲的加迪斯特（Naizaya Gaddist） 應以成年人接受審判。
+
+他稱，檢方已出示足夠證據表明加迪斯特對梁杰財造成了嚴重身體傷害，其案件不應移交家庭法院按兒童標準審理。 隨后，大陪審團以二級謀殺罪和過失殺人罪等起訴了加迪斯特。
+
+本周一，加迪斯特的代表律師在法庭辯稱，他對于13項指控完全不認罪。
+
+案發時12歲，但現在已滿13歲的另一名被告目前在布魯克林家庭法院面臨二級謀殺和非預謀殺人指控。
+
+第三名被告是一名15歲女孩，她被控企圖襲擊和威脅。周一下午，她在布魯克林家庭法院出庭時，法官駁回了其律師的保釋請求。她預計將于周四再次出庭，評估是否符合了保釋條件。
+
+有法律分析人士稱，針對青少年的刑事犯罪，紐約強調保護未成年人身份，但針對特定嚴重暴力罪行仍保留重罪追責與較高刑期，屬于發達國家中比較嚴苛的了。紐約曾有將16歲犯罪青少年以成年人來審判的先例。
+
+避免 族裔中心 思維 夏明教授表示，聲援梁杰財的抗議游行中，人們打出旗幟鮮明的口號，要爭取安全的公共空間，維護地鐵安全 —— 這是每個紐約人都關注的，這就是普世價值。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fxia-ming.JPG&q=75" alt="xia ming"></div><p align="center"><em>xia ming</em></p>
+
+紐約城市大學政治學教授夏明在臺灣觀選。 照片：Radio-Canada / submitted by Xia Ming
+
+照片：Radio-Canada / submitted by Xia Ming
+
+但他認為，我們同時要避免一種 族裔中心 的思維 —— 把種族放在最重要的位置，可能會把一樁治安案件扭曲為非裔社區仇視亞裔，甚至可能在口無遮攔的情況下，被真正的種族主義者 當槍使 。
+
+夏明表示，當我們看到一個事件，尤其是很多細節尚未披露的情況下，需要先冷靜思考一下，這到底是個社會治安事件呢，還是一種種族仇恨呢，是針對個人的個人行為，還是針對族群的。
+
+在上周六聲援梁杰財的游行中，紐約的亞裔和非裔政治人物也站在一起，表明社區團結。
+
+當天，美國知名非裔民權領袖阿爾·夏普頓牧師（Rev. Al Sharpton）在哈林區 全國行動網絡，National Action Network 總部主持了聲援活動。他公開表示 全社會必須團結起來，與正在哀悼的亞裔社區站在一起 。
+
+紐約州非裔的總檢察長詹姆斯（Letitia James）和華裔聯邦議員孟昭文（Grace Meng）等亞裔政治人物 一起出席了這次活動。
+
+詹姆斯在活動中，呼吁少數族裔社區不要被外部仇恨言論挑撥離間，強調非裔和亞裔紐約人同樣依賴地鐵通勤、同樣渴望安全回家。
+
+孟昭文強調，自己在國會一直呼吁撥款用于預防仇恨犯罪、公共安全和暴力干預，并表示作為亞裔紐約客，深知夜晚搭乘地鐵祈禱平安回家的沉重感，強調人人都有平安回家的權利。
+
+（蒙特利爾抗議現場Nancy女士接受訪問）
+
+公共安全是個長期問題 紐約地鐵以及其他公共空間的安全問題不是一個新問題了。
+
+從歷史數據看，紐約犯罪率在九零年代后的三十年來持續下降，從 高危城市 逐步轉變為美國大城市中相對安全的代表之一。
+
+今年，紐約重大犯罪案件數字比去年下降了6.2%，但值得注意的是，地鐵暴力有所上升。
+
+這次聲援梁杰財紐約市游行中，布魯克林華裔市議員莊文怡（Susan Zhuang）以及許多華人社區代表和草根民眾，強烈要求在地鐵大幅增派警力、推動立法，以加重公共交通犯罪刑罰。
+
+然而，許多非裔民權組織及部分亞裔進步派團體認為，單純增派警力和將未成年人成人化起訴無法從根源解決暴力，反而會導致有色人種青少年遭到過度執法。
+
+他們的主張是把更多資金投入到社區青少年心理與教育項目中，從根本上緩解暴力來源。
+
+夏明教授認為，亞裔和非裔在反對暴力、維護治安、及反對族群撕裂上達成了共識，但在如何實現地鐵安全上，雙方的措施非常不同。
+
+梁杰財事件發生后，紐約市長曼達尼（Zohran Mamdani ）邀請了二十多個亞裔團體舉行了 社區安全圓桌會議 ，希望傾聽華裔社區在事件后的不安焦慮和訴求。
+
+之后，曼達尼表示，警察局正在向地鐵系統增派100名警員，應對安全擔憂。而紐約州長凱西·霍格爾（Kathy Hochul ）也表示，她正在擴大國民警衛隊在地鐵中的部署，并鼓勵市長增派更多警員。
+
+按照統計，紐約大約有130萬亞裔美國人，約占全市人口的15%。在疫情期間及之后，針對亞裔的仇恨犯罪上升。
+
+【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
+
+族裔聯手更加強大 梁杰財案的審理目前才剛剛開始，隨著案件審理進程，肯定還會有不同的焦點議題引發持續討論。
+
+夏明表示，如果把事件看作是一個治安事件，承認它涉及對青少年的教育引導等議題，再有紐約地鐵站內許多隨機暴力是因為無家可歸者、癮君子、以及精神疾病困擾人群 —— 這更需要政府社區協調綜合治理。
+
+夏明形容，華裔在多數時候埋頭做自己的事情，吃苦耐勞，但除了唐人街和自己的活動范圍，其他就覺得和他無關了，有一種局外人的感覺。
+
+他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
+
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3158,7 +3228,7 @@ Le navire Concience (Photo d'archives)
 
 發起人稱，約4000人參加了游行。人們高呼“我們都是梁杰財”、“為梁杰財討回公道”、“刻板印象等于歧視”等口號，從白求恩塑像一直到達唐人街。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-5.jpeg&q=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jacky-liang-5.jpeg?w=1200&ssl=1&quality=75" alt="a group of ppl"></div><p align="center"><em>a group of ppl</em></p>
 
 蒙特利爾聲援紐約梁杰財活動現場。 照片：Radio-Canada / Steven Shi
 
@@ -3170,7 +3240,7 @@ Le navire Concience (Photo d'archives)
 
 發起人Camille Lee告訴記者，有大約四千人參加了下午的游行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftwo-organizers.JPG&q=75" alt="two girls"></div><p align="center"><em>two girls</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/two-organizers.JPG?w=1200&ssl=1&quality=75" alt="two girls"></div><p align="center"><em>two girls</em></p>
 
 蒙特利爾紀念活動的兩位00后發起人：Camille Lee（右）以及Xiyue在現場發言。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -3198,7 +3268,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 她還擔心，殺死梁杰財的人可能僅得到很輕的懲罰，她希望全世界都能聽到我們的聲音。自己要求的公正就是應該以成年人來審判三名肇事者，因為他們犯下的罪行已經和年齡無關。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fa-girl-w-sign.jpg&q=75" alt="sign"></div><p align="center"><em>sign</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/a-girl-w-sign.jpg?w=1200&ssl=1&quality=75" alt="sign"></div><p align="center"><em>sign</em></p>
 
 一名女生手持“為梁杰財討回公道的牌子”。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -3208,7 +3278,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 她感慨說，自己也曾在餐館打過工，同樣遇到不公正，她的感覺是，其他族裔的人會堅定站出來說，這是不對的 —— 但如果是華裔群體的話，有些人就只會保持沉默。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-protest.jpeg&q=75" alt="protest"></div><p align="center"><em>protest</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jacky-liang-protest.jpeg?w=1200&ssl=1&quality=75" alt="protest"></div><p align="center"><em>protest</em></p>
 
 蒙特利爾聲援梁杰財游行標語“人人都有安全回家的權力”。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -3224,7 +3294,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 該組織的發言人表示，華裔女性遭遇非常不公正對待，刻板印象的歧視，以致成為暴力受害者，她們站出來，希望女性跨越族裔展現團結。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjacky-liang-mtl.jpeg&q=75" alt="a group of women"></div><p align="center"><em>a group of women</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jacky-liang-mtl.jpeg?w=1200&ssl=1&quality=75" alt="a group of women"></div><p align="center"><em>a group of women</em></p>
 
 爭取亞裔女性平等（Femmes Asiatiques pour L'égalité）組織拉起橫幅，呼吁人們關注紐約唐人街的兩位女性死難者。 照片：Radio-Canada / Yan Liang / RCI
 
@@ -3234,6 +3304,8 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
+
 
 ---
 ### 【報道】聲援梁杰財：加拿大多個城市本周六舉行悼念集會
@@ -3242,7 +3314,7 @@ Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新
 
 Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會忘記他，并將繼續努力，確保每個人在一天結束時，都能毫無恐懼地平安回家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjacky-liang.jpg&q=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jacky-liang.jpg?w=1200&ssl=1&quality=75" alt="Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)"></div><p align="center"><em>Democratic district leader Jacky Wong, center, holds a poster of Liang Jie Cai, a chef who died after a subway beating, during a protest outside family court in the Brooklyn borough of New York, Monday, Dec. 7, 2026. (AP Photo/Ted Shaffrey)</em></p>
 
 本周一，紐約布魯克林法庭外，抗議者展示梁杰財以及其他暴力事件華裔受害者照片。 照片：ap photo/ted shaffrey / Ted Shaffrey
 
@@ -3268,7 +3340,7 @@ Olivia Yang: 今天，我們以紀念他為契機，許下承諾：我們不會�
 
 她說，我們的口號Stop Asian Hate，這個是沒有主語的，我也不認為應該把這個主語加上去，它是對所有人說的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Fjacky-liang-3.JPG&q=75" alt="poster 2"></div><p align="center"><em>poster 2</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/v1/ici-info/perso/jacky-liang-3.JPG?w=1200&ssl=1&quality=75" alt="poster 2"></div><p align="center"><em>poster 2</em></p>
 
 蒙特利爾悼念梁杰財海報：他本應該平安回家。 照片：Radio-Canada / WeChat
 
@@ -3292,7 +3364,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 根據加拿大平權會等機構的統計，自新冠疫情以來，亞裔遭到仇恨歧視的事件大幅上升，當時亞裔民眾也走上街頭進行抗議。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Fshaoling-huang.JPG&q=75" alt="Shaoliang Huang"></div><p align="center"><em>Shaoliang Huang</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/v1/ici-info/perso/shaoling-huang.JPG?w=1200&ssl=1&quality=75" alt="Shaoliang Huang"></div><p align="center"><em>Shaoliang Huang</em></p>
 
 在GoFundMe上，為黃紹玲設立的捐款網站。 照片：Radio-Canada / GoFundMe
 
@@ -3314,13 +3386,15 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 她希望人們記住，梁杰財的遭遇并非孤例。它令人痛苦地提醒我們，許多亞裔和移民群體每天都背負著一種恐懼：可能遭遇的騷擾、暴力和仇恨。盡管現在人們的意識已有所提高，但僅有意識是不夠的，霸凌、騷擾和暴力依然存在。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fv1%2Fici-info%2Fperso%2Fjacky-liang-1.JPG&q=75" alt="poster"></div><p align="center"><em>poster</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/v1/ici-info/perso/jacky-liang-1.JPG?w=1200&ssl=1&quality=75" alt="poster"></div><p align="center"><em>poster</em></p>
 
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。 照片：Radio-Canada / WeChat
 
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。
 
 照片：Radio-Canada / WeChat
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
 
 
 ---
@@ -3330,7 +3404,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 這兩年經濟不確定下，很多獨立藝術家深受包括藝術材料在內的物價上漲、生活成本上升困擾，他們期待2026年聯邦新預算中增加藝術家免稅額度能夠有所幫助，但認為政府做的可以更多。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Flam-wong-zheng-shengtian-and-steven-dragon.JPG&q=75" alt="3 men"></div><p align="center"><em>3 men</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/lam-wong-zheng-shengtian-and-steven-dragon.JPG?w=1200&ssl=1&quality=75" alt="3 men"></div><p align="center"><em>3 men</em></p>
 
 2023年，龍燧洋的畫廊推出《云城內外之景觀》。圖為在開幕式上，從左至右，策展人王藝林，著名藝術家、策展人鄭勝天，以及沙甸咸水鋪總監龍邃洋。 照片：Radio-Canada / Roy Hoh
 
@@ -3348,7 +3422,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 她告訴加廣中文，自己對加拿大藝術家目前的處境感到擔憂。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Flinda-leith-and-felicia.jpg&q=75" alt="2 women"></div><p align="center"><em>2 women</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/linda-leith-and-felicia.jpg?w=1200&ssl=1&quality=75" alt="2 women"></div><p align="center"><em>2 women</em></p>
 
 琳達.里斯（左）十五年前創辦了以自己名字命名的出版社。今年，她決定把出版社交給Felicia Mihali(右）來經營。 照片：Radio-Canada / LLP MTL
 
@@ -3380,7 +3454,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 她苦笑說，過去十五年，她和丈夫大衛（David ）苦心經營這間叫做琳達里斯出版社的獨立機構，盡管在出版界頗受好評，但多年入不敷出，收益甚至連平日的開銷都無法支付。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fxiaoyan-and-steven-dragon.JPG&q=75" alt="2 men"></div><p align="center"><em>2 men</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/xiaoyan-and-steven-dragon.JPG?w=1200&ssl=1&quality=75" alt="2 men"></div><p align="center"><em>2 men</em></p>
 
 楊小彥與龍燧洋的對談“藝起說”（截圖） 照片：Radio-Canada / Canton-Sardine
 
@@ -3398,13 +3472,15 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
+
 
 ---
 ### 【報道】加拿大生活成本上漲，華人亦無法獨善其身
 
 *2026-12-05 01:46*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Falimentation-banque-montreal-quartier-chinois-china-town-ensemble-sans-abris.JPG&q=75" alt="拖著紅色購物車的老婆婆在輪候食物。"></div><p align="center"><em>拖著紅色購物車的老婆婆在輪候食物。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/alimentation-banque-montreal-quartier-chinois-china-town-ensemble-sans-abris.JPG?w=1200&ssl=1&quality=75" alt="拖著紅色購物車的老婆婆在輪候食物。"></div><p align="center"><em>拖著紅色購物車的老婆婆在輪候食物。</em></p>
 
 11月29日周日中午，拖著紅色購物車的華裔老婆婆在蒙特利爾唐人街輪候慈善組織派發食物時，因插隊而被義工勸阻。 照片：Radio-Canada / Donna Chan
 
@@ -3416,7 +3492,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 每周日，蒙特利爾唐人街附近，都有一群人在輪候索取這個塑料袋。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsac-plastique-ensemblre-pour-sans-abris-alimentation-banque-food-distribution-china-town-quartier-chinois.JPG&q=75" alt="塑料袋。"></div><p align="center"><em>塑料袋。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/sac-plastique-ensemblre-pour-sans-abris-alimentation-banque-food-distribution-china-town-quartier-chinois.JPG?w=1200&ssl=1&quality=75" alt="塑料袋。"></div><p align="center"><em>塑料袋。</em></p>
 
 老婆婆對領取食物規則熟悉不過，看到塑料袋沒有號碼，即隨手丟掉。 照片：Radio-Canada / Donna Chan
 
@@ -3428,7 +3504,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 這個名為 Ensemble pour les sans-abris （新窗口） 的組織，原是為露宿者派發食物，但他們也不會拒絕其他有需要人士。數個說中文的長者，就在隊列中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F4x3%2Fensemble-sans-abris-alimentation-banque-hot-meals-montreal-quartier-chinois.jpg&q=75" alt="Ensemble pour les sans-abris的食物。"></div><p align="center"><em>Ensemble pour les sans-abris的食物。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/4x3/ensemble-sans-abris-alimentation-banque-hot-meals-montreal-quartier-chinois.jpg?w=1200&ssl=1&quality=75" alt="Ensemble pour les sans-abris的食物。"></div><p align="center"><em>Ensemble pour les sans-abris的食物。</em></p>
 
 Ensemble pour les sans-abris的食物豐富，上周日就有雞腿、炒面及焗薯等熱食，對不少人來說尤如及時雨。 照片：Radio-Canada / Donna Chan
 
@@ -3444,7 +3520,7 @@ Ensemble pour les sans-abris的食物豐富，上周日就有雞腿、炒面及�
 
 組織負責人Guillaume Côté說，領取食物的人由最初二三十人，發展至現在每周過百人。組織無分四季地幫助有需要人士，冬天志工甚至要在派餐前先鏟雪，工作并不容易。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fguillaume-cote-ensemble-pour-sans-abris-alimentation-quartier-chinois-montreal.JPG&q=75" alt="Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人。"></div><p align="center"><em>Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/guillaume-cote-ensemble-pour-sans-abris-alimentation-quartier-chinois-montreal.JPG?w=1200&ssl=1&quality=75" alt="Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人。"></div><p align="center"><em>Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人。</em></p>
 
 Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三年來每周日下午都在唐人街社區派發食物，"除了有一次貨車壞了之外"，他說。 照片：Radio-Canada / Donna Chan
 
@@ -3468,7 +3544,7 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 為了多省一點，她還會上網格價，找最便宜的超市買食物。 搭車免費嘛，有乜所謂？ （意指蒙特利爾市政府給予65歲或以上人士免費乘搭公共交通工具的政策，因此坐車到較遠的地方買食物也不要緊。）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fchine-canada-chinatown-alberta-relations-diplomatie-hong-kong.jpg&q=75" alt="華人長者。"></div><p align="center"><em>華人長者。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/chine-canada-chinatown-alberta-relations-diplomatie-hong-kong.jpg?w=1200&ssl=1&quality=75" alt="華人長者。"></div><p align="center"><em>華人長者。</em></p>
 
 住屋、食物及醫療，是加拿大華人長者的最主要開銷。 照片：La Presse canadienne / Jeff McIntosh
 
@@ -3484,7 +3560,7 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 在大多倫多地區的恩典食物銀行，一樣有上班族求助者。該食物銀行的季度項目協調員黃月華說，使用者約一半為華人，而且九成是到加拿大不久的新移民。因為人生路不熟、或是仍在進修英語，來食物銀行的人往往只能做工作不穩定或工時不足的散工，生活捉襟見肘。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcours-francisation-gatineau-centre-nouvel-horizon-immigrants.JPG&q=75" alt="移民學法語。"></div><p align="center"><em>移民學法語。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/cours-francisation-gatineau-centre-nouvel-horizon-immigrants.JPG?w=1200&ssl=1&quality=75" alt="移民學法語。"></div><p align="center"><em>移民學法語。</em></p>
 
 不少人移民加拿大后要抽時間學英或法語，令他們無法即時加入勞動市場。 照片：Radio-Canada / Yasmine Mehdi
 
@@ -3520,181 +3596,61 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
 
-
----
-### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
-
-*2026-12-04 00:25*
-
-“我總是鼓勵更多的醫生使用社交媒體，與大眾分享他們的醫學常識和認知，意識到社交媒體的重要作用”
-
-Dr. Yoo: 我總是鼓勵更多的醫生使用社交媒體，與大眾分享他們的醫學常識和認知，意識到社交媒體的重要作用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fpeizhong-wang.jpeg&q=75" alt="a man"></div><p align="center"><em>a man</em></p>
-
-加拿大華裔公共衛生專家王培忠教授榮獲2025年的“杰出移民貢獻獎”。 照片：Radio-Canada / Samir Bendjafer
-
-加拿大華裔公共衛生專家王培忠教授榮獲2025年的“杰出移民貢獻獎”。
-
-照片：Radio-Canada / Samir Bendjafer
-
-傳染病學專家 王培忠（Peter Peizhong Wang） （新窗口） 提醒加拿大華裔，今年的冬天流感開始得比往年早，新冠病毒也持續變異，但目前數據看，總體上危害性不算強。
-
-他呼吁民眾要持續接種疫苗，避免感染。而且，今年流感疫苗有兩款，新出了mRNA流感疫苗，大家是有選擇的。
-
-同時，他向加廣中文吐露了另一個擔憂：誤導信息和虛假信息在網絡上依然盛行，做科研和醫學普及的同時，他還必須花時間進行科學信息傳播。
-
-他表示，盡管過去了幾年，社交媒體上對于新冠疫苗的陰謀論仍不斷推陳出新，以致民眾對疫苗的不信任度上升，對政府處理大流行的支持度下降。
-
-他擔心當下一次大流行到來，包括此前采取過嚴厲 動態清零 政策的中國，民眾的配合度會更低。
-
-根據英國廣播公司BBC的報道，該國認為疫苗安全、有效的成年人比例從2018年的90%下降至2023年的約70%。而援引YouGov的民調顯示，認為疫苗存在未披露的有害副作用的英國成年人比例，已從2019年的19%上升至2024年的30%。
-
-王培忠舉例說，去年，加拿大失去了麻疹消除（measles elimination）認證狀態。
-
-加拿大自1998年以來一直保持麻疹消除認證狀態。但由于2024年10月開始的跨轄區疫情導致同一病毒株持續傳播超過12個月，加拿大已于2025年11月失去了這一認證。
-
-而且，如果加拿大希望恢復麻疹消除認證，需要符合幾個條件，包括證明該疫情毒株在至少一整年內沒有出現持續的地方性傳播；以及各社區的疫苗接種覆蓋率需達到約95%，以維持群體免疫。
-
-而美國也在今年10月7日失去了麻疹消除認證。
-
-王培忠表示，當人們詢問，加拿大是否準備好了下一場大流行的時候，他的答案是，從前景來看，短期內發生大流行的可能性并不是很高，但如果問準備好沒有，他覺得，沒有準備好。
-
-他介紹說，從硬件來講，加拿大學到了教訓，比如疫苗生產研發能力肯定比新冠疫情前要高。但從政府的公信力，民眾對疫苗的懷疑論等等來講，做得很差。
-
-有報道稱，自 2020 年以來，聯邦政府已在疫苗、治療藥物和生物制造項目上投資了 25 億加元。而且，疫苗的本土生產正在加速，包括莫德納（Moderna）、GSK 、Sanofi等公司都與加拿大簽訂了合同，在疫苗生產能力上有了保障。
-
-(視頻：溫哥華急診醫生Dr. Jeff Yoo醫生采訪短視頻成功吸引民眾）
-
-期待更多醫學人士加入社交媒體傳播 最近，加拿大廣播公司CBC的一篇英文報道，介紹了一位在溫哥華的 韓裔醫生Dr. Jeff Yoo （新窗口） 。
-
-他是溫哥華一家醫院急診室的醫生，業余時間在TikTok上制作醫學短片。
-
-他的方式是，在醫院門口，隨機訪問路過的不同科室醫生，請他們用通俗易懂的語言解釋自己專業，并為普通聽眾提出建議。
-
-此外，他也詢問那些醫生，需要多少年的專業學習才成為他那個領域的醫生。通常，在加拿大答案是至少十年，甚至十八年 —— 他希望以此來告訴大眾，醫生們更值得信任。
-
-目前，Dr. Yoo 已經有超過40萬的訂閱者，獲得超過750萬的點贊。
-
-他告訴CBC記者，制作這些短片是他的興趣，更重要的是，他希望以當代人能夠遇見和喜歡的方式，傳播醫學常識，一點點對抗謀論、誤導信息、以及虛假信息。
-
-他認為，AI 、社交媒體和互聯網從根本上顛覆了醫生從業的方式和醫生和患者的關系。
-
-Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫生，醫生給出信息和意見。但現在，患者會帶著他們從AI或者podcast聽來的信息，質詢醫生，令醫生感覺不知從何開始，很具挑戰性。
-
-對此，王培忠教授表示十分同意。他認為，提醒人們對錯誤信息和虛假信息保持警惕性，是醫學工作者堅持要做的事情，尤其是當下。
-
-他也在考慮，如果有政府資金支持，也會請有自媒體經驗的人來做醫學傳播短片等。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvaccination-38078.jpg&q=75" alt="Un enfant se fait vacciner."></div><p align="center"><em>Un enfant se fait vacciner.</em></p>
-
-全加拿大的衛生部門開始接種流感以及新冠疫苗。 照片：Reuters / Hannah Beier
-
-全加拿大的衛生部門開始接種流感以及新冠疫苗。
-
-照片：Reuters / Hannah Beier
-
-創辦北美華人健康 2019年，王培忠教授和幾位志同道合的醫學專業人士創辦了北美華人健康（Centre for New Immigrants Well-bing, CNIW）。
-
-之后不久，新冠疫情爆發。王培忠和他的團隊一直利用這個渠道，向大家傳播流行病學常識，緩和大家的緊張。
-
-在疫情期間，他們與加拿大公共衛生署合作，做疫苗推廣項目，在華裔社區推廣疫苗接種。
-
-同樣是在大疫情期間，他們協助調查華人遭遇歧視的狀況，并發表了相關報告。
-
-他們的團隊還在隔離期間，在心理健康層面做了很多工作。
-
-王培忠稱，北美華人健康另一個重要目標是，培養醫學衛生健康的年輕人。他們組織相關夏令營，成效很不錯。
-
-他表示，今年，北美華人健康中心得到了加拿大公共衛生署和約克郡的支持，繼續就華裔老人健康狀況等做出調查和建議。
-
-不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
 
 
 ---
-### 卡尼著作再版軟化對華措辭、淡化氣候議題
+### 卡尼具爭議的重大項目法案獲參議院通過
 
-*2026-12-12 17:51*
+*2026-12-16 20:56*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcarney-climat-environnement-plateforme-livre.jpg&q=75" alt="卡尼在著作上簽名。"></div><p align="center"><em>卡尼在著作上簽名。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-54410.JPG&q=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
 
-2025年4月9日，卡尼在薩斯卡通（Saskatoon）舉行競選集會時，為一名支持者在其著作《價值》（Value(s)）上簽名。 照片：La Presse canadienne / Sean Kilpatrick
+總理卡尼表示，C-39號法案是其政府所提出影響力最深遠的經濟立法。 照片：Reuters / Florence Lo
 
-2025年4月9日，卡尼在薩斯卡通（Saskatoon）舉行競選集會時，為一名支持者在其著作《價值》（Value(s)）上簽名。
+總理卡尼表示，C-39號法案是其政府所提出影響力最深遠的經濟立法。
 
-照片：La Presse canadienne / Sean Kilpatrick
+照片：Reuters / Florence Lo
 
-總理卡尼的暢銷書《價值》（Value(s)）近日被發現再版時，淡化了氣候、中國及其他議題的措辭。
+以加快推動重大項目推進速度為目標的C-39號法案，周三在參議院獲得通過，預計將在年底前正式生效。
 
-卡尼在書中探討了市場與人類價值觀之間的錯位。他審視了新冠疫情和氣候變化等近期危機，并思考資本主義如何能為建設更美好的社會發揮作用。
+參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
 
-然而，自2021年3月首次出版后，該書進行了大幅修改，涉及氣候、中國，甚至連提及共產主義者馬克思的次數也有所變動。
+卡尼：其政府所提出影響力最深遠的經濟立法
 
-西門菲莎大學（Simon Fraser University）高級講師、編輯與出版顧問斯蒂德曼（Scott Steedman）表示： 這些修改非常顯著，我相當驚訝。幾乎從頭到尾，逐頁都有改動。
+名為《建設強大加拿大法案》（Building Canada Strong Act）的C-39號法案，旨在加快所謂 具有國家利益的項目 的開工建設，讓工程在咨詢原住民、環保法規及工會罷工權等要求上 走快線 。
 
-出版社企鵝蘭登書屋（Penguin Random House）的發言人表示，為在2022年11月推出平裝本，曾對書稿進行若干編輯以縮減字數。此后未再作任何修改。
+在卡尼看來，法案有助政府解決加拿大的一大頑疾——即聯邦政府在工程建設決策上的拖延低效。
 
-當時卡尼仍在私營部門工作，并擔任聯合國氣候行動和融資特使。他于2025年初競選自由黨黨領，正式步入加拿大政壇。
+C-39號法案自然引來原住民社區、環保組織和工會的強烈抵制。
 
-加拿大廣播公司新聞部（CBC News）對比兩個版本的《價值》，分別是2021年印制的精裝版和2025年印制的平裝版。
+上周，數千人在渥太華舉行示威譴責法案，當時恰逢第一民族大會（Assemblée des Premières Nations）舉行特別年會。原住民社區代表甚至暫停了會議議程，加入抗議人群。
 
-斯蒂德曼說： 他讓內容更聚焦于加拿大，并刪去了一些具爭議性的表述。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fbill-c-39.png&q=75" alt="人們舉行反對通過C-39號法案的抗議。"></div><p align="center"><em>人們舉行反對通過C-39號法案的抗議。</em></p>
 
-新版本雖附有新序言，但并未提及對正文的任何修訂。
+上周，國會山舉行反對通過C-39號法案的抗議。 照片：(Justin Tang/The Canadian Press)
 
-總理辦公室也表示，該書自2022年以來未曾改動，遠早于總理卡尼就任之時。
+上周，國會山舉行反對通過C-39號法案的抗議。
 
-兩個版本的差異，最初由保守黨議員吉瓦尼（Jamil Jivani）發現，他去信道德專員指出，新版刪去了衛星通信公司Telesat首席執行官戈德堡（Dan Goldberg）的名字。
+照片：(Justin Tang/The Canadian Press)
 
-書中對中國政策的批評至少在三處被刪除或修改。
+原住民領袖痛批，監管松綁將使政府得以在部分基礎設施項目中繞開 必須征詢原住民社區意見 的法定義務。
 
-初版的《價值》中有兩段關于中國社會信用體系的內容，卡尼將其描述為一種國家信譽體系。
+環保人士則認為，大幅壓縮的審批時限將導致項目無法滿足現行環保法規的要求。由于環境影響評估與聯邦審批步驟將同步進行，且所謂 具國家利益項目 被設定為期一年的審批期限，環境部甚至可能在環境評估結果出爐之前，就批準項目開展前期施工。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcarney-xi-jinping-chine-accord-commercial.JPG&q=75" alt="中國國家主席習近平迎接總理卡尼。"></div><p align="center"><em>中國國家主席習近平迎接總理卡尼。</em></p>
+C-39號法案還修訂了《加拿大勞工法》，以限制勞資糾紛。如果政府認為罷工或停工損害國家利益，便 有權強行終止這些行動 。
 
-加中兩國今年達成了多項貿易協議，關系轉吹和風。 照片：La Presse canadienne / Adrian Wyld
+工會方面對此大表憤怒，但卡尼認為，當前與華盛頓之間的關稅戰，使這項龐大的法案成為必然之舉。
 
-加中兩國今年達成了多項貿易協議，關系轉吹和風。
+自秋季會期伊始提出，自由黨通過安排馬拉松式委員會會議以及限制辯論時間，推動該法案在眾議院快速過關。
 
-照片：La Presse canadienne / Adrian Wyld
+反對黨國會議員表示，C-39法案在國會的審議時間如此倉促，顯示出對民主程序缺乏尊重。
 
-他寫道： 該舉措建立了個人、企業和政府的統一數據記錄，可根據其可信度進行追蹤和評估。
+據稱法案在自由黨內部亦 引發了分歧 ，但在眾議院表決時，沒有任何自由黨議員投下反對票。
 
-他指出，支持者認為這有助于改善社會行為，但批評者聲稱， 這侵犯了個人和組織的合法權益與隱私權，有損個人尊嚴，且可能被用于監控。
+參議院委員會于周五和周一對法案進行了逐條審議，盡管部分參議員極力主張重新引入五年日落條款（即使法案有效期限定為五年，期滿后須重新提交議會表決），但委員會最終仍未經修正通過了該法案。
 
-在談及新冠疫情時，書內提及中國和匈牙利散布虛假信息的內容被刪除；有關中國實行以市場為基礎的資本主義制度的論斷也被刪去。
-
-他當時寫道： 由于80%的工業產值來自私營部門，且絕大多數價格已經放開，中國顯然是一個以市場為基礎的資本主義體系。然而，它既不具備西方人所熟悉的包容性經濟和政治制度，也不具備自由主義的精英管理秩序。
-
-盡管《價值》一書有相當大的篇幅聚焦于氣候危機，但再版時淡化了關于應對行動的部分措辭。
-
-新版中有一段話刪去了 新的企業戰略，如沒有列明公司的凈零排放計劃，就不算完整 的表述。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmark-carney-climat-changement-climatique-politique-federale-ottawa.JPG&q=75" alt="卡尼發表演講。"></div><p align="center"><em>卡尼發表演講。</em></p>
-
-2020年，卡尼在英國舉行的《聯合國氣候變化框架公約》第26次締約方大會（COP26）籌備會議上發表演講。 照片：Reuters / POOL
-
-2020年，卡尼在英國舉行的《聯合國氣候變化框架公約》第26次締約方大會（COP26）籌備會議上發表演講。
-
-取而代之的表述是： 企業正在調整戰略，更加注重韌性與可持續發展。
-
-該書初版曾寫道： 具有環保意識的資源型企業能降低發生漏油及環境損害訴訟等代價高昂失誤的可能性。通過投資于與其行業密切相關的議題，企業更有可能維持其社會運營許可，并避免因惡劣企業行為引發的抵制。
-
-這些句子已被刪除，同時被刪去的還有一段建議對零碳航空燃料實施強制性監管的段落。
-
-2021年版書中關于航空燃料又這樣寫道： 強制性碳定價以及要求逐步提高零碳來源航空燃料比例的法規，將有助鼓勵私人資本投資可持續航空燃料。應仔細考慮這些政策之間的相互作用，以最大限度地發揮其效力。
-
-另一段被刪去的文字則以嚴厲的措辭，論述了各國將如何因其氣候治理記錄而受到評判：
-
-各國通過建立氣候政策記錄來鞏固自身信譽。政府需要制定與其長期戰略相一致的中期目標……例如設定適當的碳價格。
-
-卡尼近期宣布， 加拿大將無法實現其2030年氣候目標 ，并在上任后立即取消了消費者碳稅。
-
-此外，新版還刪去了對首席執行官獎金上限的辯護，以及對高管薪酬與問責制的批評。
-
-總體而言，該書較新版本增加了約1.1萬個英文單詞，刪去了約3萬個英文單詞。
-
-Kate McKenna de CBC News, adaptation en chinois par Donna Chan.
+Patrick MacIntyre de Radio-Canada, the Canadian Press, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -3896,7 +3852,7 @@ The Associated Press, adaptation en chinois par Donna Chan.
 
 另一名青少年則在布魯克林家庭法院面臨指控，該法院專門審理因年齡過小而無法承擔刑事責任的未成年人案件。案發時他12歲，現年13歲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnew-york-jie-cai-manifestation-mamdani-violence.jpg&q=75" alt="人們示威。"></div><p align="center"><em>人們示威。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/new-york-jie-cai-manifestation-mamdani-violence.jpg?w=1200&ssl=1&quality=75" alt="人們示威。"></div><p align="center"><em>人們示威。</em></p>
 
 梁杰財的慘劇，除了令外界對非常婉惜外，也對兒童犯下嚴重罪行的刑罰、亞裔在美國受歧視等問題引起激烈討論。 照片：Getty Images / Ryan Murphy
 
@@ -4044,7 +4000,7 @@ CBC News, adaptation en chinois par Donna Chan.
 
 上周六，社區領袖、政界人士及大批民眾游行穿過布魯克林大橋（Brooklyn Bridge），呼吁為梁杰財伸張正義，他的部分家屬也參加了游行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnew-york-jie-cai-manifestation-mamdani-violence.jpg&q=75" alt="民眾游行呼吁為梁杰財伸張正義。"></div><p align="center"><em>民眾游行呼吁為梁杰財伸張正義。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/new-york-jie-cai-manifestation-mamdani-violence.jpg?w=1200&ssl=1&quality=75" alt="民眾游行呼吁為梁杰財伸張正義。"></div><p align="center"><em>民眾游行呼吁為梁杰財伸張正義。</em></p>
 
 上周六，大批民眾游行呼吁為梁杰財伸張正義，他的家屬也參加了游行。 照片：Getty Images / Ryan Murphy
 
@@ -4576,115 +4532,143 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
-
----
-### 消息：黃仁勛向美國議員披露更多婚外情
-
-*2026-12-16 16:12*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-temoingage-congres-etats-unis-26165.JPG&q=75" alt="黃仁勛。"></div><p align="center"><em>黃仁勛。</em></p>
-
-《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。 照片：Reuters / Eric Lee
-
-《紐約時報》（New York Times）援引熟悉黃仁勛作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
-
-照片：Reuters / Eric Lee
-
-兩名熟悉證詞的消息人士向路透社透露，英偉達（亦稱輝達, Nvidia）首席執行官黃仁勛上周在閉門的國會聽證會上承認，自己曾與多名外籍人士發生婚外情。
-
-幾周前，美國總統特朗普和副總統萬斯（JD Vance）曾向英偉達董事會施壓，令黃仁勛的首席執行官職務得以復職。最新披露的信息，或會加劇外界對黃仁勛是否適合繼續領導英偉達的審查。
-
-自從與黃樂（Alice Huang）以及英偉達醫療保健業務副總裁鮑威爾（Kimberly Powell）的婚外情曝光后，黃仁勛于今年11月辭職。路透社隨后援引兩名知情人士的話報道稱，黃仁勛還曾與另一名英偉達員工有過親密關系。
-
-黃樂曾擔任新加坡的英偉達客戶Megaspeed的首席執行官，而美國和新加坡當局正就該公司涉嫌向中國走私英偉達芯片一事展開調查，兩人的婚外情因而引起廣泛關注。
-
-有美國官員還指控黃樂與中國情報部門有聯系。北京否認了指控，而路透社未能聯系到她作回應。
-
-《紐約時報》（New York Times）周二援引熟悉黃仁勛上周向作機密證詞的人士報道稱，黃仁勛承認曾與臺灣一名女子以及至少另外一名外籍女子發生過性關系。
-
-《紐約時報》報道，消息人士并未提供婚外情發生的具體時間線，但表示黃仁勛給人的印象是這些關系并非長期保持，他所提供的細節亦寥寥無幾。
-
-根據12月1日閉門會議的記錄，黃仁勛曾告訴眾議院外交事務委員會，他 不認為 自己在2023年1月1日之后，曾與黃樂以外的任何非美國人士發生過婚外情。
-
-官員一直在審查其言論是否前后矛盾，這或會導致嚴重法律后果。
-
-此次聽證會是黃仁勛在短短一周多的時間里第三次接受美國國會議員的質詢。
-
-知情人士透露，參議院銀行委員會的議員正準備就商務部長盧特尼克（Howard Lutnick）與英偉達的密切關系、其對涉嫌芯片走私事件的處理方式，以及商務部是否忽視了有關其出口管制正被規避的警告進行質詢。
-
-拜登政府時期的前商務部官員拉斯凱（Lorand Laskai）周一在社交平臺X上發文稱： 盧特尼克上任后，廢除了本可以阻止英偉達向東南亞中國空殼公司出售芯片的規定。
-
-特朗普的行為也可能受到審查。他持有英偉達的股票，而英偉達也有捐款資助特朗普建造其心儀的白宮新宴會廳。
-
-康涅狄格州民主黨參議員布盧門撒爾（Richard Blumenthal）上周表示，英偉達在2025年底決定將對白宮宴會廳的捐款從500萬美元提高到2500萬美元，這讓人對政府隨后批準其向中國出售芯片的決定產生了嚴重質疑。
-
-英偉達在上周的季度文件中承認，該公司正接受多個州調查。
-
-美國司法部長布蘭奇（Todd Blanche）今年11月表示，聯邦調查局正在調查黃樂是否為中國間諜。
-
-12月6日，布蘭奇表示沒有證據表明黃仁勛構成國家安全風險。他說，司法部認為英偉達是一個 良好的企業公民 。
-
-美國當局已 起訴一名中國商人 ，指控其在為Megaspeed工作期間試圖向中國走私英偉達的高性能芯片。
-
-Thomson Reuters et Agence France-Presse, avec les informations de CBC News. adaptation en chinois par Donna Chan.
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
 
 
 ---
-### 大型網絡攻擊危機日增，聯邦政府推出應急清單
+### 加拿大、巴西與墨西哥合作應對美國貿易攻勢
 
-*2026-12-16 19:43*
+*2026-12-15 22:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fgouvernement-federal-drapeau-canada-fonctionnaires.jpg&q=75" alt="加拿大國旗。"></div><p align="center"><em>加拿大國旗。</em></p>
+巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
 
-聯邦政府近日發布了應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。 照片：La Presse canadienne / Sean Kilpatrick
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fassets%2F16x9%2Flula-carney-sheinbaum-reunion-g20-florida.JPG&q=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。</em></p>
 
-聯邦政府近日發布了應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。
+在佛羅里達州舉行的二十國集團（G20）峰會上，總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）在三方會晤時聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。 照片：The Canadian Press / Adrian Wyld
 
-照片：La Presse canadienne / Sean Kilpatrick
+在佛羅里達州舉行的二十國集團（G20）峰會上，總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）在三方會晤時聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。
 
-隨著人工智能（AI）驅動的網絡攻擊日益頻繁，聯邦政府發布了旨在保護政府網絡和關鍵基礎設施的新版網絡行動計劃，并同步推出應急清單，敦促民眾防范一旦失去網上付費、聯絡親友、獲取可靠資訊能力時的亂象。
+照片：The Canadian Press / Adrian Wyld
 
-應急清單幫助各家庭應對銀行、通信、公用事業及其他基本服務可能出現的中斷：
+總理卡尼周二宣布，與巴西和墨西哥建立新的伙伴關系，聯合起來共同抵制美國的貿易攻勢。
 
-就 應急現金 的金額是多少，財務專家指數字各人不同。
+三國承諾加強經濟一體化，減少對美國的集體依賴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-premiere%2F16x9%2Ffinances-personnelles-faillites-billets-argent-budget-main-generique-tum-10-11-23.jpg&q=75" alt="手上拿著紙幣。"></div><p align="center"><em>手上拿著紙幣。</em></p>
+三國在聯合聲明中表示： 巴西、加拿大和墨西哥將共同努力，建設一個更具韌性、競爭力、可持續性和繁榮的美洲地區，為我們的人民帶來切實利益，并為美洲更強大的未來作出貢獻。
 
-安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力。 照片：Radio-Canada / Jean-François Fortier
+除了加強全球貿易規則外，三國亦希望打擊跨國犯罪。
 
-安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力。
+在與巴西總統盧拉（Luiz Inácio Lula da Silva）舉行雙邊會晤時，卡尼表示與這位左翼總統在貿易、關鍵礦產、氣候變化和人權方面的合作，是他參加此次二十國集團（G20）峰會的 最大亮點 。
 
-照片：Radio-Canada / Jean-François Fortier
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fassets%2F16x9%2Fmark-carney.JPG&q=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。</em></p>
 
-安大略省倫敦市科技分析師兼記者利維（Carmi Levy）表示，一般的經驗法則是確保手頭有足夠應對至少三天日常開支的能力，直到管理個人財務的關鍵系統恢復正常，因此每人皆不盡相同。
+總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）上月已曾在菲律賓馬尼拉舉行的東盟（ASEAN）峰會上會晤。 照片：The Canadian Press / Adrian Wyld
 
-政府表示，如今各項服務之間的關聯性越來越強，這意味著其中一項服務的中斷可能會波及其他領域，包括通信、銀行、醫療保健、交通、電力以及信息獲取等。
+總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）上月已曾在菲律賓馬尼拉舉行的東盟（ASEAN）峰會上會晤。
 
-滑鐵盧大學（University of Waterloo）政治學教授亨斯特拉（Daniel Henstra）表示： 政府發布這項建議的原因，是因為政府沒有能力在第一時間迅速觸達每個人，因此三天是在外部援助到達前的最短自持時間。
+卡尼說： 我們有共同的愿景，我們都堅信合作能帶來更有力的行動。 卡西更不按以姓示（Da Silva )稱呼別國領導人的傳統，而沿用巴西國民常用的暱稱 盧拉 （Lula）稱呼巴西總統。
 
-亨斯特拉建議在家里存放最高100元的現金以備不時之需： 即便我說的只是100元……但在生活成本高企的危機之中，這對部分家庭來說，與額外囤積食物都會有些吃力。
+卡尼表示，過去一個月，加美談判幾乎沒有取得進展。
 
-更重要的建議是，務必確保這些現金都是小面額的。因為你得設想一下去本地商店買東西的場景：當時商家正試圖改用現金交易，他們手頭不會有太多現鈔來為你找零大面額紙幣。
+此前，加拿大一直在積極尋求與南方共同市場（Mercosur）——包括阿根廷、玻利維亞、巴西、巴拉圭和烏拉圭在內的南美貿易集團——達成自由貿易協定。但卡尼表示，與該多邊集團的談判進展過于緩慢，他現在決定單獨與巴西推進談判。
 
-利維表示，最新的指引引發了廣泛擔憂，但如果這種擔憂能讓民眾變得更加謹慎、為這類突發狀況做好準備，這并不是一件壞事。
+卡尼宣布自由貿易談判將立即啟動，此舉有望向加拿大開放巴西約2.15億人口的龐大消費市場。他表示： 盧拉和我已同意我們將加快進程。 這將成為加拿大近幾周與印度、菲律賓以及東南亞國家聯盟（ASEAN）簽署貿易協定之外的又一新進展。
 
-除了實用指引外，政府還于周二發布計劃，旨在加強聯邦網絡防御、保護關鍵基礎設施、促進全國范圍內的協作，并幫助加拿大民眾提升應對數字服務中斷的能力。
+根據總理辦公室發布的會議紀要，三國領導人討論了包括關鍵礦產、負責任的資源開發、創新以及供應鏈韌性的三邊合作的機會。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fgary-anandasangaree-nathalie-provost.JPG&q=75" alt="公共安全部長阿南達桑加里（Gary Anandasangaree）。"></div>
+討論還涉及化肥等關鍵農業用品的問題，以及三國加強農業合作、改善糧食安全和建立更具韌性的全球糧食體系的意愿；以及推進共同的環境優先事項，例如森林保護、生物多樣性保護和海洋環境保護。
 
-公共安全部長阿南達桑加里（Gary Anandasangaree）。 照片：La Presse canadienne / Adrian Wyld
+盧拉明確表示，與加拿大和墨西哥——即美國外美洲的三大經濟體——達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
 
-公共安全部長阿南達桑加里（Gary Anandasangaree）。
+盧拉表示，特朗普以 極其粗暴的方式 顛覆了世界貿易體系，基于 謊言和缺乏事實 的程序，對三國的商品加征繁重關稅。
 
-照片：La Presse canadienne / Adrian Wyld
+正如卡尼所言，加拿大與美國關系的 破裂 使其突然意識到貿易關系多元化的必要性；盧拉也表示，巴西 發現了與更多國家對話的必要性 。
 
-公共安全部長阿南達桑加里（Gary Anandasangaree）周二介紹政府網絡防御計劃時表示： 我們今天要告訴加拿大民眾的是，這些威脅不僅針對加拿大，也正席卷世界許多其他地區。
+盧拉說： 我們不只是在為失去的東西哭泣。不，我們正在尋找新的機遇。
 
-他補充說： 這些威脅正在不斷演變，且十分復雜。 他還指出，政府多年來一直在努力加強對此類威脅的防御。
+但在建立制衡美國的新聯盟之余，卡尼在峰會期間有時也向東道主示好。
 
-就在幾周前， 加拿大全球事務部的在線出口管制系統遭到入侵 ，約4600名個人和機構以及約12.5萬份文件受到影響。政府表示此次攻擊是其在聯邦系統中偵測到的更廣泛未經授權活動的一部分，這些入侵行為似乎是由使用 AI 輔助工具的惡意行為者所為。
+盡管加美兩國領導人在G20峰會上并未舉行正式雙邊會晤，但在活動接近尾聲時，卡尼主動上前與特朗普交談，兩人進行了一番看來友好的交流。
 
-The Canadian Press et Sara Jabakhanji de CBC News. Adaptation en chinois par Donna Chan.
+通訊社攝影師捕捉到卡尼開玩笑地從峰會領導人桌上拿走了特朗普的名牌，特朗普因而開懷大笑的瞬間。
+
+周一峰會致開幕詞時，盧拉在關于保護主義構成危害的長篇講話中，對特朗普進行了含蓄的抨擊。
+
+經濟增長取決于穩定、可預測性和信任。沒有什么比戰爭和全面加征關稅更違背這些目標的了。
+
+在同一場合中，卡尼也含沙射影地提到了特朗普的貿易戰。在加美貿易關系岌岌可危之際，他列舉了加拿大近期與其他國家簽署的一系列貿易協定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-trump-statue-or.jpg&q=75" alt="一座總統特朗普的金色雕像。"></div><p align="center"><em>一座總統特朗普的金色雕像。</em></p>
+
+在二十國集團（G20）領導人峰會的舉行地點、佛羅里達州特朗普國家多拉爾度假村（Trump National Doral）園區內，矗立了一座總統特朗普的金色雕像。 照片：Getty Images / MANDEL NGAN
+
+在二十國集團（G20）領導人峰會的舉行地點、佛羅里達州特朗普國家多拉爾度假村（Trump National Doral）園區內，矗立了一座總統特朗普的金色雕像。
+
+照片：Getty Images / MANDEL NGAN
+
+周一晚，特朗普在其私人的海湖莊園內舉行了盛大晚宴，款待盧拉、卡尼及其他世界領導人。
+
+就著自己與部分與會嘉賓的緊張關系，特朗普表示，大多數與會者都 很棒 。
+
+老實說，有幾個人我不喜歡。還有幾個人我甚至一點也不尊重。
+
+特朗普此前利用 高額關稅懲罰盧拉 ，原因是巴西政府起訴了盧拉的極右翼前任博索納羅（Jair Bolsonaro），原因是后者在2022年總統大選落敗后涉嫌策劃政變。
+
+特朗普與博索納羅在各自執政期間保持著密切關系。特朗普對巴西商品加征了高達50%的關稅，部分原因正是為了抗議這位前領導人所受到的對待。
+
+博索納羅的兒子弗拉維奧（Flávio Bolsonaro）近期在總統大選中同樣敗給了盧拉。今年在面臨欺詐和洗錢刑事起訴之際，他逃往特朗普居住的佛羅里達州。
+
+John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par Donna Chan.
+
+
+---
+### AI網絡攻擊：加拿大全球事務部至少12.5萬份文件被盜
+
+*2026-12-02 14:55*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fanita-anand-83547.jpg&q=75" alt="外交部長阿南德（Anita Anand）。"></div><p align="center"><em>外交部長阿南德（Anita Anand）。</em></p>
+
+外交部長阿南德（Anita Anand）表示，全球事務部已直接聯系所有受影響的個人和機構。 照片：Associated Press / Maxim Shemetov
+
+外交部長阿南德（Anita Anand）表示，全球事務部已直接聯系所有受影響的個人和機構。
+
+照片：Associated Press / Maxim Shemetov
+
+關于黑客以人工智能（AI）對聯邦政府發動網絡攻擊事件，政府證實黑客從加拿大全球事務部（Global Affairs Canada）的出口管制系統中竊取了至少12.5萬份文件，約4600名個人或機構受影響。
+
+聯邦政府 周一晚發出通報 ，表示過去幾周發現 未經授權的活動 ，懷疑由人工智能輔助、針對政府網絡發動的網絡攻擊，事件正在進行調查。
+
+外交部長阿南德（Anita Anand）周二晚透露，被盜的12.5萬份文件，來自全球事務部用于管理出口許可證和證書的NEXCOL系統。
+
+阿南德表示： 加拿大全球事務部已直接聯系所有受影響的個人和機構，通知他們此次數據泄露事件。
+
+國防部長麥堅迪也證實，攻擊亦影響了渥太華的軍事招募網站，該網站目前已被下線。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmilitaire-forces-recruitment-entretien-site-web-attacque-ia.JPG&q=75" alt="加拿大的軍事招募網站。"></div><p align="center"><em>加拿大的軍事招募網站。</em></p>
+
+12月2日周三早上，加拿大的軍事招募網站仍然關閉。 照片：Capture d'ecran de site web de https://forces.ca/
+
+12月2日周三早上，加拿大的軍事招募網站仍然關閉。
+
+照片：Capture d'ecran de site web de https://forces.ca/
+
+但政府并未提供任何有關此次泄露事件幕后黑手或攻擊來源的信息。
+
+專家表示，人工智能輔助的網絡攻擊正變得越來越普遍，美國及其他國家當局近月來均已針對這一威脅發出警告。
+
+總理卡尼告訴記者，政府正在采取 額外措施以加強防御 ，但也承認此類攻擊只會變得 更加普遍 。
+
+圭爾夫大學（University of Guelph）教授兼加拿大網絡安全與威脅情報首席研究員德漢坦哈（Ali Dehghantanha）表示，出口許可證文件可能會泄露重要信息，如由誰制造加拿大軍事技術、出口了什么物品以及運往何處。
+
+他補充稱，這些信息在實施 網絡釣魚 時也極具說服力——即詐騙分子利用個人信息誘騙目標交出更敏感的數據，例如信用卡或銀行賬戶信息。
+
+盡管攻擊的細節仍然有限，卡爾頓大學（Carleton University）教授卡文表示，事件凸顯了保持安全工具更新的重要性。
+
+專攻國家安全領域的國際關系副教授卡文說： 你的手機、你的電腦——如果你定期更新、及時安裝（安全）補丁、使用高強度密碼和多重身份驗證，黑客入侵的難度就會大大增加。
+
+因此，傳統的保護系統方法將比以往任何時候都更加重要。
+
+Ashley Burke, Jillian Kestler-D'Amours de CBC News, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -4830,97 +4814,11 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 
 ---
-### 加拿大、巴西與墨西哥合作應對美國貿易攻勢
-
-*2026-12-15 22:15*
-
-巴西總統盧拉明確表示，與加墨達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fassets%2F16x9%2Flula-carney-sheinbaum-reunion-g20-florida.JPG&q=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。</em></p>
-
-在佛羅里達州舉行的二十國集團（G20）峰會上，總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）在三方會晤時聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。 照片：The Canadian Press / Adrian Wyld
-
-在佛羅里達州舉行的二十國集團（G20）峰會上，總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）在三方會晤時聆聽墨西哥總統希恩鮑姆（Claudia Sheinbaum）發言。
-
-照片：The Canadian Press / Adrian Wyld
-
-總理卡尼周二宣布，與巴西和墨西哥建立新的伙伴關系，聯合起來共同抵制美國的貿易攻勢。
-
-三國承諾加強經濟一體化，減少對美國的集體依賴。
-
-三國在聯合聲明中表示： 巴西、加拿大和墨西哥將共同努力，建設一個更具韌性、競爭力、可持續性和繁榮的美洲地區，為我們的人民帶來切實利益，并為美洲更強大的未來作出貢獻。
-
-除了加強全球貿易規則外，三國亦希望打擊跨國犯罪。
-
-在與巴西總統盧拉（Luiz Inácio Lula da Silva）舉行雙邊會晤時，卡尼表示與這位左翼總統在貿易、關鍵礦產、氣候變化和人權方面的合作，是他參加此次二十國集團（G20）峰會的 最大亮點 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fassets%2F16x9%2Fmark-carney.JPG&q=75" alt="總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。"></div><p align="center"><em>總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）。</em></p>
-
-總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）上月已曾在菲律賓馬尼拉舉行的東盟（ASEAN）峰會上會晤。 照片：The Canadian Press / Adrian Wyld
-
-總理卡尼與巴西總統盧拉（Luiz Inácio Lula da Silva）上月已曾在菲律賓馬尼拉舉行的東盟（ASEAN）峰會上會晤。
-
-卡尼說： 我們有共同的愿景，我們都堅信合作能帶來更有力的行動。 卡西更不按以姓示（Da Silva )稱呼別國領導人的傳統，而沿用巴西國民常用的暱稱 盧拉 （Lula）稱呼巴西總統。
-
-卡尼表示，過去一個月，加美談判幾乎沒有取得進展。
-
-此前，加拿大一直在積極尋求與南方共同市場（Mercosur）——包括阿根廷、玻利維亞、巴西、巴拉圭和烏拉圭在內的南美貿易集團——達成自由貿易協定。但卡尼表示，與該多邊集團的談判進展過于緩慢，他現在決定單獨與巴西推進談判。
-
-卡尼宣布自由貿易談判將立即啟動，此舉有望向加拿大開放巴西約2.15億人口的龐大消費市場。他表示： 盧拉和我已同意我們將加快進程。 這將成為加拿大近幾周與印度、菲律賓以及東南亞國家聯盟（ASEAN）簽署貿易協定之外的又一新進展。
-
-根據總理辦公室發布的會議紀要，三國領導人討論了包括關鍵礦產、負責任的資源開發、創新以及供應鏈韌性的三邊合作的機會。
-
-討論還涉及化肥等關鍵農業用品的問題，以及三國加強農業合作、改善糧食安全和建立更具韌性的全球糧食體系的意愿；以及推進共同的環境優先事項，例如森林保護、生物多樣性保護和海洋環境保護。
-
-盧拉明確表示，與加拿大和墨西哥——即美國外美洲的三大經濟體——達成安排，是為抵消特朗普試圖主宰鄰國的企圖。
-
-盧拉表示，特朗普以 極其粗暴的方式 顛覆了世界貿易體系，基于 謊言和缺乏事實 的程序，對三國的商品加征繁重關稅。
-
-正如卡尼所言，加拿大與美國關系的 破裂 使其突然意識到貿易關系多元化的必要性；盧拉也表示，巴西 發現了與更多國家對話的必要性 。
-
-盧拉說： 我們不只是在為失去的東西哭泣。不，我們正在尋找新的機遇。
-
-但在建立制衡美國的新聯盟之余，卡尼在峰會期間有時也向東道主示好。
-
-盡管加美兩國領導人在G20峰會上并未舉行正式雙邊會晤，但在活動接近尾聲時，卡尼主動上前與特朗普交談，兩人進行了一番看來友好的交流。
-
-通訊社攝影師捕捉到卡尼開玩笑地從峰會領導人桌上拿走了特朗普的名牌，特朗普因而開懷大笑的瞬間。
-
-周一峰會致開幕詞時，盧拉在關于保護主義構成危害的長篇講話中，對特朗普進行了含蓄的抨擊。
-
-經濟增長取決于穩定、可預測性和信任。沒有什么比戰爭和全面加征關稅更違背這些目標的了。
-
-在同一場合中，卡尼也含沙射影地提到了特朗普的貿易戰。在加美貿易關系岌岌可危之際，他列舉了加拿大近期與其他國家簽署的一系列貿易協定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-trump-statue-or.jpg&q=75" alt="一座總統特朗普的金色雕像。"></div><p align="center"><em>一座總統特朗普的金色雕像。</em></p>
-
-在二十國集團（G20）領導人峰會的舉行地點、佛羅里達州特朗普國家多拉爾度假村（Trump National Doral）園區內，矗立了一座總統特朗普的金色雕像。 照片：Getty Images / MANDEL NGAN
-
-在二十國集團（G20）領導人峰會的舉行地點、佛羅里達州特朗普國家多拉爾度假村（Trump National Doral）園區內，矗立了一座總統特朗普的金色雕像。
-
-照片：Getty Images / MANDEL NGAN
-
-周一晚，特朗普在其私人的海湖莊園內舉行了盛大晚宴，款待盧拉、卡尼及其他世界領導人。
-
-就著自己與部分與會嘉賓的緊張關系，特朗普表示，大多數與會者都 很棒 。
-
-老實說，有幾個人我不喜歡。還有幾個人我甚至一點也不尊重。
-
-特朗普此前利用 高額關稅懲罰盧拉 ，原因是巴西政府起訴了盧拉的極右翼前任博索納羅（Jair Bolsonaro），原因是后者在2022年總統大選落敗后涉嫌策劃政變。
-
-特朗普與博索納羅在各自執政期間保持著密切關系。特朗普對巴西商品加征了高達50%的關稅，部分原因正是為了抗議這位前領導人所受到的對待。
-
-博索納羅的兒子弗拉維奧（Flávio Bolsonaro）近期在總統大選中同樣敗給了盧拉。今年在面臨欺詐和洗錢刑事起訴之際，他逃往特朗普居住的佛羅里達州。
-
-John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par Donna Chan.
-
-
----
 ### 零售業巨頭韋斯頓家族斥資1.2億，助加拿大運動員為國爭光
 
 *2026-12-15 18:42*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fgalen-weston-investissement-sport-canadien-excellence.JPG&q=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/galen-weston-investissement-sport-canadien-excellence.JPG?w=1200&ssl=1&quality=75" alt="韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。"></div>
 
 韋斯頓家族的 George Weston Limited 董事長韋斯頓（Galen Weston）。 照片：La Presse canadienne / Sammy Kogan
 
@@ -4934,7 +4832,7 @@ John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par 
 
 韋斯頓家族的上司公司 George Weston Limited 的業務包括零售業巨頭 Loblaw Companies Limited及房地產投資信托基金 。公司董事長韋斯頓（Galen Weston）此前已宣布，會以十億元 振興加拿大 ，今次是該承諾的其中一部分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Fjeux-olympiques%2F16x9%2Ffaits-saillants-medailles-canada-olympiqes.jpg&q=75" alt="奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。"></div><p align="center"><em>奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/jeux-olympiques/16x9/faits-saillants-medailles-canada-olympiqes.jpg?w=1200&ssl=1&quality=75" alt="奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。"></div><p align="center"><em>奧爾德姆（Megan Oldham）奪得個人首枚奧運金牌。</em></p>
 
 今年二月，奧爾德姆（Megan Oldham）在米蘭-科爾蒂納（Milan-Cortina）冬奧會自由式滑雪大跳臺項目中奪得個人首枚奧運金牌。 照片：Getty Images / Hannah Peters
 
@@ -4944,7 +4842,7 @@ John Paul Tasker de CBC News et la Presse canadienne, adaptation en chinois par 
 
 Loblaw 旗下的零售店在全國共有逾2400家店舖，包括雜貨店 Loblaws、No Frills、 Real Canadian Superstore、大統華、Maxi；以及藥房Shoppers Drug Mart、Wellwise 及 Specialty Health Network等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Floblaw-magasin-epicerie-alimentation-supermarche.jpg&q=75" alt="Loblaws雜貨店 。"></div><p align="center"><em>Loblaws雜貨店 。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/loblaw-magasin-epicerie-alimentation-supermarche.jpg?w=1200&ssl=1&quality=75" alt="Loblaws雜貨店 。"></div><p align="center"><em>Loblaws雜貨店 。</em></p>
 
 Loblaws及其名下零售店之多，在加拿大為人所知。 照片：Reuters / Chris Wattie
 
@@ -4964,7 +4862,7 @@ Loblaws及其名下零售店之多，在加拿大為人所知。
 
 兩屆奧運會大道速滑冠軍布隆丹（Ivanie Blondin）欣喜地表示： 像這樣的投資對加拿大體育的未來至關重要，有助于確保下一代運動員獲得實現夢想所需的支持和資源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Fjeux-olympiques%2F16x9%2Fivanie-blondin-patinage-vitesse-longue-piste.jpg&q=75" alt="加拿大速滑運動員布隆丹（Ivanie Blondin）。"></div>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/jeux-olympiques/16x9/ivanie-blondin-patinage-vitesse-longue-piste.jpg?w=1200&ssl=1&quality=75" alt="加拿大速滑運動員布隆丹（Ivanie Blondin）。"></div>
 
 加拿大速滑運動員布隆丹（Ivanie Blondin）。 照片：Getty Images / AFP/DANIEL MUNOZ
 
@@ -4988,7 +4886,7 @@ Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
 
 *2026-12-15 17:02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fimmobilier-construction-saskatchewan.jpg&q=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
 
 加拿大房地產協會表示，由于加拿大央行加息，令潛在買家保持觀望，11月加拿大房屋銷售出現下滑。 照片：Radio-Canada / Édith Boisvert
 
@@ -5006,7 +4904,7 @@ Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
 
 衡量平均房價的全國綜合房價指數在11月也有所回落。11月平均房價同比下跌2.9%，較2022年初房地產市場火熱時期低了約20%。卡思卡特預計，明年大多數市場的房價將繼續走低。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-premiere%2F16x9%2Fip-leve-tot-maison-a-vendre-pancarte-montreal.jpg&q=75" alt="蒙特利爾房屋放售。"></div><p align="center"><em>蒙特利爾房屋放售。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-premiere/16x9/ip-leve-tot-maison-a-vendre-pancarte-montreal.jpg?w=1200&ssl=1&quality=75" alt="蒙特利爾房屋放售。"></div><p align="center"><em>蒙特利爾房屋放售。</em></p>
 
 與去年同期相比，蒙特利爾的房屋銷量下跌16.6%。 照片：Radio-Canada / Ivanoh Demers
 
@@ -5030,7 +4928,7 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 *2026-12-14 22:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frussian-president-vladimir-putin-55970.png&q=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=1200&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
 
 在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行的二十國集團（G20）峰會中，俄羅斯總統普京通過視頻連線向各國領導人在開幕式發表講話。 照片：(Yves Herman/Reuters)
 
@@ -5048,7 +4946,7 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 特朗普表示看到雙方 試圖達成和平協議的跡象 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftrump-g20.jpg&q=75" alt="特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。"></div><p align="center"><em>特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。</em></p>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/trump-g20.jpg?w=1200&ssl=1&quality=75" alt="特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。"></div><p align="center"><em>特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。</em></p>
 
 2026年二十國集團（G20）領導人峰會在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行。 照片：Getty Images / Joe Raedle
 
@@ -5064,7 +4962,7 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 總理卡尼直接向俄羅斯總統發聲： 請允許我直接向剛剛援引第一條的普京總統說幾句。既然你想援引《聯合國憲章》，那我們不妨看看第二條：該條款規定所有會員國，尤其是安理會常任理事國，必須優先以和平方式解決爭端，并尊重其他國家的領土完整和政治獨立。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvladimir-poutine-mark-carney-g20-doral-videoconference.jpg&q=75" alt="加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。"></div>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/vladimir-poutine-mark-carney-g20-doral-videoconference.jpg?w=1200&ssl=1&quality=75" alt="加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。"></div>
 
 加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。 照片：Getty Images / Anna Moneymaker
 
@@ -5080,7 +4978,7 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 她嚴厲指出： 這場入侵不僅散播了死亡與毀滅，還推高了能源價格、加劇了通貨膨脹，并威脅到全球一半人口的糧食供應。莫斯科能夠為全球增長與和平作出的最大貢獻，就是結束這場戰爭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-dirigeants-miami-photo-groupe.JPG&q=75" alt="美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。"></div>
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/g20-dirigeants-miami-photo-groupe.JPG?w=1200&ssl=1&quality=75" alt="美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。"></div>
 
 美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。 照片：Reuters / Jonathan Ernst
 
@@ -5095,6 +4993,98 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 不過，博丘爾基夫認為普京對俄羅斯經濟慘淡現狀了解，加上特朗普的共和黨在中期選舉失利后渴望取得重大外交政策勝利，這兩大因素疊加在一起，為結束戰爭創造了強有力的動因。
 
 Mike Crawley de CBC News et Sophie-Hélène Lebeuf de Radio-Canada. Adaptation en chinois par Donna Chan.
+
+
+---
+### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
+
+*2026-12-04 00:25*
+
+“我總是鼓勵更多的醫生使用社交媒體，與大眾分享他們的醫學常識和認知，意識到社交媒體的重要作用”
+
+Dr. Yoo: 我總是鼓勵更多的醫生使用社交媒體，與大眾分享他們的醫學常識和認知，意識到社交媒體的重要作用。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/peizhong-wang.jpeg?w=1200&ssl=1&quality=75" alt="a man"></div><p align="center"><em>a man</em></p>
+
+加拿大華裔公共衛生專家王培忠教授榮獲2025年的“杰出移民貢獻獎”。 照片：Radio-Canada / Samir Bendjafer
+
+加拿大華裔公共衛生專家王培忠教授榮獲2025年的“杰出移民貢獻獎”。
+
+照片：Radio-Canada / Samir Bendjafer
+
+傳染病學專家 王培忠（Peter Peizhong Wang） （新窗口） 提醒加拿大華裔，今年的冬天流感開始得比往年早，新冠病毒也持續變異，但目前數據看，總體上危害性不算強。
+
+他呼吁民眾要持續接種疫苗，避免感染。而且，今年流感疫苗有兩款，新出了mRNA流感疫苗，大家是有選擇的。
+
+同時，他向加廣中文吐露了另一個擔憂：誤導信息和虛假信息在網絡上依然盛行，做科研和醫學普及的同時，他還必須花時間進行科學信息傳播。
+
+他表示，盡管過去了幾年，社交媒體上對于新冠疫苗的陰謀論仍不斷推陳出新，以致民眾對疫苗的不信任度上升，對政府處理大流行的支持度下降。
+
+他擔心當下一次大流行到來，包括此前采取過嚴厲 動態清零 政策的中國，民眾的配合度會更低。
+
+根據英國廣播公司BBC的報道，該國認為疫苗安全、有效的成年人比例從2018年的90%下降至2023年的約70%。而援引YouGov的民調顯示，認為疫苗存在未披露的有害副作用的英國成年人比例，已從2019年的19%上升至2024年的30%。
+
+王培忠舉例說，去年，加拿大失去了麻疹消除（measles elimination）認證狀態。
+
+加拿大自1998年以來一直保持麻疹消除認證狀態。但由于2024年10月開始的跨轄區疫情導致同一病毒株持續傳播超過12個月，加拿大已于2025年11月失去了這一認證。
+
+而且，如果加拿大希望恢復麻疹消除認證，需要符合幾個條件，包括證明該疫情毒株在至少一整年內沒有出現持續的地方性傳播；以及各社區的疫苗接種覆蓋率需達到約95%，以維持群體免疫。
+
+而美國也在今年10月7日失去了麻疹消除認證。
+
+王培忠表示，當人們詢問，加拿大是否準備好了下一場大流行的時候，他的答案是，從前景來看，短期內發生大流行的可能性并不是很高，但如果問準備好沒有，他覺得，沒有準備好。
+
+他介紹說，從硬件來講，加拿大學到了教訓，比如疫苗生產研發能力肯定比新冠疫情前要高。但從政府的公信力，民眾對疫苗的懷疑論等等來講，做得很差。
+
+有報道稱，自 2020 年以來，聯邦政府已在疫苗、治療藥物和生物制造項目上投資了 25 億加元。而且，疫苗的本土生產正在加速，包括莫德納（Moderna）、GSK 、Sanofi等公司都與加拿大簽訂了合同，在疫苗生產能力上有了保障。
+
+(視頻：溫哥華急診醫生Dr. Jeff Yoo醫生采訪短視頻成功吸引民眾）
+
+期待更多醫學人士加入社交媒體傳播 最近，加拿大廣播公司CBC的一篇英文報道，介紹了一位在溫哥華的 韓裔醫生Dr. Jeff Yoo （新窗口） 。
+
+他是溫哥華一家醫院急診室的醫生，業余時間在TikTok上制作醫學短片。
+
+他的方式是，在醫院門口，隨機訪問路過的不同科室醫生，請他們用通俗易懂的語言解釋自己專業，并為普通聽眾提出建議。
+
+此外，他也詢問那些醫生，需要多少年的專業學習才成為他那個領域的醫生。通常，在加拿大答案是至少十年，甚至十八年 —— 他希望以此來告訴大眾，醫生們更值得信任。
+
+目前，Dr. Yoo 已經有超過40萬的訂閱者，獲得超過750萬的點贊。
+
+他告訴CBC記者，制作這些短片是他的興趣，更重要的是，他希望以當代人能夠遇見和喜歡的方式，傳播醫學常識，一點點對抗謀論、誤導信息、以及虛假信息。
+
+他認為，AI 、社交媒體和互聯網從根本上顛覆了醫生從業的方式和醫生和患者的關系。
+
+Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫生，醫生給出信息和意見。但現在，患者會帶著他們從AI或者podcast聽來的信息，質詢醫生，令醫生感覺不知從何開始，很具挑戰性。
+
+對此，王培忠教授表示十分同意。他認為，提醒人們對錯誤信息和虛假信息保持警惕性，是醫學工作者堅持要做的事情，尤其是當下。
+
+他也在考慮，如果有政府資金支持，也會請有自媒體經驗的人來做醫學傳播短片等。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/vaccination-38078.jpg?w=1200&ssl=1&quality=75" alt="Un enfant se fait vacciner."></div><p align="center"><em>Un enfant se fait vacciner.</em></p>
+
+全加拿大的衛生部門開始接種流感以及新冠疫苗。 照片：Reuters / Hannah Beier
+
+全加拿大的衛生部門開始接種流感以及新冠疫苗。
+
+照片：Reuters / Hannah Beier
+
+創辦北美華人健康 2019年，王培忠教授和幾位志同道合的醫學專業人士創辦了北美華人健康（Centre for New Immigrants Well-bing, CNIW）。
+
+之后不久，新冠疫情爆發。王培忠和他的團隊一直利用這個渠道，向大家傳播流行病學常識，緩和大家的緊張。
+
+在疫情期間，他們與加拿大公共衛生署合作，做疫苗推廣項目，在華裔社區推廣疫苗接種。
+
+同樣是在大疫情期間，他們協助調查華人遭遇歧視的狀況，并發表了相關報告。
+
+他們的團隊還在隔離期間，在心理健康層面做了很多工作。
+
+王培忠稱，北美華人健康另一個重要目標是，培養醫學衛生健康的年輕人。他們組織相關夏令營，成效很不錯。
+
+他表示，今年，北美華人健康中心得到了加拿大公共衛生署和約克郡的支持，繼續就華裔老人健康狀況等做出調查和建議。
+
+不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
 
 
 ---
@@ -5208,6 +5198,8 @@ Mike Crawley de CBC News et Sophie-Hélène Lebeuf de Radio-Canada. Adaptation e
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
+
 
 ---
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
@@ -5287,6 +5279,8 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
 
 照片：Radio Canada International / Samir Bendjafer
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
 
 
 ---
@@ -5378,6 +5372,8 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
+
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -5465,6 +5461,8 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 夏明教授認為，希望華裔在社交媒體上留意一下，是否有人刻意帶風向，動用水軍把一個國家安全，全球AI競爭的嚴肅問題，變成一個私人道德，甚至歸咎于種族的討論。
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
 
 
 ---
@@ -5578,6 +5576,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
+
 
 ---
 ### 【評論】加拿大正試圖在美中之間尋找平衡，成效如何？
@@ -5671,6 +5671,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。
 
 照片：Radio-Canada / Statistics Canada/CBC
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
 
 
 ---
@@ -5908,6 +5910,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
+
 
 ---
 ### 【專訪】葉銘恒進入加拿大歐洲歌唱大賽選拔終選名單：我有信心
@@ -5990,6 +5994,8 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
+
 
 ---
 ### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”
@@ -6071,6 +6077,8 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
 
 2008年，老牛出版作品《印第安悲歌》（本人提供）
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
 
 
 ---
@@ -6194,6 +6202,8 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：Radio-Canada / 本人提供
 
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>
+
 
 ---
 ### 【報道】香港失明人士陸耀輝獲安省律師資格：為人權努力，回饋加拿大
@@ -6297,3 +6307,5 @@ Hong Kong people participate in their annual pro-democracy march to insist their
 陸耀輝在10月19日，安省律師宣誓典禮上留影。
 
 照片：Radio-Canada / 本人提供
+
+<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/funeral-jiecai-liang-new-york.JPG?w=1200&ssl=1&quality=75" alt="扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。"></div><p align="center"><em>扶靈者擡著42歲華裔移民廚師梁杰財(Jacky Liang）的靈柩離開殯儀館。</em></p>

@@ -316,6 +316,108 @@
 
 
 ---
+### 紐約政要出席梁傑財告別式　民眾追思要求修法
+
+*2026-12-19 03:52｜更新：2026-12-19 04:01｜廖漢原*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1282x900_wmky_0_C20261219000001.jpg?w=800&ssl=1&quality=75" alt="紐約市長曼達尼在梁傑財告別式發表談話，敘述梁傑財在紐約的生活。中央社記者廖漢原紐約攝 115年12月19日"></div><p align="center"><em>紐約市長曼達尼在梁傑財告別式發表談話，敘述梁傑財在紐約的生活。中央社記者廖漢原紐約攝 115年12月19日</em></p>
+
+（中央社記者 廖漢原 紐約18日專電）在紐約地鐵站遭青少年暴力攻擊身亡的中國移民梁傑財的親屬，今天在布魯克林舉行告別式。紐約州長與市長等政要出席，民眾在殯儀館路旁悼念，要求修改法律與推動族裔正義。
+
+中國移民廚師梁傑財11月25日夜間在紐約布魯克林一處地鐵站，遭青少年暴力攻擊昏迷傷重不治。梁傑財家屬今天在布魯克林的萬壽殯儀館舉行告別式。
+
+民眾在上午8時開放弔唁前已在殯儀館外排隊等候，紐約市警方在場維持秩序。
+
+梁傑財的親友與表弟吳繼明等出席告別式，紐約州長侯可（Kathy Hochul）、紐約市長曼達尼（Zohran Mamdani）、紐約選出的聯邦眾議員孟昭文與當地民意代表等到場。
+
+侯可致詞表示，知道這對華裔、亞裔美籍人士與紐約人來說是深度損失，許多人忍受歧視、殘酷、怠慢與騷擾等，許多人保持沉默，但沉默必須打破。大家有不同生活、臉孔、背景今天聚集在此，要釋出不再容忍的簡單訊息，攻擊一人就是攻擊所有人。
+
+曼達尼對梁傑財在美國的生活指出，他付出許多，給予他人的多過自己。他喜歡唱歌，洗澡時、唱卡拉OK時大聲唱。
+
+他說：「大家談梁傑財如何喜歡紐約，他愛這裡，我們也愛他們留在這裡。我將永遠深度悲傷，他在紐約最後片段是殘酷的時刻。」
+
+梁傑財的表弟吳繼明致詞說：「我多麼希望沒出現在你們面前，如果一切可以改變，我願意放棄所有的關注。」
+
+他表示：「剩下的路我們一起走，一根蠟燭的光芒或許非常微弱，但千千萬萬蠟燭聚在一起，足以照亮漫漫長夜。讓逝者安息，讓生者覺醒，讓正義得到伸張，讓善良擁有力量。星星之火可以燎原，我們都是梁傑財。」
+
+告別式結束後，梁傑財的兒子與家屬一行人，在路旁大批民眾目送下，驅車前往史塔登島（Staten Island）海濱墓園（Moravian Cemetery）舉行下葬儀式。
+
+梁傑財命喪地鐵站與司法審訊發展，過去兩週引起全美關注。紐約市與美國主要城市陸續舉行大型集會遊行，要求政治人物關注種族歧視、亞裔安全、青少年法律刑責等問題。（編輯：徐睿承）1151219
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1200x900_wmky_0_C20261219000002.jpg?w=800&ssl=1&quality=75" alt="梁傑財在布魯克林舉行告別式，紐約州長侯可發表談話。中央社記者廖漢原紐約攝 115年12月19日"></div><p align="center"><em>梁傑財在布魯克林舉行告別式，紐約州長侯可發表談話。中央社記者廖漢原紐約攝 115年12月19日</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1200x900_wmky_0_C20261219000003.jpg?w=800&ssl=1&quality=75" alt="在紐約地鐵站遇暴力身亡的中國移民廚師梁傑財親屬，在布魯克林一處殯儀館為亡者舉行告別式。中央社記者廖漢原紐約攝 115年12月19日"></div><p align="center"><em>在紐約地鐵站遇暴力身亡的中國移民廚師梁傑財親屬，在布魯克林一處殯儀館為亡者舉行告別式。中央社記者廖漢原紐約攝 115年12月19日</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/820x1200_wmky_0_C20261219000004.jpg?w=800&ssl=1&quality=65" alt="梁傑財告別式場外擺設遺照供出席人士悼念。中央社記者廖漢原紐約攝 115年12月19日"></div><p align="center"><em>梁傑財告別式場外擺設遺照供出席人士悼念。中央社記者廖漢原紐約攝 115年12月19日</em></p>
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261219/1200x900_wmky_0_C20261219000005.jpg?w=800&ssl=1&quality=75" alt="大批紐約華裔市民在布魯克林殯儀館場外聚集，高舉標語並呼喊法律改革等口號。中央社記者廖漢原紐約攝 115年12月19日"></div><p align="center"><em>大批紐約華裔市民在布魯克林殯儀館場外聚集，高舉標語並呼喊法律改革等口號。中央社記者廖漢原紐約攝 115年12月19日</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：梁傑財、曼達尼、侯可、布魯克林
+
+
+---
+### 輝達晶片走私風波擴大　Megaspeed印尼分支遭美列黑名單
+
+*2026-12-19 04:10｜徐睿承*
+
+（中央社華盛頓18日綜合外電報導）美國川普政府今天將數十家企業列入貿易黑名單，其中包括新加坡雲端服務公司Megaspeed的印尼子公司。這是美國在輝達（Nvidia）風波延燒之際，加強打擊先進晶片走私至中國的行動之一。
+
+路透社報導，根據今天公布於「聯邦公報」（Federal Register）的公告，負責監督出口管制的美國商務部以國家安全及技術轉移風險疑慮為由，將47個實體列入出口管制實體清單（Entity List）之中，包括3家中國企業在內。
+
+Megaspeed旗下印尼子公司Megaspeed International Indonesia，是這次遭列入黑名單的多家區域雲端服務業者之一。
+
+美國商務部指出，這些企業存在「重大風險」，可能已經或將涉及把先進運算產品轉供至受關切的最終用途或終端使用者，其中包括向受關切的遠端使用者提供大量運算資源。
+
+遭列入這份清單的企業，實際上將被禁止取得美國先進技術。
+
+Megaspeed尚未立即回應置評請求。
+
+Megaspeed採購數十億美元輝達晶片並涉嫌將其走私至中國，遭美國及新加坡當局調查，美國商務部正面臨加強對中國科技出口限制的壓力。
+
+輝達執行長黃仁勳承認與Megaspeed前執行長黃樂（Alice Huang）有婚外情。部分美國官員懷疑黃樂與中國情報機構有關聯，北京否認相關指控。路透社尚未聯繫上黃樂取得回應。
+
+隨著審查日益嚴格，美國商務部將Megaspeed列入貿易黑名單，並公布一項新規，旨在阻止中國客戶遠端使用設於東南亞資料中心的美國人工智慧（AI）晶片。
+
+此外，美國商務部長盧特尼克（Howard Lutnick）17日在國會議員質詢時表示，政府計劃推出新的晶片追蹤規定，以協助防止晶片轉運至中國。
+
+華府對中國採取強硬立場的人士擔心，北京可能利用這些晶片大幅提升軍事能力，並削弱美國在AI技術的領先地位。（編譯： 徐睿承 ）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：黃樂、Megaspeed、實體清單、人工智慧、美國商務部、輝達、黃仁勳、中國
+
+
+---
 ### 美參院通過跨黨派農業法案　食品補助改革延後2年實施
 
 *2026-12-19 02:34｜徐睿承*
@@ -499,82 +601,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：范斯、美國總統大選、盧比歐、美國國家廣播公司新聞網、共和黨、彭博、川普
-
-
----
-### 沙丘3電影服裝靈感來自達賴喇嘛　中國試映場取消
-
-*2026-12-18 23:20｜廖文綺*
-
-（中央社台北18日電）科幻史詩電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。外界認為，與電影劇組日前在海外採訪中透露男主角「甜茶」片中服裝造型靈感來自達賴喇嘛有關。
-
-「沙丘：第三部」原訂19、20日在北京、上海和深圳等地試映，今天中國社群媒體微博有多名網友討論試映場遭取消，包括北京、上海、深圳都有網友貼出被平台退票的通知。
-
-「沙丘3或將撤檔」的詞條也衝上微博熱搜。
-
-在中國購票平台貓眼APP上，原本還有販售19、20日上海的試映場，目前已不可見，只剩下26日以後的場次。
-
-據X平台帳號「李老師不是你老師」貼文指出，原因可能與「沙丘：第三部」劇組在海外受訪時透露男主角「甜茶」提摩西夏勒梅（Timothée Chalamet）服裝造型靈感來自達賴喇嘛有關。
-
-有網友認為，考慮到這一話題的政治敏感性，該片在中國大陸地區的宣傳及上映或受影響。
-
-美國時尚媒體「W magazine」10日刊出文章「達賴喇嘛與『魔女嘉莉』如何啟發『沙丘：第三部』的創作」。「沙丘：第三部」的服裝設計師韋斯特（Jacqueline West）在訪問中提及，電影中男主角身穿一件類似僧侶的長袍，靈感來自達賴喇嘛穿過的一套衣服。
-
-她還說，「（提摩西）非常喜歡這件衣服。他說，當他穿上這件衣服時，整個人就像苦行僧一樣，沉沉地坐到地板上，擺出瑜伽姿勢」。（編輯： 廖文綺 /馮昭）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：達賴喇嘛、微博、中國大陸
-
-
----
-### 梁傑財紐約喪禮　民眾大排長龍送別、西裝遺照前獻白花
-
-*2026-12-18 23:02｜陳正健*
-
-（中央社紐約18日綜合外電報導）中國移民廚師梁傑財最近在紐約地鐵遇害，引發社區強烈不滿，北京當局也予以譴責，紐約今天起舉行一系列梁傑財喪葬儀式，民眾大排長龍進入殯儀館，館外則有人留下各式花束。
-
-法新社報導，梁傑財於12月4日傷重不治，享年42歲。在此數日前，他在紐約地鐵月台遭人猛烈毆打，過程被錄影拍下，涉嫌施暴的兩名男孩目前已被控謀殺罪。
-
-上午8時過後（格林威治時間1300），民眾大排長龍，陸續進入布魯克林區班森賀（Bensonhurst）社區殯儀館。
-
-殯儀館外，前來致意的民眾留下各式花束，其中包括一座大型白色花飾，擺放在梁傑財身穿西裝的肖像照下方。現場有大批警力戒備。
-
-稍後，官員將發表談話，民眾也將有機會瞻仰梁傑財的遺容。梁傑財的遺體安葬前，將有銅管樂隊伴奏的送葬隊伍行進，最後安葬於紐約史塔登島區（Staten Island）。
-
-梁傑財生前曾在一家中餐館每班工作11小時，將所得寄回家中給家人。（編譯： 陳正健 ）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：梁傑財、紐約地鐵
 
 
 ---
@@ -940,21 +966,21 @@
 
 
 ---
-### 高通證實正在全球裁員　反映手機晶片業績差衝擊
+### 梁傑財紐約喪禮　民眾大排長龍送別、西裝遺照前獻白花
 
-*2026-12-18 21:34｜更新：2026-12-18 21:47｜張正芊*
+*2026-12-18 23:02｜陳正健*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F960x640_wmkn_642350189279_0.jpg&q=75" alt="美國晶片業巨擘高通證實正在全球進行裁員。（路透社）"></div><p align="center"><em>美國晶片業巨擘高通證實正在全球進行裁員。（路透社）</em></p>
+（中央社紐約18日綜合外電報導）中國移民廚師梁傑財最近在紐約地鐵遇害，引發社區強烈不滿，北京當局也予以譴責，紐約今天起舉行一系列梁傑財喪葬儀式，民眾大排長龍進入殯儀館，館外則有人留下各式花束。
 
-（中央社倫敦18日綜合外電報導）美國晶片業巨擘高通（Qualcomm）今天在向倫敦證券交易所遞交有關收購英國同業Alphawave的監管文件中揭露，其正在全球進行裁員，但未說明集團有多少職位會受影響。
+法新社報導，梁傑財於12月4日傷重不治，享年42歲。在此數日前，他在紐約地鐵月台遭人猛烈毆打，過程被錄影拍下，涉嫌施暴的兩名男孩目前已被控謀殺罪。
 
-路透社10月已獨家披露，高通執行長艾蒙（Cristiano Amon）發布內部通知表示，將在年度考核後在全球進行「以績效為依據的裁員」。如今消息證實這則報導。
+上午8時過後（格林威治時間1300），民眾大排長龍，陸續進入布魯克林區班森賀（Bensonhurst）社區殯儀館。
 
-高通是全球最大智慧手機晶片製造商之一，但今年因記憶體價格飆漲，導致消費性電子產品在幾個主要市場需求受影響、銷售銳減，衝擊到高通。
+殯儀館外，前來致意的民眾留下各式花束，其中包括一座大型白色花飾，擺放在梁傑財身穿西裝的肖像照下方。現場有大批警力戒備。
 
-高通11月發布的第4季智慧手機晶片銷售額不如華爾街預期，歸咎於需求疲軟及iPhone製造商蘋果（Apple）相關營收下滑。當時高通股價便應聲下跌。
+稍後，官員將發表談話，民眾也將有機會瞻仰梁傑財的遺容。梁傑財的遺體安葬前，將有銅管樂隊伴奏的送葬隊伍行進，最後安葬於紐約史塔登島區（Staten Island）。
 
-高通今天在申報文件中說，其原先預期，去年已完成的Alphawave收購案不會造成這家公司人力有任何顯著裁減；但如今預估，原屬Alphawave的員工將有約5%被裁。（編譯：張正芊）1151218
+梁傑財生前曾在一家中餐館每班工作11小時，將所得寄回家中給家人。（編譯： 陳正健 ）1151218
 
 ---
 
@@ -962,7 +988,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -972,7 +998,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：蘋果、裁員、高通
+標籤：梁傑財、紐約地鐵
 
 
 ---
@@ -1032,6 +1058,42 @@
 
 
 ---
+### 高通證實正在全球裁員　反映手機晶片業績差衝擊
+
+*2026-12-18 21:34｜更新：2026-12-18 21:47｜張正芊*
+
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/960x640_wmkn_642350189279_0.jpg?w=800&ssl=1&quality=75" alt="美國晶片業巨擘高通證實正在全球進行裁員。（路透社）"></div><p align="center"><em>美國晶片業巨擘高通證實正在全球進行裁員。（路透社）</em></p>
+
+（中央社倫敦18日綜合外電報導）美國晶片業巨擘高通（Qualcomm）今天在向倫敦證券交易所遞交有關收購英國同業Alphawave的監管文件中揭露，其正在全球進行裁員，但未說明集團有多少職位會受影響。
+
+路透社10月已獨家披露，高通執行長艾蒙（Cristiano Amon）發布內部通知表示，將在年度考核後在全球進行「以績效為依據的裁員」。如今消息證實這則報導。
+
+高通是全球最大智慧手機晶片製造商之一，但今年因記憶體價格飆漲，導致消費性電子產品在幾個主要市場需求受影響、銷售銳減，衝擊到高通。
+
+高通11月發布的第4季智慧手機晶片銷售額不如華爾街預期，歸咎於需求疲軟及iPhone製造商蘋果（Apple）相關營收下滑。當時高通股價便應聲下跌。
+
+高通今天在申報文件中說，其原先預期，去年已完成的Alphawave收購案不會造成這家公司人力有任何顯著裁減；但如今預估，原屬Alphawave的員工將有約5%被裁。（編譯：張正芊）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：蘋果、裁員、高通
+
+
+---
 ### 以色列新總理：以軍將續留加薩　哈瑪斯仍未瓦解
 
 *2026-12-18 21:28｜更新：2026-12-18 21:58｜陳正健*
@@ -1065,84 +1127,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：艾森科特、總理、以色列國防軍、以色列、哈瑪斯、伊斯蘭聖戰組織、尼坦雅胡、加薩
-
-
----
-### 日本北海道外海規模7.2地震　最大震度5強
-
-*2026-12-18 21:14｜更新：2026-12-18 21:50｜戴雅真*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1047x704_wmkn_494545400301_0.jpg&q=75" alt="日本北海道東方外海18日晚間發生規模7.2地震。（圖取自日本氣象廳網頁jma.go.jp）"></div><p align="center"><em>日本北海道東方外海18日晚間發生規模7.2地震。（圖取自日本氣象廳網頁jma.go.jp）</em></p>
-
-（中央社記者 戴雅真 東京18日專電）日本北海道東方外海今天晚間發生規模7.2地震，震源深度40公里，北海道別海町觀測到最大震度5強，搖晃範圍遍及北海道、東北及關東部分地區。日本氣象廳指出，日本沿岸可能出現些微海面變動，但無須擔心海嘯造成災害。
-
-根據日本氣象廳觀測，地震發生於日本時間18日晚間9時55分左右（台灣時間晚間8時55分），震央位於北緯43.7度、東經147.0度，氣象廳一度發布緊急地震速報。
-
-北海道別海町觀測到最大震度5強；根室市、清里町、濱中町、中標津町及標津町觀測到震度5弱；函館市、釧路市、羅臼町等北海道多地，以及青森縣八戶市、岩手縣盛岡市等地均觀測到震度4。
-
-此外，宮城縣及山形縣部分地區觀測到震度3；北海道札幌市、宮城縣仙台市及秋田縣、福島縣、茨城縣、栃木縣、新潟縣部分地區觀測到震度2。就連關東地區的埼玉縣、千葉縣，以及日本海沿岸的石川縣輪島市也觀測到震度1。（編輯：楊昇儒）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：地震、北海道、日本氣象廳
-
-
----
-### 共同社：日中關係僵局難解　對美傾斜日益明顯
-
-*2026-12-18 20:52｜馮昭*
-
-（中央社台北18日電）日本首相高市早苗今年秋季以來配合出席各項國際會議展開的一系列外交行程落幕。日本共同社撰文分析，綜觀這段期間的外交表現，日中關係仍看不到改善前景，日本外交重心不得不繼續向美國傾斜。
-
-日本共同社中文網17日刊文表示，高市早苗在國會就台灣議題的答辯（2025年11月「台灣有事」說）導致對中關係惡化，已成為沉重負擔。
-
-據日本政府相關人士透露，美國總統川普敦促高市早苗與中國國家主席習近平對話，持續面臨在大國之間艱難周旋的局面。
-
-文章分析，高市早苗繼11月在中國深圳舉行的亞太經濟合作會議（APEC）領袖峰會後，於12月20國集團（G20）峰會訪美期間，再次尋求與習近平對話的機會。儘管以支援甘肅地震災區為話題實現了交談，但最終仍未能找到改善關係的突破口。
-
-另一方面，儘管當時尚未正式決定，高市仍告知川普，日本政府「將於近期公布『國家安全保障戰略』」。考量到川普要求盟國增加國防支出，高市在訪美前便敲定，將2027年度起5年間的國防支出定為約66.3兆日圓（新台幣13兆5400億元）。首相官邸相關人士透露：「這場會談是經過周密規劃後舉行的。」
-
-高市並請求川普協助北韓綁架日本人問題，以及俄羅斯拘留北海道新聞社記者一事。在日本與北韓、俄羅斯之間難題堆積如山的情況下，也給外界留下「依賴美國」的印象。
-
-在「多元外交」方面，文章指出，歷任日本首相一直積極利用聯合國大會、東南亞國家協會（ASEAN）相關領袖會議、APEC峰會、G20峰會等國際會議，作為領袖外交的舞台。
-
-2017年，時任日本首相安倍晉三出席4場國際會議期間，舉行的正式雙邊會談次數合計超過30次。2022年和2023年，時任日本首相岸田文雄也分別舉行10次以上。
-
-高市在今年聯合國大會期間、東協相關領袖會議期間、G20峰會期間各舉行3次雙邊會談。但她未利用出席會議的機會，順道訪問會議主辦國以外的國家。
-
-自民黨資深人士指出：「為了避免出現美中兩國攜手合作的局面，與歐洲及東協各國建立關係也很重要。」曾任閣員的人士推測：「只要高市擔任首相，惡化的日中關係就不會改變。」（編輯： 馮昭 /廖文綺）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：日中關係、美國、習近平、高市早苗、亞太經濟合作會議、安倍晉三、川普、日本、中國、20國集團
 
 
 ---
@@ -1195,6 +1179,46 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、證監會、港交所、國台辦、香港、台商、台企聯、中國國務院
+
+
+---
+### 沙丘3電影服裝靈感來自達賴喇嘛　中國試映場取消
+
+*2026-12-18 23:20｜廖文綺*
+
+（中央社台北18日電）科幻史詩電影「沙丘：第三部」正在台灣熱映，中國原訂31日上映，並於19、20日舉辦多場試映，卻突傳取消。外界認為，與電影劇組日前在海外採訪中透露男主角「甜茶」片中服裝造型靈感來自達賴喇嘛有關。
+
+「沙丘：第三部」原訂19、20日在北京、上海和深圳等地試映，今天中國社群媒體微博有多名網友討論試映場遭取消，包括北京、上海、深圳都有網友貼出被平台退票的通知。
+
+「沙丘3或將撤檔」的詞條也衝上微博熱搜。
+
+在中國購票平台貓眼APP上，原本還有販售19、20日上海的試映場，目前已不可見，只剩下26日以後的場次。
+
+據X平台帳號「李老師不是你老師」貼文指出，原因可能與「沙丘：第三部」劇組在海外受訪時透露男主角「甜茶」提摩西夏勒梅（Timothée Chalamet）服裝造型靈感來自達賴喇嘛有關。
+
+有網友認為，考慮到這一話題的政治敏感性，該片在中國大陸地區的宣傳及上映或受影響。
+
+美國時尚媒體「W magazine」10日刊出文章「達賴喇嘛與『魔女嘉莉』如何啟發『沙丘：第三部』的創作」。「沙丘：第三部」的服裝設計師韋斯特（Jacqueline West）在訪問中提及，電影中男主角身穿一件類似僧侶的長袍，靈感來自達賴喇嘛穿過的一套衣服。
+
+她還說，「（提摩西）非常喜歡這件衣服。他說，當他穿上這件衣服時，整個人就像苦行僧一樣，沉沉地坐到地板上，擺出瑜伽姿勢」。（編輯： 廖文綺 /馮昭）1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：達賴喇嘛、微博、中國大陸
 
 
 ---

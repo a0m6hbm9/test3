@@ -1,3 +1,23 @@
+### Australia and Sri Lanka medicos help collapsed groundskeeper at rained-out ODI
+
+*2026-12-18 20:14*
+
+A member of the ground staff in Dambulla is assisted by Australia and Sri Lanka team staff after collapsing on the field during a rained-out second ODI.
+
+標籤：Cricket、Sport
+
+
+---
+### Rain cools off Queensland this weekend, uncertainty around tropical low
+
+*2026-12-18 20:00｜Hannah Walsh*
+
+The Bureau of Meteorology says to rethink your beach plans this weekend as most of Queensland can expect scattered showers and storms.
+
+標籤：Weather、Weather Forecasts
+
+
+---
 ### Wine drinkers rethink their festive pour as low-alcohol options gain popularity
 
 *2026-12-18 19:30｜Elsie Adamo*
@@ -48,7 +68,7 @@ A five-month-old baby who was not given a CT scan at a regional Victorian hospit
 
 
 ---
-### Jones feels '100 per cent' as he awaits judgement
+### Judge deliberates Alan Jones ruling as 82-day trial concludes
 
 *2026-12-18 19:07｜Isobel Roe*
 
@@ -118,16 +138,6 @@ Former national security and policing leaders have challenged the royal commissi
 
 
 ---
-### Severe heatwave brewing for southern Australia before Christmas
-
-*2026-12-18 18:00｜Tom Saunders*
-
-Another heatwave is forecast to descend across Australia's southern states in the lead-up to Christmas.
-
-標籤：Weather、Weather Forecasts
-
-
----
 ### Survivors, families hope royal commission findings steer Australia forward
 
 *2026-12-18 18:00*
@@ -135,16 +145,6 @@ Another heatwave is forecast to descend across Australia's southern states in th
 Rabbi Yehoram Ulman has shared the prayer he has for his grandson, whose father was killed during the Bondi terror attack.
 
 標籤：Royal Commissions、Terrorism、Religion、Judaism
-
-
----
-### Chef Shannon Bennett says fine dining is an 'easy target'
-
-*2026-12-18 18:00｜Velvet Winter*
-
-The Vue de monde founder upped stumps in Melbourne to start again in Byron Bay, but the journey hasn't been without its bumps.
-
-標籤：Documentaries、Arts, Culture and Entertainment、Television、Food and Drink
 
 
 ---
@@ -158,7 +158,17 @@ Last December, Anthony Albanese didn't want a royal commission. Now the oppositi
 
 
 ---
-### Microsoft warns world is 'not ready' if AI breaks encryption safeguards
+### 'Disinterest and ignorance' could be the biggest threats to global stability
+
+*2026-12-18 18:00｜Laura Tingle*
+
+After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.
+
+標籤：Nuclear Weapons、International Organisations、World Politics
+
+
+---
+### Fears AI will crack encryption prompts urgent warning from Microsoft
 
 *2026-12-18 18:00｜Cam Wilson*
 
@@ -168,13 +178,23 @@ It is too dangerous to wait more than a year to upgrade encryption, Microsoft wa
 
 
 ---
-### 'Disinterest and ignorance' could be the biggest threats to global stability
+### Severe heatwave brewing for southern Australia before Christmas
 
-*2026-12-18 18:00｜Laura Tingle*
+*2026-12-18 18:00｜Tom Saunders*
 
-After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.
+Another heatwave is forecast to descend across Australia's southern states in the lead-up to Christmas.
 
-標籤：Nuclear Weapons、International Organisations、World Politics
+標籤：Weather、Weather Forecasts
+
+
+---
+### Chef Shannon Bennett on haters, elitism and $10 coffees
+
+*2026-12-18 18:00｜Velvet Winter*
+
+The Vue de monde founder upped stumps in Melbourne to start again in Byron Bay, but the journey hasn't been without its bumps.
+
+標籤：Documentaries、Arts, Culture and Entertainment、Television、Food and Drink
 
 
 ---
@@ -225,23 +245,3 @@ Australia looked to be having a rare genuinely good day in Adelaide before some 
 Steve Smith's glorious catch in the first session is made all the more painful for New Zealand as Tom Latham drops his opposing captain late on day two. Here are the quick hits from the second Test at the Adelaide Oval.
 
 標籤：Cricket、Sport
-
-
----
-### Landlord seeks to keep Rundle Mall's David Jones store open
-
-*2026-12-18 08:10*
-
-Property investor Precision Group says it is hopeful of securing a future for the David Jones outlet in Adelaide's Rundle Mall, which is among stores across the country slated for closure.
-
-標籤：Retail Industry
-
-
----
-### Nearly 5,000 people affected by AMP Bank cyber attack
-
-*2026-12-18 07:58｜Nassim Khadem and Yiying Li*
-
-Financial services giant AMP Bank is the latest victim of Australian businesses targeted by cybercriminals, with the data of nearly 5,000 people leaked.
-
-標籤：Cyber Security、Banking、Credit and Lending、Consumer Protection
