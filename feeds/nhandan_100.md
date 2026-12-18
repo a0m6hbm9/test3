@@ -786,13 +786,15 @@ T2航站楼：结构和基础建设项目已基本完成；机电系统和自动
 
 *2026-12-18 09:00｜更新：2026-12-18 10:50｜Nhan Dan Online*
 
+2026年12月18日上午，越南国家银行所公布的越盾对美元的中心汇率为25725。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3bjHigK0JP8dh4kKvmnLjwSvZnlPll0y0-fKHWAX1MTA%2Fty-gia-4876.jpg.webp&q=75"></div>
 
-2026年12月18日星期五 09:00
+2026年12月01日星期二 23:32
 
-越南外汇和黄金市场的相关信息【图表新闻】
+12月1日越南证券市场数据一览 【图表新闻】
 
-2026年12月18日上午，越南国家银行所公布的越盾对美元的中心汇率为25725。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1676.07点和227.31点。
 
 標籤：越南外汇、黄金市场、越盾、越南国家银行、美元、中心汇率、'越南外汇、中心汇率'
 
@@ -1162,11 +1164,11 @@ LoopNet公司代表阮娟（Quyên Nguyễn）表示，该空间将为企业、�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNToX2r271BgNQXW38ErDCFGr2Zp-G3S8iMGpQz7BPqUEuw%2Fdsc-8630.jpg.webp&q=75"></div>
 
-2026年12月18日星期五 00:12
+2026年12月14日星期一 16:15
 
-越共中央总书记、国家主席苏林出席国家主席办公厅2027年核心任务部署会议【组图】
+越南政府总理黎明兴出席2027年医疗卫生工作部署会议【组图】
 
-12月17日下午，越共中央总书记、国家主席苏林在河内出席国家主席办公厅2026年工作总结暨2027年核心任务部署会议。
+12月14日上午，越南政府总理黎明兴在河内出席2027年医疗卫生工作部署会议。
 
 標籤：司法工作、黎明兴总理、'司法工作、黎明兴总理'
 

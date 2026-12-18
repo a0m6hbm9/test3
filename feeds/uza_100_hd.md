@@ -340,16 +340,6 @@
 
 
 ---
-### 乌兹别克斯坦国家银行推出人民币兑换服务
-
-*2025-06-02 14:28｜Sherzod Isayev*
-
-自2025年6月1日起，乌兹别克斯坦共和国与中华人民共和国之间的免签证协议生效，允许两国公民免签证旅行，停留时间最长为30天。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F12%2F17%2F09%2F51%2FSdXSer1vMGjkHRpmvtsWRJ0o2aCt7HQY_low.jpg&q=75" alt="企业家可能被允许开展货币兑换服务"></div><p align="center"><em>企业家可能被允许开展货币兑换服务</em></p>
-
-
----
 ### 俄罗斯空军基地遭到大规模袭击
 
 *2025-06-02 08:30｜Sherzod Isayev*
@@ -357,6 +347,16 @@
 6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F21%2F12%2F36%2FU1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg&q=75" alt="基辅是否加大了对莫斯科的攻势？"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
+
+
+---
+### 乌兹别克斯坦国家银行推出人民币兑换服务
+
+*2025-06-02 14:28｜Sherzod Isayev*
+
+自2025年6月1日起，乌兹别克斯坦共和国与中华人民共和国之间的免签证协议生效，允许两国公民免签证旅行，停留时间最长为30天。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F12%2F17%2F09%2F51%2FSdXSer1vMGjkHRpmvtsWRJ0o2aCt7HQY_low.jpg&q=75" alt="企业家可能被允许开展货币兑换服务"></div><p align="center"><em>企业家可能被允许开展货币兑换服务</em></p>
 
 
 ---

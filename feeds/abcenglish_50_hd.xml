@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T07:48:21+00:00</updated>
+  <updated>2026-12-18T08:10:54+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,34 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/property-group-seeks-buyer-for-david-jones-rundle-mall-store/107518724</id>
+    <title>Landlord seeks to keep Rundle Mall's David Jones store open</title>
+    <updated>2026-12-18T08:10:54+00:00</updated>
+    <content type="html"><![CDATA[<p>Property investor Precision Group says it is hopeful of securing a future for the David Jones outlet in Adelaide's Rundle Mall, which is among stores across the country slated for closure.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/property-group-seeks-buyer-for-david-jones-rundle-mall-store/107518724"/>
+    <summary>Property investor Precision Group says it is hopeful of securing a future for the David Jones outlet in Adelaide's Rundle Mall, which is among stores across the country slated for closure.</summary>
+    <category term="Retail Industry"/>
+    <published>2026-12-18T08:10:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942</id>
+    <title>Breaking: Nearly 5,000 people affected by AMP Bank cyber attack</title>
+    <updated>2026-12-18T07:58:55+00:00</updated>
+    <author>
+      <name>Nassim Khadem</name>
+    </author>
+    <content type="html"><![CDATA[<p>Financial services giant AMP Bank is the latest victim of Australian businesses targeted by cybercriminals, with the data of nearly 5,000 people leaked.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942"/>
+    <summary>Financial services giant AMP Bank is the latest victim of Australian businesses targeted by cybercriminals, with the data of nearly 5,000 people leaked.</summary>
+    <category term="Cyber Security"/>
+    <category term="Banking"/>
+    <category term="Credit and Lending"/>
+    <category term="Consumer Protection"/>
+    <published>2026-12-18T07:58:55+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/narre-warren-further-charges-fatal-crash-pregnant-woman/107518688</id>
     <title>Teen accused of street racing over crash that killed pregnant woman</title>
@@ -277,7 +305,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/simple-cleaning-tips-for-bbq-before-after-use/107428794</id>
-    <title>How and how often you should clean your barbecue</title>
+    <title>How (and how often) you should clean your barbecue</title>
     <updated>2026-12-18T05:03:07+00:00</updated>
     <author>
       <name>Amy Sheehan</name>
@@ -348,35 +376,5 @@
     <summary>The Sydney woman's defence team argues she was subject to a "public hearing on the court" and questioned the reliability of witness statements.</summary>
     <category term="Courts"/>
     <published>2026-12-18T04:27:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/tas-indigenous-activist-ruth-langford-sentenced-over-protest/107515806</id>
-    <title>Indigenous anti-logging activist not punished for 'principled' protest</title>
-    <updated>2026-12-18T04:18:50+00:00</updated>
-    <author>
-      <name>Ashleigh Barraclough</name>
-    </author>
-    <content type="html"><![CDATA[<p>Ruth Langford, also known as Tipruthanna, will have to pay just $82 in court costs after no conviction was recorded for trespass in a Tasmanian logging coupe.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/tas-indigenous-activist-ruth-langford-sentenced-over-protest/107515806"/>
-    <summary>Ruth Langford, also known as Tipruthanna, will have to pay just $82 in court costs after no conviction was recorded for trespass in a Tasmanian logging coupe.</summary>
-    <category term="Courts"/>
-    <category term="Forestry, Logging and Timber Industry"/>
-    <published>2026-12-18T04:18:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/jewish-community-reacts-to-antisemitism-royal-commission-report/107516294</id>
-    <title>Jewish leaders say disagreement isn't 'licence to demonise Jews'</title>
-    <updated>2026-12-18T04:08:27+00:00</updated>
-    <author>
-      <name>Isabella Ross</name>
-    </author>
-    <content type="html"><![CDATA[<p>While the antisemitism royal commission's recommendations are "very promising", Australian Jews do not yet feel safe, says one of the community's leaders.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/jewish-community-reacts-to-antisemitism-royal-commission-report/107516294"/>
-    <summary>While the antisemitism royal commission's recommendations are "very promising", Australian Jews do not yet feel safe, says one of the community's leaders.</summary>
-    <category term="Royal Commissions"/>
-    <category term="Judaism"/>
-    <published>2026-12-18T04:08:27+00:00</published>
   </entry>
 </feed>

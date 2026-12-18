@@ -1,3 +1,23 @@
+### Landlord seeks to keep Rundle Mall's David Jones store open
+
+*2026-12-18 08:10*
+
+Property investor Precision Group says it is hopeful of securing a future for the David Jones outlet in Adelaide's Rundle Mall, which is among stores across the country slated for closure.
+
+標籤：Retail Industry
+
+
+---
+### Breaking: Nearly 5,000 people affected by AMP Bank cyber attack
+
+*2026-12-18 07:58｜Nassim Khadem*
+
+Financial services giant AMP Bank is the latest victim of Australian businesses targeted by cybercriminals, with the data of nearly 5,000 people leaked.
+
+標籤：Cyber Security、Banking、Credit and Lending、Consumer Protection
+
+
+---
 ### Teen accused of street racing over crash that killed pregnant woman
 
 *2026-12-18 07:48*
@@ -178,7 +198,7 @@ A mother from Gunning in southern New South Wales is urging every Australian to 
 
 
 ---
-### How and how often you should clean your barbecue
+### How (and how often) you should clean your barbecue
 
 *2026-12-18 05:03｜Amy Sheehan*
 
@@ -225,23 +245,3 @@ A District Court judge finds Jack Bowd, 25, was driving a speeding ute that cras
 The Sydney woman's defence team argues she was subject to a "public hearing on the court" and questioned the reliability of witness statements.
 
 標籤：Courts
-
-
----
-### Indigenous anti-logging activist not punished for 'principled' protest
-
-*2026-12-18 04:18｜Ashleigh Barraclough*
-
-Ruth Langford, also known as Tipruthanna, will have to pay just $82 in court costs after no conviction was recorded for trespass in a Tasmanian logging coupe.
-
-標籤：Courts、Forestry, Logging and Timber Industry
-
-
----
-### Jewish leaders say disagreement isn't 'licence to demonise Jews'
-
-*2026-12-18 04:08｜Isabella Ross*
-
-While the antisemitism royal commission's recommendations are "very promising", Australian Jews do not yet feel safe, says one of the community's leaders.
-
-標籤：Royal Commissions、Judaism

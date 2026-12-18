@@ -22,7 +22,7 @@
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe299%2Flive%2F1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg.webp&q=75" alt="在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。"></div><p align="center"><em>在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F04be%2Flive%2F8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75" alt="一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
@@ -150,6 +150,8 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 該名女孩是梁傑財在紐約市地鐵被毆打致死案件中被起訴的三名青少年之一。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1828%2Flive%2F998135f0-fa6c-11f1-b3c1-5b52aed17e3c.jpg.webp&q=75" alt="2026年12月12日，美國紐約布魯克林，民眾聚集在漢密爾頓堡公園大道地鐵站外舉行守夜活動，燭光照亮了擺放在鮮花前的梁傑財遺照"></div><p align="center"><em>2026年12月12日，美國紐約布魯克林，民眾聚集在漢密爾頓堡公園大道地鐵站外舉行守夜活動，燭光照亮了擺放在鮮花前的梁傑財遺照</em></p>
+
 圖像加註文字， 梁傑財將於星期五出殯。
 
 圖像來源， Anadolu via Getty Images
@@ -171,8 +173,6 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 這名未成年少女的律師星期一（14日）辯稱，她面臨的指控相對輕微，而且不應對梁傑財的死亡負上任何責任，因為她從未離開列車，而致命襲擊發生在月台上。
 
 少女案件的下一次聆訊定於1月11日舉行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe299%2Flive%2F1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg.webp&q=75" alt="在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。"></div><p align="center"><em>在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。</em></p>
 
 另外兩名涉嫌施襲者分別是17歲和13歲的少年，兩人均被控謀殺罪。
 
@@ -235,6 +235,10 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0lk4lmz.jpg.webp&q=75" alt="音頻加註文字， 中國電動車產業為何崛起？"></div><p align="center"><em>音頻加註文字， 中國電動車產業為何崛起？</em></p>
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1828%2Flive%2F998135f0-fa6c-11f1-b3c1-5b52aed17e3c.jpg.webp&q=75" alt="2026年12月12日，美國紐約布魯克林，民眾聚集在漢密爾頓堡公園大道地鐵站外舉行守夜活動，燭光照亮了擺放在鮮花前的梁傑財遺照"></div><p align="center"><em>2026年12月12日，美國紐約布魯克林，民眾聚集在漢密爾頓堡公園大道地鐵站外舉行守夜活動，燭光照亮了擺放在鮮花前的梁傑財遺照</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe299%2Flive%2F1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg.webp&q=75" alt="在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。"></div><p align="center"><em>在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。</em></p>
 
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 
@@ -558,8 +562,6 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 
 奧克蘭市長韋恩·布朗（Wayne Brown）事發時向提問記者連番爆粗，並發出死亡威脅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F179e%2Flive%2F20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg.webp&q=75" alt="2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話"></div><p align="center"><em>2026年9月11日，新西蘭奧克蘭市長韋恩·布朗（Wayne Brown）在奧克蘭的 Te Waihorotiu 火車站出席新城市鐵路線（City Rail Link）通車典禮時發表講話</em></p>
-
 圖像加註文字， 韋恩·布朗自2022年起擔任奧克蘭市長。
 
 新西蘭最大城市的市長表示，他將接受衝突調解培訓。此前，一名記者就他早前的中國之行向他提問，他卻威脅要殺死對方。
@@ -577,6 +579,10 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 她寫道，布朗隨即對她連番爆粗。他說：「你叫我白癡？你才是白癡，你這個女人。」
 
 她說，當她告訴布朗，自己想跟他談談中國之行時，布朗邀請她到他的辦公室，並威脅要殺死她。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1828%2Flive%2F998135f0-fa6c-11f1-b3c1-5b52aed17e3c.jpg.webp&q=75" alt="2026年12月12日，美國紐約布魯克林，民眾聚集在漢密爾頓堡公園大道地鐵站外舉行守夜活動，燭光照亮了擺放在鮮花前的梁傑財遺照"></div><p align="center"><em>2026年12月12日，美國紐約布魯克林，民眾聚集在漢密爾頓堡公園大道地鐵站外舉行守夜活動，燭光照亮了擺放在鮮花前的梁傑財遺照</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe299%2Flive%2F1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg.webp&q=75" alt="在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。"></div><p align="center"><em>在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。</em></p>
 
 她寫道：「到了這個時候，我身上已經沾了不少市長的口水。」
 
@@ -631,6 +637,8 @@ BBC事實查核（BBC Verify）深入研究了其他國家如何為公共廣播�
 一名熟悉程序的消息人士向BBC證實，這些報導屬實。
 
 消息人士補充，這是回應共和黨眾議員埃莉斯·斯特凡尼克（Elise Stefanik）的提問。她問黃仁勳曾與來自多少國家的女性發生性關係。BBC已聯繫斯特凡尼克辦公室求證。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1828%2Flive%2F998135f0-fa6c-11f1-b3c1-5b52aed17e3c.jpg.webp&q=75" alt="2026年12月12日，美國紐約布魯克林，民眾聚集在漢密爾頓堡公園大道地鐵站外舉行守夜活動，燭光照亮了擺放在鮮花前的梁傑財遺照"></div><p align="center"><em>2026年12月12日，美國紐約布魯克林，民眾聚集在漢密爾頓堡公園大道地鐵站外舉行守夜活動，燭光照亮了擺放在鮮花前的梁傑財遺照</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe299%2Flive%2F1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg.webp&q=75" alt="在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。"></div><p align="center"><em>在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。</em></p>
 
@@ -1127,6 +1135,10 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 在外界特別關切的台灣問題上，中方通報稱，習近平闡述了中方立場，而特朗普表示美國對台政策不變，「不支持台灣地區領導人的想法和舉動」。截至發稿，美方未有明確交代有關台灣問題的闡述。
 
 香港大學學者黃裕舜（Brian Wong）向BBC中文表示，特朗普在這次會晤中很可能重申了一些他相信能夠安撫習近平的說法，包括在台灣問題上的表態，以及強調自己與習近平的私人友誼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1828%2Flive%2F998135f0-fa6c-11f1-b3c1-5b52aed17e3c.jpg.webp&q=75" alt="2026年12月12日，美國紐約布魯克林，民眾聚集在漢密爾頓堡公園大道地鐵站外舉行守夜活動，燭光照亮了擺放在鮮花前的梁傑財遺照"></div><p align="center"><em>2026年12月12日，美國紐約布魯克林，民眾聚集在漢密爾頓堡公園大道地鐵站外舉行守夜活動，燭光照亮了擺放在鮮花前的梁傑財遺照</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe299%2Flive%2F1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg.webp&q=75" alt="在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。"></div><p align="center"><em>在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。</em></p>
 
 不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
 
@@ -2938,7 +2950,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 其中一些細胞想必已在她的生殖系統內定居，包括卵巢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe299%2Flive%2F1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg.webp&q=75" alt="在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。"></div><p align="center"><em>在1997年於特朗普的海湖莊園度假村拍攝的一張照片中，傑弗里·愛潑斯坦與唐納德·特朗普並肩站立。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F04be%2Flive%2F8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg.webp&q=75" alt="傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。"></div><p align="center"><em>傑克·克拉克（Jack Clark）身穿灰色西裝、白色襯衫，站在霓虹藍色背景的舞台上發言。</em></p>
 
 親子鑑定之所以未能確認她是孩子的生母，是因為從基因鑑定的結果來看，莉迪雅其實是孩子們的姨母。
 

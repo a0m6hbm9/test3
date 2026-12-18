@@ -1,58 +1,140 @@
+### 政府预计年底白俄罗斯外债将减少22%
+
+*2026-12-18 11:23*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797581827_50323_big.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+白通社明斯克12月18日电 白通社报道。总理亚历山大·图尔钦介绍了今年经济工作的条件。他在第七届全白俄罗斯人民大会第三次会议上介绍2026年白俄罗斯2026-2030年社会经济发展规划执行结果时公布了这一信息。
+
+亚历山大·图尔钦表示：“第一，国家债务偿付高峰。预计到年底，外债总额将减少22%，其占GDP比重将下降6个百分点。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2F870.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+订阅我们：
+
+
+---
+### 卢卡申科谈全白俄罗斯人民大会议程：有经济就会有国防和社会发展
+
+*2026-12-18 11:12*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797581715_50321_big.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+白通社明斯克12月18日电 白通社记者报道，白俄罗斯总统、第七届全白俄罗斯人民大会主席亚历山大·卢卡申科在全白俄罗斯人民大会会议上强调，国家经济发展与保障安全和社会方向密切相关。
+
+第七届全白俄罗斯人民大会第三次会议第二天的主要议程是政府关于2026年执行白俄罗斯2026至2030年社会经济发展规划情况的报告。
+
+白俄罗斯领导人强调：“今天我们把重点放在经济问题上，因为此前我们（白通社注：在全白俄罗斯人民大会会议上）审议了我国安全问题，没有向人民隐瞒任何东西。这是一枚硬币的两面。有经济，就意味着有国防，也有我国发展的社会方向。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2F870.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+订阅我们：
+
+
+---
+### 图尔钦谈2026年出口：将比计划多挣42亿美元
+
+*2026-12-18 11:11*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797581852_50320_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克12月18日电 白通社记者报道，总理亚历山大·图尔钦在第七届全白俄罗斯人民大会第三次会议上介绍2026年白俄罗斯2026至2030年社会经济发展规划执行成果时表示，2026年白俄罗斯商品和服务出口将增长近12%，达到585亿美元。
+
+亚历山大·图尔钦说：“据我们评估，我们将比今年计划多挣42亿美元。”
+
+订阅我们：
+
+
+---
+### 白俄罗斯全年国内生产总值将达约1110亿美元
+
+*2026-12-18 11:09*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797581376_50319_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+白通社明斯克12月18日电 白通社记者报道，总理亚历山大·图尔钦在第七届全白俄罗斯人民大会第三次会议上介绍2026年白俄罗斯2026至2030年社会经济发展规划执行成果时表示，白俄罗斯全年国内生产总值将达约1110亿美元。
+
+亚历山大·图尔钦说：“经济中几乎每五卢布就有一卢布用于投资。投资额估计超过200亿美元，符合2026年既定任务。”
+
+订阅我们：
+
+
+---
+### 白俄罗斯与卡卢加州计划加强农工综合体合作
+
+*2026-12-18 11:01*
+
+白通社明斯克12月18日电 白通社从农业和粮食部新闻处获悉，白俄罗斯与卡卢加州确定了农工综合体合作前景。
+
+白俄罗斯农业和粮食部代表团对卡卢加州进行工作访问。副州长亚历山大·叶夫列莫夫会见了来宾。
+
+双方讨论了经验交流和可能的联合项目。会晤成果确定了进一步联合倡议的方向。
+
+农业和粮食部种植业总局局长尼古拉·列希克指出：“这是我们定期互访的延续，旨在交流经验、完善或建立更加友好温暖的关系。我们的会晤更聚焦于种植业，具体谈到在保护地温室农场生产蔬菜和花卉植物。”
+
+订阅我们：
+
+
+---
+### 五年发展规划落实与人事问题：第七届全白俄罗斯人民大会第三次会议第二天开始
+
+*2026-12-18 10:59*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797580974_50318_big.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
+
+白通社明斯克12月18日电 白通社记者报道，在白俄罗斯总统、全白俄罗斯人民大会主席亚历山大·卢卡申科主持下，第七届全白俄罗斯人民大会第三次会议第二天在共和国宫开始。
+
+活动在全国所有主要电视频道和广播以及网络资源上直播，包括多媒体门户网站VIDEOBEL.BY和白俄罗斯总统网站。
+
+第二天会议的主要议程之一，是政府报告。总理亚历山大·图尔钦将就2026年执行2026至2030年白俄罗斯社会经济发展规划作报告，代表们将讨论此前既定计划的落实进展。
+
+随后将解决宪法法院和最高法院的人事问题。将付诸表决的是：免去一名宪法法院法官和选举一名宪法法院法官，选举七名最高法院法官和免去三名最高法院法官职务。
+
+此外，全白俄罗斯人民大会会议上将首次选举中央选举委员会组成。
+
+前一天，会议第一天，白俄罗斯总统亚历山大·卢卡申科向人民和议会发表咨文。白俄罗斯领导人在讲话中谈到了国家安全问题、该领域的风险和挑战，指出了国家的对外政策利益和与其他国家合作的发展方向。他介绍了国家在经济和社会领域的主要成果，回应了人们的诉求，并因全白俄罗斯人民大会成立30周年指出了其特殊意义。此外，国家元首回答了会议参与者的问题。
+
+第七届全白俄罗斯人民大会第三次会议第一天以在首都体育宫举行的节日音乐会“30年·同一个故事”结束。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FNPET5646_result.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FNPET6084_result.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FNPET7985_result.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FNPET7767_result.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FNPET6995_result.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FNPET4950_result.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FNPET6166_result.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FNPET6322_result.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FNPET6190_result.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FNPET6427_result.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FNPET7623_result.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FNPET6490_result.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+自2024年起，全白俄罗斯人民大会以宪法地位每年举行会议。今年对全白俄罗斯人民大会来说是周年纪念，距1996年10月第一次大会召开已30年。为纪念这一重要日期设立了周年纪念章。数千名在不同年份参加大会工作的代表获颁该纪念章。白通社出版社与全白俄罗斯人民大会和信息部共同出版了纪实图书《全白俄罗斯人民大会30年。全白俄罗斯人民大会是我们的可靠基础》。
+
+全白俄罗斯人民大会是白俄罗斯最高代表制人民权力机构，确定社会和国家发展的战略方向，保障宪法制度的不可动摇、代际传承和公民和谐。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2F870.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+订阅我们：
+
+
+---
 ### 布列斯特州扩大对非洲出口并开始向拉美新市场供货
 
-*2026-12-18 10:42｜更新：2026-12-18 10:43*
+*2026-12-18 10:42*
 
-Friday, 18 December 2026
-
-布列斯特州扩大对非洲出口并开始向拉美新市场供货
-
-第七届全白俄罗斯人民大会第三次会议继续进行
-
-谢尔盖延科谈全白俄罗斯人民大会的意义：“明确的工作指针”
-
-美国代表在白俄罗斯会晤中向基辅代表团转交新的和平建议
-
-中国外交官：中国愿与白俄罗斯共同扩大互利合作
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-卢卡申科确认白俄罗斯愿扩大与卡塔尔的对话和发展接触
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797579765_50315_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797579765_50315_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社布列斯特12月18日电 白通社从布列斯特州执行委员会经济委员会获悉，布列斯特州2026年扩大了对非洲出口，并开始向两个拉美国家供货。
 
@@ -64,265 +146,81 @@ Friday, 18 December 2026
 
 经济委员会指出：“非洲国家进行了一系列官方和商务访问。与越南在劳街省地区间协议框架内的合作提升到新水平，确定了经贸和社会领域新的协作方向。正在发展与印度的地区间合作。”例如，布列斯特州与马哈拉施特拉邦建立合作有前景。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797433958_50205_medium.jpg&q=75"></div>
-
-白俄罗斯与萨哈林州前10个月贸易额增长近89%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797419774_50184_medium.jpg&q=75"></div>
-
-白俄罗斯与俄罗斯确定考虑货物供应预期确认系统的跨境贸易协作程序
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797419255_50182_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797411866_50175_medium.jpg&q=75"></div>
-
-白俄罗斯计划到 2030 年完成液压件进口替代任务 ：工业部
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797358528_50160_medium.jpg&q=75"></div>
-
-沙特阿拉伯商界代表团将于 12 月 21 日至 23 日访问白俄罗斯
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797358661_50152_medium.jpg&q=75"></div>
-
-白俄罗斯两天内完成俄乌大规模战俘交换，逾两千人命运就此改变
-
-noindex /noindex /noindex
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
+订阅我们：
 
 
 ---
 ### 第七届全白俄罗斯人民大会第三次会议继续进行
 
-*2026-12-18 10:36｜更新：2026-12-18 10:47*
-
-Friday, 18 December 2026
-
-布列斯特州扩大对非洲出口并开始向拉美新市场供货
-
-第七届全白俄罗斯人民大会第三次会议继续进行
-
-谢尔盖延科谈全白俄罗斯人民大会的意义：“明确的工作指针”
-
-美国代表在白俄罗斯会晤中向基辅代表团转交新的和平建议
-
-中国外交官：中国愿与白俄罗斯共同扩大互利合作
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-卢卡申科确认白俄罗斯愿扩大与卡塔尔的对话和发展接触
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797579436_50314_big.jpg&q=75"></div>
+*2026-12-18 10:36*
 
 白通社明斯克12月18日电 白通社报道，第七届全白俄罗斯人民大会第三次会议于12月17日至18日在明斯克举行。其代表包括所有权力分支、地方人民代表苏维埃和公民社会的代表。与嘉宾一起，约2000人参加会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0323_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0323_result.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0204_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0204_result.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0267_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0267_result.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0288_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0288_result.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0491_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0491_result.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0551_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0551_result.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMGUK0003_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMGUK0003_result.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0144_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0144_result.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0574_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0574_result.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0141_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0141_result.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0602_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0602_result.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0177_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0177_result.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0325_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0325_result.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FMGUK0345_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FMGUK0345_result.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0372_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FMGUK0372_result.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0410_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0410_result.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2587_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2587_result.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_2617_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_2617_result.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FPIV_2664_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FPIV_2664_result.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3292_result-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3292_result-1.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3311_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3311_result.jpg&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3340_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3340_result.jpg&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3431_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3431_result.jpg&q=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FPIV_3443_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FPIV_3443_result.jpg&q=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FPIV_9398_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FPIV_9398_result.jpg&q=75" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9441_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9441_result.jpg&q=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9542_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9542_result.jpg&q=75" alt="Image 27"></div><p align="center"><em>Image 27</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9690_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9690_result.jpg&q=75" alt="Image 28"></div><p align="center"><em>Image 28</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797578295_50313_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797574732_50308_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797495229_50234_medium.jpg&q=75"></div>
-
-克鲁普科：全白俄罗斯人民大会的决定不是宣言，而是体现在人民生活和地区发展中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494738_50233_medium.jpg&q=75"></div>
-
-第七届全白俄罗斯人民大会第三次会议开始工作
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494317_50232_medium.jpg&q=75"></div>
-
-最后准备就绪：共和国宫一切就绪迎接全白俄罗斯人民大会，代表们对会议有何期待？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494043_50231_medium.jpg&q=75"></div>
-
-赫列宁：全白俄罗斯人民大会最重要的职能是表明对国家所选道路的支持
-
-白俄罗斯两天内完成俄乌大规模战俘交换，逾两千人命运就此改变
-
-noindex /noindex /noindex
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
+订阅我们：
 
 
 ---
 ### 谢尔盖延科谈全白俄罗斯人民大会的意义：“明确的工作指针”
 
-*2026-12-18 10:17｜更新：2026-12-18 10:18*
+*2026-12-18 10:17*
 
-Friday, 18 December 2026
-
-谢尔盖延科谈全白俄罗斯人民大会的意义：“明确的工作指针”
-
-美国代表在白俄罗斯会晤中向基辅代表团转交新的和平建议
-
-中国外交官：中国愿与白俄罗斯共同扩大互利合作
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-卢卡申科确认白俄罗斯愿扩大与卡塔尔的对话和发展接触
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797578295_50313_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797578295_50313_big.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 白通社明斯克12月18日电 白通社从众议院新闻处获悉，全白俄罗斯人民大会代表、众议院议长伊戈尔·谢尔盖延科在全白俄罗斯人民大会第一天工作结束后表示，全白俄罗斯人民大会有助于明确每位代表在社会中的作用。
 
@@ -330,129 +228,29 @@ Friday, 18 December 2026
 
 据他所说，国家元首的讲话详细分析了对外政治形势、我国边境和邻近国家形成的局势以及今天存在的威胁，包括军事威胁和邻国军事化。谈到了加强防御能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1347_rezultat1347-1-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1347_rezultat1347-1-2.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 此外，亚历山大·卢卡申科指出了我国对外政治活动的优先方向：在联盟国家框架内、与中国及其他最亲密盟友的进一步发展。
 
 伊戈尔·谢尔盖延科强调，谈到经济发展时，总统明确提出了具体方向的任务，指出了政府需要关注的问题方面和问题。白俄罗斯领导人向议员团提出了社会政策方面的任务，涉及支持家庭和妇女，还谈到了其他现实议题，确定了人们的生活标准。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1712_rezultat1712_rezultat1712_rezultat1712_rezultat1712_rezultat1712_rezultat1712-1-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1712_rezultat1712_rezultat1712_rezultat1712_rezultat1712_rezultat1712_rezultat1712-1-1.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 在审议国家国内生活其他方面时，总统指出了公民诉求、媒体和社交网络中反映最强烈的问题。其中包括动物保护问题，对此作了重点强调。责成在这个问题上整顿秩序，并在立法层面画上句号。
 
 伊戈尔·谢尔盖延科总结说：“今天还有很多需要思考。最主要的是，总统所谈的一切清晰、易懂、可及，表明国家元首深刻掌握国内和世界局势，我们需要以此为基础来开展工作。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797574732_50308_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2F870.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797495229_50234_medium.jpg&q=75"></div>
-
-克鲁普科：全白俄罗斯人民大会的决定不是宣言，而是体现在人民生活和地区发展中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494738_50233_medium.jpg&q=75"></div>
-
-第七届全白俄罗斯人民大会第三次会议开始工作
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494317_50232_medium.jpg&q=75"></div>
-
-最后准备就绪：共和国宫一切就绪迎接全白俄罗斯人民大会，代表们对会议有何期待？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494043_50231_medium.jpg&q=75"></div>
-
-赫列宁：全白俄罗斯人民大会最重要的职能是表明对国家所选道路的支持
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797492950_50229_medium.jpg&q=75"></div>
-
-中国外交官指出全白俄罗斯人民大会在维护白俄罗斯国家稳定和长期发展中的作用
-
-白俄罗斯两天内完成俄乌大规模战俘交换，逾两千人命运就此改变
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
+订阅我们：
 
 
 ---
 ### 美国代表在白俄罗斯会晤中向基辅代表团转交新的和平建议
 
-*2026-12-18 10:11｜更新：2026-12-18 10:43*
+*2026-12-18 10:11*
 
-Friday, 18 December 2026
-
-布列斯特州扩大对非洲出口并开始向拉美新市场供货
-
-第七届全白俄罗斯人民大会第三次会议继续进行
-
-谢尔盖延科谈全白俄罗斯人民大会的意义：“明确的工作指针”
-
-美国代表在白俄罗斯会晤中向基辅代表团转交新的和平建议
-
-中国外交官：中国愿与白俄罗斯共同扩大互利合作
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-卢卡申科确认白俄罗斯愿扩大与卡塔尔的对话和发展接触
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797577896_50312_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797577896_50312_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月18日电 白通社报道，美利坚合众国向乌克兰提出了解决乌克兰冲突的新建议。文件在12月16日于白俄罗斯境内举行的会晤中移交给了乌克兰代表团。据《国家报》报道，乌克兰外交部代表格奥尔基·季希通报了这一消息。
 
@@ -466,111 +264,39 @@ Friday, 18 December 2026
 
 12月15日和16日，白俄罗斯举行了俄罗斯与乌克兰大规模战俘交换。12月15日按500对500方案进行交换，12月16日按502对502进行。12月16日，美国总统特使史蒂夫·威特科夫和贾里德·库什纳抵达白俄罗斯观察交换进程。威特科夫称此次交换是乌克兰冲突史上最大规模，并表示希望它成为最终解决冲突道路上的一步。交换在白俄罗斯总统亚历山大·卢卡申科的庇护下进行。白方承担了所有必要问题的组织工作。美国总统特使约翰·科尔感谢白俄罗斯总统成功组织俄罗斯联邦与乌克兰在“新古塔”检查站的战俘交换。他强调，战俘交换进行得非常成功。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797575441_50310_medium.jpg&q=75"></div>
+订阅我们：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797493359_50230_medium.jpg&q=75"></div>
 
-乌克兰女记者评论库什纳参与白俄罗斯人道主义任务
+---
+### 中国外交官：中国愿与白俄罗斯共同扩大互利合作
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797492186_50227_medium.jpg&q=75"></div>
+*2026-12-18 10:00*
 
-《每日镜报》：白俄罗斯是俄乌人道主义问题上的不变调解者
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797575441_50310_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797491659_50226_medium.jpg&q=75"></div>
+白通社明斯克12月18日电 白通社记者报道，中华人民共和国驻白俄罗斯临时代办孙艳萍作为贵宾应邀出席第七届全白俄罗斯人民大会第三次会议时，向白通社记者表示，中国愿与白俄罗斯共同扩大互利合作。
 
-"最可怕的事情已经过去"：两国战俘在白俄罗斯交换
+这位外交官强调：“中国和白俄罗斯是真正的朋友，相互信任、相互支持，也是共同发展的好伙伴。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797490917_50225_medium.jpg&q=75"></div>
+孙艳萍指出，2027年是中华人民共和国与白俄罗斯共和国建交35周年。
 
-"再次感受到家的温暖"：俄罗斯战俘讲述共同的夙愿
+这位中国外交官表示：“中方愿继续与白方一道，不断巩固战略互信，扩大互利合作，共同促进发展繁荣，提高两国人民福祉。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797490239_50224_medium.jpg&q=75"></div>
+白俄罗斯与中国于1992年1月20日建立外交关系，并达到全天候全面战略伙伴关系水平（2022年9月予以确认）。
 
-无处方的人性化与专业精神：戈梅利医务人员谈交换战俘时的救助
+白俄罗斯总统亚历山大·卢卡申科定期访华也证实了政治互动的高水平。
 
-白俄罗斯两天内完成俄乌大规模战俘交换，逾两千人命运就此改变
-
-noindex /noindex /noindex
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
+订阅我们：
 
 
 ---
 ### 卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
 
-*2026-12-18 09:45｜更新：2026-12-18 10:32*
-
-白俄罗斯总统卢卡申科在第七届全白俄罗斯人民大会咨文中回顾国家三十年历程时表示，白俄罗斯“靠自身力量，也靠共同努力，走出了危机”，一步一个脚印地建成了主权独立、政治经济自给自足的国家。“时间证明，我们建设得不错。我们避免了战争。”他强调，这是“人民意志、力量和品格的结果”。
-
-Friday, 18 December 2026
-
-谢尔盖延科谈全白俄罗斯人民大会的意义：“明确的工作指针”
-
-美国代表在白俄罗斯会晤中向基辅代表团转交新的和平建议
-
-中国外交官：中国愿与白俄罗斯共同扩大互利合作
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-卢卡申科确认白俄罗斯愿扩大与卡塔尔的对话和发展接触
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797576882_50311_big.jpg&q=75"></div>
+*2026-12-18 09:45*
 
 白俄罗斯总统、全白俄罗斯人民大会主席亚历山大·卢卡申科在第七届全白俄罗斯人民大会第三次会议上向白俄罗斯共和国人民和议会发表咨文。
+
+尊敬的朋友们！
 
 正如我在这种场合通常所说，这会非常枯燥，有时甚至无趣。但这是我们的工作，我想祝愿我们大家，今后在类似活动中都能感到非常枯燥和无趣。我们都明白，无论是你们还是我，在不同层面上，在这次会议之后都不能就这样回到社会中去。我们必须向人民、向我们的人民回答他们向我们提出的所有问题，无论我们多么不喜欢这些问题。我希望我们都明白，人民不是被选择的。人民选择我们。因此我们必须准备好应对一切。
 
@@ -582,23 +308,23 @@ Friday, 18 December 2026
 
 曾经有位名人说过：如果经济等方面非常枯燥，人们的生活就很枯燥——这是好事。安静平稳地做自己的事，人们理解我们，做我们希望他们做的事，管理这个社会。各地情况都是如此。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0467-kopija_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0467-kopija_rezultat-1.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1503_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1503_rezultat-1.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
 尊敬的大会代表、受邀嘉宾和来宾，我现在开始向白俄罗斯人民发表咨文，根据宪法我今天必须宣读它。
 
-今天是标志性的一天：我们开始第七届全白俄罗斯人民大会第三次会议的工作，并结束2026年——这个最高代表制人民权力机构历史上的周年纪念年。
+首先我想谈谈我们的大会。 今天是标志性的一天：我们开始第七届全白俄罗斯人民大会第三次会议的工作，并结束2026年——这个最高代表制人民权力机构历史上的周年纪念年。
 
 30年前，我们复兴了东斯拉夫民主的历史形式。重建了我们自己的政治形式来作出对国家具有战略重要性的决定。召开全民大会的想法完全契合时代的挑战。那是我们历史上不可预测的转折时期，有时是极端的。国家根本不存在……我们必须把它作为第一个真正独立的国家建立起来！建立并保住它。
 
 对社会敏感的决定，要么违背公民意愿，要么在没有公民参与的情况下作出。但肯定是在外部力量的管理下作出的。还记得欧洲大使的抗议行动，以及其他许多事情。你们记得在维斯库利是如何签署文件的。人们被问过，但做的却相反。是谁、为了什么把伟大卫国战争年代纳粹使用的象征强加给国家；谁有利于在语言问题上动摇社会；是谁的授意把我们推向私有化（人民称之为“抢掠”）国家人民财产；为什么向我们灌输对邻国的领土要求？这些都是反问，我们知道答案。时间把一切放到了应有的位置，迫使我们回到源头。
 
-这个口号来自生活，而不是来自激情。第一届全白俄罗斯人民大会代表支持这样一条理念：不破坏、不背叛前几代人所做的一切，保持与兄弟民族的联系。确认了与其他国家合作而非敌对的愿望。反对社会分裂为超富和穷人。反对把自己的土地变成某些私人利益的区域。支持将总统版宪法提交全民公投。
-
-“只有人民有权决定自己的命运”——第一届全白俄罗斯人民大会就是在这个口号下举行的。
+“只有人民有权决定自己的命运”——第一届全白俄罗斯人民大会就是在这个口号下举行的。 这个口号来自生活，而不是来自激情。第一届全白俄罗斯人民大会代表支持这样一条理念：不破坏、不背叛前几代人所做的一切，保持与兄弟民族的联系。确认了与其他国家合作而非敌对的愿望。反对社会分裂为超富和穷人。反对把自己的土地变成某些私人利益的区域。支持将总统版宪法提交全民公投。
 
 今天我无限感谢那次大会的代表们的信任和勇气。我知道，这个大厅里在座的有那些事件的参与者。谢谢你们！我非常希望我没有辜负你们。
+
+（掌声。）
 
 现在我们已经有点忘记当时的背景，但那时公开支持我是有一定风险的。我们才刚刚开始解开积累问题的乱麻，而总统已经成为颜色革命策划者的头号目标，他们简直被自己的成功冲昏了头脑。还记得苏联解体、北约东扩首先是向东扩、南斯拉夫血腥分裂、波兰圆桌会议和其他激进事件——全都严格按照手册进行。“某个白俄罗斯”他们以为一根手指就能压碎。没有成功。因此卢卡申科成了“欧洲最后的独裁者”，白俄罗斯成了“非民主国家”。这些你们也都记得。
 
@@ -612,15 +338,19 @@ Friday, 18 December 2026
 
 我们历史上第一次，构想和学说的文本进行了全民讨论。我们没有隐瞒任何东西。代表们已经参与组建最高司法权力层。本次会议我们将就更新后的中央选举委员会组成作出决定。
 
+现在谈谈国家安全基础。
+
 我相信，我们所有白俄罗斯人都明白，国家内外政策每个成功运作的方向都是我们的盾牌，是和平与安全的保障。这个盾牌由所有人——从总统到工人和农民——的劳动、良知和责任来加固！
 
 听起来有点好战，但今天就是这样的时代。请注意国家安全问题。今天这些问题是各国议程上的主要问题。每个国家都有自己的解决办法。西方国家在东部方向举行北约演习：“马刀打击”“强大斧头”“迅猛之鹰”，现在还有“剑-2026”。时而“砍”，时而“劈”，时而“迅猛攻击”。但每次都声称是为了防御某人的侵略。
 
 这是现实，我们无论如何都必须与之共存！因此我们将加强国家安全体系，发展与盟友和伙伴的关系，把经济提升到新水平。这就是我们一年前通过的规划所服从的三个战略和战术目标。这是国家安全的三个盾牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0810_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0810_rezultat-1.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9822_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9822_rezultat.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
+
+现在谈谈我们国家安全的风险和挑战。
 
 当前发生的一切——集团对抗、势力范围重划、热冲突、通过制裁和其他手段进行的不诚实经济竞争——我们都将其认定为国家安全威胁的来源。我们把这一图景置于特别监控之下。西方一些首都的声明大家都听到了。关于战争开始期限是2027年还是2029年的信息，还能补充什么？只能补充说这场战争将成为第三次世界大战。可能是最后一次。肯定，大概是最后一次。冲突中不会有赢家。我们明白，企图给俄罗斯也包括白俄罗斯造成战略失败的图谋会导致什么。在哪里造成这一失败并不重要：在北极、在加里宁格勒、在乌克兰战斗接触线、在高加索还是其他地区。地图上任何热点都会威胁整个世界。国家间的关联性已增加到难以想象的程度。
 
@@ -634,7 +364,7 @@ Friday, 18 December 2026
 
 现在想象一下战斗接触线。一边是一方，另一边是另一方。他们也听到这一切。他们比我们吸收得更多。谁想打仗，明知明天就要进攻并牺牲？因此，如果已经开始了进程，如果已经确定了道路，就必须沿着它前进。不能来回踱步，不能原地踏步，不能把冲突变成某种奇怪的战争。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_5900_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_5900_rezultat.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
 我从这一点出发，并回忆历史事实。我从历史中汲取。不再重复，你们都很清楚。拖延只会让情况更糟。你们看到波罗的海和加里宁格勒周围的升级。我们不能忽视。何况我们的特种部门多年来一直警告正是这种事态发展。
 
@@ -674,9 +404,9 @@ Friday, 18 December 2026
 
 在他们那里训练场演练的剑术战术规模上，这个翼非常脆弱。需要更多白俄罗斯人。他们需要新的斯拉夫屠杀。因此对我国青年进行侵略性招募。白俄罗斯特种部门掌控着这一问题，但我们这些和平的人——教师、家长——也应密切关注这一信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1331_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1331_rezultat.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2542_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2542_rezultat.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
 你们知道，最近很多人说卢卡申科在压力下或应唐纳德·特朗普请求释放逃亡者。我坦率告诉你们：我们释放我们能释放的。你们看到爆发的丑闻：她哭着说“让家庭团聚，孩子们在那里受苦”等等。带走吧。然后呢？她和其他人不知道这可能导致什么吗？这在20年革命之前就已经发生过了，所有这些都发生过。他们也知道。带走吧。现在我有罪了。我有罪：“为什么放了？”你们要求的。所以你们不要为释放担心。但他们编造了这些“陷阱”等等，说我们释放他们，然后又抓了双倍的人。我们要求：给这些名单，你们大概有，如果我们抓了谁代替。美国人跟我谈过这个。我真诚告诉你们，我对他们说：违法——就要坐牢。不管他们是谁、在哪里等等。法律就是法律。对还是错——那是议会和其他立法者的问题。我们这样决定了。我们以法律确定了我们社会中的行为规则。请遵守。不遵守（这极小部分人）——当然，我们将民主地、绝对民主地呼吁你们守秩序。看看“开明民主”的“花园”里发生了什么。看看这些抗议活动的结果是什么？那里数不到三。我们小心地试探了那些想与我们谈判的人：“怎么能这样？你们不是指责我们吗？”——“我们捍卫民主。”
 
@@ -686,43 +416,43 @@ Friday, 18 December 2026
 
 为了应对这种局势，我们需要解决几个问题。
 
-我们必须准备好保卫国家。绝对是所有人。首先是强力部门。他们的专业训练必须无可挑剔，领土防御和民兵层面的训练必须继续。就像对军队、警察、边防军、民兵的突击检查一样。在这方面你们看到：我活跃起来了。我希望，基于乌克兰冲突的经验，我们的小伙子们学会打仗。正如我常形象地说，必须学会躲子弹。如果你挺着这样的肚子爬到前线，你的日子就屈指可数了。因此你起码必须会跑、会跳、会射击。我作为军人说话。因此我对此高度重视。我们进行突击检查，没人知道任何事，没人看到、听到。最出其不意的。坦率告诉你们，一些穿制服的同志对此有些不满和警惕。我最近在会议上对他们说：如果你们对此感到困惑和警惕——把肩章放桌上走人。我们付钱给军人。我们在国防上花费不少。我不能（也是经验，尤其是在乌克兰冲突初期阶段）让军人行为散漫。我们将以最大限度接近真实冲突情境的方式进行。就像战争一样。如果有人开始射击，谁会警告我们？没人会。因此我们必须相应行动。是的，我们不是交战国家和军队，但我们很清楚风险。
+第一。 我们必须准备好保卫国家。绝对是所有人。首先是强力部门。他们的专业训练必须无可挑剔，领土防御和民兵层面的训练必须继续。就像对军队、警察、边防军、民兵的突击检查一样。在这方面你们看到：我活跃起来了。我希望，基于乌克兰冲突的经验，我们的小伙子们学会打仗。正如我常形象地说，必须学会躲子弹。如果你挺着这样的肚子爬到前线，你的日子就屈指可数了。因此你起码必须会跑、会跳、会射击。我作为军人说话。因此我对此高度重视。我们进行突击检查，没人知道任何事，没人看到、听到。最出其不意的。坦率告诉你们，一些穿制服的同志对此有些不满和警惕。我最近在会议上对他们说：如果你们对此感到困惑和警惕——把肩章放桌上走人。我们付钱给军人。我们在国防上花费不少。我不能（也是经验，尤其是在乌克兰冲突初期阶段）让军人行为散漫。我们将以最大限度接近真实冲突情境的方式进行。就像战争一样。如果有人开始射击，谁会警告我们？没人会。因此我们必须相应行动。是的，我们不是交战国家和军队，但我们很清楚风险。
 
 是的，我们有十万人的军队。十万人。对方将动员多达百万北约部队。我们如何对抗？只有一起才能对抗。全体人民。我们建立了结构。军队（10万人）、领土防御、民兵、其他强力结构。这样我们就能在短时间内，如果我们守纪律，动员超过50万人。约70万人。这已经是力量。为此我们建立并已经建立了一定的储备。甚至领土民兵、民兵都知道他们的自动步枪、机枪和其他按规定配发的武器在哪里。必须有体系。按下按钮——体系就运转。这很重要，这是主要的。因为他们不会让我们回过神来。我们不是庞大的俄罗斯。你们知道，上次战争经过我们——两个月就够了。如果我们不准备好，现在会更快。这就是政治。
 
-我们不能卷入疯狂的军备竞赛，但也不能允许长期落后。新武器的装备是有分寸的，不过度。同时许多东西我们已经能自己制造。
+第二。 我们不能卷入疯狂的军备竞赛，但也不能允许长期落后。新武器的装备是有分寸的，不过度。同时许多东西我们已经能自己制造。
 
 我们成功完成白俄罗斯固体燃料发动机的测试（我们已经有了），用于一整系列火箭弹和导弹。你们都看到，赞叹苏联武器，比如现代化的“冰雹”。我们已经完全自己制造，就像“山毛榉”等主要方向。“冰雹”是火箭（我们称弹药）。它需要发动机。我们制造它。我们把握脉搏，制造自己的自动步枪、机枪、无人机、弹药，以及探测和毁伤手段。
 
 最近列装了我国科学家研制的“藏红花”激光综合体，能够摧毁无人机。这是完成交给我国专家和军人的任务。我们正在努力增加其功率和射程。其他前景研发暂时保密。不久我们将通报你们。
 
-保护经济关键设施和居民生活保障系统是极其重要的任务。这是乌克兰和伊朗冲突的教训，因此政府和所有相关方、军人必须研究并最大限度降低任何风险。
+第三。 保护经济关键设施和居民生活保障系统是极其重要的任务。这是乌克兰和伊朗冲突的教训，因此政府和所有相关方、军人必须研究并最大限度降低任何风险。
 
 这里我想表明自己的立场。现任维捷布斯克州长（白通社注：帕维尔·穆拉韦伊科）大概不比我差地知道这一点。你们知道，现在大家都在抓狂。还有我最近的一次出差。我与负责人、同事们交谈。“无人机，啊，无人机”。不是无人机——什么“铠甲”等等。尤其是与苏丹（白通社注：阿曼）坐下来开始讨论这个问题。我提出一个简单问题。比如“铠甲”。好武器，非常好的武器。感谢俄罗斯人：他们学会了生产其他武器，对我们毫不吝惜。我说：这是“铠甲”，弹炮综合体。飞来一架小无人机……他们成千上万地发射，以压垮防空，就像在克里米亚大桥上那样，然后实施主要打击。那里来不及给防空系统重新装弹。一枚“铠甲”导弹比这架无人机贵几百倍。用大炮打麻雀？不想。因此需要制造相应的武器。我们得出了什么结论？他们说，这是今天最需要的（白通社注：现有）。“机动火力组”（白通社注：机动火力组）。火力组，像伟大卫国战争那样。双联机枪或单机枪、自动步枪。架在普通车辆上。如果训练小伙子们，我们从自己人特别是俄罗斯人那里看到，他们几发就能击落这些无人机。用这个保卫不了国家，但保护设施非常重要。炼油厂和其他。而且也不总是奏效，你们从俄罗斯人那里也看到了。
 
 这都不简单。因此今天专家们绞尽脑汁，如何防御这些无人机。无人机已经在追逐具体的士兵。一个士兵。这架无人机不值什么，最多1000美元，很小，装药不多。而今天武装的士兵贵10倍。我们从冲突中也看到了。因此我们的专家和科学家被派去与俄罗斯人（我们的朋友）和其他人一起研发对抗这一今天危险武器的办法。
 
-信息斗争。在这个战场上制造热冲突的前史。例子足够。这里打击社会，动摇它。我告诉你们的——头脑。无论话题和借口多么臆造、有时荒谬。它们至少制造紧张背景。
+第四。 信息斗争。在这个战场上制造热冲突的前史。例子足够。这里打击社会，动摇它。我告诉你们的——头脑。无论话题和借口多么臆造、有时荒谬。它们至少制造紧张背景。
 
 封闭于挑衅性内容、完全禁止西方平台——不是出路。我们做不到。但我们必须发展自己的信息平台，因为世界网络中的言论自由实行得相当有选择性。遗憾。谈自己的价值观、爱自己的国家，我们不可以。这不民主。尤其如果有数百万订阅者、某些内容有数亿观看。而骂国家、政权、仇恨自己的历史、传播极端主义口号、呼吁推翻政权等等——请吧，可以。我们完全不需要他们的忠诚。我们走了引进本国自有研发成果的道路。我不谈它们，许多人比我更清楚。
 
-作为总统我要说：让我们的公民不要怀疑——企图把国家准备成吞并、干涉、由傀儡政府夺取政权的对象，30年前就有过，一些人记得，不久前也有，将被最严厉地制止。我们从乌克兰看到这可能导致什么。这不仅是核武器和“榛树”机动地面导弹综合体……他们都试图说服某人或自己：“没有这个核武器，没有这个‘榛树’。”尊敬的朋友们，一切都有。而那些管理这些进程的人，很清楚这一点……不要忘记，我们不是孤身一人。在与俄罗斯的联盟框架内，除了这一切，还建立了区域部队集团。我和普京早就建立了这个集团。应该给予应有评价：无论俄罗斯人多么困难，他们在西部方向保持并武装加入这个集团的军队。组织了每日委员会、联合防空战斗值班。火箭陆军联合训练战斗中心等在运作。而且我们的工作、我们小伙子们的专业水平，当他们在俄罗斯联邦首先制造的新武器上工作时，评价非常高。
+第五。 作为总统我要说：让我们的公民不要怀疑——企图把国家准备成吞并、干涉、由傀儡政府夺取政权的对象，30年前就有过，一些人记得，不久前也有，将被最严厉地制止。我们从乌克兰看到这可能导致什么。这不仅是核武器和“榛树”机动地面导弹综合体……他们都试图说服某人或自己：“没有这个核武器，没有这个‘榛树’。”尊敬的朋友们，一切都有。而那些管理这些进程的人，很清楚这一点……不要忘记，我们不是孤身一人。在与俄罗斯的联盟框架内，除了这一切，还建立了区域部队集团。我和普京早就建立了这个集团。应该给予应有评价：无论俄罗斯人多么困难，他们在西部方向保持并武装加入这个集团的军队。组织了每日委员会、联合防空战斗值班。火箭陆军联合训练战斗中心等在运作。而且我们的工作、我们小伙子们的专业水平，当他们在俄罗斯联邦首先制造的新武器上工作时，评价非常高。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1505_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1505_rezultat-1.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 至于集体安全条约组织。集体快速反应力量和维和人员显示了有效性。哈萨克斯坦的行动大家都记得。今后我们将加强欧亚地区安全巩固工作。
 
-现在谈谈国际政治局势。交给军事集团的任务不取消我们的政治和世界观立场。我刚才对你们讲了防御、武器、将在那里射击以及如何自卫……我们的世界观在别处。。我们非常珍惜在纯净天空下度过的每一天。
+现在谈谈国际政治局势。交给军事集团的任务不取消我们的政治和世界观立场。我刚才对你们讲了防御、武器、将在那里射击以及如何自卫……我们的世界观在别处。 白俄罗斯共和国是和平国家 。我们非常珍惜在纯净天空下度过的每一天。
 
 显然，影响任何国家社会经济发展的主要因素在外交政治层面形成。这个方向今天不容易。不仅白俄罗斯——所有人都不容易。为什么？
 
-，没有团结。因为没有统一的全球意识形态。也不会有。所有民族和国家的历史经验、心态、目标、主要目标等都不同。所有人都不同。但有侵略性的愿望，把独特民族的特性从地球表面抹去，纳入统一标准。但这是谁的愿望？所有西方世界居民还是其某些代表？背后有两场热世界大战，一场冷战。大概够了。今天人们期待这个吗？至少看看美国国会选举结果，部分民主党人自己对胜利感到震惊。他们甚至没料到会这样。
+第一 ，没有团结。因为没有统一的全球意识形态。也不会有。所有民族和国家的历史经验、心态、目标、主要目标等都不同。所有人都不同。但有侵略性的愿望，把独特民族的特性从地球表面抹去，纳入统一标准。 这是第二。 但这是谁的愿望？所有西方世界居民还是其某些代表？背后有两场热世界大战，一场冷战。大概够了。今天人们期待这个吗？至少看看美国国会选举结果，部分民主党人自己对胜利感到震惊。他们甚至没料到会这样。
 
 我们将努力与邻国、与世界其他地区进行和平对话。因为我们知道：欧盟和美国大多数居民不想要战争，不想打仗。而我们白俄罗斯人，带着上世纪40年代的戏剧性经验和地理位置，更不想打仗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0843_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0843_rezultat.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9347_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9347_rezultat.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 我们在欧亚安全文件中的理念和内容必须对所有国家有说服力。特别是对西方政客。那些似乎一切满意的人——既有正在瓦解、早已瓦解的欧安组织，也有已变成侵略集团的北约。
 
@@ -734,7 +464,7 @@ Friday, 18 December 2026
 
 我们被迫这样做，以表明我们完全不同，不是西方试图描绘的那样。还有我关于欧盟的思考。你们知道，最近俄罗斯人和我们都有这个毛病：欧盟如此这般，他们什么都做不了，他们根本不行。这是危险的误解。欧盟是超高技术联盟。今天挥手说你们如此这般，我们在这里可以没有欧盟建立欧洲或欧亚安全——你们知道，这是自欺欺人。没有欧洲和欧盟、同样的北约，遗憾，在这个点不会有任何安全。但问题是：为什么欧洲人这样表现？我在思考这个问题，你们也想想。我不认为欧洲人愚蠢到单独与东方作战。与东方，不仅是白俄罗斯、俄罗斯等。那里有些国家明白这首先是对准他们的矛头。为什么他们这样表现？大概这里不是一切都那么简单。这里我质疑美国今天奉行的政策。你们看，唐纳德·特朗普常说：我们几乎不卖或不卖武器给基辅。听着，那武器从哪里来的？他说，我们卖给欧洲，他们想怎么做就怎么做。嗯，清楚，方案不同。如果拜登以前直接花数十亿为基辅买武器，现在出现了欧盟这个中间人。我担心美国人也会这样躲在欧盟背后。所以欧洲人才这样表现。但如果你想明天直接对白俄罗斯、俄罗斯等作战，把当前乌克兰冲突变成伟大卫国战争，这对欧洲人不可接受，那就开始战争吧。用什么开始？当媒体首先出现这一信息时，我感到惊讶，甚至有些不相信，英国人（世界主要海盗）约有10万军人，我们的军队也很小。他们确实现在大力试图增加武装力量人数，但人们不想打仗。然后他们跨洋去华盛顿——帮帮忙……因此今天不要骂欧盟是傻瓜。完全不是这样。只需明白欧洲人在这方面（这是我的思考，我不说服你们，你们想想）不会随便乱说。说明他们背后有某些力量。我们必须在这里记住这一点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9125_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9125_rezultat.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 谈谈我们与俄罗斯的联盟。关于联盟国家建设，它也庆祝30周年。以贸易新纪录庆祝——今年超过700亿美元。从未有过。与俄罗斯建设联盟不是失去主权。我们按“一个祖国——两个国家”的原则建设它。
 
@@ -744,7 +474,7 @@ Friday, 18 December 2026
 
 而另一方面——总是放在盘子里给我：做这个，我们就做那个，你们将像在天堂一样生活。我们不需要天堂。我们只有自己创造天堂时才能生活在天堂。没人会为我们创造天堂。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9061_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9061_rezultat.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 这一切我坦率告诉你们，当然，一切来自生活。为了让你们明白：我们没有拖延任何事。我们能迈步的地方，我们就能。就在不久前总理（白通社注：亚历山大·图尔钦），你们看到，到我这里汇报，我们正在完成与俄罗斯人的一些进程，某处不太顺利……我口述，他记录：在我与弗拉基米尔·弗拉基米罗维奇会晤前（今天我们交谈，下周见面）问问俄罗斯领导层。俄罗斯想从我们这里得到什么？经济上。经济问题。什么？它想在我们白俄罗斯和俄罗斯联盟中平等条件吗？正如我常说，让温室里天然气价格等在斯摩棱斯克、在我们这里、在莫斯科、在明斯克都一样。这是经营主体的平等条件。或者是会计计算，我们计算能源价格差等等。甚至到这一步。我们公开诚实地说。如果平等条件，我们可以前进。如果会计计算，今天我们与俄罗斯天然气价格差25%。好吧，我们同意。现阶段就让价格不平等，虽然俄罗斯燃料充足。有困难时，我们总能找到共同语言。汽油、柴油曾有大问题。我指示我们炼油厂：不要停，工作，不要检修。让我们渡过这段时间，帮助俄罗斯人。我们瞬间达成协议，伸出肩膀。天然气大概也可以这样。但我们不争。好吧，就让这25%存在。但一些做天然气交易的人开始争论、分歧等。推迟到两位总统之间谈。但有理解。我们会解决这个问题。如果解决不了，我们承受这25%。但必须努力，必须算，必须计算一切，必须节约。必须越来越少消费进口能源，即使我们从兄弟国家购买。那里也没有多余的钱。这要明白。
 
@@ -758,25 +488,31 @@ Friday, 18 December 2026
 
 这一切是进一步一体化和提高我们公民福祉的保证，落实联盟国家条约条款下一个三年期到2030年的主要方向。我们将反映统一工业和农业政策的具体步骤。交通领域、金融数字议程方面有大量工作。我们不超前，我们将做能给两国人民带来欢乐和财富的事。
 
+谈谈欧亚经济联盟和独联体。
+
 联盟国家是后苏联空间联系应如何恢复的榜样。明斯克准备在欧亚经济联盟和独联体形式中同样顽强地工作。这对白俄罗斯有利。白俄罗斯对欧亚经济联盟和独联体成员国（除俄罗斯外）的商品出口年初以来增长近30%。对巩固我们主权的应有贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_0365_rezultat.jpg&q=75"></div>
+谈谈中国。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_0365_rezultat.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 至于亚洲方向，你们都看到——我们在这个地区稳步巩固地位，我要说，这个地区正在诞生全球规模的新经济中心。不是正在诞生，它已经存在。对中国所有任务已在5月签署的指令中确定。政府从年初起拥有强大工具——服务贸易和投资协定。对我们来说，成为独联体国家中第一个与北京签署此类文件的国家具有象征意义。你们知道，他们即使签某个字也要想很久。我早就把这算作拖沓和官僚主义了。但不是。中国人非常谨慎小心。因此我们非常自豪能与北京达成协议。白俄罗斯与中国达到的外交信任水平使政府能够在这个方向积极行动。
 
 其次。年初以来，白俄罗斯人赴印度尼西亚、老挝、缅甸、阿曼免签。简化了赴泰国和斯里兰卡入境。这些是我“藏钱”的国家。开通了赴中国、南亚和东南亚的新航线。我们企业的大门在最高层打开。访问了中国、越南、印度尼西亚、蒙古、缅甸、阿联酋、阿曼。政府的任务是保障政治协议的经济回报。你们知道，有时去了，在部长们面前达成协议，然后没有进展。还有什么？我拉着部长、企业负责人的手——签合同，卖产品。没有进展。因此我的反应。有工具在亚洲工作。这是发展中中心——亚洲。有大玩家——中国和印度。有工具。在白俄罗斯担任欧亚经济联盟主席国期间，我们尽一切努力签署了与蒙古、阿联酋和印度尼西亚（印度尼西亚人口2.5亿）的自由贸易协定。前两个今年生效（7月和10月），印度尼西亚的即将到来。部长会议必须与所有关键伙伴、出口商明确研究随着关税归零增加供应的问题。直接下达具体计划任务并严格问责结果。企业营销部门必须真正生活在这些市场上，因为更有利的巩固时机我们找不到。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK2484-kopija-1_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK2484-kopija-1_rezultat.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_1090_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_1090_rezultat.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
 我说这些想起我在阿曼的工作。中国人（中信——世界最大公司）领导层飞到那里劝我会面。我说：当然，与这样的公司（他们帮我们在斯韦特洛戈尔斯克建了纸浆造纸厂）我会见。他们很高兴见面：我们做这做那……我看着他们想：他们多棒。他们不计较时间。而我们一些级别较低的同志认为去越南或其他国家达成协议有失体面。不，伙计们，国际市场不是这样运作的。如果总统打开门，部长、企业负责人就应该挤进去工作。我们在这些市场有需求。首先，你们也听到我常在与他们会面时说，我们是技术先进的人。我们什么都会做。我们不是殖民者，不向他们强加条件。此外，我在产品出口中增加了人员培训。来我们这里，我们让你们上流水线……拖拉机放那里，明天就要用它耕地、播种。必须快速培训人员。我们在津巴布韦开始了：给一两百人到我们流水线，他们看到拖拉机如何组装。从我的经验知道，农机手会更敢于操作。他不再怕它，知道如何操作。非洲人评价了这一点，他们准备在那里看到我们。是的，他们在某些方面依赖美国、法国、英国这些前殖民者。他们警惕地看着他们，被迫朝某个方向工作。但他们看到我们不仅以伙伴态度对待他们，还以人的态度。这在商业中非常重要。这方面我们向他们伸出援手。因此他们欢迎我们、珍视我们。只要在一个国家做了什么好事……正如津巴布韦总统姆南加古瓦说，我们保障了他们的粮食安全。似乎在那里没做什么特别的。是的，供应了设备，教他们操作。他们保障了自己的面包。他们养活了自己。他（白通社注：津巴布韦总统）到处讲白俄罗斯小伙子、白俄罗斯总统来了，保障了他们的粮食安全。这瞬间传开。因此随后就要跑。要努力向他们推荐这种设备，建服务中心，帮助、教人操作这种设备。当你已经带着自己的设备进去，后来就很难放弃它。但质量也非常重要。这里我们还有很多工作要做，说得客气点。必须避免像越南当年那样，自由贸易区建立几年后，我们的欧亚经济联盟伙伴比我们更有效地利用了它。
 
 欧亚经济联盟与印度自由贸易区谈判出现动态，总体上我们与德里（世界人口第一大国）的关系打开了新窗口。年贸易额将首次超过10亿美元，而且对我们顺差。必须巩固这一趋势，我们今天正在做。不久我认为将进行这样的印度访问，我们将推进与该国的关系。何况那里有绝对理智和正派的人——莫迪总理，他知道什么是白俄罗斯，知道我们的政策。
 
+谈谈非洲方向的工作。
+
 你们已经明白，与非洲的工作将始终在总统掌控之下。政府今年3月通过的与非洲大陆国家发展关系规划，我认为这是最低任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_2020_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_2020_rezultat.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
 考虑到基数较低（2025年6.7亿美元），五年内到2030年至少要翻一番——不少于15亿美元。我们能够做到。
 
@@ -788,7 +524,7 @@ Friday, 18 December 2026
 
 除了这个枢纽，还有一个非常重要的任务，还得把产品销售到某处。阿曼是什么？拿来看看，深入这段历史。或者问人工智能，它会很快告诉你。这是一个帝国，而且整个东非都曾属于阿曼。他们保持了良好关系。我请苏丹：你帮我。他们与其说擅长生产，不如说擅长贸易。而我们擅长生产，做买卖我们不行。帮帮忙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_8995_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_8995_rezultat.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
 今天我们正在建立这样的体系，以进入非洲大陆那些与他们关系非常好的国家。枢纽和阿曼人的帮助进入那些曾属于这个统一王国的国家。这非常重要。
 
@@ -808,9 +544,11 @@ Friday, 18 December 2026
 
 因此我不要求政府飞向太空或其他什么。需要就我们几十年来的民族品牌产品供应达成协议。我们保住了它们。拖拉机、别拉斯、农业技术、信息技术解决方案、培训非洲学生。昨天办公厅主任（白通社注：德米特里·克鲁托伊）向我汇报与一家俄罗斯公司的谈判。他们说：你们那里造燃油别拉斯。他说，愿意用自己的钱买你们的燃气别拉斯并供应，我们知道给谁。我想：这是幸福。我问，别拉斯能造所需数量的燃气设备吗？大概能。我们得跑起来，我们会，有技术。我们已经造了几台样机。我们得赶紧造这些别拉斯，卖到那里。何况人家预付钱给我们。而且还不是给自己，是愿意卖给邻居。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1712_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1712_rezultat.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
 政府受命不要把非洲方向完全交给私营企业。让这些私营企业更灵活吧。
+
+另一个方向——拉丁美洲。
 
 不想在那里工作的人总能找到借口，尤其是今天：物流、支付、当地政府的亲美立场。但我们知道，只要足够坚持就能取得结果。美国人，美国人，但与他们也能合作。我们已经向那里发了几船按世界价格的白俄罗斯钾肥。亚历山大·亨里霍维奇（白通社注：白俄罗斯总理亚历山大·图尔钦）虽然请我别说这个，保密，但已经说了。发出了。为什么说？因为某些写手（我们在监测）写道：我们卖给美国比卖给印度便宜一半！我问他：你怎么？他说：亚历山大·格里戈里耶维奇，这是价格。世界价格。卖给印度、卖给那里、卖给中国都一样。因此与美国人也能合作。生意总能找到路。这是钱。尤其是在这个美洲大陆。
 
@@ -820,11 +558,11 @@ Friday, 18 December 2026
 
 记得巴西第一轮选举后多少人变调了吗？而我们从一开始就公开声明支持卢拉·达席尔瓦总统。不是因为我们看风使舵。因为我很了解这个人。这是真正的巴西人，巴西爱国者。应该支持他。我们认同他的立场。白俄罗斯的能力与巴西的发展优先方向有契合点。光靠钾肥不能再往前走了。需要明确的计划和机制来推动其余产品。否则我们为什么花预算钱维持那里的大使馆？
 
+关于经济、社会领域和生活质量。
+
 在明斯克欧亚安全国际会议上我强调：安全与经济是一枚硬币的两面。没有其中一个就没有另一个。一年前我们通过了2030年前社会经济发展规划。完全和平的目标。
 
-我们曾梦想作为体面生活的基础最低标准——国内生产总值1000亿美元。国家生产的一切：服务、交通等等。经济学家，是吧？1000亿。我们还梦想平均工资1000美元。承诺500。这是胜利，这是成就……
-
-2026年（今年）目标已实现。我们将超过（昨天向我汇报）按计算国内生产总值1020至1030亿美元。
+我们曾梦想作为体面生活的基础最低标准——国内生产总值1000亿美元。国家生产的一切：服务、交通等等。经济学家，是吧？1000亿。我们还梦想平均工资1000美元。承诺500。 2026年（今年）目标已实现。我们将超过（昨天向我汇报）按计算国内生产总值1020至1030亿美元。 这是胜利，这是成就……
 
 今天我们平均工资……我害怕说出这个数字，因为你们知道，有人说：总统说一千美元。他什么都不知道！我600，我300。我说的是平均。有人500，有人600，有人3000。我从来没向任何人承诺过平均主义。谁在学校、大学学得怎样，谁在什么岗位工作。每个人不同。任何国家都这样。当时我们谈的是平均（工资，白通社注）500美元。今天我们勉强达到一千美元。我不再催经济板块和政府更快更多地加工资。这是最低标准。最低。谁想，就能拿双倍。谁想的话。
 
@@ -838,7 +576,11 @@ Friday, 18 December 2026
 
 我曾说过，总量指标重要，但需要钱、净利润。否则投资和新技术从何而来？何况有纪律我们就能挣钱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0728_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0728_rezultat-1.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
+
+显然每年有自己的结构特点。举几个例子。
+
+先从世界能源市场局势说起。
 
 当俄罗斯工厂被迫停工，我们的炼油业（我已经说过）迅速承担了为俄罗斯消费者生产燃料的量，供应他们地区汽油和柴油。
 
@@ -850,9 +592,9 @@ Friday, 18 December 2026
 
 其次。第二个例子。能源方面我说了，所需量我们保障了。电动车蓬勃发展。超前行动，白俄罗斯生产和销售了1.7万多辆电动汽车和混合动力车。甚至排起了队，我看到社交网络上定期有投诉。排队这事得有人负责。我把它纳入监控。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_2917-kopija-1_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_2917-kopija-1_rezultat.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0712_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0712_rezultat.jpg&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
 我们进入了完整周期林业采伐设备生产国精英俱乐部（12国）。推出了原则性新的本地化机械系列。即白俄罗斯的。
 
@@ -860,9 +602,9 @@ Friday, 18 December 2026
 
 农业领域再次刷新纪录：生产、加工和销售商品获得120亿美元出口收入。十二亿。在去年创纪录收成基础上又增加，提高了耕作文明。但离理想还很远。但超过昨天、去年的水平，这很好。因为从未高于去年。在高基数上增长是很好的成就。
 
-我只指出一系列通过国家经济安全棱镜令人担忧的重要问题。
+我只指出一系列通过国家经济安全棱镜令人担忧的重要问题。 我不具体展开，讲话拖长了。列举一下。
 
-工业的。该部门11个月工作结果——100.9%。
+第一。没有工业加速。 工业的。该部门11个月工作结果——100.9%。
 
 我们不仅在这里保住了自己的遗产。你们看到了。昨天、今天，有人还会看。
 
@@ -884,7 +626,7 @@ Friday, 18 December 2026
 
 此外，为深化这一点，我责成副总理研发奶牛挤奶机器人。这非常重要。挤奶女工越来越少。我看到，农村里不太愿意在牛旁边转悠。尤其是年轻人。怎么办？必须引进这些机器人。我在自己的小农场试过，了不起的事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9013_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9013_rezultat.jpg&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
 根据视察奥尔沙亚麻联合企业的结果，必须落实轻工业设备生产项目。这一板块的机床、部件、机组、备件必须只有国产。
 
@@ -908,7 +650,7 @@ Friday, 18 December 2026
 
 当年我坚持建了十几座加工木片、废料、锯末等的工厂。不能扔掉。建了，生产了颗粒燃料，欧洲非常需要。首先是我们邻居波兰人买了很多。然后制裁，我们全停下来看着总统。你们看我干什么？让我们自己用。好样的，转向了，在戈梅利造了锅炉，像往常一样得展示。我对纳扎罗夫说：总统事务管理局，在利亚斯科维奇装这个锅炉，展示如何为村镇和生产场所供暖。运来展示了。然后我说：好，锅炉。但得有一个人或两个人装料……他们说：不用，都做好了。往料斗倒颗粒就走。自动送进锅炉。巨大的村镇、农业城镇、生产场所供暖。还要什么？拿这些锅炉，安装，用这些颗粒代替波兰。今天也许波兰人已经准备买我们点什么，有点回暖。但我想——我们可能连空闲产能都没有。也许得建这些厂。因此要重点抓这个。那样就少伸手要天然气、要石油。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_0397_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_0397_rezultat-1.jpg&q=75" alt="Image 23"></div><p align="center"><em>Image 23</em></p>
 
 我们的科学家也参与其中。白俄罗斯国家科学院地位提升到最高水平。年底前将选举院士和通讯院士。希望一切诚实。如果没有院士、通讯院士，就不选。我们凑合过。不需要为凑数。但你们的主要任务不变——新的科学解决方案必须切合实际并最大限度快速投入生产。我们有经验。无人驾驶别拉斯、“别尔吉”电动轿车、用于儿童癌症细胞治疗的药品。我们成功利用我国航天器数据解决个别问题。好样的！但要更快前进。时代要求速度。而且不要以加工我们购买的原料资源为导向，要以头脑为导向。为什么不生产药品？我们与印度人谈判，包括原料药。不能生产原料药，就买来在自己这里生产、发展。还有新方向、生物技术等等……要做自己的，让我们更独立。一个手提箱产品值十辆别拉斯。我们能！我们非常需要实践型科学家。这是我们缺的。这方面有偏向。为培养这类专家，明年9月1日起将启动独特项目（上帝啊，别让教育部长和佩特克维奇毁了它）——智能技术学院。学院学生将接受个人选拔，获得学院文凭的条件是开发作者产品的新技术解决方案。有想法：造一架世界上没有的无人机——请，我们支持你。从任何地方请外国人来——去做。拿文凭。
 
@@ -916,7 +658,11 @@ Friday, 18 December 2026
 
 约65%的出口集中在一个国家，你们知道。上面我指出了各大陆工作方针。不重复。只列举使出口稳定有效的三个最重要经济条件：销售深加工产品而非原料；在制造厂按利润销售，而非通过无用中间商；有保障的快速服务。供应了设备、铁家伙，像往常一样，尤其如果那里不是专业人士操作，人在学着操作，坏了。怎么办？
 
+第三个问题——进口占主导。
+
 不，我绝对不反对进口及其合理消费。但近50亿美元的商品逆差简直不成体统！但最让人担心的是消费品。说的是进口消费品150亿美元（占全部进口三分之一），其中110亿用于非食品类。负责本行业商品生产和贸易的副总理必须认真研究这个主题。否则经济安全何在？
+
+第四个问题。农业补贴。
 
 我今年试图深入研究这个问题。我们哪里不给农业补贴！是的，我们好样的，粮食安全等等。好样的，还有什么说。但补贴——占农产品收入的四分之一。即我们从预算补贴农业。一些农业企业的依赖心理简直盛行。因此责成政府把这一切翻上来、算一算、看一看，提出整顿这些补贴的建议。这不意味着我们剥夺对农民的支持。需要帮助他们，像全世界一样。但要像全世界一样。然后就得努力。
 
@@ -928,15 +674,19 @@ Friday, 18 December 2026
 
 但不要像红鱼那样。记得吗，给我看了莫吉廖夫州红波利耶新的国产虹鳟养殖厂。商定在小城市再建十几个这样的生产，以减少进口。非常划算。何况科学家、专家……我们曾有这个问题。需要买鱼苗然后育肥、补饲、销售。而需要获得鱼卵，从鱼卵获得鱼苗。科学家答应，做了——好样的，给我看了，这是鱼卵，这是孵化，这是鱼苗，我们放进去，生产。我们水多的是，这东西够。那就建十几个。我们进口多少鱼！这是虹鳟。我看着阿扎连诺克（白通社注：电视记者格里戈里·阿扎连诺克），他简直跳起来了，大概喜欢鱼。（大厅笑声。）因此——建吧。然后呢？政府在评估。总统决定了，他们在评估。评估什么？已经评估了，在那里，在那个企业。评估，引用，项目可行性。走得太远了。
 
+第五个问题。地方规划。
+
 这是灾难。我与区执行委员会主席交谈。他们都在这里。他们不知道自己在这个区要做什么。不是到处。好吧，按军事方式不得不这样。拿了什克洛夫区。重复，那里我什么都知道。每一米。这不是最好的区。重建了并请求。做成什克洛夫区这样。至少这样。但有更强的、更先进的区。我说：要前进。但做成这样。做吧。你们，区执行委员会主席，必须在全国逐项列出：在自己的土地上种什么；为此买什么设备；如何保障基础组织运转；哪些专家将工作；如何给帮扶企业加负荷。
 
 我在这里甚至具体到设备。它贵。让我们买，分发。但已经分发过了。那里没有准备好操作复杂设备的农机手。因此州长和区执行委员会主席、权力垂直系统的任务只有一个：有训练有素的能干农机手——就拿这台450马力或多少马力的拖拉机去干。没有，想都别想我们帮你买。我们补贴，原来，肥料、燃料、贷款等等都补贴。什么都补贴，还要多少？！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1501_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1501_rezultat.jpg&q=75" alt="Image 24"></div><p align="center"><em>Image 24</em></p>
 
 今天地方倡议（白通社注：融资）通过开发银行更新的信贷产品。叫“地区倡议”。但到秋初只有三分之一申报项目获得融资并进入实施阶段。没准备好。拿来一堆废物，没人会融资。地区会因这种碎片化工作更稳定吗？人们会看到你们奔忙的结果吗？还是打算破坏我们五年计划的主要优先事项——强大地区？希望明天总理回答这个问题。
 
 顺便说银行。不穷。既然收入不少，你们的专家应该自己帮助准备你们需要或不需的文件，而不是让来申请项目的人几个月反复修改文件。
+
+第六个问题——国家清洁和秩序。
 
 我们的品牌。游客为什么来。近几个月我去了莫吉廖夫州、维捷布斯克州北部地区，之前去了布列斯特州和明斯克州，沿北部边界飞越格罗德诺州。州长们很少去的地方，他们总在格罗德诺附近转悠，很少去这三个贫困地区。
 
@@ -956,11 +706,13 @@ Friday, 18 December 2026
 
 这与多子女家庭问题相呼应。再说不受欢迎的话，也许总统不该说。有人对我说：总统同志，你为什么如此关心多子女家庭？我回答：我们需要人口形势、需要劳动力等等。他们给我一长串：这五个人，三个坐牢，两个准备。暗示我们支持他们：免费得到住房，养到三岁，三岁以后什么都做了。我们养大了孩子。父母在哪里？
 
-因此我提出任务：明年除了农业补贴，还要审视生育和多子女家庭的融资。融资，融资，钱，住房……我在国家层面什么都做了。结果我们生得更多了吗？反问。
+因此我提出任务：明年除了农业补贴，还要审视生育和多子女家庭的融资。融资，融资，钱，住房……我在国家层面什么都做了。结果我们生得更多了吗？反问。 第七个问题——旅游领域被低估。
 
 非常重要。白俄罗斯有能力把自己的自然财富、文化对象变成高质量、高端的旅游产品。你们知道，我去过南方，感兴趣。游客花大钱。尤其在阿联酋、阿曼等等。他们卖什么？阳光和水。上帝也给了我们自然资源，而且，虽然我批评你们清洁和秩序，我们相对有清洁和秩序。人们去了。为什么不靠这个挣钱？通过了相应规划，明天总理给你们讲。死守几条老路线。别洛韦日原始森林、米尔城堡、涅斯维日城堡。现在纳扎罗夫（白通社注：总统事务管理局局长尤里·纳扎罗夫）承诺，在其政治生涯初期在布拉斯拉夫湖区创造某种奇妙的东西。等着看吧。然后呢？然后沉默。
 
 此外，有文化地点的地方，没有相应基础设施。餐饮点、休息点、停车场、自行车道等。摆个亭子做大家喜欢的土豆饼或白俄罗斯牛角包，难吗？或者我们不能？我给你们举例。不久前麦当劳从白俄罗斯跑了。大家都沮丧。第一个告诉我的是新闻秘书（白通社注：娜塔莉亚·艾斯蒙特）。我说：你，斯诺普科夫（白通社注：第一副总理尼古拉·斯诺普科夫），还有几个人，找私营企业或谁，一年时间——做。听着，做得不差。俄罗斯人请求：给我们吧。我说：不，伙计们，我们自己做。叫“麦客拜”。做得很好。确实有问题：面包烤不出来。我说，我给你烤。或者——肉饼做不了。真是奇迹。私营企业说，得买设备。买，如果需要。如果你不会做这肉饼，做白俄罗斯的。人们乐意买。做了。所有这些点都在运营。走了——再见，走吧。但我们这里在运营。
+
+第八个问题——租赁住房规划不成体系。
 
 这里什么提议都有。亲爱的，国家需要合理利用劳动资源。租赁住房是倡议并为企业建设的，为玛兹、别拉斯……在农村——为集体农庄、国营农场。住房是基础。给你房子、宅旁园地，给你公寓——去工作。问能不能像军人那样25年后买这住房。明年我们研究这个问题。25年做农艺师，比如在农业，或在工厂当工人。也许应该允许他们25年后购买或免费获得这住房。租赁住房是为了，坦率说，把工人绑定在工作岗位。不要来回跑。我们怎么做的？建300万租赁住房。总统把任务下达给政府。政府给州长，州长平均分给19至20个区。需不需要这住房——分了。有些地方空着、没人住。这是对待执行我指示的体面态度吗？
 
@@ -968,7 +720,7 @@ Friday, 18 December 2026
 
 至于农业。30年间130万人迁往城市。像欧洲、世界一样，我们出现了这股狂热运动。农村人口从32%降到21%。是还债的时候了。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK1010_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK1010_rezultat-1.jpg&q=75" alt="Image 25"></div><p align="center"><em>Image 25</em></p>
 
 在什克洛夫我们展示了什么是帮扶工作。在戈维亚德，“化学纤维”等企业一周内恢复了企业。而“化学纤维”闲着，他们没活干。去干活，挣钱。需要人手。他们全做了。好样的。
 
@@ -976,11 +728,15 @@ Friday, 18 December 2026
 
 明斯克环线范围内不规划新生产。那里最好有果园和木材生态住房。明年我们给你们看果园，我看40公顷。私营企业从莫洛杰奇诺来，你们认识他，建果园。我们支持。弗拉基米尔·叶夫根尼耶维奇·库哈列夫给他找了仓库地方。我们应该保障自己有这该死的苹果。不要从波兰运，不要向任何人低头。我们能做。我们学会了。因此不要以为明斯克还会像以前那样建设。只在需要人手的地方。
 
+第九个问题——人口。
+
 我已经说过。我们什么没试过。必须系统化。现在不谈这个问题。明年我们将最终决定给谁付孩子钱、付多少、谁监督。不要让三个人坐牢、两个准备的事发生。
 
 一个非常不愉快的话题，在白俄罗斯妇女年给我的诉求中积极响起。替个别男人羞耻，不得不说出这个，但我要说。没有前父亲，也没有前孩子。这不是我编的。我认为应重新审视子女抚养费最低门槛。不要鼓掌。也许政府和议员有替代建议。我不提建议。但如果这是你的孩子，你不想支持这孩子、付一点钱，你简直就是恶棍。因此议员们首先想想，提出合理建议，如何推动这个问题，让妇女不抱怨男人，如民间所说，生了孩子就甩了。
 
 不要这些掌声。这里我们妇女现在也不错……
+
+第十个问题——公民健康。
 
 我们为此花费巨大资源。我首先说人们保持健康的身体准备。又在刷手机：去看医生，坐着。你去那里坐着干什么？去运动场，先步行，然后跑步……如民间所说，小跑，然后更快，更快。
 
@@ -992,11 +748,13 @@ Friday, 18 December 2026
 
 体育不想说。折磨自己和别人。近期有理由理清。国家监察委员会按我指示检查了我们的俱乐部。天啊，那里发生了什么！农业相形见绌。骗子！我自己也有错。我努力让退役运动员把知识传给其他人。去这个联合会等，工作，教别人，帮教练。你们想，这有效果吗？我们还免了他们土地和不动产税。坐在那里，有些比我还老，拿这些钱，商量好了。他无所谓：给预算交不动产税、土地税还是给他。他们感觉良好，养了几个人，也给他们好资助。从农村拉人来，很好。运动员在哪里？季马·巴斯科夫坐着，我们伟大的冰球运动员。他在“明斯克迪纳摩”。你那里一半外国人？一半。这不只是你的错。你至少为他们找钱吗？一半外国人，百万富翁。那里10万没人谈，得给外国人30至40万甚至上百万，让他们在“明斯克竞技场”表演奇迹。不总是表演，真的。然后跑俄罗斯等地，“白俄罗斯钾肥”：给点钱。为什么不给自己运动员？为什么不给每个教练下达任务：培养出莫罗兹、平丘克或谁——拿奖、钱等。没有这些运动员，没有奖牌，没有结果——那就完了。坐在这些联合会里，不知道我们有多少联合会。娜塔莉亚·弗拉基米罗夫娜（白通社注：副总理娜塔莉亚·佩特克维奇），你们大概也不知道，虽然你们负责。坐得好，分钱。国家监察委员会检查了他们，汇报了。幸好不是晚上。因此体育部也要采取措施。工作一无是处。而体育是政治。它提振人们情绪。如果斯莫利斯基甚至在俄罗斯冬季两项锦标赛赢——听着，我都高兴，更别说普通人。他们高兴，如果明斯克迪纳摩赢了，巴斯科夫唱什么夜（白通社注：冰球迪纳摩获胜后观众在竞技场唱的歌《灰白的夜》）。因此近期我们还要谈体育。并作出相应决定。
 
+最后——我们人民的期望。
+
 五年计划是重要优先事项和首要任务的汇总，我们据此评价政府、部长、经理和整个政权。然而人们的诉求和期望不限于规划设定。在总体数字和报告背后，白俄罗斯人的生活如何？从给总统的诉求说起。克鲁托伊向我汇报，一年中总统办公厅收到2万份申请和诉求。
 
 一半得扔掉，因为割草、扫雪，好像对不起，手断了，不能在自己车周围做。但有时也创造奇迹，如医疗慈善。比如，遇到严重问题，开始打击靠别人的痛苦和别人的同情发财的骗子——给患病孩子的父母制造困难。我不具体，你们知道说的是什么。请理清。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_8362-kopija_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_8362-kopija_rezultat.jpg&q=75" alt="Image 26"></div><p align="center"><em>Image 26</em></p>
 
 或者住房公用事业。排第一。20%投诉。政府受命建立简单明了的体系。我这里说总统办公厅和政府建议的反馈中心。听着，在这个电话（115.白俄罗斯或你们怎么叫的）里，问题在这里吗？要确定体系。我们的人精明。他想有自己的住房，但要有人修。你的住房——你自己修。如果暂时不是你的、需要帮，你们确定。我对新住房公用事业部长说：确定，告诉人们——这些你们做，这些我们做。
 
@@ -1004,87 +762,17 @@ Friday, 18 December 2026
 
 让我惊讶的是，最近——阿廖什基。记得交换吗？来了那里不止一千人，来自可怜阿廖什基：老人、中年人。撤离阿廖什基居民来到我们白俄罗斯的反应：白俄罗斯人总缺什么，他们说。白俄罗斯人缺什么？他们高兴我们有温暖、有光（我引用），到处有灯……普通电灯，商店营业，商店有食品。为基本福利高兴：坐温暖的大巴，终于吃上热饭。正常的（都引用），不是杂草汤或烤鸽子。食品美味，价格正常，乌克兰人注意到。而我们呢？我们白俄罗斯人呢？我们生活在舒适中，但早已不珍惜。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797527166_50301_medium.jpg&q=75"></div>
+善良的人们，动一动吧……
 
-白俄罗斯两天内完成俄乌大规模战俘交换，逾两千人命运就此改变
-
-noindex /noindex /noindex
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
+订阅我们：
 
 
 ---
 ### 专家：评估国家安全威胁不容双重解释
 
-*2026-12-18 09:24｜更新：2026-12-18 09:45*
+*2026-12-18 09:24*
 
-Friday, 18 December 2026
-
-卢卡申科确认白俄罗斯愿扩大与卡塔尔的对话和发展接触
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-卢卡申科与普京将讨论对白俄罗斯的天然气价格
-
-明年将最终拍板：卢卡申科谈促进人口发展的财政激励
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797574732_50308_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797574732_50308_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月18日电 白通社记者报道，国家安全领域专家亚历山大·季先科表示，白俄罗斯社会需要理解并评估一些国家视白俄罗斯为敌这一事实，以便在必要时作出回应和反应。
 
@@ -1098,119 +786,15 @@ Friday, 18 December 2026
 
 这位专家指出：“这是认知战的表现，认知战并非昨天才开始。但他们最近才表述说，我们不是他们的靶子，而是敌人。当我们弱小、不团结时，我们只是他们的靶子。但当我们成为国家、展现出人民团结、经济增长、与俄罗斯结盟时，我们就成了敌人。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797495229_50234_medium.jpg&q=75"></div>
-
-克鲁普科：全白俄罗斯人民大会的决定不是宣言，而是体现在人民生活和地区发展中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494738_50233_medium.jpg&q=75"></div>
-
-第七届全白俄罗斯人民大会第三次会议开始工作
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494317_50232_medium.jpg&q=75"></div>
-
-最后准备就绪：共和国宫一切就绪迎接全白俄罗斯人民大会，代表们对会议有何期待？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494043_50231_medium.jpg&q=75"></div>
-
-赫列宁：全白俄罗斯人民大会最重要的职能是表明对国家所选道路的支持
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797492950_50229_medium.jpg&q=75"></div>
-
-中国外交官指出全白俄罗斯人民大会在维护白俄罗斯国家稳定和长期发展中的作用
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797492541_50228_medium.jpg&q=75"></div>
-
-代表们陆续抵达共和国宫参加全白俄罗斯人民大会
-
-白俄罗斯准备与谁谈判、将在哪些方向巩固地位：卢卡申科主要表态
-
-白俄罗斯两天内完成俄乌大规模战俘交换，逾两千人命运就此改变
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
+订阅我们：
 
 
 ---
 ### 卢卡申科确认白俄罗斯愿扩大与卡塔尔的对话和发展接触
 
-*2026-12-18 09:00｜更新：2026-12-18 09:24*
+*2026-12-18 09:00*
 
-Friday, 18 December 2026
-
-卢卡申科确认白俄罗斯愿扩大与卡塔尔的对话和发展接触
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-卢卡申科与普京将讨论对白俄罗斯的天然气价格
-
-明年将最终拍板：卢卡申科谈促进人口发展的财政激励
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797575045_50309_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797575045_50309_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月18日电 白通社从白俄罗斯领导人新闻处获悉，白俄罗斯总统亚历山大·卢卡申科代表白俄罗斯人民并以个人名义，祝贺卡塔尔国埃米尔谢赫塔米姆·本·哈马德·阿勒萨尼、其副手谢赫阿卜杜拉·本·哈马德·阿勒萨尼及该国居民国庆节。
 
@@ -1224,101 +808,31 @@ Friday, 18 December 2026
 
 在致谢赫阿卜杜拉·本·哈马德·阿勒萨尼的贺词中，国家元首强调明斯克仍是多哈可靠和开放的伙伴：“我们愿合作以新项目充实双边议程，并看到在经贸和军事技术领域、科学和高技术行业扩大协作的巨大潜力。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797527166_50301_medium.jpg&q=75"></div>
+订阅我们：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797533387_50304_medium.jpg&q=75"></div>
 
-白俄罗斯准备与谁谈判、将在哪些方向巩固地位：卢卡申科主要表态
+---
+### 总统令为白俄罗斯出口企业无限期延长国家支持措施
 
-总统咨文与五年规划执行进展：第七届全白俄罗斯人民大会第三次会议有哪些预期
+*2026-12-17 21:52*
 
-noindex /noindex /noindex
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797533587_50305_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
+白通社明斯克 12 月 17 日电 白通社从白俄罗斯国家元首新闻处报道。白俄罗斯总统亚历山大・卢卡申科 12 月 17 日签署第 439 号总统令，对 2009 年 9 月 24 日第 466 号《关于落实白俄罗斯共和国生产商品销售若干措施》的总统令作出修改。
 
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
+签署该文件是为了进一步鼓励白俄罗斯机械产品对外出口。
 
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
+依照新总统令，此前由第 466 号总统令给予出口企业的国家支持措施，无限期延长。
 
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
+订阅我们：
 
 
 ---
 ### 38 名青年科学家获得 2027 年度总统奖学金
 
-*2026-12-17 20:09｜更新：2026-12-17 21:10*
+*2026-12-17 20:09*
 
-Friday, 18 December 2026
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-卢卡申科与普京将讨论对白俄罗斯的天然气价格
-
-明年将最终拍板：卢卡申科谈促进人口发展的财政激励
-
-卢卡申科指出医疗领域慈善活动监管存在的问题
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797531013_50303_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797531013_50303_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克 12 月 17 日电 白通社从白俄罗斯领导人新闻处报道。38 名青年科学家获得白俄罗斯总统 2027 年度奖学金。国家元首亚历山大・卢卡申科 12 月 17 日签署了相关命令。
 
@@ -1328,103 +842,15 @@ Friday, 18 December 2026
 
 签署这项命令，旨在增强白俄罗斯的科学潜力，激励青年科学家开展创造性和智力探索，吸引青年投身科研。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797527166_50301_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797533387_50304_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797534272_50306_medium.jpg&q=75"></div>
-
-白俄罗斯准备与谁谈判、将在哪些方向巩固地位：卢卡申科主要表态
-
-总统咨文与五年规划执行进展：第七届全白俄罗斯人民大会第三次会议有哪些预期
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
+订阅我们：
 
 
 ---
 ### 普京感谢卢卡申科组织战俘交换
 
-*2026-12-17 19:03｜更新：2026-12-17 21:05*
+*2026-12-17 19:03*
 
-Friday, 18 December 2026
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-卢卡申科与普京将讨论对白俄罗斯的天然气价格
-
-明年将最终拍板：卢卡申科谈促进人口发展的财政激励
-
-卢卡申科指出医疗领域慈善活动监管存在的问题
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797530748_50302_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797530748_50302_big.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
 白通社明斯克 12 月 17 日电 白通社从白俄罗斯国家元首新闻处报道。俄罗斯总统弗拉基米尔・普京感谢白俄罗斯总统亚历山大・卢卡申科组织俄乌战俘交换。这是两国领导人通电话后通报的。
 
@@ -1434,233 +860,127 @@ Friday, 18 December 2026
 
 俄罗斯总统请转达对所有参与这一进程人员的感谢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FANSN3876_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FANSN3876_rezultat.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK3006_rezultat3006.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK3006_rezultat3006.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262886-03_result-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262886-03_result-1.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262886-06_result-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262886-06_result-1.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262898-10_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262898-10_result.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262898-07_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262898-07_result.jpg&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262898-08_result-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262898-08_result-1.jpg&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797527166_50301_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797533387_50304_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797534272_50306_medium.jpg&q=75"></div>
-
-白俄罗斯准备与谁谈判、将在哪些方向巩固地位：卢卡申科主要表态
-
-总统咨文与五年规划执行进展：第七届全白俄罗斯人民大会第三次会议有哪些预期
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
+订阅我们：
 
 
 ---
 ### 卢卡申科与普京就能源问题把话讲透
 
-*2026-12-17 18:45｜更新：2026-12-17 20:03*
+*2026-12-17 18:45*
 
-Friday, 18 December 2026
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-卢卡申科与普京将讨论对白俄罗斯的天然气价格
-
-明年将最终拍板：卢卡申科谈促进人口发展的财政激励
-
-卢卡申科指出医疗领域慈善活动监管存在的问题
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797526981_50300_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797526981_50300_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克 12 月 17 日电 白通社从白俄罗斯领导人新闻处报道。白俄罗斯总统亚历山大・卢卡申科与俄罗斯总统弗拉基米尔・普京通电话，能源问题是讨论议题之一。
 
 新闻处说：“亚历山大・卢卡申科和弗拉基米尔・普京就能源供应问题把一切讲清楚了，并讨论了即将举行的会晤和下周在圣彼得堡举行的国际活动之前的一系列其他现实问题。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797527166_50301_medium.jpg&q=75"></div>
+订阅我们：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797533387_50304_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797534272_50306_medium.jpg&q=75"></div>
+---
+### 卢卡申科与普京通电话
 
-白俄罗斯准备与谁谈判、将在哪些方向巩固地位：卢卡申科主要表态
+*2026-12-17 18:39*
 
-总统咨文与五年规划执行进展：第七届全白俄罗斯人民大会第三次会议有哪些预期
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797527166_50301_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-noindex /noindex /noindex
+白通社明斯克 12 月 17 日电 白通社从白俄罗斯领导人新闻处报道。白俄罗斯总统亚历山大・卢卡申科与俄罗斯总统弗拉基米尔・普京通电话。
 
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
+俄罗斯领导人感谢白俄罗斯国家元首组织俄乌战俘交换、在白俄罗斯土地上照顾这些人并给予他们帮助和支持。双方指出，俄乌冲突以来，在白方参与下已累计举办约 80 场此类活动。俄罗斯总统请转达对所有参与这一进程人员的感谢。
 
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
+亚历山大・卢卡申科和弗拉基米尔・普京就能源供应问题把一切讲清楚了，并讨论了即将举行的会晤和下周在圣彼得堡举行的国际活动之前的一系列其他现实问题。
 
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
+俄罗斯总统还祝贺白俄罗斯同行全白俄罗斯人民大会本次会议召开，会议于 12 月 17 日至 18 日在明斯克举行。
 
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
+订阅我们：
 
 
 ---
 ### 钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
 
-*2026-12-17 18:26｜更新：2026-12-18 09:53*
+*2026-12-17 18:26*
 
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797533387_50304_big.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797533387_50304_big.jpg&q=75"></div>
+白通社明斯克 12 月 17 日电 白通社报道。“地区倡议” 要覆盖所有区，但为此需要有靠得住的方案。白俄罗斯总统亚历山大・卢卡申科在第七届全白俄罗斯人民大会第三次会议上回答提问时作出这一表态。
 
 有人问到开发银行更新后的信贷产品 “地区倡议” 的实施特点。谈到尽管需求很大，但并非所有地区都已参与进来。国家元首解释了原因：问题在于，一些地区提出的方案往往不够扎实、不够贴合实际，更多时候拿出来的只是 “想要什么”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_1641_rezultat1641_rezultat1641_rezultat1641_rezultat1641_rezultat1641_rezultat1641_rezultat1641_rezultat1641-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_1641_rezultat1641_rezultat1641_rezultat1641_rezultat1641_rezultat1641_rezultat1641_rezultat1641_rezultat1641-1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 亚历山大・卢卡申科说：“我们之所以只启动了三分之一的融资，不是因为没钱，而是因为你们那边、各个地区端上来的，不是发起的方案，而是愿望清单。你们知道，光凭愿望是拿不到钱的。得做商业计划书，拿出像样的方案 —— 说清你们在农业、木材加工或者别的地方要干什么。到那时我们再来研究融资的事。钱不会白给。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_9791-kopija-1_rezultat1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_9791-kopija-1_rezultat1.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 总统支持 “地区倡议” 应当覆盖所有区的想法：“我们正朝这个方向努力，也准备这么做，但方案必须是靠得住的。”
 
 国家元首还被问到，是否可能在 “地区倡议” 框架内组织最佳项目评选，或者建立相应排名。亚历山大・卢卡申科回答：“至于评选，我要告诉你们：一直在评，只是不那么高声、不那么公开。我们在挑项目，不会随便哪个都给钱。这个评选由政府在搞。开发银行也有专门人员负责这些事。我们从不搞没有评选的项目。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F870-1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-20-21-22-23-24-25-26-27-28-29-30-31-32-33-34-35-36.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F870-1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-20-21-22-23-24-25-26-27-28-29-30-31-32-33-34-35-36.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797527166_50301_medium.jpg&q=75"></div>
+订阅我们：
 
 
 ---
 ### 卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
 
-*2026-12-17 18:12｜更新：2026-12-18 09:53*
+*2026-12-17 18:12*
 
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797534272_50306_big.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797534272_50306_big.jpg&q=75"></div>
+白通社明斯克 12 月 17 日电 白通社报道。白俄罗斯与美国在恢复美国驻明斯克使馆运作的谈判中，在如何组织该馆安保的问题上没有谈拢。白俄罗斯总统亚历山大・卢卡申科在第七届全白俄罗斯人民大会第三次会议期间回答提问时讲到这一点。
 
 国家元首说：“关于美国在明斯克重开使馆。我们没谈拢。他们说：‘我们想开馆，但安保要由一些海军陆战队员来负责。’也就几十个人。我说：‘你们清醒点！这是世界上最安全的国家。我们会像保障其他使馆一样保障使馆安全。你们跟俄罗斯使馆、委内瑞拉使馆、别的使馆有什么不一样？他们从来没对我们提过意见。’就卡在这上面。我说：‘白俄罗斯不可能有任何海军陆战队员。’”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F6940_rezultat6940-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F6940_rezultat6940-1.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 第二，他指出，美国使馆不是白俄罗斯赶走的。他说：“是你们自己决定把使馆搬到维尔纽斯。行，搬吧，那是你们的事。所以如果你们决定回到白俄罗斯，任何时候都可以回来。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_1090_rezultat1090_rezultat1090_rezultat1090_rezultat1090.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_1090_rezultat1090_rezultat1090_rezultat1090_rezultat1090.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 亚历山大・卢卡申科说，总的来说，谈判中能引起美方兴趣的是核材料等话题。总统透露细节：“他们谈核武器、谈那个‘榛树’，一整串问题。作为回应，他们愿意取消一些制裁。我说：‘请便。’可他们自己提议：‘这个取消，那个也取消。’我说：‘那就取消吧。’过了一段时间，外交部和与他们对话的人向我汇报，说他们想过来，想解决这解决那。我说：‘上一个约定的事情没解决，见面没意义。我们谈妥的那些事解决了，我们再来按你们（指提问的意大利记者，他在问题里用了这个说法）说的，释放 “政治犯”。’”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_6292_rezultat6292-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_6292_rezultat6292-1.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
 国家元首在回答中还强调：“我们不释放任何政治犯。因为我们这儿没有政治犯。我们没有政治罪名。我们不会拿释放他们去换取消制裁。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797527166_50301_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2F870.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+订阅我们：
 
 
 ---
 ### 白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
 
-*2026-12-17 17:35｜更新：2026-12-18 10:19*
+*2026-12-17 17:35*
 
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797529339_50293_big.jpg&q=75"></div>
+白通社明斯克 12 月 17 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科 17 日在向白俄罗斯人民和议会发表国情咨文时，介绍了国家在经济和社会领域的主要成果，也指出了一系列问题。
 
 国内生产总值 1000 亿美元，月平均工资 1000 美元
 
 亚历山大・卢卡申科说：“我在明斯克欧亚安全国际会议上强调过：安全和经济是同一枚硬币的两面，缺一不可。一年前我们通过了到 2030 年的经济社会发展规划，目标完全是和平性质的。当年我们把 1000 亿美元国内生产总值和 1000 美元月平均工资当作体面生活的最低基准来憧憬。2026 年这个目标已经实现。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_0397_rezultat-1-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_0397_rezultat-1-2.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0810_rezultat-1-2-3-4.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0810_rezultat-1-2-3-4.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9822_rezultat-1-2-3-4.jpg&q=75"></div>
+他指出，以前说的是月平均工资 500 美元，如今已是 1000 美元。而且白俄罗斯在各行各业都有挣得更多的空间，包括医疗、农业。总统指出：“现在明斯克已经不靠工资增速显摆了，有些地区的增速已经超过明斯克。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9822_rezultat-1-2-3-4.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
 国家元首指出，2026 年 1 至 10 月部分宏观经济指标表现不错：出口增长 113%，实际收入增长超过 108%，投资增长 103%。国债处于最低水平（占GDP的 20%），预算无赤字。他说：“不过，遗憾的是国内生产总值的快速增长目前还拿不出来说，全年都在 102% 上下浮动。对政府来说，这是个明确的信号。”
 
@@ -1670,9 +990,11 @@ noindex /noindex /noindex
 
 亚历山大・卢卡申科指出，2026 年有几个结构性特点：电动交通迅猛发展、农业创纪录、跻身全流程林业机械生产国的 “精英俱乐部”，以及世界能源市场的形势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0571_rezultat-1-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0571_rezultat-1-2.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1493_rezultat-1-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1493_rezultat-1-2.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+总统强调：“白俄罗斯先行一步，生产和销售了超过 1.7 万辆电动汽车和混合动力车。甚至排起了队，我在社交媒体上经常看到相关抱怨。排队的问题得有人负责，我已经把它抓在手上。”
 
 农业领域再度刷新纪录：种植、加工和销售的产品带来 120 亿美元出口收入。国家元首说：“在去年创纪录收成的基础上又有增长，耕作水平也提高了。离理想还远。但超过去年水平就是好事，因为历年从未高于上年。在高基数上继续增长，这是不错的成绩。”
 
@@ -1680,11 +1002,15 @@ noindex /noindex /noindex
 
 他还专门谈到世界能源市场的形势。俄罗斯炼厂被迫停工时，白俄罗斯炼油业迅速接手了部分为俄罗斯消费者生产燃油的任务，向俄方各州供应汽油和柴油。
 
+给白俄罗斯工业和科学定下的任务
+
 白俄罗斯总统就机械制造、机器人化、机床制造、轻工业、木材加工以及把科研成果投入生产等方向确定了一系列任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK1010_rezultat-1-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK1010_rezultat-1-2.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_8995_rezultat-1-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_8995_rezultat-1-2.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+机械制造领域定下的任务包括扩大高质量液压件的产量，为本国轻型汽车研制电动机，生产并向农业部门提供功率最高 500 马力的新一代高功率拖拉机，向经济部门提供采用混合脱粒系统和自适应驱动的谷物联合收割机，彻底转向只生产第三代客车，并在 2030 年前用其更新客运车辆。
 
 机器人化领域，五年规划中的一项任务是到 2030 年每万名工业企业员工配备 100 台机器人。此外还布置了研制挤奶机器人的任务。在视察奥尔沙亚麻联合厂后，还责成落实轻工业设备生产项目。这一领域的机床、部件、机组和备件必须全部本国生产。
 
@@ -1692,9 +1018,11 @@ noindex /noindex /noindex
 
 国家元首还批评了轻工业的工作。亚历山大・卢卡申科说：“按理说，恰恰是这个行业该走在前列。工人、医生、建筑工人、电力工人的工装和鞋，医院、幼儿园、列车的布草等等，这一大堆日常用品永远抢手。可实际呢？一些曾经相当成功的企业（‘斯维塔纳克’‘波列西耶’‘白克雷多’‘贝尔韦斯特’、亚麻联合厂等）不知为何并不总能适应需求的多样性和买家的要求。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0728_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0728_rezultat-1.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9339_rezultat-1-2-3.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9339_rezultat-1-2-3.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+据他说，目前国内市场上轻工业品（服装、布草、鞋类）中本国产品占 22%。总统指出：“换句话说，剩下的 80% 是外国货，而且有时候干脆就是用我们的原料做的。”
 
 亚历山大・卢卡申科有些动气：“我们亚麻产量居世界前三，可在竞争力上明显吃亏。我们有全流程加工的巨大产能，却把半成品卖到国外，再进口用它纺成的纱。这么干，哪来的高效经济？” 他说，“到五年期末，亚麻必须给国家带来稳定收入，不靠补贴和国家扶持。技术、生产、经济、定价各环节的责任人已经定下来了。”
 
@@ -1702,11 +1030,15 @@ noindex /noindex /noindex
 
 国家元首强调，生活水平在提高，意味着对家具、门、纸浆和纸张的需求会增长。总统说：“政府对‘伊瓦采维奇木材’‘维捷布斯克木材’和新波洛茨克新纸浆厂的所有倡议都已支持。能源部要会同地方机构，更积极地推动能源系统转用本国可再生燃料。行动吧。” 他还提到，国内已建起颗粒燃料生产。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1712_rezultat-1-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1712_rezultat-1-2.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1505_rezultat-1-2-3-4.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1505_rezultat-1-2-3-4.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+白俄罗斯科学家的主要任务还是那一条，是新的科研成果要有现实意义，并且尽可能快地投入生产。国家元首强调：“要往前走、走得快，时代在逼着提速。着眼点不能放在加工我们买来的某些原料资源上，要着眼于人脑。”
 
 总统指出，已经有经验：无人驾驶别拉斯、BELGEE 品牌电动轿车、用于儿童肿瘤细胞治疗的药物。利用航天器数据解决个别问题也已见效。国家元首还提出，必须生产本国药品，发展生物技术和其他新方向。
+
+需要解决的十个问题
 
 白俄罗斯总统从国家经济安全的角度点出了一系列重要问题。清单包括：工业没有加速、出口地域多元化程度低、进口占比过高、农业依赖补贴、地方规划、全国的整洁与秩序、旅游业被低估、租赁住房规划缺乏系统、人口发展的激励、公民健康。
 
@@ -1716,9 +1048,11 @@ noindex /noindex /noindex
 
 国家元首强调：“最糟的是一些企业的财务困难会引出更严重的问题是丢掉技术专长。毕竟高水平专家干脆就走了，或者出国了。政府已被要求把这些‘毛病’理清楚，实现盈利运营。所有最重要企业的战略规划都要压缩成具体行动和具体负责人。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_8362-kopija_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_8362-kopija_rezultat-1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0712_rezultat-1-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0712_rezultat-1-2.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+第二个问题是出口地域多元化程度低。亚历山大・卢卡申科指出：“我们约 65% 的出口集中在一个国家。”
 
 他提出三个最重要的经济条件，让白俄罗斯出口变得稳定有效：出口深加工产品而非原料；在制造厂就地卖出并保住利润，而不是经过多余的中间商；提供有保障的快速售后服务。
 
@@ -1726,83 +1060,71 @@ noindex /noindex /noindex
 
 总统强调：“主管本行业商品生产和贸易的各位副总理，必须认真把这个问题搞清楚。否则还谈什么经济安全？”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_0365_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_0365_rezultat-1.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9894_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9894_rezultat.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK2484-kopija-1_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK2484-kopija-1_rezultat-1.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9125_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9125_rezultat-1.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_2020_rezultat-1-2-3.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_2020_rezultat-1-2-3.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0712_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0712_rezultat-1.jpg&q=75" alt="Image 19"></div><p align="center"><em>Image 19</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_2917-kopija-1_rezultat-1-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_2917-kopija-1_rezultat-1-2.jpg&q=75" alt="Image 20"></div><p align="center"><em>Image 20</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9347_rezultat-1-2-3.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9347_rezultat-1-2-3.jpg&q=75" alt="Image 21"></div><p align="center"><em>Image 21</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2F870.jpg&q=75" alt="Image 22"></div><p align="center"><em>Image 22</em></p>
+
+
+---
+### 卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
+
+*2026-12-17 17:29*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797517872_50292_big.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
+
+白通社明斯克 12 月 17 日电 白通社记者报道，俄罗斯军队只有一种情况才会经白俄罗斯进入欧盟和北约国家领土，那就是对方发动侵略。白俄罗斯总统亚历山大・卢卡申科在第七届全白俄罗斯人民大会第三次会议上回答一家西方媒体代表提问时这样说。
+
+对方问的是亚历山大・卢卡申科能否保证俄罗斯军队不会经白俄罗斯进入欧洲国家和北约国家的领土。
+
+总统说：“不能，我没法保证。而且我要对你们说，我们只有一种情况才会进去：你们对我们发动侵略。如果没有这场侵略……（会场掌声）我们也不会单独进去。你们不是冲我们来吗？你们冲我们来，也就是冲俄罗斯来。所以我们同兄弟国家可能一起进去。你们不需要这样。所以你们别担心，我们没打算进你们那儿。我们唯一的政策是保护自己。要让我们不进去，你们就别碰我们。我们也不会碰北约，不会碰任何人。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FST1_3935_rezultat3935.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+亚历山 大・卢卡申科警告说，如果西方发动侵略，回应将不同于在乌克兰开展特别军事行动的形式。“那将是一场卫国战争。至于我们怎么保卫自己、保卫家庭和孩子，你们一清二楚。所以最好别跟我们沾边。”（再次响起掌声）
+
+关于乌克兰，亚历山大・卢卡申科强调，白俄罗斯从未卷入这场冲突：“我们没有把俄罗斯军队从北边推向基辅，也没有把他们从那里撤出来。他们是从基辅直接撤走的，当时西方对普京承诺，战争到此为止，我们各走各路。可结果鲍里斯・约翰逊（英国前首相）跑来一句：不行，乌克兰人，你们得打，我们支持你们。”
+
+记者另一个问题关于一年前部署在白俄罗斯的 “榛树” 导弹系统。记者问：“如果发射，谁来承担责任：您还是普京？”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_6487_rezultat6487.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
+
+国家元首说：“如果该系统的导弹被使用，承担责任的是你们。不是你这个记者，是北约。因为只有一种情况才会按下这枚导弹的发射按钮，那是你们对白俄罗斯或俄罗斯发动侵略。别这么干。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FST3_5351_rezultat5351.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+亚历山大・卢卡申科补充说：“责任由按下按钮的人承担。我按下按钮，那是对已经发生的侵略的回应。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2F870.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+订阅我们：
 
 
 ---
 ### 卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
 
-*2026-12-17 17:17｜更新：2026-12-18 09:56*
+*2026-12-17 17:17*
 
-Friday, 18 December 2026
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-卢卡申科确认白俄罗斯愿扩大与卡塔尔的对话和发展接触
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-卢卡申科与普京将讨论对白俄罗斯的天然气价格
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797518399_50294_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797518399_50294_big.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 白通社明斯克 12 月 17 日电 白通社记者报道。白俄罗斯总统亚历山大・卢卡申科在向白俄罗斯人民和议会发表国情咨文时表示，白俄罗斯有能力把本国的自然禀赋和文化资源做成高质量、高端的旅游产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_8362-kopija_result-1-2-3-4.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_8362-kopija_result-1-2-3-4.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_8955_result-1-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_8955_result-1-2.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 国家元首指出，白俄罗斯的旅游行业被低估了。据他说，游客在阿联酋、阿曼花大把的钱。“他们卖的是什么？阳光和大海。”
 
@@ -1812,47 +1134,17 @@ Friday, 18 December 2026
 
 不过他指出，即便是有文化景点的地方，配套也没跟上，包括餐饮点、休息处、停车场、自行车道等等都缺。
 
-白俄罗斯两天内完成俄乌大规模战俘交换，逾两千人命运就此改变
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
+订阅我们：
 
 
 ---
 ### 卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
 
-*2026-12-17 16:52｜更新：2026-12-18 10:20*
+*2026-12-17 16:52*
 
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797518798_50295_big.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797518798_50295_big.jpg&q=75"></div>
+白通社明斯克 12 月 17 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科主张尽快解决乌克兰冲突，恢复白俄罗斯、俄罗斯和乌克兰之间的斯拉夫民族统一。他在第七届全白俄罗斯人民大会第三次会议上回答提问时作出上述表态。
 
 国家元首相信：“这是躲不掉的。重建被毁的乌克兰，要靠乌克兰、白俄罗斯和俄罗斯。西方一点忙都不会帮。美国和欧洲一换政府，谁都会忘了曾经有过这么一个乌克兰，没人会来帮。真要帮也是这样：把铀交出来，把稀土材料交出来，把这个交出来，把矿藏交出来…… 那乌克兰人民还剩下什么？西方人是讲实际的，所谓市场经济。所以他们躲不掉。这桩苦事最后得我们来收拾。俄罗斯、乌克兰和白俄罗斯会重建这些土地。而且不只我们。我相信哈萨克斯坦、高加索也会参与进来。”
 
@@ -1862,25 +1154,29 @@ noindex /noindex /noindex
 
 白俄罗斯领导人总结说：“我主张和平。不管俄罗斯那边谁怎么说，我希望和平。前不久我也对俄罗斯驻白俄罗斯大使鲍里斯・格雷兹洛夫讲了，我为什么现在积极争取这份和平。俄罗斯今天在世界上很受需要，比如在非洲、亚洲，在中国也是如此。到处都需要俄罗斯，需要俄罗斯的能力。可我们却陷在这些纠纷里，这让我不安。时间在流逝。今天需要俄罗斯，明天可能就不需要了。所以我主张尽快把这一切停下来，让关系恢复正常。”
 
+订阅我们：
+
 
 ---
 ### 卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
 
-*2026-12-17 15:56｜更新：2026-12-18 10:18*
+*2026-12-17 15:56*
 
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797525138_50297_big.jpg&q=75"></div>
+白通社明斯克 12 月 17 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科在向白俄罗斯人民和议会发表国情咨文时称国家安全有三面盾牌，并指出了该领域的风险和挑战。
 
 亚历山大・卢卡申科说：“我确信，我们白俄罗斯人都明白，国家对外对内政策中每一个运转良好的方向，都是我们的盾牌，是和平与安全的保障。这面盾牌靠所有人的劳动、良知和责任心加固，从总统到工人、农民。”
 
 白俄罗斯领导人强调：“这话听着有点火药味，可今天就是这个时代。请关注国家安全问题。今天这些问题是所有国家的首要议程。而每个国家都有自己的解决思路。” 他说，“比如西方国家在东部方向搞北约演习，比如‘军刀打击’‘巨斧’‘迅捷之鹰’，如今又来了‘利剑 - 2026’。一会儿‘砍’，一会儿‘劈’，一会儿‘迅捷突击’。可每次都声称是为了防御别人的侵略。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262909-02_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262909-02_rezultat.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9061_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9061_rezultat.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9125_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9125_rezultat.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+亚历山大・卢卡申科表示，这是白俄罗斯无论如何都得面对的现实。他据此说明，国家将强化国家安全体系，发展与盟友和伙伴的关系，把经济提到新水平。国家元首强调：“这就是三个战略和战术目标，我们一年前通过的 2026—2030 年经济社会发展规划，说到底就是从属于这三个目标。这就是国家安全的三个盾牌。”
+
+关于白俄罗斯国家安全面临的风险和挑战
 
 亚历山大・卢卡申科说：“眼下发生的一切 ，包括集团对抗、势力范围重新划分、热战冲突、借制裁等手段搞不正当经济竞争，我们都认定为国家安全威胁的来源。这张图景我们特别掌握着。”
 
@@ -1888,7 +1184,7 @@ noindex /noindex /noindex
 
 国家元首补充说：“我们明白，那种要给俄罗斯，包括白俄罗斯在内，造成战略失败的图谋会导致什么。至于在哪里并不重要：在北极、在加里宁格勒、在乌克兰的战斗接触线、在高加索，还是在其他地带。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_0397_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_0397_rezultat-1.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
 他还强调，地图上任何一个热点都会让全世界受冲击，因为各国之间的关联已经紧密到难以想象的程度。亚历山大・卢卡申科说：“比如，当前三大危机以不同方式影响白俄罗斯：来自南方的是边境局势，来自中东的是物流和价格，来自波罗的海的是军事事件的风险。”
 
@@ -1904,11 +1200,13 @@ noindex /noindex /noindex
 
 总统补充说：“需要决定性的一步，不能原地踏步。人人都在谈和平，人人都想要和平，结果是一步向前、两步向后。” 他说，“所以既然开了头、定了路，就得沿着它走。不能来回原地打转，把这场冲突变成某种‘奇怪的战争’。我就是这么看的。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_2917-kopija-1_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_2917-kopija-1_rezultat.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1505_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1505_rezultat-1.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9347_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9347_rezultat.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+国家元首确信，乌克兰冲突拖得越久，情况只会越糟。为此他注意到波罗的海和加里宁格勒地区的局势升级。据他说，白俄罗斯特种部门多年来一直在预警局势会这样发展，而相关准备早就在进行。亚历山大・卢卡申科强调：“西方想在加里宁格勒开辟第二战场，指责我们和俄罗斯人准备对他们发动进攻。”
 
 国家元首认为：“任何改变波茨坦会议结果的企图，都已经不只是升级了。在俄罗斯宣布加强加里宁格勒防务的背景下，哪怕是一起孤立事件、俄罗斯与某个北约国家之间的一点火星都可能在我们边境附近挑起军事活动。” 他说，“这里尤其重要的是保持沟通渠道，做预防性工作。无论形势如何演变，人们都得保持联系，尽可能开展对话。”
 
@@ -1918,13 +1216,17 @@ noindex /noindex /noindex
 
 他还注意到委内瑞拉和古巴的局势。亚历山大・卢卡申科说：“对古巴的封锁也是同一套‘教育’剧本，过去失败，现在还在失败。马杜罗总统被掳走，至今让委内瑞拉内部不得安宁，在国际上也没有任何说得通的解释。大体上就是一声不吭、一片沉默。可你能说什么？当初就没想过后面会怎样。”
 
+关于欧洲军事化和白俄罗斯边境附近的演习
+
 亚历山大・卢卡申科说：“白俄罗斯仍然呼吁停止升级、降低侵略性言论，坐到谈判桌前，为我们共同的欧亚家园商定一个安全的未来。” 他说，“可事态违背常理，沿着负面、我甚至要说是可悲的剧本发展，首先对欧盟民众而言是可悲的。”
 
 他补充说：“他们不想谈。你们会问：‘为什么？’因为世界要重新瓜分。那个曾经统治世界的帝国，已经担不起这个角色了，而且正在失去它。想抓住点什么、守住这个位置 —— 也办不到。我常对美国人说：‘你们来晚了，世界已经大变。’”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1331_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1331_rezultat.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0613_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0613_rezultat.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+国家元首还注意到白俄罗斯西部邻国军费呈几何级数增长，随之而来的是民众的不满，他们不愿为自己政治家助推下在本地区挑起的那场战争掏钱。总统认为：“欧洲经济下滑加上近旁的社会爆炸，对白俄罗斯来说是极其不利的图景。”
 
 他还指出，欧盟邻国的外国军事存在持续扩大。亚历山大・卢卡申科说：“动辄上百万的军事装备供货合同已经引发军备竞赛。力量对比在变，战略平衡被打破。这意味着什么？意味着西方政治人物仍将从实力地位出发去解决经济竞争等问题。我们不得不在西方国家的严厉制裁压力和它们始终想取得军事优势的条件下干活。”
 
@@ -1932,9 +1234,11 @@ noindex /noindex /noindex
 
 总统谈到白俄罗斯边境附近的演习和机动，强调那里 “一点防御的味道都没有”。那是在为接收军队集群、展开打击兵器做准备，在试射标定阵地。白俄罗斯领导人质问道：“地面和空中的侦察活动前所未有。当然，这些都是进攻战略的要素。否则图什么？难道欧盟里的复仇主义者以为我们忘了 1941 年的教训，会无动于衷地看着外国军队、北约部队几天之内就打到了斯摩棱斯克城下？”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK2484-kopija-1_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK2484-kopija-1_rezultat.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 他确信，西方不会为这场预告中的 “进军明斯克” 派出自己的士兵。为此他们有一支由白俄罗斯逃犯和 “同情者” 编成的 “战斗力量”。总统强调：“就他们在集训中演练的那套剑术战术水平而言，这支力量相当单薄。他们需要更多白俄罗斯人。他们需要一场新的斯拉夫人屠杀。所以他们大肆招募我们的青年人。” 他说，“白俄罗斯特种部门把这个问题抓在手上。但教师和家长也要认真对待这些信息。”
+
+关于化解紧张局势
 
 亚历山大・卢卡申科说：“局势确实紧张，安全问题上必须加快步伐，各个方向都要推、都要成体系地推。我们几十万穿制服的年轻人在守卫着我们的和平生活。我们在这里开会的时候，他们也在守卫，在完成交给他们的任务。” 他说，“要把这种局势应付过去，我们得解决几个问题。”
 
@@ -1942,7 +1246,7 @@ noindex /noindex /noindex
 
 国家元首指出，这类活动将在最大限度接近真实冲突的场景下进行。总统说：“就当做战争已经来了。真打起来，谁会提前通知我们？没人会。所以我们就得照着这个来。没错，我们不是交战国、不是交战军队，但风险我们心里清楚。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_2020_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_2020_rezultat.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 亚历山大・卢卡申科强调，白俄罗斯只有 10 万军队，而北约能动员上百万人。据他说，能与之一较高下的只有全体人民，白俄罗斯已建起一套体系，包括军队、领土防御、民兵和其他强力机构。总统说：“这样，一旦发生武装冲突，只要我们有纪律，就能在短时间内动员 50 万人以上，大约 70 万。这就是力量了。”
 
@@ -1956,7 +1260,7 @@ noindex /noindex /noindex
 
 他说：“本国科学家研制的‘藏红花’激光系统不久前列装，能够摧毁无人机。这完成了我交给本国专家和军人的任务。我们正在提升它的功率和作用距离。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_1090_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_1090_rezultat.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 总统强调：“关于其他前景看好的研制成果，信息暂时还保密。近期会向你们通报。”
 
@@ -1970,7 +1274,7 @@ noindex /noindex /noindex
 
 同时国家元首强调，白俄罗斯走的是推广本国研发成果的路子，不需要西方平台的 “顺从”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505_rezultat1505.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 亚历山大・卢卡申科说：“第五，作为总统我说一句：让我们的公民放心，那些把国家送去被人吞并、被干涉、被傀儡政府夺权的图谋 ——30 年前搞过，不久前也在搞 —— 都将被最严厉地制止。” 他说，“凭的不只是核武器和‘榛树’机动陆基导弹系统。”
 
@@ -1984,57 +1288,59 @@ noindex /noindex /noindex
 ---
 ### 卢卡申科点出区执行委员会主席在地方规划上的问题
 
-*2026-12-17 15:55｜更新：2026-12-18 09:51*
+*2026-12-17 15:55*
 
-卢卡申科点出区执行委员会主席在地方规划上的问题
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797534845_50307_big.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797534845_50307_big.jpg&q=75"></div>
+白通社明斯克 12 月 17 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科点出区执行委员会主席在地方规划方面的问题。他在宣读致白俄罗斯人民和议会的国情咨文时着重讲了这一点。
 
 国家元首说：“地方规划。这是老大难。跟区执委会主席一谈，他们不知道自己这个区要干什么。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_2917-kopija-1_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_2917-kopija-1_result.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 亚历山大・卢卡申科接着说：“没办法，只好按部队那一套来。拿了什克洛夫区，那儿我什么都知道，每一米都清楚。这还不是最好的区。我就要求：照什克洛夫区的样子做，至少做到那样。”
 
 国家元首强调，区执委会主席要逐条理清本区的地怎么种、为此买什么机械、骨干单位怎么运转、哪些专家来干、挂钩帮扶企业怎么派活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1503_result-1-2-3.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1503_result-1-2-3.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 亚历山大・卢卡申科以机械为例讲得很具体：有一名训练有素、干练的农机手，那就上大马力拖拉机去干。“不然别指望我们帮你买。” 他说，“现在这边还在补贴，化肥、燃油、贷款等等，样样都在补。还有个头吗。”
 
 国家元首提到开发银行的信贷产品 “地区倡议”。但他指出，到入秋时只有三分之一的申报项目拿到融资、进入实施阶段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1582_result-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1582_result-1.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
 亚历山大・卢卡申科发问：“这种零敲碎打的做法，能让各地方更稳吗？老百姓能看到你们忙来忙去的结果吗？还是打算把五年期的主要目标 —— 强大的地区 —— 给搞砸？” 他表示，期望明天听到总理的回答。
 
 国家元首还谈到银行的问题。他指出：“既然你们拿了不少收入，你们的专业人员就该帮着把需要的文件办妥当，而不是让拿着这些项目来的人来回跑上几个月去补材料。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F870-1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-20-21-22-23-24-25-26-27-28-29-30-31-32-33-34.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F870-1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-20-21-22-23-24-25-26-27-28-29-30-31-32-33-34.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797527166_50301_medium.jpg&q=75"></div>
+订阅我们：
 
 
 ---
 ### 民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
 
-*2026-12-17 15:45｜更新：2026-12-18 09:59*
+*2026-12-17 15:45*
 
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797520046_50296_big.jpg&q=75"></div>
+白通社明斯克 12 月 17 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科在向人民和议会发表国情咨文时，用一整块内容讲了民众关心的问题，并说明他们对权力机关的期待。
 
 总统解释说，民众的诉求和期待不限于国情咨文中通常提到的规划要求。重视五年期国家经济社会发展规划当然重要，因为那里面汇集了最重要的优先方向和首要任务，也是评价政府、部长、企业负责人乃至整个权力机关的依据。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK2484-kopija-1_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK2484-kopija-1_result.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0810_rezultat-1-2-3.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0810_rezultat-1-2-3.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9822_rezultat-1-2-3.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9822_rezultat-1-2-3.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
+
+“在这些总体数字和报告背后，白俄罗斯人的生活是什么样？” 国家元首提出了一个顺理成章的问题。这可以从民众来信的角度来看。仅通过总统办公厅的来信每年就有两万件。不过，其中远远不是都合理，而且常常涉及本应由人们自己解决的事。国家元首说：“一会儿要割草，一会儿要扫雪，好像一动手就胳膊掉下来似的，连自己车周围的雪都不能扫，还去抱怨法律规定的义务。”
 
 同时社会上也有合理、正当的意见，起因是国家机关的一些决定。
 
 亚历山大・卢卡申科指出：“有时，负责决策的公职人员会闹出些‘奇事’。”
+
+关于医疗领域的慈善活动
 
 这样的 “奇事” 就发生在医疗领域基金工作和慈善活动上。为理顺这一领域的法律关系，今年 9 月出台了第 304 号《关于医疗领域基金和慈善活动》总统令。但实施过程中暴露出一些问题，比如个别支出不能用现金支付。
 
@@ -2048,9 +1354,11 @@ noindex /noindex /noindex
 
 总统提醒，政府曾被要求把住房公用事业做成一套简单明白的体系。面向居民的 “115.бел” 反馈中心已经建成并运行。但这并不是总统要求政府和住房公用事业部建的那套体系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262909-02_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262909-02_rezultat-1.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1501_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1501_rezultat-1.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
+
+亚历山大・卢卡申科强调，首先要清楚划定住宅服务中公民和国家的责任范围。
 
 总统说：“你们先定下来。我对新任住房公用事业部长说过：定下来，告诉老百姓，这些是你们做的，那些是我们做的 —— 国家、住房公用事业部等等。否则投诉永远断不了。”
 
@@ -2062,9 +1370,11 @@ noindex /noindex /noindex
 
 对于有人提出这类事应该用国家从居民那里收取的提成来办，亚历山大・卢卡申科解释说：打个比方，这些钱在明斯克一年只够修一套房。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0843_rezultat-1-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0843_rezultat-1-2.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0703_result-1-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0703_result-1-2.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
+
+据总统说，住房公用事业领域还有不少其他没做好的地方。国家元首说：“非常希望新部长能拿出一套办法把这里的秩序理顺 ，让他一个人把秩序建起来，那太难了。”
 
 比如，需要改变住宅大修的实施办法，免得出现 “一说大修，就像遭了两场火” 的情形。亚历山大・卢卡申科指出。
 
@@ -2072,17 +1382,25 @@ noindex /noindex /noindex
 
 国家元首强调：“一步步地做，别让老百姓觉得委屈。这些事本来就是为他们做的。得按人之常情来办。”
 
+关于懂得珍惜舒适生活
+
 亚历山大・卢卡申科在向人民和议会发表国情咨文时讲到，奥列什基疏散居民的反应让他意外。这些人来到白俄罗斯，而那些爱抱怨、爱刷 TikTok 的 “先进” 白俄罗斯人却 “总是觉得缺这缺那”。
 
 据他说，到过白俄罗斯的奥列什基居民反倒心态积极。“他们高兴，因为有暖气，‘到处都有电…… 就是普通的电’，‘商店开着，店里食品都有’。他们为最普通的东西高兴：能坐上暖和的大巴，终于能吃上一口热饭。正常的饭食，而不是‘野菜汤’或者‘在烤架上煮的鸽子’。乌克兰人说‘食品好吃，价格也正常’。” 亚历山大・卢卡申科说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_2020_rezultat-1-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_2020_rezultat-1-2.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9013_rezultat-1-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9013_rezultat-1-2.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
+
+“那我们白俄罗斯人呢？” 总统反问，“我们生活在舒适之中，却早就不把这当回事了。”
+
+关于通过流动售货车卖药
 
 民众关心的话题之一是农村地区的商品供应，尤其是偏远居民点。总统指出：“老百姓抱怨在那儿买不到药。”
 
 处方药只能到药店买，这可以理解。而退烧药、降压药、“心脏药” 这类非处方药，本可以在流动售货车里卖。总统提议：“那就为群众办这件事吧。”
+
+关于统一的生活质量标准
 
 亚历山大・卢卡申科责成议会和政府着手制定统一的生活质量标准，并用立法加以固定。
 
@@ -2090,15 +1408,19 @@ noindex /noindex /noindex
 
 据总统说，比如，大城市住宅区内建地下和多层停车场就可以成为标准之一。同一类还有通用充电桩，车从任何一侧开过去都能充电。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1208_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F1208_rezultat-1.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9347_rezultat-1-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9347_rezultat-1-2.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
+
+关于数字化和为身份证卡配套的基础设施
 
 亚历山大・卢卡申科谈到数字化及其承诺的 “简便”，指出上一届全白俄罗斯人民大会会议已经讲过这件事。当时承诺通过数字化简化群众日常的琐事：比如挂号看医生、新生儿登记、申请幼儿园、结算中心开证明、商店办理分期等等。很大一部分居民已经在使用可及的数字化服务。
 
 为简化这类手续，白俄罗斯开始发放所谓的身份证卡，取代纸质护照，芯片里应写入全部必要数据。五年过去，白俄罗斯已有 60 多万人持有这种证件。
 
 总统指出：“然而，身份证卡所需的完善的基础设施和服务至今没有。2027 年必须从根本上扭转这一局面。”
+
+关于动物保护与养狗税
 
 国家元首谈到饲养宠物的问题，白俄罗斯几乎每两户家庭就有一户养宠物，并主张修订这一领域的立法。
 
@@ -2108,9 +1430,11 @@ noindex /noindex /noindex
 
 亚历山大・卢卡申科认为，议员们必须回到动物保护领域的规范和相应立法上来。总统说：“规则要定成这样：你养了宠物，就得为它负责，为这只小猫、小狗负责。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1712_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1712_rezultat-1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9339_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9339_rezultat-1.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
+
+他强调，自己不能容忍任何虐待动物的行为。国家元首说：“这条小狗就跟你的孩子一样。” 他回顾说，过去曾有按他的决定把动物从恶主人手里转交给好心人的情况。比如，转交给德米特里・巴斯科夫的那条狗就广为人知。
 
 这段与前面那条 “虐待动物” 内容相同，译文保持一致。
 
@@ -2122,1913 +1446,67 @@ noindex /noindex /noindex
 
 针对上述所有问题，国家元首强调必须及时解决。亚历山大・卢卡申科警告说：“不要让我们的和别人的那些伪专家借民众情绪做文章。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F870-1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-20-21-22-23-24-25-26-27-28-29-30-31-32-33.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F870-1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-20-21-22-23-24-25-26-27-28-29-30-31-32-33.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 
 ---
 ### 卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
 
-*2026-12-17 14:35｜更新：2026-12-18 10:00*
+*2026-12-17 14:35*
 
-Friday, 18 December 2026
-
-中国外交官：中国愿与白俄罗斯共同扩大互利合作
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-卢卡申科确认白俄罗斯愿扩大与卡塔尔的对话和发展接触
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797517547_50291_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797517547_50291_big.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 白通社明斯克 12 月 17 日电 白通社记者报道，白俄罗斯总统亚历山大・卢卡申科认为，谈人工智能的发展及其对人的影响时不必夸大。他在回答第七届全白俄罗斯人民大会第三次会议与会者提问时作出这一表态。
 
 国家元首说：“我不想当个守旧的人，但我认为，至少在今天，不必夸大人工智能的能力，也不必吓唬老百姓。一切都在我们自己手里。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FMGUK0467-kopija_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FMGUK0467-kopija_result.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
 他还强调，技术发展反过来要求提高人的素养，比如高校教师。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_8923_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_8923_result.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-提问人工智能的是医科大学的一名女学生。亚历山大
+提问人工智能的是医科大学的一名女学生。亚历山大・卢卡申科认为，这项技术眼下还替代不了医生，但在某些方面确实有用，能帮着干活。他说：“人工智能要取代医生，还差得非常非常远。也许根本办不到。”
 
-卢卡申科认为，这项技术眼下还替代不了医生，但在某些方面确实有用，能帮着干活。他说：“人工智能要取代医生，还差得非常非常远。也许根本办不到。”
+总统透露，他近期将与俄罗斯联邦储蓄银行行长格尔曼・格列夫会面，后者在俄罗斯大力推动信息技术和人工智能。
 
-总统透露，他近期将与俄罗斯联邦储蓄银行行长格尔曼
+其中也包括建设数据中心。亚历山大・卢卡申科说：“我们近期要建两座。这需要一定的电力。我在阿曼时已经同专家谈好了，他们会来承建。我想格列夫也会提议建一个白俄联合数据处理中心。”
 
-格列夫会面，后者在俄罗斯大力推动信息技术和人工智能。
-
-卢卡申科说：“我们近期要建两座。这需要一定的电力。我在阿曼时已经同专家谈好了
-
-，他们会来承建。我想格列夫也会提议建一个白俄联合数据处理中心。”
-
-白俄罗斯两天内完成俄乌大规模战俘交换，逾两千人命运就此改变
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
+订阅我们：
 
 
 ---
 ### 卢卡申科谈白俄罗斯如何协助俄格关系正常化
 
-*2026-12-17 14:26｜更新：2026-12-18 10:02*
+*2026-12-17 14:26*
 
-Friday, 18 December 2026
-
-中国外交官：中国愿与白俄罗斯共同扩大互利合作
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-卢卡申科确认白俄罗斯愿扩大与卡塔尔的对话和发展接触
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797526442_50299_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797526442_50299_big.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 白通社明斯克 12 月 17 日电 白通社报道。白俄罗斯帮助为俄格代表对话搭建了接触渠道。白俄罗斯总统亚历山大・卢卡申科在回答第七届全白俄罗斯人民大会第三次会议与会者提问时讲到这一点。
 
 总统指出，格鲁吉亚方面认识到需要建立关系，一段时间前向他提出，希望白俄罗斯提供领土，供俄罗斯与格鲁吉亚代表会晤对话。亚历山大・卢卡申科当时表示同意，并作出必要部署：“我当时对雷任科夫外长说：你接待这些人，需要的话给他们支持、帮忙。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_9514-kopija-2_rezultat-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_9514-kopija-2_rezultat-1.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_5900_rezultat5900_rezultat5900_rezultat5900_rezultat5900.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_5900_rezultat5900_rezultat5900_rezultat5900_rezultat5900.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 白俄罗斯领导人说：“他们开始在我们这里谈判。总理（指 2026 年 12 月 8 日亚历山大・卢卡申科在阿布扎比联合国水资源大会期间同格鲁吉亚总理伊拉克利・科巴希泽的会晤）为此向我道谢。我们还商量了如何恢复彼此关系。其实关系并没有断过。我们一直同他们做贸易，今后也会做。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1505_rezultat-1-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1505_rezultat-1-2.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-白俄罗斯两天内完成俄乌大规模战俘交换，逾两千人命运就此改变
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2F870.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
-
-
----
-### 卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-*2026-12-17 14:22｜更新：2026-12-18 10:04*
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797513866_50288_big.jpg&q=75"></div>
-
-白通社明斯克 12 月 17 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科在回答第七届全白俄罗斯人民大会第三次会议与会者提问时，谈到白俄罗斯与亚美尼亚的关系以及亚美尼亚领导层的欧洲取向。
-
-国家元首说：“我们在合作，在一起做事，今后也会做下去。我们会努力让亚美尼亚同我们站在一起。因为亚美尼亚总理尼科尔・帕什尼扬和少数几个人是一回事，亚美尼亚人民并不陌生，那是我们的同胞、我们的兄弟。我们将同他们建立关系。”
-
-同时他指出，对白俄罗斯来说，亚美尼亚不是俄罗斯：“我们同亚美尼亚没有那么大规模的美元贸易经济往来。等一等，看看事态怎么发展（指亚美尼亚领导层当前的政策和亚美尼亚将要走的道路）。联系不能断。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2F0843_result.jpg&q=75"></div>
-
-白俄罗斯领导人补充说：“我们行事非常谨慎。这个问题我和普京讨论过。在欧亚经济联盟框架内，我们没必要特别施压。哈萨克斯坦总统卡瑟姆 - 若马尔特・托卡耶夫在这点上支持我们。压什么？跟亚美尼亚的问题有那么大吗？等亚美尼亚人民在公投中作出决定。我们据此行事。”
-
-关于亚美尼亚总理尼科尔・帕什尼扬的欧洲取向，白俄罗斯总统谈了自己的看法：“他当时的处境很复杂。他对我的议论反应很差，很恼火，可我还是照心里想的说。上次选举前，他的处境不轻松。选举前夕他把法国总统埃马纽埃尔・马克龙，我的老熟人，还有其他人弄到那儿去：不知是敲鼓，还是演奏，还是喝干邑…… 这些场面全凑一块了。为什么？就是为了选举时一旦有舞弊或者什么小动作，西方保持沉默。西方本来可以不认账。所以他把他们拉过去，许诺要离开俄罗斯，让亚美尼亚取代格鲁吉亚，成为在高加索对俄罗斯施压、首先是对俄罗斯施压的桥头堡。我想关键就在选举。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FPIV_1641_result.jpg&q=75"></div>
-
-亚历山大・卢卡申科还指出，以帕什尼扬为首的亚美尼亚现政权没有吸取别人的教训。邻国格鲁吉亚就是一例：那里亲欧倾向也曾很强，可欧盟没有接纳他们。更何况，亚美尼亚生产的产品在独联体国家市场上有需求，在欧盟却没有。
-
-白俄罗斯总统表明立场：“所以我觉得，这是选举前夕的临时决定。他们同法国、同埃马纽埃尔・马克龙早就关系友好，把他请了去，他又带来几个朋友，敲了敲鼓，敲出一堆乱七八糟的东西。所以这里并不是那么简单。这种不成熟过去可能、现在也可能让亚美尼亚付出沉重代价 —— 如果它照这条路走下去。”
-
-谈到同独联体国家的整体合作，亚历山大・卢卡申科强调贸易经济这一面。总统说：“只要我们有经济，什么难题都能解决。同独联体国家搞关系时，我首先记着这条道理。我们没同任何人断过关系。当然，乌克兰例外，那是由于某些原因，不是我们的过错。丢掉这个市场不是我们的错。他们对我们实施制裁，比战争开始还早；关闭领空，也比欧盟更早。”
-
-
----
-### 这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-*2026-12-17 14:21｜更新：2026-12-18 10:04*
-
-Friday, 18 December 2026
-
-中国外交官：中国愿与白俄罗斯共同扩大互利合作
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-卢卡申科确认白俄罗斯愿扩大与卡塔尔的对话和发展接触
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
+订阅我们：
 
 白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797514388_50289_big.jpg&q=75"></div>
-
-白通社明斯克 12 月 17 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科在向白俄罗斯人民和议会发表国情咨文时主张修订动物保护立法。
-
-国家元首提到一起引发强烈反响的虐狗案，那条狗被发现时四肢已被砍断。
-
-对动物一向以心疼出名的总统情绪激动：“前不久，社交媒体上流传一张照片，四条腿都被砍掉了…… 这种混蛋打死都不解气！砍掉腿算什么？换了你，就该把你的腿砍掉……”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2F4680_rezultat.jpg&q=75"></div>
-
-亚历山大・卢卡申科认为，议员们必须回到动物保护领域的规范和相应立法上来。他说：“规则要定成这样：你养了宠物，就得为它负责，为这只小猫、小狗负责。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_0686_rezultat0686_rezultat0686_rezultat0686_rezultat0686_rezultat0686.jpg&q=75"></div>
-
-他强调，自己不能容忍任何虐待动物的行为。国家元首说：“这条小狗就跟你的孩子一样。” 他回顾说，过去曾有按他的决定把动物从恶主人手里转交给好心人的情况。比如，转交给德米特里・巴斯科夫的那条狗，就广为人知。
-
-白俄罗斯两天内完成俄乌大规模战俘交换，逾两千人命运就此改变
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
-
-
----
-### 卢卡申科谈骗子和体育界的问题
-
-*2026-12-17 14:12｜更新：2026-12-18 10:05*
-
-Friday, 18 December 2026
-
-中国外交官：中国愿与白俄罗斯共同扩大互利合作
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-卢卡申科确认白俄罗斯愿扩大与卡塔尔的对话和发展接触
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797511529_50287_big.jpg&q=75"></div>
-
-白通社明斯克 12 月 17 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科在向白俄罗斯人民和议会发表国情咨文时指出了体育界存在的问题。
-
-国家元首说：“体育的事我不想说，不想折磨自己，也不想折磨别人。最近正好有机会理一理。”
-
-亚历山大・卢卡申科说：“国家监督委员会按我的指示查了我们的俱乐部。我的天，里面都乱成什么样了！”
-
-总统表示，他本意是想办好事：让退役的运动员能把知识传给后人，为此去协会工作、教别人、帮别人。他问：“你们猜怎么着，出效果了吗？”
-
-国家元首这样评价那些骗子：“就坐在这些协会里分钱。国家监督委员会查过了，也汇报了。” 他指出必须会同体育部采取措施。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_9061_rezultat9061_rezultat9061_rezultat9061_rezultat9061_rezultat9061_rezultat9061_rezultat9061_rezultat9061.jpg&q=75"></div>
-
-同时亚历山大・卢卡申科指出：“体育就是政治。它能让人心情好起来。斯莫利斯基哪怕在俄罗斯的锦标赛上赢了，我也高兴，更不用说普通老百姓了，他们都跟着乐。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FST1_2020_rezultat2020_rezultat2020_rezultat2020.jpg&q=75"></div>
-
-总统预告将就体育问题谈话。他说：“最近我们还要专门谈体育，并且会作出相应决定。”
-
-白俄罗斯两天内完成俄乌大规模战俘交换，逾两千人命运就此改变
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
-
-
----
-### 卢卡申科批评养狗者税费减免制度
-
-*2026-12-17 14:01｜更新：2026-12-18 10:06*
-
-Friday, 18 December 2026
-
-中国外交官：中国愿与白俄罗斯共同扩大互利合作
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-卢卡申科确认白俄罗斯愿扩大与卡塔尔的对话和发展接触
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797510827_50286_big.jpg&q=75"></div>
-
-白通社明斯克 12 月 17 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科在向白俄罗斯人民和议会发表国情咨文时，对开征养狗税的效果提出批评。
-
-国家元首谈到了饲养宠物的问题，白俄罗斯几乎每两户家庭就有一户养宠物。话题也涉及养狗者缴纳的税。亚历山大・卢卡申科指出，对所有养狗者并没有统一的标准。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2F0843_rezultat0843_rezultat0843_rezultat0843_rezultat0843.jpg&q=75"></div>
-
-总统说：“开征了养狗税（地方税，2009 年起施行）。三年下来全国才收了 700 多万卢布。为什么？原来法律规定有 50% 的人免缴（退休人员、多子女家庭、私宅业主等等）。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_1641_rezultat1641_rezultat1641_rezultat1641_rezultat1641_rezultat1641_rezultat1641_rezultat1641_rezultat1641.jpg&q=75"></div>
-
-目前养狗税由住公寓楼的人缴纳，私宅业主则免税。亚历山大・卢卡申科指出，两种情况下说的都是同一种动物，所以这种税收减免不合逻辑。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_0397_rezultat0397_rezultat0397_rezultat0397_rezultat0397_rezultat0397_rezultat0397_rezultat0397_rezultat0397.jpg&q=75"></div>
-
-总统点出这一立法思路的荒唐：“也就是说，城里的是狗，那边的不是狗，那边是猫。”
-
-白俄罗斯两天内完成俄乌大规模战俘交换，逾两千人命运就此改变
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
-
-
----
-### 卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-*2026-12-17 14:01｜更新：2026-12-18 10:07*
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797525829_50298_big.jpg&q=75"></div>
-
-国家元首总体指出，伙伴老是换、也看不出他们会推行什么政策，这当然不是好事。
-
-总统说：“我不认为美国的根本政策会变。在唐纳德・特朗普任内，它也没怎么变。” 他说，“至于民主党获胜，我们不是全球性大国，不必为对美关系过度焦虑。我们同他们有谈判，事情就是这样形成的，这算不上我多大的功劳。今后也会继续谈，同时兼顾自己的利益。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FGOR_9514-kopija-2_rezultat.jpg&q=75"></div>
-
-比如，白俄罗斯愿意继续同美国在地区和国际安全问题上合作。但亚历山大・卢卡申科表示，他不会充当那种 “摆设式” 的角色去参加某些活动，就像 “和平理事会” 会议那次一样。
-
-总统也公开、坦率地声明：无论美国哪股势力掌权，白俄罗斯在一系列问题上都不会偏离自己的政策。比如，与俄罗斯的联盟关系，或同友好国家中国的合作。
-
-亚历山大・卢卡申科认为，唐纳德・特朗普掌权后，多少有些疏离于权力。总统此前也说过，这位美国现任领导人在某种意义上 “没有自己的团队”。总统说：“美国人是聪明人，他们看得见这些摇摆。首先是团队缺失。我从谈判中就看出来了。昨天还在为拜登站台，今天就在代表特朗普……”
-
-国家元首认为，如果美国现政府不改策略，那么继议会选举之后，总统选举也会输。他指出：“按我的分析，一切都在往这个方向走。最近的表态让我警觉 —— 副总统已经两次谈到美国要搞某种革命：如果怎样怎样，就会发生革命。这种层级上讲这话是头一回。是不是有人在那边准备这场革命…… 那对整个星球都会非常灼热，不能允许。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FPIV_4132_rezultat.jpg&q=75"></div>
-
-亚历山大・卢卡申科补充说：“如果有人认为，在议会输了（那里民主党多几票），特朗普就成了‘跛脚鸭’，那是想错了。特朗普不是那种会被人当成‘跛脚鸭’的人。如果有人需要革命，他可以在美国把这场革命送给他们。别以为美国的民主到了那儿什么都办不成的地步。”
-
-他坦言，美国和欧洲的局势让他非常警觉。他说：“人们激动起来了，愤怒了，站出来了。我怕的是，政治家把欧洲存在的问题（而这些问题恰恰是他们把自己的社会推向那一步造成的）推给别人：看，是俄罗斯和白俄罗斯的错，所有问题都出在他们身上，咱们上去打他们、打烂他们、碾平他们…… 历史上从来就是这样，靠牺牲别人来解决自己的问题。这让我非常警觉。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2F3771_rezultat.jpg&q=75"></div>
-
-回到美国国内政治斗争的话题，亚历山大・卢卡申科说：“美国民主党上台，我们就同他们搞关系。这没什么可怕的。老百姓选出了那样的政权…… 但不必急着‘埋葬’特朗普。这家伙不简单。他会像推土机一样碾过去，谁都想不到，而且会在谁都想不到的地方碾过去。”
-
-
----
-### 卢卡申科谈远弧：要让政治约定产生经济回报
-
-*2026-12-17 13:59｜更新：2026-12-18 10:07*
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797528174_50285_big.jpg&q=75"></div>
-
-谈到亚洲方向，国家元首指出，白俄罗斯在该地区的地位正稳步巩固，那里出现了一个世界级的新经济中心。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_7556-kopija-2_result.jpg&q=75"></div>
-
-对华方面，已签署的《关于充实白俄罗斯与中国战略伙伴关系实际内容的指令》布置了各项任务。从今年初起，政府手里多了一个有力工具，是双边服务贸易和投资协定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9037_result.jpg&q=75"></div>
-
-总统说：“对我们来说，成为独联体国家中第一个同北京签署这类文件的国家，很有象征意义。中国人做事非常谨慎、稳妥，所以我们很自豪能同北京谈成。白俄罗斯和中国达到的外交信任水平，能让政府在这一方向上更积极地行动。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F4680_result.jpg&q=75"></div>
-
-总体来看，同南亚、东南亚和中东国家的合作发展得非常活跃。例如，今年以来，印度尼西亚、老挝、缅甸和阿曼对白俄罗斯公民实行免签，泰国和斯里兰卡简化了入境手续，还开通了飞往中国、南亚和东南亚的新航线。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0703_result-1.jpg&q=75"></div>
-
-白俄罗斯企业面对的大门是在最高层打开的：国家元首先后访问了中国、越南、印度尼西亚、蒙古、缅甸、阿联酋和阿曼。
-
-白俄罗斯领导人要求：“政府的任务是让政治约定产生经济回报。在亚洲开展工作的工具已经具备。那里是正在成长的中心，有中国和印度这样的重量级角色。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FST1_2020_result.jpg&q=75"></div>
-
-白俄罗斯担任欧亚经济联盟轮值主席国期间，已推动同蒙古、阿联酋和印度尼西亚签署自由贸易协定。前两个协定今年已经生效，同印尼的协定即将生效。
-
-国家元首指出：“部长会议要同所有关键伙伴和出口企业把关税归零后扩大供货的问题研究透。说白了，就是把具体计划任务落实下去，对结果严格问责。企业的营销部门要真正扎到这些市场上去，因为我们找不到比这更有利的立足时机了。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK0467-kopija_result-1.jpg&q=75"></div>
-
-他还举例说起同中国和阿曼伙伴的合作，为了把联合项目的每个细节都谈透，对方不惜时间和精力。亚历山大・卢卡申科说：“如果总统把门打开了，部长、企业负责人就该往上冲、进去干，因为我们在这些市场上是被人需要的。”
-
-具体到阿曼，白俄罗斯打算在那里建一个向本地区推广本国产品的枢纽。总统说：“一边是印度，一边是非洲。我们很幸运，进去得及时。现在海湾打仗，所有人都往阿曼跑。好在我们一年前就进去了：我们在那儿有基地，在港口实际上有自己的几公顷土地。虽说那地贵得吓人，他们还是给了方便。” 他说，“我们在搭一套体系，好借此进入非洲那些同他们关系很好的国家。”
-
-
----
-### 白俄罗斯两天内完成俄乌大规模战俘交换，逾两千人命运就此改变
-
-*2026-12-17｜更新：2026-12-18 10:44*
-
-Friday, 18 December 2026
-
-布列斯特州扩大对非洲出口并开始向拉美新市场供货
-
-第七届全白俄罗斯人民大会第三次会议继续进行
-
-谢尔盖延科谈全白俄罗斯人民大会的意义：“明确的工作指针”
-
-美国代表在白俄罗斯会晤中向基辅代表团转交新的和平建议
-
-中国外交官：中国愿与白俄罗斯共同扩大互利合作
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-卢卡申科确认白俄罗斯愿扩大与卡塔尔的对话和发展接触
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-白俄罗斯两天内完成俄乌大规模战俘交换，逾两千人命运就此改变
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797485239_50220_big.jpg&q=75"></div>
-
-至少四个国家——白俄罗斯、俄罗斯、乌克兰和美国——的居民连续两天关注着近来最大规模的俄罗斯与乌克兰战俘交换行动。1002对1002，这一公式在12月15日和16日给人们带来了希望和回家的机会。从热食、医疗救助到安全转运，一切必要事项均由白方组织。此外，白俄罗斯还成为四国代表会晤和谈判的地点。获释者有什么计划，国际层面谈判谈了什么——最重要的时刻和情感详见白通社记者的材料。
-
-这些天，向白俄罗斯人多次用俄语、乌克兰语和英语表达感谢，感谢其一贯的和平与维和政策、积极参与谈判进程、协助家庭团聚、交换战俘和阵亡军人遗体。
-
-白俄罗斯完成 1002 对 1002 的大规模俄乌战俘交换
-
-白俄罗斯境内可靠且多次验证的方案中的关键节点是戈梅利机场和“新古塔”检查站。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262886-08_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FANSN3876_rezultat.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK3006_rezultat3006.jpg&q=75"></div>
-
-各专业部门以最高精度工作。最细微的环节都考虑到了：在大雪中保障飞机安全降落，让军人乘坐舒适温暖的大巴抵达目的地，让人们在长途跋涉后得到医疗咨询，必要时获得高资质救助。白俄罗斯人的主要原则是人文关怀与关爱。
-
-“无人需要住院”白俄罗斯医务人员谈交换中向战俘提供的帮助
-
-交换期间，早在飞机抵达前，机场区域跑道附近就有十多个急救车组值守，包括复苏急救车。必要的药品储备、设备和仪器车队，以及各领域高资质专家随时待命，一声请求即可获得帮助。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262886-03_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262886-06_result-1.jpg&q=75"></div>
-
-每一名俄罗斯和乌克兰战俘都有一份热食，以便在飞行后补充体力，还有一份随身携带的食品包。
-
-乌克兰获释军人感谢白俄罗斯：“国家为交换提供了全方位保障”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262886-27_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262886-29_result-1.jpg&q=75"></div>
-
-那些一公里一公里接近故乡的人，眼中含泪，说出最真诚的感谢。俄罗斯和乌克兰战俘分享了自己的故事和情感。其中一些人的生活轨迹早已经过白俄罗斯，如今在这个命运攸关的时刻，他们再次来到这里。对每个人来说，这是松一口气、积蓄力量、数着小时等待与家人团聚的机会。
-
-俄军获释人员：“我的归来是给妈妈的惊喜”
-
-乌克兰战俘在白俄罗斯交换战俘期间给家里打电话：“喂！妈妈，你的儿子回来了。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262898-10_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262898-08_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262886-32_result-1.jpg&q=75"></div>
-
-在戈梅利机场降落后，乌克兰军人安德烈讲述了自己回家的故事以及与白俄罗斯的关系，他与白俄罗斯有着不少回忆。
-
-安德烈是乌克兰人，曾在圣彼得堡生活过一段时间，经常到白俄罗斯。他微笑着强调：“我走遍了白俄罗斯最美丽的道路，不止一千公里。我清楚记得从边境到边境的这数百公里。”
-
-“感谢白俄罗斯女医护人员的帮助”一名乌克兰战俘真诚地感谢戈梅利的医生
-
-他两年半前被俘。尽管生活境遇如此，这位男子仍保持积极心态。今天，即将与亲人见面的感觉温暖着他。他笑着说：“我一生都很积极。现在我们到了白俄罗斯，看到‘戈梅利机场’的牌子。快到家了，我本人是基辅州的。我甚至能跑步回去。”
-
-一些军人直接在白俄罗斯边境听到了亲人的声音。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262886-28_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262886-22_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262886-25_result-1.jpg&q=75"></div>
-
-俄罗斯军人阿列克谢衷心感谢说：“如果不是白俄罗斯，真不知道我们还要多久才能拥抱亲人。”在检查站，他几个月来第一次通过电话与爱妻塔季扬娜联系，并向女儿叶卡捷琳娜问好。他背得电话号码。唯一的担心是妻子会不会接电话。响了两声，就成了。听到亲人的声音，这位男子眼中涌出幸福的泪水。
-
-妻子温暖地告诉丈夫：“我等这个电话等了好久，就为了听到你的声音。幸福简直溢满我心。真想快点拥抱你，太想你了。”
-
-俄罗斯军人：“如果不是白俄罗斯，真不知道我们还要多久才能拥抱亲人”
-
-这位男子手里攥着几张最亲的人的照片。他说：“不知道妻子用什么办法把照片寄给我。我在战俘营收到，翻看了几百遍。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FANSK3318_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FANSK3259_result-1.jpg&q=75"></div>
-
-在白俄罗斯期间，他真正感受到并意识到家就在身边，交换已经完成，很快就能见到亲人。阿列克谢指出：“衷心感谢白俄罗斯。如果不是这个国家，真不知道我们还要多久才能拥抱亲人。”
-
-军人们感谢白俄罗斯对组织交换的支持和帮助。对每个人来说，这是再次拥抱亲人的机会，这份快乐经过数月已成为真正无价的。
-
-俄罗斯人权专员扬娜·兰特拉托娃亲自了解了所创造的条件。这位人权专员强调：“我们在白俄罗斯迎接从乌克兰战俘营归来的小伙子们。我知道家里人多盼他们，多想快点拥抱他们。乌克兰同事德米特里·卢比涅茨也在这里。军人也在返回乌克兰。”
-
-以兰特拉托娃为首的俄罗斯代表团抵达戈梅利机场
-
-兰特拉托娃介绍详情：俄乌人权专员在新古塔举行谈判
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262886-20_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262886-17_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262886-12_result-1.jpg&q=75"></div>
-
-扬娜·兰特拉托娃指出，这次交换背后是巨大的共同工作。她表示感谢说：“感谢俄罗斯总统、俄罗斯国防部、所有专业部门、白俄罗斯共和国和总统亚历山大·卢卡申科对我们人道主义任务的协助。”
-
-今天俄罗斯驻白俄罗斯大使鲍里斯·格雷兹洛夫抵达检查站。
-
-格雷兹洛夫：“新古塔” 会谈各方讨论了继续交换事宜
-
-乌克兰代表团抵达 “新古塔”：成员有哪些？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262897-25_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262891-15_result-1.jpg&q=75"></div>
-
-乌克兰人权专员德米特里·卢比涅茨在边境工作了两天。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262886-21_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262897-03_result-1.jpg&q=75"></div>
-
-12月16日，美国代表团抵达戈梅利机场。美国总统特使史蒂文·威特科夫和贾里德·库什纳观察了俄罗斯与乌克兰战俘最大规模交换。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262894-09_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262894-15_result-1.jpg&q=75"></div>
-
-在“新古塔”领土上举行了白俄罗斯、俄罗斯、乌克兰和美国代表参加的谈判。重要议题在闭门会谈中讨论。之后，贵宾们与俄罗斯和乌克兰战俘交流。
-
-白方由众议院劳动与社会问题常设委员会主席伊琳娜·科斯捷维奇代表。她介绍，在白俄罗斯、俄罗斯、乌克兰和美国代表参加的“新古塔”检查站谈判中，也提出了停火问题。
-
-科斯捷维奇：“新古塔”四方谈判提出停火问题
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262897-21_result-1-2.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F262897-18_result.jpg&q=75"></div>
-
-这位议员说：“宣布了圣诞和新年停火问题。当然，这个问题进行了讨论。”总体谈到四方谈判时，伊琳娜·科斯捷维奇强调，这确实是历史性、负责任和重大事件。她强调：“首先总结了大规模交换成果。这是数千人的生命和命运。（白通社注：公式）1002对1002。人们回到了家，回到了亲人身边。今天多次强调，这是在圣诞和新年节日期间进行的。这确实非常重要、非常宝贵。”
-
-谈判还讨论了后续交换进程问题。还宣布了计划公式：新年前700对700。伊琳娜·科斯捷维奇指出：“俄罗斯和乌克兰方面有这样的协议。我认为，年底前‘新古塔’将再次成为善良、正义和希望的岛屿。”
-
-白俄罗斯已进行约80次交换行动，本次最大。不排除新年和圣诞期间还将进行另一次交换行动。这意味着其他战俘及其家庭也有希望。白俄罗斯在这一进程中始终愿意伸出肩膀，提供全面帮助。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797577896_50312_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797575441_50310_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797493359_50230_medium.jpg&q=75"></div>
-
-乌克兰女记者评论库什纳参与白俄罗斯人道主义任务
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797492186_50227_medium.jpg&q=75"></div>
-
-《每日镜报》：白俄罗斯是俄乌人道主义问题上的不变调解者
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797491659_50226_medium.jpg&q=75"></div>
-
-"最可怕的事情已经过去"：两国战俘在白俄罗斯交换
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797490917_50225_medium.jpg&q=75"></div>
-
-"再次感受到家的温暖"：俄罗斯战俘讲述共同的夙愿
-
-noindex /noindex /noindex
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-
----
-### 卢卡申科指示如实统计申请租赁住房的公民
-
-*2026-12-17 13:20｜更新：2026-12-18 10:20*
-
-Friday, 18 December 2026
-
-谢尔盖延科谈全白俄罗斯人民大会的意义：“明确的工作指针”
-
-美国代表在白俄罗斯会晤中向基辅代表团转交新的和平建议
-
-中国外交官：中国愿与白俄罗斯共同扩大互利合作
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-卢卡申科确认白俄罗斯愿扩大与卡塔尔的对话和发展接触
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797503977_50276_big.jpg&q=75"></div>
-
-白通社明斯克 12 月 17 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科向白俄罗斯人民和议会发表国情咨文时布置任务，要求如实统计希望获得租赁住房的公民。
-
-国家元首说：“什么招都提出来了！亲爱的同志们，国家需要合理使用劳动力资源。”
-
-总统回顾了租赁住房当初是为什么建的：在州里是为企业，在农村是为集体农庄。他说：“住房是根本。只要给你房子，给你宅旁园地，给你一套单元房，你就去干活。”
-
-卢卡申科指出：“说白了，租赁住房就是为了把工人拴在工作岗位上，免得东跑西颠。”
-
-因此他指出，“要把各地区对专业人员的需求和公民申领租赁住房的意愿都监测起来，建立客观、透明的统计。”
-
-国家元首还补充，要让企业参与这类住房的建设。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_2235-kopija_rezultat2235_rezultat2235_rezultat2235.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_0793_rezultat0793_rezultat0793.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_1712_rezultat1712_rezultat1712_rezultat1712_rezultat1712.jpg&q=75"></div>
-
-他指出，“在什克洛夫我们已经展示了什么叫对口帮扶。”
-
-白俄罗斯两天内完成俄乌大规模战俘交换，逾两千人命运就此改变
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-
----
-### 卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-*2026-12-17 13:24｜更新：2026-12-18 10:20*
-
-Friday, 18 December 2026
-
-谢尔盖延科谈全白俄罗斯人民大会的意义：“明确的工作指针”
-
-美国代表在白俄罗斯会晤中向基辅代表团转交新的和平建议
-
-中国外交官：中国愿与白俄罗斯共同扩大互利合作
-
-卢卡申科总统在第七届全白俄罗斯人民大会第三次会议上的讲话
-
-卢卡申科确认白俄罗斯愿扩大与卡塔尔的对话和发展接触
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797534993_50277_big.jpg&q=75"></div>
-
-白通社明斯克 12 月 17 日电 白通社报道。白俄罗斯不需要战争，但西方国家在激化局势。白俄罗斯总统亚历山大・卢卡申科在向白俄罗斯人民和议会发表国情咨文时作出这一表态。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_0397_result-1-2.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0843_result-1.jpg&q=75"></div>
-
-卢卡申科说：“我们不需要战争，可历史表明，恰恰是西方在激化局势，指责我们似乎想要这场战争。我们是被迫自卫。” 他强调，“我们得先弄清眼下发生的事。我们顾不上进攻。”
-
-他说，西方对明斯克和莫斯科提出的这类指责，目的相当明确。卢卡申科强调：“这首先使我们不得不越来越多地关注国家安全问题。任何情况都绝不能忽视。不打仗就好。”
-
-白俄罗斯领导人总结道：“我们也希望这场战争不要发生。那样我们就不必在某些边境上修建筑垒地域（这也不便宜），不必研制新型武器。我也不必要求安全部门、科学家和专家不仅造出无人机，还得学会对付它们。把那些无人机全部打掉，同样不便宜。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F870-1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-20-21-22-23-24-25.jpg&q=75"></div>
-
-白俄罗斯两天内完成俄乌大规模战俘交换，逾两千人命运就此改变
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-
----
-### 卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-*2026-12-17 11:15｜更新：2026-12-17 22:13*
-
-Friday, 18 December 2026
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-卢卡申科与普京将讨论对白俄罗斯的天然气价格
-
-明年将最终拍板：卢卡申科谈促进人口发展的财政激励
-
-卢卡申科指出医疗领域慈善活动监管存在的问题
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797508660_50237_big.jpg&q=75"></div>
-
-白通社明斯克12月17日电 白通社报道。成功的内外政策是白俄罗斯的盾牌，是其和平与安全的保障。白俄罗斯总统亚历山大·卢卡申科在向白俄罗斯共和国人民和议会发表咨文时作出上述表示。
-
-亚历山大·卢卡申科表示：“我坚信，我们所有白俄罗斯人都明白，国家内外政策每一个成功运作的方向都是我们的盾牌，是和平与安全的保障。这面盾牌靠所有人的劳动、良知和责任来加固，从总统到工人和农民。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_0397_rezultat0397_rezultat0397_rezultat0397.jpg&q=75"></div>
-
-白俄罗斯领导人强调：“听起来有些好战，但今天就是这样的时代。请注意国家安全问题。今天这些问题是一切国家议程上的主要问题。每个国家都有自己的解决之道。例如，西方国家在东部方向举行北约演习：‘军刀打击’、‘强大斧头’、‘迅猛之鹰’，现在又有‘剑-2026’。时而‘砍’，时而‘劈’，时而‘迅猛攻击’。但每次都声称是为了防御某方的侵略。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_1503_rezultat1503_rezultat1503_rezultat1503.jpg&q=75"></div>
-
-亚历山大·卢卡申科指出，这是白俄罗斯无论如何都不得不面对的现实。就此他指出，国家将加强国家安全体系，发展与盟友和伙伴的关系，将经济提升到新水平。国家元首总结说：“这就是三个战略和战术目标，我们一年前通过的规划（白通社注：2026–2030年社会经济发展规划）实际上都服从于这些目标。这是国家安全的三个盾牌。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F870-1-2-3-4-5-6-7-8-9.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797527166_50301_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797533387_50304_medium.jpg&q=75"></div>
-
-白俄罗斯准备与谁谈判、将在哪些方向巩固地位：卢卡申科主要表态
-
-总统咨文与五年规划执行进展：第七届全白俄罗斯人民大会第三次会议有哪些预期
-
-noindex /noindex /noindex
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
-
-
----
-### 卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-*2026-12-17 11:31｜更新：2026-12-17 22:14*
-
-Friday, 18 December 2026
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-卢卡申科与普京将讨论对白俄罗斯的天然气价格
-
-明年将最终拍板：卢卡申科谈促进人口发展的财政激励
-
-卢卡申科指出医疗领域慈善活动监管存在的问题
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797496984_50240_big.jpg&q=75"></div>
-
-白通社明斯克12月17日电 白通社报道。西方需要一场新的斯拉夫屠杀，因此正在招募白俄罗斯青年。白俄罗斯总统亚历山大·卢卡申科在向白俄罗斯共和国人民和议会发表咨文时作出上述表示。
-
-总统谈到白俄罗斯边境附近的演习和机动，强调那里“丝毫看不出防御”。正在准备接收部队集群和展开打击手段的场地，进行阵地试射。白俄罗斯领导人问道：“陆地和空中的侦察活动前所未有。当然，所有这些都是进攻战略的要素。否则为什么？难道欧盟的复仇主义者以为我们忘了1941年的教训？”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_0397_rezultat.jpg&q=75"></div>
-
-他确信，西方不会把自己士兵投入所宣称的“进军明斯克”。为此，他们有一支由白俄罗斯逃亡者和“同情者”组成的“战斗之翼”。总统强调：“在他们于集训中演练的剑术战术规模上，这支翅膀非常单薄。需要更多白俄罗斯人。他们需要一场新的斯拉夫屠杀。因此正在积极招募我们的青年。白俄罗斯情报部门对此问题保持监控。但教师和家长也应当认真对待这一信息。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1503_rezultat.jpg&q=75"></div>
-
-亚历山大·卢卡申科还注意到逃亡者散布的谣言，称白俄罗斯关押的人数是获释者的两倍。国家元首表示：“美国人对我谈过此事。我真诚地告诉他们，我对他们说：‘违反法律，就要坐牢。’不管他们是谁、在哪里等等，法律就是法律。我们依法确立了社会行为规则，请你们遵守。”
-
-总统还指出，多次指责白俄罗斯所谓缺乏民主的欧洲国家是如何驱散抗议的：“他们那里不到三就不算数。我们谨慎地向那些愿意与我们谈判的人试探过：‘怎么会这样，你们不是指责我们吗？’”
-
-他还评论了逃亡者关于全白俄罗斯人民大会参与者害怕什么、因此“用强力部门包围自己”的说法。亚历山大·卢卡申科就此指出，他抵达举行全白俄罗斯人民大会会议的共和国宫时，没有看到“任何非常状态”。他总结说：“但保障你们的安全（我作为总统就是要保障安全），这是我的宪法义务。我们做得谨慎，没有侵犯任何人。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797527166_50301_medium.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797533387_50304_medium.jpg&q=75"></div>
-
-白俄罗斯准备与谁谈判、将在哪些方向巩固地位：卢卡申科主要表态
-
-总统咨文与五年规划执行进展：第七届全白俄罗斯人民大会第三次会议有哪些预期
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
-
-
----
-### 沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-*2026-12-16 16:29｜更新：2026-12-16 16:30*
-
-Friday, 18 December 2026
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-卢卡申科与普京将讨论对白俄罗斯的天然气价格
-
-明年将最终拍板：卢卡申科谈促进人口发展的财政激励
-
-卢卡申科指出医疗领域慈善活动监管存在的问题
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797427831_50197_big.jpg&q=75"></div>
-
-白通社明斯克12月16日电 白通社记者报道，安全会议国务秘书亚历山大·沃尔福维奇参观展览后向记者表示，“我的白俄罗斯”展览上展示的白俄罗斯商品、零部件和科技研发成果，展现了国产工业潜力以及国家面向和平发展的导向。
-
-据他所说，展览不仅引起白俄罗斯人兴趣，也引起希望看到国家独立多年来取得什么成就、今天拥有哪些机会的外国来宾兴趣。
-
-亚历山大·沃尔福维奇指出：“这里展示了轻工业和重工业科技进步的所有主要新品，即我们自己制造的东西。这里展示的几乎所有产品都已本地化，是我们的白俄罗斯商品、我们的白俄罗斯零部件和我们的成就。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2567_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1122_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2557_result-1-2-3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2574_result.jpg&q=75"></div>
-
-他强调，展览反映白俄罗斯面向睦邻友好和提高公民生活质量的对外政策。同时，展出的研发成果不仅在国内有需求，在国外伙伴那里也有需求。
-
-安全会议国务秘书说：“我们在这里没有展示坦克、飞机、机枪。虽然这在今天也很重要。首先展示的是人们和平生活、和平生存所需的东西。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0586_result.jpg&q=75"></div>
-
-同时，亚历山大·沃尔福维奇指出，没有可靠安全就不可能有和平发展。据他所说，全白俄罗斯人民大会前夕约90%受访公民称这一主题令他们担忧。因此白俄罗斯重视完善武器、军事装备、无线电通信和电子战手段。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9699_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1580_result-1-2-3-4-5-6-7-8.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2706_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2916_result-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3060_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3167_result.jpg&q=75"></div>
-
-同时，国家不以参加军备竞赛或过度增强军事潜力为目标。武装力量装备按国家计划和规划有步骤地进行。
-
-亚历山大·沃尔福维奇总结说：“这个展览展示了我们追求什么以及如何建设自己的政策。首先这是人们和平生活所需的东西。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797495229_50234_medium.jpg&q=75"></div>
-
-克鲁普科：全白俄罗斯人民大会的决定不是宣言，而是体现在人民生活和地区发展中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494738_50233_medium.jpg&q=75"></div>
-
-第七届全白俄罗斯人民大会第三次会议开始工作
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494317_50232_medium.jpg&q=75"></div>
-
-最后准备就绪：共和国宫一切就绪迎接全白俄罗斯人民大会，代表们对会议有何期待？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494043_50231_medium.jpg&q=75"></div>
-
-赫列宁：全白俄罗斯人民大会最重要的职能是表明对国家所选道路的支持
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797492950_50229_medium.jpg&q=75"></div>
-
-中国外交官指出全白俄罗斯人民大会在维护白俄罗斯国家稳定和长期发展中的作用
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797492541_50228_medium.jpg&q=75"></div>
-
-代表们陆续抵达共和国宫参加全白俄罗斯人民大会
-
-白俄罗斯准备与谁谈判、将在哪些方向巩固地位：卢卡申科主要表态
-
-总统咨文与五年规划执行进展：第七届全白俄罗斯人民大会第三次会议有哪些预期
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
-
-
----
-### 信息部团队获介绍新任副部长
-
-*2026-12-16 18:00*
-
-Friday, 18 December 2026
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-卢卡申科与普京将讨论对白俄罗斯的天然气价格
-
-明年将最终拍板：卢卡申科谈促进人口发展的财政激励
-
-卢卡申科指出医疗领域慈善活动监管存在的问题
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797432761_50201_big.jpg&q=75"></div>
-
-白通社明斯克12月16日电 白通社记者报道，白俄罗斯总统办公厅第一副主任弗拉基米尔·佩尔佐夫向信息部团队介绍新任副部长维克托·普拉纽克。
-
-在获任该部职务前，维克托·普拉纽克自2020年起任格罗德诺州执行委员会副主席，主管社会文化领域、意识形态、青年政策以及与公共组织互动事务。
-
-弗拉基米尔·佩尔佐夫指出：“经验很重要，但主要的是要有干劲、热情和管理进程的意愿。没有时间慢慢进入状态，因此需要积极投入工作。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FNPET1309_1_rezultat.jpg&q=75"></div>
-
-维克托·普拉纽克在新岗位上将主管图书出版和媒体工作。弗拉基米尔·佩尔佐夫指出：“你们的知识现在将推广到全国。在人们转向电子阅读器的时代，保住白俄罗斯作为最热爱阅读国家的地位，这是你们的战略任务。我们应出版具有社会意义、培养爱国主义、推广我们的价值观并让年轻一代感到自豪的文学作品。”
-
-他还强调，信息部承担的工作量巨大，但主要任务是在信息空间和意识形态对抗中捍卫国家利益。弗拉基米尔·佩尔佐夫指出：“同样重要的是看到并珍视在出版社和媒体工作的每一位创作人员。”
-
-维克托·普拉纽克对团队讲话时指出，作为教育专业出身，他深知什么是书。这位副部长说：“90年代的教科书和今天的教科书有天壤之别。现代白俄罗斯教科书甚至超过我们当年翻阅的苏联教科书。对我这个实践者来说，信任你们每一个人非常重要，我想与每个人建立务实合作。我是来团队工作的，要完成我们面临的所有国家任务。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797495229_50234_medium.jpg&q=75"></div>
-
-克鲁普科：全白俄罗斯人民大会的决定不是宣言，而是体现在人民生活和地区发展中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494738_50233_medium.jpg&q=75"></div>
-
-第七届全白俄罗斯人民大会第三次会议开始工作
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494317_50232_medium.jpg&q=75"></div>
-
-最后准备就绪：共和国宫一切就绪迎接全白俄罗斯人民大会，代表们对会议有何期待？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494043_50231_medium.jpg&q=75"></div>
-
-赫列宁：全白俄罗斯人民大会最重要的职能是表明对国家所选道路的支持
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797492950_50229_medium.jpg&q=75"></div>
-
-中国外交官指出全白俄罗斯人民大会在维护白俄罗斯国家稳定和长期发展中的作用
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797492541_50228_medium.jpg&q=75"></div>
-
-代表们陆续抵达共和国宫参加全白俄罗斯人民大会
-
-白俄罗斯准备与谁谈判、将在哪些方向巩固地位：卢卡申科主要表态
-
-总统咨文与五年规划执行进展：第七届全白俄罗斯人民大会第三次会议有哪些预期
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
-
-
----
-### 佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-*2026-12-16 17:09｜更新：2026-12-16 17:12*
-
-Friday, 18 December 2026
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-卢卡申科与普京将讨论对白俄罗斯的天然气价格
-
-明年将最终拍板：卢卡申科谈促进人口发展的财政激励
-
-卢卡申科指出医疗领域慈善活动监管存在的问题
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797430338_50200_big.jpg&q=75"></div>
-
-白通社明斯克12月16日电 白通社记者报道，白俄罗斯总统办公厅第一副主任弗拉基米尔·佩尔佐夫向“首都电视台”团队介绍新任总经理德米特里·博奇科夫。
-
-弗拉基米尔·佩尔佐夫说：“‘首都电视台’团队对我来说是亲切的，我特别关注和珍视它，始终关注你们的成功。我们总统也密切关注所有国家媒体的工作。昨天作出了人事决定，任命了‘首都电视台’新负责人。德米特里·亚历山德罗维奇证明自己是专业人士、爱国者，是真正热爱自己毕生事业的人。对你们来说他绝非新人，他长期在白俄罗斯电视广播公司系统和‘第二国家电视频道’封闭式股份公司工作。你们既看到过他作为媒体管理者，也看到过他作为主要政治脱口秀节目主持人之一。”
-
-他强调，“首都电视台”新负责人经验丰富，熟悉工作中的所有流程、标准、方法和规范。总统办公厅第一副主任指出：“我希望他把自己的全部经验运用到你们的媒体中，你们有四家媒体，即‘首都电视台’频道、‘白俄罗斯俄罗斯电视台’频道、‘体育电视台’频道和网络刊物。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMGUK2720_rezultat2720.jpg&q=75"></div>
-
-弗拉基米尔·佩尔佐夫强调：“过去一段时间做了不少工作，掌握了新的特别是娱乐形式，你们做得有质量。但社会政治和信息播出，以及在争夺观众和读者空前激烈的时代对这些时段采取高质量方法的一切，这里需要稍微加把劲。需要在信息播出的所有环节上多下点功夫：从外观到正音、材料准备和规划质量、排版、推广、播读。在德米特里·亚历山德罗维奇领导下，你们将百分之百实现这一切。”
-
-德米特里·博奇科夫则指出，“首都电视台”有良好基础、强大团队，因此所有计划都应能实现。他说：“这是一家国有媒体，有着非常扎实的电视历史，四分之一世纪。我和同事们已经谈过，把个人和集体经验用于发展非常重要。这将是我们首先集中精力之处。至于计划，我们需要讨论。现在有工作要做。全白俄罗斯人民大会是确定国家战略路线的主要事件，所有信息关注都将集中于此。这是首要的。之后我们将着手计划。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMGUK2109_rezultat2109.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMGUK3161_rezultat3161.jpg&q=75"></div>
-
-这位新负责人强调，任何大型媒体的核心都是信息和社会政治播出。他指出：“人们应当知道正在发生什么，并与专家、主持人一起弄清正在发生的事。但人不仅需要紧张地分析正在发生的事，还需要休息空间，因此也需要娱乐项目、科普节目、纪录片、剧集系列。这些也将受到关注。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMGUK3705_rezultat3705.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMGUK1703_rezultat1703.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797495229_50234_medium.jpg&q=75"></div>
-
-克鲁普科：全白俄罗斯人民大会的决定不是宣言，而是体现在人民生活和地区发展中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494738_50233_medium.jpg&q=75"></div>
-
-第七届全白俄罗斯人民大会第三次会议开始工作
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494317_50232_medium.jpg&q=75"></div>
-
-最后准备就绪：共和国宫一切就绪迎接全白俄罗斯人民大会，代表们对会议有何期待？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494043_50231_medium.jpg&q=75"></div>
-
-赫列宁：全白俄罗斯人民大会最重要的职能是表明对国家所选道路的支持
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797492950_50229_medium.jpg&q=75"></div>
-
-中国外交官指出全白俄罗斯人民大会在维护白俄罗斯国家稳定和长期发展中的作用
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797492541_50228_medium.jpg&q=75"></div>
-
-代表们陆续抵达共和国宫参加全白俄罗斯人民大会
-
-白俄罗斯准备与谁谈判、将在哪些方向巩固地位：卢卡申科主要表态
-
-总统咨文与五年规划执行进展：第七届全白俄罗斯人民大会第三次会议有哪些预期
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
-
-
----
-### 参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-*2026-12-16 12:54｜更新：2026-12-17 22:33*
-
-Friday, 18 December 2026
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-卢卡申科与普京将讨论对白俄罗斯的天然气价格
-
-明年将最终拍板：卢卡申科谈促进人口发展的财政激励
-
-卢卡申科指出医疗领域慈善活动监管存在的问题
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797423654_50179_big.jpg&q=75"></div>
-
-白通社戈梅利区 12 月 16 日电 白通社报道。对美国代表团而言，参与已在白俄罗斯境内进行至第二天的俄罗斯与乌克兰战俘大规模交换非常重要。美国特使贾里德・库什纳抵达戈梅利机场时强调了这一点。
-
-库什纳强调："参与此次交换对我们非常、非常重要。我希望这次交换能给所有这些家庭带来慰藉，并使我们朝着彻底结束这场战争迈进一步，也愿所有人都能回归自己的生活，迎来未来的美好事物。"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN2651_rezultat2651-1.jpg&q=75"></div>
-
-据报道，一架载有美国代表的飞机已抵达戈梅利机场，他们将对俄罗斯与乌克兰战俘之间规模最大的交换进行观察。代表团成员包括美国特使史蒂夫・威特科夫和贾里德・库什纳。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK1590_rezultat1590-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK1766_rezultat1766-1-2.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK1858_rezultat1858.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK1923_rezultat1923-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-22_rezultat22.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN2167_rezultat2167.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN2195_rezultat2195.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN2017_rezultat2017-1-2.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN2221_rezultat2221-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN2318_rezultat2318-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN2377_rezultat2377-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN2531_rezultat2531-1-2.jpg&q=75"></div>
-
-此次交换在白俄罗斯总统亚历山大・卢卡申科的庇护下进行。白方承担了所有必要问题的组织工作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797493359_50230_medium.jpg&q=75"></div>
-
-乌克兰女记者评论库什纳参与白俄罗斯人道主义任务
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797492186_50227_medium.jpg&q=75"></div>
-
-《每日镜报》：白俄罗斯是俄乌人道主义问题上的不变调解者
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797491659_50226_medium.jpg&q=75"></div>
-
-"最可怕的事情已经过去"：两国战俘在白俄罗斯交换
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797490917_50225_medium.jpg&q=75"></div>
-
-"再次感受到家的温暖"：俄罗斯战俘讲述共同的夙愿
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797490239_50224_medium.jpg&q=75"></div>
-
-无处方的人性化与专业精神：戈梅利医务人员谈交换战俘时的救助
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797489521_50223_medium.jpg&q=75"></div>
-
-"希望所有小伙子都能回家"：乌克兰战俘表示希望白俄罗斯继续交换
-
-白俄罗斯准备与谁谈判、将在哪些方向巩固地位：卢卡申科主要表态
-
-总统咨文与五年规划执行进展：第七届全白俄罗斯人民大会第三次会议有哪些预期
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
 
 
 ---
 ### 美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
 
-*2026-12-17 09:09｜更新：2026-12-17 23:12*
+*2026-12-17 09:09*
 
-Friday, 18 December 2026
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-卢卡申科与普京将讨论对白俄罗斯的天然气价格
-
-明年将最终拍板：卢卡申科谈促进人口发展的财政激励
-
-卢卡申科指出医疗领域慈善活动监管存在的问题
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797487998_50221_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797487998_50221_big.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
 白通社戈梅利区12月17日电 白通社报道。美国特使约翰·科尔感谢白俄罗斯总统亚历山大·卢卡申科在"新古塔"口岸成功组织俄罗斯与乌克兰战俘交换。
 
@@ -4036,530 +1514,260 @@ Friday, 18 December 2026
 
 今天，白俄罗斯进行了俄乌大规模战俘交换第二阶段。12月15日按500对500方案交换，12月16日按502对502方案交换。白方承担了必要问题的组织工作。白俄罗斯已进行约80次交换行动，本次是最大规模。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797493359_50230_medium.jpg&q=75"></div>
-
-乌克兰女记者评论库什纳参与白俄罗斯人道主义任务
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797492186_50227_medium.jpg&q=75"></div>
-
-《每日镜报》：白俄罗斯是俄乌人道主义问题上的不变调解者
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797491659_50226_medium.jpg&q=75"></div>
-
-"最可怕的事情已经过去"：两国战俘在白俄罗斯交换
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797490917_50225_medium.jpg&q=75"></div>
-
-"再次感受到家的温暖"：俄罗斯战俘讲述共同的夙愿
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797490239_50224_medium.jpg&q=75"></div>
-
-无处方的人性化与专业精神：戈梅利医务人员谈交换战俘时的救助
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797489521_50223_medium.jpg&q=75"></div>
-
-"希望所有小伙子都能回家"：乌克兰战俘表示希望白俄罗斯继续交换
-
-白俄罗斯准备与谁谈判、将在哪些方向巩固地位：卢卡申科主要表态
-
-总统咨文与五年规划执行进展：第七届全白俄罗斯人民大会第三次会议有哪些预期
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
+订阅我们：
 
 
 ---
 ### 威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
 
-*2026-12-16 15:28｜更新：2026-12-16 15:53*
+*2026-12-16 15:28*
 
-Friday, 18 December 2026
-
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-卢卡申科与普京将讨论对白俄罗斯的天然气价格
-
-明年将最终拍板：卢卡申科谈促进人口发展的财政激励
-
-卢卡申科指出医疗领域慈善活动监管存在的问题
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797424690_50192_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797424690_50192_big.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
 白通社戈梅利区 12 月 16 日电 白通社报道。在白俄罗斯进行的大规模交换第二天，美国总统特使史蒂夫・威特科夫和贾里德・库什纳在 “新古塔” 口岸检查站与乌克兰和俄罗斯战俘进行了交谈。
 
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN3113_rezultat3113.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FANSN3086_rezultat.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FANSN3148_rezultat.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FANSN3165_rezultat.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS5296_rezultat.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSN3113_rezultat3113.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
 此次交换在白俄罗斯总统亚历山大・卢卡申科的庇护下进行。白方承担了所有必要问题的组织工作。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FANSN3086_rezultat.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FANSN3148_rezultat.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2FANSN3165_rezultat.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMVAS5296_rezultat.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
+
 此外，白俄罗斯、俄罗斯、乌克兰和美国代表在该口岸检查站举行了四方形会谈
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797493359_50230_medium.jpg&q=75"></div>
-
-乌克兰女记者评论库什纳参与白俄罗斯人道主义任务
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797492186_50227_medium.jpg&q=75"></div>
-
-《每日镜报》：白俄罗斯是俄乌人道主义问题上的不变调解者
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797491659_50226_medium.jpg&q=75"></div>
-
-"最可怕的事情已经过去"：两国战俘在白俄罗斯交换
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797490917_50225_medium.jpg&q=75"></div>
-
-"再次感受到家的温暖"：俄罗斯战俘讲述共同的夙愿
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797490239_50224_medium.jpg&q=75"></div>
-
-无处方的人性化与专业精神：戈梅利医务人员谈交换战俘时的救助
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797489521_50223_medium.jpg&q=75"></div>
-
-"希望所有小伙子都能回家"：乌克兰战俘表示希望白俄罗斯继续交换
-
-白俄罗斯准备与谁谈判、将在哪些方向巩固地位：卢卡申科主要表态
-
-总统咨文与五年规划执行进展：第七届全白俄罗斯人民大会第三次会议有哪些预期
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
+订阅我们：
 
 
 ---
 ### 经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
 
-*2026-12-16 13:00｜更新：2026-12-17 22:34*
+*2026-12-16 13:00*
 
-Friday, 18 December 2026
+2026 十二月 16, 13:00
 
-总统令为白俄罗斯出口企业无限期延长国家支持措施
-
-38 名青年科学家获得 2027 年度总统奖学金
-
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
-
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
-
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
-
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
-
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
-
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
-
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
-
-卢卡申科点出区执行委员会主席在地方规划上的问题
-
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
-
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
-
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
-
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
-
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
-
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
-
-卢卡申科谈远弧：要让政治约定产生经济回报
-
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
-
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
-
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
-
-卢卡申科与普京将讨论对白俄罗斯的天然气价格
-
-明年将最终拍板：卢卡申科谈促进人口发展的财政激励
-
-卢卡申科指出医疗领域慈善活动监管存在的问题
-
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
-
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797416426_50180_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797416426_50180_big.jpg&q=75" alt="Image 1"></div><p align="center"><em>Image 1</em></p>
 
 白通社戈梅利区 12 月 16 日电 白通社报道。在戈梅利机场降落后，乌克兰军人安德烈讲述了自己回家的经历，以及他与白俄罗斯的关系 ,那里留有他不少回忆。
 
 安德烈出生在乌克兰，他讲述称，自己曾在圣彼得堡生活过一段时间，也常到白俄罗斯。他微笑着强调道: "我在白俄罗斯美丽的道路上跑过不止一千公里。从这一边境到那一边境的这数百公里，我记得很清楚" 。
 
-运输机在换俘第二天将乌克兰战俘送抵戈梅利机场
-
 他是在两年半前被俘的。尽管生活际遇如此，这名男子仍保持着积极的心态。如今，即将与亲人重逢的感觉令他心头温暖。
 
 他笑着说："我天生就是个乐观的人。现在我们到了白俄罗斯，我看到 ' 戈梅利机场 ' 的字样。几乎是到家了，我自己就是基辅州人。我甚至都能跑着回去了。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-01_rezultat01.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-01_rezultat01.jpg&q=75" alt="Image 2"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-06_rezultat06.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-06_rezultat06.jpg&q=75" alt="Image 3"></div><p align="center"><em>Image 3</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-10_rezultat10.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-10_rezultat10.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-08_rezultat08.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-08_rezultat08.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-13_rezultat13.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-13_rezultat13.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-14_rezultat14-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-14_rezultat14-1.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
 回家后，安德烈最想做的第一件事就是拥抱儿子。他说："其实我就是为了他才应征入伍的。作为父亲，我代替儿子去了，以保住家族的延续。而年轻人应该被保护下来去发展潜能，让人口状况得到改善。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-15_rezultat15.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-15_rezultat15.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-18_rezultat18.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-18_rezultat18.jpg&q=75" alt="Image 9"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-19_rezultat19.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-19_rezultat19.jpg&q=75" alt="Image 10"></div><p align="center"><em>Image 10</em></p>
 
 军人们感谢白俄罗斯给予的支持以及为组织交换所提供的帮助。对他们每个人来说，这都是再次拥抱亲人的机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-02_rezultat02.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-02_rezultat02.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-21_rezultat21-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-21_rezultat21-1.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-20_rezultat20-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2F262891-20_rezultat20-1.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK1996_rezultat1996.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FANSK1996_rezultat1996.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
 此次交换在白俄罗斯总统亚历山大・卢卡申科的庇护下进行。白方承担了必要问题的组织工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797493359_50230_medium.jpg&q=75"></div>
-
-乌克兰女记者评论库什纳参与白俄罗斯人道主义任务
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797492186_50227_medium.jpg&q=75"></div>
-
-《每日镜报》：白俄罗斯是俄乌人道主义问题上的不变调解者
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797491659_50226_medium.jpg&q=75"></div>
-
-"最可怕的事情已经过去"：两国战俘在白俄罗斯交换
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797490917_50225_medium.jpg&q=75"></div>
-
-"再次感受到家的温暖"：俄罗斯战俘讲述共同的夙愿
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797490239_50224_medium.jpg&q=75"></div>
-
-无处方的人性化与专业精神：戈梅利医务人员谈交换战俘时的救助
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797489521_50223_medium.jpg&q=75"></div>
-
-"希望所有小伙子都能回家"：乌克兰战俘表示希望白俄罗斯继续交换
-
-白俄罗斯准备与谁谈判、将在哪些方向巩固地位：卢卡申科主要表态
-
-总统咨文与五年规划执行进展：第七届全白俄罗斯人民大会第三次会议有哪些预期
-
-noindex /noindex /noindex
-
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
-
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
-
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
-
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
-
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
-
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
-
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
-
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
-
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
-
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
-
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
+订阅我们：
 
 
 ---
-### 科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
+### 卢卡申科指示如实统计申请租赁住房的公民
 
-*2026-12-16 15:51｜更新：2026-12-16 15:54*
+*2026-12-17 13:20*
 
-Friday, 18 December 2026
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000015_06c67faab12793f011de90a38aef8cf1_work.jpg&q=75" alt="Image 1: Rss"></div><p align="center"><em>Image 1: Rss</em></p>
 
-总统令为白俄罗斯出口企业无限期延长国家支持措施
+Thursday, 17 December 2026
 
-38 名青年科学家获得 2027 年度总统奖学金
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000206_d416350b71fba1fae9fb6eac60bf21cd_work.jpg&q=75" alt="Image 2: Flag"></div><p align="center"><em>Image 2: Flag</em></p>
 
-钱不会白给”：卢卡申科要求在 “地区倡议” 框架内拿出靠得住的方案
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fbanners%2F000016_f0602e1e11bcb5718b09f6ac9e6b0c2d_work.jpg&q=75" alt="Image 3: BelTA"></div><p align="center"><em>Image 3: BelTA</em></p>
 
-卢卡申科谈与美国在恢复驻明斯克使馆问题上的分歧
+显示更多
 
-白俄罗斯在经济和社会领域取得了什么、还需解决哪些问题：卢卡申科的着力点
+13:20 卢卡申科指示如实统计申请租赁住房的公民 总统
 
-卢卡申科：俄军只有一种情况才会经白俄罗斯进入欧洲
+13:18 农业创纪录，电动交通迅猛发展：卢卡申科总结年度成果 总统
 
-卢卡申科：我们能把自然禀赋和文化资源做成高端旅游产品
+13:17 卢卡申科：欧盟背后有某些势力，可能是美国 总统
 
-卢卡申科相信白俄罗斯、俄罗斯和乌克兰能重归一体，主张尽快实现和平
+13:12 这个问题我根本不予讨论：卢卡申科谈西方取消制裁的不可接受条件 总统
 
-卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
+13:11 “时代要求速度”：卢卡申科谈白俄罗斯科学家的主要任务 总统
 
-卢卡申科点出区执行委员会主席在地方规划上的问题
+13:09 “角落里和边远地带着乱象和荒废”：卢卡申科责成一年内处理撂荒土地 总统
 
-民众关心什么：卢卡申科在国情咨文中点出要优先解决的问题
+13:05 卢卡申科责成处理商品对外贸易逆差问题 总统
 
-卢卡申科谈人工智能：不必夸大，也不必吓唬人，一切在我们手里
+12:55 卢卡申科提出出口稳定和高效的三个条件 总统
 
-卢卡申科谈白俄罗斯如何协助俄格关系正常化
+12:47 卢卡申科：亚麻应给国家带来稳定收入，无需补贴和国家支持 总统
 
-卢卡申科：我们会努力让亚美尼亚同我们站在一起
+12:45 卢卡申科要求白俄罗斯木材加工业提高效益 总统
 
-这种混蛋打死都不解气：卢卡申科谈虐待动物者和骇人听闻的案例
+12:44 机械制造、机器人化、机床制造：卢卡申科为各行业提出任务 总统
 
-卢卡申科回应美国国会民主党获胜是否会影响对白对话
+12:39 卢卡申科称美国提议经白俄罗斯人道主义走廊从乌克兰供应谷物 总统
 
-卢卡申科谈远弧：要让政治约定产生经济回报
+12:37 卢卡申科：白俄罗斯2026年将实现GDP1000亿美元和平均工资1000美元目标 总统
 
-卢卡申科谈上世纪 90 年代如何凭直觉和民众作决策，也不排除上天相助
+12:35 卢卡申科谈白俄罗斯以何种价格向美国供应钾肥 总统
 
-卢卡申科谈白俄罗斯人民的意志、力量和品格体现在哪里
+12:33 卢卡申科：委内瑞拉和古巴局势复杂不是退缩和逃离伙伴的理由 总统
 
-潜力巨大，但也有短板：卢卡申科谈白俄罗斯工业
+12:30 卢卡申科谈经济工作：总量指标重要，但需要资金和净利润 总统
 
-卢卡申科与普京将讨论对白俄罗斯的天然气价格
+12:28 卢卡申科称在非洲开展工作无需“飞上太空”：白俄罗斯能在哪些方面赚钱？ 总统
 
-明年将最终拍板：卢卡申科谈促进人口发展的财政激励
+12:24 卢卡申科解释其子为何参与发展与中东伙伴的接触 总统
 
-卢卡申科指出医疗领域慈善活动监管存在的问题
+12:20 白俄罗斯准备与谁谈判、将在哪些方向巩固地位：卢卡申科主要表态 总统
 
-卢卡申科：白俄罗斯不需要战争，但对方在激化局势
+12:13 卢卡申科称对印关系出现“新窗口” 总统
 
-科恰诺娃：白俄罗斯成就是国家通过五年发展计划的切实成果
+12:11 总统：白俄罗斯不应卷入军备竞赛，但也不能允许长期落后 总统
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797425543_50194_big.jpg&q=75"></div>
+12:09 卢卡申科表示必须发展本国信息平台 总统
 
-白通社明斯克12月16日电 白通社记者报道，国民会议共和国院主席娜塔莉亚·科恰诺娃参观“我的白俄罗斯”展览后向记者表示，白俄罗斯成就是国家通过五年发展计划的切实成果。
+12:06 卢卡申科：保护关键经济设施和民生保障系统是极其重要的任务 总统
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0489_result.jpg&q=75"></div>
+12:04 卢卡申科：除了白俄罗斯人自己，没有人会为他们创造天堂 总统
 
-娜塔莉亚·科恰诺娃说：“这个展览给我们留下特别印象。这里展示了一切：我们的传统、国家精神遗产，以及今天国产高技术企业生产的一切、白俄罗斯科学家研发的一切。”
+12:02 卢卡申科呼吁跨越武器游说集团和战争党以结束乌克兰冲突 总统
 
-共和国院主席指出，全白俄罗斯人民大会确定的社会经济发展主要方向为白俄罗斯战略发展指明了方向。据她所说，展览上展示的是完成五年计划和实现国家面临任务的切实成果。这位议长指出：“这里非常紧凑，但同时充分展示了我们今天引以为豪的一切。”
+12:00 卢卡申科：没有欧盟和北约，地区就不会有任何安全 总统
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1131_result.jpg&q=75"></div>
+11:59 卢卡申科：白俄罗斯呼吁停止升级，但事态正按消极剧本发展 总统
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0657_result.jpg&q=75"></div>
+11:57 “联盟不是失去主权”：卢卡申科称与俄罗斯建立关系的首要原则 总统
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9699_result.jpg&q=75"></div>
+11:53 “我们救治伤员，接收难民”：卢卡申科驳斥白俄罗斯是“共同侵略者”的神话 总统
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_0586_result.jpg&q=75"></div>
+2026 十二月 17, 13:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2567_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797503977_50276_big.jpg&q=75" alt="Image 4"></div><p align="center"><em>Image 4</em></p>
 
-所有白俄罗斯研发成果都在投入生产、进入卫生系统。娜塔莉亚·科恰诺娃举例说：“植入物、心脏瓣膜、髋关节、膝关节、药品。最重要的是，这一切都是我们自己的。非常重要的是它质量过硬。”
+白通社明斯克 12 月 17 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科向白俄罗斯人民和议会发表国情咨文时布置任务，要求如实统计希望获得租赁住房的公民。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1249_result.jpg&q=75"></div>
+国家元首强调，国家需要合理使用劳动力资源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9109_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_2235-kopija_rezultat2235_rezultat2235_rezultat2235.jpg&q=75" alt="Image 5"></div><p align="center"><em>Image 5</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1117_result-1-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_0793_rezultat0793_rezultat0793.jpg&q=75" alt="Image 6"></div><p align="center"><em>Image 6</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1580_result-1-2-3-4-5-6-7-8.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_1712_rezultat1712_rezultat1712_rezultat1712_rezultat1712.jpg&q=75" alt="Image 7"></div><p align="center"><em>Image 7</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9070_result-1-2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fdekabr%2F870.jpg&q=75" alt="Image 8"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1599_result.jpg&q=75"></div>
+订阅我们：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1122_result.jpg&q=75"></div>
+农业创纪录，电动交通迅猛发展：卢卡申科总结年度成果
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1800_result-1.jpg&q=75"></div>
+这个问题我根本不予讨论：卢卡申科谈西方取消制裁的不可接受条件
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1822_result.jpg&q=75"></div>
+“角落里和边远地带着乱象和荒废”：卢卡申科责成一年内处理撂荒土地
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1926_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_1994_result.jpg&q=75"></div>
+---
+### 卢卡申科：白俄罗斯不需要战争，但对方在激化局势
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2557_result-1-2-3.jpg&q=75"></div>
+*2026-12-17 13:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2574_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797534993_50277_big.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2636_result-1-2.jpg&q=75"></div>
+白通社明斯克 12 月 17 日电 白通社报道。白俄罗斯不需要战争，但西方国家在激化局势。白俄罗斯总统亚历山大・卢卡申科在向白俄罗斯人民和议会发表国情咨文时作出这一表态。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2675_result.jpg&q=75"></div>
+卢卡申科说：“我们不需要战争，可历史表明，恰恰是西方在激化局势，指责我们似乎想要这场战争。我们是被迫自卫。” 他强调，“我们得先弄清眼下发生的事。我们顾不上进攻。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2706_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FGOR_0397_result-1-2.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_2916_result-1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0843_result-1.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3060_result.jpg&q=75"></div>
+他说，西方对明斯克和莫斯科提出的这类指责，目的相当明确。卢卡申科强调：“这首先使我们不得不越来越多地关注国家安全问题。任何情况都绝不能忽视。不打仗就好。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3167_result.jpg&q=75"></div>
+白俄罗斯领导人总结道：“我们也希望这场战争不要发生。那样我们就不必在某些边境上修建筑垒地域（这也不便宜），不必研制新型武器。我也不必要求安全部门、科学家和专家不仅造出无人机，还得学会对付它们。把那些无人机全部打掉，同样不便宜。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3213_result.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F870-1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-20-21-22-23-24-25.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3357_result.jpg&q=75"></div>
+订阅我们：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_3516_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FPIV_9453_result.jpg&q=75"></div>
+---
+### 卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797495229_50234_medium.jpg&q=75"></div>
+*2026-12-17 11:15*
 
-克鲁普科：全白俄罗斯人民大会的决定不是宣言，而是体现在人民生活和地区发展中
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797508660_50237_big.jpg&q=75" alt="Image 11"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494738_50233_medium.jpg&q=75"></div>
+白通社明斯克12月17日电 白通社报道。成功的内外政策是白俄罗斯的盾牌，是其和平与安全的保障。白俄罗斯总统亚历山大·卢卡申科在向白俄罗斯共和国人民和议会发表咨文时作出上述表示。
 
-第七届全白俄罗斯人民大会第三次会议开始工作
+亚历山大·卢卡申科表示：“我坚信，我们所有白俄罗斯人都明白，国家内外政策每一个成功运作的方向都是我们的盾牌，是和平与安全的保障。这面盾牌靠所有人的劳动、良知和责任来加固，从总统到工人和农民。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494317_50232_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FGOR_0397_rezultat0397_rezultat0397_rezultat0397.jpg&q=75" alt="Image 12"></div><p align="center"><em>Image 12</em></p>
 
-最后准备就绪：共和国宫一切就绪迎接全白俄罗斯人民大会，代表们对会议有何期待？
+白俄罗斯领导人强调：“听起来有些好战，但今天就是这样的时代。请注意国家安全问题。今天这些问题是一切国家议程上的主要问题。每个国家都有自己的解决之道。例如，西方国家在东部方向举行北约演习：‘军刀打击’、‘强大斧头’、‘迅猛之鹰’，现在又有‘剑-2026’。时而‘砍’，时而‘劈’，时而‘迅猛攻击’。但每次都声称是为了防御某方的侵略。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797494043_50231_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FPIV_1503_rezultat1503_rezultat1503_rezultat1503.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-赫列宁：全白俄罗斯人民大会最重要的职能是表明对国家所选道路的支持
+亚历山大·卢卡申科指出，这是白俄罗斯无论如何都不得不面对的现实。就此他指出，国家将加强国家安全体系，发展与盟友和伙伴的关系，将经济提升到新水平。国家元首总结说：“这就是三个战略和战术目标，我们一年前通过的规划（白通社注：2026–2030年社会经济发展规划）实际上都服从于这些目标。这是国家安全的三个盾牌。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797492950_50229_medium.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F870-1-2-3-4-5-6-7-8-9.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-中国外交官指出全白俄罗斯人民大会在维护白俄罗斯国家稳定和长期发展中的作用
+订阅我们：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797492541_50228_medium.jpg&q=75"></div>
 
-代表们陆续抵达共和国宫参加全白俄罗斯人民大会
+---
+### 佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
 
-白俄罗斯准备与谁谈判、将在哪些方向巩固地位：卢卡申科主要表态
+*2026-12-16 17:09*
 
-总统咨文与五年规划执行进展：第七届全白俄罗斯人民大会第三次会议有哪些预期
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797430338_50200_big.jpg&q=75" alt="Image 13"></div><p align="center"><em>Image 13</em></p>
 
-noindex /noindex /noindex
+白通社明斯克12月16日电 白通社记者报道，白俄罗斯总统办公厅第一副主任弗拉基米尔·佩尔佐夫向“首都电视台”团队介绍新任总经理德米特里·博奇科夫。
 
-卢卡申科：成功的对外和对内政策是我们的盾牌，是和平与安全的保障
+弗拉基米尔·佩尔佐夫说：“‘首都电视台’团队对我来说是亲切的，我特别关注和珍视它，始终关注你们的成功。我们总统也密切关注所有国家媒体的工作。昨天作出了人事决定，任命了‘首都电视台’新负责人。德米特里·亚历山德罗维奇证明自己是专业人士、爱国者，是真正热爱自己毕生事业的人。对你们来说他绝非新人，他长期在白俄罗斯电视广播公司系统和‘第二国家电视频道’封闭式股份公司工作。你们既看到过他作为媒体管理者，也看到过他作为主要政治脱口秀节目主持人之一。”
 
-卢卡申科：西方招募白俄罗斯青年，企图制造新的斯拉夫屠杀
+他强调，“首都电视台”新负责人经验丰富，熟悉工作中的所有流程、标准、方法和规范。总统办公厅第一副主任指出：“我希望他把自己的全部经验运用到你们的媒体中，你们有四家媒体，即‘首都电视台’频道、‘白俄罗斯俄罗斯电视台’频道、‘体育电视台’频道和网络刊物。”
 
-沃尔福维奇：“我的白俄罗斯”展览展示用于和平生活的国产研发成果
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMGUK2720_rezultat2720.jpg&q=75" alt="Image 14"></div><p align="center"><em>Image 14</em></p>
 
-佩尔佐夫引导“首都电视台”团队精心打磨信息播出的各个环节
+弗拉基米尔·佩尔佐夫强调：“过去一段时间做了不少工作，掌握了新的特别是娱乐形式，你们做得有质量。但社会政治和信息播出，以及在争夺观众和读者空前激烈的时代对这些时段采取高质量方法的一切，这里需要稍微加把劲。需要在信息播出的所有环节上多下点功夫：从外观到正音、材料准备和规划质量、排版、推广、播读。在德米特里·亚历山德罗维奇领导下，你们将百分之百实现这一切。”
 
-参与此次交换对我们非常重要：库什纳谈在白俄罗斯进行的俄乌大规模行动
+德米特里·博奇科夫则指出，“首都电视台”有良好基础、强大团队，因此所有计划都应能实现。他说：“这是一家国有媒体，有着非常扎实的电视历史，四分之一世纪。我和同事们已经谈过，把个人和集体经验用于发展非常重要。这将是我们首先集中精力之处。至于计划，我们需要讨论。现在有工作要做。全白俄罗斯人民大会是确定国家战略路线的主要事件，所有信息关注都将集中于此。这是首要的。之后我们将着手计划。”
 
-美国特使科尔感谢卢卡申科成功组织俄乌大规模战俘交换
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMGUK2109_rezultat2109.jpg&q=75" alt="Image 15"></div><p align="center"><em>Image 15</em></p>
 
-威特科夫和库什纳在 “新古塔” 与俄罗斯和乌克兰战俘交谈
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMGUK3161_rezultat3161.jpg&q=75" alt="Image 16"></div><p align="center"><em>Image 16</em></p>
 
-经白俄罗斯回家之路：一名乌克兰军人感谢白俄罗斯给予的支持
+这位新负责人强调，任何大型媒体的核心都是信息和社会政治播出。他指出：“人们应当知道正在发生什么，并与专家、主持人一起弄清正在发生的事。但人不仅需要紧张地分析正在发生的事，还需要休息空间，因此也需要娱乐项目、科普节目、纪录片、剧集系列。这些也将受到关注。”
 
-谢尔盖延科：白俄罗斯30年发展成就令人自豪
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMGUK3705_rezultat3705.jpg&q=75" alt="Image 17"></div><p align="center"><em>Image 17</em></p>
 
-卢卡申科：白俄罗斯提出的制定欧亚宪章构想正逐步具体化
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FMGUK1703_rezultat1703.jpg&q=75" alt="Image 18"></div><p align="center"><em>Image 18</em></p>
 
-费奥多尔·里马舍夫斯基被任命为白俄罗斯住房和公共事业部部长
-
-卢卡申科感谢瑞士对白俄罗斯奉行“特殊政策”：“我们对此十分珍视”
-
-卢卡申科向外国外交官推荐了解白俄罗斯的最佳信息来源
+订阅我们：

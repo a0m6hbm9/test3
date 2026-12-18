@@ -1,3 +1,11 @@
+### SBS晚間新聞 (2026 年 12 月 18 日)
+
+*2026-12-18 18:58*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【AI網絡攻擊第二波】零破綻電郵與仿聲騙案將急增？
 
 *2026-12-18 16:10*
@@ -787,11 +795,3 @@ Practise speaking the dialogue from episode #124 Talking about accessibility - �
 *2026-12-08 11:00*
 
 2026 年 12 月 8 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 12 月 8 日)
-
-*2026-12-08 09:32*
-
-2026 年 12 月 8 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

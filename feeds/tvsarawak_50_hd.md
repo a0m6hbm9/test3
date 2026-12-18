@@ -1,3 +1,31 @@
+### 特殊群体圣诞市集 古晋华利广场温馨登场
+
+*2026-12-18 08:08｜Siaw Yan*
+
+（古晋18日讯）古晋特殊群体潜能发展协会2026年圣诞市集于12月16日至20日，在古晋华利购物广场举行，透过展售特殊群体亲手制作的手工艺品及创意产品，让更多公众认识他们的才华与潜能。
+
+该协会顾问拿督沈坚石发文告指出，这项年度活动不仅为特殊群体提供展示才华的平台，也让他们有机会与公众交流，从中获得肯定与鼓励。
+
+他表示，市集展售的产品包括手工艺品、绘画作品、手提袋、纪念品及其他创意作品，每件作品都体现了创作者的努力与个人特色。
+
+“对特殊群体而言，每一件作品都是努力与付出的成果，而每一笔销售也是对他们劳动成果的肯定。”
+
+沈坚石也感谢华利集团长期以来对特殊群体的支持，并再次为圣诞市集提供场地及展示平台。
+
+他指出，这项合作不仅体现企业履行社会责任的精神，也展现企业与社区携手推动社会共融的重要意义。
+
+通过展示及销售创意产品，特殊群体不仅能够发挥所长、培养技能及建立自信，也能凭借自身努力获得收入，逐步迈向独立自主的生活。
+
+沈坚石呼吁公众及工商界人士踊跃前往参观市集，欣赏特殊群体的创作，并通过购买相关产品，给予他们实际的支持与鼓励。
+
+他强调，真正共融的社会，应让每个人都有机会发挥自身能力、参与社会活动，并为社区作出贡献。
+
+他也表示，协会未来将继续加强与华利集团及其他企业伙伴的合作，为特殊群体提供更多培训、技能发展及参与经济活动的机会，共同建设一个更加包容、关爱与和谐的砂拉越。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-4.00.42-PM.jpeg&q=75" alt="古晋特殊群体潜能发展协会展示的商品。"></div><p align="center"><em>古晋特殊群体潜能发展协会展示的商品。</em></p>
+
+
+---
 ### 赛夫丁：停止制造政治动荡 专注解决民生问题
 
 *2026-12-18 07:38｜Siaw Yan*
@@ -22,9 +50,9 @@
 ---
 ### 7哩排水工程迈入二期 耗资30万缓解水患
 
-*2026-12-18 07:33｜Siaw Yan*
+*2026-12-18 07:33｜更新：2026-12-18 07:59｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-3.18.17-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261218-KUCHING-WILFREDYAP.jpg&q=75"></div>
 
 （古晋18日讯）为改善哥打圣淘沙7哩地区的排水系统及缓解闪电水灾问题，7哩古晋游骑兵营路（Jalan Kuching Ranger Depot）部分路段的第二期排水系统提升工程正式迈入落实阶段，工程耗资30万令吉。
 
@@ -46,7 +74,7 @@
 ---
 ### 砂3副总理获续任 今正式宣誓就职
 
-*2026-12-18 07:20｜Bong Yi Sien*
+*2026-12-18 07:20｜更新：2026-12-18 08:15｜Bong Yi Sien*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-18-at-12.34.44-PM.jpeg&q=75"></div>
 
@@ -60,9 +88,9 @@
 
 武吉沙里区议员阿旺登雅则是在2017年1月13日阿邦佐哈里接任砂首长职后，于同年5月6日的砂内阁改组中，受委为砂副首长。
 
-至于石角区议员沈桂贤，是在2021年12月30日 获委任为砂副首长，并于2022年1月4日正式宣誓就职。
+至于石角区候任议员沈桂贤，是在2021年12月30日 获委任为砂副首长，并于2022年1月4日正式宣誓就职。
 
-他当时的受委，是为了填补已故丹斯里占玛欣离世后留下的副首长空缺，同时让砂华社及砂人联党重返砂内阁的最高领导层。
+他当时的受委，是为了填补已故丹斯里詹玛欣离世后留下的副首长空缺，同时让砂华社及砂人联党重返砂内阁的最高领导层。
 
 
 ---
@@ -87,6 +115,126 @@
 安华也以轻松的口吻提醒在场媒体工作者，目前财政部长一职仍由他本人兼任。
 
 “询问接任人选是合理的，毕竟之前设有第二财政部长一职，但别忘了，第一财政部长还在。”
+
+
+---
+### 【空军运毒案】主嫌押回国 延扣6天助查
+
+*2026-12-17 10:53｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.56.10-PM.jpeg&q=75"></div>
+
+（吉隆坡17日讯）备受瞩目空军资产走私毒品案中的主要嫌犯，德维乌丁已被押返我国，并从今天起延扣6天，以协助警方进一步调查。
+
+今年47岁的德维乌丁，今早8时15分从印尼抵达吉隆坡国际机场，随后被武吉阿曼毒品罪案调查部人员严密押送，带往莎阿南推事庭面控。
+
+据了解，德维乌丁早前从沙巴斗湖乘船潜逃至印尼，最终在马印警方情报共享下，于12月9日在印尼北加里曼丹打拉根落网。
+
+武吉阿曼毒品罪案调查部总监拿督胡仙奥玛今日在吉隆坡国际机场第一航站楼召开记者会时指出，初步调查显示，德维乌丁并非幕后主谋，而是集团左右手，他的落网也让警方锁定了另外3名核心人物。
+
+胡仙奥玛说，这3名在逃嫌犯包括被视为集团总头目的“迈克”，以及他在沙砂左右手，即哈里依拉万（Hari Irawan）和来自砂绰号“老虎”的Thomas Then Soon Chuan。
+
+
+---
+### 108 pikap bawa bantuan makanan serta pasukan perubatan ke pedalaman Baram
+
+*2026-12-17 14:05｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-17T214659.296.png&q=75"></div>
+
+BINTULU, 17 Dis: Sebanyak 108 kenderaan pacuan empat roda dari Sarawak, Sabah dan Brunei akan membawa bantuan makanan serta pasukan perubatan ke Long Aton, Ulu Tinjar, Baram, esok.
+
+Ahli Dewan Undangan Negeri (ADUN) Tanjong Batu, Johnny Pang Leong Ming berkata, misi menerusi Konvoi Amal Tanpa Sempadan Ke-13 itu bertujuan membantu penduduk pedalaman yang berdepan kesukaran mendapatkan bekalan keperluan asas dan perkhidmatan kesihatan.
+
+“Matlamat mereka adalah untuk membantu golongan rentan di kawasan pedalaman. Sebab itulah mereka membawa doktor daripada badan kebajikan serta menyediakan banyak bekalan makanan,” katanya ketika ditemui selepas majlis pelepasan konvoi itu di sini, hari ini.
+
+Konvoi yang dijadualkan memulakan perjalanan pada jam 6 pagi esok membawa 300 kilogram beras serta pelbagai barangan keperluan harian untuk diagihkan kepada penduduk.
+
+Pasukan perubatan Jabatan Kesihatan Negeri Sarawak turut menyertai misi itu bagi menyediakan pemeriksaan dan rawatan kesihatan percuma.
+
+Pang berkata, penduduk di kawasan berkenaan perlu menempuh perjalanan kira-kira tiga jam menaiki perahu panjang untuk mendapatkan rawatan perubatan.
+
+Katanya, keadaan jalan yang kurang memuaskan turut menyukarkan usaha membawa bekalan bantuan ke kawasan itu sehingga memerlukan penggunaan kenderaan pacuan empat roda.
+
+Beliau turut mengingatkan peserta supaya mengutamakan keselamatan dan mematuhi arahan ketua konvoi sepanjang perjalanan yang dijangka mengambil masa beberapa hari.
+
+Misi tahunan itu dilaksanakan dengan kerjasama Hope Place Kuching, Kelab 4×4 Bintulu dan Jabatan Kesihatan Negeri Sarawak.
+
+Pang berharap lebih banyak pertubuhan bukan kerajaan (NGO), syarikat swasta dan individu tampil menghulurkan bantuan bagi menjayakan misi seumpama itu.
+
+“Saya berharap lebih banyak NGO tampil membantu. Kumpulan ini terdiri daripada individu yang prihatin dan mempunyai inisiatif yang baik untuk membantu masyarakat,” katanya.
+
+
+---
+### 济兴善社迎创社2周年 三庆大典传递慈善温情
+
+*2026-12-17 10:00｜Jeeridyne*
+
+（古晋17日讯）秉持“悲天悯人，崇德行善”精神，古晋德教会济兴善社将于2027年1月9日举办创社两周年庆典，并举行祭祀祈福、中医赠医施药及福利慈善布施三庆大典，以实际行动传递关爱，造福有需要的民众。
+
+在社长陈瑞兴领导下，济兴善社目前正积极展开各项筹备工作，并广邀社会贤达及热心公益人士参与，共同推动社区慈善事业。
+
+济兴善社宣教兼赠医施药筹委陈中兴今日分别礼貌拜会古晋北市行政委员薛华东及甲必丹拿督刘思乐，并移交庆典嘉宾请柬。
+
+值得一提的是，届时将邀请由台湾许国模医师率领的安康国际中医团队，携手本地医师为有需要民众提供免费中医服务，弘扬医者仁心精神。
+
+此外，有关活动也获得中发药业集团（TH Group）赞助“脱苦宝消炎镇痛风湿膏”（NEOBUN）药贴，并将于活动当天免费派发给有需要民众。
+
+薛华东与刘思乐也对济兴善社创社近两年来积极推广德教文化、关怀弱势群体，以及深入社区和甘榜举办中医义诊活动的善举给予肯定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-4.19.13-PM.jpeg&q=75" alt="济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。"></div><p align="center"><em>济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。</em></p>
+
+
+---
+### 3大马男曼谷涉毒落网 泰警起获148公斤冰毒
+
+*2026-12-17 11:18｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FTB_Polis-Thailand-Rampas-Syabu_SINAR-HARIAN.webp&q=75"></div>
+
+（曼谷17日讯）泰国警方在曼谷展开扫毒行动，逮捕3名马来西亚籍男子，并起获重达148公斤冰毒及其他涉案资产，总值估计达1900万泰铢（约230万令吉）。
+
+曼谷大都会警察局周三在官方网站发布文告指出，3名嫌犯年龄介于25岁至45岁。警方早前接获公众举报，指一批外籍男子行迹可疑，随后展开调查，并于本月13日在曼谷廊曼区将3人逮捕。
+
+警方经过一番监视后，发现这批男子经常在夜间将大型且沉重包裹，从租赁车辆搬入一处住所。
+
+“本月10日，警方进一步监视时发现，嫌犯使用另一辆租赁车辆，将大批包裹搬入有关住所。”
+
+警方随后于本月13日展开突击行动，在有关住所厨房柜台下方搜出148包冰毒，总重量约148公斤。
+
+警方也在行动中扣押两辆运动型多用途汽车（SUV）及5部手机。据悉，3名嫌犯在通译员协助下接受警方盘问时，已作出供述。
+
+经查证，3名嫌犯均为马来西亚公民，并于本月初持旅游签证入境泰国。
+
+曼谷大都会警察局指出，经与马来西亚执法单位核实，发现其中一名嫌犯曾涉及4宗刑事案件，另一名嫌犯则有多达22宗刑事案件记录，其中包括11宗毒品相关案件及1宗枪械相关案件。
+
+目前，3名嫌犯连同所有起获证物，已移交调查人员作进一步处理。
+
+泰国警方正持续深入调查，以追查该贩毒网络的其他涉案成员。
+
+
+---
+### 砂盟暂不急结盟 卡林：大选后再评估
+
+*2026-12-17 10:11｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-21-2.png&q=75"></div>
+
+（古晋17日讯）砂土保党宣传主任拿督斯里阿都卡林表示，砂盟目前不倾向于支持西马任何政治阵营，而是将视第16届全国大选前的政治局势发展，再评估未来政治合作方向。
+
+他指出，砂盟预计会在第16届全国大选成绩出炉后，才敲定是否与其他政党建立新政治合作关系，不过他也不排除在国会解散前后出现新变数。
+
+“政治局势瞬息万变，我们会在适当时候再作评估，目前，西马各政党之间已形成多个不同政治联盟。”
+
+阿都卡林今日在古晋婆罗洲文化博物馆出席砂博物馆局美好价值观文化活动后，召开记者会时，如是表示。
+
+他说，砂盟无意卷入西马政治阵营之间的角力，包括希盟与国盟；相反地，他认为砂沙将在第16届全国大选后，继续扮演维护联邦政府稳定的重要角色。
+
+同时，阿都卡林也感谢公正党、国阵、国盟、伊斯兰党及诚信党在第13届砂选举中没有上阵，展现政治上的友好精神与尊重。
+
+“我们很可能明年又会迎来一场选举，既然他们在砂选举时没有干预我们，希望这种做法能延续到全国大选，不要再来干预，让砂人民自己决定自己的命运。”
+
+他希望有关政党在第16届全国大选时，继续保持这种做法，让砂人民有空间自主决定自己的政治方向与未来。
 
 
 ---
@@ -121,128 +269,6 @@
 他也保证，只要有充分依据展开调查，就不会包庇任何涉案人士。
 
 首相坦言，政府在打击贪污及金融犯罪方面仍有改善空间，相关工作必须持续加强。
-
-
----
-### 叶耀星巡合记路水灾黑区 促水利灌溉局展开评估
-
-*2026-12-17 07:59｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-3.54.01-PM.jpeg&q=75"></div>
-
-（古晋17日讯）哥打圣淘沙区候任议员叶耀星今日联同砂水利灌溉局（DID）官员，前往合记路视察，针对当地频频发生积水及闪电水灾的问题展开调查。
-
-此次视察主要涉及合记路第6巷与第7巷交界处，以及第9巷。当地居民此前多次反映，有关路段排水不畅，每逢豪雨便出现积水问题。
-
-视察期间，叶耀星与水利灌溉局官员检查当地现有的排水设施，并了解阻碍水流的因素。
-
-叶耀星随后正式要求水利灌溉局拟定一份全面的初步评估报告，详细分析闪电水灾的根本原因、提出工程改善方案，并估算所需拨款。
-
-他指出，每逢豪雨，合记路居民便饱受积水及闪电水灾困扰，不仅影响日常生活，也构成安全隐患。
-
-“通过水利灌溉局技术人员的实地勘察，我们能够更准确地找出排水受阻的原因。”
-
-叶耀星表示，他已要求水利灌溉局尽快提交初步调查结果、改善工程方案及费用估算。
-
-“待技术报告出炉后，我将与相关单位密切合作，争取所需拨款，以有效解决有关问题。”
-
-他也重申，将持续关注哥打圣淘沙选区内的基础设施及排水问题，确保居民反映的问题获得实际行动与妥善处理。
-
-
----
-### 【空军运毒案】主嫌押回国 延扣6天助查
-
-*2026-12-17 10:53｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.56.10-PM.jpeg&q=75"></div>
-
-（吉隆坡17日讯）备受瞩目空军资产走私毒品案中的主要嫌犯，德维乌丁已被押返我国，并从今天起延扣6天，以协助警方进一步调查。
-
-今年47岁的德维乌丁，今早8时15分从印尼抵达吉隆坡国际机场，随后被武吉阿曼毒品罪案调查部人员严密押送，带往莎阿南推事庭面控。
-
-据了解，德维乌丁早前从沙巴斗湖乘船潜逃至印尼，最终在马印警方情报共享下，于12月9日在印尼北加里曼丹打拉根落网。
-
-武吉阿曼毒品罪案调查部总监拿督胡仙奥玛今日在吉隆坡国际机场第一航站楼召开记者会时指出，初步调查显示，德维乌丁并非幕后主谋，而是集团左右手，他的落网也让警方锁定了另外3名核心人物。
-
-胡仙奥玛说，这3名在逃嫌犯包括被视为集团总头目的“迈克”，以及他在沙砂左右手，即哈里依拉万（Hari Irawan）和来自砂绰号“老虎”的Thomas Then Soon Chuan。
-
-
----
-### 济兴善社迎创社2周年 三庆大典传递慈善温情
-
-*2026-12-17 10:00｜Jeeridyne*
-
-（古晋17日讯）秉持“悲天悯人，崇德行善”精神，古晋德教会济兴善社将于2027年1月9日举办创社两周年庆典，并举行祭祀祈福、中医赠医施药及福利慈善布施三庆大典，以实际行动传递关爱，造福有需要的民众。
-
-在社长陈瑞兴领导下，济兴善社目前正积极展开各项筹备工作，并广邀社会贤达及热心公益人士参与，共同推动社区慈善事业。
-
-济兴善社宣教兼赠医施药筹委陈中兴今日分别礼貌拜会古晋北市行政委员薛华东及甲必丹拿督刘思乐，并移交庆典嘉宾请柬。
-
-值得一提的是，届时将邀请由台湾许国模医师率领的安康国际中医团队，携手本地医师为有需要民众提供免费中医服务，弘扬医者仁心精神。
-
-此外，有关活动也获得中发药业集团（TH Group）赞助“脱苦宝消炎镇痛风湿膏”（NEOBUN）药贴，并将于活动当天免费派发给有需要民众。
-
-薛华东与刘思乐也对济兴善社创社近两年来积极推广德教文化、关怀弱势群体，以及深入社区和甘榜举办中医义诊活动的善举给予肯定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-4.19.13-PM.jpeg&q=75" alt="济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。"></div><p align="center"><em>济兴善社宣教兼赠医施药筹委陈中兴（左）移交庆典请柬予古晋北市行政委员薛华东。</em></p>
-
-
----
-### 108 pikap bawa bantuan makanan serta pasukan perubatan ke pedalaman Baram
-
-*2026-12-17 14:05｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-17T214659.296.png&q=75"></div>
-
-BINTULU, 17 Dis: Sebanyak 108 kenderaan pacuan empat roda dari Sarawak, Sabah dan Brunei akan membawa bantuan makanan serta pasukan perubatan ke Long Aton, Ulu Tinjar, Baram, esok.
-
-Ahli Dewan Undangan Negeri (ADUN) Tanjong Batu, Johnny Pang Leong Ming berkata, misi menerusi Konvoi Amal Tanpa Sempadan Ke-13 itu bertujuan membantu penduduk pedalaman yang berdepan kesukaran mendapatkan bekalan keperluan asas dan perkhidmatan kesihatan.
-
-“Matlamat mereka adalah untuk membantu golongan rentan di kawasan pedalaman. Sebab itulah mereka membawa doktor daripada badan kebajikan serta menyediakan banyak bekalan makanan,” katanya ketika ditemui selepas majlis pelepasan konvoi itu di sini, hari ini.
-
-Konvoi yang dijadualkan memulakan perjalanan pada jam 6 pagi esok membawa 300 kilogram beras serta pelbagai barangan keperluan harian untuk diagihkan kepada penduduk.
-
-Pasukan perubatan Jabatan Kesihatan Negeri Sarawak turut menyertai misi itu bagi menyediakan pemeriksaan dan rawatan kesihatan percuma.
-
-Pang berkata, penduduk di kawasan berkenaan perlu menempuh perjalanan kira-kira tiga jam menaiki perahu panjang untuk mendapatkan rawatan perubatan.
-
-Katanya, keadaan jalan yang kurang memuaskan turut menyukarkan usaha membawa bekalan bantuan ke kawasan itu sehingga memerlukan penggunaan kenderaan pacuan empat roda.
-
-Beliau turut mengingatkan peserta supaya mengutamakan keselamatan dan mematuhi arahan ketua konvoi sepanjang perjalanan yang dijangka mengambil masa beberapa hari.
-
-Misi tahunan itu dilaksanakan dengan kerjasama Hope Place Kuching, Kelab 4×4 Bintulu dan Jabatan Kesihatan Negeri Sarawak.
-
-Pang berharap lebih banyak pertubuhan bukan kerajaan (NGO), syarikat swasta dan individu tampil menghulurkan bantuan bagi menjayakan misi seumpama itu.
-
-“Saya berharap lebih banyak NGO tampil membantu. Kumpulan ini terdiri daripada individu yang prihatin dan mempunyai inisiatif yang baik untuk membantu masyarakat,” katanya.
-
-
----
-### 3大马男曼谷涉毒落网 泰警起获148公斤冰毒
-
-*2026-12-17 11:18｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FTB_Polis-Thailand-Rampas-Syabu_SINAR-HARIAN.webp&q=75"></div>
-
-（曼谷17日讯）泰国警方在曼谷展开扫毒行动，逮捕3名马来西亚籍男子，并起获重达148公斤冰毒及其他涉案资产，总值估计达1900万泰铢（约230万令吉）。
-
-曼谷大都会警察局周三在官方网站发布文告指出，3名嫌犯年龄介于25岁至45岁。警方早前接获公众举报，指一批外籍男子行迹可疑，随后展开调查，并于本月13日在曼谷廊曼区将3人逮捕。
-
-警方经过一番监视后，发现这批男子经常在夜间将大型且沉重包裹，从租赁车辆搬入一处住所。
-
-“本月10日，警方进一步监视时发现，嫌犯使用另一辆租赁车辆，将大批包裹搬入有关住所。”
-
-警方随后于本月13日展开突击行动，在有关住所厨房柜台下方搜出148包冰毒，总重量约148公斤。
-
-警方也在行动中扣押两辆运动型多用途汽车（SUV）及5部手机。据悉，3名嫌犯在通译员协助下接受警方盘问时，已作出供述。
-
-经查证，3名嫌犯均为马来西亚公民，并于本月初持旅游签证入境泰国。
-
-曼谷大都会警察局指出，经与马来西亚执法单位核实，发现其中一名嫌犯曾涉及4宗刑事案件，另一名嫌犯则有多达22宗刑事案件记录，其中包括11宗毒品相关案件及1宗枪械相关案件。
-
-目前，3名嫌犯连同所有起获证物，已移交调查人员作进一步处理。
-
-泰国警方正持续深入调查，以追查该贩毒网络的其他涉案成员。
 
 
 ---
@@ -360,30 +386,6 @@ Pang berharap lebih banyak pertubuhan bukan kerajaan (NGO), syarikat swasta dan 
 
 
 ---
-### 砂盟暂不急结盟 卡林：大选后再评估
-
-*2026-12-17 10:11｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-21-2.png&q=75"></div>
-
-（古晋17日讯）砂土保党宣传主任拿督斯里阿都卡林表示，砂盟目前不倾向于支持西马任何政治阵营，而是将视第16届全国大选前的政治局势发展，再评估未来政治合作方向。
-
-他指出，砂盟预计会在第16届全国大选成绩出炉后，才敲定是否与其他政党建立新政治合作关系，不过他也不排除在国会解散前后出现新变数。
-
-“政治局势瞬息万变，我们会在适当时候再作评估，目前，西马各政党之间已形成多个不同政治联盟。”
-
-阿都卡林今日在古晋婆罗洲文化博物馆出席砂博物馆局美好价值观文化活动后，召开记者会时，如是表示。
-
-他说，砂盟无意卷入西马政治阵营之间的角力，包括希盟与国盟；相反地，他认为砂沙将在第16届全国大选后，继续扮演维护联邦政府稳定的重要角色。
-
-同时，阿都卡林也感谢公正党、国阵、国盟、伊斯兰党及诚信党在第13届砂选举中没有上阵，展现政治上的友好精神与尊重。
-
-“我们很可能明年又会迎来一场选举，既然他们在砂选举时没有干预我们，希望这种做法能延续到全国大选，不要再来干预，让砂人民自己决定自己的命运。”
-
-他希望有关政党在第16届全国大选时，继续保持这种做法，让砂人民有空间自主决定自己的政治方向与未来。
-
-
----
 ### 砂盟挺团结政府至任满 卡林：未来合作待国选后定
 
 *2026-12-17 09:50｜Jeeridyne*
@@ -401,29 +403,3 @@ Pang berharap lebih banyak pertubuhan bukan kerajaan (NGO), syarikat swasta dan 
 阿都卡林今日在古晋婆罗洲文化博物馆出席砂博物馆局美好价值观文化活动后，，在记者会上回应通讯部长兼昌明政府发言人拿督斯里法米早前针对砂盟支持团结政府所发表的声明时，如是表示。
 
 他强调，维持联邦层面的政治与行政稳定，不仅是增强投资者信心的重要因素，也有助于营造良好投资环境，为国家经济持续增长及长远发展创造有利条件。
-
-
----
-### 砂新内阁料迎人事变动 完整名单最迟28日揭晓
-
-*2026-12-17 09:42｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-23-2.png&q=75"></div>
-
-（古晋17日讯）砂新内阁料将迎来人事调整，部分部门名称也可能有所更动，完整内阁名单预计最迟于本月28日公布。
-
-不过，砂土保党宣传主任拿督斯里阿都卡林强调，目前在社交媒体上流传的新内阁名单及职务安排，并非由砂总理阿邦佐哈里正式公布的名单。
-
-“由于砂总理尚未正式公布新内阁阵容，因此现阶段我不便对网上流传的各种人事安排作出评论。”
-
-他透露，阿邦佐哈里目前正专注于筹组新内阁，砂副总理宣誓就职仪式预计于12月18日举行，而内阁部长则预计于本月28日宣誓就职。
-
-同时，他认为，除了内阁成员的人事调整，适时更动部分部门名称，也有助于为砂行政团队注入新活力。
-
-“当然，内阁成员及部门名称都会有所调整。如果一个部门沿用相同名称长达10年，或许会少了一些新鲜感，因此，我们需要适时作出改变，为内阁增添新意。”
-
-阿都卡林今日在古晋婆罗洲文化博物馆出席砂博物馆局美好价值观文化活动后，在记者会上如是表示。
-
-至于他本人及所属部门的两名副部长能否在新内阁中留任，阿都卡林表示，一切将交由砂总理决定，并尊重其人事安排。
-
-他也强调，无论自己是否获得重新委任，或继续担任内阁成员，他都将一如既往地支持阿邦佐哈里领导。

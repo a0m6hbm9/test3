@@ -1,3 +1,49 @@
+### 阿米鲁丁促加强执法 取缔无认证鸡只屠宰场
+
+*2026-12-18 08:10｜Suhaila Shahrul Annuar*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc979b0b670cdcb0cfd61d43d92648da0.jpg&q=75" alt="阿米鲁丁促加强执法 取缔无认证鸡只屠宰场"></div><p align="center"><em>阿米鲁丁促加强执法 取缔无认证鸡只屠宰场</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F50134bc9cc4fcc7f93958b3a8d9700d9.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb53b2151652c2c6e2958c7fcb5cb20c6.jpg&q=75"></div>
+
+（沙白安南18日讯）雪兰莪州大臣阿米鲁丁促请当局加强执法，严厉取缔没有获得认证及资格的屠宰场，确保业者遵守既定条例。
+
+阿米鲁丁指出，遵守相关规定不仅涉及商业盈利，也关系到宗教教义，以及穆斯林消费者的权益。
+
+他赞扬雪州伊斯兰宗教局（JAIS）采取行动，并呼吁各单位加强合作，对违规业者采取更严厉措施。
+
+“我也呼吁所有食品经营者，尤其是涉及鸡只等动物屠宰的业者，必须申请执照，并聘用具备认证资格的屠宰员。
+
+“这不仅是商业盈亏的问题，也涉及穆斯林的宗教教义，而当地大部分穆斯林都从有关地区获取鸡肉供应。”
+
+阿米鲁丁今日巡视沙白安南县应对大涨潮现象的准备工作后，接受媒体访问时这么表示。
+
+他认为，当局应更频密地展开提醒及执法行动，确保所有业者遵守既定规定。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1e41b0bfec1f71014171a07d16db93ce.jpg&q=75"></div>
+
+其中包括一家位于蒲种的屠宰场，该场所于今年10月 遭突击检查 ，当时怀疑其屠宰程序不符合伊斯兰教法。
+
+调查发现，鸡只在遭受超过允许电压的电击、死亡后才被屠宰。
+
+此外，雪州伊斯兰宗教局与莎阿南市政厅（MBSA）及国内贸易及生活成本部雪州分局（KPDN） 展开联合执法行动 后，另有4家没有获得认证及资格的鸡只屠宰场被勒令立即停业。
+
+所有涉事场所也因违反2007年莎阿南市政厅食品场所执照小条例而接获罚单，执法人员同时充公相关物品。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4305656f5004cb74b1b8b1963d996698.jpg&q=75" alt="理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度"></div><p align="center"><em>理解雪苏丹担忧贪污问题 阿米鲁丁：州政府对调查持开放态度</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F99979136b73a735a25cff30786f73510.jpg&q=75" alt="“别等损坏才处理” 阿米鲁丁促JKR按数据定期维修"></div><p align="center"><em>“别等损坏才处理” 阿米鲁丁促JKR按数据定期维修</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0546ae2dfa56e7b3bf847482e9b60aa5.jpg&q=75" alt="NADMA与各机构紧密合作 强化天气雷达监测系统"></div><p align="center"><em>NADMA与各机构紧密合作 强化天气雷达监测系统</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fe35fe66f0be78203fad9a1aa22eeb644.jpg&q=75" alt="阿米鲁丁：人民比政治重要 雪州全力投入救灾"></div><p align="center"><em>阿米鲁丁：人民比政治重要 雪州全力投入救灾</em></p>
+
+標籤：雪州大臣、阿米鲁丁、宰鸡场
+
+
+---
 ### 网络营运商与企业受促加强合作 MCMC：加快工业领域采用5G
 
 *2026-12-18 07:50｜马新社*
@@ -78,7 +124,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F10%2Fc9a41b83371c6f9b4afffcd69769e307.jpg&q=75" alt="新一波大涨潮周日来袭！ 水位最高5.3米.居民受促警惕"></div><p align="center"><em>新一波大涨潮周日来袭！ 水位最高5.3米.居民受促警惕</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F41dd5045da8a5fa3359468eb70d07286.jpg&q=75" alt="雪州保健卡受惠者 可在Selgate专科医院就诊"></div><p align="center"><em>雪州保健卡受惠者 可在Selgate专科医院就诊</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc979b0b670cdcb0cfd61d43d92648da0.jpg&q=75" alt="阿米鲁丁促加强执法 取缔无认证鸡只屠宰场"></div><p align="center"><em>阿米鲁丁促加强执法 取缔无认证鸡只屠宰场</em></p>
 
 標籤：阿米鲁丁、大涨潮、沿海
 
@@ -241,8 +287,6 @@ TNG数码今日重申，将维持原有决定，从2027年1月1日起，对TNG�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F41dd5045da8a5fa3359468eb70d07286.jpg&q=75" alt="雪州保健卡受惠者 可在Selgate专科医院就诊"></div><p align="center"><em>雪州保健卡受惠者 可在Selgate专科医院就诊</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F11%2F9fd79f06be931c9930a913c3b08d01ca.jpg&q=75" alt="鹅唛乌冷地质公园保住国家级地位 迈向2028年申遗目标"></div><p align="center"><em>鹅唛乌冷地质公园保住国家级地位 迈向2028年申遗目标</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F72bb86c01c867629b5ebe34adef09046.jpg&q=75" alt="网民促地方政府主动处理投诉 勿等大臣亲自介入才行动"></div><p align="center"><em>网民促地方政府主动处理投诉 勿等大臣亲自介入才行动</em></p>
 
 標籤：阿米鲁丁、大涨潮、沙白安南
 
@@ -1382,7 +1426,7 @@ MPAJ吁关注骨痛热症 及早行动防患未然
 
 实达阿南山坡土崩区已铺设帆布 防范二次坍塌
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa290695d999910b258865d1dfc166f81.jpg&q=65" alt="实达阿南山坡土崩区已铺设帆布 防范二次坍塌"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa290695d999910b258865d1dfc166f81.jpg&q=60" alt="实达阿南山坡土崩区已铺设帆布 防范二次坍塌"></div>
 
 实达阿南土崩区铺防水帆布防再崩塌 市厅促地主修复斜坡
 
@@ -1691,44 +1735,6 @@ PA24+倡议于11月24日推介，可同步处理上述4类申请。八打灵再�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd97d29da5b633fd9769fc6f0d325d9ce.jpg&q=75" alt="雪州收紧发展项目审批 黄瑞林：全面检视已批项目"></div><p align="center"><em>雪州收紧发展项目审批 黄瑞林：全面检视已批项目</em></p>
 
 標籤：PA24 Plu、发展项目、八打灵再也市政厅
-
-
----
-### 治水防灾双管齐下 MBPJ开发灾害监测仪表板
-
-*2026-12-17 09:20｜Adam Azman*
-
-八打灵再也市政厅开发灾难监控仪表板，强化水灾倒树等防灾准备，水灾热点从超过68个减至34个。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbe4f93bf13ab683b568a9fb0c68d6b65.jpg&q=75" alt="治水防灾双管齐下 MBPJ开发灾害监测仪表板"></div><p align="center"><em>治水防灾双管齐下 MBPJ开发灾害监测仪表板</em></p>
-
-（莎阿南17日讯）八打灵再也市政厅（MBPJ）正开发灾难监控仪表板，以强化对水灾、倒树、山坡崩塌、酷热天气、制水及干旱等情况的防灾准备与风险管理。
-
-八打灵再也副市长莎丽娜指出，该仪表板由市政厅规划组开发，并由5名官员负责监督灾难相关事务及维护详细清单，为制定预防措施提供依据。
-
-她今天出席 “PA24 Plus” 倡议 下的发展蓝图批文移交仪式后表示，以水灾为例，负责官员须监控蓄水池的清淤工作是否完成，并鉴定需要提升的排水系统。
-
-监控工作也将涵盖倒树高风险区，包括确认事故频发地点，以及分析涉及的树木种类。
-
-莎丽娜说，这些资料将协助市政厅制定短期及长期预防措施，包括安排树木维护与修剪工作。
-
-与此同时，她透露，市政厅已推行15项大型治水工程，已确认的水灾热点也从以往超过68个减至34个。
-
-她指出，目前仍有11个地点属于水灾风险最严重的地区，因此市政厅将继续落实短期及长期缓解措施，包括采用现场滞洪（OSD）系统。
-
-莎丽娜表示，市政厅也已在现场滞洪设施安装警报器，可提前约1小时发出预警，让居民在严重水灾来临前做好准备。
-
-她补充，市政厅落实的预防措施有助缓解水灾问题。由排水问题及附近建筑工程引发的闪电水灾，通常会在雨停后迅速消退。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F160a6111caf82afc8ed321fd744eaca8.jpg&q=75" alt="雪州不另设天灾机构 阿米鲁丁：强化现有防洪小组"></div><p align="center"><em>雪州不另设天灾机构 阿米鲁丁：强化现有防洪小组</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F2e05350fab81b57d0ac03e6f26ecb6a8.jpg&q=70" alt="防洪不能只靠工程 专家促大马加强防灾投资"></div><p align="center"><em>防洪不能只靠工程 专家促大马加强防灾投资</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F10%2F28a84bcd223a9281ced19d326eb6f65e.jpg&q=75" alt="启动最高防灾准备迎接新一波涨潮 纳兹旺：逾千临时疏散中心待命"></div><p align="center"><em>启动最高防灾准备迎接新一波涨潮 纳兹旺：逾千临时疏散中心待命</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2f88e83d9f60379534d3346d595abdff.jpg&q=75" alt="灵市政厅审批90天缩至24小时 莎丽娜：避免业主放弃守法"></div><p align="center"><em>灵市政厅审批90天缩至24小时 莎丽娜：避免业主放弃守法</em></p>
-
-標籤：八打灵再也市政厅、水灾、防灾、灾难监控仪表板
 
 
 ---

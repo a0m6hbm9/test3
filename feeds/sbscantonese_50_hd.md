@@ -1,3 +1,11 @@
+### SBS晚間新聞 (2026 年 12 月 18 日)
+
+*2026-12-18 18:58*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【AI網絡攻擊第二波】零破綻電郵與仿聲騙案將急增？
 
 *2026-12-18 16:10*
@@ -387,11 +395,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-14 11:42*
 
 受網絡攻擊影響，供應鏈受阻。澳洲多間超級市場上周貨架空空如也，部份商品供應短缺，消費者未能買到所需貨品。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞（2026 年 12 月 14 日）
-
-*2026-12-14 11:15*
-
-2026 年 12 月 14 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

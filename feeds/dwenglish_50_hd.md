@@ -1,3 +1,13 @@
+### Germany news: States weigh legal grounds for AfD ban
+
+*2026-12-18 08:08*
+
+Germany's federal states are set to vote on a review of grounds for banning the far-right AfD. Meanwhile, lawmakers have approved compulsory training for military reservists. Follow DW for the latest.
+
+標籤：News
+
+
+---
 ### A reset of diplomatic ties between the EU and the AES?
 
 *2026-12-18 06:39*
@@ -483,15 +493,5 @@ Harakat Ashab al-Yamin al-Islamiya, or HAYI, has been linked to acts of arson, b
 *2026-12-13 06:48*
 
 Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down as Russia's attacks continue. What does this mean for the city's residents?
-
-標籤：World
-
-
----
-### Serbia: Is the Balkans' arms powerhouse in trouble?
-
-*2026-12-12 19:03*
-
-The deadly blasts at an explosives plant near Belgrade have shaken Serbia's defense industry, the largest in the Western Balkans. How important is the sector at home and abroad?
 
 標籤：World

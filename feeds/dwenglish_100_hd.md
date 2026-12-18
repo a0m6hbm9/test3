@@ -1,3 +1,13 @@
+### Germany news: States weigh legal grounds for AfD ban
+
+*2026-12-18 08:08*
+
+Germany's federal states are set to vote on a review of grounds for banning the far-right AfD. Meanwhile, lawmakers have approved compulsory training for military reservists. Follow DW for the latest.
+
+標籤：News
+
+
+---
 ### A reset of diplomatic ties between the EU and the AES?
 
 *2026-12-18 06:39*
@@ -985,13 +995,3 @@ Six months before the tournament in Brazil, the German women's football authorit
 Russia's sports minister has warned that Munich's Olympic bid could be annulled if Russia is excluded from next year's Ice Hockey World Championship in Germany. The IOC has declined to back the claim.
 
 標籤：Sports
-
-
----
-### Ford's long history of car production in Germany comes to an end
-
-*2026-12-02 15:17*
-
-US automaker Ford built cars in Cologne for nearly 100 years. By June 2028, that will end and Ford will no longer build any cars in Germany. It marks the end of an era and serves as a wake-up call.
-
-標籤：Business

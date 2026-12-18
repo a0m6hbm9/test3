@@ -1,3 +1,63 @@
+### IShowSpeed livestreams HK on second Asian tour
+
+*2026-12-18 16:06*
+
+added by RTHK
+
+IShowSpeed livestreams HK on second Asian tour
+
+2026-12-18 HKT 16:06
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882039_1_20261218144315.jpg&q=75" alt="IShowSpeed clambers on the bow of the Aqua Luna. Freeze frame courtesy of his livestream"></div>
+
+IShowSpeed clambers on the bow of the Aqua Luna. Freeze frame courtesy of his livestream
+
+American YouTube star and streamer IShowSpeed arrived in Hong Kong on Friday as part of his second Asian tour. The 21-year-old, whose real name is Darren Watkins Jr, began his livestream around noon in Central, meeting fans as he made his way through the city. On the way to Central Pier, he played Beyblades and rode bikes with locals. Some fans were ecstatic to see their idol, including students who chased IShowSpeed to give him gifts. Before boarding the Aqua Luna, the iconic boat with red sails, he performed a deity-worshipping ritual in keeping with local customs. He went on to ride the city’s sightseeing bus, play rugby with the SAR team, and visit Kowloon Walled City Park, where he signed autographs and took photos with fans. With more than 63 million YouTube subscribers, IShowSpeed is making his second visit to Hong Kong after a first last April. His nearly 10-hour livestream last year took him across Hong Kong Island and Kowloon, with stops at iconic spots including Ocean Park and Temple Street Night Market.
+
+Edited by Tony Sabine
+
+
+---
+### 'Only 20pc of HK firms meet cybersecurity standards'
+
+*2026-12-18 16:02*
+
+added by RTHK
+
+'Only 20pc of HK firms meet cybersecurity standards'
+
+2026-12-18 HKT 16:02
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882044_1_20261218160235.jpg&q=75" alt="Hong Kong Productivity Council executive director Edmond Lai urged local businesses to strengthen their cybersecurity governance. Photo: RTHK"></div>
+
+Hong Kong Productivity Council executive director Edmond Lai urged local businesses to strengthen their cybersecurity governance. Photo: RTHK
+
+Results of a recently conducted survey found that while nearly two-thirds of Hong Kong enterprises use at least two types of third-party IT and cloud services, only 20 percent meet basic security governance standards. The study, carried out by the Hong Kong Productivity Council and released on Friday, polled 574 local companies during the second half of the year. The council's executive director, Edmond Lai, said only a fifth of the surveyed firms reached a passing level, urging businesses to bolster their defences immediately. “We have seen recent cases that because one service provider are being used by many different clients of the same industry,” he said “When they are being impacted, we see that multiple organisations in Hong Kong are facing the issue of their services being affected, or more importantly, or urgently, the privacy data being breached.” He noted that slow response times from service providers often leave clients unaware that their systems have been compromised. Lai urged businesses to collect only necessary personal data and delete it once used, warning that retaining redundant information adds both operational burdens and costs. He also welcomed the recent overhaul of the Personal Data (Privacy) Ordinance as a major step forward that would improve the city's overall cybersecurity landscape. “It can help the companies to really think about what kind of data they really need to collect, and how long do they really need to keep it,” he said, citing examples of companies keeping the information of people who had already deceased. “Hopefully with this enhancement of laws, it can force a lot of the organisations to really improve in this aspect,” he added. The ordinance amendments include mandatory reporting in the case of a breach within 48 hours, direct regulation of data processors and administrative fines of up to HK$8 million. Lai stressed that companies must adopt a new mindset and bear full responsibility for safeguarding the personal data entrusted to them by clients.
+
+Edited by Tony Sabine
+
+
+---
+### Banks take association, clearing websites offline
+
+*2026-12-18 15:50*
+
+added by RTHK
+
+Banks take association, clearing websites offline
+
+2026-12-18 HKT 15:50
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882042_1_20261218150135.jpg&q=75" alt="The Hong Kong Association of Banks says it immediately suspended services on its website after detecting abnormal activity. File photo: RTHK"></div>
+
+The Hong Kong Association of Banks says it immediately suspended services on its website after detecting abnormal activity. File photo: RTHK
+
+The Hong Kong Association of Banks on Friday said it had detected abnormal activity on its website and immediately suspended the site's service and is taking additional security measures so it can resume operations as soon as possible. The association apologised for the inconvenience caused, and said the public could check the Hong Kong interbank offered rates on the website of the Treasury Markets Association. Separately, Hong Kong Interbank Clearing Limited said its public website had resumed normal operations and that other services, including its interbank clearing and settlement systems, were not affected. The company said it had temporarily suspended its public website's services as a precautionary arrangement because of cybersecurity considerations.
+
+Edited by Tony Sabine
+
+
+---
 ### Court fight looms as Trump races for project approvals
 
 *2026-12-18 15:29*
@@ -424,7 +484,7 @@ US commerce chief shifts blame over Nvidia chip sales
 
 US Commerce Secretary Howard Lutnick pushed back against senators who accused him of being lax on national security. Photo: Reuters
 
-US Commerce Secretary Howard Lutnick insisted in combative testimony on Thursday that it was not his job to block Singapore-based Megaspeed from buying Nvidia's advanced artificial intelligence chips, defending himself before the Senate Banking Committee in a widening national security probe . A defiant Lutnick stood by his department's handling of Nvidia's exports and fought with senators questioning whether his family has profited from the lucrative chip sales. Under sharp questioning from Republican and Democratic senators, he repeatedly refused to take responsibility for the US Commerce Department's lag in restricting sales to Megaspeed, which was under scrutiny for allegedly diverting chips to China. A former Megaspeed executive, Alice Huang, is alleged to have ties to Chinese intelligence by some US officials and was having an affair with Nvidia CEO Jensen Huang. Beijing denies the allegations that Huang is an intelligence asset. "It’s not the secretary of commerce's job,” Lutnick said. Lutnick dismissed senators' concerns over his family's finances as “fake news” and shifted blame for the delay in blocking Megaspeed to a process that involved multiple government agencies. Pressed about US Treasury Secretary Scott Bessent’s suggestion that it was Lutnick who was stalling the Megaspeed ban, the commerce secretary denied he was the one slow-walking it. “Completely wrong," he said. "I was not the holdup.” Frustrated senators, Republicans and Democrats, appeared floored by the secretary's testimony during more than three hours of blistering questioning. Some questioned why he was still in the job. Lutnick did seem to win over one key viewer. “I thought he comported himself from what I’m hearing,” Trump said during a call-in interview with Maria Bartiromo at the America Business Forum. “He did very well today," Trump said. "And, you know, he knew his business.” Lutnick told the senators that he expected Alice Huang and an associate, Kang Wei, will be indicted “very soon” by the US Department of Justice. Attorney General Todd Blanche said later he had no knowledge of any imminent indictment. Alice Huang has not publicly commented on the matter, and Megaspeed has said she left the company last year. Beijing has rebutted claims that she was a spy, calling the allegation “unsubstantiated” and “nothing but smears against China.” The hearing was the latest in swiftly unfolding congressional probes into shipments of advanced US chips that are fuelling the AI race. The committee on Thursday requested public testimony from several members of the Nvidia board of directors, including Chairman Harvey C Jones, and transcribed interviews with others. Lutnick, a close Trump ally who was appearing under oath and threat of subpoena from the committee, drew on his past as the head of investment firm Cantor Fitzgerald. “I will not sit quietly while I’m called soft on national security. I won’t do it now. I won’t do it ever,” he said. Lutnick denies delaying a chip rule to benefit his family When Senator Elizabeth Warren, the top Democrat on the panel, asked if Lutnick had delayed a Commerce Department rule restricting China’s ability to access US chips to protect his “family’s ability to get rich” off Nvidia’s sales, Lutnick shot back. “No, no, no. Stop quoting fake news,” he said. Lutnick insisted he isn’t discussing the Commerce Department with his sons, who now run Cantor Fitzgerald, the investment bank that is central to financing the chip business. “I’ve talked no Commerce business with my sons since I was confirmed ,” Lutnick said. The committee's Republican chairman, Sen. Tim Scott of South Carolina, opened the hearing by demanding that Trump's administration turn over all documents related to the department’s handling of Nvidia. “This committee has a keen interest in finding out what you learned, when you learned it,” he told Lutnick. “Documents, emails and texts – they all have good memories.” He closed by saying the panel wants to hear next from Bessent and US Trade Representative Jamieson Greer. (AP)
+US Commerce Secretary Howard Lutnick insisted in combative testimony on Thursday that it was not his job to block Singapore-based Megaspeed from buying Nvidia's advanced artificial intelligence chips, defending himself before the Senate Banking Committee in a widening national security probe. A defiant Lutnick stood by his department's handling of Nvidia's exports and fought with senators questioning whether his family has profited from the lucrative chip sales. Under sharp questioning from Republican and Democratic senators, he repeatedly refused to take responsibility for the US Commerce Department's lag in restricting sales to Megaspeed, which was under scrutiny for allegedly diverting chips to China. A former Megaspeed executive, Alice Huang, is alleged to have ties to Chinese intelligence by some US officials and was having an affair with Nvidia CEO Jensen Huang. Beijing denies the allegations that Huang is an intelligence asset. "It’s not the secretary of commerce's job,” Lutnick said. Lutnick dismissed senators' concerns over his family's finances as “fake news” and shifted blame for the delay in blocking Megaspeed to a process that involved multiple government agencies. Pressed about US Treasury Secretary Scott Bessent’s suggestion that it was Lutnick who was stalling the Megaspeed ban, the commerce secretary denied he was the one slow-walking it. “Completely wrong," he said. "I was not the holdup.” Frustrated senators, Republicans and Democrats, appeared floored by the secretary's testimony during more than three hours of blistering questioning. Some questioned why he was still in the job. Lutnick did seem to win over one key viewer. “I thought he comported himself from what I’m hearing,” Trump said during a call-in interview with Maria Bartiromo at the America Business Forum. “He did very well today," Trump said. "And, you know, he knew his business.” Lutnick told the senators that he expected Alice Huang and an associate, Kang Wei, will be indicted “very soon” by the US Department of Justice. Attorney General Todd Blanche said later he had no knowledge of any imminent indictment. Alice Huang has not publicly commented on the matter, and Megaspeed has said she left the company last year. Beijing has rebutted claims that she was a spy, calling the allegation “unsubstantiated” and “nothing but smears against China.” The hearing was the latest in swiftly unfolding congressional probes into shipments of advanced US chips that are fuelling the AI race. The committee on Thursday requested public testimony from several members of the Nvidia board of directors, including Chairman Harvey C Jones, and transcribed interviews with others. Lutnick, a close Trump ally who was appearing under oath and threat of subpoena from the committee, drew on his past as the head of investment firm Cantor Fitzgerald. “I will not sit quietly while I’m called soft on national security. I won’t do it now. I won’t do it ever,” he said. Lutnick denies delaying a chip rule to benefit his family When Senator Elizabeth Warren, the top Democrat on the panel, asked if Lutnick had delayed a Commerce Department rule restricting China’s ability to access US chips to protect his “family’s ability to get rich” off Nvidia’s sales, Lutnick shot back. “No, no, no. Stop quoting fake news,” he said. Lutnick insisted he isn’t discussing the Commerce Department with his sons, who now run Cantor Fitzgerald, the investment bank that is central to financing the chip business. “I’ve talked no Commerce business with my sons since I was confirmed,” Lutnick said. The committee's Republican chairman, Senator Tim Scott of South Carolina, opened the hearing by demanding that Trump's administration turn over all documents related to the department’s handling of Nvidia. “This committee has a keen interest in finding out what you learned, when you learned it,” he told Lutnick. “Documents, emails and texts – they all have good memories.” He closed by saying the panel wants to hear next from Bessent and US Trade Representative Jamieson Greer. (AP)
 
 Edited by Cecil Wong
 
@@ -1939,63 +1999,3 @@ An online photo shows a school laying out in a message to readers the reasons th
 An online electronic learning and school administration platform used by institutions and parents has suffered abnormal connectivity problems, with some campuses issuing notices to say the system is having issues on Tuesday. Some parents who tried to log in on Tuesday morning were unable to do so, getting instead screen messages stating that the server could not be connected and to try again later. One school posted a notice on its website saying the eClass system had a security problem. The notice said a malicious attack was found on Monday and that, after further investigation and a risk assessment, more time was needed for security checks and related work in order to safeguard school systems and data. The school said it would switch to paper-based roll calls instead of using the system. Other schools also told parents that the system was down and would be suspended for the whole of Tuesday. In response, the Education Bureau said it was highly concerned about the outage, saying it had immediately reached out to the software developer to find out the latest progress. It also urged the supplier to carry out a thorough and full investigation of the security loopholes and to report to as well as seek help from government departments immediately when necessary. The platform is a commercial service provided by a private organisation that is procured and used by schools according to their own needs, it said. The bureau said it is maintaining close communication with schools, reminding them to take urgent measures to plug security loopholes and to activate school-based contingency mechanisms, flexibly using other channels to keep in touch with parents and handle daily school affairs, and to make flexible arrangements where necessary.
 
 Edited by Edmond Fong
-
-
----
-### Xi meets leaders of UK, France on G20 sidelines
-
-*2026-12-15 13:27｜Edmond Fong*
-
-added by RTHK
-
-Xi meets leaders of UK, France on G20 sidelines
-
-2026-12-15 HKT 13:27
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881594_1_20261215132725.jpg&q=75" alt="President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters"></div>
-
-President Xi Jinping told UK Prime Minister Andy Burnham that China and Britain should enhance strategic communication on major issues concerning world peace and stability. Photo: Reuters
-
-President Xi Jinping on Monday held talks with the leaders of Britain and France on the sidelines of the G20 summit in Florida, highlighting stronger cooperation. In his meeting with British Prime Minister Andy Burnham, Xi said China and the UK should deepen trade and investment cooperation in areas including finance, biomedicine, new energy and artificial intelligence. The president said mutual respect is the cornerstone of positive interaction among major countries, and that historical experience shows that advancing mutually beneficial cooperation between the two nations based on mutual respect best serves their common interests, according to Xinhua News Agency. Xi also said the international situation is complex and volatile and global challenges keep emerging, so China and Britain – as permanent members of the UN Security Council – need to shoulder their responsibilities as major countries and enhance strategic communication on major issues concerning world peace and stability. Burnham said London attaches great importance to its relations with Beijing, and his country – which will assume the G20 presidency next year – looks forward to close coordination and cooperation. The two leaders also discussed the Ukraine crisis and other matters of mutual concern. Meanwhile, the UK government announced that Premier Li Qiang will visit Britain in January, the highest-level trip by a Chinese official in over a decade. Separately, Xi told French President Emmanuel Macron that China and France should jointly tackle global challenges such as AI governance, energy security and climate change. Xi also said China welcomes more French enterprises and products into the Chinese market, and supports enterprises of the two countries in tapping emerging cooperation potential in energy transition, green development, AI, quantum technology and the silver economy. He added that cultivating sound relations between China and the European Union benefits both sides and is vital to building an equal and orderly multipolar world and safeguarding world peace and stability. Macron, for his part, said France attaches great importance to its relations with China and will adhere to the one-China policy. (Xinhua and agencies)
-
-Edited by Tony Sabine
-
-
----
-### Parents urged to set clear screen-time limits for kids
-
-*2026-12-15 13:20*
-
-added by RTHK
-
-Parents urged to set clear screen-time limits for kids
-
-2026-12-15 HKT 13:20
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881590_1_20261215124708.jpg&q=75" alt="Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK"></div>
-
-Around 80 percent of secondary students and 40 percent of primary pupils have been found to spend over two hours a day on electronic devices. Photo: RTHK
-
-Health authorities are urging families to set clearer screen-time limits after a Department of Health report warned that prolonged use was associated with addiction, poor sleep and other health risks among schoolchildren. The findings come from the "Report of the Advisory Group on Health Effects of Screen and Social Media Use for Children and Adolescents", whose key results were released on Tuesday. The report found that about 80 percent of secondary students and 40 percent of primary students spend more than two hours a day on screens for entertainment. Separately, 2024 data showed that 10- to 14-year-olds average about 14 hours a week on online social activities, while 15- to 24-year-olds average about 20 hours. Chuang Shuk-kwan, convenor of the advisory group, said students with prolonged screen time have higher rates of obesity, shorter sleep duration and higher risks of smoking, drinking or substance abuse. "I think the trend of excessive use [of screens for] more than two hours [is] not only [a trend] in Hong Kong, [but also] it’s a global trend," she said. "We would like to alert the general public of this phenomenon and would try to help parents understand the situation and help their children." To help families manage device use, Chuang suggested that parents and carers draw up family agreements with adolescents on electronic screen use, increase non-screen parent-child activities, maintain balanced daily routines, provide guidance and support and lead by example. The department’s age-specific guidance says children under two should avoid all screen devices, while those aged two to five should be limited to a maximum of one hour per day. For children aged six to 18, recreational screen time should be limited to less than two hours per day. "I understand [that] many parents in Hong Kong are very busy, but I would like to draw their attention to the potential harm of this indiscriminate use of screen[s] for their children as a pacifier or as a background or [to] use them as a reward," she said. "This would potentially harm their children, so I would hope [for] them to try to use other activities [and] arrange other activities for them instead of using screen[s]." On social media, the department does not recommend that preschool children and primary school students use such platforms, nor does it recommend that parents register accounts for their children. Children should wait until they are mentally mature and possess the relevant knowledge, attitudes and skills before using social media, the department added.
-
-Edited by Tony Sabine
-
-
----
-### Cyberattack hits supply chain for Woolworths
-
-*2026-12-15 13:10*
-
-added by RTHK
-
-Cyberattack hits supply chain for Woolworths
-
-2026-12-15 HKT 13:10
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881591_1_20261215124958.jpg&q=75" alt="Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters"></div>
-
-Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters
-
-Australian supermarket giant Woolworths on Tuesday said it was facing disruption to supplies of meat, fruit, vegetables and milk following a major cyberattack affecting millions of customers. Shelves typically packed with fresh produce were bare at some of its branches in Sydney, with a sign blaming "criminal cyberattacks". Woolworths – one of Australia's largest supermarket chains – said last week that hackers had accessed a database containing 14 million customer records, potentially one of the largest breaches in the nation's history. The chain said customers' names, addresses and dates of birth had been accessed, among other data. Its physical stores are open but its online sales platform remained inaccessible as of Tuesday. The firm has said it was forced to shut down a number of its systems to protect customers, leading to the supply delays. "Our stores are currently experiencing gaps in supply of groceries," a spokesperson said. Shops in the state of Queensland and the southern city of Adelaide were most affected, they added. "We are also seeing gaps in the supply of fruit, vegetables and milk in the Sydney metropolitan area and greater Melbourne," they said. "We are working hard to get stock on shelves, but we recognise this is going to be an inconsistent experience for our customers over the next few days." The chain said earlier that meat supplies were also impacted. Woolworths controls 38 percent of grocery sales nationally and along with fellow supermarket giant Coles is one of Australia's largest employers. Other major firms have reported attacks recently, including hardware giant Bunnings, Australia Post and the National Australia Bank. (AFP)
-
-Edited by Tony Sabine

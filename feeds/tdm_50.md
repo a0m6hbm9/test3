@@ -134,11 +134,63 @@
 
 
 ---
+### 11月入境旅客348.7萬人次按年升4.2%
+
+*2026-12-18 16:15｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa93a1eb11ff18b31d85e89fe5be70776.jpg&q=75"></div>
+
+(澳門電台消息) 統計暨普查局公布，11月入境旅客按年升 4.2%至 348.7萬人次。其中，內地旅客 253.1萬人次，按年上升 5.6%，個人遊旅客增加 12.5%；國際旅客 27.1萬人次，按年減少 0.8%。
+
+1至 11月入境旅客共 3,949.2萬人次，按年升 8.2%；其中，國際旅客 247萬人次，按年上升 2.1%。期內整體旅客平均逗留時間 1日，按年減少 0.1日，留宿旅客的平均逗留時間維持 2.3日。(黃翠婷 李芬艷)
+
+
+---
+### 11月按年通脹1.49%
+
+*2026-12-18 16:10｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a31138adb663655853e107a71377234.jpg&q=75"></div>
+
+(澳門電台消息) 統計暨普查局公布，11月綜合消費物價指數按年上升 1.49%，按月上升 0.11%。
+
+其中，食物及非酒精飲品大類的價格指數按年升 1.17%，主要是外出用膳及外賣收費上揚；汽油售價調升亦帶動運輸大類錄得 5.78%的升幅，而煙酒則下跌1.22%。
+
+1至11月綜合消費物價平均指數，按年升 1.17%。 (李芬艷 雷翠雲)
+
+
+---
+### 環保局推辦公場所及餐飲場所減碳指引
+
+*2026-12-18 16:10｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb37e798e1d646d4348a8e3da12a3269c.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F737731bcf52cc8deb09d46dc9c0e9af0.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F96610892ba758e9d1f621f1cfb4ee01f.jpg&q=40"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3e7a91c67dc7b416272ad20058d19c9e.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F494a17dd786130822a3bd7e1435226c1.jpg&q=35"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F21a373f7c2c4ee3216bafa4f6e0d3139.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F40f15472627e321745525d3a4a8e5a17.jpg&q=75"></div>
+
+(澳門電台消息) 環境保護局推出《辦公場所減碳指引》及《餐飲場所減碳指引》，並計劃明年 (2027年)將制訂面向酒店場所及學校的減碳指引，引領和推動社會各界落實減碳行動。
+
+新推出的辦公場所及餐飲場所減碳指引，內容涵蓋低碳管理、設備能源管理等不同範疇，包括關閉不使用的電子設備、選用高能源效益的燈具或設備。辦公場所亦建議將空調溫度設於 25℃，設置分類回收設施，優先選用電動車輛。餐飲場所則建議選用節水設備、廢油妥善收集處理，優先選用本地或鄰近地區的當季食材，亦鼓勵外賣或打包自備容器。
+
+環保局稱，編製指引期間已舉辦多場面向公共部門、機構及相關業界的意見交流會，以提升對減碳工作的認識與實踐。 (李芬艷 雷翠雲)
+
+
+---
 ### 黃河以南料現雨雪冰凍天氣 三預警齊發
 
 *2026-12-18 15:41｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1bdf9d252fada38580e8f58d2e1d2b7c.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6ae474455f48768852388e98a312685f.jpg&q=75"></div>
 
 (澳門電台消息) 內地黃河以南地區預料今明 2天 (18日及19日)將再次迎來大範圍雨雪冰凍天氣，安徽、湖北及湖南等地局部地區會有大暴雪或特大暴雪。中央氣象台分別發布冰凍黃色預警、低溫藍色預警及暴雪橙色預警。交通運輸部啟動低溫雨雪冰凍一級防禦響應，要求重點省份的交通部門繼續預置好應急物資力量，及時鏟冰除雪，並精準實施交通管控。
 
@@ -150,7 +202,7 @@
 
 *2026-12-18 15:39｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F737e454e8eaaab63d5903134880be77b.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb0ae664c8e89ef163759351fe8515f1f.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5ee3f4b57f0b08230f6e3cc2bc0b28dd.jpg&q=75"></div>
 
@@ -781,43 +833,3 @@ NBA常規賽，費城七十六人主場險勝達拉斯獨行俠 111:108，終結
 (澳門電台消息) 大炮台街凌晨有大廈單位起火，由消防開喉救熄，火警懷疑煮食期間爐頭搶火引致，約 30人自行疏散，沒人受傷或不適。
 
 現場是喜運大廈中座 3樓，消防凌晨 1時許接報，到場時單位有明火，撲滅後經檢查，單位廚房的煮食爐、抽油煙機及雪櫃燒毀，波及客廳天花燻黑。 (何嘉敏 歐婉姍)
-
-
----
-### 冷鋒將至  明日有雨及降溫
-
-*2026-12-18 08:06｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb62581fc67c536b60c6fd0ed300f8f72.jpg&q=75"></div>
-
-(澳門電台消息) 持續受東北季風影響，本澳今日 (18日) 間中有雨，天氣清涼，氣溫乎介 15至18℃。氣象局預測冷鋒明日抵達華南沿岸，雨勢將漸轉頻密，氣溫顯著下降，明晚降至最低約 11℃；下週初天氣寒冷，展望下週中期氣溫略為回升。
-
-氣象局已發出降溫提示，預料本澳 48小時內大幅顯著降溫，呼籲市民及時添衣，注意保暖。根據天氣預報，週日回歸紀念日及下週一最低溫 8℃，下週三回升至 15℃。 (何嘉敏 歐婉姍)
-
-註:此稿於 09:22增加氣象局提示。
-
-音頻: 氣象局氣象高級技術員張展超講述天氣預測
-
-
----
-### 大炮台街有單位火警 多人自行疏散
-
-*2026-12-18 08:03｜澳廣視 TDM（澳門廣播電視）*
-
-凌晨一時多，大炮台街有單位發生火警，約30人自行疏散，起火原因懷疑煮食期間爐頭搶火引致。
-
-消防到場後進入大廈一個單位，發現有明火，隨即開喉灌救。經檢查廚房內的煮食爐、抽油煙機及雪櫃被燒毀，客廳天花被燻黑。事件中沒有人不適。
-
-
----
-### 中國商人智利遇劫中槍身亡
-
-*2026-12-18 07:06｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffb0c6b58625aec43090c2045a622e4c2.jpg&q=75"></div>
-
-(澳門電台消息) 智利首都聖地亞哥發生致命劫案，一名中國籍商人前往銀行途中，遭匪徒攔車搶劫並槍殺。中方提出交涉，要求盡快緝兇。
-
-智利傳媒報道，匪徒當地週四 (17日) 早上分別以汽車和電單車截停受害人的座駕，搶走車上約 2億智利比索現金後逃逸，折合約 159萬澳門元，受害人胸部中槍身亡。警方稱，劫匪逃走期間與巴士相撞，部分贓款掉落，由途人拾獲交予銀行。
-
-中國駐智利大使館表示高度重視，敦促有關部門加大偵查力度，切實保護智利中國公民生命財產安全。館方並提醒公民循正規渠道入境智利，提高安全防範意識，盡量避免現金交易或隨身攜帶大量現金。 (何嘉敏 歐婉姍)
