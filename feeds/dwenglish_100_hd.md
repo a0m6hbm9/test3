@@ -1,3 +1,13 @@
+### What'll happen with Epstein files after Congress overrides Trump veto?
+
+*2026-12-18 19:17*
+
+In a historic vote, the US Congress overturned the president's veto of the Epstein Files Transparence Act II, which has now gone into effect. What's next?
+
+標籤：World
+
+
+---
 ### Germany calls for 'safe sea routes' amid Ukraine, Iran wars
 
 *2026-12-18 17:33*
@@ -152,7 +162,7 @@ The US House of Representatives and Senate have approved a bill to keep Chinese 
 
 *2026-12-18 08:29*
 
-UN Secretary-General Antonio Guterres's term ends in two weeks. Despite having a year to decide, the Security Council still can't agree on a successor. How did we get here, and what happens next?
+UN Secretary-General Antonio Guterres' term ends in two weeks. Despite having a year to decide, the Security Council still hasn't agreed on a successor. How did we get here, and what happens next?
 
 標籤：World
 
@@ -183,16 +193,6 @@ After several years of diplomatic tension, the EU appears to be making an effort
 *2026-12-18 04:39*
 
 US Southern Command said it carried out a "lethal strike" on a vessel "operating along established narco-trafficking routes." Critics have questioned the legality and effectiveness of such operations.
-
-標籤：News
-
-
----
-### Bondi attack may not have been preventable, Australia inquiry says
-
-*2026-12-18 04:09*
-
-The antisemitism probe found that there were no intelligence failures before the Hanukkah massacre at Australia's Bondi Beach last year.
 
 標籤：News
 
@@ -232,7 +232,7 @@ The expansion of the Trump Route for International Peace and Prosperity could bo
 
 *2026-12-17 15:14*
 
-A group of Andean villagers have filed a new David vs. Goliath lawsuit against a German energy company as they seek its help to protect their city from the threat of a glacial lake flood.
+A group of Andean villagers has filed a new David vs. Goliath lawsuit against a German energy company as they seek its help to protect their city from the threat of a glacial lake flood.
 
 標籤：Climate
 

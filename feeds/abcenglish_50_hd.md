@@ -1,3 +1,83 @@
+### Wine drinkers rethink their festive pour as low-alcohol options gain popularity
+
+*2026-12-18 19:30｜Elsie Adamo*
+
+Christmas might be the season to eat, drink and be merry, but wine lovers are taking a more sober approach to their festive drinking.
+
+標籤：Food and Beverage Processing Industry、Agriculture
+
+
+---
+### The questions Australian football's leaders don't want to answer
+
+*2026-12-18 19:26｜Myles Houlbrook-Walk*
+
+Australia's football administrators are facing questions over their silence after a report delivered damning findings about one of the sport's most influential local figures.
+
+標籤：Australia Soccer、Soccer、Sport
+
+
+---
+### What happens now the Philippines vice-president has been impeached?
+
+*2026-12-18 19:13｜Tim Swanston*
+
+The conviction of outspoken Vice-President Sara Duterte will have big consequences for the Philippines and the region.
+
+標籤：World Politics
+
+
+---
+### After decades of disbelief, ME/CFS has new numbers to back its case
+
+*2026-12-18 19:09｜Evan Young*
+
+ME/CFS sufferers have fought disbelief for decades. Advocates hope a new study could be a turning point.
+
+標籤：Chronic Fatigue Syndrome、Disabilities、People With Disability、Health
+
+
+---
+### Baby sent home from hospital in regional Victoria with brain bleed
+
+*2026-12-18 19:08｜Antonia O'Flaherty*
+
+A five-month-old baby who was not given a CT scan at a regional Victorian hospital after falling off a coffee table later needed emergency brain surgery to relieve pressure from extensive bleeding from the injury.
+
+標籤：Healthcare Facilities、Infant Health、Health Administration
+
+
+---
+### Jones feels '100 per cent' as he awaits judgement
+
+*2026-12-18 19:07｜Isobel Roe*
+
+The Alan Jones trial across 82 days of hearings heard from five male complainants, who alleged indecent assault and sexual touching from the veteran broadcaster.
+
+標籤：Courts、Media Industry
+
+
+---
+### The women who travel vast distances for pregnancy care, leaving kids behind
+
+*2026-12-18 19:07｜Brooke Fryer, Tahnee Jash, and Richard Mockler*
+
+For women in the most remote parts of the country, accessing pregnancy care can mean travelling hundreds of kilometres from home, often leaving family behind.
+
+標籤：Pregnancy and Childbirth、Rural and Remote Communities、Indigenous Australians
+
+
+---
+### Justin Timberlake reveals he was sexually abused as a toddler
+
+*2026-12-18 18:58*
+
+The pop star tells a new documentary about his career that he was abused at a daycare centre when he was three years old.
+
+標籤：Child Sexual Abuse、Arts, Culture and Entertainment
+
+
+---
 ### ABC 50/50 quiz: Live Aid, Psycho, Medusa and dogs playing poker
 
 *2026-12-18 18:30｜Lincoln Archer*
@@ -68,26 +148,6 @@ The Vue de monde founder upped stumps in Melbourne to start again in Byron Bay, 
 
 
 ---
-### 'Disinterest and ignorance' could be the biggest threats to global stability
-
-*2026-12-18 18:00｜Laura Tingle*
-
-After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.
-
-標籤：Nuclear Weapons、International Organisations
-
-
----
-### Microsoft warns world is 'not ready' if AI breaks encryption safeguards
-
-*2026-12-18 18:00｜Cam Wilson*
-
-It is too dangerous to wait more than a year to upgrade encryption, Microsoft has warned, fearing advances in artificial intelligence will soon crack the security that protects the world’s data.
-
-標籤：Internet、Cyber Security
-
-
----
 ### Bondi upended Australian politics. A year on, the divisions endure
 
 *2026-12-18 18:00｜Clare Armstrong*
@@ -95,6 +155,26 @@ It is too dangerous to wait more than a year to upgrade encryption, Microsoft ha
 Last December, Anthony Albanese didn't want a royal commission. Now the opposition is the one finding fault. Can the parties find any unity on the issue of antisemitism?
 
 標籤：Royal Commissions、Government and Politics
+
+
+---
+### Microsoft warns world is 'not ready' if AI breaks encryption safeguards
+
+*2026-12-18 18:00｜Cam Wilson*
+
+It is too dangerous to wait more than a year to upgrade encryption, Microsoft warns, fearing advances in artificial intelligence will soon crack the security that protects the world's data.
+
+標籤：Internet、Cyber Security、AI
+
+
+---
+### 'Disinterest and ignorance' could be the biggest threats to global stability
+
+*2026-12-18 18:00｜Laura Tingle*
+
+After a year of collapsing multilateralism and the highest level of international conflict since World War II, the stalemate over who should lead the United Nations is an apt metaphor for the global outlook in 2027.
+
+標籤：Nuclear Weapons、International Organisations、World Politics
 
 
 ---
@@ -165,83 +245,3 @@ Property investor Precision Group says it is hopeful of securing a future for th
 Financial services giant AMP Bank is the latest victim of Australian businesses targeted by cybercriminals, with the data of nearly 5,000 people leaked.
 
 標籤：Cyber Security、Banking、Credit and Lending、Consumer Protection
-
-
----
-### Teen accused of street racing over crash that killed pregnant woman
-
-*2026-12-18 07:48*
-
-The 19-year-old is the second person charged in relation to the December 4 crash, which killed 37-week-pregnant Sayera Zaki and her unborn child.
-
-標籤：Courts、Road Accidents and Incidents、Traffic Offences
-
-
----
-### Proposed university protest ban a flashpoint in royal commission findings
-
-*2026-12-18 07:46｜Conor Duffy and Miwa Blumer*
-
-Universities have emerged as a key flashpoint from the antisemitism royal commission's report, with the sector rebuked for failing to tackle antisemitism that flared on campus.
-
-標籤：Royal Commissions、Universities
-
-
----
-### Aussie surfer faces off against son's babysitter at Pipe Masters
-
-*2026-12-18 07:25*
-
-Jack Robinson trusts Kanoa Igarashi enough to babysit his toddler son, but that didn't stop him from downing the Japanese surfer at Pipe Masters.
-
-標籤：Surfing、Sport
-
-
----
-### Watchdog finds WA Police response to Kalgoorlie tasering inadequate
-
-*2026-12-18 07:10｜Jarrod Lucas, Briana Shepherd, and Nicolas Perpitch*
-
-The Corruption and Crime Commission says WA Police failed to address serious allegations of misconduct by officers, who twice shoved a man to the ground before tasering him.
-
-標籤：Police、Indigenous Australians、Crime
-
-
----
-### Union blasts hospital for withdrawing from paramedic training
-
-*2026-12-18 06:33｜Charmaine Manuel*
-
-The Victorian Ambulance Union criticises a sudden decision by Goulburn Valley Health in Shepparton to withdraw from a program it says would have alleviated regional health pressures.
-
-標籤：Healthcare Facilities、Regional Communities
-
-
----
-### Police treat man's death as homicide but rule out link to nearby stabbing
-
-*2026-12-18 06:32｜Peter Sanders*
-
-Police are appealing for information after a 23-year-old man was found outside a Tamworth home with fatal injuries to his abdomen.
-
-標籤：Homicide、Police
-
-
----
-### Boy sentenced for raping woman during home invasion
-
-*2026-12-18 06:13｜Conor Byrne*
-
-The court heard two teenagers sexually assaulted the woman multiple times during the home invasion last year, while her partner was held at knifepoint by a third boy.
-
-標籤：Youth Crime、Courts、Sexual Offences
-
-
----
-### Europeans reject 'final bid' to send Australian astronaut into space
-
-*2026-12-18 06:05｜Matthew Ward Agius*
-
-Australian of the Year Katherine Bennell-Pegg will not be going to space, after the government failed to reach a funding agreement with the European Space Agency.
-
-標籤：Space Exploration、Federal Government、Space、Aerospace Industry

@@ -1292,7 +1292,7 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_01.jpg.webp%3Fitok%3DAkqivZ9Q%26width%3D289%26height%3D192&q=75" alt="图书馆的延伸"></div><p align="center"><em>图书馆的延伸</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FCOU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp%3Fitok%3DSjt33foP%26width%3D289%26height%3D192&q=75" alt="以孩童之视角审视流亡现象"></div><p align="center"><em>以孩童之视角审视流亡现象</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FCOU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp&q=75" alt="以孩童之视角审视流亡现象"></div><p align="center"><em>以孩童之视角审视流亡现象</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-06%2FCOU_3_25_ZOOM_WEB_01_0.jpg.webp%3Fitok%3DCdnvJwRp%26width%3D289%26height%3D192&q=75" alt="走进艺术家韩枫的内心世界，看四季流转"></div><p align="center"><em>走进艺术家韩枫的内心世界，看四季流转</em></p>
 
@@ -1868,17 +1868,17 @@ UNESCO Office in Beijing
 
 这里或许是我们最后能够“迷失”自我的地方之一，而“迷失”，恰是为了更好地找回自我。意大利作家翁贝托·埃科（Umberto Eco）曾说道：“图书馆的根本使命，是引领读者发现那些他们从未察觉其存在却对自身至关重要的书籍。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FTemplate%2520Web%2520DG%25201.png.webp%3Fitok%3DQqTxKwQb%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织：一个大家庭"></div><p align="center"><em>联合国教科文组织：一个大家庭</em></p>
+<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/Template%20Web%20DG%201.png.webp?w=800&ssl=1&quality=75" alt="联合国教科文组织：一个大家庭"></div><p align="center"><em>联合国教科文组织：一个大家庭</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FTemplate%2520Web%2520DG%25201%25284%2529.png.webp%3Fitok%3D_521sSND%26width%3D289%26height%3D192&q=75" alt="保护脑力，不容他人觊觎"></div><p align="center"><em>保护脑力，不容他人觊觎</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F3_5.png.webp%3Fitok%3DpLWtQCOH%26width%3D289%26height%3D192&q=75" alt="的里雅斯特：理论物理正开拓新领域"></div><p align="center"><em>的里雅斯特：理论物理正开拓新领域</em></p>
+<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/3_5.png.webp?w=800&ssl=1&quality=75" alt="的里雅斯特：理论物理正开拓新领域"></div><p align="center"><em>的里雅斯特：理论物理正开拓新领域</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F9_1.png.webp%3Fitok%3D5q_P8DG0%26width%3D289%26height%3D192&q=75" alt="打破沉默的记者：迈·阿尔-阿尼"></div><p align="center"><em>打破沉默的记者：迈·阿尔-阿尼</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FCOU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp%3Fitok%3DkXZscnnp%26width%3D289%26height%3D192&q=75" alt="印度尼西亚布朗阿韦村教师阿齐扎的一天"></div><p align="center"><em>印度尼西亚布朗阿韦村教师阿齐扎的一天</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FCOU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp%3Fitok%3DSjt33foP%26width%3D289%26height%3D192&q=75" alt="以孩童之视角审视流亡现象"></div><p align="center"><em>以孩童之视角审视流亡现象</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi3.wp.com%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FCOU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp&q=75" alt="以孩童之视角审视流亡现象"></div><p align="center"><em>以孩童之视角审视流亡现象</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-06%2FCOU_3_25_ZOOM_WEB_01_0.jpg.webp%3Fitok%3DCdnvJwRp%26width%3D289%26height%3D192&q=75" alt="走进艺术家韩枫的内心世界，看四季流转"></div><p align="center"><em>走进艺术家韩枫的内心世界，看四季流转</em></p>
 
@@ -2504,11 +2504,11 @@ Region: Europe and North America
 
 一年来，已有126名儿童加入这场探索之旅。他们的作品已在伦敦、多伦多、雅典、金奈展出。无论在何处，这些影像都展现出同样的活力——一种源自儿童视角的生活新貌。“摄影之家”的力量在于它的简单朴素：一间暗房、几台相机，以及坚信艺术能够修复暴力所破坏的一切的信念。塞尔贝斯特·萨利赫坦言，每当看到孩子们在显影盘中看到图像如魔法般显现时所流露出的惊叹之情，他总是深受触动。这种魔法虽然转瞬即逝，却不可或缺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FTemplate%2520Web%2520DG%25201.png.webp%3Fitok%3DQqTxKwQb%26width%3D289%26height%3D192&q=75" alt="联合国教科文组织：一个大家庭"></div><p align="center"><em>联合国教科文组织：一个大家庭</em></p>
+<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/Template%20Web%20DG%201.png.webp?w=800&ssl=1&quality=75" alt="联合国教科文组织：一个大家庭"></div><p align="center"><em>联合国教科文组织：一个大家庭</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FTemplate%2520Web%2520DG%25201%25284%2529.png.webp%3Fitok%3D_521sSND%26width%3D289%26height%3D192&q=75" alt="保护脑力，不容他人觊觎"></div><p align="center"><em>保护脑力，不容他人觊觎</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F3_5.png.webp%3Fitok%3DpLWtQCOH%26width%3D289%26height%3D192&q=75" alt="的里雅斯特：理论物理正开拓新领域"></div><p align="center"><em>的里雅斯特：理论物理正开拓新领域</em></p>
+<div align="center"><img src="https://i3.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/3_5.png.webp?w=800&ssl=1&quality=75" alt="的里雅斯特：理论物理正开拓新领域"></div><p align="center"><em>的里雅斯特：理论物理正开拓新领域</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F9_1.png.webp%3Fitok%3D5q_P8DG0%26width%3D289%26height%3D192&q=75" alt="打破沉默的记者：迈·阿尔-阿尼"></div><p align="center"><em>打破沉默的记者：迈·阿尔-阿尼</em></p>
 

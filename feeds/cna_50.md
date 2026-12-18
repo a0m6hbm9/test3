@@ -316,6 +316,48 @@
 
 
 ---
+### 美參院通過跨黨派農業法案　食品補助改革延後2年實施
+
+*2026-12-19 02:34｜徐睿承*
+
+（中央社華盛頓18日綜合外電報導）美國聯邦參議院今天以壓倒性票數通過一項跨黨派農業法案，將農業相關計畫延長5年，並將食品補助制度部分改革延後2年實施，以減輕低收入家庭負擔。這項法案已送交總統川普簽署。
+
+法新社報導，這項法案在參議院以88票贊成、9票反對通過，另有3名議員未投票。此案上週已在聯邦眾議院以376票贊成、43票反對獲得通過。
+
+川普對法案通過表示歡迎，稱這是「跨黨派的重大勝利」，並期待簽署法案。
+
+這項法案將川普2025年稅收法案中的一項規定延後2年實施，規定要求各州分擔「補充營養援助計畫」（Supplemental Nutrition Assistance Program，SNAP）部分經費。這項計畫俗稱「食物券」（food stamps），主要是協助低收入家庭購買食物。
+
+民主黨人之前警告，新增的財政負擔可能危及數百萬低收入美國民眾獲得補助的權益。
+
+參議院農業委員會民主黨首席議員克羅布查（Amy Klobuchar）在社群平台X發文表示：「這項協議…將撤銷未來2年對SNAP的刪減，並為農民、牧場業者及農村社區提供早該到位的援助與確定性。」
+
+這項法案也允許全年販售乙醇含量15%的汽油，稱為E15汽油。這項措施將有利於玉米生產商及生質燃料產業。
+
+此外，法案還納入新的原產國標示規定，要求部分進口牛肉標示原產國。
+
+法案目前已送交川普，等待他簽署生效。（編譯： 徐睿承 ）1151219
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：克羅布查、美國聯邦參議院、Snap
+
+
+---
 ### 科技大廠AI投資消息激勵　歐股隨全球股市回彈
 
 *2026-12-19 01:32｜徐睿承*
@@ -533,48 +575,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：梁傑財、紐約地鐵
-
-
----
-### 事後避孕藥試辦雙軌制　線上取碼到指定藥局服用
-
-*2026-12-18 22:56｜更新：2026-12-18 23:05｜沈佩瑤*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_956937464039_202507140110000000.jpg&q=75" alt="圖為衛生福利部食品藥物管理署。（中央社檔案照片）"></div><p align="center"><em>圖為衛生福利部食品藥物管理署。（中央社檔案照片）</em></p>
-
-（中央社記者 沈佩瑤 台北18日電）事後避孕藥將試辦「處方、指示」雙軌制，且僅開放「Levonorgestrel 1.5 mg」，藥廠申請後核發具附款限制的指示藥許可證，民眾線上取得QR碼到指定藥局當場服用。
-
-雙軌制預計2027年第1季試辦，衛生福利部次長林靜儀今天說，試辦「不是隨便你賣」、「還沒有要改類」，會擇點有條件販售並事後追蹤。
-
-衛福部食品藥物管理署晚間發布新聞稿表示，試辦計畫採「雙軌用藥模式」，於現行法規架構下維持原處方藥許可證及管理方式，另核發具附款限制的指示藥許可證，限定藥品僅得供應給符合試辦資格指定藥局，並於試辦計畫範圍內使用，同時要求藥商留存相關運銷紀錄。
-
-食藥署藥品組長林意筑接受媒體訪問表示，試辦藥品限定單一成分與劑量「Levonorgestrel 1.5 mg」。
-
-配套措施方面，林意筑說，試辦藥局藥師須完成資格認定與教育訓練，具備保障隱私諮詢空間，提供用藥評估與衛教服務，並與醫療院所建立合作轉介機制，協助有進一步醫療需求者就醫。
-
-購買流程部分，林意筑表示，規劃建置線上資訊系統，提供民眾用藥初步評估及就醫引導，符合用藥條件者可持系統產生QR Code到試辦藥局，由藥師專業評估、提供藥品及用藥衛教，並完成給藥紀錄，且系統建置將兼顧資料保護及民眾隱私。
-
-至於QR Code是否可能被截圖代領，林意筑說，日本在試辦期間及後續全面開放轉類時，規定民眾須「在藥局當場服用」防代領，台灣也朝這方向研議。試辦期仍在草擬確認，如果成效良好，不排除比照國外經驗提早結束。
-
-食藥署說，正積極研議相關法制作業及配套措施，預計2027年第1季公布試辦計畫，未來將依執行成效滾動檢討，兼顧民眾緊急避孕需求與用藥安全。（編輯：李明宗）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：事後避孕藥、林意筑、食品藥物管理署、衛生福利部、林靜儀
 
 
 ---
@@ -1146,76 +1146,6 @@
 
 
 ---
-### 日本新版安保3文書出爐　中國仍是最大戰略挑戰
-
-*2026-12-18 20:49｜更新：2026-12-18 21:13｜戴雅真*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F2000x1333_wmkn_36505657807150_0.jpg&q=75" alt="日本國旗。（圖取自Unsplash圖庫）"></div><p align="center"><em>日本國旗。（圖取自Unsplash圖庫）</em></p>
-
-（中央社記者 戴雅真 東京18日專電）日本政府今天通過新版「國家安全保障戰略」等安保3文書，除了維持「非核三原則」、仍將中國定位為「前所未有的最大戰略挑戰」，也強調與美國深化包括核武在內的嚇阻合作，並針對中國在台灣周邊軍事活動及實戰能力的提升加強警戒。
-
-日本政府今天召開臨時內閣會議，通過新版「國家安全保障戰略」、「國家防衛戰略」及「防衛力整備計畫」等安保3文書。
-
-日本政府指出，國際社會正迎來歷史性且根本性的變革期，國際秩序面臨重大挑戰，全球不確定性日益增加，美國也認為，世界已不再處於由美國一國支撐國際秩序的時代。加上人工智慧（AI）等科技發展改變作戰型態，日本政府抱持強烈危機感，認為僅憑2022年制定的安保戰略，已難以在加速變化的國際環境中維護國家利益，因此決定重新制定戰略。
-
-在備受關注的非核三原則方面，新版文件載明將「作為政策方針予以堅持」，未針對「不引進核武」明列例外情況，同時強調深化與美國包括核武在內的延伸嚇阻合作。
-
-在日本周邊安全保障環境方面，新版沿用2022年版對中國、北韓及俄羅斯的基本定位，指出中國的對外姿態及軍事動向仍是日本與國際社會深切關切的事項。
-
-文書中指出，在確保日本及國際社會和平與安全、強化以法治為基礎的自由開放國際秩序方面，中國「仍然是前所未有的最大戰略挑戰」，日本應透過綜合國力，以及與同盟國、理念相近國家的合作加以因應。這段文字基本上沿用上一版的措辭。
-
-「每日新聞」先前報導，執政黨內在討論修訂安保3文書時，一度出現將中國定位提升為「威脅」的主張，但政府最終仍維持現行戰略的基本認知，將中國「是前所未有的最大戰略挑戰」微調為「仍然是前所未有的最大戰略挑戰」。
-
-北韓的軍事動向則被定位為「更加重大且迫切的威脅」，與上一版相同；俄羅斯在印太地區的軍事活動，加上與中國的戰略合作及與北韓的軍事合作，仍是「安全保障上的強烈疑慮」，同樣沿用上一版的表述方式。
-
-新版文書增加了中國、俄羅斯及北韓相互合作的相關內容，指出隨著3國持續發展、擴充核戰力並推動現代化，日本周邊情勢變得更加嚴峻且複雜。
-
-在台灣議題方面，新版將中國對台灣「堅持和平統一方針」的措辭改為「表明和平統一方針」。除了指出中國在台灣周邊海空域的軍事活動日益活躍，更首度寫入中國「透過實戰性演習提升具體行動的熟練度」。
-
-此外，新版也調整對台關係的論述順序，將台灣是日本「極為重要的夥伴及珍貴的友人」提前敘述，再交代基於1972年日中共同聲明，日本與台灣維持非政府間實務關係的基本立場不變。
-
-新版仍強調，台海和平與穩定是國際社會安全與繁榮不可或缺的要素，但未納入日本首相高市早苗去年11月在國會答辯時，提及台灣有事可能構成日本「存亡危機事態」的論述。
-
-日本電視台政治部部長井上幸昌分析，高市早苗經常強調「自己的國家自己守護」，這次修訂充分凸顯這項理念，背後除了東亞安全保障環境日益嚴峻之外，另一項重要因素是同盟國美國的動向。
-
-近年美國日益強調「美國優先」，日本擔憂美國在東亞的影響力可能減弱，形成權力真空，進而使中國勢力範圍擴大，因此有必要事先強化自身防衛能力。
-
-井上指出，國際政治中的「同盟困境」，是指同盟國一方面擔心被捲入對方的戰爭，另一方面也擔心在緊急事態發生時遭到盟友拋棄。日本這次強化防衛力，一定程度反映對遭美國拋棄的憂慮。
-
-與此同時，美國川普政府要求日本等同盟國增加防衛支出，日本也希望透過回應美方要求，維持日美同盟關係，促使美國繼續維持在東亞的影響力。
-
-新版安保戰略雖然將中國定位為「最大戰略挑戰」，卻提到日本政府將持續推動日中戰略互惠關係。
-
-「每日新聞」披露，這段對中外交措辭一度引發政府與自民黨人士之間的角力。一名推崇已故前首相安倍晉三、曾擔任自民黨3大要職的重量級人士，對推進日中戰略互惠關係的內容表示不滿，要求外務省高層採用對中國更為強硬的措辭。
-
-然而，由於相關文字是依據高市早苗的意向擬定，政府方面不願修改，這名自民黨重量級人士16日提出，以明文記載安倍名字，作為接受現有措辭的條件。
-
-政府方面認為，若僅在註釋中以陳述歷史事實的方式提及安倍，不會影響整份文件的脈絡，因此接受這項要求。
-
-新版國家安全保障戰略最終在序論的註釋中記載，日本外交方針「自由開放的印度太平洋」（FOIP）是由2016年8月時任首相安倍晉三所倡議。
-
-據悉，這名自民黨重量級人士還特別要求政府方面，「要讓高市首相知道，這是我提出的要求」。（編輯：陳慧萍）1151218
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75" alt="google news"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：非核三原則、人工智慧、美國、高市早苗、中國
-
-
----
 ### 赴港上市　台資企業：跟著海外客戶需求走
 
 *2026-12-18 19:53｜更新：2026-12-18 20:06｜李雅雯*
@@ -1516,7 +1446,7 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 *2026-12-18 13:35｜更新：2026-12-18 22:36｜呂佳蓉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_0_C20261218000209.jpg&q=75" alt="中華亞太菁英交流協會18日在台北舉辦「G20川習再會－美中角力與台海新局」座談會。圖為與會者（左起）：台北海洋科技大學通識教育中心助理教授吳瑟致、國立中興大學國際政治研究所教授譚偉恩、台北醫學大學通識中心副主任張國城、陸委會副主委沈有忠、國立金門大學國際暨大陸事務學系系主任盧政鋒、國際法學者林廷輝。中央社記者呂佳蓉攝 115年12月18日"></div><p align="center"><em>中華亞太菁英交流協會18日在台北舉辦「G20川習再會－美中角力與台海新局」座談會。圖為與會者（左起）：台北海洋科技大學通識教育中心助理教授吳瑟致、國立中興大學國際政治研究所教授譚偉恩、台北醫學大學通識中心副主任張國城、陸委會副主委沈有忠、國立金門大學國際暨大陸事務學系系主任盧政鋒、國際法學者林廷輝。中央社記者呂佳蓉攝 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_0_C20261218000209.jpg?w=800&ssl=1&quality=75" alt="中華亞太菁英交流協會18日在台北舉辦「G20川習再會－美中角力與台海新局」座談會。圖為與會者（左起）：台北海洋科技大學通識教育中心助理教授吳瑟致、國立中興大學國際政治研究所教授譚偉恩、台北醫學大學通識中心副主任張國城、陸委會副主委沈有忠、國立金門大學國際暨大陸事務學系系主任盧政鋒、國際法學者林廷輝。中央社記者呂佳蓉攝 115年12月18日"></div><p align="center"><em>中華亞太菁英交流協會18日在台北舉辦「G20川習再會－美中角力與台海新局」座談會。圖為與會者（左起）：台北海洋科技大學通識教育中心助理教授吳瑟致、國立中興大學國際政治研究所教授譚偉恩、台北醫學大學通識中心副主任張國城、陸委會副主委沈有忠、國立金門大學國際暨大陸事務學系系主任盧政鋒、國際法學者林廷輝。中央社記者呂佳蓉攝 115年12月18日</em></p>
 
 （中央社記者 呂佳蓉 台北18日電）川習四會於美國邁阿密當地時間15日晚間舉行。學者分析指出，這場川習會是一場「風險管控大於實質突破」的高層外交，並且認為2027年美中關係的競爭強度應該還會升高。
 
@@ -1566,7 +1496,7 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 *2026-12-18 20:46｜更新：2026-12-18 21:01｜江明晏*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1350x900_wmkn_0_C20261218000195.jpg&q=75" alt="台航18日舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等共逾300人出席。（台航提供） 中央社記者江明晏傳真 115年12月18日"></div><p align="center"><em>台航18日舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等共逾300人出席。（台航提供） 中央社記者江明晏傳真 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1350x900_wmkn_0_C20261218000195.jpg?w=800&ssl=1&quality=75" alt="台航18日舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等共逾300人出席。（台航提供） 中央社記者江明晏傳真 115年12月18日"></div><p align="center"><em>台航18日舉辦創立80週年感恩餐會，有海內外合作夥伴與主管機關代表與員工等共逾300人出席。（台航提供） 中央社記者江明晏傳真 115年12月18日</em></p>
 
 （中央社記者 江明晏 台北18日電）台航創立80週年，歷經航運市場起伏，業務逐步拓展至散裝航運、中油代營油輪等，目前擁有23艘散裝船，2026年第2季已有兩艘4萬載重噸級散裝新船交付，另有兩艘6.4萬載重噸級新船，預計於2028年交付。
 
@@ -1606,7 +1536,7 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 *2026-12-18 19:27｜更新：2026-12-18 21:01｜江明晏*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1598x900_wmky_0_C20261218000196.jpg&q=75" alt="台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日"></div><p align="center"><em>台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1598x900_wmky_0_C20261218000196.jpg?w=800&ssl=1&quality=75" alt="台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日"></div><p align="center"><em>台灣智慧機器人應用聯盟（TIRAA）宣告成立，聯盟會長、華碩共同執行長胡書賓（圖）表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐。中央社記者江明晏攝 115年12月18日</em></p>
 
 （中央社記者 江明晏 台北18日電）台灣智慧機器人應用聯盟（TIRAA）今天宣告成立，聯盟會長、華碩共同執行長胡書賓在致詞中表示，目前已逾300家會員，期望讓台灣成為全球智慧機器人供應鏈樞紐；針對近期美國收緊晶片出口管制，胡書賓則強調華碩「合規合法」。
 
@@ -1648,7 +1578,7 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 *2026-12-18 19:22｜更新：2026-12-18 19:46｜呂晏慈*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x800_wmky_965354133483_202402010054000000.jpg&q=75" alt="央行決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。（中央社檔案照片）"></div><p align="center"><em>央行決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x800_wmky_965354133483_202402010054000000.jpg?w=800&ssl=1&quality=75" alt="央行決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。（中央社檔案照片）"></div><p align="center"><em>央行決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。（中央社檔案照片）</em></p>
 
 （中央社記者 呂晏慈 台北18日電）中央銀行理監事會昨天決議升息半碼（0.125個百分點），各公股銀行存款牌告利率隨之上調。其中，台灣銀行宣布將自今年12月21日起，足額調升新台幣各天期一般存款及新台幣500萬元以上定期存款及定期儲蓄存款牌告利率。
 
@@ -1720,7 +1650,7 @@ HBM基本上是由多層堆疊的記憶體晶片構成，用來儲存資料的�
 
 *2026-12-18 18:23｜更新：2026-12-18 18:42｜何秀玲*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260105%2F2000x1333_wmky_695035275492_0.jpg&q=75" alt="圖為好市多內湖店外觀。（中央社檔案照片）"></div><p align="center"><em>圖為好市多內湖店外觀。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260105/2000x1333_wmky_695035275492_0.jpg?w=800&ssl=1&quality=75" alt="圖為好市多內湖店外觀。（中央社檔案照片）"></div><p align="center"><em>圖為好市多內湖店外觀。（中央社檔案照片）</em></p>
 
 （中央社記者 何秀玲 台北18日電）美式賣場好市多（Costco）部分電子產品及家具面臨成本上升壓力，外界關注台灣好市多是否跟進調價；台灣好市多今天回應，將持續因應市場變化及成本波動，滾動調整商品售價，並透過全球採購確保商品穩定供應，未說明具體調價品項、時間及幅度。
 
@@ -1754,7 +1684,7 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 
 *2026-12-18 17:37｜更新：2026-12-18 21:50｜潘姿羽*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x800_wmky_16115514145_202501090195000000.jpg&q=75" alt="股匯齊揚。（中央社檔案照片）"></div><p align="center"><em>股匯齊揚。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x800_wmky_16115514145_202501090195000000.jpg?w=800&ssl=1&quality=75" alt="股匯齊揚。（中央社檔案照片）"></div><p align="center"><em>股匯齊揚。（中央社檔案照片）</em></p>
 
 （中央社記者 潘姿羽 台北18日電）國際美元自高檔回落，加上台股延續反彈行情，出口商也積極拋匯，帶動新台幣匯率翻揚，新台幣兌美元今天收盤收33.105元，小升1.5分，台北及元太外匯市場總成交金額放大至27.91億美元。
 
@@ -1870,7 +1800,7 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 
 ● 越南：越央行美元中心匯率創新高 越南盾貶值壓力升
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261208%2F800x600_wmkn_505933135552_0.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261208/800x600_wmkn_505933135552_0.jpg?w=800&ssl=1&quality=75"></div>
 
 越南：越央行美元中心匯率創新高 越南盾貶值壓力升
 
@@ -1952,7 +1882,7 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 
 *2026-12-18 18:59｜更新：2026-12-18 21:24｜曾仁凱*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261218%2F1200x900_wmky_749340457382_202611260091000000.jpg&q=75" alt="圖為富邦投信董事長黃昭棠為了富邦台50（006208）分割案，向投資人催票 。（中央社檔案照片）"></div><p align="center"><em>圖為富邦投信董事長黃昭棠為了富邦台50（006208）分割案，向投資人催票 。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i3.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261218/1200x900_wmky_749340457382_202611260091000000.jpg?w=800&ssl=1&quality=75" alt="圖為富邦投信董事長黃昭棠為了富邦台50（006208）分割案，向投資人催票 。（中央社檔案照片）"></div><p align="center"><em>圖為富邦投信董事長黃昭棠為了富邦台50（006208）分割案，向投資人催票 。（中央社檔案照片）</em></p>
 
 （中央社記者 曾仁凱 台北18日電）熱門市值型ETF富邦台50（006208）今天召開受益人會議，正式通過分割案，預計採取「1拆6」分割，以今天收盤價202.55元來看，每張價格由約20.2萬元降到約3.37萬元，可大幅降低投資門檻。
 
@@ -2045,3 +1975,37 @@ TheStreet報導說，記憶體是電視、電腦等電子設備的重要零組�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：馬來西亞、金居
+
+
+---
+### 東協財經／金像電泰國子公司擬斥資4.2億元購地
+
+*2026-12-18 20:24*
+
+掌握新南向，放眼東協經濟脈動。中央社「東南亞財經資訊專網」每日為您精選多則泰國、越南、印尼、馬來西亞、菲律賓等國的財經頭條。無論是政府新政、產業動向或投資商機，讓您即時掌握關鍵資訊，洞悉市場，搶占商機。
+
+（中央社台北18日電）印刷電路板（PCB）廠金像電今天代子公司GCE（Thailand）Co., Ltd.公告董事會決議取得土地，交易金額約4.35億泰銖（約新台幣4.22億元）。
+
+金像電表示，標的物坐落於泰國巴真府568地號，土地面積約121.65675萊（約19.46萬平方公尺），每萊358萬泰銖，總金額約4.35億泰銖。交易相對人為304 INDUSTRIAL PARK 7 COMPANY LIMITED。
+
+此外，金像電代子公司Gold Circuit Electronics （Thailand）Co.,Ltd.公告取得廠務工程，累計交易總金額約新台幣5.29億元，目的為供生產及營運用，交易相對人為AIRNETT ENVIRONMENTAL TECHNOLOGY（THAILAND）CO., LTD.。
+
+金像電主要經營業務為雙層、多層印刷電路板製造加工及買賣業務，生產據點分布於台灣、中國大陸及泰國。1151218
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75" alt="iOS App下載"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75" alt="Android App下載"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：金像電

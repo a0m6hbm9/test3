@@ -16,17 +16,17 @@ Andy Burnham faces a huge challenge to get his Lords plan through - a row with t
 ---
 ### Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'
 
-*2026-12-18 16:29*
+*2026-12-18 19:08*
 
 Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.
 
 
 ---
-### Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto
+### Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride
 
-*2026-12-18 02:38*
+*2026-12-18 19:51*
 
-Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.
+Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.
 
 
 ---
@@ -46,11 +46,11 @@ Polly Weitzman featured in a 1971 clip that has gone viral after the answers she
 
 
 ---
-### Glasgow Carnival evacuated after people injured on ride
+### Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto
 
-*2026-12-18 17:49*
+*2026-12-18 02:38*
 
-Police said people had been asked to leave the Scottish Event Campus to allow emergency services access.
+Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.
 
 
 ---
@@ -214,6 +214,14 @@ A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome
 
 
 ---
+### A day later, England show glimpses of new era
+
+*2026-12-18 19:41*
+
+While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.
+
+
+---
 ### Why Arsenal spent £850k to make Cushing head coach
 
 *2026-12-18 17:00*
@@ -238,7 +246,7 @@ BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World 
 
 
 ---
-### Burgers to bullseye - butcher Coates beats ex-champion Wright
+### Debutant Coates, 20, beats two-time winner Wright
 
 *2026-12-18 18:26*
 
@@ -254,8 +262,8 @@ The independent football regulator begins an investigation into a potential brea
 
 
 ---
-### Middlesex & Cornish guilty of conduct breaches against female staff
+### Dujardin secures double triumph in London
 
-*2026-12-18 17:41*
+*2026-12-18 18:45*
 
-Middlesex and former club chief executive Andrew Cornish are found guilty of ECB conduct breaches towards female staff.
+Three-time Olympic champion Charlotte Dujardin makes it two wins in two days as she rides Brave Heart to victory in the dressage World Cup freestyle event at the London International Horse Show.
