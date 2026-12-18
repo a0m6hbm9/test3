@@ -42,11 +42,9 @@
 
 
 ---
-### 台南殺警案林信吾二審撤銷死刑 殉職員警家屬難接受
+### 台南殺警案兇嫌二審撤銷死刑 高分院：並非全無改善可能性
 
-*2026-12-18 12:34｜更新：2026-12-18 13:40｜溫正衡*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305287%2Fconversions%2FajvvHifCJAMXc98K7WoW7pzhaiJdJsFLAL8Nyvod-cover_lg.webp&q=75"></div>
+*2026-12-18 12:34｜更新：2026-12-18 14:34｜溫正衡*
 
 4年前震驚全國的台南殺警案，林信吾一審被判處2個死刑，全案上訴後，台南高分院18日上午二審宣判，改判無期徒刑。
 
@@ -70,11 +68,9 @@
 ---
 ### 嘉義高一生疑對導師出言不遜 數百學生校園集結力挺師長
 
-*2026-12-18 12:34｜更新：2026-12-18 14:08｜陳顯坤*
+*2026-12-18 12:34｜更新：2026-12-18 14:34｜陳顯坤*
 
 嘉義某高中一年級學生，16日中午疑似對班導師出言不遜，因為老師平日教學認真，深受學生喜愛，高一學生的舉動引發其他學生不滿，昨（17）日中午數百人聚集在校園主張「反霸凌」。這起行動還登上維基百科，學校肯定學生關心師長的自發性行為，但也提醒給犯錯學生改過機會，別公審、排擠他。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305288%2Fconversions%2Ft501PHwpNrO3mNsU7dk5wvV8ev2tJIVD1ZP3zymQ-cover_lg.webp&q=75"></div>
 
 嘉義某高中校內的小型表演舞台以及教室外的走廊擠滿學生，人數達數百人。17日中午，學生聚集在校內力挺1位高一班導師，因為這名老師平日教學認真、脾氣溫和，深受學生肯定，卻在前一天午休時疑似遭某名高一學生針對，引發其他人不滿，在校內高喊反霸凌。
 
@@ -94,13 +90,11 @@
 
 
 ---
-### 蛋價上漲至每台斤52元 畜產會協調：春節前維持凍漲
+### 蛋價上漲至每台斤52元 畜產會：春節前維持凍漲
 
-*2026-12-18 13:54｜吳嘉堡*
+*2026-12-18 13:54｜更新：2026-12-18 14:33｜吳嘉堡*
 
 雞蛋價格攀升，批發價來到每台斤52元，連鎖超市的貨架上一掃而空，甚至祭出限購令。日前中央畜產會邀集產銷雙方開會，決定在農曆春節前維持蛋價平穩、凍漲。另外，台北市衛生局日前驗出，來自台南官田的動物福利蛋抗生素超標，動保團體也先撤銷此牧場的認證標章。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305291%2Fconversions%2FkRsFHnpR5VUR7a4ePt7M7ezqYV4nVjkNMZIvFqEx-cover_lg.webp&q=75"></div>
 
 連鎖超市常溫貨架上，不到70元的平價洗選蛋一掃而空，而冷藏蛋品則可見超市張貼限購4盒的公告。雜糧行外，買蛋民眾也絡繹不絕，這段期間雞蛋零售價每台斤已經上漲十多元，民眾認為偏貴，但還能接受。
 
@@ -112,7 +106,7 @@
 
 台北市蛋商公會理事長林天來指出，「不是說漲價蛋會跑出來，暫時不要漲，大家好啊，減差不多1成，若1成恢復就會降價了。」
 
-農業部畜牧司副司長周志勳表示，「預計在116年（1月）的中旬以後，隨著春節的加工備貨以及需求趨緩、學校寒假開始，蛋價可望回穩。」
+農業部畜牧司副司長周志勳表示，「預計在2027年（1月）的中旬以後，隨著春節的加工備貨以及需求趨緩、學校寒假開始，蛋價可望回穩。」
 
 而針對台北市衛生局近期公布，1款來自台南官田平飼生產的動物福利蛋，抗生素稍微超標，產品上張貼的動物福利標章，核發的動物社會研究會表示會先行撤銷。
 
@@ -124,11 +118,9 @@
 ---
 ### 總預算案牽動普發1萬時程 總統府籲明年1/5前完成三讀
 
-*2026-12-18 13:40｜更新：2026-12-18 14:07｜方雋淮*
+*2026-12-18 13:40｜更新：2026-12-18 14:33｜方雋淮*
 
 九合一大選落幕，有8位立委將轉戰地方首長職務，立法院會今（18）日安排臨別感言，要「畢業」的立委也找同仁合照留念。不過明（2027）年度總預算案仍在立法院審議，何時能三讀通過，牽動普發現金1萬元的時程。總統府再喊話要立院盡速審議，希望能在明年1月5日前完成三讀，普發1萬元就有機會趕在農曆年前入帳。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305289%2Fconversions%2FEaeDGIT3cNxLmlBdUjdBDza4OjQD2bMPWlDaiVa5-cover_lg.webp&q=75"></div>
 
 拿出手機跟大家自拍，民進黨立委王美惠要留下跟立院同仁在議場的身影，因為月底她將離開立委身分，轉任嘉義市長。
 
@@ -144,13 +136,11 @@
 
 
 ---
-### 第3批F-16新式戰機分批抵台 另3架待協調管制接裝作業
+### 第3批F-16新式戰機抵台 飛官比「21」手勢降落台東
 
-*2026-12-18 12:34｜更新：2026-12-18 13:50*
+*2026-12-18 12:34｜更新：2026-12-18 14:32｜葉霈萱*
 
-第3批F-16新式戰機分批抵台 另3架待協調管制接裝作業
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305290%2Fconversions%2FKHSRDlOk2MsWb6L9v9GrNeKLFy90sYLCPPZtiLua-cover_lg.webp&q=75"></div>
+第3批F-16新式戰機抵台 飛官比「21」手勢降落台東
 
 台灣向美方採購的第3批F-16 Block 70戰機，今（18）日上午先有3架飛抵志航基地。空軍司令部表示，為配合美方支援調度，第3批戰機採2批次抵台，其餘3架將依協調情況，管制接裝作業。
 
@@ -158,13 +148,103 @@
 
 
 ---
-### 中國醫護理師管制區內擺拍上傳 涉犯醫療法最高處25萬元罰鍰
+### 美國務院重申對台政策不變 駁中方稱「不挺台」引述不準確
 
-*2026-12-18 12:34｜更新：2026-12-18 14:01｜林健生*
+*2026-12-18 12:34｜更新：2026-12-18 15:15｜陳昌維*
+
+「川習四會」落幕後，中方隨即宣稱「川普不支持台灣地區領導人的想法和舉動」，但美國國務院駁斥相關引述並不準確，並重申對台政策沒有改變。陸委會副主委沈有忠今（18）日更指出，中國官方經常超譯或扭曲，強調台美保持密切溝通。
+
+「川習四會」落幕後，中方隨即宣稱「川普不支持台灣地區領導人的觀點和行為」，但川普本人受訪澄清「幾乎沒有討論到台灣問題」，美國國務院也表示，中國外交部的引述不準確，並重申美國對台政策沒有改變。
+
+國民黨立委賴士葆表示，「我們這裡應該有用力量，所以現在美國有被拉回來，說維持現狀不變、對台政策不變，所以可見得美國等於在中國大陸跟台灣之間在搖擺，什麼地方的壓力大，他就會向那邊妥協一點。」
+
+民進黨立委王定宇指出，「不管是美國或者是日本的高市早苗，都呈現的是對台政策態度不變，高市早苗還強調不會收回『台灣有事論』，這些客觀的事實讓習近平很沒面子，所以透過自己說、自己寫，然後掛別人的名字，這種宣傳方式，我覺得在現在快速資訊的時代，這種做法大概只能騙他們自己人。」
+
+對於中方的說法，台灣外交部第一時間駁斥，陸委會也批評對岸是曲解、超譯川普的言論。
+
+陸委會副主委沈有忠回應，「我們也有注意到說，在白宮的還有相關官員的談話裡面，也有特別提到反對單方面、片面地去改變現狀，所以我覺得如果說按照新華社或者是中國外交部這種超譯的邏輯的話，不妨也可以把它翻譯成，美國是反對大陸地區領導人任何改變現狀的這種企圖、想法和舉動。」
+
+而明（2027）年1月即將啟用的中國廈門翔安機場，與金門機場相距只有10公里，引發飛安疑慮。沈有忠強調，雙方已達成包含固定航道、飛航高度落差等協議，但對於對岸提出的「兩地共用」新模式，認為那是中共「單方面」的規畫跟構想，不存在「金廈共用」。
+
+沈有忠指出，「不管是融合的政策、同城的政策，都是他們統戰的一種說法，所以像是這個金廈大橋啦，或者說金門通道，甚至是專門留一個金門航廈，這一些我們都會再進一步地來去做一些因應。」
+
+沈有忠也強調，兩岸之間不可能完全沒往來，也不可能所有民生事務都要上綱到「九二共識」才能談，認為此次攸關飛安的協議就是良好案例，重申雙方都必須面對的議題，基本上都不應該受到政治前提的干擾。
+
+
+---
+### 梁傑財案15歲兇嫌獲准返家候審 法官認定未參與致命毆打
+
+*2026-12-18 14:40｜更新：2026-12-18 15:14｜施慧中*
+
+美國紐約華裔廚師梁傑財遭青少年圍毆身亡後，家屬將在18日稍晚為他舉行葬禮。而涉案15歲少女亞娜傑克森，昨（17）日獲布魯克林家事法院裁定「有條件釋放」，得以返回康乃狄克州住家由母親監護，引發場外大批民眾抗議，表達強烈不滿。
+
+華裔廚師梁傑財葬禮前一天，15歲涉案少女亞娜傑克遜獲法官裁定有條件釋放，她剪短橘色長髮，外套拉鍊拉高，快步離開。紐約布魯克林家事法院外，抗議者痛批，梁傑財11歲的兒子從此失去父親，嫌犯卻能回家過耶誕節。
+
+示威者妮基萬克表示，「我們害怕，我們憤怒，因為沒有安全感。」
+
+示威者麥克唐諾說：「這種年輕人不應該犯了罪還能逍遙法外，這是暴力犯罪，沒有人可以在施暴後這樣全身而退，尤其是犯下殺人罪的人。」
+
+亞娜傑克森面臨三級意圖傷人、三級恐嚇，以及地鐵逃票的盜用服務等3項輕罪，並未被控謀殺。雖然檢方指控她協助挑起最初的衝突，並以她在過去半年有10次失蹤紀錄、具高度逃亡風險為由，強烈反對釋放，但法官仍採信辯方主張，認為她沒有離開車廂、沒有參與月台上的致命毆打，且羈押10天已屬過長。
+
+法官最終准許她隨母親返回康乃狄克州家中候審，並下令她必須接受善牧服務機構的遠端監督、在家遠距上課，禁止以任何形式聯絡本案其他涉案人。下次開庭時間為明（2027）年1月11日，辯護律師已請求讓她在下次庭訊時不用親自到庭。
+
+至於本案另外2名嫌犯，年紀最長的17歲少年蓋迪斯特，已經以成年人身分遭二級謀殺等13項罪名起訴，他不認罪，目前無保羈押，2027年2月8日再開庭。另一名案發後才滿13歲的嫌犯羅德里格斯，受限於紐約州法，目前仍由少年家事法庭體系處理，最高面臨18個月的拘留，下次開庭時間是2027年1月11日。
+
+
+---
+### 竹東祖孫過斑馬線險遭撞 警方：未停讓行人最高罰6千元
+
+*2026-12-18 14:59｜更新：2026-12-18 15:14｜薛宜家*
+
+「行人地獄」再現，這次發生在新竹縣竹東鎮，1名阿嬤帶著2個孫子走在斑馬線上，眼睜睜看著汽機車未停讓、持續從眼前經過，最後一輛車甚至幾乎緊貼祖孫3人，差點釀成意外。警方表示，未停讓行人已違反《道路交通管理處罰條例》，最高可罰6000元。
+
+祖孫3人走在行穿線上，陸續有汽、機車經過，最後一輛黑色轎車轉彎時更是未停讓，車身幾乎「刷過」3人，隨即駛離。當事人家屬氣憤表示，孩子和長輩差一點要被撞飛。
+
+竹東分局二重埔派出所所長林倪均指出，「不暫停讓行人先行通過，已違反《道路交通管理處罰條例》第44條規定，可處新台幣1200元以上、6000元以下罰鍰。」
+
+重回事發現場，緊鄰住宅區的大路口其實設有紅綠燈，事發當下行人是按照路口號誌通行，卻險些被撞。當地民眾表示，平常通行並沒有覺得有異狀，應該是駕駛人停讓的同理心不夠。路權團體建議，道路設計可藉由「行穿線退縮」等手法，讓駕駛速度自動放緩。
+
+當地民眾說：「我覺得車子有很大問題耶，就是看到路人還沒有減速的感覺，對，這樣很不OK。」
+
+還路於民行人路權促進會祕書長吳宜蒨指出，「道路過寬，容易讓駕駛人速度變很快，所以做行人庇護島，它可以減少汽車轉彎的半徑幅度，自然而然放慢速度。」
+
+民團表示，道路設計可以改變駕駛人的用路習慣，庇護島也可保障行人通行中的安全。而當地警方也再度呼籲，駕駛人行經行人穿越道時，應減速並停車禮讓行人。
+
+
+---
+### 屏東居服員遭陌生男毆打骨折 警已鎖定嫌犯加強巡邏
+
+*2026-12-18 12:34｜更新：2026-12-18 15:20｜許猛㨗*
+
+屏東鹽埔一名女性居服員到日照中心上班時，遭陌生男子噴辣椒水並持甩棍毆打，導致右腿骨折。由於附近往來多為長者及師生，消息一出引起當地恐慌，警方獲報循線追查，目前已鎖定嫌犯身分，將全力查緝涉案嫌犯到案。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305307%2Fconversions%2FQSk0X6Dhh2fYrjSPLW0QJTvBziThWueFCDJRlE1w-cover_lg.webp&q=75"></div>
+
+居服員一下車，隨即有男子衝出噴辣椒水並以甩棍毆打她。事發在屏東鹽埔某日照中心外，吳姓女居服員14日一早上班就遭攻擊，導致右腿骨折。
+
+居服員同事說：「她下車的時候，我有聽到她尖叫，她在持續尖叫的時候，我就覺得很奇怪，我就直接從那邊衝出來，就看到有一個人在打她，然後她已經（跑）到那邊去了。」
+
+居服員親友曾先生表示，「也不認識，她剛考上居服員才去上班，平時也沒跟人家有什麼結怨，很單純的一個妹妹，她很恐懼啊，可能以後都會有陰影。」
+
+親友表示，吳姓居服員不認識攻擊者，也沒跟人結怨，案件疑似為隨機攻擊。由於日照中心附設在某科技大學內，嫌犯一見吳姓居服員的同事出來並按了緊急按鈕，就立刻從鄰近側門離開、騎車逃逸，至今尚未查獲。
+
+科大學生說：「太扯了吧，難怪前幾天有警察來。」
+
+當地店家表示，「不安全啊，會擔心啊，我們家長一定會擔心，因為我們住在那邊那麼久了，從來沒有發生這種事情。」
+
+長者在輪椅或椅子上聽其他學員唱歌，日照中心內有多名行動不便長者，周邊來往的也幾乎都是科大師生，攻擊事件一出引起當地民眾擔憂。
+
+屏東縣警局里港分局副分局長吳怡賢指出，「本案里港警分局目前已鎖定犯嫌身分，並報請屏東地檢署指揮偵辦，將盡速查緝犯嫌到案。」
+
+由於案發地周邊多為農田跟滯洪池，地理位置偏僻，事發後，員警在周邊道路來回巡邏，並強調已鎖定嫌犯身分，將全力查緝涉案嫌犯到案，維護治安。
+
+
+---
+### 中國附醫護理師疑管制區拍片 衛生局：涉犯醫療法可罰25萬
+
+*2026-12-18 12:34｜更新：2026-12-18 14:32｜林健生*
 
 台中中國醫藥大學附設醫院遭投訴，有護理師在手術室的管制區內拿手機拍片擺拍並上傳社群平台，不僅涉及在留言區疑似霸凌學妹，影片背景的白板更直接拍到病患姓名、年齡與臨床診斷等私密個資。台中市衛生局介入了解後已立即啟動行政調查，認定行為人涉犯《醫療法》，最高可處25萬元罰鍰；院方則強調，已完成內部調查並依規懲處。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305292%2Fconversions%2FZOSofFUvG3qEppXvlzs8BPv4mSKLwHdD2ZDHjCW3-cover_lg.webp&q=75"></div>
 
 影片中1名身穿手術服的護理師坐在門口椅子上看著手術房內，發現同事拿手機拍攝後開心比手勢；另一段影片則拍到2名護理師嘻笑看著斜後方的同仁，但白板上卻寫滿患者個資。這2段畫面來自中國附醫的手術室，但裡頭屬於高度管制範圍，護理師怎麼可以拿著手機擺拍？
 
@@ -181,6 +261,26 @@
 律師林瓊嘉指出，「將觸犯《刑法》洩漏秘密罪、《個人資料保護法》，洩漏敏感資訊及醫療規定最重可處5年以下有期徒刑。」
 
 律師表示，除了刑事責任，當事人還可能面臨停業或廢止執照等行政處分，並須承擔病患提出的民事賠償請求。台中市衛生局強調，後續若查出院方督導不周，同樣可依違反《醫療法》，最高可處25萬元罰鍰，並將持續要求醫療機構落實人員管理與保密義務。
+
+
+---
+### 歐盟對TikTok祭680億重罰 要求停用無限滑動等易上癮功能
+
+*2026-12-18 12:34｜更新：2026-12-18 14:31｜張淑芬*
+
+歐盟17日對TikTok開出近680億台幣天價罰款，創下《數位服務法》上路以來最高紀錄。歐盟指出，平台無限滑動、自動播放等設計，容易讓人沉迷且危害兒童健康，要求限縮成癮功能，並禁止未成年人夜間使用；TikTok對此反批缺乏客觀證據，將提出上訴。
+
+歐盟17日宣布開出創紀錄的19.1億歐元罰款，重罰TikTok違反《數位服務法》。歐盟執委會認定，TikTok利用無限滑動、影片自動播放、不斷推播通知，以及高度個人化推薦等成癮性的設計，讓使用者不斷觀看且難以停止，尤其對兒童及青少年身心健康造成風險。
+
+歐盟執委會發言人雷尼耶指出，「在歐洲有15%的未成年人每天使用TikTok超過4小時，這相當於他們人生超過10年的時間，造成的後果相當嚴重，包括睡眠不足、焦慮、憂鬱和孤獨感，以及自我評價降低等，這還只是其中幾項。」
+
+歐盟也要求TikTok修改平台設計，包括停用無限滑動等容易讓人上癮的功能、加入有效的螢幕使用時間休息機制，並防止未成年人在夜間使用，否則可能面臨進一步裁罰。
+
+這次罰款是歐盟《數位服務法》2023年上路以來開出的最高額罰款。歐盟去（2025）年12月曾對馬斯克旗下社群平台X開罰1.2億歐元，理由包括付費認證誤導使用者，以及廣告資訊不透明；今年7月也初步認定Meta旗下Facebook及Instagram的成癮性設計違反相關規定，要求業者改善。歐盟希望透過這次重罰向全球社群媒體平台表明，必須正視平台設計對使用者造成的傷害，尤其是兒童。
+
+歐盟執委會發言人雷尼耶表示，「今天我們向所有平台傳達的訊息非常明確，如果你們忽視對公民造成的傷害，尤其是對兒童造成的傷害，就必須為此承擔責任。」
+
+TikTok在歐盟擁有1億8900萬名使用者，接近歐盟人口的一半，有相當比例是未成年人。歐盟執委會引用公開資料指出，TikTok透過成癮性設計迅速吸引使用者注意力，使用者每天輕易就可能觀看超過500部的影片，形成難以控制的過度使用行為。面對歐盟重罰，TikTok強烈反對，指控裁決並非基於客觀證據，並表示將向歐盟法院提出上訴。
 
 
 ---
@@ -2167,93 +2267,3 @@ Ngay trước thềm tiệc tối, Tổng thống Mỹ Donald Trump và Chủ t�
 Tuyên bố của Nhà Trắng cho biết, thỏa thuận thương mại mới mở ra bước tiến lớn khi Việt Nam đồng ý xóa bỏ thuế nhập khẩu cho loạt hàng hóa Mỹ gồm sữa, một số dòng xe, thiết bị y tế và hóa chất; đồng thời nới lỏng rào cản nhập khẩu thịt, ethanol, công nhận tiêu chuẩn an toàn ô tô Mỹ và siết chặt bảo hộ sở hữu trí tuệ. Đáng chú ý, gói cam kết mua sắm từ phía Việt Nam đạt giá trị hàng chục tỷ USD, bao gồm hợp đồng mua và thuê 39 máy bay Boeing trị giá khoảng 16,5 tỷ USD, 2,6 tỷ USD nông sản Mỹ và khoảng 1 tỷ USD trang thiết bị quốc phòng.
 
 Thâm hụt thương mại của Mỹ đối với Việt Nam tiếp tục xu hướng gia tăng, chỉ tính riêng 10 tháng đầu năm 2026 đã chạm mức 225 tỷ USD. Trước đó, phía Mỹ đã đề xuất áp dụng mức thuế tối đa 35% lên hàng hóa Việt Nam; thông qua hiệp định thương mại lần này, mức thuế có triển vọng giảm còn 20%, song mức thuế suất chính thức vẫn phụ thuộc vào quá trình điều tra của Mỹ và dự kiến được ấn định vào đầu năm 2027. Giới chuyên gia cho rằng mất cân bằng thương mại vẫn là bài toán khó đặt ra cho cả Mỹ và Việt Nam.
-
-
----
-### Cảnh báo an ninh về hệ thống vệ tinh định vị toàn cầu GNSS
-
-*2026-12-16 18:26｜Tố Nga*
-
-Gần đây, một đơn vị nước ngoài đăng tải thông tin cho biết sẽ chi trả 500 USD mỗi năm cùng dịch vụ định vị miễn phí để thu hút người dân Đài Loan lắp đặt các trạm định vị thuộc hệ thống vệ tinh GNSS. Tuy nhiên, hệ thống này bị nghi ngờ có liên quan đến tổ hợp công nghiệp quốc phòng Trung Quốc, làm dấy lên lo ngại dữ liệu thu thập được có thể được sử dụng để nâng cao độ chính xác trong các cuộc tấn công bằng tên lửa và máy bay không người lái của Trung Quốc.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305114%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Gần đây, đơn vị cung cấp dịch vụ định vị chính xác cao ở nước ngoài GEODNET đã tung quảng cáo về một thiết bị định vị toàn cầu GNSS có hình dáng giống chiếc đĩa. Theo đó, người dùng chỉ cần lắp thiết bị này lên mái nhà, là có thể nâng cao độ chính xác của tín hiệu định vị GPS quanh khu vực.
-
-Doanh nghiệp này đã đưa ra mức chi trả 500 USD mỗi năm kèm dịch vụ định vị miễn phí để thu hút người dân lắp đặt trạm GNSS trên mái nhà. Hiện trên toàn Đài Loan đã có 47 trạm được lắp đặt, nhưng hệ thống này bị phanh phui có liên quan đến công nghiệp quốc phòng Trung Quốc và tiềm ẩn nguy cơ tăng độ chính xác cho tên lửa hay thiết bị bay không người lái của Trung Quốc khi triển khai tấn công. Dù doanh nghiệp phủ nhận liên hệ với quân đội Trung Quốc, Cục An ninh Quốc gia đã nắm được vị trí 47 trạm bao phủ khoảng 70 doanh trại quân sự, nhận định tồn tại nguy cơ an ninh quốc gia và sẽ rà soát, xử lý toàn diện.
-
-==Ông Trần Tuấn Vũ vs. Ông Thái Minh Ngạn // Ủy viên Lập pháp Đảng Dân tiến vs. Cục trưởng Cục An ninh Quốc gia== 47 vị trí đã nắm được có nơi còn nắm được cả số nhà phạm vi bao phủ bán kính 20 km xung quanh nó thì khoảng có 70 doanh trại quân sự bao gồm cả căn cứ Thanh Tuyền Cương; đằng sau liệu có tồn tại một mạng lưới phối hợp có tổ chức đang hỗ trợ Trung Quốc thực hiện công tác định vị mục tiêu quân sự hay không.
-
-Thủ đoạn can thiệp nhắm vào Đài Loan từ phía Trung Quốc ngày càng đa dạng. Có thông tin cho rằng họ đã lợi dụng các băng đảng mở tiệm cho vay nặng lãi và quán ăn gần doanh trại, dùng chiêu thức cho vay để lôi kéo sĩ quan, binh sĩ Đài Loan quy thuận nhằm đổi lấy tin tình báo.
-
-==Cục trưởng Thái Minh Ngạn // Cục An ninh Quốc gia== Nhiều khả năng Trung Quốc lợi dụng những cứ điểm này để gây dựng các mối quan hệ với người bên trong quân đội hoặc dùng vật chất dụ dỗ, lôi kéo nhằm thu thập các thông tin tình báo quân sự liên quan để làm sự trao đổi.
-
-Trước nguy cơ can thiệp bầu cử có chủ đích từ Trung Quốc, Cục An ninh Quốc gia cũng đã ứng dụng AI nhằm phát hiện, truy vết các tài khoản bất thường trên không gian mạng, và xây dựng cơ chế tiếp nhận và điều tra xử lý.
-
-
----
-### Diễn đàn Đài Bắc - Thượng Hải diễn ra trong thời điểm nóng
-
-*2026-12-16 18:26｜Đàm Lân*
-
-Diễn đàn Đài Bắc – Thượng Hải đã được khai mạc vào hôm nay, với đoàn đại biểu khoảng 100 người do Phó Thị trưởng Thượng Hải Lư Sơn dẫn đầu sang thăm Đài Loan. Tuy nhiên, cùng thời điểm, hoạt động quân sự gây sức ép của Trung Quốc quanh Đài Loan vẫn tiếp diễn. Thị trưởng Đài Bắc Tưởng Vạn An nhấn mạnh, đối đầu giữa hai bờ eo biển càng giảm thì cơ hội thúc đẩy đối thoại hòa bình và cùng phát triển thông qua Diễn đàn sẽ càng được mở rộng.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305113%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Diễn đàn Thành phố Đài Bắc - Thượng Hải chính thức diễn ra vào ngày 16; nghệ sĩ Đào Tinh Oánh đảm nhận vai trò người dẫn chương trình, phá vỡ thông lệ trước đây khi người dẫn thường là các quan chức, học giả hoặc đại diện giới doanh nghiệp.
-
-Chính quyền Thành phố Đài Bắc và Thượng Hải đã ký kết hai biên bản ghi nhớ hợp tác về lĩnh vực công nghiệp thời trang và kinh nghiệm giao thông, với sự chứng kiến của Thị trưởng Tưởng Vạn An. Tuy nhiên, trong lúc hoạt động giao lưu giữa hai bờ eo biển diễn ra, theo thông tin từ Bộ Quốc phòng Đài Loan cho biết, trong ngày 15 đã phát hiện 2 lượt máy bay quân sự, 7 lượt tàu quân sự và một tàu công vụ Trung Quốc hoạt động tại khu vực xung quanh eo biển Đài Loan. Trong khi đó, tại tiệc chiêu đãi vào tối hôm trước, Phó Thị trưởng Thượng Hải Lư Sơn lấy chữ Thân làm chủ đề chính, nhấn mạnh thông điệp Hai bờ eo biển là một nhà. Và trong bài phát biểu kéo dài 15 phút tại phiên diễn đàn chính, nội dung được đề cập tương đối gần gũi với đời sống, tập trung vào chủ đề giao lưu giữa các thành phố.
-
-
----
-### Mưa sao băng Geminids đạt cực đại, với mật độ 150 vệt/giờ
-
-*2026-12-16 18:26｜Tố Nga*
-
-Mưa sao băng Song Tử năm nay hoạt động từ ngày 4 đến ngày 20 tháng 12, với mật độ cực đại có thể lên đến 150 vệt mỗi giờ. Các khu vực Trung Nam bộ được đánh giá là những địa điểm quan sát lý tưởng nhất; tuy nhiên, tại Nam Đầu, một sinh viên đại học đã bị trượt xuống sườn dốc vào rạng sáng hôm qua khi đi ngắm mưa sao băng, rất may nạn nhân vẫn tỉnh táo và bình an sau khi được đưa đến bệnh viện.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305112%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Hòa nhịp cùng trào lưu săn mưa sao băng đợt này, nhiều gia đình đã tìm đến Công viên She-ding tại Kenting, và sử dụng chế độ tiểu hành tinh trên máy quay ghi lại trọn vẹn khoảnh khắc mưa sao băng Geminids (Song Tử) vào rạng sáng 13/12. Đến tối 14, tại khu vực bãi đỗ xe hồ Mei-nong cũng ghi nhận người dân quan sát được 3 vệt sao băng chỉ trong vòng 30 phút, ngoài ra nhiều người cũng tập trung về Qi-jin để chiêm ngưỡng hiện tượng thiên văn này.
-
-Mưa sao băng Song Tử đã chính thức bước vào thời điểm cực đại vào tối ngày 14/12, với mật độ tối đa 150 vệt mỗi giờ. Bảo tàng Thiên văn Thành phố Đài Bắc cũng đã xin cấp phép bản quyền hình ảnh từ hai đài thiên văn khác để tổ chức phát sóng trực tiếp kết hợp thuyết minh kiến thức trực tuyến để phục vụ người xem.
-
-==Người phụ trách phát sóng và thuyết minh== Vì vậy những vệt sao băng mà mọi người đang nhìn thấy chỉ cần là sao băng bay theo hướng đi xuống, thì tất cả đều là một phần của mưa sao băng Geminids.
-
-Thời tiết những ngày gần đây có nhiều biến động, nhưng theo đánh giá của chuyên gia, điều kiện ngắm sao ở khu vực Trung Nam bộ và các vùng núi cao vẫn khá lý tưởng, đồng thời lưu ý người dân khu vực Nam bộ nên chọn những khu vực quang đãng, ít ô nhiễm ánh sáng để quan sát trọn vẹn nhất.
-
-==Ông Chung Định An // Thuyết minh viên Bảo tàng Thiên văn Nam Doanh== Nếu tính riêng tại Đài Nam thì có thể kể đến Bảo tàng Thiên văn Nam Doanh, hoặc dọc theo tuyến ven biển như tác phẩm Cây Sự Sống ở Tỉnh Tử Cước Hay một số chòi ngắm chim cò thìa mặt đen, v.v.
-
-Dù mưa sao băng dễ dàng quan sát bằng mắt thường, nhưng việc chọn điểm ngắm sao thiếu ánh sáng vào ban đêm vẫn tiềm ẩn nhiều rủi ro. Rạng sáng ngày 15, một nam sinh ở Nam Đầu trong lúc tìm vị trí ngắm mưa sao băng đã sơ ý trượt chân rơi xuống sườn dốc có độ cao 6 mét, may mắn là nam sinh vẫn tỉnh táo; lực lượng cứu hỏa đã dùng thang rút đưa nạn nhân lên nơi an toàn, hiện sức khỏe đã ổn định sau khi được chuyển đến bệnh viện điều trị.
-
-
----
-### Đài Loan sẽ áp dụng mô hình thuốc tránh thai như Nhật Bản
-
-*2026-12-16 18:25｜Đàm Lân*
-
-Hiện nay, tại Đài Loan, việc tiếp cận thuốc tránh thai bắt buộc phải thông qua thăm khám và kê đơn của bác sĩ. Bộ Y tế và Phúc lợi Đài Loan cho biết trong thời gian tới sẽ tham khảo mô hình đang được triển khai tại Nhật Bản, cho phép đồng thời việc mua thuốc theo đơn của bác sĩ và sử dụng thuốc theo hướng dẫn của dược sĩ. Dự kiến quy định pháp lý sẽ hoàn tất vào quý I năm sau, sau đó sẽ thí điểm tại một số nhà thuốc.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305111%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Trong trường hợp quan hệ tình dục không sử dụng biện pháp bảo vệ và không có ý định mang thai, chị em phụ nữ cần nhanh chóng đến cơ sở y tế để được kê đơn và sử dụng thuốc trong khoảng thời gian có hiệu quả nhằm giảm nguy cơ mang thai. Trong thời gian tới, Đài Loan dự kiến sẽ áp dụng theo mô hình của Nhật Bản để điều chỉnh quản lý thuốc tránh thai khẩn cấp theo hướng song song hai kênh: bên cạnh hình thức kê đơn của bác sĩ như hiện nay, sẽ bổ sung thí điểm cho phép dược sĩ đánh giá và hướng dẫn sử dụng thuốc. Bộ Y tế và Phúc lợi cho biết, sớm nhất trong quý I năm sau sẽ hoàn tất thủ tục pháp lý và chọn một số nhà thuốc để thí điểm. Chính sách này được kỳ vọng có thể giúp phụ nữ tiếp cận thuốc tránh thai khẩn cấp kịp thời, an toàn, chuyên nghiệp, thuận tiện và đảm bảo quyền riêng tư.
-
-
----
-### ผู้ให้บริการต่างชาติ ชักจูง ปชช. ตั้งสถานีฐานระบุตำแหน่งบนดาดฟ้า
-
-*2026-12-16 18:24｜จารุวรรณ สุทธิธนกูล*
-
-สวัสดีค่ะขอต้อนรับเข้าสู่ PTS โฟกัสไต้หวัน ประจำวันที่ 16 ธันวาคม กับดิฉัน มณฑิรา ไชยวุฒิ คุณผู้ชมคะ ช่วงที่ผ่านมามีบริษัทต่างชาติประกาศรับสมัครผ่านทางออนไลน์ โดยเสนอค่าตอบแทนปีละ 500 ดอลลาร์สหรัฐ เพื่อจูงใจให้ประชาชนไต้หวันติดตั้งสถานีอ้างอิงระบบดาวเทียมนำทางทั่วโลก อย่างไรก็ตาม ระบบดังกล่าวถูกแฉว่ามีความเชื่อมโยงกับการทหารของจีน ซึ่งอาจถูกนำไปใช้เพิ่มความแม่นยำในการโจมตีจากกองทัพจีนได้
-
-GEODNET ผู้ให้บริการระบุตำแหน่งความแม่นยำสูงจากต่างประเทศ โฆษณาชูจุดเด่นว่าติดตั้งง่าย เพียงวางบนดาดฟ้าก็ช่วยเพิ่มความแม่นยำของ GPS โดยรอบได้
-
-จ่ายปีละ 500 ดอลลาร์สหรัฐ พร้อมบริการระบุตำแหน่งฟรี ดึงดูดประชาชนให้ติดตั้งสถานีฐานระบบดาวเทียมนำทางทั่วโลก (GNSS) ทั่วไต้หวันแล้ว 47 จุด แต่กลับมีรายงานว่า GEODNET อาจเกี่ยวพันกับอุตสาหกรรมกลาโหมจีน ที่อาจช่วยให้ขีปนาวุธและโดรนของจีนยิงแม่นขึ้น แม้บริษัทจะออกมาปฏิเสธว่าไม่เกี่ยวข้องกับกองทัพจีน แต่สำนักงานความมั่นคงแห่งชาติของไต้หวัน (NSB) ทราบพิกัดทั้ง 47 จุดแล้ว ซึ่งครอบคลุมค่ายทหารราว 70 แห่ง โดยประเมินว่ากระทบความมั่นคงของชาติ พร้อมเตรียมเดินหน้าตรวจสอบและกวาดล้าง
-
-==เฉินจวิ้นอวี่ สส. พรรค DPP vs. ไช่หมิงเยี่ยน ผอ. สำนักงานความมั่นคงแห่งชาติไต้หวัน (NSB)== ทราบพิกัดทั้ง 47 แห่งแล้ว บางจุดรู้ละเอียดถึงเลขที่บ้าน พื้นที่โดยรอบในรัศมี 20 กิโลเมตร ครอบคลุมค่ายทหารประมาณ 70 แห่ง รวมถึงฐานทัพชิงเฉวียนกัง เบื้องหลังอาจมีเครือข่ายที่คอยประสานงานเป็นระบบ คอยช่วยจีนระบุพิกัดเป้าหมายทางทหาร?
-
-นอกจากนี้ ยังมีรายงานว่า พบกลุ่มอิทธิพลมืดเปิดร้านอาหารใกล้ค่ายทหารบังหน้าเพื่อปล่อยเงินกู้นอกระบบ ล่อลวงทหารไต้หวันให้ข้อมูลแลกเงินกู้
-
-==ไช่หมิงเยี่ยน ผอ. สำนักงานความมั่นคงแห่งชาติไต้หวัน (NSB)== เป็นไปได้ว่าจีนอาจใช้จุดนี้ ผูกมิตรกับกำลังพลของเรา หรือยื่นผลประโยชน์ล่อใจ เพื่อแลกกับข้อมูลข่าวกรองทางทหาร
-
-ทั้งนี้ เพื่อรับมือกับการแทรกแซงการเลือกตั้งของจีน สำนักงานความมั่นคงแห่งชาติไต้หวัน ยังใช้ AI ค้นหาและติดตามบัญชีต้องสงสัย พร้อมจัดตั้งกลไกตรวจสอบแล้ว

@@ -1,3 +1,43 @@
+### Court fight looms as Trump races for project approvals
+
+*2026-12-18 15:29*
+
+added by RTHK
+
+Court fight looms as Trump races for project approvals
+
+2026-12-18 HKT 15:29
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882032_2_20261218143620.jpg&q=75" alt="Protesters demonstrate against the closure of East Potomac Golf Links in Washington. File photo: Reuters"></div>
+
+Protesters demonstrate against the closure of East Potomac Golf Links in Washington. File photo: Reuters
+
+Washington DC officials are seeking to block a planning board from approving three of US President Donald Trump’s construction projects in the nation's capital, saying the process is being fast-tracked before Democrats take control of Congress next month. In a lawsuit filed in federal court in Washington on Thursday, local officials asked a judge to halt a December 31 meeting in which the Trump-aligned planning board is expected to approve his construction of a professional-level golf course at East Potomac Park, as well as his overhaul of the Tidal Basin reservoir and the Lincoln Memorial promenade. The lawsuit is one of several legal challenges to Trump's multi-billion-dollar effort to redesign and construct new landmarks across Washington, a campaign that has drawn fierce opposition from local officials and congressional Democrats. The lawsuit alleged that none of the three projects have undergone statutorily mandated review processes or have been explained in sufficient detail for the public to understand them. "Nonetheless, the commission has barrelled ahead to schedule a final vote on each one – all for the transparent purpose of securing approval of these significant projects before a new Congress is sworn in and the commission’s membership turns over in the new year," the lawsuit alleged. The lawsuit was brought by Brian Schwalb, an elected Democrat authorised to file lawsuits on behalf of Washington's residents. The lawsuit was joined by District of Columbia council chairman Phil Mendelson, who holds a seat on the planning commission. Schwalb and Mendelson say the public would be harmed by the destruction of cherry trees, the loss of recreation spaces and "detours stacked on detours" caused by road closures. The 12-strong commission has considerable influence over what gets built in the nation's capital. Under a 1952 federal law, its members represent a mix of presidential appointees, federal agency heads, congressional leadership and local officials. Trump has appointed allies to the planning board and it currently has an eight-to-four majority aligned with him. That balance is expected to shift on January 3 when Democrats take over two seats reserved for congressional leaders, potentially creating a even split that would deadlock on approving projects. (Reuters)
+
+Edited by Tony Sabine
+
+
+---
+### Seven more new drugs approved under '1+' mechanism
+
+*2026-12-18 15:20*
+
+added by RTHK
+
+Seven more new drugs approved under '1+' mechanism
+
+2026-12-18 HKT 15:20
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882035_1_20261218142559.jpg&q=75" alt="The latest additions bring to 30 the number of drugs approved under the '1+' system for treating serious or rare diseases. Photo courtesy of Information Services Dept"></div>
+
+The latest additions bring to 30 the number of drugs approved under the '1+' system for treating serious or rare diseases. Photo courtesy of Information Services Dept
+
+Seven more new drugs have been approved for registration under the "1+" drug approval mechanism, bringing the total approved under it to 30, the government announced on Friday. The seven drugs include two in different dosages for treating symptomatic obstructive hypertrophic cardiomyopathy, one for treating advanced or metastatic non-small cell lung cancer, and four in different dosages for treating schizophrenia, offering patients more treatment options. A spokesman said the government would continue to accelerate the introduction of innovative drugs and medical devices so that patients can gain early access to advanced diagnosis and treatment, while developing Hong Kong into an international health and medical innovation hub. The "1+" mechanism has been in force since November 1, 2023, to facilitate the registration of new drugs used to treat serious or rare diseases. Of the 30 drugs approved under the mechanism, eight have been listed in the Hospital Authority Drug Formulary, six of them under the "Special Drug" category. If prescribed under specified clinical applications, patients pay only the standard fee of HK$20 every four weeks, significantly easing their financial burden and realising the concept of "good drugs for use in Hong Kong," the government said in a statement.
+
+Edited by Tony Sabine
+
+
+---
 ### JPMorgan racing for AI quantum of solace by July
 
 *2026-12-18 13:57*
@@ -54,7 +94,7 @@ AI fear as Tsinghua postdoc beats encryption puzzle
 
 GPT‑6.3 Astra, the Tsinghua researcher says, needed just 10 hours to come up with a new algorithm for an encryption algebra puzzle. File photo: Reuters
 
-A researcher at China's top university says artificial intelligence helped him find a new way to attack encryption that underpins everything from online banking to bitcoin. Zhang Kaiyi's findings are theoretical and do not pose an immediate threat – but the computer scientist said he is "genuinely worried" that cutting-edge AI may have the power to wreak online havoc. "What concerns me most is how little it took to obtain my result," said Zhang, a postdoctoral researcher at Tsinghua University in Beijing. "I used only publicly available AI models and consumed the equivalent of roughly nine weekly usage quotas", he said, at a cost in US dollar terms of "probably less than $1,000". The US National Security Agency in early December urged organisations to switch more quickly to encryption designed to withstand increasingly substantial threats from AI and, further down the line, quantum computing. Bitcoin has shed around 30 percent of its value in the past month as fears grow that AI could break encryption protecting online data and communications, including cryptocurrencies. Zhang said he deployed the mathematics skills of 6.3 Astra, the latest model from ChatGPT-maker OpenAI, to target an algebra puzzle behind elliptic curve cryptography, a widely used encryption method. In just 10 hours, Astra had come up with a "completely new algorithm" for the problem, taking him by surprise, Zhang said in a blog post this week detailing his findings. The results "give me good reason to believe that frontier AI companies such as OpenAI and Anthropic have long since found more efficient ways to attack cryptographic schemes in use today" but are keeping them secret, Zhang wrote. Encryption experts raced to dissect Zhang's work, which Eike Kiltz, a computer science professor at Germany's Ruhr University Bochum, described as a "major breakthrough". "Actually breaking cryptography is still a long way off," but Zhang has slashed "the theoretical running time with entirely new mathematical methods", Kiltz said. Companies should take the US government's recent warning very seriously, said Kiltz, who has built on Zhang's work this week with his own new algorithm. "We may have considerably less time than we thought." Alfred Menezes, a distinguished professor emeritus at Canada's University of Waterloo who has authored books on cryptography, said Zhang's work had been verified using computers, but not yet manually. The programming language Lean "can check mathematical proofs with an extremely high degree of accuracy", he said. "It will take longer for humans to verify and understand the paper." Elliptic curve cryptography encryption works because known methods to solve the maths problem behind it "take an extraordinary amount of computing resources and time", said Steve Kerrison, senior lecturer in cybersecurity at the Singapore campus of James Cook University. "Any new method that reduces those resources and time is very interesting to the cryptography and cybersecurity communities, because it means solving elliptic curve cryptography is not as hard as we thought," he said. (AFP)
+A researcher at China's top university says artificial intelligence helped him find a new way to attack encryption that underpins everything from online banking to bitcoin. Zhang Kaiyi's findings are theoretical and do not pose an immediate threat – but the computer scientist said he is "genuinely worried" that cutting-edge AI may have the power to wreak online havoc. "What concerns me most is how little it took to obtain my result," said Zhang, a postdoctoral researcher at Tsinghua University in Beijing. "I used only publicly available AI models and consumed the equivalent of roughly nine weekly usage quotas," he said, at a cost in US dollar terms of "probably less than $1,000". The US National Security Agency in early December urged organisations to switch more quickly to encryption designed to withstand increasingly substantial threats from AI and, further down the line, quantum computing. Bitcoin has shed around 30 percent of its value in the past month as fears grow that AI could break encryption protecting online data and communications, including cryptocurrencies. Zhang said he deployed the mathematics skills of 6.3 Astra, the latest model from ChatGPT-maker OpenAI, to target an algebra puzzle behind elliptic curve cryptography, a widely used encryption method. In just 10 hours, Astra had come up with a "completely new algorithm" for the problem, taking him by surprise, Zhang said in a blog post this week detailing his findings. The results "give me good reason to believe that frontier AI companies such as OpenAI and Anthropic have long since found more efficient ways to attack cryptographic schemes in use today" but are keeping them secret, Zhang wrote. Encryption experts raced to dissect Zhang's work, which Eike Kiltz, a computer science professor at Germany's Ruhr University Bochum, described as a "major breakthrough". "Actually breaking cryptography is still a long way off," but Zhang has slashed "the theoretical running time with entirely new mathematical methods", Kiltz said. Companies should take the US government's recent warning very seriously, said Kiltz, who has built on Zhang's work this week with his own new algorithm. "We may have considerably less time than we thought." Alfred Menezes, a distinguished professor emeritus at Canada's University of Waterloo who has authored books on cryptography, said Zhang's work had been verified using computers, but not yet manually. The programming language Lean "can check mathematical proofs with an extremely high degree of accuracy", he said. "It will take longer for humans to verify and understand the paper." Elliptic curve cryptography encryption works because known methods to solve the maths problem behind it "take an extraordinary amount of computing resources and time", said Steve Kerrison, senior lecturer in cybersecurity at the Singapore campus of James Cook University. "Any new method that reduces those resources and time is very interesting to the cryptography and cybersecurity communities, because it means solving elliptic curve cryptography is not as hard as we thought," he said. (AFP)
 
 Edited by Tony Sabine
 
@@ -1957,41 +1997,5 @@ Cyberattack hits supply chain for Woolworths
 Shelves that are usually laden with products are almost barren at a Woolworths supermarket in Melbourne. Photo: Reuters
 
 Australian supermarket giant Woolworths on Tuesday said it was facing disruption to supplies of meat, fruit, vegetables and milk following a major cyberattack affecting millions of customers. Shelves typically packed with fresh produce were bare at some of its branches in Sydney, with a sign blaming "criminal cyberattacks". Woolworths – one of Australia's largest supermarket chains – said last week that hackers had accessed a database containing 14 million customer records, potentially one of the largest breaches in the nation's history. The chain said customers' names, addresses and dates of birth had been accessed, among other data. Its physical stores are open but its online sales platform remained inaccessible as of Tuesday. The firm has said it was forced to shut down a number of its systems to protect customers, leading to the supply delays. "Our stores are currently experiencing gaps in supply of groceries," a spokesperson said. Shops in the state of Queensland and the southern city of Adelaide were most affected, they added. "We are also seeing gaps in the supply of fruit, vegetables and milk in the Sydney metropolitan area and greater Melbourne," they said. "We are working hard to get stock on shelves, but we recognise this is going to be an inconsistent experience for our customers over the next few days." The chain said earlier that meat supplies were also impacted. Woolworths controls 38 percent of grocery sales nationally and along with fellow supermarket giant Coles is one of Australia's largest employers. Other major firms have reported attacks recently, including hardware giant Bunnings, Australia Post and the National Australia Bank. (AFP)
-
-Edited by Tony Sabine
-
-
----
-### Trump hosts G20, tech leaders at Mar-a-Lago dinner
-
-*2026-12-15 12:31*
-
-added by RTHK
-
-Trump hosts G20, tech leaders at Mar-a-Lago dinner
-
-2026-12-15 HKT 12:31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881585_1_20261215121239.jpg&q=75" alt="Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters"></div>
-
-Donald Trump, Xi Jinping, and other G20 leaders gather for a group photo before dinner at Mar-a-Lago in Florida. Photo: Reuters
-
-US President Donald Trump hosted world leaders and a slew of US tech bosses for the G20 summit's black-tie dinner at his Mar-a-Lago resort in Florida on Monday. "You are the most powerful people in the world and I want to salute you," Trump told guests, including Russian Foreign Minister Sergei Lavrov, who was invited despite Russia's conflict with Ukraine. Trump stood on the doorstep to welcome both Lavrov and President Xi Jinping, with whom he will hold a private dinner on the second night of the G20 on Tuesday. SpaceX's Elon Musk, Anthropic's Dario Amodei, OpenAI's Sam Altman, Apple's Tim Cook and Palantir's Alex Karp were also at the dinner. There was no sign of Jensen Huang, the scandal-hit head of AI chip giant Nvidia, whom Trump helped get reinstated as chief executive after he was ousted over affairs. Trump made his counterparts drive more than an hour up the Florida coast from the summit venue at his Doral golf club in Miami for dinner at his residence in Palm Beach. Florida authorities shut down one of the southern US state's busiest highways to allow the dignitaries to attend the supper at the billionaire leader's seaside mansion. Trump said legendary singer Andrea Bocelli would be performing for the world leaders. The dinner came after a day in which European leaders at the G20 summit lashed out at Russian President Vladimir Putin, who was invited to speak by video-link even as Trump refused to invite Ukraine's leader. Trump pushed back against the critiques of Putin, but made joking references in his speech at the start of the dinner. "Germany was more strong than any other speech...You really went after somebody today, didn't you?" Trump told German Chancellor Friedrich Merz. Merz had earlier lashed out at Lavrov at the G20 summit, asking him "how many more Russian soldiers are you willing to sacrifice for this war?" On the second day of the summit, G20 leaders are set Tuesday to wrestle with the potential dangers of fast-accelerating AI development ahead of Trump's dinner with Xi. (AFP)
-
-Edited by Tony Sabine
-
-
----
-### Local appliances donation system hacked: EPD
-
-*2026-12-15 12:25*
-
-added by RTHK
-
-Local appliances donation system hacked: EPD
-
-2026-12-15 HKT 12:25
-
-The Environmental Protection Department on Tuesday reported an information security incident involving hackers illegally accessing an electrical appliances donation application system operated by its recycling facility contractor, with the personal data of about 5,400 applicants and the contact details of around 1,300 social workers or NGO staff potentially affected. The department said the WEEE·PARK contractor reported the incident on Monday. On discovering the breach, the contractor immediately suspended the operation of its systems and disconnected the relevant computer servers from external connections to prevent further intrusion, and reported the matter to the police and the Office of the Privacy Commissioner for Personal Data. The donation application system is primarily used to collect and process donation applications, under which collected old electrical appliances that remain functional are refurbished and donated to people or families in need. The department said the system had been developed and was owned by the contractor at its own cost. It's currently under internal testing and not yet available for use. Preliminary findings suggest the incident involved the personal data of about 5,400 applicants, including names, phone numbers, addresses and partial identity document numbers, as well as the contact details of around 1,300 social workers or staff members of non-governmental organisations who assisted with the applications. The department said it was highly concerned about the incident and promptly required the contractor to conduct a detailed investigation and submit a report within seven days. The contractor was making arrangements to inform the affected persons. The department added it would also consult the Privacy Commissioner for Personal Data in conducting a comprehensive review of the incident with the contractor, aiming to further strengthen protection measures for the contractor's computer system and prevent similar incidents from recurring.
 
 Edited by Tony Sabine

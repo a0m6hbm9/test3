@@ -268,7 +268,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 作为与加拿大共同开展的一项倡议的一部分，乌克兰已经着手筹建一座核燃料生产工厂。基辅是否可能通过与渥太华的合作获得核武器？俄罗斯和国际社会又将如何作出反应？
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b23ffdbde1ddc54e60dbd67.png?w=1200&ssl=1&quality=75" alt="威胁全世界？乌克兰与加拿大的核项目"></div><p align="center"><em>威胁全世界？乌克兰与加拿大的核项目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b23ffdbde1ddc54e60dbd67.png&q=75" alt="威胁全世界？乌克兰与加拿大的核项目"></div><p align="center"><em>威胁全世界？乌克兰与加拿大的核项目</em></p>
 
 乌克兰能源部长杰尼斯·什梅加尔宣布，基辅已经开始筹建一座核燃料生产工厂。什梅加尔在与世界银行常务副行长安娜·比耶尔德共同出席活动时表示，铀精矿的浓缩加工将由加拿大卡梅科公司在加拿大境内完成。
 
@@ -326,7 +326,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 西方主流媒体大肆渲染G20迈阿密峰会诸多戏剧性场面中的一幕。来自北约和欧盟的几位领导人借机公开表演了一出对俄罗斯、俄总统普京和俄外长拉夫罗夫的强硬姿态。某种意义上，这场欧洲主导的表演——很可能是事先协调好的——透着几分“酸葡萄”心理。从德国的默茨到意大利的梅洛尼，他们既没能阻止特朗普邀请普京，也未能避免不得不以基本的礼貌态度聆听俄罗斯总统普京以视频连线方式发表的讲话——因为特朗普要求他们这样做。他们同样没能说服特朗普邀请泽连斯基。特朗普的理由其实很直白：乌克兰并非G20成员。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b23e2a70c83515b270da824.png?w=1200&ssl=1&quality=75" alt="对俄措辞“变软”，英国当权派显露怯意"></div><p align="center"><em>对俄措辞“变软”，英国当权派显露怯意</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b23e2a70c83515b270da824.png&q=75" alt="对俄措辞“变软”，英国当权派显露怯意"></div><p align="center"><em>对俄措辞“变软”，英国当权派显露怯意</em></p>
 
 这本质上又是一次外交挫败，它证明了长期孤立俄罗斯的尝试全面失败。为挽回颜面，一场颇为奇特的"空手道"随之上演，时而声势汹汹，时而只是满腹牢骚。就连立场一贯偏西方的《纽约时报》都承认，这是“一场超现实的场面：一众西方领导人对着俄方领导人的幻影大加抨击，而普京既没有线上参会，也不在他们所在的房间里”。报道举例称，加拿大的卡尼独自发表长篇抨击时，“仿佛正在当面和普京对话”。
 
@@ -334,7 +334,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 英国首相伯纳姆是赴迈阿密参会的欧洲领导人之一。外界对他期待很高，其中一部分期望是他自己制造的，一部分期望由主流媒体推波助澜，指望他当众对“俄方”放狠话。就伯纳姆而言，这番操作不仅有些愚蠢和完全徒劳，而且弄巧成拙了。请注意，问题并不出在俄罗斯方面。伯纳姆正在国内遭受抨击，颇具讽刺意味的是，批评的理由竟是他态度不够强硬。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b23fd93f18dc15aa4039074.jpg?w=1200&ssl=1&quality=75" alt="Gettyimages.ru"></div><p align="center"><em>Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b23fd93f18dc15aa4039074.jpg&q=75" alt="Gettyimages.ru"></div><p align="center"><em>Gettyimages.ru</em></p>
 
 英国前首相鲍里斯·约翰逊与前国防大臣本·华莱士一直在猛烈抨击伯纳姆对俄软弱。他们的核心指责，针对伯纳姆的表态——无论这番话是否可信：英国并不谋求让俄罗斯遭遇“战略失败”。伯纳姆同时还称，英国总体上并不寻求局势升级。
 
@@ -344,7 +344,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 伯纳姆的支持者已经集结起来。例如，一贯坚定站在北约立场的《卫报》外交编辑帕特里克·温特尔便辩称，伯纳姆没有做错任何事，因为他没有提出任何新主张。温特尔称，英国的政策本来就不谋求对俄罗斯实施战略失败。换言之，约翰逊所说的政策转向，其实根本不存在。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b240cc9aa1183784c0a4e69.jpg?w=1200&ssl=1&quality=75" alt="英国首相伯纳姆 Gettyimages.ru"></div><p align="center"><em>英国首相伯纳姆 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b240cc9aa1183784c0a4e69.jpg&q=75" alt="英国首相伯纳姆 Gettyimages.ru"></div><p align="center"><em>英国首相伯纳姆 Gettyimages.ru</em></p>
 
 但温图尔的辩护有着非常奇怪的地方。按温特尔自己的说法，这项据称早已存在的政策，却是在2026年12月初，也就是几乎就在昨天，才被首次明确提出来的。
 
@@ -354,7 +354,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 然而，问题的症结在于：约翰逊非常清楚自己在说什么，他清楚英国真实的战略，而不只是对外宣称的那套说辞。在整场冲突中，英国的行动一直符合一种策略：积极推动政权更迭，从根本上削弱俄罗斯的地缘政治地位，换而言之，就是谋求让俄罗斯遭遇“战略失败”。这一次，作者倾向相信约翰逊。伯纳姆的表态，和英国长期实际执行的政策是相悖的。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b240e805f28126411038ead.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b240e805f28126411038ead.jpg&q=75"></div>
 
 这也意味着，我们从伯纳姆、布莱斯·梅特雷韦利以及英国联合情报委员会刚刚发布的表态，都在传递同一个信息，即俄罗斯不大可能进攻北约国家。而这实际上是他们开始打退堂鼓了。不知为何，英国建制派的部分人士似乎终于对他们自己那套好战的言辞感到了一丝恐惧。他们或许在暗自思忖：“万一俄罗斯人把我们那些极度好战的话当真了怎么办？”鉴于这些言辞与英国的实际行动如此高度契合，这种情况发生的可能性就更大了。
 
@@ -370,7 +370,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 俄罗斯提议与美国共同设立一支用于乌克兰重建的投资基金。这一提议背后有着战略考量。然而，鉴于俄罗斯资产遭到冻结以及西方实施的制裁，这项提议可能成为一个让莫斯科付出高昂代价的陷阱。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b23eeabaa1183784c0a4e66.png?w=1200&ssl=1&quality=75" alt="莫斯科向华盛顿提出共同重建乌克兰"></div><p align="center"><em>莫斯科向华盛顿提出共同重建乌克兰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b23eeabaa1183784c0a4e66.png&q=75" alt="莫斯科向华盛顿提出共同重建乌克兰"></div><p align="center"><em>莫斯科向华盛顿提出共同重建乌克兰</em></p>
 
 在佛罗里达州举行的二十国集团（G20）峰会期间，俄罗斯直接投资基金负责人、俄罗斯总统特别代表基里尔·德米特里耶夫向华盛顿提出了一项值得关注的建议。俄罗斯和美国可以共同设立一支投资基金，在军事行动结束后，重建乌克兰战争波及的地区，包括该国东部和西部地区。
 
@@ -428,7 +428,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 “如果‘第一频道’（俄罗斯媒体）突然不雇用你了，来（俄罗斯）外交部上班吧。”——当地时间12月16日，俄罗斯外长拉夫罗夫会见从美国监狱获释的俄罗斯媒体“第一频道”记者米哈伊尔·阿金琴科时如是表示。阿金琴科搭乘拉夫罗夫的专机从美国返回俄罗斯。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b23b60daa1183784c0a4e62.jpg?w=1200&ssl=1&quality=75" alt="在美俄记者阿金琴科获释 俄外长笑称邀他到外交部工作"></div><p align="center"><em>在美俄记者阿金琴科获释 俄外长笑称邀他到外交部工作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b23b60daa1183784c0a4e62.jpg&q=75" alt="在美俄记者阿金琴科获释 俄外长笑称邀他到外交部工作"></div><p align="center"><em>在美俄记者阿金琴科获释 俄外长笑称邀他到外交部工作</em></p>
 
 12月2日，阿金琴科在华盛顿被美国国土安全部工作人员拘留。12月11日，俄罗斯总统普京表示，美国总统特朗普已致电告知他释放俄罗斯“第一频道”记者阿金琴科的决定。
 
@@ -546,7 +546,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 超过100万乌克兰人生活在德国。这是一个成功的移民融入案例。然而，其阴暗面在于：他们当中只有极少数人会返回祖国。德国的政治阶层正在竭尽全力维持这一局面，从而给乌克兰帮了一个可能带来致命后果的倒忙。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22a366dc11cd5e2e0ab6c5.png?w=1200&ssl=1&quality=75" alt="德国的难民政策：一场带来致命后果的倒忙"></div><p align="center"><em>德国的难民政策：一场带来致命后果的倒忙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22a366dc11cd5e2e0ab6c5.png&q=75" alt="德国的难民政策：一场带来致命后果的倒忙"></div><p align="center"><em>德国的难民政策：一场带来致命后果的倒忙</em></p>
 
 自2022年以来，数百万乌克兰人逃往西方，其中至少120万人来到德国。在人与人交往的层面上，他们所受到的热情接待或许是真诚的。然而，在政治层面上，占据主导地位的却是冷酷的算计。因为德国通过其移民和难民政策给乌克兰造成的伤害，甚至超过俄罗斯所能造成的伤害。
 
@@ -620,7 +620,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 欧洲情报部门建立了一个秘密间谍网络，并试图对俄罗斯开展行动。荷兰《人民报》的调查报道了此事。代号为“乐高乐园”的网络于2024年在英国领导下出现，为基辅政权利益服务。《人民报》消息源强调，有关欧洲情报部门卷入乌克兰冲突的信息是“极其敏感的问题”，而“乐高乐园”的活动甚至对参与国政府也竭力隐瞒。与此同时，俄罗斯驻荷兰大使馆指出，仍有人在继续毫无根据地试图将类似破坏活动归咎于莫斯科。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22acafdc11cd5e2e0ab6c7.png?w=1200&ssl=1&quality=75" alt="“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”"></div><p align="center"><em>“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22acafdc11cd5e2e0ab6c7.png&q=75" alt="“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”"></div><p align="center"><em>“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”</em></p>
 
 北欧国家情报部门，包括荷兰，向乌克兰提供的支持远比此前已知的广泛。这是荷兰《人民报》查明的。
 
@@ -656,7 +656,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 知情消息源强调，有关欧洲情报部门卷入乌克兰冲突的信息是“极其敏感的问题”，而官员们“不想谈论此事”。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22ad0818caafdb70089d6c.jpg?w=1200&ssl=1&quality=75" alt="英国议会 Gettyimages.ru"></div><p align="center"><em>英国议会 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22ad0818caafdb70089d6c.jpg&q=75" alt="英国议会 Gettyimages.ru"></div><p align="center"><em>英国议会 Gettyimages.ru</em></p>
 
 “发生的事情比公众想象的多得多，但任何人都不应公开谈论。”一名前欧洲政客对《人民报》说。
 
@@ -676,7 +676,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 在《人民报》公布信息背景下，俄罗斯驻荷兰大使馆指出，仍有人在继续毫无根据地试图将类似行动归咎于莫斯科。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22ad81e464b1fa830113cf.jpg?w=1200&ssl=1&quality=75" alt="俄罗斯驻荷兰大使馆 Gettyimages.ru"></div><p align="center"><em>俄罗斯驻荷兰大使馆 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22ad81e464b1fa830113cf.jpg&q=75" alt="俄罗斯驻荷兰大使馆 Gettyimages.ru"></div><p align="center"><em>俄罗斯驻荷兰大使馆 Gettyimages.ru</em></p>
 
 “在王国的政治和媒体空间中，反俄歇斯底里的飞轮继续转动。当地官员和情报部门以令人羡慕的执拗，赤裸裸地编造，把进行神话般的‘混合战争’、组织网络攻击和破坏活动归咎于俄罗斯，当然包括在荷兰本土。”外交机构官方声明称。
 
@@ -704,7 +704,7 @@ RT与江西卫视、Bilibili联合制作的《世界新声场》，是中国电�
 
 俄罗斯总统普京并未亲临迈阿密出席二十国集团（G20）峰会，但他并未缺席相关讨论。他以视频连线方式参会，这也为我们提供了一个视角，去理解俄方究竟能从其“世界主要经济体俱乐部”的成员身份中获取什么。1944年7月，当战火仍在肆虐但胜负已见分晓之际，44国代表齐聚布雷顿森林，商定战后经济规则。时任美国财政部长亨利·摩根索当时宣称：“繁荣与和平一样，不可分割。”当然，早在十年前，苏联外交人民委员马克西姆·李维诺夫就提出了他那句著名论断：“和平不可分割。”八十年过去，这两种理念都正经受严峻考验：贸易已经成为政治施压工具，国际金融体系沦为制裁的角力场。技术准入越来越取决于政治立场，甚至是私人关系。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b229e2999ca8b410603c736.png?w=1200&ssl=1&quality=75" alt="普京线上参会：俄罗斯为何仍看好G20的价值？"></div><p align="center"><em>普京线上参会：俄罗斯为何仍看好G20的价值？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b229e2999ca8b410603c736.png&q=75" alt="普京线上参会：俄罗斯为何仍看好G20的价值？"></div><p align="center"><em>普京线上参会：俄罗斯为何仍看好G20的价值？</em></p>
 
 G20机制本身便诞生于经济危机之中。1999年亚洲金融危机后G20机制成立时，最初只是财长与央行行长的对话平台；2008年雷曼兄弟破产之后，它升级为国家领导人峰会。其背后的逻辑很简单：一小撮西方经济体，再也无法代表世界其他地区做出决定了。
 
@@ -714,7 +714,7 @@ G20机制本身便诞生于经济危机之中。1999年亚洲金融危机后G20�
 
 2023年新德里峰会提供了一个绝佳的对照。与一年前巴厘岛峰会不同，新德里峰会最终宣言中没有任何针对俄罗斯的强硬措辞。这一事例证明了“坐在谈判桌前”的价值：如果谈判桌上没有席位，即便友好国家愿意支持，也很难把这份支持转化为成果。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22a3ef9d546d64870c5173.jpg?w=1200&ssl=1&quality=75" alt="12月14日，俄罗斯总统普京以视频连线方式出席G20领导人峰会 Gettyimages.ru"></div><p align="center"><em>12月14日，俄罗斯总统普京以视频连线方式出席G20领导人峰会 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22a3ef9d546d64870c5173.jpg&q=75" alt="12月14日，俄罗斯总统普京以视频连线方式出席G20领导人峰会 Gettyimages.ru"></div><p align="center"><em>12月14日，俄罗斯总统普京以视频连线方式出席G20领导人峰会 Gettyimages.ru</em></p>
 
 美方大幅压缩了迈阿密峰会的议程，将重点集中在放松监管、能源、技术和贸易上。大量目光必然会集中在特朗普与习近平的会晤上。即便如此，会上仍有几个议题与俄罗斯有着直接的利害关系。
 
@@ -728,7 +728,7 @@ G20机制本身便诞生于经济危机之中。1999年亚洲金融危机后G20�
 
 俄罗斯参与这些新机制，并不意味着它降低了对改革现有机构的兴趣。除非新兴经济体获得与其经济体量匹配的代表权，新旧两套体系之间的鸿沟还会持续扩大。俄方的利益在于，同时在这两套体系中保持参与。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22a4b7c2aa9adfff071eb6.png?w=1200&ssl=1&quality=75" alt="© RapidResponse47"></div><p align="center"><em>© RapidResponse47</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22a4b7c2aa9adfff071eb6.png&q=75" alt="© RapidResponse47"></div><p align="center"><em>© RapidResponse47</em></p>
 
 G20还有一个不那么显眼的层面。每一场峰会之前，都要经过数月谈判；在领导人集体合影之前，很多事情其实已经敲定：哪些议题写入最终文件、如何表述，或许最重要的是，哪些内容被刻意省略。成员身份让俄罗斯在这一过程中拥有发声渠道，即便它的提案无法全部被采纳。
 
@@ -738,7 +738,7 @@ G20的局限性显而易见：它无法解决军事冲突，其宣言没有法�
 
 评判G20迈阿密峰会的标准，在于与会者能否达成一份共同文件，以及这份文件在能源供应和贸易限制问题上说了什么，又刻意回避了什么。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22a64218caafdb70089d69.jpg?w=1200&ssl=1&quality=75" alt="2025年11月22日，南非总统拉马福萨在南非约翰内斯堡举行的G20峰会开幕全体会议上 Gettyimages.ru"></div><p align="center"><em>2025年11月22日，南非总统拉马福萨在南非约翰内斯堡举行的G20峰会开幕全体会议上 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22a64218caafdb70089d69.jpg&q=75" alt="2025年11月22日，南非总统拉马福萨在南非约翰内斯堡举行的G20峰会开幕全体会议上 Gettyimages.ru"></div><p align="center"><em>2025年11月22日，南非总统拉马福萨在南非约翰内斯堡举行的G20峰会开幕全体会议上 Gettyimages.ru</em></p>
 
 下一次考验将在2027年到来，届时将由英国接任轮值主席国。南非被拒之门外，究竟是一次孤立事件，还是会开创一个恶劣的先例？如果参会资格开始取决于东道主的政治偏好，那么“永久成员”身份就失去了很大意义。俄罗斯完全有理由捍卫一项原则：无论存在何种分歧，所有成员都应当获得代表席位。
 
@@ -754,7 +754,7 @@ G20的局限性显而易见：它无法解决军事冲突，其宣言没有法�
 
 美国和欧盟企业为争夺乌克兰矿藏和企业展开激烈厮杀——西方陷入了一场真正的淘金热。RT统计，在泽连斯基的轻率推动下，这个国家正被廉价拍卖——如今基辅一个月举行的拍卖会数量相当于过去半年。该国最大的钛联合企业之一——杰穆里诺采矿选矿联合企业——当局准备以起拍价四分之一的价格出售。RT研究拍卖文件后发现：基辅要求矿藏权利购买者考虑美国国家利益，并给予美国国有公司购买所开采原料的特殊权利。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22633a418ba6abd2024252.png?w=1200&ssl=1&quality=75" alt="“泽连斯基把乌克兰连皮带骨卖了”：美国和欧盟企业如何争夺乌克兰矿藏和企业"></div><p align="center"><em>“泽连斯基把乌克兰连皮带骨卖了”：美国和欧盟企业如何争夺乌克兰矿藏和企业</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22633a418ba6abd2024252.png&q=75" alt="“泽连斯基把乌克兰连皮带骨卖了”：美国和欧盟企业如何争夺乌克兰矿藏和企业"></div><p align="center"><em>“泽连斯基把乌克兰连皮带骨卖了”：美国和欧盟企业如何争夺乌克兰矿藏和企业</em></p>
 
 12月21日，乌克兰将第三次尝试出售杰穆里诺采矿选矿联合企业——该国最大的钛锆原料生产商之一。前两次拍卖均告失败，当局已将起拍价降低一半——18.24亿格里夫纳（4030万美元），还可能再降一半——至4.561亿格里夫纳（1000万美元）。该厂位于第聂伯罗彼得罗夫斯克州东部，靠近泽廖内盖村，距前线30公里，已停产一年，今年4月23日遭炮击：矿石初级选矿设施受损。RT发现的乌克兰国家财产基金命令表明，这排除了2026年任何开采的可能性。
 
@@ -776,7 +776,7 @@ RT研究拍卖文件后发现：基辅明确要求乌克兰矿藏开发权购买
 
 RT查明，此类要求出现在矿产使用协议中，是根据乌克兰生态与自然资源部2025年7月15日的命令。不过，这些要求不在命令正文中，而在附件中。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22636218caafdb70089d62.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22636218caafdb70089d62.png&q=75"></div>
 
 监督命令执行的任务交给了当时的乌克兰生态部副部长叶戈尔·佩雷雷金，他于2026年10月转入采矿集团BGV管理层——该集团是美乌投资基金URIF的合作伙伴。
 
@@ -790,7 +790,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 “西方收石头的时刻到了。客户成熟了——可以廉价收购资源。贝莱德或与其相关的结构试图圈占乌克兰有价值领土。即使它转入俄罗斯控制，美国人也指望能要求保留资产，会说：‘我们是在它还属于乌克兰时买的。是的，情况变了，但这不关我们的事。’乌克兰的真正抛售正在到来，因为泽连斯基把它连皮带骨一起卖了：地表、矿藏和人口。”杜德恰克说。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2263aa10cd131da8044f52.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2263aa10cd131da8044f52.png&q=75"></div>
 
 最诱人的矿床引起欧洲和美国公司争夺。其中包括基洛沃格勒州西南部捷尔诺沃耶村附近、面积17平方公里的多布拉矿床锂矿藏。锂是电动汽车电池、智能手机和笔记本电脑制造商所需。
 
@@ -812,7 +812,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 拍卖数据显示，“GBL-1”获胜——仅领先1万格里夫纳（220美元）。RT研究的与“GBL-1”协议草案显示，除许可证费用5.55亿格里夫纳（1225万美元）外，公司还需支付3330万（73.5万美元）地质信息费，包括苏联地质学家1967年和1970年的报告。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2263dfe464b1fa830113c3.jpg?w=1200&ssl=1&quality=75" alt="Karel Komarek Legion-media.ru"></div><p align="center"><em>Karel Komarek Legion-media.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2263dfe464b1fa830113c3.jpg&q=75" alt="Karel Komarek Legion-media.ru"></div><p align="center"><em>Karel Komarek Legion-media.ru</em></p>
 
 实质上，该矿床落入利沃夫州行政长官马克西姆·科济茨基家族手中。其父齐诺维·科济茨基与靠彩票发家的捷克美元亿万富翁卡雷尔·科马雷克共同拥有“GBL-1”。后者获得大部分份额——80%。这从乌克兰登记册可以看出。但如前所述，奥斯特罗夫矿床开发者也有义务考虑美国国家利益，即那里开采的一切可优先被美国人购买。
 
@@ -836,7 +836,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 对联合国关于人类可持续发展目标进展报告进行分析，会得出一个看似矛盾的结论。2015年，联合国大会在注意到2000年通过的千年发展目标所取得的成功之际，批准通过可持续发展目标：包含17项全球目标以及与之配套的169项具体目标，作为一份“为所有人打造更美好、更可持续未来的行动蓝图”，计划于2030年前完成。而如今我们看到，正是在2015年前后，全球趋势发生了转折：世界进入了一个动荡加剧、社会总体福祉不断下滑的阶段。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2260fe4018d2a9880b63e2.png?w=1200&ssl=1&quality=75" alt="可持续发展这一概念并不成立"></div><p align="center"><em>可持续发展这一概念并不成立</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2260fe4018d2a9880b63e2.png&q=75" alt="可持续发展这一概念并不成立"></div><p align="center"><em>可持续发展这一概念并不成立</em></p>
 
 在《2026年可持续发展目标报告》中，联合国监测部门对各项成果总结如下：在有历史变化数据的139项可持续发展目标具体目标中，仅有15%按计划推进，另有21%取得了适度进展。接近半数指标（49%）进展微弱（32%）或是完全没有进展（17%）。与2015年的基线相比，15%的具体目标甚至出现了倒退。
 
@@ -848,7 +848,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 这种奇特的优先事项排序，同样体现在消除贫困、保障经济增长的相关战略之中。这类战略本旨在改善贫困人口处境、缩小贫富差距。实现这些社会目标的一项重要手段，被认为是增强金融机构服务能力，推动所有人，尤其是贫困人口获得银行、保险以及小额信贷（微型金融）等各类金融服务。相应地，联合国机构在全球范围内追踪每10万名成年人拥有的自动取款机（ATM）数量、拥有金融账户的成年人比例，以及诸如资本充足率、不良贷款率和资产回报率等银行业指标。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2144205340e6fe000aa316.jpg?w=1200&ssl=1&quality=75" alt="Gettyimages.ru"></div><p align="center"><em>Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2144205340e6fe000aa316.jpg&q=75" alt="Gettyimages.ru"></div><p align="center"><em>Gettyimages.ru</em></p>
 
 金融化对于消除贫困、缩小不平等的作用，充其量就像使用现代避孕方法对加强全球生殖健康的帮助一样。这并非我们的主观推断，而是《2026年可持续发展目标报告》所公布的全球统计数据推导出的结论。金融资本的地缘经济扩张与盈利水平持续走高，现代避孕方式也在全球不断普及。两项指标都改善了各国和国际上关于实现可持续发展目标的报告数据——这些指标恰恰属于那些“按计划推进”的目标范畴。然而，这些具体目标所从属的社会宏观目标，却并未得到实现。
 
@@ -860,7 +860,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 报告原文：“全球主要健康相关目标仍难以实现。”自2015年以来，孕产妇死亡率、新生儿死亡率以及5岁以下儿童死亡率有所下降，但进展速度过慢，无法在2030年前实现相关目标。结核病与疟疾的的趋势依然令人担忧。与此同时，有21亿人因医疗支出而面临经济困境。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2147769ced17c0850f5019.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2147769ced17c0850f5019.jpg&q=75"></div>
 
 报告原文：仍有2.73亿人无法获得教育机会；自2015年以来，低收入国家的失学儿童数量增长了29%。随着教育阶段提升，贫困家庭子女被层层淘汰——最贫困20%与最富裕20%人口之间的教育公平指数，小学阶段为0.91，初中降至0.68，高中进一步下滑至0.34。
 
@@ -870,7 +870,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 不妨来看一个例子，欧洲、北美、澳大利亚和新西兰在全球自杀率方面位居世界榜首，这又作何解释呢？
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2146f7da34828a33034523.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2146f7da34828a33034523.jpg&q=75"></div>
 
 我们一贯认为，欧洲国家、北美国家、澳大利亚和新西兰在生活质量、人类发展指数榜单上名列前茅。但现在它们却在自杀率上领跑全球！这一现象有力印证了我们研究方法的合理性，并与我们对世界各国社会福祉的评估结果相吻合。
 
@@ -886,7 +886,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 欧洲正在转入攻势：埃马纽埃尔·马克龙与安迪·伯纳姆在一次电话交谈中谈到要将乌克兰冲突至少拖延至2029年。与此同时，德国正在赋予联邦情报局新的权限。这就引出了两个问题：为什么要做这一切？又为什么偏偏选择现在？
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1968c4d31e5623e70f8a14.png?w=1200&ssl=1&quality=75" alt="俄罗斯说对了：惊人丑闻震撼欧洲"></div><p align="center"><em>俄罗斯说对了：惊人丑闻震撼欧洲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1968c4d31e5623e70f8a14.png&q=75" alt="俄罗斯说对了：惊人丑闻震撼欧洲"></div><p align="center"><em>俄罗斯说对了：惊人丑闻震撼欧洲</em></p>
 
 在埃马纽埃尔·马克龙与安迪·伯纳姆的谈话记录因一起引发轩然大波的泄密事件而公之于众后，俄罗斯外交部长谢尔盖·拉夫罗夫表示，“鉴于法国和英国领导层私下达成的协议，俄罗斯认为与欧洲方面保持接触已经毫无意义”，因为“他们之间的对话实际上等于自我揭露”。与此同时，这位俄罗斯外长推测，柏林或许还保留着“一丝理智”。
 
@@ -924,7 +924,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 12月9日，俄罗斯总统普京主持召开会议，听取了俄罗斯武装力量总参谋长格拉西莫夫关于前线局势的报告。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1965ccd8961fc5fb03a306.png?w=1200&ssl=1&quality=75" alt="普京主持召开前线局势会议"></div><p align="center"><em>普京主持召开前线局势会议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1965ccd8961fc5fb03a306.png&q=75" alt="普京主持召开前线局势会议"></div><p align="center"><em>普京主持召开前线局势会议</em></p>
 
 · 完全解放顿涅茨克人民共和国仍是首要任务；
 
@@ -950,7 +950,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 英国在可能与俄罗斯发生对抗的问题上表现得较为谨慎，而对法国外交部长来说，反俄主义似乎成了启动其个人政治计划的工具。与往常一样，他在攻击俄罗斯方面得到了“卡娅·斯帕罗”卡拉斯的支持。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1821670f4c885974096774.png?w=1200&ssl=1&quality=75" alt="英国退了一步 法国则迈出三步"></div><p align="center"><em>英国退了一步 法国则迈出三步</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1821670f4c885974096774.png&q=75" alt="英国退了一步 法国则迈出三步"></div><p align="center"><em>英国退了一步 法国则迈出三步</em></p>
 
 如果国际上举办一场争夺反俄头号鹰派称号的竞赛，那么根据过去一周的表现，法国外交部长让-诺埃尔·巴罗完全有可能夺冠。他在这条战线上表现出了非同寻常的热情。
 
@@ -998,7 +998,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 在与德国自由民主党关系密切的弗里德里希·瑙曼基金会的协助下，一家伦敦智库发布了一份有关加里宁格勒的战略报告。该报告质疑这块飞地是否应继续归属俄罗斯，并建议动用情报机构开展秘密颠覆活动。在俄罗斯，这被视为战争准备的一部分。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1812085bb4717bc709d932.png?w=1200&ssl=1&quality=75" alt="德英研究报告暗示要将加里宁格勒分离出俄罗斯"></div><p align="center"><em>德英研究报告暗示要将加里宁格勒分离出俄罗斯</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1812085bb4717bc709d932.png&q=75" alt="德英研究报告暗示要将加里宁格勒分离出俄罗斯"></div><p align="center"><em>德英研究报告暗示要将加里宁格勒分离出俄罗斯</em></p>
 
 英国智库“波罗的海国际安全中心”（BISC）以《脆弱的堡垒：加里宁格勒2050》（Fragile Fortress: Kaliningrad 2050）为题，发布了一份长达125页、针对俄罗斯波罗的海飞地的战略报告。德国“弗里德里希·瑙曼自由基金会”驻维尔纽斯办事处参与资助了这份报告的出版及相关媒体监测工作。
 
@@ -1054,7 +1054,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 *2026-12-07 18:01*
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1683c8a05ebd692f079025.jpg?w=1200&ssl=1&quality=75" alt="梅德韦杰夫：俄罗斯不会宽恕欧洲恐俄分子"></div><p align="center"><em>梅德韦杰夫：俄罗斯不会宽恕欧洲恐俄分子</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1683c8a05ebd692f079025.jpg&q=75" alt="梅德韦杰夫：俄罗斯不会宽恕欧洲恐俄分子"></div><p align="center"><em>梅德韦杰夫：俄罗斯不会宽恕欧洲恐俄分子</em></p>
 
 当地时间12月6日，俄罗斯联邦安全会议副主席、统一俄罗斯党主席梅德韦杰夫在莫斯科举行的该党第24次代表大会上表示，俄罗斯不会宽恕欧洲政客的恐俄言论与行动。
 
@@ -1070,7 +1070,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 *2026-12-07 17:02*
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1675fe06a736c7fa0d32f2.png?w=1200&ssl=1&quality=75" alt="普京：削弱摧毁俄罗斯的企图永远不会得逞"></div><p align="center"><em>普京：削弱摧毁俄罗斯的企图永远不会得逞</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1675fe06a736c7fa0d32f2.png&q=75" alt="普京：削弱摧毁俄罗斯的企图永远不会得逞"></div><p align="center"><em>普京：削弱摧毁俄罗斯的企图永远不会得逞</em></p>
 
 12月6日，俄罗斯总统普京在统一俄罗斯党第二十四次代表大会上表示，“12月1日，统一俄罗斯党庆祝成立25周年。这25年来，发生了许多变化。俄罗斯不仅挺了过来，而且变得更加强大。俄罗斯开始增强自身实力。正因如此，才会有成千上万的制裁，以及针对我们而发动的战争。那些真正的侵略者和战争挑唆者正利用他人之手来发动这场战争。这一切的目的，无非是为了削弱俄罗斯，进而摧毁俄罗斯。这种情况过去没有发生过，将来也不会发生”。与会者对总统的普京总统的讲话报以雷鸣般的掌声。
 
@@ -1084,7 +1084,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 欧洲领导人不断发表咄咄逼人的反俄言论。然而，这种言辞上的升级，会不会与欧洲各国即将举行的选举关系更大，而非源于真正的战争威胁？
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b12e28d563e9b14a20c2169.png?w=1200&ssl=1&quality=75" alt="“俄罗斯威胁”：如果他们只是想通过恐吓来保住自己的权位？"></div><p align="center"><em>“俄罗斯威胁”：如果他们只是想通过恐吓来保住自己的权位？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b12e28d563e9b14a20c2169.png&q=75" alt="“俄罗斯威胁”：如果他们只是想通过恐吓来保住自己的权位？"></div><p align="center"><em>“俄罗斯威胁”：如果他们只是想通过恐吓来保住自己的权位？</em></p>
 
 近来，尤其是在深圳峰会之后，人们很难不注意到，那些被挡在历史大门之外的人，其言辞中的敌意又升级了。欧洲领导人以及更广泛意义上的欧洲全球主义集团正不断发表反俄言论，鼓吹战争。
 
@@ -1142,7 +1142,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 在据称泄露的马克龙与伯纳姆通话录音曝光后，俄方要求欧洲国家领导人澄清其真实意图。克里姆林宫对“欧盟+”小组参与旨在解决乌克兰冲突的和平谈判的价值提出了质疑。这个所谓欧洲小组由法国、德国、英国、波兰、意大利、北约以及欧洲理事会组成，该小组此前已经拒绝赴莫斯科与俄罗斯总统普京会面的邀请。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b12c801986dd9478405f753.png?w=1200&ssl=1&quality=75" alt="克里姆林宫质疑“欧盟 +”在乌克兰和谈中的作用"></div><p align="center"><em>克里姆林宫质疑“欧盟 +”在乌克兰和谈中的作用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b12c801986dd9478405f753.png&q=75" alt="克里姆林宫质疑“欧盟 +”在乌克兰和谈中的作用"></div><p align="center"><em>克里姆林宫质疑“欧盟 +”在乌克兰和谈中的作用</em></p>
 
 本周三，一份据称外泄的法国总统马克龙与英国首相伯纳姆的通话文字记录流出，记录显示两位领导人都希望乌克兰冲突持续到2029年。在这份备受质疑的记录中，伯纳姆提出，即便不使用核武器，俄罗斯也会被充分削弱。
 
@@ -1174,7 +1174,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 2022年欧盟对俄罗斯实施全面制裁后，拥有德国资本参与的企业面临艰难抉择。一些企业撤离俄罗斯市场，另一些则扩大了在俄业务。还有一些企业继续留在俄罗斯，寄希望于未来局势能够改善。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b11860861729423f90523a4.png?w=1200&ssl=1&quality=75" alt="德国企业在俄罗斯市场的命运"></div><p align="center"><em>德国企业在俄罗斯市场的命运</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b11860861729423f90523a4.png&q=75" alt="德国企业在俄罗斯市场的命运"></div><p align="center"><em>德国企业在俄罗斯市场的命运</em></p>
 
 在有关俄罗斯营商环境的公开讨论中，人们经常会谈到那些尽管面临现有限制、却仍然留在俄罗斯的欧洲企业。每当谈及没有退出俄罗斯市场的企业时，专家通常会援引德俄对外商会（AHK）的报告：据该报告，约有1600家德国企业在俄罗斯开展业务，在当地拥有价值1000亿欧元的资产。值得注意的是，该商会并不属于由德国工商大会（DIHK）协调的全球AHK网络。
 
@@ -1224,7 +1224,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 12月1日，俄中职业教育联盟成立大会议定书签署仪式在北京隆重举行。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b0fd5db704f58bdae0f1af5.jpg?w=1200&ssl=1&quality=75" alt="俄中职业教育联盟正式启动"></div><p align="center"><em>俄中职业教育联盟正式启动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b0fd5db704f58bdae0f1af5.jpg&q=75" alt="俄中职业教育联盟正式启动"></div><p align="center"><em>俄中职业教育联盟正式启动</em></p>
 
 这一新联盟将搭建平台，推动两国专科学校、技校与企业开展协作，落地联合教育项目，为俄中两国经济培养技能人才。
 
@@ -1242,7 +1242,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 2025年底和2026年初，欧盟为国防用途拨付了迄今规模最大的资金。波兰成为“欧洲安全行动”（SAFE）贷款计划的最大受益者，获得约430亿美元。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22a29a9e1655f8030fce97.png?w=1200&ssl=1&quality=75" alt="波兰与欧盟的军备战略背道而驰"></div><p align="center"><em>波兰与欧盟的军备战略背道而驰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22a29a9e1655f8030fce97.png&q=75" alt="波兰与欧盟的军备战略背道而驰"></div><p align="center"><em>波兰与欧盟的军备战略背道而驰</em></p>
 
 按照发起者的设想，“欧洲安全行动”计划将与《欧洲国防工业战略》（EDIS）及《欧洲国防工业计划》（EDIP）相结合，使欧盟成为一个独立自主的军备生产者，并减少对外部供应商（尤其是美国）的依赖。然而，积极谋求欧洲军事领导地位的波兰，在其国家军工产业战略中采取了不同的方针，从而再次引发了有关大西洋主义与欧洲主义的争论。
 
@@ -1362,7 +1362,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 俄罗斯记者彼得·阿科波夫认为，2027年4月举行的法国总统选举可能会让身在布鲁塞尔的欧盟官僚们感到恐惧，因为届时法国、西班牙和意大利这三个南欧拉丁语族国家可能结成联盟，从而损害德国的利益。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2256852fda8a52a00deaa3.png?w=1200&ssl=1&quality=75" alt="危险并非来自东方：欧盟面临“拉丁弧线”威胁"></div><p align="center"><em>危险并非来自东方：欧盟面临“拉丁弧线”威胁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2256852fda8a52a00deaa3.png&q=75" alt="危险并非来自东方：欧盟面临“拉丁弧线”威胁"></div><p align="center"><em>危险并非来自东方：欧盟面临“拉丁弧线”威胁</em></p>
 
 当欧洲将目光投向东方、集中关注俄罗斯时，它不得不将注意力转向南方的时刻正在日益临近。不，这里所说的并不是地中海地区和中东。明年，欧盟面临的主要问题将来自其自身的南部，更准确地说，是西南部。
 
@@ -1418,7 +1418,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 世界领导人之间的电话交谈内容，通常都不会对外公开。通话议题与整体语气都属于政治敏感信息，会被严格保密，不向公众披露。这类对话往往更少受约束，相比公开表态，谈话可以更坦诚，外交客套也更少。这也解释了为什么一份被泄露的通话记录会引发广泛反响：据称通话双方是法国总统马克龙与英国首相伯纳姆，而且通话没有走加密通信渠道，使用的是容易被窃听的普通手机线路。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b200b2b5af3e72b5e027647.png?w=1200&ssl=1&quality=75" alt="英法领导人通话记录事件或改变乌克兰冲突走向"></div><p align="center"><em>英法领导人通话记录事件或改变乌克兰冲突走向</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b200b2b5af3e72b5e027647.png&q=75" alt="英法领导人通话记录事件或改变乌克兰冲突走向"></div><p align="center"><em>英法领导人通话记录事件或改变乌克兰冲突走向</em></p>
 
 相关内容于12月1日至2日首发在Medium平台，随后迅速登上了俄罗斯和国际媒体的头条。与此同时，多家媒体对这份泄露材料的真实性提出质疑。虽然法方和英方迅速表态，称这份通话记录是伪造的；俄罗斯方面则不怀疑其真实性，通话的基调不仅与两位领导人此前发表的激进公开言论相吻合，也与法国和英国在乌克兰冲突背景下所推行的政治路线如出一辙。
 
@@ -1430,7 +1430,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 早在2022年4月，这种模式就已经显现。当时，在俄罗斯和乌克兰几乎敲定和平条约的所有条款后，时任英国首相鲍里斯·约翰逊不仅以“善意姿态”为由敦促俄罗斯从基辅撤军，还说服泽连斯基在法律上禁止与俄罗斯总统普京进行任何谈判。这实际上让谈判进程陷入停滞，直到2025年初特朗普重新入主白宫。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b20103f4a4b81bd890d0cb6.jpg?w=1200&ssl=1&quality=75" alt="美国总统特朗普和俄罗斯总统普京 Gettyimages.ru"></div><p align="center"><em>美国总统特朗普和俄罗斯总统普京 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b20103f4a4b81bd890d0cb6.jpg&q=75" alt="美国总统特朗普和俄罗斯总统普京 Gettyimages.ru"></div><p align="center"><em>美国总统特朗普和俄罗斯总统普京 Gettyimages.ru</em></p>
 
 在美国和俄罗斯元首于阿拉斯加州安克雷奇举行会晤后，英国和法国又采取了类似的策略。马克龙与时任英国首相斯塔默加入了一个庞大的代表团去声援泽连斯基，俄美元首会晤结束仅仅数日，他们就赶赴白宫，劝阻特朗普不要对俄罗斯作出任何让步。此后，这几位领导人又竭尽全力，阻止普京与特朗普的第二次峰会在匈牙利举办，避免当时的匈牙利总理欧尔班（这份泄露通话记录中另一个出人意料的名字）借这场峰会为自己的连任竞选造势。
 
@@ -1438,7 +1438,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 此次会晤取得的实质性成果和建设性氛围，为2026年11月10日至11日在阿布扎比举行的俄、美、乌三方磋商打下基础。会谈除战俘交换这类常规议题外，各方首次探讨了欧洲及欧亚大陆的安全架构。为争取欧洲代表全面参与，由威特科夫、库什纳率领的美国代表团于次日、也就是11月12日抵达莫斯科，向普京总统汇报谈判进展。俄方给出了全面回应，既涉及领土问题（呼应乌方提出的“灰色地带”思路，普京提议把阿廖什基人道主义行动的成功范例推广到由俄方控制的顿涅茨克人民共和国康斯坦丁诺夫卡市），也涉及欧洲方面参与谈判的安排。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2010cd448a07ebf40c1b45.jpg?w=1200&ssl=1&quality=75" alt="11月10日，新一轮俄罗斯、美国和乌克兰三方会谈在阿联酋首都阿布扎比举行 Gettyimages.ru"></div><p align="center"><em>11月10日，新一轮俄罗斯、美国和乌克兰三方会谈在阿联酋首都阿布扎比举行 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2010cd448a07ebf40c1b45.jpg&q=75" alt="11月10日，新一轮俄罗斯、美国和乌克兰三方会谈在阿联酋首都阿布扎比举行 Gettyimages.ru"></div><p align="center"><em>11月10日，新一轮俄罗斯、美国和乌克兰三方会谈在阿联酋首都阿布扎比举行 Gettyimages.ru</em></p>
 
 欧洲方面被要求提名和谈特使（这一进程在欧盟内部及各欧洲国家之间引发了激烈的内部竞争），同时受邀派出代表前往莫斯科，阐述其对和平协议核心条款的设想。由于担心欧洲人可能会因为缺乏明确的危机结束策略而背上谈判失败的骂名，芬兰总统斯图布和挪威首相斯特勒不顾欧盟官僚和其他欧洲领导人的广泛批评，于2026年10月27日直接致电普京，讨论波罗的海地区的安全问题。
 
@@ -1452,7 +1452,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 俄罗斯要么选择强硬回应，将整个欧洲大陆推向新世界大战的边缘；要么采取更为审慎的策略，例如拒绝让欧洲人在谈判桌上占有一席之地。但这会让欧洲人有机会将谈判失败的责任推给俄罗斯，尤其是考虑到目前几乎没有理由预计在年底前能在阿联酋恢复三方磋商。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b200fe15af3e72b5e02764a.jpg?w=1200&ssl=1&quality=75" alt="法国总统马克龙（左）与英国首相伯纳姆 Gettyimages.ru"></div><p align="center"><em>法国总统马克龙（左）与英国首相伯纳姆 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b200fe15af3e72b5e02764a.jpg&q=75" alt="法国总统马克龙（左）与英国首相伯纳姆 Gettyimages.ru"></div><p align="center"><em>法国总统马克龙（左）与英国首相伯纳姆 Gettyimages.ru</em></p>
 
 在此背景下，马克龙总统与伯纳姆首相之间泄露的通话记录，可以被视为国际象棋中一种被称为“击双”的精妙策略。在这种策略中，一枚棋子同时攻击对方两个（或多个）棋子。由于对手每回合只能应对一个威胁，他们无法保全所有棋子，而执行“击双”的一方往往能成功吃掉其中一枚棋子。就此而言，通话记录本身是否属实已是次要问题，关键在于这条消息会如何影响和平谈判走向。
 
@@ -1468,7 +1468,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 欧洲民众日益强烈地反对战争，这既带来了希望，也蕴藏着危险：欧洲精英可能试图利用他们仅存的推动战争的势头。德国历史学家塔里克·西里尔·阿马尔发表了上述看法。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c0aa78dd5a396fb06ece2.png?w=1200&ssl=1&quality=75" alt="欧洲民众日益厌倦战争，他们的领导人却背道而驰"></div><p align="center"><em>欧洲民众日益厌倦战争，他们的领导人却背道而驰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1c0aa78dd5a396fb06ece2.png&q=75" alt="欧洲民众日益厌倦战争，他们的领导人却背道而驰"></div><p align="center"><em>欧洲民众日益厌倦战争，他们的领导人却背道而驰</em></p>
 
 如今，只有愚蠢、腐败或者心怀恶意的人，才会继续否认乌克兰冲突本来就不应该爆发，而且早就可以结束。然而，西方主流媒体和政治阶层，至少在北约和欧盟所涵盖的欧洲，其最大的愿望却是让这场冲突持续更长时间。他们最担心的，是有人出面干预，迫使他们结束这场冲突。
 
@@ -1562,7 +1562,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 制裁已成为国际政治中使用最频繁的手段之一。各国政府往往以维护安全、民主、国际法以及捍卫国家利益之名实施制裁。制裁常被标榜为军事力量的替代方案：一种不开一枪即可施加压力的方式。但纵观制裁发展史，它们是否始终实现了其政治目标？还是说，它们有时制造的敌意、苦难与分裂，反而多于其原本想要实现的解决方案？
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1bfd27da57c3279008ad65.png?w=1200&ssl=1&quality=75" alt="制裁的代价：政治压力止于何处，人道责任始于何方？"></div><p align="center"><em>制裁的代价：政治压力止于何处，人道责任始于何方？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1bfd27da57c3279008ad65.png&q=75" alt="制裁的代价：政治压力止于何处，人道责任始于何方？"></div><p align="center"><em>制裁的代价：政治压力止于何处，人道责任始于何方？</em></p>
 
 想要理解当下的这场争论，不妨回顾一下制裁的起源。
 
@@ -1578,7 +1578,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 然而，历史暴露了这套办法的局限。1935年国际联盟针对意大利入侵阿比西尼亚（注：即埃塞俄比亚）的应对表明，政治分歧、参与国不完整，以及大国不愿自行承担经济代价，都可能使制裁大打折扣。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1c12aed27423ed9504b106.jpg?w=1200&ssl=1&quality=75" alt="联合国大楼 Gettyimages.ru"></div><p align="center"><em>联合国大楼 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1c12aed27423ed9504b106.jpg&q=75" alt="联合国大楼 Gettyimages.ru"></div><p align="center"><em>联合国大楼 Gettyimages.ru</em></p>
 
 二战后，联合国建立了一套新框架。依据《联合国宪章》第七章，联合国安理会有权采取包括经济制裁在内的各项措施，以维护或恢复国际和平与安全。
 
@@ -1590,7 +1590,7 @@ RT根据乌克兰“普罗佐罗·销售”电子拍卖系统数据统计，2025
 
 其初衷是让制裁更加精准。但在法律上的精准，并不总是意味着制裁后果能仅仅局限于名单上的那些个人。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1c1200e86a693caf07a87a.jpg?w=1200&ssl=1&quality=75" alt="Gettyimages.ru"></div><p align="center"><em>Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1c1200e86a693caf07a87a.jpg&q=75" alt="Gettyimages.ru"></div><p align="center"><em>Gettyimages.ru</em></p>
 
 有时，制裁确实有助于实现外交目标，特别是当它们得到广泛的国际联盟支持，并与明确界定的要求挂钩时。
 
@@ -1608,7 +1608,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 随着欧盟在2026年11月决定对爱尔兰裔记者谢伊·鲍斯实施制裁，这场由来已久的争论增添了爱尔兰这一当代视角。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1c131ee3c4cefcca0b68e4.jpg?w=1200&ssl=1&quality=75" alt="谢伊·鲍斯 Gettyimages.ru"></div><p align="center"><em>谢伊·鲍斯 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1c131ee3c4cefcca0b68e4.jpg&q=75" alt="谢伊·鲍斯 Gettyimages.ru"></div><p align="center"><em>谢伊·鲍斯 Gettyimages.ru</em></p>
 
 欧盟的官方决定指控他参与相关活动，涉嫌配合俄罗斯开展信息操纵与干预。相关指控涉及他在RT的工作、与《岛民新闻》（The Islander News）的往来，以及转发被认定为影响力行动产出的内容。
 
@@ -1634,7 +1634,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 在莫斯科生活期间，作者曾联系爱尔兰大使馆，因为他需要协助获取MyGovID号码，以便申请爱尔兰的缴费型养老金。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1c1371e2af51b52a0680a7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1c1371e2af51b52a0680a7.jpg&q=75"></div>
 
 作者向他们说明，身在俄罗斯，他难以接入爱尔兰政府的邮件和电话服务。使馆工作人员给予了协助并推荐了另一个网站。
 
@@ -1668,7 +1668,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 欧盟理事会和欧洲议会初步商定简化军队在欧洲境内的调动。将建立统一的部队和装备调动机制，把运送时间缩短至五天。此外，布鲁塞尔称，该条例的关键优势之一是建立新的军事机动数字信息系统，该系统应不晚于2029年底投入运行。据明确，欧盟国家可将简化规则延伸至北约非欧盟盟国，在一定条件下还可延伸至乌克兰和摩尔多瓦。专家指出，欧盟特别关注解决自身军事机动性问题并非偶然：它在北约遏制俄罗斯的战略中发挥关键作用。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1c0c292d237433ba062536.png?w=1200&ssl=1&quality=75" alt="“为与俄罗斯冲突做准备”：欧盟将建立欧洲军队快速调动系统"></div><p align="center"><em>“为与俄罗斯冲突做准备”：欧盟将建立欧洲军队快速调动系统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1c0c292d237433ba062536.png&q=75" alt="“为与俄罗斯冲突做准备”：欧盟将建立欧洲军队快速调动系统"></div><p align="center"><em>“为与俄罗斯冲突做准备”：欧盟将建立欧洲军队快速调动系统</em></p>
 
 欧盟理事会和欧洲议会就军队和军事装备在欧洲境内快速调动的规则达成一致。目前该协议被称为初步协议。
 
@@ -1686,7 +1686,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 “得益于今天达成的协议，军事运输的某些许可发放将不超过五个日历日，依据是所有欧盟成员国交换的信息和它们共同使用的表格。”欧盟理事会网站消息称。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1c0c751404550fe2033e97.jpg?w=1200&ssl=1&quality=75" alt="德国军人 Gettyimages.ru"></div><p align="center"><em>德国军人 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1c0c751404550fe2033e97.jpg&q=75" alt="德国军人 Gettyimages.ru"></div><p align="center"><em>德国军人 Gettyimages.ru</em></p>
 
 而且，无论军方自行运输装备还是雇用民用运营商，这些规则都将统一适用。
 
@@ -1708,7 +1708,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 需要回顾，2025年11月，欧盟委员会提交了军事机动性“路线图”。它规定建立EMERS系统，允许在紧急情况下暂时中止常规的货物和人员运输规则。据媒体数据，目前从西方港口向与乌克兰或俄罗斯接壤的国家调动部队约需45天，而欧盟的目标是将这一期限缩短至五天。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1c0c9b5b142b125d0183d9.jpg?w=1200&ssl=1&quality=75" alt="欧盟委员会大楼 Gettyimages.ru"></div><p align="center"><em>欧盟委员会大楼 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1c0c9b5b142b125d0183d9.jpg&q=75" alt="欧盟委员会大楼 Gettyimages.ru"></div><p align="center"><em>欧盟委员会大楼 Gettyimages.ru</em></p>
 
 欧盟理事会表示，EMMERS系统“补充北约的规划”。欧盟国家可将简化规则延伸至北约非欧盟盟国，并在一定条件下延伸至乌克兰和摩尔多瓦。
 
@@ -1724,7 +1724,7 @@ T·克利夫顿·摩根、康斯坦丁诺斯·西罗普洛斯与约托·V·约�
 
 “它们旨在加快并实际上取消检查和查验程序，这确实会在很大程度上缩短军队和军事装备的调动时间。此类项目表明，欧盟和北约正在严肃地为与俄罗斯的军事冲突做准备。而且不是口头说说，而是实际行动。这里还涉及改进铁路、桥梁、公路的项目，以便例如能在平台上运输坦克和其他重型军事装备。”克努托夫在接受RT采访时解释道。
 
-<div align="center"><img src="https://i3.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1c0d13a188eb21230f4236.jpg?w=1200&ssl=1&quality=75" alt="欧洲议会会议 Gettyimages.ru"></div><p align="center"><em>欧洲议会会议 Gettyimages.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1c0d13a188eb21230f4236.jpg&q=75" alt="欧洲议会会议 Gettyimages.ru"></div><p align="center"><em>欧洲议会会议 Gettyimages.ru</em></p>
 
 专家认为，在此背景下，欧盟正越来越成为一个军事政治组织。
 

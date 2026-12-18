@@ -1,3 +1,63 @@
+### Teen accused of street racing over crash that killed pregnant woman
+
+*2026-12-18 07:48*
+
+The 19-year-old is the second person charged in relation to the December 4 crash, which killed 37-week-pregnant Sayera Zaki and her unborn child.
+
+標籤：Courts、Road Accidents and Incidents、Traffic Offences
+
+
+---
+### Proposed university protest ban a flashpoint in royal commission findings
+
+*2026-12-18 07:46｜Conor Duffy and Miwa Blumer*
+
+Universities have emerged as a key flashpoint from the antisemitism royal commission's report, with the sector rebuked for failing to tackle antisemitism that flared on campus.
+
+標籤：Royal Commissions、Universities
+
+
+---
+### Aussie surfer faces off against son's babysitter at Pipe Masters
+
+*2026-12-18 07:25*
+
+Jack Robinson trusts Kanoa Igarashi enough to babysit his toddler son, but that didn't stop him from downing the Japanese surfer at Pipe Masters.
+
+標籤：Surfing、Sport
+
+
+---
+### Watchdog finds WA Police response to Kalgoorlie tasering inadequate
+
+*2026-12-18 07:10｜Jarrod Lucas, Briana Shepherd, and Nicolas Perpitch*
+
+The Corruption and Crime Commission says WA Police failed to address serious allegations of misconduct by officers, who twice shoved a man to the ground before tasering him.
+
+標籤：Police、Indigenous Australians、Crime
+
+
+---
+### Union blasts hospital for withdrawing from paramedic training
+
+*2026-12-18 06:33｜Charmaine Manuel*
+
+The Victorian Ambulance Union criticises a sudden decision by Goulburn Valley Health in Shepparton to withdraw from a program it says would have alleviated regional health pressures.
+
+標籤：Healthcare Facilities、Regional Communities
+
+
+---
+### Police treat man's death as homicide but rule out link to nearby stabbing
+
+*2026-12-18 06:32｜Peter Sanders*
+
+Police are appealing for information after a 23-year-old man was found outside a Tamworth home with fatal injuries to his abdomen.
+
+標籤：Homicide、Police
+
+
+---
 ### Boy sentenced for raping woman during home invasion
 
 *2026-12-18 06:13｜Conor Byrne*
@@ -8,7 +68,7 @@ The court heard two teenagers sexually assaulted the woman multiple times during
 
 
 ---
-### Breaking: Europeans reject Australia's 'final bid' for Bennell-Pegg spaceflight
+### Europeans reject 'final bid' to send Australian astronaut into space
 
 *2026-12-18 06:05｜Matthew Ward Agius*
 
@@ -58,7 +118,7 @@ The Queensland government says it's delivered nearly all the recommendations of 
 
 
 ---
-### Future of Perth's FOGO bin rollout in doubt as government sends mixed signals
+### Is FOGO set for the scrap heap in Perth?
 
 *2026-12-18 05:47｜Gian De Poloni and Keane Bourke*
 
@@ -185,63 +245,3 @@ Ruth Langford, also known as Tipruthanna, will have to pay just $82 in court cos
 While the antisemitism royal commission's recommendations are "very promising", Australian Jews do not yet feel safe, says one of the community's leaders.
 
 標籤：Royal Commissions、Judaism
-
-
----
-### Workers at troubled WA childcare company quit over pay and conditions
-
-*2026-12-18 03:56｜Kirsty Lichtenstein and Georgia Loney*
-
-Workers at an embattled regional childcare company have resigned en masse in protest over delayed pay and poor conditions.
-
-標籤：Child Care、Children
-
-
----
-### Man accused of helping Dezi Freeman again denied bail
-
-*2026-12-18 03:50｜Alexandra Alvaro*
-
-Mark Anthony Mahony, 66, who is charged with attempting to pervert the course of justice by providing accommodation to the police killer, was refused bail for a second time.
-
-標籤：Courts
-
-
----
-### Blue dye found in place of unapproved peptide in TGA testing
-
-*2026-12-18 03:38｜Caitlyn Gribbin and Rachel Carbonell*
-
-An unapproved peptide containing nearly seven times the labelled amount and another containing only blue-coloured dye, has prompted an urgent warning from the medicines regulator.
-
-標籤：Pharmaceuticals、Pharmaceutical Industry、Drugs
-
-
----
-### Site of controversial proposed abalone farm in Victoria to be sold
-
-*2026-12-18 02:48｜Laura Mayers*
-
-An aquaculture company will sell land earmarked for an abalone farm, a proposal which sparked an eight-year battle with nearby residents.
-
-標籤：Regional Development and Planning、Fishing and Aquaculture Industry
-
-
----
-### Coroner refers balcony fall death to unsolved homicide squad
-
-*2026-12-18 02:45｜Nakita Jager*
-
-The NSW Police unsolved homicide team will investigate the death of a Steven Rausch, whose body was found in a garden bed a floor below his Port Macquarie unit.
-
-標籤：Homicide、Courts
-
-
----
-### New Victorian MP accused of grooming teenager
-
-*2026-12-18 02:31｜Richard Willingham and Melissa Brown*
-
-Victoria's new government says it will not comment on allegations of grooming made against a newly elected Liberal MP.
-
-標籤：State and Territory Parliament、Liberals

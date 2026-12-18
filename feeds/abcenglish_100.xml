@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T06:13:02+00:00</updated>
+  <updated>2026-12-18T07:48:21+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,92 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/narre-warren-further-charges-fatal-crash-pregnant-woman/107518688</id>
+    <title>Teen accused of street racing over crash that killed pregnant woman</title>
+    <updated>2026-12-18T07:48:21+00:00</updated>
+    <content type="html"><![CDATA[<p>The 19-year-old is the second person charged in relation to the December 4 crash, which killed 37-week-pregnant Sayera Zaki and her unborn child.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/narre-warren-further-charges-fatal-crash-pregnant-woman/107518688"/>
+    <summary>The 19-year-old is the second person charged in relation to the December 4 crash, which killed 37-week-pregnant Sayera Zaki and her unborn child.</summary>
+    <category term="Courts"/>
+    <category term="Road Accidents and Incidents"/>
+    <category term="Traffic Offences"/>
+    <published>2026-12-18T07:48:21+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/antisemitism-royal-commission-universities-findings/107518792</id>
+    <title>Proposed university protest ban a flashpoint in royal commission findings</title>
+    <updated>2026-12-18T07:46:09+00:00</updated>
+    <author>
+      <name>Conor Duffy and Miwa Blumer</name>
+    </author>
+    <content type="html"><![CDATA[<p>Universities have emerged as a key flashpoint from the antisemitism royal commission's report, with the sector rebuked for failing to tackle antisemitism that flared on campus.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/antisemitism-royal-commission-universities-findings/107518792"/>
+    <summary>Universities have emerged as a key flashpoint from the antisemitism royal commission's report, with the sector rebuked for failing to tackle antisemitism that flared on campus.</summary>
+    <category term="Royal Commissions"/>
+    <category term="Universities"/>
+    <published>2026-12-18T07:46:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/jack-robinson-beats-kanoa-igarashi-after-babysitting-son/107518618</id>
+    <title>Aussie surfer faces off against son's babysitter at Pipe Masters</title>
+    <updated>2026-12-18T07:25:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Jack Robinson trusts Kanoa Igarashi enough to babysit his toddler son, but that didn't stop him from downing the Japanese surfer at Pipe Masters.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/jack-robinson-beats-kanoa-igarashi-after-babysitting-son/107518618"/>
+    <summary>Jack Robinson trusts Kanoa Igarashi enough to babysit his toddler son, but that didn't stop him from downing the Japanese surfer at Pipe Masters.</summary>
+    <category term="Surfing"/>
+    <category term="Sport"/>
+    <published>2026-12-18T07:25:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/ccc-review-kalgoorlie-taser-incident-finds-response-inadequate/107517724</id>
+    <title>Watchdog finds WA Police response to Kalgoorlie tasering inadequate</title>
+    <updated>2026-12-18T07:10:20+00:00</updated>
+    <author>
+      <name>Jarrod Lucas, Briana Shepherd, and Nicolas Perpitch</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Corruption and Crime Commission says WA Police failed to address serious allegations of misconduct by officers, who twice shoved a man to the ground before tasering him.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/ccc-review-kalgoorlie-taser-incident-finds-response-inadequate/107517724"/>
+    <summary>The Corruption and Crime Commission says WA Police failed to address serious allegations of misconduct by officers, who twice shoved a man to the ground before tasering him.</summary>
+    <category term="Police"/>
+    <category term="Indigenous Australians"/>
+    <category term="Crime"/>
+    <published>2026-12-18T07:10:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/goulburn-valley-shepparton-ambulance-union-paramedic-practioners/107517150</id>
+    <title>Union blasts hospital for withdrawing from paramedic training</title>
+    <updated>2026-12-18T06:33:55+00:00</updated>
+    <author>
+      <name>Charmaine Manuel</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Victorian Ambulance Union criticises a sudden decision by Goulburn Valley Health in Shepparton to withdraw from a program it says would have alleviated regional health pressures.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/goulburn-valley-shepparton-ambulance-union-paramedic-practioners/107517150"/>
+    <summary>The Victorian Ambulance Union criticises a sudden decision by Goulburn Valley Health in Shepparton to withdraw from a program it says would have alleviated regional health pressures.</summary>
+    <category term="Healthcare Facilities"/>
+    <category term="Regional Communities"/>
+    <published>2026-12-18T06:33:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-18/tamworth-homicide-investigation-injuries-unceratin/107517758</id>
+    <title>Police treat man's death as homicide but rule out link to nearby stabbing</title>
+    <updated>2026-12-18T06:32:50+00:00</updated>
+    <author>
+      <name>Peter Sanders</name>
+    </author>
+    <content type="html"><![CDATA[<p>Police are appealing for information after a 23-year-old man was found outside a Tamworth home with fatal injuries to his abdomen.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-18/tamworth-homicide-investigation-injuries-unceratin/107517758"/>
+    <summary>Police are appealing for information after a 23-year-old man was found outside a Tamworth home with fatal injuries to his abdomen.</summary>
+    <category term="Homicide"/>
+    <category term="Police"/>
+    <published>2026-12-18T06:32:50+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/teenage-boy-sentenced-cairns-rape-home-invasion/107501654</id>
     <title>Boy sentenced for raping woman during home invasion</title>
@@ -28,7 +114,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/europeans-reject-australia-bid-for-bennell-pegg-spaceflight/107518318</id>
-    <title>Breaking: Europeans reject Australia's 'final bid' for Bennell-Pegg spaceflight</title>
+    <title>Europeans reject 'final bid' to send Australian astronaut into space</title>
     <updated>2026-12-18T06:05:33+00:00</updated>
     <author>
       <name>Matthew Ward Agius</name>
@@ -105,7 +191,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-18/perth-mandurah-fogo-bin-rollout-mixed-signals/107517412</id>
-    <title>Future of Perth's FOGO bin rollout in doubt as government sends mixed signals</title>
+    <title>Is FOGO set for the scrap heap in Perth?</title>
     <updated>2026-12-18T05:47:50+00:00</updated>
     <author>
       <name>Gian De Poloni and Keane Bourke</name>
@@ -292,95 +378,5 @@
     <category term="Royal Commissions"/>
     <category term="Judaism"/>
     <published>2026-12-18T04:08:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/la-anchor-childcare-workers-quit-pay-issues/107501118</id>
-    <title>Workers at troubled WA childcare company quit over pay and conditions</title>
-    <updated>2026-12-18T03:56:28+00:00</updated>
-    <author>
-      <name>Kirsty Lichtenstein and Georgia Loney</name>
-    </author>
-    <content type="html"><![CDATA[<p>Workers at an embattled regional childcare company have resigned en masse in protest over delayed pay and poor conditions.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/la-anchor-childcare-workers-quit-pay-issues/107501118"/>
-    <summary>Workers at an embattled regional childcare company have resigned en masse in protest over delayed pay and poor conditions.</summary>
-    <category term="Child Care"/>
-    <category term="Children"/>
-    <published>2026-12-18T03:56:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/man-accused-of-helping-dezi-freeman-denied-bail-second-time/107517308</id>
-    <title>Man accused of helping Dezi Freeman again denied bail</title>
-    <updated>2026-12-18T03:50:46+00:00</updated>
-    <author>
-      <name>Alexandra Alvaro</name>
-    </author>
-    <content type="html"><![CDATA[<p>Mark Anthony Mahony, 66, who is charged with attempting to pervert the course of justice by providing accommodation to the police killer, was refused bail for a second time.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/man-accused-of-helping-dezi-freeman-denied-bail-second-time/107517308"/>
-    <summary>Mark Anthony Mahony, 66, who is charged with attempting to pervert the course of justice by providing accommodation to the police killer, was refused bail for a second time.</summary>
-    <category term="Courts"/>
-    <published>2026-12-18T03:50:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/tga-urgent-warning-unapproved-peptides/107516906</id>
-    <title>Blue dye found in place of unapproved peptide in TGA testing</title>
-    <updated>2026-12-18T03:38:34+00:00</updated>
-    <author>
-      <name>Caitlyn Gribbin and Rachel Carbonell</name>
-    </author>
-    <content type="html"><![CDATA[<p>An unapproved peptide containing nearly seven times the labelled amount and another containing only blue-coloured dye, has prompted an urgent warning from the medicines regulator.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/tga-urgent-warning-unapproved-peptides/107516906"/>
-    <summary>An unapproved peptide containing nearly seven times the labelled amount and another containing only blue-coloured dye, has prompted an urgent warning from the medicines regulator.</summary>
-    <category term="Pharmaceuticals"/>
-    <category term="Pharmaceutical Industry"/>
-    <category term="Drugs"/>
-    <published>2026-12-18T03:38:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/yumbah-aquaculture-dutton-way-abalone-farm-land-sale/107515966</id>
-    <title>Site of controversial proposed abalone farm in Victoria to be sold</title>
-    <updated>2026-12-18T02:48:09+00:00</updated>
-    <author>
-      <name>Laura Mayers</name>
-    </author>
-    <content type="html"><![CDATA[<p>An aquaculture company will sell land earmarked for an abalone farm, a proposal which sparked an eight-year battle with nearby residents.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/yumbah-aquaculture-dutton-way-abalone-farm-land-sale/107515966"/>
-    <summary>An aquaculture company will sell land earmarked for an abalone farm, a proposal which sparked an eight-year battle with nearby residents.</summary>
-    <category term="Regional Development and Planning"/>
-    <category term="Fishing and Aquaculture Industry"/>
-    <published>2026-12-18T02:48:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/homicide-squad-investigate-port-macquarie-man-balcony-fall-death/107511230</id>
-    <title>Coroner refers balcony fall death to unsolved homicide squad</title>
-    <updated>2026-12-18T02:45:46+00:00</updated>
-    <author>
-      <name>Nakita Jager</name>
-    </author>
-    <content type="html"><![CDATA[<p>The NSW Police unsolved homicide team will investigate the death of a Steven Rausch, whose body was found in a garden bed a floor below his Port Macquarie unit.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/homicide-squad-investigate-port-macquarie-man-balcony-fall-death/107511230"/>
-    <summary>The NSW Police unsolved homicide team will investigate the death of a Steven Rausch, whose body was found in a garden bed a floor below his Port Macquarie unit.</summary>
-    <category term="Homicide"/>
-    <category term="Courts"/>
-    <published>2026-12-18T02:45:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/new-victorian-coalition-mp-accused-of-grooming-teenager/107515956</id>
-    <title>New Victorian MP accused of grooming teenager</title>
-    <updated>2026-12-18T02:31:41+00:00</updated>
-    <author>
-      <name>Richard Willingham and Melissa Brown</name>
-    </author>
-    <content type="html"><![CDATA[<p>Victoria's new government says it will not comment on allegations of grooming made against a newly elected Liberal MP.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/new-victorian-coalition-mp-accused-of-grooming-teenager/107515956"/>
-    <summary>Victoria's new government says it will not comment on allegations of grooming made against a newly elected Liberal MP.</summary>
-    <category term="State and Territory Parliament"/>
-    <category term="Liberals"/>
-    <published>2026-12-18T02:31:41+00:00</published>
   </entry>
 </feed>

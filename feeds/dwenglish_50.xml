@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-18T04:39:00+00:00</updated>
+  <updated>2026-12-18T06:39:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-aes/a-80230135?maca=en-rss-en-all-1573-rdf</id>
+    <title>A reset of diplomatic ties between the EU and the AES?</title>
+    <updated>2026-12-18T06:39:00+00:00</updated>
+    <content type="html"><![CDATA[<p>After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States (AES). But can Europe succeed in its attempt at achieving rapprochement?
+</p>]]></content>
+    <link href="https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-aes/a-80230135?maca=en-rss-en-all-1573-rdf"/>
+    <summary>After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States (AES). But can Europe succeed in its attempt at achieving rapprochement?</summary>
+    <category term="World"/>
+    <published>2026-12-18T06:39:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/us-strike-kills-three-narco-terrorists-in-caribbean/a-80260429?maca=en-rss-en-all-1573-rdf</id>
     <title>US strike kills three 'narco-terrorists' in Caribbean</title>
@@ -55,6 +66,17 @@
     <published>2026-12-17T23:36:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-all-1573-rdf</id>
+    <title>How much power does Germany's first AfD state premier have?</title>
+    <updated>2026-12-17T22:15:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The AfD's Ulrich Siegmund is the first far-right head of government in Germany since World War II. What powers do state premiers in Germany have, and what is beyond their authority?
+</p>]]></content>
+    <link href="https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The AfD's Ulrich Siegmund is the first far-right head of government in Germany since World War II. What powers do state premiers in Germany have, and what is beyond their authority?</summary>
+    <category term="Germany"/>
+    <published>2026-12-17T22:15:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-rdf</id>
     <title>US sees more departures than arrivals amid immigration crackdown</title>
     <updated>2026-12-17T20:35:00+00:00</updated>
@@ -86,17 +108,6 @@
     <summary>The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto. The votes are a clear sign of Trump's diminished influence in Washington.</summary>
     <category term="News"/>
     <published>2026-12-17T19:15:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-all-1573-rdf</id>
-    <title>How much power does Germany's first AfD state premier have?</title>
-    <updated>2026-12-17T17:18:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The AfD's Ulrich Siegmund is the first far-right head of government in Germany since World War II. What powers do state premiers in Germany have, and what is beyond their authority?
-</p>]]></content>
-    <link href="https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The AfD's Ulrich Siegmund is the first far-right head of government in Germany since World War II. What powers do state premiers in Germany have, and what is beyond their authority?</summary>
-    <category term="Germany"/>
-    <published>2026-12-17T17:18:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/germany-former-transport-minister-sentenced-for-deceiving-parliament/a-80259282?maca=en-rss-en-all-1573-rdf</id>
@@ -548,16 +559,5 @@
     <summary>The deadly blasts at an explosives plant near Belgrade have shaken Serbia's defense industry, the largest in the Western Balkans. How important is the sector at home and abroad?</summary>
     <category term="World"/>
     <published>2026-12-12T19:03:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/what-lgbtq-migrant-and-disability-communities-fear-under-afd/a-80198115?maca=en-rss-en-all-1573-rdf</id>
-    <title>What LGBTQ+, migrant and disability communities fear under AfD</title>
-    <updated>2026-12-12T15:28:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Migrants and refugees have long been targets of the far-right Alternative for Germany party in Saxony-Anhalt. Now, the AfD's policies may also target children with disabilities and LGBTQ+ communities.
-</p>]]></content>
-    <link href="https://www.dw.com/en/what-lgbtq-migrant-and-disability-communities-fear-under-afd/a-80198115?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Migrants and refugees have long been targets of the far-right Alternative for Germany party in Saxony-Anhalt. Now, the AfD's policies may also target children with disabilities and LGBTQ+ communities.</summary>
-    <category term="Germany"/>
-    <published>2026-12-12T15:28:00+00:00</published>
   </entry>
 </feed>

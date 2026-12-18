@@ -1,3 +1,13 @@
+### A reset of diplomatic ties between the EU and the AES?
+
+*2026-12-18 06:39*
+
+After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States (AES). But can Europe succeed in its attempt at achieving rapprochement?
+
+標籤：World
+
+
+---
 ### US strike kills three 'narco-terrorists' in Caribbean
 
 *2026-12-18 04:39*
@@ -38,6 +48,16 @@ In a bad-tempered Senate hearing, Howard Lutnick denied he was "soft" on nationa
 
 
 ---
+### How much power does Germany's first AfD state premier have?
+
+*2026-12-17 22:15*
+
+The AfD's Ulrich Siegmund is the first far-right head of government in Germany since World War II. What powers do state premiers in Germany have, and what is beyond their authority?
+
+標籤：Germany
+
+
+---
 ### US sees more departures than arrivals amid immigration crackdown
 
 *2026-12-17 20:35*
@@ -65,16 +85,6 @@ This week's killing of UN peacekeepers by Israeli troops highlights the need for
 The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto. The votes are a clear sign of Trump's diminished influence in Washington.
 
 標籤：News
-
-
----
-### How much power does Germany's first AfD state premier have?
-
-*2026-12-17 17:18*
-
-The AfD's Ulrich Siegmund is the first far-right head of government in Germany since World War II. What powers do state premiers in Germany have, and what is beyond their authority?
-
-標籤：Germany
 
 
 ---
@@ -485,13 +495,3 @@ Kryvyi Rih was once an industrial powerhouse, but key production sites are shutt
 The deadly blasts at an explosives plant near Belgrade have shaken Serbia's defense industry, the largest in the Western Balkans. How important is the sector at home and abroad?
 
 標籤：World
-
-
----
-### What LGBTQ+, migrant and disability communities fear under AfD
-
-*2026-12-12 15:28*
-
-Migrants and refugees have long been targets of the far-right Alternative for Germany party in Saxony-Anhalt. Now, the AfD's policies may also target children with disabilities and LGBTQ+ communities.
-
-標籤：Germany

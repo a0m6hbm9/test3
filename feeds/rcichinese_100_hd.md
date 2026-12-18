@@ -2,7 +2,7 @@
 
 *2026-12-18 03:18*
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-team-22161.jpg&q=75" alt="a group"></div><p align="center"><em>a group</em></p>
 
 在獲得Cartesia AI挑戰最佳應用獎之后，無聲之聲團隊合影，郭大年（Frank Guo)）(左二)，Thai Tran（左三），王樂瑄（Austin Wang）（右三）、Evan Liu（右二）合影。 照片：Radio-Canada / Thai Tran 提供/ Silent Voice
 
@@ -38,7 +38,7 @@ Tran介紹說，計劃在1月份開始訪談真正面臨這一困境的患者，
 
 他還介紹說，在此之后，這款產品更廣泛的愿景是服務于任何需要在不發出聲音的情況下說話的人。比如在圖書館里，你可以無聲地接打電話，諸如此類的應用場景還有很多，用途非常多。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-6.jpg?w=1200&ssl=1&quality=75" alt="space"></div><p align="center"><em>space</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-6.jpg&q=75" alt="space"></div><p align="center"><em>space</em></p>
 
 Cal Hacks今年的比賽現場。 照片：Radio-Canada / Thai Tran / Silent Voice Team
 
@@ -68,7 +68,7 @@ Cal Hacks是由加州大學伯克利分校（UC Berkeley）主辦的全球大型
 
 接下來的十幾個小時里，他們需要不斷解決唇讀的準確率問題，實時傳達的速度，如何加入情緒識別等細節。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-team-5.jpg?w=1200&ssl=1&quality=75" alt="two men"></div><p align="center"><em>two men</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-team-5.jpg&q=75" alt="two men"></div><p align="center"><em>two men</em></p>
 
 現場忙碌中的王樂瑄，左，和郭大年。 照片：Radio-Canada / Thai Tran / Silent Voice Team
 
@@ -86,7 +86,7 @@ Cal Hacks是由加州大學伯克利分校（UC Berkeley）主辦的全球大型
 
 他們都認為，過程確實非常瘋狂，但即便這么累，它依然是人生中最棒的體驗。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-2.jpg&q=75"></div>
 
 Thai Tran在給王樂瑄連接感應器。 照片：Radio-Canada / Thai Tran 提供/ Silent Voice
 
@@ -104,13 +104,13 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 采訪結束之際，三位很有禮貌地感謝記者的采訪，并且告訴記者，每次采訪報道之后，都會有更多的機會和愿意幫助我們的人找到我們。這非常關鍵。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/silent-voice-team.jpg?w=1200&ssl=1&quality=75" alt="Silent voice"></div><p align="center"><em>Silent voice</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsilent-voice-team.jpg&q=75" alt="Silent voice"></div><p align="center"><em>Silent voice</em></p>
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。 照片：Radio-Canada / Thai Tran / Silent Voice Team
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/leaked-password.png?w=1200&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fleaked-password.png&q=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
 
 參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
 
@@ -120,7 +120,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 *2026-12-17 22:49*
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/leaked-password.png?w=1200&ssl=1&quality=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fleaked-password.png&q=75" alt="密碼管理。"></div><p align="center"><em>密碼管理。</em></p>
 
 聯邦政府正敦促加拿大人使用密碼管理器。 照片： (Dado Ruvic/Illustration/Reuters)
 
@@ -156,7 +156,7 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 科塔克表示，近期出現加密技術被破解，使雙因素或多因素身份驗證更見其效用。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/empreinte-doigts-digitales.jpg?w=1200&ssl=1&quality=75" alt="指紋。"></div><p align="center"><em>指紋。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fempreinte-doigts-digitales.jpg&q=75" alt="指紋。"></div><p align="center"><em>指紋。</em></p>
 
 近期出現加密技術被破解，使雙因素或多因素身份驗證更見其效用。 照片：iStock
 
@@ -182,7 +182,7 @@ Kevin Maimann de CBC News, adaptation en chinois par Donna Chan.
 
 *2026-12-17 21:21*
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/howard-lutnick-temoignage-senat-nvidia.JPG?w=1200&ssl=1&quality=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fhoward-lutnick-temoignage-senat-nvidia.JPG&q=75" alt="美國商務部長盧特尼克（Howard Lutnick）。"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
 
 美國商務部長盧特尼克（Howard Lutnick）強烈否認部門處理芯片流入中國有誤。 照片：Reuters / Kevin Lamarque
 
@@ -194,7 +194,7 @@ Kevin Maimann de CBC News, adaptation en chinois par Donna Chan.
 
 黃樂曾任高層的新加坡云計算公司Megaspeed ，被指將英偉達（Nvidia，亦稱輝達）人工智能芯片走私至中國。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alice-huang-jensen-megaspeed-nvidia.png?w=1200&ssl=1&quality=75" alt="英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75" alt="英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。</em></p>
 
 英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與被指是中國間諜的黃樂發展婚外情，加上黃樂曾任高層的公司涉將英偉達的人工智能芯片走私到中國，令事件上升至美國國家安全問題。 照片：Reuters / CTI
 
@@ -214,7 +214,7 @@ Kevin Maimann de CBC News, adaptation en chinois par Donna Chan.
 
 如果中國攻擊臺灣，我們就麻煩了。我們需要在美國本土制造。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/nvidia-jensen-huang-puces-ia-cpu-gpu-vera.jpg?w=1200&ssl=1&quality=75" alt="英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。"></div><p align="center"><em>英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnvidia-jensen-huang-puces-ia-cpu-gpu-vera.jpg&q=75" alt="英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。"></div><p align="center"><em>英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。</em></p>
 
 英偉達（Nvidia）創始人兼首席執行官黃仁勛在拉斯維加斯舉行的2026年國際消費電子展上展示其新款人工智能芯片。 照片：Getty Images / PATRICK T. FALLON
 
@@ -240,7 +240,7 @@ Kevin Maimann de CBC News, adaptation en chinois par Donna Chan.
 
 盧特尼克非但否認部門處理有誤，否認事件與私利有關，反指他任內，商務部已加強出口管制的執法力度。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/warren-1.jpg?w=1200&ssl=1&quality=75" alt="美國參議員沃倫（Elizabeth Warren）。"></div><p align="center"><em>美國參議員沃倫（Elizabeth Warren）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fwarren-1.jpg&q=75" alt="美國參議員沃倫（Elizabeth Warren）。"></div><p align="center"><em>美國參議員沃倫（Elizabeth Warren）。</em></p>
 
 美國參議員沃倫（Elizabeth Warren） 照片：Radio-Canada / Raphaël Bouvier-Auclair
 
@@ -262,7 +262,7 @@ Sarah Petz, Jeff Lagerquist et Mark Gollom de CBC News. Adaptation en chinois pa
 
 *2026-12-17 17:00*
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/mark-carney-10644.JPG?w=1200&ssl=1&quality=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-10644.JPG&q=75" alt="總理卡尼。"></div><p align="center"><em>總理卡尼。</em></p>
 
 在記者會上被問及為何仍將對本國網絡安全構成威脅的中國視為戰略伙伴時，卡尼說加拿大以此通過對話，可擁有談判籌碼。 照片：La Presse canadienne / Adrian Wyld
 
@@ -395,8 +395,6 @@ Reuters et la Presse canadienne. Adaptation en chinois par Donna Chan.
 夏明形容，華裔在多數時候埋頭做自己的事情，吃苦耐勞，但除了唐人街和自己的活動范圍，其他就覺得和他無關了，有一種局外人的感覺。
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
 
 參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
 
@@ -653,8 +651,6 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 加拿大首都渥太華的議會山莊。 照片：FB/Rechie Valdez
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
 
 
 ---
@@ -967,8 +963,6 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
 
 
 ---
@@ -2338,8 +2332,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
-
 
 ---
 ### 俄羅斯入侵烏克蘭
@@ -2750,8 +2742,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
-
 
 ---
 ### 以哈戰事
@@ -3138,8 +3128,6 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
-
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3225,8 +3213,6 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 集會人群中的Nancy告訴加廣記者，自己感到非常悲哀，所以，今天是為Jacky而來。
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
 
 
 ---
@@ -3316,8 +3302,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 照片：Radio-Canada / WeChat
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
-
 
 ---
 ### 【報道】經濟下行，加拿大藝術家如何面對沖擊？
@@ -3393,8 +3377,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 而龍燧洋淡然地說，作為藝術家個人，其實沒有什么其他辦法，很多藝術家也兼做其他職業謀生，包括他自己。
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
 
 
 ---
@@ -3518,8 +3500,6 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
-
 
 ---
 ### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
@@ -3609,8 +3589,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 他表示，今年，北美華人健康中心得到了加拿大公共衛生署和約克郡的支持，繼續就華裔老人健康狀況等做出調查和建議。
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
 
 
 ---
@@ -4578,8 +4556,6 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
-
 
 ---
 ### 消息：黃仁勛向美國議員披露更多婚外情
@@ -4984,7 +4960,7 @@ Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
 
 *2026-12-15 17:02*
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/immobilier-construction-saskatchewan.jpg?w=1200&ssl=1&quality=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fimmobilier-construction-saskatchewan.jpg&q=75" alt="一處建筑工地。"></div><p align="center"><em>一處建筑工地。</em></p>
 
 加拿大房地產協會表示，由于加拿大央行加息，令潛在買家保持觀望，11月加拿大房屋銷售出現下滑。 照片：Radio-Canada / Édith Boisvert
 
@@ -5002,7 +4978,7 @@ Radio-Canada sport et CBC Sports, adaptation en chinois par Donna Chan.
 
 衡量平均房價的全國綜合房價指數在11月也有所回落。11月平均房價同比下跌2.9%，較2022年初房地產市場火熱時期低了約20%。卡思卡特預計，明年大多數市場的房價將繼續走低。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-premiere/16x9/ip-leve-tot-maison-a-vendre-pancarte-montreal.jpg?w=1200&ssl=1&quality=75" alt="蒙特利爾房屋放售。"></div><p align="center"><em>蒙特利爾房屋放售。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-premiere%2F16x9%2Fip-leve-tot-maison-a-vendre-pancarte-montreal.jpg&q=75" alt="蒙特利爾房屋放售。"></div><p align="center"><em>蒙特利爾房屋放售。</em></p>
 
 與去年同期相比，蒙特利爾的房屋銷量下跌16.6%。 照片：Radio-Canada / Ivanoh Demers
 
@@ -5026,7 +5002,7 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 *2026-12-14 22:40*
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/russian-president-vladimir-putin-55970.png?w=1200&ssl=1&quality=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frussian-president-vladimir-putin-55970.png&q=75" alt="俄羅斯總統普京通過視頻連線發表講話。"></div><p align="center"><em>俄羅斯總統普京通過視頻連線發表講話。</em></p>
 
 在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行的二十國集團（G20）峰會中，俄羅斯總統普京通過視頻連線向各國領導人在開幕式發表講話。 照片：(Yves Herman/Reuters)
 
@@ -5044,7 +5020,7 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 特朗普表示看到雙方 試圖達成和平協議的跡象 。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/trump-g20.jpg?w=1200&ssl=1&quality=75" alt="特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。"></div><p align="center"><em>特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftrump-g20.jpg&q=75" alt="特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。"></div><p align="center"><em>特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）。</em></p>
 
 2026年二十國集團（G20）領導人峰會在特朗普國家多拉爾邁阿密高爾夫俱樂部（Trump National Doral Miami）舉行。 照片：Getty Images / Joe Raedle
 
@@ -5060,7 +5036,7 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 總理卡尼直接向俄羅斯總統發聲： 請允許我直接向剛剛援引第一條的普京總統說幾句。既然你想援引《聯合國憲章》，那我們不妨看看第二條：該條款規定所有會員國，尤其是安理會常任理事國，必須優先以和平方式解決爭端，并尊重其他國家的領土完整和政治獨立。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/vladimir-poutine-mark-carney-g20-doral-videoconference.jpg?w=1200&ssl=1&quality=75" alt="加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvladimir-poutine-mark-carney-g20-doral-videoconference.jpg&q=75" alt="加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。"></div>
 
 加拿大總理卡尼等與會領導人在場聆聽俄羅斯總統普京的講話。 照片：Getty Images / Anna Moneymaker
 
@@ -5076,7 +5052,7 @@ Abby Hughes de CBC News, adaptation en chinois par Donna Chan.
 
 她嚴厲指出： 這場入侵不僅散播了死亡與毀滅，還推高了能源價格、加劇了通貨膨脹，并威脅到全球一半人口的糧食供應。莫斯科能夠為全球增長與和平作出的最大貢獻，就是結束這場戰爭。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/g20-dirigeants-miami-photo-groupe.JPG?w=1200&ssl=1&quality=75" alt="美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-dirigeants-miami-photo-groupe.JPG&q=75" alt="美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。"></div>
 
 美國總統特朗普在邁阿密與二十國集團（G20）峰會與會者合影留念。 照片：Reuters / Jonathan Ernst
 
@@ -5204,8 +5180,6 @@ Mike Crawley de CBC News et Sophie-Hélène Lebeuf de Radio-Canada. Adaptation e
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
-
 
 ---
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
@@ -5285,8 +5259,6 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
 
 照片：Radio Canada International / Samir Bendjafer
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
 
 
 ---
@@ -5378,8 +5350,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
-
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -5414,7 +5384,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 紐約城市大學政治學教授夏明對加廣中文表示，黃仁勛辭職又很快復職事件最具爭議的是，他明顯涉及到了美國國家安全問題，比如，他是否違反了美國的禁令、出口管制，在和黃樂存在親密關系期間，是否涉及泄密，這些都是未知。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alice-huang-jensen-megaspeed-nvidia.png?w=1200&ssl=1&quality=75" alt="Alice Huang regarde Jensen Huang dans un lieu public."></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75" alt="Alice Huang regarde Jensen Huang dans un lieu public."></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
 
 2025年5月，黃仁勛與其出軌對象，被疑為中國間諜的黃樂（Alice Huang)在臺北一家餐廳。 照片：Reuters / CTI
 
@@ -5467,8 +5437,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 夏明教授認為，希望華裔在社交媒體上留意一下，是否有人刻意帶風向，動用水軍把一個國家安全，全球AI競爭的嚴肅問題，變成一個私人道德，甚至歸咎于種族的討論。
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
 
 
 ---
@@ -5582,8 +5550,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
-
 
 ---
 ### 【評論】加拿大正試圖在美中之間尋找平衡，成效如何？
@@ -5677,8 +5643,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。
 
 照片：Radio-Canada / Statistics Canada/CBC
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
 
 
 ---
@@ -5916,8 +5880,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
-
 
 ---
 ### 【專訪】葉銘恒進入加拿大歐洲歌唱大賽選拔終選名單：我有信心
@@ -6000,8 +5962,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
-
 
 ---
 ### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”
@@ -6054,7 +6014,7 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 
 他們認為，艾伯塔省如果希望繼續以能源業領先的話，是時候考慮多元化生產，包括清潔能源生產，未雨綢繆。
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alberta-vote.JPG?w=1200&ssl=1&quality=75" alt="Voters at a downtown Edmonton polling station are pictured on Tuesday, Oct. 13, 2016. People were waiting for up to an hour to cast their ballots as the advanced polls for the Alberta referendum opened today. THE CANADIAN PRESS/Jack Farrell"></div><p align="center"><em>Voters at a downtown Edmonton polling station are pictured on Tuesday, Oct. 13, 2016. People were waiting for up to an hour to cast their ballots as the advanced polls for the Alberta referendum opened today. THE CANADIAN PRESS/Jack Farrell</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falberta-vote.JPG&q=75" alt="Voters at a downtown Edmonton polling station are pictured on Tuesday, Oct. 13, 2016. People were waiting for up to an hour to cast their ballots as the advanced polls for the Alberta referendum opened today. THE CANADIAN PRESS/Jack Farrell"></div><p align="center"><em>Voters at a downtown Edmonton polling station are pictured on Tuesday, Oct. 13, 2016. People were waiting for up to an hour to cast their ballots as the advanced polls for the Alberta referendum opened today. THE CANADIAN PRESS/Jack Farrell</em></p>
 
 阿爾伯塔公投將在下周一（10月19日）舉行，圖為提前投票的民眾。 照片：The Canadian Press / Jack Farrell
 
@@ -6083,8 +6043,6 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
 
 2008年，老牛出版作品《印第安悲歌》（本人提供）
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
 
 
 ---
@@ -6208,8 +6166,6 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 
 照片：Radio-Canada / 本人提供
 
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>
-
 
 ---
 ### 【報道】香港失明人士陸耀輝獲安省律師資格：為人權努力，回饋加拿大
@@ -6313,5 +6269,3 @@ Hong Kong people participate in their annual pro-democracy march to insist their
 陸耀輝在10月19日，安省律師宣誓典禮上留影。
 
 照片：Radio-Canada / 本人提供
-
-<div align="center"><img src="https://i3.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/silent-voice-team-22161.jpg?w=1200&ssl=1&quality=75" alt="a group"></div><p align="center"><em>a group</em></p>

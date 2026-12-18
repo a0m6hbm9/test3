@@ -6,7 +6,7 @@
 
 发表时间： 18/12/2026 - 07:26
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ac57c966-faab-11f1-8dde-216aed18483f/w:1024/p:16x9/18-12-%E4%B8%AD%E5%9B%BD%E5%AF%B9%E4%B8%89%E5%AE%B6%E5%9C%A8%E5%8D%8E%E6%AC%A7%E4%BC%81%E5%B1%95%E5%BC%80%E8%A1%A5%E8%B4%B4%E5%88%9D%E6%AD%A5%E8%B0%83%E6%9F%A5-%E8%AF%84%E8%AE%BA%E5%85%B3%E6%B3%A8%E4%B8%AD%E6%96%B9%E4%BB%A5%E6%AD%A4%E4%BD%9C%E4%B8%BA%E5%AF%B9%E7%AD%89%E5%8F%8D%E5%88%B6%E4%B8%8E%E8%B0%88%E5%88%A4%E7%AD%B9%E7%A0%81-%E6%AC%A7%E7%9B%9F%E5%A7%94%E5%91%98%E4%BC%9A%E8%84%B8%E4%B9%A6%E6%88%AA%E5%9B%BE.jpg?w=800&ssl=1&quality=75" alt="中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。"></div><p align="center"><em>中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fac57c966-faab-11f1-8dde-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F18-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%25AF%25B9%25E4%25B8%2589%25E5%25AE%25B6%25E5%259C%25A8%25E5%258D%258E%25E6%25AC%25A7%25E4%25BC%2581%25E5%25B1%2595%25E5%25BC%2580%25E8%25A1%25A5%25E8%25B4%25B4%25E5%2588%259D%25E6%25AD%25A5%25E8%25B0%2583%25E6%259F%25A5-%25E8%25AF%2584%25E8%25AE%25BA%25E5%2585%25B3%25E6%25B3%25A8%25E4%25B8%25AD%25E6%2596%25B9%25E4%25BB%25A5%25E6%25AD%25A4%25E4%25BD%259C%25E4%25B8%25BA%25E5%25AF%25B9%25E7%25AD%2589%25E5%258F%258D%25E5%2588%25B6%25E4%25B8%258E%25E8%25B0%2588%25E5%2588%25A4%25E7%25AD%25B9%25E7%25A0%2581-%25E6%25AC%25A7%25E7%259B%259F%25E5%25A7%2594%25E5%2591%2598%25E4%25BC%259A%25E8%2584%25B8%25E4%25B9%25A6%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75" alt="中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。"></div><p align="center"><em>中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。</em></p>
 
 中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。 © 麦燕庭提供 (欧盟委员会脸书截图)
 
@@ -32,7 +32,7 @@
 
 发表时间： 17/12/2026 - 23:30
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/4e0aa938-fa69-11f1-919a-b345180e84f4/w:1024/p:16x9/2026-12-17T210639Z-249033300-RC2W9PAOVUS2-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg?w=800&ssl=1&quality=75" alt="2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。"></div><p align="center"><em>2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4e0aa938-fa69-11f1-919a-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T210639Z-249033300-RC2W9PAOVUS2-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg&q=75" alt="2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。"></div><p align="center"><em>2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。</em></p>
 
 2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。 REUTERS - Evelyn Hockstein
 
@@ -74,13 +74,13 @@
 
 *2026-12-17 23:45｜阿曼亭*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 00:45
 
 法国世界报刊出的文章指出，在中国，被废弃的数据中心或 低负荷运行的数据中心越来越多。 文章表示，有些数据中心被废弃，是因为，它们装载的是低端芯片或中端芯片，已无法跟上人工智能（AI）大模型的发展步伐。数十座由市级政府或省级政府建设的数据中心就是属于这种情况。还有一些数据中心项目是因为资金不足而被迫取消了。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg?w=800&ssl=1&quality=75" alt="法国世界报"></div><p align="center"><em>法国世界报</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb0f09814-0ec6-11ea-bdff-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg&q=75" alt="法国世界报"></div><p align="center"><em>法国世界报</em></p>
 
 法国世界报 RFI
 
@@ -130,7 +130,7 @@
 
 发表时间： 18/12/2026 - 00:42 更改时间： 18/12/2026 - 00:42
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a91b7da4-f3e6-11f1-bfbe-79671445f994/w:1024/p:16x9/AP26211606109110.jpg?w=800&ssl=1&quality=75" alt="社交媒体"></div><p align="center"><em>社交媒体</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa91b7da4-f3e6-11f1-bfbe-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26211606109110.jpg&q=75" alt="社交媒体"></div><p align="center"><em>社交媒体</em></p>
 
 社交媒体 AP Photo/undefined
 
@@ -422,13 +422,13 @@ USA © 网络
 
 *2026-12-17 23:25｜安德烈*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cb393878-6fff-11ed-bdaa-005056bfb2b6/w:480/p:1x1/carre-3000-%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE-programmespecial.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcb393878-6fff-11ed-bdaa-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%2589%25B9%25E5%2588%25AB%25E8%258A%2582%25E7%259B%25AE-programmespecial.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 00:25
 
 千呼万唤始出来! 胡雪杨导演与作家严歌苓合作的电影『武汉2020—天边』，即将在文革六十周年岁末推出。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/fb2edd06-f428-11f1-8758-af8654021c81/w:1024/p:16x9/5cc81833-901b-4e43-b075-f9de45dcc744.jpg?w=800&ssl=1&quality=75" alt="影片『武汉2000——天边』剧照。"></div><p align="center"><em>影片『武汉2000——天边』剧照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffb2edd06-f428-11f1-8758-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F5cc81833-901b-4e43-b075-f9de45dcc744.jpg&q=75" alt="影片『武汉2000——天边』剧照。"></div><p align="center"><em>影片『武汉2000——天边』剧照。</em></p>
 
 影片『武汉2000——天边』剧照。 © 胡雪杨提供
 
@@ -448,7 +448,7 @@ USA © 网络
 
 而同时推出的重头大戏，就是他与严歌苓合作的四十二集系列电影『武汉2020—天边』，这是一部近六小时，每集8—10分钟的非纪录片、非故事片的全新电影! 先在流媒体上线，最终将剪辑合成一部两小时或上下集的三小时电影。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/63f86402-f423-11f1-8834-f11af202405b/w:1024/fbd0e967-c970-4d9a-abfa-9044f2f67da0.jpg?w=800&ssl=1&quality=75" alt="2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。"></div><p align="center"><em>2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F63f86402-f423-11f1-8834-f11af202405b%2Fw%3A1024%2Ffbd0e967-c970-4d9a-abfa-9044f2f67da0.jpg&q=75" alt="2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。"></div><p align="center"><em>2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。</em></p>
 
 2022年1月23日，胡雪杨抵达巴黎与严歌苓汇合。 © 胡雪杨提供
 
@@ -556,7 +556,7 @@ USA © 网络
 
 发表时间： 17/12/2026 - 22:40
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/7cc474a4-fa62-11f1-bc73-93f4f5b28d02/w:1024/p:16x9/2026-12-03T161205Z-1372979145-RC2RZOAHA4V0-RTRMADP-3-BRAZIL-BYD.jpg?w=800&ssl=1&quality=75" alt="BYD's electric vehicle factory at the Industrial Complex in Camacari"></div><p align="center"><em>BYD's electric vehicle factory at the Industrial Complex in Camacari</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7cc474a4-fa62-11f1-bc73-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-03T161205Z-1372979145-RC2RZOAHA4V0-RTRMADP-3-BRAZIL-BYD.jpg&q=75" alt="BYD's electric vehicle factory at the Industrial Complex in Camacari"></div><p align="center"><em>BYD's electric vehicle factory at the Industrial Complex in Camacari</em></p>
 
 BYD's electric vehicle factory at the Industrial Complex in Camacari REUTERS - PAULO LOPES
 
@@ -598,7 +598,7 @@ BYD's electric vehicle factory at the Industrial Complex in Camacari REUTERS - P
 
 发表时间： 17/12/2026 - 22:49 更改时间： 17/12/2026 - 22:50
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d589318c-fa63-11f1-a68e-b345180e84f4/w:1024/p:16x9/2026-12-14T145332Z-1215842497-RC2Q7PALMHKY-RTRMADP-3-ISRAEL-POLITICS.jpg?w=800&ssl=1&quality=75" alt="Israel's Prime Minister Gadi Eisenkot arrives at the Knesset in Jerusalem"></div><p align="center"><em>Israel's Prime Minister Gadi Eisenkot arrives at the Knesset in Jerusalem</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd589318c-fa63-11f1-a68e-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T145332Z-1215842497-RC2Q7PALMHKY-RTRMADP-3-ISRAEL-POLITICS.jpg&q=75" alt="Israel's Prime Minister Gadi Eisenkot arrives at the Knesset in Jerusalem"></div><p align="center"><em>Israel's Prime Minister Gadi Eisenkot arrives at the Knesset in Jerusalem</em></p>
 
 Israel's Prime Minister Gadi Eisenkot arrives at the Knesset in Jerusalem REUTERS - Ammar Awad
 
@@ -630,7 +630,7 @@ Israel's Prime Minister Gadi Eisenkot arrives at the Knesset in Jerusalem REUTER
 
 发表时间： 17/12/2026 - 22:37
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d43e6342-fa22-11f1-b938-216aed18483f/w:1024/p:16x9/2026-12-17T122852Z-1975656410-RC2MKHAKRUYY-RTRMADP-3-EU-TIKTOK-TECH.jpg?w=800&ssl=1&quality=75" alt="图为智能手机上的TikTok应用图标。"></div><p align="center"><em>图为智能手机上的TikTok应用图标。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd43e6342-fa22-11f1-b938-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T122852Z-1975656410-RC2MKHAKRUYY-RTRMADP-3-EU-TIKTOK-TECH.jpg&q=75" alt="图为智能手机上的TikTok应用图标。"></div><p align="center"><em>图为智能手机上的TikTok应用图标。</em></p>
 
 图为智能手机上的TikTok应用图标。 REUTERS - Dado Ruvic
 
@@ -1058,13 +1058,13 @@ Podcast © FMM
 
 *2026-12-17 15:46｜法广编辑部*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 17/12/2026 - 16:46
 
 在刚果民主共和国（刚果（金））的上加丹加省(Haut-Katanga)和卢阿拉巴省(Lualaba)钴矿附近的数百名居民暴露于铀辐射中，有时辐射量远远超过公众可接受的限值，而他们却未被告知其中的危险。法国国际广播电台（RFI）和灯塔报告（Lighthouse Reports）从专门从事辐射防护的公司获得了机密文件。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/8773c33a-fa23-11f1-a8ba-b345180e84f4/w:1024/p:16x9/Screenshot-2026-12-17-150845.png?w=800&ssl=1&quality=75" alt="法国国际广播电台（RFI）、灯塔报告（Lighthouse Reports）、《世界报》（Le Monde）、新加坡Initium Media和美国Semafor公司已获得多份报告，证实刚果民主共和国南部钴矿附近的居民正遭受来自铀的严重辐射。"></div><p align="center"><em>法国国际广播电台（RFI）、灯塔报告（Lighthouse Reports）、《世界报》（Le Monde）、新加坡Initium Media和美国Semafor公司已获得多份报告，证实刚果民主共和国南部钴矿附近的居民正遭受来自铀的严重辐射。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8773c33a-fa23-11f1-a8ba-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FScreenshot-2026-12-17-150845.png&q=75" alt="法国国际广播电台（RFI）、灯塔报告（Lighthouse Reports）、《世界报》（Le Monde）、新加坡Initium Media和美国Semafor公司已获得多份报告，证实刚果民主共和国南部钴矿附近的居民正遭受来自铀的严重辐射。"></div><p align="center"><em>法国国际广播电台（RFI）、灯塔报告（Lighthouse Reports）、《世界报》（Le Monde）、新加坡Initium Media和美国Semafor公司已获得多份报告，证实刚果民主共和国南部钴矿附近的居民正遭受来自铀的严重辐射。</em></p>
 
 法国国际广播电台（RFI）、灯塔报告（Lighthouse Reports）、《世界报》（Le Monde）、新加坡Initium Media和美国Semafor公司已获得多份报告，证实刚果民主共和国南部钴矿附近的居民正遭受来自铀的严重辐射。 © 法国国际广播电台（RFI）
 
@@ -1074,7 +1074,7 @@ Podcast © FMM
 
 法国国际广播电台（RFI）、灯塔报告（Lighthouse Reports）、《世界报》（Le Monde）、新加坡Initium Media和美国Semafor公司获得了多份矿业公司委托撰写的报告，这些报告是矿业公司强制性环境评估的一部分。报告由加丹加矿业专业公司Katanga Mining Professionals (KMP)撰写，该公司未回复媒体的问询。报告已提交给相关矿业公司以及负责刚果民主共和国核安全的国家电离辐射防护委员会。这些报告此前一直处于保密状态。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5a710888-fa2e-11f1-995d-b345180e84f4/w:1024/1-411.png?w=800&ssl=1&quality=75" alt="从刚果民主共和国上加丹加省卢伊沙镇眺望COMILU矿。"></div><p align="center"><em>从刚果民主共和国上加丹加省卢伊沙镇眺望COMILU矿。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5a710888-fa2e-11f1-995d-b345180e84f4%2Fw%3A1024%2F1-411.png&q=75" alt="从刚果民主共和国上加丹加省卢伊沙镇眺望COMILU矿。"></div><p align="center"><em>从刚果民主共和国上加丹加省卢伊沙镇眺望COMILU矿。</em></p>
 
 从刚果民主共和国上加丹加省卢伊沙镇眺望COMILU矿。 © Ruben Nyanguila / Lighthouse Reports
 
@@ -1108,7 +1108,7 @@ KMP的检查员观察到，卢伊沙的居民实际上生活在放射性物质�
 
 在卫生中心，护士保罗观察到“全身瘙痒。有时，灰尘很多的时候，我们的眼睛会感到刺痛。然后，因为闻到酸味，呼吸也会变得困难。”但是，由于缺乏具体的流行病学研究，很难区分钴污染（相关记录较为详实）和放射性物质。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6517e374-f899-11f1-99cd-c96e65c7c051/w:1024/Copy-of-Luishia07.jpg?w=800&ssl=1&quality=75" alt="在刚果民主共和国上加丹加省卢伊沙镇，一栋房屋的屋顶由可能具有放射性的钴块支撑。"></div><p align="center"><em>在刚果民主共和国上加丹加省卢伊沙镇，一栋房屋的屋顶由可能具有放射性的钴块支撑。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6517e374-f899-11f1-99cd-c96e65c7c051%2Fw%3A1024%2FCopy-of-Luishia07.jpg&q=75" alt="在刚果民主共和国上加丹加省卢伊沙镇，一栋房屋的屋顶由可能具有放射性的钴块支撑。"></div><p align="center"><em>在刚果民主共和国上加丹加省卢伊沙镇，一栋房屋的屋顶由可能具有放射性的钴块支撑。</em></p>
 
 在刚果民主共和国上加丹加省卢伊沙镇，一栋房屋的屋顶由可能具有放射性的钴块支撑。 © RFI
 
@@ -1120,7 +1120,7 @@ KMP的检查员观察到，卢伊沙的居民实际上生活在放射性物质�
 
 刚果（金）卢本巴希大学的地质学家克拉弗 坎祖杜解释说，铀的分布确实非常不均匀：“你可能在一个地方发现一个峰值，但再往前30厘米，就什么都没有了。”尽管如此，这位教授仍然警告说，即使是低剂量，长期接触也会造成影响：“想象一下，一个孩子出生并成长在用矿区材料建造的房子里。他们每天都会接触到少量的放射性物质。二三十年后，累积的放射性暴露量可能会达到非常高的水平，堪比福岛或切尔诺贝利等意外事故造成的辐射暴露。其后果可能是灾难性的。”
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/f0808950-f93b-11f1-b700-dda51d11c6f2/w:1024/Copy-of-Luishia05.jpg?w=800&ssl=1&quality=75" alt="路易沙公社居住着近3万人，该公社曾记录到极高的放射性暴露水平。© Ruben Nyanguila / Lighthouse Reports"></div><p align="center"><em>路易沙公社居住着近3万人，该公社曾记录到极高的放射性暴露水平。© Ruben Nyanguila / Lighthouse Reports</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff0808950-f93b-11f1-b700-dda51d11c6f2%2Fw%3A1024%2FCopy-of-Luishia05.jpg&q=75" alt="路易沙公社居住着近3万人，该公社曾记录到极高的放射性暴露水平。© Ruben Nyanguila / Lighthouse Reports"></div><p align="center"><em>路易沙公社居住着近3万人，该公社曾记录到极高的放射性暴露水平。© Ruben Nyanguila / Lighthouse Reports</em></p>
 
 路易沙公社居住着近3万人，该公社曾记录到极高的放射性暴露水平。© Ruben Nyanguila / Lighthouse Reports © Lighthouse Report
 
@@ -1146,13 +1146,13 @@ CHEMAF矿的一位内部人士匿名向RFI证实了这些2021年的数据。记�
 
 *2026-12-17 12:16｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c3968476-7000-11ed-8449-005056a90284/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-deuxiemediffusion.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 第二次播音 19:00 - 20:00（北京时间）
 
 法广2026年12月17日第二次播音 北京时间19-20点
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c1971a54-0e0b-11f0-9012-005056bf30b7/w:1024/p:16x9/MICRO%20RFI_PRW__K3B3661.JPG?w=800&ssl=1&quality=75" alt="RFI"></div><p align="center"><em>RFI</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc1971a54-0e0b-11f0-9012-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FMICRO%2520RFI_PRW__K3B3661.JPG&q=75" alt="RFI"></div><p align="center"><em>RFI</em></p>
 
 RFI Pierre RENE-WORMS/FMM
 
@@ -1738,7 +1738,7 @@ Ukraine's Zelenskiy visits Paris for a meeting on air defence via REUTERS - YOAN
 
 发表时间： 14/12/2026 - 18:41
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/60bf7c1a-3847-11f0-b2b3-005056bf30b7/w:1024/p:16x9/AP25135277427612.jpg?w=800&ssl=1&quality=75" alt="欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片"></div><p align="center"><em>欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F60bf7c1a-3847-11f0-b2b3-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FAP25135277427612.jpg&q=75" alt="欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片"></div><p align="center"><em>欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片</em></p>
 
 欧盟委员会贸易和经济安全委员谢夫乔维奇资料图片 © 美联社图片
 
@@ -1780,7 +1780,7 @@ Ukraine's Zelenskiy visits Paris for a meeting on air defence via REUTERS - YOAN
 
 12月9日出刊的法国主流日刊有多则和中国相关的报道。首先一起来看费加罗报有关“欧盟对中国贸易逆差难以为继”的报道。当中指出，欧盟对中国的贸易逆差，每过去一个月，局势就对欧盟来说更进一步恶化。12月8日公布的数据显示，2026年11月，中国贸易机器正在加速运转，中国对世界其他地区的出口额同比再次暴涨，本次涨幅超过30％。2026年的贸易顺差已经达到1.159万亿美元，有望打破2025年接近1.2万亿美元的纪录，而这一数字是2019年的三倍。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/8bddc80e-f3dd-11f1-925d-f7e012e49acf/w:1024/p:16x9/AP25205415224636.jpg?w=800&ssl=1&quality=75" alt="2025年7月24日星期四，中国北京人民大会堂，在欧中商业领袖座谈会上，中国国务院总理李强发表讲话，欧盟委员会主席乌尔苏拉·冯德莱恩在一旁。"></div><p align="center"><em>2025年7月24日星期四，中国北京人民大会堂，在欧中商业领袖座谈会上，中国国务院总理李强发表讲话，欧盟委员会主席乌尔苏拉·冯德莱恩在一旁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8bddc80e-f3dd-11f1-925d-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2FAP25205415224636.jpg&q=75" alt="2025年7月24日星期四，中国北京人民大会堂，在欧中商业领袖座谈会上，中国国务院总理李强发表讲话，欧盟委员会主席乌尔苏拉·冯德莱恩在一旁。"></div><p align="center"><em>2025年7月24日星期四，中国北京人民大会堂，在欧中商业领袖座谈会上，中国国务院总理李强发表讲话，欧盟委员会主席乌尔苏拉·冯德莱恩在一旁。</em></p>
 
 2025年7月24日星期四，中国北京人民大会堂，在欧中商业领袖座谈会上，中国国务院总理李强发表讲话，欧盟委员会主席乌尔苏拉·冯德莱恩在一旁。 © AP - Mahesh Kumar A.摄影
 

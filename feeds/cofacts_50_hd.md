@@ -1,3 +1,187 @@
+### @All 幫我加凱基銀行官方好友 👋
+
+*2026-12-18 07:04｜Cofacts 真的假的（社群查核資料）*
+
+@All 幫我加凱基銀行官方好友 👋
+
+📌凱基銀行官方Line個人化服務上線囉
+
+🌟即日起至115/12/31，加入好友 即可抽Line Points，最高10,000點唷‼️
+
+🌟薪轉戶完成開戶、綁定即可獲得iPhone18 Pro抽獎資格🤩
+
+每雙週抽出乙支，每滿萬人綁定再加碼乙支，最高抽出8名，越早綁定中獎機會越高！
+
+此好友連結加入好友唷
+
+連結如下⬇️
+
+💖貼心提醒：可在本聊天室畫面右上角，點擊選單「關閉提醒」，避免打擾!!
+
+但請保持關注我們，不定期會有各種好康小遊戲或專屬權益服務等著你哦！
+
+🌟請務必加好友才可參加抽獎linepoints唷 ‼️
+
+🌟請務必加好友才可參加抽獎linepoints唷 ‼️
+
+🌟請務必加好友才可參加抽獎linepoints唷 ‼️
+
+
+---
+### 2:59
+
+*2026-12-18 07:03｜Cofacts 真的假的（社群查核資料）*
+
+< 18
+
+e
+
+e
+
++62 881...)
+
+【蝦皮購物]新訂
+
+單核對通知】
+
+親愛的顧客您好:
+
+我們收到您今日
+
+建立的一筆新訂
+
+單,請協助核對
+
+以下訂單資訊:
+
+訂購日期:
+
+2026-12-18
+
+商品名稱:
+
+MyCard點數卡
+
+1000元×30張
+
+商品小計:
+
+NT30,000
+
++30 iMessage
+
+付款方式:
+
+
+---
+### 略本通知,我們
+
+*2026-12-18 07:03｜Cofacts 真的假的（社群查核資料）*
+
+略本通知,我們
+
+< 18
+
++62 881... >
+
+若您未,+62.
+
+2026-12-18
+
+23:59:59 前聯繫
+
+官方客服辦理取
+
+消,以避免帳號
+
+或卡片資料外洩
+
+風險。
+
+取消申請流程:
+
+請加入下方官方
+
+LINE,並留言告
+
+知「我要取消今日
+
+新訂單」,專人將
+
+立即協助處理。
+
+官方 LINE 客服
+
+ID:@994waafq
+
+官方 LINE 連結:
+
+to iMessage
+
+
+---
+### MyCard點數卡
+
+*2026-12-18 07:03｜Cofacts 真的假的（社群查核資料）*
+
+MyCard點數卡
+
+1000元×30張
+
+NT30,000
+
+8
+
+訂單總+62881... 》
+
+NT30,000
+
+付款方式:
+
+網路刷卡
+
+(Mastercard
+
+融卡/信用卡)
+
+配送方式:宅配
+
+/電子發送
+
+配送地址:台北
+
+市北投區中央北
+
+路一段14號
+
+【後續處理方式】
+
+若此筆訂單為您
+
+本人下單,請忽
+
+略本通知,我們
+
+將依訂單安排出
+
+貨。
+
++
+
+¡Message
+
+2026-12-18
+
+
+---
+### https://youtube.com/shorts/lOoCb7nLeCk?si=EVFTCOEc3SwrX-VB
+
+*2026-12-18 06:33｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/lOoCb7nLeCk?si=EVFTCOEc3SwrX-VB
+
+
+---
 ### 您的 Apple ID 似乎遇到了小麻煩。系統發現一筆不尋常的購買嘗試，因為這與您的消費習慣不符且裝置登入異常，我們已先行攔截這筆交易以保護您的帳號安全。
 
 *2026-12-18 06:07｜Cofacts 真的假的（社群查核資料）*
@@ -1131,43 +1315,3 @@ https://vivatok.com/x22/Alipapa
 \#羅東全民運動館 #在地建設 #雨神同行免驚 #免費開箱 #插花編
 
 (圖／運動部)
-
-
----
-### https://www.facebook.com/share/p/1GVuqqGedM/
-
-*2026-12-17 13:50｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/p/1GVuqqGedM/
-
-
----
-### https://vt.tiktok.com/ZSGPyas5G/
-
-*2026-12-17 13:46｜Cofacts 真的假的（社群查核資料）*
-
-https://vt.tiktok.com/ZSGPyas5G/
-
-
----
-### https://youtube.com/shorts/bpq8u6VLdnQ?si=Y6d2pqqVzHOsQwMs
-
-*2026-12-17 13:43｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/bpq8u6VLdnQ?si=Y6d2pqqVzHOsQwMs
-
-
----
-### https://www.facebook.com/share/r/1Ea1VaHXoM/
-
-*2026-12-17 13:40｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1Ea1VaHXoM/
-
-
----
-### https://www.facebook.com/share/v/14xTJfFjbuX/
-
-*2026-12-17 13:17｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/14xTJfFjbuX/

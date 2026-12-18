@@ -1,3 +1,13 @@
+### A reset of diplomatic ties between the EU and the AES?
+
+*2026-12-18 06:39*
+
+After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States (AES). But can Europe succeed in its attempt at achieving rapprochement?
+
+標籤：World
+
+
+---
 ### US strike kills three 'narco-terrorists' in Caribbean
 
 *2026-12-18 04:39*
@@ -38,6 +48,16 @@ In a bad-tempered Senate hearing, Howard Lutnick denied he was "soft" on nationa
 
 
 ---
+### How much power does Germany's first AfD state premier have?
+
+*2026-12-17 22:15*
+
+The AfD's Ulrich Siegmund is the first far-right head of government in Germany since World War II. What powers do state premiers in Germany have, and what is beyond their authority?
+
+標籤：Germany
+
+
+---
 ### US sees more departures than arrivals amid immigration crackdown
 
 *2026-12-17 20:35*
@@ -65,16 +85,6 @@ This week's killing of UN peacekeepers by Israeli troops highlights the need for
 The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto. The votes are a clear sign of Trump's diminished influence in Washington.
 
 標籤：News
-
-
----
-### How much power does Germany's first AfD state premier have?
-
-*2026-12-17 17:18*
-
-The AfD's Ulrich Siegmund is the first far-right head of government in Germany since World War II. What powers do state premiers in Germany have, and what is beyond their authority?
-
-標籤：Germany
 
 
 ---
@@ -985,13 +995,3 @@ Russia's sports minister has warned that Munich's Olympic bid could be annulled 
 US automaker Ford built cars in Cologne for nearly 100 years. By June 2028, that will end and Ford will no longer build any cars in Germany. It marks the end of an era and serves as a wake-up call.
 
 標籤：Business
-
-
----
-### What is looksmaxxing? Risks, bonesmashing and warning signs
-
-*2026-12-02 12:59*
-
-Looksmaxxing starts with skin care and the gym. For some young men, it ends with starvation, steroids and hitting their own faces. A researcher explains why they do it — and when it turns dangerous.
-
-標籤：Science

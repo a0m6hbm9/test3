@@ -1,158 +1,46 @@
-### 費城4巨頭合體止敗！　Maxey轟全場最高31分 - 運動
+### 挺范斯.盧比歐選總統　川普卻未講明「范盧」或「盧范」配 - 國際
 
-*2026-12-18 14:05｜華視新聞網*
+*2026-12-18 14:55｜華視新聞網*
 
-費城4巨頭合體止敗！ Maxey轟全場最高31分
+挺范斯.盧比歐選總統 川普卻未講明「范盧」或「盧范」配
 
-美國職籃NBA焦點賽事！費城七六人最近陷入4連敗的低潮，今(18)日面對來勢洶洶的達拉斯獨行俠，球隊四巨頭通通回歸、力求止敗！前面3節雙方互有來往，有7次互換領先。費城少主馬克西轟下全場最高的31分，還在第四節扮演「關鍵先生」，投進一顆超大號的致勝三分球，幫助球隊以111比108搶下勝利！，
+美國總統川普17日在線上參加一場，位於邁阿密的商業論壇，其中談到關於2028總統大選接班人的話題，川普表態支持副總統范斯與國務卿盧比歐來參選，但沒有講明由誰領軍。
 
-賽事主播說：「Jaylen Brown有出手機會，歡迎回來。」Jaylen Brown之前左腿拉傷高掛「免戰牌」，台灣時間18日終於歸來，費城76人最近陷入小小低潮，吞下4連敗，在JB回來後，四巨頭總算再度合體，開賽後就先發制人。
+現年42歲的副總統范斯以及現年55歲的國務卿盧比歐，都還沒正式宣布投入2028年競選，盧比歐曾公開表示，如果范斯參選，他就不會競選。不過近期兩人都曾在公開場合，發表對後川普時代的願景，被外界視為有準備投入選戰的態勢。而川普也曾在12月初，在陳列歷任總統肖像的白宮柱廊牆壁上掛了一個空畫框，裡面寫著「誰是下一位」，也引發外界關注。
 
-賽事主播說：「LeBron來了。」老詹LeBron James龍心大悅再度起飛，他的小夥伴VJ Edgecombe第一節表現也很出色、進帳9分，不過獨行俠火力也很兇猛，雙方不斷互換領先。
-
-賽事主播說：「WOW， Cooper Flagg直接飛進去得分。」而且在第二節「友愛之邦」，還有個Joel Embiid切入進攻模式，他單節轟下14分，幫助七六人半場4分領先。由於雙方打得真的太激烈，防守硬碰硬、身體碰撞太大，還差一點吵架！
-
-賽事主播說：「哨音響了，LeBron跟防守球員纏在一起，Sean Wright(裁判)一直在旁邊盯著。」獨行俠的Caleb Martin，運用心理跟身體的干擾戰術，讓對手打得不舒服，但這小插曲沒有影響巨頭們的心情。
-
-賽事主播說：「LeBron James個人秀的時間到囉。」詹皇「勒布朗」穩定發揮，費城少主Tyrese Maxey則是勝負的關鍵。下半場雙方繼續糾纏，都靠著他能裡能外飆分，還有這一顆，致勝的超大號三分。
-
-賽事主播說：「這球差點掉，傳給Wade後，又給到Maxey，噢我的老天啊。」Tyrese Maxey狂轟全場最高的31分，獨行俠的旗子哥Cooper Flagg，雖然攻下個人生涯第一次的大三元，19分、13籃板還有13助攻，但是失誤也很多，來到了10次，締造另類的「大四喜」！終場是由七六人以111比108獲勝，終止四連敗。
-
-標籤：美國、費城、Maxey
-
-
----
-### 賴瑞隆公布第二波首長人事　原11人維持現職 - 政治
-
-*2026-12-18 14:00｜華視新聞網*
-
-賴瑞隆公布第二波首長人事 原11人維持現職
-
-準高雄市長賴瑞隆昨(17)日晚間，正式公布新市府第二波人事名單，共計14位機關首長，其中包含交通局長、勞工局長、等11人繼續留任、維持現職，要確保市政無縫接軌，而高雄市長陳其邁早上受訪時表示一切配合、尊重。
-
-準高雄市長賴瑞隆17日晚間，再公布新市府第二波人事名單，其中交通局長張淑娟續任，隔天一如往常出席鼓山渡輪站巡禮，賴瑞隆小內閣第二波人事名單，共計14位機關首長，除了交通局長張淑娟勞工局長江健興，環保局長張瑞琿、文化局長由王文翠、法制局長王世芳四人都續任，警察局長趙瑞華、消防局長王志平繼續留任，主計處長林順裕、人事處長康人方，以及政風處長歐建志維持現職。
-
-新任工務局長蔡易勳說：「我們會來一同來處理這相關的問題。」而另外新任工務局長蔡易勳，是土木工程科技工學博士，有水利局資歷，新任水利局長梁錦淵是成功大學土木工程碩士，曾獲選市府模範公務人員，新任客委會主委宋貴龍，中山大學碩士，歷任六龜區長、三民區長及客委會主秘，空中大學校長陳月端依任期制續任。
-
-高雄市長陳其邁說：「賴市長用人唯才，我們都尊重賴市長的人事任命權，他也非常積極幫高雄找出好的人才，那這個部分我們是配合，尊重。」賴市長用人唯才尊重賴市長人事任命權，非常積極幫高雄找出好的人才，其中續任的王文翠、張瑞琿、以及張淑娟三名局長，今年八月時，依文官制度回任事務官，轉調為參事、顧問等職務時同時代理原局長職務，現在確定又被拔擢續任，也被外界視為是提前留住人才，確保市政順利運作的方法！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113111132.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612043108587.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611293106524.jpg&q=75"></div>
-
-標籤：高雄、人事、賴瑞隆、首長
-
-
----
-### 日研究團隊新突破！　CO2製薄塑膠　柔軟耐撞減少排碳 - 國際
-
-*2026-12-18 14:00｜華視新聞網*
-
-日研究團隊新突破！ CO2製薄塑膠 柔軟耐撞減少排碳
-
-日本一項公布在《科學》雜誌的最新研究顯示，他們以二氧化碳，成功開發出一種新型「超分子塑膠」。
-
-這是一款特別耐撞、還能保持柔軟的薄塑膠，卻非常堅硬，鋪上薄塑膠的櫻桃番茄，被鐵鎚敲打仍能保住原狀。此外這次研發出來的塑膠，可以在常溫、常壓下合成。不僅能利用大氣中的二氧化碳，還能將二氧化碳從塑膠中分離出來，並再次合成。研究團隊表示，希望這項技術能有助於減少二氧化碳排放，並降低對石油等原料的消耗。
+記者VS.美國總統川普說：「我知道您不會告訴我們，2028年大選時會支持誰，做為您的繼任者，先生，但您會支持盧范配，或是范盧配，您認為誰會扛起美國優先大旗，如果這兩人一起參選，那就太好了，但現在說這些太早，還太早了，如果這兩人一起參選會很棒，誰能打敗這對組合，我認為無人能敵。」
 
 [[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-菲律賓副總統遭彈劾解職 小馬可仕公開接替人選挑選標準
+期中選最後公開談話 川普坦言「現任總統政黨難勝」
 
-涉梁傑財案獲准回家！ 15歲女嫌母反控「中國干預」
+美向菲律賓提供防務協助 川普：菲同意向美採購農產品、能源
 
-美議員申報持有輝達股票逾4億 含調查委員會成員
+2028美國總統大選 共和黨多名眾議員力拱盧比歐參選
+
+日研究團隊新突破！ CO2製薄塑膠 柔軟耐撞減少排碳
+
+紐時：川普不滿范斯未力挺對伊朗開戰 私下盛讚盧比歐
 
 美生技公司Theranos創辦人霍姆斯 聲請撤銷詐欺判決
 
-中國休息站驚見中藥詐騙 強迫推銷「藥貴250倍」
+美以選舉倒數 傳軍方奉令備戰擬再大舉空襲伊朗
 
-美人口成長率創歷史新低 移民淨移入72年來首度轉負
+菲律賓副總統遭彈劾出局 學者：經濟壓力仍可牽動對中政策
 
-輝達晶片走私風波延燒 美商務部長國會舌戰議員
+傳遭川普施壓離境 古巴部分政府高層向美尋求流亡
+
+美媒迂迴問是否選2028？ 盧比歐：問法很有創意
 
 新加坡男子服役期間擅離赴烏參戰 返國遭判刑3年6個月
 
-邦代槍擊案調查未見情報疏失 指澳洲猶太人仍受威脅
-
-共和黨推翻否決又拷問盧特尼克 川普鐵腕掌控顯鬆動
-
-熊本餐廳拒「中.台.星.馬」客 因台人「牙線丟餐盤」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FeK1XXncMkao%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRrK_2z-jyuA%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FgCX8nto4JQU%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNSsO0SuiZHs%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113369.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113387.jpg&q=75"></div>
-
-回憶殺！初代寶可夢聯名商品 粉絲清晨6點排隊搶買
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113362.jpg"></div>
-
-馬德羈押院檢互槓！ 橋院：偵查未完備就起訴 檢反駁
-
-標籤：日本、塑膠、CO2
-
-
----
-### 回憶殺！初代寶可夢聯名商品　粉絲清晨6點排隊搶買 - 綜合
-
-*2026-12-18 14:00｜華視新聞網*
-
-回憶殺！初代寶可夢聯名商品 粉絲清晨6點排隊搶買
-
-重溫童年回憶！日本生活雜貨品牌推出寶可夢30週年紀念商品，以初代寶可夢為核心，將關都地區151隻角色圖案，融入日常生活用品當中，讓粉絲能夠被寶可夢團團包圍，喚起回憶殺，今(18)日正式在台灣門市開賣，一大早就吸引許多粉絲前來排隊。另外，包含連鎖壽司品牌以及日系服飾，近期也接連和經典人氣IP合作，搶攻商機。
-
-一大早西門町商場外，排起長長隊伍領取號碼牌，頭香民眾甚至提前五個小時就來排隊，全是為了寶可夢30週年紀念商品，開傘，打開傘上頭滿版的，關都地區151隻初代寶可夢，還有帆布拖特包，除了集結全部角色外，還能正反雙面背超級卡哇伊，另外還有多款生活用品，包含玻璃杯收納包保鮮盒等，日常生活都能被寶可夢團團包圍。
-
-3C達人Tim哥說：「這個夾鏈袋我覺得很可愛，尤其是這個尺寸的版本，初代的當然是應該是大家的辨識度會比較高，比如說小火龍，噴火龍。」寶可夢粉絲說：「(這次週邊)它比較特別，因為它集結了，初代151隻寶可夢的圖鑑在上面，因為圖鑑類的(週邊)真的比較少。」
-
-畢竟寶可夢，已經陪伴大家30個年頭，是許多人的童年回憶，粉絲們長大有了經濟能力後，也將童年情懷轉化成消費力，因此不少品牌抓準回憶殺商機，推出懷舊聯名商品。
-
-經典IP「超人力霸王」，今年迎接60週年，和日本連鎖壽司品牌攜手合作，集結歷代人氣英雄和經典怪獸，推出21款限定扭蛋，初代超人力霸王，以經典紅銀配色飛身出擊，讓粉絲能重溫兒時的熱血回憶。
-
-卡西法無臉男龍貓等經典角色，通通都出現在衣服上，日系服飾品牌，再度和吉卜力工作室合作，重現《龍貓》、《神隱少女》等作品，獨有的魅力和世界觀，掀起影迷熱烈討論，各大品牌看準商機，和各種人氣經典IP合作，讓粉絲進入滿滿的回憶殺。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/96/79/e1/df/9679e1df407283067810a649ed3bbb5e.webp"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9e%2Fb6%2F8d%2F34%2F9eb68d34854e043a41ce713b4b7b7192.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609243082461.jpg&q=1"></div>
-
-標籤：商品、聯名、寶可夢、初代
-
-
----
-### 中國休息站驚見中藥詐騙　強迫推銷「藥貴250倍」 - 國際
-
-*2026-12-18 14:00｜華視新聞網*
-
 中國休息站驚見中藥詐騙 強迫推銷「藥貴250倍」
 
-中國的長途客運，凌晨停靠高速公路休息站時，竟然暗藏中藥買賣陷阱，攤販趁旅客下車休息詢問價錢時，就直接將藥材直接磨成粉，強迫推銷，甚至有攤販拿走旅客手機，透過人臉辨識強迫付款。警方調查發現，半年內至少有29人受害，藥材價格更是藥局的250倍。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113111181.jpg&q=1"></div>
 
-中國長途客運凌晨開進一處，位在湖南湘潭的高速公路休息站，乘客除了去上廁所之外，也順便到裡面的攤位晃晃，渾然不知自己已經成為待宰肥羊。受害者蔡姓男子說：「他當時跟我說10塊錢(台幣49元)一顆，我也沒說買，他看到我問價格，就把那個藥磨成粉了，一秤400公克，這時候他才跟我說，是要10塊錢(台幣49元)一克。」
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611213103641.jpg&q=75"></div>
 
-蔡姓男子表明自己沒有要買，卻被攤販以「中藥材已經打成粉了」的理由強迫推銷，最後甚至，直接拿蔡姓男子的手機進行付款，蔡姓男子怕客運開走，就被迫付錢購買了高價藥材，回到家後立刻報警。
-
-中國警方說：「(受害者)年齡層大概在30至60歲，身上本來也沒什麼錢，我記得其中有一個受害者，他身上本來只有2000元(台幣9800)，除了過路費，在這裡被強迫交易了1000元(台幣4900)，身上只剩幾十元(台幣99至444元之間)去上班。」
-
-警方調查發現，藥材在休息站販售的價格，竟然是藥局的250倍之多，而這個小攤販背後，竟然還是七人分工明確的組織犯罪。犯罪組織成員林姓男子說：「大巴車人下來過後，(銷售員)就負責叫賣，樁腳就會過去說，這個怎麼賣，我們以前在這裡買過，這個東西效果還可以，把人引流到(攤位)，下面有價格，一般人被引流過去的情況下，不會去關注價格。」
-
-2025年1月到6月間，這個犯罪集團先後強迫29名旅客，高價購買茯苓雙腎子等中藥材，涉案金額共計96670元，約台幣47萬元。犯罪組織成員林姓男子說：「實在有些客人不願意的，老闆就會拿他的手機過來掃臉(支付)。」
-
-沒有毆打沒有持械，這個犯罪集團最激烈的一次行為，就是強行拿走旅客的手機，透過人臉辨識完成付款，但是這群人，依舊被認定為惡勢力犯罪組織，並以強迫交易罪定罪處罰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611183102571.jpg&q=75"></div>
-
-標籤：中藥、詐騙、中國、休息站
+標籤：美國、選舉、總統、盧比歐、范斯
 
 
 ---
@@ -288,7 +176,7 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 
 立委(國)許宇甄說：「她應該是指的是在宜蘭地區，可能有一些同志，在輔選的過程中，也許是幫這個民進黨的同志輔選。」黨內對2028布局的焦慮已經浮現。如何凝聚共識、避免內耗，考驗鄭麗文的黨主席領導能力。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612013107370.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107370.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113333.jpg&q=75"></div>
 
@@ -344,19 +232,11 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 
 台中市警局第三分局偵查隊長詹前祈說：「本分局已調閱嫌疑人臉書申登資料，網路IP登入位址，積極偵辦中。」警方除了調閱當事人的網路IP之外，也派人到羅廷瑋台中的服務處加強巡邏，保持警戒同時，也同步跟刑大科偵隊聯手，要盡速找出留言恐嚇的人釐清案情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FeK1XXncMkao%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRrK_2z-jyuA%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FgCX8nto4JQU%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNSsO0SuiZHs%2Fmaxresdefault.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113296.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113330.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113331.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113331.jpg&q=75"></div>
 
 標籤：網友、報案單、威脅、私訊、羅廷瑋
 
@@ -404,19 +284,11 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 
 雖說專家以損失金額推估，這些被盜賣的晶片，可能是2022年生產的A100晶片庫存，而非高階人工智慧伺服器晶片，但即使如此，不但可能影響台美半導體產業鏈關係，也有損台灣科技廠形象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FeK1XXncMkao%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRrK_2z-jyuA%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FgCX8nto4JQU%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNSsO0SuiZHs%2Fmaxresdefault.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113328.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113329.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113313.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113313.jpg&q=75"></div>
 
 標籤：安檢、竊取、內鬼、鴻佰、輝達晶片
 
@@ -440,7 +312,7 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113328.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113313.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113313.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113323.jpg&q=75"></div>
 
@@ -470,7 +342,7 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113081.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173112966.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173112966.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F74%2Ff9%2F79%2F86%2F74f97986369aa90790d827e2615dbdbc.webp&q=75"></div>
 
@@ -500,131 +372,279 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 
 民眾如需前往，應做好防蚊措施，如穿著淺色長袖衣褲、皮膚裸露處塗抹政府機關核可的防蚊藥劑、住在有紗窗、紗門或空調的房舍等。自流行地區返國後，無論是否出現疑似症狀，男性在3個月內及女性在2個月內均應使用保險套，採取安全性行為，或避免性行為，男性之性伴侶若為孕婦，則性行為時應戴保險套或避免性行為至性伴侶分娩。另請落實自主防蚊措施至少3週，暫緩捐血至少1個月。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FeK1XXncMkao%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRrK_2z-jyuA%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FgCX8nto4JQU%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNSsO0SuiZHs%2Fmaxresdefault.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9d%2F61%2Fa1%2F7f%2F9d61a17fc90854df0ca9731d57ce99b0.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdc%2F6e%2F8f%2F08%2Fdc6e8f0837597ba31592a6665ed4d24e.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc6%2F0c%2Fe6%2F8b%2Fc60ce68b3e16838d00a630316e0c4052.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173112933.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113093.jpg&q=75"></div>
 
 標籤：蚊子、台中、防蚊、疾管署、茲卡病毒、咬人狗坑
 
 
 ---
-### 剴剴案定讞！　劉彩萱.劉若琳發監執行　再涉虐2嬰兒 - 社會
+### 台南1/6起停水38小時！影響逾22萬戶　停水時間、範圍一次看 - 生活
 
-*2026-12-14 19:10｜華視新聞網*
+*2026-12-18 09:30｜華視新聞網*
 
-剴剴案定讞！ 劉彩萱.劉若琳發監執行 再涉虐2嬰兒
+台南1/6起停水38小時！影響逾22萬戶 停水時間、範圍一次看
 
-1歲男童「剴剴」遭到虐死案，加害的兩名保母劉彩萱和劉若琳姊妹，各被法院判處無期徒刑及18年徒刑，全案定讞。檢方調查，兩人另外涉及凌虐兩名幼童，台北地方法院今(14)日再開準備程序庭。是否需要再度傳喚證人？檢方強調劉彩萱始終不認罪，認為仍有必要傳喚方姓小兒科醫師作證。
+<div align="center"><img src="https://www.cts.com.tw/data/images/fc/3d/9c/ef/fc3d9cef751b4acc39857d74345c90ce.webp" alt="(圖/台南市政府 提供)"></div><p align="center"><em>(圖/台南市政府 提供)</em></p>
 
-單手上銬踩著拖鞋，緩步走上囚車，保母劉彩萱劉若琳，因虐死1歲男童剴剴，遭重判並已發監執行，如今另外涉嫌凌虐兩名幼童，今日再被提訊出庭。
+台水公司為配合辦理「南化淨水場導水管小水力發電設備建置」之原水線銜接封鈑拆除工程。將自116年1月6日(星期三)上午9時起至116年1月7日(星期四)下午23時止，停水施工38小時，本次停水影響區域計17行政區，市府經濟發展局呼籲請用戶提前儲水備用，並請第六區管理處儘速完工復水，以降低民眾用水的影響。
 
-三個小孩排排坐，在剴剴旁邊的，就是疑似遭凌虐的另外兩名孩童，檢方指控，劉彩萱將蔡姓幼童手腳綁在餐椅上，還讓另一名潘姓幼童，跨椅蹲馬步，加上沒定時更換尿布，造成他臀部紅腫潰爛，劉若琳則在一旁冷眼錄影，但兩人都否認凌虐。
+本次停水影響戶數共計226,854戶，如下： 1. 永康區 ：尚頂里、中華里、東灣里、復興里、復華里、甲頂里、塩洲里、建國里、南灣里、五王里、西灣里、二王里、崑山里、北灣里、大灣里、塩行里、神洲里、復國里、新樹里、西橋里、安康里、東橋里、三合里、六合里、北興里、塩興里、永明里、中興里、成功里、永康里、網寮里、大橋里、勝利里、光復里、西勢里。
 
-護童行動聯盟說：「重判劉彩萱，劉若琳，(重判劉彩萱，劉若琳)。」高喊重判保母姊妹花，護童行動聯盟也到場聲援，準備程序中檢方希望傳喚，小兒科方姓醫師作證，劉彩萱的律師認為，證據充足沒有必要，劉若琳的律師則表示，對傳喚沒有意見，但檢方強調即使證據足夠，劉彩萱始終不認罪，仍須請醫師到庭說明。
+2. 東區 ：後甲里、南聖里、關聖里、東聖里、文聖里、裕聖里、復興里、自強里、虎尾里、和平里、仁和里、德高里、崇善里、崇德里、崇成里、崇文里、崇明里、大智里、東智里。
 
-護童行動聯盟志工王小姐說：「因為他們現在就是一直在用拖延術，然後想要看能不能判輕一點，她現在還有另外虐兩個童，所以我覺得他們真的是很可惡，對，沒有人性。」儘管兩姊妹已因剴剴案入監服刑，但其他孩童遭受的不人道對待，不應該被抹去，該負的責任一個都不能少。
+3. 北區 ：永祥里（柴頭港溪以北）、北門里（柴頭港溪以北）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F99%2Fbf%2F48%2F31%2F99bf4831824cb720e8d15ee8616f9a00.webp&q=75"></div>
+4. 新化區 ：知義里、羊林里、那拔里、大坑里、山脚里、礁坑里、東榮里、護國里、崙頂里。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb6%2F02%2Fbc%2F31%2Fb602bc31f3b9f0f0d37a5f79d8e3bdee.webp&q=75"></div>
+5. 左鎮區 ：澄山里、草山里（部份）、二寮里（部份）、岡林里（部份）、光和里（部份）。
 
-標籤：判刑、虐童、剴剴案
+7. 大內區 ：石城里、大內里、內江里、石湖里（部份）、石林里（部份）、內郭里（部份）。
 
+8. 山上區 ：山上里、南洲里、玉峯里、新莊里、明和里、豐德里（部份）。
 
----
-### 日本聲優歌手大橋彩香首次粉絲見面會　明年3/13台北登場 - 娛樂
+9. 新市區 ：大社里(國3以東)、潭頂里(國3以東)。
 
-*2026-12-18 13:56｜華視新聞網*
+10. 龍崎區 ：大坪里、牛埔里、楠坑里、中坑里、石𥕢里、龍船里、土崎里、崎頂里。
 
-日本聲優歌手大橋彩香首次粉絲見面會 明年3/13台北登場
+11. 關廟區 ：北勢里、山西里、松腳里、香洋里、新光里、布袋里、深坑里、花園里、下湖里、埤頭里、龜洞里、關廟里、新埔里、東勢里、五甲里。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fc9%2F50%2F88%2Facc9508834334f15f1388d30ac628833.webp&q=75" alt="圖 / 數位至匯"></div><p align="center"><em>圖 / 數位至匯</em></p>
+12. 歸仁區 ：看西里、許厝里、後市里、南保里、七甲里、八甲里、新厝里、南興里、大潭里、沙崙里、文化里、歸南里、辜厝里、歸仁里、六甲里、崙頂里、看東里、媽廟里、西埔里、大廟里、武東里。
 
-從動畫中的精彩演繹，到舞台上充滿力量的歌聲，她以不同的方式陪伴著大家，也為大家帶來無數的感動與歡笑。以甜美笑容、充滿活力的歌聲及極具魅力的聲音演技，深受廣大粉絲喜愛的日本人氣聲優歌手大橋彩香，將於2027年3月13日來到台北，於花漾展演空間舉辦個人首次粉絲見面會！
+13. 仁德區 ：新田里、仁義里、仁德里、一甲里、上崙里、後壁里、太子里、文賢里、土庫里、仁和里、保安里（部份）、中洲里（部份）、仁愛里（部份）、 成功里（部份）。
 
-從聲優、歌手到鼓手，大橋彩香在不同領域展現多才多藝的一面，總是以充滿感染力的笑容，為大家帶來滿滿的元氣與歡樂。這一次，讓我們近距離感受彩香的獨特魅力，一同度過充滿歡笑與幸福的美好時光！
+本次水壓降影響戶數共計217,773戶，如下： 1.永康區：王行里、烏竹里、龍潭里、埔園里、正強里、龍埔里、蔦松里、三民里。
 
-大橋彩香 2027 台北粉絲見面會 活動資訊：
+2.東區：莊敬里、小東里、東光里、東明里、大學里、成大里、圍下里、東門里、中西里、東安里、崇誨里、衛國里、新東里、裕農里、富強里、富裕里、大同里、泉南里、龍山里、崇信里、崇學里、德光里、忠孝里、路東里、大德里、大福里。
 
-活動地點｜花漾展演空間 HANASPACE
+3.中西區：五條港里、淺草里（海安路以東）、府前里（海安路以東）、南廠里（海安路以東）、赤嵌里、城隍里、永華里、南美里、小西門里、南門里、郡王里、開山里、法華里。
 
-更多活動及售票資訊即將陸續公開，敬請期待！
+4.北區：力行里、東興里、重興里、合興里、振興里、仁愛里、中樓里、元寶里、開元里、長勝里、永祥里（柴頭港溪以南）、北門里（柴頭港溪以南）、正覺里、成功里、華德里、福德里、成德里、小北里、大光里、大興里、和順里、長興里、公園里、北華里、立人里（海安路以東）。
 
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+6.南區：大恩里（大同路二段750巷以北、台南機場邊界以北）、大忠里（國民路以東）、大林里（國民路以東）、新生里、竹溪里（國民路以東）、新興里（健康路以北）、新昌里、廣州里（夏林路以東）。
 
-2027包你發麗寶跨年演唱會華視晚間9點登場！300秒環狀煙火齊發
+8.新化區：太平里、協興里、豐榮里、全興里、北勢里、唪口里、武安里。
 
-日聲優緒方惠美批「台灣有事」害丟中國工作遭炎上！ 刪文二度致歉台人：自認為了解
+9.善化區：什乃里、文昌里、嘉北里、六分里、小新里、嘉南里、文正里、光文里、坐駕里、東關里、南關里、六德里、溪美里、牛庄里、田寮里、蓮潭里、頂街里、胡家里、胡厝里。
 
-告五人犬青詮釋「入陣曲」 林郁婷苦練拳擊身影入鏡
+10.新市區：除大社里(國3以東)、潭頂里(國3以東)停水外，其餘壓降。
 
-謝金燕收簡訊稱「遭盜刷9萬」嚇傻：詐騙？ 釣蝦皮官方急示警
+提醒民眾於停水期間，記得關閉電動抽水機電源，慎防火警。當恢復供水時，初期送水可能較混濁，請用戶暫勿取用俟水清後再進水。另籲請民眾，節約用水，不要倒掉多餘的儲水，可沖廁所等使用，珍惜水源，並於水公司正常供水後，注意儲水容器是否仍有積水，以免孳生登革熱病媒蚊。
 
-搶攻KPOP市場！ 韓推「機器人女團」 明年1月出道
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe9%2F94%2F0a%2Fed%2Fe9940aede37c8275f372b38beee13740.webp&q=75"></div>
 
-《楓之谷》首推人氣怪物超級悠遊卡 12/23起開放限時預購
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F17%2F55%2Fb4%2Fbe%2F1755b4bed667c7ba414cf82d5b53d01a.webp&q=1"></div>
 
-日本全才女神milet首度攻蛋！ 明年4月登台北小巨蛋 抽選、一般販售時間一次看
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2c%2F8c%2F6a%2F11%2F2c8c6a115017262cc8c8004fffb87ad3.webp&q=70"></div>
 
-《女俠俱樂部》陳亞蘭率徒弟踢館《天才》！ 現場走圓場、清唱歌仔戲驚豔眾人
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2Fcd%2F7d%2Fbc%2F1dcd7dbc5c39ad201fdf8b1e87164643.webp&q=75"></div>
 
-女兒咩咩捐出首份薪水！ 藍波欣慰又心碎：真的長大了
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F83%2F13%2F7e%2F1c83137e6a5421eb2a206b4bfe679ebc.webp&q=75"></div>
 
-蔡其昌「誰來晚餐」談當父親遺憾 女兒畢業才拍唯一合照
-
-「性商教母」遭立案調查、封號 周媛重出江湖了！12月實體課親自參與
-
-温嵐挺過敗血性休克推新輯 住加護病房夢亡父打氣
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdd%2F12%2F97%2Fda%2Fdd1297da5e8efc5ac0e40ba18f732887.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113387.jpg&q=75"></div>
-
-回憶殺！初代寶可夢聯名商品 粉絲清晨6點排隊搶買
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113389.jpg&q=75"></div>
-
-賴瑞隆公布第二波首長人事 原11人維持現職
-
-標籤：日本、聲優、大橋彩香
+標籤：自來水、台南、停水、台水
 
 
 ---
-### 馬德羈押院檢互槓！　橋院：偵查未完備就起訴　檢反駁 - 社會
+### 台南百年古蹟知事官邸生活館明年三月結束營業 即日起全館商品大優惠 - 產業
 
-*2026-12-18 13:45｜華視新聞網*
+*2026-12-15 14:35｜華視新聞網*
 
-馬德羈押院檢互槓！ 橋院：偵查未完備就起訴 檢反駁
+台南百年古蹟知事官邸生活館明年三月結束營業 即日起全館商品大優惠
 
-前主播「馬德」林宸佑案，昨(17)日橋頭地方法院召開羈押庭，改裁定再度羈押，並罕見發文直指橋檢，偵查未完備就起訴，昨天晚間橋檢發布3點聲明反擊，橋院隨後再發千字長文列出5點回擊，直指檢方拖到12月9日才提出機密等級「列表」，卻未附相關證明，院方不可能僅憑檢方單方說詞就盲目裁定轉軌，否則國民法官法規定就形同虛設，橋院更直指檢方，起訴書關鍵內容僅寫「略」字，考量法定羈押期間有限，檢察官又未能及早開示證據，導致程序無法推進。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F6b%2F38%2F75%2F8c%2F6b38758c0847228fd5932cd97d86b0ef.webp&q=1" alt="台南知事官邸生活館明年三月底結束營業"></div><p align="center"><em>台南知事官邸生活館明年三月底結束營業</em></p>
 
-前主播「馬德」林宸佑涉犯共諜案，17日羈押庭，逆轉改裁定羈押禁見，但後續引起院檢之間激烈攻防。橋頭地院刑事發言人毛妍懿(聲源)說：「法院對於偵查不完備就起訴，兩造在審理過程，又未善盡協力義務之情形，督促程序進行之工具有限。」
+雖然挺過了疫情，但附近地下道封閉，交通衝擊等等因素，有最浪漫古蹟封號的台南知事官邸，宣布明年三月底結束營運。館方自即日起至熄燈日止，全面展開「感恩告別特惠」，除了館內精選文創商品、家具選物、藝術展品特賣優惠外，更釋出活動與館內設備，邀請所有市民與喜愛官邸的朋友把握最後機會帶走屬於知事官邸的生活美學記憶，開放同業與創業者整批議價，希望讓美學設備在其他地方繼續發揮價值。
 
-12月3日裁定具保，是因應羈押期間即將屆滿，權衡下的決定，橋檢17號晚間9點發三點聲明，國民法官法並未規定須完成證據開示，始得裁定不行國民參與審判、部分鑑定尚為完成，與偵查是否已達法定起訴門檻，係屬不同事項。
+台南知事官邸建於1900年，是台灣現存典型的英國南洋殖民樣式建築。日治時期除了作為台南知事官邸，更兼任日本皇族來台期間的「御泊所」，包含昭和天皇在內都曾在此停留，見證台灣百年來的歷史變遷。自2020年轉型為「知事官邸生活館」後，經營團隊保留古蹟原有風貌，並開辦展覽、美學課程、家居選物、午茶及餐酒等多元項目。近7年間舉辦過多場極具口碑的展覽與風格活動，將古蹟打造成市民體驗美學的日常空間。近日團隊宣布將於明年3月底退場，後續這棟百年建築將由台南市文化局與新經營者重新規劃決定。
 
-以及法定羈押期間有限，更凸顯儘早確立審判程序及妥速審理之重要性，而橋院隨即也在晚間10點半提出五點千字長文火速反擊，強調馬德案從5月7日起訴後，檢方12月9日才提出相關文書機密等級「列表」，並非提出相關證明。
+營業日進入倒數，館方宣布即日起至2027年3月31日止，舉辦感恩特賣活動。商品範圍除了設計選物、文創產品、風格擺飾外，過去策展留存的精緻展示品也將釋出。此外，針對餐飲同業與市集主辦，館內展演燈光音響、活動桌椅、市集攤位架、展示櫃等，亦全面開放現場看貨洽詢，接受整批打包，希望讓這些美學設備在其他地方繼續發揮價值。
 
-院方無從判斷檢察官拒絕或限制證據開示，是否符合法定事由，單方面宣稱涉及私密要求改成一般審判，國民法官法規定形同虛設，就算改成一般審判，也不代表機密鑑定可以更快，加上未完成鑑定及提起公訴，而且起訴書重要內容，只寫「略」字，考量法定羈押期間有限，檢察官又未能及早開示證據，造成程序無法推進。
+【台南知事官邸生活館－營業與感恩特惠資訊】
 
-律師李茂增(非本案律師)說：「依照法院看法認為檢察官如果要轉軌(不用國民法官，改職業法官審)，必須在證據開示完成之後，但是檢察官認為，因為這涉及到國家安全的情資，證據開示之前，就必須要轉軌完成，法院跟檢察官看法不一致，那是司空見慣，但是司法院秘書長跟法務部長，公開駁火的情況確實少見。」馬德這次再進去看守所，最多只能再羈押兩個月，判決前，院檢展開激烈攻防，火藥味濃。
+• 地點： 台南市東區衛民街1號（前鋒路博愛國小旁）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113190.jpg&q=75"></div>
+• 營業時間： 週二至週日 11:00 - 20:00（每週一公休）
+
+• 活動期間： 即日起至2027年3月31日止
+
+• 活動內容： 館內商品優惠、展品與生財活動設備現況出清
+
+近七年來，台南知事官邸生活館舉辦多場藝文活動
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdf%2Fc6%2F36%2F6c%2Fdfc6366cead59b3837e0f996a6435a81.webp&q=75" alt="近七年來，台南知事官邸生活館舉辦多場藝文活動"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F84%2F5b%2Fd8%2F4f%2F845bd84fa791b67da82007b22facdcd9.webp&q=75" alt="館內展覽空間也有不定期藝術策展"></div><p align="center"><em>館內展覽空間也有不定期藝術策展</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa8%2F19%2F3e%2Fc8%2Fa8193ec8a0d245b7c54766b6b5e94b0c.webp&q=75" alt="即日起至明年三月底館方舉辦展品特賣會"></div><p align="center"><em>即日起至明年三月底館方舉辦展品特賣會</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113082.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113080.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113081.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2f%2Ff3%2Fe7%2F8a%2F2ff3e78a9258b55fac5ad16cd6c40308.webp&q=75"></div>
+標籤：文創、台南知事官邸
 
-標籤：羈押、羈押庭、馬德
+
+---
+### 逆轉！台南殺警案二審改判無期　殉職警大姊當場氣昏 - 社會
+
+*2026-12-18 12:10｜華視新聞網*
+
+逆轉！台南殺警案二審改判無期 殉職警大姊當場氣昏
+
+明德外役監逃犯林信吾2022年8月犯下震驚全台的台南殺警案，持刀殺害凃明誠、曹瑞傑2名員警，對2人猛砍55刀。一審，台南地院判處林信吾2個死刑、褫奪公權終身，二審結果卻大逆轉，台南高分院今(18)日撤銷判決，判處林信吾無期徒刑，褫奪公權終身。全案仍可上訴。聽聞判決的凃明誠大姊氣到當場昏倒，其餘被害家屬也都表示無法接受。
+
+殉職員警凃明誠二姐說：「明誠跟瑞傑倒下的時候，他們穿的是警察的制服，為了維護社會秩序，付出生命代價，都不能夠等到一個死刑的答案。」凃姓殉職員警的二姐情緒激動，談到弟弟遇害過程忍不住哽咽。
+
+殉職員警凃明誠二姐說：「身為被害人的家屬，我們完全無法理解，三位承審法官作出無期徒刑這樣的判決。」震驚全國的台南殺警案，二審判決今日出爐，嫌犯林信吾被判，兩個無期徒刑並褫奪公權終身，相較一審原本判處兩個死刑，二審結果大逆轉，凃姓殉職員警大姐當場暈倒，救護車趕抵現場，救護人員趕緊推著擔架，快步進入法院。
+
+台南市消防局公園分隊隊員謝鐘信說：「去到現場她已經清醒了，可是她情緒還是有點激動。」回顧這起事件，嫌犯林信吾本來是明德外役監受刑人，返家探親後卻沒有依規定返監，2022年8月22日，他騎失竊機車一路到台南市安南區，凃明誠與曹瑞傑2名員警獲報後循線追查，一路到安南區北汕尾3路，在下車搜查時，凃明誠卻遭林信吾持刀攻擊，身中17刀還被奪走警槍，之後趕抵現場的曹瑞傑也受害，雙雙殉職。
+
+今年9月二審辯論庭上，林信吾首度向殉職員警家屬道歉，但家屬當場拒絕，強調只想要死刑。台南高分院副發言人黃裕堯說：「認被告並非全無更生改善及再社會化之可能性，以無期徒刑為適當，因此撤銷原審死刑判決，改判被告所犯二罪均處無期徒刑。」
+
+台南高分院二審宣判，林信吾身揹的殺人罪改判無期徒刑，他逃過一死，但被害人家屬全都難以接受，全案還可上訴。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113323.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113303.jpg&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113319.jpg&q=75"></div>
+
+標籤：台南、二審、殺警案、無期
+
+
+---
+### 《女俠俱樂部》王彩樺聽戲班傳奇入迷 陳亞蘭揭「關公月」身分：就是我媽媽！ - 娛樂
+
+*2026-12-18 14:49｜華視新聞網*
+
+童年偷夾一塊肉捨不得吞 《女俠俱樂部》陳亞蘭憶戲班苦日子紅鼻頭
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F39%2F2b%2F9a%2F02%2F392b9a0258d277c82006607518246c1d.webp&q=1" alt="《女俠俱樂部》王彩樺聽戲班傳奇入迷 陳亞蘭揭「關公月」身分：就是我媽媽！"></div><p align="center"><em>《女俠俱樂部》王彩樺聽戲班傳奇入迷 陳亞蘭揭「關公月」身分：就是我媽媽！</em></p>
+
+「去年一起吃飯、看戲的奶奶，今年怎麼沒有來？」陳亞蘭每年舉辦公益圍爐，總會向社工問起熟悉的面孔，卻有時等來長輩已離世的消息，讓她格外不捨。身兼社團法人臺北市歌仔戲推廣協會理事長及台灣優質生命協會副理事長的陳亞蘭，今（ 18 ）日帶著《女俠俱樂部》郭子乾、王彩樺、白雲、莊凱勛及 Dora 謝雨芝，一同出席由陳亞蘭歌仔戲團主辦、台灣優質生命協會協辦的「歡喜大圍爐暨媒體餐敘記者會」，陪伴 260 位長者「吃飯配歌仔戲」。對她而言，每年圍爐最珍貴的，就是還能與長輩再見一面、一起吃頓飯。
+
+陳亞蘭（右3）揪《女俠俱樂部》五星學徒陪260位長者歡喜大圍爐，左起莊凱勛、白雲、郭子乾、王彩樺、Dora謝雨芝。（圖片提供：尊鵬國際股份有限公司）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F96%2Fa2%2Fe7%2F56%2F96a2e7561de47ab0a20c91cf0c6dd636.webp&q=75" alt="陳亞蘭（右3）揪《女俠俱樂部》五星學徒陪260位長者歡喜大圍爐，左起莊凱勛、白雲、郭子乾、王彩樺、Dora謝雨芝。（圖片提供：尊鵬國際股份有限公司）"></div>
+
+其中，曾是歌仔戲野台花旦的來春阿嬤，讓陳亞蘭至今難忘。兩人透過公益節目《笑臉攏底家》結識，當陳亞蘭唱起〈身騎白馬〉，阿嬤隨即接唱，熟悉的唱腔與身段，讓她彷彿又回到當年站上戲台的時光。後來陳亞蘭邀請阿嬤參加公益辦桌，沒想到約兩個月後，阿嬤便離開人世，那次一起看戲、對唱的畫面，也成了珍貴回憶。另一位她曾親自登門探訪、邀來辦桌的陳奶奶，則因疫情打亂隔年相聚的約定，之後在疫情期間離世，再也沒能赴約。一次次來不及再見的遺憾，也讓陳亞蘭更堅持，要把握還能相聚的時候，好好陪伴長輩。
+
+陳亞蘭自 2019 年發起歌仔戲公益辦桌，希望邀請獨居及弱勢長輩走出家門，有人陪著吃頓飯、看齣戲，重溫「吃飯配歌仔戲」的熱鬧時光，也因此與許多長輩結下緣分。共同投入這份關懷的台灣優質生命協會，長期照顧超過 255 位獨居及弱勢長輩，透過到宅訪視、生活物資、經濟補助及多元照顧服務，協助長輩度過生活難關。除了基本生活需求，協會也重視長輩的情感支持與社會參與，藉由公益活動讓他們走出家門、認識朋友，讓平日可能只有一個人吃飯的長輩，多一些與人相聚、談天說笑的機會。
+
+《女俠俱樂部》王彩樺出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7c%2F8f%2F68%2F65%2F7c8f686547d88fdcb9a194ab1d534caf.webp&q=75" alt="《女俠俱樂部》王彩樺出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司）"></div>
+
+從惦記每年圍爐的長輩，到珍惜與母親相處的時光，陳亞蘭也將在《女俠俱樂部》本週第三集中，與母親吳水月罕見同框。節目中，她帶著王彩樺回顧歌仔戲歷史，談起歌仔戲也曾走進電影院賣票演出的年代，並分享一位女前輩的學戲故事：當年妹妹先被送進戲班，因為捨不得妹妹經常哭泣，她決定跟著加入，後來經常扮演包公、關公等花臉角色，被大家稱為「關公月」。王彩樺正聽得津津有味，陳亞蘭才揭曉，這位「阿月阿姨」，就是自己的母親！如今吳水月雖受失智症與青光眼影響，眼睛幾乎看不見，卻仍記得當年唱戲的歌詞。那些陪著她走過戲班歲月的唱詞，至今仍能唱出口，也讓王彩樺在探訪時眼泛淚光。
+
+談起童年，陳亞蘭也憶起父母忙於戲班，將她與哥哥寄養在鄰家的日子。她不確定是否因寄養費不足，記憶中兄妹倆從未吃過肉，直到有一次她忍不住偷偷夾了一塊，「我第一次做過偷竊的行為，就是偷夾了一塊肉，才知道原來肉的味道這麼香。」捨不得吞下的她，就這樣將肉含在嘴裡反覆嚼，後來玩累了，在樓梯口睡著，醒來才發現，那塊捨不得吃完的肉竟然還留在口中。一塊肉，道盡兒時生活的匱乏，也牽動她對父母奔忙歲月的回憶。王彩樺探訪阿月阿姨時眼泛淚光，陳亞蘭說起往事，也忍不住紅了鼻頭，讓這趟尋訪歌仔戲歷史的旅程，多了一份對家人與上一代藝人的理解與不捨。
+
+《女俠俱樂部》陳亞蘭出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb2%2F7b%2F26%2F7c%2Fb27b267ca969b8e956c38421635766dc.webp&q=75" alt="《女俠俱樂部》陳亞蘭出席「歡喜大圍爐暨媒體餐敘記者會」。（圖片提供：尊鵬國際股份有限公司"></div>
+
+陳亞蘭今受訪透露，母親今年已 88 歲，卻仍以為自己 82 或 85 歲，有時才隔幾分鐘，就又問她：「妳什麼時候回來的？」但只要提起歌仔戲，媽媽就特別開心，當年演過的唱詞至今仍能朗朗上口。王彩樺也感動分享，阿月阿姨會拿出以前的照片，介紹自己演過哪些角色，「她的活力跟動力都是來自歌仔戲，看得出來亞蘭姐的熱情是傳承自媽媽。」陳亞蘭表示，母親因視力不佳、擔心跌倒，生活已無法自理，目前由家人及外籍看護共同照顧，幸好有哥哥、嫂嫂與孫子陪伴。她也分享家中運用長照系統的到府看診、體能訓練及喘息服務等照顧資源，讓長輩獲得協助，也讓照顧者有機會休息，直言：「真的很幸運。」
+
+《女俠俱樂部》開播後，連楊麗花也加入追節目行列！陳亞蘭透露，楊麗花特別交代「每一集都要看」，她也已陪恩師看了兩集。被問到楊麗花如何評價，她笑說恩師標準太高，「沒有說出很嚴重的話，就表示過關了！」言談間透露面對師父驗收，自己同樣不敢掉以輕心。陳亞蘭表示，製作節目的初衷，是讓更多人看見台語、歌仔戲文化及民間藝術家，沒想到也吸引許多年輕觀眾，留言直呼「原來歌仔戲可以這麼潮」。尤其看她嚴格指導郭子乾、白雲，意外成為年輕人追看的樂趣，也讓她看見傳統戲曲接近不同世代的新可能。
+
+《女俠俱樂部》除了溫暖的母女故事，本週也將迎來黃西田女兒黃露瑤加入，體驗成為歌仔戲練習生，與陳亞蘭、王彩樺、白雲一同挑戰極限擺盪與高空垂降！歌仔戲舞台上不乏吊鋼絲、飛躍等橋段，楊麗花也曾為演出親自吊上高空，邊打邊唱，展現深厚功力。這回換明星學徒親自面對高度考驗，從戲台走向半空中，究竟誰能跨出那一步、誰又會先放聲尖叫？《女俠俱樂部》每週六晚間 8 點於華視播出。
+
+《女俠俱樂部》黃西田女兒黃露瑤（左）入會，與王彩樺（右）體驗極限擺盪。（圖片提供：尊鵬國際股份有限公司）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F47%2F84%2Ffd%2Fc0%2F4784fdc0b83e71414e6fcb431eb2d398.webp&q=75" alt="《女俠俱樂部》黃西田女兒黃露瑤（左）入會，與王彩樺（右）體驗極限擺盪。（圖片提供：尊鵬國際股份有限公司）"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff5%2Ff6%2F00%2Fa1%2Ff5f600a14c14519dd8b872e2505e1fb4.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F14%2F9f%2F94%2F92%2F149f94920c8c25a0ab2423e96b3d7638.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc6%2F9a%2F40%2Fb8%2Fc69a40b8042150c3c89fb35699c5f6a3.webp&q=75"></div>
+
+標籤：王彩樺、白雲、郭子乾、陳亞蘭、莊凱勛、女俠俱樂部、謝雨芝
+
+
+---
+### 賴瑞隆公布第二波首長人事　原11人維持現職 - 政治
+
+*2026-12-18 14:00｜華視新聞網*
+
+賴瑞隆公布第二波首長人事 原11人維持現職
+
+準高雄市長賴瑞隆昨(17)日晚間，正式公布新市府第二波人事名單，共計14位機關首長，其中包含交通局長、勞工局長、等11人繼續留任、維持現職，要確保市政無縫接軌，而高雄市長陳其邁早上受訪時表示一切配合、尊重。
+
+準高雄市長賴瑞隆17日晚間，再公布新市府第二波人事名單，其中交通局長張淑娟續任，隔天一如往常出席鼓山渡輪站巡禮，賴瑞隆小內閣第二波人事名單，共計14位機關首長，除了交通局長張淑娟勞工局長江健興，環保局長張瑞琿、文化局長由王文翠、法制局長王世芳四人都續任，警察局長趙瑞華、消防局長王志平繼續留任，主計處長林順裕、人事處長康人方，以及政風處長歐建志維持現職。
+
+新任工務局長蔡易勳說：「我們會來一同來處理這相關的問題。」而另外新任工務局長蔡易勳，是土木工程科技工學博士，有水利局資歷，新任水利局長梁錦淵是成功大學土木工程碩士，曾獲選市府模範公務人員，新任客委會主委宋貴龍，中山大學碩士，歷任六龜區長、三民區長及客委會主秘，空中大學校長陳月端依任期制續任。
+
+高雄市長陳其邁說：「賴市長用人唯才，我們都尊重賴市長的人事任命權，他也非常積極幫高雄找出好的人才，那這個部分我們是配合，尊重。」賴市長用人唯才尊重賴市長人事任命權，非常積極幫高雄找出好的人才，其中續任的王文翠、張瑞琿、以及張淑娟三名局長，今年八月時，依文官制度回任事務官，轉調為參事、顧問等職務時同時代理原局長職務，現在確定又被拔擢續任，也被外界視為是提前留住人才，確保市政順利運作的方法！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113111132.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612043108587.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611293106524.jpg&q=75"></div>
+
+標籤：高雄、人事、賴瑞隆、首長
+
+
+---
+### 基隆幼兒園虐童案偵結！11幼童身心受創　負責人、教保員5人遭起訴求重刑 - 社會
+
+*2026-12-18 14:34｜華視新聞網*
+
+基隆幼兒園虐童案偵結！11幼童身心受創 負責人、教保員5人遭起訴求重刑
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F69%2Fd4%2Fb9%2F40%2F69d4b94041fefde845cebc1e2c72af4f.webp&q=75" alt="示意圖/資料照"></div><p align="center"><em>示意圖/資料照</em></p>
+
+基隆市七堵區某幼兒園今年6月爆發虐童案，先是一名家長發現幼童身上有多處傷痕，意外揭露出疑似至少20名孩童遭到不當對待。對此，基隆地檢署今（18）日表示，業經偵查終結，對被告林姓負責人和4名教保員提起公訴，其中有2名被告雖坦承客觀施暴行為，但強調是管理班級秩序，另外其餘被告則全面否認犯行，因此建請法院從重量刑。
+
+檢方表示，案發於6月17日一名家長發現其幼童身上有多處傷痕，經要求幼兒園提供監視器錄影畫面，並通報基隆市府後，由基隆市警察局第三分局報請基隆地檢署婦幼專組檢察官指揮偵辦，經過調查，林姓負責人和林姓、劉姓中班教保員，以及黃姓、楊姓大班教保員於6月5日至17日間，在幼兒園內分別對11名幼童施以徒手拍打、拉扯、拍推幼童之頭部、身體、四肢等強暴行為，妨害幼童自由行動之權利及行無義務之事。
+
+涉案教保員的暴力行徑，不僅導致2名幼童受有多處身體上的傷害，多數幼童也在經心理諮商治療後，分別被評估出現心理壓力、睡眠夜驚狀況、缺乏安全感、自傷等情形，足以影響幼童之身心健全或自然發育。
+
+檢方指出，林姓負責人和上述4名教保員，均涉犯刑法第286條第3項、第1項之加重妨害幼童身心之健全、兒童及少年福利與權益保障法第112條第1項前段、刑法第304條第1項之成年人故意對兒童犯強制等罪嫌。此外，林姓、劉姓教保員就犯罪事實三所為，還涉犯兒童及少年福利與權益保障法第112條第1項前段、刑法第277條第1項之成年人故意對兒童犯傷害罪嫌。
+
+檢方表示， 11名幼童年僅4至6歲，身心發展尚未成熟，自我保護及反抗能力薄弱，對於成人具有高度依賴性，而幼兒園原應為幼兒安全成長、學習及接受照顧之場所，但被告5人竟利用此一照顧關係，對幼兒施以暴力，反成為幼兒遭受恐懼及傷害之來源。林姓、劉姓教保員雖坦承客觀施暴行為，然仍推諉係為管理班級秩序；林姓負責人以及黃姓、楊姓教保員則全面否認犯行，並飾詞卸責等犯後態度之情狀，建請法院審酌，從重量刑。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611273105826.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611163101758.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113094.jpg&q=75"></div>
+
+標籤：基隆、地檢署、公訴、虐童案、幼兒園
+
+
+---
+### 回憶殺！初代寶可夢聯名商品　粉絲清晨6點排隊搶買 - 綜合
+
+*2026-12-18 14:00｜華視新聞網*
+
+回憶殺！初代寶可夢聯名商品 粉絲清晨6點排隊搶買
+
+重溫童年回憶！日本生活雜貨品牌推出寶可夢30週年紀念商品，以初代寶可夢為核心，將關都地區151隻角色圖案，融入日常生活用品當中，讓粉絲能夠被寶可夢團團包圍，喚起回憶殺，今(18)日正式在台灣門市開賣，一大早就吸引許多粉絲前來排隊。另外，包含連鎖壽司品牌以及日系服飾，近期也接連和經典人氣IP合作，搶攻商機。
+
+一大早西門町商場外，排起長長隊伍領取號碼牌，頭香民眾甚至提前五個小時就來排隊，全是為了寶可夢30週年紀念商品，開傘，打開傘上頭滿版的，關都地區151隻初代寶可夢，還有帆布拖特包，除了集結全部角色外，還能正反雙面背超級卡哇伊，另外還有多款生活用品，包含玻璃杯收納包保鮮盒等，日常生活都能被寶可夢團團包圍。
+
+3C達人Tim哥說：「這個夾鏈袋我覺得很可愛，尤其是這個尺寸的版本，初代的當然是應該是大家的辨識度會比較高，比如說小火龍，噴火龍。」寶可夢粉絲說：「(這次週邊)它比較特別，因為它集結了，初代151隻寶可夢的圖鑑在上面，因為圖鑑類的(週邊)真的比較少。」
+
+畢竟寶可夢，已經陪伴大家30個年頭，是許多人的童年回憶，粉絲們長大有了經濟能力後，也將童年情懷轉化成消費力，因此不少品牌抓準回憶殺商機，推出懷舊聯名商品。
+
+經典IP「超人力霸王」，今年迎接60週年，和日本連鎖壽司品牌攜手合作，集結歷代人氣英雄和經典怪獸，推出21款限定扭蛋，初代超人力霸王，以經典紅銀配色飛身出擊，讓粉絲能重溫兒時的熱血回憶。
+
+卡西法無臉男龍貓等經典角色，通通都出現在衣服上，日系服飾品牌，再度和吉卜力工作室合作，重現《龍貓》、《神隱少女》等作品，獨有的魅力和世界觀，掀起影迷熱烈討論，各大品牌看準商機，和各種人氣經典IP合作，讓粉絲進入滿滿的回憶殺。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/96/79/e1/df/9679e1df407283067810a649ed3bbb5e.webp"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9e%2Fb6%2F8d%2F34%2F9eb68d34854e043a41ce713b4b7b7192.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609243082461.jpg&q=75"></div>
+
+標籤：商品、聯名、寶可夢、初代
 
 
 ---
@@ -696,7 +716,7 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 
 把握今短暫好天氣！ 明降雨增 週末斷崖式降溫濕冷
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113331.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113331.jpg&q=75"></div>
 
 拓荒數碼無預警停業！ 爆吸金9.3億 11人遭聲押
 
@@ -804,14 +824,6 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FeK1XXncMkao%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRrK_2z-jyuA%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FgCX8nto4JQU%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNSsO0SuiZHs%2Fmaxresdefault.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
@@ -874,29 +886,33 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 [[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-海委會推動海洋發展基金 設置白海豚保育專戶
+台海危機30週年！對峙的兩岸關係 韌性台灣全民防衛｜華視新聞雜誌
 
-中東衝突令天然氣價格飆 全球煤炭消費量今年將再創新高
+【還我清白】含冤14年 王隆昌獲無罪判決｜華視新聞雜誌
 
-阿里山賞楓列車暴紅 林鐵急喊：網「讓票訊息」是詐騙！
+外來種綠鬣蜥肆虐農田！南台灣最強獵龍部隊出動｜華視新聞雜誌
 
-台積電、三星電子齊加碼德州 打造美國半導體製造重鎮
+農廢變綠金！鳳梨葉纖織衣製襪、葡萄藤種洋香瓜｜華視新聞雜誌
 
-孫安佐三度赴士院開庭！槍枝殺傷力成焦點 法官傳喚鑑定人
+影子歌后 林淑容的演藝人生 點亮昨夜星辰｜華視新聞雜誌
+
+【台灣大事件】南方澳大橋斷裂意外 台灣橋梁的極端天氣考驗｜華視新聞雜誌
+
+【移工在台灣】照護新制試辦 迎來僱傭平權？｜華視新聞雜誌
 
 台灣流行音樂前進越南！女團魅力圈粉、恐龍躍登國際｜華視新聞雜誌
 
-股價等因素帶動 日本個人金融資產9月底創新高
+台灣肉牛榮登米其林！青農新畜牧方程式 為永續鋪路｜華視新聞雜誌
 
-動物園不一樣？福利優先+教育保育 動物展演的省思｜華視新聞雜誌
+台灣之光！大墩國中舞蹈啦啦隊 熱血奪冠｜華視新聞雜誌
 
 【別讓母語消失】客語小學堂上課囉！沉浸式教學 喚醒文化記憶｜華視新聞雜誌
 
-深耕在地母語教育 翁章梁：要讓孩子們聽懂台語俗諺
-
-泰國將收450泰銖入境費 地方觀光業者憂衝擊馬來西亞客源
+【台灣大事件】劉邦友血案 真相未明 真凶未緝｜華視新聞雜誌
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
+
+深耕在地母語教育 翁章梁：要讓孩子們聽懂台語俗諺
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098709.jpg&q=75"></div>
 
@@ -948,14 +964,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 總人數11人（含）以上團體搭乘指定車次，國、高中生可享標準車廂對號座全額票價75折，孩童及小學生享全額票價4折優惠；同行帶隊老師亦可享75折優惠，每11位團體成員中至多可包含2位帶隊老師，以此類推。歡迎學校、補習班及課後照顧服務中心把握優惠期間，及早規劃寒假團體行程，帶領學生搭乘高鐵探索各地風光，為寒假增添豐富多元的學習與旅遊體驗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FeK1XXncMkao%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRrK_2z-jyuA%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FgCX8nto4JQU%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNSsO0SuiZHs%2Fmaxresdefault.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff1%2Ff3%2Fd3%2F6f%2Ff1f3d36fc8d1e53f30e7ce33fc8f0885.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612163112483.jpg&q=75"></div>
@@ -1000,14 +1008,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 藍委提議每人普發1萬元「石油津貼」 主計長：先以凍漲為主
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FeK1XXncMkao%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRrK_2z-jyuA%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FgCX8nto4JQU%2Fmaxresdefault.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FNSsO0SuiZHs%2Fmaxresdefault.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
@@ -1040,8 +1040,8 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc6%2F0c%2Fe6%2F8b%2Fc60ce68b3e16838d00a630316e0c4052.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113405.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173112916.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F39%2F2b%2F9a%2F02%2F392b9a0258d277c82006607518246c1d.webp&q=1"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA
