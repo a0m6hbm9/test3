@@ -28,7 +28,7 @@ Property investor Precision Group says it is hopeful of securing a future for th
 
 
 ---
-### Breaking: Nearly 5,000 people affected by AMP Bank cyber attack
+### Nearly 5,000 people affected by AMP Bank cyber attack
 
 *2026-12-18 07:58｜Nassim Khadem and Yiying Li*
 

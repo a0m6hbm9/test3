@@ -326,6 +326,70 @@ Pang berharap lebih banyak pertubuhan bukan kerajaan (NGO), syarikat swasta dan 
 
 
 ---
+### Ceroboh Sabah: Tujuh warga Filipina dihukum penjara 15 tahun, 24 sebatan
+
+*2026-12-17 13:55｜Bernama*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-17T215352.722.png?w=1200&ssl=1&quality=75"></div>
+
+LAHAD DATU, 17 Dis: Tujuh lelaki warga Filipina yang ditahan bersama dengan senjata api di tepi pantai Tanjung Batu pada Selasa lepas, masing-masing dijatuhi hukuman penjara 15 tahun dan 24 sebatan selepas mengaku bersalah atas pelbagai pertuduhan di Mahkamah Sesyen di sini hari ini.
+
+Hakim Suhailla Selag memerintahkan Alsid Hajan Siding, Rahman Timpahan Siding, Mohamad Siding Sakilan, Al-Walid Hajan Siding, Hussin Alawaddin, Al Nordom A Mukhsin dan Fredy Alawaddin, yang berusia lingkungan 23 hingga 64 tahun, menjalani hukuman mulai tarikh mereka ditangkap, iaitu pada 8 Dis lepas.
+
+Mereka berdepan satu pertuduhan di bawah Seksyen 6(1)(c) Akta Imigresen 1959/63, lima pertuduhan di bawah Seksyen 8 Akta Senjata Api (Penalti Lebih Berat) 1971 dan lima pertuduhan di bawah Seksyen 8(a) Akta Senjata 1960.
+
+Bagi pertuduhan memasuki Malaysia tanpa pas yang sah mengikut Seksyen 6(1)(c) Akta Imigresen 1959/63, mahkamah menjatuhkan hukuman penjara 12 bulan dan satu sebatan.
+
+Bagi kesalahan memiliki senjata api mengikut Seksyen 8 Akta Senjata Api (Penalti Lebih Berat) 1971, mahkamah menjatuhkan hukuman penjara 10 tahun dan enam sebatan bagi setiap pertuduhan.
+
+Bagaimanapun, Mohammad Siding dan Hussin dikecualikan daripada sebatan atas faktor usia.
+
+Mahkamah turut menjatuhkan hukuman penjara 10 tahun dan enam sebatan ke atas Alsid Hajan kerana memiliki sepucuk pistol jenis Glock 17. Bagi kesalahan memiliki 28 kelopak senjata api, enam kelopak pistol, 97 butir peluru 9 milimeter (mm), 25 butir peluru ACP.45 Auto dan 716 butir peluru 5.56 mm tanpa lesen atau permit sah, kesemua tertuduh dihukum penjara selama empat tahun bagi setiap pertuduhan.
+
+Kesemua tertuduh, yang didakwa melakukan kesalahan itu di tepi pantai Tanjung Batu di sini pada 8.20 malam 8 Dis lepas, diperintah menjalani hukuman secara berasingan bagi akta berbeza dan serentak bagi akta yang sama.
+
+Terdahulu, Pengarah Pendakwa Negeri Sabah Naziah Mokhtar@ Sota berkata perbuatan membawa senjata tanpa lesen di tempat awam adalah kesalahan yang mengganggu ketenteraman awam dan menimbulkan ketakutan kepada penduduk.
+
+“Pihak pendakwaan memohon supaya hukuman yang dijatuhkan perlu mencerminkan dan berfungsi sebagai benteng dalam melindungi keselamatan, kedaulatan dan kestabilan negara.., kes ini melibatkan kemasukan senjata api secara haram ke dalam negara melalui pencerobohan maritim,” katanya.
+
+Naziah berkata ancaman terhadap keselamatan negara menuntut hukuman penjara maksimum berserta hukuman mandatori sebatan, lebih-lebih lagi Negeri Sabah pernah melalui detik hitam akibat pencerobohan pada 2013.
+
+“Pihak pendakwaan berhujah bahawa kali ini, hasil tindakan pantas dan kewaspadaan pasukan keselamatan negara, kita berjaya mengelakkan kejadian serupa daripada berulang,” katanya.
+
+Sementara itu, Alsid Hajan dan Rahman Timpahan yang berkhidmat sebagai polis di Basilan berkata mereka tidak mempunyai niat jahat sebaliknya mendakwa telah tersesat memasuki perairan Sabah yang disangkakan masih dalam kawasan Filipina.
+
+Alsid berkata kesan kesalahan itu mungkin menyebabkan dia kehilangan pekerjaan sebagai anggota polis selepas pulang ke negaranya.
+
+Mohamad Siding, yang juga seorang guru, pula merayu agar hukuman diringankan kerana perlu menanggung isteri dan 11 anak termasuk empat masih bersekolah.
+
+Pendakwaan turut dibantu oleh Timbalan Pendakwa Raya Shearil Aizad Murnizam dan Timbalan Pendakwa Raya Muhammad Shahril Haja Mohaideen manakala kesemua tertuduh tidak diwakili peguam. – TVS
+
+
+---
+### Jabatan Perikanan Laut Sarawak sedia laksana FISMA
+
+*2026-12-17 10:59｜TVS*
+
+<div align="center"><img src="https://i3.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-6.38.11-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+KUCHING, 17 Dis: Jabatan Perikanan Laut Sarawak (JPLS) bersedia melaksanakan Aplikasi Sokongan dan Pengurusan Teknologi Maklumat Perikanan (FISMA) bagi meningkatkan kecekapan pengurusan aduan selepas pembangunannya disiapkan lebih awal daripada jadual.
+
+JPLS dalam kenyataan hari ini memaklumkan, pembangunan Modul Aduan MTU menerusi sistem berkenaan dilaksanakan sepenuhnya oleh Unit ICT jabatan itu tanpa membabitkan kos tambahan.
+
+“Pembangunan FISMA berjaya melengkapkan dua fasa utama pengujian, iaitu User Acceptance Testing (UAT) pada 4 hingga 5 November 2026 dan Production Acceptance Testing (PAT) sebelum tarikh sasaran 27 November 2026.
+
+“Malah, sistem berkenaan turut melepasi kesemua 10 semakan keselamatan berdasarkan piawaian OWASP Top 10 ketika pengujian PAT dalam persekitaran produksi,” menurut kenyataan itu.
+
+Status pembangunan sistem berkenaan dibentangkan kepada Pengarah Kanan JPLS, Abdul Rahman Wan Wahab, dalam satu taklimat hari ini.
+
+Taklimat itu turut menyaksikan penyerahan dokumen serahan sistem oleh Pegawai Teknologi Maklumat, Chrysostom Thomas.
+
+Pelaksanaan FISMA dijangka mempercepat tindakan susulan terhadap aduan berkaitan penggunaan MTU oleh vesel perikanan, selain memudahkan pemantauan serta pengurusan rekod aduan.
+
+Sistem berkenaan kini diperakukan bersedia untuk pelaksanaan rasmi selepas selesai menjalani semua fasa pengujian dan pengesahan utama.
+
+
+---
 ### 安华：砂天然气分配政策已定 商业谈判尚待共识
 
 *2026-12-18 07:01｜Siaw Yan*
@@ -413,27 +477,3 @@ Pang berharap lebih banyak pertubuhan bukan kerajaan (NGO), syarikat swasta dan 
 同时，该机构提醒道路使用者，在驾驶时务必提高警惕，尤其是在靠近野生动物栖息地路段，更应谨慎驾驶。
 
 若民众发现受伤野生动物，应立即向砂森林企业机构通报，切勿擅自接触或尝试处理有关动物，以免发生意外或受伤。
-
-
----
-### 旧廉律路恢复通车 收尾工程料月底完成
-
-*2026-12-17 10:21｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-20-2.png&q=75"></div>
-
-（美里17日讯）美里旧廉律路二哩涵洞更换工程已进入收尾阶段，预计于本月底全面竣工，进一步改善当地道路交通状况。
-
-砂交通部长拿督斯里李景胜指出，有关路段已于本月11日恢复通车，目前仅剩部分收尾工程，包括加铺沥青、兴建挡土墙及增设车道。
-
-他说，为尽量减少施工对道路使用者造成的影响，沥青铺设工程可安排在傍晚或夜间交通流量较少时段进行。
-
-“目前，有关路段已恢复通车，不过仍需加铺一层沥青。同时，承包商也将在道路内侧兴建挡土墙，并增设一条车道。工程完成后，上坡及下坡方向将各设有两条车道。”
-
-他表示，承包商将争取在接下来数周内，即今年底之前，完成所有剩余工程。
-
-李景胜今日前往美里旧廉律路二哩巡视涵洞更换工程时，如是表示。
-
-他进一步指出，有关工程早前因涉及砂能源公司的地下电缆迁移问题，导致施工进度受到影响。不过，经过相关单位协调，有关问题目前已顺利解决。
-
-他希望承包商能在预定期限内完成所有工程，进一步提升旧廉律路的通行效率，改善当地交通状况，为道路使用者提供更便利、顺畅的出行环境。

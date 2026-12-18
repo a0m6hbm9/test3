@@ -1,3 +1,63 @@
+### Intangible cultural heritage bears honour for its reps
+
+*2026-12-18 17:52*
+
+added by RTHK
+
+Intangible cultural heritage bears honour for its reps
+
+2026-12-18 HKT 17:52
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882045_2_20261218153319.jpg?w=1200&ssl=1&quality=75" alt="The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of association"></div>
+
+The Chinese Artists Association of Hong Kong has been recognised as the bearer for Cantonese Opera. Photo courtesy of association
+
+The first batch of bearers for items on the Representative List of the Intangible Cultural Heritage of Hong Kong has been named, with 21 individuals and 15 groups recognised across 18 traditions. The items cover a wide range of local performing arts, festivals and traditional craftsmanship. They include Cantonese opera; Hakka Unicorn Dance in Hang Hau in Sai Kung; Quanzhen Temples Taoist Ritual Music; Tai O Dragon Boat Water Parade; Yu Lan Festival of the Hong Kong Chiu Chow Community; Cheung Chau Jiao Festival; the Tai Hang and Pok Fu Lam fire dragon dances; Wong Tai Sin Belief and Customs; the Taoist Ritual Tradition of the Zhengyi School; the Tai Po Night Dragon Boat Parade; and the Yu Lan Festival. Traditional crafts and skills recognised include the Arts of the Guqin, the technique of making Hong Kong cheongsam and Kwan Kwa wedding costumes, the Hong Kong-style milk tea making technique, paper crafting, bamboo theatre building, and Guangcai – the Canton Famille Rose Porcelain making technique. The bearers will be awarded certificates, and the list will be uploaded to the Intangible Cultural Heritage Office's website. The mechanism for recognising bearers was announced in the chief executive's 2024 Policy Address as part of the effort promote the safeguarding and passing on of intangible cultural heritage. Candidates were assessed on their mastery of techniques and the role they played in passing on these traditions – requiring at least 20 years of inheritance and practical experience in Hong Kong. They were also required to be patriotic and demonstrate excellence in both moral integrity and the practice of the items on the Representative List. Judith Ng, head of the Intangible Cultural Heritage Office, said officials took reference from the assessment mechanisms of the country and Guangdong. "Applicants for national intangible cultural heritage bearer have to have more than 25 years of inheritance and practical experience, while Guangdong requires 20 years of experience," she said. "Since Hong Kong and Guangdong have similar traditional cultural customs and social development, we referred to Guangdong's requirements that applicants must accumulate more than 20 years of practical experience." To help the public better understand the bearers and their crafts, the office will film a series of promotional videos in the coming months. Ng said she believed the list would help the bearers gain greater recognition and participate in community events to promote their respective fields. As for the remaining six items on the Representative List that currently have no bearers, including the Tin Hau Festival and Nanyin – the southern tunes, she said some saw no applications, while others did not meet the assessment criteria.
+
+Edited by Tony Sabine
+
+
+---
+### More comprehensive elderly services to arrest declines
+
+*2026-12-18 17:38*
+
+added by RTHK
+
+More comprehensive elderly services to arrest declines
+
+2026-12-18 HKT 17:38
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882047_1_20261218153736.jpg?w=1200&ssl=1&quality=75" alt="The elderly will be screened for cognition, mobility, vision, nutrition and hearing declines as well as urinary problems and psychological health. Photo: RTHK"></div>
+
+The elderly will be screened for cognition, mobility, vision, nutrition and hearing declines as well as urinary problems and psychological health. Photo: RTHK
+
+The Health Bureau will roll out its new elderly wellness services across district health centres from December 30. The services initially target seniors aged 65 to 69 as well as former patients of the Department of Health's elderly health centres who have joined the district health network. The programme covers seven screening domains: cognition, mobility, vision, nutrition, hearing, urinary problems and psychological health. Speaking at a media briefing on Friday, Commissioner for Primary Healthcare Pang Fei-chau said the scheme aims to provide comprehensive, early and all-round care to detect functional declines sooner. "Referencing the WHO's Icope model, we believe that through screening across several major domains ... we can improve their quality of life and physical health status," he said, referring to the World Health Organization's integrated care for older people framework, which is an evidence-based approach to supporting seniors' physical and mental health. The scheme aims to reach 120,000 seniors in its first year of rollout. Under the care model, participants first undergo a health risk assessment at a district health centre nurse clinic, then receive tailored services based on the results. Also speaking at the briefing Wong Yeung-shan, dean of the Jockey Club School of Public Health and Primary Care at Chinese University, said the selected age group represents the "golden time" for early detection and intervention. "Because the physical and mental functions of most seniors are actually still good, though they may have mild decline, if we can detect it early, refer them early, and intervene early, there is the best chance of delaying or even reversing that decline," he said.
+
+Edited by Tony Sabine
+
+
+---
+### Hang Seng Index rises as mainland markets end flat
+
+*2026-12-18 17:24*
+
+added by RTHK
+
+Hang Seng Index rises as mainland markets end flat
+
+2026-12-18 HKT 17:24
+
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882050_1_20261218163918.jpg?w=1200&ssl=1&quality=75" alt="The Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 in Hong Kong on Friday. File photo: RTHK"></div>
+
+The Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 in Hong Kong on Friday. File photo: RTHK
+
+Chinese mainland stocks ended little changed on Friday and were flat for the week, bucking a rally in Asian shares after an overnight tech surge on Wall Street, as a fading policy boost kept investors cautious. In Hong Kong, the benchmark Hang Seng Index ended trading for the day 133 points, or 0.61 percent, up at 22,006 but was down one percent for the week. The tech index inched down one point to 3,552 while the China enterprises index was 42 points, or 0.56 percent, up at 7,514. Up north, the Shanghai Composite Index ended up three points, or 0.1 percent, at 3,619 on turnover of 620.42 billion yuan. The Shenzhen Component Index slipped 90 points, or 0.8 percent, to 10,722 on turnover of 726.21 billion yuan while the ChiNext Index fell 28 points, or 1.2 percent, to 2,338 on turnover of 332.87 billion yuan. The mixed finishes came after US stocks rallied sharply overnight, with technology stocks extending gains for a second straight session, largely on the back of semiconductor stocks, and investors snapped up stocks that were pummelled during a two-month selloff. The mainland's tech-focused Star 50 Index rose up to two percent before paring most of its gains to end 0.3 percent higher. Memory chip giant CXMT climbed 2.1 percent. Earlier reports of potential US-China cooperation in the chip sector, alongside Micron's announcement of a strategic partnership with Apple, helped improve sentiment, said Wu Dilin, a research strategist at Pepperstone. Several other AI-related developments also gave the rebound a fundamental basis, she said. The lift in chip sentiment globally is limited in China. "We remain neutral on Chinese equities at the index level for 2027 and continue to prefer A-shares over offshore," Morgan Stanley analysts said. The December Politburo meeting and the Central Economic Work Conference had reinforced capital-market stabilisation as an explicit policy priority, reaffirming their view that the A-share cycle trough was largely behind, they said. However, the initial sentiment boost has largely faded, and measured fiscal support is unlikely to drive a broad-based earnings recovery, the analysts said. In Tokyo, the Nikkei ended 716 points, or 1.2 percent, up at 60,482, with chip-equipment maker Advantest climbing almost five percent higher. In Seoul, the Kospi ended three points, or 0.06 percent, lower at 5,150 for the day but up 1.7 percent for the week, with chipmaker Samsung Electronics slipping 0.5 percent while peer SK Hynix inched up 0.08 percent. The benchmark is up 1.7 percent for the week. (Agencies)
+
+Edited by Tony Sabine
+
+
+---
 ### IShowSpeed surpasses 64m subscribers in HK
 
 *2026-12-18 16:52*
@@ -8,7 +68,7 @@ IShowSpeed surpasses 64m subscribers in HK
 
 2026-12-18 HKT 16:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882055_1_20261218163833.jpg&q=75" alt="IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream"></div>
+<div align="center"><img src="https://i3.wp.com/newsstatic.rthk.hk/images/mfile_1882055_1_20261218163833.jpg?w=1200&ssl=1&quality=75" alt="IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream"></div>
 
 IShowSpeed is visiting Hong Kong as part of his second Asian tour. Freeze frame courtesy of his livestream
 
@@ -1943,59 +2003,3 @@ Warner Cheuk calls for better cybersecurity awareness
 Warner Cheuk says authorities had received over 650 applications for AI-powered cybersecurity scans. File photo: RTHK
 
 Deputy Chief Secretary Warner Cheuk on Tuesday urged data users to raise awareness on safeguarding cybersecurity and enhance their systems to prevent attacks. Cheuk made the call at a joint meeting of the Legislative Council's Panel on Information Technology and Broadcasting and Panel on Security. Cheuk said over the past two months, hackers had been using agentic AI technologies to conduct round-the-clock scanning to look for system vulnerabilities of enterprises and organisations, and steal their customers' data. The city's privacy watchdog received 345 data breach notifications in the first 11 months of this year – a 53 percent increase compared with the same period in 2025, he said. Cheuk said not enough is being done to protect people's personal data. "In recent months, police found that some incidents happened because data users – which are enterprises and organisations – were not doing enough in terms of how they store personal data," he said. "What we are saying is that these were not some high-tech, cutting-edge attacks. Data users basically failed to carry out some basic maintenance." He also called on data users to review whether the data they collect was necessary, and how they could better protect it. Cheuk said the government had rolled out 18 measures to enhance cybersecurity, including offering free one-off AI-powered scans for small and medium enterprises as well as non-governmental organisations. As of Monday, the Hong Kong Computer Emergency Response Team Coordination Centre had received more than 650 applications for such scans, he said. Cheuk added that the centre is expected to offer the AI scans for some 3,000 institutions within three months.
-
-
----
-### HK to welcome 2027 with largest-ever fireworks display
-
-*2026-12-15 16:11*
-
-added by RTHK
-
-HK to welcome 2027 with largest-ever fireworks display
-
-2026-12-15 HKT 16:11
-
-The Hong Kong Tourism Board will usher in 2027 with its largest-ever New Year’s Eve fireworks display over Victoria Harbour. The 15-minute show will feature more than 50,000 fireworks across 1.3 kilometres of the harbour, along with a debut robot dance performance and multi-platform live broadcasts. According to the board, the expanded display will be fired from 23 vessels – including additional firing barges and multiple pontoons – arranged in a front-and-rear, double-layer layout. Large high-altitude shells, mid-altitude patterned fireworks, low-altitude fan-shaped bursts and water-surface fireworks will bloom tier by tier over the harbour, set to a newly arranged soundtrack by music producer Chiu Tsang-hei. The display will also highlight “Only in Hong Kong” elements, including Bauhinia fireworks symbolising prosperity and vitality and a debut “Peacock in Full Glory” effect, in which blue and green fireworks unfold in a fan shape. Butterfly-patterned fireworks representing renewal and hope, jellyfish-patterned fireworks and multicoloured bursts will also light up the sky. In addition to the harbour show, countdown light displays will be held at Statue Square in Central and on the façade of the Hong Kong Cultural Centre, while a giant countdown clock will appear on the façade of the Hong Kong Convention and Exhibition Centre. The countdown will be broadcast live on RTHK TV 31 and other channels, and livestreamed on the HKTB’s website, Facebook page and YouTube channel. Board chairman Peter Lam said the countdown is the end-of-year event that locals and visitors most look forward to. “By combining fireworks, music, lighting and technology, we hope to showcase Hong Kong as a place where East meets West and creativity flourishes,” he said. The board has eight recommended viewing locations on both sides of Victoria Harbour: West Kowloon Cultural District, Hong Kong Cultural Centre piazza, Avenue of Stars, Tsim Sha Tsui promenade, Central Harbourfront, Golden Bauhinia Square, Wan Chai Temporary Promenade and the East Coast Park Precinct.
-
-Edited by Tony Sabine
-
-
----
-### Hundreds of flights axed as winter bites in China
-
-*2026-12-15 15:50｜Robert Yeap*
-
-added by RTHK
-
-Hundreds of flights axed as winter bites in China
-
-2026-12-15 HKT 15:50
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881609_1_20261215153935.jpg&q=75" alt="A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters"></div>
-
-A boy gets a kick out of snowy conditions in Beijing. File photo: Reuters
-
-Freezing rain, blizzards, strong winds and plunging temperatures have brought parts of central and eastern China to a halt, forcing hundreds of flight cancellations and closing schools, tourist attractions, railways and highways, local authorities said on Tuesday. That came as the National Meteorological Centre issued alerts for freezing conditions, blizzards and low temperatures. It said parts of Hubei, Hunan and Anhui provinces could see exceptionally heavy snowfall, with precipitation up to 29 millimetres and snow more than 15 cm deep in some locations Heavy snow has already blanketed parts of Shaanxi, Henan, Hubei and Anhui provinces, with some areas expected to experience three to four days of snow in a row – which state media called rare for mid-December Along the middle and lower reaches of the Yangtze River, local authorities have suspended classes and halted rail services. Airports including Wuhan's have reported significant flight cancellations and delays. The China Weather Network warned that a second wave of snow and ice would hit the region from Thursday to Sunday. (Reuters)
-
-Edited by Tony Sabine
-
-
----
-### 'Strait of Hormuz remains perilous for shipping'
-
-*2026-12-15 15:24*
-
-added by RTHK
-
-'Strait of Hormuz remains perilous for shipping'
-
-2026-12-15 HKT 15:24
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1881599_1_20261215152431.jpg&q=75" alt="John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK"></div>
-
-John Denholm (third left) says the Strait of Hormuz has become more dangerous than it was during the summer. Photo: RTHK
-
-The number of incidents affecting ships along the Strait of Hormuz has increased despite the recent ease of overall tensions in the Middle East, according to the International Chamber of Shipping (ICS). ICS chairman John Denholm on Tuesday said the situation for traffic through the Bab el-Mandeb – the strait at the mouth of the Red Rea – had improved, even though the Hormuz strait had become more dangerous than it had been during the summer. "Against that, Bab el-Mandeb has really opened up. I think unless you’re one of the nationalities that the Houthis are targeting, it’s pretty safe for you to go through Bab el-Mandeb, and we are seeing a huge amount of increased traffic going through the Suez Canal again, which is effectively that artery returning to normality,” he said. “I think Hormuz hasn’t become easier, but actually Bab el-Mandeb has become easier. That has a huge impact on reducing the amount of tonne miles [that ships need to sail] and increasing the efficiency of shipping.” He expressed hope there would be a peaceful resolution to the war that broke out in February, when US and Israeli forces attacked Iran, adding that the conflict has put sea farers and the marine environment at risk. Separately, Denholm expects Hong Kong to take on a new role in leading the green revolution and decarbonisation within the shipping sector due to its ability to supply green fuel to vessels. It comes as the government is working to turn the city into a high-quality green maritime fuel bunkering and trading centre. It aims to establish five green shipping and energy corridors by 2030 as unveiled in its inaugural five-year plan. “Availability of fuels is one of the big impediments to decarbonisation,” Denholm said. “Through China’s development of hydrogen, in bulk and in volume, Hong Kong is going to be one of the few places, one of the leaders in producing modern green fuels, and that is therefore going to be central to the revolution in decarbonisation.” He described the SAR as "strategically, ideally placed on the mouth of a great river with a great seaport on the main trade route", which will go from strength to strength under the government's support for the shipping sector.
-
-Edited by Tony Sabine

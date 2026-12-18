@@ -1994,11 +1994,11 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUIcQ_165sp2TqMgc_nczKu0FdaVLAKdl3t5UQFue-cXJQ%2Fbia-ck-2.png.webp&q=75"></div>
 
-2026年12月18日星期五 09:04
+2026年12月10日星期四 10:56
 
-“500个昼夜行动””第二阶段2027年目标任务【图表新闻】
+越南外汇和黄金市场的相关信息【图表新闻】
 
-2027年，越南将继续开展烈士遗骸搜寻和归集工作，完成已实施排雷作业区域的烈士遗骸搜寻和归集任务，并加快烈士遗骸样本DNA鉴定进度。
+2026年12月10日上午，越南国家银行所公布的越盾对美元的中心汇率为25692。
 
 標籤：证劵市场、证劵交易所、VN-Index、HNX-Index、'证劵市场、HNX-Index'
 

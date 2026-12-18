@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-18T08:57:06.116000+00:00</updated>
+  <updated>2026-12-18T09:58:49.925000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,27 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/cofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/y5ha5jdh1p7c</id>
+    <title>💌 有好康當然要揪你！</title>
+    <updated>2026-12-18T09:58:49.925000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>💌 有好康當然要揪你！
+</p>
+<p>送你一份好運邀請函✨
+</p>
+<p>一起玩「愛・Sharing 好運刮刮樂」！
+</p>
+<p>🎁 多重品牌好禮等你刮，快來試試手氣！
+</p>
+<p>點擊邀請，一起迎好運！🍀
+</p>]]></content>
+    <link href="https://cofacts.tw/article/y5ha5jdh1p7c"/>
+    <summary>💌 有好康當然要揪你！</summary>
+    <published>2026-12-18T09:58:49.925000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/1kk4lvemcvtw</id>
     <title>白內障！白內障！不要開刀了！最大的後遺症沒有眼淚！</title>
@@ -2850,46 +2871,5 @@
     <link href="https://cofacts.tw/article/XTnVgaIBEY7yIwhpdsFy"/>
     <summary>親愛的臺灣鄉親注意!</summary>
     <published>2026-12-17T02:29:40.063000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/749h8i3nhm49</id>
-    <title>這則訊息把數據、因果推論和未來預測混在一起，閱讀時可特別留意</title>
-    <updated>2026-12-17T02:03:26.569000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>這則訊息把數據、因果推論和未來預測混在一起，閱讀時可特別留意：
-</p>
-<p>1.「最近短短六周.台股加權指數從歷史高點回落近三成」
-</p>
-<p>文中沒有交代高點日期、比較的起訖日或指數點位，也沒有提供資料來源。「最近」會隨轉傳時間改變，不能只憑這句話確認跌幅。
-</p>
-<p>2.「這一波崩跌……是三種因素同時引爆」
-</p>
-<p>估值、槓桿和產業集中可能是分析市場的角度，但文中沒有提出足夠資料，證明這三者就是下跌的原因，或各自造成多大影響。應把它視為作者的解讀，不是已證實的結論。
-</p>
-<p>3.「輝達财報成長百分之一0三指數同步上調.隔日股價卻下跌百分之二.點八九」
-</p>
-<p>這段沒有說明「成長百分之一0三」指的是營收、獲利還是其他項目，也沒說明比較期間、「指數」為何或財報日期。即使數字正確，單憑隔日股價下跌，也不足以證明整體市場正在「價值重估」。
-</p>
-<p>4.「十六日當天融資餘額單日大減121億元」
-</p>
-<p>文中沒有說明是哪個月的十六日，也沒有提供資料來源。融資餘額減少，不必然代表全部都是因追繳而被迫賣出；作者進一步說是「去槓桿螺旋」和「連鎖賣壓」，還需要其他證據支持。
-</p>
-<p>5.「台積電一檔股票占大盤權重逾四成」
-</p>
-<p>這項比例需要確認計算日期和資料來源。即使權重確實很高，也只能顯示其對指數影響較大，不能直接證明「全盤就無處可躲」；不同股票和產業的表現仍可能不同。
-</p>
-<p>6.「金管會限空令……可以減緩跌勢……效果有限」
-</p>
-<p>文中沒有交代所稱限空措施的內容、實施期間或依據。「可以減緩跌勢」及「效果有限」都是對政策效果的判斷，不能當成已驗證的事實。
-</p>
-<p>7.「AI資本支出能否轉化回報」、「美國收緊出口管制或是.晶片龍頭高層異動」
-</p>
-<p>這些是值得關注的未來風險，但訊息並未說明具體事件或證據。要區分「可能發生」與「已經發生」，也不宜因這則訊息的憂慮語氣，就直接作出投資決定。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/749h8i3nhm49"/>
-    <summary>這則訊息把數據、因果推論和未來預測混在一起，閱讀時可特別留意：</summary>
-    <published>2026-12-17T02:03:26.569000+00:00</published>
   </entry>
 </feed>

@@ -38,8 +38,6 @@ România Internațional
 
 罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/img-6529.jpg" alt="春节快乐！"></div><p align="center"><em>春节快乐！</em></p>
-
 România Internațional
 
 
@@ -209,8 +207,6 @@ Su Yan (苏燕) , 09.11.2019, 11:22
 *2019-10-18 11:16｜Serban Toader (谢芦宾)*
 
 星期四是在锡比乌市举行的第26届题为《阿斯特拉》国际纪录片电影节（AFF）的第五天，该电影节于10月19日授予奖项，20日星期日闭幕。来自国内外的纪录片制片人跟专家参加本届电影节。共有数百个活动将在锡比乌古城里的9个放映厅举行。
-
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/confucian-dream-2.jpeg" alt="《阿斯特拉》国际纪录片电影节（AFF）的第五天"></div><p align="center"><em>《阿斯特拉》国际纪录片电影节（AFF）的第五天</em></p>
 
 Serban Toader (谢芦宾) , 18.10.2019, 14:16
 
@@ -960,6 +956,24 @@ Irina Ivașcu （逸雪） , 11.11.2026, 12:36
 
 
 ---
+### 2026年12月18日：罗马尼亚经常账户赤字扩大
+
+*2026-12-18 10:00｜Bogdan Matei, Irina Ivașcu （逸雪）*
+
+Bogdan Matei 和 Irina Ivașcu （逸雪） , 18.12.2026, 12:00
+
+罗马尼亚国家银行公布的数据显示，今年前10个月，罗马尼亚经常账户赤字，即对外经济往来中支出超过收入的差额，接近260亿欧元，比2025年同期增加了10亿欧元。赤字扩大主要源于货物贸易逆差的增加。服务贸易顺差虽然有所扩大，尤其是在运输、信息技术和通信领域，但仍不足以抵消货物贸易逆差的增幅。与此同时，外国对罗马尼亚的直接投资同比下降了28%以上。今年以来，罗马尼亚公共和私营部门的外债总额增加了约65亿欧元，已超过2370亿欧元。
+
+罗马尼亚央行专家提醒人们关注公共债务不断增加和经常账户赤字持续扩大的问题，并指出，尽管罗马尼亚一直在努力削减财政赤字，其主权信用评级仍处于投资级的最低一档。此外，央行还列出了三项中等程度的风险，分别是金融和银行领域立法缺乏可预见性、居民和企业偿还贷款面临的困难，以及人工智能的发展所加剧的网络安全威胁。央行在一份报告中还指出，随着乌克兰战争持续，黑海安全事件日益频繁，给原油供应和运输增添了新的风险，运输和海运保险费用也可能随之上涨。
+
+经济专家解释说，经常账户出现赤字，意味着一个国家的国内支出超过国内产出。造成这种情况的因素很多，包括消费水平、投资、汇率以及出口产品在国际市场上的竞争力等。控制经常账户赤字对维护经济稳定至关重要，因为长期的经常账户赤字可能导致本国货币贬值。
+
+今年夏季，国际信用评级机构标准普尔认为，在中东欧各国中，罗马尼亚经济最为脆弱。该机构还警告说，欧盟就2028年至2034年多年期预算进行的谈判，可能导致中东欧各国今后获得的欧盟资金减少。分析人士指出，要缩小经常账户赤字，罗马尼亚首先需要大幅提高国内生产满足本国市场需求的能力，或大幅扩大具有比较优势的产品的出口，当然也可以同时从这两方面着手。
+
+注意：本文版权仅属罗马尼亚国际广播电台所有，并受国家版权法保护。任何复制，引用及转载需得本电台同意，并不得超过500字，且须在文后注明文本出处及链接网页。
+
+
+---
 ### 2026年12月17日：从东翼到大西洋沿岸
 
 *2026-12-17 10:00｜Radio România Internațional*
@@ -1048,7 +1062,7 @@ Nora Zainea（小玉） , 11.12.2026, 17:02
 
 罗马尼亚外交部长丹·内库勒耶斯库表示，罗马尼亚与美国的战略伙伴关系至关重要，“稳固的跨大西洋关系比以往任何时候都更加重要”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Fdan-neculaescu-si-marco-rubio-foto-fb-dan-neculaescu_16x9.jpg&q=75" alt="(Dan Neculăescu"></div><p align="center"><em>(Dan Neculăescu</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/12/dan-neculaescu-si-marco-rubio-foto-fb-dan-neculaescu_16x9.jpg?w=1200&ssl=1&quality=75" alt="(Dan Neculăescu"></div><p align="center"><em>(Dan Neculăescu</em></p>
 
 Irina Ivașcu （逸雪） , 09.12.2026, 11:58
 
@@ -1100,7 +1114,7 @@ Serban Toader (谢芦宾) , 04.12.2026, 17:00
 
 星期三的开幕式上，罗马尼亚总理卢卡 · 尼库列斯库和文化部长伊娅娜 · 乔坎出席了活动。这是罗马尼亚历史最悠久的图书博览会，由罗马尼亚广播公司主办。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Ffjord-afis_16x9.jpg&q=75" alt="Filmul „Fjord”, regizat de Cristian Mungiu"></div><p align="center"><em>Filmul „Fjord”, regizat de Cristian Mungiu</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/12/fjord-afis_16x9.jpg?w=1200&ssl=1&quality=75" alt="Filmul „Fjord”, regizat de Cristian Mungiu"></div><p align="center"><em>Filmul „Fjord”, regizat de Cristian Mungiu</em></p>
 
 由罗马尼亚导演克里斯蒂安·蒙久执导的电影《峡湾》，近日又获得了多个美国电影奖项的提名，包括2027年独立精神奖、阿斯特拉电影奖，以及2026年堪萨斯城影评人协会奖。
 
@@ -1116,7 +1130,7 @@ Serban Toader (谢芦宾) , 04.12.2026, 17:00
 
 Serban Toader (谢芦宾) , 04.12.2026, 16:57
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F04%2Fpod-giurgiu-ruse-foto-politia-de-frontiera.jpg&q=75" alt="Podul Prieteniei Giurgiu – Ruse"></div><p align="center"><em>Podul Prieteniei Giurgiu – Ruse</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/04/pod-giurgiu-ruse-foto-politia-de-frontiera.jpg?w=1200&ssl=1&quality=75" alt="Podul Prieteniei Giurgiu – Ruse"></div><p align="center"><em>Podul Prieteniei Giurgiu – Ruse</em></p>
 
 罗马尼亚和保加利亚决定加强在黑海地区的合作。
 
@@ -1180,7 +1194,7 @@ Radio România Internațional , 03.12.2026, 12:11
 
 布加勒斯特将设立国防、安全与韧性银行南翼区域办事处。这家新成立的国际金融机构将支持战略领域的投资。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F11%2Falexandru-nazare-foto-gov-ro_16x9.jpg&q=75" alt="Alexandru Nazare"></div><p align="center"><em>Alexandru Nazare</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/11/alexandru-nazare-foto-gov-ro_16x9.jpg?w=1200&ssl=1&quality=75" alt="Alexandru Nazare"></div><p align="center"><em>Alexandru Nazare</em></p>
 
 Daniela Budu 和 Irina Ivașcu （逸雪） , 02.12.2026, 10:18
 
@@ -1220,7 +1234,7 @@ Irina Ivașcu （逸雪） , 26.11.2026, 11:59
 
 罗马尼亚与亚美尼亚周二在布加勒斯特签署有关建立战略伙伴关系的联合声明，标志着两国关系迈入新阶段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F11%2FNicusor-Dan-si-Nikol-Pashinyan-foto-presidency.jpg&q=75" alt="Președintele României, Nicușor Dan, (în partea dreaptă a pozei) cu Prim-ministrul Republicii Armenia, Nikol Pashinyan. Foto: presidency.ro."></div><p align="center"><em>Președintele României, Nicușor Dan, (în partea dreaptă a pozei) cu Prim-ministrul Republicii Armenia, Nikol Pashinyan. Foto: presidency.ro.</em></p>
+<div align="center"><img src="https://i3.wp.com/www.rri.ro/wp-content/uploads/2026/11/Nicusor-Dan-si-Nikol-Pashinyan-foto-presidency.jpg?w=1200&ssl=1&quality=75" alt="Președintele României, Nicușor Dan, (în partea dreaptă a pozei) cu Prim-ministrul Republicii Armenia, Nikol Pashinyan. Foto: presidency.ro."></div><p align="center"><em>Președintele României, Nicușor Dan, (în partea dreaptă a pozei) cu Prim-ministrul Republicii Armenia, Nikol Pashinyan. Foto: presidency.ro.</em></p>
 
 Corina Cristea 和 Irina Ivașcu （逸雪） , 25.11.2026, 11:59
 
@@ -1255,18 +1269,6 @@ Roxana Ribu (洛河) , 24.11.2026, 13:22
 欧盟扩大事务专员玛尔塔·科斯在论坛开幕式上强调说，各国总统、总理和部长们的出席向世界发出了强烈的信号， 即欧盟政治重心考虑扩大。科斯认为，这与上世纪90年代和本世纪初的情况有很多相似之处，当时13个新成员国的加入是欧洲对冷战结束的回应。她赞扬了扩大进程的步伐，并表示：今年我们取得的成就超过了过去25年来的任何一年。然而，科斯也警告说，地缘政治环境竞争更加激烈，面对着正试图逆转欧洲一体化进程的像俄罗斯那样的对手。
 
 芬兰总统亚历山大·斯图布则认为，欧盟扩大并非技术性举措，而是战略选择。斯图布指出，实力也意味着规模，并呼吁设想到2040年拥有40个成员国的欧盟。
-
-
----
-### 2026年11月23日：面向罗马尼亚投资者的公共资金
-
-*2026-11-23 16:19｜Xuebin Burican (学斌)*
-
-财政部长宣布国家吸引私人投资进入罗马尼亚经济的新机制，以支持企业发展和扩张。财政部长亚历山德鲁·纳扎雷表示：“改变罗马尼亚的发展模式需要更多资金支持那些能够成长、创新并进军国际市场的企业。我们正与投资者共同制定机制，利用公共资源吸引私人融资进入经济领域。” 此番表态正值罗马尼亚必须削减预算赤字、限制公共支出并维持投资者信心之际，政府部门正努力寻找能够使国家资金发挥更大经济效益的解决方案。纳扎雷部长近期宣布的一项举措是利用公共资金吸引私人资本投资罗马尼亚企业。该举措是在与私募股权和风险投资基金经理会面后宣布的，其理念是国家不应再仅仅是项目的直接融资方，而应成为促成更多私人资源投入的合作伙伴。财政部长指出，对于研发新技术或计划进行重大扩张的公司而言，银行信贷并非总能满足所有需求，资本投资是对银行融资的补充。此前，许多希望扩大业务、提高产量、研发新技术或进军国际市场的罗马尼亚公司主要依赖银行贷款，但对于规模较大的投资而言，银行贷款并非总是最佳选择，因为其回收期较长且风险较高。因此，这些公司面临着巨大的风险。在此背景下，财政部正致力于巩固投资与发展银行（IDB），该机构将在新的融资架构中发挥重要作用。据部长介绍，IDB的资本已通过国家农村发展基金（PNRR）获得来自欧洲基金的2.5亿欧元补充，以增强其支持经济发展的能力。另一个具有巨大潜力的工具是RoBOOST，这是一个与欧洲投资基金（EIF）合作设立的基金中基金，旨在调动公共、私人和机构资源，将资金投入到投资于企业的基金中。亚历山德鲁·纳扎雷解释说，国家参与的目标是吸引其他投资者，增加企业可获得的资本规模。他指出，罗马尼亚需要切实有效的机制，包括明确的规则、专业的管理和严格的风险评估。他还表示，将继续与美洲开发银行、罗马尼亚金融监管局（ASF）和行业代表进行技术层面的讨论。这位部长还提到，必须为未来几年做好融资准备，因为目前的资金主要用于投资企业，但为下一代资金​​筹集资源的工作必须尽早启动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F11%2FReuniune-dedicata-Strategiei-nationale-pentru-prevenirea-si-combaterea-antisemitismului-foto-www.gov_.ro_.jpg&q=75" alt="Reuniune dedicată Strategiei naţionale pentru prevenirea şi combaterea antisemitismului (foto www.gov.ro)"></div><p align="center"><em>Reuniune dedicată Strategiei naţionale pentru prevenirea şi combaterea antisemitismului (foto www.gov.ro)</em></p>
-
-Xuebin Burican (学斌) , 23.11.2026, 18:19
 
 
 ---

@@ -1,3 +1,161 @@
+### 81岁老妇逝世 警方发文告寻死者家属
+
+*2026-12-18 17:12｜8world*
+
+一名81岁老妇去世，警方正在寻找死者的亲属。警方今天（18日）发文告表示，81岁的Lim Sim Hee生前住在实龙岗北1道第125座组屋。她在这个月3日去世。警方呼吁知情人士拨打警方热线1800 255 0000，或通过网站www.police.gov.sg/i-witness提供线索。所有资料将严格保密。
+
+摘要：一名81岁老妇12月3日去世，警方发文告寻找死者的亲属。
+
+老妇Lim Sim Hee曾住在实龙岗北1道第125座组屋。
+
+知情人士可拨打警方热线1800 255 0000或通过警方网站提供线索，所有资料将严格保密。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/lim_sim_hee_0.jpg?w=1200&ssl=1&quality=75" alt="81岁的Lim Sim Hee12月3日去世，她生前曾住在实龙岗北1道第125座组屋。（图：新加坡警察部队）"></div>
+
+81岁的Lim Sim Hee12月3日去世，她生前曾住在实龙岗北1道第125座组屋。（图：新加坡警察部队）
+
+一名81岁老妇去世，警方正在寻找死者的亲属。
+
+警方今天（18日）发文告表示，81岁的Lim Sim Hee生前住在实龙岗北1道第125座组屋。她在这个月3日去世。
+
+警方呼吁知情人士拨打警方热线1800 255 0000，或通过网站www.police.gov.sg/i-witness提供线索。所有资料将严格保密。
+
+singapore police force
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
+標籤：警方、寻亲、next of kin、appeal、新加坡警察部队、singapore police force
+
+
+---
+### 美国福特召回逾34万辆野马汽车 前排乘客安全气囊存缺陷
+
+*2026-12-18 17:18｜8world*
+
+摘要：福特将在美国召回逾34万3122辆2018年至2023年生产的野马汽车。
+
+前排乘客安全气囊盖板可能无法按设计打开，影响安全气囊弹出并增加受伤风险。
+
+福特已接到1起相关受伤报告，正制定修复方案；另召回1262辆2018年野马处理停车挡警示缺陷。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_171832.png?w=1200&ssl=1&quality=75" alt="野马汽车。（图：路透社）"></div><p align="center"><em>野马汽车。（图：路透社）</em></p>
+
+美国汽车制造商福特（Ford Motor）将在国内召回超过34万3122辆野马（Mustang）汽车，原因是前排乘客安全气囊存在弹出缺陷。
+
+《路透社》报道，被召回的是在2018年和2023年之间生产的野马汽车。
+
+美国国家公路交通安全管理局（NHTSA）指出，这些汽车在发生碰撞，导致前排乘客安全气囊弹出时，仪表板上的安全气囊盖板可能无法按照设计要求，沿预设撕裂线打开。
+
+这个缺陷可能影响安全气囊正常弹出，增加乘客受伤的风险。
+
+福特已接到一起同有关缺陷相关的受伤报告，目前正在制定修复方案。
+
+福特也将另外召回1262辆2018年生产的野马汽车。这些汽车在未推入停车挡时，可能无法发出声音警示，导致司机在未启用停车制动器的情况下离开车辆，增加车辆意外移动的风险。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
+標籤：福特、Ford Motor Company、野马、Mustang、安全气囊、airbags
+
+
+---
+### Instarem1月底结束消费者业务 Amaze卡服务也将停止
+
+*2026-12-18 17:47｜8world*
+
+摘要：提供国际转账和多元货币电子钱包服务的Instarem宣布，将在明年1月31日结束消费者业务，包括汇款和Amaze卡服务。
+
+公司说，客户的账户余额将在明年1月底前全数退还，公司不会收取任何费用，尚未使用的积分也将折算成现金退还。
+
+公司证实早前的服务中断涉及网络安全事件，但强调客户资金和个人资料未受影响，总裁也就沟通不足向客户致歉。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="跨境支付平台Instarem及旗下amaze多币种支付卡。（图：Instagram/Instarem）"></div>
+
+跨境支付平台Instarem及旗下amaze多币种支付卡。（图：Instagram/Instarem）
+
+提供国际转账和多元货币电子钱包服务的Instarem宣布，将在明年1月31日结束消费者业务，包括汇款和Amaze卡服务。
+
+客户的账户余额将在明年1月底前全数退还，公司不会收取任何费用，尚未使用的积分也将折算成现金退还。
+
+Instarem的母公司Nium创办人兼总裁Prajit Nanu今天（18日）在官网发表公开信说，公司早在今年较早时候就已着手评估是否关闭Instarem消费者业务，作为业务战略检讨的一部分。
+
+“这项决定使我们能够将技术、资本和人才集中投入到我们认为能够产生最大长期影响的地方。因此，我们决定继续推进关闭计划。”
+
+公司未来将专注于为全球企业提供支付基础设施服务。Instarem的中小企业客户则将转用Nium的企业服务平台。
+
+另外，Prajit Nanu也透露，公司安全团队在本月2日发现Instarem系统出现异常活动，随后确认与一起网络安全事件有关。
+
+作为预防措施，公司暂停汇款和Amaze卡服务，并解除所有原先绑定的支付卡。
+
+他强调，客户的资金和个人资料并未受到影响，公司至今也未接获客户通报任何因这起事件引发的未经授权交易。
+
+公司将继续深入调查事件的根本原因，评估哪些安全管控措施有待加强，并采取必要的补救措施。调查结果将呈交新加坡金融管理局。他也就公司在沟通方面的不足向客户致歉。
+
+公司已从这个月8日起通过PayNow退还客户Amaze电子钱包内的余额，至今已有近3万名客户收到退款。
+
+公司也已着手为因服务中断而未能完成汇款交易的客户办理退款。
+
+即日起，客户可更新Instarem应用程序，查阅过去12个月的交易记录、电子钱包余额和账单，直至明年1月31日。
+
+有疑问的客户可电邮customerservice@instarem.com。客服渠道将在公司结束Instarem个人客户业务后继续开放，直到公司全面履行对客户的义务为止。
+
+標籤：InstaReM、Amaze、电子钱包、退款、网络安全
+
+
+---
+### 榜鹅海岸站首设三角钢琴 盼借用音乐拉近彼此距离
+
+*2026-12-18 17:34｜8world*
+
+摘要：榜鹅海岸地铁站增设三角钢琴，是新捷运在Share the Joy of Music计划下推出的首架三角钢琴。
+
+副总理颜金勇为钢琴主持启用仪式，希望通过音乐促进居民交流，加强社区联系。
+
+新捷运也举办科技展览，展示人工智能虚拟助手及协助视障搭客出行的导航工具。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/piano_at_pungool.jpeg?w=1200&ssl=1&quality=75" alt="艺术家为观众带来不一样的视听体验。（图：Facebook/新捷运）"></div>
+
+艺术家为观众带来不一样的视听体验。（图：Facebook/新捷运）
+
+榜鹅海岸地铁站迎来一台钢琴，而且不是普通钢琴，而是一台气派非凡的三角钢琴，让搭客有机会一展琴艺，也希望通过音乐拉近居民之间的距离。 这台二手钢琴是新捷运在Share the Joy of Music计划下推出的首台三角钢琴。也是榜鹅集选区议员的副总理兼能源、贸易及工业部部长 (贸易）颜金勇日前为钢琴主持启用仪式。 颜金勇今天（18日）在Facebook分享当天活动的视频，并表示：“这个新设施为居民提供另一个聚集和交流的场所，也有助于通过这些不经意的相遇，加强社区联系。”
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/commuters_play_piano.jpg?w=1200&ssl=1&quality=75" alt="公众弹琴献唱，通过音乐交流。（图：Facebook/新捷运）"></div>
+
+公众弹琴献唱，通过音乐交流。（图：Facebook/新捷运）
+
+启用仪式当天，除了钢琴演奏，也有艺术家运用扩展现实（XR）技术，将数码艺术融入现场演奏，为观众带来不一样的视听体验。现场也有公众弹琴献唱，通过音乐交流。 新捷运也在Facebook贴文说，这台二手钢琴将在社区“开启新的篇章”，并希望通过音乐，让每天擦肩而过的搭客有更多机会交流。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/exhibition.jpeg?w=1200&ssl=1&quality=75" alt="新捷运举办的Commute with Tech展览。"></div>
+
+新捷运举办的Commute with Tech展览。
+
+配合榜鹅数码园区开幕及榜鹅海岸数码村成立一周年，新捷运也举办Commute with Tech展览，展示如何利用科技改善搭客的日常出行体验。
+
+展出的科技包括人工智能虚拟助手AIVA和SiLViA，以及协助视障搭客独立出行的导航工具Waymap-SG。
+
+颜金勇也参观了展览，并表示期待部分科技方案未来能够落实。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
+標籤：榜鹅海岸、Punggol Coast、颜金勇、Gan Kim Yong、SBS、新捷运
+
+
+---
 ### 试图带动机上乘客齐喊BTS成员名字 印度女子举动引议
 
 *2026-12-18 16:48｜8world*
@@ -34,7 +192,7 @@
 
 也有网民表示，并不是所有的乘客都是粉丝，他们不该被要求参与其中。其中一名自称是粉丝的网民表示：“作为ARMY，我们还是别这么做了吧。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3D4LFWppyb&q=75" alt="马国巫统重申支持团结政府直到国会解散 否认曾讨论退出"></div><p align="center"><em>马国巫统重申支持团结政府直到国会解散 否认曾讨论退出</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：BTS 防弹少年团、BTS、粉丝
 
@@ -68,9 +226,7 @@
 
 旺沙玛朱警区主任安纳斯助理总监证实，警方已逮捕四名嫌犯，并援引刑事法典第条文（蓄意伤人）及第条文（刑事恐吓）调查，另有涉案者仍在追查中。
 
-马国巫统重申支持团结政府直到国会解散 否认曾讨论退出
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3D4LFWppyb&q=75" alt="马国巫统重申支持团结政府直到国会解散 否认曾讨论退出"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：殴打、beaten up、夜店、娱乐场所、围殴、抢走
 
@@ -106,9 +262,7 @@
 
 高通股价今年以来累计下跌大约1.78%。
 
-马国巫统重申支持团结政府直到国会解散 否认曾讨论退出
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3D4LFWppyb&q=75" alt="马国巫统重申支持团结政府直到国会解散 否认曾讨论退出"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：高通、qualcomm、裁员、job cuts
 
@@ -154,7 +308,9 @@
 
 英国国家网络安全中心负责人认为，长远而言，人工智能有望提升网络安全防御能力，但未来一段时间仍将面临严峻挑战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3D4LFWppyb&q=75" alt="马国巫统重申支持团结政府直到国会解散 否认曾讨论退出"></div><p align="center"><em>马国巫统重申支持团结政府直到国会解散 否认曾讨论退出</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：AI 人工智能、黑客入侵、Internet、网络安全、漏洞
 
@@ -189,6 +345,8 @@
 巫统星期二（15日）召开最高理事会会议后，引发外界揣测巫统可能撤回对安华政府的支持。不过，莫哈末哈山否认会议讨论此事。
 
 近期确实有人企图推翻政府，但因没有获得多数议员支持，最终没有得逞。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：UMNO、巫统、团结政府
 
@@ -226,6 +384,8 @@
 
 另外有两个东南亚国家的菜肴，也在这百大榜单内，它们分别排在第77位的柬埔寨菜，以及第91位的文莱菜。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
 標籤：美食榜单、TasteAtlas、印度煎饼、海南鸡饭、炒粿条
 
 
@@ -258,6 +418,8 @@
 
 据早前统计，自美国总统特朗普展开第二个任期以来，美军以打击拉丁美洲贩毒集团为由，多次袭击加勒比海和东太平洋海域的船只，至今已造成超过200人死亡。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
 標籤：美军、加勒比海、美国南方司令部、毒品走私
 
 
@@ -280,7 +442,9 @@
 
 六家本地旅行社因为没有按规定，提交经审计的财务报表或年度业务资料申报表，被暂停旅行社执照。旅游局表示，在暂停业务期间，这六家旅行社不得接受任何新的旅游订单，但仍须履行对现有客户的义务。 旅游局今天（18日）在网站发声明表示，六家被暂停执照的旅行社是： 1. Broadway Travel & Tours Pte Ltd 2. Desaru Fruit Farm Tour & Travel 3. Dream Holidays DMC Pte. Ltd 4. Global LZ Group Pte. Ltd 5. Super Nice Express Pte. Ltd 6. Travel Buddy Holidays Pte. Ltd 这六家旅行社在执照被暂停期间，不能接受新的旅游预订，但仍须履行对现有客户的义务。旅行社的暂停营业处分，将持续到它们提交所需文件，或最长六个月，以较早者为准。 根据《2017年旅行社条例》，持牌旅行社必须在财政年结束后的六个月内，提交经审计的财务报表和年度业务资料申报表。 旅游局强调，严正看待旅行社的违规行为，并将毫不犹豫采取必要行动，以维护我国旅游业的声誉。任何旅行社如果在执照被暂停期间接受新的预订，将面对执法行动。 公众可通过旅游局的旅游相关用户系统（Travel Related Users’ System，TRUST）网站，查询本地持牌旅行社的名单。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3D4LFWppyb&q=75" alt="马国巫统重申支持团结政府直到国会解散 否认曾讨论退出"></div><p align="center"><em>马国巫统重申支持团结政府直到国会解散 否认曾讨论退出</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：旅行社、新加坡旅游局
 
@@ -348,51 +512,9 @@
 
 按行业来看，公用事业及天然资源业有72%的受访雇主计划发放超过一个月的花红，制造业则有65%，两者均高于整体的53%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3D4LFWppyb&q=75" alt="马国巫统重申支持团结政府直到国会解散 否认曾讨论退出"></div><p align="center"><em>马国巫统重申支持团结政府直到国会解散 否认曾讨论退出</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：年底花红、bonus、year end bonus、分红
-
-
----
-### 马国八岁马来男童游成都 当“小翻译”点餐问路还会砍价
-
-*2026-12-18 16:05｜8world*
-
-摘要：马来西亚一名马来母亲送孩子读华小，8岁儿子到中国成都旅游时充当家人“小翻译”。
-
-男童能用华语点餐、问路和与当地人交流，也成功把玩具枪从35元人民币杀价到20元人民币。
-
-母亲说原本只想让孩子学华语，如今见证孩子学以致用，觉得当初选择很值得。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fcombined_16_9.jpg%3Fitok%3DZfV8IMwS&q=75" alt="马国八岁马来男童游成都，凭借华语能力帮家人点餐、问路及讨价还价。（图：星洲日报）"></div>
-
-马国八岁马来男童游成都，凭借华语能力帮家人点餐、问路及讨价还价。（图：星洲日报）
-
-马来西亚一名马来妇女为让孩子多掌握一种语言，送孩子去华小就读。不久前，一家前往中国成都旅游，八岁儿子一路充当家人的“小翻译”，让她直呼当初的决定太值得了。
-
-马国媒体《星洲日报》报道，这名母亲“@afira_illya”日前通过社交媒体平台Threads分享一家人的成都旅游经历。
-
-她表示，就读华小的大儿子，不仅能用华语点餐、问路，还会讨价还价，让旅程更加顺畅。
-
-更让她欣慰的是，孩子敢于主动与陌生人交流。
-
-在她上传的视频显示，男童在餐厅用餐时与一桌当地民众聊了起来，对方还好奇他是如何学会华语的。
-
-旅途中也发生了一段有趣的插曲。男童在街上看中一把吹泡泡的玩具枪，随即用华语与摊贩讨价还价，成功将价格从35元人民币（约6新元）降至20元人民币（约4新元）。
-
-她形容，孩子就读华小最让她引以为傲的时刻，莫过于在中国旅游时，能够充当家人的翻译员。
-
-这名母亲感叹，当初送孩子就读华小，只是希望他们学会华语，如今亲眼见证孩子学以致用，更觉得当初的选择十分值得。
-
-她透露，大儿子从幼儿园开始学习华语，两个女儿也在学习华语。
-
-帖文引起不少网民关注，纷纷称赞男童不仅能听懂当地人的华语，还能在年纪小小的时候自信地与陌生人交流，令人欣慰。
-
-標籤：马来西亚、马来人、男童、Chengdu、出国旅游
 
 
 ---
@@ -434,7 +556,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F05%2Fscreenshot_2026-10-05_144420.png%3Fitok%3DDM56JAIs&q=75" alt="淡滨尼连环车祸致二死 司机判监逾12年终身禁驾"></div><p align="center"><em>淡滨尼连环车祸致二死 司机判监逾12年终身禁驾</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3D4LFWppyb&q=75" alt="马国巫统重申支持团结政府直到国会解散 否认曾讨论退出"></div><p align="center"><em>马国巫统重申支持团结政府直到国会解散 否认曾讨论退出</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：致命车祸
 
@@ -460,199 +582,213 @@
 
 被告也曾在今年10月30日被控。他涉嫌在10月27日晚上8点23分开车时，在榜鹅中路撞倒一名手持停车指示牌的33岁建筑工地交通指挥员。 在危险驾驶导致他人受伤的控状下，一旦罪成，可被罚款最高1万元或监禁最多两年，或两者兼施。 至于吊销驾照期间开车的刑罚，则是罚款1万元、监禁最多三年或两者兼施。 另外，不遵从警员指示停车的罪名成立的话，也可面对最多三个月监禁，或罚款1000元或两者兼施。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
 標籤：危险驾驶、交通警察、后港、大成
 
 
 ---
-### 疑踢球时发生碰撞引不满 13岁少年遭同伴父母掌掴脚踢
+### 中学分配结果出炉 多所中学截分点降一分入学门槛提高
 
-*2026-12-18 14:09｜8world*
+*2026-12-18 15:12｜8world*
 
-摘要：13岁少年疑因踢球时与同伴发生碰撞，引起对方不满，结果遭对方父母掌掴和脚踢，导致嘴唇受伤流血。少年的父母事后愤而报警。
+摘要：中学分配结果今天（18日）出炉，多所中学的直通车课程和第三分配组别入学截分点比去年降低一分，意味着入学门槛有所提高。
 
-这起事件发生在上周四（10日）傍晚6点到7点之间，地点是裕廊西42街第550座组屋附近的球场。
+截分点降低的学校包括莱佛士学院、英华自主中学、德明政府中学、立化中学和维多利亚学校等，其中莱佛士学院直通车课程的截分点从6分降至5分。
 
-警方证实接获报案，调查正在进行中。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F03%2F28%2Fwhatsapp_image_2023-03-28_at_8.22.01_pm.jpeg%3Fitok%3DcaXD9Iiu&q=75" alt="掌掴示意图。（图：iStock）"></div><p align="center"><em>掌掴示意图。（图：iStock）</em></p>
-
-13岁少年疑因踢球时与同伴发生碰撞，引起对方不满，结果遭对方父母掌掴和脚踢，导致嘴唇受伤流血。少年的父母事后愤而报警。 警方证实接获报案，调查正在进行中。 这起事件发生在上周四（10日）傍晚6点到7点之间，地点是裕廊西42街第550座组屋附近的球场。 受伤少年的父亲接受《8视界新闻网》访问时说，儿子当天傍晚骑脚踏车来到事发地点，看到一群年纪相仿的男生正在踢足球，于是加入了他们，期间与其中一名男生发生碰撞。 “踢球时难免会有一些身体接触，一名男生开始做出粗鲁的动作，我儿子也以同样的方式回应。” 那名男生随后离开了球场，儿子也前往快餐店买食物。怎料，儿子还没来得及点餐，就接到对方父母的来电，要他返回球场见面。 据少年的父亲叙述，儿子骑脚车回去球场后，坐在脚车上和男生母亲谈话。那名母亲起初心平气和，说着说着却突然猛拉儿子的脚车，导致脚车倒下，还打了儿子一巴掌。 对方父亲随后上前，往儿子的大腿踢了一脚，还一连掌掴他三次，导致他的嘴唇受伤流血。 儿子哭着逃离现场，随后和母亲视频通话。当时就在妻子身旁的父亲看到儿子受伤哭泣，立即乘车赶去找儿子，但已不见对方父母的踪影。 夫妻俩对此感到非常气愤，带儿子看医生后，也前往警局报案。 “身为父母，我们想要了解事发经过，确保事情能够被妥善处理。我们并非要和对方对峙、争吵或还击，只是想要知道真相、谁该负责，还儿子一个公道。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3D4LFWppyb&q=75" alt="马国巫统重申支持团结政府直到国会解散 否认曾讨论退出"></div><p align="center"><em>马国巫统重申支持团结政府直到国会解散 否认曾讨论退出</em></p>
-
-標籤：掌掴、碰撞
-
-
----
-### 房地产税缴付期限为明年1月31日 逾期将被罚款5%
-
-*2026-12-18 12:40｜8world*
-
-摘要：国内税务局提醒屋主留意2027年房地产税账单，并最迟在明年1月31日缴税，以免因逾期付款而被罚款5%。
-
-屋主从这个月起将陆续收到房地产税账单。接获手机短信或电邮通知的屋主，可上网查看和核对账单。
-
-面对经济困难、无法一次过缴清税款的屋主，可通过myTax Portal申请银行自动转账或较长的分期付款计划。
+教育部表示，入学截分点反映各校最后一名获录取学生的成绩。若多名同分学生竞争最后一个学额，将依次根据公民身份、择校顺序及电脑抽签决定录取结果。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F04%2Firas_building.png%3Fitok%3DC8IqTwxj&q=75" alt="国内税务局大楼（图：国内税务局）"></div><p align="center"><em>国内税务局大楼（图：国内税务局）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2F1777978822-image.jpg%3Fitok%3DcqnNP4mm&q=75" alt="针对高温天气影响全国校际运动会的提问，教育部表示已制定具体措施，包括安排学生补充水分和休息。"></div>
 
-国内税务局（IRAS）提醒屋主留意2027年房地产税账单，并最迟在明年1月31日缴税，以免因逾期付款而被罚款5%。税务局今天（18日）在Facebook发文提醒屋主准时缴税。根据税务局官网资料，屋主从这个月起将陆续收到房地产税账单。接获手机短信或电邮通知的屋主，可上网查看和核对账单。当局也鼓励屋主通过银行自动转账（GIRO）缴税，以确保准时付款。面对经济困难、无法一次过缴清税款的屋主，可通过myTax Portal申请银行自动转账或较长的分期付款计划。税务局，政府将在2027年，为自住组屋和私宅屋主分别提供15%和10%的一次性房地产税回扣，其中私宅回扣顶限为100元。回扣将自动从应缴税款中扣除。另外，符合条件的65岁及以上退休屋主也可申请长达24个月的分期付款计划。
+针对高温天气影响全国校际运动会的提问，教育部表示已制定具体措施，包括安排学生补充水分和休息。
 
-中学分配结果出炉 多所中学截分点降一分入学门槛提高
+中学分配结果今天（18日）出炉，不少中学的入学截分点（Cut-off points，简称COP）比去年减少一分，意味着入学门槛有所提高。有几所中学的截分点甚至减少两分。 根据教育部在网站上载的各校收生积分范围，直通车计划课程（Integrated Programme）和第三分配组别（Posting Group 3）入学截分点比去年减少一分的学校包括：安德逊中学、英华自主中学、中正中学（总校）、德明政府中学、南桥中学、莱佛士学院、立化中学、维多利亚学校等。 安德逊中学第三分配组别的截分点从11分降低到10分；英华自主中学的直通车课程从去年的7分降低到今年的6分，第三分配组别则从8分降低到7分。中正中学（总校）从10分降到9分；德明政府中学从8分降到7分；南桥中学从11分降到10分；莱佛士学院直通车课程从6分降到5分；立化中学从9分降至8分；维多利亚学校的直通车和第三分配组别课程的截分点则分别从8分降到7分，以及9分降到8分。 入学截分点比去年减少两分的学校则包括：克信女子中学、俊源中学和思源中学。 克信女子中学第三分配组别的截分点从13分降到11分；俊源中学从21分降到19分；思源中学从22分降到20分。 教育部表示，中一入学截分点反映的是根据中学分配结果，学校录取的最后一名学生的成绩。截分点越低，代表入学门槛越高。 当局说，截分点每年可能相差几分，取决于该届学生的整体成绩和择校倾向等因素，并非所有达到截分点的学生都能被分配到该所学校，因为当多名学生的成绩相同时，部分学生可能在同分竞争的筛选过程中落选。 教育部表示，学生选择学校时，应按顺序排列心仪的学校。当有同样成绩的学生在争取最后一个学额时，当局就会根据其他标准来定夺，包括学生的公民身份和选择学校的优先排序，最后再由电脑进行抽签。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2F1777978822-image.jpg%3Fitok%3Dm70kDQgM&q=75" alt="中学分配结果出炉 多所中学截分点降一分入学门槛提高"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
 
-標籤：房地产税、房地产税回扣、IRAS、国内税务局
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
+標籤：中学分配结果、教育部
 
 
 ---
-### 全岛大规模执法行动 2037人受查641人被捕
+### 受网上招聘诱骗 16名新加坡人涉贩毒在海外被捕
 
-*2026-12-18 12:42｜吕思娴*
+*2026-12-18 13:20｜8world*
 
-摘要：警方联合多个执法机构，在全岛展开为期一个月的大规模执法行动，共有2037人因涉嫌各类违法行为被调查，其中641人被捕。受查者年龄介于15岁至85岁。
+摘要：今年2月到11月期间，共有16名新加坡人被网上招聘广告诱骗，因涉嫌贩毒在马来西亚和柬埔寨被捕，目前仍被扣留在当地。
 
-警方今天（18日）发文告说，来自全岛七个警署、刑事侦查局及交通警察的超过5000名警员，在11月16日至12月13日期间，展开超过1940次执法行动，共检查超过2万1170人。
+新加坡中央肃毒局表示，当局从他们携带的包裹中，起获超过470公斤大麻。
 
-目前共有1307名男子和730名女子接受调查。
-
-参与行动的机构还包括中央肃毒局、卫生科学局、移民与关卡局、陆路交通管理局、人力部和新加坡民防部队。
+肃毒局提醒公众，慎防以免费机票和住宿为诱饵的海外工作机会，切勿替他人携带自己未确认内容的行李或包裹。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fimg_7382.jpg%3Fitok%3DCyMDHoEL&q=75" alt="警方突击检查芽笼的一间公共娱乐场所。（图：吕思娴）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fwhatsapp_image_2026-12-18_at_1.20.24_pm.jpeg%3Fitok%3DvhN8mTj6&q=75" alt="用于招募新加坡人到海外担任运毒者的网上招聘广告示例。（图：新加坡中央肃毒局）"></div>
 
-警方突击检查芽笼的一间公共娱乐场所。（图：吕思娴）
+用于招募新加坡人到海外担任运毒者的网上招聘广告示例。（图：新加坡中央肃毒局）
 
-警方联合多个执法机构，在全岛展开为期一个月的大规模执法行动，共有2037人因涉嫌各类违法行为被调查，其中641人被捕。受查者年龄介于15岁至85岁。
+今年2月到11月期间，共有16名新加坡人被网上招聘广告诱骗，因涉嫌贩毒在马来西亚和柬埔寨被捕，目前仍被扣留在当地。
 
-目前共有1307名男子和730名女子接受调查。
+新加坡中央肃毒局（CNB）今天（18日）发文告表示，当局从他们携带的包裹中起获超过470公斤大麻。
 
-行动针对多种违法行为，包括毒品、电子烟、违反关税条例、非法雇佣及违反消防安全规定等。
+调查发现，这些人是通过社交媒体，或经朋友及熟人介绍，接触到相关“工作机会”。对方声称会提供免费机票和住宿，要求他们代第三方跨境运送物品。
 
-《8视界新闻网》记者本月11日晚上跟随警方，直击芽笼的一间公共娱乐场所。
+他们受指示离开新加坡后，在途经邻国的机场领取包裹，再前往英国，将包裹交给一名身份不明的人士。
 
-21名年龄介于18岁至42岁的外籍女子，因涉嫌触犯《外来人力雇佣法令》被捕。
+然而，这些看似诱人的工作机会，实际上是跨国贩毒集团精心策划的骗局，目的是利用新加坡人充当运毒者，将毒品跨境运送。
 
-有关娱乐场所也被发现违反执照条件和消防安全规定。
+肃毒局目前正与相关外国执法机构合作，继续调查这个贩毒集团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Funname_4.jpg%3Fitok%3DXAKpmJ0r&q=75" alt="21名年龄介于18岁至42岁的外籍女子，涉嫌触法被捕。（图：吕思娴）"></div>
+肃毒局情报司司长Ng Khai Song助理警察总监提醒公众，即使工作机会是由朋友或熟人介绍，也不应携带未亲自确认内容的行李或物品，以免在不知情的情况下沦为国际贩毒集团的运毒者。
 
-21名年龄介于18岁至42岁的外籍女子，涉嫌触法被捕。（图：吕思娴）
+肃毒局也呼吁公众提高警惕，慎防看似诱人的免费旅游或海外工作机会，尤其是涉及替他人运送行李、包裹或其他物品的工作。
 
-记者随后跟随交通警察，在芽笼一带直击取缔酒驾行动。
+当局强调，任何人若被发现携带受管制毒品，都将依法处理。贩毒在各国都是严重罪行，触犯相关法律的人将面对严厉的法律后果。
 
-在历时约一个半小时的路障检查中，一名身穿白色上衣的男司机未能通过呼气酒精测试，因涉嫌酒后驾驶当场被捕。
+公众若接到这类工作邀约，应拒绝接受，并可拨打肃毒局热线1800 325 6666，举报任何涉嫌毒品活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fgeylang_rb_1.jpg%3Fitok%3D1mLtt4xk&q=75" alt="（图：新加坡警察部队）"></div><p align="center"><em>（图：新加坡警察部队）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Funname_3.jpg%3Fitok%3DZJdhpBRl&q=75" alt="一名身穿白色上衣的男司机因未能通过呼气酒精测试，涉嫌酒后驾驶，当场被捕。（图：吕思娴）"></div><p align="center"><em>一名身穿白色上衣的男司机因未能通过呼气酒精测试，涉嫌酒后驾驶，当场被捕。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fgeylang_rb_2.jpg%3Fitok%3DRt7x_x8g&q=75"></div>
-
-警方透露，在近一个月期间，共有60名驾驶人士被截查并接受呼气酒精测试。
-
-其中，14名年龄介于22岁至62岁的男司机未能通过测试，因涉嫌酒后驾驶被捕。
-
-另有一名62岁男司机因涉嫌在驾驶资格被吊销期间开车而被捕。
-
-同一期间，交通警察也与共享汽车业者合作，加强对租用共享汽车人士的检查。
-
-一名28岁男子因涉嫌多项罪行被捕，包括无有效驾驶执照驾驶、在没有汽车保险保障的情况下驾驶，以及冒充他人进行欺骗。
-
-11月19日，宏茂桥警署的警员在多个地点展开执法行动，共检查92家按摩院。其中，后港7道的一家按摩院被发现在没有有效执照的情况下营业，涉嫌触犯《2017年按摩院法令》。
-
-11月23日至27日，中央警署联合刑事侦查局、交通警察、中央肃毒局及卫生科学局，展开为期五天的执法行动。
-
-行动针对牛车水、小印度、惹兰勿刹、武吉士及中央商业区等地的按摩院、酒店、公共娱乐场所及非法赌博热点。
-
-共有82名男子和155名女子因涉嫌非法赌博、非法雇佣及电子烟等相关违法行为接受调查。
-
-其中，六名男子和两名女子被发现持有电子烟，年龄最小的只有15岁。
-
-另外，东陵警署的警员也于12月9日至12日，在多个地点的按摩院、酒店、咖啡店及公共娱乐场所展开执法检查。
-
-共有八名男子和32名女子因涉嫌触犯《赌博管制法令》《妇女宪章》及《外来人力雇佣法令》接受调查，年龄介于20岁至75岁。
-
-执法人员共起获10部手机、3426元现金、赌博用具及材料，以及涉及色情活动的相关物品作为证物。
-
-四家按摩院及一家公共娱乐场所也分别因涉嫌违反《按摩院法令》和《公共娱乐法令》接受调查。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fupper_thomson_1.jpg%3Fitok%3Dlj4z-n4g&q=75" alt="警方在多个地点展开执法行动。（图：新加坡警察部队）"></div><p align="center"><em>警方在多个地点展开执法行动。（图：新加坡警察部队）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmackenzie_road.jpg%3Fitok%3DMBPnEZW5&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fselegie_road.jpg%3Fitok%3DtwzaLgQt&q=75"></div>
-
-11月22日，金文泰警署的警员在红山巷（Redhill Lane）一带展开取缔非法赌博行动。
-
-一名85岁男子因涉嫌触犯《2022年赌博管制法令》被捕。
-
-另外两名男子和一名女子也因涉嫌触犯同一法令被调查，三人年龄介于70岁至80岁。
-
-12月1日，裕廊警署的警员接获消息，指文礼通道（Boon Lay Drive）一家食阁内的熟食摊位，涉嫌在没有有效售酒执照的情况下，通过网络平台售卖酒类饮品。
-
-37岁的男摊主及54岁的酒类供应商，因涉嫌触犯《2015年酒类管制法令》接受调查。
-
-12月2日，兀兰警署联合中央肃毒局、人力部、卫生科学局及移民与关卡局，在克兰芝展开联合执法行动。
-
-两名分别为31岁和43岁的男子，因涉嫌触犯《关税法令》被捕。
-
-另外两人因持有漏税烟草产品，接获销案罚款通知。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2F1777978822-image.jpg%3Fitok%3Dm70kDQgM&q=75" alt="中学分配结果出炉 多所中学截分点降一分入学门槛提高"></div><p align="center"><em>中学分配结果出炉 多所中学截分点降一分入学门槛提高</em></p>
-
-標籤：新加坡警察部队、SPF、执法行动、enforcement ops、毒品、赌博
+標籤：贩毒、毒品、运毒、drugs
 
 
 ---
-### 武吉知马快速公路三车相撞 导致三人送院
+### 圣诞节和元旦假期 兀兰和大士关卡料持续拥堵
 
-*2026-12-18 12:33｜8world*
+*2026-12-18 14:54｜8world*
 
-摘要：武吉知马快速公路星期三（16日）晚上约10点30分发生一起涉及罗厘、轿车和摩托车的交通事故，导致三人送院。33岁的罗厘司机正协助警方调查。
+摘要：移民与关卡局预计，从下个星期四（24日）到明年1月4日，兀兰和大士关卡将持续出现交通拥堵的情况。
 
-警方答复《8视界新闻网》询问时表示，一名41岁男摩托车骑士、一名33岁男罗厘司机，以及一名40岁女轿车乘客在意识清醒的情况下送院治疗。
+年底学校假期的第一个星期，共有超过380万人次通过兀兰和大士关卡，交通繁忙时段的驾车通关等候时间长达三小时。
 
-民防部队受询时也证实接获通报，并表示其中两人被送往兀兰医院，另一人则被送往邱德拔医院接受治疗。
+当局鼓励旅客避开繁忙时段出行、考虑乘搭跨境巴士，并使用二维码加快通关速度。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fblur_template_1.jpg%3Fitok%3DOQyFRZN7&q=75" alt="交通事故涉及一辆罗厘、一辆汽车和一辆摩托车，导致三人送院。（图：Facebook/SGVR FRONT MAN）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F05%2Fscreenshot-2026-11-05-163724.png%3Fitok%3DYcaIvh25&q=75" alt="兀兰关卡。（图：CNA/Ooi Boon Keong）"></div>
 
-交通事故涉及一辆罗厘、一辆汽车和一辆摩托车，导致三人送院。（图：Facebook/SGVR FRONT MAN）
+兀兰关卡。（图：CNA/Ooi Boon Keong）
 
-武吉知马快速公路（BKE）发生一起三车相撞的交通事故，涉及一辆罗厘、一辆汽车和一辆摩托车，导致三人送院。33岁的罗厘司机正协助警方调查。
+来临的圣诞节和元旦假期适逢年底学校假期，移民与关卡局预计从下个星期四（24日）到明年1月4日，兀兰和大士关卡将持续出现交通拥堵的情况。
 
-网民在SGVR FRONT MAN的Facebook群组发布的照片显示，一辆罗厘和一辆汽车停在快速公路中间。地面上散落着不少玻璃和金属碎片。
+移民与关卡局今天（18日）发文告表示，在年底学校假期的第一个星期，也就是上个月20到26日期间，共有超过380万人次通过兀兰和大士关卡。其中，11月20日的通关人次最多，超过了57万4000人次。
 
-从照片中可以看到，罗厘车头的一侧严重损毁变形，挡风玻璃破裂。
+那一周里，在高峰时段，由于往马来西亚方向的车龙回堵，驾车通关的等候时间长达三小时。
 
-涉事的汽车车尾一侧也严重凹陷变形，后座玻璃同样破碎。
+当局鼓励旅客提前规划行程，尽量选择在清晨或深夜等非繁忙时段出行，并在出发前查看关卡的交通情况。旅客也可考虑乘搭跨境巴士，以避开交通拥堵。
 
-警方答复《8视界新闻网》询问时表示，星期三（16日）晚上约10点30分接获通报，指武吉知马快速公路（BKE）往万礼方向发生一起交通事故，涉及一辆罗厘、一辆汽车和一辆摩托车。
+当局也强烈鼓励旅客使用MyICA手机应用程序生成的二维码通关，以加快通关速度。
 
-一名41岁的男性摩托车骑士、一名33岁的男性罗厘司机，以及一名40岁的汽车女乘客，在意识清醒的情况下送院治疗。
+自二维码和人脸识别等新通关概念（New Clearance Concept）落实以来，离境高峰时段的通关处理量增加超过35%，相等于每小时可多处理7600名旅客。
 
-民防部队受询时也证实接获通报，并表示将其中两人送往兀兰医院，另一人则送往邱德拔医院接受治疗。
+当局提醒驾车人士保持耐心，不要插队。被发现插队的司机将被要求掉头，重新排队。当局也将严厉对付违反交通法规或不遵从关卡人员指示的驾车人士。
 
-警方表示，33岁的罗厘司机正在协助调查，案件调查仍在进行中。
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2F1777978822-image.jpg%3Fitok%3Dm70kDQgM&q=75" alt="中学分配结果出炉 多所中学截分点降一分入学门槛提高"></div><p align="center"><em>中学分配结果出炉 多所中学截分点降一分入学门槛提高</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
-標籤：严重车祸、武吉知马快速公路、BKE、accident
+標籤：移民与关卡局、关卡、陆路关卡、兀兰关卡、大士关卡、通关人次
+
+
+---
+### 马国八岁马来男童游成都 当“小翻译”点餐问路还会砍价
+
+*2026-12-18 16:05｜8world*
+
+摘要：马来西亚一名马来母亲送孩子读华小，8岁儿子到中国成都旅游时充当家人“小翻译”。
+
+男童能用华语点餐、问路和与当地人交流，也成功把玩具枪从35元人民币杀价到20元人民币。
+
+母亲说原本只想让孩子学华语，如今见证孩子学以致用，觉得当初选择很值得。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/combined_16_9.jpg?w=1200&ssl=1&quality=75" alt="马国八岁马来男童游成都，凭借华语能力帮家人点餐、问路及讨价还价。（图：星洲日报）"></div>
+
+马国八岁马来男童游成都，凭借华语能力帮家人点餐、问路及讨价还价。（图：星洲日报）
+
+马来西亚一名马来妇女为让孩子多掌握一种语言，送孩子去华小就读。不久前，一家前往中国成都旅游，八岁儿子一路充当家人的“小翻译”，让她直呼当初的决定太值得了。
+
+马国媒体《星洲日报》报道，这名母亲“@afira_illya”日前通过社交媒体平台Threads分享一家人的成都旅游经历。
+
+她表示，就读华小的大儿子，不仅能用华语点餐、问路，还会讨价还价，让旅程更加顺畅。
+
+更让她欣慰的是，孩子敢于主动与陌生人交流。
+
+在她上传的视频显示，男童在餐厅用餐时与一桌当地民众聊了起来，对方还好奇他是如何学会华语的。
+
+旅途中也发生了一段有趣的插曲。男童在街上看中一把吹泡泡的玩具枪，随即用华语与摊贩讨价还价，成功将价格从35元人民币（约6新元）降至20元人民币（约4新元）。
+
+她形容，孩子就读华小最让她引以为傲的时刻，莫过于在中国旅游时，能够充当家人的翻译员。
+
+这名母亲感叹，当初送孩子就读华小，只是希望他们学会华语，如今亲眼见证孩子学以致用，更觉得当初的选择十分值得。
+
+她透露，大儿子从幼儿园开始学习华语，两个女儿也在学习华语。
+
+帖文引起不少网民关注，纷纷称赞男童不仅能听懂当地人的华语，还能在年纪小小的时候自信地与陌生人交流，令人欣慰。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
+標籤：马来西亚、马来人、男童、Chengdu、出国旅游
+
+
+---
+### 涉嫌泄露SPM考题三名男教师申请保释 怡保高庭下周一审理
+
+*2026-12-18 15:24｜8world*
+
+涉嫌泄露马来西亚教育文凭（SPM）考题的三名男教师不满地方法庭拒绝让他们保释的决定，向怡保高等法庭提出申请，寻求保释候审。高庭定下星期一（21日）下午2点半审理保释申请。三人在本月7日在怡保地方法庭面控，当时都不认罪。法庭不准他们保释，随后被送往监狱扣押。《星洲网》报道，涉案教师阿里瓦拉甘、安班南丹和莫哈末阿扎哈今早（18日）9点抵达怡保高庭，提出检讨申请，寻求保释候审。高庭法官裁定辩方提出的检讨申请符合法律程序，因此同意审理有关保释申请。三名教师涉嫌在今年11月，非法持有数学、历史等六科的考卷，违反《官方机密法令》。一旦罪名成立，被告可被判坐牢一到七年。
+
+摘要：3名涉嫌泄露马来西亚SPM考题的男教师申请保释候审，怡保高庭定21日下午2点半审理。
+
+3人本月7日在怡保地方法庭面控时不认罪，但被拒保释并还押监狱。
+
+他们涉嫌11月非法持有数学、历史等6科考卷，若罪成可判监1至7年。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/25e180bd-056d-4177-b9d1-aae54b5841d2.png?w=1200&ssl=1&quality=75" alt="涉嫌泄露马来西亚教育文凭（SPM）考题的三名男教师。（图：星洲网）"></div>
+
+涉嫌泄露马来西亚教育文凭（SPM）考题的三名男教师。（图：星洲网）
+
+不满地方法庭拒绝让他们保释的决定，向怡保高等法庭提出申请，寻求保释候审。高庭定下星期一（21日）下午2点半审理保释申请。
+
+涉嫌泄露马来西亚教育文凭（SPM）考题的三名男教师
+
+三人在本月7日在怡保地方法庭面控，当时都不认罪。法庭不准他们保释，随后被送往监狱扣押。
+
+《星洲网》报道，涉案教师阿里瓦拉甘、安班南丹和莫哈末阿扎哈今早（18日）9点抵达怡保高庭，提出检讨申请，寻求保释候审。
+
+高庭法官裁定辩方提出的检讨申请符合法律程序，因此同意审理有关保释申请。
+
+三名教师涉嫌在今年11月，非法持有数学、历史等六科的考卷，违反《官方机密法令》。一旦罪名成立，被告可被判坐牢一到七年。
+
+邀举报SPM泄题女考生上节目惹议 马国网红再道歉
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/ig.jpg?w=1200&ssl=1&quality=75" alt="邀举报SPM泄题女考生上节目惹议 马国网红再道歉"></div>
+
+【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/screenshot_2026-12-03_202750.png?w=1200&ssl=1&quality=75" alt="【一文看懂】马国SPM考生揭发泄题反遭网暴 法律如何保护举报者？"></div>
+
+標籤：SPM、男教师、保释、不认罪
 
 
 ---
@@ -712,11 +848,127 @@
 
 莎拉因涉及来源不明的财富，被参议院弹劾法庭裁定有罪，被解除副总统职务，并终身不得担任公职。这也使原本被视为2028年总统热门人选的她失去参选资格。
 
-中学分配结果出炉 多所中学截分点降一分入学门槛提高
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2F1777978822-image.jpg%3Fitok%3Dm70kDQgM&q=75" alt="中学分配结果出炉 多所中学截分点降一分入学门槛提高"></div>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：弹劾、impeachment、莎拉、Sara Duterte、菲律宾
+
+
+---
+### 称旨在平衡收支 马国TNG明年征手续费计划照跑
+
+*2026-12-18 13:36｜8world*
+
+摘要：马来西亚一触即通数字公司明年起按计划向商家征收0.5%交易手续费。
+
+公司称收费不是为牟利，而是结束7年豁免，让业务收支平衡。
+
+费用将用于支付交易转接、基础设施、网络安全和员工薪资等营运开支。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_134136.png?w=1200&ssl=1&quality=75" alt="一触即通数字公司表示，将按原定计划从明年起，向商家征收0.5%的交易手续费。（图：新海峡时报）"></div>
+
+一触即通数字公司表示，将按原定计划从明年起，向商家征收0.5%的交易手续费。（图：新海峡时报）
+
+马来西亚一触即通数字公司（TNG Digital）表示，将按原定计划从明年起，向商家征收0.5%的交易手续费，并指这并非为了从中牟利，而是想让业务达到收支平衡。
+
+马国媒体报道，公司首席执行员倪翔同马国财政部副部长刘镇东举行媒体汇报会时说，过去七年公司一直豁免这项费用，但私人企业难以长期提供免费服务，因此决定开始收费。
+
+他指出，公司所收取的费用将用来支付全国支付网络的交易转接费，以及基础设施、网络安全、员工薪资等营运开支。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_133621.png?w=1200&ssl=1&quality=75" alt="倪翔（右）同马国财政部副部长刘镇东召开记者会。（图：星洲日报）"></div>
+
+倪翔（右）同马国财政部副部长刘镇东召开记者会。（图：星洲日报）
+
+倪翔也指出，随着马国推行全国统一二维码，消费者可通过不同支付应用程序扫描同一个二维码付款，商家也可自由选择服务商。
+
+刘镇东则表示，当局非常重视网络安全，但这笔开支必须有人承担，一触即通数字公司无法动用用户的资金，因此需要通过收费等方式承担这笔开支。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
+標籤：TNG、touch and go、一触即通卡、手续费、马来西亚
+
+
+---
+### 泰少女花五新元穿耳洞软骨受感染 耳朵恐变形
+
+*2026-12-18 11:30｜8world*
+
+摘要：泰国武里南府14岁少女在水灯节市集花140泰铢穿耳洞后，出现肿胀、疼痛和软骨感染。
+
+医生9日为她切开伤口排脓；17日复诊时告知感染可能导致耳朵畸形。
+
+少女仍疼痛、影响睡眠和日常活动，须每天到医院清洗伤口；家属呼吁注意穿耳洞场所卫生和安全。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_at_9.44.00_am.png?w=1200&ssl=1&quality=75" alt="少女的耳朵在穿耳洞后的三、四天开始肿胀及疼痛。（图：The Thaiger/《泰叻报》）"></div>
+
+少女的耳朵在穿耳洞后的三、四天开始肿胀及疼痛。（图：The Thaiger/《泰叻报》）
+
+泰国武里南府（Buriram）一名14岁少女，在水灯节市集以140泰铢（约5.35新元）穿耳洞，却出现肿胀、疼痛及软骨感染，面临耳朵畸形风险。
+
+据泰国媒体《The Thaiger》报道，这名14岁少女，是在上个月22日在一个水灯节活动的一个摊位，花费140泰铢在左耳中间穿了个耳洞，费用包括耳钉在内。
+
+据少女32岁的阿姨表示，当时少女要求表姐妹陪她去穿耳洞，但遭到阿姨拒绝后，便独自前往该摊位穿耳洞。
+
+三、四天后，少女的耳朵开始肿胀和疼痛。少女阿姨便带她到武里南市区的一家穿耳洞店取下耳环，当时伤口已经有类似脓液的分泌物。
+
+在家人的陪同下，少女本月7日到一家诊所就诊，发现伤口内有脓液积聚。她过后被送往医院接受治疗，医生于9日为她切开伤口排脓。
+
+少女昨天（17日）复诊时，被医生告知，她的耳朵软骨已经受到感染，情况或导致耳朵畸形。
+
+目前，少女仍感到疼痛，影响了她的日常活动及睡眠。此外，她必须每天到医院清洗伤口。
+
+少女的阿姨想借此呼吁家长及年轻人，在选择穿耳洞的店时，需留意环境卫生、器具清洁及安全标准，不要为了方便或价格便宜而忽视感染风险。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
+標籤：穿耳洞、感染、软骨、泰国
+
+
+---
+### 马国大选日期未定 安华：开斋节后随时可能举行大选
+
+*2026-12-18 09:19｜8world*
+
+摘要：马来西亚首相安华说，尚未决定第16届全国大选何时举行。
+
+开斋节、国庆日或明年东运会结束后，都可能是大选时机。
+
+安华表示，将权衡可能影响国内政治氛围的因素后再决定。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/screenshot_2026-12-18_091025.png?w=1200&ssl=1&quality=75" alt="安华表示，明年开斋节后随时可能举行大选。（图：星洲日报）"></div>
+
+安华表示，明年开斋节后随时可能举行大选。（图：星洲日报）
+
+马来西亚首相安华表示，他还未决定何时举行第16届全国大选，开斋节、国庆日或明年东运会结束后，都可能是举行大选的时机。
+
+马国媒体报道，安华昨晚（18日）同国内外媒体总编辑举行年终汇报会时，被问及全国大选会在明年东运会之前还是之后举行。
+
+安华回应说，开斋节、国庆日和东运会结束后，都是可能举行大选的时机。
+
+他说，他将权衡各种可能影响国内政治氛围的因素再作出决定。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
+標籤：大选、General Election、马来西亚全国大选、Anwar Ibrahim、安华
 
 
 ---
@@ -750,19 +1002,9 @@
 
 今年以来，富国已接待近 1000 万人次的游客，其中包括 240 多万人次的国际游客，旅游收入超过 55 万亿越南盾（约 27 亿 4120 万新元）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>20261217_LeeJaeMyungGift_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmddi_02_1.jpeg%3Fitok%3DCMVKFvOH&q=75" alt="黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇"></div><p align="center"><em>黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3Dq04E0qV1&q=75" alt="15岁少女嫌犯获准有条件释放 回家候审"></div><p align="center"><em>15岁少女嫌犯获准有条件释放 回家候审</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_091025.png%3Fitok%3DDEtr95c1&q=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Ffemale_bus_captain_assaulted.png%3Fitok%3DrcGIVzUK&q=75" alt="女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责"></div><p align="center"><em>女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Flhl_new_2.jpeg%3Fitok%3DYvAe71XG&q=75" alt="BTS时隔七年返新掀热潮 李资政也加入ARMY？"></div><p align="center"><em>BTS时隔七年返新掀热潮 李资政也加入ARMY？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：越南、Vietnam、旅游、马来西亚、Malaysia、车资
 
@@ -840,19 +1082,9 @@
 
 他预计，来届全国大选，各政党可能选择与志同道合的政党合作，也可能各自上阵，待选举结果出炉后，再以各自赢得的国会议席作为谈判筹码，商讨如何组织下一届联合政府。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>20261217_LeeJaeMyungGift_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmddi_02_1.jpeg%3Fitok%3DCMVKFvOH&q=75" alt="黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇"></div><p align="center"><em>黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3Dq04E0qV1&q=75" alt="15岁少女嫌犯获准有条件释放 回家候审"></div><p align="center"><em>15岁少女嫌犯获准有条件释放 回家候审</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_091025.png%3Fitok%3DDEtr95c1&q=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Ffemale_bus_captain_assaulted.png%3Fitok%3DrcGIVzUK&q=75" alt="女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责"></div><p align="center"><em>女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Flhl_new_2.jpeg%3Fitok%3DYvAe71XG&q=75" alt="BTS时隔七年返新掀热潮 李资政也加入ARMY？"></div><p align="center"><em>BTS时隔七年返新掀热潮 李资政也加入ARMY？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：安华、戳穿屋顶、Tebuk Atap、推翻
 
@@ -906,77 +1138,11 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 有多名网民留言称，涉事男子患有自闭症。《8视界新闻网》已向有关机构查询，以进一步了解情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>20261217_LeeJaeMyungGift_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmddi_02_1.jpeg%3Fitok%3DCMVKFvOH&q=75" alt="黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇"></div><p align="center"><em>黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3Dq04E0qV1&q=75" alt="15岁少女嫌犯获准有条件释放 回家候审"></div><p align="center"><em>15岁少女嫌犯获准有条件释放 回家候审</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_091025.png%3Fitok%3DDEtr95c1&q=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Ffemale_bus_captain_assaulted.png%3Fitok%3DrcGIVzUK&q=75" alt="女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责"></div><p align="center"><em>女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Flhl_new_2.jpeg%3Fitok%3DYvAe71XG&q=75" alt="BTS时隔七年返新掀热潮 李资政也加入ARMY？"></div><p align="center"><em>BTS时隔七年返新掀热潮 李资政也加入ARMY？</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：马来西亚、Malaysia、吉隆坡、Kuala Lumpur、地铁、性骚扰、sexual harassment、惯犯
-
-
----
-### 沙巴垃圾填埋场火患受控 亚庇烟霾显著消散
-
-*2026-12-17 19:19｜8world*
-
-摘要：沙巴卡尤马当填埋场16日发生火患，浓烟一度笼罩亚庇、斗亚兰和兵南邦。
-
-火势已受控，8.09公顷受影响；暂无伤亡，烟霾显著消散。
-
-消防员仍在扑灭剩余火点，并动用水罐车和挖掘机协助灭火。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fweb.png%3Fitok%3DIKdMFaGu&q=75" alt="马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）"></div>
-
-马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩。（图：星报）
-
-马来西亚沙巴州一垃圾填埋场发生火患，导致浓烟和烟雾霾笼罩亚庇（ Kota Kinabalu ）、斗亚兰（ Tuaran ）以及兵南邦（ Penampang ）。据悉，火势已经受控，迄今无伤亡报告，烟霾也已显著消散。
-
-综合马国媒体《婆罗洲邮报》和《星报》报道，沙巴消防及拯救局今天（ 17 日）表示，当局于昨天（ 16 日）下午 4 点 06 分接获通报，指卡尤马当填埋场（ Kayu Madang landfill ）发生火患。
-
-当局指出，火灾影响 16.59 公顷填埋场中的 8.09 公顷。火势已经受控，但仍需扑灭剩余火点。
-
-当地消防及拯救局昨天（ 16 日）赶赴现场后发现，火势已蔓延至填埋场大片区域。
-
-据报道，在水源耗尽后，消防员难以控制火势，并向水务部门寻求协助，由水罐车提供额外水源。
-
-当局也动用外部承包商提供的挖掘机覆盖燃烧废物，以帮助扑灭剩余火点并防止火势蔓延。
-
-其中一台挖掘机在清理燃烧垃圾时，因地面不平而翻覆，所幸并未造成人员伤亡。
-
-第二天的行动涉及 18 名消防员和两名高级官员，以及两辆消防车和三辆水罐车。
-
-消防队分别来自斗亚兰、亚庇和兵南邦消防局等，并获得亚庇市政厅（ DBKK ）和民防部队人员协助。
-
-报道也指，这是该市的垃圾填埋场自 2024 年以来第三次重大火灾。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797505210-image.jpg%3Fitok%3DC75Rbng3&q=75" alt="20261217_PIE_accident"></div><p align="center"><em>20261217_PIE_accident</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F1797504316-image.jpg%3Fitok%3Dad0xbnVd&q=75" alt="20261217_LeeJaeMyungGift_vod1"></div><p align="center"><em>20261217_LeeJaeMyungGift_vod1</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmddi_02_1.jpeg%3Fitok%3DCMVKFvOH&q=75" alt="黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇"></div><p align="center"><em>黄总理盼我国与加拿大深化经贸科研合作 为两国人民创造更多机遇</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_070110.png%3Fitok%3Dq04E0qV1&q=75" alt="15岁少女嫌犯获准有条件释放 回家候审"></div><p align="center"><em>15岁少女嫌犯获准有条件释放 回家候审</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_091025.png%3Fitok%3DDEtr95c1&q=75" alt="马国大选日期未定 安华：开斋节后随时可能举行大选"></div><p align="center"><em>马国大选日期未定 安华：开斋节后随时可能举行大选</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Ffemale_bus_captain_assaulted.png%3Fitok%3DrcGIVzUK&q=75" alt="女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责"></div><p align="center"><em>女车长遭男乘客打至眼肿牙缺 全国交通工友联合会严厉谴责</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Flhl_new_2.jpeg%3Fitok%3DYvAe71XG&q=75" alt="BTS时隔七年返新掀热潮 李资政也加入ARMY？"></div><p align="center"><em>BTS时隔七年返新掀热潮 李资政也加入ARMY？</em></p>
-
-標籤：马来西亚、Malaysia、沙巴、Sabah、垃圾填埋场、Landfill、火患、fire
 
 
 ---
@@ -1012,7 +1178,9 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 韩国多家企业和公共机构近期接连遭到网络攻击，包括SK电讯、电子商务公司Coupang和多家主要银行。电池制造商LG新能源这个月遭到网络攻击后，也一度暂停全球多家工厂的生产。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_164546.png%3Fitok%3D4LFWppyb&q=75" alt="马国巫统重申支持团结政府直到国会解散 否认曾讨论退出"></div><p align="center"><em>马国巫统重申支持团结政府直到国会解散 否认曾讨论退出</em></p>
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：网络安全、cyberattack、网络攻击、黑客、韩国
 
@@ -1106,6 +1274,10 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 报道说，三名青少年嫌犯的法庭审理目前正在进行中。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
 標籤：梁杰财、华裔厨师遇袭、葬礼
 
 
@@ -1184,6 +1356,10 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 
 除了疫情期间，这是自2011年以来的最低年度增幅。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
 標籤：永久居民、permanent resident、移民、澳洲
 
 
@@ -1219,6 +1395,10 @@ Rapid KL 表示，已交由内部安全团队审查、监控及采取进一步�
 巴西卫生部表示，当局正同日本一家疫苗制造商展开磋商，增加疫苗供应量，同时也在推进自主研发和生产疫苗的项目。
 
 猴痘主要通过密切接触传播，患者一般会出现类似流感的症状，皮肤也会出现脓疱。在罕见情况下，猴痘可能致命，尤其是对免疫力低下的人士。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：mpox、猴痘、死亡病例、巴西
 
@@ -1262,111 +1442,11 @@ TikTok最迟明年5月须提交整改计划，否则每天可再被罚全球平�
 
 她表示，TikTok只是第一步，接下来也必须处理Instagram、Facebook及Snapchat等美国社交平台的成瘾功能，无论谁担任总统，在欧洲经营业务就必须遵守欧洲的规定。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
 標籤：TikTok、违反数字内容规则、重罚、欧盟委员会
-
-
----
-### Facebook老板四宝报到 男宝宝取名Leo
-
-*2026-12-18 12:30｜8world*
-
-摘要：Facebook创办人扎克伯格和妻子普莉希拉·陈迎来第四个孩子，家庭增至六人。
-
-新生宝宝是男孩，取名Leo；扎克伯格在Instagram发文报喜并上传合照。
-
-他未透露宝宝出生日期和时间，仅表示Leo在圣诞节前报到。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Funname_2.jpg%3Fitok%3DzcK0rNzq&q=75" alt="扎克伯格分享喜讯，喜迎第四个孩子，正式升级六口之家。（图：Facebook/Mark Zuckerberg）"></div>
-
-扎克伯格分享喜讯，喜迎第四个孩子，正式升级六口之家。（图：Facebook/Mark Zuckerberg）
-
-Facebook创办人扎克伯格（Mark Zuckerberg）和妻子普莉希拉·陈（Priscilla Chan）在圣诞节来临前喜迎第四个孩子，正式升级六口之家。
-
-扎克伯格在美国时间星期四，在自家的社交媒体Instagram发文宣布喜讯，并上传夫妇俩和宝宝的多张合照。他和妻子一个星期前刚宣布怀上第四胎。
-
-扎克伯格没有透露宝宝的出生日期和时间，只在留言区表示，Leo刚好在佳节前报到。
-
-標籤：Mark Zuckerberg、扎克伯格、Facebook、新生儿、美国
-
-
----
-### 日本螃蟹餐馆再掀争议 外国顾客套餐收费近三倍
-
-*2026-12-18 11:30｜8world*
-
-摘要：日本熊本一家曾拒接中国大陆、台湾、马来西亚和新加坡顾客的螃蟹餐馆，被揭向外国顾客收取近三倍套餐费。
-
-新分店一般蟹肉套餐每人9900日元，含90分钟饮料畅饮；外国顾客须买2万8000日元“特别套餐”，饮料另计。
-
-餐馆在Tabelog评分3.51分，料理和性价比评价较高，但环境与气氛评分较低。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fjapan.jpg%3Fitok%3D_SFxHO6-&q=75" alt="日本熊本县一家螃蟹餐厅被揭向外国顾客收取近一般套餐三倍的费用，再度引发争议。（图：U Travel）"></div>
-
-日本熊本县一家螃蟹餐厅被揭向外国顾客收取近一般套餐三倍的费用，再度引发争议。（图：U Travel）
-
-日本熊本县一家螃蟹餐馆早前因预约及用餐问题，宣布拒绝接待中国大陆、台湾、马来西亚和新加坡顾客 ，如今再被揭发向外国顾客收取近三倍的套餐费用，引发争议。
-
-据旅游网站《U Travel》报道，有网民翻出餐馆今年10月26日发布的旧帖，发现店方早前宣布扩充业务。
-
-报道称，其旗下“大众蟹酒场”于11月8日增设名为“大众铁板蟹酒场”的分店，距离原店仅12步之遥。
-
-根据店方当时的介绍，新分店推出号称“世界第一”的蟹肉套餐，每人收费9900日元（约82新元），包含90分钟饮料畅饮，但仅接受八人或以上的团体预约。
-
-不过，店方在帖文中特别注明，外国顾客须购买每人收费2万8000日元（约232新元）的“特别套餐”，饮料费用另计。
-
-换言之，外国顾客不仅须支付接近一般套餐三倍的费用，还须额外付费购买饮料。
-
-由于餐馆日前才因拒绝接待部分国家和地区的顾客引发争议，有关收费安排再度引起关注。
-
-根据日本美食网站Tabelog的资料，这家餐馆晚餐消费区间为6000至7999日元（约50至70新元），午餐则低于1000日元（约8新元）。
-
-餐馆在网站上获得3.51分（满分5分），食客对料理味道及性价比的评价分别为4.06分和4.23分。
-
-不过，餐馆环境与气氛的评分相对较低，分别为3.39分，部分食客称赞螃蟹新鲜、价格实惠，也有人认为店内装潢及环境较为简陋。
-
-標籤：Japan、餐馆、熊本县、外国人、价格
-
-
----
-### 英伟达拟改用租赁模式 防止先进晶片被走私到中国
-
-*2026-12-18 11:08｜8world*
-
-摘要：据报道，英伟达拟不再直接向部分海外云服务商出售人工智能服务器，改为保留所有权并分享租赁收入，以防先进晶片被走私到中国。
-
-新模式将用于运往美国境外的Vera Rubin晶片；英伟达也探讨扩大到美国境内部分项目。
-
-方案或使英伟达从供应商转向人工智能基础设施资产持有者和运营方；细节仍在敲定，英伟达拒评。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2Fscreenshot_2026-11-18_113240.png%3Fitok%3DNN1jR09v&q=75" alt="美国人工智能晶片巨头英伟达。（图：路透社）"></div>
-
-美国人工智能晶片巨头英伟达。（图：路透社）
-
-据报道，美国晶片巨头英伟达计划调整商业模式，不再直接向部分海外云计算服务供应商出售人工智能服务器，而是保留服务器的所有权，并和业者分享租赁收入，以防止先进晶片被走私到中国。英伟达正就业界采用新模式的事宜和业者展开磋商。
-
-《彭博社》引述消息人士的话说，在新模式下使用公司最新的Vera Rubin 200晶片，双方的收入分配将取决于业者向客户收取的图形处理器（GPU）租赁费用。
-
-根据英伟达提出的方案，每小时租赁收入的首约5美元将归英伟达所有，介于5美元到约8美元之间的收入则归云服务供应商所有。如果每小时收费超过8美元，超出的部分将由双方分摊。
-
-知情人士说，新模式将适用于运往美国境外的Vera Rubin晶片，英伟达也在探讨将有关模式扩大到美国境内部分项目的可能性。此外，英伟达可能保留在服务器闲置时，向云服务供应商回租服务器的权利。
-
-报道说，这项调整也可能重塑全球人工智能产业供应链，使英伟达从单纯的晶片和计算系统供应商，转变为人工智能基础设施的主要资产持有者、融资方和运营商，进一步扩大公司对全球人工智能算力的掌控。
-
-有关方案的细节仍在敲定中，可能有所调整。
-
-標籤：黄仁勋婚外情、NVIDIA、英伟达、人工智能晶片、美国
 
 
 ---
@@ -1408,6 +1488,10 @@ Facebook创办人扎克伯格（Mark Zuckerberg）和妻子普莉希拉·陈（P
 
 这起事件引起不少网民批评男子行为失礼，表示“好丢人”“搭飞机最害怕遇到这种人”。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
 標籤：香港快运航空、闹事、付费、廉价航空
 
 
@@ -1439,6 +1523,10 @@ Facebook创办人扎克伯格（Mark Zuckerberg）和妻子普莉希拉·陈（P
 鸿海表示，因这起案件已进入司法程序，现阶段不便进一步说明，但目前营运一切正常，并未受此事件影响。
 
 据报道，当地警方接获通报，指鸿海集团旗下鸿佰科技新竹湖口厂疑似有员工在半年内偷偷运走上百片英伟达晶片，初步估计涉及金额超过新台币万元（约万新元）。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：台湾、Taiwan、鸿海集团、鸿佰科技、英伟达、晶片、中国、China、香港、Hong Kong
 
@@ -1496,6 +1584,10 @@ Facebook创办人扎克伯格（Mark Zuckerberg）和妻子普莉希拉·陈（P
 
 目前，武汉儿童医院的专科护理团队也通过远程指导，为当地医护人员提供技术支援，持续跟进男婴的康复情况。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
 標籤：中国、wuhan、早产儿、先天性疾病、手术
 
 
@@ -1532,6 +1624,10 @@ Facebook创办人扎克伯格（Mark Zuckerberg）和妻子普莉希拉·陈（P
 
 香港今年头11个月，共接到345起资料外泄事故的通报，年比增加53%。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
 標籤：个资外泄、personal information、information leaking、网络攻击、香港
 
 
@@ -1557,6 +1653,10 @@ Facebook创办人扎克伯格（Mark Zuckerberg）和妻子普莉希拉·陈（P
 华春莹升任副部长前，曾担任新闻发言人长达14年，是外交部历史上任职时间最久的新闻发言人。
 
 外交部另外三名发言人是：新闻司司长毛宁，以及副司长林剑和郭嘉昆。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：华春莹、新闻发言人、外交部、中国
 
@@ -1638,6 +1738,10 @@ Facebook创办人扎克伯格（Mark Zuckerberg）和妻子普莉希拉·陈（P
 
 她坦言，三姐妹过去过于关注自己的生活和家庭，忽略了母亲的处境。她们不禁反思，如果当年能更坚决地劝母亲转行，并为她提供更稳定的经济支持，这场悲剧是否就有可能避免。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
 標籤：性工作、卖淫、勒毙、单亲妈妈、中国
 
 
@@ -1675,6 +1779,10 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 检方指，广州华多通过上述方式控制欢聚集团，再通过新加坡的 JOYY 公司辗转投资 6 家公司，最终由注册在英属维京群岛的 TF 公司入主 SHOPLINE 。
 
 检方今天以涉嫌违反《两岸人民关系条例》为由，起诉两名台湾籍总经理叶力维和徐向纬，以及商线科技、先科技和乔富三家公司，同时通缉李婷等四人。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：台湾、Taiwan、起诉、中国、china investor
 
@@ -1716,6 +1824,10 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 李祥兵目前已抵达泰国寻人，并准备向中国驻泰国大使馆寻求协助。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
 標籤：河北、中国、China、Hebei
 
 
@@ -1745,6 +1857,10 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 另外，黄金交易所正研究如何以更低成本、更短时间，将黄金运往中国大陆提炼和提纯，再运回香港出售。
 
 张德熙也建议政府兴建大型黄金储存设施，让更多黄金资产留在香港，进一步提升香港作为国际黄金交易中心的地位。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：黄金、Gold、Hong Kong、香港
 
@@ -1794,6 +1910,10 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 双方明天（ 16 日）将举行一日城市论坛，预计签署协议，推动时尚行业及交通领域的合作。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
 標籤：中国、China、台湾、Taiwan、上海、Shanghai、论坛、forum
 
 
@@ -1828,6 +1948,10 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 这名人士坦言，选举结束后，国民党的资金几乎已经耗尽。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
 標籤：国民党、财务困境、薪水、郑丽文
 
 
@@ -1859,6 +1983,10 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 案件经过52天审讯后，陪审团一致裁定邝球和蔡天凤的前大伯邝港杰，并以七比一的多数票，裁定前夫邝港智罪成。
 
 法官随后判处三人终身监禁。三人也承认阻止合法埋葬尸体罪，分别被判监禁三年九个月到七年。
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
 
 標籤：名媛蔡天凤碎尸案、谋杀罪、Murder、上诉、香港
 
@@ -1892,6 +2020,10 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 日本央行行长植田和男（Kazuo Ueda）预计将召开记者会，说明这次加息的决定。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
 標籤：raise interest、加息、日本央行、japan central bank
 
 
@@ -1918,98 +2050,8 @@ SHOPLINE 当时澄清，主要投资方欢聚集团总部设在新加坡，并�
 
 道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
 
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/1797561921-image.jpg?w=1200&ssl=1&quality=75" alt="20261218_pm_birthday"></div><p align="center"><em>20261218_pm_birthday</em></p>
+
+<div align="center"><img src="https://i3.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/instarem%20and%20amaze%20card.jpg?w=1200&ssl=1&quality=75" alt="Instarem1月底结束消费者业务 Amaze卡服务也将停止"></div><p align="center"><em>Instarem1月底结束消费者业务 Amaze卡服务也将停止</em></p>
+
 標籤：华尔街股市、Wall Street stock、stock market、美国
-
-
----
-### 本地三大银行股跌逾2% 星展半年多来首跌破60元
-
-*2026-12-17 18:45｜8world*
-
-摘要：本地三大银行股今天齐齐走低，全日跌幅均超过2%，其中星展集团股价更是七个月来，首次跌破60元关口。
-
-华侨银行股价下跌2.30%，是三家本地银行中跌幅最大的；大华银行股价则下跌2.21%。
-
-本地股市整体走低，海峡时报指数闭市报4687.85点，下跌66.95点或1.41%。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fistock-502642453.jpg%3Fitok%3Dyv_S-zzS&q=75" alt="本地三大银行。（图：iStock）"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
-
-本地三大银行股今天（17日）齐齐走低，全日跌幅均超过2%，其中星展集团股价更是七个月来，首次跌破60元关口。本地三大银行股自11月以来均明显回落，今天进一步下跌。星展集团股价早盘一度跌至58.90元，午后跌幅有所收窄，最终收报59.56元，全日下跌1.24元或2.04%。华侨银行股价早盘一度跌至24.14元，午后有所回升，但随后再次走低，最终收报24.18元，下跌0.57元或2.30%，是三家本地银行中跌幅最大的。大华银行股价早盘一度低见33.10元左右，随后小幅回升，闭市报33.25元，下跌0.75元或2.21%。本地股市今天也整体走低，海峡时报指数闭市报4687.85点，下跌66.95点，跌幅达1.41%。
-
-標籤：大华银行、UOB、华侨银行、OCBC、星展银行、DBS
-
-
----
-### 油价下跌拖累美国零售销售 消费开支仍具韧性
-
-*2026-12-17 09:36｜8world*
-
-汽油价格下跌，抑制美国的零售销售额，但消费开支依然坚挺。美国商务部公布，上个月的零售销售额按月持平。这主要是因为油价下跌，拖累了加油站的销售额。不过，服装、电子产品和体育用品零售商的销售强劲，预示着年底佳节购物季顺利起步。不包括汽车、汽油、建筑材料和食品服务在内的核心销售额增长加快到0.7%，比市场预期高。不过，联邦储备局的报告显示，同期的制造业产出出乎意料下跌0.2%，产能利用率下降到76.7%。分析认为，制造业一直受到人工智能相关投资支撑，但随着围绕人工智能融资和数据中心建设的不确定性日益增加，制造业的增长势头可能开始减弱。
-
-摘要：美国上月零售销售额按月持平，主要受汽油价格下跌拖累加油站销售。
-
-核心零售销售额增长加快至0.7%，高于市场预期，显示消费开支仍稳健。
-
-同期制造业产出意外下跌0.2%；分析认为AI投资相关不确定性可能削弱制造业动能。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_093859.png%3Fitok%3DhekqokRi&q=75" alt="尽管美国销售额下降，但消费开支依然坚挺。（图：路透社）"></div>
-
-尽管美国销售额下降，但消费开支依然坚挺。（图：路透社）
-
-汽油价格下跌，抑制美国的零售销售额，但消费开支依然坚挺。
-
-美国商务部公布，上个月的零售销售额按月持平。这主要是因为油价下跌，拖累了加油站的销售额。不过，服装、电子产品和体育用品零售商的销售强劲，预示着年底佳节购物季顺利起步。
-
-不包括汽车、汽油、建筑材料和食品服务在内的核心销售额增长加快到0.7%，比市场预期高。
-
-不过，联邦储备局的报告显示，同期的制造业产出出乎意料下跌0.2%，产能利用率下降到76.7%。
-
-分析认为，制造业一直受到人工智能相关投资支撑，但随着围绕人工智能融资和数据中心建设的不确定性日益增加，制造业的增长势头可能开始减弱。
-
-international oil price
-
-標籤：油价下跌、international oil price、consumer spending、US .消费开支
-
-
----
-### 美国商业活动增长显著放缓
-
-*2026-12-17 08:06｜8world*
-
-美国的商业活动增长显著放缓。标普全球公布，这个月结合制造和服务业的综合采购经理指数初值按月下滑2.4点，报51.3点，创下九个月来的新低，但仍处于50点以上的扩张区间。新订单分项指数也跌1.2点，报52.8点。通货膨胀压力持续，投入物价指数上升0.9点，报62.1点。根据报道，制造和服务业的增长都放缓。制造业采购经理指数初值跌1.6点，报52.2点。其中，工厂产出分项指数19个月来首次萎缩，报49.2点，滑落了3.9点。服务业采购经理指数初值也跌2.1点，报51.7点。分析认为，这可能拖慢美国这一季的经济增长。
-
-摘要：美国商业活动增长显著放缓，标普全球综合采购经理指数初值跌至51.3，创9个月新低但仍处扩张区间。
-
-制造业和服务业增长双双放缓；工厂产出19个月来首次萎缩。
-
-通胀压力持续，投入物价指数升至62.1；分析认为或拖慢美国本季经济增长。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_080536.png%3Fitok%3DALUHFJNp&q=75" alt="美国的商业活动增长显著放缓。（图：路透社）"></div>
-
-美国的商业活动增长显著放缓。（图：路透社）
-
-标普全球公布，这个月结合制造和服务业的综合采购经理指数初值按月下滑2.4点，报51.3点，创下九个月来的新低，但仍处于50点以上的扩张区间。
-
-新订单分项指数也跌1.2点，报52.8点。
-
-通货膨胀压力持续，投入物价指数上升0.9点，报62.1点。
-
-制造业采购经理指数初值跌1.6点，报52.2点。其中，工厂产出分项指数19个月来首次萎缩，报49.2点，滑落了3.9点。
-
-服务业采购经理指数初值也跌2.1点，报51.7点。
-
-分析认为，这可能拖慢美国这一季的经济增长。
-
-標籤：美国商业活动、business activity、放缓、美国

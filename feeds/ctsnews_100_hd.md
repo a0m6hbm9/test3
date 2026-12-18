@@ -1,80 +1,216 @@
-### 阿里山林鐵「森里號」元旦上路　開賣3小時熱銷9成 - 生活
+### 涉人頭輸入7.44萬劑快篩　高金案再開庭傳陳政宗 - 政治
 
-*2026-12-18 17:30｜華視新聞網*
+*2026-12-18 18:20｜華視新聞網*
 
-阿里山林鐵「森里號」元旦上路 開賣3小時熱銷9成
+涉人頭輸入7.44萬劑快篩 高金案再開庭傳陳政宗
 
-阿里山林業鐵路，全新的高階列車「森里號」，即將在明年1月1日正式營運，今天開放訂票了，短短3個小時就賣出9成。
+立委高金素梅、台東縣議員等人，涉嫌在疫情期間，利用人頭以個人自用名義，輸入7萬4400劑中國製快篩，再由團隊統籌發放，涉嫌違反醫療器材管理法，遭北檢起訴。北院今(18)日下午再開準備程序，陳政宗方希望能增加報關行資料作為證據，並提出傳喚已經潛逃出境的高金素梅辦公室主任張俊傑，出庭作證。
 
-紅色車身搭配黑金色線條，列車緩緩開進站，濃濃的懷舊風格，彷彿帶人回到早期鐵道時光，這是阿里山林鐵全新打造的，高階列車「森里號」。阿里山林鐵及文資處副處長周恆凱說：「1月1號就要正式上線營運了。」
+記者VS.台東縣議員陳政宗說：「持續保持認罪嗎，謝謝。」黑色口罩棒球帽，手上還夾著外套，台東縣議員陳政宗走出法院，面對媒體一路追問，持續往外走。記者VS.台東縣議員陳政宗說：「因為今天是準備庭，所以還是要等後續，一切審理再說，謝謝。」
 
-迎接新的一年，也為阿里山林鐵注入新氣象，林保署16日宣布森里號，將在明年元旦起正式投入營運，森里號也是林鐵首款搭載自動門，可以降低乘客誤開車門的風險，連車內設備也都全面升級，讓旅客在漫長的山線旅程中，也能享有更舒適的乘車體驗。
+簡單回應等待後續審理，陳政宗曾是高金素梅的國會助理，也曾與她聯手參選立委，如今兩人因為涉嫌，非法輸入中國製快篩，同樣遭到起訴。立委(無)高金素梅說：「今天這一批是送給你們的，接下來還有需求的話，我們在場的大家都會幫忙你們。」
 
-阿里山林鐵車輛養護科技正蘇烜億說：「為了提升旅客的舒適度，我們包含座椅，車內設備，廁所，包含窗戶，都有重新的提升，跟增加它的舒適程度。」
+手持小蜜蜂對著台下喊話，高金素梅2022年疫情期間，創立「人間有情社會有愛」平台，廣邀各界募捐快篩試劑，卻被檢方查出，疑似授權辦公室主任張俊傑，指示陳政宗等人蒐集人頭名單，以個人名義，輸入7萬多件中國製快篩，涉嫌違反醫療器材管理法。
 
-森里號嘉義到阿里山單程票價經交通部核定為1500元，平日享8折優惠價1200元，今(18)日上午6點開始販售，首日開賣狀況就超熱烈，9點就已經賣出9成，而全新列車加入後，每天將增加嘉義到阿里山往返，各一班定期列車。
+記者VS.台東縣議員陳政宗說：「跟委員那邊，你們有討論過相關的案情嗎，(沒有)。」北院18日再開準備程序，釐清快篩輸入過程，這次庭上，除了陳政宗的律師，希望增加報關行資料，作為證據內容，也提出下次開庭，要傳喚張俊傑作證，但這名被檢方認定的核心人物，早已潛逃出境。
 
-阿里山林鐵鐵路服務科長曾靖惠說：「上山時間是每天早上的11點半，下山時間是每天早上的10點20分。」全新列車元旦正式上路，搭上復古風格的森里號，欣賞沿途山林景色，也為阿里山林鐵帶來新的旅運亮點。
+張俊傑破壞電子手環逃逸，遭到法院發布通緝，而陳政宗先前在偵查階段認罪，高金素梅則否認犯行，如今關鍵人物張俊傑仍在逃，快篩輸入過程中的分工及責任，是否真的違法有待法院進一步釐清。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbf%2F54%2F8f%2Ff9%2Fbf548ff96d64c5965078a3bdb7858d40.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113503.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610273094482.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113502.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/82/af/45/f0/82af45f0792c8ee8457805cbde92409b.webp"></div>
 
-標籤：阿里山、元旦、鐵路、營運、上路
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113527.jpg"></div>
 
-
----
-### 酒吧變身樂高賽車場！大人小孩開心玩　組裝細節關鍵 - 國際
-
-*2026-12-18 17:30｜華視新聞網*
-
-酒吧變身樂高賽車場！大人小孩開心玩 組裝細節關鍵
-
-美國威斯康辛州有一間酒吧，每個月都會定期舉辦賽車之夜，各種年齡層的參賽者們，會用樂高拼出不同造型的小賽車，在軌道上面一決勝負！其實這個看起來簡單的樂高賽車，藏著不少學問，從車輪的大小、車身重量到組裝，每個小細節，都可能成為決定勝負的關鍵。
-
-倒數歸零，樂高小汽車沿著軌道俯衝而下，乍看之下還以為來到遊樂場，沒想到這裡竟然是一間酒吧，酒吧共同創辦人 Dan Naus說：「我們一直夢想能打造一個地方，讓大人可以帶孩子一起來，大人能享受飲品，孩子也能玩得開心。」
-
-位於美國威斯康辛州的這間酒吧，每個月固定舉行賽車之夜，參賽者們不分年齡大小，用樂高拼出各種造型賽車，接著在軌道上一較高下。9歲參賽者Lewis說：「我第一次參加時，拿了第四名，大部分時候都是這樣，但最後一次，我拿到第三名。」
-
-看似簡單的樂高賽車，其實藏著不少學問，從車輪大小車身重量到組裝平衡，每個小細節都可能成為勝負關鍵。9歲參賽者Lewis說：「這些就像是比較小的底板，還有這些斜面零件，這樣車子在風中行進時，才不會像撞上牆一樣。」
-
-不只小孩玩得開心，大人也同樣志在必得，一心想把冠軍帶回家。參賽者Quinn Beaupre說：「他們真的很難對付，無論是創意還是速度，他們都非常在行，如果要打敗小朋友才能贏，我才不管丟不丟臉，我就是會這麼做。」
-
-不過其實輸贏從來不是重點，酒吧共同創辦人Dan Naus說：「感覺就像是一個大家庭一樣，有時贏，有時輸，但他們總是玩得很開心。」一場賽車之夜，不只是速度的交流，更成為社區居民情感連結的橋梁。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa3%2F8d%2F58%2F66%2Fa38d58660f0fbd4a4ec3efc42d9d951e.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610053086447.jpg&q=75"></div>
-
-標籤：酒吧、賽車場、美國、樂高、威斯康辛
+標籤：高金素梅、開庭、起訴、違法、陳政宗
 
 
 ---
-### 吳昇峰華麗轉身　考10張金融證照邁向第2人生 - 運動
+### 軍事名嘴周宇平涉收9萬顧問費　助中共情蒐遭起訴 - 社會
 
-*2026-12-18 17:25｜華視新聞網*
+*2026-12-18 18:15｜華視新聞網*
 
-吳昇峰華麗轉身 考10張金融證照邁向第2人生
+軍事名嘴周宇平涉收9萬顧問費 助中共情蒐遭起訴
 
-曾經在棒球國際賽場上叱吒風雲，被稱為「最強銀行員」的業餘投手吳昇峰，前陣子在社群上宣布要卸下選手的身分！他原本效力的是合作金庫棒球隊，因為近年來，感受到體能還有投球成績下滑，他也提前準備，考取了10張金融證照，接下來會依照球隊還有公司的安排，轉當銀行行員！
+丁小琥共諜集團案件再延燒，前空軍愛國者飛彈營營長周宇平，如今也涉嫌淪為共諜，今(18)日遭台北地檢署起訴。檢方指出，周宇平被同為前軍官的譚姓學長吸收，收取9萬元顧問費，協助翻拍「國軍訓練教材」，檢方認為，現任國防工業發展基金會委員的周宇平，竟然利用職務之便協助共諜，已經嚴重違反國安法，依法起訴。
 
-賽事主播說：「喔唷，最強銀行員，吳昇峰。」在今年的中華職棒明星賽，中華隊使出「傳奇球員卡」，讓這位曾經的國際賽功臣吳昇峰，登上投手丘！現年39歲的他，效力於業餘成棒合作金庫棒球隊，從2017年開始陸續披上國家隊戰袍，2018雅加達亞運，對南韓先發5局、只失掉1分，獲得了「抗韓英雄」的美名。然而吳昇峰在今年12月宣布，要卸下選手身分。
+前空軍愛國者飛彈營營長周宇平(05.18)說：「我們現在一直在做所謂的，非紅供應鏈的磨合。」鏡頭前對於國防議題侃侃而談，他是軍事名嘴，也是退役空軍上校周宇平，近日卻捲入共諜案，遭到台北地檢署起訴，而他協助的就是丁小琥共諜集團。
 
-合作金庫棒球隊投手吳昇峰說：「其實這個決定不是我自己決定，因為是由教練團，公司的安排，其實因為近幾年表現下滑，受傷勢影響，所以在今年就退役，我覺得也很預料之中的事情，我就有在2年前，開始準備金融證照，因為就怕有這麼一天我會下去，以備不時之需。」
+在鹿港天后宮前拍照比讚，他是香港籍商人丁小琥，具有中共情工背景，2018年以媽祖文化交流之名來台，卻同步發展共諜組織被起訴，今年二月保外就醫期間病逝。
 
-最近幾年，投球數據下滑，吳昇峰也提早鋪路，考取10張金融證照，等待球團還有公司的吩咐，到銀行報到。然而回顧球員生涯，沒有想像中順遂，他高中畢業曾經擔任職棒練習生，但是一直到大學，都沒有敲開職棒大門，也成為心裡小小的遺憾。
+據檢方調查，丁小琥底下共犯譚姓男子，看準周宇平退役軍官身分，以學長之情牽線和何姓台商認識，並提供顧問費9萬元，周宇平則協助翻拍，國軍訓練教材的檔案封面和目錄，丁小琥之後以商務名義來台，打聽情蒐進度，周宇平等人因涉嫌違反國安法，18日遭北檢起訴。
 
-合作金庫棒球隊投手吳昇峰說：「可能就像我講的，沒有踏上職棒的環境，尤其看到職棒環境特別地好，球迷這麼多，球員的薪水也高，那所以其實是有點羨慕啦，當時如果環境有這麼好，或許自己做的改變，可能就不一樣了。」
+周宇平是台灣智庫委員，還曾擔任飛指部防空作戰管制中心上校管制長，及前愛國者飛彈系統營營長等，目前也在國防工業發展基金會，擔任評鑑委員。
 
-即使沒有踏上職棒舞台，但是從業餘投手一路投進國家隊，吳昇峰的棒球路，依然走得很紮實，接下來他卸下球衣、開啟新生活，將繼續在金融職場，當「最強銀行員」。
+前空軍愛國者飛彈營營長周宇平(2024.10.18)說：「實際上我們還可以評估一下，它實際位置，以及它的部署。」知悉我國重要國防科技，卻涉嫌利用職務之便幫助共諜組織，是否違法交給法院審理，但昔日令人尊敬的軍官，卻淪為洩密共諜形象受到打擊。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/62/d3/70/61/62d37061cabdbeedbb549fd25ba8a5e0.webp"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F25%2Fd6%2F66%2F0e%2F25d6660ef96b81a608e96c9bb2684f4b.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/47/46/ab/57/4746ab57ce0b774379457c8fcfc65ddf.webp"></div>
 
-標籤：棒球、轉行、投手、金融、吳昇峰
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611213103672.jpg"></div>
+
+標籤：起訴、名嘴、中共、共諜、周宇平
+
+
+---
+### 雙警命案逆轉！凶嫌逃死　警界嘆：警察的命不是命 - 社會
+
+*2026-12-18 18:10｜華視新聞網*
+
+雙警命案逆轉！凶嫌逃死 警界嘆：警察的命不是命
+
+台南這起震驚各界的殺警案，二審判決、凶嫌逃死，警界臉書粉專小編就心痛發文，說為什麼穿上這身制服，命就變得不值錢？不少同仁也湧入留言，「警察的命也是命。」、「這樣的判決，為什麼還要去拚命。」、「真是讓人心寒。」，而兩名殉職員警當時任職的民權派出所，時任所長也難過表示，真的是讓警界士氣大受打擊，市長黃偉哲則說：「雖然尊重司法判決，但結果讓人無法接受。」對於二審的逆轉，律師分析，依憲法法庭判決，精神障礙讓凶嫌的道德可責性有限，不得判死，再加上並非全無更生可能，因此讓二審法官改判無期徒刑。
+
+兩名殉職員警凃明誠與曹瑞傑，當時所屬的台南第二分局民權派出所，所內外壟罩著低迷氛圍，曾經共事的同事，心情都沉重得不願多談，就因為今(18)日上午二審判決，凶手林信吾逃死，時任所長郭若萱大嘆，令人生氣也遺憾。
+
+台南民權派出所時任所長郭若萱說：「對我們警察的士氣也是一個很大的打擊啊，我不知道民眾要怎麼樣去信任司法這樣。」警界臉書粉專小編，也心痛發文，我們到底做錯什麼，為什麼哭的永遠是家屬，為什麼穿上這身制服，命就變得這麼不值錢，不少同仁也湧入留言，說警察的命也是命。
+
+這樣的判決為什麼還要去拚命，司法已死讓人心寒，絕對不會讓自己的孩子當警察，每則留言都相當悲憤，台南市長黃偉哲也表示，如果認為凶嫌有悔意，讓人無法相信。
+
+台南市長黃偉哲說：「無期徒刑的判決，坦白說，我們是予以尊重，但是無法接受。」立委王世堅更是氣憤，怒批二審法官。立委王世堅說：「我覺得真的是莫名其妙到極點，這位法官沽名釣譽，下台。」
+
+2022年的這起台南殺警案，凶嫌一審判死刑，二審卻大逆轉，律師分析雖然凶嫌飲酒，但辨識能力沒有顯著減低，依刑法不得減刑，改判無期的關鍵，在憲法法庭判斷。
+
+律師梁䕒璟說：「因為我們的113年度憲判字第8號的判決裡面，已經有講到了，如果個人的可非難性是可降低的話，那就會影響死刑的判斷，也因此二審的法官改判無期徒刑。」警政署也做出回應，力挺警察同仁，主張依法從嚴究責，期盼檢察機關依法提起上訴，台南雙警命案二審判決，不只各界撻伐，確實讓警界士氣，大受打擊。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113528.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610093087876.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610063086857.jpg"></div>
+
+標籤：台南、警察、命案、逆轉、審判
+
+
+---
+### 55刀殺2警！　林信吾「酒癮逃死」　被害家屬當庭昏厥 - 社會
+
+*2026-12-18 18:10｜華視新聞網*
+
+55刀殺2警！ 林信吾「酒癮逃死」 被害家屬當庭昏厥
+
+台南市雙警命案，凶嫌林信吾二審宣判出現逆轉，台南高分院今(18)日，撤銷原死刑判決，改判無期徒刑，關鍵原因是林信吾經過專業精神鑑定，確認罹患「酒精使用障礙症」，加上案發前林信吾大量飲酒，對衝動控制能力具有影響，沒想到酒癮竟然成了逃死關鍵，殉職員警凃明誠大姊聽到結果當庭昏厥，一度出動救護人員到場，雖然後續意識清楚，但是激動情緒無法平復，凃明誠二姊受訪時則是崩潰得頻頻拭淚，對著鏡頭怒批司法不公，更強調這不是寬容，而是對於犯罪的變相縱容，台南高分檢也火速回應，將在收到判決書後提出上訴。
+
+殉職員警凃明誠二姊說：「不要再讓第一線員警的命，去填補制度怠惰的黑洞。」講到崩潰落淚，台南殺警案凶嫌林信吾，二審宣判逆轉，撤銷原死刑判決，改判無期徒刑，殉職員警凃明誠二姊情緒激動，無法接受這結果。
+
+殉職員警凃明誠二姊說：「明誠跟瑞傑倒下的時候，他們穿的是警察的制服，為了維護社會秩序，付出生命代價，都不能夠等到一個死刑的答案，那我想問大家，下一條守法民眾生命又算是甚麼。」
+
+受訪時凃二姊頻頻拭淚，多次哽咽，大姊聽到判決更是當庭昏厥，出動救護車到場。台南市消防局公園分隊隊員謝鐘信說：「她(凃大姊)已經清醒了，可是她情緒還是有點激動。」
+
+回顧整起案件，明德外役監逃犯林信吾攜帶利器竊取機車，員警凃明誠和曹瑞傑追緝時，慘遭林信吾殺害。殺警案凶嫌VS.記者說：「(你有種殺警察，為什麼不敢抬頭)。」
+
+最後在新竹落網，一審被依強盜殺人等罪，判兩個死刑，林信吾不服上訴，而案件上訴後，因為原受命法官屆滿退休，二審更換承審法官，卻改成無期徒刑，褫奪公權終身。
+
+高等法院台南分院副發言人黃裕堯說：「綜合審酌被告犯罪情狀，精神障礙，及個人情狀，並參酌精神鑑定報告，認被告並非全無更生改善，及再社會化之可能性。」
+
+合議庭表示，林信吾經專業精神鑑定，確認罹患酒精使用障礙症，案發前林信吾大量飲酒，精神疾患及酒精作用，對衝動控制能力具有影響TGA酒癮成了逃死關鍵，南高分檢回應，將在收到判決書後提起上訴。
+
+殉職員警凃明誠二姊說：「請問三位承審法官，你們真的知道你們做了什麼事情嗎，這不是寬容，這是對於犯罪的變相縱容。」痛失親人到面對司法判決逆轉，被害家屬悲痛，難以平復，等不到期待中的判決結果，要他們如何承受。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610063086857.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113527.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113526.jpg"></div>
+
+標籤：台南、警察、判決、命案、兇嫌
+
+
+---
+### 公車亮「SOS」民眾憂出狀況　業者：系統剛上線　誤觸 - 生活
+
+*2026-12-18 18:10｜華視新聞網*
+
+公車亮「SOS」民眾憂出狀況 業者：系統剛上線 誤觸
+
+昨(17)日晚間，一輛公車行經台北市公館商圈附近，但這公車的LED面板，顯示的不是數字或站牌名稱，而是SOS請協助報警！民眾拍下這畫面發文，引發網友討論。我們實際詢問欣欣客運，原來這緊急通報機制是由駕駛操控，會連通面板顯示求救燈號，如果有緊急狀況且駕駛長無法臨時停車，就要請路人幫忙報警，目前系統正在上線測試中，業者也還原當天晚上是駕駛長誤觸，沒有緊急狀況。
+
+公車開在台北市基隆路附近，但這燈牌寫的不是數字，而是英文字SOS。民眾拍下這畫面，只見公車後面寫著SOS，請協助報警，發文說這個是真的需要嗎，網友紛紛留言說：「公車裡面出事了嗎。」、「都顯示了報案就對了。」
+
+也有網友推測，就是因為不方便直接報警，才有這個設計。欣欣客運工作人員說：「SOS按鍵，直接按下去。」原來這「緊急通報機制」的按鈕，會連通面板顯示求救燈號，欣欣客運也還原，17日當晚是誤觸警報。
+
+欣欣客運營運組長朱進國說：「可能就是有類似有暴徒脅迫啊，或是說有民眾，需要我們提供緊急處理的時候，那駕駛長因為他開車，沒辦法臨時停車的話，那就必須要請路人來幫忙實施報警。」
+
+強調這系統未來會上線，也會先做公司內部的教育訓練，不過看到這燈號，民眾是否能即時反應。民眾說：「有見過可是，我也不知道說它是怎麼樣的。」民眾說：「可能車上有人，有一些困難吧，如果我遇到喔，應該會(報案)吧，因為它就是說請請協助報警了。」
+
+欣欣客運營運組長朱進國說：「主要是駕駛可以比較專注在開車，不用再分心在協助其他事情，這樣對行車安全會比較有保障，後續可能公運處是會協議說，看可不可以直接連線，到警察的系統裡面。」
+
+畢竟過去就曾發生，乘客動手毆打駕駛，還拿車窗擊破器當武器，不但造成駕駛受傷，公車行進中爆發衝突，也影響乘客以及用路人安全，SOS燈號保障駕駛以及乘客，也要靠熱心民眾即時伸出援手。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612143111903.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/7c/96/04/c9/7c9604c9a5f01713b566f15a519f68f8.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113526.jpg"></div>
+
+標籤：台北、公車、系統、誤觸、信號
+
+
+---
+### 搜救犬Wilson案逆轉　議員批消防局長迴避監督怒究責 - 社會
+
+*2026-12-18 18:05｜華視新聞網*
+
+搜救犬Wilson案逆轉 議員批消防局長迴避監督怒究責
+
+花蓮搜救犬Wilson死亡案，究責層級向上延燒！消防局長吳兆遠今年8月曾在議會公開承諾，若司法調查結果與消防局認定不符，願意負全責。如今領犬員涉嫌傷害動物致死以及登載不實罪嫌交保，局長卻在議會臨時會期間請假出國，遭議員質疑刻意迴避監督。花蓮縣議會今(18)日通過決議，要求重啟行政調查，並建請縣府將消防局長移送懲戒法院。
+
+面對高樓環境沒有畏懼動作敏捷靈活，花蓮消防局搜救犬WILSON表現優異，獲封特搜小鋼砲去年五月卻突然死亡。花蓮縣消防局長吳兆遠(2026.08.31)說：「球體反彈到訓練大樓，橫渡活動的柵欄那邊，當時(柵欄)未完全地關妥。」
+
+消防局議會報告重申是意外墜樓，檢調介入卻翻案領犬員涉嫌故意傷害動物致死，以及公務員登載不實罪交保引發譁然，議會18日最後一次臨時會砲聲隆隆。
+
+花蓮縣議員(無)楊華美說：「(消防局長)在議事殿堂然後說就是墜樓，這件事情你們是藐視議會嗎。」花蓮縣議員(民)張美慧說：「自從司法這邊出來，真是胡說八道，說謊，謊話連篇到現在，這次的議會還可以不來。」
+
+議員提緊急動議Wilson案再度成為議會火線焦點，但週一提出質疑隔天就收到來文，消防局長吳兆遠因為增進家人關係請假，實際上卻是跟義消出國旅遊，抨擊吳兆遠刻意躲避監督。
+
+花蓮縣議員(無)楊華美VS.花蓮縣政府政風處副處長吳冠儁說：「(局長)公開承諾若與司法調查不符，願意負全責，要求縣府立即將消防局局長，移送懲戒法院，(相關的事證目前是掌握在地檢署)，(以及檢調單位手上，那我們如果說議會通過)，(這樣的決議後，我們政風處當然是尊重配合辦理)。」對此花蓮縣政府祕書長彭偉族表示，全案進入司法程序一切靜待司法調查，再做因應跟適當的處理。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612103110410.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113513.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612183113523.jpg"></div>
+
+標籤：議員、消防局長、搜救犬、監督、究責
+
+
+---
+### 普發1萬來了！　立院表決通過預算　估最快1/26發錢 - 生活
+
+*2026-12-18 18:00｜華視新聞網*
+
+普發1萬來了！ 立院表決通過預算 估最快1/26發錢
+
+普發現金1萬元有望趕在農曆年前入袋！立法院今(18)日處理國民黨團所提，普發現金1萬元先行動支案，儘管民進黨團棄權、民眾黨團8人全數反對，但國民黨團仍憑藉人數優勢，讓提案順利過關。按照先前財政部推估，民眾最快1月26日就能領到錢。對此，行政院長卓榮泰表示，感謝立法院讓國人能在春節前共享AI紅利，但是如果能夠讓明年度總預算如期完成更好。
+
+一張張千元大鈔人人愛，受惠AI產業帶動稅收成長，政府規劃全民普發1萬元現金，立法院18日正式通過。立法院副院長江啟臣說：「贊成者多數，國民黨黨團提議照案通過。」
+
+超過2300億的預算規模，拍板定案全民紅包確定有譜，但民眾最關心的，還是這筆錢何時能落袋？依照財政部先前推估，若在明年1月5日前三讀總預算，1月20日前公布，最快1月25日就能開放登記，1月26日首批即可入帳。
+
+行政院長卓榮泰說：「能夠讓國人在農曆春節前，都能夠受益到AI紅利的普發現金，當然很好，但是如果能夠讓中央政府總預算，如期的完成，那才是最好。」
+
+樂見普發現金過關但卓揆更盼，明年度總預算儘速完成審查，畢竟這回是由國民黨團提案，將2357億預算先行動支案，最終院會表決，民進黨立委出席但不投票，國民黨45人贊成民眾黨8席反對。
+
+立委(眾)洪毓祥說：「如果普發1萬可以，為什麼普發2萬就不行，(政院)情勒立法院，綁架總預算，我也很明白國民黨怕被罵，怕流失選票。」普發1萬搶先過關，後續總預算怎麼審，朝野角力正要開始。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611183102653.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/5b/0d/62/72/5b0d62720999b3f6921b0c70a88ec7eb.webp"></div>
+
+標籤：立法院、三讀、總預算、財政部、普發
 
 
 ---
@@ -95,6 +231,8 @@
 南投消防局中心碑分隊員林冠儀說：「像我們每天都有跑救護甚至打火，肌力跟體能都變好了，基本上你就可以遠離那些受傷。」對林冠儀來說，鍛鍊體能不只是為了比賽，更是為了在每一次救災任務中，都能發揮最大的力量，而要在繁忙的消防勤務下，兼顧訓練比賽並不容易，一路走來最支持他的就是太太。
 
 南投消防局中心碑分隊員林冠儀太太說：「蠻驕傲的吧，算是幫助別人，對我來說他有把他該做的事做好。」有了家人當最堅強的後盾，讓林冠儀能夠無後顧之憂追逐夢想，在救災現場守護民眾生命安全，在國際賽場上，則用實力讓世界看見台灣。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113338.jpg&q=75"></div>
 
@@ -128,6 +266,8 @@
 
 參議院銀行委員會主席史考特，已表態將致函貝森特和葛里爾，要求兩人也赴國會出席作證，晶片出口究竟該誰負責，川普內閣究責攻防恐怕才剛要開始。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113229.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112176.jpg&q=75"></div>
@@ -156,6 +296,8 @@
 
 立委(民)莊瑞雄說：「我們也會按照整個黨內的相關的一個程序去布局，我們對這一場補選，也非常有信心。」立委(國)羅明才說：「因為剩幾個月的時間，要趕快(提名)，愈早愈好。」告別待了多年的國會殿堂，準縣市長們帶著滿滿祝福，往下一站出發，立法院也將迎來新血續寫新篇章。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113336.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113330.jpg&q=75"></div>
@@ -181,6 +323,8 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 民眾說：「有看到那個新聞報導，過來看，很讚啊。」軍事迷張先生說：「我們的稅金的團購很爽，終於有新飛機了這樣子，很感動啦，看到我們國家的新飛機很感動。」
 
 興奮與喜悅全寫在臉上，志航基地外一早聚集許多來自全台各地的軍事迷，準備捕捉F-16V Block 70戰機英姿，隨著3架戰機順利抵台，後續將展開接裝相關作業，也象徵國軍新式戰機建置再向前邁進，為台灣空防戰力注入新能量。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611083098775.jpg&q=75"></div>
 
@@ -209,6 +353,8 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 強調自己不怕檢討，鄭麗文17日赴宜蘭出席感恩茶會，但會前的閉門檢討會，與會者就當場痛批藍營不團結，有人遊走藍綠、兩邊討好謀利，鄭麗文則公開下達黨紀令，直言今後凡吃裡扒外，傷害破壞團結者必祭黨紀賞罰分明。
 
 立委(國)許宇甄說：「她應該是指的是在宜蘭地區，可能有一些同志，在輔選的過程中，也許是幫這個民進黨的同志輔選。」黨內對2028布局的焦慮已經浮現。如何凝聚共識、避免內耗，考驗鄭麗文的黨主席領導能力。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107370.jpg&q=75"></div>
 
@@ -242,6 +388,8 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 
 要代表藍營競逐議長的陳炳甫，也趕緊緩頰局長的意思，只是因為柯主席遭受司法追殺，才推測綠白不可能合，就怕藍白合出現危機，國民黨出面滅火，但這番說詞，還是得看民眾黨埋不埋單。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173112900.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113332.jpg&q=75"></div>
@@ -265,6 +413,8 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 立委(國)羅廷瑋VS.行政院長卓榮泰(12.15)說：「移工的福利，都比本國勞工還要好，護理師呢，等了這麼多年，換來的卻是三班護病比一延再延。」當天羅廷瑋在立法院，針對護理人員「三班護病比」延宕上路，並且提出移工生育安置等福利質詢，隔天又在臉書開直播，談本國勞工的權益，不過就在直播結束10幾分鐘後，他就收到這則開槍恐嚇訊息。
 
 台中市警局第三分局偵查隊長詹前祈說：「本分局已調閱嫌疑人臉書申登資料，網路IP登入位址，積極偵辦中。」警方除了調閱當事人的網路IP之外，也派人到羅廷瑋台中的服務處加強巡邏，保持警戒同時，也同步跟刑大科偵隊聯手，要盡速找出留言恐嚇的人釐清案情。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113296.jpg&q=75"></div>
 
@@ -292,6 +442,8 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 
 簡姓主管交保，檢方漏夜複訊，僅簡姓女業務主管，以50萬元交保，其餘11人涉嫌重大，有串滅證及逃亡之虞，全遭聲押禁見，檢調大動作查緝，但點開拓荒數碼官網，早在14日就公告停止營運，暫停入金，21日中午12點截止提領，面對吸金指控，拓荒數碼也聲明切割，強調陳男已非登記負責人，相關情事屬個人行為，公司未參與也未授權，將配合司法調查。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113330.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113328.jpg&q=75"></div>
@@ -318,6 +470,8 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 
 雖說專家以損失金額推估，這些被盜賣的晶片，可能是2022年生產的A100晶片庫存，而非高階人工智慧伺服器晶片，但即使如此，不但可能影響台美半導體產業鏈關係，也有損台灣科技廠形象。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113328.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113329.jpg&q=75"></div>
@@ -343,6 +497,8 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 另一段影片中，護理師疑似在手術室內，拍攝新進學妹工作過程，還配上文字寫著，下班了還要繼續陪你，其實是在看笑話，讓投訴民眾相當氣憤。投訴民眾說：「這很過分看別人無助當有趣。」這些限時動態，全被截圖留存作為投訴證據，台中市衛生局也證實接獲檢舉。
 
 台中市衛生局醫事科長吳雅玲(聲源)說：「那我們將調查完之後，依照醫療法第72條來做裁處，可處最高25萬元以下罰鍰。」對此院方也發出聲明，強調重視病人隱私及權益，針對此次員工個人行為，已完成內部調查，將依員工行為準則進行懲處，至於是否涉及違反相關法規，仍有待衛生局進一步釐清。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113328.jpg&q=75"></div>
 
@@ -374,6 +530,8 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 
 廣義的國安案件怎麼審引起討論，看看外國案例，前美國海軍士官的魏金超的間諜案，審理過程中有陪審團參與，採用參審制的德國，先前另類選擇黨前助理郭建涉入間諜案，審理過程中並沒有參審員，即便各國法規不盡相同，但國安問題看來是遍布全球，面對這嚴肅課題，政府如何因應並健全制度備受關注。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113081.jpg&q=75"></div>
 
 標籤：質詢、高金枝、共諜、國民法官、鄭銘謙、林宸佑、馬德
@@ -401,6 +559,8 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 疾管署表示，茲卡病毒可透過病媒蚊叮咬或性行為傳染，亦可能經由母嬰垂直傳染，一般成人感染茲卡病毒後症狀輕微，典型的症狀為發燒、紅疹、關節炎及關節痛等，症狀與登革熱相似但較輕微，孕婦感染茲卡病毒後可能導致胎兒小頭畸形或死亡，提醒孕婦及計劃懷孕婦女暫緩前往茲卡病毒流行地區。
 
 民眾如需前往，應做好防蚊措施，如穿著淺色長袖衣褲、皮膚裸露處塗抹政府機關核可的防蚊藥劑、住在有紗窗、紗門或空調的房舍等。自流行地區返國後，無論是否出現疑似症狀，男性在3個月內及女性在2個月內均應使用保險套，採取安全性行為，或避免性行為，男性之性伴侶若為孕婦，則性行為時應戴保險套或避免性行為至性伴侶分娩。另請落實自主防蚊措施至少3週，暫緩捐血至少1個月。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9d%2F61%2Fa1%2F7f%2F9d61a17fc90854df0ca9731d57ce99b0.webp&q=75"></div>
 
@@ -468,6 +628,8 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F17%2F55%2Fb4%2Fbe%2F1755b4bed667c7ba414cf82d5b53d01a.webp&q=75"></div>
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2c%2F8c%2F6a%2F11%2F2c8c6a115017262cc8c8004fffb87ad3.webp&q=70"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1d%2Fcd%2F7d%2Fbc%2F1dcd7dbc5c39ad201fdf8b1e87164643.webp&q=75"></div>
@@ -510,9 +672,11 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa8%2F19%2F3e%2Fc8%2Fa8193ec8a0d245b7c54766b6b5e94b0c.webp&q=75" alt="即日起至明年三月底館方舉辦展品特賣會"></div><p align="center"><em>即日起至明年三月底館方舉辦展品特賣會</em></p>
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F25%2Fd6%2F66%2F0e%2F25d6660ef96b81a608e96c9bb2684f4b.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113482.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113482.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113477.jpg&q=1"></div>
 
@@ -538,6 +702,8 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 
 台南高分院二審宣判，林信吾身揹的殺人罪改判無期徒刑，他逃過一死，但被害人家屬全都難以接受，全案還可上訴。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113323.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113303.jpg&q=75"></div>
@@ -548,105 +714,65 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 
 
 ---
-### 12/20移工遊行！網上驚見「鼓吹獵殺」言論　北市警：已查緝移送法辦 - 生活
+### 二度輾護理師.駕駛殺人罪起訴　死者爺爺求判死 - 社會
 
-*2026-12-18 17:03｜華視新聞網*
+*2026-12-18 18:25｜華視新聞網*
 
-12/20移工遊行！網上驚見「鼓吹獵殺」言論 北市警：已查緝移送法辦
+二度輾護理師.駕駛殺人罪起訴 死者爺爺求判死
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/62/d3/70/61/62d37061cabdbeedbb549fd25ba8a5e0.webp" alt="圖／資料照"></div><p align="center"><em>圖／資料照</em></p>
+台中38歲陳姓護理師，今年9月8日凌晨下班途中，遭一名素不相識的林姓駕駛開車衝撞、兩度輾壓身亡。地檢署偵查終結，認定林姓駕駛涉嫌故意殺人，依法提起公訴。護理師高齡90歲的爺爺，收到起訴書，忍不住紅了眼眶，他說孫女從小就很孝順，雖然離世超過百日，但家人仍然走不出傷痛，只盼嫌犯能判處死刑，還孫女一個公道。
 
-為保障民眾在台北市合法活動的權益，並防範有心人藉1219事件屆滿週年，仿效犯案或散布恐嚇危安言論，引發社會恐慌，台北市警察局持續強化偵處作為。不過，近日傳出網上針對本周末將登場的移工遊行，疑似出現鼓吹他人攻擊移工的言論。對此，北市警強調，針對利用網路散布恐嚇言論、揚言隨機傷人或危害大眾運輸安全等不法情事，必定速查嚴辦、絕不姑息。
+高齡90歲的爺爺，收到涉嫌殺害孫女的林姓嫌犯起訴書，忍不住紅了眼眶，一想到孝順的孫女無辜枉死，心中滿是說不出的酸楚，除了難過不捨，更希望司法能還給孫女一個公道。
 
-北市警表示，近日接獲檢舉，稱有網友於社群平台針對12月20日的移工遊行討論區，貼文手持疑似槍枝之照片，並鼓吹他人獵殺移工等內容；另有民眾則檢舉，有網友於同平台也發表煽惑他人攻擊言論。
+被害陳姓護理師爺爺說：「都是我孫女在養這個家，對啊，有夠惡劣，他這個要判死刑才有道理。」老家在彰化的38歲陳姓護理師北上台中工作，9月8日凌晨才剛從醫院下班，卻遇上30歲林姓駕駛開車衝撞，兩度輾壓倒在路中央傷重身亡。
 
-對此，台北市刑警大隊獲報後，迅速查緝2名發文者到案，皆是對移工心生不滿，而在網上刊登相關言論，經詢問後，依涉嫌恐嚇公眾及煽惑他人犯罪等罪嫌，移送管轄地檢署偵辦。
+林姓嫌犯肇逃被捕後，還辯稱是因為對方挑釁針對他，才會憤而開車行凶，這樣的說法讓爺爺實在無法接受。被害陳姓護理師爺爺說：「（我孫女）掛口罩說在挑釁，只是下班而已，有夠惡劣，惡劣成這樣，已經百日了昨天，今天18號了。」
 
-北市警透露，經統計自114年12月19日至115年12月18日為止，共查獲恐嚇危安案件59件，分析主要透過社群平台發文、留言或利用通訊軟體傳送恐嚇訊息。犯罪態樣包括揚言仿效重大刑案、隨機傷人、恐嚇政府機關及公眾人物、威脅特定人士人身安全，以及揚言於公共場所放置爆裂物等，而其中涉及火車站、捷運及機場等大眾運輸安全者計有5件。
+數著孫女離開的日子，家屬至今難以走出傷痛，如今案件也有了最新進展。台中地檢署襄閱主任檢察官李俊毅說：「檢察官認被告涉犯殺人罪嫌，依國民法官法程序提起公訴。」
 
-北市警呼籲，民眾於網路發言應謹慎，切勿因一時情緒或出於玩笑，散布恐嚇言論，如涉犯刑法第151條恐嚇公眾、第153條煽惑他人犯罪或第305條恐嚇危害安全等罪，最重可處2年有期徒刑。對於任何恐嚇行為，警方必定依法嚴辦，全力維護治安，以安民心。
+地檢署偵查終結，查出雙方根本素不相識，護理師也沒有任何理由挑釁對方，檢方認定林姓駕駛並非單純過失致死，而是涉嫌故意殺人，只是未來無論判得多重，都換不回護理師寶貴的性命，一家人再也無法團圓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F25%2Fd6%2F66%2F0e%2F25d6660ef96b81a608e96c9bb2684f4b.webp&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113482.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113531.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113477.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113529.jpg"></div>
 
-標籤：地檢署、恐嚇、攻擊、貼文、北市警、移工遊行
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113528.jpg"></div>
 
-
----
-### 台南殺警案林信吾改判無期徒刑　黃偉哲：無法接受 - 政治
-
-*2026-12-18 17:01｜華視新聞網*
-
-台南殺警案林信吾改判無期徒刑 黃偉哲：無法接受
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F25%2Fd6%2F66%2F0e%2F25d6660ef96b81a608e96c9bb2684f4b.webp&q=75" alt="資料照"></div><p align="center"><em>資料照</em></p>
-
-台南市於 2022 年 8 月發生殺警案，台南市警二分局民權派出所員警凃明誠、曹瑞傑，遭明德外役監逃犯林信吾砍 55 刀殉職。林信吾一審遭判兩個死刑，林不服判決提起上訴。二審於今（18）日宣判，台南高分院改判無期徒刑，可上訴。對此，台南市長黃偉哲發聲表示，「對無期徒刑判決予以尊重，但無法接受。」
-
-黃偉哲指出，台灣是司法獨立國家，對於法院、法官判決予以尊重，但法官的判決後也應該可受全民公評。
-
-黃偉哲表示，殺警案是極其殘忍、沒有人性，對執法人員無情的殺戮，這樣的一個人說事後有悔意，社會是不相信的，更不用提家屬的悲痛。
-
-黃偉哲說，對無期徒刑判決予以尊重，但無法接受。黃偉哲指出，看看有什麼司法救濟管道能夠重新審視案子，讓慘絕人寰的血案重新被思考。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-林信吾殺2警二審改判無期 台南高分檢將上訴
-
-總統府賀年卡三羊開泰超飽滿 設計師：像阿嬤餵飽的羊
-
-大選落幕「8席立委缺額」 中選會公告：1/4~8受理候選登記、3/13補選
-
-台南殺警案二審逃死！ 林信吾改判無期徒刑
-
-總預算普發現金先予動支案 藍營人數優勢立院二讀通過
-
-立院通過民眾黨團提案 國會同意前停發水庫光電執照
-
-藍委不滿三班護病比分階段實施 要求石崇良下台負責
-
-殺警案林信吾改判無期徒刑 黃偉哲：無法接受
-
-白提成立曠世智能案調查委員會 立院逕付二讀交協商
-
-賴清德19日辦新科縣市長策勵營 邀卓榮泰陳其邁經驗分享
-
-因應國際局勢 卓榮泰指示全力配合立院完成總預算審議
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2F1f%2Fb2%2F4c%2Fab1fb24c772b72aef3e66d78daa32778.webp&q=75"></div>
-
-標籤：黃偉哲、林信吾、台南殺警案
+標籤：台中、車禍、起訴、殺人罪、死亡意外
 
 
 ---
-### 基隆幼兒園虐童案偵結！11幼童身心受創　負責人、教保員5人遭起訴求重刑 - 社會
+### 蝙蝠俠.沙丘.007全包辦　派汀森被虧搶光演員飯碗 - 國際
 
-*2026-12-18 14:34｜華視新聞網*
+*2026-12-18 17:35｜華視新聞網*
 
-基隆幼兒園虐童案偵結！11幼童身心受創 負責人、教保員5人遭起訴求重刑
+蝙蝠俠.沙丘.007全包辦 派汀森被虧搶光演員飯碗
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F69%2Fd4%2Fb9%2F40%2F69d4b94041fefde845cebc1e2c72af4f.webp&q=75" alt="示意圖/資料照"></div><p align="center"><em>示意圖/資料照</em></p>
+蝙蝠俠的披風都還沒脫下，就準備換上007的西裝！好萊塢男星羅伯派汀森，不到一年就有5部新片接連登場，被網友調侃快要搶光大家的飯碗。而即將在蝙蝠俠續集中與他同台的漫威男星賽巴斯汀史坦，戲路同樣讓人出乎意料，先前才演出年輕版美國總統川普的他，如今又傳出有望飾演烏克蘭總統澤倫斯基。
 
-基隆市七堵區某幼兒園今年6月爆發虐童案，先是一名家長發現幼童身上有多處傷痕，意外揭露出疑似至少20名孩童遭到不當對待。對此，基隆地檢署今（18）日表示，業經偵查終結，對被告林姓負責人和4名教保員提起公訴，其中有2名被告雖坦承客觀施暴行為，但強調是管理班級秩序，另外其餘被告則全面否認犯行，因此建請法院從重量刑。
+公路上帥氣登場，漫威宇宙這位酷寒戰士，好萊塢男星賽巴斯汀史坦，如今更把戲路拓展到國際政壇，根據好萊塢報導者獨家消息，史坦有望化身烏克蘭總統澤倫斯基，出演傳記片重現他從喜劇演員，到成為戰時領袖的傳奇歷程。
 
-檢方表示，案發於6月17日一名家長發現其幼童身上有多處傷痕，經要求幼兒園提供監視器錄影畫面，並通報基隆市府後，由基隆市警察局第三分局報請基隆地檢署婦幼專組檢察官指揮偵辦，經過調查，林姓負責人和林姓、劉姓中班教保員，以及黃姓、楊姓大班教保員於6月5日至17日間，在幼兒園內分別對11名幼童施以徒手拍打、拉扯、拍推幼童之頭部、身體、四肢等強暴行為，妨害幼童自由行動之權利及行無義務之事。
+烏克蘭總統澤倫斯基VS.美國總統川普(2025.02.28)說：「如果沒有我們提供的軍事裝備，這場戰爭兩個禮拜就結束了，(三天就會結束)，(我聽普丁說過了)。」但有趣的是早在兩年前，史坦就曾化身另一位國家領袖，正是這位曾在白宮和澤倫斯基，爆發激烈口角的美國總統川普。
 
-涉案教保員的暴力行徑，不僅導致2名幼童受有多處身體上的傷害，多數幼童也在經心理諮商治療後，分別被評估出現心理壓力、睡眠夜驚狀況、缺乏安全感、自傷等情形，足以影響幼童之身心健全或自然發育。
+《狂人法則》片段說：「真相是什麼東尼，什麼才是真相，你知道什麼是真相嗎，你說的是真相，我說的也是真相，他說的也是真相，人生中究竟什麼才是真相，否認一切什麼都別承認。」
 
-檢方指出，林姓負責人和上述4名教保員，均涉犯刑法第286條第3項、第1項之加重妨害幼童身心之健全、兒童及少年福利與權益保障法第112條第1項前段、刑法第304條第1項之成年人故意對兒童犯強制等罪嫌。此外，林姓、劉姓教保員就犯罪事實三所為，還涉犯兒童及少年福利與權益保障法第112條第1項前段、刑法第277條第1項之成年人故意對兒童犯傷害罪嫌。
+憑藉著演出年輕版川普，首度入圍奧斯卡最佳男主角，如今又有望詮釋另一位國家領袖，不過論戲路之廣，還真比不過好萊塢這個人。實境誘捕片段說：「誘餌丹。」從備受爭議的，電視節目主持人。
 
-檢方表示， 11名幼童年僅4至6歲，身心發展尚未成熟，自我保護及反抗能力薄弱，對於成人具有高度依賴性，而幼兒園原應為幼兒安全成長、學習及接受照顧之場所，但被告5人竟利用此一照顧關係，對幼兒施以暴力，反成為幼兒遭受恐懼及傷害之來源。林姓、劉姓教保員雖坦承客觀施暴行為，然仍推諉係為管理班級秩序；林姓負責人以及黃姓、楊姓教保員則全面否認犯行，並飾詞卸責等犯後態度之情狀，建請法院審酌，從重量刑。
+《奧德賽》片段說：「來人把這些乞丐趕出去。」再穿越時空來到伊薩卡島，變身一心想迎娶王后的貴族。《沙丘》第三部片段說：「我喜愛兒童故事。」甚至一路跑去厄拉科斯星球，化身擅長變臉偽裝的神祕反派。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611273105826.jpg&q=75"></div>
+好萊塢男星羅伯派汀森，不到一年的時間，就有5部新片接連登場。明年年初派汀森，還要搭檔金獎影帝挑戰銀行劫案，加上11月正式獲選成為新任007，讓不少網友忍不住調侃怎麼又是你。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611163101758.jpg&q=75"></div>
+好萊塢男星羅伯派汀森說：「我也沒接那麼多工作啊，都只是些小角色，不過就是分到一點麵包屑而已，(你看到那些網路迷因有什麼反應)，不然你要我怎麼辦拒絕演出嗎。」這兩位戲路多變的好萊塢男星，接下來還會在蝙蝠俠續集當中同台亮相，兩人下一回又會化身誰，恐怕連影迷都猜不到。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113094.jpg&q=75"></div>
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-標籤：基隆、地檢署、公訴、虐童案、幼兒園
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113504.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113503.jpg"></div>
+
+標籤：電影、美國、好萊塢、羅伯派汀森、澤倫斯基
 
 
 ---
@@ -668,11 +794,13 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 
 卡西法無臉男龍貓等經典角色，通通都出現在衣服上，日系服飾品牌，再度和吉卜力工作室合作，重現《龍貓》、《神隱少女》等作品，獨有的魅力和世界觀，掀起影迷熱烈討論，各大品牌看準商機，和各種人氣經典IP合作，讓粉絲進入滿滿的回憶殺。
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/images/96/79/e1/df/9679e1df407283067810a649ed3bbb5e.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9e%2Fb6%2F8d%2F34%2F9eb68d34854e043a41ce713b4b7b7192.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9e/b6/8d/34/9eb68d34854e043a41ce713b4b7b7192.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202609%2F202609243082461.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609243082461.jpg"></div>
 
 標籤：商品、聯名、寶可夢、初代
 
@@ -704,6 +832,8 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 
 未來，國票證券將持續結合企業與各分公司的在地資源，深化對不同族群的關懷與支持，讓「全台愛心列車」不只傳遞年末的溫暖，更逐步累積企業與地區之間互助的關係，實踐國票證券與在地共好的永續價值！
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F5c%2F44%2F2d%2F835c442dff1b05adac63c59933d4b9d6.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113036.jpg&q=75"></div>
@@ -711,6 +841,34 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
 
 標籤：公益、國票證券
+
+
+---
+### 吳昇峰華麗轉身　考10張金融證照邁向第2人生 - 運動
+
+*2026-12-18 17:25｜華視新聞網*
+
+吳昇峰華麗轉身 考10張金融證照邁向第2人生
+
+曾經在棒球國際賽場上叱吒風雲，被稱為「最強銀行員」的業餘投手吳昇峰，前陣子在社群上宣布要卸下選手的身分！他原本效力的是合作金庫棒球隊，因為近年來，感受到體能還有投球成績下滑，他也提前準備，考取了10張金融證照，接下來會依照球隊還有公司的安排，轉當銀行行員！
+
+賽事主播說：「喔唷，最強銀行員，吳昇峰。」在今年的中華職棒明星賽，中華隊使出「傳奇球員卡」，讓這位曾經的國際賽功臣吳昇峰，登上投手丘！現年39歲的他，效力於業餘成棒合作金庫棒球隊，從2017年開始陸續披上國家隊戰袍，2018雅加達亞運，對南韓先發5局、只失掉1分，獲得了「抗韓英雄」的美名。然而吳昇峰在今年12月宣布，要卸下選手身分。
+
+合作金庫棒球隊投手吳昇峰說：「其實這個決定不是我自己決定，因為是由教練團，公司的安排，其實因為近幾年表現下滑，受傷勢影響，所以在今年就退役，我覺得也很預料之中的事情，我就有在2年前，開始準備金融證照，因為就怕有這麼一天我會下去，以備不時之需。」
+
+最近幾年，投球數據下滑，吳昇峰也提早鋪路，考取10張金融證照，等待球團還有公司的吩咐，到銀行報到。然而回顧球員生涯，沒有想像中順遂，他高中畢業曾經擔任職棒練習生，但是一直到大學，都沒有敲開職棒大門，也成為心裡小小的遺憾。
+
+合作金庫棒球隊投手吳昇峰說：「可能就像我講的，沒有踏上職棒的環境，尤其看到職棒環境特別地好，球迷這麼多，球員的薪水也高，那所以其實是有點羨慕啦，當時如果環境有這麼好，或許自己做的改變，可能就不一樣了。」
+
+即使沒有踏上職棒舞台，但是從業餘投手一路投進國家隊，吳昇峰的棒球路，依然走得很紮實，接下來他卸下球衣、開啟新生活，將繼續在金融職場，當「最強銀行員」。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/62/d3/70/61/62d37061cabdbeedbb549fd25ba8a5e0.webp"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F25%2Fd6%2F66%2F0e%2F25d6660ef96b81a608e96c9bb2684f4b.webp&q=75"></div>
+
+標籤：棒球、轉行、投手、金融、吳昇峰
 
 
 ---
@@ -745,6 +903,8 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 冷空氣升級！挑戰強烈大陸冷氣團 「這2天」全台急凍
 
 把握今短暫好天氣！ 明降雨增 週末斷崖式降溫濕冷
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113331.jpg&q=75"></div>
 
@@ -781,6 +941,8 @@ F-16V新戰機再添3架！ 飛越太平洋1.5萬公里抵台
 從剛開始失敗了一千多片花葉，到現在她用一雙巧手做出各式精緻作品，為了不讓工藝失傳她也利用空閒時間，到學校社團擔任指導老師，帶領學生體驗這項傳統工藝。
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612173113172.jpg&q=75"></div>
 
@@ -828,6 +990,8 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 
 球芽基金到宜蘭頒獎 董子恩、岳少華鼓舞小球員
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611193102962.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610273094334.jpg&q=75"></div>
@@ -853,6 +1017,8 @@ MLB封館？ 新勞資協議持續卡關 主席現身說法
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
@@ -940,6 +1106,8 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 【台灣大事件】劉邦友血案 真相未明 真凶未緝｜華視新聞雜誌
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
 
 深耕在地母語教育 翁章梁：要讓孩子們聽懂台語俗諺
@@ -965,6 +1133,8 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 宜蘭縣代理縣長林茂盛說：「從我們腳所踏的土地，到我們呼吸的空氣，那從大海到我們的這一個平原，甚至到高山，都是我們在場館理面，所佈置的相關的內容。」
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
@@ -993,6 +1163,8 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 此外，台灣高鐵同步推出「校外教學團體」優惠專案，活動期間自2027/1/1至2/28（高鐵公告之疏運期間不適用），並擴大適用對象，除學校團體外，亦開放高中（含）以下「政府立案之公私立短期補習班」或「政府立案之兒童課後照顧服務中心」學生團體申請。
 
 總人數11人（含）以上團體搭乘指定車次，國、高中生可享標準車廂對號座全額票價75折，孩童及小學生享全額票價4折優惠；同行帶隊老師亦可享75折優惠，每11位團體成員中至多可包含2位帶隊老師，以此類推。歡迎學校、補習班及課後照顧服務中心把握優惠期間，及早規劃寒假團體行程，帶領學生搭乘高鐵探索各地風光，為寒假增添豐富多元的學習與旅遊體驗。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ff1%2Ff3%2Fd3%2F6f%2Ff1f3d36fc8d1e53f30e7ce33fc8f0885.webp&q=75"></div>
 
@@ -1038,6 +1210,8 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 藍委提議每人普發1萬元「石油津貼」 主計長：先以凍漲為主
 
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
@@ -1067,6 +1241,8 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 不只台灣女孩，還有台灣男孩，像是BTS師弟團CORTIS，CORTIS成員趙雨凡說：「準備好了嗎。」，成員中的趙雨凡，以及&TEAM成員王奕翔，都是來自台灣新北，還有一個團體，讓粉絲等好久，今(5)日下午約4點半，終於走進機場入境大廳，有24個人的大型團tripleS，成員中的許念慈，則是台灣台北人，5位台灣囡仔，這次都隨團回家鄉演出。
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
+
+<div align="center"><img src="https://i3.wp.com/i.ytimg.com/vi/EOhTK6a4K0I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 

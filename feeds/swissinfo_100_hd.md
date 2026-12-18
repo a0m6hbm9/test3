@@ -1,8 +1,156 @@
+### 涉嫌训练中国军方飞行员　美前陆战队军官自澳洲引渡返美
+
+*2026-12-18 09:50｜更新：2026-12-18 10:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92566056.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿18日电） 美国司法部今天表示，前美国陆战队军官杜甘（Daniel Duggan）已从澳洲引渡至美国，将面临涉嫌非法训练中国军方飞行员的指控。
+
+法新社报导，美国哥伦比亚特区联邦检察官皮洛（Jeanine Pirro）指出，预计杜甘明天将首度在华盛顿法院出庭。
+
+皮洛在声明中表示：「杜甘利用自己担任美国陆战队飞行员所累积的专业知识，协助训练与中国军方有关联的军事人员，完全未取得美国法律规定的必要授权。」
+
+皮洛还说：「我国军方投入大量资源，培养世界上最优秀的作战人员，这些专业知识是为了保卫美国，而不是提升外国军队的作战能力。」
+
+杜甘现年57岁，曾是AV-8B猎鹰式攻击机（AV-8B Harrier）飞行员，2002年从美国陆战队退役，退役时官拜少校，他于2016年放弃美国国籍，成为澳洲公民。
+
+他于2017年在美国遭到起诉，罪名是涉嫌在南非一所飞行学校任职期间，训练中国军方飞行员在航空母舰上降落。
+
+杜甘被控洗钱，以及违反美国「国际武器贸易条例」（ITAR）和「武器出口管制法」（AECA），若所有罪名均成立，最高可被判处65年徒刑。
+
+美国人若未取得国务院核发的许可，不得向外国军方提供国防服务。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 义大利外海移民船遇难　至少14人溺毙
+
+*2026-12-18 09:20｜更新：2026-12-18 10:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92566042.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社罗马18日电） 义大利红十字会表示，一艘载运移民的小艇今天摸黑航行时撞上兰佩杜萨岛（Lampedusa Island）外海岩石，至少14人溺毙。
+
+义大利红十字会人员莱（Alessia Lai）告诉法新社，救援人员已救起32名生还者，义大利海岸防卫队仍在附近海域搜寻其他人。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 瑞士主导的研究发现：经济增长不一定带来幸福
+
+*2026-12-18 08:33｜SWI swissinfo.ch*
+
+洛桑大学牵头的一项国际研究发现，只要 基本需求 得到满足，即使 收入 不高，人们也能感到生活 幸福 。该研究认为，减少生产和 消费 未必需要牺牲 幸福感 ，但摆脱对 经济增长 的依赖仍是一大挑战。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/00589f657dd3b1fe97d44b483bd9cd674516b201-92543355.jpg?w=1200&ssl=1&quality=75" alt="研究发现，高收入并非幸福的必要条件。"></div><p align="center"><em>研究发现，高收入并非幸福的必要条件。</em></p>
+
+研究发现，高收入并非幸福的必要条件。 Keystone-SDA
+
+根据这一前提，由洛桑大学(UNIL)牵头开展、于12月15日发表的一项国际研究指出，人们或许可以用更少的资源实现更高的幸福度。
+
+洛桑大学博士生、该研究的第一作者莉娅·坦贝格(Lea Tamberg)在大学发布的新闻稿中表示，这种方式“能够在不牺牲幸福感的前提下减少生产和消费”。研究认为，这正是实现“幸福去增长”(happy degrowth)的关键。
+
+对于消费水平尚不足以满足基本需求的国家，经济增长应优先用于满足这些需求。洛桑大学指出，研究结果强调了直接关注民众需求的重要性，而不是不惜一切代价追求经济增长。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2025/07/5bf5aa1afd078ae9c4224a821cfac6fc5a54ba5b-89680889.jpg?w=1200&ssl=1&quality=75" alt="瑞士居民对生活总体感到满意。"></div><p align="center"><em>瑞士居民对生活总体感到满意。</em></p>
+
+此内容发布于 2025年07月21日 根据一项调研，瑞士德语区和法语区的居民对自己的生活总体表示满意。线上比价服务平台Moneyland的这项调研也发现，受访者对政治状况和个人财务的评价则较低。
+
+为了开展这项研究，由洛桑大学牵头的专家团队分析了2009-2022年间收集的130万个数据点。这些数据来自盖洛普世界民意调查(Gallup World Poll)，该调查每年进行一次，要求受访者以0-10分评价自己的生活质量。
+
+研究团队随后利用这些数据，衡量各种经济因素对生活质量的统计影响，例如国家财富或经济增长、个人收入，以及个人收入相对于他人收入的水平等。研究还将14项人类需求的满足程度纳入考量。
+
+这些需求包括营养、健康、社会联系、参与有趣的活动，甚至自由感等。研究人员随后测试了不同情景，以比较收入与人类需求满足程度各自带来的影响。
+
+结果发现，当人们被要求评价自己的幸福程度时，基本需求是否得到满足占据着重要地位。因此，即使收入不高，人们也有可能拥有良好的生活质量。这项研究已发表于《柳叶刀·行星健康》(The Lancet Planetary Health)期刊。
+
+不过，研究作者也指出了这项研究的局限性。研究所设定的情景适用于社会运行不依赖经济增长的情况，而我们目前所处的社会并非如此。因此，要实现这一目标，首先必须摆脱对经济增长的依赖。
+
+中国相关研究也发现，收入与幸福感之间的关系并不简单。2026年发表于 《中国经济评论》的一项研究(英) 外部链接 ，以中国农村11个苹果种植社区的调查数据为基础，发现个人收入增加有助于提高生活满意度，但邻居收入提高却可能产生相反的影响。研究显示，除了收入本身，与他人的收入比较也是影响幸福感的重要因素。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+
+相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
+
+您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
+
+请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
+
+
+---
+### 日内瓦研究团队揭开“婴语”之谜
+
+*2026-12-18 08:30｜SWI swissinfo.ch*
+
+初次为人父母，看到小宝宝在怀里咿咿呀呀是不是心都化了？可别小看他们哼哼呀呀发出的几个声音，日内瓦大学的研究告诉你，那是他们使尽浑身解数要表达自己的需求和情绪呢。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/83545e9bfe0fd3972601de5750f4e5ae064f599a-92518520.jpg?w=1200&ssl=1&quality=75" alt="日内瓦研究团队揭开了婴儿语之谜"></div><p align="center"><em>日内瓦研究团队揭开了婴儿语之谜</em></p>
+
+日内瓦研究团队揭开婴儿发声的秘密。 Keystone-SDA
+
+在成人的世界，我们理所当然地认为，通过清晰的语言表达才能达到交流的目的。然而，如果有机会观察小宝宝成长，你会发现，三个月的小婴儿已经能通过细微的声音清楚表达自己的情绪了。如今，日内瓦大学的科研团队揭开了小宝宝们的婴语秘密。
+
+日内瓦大学日前宣布，尽管科学界已经对婴儿的啼哭声进行了大量研究，该校研究团队此次将关注点转向那些不易察觉的细微声音变化。
+
+研究人员收集了360段婴儿的在自然情景下的声音录音。这些婴儿的年龄从出生仅1天到12个月不等。研究成果发表于《发展科学》( Developmental Science ) 期刊。
+
+在一项听力测试中，研究团队向79位成年受试者播放了采集的录音，但并未说明声音收集时的具体场景。测试结果显示：仅凭声音，所有受试者均可准确判断出婴儿当时感到满足还是不开心。从6个月大开始，婴儿传递情感信号变得更加清晰，因为他们的发声在声学特征上逐渐变得更加丰富和细腻。
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/06/290486325_highres.jpg?w=1200&ssl=1&quality=75" alt="新生儿的手"></div><p align="center"><em>新生儿的手</em></p>
+
+此内容发布于 2026年07月10日 “不婚不育保平安”“养娃太贵了”-这些年，类似的话在中国社交媒体上越来越常见。年轻人为何不愿结婚生子，已经成为中国社会热议的话题。而放眼全球，低生育率同样困扰着越来越多国家。
+
+然而，另一项发现尤其值得关注：婴儿声音的“可爱”魔力似乎来自于其声音本身固定的声学特征。就像婴儿的大眼睛和胖嘟嘟的脸蛋一样，他们的声音能够唤起人们积极的情感和保护欲。这种反应不受婴儿年龄的影响，与听者是否育有子女也无关。只有当声音明显流露出不悦或紧张的情绪时，“可爱”的魔力才会消失。
+
+研究还发现，父母与无子女受试者在反应上存在微妙差异。相比无子女的受试者，父母对负面或无明显情感倾向的声音接受度明显更高，判断婴儿情绪时也更加果断。这似乎表明，亲自育儿的父母不仅对声音的细微差别更加敏感，也更能包容婴儿哼哼唧唧，表达不满的声音。
+
+日内瓦大学建立的这一数据库已在线上向公众开放。这项研究不仅将帮助人们进一步理解父母与子女之间的情感纽带，还有望为开发能够及早识别儿童需求的工具提供支持。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
+
+相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
+
+您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
+
+请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
+
+
+---
+### 菲律宾副总统杜特蒂遭弹劾解职　称接受参议院裁决
+
+*2026-12-18 08:05｜更新：2026-12-18 08:35｜SWI swissinfo.ch*
+
+菲律宾副总统杜特蒂遭弹劾解职 称接受参议院裁决
+
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92565195.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社纳卯18日电） ）菲律宾副总统萨拉．杜特蒂（Sara Duterte）今天表示，她接受参议院对她的弹劾解职决定，并期待以「一般公民」身分度过圣诞节，但并未完全排除采取法律行动的可能性。
+
+弹劾法庭认定，萨拉涉及无法合理说明财产来源的罪名成立，并禁止她担任公职。裁决公布后，萨拉在家乡纳卯市（Davao City）告诉支持者，他们仍应感到自豪。
+
+萨拉在出席弥撒活动后说：「我们应该为自己没有向政客屈服而感到欣慰。过程中没有谈判，也没有利益交换争取他们的票。」
+
+她提到：「昨天的裁决并不令人意外，因为这些攻击已持续3年…（但）我接受这项裁决。」她并补充，不会要求支持者以她的名义上街抗议。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
 ### 圣婴现象搅局　泰国冬天异常炎热
 
 *2026-12-18 07:50｜更新：2026-12-18 08:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564975.jpg%3Fver%3Dcb9a86d8&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564975.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社曼谷18日电） 泰国今年冬天异常炎热，白天气温高达摄氏35至36度，比往年高出约2度；政府气象专家指出，强烈的圣婴现象是一大主因。
 
@@ -26,7 +174,7 @@
 
 *2026-12-18 07:20｜更新：2026-12-18 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564813.jpg%3Fver%3Da65a0264&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564813.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社阿散索尔18日电） 印度东部西孟加拉邦一座煤矿场13日晚间发生爆炸后，最新统计资料显示罹难人数今天增加6人至42人，救难人员在充斥有毒气体的高温地下坑道内持续搜救。
 
@@ -56,7 +204,7 @@
 
 *2026-12-18 06:50｜更新：2026-12-18 07:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564827.jpg%3Fver%3D4a1dbf57&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564827.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社莫斯科18日电） 亲俄罗斯地方领导人表示，乌克兰今天对乌克兰东部俄罗斯控制的卢甘斯克地区发动攻击，造成3人死亡、8人受伤。
 
@@ -76,7 +224,7 @@
 
 *2026-12-18 06:35｜更新：2026-12-18 07:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564683.jpg%3Fver%3Df1ec238a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564683.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎17日电） 法国今天通过立法，明确规定婚姻并不代表配偶负有发生性行为的义务。
 
@@ -112,7 +260,7 @@
 
 *2026-12-18 06:35｜更新：2026-12-18 07:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564711.jpg%3Fver%3Dc695d308&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564711.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社布鲁克林17日电） 中国厨师梁杰财在纽约地铁遇害将举行告别式。这起在纽约地铁发生的谋杀案，引发社区公愤与北京谴责。
 
@@ -150,7 +298,7 @@
 
 *2026-12-18 06:35｜更新：2026-12-18 07:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564669.jpg%3Fver%3Df3050dba&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564669.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿17日电） 一名美国官员今天告诉法新社，在有报导称川普政府施压古巴官员离境、否则恐面临入侵后，古巴共产政府部分成员已向华府求助，希望能流亡海外。
 
@@ -180,7 +328,7 @@
 
 古巴批美加强侦察飞行 控监控军事设施与航运
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564697.jpg%3Fver%3D0c4698d8&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564697.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那17日电） 古巴武装部队今天谴责美军过去10个月来在古巴岛附近加强侦察飞行，指控美方无人机与侦察机监控军事设施与海上航运。
 
@@ -198,7 +346,7 @@
 
 *2026-12-18 06:20｜更新：2026-12-18 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564605.jpg%3Fver%3Da746a24b&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564605.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿17日电） 美国商务部长卢特尼克（Howard Lutnick）今天就辉达（Nvidia）丑闻出席听证会作证，遭联邦参议员接连炮轰。他反驳外界指控他轻忽国家安全、应该辞职的声浪。
 
@@ -224,7 +372,7 @@
 
 伊朗革命卫队：4艘油轮荷莫兹海峡触雷爆炸
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564432.jpg%3Fver%3D641e324e&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564432.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社德黑兰17日电） 据伊朗官方媒体报导，伊斯兰革命卫队今天表示，4艘油轮试图通过荷莫兹海峡（Strait of Hormuz）时触雷爆炸。
 
@@ -246,7 +394,7 @@
 
 *2026-12-18 04:35｜更新：2026-12-18 05:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564374.jpg%3Fver%3Dfef3ff1c&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564374.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨18日电） 澳洲针对去年邦代（Bondi）枪击案进行的调查今天认定，情报机关无须为此负责，但指出在反犹太主义氛围下，澳洲犹太人面临「重大且持续」的威胁。
 
@@ -292,7 +440,7 @@
 
 *2026-12-18 04:35｜更新：2026-12-18 05:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92564388.jpg%3Fver%3D29a30b2a&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i3.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92564388.jpg?w=1200&ssl=1&quality=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京18日电） 日本通膨压力持续升高，日圆疲弱与能源价格飙涨更推升物价，日本中央银行日本银行（BoJ）今天决议升息，将基准利率调高至1.5%。市场预期日银明年可能持续升息，但国内消费疲弱及金融市场波动，也为后续货币政策增添变数。
 
@@ -1309,89 +1457,3 @@ ILO的研究估计，女性占多数的工作中，有28%受到AI革命威胁，
 在 Google 上优先显示 Swissinfo
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 南韩军方：北韩朝黄海方向　至少发射一枚不明飞行物
-
-*2026-12-16 09:35｜更新：2026-12-16 10:10｜SWI swissinfo.ch*
-
-南韩军方：北韩朝黄海方向 至少发射一枚不明飞行物
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92551314.jpg%3Fver%3Dccdd678b&q=75" alt="afp_tickers"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社首尔16日电） 南韩军方表示，北韩今天朝黄海方向发射至少1枚不明飞行物。北韩前一日才宣布加强自身核武态势的计画。
-
-南韩合同参谋本部（JCS）表示：「北韩朝黄海发射不明飞行物。」
-
-尽管联合国长年实施制裁，北韩仍持续发展核武，并一再宣称，北韩拥核地位永久且不可逆转。
-
-北韩15日表示，计划「重新调整」核武态势，以因应其所称美国、南韩与日本日益升高的军事威胁。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
-### 经济前景向好，瑞士企业招聘仍持谨慎态度
-
-*2026-12-16 08:30｜SWI swissinfo.ch*
-
-尽管经济预测显示，瑞士经济有望在2027年实现稳健增长，瑞士企业在招聘方面仍持谨慎态度。虽然三分之二的企业都表示难以找到合格人才，但整体就业前景预期仍处于近年来的较低水平。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F0d04d631011c3819d6c01f7c37e644c0a64d98d7-92507498.jpg%3Fver%3D3ee0fed5&q=75" alt="尽管三分之二的瑞士企业表示难以招聘到合格人才，但求职者的就业前景预期仍处于近年来的低位。"></div><p align="center"><em>尽管三分之二的瑞士企业表示难以招聘到合格人才，但求职者的就业前景预期仍处于近年来的低位。</em></p>
-
-尽管三分之二的瑞士企业表示难以招聘到合格人才，但求职者的就业前景预期仍处于近年来的低位。 Keystone-SDA
-
-瑞士招聘机构万宝盛华集团(ManpowerGroup)日前的调查显示，大多数雇主将重点转向培训现有员工来应对技能人才短缺问题。
-
-集团日前发布的报告指出，2027年第一季度净就业前景指数(Net Employment Outlook, NEO) 经季节性调整后为23%。与前几个季度相比，该指数略有回升，但仍比去年同期低两个百分点。与其他国家和地区相比，瑞士指数低于31%的全球平均水平，但略高于欧洲地区21%的比例。
-
-由全球人力资源机构万宝盛华集团(ManpowerGroup)自1962年起按季度发布的前瞻性劳动力市场指标，用于衡量各国家或地区雇主对下一季度员工人数增减的整体预期。
-
-根据万宝盛华集团雇佣前景调查报告官方说明，该指数的计算方式如下：
-
-净就业前景指数(%)=预计下一季度增加员工人数的雇主比例(%)−预计下一季度减少员工人数的雇主比例(%)
-
-该指数的取值范围在-100%至+100%之间，以0%为分界线：
-
-• 正值(> 0%)：表示整体招聘意愿偏向乐观，计划增员的雇主多于计划减员的雇主。数值越高，代表劳动力市场越活跃;
-
-• 零值(= 0%)：表示计划增员与计划减员的雇主比例持平，市场处于观望或均衡状态;
-
-• 负值(< 0%)：表示整体招聘意愿偏向收缩，计划裁员或减员的雇主多于增员的雇主。
-
-在正式发布和新闻引用时，万宝盛华通常会使用经季节性调整后的数据。这是为了剔除天气变化、传统生产周期或公共假期等季节性因素对招聘的短期干扰，从而更真实地反映长期用工趋势。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F11%2F3e9b277f595c50889be8f676902f851009b77e9b-92447231.jpg%3Fver%3Dcd1afcce&q=75" alt="就业晴雨表显示，人们越来越担心失去工作。"></div><p align="center"><em>就业晴雨表显示，人们越来越担心失去工作。</em></p>
-
-此内容发布于 2026年12月01日 一项职场调研发现，员工对工作稳定性的担忧日益加剧，工作压力也持续居高不下。
-
-尽管瑞士经济前景向好，但企业仍旧采取谨慎的招聘态度。寻找合适人才依旧是企业面临的主要挑战。67%的雇主表示，因缺乏具有足够资质的候选人，难以填补岗位空缺。这也增加了企业招聘计划的不确定性：27%的企业负责人尚不确定是否要扩充员工队伍。
-
-调查显示，企业最难招聘的是熟练技术工人，24%的受访企业将其列为最紧缺人才；其次是工程技能人才，占20%；掌握人工智能工具应用技能的人才排名第三，占17%，高于传统信息技术(IT)人才的15%。此外，分别有13%的企业表示，人力资源、客户服务以及人工智能模型和应用开发领域的人才也较为紧缺。
-
-自动化并非企业裁员的主要原因。有裁员计划的企业中，仅六分之一将自动化列为裁员原因。
-
-万宝盛华集团瑞士区总经理埃里克·让纳罗(Eric Jeannerod)在相关新闻稿中表示：“上述数据表明，瑞士劳动力市场并不存在统一的就业状况。行业、地区及职业不同，就业形势千差万别。这要求企业及求职者都需具备较强的适应能力。”
-
-为解决技能人才短缺问题，84%的受访企业已经采取或计划采取相应措施。其中，最普遍的解决方案是持续为员工提供培训，同时提高工作时间安排的灵活性；增加学徒岗位、实习机会及职业融入项目。此外，约十分之一的企业计划进一步发挥临时雇员的作用。
-
-让纳罗提到：“由于许多企业招聘新人都比较谨慎，因此需要采取较为灵活的解决方案。”他认为，临时岗位既能填补人员缺口，又不必承担长期用工承诺。对求职者而言，临时工作也是积累职业经验的机会，而相关经验通常会在应聘过程中起到关键性作用。
-
-除了专业技能，企业还十分看重所谓的软技能。当两位候选人在专业能力上旗鼓相当时，相关工作经验、团队合作能力以及抗压能力，往往决定最终成败。
-
-46%的企业将合作能力与团队精神列入遴选标准，排在之后的依次是专业素养与职业道德(42%)；灵活性及适应能力(36%)；批判性思维及问题解决能力(25%)和沟通能力(19%)。相比之下，仅有15%的企业将候选人学习新数字技能的意愿视为重要的招聘考量。
-
-让纳罗指出：“尽管人工智能工具应用人才是最难招聘的技术人才之一，但在招聘过程中，只有约七分之一的企业会关注候选人是否愿意学习新的数字技能。”
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75" alt="符合JTI标准"></div><p align="center"><em>符合JTI标准</em></p>
-
-相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
-
-您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
-
-请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
