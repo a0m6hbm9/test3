@@ -34,7 +34,7 @@ NHK主播說：「緊急地震速報，北海道東部發生強震，請遠離�
 
 台灣淪晶片走私轉運樞紐？ 美國在台協會AIT電文曝
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113603.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113603.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113604.jpg&q=75"></div>
 
@@ -206,9 +206,9 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113111130.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/c1/50/61/c0/c15061c09421208eaf2f98964b2beb52.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc1%2F50%2F61%2Fc0%2Fc15061c09421208eaf2f98964b2beb52.webp&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/72/07/bc/e4/7207bce4922ed4695a2d2bea1db1186f.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F72%2F07%2Fbc%2Fe4%2F7207bce4922ed4695a2d2bea1db1186f.webp&q=75"></div>
 
 標籤：台中、唱歌、里長、大里、阿腰姐
 
@@ -288,11 +288,11 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 另外從20日起一路到明年1月1日，還有54場免費戶外音樂會，分別在文化公園、中正公園演出，由學生樂團、市民樂團與海外團隊輪番演出，從地中海、波蘭爵士到大編制管樂，曲風各有特色！
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109225.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109225.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611013096177.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610103088275.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610103088275.jpg&q=75"></div>
 
 標籤：演出、嘉義市、踩街嘉年華、管樂、管樂節
 
@@ -352,11 +352,11 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 未來，國票證券將持續結合企業與各分公司的在地資源，深化對不同族群的關懷與支持，讓「全台愛心列車」不只傳遞年末的溫暖，更逐步累積企業與地區之間互助的關係，實踐國票證券與在地共好的永續價值！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113549.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113549.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113550.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113546.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113546.jpg&q=75"></div>
 
 標籤：公益、國票證券
 
@@ -392,7 +392,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 東北季風減弱 清晨各地仍涼 迎風面零星雨
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113549.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113549.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113550.jpg&q=75"></div>
 
@@ -428,7 +428,7 @@ CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113604.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113603.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113603.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113601.jpg&q=75"></div>
 
@@ -612,9 +612,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113209.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113619.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612173113206.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113603.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 

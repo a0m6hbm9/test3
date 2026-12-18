@@ -2418,9 +2418,9 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F18%2Fpotal-nam-bat-cac-co-hoi-lon-cho-hop-tac-trung-viet-nham-thuc-day-xay-dung-cong-dong-chau-a-thai-binh-duong-916167518-21-41-39.png&q=75" alt="抓住中越合作大机遇，促进亚太共同体建设"></div><p align="center"><em>抓住中越合作大机遇，促进亚太共同体建设</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/2aoborc6czosrykadcy8qw5aoyeom8npttfu7rzu17-13-21-15.jpg?w=1200&ssl=1&quality=75" alt="连接越中传媒的数字之桥"></div><p align="center"><em>连接越中传媒的数字之桥</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F2aoborc6czosrykadcy8qw5aoyeom8npttfu7rzu17-13-21-15.jpg&q=75" alt="连接越中传媒的数字之桥"></div><p align="center"><em>连接越中传媒的数字之桥</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/16/vna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean-trung-quoc-lan-thu-29-915679616-21-35-58.jpg?w=1200&ssl=1&quality=75" alt="第49届东盟峰会：深化东盟与中国合作"></div><p align="center"><em>第49届东盟峰会：深化东盟与中国合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F16%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean-trung-quoc-lan-thu-29-915679616-21-35-58.jpg&q=75" alt="第49届东盟峰会：深化东盟与中国合作"></div><p align="center"><em>第49届东盟峰会：深化东盟与中国合作</em></p>
 
 標籤：越南留华青年知识分子网络正式成立
 
@@ -2470,9 +2470,9 @@ Saigon Co.op 副总经理阮玉胜表示，企业应将礼品市场作为提升�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F18%2Fpotal-nam-bat-cac-co-hoi-lon-cho-hop-tac-trung-viet-nham-thuc-day-xay-dung-cong-dong-chau-a-thai-binh-duong-916167518-21-41-39.png&q=75" alt="抓住中越合作大机遇，促进亚太共同体建设"></div><p align="center"><em>抓住中越合作大机遇，促进亚太共同体建设</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/2aoborc6czosrykadcy8qw5aoyeom8npttfu7rzu17-13-21-15.jpg?w=1200&ssl=1&quality=75" alt="连接越中传媒的数字之桥"></div><p align="center"><em>连接越中传媒的数字之桥</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F2aoborc6czosrykadcy8qw5aoyeom8npttfu7rzu17-13-21-15.jpg&q=75" alt="连接越中传媒的数字之桥"></div><p align="center"><em>连接越中传媒的数字之桥</em></p>
 
-<div align="center"><img src="https://i3.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/16/vna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean-trung-quoc-lan-thu-29-915679616-21-35-58.jpg?w=1200&ssl=1&quality=75" alt="第49届东盟峰会：深化东盟与中国合作"></div><p align="center"><em>第49届东盟峰会：深化东盟与中国合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F16%2Fvna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-cap-cao-asean-trung-quoc-lan-thu-29-915679616-21-35-58.jpg&q=75" alt="第49届东盟峰会：深化东盟与中国合作"></div><p align="center"><em>第49届东盟峰会：深化东盟与中国合作</em></p>
 
 標籤：在华越南侨胞愿贡献智慧、汇聚资源助力国家发展
 

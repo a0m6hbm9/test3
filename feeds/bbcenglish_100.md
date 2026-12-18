@@ -32,7 +32,7 @@ Between a fierce rebuke on a Epstein bill and his commerce secretary being grill
 ---
 ### Ukraine strikes Russian bridge to Crimea, Russia says
 
-*2026-12-18 15:16*
+*2026-12-18 18:22*
 
 Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
 
@@ -54,11 +54,11 @@ Police said people had been asked to leave the Scottish Event Campus to allow em
 
 
 ---
-### Justin Timberlake tells documentary he was abused as a toddler
+### Afghan men jailed for train sex attack on girl, 14
 
-*2026-12-18 12:49*
+*2026-12-18 18:04*
 
-A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
+Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.
 
 
 ---
@@ -70,11 +70,11 @@ Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% 
 
 
 ---
-### Afghan men jailed for train sex attack on girl, 14
+### Justin Timberlake tells documentary he was abused as a toddler
 
-*2026-12-18 18:04*
+*2026-12-18 12:49*
 
-Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.
+A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.
 
 
 ---
@@ -142,19 +142,11 @@ There has been an explosion in hacking in the last two months, hitting services 
 
 
 ---
-### Girlfriend will help choose my new eyes, says blind BBC journalist after surgery
+### 'Cult' priest who abused congregation members jailed
 
-*2026-12-18 10:22*
+*2026-12-18 13:55*
 
-The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.
-
-
----
-### Boy detained for 15 years for school murder attempt
-
-*2026-12-18 16:09*
-
-The boy, who is 16, had a hatred of women and was obsessed with killers, his trial hears.
+Chris Brain was convicted of rape and indecent assaults against 11 women in his congregation.
 
 
 ---
@@ -163,6 +155,14 @@ The boy, who is 16, had a hatred of women and was obsessed with killers, his tri
 *2026-12-18 15:46*
 
 The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.
+
+
+---
+### Girlfriend will help choose my new eyes, says blind BBC journalist after surgery
+
+*2026-12-18 10:22*
+
+The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.
 
 
 ---
@@ -182,11 +182,11 @@ England’s new era is given lift-off by a sensational bowling display that hand
 
 
 ---
-### 007 will return - James Bond game sequel revealed to be in the works
+### Boy detained for 15 years for school murder attempt
 
-*2026-12-18 18:08*
+*2026-12-18 16:09*
 
-The studio's boss Hakan Abrak said the game will be a continuation of First Light in "many ways".
+The boy, who is 16, had a hatred of women and was obsessed with killers, his trial hears.
 
 
 ---
@@ -230,27 +230,27 @@ Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own 
 
 
 ---
-### Football regulator opens investigation into Hull City
+### The future is now? Breaking down Netflix's £3.1bn World Cup swoop
 
-*2026-12-18 16:40*
+*2026-12-18 18:24*
 
-The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.
+BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.
 
 
 ---
-### Debutant Coates, 20, beats two-time winner Wright
+### Burgers to bullseye - butcher Coates beats ex-champion Wright
 
-*2026-12-18 17:26*
+*2026-12-18 18:26*
 
 Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.
 
 
 ---
-### Ferrari fire head of track engineering Togninalli
+### Football regulator opens investigation into Hull City
 
-*2026-12-18 10:23*
+*2026-12-18 16:40*
 
-Ferrari fire Matteo Togninalli from his position as head of track engineering.
+The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.
 
 
 ---

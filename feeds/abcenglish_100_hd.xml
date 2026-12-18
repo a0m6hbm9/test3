@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-18T18:00:00+00:00</updated>
+  <updated>2026-12-18T18:30:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,51 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://external-content.duckduckgo.com/ip3/www.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/abc-5050-quiz/107475980</id>
+    <title>ABC 50/50 quiz: Live Aid, Psycho, Medusa and dogs playing poker</title>
+    <updated>2026-12-18T18:30:00+00:00</updated>
+    <author>
+      <name>Lincoln Archer</name>
+    </author>
+    <content type="html"><![CDATA[<p>Each question in the ABC 50/50 quiz has only two options: one is right, the other is wrong. But be warned: we might try to trick you.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/abc-5050-quiz/107475980"/>
+    <summary>Each question in the ABC 50/50 quiz has only two options: one is right, the other is wrong. But be warned: we might try to trick you.</summary>
+    <category term="Games"/>
+    <published>2026-12-18T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/honeysuckle-creek-tracking-station-apollo-11-moon-landing-role/107455494</id>
+    <title>Moon landing technician too busy to notice 'one small step for man'</title>
+    <updated>2026-12-18T18:30:00+00:00</updated>
+    <author>
+      <name>Brooke Chandler and Grace Crivellaro</name>
+    </author>
+    <content type="html"><![CDATA[<p>One of the last living technicians of NASA's Apollo 11 mission says he was more impressed with the "out of this world" technology he was using than the moon landing itself.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/honeysuckle-creek-tracking-station-apollo-11-moon-landing-role/107455494"/>
+    <summary>One of the last living technicians of NASA's Apollo 11 mission says he was more impressed with the "out of this world" technology he was using than the moon landing itself.</summary>
+    <category term="Space"/>
+    <category term="History"/>
+    <category term="Space Exploration"/>
+    <category term="Technology"/>
+    <published>2026-12-18T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-19/why-people-behave-badly-at-airports/106909324</id>
+    <title>How the 'no-man's land' of airports influences our behaviour</title>
+    <updated>2026-12-18T18:30:00+00:00</updated>
+    <author>
+      <name>Kellie Scott</name>
+    </author>
+    <content type="html"><![CDATA[<p>Rude and frustrating behaviour that wouldn't normally fly in everyday life can seem rife in airports and on planes. And experts say there is a reason for that.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-19/why-people-behave-badly-at-airports/106909324"/>
+    <summary>Rude and frustrating behaviour that wouldn't normally fly in everyday life can seem rife in airports and on planes. And experts say there is a reason for that.</summary>
+    <category term="Travel and Tourism"/>
+    <published>2026-12-18T18:30:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772</id>
     <title>Security veterans reject Bondi inquiry's 'no intelligence failure'</title>
@@ -328,49 +373,5 @@
     <category term="Space"/>
     <category term="Aerospace Industry"/>
     <published>2026-12-18T06:05:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/albanese-defends-bondi-beach-terror-response-asio-funding/107517590</id>
-    <title>Albanese defends intelligence funding as Coalition questions Bondi findings</title>
-    <updated>2026-12-18T05:58:47+00:00</updated>
-    <author>
-      <name>Clare Armstrong</name>
-    </author>
-    <content type="html"><![CDATA[<p>The prime minister insists an extra $310 million for ASIO is not an admission of intelligence failures, as the Coalition challenges the royal commission's findings and maintains more could have been done to avert the Bondi attack.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/albanese-defends-bondi-beach-terror-response-asio-funding/107517590"/>
-    <summary>The prime minister insists an extra $310 million for ASIO is not an admission of intelligence failures, as the Coalition challenges the royal commission's findings and maintains more could have been done to avert the Bondi attack.</summary>
-    <category term="Federal Government"/>
-    <category term="Government and Politics"/>
-    <category term="Federal Parliament"/>
-    <published>2026-12-18T05:58:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980</id>
-    <title>Almost 200 victims' details leaked in Queensland justice department hack</title>
-    <updated>2026-12-18T05:53:47+00:00</updated>
-    <author>
-      <name>Isobel Gallagher</name>
-    </author>
-    <content type="html"><![CDATA[<p>Initial reviews of the Department of Justice's recent data breach have confirmed more than 11,600 files have been accessed.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980"/>
-    <summary>Initial reviews of the Department of Justice's recent data breach have confirmed more than 11,600 files have been accessed.</summary>
-    <category term="Cyber Security"/>
-    <category term="Cyber Crime"/>
-    <category term="Courts"/>
-    <published>2026-12-18T05:53:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-18/helen-haines-updates-supporters-on-rehabilitation/107518192</id>
-    <title>Helen Haines describes recovery as 'toughest battle of my life'</title>
-    <updated>2026-12-18T05:52:25+00:00</updated>
-    <content type="html"><![CDATA[<p>The federal MP says she's determined to remain optimistic as she continues rehabilitation for her injuries after being hit by a car outside her electoral office in October.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-18/helen-haines-updates-supporters-on-rehabilitation/107518192"/>
-    <summary>The federal MP says she's determined to remain optimistic as she continues rehabilitation for her injuries after being hit by a car outside her electoral office in October.</summary>
-    <category term="Federal Parliament"/>
-    <category term="Health"/>
-    <published>2026-12-18T05:52:25+00:00</published>
   </entry>
 </feed>

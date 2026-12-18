@@ -2,7 +2,7 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261218232008_92.jpg?w=1200&ssl=1&quality=75" alt="連江縣強韌臺灣計畫成果獲評特優，6組單位及人員獲防災表揚。（圖：連江縣消防局）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261218232008_92.jpg&q=75" alt="連江縣強韌臺灣計畫成果獲評特優，6組單位及人員獲防災表揚。（圖：連江縣消防局）"></div>
 
 連江縣強韌臺灣計畫成果獲評特優，6組單位及人員獲防災表揚。（圖：連江縣消防局）
 
@@ -64,7 +64,7 @@ li> ShareThis BEGIN ShareThis END 王忠銘頒發縣議員當選人林明揚當�
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261218232143_53.jpg?w=1200&ssl=1&quality=75" alt="王忠銘頒發縣議員當選人林明揚當選證書。（圖／文：馮紹夫）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261218232143_53.jpg&q=75" alt="王忠銘頒發縣議員當選人林明揚當選證書。（圖／文：馮紹夫）"></div>
 
 王忠銘頒發縣議員當選人林明揚當選證書。（圖／文：馮紹夫）
 
@@ -130,7 +130,7 @@ li> 感謝鄉親支持肯定 曹爾章選舉補助款全數捐贈馬祖家扶 Sh
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261218232337_60.jpg?w=1200&ssl=1&quality=75" alt="曹爾章連任後捐出選舉補助款，回饋馬祖家扶中心傳遞愛心。（圖：曹爾章提供）"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261218232337_60.jpg&q=75" alt="曹爾章連任後捐出選舉補助款，回饋馬祖家扶中心傳遞愛心。（圖：曹爾章提供）"></div>
 
 曹爾章連任後捐出選舉補助款，回饋馬祖家扶中心傳遞愛心。（圖：曹爾章提供）
 
@@ -184,7 +184,7 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-19*
 
-<div align="center"><img src="https://i3.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261218232609_57.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261218232609_57.JPG&q=75"></div>
 
 【本報訊】東北季風持續影響，馬祖近來天氣濕冷，各島低溫已下探至12、13度，寒意明顯。中央氣象署預報，週六（19日）晚間起，隨著鋒面通過及入冬以來最強冷氣團南下，各地氣溫將明顯下降，北部及離島地區首當其衝。馬祖原本已相當寒冷，這波強冷空氣來襲，低溫可能進一步跌破10度，提醒鄉親及早做好保暖準備。 根據中央氣象署預報，今天白天鋒面逐漸接近，北部地區有短暫陣雨，中部、東半部及恆春半島也有局部短暫陣雨，其他地區則有零星降雨。隨著鋒面於晚間通過，冷氣團開始南下，週日至週一清晨將是這波冷空氣影響最明顯的時段，各地氣溫明顯下滑，天氣轉為濕冷。 氣象署指出，週六晚間至週日上午，中部以北地區降雨較為廣泛且持續，並有局部較大雨勢發生的機率；週日下午起雨勢逐漸趨緩，但冷空氣威力持續發揮，北部及宜蘭地區整天偏冷，高溫僅約15度。週日深夜至週一清晨冷空氣最強，中部以北及花蓮局部地區低溫有機會降至12度左右，南部及台東也僅14度上下。 馬祖方面，近期受到東北季風影響，各島氣溫已降至12、13度，加上風勢及濕度影響，體感溫度更加寒冷。這波入冬最強冷氣團接續南下，馬祖氣溫還會進一步下降，低溫可能跌破10度，寒冷程度將達寒流等級，尤其夜間及清晨寒意更為明顯。 氣象署提醒，民眾應留意氣溫變化，適時增添衣物，尤其長者及心血管疾病患者，更要注意頭頸部及四肢保暖，避免氣溫驟降造成身體不適；使用電暖器及瓦斯熱水器時，也應注意用電安全與室內通風。此外，東北季風增強期間，馬祖及沿海空曠地區風勢較強，海面浪大，民眾應避免前往海邊活動。
 

@@ -1,3 +1,33 @@
+### ABC 50/50 quiz: Live Aid, Psycho, Medusa and dogs playing poker
+
+*2026-12-18 18:30｜Lincoln Archer*
+
+Each question in the ABC 50/50 quiz has only two options: one is right, the other is wrong. But be warned: we might try to trick you.
+
+標籤：Games
+
+
+---
+### Moon landing technician too busy to notice 'one small step for man'
+
+*2026-12-18 18:30｜Brooke Chandler and Grace Crivellaro*
+
+One of the last living technicians of NASA's Apollo 11 mission says he was more impressed with the "out of this world" technology he was using than the moon landing itself.
+
+標籤：Space、History、Space Exploration、Technology
+
+
+---
+### How the 'no-man's land' of airports influences our behaviour
+
+*2026-12-18 18:30｜Kellie Scott*
+
+Rude and frustrating behaviour that wouldn't normally fly in everyday life can seem rife in airports and on planes. And experts say there is a reason for that.
+
+標籤：Travel and Tourism
+
+
+---
 ### Security veterans reject Bondi inquiry's 'no intelligence failure'
 
 *2026-12-18 18:00｜Olivia Caisley*
@@ -215,33 +245,3 @@ The court heard two teenagers sexually assaulted the woman multiple times during
 Australian of the Year Katherine Bennell-Pegg will not be going to space, after the government failed to reach a funding agreement with the European Space Agency.
 
 標籤：Space Exploration、Federal Government、Space、Aerospace Industry
-
-
----
-### Albanese defends intelligence funding as Coalition questions Bondi findings
-
-*2026-12-18 05:58｜Clare Armstrong*
-
-The prime minister insists an extra $310 million for ASIO is not an admission of intelligence failures, as the Coalition challenges the royal commission's findings and maintains more could have been done to avert the Bondi attack.
-
-標籤：Federal Government、Government and Politics、Federal Parliament
-
-
----
-### Almost 200 victims' details leaked in Queensland justice department hack
-
-*2026-12-18 05:53｜Isobel Gallagher*
-
-Initial reviews of the Department of Justice's recent data breach have confirmed more than 11,600 files have been accessed.
-
-標籤：Cyber Security、Cyber Crime、Courts
-
-
----
-### Helen Haines describes recovery as 'toughest battle of my life'
-
-*2026-12-18 05:52*
-
-The federal MP says she's determined to remain optimistic as she continues rehabilitation for her injuries after being hit by a car outside her electoral office in October.
-
-標籤：Federal Parliament、Health

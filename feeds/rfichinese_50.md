@@ -6,7 +6,7 @@
 
 发表时间： 18/12/2026 - 12:43
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6ba6ca9a-f9f5-11f1-a88d-b345180e84f4/w:1024/p:16x9/AP26349852655325.jpg?w=800&ssl=1&quality=75" alt="President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ba6ca9a-f9f5-11f1-a88d-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26349852655325.jpg&q=75" alt="President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
 
 2026年12月15日星期二，在二十国集团（G20）峰会后举行的晚宴前，美国总统特朗普与中国国家主席习近平会面。（美联社照片/Julia Demaree Nikhinson） AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -38,7 +38,7 @@
 
 发表时间： 18/12/2026 - 16:56
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6698af76-173c-11ea-8e4a-005056bf7c53/w:1024/p:16x9/mers.jpg?w=800&ssl=1&quality=75" alt="中东呼吸综合征（MERS）病毒 资料配图"></div><p align="center"><em>中东呼吸综合征（MERS）病毒 资料配图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6698af76-173c-11ea-8e4a-005056bf7c53%2Fw%3A1024%2Fp%3A16x9%2Fmers.jpg&q=75" alt="中东呼吸综合征（MERS）病毒 资料配图"></div><p align="center"><em>中东呼吸综合征（MERS）病毒 资料配图</em></p>
 
 中东呼吸综合征（MERS）病毒 资料配图 © DR
 
@@ -68,7 +68,7 @@
 
 周五（12月18日）法国各主要报纸头版主题各有侧重。左翼《解放报》聚焦法国周四为二战纳粹大屠杀最后的幸存者吉内特·科林卡（Ginette Kolinka）举行国家悼念仪式，这位101岁老人在生前长期致力于讲述集中营苦难、抵制历史遗忘。而极右翼国民联盟不顾其家属反对，坚持出席纪念活动引发争议。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/4896de6e-e9dd-11f1-a83c-f9cf020caef6/w:1024/p:16x9/images-325.jpg?w=800&ssl=1&quality=75" alt="L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes."></div><p align="center"><em>L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4896de6e-e9dd-11f1-a83c-f9cf020caef6%2Fw%3A1024%2Fp%3A16x9%2Fimages-325.jpg&q=75" alt="L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes."></div><p align="center"><em>L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes.</em></p>
 
 L'Union européenne, qui accuse TikTok de créer une forte dépendance, a demandé le 6 février à la plateforme de modifier son interface, sous peine de s'exposer à des amendes. © Getty Images / NICOLAS TUCAT
 
@@ -94,13 +94,13 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 *2026-12-18 14:28｜艾米*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cbf8333e-e753-11f1-a540-1bac47ab2f5d/w:480/p:1x1/carre-3000-%E4%BB%8A%E6%97%A5%E7%BB%8F%E6%B5%8E-economie.jpg?w=800&ssl=1&quality=75" alt="今日经济"></div><p align="center"><em>今日经济</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcbf8333e-e753-11f1-a540-1bac47ab2f5d%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25BB%258A%25E6%2597%25A5%25E7%25BB%258F%25E6%25B5%258E-economie.jpg&q=75" alt="今日经济"></div><p align="center"><em>今日经济</em></p>
 
 发表时间： 18/12/2026 - 15:28
 
 在2027年总统选举年到来之际，年底不断出炉的一系列数据暗示法国经济前景不容乐观，各种因素或导致未来几个月经济复苏乏力。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/7103c136-151f-11ea-98a3-005056a99247/w:1024/p:16x9/000_Par8177795_0.jpg?w=800&ssl=1&quality=75" alt="法国国家统计与经济研究所（INSEE）"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7103c136-151f-11ea-98a3-005056a99247%2Fw%3A1024%2Fp%3A16x9%2F000_Par8177795_0.jpg&q=75" alt="法国国家统计与经济研究所（INSEE）"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
 
 法国国家统计与经济研究所（INSEE） THOMAS SAMSON/AFP
 
@@ -138,13 +138,13 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 *2026-12-18 11:49｜艾娃*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/161493b2-10d4-11ea-9c80-005056a99247/w:480/p:1x1/drapeau-francophonie_0.jpg?w=800&ssl=1&quality=75" alt="RFI Archive / Drapeau de la francophonie. 法语世界"></div><p align="center"><em>RFI Archive / Drapeau de la francophonie. 法语世界</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F161493b2-10d4-11ea-9c80-005056a99247%2Fw%3A480%2Fp%3A1x1%2Fdrapeau-francophonie_0.jpg&q=75" alt="RFI Archive / Drapeau de la francophonie. 法语世界"></div><p align="center"><em>RFI Archive / Drapeau de la francophonie. 法语世界</em></p>
 
 发表时间： 18/12/2026 - 12:49
 
 热门的电子游戏产业正在成为法语国家加强国际经济合作的新领域。十天前（2026年12月8日），来自法国、加拿大、比利时和瑞士的七个电子游戏行业协会的代表齐聚加拿大蒙特利尔，正式宣布，成立法语电子游戏协会联盟（AJVF）。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/83f8c334-e396-11f1-a581-ff16da94d1fe/w:1024/p:16x9/000-D6ZV23C.jpg?w=800&ssl=1&quality=75" alt="2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。"></div><p align="center"><em>2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F83f8c334-e396-11f1-a581-ff16da94d1fe%2Fw%3A1024%2Fp%3A16x9%2F000-D6ZV23C.jpg&q=75" alt="2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。"></div><p align="center"><em>2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。</em></p>
 
 2026年11月9日, 位于巴黎市中心的一家Fnac音像书籍门店的外墙上，蒙上了电子游戏《侠盗猎车手VI》（GTA VI）的巨幅广告。 AFP - DIMITAR DILKOFF
 
@@ -192,7 +192,7 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 发表时间： 18/12/2026 - 16:30
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0208141a-fac0-11f1-90ad-dda51d11c6f2/w:1024/p:16x9/AP26345366612419.jpg?w=800&ssl=1&quality=75" alt="2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。"></div><p align="center"><em>2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0208141a-fac0-11f1-90ad-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26345366612419.jpg&q=75" alt="2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。"></div><p align="center"><em>2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。</em></p>
 
 2026年12月11日星期五，在日本东京首相官邸，日本首相高市早苗从日本国防与安全咨询小组主席笹江贤一郎手中接过了一份包含安全建议的文件。 RIE KIKUCHI/Pool AFP via AP - RIE KIKUCHI
 
@@ -222,7 +222,7 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 发表时间： 18/12/2026 - 16:03 更改时间： 18/12/2026 - 16:04
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/58d31744-faf3-11f1-9fcc-dda51d11c6f2/w:1024/p:16x9/AP26352488071899.jpg?w=800&ssl=1&quality=75" alt="A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I"></div><p align="center"><em>A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F58d31744-faf3-11f1-9fcc-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26352488071899.jpg&q=75" alt="A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I"></div><p align="center"><em>A person arrives to place a flower wreath in front of a photo of Chinese chef Liang Jiecai displayed outside a funeral home in the Brooklyn borough of New York, Friday, Dec. 18, 2026. (AP Photo/Yuki I</em></p>
 
 2026年12月18日星期五，在纽约布鲁克林区的一家殡仪馆外，有人前来将一个花圈摆放在中餐厨师梁杰财的照片前。（美联社照片/Yuki Iwamura） AP Photo/Yuki Iwamura - Yuki Iwamura
 
@@ -354,13 +354,13 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 *2026-12-18 12:48｜呢喃*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 13:48
 
 俄罗斯2026年的军事开支进一步攀升。根据俄罗斯国防部长安德烈·别洛乌索夫12月17日在年度高级军事将领会议上公布的数据，路透社做了计算，指出俄罗斯今年军费开支预计达到18.6万亿卢布，约合2080亿欧元，占俄罗斯国内生产总值的8%。这一数字明显高于年初预算，超出原定计划约的54%。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/45ef0cba-fade-11f1-880f-216aed18483f/w:1024/p:16x9/AP26351564535748.jpg?w=800&ssl=1&quality=75" alt="2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。"></div><p align="center"><em>2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F45ef0cba-fade-11f1-880f-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26351564535748.jpg&q=75" alt="2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。"></div><p align="center"><em>2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。</em></p>
 
 2026年12月17日星期四，俄罗斯莫斯科，俄罗斯总统弗拉基米尔·普京（左）在国家国防指挥中心出席一场高级军事将领会议期间，默哀一分钟。 © Gavriil Grigorov/Pool Sputnik Kr - Gavriil Grigorov摄影
 
@@ -394,7 +394,7 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 发表时间： 18/12/2026 - 13:35
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/fc3b48fc-edbf-11f1-9ebc-2196f73d5710/w:1024/p:16x9/2026-12-01T144023Z-682052827-RC22ZOARBBEC-RTRMADP-3-FRANCE-PROTEST.jpg?w=800&ssl=1&quality=75" alt="12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。"></div><p align="center"><em>12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffc3b48fc-edbf-11f1-9ebc-2196f73d5710%2Fw%3A1024%2Fp%3A16x9%2F2026-12-01T144023Z-682052827-RC22ZOARBBEC-RTRMADP-3-FRANCE-PROTEST.jpg&q=75" alt="12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。"></div><p align="center"><em>12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。</em></p>
 
 12月1日，巴黎爆发抗议活动，数千人响应工会的号召参与其中。 REUTERS - Abdul Saboor
 
@@ -422,7 +422,7 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 发表时间： 18/12/2026 - 12:03
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/8416f676-fad2-11f1-b285-93f4f5b28d02/w:1024/p:16x9/2026-12-18T105916Z-1834212462-RC2AAPAJ852O-RTRMADP-3-JAPAN-DEFENCE.jpg?w=800&ssl=1&quality=75" alt="2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8416f676-fad2-11f1-b285-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-18T105916Z-1834212462-RC2AAPAJ852O-RTRMADP-3-JAPAN-DEFENCE.jpg&q=75" alt="2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。"></div><p align="center"><em>2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。</em></p>
 
 2026年12月18日，日本首相高市早苗在内阁批准修订安全文件后向记者发表讲话。 via REUTERS - RIE KIKUCHI
 
@@ -486,7 +486,7 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 发表时间： 18/12/2026 - 11:04
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/24ec5352-f7b3-11f1-a3bc-79671445f994/w:1024/p:16x9/Trump-3.jpg?w=800&ssl=1&quality=75" alt="特朗普近照。"></div><p align="center"><em>特朗普近照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F24ec5352-f7b3-11f1-a3bc-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FTrump-3.jpg&q=75" alt="特朗普近照。"></div><p align="center"><em>特朗普近照。</em></p>
 
 特朗普近照。 © AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson摄影
 
@@ -512,7 +512,7 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 发表时间： 18/12/2026 - 11:01
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ce9e0148-fac9-11f1-ae0e-93f4f5b28d02/w:1024/p:16x9/AP26352170261956.jpg?w=800&ssl=1&quality=75" alt="2026年12月18日星期五，在菲律宾南部达沃市，已被免职的菲律宾副总统莎拉·杜特尔特（Sara Duterte）抵达圣佩德罗大教堂（San Pedro Cathedral）参加感恩弥撒时，与一名支持者合影自拍。（美联社照片/Jeoffrey Maitem）"></div><p align="center"><em>2026年12月18日星期五，在菲律宾南部达沃市，已被免职的菲律宾副总统莎拉·杜特尔特（Sara Duterte）抵达圣佩德罗大教堂（San Pedro Cathedral）参加感恩弥撒时，与一名支持者合影自拍。（美联社照片/Jeoffrey Maitem）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fce9e0148-fac9-11f1-ae0e-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26352170261956.jpg&q=75" alt="2026年12月18日星期五，在菲律宾南部达沃市，已被免职的菲律宾副总统莎拉·杜特尔特（Sara Duterte）抵达圣佩德罗大教堂（San Pedro Cathedral）参加感恩弥撒时，与一名支持者合影自拍。（美联社照片/Jeoffrey Maitem）"></div><p align="center"><em>2026年12月18日星期五，在菲律宾南部达沃市，已被免职的菲律宾副总统莎拉·杜特尔特（Sara Duterte）抵达圣佩德罗大教堂（San Pedro Cathedral）参加感恩弥撒时，与一名支持者合影自拍。（美联社照片/Jeoffrey Maitem）</em></p>
 
 2026年12月18日星期五，在菲律宾南部达沃市，已被免职的菲律宾副总统莎拉·杜特尔特（Sara Duterte）抵达圣佩德罗大教堂（San Pedro Cathedral）参加感恩弥撒时，与一名支持者合影自拍。（美联社照片/Jeoffrey Maitem） AP Photo/Jeoffrey Maitem - Jeoffrey Maitem
 
@@ -542,7 +542,7 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 发表时间： 18/12/2026 - 10:49 更改时间： 18/12/2026 - 11:15
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/68dbb086-c48b-11f1-bfeb-53993c5f1f18/w:1024/p:16x9/2026-10-10T031527Z-2034194766-RC220OAERS19-RTRMADP-3-TAIWAN-POLITICS.jpg?w=800&ssl=1&quality=75" alt="2026年10月10日，台湾总统赖清德在台北总统府前发表国庆庆典演讲。"></div><p align="center"><em>2026年10月10日，台湾总统赖清德在台北总统府前发表国庆庆典演讲。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F68dbb086-c48b-11f1-bfeb-53993c5f1f18%2Fw%3A1024%2Fp%3A16x9%2F2026-10-10T031527Z-2034194766-RC220OAERS19-RTRMADP-3-TAIWAN-POLITICS.jpg&q=75" alt="2026年10月10日，台湾总统赖清德在台北总统府前发表国庆庆典演讲。"></div><p align="center"><em>2026年10月10日，台湾总统赖清德在台北总统府前发表国庆庆典演讲。</em></p>
 
 2026年10月10日，台湾总统赖清德在台北总统府前发表国庆庆典演讲。 REUTERS - Ann Wang
 
@@ -570,7 +570,7 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 发表时间： 18/12/2026 - 10:31
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/2e3801b8-e8c7-11f1-ab8a-81da3ab2acbb/w:1024/p:16x9/AP26321782239780.jpg?w=800&ssl=1&quality=75" alt="资料照片——2018年9月26日，在北京举行的中国国际信息通信展览会（PT Expo）上，展示着中国科技公司华为推广5G无线技术的标识。（美联社照片/Mark Schiefelbein，资料照片）"></div><p align="center"><em>资料照片——2018年9月26日，在北京举行的中国国际信息通信展览会（PT Expo）上，展示着中国科技公司华为推广5G无线技术的标识。（美联社照片/Mark Schiefelbein，资料照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2e3801b8-e8c7-11f1-ab8a-81da3ab2acbb%2Fw%3A1024%2Fp%3A16x9%2FAP26321782239780.jpg&q=75" alt="资料照片——2018年9月26日，在北京举行的中国国际信息通信展览会（PT Expo）上，展示着中国科技公司华为推广5G无线技术的标识。（美联社照片/Mark Schiefelbein，资料照片）"></div><p align="center"><em>资料照片——2018年9月26日，在北京举行的中国国际信息通信展览会（PT Expo）上，展示着中国科技公司华为推广5G无线技术的标识。（美联社照片/Mark Schiefelbein，资料照片）</em></p>
 
 资料照片——2018年9月26日，在北京举行的中国国际信息通信展览会（PT Expo）上，展示着中国科技公司华为推广5G无线技术的标识。（美联社照片/Mark Schiefelbein，资料照片） AP Photo/Mark Schiefelbein - Mark Schiefelbein
 
@@ -594,7 +594,7 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 发表时间： 18/12/2026 - 09:58
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ca51259e-fa69-11f1-aad9-93f4f5b28d02/w:1024/p:16x9/AP26351615500339.jpg?w=800&ssl=1&quality=75" alt="2026年12月17日星期四，商务部长霍华德·卢特尼克（Howard Lutnick）在华盛顿国会大厦出席参议院银行委员会的听证会。"></div><p align="center"><em>2026年12月17日星期四，商务部长霍华德·卢特尼克（Howard Lutnick）在华盛顿国会大厦出席参议院银行委员会的听证会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fca51259e-fa69-11f1-aad9-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26351615500339.jpg&q=75" alt="2026年12月17日星期四，商务部长霍华德·卢特尼克（Howard Lutnick）在华盛顿国会大厦出席参议院银行委员会的听证会。"></div><p align="center"><em>2026年12月17日星期四，商务部长霍华德·卢特尼克（Howard Lutnick）在华盛顿国会大厦出席参议院银行委员会的听证会。</em></p>
 
 2026年12月17日星期四，商务部长霍华德·卢特尼克（Howard Lutnick）在华盛顿国会大厦出席参议院银行委员会的听证会。 AP Photo/Allison Robbert - Allison Robbert
 
@@ -624,7 +624,7 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 发表时间： 18/12/2026 - 09:39
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/78777662-f8b4-11f1-9ebb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T100005Z-777923509-RC2NFGAQZQCD-RTRMADP-3-NVIDIA-CEO-ALICE.jpg?w=800&ssl=1&quality=75" alt="资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。"></div><p align="center"><em>资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F78777662-f8b4-11f1-9ebb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T100005Z-777923509-RC2NFGAQZQCD-RTRMADP-3-NVIDIA-CEO-ALICE.jpg&q=75" alt="资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。"></div><p align="center"><em>资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。</em></p>
 
 资料图片：在这张摄于2025年8月27日的插图中，可见英伟达（Nvidia）的标志、计算机芯片以及一个3D打印的机器人手模型。 © Dado Ruvic, Reuters
 
@@ -650,7 +650,7 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 发表时间： 18/12/2026 - 09:21
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cb32adaa-fabb-11f1-8afb-93f4f5b28d02/w:1024/p:16x9/18-12-%E4%B8%AD%E5%9B%BD%E5%A4%AE%E4%BC%81%E4%B8%AD%E8%BD%A6%E7%9A%84-%E6%99%BA%E8%BD%A8-%E6%AF%8B%E9%A1%BB%E9%93%BA%E8%AE%BE%E8%B7%AF%E8%BD%A8-%E8%97%89%E8%AF%86%E5%88%AB%E8%B7%AF%E9%9D%A2%E7%9A%84%E8%99%9A%E7%BA%BF%E6%A0%87%E8%AE%B0%E6%9D%A5%E8%87%AA%E5%8A%A8%E8%A1%8C%E8%B5%B0-%E5%9B%BE%E4%B8%BA%E5%9C%A8%E5%9B%9B%E5%B7%9D%E5%AE%9C%E5%AE%BE%E5%B8%82%E8%90%A5%E8%BF%90%E7%9A%84-%E6%99%BA%E8%BD%A8-%E7%BD%91%E4%B8%8A%E7%89%87%E6%AE%B5%E6%88%AA%E5%9B%BE.jpg?w=800&ssl=1&quality=75" alt="中国央企中车的「智轨」毋须铺设路轨，藉识别路面的虚线标记来自动行走，图为在四川宜宾市营运的「智轨」。"></div><p align="center"><em>中国央企中车的「智轨」毋须铺设路轨，藉识别路面的虚线标记来自动行走，图为在四川宜宾市营运的「智轨」。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcb32adaa-fabb-11f1-8afb-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F18-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%25A4%25AE%25E4%25BC%2581%25E4%25B8%25AD%25E8%25BD%25A6%25E7%259A%2584-%25E6%2599%25BA%25E8%25BD%25A8-%25E6%25AF%258B%25E9%25A1%25BB%25E9%2593%25BA%25E8%25AE%25BE%25E8%25B7%25AF%25E8%25BD%25A8-%25E8%2597%2589%25E8%25AF%2586%25E5%2588%25AB%25E8%25B7%25AF%25E9%259D%25A2%25E7%259A%2584%25E8%2599%259A%25E7%25BA%25BF%25E6%25A0%2587%25E8%25AE%25B0%25E6%259D%25A5%25E8%2587%25AA%25E5%258A%25A8%25E8%25A1%258C%25E8%25B5%25B0-%25E5%259B%25BE%25E4%25B8%25BA%25E5%259C%25A8%25E5%259B%259B%25E5%25B7%259D%25E5%25AE%259C%25E5%25AE%25BE%25E5%25B8%2582%25E8%2590%25A5%25E8%25BF%2590%25E7%259A%2584-%25E6%2599%25BA%25E8%25BD%25A8-%25E7%25BD%2591%25E4%25B8%258A%25E7%2589%2587%25E6%25AE%25B5%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75" alt="中国央企中车的「智轨」毋须铺设路轨，藉识别路面的虚线标记来自动行走，图为在四川宜宾市营运的「智轨」。"></div><p align="center"><em>中国央企中车的「智轨」毋须铺设路轨，藉识别路面的虚线标记来自动行走，图为在四川宜宾市营运的「智轨」。</em></p>
 
 中国央企中车的「智轨」毋须铺设路轨，藉识别路面的虚线标记来自动行走，图为在四川宜宾市营运的「智轨」。 © 麦燕庭提供(网上片段截图)
 
@@ -680,7 +680,7 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 发表时间： 18/12/2026 - 07:26
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ac57c966-faab-11f1-8dde-216aed18483f/w:1024/p:16x9/18-12-%E4%B8%AD%E5%9B%BD%E5%AF%B9%E4%B8%89%E5%AE%B6%E5%9C%A8%E5%8D%8E%E6%AC%A7%E4%BC%81%E5%B1%95%E5%BC%80%E8%A1%A5%E8%B4%B4%E5%88%9D%E6%AD%A5%E8%B0%83%E6%9F%A5-%E8%AF%84%E8%AE%BA%E5%85%B3%E6%B3%A8%E4%B8%AD%E6%96%B9%E4%BB%A5%E6%AD%A4%E4%BD%9C%E4%B8%BA%E5%AF%B9%E7%AD%89%E5%8F%8D%E5%88%B6%E4%B8%8E%E8%B0%88%E5%88%A4%E7%AD%B9%E7%A0%81-%E6%AC%A7%E7%9B%9F%E5%A7%94%E5%91%98%E4%BC%9A%E8%84%B8%E4%B9%A6%E6%88%AA%E5%9B%BE.jpg?w=800&ssl=1&quality=75" alt="中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。"></div><p align="center"><em>中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fac57c966-faab-11f1-8dde-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F18-12-%25E4%25B8%25AD%25E5%259B%25BD%25E5%25AF%25B9%25E4%25B8%2589%25E5%25AE%25B6%25E5%259C%25A8%25E5%258D%258E%25E6%25AC%25A7%25E4%25BC%2581%25E5%25B1%2595%25E5%25BC%2580%25E8%25A1%25A5%25E8%25B4%25B4%25E5%2588%259D%25E6%25AD%25A5%25E8%25B0%2583%25E6%259F%25A5-%25E8%25AF%2584%25E8%25AE%25BA%25E5%2585%25B3%25E6%25B3%25A8%25E4%25B8%25AD%25E6%2596%25B9%25E4%25BB%25A5%25E6%25AD%25A4%25E4%25BD%259C%25E4%25B8%25BA%25E5%25AF%25B9%25E7%25AD%2589%25E5%258F%258D%25E5%2588%25B6%25E4%25B8%258E%25E8%25B0%2588%25E5%2588%25A4%25E7%25AD%25B9%25E7%25A0%2581-%25E6%25AC%25A7%25E7%259B%259F%25E5%25A7%2594%25E5%2591%2598%25E4%25BC%259A%25E8%2584%25B8%25E4%25B9%25A6%25E6%2588%25AA%25E5%259B%25BE.jpg&q=75" alt="中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。"></div><p align="center"><em>中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。</em></p>
 
 中国对三家在华欧企展开补贴初步调查，评论关注中方以此作为对等反制与谈判筹码。 © 麦燕庭提供 (欧盟委员会脸书截图)
 
@@ -702,13 +702,13 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 *2026-12-18 15:22｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c3968476-7000-11ed-8449-005056a90284/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-deuxiemediffusion.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 第二次播音 19:00 - 20:00（北京时间）
 
 法广2026年12月18日第二次播音 北京时间19-20点
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3b131bd0-0ee4-11ea-8a49-005056bfe576/w:1024/p:16x9/di_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg?w=800&ssl=1&quality=75" alt="第二次播音 北京时间 19:00-20:00"></div><p align="center"><em>第二次播音 北京时间 19:00-20:00</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3b131bd0-0ee4-11ea-8a49-005056bfe576%2Fw%3A1024%2Fp%3A16x9%2Fdi_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg&q=75" alt="第二次播音 北京时间 19:00-20:00"></div><p align="center"><em>第二次播音 北京时间 19:00-20:00</em></p>
 
 第二次播音 北京时间 19:00-20:00 RFI
 
@@ -730,13 +730,13 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 *2026-12-17 23:45｜阿曼亭*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 00:45
 
 法国世界报刊出的文章指出，在中国，被废弃的数据中心或 低负荷运行的数据中心越来越多。 文章表示，有些数据中心被废弃，是因为，它们装载的是低端芯片或中端芯片，已无法跟上人工智能（AI）大模型的发展步伐。数十座由市级政府或省级政府建设的数据中心就是属于这种情况。还有一些数据中心项目是因为资金不足而被迫取消了。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b0f09814-0ec6-11ea-bdff-005056a9aa4d/w:1024/p:16x9/fa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg?w=800&ssl=1&quality=75" alt="法国世界报"></div><p align="center"><em>法国世界报</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb0f09814-0ec6-11ea-bdff-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Ffa_guo_shi_jie_bao_wb161923-rfi-cn-20150123_cartouche.jpg&q=75" alt="法国世界报"></div><p align="center"><em>法国世界报</em></p>
 
 法国世界报 RFI
 
@@ -782,13 +782,13 @@ TikTok被重罚19.1亿欧元，欧盟为何开出了《数字服务条例》实�
 
 *2026-12-17 23:22｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 第一次播音 06:00 - 07:00（北京时间）
 
 法广2026年12月18日第一次播音北京时间6点至7点
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/26293c24-61e4-11ea-a991-005056a98db9/w:1024/p:16x9/WB161909-RFI-CN-20150122.png?w=800&ssl=1&quality=75" alt="Podcast"></div><p align="center"><em>Podcast</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F26293c24-61e4-11ea-a991-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2FWB161909-RFI-CN-20150122.png&q=75" alt="Podcast"></div><p align="center"><em>Podcast</em></p>
 
 Podcast © FMM
 
@@ -810,7 +810,7 @@ Podcast © FMM
 
 *2026-12-17 23:10｜安德烈*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 00:10
 
@@ -862,7 +862,7 @@ Podcast © FMM
 
 发表时间： 17/12/2026 - 23:30
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/4e0aa938-fa69-11f1-919a-b345180e84f4/w:1024/p:16x9/2026-12-17T210639Z-249033300-RC2W9PAOVUS2-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg?w=800&ssl=1&quality=75" alt="2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。"></div><p align="center"><em>2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4e0aa938-fa69-11f1-919a-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T210639Z-249033300-RC2W9PAOVUS2-RTRMADP-3-USA-TRUMP-EPSTEIN.jpg&q=75" alt="2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。"></div><p align="center"><em>2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。</em></p>
 
 2026年12月17日，在美国华盛顿特区国会山，参议院以压倒性票数否决了特朗普对一项旨在强制公开更多已故性犯罪者杰弗里·爱泼斯坦相关记录的法案的否决权，此前，众议院已就该法案进行表决。在参众两院议员对美国总统唐纳德·特朗普发起一整日挑战后，夕阳开始笼罩美国国会大厦。 REUTERS - Evelyn Hockstein
 
@@ -1060,13 +1060,13 @@ USA © 网络
 
 *2026-12-18 11:38｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/d1c43e8a-7000-11ed-9256-005056a97e36/w:480/p:1x1/carre-3000-%E7%BE%8E%E5%9B%BD%E4%B8%93%E6%A0%8F-actualiteamericaine.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1c43e8a-7000-11ed-9256-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25BE%258E%25E5%259B%25BD%25E4%25B8%2593%25E6%25A0%258F-actualiteamericaine.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 18/12/2026 - 12:38
 
 美国总统特朗普（Donald Trump）与中国国家主席习近平在美国迈阿密举行的二十国集团（G20）峰会期间会面，两人虽然展现友好姿态，并就贸易、半导体、人工智能、台湾及区域安全等议题交换意见，但未能达成重大新协议。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/6ba6ca9a-f9f5-11f1-a88d-b345180e84f4/w:1024/p:16x9/AP26349852655325.jpg?w=800&ssl=1&quality=75" alt="President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ba6ca9a-f9f5-11f1-a88d-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26349852655325.jpg&q=75" alt="President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)"></div><p align="center"><em>President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. (AP Photo/Julia Demaree Nikhinson)</em></p>
 
 Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận Bình tại Trump National Doral Miami, Florida, bên lề G20, ngày 15/12/2026. AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -1278,7 +1278,7 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 澳大利亚籍华裔新闻主播成蕾，2020年8月在中国被拘押，经历超过三年的监禁生活，直到2023年10月获释并返回澳大利亚。 之后，她将这段经历写入回忆录《如果牆能说话：她在国安牢狱的1,154天》。这本书近期也推出了中文版。 今天，本台专访成蕾，与她一起回顾这段漫长历程，也谈谈她如何看待新闻、身份，以及那三年多失去自由的日子。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c85d9fbe-fa24-11f1-8caa-93f4f5b28d02/w:1024/p:16x9/AP23291173456949.jpg?w=800&ssl=1&quality=75" alt="2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。"></div><p align="center"><em>2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc85d9fbe-fa24-11f1-8caa-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP23291173456949.jpg&q=75" alt="2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。"></div><p align="center"><em>2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。</em></p>
 
 2023年10月11日星期三，澳大利亚记者成蕾抵达墨尔本图拉马林机场后展露笑颜。 © AP - Sarah Hodges
 
@@ -1394,13 +1394,13 @@ Tổng thống Hoa Kỳ Donald Trump và chủ tịch Trung Quốc Tập Cận B
 
 *2026-12-17 12:28｜曼谷特约记者 江枫*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/3c695e30-6ffe-11ed-adec-005056a97e36/w:480/p:1x1/carre-3000-%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F-bankok.jpg?w=800&ssl=1&quality=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3c695e30-6ffe-11ed-adec-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%259B%25BC%25E8%25B0%25B7%25E4%25B8%2593%25E6%25A0%258F-bankok.jpg&q=75" alt="Image carrée"></div><p align="center"><em>Image carrée</em></p>
 
 发表时间： 17/12/2026 - 13:28
 
 随着二十国集团（G20）领导人峰会在美国迈阿密落下帷幕，亚太经贸博弈正逼近2027年1月的最终决断窗口。中美元首通过第四次面对面谈话确立“战略稳定”新定位，美方亦释放延长贸易休战的维稳信号。然而，东南亚国家却在华盛顿针对14个经济体挥舞的“301关税大棒”前出现剧烈分化：越南率先砸下近1400亿美元订单妥协换取降税，印尼、泰国紧随磋商，马来西亚持续观望，唯独新加坡罕见硬刚，反对单边经济胁迫破坏多边主义。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/cab054dc-f899-11f1-abc5-b345180e84f4/w:1024/p:16x9/2026-12-14T181656Z-1412678499-RC2R7PA0L2M4-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="G20峰会成员国首脑合影。"></div><p align="center"><em>G20峰会成员国首脑合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcab054dc-f899-11f1-abc5-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T181656Z-1412678499-RC2R7PA0L2M4-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="G20峰会成员国首脑合影。"></div><p align="center"><em>G20峰会成员国首脑合影。</em></p>
 
 G20峰会成员国首脑合影。 © REUTERS - Jonathan Ernst摄影
 
@@ -1544,7 +1544,7 @@ TikTok并非唯一被欧洲监管机构盯上的社交媒体平台。今年7月�
 
 发表时间： 17/12/2026 - 22:32
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5b0c2a7e-fa61-11f1-96ec-216aed18483f/w:1024/p:16x9/2026-12-14T154625Z-687684427-RC2Q7PA1B6VM-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5b0c2a7e-fa61-11f1-96ec-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T154625Z-687684427-RC2Q7PA1B6VM-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。"></div><p align="center"><em>2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。</em></p>
 
 2026年12月14日，在美国佛罗里达州多拉尔的特朗普国家多拉尔迈阿密高尔夫俱乐部举行的二十国集团（G20）领导人峰会首日，一名示威者在自由发言区高举写有“G20领导人，别忘了西藏！”字样的横幅抗议。 REUTERS - Marco Bello
 
@@ -1584,7 +1584,7 @@ TikTok并非唯一被欧洲监管机构盯上的社交媒体平台。今年7月�
 
 发表时间： 17/12/2026 - 16:55
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/c2eda152-fa31-11f1-86d6-c96e65c7c051/w:1024/p:16x9/AP26344759228710.jpg?w=800&ssl=1&quality=75" alt="Commerce Secretary Howard Lutnick talks with reporters at the White House, Thursday, Dec. 10, 2026, in Washington. (AP Photo/Jacquelyn Martin)"></div><p align="center"><em>Commerce Secretary Howard Lutnick talks with reporters at the White House, Thursday, Dec. 10, 2026, in Washington. (AP Photo/Jacquelyn Martin)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc2eda152-fa31-11f1-86d6-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26344759228710.jpg&q=75" alt="Commerce Secretary Howard Lutnick talks with reporters at the White House, Thursday, Dec. 10, 2026, in Washington. (AP Photo/Jacquelyn Martin)"></div><p align="center"><em>Commerce Secretary Howard Lutnick talks with reporters at the White House, Thursday, Dec. 10, 2026, in Washington. (AP Photo/Jacquelyn Martin)</em></p>
 
 2026年12月10日星期四，华盛顿，商务部长霍华德·卢特尼克（Howard Lutnick）在白宫与记者交谈。（美联社照片/Jacquelyn Martin） AP Photo/Jacquelyn Martin - Jacquelyn Martin
 
@@ -1610,7 +1610,7 @@ TikTok并非唯一被欧洲监管机构盯上的社交媒体平台。今年7月�
 
 发表时间： 17/12/2026 - 16:14
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/097399ee-f9ef-11f1-8d1b-c96e65c7c051/w:1024/p:16x9/Jensen-Huang-PDG-de-Nvidia-%C3%A0-l-issue-d-une-audition-%C3%A0-huis-clos-au-Capitole-le-jeudi-10-d%C3%A9cembre-2026-%C3%A0-Washington.jpg?w=800&ssl=1&quality=75" alt="2026年12月10日星期四，英伟达首席执行官黄仁勋在华盛顿国会大厦参加了一场闭门听证会。"></div><p align="center"><em>2026年12月10日星期四，英伟达首席执行官黄仁勋在华盛顿国会大厦参加了一场闭门听证会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F097399ee-f9ef-11f1-8d1b-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FJensen-Huang-PDG-de-Nvidia-%25C3%25A0-l-issue-d-une-audition-%25C3%25A0-huis-clos-au-Capitole-le-jeudi-10-d%25C3%25A9cembre-2026-%25C3%25A0-Washington.jpg&q=75" alt="2026年12月10日星期四，英伟达首席执行官黄仁勋在华盛顿国会大厦参加了一场闭门听证会。"></div><p align="center"><em>2026年12月10日星期四，英伟达首席执行官黄仁勋在华盛顿国会大厦参加了一场闭门听证会。</em></p>
 
 2026年12月10日星期四，英伟达首席执行官黄仁勋在华盛顿国会大厦参加了一场闭门听证会。 AP Photo/Rod Lamkey - Rod Lamkey
 
@@ -1734,7 +1734,7 @@ G20迈阿密峰会告终，合照、开会，特朗普总统始终让中国国�
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0af85c4c-f999-11f1-bc29-c96e65c7c051/w:1024/p:16x9/171678525665594.jpg?w=800&ssl=1&quality=75" alt="Chine"></div><p align="center"><em>Chine</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0af85c4c-f999-11f1-bc29-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F171678525665594.jpg&q=75" alt="Chine"></div><p align="center"><em>Chine</em></p>
 
 Chine © 网络
 
@@ -1756,7 +1756,7 @@ Chine © 网络
 
 发表时间： 16/12/2026 - 22:38 更改时间： 16/12/2026 - 22:53
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/b668706a-f955-11f1-96f3-93f4f5b28d02/w:1024/p:16x9/AP26350478578191.jpg?w=800&ssl=1&quality=75" alt="2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。"></div><p align="center"><em>2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb668706a-f955-11f1-96f3-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26350478578191.jpg&q=75" alt="2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。"></div><p align="center"><em>2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。</em></p>
 
 2026年12月16日，法国总统埃马纽埃尔·马克龙和乌克兰总统沃洛迪米尔·泽连斯基在法国巴黎爱丽舍宫出席反导联盟会议后，于记者会结束后握手。 Yoan Valat/Pool EPA via AP - Yoan Valat
 
@@ -1790,7 +1790,7 @@ G20峰会期间，特朗普明显亲俄，让普京通过视频方式在大会�
 
 大家好，美国总统特朗普昨天（12月15日）在迈阿密举行记者会，为他主持的这场有35个国家参加的G20峰会画上句号，成为今天（12月16日）法国主流日报的头版和国际版的焦点，据《费加罗报》表示，在自己的主场上面对欧洲和中国，特朗普比以往任何时候都更加孤立。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/99fe590a-f8d6-11f1-a375-93f4f5b28d02/w:1024/p:16x9/2026-12-15T222506Z-522690024-RC2F8PA9AXJL-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="Le président américain Donald Trump tient une conférence de presse aux côtés du secrétaire d'État américain Marco Rubio, lors du sommet du G20 au Trump National Doral Miami, à Doral, en Floride, aux États-Unis, le 15 décembre 2026."></div><p align="center"><em>Le président américain Donald Trump tient une conférence de presse aux côtés du secrétaire d'État américain Marco Rubio, lors du sommet du G20 au Trump National Doral Miami, à Doral, en Floride, aux États-Unis, le 15 décembre 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99fe590a-f8d6-11f1-a375-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T222506Z-522690024-RC2F8PA9AXJL-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="Le président américain Donald Trump tient une conférence de presse aux côtés du secrétaire d'État américain Marco Rubio, lors du sommet du G20 au Trump National Doral Miami, à Doral, en Floride, aux États-Unis, le 15 décembre 2026."></div><p align="center"><em>Le président américain Donald Trump tient une conférence de presse aux côtés du secrétaire d'État américain Marco Rubio, lors du sommet du G20 au Trump National Doral Miami, à Doral, en Floride, aux États-Unis, le 15 décembre 2026.</em></p>
 
 Le président américain Donald Trump tient une conférence de presse aux côtés du secrétaire d'État américain Marco Rubio, lors du sommet du G20 au Trump National Doral Miami, à Doral, en Floride, aux États-Unis, le 15 décembre 2026. REUTERS - Yves Herman
 
@@ -1840,7 +1840,7 @@ Le président américain Donald Trump tient une conférence de presse aux côté
 
 发表时间： 16/12/2026 - 10:53
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/0aa56e00-d22b-11f1-9202-a7bbbeea0b20/w:1024/p:16x9/CHINE-FOOTBALL-MBAPPE-KYLIAN.jpg?w=800&ssl=1&quality=75" alt="姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态"></div><p align="center"><em>姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0aa56e00-d22b-11f1-9202-a7bbbeea0b20%2Fw%3A1024%2Fp%3A16x9%2FCHINE-FOOTBALL-MBAPPE-KYLIAN.jpg&q=75" alt="姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态"></div><p align="center"><em>姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态</em></p>
 
 姆巴佩言论引发争议后 皇马俱乐部代表访香港进一步平息事态 AP Photo/
 
@@ -1866,7 +1866,7 @@ Le président américain Donald Trump tient une conférence de presse aux côté
 
 周二12月15日出刊的法国主要日报头版关注国内新闻，例如《解放报》推出明年法国总统大选专题。与此同时，各报国际版面持续解析G20迈阿密峰会，《回声报》的迈阿密特派记者发回报道指出，G20峰会间隙，中国对欧盟态度忽冷忽热！
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/a68c990c-f87c-11f1-99fd-2f75c4d19738/w:1024/p:16x9/2026-12-15T032723Z-1661940229-RC228PA1PG2C-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75" alt="US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026."></div><p align="center"><em>US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa68c990c-f87c-11f1-99fd-2f75c4d19738%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T032723Z-1661940229-RC228PA1PG2C-RTRMADP-3-G20-SUMMIT.jpg&q=75" alt="US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026."></div><p align="center"><em>US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026.</em></p>
 
 US President Donald Trump, China's President Xi Jinping and French President Emmanuel Macron gather for a family photo session with G20 leaders and their spouses before dinner, on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026. REUTERS - Jonathan Ernst
 
@@ -1914,13 +1914,13 @@ US President Donald Trump, China's President Xi Jinping and French President Emm
 
 *2026-12-15 11:32｜更新：2026-12-15 13:22｜罗拉*
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/ea0ba1e6-12d8-11ea-b111-005056a99247/w:480/p:1x1/science-2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fea0ba1e6-12d8-11ea-b111-005056a99247%2Fw%3A480%2Fp%3A1x1%2Fscience-2.jpg&q=75"></div>
 
 发表时间： 15/12/2026 - 12:32
 
 法国国家信息与自动化研究院 (Inria)）和初创公司 Datacraft 最新发出的研究显示人工智能在企业中除了让生产力提升和收益增加之外，还会在企业中留下企业难以预测的副作用。
 
-<div align="center"><img src="https://i3.wp.com/s.rfi.fr/media/display/5bb29d52-d6a1-11f1-aa47-695cb59fade5/w:1024/p:16x9/AP26289259936992.jpg?w=800&ssl=1&quality=75" alt="身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用"></div><p align="center"><em>身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5bb29d52-d6a1-11f1-aa47-695cb59fade5%2Fw%3A1024%2Fp%3A16x9%2FAP26289259936992.jpg&q=75" alt="身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用"></div><p align="center"><em>身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用</em></p>
 
 身份认同丧失、团队凝聚力减弱 人工智能在企业中产生的副作用 © Ahn Young-joon / AP Photo
 
